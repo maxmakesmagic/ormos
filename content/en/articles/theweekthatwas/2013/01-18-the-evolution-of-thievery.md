@@ -149,4 +149,4 @@ More important than his achievements were his contributions to the **Magic** com
 
 I had the good fortune to spend some time with Ishida during my coverage of the Asian GP circuit and did an interview with him you can find [here](/en/articles/theweekthatwas/2005/03-25-singapore-swing). 
 
-For a much more personal reflection on the life and impact please read [this piece](https://web.archive.org/web/20130118000000/https://magic.wizards.com/en/articles/archive/memoriam-itaru-ishida-2013-01-18) by his friend and colleague Keita Mori.
+For a much more personal reflection on the life and impact please read [this piece](/en/articles/feature/2013/01-18-in-memoriam-itaru-ishida) by his friend and colleague Keita Mori.

@@ -161,7 +161,7 @@ Danny Ecker, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20220808204514/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93paris-event-information-2009-09-10) : Fact Sheet
+    [Info](/en/articles/feature/2009/09-10-grand-prixparis-event-information) : Fact Sheet
 
 ## INFORMATION
 

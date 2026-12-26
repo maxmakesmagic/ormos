@@ -61,7 +61,7 @@ archive_source:
   sha256: 7838ebfe32f3c1d1163e0297a34228068be9f2527f58fe26dc7139821a68e00b
 render_recovery: []
 ---
-Welcome to the Great Designer Search, Wizards of the Coast's historic search for R&D's first ever **Magic** design intern! On Friday, August 25th, [the Great Designer Search began](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355). All applicants began by answering ten challenging essays. Everyone that passed that first wave was given a thirty-five question [multiple-choice exam](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365) to test their knowledge of general design principles and the kinds of issues that have been dealt with on **magicthegathering.com** over the years. Everyone still remaining that [scored at least 30](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366) on the test was then given a set of design challenges, and on Thursday, October 26, [15 finalists were announced](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/episode-1-%E2%80%93-beginning-2006-10-26). 
+Welcome to the Great Designer Search, Wizards of the Coast's historic search for R&D's first ever **Magic** design intern! On Friday, August 25th, [the Great Designer Search began](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355). All applicants began by answering ten challenging essays. Everyone that passed that first wave was given a thirty-five question [multiple-choice exam](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365) to test their knowledge of general design principles and the kinds of issues that have been dealt with on **magicthegathering.com** over the years. Everyone still remaining that [scored at least 30](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366) on the test was then given a set of design challenges, and on Thursday, October 26, [15 finalists were announced](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning). 
 
 On this page you can easily find all of the article run so far, as well as pages on each of the 15 finalists. You can click on any of the avatars at the top of this page to get more information on each of the 15 finalists, including how they answered all of the essay questions and how they did on the multiple choice test (including which answers they missed). 
 
@@ -72,16 +72,16 @@ Each week, the finalists will be given a task to test their design skills. Each 
 (Listed from newest to oldest)
 
 *   [The Finish Line](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/thefinishline)
-*   [Episode 7 - "And the Winner Is..."](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-7-%E2%80%9Cand-winner-%E2%80%A6%E2%80%9D-2006-12-22)
-*   [Episode 6 - "Game, Set, Match", Part II](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-6-%E2%80%9Cgame-set-match%E2%80%9D-part-ii-2006-12-08)
-*   [Episode 6 - "Game, Set, Match", Part I](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-6-%E2%80%9Cgame-set-match%E2%80%9D-part-i-2006-12-07)
-*   [Episode 5 - "Once More With Feeling", Part II](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-5-%E2%80%9Conce-more-feeling%E2%80%9D-part-ii-2006-12-01)
+*   [Episode 7 - "And the Winner Is..."](/en/articles/greatdesignersearch/2006/12-22-the-great-designer-search-episode-7-and-the-winner-is)
+*   [Episode 6 - "Game, Set, Match", Part II](/en/articles/greatdesignersearch/2006/12-08-the-great-designer-search-episode-6-game-set-match-part-ii)
+*   [Episode 6 - "Game, Set, Match", Part I](/en/articles/greatdesignersearch/2006/12-07-the-great-designer-search-episode-6-game-set-match-part-i)
+*   [Episode 5 - "Once More With Feeling", Part II](/en/articles/greatdesignersearch/2006/12-01-the-great-designer-search-episode-5-once-more-with-feeling-part-ii)
 *   [Episode 5 - "Once More With Feeling", Part I](/en/articles/greatdesignersearch/2006/11-30-the-great-designer-search-episode-5-once-more-with-feeling-part-i)
 *   [Episode 4 - "Silver & Gold", Part II](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-4-silver-gold-part-ii-2006-11-17-0)
 *   [Episode 4 - "Silver & Gold", Part I](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-4-silver-gold-part-i-2006-11-16-0)
 *   [Episode 3 - "Picture This"](/en/articles/greatdesignersearch/2006/11-10-the-great-designer-search-episode-3-picture-this)
-*   [Episode 2 - "Gimme Five"](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-2-%E2%80%93-%E2%80%9Cgimme-five%E2%80%9D-2006-11-02)
-*   [Episode 1 - "In the Beginning"](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/episode-1-%E2%80%93-beginning-2006-10-26)
+*   [Episode 2 - "Gimme Five"](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five)
+*   [Episode 1 - "In the Beginning"](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning)
 *   [Multiple Choice Test Answers](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366)
 *   [The Great Designer Search: The Test](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365)
 *   [The Great Designer Search Begins!](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355)

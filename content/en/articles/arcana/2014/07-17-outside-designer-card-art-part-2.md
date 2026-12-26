@@ -60,7 +60,7 @@ archive_source:
   sha256: 41d63e5f040ad0ab58431e015553486e98eb9592d3f355acda7e9b3320d4c3a3
 render_recovery: []
 ---
-A [couple weeks ago](https://web.archive.org/web/20140717000000/http://magic.wizards.com/en/articles/archive/outside-designer-card-art-part-1-2014-07-03) we explored some of the card art and descriptions for *Magic 2015*'s [outside-designer cards](/en/articles/uncategorised/2014/06-29-working-with-some-of-the-best-minds-in-gaming). We covered half last time, so let's take a look at the rest.
+A [couple weeks ago](/en/articles/arcana/2014/07-03-outside-designer-card-art-part-1) we explored some of the card art and descriptions for *Magic 2015*'s [outside-designer cards](/en/articles/uncategorised/2014/06-29-working-with-some-of-the-best-minds-in-gaming). We covered half last time, so let's take a look at the rest.
 
 So, without further ado...enjoy!
 

@@ -93,7 +93,7 @@ Here's what I'm going to do. I am going to pick a topic to design right now. Lit
 
 The first thing you have to do is get a top-down idea. I'm not going to spend a lot of time talking about how to get the idea as this column is much more about execution of design rather than idea generation. The easiest place to look for top-down ideas is in the world around you. Often in **Magic**, our top-down ideas come from the style guides or completed illustrations.
 
-To capture the experience I wanted—of walking through a top-down design—I felt it was important that I explored the idea as I was writing it. This meant that I needed an idea that I didn't have until I was writing this article. Since I needed it quickly, I decided to make use of my Twitter feed (which I used as my mailbag source [last week](https://web.archive.org/web/20090615000000/https://magic.wizards.com/en/articles/archive/tweet-talk-2009-06-08)). I started by posting the following tweet (a.k.a. message) on my Twitter account:
+To capture the experience I wanted—of walking through a top-down design—I felt it was important that I explored the idea as I was writing it. This meant that I needed an idea that I didn't have until I was writing this article. Since I needed it quickly, I decided to make use of my Twitter feed (which I used as my mailbag source [last week](/en/articles/makingmagic/2009/06-08-tweet-talk)). I started by posting the following tweet (a.k.a. message) on my Twitter account:
 
  
 

@@ -157,7 +157,7 @@ And should you successfully pilot one of those strategies - or something complet
 
 ### Amsterdam Party
 
-Next weekend marks the 10th anniversary of the first Grand Prix tournament in Amsterdam. Fittingly it will be celebrated with a [Grand Prix back where the whole circuit started](https://web.archive.org/web/20070302000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93amsterdam-2007-01-04). On top of that, the good people are throwing a party on Friday evening before the event. Here is the announcement I received in my email box this morning with the party details from events marketing manager Matthieu Poujade of the European office:
+Next weekend marks the 10th anniversary of the first Grand Prix tournament in Amsterdam. Fittingly it will be celebrated with a [Grand Prix back where the whole circuit started](/en/articles/feature/2007/01-04-grand-prixamsterdam). On top of that, the good people are throwing a party on Friday evening before the event. Here is the announcement I received in my email box this morning with the party details from events marketing manager Matthieu Poujade of the European office:
 
 **Party in Amsterdam!**
 

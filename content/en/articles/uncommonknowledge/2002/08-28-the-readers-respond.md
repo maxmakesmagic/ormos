@@ -85,7 +85,7 @@ I haven’t done bone fide reader mailbag column yet, and it seems like the time
 
 ### THE DRAFT BOX
 
-Dozens of people wrote in about the [Big Draft Box](https://web.archive.org/web/20020828000000/https://magic.wizards.com/en/articles/archive/big-draft-box-big-box-draft-2002-08-14). Some players are trying to make their own, others have variants already, and still more had questions about the box itself. The two most frequently asked questions were “How do you make packs?” and “How do you keep cards from being stolen?”
+Dozens of people wrote in about the [Big Draft Box](/en/articles/uncommonknowledge/2002/08-14-big-draft-box-big-box-draft). Some players are trying to make their own, others have variants already, and still more had questions about the box itself. The two most frequently asked questions were “How do you make packs?” and “How do you keep cards from being stolen?”
 
 To make packs, each player randomly (without looking) pulls forty-five cards from the box. We try not to pull clumps of cards, since fully drafted decks tend to be returned to the box in order. Imagine pulling thirty cards in a row only to find you’ve gotten fifteen white and green cards from a former white/green deck! After pulling the 45 cards, we make three packs apiece of fifteen cards each, and then proceed in normal booster draft fashion.
 
@@ -111,7 +111,7 @@ Many people have asked about my favorites. In no particular order:
 
 ### P.E.S.T.
 
-[P.E.S.T.](https://web.archive.org/web/20020828000000/https://magic.wizards.com/en/articles/archive/join-pest-2002-07-24) ("Please Exterminate Squirrel Tokens!") is alive and well. I save virtually every email I receive from readers, so all of the P.E.S.T. (and the handful of anti-P.E.S.T.) missives are safely tucked away on my hard drive. People sent me a lot of interesting reasons about their dislike for squirrels, and they fell under the following categories:
+[P.E.S.T.](/en/articles/uncommonknowledge/2002/07-24-join-p-e-s-t) ("Please Exterminate Squirrel Tokens!") is alive and well. I save virtually every email I receive from readers, so all of the P.E.S.T. (and the handful of anti-P.E.S.T.) missives are safely tucked away on my hard drive. People sent me a lot of interesting reasons about their dislike for squirrels, and they fell under the following categories:
 
 1.   They look so harmless, but then your opponent plays [Overrun](https://web.archive.org/web/20020828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) or [Coat of Arms](https://web.archive.org/web/20020828000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) and suddenly they are a sea of bloodthirsty rapscallions.
 2.   Individual squirrels are as large as certain [Mons's Goblin Raiders](https://web.archive.org/web/20020828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mons%2527s%2BGoblin%2BRaiders), [Merfolk of the Pearl Trident](https://web.archive.org/web/20020828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Merfolk%2Bof%2Bthe%2BPearl%2BTrident), and [Dwarven Trader](https://web.archive.org/web/20020828000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dwarven%2BTrader). There’s no way one fuzzy rodent should be able to bite a dwarf to death.

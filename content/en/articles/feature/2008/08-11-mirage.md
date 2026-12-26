@@ -113,7 +113,7 @@ Until now, Phasing, Flanking, and Enchant Worlds have been unknown online. And t
 
 ### *Mirage* Feature Articles
 
-*   ![](https://i.ormos.uk/cd/15/cd15b5740a85bdef83f684bebbb7135d18f4f8cb0c98bdd0d8931c19a62ed6ea.jpg)[**A Three-Year Mirage**](https://web.archive.org/web/20080811000000/https://magic.wizards.com/en/articles/archive/three-year-mirage-2003-04-18)
+*   ![](https://i.ormos.uk/cd/15/cd15b5740a85bdef83f684bebbb7135d18f4f8cb0c98bdd0d8931c19a62ed6ea.jpg)[**A Three-Year Mirage**](/en/articles/feature/2003/04-18-a-three-year-mirage)
     *by Bill Rose*
 
 ### Exclusive *Mirage* Desktop Images

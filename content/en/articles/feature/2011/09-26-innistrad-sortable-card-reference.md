@@ -63,8 +63,8 @@ render_recovery: []
 ---
 ![Innistrad](https://i.ormos.uk/ea/5d/ea5d9f1b0722b3a1f8af5b6998b801a59f2299404c18097b59695f2ba59d2d29.jpg)
 
-As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **DailyMTG.com**. Here is the sortable Card Reference for *Innistrad* and the complete Card Image Gallery for the entire set, in each of the ten languages it's been printed in [so far](https://web.archive.org/web/20110926000000/https://magic.wizards.com/en/articles/archive/magic-korean-2011-08-23)! Enjoy! 
+As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **DailyMTG.com**. Here is the sortable Card Reference for *Innistrad* and the complete Card Image Gallery for the entire set, in each of the ten languages it's been printed in [so far](/en/articles/arcana/2011/08-23-magic-in-korean-2)! Enjoy! 
 
-**[Launch the *Innistrad* Card Reference](https://web.archive.org/web/20110926000000/https://magic.wizards.com/en/articles/archive/innistrad-sortable-card-reference-2011-09-16)** 
+**[Launch the *Innistrad* Card Reference](/en/articles/feature/2011/09-16-innistrad-sortable-card-reference)** 
 
 **[Launch the *Innistrad* Card Image Gallery](https://web.archive.org/web/20110926000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig)**

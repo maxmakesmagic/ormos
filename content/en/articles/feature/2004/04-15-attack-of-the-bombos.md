@@ -186,7 +186,7 @@ Sometimes people submit ideas based on decks I've just posted. I'm not really su
 
 **Wrong!** I'm not sure which concept Roycroft doesn't grasp, but he's not grasping something.
 
-Here's a bombo Kurby Byruk sent me in response to my [Mycosynth Lattice-Neurok Transmuter- Furnace Dragon deck](https://web.archive.org/web/20040415000000/https://magic.wizards.com/en/articles/archive/head-trip-2004-02-19):
+Here's a bombo Kurby Byruk sent me in response to my [Mycosynth Lattice-Neurok Transmuter- Furnace Dragon deck](/en/articles/houseofcards/2004/02-19-head-trip):
 
 > In the [Mycosynth Lattice](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice)-[Neurok Transmuter](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Transmuter)-[Furnace Dragon](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon) deck, why not use [Retract](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retract) as well? Use the Transmuter ability on the Lattice to turn it blue, tap your lands for mana, play [Retract](https://web.archive.org/web/20040415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retract) to bounce your stuff except the blue Lattice, then play the Dragon to remove your opponent's permanents from the game. You have Dragon and Lattice in play and a full hand.
 

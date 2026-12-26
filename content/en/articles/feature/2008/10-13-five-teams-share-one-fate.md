@@ -106,7 +106,7 @@ One of the things I love about exalted is the surprising way it sometimes lets y
 
 **Kelly Digges**
 
-I wasn't on any of the *Shards of Alara* design teams, but I'm on the list of people who get "hole-filling" emails—a process Alexis Janson talked about in her article [*Shadowmoor* – The Hole Story](https://web.archive.org/web/20081013000000/https://magic.wizards.com/en/articles/archive/shadowmoor-%E2%80%93-hole-story-2008-05-12). Whenever I have the time, I reply to the hole-filling emails that the various development teams send out.
+I wasn't on any of the *Shards of Alara* design teams, but I'm on the list of people who get "hole-filling" emails—a process Alexis Janson talked about in her article [*Shadowmoor* – The Hole Story](/en/articles/feature/2008/05-12-shadowmoor-the-hole-story). Whenever I have the time, I reply to the hole-filling emails that the various development teams send out.
 
 I replied to several hole-filling calls for *Shards of Alara*, then called "Rock." I’d never successfully filled a hole before, and most of my hole-filling emails didn’t change that. One of them, for some reason, was not only fruitful but bountiful, netting me no fewer than three cards added to the file. Unlike most hole-fills, these were just simple utility commons and uncommons rather than splashy rares.
 

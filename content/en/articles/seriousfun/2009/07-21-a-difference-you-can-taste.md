@@ -220,7 +220,7 @@ That story, of a brave Homunculus token that survived an astonishing two upkeeps
 
 ### Tastes Like Flavor
 
-**Magic** cards, thankfully, aren't just flavorless collections of game statistics. That game would be fun, but it wouldn't be **Magic**. From the art to the flavor text, from [quiet hints at the storyline](https://web.archive.org/web/20090721000000/https://magic.wizards.com/en/articles/archive/about-fifth-ultimatum-2009-02-03) to [a guy getting hit in the head with a fish tied to a rock](https://web.archive.org/web/20090721000000/https://magic.wizards.com/en/articles/archive/look-out-fish-2008-12-22), from the unfolding conflicts of worlds and planeswalkers to the adventures of a hapless homunculus, **Magic** flavor tells the fantasy-minded among us what, exactly, these pieces of cardstock actually *do* when we sling them.
+**Magic** cards, thankfully, aren't just flavorless collections of game statistics. That game would be fun, but it wouldn't be **Magic**. From the art to the flavor text, from [quiet hints at the storyline](/en/articles/arcana/2009/02-03-about-that-fifth-ultimatum) to [a guy getting hit in the head with a fish tied to a rock](/en/articles/arcana/2008/12-22-look-out-a-fish), from the unfolding conflicts of worlds and planeswalkers to the adventures of a hapless homunculus, **Magic** flavor tells the fantasy-minded among us what, exactly, these pieces of cardstock actually *do* when we sling them.
 
 ![](https://i.ormos.uk/3e/9f/3e9fe72a2e728f822c09902fbc408ab38d708c35ae844a516c9490d95296e7e4.jpg)  
 

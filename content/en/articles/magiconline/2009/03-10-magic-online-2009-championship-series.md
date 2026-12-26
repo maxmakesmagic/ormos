@@ -205,7 +205,7 @@ PRIZE SUPPORT: Prizes paid as follows:
 
 All who participate in the 2009 Magic Online Championship will get one complete set of any previously released Magic Online set or expansion of their choice. The first and second place finisher will also get an additional premium foil complete set of any previously released Magic Online set or expansion of their choice
 
-Players must have a signed waiver and consent form to compete in the 2009 Magic Online Championship. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20090310000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite.
+Players must have a signed waiver and consent form to compete in the 2009 Magic Online Championship. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite.
 
 **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 

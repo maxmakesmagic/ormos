@@ -159,7 +159,7 @@ Back to the ampersand. It was always my intention that the cards would be referr
 
 ### [Barrin's Unmaking](https://web.archive.org/web/20050808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrin%27s+Unmaking)
 
-Oddly enough, this card started life in *Unglued II*. You see, *Unglued II* had a color matters theme too. (I know, not all that wacky, but remember there were [anthropomorphic vegetables](https://web.archive.org/web/20050808000000/https://magic.wizards.com/en/articles/archive/unglued-2-veggie-creatures-2004-11-09), with poison no less.) 
+Oddly enough, this card started life in *Unglued II*. You see, *Unglued II* had a color matters theme too. (I know, not all that wacky, but remember there were [anthropomorphic vegetables](/en/articles/arcana/2004/11-09-unglued-2-veggie-creatures), with poison no less.) 
 
 ### [Blind Seer](https://web.archive.org/web/20050808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blind+Seer)
 

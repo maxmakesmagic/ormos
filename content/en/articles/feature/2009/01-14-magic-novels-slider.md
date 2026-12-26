@@ -63,15 +63,15 @@ render_recovery: []
 ---
 mtgrelaunch/slider/test\_region
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/books_16.jpg)](https://web.archive.org/web/20090114000000/https://magic.wizards.com/en/articles/archive/quest-karn-2011-04-20) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/books_16.jpg)](/en/articles/feature/2011/04-20-the-quest-for-karn-2) 
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/books_14.jpg)](https://web.archive.org/web/20090114000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/testofmetal) 
 
-[![](https://i.ormos.uk/29/c5/29c5a682e5e2837272f419bcf8aa715808ff8061d3290fcce24f6f512f770fad.jpg)](https://web.archive.org/web/20090114000000/https://magic.wizards.com/en/articles/archive/zendikar-2010-04-13) 
+[![](https://i.ormos.uk/29/c5/29c5a682e5e2837272f419bcf8aa715808ff8061d3290fcce24f6f512f770fad.jpg)](/en/articles/feature/2010/04-13-zendikar) 
 
 [![](https://i.ormos.uk/91/a3/91a3a8534ad7660854c36ae77dee874e34284b0ac95aa25434018fc61f5522e4.jpg)](https://web.archive.org/web/20090114000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/purifyingfire) 
 
-[![](https://i.ormos.uk/75/bf/75bfe9d787f6650f4efa95fbe422e9bfff0ffb6992eb6e17b089f1230ab8e6a9.jpg)](https://web.archive.org/web/20090114000000/https://magic.wizards.com/en/articles/archive/alara-unbroken-2009-06-03) 
+[![](https://i.ormos.uk/75/bf/75bfe9d787f6650f4efa95fbe422e9bfff0ffb6992eb6e17b089f1230ab8e6a9.jpg)](/en/articles/feature/2009/06-03-alara-unbroken) 
 
 [![](https://i.ormos.uk/09/1d/091d8e5440d9665b0f59d80d68db98bab2502e9e2c32e07c0c7352c24a036591.jpg)](/en/articles/feature/2009/09-03-artifacts-cycle-ii) 
 

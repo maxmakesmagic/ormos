@@ -67,4 +67,4 @@ As you can see in the art detail below, Christopher Moeller painted orochi faces
 
 ![Patron of the Orochi by Christopher Moeller](https://i.ormos.uk/e8/27/e827e579e6442e63764d26a6ccd6901e8c752991adea5e3716c5308017824fd4.jpg)
 
-The illustrations of the other Patrons, as you'll see when *Betrayers* releases, have this same feature. Check out the [wallpaper](https://web.archive.org/web/20050117000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-patron-akki-2005-01-14) of Patron of the Akki for a nice closeup of the bony-shouldered akki integrated into the red Patron's back.
+The illustrations of the other Patrons, as you'll see when *Betrayers* releases, have this same feature. Check out the [wallpaper](/en/articles/feature/2005/01-14-wallpaper-of-the-week-patron-of-the-akki) of Patron of the Akki for a nice closeup of the bony-shouldered akki integrated into the red Patron's back.

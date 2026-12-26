@@ -119,7 +119,7 @@ Mark Rosewater has already said a lot about the return of exalted, so if you're 
 
 <table>&#10;	<tbody>&#10;		<tr>&#10;			<td><img src="https://i.ormos.uk/b1/c6/b1c6c3926055a21a607d9ee65140a2f25ebeb9eb1dbc481b657c16efb2de34e9.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/87/d6/87d619a5e606b1208bda2825ca0714d54a139af55bfa82a0c7b3258bfc9e89b8.jpg"></td>&#10;		</tr>&#10;	</tbody>&#10;</table>
 
-Oh wait, and for ***Magic** 2013*, there's also a sixth Planeswalker. Just in case you didn't notice the tell-tale horns on all the beautiful [M13 packaging](https://web.archive.org/web/20120702000000/https://magic.wizards.com/en/articles/archive/magic-2013-packaging-2012-06-19), here's a hint: it's Nicol Bolas. (That was a great hint, huh?)
+Oh wait, and for ***Magic** 2013*, there's also a sixth Planeswalker. Just in case you didn't notice the tell-tale horns on all the beautiful [M13 packaging](/en/articles/arcana/2012/06-19-magic-2013-packaging), here's a hint: it's Nicol Bolas. (That was a great hint, huh?)
 
 ![](https://i.ormos.uk/40/f2/40f22dc7908489ad7616b317ac45caaa56d4aa15ccf4d378491b11a47e142da4.jpg)
 
@@ -139,7 +139,7 @@ To help you with some of your two-color combinations, ***Magic** 2013* brings ba
 
 **Two-Headed Giant Sealed Deck:** This is similar to regular Sealed Deck except you and a friend (or a friendly stranger!) open a total of eight booster packs and use those eight to build two forty-card decks. If this sounds exciting to you, make sure to [check with your local store](https://web.archive.org/web/20120702000000/http://locator.wizards.com/) to find out if they're doing it.
 
-**Open Dueling:** Some venues will also run side events using [Intro Packs](https://web.archive.org/web/20120702000000/https://magic.wizards.com/en/articles/archive/magic-2013-packaging-2012-06-19). In Open Dueling, each participant (who can also be a competitor in the tournament's main event between rounds) gets an Intro Pack (each coming with two booster packs) and uses it to duel. This is a great opportunity to teach someone this great game we all love without scaring them away with a full-blown, multi-hour tournament.
+**Open Dueling:** Some venues will also run side events using [Intro Packs](/en/articles/arcana/2012/06-19-magic-2013-packaging). In Open Dueling, each participant (who can also be a competitor in the tournament's main event between rounds) gets an Intro Pack (each coming with two booster packs) and uses it to duel. This is a great opportunity to teach someone this great game we all love without scaring them away with a full-blown, multi-hour tournament.
 
 ### Enjoying the Event
 

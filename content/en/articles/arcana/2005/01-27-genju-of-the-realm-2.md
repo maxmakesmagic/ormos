@@ -74,6 +74,6 @@ The *Betrayers* [Genju](https://web.archive.org/web/20050127000000/http://gather
 
 The kami has plains spread across his right elbow, a boggy swamp on his left, mountains on his shoulders, a forest glade growing out of his head and a waterfall (representative of the Great Waterfall pictured on [Island1](https://web.archive.org/web/20050127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island1)) flowing out of his mouth.
 
-(The floating masks near him are the [energy objects](https://web.archive.org/web/20050127000000/https://magic.wizards.com/en/articles/archive/kami-energy-objects-2004-09-07) that indicate his kami nature.)
+(The floating masks near him are the [energy objects](/en/articles/arcana/2004/09-07-kami-energy-objects) that indicate his kami nature.)
 
 [Genju of the Realm](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Realm) is the only one of the genju that doesn't have to enchant a particular land type. It's also the only legendary one. It's *also* the first multicolor "gold" card printed in **Magic**'s new card frame. So be sure to point out those factoids to your opponent, as you beat him down with an 8/12 trampling [Crosis's Catacombs](https://web.archive.org/web/20050127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%27s+Catacombs) during a game of [Prismatic](https://web.archive.org/web/20050127000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=prismatic)!

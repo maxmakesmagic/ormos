@@ -107,7 +107,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Welcome to week two of *Dark Ascension* previews. Last week, [I introduced my design team](https://web.archive.org/web/20120116000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-1-2012-01-09) and talked about what exactly a small second set has to do in its design to follow up the large first set of a block. I then talked a bit about what we were doing with the many mechanical themes from *Innistrad*. Today, I am going to focus a little more on what new things were added to *Dark Ascension* and explain how I figured out what the set was about. Interestingly, I believe I got it a bit wrong the first time out. For those of you who are trying to avoid seeing spoilers, note that not only am I showing off a new preview card today, but I will also be showing quite a few cards previously spoiled in other places. I suggest coming back after the prerelease to read today's column if you want to avoid spoilers.
+Welcome to week two of *Dark Ascension* previews. Last week, [I introduced my design team](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1) and talked about what exactly a small second set has to do in its design to follow up the large first set of a block. I then talked a bit about what we were doing with the many mechanical themes from *Innistrad*. Today, I am going to focus a little more on what new things were added to *Dark Ascension* and explain how I figured out what the set was about. Interestingly, I believe I got it a bit wrong the first time out. For those of you who are trying to avoid seeing spoilers, note that not only am I showing off a new preview card today, but I will also be showing quite a few cards previously spoiled in other places. I suggest coming back after the prerelease to read today's column if you want to avoid spoilers.
 
 ### In Trouble
 
@@ -117,7 +117,7 @@ Let's recap where we were in the design (now with actual cards—what a differen
 
 More werewolves.
 
-(This card, by the way, was the Librarian card I talked about in [Part 1](https://web.archive.org/web/20120116000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-1-2012-01-09).)
+(This card, by the way, was the Librarian card I talked about in [Part 1](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1).)
 
 More vampires.
 
@@ -231,7 +231,7 @@ Tom said he was worried we were focusing on what was weak about the set instead 
 
 I spent a few days thinking about what we needed to do and realized the first step was to find a keyword mechanic we could use to play up the monsters. They were getting more vicious and scarier. I needed a creature keyword that stressed this. The solution came from a place I never suspected it: my wife, Lora.
 
-For those unfamiliar with my courtship of my wife (you can read about our wedding [here](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) and [here](https://web.archive.org/web/20120116000000/https://magic.wizards.com/en/articles/archive/cosmic-encounter-part-ii-2008-10-27)), we met at Wizards. Because she worked at the company, she learned how to play **Magic,** and very early in our relationship we used to regularly play **Magic** with special beginner-friendly decks I had built for us. Lora hasn't played **Magic** in many years, but having once played she understands the basics.
+For those unfamiliar with my courtship of my wife (you can read about our wedding [here](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) and [here](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii)), we met at Wizards. Because she worked at the company, she learned how to play **Magic,** and very early in our relationship we used to regularly play **Magic** with special beginner-friendly decks I had built for us. Lora hasn't played **Magic** in many years, but having once played she understands the basics.
 
 The reason I bring this all up is that often when I need to work something through I'll talk with her. The fact that she doesn't know any of the details allows her to ask very basic but key questions that I need to answer. Here's the conversation (with some poetic license) that led to the creation of *Dark Ascension*'s monster mechanic:
 

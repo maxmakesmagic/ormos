@@ -101,7 +101,7 @@ You must be registered in order to vote (and you can register **here**). Vote **
 
 ### The Flavor Text
 
-Mr. Babycakes has a lot of rules text. A lot. This means there isn’t a lot of space for flavor text. In fact, there’s but a single line available. That means Mr. Babycakes’ flavor text has to be short and sweet. The maximum length is forty characters (and yes, that counts everything – spaces, punctuation, everything). For more flavor text tips, check out Rei Nakazawa's "[Adding a Little Flavor](https://web.archive.org/web/20020912000000/https://magic.wizards.com/en/articles/archive/tales-beyond-veil-2005-06-13)" article.
+Mr. Babycakes has a lot of rules text. A lot. This means there isn’t a lot of space for flavor text. In fact, there’s but a single line available. That means Mr. Babycakes’ flavor text has to be short and sweet. The maximum length is forty characters (and yes, that counts everything – spaces, punctuation, everything). For more flavor text tips, check out Rei Nakazawa's "[Adding a Little Flavor](/en/articles/feature/2005/06-13-tales-from-beyond-the-veil)" article.
 
 To speed the process, we are restricting players to one entry each. Submit your flavor text **[here](https://web.archive.org/web/20020912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=ymtc_step22)**. Deadline for the flavor text submission is midnight, Sunday, September 22nd.
 

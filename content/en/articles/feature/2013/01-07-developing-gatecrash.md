@@ -83,7 +83,7 @@ Resident cloning expert. I've been immersing myself in development, becoming the
 
 **Mark Globus** 
 
-All-around awesome guy. And did I mention? My boss. Mark is a senior producer for **Magic** and has been around since the first [Great Designer Search](https://web.archive.org/web/20130107000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31). Mark led ***Magic** 2012* design and also led development of **Magic**: The Gathering Commander. He fills in as we need him and appears on one or two design or development teams each year. Mark brought wisdom to what was a relatively fresh development team and challenged us on the big picture items. 
+All-around awesome guy. And did I mention? My boss. Mark is a senior producer for **Magic** and has been around since the first [Great Designer Search](/en/articles/greatdesignersearch/2006/10-31-the-great-designer-search). Mark led ***Magic** 2012* design and also led development of **Magic**: The Gathering Commander. He fills in as we need him and appears on one or two design or development teams each year. Mark brought wisdom to what was a relatively fresh development team and challenged us on the big picture items. 
 
 **Zac Hill** 
 

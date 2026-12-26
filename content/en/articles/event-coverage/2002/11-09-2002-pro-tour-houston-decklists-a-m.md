@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-[Part 2](https://web.archive.org/web/20021109000000/http://magic.wizards.com/en/articles/archive/2002-pro-tour-houston-decklists-m-2002-11-09)
+[Part 2](/en/events/2002/pthou02/2002-pro-tour-houston-decklists-n-z)
 
  
 

@@ -82,7 +82,7 @@ For each of the prizes listed above, not only does the player win the prize, the
 *   [Complete Rules of the WPN Championship–San Juan Tournament](https://web.archive.org/web/20100322000000/http://magic.wizards.com/de/node/641491)
 *   [WPN Championship Invitiation List](https://web.archive.org/web/20100322000000/http://magic.wizards.com/en/articles/archive/wpn-championship%E2%80%93san-juan-invitation-list-2010-05-20)
 *   [WPN Championship–San Juan Qualifier tournament Fact Sheet and Locations](https://web.archive.org/web/20100322000000/http://magic.wizards.com/de/node/641481)
-*   [Complete schedule of Public Events at Pro Tour–San Juan 2010](https://web.archive.org/web/20100322000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-juan-public-event-information-2010-03-30)
+*   [Complete schedule of Public Events at Pro Tour–San Juan 2010](/en/articles/feature/2010/03-30-pro-toursan-juan-public-event-information)
 
 ### WPN Championship–San Juan
 

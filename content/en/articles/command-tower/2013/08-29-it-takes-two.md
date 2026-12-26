@@ -88,7 +88,7 @@ The idea of the combo is as old as **Magic** itself:
 *   [Dark Ritual](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) + [Hypnotic Specter](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypnotic+Specter)
 *   [Black Lotus](https://web.archive.org/web/20130829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) + Everything
 
-While combinations of cards aren't limited to just two—there's some [truly convoluted chains out there](https://web.archive.org/web/20130829000000/http://magic.wizards.com/en/articles/archive/magic-puzzling-duels-style-2009-07-02) that would make Rube Goldberg proud—the most essential version is; taking two cards that work in harmony to dominate a situation is the poster child for deck synergy: A plus B equals *cool*. 
+While combinations of cards aren't limited to just two—there's some [truly convoluted chains out there](/en/articles/feature/2009/07-02-magic-the-puzzling-duels-style) that would make Rube Goldberg proud—the most essential version is; taking two cards that work in harmony to dominate a situation is the poster child for deck synergy: A plus B equals *cool*. 
 
 And when I asked you for your favorite two-card contraptions you answered in droves. Of course, not all combos are born alike, and your answers showed the range of what combos really mean. If you want to supercharge your Commander decks with the biggest and best in the game, you'll find plenty of fodder to use today.
 
@@ -407,4 +407,4 @@ As for the week *after*, you can guess wildly from this week's feedback prompt: 
 *   One paragraph explanation for all the picks
 *   Name and email required (non-personal information to be used in column)
 
-See you knee-deep in *Theros* action next week! And if you're ready for more, keep your eyes open on Twitter throughout this weekend. If [previous years are any indication](https://web.archive.org/web/20130829000000/http://magic.wizards.com/en/articles/archive/pax-prime-2012-2012-09-06), there will be plenty of details from *Theros* courtesy of [PAX and the exclusive party Saturday night](https://web.archive.org/web/20130829000000/http://magic.wizards.com/en/articles/archive/pax-prime-schedule-and-information-2013-08-20). I know I'm excited to see what comes next!
+See you knee-deep in *Theros* action next week! And if you're ready for more, keep your eyes open on Twitter throughout this weekend. If [previous years are any indication](/en/articles/arcana/2012/09-06-pax-prime-2012), there will be plenty of details from *Theros* courtesy of [PAX and the exclusive party Saturday night](/en/articles/arcana/2013/08-20-pax-prime-schedule-and-information). I know I'm excited to see what comes next!

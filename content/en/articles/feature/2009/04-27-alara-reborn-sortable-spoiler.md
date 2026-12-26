@@ -65,7 +65,7 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Alara Reborn* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
 
-**[Launch the *Alara Reborn* card list](https://web.archive.org/web/20090427000000/https://magic.wizards.com/en/articles/archive/alara-reborn-sortable-spoiler-2009-04-20)** 
+**[Launch the *Alara Reborn* card list](/en/articles/feature/2009/04-20-alara-reborn-sortable-spoiler)** 
 
 **[Launch the *Alara Reborn* Visual Spoiler](https://web.archive.org/web/20090427000000/https://magic.wizards.com/en/node/641856)** 
 

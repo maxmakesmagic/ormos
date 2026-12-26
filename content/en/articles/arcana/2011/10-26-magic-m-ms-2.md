@@ -71,6 +71,6 @@ That's a bag of official Friday Night **Magic** M&Ms. And they come in **Magic**
 
 ![](https://i.ormos.uk/44/72/447257fe2ec9a6c636238b62205490d4246ff06d31520fd4b0dc171bfc58cff3.jpg)
 
-The other side is actually more interesting, because that's the side with the [symbol of Avacyn](https://web.archive.org/web/20111026000000/https://magic.wizards.com/en/articles/archive/symbol-avacyn-2011-09-29).
+The other side is actually more interesting, because that's the side with the [symbol of Avacyn](/en/articles/arcana/2011/09-29-the-symbol-of-avacyn).
 
 ![](https://i.ormos.uk/ae/42/ae422f0671ac55662c04df21882c6c30f091dfa33750de2104e5cd8e661e77f3.jpg)

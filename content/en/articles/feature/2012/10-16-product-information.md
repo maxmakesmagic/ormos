@@ -77,7 +77,7 @@ render_recovery: []
 
 **[*Gatecrash* Mechanics](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/node/682096)**
 
-**[Complete *Gatecrash* Credits](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/articles/archive/gatecrash-credits-2012-10-18)**
+**[Complete *Gatecrash* Credits](/en/articles/feature/2012/10-18-gatecrash-credits)**
 
 *   [*Gatecrash* FAQ](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/node/634111) (or download [as DOC](https://web.archive.org/web/20121016000000/http://media.wizards.com/images/magic/tcg/products/gtc/EN_MTGGTC_FAQ.doc))
 

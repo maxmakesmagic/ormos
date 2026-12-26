@@ -307,7 +307,7 @@ Obviously is was blocking a white creature, so we changed it so it couldn’t bl
 
 ![Teferi's Isle](https://i.ormos.uk/78/35/7835061bc19b9c3c8254369dbdbae3913e86eba1be2bc4cdc0e1ad031c13f70b.jpg)
 
-– The story of this card is explained well in a [Magic Arcana](https://web.archive.org/web/20030414000000/https://magic.wizards.com/en/articles/archive/moons-mirrodin-2003-09-11).
+– The story of this card is explained well in a [Magic Arcana](/en/articles/arcana/2003/09-11-moons-of-mirrodin).
 
 <table><tbody><tr><td><br><i>Tee hee!</i></td></tr></tbody></table>
 

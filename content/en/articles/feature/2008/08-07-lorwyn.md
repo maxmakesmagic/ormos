@@ -127,16 +127,16 @@ In *Lorwyn*, creature type matters more than ever before. Mischievous Boggarts, 
 
 *   [Planeswalker rules](https://web.archive.org/web/20080512024005/http://www.wizards.com/default.asp?x=magic/rules/planeswalkers)
 *   [Arcana announcing *Lorwyn*](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1256)
-*   [Arcana revealing *Lorwyn* logo and symbol](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-logo-and-expansion-symbol-2007-06-05)
-*   [Arcana revealing *Lorwyn* packaging](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-booster-packaging-2007-08-14)
+*   [Arcana revealing *Lorwyn* logo and symbol](/en/articles/arcana/2007/06-05-lorwyn-logo-and-expansion-symbol-2)
+*   [Arcana revealing *Lorwyn* packaging](/en/articles/arcana/2007/08-14-lorwyn-booster-packaging)
 *   [Arcana revealing *Lorwyn* basic land previews from the *Tenth Edition* Starter Game](/en/articles/arcana/2007/08-07-tenth-editions-preview-of-lorwyn-2)
 *   [Arcana revealing *Lorwyn* theme deck packaging](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-theme-decks-2007-08-21)
 *   [*Lorwyn* Fat Pack contents](/en/articles/arcana/2007/09-04-lorwyn-fat-pack)
 *   [*Lorwyn* tribe posters 1](/en/articles/arcana/2007/09-05-lorwyn-tribe-posters-1-2)
 *   [*Lorwyn* crossword](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-preview-crossword-2007-09-19)
 *   [*Lorwyn* art feature article by Jeremy Jarvis](/en/articles/feature/2007/09-17-lorwyn-the-human-shaped-hole)
-*   [Arcana revealing *Lorwyn* prerelease promo card](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-prerelease-card-2007-09-26)
-*   [*Lorwyn* Oracle Update](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/lorwyn-update-bulletin-2007-09-26)
+*   [Arcana revealing *Lorwyn* prerelease promo card](/en/articles/arcana/2007/09-26-lorwyn-prerelease-card-2)
+*   [*Lorwyn* Oracle Update](/en/articles/feature/2007/09-26-lorwyn-update-bulletin)
 
 ### Card Preview Articles
 

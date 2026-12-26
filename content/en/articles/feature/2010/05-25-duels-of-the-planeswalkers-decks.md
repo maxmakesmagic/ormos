@@ -67,7 +67,7 @@ render_recovery:
 *   [![Eyes of Shadow â€“ The Liliana Vess Deck](https://i.ormos.uk/ac/a7/aca726b22d8cf12415bfb145e9abd303da647268392cd3328ee56659df72bf1e.jpg)Eyes of Shadow](#deck5)
 
 [![](https://i.ormos.uk/f8/9c/f89c90ba37e9adcb9a48f345ab1cbab95611fd342314443d49e3e5382136019a.jpg)  
- (Back to Product Page)](http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+ (Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)
 
 ### Hands of Flame – The Chandra Nalaar Deck
 
@@ -144,7 +144,7 @@ Some of your creatures, like [Prodigal Pyromancer](https://web.archive.org/web/2
 
  
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20100525000000/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)
 
 ### Teeth of the Predator – the Garruk Wildspeaker Deck
 
@@ -221,7 +221,7 @@ If the sheer size of your forces isn't enough to overwhelm your opponent, take y
 
  
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20100525000000/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)
 
 ### Thoughts of the Wind – The Jace Beleren Deck
 
@@ -296,7 +296,7 @@ What really distinguishes this deck from its rivals are its twin defensive strat
 
  
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20100525000000/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)
 
 ### Ears of the Elves – The Nissa Revane Deck
 
@@ -375,7 +375,7 @@ Eliminate key opposing creatures with [Eyeblight's Ending](https://web.archive.o
 
  
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20100525000000/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)
 
 ### Eyes of Shadow – The Liliana Vess Deck
 
@@ -449,4 +449,4 @@ Your creatures take advantage of three powerful abilities: flying, fear, and reg
 
  
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20100525000000/http://magic.wizards.com/en/articles/archive/duels-planeswalkers-decks-2010-05-25)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2010/05-25-duels-of-the-planeswalkers-decks-2)

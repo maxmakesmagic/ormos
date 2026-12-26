@@ -593,7 +593,7 @@ If you have nay doubts about Greg's rogue credentials, let me leave you with thi
 
 ### Paging Mr. Finkel
 
-Last week in my interview with Jon Finkel, he expressed little desire to travel for Constructed Grand Prix tournaments but did say he would be motivated to play in Limited GPs if there were any. Ask, Mr. Finkel, and ye shall receive. The Grand Prix schedule has been updated and there are multiple Limited events this summer—Brussels, Indianapolis, and Madrid. These events will feed the Constructed Pro Tour in Berlin, with Indianapolis and Madrid part of the Grand Prix Summer Series. For the most up-to-date Grand Prix schedule, [click here](https://web.archive.org/web/20080229000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93amsterdam-2007-01-04). 
+Last week in my interview with Jon Finkel, he expressed little desire to travel for Constructed Grand Prix tournaments but did say he would be motivated to play in Limited GPs if there were any. Ask, Mr. Finkel, and ye shall receive. The Grand Prix schedule has been updated and there are multiple Limited events this summer—Brussels, Indianapolis, and Madrid. These events will feed the Constructed Pro Tour in Berlin, with Indianapolis and Madrid part of the Grand Prix Summer Series. For the most up-to-date Grand Prix schedule, [click here](/en/articles/feature/2007/01-04-grand-prixamsterdam). 
 
 ### One More Shot at Tormod's Crypt
 

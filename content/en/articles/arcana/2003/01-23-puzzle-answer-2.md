@@ -53,7 +53,7 @@ archive_source:
   sha256: 06e9543749fcc61be51d57a4152a1baa0884b1d260ff633c9d71be3870d1904e
 render_recovery: []
 ---
-As expected, there were multiple answers to [Tuesday's puzzle](https://web.archive.org/web/20030123000000/https://magic.wizards.com/en/articles/archive/magic-puzzle-2003-01-21). Some are a little crazier than others. All of the solutions begin with:
+As expected, there were multiple answers to [Tuesday's puzzle](/en/articles/arcana/2003/01-21-magic-puzzle). Some are a little crazier than others. All of the solutions begin with:
 
 1.  Tap [Brushland](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brushland) and two other painlands for ![4 generic mana](/assets/mana/colorless4.svg)![Green mana](/assets/mana/green.svg)![Green mana](/assets/mana/green.svg).
 

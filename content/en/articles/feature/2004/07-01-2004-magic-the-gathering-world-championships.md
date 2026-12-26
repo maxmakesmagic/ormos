@@ -86,4 +86,4 @@ To learn more about the discounts available to you, or to book your reservation,
 **[Worlds San Francisco](/en/articles/feature/2007/11-20-2007-magic-world-championships-artists): September 1st – 5th, 2004**
 
 **For more information on the Pro Tour Season and Worlds,**  
- **visit [http://www.wizards.com/default.asp?x=protour](https://web.archive.org/web/20040701000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)**
+ **visit [http://www.wizards.com/default.asp?x=protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)**

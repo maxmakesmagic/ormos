@@ -63,7 +63,7 @@ render_recovery: []
 ---
 *Happy holidays! This Arcana originally ran on October 7, 2004. Magicthegathering.com will return with new content on January 4th, 2005.*
 
-From the [Kamigawa Glossary](https://web.archive.org/web/20041231000000/https://magic.wizards.com/en/articles/archive/kamigawa-glossary-part-1-2004-09-14):
+From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1):
 
 > **soratami** (soh-rah-TAH-mee) “Skyfolk.” Kamigawa's race of aristocratic cloud-dwellers.
 

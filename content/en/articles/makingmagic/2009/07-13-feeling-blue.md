@@ -85,7 +85,7 @@ archive_source:
   sha256: 031ec827d0620adea4f5f47495114a5fcb8aa0b8723a96bda5acbd89b8725eef
 render_recovery: []
 ---
-Last week I talked about [the process](https://web.archive.org/web/20090713000000/https://magic.wizards.com/en/articles/archive/drop-and-give-me-2010-2009-07-06) we used to assemble the commons and uncommons for **Magic 2010**. This week I've decided to give you an inside look at exactly how one of those meetings went. The meeting in question was the one about blue. Why blue? That's the one I was able to track down all the notes for (thanks to Aaron Forsythe). To keep my word count at a level that doesn't cause my editor Kelly to claw my eyes out, I've decided to just focus on common blue. I've gotten a lot of feedback that many of you like the down-and-dirty, behind-the-scenes articles, so if you're one of those people, this column's for you.
+Last week I talked about [the process](/en/articles/feature/2009/07-06-drop-and-give-me-2010) we used to assemble the commons and uncommons for **Magic 2010**. This week I've decided to give you an inside look at exactly how one of those meetings went. The meeting in question was the one about blue. Why blue? That's the one I was able to track down all the notes for (thanks to Aaron Forsythe). To keep my word count at a level that doesn't cause my editor Kelly to claw my eyes out, I've decided to just focus on common blue. I've gotten a lot of feedback that many of you like the down-and-dirty, behind-the-scenes articles, so if you're one of those people, this column's for you.
 
 ![](https://i.ormos.uk/5c/8c/5c8c8417955a285231d05ee845c73385050124af10415251a4758b7ffa65e419.jpg)
 

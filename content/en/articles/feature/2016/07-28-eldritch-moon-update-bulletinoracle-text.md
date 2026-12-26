@@ -241,5 +241,5 @@ Enchant creature
 * * *
 
 [Introduction](/en/articles/feature/2016/07-28-eldritch-moon-update-bulletin)  
-[Comprehensive Rules Changes](https://web.archive.org/web/20160728000000/http://magic.wizards.com/en/articles/archive/eldritch-moon-update-bulletin-comprehensive-rules-changes-2016-07-28)  
+[Comprehensive Rules Changes](/en/articles/feature/2016/07-28-eldritch-moon-update-bulletincomprehensive-rules-changes)  
  Oracle Changes

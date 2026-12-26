@@ -79,7 +79,7 @@ archive_source:
   sha256: 17212204c045400b1829e81ea6435beefb0d25d093e1d914573513f6c4275867
 render_recovery: []
 ---
-Remember yesterday, when we [announced From the Vault: Exiled](https://web.archive.org/web/20090319000000/https://magic.wizards.com/en/articles/archive/announcing-vault-exiled-2009-03-18)? Well, it occurred to us that you might not know all 126 cards that have ever been banned right off the top of your head. And we're *very ashamed of you.*
+Remember yesterday, when we [announced From the Vault: Exiled](/en/articles/arcana/2009/03-18-announcing-from-the-vault-exiled-2)? Well, it occurred to us that you might not know all 126 cards that have ever been banned right off the top of your head. And we're *very ashamed of you.*
 
 Sorry about that. Normally, we try not to judge you. Not to your face, anyway. The point is: this is the complete list of cards that have been banned in any format, not counting cards that have only been banned in **Magic Online**-specific formats. And this doesn't incorporate any cards that might be banned when we announce the March 20 Banned and Restricted List update tomorrow. Oh, and there's one more thing: the cards in italics are the ones that are on the [Reserved List](https://web.archive.org/web/20090319000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/products/reprintpolicy), which means they’re *not* in *From the Vault: Exiled*.
 

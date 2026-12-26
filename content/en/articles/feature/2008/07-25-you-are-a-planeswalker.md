@@ -107,8 +107,8 @@ After the Planeswalker spark ignites, one has the power to dedicate one’s life
 *   [Ral Zarek](https://web.archive.org/web/20080725000000/http://archive.wizards.com/Magic/Multiverse/Planeswalkers.aspx?x=mtg/multiverse/Planeswalkers/ralzarek), Ral Zarek, the daring and unpredictable lightning mage of Ravnica's Izzet guild.
 
 *   [Feature Article: You Are a Planeswalker](https://web.archive.org/web/20080725000000/http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/Planeswalkers/week1)
-*   [Column: Planeswalkers and the Written Word](https://web.archive.org/web/20080725000000/https://magic.wizards.com/en/articles/archive/planeswalkers-and-written-page-2008-06-04)
-*   [Feature Article: The Era of the Planeswalker](https://web.archive.org/web/20080725000000/https://magic.wizards.com/en/articles/archive/era-planeswalker-2007-12-24)
+*   [Column: Planeswalkers and the Written Word](/en/articles/feature/2008/06-04-planeswalkers-and-the-written-page)
+*   [Feature Article: The Era of the Planeswalker](/en/articles/feature/2007/12-24-the-era-of-the-planeswalker)
 *    
 
 [![](https://i.ormos.uk/18/79/1879b9396ce3fc3a1cb0db148fc070fbfac87d0e0d5b1f78b0d8b3f0d93d523a.jpg)](https://web.archive.org/web/20080725000000/http://archive.wizards.com/Planeswalkers.aspx?x=mtg/multiverse/webcomics/main "")

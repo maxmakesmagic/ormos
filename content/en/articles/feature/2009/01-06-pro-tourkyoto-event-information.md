@@ -93,7 +93,7 @@ There will be a whole lot more than a $230,000 tournament taking place! **Magic*
 Pro Tour–Kyoto is a Standard/Booster Draft format event that runs February 27-March 1, 2009. The Last-Chance Qualifier will be held Thursday, February 26, at Asny Kyoto starting at 11 a.m. The format for the LCQ is *Shards of Alara*/*Conflux* Sealed Deck, with the top four finishers earning a spot in the main event. For more information, visit the complete [Public Events schedule](https://web.archive.org/web/20090106000000/https://magic.wizards.com/en/node/640961).
 
 *   [Pro Tour–Kyoto Qualifier Season](https://web.archive.org/web/20090106000000/https://magic.wizards.com/en/node/640906)
-*   [Pro Tour–Kyoto Invitation List](https://web.archive.org/web/20090106000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93kyoto-2009-2008-10-28)
+*   [Pro Tour–Kyoto Invitation List](/en/articles/feature/2008/10-28-pro-tourkyoto-2009)
 *   [Where to buy **Magic: The Gathering** in Kyoto](https://web.archive.org/web/20090106000000/http://ww2.wizards.com/StoreAndEventLocator/Default.aspx?link=true&ReturnParamMapCenter=%2835.0116363,%20135.7680294%29&ReturnParamMapZoom=10&ReturnParamMapSearch=kyoto&ReturnParamMode=buy&ReturnParamCheckedProducts=Magic%3A%20The%20Gathering%3BD%26D%3BStar%20Wars%20Miniatures%2CStar%20Wars%20RPC%3BAxis%20%26%20Allies%2CAxis%20%26%20Allies%20Miniatures%3B&ReturnParamCheckedEvents=1%3A45%2C1%3A57%3B1%3A9%3B1%3A133%2C1%3A25%2C1%3A201%2C1%3A12%2C1%3A197%2C1%3A50%2C1%3A51%2C1%3A150%2C1%3A194%2C1%3A198%2C1%3A56%2C1%3A158%2C1%3A199%2C1%3A11%3B3%3A203%3B3%3A191%2C3%3A202%3B3%3A190%2C3%3A193%3B&ReturnParamCheckedEventBrands=1%3Ax%3B3%3Ax%3B34%3A*%2C32%3A*%2C38%3A*%2C31%3A*%3B&ReturnParamTablePage=1&ReturnParamLastDirectionsQuery=null&dcmp=ilc-ptkyoto)
 
 ### Tournament Location
@@ -115,7 +115,7 @@ Friday, February 27: 7:30 a.m. - 11 p.m.
 
 ### Tournament Format and Schedule
 
-Pro Tour–Kyoto is a three-day Standard and Booster Draft format event with a prize purse of $230,795. For more information about the format, schedule, and prize payout, [click here](https://web.archive.org/web/20090106000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93kyoto-2009-format-schedule-and-prizes-2009-01-07).
+Pro Tour–Kyoto is a three-day Standard and Booster Draft format event with a prize purse of $230,795. For more information about the format, schedule, and prize payout, [click here](/en/articles/feature/2009/01-07-pro-tourkyoto-2009-format-schedule-and-prizes).
 
 ### Travel Information
 

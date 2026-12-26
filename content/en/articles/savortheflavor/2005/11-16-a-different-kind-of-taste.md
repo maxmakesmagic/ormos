@@ -79,7 +79,7 @@ render_recovery: []
 ---
 Matt Cavotta wasn't able to complete his article this week due to several unexpected personal issues that came up over the weekend, but he'll be back in time for next week. 
 
-In the meantime, we thought you might like a sneak preview of one of the amazing things waiting for you in *Guildpact* (and we don't mean just the art). In yesterday's [Magic Arcana](https://web.archive.org/web/20051116000000/https://magic.wizards.com/en/articles/archive/evidence-other-guilds-2005-11-15) we pointed out some of the *Ravnica* cards which offer hints to the mysterious guilds yet to be met. Today we're ready to give you a little more, courtesy of the Izzet. 
+In the meantime, we thought you might like a sneak preview of one of the amazing things waiting for you in *Guildpact* (and we don't mean just the art). In yesterday's [Magic Arcana](/en/articles/arcana/2005/11-15-evidence-of-the-other-guilds) we pointed out some of the *Ravnica* cards which offer hints to the mysterious guilds yet to be met. Today we're ready to give you a little more, courtesy of the Izzet. 
 
 ![Art by Todd Lockwood](https://i.ormos.uk/7c/c5/7cc5cb7548c745726b453fb915a1ee8c3344062c5763d290adf6f447c3f4e867.jpg)  
 *Art by Todd Lockwood*

@@ -77,7 +77,7 @@ archive_source:
   sha256: 125356c5858cf76c8a493a11d00e3acd998a979675574d1fdc8f4ff9d74b29c7
 render_recovery: []
 ---
-It's Level Up Week here at **magicthegathering.com**. This week will be dedicated to exploring and discussing the level up mechanic from *Rise of the Eldrazi*. [During previews](https://web.archive.org/web/20100510000000/https://magic.wizards.com/en/articles/archive/rise-part-ii-2010-04-05), I spent a little bit of time talking about how Brian Tinsman and his design team decided to use the level up mechanic, so today I was hoping to use levelers to explore a part of design and development that I haven't spent as much time talking about. Along the way, you will get a chance to see all the different arguments level up created in the process of getting printed.
+It's Level Up Week here at **magicthegathering.com**. This week will be dedicated to exploring and discussing the level up mechanic from *Rise of the Eldrazi*. [During previews](/en/articles/makingmagic/2010/04-05-on-the-rise-part-ii), I spent a little bit of time talking about how Brian Tinsman and his design team decided to use the level up mechanic, so today I was hoping to use levelers to explore a part of design and development that I haven't spent as much time talking about. Along the way, you will get a chance to see all the different arguments level up created in the process of getting printed.
 
 ### The Other Game of Magic
 
@@ -193,7 +193,7 @@ Early in the process the design team entertained the idea that each stage would 
 
 My hope with today's column is that it can give you an insight into all the little details that R&D has to worry about and how each one leads to its own issues. I'm very happy with where the levelers ended up but it was definitely a rocky road to get to the solution.
 
-Join me next week when I finish Part 2 of my look at [Dieter Rams's 10 Principles for Good Design](https://web.archive.org/web/20100510000000/https://magic.wizards.com/en/articles/archive/ten-principles-good-design-part-1-2010-05-03).
+Join me next week when I finish Part 2 of my look at [Dieter Rams's 10 Principles for Good Design](/en/articles/makingmagic/2010/05-03-the-ten-principles-for-good-design-part-1).
 
 Until then, may you learn to fight for the little things; they matter.
 

@@ -99,7 +99,7 @@ And what did the berserker, barbarian, and warrior do next? Well, they slaughter
 
 “What is the point?” you ask. The point is that this is *Taste* The Magic. While I am lucky enough to be a part of card previews, I do not hang up my oven mitts to dish out previews the way everyone else does. I choose cards to preview that pack the *flavor* that I want to serve up, whether they cost too much or not. The power potential of cards previewed in Taste The Magic is mostly irrelevant. While you’re free to discuss the power of these cards in the TTM message board or in the comfort of your own local pastry shop, just know that I don’t choose cards that showcase the set’s mechanical gems. I choose the ones that showcase the set’s flavor—the set’s chocolate, if you will.
 
-That leads us to this week’s card preview. This card was chosen because [last week](https://web.archive.org/web/20060705000000/https://magic.wizards.com/en/articles/archive/i%E2%80%99m-mr-100-below-2006-06-28) I went with a new character, Heidar, who is integral to the new *Coldsnap* story. This week I am switching gears a tad and going with a character that made her mark in the old *Ice Age* and *Alliances* stories.
+That leads us to this week’s card preview. This card was chosen because [last week](/en/articles/savortheflavor/2006/06-28-im-mr-100-below) I went with a new character, Heidar, who is integral to the new *Coldsnap* story. This week I am switching gears a tad and going with a character that made her mark in the old *Ice Age* and *Alliances* stories.
 
 ![](https://i.ormos.uk/62/7f/627fea360c894fdacee1ab6ba290d384813b53875325c8b490b84193a5794e0b.jpg)
 

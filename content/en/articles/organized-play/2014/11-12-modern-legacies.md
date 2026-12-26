@@ -150,10 +150,10 @@ Leading up to the World Championship, Organized Play Community Manager Nate Pric
 [Lars Dam](/en/articles/feature/2014/11-03-2014-world-championship-competitors-lars-dam)  
 [Josh Utter-Leyton](/en/articles/feature/2014/11-04-2014-world-championship-competitors-josh-utter-leyton)  
 [Paulo Vitor Damo da Rosa](/en/articles/feature/2014/11-05-2014-world-championship-competitors-paulo-vitor-damo-da-rosa)  
-[Shaun McLaren](https://web.archive.org/web/20141112000000/http://magic.wizards.com/en/articles/archive/2014-world-championship-competitors-shaun-mclaren-2014-11-06)  
+[Shaun McLaren](/en/articles/feature/2014/11-06-2014-world-championship-competitors-shaun-mclaren)  
 [Reid Duke](/en/articles/feature/2014/11-07-2014-world-championship-competitors-reid-duke)  
 [William Jensen](/en/articles/feature/2014/11-09-2014-world-championship-competitors-william-jensen)  
-[Nam Sung Wook](https://web.archive.org/web/20141112000000/http://magic.wizards.com/en/articles/archive/2014-world-championship-competitors-nam-sung-wook-2014-11-11)  
+[Nam Sung Wook](/en/articles/feature/2014/11-10-2014-world-championship-competitors-nam-sung-wook)  
 [Jérémy Dezani](https://web.archive.org/web/20141112000000/http://magic.wizards.com/articles/archive/2014-world-championship-competitors-j%C3%A9r%C3%A9my-dezani-2014-11-12)
 
 The road to Worlds Week is nearing its end, but we're not at Nice yet. Be sure to tune in to both the Madrid and New Jersey coverage this weekend if you're unable to make it out to both events!

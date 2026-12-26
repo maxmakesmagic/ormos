@@ -61,7 +61,7 @@ archive_source:
   sha256: 2e09b0930aac2275da738d761b4bcc200b405c0fd0faef75afbe6f046cfc7085
 render_recovery: []
 ---
-During Flavor Text week, Rei Nakazawa ended his article on the flavor text process ([read it here](https://web.archive.org/web/20020402000000/https://magic.wizards.com/en/articles/archive/tales-beyond-veil-2005-06-13)) with a guessing game about rejected flavor text. And now it's time for the answers! Over to you, Rei…
+During Flavor Text week, Rei Nakazawa ended his article on the flavor text process ([read it here](/en/articles/feature/2005/06-13-tales-from-beyond-the-veil)) with a guessing game about rejected flavor text. And now it's time for the answers! Over to you, Rei…
 
 If you read my article, you know that I gave you some rejected flavor text from *Odyssey* and *Torment*. Well, here I am again to satisfy your curiosity!
 

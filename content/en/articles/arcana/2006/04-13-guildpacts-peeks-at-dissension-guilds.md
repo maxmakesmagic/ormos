@@ -79,7 +79,7 @@ archive_source:
   sha256: 21fc5b2f1dde48e8939eaff3e752df03a2e9fcffc6bdca2a7140ff7ffd75ca0c
 render_recovery: []
 ---
-Just before the release of *Guildpact*, we [scanned *Ravnica* cards](https://web.archive.org/web/20060413000000/https://magic.wizards.com/en/articles/archive/evidence-other-guilds-2005-11-15) for subtle references to future guilds. Today we take another stroll down Flavor Lane on a scouting mission for clues about the upcoming guilds of *Dissension*. 
+Just before the release of *Guildpact*, we [scanned *Ravnica* cards](/en/articles/arcana/2005/11-15-evidence-of-the-other-guilds) for subtle references to future guilds. Today we take another stroll down Flavor Lane on a scouting mission for clues about the upcoming guilds of *Dissension*. 
 
 ![Azorius](https://i.ormos.uk/3c/d4/3cd42c6cd9520b2e3216830b0a5c5cac1e91bb635c0f2e6c5cde128f59341e9d.jpg)
 
@@ -107,7 +107,7 @@ Art by Kev Walker*
 
 ### Rakdos
 
-The red-black Cult of Rakdos is similarly shrouded in mystery, with again only two *Guildpact* references to them in flavor text. One is [Martyred Rusalka](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyred+Rusalka) (whose story is told by Matt Cavotta in [this in-character edition](https://web.archive.org/web/20060413000000/https://magic.wizards.com/en/articles/archive/precious-gold-2006-03-29) of the Taste the Magic column), and the other is the aforementioned [Daggerclaw Imp](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerclaw+Imp). Rakdos is just as scarce in *Guildpact* card art, but one Rakdos guildmember is shown getting attacked, due to his cologne of griffin prey-pheromone, in the art of [Harrier Griffin](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrier+Griffin). 
+The red-black Cult of Rakdos is similarly shrouded in mystery, with again only two *Guildpact* references to them in flavor text. One is [Martyred Rusalka](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyred+Rusalka) (whose story is told by Matt Cavotta in [this in-character edition](/en/articles/savortheflavor/2006/03-29-precious-gold) of the Taste the Magic column), and the other is the aforementioned [Daggerclaw Imp](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daggerclaw+Imp). Rakdos is just as scarce in *Guildpact* card art, but one Rakdos guildmember is shown getting attacked, due to his cologne of griffin prey-pheromone, in the art of [Harrier Griffin](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrier+Griffin). 
 
 ![Harrier Griffin art by Jim Nelson](https://i.ormos.uk/83/71/8371be50e19734cfbe4a90e965122fc5def2643fec514208f22243bf971bf72a.jpg)  
 *[Harrier Griffin](https://web.archive.org/web/20060413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harrier+Griffin): A griffin attacks a Rakdos warrior  

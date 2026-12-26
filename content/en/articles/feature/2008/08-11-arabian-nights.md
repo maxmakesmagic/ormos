@@ -111,7 +111,7 @@ Featuring some of the most powerful cards ever printed, like Library of Alexandr
 ### Behind the Scenes
 
 *   Richard Garfield, the creator of **Magic**, recounts the making of *Arabian Nights* in [this article](https://web.archive.org/web/20080811000000/https://magic.wizards.com/en/node/634456).
-*   Mike Ryan explains all the card names in *Arabian Nights* in [this article](https://web.archive.org/web/20080811000000/https://magic.wizards.com/en/articles/archive/magic-naming-arabian-nights-2002-08-09).
+*   Mike Ryan explains all the card names in *Arabian Nights* in [this article](/en/articles/feature/2002/08-09-magic-the-naming-arabian-nights).
 *   Skaff Elias discusses the bare-bones development of *Arabian Nights* in [this article](/en/articles/latestdevelopments/2002/08-09-better-late-than-never).
 *   See the proposed card back that was almost used for *Arabian Nights* [here](/en/articles/arcana/2002/08-05-the-almost-different-back).
 

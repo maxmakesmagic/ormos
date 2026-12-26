@@ -67,7 +67,7 @@ render_recovery: []
 *   [![Deepwood Menace](https://i.ormos.uk/9c/15/9c15dad732612d42a43d2b9dbbcf3fd87af650fa46bce6f4e917e2094dcd29e7.jpg)Deepwood Menace](#deck4)
 
 [![](https://i.ormos.uk/bc/47/bc47574b21878fef2ba3dc38c67641ba91e7965825ec39f47accb4772a0ad358.jpg)  
- (Back to Product Page)](https://magic.wizards.com/en/articles/archive/mercadian-masques-2008-08-11) 
+ (Back to Product Page)](/en/articles/feature/2008/08-11-mercadian-masques) 
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
@@ -127,7 +127,7 @@ Master the ocean's surge and thunder with Tidal Mastery. Establish a line of cre
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20220117220746/https://magic.wizards.com/en/articles/archive/mercadian-masques-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-mercadian-masques)
 
 *\* = from a previous set*
 
@@ -186,7 +186,7 @@ Recruit creatures straight from your library and overrun opponents with Rebel's 
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20220117220746/https://magic.wizards.com/en/articles/archive/mercadian-masques-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-mercadian-masques)
 
 *\* = from a previous set*
 
@@ -261,7 +261,7 @@ Lay down some good old-fashioned, gruesome carnage. The Disruptor is all about p
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20220117220746/https://magic.wizards.com/en/articles/archive/mercadian-masques-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-mercadian-masques)
 
 *\* = from a previous set*
 
@@ -316,6 +316,6 @@ TTorch the battlefield, then bring on the leaping hordes of destruction. Deepwoo
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20220117220746/https://magic.wizards.com/en/articles/archive/mercadian-masques-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-mercadian-masques)
 
 *\* = from a previous set*

@@ -85,7 +85,7 @@ archive_source:
   sha256: 944bcf55570097f32dd428f6b5c7d0f9ac9a30f7d2da50f49990a160dafac0a6
 render_recovery: []
 ---
-Welcome to Core Set Week! This week we'll be talking about core sets both in specific and in general. [Three weeks ago](https://web.archive.org/web/20110718000000/https://magic.wizards.com/en/articles/archive/putting-core-set-2011-06-27) I talked about the challenges of designing a core set, and [two weeks ago](https://web.archive.org/web/20110718000000/https://magic.wizards.com/en/articles/archive/please-sir-i-want-some-core-2011-07-04) I shared with you some stories of core sets from days gone by. Today I thought I'd go a little broader and talk about what exactly a core set is supposed to do. After a few weeks of sharing stories, I decided today was time for some down and dirty philosophical design talk. If that sounds good, keep reading. If not, I'll see you next week for my top ten **Magic** T-shirt countdown.
+Welcome to Core Set Week! This week we'll be talking about core sets both in specific and in general. [Three weeks ago](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set) I talked about the challenges of designing a core set, and [two weeks ago](/en/articles/makingmagic/2011/07-04-please-sir-i-want-some-core) I shared with you some stories of core sets from days gone by. Today I thought I'd go a little broader and talk about what exactly a core set is supposed to do. After a few weeks of sharing stories, I decided today was time for some down and dirty philosophical design talk. If that sounds good, keep reading. If not, I'll see you next week for my top ten **Magic** T-shirt countdown.
 
 ### Getting to the Core
 

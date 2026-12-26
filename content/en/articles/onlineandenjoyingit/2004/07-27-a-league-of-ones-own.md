@@ -77,7 +77,7 @@ archive_source:
   sha256: b4a0dc455aeb81708e6aabff8859ea9abfe73eec85782755297c00ca808cc97d
 render_recovery: []
 ---
-Voting is now closed for the [MTGO Community Award](https://web.archive.org/web/20040727000000/https://magic.wizards.com/en/articles/archive/envelope-please-2004-07-20) and we'll be announcing the winner next week with a more in-depth look at his/her/their contribution to the MTGO community. Thanks to everyone who voted, and of course thanks again to everyone who sent in nominations.
+Voting is now closed for the [MTGO Community Award](/en/articles/onlineandenjoyingit/2004/07-20-the-envelope-please) and we'll be announcing the winner next week with a more in-depth look at his/her/their contribution to the MTGO community. Thanks to everyone who voted, and of course thanks again to everyone who sent in nominations.
 
 Part of what makes MTGO special is that it isn't just an online translation of **Magic**. Both Wizards and the MTGO community have used the differences between electronic and physical cards to make MTGO special. Players have created their own virtual rooms for auctions, conversation, and more, and Wizards has tapped into the global player base in a way that simply wouldn't be possible offline.
 

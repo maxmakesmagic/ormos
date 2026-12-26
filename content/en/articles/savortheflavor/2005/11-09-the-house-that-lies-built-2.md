@@ -167,7 +167,7 @@ It would be very Dimir of me *not* to inform you on pronunciations of the guild'
 
 **Szadek** – ZAH•dehk. The “Sz” in his name, along with those of other Ravnican names, is pronounced with a dominant “Z” sound, though agile tongues will sneak a subtle “S” sound in as well. Many Eastern European languages would pronounce this letter pair as if it were “Sh.” Ravnica has many similarities to this region, but its use of “Sz” is not one of them.
 
-**Moroii** – MOHR•oy. This word, like “Sz” has Eastern European roots, but Ravnican pronunciation. Proper Romanian pronunciation of [Moroii](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) would be mohr•OY•ee. Check out [Monday's Magic Arcana](https://web.archive.org/web/20051109000000/https://magic.wizards.com/en/articles/archive/moroii-2005-11-07) to read about [Moroii](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii)'s origin.
+**Moroii** – MOHR•oy. This word, like “Sz” has Eastern European roots, but Ravnican pronunciation. Proper Romanian pronunciation of [Moroii](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii) would be mohr•OY•ee. Check out [Monday's Magic Arcana](/en/articles/arcana/2005/11-07-the-moroii) to read about [Moroii](https://web.archive.org/web/20051109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moroii)'s origin.
 
 "The greatest trick the devil ever pulled was to convince the world that he [didn't exist](#trick)."
 

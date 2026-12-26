@@ -61,7 +61,7 @@ archive_source:
   sha256: 29d94e659acf5ac2d2eebbc4781c2332dd25a5e69e8dd38b61ff95765aeec4a4
 render_recovery: []
 ---
-Following [yesterday's collection](https://web.archive.org/web/20080916000000/https://magic.wizards.com/en/articles/archive/magic-artists-gen-con-part-1-2008-09-15) of **Magic** artists at Gen Con, we have... more artists at Gen Con!
+Following [yesterday's collection](/en/articles/feature/2008/09-15-magic-artists-at-gen-con-part-1) of **Magic** artists at Gen Con, we have... more artists at Gen Con!
 
 ![Steve Belledin](https://i.ormos.uk/26/a1/26a129091d68b731c8cc5e679efc0066d16b696eaeb64c3c3fee3ea7c910f062.jpg)*Steve Belledin*  
   

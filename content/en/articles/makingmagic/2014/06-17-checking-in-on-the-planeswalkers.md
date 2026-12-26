@@ -179,7 +179,7 @@ Art by [Brad Rigney](https://web.archive.org/web/20140617000000/http://gatherer.
 
   
 
-**Managing crises as the Living Guildpact.** After Jace [solved the puzzle of Ravnica's mysterious Implicit Maze](https://web.archive.org/web/20140617000000/https://magic.wizards.com/en/articles/archive/magic-gathering-ebooks-2012-09-13), his "reward" was to become the Living Guildpact, the embodiment of the mystical contract that enforces law between the guilds. He's been spending a significant amount of time on Ravnica, adjudicating guild conflicts. He's stacking up enemies, such as [Vraska, who resented his influence on Ravnica](/en/articles/magic-story/2014/03-13-the-gorgon-and-the-guildpact). Meanwhile, he's keeping an eye on other growing threats around the Multiverse, such as the cursed hunter Garruk and the state of the Eldrazi on Zendikar.
+**Managing crises as the Living Guildpact.** After Jace [solved the puzzle of Ravnica's mysterious Implicit Maze](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks), his "reward" was to become the Living Guildpact, the embodiment of the mystical contract that enforces law between the guilds. He's been spending a significant amount of time on Ravnica, adjudicating guild conflicts. He's stacking up enemies, such as [Vraska, who resented his influence on Ravnica](/en/articles/magic-story/2014/03-13-the-gorgon-and-the-guildpact). Meanwhile, he's keeping an eye on other growing threats around the Multiverse, such as the cursed hunter Garruk and the state of the Eldrazi on Zendikar.
 
 ![](https://i.ormos.uk/e9/fb/e9fb188df93f32e98f8056c09d6782491a1578a6908f27b92d285995346ed4f0.jpg)
 
@@ -248,7 +248,7 @@ Art by [Todd Lockwood](https://web.archive.org/web/20140617000000/http://gathere
 
   
 
-**Dreaming up ways to achieve Izzet ascendancy.** Ral hoped to win the Implicit Maze for his beloved Izzet guild on Ravnica. But [Jace Beleren solved the maze first](https://web.archive.org/web/20140617000000/https://magic.wizards.com/en/articles/archive/magic-gathering-ebooks-2012-09-13) , becoming the Living Guildpact and gaining arbitrative power over inter-guild conflicts. Not to be outdone, Ral hopes to find some way to gain an edge for his guildmaster Niv-Mizzet, unseat Jace, and see his brilliant plans for the triumph of the Izzet League realized.
+**Dreaming up ways to achieve Izzet ascendancy.** Ral hoped to win the Implicit Maze for his beloved Izzet guild on Ravnica. But [Jace Beleren solved the maze first](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks) , becoming the Living Guildpact and gaining arbitrative power over inter-guild conflicts. Not to be outdone, Ral hopes to find some way to gain an edge for his guildmaster Niv-Mizzet, unseat Jace, and see his brilliant plans for the triumph of the Izzet League realized.
 
 ![](https://i.ormos.uk/ef/98/ef980d21a3931be0dc241d5ae20569ed72c03435f04fd4ba1679e1def4905763.jpg)
 

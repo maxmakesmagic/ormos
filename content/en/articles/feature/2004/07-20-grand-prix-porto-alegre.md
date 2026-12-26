@@ -146,7 +146,7 @@ Attendance at Grand Prix - Porto Alegre is limited to the first 500 players, so 
 **SIDE EVENTS**  
  Side events at Grand Prix–Porto Alegre will include a Pro Tour–Nagoya Qualifier.
 
-**Magic Tournament Center**: [http://www.wizards.com/default.asp?x=mtgcom/tournamentcenter](https://web.archive.org/web/20040720000000/https://magic.wizards.com/en/articles/archive/tournament-center-2004-01-16)  
+**Magic Tournament Center**: [http://www.wizards.com/default.asp?x=mtgcom/tournamentcenter](/en/articles/feature/2004/01-16-tournament-center)  
 **Grand Prix schedule page**: [http://www.wizards.com/default.asp?x=grandprix/schedule](https://web.archive.org/web/20040720000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/schedule)
 
 Wizards of the Coast, **Magic: The Gathering**, **Magic**, *Mirrodin*, *Darksteel*, DCI, and **Magic: The Gathering** Pro Tour are trademarks of Wizards of the Coast, Inc. 2003-2004 Wizards.

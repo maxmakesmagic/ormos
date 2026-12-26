@@ -139,7 +139,7 @@ Haha! (Unless you speak Japanese, in which case, well played!) Did you know that
 
 Don’t worry, I’ll show you the English version. But first, an interesting tidbit about foreign-language charms.
 
-Mark Purvis is one of **Magic**'s Brand Manager's. In his [**Magic** Dossier](https://web.archive.org/web/20080919000000/https://magic.wizards.com/en/articles/archive/magic-dossier-mark-purvis-2008-06-02) Mark ends by talking about how much of a hardcore collector of **Magic** he is. While it was part of his drive behind making *From the Vault: Dragons* an awesome product, it also means he has a lot of cool collectible misprints. Here is his ultra cool German [Ebony Charm](https://web.archive.org/web/20080919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Charm):
+Mark Purvis is one of **Magic**'s Brand Manager's. In his [**Magic** Dossier](/en/articles/arcana/2008/06-02-magic-dossier-mark-purvis) Mark ends by talking about how much of a hardcore collector of **Magic** he is. While it was part of his drive behind making *From the Vault: Dragons* an awesome product, it also means he has a lot of cool collectible misprints. Here is his ultra cool German [Ebony Charm](https://web.archive.org/web/20080919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebony+Charm):
 
 ![Ebenholzamulett](https://i.ormos.uk/a3/c4/a3c4f844e08b149c597a994d2388a79d96899f86869140fed8813df1c701ab4f.jpg)
 

@@ -106,7 +106,7 @@ Player registration will occur at:
 **Date:** October 11, 2007  
 **Time:** 6 p.m. - 9 p.m.
 
-Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20070716000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite.
+Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite.
 
 **Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 
@@ -149,7 +149,7 @@ Thursday, October 11th 15:00-2:00
 
 ### Tournament Format and Schedule
 
-Pro Tour–Valencia is a three-day Extended format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](https://web.archive.org/web/20070716000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93valencia-2007-format-and-schedule-2007-07-16).
+Pro Tour–Valencia is a three-day Extended format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](/en/articles/feature/2007/07-16-pro-tourvalencia-2007-format-and-schedule).
 
 ### Site Attractions
 
@@ -157,7 +157,7 @@ Pro Tour–Valencia is a three-day Extended format event with a prize purse of $
  Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! [Check here](/en/articles/feature/2007/08-07-2007-pro-tour-valencia-side-events-schedule) for more information and schedules of the side events at Pro Tour-Valencia.
 
 **ARTISTS ON SITE**  
- Pro Tour–Valencia 2007 will feature appearances by Terese Nielsen, Jim Nelson, and Rebecca Guay. [Click here](https://web.archive.org/web/20070716000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93valencia-2007-artists-2007-08-07) to read more about these artists.
+ Pro Tour–Valencia 2007 will feature appearances by Terese Nielsen, Jim Nelson, and Rebecca Guay. [Click here](/en/articles/feature/2007/08-07-pro-tourvalencia-2007-artists) to read more about these artists.
 
 **WATCH THE TOP 8**  
  All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 4:45 a.m. ET, and is available as a [webcast](https://web.archive.org/web/20070716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.

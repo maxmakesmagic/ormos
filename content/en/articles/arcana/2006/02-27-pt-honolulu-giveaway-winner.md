@@ -61,7 +61,7 @@ archive_source:
   sha256: adcd0bfdc8ad0791ef130df09af918ec2e2a400949e79479fdf9b09447221aba
 render_recovery: []
 ---
-Again Magic Arcana is proud to introduce Jake Theis to announce the winner of the [PT Honolulu trip sweepstakes](https://web.archive.org/web/20060227000000/https://magic.wizards.com/en/articles/archive/win-trip-pro-tour-honolulu-2006-02-13).
+Again Magic Arcana is proud to introduce Jake Theis to announce the winner of the [PT Honolulu trip sweepstakes](/en/articles/arcana/2006/02-13-win-a-trip-to-pro-tour-honolulu-2).
 
 ### [](https://web.archive.org/web/20060227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts)Coco-Nuts!
 

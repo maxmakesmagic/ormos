@@ -77,7 +77,7 @@ archive_source:
   sha256: 96a84ca1657720afd8b6bf6a85ff36c9d2265eb090e86cf77e7e44855a0354b5
 render_recovery: []
 ---
-![](https://i.ormos.uk/17/4e/174e3c43997223da8ce58b62342a654baaeba841e73d89fc191c602c613edd18.jpg)*Anthony at San Diego Comic Con 2001*Welcome to the first installment of **Milk and Cookies With: \[Magic artist name here\]**. After writing “[Art on the Fringes](https://web.archive.org/web/20060104000000/https://magic.wizards.com/en/articles/archive/art-fringes-2005-12-14)”, I realized how absolutely smitten I am with the artwork of Anthony Waters. It's fresh and unique and makes me happy when I see it. So, I decided to kick off my gab-with-the-art-nerds forum with Anthony.
+![](https://i.ormos.uk/17/4e/174e3c43997223da8ce58b62342a654baaeba841e73d89fc191c602c613edd18.jpg)*Anthony at San Diego Comic Con 2001*Welcome to the first installment of **Milk and Cookies With: \[Magic artist name here\]**. After writing “[Art on the Fringes](/en/articles/savortheflavor/2005/12-14-art-on-the-fringes)”, I realized how absolutely smitten I am with the artwork of Anthony Waters. It's fresh and unique and makes me happy when I see it. So, I decided to kick off my gab-with-the-art-nerds forum with Anthony.
 
 Being that this is the first **Milk and Cookies**, things may be a little rough around the edges. There may be some questions that you wish I had asked but did not. Leave suggestions on the message boards and let me know what you think. I'll include quality suggestions in future **Milk and Cookies** articles. Just a note- words in *italics* are my own sneaky comments that were not made during the interview, but later while I was typing all this good stuff up. Anyhoo, let's jump in:
 

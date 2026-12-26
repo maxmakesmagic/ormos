@@ -184,7 +184,7 @@ Only white didn’t follow the pattern of small/medium/large. However, the Flagb
 
 ### SYMMETRY
 
-Mark wrote an excellent article about [aesthetics and **Magic**](https://web.archive.org/web/20020904000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr28). I followed this up with a look at all the [cycles in **Magic**](https://web.archive.org/web/20020904000000/https://magic.wizards.com/en/articles/archive/sets-five-part-i-2002-07-10). From a completely technical standpoint, the construction of this block stands as a thing of beauty. Themes between colors are reiterated over and over in various cycles. *Invasion* and *Apocalypse* bookended the block with allied colors giving way to enemy colors. What began with the [Stormscape Apprentice](https://web.archive.org/web/20020904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormscape%2BApprentice) and "protection-from" gold creatures (such as [Llanowar Knight](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Knight)) ended with [Ana Disciple](https://web.archive.org/web/20020904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ana%2BDisciple) and "ability-enabled" gold creatures (Such as [Goblin Legionnaire](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)). 
+Mark wrote an excellent article about [aesthetics and **Magic**](https://web.archive.org/web/20020904000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr28). I followed this up with a look at all the [cycles in **Magic**](/en/articles/uncommonknowledge/2002/07-10-sets-of-five-part-i). From a completely technical standpoint, the construction of this block stands as a thing of beauty. Themes between colors are reiterated over and over in various cycles. *Invasion* and *Apocalypse* bookended the block with allied colors giving way to enemy colors. What began with the [Stormscape Apprentice](https://web.archive.org/web/20020904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stormscape%2BApprentice) and "protection-from" gold creatures (such as [Llanowar Knight](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Knight)) ended with [Ana Disciple](https://web.archive.org/web/20020904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ana%2BDisciple) and "ability-enabled" gold creatures (Such as [Goblin Legionnaire](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Legionnaire)). 
 
 ### THE GOOD
 
@@ -216,7 +216,7 @@ And even Randy would agree with me now (as I asked him at Grand Prix-Dallas near
 
 ### COMING UP
 
-That about concludes my farewell to the *Invasion* block. There’s one week left in my “Make Your Own Column” [contest](https://web.archive.org/web/20020904000000/https://magic.wizards.com/en/articles/archive/readers-respond-2002-08-28). I’ve gotten a lot of really good entries so far, but no decision will be made until after the *Onslaught* previews begin.
+That about concludes my farewell to the *Invasion* block. There’s one week left in my “Make Your Own Column” [contest](/en/articles/uncommonknowledge/2002/08-28-the-readers-respond). I’ve gotten a lot of really good entries so far, but no decision will be made until after the *Onslaught* previews begin.
 
 Speaking of which…
 

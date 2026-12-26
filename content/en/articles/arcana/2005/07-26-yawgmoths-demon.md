@@ -61,7 +61,7 @@ archive_source:
   sha256: 3eb19441b5750d685dec232083069febc0302402883f691a3c9ca3c25ac89dc5
 render_recovery: []
 ---
-Remember the symbol of Phyrexia? We mentioned in an [earlier Arcana](https://web.archive.org/web/20050726000000/https://magic.wizards.com/en/articles/archive/symbol-phyrexia-2004-02-16) how it crops up in the art of cards like [Order of Yawgmoth](https://web.archive.org/web/20050726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Yawgmoth) and [Yawgmoth's Edict](https://web.archive.org/web/20050726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Edict), and looks a little something like this:
+Remember the symbol of Phyrexia? We mentioned in an [earlier Arcana](/en/articles/arcana/2004/02-16-the-symbol-of-phyrexia-2) how it crops up in the art of cards like [Order of Yawgmoth](https://web.archive.org/web/20050726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Yawgmoth) and [Yawgmoth's Edict](https://web.archive.org/web/20050726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Edict), and looks a little something like this:
 
 ![The symbol of Phyrexia](https://i.ormos.uk/52/02/5202c099ba339c4b8c355e83bf63e36506a9e2dc7c6b6f8f0987a631b22c4941.jpg)
 

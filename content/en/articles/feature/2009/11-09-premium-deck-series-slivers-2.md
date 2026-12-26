@@ -195,7 +195,7 @@ Making new products with old cards has always had it fidgety compromises, like m
 *   We have modern card frames.
 *   We have modern rules, keywords, and templates.
 *   We have a new Mythic rarity.
-*   We even have [modernized Creature subtypes](https://web.archive.org/web/20091109000000/https://magic.wizards.com/en/articles/archive/grand-creature-type-update-2007-09-26).
+*   We even have [modernized Creature subtypes](/en/articles/feature/2007/09-26-the-grand-creature-type-update).
 
 For the most part, we update all aspects of old cards accordingly. While there's nostalgia in old frames/rules/templates, that nostalgia is forever locked in the old cards already in circulation. We can add zing to new cards with new frames/rules/templates during the modernization process. As a player, I appreciate that the cards in circulation offer both the old and the new.
 

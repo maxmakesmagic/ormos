@@ -79,7 +79,7 @@ Sounds good to us. Let's go!
 
 ### Artist Portfolio
 
-Artist [Jon Foster](https://web.archive.org/web/20090805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jon+Foster%22%5D) has illustrated nineteen **Magic** cards over the past few years, including [Essence Scatter](https://web.archive.org/web/20090805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), which was the sketch [last week](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en/articles/archive/sketches-essence-scatter-2009-07-27), which prompted the request for this one..
+Artist [Jon Foster](https://web.archive.org/web/20090805000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jon+Foster%22%5D) has illustrated nineteen **Magic** cards over the past few years, including [Essence Scatter](https://web.archive.org/web/20090805000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Scatter), which was the sketch [last week](/en/articles/arcana/2009/07-27-sketches-essence-scatter), which prompted the request for this one..
 
 ### Art Description
 

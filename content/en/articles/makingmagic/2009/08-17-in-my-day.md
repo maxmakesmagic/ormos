@@ -283,7 +283,7 @@ Damage on the stack? We didn't even have a stack. We had batches and spells nest
 (27) Once upon a time, you had to tap your lands for mana before you cast your spell. Now you are able to do so either before or after you announce that you're casting the spell. In a famous Pro Tour incident, a player named David Mills was ejected in a Pro Tour Top 8 (up two games to one out of a best-of-five Final match) for doing it too often—he kept getting warned by the table judges until it finally escalated into a disqualification (with prizes). (Close this footnote)  
   
 
-(28) It was printed in *The Duelist* #9, and you can see it in [this Arcana](https://web.archive.org/web/20090817000000/https://magic.wizards.com/en/articles/archive/rules-maze-2002-07-03). (*The Duelist* was a magazine about **Magic** that Wizards used to put out—I was editor-in-chief of the magazine for many years.) (Close this footnote)  
+(28) It was printed in *The Duelist* #9, and you can see it in [this Arcana](/en/articles/arcana/2002/07-03-rules-maze). (*The Duelist* was a magazine about **Magic** that Wizards used to put out—I was editor-in-chief of the magazine for many years.) (Close this footnote)  
   
 
 And don't get me started on Limited. Back in the day, when you opened packs to play Sealed Deck, you prayed to get enough creatures to even build a deck. Sixteen to eighteen creatures for Limited? Hah! I played a *Legends* Sealed game once where my pool only had four creatures capable of dealing damage. (29) And I was thankful to get such a good deck.
@@ -321,7 +321,7 @@ We didn't have the number of bomb rares you kids have today. When we opened a pa
 
 Limited was easy, though, compared to Constructed. We didn't have no Internet building our decks for us. Back in the day, we had to build our own decks. (34) And there weren't no cushy formats to help make things easier. You know what format we played? It was called **Magic**. (35) And when we wanted to play, we didn't have no namby-pamby "Organized Play" throwing tournaments every other day. (36) No, when we wanted to play, you had to hunt down an opponent. You had to hunt someone down and force them to play.
 
-(34) While the Internet did technically exist, it hadn't yet found its way into the hands of the masses quite yet. Early **Magic** tended to build around local metagames. I remember making a trip up to San Francisco and bringing my [Moat](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)s, because up in San Francisco they were going for three times what they cost in Los Angeles. (It was due to a little thing known as "[The Deck](https://web.archive.org/web/20090817000000/https://magic.wizards.com/en/articles/archive/everything-old-new-again-2005-09-29)," made by a player named Brian Weissman.)
+(34) While the Internet did technically exist, it hadn't yet found its way into the hands of the masses quite yet. Early **Magic** tended to build around local metagames. I remember making a trip up to San Francisco and bringing my [Moat](https://web.archive.org/web/20090817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)s, because up in San Francisco they were going for three times what they cost in Los Angeles. (It was due to a little thing known as "[The Deck](/en/articles/swimmingwithsharks/2005/09-29-everything-old-is-new-again)," made by a player named Brian Weissman.)
 
 ![Moat](https://i.ormos.uk/d1/8b/d18bd298c94b1ccb85a5abe97a563e259e127a5a43392fc29dad29d3228dc71a.jpg)
 

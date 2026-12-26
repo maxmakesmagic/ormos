@@ -64,7 +64,7 @@ render_recovery: []
 Come one, come all to participate in four days of events open to the public. Starting Thursday with the Last-Chance Qualifier, there are tournaments, drafts, *Archenemy*, EDH, and open dueling all weekend. Pro Tour–Amsterdam will also play host to a few extra-special events, such as a *Scars of Mirrodin* preview party on Saturday night, the WPN Championship–Amsterdam, two Pro Tour Qualifiers, the €2,500 Draft Challenge, Super Friday Night **Magic**, and the **Magic Online** Live Series Championship. Prizes include invitations and airfare to Pro Tour No. 1 in 2011, iPods, an iPad, foil card sets, Power 9 cards, and much more! 
 
 *   [Complete Public Events Schedule](#schedule)
-*   [Pro Tour–Amsterdam event information](https://web.archive.org/web/20100727000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+*   [Pro Tour–Amsterdam event information](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
 ### Weekend-Long Public Events
 
@@ -99,7 +99,7 @@ The following applies to all scheduled Public Events:
 
 ### Pro Tour Qualifiers
 
-Pro Tour Qualifiers held at the Pro Tour also award an invitation and a travel award to a specific Pro Tour tournament for the top-finishing competitor. For more information, visit [http://www.wizards.com/protour](https://web.archive.org/web/20100727000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26).
+Pro Tour Qualifiers held at the Pro Tour also award an invitation and a travel award to a specific Pro Tour tournament for the top-finishing competitor. For more information, visit [http://www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists).
 
 ### Grand Prix Trials
 

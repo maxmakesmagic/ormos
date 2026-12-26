@@ -65,7 +65,7 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2010* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
 
-**[Launch the ***Magic** 2010* card list](https://web.archive.org/web/20090713000000/https://magic.wizards.com/en/articles/archive/magic-2010-sortable-spoiler-2009-07-08)** 
+**[Launch the ***Magic** 2010* card list](/en/articles/feature/2009/07-08-magic-2010-sortable-spoiler)** 
 
 **[Launch the ***Magic** 2010* Visual Spoiler](https://web.archive.org/web/20090713000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2010/spoiler)** 
 

@@ -81,6 +81,6 @@ Give up? Keep zooming...
 
 [Leveler](https://web.archive.org/web/20050316000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leveler) 
 
-It's [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slobad%2C+Goblin+Tinkerer), the character who [wakes up Bosh](https://web.archive.org/web/20050316000000/https://magic.wizards.com/en/articles/archive/slobads-tinkering-project-2004-01-28). Slobad runs into Memnarch's levelers in the [*Mirrodin* block novels](https://web.archive.org/web/20050316000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=books/magic/mirrodinworld).
+It's [Slobad, Goblin Tinkerer](https://web.archive.org/web/20050316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slobad%2C+Goblin+Tinkerer), the character who [wakes up Bosh](/en/articles/arcana/2004/01-28-slobads-tinkering-project-2). Slobad runs into Memnarch's levelers in the [*Mirrodin* block novels](https://web.archive.org/web/20050316000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=books/magic/mirrodinworld).
 
 Note that the red goo seen through the leveler's dome (check the middle picture above) is the shredded organic material of creatures it has already leveled. Yow.

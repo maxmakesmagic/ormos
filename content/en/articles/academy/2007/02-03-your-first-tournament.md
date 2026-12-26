@@ -177,7 +177,7 @@ A high tie-breaker can often mean the difference between being able to draw into
 
 All these little rules may seem overwhelming. However, in an actual tournament setting they are very intuitive and easy to get the hang of. Start small at local tournaments, Friday Night Magic, and prereleases, and you should be on your way to enjoying competitive play.
 
-Information about prereleases and PTQs can be found at the **magicthegathering.com** [tournament center](https://web.archive.org/web/20070203000000/https://magic.wizards.com/en/articles/archive/tournament-center-2004-01-16). Contact local stores for information regarding smaller local tournaments.
+Information about prereleases and PTQs can be found at the **magicthegathering.com** [tournament center](/en/articles/feature/2004/01-16-tournament-center). Contact local stores for information regarding smaller local tournaments.
 
 The DCI Universal Tournament Rules and the Magic Floor Rules, along with a number of other documents, can be found at the [DCI Document Center](https://web.archive.org/web/20070203000000/http://archive.wizards.com/default.asp?x=dci/doccenter/home).
 

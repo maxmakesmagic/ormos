@@ -85,7 +85,7 @@ Every once in a while I like to take a look back at one of my columns that made 
 
 ### Bad to the Bone
 
-Before I jump into the meat of the issue, I wanted to spend a few moments to talk about the history of the column itself. In the column "[Turning Ten](https://web.archive.org/web/20121022000000/https://magic.wizards.com/en/articles/archive/turning-ten-2012-01-02)", I talked about how I put the website together. I knew that I wanted to create a stronger link between the players and those of us behind the scenes. One of the reasons I wanted to write a column was so that I could help players understand things with **Magic** that they might not be aware of.
+Before I jump into the meat of the issue, I wanted to spend a few moments to talk about the history of the column itself. In the column "[Turning Ten](/en/articles/makingmagic/2012/01-02-turning-ten)", I talked about how I put the website together. I knew that I wanted to create a stronger link between the players and those of us behind the scenes. One of the reasons I wanted to write a column was so that I could help players understand things with **Magic** that they might not be aware of.
 
 "When Cards Go Bad" came about because of an "Ask Wizards" question. "Ask Wizards" is a recurring feature now but back in the day it was daily. One day, very early on in the site's existence, someone asked the following:
 

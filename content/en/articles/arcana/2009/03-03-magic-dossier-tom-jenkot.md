@@ -96,7 +96,7 @@ I've never tried harder to get anything in my life. I had several interviews, su
 
 Does winning a 35 person sealed event at the Shadowmoor prerelease count? Probably not.
 
-No pro tour stories from this kid. I'm casual through and through. My one Magic accomplishment was the formation of Monday Night Magic with a [friend](https://web.archive.org/web/20090303000000/https://magic.wizards.com/en/articles/archive/magic-dossier-mark-purvis-2008-06-02) in Chicago. I hosted this weekly game for almost four years and made a lot of good friends.
+No pro tour stories from this kid. I'm casual through and through. My one Magic accomplishment was the formation of Monday Night Magic with a [friend](/en/articles/arcana/2008/06-02-magic-dossier-mark-purvis) in Chicago. I hosted this weekly game for almost four years and made a lot of good friends.
 
 ![](https://i.ormos.uk/49/b2/49b279ba9fafd573d94655250bff52a046777826b5223390aef48dac25748381.jpg)  
 

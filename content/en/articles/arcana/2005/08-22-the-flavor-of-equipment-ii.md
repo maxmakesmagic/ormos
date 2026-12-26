@@ -63,7 +63,7 @@ render_recovery: []
 ---
 A game of **Magic** is a collection of stories waiting to happen -- and not just stories about game zones, card advantage and damage going on the stack. It's also about the flavor of the game: the imagery of dueling wizards duking it out on a mystic battlefield, which is evoked by the cards' names, art, flavor text, mechanics and rules.
 
-In honor of Equipment Week we again investigate the [flavor of equipment](https://web.archive.org/web/20050822000000/https://magic.wizards.com/en/articles/archive/flavor-equipment-2004-02-18), this time focusing on the rich tradition of weaponry of the Kamigawa Block and all the top-down flavor it brings to your **Magic** games. 
+In honor of Equipment Week we again investigate the [flavor of equipment](/en/articles/arcana/2004/02-18-the-flavor-of-equipment), this time focusing on the rich tradition of weaponry of the Kamigawa Block and all the top-down flavor it brings to your **Magic** games. 
 
 *   Certain notoriously flavorful **[Godo, Bandit Warlord](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godo%252C%2BBandit%2BWarlord)** are never without their [Tenza, Godo's Maul](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tenza%252C%2BGodo%2527s%2BMaul), or at least a handy battlefield-salvaged [General's Kabuto](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=General%2527s%2BKabuto) or a trusty, well-strung [Hankyu](https://web.archive.org/web/20050822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hankyu).
 

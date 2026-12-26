@@ -73,7 +73,7 @@ render_recovery: []
 
 ### May 27, 2005
 
-**Q:** "I was looking at the [Genju of the Falls wallpaper](https://web.archive.org/web/20050502000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-genju-falls-2005-04-08) and it was then that I noticed that it has three eyes. Two on the side and one in the center, which would seem to imply that it’s an oni. Is this in fact the case?"  
+**Q:** "I was looking at the [Genju of the Falls wallpaper](/en/articles/feature/2005/04-08-wallpaper-of-the-week-genju-of-the-falls) and it was then that I noticed that it has three eyes. Two on the side and one in the center, which would seem to imply that it’s an oni. Is this in fact the case?"  
  --David  
  Long Beach, CA
 

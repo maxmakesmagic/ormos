@@ -51,67 +51,67 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-*   [Sunday, 3:57 p.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#15)
+*   [Sunday, 3:57 p.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#15)
 
     Round Fifteen Round Up - The Numbers Game
 
 *   *by Rich Hagon*
 
-    [Podcast](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#14):
+    [Podcast](/en/articles/event-coverage/2010/11-27-day-2-coverage#14):
 
     And That's Why We Have Round Ten
 
 *   *by Tobi Henke*
 
-    [Sunday, 3:15 p.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#13)
+    [Sunday, 3:15 p.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#13)
 
     Good Plays, Bad Plays
 
 *   *by David Sutcliffe*
 
-    [Feature Match](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#12): Round Fourteen
+    [Feature Match](/en/articles/event-coverage/2010/11-27-day-2-coverage#12): Round Fourteen
 
     Lino Burgold vs. Victor Rubio
 
 *   *by Tobi Henke*
 
-    [Feature Match](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#11): Round Thirteen
+    [Feature Match](/en/articles/event-coverage/2010/11-27-day-2-coverage#11): Round Thirteen
 
     Mario Pascoli vs. Victor Rubio
 
 *   *by Tobi Henke*
 
-    [Sunday, 2:40 p.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#10)
+    [Sunday, 2:40 p.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#10)
 
     Drafting with Mario Pascoli
 
 *   *by David Sutcliffe*
 
-    [Sunday, 2:38 p.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#9)
+    [Sunday, 2:38 p.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#9)
 
     Photo Essay - Grand Prix Florence 2010
 
 *   *by Tobi Henke*
 
-    [Feature Match](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#8): Round Twelve
+    [Feature Match](/en/articles/event-coverage/2010/11-27-day-2-coverage#8): Round Twelve
 
     Kazuya Mitamura vs. Martin Juza
 
 *   *by Rich Hagon*
 
-    [Podcast](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#7):
+    [Podcast](/en/articles/event-coverage/2010/11-27-day-2-coverage#7):
 
     Keeping It Reale
 
 *   *by Tobi Henke*
 
-    [Sunday, 12:12 p.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#6)
+    [Sunday, 12:12 p.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#6)
 
     Preparing for Worlds
 
 *   *by David Sutcliffe*
 
-    [Sunday, 11:24a.m.](https://web.archive.org/web/20101127000000/http://magic.wizards.com/en/articles/archive/day-2-coverage-2010-11-27#5)
+    [Sunday, 11:24a.m.](/en/articles/event-coverage/2010/11-27-day-2-coverage#5)
 
     y One Undefeated Decks
 
@@ -479,7 +479,7 @@ With a big sigh of relief, Nakamura took the match - but he knew it had been clo
    
   
 
-*   **Sunday, 11:24a.m. – By Royal Appointment**
+*   <strong id="5">Sunday, 11:24a.m. – By Royal Appointment</strong>
 
     *by David Sutcliffe*
 
@@ -510,7 +510,7 @@ So, there you have it. By royal appointment you are hereby invited to the first 
    
   
 
-*   **Sunday, 12:12 p.m. – Preparing for Worlds**
+*   <strong id="6">Sunday, 12:12 p.m. – Preparing for Worlds</strong>
 
     *by Tobi Henke*
 
@@ -547,7 +547,7 @@ Tine Rus of the Slovenian national team gave a sad little chuckle when asked abo
    
   
 
-*   **Podcast - Keeping It Reale**
+*   <strong id="7">Podcast - Keeping It Reale</strong>
 
     *by Rich Hagon*
 
@@ -558,7 +558,7 @@ Ruel. Grafensteiner. Orsini-Jones. Karamazov. All pairs of brothers you might ex
    
   
 
-*   **Feature Match - Round Twelve: Kazuya Mitamura vs. Martin Juza**
+*   <strong id="8">Feature Match - Round Twelve: Kazuya Mitamura vs. Martin Juza</strong>
 
     *by Tobi Henke*
 
@@ -597,7 +597,7 @@ Kazuya Mitamura 1 - 2 Martin Juza
    
   
 
-*   **Sunday, 2:38 p.m. – Photo Essay - Grand Prix Florence 2010**
+*   <strong id="9">Sunday, 2:38 p.m. – Photo Essay - Grand Prix Florence 2010</strong>
 
     *by David Sutcliffe*
 
@@ -640,7 +640,7 @@ Kazuya Mitamura 1 - 2 Martin Juza
    
   
 
-*   **Sunday, 2:40 p.m. – Drafting with Mario Pascoli**
+*   <strong id="10">Sunday, 2:40 p.m. – Drafting with Mario Pascoli</strong>
 
     *by Tobi Henke*
 
@@ -680,7 +680,7 @@ P9: [Auriok Sunchaser](https://web.archive.org/web/20101127000000/https://gather
    
   
 
-*   **Feature Match - Round Thirteen: Mario Pascoli vs. Victor Rubio**
+*   <strong id="11">Feature Match - Round Thirteen: Mario Pascoli vs. Victor Rubio</strong>
 
     *by Tobi Henke*
 
@@ -711,7 +711,7 @@ Mario Pascoli 2 - 0 Victor Rubio
    
   
 
-*   **Feature Match - Round Fourteen: Lino Burgold vs. Victor Rubio**
+*   <strong id="12">Feature Match - Round Fourteen: Lino Burgold vs. Victor Rubio</strong>
 
     *by David Sutcliffe*
 
@@ -748,7 +748,7 @@ Burgold 0 - 2 Rubio
    
   
 
-*   **Sunday, 3:15 p.m. – Good Plays, Bad Plays**
+*   <strong id="13">Sunday, 3:15 p.m. – Good Plays, Bad Plays</strong>
 
     *by Tobi Henke*
 
@@ -767,7 +767,7 @@ And more fun with [Rusted Relic](https://web.archive.org/web/20101127000000/http
    
   
 
-*   **Podcast - And That's Why We Have Round Ten**
+*   <strong id="14">Podcast - And That's Why We Have Round Ten</strong>
 
     *by Rich Hagon*
 
@@ -778,7 +778,7 @@ While only the hardest of the hardcore players want to be in the building at mid
    
   
 
-*   **Sunday, 5:40 p.m. – Round Fifteen Round Up - The Numbers Game**
+*   <strong id="15">Sunday, 5:40 p.m. – Round Fifteen Round Up - The Numbers Game</strong>
 
     *by David Sutcliffe*
 

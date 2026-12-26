@@ -82,7 +82,7 @@ render_recovery:
 ---
 Send your rules questions to **Magic** Rules Manager John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20050409000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20050409000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 
-Here we are fresh from [silver-bordered land](https://web.archive.org/web/20050409000000/https://magic.wizards.com/en/articles/archive/april-school%E2%80%99s-day-2005-04-02). And none too soon, I'll say. Let's dig right in.
+Here we are fresh from [silver-bordered land](/en/articles/saturdayschool/2005/04-02-april-schools-day). And none too soon, I'll say. Let's dig right in.
 
 ![Orochi Hatchery](https://i.ormos.uk/d6/8c/d68c5a16073e968dfa57b545a34409b698da8e2e09af3d5f623df7ffa949c3c5.jpg)
 
@@ -150,7 +150,7 @@ Here we are fresh from [silver-bordered land](https://web.archive.org/web/200504
 
 **A**: Yes, though it's not exactly "through" the Zombie. Trample changes how you assign damage, so rather than having to assign all three to the Zombie, you only have to assign enough to be lethal. With a toughness of 2, that's 2 damage assigned to the Zombie, and the third can be assigned to the player. This will give you the option of drawing from the [Hystrodon](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon)'s triggered ability.
 
-**Q**: I've seen [the answer](https://web.archive.org/web/20050409000000/https://magic.wizards.com/en/articles/archive/so-betrayal-2005-01-29) about using [Chromatic Sphere](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) with [Thoughtcast](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). Can I play [Somber Hoverguard](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) the same way as [Thoughtcast](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast)? --Dylan H.
+**Q**: I've seen [the answer](/en/articles/saturdayschool/2005/01-29-so-this-is-betrayal) about using [Chromatic Sphere](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere) with [Thoughtcast](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast). Can I play [Somber Hoverguard](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Somber+Hoverguard) the same way as [Thoughtcast](https://web.archive.org/web/20050409000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtcast)? --Dylan H.
 
 **A**: The procedure is the same regardless of what type of spell you're playing. I'll spare you the extreme technical bits, but the order looks something like this:
 

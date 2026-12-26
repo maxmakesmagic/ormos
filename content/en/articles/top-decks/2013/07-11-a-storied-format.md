@@ -72,7 +72,7 @@ Commander is many things, but above all, it's social.
 
   
   
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct255_mise.jpg)](https://web.archive.org/web/20130711000000/https://magic.wizards.com/en/articles/archive/unhinged-arena-promos-2005-12-08)
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/ct/ct255_mise.jpg)](/en/articles/feature/2005/12-08-unhinged-arena-promos)
 
 The format is maintained with multiplayer in mind, although it isn't simply to have more players. Adding players three, four, or more doesn't inherently make a game more interesting. In fact, it usually slows the pace down and can create moments of boring tediousness. Lands need to be tapped and untapped, after all.
 

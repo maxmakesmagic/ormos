@@ -229,7 +229,7 @@ It was the first week of *Morningtide* Previews. This column is mostly about how
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
-It was Week Two of *Morningtide* Previews. The most notable thing about this column is that it began a format that I've used numerous times since, including [Achieving Zendikar, Part II](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/achieving-zendikar-part-ii-2009-09-14) from a few weeks ago. We started using the Visual Spoiler, and I used cards from it to run through the set to show all the different mechanical components of it.
+It was Week Two of *Morningtide* Previews. The most notable thing about this column is that it began a format that I've used numerous times since, including [Achieving Zendikar, Part II](/en/articles/makingmagic/2009/09-14-achieving-zendikar-part-ii) from a few weeks ago. We started using the Visual Spoiler, and I used cards from it to run through the set to show all the different mechanical components of it.
 
 **Week #317 (January 21, 2008) – "**[**The Amazing Race/Class**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/node/617616)**"**
 
@@ -407,7 +407,7 @@ The reason I write a lot of card by card design story columns is that readers se
 
 It was Mimic Week, and everyone was writing someone else's column trying to sound like them. This column was written by former House of Cards (now [From the Lab](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=FromtheLab&description=House%20of%20Cards)) columnist [Chris Millar](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Chris%20Millar) and was a riff on my "IM Legend" column. As usual, I don't grade other writers.
 
-**Week #343 (July 21, 2008) – "**[**Art Appreciation: Jeremy Jarvis**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/art-appreciation-jeremy-jarvis-2008-07-23)**"**
+**Week #343 (July 21, 2008) – "**[**Art Appreciation: Jeremy Jarvis**](/en/articles/feature/2008/07-23-art-appreciation-jeremy-jarvis)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -449,19 +449,19 @@ It was Labor Day, so no new Making Magic.
 
 Every year I like to examine the state of **Magic** design and look back at the year before. This time I was looking back at the *Lorwyn*/*Shadowmoor* mega block and was overall pretty positive. One of the complaints I keep getting each year has to do with my goals. We work a year ahead, and people complain that my goals are cheaty as I already know what we're doing. The thing I need to point out that I grade us not on whether we attempted to do the goal but on whether we were successful. Did the public like what we did in attempting to meet the goal? If the answer was no, then we failed the goal.
 
-**Week #350 (September 8, 2008) – "**[**Between a Rock and a Shard Place**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/between-rock-and-shard-place-2008-09-08)**"**
+**Week #350 (September 8, 2008) – "**[**Between a Rock and a Shard Place**](/en/articles/makingmagic/2008/09-08-between-a-rock-and-a-shard-place)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was the first week of *Shards of Alara* previews. I introduced the voluminous design team and talked about how the five shards were designed. No big arching three-parters like on large sets I've led.
 
-**Week #351 (September 15, 2008) – "**[**Shard Candy**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/shard-candy-2008-09-15)**"**
+**Week #351 (September 15, 2008) – "**[**Shard Candy**](/en/articles/feature/2008/09-15-shard-candy)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was the second preview week, and I went through the Visual Spoiler and talked about the many mechanical aspects of *Shards of Alara*.
 
-**Week #352 (September 22, 2008) – "**[**Shard Tricks**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/shard-tricks-2008-09-22)**"**
+**Week #352 (September 22, 2008) – "**[**Shard Tricks**](/en/articles/feature/2008/09-22-shard-tricks)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -491,49 +491,49 @@ I have a series of columns I refer to as my "personal ones." These are columns w
 
 It was Grixis Week, so Black got its turn in front of the microphone. When I started this series, Black and Red were the colors I was most interested in "hearing" from. Most people understand why White does what it does. Connecting to Black (or Red) requires more finesse.
 
-**Week #357 (October 27, 2008) – "**[**Cosmic Encounter, Part II**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/cosmic-encounter-part-ii-2008-10-27)**"**
+**Week #357 (October 27, 2008) – "**[**Cosmic Encounter, Part II**](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 The first column was about the preparation and everything connected to the wedding. Part II was about the ceremony itself. My biggest regret is that I had wanted to put video clips in the article of the ceremony, but some technical problems prevented that from happening.
 
-**Week #358 (November 3, 2008) – "**[**Searching Within**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/searching-within-2008-11-03)**"**
+**Week #358 (November 3, 2008) – "**[**Searching Within**](/en/articles/makingmagic/2008/11-03-searching-within)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 The shard weeks continue to hit back-to-back-to-back. It was Naya Week, so this column put Green on center stage.
 
-**Week #359 (November 10, 2008) – "**[**Design Seminars: The 10 Mental Locks**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/design-seminar-10-mental-locks-2008-11-10)**"**
+**Week #359 (November 10, 2008) – "**[**Design Seminars: The 10 Mental Locks**](/en/articles/makingmagic/2008/11-10-design-seminar-the-10-mental-locks)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 A while back I began doing **Magic** design seminar for R&D. Since I was already doing the work for the seminars, I decided to have a recurring column where I typed them up. This was the first one (although interestingly, not the actual first one I gave—for some reason I chose to do that second in the column). This article is all about crossing **Magic** design with my favorite book of all time, Dr. Roger Von Oech's *A Whack On The Side of the Head*, an excellent book on creative thinking.
 
-**Week #360 (November 17, 2008) – "**[**Striving for Perfection**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/striving-perfection-2008-11-17)**"**
+**Week #360 (November 17, 2008) – "**[**Striving for Perfection**](/en/articles/makingmagic/2008/11-16-striving-for-perfection)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was Esper Week, and Blue got a chance to explain how Blue sees the world.
 
-**Week #361 (November 24, 2008) – "**[**80,000 Words (with Director Commentary)**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/80000-words-director%E2%80%99s-commentary-2008-11-24)**"**
+**Week #361 (November 24, 2008) – "**[**80,000 Words (with Director Commentary)**](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary-3)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/ea/ff/eaff8cd025312498bfdfeb219d1c1b6b8468531a94186a0e5a76f39d8682bb0d.jpg)
 
 I had always wanted to do a column with director's commentary of a previous column. [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words-2), my all photo tour of Wizards, seemed like the perfect fit. It was interesting that many readers got mad that I "skipped" a week (two actually), when in fact I wrote over my average (around three thousand words) for each of these weeks. This is one of the columns much more about the people that make the game than the game itself. Note that even though the title doesn't reflect this, this is part I of II.
 
-**Week #362 (December 1, 2008) – "**[**Following Your Heart**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/following-your-heart-2008-12-01)**"**
+**Week #362 (December 1, 2008) – "**[**Following Your Heart**](/en/articles/makingmagic/2008/12-01-following-your-heart)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was Jund Week, and Red finally got a chance to talk. Of all my shard columns, I especially like how this one turned out as Red is a very misunderstood color.
 
-**Week #363 (December 8, 2008) – "**[**80,000 Words (with Director Commentary), Part II**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/80000-words-directors-commentary-part-ii-2008-12-08)**"**
+**Week #363 (December 8, 2008) – "**[**80,000 Words (with Director Commentary), Part II**](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-5)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/66/90/6690bcad210c353de938b45bd5e7adce3c7255097b9b32b6f94a2ecca36cd4ab.jpg)
 
 I had originally planned for this to be one article, but I had so much to say that I decided to break it into two parts. The second half mostly looks at Floor Three, home of the Pit (which is in turn the home of R&D).
 
-**Week #364 (December 15, 2008) – "**[**Reprints Charming**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/reprints-charming-2008-12-15)**"**
+**Week #364 (December 15, 2008) – "**[**Reprints Charming**](/en/articles/makingmagic/2008/12-15-reprints-charming)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)![](https://i.ormos.uk/6d/25/6d258d302a97a788d4b4f528825ecad4d4d4a1e24551d8f902fcee92e61665d3.jpg)
 
@@ -563,19 +563,19 @@ I wanted to start out 2009 on a good foot, so I wrote a very personal column tha
 
 I tried out something new with a subcolumn I called "Nuts & Bolts." The idea was that I would occasionally write a column about some design minutiae to show how much energy can go into one tiny facet of design. This particular column is all about how R&D uses card codes in Multiverse, our card database we use for design and development. Warning: this column is exceedingly dry. I haven't decided yet whether to bring "Nuts & Bolts" back. Feel free to let me know if you care one way or the other.
 
-**Week #369 (January 19, 2009) – "**[**When Worlds Collide, Part I**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/when-worlds-collide-part-i-2009-01-19)**"**
+**Week #369 (January 19, 2009) – "**[**When Worlds Collide, Part I**](/en/articles/makingmagic/2009/01-19-when-worlds-collide-part-i)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 This was the first week of *Conflux* previews. The article is solid, but it never really rises above.
 
-**Week #370 (January 26, 2009) – "**[**When Worlds Collide, Part II**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/when-worlds-collide-part-ii-2009-01-26)**"**
+**Week #370 (January 26, 2009) – "**[**When Worlds Collide, Part II**](/en/articles/makingmagic/2009/01-26-when-worlds-collide-part-ii)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 In the second week of *Conflux* previews, I continue my story of the design and talk a bit about the set's five-color theme.
 
-**Week #371 (February 2, 2009) – "**[**Party of Five**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/party-five-2009-02-02)**"**
+**Week #371 (February 2, 2009) – "**[**Party of Five**](/en/articles/feature/2009/02-02-party-of-five)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)![](https://i.ormos.uk/d0/e1/d0e1b2746617d82ef10837c577b3242b50e2de925b2d5d2cbf47405654a18b65.jpg)
 
@@ -593,61 +593,61 @@ One of the great joys of doing a weekly column is that I have the ability to occ
 
 I do so love my internet memes. This column came about because of a fad on Facebook where people wrote "25 Random Things" articles. This inspired me to write such an article for **Magic**. As an added bonus, I included the very list about myself that I put up on my Facebook page.
 
-**Week #374 (February 23, 2009) – "**[**Cycling Round The Track**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/cycling-round-track-2009-02-23)**"**
+**Week #374 (February 23, 2009) – "**[**Cycling Round The Track**](/en/articles/makingmagic/2009/02-23-cycling-round-the-track)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Cycling Week. Again. Cycling became the first topic to repeat a theme week. I had already written six different articles that had something to do with cyclingm yet I still managed to find a cycling relevant theme—the evolution of the cycling mechanic, oddly, had not yet been written about. The thing this column seems to have become famous for is a little throwaway line I had at the end of the column where I talked about having "CENSORED without CENSORED" coming up this fall. (Since then I have out the first CENSORED as being the word "kicker.")
 
-**Week #375 (March 2, 2009) – "**[**Magic Design Seminar: Looking Within**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/magic-design-seminar-looking-within-2009-03-02)**"**
+**Week #375 (March 2, 2009) – "**[**Magic Design Seminar: Looking Within**](/en/articles/makingmagic/2009/03-02-magic-design-seminar-looking-within)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 This column was based upon the very first design seminar I did and it talks about the fundamentals of **Magic** design (what actually makes the game tick) in a way I had never covered before. If **Magic** design is a topic you care at all about, I strongly urge you to give this column a look.
 
-**Week #376 (March 9, 2009) – "**[**Designing For Timmy**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/designing-timmy-2009-03-09)**"**
+**Week #376 (March 9, 2009) – "**[**Designing For Timmy**](/en/articles/makingmagic/2009/03-09-designing-for-timmy)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)![](https://i.ormos.uk/32/d6/32d60e7c208d13aad9f733f0fc544fc354526a3393dbaca80a58423f6fda289b.jpg)
 
 We decided to base three theme weeks on the player psychographics (Timmy, Johnny, and Spike). I decided for these weeks I would talk about the issues with designing cards for that psychographic. We started with Timmy, so this column is all about what designers have to do to make Timmy happy.
 
-**Week #377 (March 16, 2009) – "**[**Looking for a Good Mechanic**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/looking-good-mechanic-2009-03-16)**"**
+**Week #377 (March 16, 2009) – "**[**Looking for a Good Mechanic**](/en/articles/makingmagic/2009/03-16-looking-for-a-good-mechanic)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 I took the topic of fleshing out base mechanics at common and turned it into a little play. Instead of talking cards, this time I have talking mechanics. My only regret is that I somehow overlooked deathtouch, which is staple green and should clearly have had an "audition." I also really liked the treatment Monty Ashley and Tom Jenkot gave it when they laid it out to look like a script.
 
-**Week #378 (March 23, 2009) – "**[**Mana with All the Fixin's**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/mana-all-fixins-2009-03-23)**"**
+**Week #378 (March 23, 2009) – "**[**Mana with All the Fixin's**](/en/articles/makingmagic/2009/03-23-mana-with-all-the-fixins)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Mana Fixing Week so I spent my column talking about all the different ways design can help smooth out mana problems. There are a lot more tools to do this than you might realize at first blush. This is another one of my columns that's dry but packed with minutiae.
 
-**Week #379 (March 30, 2009) – "**[**Other People's Shoes**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/other-peoples-shoes-2009-03-30)**"**
+**Week #379 (March 30, 2009) – "**[**Other People's Shoes**](/en/articles/makingmagic/2009/03-30-other-peoples-shoes)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 This column is about the troubles of designing for players unlike oneself. This was one of my columns that I suggested designers in R&D read, as it is a very relevant topic.
 
-**Week #380 (April 6, 2009) – "**[**If I Had a Nicol...**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/if-i-had-nicol-2009-04-06)**"**
+**Week #380 (April 6, 2009) – "**[**If I Had a Nicol...**](/en/articles/makingmagic/2009/04-06-if-i-had-a-nicol)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/5f/e4/5fe463657ec420818c338d54b55fd8a19090ecbf91566de4c40a559587c954d4.jpg)
 
 Often in my column I will embrace topics that interest me and find connections by which they tie into **Magic** design. This column very much tied to my screenwriter days as I explored what makes a good villain. While there is plenty that is directly relevant to **Magic**, this column also has a lot of pointers about how to craft good villains.
 
-**Week #381 (April 13, 2009) – "**[**Solid Gold**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/solid-gold-2009-04-13)**"**
+**Week #381 (April 13, 2009) – "**[**Solid Gold**](/en/articles/feature/2009/04-13-solid-gold)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was the first week of *Alara Reborn* previews, and this column is all about the problems the team had when trying to make an all-gold set. As I said up front when Aaron took the assignment: "It's a lot harder to do than you think."
 
-**Week #382 (April 20, 2009) – "**[**Goldfingers**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/goldfingers-2009-04-20)**"**
+**Week #382 (April 20, 2009) – "**[**Goldfingers**](/en/articles/makingmagic/2009/04-20-goldfingers)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 Last week was about the problems of an all-gold design. The next week's column is about the answers to those problems.
 
-**Week #383 (April 27, 2009) – "**[**Outside View**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/outside-view-2009-04-27)**"**
+**Week #383 (April 27, 2009) – "**[**Outside View**](/en/articles/feature/2009/04-27-an-outside-view)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -671,49 +671,49 @@ While I was very unhappy with my column in the style of a Facebook page, I am mu
 
 It was Solid Gold Week, so I talked about dancing on television. Well, I would have if I knew anything about that topic. Instead, I used my column to tell stories about multicolored cards I had designed.
 
-**Week #387 (May 25, 2009) – "**[**Golden Oldies**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/golden-oldies-2009-05-25)**" (REPEAT)** 
+**Week #387 (May 25, 2009) – "**[**Golden Oldies**](/en/articles/makingmagic/2009/05-25-golden-oldies)**" (REPEAT)** 
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was my birthday, so the United States government had a national holiday and I had a day off. Oh yeah, it was also Memorial Day.
 
-**Week #388 (June 1, 2009) – "**[**Once Upon a Time**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/once-upon-time-2009-06-01)**"**
+**Week #388 (June 1, 2009) – "**[**Once Upon a Time**](/en/articles/makingmagic/2009/06-01-once-upon-a-time)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)![](https://i.ormos.uk/f6/08/f6089d9d8888dea9d1b3fbf4dc2727fa19a673f8b8a04d15bc644cf96921d43b.jpg)
 
 It was Origin Stories Week, and as **Magic**'s origin story was being covered in the feature, I decided to tell my origin story with **Magic**. This is the definitive story of how I came to learn of **Magic**. As that time coincides with the game's very beginning, it also reveals a lot about how **Magic** functioned during its first year.
 
-**Week #389 (June 8, 2009) – "**[**Tweet Talk**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/tweet-talk-2009-06-08)**"**
+**Week #389 (June 8, 2009) – "**[**Tweet Talk**](/en/articles/makingmagic/2009/06-08-tweet-talk)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 I did a mailbag column with one small twist. Instead of responding to email, I responded to tweets (what posts on Twitter are called—that might help explain the column's name). I really liked how this worked and will most likely do another Twitter-based mailbag column.
 
-**Week #390 (June 15, 2009) – "**[**A View From the Top**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/view-top-2009-06-15)**"**
+**Week #390 (June 15, 2009) – "**[**A View From the Top**](/en/articles/makingmagic/2009/06-15-a-view-from-the-top)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)![](https://i.ormos.uk/f4/77/f4770c1a84cb718d8889a53918a3ba7538b5e5d078c41d13ef93db614a2ae259.jpg)
 
 It was Top Down Week, so I decided to do a top-down design as I wrote my column. I got the idea from my Twitter feed and went from there. I really like how this column came out and will probably be doing more "design before your eyes" style columns.
 
-**Week #391 (June 22, 2009) – "**[**Magic Lessons**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/magic-lessons-2009-06-22)**"**
+**Week #391 (June 22, 2009) – "**[**Magic Lessons**](/en/articles/makingmagic/2009/06-22-magic-lessons)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 While I am often the one to break controversial big changes to the players, I somehow got off the hook and Aaron wrote the article explaining the rules changes that accompanied ***Magic** 2010*. This column was my chance to explain the one rules change I had championed: the removal of mana burn. Many readers were upset, as they really wanted to hear about the changes to **Magic**'s combat system. I would touch upon that issue a few columns later.
 
-**Week #392 (June 29, 2009) – "**[**Resonate Eight Days a Week**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/resonate-days-week-2009-06-29)**"**
+**Week #392 (June 29, 2009) – "**[**Resonate Eight Days a Week**](/en/articles/makingmagic/2009/06-29-resonate-days-a-week)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was the first week of **Magic 2010** previews so I hit upon a theme very important to M10 – resonance. I believe this is probably the first **Magic** article to ever use the film *Terms of Endearment* as an example to make a point. This column was going to be called "Resonate Is Enough" until Kelly pointed out that I had already written a feature and a column ([Hate Is Enough](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/hate-enough-2002-02-19-0) and [Innovate Is Enough](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/node/617661)) referencing the show "Eight Is Enough" so we changed the title to a Beatles reference instead. I also learned that Kelly had never heard of the show.
 
-**Week #393 (July 6, 2009) – "**[**Drop and Give Me 2010**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/drop-and-give-me-2010-2009-07-06)**"**
+**Week #393 (July 6, 2009) – "**[**Drop and Give Me 2010**](/en/articles/feature/2009/07-06-drop-and-give-me-2010)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Week Two of M10 previews. The most famous thing about this article is that I previewed Baneslayer Angel, which has gone on to be one of the iconic cards of the set (well, along with Lightning Bolt).
 
-**Week #394 (July 13, 2009) – "**[**Feeling Blue**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/feeling-blue-2009-07-13)**"**
+**Week #394 (July 13, 2009) – "**[**Feeling Blue**](/en/articles/makingmagic/2009/07-13-feeling-blue)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -725,13 +725,13 @@ This column is about as behind-the-scenes as it gets. With Aaron's help I was ab
 
 It was Favorite Flavor Week, so I took the time to talk about some my favorite flavored cards, all of which just happened to have silver borders. Looking back, while I like my list, I'm a bit embarrassed that I forgot one of the most flavorful *Un*-cards of all time: [B.F.M. (Big Furry Monster)](https://web.archive.org/web/20090928000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=B.F.M.%2B%2528Big%2BFurry%2BMonster%2529) Oops.
 
-**Week #396 (July 27, 2009) – "**[**Decisions, Decisions, Part I**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/decisions-decisions-part-i-2009-07-27)**"**
+**Week #396 (July 27, 2009) – "**[**Decisions, Decisions, Part I**](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 This is one of those columns that I like the topic but looking back feel that I didn't do as good a job explaining what I wanted to say as well as I could. Choosing the right decisions for players to make is about as fundamental to game design as it comes, but I think I needed to hit the topic in a little more narrowly focused way. I was simply covering too much area, and as such it isn't as clear how everything ties together as I would like.
 
-**Week #397 (August 4, 2009) – "**[**Designing for Johnny**](https://web.archive.org/web/20090928000000/https://magic.wizards.com/en/articles/archive/designing-johnny-2009-08-03)**"**
+**Week #397 (August 4, 2009) – "**[**Designing for Johnny**](/en/articles/makingmagic/2009/08-03-designing-for-johnny)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 

@@ -251,7 +251,7 @@ While I hope your [Prerelease experience](https://web.archive.org/web/2012092500
 
 I received four [Kresh the Bloodbraided](https://web.archive.org/web/20120925000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kresh+the+Bloodbraided) decks through email feedback, and it was the only commander who had some sent in up front. Curiously, he scored the lowest here. But some of the reasons I like Kresh happen to match up to things Jarad, Golgari Lich Lord can do. I'm glad almost half of you are behind seeing the Golgari leader immortalized with a Commander deck, because we're going to have the chance to do that soon.
 
-For a sneak peek into the future of themes, you can check out **DailyMTG.com**'s editor [Trick's theme breakdown](https://web.archive.org/web/20120925000000/https://magic.wizards.com/en/articles/archive/theme-weeks-all-2012-09-21). It won't be long until the Golgari get a chance to shine in the darkness.
+For a sneak peek into the future of themes, you can check out **DailyMTG.com**'s editor [Trick's theme breakdown](/en/articles/feature/2012/09-21-theme-weeks-for-all). It won't be long until the Golgari get a chance to shine in the darkness.
 
 Join us next week when we get to populating some fields. See you then!
 

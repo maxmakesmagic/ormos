@@ -59,7 +59,7 @@ Hi, everyone in ether-land. I’m a **Magic** editor here at Wizards of the Coas
 
 Okay, that was a non sequitur. Our website editor, the esteemed Mr. Forsythe, overheard me loudly complaining about how this ability doesn’t make much sense, so he roped me into writing this article. (We’ve all been getting a lot more careful about what we say when he’s around lately...)
 
-If you checked out Monday’s [Magic Arcana](https://web.archive.org/web/20020306000000/https://magic.wizards.com/en/articles/archive/legends-product-images-2002-03-04), you saw the booster insert that outlined this ability. It’s pretty dense, though, so I’ll guide you through it.
+If you checked out Monday’s [Magic Arcana](/en/articles/arcana/2002/03-04-legends-product-images), you saw the booster insert that outlined this ability. It’s pretty dense, though, so I’ll guide you through it.
 
 <table><tbody><tr><td><br><i>Complicating the complicated: banding probably didn't need a new twist</i></td>&#10;		</tr></tbody></table>
 

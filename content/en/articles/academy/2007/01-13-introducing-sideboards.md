@@ -203,7 +203,7 @@ In a tournament a sideboard plan might suddenly seem not to be working, or you m
 
 Further reading from Mike Flores:  
 [The Craft of Sideboarding](/en/articles/swimmingwithsharks/2006/10-12-the-craft-of-sideboarding)  
-[Wish You Were Here](https://web.archive.org/web/20070113000000/https://magic.wizards.com/en/articles/archive/craft-sideboarding-2006-12-28)
+[Wish You Were Here](/en/articles/swimmingwithsharks/2006/12-28-the-craft-of-sideboarding)
 
 See you next week!
 

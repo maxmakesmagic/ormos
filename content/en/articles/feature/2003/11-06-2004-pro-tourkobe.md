@@ -154,7 +154,7 @@ The following hotels are a short train ride from the tournament site.
 
 Player registration will occur at the tournament site 4:00–8:00 P.M. on Thursday, February 26th, 2002.
 
-Players must have a signed waiver and consent form to compete at Pro Tour–Kobe. Forms can be downloaded at [wizards.com/protour](https://web.archive.org/web/20031106000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian's signature on these forms.
+Players must have a signed waiver and consent form to compete at Pro Tour–Kobe. Forms can be downloaded at [wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian's signature on these forms.
 
 Return the registration and waiver forms to Wizards of the Coast or bring them with you to registration. We will make forms available for competitors at registration, if necessary.
 

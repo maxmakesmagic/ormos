@@ -103,7 +103,7 @@ For those of you who enjoy my personal columns, here's the cream of the crop of 
 *   [My time as a runner](/en/articles/makingmagic/2007/03-05-tales-of-a-runner)
 *   [My time on Roseanne](/en/articles/makingmagic/2011/12-26-a-roseanne-by-any-other-name)
 *   [My wedding, Part 1](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i)
-*   [My wedding, Part 2](https://web.archive.org/web/20121105000000/https://magic.wizards.com/en/articles/archive/cosmic-encounter-part-ii-2008-10-27)
+*   [My wedding, Part 2](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii)
 *   [My resolutions](/en/articles/makingmagic/2009/01-05-resolutions)
 *   [My life lessons, Part 1](/en/articles/makingmagic/2006/02-20-life-lessons-part-i)
 *   [My life lessons, Part 2](/en/articles/makingmagic/2006/03-06-life-lessons-part-ii)

@@ -71,7 +71,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/57/a1/57a1b30de17488e959e6efd5e1339ba6243939be4380ebb3e8c81cbdc17d4dbc.jpg)
 
-*Before there was Mirrodin, there was Karn, its creator. And before there was Karn, there was the planeswalker Urza, who created Karn. While Mark Rosewater explains [how the world of Mirrodin took shape](https://web.archive.org/web/20110321000000/https://magic.wizards.com/en/articles/archive/looking-mirrodin-2011-03-21), this article from* The Duelist #32 *paints a surprisingly similar picture of the worldbuilding done even further back in **Magic**'s past.*
+*Before there was Mirrodin, there was Karn, its creator. And before there was Karn, there was the planeswalker Urza, who created Karn. While Mark Rosewater explains [how the world of Mirrodin took shape](/en/articles/makingmagic/2011/03-21-looking-in-the-mirrodin), this article from* The Duelist #32 *paints a surprisingly similar picture of the worldbuilding done even further back in **Magic**'s past.*
 
 *What's more, the threat of Phyrexia looms even here (and the* Urza's Saga *Conceptual team describes the origin of their uniquely hideous brand of monstrosity). Through Karn, Mirrodin was entangled with Phyrexia from well before it even existed.*
 

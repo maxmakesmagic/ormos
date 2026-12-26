@@ -53,7 +53,7 @@ archive_source:
   sha256: 907f793071f767d285930b5147c17a9290cda52a667b17f8088542aaccf569e1
 render_recovery: []
 ---
-This week's wallpaper is not from a **Magic** card. Instead, it's Aleksi Briclot's battle scene that was commissioned for the *Mirrodin Besieged* [display boxes](https://web.archive.org/web/20110114000000/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-boosters-2011-01-11). Enjoy.
+This week's wallpaper is not from a **Magic** card. Instead, it's Aleksi Briclot's battle scene that was commissioned for the *Mirrodin Besieged* [display boxes](/en/articles/arcana/2011/01-11-mirrodin-besieged-boosters-2). Enjoy.
 
 [![Mirrodin Besieged Battle Scene](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/625_thumb.jpg)](http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsbattle_1280x960.jpg)  
 [1024x768 pixels](http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsbattle_1024x768.jpg)  

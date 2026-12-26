@@ -134,7 +134,7 @@ From time to time, I say that I expect one day we'll do another Great Designer S
 
 **Kenneth Nagle**
 
-Here's how much design Ken is doing these days—I just wrote his bio for a design team in [*last week's* column](https://web.archive.org/web/20090907000000/https://magic.wizards.com/en/articles/archive/planechasing-your-dream-2009-08-31). R&D has few people that are solely designers—that is, people whose sole responsibility is to do design (it has a lot of people that design on the side, though). Ken is one of these people, so he is constantly jumping from design team to design team. (Unlike me, Ken actually has the time to work on the designs of some of our other games.) While all our designers are excellent, I dub Ken the "up and comer." You'll be seeing his name on a lot of upcoming **Magic** sets, including *Worldwake*, Ken's first set as lead designer.
+Here's how much design Ken is doing these days—I just wrote his bio for a design team in [*last week's* column](/en/articles/makingmagic/2009/08-31-planechasing-your-dream). R&D has few people that are solely designers—that is, people whose sole responsibility is to do design (it has a lot of people that design on the side, though). Ken is one of these people, so he is constantly jumping from design team to design team. (Unlike me, Ken actually has the time to work on the designs of some of our other games.) While all our designers are excellent, I dub Ken the "up and comer." You'll be seeing his name on a lot of upcoming **Magic** sets, including *Worldwake*, Ken's first set as lead designer.
 
 ![Matt Place](https://i.ormos.uk/ea/a3/eaa36db8b94a55ec752ca93412586ac318b349d51a69f2f46c61d00f9c6668ab.jpg)
 

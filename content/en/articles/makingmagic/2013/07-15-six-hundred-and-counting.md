@@ -149,7 +149,7 @@ If you like today's column, you should like this one as well as this was my last
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
-This column is number two in a mega-cycle of mailbag columns where I have the players ask me questions, each starting off with a different question word. The first year was "How" ([Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) & [Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/making-memories-2010-08-09)) and this column was "Why."
+This column is number two in a mega-cycle of mailbag columns where I have the players ask me questions, each starting off with a different question word. The first year was "How" ([Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) & [Part 2](/en/articles/feature/2010/08-09-making-memories)) and this column was "Why."
 
 I am a big fan of mailbag columns, as I love having the input from my readers on what they want to know. I also started using [Twitter](https://twitter.com/maro254) to get my questions as it makes sure they are all short and to the point. The article is all over the board on topics, but that's exactly the kind of article it wants to be.
 
@@ -168,25 +168,25 @@ So, *Innistrad* previews began and this article talks about the creation of the 
 
 I also want to point out that this is one of my favorite article titles of all time.
 
-**Week #505 (September 5, 2011) – "[C'mon *Innistrad*, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/cmon-innistrad-part-1-2011-09-05) "** 
+**Week #505 (September 5, 2011) – "[C'mon *Innistrad*, Part 1](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1) "** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 This was week two of *Innistrad* previews, where I started explaining how we chose the monsters to populate our Gothic horror world.
 
-**Week #506 (September 12, 2011) – "[C'mon *Innistrad*, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/cmon-innistrad-part-2-2011-09-12) "** 
+**Week #506 (September 12, 2011) – "[C'mon *Innistrad*, Part 2](/en/articles/makingmagic/2011/09-12-cmon-innistrad-part-2) "** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 This was the third Preview Week, but Part 2. In it, I talk about how we chose all the mechanics for the block (save double-faced cards and tribal, which I had talked about the two weeks prior).
 
-**Week #507 (September 19, 2011) – "[Scary Stories, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/scary-stories-part-1-2011-09-19) "** 
+**Week #507 (September 19, 2011) – "[Scary Stories, Part 1](/en/articles/makingmagic/2011/09-19-scary-stories-part-1) "** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 One of the big advantages of top-down design is you get a lot of awesome card-by-card design stories. My card articles are usually popular, but I feel this one (and Part 2) are a cut above my normal card articles, as *Innistrad* design just had so many fun stories to tell.
 
-**Week #508 (September 26, 2011) – "[Scary Stories, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/scary-stories-part-2-2011-09-26) "** 
+**Week #508 (September 26, 2011) – "[Scary Stories, Part 2](/en/articles/makingmagic/2011/09-26-scary-stories-part-2) "** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
@@ -198,7 +198,7 @@ I had so many great stories to tell about *Innistrad* card design that I couldn'
 
 The key to a truly great behind-the-scene design story is having had enough happen that it can fill up an entire article. The design of Werewolves was a lengthy and complex endeavor that led to a compelling article.
 
-**Week #510 (October 10, 2011) – "[Unanswered Questions: *Innistrad*](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/unanswered-questions-innistrad-2011-10-10) "** 
+**Week #510 (October 10, 2011) – "[Unanswered Questions: *Innistrad*](/en/articles/feature/2011/10-10-unanswered-questions-innistrad) "** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
@@ -212,7 +212,7 @@ I don't want to say too much about this article if you've never read it, because
 
 ![](https://i.ormos.uk/47/b6/47b61067766f5dd2e1b07dbd7a7c73b60e3024bfcad7eb39b3e8bb9b612391f0.jpg)
 
-**Week #512 (October 24, 2011) – "[Ten Things Every Game Needs, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/ten-things-every-game-needs-part-1-2011-10-24)"** 
+**Week #512 (October 24, 2011) – "[Ten Things Every Game Needs, Part 1](/en/articles/makingmagic/2011/10-24-ten-things-every-game-needs-part-1)"** 
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)  
  ![](https://i.ormos.uk/d8/e6/d8e6937caaff49fdeea818ad224b2a94d95db25eda6ae3e12880f4052d730c19.jpg)
@@ -221,31 +221,31 @@ This two-parter is probably the best intro to game design article I have ever wr
 
  
 
-**Week #513 (October 31, 2011) – "[A Modern Sensibility](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/modern-sensibility-2011-10-31)"** 
+**Week #513 (October 31, 2011) – "[A Modern Sensibility](/en/articles/makingmagic/2011/10-31-a-modern-sensibility)"** 
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)
 
 Looking back at this stretch, I was on fire. It was Modern Week and I decided to talk about how modern **Magic** design (as opposed to design for the Modern format) differed from **Magic** design of the past. This is a good insight into much of the lessons design had learned and explains many of the facets we care about when designing today.
 
-**Week #514 (November 7, 2011) – "[Ten Things Every Game Needs, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/ten-things-every-game-needs-part-2-2011-11-07)"** 
+**Week #514 (November 7, 2011) – "[Ten Things Every Game Needs, Part 2](/en/articles/makingmagic/2011/11-07-ten-things-every-game-needs-part-2)"** 
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)
 
 This is the second part of my article on my talk to my daughter's class. It and the first part is one of the most-read articles I have ever written. ("[Timmy, Johnny, Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike)" and [the revisit of that article](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) are still #1 and #2.)
 
-**Week #515 (November 14, 2011) – "[Grave Consequences, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/grave-consequences-part-1-2011-11-14)"** 
+**Week #515 (November 14, 2011) – "[Grave Consequences, Part 1](/en/articles/makingmagic/2011/11-14-grave-consequences-part-1)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 It was Graveyard Week, so I told a bunch of stories about graveyard-related cards I'd designed. As I'm a huge fan of the graveyard, that means a number of high-profile cards get talked about.
 
-**Week #516 (November 21, 2011) – "[Grave Consequences, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/grave-consequences-part-2-2011-11-21)"** 
+**Week #516 (November 21, 2011) – "[Grave Consequences, Part 2](/en/articles/makingmagic/2011/11-21-grave-consequences-part-2)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 I had designed so many graveyard-relevant cards that I needed a second article to tell all the stories. (Well, not all the stories—I've made a lot of graveyard-relevant cards.)
 
-**Week #517 (November 28, 2011) – "[Eighteen Years](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/eighteen-years-2011-11-28)"** 
+**Week #517 (November 28, 2011) – "[Eighteen Years](/en/articles/feature/2011/11-28-eighteen-years)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
@@ -259,7 +259,7 @@ It was Transformation Week, so I talked about the transformation of **Magic** R&
 
 There are few things that have had a bigger impact on **Magic** design and development than something we call New World Order. If you've never heard of it, or have but don't quite understand what it is, here's the article where I introduced the idea to the world and spelled it all out. If you care one iota about **Magic** design, this is a must read.
 
-**Week #519 (December 12, 2011) – "[Flashback to the Future](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/flashback-future-2011-12-12)"** 
+**Week #519 (December 12, 2011) – "[Flashback to the Future](/en/articles/feature/2011/12-12-flashback-to-the-future)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
@@ -277,38 +277,38 @@ Every winter, I get two weeks off while we run two best-of weeks. My two-parter 
 
 My other pick is an article from earlier in the year (meaning it showed up in "[Five Hundred and Counting](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/five-hundred-and-counting-2011-08-08-0)") about my time as a writer on Roseanne. This is one of my most personal articles and the first and third parts are some of my best writing. The second part is okay for me and it tells a lot of behind-the-scenes Roseanne stuff, but it doesn't match up to the other two parts.
 
-**Week #522 (January 2, 2012) – "[Turning Ten](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/turning-ten-2012-01-02)"** 
+**Week #522 (January 2, 2012) – "[Turning Ten](/en/articles/makingmagic/2012/01-02-turning-ten)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 It was the website's 10th anniversary so I finally got around to telling the story behind how the website got together. It includes the hiring of [Aaron Forsythe](https://web.archive.org/web/20140127032524/http://www.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe) and many other juicy tidbits.
 
-**Week #523 (January 9, 2012) – "[Dancing in the *Dark Ascension*, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-1-2012-01-09) "** 
+**Week #523 (January 9, 2012) – "[Dancing in the *Dark Ascension*, Part 1](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1) "** 
 
 ![](https://i.ormos.uk/6e/7d/6e7dcfb32fbd32f3dc101f9c9f502987e35e72fe1086b37f45483303660b8003.jpg)
 
 I had quite a run of four- and five-star articles but the run ends here. It was the first *Dark Ascension* Preview Week, and I explained how the set came together, but *Dark Ascension* just didn't have the stories of *Innistrad*.
 
-**Week #524 (January 16, 2012) – "[Dancing in the *Dark Ascension*, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-2-2012-01-16) "** 
+**Week #524 (January 16, 2012) – "[Dancing in the *Dark Ascension*, Part 2](/en/articles/feature/2012/01-16-dancing-in-the-dark-ascension-part-2) "** 
 
 ![](https://i.ormos.uk/6e/7d/6e7dcfb32fbd32f3dc101f9c9f502987e35e72fe1086b37f45483303660b8003.jpg)
 
 Part 2 is a little more gripping than Part 1, mostly because I was able to start showing *Dark Ascension* cards to make my point, but I'd still say it's firmly in the three-star camp. If you like *Dark Ascension*, the article does a good job of mapping out what the parameters were of the design. My favorite part of the article is the story where I explain how my wife helped create undying.
 
-**Week #525 (January 23, 2012) – "[Dark Shadows, Part 1](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/dark-shadows-part-1-2012-01-23)"** 
+**Week #525 (January 23, 2012) – "[Dark Shadows, Part 1](/en/articles/makingmagic/2012/01-23-dark-shadows-part-1)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)  
  ![](https://i.ormos.uk/fb/fa/fbfa754d73d194bf23908be5a54fe7a74827ef99ce96e2e7a5e04954c2809124.jpg)
 
 The card-by-card stories of *Dark Ascension* are a bit more compelling than the larger-set design stories. Usually, in the sets I lead, I have a lot more card-by-card stories to tell and thus my overall quality level of stories is a touch higher.
 
-**Week #526 (January 30, 2012) – "[Dark Shadows, Part 2](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/dark-shadows-part-2-2012-01-30)"** 
+**Week #526 (January 30, 2012) – "[Dark Shadows, Part 2](/en/articles/makingmagic/2012/01-30-dark-shadows-part-2)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 
 The card-by-card stories of *Dark Ascension* are a bit more compelling than the larger set design stories. Usually, the sets I lead, I have a lot more card-by-card stories to tell and thus my overall quality level of stories is a touch higher.
 
-**Week #527 (February 6, 2012) – "[Dark Shadows, Part 3](https://web.archive.org/web/20130715000000/https://magic.wizards.com/en/articles/archive/dark-shadows-part-3-2012-02-06)"** 
+**Week #527 (February 6, 2012) – "[Dark Shadows, Part 3](/en/articles/makingmagic/2012/02-06-dark-shadows-part-3)"** 
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg)
 

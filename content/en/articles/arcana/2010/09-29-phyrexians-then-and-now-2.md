@@ -61,7 +61,7 @@ archive_source:
   sha256: 2334eef7503284a2eac0ccc9f0caceac8d56c32f66af44b8bd65c8de51a8ae4c
 render_recovery: []
 ---
-We've spent a few [recent](https://web.archive.org/web/20100929000000/https://magic.wizards.com/en/articles/archive/know-your-myr-2010-09-20) [Arcanas](https://web.archive.org/web/20100929000000/https://magic.wizards.com/en/articles/archive/copperhorn-2010-09-27) looking at how the world of Mirrodin has changed between the days of *Mirrodin* and *Scars of Mirrodin*. But how about the Phyrexians?
+We've spent a few [recent](/en/articles/arcana/2010/09-20-know-your-myr) [Arcanas](/en/articles/arcana/2010/09-27-copperhorn-2) looking at how the world of Mirrodin has changed between the days of *Mirrodin* and *Scars of Mirrodin*. But how about the Phyrexians?
 
 Well, let's take a look at some cards from [Phyrexia vs. the Coalition](https://web.archive.org/web/20100929000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/phyrexiavsthecoalition/productinfo) and contrast them with cards in *Scars of Mirrodin*. That sounds fun, right?
 

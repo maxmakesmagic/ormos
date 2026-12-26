@@ -81,7 +81,7 @@ render_recovery: []
 
 *This article originally appeared on June 7th, 2004.*
 
-You know, I really miss the first six months or so of [Mark Gottlieb's tenure](https://web.archive.org/web/20041227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MarkGottlieb) at House of Cards. I had [quit](https://web.archive.org/web/20041227000000/https://magic.wizards.com/en/articles/archive/see-you-flip-side-2003-02-27) the column to focus on writing fiction, yet every Thursday I could sit back and enjoy the Message Boards, in which outraged fans would call for Mark's head and yearn for my triumphant return.
+You know, I really miss the first six months or so of [Mark Gottlieb's tenure](https://web.archive.org/web/20041227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MarkGottlieb) at House of Cards. I had [quit](/en/articles/houseofcards/2003/02-27-see-you-on-the-flip-side) the column to focus on writing fiction, yet every Thursday I could sit back and enjoy the Message Boards, in which outraged fans would call for Mark's head and yearn for my triumphant return.
 
 Then, slowly, my so-called-fans began to realize that Mark was actually pretty funny. In fact, he was probably funnier than What's-His-Name. And he was certainly a better writer. And you know, now that you mention it, his decks were actually more wacky and outrageous. Now every Thursday I have to suffer through a parade of “Can't MaGo write, like, every day?” and “MaGo's best yet!” and “I want to bury myself in MaGo's new beard!” As his popularity has grown, I have come to one inexorable conclusion:
 

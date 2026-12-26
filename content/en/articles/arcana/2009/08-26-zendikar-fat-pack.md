@@ -79,7 +79,7 @@ Okay, enough stalling. Let's do this!
 *   A learn-to-play insert
 *   An excerpt from *Path of the Planeswalker* (the full version of *Path of the Planeswalker* collects 8 issues and over 160 pages of expertly painted comics. It includes a bonus comic not yet available on the web. *Path of the Planewalker* will be in book and comic stores everywhere early 2010)
 *   An exclusive *Zendikar* Spindown Life Counter, and finally
-*   A pack of 40 *Zendikar* basic land—yes, the full-art kind, as seen [here](https://web.archive.org/web/20090826000000/https://magic.wizards.com/en/articles/archive/zendikar-forests-and-wallpaper-week-2009-08-14).
+*   A pack of 40 *Zendikar* basic land—yes, the full-art kind, as seen [here](/en/articles/arcana/2009/08-14-zendikar-forests-and-wallpaper-of-the-week).
 
 [![](https://i.ormos.uk/fe/b0/feb09a0a14760d90c18bc869b7546c684d30313cd6b09859733c455ae8547c5b.jpg)  
 (Click here for today's results!)](https://magic.wizards.com/en/articles/archive/you-decided-2009-08-13)

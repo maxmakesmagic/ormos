@@ -153,7 +153,7 @@ The deck I let fate deal me actually has a Fated card in it. Wow. Now isn't that
 
 In any case, what we have here is an age-old **Magic** strategy that many of you are probably quite familiar with: burn! Lobbing fire straight at the opponent's noggin to kill him or her as fast as possible is this deck's tactic. It's not subtle—but it works.
 
-A lot of people believe Burn decks are self-playing and decisionless, the option of the uninformed player—but you may want to think again. Even Jon Finkel has armed himself with burn before; [at the World Championships](https://web.archive.org/web/20140311000000/https://magic.wizards.com/en/articles/archive/burn-2009-01-13), of all places!
+A lot of people believe Burn decks are self-playing and decisionless, the option of the uninformed player—but you may want to think again. Even Jon Finkel has armed himself with burn before; [at the World Championships](/en/articles/feature/2009/01-13-burn), of all places!
 
 The thing about Burn is that it falls into the category of deck that is really easy to play at 85% efficiency... but squeaking out those last 15% is something only seasoned Burn veterans can do. Watching Mountain-man Patrick Sullivan play Burn really opened my eyes to just how many tiny edges you can get. And not just through playing **Magic**, but through deck building as well.
 

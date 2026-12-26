@@ -172,7 +172,7 @@ When I designed Allies in *Zendikar*, I was aware that there were several things
 
 ![](https://i.ormos.uk/02/70/02700f163abaadcb61665aee3258112cbb544ce85c4db083f1aee6d91b32f109.jpg)
 
-I talked a little about the landfall instants [last week](https://web.archive.org/web/20100201000000/https://magic.wizards.com/en/articles/archive/multikick-seat-pants-2010-01-25), but there were a few more things to say about their design. Design has to be good at creating new mechanics, but an equal important skill is fleshing out the design space of an existing mechanic. I call this capacity "stretching"—that is, the ability to take a mechanic and figure out where it can expand. Part of block planning is to sketch out how each mechanic can be stretched and figure out where to put each piece.
+I talked a little about the landfall instants [last week](/en/articles/makingmagic/2010/01-25-a-multikick-in-the-seat-of-the-pants), but there were a few more things to say about their design. Design has to be good at creating new mechanics, but an equal important skill is fleshing out the design space of an existing mechanic. I call this capacity "stretching"—that is, the ability to take a mechanic and figure out where it can expand. Part of block planning is to sketch out how each mechanic can be stretched and figure out where to put each piece.
 
 ![](https://i.ormos.uk/72/d7/72d7fdce8cbcb9dc68f4c077e3c6691ac12afcdc1e79291283d5deecfcf888c0.jpg)
 

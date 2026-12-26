@@ -71,7 +71,7 @@ archive_source:
   sha256: fd1f3c65c414ff5a18873db00e93efd7de125ffa9a9d2d4012d2b3bc39106d0e
 render_recovery: []
 ---
-You remember *[Duel Decks: Jace vs. Chandra](https://web.archive.org/web/20100628000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_jacevschandra_productinfo)*, right? Two 60-card decks featuring keen alternate-art foils of [Jace Beleren](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and [Chandra Nalaar](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar). Now, do you also remember [the **Magic** manga](https://web.archive.org/web/20100628000000/https://magic.wizards.com/en/articles/archive/magic-manga-2010-03-02) from Dengeki-Maoh?
+You remember *[Duel Decks: Jace vs. Chandra](https://web.archive.org/web/20100628000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg_tcg_jacevschandra_productinfo)*, right? Two 60-card decks featuring keen alternate-art foils of [Jace Beleren](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace+Beleren) and [Chandra Nalaar](https://web.archive.org/web/20100628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar). Now, do you also remember [the **Magic** manga](/en/articles/arcana/2010/03-02-magic-manga) from Dengeki-Maoh?
 
 Here's the news. First, you can read [the manga online](http://dol.dengeki.com/mtg/comic/). If you don't read Japanese, all you need to do is get a copy of *The Purifying Fire* and follow along.
 

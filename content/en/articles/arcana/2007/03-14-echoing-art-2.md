@@ -73,7 +73,7 @@ In [Echoing Calm](https://web.archive.org/web/20070314000000/https://gatherer.wi
 ![](https://i.ormos.uk/92/1b/921b489fd0d3527222f9ad7341dac4da808d27a41c00333a51f82e32eabe04aa.jpg)  
 *Echoing Truth art by Greg Staples*
 
-[Echoing Truth](https://web.archive.org/web/20070314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) depicts a pair of dragons being washed away by waves from the Quicksilver Sea. (We’ve [seen before](https://web.archive.org/web/20070314000000/https://magic.wizards.com/en/articles/archive/dragons-echoing-truth-2004-04-27) what type of dragons these are in the art.)
+[Echoing Truth](https://web.archive.org/web/20070314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth) depicts a pair of dragons being washed away by waves from the Quicksilver Sea. (We’ve [seen before](/en/articles/arcana/2004/04-27-dragons-on-echoing-truth-2) what type of dragons these are in the art.)
 
 ![](https://i.ormos.uk/ba/26/ba26b6572c309e7eec4239d2236a624883698c8247c5b3cd62164ee348f98b22.jpg)  
 *Echoing Decay art by Greg Staples*
@@ -88,4 +88,4 @@ In [Echoing Decay](https://web.archive.org/web/20070314000000/https://gatherer.w
 ![](https://i.ormos.uk/63/3e/633e54707b4b364fabd5d575af085f3fd6a8e685186463fe1af34a18bcc52262.jpg)  
 *Echoing Courage art by Greg Staples*
 
-[Echoing Courage](https://web.archive.org/web/20070314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage) depicts human warriors in the [Tangle](https://web.archive.org/web/20070314000000/https://magic.wizards.com/en/articles/archive/mirrodin-environments-green-2003-11-19), Mirrodin’s metal forest, receiving the benefit of a spell of strength and growth.
+[Echoing Courage](https://web.archive.org/web/20070314000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Courage) depicts human warriors in the [Tangle](/en/articles/arcana/2003/11-19-mirrodin-environments-green), Mirrodin’s metal forest, receiving the benefit of a spell of strength and growth.

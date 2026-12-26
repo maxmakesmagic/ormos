@@ -77,6 +77,6 @@ Here's what each of them picked.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1168_mike.jpg)  
 
-The DailyMTG Podcast is available [in iTunes](https://itunes.apple.com/us/podcast/daily-mtg-podcast/id580713916?mt=2), or on [this very site](https://web.archive.org/web/20130213000000/https://magic.wizards.com/en/articles/archive/dailymtgcom-podcast-9-2013-02-05). And the hosts think they know more than you.
+The DailyMTG Podcast is available [in iTunes](https://itunes.apple.com/us/podcast/daily-mtg-podcast/id580713916?mt=2), or on [this very site](/en/articles/feature/2013/02-05-dailymtg-com-podcast-9). And the hosts think they know more than you.
 
 Think they're wrong? [Prove it](http://apps.facebook.com/magicfantasyprotour/).

@@ -93,7 +93,7 @@ Are you going to the Prerelease with a couple friends? If so, some Prereleases o
 
 Prizes for each of these events are determined by the event organizer; however, if you do well, there is a good chance you might be leaving with some extra Saviors of Kamigawa booster packs to open on your way home. 
 
-[](https://web.archive.org/web/20050516000000/https://magic.wizards.com/en/articles/archive/first-prerelease-card-2003-07-02)
+[](/en/articles/arcana/2003/07-02-first-prerelease-card)
 
 **Special Bonus**
 

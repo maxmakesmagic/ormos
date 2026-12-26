@@ -82,7 +82,7 @@ Ready to be a part of the **Magic** creation process?
 
 ### Week 12
 
-**[Furnace of Rath vs. Gratuitous Violence; Will-o'-the-Wisp sketch](https://web.archive.org/web/20040613000000/https://magic.wizards.com/en/articles/archive/selecting-ninth-edition-week-12-2004-08-30)** - [Furnace of Rath](https://web.archive.org/web/20040613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) WINS! Rob Alexander sketch WINS!
+**[Furnace of Rath vs. Gratuitous Violence; Will-o'-the-Wisp sketch](/en/articles/feature/2004/08-30-selecting-ninth-edition-week-12)** - [Furnace of Rath](https://web.archive.org/web/20040613000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+of+Rath) WINS! Rob Alexander sketch WINS!
 
 ### Week 11
 

@@ -95,7 +95,7 @@ render_recovery: []
 ---
 It is a rare occurrence here on **magicthegathering.com**—back-to-back non-theme weeks. Last week was the first week back (where we seldom do theme weeks) and next week is start of *Mirrodin Besieged* previews (and we seldom do theme weeks right before preview weeks). That means I have an extra week on my hands. I originally thought that today was the start of preview weeks but I chalk that up to the fact that I studied words in college instead of numbers, and thus I can't count.
 
-As I have a spare week to talk about whatever topic strikes my fancy, I thought I'd discuss something that came up for me while writing [last week's column](https://web.archive.org/web/20110110000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-3-2011-01-03). In fact, this is a topic that pops up often and while I've touched upon it, I've never given it the full column it deserves. Today I'm going to talk about something I don't talk all that much in my design column—development.
+As I have a spare week to talk about whatever topic strikes my fancy, I thought I'd discuss something that came up for me while writing [last week's column](/en/articles/makingmagic/2011/01-03-thats-going-to-leave-scars-part-3). In fact, this is a topic that pops up often and while I've touched upon it, I've never given it the full column it deserves. Today I'm going to talk about something I don't talk all that much in my design column—development.
 
 ### Arrested Development
 

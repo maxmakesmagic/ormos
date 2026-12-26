@@ -63,7 +63,7 @@ archive_source:
   sha256: 992406781e230f36da63383089bbff26123c99e0e0161367e02d41178e5d7785
 render_recovery: []
 ---
-As [announced last week](/en/articles/magiconline/2012/07-12-meet-the-new-magic-online), the new **Magic Online** starts its limited time Sneak Peek today! You can [download the new game client](https://web.archive.org/web/20120716000000/https://magic.wizards.com/en/articles/archive/download-magic-online-2012-07-12) right now and get started.
+As [announced last week](/en/articles/magiconline/2012/07-12-meet-the-new-magic-online), the new **Magic Online** starts its limited time Sneak Peek today! You can [download the new game client](/en/articles/feature/2012/07-12-download-magic-online) right now and get started.
 
 ![](https://i.ormos.uk/a3/c7/a3c7dae407a5e2e50419f313eccbe15641406cdd0972cd5965c3ebb1379f5961.jpg)
 

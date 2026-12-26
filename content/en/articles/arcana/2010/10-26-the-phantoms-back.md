@@ -89,7 +89,7 @@ Nope. Not much of a face there. Besides, this Alpha version is by [Jesper Myrfor
 
 > \*Artist proofs are **Magic** cards with blank backs, given to the artist that illustrated the image on the front. These can usually be purchased from the artist at conventions and other events or by contacting them directly.
 
-If you were playing **Magic** in 1997 you might have already known what the [Phantom Monster](https://web.archive.org/web/20101026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3929)'s front looked like from a *Duelist* cover, as featured in [last week's Feature Article](https://web.archive.org/web/20101026000000/https://magic.wizards.com/en/articles/archive/lost-shuffle-thoughts-game-design-2010-10-18).
+If you were playing **Magic** in 1997 you might have already known what the [Phantom Monster](https://web.archive.org/web/20101026000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=3929)'s front looked like from a *Duelist* cover, as featured in [last week's Feature Article](/en/articles/feature/2010/10-18-lost-in-the-shuffle-thoughts-on-game-design).
 
 ![](https://i.ormos.uk/17/a7/17a74b9637a26f70b5bb5d4106267aabe8b09fe305e4583bbb87aca858355a61.jpg)  
 

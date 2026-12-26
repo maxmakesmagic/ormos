@@ -53,7 +53,7 @@ archive_source:
   sha256: 6f585c6c8fb6e284e0ef70dc44701894948a60025810c51c5033e0847b0ea6f8
 render_recovery: []
 ---
-When R&D was putting together the [five decks](https://web.archive.org/web/20110601000000/https://magic.wizards.com/en/articles/archive/commander-decks-2011-04-06) that make up [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110601000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo), they had a lot of things to keep in mind. A lot of rules, if you will, for making good Commander decks. And one of the most common deckbuilding rules goes like this:
+When R&D was putting together the [five decks](/en/articles/arcana/2011/04-06-commander-decks) that make up [***Magic: The Gathering** Commander*](https://web.archive.org/web/20110601000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo), they had a lot of things to keep in mind. A lot of rules, if you will, for making good Commander decks. And one of the most common deckbuilding rules goes like this:
 
 [Sol Ring](https://web.archive.org/web/20110601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring) goes in every Commander deck.
 

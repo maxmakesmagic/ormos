@@ -370,7 +370,7 @@ The Ultimus is currently a "Creature — Abomination Aboroth Advisor Aladdin Alb
 
 ### "A Card for doctorjay": The Not-Quites
 
-[Last week](/en/articles/houseofcards/2003/01-09-let-loose-the-sounds-of-war), I explained why my "[A Card for doctorjay](https://web.archive.org/web/20030116000000/https://magic.wizards.com/en/articles/archive/card-doctorjay-2002-12-12)" experiment is being delayed. I also listed the cards that received relatively few of the nearly 21,000 individual card votes.
+[Last week](/en/articles/houseofcards/2003/01-09-let-loose-the-sounds-of-war), I explained why my "[A Card for doctorjay](/en/articles/houseofcards/2002/12-12-a-card-for-doctorjay)" experiment is being delayed. I also listed the cards that received relatively few of the nearly 21,000 individual card votes.
 
 Today's update includes the cards that received a fair number of votes but couldn't quite muster the support for a Top 10 finish. (See "[Let Loose the Sounds of War](/en/articles/houseofcards/2003/01-09-let-loose-the-sounds-of-war)" for the fifty-five cards that received the least amount of votes.) Next week I'll round out the finalists, with the winner (and deck ideas) unveiled on January 30.
 

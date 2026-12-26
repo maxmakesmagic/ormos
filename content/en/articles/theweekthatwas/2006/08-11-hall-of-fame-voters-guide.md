@@ -229,7 +229,7 @@ Whew! That's a lot to digest. But we're far from finished…check back next week
 
 ### Ask the Pro
 
-After the events of Grand Prix-Malmo and the subsequent DCI investigation, Olivier Ruel's Ask the Pro column went on hiatus. Now that the investigation is complete, Olivier has chosen a few of the most frequently asked questions about the situation and answered them in his [final Ask the Pro](https://web.archive.org/web/20060811000000/https://magic.wizards.com/en/articles/archive/ask-pro-august-2006-07-31).
+After the events of Grand Prix-Malmo and the subsequent DCI investigation, Olivier Ruel's Ask the Pro column went on hiatus. Now that the investigation is complete, Olivier has chosen a few of the most frequently asked questions about the situation and answered them in his [final Ask the Pro](/en/articles/feature/2006/07-31-ask-the-pro-august).
 
 ### Firestarter: The Man Behind the Deck
 

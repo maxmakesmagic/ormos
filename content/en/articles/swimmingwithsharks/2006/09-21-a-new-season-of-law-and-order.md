@@ -91,7 +91,7 @@ After several rounds of lucky and tight play, Bill fell one or two rounds before
 
 Bill was a veteran of the U.S. Opens. Years before we had become friends, I remembered seeing his name in one of the old *Duelist Sideboards*, the only player to grind into the U.S. National Championship *not* playing a [Necropotence](https://web.archive.org/web/20060921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) variant.
 
-"You can play [Waylay](https://web.archive.org/web/20060921000000/https://magic.wizards.com/en/articles/archive/legacy-white-lightning-2006-08-31). Waylay is good against Sligh..."
+"You can play [Waylay](/en/articles/swimmingwithsharks/2006/08-31-the-legacy-of-white-lightning). Waylay is good against Sligh..."
 
 "My deck is good against Sligh."
 

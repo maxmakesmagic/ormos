@@ -78,7 +78,7 @@ Booster pack prizes will be awarded based on attendance. Unless otherwise noted,
 
 **Pro Tour Qualifiers** 
 
-Qualifiers for Pro Tour tournaments award an invitation and a travel award to a specific Pro Tour tournament for the top-finishing competitor. For more information, visit [www.wizards.com/protour](https://web.archive.org/web/20090112000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+Qualifiers for Pro Tour tournaments award an invitation and a travel award to a specific Pro Tour tournament for the top-finishing competitor. For more information, visit [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
 **Grand Prix Trials**
 

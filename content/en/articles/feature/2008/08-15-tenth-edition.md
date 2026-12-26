@@ -66,11 +66,11 @@ render_recovery: []
 
 ### Theme Decks
 
-*   [![Cho-Manno's Resolve](https://i.ormos.uk/cc/23/cc233905a150c420e736011b248a00a0edc47a2ff5b9eb0c523597d66335dcf4.jpg)Cho-Manno's Resolve](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/articles/archive/tenth-edition-theme-decks-2008-08-18 "Click to view 'Cho-Manno's Resolve'.")
-*   [![Arcanis's Guile](https://i.ormos.uk/31/aa/31aa5e1a0a3c04bb5a37e066b15106e865db46bee1e11c805b43479cd46b7b1b.jpg)Arcanis's Guile](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/articles/archive/tenth-edition-theme-decks-2008-08-18 "Click to view 'Arcanis's Guile'.")
-*   [![Evincar's Tyranny](https://i.ormos.uk/65/c0/65c04c261ffae902fdb6459130809e364ebd7189dda8225530c101d5c3ec423e.jpg)Evincar's Tyranny](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/articles/archive/tenth-edition-theme-decks-2008-08-18 "Click to view 'Evincar's Tyranny'.")
-*   [![Kamahl's Temper](https://i.ormos.uk/0b/fe/0bfed48b22618bba68734e40e2bb770b756e45e4f576cdd23b067d3906618980.jpg)Kamahl's Temper](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/articles/archive/tenth-edition-theme-decks-2008-08-18 "Click to view 'Kamahl's Temper'.")
-*   [![Molimo's Might](https://i.ormos.uk/56/e1/56e16ace6daa2835ec4f49d3725efd19df6868803101eb279c3dbe5aaed86cfa.jpg)Molimo's Might](https://web.archive.org/web/20080815000000/https://magic.wizards.com/en/articles/archive/tenth-edition-theme-decks-2008-08-18 "Click to view 'Molimo's Might'.")
+*   [![Cho-Manno's Resolve](https://i.ormos.uk/cc/23/cc233905a150c420e736011b248a00a0edc47a2ff5b9eb0c523597d66335dcf4.jpg)Cho-Manno's Resolve](/en/articles/feature/2008/08-18-tenth-edition-theme-decks "Click to view 'Cho-Manno's Resolve'.")
+*   [![Arcanis's Guile](https://i.ormos.uk/31/aa/31aa5e1a0a3c04bb5a37e066b15106e865db46bee1e11c805b43479cd46b7b1b.jpg)Arcanis's Guile](/en/articles/feature/2008/08-18-tenth-edition-theme-decks "Click to view 'Arcanis's Guile'.")
+*   [![Evincar's Tyranny](https://i.ormos.uk/65/c0/65c04c261ffae902fdb6459130809e364ebd7189dda8225530c101d5c3ec423e.jpg)Evincar's Tyranny](/en/articles/feature/2008/08-18-tenth-edition-theme-decks "Click to view 'Evincar's Tyranny'.")
+*   [![Kamahl's Temper](https://i.ormos.uk/0b/fe/0bfed48b22618bba68734e40e2bb770b756e45e4f576cdd23b067d3906618980.jpg)Kamahl's Temper](/en/articles/feature/2008/08-18-tenth-edition-theme-decks "Click to view 'Kamahl's Temper'.")
+*   [![Molimo's Might](https://i.ormos.uk/56/e1/56e16ace6daa2835ec4f49d3725efd19df6868803101eb279c3dbe5aaed86cfa.jpg)Molimo's Might](/en/articles/feature/2008/08-18-tenth-edition-theme-decks "Click to view 'Molimo's Might'.")
 
 *The **Magic: The Gathering** core set presents **Magic** in its truest form. This painstakingly crafted compilation acts as a "greatest hits" collection, a foundation to start building your own collection, a reliable place to find some of the most powerful tournament-defining cards, and a practical guide to the fundamentals of the game.* 
 

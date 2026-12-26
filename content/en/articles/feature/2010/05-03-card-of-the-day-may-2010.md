@@ -119,7 +119,7 @@ render_recovery: []
 
 ![Leveler](https://i.ormos.uk/e7/c8/e7c89c55aaaf2615e33cda2266c47ed6cad04ba06747d7a7c695ea6f42343c06.jpg)
 
-**[Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)** – *Mirrodin* rare. If you zoom way in on [Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler), you can see a legend. Which one? [This arcana](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/leveler-art-secret-2005-03-16) from 2005 gives the answer!
+**[Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler)** – *Mirrodin* rare. If you zoom way in on [Leveler](https://web.archive.org/web/20100503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leveler), you can see a legend. Which one? [This arcana](/en/articles/arcana/2005/03-16-leveler-art-secret) from 2005 gives the answer!
 
 ![Spawnsire of Ulamog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawnsire+of+Ulamog)
 

@@ -70,5 +70,5 @@ Now, on to the changes!
 * * *
 
 Introduction  
-[Comprehensive Rules Changes](https://web.archive.org/web/20160728000000/http://magic.wizards.com/en/articles/archive/eldritch-moon-update-bulletin-comprehensive-rules-changes-2016-07-28)  
+[Comprehensive Rules Changes](/en/articles/feature/2016/07-28-eldritch-moon-update-bulletincomprehensive-rules-changes)  
 [Oracle Changes](/en/articles/feature/2016/07-28-eldritch-moon-update-bulletinoracle-text)

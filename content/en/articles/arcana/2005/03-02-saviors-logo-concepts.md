@@ -61,7 +61,7 @@ archive_source:
   sha256: 78ad61de0646c0101f7dde5ec292061a4a1059998437580e145d3eeb7148422d
 render_recovery: []
 ---
-We've already [shown you](https://web.archive.org/web/20050302000000/http://magic.wizards.com/en/articles/archive/saviors-kamigawa-logo-and-expansion-symbol-2005-02-03) the [logo](https://web.archive.org/web/20050302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_749_pic1_en.jpg) and [expansion symbol](https://web.archive.org/web/20050302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_749_pic2_en.jpg) for *Saviors of Kamigawa*, the Kamigawa block's final set, coming in June. Today we'd like to take a moment to go behind the scenes to show you some of the evolution of that *Saviors'* logo and symbol.
+We've already [shown you](/en/articles/arcana/2005/02-03-saviors-of-kamigawa-logo-and-expansion-symbol-2) the [logo](https://web.archive.org/web/20050302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_749_pic1_en.jpg) and [expansion symbol](https://web.archive.org/web/20050302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_749_pic2_en.jpg) for *Saviors of Kamigawa*, the Kamigawa block's final set, coming in June. Today we'd like to take a moment to go behind the scenes to show you some of the evolution of that *Saviors'* logo and symbol.
 
 <table><tbody><tr><td> To the right you can see a couple other potential designs for the <i>Saviors of Kamigawa</i> expansion symbol. The one at the bottom is the final design. </td>&#10;					<td></td>&#10;					<td></td>&#10;				</tr></tbody></table>
 

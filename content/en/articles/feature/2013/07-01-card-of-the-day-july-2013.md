@@ -82,7 +82,7 @@ render_recovery: []
 ![Door of Destinies](https://i.ormos.uk/12/73/127389343c876fc1825115070e48fba5bb58cb1f452e60955c4f817f73b65092.jpg)
 
   
- **[Door of Destinies](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies)** – ***Magic 2014*** Core Set rare. According to [Comprehensive Rule](https://web.archive.org/web/20140530204712/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/rules) 205.3m (July, 2013, edition), there are 224 creature types for you to choose from when you play [Door of Destinies](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies), from [Advisor](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Advisor%22%5D) to [Zubera](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Zubera%22%5D). That is obviously more than we can list here, so go check out [this Arcana](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/mistform-ultimus-watch-magic-2013-edition-2012-08-15) from last year, whose list is still up to date!
+ **[Door of Destinies](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies)** – ***Magic 2014*** Core Set rare. According to [Comprehensive Rule](https://web.archive.org/web/20140530204712/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/rules) 205.3m (July, 2013, edition), there are 224 creature types for you to choose from when you play [Door of Destinies](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+of+Destinies), from [Advisor](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Advisor%22%5D) to [Zubera](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&subtype=+%5B%22Zubera%22%5D). That is obviously more than we can list here, so go check out [this Arcana](/en/articles/arcana/2012/08-15-mistform-ultimus-watch-magic-2013-edition) from last year, whose list is still up to date!
 
 ![Slaughter Games](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slaughter+Games)
 
@@ -102,12 +102,12 @@ render_recovery: []
 ![Thirst](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst)
 
   
- **[Thirst](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst)** – *Mirage* common. The third part of Mark Rosewater's discussion of *Mirage*'s design [on his Drive to Work podcast](/en/articles/makingmagic/2013/07-22-garfield-of-play) went up Friday. Coincidence? Well, yes. But it works out nicely! And if you'd like to learn even more about the creation of *Mirage*, R&D's Bill Rose [wrote an article about it](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/three-year-mirage-2003-04-18)... way back in 2003!
+ **[Thirst](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst)** – *Mirage* common. The third part of Mark Rosewater's discussion of *Mirage*'s design [on his Drive to Work podcast](/en/articles/makingmagic/2013/07-22-garfield-of-play) went up Friday. Coincidence? Well, yes. But it works out nicely! And if you'd like to learn even more about the creation of *Mirage*, R&D's Bill Rose [wrote an article about it](/en/articles/feature/2003/04-18-a-three-year-mirage)... way back in 2003!
 
 ![Hunt the Weak](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunt+the+Weak)
 
   
- **[Hunt the Weak](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak)** – ***Magic** 2014 Core Set* common. Hey you, [let's fight](http://www.imdb.com/title/tt0701082/quotes?item=qt0140144)! [Fight](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bfight%5D+%5B%28each%5D+%5Bdeals%5D) is a [relatively recent addition](/en/articles/feature/2011/09-22-september-2011-update-bulletin-5) to the list of keyword actions, but the ability goes allllll the way back to 1994, with the card [Arena](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97042), first available with [the novel of the same name](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/arena-2013-06-18).
+ **[Hunt the Weak](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunt+the+Weak)** – ***Magic** 2014 Core Set* common. Hey you, [let's fight](http://www.imdb.com/title/tt0701082/quotes?item=qt0140144)! [Fight](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&text=+%5Bfight%5D+%5B%28each%5D+%5Bdeals%5D) is a [relatively recent addition](/en/articles/feature/2011/09-22-september-2011-update-bulletin-5) to the list of keyword actions, but the ability goes allllll the way back to 1994, with the card [Arena](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97042), first available with [the novel of the same name](/en/articles/arcana/2013/06-18-arena).
 
 ![Manaweft Sliver](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manaweft+Sliver)
 
@@ -117,7 +117,7 @@ render_recovery: []
 ![Regathan Firecat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Regathan+Firecat)
 
   
- **[Regathan Firecat](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regathan+Firecat)** – ***Magic** 2014 Core Set* common. The "–n" ending of "Regathan" implies it is a possessive adjective, so what then is Regatha? Well, it's a plane of the Multiverse, first seen on a card with *Planechase* (2012 Edition)'s [Mount Keralia](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=226515). You can learn all about the plane by reading *[Fuel for the Fire, Part II](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/node/626671)* and *[The Purifying Fire](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/purifying-fire-2010-04-18)*. Oh, and yes, in case you were wondering, there **is** a tie between Chandra (face of M14) and Regatha. But you'll have to read to find out what!
+ **[Regathan Firecat](https://web.archive.org/web/20130701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regathan+Firecat)** – ***Magic** 2014 Core Set* common. The "–n" ending of "Regathan" implies it is a possessive adjective, so what then is Regatha? Well, it's a plane of the Multiverse, first seen on a card with *Planechase* (2012 Edition)'s [Mount Keralia](https://web.archive.org/web/20130701000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=226515). You can learn all about the plane by reading *[Fuel for the Fire, Part II](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/node/626671)* and *[The Purifying Fire](/en/articles/feature/2010/04-18-the-purifying-fire)*. Oh, and yes, in case you were wondering, there **is** a tie between Chandra (face of M14) and Regatha. But you'll have to read to find out what!
 
 ![Blood Bairn](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Bairn)
 
@@ -160,12 +160,12 @@ The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/2014021821
 The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) is complete and the Prerelease is this weekend! [Find a store near you](https://web.archive.org/web/20130701000000/http://locator.wizards.com/) and make sure to preregister! 
 
 ![Kalonian Hydra](https://i.ormos.uk/0e/f2/0ef28b78c1471d1da038fac5dcf4df59d3073fee288ba5a06c817b2fb93be65c.jpg)  
-**Kalonian Hydra** – ***Magic** 2014 Core Set* mythic rare. Kalonian Hydra also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/magic-2014%E2%80%94duels-planeswalkers-2013-06-26). 
+**Kalonian Hydra** – ***Magic** 2014 Core Set* mythic rare. Kalonian Hydra also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](/en/articles/feature/2013/06-26-magic-2014duels-of-the-planeswalkers). 
 
 The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) is updated every day with the latest card previews. Be prepared for its release on July 19, 2013! 
 
   
-**Scourge of Valkas** – ***Magic** 2014 Core Set* mythic rare. Scourge of Valkas also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/magic-2014%E2%80%94duels-planeswalkers-2013-06-26) . 
+**Scourge of Valkas** – ***Magic** 2014 Core Set* mythic rare. Scourge of Valkas also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](/en/articles/feature/2013/06-26-magic-2014duels-of-the-planeswalkers) . 
 
 The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) is updated every day with the latest card previews. Be prepared for its release on July 19, 2013! 
 
@@ -175,7 +175,7 @@ The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/2014021821
 The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) is updated every day with the latest card previews. Be prepared for its release on July 19, 2013! 
 
 ![Windreader Sphinx](https://i.ormos.uk/a7/7e/a77efeb5ad13291cae17ec0c96a2d2ec57dc4ed60b457c1f10baae04314ac5e9.jpg)  
-**Windreader Sphinx** – ***Magic** 2014 Core Set* mythic rare. Windreader Sphinx also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](https://web.archive.org/web/20130701000000/https://magic.wizards.com/en/articles/archive/magic-2014%E2%80%94duels-planeswalkers-2013-06-26). 
+**Windreader Sphinx** – ***Magic** 2014 Core Set* mythic rare. Windreader Sphinx also appears in [***Magic** 2014*—*Duels of the Planeswalkers*](/en/articles/feature/2013/06-26-magic-2014duels-of-the-planeswalkers). 
 
 The [***Magic** 2014* Card Image Gallery](https://web.archive.org/web/20140218214856/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2014coreset/cig) is updated every day with the latest card previews. Be prepared for its release on July 19, 2013! 
 

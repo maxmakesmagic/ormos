@@ -92,7 +92,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-Back in [mid-December](https://web.archive.org/web/20030130000000/https://magic.wizards.com/en/articles/archive/card-doctorjay-2002-12-12), I started the process of building my next ***Magic** Online* Standard deck. I brainstormed a list of 100 cards—4 of each color in *Seventh Edition, Odyssey, Torment, Judgment,* and *Onslaught*—and asked you to vote for which card you would like to see as the centerpiece of my new deck. Over the last three weeks, I have slowly (dang you, *Legions* previews!) unveiled vote-getters 100 through 4. Here are the top 3:
+Back in [mid-December](/en/articles/houseofcards/2002/12-12-a-card-for-doctorjay), I started the process of building my next ***Magic** Online* Standard deck. I brainstormed a list of 100 cards—4 of each color in *Seventh Edition, Odyssey, Torment, Judgment,* and *Onslaught*—and asked you to vote for which card you would like to see as the centerpiece of my new deck. Over the last three weeks, I have slowly (dang you, *Legions* previews!) unveiled vote-getters 100 through 4. Here are the top 3:
 
 In third place, with 517 votes, was [Scalpelexis](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalpelexis). Apparently the lure of running an opponent out of cards is still alive and well. Maybe someday soon I can dedicate an article to [Millstone](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone)-like deck strategies.
 
@@ -422,7 +422,7 @@ I thought of a second quirky LD strategy in [Last Laugh](https://web.archive.org
 
 ### Deck 6: Land Deck
 
-Many moons ago—or October 24th—I discussed a particular kind of mana-intensive deck I called a [Land Deck](https://web.archive.org/web/20030130000000/https://magic.wizards.com/en/articles/archive/forest-trees-2002-10-24). Land Decks make me happy; They get lots of land onto the table while thinning land from your library so that later in the game you are casting big spells with big effects. Kamahl is a big spell, big effect kind of guy who happens to love land enough to attack with it. It should come as a surprise to no one, then, that a Kamahl Land Deck was my first deck idea in this brainstorming exercise. I particularly like splashing white for [Mirari's Wake](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake), which has tons of synergy with Kamahl.
+Many moons ago—or October 24th—I discussed a particular kind of mana-intensive deck I called a [Land Deck](/en/articles/houseofcards/2002/10-24-forest-for-the-trees). Land Decks make me happy; They get lots of land onto the table while thinning land from your library so that later in the game you are casting big spells with big effects. Kamahl is a big spell, big effect kind of guy who happens to love land enough to attack with it. It should come as a surprise to no one, then, that a Kamahl Land Deck was my first deck idea in this brainstorming exercise. I particularly like splashing white for [Mirari's Wake](https://web.archive.org/web/20030130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake), which has tons of synergy with Kamahl.
 
 <section class="archive-deck" data-deck id="the_land_deck">
 <h2>The Land Deck</h2>

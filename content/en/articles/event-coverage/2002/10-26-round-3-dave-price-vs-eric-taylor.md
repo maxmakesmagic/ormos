@@ -99,7 +99,7 @@ Just about then, Magic R&D guru Worth Wollpert showed up at the Grand Prix! He i
 
 Both players built up lands the first few turns of the game. Dave cycled a [Krosan Tusker](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) to search for his third mountain, which he promptly used to cast [Rorix Bladewing](https://web.archive.org/web/20021026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rorix+Bladewing) on turn eight. Since neither play had much of an established board at this point, the Dragon Legend quickly ended the match.
 
-Or, as Josh Bennett so wisely said, "[Giant Idiots Ruin Games](https://web.archive.org/web/20021026000000/https://magic.wizards.com/en/articles/archive/introducing-pit-fighter-legends-2002-09-13)."
+Or, as Josh Bennett so wisely said, "[Giant Idiots Ruin Games](/en/articles/feature/2002/09-13-introducing-the-pit-fighter-legends)."
 
 **Final Result:** Dave Price 2 – EDT 0.
 

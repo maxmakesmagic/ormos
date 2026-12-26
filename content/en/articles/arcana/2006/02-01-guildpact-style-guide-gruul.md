@@ -67,7 +67,7 @@ A style guide is a document of text and reference illustrations used to guide ar
 
 When the Gruul raid the territories of the other guilds, they employ ferocious [Gruul Nodorog](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gruul%2BNodorog) and [Rumbling Slum](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rumbling%2BSlum) like a combination pack animal and [Battering Wurm](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Battering%2BWurm). As you can see below, some Gruul clansmen specialize in handling these raiding beasts. 
 
-The Selesnya Conclave, as you'll [remember](https://web.archive.org/web/20060201000000/https://magic.wizards.com/en/articles/archive/ravnica-style-guide-selesnya-2005-10-04), employs giant beasts such as [Siege Wurm](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BWurm) as well. But the look of a Gruul wurm is much more savage and primal -- you'll find no tamed animals wearing chrome armor in this guild.
+The Selesnya Conclave, as you'll [remember](/en/articles/arcana/2005/10-04-ravnica-style-guide-selesnya), employs giant beasts such as [Siege Wurm](https://web.archive.org/web/20060201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Siege%2BWurm) as well. But the look of a Gruul wurm is much more savage and primal -- you'll find no tamed animals wearing chrome armor in this guild.
 
 ![Streetbreaker Wurm](https://i.ormos.uk/c9/63/c963e054ef896206f088b37f17c81b08856f1a934e282f3dc961c2004252d4be.jpg)
 

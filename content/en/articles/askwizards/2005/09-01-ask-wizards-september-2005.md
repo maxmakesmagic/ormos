@@ -211,7 +211,7 @@ render_recovery:
 
 ### September 19, 2005
 
-**Q:** "When I saw a *Ravnica* preconstructed deck in your [recent **Magic** Arcana](https://web.archive.org/web/20050901000000/https://magic.wizards.com/en/articles/archive/ravnica-theme-deck-3-2005-09-15), I noticed in the lower corner a 13+ age rating. Is this the first time that Wizards has done this? Is *Ravnica* so disturbing that it's been rated PG-13? Why the new age rating?"  
+**Q:** "When I saw a *Ravnica* preconstructed deck in your [recent **Magic** Arcana](/en/articles/arcana/2005/09-15-ravnica-theme-deck-3), I noticed in the lower corner a 13+ age rating. Is this the first time that Wizards has done this? Is *Ravnica* so disturbing that it's been rated PG-13? Why the new age rating?"  
  --Brian, Salt Lake City, Utah, USA
 
 **A:** From **Wendy Wallace**, **Magic** Brand Manager:
@@ -297,7 +297,7 @@ render_recovery:
 
 Another possibility is that it's around the end of the calendar year. **Magicthegathering.com** closes down for the last two weeks of each December to give everyone a break around the holidays, but we run 'best of' content each weekday on the site during that time. So any time you visit the site during that period it's likely that all the daily Ask Wizards you see were run sometime previously that year.
 
-"The last reason is usually because I was sick or otherwise unexpectedly out of the office. When things are running well I'm usually able to send Ask Wizards answers to [Doug Beyer](https://web.archive.org/web/20050901000000/https://magic.wizards.com/en/articles/archive/magic-dossier-doug-beyer-2003-09-17) in one-week batches so that we've got some stored up. Sometimes we don't have that many in the can, or I'm unexpectedly gone longer than that, or who knows what else. Normally in that case I'm able to do them from home (as I am with this one) but in rare cases that doesn't work out and either someone else in the office has to scramble to get one in time or we just pick an old Ask Wizards that's still applicable."
+"The last reason is usually because I was sick or otherwise unexpectedly out of the office. When things are running well I'm usually able to send Ask Wizards answers to [Doug Beyer](/en/articles/arcana/2003/09-17-magic-dossier-doug-beyer) in one-week batches so that we've got some stored up. Sometimes we don't have that many in the can, or I'm unexpectedly gone longer than that, or who knows what else. Normally in that case I'm able to do them from home (as I am with this one) but in rare cases that doesn't work out and either someone else in the office has to scramble to get one in time or we just pick an old Ask Wizards that's still applicable."
 
   
 
@@ -355,7 +355,7 @@ Another possibility is that it's around the end of the calendar year. **Magicthe
 
 ### September 6, 2005
 
-**Q:** "Given your stance against early leaked info, it surprised (and delighted) me when you guys revealed [Temple Garden](https://web.archive.org/web/20050901000000/https://magic.wizards.com/en/articles/archive/special-ravnica-preview-2005-08-18) way ahead of schedule. What was the reasoning behind this, and is there a possibility of early 'special previews' for future sets after *Ravnica*?"  
+**Q:** "Given your stance against early leaked info, it surprised (and delighted) me when you guys revealed [Temple Garden](/en/articles/arcana/2005/08-18-a-special-ravnica-preview-2) way ahead of schedule. What was the reasoning behind this, and is there a possibility of early 'special previews' for future sets after *Ravnica*?"  
  --Roland, New York
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
@@ -376,7 +376,7 @@ Another possibility is that it's around the end of the calendar year. **Magicthe
 
 "How those cards connect varies pretty wildly (though card name is often a good place to start), and while some tend to be trivially easy once you know to look for them (such as how Arcane Week only features Arcane spells), others can be a lot more challenging. (A good place to start, however, is always to check if there was a theme week on the site at the time, or if we were previewing a new set.)
 
-"One thing I should point out, however, is that not all weeks have a theme across the Cards of the Day. Sometimes I'm out covering a Pro Tour, on vacation, sick, or who knows what else. Sometimes that means a theme gets interrupted, or not done at all depending on circumstances. For example, last week was Equipment Week, but I was out early in the week, which is why [Scathe Zombies](https://web.archive.org/web/20050901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scathe+Zombies) seems so out of place when compared to the other four cards I used for Equipment Week. Also, for 2005 I was out for quite a bit of time around the [birth of my daughter](https://web.archive.org/web/20050901000000/https://magic.wizards.com/en/articles/archive/violet-johns-2005-04-11). So, while 2005 is a bit hit and miss for these, those who have fun with this kind of thing will probably be able to find many as they work their way through 2004. (Anything before 2004 and you're before when I got hired at Wizards…)
+"One thing I should point out, however, is that not all weeks have a theme across the Cards of the Day. Sometimes I'm out covering a Pro Tour, on vacation, sick, or who knows what else. Sometimes that means a theme gets interrupted, or not done at all depending on circumstances. For example, last week was Equipment Week, but I was out early in the week, which is why [Scathe Zombies](https://web.archive.org/web/20050901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scathe+Zombies) seems so out of place when compared to the other four cards I used for Equipment Week. Also, for 2005 I was out for quite a bit of time around the [birth of my daughter](/en/articles/arcana/2005/04-11-violet-johns-2). So, while 2005 is a bit hit and miss for these, those who have fun with this kind of thing will probably be able to find many as they work their way through 2004. (Anything before 2004 and you're before when I got hired at Wizards…)
 
 "So, enough background, how about I actually answer your question? The answer is that this week revolves around 'gifts' just as you guessed. (That was National Thanks For All The Gifts Week, which I couldn't pass up mirroring in Card of the Day.) The part you missed was that [Presence of the Master](https://web.archive.org/web/20050901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Presence+of+the+Master) was included Friday because of the pun with 'presents'. (You can thank Managing Producer Monty Ashley for all the groaning you're hearing, as he came up with Presence of the Master as soon as I mentioned the 'gifts' theme.)
 

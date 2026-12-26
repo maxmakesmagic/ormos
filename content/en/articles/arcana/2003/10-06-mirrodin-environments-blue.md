@@ -77,7 +77,7 @@ archive_source:
   sha256: c9a8d883a5e5dc5acaaa2d3bd9669e3752dbd4b0d16ff5814a9c24529d395c98
 render_recovery: []
 ---
-Continuing in the vein of [last Wednesday](https://web.archive.org/web/20031006000000/https://magic.wizards.com/en/articles/archive/mirrodin-environments-white-2003-10-01)'s Magic Arcana, today we look at the evolution of *Mirrodin's* blue environments - from some of the set's early concept sketches to the cards you see when you crack *Mirrodin* packs.
+Continuing in the vein of [last Wednesday](/en/articles/arcana/2003/10-01-mirrodin-environments-white)'s Magic Arcana, today we look at the evolution of *Mirrodin's* blue environments - from some of the set's early concept sketches to the cards you see when you crack *Mirrodin* packs.
 
 The blue lands of Mirrodin are dominated by the Quicksilver Sea, an interconnected system of shallow seas made of an otherworldly liquid (not actual mercury). The human Neuroks (seen in cards like [Neurok Spy](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neurok+Spy)) and the Vedalken, an intellectual new humanoid race (depicted in cards like [Vedalken Archmage](https://web.archive.org/web/20031006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Archmage)), settle the blue lands and shape the landscape to their mystic lifestyles.
 

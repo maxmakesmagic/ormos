@@ -155,7 +155,7 @@ Juza, Martin, 2-0
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20201022212711/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93brighton-event-information-2009-03-03): Fact Sheet
+    [Info](/en/articles/feature/2009/03-03-grand-prixbrighton-event-information): Fact Sheet
 
 ## INFORMATION
 

@@ -72,4 +72,4 @@ Twinstrike depicts an Azorius mage and her soldier escort getting skewered by th
 
 In the production step, the green magic was changed to fiery red magic with digital art techniques, and the card’s “Rakdosification” was complete.
 
-Other cards have undergone color switches like this in the past; check out [Goblin Charbelcher](/en/articles/arcana/2003/12-08-sketches-goblin-charbelcher) or [Granulate](https://web.archive.org/web/20060816000000/https://magic.wizards.com/en/articles/archive/greenulate-2004-05-25) from back in the *Mirrodin* block.
+Other cards have undergone color switches like this in the past; check out [Goblin Charbelcher](/en/articles/arcana/2003/12-08-sketches-goblin-charbelcher) or [Granulate](/en/articles/arcana/2004/05-25-greenulate-2) from back in the *Mirrodin* block.

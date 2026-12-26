@@ -105,7 +105,7 @@ So join me for a stroll down Abstract Lane, and hopefully you'll see some new wa
 
 ![Naturalize](https://i.ormos.uk/75/fe/75fe769346e233b72857b52a2af805f0fbe07b38ae7c574cee107410e3a42ff0.jpg)
 
-You're playing in the Booster Draft Top 8 of a [Grand Prix–Boston](https://web.archive.org/web/20090630000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93boston-event-information-2009-06-23) Trial. The pack prizes don't really matter for you; ultimately you are just concerned with winning the event and getting those three coveted byes.
+You're playing in the Booster Draft Top 8 of a [Grand Prix–Boston](/en/articles/feature/2009/06-23-grand-prixboston-event-information) Trial. The pack prizes don't really matter for you; ultimately you are just concerned with winning the event and getting those three coveted byes.
 
 You drafted a very good Jund deck, but while doing so you passed an excellent Esper deck to the player to your left. The player to your left is good, so you're pretty sure that if you make it to the Finals you're going to have to play against her. 
 

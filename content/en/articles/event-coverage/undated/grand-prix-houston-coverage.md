@@ -50,7 +50,7 @@ It was a powerhouse of a Top 8. No one could guess the winner; there was simply 
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td> 1.  <b>Joshua Smith</b> (USA)</td>&#10;			<td>$2,400</td>&#10;		</tr><tr><td> 2.  <b>Brian Kibler</b> (USA)</td>&#10;			<td>$1,700</td>&#10;		</tr><tr><td> 3.  <b>William Jensen</b> (USA)</td>&#10;			<td>$1,200</td>&#10;		</tr><tr><td> 4.  <b>Ben Rubin</b> (USA)</td>&#10;			<td>$1,000</td>&#10;		</tr><tr><td> 5.  <b>Bob Maher</b> (USA)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 6.  <b>Alex Shvartsman</b> (USA)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 7.  <b>Jonathan Pechon</b> (USA)</td>&#10;			<td>$800</td>&#10;		</tr><tr><td> 8.  <b>Jonathan Job</b> (USA)</td>&#10;			<td>$800</td>&#10;		</tr></tbody></table>
 
-(Click [here](https://web.archive.org/web/20211209143103/https://magic.wizards.com/en/articles/archive/final-standings-2000-01-01) for complete final standings)
+(Click [here](/en/articles/event-coverage/2000/01-01-final-standings) for complete final standings)
 
 ## top 8 bracket
 
@@ -178,16 +178,16 @@ results
 standings
 
 *   [Final Standings](https://web.archive.org/web/20211209053751/https://magic.wizards.com/en/articles/archive/final-standings-2000-01-01-0)
-*   [Round 13](https://web.archive.org/web/20211205093723/https://magic.wizards.com/en/articles/archive/round-13-standings-2000-01-01)
-*   [Round 12](https://web.archive.org/web/20211209112302/https://magic.wizards.com/en/articles/archive/round-12-standings-2000-01-01)
-*   [Round 11](https://web.archive.org/web/20211128091002/https://magic.wizards.com/en/articles/archive/round-11-standings-2000-01-01)
-*   [Round 10](https://web.archive.org/web/20211208034943/https://magic.wizards.com/en/articles/archive/round-10-standings-2000-01-01)
-*   [Round 9](https://web.archive.org/web/20211206064731/https://magic.wizards.com/en/articles/archive/round-9-standings-2000-01-01)
-*   [Round 8](https://web.archive.org/web/20211204042050/https://magic.wizards.com/en/articles/archive/round-8-standings-2000-01-01)
-*   [Round 7](https://web.archive.org/web/20211127095919/https://magic.wizards.com/en/articles/archive/round-7-standings-2000-01-01)
-*   [Round 6](https://web.archive.org/web/20211209134628/https://magic.wizards.com/en/articles/archive/round-6-standings-2000-01-01)
-*   [Round 5](https://web.archive.org/web/20211209150814/https://magic.wizards.com/en/articles/archive/round-5-standings-2000-01-01)
-*   [Round 4](https://web.archive.org/web/20220411202202/http://magic.wizards.com/en/articles/archive/round-4-standings-2000-01-01)
-*   [Round 3](https://web.archive.org/web/20211203012207/https://magic.wizards.com/en/articles/archive/round-3-standings-2000-01-01)
-*   [Round 2](https://web.archive.org/web/20211205054842/https://magic.wizards.com/en/articles/archive/round-2-standings-2000-01-01)
-*   [Round 1](https://web.archive.org/web/20211129062547/https://magic.wizards.com/en/articles/archive/round-1-standings-2000-01-01)
+*   [Round 13](/en/articles/event-coverage/2000/01-01-round-13-standings)
+*   [Round 12](/en/articles/event-coverage/2000/01-01-round-12-standings)
+*   [Round 11](/en/articles/event-coverage/2000/01-01-round-11-standings)
+*   [Round 10](/en/articles/event-coverage/2000/01-01-round-10-standings)
+*   [Round 9](/en/articles/event-coverage/2000/01-01-round-9-standings)
+*   [Round 8](/en/articles/event-coverage/2000/01-01-round-8-standings)
+*   [Round 7](/en/articles/event-coverage/2000/01-01-round-7-standings)
+*   [Round 6](/en/articles/event-coverage/2000/01-01-round-6-standings)
+*   [Round 5](/en/articles/event-coverage/2000/01-01-round-5-standings)
+*   [Round 4](/en/articles/event-coverage/2000/01-01-round-4-standings)
+*   [Round 3](/en/articles/event-coverage/2000/01-01-round-3-standings)
+*   [Round 2](/en/articles/event-coverage/2000/01-01-round-2-standings)
+*   [Round 1](/en/articles/event-coverage/2000/01-01-round-1-standings)

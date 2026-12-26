@@ -92,7 +92,7 @@ Wizards of the Coast® retail and general information:
  Tournament schedules:  
 [www.wizards.com/tournaments](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=tournaments/)  
  Invite list, finish details, and so on:  
-[www.wizards.com/protour/welcome.asp](https://web.archive.org/web/20000101000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)  
+[www.wizards.com/protour/welcome.asp](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)  
  European contact information:  
 [www.wizards.com/international/europe/welcome.asp](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=international/europe/) 
 

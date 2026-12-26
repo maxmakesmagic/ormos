@@ -704,7 +704,7 @@ Joining him on the team are: runner-up Nicholas Damian, a 27-year-old medical do
 
 Success breeds success in **Magic** and everyone wants to see someone from their homeland to do well at the game. If you think that recent success of Willy and Paulo hasn't kicked open the doors for a wave of South American players you only need to look at why Lucas is even playing the game right now for a counter argument. 
 
-![](https://i.ormos.uk/75/04/7504d7ec205070221b678cb7946c48a1f9be092944e0389c9bb127341c76479e.jpg)*Carlos Romao was the 2002 World Champion.*"I started playing **Magic** in 1995 when the cards were released in Portuguese," explained the Champ. "I then stopped a couple years later and became interested in the game again when someone told me that [a Brazilian had won Worlds](https://web.archive.org/web/20070921000000/https://magic.wizards.com/en/articles/archive/2002-world-champion-2002-08-19)."
+![](https://i.ormos.uk/75/04/7504d7ec205070221b678cb7946c48a1f9be092944e0389c9bb127341c76479e.jpg)*Carlos Romao was the 2002 World Champion.*"I started playing **Magic** in 1995 when the cards were released in Portuguese," explained the Champ. "I then stopped a couple years later and became interested in the game again when someone told me that [a Brazilian had won Worlds](/en/articles/arcana/2002/08-19-2002-world-champion)."
 
 "There are a lot of good players these days. You can't measure the impact that PV and Edel's success had on incentivizing players to take the next step. Guys like Celso Zampere, Robson Silveira, Pedro Motta, Sergio Martins, Christiano Pereira, and Filipe Cardoso started traveling to foreign GPs this year just to Q for the tour... and they were successful so far."
 

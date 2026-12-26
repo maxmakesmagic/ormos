@@ -185,7 +185,7 @@ One of the things I remember most about designing flashback was the team's inter
 
 Once cycling got reused, I knew flashback would see the light of day again. It was both popular with the players and well liked by R&D. That opportunity ended up happening in *Time Spiral*. Not only was flashback a great old mechanic to bring back, but flavorwise it perfectly captured the "past" flavor of *Time Spiral*.
 
-As I [talked about during *Innistrad* previews](https://web.archive.org/web/20111212000000/https://magic.wizards.com/en/articles/archive/cmon-innistrad-part-1-2011-09-05), I was initially reluctant to use flashback in *Innistrad* because I was afraid that it would feel too close to *Odyssey*, the last block we did with a strong graveyard theme. In the end, though, nothing could fight the momentum of flashback's return.
+As I [talked about during *Innistrad* previews](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1), I was initially reluctant to use flashback in *Innistrad* because I was afraid that it would feel too close to *Odyssey*, the last block we did with a strong graveyard theme. In the end, though, nothing could fight the momentum of flashback's return.
 
 ### Flashback to Square One
 

@@ -147,7 +147,7 @@ With this in mind, I think it is safe to say that we'll be dipping into the past
 
 I've been very pleased with the feedback that everyone gives me on the articles. I'm curious whether you like giving it in the first place.
 
-Thanks. See you next week with [the Forgotten Ancient Challenge](https://web.archive.org/web/20040407000000/https://magic.wizards.com/en/articles/archive/forgotten-ancient-2004-03-31)!
+Thanks. See you next week with [the Forgotten Ancient Challenge](/en/articles/singlecardstrategies/2004/03-31-forgotten-ancient)!
 
 \- Adrian Sullivan  
 adrianlsullivan@yahoo.com

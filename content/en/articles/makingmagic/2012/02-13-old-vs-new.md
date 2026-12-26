@@ -104,7 +104,7 @@ While my job is very creative, I'm not building something from scratch. In fact,
 
 Every artist who tackles this challenge runs into the following problem.
 
-In my **DailyMTG.com** 10th anniversary column ("[Turning Ten](https://web.archive.org/web/20120213000000/https://magic.wizards.com/en/articles/archive/turning-ten-2012-01-02)"), I talked about the importance of comfort (it was one of the three legs of communication theory). People flock to things they know and understand. The world is a scary place and it's nice to cozy up to something familiar. That means whenever you are building on something that came before, it's essential you have enough elements in your new piece reminiscent of the old one. Otherwise, the audience will complain the new thing doesn't feel connected to the old thing; it's not comfortable. The old thing is what they loved; don't forsake it.
+In my **DailyMTG.com** 10th anniversary column ("[Turning Ten](/en/articles/makingmagic/2012/01-02-turning-ten)"), I talked about the importance of comfort (it was one of the three legs of communication theory). People flock to things they know and understand. The world is a scary place and it's nice to cozy up to something familiar. That means whenever you are building on something that came before, it's essential you have enough elements in your new piece reminiscent of the old one. Otherwise, the audience will complain the new thing doesn't feel connected to the old thing; it's not comfortable. The old thing is what they loved; don't forsake it.
 
 ![](https://i.ormos.uk/c2/de/c2de51b7138736c918f5e8cd33ab8e684a45dfa81dc48350ee998bd236c036b0.jpg)  
 

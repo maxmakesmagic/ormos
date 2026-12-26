@@ -478,6 +478,6 @@ While we're on the topic of WPN locations and [Friday Night **Magic**](https://w
 
 ![](https://i.ormos.uk/90/c5/90c506e2b7be238ed4430fbc98e720b4879551c02db32cf44aa63fd70c502e4f.jpg)  
 
-If you're really grooving on that card, make your way to [Pro Tour–San Diego's Super FNM](https://web.archive.org/web/20100205000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-diego-public-event-information-2010-01-14) on February 19 where everyone who participates gets the February promo card. If you can't make it to San Diego, find a Friday Night **Magic** near you and good luck taking home the top prize!
+If you're really grooving on that card, make your way to [Pro Tour–San Diego's Super FNM](/en/articles/feature/2010/01-14-pro-toursan-diego-public-event-information) on February 19 where everyone who participates gets the February promo card. If you can't make it to San Diego, find a Friday Night **Magic** near you and good luck taking home the top prize!
 
 [![](https://i.ormos.uk/ad/45/ad45fbcf84b9fb968c20106914e188190b9034cacd5ca3a927f90e56ba148627.jpg)](https://web.archive.org/web/20100205000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/worldwake)

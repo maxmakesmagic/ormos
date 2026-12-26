@@ -82,7 +82,7 @@ Until then, peck away at the [Orb of Insight](https://web.archive.org/web/200701
 ![](https://i.ormos.uk/8a/70/8a701459b35aa5ff7ddad642b8ee76f4a615f407c53a3e7f35be28ec521799f9.jpg)  
 *Planar Chaos booster packaging*
 
-They all come in a display box at your friendly neighborhood hobby and game shop—arriving February 2 ([prerelease events](https://web.archive.org/web/20070104000000/https://magic.wizards.com/en/articles/archive/planar-chaos-worldwide-prerelease-locations-2007-01-12) occur January 20-21). Set your internal radar to something that looks thusly:
+They all come in a display box at your friendly neighborhood hobby and game shop—arriving February 2 ([prerelease events](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations) occur January 20-21). Set your internal radar to something that looks thusly:
 
 ![](https://i.ormos.uk/7b/30/7b3019b41f7d2fbdeb13f7a4ea638837e1a3998aa5d005a16c1ebe7692e5421a.jpg)  
 *Planar Chaos booster display packaging*

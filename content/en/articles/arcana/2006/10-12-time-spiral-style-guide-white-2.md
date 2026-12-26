@@ -65,7 +65,7 @@ Today we take a look at *Time Spiral’s* white environments and creatures throu
 
 > *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concepts illustrations in the Time Spiral style guide are by Jeremy Jarvis (lead concept illustrator), Anthony Waters, Kev Walker, Mark Tedin, Rob Alexander, and Vance Kovacs.*
 
-We started with the green environments [last time](https://web.archive.org/web/20061012000000/https://magic.wizards.com/en/articles/archive/time-spiral-style-guide-green-2006-10-02), and saw the devastation to Dominaria’s forests. Now we take a look at the salt plains.
+We started with the green environments [last time](/en/articles/arcana/2006/10-02-time-spiral-style-guide-green-2), and saw the devastation to Dominaria’s forests. Now we take a look at the salt plains.
 
 ![](https://i.ormos.uk/bb/73/bb731f3eee28c619972aaad1c004b2914cb49b9ec513f380273634900e57c178.jpg)  
 *The land is scoured by salt winds, and statues from bygone times don’t fare much better* 

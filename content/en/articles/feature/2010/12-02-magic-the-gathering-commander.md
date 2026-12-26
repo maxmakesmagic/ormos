@@ -105,6 +105,6 @@ And finally ...
 
 The design and development teams for this product (led by Ken Nagle, R&D's most enthusiastic Commander player, and Mark Globus, respectively) are incredibly proud of this groundbreaking product, as am I. We expect it to augment and build on the wonderful success the Commander format has had up to this point, and to break down some of the deck-building barriers, allowing a new generation of Commander players to emerge. Stay tuned to **dailymtg.com** over the coming months for more information and previews!
 
-To see the expansion symbol, design and development teams, and some art, head to today's [**Magic** Arcana](https://web.archive.org/web/20101202000000/https://magic.wizards.com/en/articles/archive/announcing-magic-gathering-commander-2010-12-02).
+To see the expansion symbol, design and development teams, and some art, head to today's [**Magic** Arcana](/en/articles/arcana/2010/12-02-announcing-magic-the-gathering-commander).
 
 For an example of one of the brand-new "wedge" commanders, head over to [MTGCommander.net](http://www.mtgcommander.net/) right now for a preview! (See, I told you it would be awesome!)

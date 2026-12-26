@@ -71,7 +71,7 @@ archive_source:
   sha256: b348bc8378438fb8e5e6650951b86fb9dacc1cdd695c638bb68f2b65873eb847
 render_recovery: []
 ---
-It's time to show more *Shards of Alara* tokens. You saw [yesterday's set](https://web.archive.org/web/20081001000000/https://magic.wizards.com/en/articles/archive/shards-alara-tokens-2008-09-30), right? If you didn't, you should go look at them. And be amazed!
+It's time to show more *Shards of Alara* tokens. You saw [yesterday's set](/en/articles/arcana/2008/09-30-shards-of-alara-tokens), right? If you didn't, you should go look at them. And be amazed!
 
 Okay, hit it!
 

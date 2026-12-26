@@ -157,8 +157,8 @@ The Maelstrom is a savage singularity of magical potential; from its tempestuous
 
 To be sure, once the Maelstrom approaches its peak power, Nicol Bolas will send [Malfegor](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) to march on Bant—in fact, [Malfegor](https://web.archive.org/web/20090413000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Malfegor) will lead a massive army of demons, necromancers, and undead horrors. Whether he'll be able to enact vengeance on a newly-reborn Asha, face a newly coronated Jenara, or simply run roughshod over the embattled lands of Bant remains to be seen—but the next steps of Nicol Bolas's plans may depend crucially on it. But now it's your turn to wade into the fray. You've followed Alara through its shattered origins and witnessed its violent reunification. Now be a part of *Alara Reborn*.
 
-[![](https://i.ormos.uk/27/8f/278f4e4520c3b4161dff7c9b78521bba5ae2dd3e3932aeaaab2cbd766d207615.jpg)](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/alara-unbroken-2009-06-03)  
+[![](https://i.ormos.uk/27/8f/278f4e4520c3b4161dff7c9b78521bba5ae2dd3e3932aeaaab2cbd766d207615.jpg)](/en/articles/feature/2009/06-03-alara-unbroken)  
 
-The story is much more than you'll ever see on the web. The novel [*Alara Unbroken*](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/alara-unbroken-2009-06-03), the definitive tale of the world of Alara, releases May 5.
+The story is much more than you'll ever see on the web. The novel [*Alara Unbroken*](/en/articles/feature/2009/06-03-alara-unbroken), the definitive tale of the world of Alara, releases May 5.
 
 [![](https://i.ormos.uk/09/52/09521b3acbfe3dd0349682e9a886a132926be02dd748d9e6e7f23a8a883d6f8f.jpg)](https://web.archive.org/web/20090413000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

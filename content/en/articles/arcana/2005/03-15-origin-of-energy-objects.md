@@ -61,7 +61,7 @@ archive_source:
   sha256: d540c03202f6fc8084afab1be4ff4a81471f586b855aa6d96b31ea55e7775787
 render_recovery: []
 ---
-As [mentioned before](https://web.archive.org/web/20050315000000/https://magic.wizards.com/en/articles/archive/kami-energy-objects-2004-09-07) on **magicthegathering.com**, kami creatures in the Kamigawa block all have floating "energy objects" in their art, as a visual cue that they belong to the spirit world.
+As [mentioned before](/en/articles/arcana/2004/09-07-kami-energy-objects) on **magicthegathering.com**, kami creatures in the Kamigawa block all have floating "energy objects" in their art, as a visual cue that they belong to the spirit world.
 
 What's the origin of that visual cue? Early in Kamigawa world-building, concept illustrator [Ittoku](https://web.archive.org/web/20050315000000/http://gatherer.wizards.com/default.asp?term=ittoku&fields=%7Cartist&format=Allsets&color=All&output=summary&sort=name&first=1) produced this sketch below. Note the floating heads along the right-hand side.
 

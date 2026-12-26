@@ -86,7 +86,7 @@ Celebrate the 15th Anniversary of **Magic: The Gathering** with the “*From the
 
 #### Set Information
 
-*   [Arcana announcing "*From the Vault: Dragons*"](https://web.archive.org/web/20080811000000/https://magic.wizards.com/en/articles/archive/announcing-vault-dragons-2008-05-13)
+*   [Arcana announcing "*From the Vault: Dragons*"](/en/articles/arcana/2008/05-13-announcing-from-the-vault-dragons-2)
 *   [Sneak Peek: *From the Vault: Dragons*](https://web.archive.org/web/20080811000000/https://magic.wizards.com/en/articles/archive/sneak-peek-vault-dragons-2008-08-08-0)
 *   [Commander (also known as "Elder Dragon Highlander") Rules](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/edh)
 

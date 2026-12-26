@@ -94,9 +94,9 @@ Features:
 
 *   **Expansion Pack 1 Puzzles**  
 
-*   [Jace vs. Tezzeret: Relics of Doom](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-challenges-hints-and-solutions-2009-10-21)
-*   [Elspeth vs. Sarkhan Vol: Cries of Rage](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-challenges-hints-and-solutions-2009-10-21)
-*   [Liliana vs. Jace: Minds of Void](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-challenges-hints-and-solutions-2009-10-21)
+*   [Jace vs. Tezzeret: Relics of Doom](/en/articles/feature/2009/10-21-duels-of-the-planeswalkers-challenges-hints-and-solutions)
+*   [Elspeth vs. Sarkhan Vol: Cries of Rage](/en/articles/feature/2009/10-21-duels-of-the-planeswalkers-challenges-hints-and-solutions)
+*   [Liliana vs. Jace: Minds of Void](/en/articles/feature/2009/10-21-duels-of-the-planeswalkers-challenges-hints-and-solutions)
 
 <table><tbody><tr><td><a href="http://www.esrb.org/esrbratings_guide.asp#symbols"><img src="https://i.ormos.uk/93/f5/93f5b7f2c33f9954933bd887b1ec003b2e7454258b46fe75239dffc13f78806a.jpg"></a></td>&#10;			<td><a href="http://lt.dell.com/lt/lt.aspx?CID=60223&amp;LID=1521136&amp;DGC=BA&amp;DGSeg=DHS&amp;DURL=http://www.alienware.com/"><img src="https://i.ormos.uk/a8/a9/a8a945dfad30a501537321bce0c7c6b28eb0bd507be36bf0cf7373f200a9292e.jpg"></a></td>&#10;			<td><a href="http://www.astrogaming.com/"><img src="https://i.ormos.uk/c9/6f/c96fee292c4ac1a662a3f4724260618c5914c83c49578b8545a2a4e781c951ba.jpg"></a></td>&#10;		</tr></tbody></table>
 

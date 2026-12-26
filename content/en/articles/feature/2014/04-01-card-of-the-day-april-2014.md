@@ -148,7 +148,7 @@ render_recovery: []
 
 ![Hall of Triumph](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hall+of+Triumph)
 
-[Hall of Triumph](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph) – *Journey into Nyx*. A promo version of [Hall of Triumph](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph) will be available at Game Day (while supplies last), as Trick Jarrett talks more about Hall of Triumph in [this Arcana](https://web.archive.org/web/20140401000000/https://magic.wizards.com/en/articles/archive/hall-triumph-2014-04-07).
+[Hall of Triumph](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph) – *Journey into Nyx*. A promo version of [Hall of Triumph](https://web.archive.org/web/20140401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hall+of+Triumph) will be available at Game Day (while supplies last), as Trick Jarrett talks more about Hall of Triumph in [this Arcana](/en/articles/arcana/2014/04-07-hall-of-triumph).
 
 ![Crabapple Cohort](https://i.ormos.uk/1b/f2/1bf2b3b7df04a51bbab063a61eca29175c051bb4c614214ae8c49c8c7caa0d40.jpg)
 

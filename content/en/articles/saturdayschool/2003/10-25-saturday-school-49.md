@@ -79,7 +79,7 @@ Can't find the answer to your question? Maybe he's already answered it! Try the 
 
 ### Beginner Questions
 
-**Q:** In last week's [Saturday School](https://web.archive.org/web/20031025000000/https://magic.wizards.com/en/articles/archive/saturday-school-48-2003-10-18), you said you can play **[Horned Troll](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Troll)**'s regeneration ability to save it from **[Lethal Vapors](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors)**. I thought you could not use activated abilities unless the creature had been under your control since your upkeep. Am I missing something? - Brandon Speight
+**Q:** In last week's [Saturday School](/en/articles/saturdayschool/2003/10-18-saturday-school-48), you said you can play **[Horned Troll](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Troll)**'s regeneration ability to save it from **[Lethal Vapors](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lethal+Vapors)**. I thought you could not use activated abilities unless the creature had been under your control since your upkeep. Am I missing something? - Brandon Speight
 
 **A:** That restriction, known as "summoning sickness", only applies to abilities that use the tap symbol (and attacking). If an ability doesn't use the tap symbol (like **[Horned Troll](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Troll)**'s regeneration), it can be used even the turn the creature came into play.
 
@@ -145,7 +145,7 @@ What the **[Psychatog](https://web.archive.org/web/20031025000000/https://gather
 
 ![March of the Machines](https://i.ormos.uk/c0/2e/c02ea027cfa9d56e184f1d7062612c8ab1c25fab228059c53b8a6cf40812856e.jpg)
 
-**Q:** [Last week](https://web.archive.org/web/20031025000000/https://magic.wizards.com/en/articles/archive/saturday-school-48-2003-10-18), you said that the only way to unequip equipment is to use **[Disarm](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disarm)** or have the creature leave play, but wouldn't giving the creature protection from artifacts work?
+**Q:** [Last week](/en/articles/saturdayschool/2003/10-18-saturday-school-48), you said that the only way to unequip equipment is to use **[Disarm](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disarm)** or have the creature leave play, but wouldn't giving the creature protection from artifacts work?
 
 **A:** This is true - giving the equipped creature protection from artifacts would cause the equipment to become unequipped. An effect that turns artifacts into creatures - for example, **[March of the Machines](https://web.archive.org/web/20031025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines)** - would also work.
 

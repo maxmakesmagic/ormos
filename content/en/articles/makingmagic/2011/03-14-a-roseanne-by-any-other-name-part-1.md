@@ -93,7 +93,7 @@ Making Magic has sub-categories that I write about. One of them is when I share 
 
 [**Resolutions**](/en/articles/makingmagic/2009/01-05-resolutions) – This one is backwards from the rest in that I explain how I use the lessons from game design in my life. I don't link to this article all that much, but it definitely came from a similar place as the rest of the articles I'm listing here.
 
-**Cosmic Encounter ([Part 1](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) & [Part 2](https://web.archive.org/web/20110314000000/https://magic.wizards.com/en/articles/archive/cosmic-encounter-part-ii-2008-10-27))** – To celebrate my tenth wedding anniversary I wrote about my game-themed wedding and how it helped me learn to theme things in design.
+**Cosmic Encounter ([Part 1](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) & [Part 2](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii))** – To celebrate my tenth wedding anniversary I wrote about my game-themed wedding and how it helped me learn to theme things in design.
 
 [**Tales of a Runner**](/en/articles/makingmagic/2007/03-05-tales-of-a-runner) – This article is about many of the crazy things I did when I was a runner in Hollywood. If you haven't read it, it's the best set-up I've done to today's column in that it details my life right up until the events in this article happened.
 

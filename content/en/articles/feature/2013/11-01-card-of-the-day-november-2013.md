@@ -79,7 +79,7 @@ render_recovery: []
 
 ![Baleful Strix](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baleful+Strix)
 
- **[Baleful Strix](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix)** – *Commander* (2013 Edition). Here's a fun bit of trivia for you: [Baleful Strix](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix) is a reprint from another set, but despite that it has never been legal in Standard. How is that possible? Because it was originally printed in another ancillary product, in this case *Planechase* (2012 Edition). Test your knowledge of other Bird trivia in [this fun Arcana from last Friday](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/articles/archive/quiz-birds-magic-2013-11-22)!
+ **[Baleful Strix](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix)** – *Commander* (2013 Edition). Here's a fun bit of trivia for you: [Baleful Strix](https://web.archive.org/web/20131101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baleful+Strix) is a reprint from another set, but despite that it has never been legal in Standard. How is that possible? Because it was originally printed in another ancillary product, in this case *Planechase* (2012 Edition). Test your knowledge of other Bird trivia in [this fun Arcana from last Friday](/en/articles/arcana/2013/11-22-quiz-birds-in-magic)!
 
 ![The Cheese Stands Alone](https://i.ormos.uk/e2/25/e225ca5a6efa1e39bb3ba22b61b4f977fd32931e9e8532c1b2cdfac8151d746e.jpg)
 

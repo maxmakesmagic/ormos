@@ -73,7 +73,7 @@ render_recovery: []
 **Number of Cards:** 249  
 **Twitter Hashtag:** [#MTGTHS](https://twitter.com/#!/search/realtime/%23MTGTHS)
 
-**[Complete *Theros* Credits](https://web.archive.org/web/20130826000000/https://magic.wizards.com/en/articles/archive/theros-credits-2013-08-28)**  
+**[Complete *Theros* Credits](/en/articles/feature/2013/08-28-theros-credits)**  
 **[*Theros* Mechanics](https://web.archive.org/web/20130826000000/https://magic.wizards.com/en/node/684596)** 
 
 *   [*Theros* FAQ](https://web.archive.org/web/20130826000000/https://magic.wizards.com/en/node/634966) (or download [as DOC](https://web.archive.org/web/20130826000000/http://media.wizards.com/images/magic/tcg/products/ths/iuakjsd8a8go3l/EN_MTGTHS_FAQ.doc))

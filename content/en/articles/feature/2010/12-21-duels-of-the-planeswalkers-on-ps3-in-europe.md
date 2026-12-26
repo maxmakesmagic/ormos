@@ -77,7 +77,7 @@ archive_source:
   sha256: a1718c9b94726a482f5a66807eb2363476d1b1019dfac6bc4ec05bd616fc7810
 render_recovery: []
 ---
-Everything about this announcement has [been said already](https://web.archive.org/web/20101221000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-ps3-2010-11-23), except for this: **[Duels of the Planeswalkers](https://web.archive.org/web/20101221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)** is coming to the Playstation 3 in Europe and the Asia-Pacific region! It will be available on Wednesday, December 22.
+Everything about this announcement has [been said already](/en/articles/arcana/2010/11-23-duels-of-the-planeswalkers-on-ps3), except for this: **[Duels of the Planeswalkers](https://web.archive.org/web/20101221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Magic/Digital/DuelsOfThePlaneswalkers.aspx)** is coming to the Playstation 3 in Europe and the Asia-Pacific region! It will be available on Wednesday, December 22.
 
 So if you've been waiting in your European, Asian, or Pacific home, looking mournfully at your Playstation 3, waiting for **Duels of the Planeswalkers**, you don't have to wait very much longer at all! In fact, you only have to wait until Wednesday, December 22!
 
@@ -95,9 +95,9 @@ Need more reasons to jump in? How about an alternate-art foil Planeswalker promo
 
 This alternate-art foil [Liliana Vess](https://web.archive.org/web/20101221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) is available only to players of the PS3 version of **Duels of the Planeswalkers**.
 
-**We are sorry but the Liliana Vess promo card with purchase promotion has ended (as per the [Official Terms](https://web.archive.org/web/20101221000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-ps3-official-terms-2010-11-01)).**
+**We are sorry but the Liliana Vess promo card with purchase promotion has ended (as per the [Official Terms](/en/articles/feature/2010/11-01-duels-of-the-planeswalkers-ps3-official-terms)).**
 
-Here's how to get one. If you are eligible to receive the promo card (see [Terms & Conditions](https://web.archive.org/web/20101221000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-ps3-official-terms-2010-11-01)) then just start up your copy of **Duels of the Planeswalkers** on your PS3. The first time you'll see the code for your promo card is after you hit "Start" from the start page. After moving through that screen, you can see it again at any time by going to "Help and Options," follwoed by "Redeem Card Code." Note that you must be logged into the Playstation Network in order to see the code.
+Here's how to get one. If you are eligible to receive the promo card (see [Terms & Conditions](/en/articles/feature/2010/11-01-duels-of-the-planeswalkers-ps3-official-terms)) then just start up your copy of **Duels of the Planeswalkers** on your PS3. The first time you'll see the code for your promo card is after you hit "Start" from the start page. After moving through that screen, you can see it again at any time by going to "Help and Options," follwoed by "Redeem Card Code." Note that you must be logged into the Playstation Network in order to see the code.
 
 At the time you get your code, you'll also be given a web address to go to (it's [this page](https://web.archive.org/web/20101221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=promo/duelsoftheplaneswalkers/Default.aspx)). Register on that site to get your voucher and a [list of local stores](https://web.archive.org/web/20220125093126/https://magic.wizards.com/en/articles/archive/2010-11-12) to collect your promo card and free M11 samples decks from. Grab yours now before they are gone! (while supplies last—restrictions apply)
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: e017e0000344dfdbdd920d1724fda2f111f02d7207ad32e70662a501a553e163
 render_recovery: []
 ---
-We've covered [Intro Packs](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en/articles/archive/worldwake-intro-packs-2009-12-15) and the [Fat Pack](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en/articles/archive/worldwake-fat-pack-2009-12-16) this week, so it seems like the logical next step would be *Worldwake* Booster Packs. And that would also line up nicely with today's headline. So what the heck. Let's do this!
+We've covered [Intro Packs](/en/articles/arcana/2009/12-15-worldwake-intro-packs) and the [Fat Pack](/en/articles/arcana/2009/12-16-worldwake-fat-pack) this week, so it seems like the logical next step would be *Worldwake* Booster Packs. And that would also line up nicely with today's headline. So what the heck. Let's do this!
 
 ![](https://i.ormos.uk/1f/d2/1fd2ff501096d07fca78add34d3650ef0760bab1fb778ca81a01d6d1668bc097.jpg)  
 ![](https://i.ormos.uk/43/1b/431be51895272ed6e24ad2dc6ebf6f893386ae8963e7142483afc4c8e0c8836c.jpg)  

@@ -61,7 +61,7 @@ archive_source:
   sha256: 8604f54ade01705e034e6e51a4d9d6a927cbf91c3aaf0006898fe478e04e93b9
 render_recovery: []
 ---
-When a new set of **Magic: The Gathering** comes out, art from the new set must be selected to showcase the iconic characters and to represent the theme and mechanics of the set. These pieces are often illustrated in proportions larger than the usual **Magic** art box, much like the [Tall Angels](/en/articles/arcana/2004/02-26-tall-angels) and other [big art](https://web.archive.org/web/20040428000000/https://magic.wizards.com/en/articles/archive/more-darksteel-big-art-2004-04-14) we've seen before on Magic Arcana, and they commonly appear on packaging of boosters and theme decks.
+When a new set of **Magic: The Gathering** comes out, art from the new set must be selected to showcase the iconic characters and to represent the theme and mechanics of the set. These pieces are often illustrated in proportions larger than the usual **Magic** art box, much like the [Tall Angels](/en/articles/arcana/2004/02-26-tall-angels) and other [big art](/en/articles/arcana/2004/04-14-more-darksteel-big-art-2) we've seen before on Magic Arcana, and they commonly appear on packaging of boosters and theme decks.
 
 Today we look at a few famous characters and creatures from past sets, in their original dimensions rather than the way they appear on cards. Warning: this art is big -- prepare to scroll.
 

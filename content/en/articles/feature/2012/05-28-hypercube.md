@@ -75,7 +75,7 @@ One of the great strengths of **Magic** is that it doesn't offer you a single ga
 
 [Okiba-Gang Shinobi](https://web.archive.org/web/20120528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) | Art by [Mark Zug](https://web.archive.org/web/20120528000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mark+Zug%22%5D)
 
-But Planar **Magic** itself is really just one possibility for playing with the planar deck. Many playgroups like to shuffle all their planes (and now phenomena) into a single pile and embrace the chaos of forty (now eighty) possible outcomes every time they planeswalk. Others reject the overt randomness and want the hall of doorways approach of [The Eternities Map](https://web.archive.org/web/20120528000000/https://magic.wizards.com/en/articles/archive/eternities-map-2010-07-19) variant.
+But Planar **Magic** itself is really just one possibility for playing with the planar deck. Many playgroups like to shuffle all their planes (and now phenomena) into a single pile and embrace the chaos of forty (now eighty) possible outcomes every time they planeswalk. Others reject the overt randomness and want the hall of doorways approach of [The Eternities Map](/en/articles/feature/2010/07-19-the-eternities-map) variant.
 
 I've had the chance to play with the *Planechase* (2012 Edition) decks and they're a blast right out of the box (ninjas!), but as soon as I get my hands on the decks I'll be pulling out the new cards and shuffling the planes to play my favorite **Magic** variant—something I've taken to calling the Hypercube.
 

@@ -63,19 +63,19 @@ render_recovery: []
 ---
 Although it is Nonbasic Land Week here on the site, we've shown lots of nifty tidbits previously in "Magic Arcana." Here is a compilation of some of the better nonbasic land Arcanas:
 
-*   **[Sketches: Goblin Burrows](https://web.archive.org/web/20030402000000/https://magic.wizards.com/en/articles/archive/sketches-goblin-burrows-2002-11-12)**  
+*   **[Sketches: Goblin Burrows](/en/articles/arcana/2002/11-12-sketches-goblin-burrows)**  
  The art for one of the *Onslaught* tribal lands  
   
 
-*   **[*Onslaught* Tribal lands](https://web.archive.org/web/20030402000000/https://magic.wizards.com/en/articles/archive/tribal-lands-2002-10-02)**  
+*   **[*Onslaught* Tribal lands](/en/articles/arcana/2002/10-02-tribal-lands)**  
  A rare eight-card "cycle"  
   
 
-*   **[The Great Library](https://web.archive.org/web/20030402000000/https://magic.wizards.com/en/articles/archive/great-library-2002-07-16)**  
+*   **[The Great Library](/en/articles/arcana/2002/07-16-the-great-library)**  
  An oddity of ***Magic** Online*  
   
 
-*   **[Mega-Mega-Cycle](https://web.archive.org/web/20030402000000/https://magic.wizards.com/en/articles/archive/moons-mirrodin-2003-09-11)**  
+*   **[Mega-Mega-Cycle](/en/articles/arcana/2003/09-11-moons-of-mirrodin)**  
  Five blocks, five Legendary Lands  
   
 

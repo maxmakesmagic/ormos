@@ -243,7 +243,7 @@ Elf avatars are the soul of elfhood, abstracted in the direction of the infinite
 [Heedless One](https://web.archive.org/web/20080820000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heedless%2BOne)  
 *[Heedless One](https://web.archive.org/web/20080820000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heedless+One) art by Mark Zug*
 
-Oh, okay, one last thing. FUN FACT: There are elves in [Naya](https://web.archive.org/web/20080820000000/https://magic.wizards.com/en/articles/archive/shard-preview-naya-2008-08-11).
+Oh, okay, one last thing. FUN FACT: There are elves in [Naya](/en/articles/arcana/2008/08-11-shard-preview-naya).
 
 ![](https://i.ormos.uk/6f/9d/6f9d3d4c4cf74d17e8aac70973b091ea1b9364b32d1ac9487951dea2927d09bf.jpg)  
 *Art by Steve Prescott*

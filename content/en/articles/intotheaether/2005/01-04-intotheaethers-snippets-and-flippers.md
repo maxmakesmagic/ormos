@@ -78,7 +78,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-A Happy New Year to everyone! I've spent the last two weeks traveling to frozen Virginia to see family, traveling back home to rainy southern California, working on card names and flavor text for [Ravnica](https://web.archive.org/web/20050104000000/https://magic.wizards.com/en/articles/archive/ravnica-revealed-2004-12-16), and, yes, playing an awful lot of ***Magic** Online*. It was a good couple of weeks, and I'm strangely optimistic about 2005.
+A Happy New Year to everyone! I've spent the last two weeks traveling to frozen Virginia to see family, traveling back home to rainy southern California, working on card names and flavor text for [Ravnica](/en/articles/arcana/2004/12-16-ravnica-revealed), and, yes, playing an awful lot of ***Magic** Online*. It was a good couple of weeks, and I'm strangely optimistic about 2005.
 
 In the month before the holiday break, I walked through the slow evolution of the Way of the Warrior preconstructed deck. By all accounts, it was a mighty successful deckbuilding experiment. Here are the poll results from my final article of 2004:
 

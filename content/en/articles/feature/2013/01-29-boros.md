@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Today, I'll be continuing my *Gatecrash* guilds week with Boros. Unlike with [Orzhov](https://web.archive.org/web/20130129000000/http://magic.wizards.com/en/articles/archive/orzhov-2013-01-28), it feels a little wrong to do anything other than mindlessly attack with Boros. There are a lot of ways to do that, but I'm going to try to do it by pushing battalion as much as possible. Most of the best creatures with battalion also happen to be Humans, which invites [Champion of the Parish](https://web.archive.org/web/20130129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish)—a card I've had a lot of success with. 
+Today, I'll be continuing my *Gatecrash* guilds week with Boros. Unlike with [Orzhov](/en/articles/daily-deck/2013/01-28-orzhov), it feels a little wrong to do anything other than mindlessly attack with Boros. There are a lot of ways to do that, but I'm going to try to do it by pushing battalion as much as possible. Most of the best creatures with battalion also happen to be Humans, which invites [Champion of the Parish](https://web.archive.org/web/20130129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+the+Parish)—a card I've had a lot of success with. 
 
 ![Frontline Medic](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontline+Medic)
 

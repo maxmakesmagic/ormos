@@ -106,7 +106,7 @@ As a small expansion, *Conflux* knew its opening act was *Shards of Alara*. That
 
 Block design long before had already determined that *Conflux*'s overarching game-play mechanic would be "five-color gold." Additionally, any small set design team must decide two things: how much of the previous set's themes it will carry, and by how much. For *Conflux*, our answer was "all but less."
 
-The next step was a download from Creative. Mark Rosewater has [mentioned this before](https://web.archive.org/web/20090209000000/https://magic.wizards.com/en/articles/archive/when-worlds-collide-part-i-2009-01-19), but allow me to reiterate the transition from *Shards of Alara* to *Conflux*:
+The next step was a download from Creative. Mark Rosewater has [mentioned this before](/en/articles/makingmagic/2009/01-19-when-worlds-collide-part-i), but allow me to reiterate the transition from *Shards of Alara* to *Conflux*:
 
 ![](https://i.ormos.uk/b4/23/b423628872901af24fdf0a7f36cdfab1c58e976686e2882ace3df5ac062c93b8.jpg)
 

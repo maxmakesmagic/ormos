@@ -139,7 +139,7 @@ render_recovery: []
 
 ![Golem Foundry](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golem+Foundry)
 
-**[Golem Foundry](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Foundry)** – *Scars of Mirrodin* common. When we showed the *Scars of Mirrodin* tokens [in this Arcana](https://web.archive.org/web/20101001000000/https://magic.wizards.com/en/articles/archive/scars-mirrodin-tokens-2010-09-15), we claimed that the Golem token came from [Precursor Golem](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem). Clearly, though, that [token](https://i.ormos.uk/3e/7a/3e7a0db91987c762941c3af99ba838bf5ee024213958ccac14f2d201cef7eea2.jpg) came out of the [Golem Foundry](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Foundry).
+**[Golem Foundry](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Foundry)** – *Scars of Mirrodin* common. When we showed the *Scars of Mirrodin* tokens [in this Arcana](/en/articles/arcana/2010/09-15-scars-of-mirrodin-tokens), we claimed that the Golem token came from [Precursor Golem](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem). Clearly, though, that [token](https://i.ormos.uk/3e/7a/3e7a0db91987c762941c3af99ba838bf5ee024213958ccac14f2d201cef7eea2.jpg) came out of the [Golem Foundry](https://web.archive.org/web/20101001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golem+Foundry).
 
 ![Platinum Emperion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Platinum+Emperion)
 

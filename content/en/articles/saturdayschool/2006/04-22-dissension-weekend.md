@@ -130,7 +130,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **\*Extra\***: If you're bent on hellbent, you can activate the Augermage when you have a card in hand and your opponent has none - all that's actually needed is a targetable opponent.
 
-**Q**: Could I use [Simic Guildmage](https://web.archive.org/web/20060422000000/https://magic.wizards.com/en/articles/archive/spike-grafter-2006-04-12) to move an Aura with enchant creature to something that's not a creature? --W. D.
+**Q**: Could I use [Simic Guildmage](/en/articles/houseofcards/2006/04-12-spike-grafter) to move an Aura with enchant creature to something that's not a creature? --W. D.
 
 **A**: No, you can't move an Aura onto 1) something that doesn't fit the "enchant" description such as an enchant creature moving onto a land that's not a creature or 2) something that has protection from the Aura's color such as [Galvanic Arc](https://web.archive.org/web/20060422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc) onto a creature with protection from red.
 

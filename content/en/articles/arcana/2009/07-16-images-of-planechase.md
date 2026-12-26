@@ -61,7 +61,7 @@ archive_source:
   sha256: 24ceddfd1065969e18aec2e0a0e7df451b9db2dfbcdeee6b76ef0221ae056a77
 render_recovery: []
 ---
-Remmember when we [told you about *Planechase*](https://web.archive.org/web/20090716000000/https://magic.wizards.com/en/articles/archive/announcing-planechase-2009-05-12)? Well, we were thinking that you might possibly be interested in seeing what the four *Planechase* deck packs look like. So here you go!
+Remmember when we [told you about *Planechase*](/en/articles/arcana/2009/05-12-announcing-planechase)? Well, we were thinking that you might possibly be interested in seeing what the four *Planechase* deck packs look like. So here you go!
 
 ![](https://i.ormos.uk/04/cb/04cb5b877a5c8e43fe6b5154bee62e5f5e831fb78bb4131d032de4b14b407a1e.jpg)  
 ![](https://i.ormos.uk/f4/12/f412d111847c415c40ed6a4cd2fc6f89be598766f6fb212947c3a981525c9599.jpg)  

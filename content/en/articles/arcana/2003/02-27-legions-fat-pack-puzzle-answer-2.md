@@ -61,7 +61,7 @@ archive_source:
   sha256: a377f5635cfbea8e6c330039bed9060216d6a821df818a0e8f300a3b6dba0387
 render_recovery: []
 ---
-If you haven't tried your hand at the puzzle from the *Legions* Fat Pack, do so now. It has reproduced **[here](https://web.archive.org/web/20030227000000/https://magic.wizards.com/en/articles/archive/legions-fat-pack-puzzle-2003-02-26)**. The answer is below.
+If you haven't tried your hand at the puzzle from the *Legions* Fat Pack, do so now. It has reproduced **[here](/en/articles/arcana/2003/02-26-legions-fat-pack-puzzle)**. The answer is below.
 
 ### Puzzle Solution:
 

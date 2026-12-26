@@ -76,7 +76,7 @@ render_recovery: []
 **Q:** "Does playing in a Pro Tour Qualifier earn you Pro Tour Points? I was reading the policy on how Pro Tour points and that they are awarded based on how you finished in GP Individual or Pro Tour Individual, but I was unsure if the qualifiers were included in these groups." -- John T. Frankowski, Lombard, IL
 
 **A:** From **Scott Larabee**, DCI Program Manager:  
- "Pro Points are not awarded at Pro Tour Qualifier events. Pro Points are only awarded at [Grand Prix](https://web.archive.org/web/20040301000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93amsterdam-2007-01-04) (Top 32 finishers only), [Pro Tour](https://web.archive.org/web/20040301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour), and [World Championship](/ja/articles/event-coverage/2007/12-03-feature-player-of-the-year-2007) events. A player who simply qualifies for these events does not earn Pro Points, but must actually show up to play in the event."
+ "Pro Points are not awarded at Pro Tour Qualifier events. Pro Points are only awarded at [Grand Prix](/en/articles/feature/2007/01-04-grand-prixamsterdam) (Top 32 finishers only), [Pro Tour](https://web.archive.org/web/20040301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour), and [World Championship](/ja/articles/event-coverage/2007/12-03-feature-player-of-the-year-2007) events. A player who simply qualifies for these events does not earn Pro Points, but must actually show up to play in the event."
 
   
 

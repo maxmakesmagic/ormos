@@ -79,7 +79,7 @@ Rob has to get his cards the hard way, but he's very enthusiastic about MTGO as 
 
 The advantages of MTGO are pretty obvious. But there are some serious pitfalls, too. If, like me, you plan to do a lot of your PTQ preparation on MTGO, you need to be aware of them.
 
-The first and probably most serious danger is that MTGO can make you sloppy. We [recently](https://web.archive.org/web/20040629000000/https://magic.wizards.com/en/articles/archive/tailoring-suit-2004-06-15) looked at how to get the most out of MTGO's interface while avoiding potential pitfalls. We've all lost games we never would have offline simply because there was a stop missing or we misclicked. But the same thing can happen in reverse.
+The first and probably most serious danger is that MTGO can make you sloppy. We [recently](/en/articles/onlineandenjoyingit/2004/06-15-tailoring-to-suit) looked at how to get the most out of MTGO's interface while avoiding potential pitfalls. We've all lost games we never would have offline simply because there was a stop missing or we misclicked. But the same thing can happen in reverse.
 
 <table><tbody><tr><td><br><i>Now it's up to you to remember.</i></td></tr></tbody></table>
 

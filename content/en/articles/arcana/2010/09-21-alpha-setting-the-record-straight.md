@@ -73,19 +73,19 @@ It's confession time. You know those arcanas with the Alpha Playtest Cards? Thos
 
 *   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards)** (May 22, 2003)
 *   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards)** (June 9, 2008)
-*   **[Alpha Playtest Art](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/alpha-playtest-art-2008-08-28)** (August 28, 2008)
-*   **[Alpha Cards That Didn't Make It](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/alpha-cards-didnt-make-it-2009-06-24)** (June 24, 2009)
-*   **[Alpha Cards That Didn't Make It](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/alpha-playtest-cards-more-2009-10-28)** (October 28, 2009)
-*   **[They Didn't Make It](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/return-alpha-playtest-cards-2010-08-31)** (May 19, 2010)
-*   **[Return of the Alpha Playtest Cards](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/return-alpha-playtest-cards-2010-08-31)** (August 31, 2010)
+*   **[Alpha Playtest Art](/en/articles/arcana/2008/08-28-alpha-playtest-art)** (August 28, 2008)
+*   **[Alpha Cards That Didn't Make It](/en/articles/arcana/2009/06-24-alpha-cards-that-didnt-make-it)** (June 24, 2009)
+*   **[Alpha Cards That Didn't Make It](/en/articles/arcana/2009/10-28-alpha-playtest-cards-more)** (October 28, 2009)
+*   **[They Didn't Make It](/en/articles/arcana/2010/08-31-return-of-the-alpha-playtest-cards)** (May 19, 2010)
+*   **[Return of the Alpha Playtest Cards](/en/articles/arcana/2010/08-31-return-of-the-alpha-playtest-cards)** (August 31, 2010)
 
-That's probably not a complete list of places we've shown these cards (Mark Rosewater ran some pictures in [his column earlier this year](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/raiders-lost-cabinet-2010-03-08), for example). But it gives you a good overview.
+That's probably not a complete list of places we've shown these cards (Mark Rosewater ran some pictures in [his column earlier this year](/en/articles/feature/2010/03-08-raiders-of-the-lost-cabinet), for example). But it gives you a good overview.
 
 Now, it's time for the confession. Some of the things that were said in these Arcanas were ... not entirely correct. There have been a couple of mistakes. Entirely innocent mistakes, to be sure, but still mistakes.
 
 Luckily, people who used these cards read the column. So, thanks to Chris Page (read a little about him [in this Mark Rosewater article](/en/articles/makingmagic/2006/07-03-of-ice-and-men)), here are some corrections.
 
-In [They Didn't Make It](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/they-didnt-make-it-2010-05-19), we presented some hand-drawn cards for which we had no context. Chris stepped up!
+In [They Didn't Make It](/en/articles/arcana/2010/05-19-they-didnt-make-it), we presented some hand-drawn cards for which we had no context. Chris stepped up!
 
 ![](https://i.ormos.uk/cd/c7/cdc70efb3bd84649329cc8e1cb3effb5e9ec54fb7844646ab7866840b410c347.jpg)  
 
@@ -107,7 +107,7 @@ In [They Didn't Make It](https://web.archive.org/web/20100921000000/https://magi
 
 Now, let's move onto a spot where Arcana was indisputably wrong.
 
-In [Return of the Alpha Playtest Cards](https://web.archive.org/web/20100921000000/https://magic.wizards.com/en/articles/archive/return-alpha-playtest-cards-2010-08-31), we said that this card was the back of the playtest cards:
+In [Return of the Alpha Playtest Cards](/en/articles/arcana/2010/08-31-return-of-the-alpha-playtest-cards), we said that this card was the back of the playtest cards:
 
 ![](https://i.ormos.uk/71/82/7182dc51c4a2716f32c5bac5a40c14dfe736940858ec133300ff4a25064876b7.jpg)  
 

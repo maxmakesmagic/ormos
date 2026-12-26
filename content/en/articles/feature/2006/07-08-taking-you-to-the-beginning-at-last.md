@@ -116,7 +116,7 @@ The issue is that there is a small subset of cards that proved too powerful when
 
 ### School's Out
 
-As readers of Saturday School found out [a couple weeks ago](https://web.archive.org/web/20060708000000/https://magic.wizards.com/en/articles/archive/your-final-answer-2006-06-24), after more than three and half years the Saturday School column is closing its doors. As happened with other columns we've rotated out recently, I'm sure there will be a number of readers that are going to really miss what's leaving, and I certainly don't blame them. But even if you're in that crowd, I hope you'll take a moment to hear me out on what we're bringing instead, why that new column is critical to the game we love, and why Saturday School was the column that had to go.
+As readers of Saturday School found out [a couple weeks ago](/en/articles/saturdayschool/2006/06-24-is-that-your-final-answer), after more than three and half years the Saturday School column is closing its doors. As happened with other columns we've rotated out recently, I'm sure there will be a number of readers that are going to really miss what's leaving, and I certainly don't blame them. But even if you're in that crowd, I hope you'll take a moment to hear me out on what we're bringing instead, why that new column is critical to the game we love, and why Saturday School was the column that had to go.
 
 ![](https://i.ormos.uk/a4/a3/a4a3cff32ee3190350a0cf0f8a8854aba90fa98695259557c85a1424262587be.jpg)
 

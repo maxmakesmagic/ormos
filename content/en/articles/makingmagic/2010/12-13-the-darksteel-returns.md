@@ -189,7 +189,7 @@ The reason I bring up the Terror Conundrum and all the resulting design it creat
 
 Hopefully, today's exploration into the creation of indestructibility has given you a different vantage point to look at it. And you have the whole rest of the week to see what everyone else thinks about it. You may even hear about *Darksteel*. 
 
-The next two weeks are "best of" weeks so you'll get a chance to see what I feel were my best two columns of the year. Three weeks from now will be Part 3 of my *Scars* [card](https://web.archive.org/web/20101213000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-1-2010-11-22)-by-[card](https://web.archive.org/web/20101213000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-2-2010-12-06) article. (I am doing everything in my power to not have to do a fourth.)
+The next two weeks are "best of" weeks so you'll get a chance to see what I feel were my best two columns of the year. Three weeks from now will be Part 3 of my *Scars* [card](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1)-by-[card](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2) article. (I am doing everything in my power to not have to do a fourth.)
 
 Until then, may you have the happiest of holidays.
 

@@ -89,7 +89,7 @@ Yesterday (or earlier today depending on when and where you're reading this), th
 
 I want to stress that even if you are not in contention for the internship, there are still **Magic** design opportunities available. We will be looking at contributions on the [Great Designer Search 2 page](https://web.archive.org/web/20101015000000/http://community.wizards.com/magicthegathering/wiki/labs:Gds) of the **Magic** Wiki for other design opportunities. In addition, the best designs on the Wiki may be used in upcoming sets.
 
-We are showing all of you the design test now because we want you to help the remaining applicants by doing design. Remember, they are only allowed to use cards created by other people if they appear on the Wiki. (The full official rules for the Great Designer Search 2 can be found [here](https://web.archive.org/web/20101015000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2-official-rules-2010-10-06).)
+We are showing all of you the design test now because we want you to help the remaining applicants by doing design. Remember, they are only allowed to use cards created by other people if they appear on the Wiki. (The full official rules for the Great Designer Search 2 can be found [here](/en/articles/greatdesignersearch2/2010/10-06-great-designer-search-2-official-rules).)
 
 With all those caveats out of the way, let's get to the design test. Note that the test is due back by the applicants by 11:59 p.m. on Sunday, October 17. Also bear in mind that this is the test I sent them, so when I say "you" I'm referring to the applicants.
 

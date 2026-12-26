@@ -85,7 +85,7 @@ archive_source:
   sha256: b42c603d7b773014f10cd6f52d4494d018bf9360e151a419febed7b7a4ac7e05
 render_recovery: []
 ---
-*At the end of every year, we let the **magicthegathering.com** staff have a vacation and we run two "Best Of" articles. This is the second. I chose "Resolutions" because each year I choose one "Best Of" for what I think was the best design article of the year and one article that is my personal favorite. Last week was my favorite design column ([Kind Acts of Randomness](https://web.archive.org/web/20091228000000/https://magic.wizards.com/en/articles/archive/kind-acts-randomness-2009-12-21)). This week is my personal favorite. As is often the case, my personal favorites are often the most personal columns. This column has a lot more in it than just **Magic** design.*
+*At the end of every year, we let the **magicthegathering.com** staff have a vacation and we run two "Best Of" articles. This is the second. I chose "Resolutions" because each year I choose one "Best Of" for what I think was the best design article of the year and one article that is my personal favorite. Last week was my favorite design column ([Kind Acts of Randomness](/en/articles/makingmagic/2009/12-21-kind-acts-of-randomness)). This week is my personal favorite. As is often the case, my personal favorites are often the most personal columns. This column has a lot more in it than just **Magic** design.*
 
 *This article originally ran on January 5, 2009.*
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: ecd99371cb687190113ea7dd113abd31798931453702f3b1b5914e7e0f223e01
 render_recovery: []
 ---
-Let's talk about *Premium Deck Series: Slivers*. Remember [that time we announced it](https://web.archive.org/web/20091022000000/https://magic.wizards.com/en/articles/archive/premium-deck-series-slivers-2009-07-28)? Well, we thought it was time to give you a closer look. So here it is!
+Let's talk about *Premium Deck Series: Slivers*. Remember [that time we announced it](/en/articles/arcana/2009/07-28-premium-deck-series-slivers-2)? Well, we thought it was time to give you a closer look. So here it is!
 
 ![](https://i.ormos.uk/72/b8/72b8414f42e767a4a546b17132166cad85f2fb8ed578052da5cd335485d9693a.jpg)  
 

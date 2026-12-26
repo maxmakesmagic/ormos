@@ -152,7 +152,7 @@ Kurihara, Shingou 2-1
       
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20220127155427/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93niigata-event-information-2009-07-20): Fact Sheet
+    [Info](/en/articles/feature/2009/07-20-grand-prixniigata-event-information): Fact Sheet
 
 ## INFORMATION
 

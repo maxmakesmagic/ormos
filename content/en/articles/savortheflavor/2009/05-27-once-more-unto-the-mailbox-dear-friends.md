@@ -185,7 +185,7 @@ So you can't fire off Bolt after Bolt, but instead, you can *plan* and *adapt*. 
 > Worded perfectly. After finals, I may go read it myself! But on another note, does the book have any continuity with the planeswalker novels?  
 >  --Craig
 
-[*Alara Unbroken*](https://web.archive.org/web/20090527000000/https://magic.wizards.com/en/articles/archive/alara-unbroken-2009-06-03) features the planeswalker Ajani as one of its main protagonists, and the events of the novel are generally continuous with the rest of the **Magic** multiverse—i.e., the book is canon, and events that happen in it will influence future storylines. But it's not a strict sequel or prequel to the planeswalker novels (such as [*Agents of Artifice*](/en/articles/feature/2009/01-15-agents-of-artifice) or the upcoming [*The*](https://web.archive.org/web/20090527000000/https://magic.wizards.com/en/articles/archive/purifying-fire-2009-05-19) *[Purify](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify)ing Fire*) or other books. In a sense, the true main character of *Alara Unbroken* is the setting, the world(s) of Alara. You can read it to deepen your general knowledge of what at least one planeswalker is up to, or to delve deeper into the story of Alara.
+[*Alara Unbroken*](/en/articles/feature/2009/06-03-alara-unbroken) features the planeswalker Ajani as one of its main protagonists, and the events of the novel are generally continuous with the rest of the **Magic** multiverse—i.e., the book is canon, and events that happen in it will influence future storylines. But it's not a strict sequel or prequel to the planeswalker novels (such as [*Agents of Artifice*](/en/articles/feature/2009/01-15-agents-of-artifice) or the upcoming [*The*](/en/articles/feature/2009/05-19-the-purifying-fire) *[Purify](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify)ing Fire*) or other books. In a sense, the true main character of *Alara Unbroken* is the setting, the world(s) of Alara. You can read it to deepen your general knowledge of what at least one planeswalker is up to, or to delve deeper into the story of Alara.
 
 > Dear Doug Beyer,
 > 
@@ -251,7 +251,7 @@ In lieu of a letter of the week section, today I've got some ....
 
 ***The Purifying Fire***
 
-The second planeswalker novel, starring the hotheaded pyromancer [Chandra Nalaar](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), is *The [Purify](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify)ing Fire* by Laura Resnick. It releases in July, 2009. Check out the book's [product page](https://web.archive.org/web/20090527000000/https://magic.wizards.com/en/articles/archive/purifying-fire-2009-05-19) for more info! 
+The second planeswalker novel, starring the hotheaded pyromancer [Chandra Nalaar](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), is *The [Purify](https://web.archive.org/web/20090527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purify)ing Fire* by Laura Resnick. It releases in July, 2009. Check out the book's [product page](/en/articles/feature/2009/05-19-the-purifying-fire) for more info! 
 
   
 ![](https://i.ormos.uk/28/7b/287b6c63168cd62253f285b706d5749c37fb38e326bc8bb99e0c98184be331ba.jpg)

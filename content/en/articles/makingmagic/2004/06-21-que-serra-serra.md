@@ -207,7 +207,7 @@ This week will be dedicated to the loftiest of creature types, the angel. And I'
 
 **Me:** Three?
 
-**Serra:** Yes, Doug Shuler did me in *Alpha*. That was the picture used through *Fourth Edition*. For *Seventh* and *Eighth Edition* I was illustrated by Mark Zug. And then for a [promotional card](https://web.archive.org/web/20040621000000/https://magic.wizards.com/en/articles/archive/alternate-oversized-serra-2003-06-04) I was illustrated by Rebecca Guay.
+**Serra:** Yes, Doug Shuler did me in *Alpha*. That was the picture used through *Fourth Edition*. For *Seventh* and *Eighth Edition* I was illustrated by Mark Zug. And then for a [promotional card](/en/articles/arcana/2003/06-04-alternate-oversized-serra) I was illustrated by Rebecca Guay.
 
 **Me:** Which do you like best?
 

@@ -150,7 +150,7 @@ The art pieces will be available in two different forms:
 
 Make sure that you act fast. There are only 1,000 limited edition prints and 250 limited edition canvasses. The prints are sequentially numbered and signed by the artists; the canvasses are hand-signed and also hand-numbered. 
 
-Check out the [Shivan Dragon](/en/articles/arcana/2005/08-25-magic-limited-edition-collection) and [Viridian Shaman](https://web.archive.org/web/20050909000000/https://magic.wizards.com/en/articles/archive/9th-edition-release-events-2005-08-25). Pretty sweet huh? Watch our web site for more images to come!
+Check out the [Shivan Dragon](/en/articles/arcana/2005/08-25-magic-limited-edition-collection) and [Viridian Shaman](/en/articles/intotheaether/2005/08-25-9th-edition-release-events). Pretty sweet huh? Watch our web site for more images to come!
 
 ![](https://i.ormos.uk/e2/ad/e2adeb6e1ba6a4a16de76888360688ea4f91433dd4692bdcb7e6c50690ad2c4c.gif)
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 1500d2296ae5688e8a928c5922ab0576e7e8b204dfc5ed70329b37385b5ba0f9
 render_recovery: []
 ---
-B*etrayers of Kamigawa's* **[That Which Was Taken](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=That+Which+Was+Taken)** represents the kami child of [O-Kagachi](https://web.archive.org/web/20050426000000/https://magic.wizards.com/en/articles/archive/stentorian-roar-2005-02-08), the theft of which began the mortals' war with the kami. The wording you see on the card -- and even wording you *don't* see -- was chosen very carefully. 
+B*etrayers of Kamigawa's* **[That Which Was Taken](https://web.archive.org/web/20050426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=That+Which+Was+Taken)** represents the kami child of [O-Kagachi](/en/articles/arcana/2005/02-08-a-stentorian-roar-2), the theft of which began the mortals' war with the kami. The wording you see on the card -- and even wording you *don't* see -- was chosen very carefully. 
 
 ![That Which Was Taken](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=That+Which+Was+Taken)
 

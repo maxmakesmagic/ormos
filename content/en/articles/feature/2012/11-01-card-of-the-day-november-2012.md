@@ -133,7 +133,7 @@ render_recovery: []
 
 ![1848](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=1848)
 
-**[Ebon Praetor](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1848)** – *Fallen Empires* rare. The idea of power-and-toughness-altering counters on creatures was introduced in *Fallen Empires*. They've been reduced to just +1/+1 and -1/-1 counters, but originally there were all sorts of configurations, like [Ebon Praetor](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebon+Praetor)'s -2/-2 and +1/+0 counters. *Duelist #4* had a convenient punch-out sheet of the *Fallen Empires* counters, and you can [see it here](https://web.archive.org/web/20121101000000/https://magic.wizards.com/en/articles/archive/fallen-empires-tokens-2009-04-29).
+**[Ebon Praetor](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1848)** – *Fallen Empires* rare. The idea of power-and-toughness-altering counters on creatures was introduced in *Fallen Empires*. They've been reduced to just +1/+1 and -1/-1 counters, but originally there were all sorts of configurations, like [Ebon Praetor](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ebon+Praetor)'s -2/-2 and +1/+0 counters. *Duelist #4* had a convenient punch-out sheet of the *Fallen Empires* counters, and you can [see it here](/en/articles/arcana/2009/04-29-fallen-empires-tokens).
 
 ![Jedit Ojanen](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jedit+Ojanen)
 

@@ -99,7 +99,7 @@ render_recovery: []
 
 ![Kindercatch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kindercatch)
 
-**[Kindercatch](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindercatch)** – *Innistrad* common. The art for [Kindercatch](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindercatch) is actually fascinating. To see all the things in the bag it's dragging, [check out this Arcana](https://web.archive.org/web/20130201000000/https://magic.wizards.com/en/articles/archive/what-kinder-caught-2011-10-18).
+**[Kindercatch](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindercatch)** – *Innistrad* common. The art for [Kindercatch](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kindercatch) is actually fascinating. To see all the things in the bag it's dragging, [check out this Arcana](/en/articles/arcana/2011/10-18-what-the-kinder-caught).
 
 ![130595](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=130595)
 

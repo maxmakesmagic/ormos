@@ -133,7 +133,7 @@ I wanted to get to the Letter of the Week today to expand a bit more on what's g
 
 > Dear Doug Beyer,
 > 
-> After checking out [**Magic** Arcana](https://web.archive.org/web/20110126000000/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-promo-cards-2011-01-04) and seeing the preview card for "Glissa the Traitor" I am intrigued, alarmed, baffled and bamboozled. Since preview week is coming up, I was hoping you'd answer some questions about Phyrexia's major players.
+> After checking out [**Magic** Arcana](/en/articles/arcana/2011/01-04-mirrodin-besieged-promo-cards) and seeing the preview card for "Glissa the Traitor" I am intrigued, alarmed, baffled and bamboozled. Since preview week is coming up, I was hoping you'd answer some questions about Phyrexia's major players.
 > 
 > After freeing Mirrodin from Memnarch's clutches, why did Glissa choose to side with Phyrexia? I say "choose to side" oppose to "corrupted by" based on her being called "The Traitor," since presumably Mirrans know about the corrupting nature of Phyrexian oil, they probably wouldn't call their greatest hero a traitor unless they were really mad.
 
@@ -145,7 +145,7 @@ Glissa Sunseeker was the hero of the original *Mirrodin* block. She was once the
 
 [Glissa Sunseeker](https://web.archive.org/web/20110126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker) | Art by [Brom](https://web.archive.org/web/20110126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Brom%22%5D)
 
-Meanwhile, Glissa's former allies, the other elves of the Tangle, believed she played a role in Memnarch's attacks on the Tangle and the destruction at the Radix (that's the misconstrued evidence part). With Glissa gone, they were unable to hear her side of those misfortunes, and her good name became sullied. Over time, the elves took to blaming more and more of their misfortunes on the absent Glissa. When Memnarch's soul traps activated, most of those who knew of Glissa's heroism disappeared (including all the trolls but [one](https://web.archive.org/web/20110126000000/https://magic.wizards.com/en/articles/archive/war-2011-01-17)), *and* the elves had yet another catastrophe to blame on the former hero (that's the undeserved blame). They called her Glissa the Traitor, and the name stuck.
+Meanwhile, Glissa's former allies, the other elves of the Tangle, believed she played a role in Memnarch's attacks on the Tangle and the destruction at the Radix (that's the misconstrued evidence part). With Glissa gone, they were unable to hear her side of those misfortunes, and her good name became sullied. Over time, the elves took to blaming more and more of their misfortunes on the absent Glissa. When Memnarch's soul traps activated, most of those who knew of Glissa's heroism disappeared (including all the trolls but [one](/en/articles/feature/2011/01-17-war)), *and* the elves had yet another catastrophe to blame on the former hero (that's the undeserved blame). They called her Glissa the Traitor, and the name stuck.
 
 Glissa retreated back into Mirrodin's core. There she encountered a small army of tiny constructs, and they carried her down into the core's depths. The machines kept her safe and sound—but unconscious. 
 

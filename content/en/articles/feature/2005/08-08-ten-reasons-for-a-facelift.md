@@ -81,7 +81,7 @@ If you're reading this, you've already seen that **magicthegathering.com** has h
 
 ### What's the Point?
 
-Why did we redesign? Let me guess: you had finally learned where everything was since the [last redesign](https://web.archive.org/web/20050808000000/https://magic.wizards.com/en/articles/archive/new-magic-gatheringcom-2004-02-09), and now we've gone and moved stuff around again. And you hate that it's all wide now. So why did we bother? 
+Why did we redesign? Let me guess: you had finally learned where everything was since the [last redesign](/en/articles/feature/2004/02-09-the-new-magic-the-gathering-com), and now we've gone and moved stuff around again. And you hate that it's all wide now. So why did we bother? 
 
 1.   **We redesigned to focus on new articles.**
 

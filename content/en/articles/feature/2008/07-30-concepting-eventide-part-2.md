@@ -77,7 +77,7 @@ archive_source:
   sha256: d7e6cbe5daaa658221b3cc37b275b1a2b5740468bcd309db56cd0fa99ae3df8b
 render_recovery: []
 ---
-*When we last saw our hero in [Part 1](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en/articles/archive/concepting-eventide-part-1-2008-07-16), he had just been handed the task of concepting* Eventide*. Today we rejoin him for the thrilling conclusion.*
+*When we last saw our hero in [Part 1](/en/articles/feature/2008/07-16-concepting-eventide-part-1), he had just been handed the task of concepting* Eventide*. Today we rejoin him for the thrilling conclusion.*
 
 So there I was, tasked with the—um, task—of concepting the entire set of *Eventide*. Remember, we use the term "concepting" to mean the process of taking a bare set of mechanics for a card, deciding what that card should represent in the current setting, and then writing an art description, a set of visual instructions for the artist, for that card.
 
@@ -245,7 +245,7 @@ There were many more adventures in concepting *Eventide*, but I'm at my deadline
 
 > Dear Doug Beyer,
 > 
-> Regarding your articles "[Name Killers](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en/node/622391)" & "[Concepting Eventide, Part 1](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en/articles/archive/concepting-eventide-part-1-2008-07-16)":
+> Regarding your articles "[Name Killers](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en/node/622391)" & "[Concepting Eventide, Part 1](/en/articles/feature/2008/07-16-concepting-eventide-part-1)":
 > 
 > I have noticed a trend when it comes to naming nonbasic lands, and wondered whether or not this is intentional. It seems like the more "reprint-friendly" a land is, the more likely it is to get a name that isn't setting-specific. For example, while the *Lorwyn* block lands might be tribe-balanced, they aren't color balanced, and they have very setting-specific names like Auntie's Hovel, Wanderwine Hub, Murmuring Bosk, Gilt-Leaf Palace, etc. On the other hand, the *Shadowmoor* block lands are very color-balanced and have "generic" names (no *Shadowmoor*-specific nouns) that could be included in future hybrid-themed expansions. They could possibly even be added to future core sets, assuming that one day hybrid cards would be allowed in them. 
 > 

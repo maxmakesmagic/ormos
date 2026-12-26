@@ -75,8 +75,8 @@ render_recovery: []
 
 #### Set Information
 
-*   [Arcana announcing *From the Vault: Relics*](https://web.archive.org/web/20100518000000/https://magic.wizards.com/en/articles/archive/announcing-vault-relics-2010-01-04)
-*   [Revised Reprint Policy](https://web.archive.org/web/20100518000000/https://magic.wizards.com/en/articles/archive/revised-reprint-policy-2010-03-18)
+*   [Arcana announcing *From the Vault: Relics*](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics)
+*   [Revised Reprint Policy](/en/articles/feature/2010/03-18-revised-reprint-policy)
 
 ### Collector's Highlights
 

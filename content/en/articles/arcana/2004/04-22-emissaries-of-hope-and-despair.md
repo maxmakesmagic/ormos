@@ -79,7 +79,7 @@ Here's the art of [Emissary of Hope](https://web.archive.org/web/20040422000000/
 
 ### Close-Up Art Quiz #2 Answers
 
-How many of the close-ups in [yesterday's quiz](https://web.archive.org/web/20040422000000/https://magic.wizards.com/en/articles/archive/art-close-quiz-2-2004-04-21) were you able to identify? Here are the close-ups again: 
+How many of the close-ups in [yesterday's quiz](/en/articles/arcana/2004/04-21-art-close-up-quiz-2) were you able to identify? Here are the close-ups again: 
 
 ![](https://i.ormos.uk/1b/ca/1bcae4e32b78a07dc7322874843bd4e96f89e857c2d7de6c7c4ffc3fc8f84d69.jpg)
 

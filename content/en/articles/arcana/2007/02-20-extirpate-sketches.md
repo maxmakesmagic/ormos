@@ -71,7 +71,7 @@ Extirpate is one of only two split second cards in *Planar Chaos* (the other bei
 1\. to remove or destroy totally; do away with; exterminate.  
  2. to pull up by or as if by the roots; root up.
 
-*Source: dictionary.com. Perhaps this card should have been in a recent [Lexicon](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/lexicon-planar-chaos-edition-2007-01-31).*
+*Source: dictionary.com. Perhaps this card should have been in a recent [Lexicon](/en/articles/arcana/2007/01-31-lexicon-planar-chaos-edition-2).*
 
 However, the card art still contains a hint of the card's earlier persona. The very minimalist art of [Word of Command](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command) depicts two eyes peering out of the darkness. Check out an early sketch for what would become [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate):
 

@@ -71,7 +71,7 @@ render_recovery: []
 ---
 With only one week to go until the 2010 **Magic Online** Community Cup, it is time to introduce the **Wizards of the Coast** team. Like last year, the **Wizards** team consists of many different employees who work on **Magic** and **Magic Online** who will be scheduled for different events. This year, however, they are out for vengeance! 
 
-The [9 members of the Community Team](/en/articles/feature/2010/04-30-magic-online-community-cup) will be competing against these teams for the glory of the **Magic Online** community and trying to win the community a free [*Mirrodin* Block draft](https://web.archive.org/web/20100602000000/http://magic.wizards.com/en/articles/archive/2010-community-cup-limited-formats-2010-05-08). 
+The [9 members of the Community Team](/en/articles/feature/2010/04-30-magic-online-community-cup) will be competing against these teams for the glory of the **Magic Online** community and trying to win the community a free [*Mirrodin* Block draft](/en/articles/magiconline/2010/05-08-2010-community-cup-limited-formats). 
 
 Here are the **Wizards of the Coast** team members:
 

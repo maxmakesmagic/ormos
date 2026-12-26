@@ -170,7 +170,7 @@ Parth was excited about the buzz surrounding the deck and wanted to make sure th
 
 "I got the deck list from a friend/playgroup member two nights before Regionals," he explained. "He got it from a friend of his, Chris Davis, who's the designer of the original deck. My own changes were only minor tweaks to the sideboard. The main deck itself is very efficient and powers out the combo very quickly and consistently."
 
-Rashad Miller has played the deck to two PE Top 8s on **Magic Online** and it seems certain that for the upcoming Grand Prix in [Barcelona](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/node/634871) and [Tacoma](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93seattletacoma-event-information-2009-04-16) this deck will now be one of the major players. 
+Rashad Miller has played the deck to two PE Top 8s on **Magic Online** and it seems certain that for the upcoming Grand Prix in [Barcelona](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/node/634871) and [Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information) this deck will now be one of the major players. 
 
 "I think it's great that the deck is gaining popularity. It's a fun deck to play and obviously very powerful," said Parth of the deck's notoriety from his performance. "Everyone knows this Standard format has much left to be explored and I think this is just a start. My team—20,000 Leagues Under the Pro Tour—is also very excited about the deck being in the spotlight. It's thanks to the deck's designer and the help of my team that I was able to do well with this deck."
 
@@ -213,7 +213,7 @@ This coming weekend is the kickoff for the second leg of the 2009 Pro Tour seaso
 
 ![](https://i.ormos.uk/d1/52/d152484b30001fcb5d251340a0c3a75a14f84410125b586e97af65261a7f0ed8.jpg)  
 
-The following weekend is the event I really want to talk about since it is very rare that there is a tournament right in Wizards of the Coast's backyard. Combine that with the unique timing of being one weekend before [Pro Tour–Honolulu](https://web.archive.org/web/20090522000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-artists-2009-04-03) should create an event with significantly greater attendance than any previous tournament in the great Northwest. It sounds like players will not be disappointed since the proximity to Wizards will mean plenty of spicy extras headlined by a special guest appearance by none other than **Magic**'s creator, Richard Garfield. 
+The following weekend is the event I really want to talk about since it is very rare that there is a tournament right in Wizards of the Coast's backyard. Combine that with the unique timing of being one weekend before [Pro Tour–Honolulu](/en/articles/feature/2009/04-03-pro-tourhonolulu-artists) should create an event with significantly greater attendance than any previous tournament in the great Northwest. It sounds like players will not be disappointed since the proximity to Wizards will mean plenty of spicy extras headlined by a special guest appearance by none other than **Magic**'s creator, Richard Garfield. 
 
 ![](https://i.ormos.uk/ae/9c/ae9c716939ae36de2c8598ad5ccd94650c7fcd9ba51b27bf987ce9cd109712fa.jpg)  
 

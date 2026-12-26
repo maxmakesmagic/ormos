@@ -115,7 +115,7 @@ render_recovery: []
 
 ![Lost in the Woods](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lost+in+the+Woods)
 
-**[Lost in the Woods](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods)** – *Dark Ascension* rare. There's a tactic in *Dark Ascension-Innistrad* draft where you sideboard into a [Lost in the Woods](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods) and a lot of [Forest](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s to ride out the win. That's interesting, but is it as interesting as the fact that the people in the art are [upside down](https://web.archive.org/web/20120301000000/https://magic.wizards.com/en/articles/archive/extremely-lost-2012-02-27)?
+**[Lost in the Woods](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods)** – *Dark Ascension* rare. There's a tactic in *Dark Ascension-Innistrad* draft where you sideboard into a [Lost in the Woods](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lost+in+the+Woods) and a lot of [Forest](https://web.archive.org/web/20120301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s to ride out the win. That's interesting, but is it as interesting as the fact that the people in the art are [upside down](/en/articles/arcana/2012/02-27-extremely-lost-2)?
 
 ![Mirror Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Mirror)
 

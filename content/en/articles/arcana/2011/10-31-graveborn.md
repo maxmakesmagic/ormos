@@ -67,4 +67,4 @@ Anyway! In honor of the holiday on which you're *supposed* to read this, we've g
 
 ![](https://i.ormos.uk/fc/ba/fcba511b6ed02f0301e7d830e194f4ff66e6708a2bfb67d208fb055014fa185c.jpg)  
 
-*Premium Deck Series: Graveborn* will be available for sale on November 18, 2011 at an MSRP of $34.99. More information is available in [the announcement](https://web.archive.org/web/20111031000000/https://magic.wizards.com/en/articles/archive/announcing-premium-deck-series-graveborn-2011-06-21).
+*Premium Deck Series: Graveborn* will be available for sale on November 18, 2011 at an MSRP of $34.99. More information is available in [the announcement](/en/articles/arcana/2011/06-21-announcing-premium-deck-series-graveborn-2).

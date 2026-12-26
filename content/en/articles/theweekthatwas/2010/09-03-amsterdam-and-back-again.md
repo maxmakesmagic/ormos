@@ -80,7 +80,7 @@ render_recovery: []
 ---
 Could there be a more perfect tournament location for Sequel Week than [Amsterdam](https://web.archive.org/web/20140511131751/http://www.wizards.com/magic/Magazine/Events.aspx)? This city has played host to a Pro Tour in 2004 and has seen Grand Prix action three times, including the first Grand Prix ever held, all the way back in March of 1997—won by Emmanuel Vernay. 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw106_amsterdam.jpg)](https://web.archive.org/web/20100903000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)  
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw106_amsterdam.jpg)](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)  
 
 I have not heard Emmanuel's name uttered often in Pro Tour circles—and he is not on the invite list for the tournament—and barring a Last Chance Qualifier win, he will not be writing an Amsterdam sequel this weekend. We have to look to some of the other events held in this city for players who might be able to live up to the demands of Sequel Week. 
 
@@ -128,4 +128,4 @@ Lastly, amidst the speculation surrounding the unveiling of the new Extended, we
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw106_fnm.jpg)  
   
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](https://web.archive.org/web/20100903000000/https://magic.wizards.com/en/articles/archive/elspeth-vs-tezzeret-decklists-2010-08-26)
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists)

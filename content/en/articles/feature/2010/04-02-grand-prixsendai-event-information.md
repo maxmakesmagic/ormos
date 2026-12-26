@@ -231,9 +231,9 @@ All participants in the Grand Prix main event will receive a ¥200 coupon good f
  1st-4th: 1 year's worth of MTG official sleeves  
  (The winner of the event will receive the prize of his or her choice from among the 1st-4th prizes; the remaining players will continue to pick from the remaining prizes in order.) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/protour/images/qt_lg.jpg)](https://web.archive.org/web/20100402000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+[![](https://media.magic.wizards.com/image_legacy_migration/protour/images/qt_lg.jpg)](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
-[**Pro Tour—Amsterdam Qualifier**](https://web.archive.org/web/20100402000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)  
+[**Pro Tour—Amsterdam Qualifier**](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)  
  Sunday, June 6  
  Registration: Saturday, June 5, 17:00~end of GP (tournament starts at 9:00 6/6), ¥2500  
  Format: Standard, Swiss rounds with Top 8 single-elimination  

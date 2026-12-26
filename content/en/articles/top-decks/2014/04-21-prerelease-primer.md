@@ -280,6 +280,6 @@ And to bring this back around to the "you," if you've read this far and want to 
 *   "[Sealed Deck Reality Check](/en/articles/limitedinformation/2013/02-06-sealed-deck-reality-check)"
 *   "[Foundations](/en/articles/limitedinformation/2012/12-26-foundations-parts-1-and-2)"
 *   Nate Price's [Price of Progress](https://web.archive.org/web/20140407214528/http://www.wizards.com/magic/magazine/features.aspx?tag=price%20of%20progress) series
-*   "[Prerelease Primer](https://web.archive.org/web/20140421000000/https://magic.wizards.com/en/articles/archive/prerelease-primer-2003-01-24)" (the original!)
+*   "[Prerelease Primer](/en/articles/feature/2003/01-24-prerelease-primer)" (the original!)
 
 Good luck; have fun!

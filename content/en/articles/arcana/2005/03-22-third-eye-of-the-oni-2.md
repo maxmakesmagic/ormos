@@ -72,7 +72,7 @@ render_recovery:
 ---
 > ***oni** (OH-nee) Demon. An oni is a kind of kami, bloodthirsty and bent on destruction.*
 > 
-> -- From the [Kamigawa Glossary](https://web.archive.org/web/20050322000000/https://magic.wizards.com/en/articles/archive/kamigawa-glossary-part-1-2004-09-14)
+> -- From the [Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1)
 
 You can recognize Oni and their demonic influence in Kamigawa by the presence of their third eye. Here's a demonic montage. Can you name the cards from just the eyes?
 

@@ -78,4 +78,4 @@ Green has an answer to the Ice-Phyrexian war machines animated by Heidar—a qui
 
 This creepy disciple to the dark lord Tevesh Szat performs a bloodletting ritual in his lair. Note how, in the disciple's scrying pool, you can see a barbarian suffering the effects of the ritual.
 
-See also [here](https://web.archive.org/web/20060807000000/https://magic.wizards.com/en/articles/archive/mystery-skred-2006-07-27) for a zoom-in on [Skred](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred)!
+See also [here](/en/articles/arcana/2006/07-27-the-mystery-of-skred) for a zoom-in on [Skred](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred)!

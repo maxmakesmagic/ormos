@@ -907,7 +907,7 @@ Many other players came to the same conclusion. [Tarmogoyf](https://web.archive.
 ![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
 Another important change that contributed to this metagame was errata on [Phyrexian Dreadnought](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). With the printing of *Tenth Edition*, Wizards continued with its plan to remove power errata. [Phyrexian Dreadnought](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) was the next card to see major revisions.  
- Mark Gottlieb explained the change [here](https://web.archive.org/web/20071210000000/https://magic.wizards.com/en/articles/archive/tenth-edition-update-bulletin-2007-07-11).
+ Mark Gottlieb explained the change [here](/en/articles/feature/2007/07-11-tenth-edition-update-bulletin).
 
 Now, [Phyrexian Dreadnought](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)'s "comes into play" trigger can be [Stifle](https://web.archive.org/web/20071210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stifle)d. 
 

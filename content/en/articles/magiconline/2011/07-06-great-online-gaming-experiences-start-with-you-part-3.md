@@ -69,7 +69,7 @@ archive_source:
   sha256: d5b20565b0beb97d77bd55d74bce60ed78b2342e85572cde55a457aed533baaf
 render_recovery: []
 ---
-Last week, we focused on scams and ways to avoid becoming a victim (see [Part 2](https://web.archive.org/web/20110706000000/https://magic.wizards.com/en/articles/archive/great-online-gaming-experiences-start-you-part-2-2011-06-29) of this series). This week, we’re presenting tips on making sure you’re well-informed about trading. 
+Last week, we focused on scams and ways to avoid becoming a victim (see [Part 2](/en/articles/magiconline/2011/06-29-great-online-gaming-experiences-start-with-you-part-2) of this series). This week, we’re presenting tips on making sure you’re well-informed about trading. 
 
 **Anything Done Outside the Game Is Unenforceable**
 

@@ -99,7 +99,7 @@ After all, these are what readers like you suggested!
 
 ### Noble
 
-If you're familiar with [Pauper](https://web.archive.org/web/20120828000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=magic/rules/pauper), [Peasant](https://web.archive.org/web/20120828000000/https://magic.wizards.com/en/articles/archive/peasant-magic-2002-06-12), and [Commander](https://web.archive.org/web/20120828000000/http://archive.wizards.com/magic/tcg/article.aspx?x=magic/rules/edh), then something like Noble might pique your interest!
+If you're familiar with [Pauper](https://web.archive.org/web/20120828000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=magic/rules/pauper), [Peasant](/en/articles/feature/2002/06-12-peasant-magic), and [Commander](https://web.archive.org/web/20120828000000/http://archive.wizards.com/magic/tcg/article.aspx?x=magic/rules/edh), then something like Noble might pique your interest!
 
 Matthew Burt shared the most detailed description of how it works:
 

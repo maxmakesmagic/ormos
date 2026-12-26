@@ -102,7 +102,7 @@ Now that we've seen a glimpse of the results of our new attitude, let's talk abo
 
 ### Starting from Scratch
 
-[Last week](https://web.archive.org/web/20090706000000/https://magic.wizards.com/en/articles/archive/resonate-days-week-2009-06-29) I explained how Director of **Magic** R&D Aaron Forsythe put together a super-awesome, high-octane mega-team to design ***Magic** 2010* (Aaron, myself, then–Head Developer Devin Low, Creative Director Brady Dommermuth, top **Magic** design Brain Tinsman and Vice President of R&D Bill Rose). In addition, Aaron approached the design with a very distinctive vision. On day one, we all came and sat down. Aaron welcomed us and explained that this team was going to approach the design in a way unlike any other core set save Alpha. Here were the rules:
+[Last week](/en/articles/makingmagic/2009/06-29-resonate-days-a-week) I explained how Director of **Magic** R&D Aaron Forsythe put together a super-awesome, high-octane mega-team to design ***Magic** 2010* (Aaron, myself, then–Head Developer Devin Low, Creative Director Brady Dommermuth, top **Magic** design Brain Tinsman and Vice President of R&D Bill Rose). In addition, Aaron approached the design with a very distinctive vision. On day one, we all came and sat down. Aaron welcomed us and explained that this team was going to approach the design in a way unlike any other core set save Alpha. Here were the rules:
 
  
 
@@ -135,7 +135,7 @@ So that's how we handled the commons and uncommons. How about the rares and myth
 
 ![](https://i.ormos.uk/f0/8f/f08f991df689cffed9b8939fc8bfc53c8b4efee66b0f56f3d41b267766b077aa.jpg)
 
-Another important thing to understand is that while the design team was limited to six members, the design of ***Magic** 2010* was not. There are a lot of people at Wizards who love designing individual cards (the majority are in R&D, but they're located throughout the company). These are the people that do hole-filling during the development part of the cycle. Aaron wanted them involved because his vision of ***Magic** 2010* had a lot of flavorful, top-down cards. As I explained [several weeks back](https://web.archive.org/web/20090706000000/https://magic.wizards.com/en/articles/archive/view-top-2009-06-15), good top-down designs are hard to come by. This meant in order to get the desired amount, Aaron was going to have to have more submissions than normal.
+Another important thing to understand is that while the design team was limited to six members, the design of ***Magic** 2010* was not. There are a lot of people at Wizards who love designing individual cards (the majority are in R&D, but they're located throughout the company). These are the people that do hole-filling during the development part of the cycle. Aaron wanted them involved because his vision of ***Magic** 2010* had a lot of flavorful, top-down cards. As I explained [several weeks back](/en/articles/makingmagic/2009/06-15-a-view-from-the-top), good top-down designs are hard to come by. This meant in order to get the desired amount, Aaron was going to have to have more submissions than normal.
 
 ![](https://i.ormos.uk/03/ca/03caa510b08833efc8e648ef16e35f82f82c114b1325786baf7a2dc5f6816f9d.jpg)
 

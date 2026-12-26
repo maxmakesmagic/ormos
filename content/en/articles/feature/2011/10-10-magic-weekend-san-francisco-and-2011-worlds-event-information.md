@@ -139,7 +139,7 @@ Please send an email to press@wizards.com if you wish to set up a press credenti
 
 Along with crowning individual and team World Champions, we're awarding the 2011 **Magic Online** Championship in San Francisco with a total prize purse of $100,000! The ten winners of the 2011 Season Championships plus one last-chance qualifier and the 2011 **Magic Online** Player of the Year will compete in a three-day Swiss tournament across different formats, culminating in the top two battling it out Sunday for a $25,000 first prize.
 
-*   [Complete **Magic Online** 2011 Championship Series Information](https://web.archive.org/web/20111010000000/https://magic.wizards.com/en/articles/archive/2011-magic-online-championship-series-2010-12-14)
+*   [Complete **Magic Online** 2011 Championship Series Information](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series)
 
 ### Hall Attractions
 
@@ -222,7 +222,7 @@ Ready to take the first steps on the Road to Worlds? Here's how you can qualify 
 *   [**National Championships**](https://web.archive.org/web/20111010000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/nationals): The top four finishers at your country's National Championship form the National Team, earning automatic invites to Worlds. If your country runs an open (non-invitation) National Championship, only the winner earns the invitation to Worlds.
 *   [**Pro Tour Success**](https://web.archive.org/web/20111010000000/https://magic.wizards.com/en/node/730476): If you achieve at least Level 3 in the Pro Players Club, you could be on your way to Worlds. Level 4 status guarantees a slot in the biggest **Magic** tournament of the year.
 *   [**DCI Ranking**](https://web.archive.org/web/20111010000000/http://webapp.wizards.com/ratings.aspx): If you're one of the top DCI Total-ranked players in one of the four geographic regions (Asia Pacific, Europe, Latin America, and North America), welcome to the World Championships.
-*   [**Magic Online Championship Series**](https://web.archive.org/web/20111010000000/https://magic.wizards.com/en/articles/archive/2011-magic-online-championship-series-2010-12-14): Wizards of the Coast is running a series of qualifier tournaments on **Magic Online** that will offer 12 invitations to the World Championships, as well as invitations to an exclusive **Magic Online** Championship to be held at Worlds.
+*   [**Magic Online Championship Series**](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series): Wizards of the Coast is running a series of qualifier tournaments on **Magic Online** that will offer 12 invitations to the World Championships, as well as invitations to an exclusive **Magic Online** Championship to be held at Worlds.
 
 ### Magic World Championships History
 
@@ -245,6 +245,6 @@ Dive in to volumes of **Magic** history by reading in-depth coverage from past W
 *   [1997-98](https://web.archive.org/web/20111010000000/http://www.wizards.com/sideboard/article.asp?x=WORLDS98/welcome): Selden, U.S. Dominate in Seattle
 *   [1996-97](https://web.archive.org/web/20111010000000/http://www.wizards.com/sideboard/article.asp?x=results/PTWORLDS97): Slemr Triumphant
 *   [1995-96](/de/events/2004/worlds96/final-standings): Chanpheng Crowned
-*   [1994](https://web.archive.org/web/20111010000000/https://magic.wizards.com/en/articles/archive/magic%E2%80%99s-first-world-championships-2004-08-23): Magic's First World Championships
+*   [1994](/en/articles/feature/2004/08-23-magics-first-world-championships): Magic's First World Championships
 
 ![](https://i.ormos.uk/4a/dd/4add685562919d7b4a1610c2bc29b90991220eb013abde2aeb454c0bda7241ef.jpg)

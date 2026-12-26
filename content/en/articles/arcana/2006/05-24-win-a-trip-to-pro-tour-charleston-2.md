@@ -73,9 +73,9 @@ Why would anyone want to miss out on such a preview? Well, what if you're not at
 
 Beginning right damn now, we are going to start an absolutely free sweepstakes to send you and a buddy to Pro Tour-Charleston. You will receive free roundtrip airfare, free hotel accommodations, a behind-the-scenes look at the Pro Tour, entrance into the swanky, exclusive Pro Player Lounge, free admission to a dozen side events, and a $50 gift bag from our Retail Pro Shop. Not bad for entering in your name and clicking a mouse, huh?
 
-We sent young aspiring Pro Player Tyler Jones off to a Pro Tour [earlier this year](https://web.archive.org/web/20060524000000/https://magic.wizards.com/en/articles/archive/pt-honolulu-giveaway-winner-2006-02-27), and listen to his rave review, "The sweepstakes was even more gracious than needed! At the end of the weekend we hadn't used even close to the allotted 12 free side-events."
+We sent young aspiring Pro Player Tyler Jones off to a Pro Tour [earlier this year](/en/articles/arcana/2006/02-27-pt-honolulu-giveaway-winner), and listen to his rave review, "The sweepstakes was even more gracious than needed! At the end of the weekend we hadn't used even close to the allotted 12 free side-events."
 
-Don't wait to enter, because this contest ends next Thursday. Do to the compressed timeframe of this sweepstakes, entrance is open only to U.S. and Canadian citizens over 18 years of age. [Read the official rules here](https://web.archive.org/web/20060524000000/https://magic.wizards.com/en/articles/archive/sweepstakes-official-rules-2006-05-24).
+Don't wait to enter, because this contest ends next Thursday. Do to the compressed timeframe of this sweepstakes, entrance is open only to U.S. and Canadian citizens over 18 years of age. [Read the official rules here](/en/articles/arcana/2006/05-24-sweepstakes-official-rules).
 
 If you win, my comrade, co-conspirator, and fellow assistant brand manager, Andy Smith, will even kick in two free Charleston Chews. You can hassle him for your candy, too, because he will be hanging out at the Pro Tour all weekend long.
 

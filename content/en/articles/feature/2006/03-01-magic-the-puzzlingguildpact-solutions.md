@@ -61,7 +61,7 @@ archive_source:
   sha256: 19a0051eaef9b63a87d1e44548cc41309daed985e64c0d1ffcd9aa3461692064
 render_recovery: []
 ---
-Here are the solutions to [Monday's Magic: The Puzzling puzzles](https://web.archive.org/web/20060301000000/https://magic.wizards.com/en/articles/archive/magic-puzzling%E2%80%94guildpact-2006-02-27).
+Here are the solutions to [Monday's Magic: The Puzzling puzzles](/en/articles/feature/2006/02-27-magic-the-puzzlingguildpact).
 
 Part I: Replication Aberration 
 

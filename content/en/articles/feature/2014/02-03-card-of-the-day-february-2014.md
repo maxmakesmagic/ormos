@@ -127,7 +127,7 @@ render_recovery: []
 ![Tower of Champions](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+of+Champions)
 
   
- **[Tower of Champions](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+of+Champions)** – *Mirrodin*. This card was originally part of a cycle that wasn't *actually* a cycle that then *became* an actual cycle with *Scars of Mirrodin*. Sounds like a story, doesn't it? Fortunately, Mark Rosewater relates the entire story about that in his Making Magic article, "[That's Going to Leave *Scars*, Part 3](https://web.archive.org/web/20140203000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-3-2011-01-03) ."
+ **[Tower of Champions](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+of+Champions)** – *Mirrodin*. This card was originally part of a cycle that wasn't *actually* a cycle that then *became* an actual cycle with *Scars of Mirrodin*. Sounds like a story, doesn't it? Fortunately, Mark Rosewater relates the entire story about that in his Making Magic article, "[That's Going to Leave *Scars*, Part 3](/en/articles/makingmagic/2011/01-03-thats-going-to-leave-scars-part-3) ."
 
 ![Kiora, the Crashing Wave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiora%2C+the+Crashing+Wave)
 
@@ -137,7 +137,7 @@ render_recovery: []
 ![Contested War Zone](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contested+War+Zone)
 
   
- **[Contested War Zone](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)** – *Mirrodin Besieged*. This card has been written about a couple times on our site, each time from a different angle. If you like fun combos and enjoy the idea of an entire board full of [Contested War Zone](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)s, get some ideas with From the Lab's "[No Contest](/en/articles/from-the-lab/2011/03-03-no-contest)" article. If instead you'd like a closer look at Scott Chou's excellent artwork, the Arcana "[In the War Zone](https://web.archive.org/web/20140203000000/https://magic.wizards.com/en/articles/archive/war-zone-2011-02-09)" has you covered.
+ **[Contested War Zone](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)** – *Mirrodin Besieged*. This card has been written about a couple times on our site, each time from a different angle. If you like fun combos and enjoy the idea of an entire board full of [Contested War Zone](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)s, get some ideas with From the Lab's "[No Contest](/en/articles/from-the-lab/2011/03-03-no-contest)" article. If instead you'd like a closer look at Scott Chou's excellent artwork, the Arcana "[In the War Zone](/en/articles/arcana/2011/02-09-in-the-war-zone)" has you covered.
 
 ![Thassa, God of the Sea](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thassa%2C+God+of+the+Sea)
 

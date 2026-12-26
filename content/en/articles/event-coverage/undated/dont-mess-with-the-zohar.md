@@ -176,7 +176,7 @@ Matt Sperling, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20220819223901/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93minneapolis-event-information-2009-09-21): Fact Sheet
+    [Info](/en/articles/feature/2009/09-21-grand-prixminneapolis-event-information): Fact Sheet
 
 ## INFORMATION
 

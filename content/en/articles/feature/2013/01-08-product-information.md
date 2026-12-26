@@ -84,7 +84,7 @@ render_recovery: []
 
 **Further Information** 
 
-*   [Announcing *Dragon's Maze*](https://web.archive.org/web/20130108000000/https://magic.wizards.com/en/articles/archive/announcing-dragons-maze-2012-11-12)
+*   [Announcing *Dragon's Maze*](/en/articles/arcana/2012/11-12-announcing-dragons-maze-2)
 
 ![](https://i.ormos.uk/41/f9/41f916cfb795d50e67ff70a1b4fbb0893e14b2d80f6f1cf1ac3e9a8b6b97142b.jpg)
 
@@ -104,7 +104,7 @@ Illustration by [Eric Deschamps](https://web.archive.org/web/20130108000000/http
 
  **[*Dragon's Maze* Mechanics](https://web.archive.org/web/20130108000000/https://magic.wizards.com/en/node/682346)** 
 
- **[Complete *Dragon's Maze* Credits](https://web.archive.org/web/20130108000000/https://magic.wizards.com/en/articles/archive/dragons-maze-credits-2013-04-04)** 
+ **[Complete *Dragon's Maze* Credits](/en/articles/feature/2013/04-04-dragons-maze-credits)** 
 
 *   [*Dragon's Maze* FAQ](https://web.archive.org/web/20130108000000/https://magic.wizards.com/en/node/633921) (or download [as DOC](https://web.archive.org/web/20130108000000/http://media.wizards.com/images/magic/tcg/products/dgm/EN_MTGDGM_FAQ.doc))
 

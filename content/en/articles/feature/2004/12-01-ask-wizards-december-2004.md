@@ -228,7 +228,7 @@ render_recovery:
 
 "I actually wrote a column all about codenames called '[Codename of the Game](https://web.archive.org/web/20041201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr33)' back in August 12, 2002. That article lists codenames through *Saviors of Kamigawa*. Here are the other codenames we have:
 
-*   Large Fall Release of 2005 - Control (Revealed to be *Ravnica: City of Guilds* in yesterday's [Magic Arcana](https://web.archive.org/web/20041201000000/https://magic.wizards.com/en/articles/archive/ravnica-revealed-2004-12-16))
+*   Large Fall Release of 2005 - Control (Revealed to be *Ravnica: City of Guilds* in yesterday's [Magic Arcana](/en/articles/arcana/2004/12-16-ravnica-revealed))
 *   Small Winter Expansion of 2006 - Alt
 *   Small Spring Expansion of 2006 - Delete
 *   Large Fall Release of 2006 - Snap
@@ -450,7 +450,7 @@ render_recovery:
 
 ### December 1, 2004
 
-**Q:** "I just noticed the 'ears' of the [moonfolk](https://web.archive.org/web/20041201000000/https://magic.wizards.com/en/articles/archive/soratami-art-2004-10-07). They look like rabbit's ears. Would it be possible that Kamigawa's moonfolk are in fact the rabbits that live on the Moon according to the Japanese-Chinese legends?"  
+**Q:** "I just noticed the 'ears' of the [moonfolk](/en/articles/arcana/2004/10-07-soratami-in-art-2). They look like rabbit's ears. Would it be possible that Kamigawa's moonfolk are in fact the rabbits that live on the Moon according to the Japanese-Chinese legends?"  
  --Mike  
  Bangkok
 

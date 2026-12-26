@@ -61,6 +61,6 @@ archive_source:
   sha256: d3a11ebce3c9faf3016acbbfc6da6573a85afe782d62d100cccbb90089401d10
 render_recovery: []
 ---
-It's time for another Planeswalker comic. And that makes this a pretty good time to mention the [Free Comic Book Day](https://web.archive.org/web/20110505000000/https://magic.wizards.com/en/articles/archive/free-comic-book-2011-04-26) giveaway that's a preview of *Path of the Planeswalker 2*! Free Comic Book Day is May 7, the same day as the [*New Phyrexia* prerelease.](https://web.archive.org/web/20110505000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) Okay! Let's get on with things: Part One of [Dark Discoveries](https://web.archive.org/web/20110505000000/https://magic.wizards.com/en/node/625486)!
+It's time for another Planeswalker comic. And that makes this a pretty good time to mention the [Free Comic Book Day](/en/articles/arcana/2011/04-26-free-comic-book) giveaway that's a preview of *Path of the Planeswalker 2*! Free Comic Book Day is May 7, the same day as the [*New Phyrexia* prerelease.](https://web.archive.org/web/20110505000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) Okay! Let's get on with things: Part One of [Dark Discoveries](https://web.archive.org/web/20110505000000/https://magic.wizards.com/en/node/625486)!
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature141w_thumb.jpg)](/en/articles/feature/2011/05-05-dark-discoveries-part-i-3)

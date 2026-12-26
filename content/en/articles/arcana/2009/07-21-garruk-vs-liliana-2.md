@@ -61,7 +61,7 @@ archive_source:
   sha256: 342a0ab3dec8cb15722ab9244500b3de52d1f28de4b6da40721a9a1e6f591c08
 render_recovery: []
 ---
-Are you wondering what [Duel Decks: Garruk vs. Liliana](https://web.archive.org/web/20090721000000/https://magic.wizards.com/en/articles/archive/announcing-duel-decks-garruk-vs-liliana-2009-06-02) is going to look like? Well, wonder no more!
+Are you wondering what [Duel Decks: Garruk vs. Liliana](/en/articles/arcana/2009/06-02-announcing-duel-decks-garruk-vs-liliana) is going to look like? Well, wonder no more!
 
 ![](https://i.ormos.uk/2b/7f/2b7f45d42d61bf157e0be828be9f3f19d46936dcd240b9861225a807824effed.jpg)  
 

@@ -87,6 +87,6 @@ The Pro Tour is also a place to meet notable **Magic** personalities and artists
 
 With a public events schedule running from 10 a.m. until 3 a.m. each day full of big-prize tournaments, 8-person pick-up events across every format, Open Dueling, and much more, Pro Tour–San Diego will satisfy every **Magic** appetite … and thanks to the new Wizards Play Network Open tournament held Sunday, one fortunate player will win airfare and hotel for Pro Tour–San Juan and be able to repeat the entire experience in May!
 
-So what are you waiting for? Grab your buddies, plan the road trip, and come to Pro Tour–San Diego for an unforgettable **Magic** weekend. You can see a [complete schedule of the Pro Tour–San Diego Public Events here](https://web.archive.org/web/20100208000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-diego-public-event-information-2010-01-14).
+So what are you waiting for? Grab your buddies, plan the road trip, and come to Pro Tour–San Diego for an unforgettable **Magic** weekend. You can see a [complete schedule of the Pro Tour–San Diego Public Events here](/en/articles/feature/2010/01-14-pro-toursan-diego-public-event-information).
 
 ![](https://i.ormos.uk/4d/30/4d30abd88de532373ab4f1acfc16128477ba8af7b6492a774191b33e48db90bc.jpg)*Ever seen Magic this big before? Come to San Diego and witness Massive Magic!*

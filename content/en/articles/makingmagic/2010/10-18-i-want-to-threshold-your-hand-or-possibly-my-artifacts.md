@@ -85,7 +85,7 @@ archive_source:
   sha256: 3fc78b88da98e80744d17a8ee1cf3f70132f199d2ecf9954744fdc1e4ac81f5e
 render_recovery: []
 ---
-Welcome to Metalcraft Week! This week we'll be discussing one of the Mirran mechanics from *Scars of Mirrodin*. When a deadly plague-like force seeks to infect your whole plane, you have to pull out a few big guns. During the second week of [*Scars* previews](https://web.archive.org/web/20101018000000/https://magic.wizards.com/en/articles/archive/something-wicked-way-comes-part-2-2010-09-13), I talked about the creation of metalcraft so I thought I'd use today's column to step back and look not at metalcraft specifically but at the larger group of mechanics that metalcraft is a part of—something we refer to in R&D as threshold mechanics.
+Welcome to Metalcraft Week! This week we'll be discussing one of the Mirran mechanics from *Scars of Mirrodin*. When a deadly plague-like force seeks to infect your whole plane, you have to pull out a few big guns. During the second week of [*Scars* previews](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2), I talked about the creation of metalcraft so I thought I'd use today's column to step back and look not at metalcraft specifically but at the larger group of mechanics that metalcraft is a part of—something we refer to in R&D as threshold mechanics.
 
 ### Threshold Me Close
 

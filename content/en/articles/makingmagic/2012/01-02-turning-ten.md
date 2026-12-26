@@ -256,7 +256,7 @@ Aaron and I weren't done just yet. We had a few more ideas we implemented.
 **Lexicon**  
  This was a weekly feature where we examined card names. Sometimes we defined them, sometimes we reviewed how we made them up, and sometimes we just explained how to pronounce them. This feature never really caught on and was slowed down to a monthly feature and finally abandoned.
 
-*View the archives for '[Lexicon](https://web.archive.org/web/20120102000000/https://magic.wizards.com/en/articles/archive/lexicon-archive-2002-01-15)'*
+*View the archives for '[Lexicon](/en/articles/feature/2002/01-15-the-lexicon-archive)'*
 
 **Poll of the Week**  
  I wanted to make sure that the site wasn't a one-way direction of communication, so I felt it was important to have polls to let all of you tell us things as well. This weekly feature still exists but has been rolled up into the Latest Developments column.

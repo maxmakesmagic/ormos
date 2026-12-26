@@ -116,7 +116,7 @@ Players who compete in Qualifier tournaments (including **Magic Online** Qualifi
 
  **IMPORTANT NOTE: *Pro Tour Theros Challenge qualification does not guarantee prizes. Players must participate in a Challenge event at Pro Tour Theros in order to be eligible for the Challenge prizes.*** 
 
-Players must have a signed waiver and consent form to compete in the Pro Tour *Theros* in Dublin Challenge. Forms can be downloaded [here](https://web.archive.org/web/20130327000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!** 
+Players must have a signed waiver and consent form to compete in the Pro Tour *Theros* in Dublin Challenge. Forms can be downloaded [here](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!** 
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary. 
 

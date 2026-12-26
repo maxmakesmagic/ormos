@@ -73,7 +73,7 @@ render_recovery:
 <table><tbody><tr><td><a href="#deck1" title="Click to view 'Boltslinger'."><img alt="Boltslinger" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/lds/deck1_sm.jpg">Boltslinger</a></td>&#10;			<td><a href="#deck2" title="Click to view 'Exiler'."><img alt="Exiler" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/lds/deck2_sm.jpg">Exiler</a></td>&#10;		</tr></tbody></table>
 
 [![](https://i.ormos.uk/72/2c/722c66c4735b342ea70e8dcd2cdfc11674827273126ffd7e57e1291bc83f1f32.jpg)  
- (Back to Product Page)](https://magic.wizards.com/en/articles/archive/magic-online-deck-series-2010-11-03)
+ (Back to Product Page)](/en/articles/magiconline/2010/11-03-magic-online-deck-series)
 
 <section class="archive-deck" data-deck id="boltslinger">
 <h2>Boltslinger</h2>
@@ -129,7 +129,7 @@ render_recovery:
 </div>
 </section>
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en/articles/archive/magic-online-deck-series-2010-11-03)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/magiconline/2010/11-03-magic-online-deck-series)
 
  
 
@@ -203,7 +203,7 @@ render_recovery:
 </div>
 </section>
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en/articles/archive/magic-online-deck-series-2010-11-03)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/magiconline/2010/11-03-magic-online-deck-series)
 
  
 

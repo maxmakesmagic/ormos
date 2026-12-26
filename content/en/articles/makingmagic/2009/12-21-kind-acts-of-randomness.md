@@ -116,7 +116,7 @@ reprint_of:
 
 *This article originally ran on May 4, 2009.*
 
-Welcome to Cascade Week. This week we'll be exploring *Alara* *Reborn*'s new mechanic. Normally, I would use my column to explain the design of the cascade mechanic, but Tom did such a good job back when he [introduced the mechanic](/en/articles/latestdevelopments/2009/04-17-information-cascade) during preview weeks that I thought I'd go a different direction with my column today. Cascade is a very fun mechanic, yet it is also quite random. [Last week](https://web.archive.org/web/20091221000000/https://magic.wizards.com/en/articles/archive/outside-view-2009-04-27), I touched upon randomness in gaming and I realized that it was a topic I've been itching to give its own column. I'll, of course, use cascade as one of my key examples of how to use randomness correctly.
+Welcome to Cascade Week. This week we'll be exploring *Alara* *Reborn*'s new mechanic. Normally, I would use my column to explain the design of the cascade mechanic, but Tom did such a good job back when he [introduced the mechanic](/en/articles/latestdevelopments/2009/04-17-information-cascade) during preview weeks that I thought I'd go a different direction with my column today. Cascade is a very fun mechanic, yet it is also quite random. [Last week](/en/articles/feature/2009/04-27-an-outside-view), I touched upon randomness in gaming and I realized that it was a topic I've been itching to give its own column. I'll, of course, use cascade as one of my key examples of how to use randomness correctly.
 
 **Roll of the Die**
 

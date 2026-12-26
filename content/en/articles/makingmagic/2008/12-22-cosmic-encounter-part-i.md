@@ -271,4 +271,4 @@ Three thousand plus words in and I haven't even gotten to the actual ceremony ye
 
 Until then, let me wish my darling wife the happiest of anniversaries. Ten down, many more to go.
 
-[Read Part II](https://web.archive.org/web/20081222000000/https://magic.wizards.com/en/articles/archive/cosmic-encounter-part-ii-2008-10-27)
+[Read Part II](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii)

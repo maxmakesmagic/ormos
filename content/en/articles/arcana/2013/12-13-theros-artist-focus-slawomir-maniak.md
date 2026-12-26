@@ -61,7 +61,7 @@ archive_source:
   sha256: ca6f39a883d8af6f33be22c893d4e0e3bb6e1c1deaa6be7b19550ce00c0ee5a0
 render_recovery: []
 ---
-When I did the [Adam Paquette artist focus](https://web.archive.org/web/20131213000000/https://magic.wizards.com/en/articles/archive/theros-artist-focus-adam-paquette-2013-12-02) a few weeks ago, people loved it. Who knew fans loved **Magic**'s awesome art? Today I want to take a look at another awesome **Magic** artist: [Slawomir Maniak](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D).
+When I did the [Adam Paquette artist focus](/en/articles/arcana/2013/12-02-theros-artist-focus-adam-paquette) a few weeks ago, people loved it. Who knew fans loved **Magic**'s awesome art? Today I want to take a look at another awesome **Magic** artist: [Slawomir Maniak](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D).
 
 [Slawomir](https://web.archive.org/web/20131213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Slawomir%20Maniak%22%5D) has done nearly fifty pieces of art for us so far, and he did five pieces for *Theros*; let's take a look at each of those five.
 

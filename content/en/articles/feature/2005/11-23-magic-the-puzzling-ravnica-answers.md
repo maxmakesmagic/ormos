@@ -69,7 +69,7 @@ archive_source:
   sha256: c5d86bd97319cb03b54d972d6bd282d6f31fe234c4ab2034e95a2b8834556784
 render_recovery: []
 ---
-Time for the answers to [Monday's puzzles](https://web.archive.org/web/20051123000000/https://magic.wizards.com/en/articles/archive/magic-puzzling-%E2%80%93-ravnica-2005-11-21).
+Time for the answers to [Monday's puzzles](/en/articles/feature/2005/11-21-magic-the-puzzling-ravnica).
 
 ### Round 1, Game 3:
 

@@ -120,7 +120,7 @@ YOUR **ENTIRE TEAM** MUST BE PRESENT IN ORDER TO REGISTER.
 
 You *must* have a signed waiver and consent form to compete at Pro Tour–Boston.
 
-The Consent Form can be found at [http://www.wizards.com/protour](https://web.archive.org/web/20030503000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) near the bottom of the page. Please mail or fax it to:
+The Consent Form can be found at [http://www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) near the bottom of the page. Please mail or fax it to:
 
 **Wizards of the Coast**  
 **Attn.: Andy Heckt**  
@@ -134,7 +134,7 @@ At registration, all participants must present one of the following forms of ide
 *   a passport, or
 *   a copy of your birth certificate *and* a photo ID (school ID is acceptable)
 
-To ensure that the tournament starts promptly, questions about rules will be answered only during player registration—not during the players meeting. A **Magic**® rules representative will be available at player registration. Please review the High Level Tournament rules at [www.wizards.com/protour](https://web.archive.org/web/20030503000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+To ensure that the tournament starts promptly, questions about rules will be answered only during player registration—not during the players meeting. A **Magic**® rules representative will be available at player registration. Please review the High Level Tournament rules at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
 If you anticipate any difficulty registering during the official registration hours, please contact Andy Heckt at (425) 254-2941 or heckt@wizards.com.
 

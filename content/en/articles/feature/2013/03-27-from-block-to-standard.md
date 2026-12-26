@@ -68,11 +68,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Yesterday, [I wrote about](https://web.archive.org/web/20130327000000/https://magic.wizards.com/en/articles/archive/jund-all-formats-2013-03-26) a strategy's successful port from Standard to Block Constructed. Today, I'm going to examine a deck that has recently exploded on **Magic Online** despite not yet having physical results that can be seen as an updated port of a Block deck. 
+Yesterday, [I wrote about](/en/articles/daily-deck/2013/03-26-jund-in-all-formats) a strategy's successful port from Standard to Block Constructed. Today, I'm going to examine a deck that has recently exploded on **Magic Online** despite not yet having physical results that can be seen as an updated port of a Block deck. 
 
 ![Unburial Rites](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial+Rites)
 
-The Block deck is the WBR deck [I've previously written about](https://web.archive.org/web/20130327000000/https://magic.wizards.com/en/articles/archive/spark-trooper-control-2013-03-20) — what I consider Block's answer to midrange Jund strategies. 
+The Block deck is the WBR deck [I've previously written about](/en/articles/daily-deck/2013/03-20-spark-trooper-control) — what I consider Block's answer to midrange Jund strategies. 
 
 It's unusual to see several copies of a deck 4–0 daily events on **Magic Online** without previous tournament success, so I asked Prolepsis9 where this deck came from. This deck was reportedly designed by Good Gamery's NicotineJones, who's been responsible for a number of other innovative decks recently, and was reportedly popularized by cjlack92's MOCS [Top 4 finish](https://web.archive.org/web/20140217230133/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/5088522) with the deck. 
 

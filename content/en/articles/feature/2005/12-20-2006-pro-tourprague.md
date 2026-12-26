@@ -141,7 +141,7 @@ U Medvídků Restaurant
 [www.umedvidku.cz](http://www.umedvidku.cz/)
 
 After and during registration, players will be treated to a traditional Czech Folk evening with music, catered food, and complementary beer, wine, and soft drinks. The restaurant will close at 23:00.  
- Players must have a signed waiver and consent form to compete at Pro Tour-Prague. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20051220000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.  
+ Players must have a signed waiver and consent form to compete at Pro Tour-Prague. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.  
  Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.  
  To register, all participants must present one of the following forms of identification:
 

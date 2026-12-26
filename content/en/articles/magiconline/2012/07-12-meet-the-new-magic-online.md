@@ -233,6 +233,6 @@ As you explore what the new client has to offer, please keep this in mind: we ar
 
 I hope to see you in the beta—good luck and have fun!
 
-Update: The **Magic Online** Sneak Peek is now available! [Download it now!](https://web.archive.org/web/20120712000000/https://magic.wizards.com/en/articles/archive/download-magic-online-2012-07-12)
+Update: The **Magic Online** Sneak Peek is now available! [Download it now!](/en/articles/feature/2012/07-12-download-magic-online)
 
 Ryan ([@RyanSpain](https://twitter.com/#!/RyanSpain), Ryan\_S on **Magic Online**)

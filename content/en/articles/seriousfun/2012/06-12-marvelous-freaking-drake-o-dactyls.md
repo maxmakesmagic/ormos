@@ -118,7 +118,7 @@ I want to get the immediately fun stuff out of the way: June 20, a little over a
 
 **Duels 2013** will be available on the Apple iPad as well.
 
-Look, let me be clear: I'm *not* [an Apple aficionado like Mark Rosewater](https://web.archive.org/web/20120612000000/https://magic.wizards.com/en/articles/archive/all-together-now-2010-02-08). I rely heavily on my iPhone and enjoy many features of my iPad, but I also find a lot of fault with things Apple does. So take my excitement for what it is: satisfaction with engaging **Magic** in a digital way that's much closer to how I love it in paper.
+Look, let me be clear: I'm *not* [an Apple aficionado like Mark Rosewater](/en/articles/makingmagic/2010/02-08-all-together-now). I rely heavily on my iPhone and enjoy many features of my iPad, but I also find a lot of fault with things Apple does. So take my excitement for what it is: satisfaction with engaging **Magic** in a digital way that's much closer to how I love it in paper.
 
 What I mean is that the iPad has a unique interface over the other digital mediums for **Magic**: touch. I will be flicking cards with fingers, just like with paper. I'll be using my hands to draw a card, declare attackers, and cast spells. Clicking a mouse, while efficient, just never felt as awesome as the weight of a deck in my hand. The iPad is a step much closer to that kinesthetic experience than any other computer I've used.
 

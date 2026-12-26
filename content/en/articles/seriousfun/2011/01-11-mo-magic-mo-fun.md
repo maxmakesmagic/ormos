@@ -150,7 +150,7 @@ It isn't that way in the digital world. Mistakes happen, but there is no way to 
 
 Tread with more care than you might otherwise.
 
-With the boards missing many creatures I was still in a tight spot: [Storm Spirit](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Spirit) was what felt like a huge creature while I didn't have my own with flying. After I dropped the [Anti-Bob](https://web.archive.org/web/20110111000000/https://magic.wizards.com/en/articles/archive/orgg-vs-bob-accounting-2004-12-02) ([Trained Orgg](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Orgg)) I was dismayed to see futant's follow up turn yield the *actually huge* [Devouring Strossus](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Strossus).
+With the boards missing many creatures I was still in a tight spot: [Storm Spirit](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Storm+Spirit) was what felt like a huge creature while I didn't have my own with flying. After I dropped the [Anti-Bob](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting) ([Trained Orgg](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Orgg)) I was dismayed to see futant's follow up turn yield the *actually huge* [Devouring Strossus](https://web.archive.org/web/20110111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devouring+Strossus).
 
   
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf125_05.jpg)  

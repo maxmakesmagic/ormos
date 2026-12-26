@@ -71,7 +71,7 @@ archive_source:
   sha256: 9111ff236a8f4381e193f1f0a3fa1466e2885b93261e70edc21268816d0b7a2d
 render_recovery: []
 ---
-It's time to look at more playtest cards! This will be a lot like the [last time we did it](https://web.archive.org/web/20101216000000/https://magic.wizards.com/en/articles/archive/playtest-card-roundup-2010-11-30), except with different cards. Because it would be weird to do the same cards again, wouldn't it?
+It's time to look at more playtest cards! This will be a lot like the [last time we did it](/en/articles/arcana/2010/11-30-playtest-card-roundup), except with different cards. Because it would be weird to do the same cards again, wouldn't it?
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/604_1.jpg)  
 

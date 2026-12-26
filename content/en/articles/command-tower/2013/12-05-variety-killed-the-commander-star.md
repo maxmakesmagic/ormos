@@ -168,7 +168,7 @@ Tap Talisman to add ![1 generic mana](/assets/mana/colorless1.svg) to your mana 
 
 ### If You Could Only See
 
-Combos with commanders isn't limited to the obscure side of [Gatherer](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Default.aspx). Plenty of us find cards popular and not just to add to the bag of tricks our commanders can pull. There's a certain cachet of players who enjoy taking things to the next level and finding use for cards that appear otherwise unusable: [Johnny players](https://web.archive.org/web/20131205000000/https://magic.wizards.com/en/articles/archive/designing-johnny-2009-08-03). 
+Combos with commanders isn't limited to the obscure side of [Gatherer](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Default.aspx). Plenty of us find cards popular and not just to add to the bag of tricks our commanders can pull. There's a certain cachet of players who enjoy taking things to the next level and finding use for cards that appear otherwise unusable: [Johnny players](/en/articles/makingmagic/2009/08-03-designing-for-johnny). 
 
 The other popular way to point out our darling cards of Commander was those that fit into a deck built just for it. Finding a place for wild choices seems easy in a 100-card format, but making it all work is much harder than it seems.
 

@@ -69,7 +69,7 @@ archive_source:
   sha256: 0da4399b1f11fbea250fae79eebd32001500c24c66d1fd7090d6bb5888986fd9
 render_recovery: []
 ---
-*Wizards of the Coast offices are closed for the holidays, so we're rerunning some of our favorite articles of the year. Each column author picked two of his articles to rerun, and I, as the editor of Daily MTG, picked the features. We did run two new features last week, however: the December 20 [Banned & Restricted announcement](https://web.archive.org/web/20101227000000/https://magic.wizards.com/en/articles/archive/december-20-2010-dci-banned-restricted-list-announcement-2010-12-20), and an all-new episode of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/12-15-gds2-design-challenge-3-contestants-submissions), complete with judging, elimination, and the latest Design Challenge.*
+*Wizards of the Coast offices are closed for the holidays, so we're rerunning some of our favorite articles of the year. Each column author picked two of his articles to rerun, and I, as the editor of Daily MTG, picked the features. We did run two new features last week, however: the December 20 [Banned & Restricted announcement](/en/articles/feature/2010/12-20-december-20-2010-dci-banned-restricted-list-announcement), and an all-new episode of the [Great Designer Search 2](/en/articles/greatdesignersearch2/2010/12-15-gds2-design-challenge-3-contestants-submissions), complete with judging, elimination, and the latest Design Challenge.*
 
 *I chose Alexis's article about* Scars of Mirrodin *design because, even as someone inside the building who's done some **Magic** design and development work—I always learn something from her articles about the process, practice, and philosophy of game design in general (and **Magic** design in particular). This article is packed with solid, meaty info about how the design team distilled the mechanics and themes of Scars from a huge possibility space.*
 
@@ -107,7 +107,7 @@ Even though we tried a dozen new mechanics in this space, we ultimately settled 
 
 **Affinity:** Seeing as how this worked out so perfectly in the last *Mirrodin* block, we figured there was nothing left to explore here and moved on. I had a great paragraph explaining why we skipped affinity, but like everything else related to affinity it got banned.
 
-*(Note: MaRo's [article](https://web.archive.org/web/20101227000000/https://magic.wizards.com/en/articles/archive/something-wicked-way-comes-part-2-2010-09-13) challenges this timeline and says affinity came before imprint, but this is wrong—we didn't seriously put affinity into the file until late.)*
+*(Note: MaRo's [article](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2) challenges this timeline and says affinity came before imprint, but this is wrong—we didn't seriously put affinity into the file until late.)*
 
 **Myr:** Our earliest *Scars of Mirrodin* design had Myr. Actually, it had small artifact creatures that happened to say "Myr" on the typeline. Since playtest stickers don't have art, I couldn't really be sure whether they were real Myr, or if it was just some sort of myrsquerade. It wasn't until later that our Myr gained some identity.
 

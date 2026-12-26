@@ -198,4 +198,4 @@ Happy Brewing!
 
  
 
-[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](https://web.archive.org/web/20100901000000/http://magic.wizards.com/en/articles/archive/elspeth-vs-tezzeret-decklists-2010-08-26)
+[![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists)

@@ -93,7 +93,7 @@ Okay, I’m going to cheat a lot.
 
 There has already been a great deal written about Two-Headed Giant, and I’m only going to point you in the direction of some of the magicthegathering.com articles that are out there. Here are some of my favorites:
 
-Bennie Smith lends some of his digital and screen-capturing insight into the realm of playing Two-Headed Giant with one of **Magic**’s most notorious multi-player maniacs, Anthony Alongi, during his Into the Aether’s [2 Headed Mtg.com Writers](https://web.archive.org/web/20060316000000/https://magic.wizards.com/en/articles/archive/having-serious-fun-two-headed-giant-2005-05-26).
+Bennie Smith lends some of his digital and screen-capturing insight into the realm of playing Two-Headed Giant with one of **Magic**’s most notorious multi-player maniacs, Anthony Alongi, during his Into the Aether’s [2 Headed Mtg.com Writers](/en/articles/intotheaether/2005/05-26-having-serious-fun-in-two-headed-giant).
 
 The ever-popular Jay Moldenhauer-Salazar\* gives us all an extremely entertaining look with a different perspective on playing Two-Headed Giant in his Into the Aether’s [Into the Aether Goes Giant Hunting](/en/articles/intotheaether/2005/01-25-intotheaether-goes-giant-hunting).
 
@@ -101,7 +101,7 @@ Resident multi-player guru Anthony Alongi and his temporary cohort in crime, Lau
 
 Brian David-Marshall delves into the rationale and decisions behind why Wizards of the Coast decided to begin its drive for supporting Two-Headed Giant as a DCI®-sanctioned format as well as revamping the rules in his The Week That Was article, [Two Is Better Than One](/en/articles/theweekthatwas/2005/08-05-two-is-better-than-one).
 
-By far though, if you want an article that really delivers the goods when it comes to the essentials as well as hitting many advanced strategies of Two-Headed Giant, make sure you check out Matthew Vienneau’s Feature Article, [Don’t Get Left Behind – Two Heads Are More Fun Than One](https://web.archive.org/web/20060316000000/https://magic.wizards.com/en/articles/archive/dont-get-left-behind-%E2%80%93-two-heads-are-more-fun-one-2005-11-07).
+By far though, if you want an article that really delivers the goods when it comes to the essentials as well as hitting many advanced strategies of Two-Headed Giant, make sure you check out Matthew Vienneau’s Feature Article, [Don’t Get Left Behind – Two Heads Are More Fun Than One](/en/articles/feature/2005/11-07-dont-get-left-behind-two-heads-are-more-fun-than-one).
 
 And there are many, many more articles and information out there concerning the Two-Headed Giant format. Just doing a search for Two-Headed Giant from the main magicthegathering.com website returns over 150 results. And that’s not including looking through the message boards available.
 

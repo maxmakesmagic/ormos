@@ -79,7 +79,7 @@ When we log into Namebase, we see something that looks a bit like this:
 
 ![](https://i.ormos.uk/d1/81/d181eedd57a274fae9bb6a37ff47d2921865ac3bc088f07960f68ab4ad8b5e6a.jpg)  
 
-We get the rules text of the card, of course, but while that is of obvious importance to our work it's not even half the story. A lot of the work has typically already been done with any given card before the creative writers get to take a crack at it, in the form of the art descriptions that you've probably seen in [Magic Arcana](https://web.archive.org/web/20100322000000/https://magic.wizards.com/en/articles/archive/sketches-harabaz-druid-2010-03-03).
+We get the rules text of the card, of course, but while that is of obvious importance to our work it's not even half the story. A lot of the work has typically already been done with any given card before the creative writers get to take a crack at it, in the form of the art descriptions that you've probably seen in [Magic Arcana](/en/articles/arcana/2010/03-03-sketches-harabaz-druid).
 
 The art description is actually our most important tool in coming up with names and flavor text. It's super awesome to go into the database and find progress sketches or even finished art from a motivated artist, because that makes it much easier to match the spirit of our work to what is actually going to appear on the card. All too often, though, especially in the first month of work, all we get to see is Martha's smiling face.
 

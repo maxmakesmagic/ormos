@@ -114,7 +114,7 @@ Once I've added the core cards into a new deck, I usually want to tighten the fi
 
 ![](https://i.ormos.uk/75/c7/75c75dfb4d89b0b506b006fec04f68049e5ce285dc1218fe69b8bdb35bce85af.jpg)
 
-One style of filter I used a lot on the current client was the "range" filter. Setting less than, greater than, and equal to filters to narrow down things like casting cost during deck building or quantities owned when setting up my tradables was an important tool for viewing my cards. Since [the last time](https://web.archive.org/web/20121031000000/https://magic.wizards.com/en/articles/archive/going-wide-2012-09-04) I wrote about the beta client, setting such ranges had taken a step backwards in the beta client, involving lots of clicks to define a range. We now have range sliders to all filters and drop-downs where it makes sense.
+One style of filter I used a lot on the current client was the "range" filter. Setting less than, greater than, and equal to filters to narrow down things like casting cost during deck building or quantities owned when setting up my tradables was an important tool for viewing my cards. Since [the last time](/en/articles/magiconline/2012/09-04-going-wide) I wrote about the beta client, setting such ranges had taken a step backwards in the beta client, involving lots of clicks to define a range. We now have range sliders to all filters and drop-downs where it makes sense.
 
 By grabbing and dragging the ends of a slider, you can create and adjust all the ranges you want. As someone who missed my drop-down range-setting tools from the current client, I can say that I am a slider convert in the beta client. They allow me to define the ranges I am looking for quickly and adjust them easily.
 

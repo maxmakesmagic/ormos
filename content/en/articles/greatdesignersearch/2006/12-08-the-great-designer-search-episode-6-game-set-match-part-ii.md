@@ -77,7 +77,7 @@ archive_source:
   sha256: 55edbfa0e231b8035f946a754bcb789ecb7e1ad2aa5c7b652ed70c0b752327e3
 render_recovery: []
 ---
-Let’s get right to the action. Yesterday, I showed you [the fifth Design Challenge](https://web.archive.org/web/20061208000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-6-%E2%80%9Cgame-set-match%E2%80%9D-part-i-2006-12-07) as well as the submissions of the five remaining applicants. Today, it’s time for the judges to sound off. Once again, the judges are Aaron Forsythe (in red), Devin Low (in blue), Gleemax (in lovely plum) and myself (in green). After our comments, we’ll let you know which three applicants will be flying to Wizards of the Coast for final interviews.
+Let’s get right to the action. Yesterday, I showed you [the fifth Design Challenge](/en/articles/greatdesignersearch/2006/12-07-the-great-designer-search-episode-6-game-set-match-part-i) as well as the submissions of the five remaining applicants. Today, it’s time for the judges to sound off. Once again, the judges are Aaron Forsythe (in red), Devin Low (in blue), Gleemax (in lovely plum) and myself (in green). After our comments, we’ll let you know which three applicants will be flying to Wizards of the Coast for final interviews.
 
 ### Mark Globus
 

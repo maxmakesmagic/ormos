@@ -91,7 +91,7 @@ render_recovery: []
 
 ![AWOL](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=AWOL)
 
-**[AWOL](https://web.archive.org/web/20090202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AWOL)** – *Unhinged* common. Ever wish you could get a better look at the milk carton in the text box? Check out [this feature article](https://web.archive.org/web/20090202000000/https://magic.wizards.com/en/articles/archive/behind-scenes-unhinged-2004-11-29), which shows jokes so small and obscure even Mark Rosewater didn't know they were there!
+**[AWOL](https://web.archive.org/web/20090202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=AWOL)** – *Unhinged* common. Ever wish you could get a better look at the milk carton in the text box? Check out [this feature article](/en/articles/feature/2004/11-29-behind-the-scenes-of-unhinged), which shows jokes so small and obscure even Mark Rosewater didn't know they were there!
 
 ![Frost Ogre](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost+Ogre)
 

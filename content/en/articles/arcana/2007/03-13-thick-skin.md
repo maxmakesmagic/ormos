@@ -59,7 +59,7 @@ render_recovery: []
 
 ![keeper of kookus](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=keeper+of+kookus)
 
-Although goblins have [a distinctive look](https://web.archive.org/web/20070313000000/https://magic.wizards.com/en/articles/archive/time-vs-goblins-2007-03-07) in *Time Spiral* Block, the art for [Thick-Skinned Goblin](https://web.archive.org/web/20070313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin) bears a number of similarities to *Visions*’ [Keeper of Kookus](https://web.archive.org/web/20070313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+Kookus).
+Although goblins have [a distinctive look](/en/articles/arcana/2007/03-07-time-vs-goblins) in *Time Spiral* Block, the art for [Thick-Skinned Goblin](https://web.archive.org/web/20070313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thick-Skinned+Goblin) bears a number of similarities to *Visions*’ [Keeper of Kookus](https://web.archive.org/web/20070313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+Kookus).
 
   
 ![](https://i.ormos.uk/ee/38/ee38c6bbc43683a7d33311b1f21f7ca1cbdae977a90f8db711f3181f22b8fad8.jpg)

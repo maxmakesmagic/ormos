@@ -79,7 +79,7 @@ That's a handsome piece of origami you have there, Tom! If our eyes don't deceiv
 
 ![](https://i.ormos.uk/01/0a/010a79053594db1ab955d94ee09dcee62a7368a285f8f4878434475f5e106915.jpg)  
 
-On the bottom is a Level 1 Menger sponge made from **Magic** cards, which you might remember from [this Arcana](https://web.archive.org/web/20090506000000/https://magic.wizards.com/en/articles/archive/menger-sponge-2008-04-15). Recently, this sponge was broken apart when Monty was using it for Nerf target practice, so Tom stepped up and folded Kelly a lovely new one. And then Monty fixed the old one and apologized, because that's what you do when you break something.
+On the bottom is a Level 1 Menger sponge made from **Magic** cards, which you might remember from [this Arcana](/en/articles/arcana/2008/04-15-menger-sponge). Recently, this sponge was broken apart when Monty was using it for Nerf target practice, so Tom stepped up and folded Kelly a lovely new one. And then Monty fixed the old one and apologized, because that's what you do when you break something.
 
 When Kelly got the origami Menger sponge, he felt it needed a little something extra, so he inserted a paper scorpion (also folded by Tom) into the center:
 

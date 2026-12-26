@@ -106,7 +106,7 @@ Station Palais Royal
 
 ![](https://i.ormos.uk/e4/0e/e40ed817897b71f9ef948d762f6bf9df10a71140976abf37056bfe12666a8a9e.jpg) NOTE: There will be a mandatory flag ceremony rehearsal for all National Champions at 2100 (9 p.m.).
 
-Players must have a signed waiver and consent form to compete at the 2006 World Championships. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20070320000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
+Players must have a signed waiver and consent form to compete at the 2006 World Championships. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
 

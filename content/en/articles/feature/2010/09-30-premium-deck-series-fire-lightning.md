@@ -79,7 +79,7 @@ Contents include:
 
 Baked or fried? You choose how to burn down your opponents with this powerful, 60-card, all-foil deck. It contains famous flames, bolts, and beats from across **Magic** history, including several never before released in foil! Blaze your path to victory and serve your foes well done. 
 
-*   [**Complete Decklist**](https://web.archive.org/web/20100930000000/https://magic.wizards.com/en/articles/archive/fire-lightning-and-deck-list-2010-11-08)
+*   [**Complete Decklist**](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list-2)
 
 ### Famous Cards
 

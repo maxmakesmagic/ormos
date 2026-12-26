@@ -92,7 +92,7 @@ render_recovery:
   - email
   occurrences: 1
 ---
-Two weeks ago, I was forced to end a four-hundred-and-forty-eight-week streak of columns and reprint an [article](https://web.archive.org/web/20100823000000/https://magic.wizards.com/en/articles/archive/playing-memories-2010-08-09) from eight years earlier.
+Two weeks ago, I was forced to end a four-hundred-and-forty-eight-week streak of columns and reprint an [article](/en/articles/makingmagic/2010/08-09-playing-with-memories) from eight years earlier.
 
 The article, entitled "Playing with Memories", talked about the fickleness of memory and how often things we remember didn't exactly happen the way we remembered.
 

@@ -71,7 +71,7 @@ archive_source:
   sha256: df83370f74005ac8209264ab8051ab5e92db522198b99372c541eb42186ed1f2
 render_recovery: []
 ---
-Come with us now into the distant past of **Magic** Arcana! All the way back to [January 25, 2002](https://web.archive.org/web/20110726000000/https://magic.wizards.com/en/articles/archive/lavamancers-buddy-2002-01-25)! We're going to paraphrase that Arcana (the seventeenth one ever) and then tie it in to the modern day. It'll be fun!
+Come with us now into the distant past of **Magic** Arcana! All the way back to [January 25, 2002](/en/articles/arcana/2002/01-25-lavamancers-buddy)! We're going to paraphrase that Arcana (the seventeenth one ever) and then tie it in to the modern day. It'll be fun!
 
 ### The Backstory
 

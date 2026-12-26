@@ -75,7 +75,7 @@ Welcome to another edition of Sketches! Today we look at the process behind illu
 
 ### Artist Background
 
-Artist [Raymond Swanland](https://web.archive.org/web/20090519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D) started illustrating **Magic** cards in *Future Sight*, then became one of the go-to guys for Jund starting with *Shards of Alara*. His process has already been showcased in [this edition of Sketches](https://web.archive.org/web/20090519000000/https://magic.wizards.com/en/articles/archive/sketches-predator-dragon-2008-10-30), showing off his magnificent [Predator Dragon](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon).
+Artist [Raymond Swanland](https://web.archive.org/web/20090519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&output=spoiler&method=visual&artist=+%5B%22Raymond%20Swanland%22%5D) started illustrating **Magic** cards in *Future Sight*, then became one of the go-to guys for Jund starting with *Shards of Alara*. His process has already been showcased in [this edition of Sketches](/en/articles/arcana/2008/10-30-sketches-predator-dragon), showing off his magnificent [Predator Dragon](https://web.archive.org/web/20090519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predator+Dragon).
 
 ### Art Description
 
