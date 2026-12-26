@@ -189,7 +189,7 @@ And if you just want to see all the cards that have been officially previewed in
 
 [TCGplayerInfinite](https://infinite.tcgplayer.com/article/Double-Masters-Preview-Duplicant-and-Kuldotha-Forgemaster/b977384e-ebe1-458d-874e-b8da90e66b0c?src=wizards)
 
-[Weekly MTG](https://www.twitch.tv/videos/688681281)
+[Weekly MTG](https://www.twitch.tv/videos/688681281) · [Audio and transcript](/podcasts/fd2e0aef81f234d9664d78cbb0aa21c8e24c1f8033f8a9e8414adfaa4d3b92b1)
 
 **July 24**
 
@@ -317,7 +317,7 @@ Wizards of the Coast fan email
 
 **July 30**
 
-[Weekly MTG](https://www.twitch.tv/magic)
+[Weekly MTG](https://www.twitch.tv/magic) · [Audio and transcript](/podcasts/8d19074c3cbbc2cf3217d312584de43b61736beac90b8b6ba5bfa6a5e9f3f3d8)
 
 *Live Previews*
 

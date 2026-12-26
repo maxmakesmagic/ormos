@@ -109,7 +109,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 
 *Live Previews*
 
-*   [Weekly MTG](https://www.youtube.com/watch?v=tgs75fvJfYk)
+*   [Weekly MTG](https://www.youtube.com/watch?v=tgs75fvJfYk) · [Audio and transcript](/podcasts/64fe62676fa1d6780880ee7971d4b69c68312dff55ce110cb20b72d9621c4d96)
 
 **May 24**
 

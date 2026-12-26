@@ -156,7 +156,7 @@ So bookmark this page and check back regularly. *Throne of Eldraine* previews ar
 *   [DailyMTG](/en/articles/card-preview/2019/09-12-the-adventure-adventure)
 *   [Shota Yasooka](https://www.twitch.tv/videos/480376709)
 *   [TheAsianAvenger](https://twitter.com/Theasianavenger/status/1172112350620446721)
-*   [Weekly MTG](https://www.twitch.tv/videos/480556742)
+*   [Weekly MTG](https://www.twitch.tv/videos/480556742) · [Audio and transcript](/podcasts/b97d5101d147edd7735dc5e8ee866201fa32f8b780c500787f903a23fe6e7de7)
 
 **September 13**
 

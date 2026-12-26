@@ -1,0 +1,1729 @@
+WEBVTT
+
+00:00:01.190 --> 00:00:05.480
+<v Blake Rasmussen>Hello Internet, welcome to Weekly MTG. I'm one of your hosts, Blake.</v>
+
+00:00:05.530 --> 00:00:08.380
+<v Steve Sunu>I'm also here. I'm Steve. Steve is also here. I'm always also.</v>
+
+00:00:08.390 --> 00:00:09.740
+<v Blake Rasmussen>Here also also.</v>
+
+00:00:09.750 --> 00:00:10.720
+<v Steve Sunu>Here also also.</v>
+
+00:00:10.730 --> 00:00:12.200
+<v Blake Rasmussen>Here is Gavin Verhey.</v>
+
+00:00:12.250 --> 00:00:15.700
+<v Gavin Verhey>Hey guys, good to be here. Hey Gavin, how you doing? Excited for some brawl today?</v>
+
+00:00:15.710 --> 00:00:19.500
+<v Blake Rasmussen>Yeah, yeah. So that's what we're doing. We're going to actually be playing Brawl.</v>
+
+00:00:19.550 --> 00:00:20.240
+<v Steve Sunu>With.</v>
+
+00:00:20.290 --> 00:00:30.620
+<v Blake Rasmussen>One of the creators of the format 1 of it was kind of a team effort and it came from a play group that works here at Wizards of the Coast. But anyway,</v>
+
+00:00:30.760 --> 00:00:53.570
+<v Blake Rasmussen>I'm getting all that later. We're going to take a bunch of your questions for Gavin about the Brawl format. He's gonna play it. We're going to talk through a lot of the cards, a lot of the design, a lot of the intention behind it. We're going to take your questions about all of that or anything. If you want to throw it in chat, I'll be watching. We'll give them to Gavin, but we're going to start out as we do every show now Steve does.</v>
+
+00:00:53.580 --> 00:00:56.960
+<v Steve Sunu>That I'm going to do the news, you guys, I love it. I love it.</v>
+
+00:00:56.970 --> 00:00:58.640
+<v Blake Rasmussen>We do need a theme song for we do.</v>
+
+00:00:58.810 --> 00:01:00.300
+<v Steve Sunu>We'll get one, we'll get one done.</v>
+
+00:01:00.800 --> 00:01:01.840
+<v Steve Sunu>Let's go to my single.</v>
+
+00:01:03.320 --> 00:01:04.960
+<v Blake Rasmussen>It's too much power we've given him.</v>
+
+00:01:05.000 --> 00:01:28.730
+<v Steve Sunu>Sugar, spice, everything nice. Throne of Eldraine announcements kicked off this week with a pretty massive amount of info and of course, card previews. We debuted an incredible trailer. I would encourage you to go check it out on the Magic the Gathering YouTube page. Got some really great response from our community. Thank you so much. But the thing that most people were excited about card previews. We had some pretty cool cards. Come on out, let's go to the graphic.</v>
+
+00:01:29.850 --> 00:01:59.830
+<v Steve Sunu>That's right. Here's a small selection of some of the incredible cards shown earlier this week, including, of course, the return of Garruk cursed Huntsman this time, as well as the new planes Walker Oco, who had a really excellent response from the community as well. Plus players got CA whole new selection of showcase frames and art that you can see depicted on those two adventure cards, lovestruck Beast and flaxen intruder. If you want to know about how adventures work in Throne of Eldraine, you can check out the mechanics article on dailymtg.com. And to hear more about how alternate</v>
+
+00:01:59.900 --> 00:02:05.020
+<v Steve Sunu>names can be obtained in booster packs, we're going to go to Steve Does the News correspondent Blake Rasmussen. Blake.</v>
+
+00:02:05.070 --> 00:02:30.220
+<v Blake Rasmussen>Ohh, second fiddle. And Steve does news. OK, yeah, I'm going to interject here on Steve's behalf. So we've seen a lot of questions about where you can get what cards, when, how. So I'm going to break down exactly where you can get the alternate treatments and the different variations. So let's go throw those back up. The images that we just had up there, those coincidentally the borderless planeswalkers</v>
+
+00:02:30.310 --> 00:02:49.390
+<v Blake Rasmussen>and the alternate versions of adventures coincidentally can all be found in the same place in your normal draft booster. So the draft booster is going to contain your normal kind of 15 cards and then some are going to contain these beauties.</v>
+
+00:02:50.470 --> 00:03:20.670
+<v Blake Rasmussen>Nope, not those beauties. Those OK, Yep, stay here. So your normal draft pack, you can open the borderless Garrick, the borderless Oko, and you can open these adventures as well. One slight twist is that the common adventures, none of which are up here, but there are common adventures, they show up only as foils in the draft booster. So that's the little twist. You can get uncommon,</v>
+
+00:03:20.780 --> 00:03:33.940
+<v Blake Rasmussen>rare and if there are any mythic adventures in the draft booster, but you cannot get the common non foils in the draft booster. So now let's go to the next one.</v>
+
+00:03:34.680 --> 00:04:04.560
+<v Blake Rasmussen>So these are the extended arch rares and mythics. So basically, if a card in the set is a rare and mythic rare or mythic and does not have the planeswalker frame or is not an adventure. So just kind of your sort of generic exciting, but not adventurous rares or mythics. Those can only be found in the Collector booster. And the Collector Boosters, though available worldwide, will only be published in English,</v>
+
+00:04:04.640 --> 00:04:35.700
+<v Blake Rasmussen>the Japanese. So that's why if you're looking at the variant card image gallery for Throne of Eldraine in a language that's not English or Japanese, you're going to see some English cards sprinkled in there. That's because those cards only exist in English or Japanese. So a couple things about the Collector booster. Because the Collector Booster is new. So the collector Booster is going to have a number of slots. Now. I would encourage you to. We're going to show the article a little bit later when we talk about it,</v>
+
+00:04:35.790 --> 00:04:43.190
+<v Blake Rasmussen>but Mark Rosewater wrote an article back in July all about project booster funds. So if you Google MTG Booster Fun,</v>
+
+00:04:44.070 --> 00:05:13.980
+<v Blake Rasmussen>you'll find Mark Rosewater's article right at the top. And at the time, a lot of that was tough to parse because we didn't have the examples. Now we have all the examples. So I would encourage you to read that article and look back through it. And I'm going to talk through some of the terminology that he used that will make it a little bit clearer. So when he uses the word showcase in that article, that is referring to the adventure frames. So any time he uses the word showcase, you can just mentally insert adventure frames for this set. Obviously showcase frames</v>
+
+00:05:14.080 --> 00:05:43.320
+<v Blake Rasmussen>pretty different for future sets, but they meet adventures. When you're talking about throwing drain, the extended art are the rares and mythics like Rankle that we just saw. And then the borderless planeswalkers are obviously Garrick and Oco and a third planes Walker to be named later. So the collector booster, let's talk about what's in that you will get in that booster 1 extended art, rarer mythic. So any rarer mythic in the set that is extended art,</v>
+
+00:05:44.090 --> 00:05:57.250
+<v Blake Rasmussen>you will get one foil rarer mythic that can include regular versions and the special treatments. So the extended art or the variant frame</v>
+
+00:05:58.260 --> 00:06:10.120
+<v Blake Rasmussen>you will get 9 foil Commons and uncommons. Again those will include also the showcase frames. You'll get 3 non foil cards in special frames</v>
+
+00:06:11.560 --> 00:06:34.670
+<v Blake Rasmussen>and you will get one ancillary card. So that can include anything from any of our non booster releases. So planeswalker decks, the planeswalker deck. Wait, planeswalker decks, Brawl decks, Buy a box you can get in that slot and then there's going to be 1 foil token. So hopefully that clears things up a little bit.</v>
+
+00:06:36.030 --> 00:06:46.390
+<v Gavin Verhey>Oil tokens, yes, and the non foil ancillary cards appear if they're only appear in foil somewhere else. So Tulane Teller of Tales foil in the brawl deck You're going to get the non foil one.</v>
+
+00:06:46.440 --> 00:06:55.170
+<v Blake Rasmussen>In the collector booster which and yes and so that's where the common non foil adventures are also going to be found only in the collector pictures.</v>
+
+00:06:55.500 --> 00:06:56.210
+<v Gavin Verhey>Lots of cool stuff.</v>
+
+00:06:56.220 --> 00:06:58.210
+<v Blake Rasmussen>In there. Lots of cool stuff in there,</v>
+
+00:06:59.400 --> 00:07:04.550
+<v Blake Rasmussen>hopefully. Let's put up those two graphics one more time just and then we'll let Steve finish the news.</v>
+
+00:07:05.360 --> 00:07:11.480
+<v Blake Rasmussen>So this represents the stuff you can get in the draft booster and the next one.</v>
+
+00:07:12.210 --> 00:07:15.000
+<v Blake Rasmussen>These are only available in the Collector Booster,</v>
+
+00:07:15.770 --> 00:07:20.260
+<v Blake Rasmussen>so there's your quick and simple version of where to get the alternate.</v>
+
+00:07:20.270 --> 00:07:23.210
+<v Gavin Verhey>Versions. And if you didn't parse all that, there's a lot to take.</v>
+
+00:07:23.220 --> 00:07:24.260
+<v Blake Rasmussen>In, there's a lot to take.</v>
+
+00:07:24.270 --> 00:07:46.080
+<v Gavin Verhey>In what our goal was when you're designing these was to just make the Collector Booster an awesome collection of stuff. Yes, there's some rules out what drops where and how much of each thing you get out. At the end of the day, you open it, you're looking at gorgeousness, foils and blinged out cards unique that you can't find anywhere else. So yes, everything Blake said is accurate. And if you couldn't quite keep it all in your head, don't worry, go open a Collector Booster. It will blow your mind.</v>
+
+00:07:46.160 --> 00:07:48.350
+<v Gavin Verhey>Open one, it is so cool.</v>
+
+00:07:48.400 --> 00:07:52.190
+<v Blake Rasmussen>We're going to open one on stream baby in a couple of weeks as well later.</v>
+
+00:07:52.240 --> 00:08:00.250
+<v Steve Sunu>Yep, that was special correspondent Blake Rasmussen explaining the different types of frame treatments you can get in through drain. Thank you, Blake.</v>
+
+00:08:00.320 --> 00:08:01.510
+<v Gavin Verhey>And gust of wind, Gavin.</v>
+
+00:08:01.520 --> 00:08:16.020
+<v Steve Sunu>And Gavin, Gavin was also there. Yes, we also announced our whole standard legal product lineup for sets in 2020. Let's go to the graphic. Theros Beyond Death is going to come on up very soon. Of course, we've got Corset 2021 in there</v>
+
+00:08:16.160 --> 00:08:46.060
+<v Steve Sunu>as well. Of course, the 2021, not a huge surprise to anybody in the know, but returned not one but two beloved planes, not just with Theros Beyond Death, but also with Zendikar Rising at the end of the year, plus Acoria layer of behemoths, a new plane that we don't know anything about yet, just that it's going to be there next year. Moving on to core 2021 in Q3 and of course, wrapping up the year with Zendikar Rising. Another thing that debuted this week, the Wildwood Quest by Kate Elliott,</v>
+
+00:08:46.320 --> 00:09:17.890
+<v Steve Sunu>the ebook, in case you missed it by fan favorite author Kate Elliott. As I mentioned, it's now available for all fans to read and enjoy. You can order it now on Amazon, Apple Books, Barnes and Noble books-a-million, Google Play and Kobo. You get the whole story for Throne of Eldraine before the official start of preview season and I believe that's a first for magics story. Moving on, the E League showdown MTG Arena presented by Intel Gamer Days kicked off for its first week with its new format. Lot to digest there for fans of competitive magic. Would encourage everybody to check out the great roster of players</v>
+
+00:09:17.960 --> 00:09:47.910
+<v Steve Sunu>on the VOD on the league's YouTube channel. It's up now with some great commentary from Marshall Sutcliffe and Cedric Phillips. And finally, the last part of our stream yesterday. One of the bigger surprises of yesterday's announced on stream was that a special Throne of Eldraine Brawl event is currently live on MTG Arena. You can get a preview of many of the new Brawl cards and a lot of previews of the main card set as well all available there right now. So log on, get your game on, go play, earn plays out to some of the cool Throne of Eldraine uncommons</v>
+
+00:09:47.980 --> 00:09:56.680
+<v Steve Sunu>while you're at it. Which brings us to the topic of today's show. Gavin is here for the Throne of Eldraine Brawl decks and the Brawl event in Magic the Gathering Arena.</v>
+
+00:09:56.910 --> 00:10:00.660
+<v Gavin Verhey>Hey everyone, yeah so I am like the brawl and commander guy and so excited.</v>
+
+00:10:00.670 --> 00:10:01.430
+<v Steve Sunu>Once.</v>
+
+00:10:03.120 --> 00:10:04.110
+<v Blake Rasmussen>No good. Go ahead.</v>
+
+00:10:04.120 --> 00:10:09.450
+<v Gavin Verhey>Alright, yeah, I can't wait till you like eat it next time and like the time that it explodes.</v>
+
+00:10:09.460 --> 00:10:12.470
+<v Steve Sunu>Right. Anyway, variance variance on a new thing.</v>
+
+00:10:12.540 --> 00:10:32.920
+<v Gavin Verhey>Yeah, I'm so excited that we finally have RAW on MTG Arena. You know, back when we announced this thing with Dominaria pretty early, there were a lot of questions. Will this be on Arena? Will there be proxy support for all these things? And we took all that into account, kind of put it on ice while we could actually develop all of these things. And now it's here. It's a big launch with the Throne of Eldrine. We've got it on Arena. We've got</v>
+
+00:10:32.990 --> 00:10:34.850
+<v Gavin Verhey>the decks. Got one right here.</v>
+
+00:10:34.860 --> 00:10:36.560
+<v Steve Sunu>Very exciting. Nice, nice.</v>
+
+00:10:36.570 --> 00:10:54.550
+<v Gavin Verhey>And we've even have a special in store event coming a few weeks after Throne of Eldraine released it. So you can play it in stores, you can play it online, you can go out and buy it at your local store. It's perfect. It's all coming up Brawl right now and I've had a blast playing this event. I see we're going to play on Blakes account here in a second. He's already collected all of his wins, so good work, Blake.</v>
+
+00:10:54.800 --> 00:10:55.680
+<v Steve Sunu>Nice work, Blake.</v>
+
+00:10:55.960 --> 00:10:56.990
+<v Gavin Verhey>So shall we.</v>
+
+00:10:57.040 --> 00:10:59.410
+<v Steve Sunu>So unlikely that you would have won that much.</v>
+
+00:11:00.180 --> 00:11:09.130
+<v Gavin Verhey>So we hop on and start playing some games. Let's do it all right. So if we have time, we're going to try and play it through all the decks, see how it goes. I'm going to start here with this fairy schemes, however.</v>
+
+00:11:09.140 --> 00:11:10.060
+<v Steve Sunu>Very schemes.</v>
+
+00:11:10.070 --> 00:11:29.910
+<v Gavin Verhey>So this is white, blue, black and it's led by a Layla. And so it's kind of one of the things you'll you'll see in these Brawl decks, the kind of match themes from the set a little bit. And there's a little bit of an artifact and enchantment theme running throughout the set. And so Elela has a ability triggers whenever you cast an artifact or in sham and you get to make a 11 little fairy token. So</v>
+
+00:11:30.340 --> 00:11:32.040
+<v Gavin Verhey>it's probably fun, right? Fairies. Never.</v>
+
+00:11:32.050 --> 00:11:35.500
+<v Steve Sunu>Been never been an issue. Never. Never been an issue. Not once.</v>
+
+00:11:35.590 --> 00:11:43.580
+<v Gavin Verhey>Not once. I love the screen they made-up where it shows you what commander you're playing. It's super cool. And under here it says here. So we've got the mirror match to kick it off So exciting.</v>
+
+00:11:43.630 --> 00:11:47.450
+<v Blake Rasmussen>Oh, there are a number of people in chat calling the band deck the best deck.</v>
+
+00:11:48.070 --> 00:11:59.580
+<v Gavin Verhey>So you know what's funny? I've been monitoring the discussion pretty closely, and at some point or another someone has told me that each of the decks is the best and each of the of the decks is the worst, right? So to me, that means we did our job well.</v>
+
+00:11:59.810 --> 00:12:00.320
+<v Steve Sunu>Look at that</v>
+
+00:12:00.390 --> 00:12:01.740
+<v Steve Sunu>bag of holding value I love.</v>
+
+00:12:01.750 --> 00:12:04.110
+<v Gavin Verhey>This opening hand right here, look at that monitor and bag of.</v>
+
+00:12:04.120 --> 00:12:07.890
+<v Steve Sunu>Hold chemistry is insight. You can discard the card and goes under bag of holding.</v>
+
+00:12:08.330 --> 00:12:16.180
+<v Gavin Verhey>Roof, we've got command tower two. Check out that new on command tower. Definitely keeping this. You do get a free Mulligan in Brawl, which is fantastic, but we're going to keep this gorgeous hand.</v>
+
+00:12:16.920 --> 00:12:19.280
+<v Gavin Verhey>You can see Ella is hanging out over here ready to be cast.</v>
+
+00:12:19.290 --> 00:12:23.270
+<v Steve Sunu>With that, with that sweet aura around it. Not, of course, enchantment aura.</v>
+
+00:12:23.320 --> 00:12:39.090
+<v Gavin Verhey>But of course, and if you haven't seen the card before, here you go, 4 mana, 23 flying deathtouch, life link pumps your other Flyers and generates a fairy every time you cast an artifact or enchantment. And in this stack, I would say that generally kind of what's going on is you want to</v>
+
+00:12:40.950 --> 00:12:52.940
+<v Gavin Verhey>often, and you'll see me make a counterintuitive play here in a moment, often you will hold your artifacts and enchantments to play them until you have a Layla on the battlefield. For example, here I could cast this bag of holding, but I'm actually going to hold off on it.</v>
+
+00:12:53.020 --> 00:12:54.400
+<v Steve Sunu>We're going to hold off on.</v>
+
+00:12:54.410 --> 00:12:55.860
+<v Blake Rasmussen>It as soon as he said it, I.</v>
+
+00:12:55.870 --> 00:12:56.800
+<v Steve Sunu>Knew you were going to do</v>
+
+00:12:58.190 --> 00:13:02.390
+<v Steve Sunu>ohh. It's great. It's great. Put your jokes in chat.</v>
+
+00:13:02.580 --> 00:13:06.270
+<v Blake Rasmussen>Gavin, I'm gonna throw you a couple of questions while you're playing that we're getting.</v>
+
+00:13:07.770 --> 00:13:12.380
+<v Gavin Verhey>Did you guys get enforcing playing? Look at them closely. Playing golden egg too early. Unbelievable.</v>
+
+00:13:12.390 --> 00:13:14.940
+<v Blake Rasmussen>Calling calling out your opponents on the stream break.</v>
+
+00:13:14.950 --> 00:13:19.100
+<v Steve Sunu>Break all they seated immediately OK ohh they knew the.</v>
+
+00:13:19.110 --> 00:13:21.920
+<v Gavin Verhey>Mistake. Sorry for calling you out, I'm so.</v>
+
+00:13:21.930 --> 00:13:25.390
+<v Steve Sunu>Sorry. Wow, Devin, you power of your words.</v>
+
+00:13:25.400 --> 00:13:27.960
+<v Gavin Verhey>And that, my friends, is how you get six wins in the brawl.</v>
+
+00:13:29.580 --> 00:13:30.110
+<v Blake Rasmussen>Alright.</v>
+
+00:13:30.320 --> 00:13:32.510
+<v Steve Sunu>Let's, let's see. Let's queue up with that one again.</v>
+
+00:13:32.570 --> 00:13:33.950
+<v Blake Rasmussen>Play it again while you.</v>
+
+00:13:34.590 --> 00:13:35.470
+<v Gavin Verhey>Roll one more.</v>
+
+00:13:35.480 --> 00:13:36.220
+<v Blake Rasmussen>Time, OK.</v>
+
+00:13:36.230 --> 00:13:39.130
+<v Gavin Verhey>Many times so people can see it against us playing. Let's find out.</v>
+
+00:13:39.720 --> 00:13:47.860
+<v Blake Rasmussen>We've got they realize who questions about non standard brawl, about brawl extending beyond standard. What are your thoughts on that, Gavin?</v>
+
+00:13:49.170 --> 00:13:55.050
+<v Gavin Verhey>First of all, I gotta check out this hand, so hold on OK very important. Uh, this is one of my favorite sweet new cards. Super cool.</v>
+
+00:13:55.680 --> 00:13:56.960
+<v Blake Rasmussen>Banish into fable is crafting.</v>
+
+00:13:56.970 --> 00:13:58.350
+<v Gavin Verhey>Table is great I.</v>
+
+00:13:58.390 --> 00:13:59.970
+<v Blake Rasmussen>Don't think you should Mulligan that.</v>
+
+00:13:59.980 --> 00:14:02.580
+<v Gavin Verhey>Yeah, probably. This guy's pretty nice.</v>
+
+00:14:03.260 --> 00:14:17.190
+<v Gavin Verhey>I really got to drop 3 drop. Yeah, I'm gonna think about when you have a free Mulligan, it's so hard to not take it. Just such value. It could be witching. Well, yeah. OK, this is great. Frog Frog in the mirror match. This is the key card you've got to turn off their.</v>
+
+00:14:17.200 --> 00:14:17.880
+<v Steve Sunu>List them.</v>
+
+00:14:17.920 --> 00:14:24.470
+<v Gavin Verhey>So, right, so you know, I'm a huge player of commander guys, right? Nice.</v>
+
+00:14:24.520 --> 00:14:25.630
+<v Steve Sunu>Really. I didn't know that.</v>
+
+00:14:25.640 --> 00:14:33.330
+<v Gavin Verhey>About you, a huge player. I'm going to go ahead and crack. Normally would not crack this on my turn, but just for the sake of getting things rolling here, we're going to go ahead and crack it.</v>
+
+00:14:34.450 --> 00:14:53.840
+<v Gavin Verhey>Big fan of Commander, big fan of social formats, and I feel like if you want to play anything legal format, you've got that. You've got Commander, which is a wonderful format. I think I'm going to. Now, normally I wouldn't do this. I'm going to play this Guild globe because I need a cantrip through and draw a card, which I know is exactly what I made fun of my appointment last time for doing so. Really.</v>
+
+00:14:53.850 --> 00:14:56.980
+<v Steve Sunu>Apologize. It's fine. You're going to scoop immediately. Yeah.</v>
+
+00:14:58.230 --> 00:14:59.490
+<v Gavin Verhey>I gotta find that 4th land</v>
+
+00:15:01.010 --> 00:15:04.180
+<v Gavin Verhey>and so that looks trying Chaser haven't seen this is a hot new card too.</v>
+
+00:15:04.290 --> 00:15:05.850
+<v Steve Sunu>There's your land. You did it.</v>
+
+00:15:06.090 --> 00:15:09.100
+<v Gavin Verhey>It's bigger and better. It's only one one right now though. Nothing to worry about.</v>
+
+00:15:09.720 --> 00:15:10.590
+<v Gavin Verhey>Yeah, play this tap.</v>
+
+00:15:10.670 --> 00:15:12.930
+<v Steve Sunu>Same as last words, Gaffin famous last.</v>
+
+00:15:12.940 --> 00:15:15.130
+<v Gavin Verhey>Words next turn. So</v>
+
+00:15:16.860 --> 00:15:29.850
+<v Gavin Verhey>yeah, so we have this format, commander, if you want to be able to play anything, Brawl is a great chance to do something a bit different. If you're newer into the game, if you just have some draft cards lying around, if you only bought a handful of packs, you can build the Brawl deck, which is really, really great. Yeah.</v>
+
+00:15:29.900 --> 00:15:35.490
+<v Steve Sunu>I'm perfectly serviceable though always get beaten by Blake. Drawbacks with draft comments and on comments.</v>
+
+00:15:35.500 --> 00:15:47.500
+<v Blake Rasmussen>Well, and I think that's the piece a lot of people miss is that really this is an introductory format, maybe even before someone plays actual standard. If their collection is a lot of</v>
+
+00:15:47.570 --> 00:16:05.930
+<v Blake Rasmussen>one of us, they've drafted a little bit or they bought a precon of some kind and they're just building up their collection. It's much easier to have one of really cool cards than it is to have four of that you need for format like Standard. Totally. But on the other hand is also really fun</v>
+
+00:16:06.690 --> 00:16:11.780
+<v Blake Rasmussen>and so having it available for more experienced players is awesome.</v>
+
+00:16:11.790 --> 00:16:33.640
+<v Gavin Verhey>Too. Yeah, I just love having the variety. Another thing with Brawl is I love commander. Super love commander. Big fan of it. But some other time though, no. But one of the things about it that you definitely notice in I see a lot is that people's decks are at very different power levels. When you sit down and play and it's like, OK, you've got this really fast combo deck and I'm playing this my Weatherlight theme deck or something and yeah, OK, I'm not going to pay the two mana for this. Fine</v>
+
+00:16:34.930 --> 00:16:40.450
+<v Gavin Verhey>and withdrawal. You have a much better chance of everything on an even playing field, which is really really nice.</v>
+
+00:16:41.760 --> 00:16:45.700
+<v Gavin Verhey>There's a a lower gap between them so I wish I had another blue mana so I could play the switching.</v>
+
+00:16:45.710 --> 00:16:46.650
+<v Steve Sunu>Well, I mean you do</v>
+
+00:16:47.480 --> 00:16:48.450
+<v Steve Sunu>you have guilt glow.</v>
+
+00:16:48.520 --> 00:16:49.620
+<v Gavin Verhey>I do have Guild globe.</v>
+
+00:16:49.630 --> 00:16:50.490
+<v Steve Sunu>You could convert it.</v>
+
+00:16:50.550 --> 00:16:53.720
+<v Gavin Verhey>Yes, let us convert. Check this out now this is how it's.</v>
+
+00:16:53.730 --> 00:16:55.820
+<v Steve Sunu>Done. Careful, careful auto Tapper.</v>
+
+00:16:56.010 --> 00:16:59.310
+<v Gavin Verhey>Oh, whoops. Well, it's fine. It should.</v>
+
+00:16:59.320 --> 00:16:59.870
+<v Steve Sunu>Be worked out.</v>
+
+00:16:59.920 --> 00:17:01.130
+<v Gavin Verhey>Yeah, all worked out.</v>
+
+00:17:02.590 --> 00:17:08.190
+<v Blake Rasmussen>The other question I've seen in chat and this one I'll take. Well, Gavin concentrates.</v>
+
+00:17:08.200 --> 00:17:09.100
+<v Gavin Verhey>On the please go ahead.</v>
+
+00:17:09.150 --> 00:17:28.240
+<v Blake Rasmussen>Why no Arena codes in the Brawl deck? So this is really just a simple timing thing. When we were finalizing the contents of the Brawl deck, we were not sure exactly when Brawl would be on Arena. Since this is the first time Brawl is coming to Arena, it's the first time Steve making.</v>
+
+00:17:28.250 --> 00:17:32.340
+<v Steve Sunu>Face the Gavin Gavin's describes Very, very good.</v>
+
+00:17:32.530 --> 00:17:33.050
+<v Steve Sunu>Extremely.</v>
+
+00:17:33.060 --> 00:17:52.290
+<v Blake Rasmussen>Strong, This is the first time we've done a Brawl product. We weren't 100% sure that those things were going to line up and given that, we didn't want to risk putting a Brawl code in there and it wasn't ready on Arena or vice versa. So it was mostly a timing thing. It's definitely something we'll look at in the future.</v>
+
+00:17:52.300 --> 00:18:02.890
+<v Gavin Verhey>If we were new products again, we would think about that for sure. Exactly. It's cool to find those synergies where possible. I asked the same question about challenger decks a lot this year too. And that's another thing. If we do another set of Challenger decks, we definitely</v>
+
+00:18:02.980 --> 00:18:03.820
+<v Gavin Verhey>think about it, right?</v>
+
+00:18:03.870 --> 00:18:20.570
+<v Blake Rasmussen>Yep yeah, Arena is it is launching on the 26th of this month. So can we 20 September 26th but we've still been in beta and so there are a lot of things still getting worked out and a lot of things as far ahead as you guys work in creating products.</v>
+
+00:18:21.620 --> 00:18:28.210
+<v Blake Rasmussen>Arenas development time is is on a different scale and it doesn't always sync up to know exactly what's gonna.</v>
+
+00:18:28.220 --> 00:18:42.530
+<v Gavin Verhey>Happen, and it's not as simple as first of all, I'm no programmer being attacked. I'm not going to block, but just a lot of work to get this, to get this in here. Like the Arena team has worked so tirelessly to make sure that Brawl will be playable. No frog.</v>
+
+00:18:42.780 --> 00:18:43.590
+<v Steve Sunu>You got frog.</v>
+
+00:18:45.210 --> 00:18:47.140
+<v Gavin Verhey>Go there, go all my reading plans.</v>
+
+00:18:48.520 --> 00:18:51.430
+<v Gavin Verhey>This worked so tirelessly to make sure that</v>
+
+00:18:52.420 --> 00:19:02.700
+<v Gavin Verhey>that this here to get rolling and we knew it would be out eventually. We just didn't know exactly when. So, Yep. All right. What are we doing here, Froggy? What a what a blowout that is.</v>
+
+00:19:04.020 --> 00:19:09.230
+<v Blake Rasmussen>I'm gonna answer two other questions we got that are not Brawl related, but I wanna answer them because you asked them and why not?</v>
+
+00:19:09.440 --> 00:19:17.790
+<v Gavin Verhey>So my strategy, by the way, with some other entities in this brawl format, the decline is just always the client. Yeah, me and Steve played a great game where you had like a bajillion treasure token.</v>
+
+00:19:17.800 --> 00:19:32.690
+<v Steve Sunu>I did. I think it's something like 20 treasure tokens. I just kept drawing lands. But it was fun. It was a good time. You did end up winning that game. I think you were three to my like 20 or something like that, and you just ground me down. It was ridiculous.</v>
+
+00:19:35.770 --> 00:20:04.850
+<v Blake Rasmussen>OK, again on the codes things, how is it that question in chat, how is that planeswalker decks from three sets ago or on Arena that Brawl decks were too late? Because the Brawl format is different. It requires a different set of rules for the game, whereas the planeswalker decks were just additional cards. So it's again, it's a different time scale. We could easily say, yes, planeswalker deck cards will be on Arena because that's just a matter of putting the cards on Arena. But Brawl decks?</v>
+
+00:20:04.940 --> 00:20:08.960
+<v Blake Rasmussen>Again, that requires programming in the Brawl format, the.</v>
+
+00:20:08.970 --> 00:20:09.730
+<v Steve Sunu>Command zone.</v>
+
+00:20:09.740 --> 00:20:12.110
+<v Blake Rasmussen>The command zone, it's a different story</v>
+
+00:20:13.470 --> 00:20:14.620
+<v Blake Rasmussen>to do.</v>
+
+00:20:16.040 --> 00:20:31.690
+<v Blake Rasmussen>Let's see. OK, the other questions I got that I wanted to make sure to answer are the borderless and adventure frames in foil, non foil or both? They are in both, both. And then we have a specific question on Rankl. On Rankl you do the abilities in the order printed on the card.</v>
+
+00:20:31.700 --> 00:20:32.340
+<v Gavin Verhey>Very important.</v>
+
+00:20:32.350 --> 00:20:40.670
+<v Blake Rasmussen>Yes, depending on how many you pick, you get to pick 01/2 or three of the abilities, but you always do the ones you select in order.</v>
+
+00:20:40.720 --> 00:20:42.010
+<v Steve Sunu>Much like Cryptic Command.</v>
+
+00:20:42.200 --> 00:20:42.870
+<v Blake Rasmussen>Much like.</v>
+
+00:20:42.880 --> 00:20:47.010
+<v Steve Sunu>Two abilities you select, if they are different, happen in the order that they are listed on the card.</v>
+
+00:20:48.770 --> 00:20:49.500
+<v Gavin Verhey>Ohh yeah this is 1.</v>
+
+00:20:49.510 --> 00:20:50.510
+<v Steve Sunu>Of the ohh this guy.</v>
+
+00:20:50.520 --> 00:20:51.310
+<v Gavin Verhey>Yeah.</v>
+
+00:20:51.350 --> 00:20:54.030
+<v Steve Sunu>Ohh help. Say hello to a sentient treasure.</v>
+
+00:20:54.040 --> 00:21:05.340
+<v Gavin Verhey>Token. Oh no. Now here's the thing. I do have this Conclave tribunal to take care of it, which is nice. Although I kind of wanted to use that to get rid of this frogify on my Layla. So I think next turn I'm just going Kaya's Wrath. Yeah, and.</v>
+
+00:21:05.390 --> 00:21:06.680
+<v Steve Sunu>Get rid of them.</v>
+
+00:21:06.730 --> 00:21:10.920
+<v Gavin Verhey>And yeah, stop that. Stem this bleeding right here from this treasure token.</v>
+
+00:21:12.410 --> 00:21:16.820
+<v Blake Rasmussen>OK, everyone asking about two to one wild cards in Historic.</v>
+
+00:21:17.540 --> 00:21:35.180
+<v Blake Rasmussen>We're not talking about that on this stream. I don't have any new information for anyone. I know you're all going to keep asking the question. We're all very aware of the feedback on that and we're very aware that people are not happy about it. So the feedback has been heard. We don't have an answer for you on this stream today.</v>
+
+00:21:35.840 --> 00:21:36.980
+<v Blake Rasmussen>OK, cool.</v>
+
+00:21:37.730 --> 00:21:42.360
+<v Blake Rasmussen>Hopefully we can get other questions in the chat because you've got Gavin here and he knows all about Brawl.</v>
+
+00:21:42.630 --> 00:21:44.040
+<v Steve Sunu>And other stuff too.</v>
+
+00:21:44.190 --> 00:21:44.820
+<v Blake Rasmussen>And other stuff.</v>
+
+00:21:44.830 --> 00:21:46.350
+<v Steve Sunu>But yeah, there's a lot of things.</v>
+
+00:21:46.360 --> 00:21:47.600
+<v Gavin Verhey>Yeah, I said. Be careful.</v>
+
+00:21:47.610 --> 00:21:51.740
+<v Steve Sunu>You should ask. You should ask them general knowledge questions and see if he can answer them.</v>
+
+00:21:53.150 --> 00:21:54.320
+<v Blake Rasmussen>Ask him about food in.</v>
+
+00:21:54.330 --> 00:21:54.850
+<v Steve Sunu>Japan.</v>
+
+00:21:54.860 --> 00:22:03.360
+<v Gavin Verhey>Yeah, I I love trivia. This is awesome. We're gonna start being down this golden egg. Let's bring this thing. Bring me to life.</v>
+
+00:22:04.260 --> 00:22:08.500
+<v Gavin Verhey>Wake me up inside. Here we go. All right, so going to exile this.</v>
+
+00:22:08.540 --> 00:22:09.320
+<v Steve Sunu>Save me.</v>
+
+00:22:09.600 --> 00:22:10.150
+<v Gavin Verhey>Yeah,</v>
+
+00:22:11.150 --> 00:22:31.330
+<v Gavin Verhey>hey now, all right, we're attacking, so this is using this new adventure mechanic, so check out this little interface if you haven't seen it yet. The way these cards work, you saw them up on the screen earlier, is you can either cast them for just the normal 3 mana 2 flyer, whatever that right hand side is, or you can put them on an adventure. And when that happens, you pay this little cost up here in the tiny frame,</v>
+
+00:22:32.260 --> 00:22:38.860
+<v Gavin Verhey>this guy right here and then you get to do whatever this is. You exit out the card and you can just cast it as normal later on and you're.</v>
+
+00:22:38.870 --> 00:22:39.890
+<v Steve Sunu>Component just did the same.</v>
+
+00:22:39.900 --> 00:22:56.190
+<v Gavin Verhey>Thing component just did it's pretty cool little mechanic. We were looking for something to represent that kind of the fact that people went off on adventures all the time in these stories and well founded mechanic that does just that. You literally send your creatures off on little adventures, which is cool,</v>
+
+00:22:57.280 --> 00:22:58.060
+<v Gavin Verhey>all right?</v>
+
+00:22:58.190 --> 00:23:00.890
+<v Steve Sunu>I love that you're hand currently represents</v>
+
+00:23:01.670 --> 00:23:09.300
+<v Steve Sunu>four different zones, right? You've got you've got your main hand, you've got the Chemister's Insight, which is in your graveyard but can still be cast with</v>
+
+00:23:11.290 --> 00:23:20.400
+<v Steve Sunu>Shoot. What's the mechanic name? It can still be cast with Jumpstart. And then you've got the animating fairy on an adventure. And then you've got Elela in the command zone.</v>
+
+00:23:21.220 --> 00:23:30.130
+<v Gavin Verhey>Alright, crazy. I I, but you know, the great thing is to arena handles it so gracefully, like it doesn't even look like it's that wild to deal with. You know, it's fantastic.</v>
+
+00:23:30.180 --> 00:23:36.270
+<v Blake Rasmussen>OK. Now that we've gotten 2 to one thing out of everybody's system, we're actually getting some good questions for Gavin. Great.</v>
+
+00:23:36.580 --> 00:23:38.090
+<v Steve Sunu>Are they general knowledge questions?</v>
+
+00:23:38.100 --> 00:23:51.910
+<v Blake Rasmussen>No, they're not. Stop it, Steve Planeswalker. So, Gavin, did you talk? Did you guys ever discuss having a planes Walker be the face of any of the Brawl decks? Because planeswalkers can be your commander in Brawl.</v>
+
+00:23:52.000 --> 00:24:03.350
+<v Gavin Verhey>You know, it was something that we talked about earlier, early on, we knew it was an option. We thought for this, let's just go ahead and make 4 straightforward legendary creatures. Additionally, we wanted to make sure that</v>
+
+00:24:04.770 --> 00:24:32.480
+<v Gavin Verhey>these would all be cards would appeal to commander players as well, to make sure that these decks would not only be exciting for Brawl, but also for a commander. And I've seen a ton of excitement online, in fact, about a lot of these legendary cards for commander. And in Commander, you can't use a planeswalker Azure Commander. So to create better interplay between the two, we did that here. But in future broadcasts, I could see us going in different direction. Oh yeah, here we go. Elela untapped. Time to start casting things like scrabbling claws, making tokens.</v>
+
+00:24:32.850 --> 00:24:34.100
+<v Steve Sunu>Here we go, here we go. It's.</v>
+
+00:24:34.110 --> 00:24:34.500
+<v Gavin Verhey>Happening.</v>
+
+00:24:36.310 --> 00:24:39.660
+<v Gavin Verhey>Great question though, that's a really great insight to point out.</v>
+
+00:24:40.250 --> 00:24:45.630
+<v Blake Rasmussen>Another question, does the game show commander tax in any way? It does. You can't see it now because Gavin's.</v>
+
+00:24:45.640 --> 00:24:47.700
+<v Steve Sunu>Commander, you can't see it on his opponents.</v>
+
+00:24:47.710 --> 00:24:48.740
+<v Blake Rasmussen>Commander though, I believe.</v>
+
+00:24:48.910 --> 00:24:51.240
+<v Gavin Verhey>Right. And you can.</v>
+
+00:24:51.250 --> 00:24:55.040
+<v Steve Sunu>See it says 3 up top. It's difficult to see on the.</v>
+
+00:24:55.050 --> 00:25:04.060
+<v Blake Rasmussen>Stream. It's easier when Gavin's commander is in the command, so we'll point it out later. But basically, yes, you see what it would actually cost to cast it. So you do see the commander.</v>
+
+00:25:04.070 --> 00:25:06.080
+<v Steve Sunu>Text. When you mouse over it, it shows the real.</v>
+
+00:25:06.340 --> 00:25:22.970
+<v Blake Rasmussen>Yep. So we also had another question about adventures being difficult to keep track of in real life. Umm, there is an answer for that. Sean, do you have access to the tokens file by any chance? If not, the answer is OK, I can get access OK.</v>
+
+00:25:22.980 --> 00:25:24.300
+<v Steve Sunu>We're going to.</v>
+
+00:25:24.340 --> 00:25:35.970
+<v Gavin Verhey>I'll tell a little story which is in we're designing an R&amp;D. We had the same exact question of like, OK, how are people going to know what are your features are on adventure? What's actually exiled? Because if you just exile on Venture card, normally if I</v>
+
+00:25:36.220 --> 00:25:45.380
+<v Gavin Verhey>get out of your graveyard with the scrabbling clause, for example, you can't recast it. It's not on an adventure. Yeah, and we actually made a little Adventure Zone token card that you can use for this exact purpose.</v>
+
+00:25:45.390 --> 00:25:58.390
+<v Blake Rasmussen>Which is what our producer Sean is looking to see if he can pull up. So if he can find it, we'll put it up. But yes, basically we are creating. We have created a token that will be in the set and it will show the creature as being on an adventure.</v>
+
+00:25:58.650 --> 00:26:00.560
+<v Steve Sunu>A new zone for adventures, if you will.</v>
+
+00:26:00.650 --> 00:26:05.070
+<v Gavin Verhey>Oh no, So much depth is about to happen right now. Everybody, goodbye.</v>
+
+00:26:05.080 --> 00:26:05.810
+<v Steve Sunu>Creatures, you're</v>
+
+00:26:06.230 --> 00:26:10.510
+<v Steve Sunu>and the massacre. Yeah, 11 massacre, please.</v>
+
+00:26:11.520 --> 00:26:13.760
+<v Gavin Verhey>Resolve all is the button I will now choose.</v>
+
+00:26:14.870 --> 00:26:17.580
+<v Steve Sunu>Leaving only the massacre girl I believe.</v>
+
+00:26:17.650 --> 00:26:22.600
+<v Blake Rasmussen>Yeah, and I'm gonna wait on other questions until Sean pulls up the adventure cause I know he found the image.</v>
+
+00:26:24.030 --> 00:26:35.480
+<v Blake Rasmussen>So there it is. There it is on an adventure. So that's a token that you'll be able to get in booster packs. Gavin, do you know? I assume yes, but you can get this in foil in the collector boosters as well.</v>
+
+00:26:35.690 --> 00:26:42.370
+<v Gavin Verhey>I think the answer to that is actually no, but I can't say that for sure. I can tell you that the hold on a second, I can say this.</v>
+
+00:26:43.110 --> 00:26:44.910
+<v Gavin Verhey>We've shown off the borderless</v>
+
+00:26:45.620 --> 00:26:54.350
+<v Gavin Verhey>planes walkers. Yes, yes. So the Garrick emblem does not show up in foil in the collector booster. OK, got it. OK. So I think it's only the actual tokens.</v>
+
+00:26:55.890 --> 00:26:56.600
+<v Blake Rasmussen>OK.</v>
+
+00:26:57.350 --> 00:26:58.030
+<v Gavin Verhey>Great question though.</v>
+
+00:26:59.860 --> 00:27:13.430
+<v Blake Rasmussen>Was there ever any discussion about putting multiple possible commanders in the Brawl deck? So we do that for the commander deck every year. Every year there are multiple. Obviously 99 is more space than 60, but was that ever discussed?</v>
+
+00:27:13.440 --> 00:27:28.830
+<v Gavin Verhey>We did talk about that, absolutely. One of the things about these decks is that there's fewer new cards in them, and also every card that's legal in these decks is legal in Standard. And so because of that, we wanted to be in the library with this</v>
+
+00:27:28.960 --> 00:27:31.860
+<v Gavin Verhey>because we want to be conscientious of.</v>
+
+00:27:32.030 --> 00:27:33.170
+<v Steve Sunu>You have to select the player.</v>
+
+00:27:33.180 --> 00:27:58.740
+<v Gavin Verhey>Select the player that's going around here. We wanted to be conscientious of how many cards we're adding in, and especially legendary creatures are often really strong build arounds. They have the potential to be very powerful. And so we decided to put those new cards in a different space instead. So yeah, we only put one per deck here, but we're able to really focus and hone it on that legendary creature as a result. So we did talk about it didn't end up going down that direction. OK.</v>
+
+00:27:59.870 --> 00:28:05.380
+<v Blake Rasmussen>If the Brawl decks are successful, could we see more of these in the future?</v>
+
+00:28:05.430 --> 00:28:12.320
+<v Gavin Verhey>Absolutely. This is, to me, this is all a big test. Let's see how when we're firing Brawl on all cylinders. Let's see.</v>
+
+00:28:12.330 --> 00:28:13.460
+<v Steve Sunu>How it all cylinders?</v>
+
+00:28:13.710 --> 00:28:26.910
+<v Gavin Verhey>We're firing it on brawl cylinders, Steve. Let's see how it does. And then, yeah, it's a huge success. Let's keep doing it. Let's go forward with it. Let's see, 345671 mana short playing this and Frog.</v>
+
+00:28:28.890 --> 00:28:34.700
+<v Gavin Verhey>Oh well, I will have to settle with them I think. Using this bloodsoaked altar in Frogify, which sounds pretty awesome.</v>
+
+00:28:37.160 --> 00:28:39.760
+<v Gavin Verhey>So I would love to absolutely love to see that happen.</v>
+
+00:28:43.400 --> 00:28:48.780
+<v Blake Rasmussen>Question from net antenna, when will you open a booster pack of L drain on stream?</v>
+
+00:28:48.820 --> 00:28:49.740
+<v Steve Sunu>Oh, that's a good question.</v>
+
+00:28:49.750 --> 00:29:01.240
+<v Blake Rasmussen>We're going to do it on September 19th, yeah, when the full set is nearly out. The full set is out on September 20th. So we have a stream on September 19th. We're kind of all bets are off.</v>
+
+00:29:01.250 --> 00:29:02.450
+<v Steve Sunu>You can talk about anything.</v>
+
+00:29:02.460 --> 00:29:08.470
+<v Blake Rasmussen>Don't miss it. We'll show some new cards possibly and we'll definitely open pack on stream. It's.</v>
+
+00:29:08.480 --> 00:29:11.230
+<v Steve Sunu>Going I like opening packs. It's one of my favorite things to do.</v>
+
+00:29:12.990 --> 00:29:21.560
+<v Blake Rasmussen>Gavin hello, will Brawl have a different band list for Paper and Magic the Gathering Arena like Standard does with best of 1 and best of three?</v>
+
+00:29:22.580 --> 00:29:39.210
+<v Gavin Verhey>Theoretically it's possible. Currently we hope we don't have to ban anything in Brawl, that would be our goal. Last time around we had a real unfortunate opening with Brawl where Baral which, come on, how is that even possible? How is it impossible that Barrel was the card that was the problem. Brawl with a name like that is just ridiculous. Anyway,</v>
+
+00:29:41.100 --> 00:29:49.860
+<v Gavin Verhey>yes it is possible, but our hope is of course we don't have to do have to ban anything. Yep in Brawl. So that's what I would like to believe is true and we'll kind of see how that how that goes.</v>
+
+00:29:52.050 --> 00:29:58.900
+<v Blake Rasmussen>Question from Daniel from Brazil 3. Can I use a Layla in a construct deck?</v>
+
+00:30:00.520 --> 00:30:01.910
+<v Gavin Verhey>I'm not going to stop you.</v>
+
+00:30:03.140 --> 00:30:04.720
+<v Blake Rasmussen>Yes, you can. You do you.</v>
+
+00:30:05.250 --> 00:30:15.080
+<v Gavin Verhey>If they mean constructed like standard, absolutely. All the cards and brawl are legal and standard, so you're more than welcome to go ahead and put them in those decks and play with them.</v>
+
+00:30:15.120 --> 00:30:18.880
+<v Blake Rasmussen>The thing is, Awala also works in a construct deck. So question.</v>
+
+00:30:18.890 --> 00:30:21.880
+<v Steve Sunu>Could you? Either way? Either way, it could be either one. We have no way of knowing.</v>
+
+00:30:22.910 --> 00:30:24.630
+<v Blake Rasmussen>This from</v>
+
+00:30:26.330 --> 00:30:27.950
+<v Blake Rasmussen>Michael Lord.</v>
+
+00:30:30.030 --> 00:30:30.800
+<v Blake Rasmussen>Oops. Where to go?</v>
+
+00:30:33.750 --> 00:30:40.880
+<v Blake Rasmussen>The Brawl decks feel kind of like planeswalker decks. Is that a reasonable comparison? And that's meant to be a positive comparison.</v>
+
+00:30:41.210 --> 00:31:01.510
+<v Gavin Verhey>Well, I mean, they are meant to be kind of introductory to the format, so they're similar in that regard. You can pick one up played off the shelf and be able to modify it with your own stuff. But I would say these are substantially stronger than a planeswalker deck. While they're both meant to enter you into the format, Brawl decks are full of rares and there's even some dual lands running around in there and all kinds of stuff. So</v>
+
+00:31:03.350 --> 00:31:12.040
+<v Gavin Verhey>some of that, yes, there's some similarities. But if you look at this board state that we have right now, this is not a board state I would expect to show up in a planes Walker deck for.</v>
+
+00:31:12.050 --> 00:31:14.380
+<v Steve Sunu>Example, the complexity level is quite a bit higher.</v>
+
+00:31:14.430 --> 00:31:15.080
+<v Gavin Verhey>Right say.</v>
+
+00:31:15.130 --> 00:31:25.850
+<v Blake Rasmussen>Right, Zul asks. Did a what's the employee bake those cookies for yesterday's stream? Or did you hire a Baker? Model cost employee. Yeah,</v>
+
+00:31:26.560 --> 00:31:27.760
+<v Blake Rasmussen>we do our own cooking here.</v>
+
+00:31:32.140 --> 00:31:35.170
+<v Steve Sunu>You're not doing too well here man. I feel like I'm doing great. How?</v>
+
+00:31:35.180 --> 00:31:37.330
+<v Blake Rasmussen>Difficult is it to answer questions while playing?</v>
+
+00:31:37.480 --> 00:31:40.150
+<v Steve Sunu>Difficult. Very, very, extremely, very differently difficult.</v>
+
+00:31:41.080 --> 00:31:44.450
+<v Blake Rasmussen>I'm, I'm honestly, I'm barely paying attention to what Gavin's doing on.</v>
+
+00:31:44.460 --> 00:31:50.080
+<v Steve Sunu>Stream. I remember asking Nate Price that same question when he used to do the Arena streams and he was like, yeah, it's real hard.</v>
+
+00:31:51.050 --> 00:31:51.430
+<v Blake Rasmussen>2.</v>
+
+00:31:52.800 --> 00:32:00.260
+<v Gavin Verhey>You know, people always watch streamers and think like, oh wow, they made a mistake or whatever, but it's like I'm trying to be entertaining and talk at the same time and answer all these questions.</v>
+
+00:32:00.330 --> 00:32:01.440
+<v Blake Rasmussen>Entertain as Kevin.</v>
+
+00:32:01.990 --> 00:32:03.340
+<v Gavin Verhey>Dance Gavin Dance.</v>
+
+00:32:04.780 --> 00:32:14.650
+<v Blake Rasmussen>That Zachary asks. Smothering Tithe is a card that seems better in a four player role game. Do you design these decks or on one V1 games or 4 player?</v>
+
+00:32:14.970 --> 00:32:34.360
+<v Gavin Verhey>These decks are mostly designed for multiplayer. We didn't make a few tweaks actually to the decks to account for the being one-on-one on Brawl. We took a few cards that only referenced multiple opponents out of the decks, for example. So we think Brawl in general is at its best with four players. But we wanted to make sure that Arena still have this awesome one-on-one experience, so we made a few tweaks to it.</v>
+
+00:32:34.900 --> 00:32:35.880
+<v Gavin Verhey>But yeah, in general</v>
+
+00:32:36.860 --> 00:32:40.010
+<v Gavin Verhey>I recommend playing multiplayer and some other types as you can see here still.</v>
+
+00:32:40.020 --> 00:32:41.870
+<v Steve Sunu>Totally fine. Yeah, still doing pretty well.</v>
+
+00:32:41.880 --> 00:32:43.930
+<v Gavin Verhey>It's been doing just fine I would say.</v>
+
+00:32:45.090 --> 00:32:47.880
+<v Blake Rasmussen>Is Brawl ranked? No, it is not.</v>
+
+00:32:48.370 --> 00:33:07.660
+<v Steve Sunu>This is a special event called the El Drain Courtside Brawl. You can access it I believe from the front screen of Arena. So as soon as you log in there should be a little box that says Eldren Courtside Brawl. Click on it, you can enter. No entry fee and you just play the preconstructed decks. Have some fun, earn some 4 rows of some uncommons coming up for Throne of All.</v>
+
+00:33:07.670 --> 00:33:10.890
+<v Gavin Verhey>Right, all right, everyone, no guts, no glory going down into two.</v>
+
+00:33:11.660 --> 00:33:13.540
+<v Steve Sunu>Ohh boy. Ohh boy.</v>
+
+00:33:16.220 --> 00:33:19.770
+<v Blake Rasmussen>I mean so far has life links, I don't feel all that.</v>
+
+00:33:19.840 --> 00:33:20.730
+<v Gavin Verhey>Yeah, so I.</v>
+
+00:33:20.770 --> 00:33:23.030
+<v Steve Sunu>Well, they could get rid of Safari. It is.</v>
+
+00:33:23.040 --> 00:33:24.570
+<v Gavin Verhey>Possible I'm dead 2 removal spell</v>
+
+00:33:25.700 --> 00:33:26.390
+<v Gavin Verhey>but.</v>
+
+00:33:26.860 --> 00:33:28.070
+<v Steve Sunu>Because Massacre Girl.</v>
+
+00:33:29.580 --> 00:33:38.890
+<v Gavin Verhey>But hey, well, I'd also just because that would be pretty bad for me. But hey, it's been a fun back and forth. If they don't have a rule spell, though, I feel really, really good here</v>
+
+00:33:39.630 --> 00:33:42.690
+<v Gavin Verhey>all right, this is what all comes down to can they remove Safara we've.</v>
+
+00:33:42.700 --> 00:33:43.460
+<v Steve Sunu>Kind of got.</v>
+
+00:33:43.470 --> 00:33:43.730
+<v Gavin Verhey>A little.</v>
+
+00:33:43.740 --> 00:33:46.500
+<v Steve Sunu>Bit maybe you get back into it, we'll find out.</v>
+
+00:33:46.790 --> 00:34:09.840
+<v Blake Rasmussen>While we're waiting for that, let's Brawl MTG grade name question Brawl dex play great. Any updated one? We'll be able to play her own decks in Brawl? September 26th question. So we're actually going to have a State of the game on September 19th that is going to talk about when you can play Brawl outside this event.</v>
+
+00:34:10.000 --> 00:34:11.410
+<v Steve Sunu>I'm also very excited for that.</v>
+
+00:34:11.480 --> 00:34:11.890
+<v Blake Rasmussen>Yep.</v>
+
+00:34:12.440 --> 00:34:14.530
+<v Gavin Verhey>Ohh Kayas wrath. Interesting.</v>
+
+00:34:14.660 --> 00:34:17.650
+<v Steve Sunu>Your stuff was indestructible though, except for Safari.</v>
+
+00:34:18.890 --> 00:34:20.700
+<v Steve Sunu>Ohh no I'll take it. Oh no.</v>
+
+00:34:22.670 --> 00:34:23.680
+<v Gavin Verhey>Thanks Safara.</v>
+
+00:34:26.570 --> 00:34:33.020
+<v Gavin Verhey>And there's a Layla back back at it again. Guess who's back Smothering type back again. That's smothering. Tithe just provided them with so much mana.</v>
+
+00:34:33.030 --> 00:34:33.740
+<v Steve Sunu>Doing work.</v>
+
+00:34:33.790 --> 00:34:35.760
+<v Gavin Verhey>So they're out of cards, though, that's the good news.</v>
+
+00:34:36.980 --> 00:34:38.390
+<v Steve Sunu>And you can Chemister's insight.</v>
+
+00:34:38.400 --> 00:34:42.570
+<v Gavin Verhey>Here, chemistries insight. I'm definitely not active, Blood soaked alter, I'll tell you.</v>
+
+00:34:42.580 --> 00:34:45.040
+<v Steve Sunu>The thing that seems bad? Don't do that.</v>
+
+00:34:45.050 --> 00:34:56.250
+<v Gavin Verhey>3456 I'm going to cast this Alela, though. I think that's what I want to do. Again, the big difference between commander and Singleton is you always have this commander. So it says vigilance, right? So I'm just going to serve in with both these.</v>
+
+00:34:58.620 --> 00:35:05.190
+<v Blake Rasmussen>To, to, to to. Let's see. Question. All of the cards in the Brawl Creep precon are available in draft boosters, correct?</v>
+
+00:35:05.260 --> 00:35:06.170
+<v Steve Sunu>No.</v>
+
+00:35:06.370 --> 00:35:25.490
+<v Blake Rasmussen>There's not. That is not accurate. So many of the cards in the Brawl pre cons are available in the draft boosters, but the Brawl specific cards are, and those are cards that are numbered above anything numbered 303 or higher.</v>
+
+00:35:25.560 --> 00:35:27.470
+<v Steve Sunu>Missed some points of damage there, did you?</v>
+
+00:35:27.520 --> 00:35:28.040
+<v Blake Rasmussen>Anything</v>
+
+00:35:28.110 --> 00:35:32.450
+<v Blake Rasmussen>#265 or higher is not found.</v>
+
+00:35:34.780 --> 00:35:36.150
+<v Steve Sunu>That is, not necessarily.</v>
+
+00:35:36.160 --> 00:35:51.440
+<v Blake Rasmussen>Found. Not necessarily found in the draft booster if it is a brawl only card. So the commanders, things like Arcane Signet, Command Tower are brawl specific things. Those can be found in the Collector Booster and in the Brawl product, but not in the draft.</v>
+
+00:35:51.450 --> 00:36:00.620
+<v Gavin Verhey>Booster right, right. And you there's twenty of those cards in total yes, for reference and I just missed casually missed 2 damage on the last turn. For everyone watching, yes, I know that happens.</v>
+
+00:36:00.630 --> 00:36:03.780
+<v Steve Sunu>So they're twenty of those cards total. Are those evenly split?</v>
+
+00:36:04.110 --> 00:36:07.540
+<v Gavin Verhey>They're even split command towers and all of the decks.</v>
+
+00:36:07.890 --> 00:36:09.310
+<v Steve Sunu>Arcane Signet I believe is also.</v>
+
+00:36:09.320 --> 00:36:16.880
+<v Gavin Verhey>An Arcane signets and all the decks, and then the others. There's two or four cards that are in 2 decks apiece. Got it. So.</v>
+
+00:36:17.430 --> 00:36:20.330
+<v Blake Rasmussen>Gavin, are you worried about Shelaine and Commander?</v>
+
+00:36:22.420 --> 00:36:27.460
+<v Gavin Verhey>I think it will be a strong commander. I'm not too worried about it being too powerful or anything like that,</v>
+
+00:36:28.760 --> 00:36:30.440
+<v Gavin Verhey>but I think it will definitely be a strong commander.</v>
+
+00:36:30.490 --> 00:36:31.090
+<v Blake Rasmussen>Yeah.</v>
+
+00:36:31.790 --> 00:36:40.440
+<v Gavin Verhey>There's a lot of really powerful commanders out there, so we'll see, but I'm not too concerned about that at the moment. How the tides have turned out. Now we're tied 4 up.</v>
+
+00:36:40.450 --> 00:36:41.030
+<v Steve Sunu>Oh boy.</v>
+
+00:36:41.650 --> 00:36:46.300
+<v Gavin Verhey>And I think it's time for a Layla to come back out once more upon the breach.</v>
+
+00:36:47.330 --> 00:36:48.580
+<v Steve Sunu>That's a lot of manna.</v>
+
+00:36:48.710 --> 00:36:49.080
+<v Gavin Verhey>Yep,</v>
+
+00:36:50.160 --> 00:37:00.680
+<v Gavin Verhey>and these Layla mirror matches on the Chelan mirror matches too can get pretty grindy. So you will get up these points, you've got 10 mana and now it all kind of comes down to what they can do on this.</v>
+
+00:37:00.690 --> 00:37:02.410
+<v Steve Sunu>What is your opponent have?</v>
+
+00:37:02.560 --> 00:37:05.930
+<v Gavin Verhey>They have an emerging zone, so I got to be careful about that. They can play things at instant speed.</v>
+
+00:37:07.650 --> 00:37:10.220
+<v Blake Rasmussen>Gavin, what happens to an?</v>
+
+00:37:10.230 --> 00:37:15.060
+<v Gavin Verhey>Adventuring. Sorry, really excited won that game you all thought I was over for.</v>
+
+00:37:15.140 --> 00:37:15.760
+<v Steve Sunu>I thought it was.</v>
+
+00:37:15.770 --> 00:37:20.420
+<v Gavin Verhey>Over. I missed a bunch of damage. It doesn't matter. Still good enough to win. How much time do we have?</v>
+
+00:37:20.430 --> 00:37:21.900
+<v Blake Rasmussen>We have 23.</v>
+
+00:37:21.910 --> 00:37:25.980
+<v Gavin Verhey>Minutes I'm going to switch to the Knights deck because it tends to be a little on the faster side.</v>
+
+00:37:26.850 --> 00:37:33.080
+<v Blake Rasmussen>What happens to an adventure card if the instant or sorcery part is countered? Does it go to the graveyard or exile?</v>
+
+00:37:33.750 --> 00:37:35.730
+<v Gavin Verhey>It goes to the graveyard I believe.</v>
+
+00:37:35.740 --> 00:37:36.740
+<v Blake Rasmussen>Yes, correct answer.</v>
+
+00:37:36.930 --> 00:37:48.720
+<v Blake Rasmussen>Cool. Good job getting you passed the test. Yeah, the putting it in exile on the little adventure thing is part of the resolution of the adventure spell.</v>
+
+00:37:49.080 --> 00:37:49.870
+<v Gavin Verhey>Right, right.</v>
+
+00:37:53.410 --> 00:37:57.390
+<v Gavin Verhey>I mean, it's basically like when you put it on the stack, it's like any other thing that you're casting for the most part.</v>
+
+00:37:58.420 --> 00:38:06.530
+<v Gavin Verhey>So you can talk a little bit about the design of these decks while we the next game here. So it was really cool. It was really cool thing actually, where</v>
+
+00:38:07.190 --> 00:38:37.300
+<v Gavin Verhey>we actually worked with some outside designers to help create the Brawl deck. So I was the architect on it and then Melissa was the lead designer, but then she worked with four people from outside Wizards to help create these decks. Henry Davis, Stephanie Shebel, Emma Handy, and Jeremy Geist from the great Designer Search 3, all people who have a name somewhere in the Magic community. And it was really a way to help get community involvement in on these decks. That was really, really, really cool. And so we brought them in and did some great work and every deck kind of feels a little bit like it's</v>
+
+00:38:38.310 --> 00:38:47.790
+<v Gavin Verhey>the person who built it, which is really, really fun. So every deck has its own personality, and I really appreciate that. I wrote an article this week. You can go check more out on Daily MTG,</v>
+
+00:38:48.680 --> 00:38:56.250
+<v Gavin Verhey>but now let's hop in back into this here. We're gonna go for the Knights chart. So I've actually I've heard of some notes online about people saying they can't win with the night's charge deck. So.</v>
+
+00:38:56.290 --> 00:38:57.870
+<v Steve Sunu>Let's see if we can dispel that.</v>
+
+00:38:57.880 --> 00:38:59.010
+<v Blake Rasmussen>Myth. Wrong Gavin.</v>
+
+00:38:59.020 --> 00:39:18.800
+<v Gavin Verhey>I've rattled off a bunch of wins with this stack. You know, to me, I think the key is you're playing a longer game aggressive deck and playing your commander is incredibly important. So you really want to make sure like if you have an opening hand with three or four lanes, like that's OK, you need those lands in the long game. You're not a traditional aggro deck. This hand is definitely getting any white manna and only have 2 lands.</v>
+
+00:39:18.880 --> 00:39:22.550
+<v Steve Sunu>But you can play Colossus Hammer, Colossal Hammer on turn 1, Gavin.</v>
+
+00:39:22.600 --> 00:39:24.650
+<v Gavin Verhey>Now this is the handle. Keep looking. We have 4 Lans.</v>
+
+00:39:24.660 --> 00:39:26.930
+<v Steve Sunu>Love that night of the Appian Legion on turn one too.</v>
+
+00:39:26.940 --> 00:39:31.430
+<v Gavin Verhey>Yeah, this is a really strong play, this card. Order of Midnight is incredibly powerful as well.</v>
+
+00:39:33.380 --> 00:39:35.020
+<v Gavin Verhey>Who is here?</v>
+
+00:39:35.260 --> 00:39:36.750
+<v Steve Sunu>Look at all these nights.</v>
+
+00:39:37.040 --> 00:39:37.970
+<v Gavin Verhey>Must be Knights.</v>
+
+00:39:38.260 --> 00:39:39.210
+<v Steve Sunu>Say good nights.</v>
+
+00:39:39.220 --> 00:39:40.430
+<v Blake Rasmussen>Oh boy, there's two of you,</v>
+
+00:39:41.640 --> 00:39:44.690
+<v Blake Rasmussen>Gavin. Will the Brawl commanders have that frame in paper?</v>
+
+00:39:46.650 --> 00:39:48.180
+<v Blake Rasmussen>The frame? The arena frame.</v>
+
+00:39:48.250 --> 00:39:52.380
+<v Gavin Verhey>It will not have, it will not be glowing, I'll tell you that much.</v>
+
+00:39:52.770 --> 00:39:54.340
+<v Steve Sunu>But it's the regular legend actually.</v>
+
+00:39:54.350 --> 00:39:55.560
+<v Gavin Verhey>You're legendary frame, yeah.</v>
+
+00:39:55.570 --> 00:40:00.680
+<v Steve Sunu>We can. We might be able to show that on camera later because we've got the deck right there.</v>
+
+00:40:00.690 --> 00:40:07.960
+<v Gavin Verhey>We've got a moment here. I'll crack this open and I'll show you all kind of what's all looks like. I'm going to quickly try and dispatch my opponent here.</v>
+
+00:40:09.480 --> 00:40:10.300
+<v Blake Rasmussen>Do</v>
+
+00:40:11.110 --> 00:40:21.060
+<v Blake Rasmussen>can we have an option in the arena store to buy the brawl precon decks for gold or gems? I'm not entirely clear on arenas plans.</v>
+
+00:40:21.070 --> 00:40:23.900
+<v Steve Sunu>Yeah, we don't actually work on the arena team.</v>
+
+00:40:23.990 --> 00:40:25.000
+<v Blake Rasmussen>Sometimes.</v>
+
+00:40:25.010 --> 00:40:26.700
+<v Steve Sunu>Sometimes. Sometimes they tell us stuff.</v>
+
+00:40:26.710 --> 00:40:31.500
+<v Blake Rasmussen>But I would ask that question of the MTG Arena Twitter account.</v>
+
+00:40:31.890 --> 00:40:32.740
+<v Steve Sunu>MTG Arena.</v>
+
+00:40:32.830 --> 00:40:39.880
+<v Blake Rasmussen>Or in the Arena beta forums, they should be able to answer that question there.</v>
+
+00:40:40.900 --> 00:40:47.630
+<v Blake Rasmussen>Or wait for these state of the game on the 19th because I'm honestly not 100.</v>
+
+00:40:48.140 --> 00:40:49.470
+<v Steve Sunu>I think the answer is yes.</v>
+
+00:40:49.530 --> 00:40:58.290
+<v Blake Rasmussen>But I'm not 100% sure on that, so don't quote me and we'll find out. We'll find out together. I may go ask someone after the stream.</v>
+
+00:41:00.230 --> 00:41:03.860
+<v Blake Rasmussen>Are the Brawl precon exclusive cards legal in Standard Gavin?</v>
+
+00:41:03.910 --> 00:41:10.400
+<v Gavin Verhey>Yes, they absolutely are. So if you think you cracked it, go ahead and play these guys. They're all standard legal cards.</v>
+
+00:41:11.960 --> 00:41:26.150
+<v Blake Rasmussen>OK, this one's asking about the future, so let's change it into a hypothetical. Laura Wise if you made more Brawl decks, would they always be on the plains of Standard? Or would you take liberties like what the commander decks the feature cards from all of Magic Explore?</v>
+
+00:41:26.490 --> 00:41:41.080
+<v Gavin Verhey>I think the entirely possible we could do either, right? If we wanted to feature stuff from other planes, we could get that in there. Brawl is standard legal, so of course the majority of your decks would still be Brawl standard focus cards. But yeah, there's no reason why we couldn't do that here, OK?</v>
+
+00:41:42.080 --> 00:41:48.650
+<v Gavin Verhey>I feel so embarrassed. I just threw away a creature last turns. It blew my land first. It's been nothing but nothing but a disaster.</v>
+
+00:41:48.740 --> 00:41:50.530
+<v Blake Rasmussen>It's answering questions and talking.</v>
+
+00:41:50.540 --> 00:41:52.050
+<v Steve Sunu>Yeah, it's tough. It's difficult.</v>
+
+00:41:52.060 --> 00:41:56.010
+<v Gavin Verhey>But if I still don't feel very validated about winning with the night, having trouble.</v>
+
+00:41:56.020 --> 00:41:58.430
+<v Steve Sunu>With evolution. Sage.</v>
+
+00:41:58.480 --> 00:42:03.790
+<v Blake Rasmussen>Does the gingerbread lady in the trailer have a name? Not officially.</v>
+
+00:42:03.830 --> 00:42:11.960
+<v Steve Sunu>But I know that I know that the MTG Arena account is actually soliciting possible names for that character. There you go. So tweet MTGO</v>
+
+00:42:12.050 --> 00:42:14.000
+<v Steve Sunu>China. Look for the thread, it's there.</v>
+
+00:42:15.680 --> 00:42:17.350
+<v Gavin Verhey>Hey everyone, next turn might be.</v>
+
+00:42:17.360 --> 00:42:17.990
+<v Blake Rasmussen>Amazing.</v>
+
+00:42:22.510 --> 00:42:23.360
+<v Blake Rasmussen>Let's see.</v>
+
+00:42:24.900 --> 00:42:27.610
+<v Gavin Verhey>OK, if I had to do this, I'm going to feel like a genius.</v>
+
+00:42:27.780 --> 00:42:28.170
+<v Blake Rasmussen>If I.</v>
+
+00:42:28.180 --> 00:42:29.340
+<v Gavin Verhey>Place Sergin next.</v>
+
+00:42:29.350 --> 00:42:31.880
+<v Steve Sunu>Turn and then get to equip the loss for hammer.</v>
+
+00:42:32.320 --> 00:42:33.430
+<v Gavin Verhey>Oh well, I think it's going to happen.</v>
+
+00:42:33.480 --> 00:42:34.230
+<v Steve Sunu>Oh boy.</v>
+
+00:42:34.860 --> 00:42:39.710
+<v Gavin Verhey>Except this is non token creature though right? So I think I think I get to do this.</v>
+
+00:42:39.960 --> 00:42:40.770
+<v Steve Sunu>We'll find out.</v>
+
+00:42:40.820 --> 00:42:46.450
+<v Gavin Verhey>I think I get to put Colossus Hammer on order of midnight and crunch my opponent for 12 points of damage in the air.</v>
+
+00:42:46.520 --> 00:42:52.530
+<v Steve Sunu>We'll find out. Well, not in the air, because Colossus Hammer makes it a little more, makes it lose flying.</v>
+
+00:42:52.910 --> 00:42:54.810
+<v Gavin Verhey>I'll put on the ball, I guess, Yeah. So he has to</v>
+
+00:42:54.900 --> 00:42:58.890
+<v Gavin Verhey>leave it or they have to leave their creature untapped here. Well, that's.</v>
+
+00:42:58.900 --> 00:43:00.050
+<v Steve Sunu>You should still do it.</v>
+
+00:43:00.060 --> 00:43:02.900
+<v Gavin Verhey>Still owes me. Still happening. Yeah, don't get me wrong.</v>
+
+00:43:02.950 --> 00:43:06.580
+<v Steve Sunu>Colossal Colossal Hammer equipped for 0. Pretty darn good.</v>
+
+00:43:06.630 --> 00:43:10.760
+<v Gavin Verhey>I still feel good about this. Plus this is menace so that they're forced to block this as.</v>
+
+00:43:10.770 --> 00:43:11.420
+<v Steve Sunu>Well, yeah.</v>
+
+00:43:12.120 --> 00:43:13.690
+<v Gavin Verhey>Equip Night zero baby.</v>
+
+00:43:14.420 --> 00:43:16.930
+<v Steve Sunu>Belle of the Brawl wielding a colossus.</v>
+
+00:43:16.940 --> 00:43:21.490
+<v Gavin Verhey>Hammer in brawl nonetheless. Truly the most belle of the brawl I could imagine.</v>
+
+00:43:22.900 --> 00:43:23.860
+<v Steve Sunu>The most about.</v>
+
+00:43:25.930 --> 00:43:27.320
+<v Gavin Verhey>It's truly a tale as old as time.</v>
+
+00:43:28.190 --> 00:43:30.060
+<v Gavin Verhey>Here we go, drop this</v>
+
+00:43:31.400 --> 00:43:36.000
+<v Gavin Verhey>now. Tajic Legion's Edge. This is an importantly a card that is not actually in the.</v>
+
+00:43:36.320 --> 00:43:38.100
+<v Steve Sunu>In the paper brawl back in.</v>
+
+00:43:38.110 --> 00:43:39.330
+<v Gavin Verhey>The paper brawl decks, right?</v>
+
+00:43:39.380 --> 00:43:40.210
+<v Steve Sunu>Good to know.</v>
+
+00:43:40.460 --> 00:43:48.450
+<v Gavin Verhey>There's Tajik and Shivan Dragon are only in this version just because there are two other cards you had to remove and you can go find on a daily MTG what those are.</v>
+
+00:43:49.320 --> 00:43:52.400
+<v Blake Rasmussen>Gavin, what is the paper release date for the Brawl decks?</v>
+
+00:43:53.280 --> 00:43:59.970
+<v Gavin Verhey>They've releases on the same exact day the rest of Throne of Eldraine releases, so you can go into your store and pick them up right away, which is really.</v>
+
+00:43:59.980 --> 00:44:01.330
+<v Steve Sunu>Exciting October 4th,</v>
+
+00:44:01.750 --> 00:44:02.550
+<v Steve Sunu>10/4.</v>
+
+00:44:04.060 --> 00:44:04.550
+<v Gavin Verhey>Over and out.</v>
+
+00:44:06.180 --> 00:44:07.530
+<v Gavin Verhey>Yeah, baby. Nice get.</v>
+
+00:44:07.540 --> 00:44:07.990
+<v Steve Sunu>There.</v>
+
+00:44:08.530 --> 00:44:09.570
+<v Gavin Verhey>Throw away my one drop.</v>
+
+00:44:09.580 --> 00:44:13.790
+<v Steve Sunu>Still didn't matter. Colossal Colossus Hammer getting it done.</v>
+
+00:44:13.800 --> 00:44:16.050
+<v Gavin Verhey>Oh, that's awesome. Well, there's two pretty good games.</v>
+
+00:44:16.060 --> 00:44:20.090
+<v Steve Sunu>Here. Oh thanks, got me some XP. No problem, love it, we did it.</v>
+
+00:44:20.140 --> 00:44:26.620
+<v Blake Rasmussen>Gavin, what's the timeline on creating the Brawl product? Is the set proper pretty much done by the time you started making it?</v>
+
+00:44:28.250 --> 00:44:57.890
+<v Gavin Verhey>We actually worked in tandem. It was pretty cool. Melissa was both on the Throne of Eldrine team as well as on the Brawl deck team, which was really important. We wanted to choose her in part for that reason, because she could relay information between the two. So as things were happening on the main team, she could craft the Brawl decks around it and so on and so forth. Because the Brawl decks, actually all four of the decks take themes from the main set in some way. You've got the Jund sacrifice stack, which plays with food and a lot of the other sacrifice creatures going on there. You've got the Alela Artifacts</v>
+
+00:44:57.980 --> 00:44:58.930
+<v Gavin Verhey>enchantment stack, which</v>
+
+00:44:59.730 --> 00:45:27.360
+<v Gavin Verhey>has to do with the artifact enchantment sub theme running throughout all of this. You've got the knight stack, which, well, of course there's lots of nights in the set, all the different quarts of L Drain. And then you've got Tulane, who does a lot with adventures. There's many adventuring cards in that deck. It's really good with that kind of theme. So all four decks were kind of crafted out of some of the main Throne of Eldrine themes in the 1st place. So it was really great having Melissa be able to walk between the worlds of guiding, the Brawl deck design and the set design.</v>
+
+00:45:27.530 --> 00:45:29.980
+<v Steve Sunu>Now, Gavin, talk to me about how these decks</v>
+
+00:45:30.070 --> 00:45:36.710
+<v Steve Sunu>are named, because I personally am very disappointed that you didn't take the opportunity to do a pun with the knight stack. You know, like Knights to meet you.</v>
+
+00:45:37.240 --> 00:45:38.570
+<v Gavin Verhey>They don't let me name things anymore.</v>
+
+00:45:38.580 --> 00:45:40.550
+<v Steve Sunu>Steve summer nights they.</v>
+
+00:45:40.680 --> 00:45:41.280
+<v Gavin Verhey>I've named.</v>
+
+00:45:41.290 --> 00:45:43.350
+<v Blake Rasmussen>That's also why they don't let you name things either.</v>
+
+00:45:43.360 --> 00:45:50.330
+<v Steve Sunu>Steve I mean, look, look, they could. They never will with that attitude, Blake. I'm just saying, yeah, you got to try.</v>
+
+00:45:50.380 --> 00:45:57.670
+<v Gavin Verhey>I got to name Endless Atlas from C18. That was a card I named and there's a few cards aren't out yet that have named, but in general they don't let me name the cards.</v>
+
+00:45:58.740 --> 00:46:00.910
+<v Blake Rasmussen>Gavin technically could 1 take</v>
+
+00:46:00.980 --> 00:46:06.340
+<v Blake Rasmussen>he rolled back to a standard F&amp;M, but Command Tower and Arcane Signet would just do nothing.</v>
+
+00:46:06.350 --> 00:46:09.740
+<v Gavin Verhey>Absolutely. You can play those cards in your local F&amp;M.</v>
+
+00:46:11.070 --> 00:46:21.670
+<v Gavin Verhey>One of the other things about these decks is because they're all built around themes of L Drain, the idea was you could actually buy one, get a few Eldran boosters, and make some tweaks to have a fine standard. Now, it's not going to be</v>
+
+00:46:22.490 --> 00:46:38.720
+<v Gavin Verhey>top level tournament competitive, but it'll be enough to get you started down the path of having that deck right? Because all four of these themes are things that can work in Standard at some level. Like we think there'll be a strong night stack, will be a strong sacrifice stack and so on. So it kind of points you in the right direction. They're not.</v>
+
+00:46:39.420 --> 00:46:46.600
+<v Gavin Verhey>They're not challenger decks, they're not intended to be challenger decks, but they do give you a great starting point to hop into a standard tournament with, which is really cool.</v>
+
+00:46:46.640 --> 00:46:47.150
+<v Blake Rasmussen>OK.</v>
+
+00:46:47.440 --> 00:46:49.270
+<v Steve Sunu>We should she want to see what's in this.</v>
+
+00:46:49.280 --> 00:46:52.590
+<v Blake Rasmussen>Can we? Let's crack. Crack that, anyone?</v>
+
+00:46:52.660 --> 00:47:00.160
+<v Gavin Verhey>Tulane, my boy Tulane right here. So exciting. I love this. So this is what the Brawl packaging looks like. If you haven't seen it, we've got a tight up on this guy, right?</v>
+
+00:47:00.170 --> 00:47:01.630
+<v Steve Sunu>Let's go the single for the Brawl deck.</v>
+
+00:47:02.630 --> 00:47:27.830
+<v Gavin Verhey>Bring her on in. So here it is. Ooh, wild bounty. Check that out. On the back, it says some important words. Tulane's magical storytelling conveys secret wisdom to all who hear it. Gather an audience of creatures and get tons of value. Now we're talking from Chuy's abilities. Then send them forth to overwhelm your opponents. Really cool. So when you crack this thing open, let's see what we got. We're just going to be mean to this packaging.</v>
+
+00:47:29.250 --> 00:47:30.340
+<v Steve Sunu>Sorry, package.</v>
+
+00:47:30.390 --> 00:47:31.130
+<v Gavin Verhey>Because I want to get all.</v>
+
+00:47:31.140 --> 00:47:33.260
+<v Steve Sunu>This contained sweet, sweet cards inside of you.</v>
+
+00:47:33.310 --> 00:47:49.440
+<v Gavin Verhey>Right. So open it up. We've got a few things, including a brand new component none of you folks have really seen before. So we've got this insert and won't get into insert here right now, but it does talk about all the various Dacs and a bit of ethyl legendary creatures, which is really cool.</v>
+
+00:47:51.050 --> 00:47:52.460
+<v Gavin Verhey>But inside here.</v>
+
+00:47:52.550 --> 00:47:54.200
+<v Steve Sunu>Take this, put this down here.</v>
+
+00:47:54.320 --> 00:47:57.330
+<v Gavin Verhey>Yep, inside this little box we've got</v>
+
+00:48:00.970 --> 00:48:02.760
+<v Gavin Verhey>the foil card hanging out on front.</v>
+
+00:48:03.070 --> 00:48:05.420
+<v Steve Sunu>The commander, as it were, of the Brawl deck.</v>
+
+00:48:05.470 --> 00:48:26.300
+<v Gavin Verhey>This deck box and every one of these deck boxes has the face of its commander on it. So this is the shoe line special one, but everyone has its own specialty and then inside you get the sealed version of the DAC, which I won't open here, but they're all the cards are in there. But another really cool new component is this thing. You get a divider for your deck because that's</v>
+
+00:48:28.010 --> 00:48:30.000
+<v Gavin Verhey>deck divided. But</v>
+
+00:48:31.220 --> 00:48:45.150
+<v Gavin Verhey>this is this new thing called the life wheel. This is a new life tracker. It's pretty cool. It fits inside a deck box. So unlike dice, which don't really fit in deck box, a lot of the time, it can be a little unwieldy. This guy's here. So you can just turn it like this</v>
+
+00:48:45.850 --> 00:49:09.780
+<v Gavin Verhey>and it'll move your life up and down and it's double sided. So because I want to make sure it be good enough in commander, you can use it in both ways. It counts all the way from 1 to 40. So this is a method that can easily fit in a deck box that will count from 1 to 40 no matter what format you're playing. So you start here on the 20 or and then you can flip it right over and you're on the 21 and you can go all the way up to 40. So this is pretty cool.</v>
+
+00:49:11.070 --> 00:49:15.740
+<v Gavin Verhey>In an R&amp;D, we normally use D 20s to keep track of our life totals. We just have them lying around</v>
+
+00:49:16.430 --> 00:49:30.250
+<v Gavin Verhey>and I brought a bunch of these into the R&amp;D area and we just started using these instead and we've been having a blast with them. So much easier to carry around. They fit in your hand super well. You can hold them like this. You can use your thumb to adjust your life total up and down. Anyway, I'm stoked about these and hopefully you enjoy them too.</v>
+
+00:49:31.570 --> 00:49:36.840
+<v Blake Rasmussen>Gavin, it's you can. Can you show the size difference? Can that deck fit in their sleeved?</v>
+
+00:49:37.250 --> 00:49:56.860
+<v Gavin Verhey>Can this Dick fit in here sleeved? Well, so inside the answer is yes. Inside when you open it is this spacer, which looks like a white piece of cardboard because it is. So if you take that out at that sort of make sure the doesn't get damaged in transit or anything. But if you take that out, it will fit in here. So there's tons of extra space. If you see, there's tons of extra space lying around in.</v>
+
+00:49:56.870 --> 00:49:59.080
+<v Blake Rasmussen>Here, see you quadruple sleeve it. It might.</v>
+
+00:49:59.090 --> 00:50:02.200
+<v Gavin Verhey>Not right. I can't be any guarantees, but if you use normal sleeves</v>
+
+00:50:02.600 --> 00:50:04.390
+<v Gavin Verhey>you put them in here you can get it all fit in.</v>
+
+00:50:04.400 --> 00:50:07.670
+<v Steve Sunu>And when you put it, you can put this little divider in here, right? It looks like.</v>
+
+00:50:07.680 --> 00:50:10.010
+<v Gavin Verhey>Yeah, Rider. Then Shulan goes in.</v>
+
+00:50:10.020 --> 00:50:10.840
+<v Steve Sunu>There we got.</v>
+
+00:50:10.850 --> 00:50:12.430
+<v Gavin Verhey>This nice little life tracker.</v>
+
+00:50:12.440 --> 00:50:13.010
+<v Steve Sunu>There you go.</v>
+
+00:50:13.020 --> 00:50:15.870
+<v Gavin Verhey>Perfect, and you're already ready to go in Brawl.</v>
+
+00:50:15.980 --> 00:50:18.050
+<v Steve Sunu>Nice. Very cool, yeah.</v>
+
+00:50:18.280 --> 00:50:32.850
+<v Blake Rasmussen>We got a question earlier about when do more previews start. Funny you should ask. There is an article up on Daily MTG today that says where to find Throne of Eldraine previews, and that lists out all the dates and locations</v>
+
+00:50:32.940 --> 00:50:46.170
+<v Blake Rasmussen>for all the places that previews are going to be. So there's going to be some previews tomorrow on a French website, and then on Monday is when kind of the floodgates open and they're just all over the place.</v>
+
+00:50:46.280 --> 00:50:48.270
+<v Steve Sunu>When the clock strikes midnight, as it were.</v>
+
+00:50:48.500 --> 00:50:48.820
+<v Gavin Verhey>I'm so.</v>
+
+00:50:48.830 --> 00:50:51.870
+<v Blake Rasmussen>Excited. Probably a little, probably after that, but yeah.</v>
+
+00:50:52.000 --> 00:51:03.320
+<v Gavin Verhey>I mean, I have to say, we put so much work into this set. I've wanted to do this set for ages. Rose Waters wanted to do this set for ages. And as it all came together, seeing the art come in, which I know you all are already loving, seeing the cards</v>
+
+00:51:03.420 --> 00:51:11.640
+<v Gavin Verhey>come in, be on the build all these new products. To me like it feels like sometimes you enter a new phase, right? With many major media properties will enter different phases.</v>
+
+00:51:11.650 --> 00:51:13.960
+<v Steve Sunu>Oh yeah, like when you go from upkeep to draw.</v>
+
+00:51:14.050 --> 00:51:33.640
+<v Gavin Verhey>Yes, exactly like that, Steve. And to me, Throne of Eldrine feels like the next phase of Magic. I've got collector boosters, we've got the new brawl format, we've got all the new different showcase and extended art frames. Like everything is here. This is huge for Magic and I'm so excited about the new, new direction. Plus, I mean, I cannot say</v>
+
+00:51:33.710 --> 00:51:40.810
+<v Gavin Verhey>anything yet or Blake will strangle me, but the upcoming sets for next year are super cool too that we announced. So yeah, that will be.</v>
+
+00:51:40.850 --> 00:51:43.030
+<v Steve Sunu>We can say their names. Those were.</v>
+
+00:51:43.040 --> 00:51:46.210
+<v Gavin Verhey>Announced they're is beyond death Aquaria layer behemoths.</v>
+
+00:51:46.360 --> 00:51:47.070
+<v Steve Sunu>Zendikar.</v>
+
+00:51:47.080 --> 00:51:50.850
+<v Gavin Verhey>Rising, rising, Yeah. And of course we announced the three letter code.</v>
+
+00:51:50.900 --> 00:51:52.220
+<v Blake Rasmussen>Code. No, we have not.</v>
+
+00:51:52.300 --> 00:51:53.710
+<v Steve Sunu>Yet, but I will not yet.</v>
+
+00:51:53.720 --> 00:51:58.030
+<v Blake Rasmussen>I actually don't know what they are. Yeah, there was beyond def was pretty funny. I saw.</v>
+
+00:51:58.040 --> 00:52:03.730
+<v Gavin Verhey>Some would say it's not TBD. I'll tell you it's not DVD. We thought of that. I can tell you what it is, but.</v>
+
+00:52:03.800 --> 00:52:08.100
+<v Steve Sunu>Did we? Did I think it was fun. It was funny that that those were those were the initials.</v>
+
+00:52:08.110 --> 00:52:10.120
+<v Blake Rasmussen>Do you want to get to a couple questions people had?</v>
+
+00:52:10.190 --> 00:52:12.190
+<v Gavin Verhey>So I'm going to take a break from playing fire off more.</v>
+
+00:52:12.200 --> 00:52:18.980
+<v Blake Rasmussen>Questions Are the Brawl decks in addition to or instead of Planeswalker decks?</v>
+
+00:52:19.090 --> 00:52:33.640
+<v Gavin Verhey>We are still doing planeswalker decks this time around, so you can expect to have your two planeswalker decks in store. They're still great to learn with. We absolutely recommend learning with planeswalker decks. We've got all the good stuff inside, but I think For All Ducks are also a fantastic way to kind of hop into it, right?</v>
+
+00:52:33.810 --> 00:52:55.910
+<v Gavin Verhey>Magic is are very social game. And if you're able to sit at a table of four players and play Brawl with them, even if you're still kind of new in learning the ropes, they'll help walk you through that opening game. But yes, of course, planeswalker decks are still available. And as always, if you have a friend who wants to learn, go into your local store and ask for the welcome decks too. The little 30 card welcome decks. That's a great way to learn how to play Magic.</v>
+
+00:52:55.960 --> 00:53:03.750
+<v Blake Rasmussen>OK are you worried that brawl will be two planes Walker heavy since it will come to arena when Dominaria rotates but with</v>
+
+00:53:03.820 --> 00:53:05.420
+<v Blake Rasmussen>for the spark stain?</v>
+
+00:53:05.550 --> 00:53:20.140
+<v Gavin Verhey>I think they'll definitely be a lot of planes walkers there. But one of the cool parts about Brawl is you get to play with planeswalkers, Azure commanders. You can't do that in normal commander. You can do that in Brawl. And I look down the list and we started building some decks with the War of the Spark planes walkers.</v>
+
+00:53:21.330 --> 00:53:51.140
+<v Gavin Verhey>There's a lot of strong ones. Some of them don't quite make the cut. Some of them do, and I'll be interested to see how they arise. But I think there's a great little meta game there of in a four player game. Planeswalkers are a little weak to creatures. And so if you start putting more creatures in your deck or you start attacking or you ganging up on the planeswalker player, you can kind of take it down. I could see planeswalkers being very effective in the one-on-one arena format because you always have access to this planeswalker. But time will tell, I suppose. Build it up, try it, and you know you want to make</v>
+
+00:53:51.210 --> 00:53:55.370
+<v Gavin Verhey>that you're Mawu or your Jiang.</v>
+
+00:53:55.440 --> 00:53:56.090
+<v Steve Sunu>Yanggu.</v>
+
+00:53:56.220 --> 00:54:02.560
+<v Gavin Verhey>Jiang Yanggu Jengu, yahoo.com. That's awesome on build that deck right now. Yeah, that sounds like so much fun.</v>
+
+00:54:03.890 --> 00:54:20.120
+<v Blake Rasmussen>With let's see, with planeswalker decks, brawl decks, and the regular standard set, are there like 450 cards in total under the banner of Health Drain? It's less than. It's less than 400. I don't remember the exact highest collector number off the top of my head. I don't know if you.</v>
+
+00:54:20.130 --> 00:54:24.340
+<v Gavin Verhey>Do. But yes, I don't know the top end of the collector numbers as far as unique cards.</v>
+
+00:54:24.430 --> 00:54:25.460
+<v Blake Rasmussen>Unique cards is much lower.</v>
+
+00:54:25.470 --> 00:54:34.900
+<v Gavin Verhey>Unique cards is normal set size plus the 20 brawl cards plus the planes Walker dot cards. In a couple years out there, the buy box, but it's not that much larger than our normal set,</v>
+
+00:54:35.020 --> 00:54:51.170
+<v Gavin Verhey>right, because of all the variants. If you want to collect everything in the set, then it goes really, really, really high. And we actually came up with a new convention for collector numbers to make sure that we could go that high. So that's a little bit different. But if you're just looking about unique cards, it's not that much larger than a normal set.</v>
+
+00:54:51.230 --> 00:54:51.990
+<v Blake Rasmussen>Yeah, so.</v>
+
+00:54:52.000 --> 00:54:55.840
+<v Steve Sunu>In fact, it's actually just probably the number of Brawl cards that we added.</v>
+
+00:54:55.890 --> 00:55:04.380
+<v Blake Rasmussen>And if you look at the collector numbers on the bottom, if it's in the main set, it will say number out of 264, I think.</v>
+
+00:55:05.030 --> 00:55:08.330
+<v Blake Rasmussen>And if it's not in the main set, yeah, if we can zoom.</v>
+
+00:55:08.340 --> 00:55:08.650
+<v Gavin Verhey>In SO.</v>
+
+00:55:08.990 --> 00:55:11.380
+<v Blake Rasmussen>It's pretty small so we may or may not be able.</v>
+
+00:55:11.390 --> 00:55:14.210
+<v Gavin Verhey>To zoom in real tight on Chelan OR.</v>
+
+00:55:14.220 --> 00:55:21.090
+<v Steve Sunu>We can just add, or we can do that, or we could do the good solution that our technical director came up with rather than zooming in on a tiny.</v>
+
+00:55:21.100 --> 00:55:34.430
+<v Blake Rasmussen>Card when you can see in the bottom left 330, So if it is not in the main set and not a normal framed card, then it will have that number right there. It doesn't say out of anything, yeah.</v>
+
+00:55:34.480 --> 00:55:36.130
+<v Gavin Verhey>Because we were doing this thing for the while,</v>
+
+00:55:36.200 --> 00:55:53.740
+<v Gavin Verhey>for a while with the past few sets where it kind of lied to you, the planeswalker decks would be like card 290 out of 280 or something, which doesn't make a lot of sense. So given that we were adding in a bunch more variants here, we decided to just change the numbering system to something a little more conventional that didn't make sense.</v>
+
+00:55:55.100 --> 00:55:59.110
+<v Blake Rasmussen>Do we know what the Buy a Box promo is? We do. We do. We do.</v>
+
+00:55:59.200 --> 00:56:01.110
+<v Steve Sunu>We are aware. We know you don't.</v>
+
+00:56:01.120 --> 00:56:02.330
+<v Blake Rasmussen>Know public does not.</v>
+
+00:56:02.340 --> 00:56:04.140
+<v Steve Sunu>But we can't say that there is a big.</v>
+
+00:56:04.150 --> 00:56:05.430
+<v Blake Rasmussen>Box there is, a box there is.</v>
+
+00:56:05.480 --> 00:56:07.710
+<v Gavin Verhey>It's great, you'll need it as soon, and it's hilarious.</v>
+
+00:56:07.760 --> 00:56:10.830
+<v Blake Rasmussen>And Gavin, if you buy a box,</v>
+
+00:56:12.070 --> 00:56:19.720
+<v Blake Rasmussen>you get the buy a box promo. Well, supplies last. Yeah, well, supplies last. What can you also get while supplies?</v>
+
+00:56:19.730 --> 00:56:22.920
+<v Gavin Verhey>Last, well, this is super. We announced this yet? Are we announcing it right now?</v>
+
+00:56:22.930 --> 00:56:24.670
+<v Blake Rasmussen>I feel like maybe I don't.</v>
+
+00:56:24.680 --> 00:56:26.900
+<v Steve Sunu>Know well we're going to say we're going to say I'm.</v>
+
+00:56:26.910 --> 00:56:41.980
+<v Gavin Verhey>Super excited. Now this once again, we stress wall supplies last on this, but if you buy a booster box, you not only get the buy a box promo, but you also get a collector booster, which is super exciting. Like to me, like I said earlier, opening up that collector booster is just like</v>
+
+00:56:42.060 --> 00:56:58.280
+<v Gavin Verhey>all this amazing stuff in your hands. Like hearing it is one thing, but opening it up and seeing a bunch of alt art cards, a guaranteed foil rare, mythic rare, a borderless card. It is gorgeous pre-order box now because you'll get a bonus collector booster on top.</v>
+
+00:56:58.290 --> 00:57:12.060
+<v Steve Sunu>Now we should stress that this is preordering for buying a box at WPN stores only, correct WPN stores. So if you buy this on Amazon, you won't get a collector booster, you won't get the box promo. You have to order it through WPN store.</v>
+
+00:57:12.130 --> 00:57:23.670
+<v Gavin Verhey>Yeah. We really wanted to both support our stores. That's really important to us, as well as like the experience of getting that pack and cracking it and seeing it all right there along with your box is so powerful. So while supplies last, go and grab that.</v>
+
+00:57:23.740 --> 00:57:31.830
+<v Blake Rasmussen>Well, supplies last year and this is again. We're still doing the thing where you can preorder a box and pick it up at pre-release at your local game store.</v>
+
+00:57:31.880 --> 00:57:39.250
+<v Steve Sunu>So please call your local game stores, go visit your local game stores, play Brawl, and then ask about this program. Make sure that they have.</v>
+
+00:57:39.260 --> 00:57:42.210
+<v Blake Rasmussen>Some let's see, is the buy</v>
+
+00:57:42.320 --> 00:57:44.960
+<v Blake Rasmussen>Plex promo as busted as an access? I'm going to say no.</v>
+
+00:57:46.390 --> 00:57:50.220
+<v Gavin Verhey>I don't super cool. It's super cool. It's</v>
+
+00:57:50.920 --> 00:57:51.370
+<v Gavin Verhey>can I?</v>
+
+00:57:51.680 --> 00:57:54.310
+<v Steve Sunu>We're not going to say anything else about it. You're going to have to wait.</v>
+
+00:57:54.320 --> 00:57:56.300
+<v Blake Rasmussen>And we answered. We answered the question.</v>
+
+00:57:56.420 --> 00:57:57.250
+<v Gavin Verhey>Can I say this?</v>
+
+00:57:58.740 --> 00:57:59.470
+<v Steve Sunu>Ohh.</v>
+
+00:57:59.480 --> 00:58:00.520
+<v Gavin Verhey>No, no, OK.</v>
+
+00:58:00.530 --> 00:58:03.770
+<v Steve Sunu>All right, they might have heard me because they have really close to the mic.</v>
+
+00:58:03.780 --> 00:58:06.330
+<v Gavin Verhey>Was close to the microphone. See if this chat figure it out. I don't.</v>
+
+00:58:06.340 --> 00:58:18.070
+<v Blake Rasmussen>Know I don't know we'll see. Are the collector booster and draft booster buy a box promos the same? I don't believe collector boosters come with the buy a box promo.</v>
+
+00:58:18.080 --> 00:58:20.550
+<v Gavin Verhey>I don't want to say anything on that, I'm not 100% certain.</v>
+
+00:58:21.960 --> 00:58:38.300
+<v Blake Rasmussen>Is the buy a box promo Garrick on arena? So arena is a little different. It's instead of buy a box, there's a pre-order for 4999 and you get a bunch of packs. Excuse me. And you do get a Garrick. Yeah, on arena. On Arena,</v>
+
+00:58:39.800 --> 00:58:47.780
+<v Blake Rasmussen>how to do to do, We are almost out of time, so I want to make sure we get any questions for Gavins since he's here.</v>
+
+00:58:47.820 --> 00:59:10.030
+<v Gavin Verhey>One thing I'll say while you're looking for questions is just we put a lot of work into these Brawl decks. We're still we wanted to launch it in earnest and see how it did. All your feedback is going to be vital to that. So please send it our way. Hit me up on Twitter, hit me up wherever you can find me. If you see me out of convention, come and say hello and I'd love to get your thoughts on it and in general, I hope you have a blast. Going to go build for the format, playing it on Arena, trying it out.</v>
+
+00:59:10.140 --> 00:59:19.670
+<v Gavin Verhey>I know I've had a lot of fun like even displaying those few games there. That was a great time. The reception so far has been fantastic. So please let me know what you think and love to keep doing this in the.</v>
+
+00:59:19.680 --> 00:59:26.260
+<v Blake Rasmussen>Future We mentioned this earlier, but it is a good question. Will there be any sanctioned Brawl events for the release of the set? WPM Source.</v>
+
+00:59:26.330 --> 00:59:40.220
+<v Gavin Verhey>Yeah, absolutely. So a few weeks after the set releases, we have a kind of a Brawl event happening in store. So talk to your local store about it. But there will be a Brawl event where you can even come in, bring your Brawl decks, or just grab a Brawl deck off the shelf and play and have a blast.</v>
+
+00:59:40.320 --> 00:59:40.770
+<v Blake Rasmussen>Yep,</v>
+
+00:59:41.840 --> 01:00:03.590
+<v Blake Rasmussen>that is all the time we have. I was going to reiterate what's in the boosters again, but just quick rehash. Draft boosters have the borderless planes, walkers, and adventure frames, and the Collector boosters have the yeah, those things you can find in Draft boosters and the next one, these you can only find in Collector boosters.</v>
+
+01:00:04.900 --> 01:00:23.120
+<v Blake Rasmussen>So that covers it. Thank you, Gavin, for being here. Thank you, Steve, for doing the news and the puns. And we'll be back next week with our own Coronel Drain preview. Yeah, we're going to have at least Andrew Brown's going to be here. And maybe someone else who knows.</v>
+
+01:00:23.130 --> 01:00:23.930
+<v Steve Sunu>Who knows Big.</v>
+
+01:00:23.940 --> 01:00:24.390
+<v Blake Rasmussen>Mystery.</v>
+
+01:00:24.540 --> 01:00:25.470
+<v Steve Sunu>Shows up anything could.</v>
+
+01:00:25.480 --> 01:00:28.660
+<v Blake Rasmussen>Happen just walked into the studio the other week was like, hey guys, I'm gonna be on.</v>
+
+01:00:28.670 --> 01:00:30.150
+<v Steve Sunu>The show best. He might do that again.</v>
+
+01:00:30.160 --> 01:00:34.880
+<v Blake Rasmussen>Who knows? So we'll talk with some people from Studio X about Throne of Eldrine next week.</v>
+
+01:00:35.020 --> 01:00:37.610
+<v Blake Rasmussen>Until then, have a good weekend.</v>
+
+01:00:37.700 --> 01:00:39.300
+<v Gavin Verhey>Thank you and have a blast for all.</v>

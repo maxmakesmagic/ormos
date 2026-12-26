@@ -89,7 +89,7 @@ Also, as usual, you get a token. *Modern Horizons* has a lot going on, so there 
 
 ![](https://media.wizards.com/2019/mh1/en_xKv8DrRlty.png)![](https://media.wizards.com/2019/mh1/en_tZJMic1WRU.png)![](https://media.wizards.com/2019/mh1/en_WOLuLrR6W5.png)
 
-Finally, you'll get something new—cards we're calling the *Modern Horizons* Art Series. They're a bit tough to translate to the screen because, well, they're basically all art, all the time. We showed them off on Weekly MTG last week, so here's a clip to give you a better sense.
+Finally, you'll get something new—cards we're calling the *Modern Horizons* Art Series. They're a bit tough to translate to the screen because, well, they're basically all art, all the time. We showed them off on [Weekly MTG](/podcasts/87c611b8fd83df916479fa3642d55b2e7ac640e4ced40d02ee004dee42bc88bf) last week, so here's a clip to give you a better sense.
 
 There are 54 of these in total, and they're each numbered for anyone who wants to collect them all. So you've got something to work with, here's a list of the 54 cards that got the Art Series treatment along with their number in the series:
 

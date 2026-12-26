@@ -138,7 +138,7 @@ On March 31 our friends at the [Command Zone](https://www.youtube.com/c/TheComma
 
 # Turning the Corner for Previews
 
-*Streets of New Capenna* offers the glitz of a city filled with power—and the grime of corruption that power brings with it. If you missed the first look at the gold and glam ahead, Weekly MTG has you covered:
+*Streets of New Capenna* offers the glitz of a city filled with power—and the grime of corruption that power brings with it. If you missed the first look at the gold and glam ahead, [Weekly MTG](/podcasts/79cdea2f3df1851a01b1a025e3d92ad3494deb903fd8d4ff512e31aa571b3824) has you covered:
 
  
 

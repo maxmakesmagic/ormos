@@ -251,11 +251,9 @@ Oct 7 2021
 
 ##### October 7, 2021: World Championship Preview Show
 
-##### October 7, 2021: World Championship Preview Show
-
 Paul Cheon and Cedric Phillips take a break from World Championship commentating preparations to . . . talk about the World Championship! Paul, Cedric, and Blake discuss the players, decks, formats, and more as we get ready to crown *Magic*'s 27th World Champion.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/weeklymtg_20211007_worldchampionshippreviewshow_01.mp3) 
+[Listen and read the transcript](/podcasts/01fe13ed28f219d9e5cd27d906c0543aaa96b18bd1a77579c8692ec7c398d036) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/weeklymtg_20211007_worldchampionshippreviewshow_01.mp3)
 
 Oct 1 2021 
 

@@ -100,3 +100,5 @@ Note that we're not yet announcing the formats for the 2019 Pro Tours. We're exp
 We know we're rolling out the 2019 plans piece by piece, but that's a portent of great things to come. Change takes far more work behind the scenes than keeping the status quo—and we have no intention of keeping the status quo.
 
 We believe the future is bright, and we're going to continue trying new things, experimenting, and keeping what works and discarding what doesn't. We'll be leaning heavily on the feedback of our community as well as our Pro Player Consultants. There are still more pieces of the puzzle remaining, and we'll be unveiling them soon. So, stay tuned—the best is yet to come.
+
+*[Weekly MTG, September 6, 2018: 2019 Pro Tour Schedule (audio and transcript)](/podcasts/e20e289d7653cb2301a8220751dc0addc74e7dfbf06692aa7b875c36785fc35f).*

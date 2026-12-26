@@ -1,0 +1,946 @@
+WEBVTT
+
+00:00:01.810 --> 00:00:24.080
+<v Chris Peeler>Hey there everybody. I'm Chris Peeler, one of your community managers for Magic the Gathering here, filling in for Blake while he is out. And welcome to Weekly MTG. We've got a fun show for you today. I am joined by Meris Mullaley and Max McCall, who have both worked on adventures in the Forgotten Realms. Real quick, Marissa, let's start with you. What have you worked on in the set?</v>
+
+00:00:25.140 --> 00:00:39.910
+<v Meris Mullaley>Ohh for adventures Forgotten Realms I was the creative producer for the world building team so helped help coordinate a lot of the early visual development and concept pushes and just helped all the creative team members do what they do best.</v>
+
+00:00:41.120 --> 00:00:43.910
+<v Chris Peeler>Awesome, very cool. And Max, what did you work on?</v>
+
+00:00:45.290 --> 00:00:51.760
+<v Max McCall>I was the product architect for Adventures in the Forgotten Realms, which like Maris, involves</v>
+
+00:00:53.300 --> 00:01:06.350
+<v Max McCall>working as kind of a facilitator to bring all of the teams together and drive them towards how we're going to actually get the set made. And then also I was on the design team for parts of the vision and set design phase.</v>
+
+00:01:07.530 --> 00:01:37.480
+<v Chris Peeler>Very cool. So both of you have sort of a cool big picture look at the set throughout its development history, which is really great. Today we're gonna be talking about the Venture into the Dungeon primarily. Just as a heads up, next week we will have some more members of the AFR team talking more about individual card previews and lots more nitty gritty about the the set as a whole. But today we're going to be focusing mostly on Venture and covering a lot of the things that have been unveiled today. Venture is a pretty, pretty wild new mechanic, and so we thought it'd be fun to</v>
+
+00:01:37.650 --> 00:01:45.740
+<v Chris Peeler>chat with some of the folks who helped make the set of reality and go through some of it. But before we do that, let's cover some news that happened this week.</v>
+
+00:01:47.380 --> 00:01:48.240
+<v Chris Peeler>Take it away, Sean.</v>
+
+00:01:49.860 --> 00:01:58.830
+<v Chris Peeler>Uh, starting sale this week. We have the all natural, totally refreshing super drop, A whole host in selection of great looking new drops here.</v>
+
+00:02:00.370 --> 00:02:30.040
+<v Chris Peeler>Make sure to head on over to secretlayer.wizards.com to put in your orders. There we have Dan Frazier, Signus, the foreskin praters, some great, great artist showcases from different, different folks from throughout the comics and illustration industry and that super sweet DND cartoon set which is been a lot of fun to see. So yeah, make sure to put in your orders for those. They will be going on throughout the rest of the month.</v>
+
+00:02:33.290 --> 00:03:02.450
+<v Chris Peeler>And of course, we would be remiss if we didn't mention that Dark Alliance launched this week. The new game available on all number of platforms, PC, PS4, Xbox, PS5I believe that game is looking great ton of fun. You know, a great little action RPG that you can hang out with friends and and smash any number of different baddies in Ice Wind Dale. I hope you've been enjoying it if you've been playing so far. And yeah, check it out if you get the chance.</v>
+
+00:03:05.180 --> 00:03:30.890
+<v Chris Peeler>Coming up this weekend, we have the Magic Online Champions Showcase. This is a special event that we've had eight different players qualify throughout different events throughout the season here for Magic Online, and they're going to be playing Modern Horizons to Draft and Modern Constructed over the course of the weekend. So that should be super fun seeing the Modern format evolve and change now that Modern Horizons 2 is out there in the wild.</v>
+
+00:03:32.500 --> 00:03:46.850
+<v Chris Peeler>You can check out magic dot G for a little bit more info and a viewer's guide with your players that are going to be at that event. That broadcast happens this Saturday, the 26th. So TuneIn and check out what we got going on there.</v>
+
+00:03:50.410 --> 00:04:20.300
+<v Chris Peeler>And also if you in case you missed it, we announced earlier this week that the love Your local game store promotion that we're doing. We have a new set of retro frame promo cards that are going to be available at WPN stores while supplies last. These promos are for participating in different play events as stores begin to open up and more regions are able to offer in store play. Again, as more regions start to open up and and health regulations start to allow for it,</v>
+
+00:04:20.460 --> 00:04:50.590
+<v Chris Peeler>you'll start to see more and more places offer these promos for players who play in all kinds of different events. So this is in addition to the release of some limited supply quantity of the Mystery Booster Convention edition that'll be happening starting August 20th. So a great time to go out to your local store, support them, show them that you you miss being there and that you're happy to be back in. I know I'm looking forward to getting the chance to finally hang out at my local shop here down the street</v>
+
+00:04:50.810 --> 00:04:53.040
+<v Chris Peeler>and get some games in. That'll be good.</v>
+
+00:04:56.420 --> 00:05:16.420
+<v Chris Peeler>All right. And that just about covers it for all the news items that we have for today. So let's talk Venture. But before we do it, in case you missed it, I believe we have the Venture mechanics video that sort of gives a brief overview of what to expect from it. Sean, if you could roll that video for the folks that have not seen it yet.</v>
+
+00:05:19.440 --> 00:05:34.530
+<v Matt Tabak>Sooner or later, most DND adventures end up in a dungeon, and for good reason. The action, the mystery, the loot dungeons are where it's at. It's time to venture forth on this edition of First Look Adventures in the Forgotten Realms.</v>
+
+00:05:35.940 --> 00:05:48.000
+<v Matt Tabak>Dungeon is a new card type. There are three dungeons being introduced in this set, including Dungeon of the Mad Mage. That's a lot to take in. Why don't you pause the video and read and we'll catch up in a few</v>
+
+00:05:49.260 --> 00:06:05.330
+<v Matt Tabak>and welcome back. Now dungeons, they don't go in your deck, they start outside the game. You can keep them with your sideboard, but, and this is important, they don't take up sideboard spots. You just have access to them and you bring them into the game whenever you venture into the dungeon.</v>
+
+00:06:06.430 --> 00:06:15.190
+<v Matt Tabak>Venture into the Dungeon is a new keyword action that lets you interact with dungeon cards. That action is found on cards that very much do go in your deck, like Shortcut Seeker.</v>
+
+00:06:15.780 --> 00:06:22.900
+<v Matt Tabak>When you're told to venture into the dungeon first ask yourself self, am I in a dungeon? No, you don't know what that means yet, so let's just say you're not.</v>
+
+00:06:24.170 --> 00:06:30.730
+<v Matt Tabak>If you venture into the dungeon while you're not in a dungeon, you take a dungeon card from outside the game and put it into the command zone.</v>
+
+00:06:31.420 --> 00:06:43.100
+<v Matt Tabak>Put a venture marker on the first room at the top. A venture marker is something small that you can use to keep track of what room you're in. For example, a coin, a dye, and expertly painted miniature. Whatever you have handy,</v>
+
+00:06:44.150 --> 00:06:58.790
+<v Matt Tabak>every time you enter a room, including the first one, that rooms room ability triggers. The effect of that ability is what you see printed in each room. For example, when you enter the Yawning Portal, you gain one life. The room names are for flavor and don't affect game play.</v>
+
+00:07:00.290 --> 00:07:24.090
+<v Matt Tabak>Now that you're in a dungeon, the next time you venture into the dungeon, move your venture marker down 1 space. Follow the arrows. Your next venture will carry you to the dungeon level, and the one after that will give you a choice. You could head to the Goblin Bazaar or the Twisted Caverns. Either way, you'll end up in the loss level. One more choice determines how you'll get to the Deep Minds. And finally, the Mad Wizards layer.</v>
+
+00:07:25.780 --> 00:07:50.400
+<v Matt Tabak>Each player gets their own dungeon, and a player can be in only one dungeon at a time. Once you enter a dungeon, you must complete that dungeon before starting a new one. Every time you venture, you'll progress deeper and deeper until you hit the final room at the bottom of the card. As soon as the final room ability resolves, or it's countered or somehow leaves the stack, the dungeon is removed from the game. This action means you've completed the dungeon.</v>
+
+00:07:51.510 --> 00:07:53.320
+<v Matt Tabak>Completing a dungeon is great for a few.</v>
+
+00:07:53.330 --> 00:07:53.920
+<v Max McCall>Reasons.</v>
+
+00:07:54.090 --> 00:08:04.910
+<v Matt Tabak>The next time you venture into the dungeon, you can start a new one. Now you could jump right back into the same dungeon you've just completed for another go, or pick a dungeon you haven't braved before. It's your story.</v>
+
+00:08:05.620 --> 00:08:17.810
+<v Matt Tabak>Some cards like Gloom Stalker offer rewards for dungeon completion. It doesn't matter if Gloom Stalker was around for any of your dungeon adventures. Even if you completed a dungeon earlier in the game, Gloom Stalker will have double strike.</v>
+
+00:08:18.810 --> 00:08:26.760
+<v Matt Tabak>These dungeons are filled with rewards that put you in a better spot to win the game. Venture boldly but strategically and claim what is yours.</v>
+
+00:08:29.060 --> 00:08:36.370
+<v Matt Tabak>Adventures in the Forgotten Realms is available everywhere on July 23rd. Check out your local retailer or game store For more information.</v>
+
+00:08:44.620 --> 00:08:52.210
+<v Chris Peeler>All right. Thank you, Sean, for running that. Matt Tabak always knocking it out of the park there with his narration, working on those videos. Happy to.</v>
+
+00:08:52.220 --> 00:08:57.190
+<v Meris Mullaley>See, it's not the start of a set preview if you aren't including Matt Tabak.</v>
+
+00:08:57.540 --> 00:09:04.330
+<v Chris Peeler>No, exactly. I mean quite literally. Don't know when previews start until I hear his sweet dulcet tones entering my headphones.</v>
+
+00:09:06.270 --> 00:09:26.760
+<v Chris Peeler>Alright, so Venture, definitely a pretty wild mechanic. Not something that we've done before in Magic in a very, very cool new space to play around in. So let's just sort of, in fact, Sean, if you could get the dungeon cards on screen for us here real quick while we chat about some of this.</v>
+
+00:09:28.000 --> 00:09:38.080
+<v Chris Peeler>So let's talk a little bit sort of broadly. So where did the idea for Venture come from and what was the goal of having it here in Adventures in the Forgotten Realms? Max Olivia start?</v>
+
+00:09:39.800 --> 00:09:47.010
+<v Max McCall>Yeah, so dungeons. Dungeons are in the name, right? Of Dungeons and Dragons. So</v>
+
+00:09:47.800 --> 00:10:17.100
+<v Max McCall>between that and kind of the theme of exploration and anything could happen, there's a lot of really rich space to explore around. What could it be like for a magic set to have the concept of adventure? And probably that should involve being in a dungeon, because it is pretty core to the idea of what D&amp;D adventuring is for a lot of people.</v>
+
+00:10:17.770 --> 00:10:18.660
+<v Max McCall>And so</v>
+
+00:10:19.330 --> 00:10:32.930
+<v Max McCall>dungeon crawling is a thing that most parties of adventurers in D&amp;D campaigns have done at some point. And so dungeons are kind of born out of the idea of what does that look like</v>
+
+00:10:33.730 --> 00:10:38.740
+<v Max McCall>in the context of a game of magic, which is not at all about adventuring into dungeons.</v>
+
+00:10:40.820 --> 00:10:42.050
+<v Max McCall>So yeah, no, go on.</v>
+
+00:10:42.870 --> 00:10:53.570
+<v Chris Peeler>Ohh, yeah, no, it's, it's, it's, you know, sort of something that Magic has played around with a little bit before, but never quite as like directly as we see here, which has been super exciting to see.</v>
+
+00:10:54.920 --> 00:11:15.470
+<v Max McCall>Right, like there's, there's just kind of gotta be space to actually explore, right. We've, we've played tested a bunch of different versions of you cast a magic card and it makes some kind of zone or mini game or something that lets you kind of</v>
+
+00:11:16.630 --> 00:11:46.260
+<v Max McCall>finagle your way through that experience. And they've never, we never been able to do that in a way that doesn't feel kind of artificial like largely because it's in the context of casting a card of a regular game. One of the things that's nice about the dungeons and adventures in the Forgotten Realms is that they start outside the game and then you go to them and you get the map of the dungeon put on the table next to you, and then you go through it in order. And</v>
+
+00:11:46.380 --> 00:11:57.240
+<v Max McCall>that actually adds a lot of realness to the sense of you are venturing through a dungeon and it's long and sometimes it's arduous, and then there's a ton of rewards at the end.</v>
+
+00:11:59.140 --> 00:12:01.060
+<v Meris Mullaley>And it is actually our</v>
+
+00:12:02.100 --> 00:12:11.760
+<v Meris Mullaley>actually D&amp;D dungeon tile maps like these things are made from existing DoD assets that are lovely partner shared with us so.</v>
+
+00:12:12.430 --> 00:12:26.220
+<v Chris Peeler>Yeah, No, you were talking a little bit earlier about sort of the design challenge of these presented even just from like a visual layout perspective, right? I mean, there's a lot going on on these cards and they still manage to feel both like,</v>
+
+00:12:26.920 --> 00:12:34.560
+<v Chris Peeler>you know, like like a Magic object while still being very clearly, you know, reverential towards that DND source material.</v>
+
+00:12:36.170 --> 00:12:53.050
+<v Meris Mullaley>Yeah, and a lot of the room names are pulled from existing either actual existing places in the Forgotten Realms or from adventures or are inspired by flavor that you'd encounter. Like in many</v>
+
+00:12:54.620 --> 00:13:24.630
+<v Meris Mullaley>dungeons, you will encounter a layer of goblins or a layer of kobolds. So having having the store room, having a layer of another one of the other creature species in DND is just something that I think is the design team and the creative team. We're working through this, figuring out OK, what what makes sense for the different rooms. And then as we're coming up with what those rooms are, what are the rules associated with that room? What does, what does a goblins layer do to the players? What does a Fungi</v>
+
+00:13:24.700 --> 00:13:28.520
+<v Meris Mullaley>Tavern do for the players or the creatures on the battlefield?</v>
+
+00:13:29.910 --> 00:13:30.840
+<v Meris Mullaley>And</v>
+
+00:13:31.750 --> 00:13:45.490
+<v Meris Mullaley>then there was also like a great collaboration with our editing and localization teams because we translate the cards into other languages and some of these rooms are fairly small with a lot of words, a lot of letters.</v>
+
+00:13:46.460 --> 00:13:49.020
+<v Chris Peeler>You could imagine that presented quite a challenge.</v>
+
+00:13:50.640 --> 00:14:13.730
+<v Max McCall>It, it really does the, the, these rooms don't have very much space and there's a lot of constraints on how you can design A dungeon room. And so between the space and what they have to do and the fact that you have to represent it in languages that have very long words such as German, makes them, makes them very exciting.</v>
+
+00:14:15.150 --> 00:14:27.220
+<v Chris Peeler>Also leads to a lot of fun moments like for example tag yourself. I am definitely a Goblin Bazaar here in Dungeon of the Mad Mage. Feel free to pick whatever room fits best.</v>
+
+00:14:27.230 --> 00:14:29.680
+<v Max McCall>With you, Matt Slayer.</v>
+
+00:14:33.700 --> 00:15:02.110
+<v Chris Peeler>Ohh, just as a heads up, seeing a lot of stuff coming through in chat, we have Matt Tabak here in chat. He's gonna be hanging out with us here for a little bit. We'll also be taking questions later on today during the stream. So if you do have questions, be sure to send an app to Magic and we'll try to collect those and see if we can get to them here on the stream today. I'm also seeing some folks talking about preview cards and you know, I feel like we should</v>
+
+00:15:02.180 --> 00:15:33.150
+<v Chris Peeler>let's, let's just, we have 1 preview card for today here and I feel like now is a pretty good time to talk about that one. So Sean, let's pull up our preview card for this stream. It is Cloister Gargoyle, It is a white artifact creature Gargoyle cost 2 and a white manna. When Cloister Gargoyle enters the battlefield, venture into the dungeon, enter the first room, or advance to the next room, and then as long as you've completed a dungeon, Cloister Gargoyle gets plus 3 + 0</v>
+
+00:15:33.230 --> 00:15:48.070
+<v Chris Peeler>that has flying. It is a 04 creature and you can see here we have both the regular version and the showcase rulebook version with some great art by Russ Nicholson there really capturing that classic D&amp;D rulebook vibe.</v>
+
+00:15:49.000 --> 00:15:53.120
+<v Meris Mullaley>Russ was one of those classic DND rulebook illustrators.</v>
+
+00:15:53.360 --> 00:15:53.820
+<v Chris Peeler>Right.</v>
+
+00:15:55.380 --> 00:16:25.750
+<v Chris Peeler>I'm, I'm, I, I showed my whole hand here. Yeah, no, I, we that's one of the great things about the showcase cards. They were able to get back in touch with a lot of the original illustrators and and have them return here for this set. So seeing new pieces by some of some of the the classic artists from from DD's past has been super cool to see. So let's talk let's talk a little bit about this card. I noticed. So it is a white card Max, can we, what color combinations are we going to be seeing</v>
+
+00:16:25.820 --> 00:16:28.090
+<v Chris Peeler>Venture in most frequently would you say?</v>
+
+00:16:30.220 --> 00:16:50.310
+<v Max McCall>White is definitely the most adventurous color. Both white blue and white black kind of have the most overt venturing themes. Venture is in every color, but they have the most density of Venture effects and you can kind of see that in Cloister Gargoyle.</v>
+
+00:16:52.160 --> 00:16:54.670
+<v Max McCall>Yeah, a red card that has venture</v>
+
+00:16:56.180 --> 00:17:00.750
+<v Max McCall>might not like, you know, if you're a redneck, you're you're not venturing as much as if you're a white deck and.</v>
+
+00:17:00.760 --> 00:17:02.810
+<v Meris Mullaley>So you're just smashing down the dungeon door?</v>
+
+00:17:03.380 --> 00:17:07.370
+<v Max McCall>Right, Yes, Kick in the Door may or may not be a card name.</v>
+
+00:17:08.680 --> 00:17:27.970
+<v Max McCall>And so those cards have to be useful even in the context of like you're not getting all the way through a dungeon, but a card like Cloister Gargoyle doesn't do anything until you've completed on Jean. It's an 04 blocker that you pay 3 mana, 4, which is not something anybody's ever gonna call home about. So</v>
+
+00:17:29.140 --> 00:17:54.690
+<v Max McCall>the kind of one thing you might be able to intuit from this is there are a lot of ways to venture in white. And there are going to be decks that are built around the idea of like, I can get all the way through a dungeon and then something good is going to happen. Both because I got all the way through a dungeon and I got super paid because the last rooms in every dungeon is sweet. But also now I have a three, four flyer for three mana, which is a huge upgrade from what I had before.</v>
+
+00:17:57.240 --> 00:18:04.830
+<v Chris Peeler>Yeah, no, there's a whole host of cards in this set that will care about whether or not you've completed a dungeon. Some which</v>
+
+00:18:05.880 --> 00:18:17.870
+<v Chris Peeler>I think we'll even track if you've completed multiple dungeons. So there's both those individual rewards that you get from different rooms as well as those, you know, cards that really check and give you those cool payoffs in the end.</v>
+
+00:18:19.450 --> 00:18:25.160
+<v Chris Peeler>Yeah, So just looking through chat here in case, let's just run through some basic things that</v>
+
+00:18:26.560 --> 00:18:56.290
+<v Chris Peeler>about the mechanic itself here just to answer a couple of questions that we've seen pretty pretty frequently on social media today. So dungeons are they exist within the command zone, sort of similar to emblems or conspiracies, that sort of thing. They are not cards that you have to draft anytime you venture into the dungeon. You have access to all three of those dungeons. They don't take up sideboard slots, they aren't in your deck, they're just available to you. So</v>
+
+00:18:56.770 --> 00:19:26.770
+<v Chris Peeler>there's not gonna be any tough decisions and draft about whether or not you need access to a dungeon or something like that. There's those cards are just available to you all the time. And it is just these three dungeons. There's been a lot of talk about like are there going to be more dungeons in the commander decks, that sort of thing? Nope, just these three dungeons. But to that end, let's talk about let's pull up those dungeons again, if you would. Sean, what really excited you guys on the team about these dungeons in particular?</v>
+
+00:19:30.130 --> 00:19:32.920
+<v Max McCall>So I've got ohh, go on, no.</v>
+
+00:19:34.000 --> 00:19:43.850
+<v Meris Mullaley>Well, part of it was from a kind of kind of flavor standpoint and also a little bit bit, I think from the gameplay standpoint, wanting</v>
+
+00:19:46.370 --> 00:20:16.580
+<v Meris Mullaley>if enough variety of dungeons that gave you head of that flavor of like, OK, this is the like I'm, this is just a kind of a, a, a standard default dungeon I'm adventuring into. Ohh, this one just like the Super dangerous one that I'm going to lose all of my treasure and possibly a limb. And then there's some that you just go in circles and maybe never find your way out of. Although in the in in the dungeon cards, in Magic you can only venture forward.</v>
+
+00:20:16.690 --> 00:20:19.260
+<v Meris Mullaley>There are no going in circles, so that's at least.</v>
+
+00:20:19.270 --> 00:20:20.060
+<v Max McCall>They're treating.</v>
+
+00:20:20.620 --> 00:20:24.370
+<v Meris Mullaley>Yeah, there's no retreating either. You're in. You're in? Yeah.</v>
+
+00:20:25.480 --> 00:20:37.950
+<v Chris Peeler>Never treating and and no member of the party that manages to get everyone pointed in the wrong direction. Staring at the same bookshelf on the wall, trying to find a hidden door behind it for, you know, however many number of hours.</v>
+
+00:20:38.500 --> 00:20:45.890
+<v Meris Mullaley>I mean, as long as that as long as you aren't getting eaten by a gelatinous cube while you're standing in the bookcase, it's probably safe.</v>
+
+00:20:46.360 --> 00:20:54.690
+<v Chris Peeler>Yeah, we cannot guarantee, yeah, cannot guarantee whether or not someone is going to be eaten by a gelatinous cube. That's make no promises there.</v>
+
+00:20:57.970 --> 00:21:03.080
+<v Max McCall>My last I I was no jokes, attacked by a gelatinous cube in a dungeon in the last DND session I was in.</v>
+
+00:21:04.600 --> 00:21:07.140
+<v Chris Peeler>So I think it's a rite of passage though, right?</v>
+
+00:21:07.200 --> 00:21:34.530
+<v Max McCall>It is, right, Right. For sure. Yeah. The the other thing that just having all of these dungeons does is it kind of going back to what I was talking about earlier. There's more of a sense of exploration in places to go if there's more than one dungeon to go to, right? Like if you're always going to the last line of Phandelver, it should probably be renamed to the found mine of Fan Delver, right. And so there's a lot to be said for</v>
+
+00:21:34.650 --> 00:22:04.710
+<v Max McCall>having multiple dungeons. And that means the multiple dungeons should probably do slightly different things. Like if every dungeon is the same length, then the density of venturing in your deck is basically the same for every Venture deck. And we wanted there to be reasons to sometimes have lots of venturing in your deck and sometimes have like a little, but not not tons. Like you'll, you're happy to go into the Mine of Fandel over. Maybe you don't always get all the way through it, who knows?</v>
+
+00:22:05.100 --> 00:22:17.590
+<v Max McCall>And when you have, when you have one dungeon, obviously it's always the same length, more or less. The Tomb of Annihilation actually is a variable length, but that that's also challenging to design. And so</v>
+
+00:22:18.570 --> 00:22:27.050
+<v Max McCall>there's the, there's the long dungeon for some decks that just want to do a lot of venturing and aren't as concerned about</v>
+
+00:22:27.830 --> 00:22:53.380
+<v Max McCall>getting through a dungeon quickly. And then sundecks like the white black decks in Adventures in the Forgotten Realms care a lot about getting through a dungeon. And so they're more likely to go into the Tomb of Annihilation. But the Tomb Annihilation is risky. Bad things can happen to you there. And then if you're just doing some dungeon delving, then you probably want to go to the last line of handover and you can sort of pick the middle ground. And so there's kind of the</v>
+
+00:22:54.200 --> 00:22:56.990
+<v Max McCall>relatively safe and sure path that you</v>
+
+00:22:57.750 --> 00:23:06.740
+<v Max McCall>typically we'll go to. And then if you're going to the either of the other two dungeons, you probably have a plan. And that's actually one of the reasons there is only three dungeons is</v>
+
+00:23:08.100 --> 00:23:36.050
+<v Max McCall>picking the first dungeon you ever venture into can be tricky, especially because you have to like if you're trying to process everything at once, you're trying to process every dungeon simultaneously, which gets exponentially harder the more dungeons there are. But also they start to lose the differences the more there are, because then there's like the Super short one and the like slightly less, but still very short 1. They're just like, not as distinct from one another.</v>
+
+00:23:36.820 --> 00:23:38.070
+<v Chris Peeler>Yeah, yeah, I could imagine,</v>
+
+00:23:38.290 --> 00:24:08.180
+<v Chris Peeler>you know, with every new dungeon, it's basically like the first time you venture, it's it's the sort of this big modal effect. And so having more and more of those after a while is just a a huge amount of complexity that's already pretty challenging, especially because as you might have been able to figure out, looking at some of the cards we talked about today, Venture is going to be appearing in all kinds of different rarities up and down throughout the set. It's, you know, you'll see it on common cards all the way up through Mythic rear. So Venturing is going to be something</v>
+
+00:24:08.260 --> 00:24:12.950
+<v Chris Peeler>TLC all the time throughout limited games of standard using Adventures in the Forgotten Realms.</v>
+
+00:24:15.560 --> 00:24:16.540
+<v Chris Peeler>Let's see here,</v>
+
+00:24:19.420 --> 00:24:34.330
+<v Chris Peeler>Sean, how about if you ohh. And by the way, thank you for this layout. This is a good one. Yeah, if we could. Let's talk about some more of the cards that were revealed today. First, if you could pull up, let's start with Dungeon Crawler. Why not?</v>
+
+00:24:36.330 --> 00:24:37.980
+<v Meris Mullaley>On the theme of dungeon crawling.</v>
+
+00:24:38.430 --> 00:24:43.420
+<v Chris Peeler>Yeah, on the theme of dungeon crawling, here is here is a a gross little friend that does a lot of it.</v>
+
+00:24:44.710 --> 00:25:12.800
+<v Chris Peeler>Yeah. So dungeon crawler, this is a single black man for A21 zombie dungeon crawler enters the battlefield tapped. Whenever you complete a dungeon, you may return dungeon crawler from your graveyard to your hand. So this is one of those cards, like we were saying, that checks to see whether or not you've completed a dungeon and gives you that that extra little bonus in addition to what you're going to find in the final room of a dungeon. So this is this is nifty. I have to imagine that this will support a nice little draft archetype.</v>
+
+00:25:19.380 --> 00:25:21.500
+<v Chris Peeler>Tell you what, let's</v>
+
+00:25:22.340 --> 00:25:25.050
+<v Chris Peeler>let me let me take a look at my notes here.</v>
+
+00:25:29.860 --> 00:25:32.710
+<v Chris Peeler>So going, going back to talking about some of the,</v>
+
+00:25:33.540 --> 00:26:02.200
+<v Chris Peeler>the dungeons themselves real quick, were there were there any particular like room effects and call outs when you were in the process of making these that you knew that we wanted to have in this set? I mean, like Tomb of Annihilation, this is a classic, iconic D&amp;D dungeon, Dungeon of the mad mage. Sometimes, you know, another another one that has appeared in multiple different DND source books. Were there any, as you were, you know, in the in the design phase where you just knew if we're going to do dungeons, we have to go here</v>
+
+00:26:03.340 --> 00:26:04.720
+<v Chris Peeler>or even rooms as opposed?</v>
+
+00:26:08.780 --> 00:26:14.290
+<v Meris Mullaley>I mean with the with the rooms, I feel like a lot of it was OK. Well, if you're</v>
+
+00:26:15.520 --> 00:26:25.430
+<v Meris Mullaley>like with the dungeon of the Mad Mage pulling specific spaces from Undermountain, that can be that can be referenced on the on the rooms. But I think because there was so much,</v>
+
+00:26:26.940 --> 00:26:39.610
+<v Meris Mullaley>they close collaboration and back and forth to try to figure out like what is gonna fit here? What makes the most sense? How does this flow kind of how do how does a dungeon, how does this flow together? How does this flow as a game of magic?</v>
+
+00:26:41.470 --> 00:26:43.240
+<v Meris Mullaley>I think that it was</v>
+
+00:26:45.710 --> 00:26:53.180
+<v Meris Mullaley>when there were ideas like, ohh, we want this. It's like, don't hold on to that idea too tightly because it might not. It might not fit. It might not stay.</v>
+
+00:26:54.540 --> 00:26:55.930
+<v Max McCall>Yeah, it might not work.</v>
+
+00:26:56.000 --> 00:26:56.610
+<v Meris Mullaley>Yeah.</v>
+
+00:26:56.660 --> 00:27:13.930
+<v Chris Peeler>Yeah, I was gonna say that probably speaks to some of the the complexity that comes from from designing these. I, you know, talking to to you, Max and Jules from the design team like single, it seems like impacting one of these rooms or one of these designs really sort of has a big cascading effect on the rest of the set.</v>
+
+00:27:13.940 --> 00:27:14.510
+<v Max McCall>Right.</v>
+
+00:27:14.940 --> 00:27:24.070
+<v Meris Mullaley>I do think Atropal was one of the ones that was, they wanted it to be the end of the turn of annihilation. And I think probably the end.</v>
+
+00:27:24.460 --> 00:27:29.210
+<v Meris Mullaley>And the point is probably the easiest one to plan for because you can just say like ohh, that's the end</v>
+
+00:27:30.240 --> 00:27:31.890
+<v Meris Mullaley>everything has led up to here.</v>
+
+00:27:33.230 --> 00:27:52.110
+<v Max McCall>Right there, that that's true and also still tricky, right? Like yes, like you're in the turn of Annihilation, like OK, we have to make the atropal. Like the Yawning Portal should probably be in one of the dungeons kind of to what Maris was saying earlier. There should be goblin layers, there should be tunnels,</v>
+
+00:27:53.850 --> 00:28:03.100
+<v Max McCall>things along those lines, all of the stuff that you would expect to see or probably have seen if you're in a DND dungeon, especially if you're in one of these dungeons.</v>
+
+00:28:03.760 --> 00:28:05.710
+<v Max McCall>And but also</v>
+
+00:28:07.100 --> 00:28:17.520
+<v Max McCall>every, every time you venture. That has to be good. Like Venture isn't optional on cards and so you have to</v>
+
+00:28:18.650 --> 00:28:31.080
+<v Max McCall>like you have to have a path that that is good and lets you do something. So like on the dungeon level, if your opponent doesn't have a creature, fine, you can go to the goblin Bazaar. But</v>
+
+00:28:32.480 --> 00:28:42.300
+<v Max McCall>each level of the dungeon has to be designed in such a way that there is always a choice that doesn't hose you, with the exception of the turn. Annihilation like imagination, bad things.</v>
+
+00:28:42.310 --> 00:28:43.190
+<v Chris Peeler>Might happen to you.</v>
+
+00:28:44.570 --> 00:28:46.510
+<v Max McCall>He was trapped entry for a reason.</v>
+
+00:28:46.980 --> 00:28:50.090
+<v Meris Mullaley>Yeah, yeah, it was the sign on the entry.</v>
+
+00:28:52.580 --> 00:28:54.810
+<v Chris Peeler>Yeah, it's it's it's right there in the name</v>
+
+00:28:56.240 --> 00:29:25.980
+<v Chris Peeler>for sure taking a look at chat here. I'm just picking up some questions here and there as we continue talking about cards, seeing some folks asking about whether or not they're going to be the only if these are the only versions of the dungeon cards that you'll see and we can't reveal anything quite yet, but I I can say ohh, wait, actually, sorry, this was already in the product info. My bad. I don't have to I don't have to be coy about this. Yes, there will be oversized versions of these dungeon cards, the Lapeer in bundles.</v>
+
+00:29:26.250 --> 00:29:35.910
+<v Chris Peeler>So if you're looking to have extra big super large dungeons, those will also be available in addition to these these versions.</v>
+
+00:29:36.120 --> 00:29:47.410
+<v Meris Mullaley>If you have D&amp;D minis that you have meticulously painted that you want to use, they will fit better on the oversized card than they do on the two by three or.</v>
+
+00:29:47.460 --> 00:29:50.750
+<v Chris Peeler>Yeah, no, you're right. You're dragging your,</v>
+
+00:29:51.580 --> 00:30:01.040
+<v Chris Peeler>you know, dwarf barbarian. Might have a little bit of a tricky time hanging out on these magic card sized ones, but oversized you'll you'll be faring better there. I have to imagine.</v>
+
+00:30:03.030 --> 00:30:32.950
+<v Chris Peeler>Another question, just something that probably should have talked about up top here. Where can you find these cards? These will be Dang near everywhere. Just to get that out of the way right up front, there are all three of these dungeons are going to be in pre release kits. They're going to be in pretty much every booster type in some form or another and they will show up very, very frequently. So folks should not have a difficult time getting ahold of all three of those when they're going out</v>
+
+00:30:33.020 --> 00:30:34.340
+<v Chris Peeler>and their their ventures.</v>
+
+00:30:34.930 --> 00:30:36.880
+<v Meris Mullaley>They're in the token slot, correct?</v>
+
+00:30:37.530 --> 00:30:38.890
+<v Chris Peeler>Correct. Yes, yeah.</v>
+
+00:30:40.370 --> 00:30:40.860
+<v Chris Peeler>And.</v>
+
+00:30:40.970 --> 00:30:42.160
+<v Max McCall>Which also,</v>
+
+00:30:43.930 --> 00:30:56.060
+<v Max McCall>ohh, yeah, so so that's part of the rules laid down. You're giving earlier. They have tokens on the back. These cards themselves are not tokens. Again, you can't destroy them. There is no card that says Destroy Target Dungeon,</v>
+
+00:30:57.710 --> 00:31:10.380
+<v Max McCall>but they're they're very easy to get right. Like if you if you draft an adventures in the Forgotten Realms deck, it's very likely you have some cards adventure into the dungeon. Therefore, draft posters contain a lot of dungeon tokens.</v>
+
+00:31:11.350 --> 00:31:21.670
+<v Max McCall>Set boosters also contain a lot of dungeon tokens. Not quite as many, but still still a lot. They're in collector boosters, they're in theme boosters. They're they're not going to be hard to find.</v>
+
+00:31:23.960 --> 00:31:24.380
+<v Chris Peeler>Excellent.</v>
+
+00:31:26.150 --> 00:31:31.040
+<v Chris Peeler>Alright, so there was another card that I definitely wanted to have U.S. Chat about here today,</v>
+
+00:31:32.480 --> 00:31:36.200
+<v Chris Peeler>revealed by our friends over at Idle Champions OR</v>
+
+00:31:37.420 --> 00:31:43.190
+<v Chris Peeler>yeah, it'll Champions of the Forgotten Realms. Sean, if you could pull up Ellie Wick for us please.</v>
+
+00:31:44.640 --> 00:31:54.390
+<v Chris Peeler>Ellie Wick is a new planeswalker that features the venture mechanic. You might have seen seen her in the arena pre-orders and and in some of our different</v>
+
+00:31:55.670 --> 00:32:25.760
+<v Chris Peeler>D&amp;D things that we've been doing lately has been showing up on social media. So let's talk about Ellie Wick. She is a legendary planes Walker costing 2A green in the green plus one. Venture into the dungeon -2 Look at the tops of cards of your library. You may reveal a creature card from among them and put it into your hand. If it's legendary, you gain 3 life. Put the rest on the bottom of your library in a random order and -7 you get an emblem with creatures you control. Have trample and haste and get +2</v>
+
+00:32:25.830 --> 00:32:38.730
+<v Chris Peeler>+2 for each differently named dungeon. You have completed starting loyalty of four on Alley Wick there. So this is a new character that's being introduced to the Forgotten Realms, is that right?</v>
+
+00:32:39.220 --> 00:32:41.630
+<v Meris Mullaley>Yes, yeah, she's completely new.</v>
+
+00:32:42.820 --> 00:33:03.920
+<v Meris Mullaley>Part of what we were trying to do with Adventures in the Forgotten Rooms was really deliver on the fun of playing DND with your friends and that adventuring party. And when we were kind of pulling, you know, known legendary characters from the DND kind of pantheon,</v>
+
+00:33:06.270 --> 00:33:15.940
+<v Meris Mullaley>they're all over the place. But we didn't really have like as especially as we're trying to our planes walkers, we didn't have good answers for like what's our green planes Walker? And and</v>
+
+00:33:17.100 --> 00:33:33.210
+<v Meris Mullaley>a lot of us are sitting there like all of us have friends who play bards in our game and we don't have a lot of barred representation yet in this card set. So if we kind of set out to say like, OK, if there was a legendary barred adventurer, kind of who would she be?</v>
+
+00:33:34.370 --> 00:33:45.830
+<v Meris Mullaley>It's I don't know if it's it's obvious from the card art or not. She is a gnome, and she has a card from the Deck of Many Things that is stuck into her loot.</v>
+
+00:33:47.000 --> 00:34:14.290
+<v Meris Mullaley>Her like -2 ability and actually her -7 ability of reference, the kind of animal handling, animal friendship aspect of her character that we always imagined this Bard would have. And I think there were some early notes that were saying like she's the Joan Jett or Jimi Hendrix of her kind of community. So like she goes places and people flock to see her perform.</v>
+
+00:34:15.860 --> 00:34:44.830
+<v Chris Peeler>Awesome. Yeah, I know any anytime you get a group of DVD players together large enough, you there's always, you know, the one player who is the All Star karaoke. Shoutouts to Steve Sunu or, you know, the theater kid. Inevitably you will. You'll get that bar in your group and your group is almost always the better for it. So I'm happy to see that we get some some barred representation here in Adventures in the Forgotten Realms. This is a fantastic to see and great, great art by Steve Prescott and Anna Steinbauer here. Just fantastic pieces.</v>
+
+00:34:47.870 --> 00:35:02.660
+<v Chris Peeler>I know Max Super saying white is the the most common color for for Venture, but it seems like green is going to be playing a role at the very least for some of the the limited archetypes from from what I can tell. You can a little little peek into what's to come next week.</v>
+
+00:35:04.330 --> 00:35:33.860
+<v Max McCall>Yeah, like there's we're, we're not like any anybody in Dungeons and Dragons can venture wherever they please, often into dungeons. And so therefore you can find it in every color. Ellie Wick herself is. You're not terribly likely to find in limited, but whatever whatever deck you draft, you're likely to do some venturing. And if you decide you want to do a lot of venturing, you super can.</v>
+
+00:35:34.280 --> 00:35:57.870
+<v Max McCall>And if you and if you do have lick, you can do really a lot of venturing. Elwick is actually she's super fun, right, because she's she's super loyal. She's a foreman, plays over 4 loyalty and her plus ability like generates advantage. So all she wants to do is just hang out and keep venturing. And her adventure ability is like sometimes defending her and sometimes not. So the games have a lot of really fun texture,</v>
+
+00:35:58.760 --> 00:36:00.990
+<v Max McCall>but her possibility also</v>
+
+00:36:02.240 --> 00:36:21.040
+<v Max McCall>is isn't doing the same prescriptive thing towards an ultimate. Like her ultimate is only good if you do actually complete the dungeon and when you whatever dungeon you're completing, like you're getting paid in different ways. And so all of the games are actually very different and very fun from one game to the next. So she's she's a really, really fun card for a really, really cool character.</v>
+
+00:36:22.920 --> 00:36:38.590
+<v Chris Peeler>Yeah, it's great. I mean, just all the different abilities in dungeons giving extra texture and being able to, you know, with so many different paths that you can take through in addition to the different dungeon types. Like it just adds to that extra level of variety and makes it so that those</v>
+
+00:36:39.890 --> 00:36:45.350
+<v Chris Peeler>those venture heavy tax won't play out too similarly from game after game after game, which is really cool to see.</v>
+
+00:36:46.820 --> 00:36:53.450
+<v Max McCall>And I was also like, uh, +2 +2 for completing a dungeon. Have you considered an additional +2 +2 for a different dungeon?</v>
+
+00:36:55.010 --> 00:37:00.850
+<v Chris Peeler>And what about and just one more time, if we could interest you in an additional plus 2 + 2 for that other dungeon?</v>
+
+00:37:01.170 --> 00:37:04.550
+<v Meris Mullaley>Yeah, why not? Let's order some pizza and do another dungeon.</v>
+
+00:37:06.510 --> 00:37:07.400
+<v Chris Peeler>I see no issues.</v>
+
+00:37:09.040 --> 00:37:30.070
+<v Chris Peeler>Um, so additionally we showed off today there are some characters are going to be seeing pretty frequently throughout adventures in the forgotten realms. Elliot, which is actually sort of a part of this adventuring party group that's going to appear in a lot of different cards across the set. And another one of the cards from the party was also revealed today. Sean, if we could pull up Nadar,</v>
+
+00:37:32.260 --> 00:37:52.730
+<v Chris Peeler>there he is. Nadar Selfless Paladin costing 2 and a white for a legendary creature Dragon Knight. It is a Darza 3 three with Vigilance. Whatever Nadar selfless Paladin enters the battlefield or attacks venture into the dungeon and other creatures you control get plus 1 + 1 as long as you've completed a dungeon</v>
+
+00:37:53.700 --> 00:38:03.470
+<v Chris Peeler>with some great showcase art there by Phil Stone. Yeah. So Nadar is the, the paladin of this group that we're going to be seeing throughout AFR.</v>
+
+00:38:04.620 --> 00:38:13.950
+<v Chris Peeler>It's been really cool. I, you know, I, I can't wait to be able to show off more of these, these party members and, and some of their exploits, the OC throughout, throughout the card set.</v>
+
+00:38:15.180 --> 00:38:21.590
+<v Meris Mullaley>Yeah, I think you can see little hints of two of them in the background behind Nadar in the</v>
+
+00:38:22.420 --> 00:38:27.490
+<v Meris Mullaley>and the standard frame of their card, so.</v>
+
+00:38:27.720 --> 00:38:31.590
+<v Chris Peeler>Yeah, looking forward to being able to show off some more of those next week.</v>
+
+00:38:31.940 --> 00:38:32.450
+<v Meris Mullaley>Yeah.</v>
+
+00:38:34.770 --> 00:38:45.560
+<v Chris Peeler>I know I saw a couple of questions about about the creature type here. Decided to go with Dragon I imagine, rather than giving giving the Dragonborn their their own their own timeline for this one.</v>
+
+00:38:46.460 --> 00:38:46.930
+<v Meris Mullaley>Yes,</v>
+
+00:38:48.640 --> 00:39:00.390
+<v Meris Mullaley>types is a a beautiful ballet of of mechanical flavor in magic. There is a, you know, we, we want to</v>
+
+00:39:01.300 --> 00:39:24.050
+<v Meris Mullaley>find creature types that are correct for the creatures that are appearing in each set. But at the same time, kind of like having too many dungeons. If you have too many creature types, then you have, it's harder to have affinity X or it's harder to have things that play off of other other creatures. If everything is a, if everything has just a different creature type where there's two of each one,</v>
+
+00:39:24.690 --> 00:39:29.680
+<v Meris Mullaley>it's gonna be really hard to build decks around it. So it was with Dragonborn. We're like, well,</v>
+
+00:39:30.430 --> 00:39:44.000
+<v Meris Mullaley>they are dragging at kind of their core, so we'll keep them as dragon types, which is interesting to think about when you have a card like Tiamat</v>
+
+00:39:45.420 --> 00:39:51.270
+<v Meris Mullaley>and just realizing that these cards will also factor into that and not just the fire breathing ones.</v>
+
+00:39:52.350 --> 00:40:06.730
+<v Chris Peeler>So yeah, no, yeah. And then you get fun, fun little interactions with cards or magics passed right you know, Crucible of Fire, you know, pumping up your Dragons, finally being able to affect something that doesn't cost, you know, 5 or more men like all the other all the.</v>
+
+00:40:06.740 --> 00:40:07.580
+<v Meris Mullaley>Fundraising Friends.</v>
+
+00:40:08.680 --> 00:40:11.190
+<v Chris Peeler>Yeah, it's been cool to say.</v>
+
+00:40:12.980 --> 00:40:22.970
+<v Chris Peeler>Just a reminder, if you are looking to ask any questions of of all of us, make sure to send an AT to Magic while you're asking your questions here</v>
+
+00:40:24.370 --> 00:40:27.430
+<v Chris Peeler>and we will get to those shortly</v>
+
+00:40:29.370 --> 00:40:33.280
+<v Chris Peeler>before we move into Ohh, sorry Max, was that?</v>
+
+00:40:34.590 --> 00:40:35.740
+<v Max McCall>Ohh no I.</v>
+
+00:40:41.540 --> 00:40:42.930
+<v Chris Peeler>The delay strikes again.</v>
+
+00:40:47.030 --> 00:40:59.190
+<v Chris Peeler>No, I was just going to ask while while we're getting some questions rolling in here, if Venture is something that we could see again or is it going to be specific here to to Fr?</v>
+
+00:41:00.920 --> 00:41:24.820
+<v Max McCall>So we're not really in the business of saying we'll never do things because we might realize like we might, we might not be able to think of a reason why we would do something. And then a couple of years later we might realize, oh, actually there is a good reason to do that in a different way or in a different context. Actually, the Dragon Knight is a really good example of that, right? Like Nadar,</v>
+
+00:41:25.570 --> 00:41:50.900
+<v Max McCall>um, Nadar really wants to be a dragon in order to play well with other cards that care about Dragons. And she wants to be a knight because then she plays all the other cards that are Knights. And that's not to say we would never do paladins or Venture or similar things in the future. It just means we want to make sure that when we do those again, they're in the right context, they're really makes sense for them. And so</v>
+
+00:41:52.190 --> 00:42:19.640
+<v Max McCall>we're not thinking, ohh, you know, some non DND set is going to venture into dungeons and its own way. But I could imagine a world that is also about exploration, for example, Zendikar, where maybe we would want to venture into dungeons. We probably wouldn't want to do that for Zendikar specifically. It has its own identity that doesn't cohere to that kind of adventure. But</v>
+
+00:42:20.410 --> 00:42:21.520
+<v Max McCall>that's all to say that</v>
+
+00:42:22.800 --> 00:42:28.820
+<v Max McCall>there are there are ways to imagine more adventuring that could be in Magic in the future.</v>
+
+00:42:29.660 --> 00:42:30.030
+<v Meris Mullaley>Hmm.</v>
+
+00:42:31.850 --> 00:42:41.700
+<v Chris Peeler>Makes sense. Yeah. No, we're never gonna say nothing, never gonna say it not happening ever again. So who knows if there's a good fit in the future. We'll see.</v>
+
+00:42:43.260 --> 00:42:50.070
+<v Chris Peeler>Tell you what, let's start. I'm going to start diving into Twitch chat here and seeing what kinds of questions we might be able to get to today.</v>
+
+00:42:51.980 --> 00:43:03.170
+<v Chris Peeler>Uh, let's see here. There was a quick question asking about the size of the oversized dungeon cards. Those are going to be about the same size as like the the plane chase or the old oversized commander cards, correct?</v>
+
+00:43:03.690 --> 00:43:05.890
+<v Max McCall>Exactly the size of the oversized commander cards.</v>
+
+00:43:06.220 --> 00:43:10.830
+<v Chris Peeler>Exactly. Those not even. Not even being. Yeah, no need to beat around the Bush on that one.</v>
+
+00:43:11.240 --> 00:43:14.070
+<v Meris Mullaley>So if you still have any of the sleeves for those, there you go.</v>
+
+00:43:15.060 --> 00:43:16.690
+<v Chris Peeler>There you go, you.</v>
+
+00:43:16.700 --> 00:43:36.290
+<v Max McCall>Are those ones are magic backed as well? Most of the most of the dungeon tokens that you you'll open in boosters have some other token on the back. Like the back of the Tomb of Annihilation is usually an atropal, The back of Phandelver is usually a skeleton. The back of Tomb of Dungeon of the Mad Mage is usually a goblin.</v>
+
+00:43:37.990 --> 00:43:39.890
+<v Meris Mullaley>So there's goblins in this set.</v>
+
+00:43:40.730 --> 00:43:44.190
+<v Max McCall>Yes, that's true. Yeah, well, there's a goblin on handover, which is why, yeah.</v>
+
+00:43:45.670 --> 00:43:46.290
+<v Meris Mullaley>Yeah.</v>
+
+00:43:47.210 --> 00:43:56.180
+<v Chris Peeler>Absolutely had to. You know it wouldn't. It wouldn't be DD unless there were goblins, unless they got into trouble and unless they were a nuisance to low level party members.</v>
+
+00:43:58.250 --> 00:44:04.550
+<v Chris Peeler>Question here. From Salford. The Canadian will venture into dungeons, beyond spells or just on creatures.</v>
+
+00:44:06.630 --> 00:44:28.780
+<v Max McCall>Yes. So I mean Ellie Wick, right, the ventures into the dungeon, other other spells will venture into the dungeon. There's there's a lot to be said for the design space of creatures that venture when they do things and can do them repeatedly, but also spells that are like, oh, now I can venture from my hand as opposed to having to be on the board 1st.</v>
+
+00:44:29.710 --> 00:44:31.070
+<v Max McCall>The space is very rich.</v>
+
+00:44:33.770 --> 00:44:34.740
+<v Chris Peeler>Makes sense</v>
+
+00:44:36.220 --> 00:44:55.670
+<v Chris Peeler>getting some questions asking about the party mechanic. We talked about this a little bit, I think on Twitter. But yeah, while we have, you know, creature types that are gonna be familiar or that are the same ones that we featured in the party mechanic, there aren't any actual party cards in the set, correct?</v>
+
+00:44:57.120 --> 00:45:08.650
+<v Meris Mullaley>Correct, it doesn't. Yeah, the mechanic is not in Adventures and Forgotten Realms, but certainly cards from Adventures in Forgotten Realms can play in a deck that you have built around the party mechanic.</v>
+
+00:45:10.500 --> 00:45:11.170
+<v Max McCall>Great.</v>
+
+00:45:11.180 --> 00:45:12.870
+<v Chris Peeler>Like rogues, More warriors.</v>
+
+00:45:12.920 --> 00:45:14.390
+<v Meris Mullaley>More rogues Warriors.</v>
+
+00:45:14.600 --> 00:45:35.350
+<v Max McCall>Yeah, exactly. But also Barbarians and sorcerers and warlocks, right? Like, because party was already defined to be just for creature types, but D&amp;D has more classes than that. We didn't want to be like, oh, these classes are the cool classes and if you like bards, tough, right? And.</v>
+
+00:45:35.360 --> 00:45:36.260
+<v Meris Mullaley>So.</v>
+
+00:45:36.420 --> 00:45:40.350
+<v Max McCall>There's a lot of emphasis on what the DND classes are and</v>
+
+00:45:40.420 --> 00:45:53.870
+<v Max McCall>the concept of being in an adventuring party and for example venturing into the dungeon, but not specific callbacks to the Zendikar mechanic beyond cards that are Rose or Warriors and are good in your party deck.</v>
+
+00:45:54.830 --> 00:45:55.040
+<v Meris Mullaley>Yeah.</v>
+
+00:45:56.950 --> 00:45:57.780
+<v Chris Peeler>No, that makes sense.</v>
+
+00:45:59.210 --> 00:46:21.860
+<v Chris Peeler>Let's see here checking out some other questions, just a another sort of basic one asking about the different booster types that are going to be available for this set. So this is going to be typical for our other standard releases. We are going to see draft boosters, set boosters, and collector boosters of Adventures in the Forgotten Realms and theme boosters, right? And theme theme boosters for this set.</v>
+
+00:46:23.330 --> 00:46:23.940
+<v Chris Peeler>Umm,</v>
+
+00:46:25.470 --> 00:46:54.690
+<v Chris Peeler>a lot of questions here that are going to be answered by the previous season. So unfortunately I can't go through all of these, but chances are good you're going to be seeing a lot of the things that you're asking about. You know, seeing a question here from Johann Leaphart about can we expect some iconic 2 Ed monsters like the Tarrasque? I can't, I can't say anything. But I will say lots and lots of classic iconic creatures coming to this set. I think people are going to get going to get a kick out of what they see for sure.</v>
+
+00:46:55.550 --> 00:47:16.020
+<v Max McCall>Yeah, all of the creatures and concepts and things where you're like, ohh, I wanna see the magic version of that too. We definitely at least thought about making the magic version of that too. Probably we also followed through. Depending on how esoteric your want is, there's some really deep cuts.</v>
+
+00:47:16.950 --> 00:47:21.660
+<v Chris Peeler>Yeah, yeah, I know. I mean, we've already revealed the flumph, I want to say</v>
+
+00:47:23.160 --> 00:47:24.510
+<v Chris Peeler>ohh yeah showed off on.</v>
+
+00:47:24.520 --> 00:47:26.130
+<v Meris Mullaley>On creature type jellyfish.</v>
+
+00:47:27.650 --> 00:47:32.380
+<v Chris Peeler>Of course, yeah. Ohh. Gosh, those adorable squishy little things</v>
+
+00:47:34.080 --> 00:47:40.210
+<v Chris Peeler>we have a question here asking about. Are going to be stories featuring these new characters or do they only appear on cards</v>
+
+00:47:41.600 --> 00:47:42.040
+<v Chris Peeler>so.</v>
+
+00:47:42.050 --> 00:47:43.210
+<v Meris Mullaley>I can answer that into.</v>
+
+00:47:43.740 --> 00:47:44.390
+<v Chris Peeler>Yeah.</v>
+
+00:47:45.240 --> 00:48:15.630
+<v Meris Mullaley>I can answer that. So the these characters primarily do disappear on the cards. Um, there normally for our other Magic sets we have put out web fiction associated with the set we have for this product. For adventures in Forgotten Realms, we have a Dungeons and Dragons adventure that is going to come out in 55 installments of 1 adventure over the weeks</v>
+
+00:48:15.730 --> 00:48:21.910
+<v Meris Mullaley>of preview leading up to the release. It's an adventure that is built for,</v>
+
+00:48:22.910 --> 00:48:51.600
+<v Meris Mullaley>I think characters, players that are in levels eight through 10 or so. So it's a, it's not quite purely entry level, but I think there's enough tools to kind of help you dive in and be able to play around some really fun spells with with the characters that you have. We're also going to be providing some pregenerated character sheets if people are interested, but they can also roll up their own characters. And it is kind of just a fun what if adventure in the Forgotten Realms.</v>
+
+00:48:53.350 --> 00:49:01.920
+<v Chris Peeler>Yeah, I know. That's super cool to see. You know, venturing out a little bit from from how we've done Magic Story in the past and having something truly interactive, it's really cool.</v>
+
+00:49:04.140 --> 00:49:06.510
+<v Chris Peeler>Let's take a look here.</v>
+
+00:49:07.300 --> 00:49:22.690
+<v Chris Peeler>Another question from Amelia Chameleon, W Yeah, is true that when I enter the dungeon, I have to continue the game from under the table. No, if you are playing with your silver border house rules, all of you know we're not going to stop you. But that's certainly not required.</v>
+
+00:49:24.690 --> 00:49:26.490
+<v Chris Peeler>Let's take a look here.</v>
+
+00:49:28.250 --> 00:49:28.830
+<v Chris Peeler>Ohh.</v>
+
+00:49:31.090 --> 00:49:36.720
+<v Chris Peeler>So we've we've unveiled we've we've shown off the cards for Drizzt and Bruenor and Tiamat.</v>
+
+00:49:37.950 --> 00:49:52.980
+<v Chris Peeler>Safe to say I'm just looking at some of these questions. Safe to say that they're all definitely be some other famous named characters from the Forgotten Realms that are going to be in this set. We've only just begun on preview season and hoboy are there going to be some cool ones.</v>
+
+00:49:54.810 --> 00:49:58.860
+<v Max McCall>Josh No shortage of legends, no shortage of characters you'll recognize.</v>
+
+00:50:02.170 --> 00:50:03.020
+<v Chris Peeler>Let's see,</v>
+
+00:50:04.260 --> 00:50:09.290
+<v Chris Peeler>ohh, let's see many Mon asking how will Venture and Dungeons work on Arena?</v>
+
+00:50:11.110 --> 00:50:41.500
+<v Chris Peeler>Pretty much the same as they were in paper, honestly. We'll have more to share with us some of the state of the game updates coming to MGM Arena in a couple of weeks here, but you'll find that the implementation on both Magic Arena and Magic Online very similar to how things function in paper. You'll have the ability to select between the different dungeons when you cast a card or a trigger an ability with Venture, and then from there you'll just run through the abilities just like you would with the paper cards.</v>
+
+00:50:41.760 --> 00:50:45.140
+<v Chris Peeler>So, yeah, we'll have more to share about that as time goes along here.</v>
+
+00:50:48.930 --> 00:50:50.510
+<v Chris Peeler>Keep the questions coming folks.</v>
+
+00:50:51.180 --> 00:50:53.980
+<v Chris Peeler>Happy to answer a few more here while we still have time.</v>
+
+00:51:04.650 --> 00:51:18.390
+<v Chris Peeler>There are some questions here about dungeons and format legality. So generally speaking, the anytime, if there are cards that have venture in them, that sort of dictates where you're going to see</v>
+
+00:51:19.090 --> 00:51:28.270
+<v Chris Peeler>these dungeons in the different formats, right? So you know, there are standard cards here that have ventures. So any of the any format where those standards are going to be legal, you'll see</v>
+
+00:51:28.890 --> 00:51:30.700
+<v Chris Peeler>the dungeons associated with those cards.</v>
+
+00:51:34.560 --> 00:51:36.340
+<v Max McCall>Right, I'm trying to think of an example of</v>
+
+00:51:37.010 --> 00:51:45.900
+<v Max McCall>you need like to Garth one eye and adventures in the Forgotten realms card in standard or something. Once it ventures, the Forgotten Realms leaves standard. Basically like</v>
+
+00:51:46.540 --> 00:51:56.990
+<v Max McCall>cards can venture into the format like Fr. Yeah, they're cards that care about dungeons are legal in all the formats where AFR is legal.</v>
+
+00:51:58.130 --> 00:51:58.500
+<v Chris Peeler>Yeah,</v>
+
+00:51:59.210 --> 00:51:59.730
+<v Chris Peeler>there we go.</v>
+
+00:52:01.060 --> 00:52:03.830
+<v Meris Mullaley>I think I need to add Tomb of Annihilation to one of my</v>
+
+00:52:04.650 --> 00:52:09.110
+<v Meris Mullaley>artifact archaeology decks were artifacts just get destroyed all the time.</v>
+
+00:52:12.210 --> 00:52:27.360
+<v Chris Peeler>And so similarly, when cards with Venture rotate out of Standard, that's likely when we're not going to see those dungeons and the Venture mechanic anymore. You know Venture and the dungeons are pretty pretty much closely tied, right?</v>
+
+00:52:32.270 --> 00:52:38.980
+<v Chris Peeler>Looking around for more questions here, We have time for just a few more before we wrap it up here for the day,</v>
+
+00:52:40.350 --> 00:52:41.040
+<v Chris Peeler>hmm.</v>
+
+00:52:41.640 --> 00:52:43.920
+<v Meris Mullaley>What's everybody's favorite DND class to play?</v>
+
+00:52:45.450 --> 00:52:55.360
+<v Chris Peeler>Ohh gosh I had a blast. One time I played a a cleric who? Ohh gosh it's been several years now.</v>
+
+00:52:56.540 --> 00:53:02.110
+<v Chris Peeler>The the Forgotten Realms God of judgment and the afterlife and trying to remember their name</v>
+
+00:53:04.180 --> 00:53:12.370
+<v Chris Peeler>torn it sounds that sounds right. But yeah, it was a a cleric with who worshipped that deity who was just like,</v>
+
+00:53:14.580 --> 00:53:25.870
+<v Chris Peeler>and they were just sort of this like depressive, like existential guy that was obsessed with making sure that the undead were never around. That was that was a great campaign.</v>
+
+00:53:28.730 --> 00:53:30.500
+<v Max McCall>Yeah, alright, you Maris.</v>
+
+00:53:31.290 --> 00:53:44.570
+<v Meris Mullaley>I I've most recently played a monk. I'm kind of Most of my characters in the past have been rogues or Rangers, but then I forgot. Even when I'm rogues I always end up being like</v>
+
+00:53:45.210 --> 00:53:51.040
+<v Meris Mullaley>lawful good. So it's this strange, like I'm the rogue that won't break into things</v>
+
+00:53:53.430 --> 00:53:56.560
+<v Meris Mullaley>I know, but I make all the friends.</v>
+
+00:53:57.580 --> 00:53:58.010
+<v Max McCall>That's good,</v>
+
+00:53:58.850 --> 00:54:06.740
+<v Max McCall>Yeah. Figure on party face, actually. Also currently playing a monk who doesn't wear armor because he thinks he can't die and he's wrong. Very exciting.</v>
+
+00:54:07.650 --> 00:54:12.120
+<v Meris Mullaley>I know, but not wearing armors would get you extra bonuses as a monk, so would you put on the armor?</v>
+
+00:54:12.880 --> 00:54:14.490
+<v Max McCall>It's getting all the wrong incentives.</v>
+
+00:54:22.280 --> 00:54:49.500
+<v Chris Peeler>Let's see here a question about whether or not we're going to see any other or anything from that 80s cartoon showing up in the main set of AFR here. Not the cartoon itself doesn't have any relation to the Forgotten Realms. I mean, TMAT did appear in the cartoon also, you know, classic figure in in the Forgotten Realms, but not going to be seeing any of any of that party or the the Dungeon Master from the 80s</v>
+
+00:54:49.570 --> 00:55:00.010
+<v Chris Peeler>Intune showing up in Fr proper. But that secret layer set is there. We have a lot of love for for that classic cartoon. So you'll be able to play with those cards at the very least.</v>
+
+00:55:00.100 --> 00:55:18.420
+<v Meris Mullaley>Yeah, yeah. With Adventures in Forgotten Realms, we kind of default start with 5th edition and the adventures and characters and creatures that have shown up in 5th edition, and then kind of expanded back from there as appropriate for particular characters or particular mechanic needs.</v>
+
+00:55:23.160 --> 00:55:30.520
+<v Max McCall>A lot of the artists, I would say I got the distinct impression probably started in like first second edition just based on</v>
+
+00:55:31.410 --> 00:55:37.660
+<v Max McCall>both literally who some of them were, but also the the nature of the art that was coming back right.</v>
+
+00:55:39.120 --> 00:55:45.040
+<v Max McCall>We're we're we're working on an article about a lot of the the back story of how some of the art came to be, which is</v>
+
+00:55:45.870 --> 00:55:53.220
+<v Max McCall>super, super cool. But there's there's a lot going on with the old. The older shows you can see in the rulebook frames for</v>
+
+00:55:54.530 --> 00:55:56.980
+<v Max McCall>for cluster, gargoyle and and friends.</v>
+
+00:55:58.280 --> 00:55:58.700
+<v Meris Mullaley>Mm-hmm.</v>
+
+00:55:59.920 --> 00:56:30.930
+<v Chris Peeler>Ohh, Going back down here. Sorry, just saw a question from Words 42 asking about the new card treatment that's on Evolving Wilds. They got previewed on Polygon today. Ohh, yes, Sean, I believe, I believe, yeah, we have a Thanksgiving Welds here. This is actually another new thing that we showed off today that we definitely want to showcase with everybody here. These are the module showcase cards that appear on a selection of lands that are in Adventures in the Forgotten Realms.</v>
+
+00:56:31.430 --> 00:56:41.510
+<v Chris Peeler>So what is the deal with this? For, for, for the, for the zoomers and the crowd? For the audience who does not recognize what's going on here? What? What are we doing with these cards?</v>
+
+00:56:43.070 --> 00:56:44.200
+<v Meris Mullaley>There are</v>
+
+00:56:45.760 --> 00:57:05.620
+<v Meris Mullaley>paper adventures from the pre digital dungeons and Dragons eras that those adventure modules they're covers looked very similar to this. Like this frame is evoking those early adventure modules. So for these lands it was evolving. Wilds is, I think, the only</v>
+
+00:57:06.510 --> 00:57:09.000
+<v Meris Mullaley>pre-existing land that</v>
+
+00:57:10.330 --> 00:57:26.810
+<v Meris Mullaley>pre-existing title for a land and the others are are new will be previewed one day soon. But as a card, they're meant to kind of evoke like, ohh, I'm playing this card and that's the, that's this adventure that I would be playing. Even though it it doesn't necessarily</v>
+
+00:57:28.040 --> 00:57:35.130
+<v Meris Mullaley>take you to adventure to venture into a dungeon or anything, but they are definitely evoking those early adventures.</v>
+
+00:57:35.260 --> 00:57:35.780
+<v Max McCall>For.</v>
+
+00:57:36.260 --> 00:57:57.510
+<v Chris Peeler>Yeah, so these are, these are honest to goodness Magic cards. They will be showing up in booster packs. Yeah, similar, similar distribution to other showcase cards you've seen in the past, similar to the Showcase rulebook cards that are also in Adventures in the Forgotten Realms. So this is a really cool throwback. It was, I remember the first time I saw these a while back. It was,</v>
+
+00:57:57.830 --> 00:58:10.510
+<v Chris Peeler>it was a bit of an eye popping moment for me, not gonna lie, but really, really cool to see those. And again, more more classic artists returning to to do some new illustrations for these which has been really read to see.</v>
+
+00:58:11.350 --> 00:58:37.780
+<v Meris Mullaley>I have a quick note I want to make for folks regarding the expansion symbols because you might have noticed on this one, it's not too obvious because it's just a common card. But on some of the other showcase cards, the expansion symbols were showing up like kind of bluish or kind or more of a yellow. So instead of the kind of metallic silver and gold and</v>
+
+00:58:39.010 --> 00:58:47.760
+<v Meris Mullaley>and coppery mythic orange for the showcase cards, which are illustrated in kind of a very flat color space,</v>
+
+00:58:48.750 --> 00:59:03.590
+<v Meris Mullaley>our normal expansion symbol colors just looked weird. And so we took a different approach of making them slightly just a solid color kind of to play into that same flat illustration. So it might be a different color than your normal</v>
+
+00:59:04.550 --> 00:59:07.680
+<v Meris Mullaley>expansion symbol, but the rarities, they are real.</v>
+
+00:59:09.190 --> 00:59:11.550
+<v Meris Mullaley>And yeah, nothing. That was intentional.</v>
+
+00:59:12.740 --> 00:59:20.530
+<v Chris Peeler>Yeah, nothing. Nothing new about the the function of them, but just a slightly different look to help better match what's going on with everything else going on with the cards.</v>
+
+00:59:20.600 --> 00:59:26.650
+<v Max McCall>That makes sense. I didn't notice those until someone told me, by the way, these are different. And I was like, Oh, yeah, yeah.</v>
+
+00:59:27.180 --> 00:59:31.470
+<v Chris Peeler>Yeah, they just fit in so well with the rest of the design. Sometimes it can be hard to tell.</v>
+
+00:59:32.670 --> 01:00:02.570
+<v Chris Peeler>Well, that's good. We are. Yeah. Job accomplished. Yeah. We are just about out of time here. So the last question that we can answer here, what is the full preview season starting? That is on the 29th. So coming up next week, we'll have even more cards, more things to show off, and we will really get this thing kicking into high gear. So with that in mind, next week Blake will be back, joined by, I believe, James, Wyatt and Jules.</v>
+
+01:00:02.640 --> 01:00:14.620
+<v Chris Peeler>Robbins of the Fr design team and creative team and they'll be talking all about the new previews that are going to be unveiled that week, along with even more looks behind the curtain into how the set was made.</v>
+
+01:00:15.510 --> 01:00:20.050
+<v Chris Peeler>So thanks again very much, Max and Maris for joining us today. It's been great having you.</v>

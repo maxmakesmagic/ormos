@@ -99,6 +99,6 @@ You will, however, be able to snag sweet cards like, oh, I dunno, [Blightsteel C
 
 ![Blightsteel Colossus](https://media.wizards.com/2020/images/daily/en_pBRqP9PVjd.png)![Showcase Blightsteel Colossus](https://media.wizards.com/2020/images/daily/en_9v7Ef0mvHD.png)
 
-And if that's not enough of a teaser for you, head on over to [@Wizards\_Magic](https://twitter.com/wizards_magic) to vote on which of four mystery cards you'd like Blake and Steve to preview this afternoon on Weekly MTG!
+And if that's not enough of a teaser for you, head on over to [@Wizards\_Magic](https://twitter.com/wizards_magic) to vote on which of four mystery cards you'd like Blake and Steve to preview this afternoon on [Weekly MTG](/podcasts/1c83c65ba991560f53c8edaea7f2bfbb85de853e07a3a30dab9183d56f2296fb)!
 
 August 7 may seem like forever away from now, but it'll pass in the blink of an eye. (Or two eyes? DOUBLE!) If you can tide yourself over until late July, we'll be back to begin previewing the whole set.

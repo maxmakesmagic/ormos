@@ -1,0 +1,1402 @@
+WEBVTT
+
+00:00:05.990 --> 00:00:10.240
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. I'm Blake Rasmussen.</v>
+
+00:00:10.330 --> 00:00:13.740
+<v Steve Sunu>I'm Steve Sunu and we have two very special guests here with us today.</v>
+
+00:00:13.850 --> 00:00:17.760
+<v Blake Rasmussen>Two players of the year? Yeah, One current, one former.</v>
+
+00:00:20.830 --> 00:00:28.020
+<v Blake Rasmussen>We're lucky enough to have Brad Nelson and Luis Salvatto in the building this week. What were you guys doing here?</v>
+
+00:00:28.450 --> 00:00:30.220
+<v Brad Nelson>We helped design the new cards.</v>
+
+00:00:30.330 --> 00:00:32.560
+<v Steve Sunu>Really. Sure. Yeah, right. Of course, yes.</v>
+
+00:00:32.570 --> 00:00:35.680
+<v Luis Salvatto>Yeah, it's just took 20 hours flight to be here with you so.</v>
+
+00:00:37.100 --> 00:00:38.080
+<v Brad Nelson>For the show.</v>
+
+00:00:39.250 --> 00:00:45.330
+<v Blake Rasmussen>For those who don't know, these two guys are sporting some jerseys from the MPL, the Magic Pro League.</v>
+
+00:00:45.340 --> 00:00:46.010
+<v Steve Sunu>Yes, indeed.</v>
+
+00:00:46.020 --> 00:00:58.530
+<v Blake Rasmussen>That's why they were in the building this week. We had all 32 members of the league in the building to learn about a ton of stuff, to get a bunch of information downloaded into your brain.</v>
+
+00:00:58.540 --> 00:01:02.230
+<v Steve Sunu>Most of which we can't share with you here on street today, but soon.</v>
+
+00:01:02.240 --> 00:01:02.830
+<v Brad Nelson>Soon.</v>
+
+00:01:04.220 --> 00:01:09.490
+<v Blake Rasmussen>So what talk us through? What were some of the things you guys were doing this week that you can talk about?</v>
+
+00:01:10.590 --> 00:01:12.620
+<v Brad Nelson>Two, can we get a lawyer present? No.</v>
+
+00:01:14.790 --> 00:01:15.700
+<v Blake Rasmussen>I'm as close as you're.</v>
+
+00:01:15.710 --> 00:01:23.000
+<v Brad Nelson>Gonna get. Yeah, that's probably true. No, it was fun. It's just a just a chance for all of us to get together to</v>
+
+00:01:24.580 --> 00:01:36.030
+<v Brad Nelson>talk about all the potentials of streaming and the new world that we're all going to be a part of. I don't think that this is privileged information, but we learned how to stream from the Brian Kibler.</v>
+
+00:01:36.560 --> 00:01:37.200
+<v Luis Salvatto>Yes.</v>
+
+00:01:37.740 --> 00:01:38.190
+<v Steve Sunu>Yeah.</v>
+
+00:01:38.200 --> 00:01:39.590
+<v Blake Rasmussen>He brought the Dragon Master.</v>
+
+00:01:39.600 --> 00:01:40.610
+<v Brad Nelson>Dragon Master himself.</v>
+
+00:01:40.700 --> 00:01:41.500
+<v Blake Rasmussen>He knows a thing or two about.</v>
+
+00:01:41.510 --> 00:01:44.900
+<v Brad Nelson>Streaming yeah so just I mean just</v>
+
+00:01:45.660 --> 00:02:12.090
+<v Brad Nelson>a lot of us have been playing magic for a long time in a traditional sense, if I, if I may umm and this is a whole new world that that's coming in 2019. So just having an opportunity to come out here and get a good grasp on what to expect and to just get to really introduce yourselves to everyone. Because even though a lot of us have shared a lot of victories and and some defeats with each other,</v>
+
+00:02:14.870 --> 00:02:18.590
+<v Brad Nelson>now we got a chance to meet the people we didn't know from the MPL.</v>
+
+00:02:18.640 --> 00:02:39.790
+<v Luis Salvatto>Yes, we also learn a lot of like inside stuff about streaming that you you never know until you start to stream a lot. Brian told us a lot of stuff and we learn a few things about arena and all the technical in the game. So it was really good and fun week. We also play a lot of magic, so.</v>
+
+00:02:40.320 --> 00:02:41.040
+<v Steve Sunu>That's always a good.</v>
+
+00:02:41.050 --> 00:02:43.580
+<v Blake Rasmussen>Time it is. So this today's show,</v>
+
+00:02:43.650 --> 00:02:49.110
+<v Blake Rasmussen>it's all about the MPL and these guys. We're gonna talk some standard and stuff too, because we're a bunch of Magic players putting room together.</v>
+
+00:02:49.720 --> 00:02:51.350
+<v Steve Sunu>It will eventually gravitate to that.</v>
+
+00:02:51.360 --> 00:03:09.700
+<v Blake Rasmussen>Anyway, but we're also going to take your questions, so feel free to put your questions in chat. I'll be looking at them here on my phone and pulling them up and ask them of Brad, Luis or generally about the MPL. We'll answer what we can, but let's start with you guys are pretty new to streaming, right?</v>
+
+00:03:10.620 --> 00:03:17.390
+<v Luis Salvatto>I'll let you yes, I'm I'm really new like ice cream. She just a few times mostly before the</v>
+
+00:03:18.140 --> 00:03:28.910
+<v Luis Salvatto>they play off. I remember that I was selected to stream but I never did this streams before so it's really new for me. Hmm, so I'm learning in the process.</v>
+
+00:03:29.220 --> 00:03:48.150
+<v Brad Nelson>For me, it's a little different. I've been making a lot of content for many years. I streamed back when Twitch wasn't even called Twitch for just a small period of time. I've done, you know, the versus live series for, for many years and I started streaming, but</v>
+
+00:03:48.220 --> 00:04:08.740
+<v Brad Nelson>I, I honestly didn't like doing it on, on Midco. Just too many clicks. It was for, for how I want to perform and how I want to do it. It just, I wanted a faster, more easy, you know thing. So once arena came out, I was all in for streaming. And it is a world that I'm familiar with, but not as entrenched as I'm going to become.</v>
+
+00:04:09.190 --> 00:04:17.890
+<v Blake Rasmussen>I mean, when players think of you guys, they, they, you know, you're at the top of the game, they think of you as pros, pros, you've got this magic thing down, but how little?</v>
+
+00:04:19.880 --> 00:04:20.250
+<v Brad Nelson>You have.</v>
+
+00:04:20.580 --> 00:04:22.010
+<v Steve Sunu>Both your player of the year.</v>
+
+00:04:23.960 --> 00:04:26.320
+<v Brad Nelson>We had to beat a person for it though.</v>
+
+00:04:26.660 --> 00:04:36.070
+<v Luis Salvatto>That's true. A lot of times I receive questions about always could you recommend me cyber for this day or how? And I say, oh, I wish I knew this.</v>
+
+00:04:37.960 --> 00:04:39.300
+<v Luis Salvatto>I wish I know this.</v>
+
+00:04:40.260 --> 00:04:47.710
+<v Blake Rasmussen>But this is a whole different world. Streaming is a whole different. How have you guys found dipping into that community so far?</v>
+
+00:04:49.190 --> 00:04:50.950
+<v Brad Nelson>Let me start with this because I</v>
+
+00:04:52.290 --> 00:05:22.230
+<v Brad Nelson>I started streaming before before even I heard about the MPL once once arena came out, I played arena for a weekend with my fiance and we made two accounts and we played a game and then my cards talked to me and I was like wow. And we spent three days straight that weekend. That's all we did. We didn't do our dishes or laundry. We just played gives Ravnica sealed 3 days straight. And I was like this is this is the future. Like, I've been playing Magic for a very long time. Like you said,</v>
+
+00:05:22.310 --> 00:05:29.240
+<v Brad Nelson>we're very established and it was starting to become a grind. You're, you know, the years kind of bled together.</v>
+
+00:05:29.310 --> 00:05:31.660
+<v Steve Sunu>Yeah, they start coming. They don't stop coming. Yeah.</v>
+
+00:05:34.970 --> 00:05:36.840
+<v Brad Nelson>Is this what kind of show this is?</v>
+
+00:05:37.290 --> 00:05:40.820
+<v Steve Sunu>That's a little bit, little bit, but no, it it does get to become a.</v>
+
+00:05:40.830 --> 00:05:53.320
+<v Brad Nelson>Little bit, yeah. And it was losing like that, that feeling. And the first time I saw a card come to life on the screen, I've wanted that for years and that's it rejuvenated me. So</v>
+
+00:05:55.210 --> 00:05:56.620
+<v Brad Nelson>what was the initial question?</v>
+
+00:05:58.090 --> 00:05:59.180
+<v Brad Nelson>I could talk for hours.</v>
+
+00:05:59.190 --> 00:06:00.470
+<v Blake Rasmussen>About that, just really excited.</v>
+
+00:06:00.480 --> 00:06:01.970
+<v Brad Nelson>About Yeah, I just don't wanna go too.</v>
+
+00:06:01.980 --> 00:06:03.990
+<v Blake Rasmussen>Far off #sponsored but.</v>
+
+00:06:05.080 --> 00:06:06.010
+<v Brad Nelson>Thank you, Blake.</v>
+
+00:06:06.060 --> 00:06:15.590
+<v Blake Rasmussen>He's genuinely excited. I know, I know this for a fact. He's been, he's been talking my ear off this afternoon about it. But the community. How have you found the commute? The streaming community?</v>
+
+00:06:15.600 --> 00:06:27.530
+<v Brad Nelson>Yeah, unbelievable. I've ever since I've started, everyone in my in my own personal chats has been phenomenal. I've gotten to interact with Jeff Hoogland and Jim Davis and Amazonian.</v>
+
+00:06:28.110 --> 00:06:30.360
+<v Brad Nelson>The Amazonian or is it Amazonian?</v>
+
+00:06:30.370 --> 00:06:32.160
+<v Blake Rasmussen>I think. I think her channels just Amazonian.</v>
+
+00:06:32.170 --> 00:06:44.150
+<v Brad Nelson>Amazonian. Yeah. And, And she was awesome. And I can say that my close friend Brian Brandon has also felt the same. It's so much better than I actually thought it was going to be. And I thought it was going to be good. OK.</v>
+
+00:06:45.620 --> 00:06:53.640
+<v Luis Salvatto>Tough decision about streaming in English or in Spanish? Yeah sure. And I end up choosing mostly Spanish because.</v>
+
+00:06:53.650 --> 00:06:54.590
+<v Brad Nelson>The big reveal.</v>
+
+00:06:56.310 --> 00:06:57.100
+<v Brad Nelson>Remember, Like what?</v>
+
+00:06:57.110 --> 00:07:25.880
+<v Luis Salvatto>Language, well, I, I was streaming Spanish mostly because there's a lot of people who wants to see content. Mm-hmm. So from origin and Spain. So I receive a ton of messages saying we really want you to stream in Spanish. And so it's like it's like 2 walls because you cannot like stream in both languages one day another. So it's been really hard to choose but I will start streaming</v>
+
+00:07:25.960 --> 00:07:37.840
+<v Luis Salvatto>Spanish and see how it goes. But always they all the people is invited to my stream and I can answer all in questions in English also. But I will mainly talk in Spanish in Mr.</v>
+
+00:07:39.170 --> 00:07:45.590
+<v Blake Rasmussen>So we've got a few questions from chat already streaming Ohh yeah ready alright yeah they're fired up They're.</v>
+
+00:07:45.600 --> 00:07:49.800
+<v Brad Nelson>Ready to go? I learned how stream labs or OBS works. Yeah. What kind of technical?</v>
+
+00:07:49.810 --> 00:07:52.080
+<v Blake Rasmussen>Questions. Well, one of one of the</v>
+
+00:07:54.660 --> 00:08:00.570
+<v Blake Rasmussen>one of the questions was what is your streaming setup, camera, microphone that all that?</v>
+
+00:08:00.580 --> 00:08:23.490
+<v Brad Nelson>Sort of cool. I don't know how to answer this. Expensive, expensive no. So I have two giant monitors now I've got a wide screen monitor and a big 33 inch just to play on and then I've got an additional 32 inch wide that is able to like break into like effectively 2 spots for all the programs and already I can see that I could</v>
+
+00:08:23.640 --> 00:08:40.350
+<v Brad Nelson>add another one for other like things. They kind of that screen kind of gets jumbled as I'm streaming. I got one of the arms for for my mic. OK, and I mean, I don't know why I think this like I, I play magic professionally. I work in studio sometimes and and provide content and</v>
+
+00:08:41.190 --> 00:08:51.190
+<v Brad Nelson>I always thought that was just for the pros. I, you know, like just like you have to be someone special to have one of those. And when I set mine up I'm like I am someone special.</v>
+
+00:08:51.710 --> 00:08:53.070
+<v Blake Rasmussen>This is how I know I've made it.</v>
+
+00:08:53.080 --> 00:08:53.600
+<v Brad Nelson>Exactly.</v>
+
+00:08:53.610 --> 00:08:54.840
+<v Steve Sunu>I haven't are you have the.</v>
+
+00:08:54.850 --> 00:08:55.240
+<v Blake Rasmussen>On my.</v>
+
+00:08:55.250 --> 00:09:11.300
+<v Brad Nelson>Microphone, but the most special thing I have is I upgraded my camera because it was a little blurry, a little outdated. And then I just had online around and I had a cat and I had to stand and I was like, I have a cat Cam. So I know I have a cat cab and that's that's why my setup.</v>
+
+00:09:11.370 --> 00:09:11.730
+<v Blake Rasmussen>OK.</v>
+
+00:09:12.300 --> 00:09:30.740
+<v Luis Salvatto>Well, I I both are like super fast computer. She has to run the game on the stream smoothly and I have a really good webcam to two screens also. And nowadays I have a headphones with the mic, but I'm planning to buy like a special meet to have a good voice in this room.</v>
+
+00:09:30.750 --> 00:09:31.310
+<v Brad Nelson>Yeah, that's.</v>
+
+00:09:31.320 --> 00:09:33.200
+<v Steve Sunu>Very want to hear your wonderful voices.</v>
+
+00:09:33.500 --> 00:09:41.540
+<v Brad Nelson>I found that I found it very important. I I've had a lot of Mike issues even though I've been willing to purchase. So like, I just couldn't get like have a snowball.</v>
+
+00:09:41.610 --> 00:10:04.110
+<v Brad Nelson>I don't know if I'm breaking them or the how fragile they are, but like I've had a few mics that I just can't get right. And then I finally got one. I'm, I'm working with someone that's helping with like a lot of these decisions and I got 1 and, and I love it. So but you just need a good mic because bad audio is is it's hard to to to have a good viewing experience.</v>
+
+00:10:04.620 --> 00:10:05.220
+<v Blake Rasmussen>If they can.</v>
+
+00:10:05.230 --> 00:10:11.230
+<v Luis Salvatto>Here it's really annoying when you see someone like on the audience is bad, so it's really important</v>
+
+00:10:11.620 --> 00:10:12.360
+<v Luis Salvatto>you on the video.</v>
+
+00:10:13.430 --> 00:10:17.480
+<v Blake Rasmussen>Another question from chat, what was the biggest hurdle to setting up your streaming initially?</v>
+
+00:10:18.330 --> 00:10:28.960
+<v Brad Nelson>How many this is, this is, this is like a triathlon of problems that I I went through because it almost felt like every time we'd fix something, there was like 2 more possibilities and one more issue. Yeah,</v>
+
+00:10:30.740 --> 00:11:00.260
+<v Brad Nelson>but the biggest hurdle was just getting a good quality stream because I don't know what happened, but my computer was fine for a while and then it just wasn't working. I didn't know what. So I just got everything upgraded. I rebuilt the same computer. And then once that happened then I had upload speed issues. I was getting 350 download and two upload because there was a there was some issue with a neighbor that was causing causing the upload to go down and they fixed it in like 3 days. But like,</v>
+
+00:11:00.330 --> 00:11:13.370
+<v Brad Nelson>they had this Ferrari, right? I just bought this Ferrari computer and like, I can't use it. I could download a movie like that and I couldn't even send an e-mail. I was like, why is this happening to me? Like why?</v>
+
+00:11:15.130 --> 00:11:41.500
+<v Luis Salvatto>Well, for me it was pretty much the same. The the biggest issue is the Internet because usually you don't care too much about the upload speed. But if you are streaming, you realize that even if you have 100 megabytes of download, you really need upload and there's not a common thing. So I ask for a special service and now I have like a good upload speed. So that was one of the tricky things about the the Internet.</v>
+
+00:11:42.410 --> 00:11:45.000
+<v Blake Rasmussen>We're going to come back to chat questions,</v>
+
+00:11:45.070 --> 00:12:06.820
+<v Blake Rasmussen>so keep asking. I'm writing down all the good ones, but I wanted to move back a little bit to this is the first year of the Magic Pro League and you guys didn't know it was coming. We talked to you guys before we announced anything publicly. What was it like getting that call, getting the invite into the MPL? Louise, let's start with.</v>
+
+00:12:06.830 --> 00:12:15.240
+<v Luis Salvatto>You. Well, I was at my home at one point, someone from Wizards told me. Are you able to have a phone call</v>
+
+00:12:15.370 --> 00:12:22.320
+<v Luis Salvatto>tomorrow? And I say OK, this is big. No one calls you from reasons SO.</v>
+
+00:12:25.700 --> 00:12:28.610
+<v Brad Nelson>They're gonna ask me some stupid question that's gonna be.</v>
+
+00:12:29.120 --> 00:12:44.150
+<v Luis Salvatto>No, no, because I usually receive a lot of emails and answer and offers like for the first stream. But when I received that e-mail, I was logged. OK, this is will be be well, it is big, so I'm really happy.</v>
+
+00:12:45.920 --> 00:12:53.150
+<v Luis Salvatto>We need to figure out how will be this year. It's been awesome. Yeah. And it even didn't start yet. Yeah.</v>
+
+00:12:54.860 --> 00:13:14.490
+<v Brad Nelson>For, for me, like I said, I, I got like, like can I take a call and I'm like, ohh, it's gonna be some like something small, you know, not, not stupid, but like, you know, like something like, what do you think of this direction? What do you think of, like maybe a small change to something or, you know, yeah.</v>
+
+00:13:15.840 --> 00:13:16.780
+<v Blake Rasmussen>Tournament challenge or?</v>
+
+00:13:16.790 --> 00:13:45.660
+<v Brad Nelson>Some, you know, like once or twice in my career, somebody from from R&amp;D would be like, hypothetically, if you could change one thing about this format, what would it be? Yeah. And then, you know, just questions like that. So I thought maybe it was gonna be something small and like that. And then I got asked, is there anyone in the room? And I'm like my fiance, why? And they're like, well, could, could. Well, no, she can stay. I'm like, OK. And then as the information came, I honestly, I was like,</v>
+
+00:13:45.850 --> 00:13:46.660
+<v Brad Nelson>like a cartoon, like,</v>
+
+00:13:50.630 --> 00:13:52.160
+<v Brad Nelson>you know, and</v>
+
+00:13:53.620 --> 00:14:23.310
+<v Brad Nelson>it was, it was really awesome. And it's, it's a big change in a big step. But I mean, so it was arena and like, it's, it's really tough. Obviously, like I'm part of the PL. now and, and, and a lot of that has to do with, with, with arena. And it's, it's hard to believe that, that what I say is genuine, but like, it's, the program pretty much is what I wanted five years ago.</v>
+
+00:14:23.410 --> 00:14:53.430
+<v Brad Nelson>Like, if I could dream, like I always thought, like, like what I want is my cards to come to life, you know, like, I want them to feel more than just, you know, like, I don't want my Internet experience to be a simulation of, of playing traditional magic. And, and I mean, it's, it's awesome. So I've, I've been very excited about Magic for, for a few months now, very cool. Or a couple of months. I guess it's it's felt the last two months of my life has felt much longer than two months</v>
+
+00:14:53.710 --> 00:14:54.370
+<v Brad Nelson>a lot.</v>
+
+00:14:54.380 --> 00:14:55.950
+<v Blake Rasmussen>Of hard was it to keep that secret.</v>
+
+00:14:55.960 --> 00:14:56.620
+<v Steve Sunu>Yeah, that's what I.</v>
+
+00:14:56.630 --> 00:15:12.460
+<v Brad Nelson>Want not hard, not hard at all. Not hard at all. I mean, if if you tell me a secret that's like something small and integrating it, sure, I'm gonna wanna tell people. But you tell me something and I'm like, I do not want to ruin any chances. Yeah, no.</v>
+
+00:15:12.830 --> 00:15:17.140
+<v Luis Salvatto>Your life is going to change so big. Could you keep the secret? Yes,</v>
+
+00:15:18.990 --> 00:15:20.220
+<v Luis Salvatto>please, of course.</v>
+
+00:15:20.910 --> 00:15:23.740
+<v Blake Rasmussen>How is this changing your life? Yeah, should bring that up.</v>
+
+00:15:23.810 --> 00:15:25.430
+<v Brad Nelson>Ohh well,</v>
+
+00:15:27.220 --> 00:15:57.380
+<v Brad Nelson>like I said, I I've spent many years playing magic and I I love magic, but there's aspects of the game that just kind of got born like when you hit your hundredth Grand Prix, like I hit my 100th Grand Prix this last year. And I was like, I've been doing this a long time, going to these same convention centers. Like I would be like, have I went to this airport and then I'd get out and I'm like, I've eaten at that restaurant. You know, the feeling, just I wanted something to change and just this year it feels like it's going to there's</v>
+
+00:15:57.450 --> 00:16:27.830
+<v Brad Nelson>there's a new program that that is awesome and Wizards is clearly very excited about it. And I mean, The thing is, we don't know what's actually going to change, right? Like we don't know everything. The whole scope. We just know the push and with the MPL, there's a lot of like security, at least for this year, and to make sure that like, I'm doing the best I can do within this game and I don't have to really worry about</v>
+
+00:16:27.910 --> 00:16:31.690
+<v Brad Nelson>like all the little small things. Would you like to sing that song?</v>
+
+00:16:34.840 --> 00:16:36.210
+<v Brad Nelson>No. No.</v>
+
+00:16:36.500 --> 00:16:38.470
+<v Blake Rasmussen>That's the lawyer in me.</v>
+
+00:16:38.480 --> 00:16:39.550
+<v Brad Nelson>Yeah.</v>
+
+00:16:39.640 --> 00:16:42.450
+<v Blake Rasmussen>Not really a lawyer but I play 1.</v>
+
+00:16:42.460 --> 00:16:43.290
+<v Steve Sunu>On bug at the bottom,</v>
+
+00:16:46.950 --> 00:16:48.950
+<v Steve Sunu>Louise, what about you? How was your? How was your life changed?</v>
+
+00:16:49.010 --> 00:17:15.150
+<v Luis Salvatto>Well, I, I had like a few years traveling a lot just the same as Brad, but living in Argentina is really hard and super expensive to travel. So now that I'm the MPL, I will travel a bit less or maybe more times, but less time since I don't need to play too many GPS. And of course having a year of like a job in in the game that you love is really</v>
+
+00:17:15.870 --> 00:17:32.840
+<v Luis Salvatto>it feels like we are like part of something really big. Before we were just players. And if you don't have success one like if you have bad six months, you are out. So now it feels really good to be part of this, and of course we will continue to be.</v>
+
+00:17:33.110 --> 00:17:44.920
+<v Brad Nelson>One thing to clarify for me, at least, I don't want to speak on your behalf, but the one thing that's not changing is the visibility and, and the, the, the content and being out there.</v>
+
+00:17:45.240 --> 00:18:15.950
+<v Brad Nelson>If I had to say my favorite thing as as a magic layer is the discovery of a new deck. And then if I did well with it at a tournament, the content that I produced the week after or the week before. I do that like when I, when I, when I am able to provide the world a decklist and a primer for the sideboard. Like my, my goal honestly is for someone to just take like a prepackaged thing for me and take it to Friday night Magic in it to function. That's has been something that I pride myself on and now I just can cut</v>
+
+00:18:16.020 --> 00:18:46.100
+<v Brad Nelson>out the 30 or 40 days in airports and, and a lot, just a ton of extra travel. I want to focus on content this year. I already did before I even heard of the MPL. Like the moment I saw arena, I was like, I am going to transition my life. And then I also got that call. So just it worked out really well. But like I knew that I was going to be taking a step back from going to every single tournament in the year and I was going to work more towards content and streaming and stuff like that. And, and here we are and it's finally starting.</v>
+
+00:18:46.190 --> 00:18:46.550
+<v Brad Nelson>And</v>
+
+00:18:47.220 --> 00:18:57.670
+<v Brad Nelson>I mean, I, I only got to stream for a couple weeks and I'll be coming back. I mean, in fact, tomorrow I'm, I'm, I'll be, I'll be back on the other side of the country streaming and</v>
+
+00:18:58.660 --> 00:19:01.150
+<v Brad Nelson>and I'm just looking so forward to it, yeah.</v>
+
+00:19:01.280 --> 00:19:12.730
+<v Blake Rasmussen>Well, let's Speaking of your streams, Sean, can we put up their Twitch channels so that we can talk a little bit about what people can expect from.</v>
+
+00:19:13.600 --> 00:19:14.300
+<v Brad Nelson>Competition.</v>
+
+00:19:15.810 --> 00:19:17.260
+<v Blake Rasmussen>Ohh, you know he's in Spanish.</v>
+
+00:19:17.270 --> 00:19:18.060
+<v Brad Nelson>Yeah.</v>
+
+00:19:18.400 --> 00:19:19.710
+<v Steve Sunu>Different, different audiences.</v>
+
+00:19:19.760 --> 00:19:21.640
+<v Brad Nelson>I got Rosetta Stone I'm working on.</v>
+
+00:19:23.020 --> 00:19:30.320
+<v Blake Rasmussen>So talk a little bit to the audience about what they can expect out of your streams. At least we can start with you because you mentioned yours is going to be in.</v>
+
+00:19:30.330 --> 00:19:45.990
+<v Luis Salvatto>Spanish, well, I will try to play as much as constructed, the same as limited, even if limited is a bit awkward sometimes playing in Arena, but it's really good the game, it's really good Drafting sometimes is is different,</v>
+
+00:19:46.470 --> 00:20:15.880
+<v Luis Salvatto>but I will play as much as limited as constructed. So I'm trying to hurt the people and try to give some insights in the game and try to answer all the the question and trying new things. As Brad says, we have the opportunity to try a lot of things and show to the people that the game has a lot of different options to choose. So I will we will have the the time to make a good use of the time I say.</v>
+
+00:20:16.460 --> 00:20:24.530
+<v Brad Nelson>I'm taking a very different approach to how I'm going to stream. I don't, I don't know if.</v>
+
+00:20:24.580 --> 00:20:25.910
+<v Steve Sunu>So before the stream started.</v>
+
+00:20:25.920 --> 00:20:26.670
+<v Brad Nelson>They we.</v>
+
+00:20:28.230 --> 00:20:29.710
+<v Steve Sunu>To make sure that they were appropriate.</v>
+
+00:20:32.950 --> 00:20:39.790
+<v Blake Rasmussen>Louise, before we move back to Brad, what do you have a schedule that you're gonna be streaming on? Is it going to be kind of ad hoc?</v>
+
+00:20:39.800 --> 00:21:01.030
+<v Luis Salvatto>For a little while to start in the beginning I will stream on Tuesday and Thursday in from like 2:00 PM to 7:00 PM on my time so in Argentina, but I will see how it goes and have some hours other days. So at the beginning I will start with that quantity of hours, but</v>
+
+00:21:01.230 --> 00:21:03.850
+<v Luis Salvatto>will stream a bit more when I get used to.</v>
+
+00:21:04.280 --> 00:21:05.760
+<v Blake Rasmussen>So, alright, Brad, we're.</v>
+
+00:21:05.770 --> 00:21:31.260
+<v Brad Nelson>You so starting next week, actually my brother and I are going to be starting a project called the Bass Pro Battles and we are going to be both on our own independent streams and actually play testing for the Cleveland Mythic Championship. So we will be using Arena to simulate the way that we test in in in person to try to get through all of these cards,</v>
+
+00:21:31.330 --> 00:21:55.370
+<v Brad Nelson>the sideboard plans and all of this stuff. So we'll be direct challenging each other and discussing things with each other during our live streams and that's going to be fun. So we're going to do that Monday, Wednesday and Thursday night next week. And I'll also be streaming a few other times. I don't have the exact schedule set up, but I'm going to have a lot of streams leading into the next few weeks, getting ready for the tournament,</v>
+
+00:21:56.060 --> 00:22:03.960
+<v Brad Nelson>the championship, and then probably leading up into the next tournament. And then probably, well, I'm gonna still have to go to a lot of tournaments, aren't I? I'm just starting to realize that.</v>
+
+00:22:03.970 --> 00:22:08.040
+<v Steve Sunu>Yeah, you. Yeah, tournaments are still a thing.</v>
+
+00:22:08.080 --> 00:22:12.890
+<v Blake Rasmussen>Yeah, we've got Cleveland coming up in February,</v>
+
+00:22:13.740 --> 00:22:18.880
+<v Blake Rasmussen>yes. And then we've got the Mythic Invitational coming up at the end of.</v>
+
+00:22:18.890 --> 00:22:21.270
+<v Steve Sunu>March at PAX East State Boston. Yep.</v>
+
+00:22:21.480 --> 00:22:25.050
+<v Blake Rasmussen>We went to London after that and yeah, things are happening.</v>
+
+00:22:26.370 --> 00:22:32.330
+<v Blake Rasmussen>What? So Brad, it sounds like you're mostly going to be streaming constructed. Is that accurate?</v>
+
+00:22:32.340 --> 00:22:45.890
+<v Brad Nelson>Yeah, I've, I've decided to, I'm going to probably, if I had to guess, 80 or 90% of my contents going to be standard and I will be doing my best to provide a fun but educational informative stream.</v>
+
+00:22:46.740 --> 00:22:53.130
+<v Brad Nelson>And then the other 10 to 20% will be Twitch tat teaching me how to play limited. OK, so it's going to be a.</v>
+
+00:22:53.930 --> 00:22:56.890
+<v Blake Rasmussen>Little given standard they.</v>
+
+00:22:56.900 --> 00:23:10.990
+<v Brad Nelson>Teach you Yes, yes, there are ways that the information is very easy for them to tell me what picks to take. And I don't know which one to take. I can act like it, like I'll be like, what should I take it Then? You know, some people will say this and I'm like, clearly I was gonna take that one, but I have no clue.</v>
+
+00:23:11.200 --> 00:23:16.710
+<v Steve Sunu>You you can hear you can hear everybody in Twitch chat right now being like Wednesday stream Wednesday. What's he doing that?</v>
+
+00:23:16.820 --> 00:23:23.420
+<v Blake Rasmussen>Wanna tell him they're saying always listen to chat? Absolutely obviously What? So what do you playing in standard right now?</v>
+
+00:23:23.430 --> 00:23:24.430
+<v Steve Sunu>Brad Yeah, let's talk about.</v>
+
+00:23:24.440 --> 00:23:26.960
+<v Brad Nelson>Standard yeah, yeah, everything. I</v>
+
+00:23:28.450 --> 00:23:30.990
+<v Brad Nelson>I guess the card that</v>
+
+00:23:31.630 --> 00:24:01.900
+<v Brad Nelson>there's two cards that I'm most interested in exploring further. One is Judith, because Judith just works so well with so many different types of cards. It has both 2 relevant abilities that really interact with combat. I do like a lot of combat. It's very Abzan aggro esque going back to those days where it's a three job that helps pump everything else. I like the idea that it works really well with Knight of Grace and Malice along with the Vanguard where you just have a suite of two drops that have 4 power that are difficult to</v>
+
+00:24:01.970 --> 00:24:27.360
+<v Brad Nelson>meet in combat. Just a A4 you know two first striking creature seems seems pretty good, but also it can take down a card like a Lyra even or an Aralia because of Judith secondary ability of dealing one damage. The other one is Hydroid Krasis. I pretty much want to throw that into every single deck that I possibly can to see where it best fits that ones like less cool and fun right? It's just really powerful.</v>
+
+00:24:27.370 --> 00:24:31.840
+<v Steve Sunu>It's just played with that card unlimited, and every time I've resolved it, every time I've cast it, it's just.</v>
+
+00:24:31.980 --> 00:24:32.860
+<v Brad Nelson>Bonkers ohh.</v>
+
+00:24:32.870 --> 00:24:38.540
+<v Steve Sunu>Yeah, like cast it, draw some cards, gain some life. Doesn't matter if they counter it, you still get to draw cards in gain life.</v>
+
+00:24:38.550 --> 00:24:51.580
+<v Brad Nelson>It's ohh, yeah. So it's really great. So yeah, those are the 2 cards that I'm most focused on. I stay as far away from Teferi as I can. I'll play, I'll play cards like that when when they're.</v>
+
+00:24:52.330 --> 00:24:53.840
+<v Steve Sunu>Smiling with plays being like.</v>
+
+00:24:55.110 --> 00:25:01.750
+<v Brad Nelson>Look, I played, I played, I played Teferi at PT Dominaria and I did well with it. I even like 2 of the matches.</v>
+
+00:25:01.990 --> 00:25:06.680
+<v Brad Nelson>That's what the deck were me messing up like 173.</v>
+
+00:25:06.690 --> 00:25:12.500
+<v Luis Salvatto>Yeah, I stay after I after I lose my game, I keep watching bad. Yeah, that was rough.</v>
+
+00:25:12.560 --> 00:25:31.590
+<v Brad Nelson>It was bad. It was hubris. I was 60120 in the tournament, actually 6013 at the time, and I didn't think I could lose to anything. So I played super safe and then I just died to a card I forgot about, even though I, I knew I could have taken a line to win the game. And that for everyone at home, you know, just</v>
+
+00:25:32.000 --> 00:25:36.200
+<v Brad Nelson>just don't, don't let you think, ohh, I can't lose a game because it is.</v>
+
+00:25:36.210 --> 00:25:37.320
+<v Luis Salvatto>So yes.</v>
+
+00:25:37.370 --> 00:25:42.600
+<v Brad Nelson>It's so easy and then and then I probably would have aided and I'd still be here though.</v>
+
+00:25:44.680 --> 00:25:45.680
+<v Blake Rasmussen>Your life would be much.</v>
+
+00:25:45.690 --> 00:25:47.200
+<v Brad Nelson>The same, yeah.</v>
+
+00:25:47.910 --> 00:26:02.460
+<v Steve Sunu>Any any cards like you mentioned Adanto vanguard which is been All Star in standard and a lot of decks you mentioned that of grace knight of malice. Any other cards from non rabbinic allegiance sets that you think are unlocked to this standard with some of the tools that are now available?</v>
+
+00:26:02.530 --> 00:26:12.400
+<v Brad Nelson>This is, you remember earlier when we were talking about like, we really don't know what's going on, but people think we do? All right, So my answer would be yes.</v>
+
+00:26:13.990 --> 00:26:37.280
+<v Luis Salvatto>Yeah, but The thing is the meta game is really good right now. You can play, you can play a lot of Dicks and have good plans to win against any decks. So as you know, my plan is to survive until 2/5 and then play the furry and try to kill all the Judeans and stuff. Yeah, but you never know they they really open right now. Yeah, it's really healthy also.</v>
+
+00:26:37.350 --> 00:26:43.940
+<v Brad Nelson>To answer the question when Guilds of Ravnica came out the the first thing I saw looking at Pelt Collector</v>
+
+00:26:44.040 --> 00:26:44.840
+<v Brad Nelson>and</v>
+
+00:26:45.930 --> 00:26:53.470
+<v Brad Nelson>Fair Oaks no hide Fair Oaks is that these are like gruul cards. Like they feel very like gruel, like maybe like green.</v>
+
+00:26:53.480 --> 00:27:00.150
+<v Luis Salvatto>Splash so merfolks the merfolk or merfolk. Merfolk have a good shot right now. You have a really good options too.</v>
+
+00:27:00.340 --> 00:27:15.980
+<v Brad Nelson>Yeah, that is very true. Like more folk does seem like a tribe that is close, right. And so we'll see how those play out. I don't think that Merfolk will be that good because it has a tough time with go wide white strategies and decks</v>
+
+00:27:16.060 --> 00:27:27.240
+<v Brad Nelson>find finality. One of the things that I'm noticing is a lot of the decks that I'm exploring right now and a lot of the decks that I'm seeing other people play just kind of can't be find finality. It's too, it's still a very, very good Magic card.</v>
+
+00:27:28.630 --> 00:27:41.530
+<v Brad Nelson>So that's that's a concern to a lot of the new strategies. And that's kind of what happens in standard is when especially with like a Ravnica set where they introduce X amount of lands and we have all of these.</v>
+
+00:27:42.140 --> 00:27:42.440
+<v Luis Salvatto>3.</v>
+
+00:27:44.510 --> 00:28:13.600
+<v Brad Nelson>Is that we have these guilds that we've already gotten a few months to explore and fine tune, and then you introduce the other guilds and now like all the Golgari players are like, I've gotten to perfect my craft for three months and the girl players just are starting. And so we'll see these decks, you know, take on different iterations and finally like get all the tweaks out of them. And before that, you're just going to have to run into some of the other cards like find Finale where, you know, I was like this</v>
+
+00:28:14.260 --> 00:28:34.910
+<v Brad Nelson>teamer prime speaker Vanna fair deck is sweet. And then the board stalled and then I got find finality and I'm like, well, this deck is clearly not playable. If if find finality is in the media game because I don't have I don't have ways to punch through and I don't have any way to beat this card and I don't have an and a late game engine. And so all of these things will just come. It's just a trial and error.</v>
+
+00:28:36.300 --> 00:28:45.160
+<v Luis Salvatto>Fact that the birthing pot with legs is an loose so if you puts the ooze guy ohh right so.</v>
+
+00:28:45.170 --> 00:28:45.900
+<v Steve Sunu>Right.</v>
+
+00:28:46.070 --> 00:28:47.080
+<v Luis Salvatto>Because with that.</v>
+
+00:28:47.130 --> 00:29:00.640
+<v Brad Nelson>And then, but then the board gets wrapped and you still have a three five and they have a corner, Sherman says. 97. And then you draw a lot of rolls when you pod into like another two. Drop her Vanity Fair into it.</v>
+
+00:29:01.630 --> 00:29:06.410
+<v Blake Rasmussen>Louise what? So you want to drop to fairy? What cards besides</v>
+
+00:29:06.480 --> 00:29:07.320
+<v Blake Rasmussen>followed Fountain?</v>
+
+00:29:07.650 --> 00:29:08.560
+<v Steve Sunu>And.</v>
+
+00:29:08.840 --> 00:29:10.760
+<v Blake Rasmussen>Wrapping allegiance caught Yuri.</v>
+
+00:29:10.950 --> 00:29:17.060
+<v Luis Salvatto>Well, when they release absorb, it was like, what? What? Really.</v>
+
+00:29:17.110 --> 00:29:18.290
+<v Brad Nelson>Why are you doing this?</v>
+
+00:29:18.330 --> 00:29:36.020
+<v Luis Salvatto>So getting 6 to 12 life in a game is really big, but of course you have a lot of enemies. You have car stereo and you had the new enchantment that prevent to control the creators, but you have also the black white cards that you have mortified. That is really good and it's</v>
+
+00:29:36.490 --> 00:30:02.070
+<v Luis Salvatto>it's always warm because it's a removal that can destroy an escalator or the enchant, the an insolent binding. And also there's a new rough for mana is having restrictive, but I like the how how is control right now? It's hard to figure out how to build a deck, but you have all the tools that you need. You can predict the metagame. You can build a control deck.</v>
+
+00:30:02.780 --> 00:30:06.250
+<v Brad Nelson>Now that I have a platform where I can speak without Brian present,</v>
+
+00:30:06.510 --> 00:30:17.620
+<v Brad Nelson>you need to say that Brian Brown doing. For clarification, Kaya's Wrath is in fact the formatter wrath you're talking about. And the reason I bring this up is because Kayla is who killed the opposite.</v>
+
+00:30:17.630 --> 00:30:18.330
+<v Blake Rasmussen>The algos, right?</v>
+
+00:30:18.340 --> 00:30:33.580
+<v Brad Nelson>Yeah, the Ghost Console and which is my best friend's favorite Magic card, and I don't know why, but I have to keep reminding him that at least on a weekly basis. So I hope they're watching from downstairs. Brian, the Ghost console is no more.</v>
+
+00:30:35.990 --> 00:30:41.870
+<v Blake Rasmussen>Here's a question for you Louise from chat. How is absorb better than sinister sabotage?</v>
+
+00:30:42.680 --> 00:31:02.510
+<v Luis Salvatto>Well, because the server 1 is really good, but three lefts is a lot like it's it's it's an insane amount of life. You realize when you are playing control that having the a really good card in your deck that gives you life is like huge. Each control player should.</v>
+
+00:31:03.840 --> 00:31:04.230
+<v Brad Nelson>No.</v>
+
+00:31:06.220 --> 00:31:11.310
+<v Blake Rasmussen>We had a question earlier in chat, how do you feel about the turbo fog decks?</v>
+
+00:31:11.800 --> 00:31:12.750
+<v Brad Nelson>Next question.</v>
+
+00:31:13.580 --> 00:31:14.030
+<v Luis Salvatto>Well.</v>
+
+00:31:14.100 --> 00:31:16.050
+<v Brad Nelson>You don't wanna hear my answer.</v>
+
+00:31:16.060 --> 00:31:18.560
+<v Steve Sunu>OK, that in itself I think is an.</v>
+
+00:31:18.570 --> 00:31:36.100
+<v Brad Nelson>Answer I despise Nexus of Fate as just a strategy. I don't think it is fun to play against. I don't even think the people that are playing it really. They might play to win. It's a good strategy to win with, but it takes so</v>
+
+00:31:36.180 --> 00:31:46.910
+<v Brad Nelson>watch to just make sure you beat it. And I'm just I'm not a fan of the car. I just it's it's a swinging a miss. There's there's a lot of good Magic cards that have been printed in in the world.</v>
+
+00:31:46.970 --> 00:31:48.300
+<v Luis Salvatto>It should be a sorcery.</v>
+
+00:31:48.910 --> 00:32:06.750
+<v Brad Nelson>Or shouldn't go back into the library. It could just be a time like, you know, there's a swing and a miss to me. I think that obviously didn't think about just like how you can loop your deck and how easy it is to do that and and to get to the situation</v>
+
+00:32:06.830 --> 00:32:13.460
+<v Brad Nelson>and it's just not I hate it. I just I I will, I will make my statement. I just super just like.</v>
+
+00:32:13.470 --> 00:32:19.970
+<v Blake Rasmussen>That right planting is fat playing. He's Yeah. Alright, let's move on to limited. Yeah, we've got a couple of questions about.</v>
+
+00:32:19.980 --> 00:32:21.030
+<v Brad Nelson>That. Well, that's my.</v>
+
+00:32:22.380 --> 00:32:23.980
+<v Steve Sunu>Gotta go. I'm gonna go get a drink.</v>
+
+00:32:24.510 --> 00:32:28.190
+<v Blake Rasmussen>Yeah, how how's the limited format card for you guys so far?</v>
+
+00:32:28.790 --> 00:32:33.040
+<v Brad Nelson>I haven't tried it yet really. I I was going to get home and have twitch chat teach me.</v>
+
+00:32:33.490 --> 00:32:37.980
+<v Steve Sunu>Alright so Twitch tune into Brad stream to teach him how to play play What up? What about you, Louise?</v>
+
+00:32:38.050 --> 00:32:42.640
+<v Luis Salvatto>Well, I I play not too many drafts, but probably 56.</v>
+
+00:32:42.730 --> 00:32:44.110
+<v Brad Nelson>He was drafting right before.</v>
+
+00:32:44.120 --> 00:32:45.210
+<v Blake Rasmussen>We came up he literally.</v>
+
+00:32:48.870 --> 00:32:51.810
+<v Brad Nelson>To finish a draft. He didn't lose it round one though, yeah.</v>
+
+00:32:52.550 --> 00:33:13.220
+<v Luis Salvatto>I found the the girls really good. Each Guild has a lot of strategies you can mix like splash, so also you have the archetype with the all the Guild gates. So the formula is really fun. As far as I play, it's really really fun and well, I need to learn also how to.</v>
+
+00:33:13.230 --> 00:33:15.300
+<v Blake Rasmussen>Do you have any favorite guilds early on?</v>
+
+00:33:15.790 --> 00:33:16.940
+<v Luis Salvatto>Well, I saw you</v>
+
+00:33:17.070 --> 00:33:25.050
+<v Luis Salvatto>has been really good for me, but I I'm not sure if it's because it's really good or because I really love these two.</v>
+
+00:33:25.120 --> 00:33:26.150
+<v Blake Rasmussen>Things like.</v>
+
+00:33:28.180 --> 00:33:35.290
+<v Luis Salvatto>By the new the 25 common car is like really good just attack, you attack, you block, attack, you attack you win.</v>
+
+00:33:35.300 --> 00:33:36.350
+<v Brad Nelson>Yeah, the two five with.</v>
+
+00:33:36.360 --> 00:33:37.530
+<v Blake Rasmussen>Vigilance. That can't be.</v>
+
+00:33:37.540 --> 00:33:39.190
+<v Steve Sunu>Blocked. They can't be blocked, yeah.</v>
+
+00:33:39.240 --> 00:33:40.190
+<v Blake Rasmussen>Forget what it's called, it's.</v>
+
+00:33:40.200 --> 00:33:42.030
+<v Luis Salvatto>A gold card the.</v>
+
+00:33:42.400 --> 00:33:46.070
+<v Brad Nelson>Azorius gate protector Watcher.</v>
+
+00:33:47.100 --> 00:33:51.260
+<v Steve Sunu>It's Azorius Knight something I think. Her other? Sure, yeah.</v>
+
+00:33:52.780 --> 00:33:53.680
+<v Blake Rasmussen>Probably tell us at some.</v>
+
+00:33:53.690 --> 00:34:06.300
+<v Luis Salvatto>Point in time why this a bit weak at this moment is what I think. But you have a lot of good blue white colors and black white also it's really good. OK, if you build an Esper deck, you have a.</v>
+
+00:34:06.310 --> 00:34:11.300
+<v Steve Sunu>Lot of serious night. Arbiter is the card. I'm reading it over our technical director shoulder. Thank you, Sean,</v>
+
+00:34:12.550 --> 00:34:13.690
+<v Steve Sunu>that after I love that card.</v>
+
+00:34:13.700 --> 00:34:14.850
+<v Blake Rasmussen>When you check out there as well.</v>
+
+00:34:14.920 --> 00:34:27.170
+<v Steve Sunu>And I'll plays yeah, my alert that that's a card man, I ohh, I love playing high alert so great. I love when they tap down your creature with the with the tap guy and then you're just like tap it. Did it happen?</v>
+
+00:34:27.380 --> 00:34:36.530
+<v Luis Salvatto>No, but what happened to me was I had two creators with the one man enchantment that makes you lose flying at the Fender. Yeah, yeah. And then high alert.</v>
+
+00:34:36.630 --> 00:34:39.030
+<v Brad Nelson>Attack OHH.</v>
+
+00:34:39.120 --> 00:34:40.010
+<v Luis Salvatto>Really good.</v>
+
+00:34:40.320 --> 00:34:42.310
+<v Blake Rasmussen>Brands like I know, I know these cards.</v>
+
+00:34:43.030 --> 00:34:43.980
+<v Brad Nelson>I've read them once.</v>
+
+00:34:43.990 --> 00:34:45.420
+<v Blake Rasmussen>I've heard of these cards, yeah.</v>
+
+00:34:45.550 --> 00:34:50.850
+<v Brad Nelson>Well I know high alert I lost to it on the the streamer spotlight or the streamer?</v>
+
+00:34:50.930 --> 00:34:52.260
+<v Steve Sunu>Ohh to like the early access.</v>
+
+00:34:52.270 --> 00:34:57.500
+<v Brad Nelson>Early Access event, Yeah. Brian Brandon was playing A13 Fan club duck that was all about high alert.</v>
+
+00:34:57.510 --> 00:34:58.480
+<v Steve Sunu>And Zuko.</v>
+
+00:34:59.030 --> 00:35:00.900
+<v Brad Nelson>And did did beat me.</v>
+
+00:35:02.300 --> 00:35:03.710
+<v Steve Sunu>With high alert that actually says.</v>
+
+00:35:04.760 --> 00:35:10.830
+<v Luis Salvatto>Also you have the homonculus that is like a weak card 25, heatproof but with high allergy says.</v>
+
+00:35:11.040 --> 00:35:12.930
+<v Steve Sunu>Humongous. Yeah, Yeah.</v>
+
+00:35:14.160 --> 00:35:30.400
+<v Blake Rasmussen>Well, let's switch gears a little bit and talk about the year going forward. What are kind of your guys aspirations for the year? You've got you're in the MPL for this year, but there's a lot of competition ahead of you. There's a lot of streaming ahead of you guys. What are your aspirations? What are your goals for 20/19?</v>
+
+00:35:31.470 --> 00:35:43.760
+<v Brad Nelson>Honestly I bet that they will they will change in even a few months. Just like, I mean, I, I can give the the answer of do the best I can in the tournaments, which I will be practicing for and</v>
+
+00:35:45.330 --> 00:36:00.420
+<v Brad Nelson>tried to be a good entertainer for streaming and make sure that that I, I learned how to do that right. Because honestly, so far it's, it's a little overwhelming. Like I've been in this, like it's so weird that like you could just put like you could tell me that there was like</v>
+
+00:36:01.580 --> 00:36:25.050
+<v Brad Nelson>40,050 sixty. I don't know, like, and you could put that many people in front of me behind, behind the lens and I'll be comfortable, but say that I have to read a chat and play a game and talk. It's it's super overwhelming and, and just learning how to do all that. And so like I want to get better at that, but I mean, I don't know where magic's going. Like I, I really don't. And, and I'm excited for it. I'm excited to take the journey.</v>
+
+00:36:25.120 --> 00:36:26.590
+<v Blake Rasmussen>You mean we didn't share all our secrets?</v>
+
+00:36:26.600 --> 00:36:31.510
+<v Brad Nelson>With you this week, Well, I tried really hard. I wanted I tried to go into different rooms.</v>
+
+00:36:31.590 --> 00:36:33.460
+<v Brad Nelson>Just I I tried.</v>
+
+00:36:35.660 --> 00:36:59.890
+<v Luis Salvatto>Well, in my case in I really want to win as many matches as I can in the tournaments. Hmm. But also being the league is super big for me. So I want to be in the league next year. So I will try to do my best. And also I want to show to the people that you can play at high stakes, but being a good a good sportsmanship like you can.</v>
+
+00:36:59.900 --> 00:37:01.150
+<v Brad Nelson>Play when you won.</v>
+
+00:37:03.120 --> 00:37:22.630
+<v Luis Salvatto>Yes, but sometimes it's really hard to to play at the high stakes. But this is still a game and you need to enjoy. If you don't show that you are enjoying the game, it's like a bad thing. So I really, I really I'm really focused on enjoying because playing in the league is already a a gift. So you need to enjoy.</v>
+
+00:37:22.640 --> 00:37:23.780
+<v Brad Nelson>Opportunity, yes.</v>
+
+00:37:24.650 --> 00:37:37.240
+<v Blake Rasmussen>Excellent. It's awesome. We'll chat. We're gonna take your questions for a little bit. I've got a couple queued up here, but keep them coming. Yeah. Ask anything and everything of these two. They're right here. They're they're a captive audience, if you will.</v>
+
+00:37:37.630 --> 00:37:43.500
+<v Luis Salvatto>And I'm surprised that no one asked about the playoff, playoff match that Brad.</v>
+
+00:37:43.910 --> 00:37:45.910
+<v Steve Sunu>You did you mean on Twitter?</v>
+
+00:37:45.950 --> 00:37:48.620
+<v Blake Rasmussen>That's something that needs to be streamed right there. You want.</v>
+
+00:37:48.630 --> 00:37:49.080
+<v Brad Nelson>Yours</v>
+
+00:37:50.620 --> 00:37:52.820
+<v Brad Nelson>say you would not have wanted to play against me,</v>
+
+00:37:54.300 --> 00:37:57.560
+<v Brad Nelson>I would have met a game you I would just circles.</v>
+
+00:37:57.570 --> 00:38:00.710
+<v Luis Salvatto>Around math could be limited careful.</v>
+
+00:38:02.260 --> 00:38:04.110
+<v Brad Nelson>Come on, a 12 pack sealed.</v>
+
+00:38:04.790 --> 00:38:12.180
+<v Blake Rasmussen>So if you don't know what they're talking about, Brad was when he won player of the year. He won it in a playoff against.</v>
+
+00:38:12.190 --> 00:38:12.940
+<v Brad Nelson>Bill Mattson Young.</v>
+
+00:38:12.950 --> 00:38:14.180
+<v Blake Rasmussen>Yep, they had to play</v>
+
+00:38:15.710 --> 00:38:25.050
+<v Blake Rasmussen>set at pro tour after the season already ended. Brad 1 Paris got to be player of the year and then and he was the only one who did that for a long time until.</v>
+
+00:38:25.060 --> 00:38:26.290
+<v Brad Nelson>Until this guy.</v>
+
+00:38:26.300 --> 00:38:27.570
+<v Blake Rasmussen>Has the year.</v>
+
+00:38:28.080 --> 00:38:34.090
+<v Brad Nelson>Until what? Until you had to go and top it a GP and tie Seth on the last week.</v>
+
+00:38:35.280 --> 00:38:35.730
+<v Steve Sunu>It will.</v>
+
+00:38:35.740 --> 00:38:40.890
+<v Blake Rasmussen>First, nobody was exciting and it was dramatic. And Brad sitting here like I used to be special.</v>
+
+00:38:40.980 --> 00:38:43.010
+<v Brad Nelson>Yeah, I know, I know.</v>
+
+00:38:44.560 --> 00:38:48.370
+<v Blake Rasmussen>So yeah, I need it. One day. You guys should have a player of the year. Playoff, playoff.</v>
+
+00:38:48.520 --> 00:38:51.870
+<v Luis Salvatto>Well, we will play a lot of match this year.</v>
+
+00:38:51.880 --> 00:38:55.320
+<v Steve Sunu>So yeah, probably. I'm sure you'll play each other eventually.</v>
+
+00:38:55.330 --> 00:38:57.390
+<v Brad Nelson>Yeah, for sure.</v>
+
+00:38:57.720 --> 00:39:02.710
+<v Blake Rasmussen>All right, so a couple questions that we've gotten. What streamers do you guys watch and enjoy?</v>
+
+00:39:02.750 --> 00:39:04.460
+<v Steve Sunu>Yeah, yeah, I actually want the answer.</v>
+
+00:39:04.470 --> 00:39:05.270
+<v Brad Nelson>That's a good answer.</v>
+
+00:39:07.320 --> 00:39:36.690
+<v Luis Salvatto>Well, I can't say I mostly all of my success was when I started to to watch Canister who is in the MPL. Also, I at that time I have a lot of work in my country, so I didn't have enough time to test model most lanternfly because I play like maybe one match or two per day because it was so long. But when I have free time, I tuned in into his twitch. So I learned a lot.</v>
+
+00:39:36.770 --> 00:39:55.110
+<v Luis Salvatto>So I had a lot of fun and also I learn a lot. And then I used to watch a lot of Sasha that is Hadoop on playing draft because I found him like really, really good explaining all the pigs and that stuff.</v>
+
+00:39:55.750 --> 00:40:02.880
+<v Luis Salvatto>So both of them was the most watched streaming for me.</v>
+
+00:40:03.030 --> 00:40:16.260
+<v Brad Nelson>Ohh, so I, I've, I've, I've worked for, for many, many months in, I don't know, like for the last year, once arena, I really started going back to twitch and, and, and going and</v>
+
+00:40:18.030 --> 00:40:47.500
+<v Brad Nelson>one of my late night gotos was Thunderball for for many months. I think. Is it Thunder Melkite or is it just Thunder mall, something like that? Yeah, I, I don't remember his name, but I really liked that playing a lot of different standard decks and things like that. Lately, Amber and I, Amber's my fiance, we've really liked Amazonian stream. She's really entertaining. But if I had to, if I had to say my, my biggest, like, surprise plus fund has been BBD's</v>
+
+00:40:47.960 --> 00:41:18.340
+<v Brad Nelson>DVD just started streaming. And yes, he is a close friend of mine. Yeah. But like, I've, I've caught myself doing this multiple Times Now where I will stream myself, I'll raid BBD, I'll go in the living room. Amber might have been watching my stream and like playing arena on the computer or on the couch. And yes, that sounds made-up #sponsor. But that's just like, yeah. And then it'll switch over to BD stream and I'll sit down. And he's like, well, do you wanna, do you wanna cook or should we go out to eat or, you know, what should we do?</v>
+
+00:41:19.060 --> 00:41:30.430
+<v Brad Nelson>Then 45 minutes later, we're still watching the stream and we're like, OK, we got, we gotta go do something now. Like we you know and but I would say that those are three of my usual go TOS.</v>
+
+00:41:30.500 --> 00:41:34.700
+<v Blake Rasmussen>OK, along the same lines, what podcasts are you guys listening to?</v>
+
+00:41:35.380 --> 00:41:39.150
+<v Brad Nelson>Mine. Go ahead, go on a podcast.</v>
+
+00:41:39.260 --> 00:41:44.330
+<v Blake Rasmussen>That was not intended as someone actually asked that question, but go ahead, go ahead and talk.</v>
+
+00:41:44.340 --> 00:41:45.910
+<v Brad Nelson>About get paid after the show.</v>
+
+00:41:47.470 --> 00:41:49.360
+<v Blake Rasmussen>It the the handle is.</v>
+
+00:41:49.410 --> 00:41:50.640
+<v Brad Nelson>BBB</v>
+
+00:41:53.270 --> 00:42:22.080
+<v Brad Nelson>So last week I started a podcast we launched with my brother and it's called the Bash Bros Podcast. And it's just something we've been wanting to do for a while. We probably shouldn't have done the first episode the day after we all scream for 12 hours. That was that was, you know, oversight. But yeah, we're we've been kicking that off. And each week on the show we have a special guest. Yeah. And so this week we wanted an MPL member, someone</v>
+
+00:42:22.150 --> 00:42:27.210
+<v Brad Nelson>that we're here and all that. So we're actually going to have Brian Brown doing on the show. So that's going to be.</v>
+
+00:42:27.220 --> 00:42:28.520
+<v Blake Rasmussen>Exciting, really reaching on.</v>
+
+00:42:28.530 --> 00:42:30.090
+<v Steve Sunu>That really, really, really. Yeah, yeah.</v>
+
+00:42:30.130 --> 00:42:31.680
+<v Blake Rasmussen>Yeah, Brian, he was available.</v>
+
+00:42:31.750 --> 00:42:37.380
+<v Brad Nelson>He was available. I mean, I had to twist his arm, but since we traveled together and stay together, he was like, yeah, I'll do it.</v>
+
+00:42:38.300 --> 00:42:40.910
+<v Steve Sunu>Very magnanimous of him. Yeah, of course. Same time.</v>
+
+00:42:42.720 --> 00:42:43.230
+<v Blake Rasmussen>Louis, what are?</v>
+
+00:42:43.240 --> 00:43:02.810
+<v Luis Salvatto>You well, no, I'm not used to listen podcast. It's not a thing that I usually do. So I I heard like one from Paulo Vitor and some black and one from heavier Dominguez and his girlfriend. That was funny, but he's not the thing that I use to to do daily.</v>
+
+00:43:03.320 --> 00:43:11.970
+<v Brad Nelson>I would say I listened to about 40% of the game podcast. It's it's good. They're they're awesome. Jerry and and Brian. I do listen to their podcasts</v>
+
+00:43:12.370 --> 00:43:21.980
+<v Brad Nelson>really well done for in in I I think that it's it's, it's hard not to just throw it on and there's a lot of good information. So that's my go to, but I don't listen to a lot of podcasts since</v>
+
+00:43:23.420 --> 00:43:31.990
+<v Brad Nelson>they I don't have commutes and when I'm at home I'm usually making content so it's not a medium that I get to use a lot.</v>
+
+00:43:32.820 --> 00:43:35.100
+<v Steve Sunu>Fair enough. Like what about you? What podcast do you listen to?</v>
+
+00:43:35.780 --> 00:43:38.590
+<v Blake Rasmussen>I listen to as many magic podcasts as I can fit into.</v>
+
+00:43:38.600 --> 00:43:39.230
+<v Steve Sunu>My.</v>
+
+00:43:39.400 --> 00:43:43.450
+<v Blake Rasmussen>Schedule because I need to know all the things that are happening, yeah.</v>
+
+00:43:43.500 --> 00:44:01.160
+<v Brad Nelson>I was wondering about that. I was like, you know what, I'm guessing that it's probably promoted here to watch streams from work now most places, a lot of my viewers get in trouble for watching streams from from work, you know, But here I'm guessing like I've been a lot of Wizards employees have streams up in the background.</v>
+
+00:44:01.170 --> 00:44:02.530
+<v Steve Sunu>Oh yeah.</v>
+
+00:44:02.540 --> 00:44:02.960
+<v Blake Rasmussen>In the back.</v>
+
+00:44:03.040 --> 00:44:05.170
+<v Steve Sunu>And we'll, sometimes it's dedicating.</v>
+
+00:44:05.180 --> 00:44:11.100
+<v Blake Rasmussen>Where we go and just watch a stream. Yeah, depending on what it is, it's well, I'm on the communications.</v>
+
+00:44:11.110 --> 00:44:12.030
+<v Steve Sunu>Team. We're both, yeah.</v>
+
+00:44:12.040 --> 00:44:17.450
+<v Blake Rasmussen>So, so knowing the community and that sort of stuff is literally part of our job, which kind of makes it great.</v>
+
+00:44:17.780 --> 00:44:19.620
+<v Brad Nelson>That's awesome, yeah.</v>
+
+00:44:20.260 --> 00:44:33.340
+<v Blake Rasmussen>I am getting a number of questions about how do you qualify for a mythic championship. That information is coming soon, I promise. I know saying soon feels nebulous and all that, but I've literally started working</v>
+
+00:44:33.410 --> 00:44:38.930
+<v Blake Rasmussen>on the article. It's coming soon. I'm not going to say when, but soon.</v>
+
+00:44:38.980 --> 00:44:42.100
+<v Steve Sunu>It's fun whenever he says soon because my last thing.</v>
+
+00:44:42.110 --> 00:44:56.230
+<v Blake Rasmussen>We're gonna, we have a number of announcements coming over the next month, all having to do with high level play. Yeah, all having to do with different aspects of it, upcoming events, all that sort of stuff. It's all big news. Just keep an eye on daily MTG.</v>
+
+00:44:56.240 --> 00:44:58.390
+<v Steve Sunu>And tune into Weekly MTG Tune into weekly.</v>
+
+00:44:58.400 --> 00:44:59.990
+<v Blake Rasmussen>MTGS We'll actually do some of that here.</v>
+
+00:45:00.000 --> 00:45:02.850
+<v Brad Nelson>I'll say as an outsider there,</v>
+
+00:45:03.510 --> 00:45:14.970
+<v Brad Nelson>everyone here has seemed like they are working really hard on our very passionate. And I'm not just saying that like we've been here with doing a lot of fun stuff alongside Wizards and like you know,</v>
+
+00:45:15.680 --> 00:45:25.330
+<v Brad Nelson>we helped design the cards and set the OP and some some some 4 rules like we got a couple of our own in there. So that'll.</v>
+
+00:45:25.340 --> 00:45:27.220
+<v Steve Sunu>Be a couple curveballs throughout.</v>
+
+00:45:27.230 --> 00:45:32.290
+<v Brad Nelson>Here I'm making all of this up, but no, we're in these meetings and we're talking and</v>
+
+00:45:33.290 --> 00:45:53.700
+<v Brad Nelson>the the energy here is phenomenal and, and, and, and, and, and that's not something that like really gets across the monitors that often. And I will say like I'm energized after this week. I'm excited and I can tell that everyone I've talked to is super passionate. And I don't think that that's just a tactic that is there's no.</v>
+
+00:45:53.710 --> 00:45:54.840
+<v Blake Rasmussen>Way we put in the coffee.</v>
+
+00:45:56.370 --> 00:45:57.470
+<v Brad Nelson>Ohh, that's it, Yeah.</v>
+
+00:45:57.480 --> 00:45:58.120
+<v Blake Rasmussen>It's it's real.</v>
+
+00:45:58.130 --> 00:46:01.370
+<v Brad Nelson>Good. So the coffee is really good here. I'm really like.</v>
+
+00:46:01.380 --> 00:46:02.690
+<v Blake Rasmussen>This that's why Brad's moving to.</v>
+
+00:46:02.700 --> 00:46:04.610
+<v Brad Nelson>Seattle. Yeah, exactly.</v>
+
+00:46:05.730 --> 00:46:11.660
+<v Blake Rasmussen>Another here. Let's go with this question. Coolest thing you saw in this building?</v>
+
+00:46:11.710 --> 00:46:13.520
+<v Brad Nelson>OHH could not disclose that information.</v>
+
+00:46:16.650 --> 00:46:17.500
+<v Steve Sunu>Just out of locked.</v>
+
+00:46:19.080 --> 00:46:21.890
+<v Blake Rasmussen>Yeah, Brad likes his job. Yeah.</v>
+
+00:46:22.290 --> 00:46:23.750
+<v Brad Nelson>I mean, the coolest,</v>
+
+00:46:24.840 --> 00:46:28.390
+<v Brad Nelson>the coolest thing I've seen previous times is the giant dragon.</v>
+
+00:46:28.660 --> 00:46:29.200
+<v Steve Sunu>Mitzi.</v>
+
+00:46:29.240 --> 00:46:38.220
+<v Brad Nelson>Yeah, I that's not something that we were we've seen on this trip, but I've been here a few Times Now. But on this trip,</v>
+
+00:46:39.930 --> 00:47:09.750
+<v Brad Nelson>honestly, I just said it and I mean it and I and I really do the the best thing that I've seen here is the involvement of Watsi staff with us this week and how energized and committed they are to like listening to our feedback on how to like what like, you know, we get the open-ended question of if you could do anything to arena to make it better, what would it be? And like when we give what we we think that answer is, it seems like we're getting listened to and it's interesting. And, and everyone</v>
+
+00:47:10.610 --> 00:47:12.130
+<v Brad Nelson>just seems so,</v>
+
+00:47:13.260 --> 00:47:20.510
+<v Brad Nelson>so going home right now. Yeah, just it it, it's so true. And like, I, I mean, I, I don't know if I would have like, like</v>
+
+00:47:21.730 --> 00:47:33.200
+<v Brad Nelson>stayed to just be on the show starting Monday. I might have been like, I want to get to the airport early and all that. Like, after this week, I'm like, yeah, like, let's keep doing this. Like let's keep this rolling. I'm I'm I've had such a good week.</v>
+
+00:47:33.340 --> 00:47:33.680
+<v Steve Sunu>Good.</v>
+
+00:47:33.870 --> 00:47:34.100
+<v Brad Nelson>That's.</v>
+
+00:47:34.110 --> 00:47:41.040
+<v Luis Salvatto>Good. To me, it was so funny to see how all the employees here in the Wizards play draft on Wednesdays.</v>
+
+00:47:43.340 --> 00:48:05.530
+<v Luis Salvatto>And also the thing that surprised me more was using the computers in the office. I log on Magic Online, I put my password, hit the enter and it one second after I was logging in and to play a draft. It was like, I can't believe that it was so fast. We never lost so fast in magical land</v>
+
+00:48:07.330 --> 00:48:08.690
+<v Luis Salvatto>'cause I lost a few draft.</v>
+
+00:48:10.450 --> 00:48:12.670
+<v Brad Nelson>That's good. Yes, that's good.</v>
+
+00:48:14.180 --> 00:48:21.920
+<v Blake Rasmussen>Yeah, we did actually get some questions from, I think some of your fellow countrymen is about how you deal with the Internet in Argentina.</v>
+
+00:48:22.370 --> 00:48:28.920
+<v Luis Salvatto>Well, nowadays I have a good Internet. They have like 100 megas download with eight megas upload.</v>
+
+00:48:29.780 --> 00:48:43.800
+<v Luis Salvatto>Umm, I had troubles one time that the the song was like something broken. But usually the Internet goes really well for stream, so now it's fine. I can say the company.</v>
+
+00:48:45.210 --> 00:48:46.280
+<v Blake Rasmussen>No, no, no,</v>
+
+00:48:47.700 --> 00:48:49.970
+<v Blake Rasmussen>lawyer, not actually.</v>
+
+00:48:49.980 --> 00:48:50.970
+<v Steve Sunu>Blake is not an actual.</v>
+
+00:48:50.980 --> 00:48:58.350
+<v Blake Rasmussen>Lawyer, I've gotten a couple questions just for your opinions on some cards and standard. So we'll just, we'll just throw these out.</v>
+
+00:48:58.360 --> 00:48:59.120
+<v Steve Sunu>Rapid fire.</v>
+
+00:48:59.130 --> 00:49:02.580
+<v Blake Rasmussen>Like you guys, there aren't that many, Dovan.</v>
+
+00:49:04.520 --> 00:49:09.750
+<v Luis Salvatto>Well, it's not a strategy that I am used to. Like blue white, you need to be aggro. But.</v>
+
+00:49:09.870 --> 00:49:10.330
+<v Blake Rasmussen>Tracking with.</v>
+
+00:49:10.340 --> 00:49:12.650
+<v Luis Salvatto>Creatures. Yeah. What is that attacking?</v>
+
+00:49:12.660 --> 00:49:13.850
+<v Brad Nelson>Could be a sideboard option.</v>
+
+00:49:13.860 --> 00:49:24.030
+<v Luis Salvatto>For yes. Well, yes, but I don't think that it's easy to be that. It could be a real thing, but it's hard to figure out how.</v>
+
+00:49:24.180 --> 00:49:26.110
+<v Steve Sunu>For sure, especially with the other tools that are in.</v>
+
+00:49:26.120 --> 00:49:31.150
+<v Luis Salvatto>Standard Yeah, sometimes the plants workers are really easy to build around, but knowing is kind of awkward.</v>
+
+00:49:31.340 --> 00:49:32.950
+<v Brad Nelson>I'm happy. I'm happy</v>
+
+00:49:33.230 --> 00:49:41.890
+<v Brad Nelson>The moment that I saw that Domri wasn't busted was and we know that Kayla and and</v>
+
+00:49:42.700 --> 00:49:50.130
+<v Brad Nelson>Donovan are not to fairy and you know Vivian and things of that nature. I'm just happy that it looks like</v>
+
+00:49:50.960 --> 00:50:09.100
+<v Brad Nelson>like the planes walkers are going to not be the centerpieces of strategies anymore because yeah, because I they get boring and redundant for me. I just, I don't like that every game revolves around getting to ferry into play and just writing it to a victory, or getting this into play and writing it to a victory or getting a rose.</v>
+
+00:50:09.110 --> 00:50:10.760
+<v Luis Salvatto>Even coming that is colorless.</v>
+
+00:50:10.770 --> 00:50:12.110
+<v Brad Nelson>Porn. Yeah, yeah.</v>
+
+00:50:12.120 --> 00:50:16.910
+<v Luis Salvatto>It's good to have like plays worker that doesn't win the game if you don't solve it in like two or three times.</v>
+
+00:50:16.920 --> 00:50:20.930
+<v Brad Nelson>Yeah, exactly. And so like, I like the new planes walkers,</v>
+
+00:50:21.250 --> 00:50:36.280
+<v Brad Nelson>they seem fun. They seem like they might have a home. They're not busted. And and that's that doesn't have to be. We don't have to have a argument of how do we make this car? We want to make it as good as possible, but it doesn't have to be great or terrible. It can just be a magic card that interacts with the other magic.</v>
+
+00:50:36.290 --> 00:50:38.720
+<v Blake Rasmussen>Cards light up the stage.</v>
+
+00:50:40.130 --> 00:51:06.200
+<v Brad Nelson>I think that card is good. Yeah, I think that card is very good. I haven't gotten to test it personally yet, but it does seem like if you want to play a high density of burn spells along with like the Sheena Pyromancer, and that you're going to want some kind of card advantage in a format that does have a little incidental life gain. Like Louis said, a red deck that has too many like lightning bolt effects is going to not want to get absorbed.</v>
+
+00:51:06.250 --> 00:51:09.570
+<v Luis Salvatto>Also have that divination in red is sometimes it's</v>
+
+00:51:09.650 --> 00:51:23.720
+<v Luis Salvatto>really like in the late game and playing for one manner and the fact that usually these type of cars it's only until the end of June. So sometimes you can get the full use but having an extra tool. So mostly you will play the 2 cards.</v>
+
+00:51:23.870 --> 00:51:26.750
+<v Brad Nelson>Even if you had two lands, yes you can still just get them.</v>
+
+00:51:26.760 --> 00:51:30.850
+<v Luis Salvatto>That guy is really good and also it's really good in modern, even better than in standard.</v>
+
+00:51:30.890 --> 00:51:39.020
+<v Brad Nelson>I bet I haven't seen it in Modern yet. Yeah, like I said, like the news that came out and I thought that if I got to play standard</v>
+
+00:51:39.650 --> 00:51:41.450
+<v Brad Nelson>three days before the pre release</v>
+
+00:51:42.130 --> 00:51:54.810
+<v Brad Nelson>and play for like 3 or 4 days and then come out here that I would have a leg up. But I feel so far behind and magic like I don't know what world I believe in anymore. Yeah, I got the play standard three days before pre release. That is amazing.</v>
+
+00:51:54.820 --> 00:51:55.560
+<v Blake Rasmussen>That's pretty cool.</v>
+
+00:51:55.650 --> 00:51:56.090
+<v Brad Nelson>Yeah.</v>
+
+00:51:56.100 --> 00:51:58.470
+<v Blake Rasmussen>Pretty cool. Speaking of standard</v>
+
+00:51:59.730 --> 00:52:04.620
+<v Blake Rasmussen>currently, again another question from chat, which do you think is better in standard, Vivian or Teferi?</v>
+
+00:52:04.710 --> 00:52:05.280
+<v Steve Sunu>Ohh.</v>
+
+00:52:06.130 --> 00:52:07.500
+<v Brad Nelson>That's not close to fairy.</v>
+
+00:52:08.810 --> 00:52:10.200
+<v Steve Sunu>And I'm pretty sure we already know Louise.</v>
+
+00:52:10.210 --> 00:52:17.100
+<v Luis Salvatto>Is maybe Vivian has more places to be really good, but the very by itself makes everything.</v>
+
+00:52:17.110 --> 00:52:29.800
+<v Brad Nelson>Like, I mean, I think Golgari was better than just guy, OK, if that makes sense to say. Like I definitely think that Golgari was just the best deck to play and it really wasn't a question. I mean,</v>
+
+00:52:29.900 --> 00:52:42.190
+<v Brad Nelson>it, it was a question. It's, it's really close, but I, I tested a lot of standard. There was a few tournaments that I really wanted to dwell in and I couldn't find any reason not to play guitar. And I was kind of anti Cougar immediately when the FBI came out.</v>
+
+00:52:42.260 --> 00:52:47.390
+<v Luis Salvatto>Yes, the face is better than Vivian, but Vivian's house is better than the first house.</v>
+
+00:52:47.430 --> 00:52:48.300
+<v Steve Sunu>Yes, that's a good.</v>
+
+00:52:48.310 --> 00:53:00.030
+<v Brad Nelson>That's a good, that's a good one, yeah. But yeah, Tafari is gross. And we knew, we knew that when we saw the guilds that were going to be out in guilds of Ravnica and Azorus wasn't</v>
+
+00:53:00.110 --> 00:53:03.120
+<v Brad Nelson>when we were like, maybe we get Tafari reprieve.</v>
+
+00:53:03.390 --> 00:53:10.420
+<v Luis Salvatto>Also when you have 5 mana planes Walker in modern is because it's broken. You don't see Firemane Avenger in modern.</v>
+
+00:53:10.490 --> 00:53:28.420
+<v Brad Nelson>Yeah that is actually true and I play, I mean for all the jokes like I only played Jessica in modern for the last 6 or 7 tournaments. I've only played Jeskai Control in modern to really good results. I've kept track of them and I've had very good results. The best I've had in modern because to fairy is a disgusting magic card.</v>
+
+00:53:29.410 --> 00:53:30.080
+<v Luis Salvatto>Beautiful.</v>
+
+00:53:30.480 --> 00:53:31.310
+<v Steve Sunu>It is beautiful.</v>
+
+00:53:33.920 --> 00:53:45.320
+<v Blake Rasmussen>Got time for a couple more questions. This is a good one. So you're in the MPL for this year? Yep. How do you? How much do you see your life changing because of that?</v>
+
+00:53:48.710 --> 00:54:17.000
+<v Luis Salvatto>Well, this year is like someone offers you a job like his play magic, string magic, and it's insanely good. So my life changed a lot because of that because before I was thinking, OK, I need to really hit good results to be like in the train. But now that I can like work in, this is completely different. Even if I drop from the league for the next year, maybe I can build</v>
+
+00:54:18.120 --> 00:54:47.180
+<v Luis Salvatto>community helping me with the streams and a lot of things. So I can't say how it will be for the even if Assad Brad say in a few months everything can change, but it's really big. It's it's like different because the whole the whole thing. So all the world of magic change is changing with arena. We will have more tournaments, more people, more more staff. So we can't predict how will be,</v>
+
+00:54:47.290 --> 00:54:49.860
+<v Luis Salvatto>but of course it's insanely good for us.</v>
+
+00:54:49.920 --> 00:55:14.760
+<v Brad Nelson>Yeah, I mean, like to to just put it down, like honestly, like in Magic, I've been playing competitive Magic for a long time and it's always felt like the money got moved around in competitive Magic and there was different goals posts and different things and we could do different things, but it was very similar. And this year is just not that. Seeing Elaine at the The Game The Game Awards, it's like that hasn't happened before.</v>
+
+00:55:14.770 --> 00:55:15.800
+<v Steve Sunu>That moment.</v>
+
+00:55:15.840 --> 00:55:17.660
+<v Brad Nelson>And, and when I'm streaming</v>
+
+00:55:17.730 --> 00:55:47.760
+<v Brad Nelson>and within two weeks, I go from having like some numbers to way bigger numbers. And I see a lot of other people getting more. And like there's like the twitch rivals tournament and, and I, I saw Jeff Hoogland had hit 10K at one point the other day. Like, like, I don't know where, where I'm going to be because like, I'm in a world that I don't even, it's not that familiar, even though it's magic isn't familiar right now. I'm moving and, and</v>
+
+00:55:47.840 --> 00:55:58.130
+<v Brad Nelson>because I'm moving because the MPL deal for this year has given me the, the ability, the assurance that like, I can at least make this decision pretty well for myself. And, and</v>
+
+00:55:58.820 --> 00:56:23.590
+<v Brad Nelson>I don't know, I, I really, I don't have answers, I don't have hidden secrets. I don't have any of that stuff. I, I just, I, I have a shared passion of wanting to see magic be as awesome as it can be and get into all the other houses as it possibly can. Because like, there's a reason why I play this game. Like there's a reason why I played this game for, for 16 years of my life. I think it's the best game on the planet.</v>
+
+00:56:23.640 --> 00:56:28.530
+<v Luis Salvatto>So we were passionate about the game before this, so now just imagine</v>
+
+00:56:28.750 --> 00:56:36.660
+<v Luis Salvatto>and all the work and effort that they put in Arena is is really good because now it's really easy to get into Magic.</v>
+
+00:56:36.740 --> 00:56:42.620
+<v Brad Nelson>Yeah, like competitive magic is going to just be a whole new landscape. It's going to be bigger and bolder and</v>
+
+00:56:44.210 --> 00:57:15.560
+<v Brad Nelson>we're gonna have new, new and different platforms to play it on. We're you know, we're going to get to do more things. It's it's really tough question to answer right now because we don't have the answers. We just we just have the faith that this year is going to be awesome. In so far it has been, and a lot of some of that is Wizards, some of it's the community, like just the streaming, like we were talking about that a lot of like we're all here. We're we're having conversations just amongst the MPL members and we're like this streaming thing is way cooler than we thought it was going to be.</v>
+
+00:57:15.640 --> 00:57:22.260
+<v Brad Nelson>Just way cooler. Like the community is way better than what we didn't think it would be bad, just not like</v>
+
+00:57:22.960 --> 00:57:48.260
+<v Brad Nelson>as awesome, you know, like that it's really cool. The people I've met through it have been really awesome and supportive and helpful and just nice and funny and like, it's a whole new world and, and I wish we had answers we don't like honestly, Louise and I are just gamers and we spend so much of our time looking at Magic cards and figuring out how they interact and figuring out how to optimize them. That's our that's our goals. And now,</v>
+
+00:57:48.970 --> 00:57:56.080
+<v Brad Nelson>you know, someone turned the light on like we, we, we don't know what to expect. It's exciting. Like it's, it's, it's gonna be fun. It's.</v>
+
+00:57:56.090 --> 00:57:56.960
+<v Luis Salvatto>We will find it.</v>
+
+00:57:57.050 --> 00:58:01.440
+<v Brad Nelson>Like, well, yeah, I mean, ohh, we're also gamers. We will. We will optimize that.</v>
+
+00:58:03.560 --> 00:58:06.310
+<v Blake Rasmussen>Well, now that Brad's giving the speech that we paid him to give.</v>
+
+00:58:06.320 --> 00:58:07.960
+<v Steve Sunu>Yeah.</v>
+
+00:58:08.080 --> 00:58:12.230
+<v Brad Nelson>That didn't. That didn't actually the clear though. The check didn't clear.</v>
+
+00:58:12.300 --> 00:58:13.090
+<v Blake Rasmussen>We'll talk.</v>
+
+00:58:13.100 --> 00:58:13.380
+<v Brad Nelson>About.</v>
+
+00:58:15.090 --> 00:58:16.160
+<v Steve Sunu>Lake is not a lawyer.</v>
+
+00:58:16.400 --> 00:58:27.780
+<v Blake Rasmussen>Is not a lawyer we will we're gonna end the stream on that yeah it actually is time it's these guys are heading home pretty quick they've had a great week here but they they're heading.</v>
+
+00:58:27.790 --> 00:58:30.650
+<v Steve Sunu>Home and thank you guys so much for taking the time out being on the show.</v>
+
+00:58:30.690 --> 00:58:45.060
+<v Blake Rasmussen>Absolutely. So we've got a few cool shows coming up. So if you stick around, Kenji will be streaming after this. And then next week on Weekly MTG, the professor of Tolarian Community College fame will be</v>
+
+00:58:45.790 --> 00:59:00.060
+<v Blake Rasmussen>descending from his lofty YouTube heights, also known as Portland. Portland to come, actually here to Seattle. He's gonna be in the studio as well. And he is going to ask us all the questions. He's going to get to the bottom of what's true and what's not about what.</v>
+
+00:59:00.070 --> 00:59:02.910
+<v Steve Sunu>The Internet is a can't miss show, so make.</v>
+
+00:59:02.920 --> 00:59:06.240
+<v Brad Nelson>Sure, Yeah, I'm. You've got me hooked, honestly. Like</v>
+
+00:59:08.140 --> 00:59:09.110
+<v Brad Nelson>he, he's.</v>
+
+00:59:09.870 --> 00:59:10.670
+<v Blake Rasmussen>Like is coming.</v>
+
+00:59:10.680 --> 00:59:14.070
+<v Steve Sunu>Yeah, no, he's running like I'm gonna raid that string.</v>
+
+00:59:14.080 --> 00:59:20.350
+<v Brad Nelson>Yeah, why couldn't we run the show? We've been wanting more answers all week. I didn't know that this was a possibility.</v>
+
+00:59:21.830 --> 00:59:23.380
+<v Blake Rasmussen>Anyway, look at her, alright?</v>
+
+00:59:23.430 --> 00:59:24.470
+<v Steve Sunu>Thanks for watching weekly.</v>
+
+00:59:24.480 --> 00:59:27.240
+<v Blake Rasmussen>For watching, We'll see everyone next week. Take care, bye.</v>

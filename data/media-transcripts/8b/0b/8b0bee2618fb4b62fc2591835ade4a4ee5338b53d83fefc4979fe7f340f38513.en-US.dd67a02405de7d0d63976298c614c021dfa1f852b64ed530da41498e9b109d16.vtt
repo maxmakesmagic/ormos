@@ -1,0 +1,1459 @@
+WEBVTT
+
+00:00:01.630 --> 00:00:18.760
+<v Blake Rasmussen>Hello and welcome to, as always, a special episode of Weekly MTG. This one, though, little unspecial. Yeah, unspecial, unspecial, But it's always special when we have Mark Rosewater here. Yes, Mark is here to talk about something very near and dear to his heart.</v>
+
+00:00:18.770 --> 00:00:19.660
+<v Mark Rosewater>Very near and dear.</v>
+
+00:00:20.110 --> 00:00:20.870
+<v Steve Sunu>Whoa.</v>
+
+00:00:22.510 --> 00:00:25.910
+<v Blake Rasmussen>Not the sound down on his phone. So that's the sound.</v>
+
+00:00:25.920 --> 00:00:28.410
+<v Steve Sunu>That that was that was unexpected.</v>
+
+00:00:28.420 --> 00:00:37.950
+<v Blake Rasmussen>Was unexpected. That's the sound of what you know that we are going to be taking questions for Mark about unsanctioned really anything if it's a question about any.</v>
+
+00:00:38.010 --> 00:00:38.370
+<v Mark Rosewater>On.</v>
+
+00:00:38.380 --> 00:00:40.370
+<v Blake Rasmussen>Card we will take it so if you look.</v>
+
+00:00:40.380 --> 00:00:41.090
+<v Mark Rosewater>Down.</v>
+
+00:00:41.510 --> 00:00:42.650
+<v Blake Rasmussen>Anything at the bottom?</v>
+
+00:00:42.660 --> 00:00:43.710
+<v Steve Sunu>Lower our names are.</v>
+
+00:00:43.720 --> 00:00:51.150
+<v Blake Rasmussen>Ask the unrolls manager. We're going to have a segment where you can ask Mark any questions about how on the cards play and he will.</v>
+
+00:00:52.380 --> 00:01:00.880
+<v Blake Rasmussen>Yes, you can. Before we get there though, we're going to talk about a lot of So there's only 16 new cars. Yes, we're gonna try to cover a lot of them.</v>
+
+00:01:00.930 --> 00:01:02.820
+<v Mark Rosewater>OK, I have stories for all of them.</v>
+
+00:01:02.870 --> 00:01:04.380
+<v Blake Rasmussen>Maybe we'll get to almost.</v>
+
+00:01:04.390 --> 00:01:05.240
+<v Mark Rosewater>Everybody knows that.</v>
+
+00:01:05.590 --> 00:01:06.500
+<v Steve Sunu>Anything could happen.</v>
+
+00:01:06.510 --> 00:01:10.620
+<v Blake Rasmussen>And then we're also going to open up. We got an unsanctioned.</v>
+
+00:01:10.630 --> 00:01:11.410
+<v Mark Rosewater>Right here it's cool in.</v>
+
+00:01:11.420 --> 00:01:16.320
+<v Blake Rasmussen>The studio so we're gonna open one look at what's happening. But first Steve does the.</v>
+
+00:01:16.330 --> 00:01:22.300
+<v Steve Sunu>News. That's right. I always do the news when I'm here. I've taken a little bit of the break, but I'm happy to be back. There's really only</v>
+
+00:01:22.390 --> 00:01:28.890
+<v Steve Sunu>one thing that we announced this week, and that was a new secret layer drop in celebration of International Women's Day. Let's pull up the graphic</v>
+
+00:01:29.900 --> 00:01:46.430
+<v Steve Sunu>are Sean. You're great. You're great, man. Thanks to our producer Sean for pulling up that graphic. These are the cards that you will be getting. They are all foil. So Captain Sisay Una, queen of the Fey Maren of Clan Nel Toth Saskia, the unyielding and Narset, transcendent master. Enlightened master.</v>
+
+00:01:47.210 --> 00:02:04.940
+<v Steve Sunu>Yeah. Yeah. Internationally, this is to benefit in International Women's Day. Wizards will donate $25 per unit sold, benefiting World Association of Girl Guides and Girl Scouts at charity of choice for International Women's Day. So that will go on sale on International Women's Day, which is March 8th. It's Sunday, March.</v>
+
+00:02:04.950 --> 00:02:05.530
+<v Blake Rasmussen>8th March 8th.</v>
+
+00:02:05.540 --> 00:02:11.680
+<v Steve Sunu>This year it will be on sale for 24 hours, after which no more. No more being on sale so.</v>
+
+00:02:12.450 --> 00:02:12.940
+<v Blake Rasmussen>That is a.</v>
+
+00:02:12.950 --> 00:02:17.320
+<v Steve Sunu>Sentence no more being on sale. No more it being on sale. But why</v>
+
+00:02:18.160 --> 00:02:24.350
+<v Steve Sunu>so? It will be 4999 available on secretlayer.wizards.com. Check it out.</v>
+
+00:02:25.680 --> 00:02:27.070
+<v Blake Rasmussen>And that's all the news. That's all the.</v>
+
+00:02:27.080 --> 00:02:28.600
+<v Steve Sunu>News. All the news. That's the news.</v>
+
+00:02:28.610 --> 00:02:30.250
+<v Blake Rasmussen>That's fine, at least more time for story.</v>
+
+00:02:30.260 --> 00:02:31.100
+<v Mark Rosewater>More stories.</v>
+
+00:02:31.110 --> 00:02:38.130
+<v Blake Rasmussen>More stories so I want to start by talking about the product as a whole, because this is a different way for us to release an unset than we've.</v>
+
+00:02:38.140 --> 00:02:42.970
+<v Mark Rosewater>Released, yes it's a different unproductive from the previous on products. So what happened was.</v>
+
+00:02:43.420 --> 00:02:44.670
+<v Steve Sunu>It's somewhat unconventional.</v>
+
+00:02:44.680 --> 00:02:55.630
+<v Mark Rosewater>Yes, it's unconventional. Gavin Verhey was assigned a project that was code named Parachute and the idea was make a product that we have no idea when we're gonna release it. But</v>
+
+00:02:55.710 --> 00:03:26.000
+<v Mark Rosewater>in the case that emergency in quotes. But when we need something we can pull it and we could release this product. And so the tricky thing about it was it needed to be a product that didn't tie into anything that kind of could live in a bubble by itself. And after unstable success, he came up with the idea of what if we did an on thing and what we realized is other than a few promos went unhinge came out. We've never reprinted any of the Uncarrier eds and how about a box for So we had long time ago there was a product that we never made that was an intro</v>
+
+00:03:26.070 --> 00:03:31.400
+<v Mark Rosewater>product where you took half decks and mix them together and they basically what?</v>
+
+00:03:31.410 --> 00:03:32.070
+<v Steve Sunu>We're making that.</v>
+
+00:03:32.080 --> 00:03:56.300
+<v Mark Rosewater>Now, yeah, the different product is not Jump Start, but we are making Jumpstart. Pre Jumpstart there was another product. Yep. And the idea was they thought it'd be cool to do still report cards, reprint a whole bunch of cards that people unglued came out in 1998 and 2004 for Unhinged. So it's been a long time. Like some of those cards are not easy to get from long, long ago. So we gotta reprint those.</v>
+
+00:03:56.370 --> 00:04:22.030
+<v Mark Rosewater>And then he said, could you make me some new cars? And I go, yes, I can. And so really there's gonna be 15 new cards. But as we'll talk about today, I needed to add a 16th new card. And so we made the product. And so it has all the fun of on, but in a sealed box sort of way. So it's not like it's not a booster product. You buy that box and you can play and you need nothing else. All you need is that box and then you can have unfun.</v>
+
+00:04:22.100 --> 00:04:23.970
+<v Steve Sunu>It puts the on back end of fun.</v>
+
+00:04:24.420 --> 00:04:25.690
+<v Mark Rosewater>Fun is good fun, by the way.</v>
+
+00:04:25.700 --> 00:04:26.150
+<v Steve Sunu>In this.</v>
+
+00:04:26.390 --> 00:04:29.980
+<v Blake Rasmussen>So why don't what we're describing how you play with it, Steve, Why don't we open?</v>
+
+00:04:29.990 --> 00:04:30.460
+<v Steve Sunu>It up, yeah.</v>
+
+00:04:30.470 --> 00:04:34.760
+<v Blake Rasmussen>Absolutely. So good idea. So Mark, what do you do? You open this up, How do you start?</v>
+
+00:04:34.770 --> 00:04:56.840
+<v Mark Rosewater>Playing OK, so basically there are five sort of hacked decks in it. Each one of them is a monocolored deck and then all you do is take two of them, smash them together, have the other player take two other ones smashed in together and then you got it. So as you can see, there is five half dex, 1 white, 1 blue, one black, 1 red and green and that you just take any two of them. If I take the white and the blue one,</v>
+
+00:04:56.930 --> 00:05:25.750
+<v Mark Rosewater>shuffle them together, I now have a white blue deck. My opponent could take black and red, and now they have a black red deck. So you can mix and match these. And the idea is you take two half decks and you mix them together. Yeah. And then play and have fun. And there's a lot that we brought back, a lot of favorite old on cards, a lot of silver border cards from the past, and we made some brand new ones. So every deck has four new cards in it. So there's one land that shows up in all 5. And then, besides the land, there's three new cards in each of the mini decks.</v>
+
+00:05:25.760 --> 00:05:26.270
+<v Blake Rasmussen>Gotcha</v>
+
+00:05:26.950 --> 00:05:27.880
+<v Blake Rasmussen>Steve. What else is in the?</v>
+
+00:05:27.890 --> 00:05:33.340
+<v Steve Sunu>Box. Well, there are. There's this lovely insert. There are two dice for the for the things that care about which.</v>
+
+00:05:33.350 --> 00:05:36.770
+<v Blake Rasmussen>Is important because there are cards that care about 6 sided die.</v>
+
+00:05:36.780 --> 00:05:43.770
+<v Steve Sunu>Yep, that's a roll dice and there's this packet that looks like it has some tokens and maybe some Lans in here.</v>
+
+00:05:43.780 --> 00:05:53.430
+<v Blake Rasmussen>Why don't you open that one up and then while he does that, so there are tokens and lands in that pack and we have graphics showing both of those so.</v>
+
+00:05:53.440 --> 00:05:54.980
+<v Steve Sunu>I haven't seen these in person before. These are.</v>
+
+00:05:54.990 --> 00:05:56.640
+<v Blake Rasmussen>Sweet tokens that you can get.</v>
+
+00:05:56.960 --> 00:06:09.380
+<v Mark Rosewater>A few of these, by the way, are tokens for old on cards that never had tokens before. Umm, for example, giant teddy bear. I think the first time we've ever made a token for giant teddy bear, which is on a water balloon.</v>
+
+00:06:10.360 --> 00:06:11.810
+<v Steve Sunu>Gun game. Gun game, Yeah.</v>
+
+00:06:12.080 --> 00:06:27.140
+<v Mark Rosewater>Which you play this game and then the winner gets a giant teddy bear. So the Bible is from Bob in this set, which we'll talk about later. And then the other are all other cards that this set generates. The dragon is actually literally a gold card,</v>
+
+00:06:27.210 --> 00:06:47.970
+<v Mark Rosewater>not not in a vernacular sense, but it is the color gold much like the teddy bears, the color pink cuz on sets have weird colors beyond the normal 5. And then the acorn stash, acorn Nelia, which is a new card in this set. She makes something that's kind of like energy, but they're acorns rather than energy. And that will represent it for you.</v>
+
+00:06:48.940 --> 00:06:55.520
+<v Blake Rasmussen>And then one of the more exciting things for some players with the unset is the Lance, which are gorgeous.</v>
+
+00:06:55.530 --> 00:06:57.410
+<v Steve Sunu>They're sweet. I'm looking at them right now.</v>
+
+00:06:57.480 --> 00:06:57.940
+<v Steve Sunu>Yeah, so.</v>
+
+00:06:57.950 --> 00:07:03.300
+<v Blake Rasmussen>That's what they look like. Mark, what were you saying earlier about the design being a combination?</v>
+
+00:07:03.350 --> 00:07:27.280
+<v Mark Rosewater>So the quick version of this is in Unglued Chris Rush. Rush had this idea for this full frame art. Nobody wanted to make it. He kept pitching it, nobody wanted to make it. And I thought it was an awesome idea and I was making this very weird set. So I'm like I'm making it and no one stopped me cuz it was a weird set. So Mark was doing a weird thing. They were super popular. So when we did Unhinge, we did them again. When we did</v>
+
+00:07:27.500 --> 00:07:52.590
+<v Mark Rosewater>unstable, we did them again. Also, they've been in Zendikar and other products. Yeah, So what we did here was because this is a callback to unglued and unhinged and unstable, we took all three of the four lands and kind of made a combination of them. So this is inspired by all three previous on for lands. And in this product you get 2 cycles of them, one foil and one non foil.</v>
+
+00:07:53.300 --> 00:08:06.890
+<v Mark Rosewater>And so beyond the half tab. So you get each half deck is 30 cards and there is five of them obviously. Yep, you get 5 foil foil lands, 5 non foil. For outlands you get the tokens</v>
+
+00:08:08.440 --> 00:08:09.760
+<v Mark Rosewater>anyway and lots of fun game play.</v>
+
+00:08:09.830 --> 00:08:27.820
+<v Steve Sunu>Yeah, these are really cool. The Sean, I don't know if we can go to a close up of the product somewhere. Nope, it's OK, It's fine. But you can sort of see on this plane that's shiny. It's shiny. But specifically the gold border is the one that really stands out, the gold frame stand. That's really cool.</v>
+
+00:08:28.310 --> 00:08:35.430
+<v Mark Rosewater>Yeah, we actually, it's funny, we do tests on these and I think they did a couple tests because there was something new we were trying to do to get it right so.</v>
+
+00:08:35.440 --> 00:08:36.180
+<v Steve Sunu>It's really cool.</v>
+
+00:08:36.190 --> 00:08:37.460
+<v Mark Rosewater>And ended up really, really.</v>
+
+00:08:37.470 --> 00:08:38.880
+<v Steve Sunu>Nice. The lands are gorgeous,</v>
+
+00:08:38.950 --> 00:08:41.260
+<v Steve Sunu>obviously, but these aren't the only new lands that are in.</v>
+
+00:08:41.320 --> 00:09:03.720
+<v Mark Rosewater>That is correct. So on sanctioned right, all the lands that are in the half decks are a brand new piece of art, one for each land type. And there's a little hidden thing in the art if you can figure out for yourself. If you've been online, maybe you know the answer, but I won't spoil the answer. There's a theme between all the art. So the black mini deck has 12 new swamps and the red deck has 12 new mountains and.</v>
+
+00:09:03.730 --> 00:09:04.830
+<v Steve Sunu>That are not full border</v>
+
+00:09:06.360 --> 00:09:06.800
+<v Steve Sunu>that border.</v>
+
+00:09:06.810 --> 00:09:17.130
+<v Mark Rosewater>They have new art, but they're normal looking. They're not full art lands, but they're brand new. So there are 70 basic lands in this product, all never seen before.</v>
+
+00:09:18.150 --> 00:09:21.480
+<v Blake Rasmussen>It's one of the fun things about unsanctioned is that the basic lands are so.</v>
+
+00:09:21.490 --> 00:09:22.820
+<v Steve Sunu>Cool. They're really great.</v>
+
+00:09:24.150 --> 00:09:25.300
+<v Mark Rosewater>But wait, the cards are for.</v>
+
+00:09:25.310 --> 00:09:31.610
+<v Steve Sunu>The alright ohh they're they're wait you mean they're they're non land cards in unsanctioned also.</v>
+
+00:09:31.620 --> 00:09:31.850
+<v Mark Rosewater>Land.</v>
+
+00:09:31.860 --> 00:09:37.970
+<v Blake Rasmussen>Cards. So what? We're gonna tell some stories. Well, Mark's gonna tell some stories. Steve and I are just gonna ask some questions and.</v>
+
+00:09:37.980 --> 00:09:38.990
+<v Steve Sunu>Then if you have questions.</v>
+
+00:09:39.000 --> 00:09:54.270
+<v Blake Rasmussen>Questions. Put them in chat, but let's start talking about some cards. And we're just gonna go more less in alphabetical order. OK, so you mentioned this card not too long ago about the acorn stash. So Acorn Nelia fashionable</v>
+
+00:09:54.360 --> 00:09:54.920
+<v Blake Rasmussen>filter.</v>
+
+00:09:54.970 --> 00:10:04.840
+<v Mark Rosewater>Yes. So one of the things we did with this product is we said we're there things that we didn't make an unstable that people really wanted that they</v>
+
+00:10:05.510 --> 00:10:36.060
+<v Mark Rosewater>talked with me about. And one of the things was we had made a car called Earl squirrel, which was meant to make a squirrel deck around. Yep. But I perfectly didn't make it legendary cuz the ability stacks. I wanted to have a lot of them in play at once. Yeah, but they were like, wait, come on, there's no legendary squirrel. I wanna make a squirrel commander deck. So in this product we made a cycle of five cards. We've never made enemy color commanders in silver border before their ally ones and stable, but we never made</v>
+
+00:10:36.140 --> 00:11:06.530
+<v Mark Rosewater>any enemy ones. So what we did is because this product, each deck has only mono color, right? What we did is we made a monocolor card and then one of the abilities has the off color activation of an enemy color so that it counts as both. If you notice, the second mode is a green ability. So a Cornelia is a black and green color identity card and there's a cycle of five. So a Cornelia was people like where's the squirrel commander? We finally made a squirrel commander, so it black and green where all the squirrels show up.</v>
+
+00:11:06.620 --> 00:11:36.640
+<v Mark Rosewater>And So what happened was I made the card, we did something that's kind of energy ish where when you do certain things, you get acorn counters and then you can spend the acorn counters in black. You can shrink things, you can minus X -, X things. And if you have green mana, you can plus X + X things. And then what I realized was there just wasn't enough squirrels to fill out a full commander deck. So not only did she care about squirrels, but she also cares about spells that have squirrels in the art. So just there's a lot of, there's a lot more cards when you count.</v>
+
+00:11:36.850 --> 00:11:39.290
+<v Steve Sunu>Squirrel nests? Yeah, squirrel nest. A whole.</v>
+
+00:11:39.300 --> 00:11:41.630
+<v Mark Rosewater>Bunch might evokes.</v>
+
+00:11:41.940 --> 00:11:43.660
+<v Steve Sunu>ACORN Catapult, yes.</v>
+
+00:11:43.670 --> 00:12:02.240
+<v Mark Rosewater>Yeah, so the idea is that the card lets you make a squirrel deck, but not just make cards that literally are squirrels, but also make cards that even show squirrels. And so the cool thing about this is if you play a squirrel that is a squirrel card, it'll have a score in the art, most likely. Since it's squirrel, you'll get a counter for that. When enters the battlefield, you'll get a counter for.</v>
+
+00:12:02.250 --> 00:12:03.170
+<v Steve Sunu>That you get 2.</v>
+
+00:12:03.220 --> 00:12:06.760
+<v Mark Rosewater>Yeah, 2 And if it ever dies, you get another counter for that. So you can build up</v>
+
+00:12:06.830 --> 00:12:17.930
+<v Mark Rosewater>a lot of acorn counters. And then anyway, so this is meant to be, this is a squirrel commander. So some people have been bugging me forever for squirrel commander. We had delivered a squirrel commander.</v>
+
+00:12:18.020 --> 00:12:24.410
+<v Blake Rasmussen>Well, now what they're gonna bug you about is can we get more things that use acorn counters? Yes. Go in my.</v>
+
+00:12:24.460 --> 00:12:26.530
+<v Steve Sunu>Acorn counter matters down.</v>
+
+00:12:26.540 --> 00:12:31.750
+<v Mark Rosewater>By the way, from a rule standpoint, there are cards you where you can change creature types to other creature.</v>
+
+00:12:31.760 --> 00:12:33.490
+<v Steve Sunu>Types such as conspiracy, which is a black.</v>
+
+00:12:33.500 --> 00:12:36.230
+<v Mark Rosewater>Card or change the words on cards.</v>
+
+00:12:36.480 --> 00:12:37.020
+<v Steve Sunu>Artificial.</v>
+
+00:12:37.140 --> 00:13:06.120
+<v Mark Rosewater>Solution, right? Yeah. And so you can change squirrel to other things, and the questions get a lot wonkier when you start asking about other things. The one thing about this, by the way, it has to be a picture of the squirrel crossing beast represents a creature that is a squirrel that through like anthropy, became a beast. But in the picture we showed the beast and not the squirrel, so it doesn't picture a squirrel. Same with changelings, unless it's literally in the shape of a squirrel. Yes, chain link can change their shape, but unless you see it as a squirrel, it's not a picture of a.</v>
+
+00:13:06.130 --> 00:13:07.150
+<v Steve Sunu>Squirrel, right? So you</v>
+
+00:13:07.220 --> 00:13:09.700
+<v Steve Sunu>get that You get the acorn counter from a squirrel entering the.</v>
+
+00:13:09.710 --> 00:13:10.900
+<v Mark Rosewater>Battlefield gets screwed to the.</v>
+
+00:13:10.910 --> 00:13:12.100
+<v Steve Sunu>Battlefield, but not the art.</v>
+
+00:13:12.110 --> 00:13:21.160
+<v Mark Rosewater>Right, unless they are literally shows the squirrel and the creature has to be in the shape of a squirrel, it can't be something that previously was a squirrel or could become a squirrel and actually be a.</v>
+
+00:13:21.170 --> 00:13:26.740
+<v Steve Sunu>Squirrel. What I also love about this is that it's a throwback to the art matters themes of onsets of old unstable.</v>
+
+00:13:26.750 --> 00:13:36.870
+<v Mark Rosewater>Had a thing called Calvin Haberdasher where you cared about whether things have hats on them. So anyway, yes, caring about is something black border cannot do because it is</v>
+
+00:13:37.230 --> 00:13:38.570
+<v Mark Rosewater>gets in very great territory.</v>
+
+00:13:38.630 --> 00:13:42.950
+<v Blake Rasmussen>I just want to request in the next one set there's a car that cares about cards that have the Tpos.</v>
+
+00:13:44.390 --> 00:13:47.390
+<v Steve Sunu>Yeah, how about how about cars? They care about mold Drifter.</v>
+
+00:13:47.440 --> 00:13:49.170
+<v Blake Rasmussen>Cards they care about is Mold Drifter.</v>
+
+00:13:49.180 --> 00:13:50.320
+<v Mark Rosewater>In the year, ladies looking left.</v>
+
+00:13:50.330 --> 00:13:50.630
+<v Steve Sunu>I think.</v>
+
+00:13:53.030 --> 00:14:02.080
+<v Blake Rasmussen>Let's go to one of the more popular cards so far in this set. Hasn't come out yet, but you know what? It's popular because it's Alexander Clamilton.</v>
+
+00:14:02.170 --> 00:14:03.590
+<v Mark Rosewater>Alexander Hamilton.</v>
+
+00:14:03.600 --> 00:14:05.070
+<v Steve Sunu>That names a Chris Mooney special.</v>
+
+00:14:05.080 --> 00:14:22.130
+<v Mark Rosewater>Right. So what happened with this is we were trying to make cards with the new cards that were throwbacks, though Unglued and unhinged and unstable. Obviously a Cordelia was throwback to unstable. Alexander Hamilton is a throwback to unglued. In Unglued I was</v>
+
+00:14:22.200 --> 00:14:33.370
+<v Mark Rosewater>trying to make fun of the animal creatures we make because one of the things magic likes to do is take a creature and make it into a humanoid type thing. So I said what is the silliest thing I could come up with and it was clams.</v>
+
+00:14:33.380 --> 00:14:33.780
+<v Steve Sunu>Clam.</v>
+
+00:14:33.790 --> 00:14:37.540
+<v Mark Rosewater>Folks, we made clam folks. I think there were three clam folk in Unglued.</v>
+
+00:14:37.550 --> 00:14:40.760
+<v Steve Sunu>It was clam I am clam bassador and clam session.</v>
+
+00:14:40.770 --> 00:14:43.380
+<v Mark Rosewater>That's right. So anyway, we so</v>
+
+00:14:44.850 --> 00:15:12.400
+<v Mark Rosewater>Gabby was the person that first went off and started putting the set together and made the decks and stuff and Gabby came back with the idea of I think it was called Clamity Jane. OK, I thought it was a funny pun cuz Calamity Jane, she's a sharp shooter from the Old West. I was worried that not enough people would know who Calamity Jane is. So I went to the pin. I said OK guys, we need other clam names. It's gotta be some celebrity. It's gotta be clam names. What other?</v>
+
+00:15:12.410 --> 00:15:14.420
+<v Blake Rasmussen>Job. Does someone walk into your work</v>
+
+00:15:14.750 --> 00:15:16.590
+<v Blake Rasmussen>like OK guys, we need clam.</v>
+
+00:15:16.600 --> 00:15:17.340
+<v Steve Sunu>Puns, yeah.</v>
+
+00:15:17.580 --> 00:15:22.540
+<v Mark Rosewater>And Chris Mooney came up with Alexander Clamilton, and when he said it, I go, ohh, that's it, OK, we're.</v>
+
+00:15:22.550 --> 00:15:23.510
+<v Steve Sunu>Done. We're done. We're done.</v>
+
+00:15:24.160 --> 00:15:44.730
+<v Mark Rosewater>And so one of the things that was fun is so because of Hamilton, obviously the musical Hamilton gained a lot of notoriety. So OK, how do you make your card out of Alexander Hamilton? So the two things that we knew about them, that we thought people would know is he's a writer and he died in a duel. Those are the two most famous things about him. And so there's a mechanic that showed up,</v>
+
+00:15:44.800 --> 00:16:15.140
+<v Mark Rosewater>both unhinged and unstable, called wordy, that just cares about how much rules text there is on something. So we had him care about wordy things. So he's a writer. And then his extra ability, remember, this is one of the cycles where the envy color commanders, he had to have a red ability. We're like, well, red can fight, and we wanted to do dueling, so red fights. But it fights in a way that wordiness matters. And so if you casts 40 cards, you can scry, put a wordy card on top of your deck, and then when you fight, you can make sure you win the fight. Yeah. And so I was very happy with this.</v>
+
+00:16:15.220 --> 00:16:21.410
+<v Mark Rosewater>They both had it's a clam gotta clam pun name and then it gets to be who he is and brings him out. So.</v>
+
+00:16:21.420 --> 00:16:24.830
+<v Blake Rasmussen>My favorite part of this card is the creature type Rebel from there.</v>
+
+00:16:24.840 --> 00:16:34.360
+<v Mark Rosewater>Yep, that's also Chris Mooney edition. Yeah. So originally it was just a clambake advisor and Chris came and said could we fit rebel? I think we can. We.</v>
+
+00:16:35.840 --> 00:17:01.960
+<v Blake Rasmussen>I do. So chat, I'm writing down a lot of your questions that are in JET and we're gonna get to them later. But I do want to call out one question that was just asked because the responses people are giving are not correct. OK, so you originally said that this was created for an emergency. They're asking what the emergency was. That isn't exactly why we placed.</v>
+
+00:17:01.970 --> 00:17:06.220
+<v Mark Rosewater>It sorry yeah basically what happened was the product was made originally</v>
+
+00:17:06.330 --> 00:17:33.210
+<v Mark Rosewater>so in case we ever needed it we'd have it yeah but then people felt so in love with it that were like we're gonna make so it wasn't that there was an emergency it's just we kind of for other reasons made this product people fell in love with it and like always gotta put this out so it ended up getting on our schedule quicker it wasn't there wasn't there wasn't an emergency it was designed as a product that could whenever we need to do make it and then people felt so in love with it it just got made anyway so anyway there was no.</v>
+
+00:17:33.220 --> 00:17:36.470
+<v Steve Sunu>Bird disease. This is what happens when good product designers come up with</v>
+
+00:17:36.550 --> 00:17:39.150
+<v Steve Sunu>products that are too good to be flexible. This is what?</v>
+
+00:17:39.160 --> 00:17:41.430
+<v Mark Rosewater>Happened people like how can we not put this out so they put.</v>
+
+00:17:41.440 --> 00:17:46.330
+<v Blake Rasmussen>It out, so we had to put it out. Yeah, that makes sense. OK, Next up, let's talk about</v>
+
+00:17:46.920 --> 00:17:51.470
+<v Blake Rasmussen>mechanically. This is my favorite card because it's just weird but bevy of Beebles.</v>
+
+00:17:51.480 --> 00:17:52.470
+<v Mark Rosewater>Ohh Bevy Bob.</v>
+
+00:17:52.480 --> 00:17:56.750
+<v Steve Sunu>Social Look, you're excited. I'm so surprised that this is your favorite card in the 16.</v>
+
+00:17:56.760 --> 00:18:16.910
+<v Mark Rosewater>OK, So what happened was I knew I wanted to do a new planeswalker. And so the franchise team is the team at Wizards that overseas the planeswalkers, they overdo story and stuff. And so one of the rules of Silver Border is we don't do things that Black Border will do. So I wanted to come up, so I made a list of crazy ideas</v>
+
+00:18:17.010 --> 00:18:30.320
+<v Mark Rosewater>and I went to talk with them. And a lot of my crazy ideas are like, well, is it that crazy? Like they're like, maybe we do that. And one of my ideas was it's a collective of beebles. And they're like, yeah, you can do that. So,</v>
+
+00:18:31.550 --> 00:19:01.840
+<v Mark Rosewater>so many years ago, Richard Garfield came up with an idea. I don't think we even made it, but the idea was a game in which your hit points were goblins. And so the idea, the way you know what your hit points were, how many goblins you have, and if you took damage, you'd lose goblins. And I just thought it was a cool idea. So I said, OK, since we have a collective of beebles, could we do that with loyalty? Could the loyalty be the number of Beebles you have? And I went to Eli, who's our rules manager, and I said, Eli,</v>
+
+00:19:01.940 --> 00:19:06.230
+<v Mark Rosewater>is this something Black Border could do? And after a minute of laughing, he goes.</v>
+
+00:19:06.240 --> 00:19:07.060
+<v Steve Sunu>No.</v>
+
+00:19:09.160 --> 00:19:13.150
+<v Mark Rosewater>This is one of those things that people say OHH, couldn't be in black border, not even close.</v>
+
+00:19:15.920 --> 00:19:44.150
+<v Mark Rosewater>But I didn't have the idea of OK, when you use the loyalty you gain Peebles and when you with plus loyalty, you gain peoples. It makes tokens and when you spend the loyalty, you lose beebles. It was built around that. And so we like the idea that sort of sacrificed people draw card made a lot of sense. We knew it be blue because people are blue and then peoples are known for their on block ability. That's kind of the thing that people do. And so we decided that</v>
+
+00:19:44.570 --> 00:20:14.680
+<v Mark Rosewater>he makes some number of them unblockable, but then we tied into your hand because you're drawing a card. So ex people is equal to the number of ones in your hand are unblockable. And then also when you use that, you make a bball cuz you go up in loyalty. Now rules question that gets asked a lot is you can play other beebles like we have cards that are bibles and if you play other bibles, it just makes the loyalty go up. It just counts beef balls. And when you have to sack a bball, you can stack whatever people you want. You're not forced to sack a token, but when it creates A Bebo, it creates A token that's always.</v>
+
+00:20:14.750 --> 00:20:27.570
+<v Mark Rosewater>The same and because this comes up, doubling season will double the number of Bibles you make when it enters the battlefield. That's an ETB effect, but it does not double. It's a cost not in effect when you make the Bibles with the plus.</v>
+
+00:20:27.580 --> 00:20:34.410
+<v Blake Rasmussen>One right, that is, yeah, I have a doubling season commander based commander deck and that was one of the rules quirks I didn't learn.</v>
+
+00:20:34.580 --> 00:20:35.590
+<v Mark Rosewater>At first, but.</v>
+
+00:20:35.640 --> 00:20:38.070
+<v Steve Sunu>I'm sure you learned it pretty quickly. Pretty quickly.</v>
+
+00:20:38.080 --> 00:20:40.510
+<v Mark Rosewater>Doubling season and Bob not quite as good as you might think.</v>
+
+00:20:41.950 --> 00:20:45.000
+<v Blake Rasmussen>Uh, Next up, let's go with flavor Judge.</v>
+
+00:20:45.050 --> 00:20:49.260
+<v Mark Rosewater>Flavor Judge OK, so we probably don't have the card, but ohh here.</v>
+
+00:20:49.330 --> 00:20:49.930
+<v Blake Rasmussen>On the bold.</v>
+
+00:20:49.940 --> 00:20:56.320
+<v Mark Rosewater>Up the box on the box, the key art is what we call the main picture here.</v>
+
+00:20:56.710 --> 00:20:58.150
+<v Steve Sunu>There no this one this.</v>
+
+00:20:58.160 --> 00:21:12.410
+<v Mark Rosewater>One forward, it is the main picture. It doesn't always go on the box, in this case one on the box, but it's usually the main ad that we do and often it shows up on the booster box in a normal Magic set. So this product at one point was called unboxing</v>
+
+00:21:12.500 --> 00:21:42.400
+<v Mark Rosewater>and it didn't end up not able to call that. And so they made a boxing ring and it had a squirrel and a goblin fight each other cuz goblins and squirrels are an ongoing theme. And all the onsets and at the bottom there was a little chicken who was the referee and I loved the chicken and I said you know what chickens was a theme and unglued. So we were trying to make a throwback. So he said OK, I want to turn that guy into a card. And So what I said is I said two things. One of the ideas I'd</v>
+
+00:21:42.630 --> 00:22:12.060
+<v Mark Rosewater>down on my pad of ideas that I wanted to do was there's a, it's called flavor draft. It's a format. And the way flavored draft works is you do things, but you can call over the flavor judge, judge called the flavor judge. And if you think something doesn't make flavor sense, the judge rules on it. And if it doesn't make sense, it doesn't happen. And so the idea is in flavor draft, things have to make sense, otherwise you can't do them. And I love that idea. So I said, OK, we have this referee that's a chicken and I love this idea of a flavor judge. What if he's the flavor Judge?</v>
+
+00:22:12.550 --> 00:22:34.610
+<v Mark Rosewater>And then there's another Chris Mooney special. Chris Mooney made this card, and the idea was that if something's going to destroy one of your cards, you can use the flavor judge. And then we do what's called outside assistance. As a mechanic we had in Unstable. You get someone who's not in the game and say to them, here's what's happening. Does that make sense? And if they say it doesn't make sense, you sack the clever judge and stop it. You counter the effect.</v>
+
+00:22:34.650 --> 00:22:38.390
+<v Steve Sunu>Mark, I'm going to be honest, the only thing I actually want to do is cast for eye on flavor judge.</v>
+
+00:22:38.520 --> 00:22:39.160
+<v Mark Rosewater>OK.</v>
+
+00:22:39.980 --> 00:22:42.150
+<v Blake Rasmussen>Which I think if I were asked,</v>
+
+00:22:42.560 --> 00:22:44.090
+<v Blake Rasmussen>but in response with large I think that.</v>
+
+00:22:44.100 --> 00:22:46.160
+<v Steve Sunu>Allow it. Yeah. Yeah, I think that, yeah.</v>
+
+00:22:47.030 --> 00:23:00.860
+<v Mark Rosewater>The fun thing about flavor Judge is Magic has a lot of weird, wacky. The whole reason the flavor Judge form the flavor draft format is a lot of fun. I just wanted to bring that to Magic. So now outside of the format, you now get to experience that with Flavor Judge.</v>
+
+00:23:00.930 --> 00:23:09.100
+<v Blake Rasmussen>Cool. Next up, let's look at Infernus spawning the third Esquire.</v>
+
+00:23:09.110 --> 00:23:09.780
+<v Steve Sunu>OK.</v>
+
+00:23:09.830 --> 00:23:12.740
+<v Mark Rosewater>So this was OK so</v>
+
+00:23:13.400 --> 00:23:42.890
+<v Mark Rosewater>many years ago because like 1996 or something, Ron Spencer was asked to draw. Normally when the artists do illustrations, they have to send a sketch in and the art director has to sign off on the sketch before they do the full paint and make sure that everything is OK. And he was assigned some horrible thing because on Spencer is great at drawing creepy black looking things. And but Ron Spencer's background is he used to do greeting cards. And so he turned in this little mouse drinking cocoa as a joke</v>
+
+00:23:42.970 --> 00:24:14.720
+<v Mark Rosewater>that wasn't meant to be the real car, but as a joke. And everyone thought it was funny and was up on the wall. So when I was doing unglued, I remember that picture and I said, can we do that? Can we just have can we have him do that? And the idea of the joke that I thought was funny was it is the most vital horrible thing in the world. So we called it infernal spawn of evil. And the idea of the card was it was so scary. It's so horrible that just showing your opponent you had in your hand scared them. They lost life. They were so afraid that one day it's coming. It's coming. So in Unhinge, we made Infernal Spawn of Infernal Spawn of Evil,</v>
+
+00:24:14.890 --> 00:24:43.940
+<v Mark Rosewater>which was the son of the Infernal Spawn Evil. We went back to Ron Spencer and Ron Spencer. So it's on the right there. And Ron Spencer drew the original, now a little bit older with his son. And so then if you look, I'll get ready right now. But the cards evolve over time, they're cost what abilities they have, Everything sort of builds upon itself. And then we didn't put a third one in Unstable and a lot of people have expected.</v>
+
+00:24:43.950 --> 00:24:45.060
+<v Steve Sunu>It I was disappointed,</v>
+
+00:24:45.130 --> 00:24:45.930
+<v Steve Sunu>I'll be honest.</v>
+
+00:24:46.000 --> 00:24:57.690
+<v Mark Rosewater>And the reason we didn't know the time was we, we couldn't crack it. We didn't fit the right solution to it. But so many people complaining like, OK, so I actually ordered the art. We commissioned the art before I knew what the card was going to.</v>
+
+00:24:57.700 --> 00:24:58.370
+<v Steve Sunu>Do was.</v>
+
+00:24:58.380 --> 00:25:10.610
+<v Mark Rosewater>Like, OK, you don't make us figure it out. Having art done so, and we managed. We had a bunch of problems to solve. We managed to figure it all out. We have an ability that works with the previous two</v>
+
+00:25:11.650 --> 00:25:26.360
+<v Mark Rosewater>the cost and the abilities like everything plays into it. We even the creature type line makes the 2 jokes, makes reference to the 2 jokes of both of the ones. Cause back when we made it in front spot even we stopped doing demons so it's crossed us as beast but when infernal spawn of evil came out.</v>
+
+00:25:26.430 --> 00:25:27.780
+<v Steve Sunu>Demons doing Depends again.</v>
+
+00:25:28.010 --> 00:25:41.580
+<v Mark Rosewater>But demons out now we put both anyways, we have a lot of fun there and then. The problem we had was the name didn't fit. Infernal spawn of infernal spawn, Infernal spawn evil didn't fit. If you notice on the right, the other name barely fits and</v>
+
+00:25:42.000 --> 00:25:54.190
+<v Mark Rosewater>Ari me, the winner of The Great Desert 3, came up with the name, which barely fit, but fit. And then I was tasked with coming up with one line of flavor text that matched the card</v>
+
+00:25:55.740 --> 00:26:03.920
+<v Mark Rosewater>part of that because I had one line, there's not a lot of space. But anyway, we went back to Ron Spencer. It's a thing of beauty, so I'm gonna have to how it?</v>
+
+00:26:03.930 --> 00:26:09.740
+<v Steve Sunu>Came out. It's very nice to complete the cycle too, like the trifecta of grandfather, father.</v>
+
+00:26:09.750 --> 00:26:14.620
+<v Mark Rosewater>Son and by the way, for people who don't know a good combo is that in booster tutor?</v>
+
+00:26:15.190 --> 00:26:18.960
+<v Steve Sunu>Oh my God. Yeah, Yep, Amazing.</v>
+
+00:26:19.310 --> 00:26:25.820
+<v Blake Rasmussen>I want to take a break from going through new cards. OK, someone asked about an old card that I think if it's well here</v>
+
+00:26:25.920 --> 00:26:33.490
+<v Blake Rasmussen>also a black card, except it's 2 black cards and they wanna know why BFM did not make it into this set.</v>
+
+00:26:34.280 --> 00:26:55.090
+<v Mark Rosewater>One of the issues in general was we were trying. This is a playable thing, and so one of the things we avoided is one of the things we had made. Some are called build around cards, where the whole idea is it's a challenge, but you want to build around it and BFM is a build around card. It's 15 black mana, so putting it in a black deck, we're never going to get to 15 mana.</v>
+
+00:26:55.930 --> 00:27:00.860
+<v Mark Rosewater>Yes, it would get the card in people's hands, but it wouldn't work in the product. For context, yeah.</v>
+
+00:27:00.870 --> 00:27:05.130
+<v Steve Sunu>How much black mana is actually how? Like how many swamps are actually 12?</v>
+
+00:27:05.140 --> 00:27:05.860
+<v Mark Rosewater>Swamps in the.</v>
+
+00:27:05.870 --> 00:27:07.370
+<v Steve Sunu>Deck. There you go, I.</v>
+
+00:27:07.380 --> 00:27:19.480
+<v Mark Rosewater>Mean the 12 swamps and there's an underdome but still getting to 15 right You have shown in the other one so yeah there's not even 15 black manta sources between a black deck and another deck yeah so</v>
+
+00:27:20.640 --> 00:27:43.090
+<v Mark Rosewater>that the cards had to work in the product so there are things like we didn't use this as an opportunity to reprint a lot of favors that people might like but it had to work in the product we could squint a little bit and that's OK but be literally you couldn't cast it there wasn't enough black mana sources to let alone you need both sides to casts that you couldn't even cast it assuming you had both sides with the man in the products I.</v>
+
+00:27:43.100 --> 00:27:50.530
+<v Steve Sunu>Think this is also a decent opportunity to talk about the intentions behind unglued versus unhinged versus unstable, right? I mean,</v>
+
+00:27:50.650 --> 00:27:56.050
+<v Steve Sunu>fluid when it came out was actually just meant to be a joke, right? It wasn't necessarily like you could play them.</v>
+
+00:27:56.060 --> 00:28:04.270
+<v Mark Rosewater>But it was meant to be played. They all were meant to be on the spectrum of casual social play to highly competitive.</v>
+
+00:28:04.280 --> 00:28:05.490
+<v Steve Sunu>Play it's way more.</v>
+
+00:28:05.740 --> 00:28:21.250
+<v Mark Rosewater>Yeah, most to that end that we make, I'm saying it's a fun, Magic is fun, play this cuz it's fun. When we made on glue, the idea was you would mix it in with your normal cards. And then we eventually realized we tried to get an unhinged that people just drafted by itself, so unstable.</v>
+
+00:28:21.350 --> 00:28:41.230
+<v Mark Rosewater>We made it to be drafted by itself. So it's its own limited experience And then mix it energy. Like, I mean, we make cards that are meant for commander. If your friends, if you're people you play with, you play silver cards. We made cards are meant for cube. We do a lot of things where, hey, if you have fun with this, these are fun. There's reasons it's not on Blackboard, but not because they're not fun or not enjoyable to.</v>
+
+00:28:41.240 --> 00:28:50.010
+<v Steve Sunu>Play but and a lot of the concepts that you explore in silver bordered sets often do make their way in some form 2 black border yeah.</v>
+
+00:28:50.020 --> 00:28:51.500
+<v Mark Rosewater>For our lands no one would</v>
+
+00:28:51.570 --> 00:29:06.930
+<v Mark Rosewater>with them. I made them in unglued and now there are staple that magic doesn't time to time a token cards. For example Unglued was the first one to have token cards. Now that something that shows up normally impacts and there's a lot of things like the pack cycle from future site was inspired by.</v>
+
+00:29:06.940 --> 00:29:12.960
+<v Steve Sunu>Rocket power Turbo, Yeah. And BFM was there was a little bit of meld going on, I mean.</v>
+
+00:29:12.970 --> 00:29:15.510
+<v Mark Rosewater>Meld very much was inspired by BFM.</v>
+
+00:29:15.700 --> 00:29:16.240
+<v Steve Sunu>So.</v>
+
+00:29:16.780 --> 00:29:21.430
+<v Blake Rasmussen>Next up, I want to talk about a pair of cards. OK, because I</v>
+
+00:29:21.580 --> 00:29:25.040
+<v Blake Rasmussen>have questions. OK, look at me. I'm the DCI.</v>
+
+00:29:25.050 --> 00:29:26.000
+<v Steve Sunu>Yeah.</v>
+
+00:29:26.010 --> 00:29:27.540
+<v Blake Rasmussen>I'm R&amp;D, yes.</v>
+
+00:29:27.890 --> 00:29:31.560
+<v Steve Sunu>The infamous Mark Rosewater illustrated. Look at me, I'm the DCI.</v>
+
+00:29:32.410 --> 00:29:37.620
+<v Mark Rosewater>I got paid a dollar for that. Congratulations. And they didn't cash the check, so we got paid nothing but.</v>
+
+00:29:39.000 --> 00:29:44.070
+<v Blake Rasmussen>So my question is this, are we gonna have a cycle? Are we gonna have like, look at me, I'm the franchise?</v>
+
+00:29:44.080 --> 00:29:45.130
+<v Steve Sunu>Team look at me.</v>
+
+00:29:45.140 --> 00:29:58.260
+<v Mark Rosewater>I'm doing something we did in both Unglued and Unhinged that we didn't do in stable for reasons that aren't really getting into is we had a hidden message. And the hidden message in both of them were here's some cards we couldn't make.</v>
+
+00:29:59.000 --> 00:30:04.580
+<v Mark Rosewater>And one of the cards in Unhinge that we couldn't make was look at me. I'm accounts receivable.</v>
+
+00:30:06.630 --> 00:30:07.550
+<v Steve Sunu>Ohh.</v>
+
+00:30:09.160 --> 00:30:19.400
+<v Mark Rosewater>We thought about look at me. We didn't come out like some of the things like ohh, we didn't come up with a good one. Yeah. So like if there's another on product and we come up with a good look at me on something, I would be willing to make it.</v>
+
+00:30:21.060 --> 00:30:27.050
+<v Mark Rosewater>I mean, the DCI is public facing and the R&amp;D's public somewhat public facing. So yeah, there's not a lot of other sections of the company. I'm saying like,</v>
+
+00:30:27.690 --> 00:30:29.210
+<v Mark Rosewater>look me up online media, yeah.</v>
+
+00:30:29.220 --> 00:30:31.250
+<v Steve Sunu>Yeah, yeah.</v>
+
+00:30:31.260 --> 00:30:31.860
+<v Blake Rasmussen>I'm a community.</v>
+
+00:30:31.870 --> 00:30:34.460
+<v Steve Sunu>Manager look at me, I'm Weekly MTG.</v>
+
+00:30:35.660 --> 00:30:37.260
+<v Mark Rosewater>Maybe, maybe one day, maybe one day we'll.</v>
+
+00:30:37.270 --> 00:30:41.700
+<v Steve Sunu>Make I like the look at me R&amp;D also we took that format for mystery boosters a little bit.</v>
+
+00:30:41.710 --> 00:30:54.270
+<v Mark Rosewater>Yes yes and also this version printing this product is re templated as new scribblings and it's a completely different like what the card says and how it looks is different than the original look at me I'm the DCI so.</v>
+
+00:30:54.880 --> 00:31:05.810
+<v Blake Rasmussen>Speaking of which, Sean, I'm gonna skip ahead since he brought that up to Johnny Combo Player. So this isn't a new card, but the fact that it is an old</v>
+
+00:31:05.880 --> 00:31:08.820
+<v Blake Rasmussen>card updated with new art is kind of a joke.</v>
+
+00:31:08.870 --> 00:31:12.100
+<v Mark Rosewater>Right, So what happens is it's the same art from the original.</v>
+
+00:31:12.110 --> 00:31:12.650
+<v Steve Sunu>But the cards?</v>
+
+00:31:12.790 --> 00:31:24.540
+<v Mark Rosewater>And the cards in it are new. The original Jenny, player had a combo, but we decided to update it with new cards. So we changed it so it's the same basic artist that the cards are new and it's a different.</v>
+
+00:31:24.550 --> 00:31:26.140
+<v Steve Sunu>Combo and the flavor Flavor text.</v>
+
+00:31:26.150 --> 00:31:33.590
+<v Mark Rosewater>Is amazing. Old flavor text referenced the original combo from the new flavor text reference the new combo so.</v>
+
+00:31:34.390 --> 00:31:41.400
+<v Blake Rasmussen>Yeah, so that's that's all about that one. OK, now we'll go back to one of the new cards, Sir Kadian Night Owl.</v>
+
+00:31:41.410 --> 00:31:45.590
+<v Steve Sunu>There's so many puns in that man. This is my God I love.</v>
+
+00:31:45.600 --> 00:32:04.640
+<v Mark Rosewater>It new name, right? It's not one pun but two puns. So what happened was when Gabby did the first pass that stuff I had pitched to her the idea of a card called Night Owl. We had made a card called Ladies Night in Unhinged and I felt it was time for another night pun. And so</v>
+
+00:32:04.740 --> 00:32:28.930
+<v Mark Rosewater>her first take on night owl, I think it had an activation at night because it's an owl. And then I realized that we could turn this into part of our legend cycle and so make it a white card with a black activation. And I really was enamored by the idea of the white activation you do during the day and the black activation do at night because whites about light and blacks about dark. And so we ended up because it's</v>
+
+00:32:30.020 --> 00:33:00.430
+<v Mark Rosewater>the white creature, we had to give it white abilities. Well, the black could have given a black ability, but fly made a lot of sense for the owl. And the idea is they're nocturnal, so it flies at night cuz it's awake at night. And then during the day it's light out. So at least you can look around and watch it's vigilant during the day. And then we needed to give ability that black and white both had. And I liked the idea of Lifelink and I liked the idea of night tribal. And I was trying to come up with a way to cross night tribal with Lifelink and then dawned on me that nightlife link could be a thing.</v>
+
+00:33:00.610 --> 00:33:02.200
+<v Blake Rasmussen>That nightlife is upon.</v>
+
+00:33:02.210 --> 00:33:07.500
+<v Mark Rosewater>Yeah, so nightlife is upon and I had done squirrel link on.</v>
+
+00:33:07.570 --> 00:33:08.750
+<v Steve Sunu>Earl Squirrel Squirrel in.</v>
+
+00:33:08.760 --> 00:33:27.270
+<v Mark Rosewater>The stable and so the idea of doing another people really like squirrel link. So I like the idea of doing another link. And so this one is life link. So it had the lifelink ability like squirrel like obviously like lifelink, but instead of life you get squirrels. Nightlife Link is like Lifelink, but it grants you tonight.</v>
+
+00:33:27.280 --> 00:33:30.550
+<v Steve Sunu>Earl Squirrel would be really great if with Bob if you were</v>
+
+00:33:30.670 --> 00:33:33.120
+<v Steve Sunu>artificial evolution it. Ohh for link 2 Beeble.</v>
+
+00:33:33.130 --> 00:33:35.800
+<v Mark Rosewater>Link. Yes, that's true. Go make that down.</v>
+
+00:33:37.520 --> 00:33:41.210
+<v Blake Rasmussen>All right, Next up, I love this story. Topsy Turvy.</v>
+
+00:33:41.280 --> 00:33:42.770
+<v Steve Sunu>Ohh this is topsy turvy so.</v>
+
+00:33:42.820 --> 00:34:06.440
+<v Mark Rosewater>This card when first printed in I think unhinged was a rare and it's printed now is an uncommon. Why? Why did we make that change? The answer is Topsy Turvy is printed upside down, meaning if you look at the back of the Magic card, it literally is upside down. Sometimes hard to miss that. You turn it right side up and don't realize it, but it's upside down and also you look at the things are falling like it's upside down.</v>
+
+00:34:07.440 --> 00:34:26.670
+<v Mark Rosewater>We couldn't fit the rare stamp on it because it's in the wrong place cuz the rare stamp has been the same. We do the sheets. It has to be the same place. Yeah. So the solution was to change the rarity to uncommon so that we could print it. So that's why it's an uncommon. But because there are things like rare be gone now is immune to rare be.</v>
+
+00:34:26.680 --> 00:34:30.840
+<v Steve Sunu>Gone. That's true. Yes. Oh my gosh. Actually matters, Yeah.</v>
+
+00:34:31.980 --> 00:34:39.310
+<v Blake Rasmussen>Alright, Next up we have this editors favorite card in the set of stat Draconic proofreader.</v>
+
+00:34:39.360 --> 00:35:02.690
+<v Mark Rosewater>OK, so this is another in our legendary cycle. So it's the red with a white activation. I realized that we had never made a dragon in silver border. Somehow in three sets we never made a dragon. So I said to my team, OK, it's got to be a dragon, but it's got to have a wait activation. And I want it to be something you don't think of dragon would normally do because we're doing comedy here. Contrast is comedy.</v>
+
+00:35:03.640 --> 00:35:32.260
+<v Mark Rosewater>What is something the dragon can do that you don't expect a dragon to do and Ari came back with this I mean the earliest version of this card with the idea that it's a proofreader and that the white activation was I think when his first version it just deleted letters of permanence and then he later realized we could have players that would be fun. The white delete letters and then the other ability cares about what the name of the card it's referencing and our and I tweaked this a little bit but</v>
+
+00:35:33.870 --> 00:35:54.500
+<v Mark Rosewater>and anyway, so it ended up with stats. So stat is a term in editing that means leave it the same. So if you change something but realize you don't mean to change it, that means don't change it. So the editors help me with that one. And then also probably the most subtle joke in the whole thing. Notice he's using ice breath on the mice. So he's turning the mice.</v>
+
+00:35:54.510 --> 00:35:56.610
+<v Steve Sunu>Into ice. Oh my God.</v>
+
+00:35:56.620 --> 00:35:58.360
+<v Mark Rosewater>The first letter so.</v>
+
+00:35:58.400 --> 00:35:59.800
+<v Steve Sunu>Layers. There are layers.</v>
+
+00:35:59.810 --> 00:36:01.740
+<v Blake Rasmussen>Layers, layers, layers.</v>
+
+00:36:02.790 --> 00:36:03.370
+<v Mark Rosewater>Windows.</v>
+
+00:36:04.870 --> 00:36:10.320
+<v Blake Rasmussen>We are more than halfway through our list so keep putting questions in chat. I am writing them down.</v>
+
+00:36:10.870 --> 00:36:12.600
+<v Steve Sunu>I can see them. I'm keeping it honest.</v>
+
+00:36:12.610 --> 00:36:20.560
+<v Blake Rasmussen>We did a few. OK, we're gonna get to them, but also note that we're gonna do the Ask the Unrolls manager. We haven't gotten a ton of rules questions.</v>
+
+00:36:20.570 --> 00:36:21.120
+<v Mark Rosewater>Ask.</v>
+
+00:36:21.130 --> 00:36:27.460
+<v Blake Rasmussen>Rules questions. So if you want to know how these cards work or interact with other cards, put those questions in chat too, and we'll get to them as well.</v>
+
+00:36:28.910 --> 00:36:34.840
+<v Blake Rasmussen>Sean, again, I'm going to skip ahead just slightly. We're going to go to a surgeon, commander.</v>
+
+00:36:34.850 --> 00:36:37.590
+<v Steve Sunu>Oh, so I love the site gagging.</v>
+
+00:36:37.600 --> 00:36:59.060
+<v Mark Rosewater>This another card that I was asked about that we didn't make an unstable. We did make a host augment legendary. We made a commander for host augment, but it was in white and green Dr. Julius Jumbo morph. But host and augment appear in all the colors. And so people were kind of sad that there wasn't a commander that you could play with all of the host cards. So we decided to rectify that.</v>
+
+00:36:59.300 --> 00:37:20.970
+<v Mark Rosewater>A few small problems. 1 was I had a product where everything had to be mono colored. So I'm like OK, I need to make a mono colored card that has A5 color color, color identity. So it made sense to put it in. It needed to be in green or white because those are the host augment colors and green made the most sense. So we put it in green plus green had the easiest access to other colors.</v>
+
+00:37:22.450 --> 00:37:38.380
+<v Mark Rosewater>Didn't want to do a activation because one of the ways in the past we've done this is it has a Wooburn activation. But because as I said before, with BFM you literally couldn't cast that card, there's no way to get 5 different color mana even with 200 comes in the two half, there's no way to do it. So</v>
+
+00:37:39.300 --> 00:38:01.210
+<v Mark Rosewater>I decided instead that I'd have it tap for mana. But the problem is the template for tapping for mana is add one man of any color to your manifold. Yep. So I thought for a while maybe I just take green off because then they would say tap white, blue, red or black, black or red. But I want a green and really weaken the card. And so I said yeah, we're them set. So we did a non traditional template and then in the.</v>
+
+00:38:01.250 --> 00:38:02.700
+<v Steve Sunu>Flavor templating.</v>
+
+00:38:02.870 --> 00:38:04.810
+<v Mark Rosewater>Augmentation, flipping animals, and creative.</v>
+
+00:38:04.820 --> 00:38:05.570
+<v Steve Sunu>Templating that is.</v>
+
+00:38:05.580 --> 00:38:07.840
+<v Mark Rosewater>Creative and then for the name</v>
+
+00:38:10.090 --> 00:38:25.290
+<v Mark Rosewater>commander originally was called Elder Dragon Highlander and the commanders originally called generals. Yep. And so I liked the idea of it changing from general to commander. And then I realized that there's Surgeon General, which is a position in the.</v>
+
+00:38:25.300 --> 00:38:25.790
+<v Blake Rasmussen>US.</v>
+
+00:38:26.250 --> 00:38:35.660
+<v Mark Rosewater>So it was upon. So the idea is surgeon general got changed. Originally Surgeon General, now surgeon commander, and you're not supposed to pronounce general, but when you talk about this card, you just get to call.</v>
+
+00:38:35.670 --> 00:38:36.880
+<v Steve Sunu>Surgeon Commander.</v>
+
+00:38:36.890 --> 00:38:40.100
+<v Mark Rosewater>General cross off just telling. It used to be called general, but not anymore.</v>
+
+00:38:40.770 --> 00:38:42.350
+<v Steve Sunu>I don't know, that might have something to say about.</v>
+
+00:38:42.360 --> 00:38:45.750
+<v Mark Rosewater>That then the artist drew the picture and then we picked the creature type based on what we.</v>
+
+00:38:45.760 --> 00:38:48.460
+<v Blake Rasmussen>Thought I was gonna the artist broad wombat bat.</v>
+
+00:38:49.190 --> 00:39:12.960
+<v Mark Rosewater>1,000,000 Yeah. We didn't tell the artist anything. We said draw, Draw Something of mini creatures. Yeah. One of the mistakes, by the way, is there are a couple of cards in the set that should have watermarks. We messed that up. This should have had I mean it doesn't, but if we had done this correctly, it should have had a Crossbreed Labs watermark probably should have a sneak watermark and Boomstacker probably should have a goblin explosion</v>
+
+00:39:14.690 --> 00:39:31.970
+<v Mark Rosewater>Anyway. So this is go have fun. Make make your sorry, something important about this card. I realized there weren't enough host and augment creatures to make a whole commander deck. So I said what else is like host and augment and said, well, enchanted auras are a lot like augments, a lot like an aura. So that's having a chanting. And then</v>
+
+00:39:32.780 --> 00:39:58.210
+<v Mark Rosewater>there was a mechanic in an upcoming sets Coria called mutate. And I'm like, oh, maybe I said OK, when's it coming out? And I said, Oh well this is not that far before that. So I found out who I had to talk to, which was like 20 people and I got like 20 people by the way. I didn't think they let me do this, but everybody said yeah, sure. And then so so anyway, it works with mechanism. It's not out yet, but it will be soon. And it is</v>
+
+00:39:59.040 --> 00:40:00.590
+<v Mark Rosewater>a wacky, wacky we're.</v>
+
+00:40:00.600 --> 00:40:04.970
+<v Steve Sunu>Gonna have this off now. We're not gonna tell you what mutate does on this string. It's not gonna happen.</v>
+
+00:40:04.980 --> 00:40:06.010
+<v Blake Rasmussen>I've gotten that question.</v>
+
+00:40:06.020 --> 00:40:07.590
+<v Steve Sunu>Multiple not gonna happen I.</v>
+
+00:40:07.600 --> 00:40:14.940
+<v Mark Rosewater>Will say it is when I talked about mechanics that I made that was kind of nutty. I was talking about this mechanic.</v>
+
+00:40:15.920 --> 00:40:21.140
+<v Mark Rosewater>There's too many that could talk about. I'm talking with this mechanic. So anyway, it's a core is going to be fun.</v>
+
+00:40:21.750 --> 00:40:23.560
+<v Blake Rasmussen>It will be. It will be, but not yet.</v>
+
+00:40:24.230 --> 00:40:27.370
+<v Blake Rasmussen>We got a few more of these. Uh, so we mentioned a few times Underdome.</v>
+
+00:40:27.450 --> 00:40:54.840
+<v Mark Rosewater>Underdome OK, so when originally this product was specked, meaning ahead of time that the plan what the product is and they have to budget and everything Yeah, it was supposed to have 15 new cards. But while I was making this, I made the cycle of legendary creatures and I designed them so the cards worked without the activation. Meaning if you get one of the cards, you don't need the activation for it to do something. It had a functionality, but it's kind of sad that if you didn't play it with the</v>
+
+00:40:54.930 --> 00:40:59.650
+<v Mark Rosewater>other color that was the activation, you could never activate it, right. And so</v>
+
+00:41:01.020 --> 00:41:31.650
+<v Mark Rosewater>Gavin and I were talking about that and I said, you know, if I the way I would solve the problem is I would just make a land. But City of Ash, which is the only land that Technicolor use fractions. And we were doing fractions in the product. And I said he asked me how he solved the problem. I go, well, I would put a new land in it, but we don't have the budget for that. He goes, well hold on a second. And he went and got us the money for it. And so we added a 16. So not only are there 15 brand new cards, 3 per deck, Under Dome appears in all 5 decks. So you get 5 copies of Underdome,</v>
+
+00:41:31.810 --> 00:41:56.450
+<v Mark Rosewater>which if you are an under fan, this is a land you're going to have because it taps for any color man into play silver border or pay for silver border cost. So if you have a heavy silver border deck, this is for you. And there's five of them in the product. So each deck has one nice. And then we decided to flavor it like the boxing ring in the box that the squirrel and the</v>
+
+00:41:57.110 --> 00:42:03.330
+<v Mark Rosewater>the squirrel and the goblin are fighting, that that's the that's where they're fighting is in the underdome. Makes sense?</v>
+
+00:42:04.350 --> 00:42:10.580
+<v Blake Rasmussen>I wanna get 2 questions. OK, so Sean, I'm gonna skip ahead to the I'm messing with Sean this whole.</v>
+
+00:42:10.590 --> 00:42:10.920
+<v Steve Sunu>OK.</v>
+
+00:42:12.010 --> 00:42:16.100
+<v Blake Rasmussen>We're gonna skip ahead to one last card story just because you mentioned the.</v>
+
+00:42:16.110 --> 00:42:18.600
+<v Mark Rosewater>Card I really want to talk about it caused confusion.</v>
+
+00:42:18.610 --> 00:42:22.600
+<v Blake Rasmussen>What is it, Pippa? OK, we can do Pippa. OK, we'll do Pippa. OK. All right.</v>
+
+00:42:22.650 --> 00:42:24.700
+<v Mark Rosewater>So the final the cycle of legendary.</v>
+
+00:42:24.810 --> 00:42:28.200
+<v Blake Rasmussen>Cool, that's perfect then. Pippa, Duchess of Dice is</v>
+
+00:42:28.320 --> 00:42:29.190
+<v Blake Rasmussen>We will skip.</v>
+
+00:42:29.200 --> 00:42:58.300
+<v Mark Rosewater>To OK, so this is the I've showed you the other four. This is the final of the cycle of enemy colors. So we wanted to do a dice matter card and I had an idea on my sheet of paper that I really wanted to do dice tokens because there's Elvis impersonators where you roll 2 dice, one for its power, one for its toughness. I really like that card That's a little complex for token, but I like the idea of, well, what if you just roll one die? Then it's square stated it's powered up. Are that dye?</v>
+
+00:42:58.370 --> 00:43:23.620
+<v Mark Rosewater>And then it dawned on me that you could make the dye itself the token. The reason that matters, and this is something that I wish we explained a little bit better. The second ability lets you reroll any die, works like it's always worked, meaning anytime a die roll, you can roll it. But dice token have a special quality in that it is a dye that's sitting on the battlefield. You can use her second ability to reroll the dice tokens.</v>
+
+00:43:23.630 --> 00:43:24.260
+<v Steve Sunu>At instant.</v>
+
+00:43:24.270 --> 00:43:28.310
+<v Mark Rosewater>Speed, yes, at instant speed. So if I roll into say A roll 2 so it's a 22</v>
+
+00:43:28.950 --> 00:43:44.370
+<v Mark Rosewater>on the next turn or on a future turn if I don't want it to be a Tutu I had the opportunity to be roll it and you can reroll all permanents that are diced. Now be aware the only card that's ever done that is this card. Just because you use a dye to represent something doesn't make it a dye technically from a rule.</v>
+
+00:43:44.380 --> 00:43:46.980
+<v Steve Sunu>Stand. It's not. It is not a green dye creature token.</v>
+
+00:43:46.990 --> 00:43:55.950
+<v Mark Rosewater>Right. This the dye creatures because you use a dye, you can reroll it. That's something unique about it is actually making it permanent. That is a dye,</v>
+
+00:43:56.940 --> 00:44:11.410
+<v Mark Rosewater>so you are allowed to reroll the token. So if she makes a token, you can later on with the other ability reroll the token. You can also use it to reroll any other die roll. But you can reroll the token that it's already rolled. But you can reroll it. It has been rolled so you can reroll it.</v>
+
+00:44:12.550 --> 00:44:16.140
+<v Blake Rasmussen>Alright, let's get to the Ask the unruled man.</v>
+
+00:44:16.150 --> 00:44:17.440
+<v Steve Sunu>OK, I bet we got some.</v>
+
+00:44:17.450 --> 00:44:25.160
+<v Blake Rasmussen>Good. We're starting, we're starting to get some. So let's go through these. These are great questions. OK so stoked,</v>
+
+00:44:27.820 --> 00:44:30.760
+<v Blake Rasmussen>can I reroll it die I rolled 2 turns ago.</v>
+
+00:44:31.140 --> 00:44:33.610
+<v Mark Rosewater>You cannot. When you roll a die, I mean.</v>
+
+00:44:33.660 --> 00:44:34.550
+<v Steve Sunu>Unless it's the die.</v>
+
+00:44:34.560 --> 00:44:56.250
+<v Mark Rosewater>Price tokens have a special quality because they're sitting on the battlefield. The problem is your window to reroll dice other than the dice tokens goes away. Once the die is rolled. The window is gone, so you can't. You can only reroll die in the act of the thing happening, so two turns later it's not there anymore. Do we roll the dice? Creatures are the exception because they're still on the battlefield.</v>
+
+00:44:57.590 --> 00:45:03.780
+<v Blake Rasmussen>Can you use a six sided dice with larger numbers? For example, a doubling dice for gap backgammon.</v>
+
+00:45:04.030 --> 00:45:09.600
+<v Mark Rosewater>No, we defined the FA Q. When we say A6 sided die, we mean A6 sided die with A12345 and.</v>
+
+00:45:09.610 --> 00:45:10.280
+<v Blake Rasmussen>Six. Gotcha.</v>
+
+00:45:10.530 --> 00:45:12.080
+<v Mark Rosewater>We do define it in the FAQ.</v>
+
+00:45:13.190 --> 00:45:15.480
+<v Blake Rasmussen>Let's see that that's not a rules question.</v>
+
+00:45:15.590 --> 00:45:27.420
+<v Mark Rosewater>Also by the way, if a card says roll a die but doesn't specify 6 sided die, you can reroll any die you want that the game has made. You roll your life total. You choosing to make it a die doesn't mean you get to reroll</v>
+
+00:45:27.490 --> 00:45:50.310
+<v Mark Rosewater>that. But if for example you're playing plane chase and you have the planar dye, if the car says reroll a dye that's a die, you can reroll it. You can use a Pippa to reroll the planar dye if it cares about the number, like add 1 to the dye. Well it doesn't have numbers so you can't do that. But anything that says reroll as long as a card in the game has made you roll a dice that can let you reroll it. And you can use a 20 sided die because.</v>
+
+00:45:50.320 --> 00:45:51.120
+<v Steve Sunu>Of sort of dungeons and.</v>
+
+00:45:51.130 --> 00:45:52.770
+<v Mark Rosewater>Dragons and you can use that to reroll.</v>
+
+00:45:52.820 --> 00:45:57.570
+<v Blake Rasmussen>Fair enough. If you animate your library, yeah, and an opponent takes</v>
+
+00:45:57.640 --> 00:46:02.400
+<v Blake Rasmussen>control of your library, can they search it because it's their library?</v>
+
+00:46:02.450 --> 00:46:09.000
+<v Mark Rosewater>The problem is the second it becomes not your library, the enchantment falls off because it's enchant creature, enchant library.</v>
+
+00:46:09.010 --> 00:46:09.160
+<v Steve Sunu>You.</v>
+
+00:46:09.170 --> 00:46:23.360
+<v Mark Rosewater>Control. So the second you don't control it, it's no longer animated. So it's never animated. Point they have control of it. OK, so they would try to control it, it would knock off the thing. And then once your library is not animated, it's your library they don't have control of.</v>
+
+00:46:23.370 --> 00:46:28.300
+<v Blake Rasmussen>It gained control of the enchantment and the library at the same time.</v>
+
+00:46:29.920 --> 00:46:32.930
+<v Blake Rasmussen>I don't know how that would happen but trying to think.</v>
+
+00:46:33.650 --> 00:46:38.460
+<v Steve Sunu>At the same time, I'm thinking, I don't know that that's a thing that could ever happen.</v>
+
+00:46:39.980 --> 00:46:43.880
+<v Blake Rasmussen>If you replenish, back 2 confiscates.</v>
+
+00:46:43.890 --> 00:46:45.330
+<v Steve Sunu>Yeah, that would work well, no.</v>
+
+00:46:45.340 --> 00:46:47.030
+<v Blake Rasmussen>Attached them both.</v>
+
+00:46:47.240 --> 00:46:54.130
+<v Mark Rosewater>The problem is you need to have control at the same time you need to uniformly have control, not stacked or something.</v>
+
+00:46:54.140 --> 00:46:57.850
+<v Steve Sunu>But confiscate the confiscates wouldn't stack, would they would just enter the.</v>
+
+00:46:57.860 --> 00:46:59.320
+<v Blake Rasmussen>No one on the enchantment 1.</v>
+
+00:46:59.330 --> 00:47:01.130
+<v Steve Sunu>Right. No, no, I'm saying no. That's what I'm.</v>
+
+00:47:01.140 --> 00:47:04.970
+<v Blake Rasmussen>Saying they wouldn't go on the stack, yeah. Anyway, I don't know. Anyway,</v>
+
+00:47:07.160 --> 00:47:09.610
+<v Blake Rasmussen>ohh, can't getting control of enchantments.</v>
+
+00:47:09.620 --> 00:47:12.410
+<v Steve Sunu>Yeah, can only take control of creatures or plays walkers.</v>
+
+00:47:12.420 --> 00:47:12.940
+<v Mark Rosewater>Anyway,</v>
+
+00:47:14.520 --> 00:47:20.360
+<v Mark Rosewater>this question all the time about what happens when I steal it. You can't steal it. We said you control OK on purpose.</v>
+
+00:47:22.610 --> 00:47:29.820
+<v Blake Rasmussen>So when your opponent rolls a die for a card effect, can you roll? Can you reroll that die after they get a result?</v>
+
+00:47:29.830 --> 00:47:40.760
+<v Mark Rosewater>You can also you can if your opponent has a Pippa and they make a dice creature, you can reroll their dice creature. You can reroll any die. When you said roll die, does that mean your diet doesn't really die You control?</v>
+
+00:47:41.760 --> 00:47:51.040
+<v Blake Rasmussen>This is not an unrolls question, but I'll ask it anyway. How evil am I for wanting to put Shahrazad imprinted on panoptic mirror? Shahrazad. Shahrazad, yeah.</v>
+
+00:47:52.030 --> 00:47:53.150
+<v Steve Sunu>I don't know, ask your.</v>
+
+00:47:53.160 --> 00:47:53.820
+<v Blake Rasmussen>Friends. Yeah.</v>
+
+00:47:53.830 --> 00:47:55.950
+<v Mark Rosewater>Yeah, if you still have friends.</v>
+
+00:47:55.960 --> 00:47:57.660
+<v Steve Sunu>Yeah, ask them. Yeah.</v>
+
+00:47:58.370 --> 00:48:04.700
+<v Blake Rasmussen>Does circadian stack with life link? So if you give a night that has.</v>
+
+00:48:04.970 --> 00:48:17.930
+<v Mark Rosewater>The FAQ says that it is a special kind of life link, but it is life link and so it doesn't stack. It's just if a knight has lifelink you've given nightlife. It's another form of life link so you don't get it doesn't stack.</v>
+
+00:48:17.970 --> 00:48:21.800
+<v Blake Rasmussen>OK. Can you make a Bible if you proliferate with Bob?</v>
+
+00:48:22.790 --> 00:48:24.400
+<v Mark Rosewater>If you proliferate with Bob,</v>
+
+00:48:26.640 --> 00:48:31.110
+<v Mark Rosewater>the problem is Bob doesn't have loyalty counters. I don't believe because the.</v>
+
+00:48:31.120 --> 00:48:33.070
+<v Blake Rasmussen>People is equal to the number of people.</v>
+
+00:48:33.080 --> 00:48:39.020
+<v Mark Rosewater>That doesn't have loyalty counters, he just has beebles. So you can't proliferate it now, can you Propagate it,</v>
+
+00:48:40.940 --> 00:48:48.480
+<v Mark Rosewater>Populate population? Yeah. Popular is called propagating. Yeah, yeah, yes, yes, you can. So if you populate it, he'll go up in loyalty.</v>
+
+00:48:48.800 --> 00:48:49.750
+<v Steve Sunu>But not proliferate.</v>
+
+00:48:49.760 --> 00:48:51.480
+<v Mark Rosewater>But you can't prolifically doesn't have he doesn't look.</v>
+
+00:48:51.490 --> 00:48:52.100
+<v Steve Sunu>The right.</v>
+
+00:48:52.140 --> 00:48:57.130
+<v Blake Rasmussen>OK. Question about Boomstacker, which is not actually a card we got to. So, Sean, if you want to put Boomstacker.</v>
+
+00:48:57.140 --> 00:48:58.710
+<v Mark Rosewater>On the screen, another Chris Mooney.</v>
+
+00:48:58.720 --> 00:49:06.520
+<v Blake Rasmussen>Special Must it always be a single pile of dice, or can I spread them as little towers of two dice along the?</v>
+
+00:49:06.530 --> 00:49:09.740
+<v Mark Rosewater>Whole part there. It must be 1 consecutive.</v>
+
+00:49:10.490 --> 00:49:16.240
+<v Mark Rosewater>The second die must be on top of the first eye, the third type of muscle second for it must be stacked in a singular thing. OK,</v>
+
+00:49:18.770 --> 00:49:28.300
+<v Mark Rosewater>we don't specify what kind of dice it is, but it has to be diced. Coins are not 2 sided dice. I think the smallest dye technically is A4 sided dye, which would not.</v>
+
+00:49:28.310 --> 00:49:34.110
+<v Steve Sunu>Stack. Yeah, it is not your recommendation to stack foresighted dice on top of each other for Boomstacker.</v>
+
+00:49:36.140 --> 00:49:41.260
+<v Blake Rasmussen>If I have an old soul ring that taps for 2 so it's literally written.</v>
+
+00:49:41.270 --> 00:49:42.150
+<v Mark Rosewater>It says 2.</v>
+
+00:49:42.300 --> 00:49:49.060
+<v Blake Rasmussen>Does Baron von Doom see it as having qualities one and two or just one Baron von Count Baron?</v>
+
+00:49:49.070 --> 00:50:02.020
+<v Mark Rosewater>Von Count, it's Yeah, well, Baron, Von Count only advances one at a time. Yes, it only advances one at a time. So it counts as a one or counts as 2, but it doesn't count as A1 and A2 because only advances once per card.</v>
+
+00:50:02.660 --> 00:50:04.180
+<v Blake Rasmussen>OK, Sean, can.</v>
+
+00:50:04.190 --> 00:50:05.230
+<v Mark Rosewater>You pull in real quickly.</v>
+
+00:50:05.750 --> 00:50:35.340
+<v Mark Rosewater>The silver border rule is whenever a card asks about the quality of things on a card, it literally is what is written on the card. It's not a matter of what there's no Oracle or anything. Like literally look at the car when it says do have a watermark, does is there a watermark on the card is asking about the name, What's the name of the artist? What artist is written on the card? So whenever the silver border rule is you literally look at the card when you care about things, about the quality of the card, even though things are wrong, it's misattributed artist, it's whatever. It's what's written on the card.</v>
+
+00:50:35.410 --> 00:50:43.890
+<v Blake Rasmussen>OK. Sean, can you put Bob up on the screen chats telling us our answer was wrong on the proliferating?</v>
+
+00:50:43.960 --> 00:50:47.130
+<v Steve Sunu>Does the number of loyalty counters on Bob?</v>
+
+00:50:47.140 --> 00:50:47.870
+<v Mark Rosewater>OK, so.</v>
+
+00:50:47.880 --> 00:50:53.030
+<v Steve Sunu>Sorry, so you can't proliferate, meaning that when you proliferate, it'll add another Bible to the battlefield?</v>
+
+00:50:53.120 --> 00:51:02.370
+<v Mark Rosewater>This card went through a lot of templating changes and there was a period in time where instead of loyalty counters, it had just had people tokens. Thank you. Thank you that sorry.</v>
+
+00:51:02.900 --> 00:51:05.460
+<v Blake Rasmussen>So yeah, so if you proliferated, you would get another counter and get.</v>
+
+00:51:05.530 --> 00:51:07.590
+<v Mark Rosewater>Another beat. Whenever you get a loyalty, you get B.</v>
+
+00:51:07.600 --> 00:51:12.010
+<v Steve Sunu>Ball, so you can both proliferate and populate and get an additional cover, yeah.</v>
+
+00:51:12.020 --> 00:51:12.410
+<v Blake Rasmussen>OK.</v>
+
+00:51:12.780 --> 00:51:13.600
+<v Mark Rosewater>Not a lot of cards you can do.</v>
+
+00:51:13.610 --> 00:51:14.210
+<v Steve Sunu>That with yeah, that's.</v>
+
+00:51:14.220 --> 00:51:26.350
+<v Blake Rasmussen>True, I do want to get to some of the non rules questions as well. OK, one of them was just about the product. How many full art lands are in each box?</v>
+
+00:51:26.400 --> 00:51:29.390
+<v Steve Sunu>There are 10 total 5, foil 5.</v>
+
+00:51:29.400 --> 00:51:35.550
+<v Mark Rosewater>Non foil 2 cycles 1 foil one non foil and bicycle mean one planes 1. Island 1, Swamp 1, Mountain 14.</v>
+
+00:51:35.620 --> 00:51:37.760
+<v Mark Rosewater>Yeah. And there there's two cycles 141.</v>
+
+00:51:39.800 --> 00:51:42.050
+<v Blake Rasmussen>Where do you get your inspiration for Undercards?</v>
+
+00:51:42.880 --> 00:51:54.710
+<v Mark Rosewater>All over the place. One of the neat things about doing magic design is I get lots of ideas, and some of the ideas are just I try to do them in normal magic and I'm stopped.</v>
+
+00:51:56.370 --> 00:51:58.650
+<v Mark Rosewater>There's a card in Unhinge called Staying Power.</v>
+
+00:51:58.720 --> 00:51:59.880
+<v Steve Sunu>Yes, Oh God.</v>
+
+00:51:59.890 --> 00:52:02.520
+<v Mark Rosewater>Years to get into Blackwater magic and.</v>
+
+00:52:02.530 --> 00:52:03.510
+<v Steve Sunu>That card is insane.</v>
+
+00:52:03.520 --> 00:52:26.810
+<v Mark Rosewater>Market sustained power is enchantment that effects that end don't end, basically. And the reason that we couldn't do in black border is if we could pick the effects. Yeah, most effects is fine, but when you make it open-ended, there's effects that aren't fine. And it's open endedness made things that wouldn't work. And so I tried in multiple sets to get it in and I'm like, OK, I'll just put it in silver border,</v>
+
+00:52:27.070 --> 00:52:37.980
+<v Mark Rosewater>super super duper death rate. For example, I've tried to put trample on a direct damage spell many times. And finally, I just put it in the SAT Baron Von College destroy target player originally.</v>
+
+00:52:39.800 --> 00:52:40.720
+<v Steve Sunu>Gordon Nothingness.</v>
+
+00:52:40.730 --> 00:52:50.070
+<v Mark Rosewater>Yeah, Jordan, Nothingness was destroy target player, In fact, destroy target creature or player and they wouldn't let me do that. They said that's not how we template it, so they wouldn't let me do it. So.</v>
+
+00:52:50.120 --> 00:52:52.740
+<v Steve Sunu>Surgeon, surgeon, commander would be proud. Creative Templating.</v>
+
+00:52:52.750 --> 00:52:53.570
+<v Mark Rosewater>Yes, yeah.</v>
+
+00:52:55.120 --> 00:53:04.310
+<v Blake Rasmussen>We got this question several times, so I think this person really wants it answered. Are we ever going to do sanctioned, constructed, unset tournaments?</v>
+
+00:53:05.250 --> 00:53:15.020
+<v Mark Rosewater>Um, well, I believe if I understand correctly the way the your store can sanction in univent it's a sanctionable event, so.</v>
+
+00:53:15.070 --> 00:53:16.450
+<v Blake Rasmussen>There's a casual.</v>
+
+00:53:16.460 --> 00:53:17.250
+<v Steve Sunu>Yeah.</v>
+
+00:53:17.260 --> 00:53:19.520
+<v Blake Rasmussen>Basically, you can kind of do whatever you want.</v>
+
+00:53:19.530 --> 00:53:20.140
+<v Mark Rosewater>Right. I mean.</v>
+
+00:53:20.150 --> 00:53:20.910
+<v Blake Rasmussen>It kinda.</v>
+
+00:53:21.930 --> 00:53:35.200
+<v Mark Rosewater>It doesn't apply to anything. You're not get invited to a PT or something off it. But I mean you can sanction on events. It is something you can do and the other big thing to remember is if you're</v>
+
+00:53:35.270 --> 00:53:47.450
+<v Mark Rosewater>friends, like if you play commander and your friends will let you play with unknowns or play with specific concords, talk to them. There's a lot. We designed this and make fun cards, and a lot of the reasons they're not in black border is</v>
+
+00:53:48.130 --> 00:54:18.560
+<v Mark Rosewater>whatever. For weird reasons, it can't be there. So we put it here. But there's a lot of very, very fun cards. I understand some of them stretch boundaries and for some people, maybe you don't want to ask people to do things or put your head on the table, but there's a lot of very normal cards in the sense that it's Magic, but some elements of it we can't do. We can't roll dice and roll Magic, whatever. But there's a lot of fun cards. And if you're making a cube or you're playing commander or even just you want to make some fun constructed decks, like yes, you can play this box and yes, you can play it out-of-the-box. That was a fun game,</v>
+
+00:54:18.660 --> 00:54:22.330
+<v Mark Rosewater>but silver border of stuff you can construct with there are a lot of fun.</v>
+
+00:54:22.380 --> 00:54:25.450
+<v Blake Rasmussen>OK, here's another rules question. OK,</v>
+
+00:54:26.760 --> 00:54:27.670
+<v Blake Rasmussen>it's involved.</v>
+
+00:54:29.570 --> 00:54:29.930
+<v Steve Sunu>Thanks.</v>
+
+00:54:29.940 --> 00:54:46.360
+<v Blake Rasmussen>John and it's and it's a couple cards, but I think you'll know because they're all old cards, OK, If I'm using Ashnod's coupon, OK and my opponent is a minor, you may see where this is going and we are playing in an all ages lounge. Yes, I also control secret layer of R&amp;D.</v>
+
+00:54:46.410 --> 00:54:47.400
+<v Mark Rosewater>Right, so secret.</v>
+
+00:54:47.830 --> 00:54:48.570
+<v Steve Sunu>Takes away the.</v>
+
+00:54:48.870 --> 00:54:59.190
+<v Mark Rosewater>There's a road takes away all costs. There's literally on the card there's a saying that you pay for all costs. So a if you</v>
+
+00:54:59.260 --> 00:55:06.120
+<v Mark Rosewater>have those who out, it's a drink and your opponent needs to pay for the drink. Yep. Note, you can always concede, by the way. Yeah.</v>
+
+00:55:06.170 --> 00:55:12.400
+<v Blake Rasmussen>Well, I think that's assuming a target, an adult beverage of sorts. Well, my opponent loses the game for failing to properly resolve a card.</v>
+
+00:55:12.470 --> 00:55:18.230
+<v Mark Rosewater>No, the reason is and this is in the FAQ, in the original FAQ because.</v>
+
+00:55:18.270 --> 00:55:21.020
+<v Blake Rasmussen>I love that you have an answer ready for this SO.</v>
+
+00:55:22.230 --> 00:55:54.130
+<v Mark Rosewater>This is something I stayed in the FAQ that we don't often state, but local laws supersede magical rules, and so the magic rules ask you to break the law. You can't. The law will supersede the rule. So when you try to get a minor to buy something that legally can't allow, it's unsportsmanlike conduct. You can't make them do that because the law supersedes the magic rules. That doesn't come up a lot of black border, but because of has come up. So you can make them pay for the cost and they can see that they don't want to,</v>
+
+00:55:54.230 --> 00:55:56.560
+<v Mark Rosewater>but you can't make a minor by something they can't legally buy.</v>
+
+00:55:56.600 --> 00:55:57.410
+<v Blake Rasmussen>Fair enough.</v>
+
+00:55:58.730 --> 00:56:03.270
+<v Blake Rasmussen>Here's here's a good question. Yeah, yeah. What's your favorite new card from Unsanctioned?</v>
+
+00:56:04.720 --> 00:56:05.670
+<v Mark Rosewater>Which of my babies?</v>
+
+00:56:05.680 --> 00:56:06.570
+<v Blake Rasmussen>Would like to post.</v>
+
+00:56:08.010 --> 00:56:08.850
+<v Mark Rosewater>God, that's tough.</v>
+
+00:56:11.140 --> 00:56:13.220
+<v Mark Rosewater>I think the one that I'm,</v>
+
+00:56:14.500 --> 00:56:44.810
+<v Mark Rosewater>I mean, for example, I named Circadian Night Owl. That's the name I'm proudest of. The design that I made that I'm proudest of is probably Bob. I really like Bob. I mean, Bob does exactly what I want in which is a perfect on card. It makes sense and you can follow what's going on, but no way in the world would it actually work. But it works the best on cards are like it makes sense. No one playing it doesn't understand what's going on, but it doesn't technically work,</v>
+
+00:56:44.910 --> 00:57:15.890
+<v Mark Rosewater>but it so anyway I there's a lot of surgeon generals are really fun card encouraging commander. A surgeon commander is a really fun card used to be called surgeon general search commander is a very fun card. A cardia is a very fun card like ring a bell for you even talk about ring a bell was based on an old car called goblin swat team where you pick a word and then it has to be 4 letters or longer. And then if your opponent doesn't catch you saying it the first time you say each turn they have to ring a bell or say Ding Ding, you get to draw a card. And so there's a fun little game here. You try to pick a word</v>
+
+00:57:15.960 --> 00:57:26.240
+<v Mark Rosewater>and you don't want to say it too often because you wanna make them forget that you playing this little game. But it's a lot of fun. And if you can, if you put rings a bell in a bring a bell, bring a little like Belica, a hotel bell.</v>
+
+00:57:27.710 --> 00:57:30.840
+<v Mark Rosewater>It's a lot of fun with the bell. I've played with a bell. It is extra fun if you.</v>
+
+00:57:30.850 --> 00:57:32.540
+<v Blake Rasmussen>Have if you walk down to the third floor when?</v>
+
+00:57:32.550 --> 00:57:33.380
+<v Mark Rosewater>You</v>
+
+00:57:34.510 --> 00:57:35.000
+<v Mark Rosewater>what's?</v>
+
+00:57:35.010 --> 00:57:39.460
+<v Blake Rasmussen>Happening. OK, we are unfortunately out of.</v>
+
+00:57:39.470 --> 00:57:40.260
+<v Steve Sunu>Time,</v>
+
+00:57:41.820 --> 00:57:43.280
+<v Steve Sunu>unfortunately.</v>
+
+00:57:44.340 --> 00:57:49.230
+<v Blake Rasmussen>Twice. Twice he's here. Yeah. Mark, if people have more questions, I'm thinking how can they ask?</v>
+
+00:57:49.240 --> 00:57:52.130
+<v Mark Rosewater>You well, I have a blog right? Answer questions every.</v>
+
+00:57:52.140 --> 00:57:53.870
+<v Steve Sunu>Day. This is the first I'm hearing of it.</v>
+
+00:57:53.880 --> 00:58:11.790
+<v Mark Rosewater>Yes, it's called Blogger talk. It's on Tumblr. There's a link in the bottom every column of mine. I answer questions all the time. Answered lots of unruled questions. So you have unrolled questions. Feel free to go there. I'm also on Twitter. I just don't so much stuff happens on Twitter that I don't answer as much stuff on Twitter. I answer a lot more stuff on my blog,</v>
+
+00:58:11.970 --> 00:58:21.840
+<v Mark Rosewater>but you can ask me in social media if I see it. I'm able to answer the time I'm happy to answer it, but I do interact with the public so there are opportunities to ask me questions.</v>
+
+00:58:21.930 --> 00:58:28.420
+<v Blake Rasmussen>You heard him immediately. As soon as the stream is over, go ask him all the questions that didn't get answered today.</v>
+
+00:58:29.730 --> 00:58:34.050
+<v Blake Rasmussen>But yeah, sorry, we didn't get to all of them. We had so much to talk about. We didn't get to talk about all the cars.</v>
+
+00:58:34.060 --> 00:58:34.370
+<v Mark Rosewater>No, I.</v>
+
+00:58:34.380 --> 00:58:48.710
+<v Blake Rasmussen>Know so Yep, Unsanctioned is super awesome and it releases this weekend yes, the one last story I will tell I'll tell it because I know this one yeah it releases tomorrow yes, February 20.</v>
+
+00:58:48.760 --> 00:58:49.390
+<v Steve Sunu>8th.</v>
+
+00:58:49.640 --> 00:58:51.370
+<v Blake Rasmussen>We initially announced it as</v>
+
+00:58:53.060 --> 00:59:08.430
+<v Blake Rasmussen>on Leap Day because it's just a fun day to release a thing like that. And then we looked at practically, it didn't work because some stores don't stock things on Saturdays, Yes. And so we ended up giving in to the practicality of it so that you could get.</v>
+
+00:59:08.440 --> 00:59:10.020
+<v Mark Rosewater>It but you can buy it on the 20.</v>
+
+00:59:10.030 --> 00:59:12.130
+<v Blake Rasmussen>9th you can definitely buy it on the you can wait.</v>
+
+00:59:12.810 --> 00:59:18.780
+<v Mark Rosewater>If you really made a lot to do with Leap day, you can wait and order pre-order it pre-order, but then you can pick it up on the.</v>
+
+00:59:18.790 --> 00:59:21.950
+<v Steve Sunu>20 From a philosophical standpoint, it was meant to come out.</v>
+
+00:59:22.240 --> 00:59:22.850
+<v Blake Rasmussen>Yes,</v>
+
+00:59:22.920 --> 00:59:24.320
+<v Blake Rasmussen>yeah, then the real.</v>
+
+00:59:24.330 --> 00:59:26.420
+<v Mark Rosewater>World, it has special early preview.</v>
+
+00:59:26.430 --> 00:59:42.470
+<v Blake Rasmussen>Yes. Thank you, Mark, so much for coming on. Thank you all for watching next week and this is actually gonna answer a question. Yeah. So next week we are showing a Mystery Booster WPN edition draft.</v>
+
+00:59:42.480 --> 00:59:45.210
+<v Steve Sunu>People have been really curious about those foils, what's going to be in?</v>
+
+00:59:45.220 --> 00:59:53.060
+<v Blake Rasmussen>There showing off the foils next week on Weekly MTG. Same Weekly MTG time, same weekly.</v>
+
+00:59:53.140 --> 00:59:54.210
+<v Blake Rasmussen>When did you channel? That's a lot.</v>
+
+00:59:54.220 --> 00:59:55.210
+<v Steve Sunu>To say that was good though you.</v>
+
+00:59:55.220 --> 01:00:07.940
+<v Blake Rasmussen>Did well, Yeah, Thank you. So yes, that's when we're gonna start showing off mystery booster foils next week here on Weekly MTG. So don't miss that. Otherwise, go check out on Sanction this weekend and we'll see you next week.</v>

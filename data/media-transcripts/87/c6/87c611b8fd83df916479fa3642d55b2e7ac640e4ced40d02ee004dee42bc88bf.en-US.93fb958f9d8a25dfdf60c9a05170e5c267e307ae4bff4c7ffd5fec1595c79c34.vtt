@@ -1,0 +1,1627 @@
+WEBVTT
+
+00:00:00.170 --> 00:00:16.330
+<v Blake Rasmussen>Welcome to Weekly MTG. If you've been here for 45 minutes, you just saw something really cool. That was a progress video on a new card in Modern Horizons by Ryan Pancoast, who is here via video. Ryan, how you doing?</v>
+
+00:00:16.830 --> 00:00:18.350
+<v Ryan Pancoast>I'm doing well guys. Thanks for having me.</v>
+
+00:00:18.360 --> 00:00:25.300
+<v Blake Rasmussen>Yeah, thanks for joining. We've also got Adam Prosak, who's gonna talk about set. He did a lot of work.</v>
+
+00:00:25.310 --> 00:00:30.130
+<v Adam Prosak>On this, yeah, the set design lead and I spent many months doing</v>
+
+00:00:30.210 --> 00:00:33.200
+<v Adam Prosak>thing the coming into work and working on Modern Horizons.</v>
+
+00:00:33.210 --> 00:00:36.940
+<v Blake Rasmussen>That's a lot of work. Not a bad job if you can get it right so.</v>
+
+00:00:36.950 --> 00:00:37.830
+<v Adam Prosak>Very enjoyable.</v>
+
+00:00:37.840 --> 00:00:45.740
+<v Blake Rasmussen>But we're gonna start talking about art, we're gonna talk to Ryan a little bit about this piece specifically, and then we're going to actually show the card.</v>
+
+00:00:46.150 --> 00:00:46.740
+<v Adam Prosak>Good idea.</v>
+
+00:00:46.850 --> 00:00:47.610
+<v Steve Sunu>That might be a good.</v>
+
+00:00:47.620 --> 00:01:00.860
+<v Blake Rasmussen>Well, as a little bonus thing that you're getting in packs of Modern Horizons that I kind of hinted at on Twitter, and then we're gonna go through and talk more about the set as a whole, about kind of the structure of it. Adam is going to talk a little bit about the philosophy</v>
+
+00:01:00.940 --> 00:01:19.430
+<v Blake Rasmussen>behind a lot of the cards included, and then we're going to also preview another card pretty close to the front of the show. We're not gonna make you wait this time. But first, Ryan, that video was amazing. Is that your process kind of generally for painting or did you do that specifically for this one?</v>
+
+00:01:20.660 --> 00:01:38.610
+<v Ryan Pancoast>No, you've seen what you saw was pretty much the the process for every painting that I do, especially for magic. The only difference is of course, is that it's like an inanimate object kind of thing where it's usually painting creatures or monsters or something like that. But the process doesn't change this the end result.</v>
+
+00:01:38.780 --> 00:01:44.670
+<v Blake Rasmussen>So that video was about 45 minutes long. How long does it actually take you start to finish?</v>
+
+00:01:45.460 --> 00:01:50.520
+<v Ryan Pancoast>Well, it's always nebulous, but I would probably say painting time</v>
+
+00:01:50.590 --> 00:01:53.110
+<v Ryan Pancoast>probably a week, week and 1/2.</v>
+
+00:01:53.180 --> 00:01:53.570
+<v Blake Rasmussen>OK.</v>
+
+00:01:54.470 --> 00:01:59.620
+<v Steve Sunu>I would I'm I'm shocked that it doesn't. That video wasn't in just in real time. Shocked.</v>
+
+00:01:59.630 --> 00:01:59.900
+<v Adam Prosak>When?</v>
+
+00:02:01.430 --> 00:02:07.300
+<v Blake Rasmussen>When Ryan offered up the video, he was like, yeah, I can get you a 45 minute version, I can get you an 8 minute version and it's like OK,</v>
+
+00:02:08.740 --> 00:02:10.120
+<v Blake Rasmussen>that's a week and 1/2</v>
+
+00:02:11.540 --> 00:02:17.740
+<v Blake Rasmussen>how much? So you said painting time. How long does the planning take from when you get kind of the art description?</v>
+
+00:02:18.390 --> 00:02:42.520
+<v Ryan Pancoast>Ohh, that really depends on the complexity of the prompt. Like sometimes there's like a huge battle scene and then, you know, I have to go through a lot of iterations of the sketches. But for something like this, I did a few thumbnails kind of centered on one and went from there because it really spoke to me. But other times, with more complex scenes, it's a lot more planning, a lot more reference building, and a lot more.</v>
+
+00:02:42.530 --> 00:02:48.640
+<v Blake Rasmussen>Work. Now another piece you did in Modern Horizons was Ranger Captain of EOS, which was previewed yesterday.</v>
+
+00:02:48.760 --> 00:02:49.930
+<v Blake Rasmussen>How long did that one take you?</v>
+
+00:02:51.000 --> 00:02:51.510
+<v Ryan Pancoast>Umm,</v>
+
+00:02:52.300 --> 00:02:58.630
+<v Ryan Pancoast>a little longer. Like I had a lot of medallions, so that was probably like a two week project. OK,</v>
+
+00:03:00.360 --> 00:03:01.400
+<v Ryan Pancoast>It's just, it's,</v>
+
+00:03:02.110 --> 00:03:09.600
+<v Ryan Pancoast>it's I care about the peace and I wanna make it good. So you know, if it requires 2 weeks, it'll take two weeks.</v>
+
+00:03:09.670 --> 00:03:11.890
+<v Blake Rasmussen>OK. How many of these do you do in a year?</v>
+
+00:03:13.010 --> 00:03:13.510
+<v Ryan Pancoast>Um,</v>
+
+00:03:14.310 --> 00:03:28.580
+<v Ryan Pancoast>maybe around 12. Since my kids were born, I kind of been taking a little less work. But now I'm starting, as they're getting older, umm, starting to take more and more. So hopefully my numbers will get back up, but I only really take one every six weeks or so.</v>
+
+00:03:28.630 --> 00:03:29.770
+<v Blake Rasmussen>OK, how old are your kids?</v>
+
+00:03:30.670 --> 00:03:31.990
+<v Ryan Pancoast>Are five and two.</v>
+
+00:03:32.150 --> 00:03:35.760
+<v Blake Rasmussen>Five and two, Steve and I both have Steves is a little under a.</v>
+
+00:03:35.770 --> 00:03:36.690
+<v Steve Sunu>Year. Yeah, yeah.</v>
+
+00:03:36.700 --> 00:03:46.630
+<v Blake Rasmussen>Yeah, mine is 6 months. Those of you watching in HD, the scratches on my face yeah, that is my child who loves faces. He just.</v>
+
+00:03:46.790 --> 00:03:50.600
+<v Steve Sunu>It's misleading because you also have cats, so it could also It could have been.</v>
+
+00:03:50.610 --> 00:03:53.020
+<v Blake Rasmussen>Cats, it's impossible that people came here for.</v>
+
+00:03:54.920 --> 00:03:58.380
+<v Steve Sunu>That's when people come to the Internet for that's like, that's like why the Internet?</v>
+
+00:03:58.390 --> 00:04:03.970
+<v Blake Rasmussen>Exists. Yeah, right. Ryan, what would you say your favorite piece you've done for Magic is?</v>
+
+00:04:04.650 --> 00:04:05.420
+<v Ryan Pancoast>Ohh gosh.</v>
+
+00:04:07.040 --> 00:04:07.770
+<v Blake Rasmussen>Uh.</v>
+
+00:04:09.530 --> 00:04:13.520
+<v Ryan Pancoast>I would probably have to say Nikki of the old ways.</v>
+
+00:04:13.990 --> 00:04:15.070
+<v Steve Sunu>OK, that's a good one.</v>
+
+00:04:15.930 --> 00:04:20.600
+<v Ryan Pancoast>You know, it's not, I mean, it's just a personal preference, but I really like that painting. I'm really proud of it.</v>
+
+00:04:20.670 --> 00:04:22.560
+<v Blake Rasmussen>OK, what about it did you like?</v>
+
+00:04:23.790 --> 00:04:46.050
+<v Ryan Pancoast>Ohh, I just, I just, sometimes when you're working on a piece of art, things just kind of snap into place and it's like exactly how you envisioned it. Most of the time, 90% of the time it's a struggle to try to get what you are envisioning. But that one kind of started and all the textures were right on and things just started to come together. And it's rare when that happens. So when it does, it kind of sticks out in your.</v>
+
+00:04:46.060 --> 00:04:50.190
+<v Blake Rasmussen>Mind, what was the first piece you did for magic?</v>
+
+00:04:50.900 --> 00:04:58.180
+<v Ryan Pancoast>That was planes for M10 OK, which is a piece that's pretty old at this point, but I still really enjoy it.</v>
+
+00:04:58.280 --> 00:05:02.070
+<v Blake Rasmussen>Yeah. How did you get how did you get involved with doing art for Magic?</v>
+
+00:05:02.860 --> 00:05:06.060
+<v Ryan Pancoast>I was a working illustrator but</v>
+
+00:05:07.550 --> 00:05:30.110
+<v Ryan Pancoast>two years out of school and started working for the an RPG called Metal Magic and Lore and they took me to Gen. Con and I showed my work to the art directors at Wizards and after two years of trying I got contacted by Jeremy Jarvis with a simple e-mail and have been working with with Magic ever since. Nice.</v>
+
+00:05:31.590 --> 00:05:38.900
+<v Blake Rasmussen>So I want to show you something. So first of all, tell me what it means to you when you see your art end up on a card.</v>
+
+00:05:39.800 --> 00:06:00.270
+<v Ryan Pancoast>Well, it's, it's always, it's always a thrill. It's especially nice when the card is something that people will use. But really to me and maybe to most artists, really just getting a successful image out there is the most important thing. So if you are satisfied with the image, chances are you're going to be happy with it regardless of what the card does.</v>
+
+00:06:00.420 --> 00:06:09.840
+<v Blake Rasmussen>OK, so I want to show you and the viewers something. Earlier on Twitter, I had hinted that there's these bonus things in packs of Modern</v>
+
+00:06:09.910 --> 00:06:40.230
+<v Blake Rasmussen>Horizon. So Modernize This packs come with a token, yes, but they also come with this cool new thing that we're calling the Modern Horizons art series. And if we can get close on this, Ryan, you're piece is one of them. So yeah, these are cards that just come straight in your booster pack in the same kind of space that a token does. The backside is blank ish. It says Modernize this art series. You'll notice 54 out of 54. There are 54 of these pieces.</v>
+
+00:06:41.390 --> 00:06:42.700
+<v Adam Prosak>And they're all cards.</v>
+
+00:06:42.750 --> 00:06:44.720
+<v Blake Rasmussen>They're all cards in this set.</v>
+
+00:06:46.070 --> 00:06:50.190
+<v Blake Rasmussen>Wow towards so I can show what's that they just got the.</v>
+
+00:06:50.200 --> 00:06:51.530
+<v Steve Sunu>Name. Yeah, because you flipped it.</v>
+
+00:06:52.520 --> 00:06:53.680
+<v Blake Rasmussen>Back Mox Tantalite.</v>
+
+00:06:53.690 --> 00:06:58.730
+<v Steve Sunu>Yeah, we'll get. We'll get to what it actually does. Yes. Yep. Mox tantalite. Yeah, so.</v>
+
+00:06:58.770 --> 00:07:12.150
+<v Blake Rasmussen>Nobody guessed that in chat earlier. One person guessed what it did. One person, which is a hint, but I have a couple more of these in hand that I'll show off. This is Sarah the Benevolent.</v>
+
+00:07:12.920 --> 00:07:13.770
+<v Steve Sunu>Sweet.</v>
+
+00:07:15.170 --> 00:07:18.670
+<v Blake Rasmussen>This is a force of despair.</v>
+
+00:07:19.830 --> 00:07:20.260
+<v Blake Rasmussen>Whoops.</v>
+
+00:07:22.650 --> 00:07:24.400
+<v Blake Rasmussen>And then we have Marathon.</v>
+
+00:07:27.870 --> 00:07:32.820
+<v Blake Rasmussen>And then this one is Prismatic Vista.</v>
+
+00:07:33.010 --> 00:07:34.150
+<v Steve Sunu>Yeah.</v>
+
+00:07:35.450 --> 00:07:51.190
+<v Blake Rasmussen>So every pack of modern horizons is gonna come with one of these. There are 54. I'm not going. We're not gonna be revealing what the actually, we can just leave this out. Just, you know, it's pretty. We're not gonna be revealing what the 54 are yet.</v>
+
+00:07:51.250 --> 00:07:52.080
+<v Steve Sunu>Other than the ones that.</v>
+
+00:07:52.090 --> 00:08:05.730
+<v Blake Rasmussen>You, the other one, the one you just saw. We will post a list of what all 54 are at the end of previews so that everybody knows. And if you want to collect all 54, you can. They're very cool. They're just a little added bonus in every pack.</v>
+
+00:08:05.800 --> 00:08:12.740
+<v Blake Rasmussen>Modern Horizons you also here. Well, we're zoomed in. You do also get in every pack.</v>
+
+00:08:12.950 --> 00:08:13.390
+<v Ryan Pancoast>Token.</v>
+
+00:08:14.110 --> 00:08:14.690
+<v Blake Rasmussen>Double sided</v>
+
+00:08:15.590 --> 00:08:21.740
+<v Blake Rasmussen>And of course every pack comes with a full art snow land. Adam, what's your PSA on the snow?</v>
+
+00:08:21.750 --> 00:08:45.950
+<v Adam Prosak>Yeah, so snow lands and most booster drafts, when you're booster drafting, you take the land out of the pack and you ignore it. Well, if in Modern Horizons are snow land, so you can't take them out of the pack, you have to draft them. You've seen a bunch of cards that require snow mana things, so this is something that you have to take during the draft. So the basic lands</v>
+
+00:08:46.020 --> 00:08:48.350
+<v Adam Prosak>and it actually a very important part of</v>
+
+00:08:48.970 --> 00:08:52.600
+<v Adam Prosak>the booster draft experience. So keep keep them in, don't take them.</v>
+
+00:08:52.610 --> 00:09:00.830
+<v Blake Rasmussen>Out So Ryan, you talked a little bit about what it meant to have your art on the cards, but how does it feel to see something like that showing up in a pack?</v>
+
+00:09:01.600 --> 00:09:21.950
+<v Ryan Pancoast>Well, that's really amazing because one of the most common things people always say to me is that it's a shame that the art is so small. You know, it's so detailed, like him, like seem bigger. And this solves that problem right off the bat. Like people are gonna be able to see it nice and big and hopefully see all the fine detail work that we are just put into into the illustrations.</v>
+
+00:09:22.000 --> 00:09:25.510
+<v Blake Rasmussen>Yeah, I would. I would not be surprised if people ask you to sign these at.</v>
+
+00:09:25.680 --> 00:09:26.900
+<v Ryan Pancoast>I'll be signing a lot of them.</v>
+
+00:09:27.840 --> 00:09:29.630
+<v Blake Rasmussen>Sign them, but little sketches on the back.</v>
+
+00:09:29.640 --> 00:09:31.390
+<v Adam Prosak>There's plenty of space on the back</v>
+
+00:09:31.570 --> 00:09:32.160
+<v Adam Prosak>to sign them.</v>
+
+00:09:33.830 --> 00:09:34.300
+<v Blake Rasmussen>Yeah.</v>
+
+00:09:35.710 --> 00:09:44.200
+<v Blake Rasmussen>So you mentioned off stream that there was a reference made for the mocks. You wanna show that?</v>
+
+00:09:44.490 --> 00:09:46.770
+<v Ryan Pancoast>Sure. Yeah, for.</v>
+
+00:09:46.970 --> 00:09:50.000
+<v Blake Rasmussen>Tantalite for everyone who likes our code.</v>
+
+00:09:50.330 --> 00:09:50.800
+<v Steve Sunu>So.</v>
+
+00:09:52.240 --> 00:09:58.450
+<v Ryan Pancoast>I did buy reference a little gem and then I had my sister make it into a replica</v>
+
+00:09:59.550 --> 00:10:03.480
+<v Ryan Pancoast>of the card in kind of a necklace version.</v>
+
+00:10:03.560 --> 00:10:04.600
+<v Steve Sunu>That's cool.</v>
+
+00:10:05.680 --> 00:10:18.250
+<v Ryan Pancoast>So yeah, so I did have good reference, planned it out, lit the the orb the right way and was able to use that. And now I've made a one-of-a-kind piece of jewelry out of it, like an actual mocks.</v>
+
+00:10:18.760 --> 00:10:21.940
+<v Blake Rasmussen>And if someone wanted one of those, how could they get it?</v>
+
+00:10:22.670 --> 00:10:28.510
+<v Ryan Pancoast>Well, I might be auctioning off the original art right behind me and the</v>
+
+00:10:29.390 --> 00:10:41.430
+<v Ryan Pancoast>these little necklace probably on the MTG art market on Facebook. OK. And if you want links you can follow, go to my social media, my Twitter, my Instagram. Yeah,</v>
+
+00:10:42.790 --> 00:10:47.570
+<v Ryan Pancoast>yeah. Any place there they'll have all the links to all those good stuff coming up.</v>
+
+00:10:49.020 --> 00:10:55.260
+<v Blake Rasmussen>And what is the video that we saw before this? You're gonna post that on your YouTube channel, right?</v>
+
+00:10:55.590 --> 00:10:56.500
+<v Ryan Pancoast>That's correct, yeah.</v>
+
+00:10:56.510 --> 00:10:58.000
+<v Blake Rasmussen>What is your YouTube channel?</v>
+
+00:10:58.950 --> 00:11:11.320
+<v Ryan Pancoast>My YouTube channel is Ryan Pancoast Illustration. If you just search for that it should pop up. I have a bunch of Magic the Gathering art videos on there, Azore and Nikiya and all those good characters so</v>
+
+00:11:12.100 --> 00:11:13.820
+<v Ryan Pancoast>and people should check it out if you're interested.</v>
+
+00:11:14.490 --> 00:11:18.500
+<v Blake Rasmussen>Alright, well, we will. We will show the card in just one second.</v>
+
+00:11:18.750 --> 00:11:19.900
+<v Steve Sunu>Trick shot, I'm losing.</v>
+
+00:11:19.910 --> 00:11:24.460
+<v Blake Rasmussen>It I know they are. I know there, but you know I'm I'm, I am asking a question from Twitch.</v>
+
+00:11:24.470 --> 00:11:25.600
+<v Steve Sunu>Chat OK.</v>
+
+00:11:25.610 --> 00:11:32.940
+<v Blake Rasmussen>Ryan I don't wanna leave them hanging on those, so I thought this was a good question from chat. They wanted to know who your favorite magic artist is.</v>
+
+00:11:33.650 --> 00:11:34.530
+<v Ryan Pancoast>Ohh gosh.</v>
+
+00:11:35.230 --> 00:11:35.650
+<v Blake Rasmussen>I don't wanna.</v>
+
+00:11:35.660 --> 00:11:37.080
+<v Ryan Pancoast>Send one person out.</v>
+
+00:11:38.630 --> 00:11:41.290
+<v Ryan Pancoast>I would say. Chris, Ron. Mm-hmm.</v>
+
+00:11:42.250 --> 00:11:45.310
+<v Ryan Pancoast>Zach, Stella and Steve Belledin cool.</v>
+
+00:11:46.200 --> 00:11:56.670
+<v Blake Rasmussen>I would say it's all pretty. Choice is all around. Yeah, Alright, let's give chat what they want and let's show off the card. This is the first of two preview cards that we're showing off today. We have two</v>
+
+00:11:58.780 --> 00:12:16.770
+<v Blake Rasmussen>Mox Tantalite. There you go. Exactly one person guessed it. It is suspended 3 for zero mana, and once it is in play, you add one mana of any color to your mana pool. So this is the basically Lotus Bloom School of Power 9</v>
+
+00:12:18.150 --> 00:12:20.160
+<v Blake Rasmussen>where this where the inspiration for this come?</v>
+
+00:12:20.170 --> 00:12:40.860
+<v Adam Prosak>From this was actually so our process, Ethan Fletcher LED a vision design team which did laid the groundwork for the set and they made a bunch of example cards. This was one of them. OK, I'm like wow, this card's really cool. I wanna keep this card. So it came from way before I worked on the set and I just thought this card was cool.</v>
+
+00:12:42.330 --> 00:12:46.060
+<v Adam Prosak>Max makes a lot of sense when we're doing a lot of</v>
+
+00:12:46.770 --> 00:12:59.280
+<v Adam Prosak>historical references and throw, you know, throwbacks like digging into the rich history of magic. Yeah. My favorite part about this card is actually the art. Like I was floored when the art came in is like,</v>
+
+00:13:00.030 --> 00:13:03.890
+<v Adam Prosak>wow, you know? Ryan suspended the mocks.</v>
+
+00:13:05.280 --> 00:13:07.730
+<v Steve Sunu>Yeah, I just noticed that. That's awesome.</v>
+
+00:13:08.060 --> 00:13:11.010
+<v Adam Prosak>It's like holy smokes that is so amazing.</v>
+
+00:13:11.240 --> 00:13:14.090
+<v Ryan Pancoast>Well, that's that comes direct from the creative team, not me, so.</v>
+
+00:13:14.100 --> 00:13:21.610
+<v Adam Prosak>Right. Yeah. So yeah, art directors and card concept, ours did an amazing job, yeah.</v>
+
+00:13:21.620 --> 00:13:23.850
+<v Blake Rasmussen>Right. Do you remember who the art director was on?</v>
+
+00:13:23.860 --> 00:13:24.390
+<v Adam Prosak>Cynthia.</v>
+
+00:13:24.400 --> 00:13:31.830
+<v Blake Rasmussen>Yeah, OK. Yep, she does good stuff. Yeah. Former artist. Magic artist herself.</v>
+
+00:13:32.190 --> 00:13:33.000
+<v Adam Prosak>Lots of artists.</v>
+
+00:13:35.410 --> 00:13:58.190
+<v Blake Rasmussen>Yeah, she still does piece everyone. So yeah. Anyway, Ryan, thank you so much for coming on. That video before was amazing. Definitely chat. Go check it out on Ryan's YouTube, follow him on Twitter at our Pancoast_art. And of course, look for the auction for Mox Tantalite. Thank you again, Ryan, so much for showing up.</v>
+
+00:13:58.840 --> 00:13:59.870
+<v Ryan Pancoast>Thank you so much guys.</v>
+
+00:13:59.920 --> 00:14:08.440
+<v Blake Rasmussen>Alright, see you later. Alright, Twitch, stick around. We're not going anywhere. We're here. No more previews. We're here for another 45 minutes. Yeah, we're hanging out more.</v>
+
+00:14:08.450 --> 00:14:11.240
+<v Steve Sunu>Previews come hang out with us, come talk about monitoring.</v>
+
+00:14:11.250 --> 00:14:12.310
+<v Blake Rasmussen>Talk about, talk about come.</v>
+
+00:14:12.320 --> 00:14:12.630
+<v Steve Sunu>On the.</v>
+
+00:14:12.640 --> 00:14:17.890
+<v Blake Rasmussen>Gathering, so we're going to continue on the ARC theme. So we're going to go.</v>
+
+00:14:17.900 --> 00:14:20.280
+<v Steve Sunu>We can take these off now. Also we can take.</v>
+
+00:14:20.290 --> 00:14:20.770
+<v Blake Rasmussen>These off</v>
+
+00:14:22.340 --> 00:14:23.170
+<v Blake Rasmussen>yay.</v>
+
+00:14:24.010 --> 00:14:24.980
+<v Blake Rasmussen>Ohh, that's better.</v>
+
+00:14:25.050 --> 00:14:35.070
+<v Steve Sunu>Alright, I can hear you so much better when you're not. I know. In one year. Yeah. Baby scratches better. Exactly. Exactly. So that's why we broadcast in high def. Like give the people what they.</v>
+
+00:14:35.080 --> 00:14:37.920
+<v Blake Rasmussen>Want quality zoom in? Yeah, I don't remember this anyway.</v>
+
+00:14:39.340 --> 00:15:09.650
+<v Blake Rasmussen>Ohh. So we're going to talk about 3 different sort of sections of cards on this show. We're going to talk about cards that are reprints that got art facelifts. So we're gonna continue in the art van, and that's in that area. We'll preview another card. So yes, our next card is a reprint. It's a suite reprint. And then we're going to talk about a little bit more about reprints, Not necessarily ones that got art facelifts, but ones that might help shape what Modern is going to look like</v>
+
+00:15:09.720 --> 00:15:28.860
+<v Blake Rasmussen>down the line. And then we're gonna talk about revisiting classics. So twists on old cards and old concepts made new, made for Modern, that sort of deal. But let's start by looking at a couple pairs of cards that are old art, new art, so you can see get a little comparison. First up we have Goblin Matron.</v>
+
+00:15:30.090 --> 00:15:38.060
+<v Blake Rasmussen>So a matron was originally printed way back in Odd on Onslaught Odyssey. Where?</v>
+
+00:15:38.070 --> 00:15:38.780
+<v Adam Prosak>There's a saga.</v>
+
+00:15:38.790 --> 00:15:40.160
+<v Blake Rasmussen>Urza Saga. Jesus.</v>
+
+00:15:40.250 --> 00:15:45.920
+<v Steve Sunu>Like like Flake said, Saga, OK, like you said, the very first two.</v>
+
+00:15:45.930 --> 00:16:00.340
+<v Blake Rasmussen>Fair. To be fair, this art came from dual deck versus goblin, which is what the rundown says, which is why I couldn't remember it. Anyway, the new art, Both are great. New art is a little bit of a more modern</v>
+
+00:16:00.410 --> 00:16:07.480
+<v Blake Rasmussen>sensibility, modern take on what a goblin matron looks like. Next up we have Lava Dart.</v>
+
+00:16:11.020 --> 00:16:15.800
+<v Blake Rasmussen>Again, both wonderful representations. Loved art originally from Judgment.</v>
+
+00:16:17.280 --> 00:16:21.320
+<v Blake Rasmussen>Excellent, thank you. Judgment was the set where I came back to Magic after.</v>
+
+00:16:21.330 --> 00:16:23.320
+<v Steve Sunu>A little hiatus the set following Torment.</v>
+
+00:16:23.420 --> 00:16:30.940
+<v Blake Rasmussen>Yeah, so Lava Dart is new to Modern, as is every card in Modern Horizons, but it's pretty familiar to burn players over the years.</v>
+
+00:16:32.340 --> 00:16:33.440
+<v Blake Rasmussen>Next up.</v>
+
+00:16:33.490 --> 00:16:34.980
+<v Adam Prosak>And Arclight Phoenix players.</v>
+
+00:16:35.030 --> 00:16:52.100
+<v Blake Rasmussen>And Arclight Phoenix, they've already been salivating this the question of this or gut shot, it's up in the air, but we'll find out. Next up, we're gonna look at Flusterstorm. So Flusterstorm was originally permitted permit printed in a Commander product.</v>
+
+00:16:52.110 --> 00:16:53.720
+<v Steve Sunu>First ever commander product that we.</v>
+
+00:16:53.730 --> 00:17:02.680
+<v Blake Rasmussen>Did in fact and then was reprinted in Iconic Masters. Now it is on the right in the bio box form.</v>
+
+00:17:02.810 --> 00:17:04.690
+<v Blake Rasmussen>So again, if you preorder a box</v>
+
+00:17:05.380 --> 00:17:15.440
+<v Blake Rasmussen>from your local store, if you pick up a box and they have these left, you will get a buy a box fluster storm. Unlike previous buy boxes, this one is not foil.</v>
+
+00:17:16.450 --> 00:17:21.720
+<v Adam Prosak>Yeah, that's really cool. A lot of players don't necessarily like foils. Some do.</v>
+
+00:17:21.730 --> 00:17:30.900
+<v Blake Rasmussen>Some foils aren't for everyone, and and when you're introducing this card to Modern, it's important to make sure that it is there in a format that everyone's happy to.</v>
+
+00:17:30.910 --> 00:17:34.160
+<v Adam Prosak>Play with Also this is Eric Lauer is one of our</v>
+
+00:17:35.540 --> 00:17:39.840
+<v Adam Prosak>excellent designers and work through this is his favorite Storm card that he's ever made.</v>
+
+00:17:40.600 --> 00:17:41.330
+<v Blake Rasmussen>That makes sense.</v>
+
+00:17:41.340 --> 00:17:42.260
+<v Steve Sunu>All right, well.</v>
+
+00:17:42.270 --> 00:17:55.070
+<v Blake Rasmussen>It's one of those storm cards that is inherently not broken. It's very strong, obviously, but this in Wing Shards is another one that's in this set that you could bring back pretty safely because it's reactive rather than being proactive. Yep.</v>
+
+00:17:56.590 --> 00:18:02.920
+<v Blake Rasmussen>So Next up we have an old version of Wait a minute.</v>
+
+00:18:03.330 --> 00:18:04.460
+<v Steve Sunu>We haven't seen that one.</v>
+
+00:18:04.470 --> 00:18:10.920
+<v Blake Rasmussen>That is not a card that we've previewed, that is yet. That is Genesis.</v>
+
+00:18:11.650 --> 00:18:13.850
+<v Blake Rasmussen>Let's see. Let's see that old card,</v>
+
+00:18:14.970 --> 00:18:16.470
+<v Blake Rasmussen>new guard. They're they're.</v>
+
+00:18:16.480 --> 00:18:17.100
+<v Steve Sunu>Gone.</v>
+
+00:18:17.710 --> 00:18:44.690
+<v Blake Rasmussen>Let's just go to the new card. Doing it. We're doing it, we're doing it, we're doing it live. Alright, so Genesis, for those of you who don't know what Genesis is at the beginning of your upkeep, if Genesis is in your graveyard, you may pay 2 and a green. If you do, return target creature from your graveyard to your hand. The flavor text. Not a dryad center or avatar, but life itself. Life itself, life itself. Let's go to the art blown up.</v>
+
+00:18:44.790 --> 00:19:15.680
+<v Blake Rasmussen>OK, because I actually have story about this. So originally we were gonna have Elena Danner on the show unfortunately and she wasn't able to make it due to a family thing. But Elena Danner's friend of the show painted this and my wife was actually the model for the top half. The bottom half was a long time friend's horse named Story, who actually recently died, unfortunately.</v>
+
+00:19:16.110 --> 00:19:37.980
+<v Blake Rasmussen>So this was the last painting done of Story, I guess, although it's obviously Story with my wife. Yeah, but very cool. My wife on top horse. This is gonna be her favorite card forever because horses are planning, but Genesis is obviously a very powerful card. Adam where have we seen Genesis and competitive Magic in the past?</v>
+
+00:19:38.030 --> 00:19:45.320
+<v Adam Prosak>So Genesis was originally in Judgment as well as a bunch of had a number of cards that the incarnations</v>
+
+00:19:46.860 --> 00:19:48.400
+<v Adam Prosak>that basically only work</v>
+
+00:19:49.410 --> 00:19:56.420
+<v Adam Prosak>their abilities worked only from their graveyard. Stuff like Wonder, Angry, Anger, filth.</v>
+
+00:19:56.530 --> 00:19:59.360
+<v Steve Sunu>Ah yes, the one. The one nobody remembers.</v>
+
+00:20:00.120 --> 00:20:01.820
+<v Blake Rasmussen>What does What does filth do?</v>
+
+00:20:01.900 --> 00:20:06.980
+<v Adam Prosak>It gives if it's in your graveyard and you have a swamp. Yep, all your creatures gain swamp walk.</v>
+
+00:20:07.730 --> 00:20:09.120
+<v Steve Sunu>OK, that's why nobody.</v>
+
+00:20:09.130 --> 00:20:11.900
+<v Blake Rasmussen>Remembers. Yeah, OK. Go. Not nobody.</v>
+
+00:20:14.240 --> 00:20:25.510
+<v Adam Prosak>And we actually had a new incarnation in this app for a while. Yep. Did it really like it? It's like how Genesis is just cool. Yeah. Got a lot of requests like</v>
+
+00:20:26.150 --> 00:20:32.560
+<v Adam Prosak>when I had the other other one is like, no, I'd rather just have Genesis in modern yeah. And so I listen to them. And</v>
+
+00:20:33.200 --> 00:20:40.240
+<v Adam Prosak>he was Genesis, yeah. But when Genesis was a standard, this was a really strong way to</v>
+
+00:20:40.930 --> 00:20:48.130
+<v Adam Prosak>for a creature decks to basically outpace control decks, kind of put them on like, OK, you're gonna have to do something</v>
+
+00:20:48.820 --> 00:20:53.790
+<v Adam Prosak>or else this is going to bury you. Yeah, you can't just kill all my stuff all game.</v>
+
+00:20:54.670 --> 00:20:58.140
+<v Adam Prosak>So yeah, I mean, I think I featured pretty prominently</v>
+
+00:20:58.960 --> 00:21:06.340
+<v Adam Prosak>as a standard card back in the day, OK. And I know this is like I've played tons of cubes with this.</v>
+
+00:21:06.350 --> 00:21:07.960
+<v Blake Rasmussen>Yeah, it's a pretty big cube.</v>
+
+00:21:07.970 --> 00:21:14.590
+<v Adam Prosak>Popular commander card as well. Helps you never run out of stuff to do, which is my biggest fear of commander.</v>
+
+00:21:14.640 --> 00:21:16.630
+<v Blake Rasmussen>I've got Genesis in a couple Commander.</v>
+
+00:21:16.640 --> 00:21:18.460
+<v Steve Sunu>Decks. I played commander with you. I know that's.</v>
+
+00:21:18.470 --> 00:21:22.610
+<v Adam Prosak>True, my biggest fear is running out of my favorite commander is Kozlak.</v>
+
+00:21:23.520 --> 00:21:24.590
+<v Steve Sunu>Never write distortion.</v>
+
+00:21:25.650 --> 00:21:26.340
+<v Adam Prosak>7 Yep.</v>
+
+00:21:27.150 --> 00:21:27.890
+<v Adam Prosak>Um,</v>
+
+00:21:29.400 --> 00:21:31.900
+<v Adam Prosak>but yeah, so Genesis, I think</v>
+
+00:21:32.940 --> 00:21:34.630
+<v Adam Prosak>really cool inclusion in a modern</v>
+
+00:21:36.550 --> 00:21:37.680
+<v Adam Prosak>and a beloved card.</v>
+
+00:21:37.750 --> 00:21:38.910
+<v Steve Sunu>Yeah, I love that card.</v>
+
+00:21:39.590 --> 00:21:46.470
+<v Steve Sunu>Really good memories with that card in in cube limited and Commander and even in standard. Like really fun memories of that card.</v>
+
+00:21:47.620 --> 00:21:49.450
+<v Blake Rasmussen>And my wife's on it's better not talk.</v>
+
+00:21:49.460 --> 00:21:50.210
+<v Steve Sunu>About there was also.</v>
+
+00:21:50.220 --> 00:22:01.310
+<v Blake Rasmussen>That yeah, there was also the arts. Amazing. We wish Eliana well. We'll have her on the show again sometime soon to talk. She's doing art for basically every set we're doing at this point, so she will be back.</v>
+
+00:22:02.560 --> 00:22:10.560
+<v Blake Rasmussen>But Austin illustration on Genesis, awesome card to have in Modern. Speaking of which, we've introduced a lot of reprints to Modern, so.</v>
+
+00:22:10.570 --> 00:22:11.430
+<v Steve Sunu>We're not previously.</v>
+
+00:22:11.440 --> 00:22:13.440
+<v Blake Rasmussen>In that we're, yeah, that's right, yeah.</v>
+
+00:22:14.330 --> 00:22:14.990
+<v Adam Prosak>Umm,</v>
+
+00:22:15.860 --> 00:22:16.670
+<v Adam Prosak>one of the things we</v>
+
+00:22:17.510 --> 00:22:18.460
+<v Adam Prosak>wanted to do is</v>
+
+00:22:19.110 --> 00:22:20.530
+<v Adam Prosak>the hardest thing to do is like,</v>
+
+00:22:21.260 --> 00:22:36.210
+<v Adam Prosak>how do we make this modern legal? What does that mean? Yeah, for us is like, ohh, we can like, it probably doesn't just mean like making a bunch of cards that we would normally put into standard sets and chopping off 2 mana. Yeah, like that. That didn't feel right,</v>
+
+00:22:37.790 --> 00:22:42.530
+<v Adam Prosak>but more like contextually what can we provide the Modern format? And then</v>
+
+00:22:43.190 --> 00:22:45.820
+<v Adam Prosak>out of that, the reprints</v>
+
+00:22:47.580 --> 00:22:53.980
+<v Adam Prosak>came out like, what are cards that like, we don't necessarily want to in Standard, but might make Modern</v>
+
+00:22:55.580 --> 00:23:00.200
+<v Adam Prosak>more, more, far more, you know, give more facts. A lot of</v>
+
+00:23:01.230 --> 00:23:30.920
+<v Adam Prosak>mechanics that we don't, we use frequently show up on these reprints to spend, for example, suspended something, not a reprint, yeah, but suspend is something that's a quintessential Modern Horizons card, right? It's like, take this old nostalgic thing. Give it a mechanic that we wouldn't want to do anything like this, couldn't go in a standard set. We don't put suspend unless we happen to bring back suspend for a set, right? Like you can't go on a standard set. So</v>
+
+00:23:31.150 --> 00:23:36.390
+<v Adam Prosak>there was a great place to make a car like Mox Tantalite. Hmm. And we tried to do a lot of things</v>
+
+00:23:37.850 --> 00:23:41.560
+<v Adam Prosak>with it, like Lava Dart is a really good example. It has flashback.</v>
+
+00:23:41.630 --> 00:23:42.700
+<v Blake Rasmussen>Yep, that.</v>
+
+00:23:42.710 --> 00:23:44.760
+<v Adam Prosak>Just doesn't show up in standard.</v>
+
+00:23:45.530 --> 00:23:46.900
+<v Adam Prosak>That has shown up in standard in.</v>
+
+00:23:46.910 --> 00:23:48.420
+<v Blake Rasmussen>Recent years it can and.</v>
+
+00:23:48.430 --> 00:23:56.500
+<v Adam Prosak>There's you know up in the future, it's a great mechanic, but it's just not campy in any of the revenue assets, right, because we don't have.</v>
+
+00:23:56.670 --> 00:24:04.150
+<v Steve Sunu>Well, and even if flashback is in those, is Lava Dart a good fit for creatively for that set? Is it a good fit for the limited environment? For the standard environment, you just don't.</v>
+
+00:24:04.160 --> 00:24:08.060
+<v Adam Prosak>Know right there's a lot of things and so it sounds cool and modern</v>
+
+00:24:09.190 --> 00:24:25.460
+<v Adam Prosak>let's reprint it here yeah and that's where most of the reprints came from like Genesis is another thing it's like we could do it in the same step would be kind of challenging it's much easier for us to add it to modern through this report and that's why there's a bunch of</v>
+
+00:24:26.320 --> 00:24:43.510
+<v Adam Prosak>um reprinted modernize We we actually consider just doing 100% new cards yeah but we thought we'd get a lot of value over getting kinda nostalgic reprints kind of fun magic reprints Yep and the other thing we wanted to do with the reprints is not have them</v>
+
+00:24:44.440 --> 00:24:48.170
+<v Adam Prosak>overwhelm the new cards in the set</v>
+
+00:24:49.630 --> 00:24:57.790
+<v Adam Prosak>you don't want the absolute strongest and most exciting cards to be just reprints this is not a master set the focus is on the new.</v>
+
+00:24:57.800 --> 00:25:03.130
+<v Steve Sunu>Cards. I mean, obviously Lava Dart is not the only burn spell with flashback in Modern Horizons.</v>
+
+00:25:03.200 --> 00:25:03.510
+<v Adam Prosak>That's.</v>
+
+00:25:03.520 --> 00:25:07.180
+<v Steve Sunu>True. There was also one of my personal favorites, Fireball. Yeah.</v>
+
+00:25:07.320 --> 00:25:14.460
+<v Blake Rasmussen>So talk about these two specifically, Adam or you talked a little bit about Lava Dart, but why Firebolt back?</v>
+
+00:25:15.830 --> 00:25:18.260
+<v Adam Prosak>I think does a similar thing where</v>
+
+00:25:19.930 --> 00:25:25.280
+<v Adam Prosak>we actually really liked it for the limited environment at first,</v>
+
+00:25:26.930 --> 00:25:44.340
+<v Adam Prosak>but then as we like Ohh lava dart actually makes a lot more sense of fireball. Can be pretty useful in some basically some graveyard decks that just want anything extra value they can. Yep, it's clearly not as strong as lightning bolt in most.</v>
+
+00:25:44.350 --> 00:25:46.200
+<v Steve Sunu>Decks what is though right?</v>
+
+00:25:46.240 --> 00:25:54.210
+<v Adam Prosak>Yeah, and that's kind of what we want to do. We didn't want to introduce reprints that were lightning bolt quality, that are the pinnacles of the modern format</v>
+
+00:25:56.040 --> 00:25:57.920
+<v Adam Prosak>because we did want the new cards to</v>
+
+00:25:58.680 --> 00:26:14.180
+<v Adam Prosak>to do that. But yeah, Fireball was a nice add in and like it's uncommon because there was a little too much of similarity between Lava Dart and Firebolt and didn't want them both at common. And just the way the numbers worked Fireball to uncommon</v>
+
+00:26:15.250 --> 00:26:17.070
+<v Adam Prosak>made the limited environment</v>
+
+00:26:18.380 --> 00:26:21.410
+<v Adam Prosak>a lot better than having it the other way around.</v>
+
+00:26:21.520 --> 00:26:24.430
+<v Blake Rasmussen>That makes sense. Let's look at another reprint.</v>
+
+00:26:26.610 --> 00:26:31.200
+<v Blake Rasmussen>Blue one prohibit. So, um,</v>
+
+00:26:32.070 --> 00:26:37.540
+<v Blake Rasmussen>I'm gonna, I'm just gonna, we're gonna say right now we're gonna say it Counter spell is not in this set.</v>
+
+00:26:37.590 --> 00:26:43.030
+<v Adam Prosak>Counter spell is not on set, and that kind of goes with the philosophy of didn't want the reprints to dominate</v>
+
+00:26:43.690 --> 00:26:51.600
+<v Adam Prosak>the yeah, yeah, we wanted the exciting cards to be the new cards. So we kind of did some</v>
+
+00:26:52.210 --> 00:26:52.800
+<v Adam Prosak>different</v>
+
+00:26:53.490 --> 00:26:54.500
+<v Adam Prosak>takes on it, like</v>
+
+00:26:55.290 --> 00:27:00.340
+<v Adam Prosak>basically with counterspell, the discussion was like do you want one counterspell, counterspell, or do we want</v>
+
+00:27:01.020 --> 00:27:09.230
+<v Adam Prosak>essentially 3 or four other cooler counter spells that you might consider? They think counter spell does push out a lot of the other exciting things.</v>
+
+00:27:09.240 --> 00:27:12.670
+<v Blake Rasmussen>Like I mean, you're probably not playing prohibit if you play counter spell.</v>
+
+00:27:12.720 --> 00:27:23.370
+<v Adam Prosak>Correct. This has some application for some negation. Fluster Storm, Exclude and All might have some roles.</v>
+
+00:27:24.980 --> 00:27:39.810
+<v Adam Prosak>Some are more likely than others. Yeah sure. Yeah. Like I don't think exclude is particularly strong, but it's cool card. Yep, I remember playing with food a lot. Prohibits a similar space. This is actually a card we considered for Dominaria.</v>
+
+00:27:40.980 --> 00:27:41.570
+<v Adam Prosak>Interesting.</v>
+
+00:27:41.620 --> 00:27:43.990
+<v Steve Sunu>But we does have a kicker. Yeah, yeah.</v>
+
+00:27:44.030 --> 00:27:44.920
+<v Adam Prosak>Right, because</v>
+
+00:27:45.780 --> 00:27:52.680
+<v Adam Prosak>Domino was also in a similar space as like, hey, we have Kika, we have nostalgia. Yeah, let me do that. And then we decided to go</v>
+
+00:27:53.820 --> 00:27:58.040
+<v Adam Prosak>like, Wizard's lightning is just super, Wizards retort, yeah, is this super?</v>
+
+00:27:58.050 --> 00:28:02.110
+<v Steve Sunu>Cool Wizards lighting also cool, right? That doesn't counter a spell. Yeah, correct.</v>
+
+00:28:02.120 --> 00:28:10.490
+<v Blake Rasmussen>Yeah, one of the things I do like about Prohibit is it does make me look at my manual leaks and think which one of these do I want?</v>
+
+00:28:10.540 --> 00:28:14.190
+<v Adam Prosak>Right. And I think that dynamic is really cool for modern</v>
+
+00:28:16.380 --> 00:28:17.480
+<v Adam Prosak>and that's why</v>
+
+00:28:19.300 --> 00:28:31.610
+<v Adam Prosak>that's why Conor spells not essentially because like that dynamic and it's like all these cards are strong enough for modern. I could see top performing deck lists like the manually, the negates, the I see disdainful strokes in ceremonies or.</v>
+
+00:28:31.620 --> 00:28:33.870
+<v Steve Sunu>Germans, yeah.</v>
+
+00:28:35.210 --> 00:28:39.700
+<v Adam Prosak>See a lot of different counterspells in modern sideboard so.</v>
+
+00:28:40.070 --> 00:28:50.380
+<v Blake Rasmussen>Another blue card we've got coming back is a long time favorite Fact or fiction now? This card was really feared back in the day, so much that there was.</v>
+
+00:28:51.820 --> 00:28:52.950
+<v Blake Rasmussen>What does that mean?</v>
+
+00:28:52.960 --> 00:28:55.490
+<v Steve Sunu>Factor fiction. End of turn you loose.</v>
+
+00:28:55.530 --> 00:28:56.790
+<v Blake Rasmussen>So</v>
+
+00:28:57.660 --> 00:29:02.110
+<v Blake Rasmussen>given its power level before, was there any trepidation about putting this in modern?</v>
+
+00:29:03.600 --> 00:29:16.080
+<v Adam Prosak>A little bit. This is certainly something that our. So one of the things we had to do in order to even make this set is we had to create a team. The modern FFL team or the</v>
+
+00:29:16.810 --> 00:29:20.650
+<v Adam Prosak>constructed play testing team. We didn't have that,</v>
+
+00:29:21.690 --> 00:29:35.440
+<v Adam Prosak>and we didn't think we could make the set without one. Yep. So we moved a couple people over from our standard sets to Michael Majors. He led, Yep, and then we brought in a couple of new contractors at the time.</v>
+
+00:29:38.280 --> 00:29:39.350
+<v Blake Rasmussen>OK. Yeah.</v>
+
+00:29:40.800 --> 00:29:50.170
+<v Blake Rasmussen>You brought in outside contractors and you did a bunch of testing, but so you basically ran this future modernly, kinda like you do with standard as well.</v>
+
+00:29:50.940 --> 00:29:51.850
+<v Blake Rasmussen>Yeah, OK.</v>
+
+00:29:53.290 --> 00:29:55.970
+<v Blake Rasmussen>So what did you learn about fact or fiction through that testing?</v>
+
+00:29:56.410 --> 00:30:08.350
+<v Adam Prosak>It was fun. There's a lot of four mana blue cards that are powerful in modeling, and this is kind of one of them. So there's this, there's Cryptic Command. Yep. J the Mind Sculptor</v>
+
+00:30:09.970 --> 00:30:19.530
+<v Adam Prosak>who is? Yeah, who? I think If I remember correctly, Jace was unbanned about the time we started working on</v>
+
+00:30:20.360 --> 00:30:21.420
+<v Adam Prosak>the modern horizon.</v>
+
+00:30:21.430 --> 00:30:21.790
+<v Blake Rasmussen>OK.</v>
+
+00:30:22.120 --> 00:30:24.270
+<v Adam Prosak>So that was new to us. So</v>
+
+00:30:25.090 --> 00:30:31.960
+<v Adam Prosak>play tested Jace just as much as fact or fiction. Gotcha. And yeah, we kind of found them all the way. Fun. Pretty powerful options.</v>
+
+00:30:34.110 --> 00:30:36.110
+<v Adam Prosak>Yeah. I mean this is a standard</v>
+
+00:30:37.060 --> 00:30:42.830
+<v Adam Prosak>standard All Star, but when you have a larger carpool with modern.</v>
+
+00:30:42.920 --> 00:30:53.030
+<v Blake Rasmussen>And that's the common I've seen on this card is what format a blue spell are you gonna play? You can't play a bunch of J's, a bunch of cryptics, and this card. You'll just be dead holding all these sweet cards in your hand,</v>
+
+00:30:54.460 --> 00:30:56.590
+<v Blake Rasmussen>but it definitely gives you an option in there.</v>
+
+00:30:58.500 --> 00:31:03.790
+<v Blake Rasmussen>Next up we have one that's probably not gonna change Modern.</v>
+
+00:31:03.840 --> 00:31:05.090
+<v Steve Sunu>But boy, is that art.</v>
+
+00:31:05.100 --> 00:31:22.370
+<v Blake Rasmussen>Sweet boy is it? Well, boy is the card so spore frog his. So yeah, talk a little bit about the philosophy behind this kind of maybe someone does something with this in Modern, I don't know, but that's unlikely. What's the philosophy behind this kind of reprint?</v>
+
+00:31:22.420 --> 00:31:23.450
+<v Adam Prosak>Yeah. So</v>
+
+00:31:24.680 --> 00:31:26.350
+<v Adam Prosak>as with any set, not</v>
+
+00:31:27.470 --> 00:31:32.430
+<v Adam Prosak>we can't realistically make an environment where all 249 cards</v>
+
+00:31:33.300 --> 00:31:54.390
+<v Adam Prosak>impact the same environment, right? So a lot of what we try and do when we make sets is just different audiences, different, different environments. That's why a lot of cards are for the limited environment, but it's just not realistic for us to make 249 highly impactful cards for Modern.</v>
+
+00:31:55.940 --> 00:32:03.560
+<v Adam Prosak>But sport fog, just as a common just did a lot of cute things like it was our fog for the a lot of our sets.</v>
+
+00:32:03.570 --> 00:32:04.860
+<v Blake Rasmussen>Fog, fog, fog.</v>
+
+00:32:04.870 --> 00:32:09.250
+<v Adam Prosak>Yeah, and it was like a beloved reprint. A lot of people like it,</v>
+
+00:32:11.130 --> 00:32:16.460
+<v Adam Prosak>yeah, And I just thought it would do cool things. There's actually relatively late addition</v>
+
+00:32:17.100 --> 00:32:22.870
+<v Adam Prosak>to the set, but I really because we are actively looking for like a fog effect, yeah.</v>
+
+00:32:22.920 --> 00:32:25.610
+<v Steve Sunu>And of course, you can't spell frog without fog.</v>
+
+00:32:26.300 --> 00:32:29.990
+<v Blake Rasmussen>There's an R in there, Chad is pointing out. It actually goes really well with Genesis.</v>
+
+00:32:31.380 --> 00:32:35.760
+<v Blake Rasmussen>You know me a ton of matchups where that's just the hard lock, but there will be some.</v>
+
+00:32:36.150 --> 00:32:37.860
+<v Steve Sunu>Welcome to Infinity frogs.</v>
+
+00:32:37.870 --> 00:32:38.330
+<v Blake Rasmussen>All.</v>
+
+00:32:38.340 --> 00:32:42.000
+<v Adam Prosak>The already a version of this in modern it's white.</v>
+
+00:32:42.010 --> 00:32:43.600
+<v Blake Rasmussen>It's Yep that.</v>
+
+00:32:43.610 --> 00:32:51.480
+<v Adam Prosak>, false false hope, I think yeah. So now you have a green 1, so you can play 8 creature fogs if that's.</v>
+
+00:32:51.490 --> 00:33:00.930
+<v Blake Rasmussen>What you wanna do? That was the problem with kami of false hope. There wasn't enough to make it like real strategy. You have to hit a threshold of seven.</v>
+
+00:33:00.940 --> 00:33:01.720
+<v Steve Sunu>Yeah, if you're not</v>
+
+00:33:01.800 --> 00:33:07.070
+<v Steve Sunu>not playing 8 fogs that are also creatures in your deck and modern, I have no idea what you're doing doesn't work good.</v>
+
+00:33:07.080 --> 00:33:32.150
+<v Blake Rasmussen>Lord Next up, let's look at Nimble Mongoose. So this is a card that has it stays in legacy or more or less passes still gets played now and then, but was a real powerhouse in legacy. So what was there any trepidation about bringing this into a format that also has deliver, also has fetchlands, also is pretty good at filling up its graveyard?</v>
+
+00:33:32.880 --> 00:33:46.250
+<v Adam Prosak>No, not really. Like I thought it could be an option. Certainly it's at its strongest when it's essentially you're only creature and you're trying to win with this and you're basically blinking spot removal.</v>
+
+00:33:47.810 --> 00:33:58.860
+<v Adam Prosak>Yeah, this is like one of the nostalgic as I know this is a big part of one of my favorite standard decks, like my first tournament success with Nimble Mongoose.</v>
+
+00:34:00.590 --> 00:34:00.850
+<v Adam Prosak>It's,</v>
+
+00:34:01.560 --> 00:34:09.750
+<v Adam Prosak>and I don't think I'm the only one, I think a lot of people have a lot of nostalgic feelings and would love to play with the card again. Yeah, and now you can.</v>
+
+00:34:10.360 --> 00:34:16.530
+<v Steve Sunu>I know one card that I am extremely nostalgic about and that's the next one on the list. That would be Squirrel Nest.</v>
+
+00:34:16.540 --> 00:34:17.430
+<v Blake Rasmussen>Squirrel.</v>
+
+00:34:17.440 --> 00:34:21.550
+<v Steve Sunu>Give me them squirrels. Slap this thing on a land and give me some squirrels gotta.</v>
+
+00:34:21.560 --> 00:34:22.860
+<v Adam Prosak>Have my nimble Mongoose here.</v>
+
+00:34:22.870 --> 00:34:24.710
+<v Steve Sunu>Scroll exactly. Exactly.</v>
+
+00:34:24.720 --> 00:34:31.910
+<v Blake Rasmussen>So the combo back in the day with this was earthcraft. Obviously this and earthcraft just generated infinite squirrels. There's no earthcraft in modern.</v>
+
+00:34:32.150 --> 00:34:33.080
+<v Adam Prosak>Or legacy.</v>
+
+00:34:33.250 --> 00:34:38.570
+<v Blake Rasmussen>Or legacy because that's but modern does have intruder alarm,</v>
+
+00:34:39.460 --> 00:34:42.050
+<v Blake Rasmussen>Dryad, Arbor and Arbor elf</v>
+
+00:34:43.000 --> 00:34:48.200
+<v Blake Rasmussen>that you could do all the squirrels with. It is possible, but</v>
+
+00:34:49.320 --> 00:34:51.410
+<v Blake Rasmussen>why? Why this card in modern? It's fun.</v>
+
+00:34:51.420 --> 00:34:52.910
+<v Steve Sunu>Obviously not this card in.</v>
+
+00:34:52.920 --> 00:34:54.030
+<v Blake Rasmussen>Modern has said fair.</v>
+
+00:34:54.040 --> 00:34:54.570
+<v Steve Sunu>Come on.</v>
+
+00:34:54.580 --> 00:34:55.730
+<v Blake Rasmussen>Question answered.</v>
+
+00:34:56.480 --> 00:35:08.850
+<v Adam Prosak>I mean, like, a lot of people, like, have really fond memories of playing with scroll masks. Yeah, we have a couple people that work in my studio that love squirrels.</v>
+
+00:35:09.240 --> 00:35:11.090
+<v Blake Rasmussen>Yeah, Yes, you do.</v>
+
+00:35:11.240 --> 00:35:13.350
+<v Steve Sunu>Only a couple. I feel like you're under self.</v>
+
+00:35:13.780 --> 00:35:16.430
+<v Blake Rasmussen>Mark Purvis will never let squirrels die.</v>
+
+00:35:16.600 --> 00:35:17.790
+<v Adam Prosak>When he saw this</v>
+
+00:35:19.410 --> 00:35:21.510
+<v Adam Prosak>when my providers play testers, Yeah is like</v>
+
+00:35:23.360 --> 00:35:24.120
+<v Adam Prosak>what</v>
+
+00:35:25.830 --> 00:35:28.060
+<v Adam Prosak>I get what I want for once.</v>
+
+00:35:29.480 --> 00:35:32.490
+<v Blake Rasmussen>When it's not the only score related card in the set. Deranged her.</v>
+
+00:35:32.800 --> 00:35:36.590
+<v Steve Sunu>New new new deranged new deranged hermit, Vanishing, vanishing hermit.</v>
+
+00:35:36.600 --> 00:35:37.540
+<v Blake Rasmussen>Yeah, it's got vanishing.</v>
+
+00:35:37.550 --> 00:35:39.930
+<v Steve Sunu>Yeah, I don't remember the name of it, but it's great.</v>
+
+00:35:39.940 --> 00:35:40.450
+<v Blake Rasmussen>For deep.</v>
+
+00:35:40.460 --> 00:35:41.590
+<v Steve Sunu>Forest hermit back thank.</v>
+
+00:35:41.600 --> 00:35:53.950
+<v Blake Rasmussen>You makes 4 squirrels. All squirrels get plus 1 + 1. Definitely. You will definitely see that in some draft somewhere where the guy goes turn 3 squirrels nest, make a squirrel.</v>
+
+00:35:54.260 --> 00:35:59.850
+<v Steve Sunu>All I wanna do is simple limited deck that has Astral Drift and that card.</v>
+
+00:35:59.970 --> 00:36:04.910
+<v Steve Sunu>That's all I want to do. Yeah. All I wanna do is flicker that, flicker that Hermit and get tons of.</v>
+
+00:36:04.920 --> 00:36:09.510
+<v Adam Prosak>Squirrel Nest I will let you know that there is a way to untap your lands and.</v>
+
+00:36:09.520 --> 00:36:12.350
+<v Steve Sunu>Limited. Oh, all right, look out for.</v>
+
+00:36:12.360 --> 00:36:13.030
+<v Adam Prosak>That is, I.</v>
+
+00:36:13.040 --> 00:36:14.180
+<v Blake Rasmussen>Don't think we previewed that.</v>
+
+00:36:14.190 --> 00:36:15.900
+<v Adam Prosak>Has not been previewed, but watch out.</v>
+
+00:36:16.840 --> 00:36:30.390
+<v Blake Rasmussen>Staying in green, we've got a classic that was has been with the game as far back as alpha but was never in modern, and we've printed a ton of variants that are just slightly worse or different some way.</v>
+
+00:36:30.650 --> 00:36:31.270
+<v Steve Sunu>Some of them are.</v>
+
+00:36:31.280 --> 00:36:37.530
+<v Blake Rasmussen>Really worse mostly mostly avoided doing an effect that's this direct at this mana cost. So that's Regrowth.</v>
+
+00:36:38.520 --> 00:36:42.490
+<v Blake Rasmussen>Um, has this card ever come close to being in a standard set?</v>
+
+00:36:43.120 --> 00:36:44.920
+<v Adam Prosak>Yeah, I think we've,</v>
+
+00:36:47.010 --> 00:36:56.660
+<v Adam Prosak>yeah. I mean, we've printed many cards that are actually kind of close. I think treasured find, Yep, is a Golgari version. Yep, of this card, yeah.</v>
+
+00:36:57.680 --> 00:37:06.820
+<v Adam Prosak>I would argue that this is about on the same power level as like say eternal witness. Yep, it's, you know, umm and we have other kind of regrowth</v>
+
+00:37:08.620 --> 00:37:12.460
+<v Adam Prosak>style effects usually we may make them like</v>
+
+00:37:13.220 --> 00:37:17.790
+<v Adam Prosak>bound to the world, like for example Snapcaster Mage says more powerful than Regrowth.</v>
+
+00:37:17.800 --> 00:37:18.430
+<v Blake Rasmussen>Yep.</v>
+
+00:37:18.500 --> 00:37:26.710
+<v Adam Prosak>But uses the flashback mechanic which is in an estrad. Yeah, stuff like that. But straight regrowth is</v>
+
+00:37:28.060 --> 00:37:34.590
+<v Adam Prosak>yeah, it's I think it's a challenge for a standard legal set. OK, but for here.</v>
+
+00:37:35.640 --> 00:37:51.130
+<v Adam Prosak>So I remember one of the reasons I put this in the set is I I once had a legacy deck. Hmm. That was if you have power manager ascension active regrowth in Manamorphose, that's draw your whole deck. Yeah. So I figured I'd.</v>
+
+00:37:51.300 --> 00:37:53.890
+<v Blake Rasmussen>Just do that in modern. In modern, yeah.</v>
+
+00:37:54.140 --> 00:38:05.500
+<v Steve Sunu>I have very fond feelings for Regrowth. I like this card a lot. There was. This card also shows up in cubes like a lot of other cards we've seen. One of my favorite moments was playing the silver</v>
+
+00:38:05.620 --> 00:38:14.910
+<v Steve Sunu>3rd booster tutor. Yeah, playing Regrowth on booster tutor and then snap castering booster tutor. So that was a really fun day for me.</v>
+
+00:38:15.510 --> 00:38:35.970
+<v Blake Rasmussen>Now, I wanna say we've got about 20 minutes left. We've still got some more cards to go through. We're gonna talk about cards that are twists on old classics, but if you have questions about Modern Horizons, put them in chat. I'm watching them here on my phone, and we'll try to get to as many of them as we can. We do have a hard</v>
+
+00:38:36.040 --> 00:39:02.240
+<v Blake Rasmussen>stop at 3:00, but we'll get to as many as we can before that. Let's so a lot of what we're gonna skip the last card on the reprints and move on to revisiting classics. So there are a number of cars that we previewed already that are variations on old cards, whether those cards are Legacy legal or we're just older cards.</v>
+
+00:39:04.170 --> 00:39:14.560
+<v Blake Rasmussen>So let's start with Force of Negation, one of the headliners for the set. So Adam, what was the philosophy on tweaking and referencing some of these old cards?</v>
+
+00:39:14.990 --> 00:39:24.920
+<v Adam Prosak>Yeah. So there are a lot of famous cards that are almost the right play pattern that you think adds to.</v>
+
+00:39:25.890 --> 00:39:30.600
+<v Adam Prosak>But like one of the things, one of the big top line goals, like</v>
+
+00:39:32.070 --> 00:39:40.040
+<v Adam Prosak>when I talked to Michael Madden, we kind of laid out like, OK, what do we want this set to do to impact modern? Umm, one of the big things we did is like,</v>
+
+00:39:40.750 --> 00:39:45.060
+<v Adam Prosak>let's, let's add some reactive stuff. Let's slow Modern down a little bit.</v>
+
+00:39:47.960 --> 00:40:01.850
+<v Adam Prosak>We felt as it's kind of getting a little too fast as we add more things. Most of them are in the proactive. Here's this combo I can do that ends the game quickly and not enough. It's really hard for us to make reactive cards.</v>
+
+00:40:04.190 --> 00:40:10.440
+<v Adam Prosak>In this space like that, we're so happy with Fatal Push. Is that at a super powerful card intentionally</v>
+
+00:40:11.090 --> 00:40:22.880
+<v Adam Prosak>it was, but it was reactive, yeah. And so for some negation is example of okay forcible does a lot of really good things for legacy and slowing things down.</v>
+
+00:40:22.950 --> 00:40:23.570
+<v Blake Rasmussen>Yep.</v>
+
+00:40:24.150 --> 00:40:25.230
+<v Adam Prosak>However,</v>
+
+00:40:26.380 --> 00:40:31.790
+<v Adam Prosak>for as much as it's used for good, it is also used for evil, and</v>
+
+00:40:32.950 --> 00:40:36.640
+<v Adam Prosak>we wanted to make a force of will that you couldn't use to protect.</v>
+
+00:40:38.380 --> 00:40:50.090
+<v Adam Prosak>You think you're something that wasn't so unconditional. That was just like, Nope, If I find some way to draw a whole bunch of cards, I didn't draw a bunch of these. You can't do anything. Yep.</v>
+
+00:40:52.100 --> 00:40:56.500
+<v Adam Prosak>Because you know, Modern does have a lot of really strong card drawing</v>
+
+00:40:57.140 --> 00:40:59.720
+<v Adam Prosak>and there's like we were adding factor fiction.</v>
+
+00:41:00.390 --> 00:41:11.040
+<v Adam Prosak>We have J, you know, things like conceptual vision. And so we wanted something that, you know, you could, you could work around if you wanted to fight through it. So we really liked the idea of a negate. And then</v>
+
+00:41:12.470 --> 00:41:35.750
+<v Adam Prosak>Eric Lauer, I'll mention him again, he's really smart. He pitched the whole cycle as hey I think there should be a cycle of cards that you can casts for free if you exile card and it's not your turn. Cuz that'll help make the cards more reactive and slow things down as opposed to</v>
+
+00:41:37.060 --> 00:41:45.290
+<v Adam Prosak>accelerate the game. Because like cards that cost 0 manner are actually pretty problematic in modern. Yep, A lot of the strongest cards just cause 0 manner,</v>
+
+00:41:46.340 --> 00:41:52.050
+<v Adam Prosak>so we wanted to make sure a lot of that stuff was adding to the environment instead of accelerating.</v>
+
+00:41:52.120 --> 00:42:16.440
+<v Blake Rasmussen>Yep, thanks, that makes sense. Let's bring up the next one. This was one of the first cards we previewed. Cabal Therapist. I love this name. Larious. Hilarious. So it's a 11 for a black man that has menace. At the beginning of your precombat main phase, you may sacrifice a creature. When you do choose a nonland card name. Then target player reveals their hand and discard all cards with that name. So obviously</v>
+
+00:42:16.510 --> 00:42:26.630
+<v Blake Rasmussen>this is a throwback to cabal therapy. Did you guys start with, hey, maybe we could put Kabal therapy in this set and move to this? Or did you start with? Let's make a reference.</v>
+
+00:42:27.320 --> 00:42:31.530
+<v Adam Prosak>We pretty quickly identified that Cabal Therapy a lot of its powers that you can just</v>
+
+00:42:33.000 --> 00:42:38.410
+<v Adam Prosak>Millet and not have to draw the card for it to be super powerful. Yep,</v>
+
+00:42:40.000 --> 00:42:48.690
+<v Adam Prosak>we thought cabal therapy itself was like a non starter given the thing stuff like dredge, sure in the environment. So we wanted something that</v>
+
+00:42:50.850 --> 00:42:54.220
+<v Adam Prosak>allowed it. We like to think of like, ohh, name, name a card,</v>
+
+00:42:55.710 --> 00:43:08.020
+<v Adam Prosak>something in that space. Yeah, because that's really skill to a lot of people like the name of card guess what's in my opponents hand or try to name a card that they so make sure they don't have it.</v>
+
+00:43:09.350 --> 00:43:14.510
+<v Adam Prosak>Effects of global therapy. That can be really fun, really scale testing for modern player, but then we want to figure out</v>
+
+00:43:15.210 --> 00:43:20.820
+<v Adam Prosak>how to do that on a card that you actually had to draw. And so we came to this card</v>
+
+00:43:22.300 --> 00:43:26.050
+<v Adam Prosak>had a whole bunch of different tweets about like when you could sacrifice it</v>
+
+00:43:28.230 --> 00:43:32.610
+<v Adam Prosak>and like what its stats and, you know, other things were. And</v>
+
+00:43:33.250 --> 00:43:36.950
+<v Adam Prosak>yeah, we basically came to one mana</v>
+
+00:43:37.790 --> 00:43:46.740
+<v Adam Prosak>was the where you had to be, but the turn delay on it. So it's hard to actually play it and use it on the same turn.</v>
+
+00:43:48.210 --> 00:43:52.110
+<v Adam Prosak>That was a sweet spot we came to. And then we added Menace because</v>
+
+00:43:53.660 --> 00:43:56.870
+<v Adam Prosak>nice car, nice getting a couple points of damage while you're at.</v>
+
+00:43:56.880 --> 00:44:17.290
+<v Blake Rasmussen>It yeah, next card. So we had a lot of people when the set was announced guessing maybe Baleful Strix is gonna be in the set, maybe Baleful Strix, but we ended up with Async Waddle. Now would you consider Baleful Strix S above the power line for modern? Because this is different.</v>
+
+00:44:18.860 --> 00:44:24.920
+<v Adam Prosak>It's hard to say strictly about the power line. It certainly goes into the point of like beautiful strokes would certainly</v>
+
+00:44:25.970 --> 00:44:26.600
+<v Adam Prosak>be</v>
+
+00:44:27.470 --> 00:44:46.640
+<v Adam Prosak>among the most powerful cards in a set. This actually just came up as like, we want something to support a snow, snow strategy. Sure, there are a number of snow cards in the set. I think there are multiple exciting cards that have yet to be previewed.</v>
+
+00:44:48.690 --> 00:44:50.770
+<v Adam Prosak>But yeah, this is one of cards like this.</v>
+
+00:44:51.870 --> 00:44:53.460
+<v Adam Prosak>Makes sense as a</v>
+
+00:44:54.330 --> 00:45:17.920
+<v Adam Prosak>thing for snow to do something in the bail. Full strict space? Sure. Defend itself with value. Certainly snowpacks want to accumulate a number of snow permanents, so they're gonna be slower, more mid range, kind of grindy, especially with some kind of identified scrying sheets as an existing</v>
+
+00:45:18.590 --> 00:45:19.320
+<v Adam Prosak>card that</v>
+
+00:45:20.080 --> 00:45:23.910
+<v Adam Prosak>would play into this strategy that we're trying to do. So that was a cool,</v>
+
+00:45:24.710 --> 00:45:28.910
+<v Adam Prosak>cool thing, Yeah. Just kind of like this card. I actually think this card is kind of</v>
+
+00:45:29.650 --> 00:45:39.200
+<v Adam Prosak>reasonable even if you don't have snow permits. It's clearly not as strong, but you know a flying flash elvish visionary is pretty.</v>
+
+00:45:39.210 --> 00:45:46.950
+<v Blake Rasmussen>We've seen cards played in that in that space before. Next up, we have a representative from</v>
+
+00:45:47.960 --> 00:46:04.790
+<v Blake Rasmussen>a psycho, possibly the most powerful cycle in the set. Yeah, the arguer lands. Yep. So this is powerful eyelets and there's a cycle of five of these obviously and they are enemy colors all with basically horizon canopy for enemy.</v>
+
+00:46:04.800 --> 00:46:13.940
+<v Adam Prosak>Colors so so two things on enemy colors. So 2 reasons are enemy callers one. The more important one is usually we start new cycles with</v>
+
+00:46:14.710 --> 00:46:25.580
+<v Adam Prosak>are the allied cycle. You wanna neglect the enemy cycle and they lag behind. Yep. Like what if the enemies could get go first? Mm-hmm out at some point? So</v>
+
+00:46:26.350 --> 00:46:34.720
+<v Adam Prosak>that was the other reason. The other second reason is far more practical is like, ohh, there's no new to modern reprints. What are gonna do a cycle of four?</v>
+
+00:46:34.770 --> 00:46:35.480
+<v Blake Rasmussen>Yeah,</v>
+
+00:46:36.650 --> 00:46:45.670
+<v Blake Rasmussen>you, you basically have to put horizon canopy in the set and then it's no new to modern horizon. Except. Except for** yeah.</v>
+
+00:46:45.680 --> 00:46:46.340
+<v Adam Prosak>So.</v>
+
+00:46:48.400 --> 00:46:50.130
+<v Blake Rasmussen>So now there are six of these.</v>
+
+00:46:50.140 --> 00:46:53.000
+<v Steve Sunu>Right. These cards are sweet, too. Yeah, I've had these lands.</v>
+
+00:46:53.880 --> 00:47:00.570
+<v Adam Prosak>We spent a lot of time figuring out where we could add to lands like the</v>
+
+00:47:01.520 --> 00:47:14.570
+<v Adam Prosak>Modern is defined by fetchlands into shockland menaces. That's really powerful, but there's also a lot of other opportunities for different lens. Like you see cards like Celestial Colonnade.</v>
+
+00:47:16.020 --> 00:47:21.790
+<v Adam Prosak>I've seen like Cinder Glade in escape shift decks. Yep, because they want the the basic land types</v>
+
+00:47:23.320 --> 00:47:28.400
+<v Adam Prosak>like even some of the M10 check lands. Yep. See,</v>
+
+00:47:29.320 --> 00:47:48.570
+<v Adam Prosak>yeah, significantly. And then obviously Horizon Canopy is another spot we tried, we tried some new land cycles, we tried some other land cycles, but we found this was the one that was like, does the best things for modern. And we expect these to see,</v>
+
+00:47:49.380 --> 00:47:53.410
+<v Adam Prosak>yeah, to impact Modern quite a bit, similar to Horizon Canopy does.</v>
+
+00:47:55.290 --> 00:48:05.620
+<v Adam Prosak>But yeah, we've tried a whole bunch of decks with like 8 or 10 of these or whatever, and it's OK. Yep, not that good. It's not something you wanna play as many as you can get, which is</v>
+
+00:48:06.980 --> 00:48:09.540
+<v Adam Prosak>one hallmark of a really nice Magic card.</v>
+
+00:48:09.800 --> 00:48:17.770
+<v Blake Rasmussen>Yeah. So the next card, I'm going to boldly say, is going to have no impact on modern. Whoa, Zero modern impact.</v>
+
+00:48:17.780 --> 00:48:19.830
+<v Steve Sunu>Hold the setup, but it's what?</v>
+
+00:48:19.840 --> 00:48:21.670
+<v Blake Rasmussen>You would call a deep cut. I would.</v>
+
+00:48:21.680 --> 00:48:24.600
+<v Steve Sunu>Say you finally made a joke on this show.</v>
+
+00:48:26.000 --> 00:48:32.980
+<v Blake Rasmussen>All 1000 cuts. I knew Steve would enjoy that. Yeah, this was a clearly a reference to Wall of Swords.</v>
+
+00:48:34.050 --> 00:48:35.320
+<v Adam Prosak>Enchanted by animated.</v>
+
+00:48:35.330 --> 00:48:42.000
+<v Blake Rasmussen>Wall enchanted by animate wall. So Wall of Swords was AA35 flyer from Alpha.</v>
+
+00:48:43.890 --> 00:48:50.000
+<v Steve Sunu>I'm like looking at Adam Project, you know, shaking like yeah, OK, sure. It was enchanted by animated wall find like.</v>
+
+00:48:51.210 --> 00:49:01.760
+<v Blake Rasmussen>Anyway, a lot of cool references like this. We're not gonna stay on this one too. I just really enjoyed this and wanted to make that deep cut joke to somebody out loud. I've been thinking it in my head for a while.</v>
+
+00:49:01.770 --> 00:49:02.820
+<v Steve Sunu>Welcome to the dark side.</v>
+
+00:49:02.910 --> 00:49:05.790
+<v Adam Prosak>So, yeah, I mean, a lot of the</v>
+
+00:49:06.840 --> 00:49:27.860
+<v Adam Prosak>division file had this was from Vision, OK. And just a lot of the kind of card, A postcard B mashup cards. Ethan Fleischer wrote an article. Yep. Went up on the mothership today. Today. Yeah. Excellent read. I loved reading it. So I had a bunch of stuff like this.</v>
+
+00:49:27.970 --> 00:49:36.500
+<v Steve Sunu>Because you know what people always want to do with their wall of swords? Put animate wall on it. There is no better play when you have a wall stores in play back in the anime wall.</v>
+
+00:49:37.100 --> 00:49:37.410
+<v Blake Rasmussen>That was.</v>
+
+00:49:37.420 --> 00:49:40.570
+<v Adam Prosak>Good do with anime, wall them, put it on wall.</v>
+
+00:49:40.580 --> 00:49:44.140
+<v Blake Rasmussen>To Wall of Wall of Swords beat Sarah Angel. Yeah, I mean they just kind.</v>
+
+00:49:44.150 --> 00:49:46.050
+<v Steve Sunu>Of stared they bounce off each other, but.</v>
+
+00:49:46.060 --> 00:49:49.070
+<v Blake Rasmussen>Still, it was one man is cheaper anyway.</v>
+
+00:49:50.420 --> 00:50:14.500
+<v Blake Rasmussen>Gotta do you gotta do what you gotta do all right, we're going to look at one more of these before we get to some questions from chat. Our last card that we're going to look at is giver of runes. So there's a lot of talk about this card because there's some talk that this could be legacy playable as maybe mother of Runes 5 and 6. So obviously the power level for this one is high. Talk about this one.</v>
+
+00:50:15.880 --> 00:50:34.630
+<v Adam Prosak>So this is another example of we like a card except for this small thing like this is an awesome card for protecting your other creatures, making sure removal has to go through this. Yeah, the thing we didn't like about Mother Ruins, we talked about a mother runs, right?</v>
+
+00:50:36.150 --> 00:50:38.140
+<v Adam Prosak>There are two things about it. One, the main,</v>
+
+00:50:39.370 --> 00:50:47.690
+<v Adam Prosak>the philosophical 1, is like, we didn't like that it protected your own creatures. And it's like, basically, you're turned off removal spells, protected itself, protected itself. Right. Yeah.</v>
+
+00:50:49.520 --> 00:51:06.210
+<v Adam Prosak>Other one is that Mother of Runes is a human. Yeah. And that was too strong with humans. So a lot of people have mentioned that it's like, oh, I'm so glad this is not a human. Yeah. It's actually in our database.</v>
+
+00:51:07.870 --> 00:51:11.940
+<v Adam Prosak>Is like most important in all caps Like please not a human.</v>
+
+00:51:13.700 --> 00:51:19.720
+<v Adam Prosak>So like a whole bunch of other nonsense creature types? Yeah, eventually, like somebody suggested, Leviathan.</v>
+
+00:51:20.470 --> 00:51:22.010
+<v Steve Sunu>I would love to have seen that.</v>
+
+00:51:22.020 --> 00:51:22.650
+<v Blake Rasmussen>Hound.</v>
+
+00:51:22.710 --> 00:51:29.070
+<v Adam Prosak>I put, I think it's Kickin, yeah. It ended up being a really cool like core.</v>
+
+00:51:30.610 --> 00:51:33.570
+<v Adam Prosak>Like the art on this is amazing. Yep. And then?</v>
+
+00:51:33.620 --> 00:51:35.450
+<v Blake Rasmussen>Also once that mechanic does good art.</v>
+
+00:51:35.760 --> 00:51:40.390
+<v Adam Prosak>Yeah, yeah. And then other things with this card is like, where are other places like</v>
+
+00:51:41.100 --> 00:51:54.610
+<v Adam Prosak>ohh, if this can only protect your other creatures, can it be more powerful? Hmm. And we said the answer was yes in some other way. So there's two big distinct advantages this have. One, it can has a second toughness. So a lot of like the pings.</v>
+
+00:51:54.620 --> 00:51:56.090
+<v Blake Rasmussen>And got shot, that sort.</v>
+
+00:51:56.100 --> 00:51:59.190
+<v Adam Prosak>Of thing one day Lava Dart.</v>
+
+00:52:01.440 --> 00:52:09.030
+<v Adam Prosak>It's a lot of one damage things done affected. There's also other cards in this. I think one got preview today. I'm not sure that would affect it.</v>
+
+00:52:09.490 --> 00:52:10.670
+<v Blake Rasmussen>Them as I was charm.</v>
+
+00:52:13.870 --> 00:52:15.290
+<v Adam Prosak>That card is my favorite though</v>
+
+00:52:17.410 --> 00:52:19.880
+<v Adam Prosak>and then also it can protect from colorless.</v>
+
+00:52:19.890 --> 00:52:20.920
+<v Steve Sunu>Right, pretty big deal.</v>
+
+00:52:20.990 --> 00:52:25.820
+<v Adam Prosak>So yeah, I think that is a pretty nice thing. Like different</v>
+
+00:52:27.910 --> 00:52:35.110
+<v Adam Prosak>affinity slash hardened scales stuff. Yeah, you know you can block the one quote engine. Yeah, these days like.</v>
+
+00:52:35.660 --> 00:52:38.600
+<v Blake Rasmussen>Hypothetically, you could block a causal.</v>
+
+00:52:38.610 --> 00:52:42.890
+<v Steve Sunu>Link block a reality smasher block. Reality blocker. Blocker, Yeah.</v>
+
+00:52:43.360 --> 00:52:44.560
+<v Adam Prosak>Turn. Yep.</v>
+
+00:52:44.600 --> 00:52:45.070
+<v Steve Sunu>So.</v>
+
+00:52:45.120 --> 00:52:50.360
+<v Adam Prosak>Protected creatures. That was actually a really big thing that got me a lot more excited about the card</v>
+
+00:52:52.000 --> 00:53:00.340
+<v Adam Prosak>because I didn't think it was strong enough. Just as like Mother Ruins, but worse. Yeah. So we found ways to make it stronger in other ways.</v>
+
+00:53:01.490 --> 00:53:21.980
+<v Blake Rasmussen>OK, so let's get into some questions from Chat Boy because we've only got about 6 minutes left, so stay tuned after this episode. I'm gonna do that promo now because Merchant is going to be playing in the Moment Chronicles event that's going on right now on MTG Arena. So that's going to be happening right here right after this,</v>
+
+00:53:22.050 --> 00:53:36.820
+<v Blake Rasmussen>you know in 6 minutes. So stick around for that. But in the meantime let's ask a few questions. We've got a couple of questions about what is the deal with this last planes Walker. I will tell you that is coming.</v>
+
+00:53:37.510 --> 00:53:44.920
+<v Blake Rasmussen>Ohh boy I want, I don't. I want to verify when this says while I look that up. Adam, why no Eldrazi so far in this set?</v>
+
+00:53:46.700 --> 00:53:47.460
+<v Adam Prosak>So</v>
+
+00:53:48.620 --> 00:53:55.550
+<v Adam Prosak>one of the when working on the set, a lot of is like, why not this? Yeah, a lot of that is like</v>
+
+00:53:56.430 --> 00:54:00.910
+<v Adam Prosak>there's only 254 cards in the set. Mm-hmm.</v>
+
+00:54:00.950 --> 00:54:02.560
+<v Steve Sunu>You know 2 that are not lands, yeah.</v>
+
+00:54:02.570 --> 00:54:15.750
+<v Adam Prosak>249 plus the five basic lands. It is literally impossible to get everything in the history of magic. We have way more than 249 new things or things that we could reference in magic.</v>
+
+00:54:16.670 --> 00:54:20.020
+<v Steve Sunu>In fairness, there are all draws in this set, they're just change links.</v>
+
+00:54:21.750 --> 00:54:22.890
+<v Blake Rasmussen>So, Steve.</v>
+
+00:54:22.940 --> 00:54:24.570
+<v Steve Sunu>OK, Hey, look.</v>
+
+00:54:25.200 --> 00:54:26.060
+<v Adam Prosak>Technically right?</v>
+
+00:54:26.340 --> 00:54:32.440
+<v Blake Rasmussen>Yeah, technically right is the worst kind of right. All right, the last planes Walker</v>
+
+00:54:33.590 --> 00:54:37.940
+<v Blake Rasmussen>Tom Ross had a hand in this set. He he's no longer with us, but he writes for Star City.</v>
+
+00:54:37.950 --> 00:54:43.960
+<v Steve Sunu>He's he's not employed here anymore. Yeah. That means dead. Yeah. Yeah. It's like time. Ross is fine. Yeah, but.</v>
+
+00:54:43.970 --> 00:54:46.990
+<v Blake Rasmussen>He's out in the real world doing real world things, including writing.</v>
+
+00:54:47.000 --> 00:54:47.870
+<v Adam Prosak>For sitting for.</v>
+
+00:54:47.880 --> 00:54:55.580
+<v Blake Rasmussen>Writing for Star City Games. So tomorrow Star City Games will be previewing that last planeswalker that will come from</v>
+
+00:54:57.170 --> 00:54:58.210
+<v Blake Rasmussen>That's tomorrow.</v>
+
+00:55:01.600 --> 00:55:03.730
+<v Blake Rasmussen>What are the limited archetypes in this set?</v>
+
+00:55:04.780 --> 00:55:08.530
+<v Adam Prosak>Alright, I think I can do them in 5 minutes.</v>
+
+00:55:10.080 --> 00:55:12.990
+<v Blake Rasmussen>Less than 5 minutes fast. Wow. Go wow.</v>
+
+00:55:13.040 --> 00:55:15.910
+<v Adam Prosak>White blue is blink OK Blue black ninjas.</v>
+
+00:55:16.380 --> 00:55:17.990
+<v Blake Rasmussen>Ohh, what?</v>
+
+00:55:18.120 --> 00:55:19.710
+<v Adam Prosak>Red black goblins. OK,</v>
+
+00:55:20.930 --> 00:55:24.500
+<v Adam Prosak>what's the next red green? Is lands in your graveyard matter OK?</v>
+
+00:55:26.900 --> 00:55:35.390
+<v Adam Prosak>Green white is creature fall so things get better If you've played a creature this turn, sure. Going other way. White black is changeling tribal.</v>
+
+00:55:35.490 --> 00:55:38.670
+<v Steve Sunu>Yeah. So the tribal, tribal, tribal.</v>
+
+00:55:39.060 --> 00:55:42.270
+<v Adam Prosak>So there's a whole bunch of different one of</v>
+
+00:55:42.770 --> 00:55:46.920
+<v Adam Prosak>boards for sure. There's like a zombie Lord, Yeah. And.</v>
+
+00:55:46.960 --> 00:55:47.910
+<v Steve Sunu>Tribal, Tribal.</v>
+
+00:55:49.210 --> 00:55:51.620
+<v Adam Prosak>Zombie Lords, the one and that spent preview, but there's.</v>
+
+00:55:51.630 --> 00:55:53.320
+<v Blake Rasmussen>Like there's one? Sure, sure.</v>
+
+00:55:53.330 --> 00:56:04.360
+<v Adam Prosak>Sure you've seen the white black multi colored card. Similar thing. So white black. What's the next blue? Red is draw. 2 cards matters. So if you've drawn 2 cards.</v>
+
+00:56:04.370 --> 00:56:08.080
+<v Blake Rasmussen>We've seen a couple of those cards, the Thundering Djinn or.</v>
+
+00:56:08.090 --> 00:56:09.940
+<v Adam Prosak>Whatever uncommon for? Yep,</v>
+
+00:56:11.510 --> 00:56:22.210
+<v Adam Prosak>Black green is everything. Graveyard, whatever. Graveyard. That's where we'll get a lot of the graveyard mechanics. And yet you get flashbacks, Scavenge. Yep, on Earth. Whatever.</v>
+
+00:56:23.150 --> 00:56:23.960
+<v Adam Prosak>Um,</v>
+
+00:56:24.760 --> 00:56:43.230
+<v Adam Prosak>red white is slivers. Hmm, so does Yep, most of the servers are focused in red and white, but the ones of other colors and then the last one is blue-green, which is snow. So most of the snow cards like the you'll find in blue-green.</v>
+
+00:56:44.760 --> 00:56:46.240
+<v Adam Prosak>And so those are the limited archetypes.</v>
+
+00:56:46.250 --> 00:56:47.120
+<v Steve Sunu>The more you snow.</v>
+
+00:56:47.130 --> 00:56:56.800
+<v Blake Rasmussen>And so, OK, we gave away the ninjas thing tomorrow. Tomorrow is when you're gonna start seeing ninja previews. Actually, I think the first one is on Daily MTG.</v>
+
+00:56:58.750 --> 00:57:15.640
+<v Blake Rasmussen>That is almost our entire show for today. We've got a couple of things coming up. Like I said, after this, immediately Merchant is gonna be on. He's gonna be playing the Arena Chronicles event. And then this weekend we've got MPL Weekly. Steve will not be.</v>
+
+00:57:15.650 --> 00:57:16.190
+<v Steve Sunu>On it I will.</v>
+
+00:57:16.200 --> 00:57:18.400
+<v Blake Rasmussen>Not so feel free to tune back in if you don't like.</v>
+
+00:57:18.410 --> 00:57:20.700
+<v Steve Sunu>Puns. Yeah, exactly. But instead.</v>
+
+00:57:20.950 --> 00:57:28.860
+<v Blake Rasmussen>We've got Becca Scott, Maria Bartholdi and Paul Cheon will be casting that event. So that'll be a great group to</v>
+
+00:57:29.120 --> 00:57:58.930
+<v Blake Rasmussen>talk about this week's action. And we're getting down to the wire. So people are starting to pull away in some divisions and make some progress. Other people have fallen back in the pack and need to do some catching up pretty quick. And then for the next two weeks on Weekly MTG. Next week, Mark Rosewater is gonna be here. Yeah, I think he works with you. He's on your floor. He works here. Mark Rosewater is gonna be on as well as Trick. Jarrett's gonna be on because he actually designed a card.</v>
+
+00:57:59.010 --> 00:58:01.600
+<v Steve Sunu>Modern Horizons. He wants to talk about it, yeah.</v>
+
+00:58:01.610 --> 00:58:29.010
+<v Blake Rasmussen>Yeah, it's here if you want to talk. He's been talking about this card for a long time. Anyway, TuneIn next Thursday to find out what his card is the week after that. So we just talked about the draft archetypes. That is actually going to be the focus of a show. I won't be here. Steve will be here along with Ethan Fleischer, Mark Heggen, and Cash Smarsh. That show is actually going to probably be at 3:00 PM Pacific Time, so an hour later than normal.</v>
+
+00:58:29.090 --> 00:58:51.700
+<v Blake Rasmussen>Yeah, but that show, it'll be kind of the pre release primer show. We'll talk a lot about the limited archetypes then. Nice. In the meantime, thank you for joining us today. Thank you, Ryan Pentecost, for that awesome video leading up to that, leading up to the show and for joining us to talk about Mox Tantalite. Don't forget to about these little cards.</v>
+
+00:58:51.710 --> 00:58:52.730
+<v Steve Sunu>They're 54 of them.</v>
+
+00:58:52.740 --> 00:58:59.330
+<v Blake Rasmussen>Yeah, 54 art series cards that are gonna be 1 in every pack. They're pretty cool. Adam, thank you for joining</v>
+
+00:58:59.400 --> 00:59:04.100
+<v Blake Rasmussen>and walking through the set. Thank you everyone for watching and we will see you next week.</v>
+
+00:59:07.580 --> 00:59:17.060
+<v Adam Prosak>Hey friends, Becca Scott here, and if you're not watching the MPL weekly Saturday at noon, what are you doing? Just go to twitch.tv/magic, it's that easy.</v>

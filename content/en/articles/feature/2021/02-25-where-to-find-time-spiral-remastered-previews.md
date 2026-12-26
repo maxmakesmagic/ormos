@@ -113,7 +113,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Mashable](https://mashable.com/article/magic-gathering-time-spiral-remastered/)
 *   [Merchant](https://www.youtube.com/channel/UC3ZqFbpwxyp-sseip6nD9Iw)
 *   [NumotTheNummy](https://twitter.com/NumotTheNummy/status/1365081827283595264)
-*   [Weekly MTG](https://www.twitch.tv/videos/928363630)
+*   [Weekly MTG](https://www.twitch.tv/videos/928363630) · [Audio and transcript](/podcasts/72ad0ebed88c5202f476952002526745c068c74b1f33fd92b26e32b05f84dbd9)
 
 **February 26**
 
@@ -225,7 +225,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   *[The Command Zone](https://www.youtube.com/watch?v=sm6ySaTpBJc)*
 *   *[The Vorthos Cast](https://twitter.com/TheVorthosCast/status/1367490023663280138)*
 *   *[WanderingOnes\_](https://www.twitch.tv/videos/936516888)*
-*   *[Weekly MTG](https://www.twitch.tv/videos/937122398)*
+*   *[Weekly MTG](https://www.twitch.tv/videos/937122398)* · [Audio and transcript](/podcasts/46c54571971ab2178609eae8c33c5692b89df6fdfec64616a62e658d965efaa5)
 
 # *Don't Miss a Card*
 

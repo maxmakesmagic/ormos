@@ -86,7 +86,7 @@ Note: If you haven't picked up the previous one-time purchase 20-pack *Alchemy: 
 
 # Mythic Booster Packs Arrive This Week
 
-Also coming this week are the Mythic Booster packs discussed in the [*MTG Arena* economy article](/en/articles/mtg-arena/2022/03-17-on-the-mtg-arena-economy-in-2022) and during the [Weekly MTG broadcast](https://www.youtube.com/watch?v=x8ZM0HIlJUg). These packs will be available in the Store this Thursday, March 31:
+Also coming this week are the Mythic Booster packs discussed in the [*MTG Arena* economy article](/en/articles/mtg-arena/2022/03-17-on-the-mtg-arena-economy-in-2022) and during the [Weekly MTG broadcast](https://www.youtube.com/watch?v=x8ZM0HIlJUg) ([audio and transcript](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6)). These packs will be available in the Store this Thursday, March 31:
 
 *   1 Mythic Booster pack for 1,300 gold
 *   10 Mythic Booster packs for 2,600 gems

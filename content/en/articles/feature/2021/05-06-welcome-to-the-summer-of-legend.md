@@ -140,7 +140,7 @@ There's plenty of *Magic* leading the way in the Summer of Legend, starting with
 
 But there's so much more to share, too. Here's what's on the horizon:
 
-*   May 20: Weekly MTG reveals
+*   May 20: Weekly MTG reveals · [Audio and transcript](/podcasts/64fe62676fa1d6780880ee7971d4b69c68312dff55ce110cb20b72d9621c4d96)
 *   May 24: Previews begin
 *   June 2: Full Card Image Galleries
 *   June 3: Available on *Magic Online*

@@ -101,7 +101,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 
 *   [DailyMTG](https://web.archive.org/web/20210430165349/https://magic.wizards.com/en/articles/)
 *   [Making *Magic*](/en/articles/columns/undated/making-magic)
-*   [Weekly MTG](https://www.twitch.tv/magic)
+*   [Weekly MTG](https://www.twitch.tv/magic) · [Audio and transcript](/podcasts/2c3c85ad5a7e505e7a527ef3458cd84b97168324dad49bc3d72e53f794ca3a69)
 
 **April 8**
 
@@ -280,4 +280,4 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 
 **April 14**
 
-*   [Weekly MTG](https://www.twitch.tv/magic)
+*   [Weekly MTG](https://www.twitch.tv/magic) · [Audio and transcript](/podcasts/f358bcb76a623bc87ca0622a3ea3a8ea67b5074ae4aa96822eedebd459048359)

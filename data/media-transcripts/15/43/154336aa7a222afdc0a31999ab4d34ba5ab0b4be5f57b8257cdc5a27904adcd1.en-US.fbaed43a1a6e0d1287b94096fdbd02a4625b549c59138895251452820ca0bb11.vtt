@@ -1,0 +1,943 @@
+WEBVTT
+
+00:00:01.980 --> 00:00:16.060
+<v Blake Rasmussen>Hello and welcome to Weekly MTG, the news show that comes straight to you from Wizards of the Coast. I am your only host this week, Blake Rasmussen. Steve's out this week, but we've got more than enough personality to fill Steve shoes.</v>
+
+00:00:16.070 --> 00:00:17.890
+<v Mark Rosewater>This I'll be twice as loud as Steve.</v>
+
+00:00:18.740 --> 00:00:31.170
+<v Blake Rasmussen>He will definitely do that. Mark Rosewater is here and we're gonna spend the entire show just talking Throne of El Drain. Mark said he could talk forever about this. We're going to limit it to about an hour, but we're going,</v>
+
+00:00:31.420 --> 00:01:00.600
+<v Blake Rasmussen>we're going to go through, we've got a bunch of cards that Mark has stories about. We're going to share some stories. We're gonna answer your questions, so put them in chat. I'm going to be watching. And then that's it. That's the show and it's gonna be fun. We're gonna talk to you all about some of the design of the cards and that sort of deal. But first we're gonna do the news. Steve usually does this, but I'm gonna do it this week. And there's only one thing I want to talk about, and that is the launch of Arena and the pretty cool commercial that we put up today for Arena. So let's run that.</v>
+
+00:01:00.790 --> 00:01:01.420
+<v Mark Rosewater>Yes.</v>
+
+00:01:07.720 --> 00:01:08.310
+<v Trailer>I've got 5.</v>
+
+00:01:08.320 --> 00:01:12.130
+<v Trailer>Attackers. You got no blockers and you're dead.</v>
+
+00:01:13.930 --> 00:01:15.000
+<v Trailer>You need to train.</v>
+
+00:01:15.090 --> 00:01:17.320
+<v Trailer>I don't need to train. Maybe not,</v>
+
+00:01:18.860 --> 00:01:21.480
+<v Trailer>but you do need a training montage</v>
+
+00:01:23.000 --> 00:01:32.390
+<v Trailer>when in the arena. You have to be the arena. You must sharpen your skills. Here, eat this. That's a cauliflower. It's a superfood.</v>
+
+00:01:37.660 --> 00:01:40.240
+<v Trailer>All right, come on, put them. Keep those knees going.</v>
+
+00:01:41.660 --> 00:01:43.110
+<v Trailer>We have punched like a big bowl.</v>
+
+00:01:45.960 --> 00:01:49.980
+<v Trailer>Now that we've covered spells, let's talk about flying.</v>
+
+00:01:51.970 --> 00:01:53.230
+<v Trailer>I'm doing it right now.</v>
+
+00:01:58.280 --> 00:02:00.130
+<v Trailer>Rise and shine. It's magic.</v>
+
+00:02:00.140 --> 00:02:00.570
+<v Trailer>Time.</v>
+
+00:02:03.160 --> 00:02:03.730
+<v Trailer>Park</v>
+
+00:02:05.520 --> 00:02:06.610
+<v Trailer>and firearm.</v>
+
+00:02:14.130 --> 00:02:14.540
+<v Trailer>What?</v>
+
+00:02:18.400 --> 00:02:19.070
+<v Trailer>Done.</v>
+
+00:02:21.530 --> 00:02:23.500
+<v Trailer>Sofia, don't you quit on me.</v>
+
+00:02:27.320 --> 00:02:27.900
+<v Trailer>And.</v>
+
+00:02:33.880 --> 00:02:34.440
+<v Trailer>Let.</v>
+
+00:02:39.620 --> 00:02:40.070
+<v Trailer>Then.</v>
+
+00:02:48.940 --> 00:02:51.950
+<v Trailer>Welcome the Challenge, Challenge, challenge.</v>
+
+00:02:55.460 --> 00:02:56.490
+<v Trailer>Rise and shine.</v>
+
+00:02:57.250 --> 00:02:58.380
+<v Trailer>It's magic time,</v>
+
+00:03:00.950 --> 00:03:03.260
+<v Trailer>but that hill move those zombies.</v>
+
+00:03:04.450 --> 00:03:07.260
+<v Trailer>Fire, fire, fire.</v>
+
+00:03:12.990 --> 00:03:19.360
+<v Trailer>Thank you. Don't thank me, Sophia. The magic was inside you all along.</v>
+
+00:03:24.250 --> 00:03:25.460
+<v Trailer>What are you doing?</v>
+
+00:03:26.770 --> 00:03:27.570
+<v Trailer>Nothing.</v>
+
+00:03:30.120 --> 00:03:32.450
+<v Trailer>Whoa, nice combo.</v>
+
+00:03:32.560 --> 00:03:33.750
+<v Trailer>Have you been training</v>
+
+00:03:35.390 --> 00:03:35.860
+<v Trailer>a little?</v>
+
+00:03:39.130 --> 00:03:40.470
+<v Trailer>If you love a challenge,</v>
+
+00:03:41.140 --> 00:03:43.270
+<v Trailer>you love Magic the Gathering Arena.</v>
+
+00:03:44.660 --> 00:03:46.100
+<v Trailer>Welcome the challenge</v>
+
+00:03:47.260 --> 00:03:48.080
+<v Trailer>download free.</v>
+
+00:03:53.620 --> 00:03:53.960
+<v Mark Rosewater>About.</v>
+
+00:03:53.970 --> 00:04:00.060
+<v Blake Rasmussen>Something, yeah. So Mark was telling me while we were watching that, that you actually worked on the blackboard that's in.</v>
+
+00:04:00.070 --> 00:04:20.430
+<v Mark Rosewater>There, right? Yeah. So in the long version of this, he's teaching her, and there's a blackboard that has information on it. So they asked us. They asked a bunch of people, and we went down in the room. We spent like an hour or two hours, and we wrote stuff down. And then they took pictures of stuff and they put it together. But that blackboard is filled with all sorts of jokes.</v>
+
+00:04:20.580 --> 00:04:22.530
+<v Blake Rasmussen>Many of which give us an example of 1.</v>
+
+00:04:22.580 --> 00:04:23.460
+<v Mark Rosewater>Many of which are in my</v>
+
+00:04:23.540 --> 00:04:53.690
+<v Mark Rosewater>handwriting. I mean, there's the gruel saying that's done like it's a proof that it's done in proof form. OK. There's like Marlow's checklist of things that I have to do. Yeah, but whole bunch of that is written in my handwriting by the way. Cuz we would literally wrote on the board. They took pictures of it. So a lot of that's in my handwriting. The other thing was when we had done that, because it was a while ago, H was supposed to be handball and I was supposed to be ice hockey. But then people are getting confused between ice hockey being ice hockey, not hockey. So we changed it</v>
+
+00:04:53.760 --> 00:04:55.720
+<v Mark Rosewater>and now he has hockey and ice skating.</v>
+
+00:04:55.730 --> 00:04:56.990
+<v Blake Rasmussen>You're talking about the code words.</v>
+
+00:04:57.000 --> 00:05:06.810
+<v Mark Rosewater>The code words, I put some advanced code words on the board because the audience didn't know them yet. But anyway, so if you like Easter eggs, there's a whole bunch of Easter eggs in that thing.</v>
+
+00:05:06.820 --> 00:05:08.220
+<v Blake Rasmussen>Yeah, just go back and pause it.</v>
+
+00:05:08.230 --> 00:05:13.670
+<v Mark Rosewater>And especially the blackboard. There's probably 100 jokes on that blackboard.</v>
+
+00:05:13.680 --> 00:05:24.900
+<v Blake Rasmussen>So I'm gonna have to check that out, or I'll probably just check out the Reddit thread where I'm sure somebody's already done that work. But we want to spend this show talking about Throne of Eldraine, which is also out</v>
+
+00:05:24.970 --> 00:05:49.070
+<v Blake Rasmussen>today on Reconnect and Magic the Gathering online. And you can play it. You can play sealed, you can draft on Magic Online, you can play Standard. There's the Play anything in Standard event, which I've already started testing some decks in, which is pretty fun. So we're going to go through a bunch of cards, and let's start with one of the more interesting cards in the set. Bartered. Cow Bartered.</v>
+
+00:05:49.080 --> 00:05:55.160
+<v Mark Rosewater>Cow OK. So one of the things that we wanted to do was like early, early on when we were</v>
+
+00:05:55.370 --> 00:06:25.350
+<v Mark Rosewater>designing, what I realized was what made Throne of Eldraine different from something like Introd was when you actually kind of analyze fairy tales, but you quickly realize is there's a lot of components to fairy tales, many of which overlap, OK. And that one of the funds of one of the fun parts of doing this was that you had the opportunity, if we made a lot of open-ended cards, we allowed you to do one of two things. Either you could recreate the fairy tale where like I put you in Charmed Sleep and then I used True Love's kiss to wake you up.</v>
+
+00:06:25.420 --> 00:06:54.380
+<v Mark Rosewater>Yeah, where you feel like I've relived the fairy tale. Or probably the more fun thing is where you mix and match the fairy tale components and that you get. Ohh Well, yeah, instead of Cinderella taking the enchanted carriage, I put Jax cow in it. Yeah, and that's sort of fun. So barter cow started as a red card. Okay, started as completely different card. It was a red card that said when this enters the battlefield, give it to your opponent and they need to give you a non land permanent that they have. OK, so it forces you to trade the.</v>
+
+00:06:54.390 --> 00:06:55.460
+<v Blake Rasmussen>Created the cow.</v>
+
+00:06:55.700 --> 00:07:25.650
+<v Mark Rosewater>And so the idea was you didn't get to pick what they gave you. Yeah. So no one saying it'd be a great trade, but it'd be something. And maybe if you can manipulate things, maybe it can be a really good trade. And I also made a card that's an artifact called Magic Beans that was in the set for a while. And so the dream was that your opponent had magic beans and you traded. So that could happen. Or I trade my cow for Pinocchio or something. So. But yeah, so originally it was a red card. It exchanged things once they made food.</v>
+
+00:07:25.780 --> 00:07:41.150
+<v Mark Rosewater>They thought they liked the idea of having the cow that my version of it went away. But then they decided to tie into food. So the idea now is ohh it's a cow and you can get food from the cow because it's a cow. Now people asking why isn't it a food ox?</v>
+
+00:07:42.250 --> 00:07:55.560
+<v Mark Rosewater>Because for example, yeah, Gingerbrute is a food Gollum. Yes. And the answer is food is a artifact subtype. So the cow is not an artifact. So it can't have an artifact subtype, Yes. Now there's like robo cow then it could be food ox.</v>
+
+00:07:55.570 --> 00:07:58.340
+<v Blake Rasmussen>But not a lot of people asking about that as you the creature type.</v>
+
+00:07:58.350 --> 00:08:07.100
+<v Mark Rosewater>Is it is not what confuses people because it's on Gingerbrute, right? Oh, look, it's on Gingerbread. But that doesn't make that doesn't make it a creature type. It's an artifact creature, so.</v>
+
+00:08:07.110 --> 00:08:08.400
+<v Blake Rasmussen>Changelings are not also.</v>
+
+00:08:08.410 --> 00:08:10.650
+<v Mark Rosewater>Correct changes are not food. OK.</v>
+
+00:08:11.350 --> 00:08:12.640
+<v Blake Rasmussen>Yet. Yet.</v>
+
+00:08:14.300 --> 00:08:16.610
+<v Blake Rasmussen>So we're just gonna we're gonna take these in alphabetical.</v>
+
+00:08:16.620 --> 00:08:19.510
+<v Mark Rosewater>Order. Although I have to write down artifact change thing, it's a new thing.</v>
+
+00:08:19.680 --> 00:08:20.430
+<v Blake Rasmussen>Artifact.</v>
+
+00:08:20.440 --> 00:08:21.950
+<v Mark Rosewater>Yeah, it's all artifact types.</v>
+
+00:08:22.020 --> 00:08:22.550
+<v Blake Rasmussen>OK.</v>
+
+00:08:22.960 --> 00:08:25.410
+<v Mark Rosewater>I'll write that down OK next.</v>
+
+00:08:25.620 --> 00:08:27.990
+<v Blake Rasmussen>Charmed Sleep. You're just mentioned Charmed.</v>
+
+00:08:28.000 --> 00:08:43.350
+<v Mark Rosewater>Sleep So yeah, one of the things that happens when you do a top down set is you make new cards. But sometimes what you do is you say does exist that does this. And so we knew we wanted to do in Sleeping Beauty,</v>
+
+00:08:43.480 --> 00:09:09.040
+<v Mark Rosewater>the most famous, but Snow White also, there's the idea of putting someone in a deep sleep. Yeah. Is I'll reoccurring fairy tale things. Yeah. So we knew we wanted to do that. And claustrophobia did exactly what we wanted. It's like you locked down the creature. It doesn't untap until something comes along to affect it in. Otherwise it's tapped. And sleeping being tapped made a lot of sense. And so like, the only problem is it has the wrong name. So give it a right name and there you go. So charmed sleep.</v>
+
+00:09:11.060 --> 00:09:14.150
+<v Blake Rasmussen>And also just happens to be one of the better blue Commons in the set.</v>
+
+00:09:14.220 --> 00:09:16.920
+<v Mark Rosewater>Well, I mean unlimited. It's claustrophobic. Good Limited.</v>
+
+00:09:16.930 --> 00:09:17.550
+<v Blake Rasmussen>Yeah, it is.</v>
+
+00:09:18.390 --> 00:09:21.100
+<v Blake Rasmussen>Uh, charming Prince. Let's talk about that one.</v>
+
+00:09:21.110 --> 00:09:32.020
+<v Mark Rosewater>Ohh charming Prince. So this was my SO very very early on I came up the idea of taking Prince Charming and making it into a Prince. That literally was a charm.</v>
+
+00:09:32.030 --> 00:09:34.020
+<v Blake Rasmussen>That has, yeah, that has options.</v>
+
+00:09:34.030 --> 00:09:48.170
+<v Mark Rosewater>That has options, right? Because for those that don't know, back in marriage many years ago, we made the very first charms. The idea was they were effect so small that you couldn't do one on a card. But by putting three options, it was enough to make a card out of. And then over the years we've made 2</v>
+
+00:09:48.330 --> 00:10:17.330
+<v Mark Rosewater>or charms, recovered charms, we've just made lots and lots of charms. So the idea of making a Prince that itself was a charm and then calling them charming Prince I, the lever of puns couldn't pass that by, of course. And so the original version of it, he gave you life, He could destroy enchantment and you could put plus 1 + 1 counter on 2 creatures, I think up to two creatures. OK, so the idea was, look, if you're asleep, if charm sleeps on you, he could come and wake you up because it's charming.</v>
+
+00:10:18.340 --> 00:10:49.440
+<v Mark Rosewater>He could marry you and then both you both get plus one plus Connor, you're happier or hey, you look happier after That's life gain life being happy. We've done a lot. And so the idea was he does the things you expect and cuz the character of a charming Prince that's all over fairy tales, you know, I'm saying it's becoming a running joke of they're not all like it's called Prince Charming, but the idea of the dashing Prince is something you see all over. And so we love that. I love the card. It was a thing of beauty is chef kiss. It was wonderful. And then Guilds of Ravnica makes Knight of Autumn,</v>
+
+00:10:49.880 --> 00:11:03.830
+<v Mark Rosewater>and Knight of Autumn was basically the card I made in white, in white, green. And so I was like, ah, so I tried to change it, but it'd been carefully crafted by play design. They had made it during set design and it was</v>
+
+00:11:04.450 --> 00:11:34.400
+<v Mark Rosewater>it was so close to being done that they couldn't change it. Yeah. So we went back, said OK, so it had to be charming Prince. It had of a charm on it. And so I basically said a set design is OK, here's the important thing is it's gotta wake up the sleeping Princess. And if you can convey happily ever after, that's awesome. And keep the charm, keep the charm coming. So what happened is they were able to keep the life on. I think we had four life went down three life. And so they ended up doing the flickering to wake it up from charming sleep. So that's something we can do. And then</v>
+
+00:11:34.650 --> 00:11:39.030
+<v Mark Rosewater>I'm not sure why they put this guy on it. Just like he knows stuff. I I'm not sure.</v>
+
+00:11:39.170 --> 00:11:41.740
+<v Blake Rasmussen>It's, it's a pretty, I mean, it gives you, it gives you a lot of.</v>
+
+00:11:41.750 --> 00:12:04.540
+<v Mark Rosewater>Options, right and the whole point of the card was we wanted something that really gave you a lot of flexibility Why does he show up in all the fairy tales? He's very flexible. You could use them. So then what happened was we made the card and then when it went to naming, they changed it from Charming Prince to I think it was Royal Charmer, OK, Because at the time, like not everybody's</v>
+
+00:12:04.650 --> 00:12:17.560
+<v Mark Rosewater>plans and he doesn't qualify being friends and whatever reason, they changed it. So I went to Jenna, who did the names, and I go, please, Jenna, this is the most perfect name. You have to change it back. And she took pity on me and she changed it back.</v>
+
+00:12:18.060 --> 00:12:18.460
+<v Blake Rasmussen>That was.</v>
+
+00:12:18.470 --> 00:12:20.830
+<v Mark Rosewater>Nice. The name is just too good, so.</v>
+
+00:12:20.840 --> 00:12:32.610
+<v Blake Rasmussen>It is too good and I will say we gave this card to read Duke to preview. That was on purpose. We specifically picked this He's reduced Charming guy himself and a Prince of a man.</v>
+
+00:12:32.680 --> 00:12:33.530
+<v Mark Rosewater>And it is a very good.</v>
+
+00:12:33.540 --> 00:12:34.510
+<v Blake Rasmussen>Card it is a very good</v>
+
+00:12:34.660 --> 00:12:37.460
+<v Blake Rasmussen>or we've already seen people talking about it in modern.</v>
+
+00:12:37.470 --> 00:12:44.600
+<v Mark Rosewater>And here's another little trick. Yeah. So we know in the SAT that Javier, the world champion, what Cartesian he's on.</v>
+
+00:12:44.610 --> 00:12:46.240
+<v Blake Rasmussen>He's on fervent champion.</v>
+
+00:12:46.250 --> 00:12:49.300
+<v Mark Rosewater>Fervent champion. For a while he was on Charming Prince,</v>
+
+00:12:50.590 --> 00:13:04.150
+<v Mark Rosewater>and in fact, I believe there's an art that we have in that is Charming Prince with his face on it. But for some reason they ended up changing it. But for a little bit of time, Javier was going to be the Charming Prince. So interesting little trivia.</v>
+
+00:13:04.160 --> 00:13:06.660
+<v Blake Rasmussen>Interesting. Next up,</v>
+
+00:13:07.340 --> 00:13:18.280
+<v Blake Rasmussen>Flaxen Intruder. So we used this art a lot early on the set because it's very you, you see it right away. This is Goldilocks, et cetera. Yeah.</v>
+
+00:13:18.320 --> 00:13:37.310
+<v Mark Rosewater>It's Goldilocks. She's flexible. One of the things that So here was the challenge of doing Goldilocks is we early on, we talked with the creative team about drawing a line. Yeah. Like what was inbounds, what was out of bounds? And so one of the things, so early on, we made a car called Puss in Boots, which was a cat carrying a sword and a hat. And</v>
+
+00:13:37.430 --> 00:14:07.390
+<v Mark Rosewater>and then they said, you know what? We don't want talking animals. Like, we don't mind having animals. They can be a little smarter than normal. They can have agency. Yeah. Meaning like if you told the duck to fetch you a key, it could fetch you the key. Yeah. But we didn't want, they didn't want sort of animals talking or dressing up and acting like humans. Sure. And so we wanted to tell stuff like the Goldilocks. Yep. So how do you do that? So one of the things was, OK, well, we could just. We had a card very early on. So what</v>
+
+00:14:07.460 --> 00:14:37.400
+<v Mark Rosewater>now it's called Welcome home. In the very, very early design, we had a card called three Bears. The Jess, I think it was 4G4 green, green instead of 5 was an adventure. And it just makes 3 bears. And it's like, okay, straightforward and like no one's saying they're talking bears. They're just three bears. But three bears mean something and you get some, it connects and you go, OK, there's three bears. I got it. And then originally we had Goldilocks was just, I think we had her in red and she just destroyed things. He thought it was funny that what do you know about Google Docs? She destroys stuff,</v>
+
+00:14:37.480 --> 00:15:00.690
+<v Mark Rosewater>you guys, but then we were trying to do a creative on her. One of the things we wanted to do is put our own stamp on characters. And so I'm not sure who came up the idea of making her a bear hunter. But the thing I love about the status, we can take tropes, you know, but spin them in ways that make some sort of magic zone. Because in no version of glass I've seen was she a bear hunter. So that magic magic standpoint going live.</v>
+
+00:15:01.040 --> 00:15:07.740
+<v Blake Rasmussen>Now, you mentioned something in there that the three bears, which is now welcome home, was originally just a sorcerer.</v>
+
+00:15:07.850 --> 00:15:13.910
+<v Blake Rasmussen>Sorry. When we're adventures in the set to begin with? Did they come in later? How did that end?</v>
+
+00:15:13.920 --> 00:15:37.680
+<v Mark Rosewater>So what happened was we hand it off in vision design. Adventures were not yet in the set. OK, most of the other parts of the set, most of the other themes in the set were there, but that's the one big thing that got done. Well, food did not yet exist. Food, food tokens and adventures got made turn set design. We had, I'll talk about it, but we have a precursor to food. So the idea was</v>
+
+00:15:37.930 --> 00:16:08.120
+<v Mark Rosewater>when we made the set with all these things that sort of dictated how you would build your deck, there were a lot of like, oh, I wanna, I wanna put these cards together on my deck. Yeah, but we didn't have a lot of in game decision making. So when we hand it over, we said one of the things about vision is we do as much work as we can in the time we've allotted and then we hand over to set design. Sometimes in most of the time we'll have most of the mechanics done, but sometimes like we kind of know there's a whole and what we'll do is say here's what we need, but you need to finish filling the hole. We haven't got to it yet. And so we said</v>
+
+00:16:08.190 --> 00:16:39.190
+<v Mark Rosewater>is we want something that cares about the battlefield in some way and something that allows us to make sort of flavorful, fun cards. Yeah, they tried a bunch of different things. I know Mark Gottlieb wrote a whole article about the evolution. If you wanna read it. It's on our website. He talks about sort of the beginning of adventure. There was another mechanic, by the way. We did for a while, which, what do we call it? We called it quests, where the way it worked is you had a card and there were three different things you had to do on it. And if you would mark when you did them and once all of them were done, then you could trade it in for an effect.</v>
+
+00:16:39.280 --> 00:17:11.430
+<v Mark Rosewater>And then at one point you could trade them in for a token that was kind of its own card. Like the five legendary equipment were originally this. OK. Like, you couldn't just get Ember Cleave. You had to earn Embercleave by going on a quest to get Embercleave. Yeah. And we were not sure whether we want to do adventures or do quests. We went back and forth, and for a while we do adventures and quests. And in the end, they were kind of too close in space. So we ended up adventures worked a little bit better. So we stuck with adventures. I will point out that adventurers can go on any permanent. We chose to only put them on creatures from a flavor standpoint,</v>
+
+00:17:11.530 --> 00:17:41.510
+<v Mark Rosewater>but for future adventuring you could you could put it on another permanent. It works. And then once they started putting that together, they realized that whenever you have two cards on a card, it lets you kind of tell a story. And so originally they were gonna just do the adventures for the Knights. It's gonna be Arthurian thing. But they kept realizing how many fun fairy tale stuff they could do. And then the fairy tales kind of took it over just because there's a lot of fun stuff you can do. And so we ended up there. What they did is they took, we have Goldilocks that destroys things.</v>
+
+00:17:41.610 --> 00:17:50.060
+<v Mark Rosewater>We have make a bear and they're like, oh, well, the destroy artifacts could be green. Yeah, OK, OK, we'll make that green. And then they sort of married them together.</v>
+
+00:17:50.070 --> 00:17:59.200
+<v Blake Rasmussen>OK, so now you mentioned something there about the quest that triggered something in my head. So the card Happily Ever after kind of reads like a quest you have to have.</v>
+
+00:17:59.490 --> 00:18:11.540
+<v Mark Rosewater>I think it was originally a quest. OK, yes. OK. So, yeah, there's a point in time where one the quest was happily ever after was a quest, OK, and you had to earn your happily ever after card still sort of</v>
+
+00:18:11.610 --> 00:18:36.680
+<v Mark Rosewater>with that. Yeah, Yeah, we liked it. So when we switch it over, we just sort of tweaked it into a more normal card. But I mean, that card right now cares about end states rather than the way the quest work is do a thing, you've done it, check it off where this is now. All of these need to be true at the same time thresholds, right? So it's a little bit different than how quests work. But yes. However, after at one point was a quest. Yeah, another thing happened after since this Cartier. Yeah,</v>
+
+00:18:37.380 --> 00:18:40.590
+<v Mark Rosewater>I made a little tiny things that blow out of proportion I make a little tiny comment about.</v>
+
+00:18:40.600 --> 00:18:41.710
+<v Blake Rasmussen>Something never happened.</v>
+
+00:18:41.720 --> 00:19:07.290
+<v Mark Rosewater>Then people like build into this giant thing. One of the things that happened on this card is we have what we call the Council of Colors, where we talk through what's appropriate for different colors. And one of the things that we've been working on is Commander, both the colors white and red. The colors were created for two color combat 20 life. And so there's some things that are a little wonky when you get into Commander. You have 40 license multiplayer and stuff.</v>
+
+00:19:07.370 --> 00:19:37.960
+<v Mark Rosewater>So we've been looking to sort of expand a little bit red and white and find more things that red and white can do that we think maybe you'd want to do on Commander. Yeah. So Eric, when he was working on this car Flower wanted to do, he needed to do some effect for everybody when it came out. And so giving everybody life, we can do that. He wanted to give everybody a card. And that's not something normally white does. So he came to the Council of Colors and the idea we explored is maybe universal drawing could be something we give to white white. One of whites weaknesses is it has trouble getting the answers</v>
+
+00:19:38.030 --> 00:20:08.230
+<v Mark Rosewater>needs it has it has all the answers, but it doesn't always have access to all the answers. And so white is very inflexible in the sense that if white knows what's coming, it has the answer, but it doesn't know. It doesn't have the flexibility. And so we've got to be careful with white card drawing. Yeah. But if everybody draws a card, yeah, you're drawing more answers, but your opponents are drawing more threats, right. And so this is something new we're experimenting with. I will say it's very tiny in this card. This card is the five car card, essentially. So yeah, this is not something the average white players gonna play. This is for a very specific.</v>
+
+00:20:08.300 --> 00:20:22.460
+<v Mark Rosewater>Back my point was we're experimenting with something that if we like it, we could put our more cards and something that might become something that white has more access to. OK, but I think people misread my work. Experiment with a tiny little thing into There's a major thing we're doing that's gonna.</v>
+
+00:20:22.470 --> 00:20:28.220
+<v Blake Rasmussen>Change everything. One of the comments is you promise us an earth shaking, game changing effect on this card.</v>
+
+00:20:28.230 --> 00:20:29.020
+<v Mark Rosewater>That is not what I.</v>
+
+00:20:29.030 --> 00:20:29.910
+<v Blake Rasmussen>Promised OK.</v>
+
+00:20:31.660 --> 00:20:33.030
+<v Mark Rosewater>It's like telephone I.</v>
+
+00:20:33.070 --> 00:20:38.280
+<v Blake Rasmussen>Think it happens and that's like 10% of my job is what did Mark say today? Yes.</v>
+
+00:20:39.930 --> 00:20:41.880
+<v Blake Rasmussen>Next up, Gingerbread.</v>
+
+00:20:42.030 --> 00:20:49.380
+<v Mark Rosewater>Ohh, Gingerbrute. OK, so Gingerbrute was designed. So Peter Lee was my strong second on the stack, and he designed Gingerbrute.</v>
+
+00:20:50.830 --> 00:21:13.380
+<v Mark Rosewater>I mean, in the exploratory design, first week of Vision. I mean, really, really early. So the original Gingerbrute, I think was a red artifact creature that had haste. And it said ginger root can't be blocked except by critical taste. Yeah. So it wasn't activated at the time. If just I'm ginger, man. Can't catch me. Catch me on the German. Chase me. Chase me as fast as you can. You can't catch me in the ginger.</v>
+
+00:21:13.390 --> 00:21:14.840
+<v Blake Rasmussen>Somewhere in the things we said, we got.</v>
+
+00:21:14.850 --> 00:21:20.850
+<v Mark Rosewater>There. Yeah. So anyway, we made this card very early on, and like, we made Puss in Boots very early on.</v>
+
+00:21:20.920 --> 00:21:38.920
+<v Mark Rosewater>And the creative team was like Puss in Boots, No. And they're like Gingerbread Man maybe. Yeah. And we talked for a long time that that was the line that was kind of like, like we didn't know what side of the line the Gingerbread Man was gonna be on, but that was gonna be the line. And we really like Gingerbread Man. And so</v>
+
+00:21:39.930 --> 00:22:09.760
+<v Mark Rosewater>the one point he went from being a red artifact creature, then at one point we had a mechanic where we had two alternate costs. So if some point he was like one hour or three where you can send either red manage cheaper or you can spend generic manner and he was not as a little more expensive. Yeah. And then when the alternate cost went out of the SAT, he ended up becoming artifact creature, artifact creature. Then at the end of vision, we changed his ability to be activated just because it's a little bit too good. Not a lot of creatures have haste.</v>
+
+00:22:09.970 --> 00:22:23.370
+<v Mark Rosewater>The thing I do like about this is it makes haste work a little bit differently. Normally you don't care if after the first turn it doesn't matter that you hate, other than someone stealing the creature. Yeah, but now he's attacking do have a creature with haste and maybe.</v>
+
+00:22:23.380 --> 00:22:24.740
+<v Blake Rasmussen>Taste becomes a defensive.</v>
+
+00:22:24.750 --> 00:22:36.280
+<v Mark Rosewater>Right. Haste matters, which is kind of cool. I like that about this card. Then when they made food tokens later on set design, somebody said, hey wait a minute, the Gingerbrute he's.</v>
+
+00:22:36.290 --> 00:22:36.870
+<v Blake Rasmussen>Food.</v>
+
+00:22:36.880 --> 00:22:40.860
+<v Mark Rosewater>Yeah. And so they realized is because he is an artifact,</v>
+
+00:22:41.020 --> 00:23:10.870
+<v Mark Rosewater>he's allowed to have an artifact subtype. So they could make him a food Gollum and then they put on the two sacrifice to gain 3 life. So they put the food ability on him. And so anyway, it's a thing of beauty is probably my favorite card in the set. It just from the one of the things that the person who's in charge of design, I wanna make sure that we're making cards that we can't make every sat look, there's certain cards that we can put anywhere. But when I make a card that can only go on the set I'm making, well, that's great because I'm not using that anywhere else. And this is a perfect example.</v>
+
+00:23:10.980 --> 00:23:19.200
+<v Mark Rosewater>You can't just put gingerbread anywhere. Yeah, like, it makes sense here. But most others actually like what? What? But here it makes sense. So anyway, I like Gingerbread.</v>
+
+00:23:19.210 --> 00:23:24.940
+<v Blake Rasmussen>A lot now, could we talked about that haltering, could we use that in the future again or something?</v>
+
+00:23:24.950 --> 00:23:26.460
+<v Mark Rosewater>Like it we could. We could</v>
+
+00:23:27.970 --> 00:23:47.830
+<v Mark Rosewater>here to see how people think about it. I mean it is it is a tool that we have access to that and not just haste. The same technology of something is true. If you have a certain quality, we can do that. The one other thing that I forgot is a great story is the 1st art that got turned in. He had eyes,</v>
+
+00:23:49.130 --> 00:23:52.180
+<v Mark Rosewater>you know, this is not this person. Got it. Yeah. And we went back to the artists.</v>
+
+00:23:52.190 --> 00:23:53.220
+<v Blake Rasmussen>But they tried to imagine.</v>
+
+00:23:53.230 --> 00:24:05.960
+<v Mark Rosewater>It was he had eyes. He looked freaky. And we went back to the artist and said, OK, instead of eyes, can you like just push? Imagine you push your thumbs, you make indents for eyes. But anyway, it was a very freaky looking.</v>
+
+00:24:06.310 --> 00:24:07.200
+<v Blake Rasmussen>Have to go look that up.</v>
+
+00:24:07.210 --> 00:24:09.280
+<v Mark Rosewater>After it's in Drake, yeah.</v>
+
+00:24:10.150 --> 00:24:14.700
+<v Blake Rasmussen>Next up, still going in alphabetical order, let's talk about Glass Casket.</v>
+
+00:24:15.130 --> 00:24:19.580
+<v Mark Rosewater>Glass casket. OK, so one of the people asked me is</v>
+
+00:24:19.720 --> 00:24:49.740
+<v Mark Rosewater>are there any deep cuts here? Like, you know, 100 handed one we did in Theros, for example, where if you really know Greek mythology, you might know it, but if you don't. And one of the things we found in general was we didn't need to go to the deep cuts because there were so many not deep cuts that people knew that. Fairy tales. What we learned is fairy tales, both people know them very well. That the stat I used when I was selling the SAT is an American. When they die. On average, we've seen 10 different movies with the plot.</v>
+
+00:24:49.820 --> 00:24:55.570
+<v Mark Rosewater>Cinderella, OK. That's how ingrained the story is. Like you, you've just seen the story in so many different times.</v>
+
+00:24:57.650 --> 00:25:27.350
+<v Mark Rosewater>But one of the things I learned when we're studying is one of the things that would happen in pop culture, Disney did this a lot is they would borrow from other stories. So for example, there is a Grimms fairy tale called The Glass Casket. Now, it is not the story anybody knows. It's about a tailor and he goes and rescues some woman. I'm not sure if she's a Princess or something, but she's not even asleep. She's just trapped somehow into glass casket and he frees her like she's trapped in a mountain and a glass gasket. But Walt Disney,</v>
+
+00:25:27.460 --> 00:25:37.450
+<v Mark Rosewater>he was making Snow White, liked the imagery of the of the glass casket, so he just borrowed it and he used it in Snow White. So now when people see Glass Casket, they go. It's a Snow White thing.</v>
+
+00:25:37.460 --> 00:25:38.150
+<v Blake Rasmussen>And that's not where.</v>
+
+00:25:38.160 --> 00:25:56.690
+<v Mark Rosewater>It came, but it's not actually where it came from. It's its own story. Yeah. So when we were making Glass Casket, once again, this was one of the colored artifacts that for a while was either or. Sure, but we knew we wanted to make. He knew there was gonna be a lot of artifacts in the set. And because of a lot of issues we've had with making artifact sets,</v>
+
+00:25:57.550 --> 00:26:27.280
+<v Mark Rosewater>Kaladesh being the most recent, we've decided that we just have to make more colored artifacts that just the path we have to do to be able to make something that we can balance. Yeah. And this that we knew we wanted a lot of artifacts. It's like there's a lot of things in fairy tales. And so the glass casket made a lot of sense. We looked at the mechanics of it. We said, well, what happens when you put the glass casket? Well, until someone frees you, you can't do anything. So we said let's make it like an Oblivion ring. And so we took it and we put it in the SAT. And the idea is,</v>
+
+00:26:27.450 --> 00:26:49.050
+<v Mark Rosewater>OK, you use it, the thing goes away, and then someone breaks them out of it. Well, then they come back. Yeah. Originally it got any creature, and they later, for balance purposes, made it mana cost 3 or less. So the idea is, well, it's a smaller coffee. They gotta fit in the coffin. And the other thing that's really interesting is when I, this is my social media preview, when I preview this card, I got a lot of people sort of like, what's going on? This is an enchantment.</v>
+
+00:26:49.060 --> 00:26:55.340
+<v Blake Rasmussen>Effect, that was gonna be my next question. There was a lot of talk about that. Typically we've seen these kind of things on enchantments. So how did you guys draw?</v>
+
+00:26:55.350 --> 00:26:58.170
+<v Mark Rosewater>That line? Well, here's the idea. There's no</v>
+
+00:26:58.560 --> 00:27:28.310
+<v Mark Rosewater>any ability that a color can do any card type of that color can do sure. So for example, let's say white has flickering. Yeah well, you can flicker an instant. You can flicker on a sorcery, you can flicker on a planes Walker, you can click on a creature, you can flicker on Chapman, you can click on artifact. It's a white card. So the idea is there's no such thing as the Oblivion ring ability is an enchantment thing for starters. Banisher priest does it on creatures all the time. So it's not even unique to enchantments. It also is done on creatures. So when people are like,</v>
+
+00:27:28.530 --> 00:27:58.970
+<v Mark Rosewater>you can't make an artifact now red can blow it up. Well, when it's a creature and red can blow it up, you know? And so the idea is my job and my the team of people magic, our job is, look, we're gonna make the same effect again and again and again and again. That's kind of magic. But we wanna change it up. We wanna do things that are a little different than last time. Maybe you have an artifact deck where the fact that this effects on an artifact rather than enchantment or a creature means something. And look, we've made this as an enchantment many, many times. We made as a creature many, many times. Hey. And by the way, this is not in the first time</v>
+
+00:27:59.050 --> 00:28:22.540
+<v Mark Rosewater>and as an artifact, artifact is done before, it's cheaper than normal. And that's when the advantages of doing colored artifacts is This was an artifact that wasn't color. It was colorless. It would cost four or five, but it gets me white. So now we get a cost it like a white card. And so it lets us make something brand new that's flavorful and just brings something new to white in a way that is kind of cool. White now has artifacts. They get to do this in addition.</v>
+
+00:28:22.910 --> 00:28:26.110
+<v Blake Rasmussen>So how do you guys think about the difference between artifacts and enchantments?</v>
+
+00:28:26.330 --> 00:28:29.130
+<v Mark Rosewater>Well, OK, so one of the hidden secrets behind the scenes,</v>
+
+00:28:29.200 --> 00:28:59.230
+<v Mark Rosewater>because they've never been that far apart. They they've never been. I mean, if you go back to Alpha, I think there are 1512 to 15 continuous artifacts in Alpha. So the idea of I sit there and I do something. Artifacts have done that. Now there's some subtle differences. Artifacts tap enchantments can be auras, artifacts can be equipment or vehicles. I mean, there's a little bit of difference to what they can do from some subtypes, but generally speaking, there's not there's not a lot of separation. And I understand that</v>
+
+00:28:59.300 --> 00:29:29.000
+<v Mark Rosewater>now that we're making colored artifacts now, we've been doing this for 10 years. It's not a brand new thing, right? The very first color artifact appeared in Future Sight. We then did them in New Phyrexia. We did them in Pharaohs, we did them in Kaladesh. I mean, we've done them where they made sense. We're just upping the amount of time we do them. But yes, it mechanically speaking, we've moved them a little closer together than they were cuz the manna was one of the big differences. But we need to do it. It's for the good of the game. I mean I do think</v>
+
+00:29:29.320 --> 00:29:33.390
+<v Mark Rosewater>at first blush it will seem a little odd, but I 2-3 years from now who's gonna blink?</v>
+
+00:29:33.440 --> 00:29:59.390
+<v Blake Rasmussen>Well, and The thing is we've we've we've done this a lot of times in the past. Straight comes to mind is winter Ormond, rising waters. These are two, if you're old like me, you know what these cards are. Rising waters was from masks. Winter orb was from the very start of the game and they literally do the exact same thing. One's an artifact, ones an enchantment for a little while. I guess Winter Orb was a little different because you can turn it off by tapping it, but that's not a rule anymore.</v>
+
+00:30:00.070 --> 00:30:01.680
+<v Blake Rasmussen>But yeah, we've been doing that for a while.</v>
+
+00:30:01.690 --> 00:30:29.620
+<v Mark Rosewater>So yeah, so like I said, I mean, we are trying our job is to make magic as healthy as it can be, to make the game last as long as possible. I mean, what that means for enchantments and artifacts is there's really two differences now between them. One is they interact differently. Different things destroy them, different things positively interact with them. And there's a big flavor difference. And the one thing I think you'll see is we're really going toe the line on enchantments aren't physical things. Maybe there are things made of magic. Maybe. But even then,</v>
+
+00:30:29.710 --> 00:30:59.650
+<v Mark Rosewater>if, like, people asked about food, why is food and artifact enchantment, Why could it be an enchantment counter? Like, why is it an artifact counter? Yeah. And the reason is it's tangible. It's a thing. You can make it or you can go in the forest and pick it. Yeah. It's a physical thing. And enchantments are like, you have to use magic to make it. It is not something in which or it's a magical spell of some kind. It's not just a physical thing. And so you're going to see a little more. We've tried to make this separation over time. I think the fact that we're pushing in this space just makes us a little more careful</v>
+
+00:30:59.730 --> 00:31:01.740
+<v Mark Rosewater>about that, especially on colored artifacts.</v>
+
+00:31:01.750 --> 00:31:18.230
+<v Blake Rasmussen>Yeah, makes sense. Yeah. So I just wanna throw out there, we're about halfway through the list of cars. We plan to talk to you, so make sure if you have questions for Mark, put them in chat. And what do you want to know? We will make sure to get to them before the end of the show. But Next up, you wanted to talk about Joust.</v>
+
+00:31:18.360 --> 00:31:29.850
+<v Mark Rosewater>Joust OK, so one of the things that we do when we make a set, like I talked about with Charmed Sleep, is we look for things that are already there. Yeah. So we made a list of things.</v>
+
+00:31:30.270 --> 00:31:59.540
+<v Mark Rosewater>Not only did we do fairy tale things, we also did our 3IN things. I I really, really in the fairy tale part I've been trying to do forever. So you hear me talk about it. I tend to get more excited about the fairy tale part and talk more about it. But a good chunk of the set, in fact, more than half the set was the Arthurian part. Yeah, we made a lot of lot of top down stuff. There's only so much top down stuff we could do. And if you heard my metaphor that if the set was a cake that the fairy tales, the icing, it's sexy, it's bright and maybe makes you</v>
+
+00:31:59.940 --> 00:32:30.110
+<v Mark Rosewater>it's fun to look at. But the the main part of the cake, the main part of the world building was that the Arthurian side, right as Cynthia was the art director likes to say she wasn't gonna make a race of Cinderella's. But we built the courts, the courts. We took the color pie. We always like to get the color pie and show the world through some element of the color pie. We did that with the courts. So the idea is each court whites about loyalty and blue is about knowledge and black is about persistence and reads about courage and greens about strength, that each one sort of had a different virtue that looked for. So</v>
+
+00:32:30.180 --> 00:33:00.130
+<v Mark Rosewater>it's nights caring about a certain different thing and we were able to build them differently and each core got its own sort of take on it. So anyway, one of the things we did early on was we wrote down all the tropes from our Thorian legend and not just specific tropes like Excalibur, but night tropes and stuff. So one thing we wrote down is jousting. So like, that's easy. That's a slam dunk. We have a mechanic in the game called fight that is perfect. We'll just so we just took a green card. We said, OK, it's a fight spell. Oh, we want some night tribal. We'll just,</v>
+
+00:33:00.200 --> 00:33:30.600
+<v Mark Rosewater>you're a little better if you have a night. And so we made this little like our giant growth will be our fight card, our prey upon in this set will just be joust and it'll be this green card and everything's good. And then the creative team came back and said, OK, one small problem. The green court isn't where the jousting happens. The red cord, the records, the fun core. They're the ones that have all the feasts and they play all the games and they're all about courage and they like fighting each other. And so they're like, well, the costings in the red cord and we're like, OK, OK, well, luckily, luckily</v>
+
+00:33:30.700 --> 00:33:51.190
+<v Mark Rosewater>fighting a secondary in red, right? So we move this to red. Red doesn't always get a fight card. Green always like green always has a fight card. Red sometimes gets a fight card. So we moved into red. We changed it from +2 to +2, +1 to make it a little more red and just shifted it over to red. But this card for a long time was green until the creative team said that it's the red cord and then we shipped it over.</v>
+
+00:33:51.200 --> 00:34:00.140
+<v Blake Rasmussen>To red, that makes sense. Next up is a fantasy. It's, believe it or not, of all the Reddit threads. OK.</v>
+
+00:34:00.710 --> 00:34:07.210
+<v Blake Rasmussen>We do look at these the one that was the most popular during preview season. OK,</v>
+
+00:34:07.890 --> 00:34:08.940
+<v Blake Rasmussen>7 dwarfs.</v>
+
+00:34:08.990 --> 00:34:26.440
+<v Mark Rosewater>Ah, 7 dwarves. OK So what happened was when we first got the idea to do the set, I said I have a brilliant idea. The set's gonna have exactly 7 dwarves. And then the creative team came to me and they said are you mad cuz? The.</v>
+
+00:34:26.450 --> 00:34:28.530
+<v Blake Rasmussen>Problem often do they do that though.</v>
+
+00:34:28.570 --> 00:34:34.270
+<v Mark Rosewater>Enough but so the problem with trying to do an exact number is a</v>
+
+00:34:34.990 --> 00:34:55.540
+<v Mark Rosewater>we need somebody to change things like 7 cars especially in one color or two colors would be a lot yeah you know I'm saying and so like that's a lot to ask that's a lot of real estate to use up and look things change and it's a lot to ask and that if something changes in the set once it's a dwarf it's hard to change that and so they.</v>
+
+00:34:56.860 --> 00:34:58.320
+<v Blake Rasmussen>Tag doesn't work if you have to go to 6.</v>
+
+00:34:58.330 --> 00:35:10.770
+<v Mark Rosewater>Straight 6 to work like saying 7 drawers was a big commitment and so they said could you do the gag but without having actually 7 dwarves. So I said, OK, OK, how do I do 7 dwarves? And</v>
+
+00:35:12.280 --> 00:35:42.150
+<v Mark Rosewater>eventually what the idea that it came across was, OK, OK, how would you get 7 of them in play if I can't have 7 unique cards? And I'm like, well what if you had 7 on the same card? OK, well the problem there is magically lets you have 4 of a card. But there's a mechanic that we use that we call relentless, but is well we can just say you have as many as you want. OK, but what if normally we say as you want, what if we give you a number? And that one of the ways we could really hammer home 7 is well you can have as many as you want up to seven. You can have seven of these.</v>
+
+00:35:42.240 --> 00:36:12.050
+<v Mark Rosewater>And so we we put that on. We tried a bunch of different things, but in the end it's basically play grat. We're like, can we beat play rat? And then no, we can't. So it's better than Playground and that it's one hour playing, right? You couldn't technically have multiples. I mean, when Playground came out, when Richard made Playwright and Alpha, there were no deck limits. So Richard's intent was you can play as many plants as you want. We later made relentless Rats actually do that. But this is playground. It's one cheaper playground, kind of expensive, but other than that</v>
+
+00:36:12.240 --> 00:36:17.060
+<v Mark Rosewater>plague rat letting you have seven of them, I mean, it's just red plague rat. Yeah. It's flavored as a dwarf.</v>
+
+00:36:17.150 --> 00:36:23.290
+<v Blake Rasmussen>And the art on this has all kinds of references to seven. There are sevens of a bunch of different.</v>
+
+00:36:23.300 --> 00:36:42.120
+<v Mark Rosewater>Things there's 7 dwarfs for starters in there yes so one of the things online by the way is people yelled at me like why aren't there seven pieces of art for the seven dwarves so let me explain yes I mean it's not something well logistically the reason it's hard to do that is the way we print the cards is</v>
+
+00:36:42.250 --> 00:37:12.110
+<v Mark Rosewater>they show up in sheets and while there's more than one copy of a common they're not 7 copies of a common right. So if we wanted, assuming we wanted to have seven unique pieces of art, like it's a big ask because all of a sudden, OK, now this card isn't showing up the same rate as the other comments or some common has to show up less often than it really makes you warp the sheet. And on top of that, you gotta get 7. There's a lot going on. And we have to say is, is that worth it? Is that gag worth the energy and the amount of. And</v>
+
+00:37:12.260 --> 00:37:22.200
+<v Mark Rosewater>sometimes we say yes and sometimes we say no. And that just because something like you think of it and go that would be fun, that doesn't necessarily mean in the end it's worth the aggravation. Yeah. And so</v>
+
+00:37:23.020 --> 00:37:36.750
+<v Mark Rosewater>that's why there's not 7 pieces of art. We did put 7 drawers in the art, but I I understand I I get the would have been cute if there were seven different pictures, but it was hard to do in a way that I don't think would make that better for doing it so.</v>
+
+00:37:37.360 --> 00:37:52.950
+<v Blake Rasmussen>Mechanically one of my favorite things about this card. It's just this weird rule that almost never comes up. But in limited there is no for card copy where you can play as many as you want. So if you draft it 8 of something, 9 of something. Doesn't happen often, but if you did you could</v>
+
+00:37:53.020 --> 00:38:02.420
+<v Blake Rasmussen>play them. Except with this card. Yes, if you draft 87 dwarves, yes. 88747 dwarves you cannot play 8 of.</v>
+
+00:38:02.430 --> 00:38:05.060
+<v Mark Rosewater>Them that is correct, you can only pay up to 7 yes.</v>
+
+00:38:05.640 --> 00:38:07.330
+<v Blake Rasmussen>Yeah, it's weird, Yeah, I love it, but it's.</v>
+
+00:38:07.340 --> 00:38:08.310
+<v Mark Rosewater>Weird. It's a quirky role.</v>
+
+00:38:09.850 --> 00:38:12.450
+<v Blake Rasmussen>Next up we have spinning wheel.</v>
+
+00:38:12.500 --> 00:38:21.870
+<v Mark Rosewater>Ah OK so spinning wheel is really interesting. Spinning Wheel was one of the first cards that made me realize the modularity of</v>
+
+00:38:22.820 --> 00:38:32.340
+<v Mark Rosewater>of fairy tales. Yeah. So what happened was I made a long list, so I got to Spinning Wheel and then I'm like, oh, whoops. Do they mean the Sleeping Beauty, Cinderella</v>
+
+00:38:33.920 --> 00:39:04.880
+<v Mark Rosewater>Sleeping Beauty? It's the spinning wheel that she puts her finger, she puts her to sleep, the whole everyone falls asleep. But also there's Rumple Stiltskin. And Rumple Stiltskin is he comes and he spins straw into gold. So it's like, well, is this the spinning wheel? That's the Sleeping Beauty spinning wheel, or is it the spinning wheel that is the Rumpelstiltskin spinning wheel? And then I said, oh, whoa, why can't it be both? And that's when I started realizing the overlap of stuff. That's when I first started realizing, yeah, there's a big bad wolf in The Three Little Pigs, but it's also a big bad wolf in Little Red Riding Hood,</v>
+
+00:39:05.040 --> 00:39:34.910
+<v Mark Rosewater>you know, Prince Charming, and there's a lot of overlap. That's why I started realizing this. So the cool thing about this card is it's referencing two different fairy tales. Now, originally the first ability made a gold counter. So before food was in the set, we had gold counters in the set, and the idea was the Gilded Goose and spinning wheel, things that made gold, literally make a gold counter and a gold counter, which we've made before, just you could sacrifice for any color. When we ended up making food tokens, they took gold tokens out of the set, so just made this produce mana.</v>
+
+00:39:35.010 --> 00:39:50.320
+<v Mark Rosewater>The idea is the reason it taps the creature is it puts them to sleep like Sleeping Beauty. The reason it makes mana is it's making gold, which is money and money, and magic is manna. Yeah. So that's going on with this card, which I'm very happy how it turned out. And by the way.</v>
+
+00:39:50.330 --> 00:39:51.530
+<v Blake Rasmussen>Me too sealed game.</v>
+
+00:39:51.540 --> 00:39:52.150
+<v Mark Rosewater>Today.</v>
+
+00:39:54.160 --> 00:39:56.640
+<v Blake Rasmussen>Next up, trapped in the tower.</v>
+
+00:39:56.820 --> 00:40:20.820
+<v Mark Rosewater>Ah, OK, so Rapunzel, so we knew we wanted to do Rapunzel and one of the things we did is we literally wrote down all the different fairy tales and we didn't hit them all. We had a lot of them. So the first version of this was can't attack. It can only black creatures with flying. That is the early version of it. So the idea is I can't attack you. I'm trapped in tower. I can't block, but I could block flying creature I'm.</v>
+
+00:40:20.830 --> 00:40:21.590
+<v Blake Rasmussen>In the time way up.</v>
+
+00:40:21.600 --> 00:40:23.080
+<v Mark Rosewater>High and</v>
+
+00:40:23.510 --> 00:40:53.440
+<v Mark Rosewater>everybody forgot that that you could block fly every once in a while you tackle the flyer and someone goes ohh I block your flight like what? Yeah and so we ended up changing it so now what it does is you can only equip it to creatures that don't have flying. The idea is, well, you can't trap if Rapunzel can fly, it's very hard to trap on a tower defense. And the other cool thing about this is if you can make her fly, it freezes or her whatever creatures trapped in this hour, it frees the creature from being trapped in the tower. It'll fall off. So one of the cool things about this card is</v>
+
+00:40:53.560 --> 00:41:00.730
+<v Mark Rosewater>normally jump a factor. Things that would grant flying don't like, don't do this. But yeah, they get you out of the situation. So I thought that was kind of cool, yeah.</v>
+
+00:41:02.340 --> 00:41:06.010
+<v Blake Rasmussen>Next up, true Love's kiss. You've mentioned this one a couple times.</v>
+
+00:41:06.020 --> 00:41:10.100
+<v Mark Rosewater>Yes, yes. So OK, one of the questions I get about this card is</v>
+
+00:41:11.210 --> 00:41:38.880
+<v Mark Rosewater>why isn't this red? So often I talk about how red is the color of emotions, but we're a combat game. So you see anger so much and it's hard to show love in a game of combat. Yeah. So like you finally had something to show love. Why is it not red? And the answer is game play. So what happened was we made Charmed sleep and we knew, well, look, true loves kiss have to wake you up from Charmed sleep. Like that's that's the thing. And So what we did is we said, OK,</v>
+
+00:41:40.940 --> 00:42:10.500
+<v Mark Rosewater>that's an enchantment. We have to destroy enchantments, right? Can't destroy enchantments, right? And so we knew it needed destroy enchantments. So the idea was it would destroy enchantment and then it would gain you, I think originally gained you life. OK, They ended up making a cantrip just to make it a little bit better and play designer seizure. So we originally destroyed an enchantment, but then we made glass casket and we're like, we gotta wake up still white. That's And so we ended up making either enchantment or artifact.</v>
+
+00:42:10.570 --> 00:42:33.980
+<v Mark Rosewater>OK, then we made frogify. Little by little we kept making more things like, well, clearly it doesn't work on that. So one of the fun things about true Love's kiss is not only is it a good universal answer, but there's so many like fairy tale problems that it answers for you. It's like, are you put asleep? It can help you out. Are you turn your frog? It can help you out. You in a glass casket? Yeah, it can help you out. So I really like that about it.</v>
+
+00:42:35.100 --> 00:42:42.830
+<v Blake Rasmussen>And then the last card on our list, Mary, you've got questions. Go ahead and put them in chat. They've grabbed a couple already. Wicked Guardian.</v>
+
+00:42:43.020 --> 00:43:04.280
+<v Mark Rosewater>OK, so we're doing Cinderella. So one of the things it's not just Cinderella. In fact, there is a long, if you look at fairy tales, step parents show up a lot in fairy tales and step parents are mean. Like, for example, Huntsville and Gretel, their father is married to another woman and she's like, don't feed them.</v>
+
+00:43:05.000 --> 00:43:09.020
+<v Mark Rosewater>And the reason they're hungry is like the mother, the mother, their stepmother, refuses to give them food. Yes.</v>
+
+00:43:09.030 --> 00:43:11.730
+<v Blake Rasmussen>Somebody don't like feeding children. That's just everybody knows.</v>
+
+00:43:11.740 --> 00:43:34.900
+<v Mark Rosewater>Right, so obviously we wanted to play into this trope of sort of the means that parents just, I mean real step parents aren't necessarily mean. It's a fairy tale trope. And so the idea is we wanted to play into this. So the original version of this card, I think what it said is now enter the battlefield. Originally it was target creature you control gets -2 -, 2 it will end of turn. Wicked Guardian gets +2, +2 to end of turn. And so it was kind of like a</v>
+
+00:43:35.010 --> 00:44:04.250
+<v Mark Rosewater>8 variant, but the idea was it only got power by weakening other things you controlled and it ended up being a little bit too good. It didn't quite work from game play wise, it wasn't working out, but they liked the general flavor of it gets a benefit but from the pain of one of your other creatures. So the idea now is it lets you draw a card, but you have to damage something of yourself to do it. And if it's big enough, OK, maybe it'll be OK. But if it's small enough, you might have to actually lose the creature. And I like how this turned out so.</v>
+
+00:44:04.300 --> 00:44:04.930
+<v Blake Rasmussen>Yeah,</v>
+
+00:44:05.170 --> 00:44:24.240
+<v Blake Rasmussen>no, it's it's worth noting that, you know, the wicked stepmother trope that's in fairy tales, the actual story of all drain flipped that because you have Queen Lyndon, Yes, who is loving and caring and raises their kids and they have a wonderful family. And that was really cool in Kate Elliott's story.</v>
+
+00:44:25.580 --> 00:44:34.120
+<v Blake Rasmussen>Check that out. It's an ebook that you can. It's called The Wildridge Quest. Yes, very good book. And yeah, it flips a lot of this fairy tale things.</v>
+
+00:44:34.130 --> 00:44:56.740
+<v Mark Rosewater>On there, one thing you'll see both in Kate's book and just in the set itself, is we had a lot of fun kind of playing with the tropes. I mean, some of them are very recognizable, but some we play around a little bit. Like the confidence that we saw the burger cow. If you read the flavor text, the cows got an additional story In our version of it. It's no normal cow. In our version, it's someone who a fairy turned them into a cow,</v>
+
+00:44:56.830 --> 00:45:03.940
+<v Mark Rosewater>right? And so no one Jack's unaware that the cow is a person that's been turned into a cow. But the cow knows.</v>
+
+00:45:04.090 --> 00:45:17.400
+<v Blake Rasmussen>Well, and then you go further in that story and some of the cards we show Jack eats the beans instead of planting them. Yeah. OK, so let's get to a few of these questions</v>
+
+00:45:19.050 --> 00:45:22.200
+<v Blake Rasmussen>first, pretty easy one, what's your favorite card in the set?</v>
+
+00:45:22.710 --> 00:45:27.340
+<v Mark Rosewater>I said that earlier. Well, they they weren't paying attention. Ginger root is the I think.</v>
+
+00:45:27.350 --> 00:45:28.140
+<v Blake Rasmussen>That's your favorite?</v>
+
+00:45:28.150 --> 00:45:45.480
+<v Mark Rosewater>Card, I mean, the thing that as a designer that I really care about is what is something that is flavorful and new, doing something maybe we haven't done before. And just the total package is this amazing thing that sells the set, but we couldn't do anywhere else. And that card is just like there's nowhere else you're doing Gingerbrute than this.</v>
+
+00:45:45.490 --> 00:45:49.740
+<v Blake Rasmussen>That makes sense. Then we have a specific card question.</v>
+
+00:45:49.810 --> 00:45:55.570
+<v Blake Rasmussen>Sean, can you bring up the Great Henge? They're asking where the design of the Great Henge.</v>
+
+00:45:55.960 --> 00:45:56.600
+<v Mark Rosewater>Great Henge.</v>
+
+00:45:56.610 --> 00:45:58.570
+<v Blake Rasmussen>The Great Henge is the green legendary.</v>
+
+00:45:58.580 --> 00:45:59.980
+<v Mark Rosewater>Artist I know, but</v>
+
+00:46:01.150 --> 00:46:31.290
+<v Mark Rosewater>changes I mean we made in vision we made versions of these but one of the things early on was the creative team is still trying to figure out what things were So let's see the spell cost excellence casts are the greatest power among creatures you control tap add green green you gain 2 life whenever a non token creature enters battlefield on your control possible counter on it and draw a card. OK, so one of the things is each of the courts has a theme about the virtues that they care about. Green is about strength. Yeah. So green is more even more creature centric than normal and more big</v>
+
+00:46:31.360 --> 00:46:42.870
+<v Mark Rosewater>creature than normal. Now once again, we picked the things for the course of the colors normally do. It's not like whites, not about loyalty or anything. Yes, it is. It's just a little more so on this side. So I think the great Henge,</v>
+
+00:46:44.170 --> 00:47:03.690
+<v Mark Rosewater>I think they were ripping off Stonehenge and they were trying to make something that would help your creatures and make them bigger was the idea. But then they were I guess the well the idea is it's cheaper the bigger the creature you have cuz strength is it's virtue. So the more strength you have on the battlefield, the easier it is to cast those card.</v>
+
+00:47:05.240 --> 00:47:25.820
+<v Mark Rosewater>And I know that the cycle of legendary artifacts, the artifacts went through a whole bunch of changes for a while. They were part of the quests. They weren't even in the set. Like you had to do the quest and then you got a token that was unique that like the token, you couldn't put the token in your doc, You had to earn the token through the quest. And so these so many changes, OK.</v>
+
+00:47:26.570 --> 00:47:28.400
+<v Blake Rasmussen>People seem pretty happy with the way.</v>
+
+00:47:28.470 --> 00:47:57.060
+<v Mark Rosewater>These, I think they turned out really well. Yeah. But one thing to remember is we make stuff early on and then it goes through endless iteration. And so we did have the cycle of legendary artifacts for the courts. I'm not sure. The green one went through some changes. We knew the blue one was Magic Mirror the whole time that we decided that very early on. We knew the white one was gonna be some version of the Roundtable. We knew the black was going to be Holy Grail, and we knew the red was going to be Excalibur. OK, the green one was. We bounced that around a whole bunch,</v>
+
+00:47:57.160 --> 00:47:58.120
+<v Mark Rosewater>like a bunch of changes.</v>
+
+00:47:58.210 --> 00:48:06.320
+<v Blake Rasmussen>All right. And then, Sean, I'm trying to, I'm not entirely sure about this question. Card turned to a pumpkin.</v>
+
+00:48:06.870 --> 00:48:07.620
+<v Mark Rosewater>Turn to pumpkin.</v>
+
+00:48:07.630 --> 00:48:08.500
+<v Blake Rasmussen>Turn to pumpkin.</v>
+
+00:48:08.670 --> 00:48:09.780
+<v Mark Rosewater>Yeah, this is.</v>
+
+00:48:10.150 --> 00:48:20.020
+<v Blake Rasmussen>OK, so you may not know the answer to this one because it's just about the name. So this is called Turn into a pumpkin. Why was this not just called Turn 2 pumpkin?</v>
+
+00:48:21.190 --> 00:48:22.780
+<v Mark Rosewater>Ah, that is weird that.</v>
+
+00:48:23.100 --> 00:48:25.330
+<v Blake Rasmussen>It's like you know Mark doesn't do the names.</v>
+
+00:48:26.390 --> 00:48:27.990
+<v Mark Rosewater>I</v>
+
+00:48:28.750 --> 00:48:47.910
+<v Mark Rosewater>there are section which I have done names. I was in charge of the names for Odyssey way back when and for both Unglued and Unhinged, I was basically in charge of the names and then unstable I worked with Kelly who was in charge of the name. Yeah, so I have done names. Why turn into a pumpkin rather than turn 2 pumpkin?</v>
+
+00:48:48.590 --> 00:48:49.380
+<v Mark Rosewater>I don't know.</v>
+
+00:48:50.670 --> 00:49:03.140
+<v Mark Rosewater>The other thing that's weird is the carriage clearly wasn't magical carriage and then it goes back to being a pumpkin. So why isn't it turned back into a pumpkin? But clearly we're trying to turn.</v>
+
+00:49:04.620 --> 00:49:13.010
+<v Mark Rosewater>I honestly don't know that this card was made long after I had it has food in it, so they made long after I handed over that. I don't know the answer to that.</v>
+
+00:49:13.060 --> 00:49:13.630
+<v Blake Rasmussen>OK,</v>
+
+00:49:15.100 --> 00:49:37.440
+<v Blake Rasmussen>Next up, let's see these couple questions for me. OK, when will the full art and all the variations be in gatherer? They should be with the normal gatherer update which is coming, but I don't want to give out a date and be wrong about that because I don't have it handy in front of me but.</v>
+
+00:49:37.480 --> 00:49:38.260
+<v Mark Rosewater>Is there any</v>
+
+00:49:39.010 --> 00:49:41.660
+<v Mark Rosewater>article anything that just shows all the alternate?</v>
+
+00:49:41.670 --> 00:50:09.420
+<v Blake Rasmussen>So there there are there is one that just shows all of the alternate versions and it's called Throne of Eldrine variants. So if you search honestly, if you Google or search our website for just Throne of Eldraine variance, what you'll get is the just like our normal card image gallery, but for all the different versions. And so that'll include the showcase cards that will include all of the extended art. It'll include the Borderless Planeswalkers. It'll also include</v>
+
+00:50:09.490 --> 00:50:19.450
+<v Blake Rasmussen>the bundle promo and the Buy a Box promo. OK, so all the different versions. And we're going to keep doing that going forward so that people can see all the cool.</v>
+
+00:50:19.460 --> 00:50:33.350
+<v Mark Rosewater>Differentiations I have seen showcase casts from upcoming sets, yes, cuz every step by the way, the storybook frame that you're seeing right now, that is just for Throne of L drain. That is the Throne of Eldrine showcase cards. Each set is going to have its own</v>
+
+00:50:34.710 --> 00:50:36.070
+<v Mark Rosewater>show. Uh.</v>
+
+00:50:36.390 --> 00:50:37.400
+<v Blake Rasmussen>Showcase, Showcase.</v>
+
+00:50:37.410 --> 00:50:53.730
+<v Mark Rosewater>Showcase frame, yeah. And there is some really awesome stuff coming. I'm not you think about it, but I've been blown away. There are some really, really interesting things. Our creative team that does all the frames and stuff and the artists are just knocking it out so.</v>
+
+00:50:53.740 --> 00:51:04.800
+<v Blake Rasmussen>I've seen them too, they're amazing. Next up, is it possible to get a rare or mythic alternate art this weekend? And pre-release packs? So pre-release packs have</v>
+
+00:51:04.890 --> 00:51:07.010
+<v Blake Rasmussen>6 normal boosters in them, right?</v>
+
+00:51:07.020 --> 00:51:08.340
+<v Mark Rosewater>You cannot. They grab their draft.</v>
+
+00:51:08.350 --> 00:51:12.500
+<v Blake Rasmussen>Booster, they're draft boosters, yes. So you cannot get the extended.</v>
+
+00:51:12.510 --> 00:51:34.680
+<v Mark Rosewater>Right, so here I go through this. I don't want all this. So basically what's going on is the showcase cards you can get foil or non foil in draft packs with one exception. The non foil comments have showcase cards are not there. That is a bug that no other set will that be true. That is true just for this one set we were doing a lot of stuff is brand new</v>
+
+00:51:34.890 --> 00:52:01.970
+<v Mark Rosewater>is a kink we found late in the process. We understand it's annoying. It will get fixed in the future. OK so I've showcase cards. You can get all the showcase cards in graph shows with exception of non foil Commons. Yep, extended art does not show up in draft boosters. You can only get extended art in the collector booster. Yep, and then the borderless planeswalkers appears in both. You can get border planeswalkers both foil and non foil in the draft booster and in.</v>
+
+00:52:01.980 --> 00:52:05.510
+<v Blake Rasmussen>The column at the employee pre-release I lost to a foil</v>
+
+00:52:05.630 --> 00:52:10.710
+<v Blake Rasmussen>extended art oco which was lovely to look at. Off to play against.</v>
+
+00:52:10.760 --> 00:52:23.320
+<v Mark Rosewater>They also by the way in the collector, well the extended art cards which only show up in the collector boosters do exist in both foil and non foil. So in the collective books you can get non foil versions of them and you can get foil versions.</v>
+
+00:52:23.330 --> 00:52:28.880
+<v Blake Rasmussen>Of them and they did ask, they mean the date stamp promo. I think the answer is no, I think.</v>
+
+00:52:28.890 --> 00:52:30.850
+<v Mark Rosewater>Those, I don't know how they're doing the stamp promo.</v>
+
+00:52:30.860 --> 00:52:33.970
+<v Blake Rasmussen>OK, we'll look it up. I'll get.</v>
+
+00:52:33.980 --> 00:52:35.770
+<v Mark Rosewater>Wizard. I don't believe there's any alternate.</v>
+
+00:52:35.840 --> 00:52:38.280
+<v Mark Rosewater>Well, I don't know what they put the date stamp on.</v>
+
+00:52:38.290 --> 00:52:41.840
+<v Blake Rasmussen>But yeah, I don't believe there is. But we're gonna.</v>
+
+00:52:41.850 --> 00:52:43.240
+<v Mark Rosewater>Double check? I'm not sure. I don't wanna.</v>
+
+00:52:45.200 --> 00:52:56.890
+<v Blake Rasmussen>And then do to do to do. Now we're getting some questions to answer the Will there be an M files article for L drain? I have not received 1 yet. That doesn't mean there won't be,</v>
+
+00:52:58.190 --> 00:53:01.320
+<v Blake Rasmussen>but we have not yet received one. Uh,</v>
+
+00:53:02.030 --> 00:53:15.640
+<v Blake Rasmussen>now we have a question on Magic Mirror, OK, and this one again. So to delineate what Mark does, cards will change further down the process, and it sounds like you weren't terribly involved in the design of the legendary artifacts.</v>
+
+00:53:15.650 --> 00:53:31.980
+<v Mark Rosewater>I mean, we made a Magic mirror. Yeah. So one of the things that happens is we will make early versions of cards. Vision Design is making a template. Yeah, kind of a proof of concept. And so for example, we did make a rare cycle of legendary artifacts. And basically what we're saying is,</v>
+
+00:53:32.050 --> 00:54:01.630
+<v Mark Rosewater>look, there needs to be this cycle there. This needs to be in the set. Now they can completely change how they work. And we did label them. I don't know if the green one was the green one. I mean, magic mirror, magic mirror. We made a magic mirror. The magic mirror we made is not the magic mirror that's there. One of the things they do in set design is they keep trying to make things better and do other versions. And when they find a better version, they change to that version. So sometimes some of the stuff we made in vision makes it all the way through, like Charmed Sleep we made very early on. And</v>
+
+00:54:02.060 --> 00:54:26.540
+<v Mark Rosewater>yeah, I mean, it's just that's claustrophobia. And we call this all the way through. And there's other cards in the set, like True Love Kiss, Ginger Brew. There's stuff that we did very early on. They got tweaked along the way but didn't fundamentally change all that much. But then there's like Magic Mirror. The Magic mirror I made, my team made, I made someone else. My team could have made it, but we made it in the SAT and then we gave it to set design, but it radically changed. But I can see it. I'll see what</v>
+
+00:54:28.330 --> 00:54:31.440
+<v Mark Rosewater>I remember. What it does it is draws your cards I think.</v>
+
+00:54:32.150 --> 00:54:33.060
+<v Blake Rasmussen>Yeah, it does draw you.</v>
+
+00:54:33.070 --> 00:54:57.720
+<v Mark Rosewater>Cards cost 1 less for each instance source graveyard. You have no maximum hand size. The beginning of your upkeep. Put a knowledge center on the magic mirror. Then draw a card for each knowledge counter on magic mirror. OK, so one of the things that they seem to have changed over to is there's these things that make them cost less. Assume that's at the run through them that was added, that's in set design. And then so what's going on here is the magic mirror is in the blue. The blue court is about knowledge.</v>
+
+00:54:57.910 --> 00:55:06.510
+<v Mark Rosewater>So clearly the reason the magic mirror is in the blue cord is the magic mirror is all about knowledge. You learn things you don't know. We did our twist on it where it's not a little tiny mirror, it's a.</v>
+
+00:55:06.560 --> 00:55:07.790
+<v Blake Rasmussen>Giant mirror. Mirror.</v>
+
+00:55:07.800 --> 00:55:25.740
+<v Mark Rosewater>You gotta put a little guy there so understand how big it is. And then our version had you drawing something on a card. So I think this version, it builds up over time, so it gives you more and more cards. We didn't do that, but the version we had was like look at draws you cards on some way. It's about knowledge, so.</v>
+
+00:55:25.800 --> 00:55:28.930
+<v Blake Rasmussen>Makes sense. Can a gingerbread man</v>
+
+00:55:29.000 --> 00:55:31.770
+<v Blake Rasmussen>ignite a spark or receive 1 from a planes Walker?</v>
+
+00:55:32.580 --> 00:55:52.640
+<v Mark Rosewater>OK, technically speaking, artificially made creatures cannot hold a spark. Meaning you cannot be born with a spark if you artificially created. Yes, but Carr? Carr was not born with a spark. Karen got a spark from Vencer. So could we ever have it? I mean,</v>
+
+00:55:53.660 --> 00:56:09.150
+<v Mark Rosewater>the lore would might allow that to happen, but it's not like the gingerman's gonna go through great trauma and then spark one day. Yeah, something else would have to happen. But like I said, karma is a sign that any artificial feature, maybe one day you could get a spark.</v>
+
+00:56:09.360 --> 00:56:23.750
+<v Blake Rasmussen>All right. Last question because we're just about out of time and I think it's a good one. Someone else, a couple other people noted this online the other day. There's no hex proof in this set. Was that on purpose? Is that any sign,</v>
+
+00:56:23.830 --> 00:56:25.600
+<v Blake Rasmussen>anything or just happenstance?</v>
+
+00:56:25.770 --> 00:56:54.260
+<v Mark Rosewater>I will say this, Hex proof is not a big popular among R&amp;D. We've been looking to replace hex proof. The reason it's been taking so long is we haven't found a good clean, easy answer to it. Yep, there's two things going on. One is we brought back protection. Protection does some of what hexproof did. So in some cases as in this set, protection will be there. The other thing that you can see us messing around with is the idea of what we call Frost Armor,</v>
+
+00:56:54.400 --> 00:57:23.400
+<v Mark Rosewater>which is it's you can target it, but it costs more to target or sometimes you can target it, but something happens to you if you target it. We're more messing in that space of it's not that you can't target it, it's just there's a cost to target it. Either literally a cost more or something happens if you do target. I think we're drifting in that direction. Proof isn't gone yet. Just because it's not here, it's not been officially eliminated. Have hexproof in upcoming sets. Don't know whether it'll stay there or not, but I will say hex proof is not.</v>
+
+00:57:24.060 --> 00:57:33.230
+<v Mark Rosewater>I mean, if you said to me in five years next roof is gone, I wouldn't blink. Yeah, two years is gone. I wouldn't blink. But I don't know. Definitely know yet that it's gone, if not officially gone.</v>
+
+00:57:33.240 --> 00:57:36.510
+<v Blake Rasmussen>Yet well, and we experimented a little bit with hex proof from.</v>
+
+00:57:36.580 --> 00:57:41.560
+<v Mark Rosewater>Yes. And then we brought production back. Can we make hexproof act like protection and protection?</v>
+
+00:57:41.570 --> 00:57:54.660
+<v Blake Rasmussen>Back. Yeah, fair enough. Well, thank you everyone for your questions and for joining us. Thank you, Mark, for all the stories and for answering questions. We will be, I will not be back next week, but Steve is going to be back next week and we're going to be talking</v>
+
+00:57:54.770 --> 00:58:12.740
+<v Blake Rasmussen>only about the Extra Life charity, all the things very cool that Wizards of the Coast and Hasbro we're doing around it. So definitely TuneIn next week to see how you can participate to help raise money for Extra Life. Otherwise, thank you very much for joining us these this week and we will see you later.</v>
+
+00:58:13.410 --> 00:58:14.310
+<v Mark Rosewater>Bye bye.</v>

@@ -126,7 +126,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [The Vorthos Cast](https://twitter.com/TheVorthosCast/status/1375160560405291010)
 *   [Top Level Podcast](https://www.toplevelpodcast.com/village-rites/)
 *   [Wargamer](https://www.wargamer.com/magic-the-gathering/strixhaven-card-preview)
-*   [Weekly MTG](https://www.twitch.tv/magic)
+*   [Weekly MTG](https://www.twitch.tv/magic) · [Audio and transcript](/podcasts/530aa60cb08c151b2e1148623bdd82e13a7563e0f44ded9a4c2ae166b3324a78)
 *   [Voxy](https://twitter.com/VoxyTwitch/status/1375156123091755012)
 
 **March 26**
@@ -254,7 +254,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Riley Knight](https://twitter.com/rlyknght?lang=en)
 *   [Sandoiche](https://www.twitch.tv/sandoiche)
 *   [Thoralf Severin](https://twitter.com/toffelmtg?lang=en)
-*   [Weekly MTG](https://www.twitch.tv/magic)
+*   [Weekly MTG](https://www.twitch.tv/magic) · [Audio and transcript](/podcasts/4aa4614041acf7f27ae45a67984ef6400dffa348c91d9da97b20321697049caf)
 
 **April 2**
 

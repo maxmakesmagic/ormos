@@ -213,11 +213,9 @@ Oct 2 2020
 
 ##### October 1, 2020: Secret Lair & More
 
-##### October 1, 2020: Secret Lair & More
-
 Blake has Mark Heggen and Aaron Forsythe on the show to answer questions about the upcoming *Secret Lair X The Walking Dead* and more.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/weeklymtg_20201001_secretlaircollaborations.mp3) 
+[Listen and read the transcript](/podcasts/61515e0a7b7a1d67b2f63f0ee96a728086ebb4e8d03d9447829350838c476e41) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/weeklymtg_20201001_secretlaircollaborations.mp3)
 
 Sep 24 2020 
 
@@ -245,13 +243,11 @@ Sep 18 2020
 
 ##### September 17, 2020: ZNR with Gavin
 
-##### September 17, 2020: ZNR with Gavin
-
 1:00:23
 
 Gavin joins the Weekly MTG party to talk *Zendikar Rising* and open some ZNR product.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/weeklymtg_20200917_znrwithgavin.mp3) 
+[Listen and read the transcript](/podcasts/648864380d196ebc9ec966b7c85bd26ae18e07584d58a4ef14616235a666486c) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/weeklymtg_20200917_znrwithgavin.mp3)
 
 Sep 18 2020 
 

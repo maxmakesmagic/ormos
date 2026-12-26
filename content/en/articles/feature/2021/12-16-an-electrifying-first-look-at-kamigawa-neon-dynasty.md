@@ -149,7 +149,7 @@ Before previews begin, see how past lessons and future vision combine to create 
 
 Just catching up on all the information we've shared about [*Kamigawa: Neon Dynasty*](https://web.archive.org/web/20211216000000/https://magic.wizards.com/en/products/kamigawa-neon-dynasty)? We've got you covered.
 
-Blake Rasmussen, joined by Grace Fong and Mark Rosewater, had the scoop with tons of [*Kamigawa: Neon Dynasty* details on Weekly MTG](https://www.youtube.com/watch?v=7TVzMt8Tsyc), including, of course, the latest cards to reveal.
+Blake Rasmussen, joined by Grace Fong and Mark Rosewater, had the scoop with tons of [*Kamigawa: Neon Dynasty* details on Weekly MTG](https://www.youtube.com/watch?v=7TVzMt8Tsyc) ([audio and transcript](/podcasts/3a0f1b276d4aa8ebb40cfac8e10e52d3467e7005f6cf9c68c445bd43b2051ef3)), including, of course, the latest cards to reveal.
 
 First up, a fresh-faced planeswalker Kaito Shizuki. Here's two ways he'll appear in *Kamigawa: Neon Dynasty* boosters (and one more you'll find on [the official Japanese *Magic* Twitter account](https://twitter.com/mtgjp) later today), including the unique ninja frame treatment:
 

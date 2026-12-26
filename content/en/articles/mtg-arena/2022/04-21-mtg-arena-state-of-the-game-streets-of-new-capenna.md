@@ -213,7 +213,7 @@ Rebalancing and suspending cards are tools we use for our digital-first formats 
 
 Eventually, as we move closer to Pioneer, we anticipate cards banned specifically in Explorer will become playable again as we realign the ban list to match tabletop, however, this does not affect our wildcard reimbursement policy. With the launch of Explorer, we currently do not have any additional cards we plan to ban.
 
-Whew, okay. We think that covers all the important parts, but if there is something we missed, we encourage you to tune into Weekly MTG this afternoon, starting at 2:30 p.m. PT for our monthly announcement stream and Q&A session.
+Whew, okay. We think that covers all the important parts, but if there is something we missed, we encourage you to tune into [Weekly MTG](/podcasts/6e3a04f9b5973cb6380079adf0f08f90076c39357da4d58ce4f1069e6f6fc83c) this afternoon, starting at 2:30 p.m. PT for our monthly announcement stream and Q&A session.
 
 # Premier Play on *MTG Arena*
 

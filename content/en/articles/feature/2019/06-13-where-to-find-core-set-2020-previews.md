@@ -186,7 +186,7 @@ Live Previews
 *   [StarCityGames.com](https://twitter.com/StarCityGames/status/1141722389828517889)
 *   [TCGplayer](https://www.youtube.com/watch?v=J0yJwsVvCU4)
 *   [TechTudo](https://www.techtudo.com.br/noticias/2019/06/magic-the-gathering-arena-revela-novos-cards-antes-da-edicao-fisica.ghtml)
-*   [Weekly MTG](https://www.twitch.tv/videos/441873027)/[DailyMTG](/en/articles/card-preview/2019/06-20-lotuss-legacy)
+*   [Weekly MTG](https://www.twitch.tv/videos/441873027)/[DailyMTG](/en/articles/card-preview/2019/06-20-lotuss-legacy) · [Audio and transcript](/podcasts/66543bf174a7bfdf66af0123f62d3f363fb2e6bdc060806569b5a3b8bf16f366)
 *   [William Jensen](https://twitter.com/HueyJensen/status/1141736592182140928)
 
 **June 21**

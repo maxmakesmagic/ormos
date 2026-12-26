@@ -81,7 +81,7 @@ Futurist Spellthief | Art by: [Michele Giorgi](https://web.archive.org/web/20220
 
 # *MTG Arena* Economy Discussion on Weekly MTG
 
-. . . But before we get to that, in case you missed it, tomorrow, Thursday, March 17 at 2:30 p.m. PT, we'll be [live on Weekly MTG](https://www.twitch.tv/magic) to talk about the *MTG Arena* economy. We know this has been a hot topic amongst our players, especially since the release of Alchemy, and we wanted to acknowledge some of the feedback we've received, give some insight on our design philosophies and intentions, as well as open it up for a live Q&A.
+. . . But before we get to that, in case you missed it, tomorrow, Thursday, March 17 at 2:30 p.m. PT, we'll be [live on Weekly MTG](https://www.twitch.tv/magic) ([audio and transcript](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6)) to talk about the *MTG Arena* economy. We know this has been a hot topic amongst our players, especially since the release of Alchemy, and we wanted to acknowledge some of the feedback we've received, give some insight on our design philosophies and intentions, as well as open it up for a live Q&A.
 
 There will be an accompanying article that will cover some of these topics in good old-fashioned written form, however, we encourage you to watch the stream for more information and insight.
 

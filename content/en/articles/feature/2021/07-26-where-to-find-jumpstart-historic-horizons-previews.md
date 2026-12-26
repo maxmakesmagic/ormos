@@ -129,7 +129,7 @@ For the most up-to-date listings, bookmark this page and check back regularly fo
 *   [Millenium](https://www.millenium.org/news/381136.html)
 *   [ScreenRant](https://screenrant.com/mtg-arena-jumpstart-historic-horizons-packet-rummaging/)
 *   [Voxy](https://twitter.com/VoxyTwitch/status/1420868345281355783)
-*   [Weekly MTG](https://www.twitch.tv/videos/1102129183)
+*   [Weekly MTG](https://www.twitch.tv/videos/1102129183) · [Audio and transcript](/podcasts/f25bea6e6cd15b812b2404c937012addce813e6feec2f1297d8b399b9556a001)
 
 **July 30**
 

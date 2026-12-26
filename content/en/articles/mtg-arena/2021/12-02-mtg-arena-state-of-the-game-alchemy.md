@@ -94,7 +94,7 @@ Alchemy is a new digital-only format that will be debuting in *MTG Arena* with o
 
 Alchemy is launching with eleven rebalanced cards from the current Standard and the *Alchemy: Innistrad* supplemental set, which adds around 60 totally new cards with mechanics that could only work well in digital *Magic*.
 
-We'll spell out everything you need to know about the new format below, and you can check out [this morning's Weekly MTG](https://www.twitch.tv/magic) (December 2) with Dave Humpherys and Ian Adams, two designers who worked on creating these new cards, for even more info.
+We'll spell out everything you need to know about the new format below, and you can check out [this morning's Weekly MTG](https://www.twitch.tv/magic) ([audio and transcript](/podcasts/27e4f12b147faea8366a1c60589c362a0fcd403dd509c06569b9cade64a5b60c)) (December 2) with Dave Humpherys and Ian Adams, two designers who worked on creating these new cards, for even more info.
 
 ## Origins of Alchemy
 

@@ -94,3 +94,5 @@ Each copy of *Unsanctioned* contains the following:
 *Unsanctioned* will be available worldwide in English, and will be available in [local game stores](https://web.archive.org/web/20191010000000/https://locator.wizards.com/), mass market stores, and online.
 
 ![](https://media.wizards.com/2019/images/daily/xauigDC6tR.jpg)
+
+*[Weekly MTG, October 10, 2019: Unsanctioned & Mystery Booster (audio and transcript)](/podcasts/76b6896bd5c67e8ea6f5caa5ef4fcd77eb710d53ee12be685a4b9443b552a450).*

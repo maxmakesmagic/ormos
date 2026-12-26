@@ -87,3 +87,5 @@ This can all be a bit difficult to parse without some examples, so let's show yo
 Powerful new options mixed with flavorful updates for favorite characters means *Modern Horizons* is going to be a wild ride. The set is full of cards that build up favorite Modern strategies, create new ones, and bring plenty of flavor to matches where Modern cards are legal.
 
 Previews start at the end of May, so hold on tight. Change is on the horizon.
+
+*[Weekly MTG, February 28, 2019: Cassius Marsh, Matt Nass, & MH1 (audio and transcript)](/podcasts/d657a0e3ee68cd7d4677e208dba8c5f3f812afecd8214106f8de94c7ac74c441).*

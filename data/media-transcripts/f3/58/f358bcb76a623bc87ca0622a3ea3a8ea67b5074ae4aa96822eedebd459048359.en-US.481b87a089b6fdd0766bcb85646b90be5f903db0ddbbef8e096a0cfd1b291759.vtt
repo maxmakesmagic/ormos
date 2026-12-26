@@ -1,0 +1,868 @@
+WEBVTT
+
+00:00:06.960 --> 00:00:37.230
+<v Blake Rasmussen>Weekly MTG, the only show that typically comes to you from inside the building. But we're both Jules and I are on a little bit of COVID protocol, stay at home, not having to do with work, having to do with other stuff. But we're both fine. But we're we're at home just being safe and all that jazz. But we wouldn't let that stop us from telling you about the streets of New Capenna release, which Jules was one of the leaders on. So he knows so much</v>
+
+00:00:37.300 --> 00:01:07.080
+<v Blake Rasmussen>about this that we are gonna blast your mind whole with information today. We're gonna talk about a lot of the stuff that's already been previewed that Jules hasn't had the chance to tell stories about, talk about design behind the reason why this is that that is this and, and all that jazz. So we're going to talk about a bunch of cards there. We are going to preview a one of the last remaining, if not the last remaining mythics from the main set. Then we're going to talk about a few remaining set booster exclusives</v>
+
+00:01:08.010 --> 00:01:29.890
+<v Blake Rasmussen>and a little something we've got on the list that we haven't talked about yet. That's pretty cool. Before we do that, a little bit of news. Just a reminder this week in our news section that the April Super Drop is on sale. Head to secretlayer.wizards.com to learn more. There's there's bundles.</v>
+
+00:01:30.540 --> 00:01:46.010
+<v Blake Rasmussen>So what we do is super drops. There's a bunch of cool stuff there, a lot of weird, wacky art, couple artist profile pieces, that sort of stuff. So if you're, if you're curious, head do secretlayer.wizards.com to learn more.</v>
+
+00:01:46.790 --> 00:01:48.530
+<v Blake Rasmussen>Um, so</v>
+
+00:01:49.210 --> 00:02:17.260
+<v Blake Rasmussen>Jules, Streets of New Capenna, pretty cool set chat. We are going to answer your questions when we get, if you look down, I got to do it this way down. It's over like there that way, that way. Q&amp;A is all the way at the end. So I will kind of be watching for questions that are put in chat. But if you want your question answered, that's going to be the time to do it. I'll, I'll let you know when I'm definitely going to be paying attention to questions and he may answer some of your questions in the meantime. Anyway,</v>
+
+00:02:18.590 --> 00:02:37.960
+<v Blake Rasmussen>so we are going to kick things off Jules with one of the, and this is saying a lot, one of the best dressed characters in the set of Nickless the adversary. So there's a lot of cool stuff going on here for a planes Walker. Tell us a little bit about the story behind this snappy dresser.</v>
+
+00:02:39.120 --> 00:03:08.890
+<v Jules Robins>Yeah, so besides the stiff competition for suits, we really got started here. Every set since War of the Spark, when we opened up more plain Walker design space, we've been taking a careful look at the keyword mechanics in the set and trying to figure out if they lend themselves to interesting planeswalker designs. And when we looked at Casualty, we immediately thought, wow, this is such a cool match for our</v>
+
+00:03:09.070 --> 00:03:25.310
+<v Jules Robins>SOS. It gets to portray his like shadowy personas, the adversary that all of the demon family heads are worried about. And he kills Zander in the story, the head of the maestros who have the mechanic. And</v>
+
+00:03:26.790 --> 00:03:32.850
+<v Jules Robins>then it just came time to actually make a satisfying magic card. That part turned out to be harder.</v>
+
+00:03:33.900 --> 00:03:41.270
+<v Jules Robins>Uh, we started trying static casualty numbers like you see on a bunch of the instance and sorceries on the set.</v>
+
+00:03:42.040 --> 00:04:12.390
+<v Jules Robins>Uh, but they made for all sorts of weird game play situations where players had to spend a ton of time thinking about stuff that probably wouldn't matter. Was like, oh, do I attack the tokenomics lists or the Cardi B next list? Because if I kill the token, then the card will still be there. The legend rule, a future optics list. But if I kill the real OBN XLS then maybe they can return it from there graveyard. And the person playing with objects list had to make the same sorts of decisions</v>
+
+00:04:12.470 --> 00:04:20.390
+<v Jules Robins>at plus or minusing it, and so we realized we needed some way to separate which job next list to care about.</v>
+
+00:04:21.380 --> 00:04:25.630
+<v Blake Rasmussen>Hmm, and that's how you landed on the the Loyalty X and Casualty?</v>
+
+00:04:26.580 --> 00:04:49.470
+<v Jules Robins>Exactly so that then we got to the Casualty X scheme, which seems really exciting and has this awesome payoff of well, now you can somehow have an enormous sacrifice and get a ton of loyalty. So we knew we needed to figure out how to make that matter, but also not necessarily end the game on the spot if you do it immediately. So we had to find</v>
+
+00:04:50.460 --> 00:05:03.750
+<v Jules Robins>right and ultimate ability that could be super impactful, but that would only end the game if things were getting pretty late and early game would just put you ahead, but you could keep playing.</v>
+
+00:05:04.850 --> 00:05:06.510
+<v Jules Robins>Yeah, so</v>
+
+00:05:07.880 --> 00:05:16.630
+<v Jules Robins>that's how we got to the draw 7 loose 7. You can finish them off with or just get a full grip of cards that you probably won't have managed to deploy early on.</v>
+
+00:05:17.960 --> 00:05:18.560
+<v Jules Robins>Yeah, they're.</v>
+
+00:05:18.570 --> 00:05:24.490
+<v Blake Rasmussen>Pretty steep cost because that would be discarding or that would be sacrificing A7 power creature if you get to do that immediately.</v>
+
+00:05:25.290 --> 00:05:30.540
+<v Jules Robins>Yeah, which is tough to do early, but there might be some cards to help you with that.</v>
+
+00:05:31.440 --> 00:05:32.480
+<v Jules Robins>Hmm,</v>
+
+00:05:34.050 --> 00:05:40.320
+<v Jules Robins>right. And then we had this whole other puzzle trying to get the plus and minus to play interestingly together because</v>
+
+00:05:41.160 --> 00:06:11.930
+<v Jules Robins>right I've Nixeus has this whole thing where you'll have two of them out. And so we don't want the pattern to get repetitive and be the same thing all the time. And we want abilities that speak to that. So we've got this sort of punisher text on the plus where your opponent can choose to discard or have their life total go down. And these sorts of effects get a lot stronger when you iterate them because either you'll run out of bad cards in your hand but you don't mind discarding, or your life total will start getting really low.</v>
+
+00:06:12.390 --> 00:06:42.280
+<v Jules Robins>Uh, and so plotting both your obnoxious is at the same time has this little interplay to it. And similarly on the minus, if you make multiple devil tokens, that will allow you to actually stack up enough dies triggers to kill bigger creatures than a single devil could on its own. And then this life game text allows them to interplay with each other where it's like Oh well now that I've got 2 objects lists, I have some extra reason to want to make a devil with one and plus the other.</v>
+
+00:06:42.420 --> 00:06:47.570
+<v Jules Robins>So just a lot of stuff to make sure that game to game, it'll vary a lot like</v>
+
+00:06:48.430 --> 00:07:01.040
+<v Jules Robins>how you want to combine the abilities of your objects lists. So instead of a normal planeswalker situation where you've got, you know, 2 real options on what ability you want to do, here, you've got to,</v>
+
+00:07:02.250 --> 00:07:04.840
+<v Jules Robins>you know, combinatorial. Sort of</v>
+
+00:07:06.280 --> 00:07:07.200
+<v Jules Robins>emergent pattern.</v>
+
+00:07:08.210 --> 00:07:29.380
+<v Blake Rasmussen>Yeah, no, that makes sense. That's really cool. I hadn't, I hadn't thought about the, you know, in my head I was looking at this like a normal planes walkers like ohh, yeah on one turn you -2 and then the next turn you plus one and that's pretty normal pattern. You get the demon or devil bonus after that. But yeah, if you have two of them, obviously you can do that on the same turn and get the bonus immediately, which is pretty cool.</v>
+
+00:07:32.230 --> 00:07:35.310
+<v Blake Rasmussen>All right, let's move on to another clever card.</v>
+
+00:07:36.580 --> 00:07:45.960
+<v Blake Rasmussen>They did there told who's clever conductor. So this is one that we're this is kind of part of a cycle</v>
+
+00:07:46.660 --> 00:08:13.000
+<v Blake Rasmussen>with that weird mana cost in the upper right, which I'm sure you're going to talk about. And Tolouse, clever conductor is a three one legendary creature human rogue. When it enters the battlefield, it connives. And then when you discard one or more cards, which you do when you connive, of course, you exile it from your graveyard and when Toulouse dies, put the cards exiled with it into their owners hand. Let's start with that mana cost in the upper right hand corner, Jules.</v>
+
+00:08:14.200 --> 00:08:28.610
+<v Jules Robins>Yeah, so three color cards are always super cool, but they're really limited into what decks you can play them in. And so every time we do a three color theme, we stare at,</v>
+
+00:08:29.660 --> 00:08:34.970
+<v Jules Robins>you know, the file and try to come up with ways that we can make some of the three color cards</v>
+
+00:08:36.330 --> 00:08:50.430
+<v Jules Robins>bridge the gap a little bit Better to work when you don't have all three colors of mana. All the way back in, you know, invasion block, we had the apprentices and masters as cards with one color and activations of the other colors.</v>
+
+00:08:51.250 --> 00:09:16.630
+<v Jules Robins>And then Olara started experimenting with hybrid with like a hybrid symbol and a different mana symbol. So it could be either set of two colors. The mythos is in Acoria that are one color and reward you if you have both the other colors. And Mark Gottlieb came up with this approach to bridge not just to various 2 colored X, but actually mono colored a three color you could play to lose for three blue mana or esper.</v>
+
+00:09:17.940 --> 00:09:18.280
+<v Blake Rasmussen>Yeah.</v>
+
+00:09:18.950 --> 00:09:20.650
+<v Jules Robins>I'm scared of OK.</v>
+
+00:09:22.180 --> 00:09:30.210
+<v Blake Rasmussen>That's I'm, I'm, I'm, I'm too old and I've been playing too long. That's that's tough for me to get used to. But yes, Obscura Obscura, not Esper.</v>
+
+00:09:31.960 --> 00:09:33.110
+<v Jules Robins>It's you and me both.</v>
+
+00:09:33.180 --> 00:09:35.930
+<v Blake Rasmussen>We we get, we got, we get people dropping down.</v>
+
+00:09:37.620 --> 00:09:38.530
+<v Jules Robins>It's not a crime.</v>
+
+00:09:38.540 --> 00:09:48.070
+<v Blake Rasmussen>Detection. It's not. It's not. So talk to us about the text on that card. The discard and get back when to lose dies.</v>
+
+00:09:49.360 --> 00:10:13.830
+<v Jules Robins>Yeah. So this card actually came out of very early set design. Back when we started, Connive was always in enters the battlefield trigger that was just tied into the keyword until Cameron Williams had pitched, making it a keyword action that can appear in different settings. But in that early stage we were doing a bunch of exploration on,</v>
+
+00:10:15.460 --> 00:10:18.940
+<v Jules Robins>you know, if we are conniving, what</v>
+
+00:10:19.780 --> 00:10:50.390
+<v Jules Robins>extra tie in can cool rares and mythics have that make sense with your deck full of connive cards and does something interesting? And this text actually started on a mono blue card, the precursor to Ledger Shredder. But when we were working on the obscure member of the cycle and not really liking what the card we were trying to make work did, we realized it was kind of a perfect fit for like black and white being able to recur your stuff from the graveyard</v>
+
+00:10:50.460 --> 00:11:02.790
+<v Jules Robins>versus blue, sort of turning your looting into straight up card draw. It'll match from a color perspective and makes sense. Yeah, we like this in play a lot too.</v>
+
+00:11:03.920 --> 00:11:12.910
+<v Blake Rasmussen>It it looks really cool. It's one of the cards I'm I'm excited to build around. Maybe even a commander deck, Who knows. I have too many commander decks. I have to restrain myself. But maybe, maybe.</v>
+
+00:11:12.950 --> 00:11:14.970
+<v Jules Robins>I haven't broken you one since last week.</v>
+
+00:11:19.070 --> 00:11:41.610
+<v Blake Rasmussen>Alright, Next up we want to look at a trio of cards that have a some connective tissue where they all have alliance, but they also have the bit of extra text. If this is the second time this ability has resolved this turn, do an extra thing. So tell us about this sort of like mini loose cycle.</v>
+
+00:11:43.120 --> 00:12:14.390
+<v Jules Robins>Yeah, so this actually came out of a previous version of the Cabaret I mechanic. At one point we were trying cards that all did something if two creatures had entered the battlefield under your control this turn instead of alliance. But we ran into problems as we started to build the set out with that. It was really insular like the Cabaret I deck was great at turning all these cards on all the time. But when you played mono colored card from the Cabaret I in one of the neighboring</v>
+
+00:12:14.460 --> 00:12:17.800
+<v Jules Robins>families, it was just so hard to get your cards to trigger.</v>
+
+00:12:18.630 --> 00:12:24.200
+<v Jules Robins>Umm. But we didn't think this space was really fun. There is,</v>
+
+00:12:25.780 --> 00:12:27.770
+<v Jules Robins>you know, we always build in a</v>
+
+00:12:28.700 --> 00:12:45.830
+<v Jules Robins>variety of how intricate the sequencing is on various different strategies you can take and environments cause different people enjoy different amounts of that. But the cabaret ear all the way at sort of the most natural end where if you just play your cards</v>
+
+00:12:46.510 --> 00:12:56.770
+<v Jules Robins>on curve, they'll trigger and build up the chain. So we wanted a little bit of extra intrigue on how to sequence your plays and these captured that really well.</v>
+
+00:12:59.010 --> 00:13:00.100
+<v Blake Rasmussen>Very cool.</v>
+
+00:13:01.870 --> 00:13:31.520
+<v Blake Rasmussen>Next up, I want to look at a couple mythic rares. We're going to start with something central to the whole set. And you know, one of the first cards we showed off, which is Halo Fountain, which is an artifact for two and a white that has three very interesting abilities. So for white tap and untap A tapped creature you control, you get a 11 green and white citizen creature token for 2 white tap and untap 2 tapped</v>
+
+00:13:31.600 --> 00:13:47.250
+<v Blake Rasmussen>you control you can draw card. So there's some more that white card draw, and then finally for five white mana, tap and untap 15 tapped creatures you control, you win the game. What the heck is going on here, Jules?</v>
+
+00:13:48.960 --> 00:14:06.830
+<v Jules Robins>Yeah, so this card came out of us trying to really capture the feeling of the cabaret. I though it didn't start as a fountain. We began by trying to make a top down design for a dance floor, the cabarete party, and figure out</v>
+
+00:14:07.700 --> 00:14:10.210
+<v Jules Robins>what a party meant in terms of magic.</v>
+
+00:14:11.170 --> 00:14:25.960
+<v Jules Robins>Yeah, So pretty pretty quickly we got to like, well, there's a the more the merrier thing. You should want a bunch of creatures in play, but you know, you're not rallying an army to war. They should be doing something,</v>
+
+00:14:27.160 --> 00:14:27.720
+<v Jules Robins>you know,</v>
+
+00:14:28.980 --> 00:14:31.540
+<v Jules Robins>maybe cooperative or at least</v>
+
+00:14:32.580 --> 00:14:37.290
+<v Jules Robins>in good cheer, rather than just smashing your opponent's face for combat damage.</v>
+
+00:14:38.170 --> 00:14:39.070
+<v Jules Robins>Hmm,</v>
+
+00:14:39.940 --> 00:15:04.120
+<v Jules Robins>so we started with a version that got effects by tapping untapped creatures you control, but the gameplay got pretty Sammy pretty quickly when you threw away combat entirely is anything you wanted to do was like, well, I'll just sit here and tap all my creatures to the Halo fountain and won't really matter what else I drew. It's just, can you kill me fast,</v>
+
+00:15:06.730 --> 00:15:08.340
+<v Jules Robins>right? But by</v>
+
+00:15:10.140 --> 00:15:30.930
+<v Jules Robins>switching it to untapping them, which Michelle Roberson came up with, like we got to have our cake and eat it too. You sometimes want to get into combat, sometimes want to enable this with other cards that can tap your features, whether that's features that themselves have capabilities or vehicles or who knows what,</v>
+
+00:15:32.170 --> 00:15:40.090
+<v Jules Robins>and you know, get to live the dream. We don't have to fight all the time. We can all win. Well, at least all of us who are playing Halo Fountain.</v>
+
+00:15:42.600 --> 00:15:56.970
+<v Blake Rasmussen>Also, it's just reading this card is such an adventure too, because you're like tap 1 untapped creature doing get along. Yeah, yeah, that's cool. OK, tap 2, untap, draw card, cool. Tap 15, you win the game. It just like that escalated quickly.</v>
+
+00:15:58.240 --> 00:16:04.500
+<v Jules Robins>Yeah, we fucked around with numbers on that last bit of Fair amount. It was too strong at 10.</v>
+
+00:16:06.990 --> 00:16:37.530
+<v Blake Rasmussen>Fair enough, let's try 15. Why not? Alright, let let's talk about another mythic with some gaudy numbers attached to it that's been the subject of much discussion today. Meeting of the five which for. That's eight mana total, 3 and Wolberg. It's a sorcery that exiles the top 10 cards of your library. You may cast spells with exactly 3 colors from among them. This turn you add a whole</v>
+
+00:16:38.070 --> 00:16:50.160
+<v Blake Rasmussen>bucket full of Manna, and then you spend that mana only to cast spells with exactly 3 colors. So you're definitely, you're definitely aiming to cast a bunch of three color spells here. What's going on with this, Jules?</v>
+
+00:16:51.380 --> 00:16:52.680
+<v Jules Robins>Yeah. So</v>
+
+00:16:53.480 --> 00:17:06.820
+<v Jules Robins>we started here from, you know, the tension in the sea. There are these five crime families that have run everything, and there is a new adversary in town. The balance of power is</v>
+
+00:17:07.650 --> 00:17:11.080
+<v Jules Robins>shaking up and they're worried. So</v>
+
+00:17:12.480 --> 00:17:16.650
+<v Jules Robins>what's it mean to have all of these family leaders, You know,</v>
+
+00:17:17.630 --> 00:17:20.990
+<v Jules Robins>if not chummy, maybe</v>
+
+00:17:22.190 --> 00:17:28.020
+<v Jules Robins>willing to work together for a moment? And the first thing that came to all of our minds was</v>
+
+00:17:28.970 --> 00:17:59.020
+<v Jules Robins>Live Music Reborn back in War of the Spark, asking you to get lots of different two color cards, but for three color combinations. And we immediately ran into a bunch of trouble trying to make that work without a big creature body. And with three color cards being less plentiful than two color cards, we couldn't make anything very compelling just trying to put a bunch of them into your hand, especially because they cost more mana than two color cards do on average.</v>
+
+00:17:59.090 --> 00:18:03.280
+<v Jules Robins>I can't make 2 drops that are three colors very easily. Yeah,</v>
+
+00:18:04.470 --> 00:18:34.400
+<v Jules Robins>right. So then we thought about, well, is there a version where we cast them all for free? And it's like there's no way to make a mana cost for that that'll be reasonable to play with all your three to six minute, you know, three color cards in this set when you try to play it in standard or even unlimited and not just be totally obscene with some old cards like Ultimatums that seven men and varying colors, right. So we,</v>
+
+00:18:34.470 --> 00:19:04.470
+<v Jules Robins>we needed to find some way to slice between those things and realize the best way to do it was to use the existing manage system, unlike let you work with both things, but appropriately scaled difficulty. So you know, I've seen a lot of people going, ohh, you can't even cast ultimatums with this, but it gives you 6 sevenths of the manner for the ultimatum that you need. You just need one</v>
+
+00:19:04.540 --> 00:19:29.550
+<v Jules Robins>leftover, and this card is actually a fair bit easier to make work than it looks like. It's like, how am I going to make five colors and eight mana and a million three color cards? And this set has answers for a lot of those questions. There's a lot of treasure generation that can both ramp you and fix your mana, and a lot of really flexible three color cards like Charms.</v>
+
+00:19:30.300 --> 00:19:41.010
+<v Jules Robins>They all do a bunch of different things, and we'll have some use for whatever situation you're in when you get them off here and eat up some of the spare mana that you generate.</v>
+
+00:19:42.320 --> 00:19:51.300
+<v Jules Robins>Yep. So it's a lot easier to fill your deck with multicolor cards and maybe even have other reasons to want to if you're, you know,</v>
+
+00:19:52.100 --> 00:19:54.370
+<v Jules Robins>plan widespread thieving</v>
+
+00:19:55.570 --> 00:20:26.490
+<v Jules Robins>and a bunch of gold cards. Maybe we'll see something else later. Or even if you're just getting a bunch of value plays with Fleetfoot Dancers or big smashy things like Zia Torah, there are a lot of different tacks you can take and ways to combine stuff. But you know, between gold cards that are in your hands to use up the excess mana or excess treasures you have lying around to cast more of the three colored cards you hit off this. Getting the higher end of the value off of it is not as hard as it sounds.</v>
+
+00:20:27.670 --> 00:20:57.730
+<v Blake Rasmussen>OK, all right, well, let's you kind of mentioned the plentiful mana fixing in this set and there there are treasures, but there's also a cycle of five cards that do something we haven't seen before and are super interesting to me. They they don't I don't think the cycle has a name yet. They're named a little bit differently, but it's a Spartas adjudicators, shattered shattered serif, glamorous outlaw, masked</v>
+
+00:20:57.820 --> 00:21:24.510
+<v Blake Rasmussen>Bandits and Rakish revelers. And they all are are creatures in their own right that cost 3 mana, three colors of mana, and then also have that that text to exile this creature from your hand. Target land gains the ability to make three colors of mana until that card is cast from exile. So this is this is a little out there. How did you all come up with these, Jules?</v>
+
+00:21:25.510 --> 00:21:44.740
+<v Jules Robins>Yeah, they're definitely a little on the complicated side for common and we didn't start here, but right, as you mentioned, we need color fixing and a lot of it for limited as well as constructed. And we can't just flood the limited format with infinite treasures everywhere. Well, we'll see why in a second,</v>
+
+00:21:46.090 --> 00:21:48.650
+<v Jules Robins>Right? So we,</v>
+
+00:21:49.500 --> 00:21:50.160
+<v Jules Robins>you know,</v>
+
+00:21:51.230 --> 00:22:16.440
+<v Jules Robins>wanted to figure out the right level of fixing for this environment and the clear place to look in. Our past was at cons of Tarkir, which was a beloved limited format for a lot of people, but didn't fully deliver on the three color promise for people who really wanted to play decks that were solidly 3 colors, maybe playing 2 drops in all three of your colors rather than being heavy on two colors and dipping into a third.</v>
+
+00:22:18.100 --> 00:22:31.500
+<v Jules Robins>But if we just cranked up the level of normal fixing a lot, the format quickly becomes 5 color soup where you can just play everything, including if we have too much early cheap treasure.</v>
+
+00:22:32.730 --> 00:22:33.300
+<v Jules Robins>Yeah.</v>
+
+00:22:34.360 --> 00:22:38.260
+<v Jules Robins>So the other side of this problem is we want</v>
+
+00:22:39.360 --> 00:22:42.000
+<v Jules Robins>a lot of cool gold, three color cards.</v>
+
+00:22:42.640 --> 00:22:47.010
+<v Jules Robins>Players love these. This set has more than we've ever done before, but</v>
+
+00:22:47.820 --> 00:23:10.910
+<v Jules Robins>if you have a ton of three color cards and are missing one of your colors of mana, they're going to get stuck in your hand. Cons of Turkey or tried to address this with having morph on the common three color cards. And so we initially started trying to do something similar with keyword we called Smuggle that basically let you send your cards on an adventure to make a treasure token,</v>
+
+00:23:11.740 --> 00:23:12.300
+<v Jules Robins>but</v>
+
+00:23:13.890 --> 00:23:30.540
+<v Jules Robins>there was no good cost for it at 2 mana. It was just super powerful, even if the card itself was pretty weak. You would play a bunch of these. They would easily fix all your colors, let you splash a million different colors, and at 3 mana</v>
+
+00:23:31.370 --> 00:23:33.810
+<v Jules Robins>they were just too slow to</v>
+
+00:23:34.580 --> 00:23:38.200
+<v Jules Robins>actually get you to do the thing. And</v>
+
+00:23:39.000 --> 00:23:45.720
+<v Jules Robins>might not even help you with color screw if you only had two lands, and you're more likely to get color screwed the fewer lands you have.</v>
+
+00:23:46.620 --> 00:23:56.160
+<v Jules Robins>And so then we tried a bunch of like various restrictions on Tumana versions, but they all ended up being really unwieldy or unfun.</v>
+
+00:23:57.260 --> 00:24:01.470
+<v Jules Robins>Umm. So yeah, we took a step back and went OK,</v>
+
+00:24:02.390 --> 00:24:08.750
+<v Jules Robins>we don't don't really want the treasure play anyway. These wanna fix you for the manner in their faction.</v>
+
+00:24:10.230 --> 00:24:12.780
+<v Jules Robins>How can we do that? And</v>
+
+00:24:13.690 --> 00:24:21.460
+<v Jules Robins>the answer we got to is pretty texty, but not that complicated once you've figured out what it does. So</v>
+
+00:24:24.000 --> 00:24:26.490
+<v Jules Robins>sort of a trade off on, you know,</v>
+
+00:24:27.890 --> 00:24:38.910
+<v Jules Robins>trying to read these cards versus continuing to play with them. But yeah, don't don't get lost in all the text. These are workout a lot better than you might guess in limited.</v>
+
+00:24:40.450 --> 00:24:53.390
+<v Blake Rasmussen>They seem they seem fairly straightforward once once you know how they work and and read through them, you know 2 mana put them on a land. That land now taps for the three colors of the card and later you can actually cast it,</v>
+
+00:24:55.560 --> 00:25:16.690
+<v Blake Rasmussen>which seems pretty cool. Yeah, I, I definitely, I, I couldn't place. I'm glad you brought up concern here because I couldn't place like where what these reminded me of. But you're right there. They remind me of the three color morph creatures from Cons of Tarkir, which I should have thought of because that's literally the the uncut sheet that's on my wall behind.</v>
+
+00:25:18.230 --> 00:25:20.840
+<v Blake Rasmussen>Yeah, I'm like staring at them every day, all day,</v>
+
+00:25:22.490 --> 00:25:34.820
+<v Blake Rasmussen>which, yeah, they they were something you could play for three colorless man. And then once you had the manna, you could flip them up and and have them have some abilities. So very cool solution to that.</v>
+
+00:25:36.010 --> 00:25:36.330
+<v Jules Robins>We go a.</v>
+
+00:25:36.340 --> 00:25:37.000
+<v Blake Rasmussen>Step.</v>
+
+00:25:37.780 --> 00:25:38.460
+<v Blake Rasmussen>Ohh, go ahead. Yeah.</v>
+
+00:25:38.470 --> 00:25:49.110
+<v Jules Robins>Yeah, yeah, they these even go kind of a step further. If you never draw your third color, you can still, you know, squirrel them away. And then eventually they'll fix one last time to cast themselves.</v>
+
+00:25:49.940 --> 00:25:50.790
+<v Blake Rasmussen>True story.</v>
+
+00:25:52.260 --> 00:26:17.940
+<v Blake Rasmussen>Next up, an interesting design, uh, brass knuckles. So this is a four mana artifact equipment that when you cast the spell, you just immediately copy it and then equipped creature has double strike as long as two or more equipment are attached to it and then equip 1. So this card, literally, if it's the only equipment attached, your creature does nothing just does just straight nothing. But when you put 2,</v>
+
+00:26:18.690 --> 00:26:21.940
+<v Blake Rasmussen>then we're talking some business. So where did this card come from?</v>
+
+00:26:23.550 --> 00:26:26.570
+<v Jules Robins>Yeah, You know, brass knuckles are</v>
+
+00:26:27.310 --> 00:26:30.180
+<v Jules Robins>really emblematic to the whole</v>
+
+00:26:31.290 --> 00:27:00.580
+<v Jules Robins>mob trope space that we were playing into. They were one of the first concepts to make it into the card file right as it was being built out. You know, they're even the set symbol for that reason. But it's hard to figure out what they were really supposed to do. Our first renditions were like keeping creatures damaged by the equipped creature from untapping. It's like you got beaten to a pulp,</v>
+
+00:27:01.620 --> 00:27:03.940
+<v Jules Robins>but you know, it wasn't really</v>
+
+00:27:05.030 --> 00:27:08.660
+<v Jules Robins>on the nose and endearing to people. So</v>
+
+00:27:10.370 --> 00:27:19.790
+<v Jules Robins>we actually sent this out to the Friday Design group, where a bunch of members of Wizards who don't normally work on</v>
+
+00:27:20.430 --> 00:27:22.480
+<v Jules Robins>like Magic Game Design,</v>
+
+00:27:24.250 --> 00:27:32.720
+<v Jules Robins>take one of their lunches to tackle design problems that various teams are struggling with and just give a new perspective.</v>
+
+00:27:33.440 --> 00:27:34.150
+<v Jules Robins>And</v>
+
+00:27:35.290 --> 00:27:37.180
+<v Jules Robins>right they they came up with</v>
+
+00:27:38.850 --> 00:27:56.140
+<v Jules Robins>a couple of different iterations on this idea of like the 1-2 punch for your brass knuckles. They're like, oh, maybe you need 2 pieces of equipment or someone else. Maybe it should give double strike. And we combine those ideas for the perfect knuckle sandwich.</v>
+
+00:27:58.390 --> 00:28:28.160
+<v Blake Rasmussen>Very cool. All right, we are going to finish up with one last card in review before we move into previews. And it is so when I work on the preview plan, as I'll give a little intro here, we we tend to assign the Commons last, you know, they're often some of the least complicated there. They don't pop quite as much. They're often, you know, things that are great for limited and and it's important for that. So we tend to assign them later in the previous season,</v>
+
+00:28:28.270 --> 00:28:38.180
+<v Blake Rasmussen>but I saw this one and immediately knew we needed to assign it just because of the The creature that it becomes is named Legitimate Business person.</v>
+
+00:28:39.140 --> 00:28:47.980
+<v Blake Rasmussen>This is also a strong card in and of its own right, but it creates, it makes legitimate business person. So where the heck did witness protection come from?</v>
+
+00:28:49.320 --> 00:29:01.590
+<v Jules Robins>Yeah, this was another early one of the tropes in the file. You know, it's just a resonant piece of the genre for people going into hiding after ratting out there</v>
+
+00:29:03.190 --> 00:29:05.140
+<v Jules Robins>criminal accomplices.</v>
+
+00:29:07.160 --> 00:29:28.260
+<v Jules Robins>So we started out with a version that like took away the creatures name and then we realized we wanted to turn it into basically the same feature the citizen tokens were. So we went great, it'll be named citizen. And that stuck for a while, but then Crimson Vow rolled around and</v>
+
+00:29:29.010 --> 00:29:50.110
+<v Jules Robins>change the little tiny rule about how default token names are generated. So if you make a blood token, it's name isn't actually blood, it's blood token, so it won't get caught by cards naming the old split card Flesh and blood, Sure.</v>
+
+00:29:51.440 --> 00:30:07.600
+<v Jules Robins>So that's all great, but it made changing the cards name to Citizen that wouldn't have token not work intuitively with cards that care about creatures sharing names like Echoing Courage. And so we decided we should probably move off of that.</v>
+
+00:30:08.380 --> 00:30:15.470
+<v Jules Robins>And Delago asked, well, what if we said a specific name of some sort</v>
+
+00:30:16.170 --> 00:30:17.990
+<v Jules Robins>and like,</v>
+
+00:30:19.250 --> 00:30:23.230
+<v Jules Robins>right, what's, what's a reasonable one? And</v>
+
+00:30:24.110 --> 00:30:26.560
+<v Jules Robins>we've been recently going through the,</v>
+
+00:30:28.560 --> 00:30:31.760
+<v Jules Robins>uh, sort of penultimate naming pass on the</v>
+
+00:30:32.480 --> 00:30:44.310
+<v Jules Robins>set, giving cards attempts at their final names that we've been show a bunch of people internally and get review on. And we cut legitimate business person from</v>
+
+00:30:46.270 --> 00:30:57.270
+<v Jules Robins>card. That's art Didn't really end up quite syncing up with it, but everyone played testing it, loved the name. And so Carmen Hand, I realized it was the perfect spot to put it back on this card.</v>
+
+00:30:58.340 --> 00:31:08.410
+<v Blake Rasmussen>Yeah, yeah, it worked out great. I still laugh every time I see it. OK, let's move on to the main event we have.</v>
+
+00:31:08.500 --> 00:31:10.010
+<v Jules Robins>4.</v>
+
+00:31:10.020 --> 00:31:28.650
+<v Blake Rasmussen>5 ish 5:00-ish previews depending on how you count the card from the list as a preview. And one of those cards is the main set mythic, as you can see at the bottom. And then we've got three of the set booster exclusive commander cards to talk about here. And in that section</v>
+
+00:31:28.720 --> 00:31:54.550
+<v Blake Rasmussen>we'll also talk about the the sort of unique card from the list. So let's start with the main set Mythic. It is called Titan of Industry, which has two different versions here. So Titan of Industry four and three green for a creature Elemental 77. It's got reach, it's got trample. And when titanium industry enters the battlefield, choose two</v>
+
+00:31:55.230 --> 00:32:19.170
+<v Blake Rasmussen>destroy target artifact or enchantment target player gains 5 life. Create a 44 green Rhino warrior creature token. That's that's 11 power right there or put a shield counter on a creature you control, which could include Titan of industry. Jules. This thing is big. It does all the things how this card come about.</v>
+
+00:32:20.270 --> 00:32:31.140
+<v Jules Robins>Yeah, this one really came from a top down angle, but not on the mobster jokes like a lot of the stuff we've seen. Instead thinking about this like</v>
+
+00:32:32.140 --> 00:32:33.460
+<v Jules Robins>big city, we</v>
+
+00:32:34.070 --> 00:32:50.050
+<v Jules Robins>we're asking ourselves, like, what are the big creatures supposed to be here? You know, kind of weird if you've just got enormous stuff trying to crowd into the little streets, except for the ones that are already there. Can we have like a skyscraper elemental?</v>
+
+00:32:50.740 --> 00:32:55.640
+<v Jules Robins>What's that mean? Mostly the answer we got to was some</v>
+
+00:32:56.360 --> 00:33:01.470
+<v Jules Robins>enormous creature, maybe ramp top end or reanimator target,</v>
+
+00:33:03.650 --> 00:33:18.180
+<v Jules Robins>right? And so we started asking ourselves like what angle on those haven't we covered? That's really going to make for fun games. And usually strategies like that, you're devoting a lot of time and resources to just,</v>
+
+00:33:19.630 --> 00:33:33.990
+<v Jules Robins>you know, getting your strategy to pay off. You need to get cards into your graveyard to reanimate something or play a lot of mana generation, and then you're behind your opponent on some axis when you finally get there. So</v>
+
+00:33:34.840 --> 00:33:40.590
+<v Jules Robins>we came up with this, right? So the charm approach, so the Titan could catch you up</v>
+
+00:33:41.270 --> 00:33:43.260
+<v Jules Robins>against whatever it was that</v>
+
+00:33:43.960 --> 00:34:05.390
+<v Jules Robins>you were playing against. And so you know, if you are worried about getting your board swept, you need some resiliency. The shield counters perfect. It'll keep it from getting destroyed if you're getting beaten down really hard, you can gain life problematic permanence. You can destroy needing to block a bunch of different stuff, get your rhinos. So</v>
+
+00:34:06.690 --> 00:34:16.440
+<v Jules Robins>please act differently depending on what you're playing against, but always sort of serves this role of swinging the game around when you finally get your plan online.</v>
+
+00:34:17.480 --> 00:34:29.000
+<v Blake Rasmussen>Yeah, and just a rules clarification that I saw in chat, it says choose two. You can only pick each mode once, correct? You can't pick any mode twice.</v>
+
+00:34:30.670 --> 00:34:39.150
+<v Jules Robins>So yeah, you you'll need to combine them, but it's really bad to have a rhino, so it's not too hard to find 2 modes that you're gonna want.</v>
+
+00:34:40.040 --> 00:34:54.870
+<v Blake Rasmussen>Right, all right, let's move on to some of the set booster previews. Now before we dive into these the set boosters, that's that's kind of part of another mini team that works on this, right? Who Who's responsible for these cards?</v>
+
+00:34:55.750 --> 00:35:12.190
+<v Jules Robins>Yeah, so Chris Mooney was the primary person heading these up. They did a lot of the design and we're responsible for picking exactly where everything ended up. Though of course, like all our cards, these got play testing and commentary and discussion from a whole bunch of different people.</v>
+
+00:35:13.410 --> 00:35:28.320
+<v Blake Rasmussen>Alright, let's start with a pretty cool mono white card. Benny Barracks Zoologist. So Benny Brax Zoologist has three and a white for a legendary creature elf druid. It's a 3. Two has convoke,</v>
+
+00:35:29.400 --> 00:35:42.590
+<v Blake Rasmussen>which is certainly interesting on a Cardium that might be in your command zone. And then at the beginning of each end step, if you created a token this turn, draw a card each in step. Yeah. What can you tell us about this card?</v>
+
+00:35:44.060 --> 00:36:00.010
+<v Jules Robins>Yeah, well, as you probably noticed in a lot of the spoilers for this set, we've been hard at work trying to figure out the right ways to go about having white draw cards, and few of our tenants are, you know, it should</v>
+
+00:36:01.020 --> 00:36:19.090
+<v Jules Robins>be a reward for your deck trying to do something that white very much wants to encourage. Making a bunch of little tokens is a great example of that, but we also want it to play differently from card draw and other colors. Blue will often do</v>
+
+00:36:20.050 --> 00:36:28.800
+<v Jules Robins>big bursts of card draw where you're drawing like 5 cards at once, and white takes a more slow and steady approach on</v>
+
+00:36:29.440 --> 00:36:45.790
+<v Jules Robins>getting your cards doled out overtime. But you know whites always got ways to cheat the rules. This card you might just make some tokens on your opponents turns and go yeah, one card turn a great my turn and your turn and your turn, your turn.</v>
+
+00:36:47.900 --> 00:36:58.120
+<v Jules Robins>So we we wanted this one to be really available to a wide range of white decks that are doing white things and help catch white up on that front and commander.</v>
+
+00:36:59.230 --> 00:37:00.800
+<v Blake Rasmussen>Yeah, you really do.</v>
+
+00:37:02.270 --> 00:37:02.760
+<v Blake Rasmussen>Oh, go ahead.</v>
+
+00:37:03.820 --> 00:37:15.860
+<v Jules Robins>Right. And and you alluded to the Convoke earlier in the command zone. This is pretty sweet cause no matter how high the commander tax gets, if you've just got enough creatures out, you can pay for the commander tax with the Convoke 2.</v>
+
+00:37:16.870 --> 00:37:47.020
+<v Blake Rasmussen>Yep, absolutely. And and chats catching on to this. But I want to point out on on first reading of the card, people might gloss over this, but it says if you created a token this turn, not a creature token. So treasure food, any any kind of token you might you know people are pointing out smothering tithe with this is is pretty bonkers. There are there are a lot of ways to draw cards on everyone's turn with this card because they do not.</v>
+
+00:37:47.090 --> 00:38:17.470
+<v Blake Rasmussen>You have to be creature tokens. Helm of the host producer Sean throws in there like there's there's a bunch of ways to get this card going. So I I foresee this ending up helming a lot of commander decks. Next up, another card from the booster exclusives for commander is tenuous troops. Tenuous truce is another white card. For one in a white. It is an enchantment aura at the beginning of enchanted opponents end step.</v>
+
+00:38:17.560 --> 00:38:36.540
+<v Blake Rasmussen>You and that player each draw a card. It has the words wood has the words when you attack enchanted opponent or a planeswalker they control or when they attack you or a planeswalker you control. Sacrifice tenuous truce. So yeah, this is this does is white card draw. But really, there's something else going on here. Tell us about this card, Jules.</v>
+
+00:38:37.960 --> 00:38:55.030
+<v Jules Robins>Right. So this is sort of the other angle on the white card draw as opposed to like play cards that are what's white asking what whites asking you to do. It's play the game like how white wants you to play it. Play nice, uphold your word, be a good citizen.</v>
+
+00:38:56.810 --> 00:39:00.620
+<v Jules Robins>So right, we've seen some amount of white card draw in</v>
+
+00:39:01.440 --> 00:39:04.210
+<v Jules Robins>the recent past, you know, starting with Strixhaven</v>
+
+00:39:05.630 --> 00:39:17.030
+<v Jules Robins>having you and an opponent draw some cards and there's sort of some implied collaboration, but you can do a little bit better if you really sign a contract and have to abide by it.</v>
+
+00:39:18.470 --> 00:39:29.000
+<v Jules Robins>Either your would be trusted ally wants to join in on that is probably going to depend on your play group. Maybe they'll stab you in the back.</v>
+
+00:39:30.810 --> 00:39:35.970
+<v Blake Rasmussen>Yeah, I like this kind of political card that you can both stare at each other like, I wanna keep doing this,</v>
+
+00:39:36.630 --> 00:39:39.080
+<v Blake Rasmussen>I want to keep going, but I wanna attack you so much.</v>
+
+00:39:41.530 --> 00:39:51.240
+<v Jules Robins>Get to play the little game of slates. It's like, yeah, I'm gonna kill your big threat, but I won't attack you. So you don't wanna, you don't wanna take issue with me killing your creature, right?</v>
+
+00:39:53.570 --> 00:40:22.420
+<v Blake Rasmussen>Alright, Next up, let's look at a card called Threefold Signal. So Threefold Signal is an artifact for three mana, and when it enters the battlefield, Scry 3. There's a bunch. There's a bunch of threes on this card. Each spell you cast that's exactly 3 colors has Replicate 3. There, there's a word we haven't seen in a while. For those of you not familiar with Replicate, there's some reminder text there. When you cast it, copy it.</v>
+
+00:40:22.970 --> 00:40:42.650
+<v Blake Rasmussen>It being the spell for each time you paid its replicate cost, you may choose new targets for the copies. Copy of a permanent spell comes a token. So if you pay 3 mana additional you get one copy. If you pay six man additional you get 2 copies. 9 mana 3 copies. Which is really the only way to play this card. You have to get at least three copies otherwise.</v>
+
+00:40:42.660 --> 00:40:43.590
+<v Jules Robins>Wouldn't be doing.</v>
+
+00:40:45.190 --> 00:40:49.400
+<v Blake Rasmussen>But yours is a lot of threes on this card. Where did this card come from?</v>
+
+00:40:50.910 --> 00:40:55.880
+<v Jules Robins>Yeah, So I I mentioned there were more three color another three color card insentive</v>
+
+00:40:57.330 --> 00:41:00.440
+<v Jules Robins>and that was the origin here was was</v>
+
+00:41:01.420 --> 00:41:18.980
+<v Jules Robins>got a bunch of three colored cards. What would make you want to play a deck that was just chock full of them? What can you do in this space that's not the, you know, color matter space we've seen explored in Ravnica's before? And so,</v>
+
+00:41:20.380 --> 00:41:42.810
+<v Jules Robins>you know, things have changed since last time we saw replicate. Nowadays you can copy permanent spells and have them become actual permanence. And so Chris identified that and realized there was a very 3 easy card to be made caring about your three color spells, letting you get three of them. And you know,</v>
+
+00:41:44.010 --> 00:41:47.940
+<v Jules Robins>I would read into this one a little bit more. How many trees are there on it?</v>
+
+00:41:50.160 --> 00:41:51.580
+<v Jules Robins>I mean a repenting heart.</v>
+
+00:41:51.590 --> 00:41:53.190
+<v Blake Rasmussen>Because I Yeah,</v>
+
+00:41:55.580 --> 00:41:56.060
+<v Blake Rasmussen>yeah,</v>
+
+00:41:58.130 --> 00:42:09.720
+<v Blake Rasmussen>that's tough for the card number is also 93 of 93. Like I bet we can, I bet we can go deep on this. There are more. I say this there are more than three threes on this card.</v>
+
+00:42:10.770 --> 00:42:18.530
+<v Jules Robins>That's true. Just, you know, three of the numeral in the rules relevant parts, 3 of the word and the rules relevant it's.</v>
+
+00:42:21.550 --> 00:42:49.920
+<v Blake Rasmussen>Some some of the online is going to tell us eventually. Alright, Yeah. So those are three of the set booster exclusives. The other ones in that Commander legal set booster exclusive card group, those have been previewed elsewhere. You should have seen, I believe all of them are out as of today. Those should have been the last ones. We do have one more preview for you and it's a it's a bit of an</v>
+
+00:42:49.990 --> 00:43:07.750
+<v Blake Rasmussen>interesting one because you know, we've done some cool things with the list in the past. And we should also point out St. to new Capanna is where the list will also contain the in Magic versions of the Stranger Things cards that were a secret layer</v>
+
+00:43:08.780 --> 00:43:14.490
+<v Blake Rasmussen>last year. So that in and of itself really cool thing with the list. There are</v>
+
+00:43:15.810 --> 00:43:41.340
+<v Blake Rasmussen>not really reprints, but kind of reprints in the list. But we're doing something else cool, which is we are reprinting a card, but we're giving it one of the sets treatments, these sort of gilded frame. So let's take a look at Rafiq of the many that is getting a reprint on the list. Jules, what? What's going on here?</v>
+
+00:43:42.760 --> 00:44:13.050
+<v Jules Robins>Yeah, so you've seen us mess around with trying to find more places for sweet showcase treatments that make sense right in secret layers, even in this upcoming drop. But we've got all these cards on the list that from all over Magic and say something to the set and got us thinking, alright, well we should experiment a little here, try something new and see how it works. So this is sort of in</v>
+
+00:44:13.990 --> 00:44:28.120
+<v Jules Robins>alternate universe Rafiq of the many Rafiki from Alara, not from New Capenna, but they've also got, you know, a three color theme with the same sets of three colors. So sort of like, well, what if</v>
+
+00:44:28.960 --> 00:44:31.250
+<v Jules Robins>we did set Rafiq on New Capenna?</v>
+
+00:44:32.730 --> 00:44:37.530
+<v Jules Robins>What? What's that look like in the showcase version in this alternate universe?</v>
+
+00:44:39.060 --> 00:44:49.450
+<v Blake Rasmussen>OK cool. So and just to rewrite, this will be part of the list. So found in one out of every 4:00-ish I believe. Set boosters correct.</v>
+
+00:44:51.710 --> 00:44:53.070
+<v Jules Robins>That's my understanding, yeah.</v>
+
+00:44:54.670 --> 00:45:00.950
+<v Blake Rasmussen>That's not actually like figuring out those rates is not actually Jules Jobs. So I'm putting him on the spot a little bit, but</v>
+
+00:45:02.350 --> 00:45:30.820
+<v Blake Rasmussen>OK, so we have about 15 minutes left. So chat, this is your time to shine. This is your time to put your questions in chat. It is going to be easier for me to see your questions if you start with Magic, just so that I can pick it out of all the conversations that you all are having. And we are going to start with a question for me actually, because I saw several people asked this. When are the commander decklists being posted?</v>
+
+00:45:31.620 --> 00:46:01.690
+<v Blake Rasmussen>So we are planning to post, we are planning to post the deck lists on the 19th next week. If you want to just wait for all the decklists we're we're aiming for later in the day on the 19th. What's happening is there are five outlets that are embargoed for Monday the 18th. They are European outlets and there's a bank holiday in Europe. So there's a little like some of them will be on the 18th, some of them will be on the 19th. But if you check out the Where to Find article,</v>
+
+00:46:01.850 --> 00:46:05.200
+<v Blake Rasmussen>we'll keep that updated and share when those go out.</v>
+
+00:46:07.420 --> 00:46:09.990
+<v Blake Rasmussen>Next up, let's see.</v>
+
+00:46:11.830 --> 00:46:25.220
+<v Blake Rasmussen>Umm, OK Jules, this is a question for you. You may or may not know the answer to this one actually. So most of the list cards have the little planeswalker symbol in the bottom left hand corner. The image we just showed of Rafiq does not. Is that correct?</v>
+
+00:46:27.290 --> 00:46:45.000
+<v Jules Robins>Yeah, I'm not 100% sure where that landed, but I know in discussions it was like that symbol exists largely so you can tell the list version of the card apart from the original. And Despite that one having the LRS symbol, no one's going to confuse it with the card out of an Alara booster pack.</v>
+
+00:46:45.930 --> 00:46:46.710
+<v Blake Rasmussen>Yep.</v>
+
+00:46:48.040 --> 00:46:55.110
+<v Blake Rasmussen>What does the art of the Treasure token look like in this set? We will be showing tokens off next week.</v>
+
+00:46:56.190 --> 00:46:59.870
+<v Blake Rasmussen>Alright, Next up, let's do.</v>
+
+00:47:02.370 --> 00:47:12.040
+<v Blake Rasmussen>Alright, Sean, I'm gonna if you can queue up Bootleggers Stash for a another card for a question. Once you have that ready, we'll ask that question.</v>
+
+00:47:13.530 --> 00:47:19.970
+<v Blake Rasmussen>Let's start with this Jules. Are there any new designs from this set that you're particularly excited for?</v>
+
+00:47:20.940 --> 00:47:21.360
+<v Blake Rasmussen>Hmm.</v>
+
+00:47:22.690 --> 00:47:30.000
+<v Jules Robins>I'm gonna have to go for ohh, I don't know. There are a lot I I'm gonna have to go for Falco Spara. I just,</v>
+
+00:47:30.280 --> 00:47:30.620
+<v Jules Robins>OK</v>
+
+00:47:32.100 --> 00:47:44.850
+<v Jules Robins>uh, for those who don't know, Falco can sort of let you cast spells off the top of your library by removing counters from your permanence and he's got to heal himself. So</v>
+
+00:47:45.720 --> 00:47:52.670
+<v Jules Robins>I don't know, I I love all these little sequencing puzzles and finding weird uses for cards that</v>
+
+00:47:53.910 --> 00:48:08.770
+<v Jules Robins>have never had them before. I wanna pull counters off my cumulative upkeep cards and reset my persist creatures, all sorts of wildness and commander, and I think it plays out in a pretty fun way in standard with</v>
+
+00:48:10.050 --> 00:48:12.430
+<v Jules Robins>counters that aren't quite as far afield as well.</v>
+
+00:48:13.450 --> 00:48:43.400
+<v Blake Rasmussen>Yep, yeah, the the the cumulative upkeep interaction really, really brings me back and speaks to me. That was my first thought too, which again speaks to how old I am. All right, so we have a couple questions that are about bootleggers stash and related cards. So bootleggers stash, for those who don't know, is there it is a six mana artifact for five in a green. It says lands you control have tap create a treasure token. So there's been a lot of conversation about this card.</v>
+
+00:48:43.550 --> 00:49:14.540
+<v Blake Rasmussen>And then so we got first, why is Bootleggers Stash a green card? I've seen quite a bit of conversation about this in the community. And then related question, how did green become part of the treasure theme of the set? Of course, in the past, treasures have particularly been centered around red. They kind of debuted with red, black and blue with the Pirates on Exelon. So how did they end up in green? How is Bootleggers Stash green</v>
+
+00:49:15.270 --> 00:49:15.740
+<v Blake Rasmussen>go?</v>
+
+00:49:17.090 --> 00:49:31.200
+<v Jules Robins>Yeah, so a lot of our treasure exploration throughout Magic has been, you know, trying to find really flavorful stuff for where it's supposed to go. And here it kind of made sense to everyone. All the families want</v>
+
+00:49:32.130 --> 00:49:39.020
+<v Jules Robins>Halo and riches, so this is our first chance getting to see treasure. Really not</v>
+
+00:49:40.500 --> 00:49:54.930
+<v Jules Robins>pushed in a certain direction by the set flavor, but where it's mechanically centered from a color pipe perspective, which is in red and green for somewhat different executions. Red is all about</v>
+
+00:49:55.750 --> 00:50:12.290
+<v Jules Robins>living in the moment and doing temporary things, and there's like little burst of manna from treasure. Plays very much like a ritual into that like red space where I wanna right play it all now and use it. On the other hand, green is</v>
+
+00:50:13.080 --> 00:50:18.300
+<v Jules Robins>by far number one at mana generation. That's like the core</v>
+
+00:50:19.650 --> 00:50:26.140
+<v Jules Robins>greatest green strength. Sort of like Blues got counter magic, greens got ramp. This has to be,</v>
+
+00:50:27.180 --> 00:50:31.390
+<v Jules Robins>uh, major aspect of green and treasures are a big way to do that. Just,</v>
+
+00:50:32.360 --> 00:50:53.900
+<v Jules Robins>you know, there are, it's an execution of manage generation that leans into some red space, and so we do it there. But the same way green gets both rampant growth and mana elves treasuries and other subset of here that plays within green sphere. So we try to separate how the cards play out in that way.</v>
+
+00:50:54.610 --> 00:50:55.890
+<v Jules Robins>Reds treasure</v>
+
+00:50:56.550 --> 00:51:26.140
+<v Jules Robins>has to actually be limited or temporary to play into that temporary aspect like a ritual. If a red card just made a treasure every turn no matter what, then it's kind of like if the card tapped for a mana, you just have this stable resource you know you're going to have. Whereas greens gets to be a consistent resource. That's something green ramp can do. So Bootlegger Stash on its own without synergies, plays a lot like</v>
+
+00:51:26.480 --> 00:51:35.040
+<v Jules Robins>an upwelling a card that lets you keep your manner around. Sort of the opposite of how Red wants to play into its manage generation.</v>
+
+00:51:36.450 --> 00:52:07.300
+<v Blake Rasmussen>OK, makes sense. Uh, Next up we'll do one for you, one for me. Will the trailer still drop on digital release day since it's after the release time? Yeah. So the reference for this question is that typically we've been releasing the set trailer on digital release day, but also typically digital release day has come before the pre release. So the question is now that for Streets of New Capenna the tabletop pre release is happening before the digital release.</v>
+
+00:52:07.380 --> 00:52:23.410
+<v Blake Rasmussen>Question is when will the trailer drop? The trailer is planned for the digital release, so April 28th. So look for it then and make sure that you check out your local game store for your tabletop pre-release the week before that.</v>
+
+00:52:24.170 --> 00:52:24.720
+<v Blake Rasmussen>Um,</v>
+
+00:52:25.530 --> 00:52:31.520
+<v Blake Rasmussen>Next up, we can answer this card quickly or this question quickly. Why no card for Giada out there is one.</v>
+
+00:52:32.480 --> 00:52:32.960
+<v Blake Rasmussen>There is one,</v>
+
+00:52:34.740 --> 00:52:39.780
+<v Blake Rasmussen>um, let's see. Umm,</v>
+
+00:52:41.040 --> 00:52:52.170
+<v Blake Rasmussen>alright, uh Jules, you lore isn't your area. You may or may not be able to answer this. So on Ravnica there were some guilds that were constantly at odds</v>
+
+00:52:53.020 --> 00:52:59.400
+<v Blake Rasmussen>in New Capenna. Are there any lore based enemies among the families?</v>
+
+00:53:00.670 --> 00:53:06.840
+<v Jules Robins>Yeah, the, the short answer is sort of all of them, but it's, uh,</v>
+
+00:53:08.210 --> 00:53:11.000
+<v Jules Robins>more of a competition than like</v>
+
+00:53:12.150 --> 00:53:21.110
+<v Jules Robins>outright war. They're all competing for, you know, turf in the city and access to the Halo supply and</v>
+
+00:53:21.870 --> 00:53:32.100
+<v Jules Robins>promising criminal opportunities. So it shifts a lot. The families will be competing with each other and might</v>
+
+00:53:33.270 --> 00:53:39.220
+<v Jules Robins>form a temporary alliance for accomplishing some goal in the meantime. But</v>
+
+00:53:40.200 --> 00:53:42.190
+<v Jules Robins>you know, no, no one's friends for long.</v>
+
+00:53:44.120 --> 00:53:44.650
+<v Blake Rasmussen>OK.</v>
+
+00:53:46.160 --> 00:53:49.390
+<v Blake Rasmussen>Next question is, um,</v>
+
+00:53:50.680 --> 00:54:02.050
+<v Blake Rasmussen>I've seen this put a couple different ways, so so we'll ask it. So in the playtest cards from the mystery booster stuff, there was a mechanic called Ransom,</v>
+
+00:54:03.510 --> 00:54:14.360
+<v Blake Rasmussen>um, which flavorfully seems like a good fit here. Was Ransom ever anything that you all tried or thought about for this set?</v>
+
+00:54:15.740 --> 00:54:45.750
+<v Jules Robins>Yeah, it was never a big piece. The main problem is it is a lot less fun to play with when it's high in quantity. Ransoms are really fun thing when one card gets ransomed in a game, but if a bunch get ransomed then suddenly instead of being this cool choice of like, oh, do I want that card back or do I need to make the tempo plays of keeping on deploying my other cards? I just have no other cards. I'm stuck here not getting to do anything</v>
+
+00:54:45.820 --> 00:54:50.820
+<v Jules Robins>except spend my man. I'm trying to get my card back only to maybe get it ransomed away again.</v>
+
+00:54:52.140 --> 00:54:52.490
+<v Jules Robins>Hmm.</v>
+
+00:54:54.060 --> 00:54:54.670
+<v Blake Rasmussen>Alright,</v>
+
+00:54:56.210 --> 00:55:08.400
+<v Blake Rasmussen>the next question, we'll keep going back and forth. We'll the commander decks be available on Midco. So the way the commander cards work on Magic the Gathering Online is the decks themselves are not released.</v>
+
+00:55:09.560 --> 00:55:22.270
+<v Blake Rasmussen>What happens is that particularly, well, most of the cards, if not all of the cards, are released as part of treasure chests later down the line. So they show up, but they show up in a little bit of a different way.</v>
+
+00:55:23.640 --> 00:55:25.550
+<v Blake Rasmussen>Let's see.</v>
+
+00:55:28.410 --> 00:55:40.310
+<v Blake Rasmussen>I'm seeing the question about how many cards from the main set will be in the commander decks. We're just going to say wait and see on that. The Commander decks will be previewed early next week.</v>
+
+00:55:41.140 --> 00:55:41.920
+<v Blake Rasmussen>Um,</v>
+
+00:55:45.060 --> 00:55:57.860
+<v Blake Rasmussen>uh, the question about Rafeeq to see if again, the, the sort of mechanical side of producing guards is not joules area, but let's say, if you know the answer to this, does Rafiq, does that Rafiq come in foil?</v>
+
+00:56:00.350 --> 00:56:02.640
+<v Jules Robins>I don't actually remember where I've ended up.</v>
+
+00:56:03.610 --> 00:56:03.970
+<v Blake Rasmussen>OK,</v>
+
+00:56:04.660 --> 00:56:23.320
+<v Blake Rasmussen>Yeah, typically the list cards do not come in foil, but we did something special. So I don't we don't know. We can find that answer after the stream. All right, we are nearly out of time. I am going to find you know what, here's a perfect question to end on.</v>
+
+00:56:24.440 --> 00:56:30.210
+<v Blake Rasmussen>Actually it's this perfect question to end on. After we'll do one more Streets of New Capenna focused question</v>
+
+00:56:32.750 --> 00:56:58.380
+<v Blake Rasmussen>and then we'll answer this other question. OK, so we've seen this question in a number of different ways, so maybe you can speak to this. So in the story, all of the angels are gone. We learned why. I'm not going to spoil it for anyone who hasn't read the story, but the angels are are missing from New Capenna and yet the set itself has some angels in it. So what happened there?</v>
+
+00:56:59.940 --> 00:57:18.120
+<v Jules Robins>Yeah, so the story played a bit coy on the end, but I don't want to spoil it. The angels don't all stay gone forever. I would recommend checking out the card Soul of Emancipation when you get a chance. Hopefully it'll make things a little clearer.</v>
+
+00:57:20.310 --> 00:57:22.780
+<v Blake Rasmussen>Great. OK,</v>
+
+00:57:23.670 --> 00:57:53.510
+<v Blake Rasmussen>that was the last SNC question. Sorry to everyone who's SNC questions I didn't get to. We are just about out of time. So I want to answer this question. Is there any info on command fests? Not today, but hey, let's talk about next week's show. Next week's show on the 20 on the 21st. It's just going to be me talking to you. It is monthly announcement day. So monthly announcement day has a bunch of stuff going on. We have some arena focused</v>
+
+00:57:53.580 --> 00:58:10.540
+<v Blake Rasmussen>announcements. I know last month when we gave the tabletop premier play system, we teased that before the end of April we would have the digital premier play system. So that will be part of the day on the 21st. We've got another arena focused announcement on that same day,</v>
+
+00:58:11.700 --> 00:58:41.130
+<v Blake Rasmussen>all about ways to play arena. And then we are also going to talk about Command Fest. So we're very excited to to reveal some details about the return of Command Fest that'll happen next week. We have a couple of other smaller announcements as part of that whole stream. But yes, monthly announcement day next week on the 21st, we will fill you in on Command Fest and some other stuff. So definitely</v>
+
+00:58:41.220 --> 00:59:11.960
+<v Blake Rasmussen>and in for that and thank you for tuning in today. Thank you Jules for joining us and telling us all about the streets of New Cabana. There is so much more to learn about the sets we we fit in as much as we could. The full card image gallery with all of the it's mostly just Commons at this point that have not yet been revealed will be up tomorrow morning on a dailymtg.com. And then the commander decks will be officially revealed</v>
+
+00:59:12.330 --> 00:59:23.850
+<v Blake Rasmussen>early next early next week between Monday and Tuesday where you'll learn about what those 4 decks have in store. So thank you for tuning in and we will see you next week.</v>

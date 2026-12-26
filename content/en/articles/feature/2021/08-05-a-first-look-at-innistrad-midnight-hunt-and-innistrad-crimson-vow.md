@@ -132,7 +132,7 @@ Together, [*Innistrad: Midnight Hunt*](https://web.archive.org/web/2021080500000
 
 * * *
 
-Prowling for more information? Check out today's Weekly MTG broadcast and the [*Innistrad: Midnight Hunt* Card Image Gallery](/en/articles/card-image-gallery/2021/09-10-innistrad-midnight-hunt) to find them.
+Prowling for more information? Check out today's [Weekly MTG](/podcasts/4dbf870eacb89c5df9849cc09a8738ceeeec3bd66ace5e4dfce32b81ab133a86) broadcast and the [*Innistrad: Midnight Hunt* Card Image Gallery](/en/articles/card-image-gallery/2021/09-10-innistrad-midnight-hunt) to find them.
 
  
 

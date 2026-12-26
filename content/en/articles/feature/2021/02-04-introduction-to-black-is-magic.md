@@ -120,3 +120,5 @@ Lastly (and certainly not least), thank you to all the fans for your insights, p
 Introduction to *Black Is Magic*  
 [Designing *Black Is Magic*](/en/articles/feature/2021/02-16-designing-black-is-magic)  
 [*Black Is Magic* Product Details](/en/articles/feature/2021/02-16-black-is-magic-product-details)
+
+*[Weekly MTG, February 4, 2021: MTG Arena Mobile with Chris Cao (audio and transcript)](/podcasts/fa5baa94eac96ca88d03ef04cddfb51278e027a74eebff93805b3b8358da936f).*

@@ -1030,3 +1030,5 @@ Forest
 
 [WHITE](#) | [BLUE](#) | [BLACK](#) | [RED](#) | [GREEN](#)  
 [MULTICOLORED](#) | [ARTIFACT](#) | [LAND](#) | [ALL CARDS](#)
+
+*[Weekly MTG, July 26, 2018: C18, Guildmasters' Guide to Ravnica, and More (audio and transcript)](/podcasts/e390531ac6f64427bd899b959f2c454401543f44f430c79f464420ce493df41c).*

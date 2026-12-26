@@ -242,3 +242,5 @@ Last—and most certainly not least—The Walking Dead is coming to *Secret Lair
 # Happy Announcement Day!
 
 That's it! Our quick adventure through everything we announced is done! But if for some reason you still want more, check out the announcement video, featuring Jimmy Wong, Becca Scott, and a host of folks from Wizards of the Coast!
+
+*[Weekly MTG, September 1, 2020: ZNR Debut Aftershow (audio and transcript)](/podcasts/fef0f672de8109ae6bac662cec27c22ba63d0cb7905929eaa3def40e178442bb).*

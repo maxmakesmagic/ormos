@@ -177,7 +177,7 @@ We'll share more about *Alchemy Horizons: Baldur's Gate* closer to release this 
 
 # The First Previews
 
-All of the dates, artwork, and first previews for *Commander Legends: Battle for Baldur's Gate* were shared earlier on Weekly MTG.
+All of the dates, artwork, and first previews for *Commander Legends: Battle for Baldur's Gate* were shared earlier on [Weekly MTG](/podcasts/a1f03a208381f1e2f7167213e385f0681d29a4823e3216bcf15ce051ce4ac648).
 
 If the video reveal isn't what you're looking for, we've got all the preview cards you missed right here. First, let's look at some of the most exciting options for our mana bases.
 

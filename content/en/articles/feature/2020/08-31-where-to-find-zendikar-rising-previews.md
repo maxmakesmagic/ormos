@@ -96,7 +96,7 @@ Everything starts at 8 a.m. PT on [Twitch.tv/magic](https://www.twitch.tv/magic)
 *   [Making *Magic*](/en/articles/makingmagic/2020/09-01-zendikar-rising-to-the-challenge-part-1)
 *   [Matt Sperling](https://twitter.com/sickofit/status/1300806005345849344)
 *   [Renzo Arana](https://twitter.com/RenzoArana_MTG/status/1300980029640323072)
-*   [Weekly MTG](https://www.twitch.tv/videos/728113875)
+*   [Weekly MTG](https://www.twitch.tv/videos/728113875) · [Audio and transcript](/podcasts/fef0f672de8109ae6bac662cec27c22ba63d0cb7905929eaa3def40e178442bb)
 
 **September 2**
 

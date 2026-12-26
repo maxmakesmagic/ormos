@@ -74,3 +74,5 @@ Huh, what's this mysterious thing?
 ![](https://i.ormos.uk/a4/3c/a43ca5eac4d253f19bd66d02b64a6519432c81f739b92160df04fa7cd8603948.png)
 
 Find out more at [MagicFest Richmond](https://www.cfbevents.com/mystery), November 7–10.
+
+*[Weekly MTG, October 10, 2019: Unsanctioned & Mystery Booster (audio and transcript)](/podcasts/76b6896bd5c67e8ea6f5caa5ef4fcd77eb710d53ee12be685a4b9443b552a450).*

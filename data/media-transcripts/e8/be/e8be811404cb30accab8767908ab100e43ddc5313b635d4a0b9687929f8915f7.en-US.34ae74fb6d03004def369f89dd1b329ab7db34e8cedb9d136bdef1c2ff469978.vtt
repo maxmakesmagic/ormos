@@ -1,0 +1,1147 @@
+WEBVTT
+
+00:00:02.590 --> 00:00:15.540
+<v Steve Sunu>Hello everybody out there on the Internet. Welcome to Weekly MTG, the only weekly Magic the Gathering Twitch show where you can pretend that you're actually a weekly meeting. I'm Steve Sunu here, here, here with actually, not Blake Rasmussen.</v>
+
+00:00:15.550 --> 00:00:16.540
+<v Daniel Ketchum>Not flicker. I'm so.</v>
+
+00:00:16.550 --> 00:00:16.960
+<v Steve Sunu>Sorry.</v>
+
+00:00:17.690 --> 00:00:20.400
+<v Daniel Ketchum>I'm Daniel Ketchum, senior franchise art director for Magic The.</v>
+
+00:00:20.410 --> 00:00:32.600
+<v Steve Sunu>Gathering and Daniel has graciously agreed to step in this week to fulfill some hosting duties. So I'm very happy to have him here and we've got a lot to talk about. You can see the run down at the bottom of the screen. You can also see our guests. We've got George, Fan</v>
+
+00:00:33.000 --> 00:00:46.330
+<v Steve Sunu>game designer, The Who you might know from a pretty popular game I've heard called Plants and Zombies. Plants versus Zombies. Yeah, Plants versus Zombies, Yeah, obviously it's Plants versus Zombies. Were very happy to have George here today to talk to us. And of course, Mark Rosewater,</v>
+
+00:00:47.160 --> 00:00:50.830
+<v Steve Sunu>who works on a game called Magic the Gathering.</v>
+
+00:00:52.360 --> 00:00:53.020
+<v Steve Sunu>Magic the Gathering.</v>
+
+00:00:53.030 --> 00:00:53.660
+<v Mark Rosewater>Magic versus.</v>
+
+00:00:53.670 --> 00:01:22.630
+<v Steve Sunu>Gathering magic versus gallery, of course, of course. So George, a lot of people know you from Plants versus Zombies. They and if they don't, George was the designer of Plants versus Zombies. A wonderful, wonderful game or if you haven't played it, I highly recommend it. But you're also really Big Magic fan. In fact, you designed a magic card for Magic 2015, right? Yeah. And that was Genesis Hydra, right. I think we actually have an image of Genesis Hydra that we can</v>
+
+00:01:22.700 --> 00:01:23.300
+<v Steve Sunu>show you.</v>
+
+00:01:24.790 --> 00:01:33.960
+<v Steve Sunu>So this is a really cool, cool card that sort of combines a lot of really interesting things that green does. Big creatures refilling cards on top of your desk so you can put a permanent into play.</v>
+
+00:01:35.240 --> 00:01:41.270
+<v Steve Sunu>Tell me a little bit about how you got into Magic and sort of the the path to having you design this specific card.</v>
+
+00:01:41.340 --> 00:01:43.670
+<v George Fan>OK, so we have to go all the way back.</v>
+
+00:01:43.740 --> 00:01:44.750
+<v Steve Sunu>OK, alright.</v>
+
+00:01:44.760 --> 00:01:46.110
+<v George Fan>Revise. Whoa.</v>
+
+00:01:46.120 --> 00:01:46.370
+<v Steve Sunu>Yeah.</v>
+
+00:01:46.380 --> 00:01:49.910
+<v George Fan>That's what started and I think it was that. OK, so I was</v>
+
+00:01:50.600 --> 00:02:01.700
+<v George Fan>I was watching some kids from another school. This is back in when I was in high school. Sure, I was watching kids from another school playing this game and it just it looked like like it looked like they were having fun so.</v>
+
+00:02:01.710 --> 00:02:02.070
+<v Steve Sunu>I was like.</v>
+
+00:02:02.920 --> 00:02:08.190
+<v George Fan>They're saying things like Bycast, Shivan Dragon. I'm like, whoa, I cast Shivan Dragon Dragon.</v>
+
+00:02:08.200 --> 00:02:09.700
+<v Steve Sunu>Too right. So we've all been.</v>
+
+00:02:09.710 --> 00:02:14.860
+<v George Fan>There, Yeah, the game just looked really fun for some reason. I just like, OK, we have to try that game because I can tell</v>
+
+00:02:15.730 --> 00:02:45.520
+<v George Fan>I just felt like we were gonna have a good time playing it. So I convinced to my friends to each buy a starter deck and at our next sleepover, we just, you know, at the beginning of sleepover, we opened we had other activities too, but we ended up just playing magic all night, right. And then the first card, the rare, the first rear I opened was force of nature. It was this this green 88 trample creature with like the the mana cost that had like 4 green forest symbols in it. And I was like, what is this like like 88? That's</v>
+
+00:02:45.650 --> 00:02:52.350
+<v George Fan>bigger than anything else. Like, I mean, I think they've gotten bigger magic creatures since then, but yeah, that was the hugest thing you could cast back then.</v>
+
+00:02:52.620 --> 00:02:54.720
+<v Mark Rosewater>At the time it was the biggest thing it at the time.</v>
+
+00:02:55.060 --> 00:03:07.540
+<v George Fan>So I was instantly drawn to that and I was like, I have to cast this creature and that kind of started me on this path of being a green mage through and through. Like that's like that made me draw into green from the very beginning and</v>
+
+00:03:08.320 --> 00:03:24.480
+<v George Fan>kind of like why later I designed Genesis Hydra as a green card. And so yeah, that was just like, that's how it started. We instantly like got like, like the game just like totally drew us in. We didn't know how to play back then. Everyone just like would open cards and</v>
+
+00:03:25.220 --> 00:03:42.530
+<v George Fan>add like people would buy new packs, but people would just add to their their decks and they just play like 5 color all five colors in magic. No, no one had any idea of like, ohh, you could, you know, you only need to play 60 cards. You can just cut down to 60. No, like we just play like with stacks of like. We were playing Battle of Wits.</v>
+
+00:03:42.540 --> 00:03:45.450
+<v Steve Sunu>Right, was about to say Battle of Wits was made specifically for your playing.</v>
+
+00:03:45.460 --> 00:03:49.190
+<v George Fan>And you could tell who spent more money in the group by just how tall the stack was.</v>
+
+00:03:49.360 --> 00:03:50.500
+<v Steve Sunu>Because they got more booster.</v>
+
+00:03:50.510 --> 00:03:53.950
+<v George Fan>Packs and I like to think I was the first person in the group because</v>
+
+00:03:55.140 --> 00:04:09.520
+<v George Fan>the Internet wasn't really big then. So I was the first person group like say, hey, you can you can cut down to just one or two colors and go for like a 60 card deck. And so it was like once I did that, it was like an arms race. Everyone else in the group did that too.</v>
+
+00:04:09.890 --> 00:04:10.910
+<v Steve Sunu>We got to optimize.</v>
+
+00:04:12.830 --> 00:04:23.630
+<v Steve Sunu>So Mark, tell us a little bit. The M15, for those who don't know, was a set where we invited a lot of different games. We did. We did design cards. What led to you wanting to have George be involved?</v>
+
+00:04:23.720 --> 00:04:42.610
+<v Mark Rosewater>Well, basically what happened was the idea came out. I was not this was something directly did, but I think Sean Maine, which was somebody used to work here, Sean actually was the person who was the contact person. And we came up with the idea of if you really need to have outside people that don't normally design Magic, what if we went and had each of them design A Magic card?</v>
+
+00:04:42.740 --> 00:04:52.550
+<v Mark Rosewater>And so you're on the first people I think they went to. Yeah. And and we knew George played Magic. And so we reached out to him and said, hey, George, you wanna make a Magic card? And I think his answer.</v>
+
+00:04:52.560 --> 00:04:56.950
+<v George Fan>Was, of course, like a dream come true. Yeah, it was, yeah.</v>
+
+00:04:57.000 --> 00:04:59.410
+<v Steve Sunu>I think one of the coolest things about that</v>
+
+00:05:00.760 --> 00:05:18.290
+<v Steve Sunu>initiative, right, is that all of if you go, if you get the original M15 printings, Yeah. Your name is actually on that card. Yeah. It's designed by George Fan. Yeah. As a Magic player for Since Revised, what was that like for you to see your name on a Magic card that actually came in a booster pack?</v>
+
+00:05:20.130 --> 00:05:27.240
+<v George Fan>It was like, it's designing a Magic card is something like I never thought would actually happen. Like, so</v>
+
+00:05:28.340 --> 00:05:35.490
+<v George Fan>opening those packs, seeing like the name designed by George fan, that was just like the best thing. Like it was. Yeah. It was just so cool.</v>
+
+00:05:35.570 --> 00:05:46.230
+<v Steve Sunu>Well, it's interesting that you should say that, that, you know, you never thought you would design. So not only have you designed a Magic card, now you're actually in the building as a contractor working on some of Magic's future stuff.</v>
+
+00:05:46.240 --> 00:05:47.800
+<v George Fan>It's like dreams coming true on top.</v>
+
+00:05:49.360 --> 00:05:50.060
+<v Steve Sunu>It's like.</v>
+
+00:05:50.230 --> 00:05:56.790
+<v George Fan>Like I've awakened from it's like, well, how does that work? Like if you're in a dream and a dream comes true, like does it deal awaken from the I don't.</v>
+
+00:05:56.800 --> 00:06:04.940
+<v Mark Rosewater>Know like no, you're in a dream and it's awesome things are happening. Then you wake up and realize you were in a dream, but that new things also awesome. So it's just like nested dreams of awesome.</v>
+
+00:06:04.950 --> 00:06:08.380
+<v George Fan>Things. Yeah. That's how I describe my time here. It's Nessa Dreams of Awesome.</v>
+
+00:06:08.390 --> 00:06:12.160
+<v Steve Sunu>Things nested dreams of awesome things. We should get pillows made.</v>
+
+00:06:13.480 --> 00:06:25.850
+<v Steve Sunu>That's, that's amazing. Like the other thing is I think your work really influenced some of the folks in the building even before you got here, before you designed Genesis Hydra even. Cuz Mark, as I recall, there was a story about a card in Original Innocence.</v>
+
+00:06:25.860 --> 00:06:35.540
+<v Mark Rosewater>Yes, I made a card in industry. So one of the things I realized when I was making industry. Was that there were zombies in industrywide and zombies industries were black and blue.</v>
+
+00:06:36.300 --> 00:06:58.720
+<v Mark Rosewater>And then it dawned on me that we can make something that had protection from zombies in green because green was the enemy of both black and blue. And then I'm like, wait, it could be a plant. We could make a plant that has protection from zombies. And so we made it and it was very exciting. I remember when I showed to George. Yeah, yeah, you.</v>
+
+00:06:58.760 --> 00:07:06.110
+<v George Fan>I instantly went out and found 100 copies of that card. I still have, yeah, still 100 copies of Grave Bramble because I was so tickled by</v>
+
+00:07:06.210 --> 00:07:07.420
+<v George Fan>that, that reference. I was so.</v>
+
+00:07:07.430 --> 00:07:22.060
+<v Mark Rosewater>Cool. Yeah, Yeah. So it was one of the things they just kind of worked out perfectly in that one of our favorite things when we do references is things in that it looks like a normal Magic card. You wouldn't necessarily know what it is, but if you know the reference, you get the reference. And it's. Those are really fun to do.</v>
+
+00:07:22.230 --> 00:07:36.460
+<v Steve Sunu>Yeah, I've always enjoyed looking for references in a lot of the games that I played, but Magic is always that special one. When you see the reference and you get the reference, it's so cool. And I think that's why, for me at least, Magic 2015 was so special to see those designed</v>
+
+00:07:36.530 --> 00:07:41.090
+<v Steve Sunu>my cards right? Like, because it was, it wasn't just George, it was a lot of.</v>
+
+00:07:41.100 --> 00:07:42.240
+<v Mark Rosewater>Different. Yeah, a whole bunch of people.</v>
+
+00:07:42.250 --> 00:07:44.170
+<v Steve Sunu>Yeah, that was just so cool.</v>
+
+00:07:45.540 --> 00:07:53.530
+<v Steve Sunu>Let's talk a little bit about as we transition forward, what is it that you are doing here for Wizards, for Magic? I mean, I know you can't say too much spoilers and like.</v>
+
+00:07:53.540 --> 00:07:55.200
+<v Mark Rosewater>Yeah. What are you doing here? Yeah.</v>
+
+00:07:55.240 --> 00:08:00.870
+<v Steve Sunu>Yeah, say very specifically to the Internet on a live stream show. Exactly. No, don't do that. But</v>
+
+00:08:02.200 --> 00:08:07.390
+<v Steve Sunu>but generally talk about a little bit about what it is that you're doing here while you're a contractor.</v>
+
+00:08:07.440 --> 00:08:10.950
+<v George Fan>So I think we've talked about this. I'm getting I'm doing</v>
+
+00:08:11.800 --> 00:08:36.330
+<v George Fan>you guys are letting me do some of like what you think I want to be doing the most, right? And we're mixing that up with like, hey, here's some stuff also with which we think you can you know, your expertise can help us the most too. So I'm trying to do a mix of both. Like Nessa dreams of dreams coming true. That's that part is like getting to actually design magic cards. That's just like that is the best thing ever. So I am on</v>
+
+00:08:37.100 --> 00:08:39.870
+<v George Fan>three different design teams and.</v>
+
+00:08:39.910 --> 00:08:41.000
+<v Mark Rosewater>Each had a different stage.</v>
+
+00:08:41.010 --> 00:08:50.870
+<v George Fan>Too. Yeah, that's the cool bar. I get to experience the three early design stages. So there's there's exploratory that's first that is still on the team with you.</v>
+
+00:08:52.390 --> 00:09:13.090
+<v George Fan>That's that mostly involves like, oh, I'm coming up with I'm like trying to come up with wild and crazy things because it's explored. That's like when you can do that kind of stuff. And it's like Mark telling me, no, we can't do that because of this by the yeah. And then like, oh, maybe this that shows some promise that that kind of thing. Right. And then the other one of the teams I'm on is a vision design.</v>
+
+00:09:13.100 --> 00:09:14.310
+<v Mark Rosewater>Team design.</v>
+
+00:09:14.360 --> 00:09:17.470
+<v George Fan>Yeah, that was my first official design.</v>
+
+00:09:18.590 --> 00:09:38.490
+<v George Fan>Like I first got here and I was just kind of shadowing Mark like falling into meetings. And I I went to a few design meetings for diving and I always had to say people were like, what, what are you on? I'm like, well, I'm not officially on the design team yet, but I've been going to a lot of diving meetings and that was the first time I could say like Mark like officialized it at some point. It's.</v>
+
+00:09:38.500 --> 00:09:47.860
+<v Mark Rosewater>Like, yeah, we had a team member, team member that had a move off the team and I realized there was an opening and so I went and said can George be on the team? They said yes. So I said, OK, George, it's official.</v>
+
+00:09:47.870 --> 00:09:48.610
+<v Steve Sunu>I mean, he was going to</v>
+
+00:09:48.700 --> 00:09:50.950
+<v Steve Sunu>meetings anyway. Yeah, that.</v>
+
+00:09:50.960 --> 00:09:59.890
+<v George Fan>Was the first time I felt for real. Like I could just say the shorter sentence, but I'm on the design team for diving, which was super cool. And then the last one I</v>
+
+00:10:00.750 --> 00:10:25.660
+<v George Fan>there is a set that seemed like very, very cool to me. And I was like, ohh, man, I really wanna work on that. So I kind of like started also going so like, also like doing, they're going to every single one of their play tests. Yeah. And then yeah, that ended up being cricket, which I'm doing, I'm on the set design team for. So like kind of like rounds out. I get to experience all all facets of like design at all different phases.</v>
+
+00:10:25.670 --> 00:10:29.220
+<v Mark Rosewater>So the strategy of being on Magic design teams is just showed to the meeting.</v>
+
+00:10:30.700 --> 00:10:32.030
+<v Mark Rosewater>OK, you're on the team that's.</v>
+
+00:10:33.900 --> 00:10:36.450
+<v George Fan>You keep showing up till eventually like they just give up, they say.</v>
+
+00:10:36.460 --> 00:10:39.430
+<v Steve Sunu>Yeah, you've been here for enough meetings. You know enough.</v>
+
+00:10:39.960 --> 00:10:45.910
+<v Mark Rosewater>But yeah, so George, right now, he is on exploratory, he's on a vision design, he's on a set design. No, no play design for George though.</v>
+
+00:10:45.950 --> 00:10:52.410
+<v George Fan>No, I don't think I'm decent at Magic, but I don't think I'm good enough to be on the play design team.</v>
+
+00:10:52.480 --> 00:11:02.990
+<v Steve Sunu>Well, the important thing is that you are here, you're designing stuff, you're doing what you like, and I personally would love to see what a play design by George fan would look like.</v>
+
+00:11:04.610 --> 00:11:05.860
+<v Mark Rosewater>The green cards are really good.</v>
+
+00:11:05.870 --> 00:11:07.170
+<v Steve Sunu>Yeah.</v>
+
+00:11:07.280 --> 00:11:10.280
+<v George Fan>I'll just like subconsciously boost all the green. That's kind of what.</v>
+
+00:11:10.290 --> 00:11:10.900
+<v Steve Sunu>Yeah,</v>
+
+00:11:12.110 --> 00:11:36.910
+<v Steve Sunu>so we've talked a little bit about your Magic beginnings. Let's talk about your game designer beginnings, because I'm always curious when we talk to people both inside and outside of the building, how they get started on the path to becoming a game design. I'm sure a lot of our viewers are interested in that too. So how do you become a game designer? Like when did you start designing games and when did you consider yourself to be, in your mind, at least, a game designer?</v>
+
+00:11:37.380 --> 00:11:40.200
+<v George Fan>OK. So we can go all the way back, Yeah.</v>
+
+00:11:40.210 --> 00:11:41.360
+<v Steve Sunu>Let's go all the way back.</v>
+
+00:11:41.420 --> 00:11:42.170
+<v Mark Rosewater>In the beginning,</v>
+
+00:11:42.240 --> 00:11:42.470
+<v Mark Rosewater>in the.</v>
+
+00:11:42.480 --> 00:11:43.040
+<v Steve Sunu>Beginning.</v>
+
+00:11:44.560 --> 00:11:45.450
+<v George Fan>George,</v>
+
+00:11:49.000 --> 00:11:49.570
+<v George Fan>He,</v>
+
+00:11:50.740 --> 00:11:54.150
+<v George Fan>his father bought him an Apple 2 computer,</v>
+
+00:11:54.980 --> 00:12:07.550
+<v George Fan>Alright. And I started playing games on that and I realized, hey, you know, like it kind of like the programming language on Apple was very much exposed. It was BASIC. So it was called BASIC. It wasn't a basic right.</v>
+
+00:12:09.030 --> 00:12:10.570
+<v Steve Sunu>We we know what you mean, but like that.</v>
+
+00:12:10.580 --> 00:12:11.670
+<v George Fan>Yeah.</v>
+
+00:12:12.820 --> 00:12:24.390
+<v George Fan>And, you know, being a kid and being kind of like, naturally, like, you know, inquisitive and I was just kind of like, explored, like making little games in Basic. They were not good at all.</v>
+
+00:12:24.460 --> 00:12:25.710
+<v Daniel Ketchum>What was the first game you made?</v>
+
+00:12:25.760 --> 00:12:29.950
+<v George Fan>One of the first ones was this game called George Fans are you dumb?</v>
+
+00:12:31.960 --> 00:12:33.460
+<v Steve Sunu>I know it.</v>
+
+00:12:33.470 --> 00:12:36.560
+<v George Fan>Was was they would ask you on the screen? Are you dumb</v>
+
+00:12:38.190 --> 00:12:41.860
+<v George Fan>if you hit? If you press no, it would ask you again. Are you dumb?</v>
+
+00:12:43.270 --> 00:12:46.430
+<v George Fan>And if you hit yes, it would repeat over and over. You are dumb. You are dumb.</v>
+
+00:12:46.440 --> 00:12:50.530
+<v Steve Sunu>You are dumb. You are dumb. Yeah. Wow. Pretty far.</v>
+
+00:12:51.910 --> 00:12:54.300
+<v George Fan>The game is yeah, yeah, yeah. So,</v>
+
+00:12:55.410 --> 00:12:59.380
+<v George Fan>so that got me into kind of like, OK, well, here's how you cause I also kind of like</v>
+
+00:13:00.780 --> 00:13:03.610
+<v George Fan>there was this magazine called 321 contact back.</v>
+
+00:13:03.620 --> 00:13:04.080
+<v Steve Sunu>Then ohh yeah.</v>
+
+00:13:04.090 --> 00:13:12.430
+<v George Fan>Remember 3 copy the code out of the back of the magazine and like kind of learn how games work, like very, very small games work. So that was that. And then</v>
+
+00:13:13.630 --> 00:13:20.290
+<v George Fan>also there was a cause. I was just, you know, I just loved games ever since I can remember. So</v>
+
+00:13:21.000 --> 00:13:38.430
+<v George Fan>there is this plan. Me and my best friend in 3rd grade, we had, we had this plan. We were like, OK, while everyone else is like playing handball on the, on the playground. We would, we would, you know, sequester ourselves and have like binders and paper. And we were like, let's design some like video games, right? Because back then,</v>
+
+00:13:39.510 --> 00:13:40.880
+<v George Fan>back then video games are more like</v>
+
+00:13:41.730 --> 00:13:57.910
+<v George Fan>these are things like kids play like grown-ups weren't really like that was like the kind of the start of video games. And a lot of games are like, here's stuff for kids to play. It hadn't been accepted as like a the thing grown-ups can play like widely yet. So we are thinking, okay, grownups don't know what kids like,</v>
+
+00:13:58.670 --> 00:14:04.530
+<v George Fan>but we don't know how to program. So like, for real, right? So yeah, so let's design,</v>
+
+00:14:05.390 --> 00:14:11.920
+<v George Fan>let's design games. So when we grow up, let's design games as kids. So when we grow up, we can use these designs.</v>
+
+00:14:11.980 --> 00:14:12.730
+<v Daniel Ketchum>Ohh wow.</v>
+
+00:14:12.740 --> 00:14:15.030
+<v George Fan>And and make them because we know what kids.</v>
+
+00:14:15.040 --> 00:14:18.220
+<v Steve Sunu>Like that shows a remarkable amount of foresight that's.</v>
+
+00:14:18.230 --> 00:14:21.320
+<v Daniel Ketchum>Wow, so if I go to your desk right now I find like the binder?</v>
+
+00:14:21.510 --> 00:14:23.470
+<v Mark Rosewater>And that's how Plants versus Zombies came.</v>
+
+00:14:23.480 --> 00:14:23.860
+<v Steve Sunu>To me.</v>
+
+00:14:24.350 --> 00:14:28.020
+<v George Fan>So I don't think my creativity fully OK. So</v>
+
+00:14:28.990 --> 00:14:32.970
+<v George Fan>my friend, all of the designs were like really creative and awesome. Like</v>
+
+00:14:33.850 --> 00:14:37.700
+<v George Fan>there is one where it's like it was called refrigerator Raid and</v>
+
+00:14:38.360 --> 00:14:53.430
+<v George Fan>you know, it was like you were an Ant and you would go into the refrigerator and fight like all the different kinds of food inside, inside the refrigerator. And then the sequel You were a Banana and a Strawberry is a two player Co-op game and you were fighting against the Ant so was like it had.</v>
+
+00:14:53.440 --> 00:14:54.070
+<v Steve Sunu>They have some.</v>
+
+00:14:54.080 --> 00:14:59.750
+<v George Fan>Like cool stories to them. All of mine were like take George's favorite game at the time.</v>
+
+00:15:01.090 --> 00:15:02.220
+<v George Fan>Change the name</v>
+
+00:15:03.600 --> 00:15:08.670
+<v George Fan>and innovate like a little bit. Yeah. So one of my favorite games was Contra and then when you played.</v>
+
+00:15:08.680 --> 00:15:09.300
+<v Steve Sunu>Country, yeah.</v>
+
+00:15:09.310 --> 00:15:15.810
+<v George Fan>Absolutely. Basically like Aliens plus Rambo. And it was just like super, super awesome side scroller, right? My game,</v>
+
+00:15:16.430 --> 00:15:17.900
+<v George Fan>what's called Massacre,</v>
+
+00:15:19.750 --> 00:15:33.340
+<v George Fan>and it just started these two like 2 like buff dudes running through the jungle with machine guns shooting at aliens also. So it was pretty much Contra, Sure. Yeah. Except my innovation was you would get you would get locked into a room. OK.</v>
+
+00:15:34.060 --> 00:15:39.810
+<v George Fan>And aliens would come jumping at you from all angles and then it would flash on the screen. Massacre zone. Massacre Zone.</v>
+
+00:15:41.970 --> 00:15:47.000
+<v George Fan>OK, but the awesome thing is, like Contra, the series didn't start off very silly.</v>
+
+00:15:47.060 --> 00:15:47.600
+<v Steve Sunu>Right.</v>
+
+00:15:47.830 --> 00:15:49.200
+<v George Fan>It got more silly as</v>
+
+00:15:50.540 --> 00:15:52.060
+<v George Fan>as time went on</v>
+
+00:15:53.300 --> 00:16:02.310
+<v George Fan>to the point, OK, so in my level designs for this early for Massacre, I had the stage where you're going to the desert and you would ride on these robot camels, which is kind of outrageous, right?</v>
+
+00:16:02.360 --> 00:16:05.120
+<v Steve Sunu>Robot camels. Yeah, really great, actually. That sounds.</v>
+
+00:16:05.130 --> 00:16:09.570
+<v George Fan>Awesome, you've gotten to the point in Contra. Contra has robot camels.</v>
+
+00:16:12.670 --> 00:16:15.070
+<v Steve Sunu>Well, you were just ahead of your time then. That's that's really.</v>
+
+00:16:15.080 --> 00:16:22.020
+<v George Fan>Like like I said, I was, I was making these designs and saving them for a later point. So then</v>
+
+00:16:24.310 --> 00:16:27.730
+<v George Fan>so then, yeah, that was like very early on. And then</v>
+
+00:16:28.390 --> 00:16:29.040
+<v George Fan>I grew up</v>
+
+00:16:29.840 --> 00:16:30.360
+<v George Fan>and</v>
+
+00:16:31.430 --> 00:16:45.260
+<v George Fan>I had a, I had a college degree in one of the three things my parents would deem acceptable, which is computer science right there. That's that's legitimate for my parents And</v>
+
+00:16:47.100 --> 00:16:48.900
+<v George Fan>but going into I didn't realize like</v>
+
+00:16:49.840 --> 00:16:53.310
+<v George Fan>so I started off college as a pre Med</v>
+
+00:16:54.260 --> 00:16:54.750
+<v George Fan>and</v>
+
+00:16:55.470 --> 00:17:13.240
+<v George Fan>I had no idea. I thought computer science was like was like more like I was so naive. Like I thought computer science was more like here do electrical engineering like mess with like microchips and stuff. I didn't realize computer science, like programming, is just what I was doing back when I was a kid with like dancing around BASIC, right?</v>
+
+00:17:13.250 --> 00:17:15.380
+<v Steve Sunu>More more complicated George fans, you are dumb.</v>
+
+00:17:17.440 --> 00:17:32.030
+<v George Fan>And so it took me basically failing my organic chemistry class and having to like, reconsider what I'm doing because, yeah, that was one of the other path. Like the three things were acceptable is like to be a doctor or to be a programmer</v>
+
+00:17:32.940 --> 00:17:38.850
+<v George Fan>or Yeah, and to be a lawyer. I think those are the three things my parents have been OK with and, and</v>
+
+00:17:40.360 --> 00:17:57.830
+<v George Fan>I failed being a doctor. So I was like, what else can I do? And I was like, ohh, wait, programming is like something I like doing anyway. So I, the last half of college was me like getting, you know, getting a computer science degree. And then So what drew me to games was that like, so I've been all over the board. Like</v>
+
+00:17:59.740 --> 00:18:19.790
+<v George Fan>when I was a kid, if you you'd asked me what I wanted to do, I would say like I wanted to be an artist. So I spent a lot of time drawing when I was a kid. At some point I wanted to be a musician, I thought. And yeah. And then games is a way like for me to kind of like combine all these things I love and to be able to like kind of have the skills matter in in each like. So</v>
+
+00:18:20.430 --> 00:18:23.480
+<v George Fan>yeah, starting starting out in the games industry, I was actually a programmer,</v>
+
+00:18:25.500 --> 00:18:32.350
+<v George Fan>but I got to do a little bit of a little bit of music here and there. And then when I transitioned to becoming a designer was just when</v>
+
+00:18:34.330 --> 00:18:51.760
+<v George Fan>there was another thing of like, you know, George, you're not that good of a programmer, but you can design pretty well. It's just a matter of, like, finding what you're good at, right? Like, yeah. So yeah, that's kind of how I just like this weird path of ending up as the designer. I mostly just focus on design nowadays, so. Yeah.</v>
+
+00:18:51.830 --> 00:18:52.980
+<v Steve Sunu>So you</v>
+
+00:18:54.610 --> 00:18:59.000
+<v Steve Sunu>obviously Plants versus Zombies is probably your most well known game</v>
+
+00:19:00.300 --> 00:19:06.480
+<v Steve Sunu>because I I discovered your work when we talked about this previously on a little game called Insaniquarium.</v>
+
+00:19:06.530 --> 00:19:07.580
+<v George Fan>Yes, where the game the.</v>
+
+00:19:07.590 --> 00:19:15.840
+<v Steve Sunu>Whole concept of this game, I love this game is you're like feeding fish. That's basically the game, right? Yeah, you.</v>
+
+00:19:16.290 --> 00:19:23.940
+<v George Fan>Feed fish. You fight aliens and then you, the fish in this game, poop money. So that's all you have to know.</v>
+
+00:19:25.840 --> 00:19:32.270
+<v Steve Sunu>But yeah, so you were Popcap and Santa Aquarium, then Plants versus Zombies, which became sort of a runaway success.</v>
+
+00:19:32.680 --> 00:19:40.700
+<v George Fan>Yes, yeah. I don't think I could have ever predicted how crazy like big it was gonna become. Like, I don't think, I think</v>
+
+00:19:41.400 --> 00:19:51.590
+<v George Fan>if you think that, like if you think that any of your games are gonna be that big, it's just like, I don't, I don't know, You just, you can't, right? Just unfathomable, right. And</v>
+
+00:19:52.420 --> 00:19:54.530
+<v George Fan>yeah, so while we were making it, it was like</v>
+
+00:19:55.620 --> 00:20:05.450
+<v George Fan>even the people at Popcap, they're like, who like, what is this game, right. Like it's so weird. It's it's a weird game, but it was even weirder for like what Popcap was doing at the time.</v>
+
+00:20:06.780 --> 00:20:27.270
+<v George Fan>What does this game with like, why are why are zombies fighting plants? Right? That seems so random. And it was like it was more like because podcasts really known for their their casual stuff. It was more hardcore than any, like it's not a hardcore game, but it's like leans toward that side more than any Popcap game before.</v>
+
+00:20:27.280 --> 00:20:29.690
+<v Steve Sunu>It it was a level above what they were doing at the.</v>
+
+00:20:29.700 --> 00:20:30.490
+<v George Fan>Time, So I think</v>
+
+00:20:31.580 --> 00:20:36.940
+<v George Fan>I think it was a surprise to everyone and pop cap like how well that game did.</v>
+
+00:20:37.180 --> 00:21:00.490
+<v Steve Sunu>I always think it's really like, it's obviously Mark you Grave Bramble modeled that for the plants and plants versus zombies. But I think it's interesting that people were thinking like, who is this? Like why are plants fighting zombies when in magic that happens literally every day? It's like, why is it merfolk holding, like driving a car while holding a sword and attacking a</v>
+
+00:21:01.870 --> 00:21:09.660
+<v Steve Sunu>magical being that is an ally to your opponent on the battlefield? Why is that happening? And just like, no, it's a game, that's why.</v>
+
+00:21:09.710 --> 00:21:22.940
+<v George Fan>Right. And before that there I remember before grave Bramble I remember really liking the Golgari Guild because they had literal. I think shambling shell was one the creature type plant zombie I think.</v>
+
+00:21:23.110 --> 00:21:23.600
+<v Steve Sunu>Right.</v>
+
+00:21:23.610 --> 00:21:24.820
+<v Mark Rosewater>Yeah, we were actually</v>
+
+00:21:26.010 --> 00:21:34.100
+<v Mark Rosewater>question we're talking about the the conflicts of the colors and it dawned on us that the black green conflict is Plants versus Zombies I.</v>
+
+00:21:34.110 --> 00:21:34.450
+<v Steve Sunu>Raised my.</v>
+
+00:21:34.460 --> 00:21:36.190
+<v George Fan>Hand I have suggestion.</v>
+
+00:21:38.910 --> 00:21:45.960
+<v Steve Sunu>I and then, uh, so you, you did Plants versus Zombies, very, very successful. And you also did Octogen. Yeah, right.</v>
+
+00:21:46.110 --> 00:22:08.400
+<v George Fan>Yeah, that came about. I started doing game jams and one of them I did was Ludum Dare. That's a 48 hour game jam where one person has to make a complete game in 48 hours. And it appealed to me because remember how I was saying I like to do like the art and music too. So that would make like in 48 hours one person has to do the art, the music,</v>
+
+00:22:08.510 --> 00:22:10.520
+<v George Fan>the programming and the design for a game.</v>
+
+00:22:10.530 --> 00:22:13.750
+<v Steve Sunu>Does that sound as hard as it is that actually as hard as it sounds?</v>
+
+00:22:14.460 --> 00:22:20.060
+<v George Fan>So making a game takes many people many years. Yeah. So coming up. Yeah, it's like,</v>
+
+00:22:20.990 --> 00:22:21.360
+<v George Fan>I mean</v>
+
+00:22:22.180 --> 00:22:52.410
+<v George Fan>like other. So for the for instance, the equivalent of like they have game jams for like music kind of things. The equivalent of that would be coming up with a piece of music in 30 minutes. Like right now they would give you that. So so game in 48 hours is yes, like that is like you have to keep the scope really small. Obviously you're game is not going to be super polished. You just have to come up with like the nugget of what's fun. So, so the way they keep you honest is they give you a theme at the beginning of the jam. And the theme we got for that,</v>
+
+00:22:52.530 --> 00:23:09.090
+<v George Fan>don't want that one was a evolution. So I don't know why I just instantly thought of, OK, I wanna make a game where you start off with just a few of something and then you keep adding more and more to that. And I just came up with the idea. I don't know why my brain thinks this way of an octopus with two tentacles.</v>
+
+00:23:09.850 --> 00:23:17.500
+<v George Fan>And you'll the upgrade track as you evolve like more and more technical. So you you go from 2:00 to 3:00 to all the way up to 8. And that's like the full octopus, right?</v>
+
+00:23:19.250 --> 00:23:19.810
+<v George Fan>And</v>
+
+00:23:20.460 --> 00:23:24.900
+<v George Fan>so you have this octopus with two tentacles. And I think</v>
+
+00:23:26.110 --> 00:23:55.270
+<v George Fan>a space I'm familiar with is like the defense space. So I was like, OK, what what's gonna happen? There's gonna be submarines coming at you from all sides. So you kind of have to sit in the middle and defend against them. It's kind of like a bizarro tower defense if you think about it. Like where instead of having the the five lanes in Plants versus Zombies, it's like each arm is one of the lanes kind of so you can so you can blow up submarines, collect DNA points, which you can use to buy upgrades for your arms. So you can get like</v>
+
+00:23:55.680 --> 00:24:22.150
+<v George Fan>like, so it's a the theme is evolution. So I was like, why not just evolve one of your tentacles into a snake? So and they shoot venom at the summaries. It's that it's the pea shooter of the lock to get in. Right. All right. And then I was like, what would look cool on an octopus? Like a snake in one hand and a lobster claw on the other, right. So yeah, I had a lobster claw that's kind of like the chomper. It's the close range, close range, heavy damage.</v>
+
+00:24:22.200 --> 00:24:24.800
+<v Steve Sunu>So you just, you just kept being like, what would look cool on the octopus?</v>
+
+00:24:25.610 --> 00:24:39.080
+<v George Fan>Yeah, I wanted to get an elephant trunk in there, kind of like. So that's awesome. That, like, blows the submarines back. Yeah. Wow. Yeah. So I did that in 48 hours. And then I showed it to some friends and they were like, they're saying like, Hey,</v>
+
+00:24:39.980 --> 00:24:47.870
+<v George Fan>this is really like they, they just played. They played through the thing and then it kept kind of playing. So I was like, ohh, there maybe there's something like I like to have like a bass, a core of like</v>
+
+00:24:48.490 --> 00:24:59.790
+<v George Fan>prototype of what's fun before I started working on it more because I feel like yeah, like getting it to getting a game to that point, just like having the base of the game be fun is such a hard thing to find. So I</v>
+
+00:25:00.760 --> 00:25:04.160
+<v George Fan>I haven't worked on a game yet. Where of where</v>
+
+00:25:04.950 --> 00:25:20.080
+<v George Fan>I don't have the core of what's funny. I imagine that would be really hard. I I don't know how other people do it, but the thing you have isn't like fully formed yet. So you keep the fun isn't there right away. And I know I know game. Some games are made this way and then you kind of like pray and hope that</v>
+
+00:25:21.180 --> 00:25:42.230
+<v George Fan>and, and in completing the game and adding all the elements that are supposed to be there. The fund will appear at some point when everything meshes together. But I generally don't work that way. I like, I like to start really with like a simple framework and I make sure that's already fun. And then I just build on that because I kind of like it sets a path that I know at the very least it'll be at least this one, right?</v>
+
+00:25:42.300 --> 00:25:51.510
+<v Steve Sunu>Yeah, that's a really interesting approach, I think because, and that's a really good transition to the next thing that we talk about, which is the current thing we're talking about, which is game design. And everybody</v>
+
+00:25:51.580 --> 00:26:11.200
+<v Steve Sunu>obviously has different approaches to game design. And here's the thing, guys, there's a Q&amp;A thing at the bottom there. If we have time, we will absolutely take some questions for George and Mark, if you have them, please put them in the Twitch chat. We've got people monitoring, but talking about game design specifically approaches to that. George, you just told us sort of what your approach is. You start with that nugget of fun and you expand out which.</v>
+
+00:26:11.210 --> 00:26:13.020
+<v Daniel Ketchum>Is really great. Yeah, with the fun.</v>
+
+00:26:13.030 --> 00:26:18.060
+<v Steve Sunu>Yeah, makes sense. Mark, in your experience as a magic designer, is that also been sort of where you start?</v>
+
+00:26:18.070 --> 00:26:22.620
+<v Mark Rosewater>Out with well, I'm in a different My job is to take a game that's already fun</v>
+
+00:26:22.700 --> 00:26:52.790
+<v Mark Rosewater>Andrew and and make new versions of it. So like I don't have to make the fun of magic is pretty baked into magic. So I mean, I'm always trying to figure out how to make it different. So there's a different set of skills of take the same game and make variations of it versus make a brand new game. So like in some ways George and I work in very different areas where like I'm like, OK, it's time to make the 100th version of magic. Why is it different this time? So yeah, how do you keep it fresh? And so a lot of what magic is about is look, the core. It's not like magic</v>
+
+00:26:52.860 --> 00:27:19.980
+<v Mark Rosewater>that fund the core of magic is really, really fun. It's just how can we layer stuff on top of it? How can we do something that's a new twist on things? So it's a little bit different. I'm not. I agree with George that we start with a brand new game. Like you want the fun front and center. When you're building on a game that already kind of has the fun baked in, you start focusing on some other stuff. So when I start a game or expansion, for example, it's like, well, what makes this expansion unique? Why is? Why is this thing not just something we've seen before?</v>
+
+00:27:21.110 --> 00:27:23.030
+<v Steve Sunu>That's different. Yeah. Yeah. I mean, I think</v>
+
+00:27:24.080 --> 00:27:35.330
+<v Steve Sunu>not only is that different, I think there it's it's cool that magic already has that nugget of fun. So when you when you came into the building was like, Oh, I already know this game is fun. Now all I have to do are like the other the other things that I would normally.</v>
+
+00:27:35.340 --> 00:27:45.750
+<v George Fan>Do yeah, Magic is like one of the most fun games I've ever played. And so like, yeah, getting to build on top of that in some in some sense it feels like</v>
+
+00:27:46.840 --> 00:28:04.600
+<v George Fan>wow, what can I even do to make this game like better? It's almost like wow, I don't really know where to go because there's almost no like magic is already such a great game. So it's like really kind of it's been, yeah, it's been more challenging than I expected to kind of find like</v>
+
+00:28:05.340 --> 00:28:09.710
+<v George Fan>new things that are like just as good as what's been done before, but just feel fresh too.</v>
+
+00:28:10.380 --> 00:28:21.370
+<v Mark Rosewater>And the other thing that George is experiencing this is like, George will come up with an idea and like, ohh, yeah, six years ago we did that, you know, like, ohh yeah, we tried that on nine years ago on this set and, you know.</v>
+
+00:28:21.380 --> 00:28:25.910
+<v George Fan>All things fresh to me, but you guys have already done that and you already know how that ended up so.</v>
+
+00:28:25.970 --> 00:28:31.640
+<v Steve Sunu>Yeah, talking a little bit more generally, what do you look for</v>
+
+00:28:32.880 --> 00:28:43.960
+<v Steve Sunu>consider when you're designing a good video game versus a good tabletop game, Like what principles are similar, what principles are different, what do you look for when you consume it, that sort of thing?</v>
+
+00:28:44.270 --> 00:28:45.150
+<v George Fan>Yeah. So</v>
+
+00:28:45.850 --> 00:28:51.630
+<v George Fan>one of the OK, so a key difference is like in tabletop</v>
+
+00:28:52.410 --> 00:28:55.790
+<v George Fan>versus video game. In tabletop, you</v>
+
+00:28:56.480 --> 00:29:10.290
+<v George Fan>every time you have to add any like bookkeeping kind of things like you have to be very careful about that, right? You can't you can't go overboard in that you have a lot more leniency when you're when you're doing video games because the computer like keeps track of everything for you. And so</v>
+
+00:29:11.880 --> 00:29:13.730
+<v George Fan>something that I've I've, you know, I've been</v>
+
+00:29:14.720 --> 00:29:15.060
+<v George Fan>like,</v>
+
+00:29:15.770 --> 00:29:32.260
+<v George Fan>like Magic because it's played as, you know, a tabletop game or like a card game in front of like, you know, a real game in front of people. Like you kind of have to make sure you're not overdoing like the bookkeeping aspect of it. So</v>
+
+00:29:33.120 --> 00:29:46.610
+<v George Fan>whereas like a like a video game, you probably wouldn't think, ohh, I can't you know, it's it's tricky if I have counters and tokens in a in the same set, but or, or like on too many cards in the set. But yeah, you just have to keep track of like, OK,</v>
+
+00:29:47.540 --> 00:30:17.950
+<v George Fan>is too much because it's it's really easy to like have the player spend too much time fiddling with their dice or, or tokens. And then it kind of breaks the flow a little bit of the game when you're like, OK, what was I doing again? Like you like you start before you attack. You're like, let me casts a bunch of things and you're like, hey, what was my attack going to be again? Because you want to keep that that flow going. Whereas in like video games, you have to worry about that a lot less. In video games you get like it's really hard to make a tabletop game that has to do with like Twitch</v>
+
+00:30:18.050 --> 00:30:19.370
+<v George Fan>reflex kind of stuff.</v>
+
+00:30:21.740 --> 00:30:52.260
+<v George Fan>So like any game with like any video game with action, it's it's it's hard to translate to like a board game, right? Strategies, like a lot, a lot easier to do. But anything that requires like reflexes or like, OK, if you don't do this before a certain time or like, yeah, like a lot of platforming kind of concepts don't translate over something that's I found that's that tabletop games can do is like the social element is, is is a lot easier to come by like as like, so I'm an indie</v>
+
+00:30:52.400 --> 00:31:21.910
+<v George Fan>indie developer and my teams are usually like 3 people, right? So yes, there are multiplayer game experiences, but usually that's why a lot of indie games are usually single player, more single player experiences. Because once you go multiplayer, you have to build like you just need a bigger team usually. And you need like to build that back end and everything. And even then, it's like a lot of like it's so easy to design like a tabletop game with like that incorporates like a cool, like social experience, like you like,</v>
+
+00:31:22.400 --> 00:31:37.100
+<v George Fan>like you like trying to trying to decide with your teammates what you're going to do or like having moments where like, ohh, you're all laughing around the table. Something funny happened in the game. Whereas like that is, that is a lot harder to do in video games, at least in the indie space for sure.</v>
+
+00:31:38.400 --> 00:31:38.610
+<v Steve Sunu>Yeah.</v>
+
+00:31:38.620 --> 00:32:08.210
+<v Mark Rosewater>Mark thoughts. I mean, I, I have not really made any video game, so I'm much more well versed than tabletop. But one things I know that we worry a lot about from tabletop, I mean, we make magic in digital forms. And so a lot of what we do is we talk about what works in digital and what works in paper as far as the magic experience. And what we find is very interesting is there's certain things that work really well on tabletop that digital magic has trouble with. And there's certain things that work like it's hard for tabletop to do it, but digital match does it really well. And so</v>
+
+00:32:08.320 --> 00:32:21.460
+<v Mark Rosewater>for us, there's a delicate balance because magic has exist in both worlds, right? And so like we can't make it so tabletop friendly that it's not video friendly. We can't make it too video focus that it's not tabletop friendly. So there's there's a gentle balance we have to reach.</v>
+
+00:32:21.470 --> 00:32:38.080
+<v George Fan>There that was, yeah, that was a surprise to me. I heard people say like that's not going to work in very well in digital. I was like, ohh, yeah, I hadn't even thought of it that way. So an example is like something with that could trigger on all different features or something like that. You have to basically go through all creatures or anything.</v>
+
+00:32:38.380 --> 00:32:46.850
+<v George Fan>Whereas in tabletop you would just like, you would just instantly like. You wouldn't even bring up all those prompts, right? That's an example.</v>
+
+00:32:46.860 --> 00:33:08.400
+<v Mark Rosewater>Of some of the things we talk about, like how many clicks something is like sometimes we'll make an effect, we'll go that's like 4 clicks, which is on the video game there's a lot of clicks because one of the things that's interesting on a tabletop is like humans are really good at certain things and not great at others. And computers are really good at some things. And so there's things that computers are great at that humans aren't good</v>
+
+00:33:08.470 --> 00:33:32.400
+<v Mark Rosewater>and that's better for video, but there's things that humans are really good at, the computers aren't particularly strong at. Like the computer has to be very logical. So humans will just jump over things that don't make sense. And so we can do things in tabletop. We're like, no, look at the just if it's OK. But once you apply it, like once you have to spell it out and have clicks, it just becomes so complicated. So it's really weird how some things are easier in tabletop, some things are easier in video. They're just different kinds of things.</v>
+
+00:33:33.080 --> 00:33:36.840
+<v George Fan>Yeah, I didn't even consider going the other way. Yeah, that's that's really, that's really neat.</v>
+
+00:33:37.160 --> 00:33:42.450
+<v Steve Sunu>So you've both been doing this for a long time as your as your career designing games, which is really cool.</v>
+
+00:33:43.820 --> 00:33:47.400
+<v Steve Sunu>How do you feel like game design has changed in the last 20 years?</v>
+
+00:33:48.310 --> 00:34:18.820
+<v Mark Rosewater>Well, here's the first big thing is I'm older than George. When I was a kid, you didn't tell people you played games. It was like kind of something that you and your fellow game players knew that you played. But I mean like socially, like it wasn't you weren't proud of your game playing. It's kind of like, you know, it wasn't something where game playing was seen. This is tiny niche thing. And flash forward now we're like, I'm a gamer, a loud and proud like everybody. Like there's a stat. I saw where they asked boys and girls</v>
+
+00:34:18.990 --> 00:34:24.790
+<v Mark Rosewater>age. I think it was 12 to 18. Have you played a game in the last 30 days?</v>
+
+00:34:25.530 --> 00:34:55.480
+<v Mark Rosewater>Of the girls, of the boys, 99% that they had and of the girls, 94% said they had Wow. And so the point is like, everybody plays games. I mean, sometimes on the phone, whatever. I mean, there's different ways to play, but like, it's not like, oh, it's playing games. This odd niche thing. Everybody plays games there different kinds of games. But I mean, everybody plays games. And that's one of the biggest differences is like, you can just I play games. You can be proud of playing games. It's not that's such a different</v>
+
+00:34:55.550 --> 00:35:26.510
+<v Mark Rosewater>world where they go way back when it was sort of like something you did, but you didn't do it in public or it wasn't something you were you didn't like announce. Hey, glad to meet you. I'm a gamer. That wasn't something you tended to do. So that's to me is one of the biggest differences. The other major difference is technology. Sure. I'm saying like George was saying earlier about how when you started playing like the Internet wasn't really a thing, like when Magic started. Like I remember when I traveled from Los Angeles to San Francisco, and in San Francisco there were cards that they wanted to trade</v>
+
+00:35:26.580 --> 00:35:50.140
+<v Mark Rosewater>or that no one will like, no one wanted in LA, but they really wanted them in San Francisco because the media game, San Francisco, just different. And the idea like, why would you want that card? Because the Internet wasn't really a thing yet. And so there was very like localized. But now I make a deck, people like somebody in Singapore can see it and play like it's so universal. And I think the technology and the communications has had a huge impact on how games work.</v>
+
+00:35:50.980 --> 00:35:52.410
+<v Steve Sunu>In terms of design, does that</v>
+
+00:35:53.890 --> 00:36:12.590
+<v Steve Sunu>little bit, does that present a little bit more of a challenge, knowing that there's so much shared information now that people could very much figure out exactly how to Crowdsource, how to best play the game, or how to best conquer a level? Is that caused any frustration, or has it just been another welcome challenge to continue to up your game?</v>
+
+00:36:12.900 --> 00:36:19.360
+<v George Fan>I can think of an example that does show like, OK, here's a sign of the times how things have changed. So</v>
+
+00:36:21.160 --> 00:36:51.030
+<v George Fan>in Diablo two to three, they change how the skill system kind of worked where in Diablo 2, like once you allocated one of your skills, it's just like permanent. You can't you can't undo it. One of the reasons they did it the way in Diablo 3 is because information is so prevalent that people just look up the best builds anyway. So they kept the skill system in Diablo 3 a lot more free form where you could just respec pretty much for free. And you could, you know, you can change this skill to this one just to experiment and lets you</v>
+
+00:36:51.140 --> 00:36:59.500
+<v George Fan>they are more, which I think it's because like, if it's permanent these days, you just go look it up, right? If it's if it's free form,</v>
+
+00:37:00.140 --> 00:37:30.550
+<v George Fan>maybe it's more work, like maybe there's some fun and experimenting you. Maybe it's more work to like, you know, tab out of your game to go to like look up the best build. Or there's some people that might enjoy like, I want to find out the best build on my own, right. And that's just like, that is an example of like something that's a sign of the times like that, that design change from 1. You know, I think there were like 10 years between at least between between Diablo 2 and Diablo 3. And so yeah, that's that's an example of like here is how one of one aspect of design has changed since information became a lot more like</v>
+
+00:37:30.650 --> 00:37:31.700
+<v George Fan>distributed between.</v>
+
+00:37:31.710 --> 00:37:36.900
+<v Mark Rosewater>Everything. So another real famous example. So the original Minecraft, the very first Minecraft, when you played</v>
+
+00:37:38.040 --> 00:38:08.210
+<v Mark Rosewater>that like the even the concept that there were recipes, like you had to figure that out. It wasn't something that was a known thing, you know, I'm saying. And the idea like now it's like, ohh, let me tell you the recipes. But like when you remember Ken Nagle actually play, I mean, he was playing Minecraft like the first month it came out and he was describing them to us and he was like trying to learn things as he played because it never happened before. Like, oh, I did this and all of a sudden this happened and I didn't even know you could do that. And that the idea of the discovery, which was just possible</v>
+
+00:38:08.280 --> 00:38:25.540
+<v Mark Rosewater>even, you know, Minecraft what, 10 years ago, 15 years ago, I mean, not even that long ago and like it just you could explore and now it's like you would look it up two seconds later. There's no, well, I might as well tell you the recipes because that's not the discovery of them is not going to be part of the game. And so that is a huge difference.</v>
+
+00:38:25.610 --> 00:38:26.670
+<v George Fan>Yeah, in Minecraft,</v>
+
+00:38:27.450 --> 00:38:51.000
+<v George Fan>I remember also if you if you played in those first months, you had people would direct you to this YouTube video telling you here's how you survived the first night in Minecraft. I don't, I like, I think if that video didn't exist, there would be a lot fewer people playing Minecraft. So like that's another example, like, OK, like the Internet makes. Well, I think maybe they're, they're thinking like, on one hand they wanted people to do the discovery, but it was so like,</v>
+
+00:38:52.160 --> 00:38:55.670
+<v George Fan>like, what do you have to do first? You have to use your hand to punch a tree</v>
+
+00:38:57.230 --> 00:39:06.040
+<v George Fan>area like intuitive, right? So that's something that requires you to like watch a video. The video tells you ohh, press go up to a tree and punch it to get wood from it. So</v>
+
+00:39:07.330 --> 00:39:23.180
+<v George Fan>maybe because my, like, the people who made Minecraft knew like the the Internet would just spread information like this. That's how it could like, that's how they could get away with, you know, not including something that that is, you know, like openly taught the player how to start the game. Right. So yeah.</v>
+
+00:39:23.290 --> 00:39:35.520
+<v Steve Sunu>Well, yeah, that's a lot of and like design is you guys work on some great design and we have another different kind of design that we want to show off today. Check out that segue. Look at that segue.</v>
+
+00:39:36.700 --> 00:39:56.720
+<v Steve Sunu>Yeah, we are. We have some really cool things. I'm sure people noticed here on the table that we've got a little play space set up and this is these are we're showing off some minis from our friends of Wiz kids, the creature forge miniature line. And these are some pretty cool creature miniatures based off of the creature tokens of magic, right, Daniel?</v>
+
+00:39:56.770 --> 00:39:57.680
+<v Daniel Ketchum>Indeed.</v>
+
+00:39:57.930 --> 00:40:07.440
+<v Steve Sunu>So the things that the ones that we're showing off today, we have 3 new ones and two ones that have already been. So in the upper upper part of the screen, there you can see the soldier.</v>
+
+00:40:07.520 --> 00:40:26.250
+<v Steve Sunu>Token which has already been seen that's based off of these scars of Mirrodin soldier token. So Mark Martin point to there we go Yep and then in the center there we've got goblin tokens. Those are based on the shards of Alara Jund goblins. And then at the very bottom we have zombies which were based off the creature token from and kept.</v>
+
+00:40:27.140 --> 00:40:37.720
+<v Steve Sunu>So yeah, so and then, and then you can see we're slowly panning over to. You can see on the on the side of the screen there, we've got saproling tokens. Those first showed up.</v>
+
+00:40:37.730 --> 00:40:39.000
+<v Mark Rosewater>What sound does a sampling?</v>
+
+00:40:39.080 --> 00:40:42.520
+<v Steve Sunu>That I don't know. You're the plant expert here, George. What?</v>
+
+00:40:43.820 --> 00:40:45.910
+<v George Fan>Of a saproling falling in the forest.</v>
+
+00:40:46.120 --> 00:41:14.190
+<v Steve Sunu>If nobody's around here comes around. So yeah, these are all made by Wiz kids and they're gonna be coming out in September in randomized packs. And there will be 28 figures in total, which is a lot, a lot of figures in total, $3.49 of MSRP. And those will be available, like I said, in September. And you should inquire at your local game store to see if they're going to be available in your area.</v>
+
+00:41:14.370 --> 00:41:22.480
+<v Steve Sunu>So Daniel, you work on the franchise team. I do. And this is this is a project that's very much in the franchise teams purview.</v>
+
+00:41:22.490 --> 00:41:29.980
+<v Daniel Ketchum>Right. Yeah, cuz I mean the franchise team, we're primarily concerned with efforts of expanding match beyond the card frame and this certainly qualifies.</v>
+
+00:41:30.610 --> 00:41:41.780
+<v Steve Sunu>So The thing is it's difficult to see on the shots we have. We're getting as close as we can without really getting in and out of focus. But the detail on these figures is actually pretty.</v>
+
+00:41:41.790 --> 00:41:44.350
+<v Daniel Ketchum>Amazing. So pleased with how they turned out. Yeah,</v>
+
+00:41:44.430 --> 00:41:55.150
+<v Daniel Ketchum>I mean, so Matt Danner and I have been working with Wizkids to figure out exactly, yeah, what would be the best art to translate into tiny little figures. I didn't realize there were so small.</v>
+
+00:41:55.160 --> 00:41:55.830
+<v Steve Sunu>Right. Yeah.</v>
+
+00:41:55.840 --> 00:42:04.120
+<v Daniel Ketchum>But because we always talked about how this pull this out of frame your how big these would be, but I'm shocked at how tiny they are yet how detailed they.</v>
+
+00:42:04.130 --> 00:42:04.600
+<v George Fan>Are yeah you.</v>
+
+00:42:04.610 --> 00:42:07.960
+<v Daniel Ketchum>Did a really nice job transferring all the detail from the art into these.</v>
+
+00:42:07.970 --> 00:42:13.910
+<v Steve Sunu>Skulls, so it's really tough to see on just on camera, but when everybody out there, if they do pick them up,</v>
+
+00:42:14.450 --> 00:42:42.340
+<v Steve Sunu>you actually pick them up and look at them. The level of detail on the paint we were saying before the show is just amazing. If you get this goblin token, for example, you can see that there's a little I'm gonna see if I can get my hand frame a little here you can see the skull that he wears a hat under the skull. You can see his eyes and it's again tough to see on camera, but there are little red pupils in the eyes and that level of detail is just really, really cool. I think so. We wanted to</v>
+
+00:42:43.570 --> 00:42:58.770
+<v Steve Sunu>display the figures this way at least partially to demonstrate what they look like in a play environment, but also to show that they can be used for a lot of different things, right? Obviously, if you wanna put these on top of your on top of your creature tokens when you're playing Magic. If you</v>
+
+00:42:59.970 --> 00:43:00.130
+<v Steve Sunu>of</v>
+
+00:43:00.900 --> 00:43:15.000
+<v Steve Sunu>you know a a planeswalker that summons zombies and you wanna make make a little 2 zombie, you can use these for that. But you can also use them for miniatures in a in a tabletop game you can. They would look very good, just as on your desk if you wanted to show off your magic magic.</v>
+
+00:43:15.010 --> 00:43:30.420
+<v Daniel Ketchum>Fandom. That way we put some care into making sure, I don't know if the Alara goblin or whatever is the most iconic goblin, but one of the things we were careful about is knowing that they would be small is making sure that the different art that we picked would yield very different silhouettes. So</v>
+
+00:43:30.840 --> 00:43:40.480
+<v Daniel Ketchum>these are on a table. When you've got a whole bunch of different characters, you could easily parse them and keep them and tell them apart just at a glance. And so I'm really, really pleased that was the case, that they came out this way.</v>
+
+00:43:40.530 --> 00:43:49.500
+<v Steve Sunu>Yeah, and to be clear, some of us have at least I only saw these for the first time this week as they came in for the show.</v>
+
+00:43:50.760 --> 00:43:59.900
+<v Steve Sunu>We're focused on the goblins again here, but you can really see how how detailed they are in that shot even at a glance. And that's, that's Mark's Mark's hand moving them so.</v>
+
+00:43:59.910 --> 00:44:00.310
+<v Daniel Ketchum>That you can.</v>
+
+00:44:00.320 --> 00:44:02.530
+<v Steve Sunu>Sort of see that this is indeed live.</v>
+
+00:44:04.060 --> 00:44:06.500
+<v Daniel Ketchum>How many of the So this is it. We've only revealed these five of.</v>
+
+00:44:06.510 --> 00:44:14.440
+<v Steve Sunu>The turn, as far as far as I'm aware, yeah, I know that the soldier and the spirit which you which mark will move into frame. That's the spirit from shadows over Innistrad.</v>
+
+00:44:14.450 --> 00:44:15.700
+<v Mark Rosewater>That's the spirit, yeah.</v>
+
+00:44:17.130 --> 00:44:34.480
+<v Steve Sunu>Ah, yes, we like to have fun here. We like to have fun. But yeah, it's amazing the level of detail on these figures. And I think the franchise team did a great job at making sure that they would they would look very. When you look at these, you can tell which art that it is an art from a creature token.</v>
+
+00:44:34.490 --> 00:44:47.140
+<v Daniel Ketchum>There's one, there's a couple that I'm very excited about, so hopefully you learn about them so I can talk about them at nauseam on Twitter. But yeah, we obviously Zombie Goblin, we tried to key in on some creature types that</v>
+
+00:44:47.240 --> 00:44:51.600
+<v Daniel Ketchum>tend to show up a lot. So in those twenty you get a good variety, but there are a few in there that yeah, especially.</v>
+
+00:44:51.610 --> 00:45:17.380
+<v Steve Sunu>Yeah, like we said, 28 different figures, randomized packs coming out in September. So please inquire your local game store so that they can order them for you and you can have your own place space with cool magic token figures. It's really great. So thank you so much to Wiz Kids for providing these first to show off, very, very happy to get to show a cool thing on the stream. So we're going to go ahead and move over to Q&amp;A and</v>
+
+00:45:17.450 --> 00:45:33.630
+<v Steve Sunu>I've I've been routed a couple of questions from our Twitch chat. We don't have time for a whole lot of them, but so George, this one is for you. What is your favorite draft set of all time and why? And I think this is actually a good question for all of us too to talk about our favorite drops, but George is specially.</v>
+
+00:45:34.260 --> 00:45:37.850
+<v George Fan>So have you heard of a draft set called Rise of the Eldrazi?</v>
+
+00:45:37.860 --> 00:45:40.250
+<v Steve Sunu>Of course you've heard of Rise of the Eldrazi.</v>
+
+00:45:40.320 --> 00:45:48.440
+<v George Fan>Well, you always remember how I was infatuated with like the 88 force of nature. Yeah, Try 1515 in this set, right? Yeah,</v>
+
+00:45:49.100 --> 00:45:54.890
+<v George Fan>it was just like, OK, I heard, I heard it described as battle cruiser magic, right? Or you can just where you can just turtle up,</v>
+
+00:45:55.640 --> 00:46:05.180
+<v George Fan>make like build some walls early defense and then just like have like, you know, in and resale draws you when you casts an 88 annihilator 1.</v>
+
+00:46:05.930 --> 00:46:35.900
+<v George Fan>It's the games not over. That's just like the beginning of the game, like, and then you wait for your opponent to cast the next big thing. And then you're just like haymaker after haymaker. And I I think I thought that was, you know, that the excitement level would just like was like so epic. And I just like, yeah, big creatures. I'm like, you know, a good decent amount Timmy. So I I love big creatures in general. So yeah, and it just I felt like it was, you know, really well balanced set had a lot of other strategies to try. Like there was a defenders</v>
+
+00:46:35.980 --> 00:46:53.820
+<v George Fan>team level you could go level up, you could do like I think it was like like magic does a lot of instance and sorcery matters now. But it was one of the early like you could draft a kilm theme with distortion strike and rebound it and just like attack, you know, for unblockable turn out like you for two turns in a row. So yeah, I think,</v>
+
+00:46:54.560 --> 00:47:15.570
+<v George Fan>I think that's gotta be my favorite draft set. I I made. It's it's I made a cube for that set. So it's like I could, you know, I could relive it, but I could also put on my designer hat and go, hmm, I think I wanna, I can tweak it a little bit to make it even even awesomer. So yeah, that's my answer for best drafts out of all time.</v>
+
+00:47:15.620 --> 00:47:16.610
+<v Steve Sunu>OK, so</v>
+
+00:47:17.540 --> 00:47:23.850
+<v Steve Sunu>open opening up a random, any random pack of Rise of the Eldrazi. What card are you most happy to see for PAC1? Pick one.</v>
+
+00:47:23.940 --> 00:47:25.250
+<v George Fan>If I want to win.</v>
+
+00:47:26.870 --> 00:47:27.520
+<v Steve Sunu>It's.</v>
+
+00:47:27.690 --> 00:47:30.360
+<v George Fan>Eldrazi conscription. OK, alright.</v>
+
+00:47:30.370 --> 00:47:30.660
+<v Daniel Ketchum>Good.</v>
+
+00:47:30.670 --> 00:47:35.520
+<v George Fan>Sounds good alright, keeps me open and it's just insane like yeah, that's.</v>
+
+00:47:35.670 --> 00:47:40.900
+<v Steve Sunu>I have fond memories of casting Eldrazi conscription. Invisibility draws a limited mark. What about you? Favorite limited? Limited.</v>
+
+00:47:40.910 --> 00:47:53.440
+<v Mark Rosewater>Environment well I've been playing magic since the very beginning so nostalgia is very high for me and I complexity does not scare me off so I really really enjoy time spiral block.</v>
+
+00:47:55.550 --> 00:48:01.750
+<v Steve Sunu>It's a lot of fun, yeah, provided that you have the nostalgia for magic and don't mind a lot of mechanics.</v>
+
+00:48:01.760 --> 00:48:24.340
+<v Mark Rosewater>Yeah, so I mean, not knowing all the mechanics, I mean, time to throw a block is not for everybody and it's not something that we can easily do as a normal set these days. But I really, really enjoyed it. I had a blast making it every time there was horrendously fun to make, and it's just fun. It's just like it's kind of like, hey, it's every mechanic. You probably remember seeing it magic all in one sense.</v>
+
+00:48:25.000 --> 00:48:27.050
+<v Mark Rosewater>That's my personal favorite.</v>
+
+00:48:27.110 --> 00:48:28.410
+<v George Fan>It's the best set with Squire in.</v>
+
+00:48:28.420 --> 00:48:30.350
+<v Mark Rosewater>It it is the best Squire setup. Yeah,</v>
+
+00:48:31.310 --> 00:48:39.840
+<v Mark Rosewater>I'm also a big fan. I'm I was really happy though, and stable came out of that. That's also as far as recent drafts, That's the stuff that I've run back time, yeah.</v>
+
+00:48:39.850 --> 00:48:41.220
+<v Steve Sunu>It's true, Daniel. What about you?</v>
+
+00:48:42.440 --> 00:48:58.340
+<v Daniel Ketchum>Comes with dark here. Alright all the way. Alright. I remember you know, I went to like every pre-release, always made a point to like make sure to clear my calendar through and I was the most excited for cons and that's just like over and over delivered. I was probably in my gaming store every Friday night to draft for that set.</v>
+
+00:48:58.350 --> 00:49:12.460
+<v Steve Sunu>Wow, yeah, mine is a little bit. It's Shards of Alara block draft so stars Velara conflicts, Alara reborn for one reason. The card Wall of Denial exists</v>
+
+00:49:12.600 --> 00:49:21.770
+<v Steve Sunu>in A Laura Reborn. On Wall of Denial is my one of my favorite Magic cards of all time because there would always be that one draft of Sharpsville Armlock where I would get 2 Wall of Denials.</v>
+
+00:49:22.120 --> 00:49:22.740
+<v George Fan>Even better.</v>
+
+00:49:22.800 --> 00:49:34.940
+<v Steve Sunu>Oh man, I felt like a monster every time I played one and but when I played two I felt like an absolute genius for going going white blue early on and I just have really fond memories of casting Wall of Denial from that format.</v>
+
+00:49:34.950 --> 00:49:36.610
+<v Daniel Ketchum>08 trial for three mana.</v>
+
+00:49:36.620 --> 00:49:41.990
+<v Steve Sunu>Shroud flying defender. Shroud flying defender. It's really, really good. It's really good.</v>
+
+00:49:42.580 --> 00:49:55.920
+<v Steve Sunu>And then we've also got another question for Mark. How do you balance making the game fun for the player with making the game fun for the opponent? What kind of mechanics do you avoid to keep the fun from being 21 sided?</v>
+
+00:49:56.430 --> 00:50:13.280
+<v Mark Rosewater>Well, I mean, one of the things, right, one of the challenges is it is fun to beat your opponent. And so one of the things to be careful of is there's certain things that's fun to do that it's not that much fun to be have done against you. And so one of the things we test all the way through the process is not just where were you having fun</v>
+
+00:50:13.350 --> 00:50:21.110
+<v Mark Rosewater>playing your deck, but we having fun playing against the other person. And there's a lot of little tiny things we do. There's certain effects, like one of the things we've learned is</v>
+
+00:50:21.790 --> 00:50:51.260
+<v Mark Rosewater>things that keep the opponent from playing the game aren't aren't that much fun. So counterspells and stone rains and hand denial, things that we want in the game, but we want to be careful that like there's not so much that I can build a deck of nothing but them and you just can't do anything. And so that's a gentle balance. It's something you want to work. But when we do testing, when we do drafts, people make notes. One of the things we ask is talk about not just what you enjoyed playing, but what you thought about things being played against you. And that's something we always monitor.</v>
+
+00:50:52.070 --> 00:51:06.620
+<v Steve Sunu>I want to sort of extend a different version of this question to George, because working in video games, how do you keep things challenging against a non human opponent while still making sure that it's fun to play against non human opponent?</v>
+
+00:51:06.970 --> 00:51:08.990
+<v George Fan>So that's where the whole</v>
+
+00:51:10.050 --> 00:51:20.020
+<v George Fan>can of worms. Ohh, yeah, they're they're so fun about in games is like is a lot of times about keeping the challenge level within a certain band, right? And</v>
+
+00:51:21.590 --> 00:51:43.150
+<v George Fan>but you don't know exactly how good at at this game your your player is going to be. It could it could be like a whole range of like skill levels, right. So a lot of a tool a lot of video game makers use is like kind of this dynamic difficulty adjustment tools where where</v>
+
+00:51:45.150 --> 00:51:55.870
+<v George Fan>if if you're the the better basically the better you're doing at the game, The game kind of scales up the difficulty to match your skill level. And you have to, I think you have to be really careful when doing this kind of stuff too. Because</v>
+
+00:51:57.990 --> 00:52:00.190
+<v George Fan>if I can ever play a video game</v>
+
+00:52:00.970 --> 00:52:01.360
+<v George Fan>like</v>
+
+00:52:03.080 --> 00:52:09.810
+<v George Fan>knowing like, OK, if I ever know that the game is very blatantly skilling up to match my</v>
+
+00:52:10.590 --> 00:52:20.190
+<v George Fan>to match my skill, then I can just stay at a lower skill perceived skill level and beat the game quicker that way. So that's like, that's like why you have to kind of</v>
+
+00:52:20.830 --> 00:52:27.080
+<v George Fan>keep it behind the scenes. I imagine there's a lot of instances in of dynamic game design that that are just never</v>
+
+00:52:27.830 --> 00:52:41.860
+<v George Fan>toward the public. One of the cool like this past DC, I went to a talk where they kind of like like a lot of game designers divulged a bunch of their secrets and I'm like, whoa, this is like, but these these are for games that have been out for a long time already. But I just like, you know, this is all really cool stuff you learned</v>
+
+00:52:43.270 --> 00:52:43.820
+<v George Fan>in</v>
+
+00:52:44.470 --> 00:52:45.580
+<v George Fan>and Bioshock</v>
+
+00:52:47.320 --> 00:52:52.340
+<v George Fan>to make it seem more exciting. The first, OK, the enemy will come and shoot at you,</v>
+
+00:52:52.940 --> 00:53:04.810
+<v George Fan>but the first shot always the always misses, right? Interesting. So it seems like they're like they're engaging you right away, but to yeah, it UPS the excitement level without actually making the game more difficult. Interesting.</v>
+
+00:53:05.650 --> 00:53:18.790
+<v George Fan>So yeah, I bet there's a ton of those things that are just never seen the light of day because I think if players know this kind of stuff, it's just like it. It feels really cheap. It feels like really like I can you can kind of game the system a lot of times if you know too much too.</v>
+
+00:53:19.750 --> 00:53:43.610
+<v Mark Rosewater>Another technique that video games used I think is interesting is the rating things where like you do a level and you can get, you know, 1-2 or three stars. Yeah. And so the idea is like for the lower puts, like I just did it, but the more experience, well, no, I gotta do it and get the three stars. So it sort of lets people set their own limit for what they want. And it makes, I think it's a cool thing to do in video games to sort of like let people kind of self set their own levels.</v>
+
+00:53:43.620 --> 00:53:47.080
+<v George Fan>When you go for all three stars at once and you fail, you only have yourself to.</v>
+
+00:53:47.090 --> 00:53:49.510
+<v Steve Sunu>Blame. So you play value too.</v>
+
+00:53:49.580 --> 00:53:50.160
+<v Steve Sunu>Exactly.</v>
+
+00:53:50.170 --> 00:53:51.340
+<v Daniel Ketchum>Experiencing the content.</v>
+
+00:53:51.390 --> 00:54:11.140
+<v Steve Sunu>So I think we've got time for one more question and it's actually a pretty good one to end on looking to the future of magic. Is there anything exciting that comes to mind for you, whether it be new advancements in technology or things that we can do, advancements in technology or things that we can do today that we couldn't do 10 plus years ago?</v>
+
+00:54:12.260 --> 00:54:25.210
+<v Mark Rosewater>Well, let me say this. So when George first came, I had to basically say, OK, George, here's the next two years worth of magic. Like I'll sit you down. So is there exciting stuff coming in next two years of magic?</v>
+
+00:54:25.380 --> 00:54:33.140
+<v George Fan>Yeah, I felt like one of the kids visiting Willy Wonka's Chocolate Factory. It's like every, every time,</v>
+
+00:54:33.770 --> 00:54:42.320
+<v George Fan>every time the spoilers posted, like I was like, you know, in like I'd just be like, Oh my God, it's like Christmas, right? I I get to read all these cards so I read like</v>
+
+00:54:43.610 --> 00:54:50.210
+<v George Fan>it sets worth of cards and yeah, yeah. So there's there's some awesome stuff coming. I don't, I mean.</v>
+
+00:54:50.280 --> 00:54:53.620
+<v Steve Sunu>No, you can't. He's not gonna say anything. Can't say anything.</v>
+
+00:54:53.660 --> 00:55:13.760
+<v Mark Rosewater>I mean, one of the things we're always looking at is how to improve things, how to up things, not just design wise, but the whole package and how technology and I'm not allowed to say what we're doing. But two years from now when you look back and you're like, OK, you're going like, Oh my goodness, a lot happened in the last two years. So there's a lot of</v>
+
+00:55:13.830 --> 00:55:25.270
+<v Mark Rosewater>exciting things. I can't tell you the details, but there's a lot of really exciting things and stuff that I don't think people like from places they're not gonna expect it. We're definitely throwing surprises from all sorts of places. So anyway.</v>
+
+00:55:25.280 --> 00:55:37.290
+<v Daniel Ketchum>Yeah, to go back to the earlier point about design, I think that's the testament of why magic is what it is, because 25 years, then we can still say, hey, and the next two years, there's so much exciting stuff and so many new developments are still coming down the pipeline. It's pretty amazing.</v>
+
+00:55:37.340 --> 00:55:43.770
+<v Steve Sunu>So I love that every time we have Mark on any designer from our and there</v>
+
+00:55:43.840 --> 00:55:53.780
+<v Steve Sunu>there's just always this big attitude of excitement for the future and things that are coming online and how we can't wait to see what our players think about some of the stuff that we're doing now that they're not going to see for two years.</v>
+
+00:55:54.230 --> 00:55:58.580
+<v Mark Rosewater>So I hand off a set. It's two years before the public sees it so.</v>
+
+00:55:59.830 --> 00:56:06.850
+<v Steve Sunu>I mean, you probably knew that coming in George, but but has it really hit you that the stuff you're working on now will not see the light of day until like 2 years down the.</v>
+
+00:56:06.860 --> 00:56:12.200
+<v George Fan>Line. Someone said this set is coming out. Yeah, in 2020 I was like, that seems so far.</v>
+
+00:56:12.210 --> 00:56:12.640
+<v Steve Sunu>Away.</v>
+
+00:56:14.230 --> 00:56:14.550
+<v George Fan>Ohh.</v>
+
+00:56:14.560 --> 00:56:43.830
+<v Steve Sunu>Yeah, well, hopefully, hopefully when the when the start comes out, we can have you back on to the show and you can talk about all the work that you actually did while you were here in the building. Really fun and be really fun. Mark, George, thank you so much for being here. Really appreciate you being guest. Special thanks to Daniel for filling in for Blake. For those of you that are looking for information about next week, I do have that for you. So next week we're going to be visiting with Matt Tabak and Melissa DeTora, 2 people that you might know from Wizards R&amp;D, and you're going to get a first look at the mechanics of Guilds of Ravnica,</v>
+
+00:56:44.460 --> 00:57:15.740
+<v Steve Sunu>which is really cool. I'm looking forward to Guilds of Ravnica. I love Ravnica. I know that we have a lot of raving fans here on this on on this set as well. Plus, you're going to get to see a special version of the M files live that looks at developer comments for old Ravnica cards that are going to be in the guilds of Ravnica Guild kits. So not only are you going to get the see a first look at the mechanics, you're also going to get a special M files that looks at old Ravnica cards. And those cards are going to be previews for what's going to be in the ground Guild kit. So we really hope that we're going to be able to fit back into the studio</v>
+
+00:57:15.810 --> 00:57:17.840
+<v Steve Sunu>this time, yeah.</v>
+
+00:57:18.480 --> 00:57:19.300
+<v Daniel Ketchum>Very tall. He's terribly.</v>
+
+00:57:19.310 --> 00:57:30.190
+<v Steve Sunu>Tall, Yeah, he's very, very tall. But thank you. Thank you all again. Thank you, everybody, for tuning in. Please stay tuned for Kenji Egashira coming up next streaming some Magic the Gathering, TuneIn next week. We hope to see you soon.</v>
+
+00:57:31.250 --> 00:57:31.460
+<v Steve Sunu>Bye.</v>

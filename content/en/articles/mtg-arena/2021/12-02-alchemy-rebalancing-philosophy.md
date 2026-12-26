@@ -175,3 +175,5 @@ Most of the power in these two class cards is concentrated in the first two leve
 Phylath, World Sculptor competes with Tovolar's Huntermaster as a green six-mana creature that creates multiple creatures. Since Phylath, World Sculptor has a high deck-building requirement, granting it and its landfall trigger trample will better separate it from Tovolar's Huntmaster by making it more effective at ending the game.
 
 ![Phylath, World Sculptor Standard](https://media.wizards.com/2020/znr/en_kOhNgIcoEn.png)![Phylath, World Sculptor Alchemy](https://media.wizards.com/2021/images/daily/Vb09uE853j.png)
+
+*[Weekly MTG, December 2, 2021: Alchemy on MTG Arena (audio and transcript)](/podcasts/27e4f12b147faea8366a1c60589c362a0fcd403dd509c06569b9cade64a5b60c).*

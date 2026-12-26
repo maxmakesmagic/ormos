@@ -122,3 +122,5 @@ Over the years, Wizards has supported *Magic* series like Game Knights, Friday N
 We won't be making any decisions during the closed beta, so you'll have plenty of time to plan your pitch between now and the Creator Program opening up to everyone. Everything from smaller $5,000 ideas to massive $250,000 efforts will be evaluated and potentially funded via the Greenlight Fund.
 
 Between the *Magic* Creator Program and Greenlight Fund, we're starting 2020 off with a bang. We're so proud of what each of you talented creators has done so far with your communities, and we can't wait to see what you'll create next!
+
+*[Weekly MTG, January 23, 2020: Creator Program Updates (audio and transcript)](/podcasts/2cf9b79801211896b11e205a632d2baf48236797a31059c44843ee7b12c10741).*

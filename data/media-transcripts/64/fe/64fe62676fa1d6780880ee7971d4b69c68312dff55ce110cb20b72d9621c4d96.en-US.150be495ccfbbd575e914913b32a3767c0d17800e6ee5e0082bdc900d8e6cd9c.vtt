@@ -1,0 +1,973 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:19.850
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. And boy howdy, do we have a show for you today. Joining us to this. I never do this right? It's this way. Nope. Nope, this way. Anyway. On my left is Dan Musser. Hi, Dan, how you doing?</v>
+
+00:00:20.790 --> 00:00:22.220
+<v Dan Musser>Doing great. Thanks for having me, Blake.</v>
+
+00:00:23.050 --> 00:00:31.450
+<v Blake Rasmussen>Yeah. So Dan, you, you did some work on a little set called Modern Horizons too. Can you tell me and the audience at home what what your role was?</v>
+
+00:00:32.430 --> 00:00:40.570
+<v Dan Musser>Yeah, absolutely. So yeah, I was a designer on pretty much every part of the design process for Modern Horizons 2.</v>
+
+00:00:41.920 --> 00:01:00.270
+<v Dan Musser>The sets start in is process called vision design, where we're laying a lot of groundwork. I was on that team, followed by set design, where many of the cards get created, followed by what some people know, FFL or Final Design, where we really set the cards through their paces, play a bunch of games and fine tune the numbers and stuff.</v>
+
+00:01:01.140 --> 00:01:14.230
+<v Blake Rasmussen>Yeah, so Dan's going to tell us some some stories behind some cards, some stories behind design, and we have an even dozen cards to show off today. I'm not kidding. We're doing it right,</v>
+
+00:01:14.960 --> 00:01:45.460
+<v Blake Rasmussen>12 cards, we're gonna show up 12 cards today. You look at the bottom, we've got previews. So the MH 2 preview section will be all the new cards that were showing off today. Reprints will be some reprints in the set that we are also showing off today. And then if we have time, we'll do a little Q&amp;A at the end, but hold your questions. We're not going to be watching chat that closely just yet. But once we get to the Q&amp;A section, if we have time, we'll put Dan through the paces and and see what he's</v>
+
+00:01:45.540 --> 00:02:07.050
+<v Blake Rasmussen>say about things. But before we get to all of that, we've got a little bit of news to go over. So a couple things happened this week, yesterday and today specifically. First up, if you haven't heard the news, passes Oracle is gone. Away. In historic fan. In historic passes Oracle. Goodbye, Merfolk Wizard.</v>
+
+00:02:09.170 --> 00:02:12.300
+<v Blake Rasmussen>Yeah, no more to say about that. It's gone. We're OK with that.</v>
+
+00:02:13.780 --> 00:02:32.940
+<v Blake Rasmussen>And then this morning, if you're a fan of DND, you may have seen a video all about Drizzt. And in that video, they were kind enough to show off 3 cards from the upcoming Adventures in the Forgotten Realm set coming out later this summer.</v>
+
+00:02:33.630 --> 00:03:03.600
+<v Blake Rasmussen>We should have three cards. There's a little spider queen, a planeswalker for three, and two black. Whenever a creature you control dies, Put a loyalty counter on Little Spider Queen for zero. You draw a card and you lose one life -3 Loyalty. Create 221 black spider creature tokens with Medicine Reach, and then -8 you get an emblem with Whenever an opponent is dealt combat damage by one or more creatures you control. If that player lost less than eight life this turn, they lose life equal to the difference.</v>
+
+00:03:04.630 --> 00:03:07.970
+<v Blake Rasmussen>It's a lot of words there. Next up, Bruner Battlehammer</v>
+
+00:03:08.710 --> 00:03:34.170
+<v Blake Rasmussen>is 2 and a red and a white for a legendary creature, Dwarf Warrior. Each creature you control gets plus 2 + 0 for each equipment attached to it, and you may pay 0 rather than pay the equip cost of the first equitability activate each turn 53. Bruner is also one of the, along with Christ, one of the four playable characters in the upcoming Dark Realms Dark Alliance game.</v>
+
+00:03:34.910 --> 00:03:40.840
+<v Blake Rasmussen>Uh, getting getting my DND world set up mixed up. And then of course, Drizzt has a</v>
+
+00:03:41.800 --> 00:04:11.790
+<v Blake Rasmussen>33 legendary creature Elf Ranger for 3A green and a white double strike. Windrift enters the battlefield. Create a equally unpronounceable cat, a legendary for one green cat creature token with Trample. Whatever creature dies if it had power and toughness greater than power. Put a number of plus 1 + 1 counters undressed equal to the difference. Again, these are all coming in Adventures in the Forgotten Realm. These are not our previews today. These don't count among the 12, but if you hadn't seen them already,</v>
+
+00:04:11.870 --> 00:04:14.920
+<v Blake Rasmussen>figured we'd show them off because they're pretty cool and they came out today.</v>
+
+00:04:15.650 --> 00:04:16.160
+<v Blake Rasmussen>So,</v>
+
+00:04:17.350 --> 00:04:19.180
+<v Blake Rasmussen>Dan, let's talk modern horizons too.</v>
+
+00:04:19.470 --> 00:04:23.780
+<v Dan Musser>Yeah, I was really excited to hear you pronounce the name of the the cat, though. I was. I was.</v>
+
+00:04:23.790 --> 00:04:33.990
+<v Blake Rasmussen>Looking for that's so I'm very DND Jason. I've never actually played DND Little confession here. I I need to but I don't know how to pronounce.</v>
+
+00:04:34.840 --> 00:04:37.610
+<v Dan Musser>Yeah, I think we just called the cat Gwen and and.</v>
+
+00:04:37.620 --> 00:04:39.670
+<v Blake Rasmussen>Testing. Yeah, that makes that makes sense.</v>
+
+00:04:41.300 --> 00:04:57.300
+<v Blake Rasmussen>Speaking of testing, let's let's start with you saw this character. If you watched the loading screen for this stream, if you've seen the box. So the first card we're going to show, we're just going to jump right into these cards. Deck</v>
+
+00:04:59.020 --> 00:05:08.810
+<v Blake Rasmussen>mispronouncing things. You can Shadow Slayer, so let's throw him up. On the screen there are three versions of Daken</v>
+
+00:05:09.540 --> 00:05:39.490
+<v Blake Rasmussen>or a white, a blue and a black is 0 loyalty Legendary planes. Walker enters the battlefield with a number of loyalty counters on him equal to the number of lands you control, plus one surveil 2 -, 3 Exile target creature -6 You may put an artifact card from your hand or graveyard onto the battlefield. And of course, you see there, there's the extended art or borderless version, Planeswalker and a sketch version, which is one of the cool things</v>
+
+00:05:39.560 --> 00:05:45.400
+<v Blake Rasmussen>we're doing with Modern Horizons too. So, Dan, tell us a little bit about where this card came from.</v>
+
+00:05:46.690 --> 00:06:10.220
+<v Dan Musser>Yeah, so, you know, we learned a lot from Modern Horizons. One of the really cool things we can do with the Horizon set is just kind of go places the other magic sets can't really go, whether it be in a time that doesn't exist anymore or just a bunch of different cool areas from magics past. Dacon. Don't you call Deacon like bacon bacon bacon Shadow Slayer.</v>
+
+00:06:11.830 --> 00:06:13.160
+<v Blake Rasmussen>Yeah, yeah, yeah.</v>
+
+00:06:13.520 --> 00:06:41.590
+<v Dan Musser>Call back to I believe it's Legends, original Legends it is was an Esper creature, probably cost 5 and it keyed off the number of lands you had in play. That's how big it was. Power toughness. We made a little bit of an exception here. That's not really something Esper colors care about anymore. It's more of a green thing, but it was such a flavor for callback that we really wanted to make that happen here. So we got some buy off from the</v>
+
+00:06:41.840 --> 00:07:02.960
+<v Dan Musser>other pie to get the loyalty counting the number of lands, which we thought was really, really cool. That's kind of where the card started. We don't really know what else. The original data didn't really do much else, but throughout the story, Dacom became a planes Walker. We never really got to show that in a card form. There wasn't really an opportunity. So another cool thing is we had</v>
+
+00:07:04.250 --> 00:07:27.210
+<v Dan Musser>recently, I guess I'm not gonna claim to be, you know, all the ends and outs of the art world, but Richard Kane Ferguson, I think also did the original DAC on. He did. So having him back to do this was monumental. Awesome. That art style is really, really cool and makes a lot of sense in Horizons set where maybe other sets it's not as it's not going to go as well with the rest of the art pieces.</v>
+
+00:07:27.980 --> 00:07:31.410
+<v Blake Rasmussen>And this is not actually the last. Ohh, go ahead.</v>
+
+00:07:31.490 --> 00:07:32.570
+<v Dan Musser>Go ahead. Ohh, sorry.</v>
+
+00:07:32.580 --> 00:07:37.660
+<v Blake Rasmussen>I was just, I was just gonna say it's, it's not the last Richard Kane Ferguson piece. We're gonna be showing off today, even.</v>
+
+00:07:38.590 --> 00:07:42.260
+<v Dan Musser>Ohh more, more exciting, more.</v>
+
+00:07:42.270 --> 00:07:45.600
+<v Blake Rasmussen>RKF yeah, OK, so the abilities go on about the abilities.</v>
+
+00:07:46.170 --> 00:07:58.300
+<v Dan Musser>Yeah, Yeah. So like Dacan has a sword. Dacan cares kind about equipment artifacts. There wasn't a huge equipment subtheme in the set, so we just kind of let that last ability work on artifacts. The</v>
+
+00:07:59.480 --> 00:08:22.260
+<v Dan Musser>the the common scheme of like a, you know, a value option, a, you know, possibly defend me option and then sort of like an ultimate we wanted to preserve here. So while surveilling isn't drawing you any cards, however you construct your deck, you're going to add some loyalty and get definitely get some filtering. It works really well with the -6 here and whatever else you build your deck to do.</v>
+
+00:08:23.550 --> 00:08:25.970
+<v Dan Musser>The -3 There's a funny story behind that one.</v>
+
+00:08:27.260 --> 00:08:45.360
+<v Dan Musser>We just wanted a removal option fairly strong for modern removal option. The name we knew the whole time, like names kind of changed a lot in the process, but Dacono's name just kind of made sense at the time. Shadow Slayer, and we almost put the line on there. Exile target creature</v>
+
+00:08:46.360 --> 00:09:06.420
+<v Dan Musser>without shadow, but that didn't make a lot of sense and was also kind of just weird. But Shadow being a magic mechanic, we tried to fit it in there. It just, it just made the card weirder than we wanted. Yeah. And the -6 we played around with just equipment, but that was too narrow, even though it was more favorable for the back end. So we went with the full artifact. Hey, reanimate or</v>
+
+00:09:07.110 --> 00:09:09.710
+<v Dan Musser>show and tell I guess an artifact into play.</v>
+
+00:09:11.670 --> 00:09:41.010
+<v Blake Rasmussen>Very cool. And I saw some questions in chat on is surveil back blah blah blah. So I want to talk in a second about mechanics in Modern Horizons too, because that's that's not the only returning mechanic, but a great way to set that up as our next preview card. So why don't we go into this and take a look at Timeless Dragon, Which gets me right in the fields as someone who played with Eternal Dragon back in the day. But Timeless Dragon is a three white white creature</v>
+
+00:09:41.080 --> 00:10:11.140
+<v Blake Rasmussen>dragon with flying. It's a 55. It has plain cycling, which lets you pay 2 to discard and search your library for planes card, notably a planes, not a basic plans. So it can get dual lands and then it has eternalize. So for two and two whites, you can exile this card from your graveyard to create a copy. Except it's a 44 black zombie dragon with no mana cost internalizes sorcery. So yeah, this. And of course here you see the extended art version, you</v>
+
+00:10:11.210 --> 00:10:17.940
+<v Blake Rasmussen>see the old border. Really cool callback to Eternal Dragon,</v>
+
+00:10:18.720 --> 00:10:25.970
+<v Blake Rasmussen>but also, again, it's got the ability playing cycling, it's got Eternalize. We just saw Surveil. So Dan, what's going on with mechanics in this set?</v>
+
+00:10:27.310 --> 00:10:57.840
+<v Dan Musser>So mechanically, the set doesn't really care where mechanics are coming from as long as, yeah, they just kind of make sense on the card we're making. One of the really cool things that Horizon sets lets us do is sort of mash up different keywords that never existed in the same block or set together. And you see that here with sort of the plain cycling and the Eternalize. Yeah. So. So playing cycle unless you put the thing in the graveyard and Internalize lets you do something as a reward for having put that creature into the graveyard.</v>
+
+00:10:58.520 --> 00:11:17.790
+<v Dan Musser>This is a the top down nostalgic callback to what you eternal dragon, the seven mana scourge rare. And there wasn't a lot like this card just kind of made itself pretty much other than maybe the numbers on the cards a little bit. We know we're gonna have plain cycling was going to be a white dragon was gonna fly. It was probably going to be a 55</v>
+
+00:11:18.990 --> 00:11:31.120
+<v Dan Musser>and then the eternalized. Clearly internalized wasn't a mechanic back in Scourge, but the card. We chose that ability because the original cards named Eternal Dragon. So the name of this card for a long, long time was</v>
+
+00:11:32.120 --> 00:11:33.810
+<v Dan Musser>Eternalized Dragon.</v>
+
+00:11:35.370 --> 00:11:39.500
+<v Blake Rasmussen>I would have been just as happy with that. I the name. The name is good, but that's it, yeah.</v>
+
+00:11:40.570 --> 00:11:50.630
+<v Dan Musser>We put a lot of names in during, you know, many parts of the process and they're funny and resonant with whatever it is, but we have a awesome creative team that handles that at the end.</v>
+
+00:11:51.570 --> 00:11:56.110
+<v Blake Rasmussen>OK. So should we expect to see a lot of this kind of mix and matching of abilities in the set?</v>
+
+00:11:57.120 --> 00:12:12.510
+<v Dan Musser>Yeah, it's one of the coolest things that they're highs and sets lets us do you know how to abilities from 20 years ago, work with abilities from five years ago or whatever that time frame may be. That's a lot of unexplored space that sits just can't normally play around with, and freedom here lets us do that.</v>
+
+00:12:13.290 --> 00:12:40.620
+<v Blake Rasmussen>Yeah, makes sense. Alright, let's move on to the next card. So I think one of the cool things about these Horizon sets too, is they they can vary because they're targeting Modern and a lot of archetypes are known. They can very specifically target certain archetypes that aren't tier one and maybe even aren't Tier 2 and are kind of on the low end and give them a little something extra. And I think this one falls into that category. So let's take a look at Rishadan Dockhand.</v>
+
+00:12:41.420 --> 00:12:51.620
+<v Blake Rasmussen>This is a single blue mana for a creature Merfolk. It's a 1/2 as Island Walk and has one tap target land.</v>
+
+00:12:52.420 --> 00:13:03.310
+<v Blake Rasmussen>Pretty simple looking card, but this is a call back to a very very powerful card. And of course it says Merfolk costs one mana, which is sort of a gap in Merfolks.</v>
+
+00:13:04.980 --> 00:13:05.580
+<v Blake Rasmussen>Uh,</v>
+
+00:13:06.560 --> 00:13:11.660
+<v Blake Rasmussen>repertoire, I guess, yeah. So, Dan, what's the story behind the dock hand here?</v>
+
+00:13:12.660 --> 00:13:42.620
+<v Dan Musser>Yeah, this card is actually created all the way back in vision design, which is the earliest part of design where we're just kind of throwing stuff at the wall, seeing what sticks, what sounds cool, what can we execute on all that kind of stuff. So a lot of the mashups and sort of like callbacks and maybe a little bit more lighthearted cards come from that exploration. But this one was always one man. I think it started as a 11 and just had the capability clearly tap target LAN and Rashad and</v>
+
+00:13:42.690 --> 00:14:01.780
+<v Dan Musser>or our what would we say contentious magic card slash abilities. People don't like their lands dust with very much, but that's not to say everybody doesn't like doing that kind of thing. So this is a pretty aggressive what we say rate on this card. One man 1 to activate. It's not, it's not the smallest creature, 12 could have been one.</v>
+
+00:14:03.140 --> 00:14:08.160
+<v Dan Musser>But yeah, we tested it. We put it in a bunch of Merfolk decks. We put it in some lockdown decks is</v>
+
+00:14:08.910 --> 00:14:17.820
+<v Dan Musser>without having legacies, tools of like, you know, Stifle and Wasteland, that kind of stuff. It didn't have a lot of extra support around it to really,</v>
+
+00:14:19.240 --> 00:14:25.930
+<v Dan Musser>you know, move us in the direction of, Oh my gosh, this is too much is definitely an interesting inclusion and really cool callback. And hopefully,</v>
+
+00:14:27.440 --> 00:14:37.960
+<v Dan Musser>yeah, add some texture to the modern Merfolk deck. They already make things islands. Maybe if this is out you can tap down the thing that's not an island and start getting in with your other Merfolk key friends.</v>
+
+00:14:38.900 --> 00:14:58.390
+<v Blake Rasmussen>Yeah, and for those of you who were paying attention to Mark Rose Waters teasers for Modern Horizons too, one of the things he teased was a legendary creature Merfolk God. So that is not the last merfolk that you're going to see. We are not previewing that card today, but</v>
+
+00:14:58.980 --> 00:15:01.100
+<v Blake Rasmussen>exists it exists.</v>
+
+00:15:02.660 --> 00:15:09.010
+<v Blake Rasmussen>Next up we are going to look at a very powerful card that is 1 card of a cycle.</v>
+
+00:15:10.090 --> 00:15:13.260
+<v Blake Rasmussen>So let's put grief up on the screen.</v>
+
+00:15:13.970 --> 00:15:41.950
+<v Blake Rasmussen>So grief is a 3/2 for two and two black. It is a creature elemental incarnation. It has menace. When grief enters the battlefield, target opponent reveals their hand. You choose a nonland card from it. That player discards that card. But then here's here's the real powerful card evoke or powerful card evoke. Exile a black card from your hand. So this can be free to evoke. Dan, tell us about Grief.</v>
+
+00:15:43.570 --> 00:16:00.210
+<v Dan Musser>Yeah, like you said, this is the part of A5 card cycle. They are mythic elementals, all of which are going to have this evoke, exile a card of the color and you get to cast it. Then it will get sacrificed if since you paid the cost instead of its normal cost. But yeah, this one</v>
+
+00:16:01.240 --> 00:16:25.130
+<v Dan Musser>Modern is, you know, fast. It's got a lot of threats. It is nice to have certain cards that answer those things. And since Modern is so fast, sometimes we want to players to have the option to be able to do that without necessarily spending mana. Whole card is quite a cost, but in a pinch, you can play this on turn one or two and nab, you know, whatever</v>
+
+00:16:25.850 --> 00:16:55.900
+<v Dan Musser>thing you can't handle otherwise. Uh, initially think for a long time we had this card as sort of a unmoored ego cranial extraction type variant buts and testing. We found that that was just doing a bit too much monetizing one. We made the card effeminate. For example, there's many other effects like that that just like blink a thing, and you could play this on turn one with your land open. Put it into play, put the evoke trigger on the stack, blink it,</v>
+
+00:16:56.300 --> 00:17:02.410
+<v Dan Musser>double cranial them. They have no threats left in their deck. Ohh, super set. So yeah, that was a bit much,</v>
+
+00:17:03.590 --> 00:17:06.000
+<v Dan Musser>I think. Another interesting knob,</v>
+
+00:17:06.810 --> 00:17:32.700
+<v Dan Musser>uh, what's what's a knob? A knob is a a dial we can turn on a card to adjust its power. So casting costs, you know, power toughness, keywords. Yeah, this used to be a little bit, I think smaller, like a three drop and it was just coming out just a bit too fast. So I think we liked it where it ended up. It's thought seizing people. You don't lose life and strong as a foreman of play, strong as a zero mana play. Yeah, this is doing a lot of work for us.</v>
+
+00:17:33.610 --> 00:18:03.240
+<v Blake Rasmussen>Yeah. And and you'll note actually, Sean, let's put that back up on the screen so we can note that this actually has the borderless treatment rather than the extended border treatment. So there are a selection of cards from this set that get this special full art treatment. So this is similar to what we've done and some sets in the past where we pick out some cards that are just really cool, give them some alternate art, give them the full frame.</v>
+
+00:18:03.540 --> 00:18:03.950
+<v Blake Rasmussen>Um,</v>
+
+00:18:04.870 --> 00:18:10.820
+<v Blake Rasmussen>so yeah, that's, that is a another cool variant. Those those versions can come in in all boosters.</v>
+
+00:18:12.780 --> 00:18:13.230
+<v Blake Rasmussen>Alright,</v>
+
+00:18:13.950 --> 00:18:28.170
+<v Blake Rasmussen>Next up. Alright, let's let's move on to let's let's stick in black and let's look at some more Richard Kane Ferguson art, because why wouldn't we want to? Next up we have Profane Tutor.</v>
+
+00:18:28.790 --> 00:18:50.500
+<v Blake Rasmussen>Profane Tudor has no casting cost. It is a sorcery as suspend 2 for one and a black. Search your library for a card, put that card into your hand and then shuffle that old the, the retro frame with Richard Kane Ferguson art. Just, it makes me feel</v>
+
+00:18:51.230 --> 00:18:59.620
+<v Blake Rasmussen>all of the feelings. Um, which is exactly what it's trying to do. But yeah, Dan, tell us, tell us about the creation of this card.</v>
+
+00:19:00.590 --> 00:19:31.150
+<v Dan Musser>Yeah, I think you're trying to say it looks. Ohh, I like that. That's the one we choose to make bigger. Yeah, it definitely looks amazing. It brings me back to my early days of arcane denials and stuff like that. But yeah, Profane Tutor, a very clear callback to Demonic Tutor and but no mana cost. The kind of there's a cycle of these with Ancestral Vision and Restore balance and all that kind of stuff that sometimes do stuff in modern. We wanted to revisit that a little bit. Modern we're not gonna put</v>
+
+00:19:31.230 --> 00:19:36.500
+<v Dan Musser>spend probably or zero man, you know actual no mana cards in any standard</v>
+
+00:19:37.600 --> 00:19:55.450
+<v Dan Musser>set me you know who knows what we're doing standard, but you know this is a thing that modern likes and there's not a super strong tutor effect in modern. This is another 5 card cycle. I can't remember if you said that, but there's going to be 1 of each of these for all the colors.</v>
+
+00:19:57.000 --> 00:20:21.080
+<v Dan Musser>So our bonus 6 card in the cycle, I'll just say there's a bonus 6 card in the cycle. Who knows where that one lives in the set, but not much to say. We played around with the ability on the card, never, never once changed. It was Demonic Tutor the whole time, and clearly there's no mana cost to mess around with, but we did mess around with the suspend number and the suspend costs. I think numbers ranging from 1:00 to 4:00 entered both of those.</v>
+
+00:20:21.820 --> 00:20:25.170
+<v Dan Musser>Uh, well, I think 1:00 and 2:00 on the cost and 1:00 to 4:00 on the</v>
+
+00:20:25.920 --> 00:20:27.330
+<v Dan Musser>suspend number.</v>
+
+00:20:28.200 --> 00:20:37.620
+<v Dan Musser>It's hard to exactly say, but yeah, there's not much we could mess around with if we wanted to make this card in terms of changing stuff. And</v>
+
+00:20:38.880 --> 00:20:48.240
+<v Dan Musser>yeah, I think I think we end up in a good spot on turn 2. You can suspend this, find your combo piece on turn 4 and you know you got all your mana to abuse your opponents, hopefully</v>
+
+00:20:49.140 --> 00:20:53.950
+<v Dan Musser>defend yourself, cast your sweet spell, cast Jack on the card you know, find him.</v>
+
+00:20:56.300 --> 00:21:22.210
+<v Blake Rasmussen>Definitely, definitely powerful. We're gonna we're gonna take a break from previewing cards because some, some random name FF freak MTG just jumped into chat. He said he's having a blast watching and he's nervous about how much he can and cannot talk to you. So that's for those who don't know, that's Brad Nelson. Dan, why don't we take a pause and talk a little bit about bringing people in and and how you guys tested this set?</v>
+
+00:21:23.530 --> 00:21:52.620
+<v Dan Musser>Yeah, yeah. So the the final part of design, whether you call it FFL or final design or development is where we get to build a lot of decks, play a lot of magic and fine tune the cards. So for this set we brought in a few outside voices, outside minds to help us out. So the final team we had testing the DAX building the next, testing the cards, giving feedback and making changes, iterating was</v>
+
+00:21:52.870 --> 00:22:06.610
+<v Dan Musser>itself Michael Majors, Zach L sick. So those are those people that were in the building at the time, Wizards employees. And then we also brought in Sam Black, Brad Nelson and Brian Brown doing to help us out build decks</v>
+
+00:22:07.290 --> 00:22:10.300
+<v Dan Musser>and, yeah, give feedback on card change cards.</v>
+
+00:22:11.190 --> 00:22:30.540
+<v Blake Rasmussen>Yeah, and Sam and Brad are actually going to be joining us on Weekly MTG in two weeks once the set is fully revealed to talk about their experience, tell some stories behind some of the cards. So look to hear more from them. They're very excited about the set. They both have a couple preview cards, so</v>
+
+00:22:31.780 --> 00:22:34.550
+<v Blake Rasmussen>yeah, really, really cool that we had them involved in this.</v>
+
+00:22:35.340 --> 00:22:59.430
+<v Blake Rasmussen>All right, let's get back to previewing cards. We're not even halfway through. We're almost halfway through. We're not halfway through yet. Next up is a card called Unmarked Grave that is clearly a new take on an old card. For one in a black. It's a sorcery. Search your library for a non legendary card, but that card into your graveyard. Then shuffle</v>
+
+00:23:00.350 --> 00:23:01.240
+<v Blake Rasmussen>and what is this car?</v>
+
+00:23:02.720 --> 00:23:17.750
+<v Dan Musser>This yeah this is this looks pretty strange without some other stuff that may or may not be in the set. SO2 mana put something in your graveyard from your deck. Can't be a legend call back to Entomb from</v>
+
+00:23:18.690 --> 00:23:30.350
+<v Dan Musser>oh gosh, I'm gonna Odyssey maybe. But yeah, that was the one man instant that found anything. This is clearly a bit weaker than that, but we wanted it to be in modern and then tune probably does some pretty nasty stuff.</v>
+
+00:23:31.200 --> 00:23:59.950
+<v Dan Musser>The black, just as a couple other anecdotes, the black white limited theme and the set is based on reanimator. So this is a pretty good thing to put whatever giant monster you find in your draft into the graveyard and then reanimate it. But also we wanted to give some support to reanimator in modern, but not just like have you find grizzle brand every time. And that's like the thing you get kind of no matter what. So the non legendary hopefully opens up the window for</v>
+
+00:24:00.960 --> 00:24:26.060
+<v Dan Musser>on the side of insanity any other giant cool monster we put in the set. And yeah, this works with like the Dacon we saw earlier. If you want to find a big artifact, put in your graveyard, then cast the DAC on. That'll work pretty well for you. So yeah, I guess it's worth saying stay tuned for some more support around this kind of thing. Hopefully it pops up some cool new modern archetypes, and modern is pretty good at dealing with</v>
+
+00:24:27.030 --> 00:24:31.060
+<v Dan Musser>castable things that target things in a graveyard.</v>
+
+00:24:33.910 --> 00:24:40.400
+<v Blake Rasmussen>So you mentioned one of the black white archetypes and limited. What are some of the other archetypes in modernizing? Still limited?</v>
+
+00:24:41.690 --> 00:25:03.060
+<v Dan Musser>Yeah. So I don't know if I can like really, I don't really remember what cards coming up next, but I could probably segue us pretty well by saying something like red, green limited archetype is actually Storm, which is a pretty strange limited archetype to have. So you'll find some Storm cards in this set, and one of the big cards we're going to look at maybe next, maybe in a couple cards.</v>
+
+00:25:03.170 --> 00:25:11.520
+<v Blake Rasmussen>I think the one you're thinking of is 2 cards. You know, I think there's Rashawn is really good at his job. I bet he can put up the green</v>
+
+00:25:11.850 --> 00:25:17.730
+<v Blake Rasmussen>legend that you're referring to. Next thrust A tempests roar.</v>
+
+00:25:18.910 --> 00:25:39.080
+<v Blake Rasmussen>Cool. We went a little bit out of order, but you know what worth it for a 12 mana 10 and 2 green legendary creature dinosaur. This spell costs three less for each other spell casts this turn. It has trample, it has haste, it has trample over planes, walkers</v>
+
+00:25:40.030 --> 00:25:54.780
+<v Blake Rasmussen>for us. The Tempest Roar has hex proof as long as it entered the battlefield this turn, and it's a 7/7 plus. It's got that sweet, sweet borderless treatment. Dan, there's a lot going on here. Please explain.</v>
+
+00:25:56.590 --> 00:26:03.460
+<v Dan Musser>Right roar indeed. Thrasta Tempest's Roar. 12 mana? Not really 12 mana. Come on, this is Modern. So</v>
+
+00:26:04.710 --> 00:26:24.300
+<v Dan Musser>yeah, we wanted a story. So like I said, the green, red limited archtype store. Not that like this mythic is gonna play. You're not going to see it tonight when you're drafting, but you will see it every once in a while. And if you do get the storm deck and you get this at the same time, whoo, that's going to be pretty sweet. But yeah, Modern has had various storm decks, but the payoffs are usually</v>
+
+00:26:25.090 --> 00:26:55.240
+<v Dan Musser>kill you instantly or make millions of goblins or whatever. So this is something in a little different space where you don't need to storm the full 20 storm count to really play this. You can storm off like 3 or 4 cards and then you got a 3 -, 7, seven trample, aced trample again, experience again, whatever. So yeah, this thing, the mana cost was all over the place. Depending on what decks we could build that week that contained it, the cost reduction</v>
+
+00:26:55.340 --> 00:26:56.850
+<v Dan Musser>went from like 2:00 to 4:00.</v>
+
+00:26:58.220 --> 00:27:01.440
+<v Dan Musser>Was always going to have haste and trample, but</v>
+
+00:27:02.140 --> 00:27:09.910
+<v Dan Musser>yeah, money doesn't have like the maybe the best way to kill a lot of planes walkers. So we thought it'd be pretty cute if this could trample over planes walkers kind of in a similar</v>
+
+00:27:10.800 --> 00:27:28.660
+<v Dan Musser>it's doing a similar thing to questing beast in both word count and the planeswalker interaction. And then if you did all the work to play this cool dinosaur and it just got path to exile, you'd be pretty sad. So at least we are gonna let you hit once with it, right? You can get hexproof the turn enter. So it's kind of free reign to</v>
+
+00:27:29.440 --> 00:27:36.870
+<v Dan Musser>to seven them, but also we put legendary on a lot of cards for a lot of reasons, right if like they're sweetened commander or</v>
+
+00:27:38.420 --> 00:28:03.820
+<v Dan Musser>they're just a character that we already have and really want to, you know, tell a story around in Thrace is like a new character. We just kind of put in this spot. But playing legendary here actually more so was because we were having a lot of turns where you could play a couple of these in the same turn and that's a lot of damage. So yeah, sort of as a development knob, we legendary, legendary ized this good old dinosaur. And</v>
+
+00:28:04.590 --> 00:28:06.120
+<v Dan Musser>yeah, so one turn.</v>
+
+00:28:06.130 --> 00:28:13.970
+<v Blake Rasmussen>I mean, that's the answer. That's a pretty, pretty legendary dinosaur there. So I think, I don't think anyone's gonna blink twice at that,</v>
+
+00:28:14.980 --> 00:28:15.620
+<v Blake Rasmussen>alright?</v>
+
+00:28:15.630 --> 00:28:24.270
+<v Dan Musser>Alright, before you go on the right, I don't mean to keep interrupting you, but they're asking me to pet my dog and they're just, they won't stop. So there is this good enough?</v>
+
+00:28:25.690 --> 00:28:40.570
+<v Blake Rasmussen>OK, sleeping. Let me go and sleep. OK, Next up we have a red card. It is not a red green storm card, but it is a fantastic callback. So we have flame tongue yearling,</v>
+
+00:28:41.670 --> 00:29:04.400
+<v Blake Rasmussen>Flame tongue yearling 2 red mana for a 21. It's got multi kicker of two flame time. Yearling enters the battlefield with a + 1 + 1 counter on it for each time it was kicked. And when it enters the battlefield, it deals damage equal to its power to target creature. I'm going to sketch version there. So Dan, what's this callback to where to come from?</v>
+
+00:29:05.290 --> 00:29:11.850
+<v Dan Musser>Yeah, like this is a flame tongue cavu from my old set. Knowledge is so hard.</v>
+
+00:29:11.930 --> 00:29:32.360
+<v Dan Musser>Odyssey, plane shift. Plane shift yeah, I'm just trying to do this on my head. I should write this down beforehand, but whatever. So yeah, that was a four mana for 2 when I entered the battlefield, you had to do 4 to a target creature, one of the and then the initials for that FTK lasted through many, many, many years. And you know, pretty much any</v>
+
+00:29:33.120 --> 00:30:02.930
+<v Dan Musser>creature that comes in to kill a thing we we've called anecdotal or an FTK for a long time. So as an inspiration, here's here's a slightly smaller or slightly bigger Flametongue Kavu variant. Notably still must target itself if you play it as the only creature on the battlefield. Not something that we generally like to do, but with this particular callback just made sense. Usually we would say up to one or in opponents, but there's</v>
+
+00:30:03.060 --> 00:30:14.740
+<v Dan Musser>pretty strong card, especially in a limited 2 mana 21 that does 2 when it enters. Yeah, this is just a strong one. It's gonna do 3 for four mana, and you can do the math for going further.</v>
+
+00:30:15.710 --> 00:30:16.060
+<v Blake Rasmussen>Yeah,</v>
+
+00:30:17.090 --> 00:30:40.210
+<v Blake Rasmussen>very cool. All right, Next up, so we've we've seen a lot of kind of spiky, powerful cards so far. This has got some room for fun as well, and that includes some coin flipping. So Next up we have Yusri Fortune's Flame. So this is a 2/3 flying or a fruit</v>
+
+00:30:41.130 --> 00:30:42.930
+<v Blake Rasmussen>or 1A blue and a red.</v>
+
+00:30:43.800 --> 00:31:04.710
+<v Blake Rasmussen>Whenever Whenever Yasari fortunes flame attacks, choose a number between 1:00 and 5:00. Flip that many coins. When you win a flip, you draw a card. When you lose a flip, you take two damage. If you win 5 flips this way, you may cast spells from your hand that's turn without paying their mana cost. And if you notice, the one on the far right is the bundle promo.</v>
+
+00:31:06.680 --> 00:31:08.700
+<v Blake Rasmussen>Yeah, so coin flipping hand, Dan?</v>
+
+00:31:11.010 --> 00:31:19.220
+<v Dan Musser>Like I said, there's a little something for everyone here. 3 card in the set needs to be like a 100% tournament viable option for everybody.</v>
+
+00:31:20.460 --> 00:31:28.870
+<v Dan Musser>There's a lot of awesome, just whether it's hitting on nostalgia, hitting on just like pleasant game play, really cool implementation of a thing.</v>
+
+00:31:30.320 --> 00:31:35.690
+<v Dan Musser>Some people like flipping coins. Uh, this. I'll let the cat out of the bag. There's somewhere between</v>
+
+00:31:36.540 --> 00:31:39.130
+<v Dan Musser>one in five coin flipping cards in the set.</v>
+
+00:31:40.130 --> 00:32:09.900
+<v Dan Musser>I hope that number right. It's probably right and this actually, yeah, it isn't weak by any stretch. Three mana 23 flying is fine and then attack trigger do the if you pick 5, which you should always pick five, of course, you'll draws while three card in your deck. Yeah, with a chance to cast them all for free. I have a cool story from, I don't know how cool it is, but it's definitely happened in a draft when we were testing. Brian Howley at the time was the play</v>
+
+00:32:09.970 --> 00:32:17.590
+<v Dan Musser>design manager was doing a draft with this picked. It was like, of course I'm gonna play this looks awesome. Plays it, attacks, chooses 5,</v>
+
+00:32:18.260 --> 00:32:19.870
+<v Dan Musser>takes 10, dies on the swing.</v>
+
+00:32:19.880 --> 00:32:21.070
+<v Blake Rasmussen>Back, he said.</v>
+
+00:32:21.240 --> 00:32:33.130
+<v Dan Musser>But that's kind of the point. Like, it still made a story, right? It's still created this moment in Magic where people lost their minds, flipped the table, or, you know, no one flipped the table inside of the pit or anything. But it was really fun to see</v>
+
+00:32:34.670 --> 00:32:36.130
+<v Dan Musser>it's only up from there.</v>
+
+00:32:36.670 --> 00:32:41.850
+<v Blake Rasmussen>Yeah. And I'm sure no one ever is going to try to find any way to</v>
+
+00:32:43.200 --> 00:33:13.070
+<v Blake Rasmussen>when all 5 flips with Kirkstone or anything like that. Definitely not gonna happen. No. Alright, so that's it for the new cards that we have. We do have 3 reprints that we are going to go through and we got about half an hour. So I expect that we're going to get to the Q&amp;A section. So hold your questions for the time being. We are going to get to them. When the little ticker at the bottom says Q&amp;A, that's when we're going to do the Q&amp;A and we'll just</v>
+
+00:33:13.140 --> 00:33:40.520
+<v Blake Rasmussen>start throwing questions at at Dan and go from there. Alright, so reprints. The first reprint is a card we get asked about reprinting a lot and with good reason. Very powerful card, particularly in commander where mono black decks are going to like this card. That's your hint. Everybody knows what it is now. So let's go ahead and just show off Cabal Coffers.</v>
+
+00:33:41.220 --> 00:34:02.440
+<v Blake Rasmussen>So Cabal Coffers is a land that for two and tap can add a black mana for each swamp you control. And then we've got the really like the gorgeous fire favorite borderless version on the right there. Dan, talk about adding Cabal Coffers to the set.</v>
+
+00:34:03.160 --> 00:34:12.640
+<v Dan Musser>Yeah, I'll say that I haven't necessarily had the chance to see all the art for a lot of the extra stuff, like especially the border list thing. That's really cool. I love seeing, this is</v>
+
+00:34:13.630 --> 00:34:32.640
+<v Dan Musser>my first time seeing it actually, So love seeing that. I think that's the Mirari in the center, which is off to the right in the original. So I think it's the same fault. But anyway, it looks gorgeous, as you say. Yeah, call monitoring is another chance for us to kind of do stuff that just has been wanted for a long, long time.</v>
+
+00:34:33.920 --> 00:35:03.080
+<v Dan Musser>Just, you know, modern can be a little bit more powerful and we can have cards be a little bit, you know, pushing the edge a little bit more. So Coffers started just like Modern Horizons one. We wanted to do a reprint sheet Horizon sort of definitionally starting to mean some new cards, some old cards, all kind of new to format. So I think yeah, this was just a pretty obvious choice. We vetted it pretty well, played a bunch of monoblock controlled XA bunch of ramp decks. You can</v>
+
+00:35:03.930 --> 00:35:13.370
+<v Dan Musser>use your Primeval Titan to find this in another one, or an Urborg. You're always gonna play with Urborg no matter what you're doing, I think. And then,</v>
+
+00:35:14.880 --> 00:35:30.340
+<v Dan Musser>yeah, it seems, it seemed seemed like a a reasonable modern power level inclusion. So we kept it the whole time. And yeah, so I'm excited to see what the world does with it. You're going to grade urgent people or are you gonna go up to Ulamog? I don't know. I don't know what the right</v>
+
+00:35:31.220 --> 00:35:33.480
+<v Dan Musser>right path is. Hopefully someone has some fun with that.</v>
+
+00:35:34.350 --> 00:36:01.220
+<v Blake Rasmussen>Yeah, whatever they do, it's gonna look real good. OK. So for the last two cards, we've been holding a little something back for from all of you. There is an additional treatment that we haven't really talked about. It's not an additional treatment, but it's kind of an additional slot, I guess is how to describe it. So there are a group of cards available in collector boosters</v>
+
+00:36:01.920 --> 00:36:07.270
+<v Blake Rasmussen>that are retro versions of Modern Horizons One favorites.</v>
+
+00:36:08.130 --> 00:36:23.420
+<v Blake Rasmussen>If everybody followed all of that, we're going to show you 2 of them today. So these ones are only available in collector Boosters. But Dan, what was the thinking before we show these off? What was the thinking behind including some Modern Horizons One favorites in the retro frame?</v>
+
+00:36:24.560 --> 00:36:52.010
+<v Dan Musser>Yeah, we kind of wanted to pull out all the stops with this set. So, you know, you saw some of the sketch cards earlier, you see some of these full bordered or borderless cards or alternate art cards. And also we've shown some of the old frame stuff for this set, which thinks we introduced in like Time Spiral Remastered. Well, clearly introduced it millions of years ago, but brought it back for Remastered. And it's here and where you've chosen to include a swath of</v>
+
+00:36:53.370 --> 00:37:06.540
+<v Dan Musser>back by popular demand, I guess, Modern Horizons ones, cards, cards that we call them, just favorites, stuff that people really got a kick out of the first time around. And yeah, the world could do some more of in a sweet old border</v>
+
+00:37:07.500 --> 00:37:08.100
+<v Dan Musser>retro frame.</v>
+
+00:37:09.190 --> 00:37:15.130
+<v Blake Rasmussen>No. Well, let's look at the first one that we have today, which is giver of runes.</v>
+
+00:37:15.910 --> 00:37:46.060
+<v Blake Rasmussen>So there's only one version of this, but you know where you love her? It is a one man 12 core cleric creature that has the ability to tap another target creature you control gains protection from colorless or from the color of your choice until end of Hearn. So that already in modern, this is just kind of a bonus little reprint that you can get in collector boosters. And you know what, let's just let's just give the second one to chat right now cuz</v>
+
+00:37:46.130 --> 00:37:53.450
+<v Blake Rasmussen>these are, these are not new cards. We know them. We love them here. It is force of negation in the retro frame.</v>
+
+00:37:54.260 --> 00:37:56.470
+<v Blake Rasmussen>Start ruling now. I want 12.</v>
+
+00:37:56.540 --> 00:37:57.640
+<v Dan Musser>Please boom.</v>
+
+00:37:58.510 --> 00:37:58.900
+<v Blake Rasmussen>Yeah,</v>
+
+00:38:01.090 --> 00:38:02.480
+<v Blake Rasmussen>just let people take that in.</v>
+
+00:38:02.630 --> 00:38:03.540
+<v Dan Musser>For a second.</v>
+
+00:38:04.090 --> 00:38:04.430
+<v Blake Rasmussen>Yeah.</v>
+
+00:38:06.030 --> 00:38:12.660
+<v Blake Rasmussen>So Dan, without giving too much away, how, how would you say the team went about selecting</v>
+
+00:38:13.350 --> 00:38:15.380
+<v Blake Rasmussen>MH1 cards to get this treatment?</v>
+
+00:38:16.820 --> 00:38:20.710
+<v Dan Musser>Yeah, I think for the most part it was just cards that have</v>
+
+00:38:21.950 --> 00:38:24.060
+<v Dan Musser>cards that have sort of proven themselves in the format.</v>
+
+00:38:25.510 --> 00:38:47.170
+<v Dan Musser>They were, they were, they were hits, they were doing cool stuff. They were index also just kind of anything. I don't think it was just relegated to that only. I think if it just looked really cool in the frame, I think we also took some stabs at that direction as well. So a few different paths to get to be in image 1 retro frame inclusion.</v>
+
+00:38:48.670 --> 00:38:52.140
+<v Blake Rasmussen>Alright, cool. Alright, so let's so</v>
+
+00:38:53.280 --> 00:39:21.960
+<v Blake Rasmussen>full previews start on Monday. That is when we will publish the our normal collecting article that we'll talk about where you can get everything. But but Dan, real quick, let's just go through each of the treatments and and talk a little bit about what packs you can get them in. So let's just start with the general, the retro frame, modern Horizons 2 cards. So we saw those with like timeless Dragon Rushman dock hand. Where? Where can you get those treatments?</v>
+
+00:39:23.090 --> 00:39:44.080
+<v Dan Musser>We're gonna quiz me on this thing. OK, so the retro frame, I have a CHEAT SHEET. There's there's a lot of treatments, right? Like we said, we pulled all the stops and there's collector set and draft boosters. So I believe the Retro frame Modern Horizons 2 cards are available in collector boosters.</v>
+
+00:39:44.930 --> 00:39:45.510
+<v Dan Musser>Is that right?</v>
+
+00:39:45.930 --> 00:39:50.110
+<v Blake Rasmussen>And ohh, they're more. They can be. Yeah, there's more.</v>
+
+00:39:51.190 --> 00:39:52.720
+<v Blake Rasmussen>We're looking at the same notes here.</v>
+
+00:39:52.810 --> 00:39:53.980
+<v Dan Musser>Yeah, yeah, yeah.</v>
+
+00:39:54.050 --> 00:40:19.560
+<v Blake Rasmussen>Yeah, yeah. So these can be found in all versions of boosters in regular or regular foil. The bonus that collector boosters have different, they can have the foil etched treatment of the retro. So there's regular foil, there's oil etched. Collector boosters is the only place you can find the foil etched treatment. But both regular and regular foil can be found in the regular boosters. Alright, I'll keep quizzing you, Dan.</v>
+
+00:40:20.010 --> 00:40:21.080
+<v Dan Musser>OK, I'll be ready.</v>
+
+00:40:21.150 --> 00:40:22.040
+<v Dan Musser>Better, better this one.</v>
+
+00:40:23.000 --> 00:40:27.320
+<v Blake Rasmussen>Well, we said this one just a second ago. Retro frame Modern Horizons one cards</v>
+
+00:40:30.060 --> 00:40:36.050
+<v Blake Rasmussen>can only be found in collective users that ones that ones easy sketch cards. Where can players get sketch cards?</v>
+
+00:40:36.460 --> 00:40:40.170
+<v Dan Musser>So these cards are in</v>
+
+00:40:41.780 --> 00:40:44.980
+<v Dan Musser>regular, all boosters, both foil and regular.</v>
+
+00:40:45.770 --> 00:40:46.290
+<v Blake Rasmussen>Yes,</v>
+
+00:40:47.080 --> 00:40:58.900
+<v Blake Rasmussen>all boosters foiling regular wherever. Good job, thanks. Alright, how about the border list full art cards? So like the Cabal coffers that we saw.</v>
+
+00:41:00.160 --> 00:41:02.700
+<v Dan Musser>I believe these are also all boosters.</v>
+
+00:41:04.990 --> 00:41:05.480
+<v Dan Musser>Am I wrong?</v>
+
+00:41:08.310 --> 00:41:08.740
+<v Blake Rasmussen>Yes,</v>
+
+00:41:09.410 --> 00:41:11.080
+<v Blake Rasmussen>regular foil, all boosters.</v>
+
+00:41:11.130 --> 00:41:15.120
+<v Dan Musser>Regular and foil in all boosters for the borderless full art cards got.</v>
+
+00:41:15.130 --> 00:41:26.080
+<v Blake Rasmussen>It yeah and then finally extended art rayers. Where can you find extended art rares like we saw with also like Timeless Dragon?</v>
+
+00:41:26.750 --> 00:41:32.000
+<v Dan Musser>So these should be exclusive to the collector boosters.</v>
+
+00:41:32.110 --> 00:41:33.180
+<v Blake Rasmussen>Game, game, game.</v>
+
+00:41:33.190 --> 00:41:35.330
+<v Dan Musser>Regular and foil in that location.</v>
+
+00:41:36.160 --> 00:41:42.980
+<v Blake Rasmussen>Yep, that's like how we do it with most sets. The the extender it's are are some of the little bonuses you get for the the collector boosters. OK,</v>
+
+00:41:44.340 --> 00:41:52.140
+<v Blake Rasmussen>that gets us through all that stuff. Chat. Now is the time. If you have questions for Dan, if you have questions for me, put them in there.</v>
+
+00:41:53.470 --> 00:41:57.180
+<v Blake Rasmussen>If you can tag it at Magic, that'll sort of help me see things</v>
+
+00:41:59.190 --> 00:42:28.970
+<v Blake Rasmussen>because Chad is moving real fast. But yeah, if you have questions sicken there. We'll try to answer the ones that we can. Some we we aren't able to do. OK, so when do previews start? That was a question. I saw previews start on Monday. So we gave you a little taste today with 12 cards, but they start in earnest on Monday the 24th. Dan, this is a question for you. What is it that your dog's name and how old are they?</v>
+
+00:42:30.800 --> 00:42:37.740
+<v Dan Musser>This Mochi Mochi is about four years old, right? Mochi. Yeah. Say hi.</v>
+
+00:42:39.280 --> 00:42:44.750
+<v Dan Musser>He's just chilling. This is where he works. This is where he makes Magic cards. It's on the payroll.</v>
+
+00:42:46.430 --> 00:42:47.040
+<v Blake Rasmussen>Nice,</v>
+
+00:42:48.940 --> 00:43:01.310
+<v Blake Rasmussen>here's a question, have we seen what the foil etched look like in this set? Not yet, we will be showing them off actually don't know if this is a regular. I have some of them</v>
+
+00:43:02.160 --> 00:43:04.960
+<v Blake Rasmussen>I don't and I don't. I think that's a regular foil.</v>
+
+00:43:06.080 --> 00:43:17.010
+<v Blake Rasmussen>Yeah, that's a regular foil. We will be showing them off on a video on social media, so watch our social media for that and we'll get those out there.</v>
+
+00:43:19.710 --> 00:43:44.890
+<v Blake Rasmussen>Are we getting any Modern Horizons to lore? I can answer this one. We're not. So it's there. There's not unlike a standard legal release, There's not like a story behind Modern Horizons too. There is a lot of lore behind like who Dagon is or who some of these characters are, but we're not going to have any news stories for that.</v>
+
+00:43:47.750 --> 00:43:48.030
+<v Blake Rasmussen>But</v>
+
+00:43:50.040 --> 00:43:56.800
+<v Blake Rasmussen>alright, here's a question for you Dan. Is Merfolk going to be a fairly well supported tribe in MH2?</v>
+
+00:43:58.260 --> 00:44:09.530
+<v Dan Musser>Yeah. Uh, that's pretty. That was one of the things we would like to have encouraged when we were making some of the cards. So one of the strategies we employed to figure out what cards we want to make was just</v>
+
+00:44:10.370 --> 00:44:22.910
+<v Dan Musser>find some cool decks in Modern that maybe haven't shined too brightly recently, and what kind of tools can we give them to step their game up a little bit. So you saw the dock hand there, Rosewater.</v>
+
+00:44:24.150 --> 00:44:29.840
+<v Dan Musser>Appeal to your curious senses with a possible merfolk God, I believe and.</v>
+
+00:44:30.170 --> 00:44:30.280
+<v Blake Rasmussen>Who?</v>
+
+00:44:30.290 --> 00:44:36.190
+<v Dan Musser>Knows who knows what else is in there, but yes, yes, that was definitely an interest, an interest to us at the time.</v>
+
+00:44:37.540 --> 00:44:38.030
+<v Blake Rasmussen>Great.</v>
+
+00:44:41.110 --> 00:44:53.890
+<v Blake Rasmussen>I saw a question that I wanted to ask, you know, went away. Well, here's an easy one, Dan. Of the cards we showed today or the ones we showed at the debut, what was your what's your favorite card that's been previewed so far?</v>
+
+00:44:54.150 --> 00:44:58.180
+<v Dan Musser>My favorite car that's been previewed so far. Oh geez. OK.</v>
+
+00:44:59.630 --> 00:45:00.980
+<v Blake Rasmussen>Umm.</v>
+
+00:45:01.830 --> 00:45:06.150
+<v Dan Musser>I do like this the thrasta Tempest's roar a lot I played.</v>
+
+00:45:06.160 --> 00:45:06.780
+<v Blake Rasmussen>With that one.</v>
+
+00:45:07.890 --> 00:45:27.220
+<v Dan Musser>A good amount like the drag and the timeless drag and the Eternal dragon callbacks. Just so I like, I feel like it's perfect almost. It's just does the callback so well and it's like it's it's pretty, it's strong. It's a strong card. I think it's gonna yeah, see some play getting lands and making four fours. Nothing wrong with that,</v>
+
+00:45:27.930 --> 00:45:32.130
+<v Dan Musser>but I think yeah the the the giant dinosaurs. My favorite card that y'all have seen so far.</v>
+
+00:45:34.110 --> 00:46:01.520
+<v Blake Rasmussen>I'm gonna say I'm I'm also really partial to Timeless Dragon. That one gets me right, Right. And the Magic nostalgia button and then Profane Tutor again, not necessarily because I'm itching to play it in a specific deck or a specific place, but the Richard Kane Ferguson art with the retro frame just again really brings me back to that era when I started playing Magic.</v>
+
+00:46:03.510 --> 00:46:10.840
+<v Blake Rasmussen>Next question. So can you show the eternalized token for Timeless Dragon? Producer Sean</v>
+
+00:46:11.530 --> 00:46:19.950
+<v Blake Rasmussen>is sometimes magic. I don't know if he can pull this up. He'll let me know if he can and we'll come back to it if we're able to.</v>
+
+00:46:21.030 --> 00:46:21.870
+<v Blake Rasmussen>Um,</v>
+
+00:46:23.890 --> 00:46:24.340
+<v Blake Rasmussen>let's,</v>
+
+00:46:24.990 --> 00:46:39.340
+<v Blake Rasmussen>yeah. So he, he says he might be able to, but not just yet. Can you show us more cards, please? No. A so we have a preview plan. If we started showing more cards, they would be other people's cards to preview. And we don't wanna. We don't wanna, Yeah.</v>
+
+00:46:39.990 --> 00:46:42.680
+<v Dan Musser>Technically by the game tokens don't count as cards though.</v>
+
+00:46:43.590 --> 00:46:47.320
+<v Blake Rasmussen>True. So that is true. So we, we can, we can see if we got a token.</v>
+
+00:46:49.130 --> 00:46:58.100
+<v Blake Rasmussen>Can you go over anymore the limited architects? Absolutely, yes, we can do that. So we've talked about red, green, we've talked about white, black. What else? What else do we have, Dan?</v>
+
+00:46:58.830 --> 00:47:02.710
+<v Dan Musser>Yeah, Do you? I don't know if we want to do the whole thing, but let's see if I can.</v>
+
+00:47:02.720 --> 00:47:05.230
+<v Blake Rasmussen>Go from you know what to do with them. Let's go, let's go, OK.</v>
+
+00:47:05.240 --> 00:47:16.160
+<v Dan Musser>So blue white is affinity artifact matter stuff. So there's going to be some bunch of artifacts flying around. Make your big stuff cheaper,</v>
+
+00:47:17.570 --> 00:47:34.120
+<v Dan Musser>see then connected to that a little bit red white which is also artifacts matters but a more aggressive like modular type build. So you have some small modular creatures. Them dying is not a bad thing, they'll just keep powering up your next creature and the train keeps going.</v>
+
+00:47:35.590 --> 00:47:40.840
+<v Dan Musser>And then let's see, I don't even know what I'm doing this in. So I did blue, white, blue, white, red,</v>
+
+00:47:42.800 --> 00:48:12.850
+<v Dan Musser>white green is plus 1 + 1 counters matters. So the, you know, the red white stuff you just talked about with the modular works really well with the white green stuff. You can get paid for various mechanics through Magic history. They care about counters and all kind of not all of them, but some of them making an appearance there to let it happen in different ways. Green, white. So white, black. We already said it was. The reanimator deck can now start with blue, blue, white, blue, black. Blue. Black</v>
+
+00:48:12.920 --> 00:48:31.420
+<v Dan Musser>is paying you for discarding cards. Modern likes to discard cards for lots of purposes. It works really well with the black white reanimator thing that's right next to it and if you've discarded as some number of cards in it, turn bonus or discarding cards for value for costs of cards and stuff like that.</v>
+
+00:48:32.350 --> 00:48:35.970
+<v Dan Musser>Hmm, let's see why it's blue</v>
+
+00:48:36.730 --> 00:48:48.560
+<v Dan Musser>blue red blue red is delirium. So finding ways Modern has a lot of cards with multiple cards type card types, whether they're like artifact creatures or enchantment creatures or</v>
+
+00:48:50.130 --> 00:49:19.440
+<v Dan Musser>some other multiple card types on cards. And then putting those in, getting a couple of in your graveyard and then getting paid by turning on extra effects on certain cards and creatures and stuff like that. And also, again, like we try to make it so these various limited archetypes work really well with the ones next to them. So pretty clear that like the just guy wedge, right? If I care about artifacts and I care about delirium, then we have a lot of extra card types to toss in my graveyard. So it works well with both red white and blue white.</v>
+
+00:49:22.040 --> 00:49:28.760
+<v Dan Musser>OK, so blue, black, blue-green, blue, red. Already did red, green. And then finally there's green, blue. Is that the last one?</v>
+
+00:49:30.020 --> 00:49:31.720
+<v Blake Rasmussen>Sure, I'm sure, channel.</v>
+
+00:49:31.730 --> 00:49:37.810
+<v Dan Musser>Maybe I forgot one, but green blue is, for lack of a better term,</v>
+
+00:49:39.030 --> 00:49:49.160
+<v Dan Musser>junk. Uh, which means collect a bunch of random tokens. We didn't do black green. Collect a bunch of random tokens and do something with them?</v>
+
+00:49:51.280 --> 00:49:55.790
+<v Dan Musser>I don't know. Do you want to say like certain token types that are in the set or should we leave that off the?</v>
+
+00:49:55.800 --> 00:49:58.770
+<v Blake Rasmussen>Table. Yeah, let's leave that to OK to.</v>
+
+00:49:58.780 --> 00:50:05.690
+<v Dan Musser>Later say there's a higher number than usual number of token types in the set, and I do have black red and green.</v>
+
+00:50:07.170 --> 00:50:26.040
+<v Dan Musser>Black red is madness. So the blue black deck sort of paid you for discarding, and one of the ways you can get paid for discarding is madness. So it ties really well with the black red deck, but it's more of an aggressive slant. Black red across discard stuff to play it for cheaper,</v>
+
+00:50:27.020 --> 00:50:42.820
+<v Dan Musser>and then black green is sort of a cares also about tokens, but not necessarily having a bunch of them. Cares about using them as a sacrifice to buffer, buff some creatures and buff other effects. You can think like</v>
+
+00:50:44.700 --> 00:50:47.070
+<v Dan Musser>sacrifice a blank or blank 2,</v>
+
+00:50:48.050 --> 00:50:51.840
+<v Dan Musser>get an extra killer creature, kill something or gain life or</v>
+
+00:50:53.150 --> 00:50:54.640
+<v Dan Musser>yeah. So use your tokens</v>
+
+00:50:55.450 --> 00:50:56.050
+<v Dan Musser>to get paid.</v>
+
+00:50:57.120 --> 00:50:59.560
+<v Blake Rasmussen>Cool. All right,</v>
+
+00:51:00.460 --> 00:51:04.730
+<v Blake Rasmussen>alright, let's show we got the eternalized token producer Shauna's magic. Here we go.</v>
+
+00:51:07.760 --> 00:51:11.930
+<v Blake Rasmussen>There it is. Ohh, that's that's really cool. Zombie Dragon.</v>
+
+00:51:14.180 --> 00:51:18.890
+<v Dan Musser>It is blue. Well, blue is blue covered in lazotep.</v>
+
+00:51:18.930 --> 00:51:19.100
+<v Blake Rasmussen>Quarry</v>
+
+00:51:20.860 --> 00:51:21.680
+<v Blake Rasmussen>Black Yeah</v>
+
+00:51:22.980 --> 00:51:41.860
+<v Blake Rasmussen>cool. Alright, uh, couple other questions that I've got written down. I am trying to keep up chat. I'm missing so many questions though. Apologize in advance. How many modern horizons one cards are there? I'm going to say we can say this. Do you know that's that's quiz for you, Dan, Do you know?</v>
+
+00:51:41.990 --> 00:51:45.620
+<v Dan Musser>How many money Her eyes wasn't cars are on that like the retro sheet thing.</v>
+
+00:51:46.390 --> 00:51:48.570
+<v Blake Rasmussen>Yeah, the the ones that are only in cold.</v>
+
+00:51:50.120 --> 00:51:54.970
+<v Dan Musser>Ohh I'd I don't know if I know the answer to that.</v>
+
+00:51:54.980 --> 00:51:59.830
+<v Blake Rasmussen>Off. OK, I know the answer so I'll stop. OK, great. It's for me. There are 40</v>
+
+00:52:01.530 --> 00:52:20.890
+<v Blake Rasmussen>for those of you plan along at home. And then there was a request on do the foils of the retro ones have the shooting star? The answer is yes. I actually have a foil dock hand here. So let me see if I can get that up there so you can see the shooting star.</v>
+
+00:52:21.650 --> 00:52:26.350
+<v Blake Rasmussen>Yeah, so that is the old the retro frame dock hand</v>
+
+00:52:27.060 --> 00:52:28.280
+<v Blake Rasmussen>with the little shooting star</v>
+
+00:52:29.100 --> 00:52:34.750
+<v Blake Rasmussen>at the bottom. There was another question about the watermark.</v>
+
+00:52:36.290 --> 00:52:45.900
+<v Blake Rasmussen>The question I saw talked about counterspell, but we also saw it on bulk offers. I'll show right here what what is the watermark signify, Dan?</v>
+
+00:52:46.450 --> 00:52:49.860
+<v Dan Musser>Yeah, that's gonna have a</v>
+
+00:52:50.690 --> 00:52:56.020
+<v Dan Musser>the reprints that are new to Modern will have a watermark in their text box from the set they first came from,</v>
+
+00:52:57.200 --> 00:53:01.230
+<v Dan Musser>The set symbol of the set they first came from 4 The thing like counterspell, there was no set symbol.</v>
+
+00:53:03.050 --> 00:53:06.380
+<v Dan Musser>Do we, do we, what do we put our planes Walker symbol on that one? I can't remember how.</v>
+
+00:53:06.390 --> 00:53:14.670
+<v Blake Rasmussen>Do we solve that? No. We probably put. We used the same as. Yeah, might have been the. We used the same as the</v>
+
+00:53:16.050 --> 00:53:17.420
+<v Blake Rasmussen>25th anniversary.</v>
+
+00:53:17.890 --> 00:53:18.860
+<v Dan Musser>OK, OK, that makes.</v>
+
+00:53:18.870 --> 00:53:20.550
+<v Blake Rasmussen>Sense. Yeah, yeah, yeah,</v>
+
+00:53:22.260 --> 00:53:22.670
+<v Blake Rasmussen>alright,</v>
+
+00:53:24.240 --> 00:53:41.320
+<v Blake Rasmussen>geez. People asking about where the various treatments are, we kind of went over that a little bit earlier, but if you really want the crunchy details, stay tuned till Monday. That's when we'll have the collecting article and it'll lay out everything you need to know about where you can find every little bit.</v>
+
+00:53:42.370 --> 00:53:57.680
+<v Blake Rasmussen>All the questions about are we gonna have this mechanic or this mechanic or this mechanic where if the answer is probably yes and there's a lot of mechanics in this set, but you'll just have to stay tuned and see.</v>
+
+00:54:01.050 --> 00:54:03.780
+<v Blake Rasmussen>We talked about the Limited trying to catch up.</v>
+
+00:54:05.870 --> 00:54:19.060
+<v Blake Rasmussen>Are there any cards with the actual storm mechanic in the set? You said it was an archetype. Is it the actual mechanic or are we going to see sort of alternate versions of it, like throw stuff?</v>
+
+00:54:20.300 --> 00:54:37.940
+<v Dan Musser>Yeah, so storms pretty scary, but there there are both. So they're yes, they're going to be new cars with the word storm parentheses. If you copy this reachability casts before it. And there also be other payoffs such like the Tasta where you cast a certain number of spells in a turn you get paid for.</v>
+
+00:54:38.670 --> 00:54:39.090
+<v Blake Rasmussen>That.</v>
+
+00:54:39.530 --> 00:54:40.240
+<v Dan Musser>So</v>
+
+00:54:41.390 --> 00:54:41.830
+<v Dan Musser>exciting.</v>
+
+00:54:42.920 --> 00:54:43.970
+<v Blake Rasmussen>Yeah, this.</v>
+
+00:54:44.100 --> 00:54:53.290
+<v Dan Musser>New storm cards? Haven't seen those. We made one in Modern Horizons one. We made the game Life 1, so we'll see what else we came up with this time.</v>
+
+00:54:54.200 --> 00:55:08.060
+<v Blake Rasmussen>All right. I'm going to try to ask one really solid question before you go and then we're going to actually run through all of the previous again just to give everyone a recap. So I'm searching for like that, that question that really,</v>
+
+00:55:08.810 --> 00:55:19.730
+<v Blake Rasmussen>really gets to it. Um, so that's, that's a good question. Alright Dan, what was one of the greatest boons for working with the pros who helped in development?</v>
+
+00:55:21.230 --> 00:55:29.500
+<v Dan Musser>Ohh, that's a good question. Yeah, I think, you know, working on the inside for a long time without taking a lot of outside feedback, you can get a little siloed or</v>
+
+00:55:30.990 --> 00:55:47.510
+<v Dan Musser>you can bounce off each other, just some. It's dangerous, but you can sometimes become an echo chamber. So having a bunch of fresh perspective from the outside world, people who've played real life modern very recently, was just the fresh perspective was probably the best</v>
+
+00:55:48.620 --> 00:56:03.030
+<v Dan Musser>thing that was brought to the table. I mean, all the people we work with are super, super smart and talented, had great ideas. But yeah, just just come in with three people with brand new. Haven't ever seen any of this before. Fresh, fresh, fresh.</v>
+
+00:56:04.290 --> 00:56:05.360
+<v Dan Musser>Yeah, that was really helpful.</v>
+
+00:56:07.190 --> 00:56:07.650
+<v Blake Rasmussen>Great.</v>
+
+00:56:09.140 --> 00:56:39.210
+<v Blake Rasmussen>Cool. So I wanna leave time for us to go through all of the cards we previewed again real quick. Before we do that, just a reminder that previews start in full on Monday the 24th. So that's where you'll start seeing previews around the Internet. If you want to know where previews are coming from and when, there's an article on dailymtg.com called Where to Find Modern Horizons 2 Previews, which has links to all of the various</v>
+
+00:56:39.300 --> 00:57:09.740
+<v Blake Rasmussen>outlets and people and whatnot that will be showing off cards and celebrating this wild, wild set. But to begin today, let's, let's go back through the 12 cards that we showed off. I'm not going to read through all of them again, but we had Deacon Shadow Slayer, which gets these three treatments, the regular, the Borderless, and the sketch with the sweet, sweet Richard Kane Ferguson art.</v>
+
+00:57:09.850 --> 00:57:11.230
+<v Blake Rasmussen>We have Timeless Dragon,</v>
+
+00:57:12.070 --> 00:57:18.740
+<v Blake Rasmussen>the callback to eternal dragon. I also love that we didn't note this before, but it's got the grave.</v>
+
+00:57:20.290 --> 00:57:23.000
+<v Blake Rasmussen>The headstone in the upper left hand corner</v>
+
+00:57:23.720 --> 00:57:35.580
+<v Blake Rasmussen>like flashback cards used to have back in the day. Yeah, that's I enjoy that. Ohh. Then we have Rishadan Dockhand, the card that's making all the Merfolk aficionados</v>
+
+00:57:36.510 --> 00:57:38.780
+<v Blake Rasmussen>turn around and say, ooh, you.</v>
+
+00:57:39.760 --> 00:57:41.310
+<v Blake Rasmussen>Then we've got grief.</v>
+
+00:57:41.940 --> 00:57:44.090
+<v Blake Rasmussen>Yeah, yeah, grief,</v>
+
+00:57:44.880 --> 00:58:14.330
+<v Blake Rasmussen>possibly. It's it's definitely in the running for the most powerful card that we previewed today. Lot of excitement I've seen in chat on on Twitter. This card is is going to see quite a bit of play and it is part of a a cycle. Next up, we have Richard Ferguson's Profane Tutor. Just three different versions, including the clearly superior retro frame. Enjoy what you want. I love the retro frame with the Richard Kane Ferguson</v>
+
+00:58:14.870 --> 00:58:24.130
+<v Blake Rasmussen>old. Then we have Unmarked Grave, the play on Intune that is slightly more fair.</v>
+
+00:58:25.560 --> 00:58:30.410
+<v Blake Rasmussen>Then we have Flametongue Yearling, the callback to Flametongue Kavu.</v>
+
+00:58:31.600 --> 00:58:35.120
+<v Blake Rasmussen>We've got Thruster Tempests Roar,</v>
+
+00:58:36.710 --> 00:58:40.330
+<v Blake Rasmussen>a big big dinosaur with many many words on it,</v>
+
+00:58:41.090 --> 00:58:45.730
+<v Blake Rasmussen>and then we've got Yusri Fortunes Flame</v>
+
+00:58:46.950 --> 00:58:48.890
+<v Blake Rasmussen>coin flipping. Also the bundle promo</v>
+
+00:58:50.940 --> 00:59:00.200
+<v Blake Rasmussen>and then in the reprints department. Cabal Coffers is back and black and looking really good. I really like</v>
+
+00:59:01.060 --> 00:59:02.910
+<v Blake Rasmussen>that fire favorites version right there</v>
+
+00:59:04.360 --> 00:59:10.650
+<v Blake Rasmussen>and then. Two reprints from Modern Horizons, one in the Retro Frame, Giver of Runes,</v>
+
+00:59:11.500 --> 00:59:33.820
+<v Blake Rasmussen>and of course, Force of Negation. And just a reminder, those last two are available only in collector boosters. Everything else is available in many, many places, but we're going to talk more about that on Monday. Thank you, Dan for joining us and talking through so many cards because we are going to be.</v>
+
+00:59:33.830 --> 00:59:34.210
+<v Dan Musser>Back.</v>
+
+00:59:34.580 --> 00:59:41.490
+<v Blake Rasmussen>Yeah, yeah, absolutely. We're going to be back next week to talk more about Modern Horizons 2, preview</v>
+
+00:59:41.560 --> 01:00:12.200
+<v Blake Rasmussen>their cards with Aaron Forsythe, who came down from his lofty perch to actually work on this set, which is fantastic. So he's going to talk through a lot of what's going on in this set, preview some more cards, we'll have a good time. And then the week after that, Brad Nelson and Sam Black will be joining us to talk about their experiences working on this set, coming from outside the building and coming in with the pro players mindset. So thank you everyone for joining us today.</v>
+
+01:00:12.290 --> 01:00:14.010
+<v Blake Rasmussen>And we will see you next week.</v>

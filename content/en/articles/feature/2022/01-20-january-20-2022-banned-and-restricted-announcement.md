@@ -214,3 +214,5 @@ Gavin Verhey – [@GavinVerhey](https://twitter.com/GavinVerhey)
 Mirco Ciavatta – [@Heisen011](https://twitter.com/Heisen011)  
 Paige Smith – [@TheMaverickGal](https://twitter.com/TheMaverickGal)  
 Ryuji Saito – [@Saito\_o3](https://twitter.com/Saito_o3)
+
+*[Weekly MTG, January 20, 2022: Pauper Bans & Aquarius Astrology Lands (audio and transcript)](/podcasts/1fb388aa925c44f548466ca65ba58f9e1d49aadada6d7b5335d5201472436014).*

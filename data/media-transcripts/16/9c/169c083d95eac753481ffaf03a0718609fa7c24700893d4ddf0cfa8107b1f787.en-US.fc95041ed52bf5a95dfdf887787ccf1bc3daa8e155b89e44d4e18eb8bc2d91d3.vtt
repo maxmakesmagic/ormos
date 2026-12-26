@@ -1,0 +1,841 @@
+WEBVTT
+
+00:00:01.690 --> 00:00:15.980
+<v Blake Rasmussen>Hello and welcome to Weekly MTG from Home. I'm Blake. That's Steve holding up his mug there. We have a great show for you today. We are taking a kind of a Mulligan. Not really though.</v>
+
+00:00:17.510 --> 00:00:17.780
+<v Steve Sunu>Yeah.</v>
+
+00:00:17.790 --> 00:00:38.220
+<v Blake Rasmussen>That's really just Part 2 of our chat with Django Wexler, the author of Sundered Bond, the Acoria Lair of Behemoths ebook. Last time we had Django on the show. Great show, fun show, wonderful having him on, but we didn't let him really talk about the.</v>
+
+00:00:38.230 --> 00:00:43.270
+<v Steve Sunu>Book Yeah. It wasn't really out yet, so we didn't want to spoil anything, but now it's out.</v>
+
+00:00:43.840 --> 00:00:47.930
+<v Blake Rasmussen>It's been out for a little bit. If you head to basically anywhere that you get</v>
+
+00:00:48.000 --> 00:00:58.260
+<v Blake Rasmussen>books you can add to Amazon, download Sundered Bond by Django Wexler. It's out. Read it. So if you haven't read it yet and you don't want to hear spoilers,</v>
+
+00:00:59.050 --> 00:01:01.760
+<v Blake Rasmussen>you just just look away now. Yeah, that's cool. Or.</v>
+
+00:01:02.280 --> 00:01:04.530
+<v Steve Sunu>You can watch it later, Yeah. You watch it later, yeah?</v>
+
+00:01:04.540 --> 00:01:21.500
+<v Blake Rasmussen>We're unleashing Django. He's going to be able to talk about anything and everything from the books. He's going to answer your questions that we've taken on Twitter and that you can drop in the chat. And yeah, no holds barred. Anything's game. But first, Steve is going to do the.</v>
+
+00:01:21.510 --> 00:01:28.800
+<v Steve Sunu>News, I am, I'm going to do the news and we have we have some Magic the Gathering Arena news to deliver today, specifically about</v>
+
+00:01:28.990 --> 00:01:57.670
+<v Steve Sunu>FM at home. And we've got a graphic that looks really cool that we look at that little ice cream cone. So happy there in the in the swirly sun. That's right. FM at home. We were able to say that support for this is going to continue through May, which is very exciting all the way through the month of May. And this week, if we go to the next graphic is going to be standard Singleton on April 24. It'll be no entry fee and you'll get ICR rewards up to two wins, which is pretty great.</v>
+
+00:01:59.380 --> 00:02:07.130
+<v Steve Sunu>The other cool thing that we're doing is you might see in that graphic a little pack that has MTG Arena on. It's a little yellow pack.</v>
+
+00:02:08.490 --> 00:02:38.920
+<v Steve Sunu>If you connect with a local WPN store, you can get a code for an MTG Arena promo pack for participating in F&amp;M at home. Codes are going to be new every week. Players are going to have two weeks to redeem them and we have a code for you right now that you can redeem. It's going to be on the next graphic. I know it's crazy. It's you can enter in the code. Play at home to get a pack with two cosmetic items for MTG Arena. There's a special promo pack, 2 cosmetic items. Those items could include</v>
+
+00:02:39.000 --> 00:03:10.050
+<v Steve Sunu>art styles, card sleeves and more. More, for example, includes what's on this next slide, which I think is really great. This Tamio avatar, which is only available in the MTG Areno promo pack, so a lot to do here. Once again, that code is Play at Home, and that's also going to be on the MTG Arena FNM at Home page, so you can enter in that code, but if you missed it, you're watching this later, don't worry, you can still redeem it.</v>
+
+00:03:10.190 --> 00:03:11.320
+<v Steve Sunu>It's the same for all.</v>
+
+00:03:12.580 --> 00:03:42.960
+<v Steve Sunu>Don't forget that codes that you get from your WPN store are new every week and you only have two weeks to redeem them. Please contact your WPN store, see if they're participating, and if they are, you have a chance to play some magic, place them at home and also get these cool promo packs for some cool cosmetic items in Magic the Gathering Arena. But as cool as that is, it's not as cool as our guests today, which is Django Wexler back finally after the long year that we not your sorry. Two weeks, 2 weeks since he was last on</v>
+
+00:03:43.510 --> 00:03:49.100
+<v Steve Sunu>for him to for him to be able to come on, talk Sunder bond Django. How you doing? Hey, how's it going doing?</v>
+
+00:03:49.110 --> 00:03:52.150
+<v Django Wexler>Great deal. Like it's been a year, doesn't it? It really.</v>
+
+00:03:52.160 --> 00:03:55.370
+<v Blake Rasmussen>Does, yeah, You know, just hanging out, staving off the darkness.</v>
+
+00:03:55.440 --> 00:03:56.050
+<v Django Wexler>Yeah, you know.</v>
+
+00:03:56.060 --> 00:03:57.170
+<v Blake Rasmussen>Whatever works.</v>
+
+00:03:58.810 --> 00:04:03.980
+<v Blake Rasmussen>This last time we talked you said you were doing pretty good. Still, things still good despite the.</v>
+
+00:04:04.280 --> 00:04:20.440
+<v Django Wexler>State of the World's gotten a new routine. And I mean, I live in, in, in Washington and Redmond. So, so many of my friends are Amazon or Google or Microsoft. So working at home is like pretty normal. And so, yeah, in some ways it feels like we're having like a giant house party, but like.</v>
+
+00:04:20.730 --> 00:04:22.120
+<v Blake Rasmussen>Like nobody's invited.</v>
+
+00:04:22.650 --> 00:04:27.800
+<v Django Wexler>I don't want to be insensitive because it's obviously, you know, we're lucky to that we, we have that</v>
+
+00:04:28.610 --> 00:04:29.710
+<v Django Wexler>that ease.</v>
+
+00:04:31.220 --> 00:04:34.760
+<v Django Wexler>Yeah. But no, it's not so bad getting a lot of Uber Eats and.</v>
+
+00:04:35.450 --> 00:04:43.420
+<v Blake Rasmussen>Yep, we're doing the same. I took my first staycation since this whole thing started. It was amazing and I didn't realize how much you needed it.</v>
+
+00:04:44.600 --> 00:04:46.720
+<v Django Wexler>Is that where you stay home but just don't work?</v>
+
+00:04:46.790 --> 00:05:15.540
+<v Blake Rasmussen>We actually have a family cabin that we went to. It's only about an hour away. So yeah, it's you know, we have a nearly 18 month old child and both my wife and wife and I are working. So there's just like no time off. So even a day like yesterday we were home, but I took or Tuesday we were home, but I took the day off and even just not having to worry about work. Well, Jace ran around was was kind of amazing. So</v>
+
+00:05:15.660 --> 00:05:22.740
+<v Blake Rasmussen>they recommended to anyone working at home the lines between work and not work. They tend to blur.</v>
+
+00:05:23.410 --> 00:05:25.340
+<v Django Wexler>In a way I feel like</v>
+
+00:05:26.380 --> 00:05:38.160
+<v Django Wexler>like I have an advantage here because that's like my life. It's always, it's been my life for like 8 years now. And so I'm like, Oh yeah, blurred lines between work and and home. That's like normal, right?</v>
+
+00:05:38.290 --> 00:05:40.110
+<v Blake Rasmussen>Yeah, yeah, no.</v>
+
+00:05:40.120 --> 00:05:41.520
+<v Django Wexler>It's all been preparation.</v>
+
+00:05:41.650 --> 00:05:55.120
+<v Blake Rasmussen>For most people it's not, but we are going to you know, this, this is a little bit of of blending work and play because we are going to talk about your work Sundered Bond, but it's a really fun story.</v>
+
+00:05:56.230 --> 00:06:02.610
+<v Blake Rasmussen>Confession time. I'm only according to my e-reader 56% of the way through the book, so I'm not done with it.</v>
+
+00:06:02.620 --> 00:06:04.410
+<v Steve Sunu>Yet we're only gonna ask 56%.</v>
+
+00:06:04.420 --> 00:06:05.530
+<v Blake Rasmussen>Of people gonna ask 50.</v>
+
+00:06:05.540 --> 00:06:06.050
+<v Django Wexler>No.</v>
+
+00:06:06.430 --> 00:06:25.990
+<v Blake Rasmussen>That's not true. We already know we because we work at Wizards, we already know the plot and everything in the broad outlines that I've just had fun reading it and just enjoying the journey. And there's a lot about it that you don't get from just the cards or just knowing the plot. And so we're going to talk a lot about that today.</v>
+
+00:06:27.290 --> 00:06:40.900
+<v Blake Rasmussen>So let's let's start Django, Why don't you? Again, spoiler alerts abound. Why don't you just describe kind of the story as a whole and and the parts you hope resonate with Magic fans?</v>
+
+00:06:42.900 --> 00:06:44.660
+<v Django Wexler>God put me on the spotlight.</v>
+
+00:06:44.670 --> 00:06:45.750
+<v Blake Rasmussen>Yeah, we're starting with the big.</v>
+
+00:06:45.760 --> 00:07:04.210
+<v Django Wexler>Question a while since I wrote this story. Like I think I actually finished it before the end of the year and because we were doing edits, but OK, so you have. And the other thing is I'm going to pronounce these names the way they pronounce it in my head, but I have no idea if that's actually correct. OK, like I say, Luca, it might be Luca. I don't.</v>
+
+00:07:04.220 --> 00:07:05.000
+<v Blake Rasmussen>Know it's.</v>
+
+00:07:06.410 --> 00:07:29.230
+<v Django Wexler>Yep, I have only seen anything written down. So Luca works for the city of Drannith healer and with his his fiance Journa and he's one of their elite monster hunters. But then he encounters A winged cat and Hat feels a sort of new supernatural bond with it,</v>
+
+00:07:30.790 --> 00:07:43.140
+<v Django Wexler>which Indranath is is very much known. Or they hate monsters and anyone who bonds with monsters. And so Luca is arrested because of that, but his fiance breaks him out on the theory that she can eventually talk</v>
+
+00:07:44.740 --> 00:08:14.400
+<v Django Wexler>her father, who is sort of head General Kudrow, who is head of Dranoff, into into letting Luca go. And then Luca escapes from the city and with the help of Vivian, who is on the plane looking into some shenanigans. And so they escape from Drenth, and Vivian says, hey, we got to go up to the Ozolith and see what's going on because it's causing all these monsters that are going crazy and attacking people more than they usually do. Like,</v>
+
+00:08:14.700 --> 00:08:20.300
+<v Django Wexler>it's an important distinction. Like, monsters are always attacking people. But this is like a lot even for Acoria.</v>
+
+00:08:21.690 --> 00:08:31.140
+<v Django Wexler>And so they go up there, and then Journey gets sent out to follow them with a crew of these monster hunters. And</v>
+
+00:08:32.640 --> 00:08:38.170
+<v Django Wexler>I don't want to like, get into all the details. But eventually they get to the Ozolith. Luca meets up with a bunch.</v>
+
+00:08:38.180 --> 00:08:40.210
+<v Steve Sunu>Of just going to spoil the entire thing.</v>
+
+00:08:40.220 --> 00:08:41.420
+<v Blake Rasmussen>Today, just all of it.</v>
+
+00:08:41.600 --> 00:09:01.510
+<v Django Wexler>All of it. Who can meet up with a bunch of bonders and they get to the Ozolith and there's a battle between them and the monster hunters. And then Luca gets the power to control monsters and he says, OK, well if I take this to Dranoff, then we'll have this giant monster defense force. We will weaponize the monsters, if you will. And then</v>
+
+00:09:03.110 --> 00:09:21.230
+<v Django Wexler>then everything will be great and they'll have to take me back. But Kudrow and the others refused. They're they're not going for this plan. And so Luca decides he's just going to attack the city, take it over because that's the only way you can get home. And Vivian and Girona and the others have to defend it from Luca and ultimately succeed.</v>
+
+00:09:22.830 --> 00:09:24.200
+<v Django Wexler>That's the the brief summary.</v>
+
+00:09:25.190 --> 00:09:28.460
+<v Blake Rasmussen>Cool. What? What about</v>
+
+00:09:29.950 --> 00:09:34.240
+<v Blake Rasmussen>what? What about this story really resonated with you? What were your favorite parts to write?</v>
+
+00:09:35.460 --> 00:09:43.510
+<v Django Wexler>The the bonders are a lot of fun because the of the way they sort of take on the monster characteristics makes them really interesting characters to write.</v>
+
+00:09:44.890 --> 00:10:11.080
+<v Django Wexler>There's a bunch of people who have talked about how some of the characters in the story are like depicted on some of the non named cards. And really what happened was I asked Nick, I'm like, you know, I need to make up a bunch of bonder characters to be part of this story, like send me all the art that we've got. And so like that said, like to describe these characters. So like, why not? You know, we've got these incredible artists drawing all this cool stuff. I got to use it. So, so that was a lot of fun,</v>
+
+00:10:13.210 --> 00:10:35.500
+<v Django Wexler>although it it brought home quite how big the size differences are. I forget what the card is, but it's the one with the the giant white horn to Tiger. And I'm trying to figure out quite how large it is. And I'm like, that's like really big. Like it's like building sized compared to some of the other monsters, which is just what I Cory is all about, right? Yeah.</v>
+
+00:10:35.610 --> 00:10:42.510
+<v Steve Sunu>And one of the one of the cool tricks, and I'm sure a lot of our community knows this, is when you look in the art, you can tell how big it is by how big the birds</v>
+
+00:10:42.580 --> 00:10:43.040
+<v Steve Sunu>are.</v>
+
+00:10:43.730 --> 00:10:44.400
+<v Django Wexler>Nice.</v>
+
+00:10:45.630 --> 00:10:46.400
+<v Steve Sunu>Jailbirds.</v>
+
+00:10:47.820 --> 00:10:51.300
+<v Django Wexler>Ever make a plane with giant birds? Everyone can be very confused.</v>
+
+00:10:51.310 --> 00:10:58.580
+<v Steve Sunu>Oh my.</v>
+
+00:10:59.030 --> 00:11:16.650
+<v Django Wexler>Birds are like the bananas of of magic are. Always the same, but yeah, coming up with weird monsters is kind of like my jam. I love doing that. If you look at my like original books, there's all kinds of weird stuff in there. And so that was like a lot of fun when when Nick and Paul told me like, oh, this is, you know, the plaintiff monsters and there's to be monsters everywhere. It's like, that's amazing.</v>
+
+00:11:16.950 --> 00:11:18.200
+<v Blake Rasmussen>Well, that reminds me.</v>
+
+00:11:18.340 --> 00:11:24.790
+<v Blake Rasmussen>So I actually, I went as I was reading I, I bookmarked some stuff and so I hope you don't mind me reading your own writing at.</v>
+
+00:11:24.800 --> 00:11:25.870
+<v Django Wexler>You. Ohh no.</v>
+
+00:11:27.600 --> 00:11:57.690
+<v Blake Rasmussen>But this, this was one of the ones such description I I really enjoyed. So it says This is on page 6, so it's not even very far in. The nightmare slid into the clearing like an inky shadow insinuating itself out of the darkness. It was big, taller than a horse and much longer, with eight long legs and ending in splayed talents. A snaky whiptail curved behind it, and it's diamond shaped head rose on a long sinuous neck studded with Bony spikes. 3 pairs of red eyes all glowing like banked ambers, topped with a long Joe</v>
+
+00:11:57.780 --> 00:12:11.320
+<v Blake Rasmussen>jaw full of Corkscrew fangs with a pair of worm like tongues threaded between them. So for descriptions like that which are are very detailed and very evocative. How terrified. And that's terrifying. Terrifying.</v>
+
+00:12:11.330 --> 00:12:13.300
+<v Django Wexler>Alzheimer's are awesome, I love them.</v>
+
+00:12:13.670 --> 00:12:21.700
+<v Blake Rasmussen>Were you so? Were you working from images? Were you working from descriptions? How much of that came from your head? How much of that came from stuff you were given?</v>
+
+00:12:21.950 --> 00:12:27.530
+<v Django Wexler>I mean, a lot of it comes from there's a there's a sort of world guide that they put together,</v>
+
+00:12:28.540 --> 00:12:57.680
+<v Django Wexler>which is the it's sort of the same guide that they give to the artists when they're, you know, contracting people to draw the art for the cards until there's a lot of art, which I assume is by the sort of magic, you know, Watsi internal artist to put this together. So by the time they bring me in, which is fairly late in the process, there's a lot of art already done. So a lot of it what I'm working from these images and it's it's amazing. Like I wish every project I worked on had this caliber of art because you know, like I need to visualize this and you</v>
+
+00:12:57.800 --> 00:13:01.760
+<v Django Wexler>through and there's just like wonderful painting after painting of this stuff.</v>
+
+00:13:03.310 --> 00:13:12.250
+<v Django Wexler>But in Acoria, the the monsters are divided up into the I think there's five categories. God, my memories going, but they all have.</v>
+
+00:13:12.790 --> 00:13:13.620
+<v Blake Rasmussen>Five colors.</v>
+
+00:13:13.870 --> 00:13:15.080
+<v Django Wexler>And so</v>
+
+00:13:16.420 --> 00:13:30.130
+<v Django Wexler>that helps a lot because I'm like, OK, like the nightmare is all. This is kind of what they look like. They're black and they have weird legs and many eyes and, and kind of insectoid features. And so you can sort of construct it from there.</v>
+
+00:13:31.890 --> 00:13:41.190
+<v Django Wexler>But yeah, mostly I'm working from pictures. You know, we get this world guide full of all the like, cool background world information and then all the heart that's been done, OK?</v>
+
+00:13:42.270 --> 00:13:59.680
+<v Blake Rasmussen>Let's let's shift from monsters for a second and talk about some of the human characters, specifically Luca the the main character. So Luca was totally new. He has a really fleshed out and interesting arc. What was your approach to writing Luca?</v>
+
+00:14:00.010 --> 00:14:01.900
+<v Django Wexler>It was really interesting because</v>
+
+00:14:01.980 --> 00:14:03.090
+<v Django Wexler>it was not</v>
+
+00:14:04.360 --> 00:14:34.040
+<v Django Wexler>when we when we first looked at it, the arc that they, they wanted me to do was not what I expected. I expected something sort of more straightforward and heroic. And I was sort of talking about that. And then Nick says, no, man, this is a, this is a villain origin story, right? This is the Joker. Now, obviously I don't know anything about the future direction of story, so don't infer from that where Luke is going to go from here. But that's that's where they wanted me to end up.</v>
+
+00:14:34.120 --> 00:15:03.590
+<v Django Wexler>And so that that was a really interesting challenge because it's not just a straightforward story. Like it seems like it would be really obvious to do. Like the story of like strength is really insensitive against bonders. And then Luca gets to be a bonder and he teaches them to be friends and then they defeat some bad guy. And that's like, not the story we did, which is really kind of kind of cool. It's not the sort of the thing that you would expect. So that was a little difficult, but also really fun.</v>
+
+00:15:04.120 --> 00:15:05.600
+<v Blake Rasmussen>OK. What was difficult about it?</v>
+
+00:15:07.430 --> 00:15:36.490
+<v Django Wexler>We needed to sympathize with Luca, especially in the first half of the story, because he's the main character and we're largely in his point of view. So if we don't sympathize with him, no one will care and the story will be boring. But at the same time, we need to make sure that his dissent into being a bad guy is like explicable. It's not like someone throws a switch and all of a sudden he's evil. And so that's that's a tricky balance to walk, you know, I hope</v>
+
+00:15:36.570 --> 00:15:39.480
+<v Django Wexler>did an OK job with it, but it's it's hard,</v>
+
+00:15:41.980 --> 00:15:46.350
+<v Django Wexler>you know, because it's not like he just gets like mind controlled and all of a sudden he's just, you know,</v>
+
+00:15:47.190 --> 00:15:48.160
+<v Django Wexler>the arch villain.</v>
+
+00:15:48.350 --> 00:15:59.500
+<v Blake Rasmussen>Yeah. So was there. Were you trying to make it so it was difficult to tell when he crossed the line? What was your tactic there?</v>
+
+00:15:59.510 --> 00:16:08.090
+<v Django Wexler>Yeah, not so much difficult to tell when he crossed the line, but that when he does, you can understand why.</v>
+
+00:16:09.640 --> 00:16:38.090
+<v Django Wexler>And so that while while Luca obviously does a lot of bad stuff, and the sort of point where he goes to being a out and out villain is probably when he he kills General Kudrow and decides to attack Granath at the same time. Kudrow's been kind of awful to him this whole time. And so we kind of sympathize with that, even though we're like, we probably shouldn't take over the city with your horrible monsters. And so that it, it's kind of that it's that</v>
+
+00:16:38.820 --> 00:16:39.640
+<v Django Wexler>you know</v>
+
+00:16:41.090 --> 00:16:44.280
+<v Django Wexler>that you should understand what he's doing even if you don't agree with it.</v>
+
+00:16:44.510 --> 00:16:57.930
+<v Blake Rasmussen>OK, now you also wrote a another ebook for us set on Ravnica, which was an established world with a lot of established characters. How is this different from writing that?</v>
+
+00:16:58.300 --> 00:17:07.470
+<v Django Wexler>It was, I'd say easier just because on Ravnica there's a lot, like I had a lot to work with, but on the other hand, I had to</v>
+
+00:17:08.270 --> 00:17:17.180
+<v Django Wexler>try to maintain consistency. So there was just like a lot of material to go through and make sure I wasn't contradicting things. And you know, there's some stuff even still with I screwed up,</v>
+
+00:17:18.710 --> 00:17:37.900
+<v Django Wexler>but but also, you know, just a lot of little details. You know, for me, it's always easier to make stuff up than it is to like get it from a reference material. I never have problems making things up. And so it's, you know, it's fun working in Ravnica and a lot of the,</v>
+
+00:17:38.790 --> 00:18:01.000
+<v Django Wexler>you know, the advantage there is that people care about this stuff already. And so you don't have to start from scratch sort of establishing characters. People know who else Eric is, and I know who didn't is it is, and they know who Bolus is and so on. Whereas here, you know, if people were going to care about these characters, it all has to come from this story. Because aside from the end, nobody knows who they are.</v>
+
+00:18:02.630 --> 00:18:07.240
+<v Blake Rasmussen>While we're talking about other worlds, let me drop in one of the questions from chat.</v>
+
+00:18:07.310 --> 00:18:09.060
+<v Steve Sunu>Who I love I love chat questions.</v>
+
+00:18:09.190 --> 00:18:23.170
+<v Blake Rasmussen>Questions are great. Hello, excited. So Django, how familiar are how familiar are you with the wider world of Magic lore? And do you have any favorite characters that you haven't written yet?</v>
+
+00:18:25.710 --> 00:18:35.060
+<v Django Wexler>I probably would have to say no to the second one because there's. So I was completely unfamiliar with the World of Magic lore until</v>
+
+00:18:37.590 --> 00:18:39.770
+<v Django Wexler>basically until I started on this</v>
+
+00:18:41.260 --> 00:19:11.350
+<v Django Wexler>or I guess actually before we even got this contract, my agent was like, Hey, you interested in this? Here's some, you know, magic stuff. And I think we, he sent me some of Doug Byers stuff from, from Ravnica. And I read that. But after we, you know, I knew I was doing this. I read as much as I could out of all the Ebola cycle stuff and all the past Ravnica stuff. But that was all sort of stuff that I had read leading up to what I was going to write about. So I have a pretty good familiarity with that, but</v>
+
+00:19:11.420 --> 00:19:14.230
+<v Django Wexler>not so much beyond it, sorry.</v>
+
+00:19:15.040 --> 00:19:15.870
+<v Blake Rasmussen>Not good.</v>
+
+00:19:16.560 --> 00:19:27.290
+<v Django Wexler>And so I don't really have a favorite character beyond the ones I've written because, you know, in the interest of of time, I've kind of stuck to the stuff that I was going to need.</v>
+
+00:19:29.390 --> 00:19:34.880
+<v Django Wexler>But but yeah, so it's, there's so much magic lore, it's really easy to get lost.</v>
+
+00:19:34.890 --> 00:19:38.000
+<v Blake Rasmussen>In that, that is definitely true.</v>
+
+00:19:39.290 --> 00:19:39.860
+<v Blake Rasmussen>Let's.</v>
+
+00:19:40.430 --> 00:19:41.860
+<v Django Wexler>I promise I don't have coronavirus.</v>
+
+00:19:42.510 --> 00:19:44.060
+<v Blake Rasmussen>You're not near me.</v>
+
+00:19:44.930 --> 00:19:47.440
+<v Django Wexler>That's true at least 6 miles away.</v>
+
+00:19:49.100 --> 00:20:00.450
+<v Blake Rasmussen>So let's go back to we, we kind of talked about the bonders earlier. Who was your favorite supporting character to write and what did you like about them?</v>
+
+00:20:01.100 --> 00:20:02.850
+<v Django Wexler>I'm forgetting their names.</v>
+
+00:20:05.050 --> 00:20:12.600
+<v Django Wexler>God, someone's gonna have to fill me in on the name. Chat. Tell me in the name I could. Yeah, chat on the girl. The girl with the bouncy pink monster. Because that was a lot of.</v>
+
+00:20:12.610 --> 00:20:16.600
+<v Blake Rasmussen>Fun. Ohh, that's you know what? I'm I'm in that part of the book. I can I can find it.</v>
+
+00:20:16.610 --> 00:20:19.020
+<v Steve Sunu>Pretty. It's about 56% of the way it's about.</v>
+
+00:20:19.030 --> 00:20:20.330
+<v Django Wexler>57%</v>
+
+00:20:22.120 --> 00:20:26.350
+<v Django Wexler>those are names that I just made-up. So like, but that was a lot of fun because she's kind of like bring</v>
+
+00:20:27.050 --> 00:20:27.400
+<v Django Wexler>Might.</v>
+
+00:20:27.410 --> 00:20:31.990
+<v Blake Rasmussen>Be bring the so the bonders were Brin Abda.</v>
+
+00:20:33.200 --> 00:20:34.930
+<v Blake Rasmussen>Let's see, Barrow.</v>
+
+00:20:36.000 --> 00:20:36.610
+<v Django Wexler>Anyway,</v>
+
+00:20:38.520 --> 00:20:40.700
+<v Django Wexler>I remember Zeff is the one with the giant wolf</v>
+
+00:20:42.730 --> 00:20:50.150
+<v Django Wexler>but but I like the bounty pink monster that was on a card. So if you guys ever want to do that as a card, go for it.</v>
+
+00:20:52.110 --> 00:20:53.680
+<v Django Wexler>I know you're not actually in charge of that.</v>
+
+00:20:55.130 --> 00:20:56.560
+<v Blake Rasmussen>And talk to people you know.</v>
+
+00:20:56.630 --> 00:21:23.250
+<v Django Wexler>But but that was a lot of fun cause she's just sort of this like happy go lucky type. I wanted a good like when he meets with the bonders, I wanted there to be like a serious one and a wacky 1 and, and more depressed one and blah, blah. Just so we have like a good cross section of the reactions of people to, you know, Lucas showing up and being like, hey guys, I have a plan. And they're like, really?</v>
+
+00:21:25.160 --> 00:21:28.270
+<v Blake Rasmussen>I yeah, I think it's Brian. OK, Brian, Yeah.</v>
+
+00:21:28.280 --> 00:21:31.310
+<v Django Wexler>I forget which ones are the monsters and which ones are the are the wonders.</v>
+
+00:21:31.320 --> 00:21:38.450
+<v Blake Rasmussen>Bring Brian is the one who, after learning that Vivian is a planeswalker, says when we're done, can you take me to the moon?</v>
+
+00:21:40.020 --> 00:21:46.130
+<v Django Wexler>Yeah, I love how the bonders visually reflect their monsters. That's such a good</v>
+
+00:21:47.120 --> 00:21:51.450
+<v Django Wexler>like visual marker and it leads to just some really amazing</v>
+
+00:21:52.110 --> 00:21:53.880
+<v Django Wexler>like character designs.</v>
+
+00:21:53.950 --> 00:21:59.560
+<v Blake Rasmussen>Yeah, Let's see. OK, where are we? I've lost my track. OK, so you like Brand.</v>
+
+00:22:01.690 --> 00:22:20.560
+<v Blake Rasmussen>So now that people have had a chance to read the story and we were talking before the stream that you've, you normally don't read reviews, but you have been checking in on this one. And then the reviews have been, have been pretty glowing across the board. But were there any reactions that surprised or excited you along the way?</v>
+
+00:22:23.320 --> 00:22:52.310
+<v Django Wexler>I mean, obviously I'm really happy that people, it seems to be working for people. You know, the, the comments on on my Twitter and on Reddit and you know, Amazon reviews have all been pretty positive, which is good. You know, that's my goal is to make people happy with the story. I was surprised at how much people liked finding the, the sort of unnamed characters in the art on the cards and like intended to do that because honestly, at the point when I'm writing the story, the cards don't have names. They have like</v>
+
+00:22:52.390 --> 00:23:04.650
+<v Django Wexler>folder names for the most part, and so I didn't know what those cards would be called, but it made it kind of cool. Easter egg hunt that I was like people got really excited about and I was like, oh, that's cool. That's a cool thing to have done by accident,</v>
+
+00:23:06.490 --> 00:23:08.630
+<v Django Wexler>So. So that was a cool surprise.</v>
+
+00:23:09.480 --> 00:23:39.520
+<v Blake Rasmussen>All right, let's see All right, I'm going to read some more of your own stuff back at you. So one of the things I enjoyed and let me see if I can find the page I know it's in here, was that you do a really good job of, you know, the the book isn't a humor book, but you you do a good job of throwing in these little lines every once in a while that are kind of surprise and delight and and just kind of humorous. This is my favorite because</v>
+
+00:23:40.520 --> 00:23:41.750
+<v Blake Rasmussen>it rang so true.</v>
+
+00:23:43.130 --> 00:24:04.460
+<v Blake Rasmussen>This is, Yeah, we're barely into the book. Luca just gone out monster hunting and was about to head home. It also happened to be home of the most beautiful woman in the world. Lucas smiled wider and quickened his step. That, that sounds very generic. He loves his, you know, fiance. She's very beautiful. The next line, the most beautiful woman in the world, glared at him over the top of her Half Moon spectacles.</v>
+
+00:24:06.550 --> 00:24:08.770
+<v Blake Rasmussen>Where did that come from? It it feels</v>
+
+00:24:09.590 --> 00:24:11.000
+<v Blake Rasmussen>personal almost.</v>
+
+00:24:13.080 --> 00:24:32.490
+<v Django Wexler>Maybe, I don't know, I my, my, my wife and I joke sometimes that our relationship makes it into every relationship. I, I write in that she writes, She's also a writer. So there may be a little bit of that, but it's important to have the little bits of levity because like nobody is like deadly serious all the time.</v>
+
+00:24:33.850 --> 00:24:40.920
+<v Django Wexler>I mean, maybe somebody some people are, but in in magic, I mean, there are some characters who who's always into be serious, but</v>
+
+00:24:42.420 --> 00:24:43.860
+<v Django Wexler>for the most part, like</v>
+
+00:24:44.810 --> 00:24:49.000
+<v Django Wexler>it helps distinguish when things have gotten really bad later,</v>
+
+00:24:50.540 --> 00:24:57.410
+<v Django Wexler>early on, You know, you like Lucas, not like he's a Monster Hunter, but he's not just like grim faced.</v>
+
+00:24:57.420 --> 00:24:58.230
+<v Blake Rasmussen>I'm going to kill.</v>
+
+00:24:58.240 --> 00:25:02.470
+<v Django Wexler>Everyone like he's got, you know, a lighter side to his personality, so you got to show that.</v>
+
+00:25:05.030 --> 00:25:24.600
+<v Blake Rasmussen>OK, I'm going to ask you one of the questions that we got most on Twitter of anything else. We got in a couple different ways, but I'm just going to ask the kind of the core question. Is there any hint as to who was behind messing with the Ozolith?</v>
+
+00:25:25.400 --> 00:25:27.930
+<v Django Wexler>So there are definitely hints in the book,</v>
+
+00:25:28.780 --> 00:25:32.130
+<v Django Wexler>umm, if you read it carefully.</v>
+
+00:25:34.000 --> 00:25:40.010
+<v Django Wexler>And so it is basically still to be revealed. It is definitely something that we know</v>
+
+00:25:41.860 --> 00:25:59.090
+<v Django Wexler>that that I and Nick and Paul on the story team know, and I assume they're going to use it later. I again have no knowledge of where they're going from here, so I can't really reveal anything, but my guess would be that there will be some some reference made in the future.</v>
+
+00:26:00.420 --> 00:26:11.720
+<v Blake Rasmussen>OK, another question. We're we're getting it in chat and we we definitely get on Twitter too. What about any hints about where Luca landed in the end?</v>
+
+00:26:12.680 --> 00:26:13.900
+<v Django Wexler>That one</v>
+
+00:26:17.340 --> 00:26:19.150
+<v Django Wexler>again, it's</v>
+
+00:26:20.390 --> 00:26:38.770
+<v Django Wexler>there's not, it's not intended to be really definitive in the book. Although in this case, like, I had some vague ideas, but I didn't want to tie down whoever came after me too much because it's a,</v>
+
+00:26:40.000 --> 00:26:48.540
+<v Django Wexler>you know, obviously they hadn't really decided at that point on what was going to be the next thing for Luca. And I don't know if they have yet, but there'll be something. So</v>
+
+00:26:49.590 --> 00:26:59.980
+<v Django Wexler>I can't really say because I don't know if the next person will end up using what I put in there or if they'll just be like, Oh yeah, it was it was a swamp on some, some plane somewhere.</v>
+
+00:27:01.520 --> 00:27:03.280
+<v Django Wexler>OK, so</v>
+
+00:27:04.740 --> 00:27:06.980
+<v Django Wexler>it's probably yet to be written.</v>
+
+00:27:07.370 --> 00:27:26.880
+<v Blake Rasmussen>OK, so I, I think that's a good jumping off point for another one of the big questions we got is how much of the story were ideas that came from you and how many things were plot points or instructions that came from Wizards of the Coast. And I think just generally you can kind of talk about what that working relationship is like crafting this book.</v>
+
+00:27:27.050 --> 00:27:34.760
+<v Django Wexler>It's it's surprisingly collaborative. I think I said this last time I was on the stream but because it applied to Ravnica also but it was the same here.</v>
+
+00:27:34.860 --> 00:27:35.500
+<v Django Wexler>Where</v>
+
+00:27:36.190 --> 00:28:04.360
+<v Django Wexler>you know that before I did this the first time, I really expected to just be sort of handed an outline of a story and said, this is what you're doing, do it. And it was much more collaborative than that. So I come in and meet up with, with Nick and he sort of shows me, excuse me, what they've got, you know, what the what the art looks like. And, you know, they've got a list of the cards that are sort of key to the main story and, and where the art is for those and what they've got for the story. And then</v>
+
+00:28:05.060 --> 00:28:16.680
+<v Django Wexler>sort of where it plugs into other things and the sort of basic outline of where they want it to go. And then we talk over how that's going to feel and what it's going to, you know, what it's going to be like. And</v>
+
+00:28:17.560 --> 00:28:26.230
+<v Django Wexler>umm, so like the larger plot points are there. Like for this one, I'd say we had, we knew we had Luca, we knew we had Vivian, we knew we had Jirina, Kudro.</v>
+
+00:28:27.870 --> 00:28:42.640
+<v Django Wexler>Those all appear on their own cards. And so obviously they all, you know, existed. We knew they were going to go into the Ozolith and that that was going to be involved in controlling the monsters. And we knew the sort of basic outlines of where Lucas arc was going to end up.</v>
+
+00:28:44.090 --> 00:28:50.440
+<v Django Wexler>But apart from that, it was all just kind of very unformed.</v>
+
+00:28:51.890 --> 00:29:02.400
+<v Django Wexler>And like, I think Jerona ended up being a much larger part of the story once I was done with it because I felt like we needed another</v>
+
+00:29:03.460 --> 00:29:11.990
+<v Django Wexler>sort of positive heroic point of view to like, actually feel like we came to a, you know, an actual successful conclusion at the end of the story.</v>
+
+00:29:13.420 --> 00:29:34.830
+<v Django Wexler>But, umm, but yeah, I mean, I basically, I just talked to them. You know, Nick and Paul are the ones who were working with me this time on about, you know, my ideas. And then they have suggestions and we go back and forth. And then I'm a, I'm an outline guy. So I write a long outline of what I think is going to look like and I send it to them and they tweak and change stuff and then I go from there.</v>
+
+00:29:36.460 --> 00:29:40.990
+<v Django Wexler>The really interesting thing is there's there's some things that are absolutely set in stone</v>
+
+00:29:42.550 --> 00:29:46.810
+<v Django Wexler>because either they have to interface with a future set</v>
+
+00:29:47.460 --> 00:30:00.570
+<v Django Wexler>or a pass that I guess, or the art is already done. Because once the art is done you can't change that. The timeline for the art is much longer than the timeline for the story. So by the time I come in, some artist has already been drawing things for like 3 months.</v>
+
+00:30:01.580 --> 00:30:17.020
+<v Blake Rasmussen>OK, so you said the one character was her larger part in the story was something that came from you. Do you have another example of anything that came from from your mind? And and Paul and Nick were like, yeah, let's do that.</v>
+
+00:30:17.420 --> 00:30:46.820
+<v Django Wexler>All the bombers for sure, but you know, the our story was just like the original beat was like, you know, Luca meets up with some bonders and so like we needed some bonders. And so all those are just things that I invented a lot of the the way this like copper coat military functions and how they have elite squads and what the monster hunters look like and blah, blah, blah, or not what they look like because we have pictures of them. But what they're like behavior is like,</v>
+
+00:30:48.040 --> 00:31:00.030
+<v Django Wexler>that was that was good. And that's that's like, I don't want to say it's my wheelhouse. I'm not like an expert, but I've written military stuff before. And so I have, you know, research that I've done in that area that kind of applies.</v>
+
+00:31:02.700 --> 00:31:05.090
+<v Django Wexler>Alright. So yeah, some little world building things.</v>
+
+00:31:06.610 --> 00:31:27.720
+<v Blake Rasmussen>So there have been a number of questions to both in chat and and on Twitter. Would you ever be interested in writing? Either question came in different forms, more about a Cory, more about Luca, anything. Would you ever be interested in expanding on these these characters in this place that you've already written?</v>
+
+00:31:27.730 --> 00:31:34.060
+<v Django Wexler>About yeah, I mean, you know, I'd obviously I'd love to do more, more stuff for for magic in general.</v>
+
+00:31:35.800 --> 00:31:49.830
+<v Django Wexler>Either of those could be interesting for Luca. It I imagine it's going to be part of a larger story at some point, You know, he's going to going to go run into someone else. And it's always fun sort of crossing over characters</v>
+
+00:31:51.380 --> 00:32:02.550
+<v Django Wexler>in Acoria. There's some, like, bonkers. I'd love to see, like, I'd love to see one of the, like, do a sympathetic protagonist who's like, bonded with a nightmare and is like, kind of a weirdo. That would be a lot.</v>
+
+00:32:02.560 --> 00:32:02.950
+<v Blake Rasmussen>Of fun.</v>
+
+00:32:05.040 --> 00:32:32.670
+<v Django Wexler>There's a lot of cool stories you could tell if you look through the setting, like there's a whole lava city that we didn't get to in in Sunder Bond because you know, you can only cram so much stuff into one story. So I don't, I definitely try not to, you know, push every single thing in the set into the story because then it just feels like a weird sort of set of cameos. So there's stuff, I mean, we could, we could look in on Narset and see what she was actually doing there.</v>
+
+00:32:33.490 --> 00:32:40.460
+<v Django Wexler>Wanderers on one of the cards that we didn't touch on at all. So there's there's stuff in there that we could go back to for Acoria for sure.</v>
+
+00:32:42.130 --> 00:32:57.430
+<v Blake Rasmussen>Well, you brought up Narset and, and that's, that's been the most common question actually in chat so far is what starts it doing on a Korea. And I, I don't, I mean, again, I'm only 56% of the way through the book, but I haven't seen Narset in your book yet. So I don't know if she shows up later.</v>
+
+00:32:57.540 --> 00:33:12.570
+<v Django Wexler>There's a couple of brief cameos. Basically Vivia knows that she's on Acoria but can't find her OK to help with with the battle. And that's, I mean, from my point of view as a writer, it's because we already basically have enough characters and I didn't,</v>
+
+00:33:12.640 --> 00:33:24.050
+<v Django Wexler>there's not space in a 50,000 word novella to really develop another complete character. And I didn't want to give Martin Short trip and just be like, oh, and then she was there too. Yeah,</v>
+
+00:33:25.120 --> 00:33:42.850
+<v Django Wexler>but so there's just a couple little mentions because we knew she was going to be in the set. So, you know, yeah, that's the kind of thing you'd want to explore in another story. So if you ask me what she's doing there, I have no idea. But you know, if someone wants to write about it or they want me to write about it, I wouldn't mind.</v>
+
+00:33:45.310 --> 00:34:02.470
+<v Blake Rasmussen>Let's see, we asked that. We asked that. Then we had someone on Twitter who actually just asked a bunch of non matched related questions. But I thought they were good questions because they're about you. So what's something in your early career that hindered you, but later turned out to be a blessing?</v>
+
+00:34:03.980 --> 00:34:06.760
+<v Django Wexler>By early writing career, sure</v>
+
+00:34:08.800 --> 00:34:21.070
+<v Django Wexler>there's a bunch of stuff so that the classic example. So after I sold my first book to which is called The Thousand Names and it's a Napoleonic military fantasy,</v>
+
+00:34:22.740 --> 00:34:52.610
+<v Django Wexler>and I sold it to Penguin and my editor was like, we need an outline for the rest of this series. And at the time I was very against outline. I was like, I just want to do what I want to do. It hinders my creativity, blah, blah, blah. So hard. Didn't want to do it. And my agent was like, you have to do it. You know, they're not going to buy this otherwise. So I took like a month and I wrote an outline for the rest of the series and it was so hard. Like the hardest work I've ever done in my life. That's not literature, but</v>
+
+00:34:52.680 --> 00:35:22.840
+<v Django Wexler>he felt like it at the time. Yeah. And it was miserable. And finally I turned it and I was like, oh, that was miserable. But then the time came to write the second book and I had this outline to work from, and I couldn't help but notice it was like, way easy. And it went so much more smoothly than the first book had, which had taken. First book took me like 3 years, and the second book took me like 6 months. Ohh, wow, this is way easier. And like at that point I became kind of a convert.</v>
+
+00:35:22.910 --> 00:35:31.710
+<v Django Wexler>They like outlines are still hard, but they're so useful to me now. I can't imagine not working that way. So just like changed my process forever</v>
+
+00:35:33.390 --> 00:35:36.600
+<v Django Wexler>so that there there's an example. And I should,</v>
+
+00:35:38.600 --> 00:35:48.930
+<v Django Wexler>I always hasten to add, like that's me. Like every writer is different. So don't take that as like admonition from Django that everyone should do outlines. That's just like my personal process.</v>
+
+00:35:50.620 --> 00:35:57.390
+<v Blake Rasmussen>Uh, let's see. So they had another question. What's a funny story about you that your family likes to tell?</v>
+
+00:35:57.810 --> 00:35:58.490
+<v Django Wexler>My God.</v>
+
+00:35:59.360 --> 00:36:01.590
+<v Steve Sunu>I want to ask that same question to Blake, actually.</v>
+
+00:36:03.390 --> 00:36:03.840
+<v Blake Rasmussen>Hmm.</v>
+
+00:36:04.720 --> 00:36:06.990
+<v Django Wexler>Funny story about me that my Does it have to be my?</v>
+
+00:36:07.000 --> 00:36:09.720
+<v Blake Rasmussen>Family. No, doesn't have to be family, can be friends.</v>
+
+00:36:09.730 --> 00:36:35.650
+<v Django Wexler>My friends like to tell the story that I when I accidentally drove past Pennsylvania, because we were supposed to be driving, we were driving from New York to Pittsburgh, which we did a lot because I grew up in New York and went to College in Pittsburgh. And I was just kind of like driving along the highway and not really paying attention. And then like my friend Dave was in the car with me was like, why is that sign say welcome to Ohio?</v>
+
+00:36:36.670 --> 00:36:52.340
+<v Django Wexler>And we've driven past the end of Pennsylvania and into Ohio. And it's just how absent minded professor reactions sometimes get. Although in my defense, it's actually not that hard to do. It's really only about 3 exits on the Pennsylvania Turnpike that you have this to get from Pittsburgh, Ohio.</v>
+
+00:36:52.490 --> 00:36:55.000
+<v Blake Rasmussen>It sounds funny though, like you missed a whole.</v>
+
+00:36:55.010 --> 00:36:55.810
+<v Django Wexler>State the whole.</v>
+
+00:36:55.820 --> 00:37:05.900
+<v Blake Rasmussen>State missed a whole state. And last question from this individual. What's something you believed for a long time that you later changed your mind about?</v>
+
+00:37:07.280 --> 00:37:10.430
+<v Blake Rasmussen>Yeah, That one was deep like you were, yeah.</v>
+
+00:37:12.080 --> 00:37:15.050
+<v Django Wexler>I'm trying to think how obscure to go with this</v>
+
+00:37:16.300 --> 00:37:16.980
+<v Django Wexler>um.</v>
+
+00:37:22.590 --> 00:37:29.680
+<v Django Wexler>OK, so there's a book called It sounds like the most boring book Ever. It's called Measuring and Managing Performance and Organizations,</v>
+
+00:37:31.380 --> 00:37:36.830
+<v Django Wexler>and it's about running a software company. And I was a software guy for many years before I was a writer.</v>
+
+00:37:38.380 --> 00:37:39.910
+<v Django Wexler>And it's about</v>
+
+00:37:41.830 --> 00:38:11.820
+<v Django Wexler>creating metrics for software companies and, and how you can, you know, create these metrics and measure how your team hits them. And this is a popular way that people try to manage software companies. And the thesis of this book, which is argued extremely effectively, is this is a disaster. Don't do it. Metrics are terrible. And it convinced me. And I've been trying to sell that to every company I've worked for ever since, usually with not particularly good results since managers love metrics.</v>
+
+00:38:13.110 --> 00:38:14.860
+<v Blake Rasmussen>But fair enough.</v>
+
+00:38:15.110 --> 00:38:24.490
+<v Django Wexler>That's that's kind of an obscure answer, but it's one of the times I can think of where I read a book and I'm like, holy cow, this guy is absolutely right. So go read the book. It's interesting.</v>
+
+00:38:25.650 --> 00:38:27.280
+<v Steve Sunu>No, not what I would have expected.</v>
+
+00:38:28.890 --> 00:38:29.870
+<v Django Wexler>Very, very different.</v>
+
+00:38:30.500 --> 00:38:33.520
+<v Blake Rasmussen>That's why we, that's why the that's why these questions. Why?</v>
+
+00:38:33.530 --> 00:38:34.460
+<v Steve Sunu>He got asked the question my.</v>
+
+00:38:34.470 --> 00:38:45.670
+<v Blake Rasmussen>Head here Thank you random Twitter human OK, we have got a number we're gonna go back to magic. We'll move from personal Django philosophy questions to.</v>
+
+00:38:47.240 --> 00:38:54.190
+<v Blake Rasmussen>So Lava Brink is not really doesn't play a huge role besides getting mentioned a few times in your</v>
+
+00:38:55.450 --> 00:38:57.990
+<v Blake Rasmussen>but obviously but you were familiar with it.</v>
+
+00:38:58.100 --> 00:39:13.090
+<v Django Wexler>It was part of the worldwide and there's all kinds of art, so it looked really cool. I just couldn't think of a really good reason to go there. And it, according to the world design, is kind of a long way away. So it seems like a real stretch to go there, especially when have anyone who can like teleport or fly.</v>
+
+00:39:13.180 --> 00:39:19.690
+<v Blake Rasmussen>Yeah. So if you if you had gone there, what what are some things you might have done in Lava Brink?</v>
+
+00:39:21.170 --> 00:39:32.100
+<v Django Wexler>I don't know. I mean it depends who goes there, but you could have some cool lava monster, so that would be a lot of fun. Like you could have like swimming lava fish or like those skeleton fish from Mario,</v>
+
+00:39:33.560 --> 00:39:43.740
+<v Django Wexler>like a giant lava turtle or you know, worms and stuff. It could be like caves underneath that are filling up with lava. That'd be fun. Have some cool action scenes.</v>
+
+00:39:45.900 --> 00:39:49.880
+<v Blake Rasmussen>Alright, cool, if you could be a planes Walker, what planes Walker would you be?</v>
+
+00:39:51.080 --> 00:39:54.910
+<v Django Wexler>Like which specific character? Yes.</v>
+
+00:39:58.230 --> 00:40:14.620
+<v Django Wexler>I don't know. I mean, obviously I have a lot of sympathy for Ral Zarek, both because I wrote that book and then also he's kind of like a tech nerd, which is kind of what I am. So Ral Zarek or Saheeli Rai she plays Walker or she just a character?</v>
+
+00:40:16.180 --> 00:40:20.840
+<v Django Wexler>Yep, because they're both the like tinkerer inventor types and that's definitely like me.</v>
+
+00:40:21.310 --> 00:40:22.960
+<v Blake Rasmussen>OK, very cool.</v>
+
+00:40:24.400 --> 00:40:33.640
+<v Blake Rasmussen>So let's let's shift again to non magic stuff. What are you working on now? What do you have coming up for? For people who enjoyed your stories, what should they look for next?</v>
+
+00:40:33.690 --> 00:40:49.260
+<v Django Wexler>I have two main things going on right now. I mean, I have three series that I've written. One of them is done. So there's the Shadow Campaigns is military fantasy series set in a kind of muskets and cannon and magic world</v>
+
+00:40:50.640 --> 00:41:10.310
+<v Django Wexler>very loosely paralleling the Napoleonic Wars. The first book is called The Thousand names. That's five books and that's out and done for people who enjoyed the magic stuff. The thing I often recommend is my wife series, which is called the Wells of Sorcery. The foot. The first book is Ship of Smoke and Steel and it has</v>
+
+00:41:10.970 --> 00:41:25.780
+<v Django Wexler>the magic system. I don't want to say it's similar to Magic the Gathering, but it has the same feel as the modern magic lore where people kind of have intrinsic powers. So our main character has like sort of silock style magic blades</v>
+
+00:41:27.490 --> 00:41:57.170
+<v Django Wexler>and she's a kind of vicious St. criminal who gets dumped onto a kind of magical ghost ship where they have a kind of Lord of the Flies society. And she has to learn to take over the go ship while also learning that she should care about other human beings. And so that's a lot of fun. The two books of that are out and I just turned in the third one, which will be out in January and that'll be the end of that soon. So that's that's one thing I'm currently working on. And the other one is</v>
+
+00:41:58.130 --> 00:42:02.440
+<v Django Wexler>a new epic fantasy series called Ashes of the Sun, which is,</v>
+
+00:42:03.600 --> 00:42:04.210
+<v Django Wexler>um,</v>
+
+00:42:05.890 --> 00:42:37.860
+<v Django Wexler>it's, it's time to describe. It's about two siblings, one of whom is discovered to be, you know, a magic user in the, in the style of that world, which means he has this sort of intrinsic awesome magical power. And she gets sort of taken away by the, the order, which manages such things. And her brother is really mad about this. And so she grows up sort of believing in the order and how they defend civilization. And then he goes and becomes a rebel and delves into dungeons looking for dark magic.</v>
+
+00:42:37.970 --> 00:42:59.640
+<v Django Wexler>And then once they're both growing up, that they come back together. And then that's where the story goes. So it's a lot of fun. It was like vaguely inspired by some conversations with friends of mine about the Star Wars prequels and how the Jedi are actually sort of creepy because they like take these kids at age 5 and they're like, you're going to be an ascetic warrior monk whether you like it or not.</v>
+
+00:43:01.180 --> 00:43:12.690
+<v Django Wexler>So I kind of wanted to to do a story with that. It's that I can and sort of interrogate how weird it is and what it might produce. So it's a lot of fun. I love Star Wars, so that's,</v>
+
+00:43:13.370 --> 00:43:17.320
+<v Django Wexler>that's the thing. I'm not familiar. Yeah, it's like a weird thing.</v>
+
+00:43:17.390 --> 00:43:18.090
+<v Steve Sunu>Yeah.</v>
+
+00:43:19.620 --> 00:43:22.390
+<v Blake Rasmussen>It's pretty like Star Trek and yeah.</v>
+
+00:43:23.060 --> 00:43:26.310
+<v Steve Sunu>War in the Stars. Crazy, crazy.</v>
+
+00:43:26.770 --> 00:43:42.090
+<v Django Wexler>Anyway, Ashley from The Sun comes out July 21st, I think it is, and that's the first book in that series and I'm really excited to finally share it with everyone. I finished it like last year and it feels like it's been a century since then.</v>
+
+00:43:43.010 --> 00:43:47.540
+<v Blake Rasmussen>In 2020 has been a heck of a decade. I know it's yeah,</v>
+
+00:43:50.280 --> 00:43:59.190
+<v Blake Rasmussen>OK. I think that is all the questions we have for today. So Django, thank you so much for coming on if people.</v>
+
+00:43:59.200 --> 00:44:00.150
+<v Django Wexler>Want to come back?</v>
+
+00:44:00.240 --> 00:44:01.770
+<v Blake Rasmussen>Yeah, coming back.</v>
+
+00:44:03.330 --> 00:44:04.890
+<v Django Wexler>So much else to do, you know.</v>
+
+00:44:07.850 --> 00:44:20.490
+<v Blake Rasmussen>If people want to ask you more questions about Sundered Bond, which is available to purchase as an ebook, you can find it on Amazon right now. If people want to ask you more questions about the Sundered Bond, how how would they get in contact with you?</v>
+
+00:44:21.250 --> 00:44:33.220
+<v Django Wexler>Probably the best way is either at Django Wexler on Twitter, which is my sort of main social media outlet, or if you go to my website whichisjangowexler.com then you can</v>
+
+00:44:34.870 --> 00:44:44.560
+<v Django Wexler>there's a contact form and you can write me an e-mail and I'm always happy to answer there. There's also info about all my books if any of the stuff I've said has peaked your interest.</v>
+
+00:44:46.010 --> 00:45:03.650
+<v Blake Rasmussen>Right. Yeah. Thank you, Django, so much. Thank you everyone for tuning in. I do wanna give one quick correction. I gave it in chat, but I want to make sure I say it out loud. The arena code we gave at the beginning of the show should be F&amp;M at home.</v>
+
+00:45:03.660 --> 00:45:05.960
+<v Steve Sunu>Not play at home at. Play at home at.</v>
+
+00:45:05.970 --> 00:45:16.640
+<v Blake Rasmussen>Home and M at home. We had it wrong at the beginning of the show, but F&amp;M at home should work, so give that a try. Otherwise, we'll be back next week,</v>
+
+00:45:16.710 --> 00:45:19.790
+<v Blake Rasmussen>but maybe with Django again, who knows. Who even knows? Why not?</v>
+
+00:45:19.800 --> 00:45:26.870
+<v Django Wexler>We'll just anything can happen. I'm just gonna start hosting this show with you guys, even though I don't know anything about magic you.</v>
+
+00:45:26.880 --> 00:45:30.770
+<v Steve Sunu>Know that can we do that Wexler MTG on Thursdays.</v>
+
+00:45:30.780 --> 00:45:36.890
+<v Django Wexler>You guys can just have to explain everything to me every 5 seconds. Like what's that mechanic? How does that work again? Yeah.</v>
+
+00:45:36.940 --> 00:45:37.710
+<v Steve Sunu>What is that?</v>
+
+00:45:39.640 --> 00:45:43.350
+<v Steve Sunu>Ohh well Blake and I will be back next week doing something we're.</v>
+
+00:45:43.360 --> 00:45:44.740
+<v Django Wexler>Not saying something.</v>
+
+00:45:44.750 --> 00:45:45.950
+<v Steve Sunu>Yeah, we'll figure it out.</v>
+
+00:45:47.220 --> 00:45:49.990
+<v Blake Rasmussen>All right. Thanks everyone for tuning in and we'll see you next week.</v>
+
+00:45:50.000 --> 00:45:50.920
+<v Steve Sunu>Have a good week everybody.</v>

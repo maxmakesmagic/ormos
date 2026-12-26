@@ -1,0 +1,601 @@
+WEBVTT
+
+00:00:02.150 --> 00:00:07.370
+<v Steve Sunu>Hello and welcome to Weekly MTG. I'm Steve Sunu here with Athena Froehlich. Athena, what's up?</v>
+
+00:00:08.150 --> 00:00:10.190
+<v Athena Froehlich>Hi, not much.</v>
+
+00:00:12.210 --> 00:00:22.890
+<v Steve Sunu>Athena is our guest host today, Our co-host today. I'm very happy to have you on loan from the community team. For those that might not know you or what you do, who are you and what do you do at Wizards?</v>
+
+00:00:23.700 --> 00:00:33.230
+<v Athena Froehlich>I am one of the community managers for Magic Tabletop. I do a lot of work with competitive play and you might see me because I do most of the tweets from the Magic Sports account.</v>
+
+00:00:34.310 --> 00:01:05.240
+<v Steve Sunu>Darn right you do. Alright, so we've got a great show this week. We've got a very special guest on loan from Studio X Gavin Verhey is here from the Tabletop Studio, and we will be talking more about Time Spiral Remastered. And we have quite a few preview cards for you too. Many of them might even be in that lovely retro frame that so many of you are excited about. But first we're going to do the news. News coming down the line. There are things that you've probably already heard of, but we want to make sure that you're aware of. First of all, we've got a secret layer drop going on right now. It's Black is Magic proudly supporting</v>
+
+00:01:05.320 --> 00:01:36.220
+<v Steve Sunu>Black Girls code. It's available for sale right now at secretlair.wizards.com. You get the cards that are shown in the picture right there. Black is Magic is 3999 for a non foil version and 4999 for a foil edition. And again, you can pre-order that right now on secretlayer.wizards.com. The other thing that took place over this past week was league weekend. That's right, we had another league weekend coming down the line. You can check out the standings following that game play. You can also see some video on demands</v>
+
+00:01:36.330 --> 00:01:37.910
+<v Steve Sunu>on the Twitch channel.</v>
+
+00:01:38.740 --> 00:02:09.010
+<v Steve Sunu>Take a look there. That's the MLB standings and here are the rivals standings. There are two pages of that because there are more rifles than there are PPL members. If you're looking to, you know, throw a throw a bit of congratulatory praise towards your favorite player, a bit of encouragement, you can go ahead and do that, but lots more games to play lots more league weekends to do lots more magic to see get played in the future of competitive play. So we've got a lot going on there and we've got a lot going on today. Let's bring on our special guest. He's</v>
+
+00:02:09.100 --> 00:02:15.060
+<v Steve Sunu>a friend of the show, no stranger to the camera. You might know him from Good Morning Magic. It's Gavin Verhey. Gavin. What's up?</v>
+
+00:02:16.250 --> 00:02:18.880
+<v Gavin Verhey>Good afternoon Magic players, so good to be here.</v>
+
+00:02:19.760 --> 00:02:27.540
+<v Steve Sunu>I'm so happy that you've kept up on saying, when you're on the show saying good afternoon Magic players as opposed to good morning. It's like one of my favorite things. It's a great gag.</v>
+
+00:02:28.250 --> 00:02:31.250
+<v Gavin Verhey>I'm telling you, good evening, Magic. That's gotta be my next. My next thing?</v>
+
+00:02:31.940 --> 00:02:39.670
+<v Steve Sunu>That's right. And then finally, goodnight Magic, right? When you that's the one where you just read them a bedtime story that consists of just flavor text from cards, right?</v>
+
+00:02:39.680 --> 00:02:43.160
+<v Gavin Verhey>Goodnight, Yawgmoth. Goodnight. Goodnight.</v>
+
+00:02:43.300 --> 00:02:44.870
+<v Athena Froehlich>Now I gotta make this happen.</v>
+
+00:02:45.560 --> 00:03:02.210
+<v Steve Sunu>Yeah, this is Take note, we're doing new programming for you as we speak. That's not the subject of today, though. Today is the subject of Times Power Remastered, a set that so many people are excited about. You know, we've had a full week of preview since we kicked them off last week and you know, you were the</v>
+
+00:03:02.300 --> 00:03:19.500
+<v Steve Sunu>head product design. You were the product design lead on this particular set. Uh, let's, let's go back to the very beginnings of times power remastered before even became like a remastered set. Where does designing a product like time spiral remastered start? How does that process kick off and progress?</v>
+
+00:03:21.110 --> 00:03:25.360
+<v Gavin Verhey>Yeah, that's a great question. So yeah, go all the way back to the beginning. So</v>
+
+00:03:26.190 --> 00:03:43.150
+<v Gavin Verhey>many years ago, we made a set called Tempest Remastered. It was Magic Online only. We launched it on Magic Online. It did OK. I mean, it didn't exactly win any awards, but people enjoyed it well enough. And it was kind of just once again in the annals of history. And I was looking for a new product to make</v>
+
+00:03:44.300 --> 00:03:51.300
+<v Gavin Verhey>and some of that's been on my mind for a long time. And popular community request is can we go back and do old draft formats again?</v>
+
+00:03:52.310 --> 00:03:56.490
+<v Gavin Verhey>And someone's always really resonated with me because</v>
+
+00:03:57.830 --> 00:04:27.980
+<v Gavin Verhey>we make these amazing draft formats. We spend so much time on them. And you play with them, you love them. People talk about how great they are. They rate them. They're a part of the language people use to discuss Magic, right? Like in a conversation with a common topic might be among experienced Magic players, what are your favorite draft formats? But after they're gone, unless you're on like, you know, Magic online at the right time or you have a really great friend that has the packs, you're probably never going to be able to draft them. So there are all these amazing experiences that you just can't unlock. And the remastered says it's kind of the way</v>
+
+00:04:28.050 --> 00:04:39.470
+<v Gavin Verhey>I think of doing that. Let's get these sets back out there so you can play them again. Time Spiral is one of my favorite formats of all time. But we're going to create them into the modern day, right? We're going to, you know, cut some other stuff that doesn't need to be there as much,</v>
+
+00:04:40.700 --> 00:04:50.560
+<v Gavin Verhey>you know, get rid of the sprout swarms of the world and and make it a fresh, vibrant new draft environment with a little something extra. And that's where the bonus sheet comes in, which I'm sure we'll talk plenty about.</v>
+
+00:04:54.610 --> 00:05:00.700
+<v Steve Sunu>Most excellent. Uh, yeah, I think that's great. Athena, did you wanna? Did you want to ask a question of Gavin?</v>
+
+00:05:01.310 --> 00:05:09.850
+<v Athena Froehlich>Ohh yeah how many iterations would you say Time Spiral Mastered went through? Like how does it compare to the process for like a normal standard set?</v>
+
+00:05:10.970 --> 00:05:18.200
+<v Gavin Verhey>Yeah, it's so interesting, right? Because I talked about this a tiny bit last week, but there's such a big difference between standard sets and</v>
+
+00:05:19.240 --> 00:05:49.430
+<v Gavin Verhey>these report heavy sets because what the standard setter, any set that allows for new cards, even a commander legends, you need to make stuff up to fill your holes in a in a reprint set. It's like a puzzle. If to solve this puzzle, how can I make all these pieces go together? And in this case, you're pretty constrained. You have just time spiral plus the bonus sheet to work with. So how do you make a set out of that? And I want to give a big ups to Reggie Vault. He's not a name many people out there might recognize that he's relatively new to working on magic sets, but in the very first week of design,</v>
+
+00:05:49.520 --> 00:06:14.370
+<v Gavin Verhey>he created a skeleton for the whole set that then, umm, Ben Hayes and the designers were able to take a look at and, and craft from there. So, you know, things change from that initial initial skeleton, but, and we're integrated on, but when it comes to like classic time spiral stuff, it was pretty clear early on the kind of themes we wanted to hit and the kind of things we wanted to do with the set. And then of course, it was a lot of the iteration on the set went into getting those bonus sheet cards just right.</v>
+
+00:06:16.460 --> 00:06:23.730
+<v Steve Sunu>Well, you know, we're at the tail end of previews. There's not a whole lot left to see. We are on, in fact, the last day of previews. Tomorrow, the full card image gallery will go live.</v>
+
+00:06:25.010 --> 00:06:45.280
+<v Steve Sunu>So there are people throughout the previous season have gotten the chance to acquaint or in fact reacquaint themselves with a lot of the limited archetypes. And one of those archetypes is one of my personal favorite. It's slivers, right? And these are the symmetrical slivers. These aren't the slivers that showed up in M15. These are the ones where one sliver hits the battlefield. Every sliver on the battlefield gets that ability.</v>
+
+00:06:46.780 --> 00:06:52.890
+<v Steve Sunu>What was the product design rationale for keeping those slivers in the format but but in fact limiting them to certain colors?</v>
+
+00:06:54.280 --> 00:07:09.460
+<v Gavin Verhey>Yes, livers were a hot topic of conversation. You know, there is, there is always the question of how deep should we go on slivers? Because we're taking three sets worth of slivers and condensing them down into one. So there's a lot of knobs on the amount of slivers you could have in the set.</v>
+
+00:07:10.790 --> 00:07:39.610
+<v Gavin Verhey>I think we all agree we wanted slivers because there was such an iconic part of Time Spiral, right? It's like, to me, like there's a big return of slippers. Let's do them here, right there. A big part of Dominaria in history. But something that Ben Hayes came up with that I really liked was the idea of condensing them down into kind of an archetype. So yeah, there are slivers that, you know, span all the colors. Sliver Legion was previewed today. So there you go, big, big report. That's exciting for a lot of folks, but they're really focused in two colors here more than anything, as you can draft your two or three color Sliver deck</v>
+
+00:07:40.810 --> 00:08:12.040
+<v Gavin Verhey>and you're not fighting with all five colors for slivers because once again, there's only this is one set, not the three sets connect. It's three sets down, condensed down into one, but it's just one set of cards. So if we put all those slivers from the side in there, that pretty quickly eat up, you know, half of the cards that are so so we we built it out to be a A2 ish color archetype and it's pretty fun to draft. And one of the nice things about this, I think, is that normally in full time spiral block, everyone can kind of move into slivers, right? Any given person could like position themselves to move into slivers,</v>
+
+00:08:12.130 --> 00:08:24.790
+<v Gavin Verhey>but here it's like if your colors are open, there's a good chance you'll be able to move into slivers because people might not be taking taking those cards because they're not those colors. So it actually helps you get the sliver deck sometimes more often than not, which is which is cool.</v>
+
+00:08:25.700 --> 00:08:37.490
+<v Steve Sunu>Well, if you want to talk about an easy way, easy way to move into slivers that are preview card will certainly help you with that. This is the only preview card we have today that's in the main set. Let's go ahead and put it up there right now. Producer Sean,</v>
+
+00:08:38.180 --> 00:08:39.400
+<v Steve Sunu>it's Sliversmith.</v>
+
+00:08:40.750 --> 00:08:42.300
+<v Steve Sunu>That's right, yes. Nothing, Mano.</v>
+
+00:08:42.310 --> 00:08:43.600
+<v Gavin Verhey>Article for Smith.</v>
+
+00:08:43.870 --> 00:09:02.410
+<v Steve Sunu>Yes, Very, very different. Very different. This is a 2 man artifact creature spell shaper. It's a one, one and four an activated ability. Pay one, tap it, discard a card. Create a 11 colorless sliver artifact creature token named Metallic Sliver. There's some history behind Metallic Sliver, isn't there, Gavin?</v>
+
+00:09:03.630 --> 00:09:34.490
+<v Gavin Verhey>Yeah, they're totally is. So this is a part of a cycle that was in future sight of these spell shapers. So spell shapes are something that started in Mercadian masks block of these creatures that could tap and discard a card to cast a previous spell, right. Maybe they would cast a disenchant or cast a fog or an unsummon. Well, in future sight looking forward in magic, we made these spell shapers that could tap to create tokens that were known magic creatures. So for example, we've already seen little mentor in the set, which taps to create little more elves and sliver Smith here taps to create metallic sliver. Now metallic sliver, much like</v>
+
+00:09:34.560 --> 00:10:04.380
+<v Gavin Verhey>more elves and the other ones in the set, this was a previously existing card. Metallic sliver is from a Tempest block originally, which is really, really cool and a really cool part about this too. And this really speaks to the remastered part of the set is tokens didn't exist or we didn't put tokens in packs back in original time spiral block. But in this remastered update, now the packs have tokens. So you will finally be able to open up metallic sliver as a token, which is really, really cool, as well as learn more mentor and, and those. And I don't know if we have those on</v>
+
+00:10:04.570 --> 00:10:15.980
+<v Gavin Verhey>in hand, but if we don't have them to show off today, I'm sure you'll see them in the next couple of days. I know Metallic Sliver, for example, we got new art 4, which is really, really cool. So that's a neat part of the remaster process that I'm so glad we're able to bring to the.</v>
+
+00:10:17.010 --> 00:10:17.560
+<v Steve Sunu>It's amazing.</v>
+
+00:10:18.820 --> 00:10:40.690
+<v Athena Froehlich>Yeah, I know. I'm really excited about slivers. One of the biggest things that I think of when I think of Time Spiral Block is the stories about people forcing slippers in draft. And actually someone that's pretty well known by the community, Jacob Van Lewin kind of got his start as a sliver kid forcing slivers into headed giant draft and end up winning a pro tour, which is pretty awesome. I think we would have gotten a lot of angry tweets at us if we had left them out entirely.</v>
+
+00:10:42.290 --> 00:10:43.640
+<v Athena Froehlich>I understand that's true.</v>
+
+00:10:43.690 --> 00:10:46.240
+<v Steve Sunu>One of them would probably been for me to be honest, so.</v>
+
+00:10:46.450 --> 00:10:58.900
+<v Gavin Verhey>I mean, slippers are one of the most popular creature types in all of Magic, right? So we were gonna, like, invite them from the party. They're pretty important. And yeah, you know, part of Tom's already mastered, if you're totally right, is recapturing those memories. And for me, there's like almost nothing more iconic than</v>
+
+00:11:00.280 --> 00:11:30.740
+<v Gavin Verhey>then for Thomas Barr limited. Then the two headed giant pro tour where Jacob van Lunen and Chris Lachman had they broke the formats is maybe the one the only times in history that a limited format got broken. And like what we're going to do is just force slivers every time we're going to force force variant sliver, which is this poison sliver. And I I think it probably broke a record for like how fast the finals of a pro tour was because it was over in like under 20 minutes, right, Just like it was blisteringly fast and it was really awesome. So that's the history that the love letter to fans have been playing for a long time</v>
+
+00:11:30.850 --> 00:11:32.310
+<v Gavin Verhey>that I'm so glad this that can provide.</v>
+
+00:11:33.620 --> 00:11:42.280
+<v Athena Froehlich>So Speaking of nostalgia, I think one of the big home runs for this set is the retro frame cards. How did that innovation come about? Like who came up with the idea?</v>
+
+00:11:43.450 --> 00:12:13.840
+<v Gavin Verhey>So I have wanted to do retro frame cards for a very, very, very long time. I love the old card frame. I mean, I like new card from a lot of great things about it, don't get me wrong, but I love the old card frame. I've always I've always loved it. That's why I started playing and I've been looking for a place to put it. I tried pitching in all kinds of places, but it didn't quite work. And there were also just some production logistics that made it difficult to just use it on a one or two of basis. You know, we made a couple promos with it that we're judged Foyles back in the day,</v>
+
+00:12:13.920 --> 00:12:17.630
+<v Gavin Verhey>but it was pretty hard to unlock to do on on wide on a wide</v>
+
+00:12:18.540 --> 00:12:19.350
+<v Gavin Verhey>scale.</v>
+
+00:12:20.840 --> 00:12:51.330
+<v Gavin Verhey>When I had the idea for the remastered set, it was like, this is perfect. Let's do the old card frame here, because time spiral had this had this thing right in the original time spiral set, every pack had one card that was in the old card frame. And the twist is this time around, instead of getting one card in the old one card, the old card frame from previous magic set, you're getting one that has never been in the old card from before. It was just a perfect fit. And there was a lot of I know it sounds wild right now to say given how much of A community success it's been. There was definitely a lot of debate internally as to if people would like this.</v>
+
+00:12:51.440 --> 00:13:20.840
+<v Gavin Verhey>I was very strongly in the camp of this is gonna be awesome. And I think the moment that really sold it for everybody is when we got our first Test back and I got I got young pyromancer in my hands and I just ran around the building showing it to everybody. I showed to Athena, I showed it to a bunch of different people and and everyone just like flipped out, right? It was a super cool mode. There it is right there. Another one that was by the command zone was a solemn simulacrum. Like showing people the solemn simulacrum in the old card frame was like, yes, we have to do this. This is amazing</v>
+
+00:13:22.080 --> 00:13:49.490
+<v Gavin Verhey>and so is this huge win for me. You know, one question I do want to address, and I have a video next week where I'll talk about this some too, but I've got a lot of questions from fans about did we consider the Planar Chaos frames or the future site frames, right, Because those are also unique frames that that came out here. We did. We talked about it a lot. In fact, there was one pitch of the set, which I call frame Apalooza, which had like every card showing up in every frame and it was like you would open it was it was really wild. But we realized that the end of the day,</v>
+
+00:13:50.410 --> 00:14:20.260
+<v Gavin Verhey>you can't really build decks with the planner casts future state frames. No one is trying to make their legacy. That could be all future site frames. The technology doesn't exist for that where there's so many cards in the old card frame that you can actually do that. So let's focus on the one thing that we know a lot of players like that we know there's history for. And if it's popular, which I really believed it was, and right now it's bring out that it is. We'll do more of them in the future. And frankly, I think now maybe in the future, we'll do planar chaos and future sight frames at some point too, right, If people keep asking for them. But for now, let's make the the the old borders awesome.</v>
+
+00:14:20.350 --> 00:14:24.740
+<v Gavin Verhey>And I think it's really awesome spotlight on in the set and the reception has been really good.</v>
+
+00:14:25.840 --> 00:14:38.200
+<v Steve Sunu>So let's go over some logistics for the retro frames because I'm seeing some questions in chat that I know we've answered previously, but it's good to go over go over it a little bit. So first of all, how do you get retro frame cards? How do you get them, Gavin?</v>
+
+00:14:39.310 --> 00:14:57.360
+<v Gavin Verhey>One per pack Boom, just there we go one and one in every single booster pack of Time Spiral Spoil remastered. And as a little bonus, when a foil retro frame car drops, it kicks out a common, not your bonus sheet card. So you can actually, in some cases you can open up two in a booster pack, which is pretty cool.</v>
+
+00:14:58.610 --> 00:15:05.180
+<v Steve Sunu>As an extension of that are these are the Retro frame cards available in all languages that Times 4 Remastered is being printed in.</v>
+
+00:15:06.380 --> 00:15:33.930
+<v Gavin Verhey>That boom, yes, every, every, every set there translated into their appropriate language. So if you open up a Russian booster pack of time spiral remastered, you will find Russian bonus she cards. And I know there's like I I love foreign cards personally. I know not everybody does, but looking over some of the files for other languages, like I want to get some Russian wastes. Those look totally wild. So there's a lot of pretty cool stuff. I gotta get my my Cosmic Commander deck ready to go with those.</v>
+
+00:15:34.360 --> 00:15:37.810
+<v Steve Sunu>All right. And here's the last bit of this three-part question. You cannot answer yes or no to this</v>
+
+00:15:37.880 --> 00:15:47.630
+<v Steve Sunu>one because it has a has a more complicated answer. But how can you use the retro frame cards? Like what's the legality of them? Can you play them in limited like that sort of thing?</v>
+
+00:15:48.930 --> 00:16:19.230
+<v Gavin Verhey>Yeah, totally. One important thing about making things for us is we want to make sure people can play with the cards, right? And we want to give them avenues to play with them. So you can play them limited first of all, which is totally awesome, right? If you crack open Sliver Legion, I, I guess that's the main set. But if you crack open some Macrum or Young Pyromancer, totally playable limited. And that's part of the fun for me, because with 121 different cards on the bonus sheet in every draft, you're only seeing a small section of those, right? So you can draft over and over and over again. And on Magic Online especially,</v>
+
+00:16:19.310 --> 00:16:49.210
+<v Gavin Verhey>you'll be able to draft over and over and over again and try out all those. You can play them in constructed in any format where they're legal. And actually one thing we did when designing the set was try and pick cards that would be available in a wide range of formats. So there are even some standard legal cards on the list such as Banishing Light, which is really cool. So you could play some of these cards in standard, which is fun all the way back through Legacy, popular cards like True Name Nemesis to commander staples like Italy and Solemn Simulacrum. So there are a, it's wonderful that they're legal and there are a ton of great options, I think</v>
+
+00:16:49.320 --> 00:16:50.770
+<v Gavin Verhey>for many formats in the set.</v>
+
+00:16:52.140 --> 00:16:57.400
+<v Athena Froehlich>Yeah, I know. I'm super excited. How did you choose? Like exactly what cards? We're going to end up with a retro frame treatment.</v>
+
+00:16:58.610 --> 00:17:09.550
+<v Gavin Verhey>Very carefully it was. I mean, the retro frame cards were some of the longest and hardest discussions we've had about what to use because we knew we were doing 121 of them.</v>
+
+00:17:10.180 --> 00:17:13.060
+<v Gavin Verhey>And like I said, there was some debate internally as if the sheet would be popular.</v>
+
+00:17:13.880 --> 00:17:28.270
+<v Gavin Verhey>And so it was very possible there is a universe where these are the only retro frame cards that we ever make again, right, Theoretically. And so we wanted to make sure we picked ones that that would really make sure the players who loved them would love them, right? They could, you know,</v>
+
+00:17:29.300 --> 00:17:58.990
+<v Gavin Verhey>get what they needed for the forms they love. So for example, there's a lot of cards targeted at Legacy because a lot of those players really like being able to have a lot of their decks in the old card frame, which is why we see a lot of the death and taxes cards like Flickerwisp and Containment Priests show up there. A lot of cards we know are fan favorites for Commander and Modern. We wanted to make sure to get those in the old frame. And I think also, importantly, much like the original Time Spiral bonus sheet, we wanted to show off a range of magic, Magic history, right? The idea is these are pulled from time, so you're not getting full cycles, right? There's one artifact land</v>
+
+00:17:59.070 --> 00:18:26.820
+<v Gavin Verhey>you get ancient, then you know, there's there's a lot, there's incomplete stuff that shows up here and you get kind of the smorgasbord of Magic history. So what I've been telling people online is this is one of the set is kind of like my love letter to Magic players or one of my love letters to Magic players. And it's because the bonus sheet shows off so much Magic history, right? If you started playing in the past 15 years, you will see a card on there that you recognize all the cards are from have only appeared in the modern frame. So if you start playing since Mirrodin, you'll probably find a card on that sheet that speaks to you in some way.</v>
+
+00:18:28.350 --> 00:18:48.630
+<v Steve Sunu>So we've talked about how you selected them, but I know that I know that the community has been asking a variation of this question over and over again, But were there any cards that were considered for the bonus sheet that ended up not getting printed due to how they interact with other cards in limited, because this is a limited design set?</v>
+
+00:18:50.300 --> 00:18:56.880
+<v Gavin Verhey>Yeah, we we considered a lot of different cards and ultimately it's not everything could make it. You know, all kinds of different considerations were made.</v>
+
+00:18:59.490 --> 00:19:29.440
+<v Gavin Verhey>I don't know that anything was directly scrapped because of Limited. You know, I'd have to ask Ben Hayes that question. But there were a lot of great cards were left on the cutting room floor. And our hope is, and I think it's likely now giving out popular this set is that we will do the old card frame again. I think that is becoming very likely. And you know, there'll be lots of chances to find the rest of your artifact lands, whatever The thing is that you're hoping for. What I will say on the flip side of that, Steve, is there were a lot of cards that we put into the set on the bonus sheet because they added a new dimension to Limited. So when you draft</v>
+
+00:19:29.510 --> 00:19:38.240
+<v Gavin Verhey>like, you get the times probably, you know and love and all that is there, but you've never got to do things before, like playing tangible virtue in your salad saproling deck. You've never.</v>
+
+00:19:38.250 --> 00:19:39.290
+<v Steve Sunu>Got God? Why?</v>
+
+00:19:39.300 --> 00:19:50.450
+<v Gavin Verhey>And you've never got to remand a suspend spell before, which is a real kick in the teeth. I've never had that happen to you. So there's some really fun synergies today. One of the cards that was previewed was</v>
+
+00:19:52.650 --> 00:19:58.400
+<v Gavin Verhey>Why am I blanking on his name? It's the black green saproling Lord from Dominaria. Everyone loves</v>
+
+00:19:59.600 --> 00:20:27.060
+<v Gavin Verhey>what was what was preview today, right? You never have to play your black green saproling deck with all the time spiral saplings in Limited, right? That's super cool. So I love these kind of unique synergies we've found and on the whole, a lot of the cards play into that while still being really cool in their own right. There are a couple exceptions. I apologize to anybody who loses the true name Nemesis Unlimited, but that's one that we knew like two players would really want to get their hands on. But yeah, so there's a wide range of reasons why cards were.</v>
+
+00:20:28.720 --> 00:20:34.450
+<v Athena Froehlich>Alright, this one's a pretty mean question, but you have to choose What's your favorite retro frame card?</v>
+
+00:20:36.070 --> 00:21:06.000
+<v Gavin Verhey>Ohh, my gosh, it is so hard to pick. It is it is truly a hard choice for me. Athena and you can go from it in two different directions, right? Like which card looks best in the retro frame, which is just versus like which card I most personally excited about. But I think like for me, one of the biggest winners is ponder. Ponder is a car that I love to play with. I think the art looks amazing in the retro card frame. I love I love the this this art choice here of the three moons. It feels like it comes out of the of an olden era and it gets played in a wide variety of formats. The ones where it's still legal anyway, all the way from Popper to Cube</v>
+
+00:21:06.070 --> 00:21:18.780
+<v Gavin Verhey>Legacy. So this is one of my favorites for sure. I mean, I love, I also love the trinket mage and the nature's claim and the solemn. I mean, it's, it's so hard to pick. I just sit here and keep naming them. It's hard to pick just one,</v>
+
+00:21:20.090 --> 00:21:23.720
+<v Gavin Verhey>so I will say one thing that I do want to say. There was a huge smile to my face</v>
+
+00:21:24.670 --> 00:21:54.650
+<v Gavin Verhey>is because it's Time Spiral because it is Time Spiral. There are some cards on the bonus sheet which are of course references to things from Time Spiral because what would time slow bonus should be without in jokes to Time Spiral. So a card that brings a smile to my face is Master of the Pearl Trident. On the original Time Spiral bonus sheet was a Lord of Atlantis. So this time around we have master of the Pearl Trident, which is the alternate version of Lord of Atlantis, right? So there's some there's some very deep in jokes on this sheet that make me smile</v>
+
+00:21:54.720 --> 00:21:55.040
+<v Gavin Verhey>quite a bit.</v>
+
+00:21:56.550 --> 00:21:57.910
+<v Athena Froehlich>I love that. Were there any?</v>
+
+00:21:58.670 --> 00:22:06.750
+<v Steve Sunu>Sorry, sorry before before you ask your next question, chat. Yes, we are reading you. If you have questions for Gavin, please do put them in chat and we will see if we can answer.</v>
+
+00:22:08.200 --> 00:22:15.850
+<v Athena Froehlich>Go ahead. Ohh, next question. Easy one. Were there any that cards that you made that once you saw them in the old frame, you're like, wow, this looks like it always belonged there?</v>
+
+00:22:16.910 --> 00:22:46.730
+<v Gavin Verhey>Oh yeah, for sure. I mean Psalm simulacrum, I think we showed that earlier. But that is one that you look at it, it just feels like it's it's an old frame card, but there's some that surprised me that I wasn't expecting and and those two and maybe we can pull one of them up on the screen here are Trinket Mage and Nature's claim. You know, Tricket Mage especially is a card from Meridian, which is a a futuristic setting, right? It's the place where the new card frame debuted. So it feels like, yeah, this should be really futuristic looking thing, right? Well, why this work on this older card frame? But man, that arch</v>
+
+00:22:46.830 --> 00:23:06.090
+<v Gavin Verhey>feels like it belongs. It feels like this is right out of antiquities or something like that. You know, it's a it's a person tinkering with a weird looking artifact And and to me, it's a really great fit for that frame and nature's claim as well. You know, if we can pull that one up here for a second. Nature claim has this like really gorgeous, like almost people have compared it to stream of life looking artwork</v>
+
+00:23:07.050 --> 00:23:16.070
+<v Gavin Verhey>and I think that card looks really, really pretty in the old card frame here and like it always belonged there like it was from Odyssey or Onslaught or something like that. So I love it.</v>
+
+00:23:16.750 --> 00:23:17.330
+<v Athena Froehlich>So pretty.</v>
+
+00:23:18.390 --> 00:23:26.000
+<v Steve Sunu>Amazing. I There are a lot of player favorites, obviously a lot of your favorites that have been revealed so far in the retro frame.</v>
+
+00:23:27.900 --> 00:23:48.470
+<v Steve Sunu>We've got four more to show you four more on this show alone. That's right. And so let's let's talk a little bit about what went into the selection process of these cards where they might get used. I know that people are chomping at the bit to to see them, so let's go ahead and not keep them waiting. Let's put up the first preview card for Weekly MTG today. Producer Sean, go ahead and throw it up there.</v>
+
+00:23:49.190 --> 00:23:54.550
+<v Steve Sunu>It's Hollow One, originally printed in Amonkhet Block. Gavin, Why? Why Hollow One?</v>
+
+00:23:56.390 --> 00:24:25.460
+<v Gavin Verhey>Well, so like I said, we wanted to hit a wide range of formats and hollow 1 is a card that has shown up in a number of different modern and legacy decks right. You you play all these cards make you discard cards like goblin lore and then you slam down free hollow one. In fact, you can go like turn one or turn 2 hollow one, which is really, really cool or a bunch of hollow one depending on you know how good your hand is. 1 fun fact about Hollow 1 is so early on, we got a few tests back in the old</v>
+
+00:24:25.530 --> 00:24:55.540
+<v Gavin Verhey>hard frame and I think the thing that everyone honed in on it and I especially honed in on very quickly is how good the artifacts look in the old card frame. It it it really like they have this really cool feel and look to them. And so I went back to Ben Hayes, who was the lead designer was like, hey, let's look for as many cool artifacts as we can find to get into this frame. And Halloween was not one of the ones that we originally picked out, but we looked through options of what was available and this seemed like a really great pick that got played in eternal formats and had that artifact frame and that art, by the way,</v>
+
+00:24:55.610 --> 00:25:03.250
+<v Gavin Verhey>like that just feels so at home, right? Is is like a dusty old relic you just blew some dust off of and and, you know, found in a booster pack. And I think it looks really.</v>
+
+00:25:05.490 --> 00:25:20.440
+<v Steve Sunu>Athena, you are you once sent me a, I think a either a legacy or vintage deck that heavily featured hollow ones. Yeah, was a vintage deck that heavily featured hollow ones and bizarre of Baghdad. That was crazy.</v>
+
+00:25:22.300 --> 00:25:49.770
+<v Athena Froehlich>There's all sorts of like fun discard shenanigans you can do with hollow on, which is why I think it's been so popular in the eternal formats. It's sort of one of the cards that you know, if you can cheat into play, you can cheat it into play and then it's all of a sudden A44 body. And especially when you're talking about eternal format, it's not often that you have something that can just like go toe to toe with the 44 just because most people are playing powerful spells and not really big creatures. So it's a really fun card and I'm really I love it. I love it in the retro frame, looks so beautiful.</v>
+
+00:25:50.730 --> 00:26:04.790
+<v Gavin Verhey>There are so many great stream clips. Ohh, there's so many great stream clips over the past few years of people like, you know, playing two or three holes on the first turn. And especially because the deck plays cards like Goblin Lore, you never quite know what's gonna stick in your hand. So it really leads to a lot of fun moment.</v>
+
+00:26:06.450 --> 00:26:09.170
+<v Steve Sunu>Amazing Uh, we've got</v>
+
+00:26:09.830 --> 00:26:29.170
+<v Steve Sunu>three more cards for you, so let's just move on to the next one. This one is a card that first showed up in the set Return to Ravnica producer Sean, if you could go ahead and throw that card up on the screen, it's epic experiment. This is a card that I never expected to see in a retro frame. I'll be honest with you, Gavin, what was the what was the reasoning behind this?</v>
+
+00:26:30.770 --> 00:27:01.220
+<v Gavin Verhey>Yeah, yeah. So once again, we wanted a wide range of things on the bonus sheet. It's not just all cards that are legacy staples. We wanted it to hit hit a wide range of feelings. And this is a card which it was a fun build around Johnny Jenny card when we first released it. And it shows up, you know, every now and then. Cubes are wacky commander decks. And to me, this shows off a lot of the fun potential of Magic, right? You can draft a DAC in times, probably master with epic experiment that you would never be able to draft before. But there's Storm in the set</v>
+
+00:27:01.430 --> 00:27:24.930
+<v Gavin Verhey>and wow, when you flip into a bunch of different spells off of epic experiment and you've got a storm spell is one of them. That's a pretty cool moment. So it's a it's a draft type never able to do before, but you can grab this and try to try to make something wacky and wild happen. Ben Hayes as they did a great job trying to get every two color combination to have a multi colored card in the set. And this is the blue Red entry epic experiment.</v>
+
+00:27:27.700 --> 00:27:51.100
+<v Steve Sunu>Yeah, I I have fond memories of seeing seeing this, but almost never casting it in Return to Ravnica Limited. And I've seen some commander decks take some pretty ridiculous swings with this card for sure. So I'm excited to see those folks get a new version of it, because I think this is the only other version of it we've ever printed. There have been no alternate arts for I think this is the only only one we've done.</v>
+
+00:27:52.380 --> 00:28:22.050
+<v Gavin Verhey>One thing that I love about these bonus sheet cards is just how much replayability they added the draft. I mean, as I mentioned before, there's 121. You open up 24 packs in a draft. It's gonna take you a long time to see all of these. And you get even more of that replayability when you make cards like this, which I would say, you know, only in every couple drafts is this that shows up. Is this going to be a card that will make a deck? But when it makes a deck, it is awesome and the stories are incredible. And so especially when you're playing on something like Magic the Gathering online</v>
+
+00:28:22.240 --> 00:28:42.450
+<v Gavin Verhey>and you can jam those drafts back over and over. I know I for one, I'm really looking forward to seeing how you know, the different extremes make and seeing what what wild things happen. I already know there's people I've been talking about online who are trying to assemble combos like Kiki Jiki, restoration Angel, or my personal favorite leveler, laboratory maniac. So there's all kinds of fun, fun moments that could.</v>
+
+00:28:42.460 --> 00:28:42.980
+<v Athena Froehlich>Happen.</v>
+
+00:28:44.580 --> 00:28:53.530
+<v Gavin Verhey>Levolor Laboratory maniac has 100% game end rate. It's not clear who's going to win, but definitely one player is going to win after level their laboratory maniac happen.</v>
+
+00:28:54.910 --> 00:29:00.440
+<v Athena Froehlich>If anyone pulls that off, please flip it and send it to us at Magic Esports. I would love to see that.</v>
+
+00:29:01.800 --> 00:29:18.630
+<v Steve Sunu>Alright, let's let's move on. We've we've had a artifact card and a gold card, a multicolor card. This next card is both at the same time. Let's put it up. There it is Tide Hollow Scholar and I can tell that we went with the gold frame over the artifact. Artifact frame here, Gavin.</v>
+
+00:29:20.000 --> 00:29:50.780
+<v Gavin Verhey>Yeah. So you know, one thing about the old card frame is we were working with frames that existed, right. So I know on the newer card frame, a lot of folks are used to artifact borders or enchantment borders like we saw with cursor crew fix yesterday. This is this is doesn't have those same trappings, right, Because revisiting the retro style that was not from that existed. So we go with the gold frame here for Tidehollow Sculler. It just has communicated how you cast the card a little a little better. This is a card which is definitely a cube staple that shows up in a lot of cubes. It's a great two magnificent creature and it shows up in the occasional legacy</v>
+
+00:29:50.850 --> 00:30:21.510
+<v Gavin Verhey>check as well the occasional modern deck as well. It's also just been a fan favorite for a long time. You know, an efficient 2 mana 22 creature that can nab a card out of your opponent hand is really nice. And there's all kinds of tricks you can pull. Because this is in the old wording where if you the way the way this works is if you get that leaves the battlefield trigger to trigger before it enters the battlefield ability resolves, you take a card out of their hand permanently. And as we talked about on the show last week and showed off on on Weekly MTG last week, there are cards in this set like</v>
+
+00:30:21.600 --> 00:30:38.940
+<v Gavin Verhey>momentary blink. So you can play this thing down blink in response and get a card out of your phone hand permanently, plus another card with the with the scholars for stability. So once again, there's a lot of those fun interactions like that that you have never got to do before in Time Spiral that you get to do here in Time Spiral Remastered.</v>
+
+00:30:40.130 --> 00:31:10.060
+<v Steve Sunu>I do have a fun story about Tide Hollow Scholar being a cube staple. I love cube. It's one of my favorite formats. And there was a game that I played at one point where I managed to tide hollow Scholar away a Black Lotus because my opponent was was afraid of getting encountered. So I was able to tie Scholar Hollow Tide Scollo tide hollow scholar away a Black Lotus. And within this cube that I was playing Silent Blade Oni was also a card that that was in the draft and I had it.</v>
+
+00:31:10.260 --> 00:31:28.910
+<v Steve Sunu>So you know, it got to the point there where they didn't touch the scholar cause they didn't need the Lotus apparently. So I just waited until I was able to control their board such that they couldn't block my scholar. I attacked with my scholar. It was unblocked on Ninjitsu Din's Silent blade. Only Todd Holler Scholar went away. The Lotus went back with her hand, and I stole their Black Lotus.</v>
+
+00:31:30.830 --> 00:31:31.590
+<v Gavin Verhey>That's a pretty great</v>
+
+00:31:33.700 --> 00:31:44.410
+<v Gavin Verhey>industry master. You can't really capture that exact moment, but you can ninja in Ninja of the Deep Hours with your Tidehollow Sculler to reset it, which is which is good fun. So all kinds of nostalgia present here.</v>
+
+00:31:45.200 --> 00:32:11.060
+<v Steve Sunu>Cards very fun. So we've shown you we've shown you 3 different cards already. We've shown you hollow one, which is an artifact. We've shown you Epic Experiment, which is a gold non creature spell. We've shown you a tied Hollow Scholar, which is a artifact and gold creature smell. There is one category that we haven't quite hit yet and that's what our last card is. We've saved, in my opinion, the best for last. Gavin has something to say before we move to the last.</v>
+
+00:32:11.070 --> 00:32:15.050
+<v Gavin Verhey>Yeah. And so, yeah, before we show the last card, so something we did,</v>
+
+00:32:15.140 --> 00:32:42.560
+<v Gavin Verhey>because once again references Time Spiral, right? Like do you get it? That is like the tagline of the set. Something we did we did on the bonus sheet is, is we made a cycle of five lands, one for each color that were all members of other common and uncommon cycles. So for example, Ancient Den was a card that we showed off earlier that is a the white member of that cycle. Ramunap Ruins is the red member of that cycle which you showed up earlier, but you Cabbage is the black member of that cycle.</v>
+
+00:32:43.690 --> 00:32:47.990
+<v Gavin Verhey>So a lot of him guessing all day what the blue one of that cycle is going to be.</v>
+
+00:32:48.730 --> 00:32:50.060
+<v Gavin Verhey>And now we're going to show it to you today.</v>
+
+00:32:50.760 --> 00:33:21.130
+<v Steve Sunu>Let's show it to him. That's Mystic Sanctuary in the retro frame with the land typing island. For those of you that don't know about Mystic Sanctuary, this was a common that showed up in Throne of Eldrine and it is it has the basic land type. So whenever it enters the battlefield, it enters the battlefield tapped unless you control three or more other islands. And when it enters the battlefield untapped, you may put target instant or sorcery card from your graveyard on top of your library. This is a very, very powerful,</v>
+
+00:33:21.200 --> 00:33:32.210
+<v Steve Sunu>powerful card. So powerful in fact, that it was recently banned in Modern. But Gavin talk a little bit about Mystic Sanctuary. This is a very, very powerful card.</v>
+
+00:33:33.610 --> 00:34:04.460
+<v Gavin Verhey>Yeah, it's extremely powerful. You know, it seemed bands in Modern and definitely looked at other places too. That said, it's still very playable and Commander Cube, this card will show up in a lot of places. You know, we make these sets. It's not like we're looking the booster packs last week. You know, we make these sets far in advance and so this has been in there for a while. But I am so glad that we get to bring it out here because it does look so good in that retro card frame. First of all, I think the art here, it feels like something out of Ice Age or to me, it's really awesome as far as power goes.</v>
+
+00:34:04.580 --> 00:34:34.500
+<v Gavin Verhey>Being able to reset an incident sorcery for free is, I mean, that's amazing. It's a free recollect style effect on a land. It goes to the top of your library. It's reclaimed technically, but it's really good. You can reuse removal spells, unlimited, car draw spells unlimited. But of course, in Constructed, there's all kinds of much more nefarious things you can reset, whether you're resetting time Walks or big splashy spells and going with other peers. We've seen here today in the limited format, you can build a pretty cool Storm deck with Mystic Sanctuary, reset your big Storm spell,</v>
+
+00:34:34.590 --> 00:34:44.120
+<v Gavin Verhey>maybe even put Epic Experiment back on top of your library right to do it all over again. So there's a lot of fun to be had with this card, and it's one of the cards you'll find here on the Retro Frame List.</v>
+
+00:34:45.600 --> 00:34:48.490
+<v Steve Sunu>Amazing, Amazing. I</v>
+
+00:34:49.400 --> 00:34:50.270
+<v Steve Sunu>there's just one.</v>
+
+00:34:50.280 --> 00:34:51.630
+<v Athena Froehlich>More retrograde.</v>
+
+00:34:51.680 --> 00:34:55.420
+<v Steve Sunu>Ohh Sean, you pulled it. You pulled out the retro friends.</v>
+
+00:34:57.110 --> 00:34:57.750
+<v Athena Froehlich>I love it.</v>
+
+00:34:59.980 --> 00:35:22.970
+<v Steve Sunu>Props to producer Sean for mocking that up. I didn't even know he was going to do that. That's amazing. So before we move on to audience questions, you know, I think everybody, the question on a lot of people's minds right now is whether or not there are plans to make more remastered sets in the future, right? And so I put it to you, Gavin, answer as best as you can. You know, what are your plans for remastered sets for the future?</v>
+
+00:35:24.050 --> 00:35:54.360
+<v Gavin Verhey>I think it is becoming more and more likely with every minute that passes that we will do more remastered sets in the future. Given the incredible community reaction to this site, there's a lot of questions to figure out, but, you know, tell a brief story. And I told Rose Water this story, which he related in his column this week as well. When I was originally pitching Time Spiral Remastered, I had five different blocks I thought were really good options to remaster right off the bat. I'm not gonna tell you what the blocks are because that would ruin some of the fun. I think it's fun if you all speculate a little bit, but I ran through them all with people</v>
+
+00:35:54.430 --> 00:36:25.590
+<v Gavin Verhey>and and passes them on the five and time Sparrow was the most popular. We didn't. I'm happy because the one I wanted to do the most, but I definitely have other great ones in the canister that I think we could do and be really successful with. So I think it's getting more likely by the day. Now there are a lot of questions about what that means exactly. Like for example, should the retro card frame be tied to remastered sets or should every remastered set do something different, right, So they have its own thing. If we were to do, I'll pick an example. If we were to do like Kaladesh Remastered, should it instead put the masterpiece</v>
+
+00:36:25.660 --> 00:36:42.920
+<v Gavin Verhey>hard frame on a lot of those cards, right? There's a lot of different things like that that we will have to talk about and discuss. But in terms of remastered sets in general, you know, session out yet. We'll see how what happens when the rubber hits the road. But I feel very confident about this one being a success based on the community reaction so far and I think even more</v>
+
+00:36:43.600 --> 00:37:04.180
+<v Gavin Verhey>then remastered sets. I think that any discussion about the retro card frame not being popular enough has been dissuaded. I think that that is now very clearly quite a popular success. Not everyone loves it. Totally respect and understand that it's not for everybody, but I think the odds of us using that more in the future is extremely high based on what I'm seeing.</v>
+
+00:37:06.430 --> 00:37:28.230
+<v Steve Sunu>So we are now going to go to chat and look at look for some questions. Athena, if you see any, do let me know. I wrote a couple of down, a couple of them down. There was a question about how often bonus sheet cards occur. The individual cards occur. It is a full sheet. So it's a 121 card sheet. All cards have an equal chance of dropping in that slot. Is that correct, Gavin?</v>
+
+00:37:29.140 --> 00:37:34.700
+<v Gavin Verhey>Yep, Yep. So that's exactly the same way that original Time Spiral did it. And in fact, you know, we didn't even talk about this, but</v>
+
+00:37:35.570 --> 00:37:58.200
+<v Gavin Verhey>all the cards that are in the structure card frame have a purple expansion symbol. And that was a nod in original time spiral to always the discussion of purple of of the purple color. But anyway, it was not that is a nod to the original time spot, which did the same thing, a purple expansion symbol. So they all drop out exactly the same rate. You have the same chance of opening up a waste as you do a simulacrum.</v>
+
+00:38:00.070 --> 00:38:09.680
+<v Steve Sunu>People, there are some people in the chat asking for strict saving info. Still way too early for that. I do want to talk about it. We all want to talk about Strixhaven. Just hold on, be patient, it is coming.</v>
+
+00:38:10.360 --> 00:38:14.120
+<v Gavin Verhey>There are no strict saving cards on the Retro Card card sheet, I'll say that much.</v>
+
+00:38:17.330 --> 00:38:17.720
+<v Gavin Verhey>No, no.</v>
+
+00:38:19.330 --> 00:38:49.020
+<v Steve Sunu>Nothing like that. People are asking for a lot of things with the retro frame, as I'm sure you might imagine that our show is focused on that right now. What there there are questions about, hey, could we do, you know, retro frame, just a full set of retro frame basics? Could we do a full set of like retro frame cards with just just cards in the retro frame getting printed for a full booster booster draft set? You know, I don't obviously you can't answer any of these things specifically because it's still pretty early days, but maybe you could talk a little bit about</v>
+
+00:38:49.530 --> 00:38:54.890
+<v Steve Sunu>your attitude and what what in your wildest dreams you'd hope to accomplish now that you've seen the reaction of the retro frame.</v>
+
+00:38:56.070 --> 00:39:26.640
+<v Gavin Verhey>Yeah, absolutely. So once again, as I mentioned a little bit earlier, we had we for this set, we had 121 cards to work with, which you know 121 cards compared to all the sets that have come out since mired in which was 2004, right? This is that's like 1617 years of Magic sets. We're not going to like capsulated everything in there, not even close. So there were a lot of hard cuts that had to get made. But given the reaction of this, I think it's likely we'll do more in the future. And when and if that happens, a lot of the cards that are being mentioned here will certainly be ones</v>
+
+00:39:26.770 --> 00:39:33.830
+<v Gavin Verhey>that that are considered. One thing I do want to say is I've gotten a number of requests from folks both in this chat, but also in places like Twitter to see</v>
+
+00:39:34.540 --> 00:40:05.170
+<v Gavin Verhey>cards that were already printed in the old card frame with new artwork in the old card frame. An example would be Lightning Bolt, but with the newer art in the old frame. I, I hear you. I know a lot of folks who want that to happen. But for me, the biggest number of changes moving from zero to 1. And right now, if you want to play with old card frame Lightning Bolt, those exist. You can go out and find them where before today or before Thomas already mastered, you could never play with an old card frame, Mystic Sanctuary. So I think we're going to be prioritizing the cards that have never appeared in the old card frame when we do these reprints.</v>
+
+00:40:06.030 --> 00:40:18.680
+<v Gavin Verhey>But you know, not to say that that those are off the table, but I think that's what you can expect is getting cards have never been in the in the retro card frame into that card frame. That was a priority here and going forward in the future I expect that would be the priority as well.</v>
+
+00:40:20.280 --> 00:40:36.610
+<v Steve Sunu>There are a lot of folks that are asking about a subject that this show is not about. I'm gonna throw you a little bit of a of a tidbit. There's some arena players in here looking for some updates on Magic the Gathering Arena and when they can find out more information about what's coming to the game. Keep a close eye out tomorrow. That's all I'm going to tell you.</v>
+
+00:40:37.900 --> 00:40:42.300
+<v Steve Sunu>Let's see any other Athena. You seen any questions coming down the line in chat that we can ask Gavin?</v>
+
+00:40:43.270 --> 00:40:56.240
+<v Athena Froehlich>I'm seeing less questions, more demands. A lot of people want to see the Eldrazi in the old frame, which I might be personally bugging you about later because that sounds like a great idea. The one question though, why was Damnation shifted to music?</v>
+
+00:40:57.370 --> 00:41:27.420
+<v Gavin Verhey>Yeah, well, one thing I want to say before I get there is when it comes to addressing the retro frame, one thing that we decided to not do for this set because we wanted to recapture the nostalgia, was we didn't want to create any frames that didn't previously exist. And that's why, for example, like on the artifact and enchantment frames, those are all previously existing magic frames. We didn't make like a new artifact colored frame or something. So we did talk about the Eldrazi, but there isn't an old frame that is colorless non artifact</v>
+
+00:41:27.500 --> 00:41:34.520
+<v Gavin Verhey>on land and we didn't want to make a new one for this because that might feel kind of weird. So it's something you'd like let us know for sure and we can look into doing it.</v>
+
+00:41:35.980 --> 00:42:06.150
+<v Gavin Verhey>OK, so anyway, on the topic of of that card in particular, you know, we needed we make mythics for the set and we only have the cards in Time Spiral to select from. So when you look at some of the most iconic cards in Time Spiral block, that's just one of them in black. And it made a lot of sense to push it up to mythic. Normally we don't do board sweepers, we don't do those kind of things at the mythic rarity. But just looking at what our options were, there just aren't a ton of options for the block. So that was one that we chose. And really, I think in this set, you know, the focus is much more on the retro</v>
+
+00:42:06.220 --> 00:42:15.300
+<v Gavin Verhey>8 cards than it is the rarest in the mythics of the set. They're sweet as mythics. Don't be wrong. Some great reprints we've seen Tarmogoyf who's and Gemstone Caverns, you know, a lot of a lot of cool staple stuff,</v>
+
+00:42:16.520 --> 00:42:22.290
+<v Gavin Verhey>but it it's different than a normal master set where the focus is really on these retro card cards, I think more than the rares in the mythics.</v>
+
+00:42:24.750 --> 00:42:48.220
+<v Steve Sunu>There are some questions about where this is going to be available and how it's going to be available, so let's let's go over that really quickly. Time Spiral Remastered will be available in draft boosters and those draft boosters will go on sale on March 19th. Friday, March 19th is the release date for that. This product will also be available on Magic the Gathering Online. Gavin, will the retro cards be available in the retro frame on Magic the Gathering Online?</v>
+
+00:42:49.370 --> 00:43:02.010
+<v Gavin Verhey>As far as I know, yes, I know that the Magic online team is really excited about this and and look, you know, I've got a lot of comments about this. I know that gathering in person to play is difficult right now and in many, many cases. Thank you all for being careful at home and, and not doing so</v>
+
+00:43:03.330 --> 00:43:27.650
+<v Gavin Verhey>or when you do so do very responsibly. But Magic online is, is is the answer for a lot of people who aren't able to gather and play in person and playing on Magic online. You can draft this that over and over again no problem. So I encourage you to go and give it a try there and see if you can get a box, if you can get some packs, stash it away for when the world is a different place and you know, go and draft it with your friends then. And then in the meantime, Magic Online is a great place to play this.</v>
+
+00:43:28.890 --> 00:43:59.110
+<v Steve Sunu>That's right and as our Chris Peeler, who is in chat right now just put into chat, March 18 is the start of time spiral remastered events on Magic online. This set will not be available on Magic the gathering arena. So it's Magic the gathering online and tabletop. So we there will in the coming days also look for some more information about some potential play events that are going to be out there. Pay attention to magic Twitter and the and the mothership for that. So let's see, there's also some</v>
+
+00:43:59.180 --> 00:44:08.910
+<v Steve Sunu>questions. I've seen this question pop up quite a few times. Why the Tarmogoyf redesign that is on the box art is not on the card art. And this is something that you have already answered on Twitter, right Gavin?</v>
+
+00:44:09.900 --> 00:44:22.270
+<v Gavin Verhey>Yeah, and I, I there's good answer this. So we do this sometimes, right. For example, ultimate masters had the same deal. There was new art that looked like it was for dig through time that was not on on a card. Did this for double masters as well. We do this a lot and</v>
+
+00:44:22.940 --> 00:44:41.550
+<v Gavin Verhey>the people are like, oh, why don't you just put this on turn? Well, first of all, whether or not that's right to do is a whole different discussion because part of what we want to do here is recapture the nostalgia and opening up the original future shifted artwork on Tarmogoyf in your booster pack is some of that nostalgia. And I don't think that art has ever been reprinted, right. So that's, that's one axis of this,</v>
+
+00:44:42.560 --> 00:45:12.970
+<v Gavin Verhey>but another thing about it and, and, and it's really important. And I will note before I say any of this, I'm not an art director. So this is the best of my knowledge. And I'm not gonna claim that I know everything perfectly here. But what often works for the front of a box and what's Commission for the front of the box is not the same thing that will work well for a card, right? There's for example, it's possible that there there isn't even enough to go in a square aspect ratio for a card. It might just be that that image designed in a specific way to go on the front of the box. So it's not like, oh, we just copy paste it in. That doesn't always necessarily even work, and vice versa.</v>
+
+00:45:13.070 --> 00:45:20.420
+<v Gavin Verhey>You know what works well for our card doesn't always work well on the front of a box. So that's that's why the timer boy in this case doesn't have</v>
+
+00:45:21.800 --> 00:45:38.190
+<v Gavin Verhey>that art from the box doesn't show up on the card. That one of the reasons that's why the Kaya, for example, on the front of the called Heimbach doesn't show up there. This is art the specifically designed to be eye-catching on the box, draw you in with a character focused approach that fits that box perfectly, not necessarily what would go well on a magic card frame. So there you go.</v>
+
+00:45:39.660 --> 00:45:57.420
+<v Steve Sunu>We did jump over Athena's question a little bit earlier about the the determination of mythic rares in the in the set because mythic rarity didn't exist when the first time spiral block came out. So how did how did the team determine what ended up getting pushed to Mythic?</v>
+
+00:45:58.980 --> 00:46:30.240
+<v Gavin Verhey>Yeah, I mean, you know, we only had the options for cards that were in these three sets. Part of remastering the set is choosing cards from Time Spiral, Planar Chaos and Future Site. And so we kind of looked over them at the most iconic cards and you know, what would be appropriate as mythics and and put them and put them in those slots. We did talk about that. There was definitely a lot of discussion around doing mythics at all, right. Should we have no mythics in this set? Should just be rare is a throwback to what Time Spiral was originally. But the consensus was, if we're going to remaster set, we're going to give it all the trappings up today, you know, putting tokens in the packs and updated</v>
+
+00:46:30.310 --> 00:46:54.170
+<v Gavin Verhey>and environment. So on the, you know, the current card frame, all the things you would expect, let's let's give it go all the way, right. And so that's why mythics are in this set. And once again, as I noted a moment ago, for me with this set, the focus on is really on those retro card frame cards. And that's just where a lot of the the excitement is. Don't be wrong. There's some really exciting reprints, Gemstone Caverns, Herborg Sliver, Legion, Tarmogoyf, like all kinds of hot stuff.</v>
+
+00:46:55.560 --> 00:46:59.330
+<v Gavin Verhey>I high rarities. But yeah, ultimately had the cards in the set to choose.</v>
+
+00:47:00.730 --> 00:47:05.900
+<v Steve Sunu>Athena, would you like to show the thing that you just showed the camera a little bit closer to camera so they can see it a little bit?</v>
+
+00:47:05.910 --> 00:47:15.280
+<v Athena Froehlich>Better it will be a little janky. It's like classic can you see this? But they're so beautiful man. And I keep doing double takes because</v>
+
+00:47:16.110 --> 00:47:16.730
+<v Athena Froehlich>ohh yeah go.</v>
+
+00:47:16.740 --> 00:47:18.220
+<v Steve Sunu>Ahead. No, go ahead. Go ahead. Go ahead.</v>
+
+00:47:19.430 --> 00:47:20.920
+<v Athena Froehlich>No, they just look so at home.</v>
+
+00:47:23.020 --> 00:47:23.750
+<v Athena Froehlich>I understand how.</v>
+
+00:47:23.760 --> 00:47:24.890
+<v Gavin Verhey>Cameras and I really want to give.</v>
+
+00:47:24.900 --> 00:47:24.970
+<v Athena Froehlich>A.</v>
+
+00:47:26.040 --> 00:47:35.710
+<v Gavin Verhey>Moment here. I want to give a gigantic shout out to Jesslyn, Zillow and our entire production team and our art team for not</v>
+
+00:47:36.860 --> 00:47:53.240
+<v Gavin Verhey>letting the frame again, spending a lot of time getting everything looking just right. It was a ton of effort by them and I can't say how much I appreciate it because I'm not the one putting the cards into the frame. It's it's those hard folks who are super hard working. So thanks to everyone on the production side of things who made this happen, because it's a real home.</v>
+
+00:47:54.740 --> 00:47:59.810
+<v Steve Sunu>Here's a Here's a blast from the past question. Did you think of putting player cards in the packs?</v>
+
+00:48:01.620 --> 00:48:10.890
+<v Gavin Verhey>Well, you know, the pro player cards only came in tournament packs, and there's no tournament packs for Tom Slavery Mastered. So I'm sorry, there's no way I was going to work out this time around. You'll have to.</v>
+
+00:48:10.900 --> 00:48:12.250
+<v Steve Sunu>Go answer one of the other.</v>
+
+00:48:14.630 --> 00:48:24.500
+<v Steve Sunu>To answer one of the other questions that I saw earlier up in the chat, the product suite 4 * 4 Remastered is just draft booster. So there are no collector boosters, no set boosters, just draft boosters for Time Spiral Remastered.</v>
+
+00:48:25.700 --> 00:48:30.180
+<v Gavin Verhey>Yeah, you can buy the three pack I think, but that's it, right? The three right, right.</v>
+
+00:48:31.090 --> 00:48:40.380
+<v Steve Sunu>I think Athena, correct me if I'm wrong, I think we've gotten sort of the end of questions that we can answer. There are some that obviously we can't. We would love to be able to, but we can't. So we're not going to answer them.</v>
+
+00:48:41.770 --> 00:48:42.250
+<v Steve Sunu>Let's see,</v>
+
+00:48:43.750 --> 00:48:48.220
+<v Steve Sunu>I think that's about it. I think we covered most of the major topics that are here.</v>
+
+00:48:49.650 --> 00:49:19.960
+<v Steve Sunu>That's gonna do it for us this week, I think. I thank you all so much for joining us. I wanted to extend a special thank you to Gavin for being here not just today, but last week as well. So thanks for the two week stint as a guest. Athena, thank you for stepping in as co-host today. We're definitely going to have you back. You'll see more of Athena in the coming weeks coming up. Coming up the next couple of shows next week, we are going to be taking a break talking about Tabletop Magic. We're going to have a special show for the Story and Orthos fans out there.</v>
+
+00:49:20.040 --> 00:49:51.150
+<v Steve Sunu>We're going to be having some special guests from the Boom Studios editorial team and they are the ones that are responsible for the new Magic the Gathering comic book that will be coming out in April. So we're going to get the writer and the editor on the book in the studio to talk a little bit more about that project and what you might be able to expect and see from some characters that you haven't seen in a while in card sets. So there will there will be that for those that are acting that that are asking about Strixhaven information. Stay tuned. It's not yet, but it will be soon. And then on the 18th, Athena will be back</v>
+
+00:49:51.230 --> 00:50:16.890
+<v Steve Sunu>as well as a guest, a friend of the show that we haven't had in some time, Marshall Sutcliffe. And we'll be opening up some Time Spiral Remastered product and building some sealed pools to get into practice for those sealed events. And you know, to practice your booster opening skills for Tabletop Release Day. So please do come back and see us next week and the week after. But until then, thank you again to Gavin, thank you to Athena, and we hope all of you have a lovely rest of your day.</v>
+
+00:50:18.210 --> 00:50:19.230
+<v Athena Froehlich>Bye.</v>
+
+00:50:19.270 --> 00:50:19.810
+<v Gavin Verhey>Thanks everyone.</v>

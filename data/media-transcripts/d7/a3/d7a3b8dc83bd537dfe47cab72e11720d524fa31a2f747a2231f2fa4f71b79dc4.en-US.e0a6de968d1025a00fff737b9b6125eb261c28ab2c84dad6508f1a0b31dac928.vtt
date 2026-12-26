@@ -1,0 +1,1453 @@
+WEBVTT
+
+00:00:03.360 --> 00:00:08.650
+<v Blake Rasmussen>Hello and welcome to Weekly MTG. I'm one of your hosts, Blake Rasmussen.</v>
+
+00:00:08.660 --> 00:00:11.770
+<v Steve Sunu>I'm your other host, Steve Sunu, and we have a special guest we.</v>
+
+00:00:11.780 --> 00:00:18.530
+<v Blake Rasmussen>Have 4 special guests today, 44462 thirds whatever of the Commander Advisory Group</v>
+
+00:00:19.200 --> 00:00:31.350
+<v Blake Rasmussen>Ron Foster just happens to live right here in Seattle. So the Commander Advisory Group, which many of you may not know, is a group that does what Ron.</v>
+
+00:00:31.540 --> 00:00:50.810
+<v Ron Foster>Well, it was formed a few months ago. Toward the end of last year, Sheldon Menery, who many people know is the godfather of commander, sent out invites to people that he thought could represent various aspects of the commander community, saying we want to broaden the voices. We want to get a little more diversity</v>
+
+00:00:52.190 --> 00:01:20.400
+<v Ron Foster>it invoicing and a more official capacity. The Rules Committee to shape the format going forward to figure out what people are really interested in, what they're really doing and make the format better for everyone was the idea. So he tapped some people from the judge community, he tapped some people from the larger Magic community, some people that represent the competitive Commander community, some famous names. And</v>
+
+00:01:20.950 --> 00:01:30.310
+<v Ron Foster>yeah, we've had a couple meetings since then, and we're working on all sorts of things to try to make the popular format even better.</v>
+
+00:01:30.530 --> 00:01:36.210
+<v Blake Rasmussen>OK, well, let's bring on three additional members of the CAG,</v>
+
+00:01:36.890 --> 00:01:39.790
+<v Blake Rasmussen>the keg. So we have</v>
+
+00:01:41.250 --> 00:01:47.110
+<v Blake Rasmussen>introduce yourself, guys. I'm not going to say all your names. We'll start top go around, achieve them, you start.</v>
+
+00:01:48.810 --> 00:01:57.330
+<v Shivam Bhatt>Hi, I'm Shivam Bhatt. I'm a co-host of the Commanderin' podcast and I'm a CAG member too. Hi everybody. It's nice to see you guys.</v>
+
+00:01:58.890 --> 00:01:59.990
+<v Blake Rasmussen>Charlotte, who are you?</v>
+
+00:02:00.890 --> 00:02:09.820
+<v Charlotte Sable>I am Charlotte. I'm a Level 3 Magic judge, also CAG member of course. I run the question and answer blog at magicjudge.tumblr.com</v>
+
+00:02:10.460 --> 00:02:12.130
+<v Charlotte Sable>and yeah, that's.</v>
+
+00:02:12.180 --> 00:02:15.230
+<v Blake Rasmussen>My jam, all right. And Stybs.</v>
+
+00:02:16.870 --> 00:02:28.260
+<v Adam Styborski>Hi, I'm Adam Styborski, better known as Stybs. I think now I as a member of the CAG I get to be I guess the old guy. I don't know, I picked up another commander as</v>
+
+00:02:29.780 --> 00:02:39.660
+<v Adam Styborski>when we called it something else, you know, almost 10 years ago. And I've had the the the privilege to play in a lot of places against a lot of different people and really enjoy a lot about the format.</v>
+
+00:02:39.940 --> 00:02:44.170
+<v Blake Rasmussen>OK, Ron, you gave us an introduction to the CAG, but who are you?</v>
+
+00:02:47.070 --> 00:03:05.420
+<v Ron Foster>I've worn many hats over the years. I was once a Level 3 judge. Like Charlotte, I worked out of Japan for a long time, where I lived for a total of 15 years. Whether accurately or not, I'm credited with introducing the format to Japan and making it popular with players there.</v>
+
+00:03:06.580 --> 00:03:13.200
+<v Ron Foster>They worked for Wizards for a period of time helping out in the Organized Play department Premier Events.</v>
+
+00:03:14.730 --> 00:03:31.450
+<v Ron Foster>So I've been playing Magic since we were opening dual lands and boosters, and I've been playing Commander much like Stybs since it was called something else. I think I first played it at a pro tour in like 2002 or 2003</v>
+
+00:03:32.540 --> 00:03:33.400
+<v Ron Foster>and.</v>
+
+00:03:35.550 --> 00:03:37.300
+<v Blake Rasmussen>You should. Oh my God.</v>
+
+00:03:37.310 --> 00:03:38.880
+<v Ron Foster>Yeah, so.</v>
+
+00:03:40.490 --> 00:03:45.160
+<v Blake Rasmussen>Charlotte, this is this isn't the full committee. Who's Who else are we missing today?</v>
+
+00:03:45.910 --> 00:03:51.760
+<v Charlotte Sable>We are currently missing Rachel, Agnes and Josh Lee Kwai.</v>
+
+00:03:51.810 --> 00:03:55.050
+<v Blake Rasmussen>Yes, they just had a conflict and couldn't make it.</v>
+
+00:03:55.060 --> 00:04:00.720
+<v Charlotte Sable>Today, yeah, they're very busy, very important people and I'm sure they'd love to be here. They could.</v>
+
+00:04:01.490 --> 00:04:02.960
+<v Steve Sunu>I mean, everybody here is really busy.</v>
+
+00:04:02.970 --> 00:04:04.880
+<v Blake Rasmussen>We're all really busy and really important.</v>
+
+00:04:04.890 --> 00:04:05.940
+<v Steve Sunu>We made Josh and.</v>
+
+00:04:05.950 --> 00:04:08.740
+<v Charlotte Sable>Rachel and Little. Less busy I guess.</v>
+
+00:04:09.870 --> 00:04:11.850
+<v Shivam Bhatt>This is the middle of the work week so.</v>
+
+00:04:11.860 --> 00:04:13.050
+<v Blake Rasmussen>Not for Charlotte, it's not.</v>
+
+00:04:14.650 --> 00:04:15.060
+<v Charlotte Sable>Yeah.</v>
+
+00:04:15.110 --> 00:04:17.200
+<v Blake Rasmussen>It's like the middle of the night where you are.</v>
+
+00:04:17.590 --> 00:04:19.290
+<v Charlotte Sable>Yeah, yeah. Time zones.</v>
+
+00:04:19.300 --> 00:04:45.140
+<v Blake Rasmussen>Yes. So what we're actually here to talk about today is not time zones. We're gonna talk about a bunch of hot button or less hot button issues in Commander so that you can get a sense of what the Commander Advisory Group thinks and what they're advising the Rules Committee on. And feel free to put questions for the group in chat and we'll ask them of the group and we'll kind of take their temperature on a number of things.</v>
+
+00:04:45.700 --> 00:04:50.970
+<v Blake Rasmussen>But why don't we? Let's get a sense of what you guys are as players. Tell us about the first.</v>
+
+00:04:50.980 --> 00:04:53.030
+<v Shivam Bhatt>We're here to talk about the modern meta game, though.</v>
+
+00:04:53.080 --> 00:04:56.570
+<v Blake Rasmussen>Ohh God, sorry sorry, that's how I lured you here.</v>
+
+00:04:56.580 --> 00:04:57.210
+<v Charlotte Sable>You get the.</v>
+
+00:04:57.280 --> 00:04:59.500
+<v Steve Sunu>Man, shoot, we gotta.</v>
+
+00:04:59.510 --> 00:04:59.860
+<v Shivam Bhatt>Send out.</v>
+
+00:05:00.460 --> 00:05:01.010
+<v Steve Sunu>Send out this one.</v>
+
+00:05:01.020 --> 00:05:06.990
+<v Blake Rasmussen>Out earlier. Seriously, just for that Chevy, why don't you start telling us the first commander deck you ever built?</v>
+
+00:05:08.290 --> 00:05:38.500
+<v Shivam Bhatt>So the first deck I ever built was when I came back to Magic in 2011, right around when Innistrad came back. Tim Willoughby wrote on the mothership an article about Grim Grid and how to use Grim Grin in commander. And I was like, what's a Grim grin? What's a commander? And I looked at it and I'm like a format where I can play all of my cards from my childhood sold. And so I built this gigantic monolithic Grim Grin deck. It just spews out zombies by the pound. It's amazing. It's still one of my just favorite</v>
+
+00:05:38.570 --> 00:05:42.420
+<v Shivam Bhatt>like mid range I can play against any level of player deck.</v>
+
+00:05:42.620 --> 00:05:44.040
+<v Blake Rasmussen>You still have that one put together.</v>
+
+00:05:44.880 --> 00:05:56.730
+<v Shivam Bhatt>Ohh yeah OK I upgraded periodically whenever like you know, new Lilianas and new zombies come out, but it still is just the same sleeve, same beaters as basically Tim shell from like 10.</v>
+
+00:05:56.740 --> 00:05:58.510
+<v Charlotte Sable>Years he sleeve your deck.</v>
+
+00:06:00.220 --> 00:06:01.880
+<v Shivam Bhatt>He says that you know,</v>
+
+00:06:04.010 --> 00:06:07.320
+<v Shivam Bhatt>I make sure the the Tron lands are on the side. OK,</v>
+
+00:06:08.580 --> 00:06:09.430
+<v Shivam Bhatt>I shouldn't say that.</v>
+
+00:06:09.700 --> 00:06:12.100
+<v Blake Rasmussen>Yeah, you're fine. Steps. What was your first stick?</v>
+
+00:06:13.370 --> 00:06:42.040
+<v Adam Styborski>The very first deck I ever put together was Crushed the Blood Braided, So the June 6 mana commander that you could play and then take like two more turns to set up before you did something with it. You know, back in the day when you could get away with that in the format. So it was a lot of fun to play like active treason and threaten effects and take your big thing and then hit you over the head with it and then make Crush really big and hit you with that too, because commander damage is always there. So it was a lot of fun just to kind of go big and have fun with that.</v>
+
+00:06:42.470 --> 00:06:42.960
+<v Blake Rasmussen>OK,</v>
+
+00:06:43.360 --> 00:06:44.680
+<v Blake Rasmussen>Charlotte, what was your first deck?</v>
+
+00:06:45.910 --> 00:07:13.490
+<v Charlotte Sable>So I became a judge in 2009, and as I got into judging and met more judges and got exposed to the wider community, I heard about this thing called Elder Dragon Highlander, which was played by a lot of judges. So it's like, oh, I should probably do that if I want to be able to hang out with judges after events and not just keep borrowing decks. So sometime in 2010, I don't remember the exact date, I decided to put together my first deck, which was Earl the Miss Stalker, which was just your standard</v>
+
+00:07:14.480 --> 00:07:20.810
+<v Charlotte Sable>Naya Enchantress Voltron, you know, load up, load up Earl and one shot people or</v>
+
+00:07:21.450 --> 00:07:23.920
+<v Charlotte Sable>whatever, you know, fairly bog standard.</v>
+
+00:07:25.070 --> 00:07:35.270
+<v Charlotte Sable>Not a deck I have anymore. Sadly. The deck evolved over time, got a little stale, ended up taking the red out and making it acronym deck. But you know, I haven't had it in a few years now, so.</v>
+
+00:07:36.240 --> 00:07:36.780
+<v Blake Rasmussen>Alright.</v>
+
+00:07:37.220 --> 00:07:42.850
+<v Ron Foster>I think I remember playing against that when I met Charlotte, it was it Grand Prix Montreal, one of the.</v>
+
+00:07:42.860 --> 00:07:51.930
+<v Charlotte Sable>Montreal, yeah, I would have had it. Montreal there. Yeah. Yeah. I retired at about four years ago and finally took the Revenants apart like a few months ago when I was</v>
+
+00:07:53.170 --> 00:07:56.440
+<v Charlotte Sable>finally like, look, I'm not rebuilding this deck ever. So yeah.</v>
+
+00:07:57.700 --> 00:07:58.710
+<v Shivam Bhatt>There's a lot of fun.</v>
+
+00:07:58.880 --> 00:08:01.870
+<v Charlotte Sable>Yeah, Gorilla is a lot of fun, but he's a little one now, so.</v>
+
+00:08:01.940 --> 00:08:11.220
+<v Ron Foster>Yes, kind of A1 trick pony. My first deck was a horrible pile of things. The commander was Boris Devilboon.</v>
+
+00:08:13.250 --> 00:08:14.760
+<v Charlotte Sable>Minor demon tokens.</v>
+
+00:08:14.870 --> 00:08:15.660
+<v Ron Foster>Yes.</v>
+
+00:08:17.130 --> 00:08:19.340
+<v Ron Foster>And because</v>
+
+00:08:20.800 --> 00:08:30.990
+<v Ron Foster>really mentioned and we've been alluding to the format used to be called Elder Dragon Highlander back when it was just a community fun sort of thing. And there was a bit of,</v>
+
+00:08:31.820 --> 00:08:55.950
+<v Ron Foster>you know, cred to be had if you used actual legends cards from that expansion because that's where the Elder Dragons were originally from. So I thought a token maker in red and black was a little different. It looked fun and I went all on theme. It was filled with Oni. So there were all of these demons in it. And then there were token, additional token makers, like for the thrills and</v>
+
+00:08:56.940 --> 00:09:04.290
+<v Ron Foster>kobolds and goblins and feeding things to the demons. And</v>
+
+00:09:05.030 --> 00:09:15.600
+<v Ron Foster>you know, ideally it was Erecto Steck that punished opponents with direct damage and big creatures and flying trampoline things. And it all looked good on paper.</v>
+
+00:09:16.940 --> 00:09:18.930
+<v Ron Foster>It just never really kind of</v>
+
+00:09:20.210 --> 00:09:29.120
+<v Ron Foster>came together the way I wanted to, but it was a lot of fun to play because it was one of those days where people be like, what? What is that? I've never seen this guard before. What does this even do? Minor.</v>
+
+00:09:29.130 --> 00:09:31.400
+<v Blake Rasmussen>Demarius playing commander against you a lot.</v>
+
+00:09:34.330 --> 00:09:58.570
+<v Blake Rasmussen>You guys are all nicer than me. My first stack was a Rubinia deck that had no designs on playing its commander. And this is back when a bunch of the cards in the deck were not banned so I had the fast the fast bond Crucible Zuran orb classic plays. Yep, definitely played Armageddon with that. I had Revilla ark body double.</v>
+
+00:09:58.720 --> 00:09:59.670
+<v Shivam Bhatt>You're a terrible.</v>
+
+00:09:59.680 --> 00:10:03.210
+<v Blake Rasmussen>Person, entity and a gift on given got all these things is basically</v>
+
+00:10:03.290 --> 00:10:07.840
+<v Blake Rasmussen>spant combos and it was amazing and then they banned pieces of the deck.</v>
+
+00:10:07.850 --> 00:10:09.480
+<v Shivam Bhatt>Bit by bit banned combos.</v>
+
+00:10:09.650 --> 00:10:13.420
+<v Steve Sunu>Yeah, yeah, that's his middle name. Blake Band.</v>
+
+00:10:13.430 --> 00:10:14.240
+<v Blake Rasmussen>Copy what I do.</v>
+
+00:10:14.670 --> 00:10:17.820
+<v Ron Foster>It might be better to just cut to the chase and band Blake, but.</v>
+
+00:10:17.870 --> 00:10:21.080
+<v Adam Styborski>Some have tried, I tried. I tried so many.</v>
+
+00:10:21.090 --> 00:10:21.690
+<v Blake Rasmussen>Times.</v>
+
+00:10:21.700 --> 00:10:23.880
+<v Charlotte Sable>Well, we have 4 CAG members here. We could take a.</v>
+
+00:10:23.890 --> 00:10:24.350
+<v Steve Sunu>Vote.</v>
+
+00:10:26.060 --> 00:10:30.160
+<v Blake Rasmussen>We have corruption. Advise the Rules Committee to decide to.</v>
+
+00:10:30.170 --> 00:10:37.130
+<v Steve Sunu>Ban In fairness, we do have a threat assessment chart when we play with Blake. Blake is at the top and then everybody else is after Blake. That's all you.</v>
+
+00:10:37.140 --> 00:10:38.780
+<v Charlotte Sable>Have to do Blake playing attack.</v>
+
+00:10:38.790 --> 00:10:56.360
+<v Steve Sunu>Blake Yeah, exactly. My first act was I think I got into the format mostly through preconstructed stuff. So the first one I actually built from scratch was Selvala, Heart of the Wilds, Mono Green Selvala. I love ramping into big creatures. It is very fun for me, but not always so fun for everybody else.</v>
+
+00:10:56.430 --> 00:10:58.650
+<v Steve Sunu>I don't play that deck so much anymore, but it was.</v>
+
+00:10:58.720 --> 00:11:00.030
+<v Shivam Bhatt>Yeah, that card's kind of bananas.</v>
+
+00:11:00.040 --> 00:11:05.410
+<v Steve Sunu>It's pretty ridiculous. I like to refer to it as crazy town Banana pants. I believe that is the technical term.</v>
+
+00:11:05.460 --> 00:11:08.000
+<v Blake Rasmussen>It actually was a really strong deck I'm playing. Yeah,</v>
+
+00:11:09.230 --> 00:11:09.620
+<v Blake Rasmussen>OK.</v>
+
+00:11:09.630 --> 00:11:14.100
+<v Steve Sunu>Which is what got me on the threat assessment list in our playgroup below Blake. Like right below him.</v>
+
+00:11:14.350 --> 00:11:14.720
+<v Shivam Bhatt>So.</v>
+
+00:11:15.190 --> 00:11:34.440
+<v Blake Rasmussen>Yeah, we're going to come back to what decks you're playing now because I kind of want to know how you guys have evolved, but let's open it up to one of these opinion here questions. Favorite cards, new decks were the spark. What does were the spark added to your commander experience right now? Let's start with you.</v>
+
+00:11:35.800 --> 00:12:01.060
+<v Charlotte Sable>Have the Spark has a lot of really cool new options for commander has format without having any cards that are like format warping, which is a really hard trick to pull. But just in general, I think specifically, like a lot of the uncommon planeswalkers add a lot of just good utility options to a lot of decks. And I've found myself slotting a lot of them into decks in place of other things that</v>
+
+00:12:02.190 --> 00:12:03.920
+<v Charlotte Sable>you know, are reasonable,</v>
+
+00:12:06.340 --> 00:12:07.610
+<v Charlotte Sable>but like, you know, they're just,</v>
+
+00:12:08.530 --> 00:12:09.630
+<v Charlotte Sable>some of them just don't.</v>
+
+00:12:10.690 --> 00:12:13.990
+<v Charlotte Sable>Some of them are just very unique effects that are hard to replicate as well. Like</v>
+
+00:12:14.850 --> 00:12:34.260
+<v Charlotte Sable>I've had about what I have the new Kiara and like 2 of my decks, I've put the new Obnoxious in a deck. I have the Wanderer and a deck, and this is just the uncommon ones. Like they're all really, really good. And then there's just a lot of really, really good other Commons and uncommons in the set.</v>
+
+00:12:35.710 --> 00:12:56.770
+<v Charlotte Sable>One card that I think is quietly going to be excellent for the format is Firemind Vessel just as another good colored manner rock. It's four mana enters tapped, tapped for two mana have different colors, which is just really good for two color decks that want to ramp, but maybe have more specific colored mana requirements.</v>
+
+00:12:57.370 --> 00:13:15.820
+<v Charlotte Sable>And so it makes it a better choice than something like Thran Dynamo in those stacks. Like for example, I have that in my Rakdos, the Showstopper deck, because that deck has a lot of heavy black or black red requirements. And so I could run Thran Dynamo, but a lot of times I'm limited on black man and not on total mana. So,</v>
+
+00:13:16.880 --> 00:13:20.410
+<v Charlotte Sable>yeah, so that's what I'm seeing out of the formats out of this set so far.</v>
+
+00:13:20.700 --> 00:13:22.170
+<v Blake Rasmussen>Alright Sibs, what have you picked up?</v>
+
+00:13:25.620 --> 00:13:26.830
+<v Ron Foster>Nope. Ohh.</v>
+
+00:13:26.840 --> 00:13:28.920
+<v Blake Rasmussen>Ohh no, it's your mutant here. Mutant here.</v>
+
+00:13:28.930 --> 00:13:30.120
+<v Adam Styborski>Stand. Ohh no, I'm good now.</v>
+
+00:13:30.130 --> 00:13:31.190
+<v Steve Sunu>OK, we did, We hear.</v>
+
+00:13:31.200 --> 00:13:31.730
+<v Charlotte Sable>You now ohh he.</v>
+
+00:13:31.740 --> 00:13:36.400
+<v Steve Sunu>Was he was making this out? He was probably just mouthing words to see if we were paying attention. That's probably.</v>
+
+00:13:36.410 --> 00:13:38.080
+<v Blake Rasmussen>What it was? OK, go ahead steps.</v>
+
+00:13:38.410 --> 00:13:55.720
+<v Adam Styborski>No, there's two cards. The 1st is spark double. I really like clone effects because if you're worried your decks a little too strong or you're bring your decks not strong enough, just copy the stuff that somebody else made. Like if you're playing somebody who likes to do dumb things with planeswalkers, you know, bag, maybe I do that too. The other is</v>
+
+00:13:57.080 --> 00:14:07.990
+<v Adam Styborski>is Casualties of War, I think it's called? Yeah, I'm trying to remember the exact name, but I always really liked the idea of decimate. It's an old format, obviously. Sorcery. Destroy four things.</v>
+
+00:14:08.750 --> 00:14:19.590
+<v Adam Styborski>This just gets 5, and you don't need all five of them. So it's just one of those cards that just slotted right into my favorite freaky deck and I get to get the dunk on a bunch of really annoying things.</v>
+
+00:14:20.270 --> 00:14:20.750
+<v Blake Rasmussen>Sure.</v>
+
+00:14:22.020 --> 00:14:24.760
+<v Blake Rasmussen>Alright. And then, Ron, how about you?</v>
+
+00:14:26.260 --> 00:14:35.400
+<v Ron Foster>I would definitely echo Charlotte. The commanders, especially with the static abilities really add a lot walkers. Yep, yes.</v>
+
+00:14:35.410 --> 00:14:39.020
+<v Steve Sunu>Walker Right. We'll get to that. Yeah, we'll get. Yeah, Not there yet.</v>
+
+00:14:40.430 --> 00:15:06.000
+<v Ron Foster>But uh, but also echoing about the manner thing I've been, I find myself wanting to put what's called mana geode in just about every deck because that's a nice little. It's a man of rock that also lets you scry. And most commander games, at least the ones I play, you're not doing much until turn 6 or 7 anyway. So that's a nice little ramp up effect that also lets you help set up a draw which is always good.</v>
+
+00:15:07.900 --> 00:15:16.170
+<v Ron Foster>I'm also really liking the additional answers because it is a planeswalker heavy set. The additional ways to deal with planeswalkers, things like</v>
+
+00:15:17.840 --> 00:15:31.240
+<v Ron Foster>I'm trying to remember the two men of black spell, that elder spell that kills them. But there's also the sorcery that has the picture of Liliana burning on it where you can root 5 counters from anything. Price of betrayal.</v>
+
+00:15:31.250 --> 00:15:31.390
+<v Steve Sunu>I.</v>
+
+00:15:31.400 --> 00:15:39.970
+<v Ron Foster>Believe is, yeah, I'm actually not up on all of the names yet. Remember what they do, that's an art. But yeah, so things like that</v>
+
+00:15:40.740 --> 00:15:41.080
+<v Ron Foster>help</v>
+
+00:15:42.160 --> 00:15:57.210
+<v Ron Foster>deal with planes, walkers or make your own stronger, which is an area that hasn't really been explored too much yet. So I'm thinking that's where we'll see a lot of impact from this set on the format. Not to mention just all the people going crazy with</v>
+
+00:15:58.400 --> 00:16:02.990
+<v Ron Foster>Super Friends decks with all of their new toys and people like Steven with Grim Grim all the zombie love.</v>
+
+00:16:04.200 --> 00:16:05.490
+<v Blake Rasmussen>Yeah, she what have you added?</v>
+
+00:16:06.470 --> 00:16:31.540
+<v Shivam Bhatt>Well, for one thing, all of those amasses Lords are just amazing in a zombie tokens deck because when all of your zombies are menace flying life link ohh, just demons. It's pretty great. But the thing for me that has been like the number one seller for this this set for me, which my podcast has been calling Commander Masters 2019 is landfall proliferate, whatever that elf.</v>
+
+00:16:31.550 --> 00:16:32.520
+<v Steve Sunu>Illusion, say.</v>
+
+00:16:32.530 --> 00:16:33.940
+<v Blake Rasmussen>Yeah, Yep.</v>
+
+00:16:33.990 --> 00:16:36.000
+<v Shivam Bhatt>That thing is bananas</v>
+
+00:16:36.430 --> 00:16:40.910
+<v Shivam Bhatt>is stupid. I don't know how that got printed. It is ridiculous,</v>
+
+00:16:41.630 --> 00:17:01.270
+<v Shivam Bhatt>like in a deck like mine, like my Titania deck which has a ton of lands coming out, you just can spam out like 4 or 5 lands and hey, I'm not getting plus 5 + 5 to all of my stuff. You know, in this Selesnya deck that I built with Cathars Crusade and you've got like, drop a land, everything goes.</v>
+
+00:17:02.390 --> 00:17:20.060
+<v Shivam Bhatt>Yeah, it's all of the proliferate stuff in this set is so, so good. Just putting on a colorless land with Karn's Bastion or whatever Insane. That card is gonna show up in like 1,000,000 commander decks. Yeah. And what does that? The black green spell that lets you destroy one of everything.</v>
+
+00:17:20.130 --> 00:17:21.440
+<v Blake Rasmussen>That's casualties of war.</v>
+
+00:17:22.190 --> 00:17:27.240
+<v Shivam Bhatt>That card went straight into my Apotre deck along with the Nebraska. It's sick. It is sick.</v>
+
+00:17:27.250 --> 00:17:30.500
+<v Charlotte Sable>It's hard to think of a black green deck that doesn't want that card honestly.</v>
+
+00:17:30.550 --> 00:17:32.440
+<v Shivam Bhatt>Yeah, yeah. From now until the end of,</v>
+
+00:17:32.600 --> 00:17:33.400
+<v Shivam Bhatt>that's a stable.</v>
+
+00:17:34.190 --> 00:17:35.820
+<v Adam Styborski>Correct. I had one more card quick.</v>
+
+00:17:35.830 --> 00:17:37.200
+<v Blake Rasmussen>Absolutely not Stybs.</v>
+
+00:17:37.390 --> 00:17:42.590
+<v Steve Sunu>I I'm gonna overrule quick and say yes I get my 1 overrule a week. I'm gonna overrule him on this.</v>
+
+00:17:44.140 --> 00:17:53.360
+<v Adam Styborski>So the the when I saw it previewed, I I definitely called it the stimulus card ever death route. So it's rampant growth and kill a creature as an instant.</v>
+
+00:17:54.030 --> 00:17:58.410
+<v Adam Styborski>It's all I wanna do on turn 4, Turn 5, turn 6IN commander. It's great.</v>
+
+00:18:00.490 --> 00:18:00.900
+<v Blake Rasmussen>OK.</v>
+
+00:18:00.910 --> 00:18:02.820
+<v Shivam Bhatt>You have my hypothetic. So dumb.</v>
+
+00:18:04.960 --> 00:18:15.510
+<v Blake Rasmussen>Since we've broached the topic a little bit, let's take everybody's temperature on planeswalkers as commanders. The community has been talking a little bit about this lately, especially with War of the Spark.</v>
+
+00:18:15.520 --> 00:18:16.250
+<v Steve Sunu>Hot Topics.</v>
+
+00:18:16.260 --> 00:18:22.540
+<v Blake Rasmussen>New ones hot topics we know how Josh Lee Kwai feels about it cuz he's like super against it it.</v>
+
+00:18:22.550 --> 00:18:25.980
+<v Steve Sunu>Was also on, I think the latest episode of the Command Zone. That was something that.</v>
+
+00:18:25.990 --> 00:18:34.850
+<v Blake Rasmussen>We met and the commander versus crew actually just did an episode where they only used planes walkers from the new set, which is pretty interesting,</v>
+
+00:18:34.960 --> 00:18:36.600
+<v Blake Rasmussen>but what do you guys all think?</v>
+
+00:18:38.390 --> 00:18:39.800
+<v Ron Foster>Who wants to jump into the pool first?</v>
+
+00:18:39.810 --> 00:18:40.600
+<v Blake Rasmussen>Yeah, I'm just.</v>
+
+00:18:40.610 --> 00:19:08.700
+<v Shivam Bhatt>Opening this one. So OK, so here's the thing, right when we started talking about planeswalkers, commanders, that was that weekend where like all the first batch preview for World Spark could be coming out and I was getting messaged from left and right. Everybody's like, Oh my God, you gotta legalize plays records. I'm like, First off, we don't get to legalize nothing, so don't worry about that. But more importantly, I was like, I'm personally not for it because for me, commanders about having your legendary creatures do the thing,</v>
+
+00:19:08.820 --> 00:19:38.720
+<v Shivam Bhatt>I am the planeswalker ruling the ship, not Jace or whoever is actually the commander of my thing. But I actually gave it a try. I sat, I tried it out, I talked to like hundreds of people on all sorts of different websites, on Reddit, on twitters. I did the research to actually see, is this what the community wants and is this actually a good idea? And the general summation that I took away from this is as of orthos, this is amazing. I would love to have a Kiara led sea monsters</v>
+
+00:19:38.820 --> 00:19:42.320
+<v Shivam Bhatt>like I think that would be incredible or dragon like Tarkin deck, right? But</v>
+
+00:19:43.090 --> 00:20:14.020
+<v Shivam Bhatt>as a player, it's not great to have a repeatable playing Walker. They can come out every turn ultimate and leave with like things like doubling season or what have you, or with, you know, chain veils and all these other strong abilities. And these playing walkers are meant to be like come do your thing and leave because they're stupidly good, right? They're incredibly powerful and unbalancing and be able to just cast it every turn, bring it out. It acts as the First off, it's a damage absorber. It's a sponge that I have to handle that and that means I can't handle you and in doing so.</v>
+
+00:20:14.120 --> 00:20:22.480
+<v Shivam Bhatt>You end up with this just big beefy like it's like adding another 1015 life to the players total and giving them like</v>
+
+00:20:23.280 --> 00:20:27.290
+<v Shivam Bhatt>I don't know, I've I played against a game where somebody had three to fairy emblems.</v>
+
+00:20:28.030 --> 00:20:29.220
+<v Shivam Bhatt>OK, 3.</v>
+
+00:20:29.230 --> 00:20:32.330
+<v Steve Sunu>Teferi, I'm sorry I had a mini stroke. How many emblems was it?</v>
+
+00:20:32.750 --> 00:20:38.740
+<v Shivam Bhatt>That is the most disgusting way to play Magic, right? And frankly, that's just like, that's not what I.</v>
+
+00:20:38.750 --> 00:20:40.980
+<v Blake Rasmussen>Want I didn't invest W way to play magic?</v>
+
+00:20:41.650 --> 00:20:47.470
+<v Steve Sunu>It's the it's the Blake playing play mechanical. I heard. I heard Blake. Blake way is what I heard the Blake way to play Magic.</v>
+
+00:20:47.530 --> 00:20:50.250
+<v Blake Rasmussen>Yeah, so she I'm gonna put you down as undecided.</v>
+
+00:20:51.790 --> 00:20:56.230
+<v Ron Foster>I I I'm the one that had the the slip of the tongue a moment ago, but I</v>
+
+00:20:57.270 --> 00:21:23.150
+<v Ron Foster>I I generally agree with Shivam The. I think because mostly they haven't been play tested as a commander the repeatability is of a big concern. Which is why some of the uncommon ones for more of the spark might actually be OK because all they do is tick down and their effects, while good, are not necessarily broken in the format. They're just letting you do something you could otherwise do once or twice, like kill a creature, or except for.</v>
+
+00:21:23.670 --> 00:21:24.120
+<v Blake Rasmussen>Except.</v>
+
+00:21:24.130 --> 00:21:25.660
+<v Ron Foster>For except for Narset,</v>
+
+00:21:27.150 --> 00:21:45.820
+<v Ron Foster>but any commander that ramps up for an ability which lets you have play cards for free or all of your cards have free buyback or stuff like that. Like the format wasn't tested to handle that. Those cards weren't tested in that way, and I think that</v>
+
+00:21:46.510 --> 00:21:58.020
+<v Ron Foster>disqualifies a lot of the existing ones. I'm only OK with commanders. Planeswalkers as commanders were to actually says. This may be your commander because it's been specifically tested for the format the.</v>
+
+00:21:58.030 --> 00:22:00.240
+<v Steve Sunu>First static ability on commander in fact.</v>
+
+00:22:00.250 --> 00:22:05.120
+<v Ron Foster>True indeed. In fact, does it a static ability or rules text ability?</v>
+
+00:22:07.850 --> 00:22:22.560
+<v Charlotte Sable>I'm I'm against it as well. I haven't done any of the play testing like Shivam did, but I just in from a game play stance and just from a game flow stance. I'm against it because as she said it,</v>
+
+00:22:23.550 --> 00:22:37.290
+<v Charlotte Sable>you're having to deal with the planes Walker and not the player, and also you have this planeswalker instead of a creature that can attack and block and so you're just putting less damage out there and requiring more damage to deal with yourself.</v>
+
+00:22:38.130 --> 00:22:39.880
+<v Charlotte Sable>So it slows the game down a lot.</v>
+
+00:22:40.600 --> 00:22:42.140
+<v Charlotte Sable>And I mean, as a judge, I look,</v>
+
+00:22:43.050 --> 00:22:55.110
+<v Charlotte Sable>I mean, I know commanders into tournament format, but as a judge I look at things with that sort of slant. And so for similar reasons like we've the reasons we've banned Sensei's divining top in a lot of formats like Modern and</v>
+
+00:22:56.740 --> 00:22:59.830
+<v Charlotte Sable>extended and other formats throughout time,</v>
+
+00:23:01.080 --> 00:23:14.760
+<v Charlotte Sable>you know, that's been almost purely for gameplay length reasons and having command, having planeswalkers as commanders would add those issues to commander where games can already take too long. So</v>
+
+00:23:15.700 --> 00:23:17.870
+<v Charlotte Sable>I think it's just not a good idea in general.</v>
+
+00:23:19.810 --> 00:23:22.450
+<v Blake Rasmussen>Stybs. That said, I'm sorry, go ahead.</v>
+
+00:23:23.660 --> 00:23:41.510
+<v Shivam Bhatt>Well, I was gonna say like things like Oathbreaker, things like Brawl where you can play as commanders. The reason, the reason that they work much better is because your life total is so much lower, because your base life total is lower. Your planeswalkers can act as an absorber, but it's also not going to significantly lengthen the game.</v>
+
+00:23:41.680 --> 00:23:42.350
+<v Ron Foster>Exactly.</v>
+
+00:23:43.030 --> 00:24:02.280
+<v Shivam Bhatt>I think that there's room for, I mean there's possibility, but there's just so little removal and so little ways to handle playing Walker right now. Like when you sit down against a super friends deck, you know that you're basically done like there's nothing you can do in like all of my decks are mono fare and they just end up dying and I don't want to sit against four super friends decks. That's</v>
+
+00:24:03.360 --> 00:24:05.040
+<v Shivam Bhatt>that doesn't sound fun to me, no.</v>
+
+00:24:05.780 --> 00:24:06.460
+<v Steve Sunu>Stairs.</v>
+
+00:24:07.270 --> 00:24:08.420
+<v Steve Sunu>Don't forget to unmute.</v>
+
+00:24:09.400 --> 00:24:12.630
+<v Adam Styborski>Alright, you're good. Why would I? Why would I ever forget to do?</v>
+
+00:24:12.640 --> 00:24:14.190
+<v Steve Sunu>That does that.</v>
+
+00:24:14.880 --> 00:24:39.660
+<v Adam Styborski>The thing about Commander, I think one of the big things that it has for a charm is that it points you in a good game play direction. We, we've seen kind, if you look over the history magic, it's no secret that creatures have gotten better and better over the years and they become a more important part of not just limited but competitive play. Kind of broadly speaking, creatures are better than they were 20 years ago. That's part of the game. I think Commander, you know, points you in that direction. If you're choosing</v>
+
+00:24:39.730 --> 00:24:50.950
+<v Adam Styborski>legendary creature and you're thinking about playing a creature, you're gonna think about other things that do with that creature. You're gonna think maybe attacking the creatures a good idea or activating the creatures a good idea. Doing something creature based,</v>
+
+00:24:51.840 --> 00:25:12.280
+<v Adam Styborski>I think is a lot more fun, you know, for for magic and then just games in general. And that's not coming from watching Blake beat me down with three planes walkers in the commander game once. But more, you know, we, we know the creatures are a lot of fun and are exciting and there's a lot more of them than planes walkers. I think Commander is successful because it started with creatures.</v>
+
+00:25:13.240 --> 00:25:13.850
+<v Steve Sunu>Fair enough.</v>
+
+00:25:13.860 --> 00:25:23.710
+<v Shivam Bhatt>Totally. And Can you imagine a buy a box deseret with affinity for artifacts for your creatures and planeswalkers as your commander? How obscene is that card?</v>
+
+00:25:24.370 --> 00:25:26.160
+<v Steve Sunu>You just went to plays happy. I don't know.</v>
+
+00:25:26.650 --> 00:25:33.510
+<v Charlotte Sable>I in the command zone. I don't wanna see Teferi, Hero of Dominaria in the command zone.</v>
+
+00:25:33.520 --> 00:25:34.570
+<v Ron Foster>I don't wanna tell you.</v>
+
+00:25:36.050 --> 00:26:06.320
+<v Blake Rasmussen>Tamio is more of an issue. So my thing is that unless the commander is green and I'm looking at uling season, there is far less room to abuse commanders. Every game that I've ever played where planes walkers have come out, they get attacked immediately and you can't be the person who's like leaning on your commander because it's just dead. Everybody fears them, everybody just kills them. Now certainly there could be some broken ones, but dude, there's some broken commanders as it is.</v>
+
+00:26:07.230 --> 00:26:12.090
+<v Shivam Bhatt>Yeah, but the answer to There are broken commanders is not. Hey, let's also add broken planeswalkers.</v>
+
+00:26:12.100 --> 00:26:13.160
+<v Blake Rasmussen>Yeah, sure. Why now?</v>
+
+00:26:14.650 --> 00:26:20.590
+<v Shivam Bhatt>Like we should be handling the broken commanders. Like I'm looking at you attractive, but like</v>
+
+00:26:23.560 --> 00:26:53.690
+<v Shivam Bhatt>I'm not making I'm not making any friends here. I understand that. And just be fair. There are a lot of legitimate reasons that people want to have played lockers commanders. And I think it's a bad idea to discount how important the orthos element is, especially in a format of commander where we are so deeply attached to the theming of our decks, the story that our deck is telling, the characters that we're using. And I think, for instance, having your favorite character, like if I had my motto Gideon deck, that would be amazing. I would love to do that,</v>
+
+00:26:54.040 --> 00:26:57.850
+<v Shivam Bhatt>but I just don't think that this is the right format for.</v>
+
+00:26:57.860 --> 00:26:58.630
+<v Ron Foster>It but the beat.</v>
+
+00:26:58.640 --> 00:27:09.350
+<v Shivam Bhatt>Right. I think the kind of things you need to change, the kind of card you need to ban, to make commanders for, to make plays talkers acceptable as commanders, would probably not be good for commander.</v>
+
+00:27:10.010 --> 00:27:40.490
+<v Ron Foster>But the beauty of the format is though being a social format, a more casual format is if you and some of your friends do want to build that planeswalker as commander deck, if you all agree to it, you could. And if everyone is packing them as their commander, then you know what to expect. And you can also prepare for it by having lots of anti planeswalker cards in your deck. Although as I pointed out to Shivam in one of our chats, last time I checked there are approximately actually not approximately there</v>
+
+00:27:40.560 --> 00:27:49.780
+<v Ron Foster>for at least 9325 ways to deal with the planes Walker in the game of magic because that's how many creatures there are with the power above 0 that do not have defender but</v>
+
+00:27:52.120 --> 00:27:56.770
+<v Ron Foster>there. But yeah, if if you and your play group want to have a</v>
+
+00:27:57.830 --> 00:28:05.040
+<v Ron Foster>planeswalkers as commander night, go for it. If you can, talk to your local game store into like having a table just for that.</v>
+
+00:28:05.890 --> 00:28:09.840
+<v Ron Foster>Knock yourselves out. Have fun with your format the way you want to.</v>
+
+00:28:10.130 --> 00:28:36.050
+<v Blake Rasmussen>So that brings sorry, let me one second, then we'll get back to you. That brings up two questions, one that we got from chat, so I wanna make sure to answer this one. When you're playing a commander game with folks you're not familiar with, how do you broach the idea of Dec and power style with them? It's signed someone who would like to not bring ninjas to Blakes Turbo lands fight, which is fair. Those kind of games,</v>
+
+00:28:36.250 --> 00:28:53.320
+<v Blake Rasmussen>I mean, even when I'm the person with the broken deck, those kind of games aren't fun when someone's trying to attack me with creatures and I'm like Glacial Chasm go. So how do you guys broach that concept with people? If you meet them at a GP and they're just a commander table, how do you broach that topic?</v>
+
+00:28:54.350 --> 00:29:16.360
+<v Charlotte Sable>Literally at my local game store specifically, people are really good about having that conversation. The people that play commander sort of rotate, so it's never quite the same group. In any specific day, there's probably like two dozen people that come in and out. But people have gotten really good about having the conversation of, OK, how strong is your deck?</v>
+
+00:29:17.070 --> 00:29:28.400
+<v Charlotte Sable>Are we competitive? Are we, you know, tuned? Are we casual? Are we a meme? What you know? And people generally sort of will divide up like the last day I was there playing commander,</v>
+
+00:29:29.340 --> 00:29:43.310
+<v Charlotte Sable>there were about a dozen people there. And you know, we basically split off into two sort of casual to mid power tables and one that was not quite CEDH but higher, higher power level EDA.</v>
+
+00:29:44.210 --> 00:29:47.690
+<v Charlotte Sable>And everyone was happy and having a good time and enjoying doing their thing.</v>
+
+00:29:49.390 --> 00:30:20.280
+<v Shivam Bhatt>I mean, at Magic Fest LA, when I was there, when Josh was there, when Rachel was there, all of us, we were sitting there and I would be playing commander. I played dozens of commander games with strangers that weekend because everybody was like, oh, hey, let's sit down and play and whatever. And the first thing I would do is I would pull out my quiver or something and be like, OK guys, what kind of game are we playing? How high of a power level? And yes, I understand that there's the argument to be made that people might be either lying or misrepresenting themselves. Find that's their play experience if they want to do that.</v>
+
+00:30:20.370 --> 00:30:35.730
+<v Shivam Bhatt>But generally speaking, I'm like, OK, is this gonna be a slower Girdley game or are we going for cutthroat combo types of things? And I think one of the things that the commander community needs to do is come up with the vocabulary that we all share that we can all understand when we say, yo, this deck is like</v>
+
+00:30:36.550 --> 00:30:43.120
+<v Shivam Bhatt>combo or like this deck is A7. What does that mean? So that we can all kind of get an idea? And</v>
+
+00:30:43.920 --> 00:30:53.990
+<v Shivam Bhatt>I don't know how easy that is. I think it's probably really hard. And people are very bad judges like ohh, yeah, this next 4, it went on turn 2. Ohh, hmm, Think about that for a second. But.</v>
+
+00:30:54.060 --> 00:30:56.900
+<v Blake Rasmussen>It didn't. The thing is 1, so that's.</v>
+
+00:30:57.060 --> 00:30:57.800
+<v Steve Sunu>Yeah, I.</v>
+
+00:30:57.810 --> 00:30:59.290
+<v Shivam Bhatt>Gave you a chance to put the island out.</v>
+
+00:30:59.300 --> 00:31:00.590
+<v Ron Foster>So everybody got API.</v>
+
+00:31:01.820 --> 00:31:05.010
+<v Charlotte Sable>Isn't a judge foil so it's not a 10 obviously right?</v>
+
+00:31:05.020 --> 00:31:05.390
+<v Blake Rasmussen>There.</v>
+
+00:31:07.110 --> 00:31:07.820
+<v Shivam Bhatt>I think that</v>
+
+00:31:08.790 --> 00:31:10.880
+<v Shivam Bhatt>I think that The thing is the</v>
+
+00:31:11.630 --> 00:31:41.180
+<v Shivam Bhatt>like we always say things like, yeah, you know, amongst your own group, it's OK, do whatever you want to play with playing Walker, do what you gotta do. The rules exist to handle parity between strangers that GPS, right? That's kind of why the commander rules exist, so that if I sit down with the table with somebody from Europe or something and we're playing commander, we have a general idea of at least a baseline of where we're going from. But I think that if you want to narrow it down further, you really just got to sit there and say, alright folks, I've got my like, you know, soldier tokens deck. It kind of slow and girly.</v>
+
+00:31:41.720 --> 00:31:42.770
+<v Shivam Bhatt>It's not very good.</v>
+
+00:31:43.500 --> 00:32:12.970
+<v Shivam Bhatt>How do you think that would be OK to play at the table? Or will I get blown out? Mm-hmm. Because I had a game at Packs Kaladesh where I sat down at a table with my Soldier tokens deck, which is the world's worst deck against a guy who playing Leopold, a guy who has playing Narset Lock with Take all the turns and another person who had some other kind of just insane spike deck. And I'm sitting here like turn 7. I put out 21 ones and they're like you never draw a card again.</v>
+
+00:32:13.400 --> 00:32:14.900
+<v Steve Sunu>Say yes for me, dog.</v>
+
+00:32:14.950 --> 00:32:15.590
+<v Ron Foster>Yep.</v>
+
+00:32:15.730 --> 00:32:23.300
+<v Shivam Bhatt>That feels to me like there was a miscommunication and we're not playing the same game, and my goal is to help people avoid doing that.</v>
+
+00:32:23.910 --> 00:32:36.720
+<v Blake Rasmussen>So now you, you mentioned both Narset and Leopold here and the peanut butter and that Jelly is the new Narset, which you guys kind of brought up earlier. How do you guys feel about new Narset?</v>
+
+00:32:36.990 --> 00:32:38.750
+<v Steve Sunu>You mean Narset, parter of veils?</v>
+
+00:32:38.760 --> 00:32:43.480
+<v Blake Rasmussen>Partner of Veils Steve's been studying the new cards for the MPL weekly</v>
+
+00:32:43.550 --> 00:32:44.050
+<v Blake Rasmussen>show.</v>
+
+00:32:44.060 --> 00:32:46.630
+<v Steve Sunu>Quarter of cards this Saturday.</v>
+
+00:32:46.640 --> 00:32:48.270
+<v Blake Rasmussen>Yeah, this Saturday at noon on Twitch dot.</v>
+
+00:32:48.280 --> 00:32:49.850
+<v Shivam Bhatt>TV Some vales were not meant to be parted.</v>
+
+00:32:49.860 --> 00:32:52.970
+<v Blake Rasmussen>And yeah, how do we feel about NARSET as a group?</v>
+
+00:32:54.290 --> 00:32:55.320
+<v Ron Foster>I'm not a</v>
+
+00:32:56.210 --> 00:33:05.380
+<v Ron Foster>finish your sentence. I'm not. I'm not a fan of cards that don't let people play or let people do what they want to do. So</v>
+
+00:33:06.290 --> 00:33:11.470
+<v Ron Foster>I hate list consists of things like Iona, Vorin, Klex,</v>
+
+00:33:12.970 --> 00:33:24.960
+<v Ron Foster>things like that. That stacks, stacks that shut down the game for everyone but the person playing those cards. Narse Leopold's kind of like that. Narset may be straddling that line.</v>
+
+00:33:26.560 --> 00:33:33.700
+<v Ron Foster>There's there's something to be. I think there's a problem if you're drawing all the cards as well, but</v>
+
+00:33:35.480 --> 00:33:47.460
+<v Ron Foster>lots of decks have cantrips, lots of decks have things that will draw them extra cards. And if you're telling people you can't do this thing that you're deck wants to do, it's cutting into your fun.</v>
+
+00:33:49.180 --> 00:33:53.950
+<v Ron Foster>You know, you, you killed my creatures. You, you, you, you. Waistline my Gaea's Cradle.</v>
+
+00:33:54.720 --> 00:34:06.550
+<v Ron Foster>That's all part of the game. I understand that's going to happen. You should. You should strip mine my gaze Cradle. Because I'm probably going to do obscene things with it. That's what it's there for. I can't complain. But if you're saying like you're never gonna draw a card again,</v>
+
+00:34:08.000 --> 00:34:09.690
+<v Ron Foster>I'm not having fun anymore.</v>
+
+00:34:10.540 --> 00:34:10.880
+<v Blake Rasmussen>Hmm</v>
+
+00:34:11.790 --> 00:34:15.030
+<v Blake Rasmussen>any pro narset people besides me?</v>
+
+00:34:16.180 --> 00:34:22.860
+<v Charlotte Sable>I think she's fine in that she can't be in the command zone, so she's not immediately accessible.</v>
+
+00:34:23.830 --> 00:34:31.930
+<v Charlotte Sable>I mean, then we get to the problem of tutor effects and, you know, ducks that can consistently get her out on turn 3, turn 4.</v>
+
+00:34:33.160 --> 00:34:39.940
+<v Charlotte Sable>But I think she is more of a wait and see sort of thing. And I don't think she's necessarily going to be</v>
+
+00:34:40.810 --> 00:34:44.780
+<v Charlotte Sable>as detrimental to the format as Leopold was.</v>
+
+00:34:44.850 --> 00:34:47.760
+<v Blake Rasmussen>Yeah, yeah, Leopold from another director was a big deal.</v>
+
+00:34:48.530 --> 00:34:56.050
+<v Charlotte Sable>Yeah, from another direction. I hate her from a judging standpoint for judging competitive RL stuff, but that's not the topic today.</v>
+
+00:34:56.660 --> 00:35:00.850
+<v Charlotte Sable>But yes, Boo. Bad, bad design, making lots of RV's and.</v>
+
+00:35:02.390 --> 00:35:30.770
+<v Blake Rasmussen>Yeah, anyway, I built the lead before we get immediately when Leopold came out, I played it exactly once. I cast it on turn 2 and then on turn 3 I just cast something like days on doing or one of the various time twisters and everybody just went, alright we're done. And then I never played the deck again cuz it's not as Ron said, it's not fun if nobody gets to do anything. There's got to be a little counter play</v>
+
+00:35:32.070 --> 00:35:33.290
+<v Blake Rasmussen>as much like.</v>
+
+00:35:33.920 --> 00:36:04.190
+<v Adam Styborski>To kind of jump on that Blake, you know, there are cards that say nobody can do anything and they're kind of unfun, you know, in in their own way for a lot of people. But you know, Narset and Belkin Ori and a bunch of other really strong cards in commander are asymmetrical. It says I get to do this stuff and you can't. And I think that those effects like card drawing or the ability to play spells that are kind of fundamental to how Magic typically plays those asymmetric effects fundamentally break how the game gets played. So when I get</v>
+
+00:36:04.410 --> 00:36:14.570
+<v Adam Styborski>more cards than nobody else gets more cards, it's really hard to kind of play a game of Magic. You suddenly start playing something a little bit different, and that's why I think those cards really stand out.</v>
+
+00:36:14.910 --> 00:36:19.900
+<v Blake Rasmussen>So you're all for the effect if it's symmetrical but not asymmetrical.</v>
+
+00:36:21.190 --> 00:36:26.030
+<v Charlotte Sable>Yeah, I mean, I'm fine with like Spirit of the Labyrinth or whatever. That's fine Card.</v>
+
+00:36:27.700 --> 00:36:34.050
+<v Charlotte Sable>You know that we're fair and everyone's if everyone's playing the same game, that's fine. Yeah, that's why.</v>
+
+00:36:34.060 --> 00:36:56.000
+<v Ron Foster>Voren clicks is on the top of my hate list because he ramps you, which is OK, there's plenty of effects that can do that. But then he basically says every other player skips a turn because it locks down your mana. So either of those abilities on the card would be fine. If we're all skipping turns, we're all like in winter orb plant. OK, great. That's symmetrical like Steve said, if it's.</v>
+
+00:36:56.010 --> 00:36:57.010
+<v Blake Rasmussen>Different Ron Foster</v>
+
+00:36:57.150 --> 00:36:58.350
+<v Blake Rasmussen>winter orb is great.</v>
+
+00:37:00.780 --> 00:37:04.190
+<v Ron Foster>It is. It's a wonderful card. But here's the thing. Yeah.</v>
+
+00:37:06.130 --> 00:37:36.030
+<v Shivam Bhatt>Basically the way it works is that like one of my favorite cars of all time is Prophet of Kruphix. And that card was very rightly banned because with Vedalken Orrery, it literally gave the crew fix player one turn for every turn that everybody else had and it just happened to be on everybody's turn, right? That card is busted because like Sip said, it's asymmetric. It lets me play forever. And I think like Leopold Narset type effects are the same thing. They let me play forever without letting you play. And my problem with that is not that the competitive</v>
+
+00:37:36.100 --> 00:38:01.500
+<v Shivam Bhatt>really doesn't exist or that stacks is bad, but it's a philosophy of what is the point of commander. For me, I'm a dad, I'm a full time job. I get like one night a week to play Magic. I'm sitting for 2-3 hours with my friends sitting down and playing one game in commander. If I have this one precious time to sit and play and the first thing you do is throw down a bunch of lock pieces and I'm now spent, wasted my 3 hours, I can't play, I'm not having any fun.</v>
+
+00:38:02.360 --> 00:38:04.310
+<v Shivam Bhatt>I could have been doing literally anything else,</v>
+
+00:38:04.910 --> 00:38:35.120
+<v Shivam Bhatt>but now I've just stuck here. That seems like a waste of my time and just bad manners for what I think commander is, which is the the point is to hang out with your friends, right? Like that's what commander is to me is like, hey, let's sit and put out our stacks and pull out your favorite card from 1000 years ago. Either play super fast or super card, but do the thing that you want to do and then let me do the thing I want to do and then let's see whose thing wins better, right? If the thing you want to do is I don't get to play then I'm going to just skip to the part where I didn't come so I can use</v>
+
+00:38:35.200 --> 00:38:36.490
+<v Shivam Bhatt>3 hours to do something else.</v>
+
+00:38:37.160 --> 00:38:42.770
+<v Blake Rasmussen>Right. Yeah, Prophet of Kruphix is especially annoying at I played the heck out of that card, but.</v>
+
+00:38:42.820 --> 00:38:47.880
+<v Steve Sunu>I love, hold on. I love how every single time we're like this card is broken, this card is broken, This card was.</v>
+
+00:38:48.280 --> 00:38:48.600
+<v Blake Rasmussen>Played.</v>
+
+00:38:48.610 --> 00:38:49.530
+<v Steve Sunu>Like I played.</v>
+
+00:38:49.540 --> 00:38:57.330
+<v Blake Rasmussen>Played them all around it was fine, but Prophet of Kruphix display pattern when someone would say OK I've done with my turn and I'd be like</v>
+
+00:38:57.980 --> 00:39:03.670
+<v Blake Rasmussen>hold up I have effects and that was every turn and it was great for me and no one.</v>
+
+00:39:03.680 --> 00:39:22.150
+<v Steve Sunu>Else's my favorite, my favorite mode. I'm gonna I'm gonna button here. My proudest moment in Commander 2 date was what I was playing A4 player commander game that Blake was in. And Blake thought he was so clever by batting out a counter spell that I knew I had in hand. And the counter spell was render silent and he didn't get to play the rest of his turn.</v>
+
+00:39:22.160 --> 00:39:25.710
+<v Blake Rasmussen>And that's awesome. And that's not going to do your thing.</v>
+
+00:39:25.780 --> 00:39:27.190
+<v Steve Sunu>Except if it's blank, right?</v>
+
+00:39:27.200 --> 00:39:27.680
+<v Blake Rasmussen>And that's</v>
+
+00:39:27.930 --> 00:39:33.990
+<v Blake Rasmussen>and that's why it's cleaves so much crap on this show. That was the inciting incident. He.</v>
+
+00:39:34.000 --> 00:39:35.360
+<v Steve Sunu>Was so mad it was.</v>
+
+00:39:35.370 --> 00:39:41.800
+<v Blake Rasmussen>Great. I was. I was so buddy buddy with Steve until that moment. Now I just roll my eyes. Everything. I'm just like render.</v>
+
+00:39:41.810 --> 00:39:46.100
+<v Steve Sunu>Silent didn't win that game. It was totally worth it 100%.</v>
+
+00:39:46.110 --> 00:39:49.740
+<v Blake Rasmussen>Don't remember who won that game. No, I just remembered getting.</v>
+
+00:39:49.750 --> 00:39:55.840
+<v Steve Sunu>Rendered silent because you thought you were so clever by baiting out the counter. You were like, OK, I'm just wanted.</v>
+
+00:39:55.850 --> 00:39:58.310
+<v Blake Rasmussen>Was awesome. I spell I don't even remember what decade.</v>
+
+00:39:59.090 --> 00:40:06.240
+<v Ron Foster>Ohh but counter spells are part of the game though. I mean, there are thing, yeah, you have to respect them sometimes and.</v>
+
+00:40:06.250 --> 00:40:09.500
+<v Blake Rasmussen>It's like going absorb it. OK. Yeah, moving on. But no.</v>
+
+00:40:09.570 --> 00:40:28.260
+<v Ron Foster>Understand. Yeah, but compare the profit to something like Winding canyons or Alchemist's refuge. Right. Similar effect, but those are one shots, so you have to time it. You have to be waiting. Like you said, profit, accrued fix and seed born. Muse. It's like you take it turn. I take a turn, she takes a turn. I take a turn, he takes a turn,</v>
+
+00:40:28.990 --> 00:40:31.270
+<v Ron Foster>and now it's my turn again. It's like.</v>
+
+00:40:31.680 --> 00:40:33.150
+<v Blake Rasmussen>I take a turn. I take a turn.</v>
+
+00:40:33.540 --> 00:40:34.400
+<v Ron Foster>Yeah.</v>
+
+00:40:35.350 --> 00:40:36.030
+<v Blake Rasmussen>Ohh.</v>
+
+00:40:37.300 --> 00:40:49.910
+<v Blake Rasmussen>OK, let's skip forward. We've kind of touched on it here, but what are some of your Bandon restricted list wants? Either cards you want off the list or cards you want on the list. Charlotte, let's start with you.</v>
+
+00:40:51.020 --> 00:41:21.090
+<v Charlotte Sable>Ah, top of my band list is Iona because I don't want people to not be able to play the game. I think we ban Iona and we unban Painter's Servant who died for Iona sins. Yes, Painter's Servant interacts with a lot of stuff, but there's a billion cards in Commander that you can break if you want to, so I don't think banning one enabler when we don't ban other enablers is the right way to go. Also, Painter's Servant is a great card and I love it. And I have a place</v>
+
+00:41:21.210 --> 00:41:25.860
+<v Charlotte Sable>and I have a place set of the Kaladesh inventions and.</v>
+
+00:41:26.350 --> 00:41:27.520
+<v Blake Rasmussen>What? Fair enough.</v>
+
+00:41:27.630 --> 00:41:28.640
+<v Shivam Bhatt>It's so jealous.</v>
+
+00:41:30.360 --> 00:41:32.010
+<v Blake Rasmussen>Ohh just derailed Shivam.</v>
+
+00:41:33.000 --> 00:41:36.970
+<v Shivam Bhatt>Dude, you have no idea. I wanna get all the inventions and I've been, I'm like.</v>
+
+00:41:39.560 --> 00:41:40.870
+<v Ron Foster>Ohh casual flex.</v>
+
+00:41:40.920 --> 00:41:41.990
+<v Steve Sunu>Ohh boy.</v>
+
+00:41:43.280 --> 00:41:44.530
+<v Steve Sunu>And then to be fair.</v>
+
+00:41:44.540 --> 00:41:51.980
+<v Charlotte Sable>I have them because I have played painter grindstone in legacy so it's not that. I just collected 4 of them to have them so.</v>
+
+00:41:53.310 --> 00:41:54.860
+<v Shivam Bhatt>So that I can't have one.</v>
+
+00:41:55.670 --> 00:41:56.440
+<v Charlotte Sable>Ohh.</v>
+
+00:41:56.490 --> 00:42:01.280
+<v Blake Rasmussen>Ohh specifically she just walks up anytime she even about to get one and just goes Nope.</v>
+
+00:42:01.330 --> 00:42:02.080
+<v Charlotte Sable>Exactly.</v>
+
+00:42:04.030 --> 00:42:07.100
+<v Charlotte Sable>Oh, oh, what did she even want for you? Here's a $5 more.</v>
+
+00:42:08.350 --> 00:42:13.000
+<v Blake Rasmussen>Alright, what about you? What about? What are your BNR wants?</v>
+
+00:42:13.070 --> 00:42:14.960
+<v Shivam Bhatt>I was thinking of getting basic island.</v>
+
+00:42:16.190 --> 00:42:20.500
+<v Blake Rasmussen>There are plenty of lands that make blue mana. We'd be fine, no?</v>
+
+00:42:20.810 --> 00:42:22.660
+<v Charlotte Sable>It's OK then we just play snow covered island.</v>
+
+00:42:22.670 --> 00:42:23.660
+<v Blake Rasmussen>It's exactly.</v>
+
+00:42:24.190 --> 00:42:38.120
+<v Shivam Bhatt>Honestly, I don't think that there's I mean there's like expropriate or whatever that should be on the list. Probably just cards and make people feel bad. But at the same time games got to end. Sometimes you just got to use bus stop cards to make</v>
+
+00:42:38.190 --> 00:42:56.460
+<v Shivam Bhatt>game. And frankly I'm more on the Josh Lee Kwai train of don't ban cards and unbanned cards. Like I would really like to see primeval Titan come back. Like I really really love prime time. I know that it's a busted card to broken card but So what? This is commander. You think that prime time is the only busted card ever made? Like.</v>
+
+00:42:59.710 --> 00:43:04.400
+<v Adam Styborski>I I still have scars from fighting prime time and it's day no.</v>
+
+00:43:04.470 --> 00:43:12.760
+<v Shivam Bhatt>Yeah, I mean, look, as long as we're not shuffling like Junior E not a did at the worlds where he sat in pile shuffled after every prime time, I think we're OK. But</v>
+
+00:43:13.700 --> 00:43:13.890
+<v Shivam Bhatt>like,</v>
+
+00:43:14.940 --> 00:43:34.030
+<v Shivam Bhatt>Iona needs to go. Iona prevents people from playing Magic. Cards that prevent people from playing Magic are, in my opinion, cards that shouldn't be in commander. But there's a lot of people who like to play things like CEDH or play stacks or play like just really competitive lockdown decks. And I don't want to take that away from them. I just don't want them sitting at the table with me.</v>
+
+00:43:36.370 --> 00:43:41.080
+<v Shivam Bhatt>But I don't know. I like big green dumb things. I want to see my big green dumb guys come back.</v>
+
+00:43:42.050 --> 00:43:50.430
+<v Blake Rasmussen>Reasonable chat. If you have any BNR wish list, go ahead and put them in and we'll bring them up. Stybs, what are you thinking for being our wish list?</v>
+
+00:43:51.750 --> 00:43:54.670
+<v Adam Styborski>I'm definitely on team Ben Iona</v>
+
+00:43:55.940 --> 00:43:57.900
+<v Adam Styborski>also team banned deadeye navigator but.</v>
+
+00:43:57.910 --> 00:43:59.590
+<v Shivam Bhatt>That's just a meme at this point.</v>
+
+00:43:59.740 --> 00:44:00.600
+<v Adam Styborski>Yeah, but.</v>
+
+00:44:01.020 --> 00:44:02.570
+<v Ron Foster>I think if you take away navigator.</v>
+
+00:44:05.680 --> 00:44:09.500
+<v Adam Styborski>Yeah, Yeah, that was, that was also very good. Probably. It sounds like a black combo, right?</v>
+
+00:44:09.510 --> 00:44:18.270
+<v Blake Rasmussen>There I I would I would definitely make that trade. I have one deck that uses deadeye navigator. I would probably put Primeval Titan in 8X.</v>
+
+00:44:21.190 --> 00:44:22.000
+<v Adam Styborski>I</v>
+
+00:44:22.800 --> 00:44:52.730
+<v Adam Styborski>card that I think can come back is by rhythm. There's a there's a creature from cons block that is just biorhythm and you can repeat and recur and do all sorts of stuff. And I think I've seen it in one game. So I think again, I would love to see some big splashy ways to end a game come back. Given that there's no set of cards that makes commanders somehow magically perfectly balanced, but cards that just prevent people from doing things like walking. I play a Cafe Net deck, as Blake</v>
+
+00:44:52.800 --> 00:45:00.280
+<v Adam Styborski>might recall, and I it's great. But if somebody ionize me for blue, I'm just, I literally just sit there and I have nothing I can do for the rest of the game.</v>
+
+00:45:00.330 --> 00:45:08.500
+<v Blake Rasmussen>That's true. At least with Biorhythm. You're dead, you're dead, or you're very close to dead in the game's over and then you can play another game and that's what everybody wants to do.</v>
+
+00:45:08.510 --> 00:45:22.660
+<v Shivam Bhatt>Anyway, similarly with coalition relic, not coalition relic coalition, coalition victory, everybody like well look, you can just fetch out three like you know, shock lands and win on turn 3 or whatever yeah, you can if you want to end the game on turn 3, but.</v>
+
+00:45:22.820 --> 00:45:24.030
+<v Charlotte Sable>Also playing another game.</v>
+
+00:45:24.810 --> 00:45:29.600
+<v Shivam Bhatt>It's also cool to have a really neat victory condition out of nowhere that takes a lot of setup to do.</v>
+
+00:45:30.280 --> 00:45:32.950
+<v Shivam Bhatt>I don't know, I just think it's like fun card should be allowed.</v>
+
+00:45:33.020 --> 00:45:48.380
+<v Ron Foster>That that's why Biorhythm is on the band list, though, because it's a victory condition that can come out of nowhere. The shaman of whatever ways the buyer them on a stick that Stybs was talking about is you can see it coming for at least a turn because it has to tap to do what it's going to do. So you can</v>
+
+00:45:48.980 --> 00:46:04.330
+<v Ron Foster>get rid of it. You can make sure you have your own creature. Biorhythm is just end of the turn. It toxic deluge and then I untap and I buy. You know, I play a a line of where elves and I play by with them and I win Wells. That's fun.</v>
+
+00:46:04.340 --> 00:46:10.220
+<v Charlotte Sable>How? But how is that different from a giant torment of hailfire, or a giant exsanguinate, or</v>
+
+00:46:11.410 --> 00:46:20.810
+<v Charlotte Sable>any other spell that we allow in the format that ends the game? I don't see how this spell is bad when these seventy other spells exist.</v>
+
+00:46:20.870 --> 00:46:21.740
+<v Shivam Bhatt>Department of Health.</v>
+
+00:46:22.160 --> 00:46:41.480
+<v Charlotte Sable>Cards, I'm in favor of cards that end the game. Those should just be legal. If you're doing something, if you're doing a combo and it ends the game, you win. That's fine. If you're doing a combo and it just locks everyone down and it takes another 40 minutes for the game to end, no, that's not good. Or it sets everyone back to zero, though. No, that's</v>
+
+00:46:41.550 --> 00:46:42.010
+<v Charlotte Sable>not good.</v>
+
+00:46:42.020 --> 00:47:12.240
+<v Ron Foster>You know, that's why, that's why I'm actually in favor of taking Sway of the Stars off because there's any number of time twister effects already in the game. The life reset effect is not that big of a deal. It's I can understand Worldfire where it sets everybody to 1/7 is still a decent chunk of life that needs to be whittled down. Plus there's plenty of life gaining effects that are just random. Like a matter rock that gives you some life or something. A lucky charm people casts spell, you gain a life. There's any number of cards</v>
+
+00:47:12.310 --> 00:47:16.790
+<v Ron Foster>that will reset your life total to its starting value. Coming back from 7 life.</v>
+
+00:47:17.530 --> 00:47:19.710
+<v Ron Foster>That's not a big deal. Like I don't understand why that.</v>
+
+00:47:19.720 --> 00:47:23.110
+<v Blake Rasmussen>Just underplayed, by the way, arbiter of Norridge vastly.</v>
+
+00:47:23.120 --> 00:47:27.510
+<v Ron Foster>Underplayed. I don't understand why Sway of the Stars is still banned.</v>
+
+00:47:28.550 --> 00:47:31.860
+<v Adam Styborski>Reasonably long. I wanna see. I wanna see some stars come in.</v>
+
+00:47:32.310 --> 00:47:33.200
+<v Ron Foster>Yeah, I'd be.</v>
+
+00:47:33.210 --> 00:47:58.560
+<v Shivam Bhatt>Fine, a lot of people have said Cyclonic Rift ought to be banned, and that's because it's one of the biggest bad feeling cards in the game, right? Like, nobody likes it when you sit there and you have this big beautiful board and somebody just bounces it back to your hand. But what I've come to realize is that Rift is actually really an important part of the commander. It's not that it should be banned, it's just that like because if you're doing it right, you Rift and then you win and then game is over.</v>
+
+00:47:58.650 --> 00:48:14.380
+<v Shivam Bhatt>But if you're doing it wrong, then you rift. Everybody's got their whole hands. I mean their whole tables back, their hand and nothing to do and then you're darling. That's where the bad feelings come from that oh, we should ban this car because it sucks because I don't get to play anymore. I have, you know, nothing going on,</v>
+
+00:48:15.060 --> 00:48:22.640
+<v Shivam Bhatt>but I think if you're using a rift properly to like end a game or get yourself out of a situation and then end the game of a few turns later,</v>
+
+00:48:23.270 --> 00:48:24.140
+<v Shivam Bhatt>knock yourself out.</v>
+
+00:48:24.210 --> 00:48:33.660
+<v Ron Foster>Yeah, well, Rift can save games because if you get that player that is about to go into an unbounded combo or lock people out of turns and they're doing something at the end of the turn,</v>
+
+00:48:34.350 --> 00:48:36.500
+<v Ron Foster>Cyclonic Rift can save everybody else.</v>
+
+00:48:37.430 --> 00:48:45.980
+<v Charlotte Sable>So, but sure, but in that situation, Boomerang could do the same thing if you're just taking away one piece of a combo or something. But you don't need to overload cyclone.</v>
+
+00:48:46.270 --> 00:48:47.400
+<v Ron Foster>Boomerang. All the things.</v>
+
+00:48:47.410 --> 00:48:50.440
+<v Steve Sunu>One of the most divisive for sure, and.</v>
+
+00:48:50.450 --> 00:48:54.920
+<v Blake Rasmussen>Here I'm just sitting here thinking Cyclonic Rift into Armageddon anyway dude.</v>
+
+00:48:55.530 --> 00:48:58.060
+<v Adam Styborski>Two weeks ago. You know what's the clinic Rift is?</v>
+
+00:48:58.590 --> 00:49:05.570
+<v Blake Rasmussen>Asymmetrical, true, it is true and pointing up here like people can see what I'm pointing at. I have a couple of questions.</v>
+
+00:49:05.580 --> 00:49:07.200
+<v Steve Sunu>For viewers, the return</v>
+
+00:49:07.280 --> 00:49:09.630
+<v Steve Sunu>speed is is up that way. That's why you keep saying.</v>
+
+00:49:09.640 --> 00:49:21.520
+<v Blake Rasmussen>This I have a I have a couple of questions from chat that I want to make sure we get to. We only have a few minutes left. How would you guys feel We're gonna do this quickly? How would you feel about bringing back Banned as commander?</v>
+
+00:49:22.430 --> 00:49:32.760
+<v Ron Foster>Ron, if there are not digital restrictions that would prohibit it, I think that would be worthwhile and worth exploring because there are some that I think are unfair as a commander but fine in the 99.</v>
+
+00:49:32.810 --> 00:49:33.800
+<v Blake Rasmussen>OK, Charlotte.</v>
+
+00:49:35.040 --> 00:49:35.610
+<v Charlotte Sable>Same.</v>
+
+00:49:36.010 --> 00:49:36.700
+<v Blake Rasmussen>OK, Heaven.</v>
+
+00:49:37.860 --> 00:49:39.030
+<v Shivam Bhatt>Free Rivelles.</v>
+
+00:49:40.080 --> 00:49:40.510
+<v Steve Sunu>Steps.</v>
+
+00:49:41.490 --> 00:49:55.440
+<v Adam Styborski>Heart, No. I think the more complex you make the rules the whole the already harder it is to get into the game. So band-aids like bandas commander I think add complexity when it doesn't substantially add to the value. OK.</v>
+
+00:49:56.390 --> 00:49:59.690
+<v Blake Rasmussen>Um, feelings on Paradox Engine</v>
+
+00:50:01.760 --> 00:50:05.110
+<v Blake Rasmussen>skipped. We'll run it right back the direction of Game Stybs Paradox Engine.</v>
+
+00:50:07.120 --> 00:50:13.350
+<v Adam Styborski>Either I've been super lucky and I haven't seen it in a game or it it actually isn't as strong as it is.</v>
+
+00:50:14.270 --> 00:50:16.490
+<v Adam Styborski>I think there's a ton of engine cards and,</v>
+
+00:50:17.150 --> 00:50:22.350
+<v Adam Styborski>you know, if you want to start picking them off one at a time, Paradox engines probably just as fine as some other ones.</v>
+
+00:50:23.160 --> 00:50:27.740
+<v Adam Styborski>I, you know, I think fundamentally it's just a, it's an asymmetric card.</v>
+
+00:50:28.640 --> 00:50:28.810
+<v Blake Rasmussen>Yeah,</v>
+
+00:50:29.710 --> 00:50:30.200
+<v Blake Rasmussen>she even.</v>
+
+00:50:31.500 --> 00:50:45.990
+<v Shivam Bhatt>That's fine. It's strong. Sometimes it's just kind of nothing. Some other time. I think if you build a deck around Paradox Engine, it can get really busted. And if you're doing that, then you should go into the game with that intention and let everybody know that. I mean, as long as everybody's on the same page, fine,</v>
+
+00:50:47.130 --> 00:50:49.210
+<v Shivam Bhatt>Alright. I'm not that. Yeah.</v>
+
+00:50:50.050 --> 00:51:15.460
+<v Charlotte Sable>I'm ambivalent on it like if other people want, if like the majority of the rest of the keg wanted in the RC wanted to ban it. I wouldn't say no, but I mean, I don't particularly care either way. It's not a hard I played with or against the law and a few times I've seen it out, you know, it just fuels combos that end the game usually. So it's not a huge problem and it's part of, you know, 17 moving pieces that can all be disrupted, so.</v>
+
+00:51:15.530 --> 00:51:16.650
+<v Blake Rasmussen>Yeah.</v>
+
+00:51:16.690 --> 00:51:18.340
+<v Shivam Bhatt>Shatter Storm is a card, yeah.</v>
+
+00:51:18.390 --> 00:51:20.160
+<v Ron Foster>Sure. Shrug for me</v>
+
+00:51:20.240 --> 00:51:35.330
+<v Ron Foster>as well and echo Stybs. I haven't seen it that much and there's plenty of more ways to deal with artifacts than there are planes. Walkers, sure, so blow it. Blow it up. If you're not packing artifact hate in your commander deck anyway, you're probably doing something wrong.</v>
+
+00:51:35.950 --> 00:51:37.110
+<v Charlotte Sable>Or you're playing monoblock.</v>
+
+00:51:38.390 --> 00:51:39.720
+<v Ron Foster>Gate to Phyrexia is a thing.</v>
+
+00:51:40.650 --> 00:51:40.880
+<v Charlotte Sable>It</v>
+
+00:51:42.360 --> 00:51:42.850
+<v Charlotte Sable>I know.</v>
+
+00:51:43.840 --> 00:51:44.950
+<v Blake Rasmussen>The only turn?</v>
+
+00:51:44.960 --> 00:51:47.230
+<v Adam Styborski>Somebody playing bingo just got really lucky.</v>
+
+00:51:50.690 --> 00:51:54.660
+<v Blake Rasmussen>The only paradox engine deck I have is a zombie and it's busted there.</v>
+
+00:51:55.090 --> 00:51:56.790
+<v Ron Foster>But zombies already do so many stupid.</v>
+
+00:51:56.800 --> 00:52:03.700
+<v Steve Sunu>Things and look, I'll take, I'll take my lumps from my part in that. The one that you're playing the Paradox and you're playing is the copy that I gave you.</v>
+
+00:52:04.250 --> 00:52:04.860
+<v Blake Rasmussen>I get my foil.</v>
+
+00:52:04.870 --> 00:52:05.650
+<v Steve Sunu>Copy that is.</v>
+
+00:52:05.660 --> 00:52:09.280
+<v Blake Rasmussen>Even all foil zombie, yes sweet. I hold no punches in that one.</v>
+
+00:52:10.010 --> 00:52:11.000
+<v Steve Sunu>Or ever at all.</v>
+
+00:52:11.010 --> 00:52:14.660
+<v Blake Rasmussen>Or ever. Not true. I have a mono white commander.</v>
+
+00:52:14.670 --> 00:52:17.040
+<v Steve Sunu>Deck. That's true. You don't play it that often.</v>
+
+00:52:17.050 --> 00:52:18.880
+<v Blake Rasmussen>It does have to play it. I never,</v>
+
+00:52:18.950 --> 00:52:21.770
+<v Blake Rasmussen>never play that deck. It's a Helio deck. It's fine.</v>
+
+00:52:23.410 --> 00:52:36.960
+<v Blake Rasmussen>Do any of your playgroups, your home play groups, or any of the people you regularly play with? Do you guys have any house rules that are not obviously part of the normal commander rules? We'll go Shivam, you're shaking your head.</v>
+
+00:52:36.970 --> 00:52:53.140
+<v Shivam Bhatt>Yes, yeah, I play the Sean man real monarchy rule where in the beginning of the game we put a monarch token in the middle of the table. The first person to do an attack on an unguarded person gets to be the Monarch, and suddenly the Monarch is in the game forever. Because Monarch is one of my favorite</v>
+
+00:52:53.210 --> 00:52:57.600
+<v Shivam Bhatt>panics ever. It makes multiplayer super fun and frankly I think you should just be part of the.</v>
+
+00:52:57.610 --> 00:52:59.210
+<v Blake Rasmussen>Game OK, Charlotte.</v>
+
+00:53:00.440 --> 00:53:01.980
+<v Charlotte Sable>No, not really. I mean,</v>
+
+00:53:02.900 --> 00:53:10.180
+<v Charlotte Sable>or sometimes will, you know, let people Mulligan more freely than normal the the geese there's.</v>
+
+00:53:10.190 --> 00:53:10.930
+<v Blake Rasmussen>People calling.</v>
+
+00:53:11.590 --> 00:53:19.320
+<v Charlotte Sable>But like you know, it's not technically the rules but it's fine. But generally we don't do stuff too weird at my local shop.</v>
+
+00:53:19.560 --> 00:53:24.500
+<v Blake Rasmussen>Yeah, we kind of our play groups around here where our general philosophy is</v>
+
+00:53:25.530 --> 00:53:31.390
+<v Blake Rasmussen>don't be a jerk about maligning and just Mulligan until you get a playable hand. Just we want just play.</v>
+
+00:53:31.400 --> 00:53:33.120
+<v Steve Sunu>Limited time. We want to play real games, yeah.</v>
+
+00:53:33.130 --> 00:53:37.350
+<v Blake Rasmussen>Exactly. We do partials, we do just get a playable hand.</v>
+
+00:53:38.010 --> 00:53:39.030
+<v Shivam Bhatt>Don't go kill you.</v>
+
+00:53:40.400 --> 00:53:42.700
+<v Blake Rasmussen>Yeah, exactly, Stips.</v>
+
+00:53:44.170 --> 00:53:44.870
+<v Adam Styborski>Yeah, the</v>
+
+00:53:45.470 --> 00:54:11.460
+<v Adam Styborski>you've got a great group of friends that I'll bump into it conventions pretty regularly. And we have the same kind of just have a hand and play it role, you know, get a, get a good hand and play. Another role will play is if somebody has to take a Mulligan or really needs to shuffle again, we'll start the game and then they can take their first and second, their first, second and third turns back-to-back to back because typically there isn't that much going on. And that way it minimizes that downtime that you're just waiting on a logistic piece.</v>
+
+00:54:12.570 --> 00:54:13.640
+<v Ron Foster>Everybody doesn't do that.</v>
+
+00:54:15.040 --> 00:54:16.000
+<v Steve Sunu>So I guess I'm working.</v>
+
+00:54:17.600 --> 00:54:22.410
+<v Blake Rasmussen>I've I've run into groups or players where they sensei's divining top</v>
+
+00:54:23.150 --> 00:54:25.100
+<v Blake Rasmussen>on the end step right before their turn.</v>
+
+00:54:25.790 --> 00:54:28.460
+<v Blake Rasmussen>It's like what? No, just do it well, everybody else.</v>
+
+00:54:28.470 --> 00:54:30.280
+<v Ron Foster>Is doing it just cracked that fetch line just.</v>
+
+00:54:30.870 --> 00:54:33.520
+<v Steve Sunu>Nobody's gonna wasteland, you just, it's fine. Do it.</v>
+
+00:54:33.590 --> 00:54:34.080
+<v Ron Foster>It's fine.</v>
+
+00:54:34.510 --> 00:54:38.780
+<v Charlotte Sable>If you want if something changes then that changes your decision then you can change.</v>
+
+00:54:38.790 --> 00:54:39.600
+<v Ron Foster>It yeah or.</v>
+
+00:54:39.610 --> 00:54:41.560
+<v Shivam Bhatt>Your turn. It's a casual format.</v>
+
+00:54:41.630 --> 00:54:55.400
+<v Ron Foster>One thing we've been playing around with a lot that is getting positive response at the game shop I go to every Tuesday night is Commander night there. We get around on a good night. There's 30 to 40 people there. It's very active</v>
+
+00:54:56.320 --> 00:54:56.850
+<v Ron Foster>is</v>
+
+00:54:58.190 --> 00:54:58.860
+<v Ron Foster>to help</v>
+
+00:55:01.030 --> 00:55:13.260
+<v Ron Foster>get rid of mulligans, make sure mulligans don't happen and also give a little bit of boost to multi color decks. Is before you shuffle and draw your hand. You can take a basic land card out of your deck, put it into the command zone</v>
+
+00:55:13.910 --> 00:55:20.310
+<v Ron Foster>at anytime during the game. You may skip one of your draws in your draw step to put that land in your hand. Hmm.</v>
+
+00:55:20.960 --> 00:55:35.300
+<v Ron Foster>So especially the three color, the five color decks really like this because then like I'm going to put a mountain in there and then you draw your opening hand, you like OK, well I've got 2 lands, but I know if I have to unturn 3 or 4, I can get that land. Or like a three color deck.</v>
+
+00:55:35.990 --> 00:55:46.570
+<v Ron Foster>I'm primarily, let's say black, white, but then I've got some red. I'll put a mountain in there to make sure when it's time to cast that Calia or whatever my favorite Mardu card is, I can get that red mana.</v>
+
+00:55:47.550 --> 00:55:48.370
+<v Blake Rasmussen>Isn't that fair enough?</v>
+
+00:55:48.380 --> 00:55:50.820
+<v Ron Foster>Good. So far we haven't found anything that busts this.</v>
+
+00:55:51.070 --> 00:55:53.260
+<v Steve Sunu>So far you got any house rules, Blake?</v>
+
+00:55:53.310 --> 00:56:11.540
+<v Blake Rasmussen>Now the Mulligan 1 is the main one. We just want people to be able to play and the easiest way not to be able to play is to be mobile. Getting to 5 or 4 or them getting stuck on a land or two and it's just not fun. And that person may not may as well not have played. So OK</v>
+
+00:56:13.070 --> 00:56:22.370
+<v Blake Rasmussen>at the time, but I did have one more question that Chad's asking or one more card chats asking about recurring nightmare. I would personally love to see this card on banned but.</v>
+
+00:56:22.680 --> 00:56:23.550
+<v Shivam Bhatt>I'll bet you would.</v>
+
+00:56:23.560 --> 00:56:25.330
+<v Steve Sunu>Yeah.</v>
+
+00:56:27.210 --> 00:56:37.980
+<v Adam Styborski>How do I huge fan of green black? I would love a chance to play with Recurring Nightmare and I think it's just about as busted to build around as some of the other cards that you can build around.</v>
+
+00:56:38.490 --> 00:56:55.330
+<v Ron Foster>It's been banned for a very, very long time. I played with that card when it was in standard because I've also been around a very, very long time and there are so many answers to that card now that did not exist when the card was printed and which is banned for commander. I think it would be worth</v>
+
+00:56:55.680 --> 00:57:02.580
+<v Ron Foster>banning and seeing just how bad it is. I mean, Scott Larabee already has 25 ways to recycle creatures in his spirit that can kill me. What's one more?</v>
+
+00:57:03.210 --> 00:57:04.540
+<v Ron Foster>And if it is horrible,</v>
+
+00:57:05.300 --> 00:57:06.430
+<v Ron Foster>it can be banned again.</v>
+
+00:57:06.520 --> 00:57:07.350
+<v Shivam Bhatt>Yeah, band again.</v>
+
+00:57:07.360 --> 00:57:08.790
+<v Charlotte Sable>Yeah, put it on Pearl.</v>
+
+00:57:08.860 --> 00:57:16.250
+<v Blake Rasmussen>There's a lot more graveyard hate now too, Yes, and most decks that I've seen pack some kind of graveyard hate because you have to,</v>
+
+00:57:17.480 --> 00:57:20.100
+<v Blake Rasmussen>well, let's unban it done do it.</v>
+
+00:57:20.570 --> 00:57:21.540
+<v Ron Foster>Great meeting everyone.</v>
+
+00:57:21.730 --> 00:57:22.960
+<v Steve Sunu>All right, we did it.</v>
+
+00:57:22.970 --> 00:57:40.990
+<v Blake Rasmussen>Sorry Josh and Rich, you've been left out of this one. OK, we are out of time, but I wanna thank all four of you for showing up virtually or in real life and talking Commander with us next week. We've got a really cool show. Modern Horizons previews are.</v>
+
+00:57:41.000 --> 00:57:47.640
+<v Steve Sunu>Starting yes, yes, they are very excited about that. And if you want to know where, you can check out cool handy dandy list that Blake posted on Daily.</v>
+
+00:57:47.710 --> 00:58:12.470
+<v Blake Rasmussen>Eg.com, we've got a list and link to all of the outlets where all the previews are gonna be happening and when, so you'll know when that is. And then next week on the show, we've got Elena Danner, Friend of the Show, and Adam Prosak from the Tabletop group, who worked on Modernizes the set. They're going to join us to preview some Modern Horizons card cards cards.</v>
+
+00:58:12.520 --> 00:58:13.510
+<v Steve Sunu>Plural. More than one.</v>
+
+00:58:13.520 --> 00:58:17.960
+<v Blake Rasmussen>More than one. Elaine is going to show off one of the cards that she did</v>
+
+00:58:18.120 --> 00:58:20.550
+<v Blake Rasmussen>art for that I know the model for very.</v>
+
+00:58:20.560 --> 00:58:21.430
+<v Steve Sunu>Well, yes.</v>
+
+00:58:21.540 --> 00:58:31.950
+<v Blake Rasmussen>And then Adam's gonna talk about designing and developing this very unique set. So thanks again you for for showing up. Thanks everyone for tuning in and we will see you next week.</v>
+
+00:58:36.770 --> 00:58:46.210
+<v Steve Sunu>Hey friends, Becca Scott here, and if you're not watching the MPL weekly Saturday at noon, what are you doing? Just go to twitch.tv/magic, it's that easy.</v>
