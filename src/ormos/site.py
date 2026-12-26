@@ -42,10 +42,10 @@ PAGE_SIZE = 200
 CountedLink = tuple[str, str, int]
 
 
-def publication_order(entry: Document) -> tuple[bool, date | None]:
-    """Return a sort key that puts undated documents last."""
-    published = entry.day
-    return published is None, published
+def publication_order(entry: Document) -> tuple[bool, str]:
+    """Sort documents from earliest to latest, with undated documents last."""
+    key = entry.publication_key
+    return not key, key
 
 
 def _page_path(path: str, index: int) -> str:
@@ -357,7 +357,12 @@ class Site:
         elif table_column:
             entries.sort(key=publication_order)
         else:
-            entries.sort(key=lambda entry: entry.published, reverse=True)
+            entries.sort(
+                key=lambda entry: (
+                    entry.publication_key if entry.duelist_issue else entry.published
+                ),
+                reverse=True,
+            )
         page_size = PAGE_SIZE if paginate else max(1, len(entries))
         pages = max(1, (len(entries) + page_size - 1) // page_size)
         for index in range(1, pages + 1):
@@ -670,8 +675,8 @@ class Site:
                 decks.append(entry)
             else:
                 articles.append(entry)
-            if day := entry.day:
-                years[str(day.year)].append(entry)
+            if publication_year := entry.year:
+                years[str(publication_year)].append(entry)
             if entry.column_slug and entry.path in listed_paths:
                 columns[entry.column_slug].append(entry)
 

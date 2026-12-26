@@ -99,7 +99,7 @@ def render_page(
     )
     if path.startswith(f"{SETS_ROUTE}/"):
         section_path = SETS_ROUTE
-    elif path.startswith("/story/"):
+    elif path.startswith("/story/") or template == "duelist.html":
         section_path = MINISITES_ROUTE
     # Apostrophes can appear as-is inside a double-quoted attribute.
     attribute_value = Markup(escape(policy, quote=False).replace('"', "&quot;"))

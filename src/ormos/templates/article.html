@@ -40,6 +40,9 @@
 {% endif %}
 {% endif -%}
 <h1 data-pagefind-meta="title">{{ document.rendered_title }}</h1>
+{% if document.duelist_issue %}
+<p class="record-meta"><a href="/the-duelist">The Duelist</a> · <a href="/the-duelist/issue-{{ document.duelist_issue }}">Issue {{ document.duelist_issue }}</a>{% if document.duelist_page %} · Page {{ document.duelist_page }}{% endif %} · {{ document.year }}</p>
+{% endif %}
 {% if document.authors or document.translated_by or day or capture_day or document.column_slug or event_path %}<div class="byline">
 {%- if document.authors %}<span>{{ document.byline_prefix | escape_html }} <span data-pagefind-meta="author">
 {%- for text, slug in document.byline_parts() -%}
@@ -55,6 +58,9 @@
 {{ link(event_path, event_label, {"data-pagefind-meta": "event"}) }}
 {%- endif -%}
 </div>{% endif %}
+{% if document.encyclopedia_slug and config.site.encyclopedia_origin %}
+<p class="reprint-note" data-pagefind-ignore><a href="{{ config.site.encyclopedia_origin }}/library/{{ document.encyclopedia_slug }}/">Read the Magic Interactive Encyclopedia edition</a></p>
+{% endif %}
 {% if document.reprint_of %}
 <p class="reprint-note" data-pagefind-ignore>Originally published <a href="{{ document.reprint_of.path | escape_html }}">{{ publication_time(document.reprint_of.published) }}</a>.</p>
 {% endif %}

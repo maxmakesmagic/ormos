@@ -1,15 +1,34 @@
 ---
-label: Duelist Picks and Tricks
+id: 05d0cccd
+kind: article
+lang: en
+path: /en/articles/duelist-picks-and-tricks/1998/21-duelist-picks-and-tricks
+title: Duelist Picks and Tricks
+published: '1998'
+column_slug: duelist-picks-and-tricks
+column: 'The Duelist: Picks and Tricks'
+duelist_issue: 21
+duelist_page: 25
+byline_prefix: Compiled by
+authors:
+- slug: willmcdermott
+  name: Will McDermott
 source:
-  url: http://www.wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
+  url: http://www.wizards.com/Duelist_Online/Issue_21/21_Picks_and_Tricks.html
+  wayback_url: https://web.archive.org/web/19990508052713id_/http://www.wizards.com/Duelist_Online/Issue_21/21_Picks_and_Tricks.html
+  captured_at: '1999-05-08T05:27:13+00:00'
+  sha256: 065aa282468f8a0f1732939a4175186c4bec471f0ead9765256e5df4ea218886
+source_aliases:
+- http://www.wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
+- http://wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
+- http://www.wizards.com/duelist/compendium/21_Picks_and_Tricks.asp
+- https://web.archive.org/web/20000607153226id_/http://www.wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
+supplemental_sources:
+- url: http://www.wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
   wayback_url: https://web.archive.org/web/20000607153226id_/http://www.wizards.com/duelist/Issue_21/21_Picks_and_Tricks.html
   captured_at: '2000-06-07T15:32:26+00:00'
   sha256: 528cf02fdd20bb35ddc10c6996edfb7e02b2f675f4c6a1ce5b901e8fad614d0e
 ---
-*The Duelist #21*
-
-### Duelist Picks
-
 You've seen the spoiler lists. You've cataloged your cards, and you've heard all the bad "there's a *Tempest* brewing" jokes. Now what? *Tempest* is now Standard (Type II) tournament-legal, so you better find some new card combos for that old Standard deck. Below are some of our favorite combos using *Tempest* with the rest of the Standard collection (*Mirage*, *Visions*, *Weatherlight*, and *Fifth Edition*).
 
 #### Unstable Shapeshifter and Phyrexian Dreadnought
@@ -38,7 +57,7 @@ While this sounds like a couple of Wes Craven movies, your opponents may "scream
 
 #### Shocker and Fire Whip
 
-Fire Whip, which turns any creature into a Tim, is perhaps the best creature enchantment in the game. But most of the really fun creatures to use it on are gone from the Standard environment - Sengir Vampire, Hypnotic Specter, and Brass Man. Now, *Tempest* brings you Shocker. When Shocker (a rare creature) damages a player, it forces that player to discard her hand and draw as many cards as she discarded. Put a Fire Whip on your Shocker, and your opponent will have a hard time doing anything as her hand changes from one turn to the next and her library gets smaller and smaller. **
+Fire Whip, which turns any creature into a Tim, is perhaps the best creature enchantment in the game. But most of the really fun creatures to use it on are gone from the Standard environment - Sengir Vampire, Hypnotic Specter, and Brass Man. Now, *Tempest* brings you Shocker. When Shocker (a rare creature) damages a player, it forces that player to discard her hand and draw as many cards as she discarded. Put a Fire Whip on your Shocker, and your opponent will have a hard time doing anything as her hand changes from one turn to the next and her library gets smaller and smaller.
 
 ### Duelist Tricks
 
@@ -57,5 +76,3 @@ You can use Ertai's Meddling as a <img src="/assets/mana/colorless1.svg" alt="{1
 A corollary to the above trick is that for <img src="/assets/mana/colorless1.svg" alt="{1}" width="13" height="13"><img src="/assets/mana/blue.svg" alt="{U}" width="13" height="13">, Ertai's Meddling effectively counters any counterspell. Counterspells target spells, so if you Meddle a counter for even one turn, the target of the original counterspell will be gone by the time it resolves (the spell will either be in the graveyard if it was a sorcery or instant, or have become a permanent if it was a creature, artifact, or enchantment).
 
 *Picks & Tricks was compiled by Will McDermott, with contributions from Jared Earle, Charles Murray, and Mark Rosewater.*
-
-[Back to *Tempest*](/sets/tempest/minisite)

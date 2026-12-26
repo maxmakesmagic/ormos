@@ -1,5 +1,9 @@
 {% from "components.html" import contributor_links, link, publication_time %}
 
+{% macro issue_date(entry) -%}
+<a href="/the-duelist/issue-{{ entry.duelist_issue }}">{{ entry.year }} · #{{ entry.duelist_issue }}</a>
+{%- endmacro %}
+
 {% macro records_list(title, records, event_labels) -%}
 <ol class="records" aria-label="{{ title | escape_html }}">
 {%- for entry in records -%}
@@ -8,7 +12,7 @@
   {%- set event_label = event_labels.get(group) if group else "" -%}
   <li>{{ link(entry.path, entry.rendered_title) }}
     {%- if day or entry.column_slug or event_label -%}
-      <div class="record-meta">{{ publication_time(day) }}
+      <div class="record-meta">{{ issue_date(entry) if entry.duelist_issue else publication_time(day) }}
         {%- if event_label %}{{ link(group, event_label) }}{% endif -%}
         {%- if entry.column_slug %}{{ link("/columns/" ~ entry.column_slug, entry.column) }}{% endif -%}
       </div>
@@ -33,7 +37,7 @@
 <tbody>
 {%- for entry in records -%}
   {%- set day = entry.history_day if first_seen else entry.day -%}
-  <tr{% if year_anchors and day and loop.changed(day.year) %} id="year-{{ day.year }}"{% endif %}><td data-sort-value="{{ day.isoformat() if day else '' }}">{{ publication_time(day) if day else "Undated" }}</td>
+  <tr{% if year_anchors and day and loop.changed(day.year) %} id="year-{{ day.year }}"{% endif %}><td data-sort-value="{{ day.isoformat() if day else entry.publication_key }}">{{ publication_time(day) if day else issue_date(entry) if entry.duelist_issue else "Undated" }}</td>
     <td>{{ link(entry.path, entry.rendered_title) }}</td>
     {%- if table_column == "column" %}
     <td{% if not entry.column_slug %} data-sort-value=""{% endif %}>{{ link("/columns/" ~ entry.column_slug, entry.column) if entry.column_slug else "—" }}</td>

@@ -45,9 +45,9 @@ The *Tempest* Preconstructed Deck listings:
 
 The [June 2000 site](https://web.archive.org/web/20000621230218/http://www.wizards.com/magic/expert/Tempest/Tempest.asp) also linked to these articles from *The Duelist*.
 
-- [Single Card Strategies: Contempt](/sets/tempest/minisite/contempt) (issue 25)
-- [Duelist Picks and Tricks](/sets/tempest/minisite/picks-and-tricks) (issue 21)
-- [Before the Storm: The Making of *Tempest*](/en/articles/feature/2008/11-24-before-the-storm) (issue 20)
+- [Single Card Strategies: Contempt](/en/articles/duelist-single-card-strategies/1998/25-contempt) (issue 25)
+- [Duelist Picks and Tricks](/en/articles/duelist-picks-and-tricks/1998/21-duelist-picks-and-tricks) (issue 21)
+- [Before the Storm: The Making of *Tempest*](/en/articles/duelist-features/1997/20-before-the-storm) (issue 20)
 
 </div>
 

@@ -1,0 +1,74 @@
+{% extends "page.html" %}
+{% from "components.html" import contributor_links %}
+{% block metadata -%}
+<link rel="stylesheet" href="/assets/duelist.css">
+<meta property="og:title" content="{{ title }}">
+{% if current and current.cover %}<meta property="og:image" content="{{ current.cover }}">{% endif %}
+{% endblock %}
+
+{% block content %}
+<article class="duelist" data-pagefind-body>
+{% if current %}
+<nav class="issues-nav" aria-label="Browse issues" data-pagefind-ignore>
+  {% if previous %}<a rel="prev" href="{{ previous.path }}">← Issue {{ previous.number }}</a>{% endif %}
+  <a href="/the-duelist#issue-{{ current.number }}">All issues</a>
+  {% if following %}<a rel="next" href="{{ following.path }}">Issue {{ following.number }} →</a>{% endif %}
+</nav>
+<header class="issue-heading">
+  {% if current.cover %}<img src="{{ current.cover }}" alt="Cover of The Duelist #{{ current.number }}">{% endif %}
+  <div><h1 data-pagefind-meta="title">{{ title }}</h1>
+  <p>{{ current.date }}</p></div>
+</header>
+{% if articles %}
+<h2>Magic articles</h2>
+<ol class="contents">
+{% for article in articles %}
+  <li>
+    <div>
+      <a class="series" href="{{ article.column_route() }}">{{ article.column.removeprefix("The Duelist: ") }}</a>
+      <h3><a href="{{ article.path }}">{{ article.rendered_title }}</a></h3>
+      {% if article.authors %}<div class="byline"><span>{{ article.byline_prefix }} {{ contributor_links(article.authors, article.lang, use_byline=true) }}</span></div>{% endif %}
+    </div>
+    {% if article.duelist_page %}<span class="folio">p. {{ article.duelist_page }}</span>{% endif %}
+  </li>
+{% endfor %}
+</ol>
+{% endif %}
+{% if body %}
+<details class="full-contents"{% if not articles %} open{% endif %}>
+<summary>Full table of contents</summary>
+<div class="article-body">{{ body }}</div>
+</details>
+{% endif %}
+{% else %}
+<a href="/minisites" data-pagefind-ignore>Minisites</a>
+<h1 data-pagefind-meta="title">The Duelist</h1>
+<div class="article-index-intro">{{ body }}</div>
+<nav aria-label="Jump to year" data-pagefind-ignore><ul class="inline-links">
+{% for year, editions in issues | groupby("year") %}
+<li><a href="#year-{{ year }}">{{ year }}</a></li>
+{% endfor %}
+</ul></nav>
+{% for year, editions in issues | groupby("year") %}
+<h2 id="year-{{ year }}">{{ year }}</h2>
+<ol class="issue-list">
+{% for issue in editions %}
+<li id="issue-{{ issue.number }}"><a href="{{ issue.path }}">
+  {% if issue.cover %}<img src="{{ issue.cover }}" alt="" loading="lazy">{% else %}<span class="issue-number" aria-hidden="true">{{ issue.number }}</span>{% endif %}
+  <span>Issue {{ issue.number }}<small>{{ issue.date }}</small></span>
+</a></li>
+{% endfor %}
+</ol>
+{% endfor %}
+<h2 id="columns">Columns</h2>
+<ul class="duelist-columns">
+{% for slug, label in columns %}
+<li><a href="/columns/{{ slug }}">{{ label }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
+<footer class="article-footer" data-pagefind-ignore>
+<a href="{{ capture }}" rel="nofollow">{{ "Original table of contents" if current else "Original back issues page" }}</a>
+</footer>
+</article>
+{% endblock %}

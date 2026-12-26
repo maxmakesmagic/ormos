@@ -140,11 +140,10 @@ class SearchIndex:
     @staticmethod
     def document_filters(document: Document) -> dict[str, dict[str, str]]:
         """Return the filter values and display labels for an archived document."""
-        day = document.day
-        year = str(day.year) if day else "undated"
+        year = str(document.year or "undated")
         filters = {
             "author": {person.slug: person.name for person in document.authors},
-            "year": {year: year if day else "Undated"},
+            "year": {year: "Undated" if year == "undated" else year},
         }
         if document.column_slug:
             filters["column"] = {document.column_slug: document.column}

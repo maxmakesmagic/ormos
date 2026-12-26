@@ -9,6 +9,9 @@
 {% endblock -%}
 
 {% block content -%}
+{% if table_column == "author" and records and records[0].duelist_issue %}
+<a href="/the-duelist#columns">The Duelist</a>
+{% endif %}
 <h1>{{ heading | escape_html }}</h1>
 {%- if history_series %}
 {% set settings = config.histories.get(history_series, {}) %}
