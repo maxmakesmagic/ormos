@@ -8387,6 +8387,20 @@
       "alternate": false
     },
     {
+      "url": "https://media.ormos.uk/b5/8e/b58e085b18f6f2e2d084f97b86ad3a06b9c466d134b1087d656e0fbaea00e811.mp4",
+      "title": "todayshow",
+      "segment": "Team Coolrobots on the Today Show",
+      "article_ids": [
+        "00e68f1c"
+      ],
+      "filenames": [
+        "todayshow.mov",
+        "todayshow.mp4"
+      ],
+      "duration_seconds": 355,
+      "alternate": false
+    },
+    {
       "url": "https://media.ormos.uk/b5/c7/b5c7f3c82262094e1832ca5965a0f38dcc6985d0054150f13abb5c98d805d0c3.mp4",
       "title": "london draft",
       "event": "Pro Tour London (2005)",

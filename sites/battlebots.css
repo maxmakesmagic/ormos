@@ -1,0 +1,9 @@
+#robots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+#robots p { margin: 0; }
+#robots a { font-weight: 600; }
+.article-body video { display: block; margin-inline: auto; }
