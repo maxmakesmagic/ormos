@@ -1,0 +1,502 @@
+WEBVTT
+
+00:00:00.880 --> 00:00:30.690
+<v Mark Rosewater>I'm pulling away from the curb. We all know what that means. It's time for another Drive to Work and to drop my kids off at school today. OK, so today is a podcast all about unsanctioned. For those that know me, which I assume you do if you listen to my podcast, I love me some on sets. And so I will talk all about how unsanctioned came to be. And then I'm going to talk through all 16 of the cards we designed for the set, all of the new cards. OK, so First off, how exactly did Unsanctioned</v>
+
+00:00:30.760 --> 00:01:01.350
+<v Mark Rosewater>come into being? So I don't know. A year and a half ago, two years ago, Gavin Verhey was given an assignment by Bill Rose, RVP to make a product that they code named Parachute. And the idea was we wanted to make a product that was sort of Evergreen, meaning we could put it out whenever and when we needed it. Like we wanted something in our back pocket that if we ever needed to have an extra set out, you know, for budgetary things or something, we just had something that was already done.</v>
+
+00:01:01.500 --> 00:01:10.350
+<v Mark Rosewater>And so the idea of parachute was we'd make it. It would be something that would sort of Evergreen that could go out wherever. And then when we needed it, we'd pull, pull the cord on the parachute.</v>
+
+00:01:11.710 --> 00:01:16.240
+<v Mark Rosewater>So one of the challenges of, of Parachute was it couldn't be,</v>
+
+00:01:17.670 --> 00:01:48.480
+<v Mark Rosewater>it had to be something that allowed us to make something that really could live anywhere. And it's tricky, for example, when you're doing reprints, because if we want to get reprints in the system, if we put valued reprints in the product and we don't know when the products coming out, it just makes it harder to work around those things because we, we look at all our reprints and all different products. But then Gavin came up with an interesting idea. He actually asked me if I could come talk to him and he said, you know, Unstable had done very well. We have never reprinted</v>
+
+00:01:48.580 --> 00:02:18.860
+<v Mark Rosewater>silver bordered cards. I mean, we had a few promo cards, I guess for when on Unhinged unstable came out. We did a few promo cards, but and even then I think the promo card only for Unhinged were they old cards anyway, we really haven't reprinted any on cards and it doesn't affect anything, meaning it doesn't interconnect tournaments. You know, it's not something that's going to, it really is a thing that we thought there would be interested in, but it, it was disconnected from things in a way that whenever it came out,</v>
+
+00:02:18.940 --> 00:02:49.310
+<v Mark Rosewater>it's fine. It didn't matter when it came out. And there was an idea that they had been bouncing around Wizards for awhile of half decks. I, I think originally we had a product for new players that didn't end up happening, but the idea was you had 530 card half decks and then you can mix and match any of the 30 card decks to make a deck and play. And they liked that idea. And so Gavin said, well, what if we took that and we applied it to UNC cards? And then so it would be a sealed box and then to juice it up a little bit,</v>
+
+00:02:49.400 --> 00:03:19.180
+<v Mark Rosewater>we'd make some new cards. And so originally it was scheduled to be each half deck would have three new cards and that color. And on top of that, we would have some for lands. I think originally the plan was to do one cycle of far lands. We ended up doing 2 cycles of four lands, one in foil, one in non foil. And we also for every basic land, SO12 basic lands per half deck we drew, we got a cycle of what we call squirrel lands, which are basic lands with new arts</v>
+
+00:03:19.410 --> 00:03:21.130
+<v Mark Rosewater>that the artist had squirrels in them.</v>
+
+00:03:21.940 --> 00:03:42.310
+<v Mark Rosewater>And I don't want to it's, it's fun to find the squirrel. So you, I don't want to tell you where the squirrels are, but go look, the squirrels are sort of hidden in the art. So anyway, the idea was that all the land and the set would be new. So there'll be 12 of each of the basic lands, the squirrel lands. And then there would be two cycles of two of each basic land, 1 foot one on foil of the of the</v>
+
+00:03:44.000 --> 00:04:04.720
+<v Mark Rosewater>far lands. And also we'd have counters, you know, somebody would have creature tokens and stuff, double sided creature tokens. But the idea was that there would be 15 new cards, a bunch of new basic lands somewhere before, and then we'd reprint stuff from Unglued, Unhinged and Unstable.</v>
+
+00:04:06.310 --> 00:04:35.510
+<v Mark Rosewater>And he came to me and said, what do I think? And I said, I like it. I was, I was on board. I'm like, we're making more on cards. I'm there. So basically what happened was we had an outside, an outside contractor named Gabby who was in charge of compiling all the decks. And then she did some first passes at some card concepting for the new cards. And then I was given the task of overseeing the new card design, since obviously I've overseen all the uncared and and undesigned.</v>
+
+00:04:35.610 --> 00:04:39.420
+<v Mark Rosewater>Tricky. They're tricky to get right. So anyway, I oversaw the undesigned</v>
+
+00:04:41.560 --> 00:05:10.530
+<v Mark Rosewater>and we got, we got Greenland. We, we officially were parachute Now interestingly, we made the product and the product was so much fun that everyone like, oh, we can't, we can't install this too long. So we sort of pulled the cord pretty fast because like, oh, this is so fun. We should just get this out. So I think we're making another parachute. But anyway, it was a very short lived parachute. It was kind of like, I have a parachute. You can use it, pull the card anyway, So that was the idea. So</v>
+
+00:05:11.370 --> 00:05:41.560
+<v Mark Rosewater>I'm now going to talk about the 16 new cards. Notice I say 16 originally supposed to 15. I'll get to that. In fact, the last card I'm going to talk about because this alphabetically, ohh, I'd say it's I'm going by collector orders, collector order of the last number, but also be alphabetically last as well. OK, so I'm going to start with flavor judge. So flavor judge costs one in a white 2 mannitol. It's a 22 bird advisor creature. Obviously tap choose target spell or ability that targets a permanent you control. Then ask a person outside the game</v>
+
+00:05:41.690 --> 00:06:12.210
+<v Mark Rosewater>if the story of what will happen makes sense if they say no sacrifice flavor judge encounter that spell or ability. OK, so a couple things. First off, this card came about so we have what we call the key art, which is that the art in this case it was the art on the box. Sometimes it's just the art we used to sell the set and the key Are you usually the key art is on the booster box, I guess, right. Usually the key arts on the booster box. If you ever see a booster box, you can fold it up so that there's like an image there. And then the, the the cards,</v>
+
+00:06:12.760 --> 00:06:32.520
+<v Mark Rosewater>normally the, the key art is the is the image of the booster box for our product, because there's a sealed box, the key art was the box image. So the box image and the flavor they were trying to get to was they wanted to get a sense of all three previous sunsets. So they took themes. So they ended up having a boxing ring where</v>
+
+00:06:33.690 --> 00:06:57.260
+<v Mark Rosewater>it was a goblin fighting a squirrel and then the referee was a chicken. And the idea was that these are themes that have run through all the different sets, squirrels and goblins and chickens. And so we were just trying to really play up a lot of UN themes. Umm, you know so and</v>
+
+00:06:58.700 --> 00:07:18.190
+<v Mark Rosewater>I fell in love with the chicken. I thought the chicken was hilarious. The chicken he had a little like judge shirt and he was he was so cute. So once I saw that key and the key art happened earlier, the key art done earlier, I said, OK, we got we got to make a card out of the the referee chicken like we have, we have to. And so,</v>
+
+00:07:18.910 --> 00:07:19.650
+<v Mark Rosewater>um,</v>
+
+00:07:20.920 --> 00:07:26.000
+<v Mark Rosewater>I think early on, so there's a, there's a format. What is it called?</v>
+
+00:07:27.830 --> 00:07:58.160
+<v Mark Rosewater>It's a called flavor judge. There's a format where you have a flavor judge and the idea of the format is whenever something happens that you don't think makes sense flavorfully, you can call over a flavor judge and they and if it's not flavorful, the judge says not allowed. So the idea is you have to defend everything you're doing and things that don't make sense flavorfully can't happen. So it's a format. So a flavor magic. I think so anyway, the flavor match. They have a flavor judge and I thought, I thought the idea of of having a flavor</v>
+
+00:07:58.240 --> 00:08:03.680
+<v Mark Rosewater>that would be very funny. I think Chris Mooney might have come up with first concept here for this card.</v>
+
+00:08:05.000 --> 00:08:35.190
+<v Mark Rosewater>I think I wanted a flavor judge and I think Chris came up with the execution, I believe anyway. So we have a thing in Unstable called outside assistance where you ask somebody outside the game and you use them to determine something. So we love the idea that what we're asking the outside person to do was decide to be the flavor judge, decide whether something made sense. And so the idea was we made a little, we made it a little bear, you know, a little Tutu because the two Matus just playable. And then it has</v>
+
+00:08:35.260 --> 00:08:58.440
+<v Mark Rosewater>really to protect things. And the idea was that I can activate it to try to protect something and try to stop some from happening. If I think it doesn't make flavor sense, if I fail, if the outside person says, oh, it makes sense, then I don't lose the chicken. But if I, if they, if I managed to stop something, then I lose the chicken. So the idea is the chicken. It's a 2 creature that has this ability to sometimes save your creatures.</v>
+
+00:08:59.990 --> 00:09:09.340
+<v Mark Rosewater>The The real fun in this card is not a powerhouse or anything, but the real fun in the card is. One of the things that we had fun with outside assistance is trying to figure out how to</v>
+
+00:09:10.850 --> 00:09:12.770
+<v Mark Rosewater>how to make the</v>
+
+00:09:14.150 --> 00:09:44.480
+<v Mark Rosewater>how to make the person you're bringing in have some like the neat thing about bringing an outside person is you haven't. It brings in some very into the game and in a fun way and that you have someone who can make a subjective opinion, which is kind of cool. And this card thrives in the subjective opinion. The other fun thing about this card is no one says you have to pull in somebody that knows magic. In fact, this card is almost more fun if you pull something doesn't know magic and then try to explain what's going on. But anyway that that's what this card came about. It was just us bringing</v>
+
+00:09:44.600 --> 00:10:02.640
+<v Mark Rosewater>the key or chicken to life. OK, next strutting Turkey. So three in a white for a 22 bird. It's a host creature. When this creature enters the battlefield, exile target creature card with converted mana cost 2 or less in your graveyard. If it has augment, combine it with the host you control. Otherwise put it on the battlefield.</v>
+
+00:10:03.550 --> 00:10:34.560
+<v Mark Rosewater>OK, so the idea here was we the product was had normal magic backs, which meant that we weren't able to do contraptions because contraptions have a different back. So I wanted to make sure that we could add on to unstable, unstable other Mcmain mechanic, which was hosted augment. So the nice thing about hosted augment, it's combinatoric, meaning you get to combine things. So we didn't have a lot of new cars, but I thought it'd be fun to have one host and 1 augment. And really what we did is we said, OK,</v>
+
+00:10:34.630 --> 00:11:06.010
+<v Mark Rosewater>we, we didn't, we didn't say had to be any color. The only rule I said is I wanted them to be different colors, not the same color. I wanted to add a host and augment and not necessarily to the same color. So what we did is we looked at all the effects that we had done because we made a whole bunch of hosts. So hosts, the way hosts work, for those who don't know, they haven't entered the battlefield fact that does something and then an augment creature you can attach to it kind of like an aura, but it changes instead of the the host all say when it enters the battlefield effect and you change the trigger from when it enters the battlefield</v>
+
+00:11:06.090 --> 00:11:35.900
+<v Mark Rosewater>different trigger. So the tricks are making new host in augment creatures is finding new effects and new triggers. So this is the host. So we're trying to find a new effect. So one of the things that I wanted to do was I was eager to find a effect that would combo nice with host and augment, meaning I thought it was nice to make another host or augment that would interact in a way that that would play nicely with host an augment. And when I looked at all the effects, we wrote all the effects out.</v>
+
+00:11:36.090 --> 00:11:37.330
+<v Mark Rosewater>You realize that</v>
+
+00:11:38.830 --> 00:12:06.500
+<v Mark Rosewater>we had not one of the things we hadn't done was reanimation and white gets to reanimate small things. And so the and one of the cool things is augments don't have a converted mana cost. So usually white raises CMC two or three or two usually unless so the idea here was it's going to get small things, but all augments are a converted man across the zero. So unless you get back any augment, because they are, they are technically creatures</v>
+
+00:12:08.260 --> 00:12:38.430
+<v Mark Rosewater>and we made it that the reason why you you X out first. So it was an augment, then you can play it cause it if you just put on the battlefield and augment, it would just die right away because it doesn't have a creature on You have to in order to augment. We have to tell you that you can augment. So we we do. But the neat thing about this is it if you're just reanimated small creatures, you still can do that. That's fun. There are a bunch of hosts. There are there are small creatures. But the idea that we then combine it to work with augment. Now it just is a really good card in your argument because it interacts with all your augment cards and it allows you to sort of</v>
+
+00:12:38.530 --> 00:12:40.180
+<v Mark Rosewater>back augments that you've lost.</v>
+
+00:12:43.390 --> 00:13:12.440
+<v Mark Rosewater>The other thing is once we decided that's the effect we knew was going to be in white, and then we spent some time trying to figure out would be a cool white creature. I think we ended up being going with the Turkey because we thought it was funny. I think we thought it was funny. Yeah, I don't remember exactly. I we did think for a while was there any creature that made sense with the effect, But it's really a weird effect. There's nothing that naturally. So we're like, OK, it's not necessarily going to make like</v>
+
+00:13:12.560 --> 00:13:42.720
+<v Mark Rosewater>there's no creature that makes sense that it brings back with pictures. And so we just make something funny because the host, I've been the combination, then we're kind of funny. And so turkeys funny. Turkeys are funny. So we decided just to make it a Turkey. Note that it is a creature bird. Umm, one of the things that all that we've done in the old unstable back in the day was birds, whatever type they were. So for example, there was a chicken theme in Unglued. So all the chickens were chickens. And so I made the call because</v>
+
+00:13:43.130 --> 00:14:13.920
+<v Mark Rosewater>we had did thing called the great creature up a grand treasure update many years ago were all all the black border non bird bird turn into just bird. So instead of being a hawk or being a Falcon, you just became a bird. But because the silver border wasn't done back then, because they just did black border, the creature types and sober had never changed. So when we were redoing this product and reprinting things, I made the call to that we should just move all birds to birds. So for example, chicken a la king, which is in this product, which is a chicken Lord</v>
+
+00:14:14.060 --> 00:14:37.760
+<v Mark Rosewater>got changed from helping chickens to helping birds and and he himself became a bird. So by the way, chicken a la king is a very strong card. We've now we now there's now a the strongest bird Lord is not chicken Ala king. Very strong card. If you don't fight, if you want to play a bird tribal deck and you have access to silver border cards, I would play chicken on the king. Anyway. So we we did make strutting Turkey a bird.</v>
+
+00:14:39.650 --> 00:14:41.480
+<v Mark Rosewater>Anything else with this? I think that is it.</v>
+
+00:14:42.930 --> 00:14:46.780
+<v Mark Rosewater>Next, Circadian Night owl 3 white white</v>
+
+00:14:47.720 --> 00:15:17.870
+<v Mark Rosewater>444 legendary creatures, a bird knight. It's got nightlife link, so damage dealt by Knights you control also cause you to gain that much light. So essentially gives life link tonight but in a fun way. And then there's two abilities for a white man, Circadian night out gives vigilance until end of turn. Actually this build only from sunrise to sunset. And for black mana Circadian night owl gains flying blind of turn, actually this build only from sunset to sunrise. So during the day that's vigilance for the night in his flying. So some people ask why</v>
+
+00:15:18.240 --> 00:15:32.500
+<v Mark Rosewater>during the day, the answer was so obviously owls are nocturnal. We like the idea that it flies at night because they're internal, and that that's when owls actually fly. That meant we we needed to give it some ability in white that made sense</v>
+
+00:15:34.020 --> 00:15:53.300
+<v Mark Rosewater>and vigilance seemed to be the best white things. The idea is at night, it's isn't it's tree sort of keeps watching at night and it leaves its tree because it's external flies around. But anyway, the that that is why we we thought that they played the nocturnal it should fly. We talked about swapping them. Maybe, you know,</v>
+
+00:15:53.990 --> 00:16:24.890
+<v Mark Rosewater>maybe it gets during, but the other thing, ohh, the other thing we liked is we liked the idea that the white activation cared about day and the black activation cared about night. That I mean, from a flavor standpoint that that seemed relevant, like literally whites, the sun, right. So we like the idea that the it's a creature that's white and black. Ohh, While we're here, let me talk about the the enemy commanders. So one of the things that I want to do in this product, since we were making new cards, is make some things that we hadn't made that I know people want.</v>
+
+00:16:24.980 --> 00:16:45.570
+<v Mark Rosewater>It's over border. One of them is enemy colored legendary creatures commanders. We made ally commanders in unstable because the we ended up making factions that were allied for various reasons, but we had never made allied that there wasn't any ally legend silver border commanders. So I wanted to fix that.</v>
+
+00:16:46.630 --> 00:16:51.850
+<v Mark Rosewater>The challenge was the product where 530 card monocolored decks.</v>
+
+00:16:52.650 --> 00:17:02.220
+<v Mark Rosewater>So the solution I came up with was, OK, what if we make a card that has an activated ability in the color, you know, or website that has an ability, does that be activated? But</v>
+
+00:17:03.000 --> 00:17:21.290
+<v Mark Rosewater>we'll make a card that that can function, you know, that can function like if you just have white, this is a 4/4 creature that at least during the day, you can get vigilance too. And it has life like I mean, but but knife the night, it's a night. So it it gets itself lifelink</v>
+
+00:17:23.390 --> 00:17:24.440
+<v Mark Rosewater>and</v>
+
+00:17:25.720 --> 00:17:37.690
+<v Mark Rosewater>so we want ohh, it's actually let me back up a little bit. So anyway, so we knew we wanted to make so I knew I needed recycled them out and we knew we needed a white creature that had a black activation, you know, in blue creature with red activation and so on.</v>
+
+00:17:39.380 --> 00:17:48.410
+<v Mark Rosewater>I think early on I think Gabby had made a card called Night Owl. We liked the pun and umm,</v>
+
+00:17:50.430 --> 00:17:55.780
+<v Mark Rosewater>we like we like sort of nodding the pop culture. The the idea of nights that are birds is there's the popular,</v>
+
+00:17:58.560 --> 00:18:26.370
+<v Mark Rosewater>there was a popular series of books and there's movies and there's there there have been riffs on this that the idea of birds that serve as nice as something that's shown up in pop culture and that the idea of a night owl just seemed funny because obviously NIGHT night owl, someone who stays up at night. And then when we had to go name him, we decided to use SYR from Eldran, Sir. And so I managed to come up with the idea of circadian, because circadian is the biorhythms. Anyway,</v>
+
+00:18:26.950 --> 00:18:30.020
+<v Mark Rosewater>this is probably my favorite name that we've ever come up with.</v>
+
+00:18:31.900 --> 00:18:33.810
+<v Mark Rosewater>Circadian Night Owl is</v>
+
+00:18:34.710 --> 00:19:05.950
+<v Mark Rosewater>from a punch standpoint, I'm very happy with it. Anyway, so we liked the idea that a 2 activations, 1 the care about day one that cared about night. We felt that the night was slightly stronger than the day from a prospect like flying, a little bit stronger than vigilance. We like the idea that it's a night house with a little better at night. So the idea is it's usable in mono white. The other thing you'll see is we did help you. You mix your two decks together. So some of the time you might mix the second color</v>
+
+00:19:06.020 --> 00:19:13.580
+<v Mark Rosewater>and and if not, we solve that problem. I'll get to that. But we also came away for you to help you occasionally activated in a deck that didn't have that color.</v>
+
+00:19:15.920 --> 00:19:32.330
+<v Mark Rosewater>But anyway, yeah, we ended up picking flying cuts now and pick up vigilance because we needed something in white. We talked about first strike so that the options were first strike. We we gave life. Ohh. The reason that we gave lifelink at the base ability is because of the black and white creature life links in both black and white.</v>
+
+00:19:33.790 --> 00:20:04.210
+<v Mark Rosewater>It's true that flying is in black and white, but we felt that was OK. And then so we were left with vigilance and 1st Rick, I think, and vigilant just played better than first strike. I mean, first reaction a little more 90 we got that we played with first strike. It just was it just I don't know the visual into playing better. So anyway, that is circadian night owl next Alexander Clamilton estate. So a 04 legendary creature, a clam folk advisor rebel whenever you cast a wordy spell Scry.</v>
+
+00:20:04.280 --> 00:20:07.830
+<v Mark Rosewater>2 So I spell his wording if it has four more lines of rules. Tax</v>
+
+00:20:08.510 --> 00:20:21.540
+<v Mark Rosewater>one hour. Tap Choose target creature you don't control. Reveal the top card of your library. Alexander Clamato gets plus X plus until end of turn, where X is the number of lines of rule text on the revealed card. Alexander Hamilton fights that creature.</v>
+
+00:20:22.350 --> 00:20:40.760
+<v Mark Rosewater>OK, so the the story of this card is when Gabby was originally working and doing concepts, one of the things I said to her was I really wanted a clam folk. We had sat down ahead of time and I'm like ohh, I want to have an enemy cycle thing. I want I wanted to do A5 car host augment creature, which we'll get to.</v>
+
+00:20:42.210 --> 00:20:55.680
+<v Mark Rosewater>I I think I had brought up the night owl joke. You know, there's certain things that we we brought up and said, you know, there's something here that might be fun. And one of the things I said is I wanted to have a clamp folk. That's one of things I said I wanted to have.</v>
+
+00:20:57.900 --> 00:21:27.070
+<v Mark Rosewater>So I think the one that the the first pass that Gabby made was called Clamity Jane, which is a play on Calamity Jane, which was a sharpshooter, a woman from the Wild West. The problem with it was it just not enough people know Calamity Jane. I went around and asked a little bit and it was one of those things where the people that knew, I thought it was very funny, but not in the people knew Calamity Jane. So I went to the pin. I said, OK guys, we need a funny.</v>
+
+00:21:27.300 --> 00:21:56.480
+<v Mark Rosewater>He said he's going to start, let's come up with a funny Clam name and then we'll design to match the name. And Chris Mooney pitched Alexander Clamilton Estate and I literally said ohh, can we, we can stop. We found our name. Now let's figure what Alexander Clamilton does. So this design was a combination of Chris and Ari. Me. Those are the Chris and Ari both were finalists and Ari one of the Great Designer Search 3.</v>
+
+00:21:57.520 --> 00:22:00.440
+<v Mark Rosewater>So the real thing is, OK, what do we know about Alexander Hamilton?</v>
+
+00:22:01.390 --> 00:22:02.280
+<v Mark Rosewater>He's a writer,</v>
+
+00:22:02.990 --> 00:22:08.480
+<v Mark Rosewater>died in a duel, so we thought it'd be fun to play into those two aspects of him. So</v>
+
+00:22:09.600 --> 00:22:36.470
+<v Mark Rosewater>I think Chris was one that recommended the idea of him caring about wordies vowels. So word is a mechanic that first showed up in unhinged that showed up again in unstable and word. He just cares about something. Have four more lines of rules tax doesn't count. Reminder tax doesn't count flavor tax. So anything italicize it doesn't count. But the way the rule works is if a line has at least one word of non italicized rules tax, then that counts as a line of of rules tax.</v>
+
+00:22:37.120 --> 00:22:39.270
+<v Mark Rosewater>So anyway, um,</v>
+
+00:22:41.220 --> 00:23:10.450
+<v Mark Rosewater>the so we Chris came up the idea of a cannibal worthy spells and then we knew we wanted one kind, some kind of dueling mechanic, and we thought it was cool because you were activating it in red. If it was, if this was the blue cards, the blue active in red that it could fight because green and red have fight. And then our he came up with the idea of making him a 04 and then he gets a boost based on how wordy the card is that you reveal. Which means that his scrying can be irrelevant because if you scry you</v>
+
+00:23:10.520 --> 00:23:22.100
+<v Mark Rosewater>in place things atop the library and know that I have a wordy card coming so that I could fight something. Anyway, this card came out great. Ohh. The other fun thing was obviously it's a clam focus of the clam.</v>
+
+00:23:23.300 --> 00:23:34.990
+<v Mark Rosewater>I think we originally made it a clam folk advisor and then Chris said can we make it a rebel? And we, and we, we said long as it fits, we can make it a rebel and fit. So we made it a clam folk advisor role. I think we even, I think we squeezed the</v>
+
+00:23:35.600 --> 00:23:37.990
+<v Mark Rosewater>the font size down a little bit to get Rebel in.</v>
+
+00:23:41.970 --> 00:23:44.760
+<v Mark Rosewater>We did have all sorts of fun flavour text, by the way, for this card.</v>
+
+00:23:46.180 --> 00:24:15.890
+<v Mark Rosewater>I think the one that Chris wrote that we were going to include was who lives, who dies, who shells your story, but it just didn't fit. This is a worthy card. It just didn't fit. OK, next Bob, Bob Bevy of Beebles 3 blue blue for legendary planeswalker Bob and his loyalty has an* So as Bob have you, Peebles enters the battlefield, create 411 Blue Beetle creature tokens. The number of loyalty tokens on Bob is equal to the number of Bibles you control.</v>
+
+00:24:16.140 --> 00:24:24.740
+<v Mark Rosewater>State or sacrifice peoples whenever Bob gains or loses loyalty. Plus one up to X target people's can't be blocked this turn, where X is the number of cards in your hand -1 draw card.</v>
+
+00:24:25.580 --> 00:24:55.050
+<v Mark Rosewater>OK, so one of the things I said early on though, I wanted to do another planeswalker, but I wanted to do an unplanned Walker, right? I wonder something that. So I actually went to the franchise team with a bunch of wacky ideas. Some of the wacky ideas of like maybe we would do that, but one of them was a collective of Beebles and they're like all yours. So we don't do Bieber, A we don't do Beebles in blackboard because a little too silly and B, the idea of a collective is little weird for planeswalkers.</v>
+
+00:24:55.460 --> 00:25:04.500
+<v Mark Rosewater>I mean, maybe, maybe, maybe we we do a collection of something more serious. We weren't gonna do beetles. So anyway, I had full range do beebles. So I came up with the idea</v>
+
+00:25:06.020 --> 00:25:08.290
+<v Mark Rosewater>many, many, many years ago.</v>
+
+00:25:09.250 --> 00:25:11.950
+<v Mark Rosewater>Richard Garfield made a game,</v>
+
+00:25:13.520 --> 00:25:43.870
+<v Mark Rosewater>you guys remember Gleemax for those remember that we were going to make games online. We were going to have a a portal, like a game portal, everything called Gleemax. It never ended up working out. But anyway, we made a bunch of games for it and one of the games with game called the Goblin game and Richard and idea. I don't think this actually got executed in the goblin game, but Richard, an idea inspired by the goblin game where the idea was your hit points for the number of goblins you had and the way you could tell how much life you had was how many goblins you had. And I always thought that was a cool idea.</v>
+
+00:25:43.940 --> 00:25:58.760
+<v Mark Rosewater>So I wanted to apply that to a planeswalker. I love the idea that the loyalty was a number of beetles you had. This is it's it's a collective of beebles that that planes walk across the universe, at least the universe. And so the idea was that</v>
+
+00:26:00.280 --> 00:26:31.150
+<v Mark Rosewater>you would enter with someone like whenever you gained loyalty, it made a people token, created people token, one when people token, and whenever it lost loyalty, you had a sacrifice of people token. Now be aware if you play Bibles, there are other Bibles in the game. If you play other bee bowls, those beebles count for loyalty purposes. So if I play a bubbling Beeble, let's say, my loyalty for Bob goes up because that is a B ball. And if I have to sacrifice a bee ball, I can sacrifice any people. It doesn't have to be a token. It could be a real card.</v>
+
+00:26:33.010 --> 00:27:02.460
+<v Mark Rosewater>So the idea here was we needed, we ended up deciding to have two abilities because it had the main the main ability work. So one of them was we wanted a possibility into my instability. So the possibility made the people and the miners ability lost. You people get sacrificed people for the plus, but there's one of people's defining qualities is unblock that they're hard to block. That's that's been the one defining people quality. And so we liked the idea that there be some quality that determine how hard the peoples were to block.</v>
+
+00:27:03.400 --> 00:27:35.070
+<v Mark Rosewater>And the idea is if I, if I get it, if I'm generating enough Peebles and I make them unblockable, then I can attack them by Peebles. Then we decided that we love we wanted the sacrificing the Bible to be something relevant that you really want to do. Draw cards seem clean to be peoples have always been blue. This one to be a amount of blue card and draw cards seemed like a clean reward which would help you. And then once we knew that, we decided, OK, the unblockable thing will be cards in hand. So the idea is as you sacrifice peoples to get more cards in your hand, you then enable the other people's you have left to make them unblockable and make it easier to make them</v>
+
+00:27:35.160 --> 00:27:35.760
+<v Mark Rosewater>Dragon Ball.</v>
+
+00:27:37.960 --> 00:27:45.200
+<v Mark Rosewater>The other thing was originally it was legendary planeswalker bevy of Beebles. And I'm like, no, no, no, no one's calling. I mean,</v>
+
+00:27:45.910 --> 00:28:15.900
+<v Mark Rosewater>no one's gonna refer to this as bevy of Beebles. This is Bob. And so I said, come on, legendary creature Bob. So anyway, I I believe you call him Bob. I mean, technically Bob sensor bevy peoples, but kind of like BFM stands for big furry monster, but you called FM. So I expect people call this Bob. OK, next rings a bell 2 blue, blue. It's an enchantment SO4 metal to which is blue enchantment As rings a bell enters the battlefield. Choose a word with four more letters as you say the chosen word for the first time each turn</v>
+
+00:28:15.990 --> 00:28:20.490
+<v Mark Rosewater>and upon of a ring or imitate a belt within 5 seconds when opponent does draw card.</v>
+
+00:28:21.310 --> 00:28:51.310
+<v Mark Rosewater>OK, so this is there's a card called goblin swat team that I always like. So goblin swat team was if you could say the words Galvin swat team without your opponent being aware of it, like they they had five seconds to swat the card. And I thought that was a fun card. So I wanted to make a little more broad open-ended version of that card. And so the idea is that I get to set the word and then if my opponent doesn't catch me saying the word once per turn. So the idea is once I try it once the turn</v>
+
+00:28:51.380 --> 00:28:52.880
+<v Mark Rosewater>I said I I can't try it again.</v>
+
+00:28:54.300 --> 00:29:00.040
+<v Mark Rosewater>So once return, I can try to sneak this word in conversation and that my opponent doesn't notice.</v>
+
+00:29:02.250 --> 00:29:02.880
+<v Mark Rosewater>Then</v>
+
+00:29:03.910 --> 00:29:21.110
+<v Mark Rosewater>I get a draw card. So really, the little game you're playing is OK, I'm gonna say some word. You gotta be vigilant of it. And if I say that word. But now the nice thing about this, unlike gotcha. And we didn't end up using any gotcha cards, by the way, because gotcha was mistake. Gotcha keeps you from interacting, keeps you from talking</v>
+
+00:29:22.030 --> 00:29:30.720
+<v Mark Rosewater>rings a bell, makes you talk, makes you, in fact, makes you want to talk and talking more fun than not talking. And this card is actually</v>
+
+00:29:32.760 --> 00:30:02.990
+<v Mark Rosewater>it is it is A to execute it properly requires some subtlety That is not just like I say the word every turn, they'll just be vigilant of that. I need to pick a word that's a little harder to track. And then I need to talk about like I if I try to do it every turn, I'll remind them every turn that they have to be vigilant. But if I sort of let it turn to go by where I'm just focusing on the things, I can maybe sneak it in calmly in the way they don't recognize the negative the car. So I love the idea that originally in God's watching get a swat the card. I'd like something that's a little more</v>
+
+00:30:03.070 --> 00:30:15.490
+<v Mark Rosewater>ah, audio to it. And so originally my when I originally the card, I'm just like, go get a bell. And because I imagine like the little bell, like when you go to a hotel, you ring the bell. That's why I imagine one of those belts</v>
+
+00:30:17.040 --> 00:30:36.520
+<v Mark Rosewater>none, but I realize that OK, I gotta write this. So if you don't have a bowl, So we didn't said OK, well, either ring a bell or imitate a bell. I think originally even he said for you to go Ding. I think that we in the in the original version said either ring a bell or go Ding. This one just sources imitated all imply that you know whatever belts on you want to make</v>
+
+00:30:37.850 --> 00:30:42.930
+<v Mark Rosewater>thing I would recommend. But I would say by the way you're gonna play with if you gonna play this card, bring a bell,</v>
+
+00:30:43.760 --> 00:30:58.780
+<v Mark Rosewater>especially the little the little bowl, like the little bell like at a hotel like Ding, that'd be awesome anyway. And then once we decided to have the bell incorporated into it, having the name does make reference to that. So it rings a bell.</v>
+
+00:30:59.930 --> 00:31:07.780
+<v Mark Rosewater>Isabel is expression means it's familiar. So the idea that I have a word that I keep saying, I thought that was a clever name. Alex, My name. OK,</v>
+
+00:31:09.440 --> 00:31:10.650
+<v Mark Rosewater>OK, next</v>
+
+00:31:13.920 --> 00:31:41.250
+<v Mark Rosewater>a Cornelia fashionable filter 3 in a black for 3/3 legendary squirrel creature. Whenever you cast a spell with a squirrel in its art, you get an acorn counter, the little symbol of an acorn. Whenever it's grow you control enters the battlefield or dies, you get an acorn counter. So 2 black tap pay X acorn counters tiger creature gets minus X -, X liner turn. 2 green tap pay X acorn counters tigers plus X + X no enter turn.</v>
+
+00:31:42.170 --> 00:32:09.530
+<v Mark Rosewater>OK so I knew that I wanted to have one of the things that Unstable didn't do that a lot of people been asking for is a squirrel commander. So I knew I wanted to make and squirrel commander that not only was a legendary squirrel but cared about squirrels. And so I knew I needed to make that. I knew it needed to be black and green because black and green are the colors that squirrels are in and I was doing enemy colors. The way it ended up working out</v>
+
+00:32:10.170 --> 00:32:34.200
+<v Mark Rosewater>when we mapped it out was that black had green activation. So that had like, yes, there was more squirrels in green there in black. So like in a vacuum probably would be a green card with a black activation. But by the way, our cycle worked out, it had to be a black car, the green activation. So I I was trying to find a way to reward you for playing the squirrels. And I also recognize there was another problem, which was</v>
+
+00:32:35.470 --> 00:32:39.880
+<v Mark Rosewater>there's not that many squirrels. Like let's say you're going to make a squirrel commander deck. I think there's like</v>
+
+00:32:40.770 --> 00:33:11.360
+<v Mark Rosewater>22 cards that are like R squirrels or make squirrels. There's a few other cards that generically make tokens so they those can make squirrels like bull rush laboratory, stuff like that. So there's a few other cars also that commissions, but there's not there's there's not enough to fill out an entire deck with. So I came up the idea of not just rewarding squirrels, little squirrels, but also cards that picture squirrels because caring about art is not something that black border can do, but silver water can and does. So I thought it was fun</v>
+
+00:33:11.430 --> 00:33:13.350
+<v Mark Rosewater>care about that and like</v>
+
+00:33:14.580 --> 00:33:45.180
+<v Mark Rosewater>like, for example, there was a card, a goblin haberdasher in unstable that cared about hats and that was a fun car. So anyway, I like the idea of carrying my art. It just made more cards relevant for the squirrel deck. Now given, yes, it only comes with green and black cars. It's green and black commander, but there's a number of green and black cars that squirrels in them. And so it's another little task they head out to find. And then the idea was, I love the idea that you you gained a counter. By the way, originally I just had it</v>
+
+00:33:45.250 --> 00:33:47.970
+<v Mark Rosewater>the, I think I just had, I mean acorn counter. And then</v>
+
+00:33:50.120 --> 00:33:58.850
+<v Mark Rosewater>James Arnold, who does a lot of our graphics said, but when we find if like energy, we made made it a counter like like a physical and they made a little acorn symbol, which is awesome. So</v>
+
+00:34:00.380 --> 00:34:31.780
+<v Mark Rosewater>and then the idea I liked was you could you acquired these counters and then there were two activities, one in black and one in green so that you had different ways to use it. Once I knew we were in black and green. I mean, I liked the idea of is there something that feels connective like that? Either the two things work together or the two things feel connected to each other. And then it dawned on me that I could do minus X -, X and plus X + X. So the idea is if you're playing this in mono black, like in the half deck or something, OK, look plays squirrel. She collects squirrels and she can kill</v>
+
+00:34:31.850 --> 00:35:02.410
+<v Mark Rosewater>things. And then if you have green, you also can make things bigger. I will admit that in the squirrel deck, there's there's more squirrels in between. There are black. So it it is not. Now the good news is if you play a card that is a squirrel, that squirrel in the art, the the advantage there is if you get a acorn, because it's in the art, you get acorn from coming into play and you'll later get a acorn when it leaves. So a squirrel, which most likely is pictured a squirrel in it gives you free counters.</v>
+
+00:35:02.860 --> 00:35:21.110
+<v Mark Rosewater>And then if you happen to get a squirrel that doesn't picture a squirrel, which is harder to do, but there might be one or two. I'm it might be something more like I'm something that generates squirrels, like lowers laboratory. I would get 2 counters. And then if I have something, you know, like the what's the plus 7 + 7 that has giant squirrel</v>
+
+00:35:24.630 --> 00:35:53.020
+<v Mark Rosewater>anyway? Ohh, might have, might have that has a giant squirrel that gives you we'll get you one counter. Anyway, I was happy with how this came out originally in the name of the card, by the way, was a Cornelia goth squirrel, as in goth girl. But we realize that different people have squirrels differently. There's a lot of accidents and that not everybody got squirrel girl. How I say it rhymes, but not everybody says it that way. Also, by the way, I was looking for a name for the the creature</v>
+
+00:35:53.180 --> 00:36:21.410
+<v Mark Rosewater>and I like the idea of taking a squirrel word like finding a name and a squirrel name and combining them together. And then what I realized that acorn started with CORN like ohh. Is there any names that start with? And so there was Cornelia and Cornelius. And so I decided I ended up liking Cornelius sounded better to me. So I made 8 Cornelia. I love her name. Anyway, I'm very happy with her name and that it really is a squirrel word with a a name. So I thought that was funny. OK, next</v>
+
+00:36:22.090 --> 00:36:42.760
+<v Mark Rosewater>bat. So it's it's a creature, it's a bat, it's an augment. So it's it grants plus 1 + 1. It is flying at the beginning of each end step if an opponent lost three or more life this turn. And then it's augmented one in a black. And if you augment it, you can reveal from hand combine it with target host and you augment only as a source. So we knew we wanted to do an augment.</v>
+
+00:36:46.400 --> 00:36:49.710
+<v Mark Rosewater>Somehow I really got in my head that it be funny to do a bat.</v>
+
+00:36:50.570 --> 00:36:58.000
+<v Mark Rosewater>Um, it combines with other cards and very fun ways. And so I think I said early on that I thought that was funny.</v>
+
+00:36:59.200 --> 00:37:04.550
+<v Mark Rosewater>Once again we went and looked at all the inputs to figure out what inputs we hadn't done. Um,</v>
+
+00:37:05.110 --> 00:37:20.490
+<v Mark Rosewater>and the idea here was that black causes loss of life and so, and, and damage does loss of life too. So we like the idea of there was another one that cared if you damaged them. And now it's like, well, if you do enough damage, but we can do a bigger effect.</v>
+
+00:37:22.040 --> 00:37:22.270
+<v Mark Rosewater>Well,</v>
+
+00:37:23.600 --> 00:37:50.800
+<v Mark Rosewater>that we can make it. We can make the creature a little bit better in grand fly and plus 1 + 1. So it enhances your creation fun way. And then the effect doesn't happen quite as often, but you're enhancing your creature so that that has value to it. And anyway, I think, I think we came up the idea of doing bat pretty early on. And when I was looking at what buildings we could do, this made sense because the idea of vampire bats and they suck on your blood stuff felt some kind of like loss of life made sense with the bat. So I like that</v>
+
+00:37:51.870 --> 00:38:21.150
+<v Mark Rosewater>next Infernus Bonnington, Infernus Bonnington the 3rd Esquire 10 and a black so 11 mana total, one of which is black. It's a 99 creature, a demon beast grandchild. So demon is crossed off and beast is there and beasts crossed off in demons there. I'll give you that in a second. Flying first strike, trample, haste. The spell cost 3 less to cast for each cardio. Revealed this turn when Infernus wanted the third Esquire enters the battlefield. You may say I'm here if you do it deals 3 damage to target player.</v>
+
+00:38:22.020 --> 00:38:41.530
+<v Mark Rosewater>OK so there was a card in Unglued called Infernal Spawn of Evil based on a sketch that Ron Spencer had sent in for another card as a joke. He I mean he was doing some nasty creature and sent in this little mouse sipping cocoa. We thought that was very funny. And so we</v>
+
+00:38:42.570 --> 00:38:45.080
+<v Mark Rosewater>we use that, you know, we</v>
+
+00:38:46.510 --> 00:39:10.900
+<v Mark Rosewater>I, when I was making unglued, I said, oh, we got these that are set to run special. Please, please make this. Are you sure? Then in unhinge we did infernal spawn of infernal spawn of evil, which was infernal spawn of evil and their son. So father and son. We had talked about doing the third one in unstable. I we didn't come up with a design that worked and but a lot of people like ohh, I can't believe you didn't the third. And so</v>
+
+00:39:11.540 --> 00:39:21.110
+<v Mark Rosewater>that is one of the things that people most said they were sad to not see an unstable. So I decided to make it. Of course, we went to run Spencer, who once again nailed it. We</v>
+
+00:39:22.370 --> 00:39:31.920
+<v Mark Rosewater>didn't have the space to put Infernal Phantom, Infernal Spawn of Infernal Spawn of Evil. We talked about it and then someone came up with Infernius Spawnington III, Esq the third Esquire. We thought that was funny and, and, and it fit on the line.</v>
+
+00:39:33.410 --> 00:39:45.790
+<v Mark Rosewater>I knew, I knew that I had a, one of the things that we're trying to do is when you're making a third car decisions, you have to build on it. So the first one was 77. The next one was an 88. That'd be a nine nine. The first one,</v>
+
+00:39:46.500 --> 00:40:15.390
+<v Mark Rosewater>umm, I think it said demon and demon was crossed up said beast. The second one was beast was crossed up said demon, which was us making fun of the fact that when Andrew first came out, we've got rid of the demons and we've changed demons to other things I've said of demon was being and the second one we made fun of that demons were back instead of does not be demon again. So this one both has beast crossed offices, demon and demon crossed offices beast referring both those before and grandchild just to tie in. That gives a grandchild and then flying first strike, trample, haste.</v>
+
+00:40:17.390 --> 00:40:30.220
+<v Mark Rosewater>The first one I remember exactly, the first one had two of those abilities. The second one had three of those abilities. And they each time we add another ability, meaning they've inherited from, they've inherited the ability from there</v>
+
+00:40:32.200 --> 00:40:44.050
+<v Mark Rosewater>parents, you know, from from the grandparent parent. They you know, they, they inherited the building. They they got something new. And then the tricky thing is infernos wanted evil could trigger from being in your hand. You would say I'm coming</v>
+
+00:40:44.810 --> 00:41:14.920
+<v Mark Rosewater>and then the infertile and spawn in front people could trigger from your library. I'm coming too. And so we like the idea of this one does something when it shows up. So it says I'm here. And so the idea is when it shows up, it does damage and then each one costs more than the one before it. So we had we had to go up in the cost, but we gave it an ability to help you. Umm and because the other cards reveal themselves to make this card play with those cards, we said, OK, well, I get a discount for revealing things. So</v>
+
+00:41:15.010 --> 00:41:23.590
+<v Mark Rosewater>if you're playing with infernal spawn of evil or infernal spawn of infernal spawn of evil, it helps you make this cheaper to get it out. So so I like it that all in that play together in a way that's that's</v>
+
+00:41:25.910 --> 00:41:27.830
+<v Mark Rosewater>OK. Next</v>
+
+00:41:28.820 --> 00:41:37.090
+<v Mark Rosewater>abstract and Guinart. So one of the themes that we were trying to do themes from all three,</v>
+
+00:41:39.060 --> 00:41:53.750
+<v Mark Rosewater>from all three onsets. Uh, and so this is a, like I talked earlier about doing the clams from glued, one of the themes from unhinged. Unhinged was kind of tricky because the major mechanic was</v>
+
+00:41:56.540 --> 00:42:11.230
+<v Mark Rosewater>gotcha. I ended up not liking gotcha thing was a mistake. So I didn't want bring gotcha back. We also had fractions and fractions and things were half fractions didn't quite work out as well as I'd hoped. They were a little harder to to work. So we didn't end up doing fractions here either. So</v>
+
+00:42:12.360 --> 00:42:35.410
+<v Mark Rosewater>what could we do? Well, one other thing we hadn't on Hinge was caring about artists. Now, a lot of the ones in Unhinge want you to play the same artist, but I wanted this to work within this product where I couldn't guarantee you'd have the same. I knew you would have the same artist. So instead, this one cares about having different artists. So when you build the abstracted one art deck, you want to have lots of different arts. You don't want all the same artists.</v>
+
+00:42:38.520 --> 00:42:51.150
+<v Mark Rosewater>OK so so it's one in a red. It's a 11. It's a creature art lizard. Whenever you cast a spell, note the 1st letter of his artist name. If that letter wasn't already noted. Put a plus and planner on abstract to gunner.</v>
+
+00:42:51.820 --> 00:43:10.920
+<v Mark Rosewater>OK so the idea is every time I play a spell, assuming the spell I play. So when it says the first letter, whatever its name of the artist is, whether they have one name or two names, whatever the 1st letter in the name is, if they only go by one name, the 1st letter of that name. It's not saying the 1st letter of the first name, it's saying the 1st letter of the name. So whenever the artist name as</v>
+
+00:43:11.590 --> 00:43:21.970
+<v Mark Rosewater>recorded on the card. So if your name is Mark Rosewater because he designed the car or I'm sorry he illustrated the car once, then it would be M.</v>
+
+00:43:22.670 --> 00:43:49.100
+<v Mark Rosewater>But let's say the next time, let's say I I somehow call me back and I get a new art and next time I'm just Rose Water. That would be R because the first letter in that and you literally have to look at the name of the card. So if someone uses a pseudonym or changes how they refer to themselves, it literally the credit on the card. If more than one artist than the card, you get into the 1st letter of each of the artists. So yes, this card loves card illustrated by more than one artist. Not a lot of those magic, but there are some.</v>
+
+00:43:50.550 --> 00:44:10.240
+<v Mark Rosewater>And then the idea is you record it and the idea is overtime it gets bigger and that what the what it wants you to do is build a deck using as many different letters as you can spread out the artist. So it's a really, I love having very weird quirky asks because it definitely gives you something where you're you're doing something a little different.</v>
+
+00:44:13.050 --> 00:44:15.730
+<v Mark Rosewater>And anyway, the</v>
+
+00:44:16.620 --> 00:44:26.130
+<v Mark Rosewater>this card isn't, I mean, obviously he will play well in the I mean, one of the challenges by the way, of this product was I was trying to make cards that I wanted people to play with and build decks around.</v>
+
+00:44:27.370 --> 00:44:57.040
+<v Mark Rosewater>The challenge is that also existed in the deck. Like a Cornelia has this issue too, which is she really, really wants lots of squirrels. Well, this product is some squirrels, especially. We play black and green together, but it's not infinite squirrels. And so, you know, a Cornelia is OK in this project, but she's way, way better if you go build something with her Abstract Iguana was similar in that to optimize it, you really want to build a deck around it. But but because there's a lot of different artists in these acts, I mean, England will play just fine in in the</v>
+
+00:44:57.130 --> 00:45:02.040
+<v Mark Rosewater>the economy is a little more of a challenge. But I, I really, really wanted any a squirrel or so</v>
+
+00:45:04.560 --> 00:45:17.370
+<v Mark Rosewater>I tried as much as I can to make the cards playable in the in the deck product that they're being played. And obviously, but I also kept an eye to it was OK to make cards and also sort of nodded towards something bigger. I'm saying I, I thought that would, that would be OK.</v>
+
+00:45:18.170 --> 00:45:18.630
+<v Mark Rosewater>Umm</v>
+
+00:45:20.470 --> 00:45:49.640
+<v Mark Rosewater>Anyway, um, so I'm almost to work here. I originally thought this was going to be 1 podcast, but as I'm I, I'm almost to work and I'm at 40 minutes. So this is not going to be 1 podcast. So I am going to just wrap up here. I will do the rest of the cards next time. So I have the rest of red. I have green, I have a land to talk about and also there's a few other stories. I, I will when I next time</v>
+
+00:45:49.820 --> 00:45:56.560
+<v Mark Rosewater>there's, there's a few larger stories that I can talk a little bit about the steps. I will tell those as well. Anyway, I hope</v>
+
+00:45:57.340 --> 00:46:00.010
+<v Mark Rosewater>I mean by the time this comes out. Ohh, actually, actually,</v>
+
+00:46:00.920 --> 00:46:30.630
+<v Mark Rosewater>I actually time this correctly. I think this is going to come out around the time that you can purchase the product because I got a little behind. I'm normally I'm like 8 weeks ahead, but because of the occasion I'm only like 3. I'm currently like 3-4 weeks ahead. I'm working to get farther ahead again, but which means that this is going to come out close to. I mean, I don't know whether it's the week before, the week or the week after, but sometime around the product coming out. The the reason I just saw a little bit of pitch is this is a very fun product. If you have never played an unset,</v>
+
+00:46:30.960 --> 00:46:47.630
+<v Mark Rosewater>why have you played an unset that there's so much on goodies in this like there's 16 brand new cards. Every single basic land is brand new in the set, including full art and squirrel land, basic lands. And we, we spent a lot of time hand picking</v>
+
+00:46:48.950 --> 00:46:50.440
+<v Mark Rosewater>really fun reprints.</v>
+
+00:46:51.790 --> 00:47:23.090
+<v Mark Rosewater>I know Chris Mooney and Max McCall worked really hard on and, and Gatty worked really hard on making sure we had the, the right combination of cars from the past. Gabby spent a lot of time picking themes for the decks and finding themes, trying to find themes that went through different, different sets. Like one of the challenges is each unset. I mean, there's a few overlaps, but each onset really has its own space that's playing in. So finding things where you can get correlation between them, which is a lot of fun. By the way, it's other than in sort of unconstructed, you know, there's not a lot of times you get</v>
+
+00:47:23.160 --> 00:47:28.660
+<v Mark Rosewater>play different cards together. And so, and the, the, the,</v>
+
+00:47:29.520 --> 00:47:34.200
+<v Mark Rosewater>the combining the decks together is fun. And it really is something that,</v>
+
+00:47:35.390 --> 00:48:00.970
+<v Mark Rosewater>and if you've never played it's, it's fun. I would heartily recommend it. So anyway, there's so much goodies here. There's, there's really fun reprints and there is, I mean, I, I played this product and it brings a smile to my face every time. So if you are an unban, like, how can you not get this? If you're not an unban, this is it's a it's all once you buy the boxes, everything you need to play, you can keep playing it</v>
+
+00:48:02.510 --> 00:48:21.120
+<v Mark Rosewater>Unset already have a lot of variance built into them, but also because you can mix and match the different decks, there's lots of things that you can do. It is a very, very fun experience. So for fans, of course you get it. For non fans, this is a great way to sample on sets. Anyway, I will be back next time talking about the rest of the cards.</v>
+
+00:48:22.560 --> 00:48:52.680
+<v Mark Rosewater>Like I said, this was a this is a smaller product than most. I was only making 1 ended up being 16 cards. But it was definitely a lot of fun to do and hopefully, hopefully my enthusiasm comes through as I describe all the cards. But anyway, I'm just drove into the parking lot. So we all know that means means it's the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So guys, hope you enjoyed today's podcast and obviously we'll have another one following</v>
+
+00:48:53.410 --> 00:48:58.340
+<v Mark Rosewater>talking about the rest of the carbs. Anyway, bye bye and I'll see you next time.</v>

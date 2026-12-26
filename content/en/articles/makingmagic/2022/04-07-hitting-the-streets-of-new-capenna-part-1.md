@@ -182,13 +182,11 @@ Until then, don't get into too much trouble exploring New Capenna.
 
 ##### #919: Oath of the Gatewatch with Ethan Fleischer
 
-##### #919: Oath of the Gatewatch with Ethan Fleischer
-
 31:04
 
 I sit down with Designer Ethan Fleischer to talk about the design of *Oath of the Gatewatch*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork919_ogwwithethan_M2n8dnwu.mp3)
+[Listen and read the transcript](/podcasts/328a405e47d2473f5f53c4bc2999c17f41a0a3f61b3a82cac70d10997ff1a956) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork919_ogwwithethan_M2n8dnwu.mp3)
 
   
 
@@ -196,14 +194,12 @@ I sit down with Designer Ethan Fleischer to talk about the design of *Oath of th
 
 ##### #920: Managing the Rules with Jess Dunks
 
-##### #920: Managing the Rules with Jess Dunks
-
 32:53
 
 I sit down with Designer and Rules Manager Jess Dunks to talk about the challenges of managing the rules and dealing with me as head designer.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork920_rulesmanagingwithjess_MN237nsy.mp3)
+[Listen and read the transcript](/podcasts/fa5b9b35ca9189df94d2fcf607f1f8f235e937ecbdb5ed5b00c4ab75bdefb773) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork920_rulesmanagingwithjess_MN237nsy.mp3)
 
-*   [**Episode 918**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3) Stories from Japan
-*   [**Episode 917**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork917_lorwynwithaaron_dn28ndw1.mp3) *Lorwyn* with Aaron Forsythe
-*   [**Episode 916**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3) Card Frames
+*   [**Episode 918**](/podcasts/836db4403648681f9ddb8baa76f0fde871e529a2cebd586b9d87fb547d6f1e7a) Stories from Japan · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork918_storiesfromjapan_7snbdbyw.mp3)
+*   [**Episode 917**](/podcasts/88e0a810709e84f50c212547c90453f2569d651ae7bd200d516f19545e31afeb) *Lorwyn* with Aaron Forsythe · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork917_lorwynwithaaron_dn28ndw1.mp3)
+*   [**Episode 916**](/podcasts/f5e49d52dccbe159c13e7dcf0c81fc1fd9ca31bf052744e2391b8744bef66d92) Card Frames · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork916_cardframes_Mwuj3734.mp3)

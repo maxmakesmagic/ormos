@@ -275,6 +275,6 @@ This podcast is the seventh in my Ravnica guild series. In this podcast, I talk 
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork616_rakdos_vH84Yudi.mp3)
 
-*   [**Episode 614**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork614_lorwyncardspart4_h1nA43yA.mp3) *Lorwyn* Cards, Part 4
-*   [**Episode 613**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork613_lorwyncardspart3_Ku80btT2.mp3) *Lorwyn* Cards, Part 3
-*   [**Episode 612**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork612_lorwyncardspart2_9iU20dD3.mp3) *Lorwyn* Cards, Part 2
+*   [**Episode 614**](/podcasts/0ae98ca9b00a667460f57e2aafbd75f62f486402384739d7016ab12a0642c633) *Lorwyn* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork614_lorwyncardspart4_h1nA43yA.mp3)
+*   [**Episode 613**](/podcasts/2c4896f620cd6b91edf7e05d73db65e02dadd7a23b230a301c2993c7a05533ff) *Lorwyn* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork613_lorwyncardspart3_Ku80btT2.mp3)
+*   [**Episode 612**](/podcasts/ded9a64c88450e3dc3113bccb873c02c3af0405f893154dde06acbb75894a86c) *Lorwyn* Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork612_lorwyncardspart2_9iU20dD3.mp3)

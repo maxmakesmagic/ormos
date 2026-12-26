@@ -1,0 +1,763 @@
+WEBVTT
+
+00:00:00.620 --> 00:00:18.010
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So using my home time to talk with people of Magic's past and present about sets we made. So today I have Aaron Forsythe and we're going to talk about the making of Magic 2010. Hey, Aaron.</v>
+
+00:00:18.320 --> 00:00:18.870
+<v Aaron Forsythe>Hey there.</v>
+
+00:00:19.700 --> 00:00:26.760
+<v Mark Rosewater>OK, so this is your baby, so let's go to the very beginning. How? How did the idea to make Magic 2010 come about?</v>
+
+00:00:29.720 --> 00:00:36.130
+<v Aaron Forsythe>Well, there's the kind of printed version of that story, but I guess I can tell a little bit more of the behind the scenes part of it.</v>
+
+00:00:39.110 --> 00:00:42.830
+<v Aaron Forsythe>And to Elaine Chase was the brand manager of Magic back in those days.</v>
+
+00:00:43.900 --> 00:00:44.650
+<v Aaron Forsythe>And</v>
+
+00:00:48.530 --> 00:00:57.370
+<v Aaron Forsythe>let's see. So the 9th edition come out a few years before and the cool and you know this is back when corsets, the the enth edition corsets were all reprints</v>
+
+00:00:58.200 --> 00:01:00.920
+<v Aaron Forsythe>and one 9th edition came out. It came out in</v>
+
+00:01:02.390 --> 00:01:21.210
+<v Aaron Forsythe>Russia for the first time. We released a corset or a Magic set I think in Russian for the very first time. And so that printing of Night Edition was black bordered, whereas all of the rest of Night Edition in every other language was the normal white bordered corset that we've been doing for years. And the Russian version of the set sold incredibly well, you know,</v>
+
+00:01:22.200 --> 00:01:26.390
+<v Aaron Forsythe>to put, you know, obviously in relation to how much we expect Russian product. So</v>
+
+00:01:27.940 --> 00:01:31.560
+<v Aaron Forsythe>so when it came time to figure out what to do with 10th edition,</v>
+
+00:01:32.750 --> 00:01:39.110
+<v Aaron Forsythe>um, Elaine was like, let's just make the whole set black border. It's 10th. It's a big milestone for the corset.</v>
+
+00:01:41.310 --> 00:02:05.070
+<v Aaron Forsythe>And so 10th edition was printed all black bordered the first course set since beta that had been done in all black borders. And so I was like, OK, and whatever we're doing for 11th edition, you know, we have to top that somehow. That's just always other hopes whenever you're putting together your product lineup is that each year will be a little better than the year before. And I was like, that's gonna be a tough</v>
+
+00:02:05.840 --> 00:02:09.380
+<v Aaron Forsythe>a tough one to beat. You know, if we're just sticking with the same model.</v>
+
+00:02:10.570 --> 00:02:13.360
+<v Aaron Forsythe>We started off a little bit of blackboard it. When it's all black border</v>
+
+00:02:14.070 --> 00:02:19.550
+<v Aaron Forsythe>what what's left to make it cool? We had already had foils in the corset for several editions now.</v>
+
+00:02:21.070 --> 00:02:21.560
+<v Aaron Forsythe>Um,</v>
+
+00:02:23.130 --> 00:02:29.150
+<v Aaron Forsythe>so that got me, myself and Jake Tyce who was another guy working on the brand team. We go out to lunch once a week talking about</v>
+
+00:02:30.080 --> 00:02:40.950
+<v Aaron Forsythe>should we just is there room for new cards in the corset? Like that seems to be the the way to go to get this thing to stand out post petition and</v>
+
+00:02:42.150 --> 00:02:49.100
+<v Aaron Forsythe>that solved a lot of problems in my head. Like I I've been on a like magic should be more resonant kick for a long time,</v>
+
+00:02:50.770 --> 00:03:21.040
+<v Aaron Forsythe>especially when trying to teach new people how to play. Do we have card concepts that they recognize that helps you learn the rules because what the cards do gets you know what you imagine a a night or whatever or a Pegasus does in quote real life when you see it written out in game terms. That helps you learn those game terms and makes the game feel much more accessible than if we're inundating you with a bunch of creative concepts that you also are not familiar with in addition to rules concepts are not familiar with said OK, this is gonna be great. We can kind of</v>
+
+00:03:21.850 --> 00:03:22.410
+<v Aaron Forsythe>remake</v>
+
+00:03:23.080 --> 00:03:28.470
+<v Aaron Forsythe>Alpha using today's design sense, make some use some of the old cards that work great,</v>
+
+00:03:29.910 --> 00:03:36.080
+<v Aaron Forsythe>but make it up new cards to fill in all the gaps. And that's basically where it came from.</v>
+
+00:03:37.120 --> 00:03:39.810
+<v Aaron Forsythe>And that's pretty much exactly what we executed on.</v>
+
+00:03:41.520 --> 00:03:45.370
+<v Mark Rosewater>OK, so I know you put together a pretty high octane design team for this set.</v>
+
+00:03:47.110 --> 00:04:00.660
+<v Mark Rosewater>So for the audience, the design team was Aaron who led it, Bill Rose, myself, Devin Low, Brady Dummermuth and Brian Tinsman, which at the time was most the heavy hitters from RND.</v>
+
+00:04:01.520 --> 00:04:15.910
+<v Aaron Forsythe>Rain effect, A lot of those people weren't typically on design sets. It was just such a I remember talking with Bill, who was and still is the vice president of the whole department. You know, this is a new thing. It's going to make a lot of people nervous.</v>
+
+00:04:17.400 --> 00:04:18.680
+<v Aaron Forsythe>Are we sure we're doing it right?</v>
+
+00:04:20.220 --> 00:04:49.820
+<v Aaron Forsythe>So they led him to be like, let's put by, you know, he wanted to be on the team, he wanted you on the team. Let's just get everybody that might object or have some concern on the team in the room. Brady was the creative director at that time, no in charge of all the art commissioning and names and flavor text. Brian was obviously one of our most senior designers. Devin was the head developer. Just like anyone who might take issue with doing this or, or what Let's get them all in the room, all on board, all working towards the same goal.</v>
+
+00:04:53.090 --> 00:05:06.410
+<v Aaron Forsythe>And you know, it wasn't even particularly contentious. I think everybody saw the the idea is a good one and and worked hard to execute on it. But yeah, I think that that that design team is pretty outsized,</v>
+
+00:05:07.510 --> 00:05:16.100
+<v Aaron Forsythe>uh, for if you read through the card set, just how like very vanilla and tame most of the designs in that set are.</v>
+
+00:05:17.510 --> 00:05:28.050
+<v Mark Rosewater>Well, one of the interesting is this idea that simple cards are easier to design is just false. That like making a good, clean simple card is actually pretty hard.</v>
+
+00:05:29.410 --> 00:05:31.220
+<v Aaron Forsythe>That's for sure, Especially if you know,</v>
+
+00:05:34.570 --> 00:05:41.990
+<v Aaron Forsythe>look at some of our recent sets, we've certainly been getting more and more wordy that simple cards are, you know, diamonds in the rough.</v>
+
+00:05:45.050 --> 00:05:54.050
+<v Aaron Forsythe>A lot of these were not particularly inspired designs. It was just kind of reskins of existing stuff. Tons of vanilla and French vanilla creatures. Like I think there's</v>
+
+00:05:54.710 --> 00:06:04.960
+<v Aaron Forsythe>the number of blue creatures in the set that just have flying and no other words is a is crazy high because it was just like what's a Sprite dude? What's a Drake dude? What's a</v>
+
+00:06:07.960 --> 00:06:10.890
+<v Aaron Forsythe>whatever? An aerial mental? Dude, they all just fly</v>
+
+00:06:13.060 --> 00:06:21.980
+<v Aaron Forsythe>and we just didn't put any other text on them. And I think that's great for an introductory product, but the set does not have a ton of texture.</v>
+
+00:06:23.050 --> 00:06:29.230
+<v Aaron Forsythe>And as we went through the rest of the series, M11 and so on, we, we, we, we got a little more complex.</v>
+
+00:06:29.320 --> 00:06:33.850
+<v Mark Rosewater>So there, there's four, I just counted. There's four creatures that are vanilla. You know, vinyl fires,</v>
+
+00:06:35.190 --> 00:06:43.080
+<v Mark Rosewater>there's a lot that have like ETB effect and there's a lot of Flyers that don't have a, you know, a virtual vanilla, like once they come into play that that's all they are is vanilla.</v>
+
+00:06:43.490 --> 00:06:43.850
+<v Aaron Forsythe>Yeah.</v>
+
+00:06:44.630 --> 00:06:47.580
+<v Aaron Forsythe>And so I wouldn't see those cards are hard to make or anything like that,</v>
+
+00:06:49.170 --> 00:06:53.950
+<v Aaron Forsythe>but it was a good starting point. Like as far as like let's reset everything that starts from the beginning again.</v>
+
+00:06:55.810 --> 00:06:57.770
+<v Aaron Forsythe>Making a bunch of French vanilla cards with</v>
+
+00:06:59.280 --> 00:07:04.890
+<v Aaron Forsythe>either revamped concepts or or cherry picking the best concepts that we've ever done throughout all of Magic</v>
+
+00:07:05.970 --> 00:07:07.060
+<v Aaron Forsythe>worked out pretty well.</v>
+
+00:07:07.570 --> 00:07:19.510
+<v Mark Rosewater>1st for the audience who might not know the terminology, a French vanilla a vanilla creature has no rules tax and a French vanilla creature only has a creature abilities, usually Evergreen creature abilities, but in increased abilities technically.</v>
+
+00:07:19.590 --> 00:07:23.200
+<v Aaron Forsythe>Right, like Sarah Angel is French vanilla, has flying and vigilance, Yeah.</v>
+
+00:07:24.160 --> 00:07:24.640
+<v Mark Rosewater>Um,</v>
+
+00:07:25.530 --> 00:07:49.760
+<v Mark Rosewater>so let me tell you one of my favorite memories from this design team and I'm curious to so each of us made a list of what we thought the optimized version of the color. Like we had to go through and like, OK, you could reprint cards. What is your perfect version of of each color through reprints? Just reprints. And then we compared notes and what the perfect reprints for Remember this exercise.</v>
+
+00:07:50.490 --> 00:07:54.380
+<v Aaron Forsythe>I do. I don't remember anything I would have put on the list personally, but</v>
+
+00:07:56.770 --> 00:07:58.720
+<v Aaron Forsythe>yeah, we, we did a lot of that. Just like</v>
+
+00:08:01.090 --> 00:08:07.790
+<v Aaron Forsythe>start from square one. Give give us your ideal version of things. And there's a lot of, and then like what, what concepts do we think</v>
+
+00:08:08.570 --> 00:08:16.240
+<v Aaron Forsythe>people are familiar with now that they weren't familiar with in 1993 that we can make a very resonant card around and whatnot. And then let's fix some stuff like,</v>
+
+00:08:17.630 --> 00:08:23.290
+<v Aaron Forsythe>you know, Savannah Lions was a card. We had printed it rare for years. But really that that card is just</v>
+
+00:08:23.970 --> 00:08:25.400
+<v Aaron Forsythe>not make sense at rare</v>
+
+00:08:26.120 --> 00:08:32.460
+<v Aaron Forsythe>anymore. So we shifted it down to uncommon and made it a soldier because there was a soldier tribal cards in the set as well. So just,</v>
+
+00:08:33.350 --> 00:08:35.600
+<v Aaron Forsythe>you know, polishing off some rough edges</v>
+
+00:08:38.690 --> 00:08:41.770
+<v Aaron Forsythe>and trying to make the most resonant simple set possible.</v>
+
+00:08:42.510 --> 00:08:54.540
+<v Mark Rosewater>Yeah, I know there were a bunch of cards that were like, we had a cool concept previously, but the card we've made for it, it just wasn't a clean version of it. And I'm like, OK, let's just do the better, the cleaner version of Concept X, you know?</v>
+
+00:08:54.770 --> 00:08:59.100
+<v Aaron Forsythe>Yeah, and there's some really cool cards that came out of that. I think Acidic Slime might be one of my favorites.</v>
+
+00:09:01.370 --> 00:09:02.060
+<v Mark Rosewater>So I.</v>
+
+00:09:02.120 --> 00:09:03.380
+<v Aaron Forsythe>Jennifer wishes.</v>
+
+00:09:03.710 --> 00:09:16.460
+<v Mark Rosewater>Well, that's what we talk about cards. I just wanted to say so Acidic slime is 3 green green, it's a 22 ooze. It's got death touch and when it enters the battlefield, destroy target artifact enchantment or land.</v>
+
+00:09:19.270 --> 00:09:24.640
+<v Mark Rosewater>And I right. I think the the idea there was that was top down. Who's right that just it's a slime. How do we make a?</v>
+
+00:09:24.650 --> 00:09:28.030
+<v Aaron Forsythe>Slime, Slime from D&amp;D or whatever, or some sort of corrosive</v>
+
+00:09:30.820 --> 00:09:33.150
+<v Aaron Forsythe>non sentient ooze monster.</v>
+
+00:09:35.810 --> 00:09:37.910
+<v Aaron Forsythe>OK, yeah, I mentioned it should have wishes was the other.</v>
+
+00:09:37.920 --> 00:09:53.720
+<v Mark Rosewater>One OK, so Jenna wishes 3 blue blue 44. It's a gin flying. When enters the battlefield, he has three wish counters on it and then 2 blue blue. Remove a wish counter for Gina. Wishes reveal the top Carnegie library. You may play that card without paying its mana cost if you don't exile it.</v>
+
+00:09:55.730 --> 00:09:58.640
+<v Mark Rosewater>And that was just literally like, we're trying to make a a genie.</v>
+
+00:09:59.110 --> 00:10:00.460
+<v Aaron Forsythe>Right, that's a genie with.</v>
+
+00:10:00.470 --> 00:10:02.640
+<v Mark Rosewater>3 wishes. 3 Wishes, Yes, yeah,</v>
+
+00:10:04.170 --> 00:10:20.030
+<v Mark Rosewater>yeah. And, and the interesting thing was in this design meeting, which is a little different to some of the others, is we would come in and say we really want the following thing. We want a gin of 3 wishes. And then, you know, we'd go out and reach design our own version of that and then come back and sort of compare them.</v>
+
+00:10:21.980 --> 00:10:28.390
+<v Aaron Forsythe>Yeah, there were even some cards that we like had a little contest for. I think there's a red if freaked in the set</v>
+
+00:10:29.670 --> 00:10:33.340
+<v Aaron Forsythe>to persist, the fruit would say we need designs for</v>
+
+00:10:36.420 --> 00:10:44.950
+<v Aaron Forsythe>a red a freak like what What is the what is what would be the best execution of the red free concept be the card ended up being a little too,</v>
+
+00:10:45.830 --> 00:11:03.320
+<v Aaron Forsythe>uh, chaotic and and potentially downside to, to really captivate people. But I remember we do. We just had like a dozen different versions that's hanging on the wall in the office and people voted on the one they liked best and this is the one that won. I think Greg Marks is the guy that came up with this particular design.</v>
+
+00:11:03.370 --> 00:11:14.970
+<v Mark Rosewater>So compression is a free real quick is 4 red red 64A freak. At beginning of your upkeep choose target non land permanent you control and up to two target non land permanents you don't control. Destroy one of them at random.</v>
+
+00:11:16.070 --> 00:11:22.790
+<v Aaron Forsythe>Right, so it destroys all sorts of stuff. 1/3 of the time it's your own thing. Or maybe it's self.</v>
+
+00:11:24.110 --> 00:11:24.470
+<v Aaron Forsythe>Yeah.</v>
+
+00:11:25.370 --> 00:11:26.310
+<v Aaron Forsythe>And then there was,</v>
+
+00:11:27.450 --> 00:11:46.920
+<v Aaron Forsythe>you know, plenty of just like renaming. This was just some a big kick that I was on. We're like, I don't I did not think master Decoy was the right name for that white Tapper. So it got renamed blinding mage. I didn't like threaten as the name of like a red, the red temporary steel cards that got renamed to active treason. And all of these have stuck around.</v>
+
+00:11:48.440 --> 00:12:01.670
+<v Aaron Forsythe>Mind Control was the more fantasy name for the card, Persuasion, which was the five minute, you know, control, Magic Aura, just a little detail stuff. Just like this isn't perfect the way we have it. Can we,</v>
+
+00:12:02.380 --> 00:12:09.850
+<v Aaron Forsythe>can we make a perfect version? I think this is also really divination showed up for the first time, right? Yeah. It used to be called counsel of the Soratami, or yeah,</v>
+
+00:12:11.060 --> 00:12:13.990
+<v Aaron Forsythe>you know, it's just like, that's not gonna cut it for this exercise.</v>
+
+00:12:14.910 --> 00:12:17.280
+<v Mark Rosewater>Yeah, that was a card from</v>
+
+00:12:18.170 --> 00:12:32.550
+<v Mark Rosewater>from allocated masks, right? No, no, no, from sorry, from champs, Champs Kamigawa. And you didn't even know whether it was a creature or a spell like, you know, because counsel can be. I mean there's different spellings that were console.</v>
+
+00:12:34.260 --> 00:12:34.700
+<v Aaron Forsythe>Um,</v>
+
+00:12:36.220 --> 00:12:41.810
+<v Aaron Forsythe>I guess the most notable new card to come out said was Bane Slayer Angel.</v>
+
+00:12:43.370 --> 00:12:46.620
+<v Aaron Forsythe>That was one of the Erik Lauer who was the the developer on the set,</v>
+
+00:12:47.260 --> 00:12:49.150
+<v Aaron Forsythe>I think mostly made-up on his own.</v>
+
+00:12:51.140 --> 00:13:12.030
+<v Aaron Forsythe>Knowing that we wanted to kind of reinstate Sarah Angel as an uncommon because it had been pushed up to rare at some point in the corset cycle, but it just was never good enough, certainly not a constructed card for a long time. So we figured we put that back where it belonged and an uncommon. Then what would a Mythic Angel look like if Serra Angel wasn't uncommon and Eric came up with the?</v>
+
+00:13:12.340 --> 00:13:12.990
+<v Mark Rosewater>So</v>
+
+00:13:14.330 --> 00:13:25.060
+<v Mark Rosewater>sorry the first day being there Angel is. And then I have a little story about Angel. So bachelor Angel is 3 white white for 5/5 Angel flying first strike lifelink protection from demons and from Dragons.</v>
+
+00:13:25.760 --> 00:13:56.430
+<v Mark Rosewater>So the original version of it was flying first strike vigilance, protection from demons and from Dragons. And I really had a big problem. Like I I didn't want to completely opt place their Angel. Obviously it's actually better than Sarah Angel, you know, but I felt like could we just not make it 100% in every way better? So I convinced Eric to change vigilance to life link just just to make it like at least they're Angel didn't tap. You know, that there's a slight reason it's not, you know, completely overshadowed</v>
+
+00:13:56.500 --> 00:13:57.960
+<v Mark Rosewater>by by that card, so.</v>
+
+00:13:57.970 --> 00:14:01.720
+<v Aaron Forsythe>You will not be replacing Serra Angel with Baneslayer Angel in your stasis sticker.</v>
+
+00:14:01.730 --> 00:14:05.910
+<v Mark Rosewater>Yeah, yeah. So so I I did. I did get him to make that one change.</v>
+
+00:14:08.230 --> 00:14:13.220
+<v Aaron Forsythe>But yeah, that car went over really, really well. People were super blown away by it. It it, you know it,</v>
+
+00:14:14.590 --> 00:14:19.890
+<v Aaron Forsythe>it showed up and constructed a decent amount and it was just kind of a home run on all fronts.</v>
+
+00:14:21.030 --> 00:14:37.410
+<v Mark Rosewater>Yeah, one of the the cool things about constructed is when we put protection from Dragons and demons on it, it was it was what we call trick attacks. It was more flavor than it was meant to be super functional, but it ended up really mattering in in the environment it first got played in, which is kind of funny.</v>
+
+00:14:38.630 --> 00:14:49.160
+<v Aaron Forsythe>Yeah, because Laura had some constructed Dragons for sure. So yeah, did come up. And obviously the most notable reprint to be included in the set was Lightning Bolt.</v>
+
+00:14:50.700 --> 00:14:57.080
+<v Mark Rosewater>So how did that come to be so lady? But real quickly for those that don't know, lightning bolt is our do three damage to any target</v>
+
+00:14:57.920 --> 00:14:58.720
+<v Mark Rosewater>from alpha.</v>
+
+00:14:58.990 --> 00:15:04.170
+<v Aaron Forsythe>Yeah, if you don't know Lightning Bolt, I'm surprised you're listening to this podcast, to be honest with you.</v>
+
+00:15:08.010 --> 00:15:09.810
+<v Aaron Forsythe>How did it come about? Well, it was.</v>
+
+00:15:11.630 --> 00:15:13.680
+<v Aaron Forsythe>I definitely wanted to include,</v>
+
+00:15:15.080 --> 00:15:23.770
+<v Aaron Forsythe>you know, famous old cards people are excited about that may have that that had gotten kind of a bad rap in the meantime. But you know, may may end up being</v>
+
+00:15:25.850 --> 00:15:36.020
+<v Aaron Forsythe>fair enough to include at least for one cycle through a corset, even if we weren't going to make them standard legal all the time. So we have like Birds of Paradise, Hypnotic Specter</v>
+
+00:15:37.320 --> 00:15:39.140
+<v Aaron Forsythe>and Lightning Bolt and it just,</v>
+
+00:15:39.960 --> 00:15:43.980
+<v Aaron Forsythe>it's such a beautiful, clean, powerful card.</v>
+
+00:15:44.700 --> 00:15:54.060
+<v Aaron Forsythe>Um, simple as all get out. But you know, people have loved playing it since the the first days magic ever existed and it's very resonant like it's lightning bolts are</v>
+
+00:15:54.930 --> 00:15:59.820
+<v Aaron Forsythe>spell in DND. It's super easy to grasp concept and</v>
+
+00:16:00.950 --> 00:16:17.510
+<v Aaron Forsythe>and some of those people have been asking for what you know, why can't you regret like people? Why, why can't you regret like people? I do think it is on average too good for standard almost always. But Eric, again, who is the lead developer was like, I will protect this. I get what you want to do it. It's certainly going to</v>
+
+00:16:18.930 --> 00:16:30.380
+<v Aaron Forsythe>draw a lot of attention to the product and get people to pay attention to this corset compared to others and you know, maybe even reengage some lapsed players who might wanna come back now and play again once Lightning Bolt</v>
+
+00:16:31.840 --> 00:16:39.050
+<v Aaron Forsythe>shows up in the set. And I think it did all that and we actually kept it around for M11 as well.</v>
+
+00:16:40.940 --> 00:16:49.590
+<v Aaron Forsythe>And then when we created the modern format, it just it it benefited from those sets being legal. And Lightning Bolt is, you know, the most played card in modern. So</v>
+
+00:16:51.750 --> 00:16:56.590
+<v Aaron Forsythe>it certainly is iconic and powerful and awesome. And I was happy to be able to,</v>
+
+00:16:58.020 --> 00:17:03.460
+<v Aaron Forsythe>to include it, to have it be part of, you know, today's Magic as opposed to something that might just be relegated to</v>
+
+00:17:05.440 --> 00:17:15.810
+<v Aaron Forsythe>the older formats or whatever. It, it's it, it being displayed as it is in modern is pretty awesome. It's just one of the all time bangers of magic spells.</v>
+
+00:17:16.220 --> 00:17:22.990
+<v Mark Rosewater>OK, so Lenny Bolt made it. What cards didn't make it? What cards got considered and didn't end up making into the set?</v>
+
+00:17:26.940 --> 00:17:29.910
+<v Aaron Forsythe>I'm pretty sure Fireball is on that list.</v>
+
+00:17:33.320 --> 00:17:37.550
+<v Aaron Forsythe>I like it for similar reasons. It has a long history in the game. Ohh no, it is in the.</v>
+
+00:17:37.560 --> 00:17:39.370
+<v Mark Rosewater>Sense it isn't the same, yeah.</v>
+
+00:17:39.380 --> 00:17:44.010
+<v Aaron Forsythe>That one that one probably shouldn't have made. It is not not an easy spell to resolve.</v>
+
+00:17:47.640 --> 00:17:55.190
+<v Aaron Forsythe>Trying to think of what we talked about counterspell. We did you know, in counter spell actually came up in many different M set discussions for years.</v>
+
+00:17:55.880 --> 00:17:56.540
+<v Aaron Forsythe>Um,</v>
+
+00:17:57.830 --> 00:18:01.140
+<v Aaron Forsythe>it has that similar simplicity plus power</v>
+
+00:18:01.830 --> 00:18:04.710
+<v Aaron Forsythe>was famousness appeal that could,</v>
+
+00:18:06.620 --> 00:18:13.120
+<v Aaron Forsythe>you know, do a lot of work to get people to, to engage. It's probably not as healthy as like. Meanwhile, was What else</v>
+
+00:18:14.500 --> 00:18:16.470
+<v Aaron Forsythe>we'd Swords to Plowshares was talked about.</v>
+
+00:18:18.810 --> 00:18:23.220
+<v Aaron Forsythe>It was on a list. It didn't. It didn't take long to eliminate that one from</v>
+
+00:18:24.040 --> 00:18:25.620
+<v Aaron Forsythe>back the running.</v>
+
+00:18:27.020 --> 00:18:29.360
+<v Aaron Forsythe>Do you? Do you, do you remember any in particular?</v>
+
+00:18:30.130 --> 00:18:32.120
+<v Mark Rosewater>I'm trying to think I remember we. I mean we</v>
+
+00:18:33.480 --> 00:18:36.260
+<v Mark Rosewater>was this the course that we tried Rancor, is that a different course that?</v>
+
+00:18:36.720 --> 00:18:38.430
+<v Aaron Forsythe>We actually did print rancor in a later.</v>
+
+00:18:38.440 --> 00:18:39.810
+<v Mark Rosewater>Course in later course that OK.</v>
+
+00:18:39.990 --> 00:18:41.460
+<v Aaron Forsythe>Well over something like this.</v>
+
+00:18:41.520 --> 00:18:45.970
+<v Mark Rosewater>I know we talked about it for a while. I'm not sure whether this one sets we talked about and then we eventually did do it.</v>
+
+00:18:47.210 --> 00:18:51.420
+<v Aaron Forsythe>13 Yeah, we did do banker and it might have been talked about here when there's certainly a</v>
+
+00:18:52.980 --> 00:18:54.460
+<v Aaron Forsythe>fun, powerful card,</v>
+
+00:18:58.920 --> 00:18:59.570
+<v Aaron Forsythe>yeah.</v>
+
+00:19:00.550 --> 00:19:01.160
+<v Mark Rosewater>Here's</v>
+
+00:19:01.860 --> 00:19:08.940
+<v Mark Rosewater>I remember a weird card we talked about that wasn't really a power level thing, but we have some very serious talks about Prodigal Sorcerer</v>
+
+00:19:09.940 --> 00:19:19.410
+<v Mark Rosewater>of, you know, there isn't really a blue thing anymore like, you know, but it was a fun card and then we decided that it just added too much complexity to, I mean.</v>
+
+00:19:19.420 --> 00:19:24.920
+<v Aaron Forsythe>We printed the red version from Playing Chaos in the Prodigal Pyromancer is in, is in.</v>
+
+00:19:25.880 --> 00:19:27.070
+<v Mark Rosewater>Better than uncommon, right?</v>
+
+00:19:27.950 --> 00:19:50.640
+<v Aaron Forsythe>That uncommon right now, all those those effects do tend to gum up games and limited where it's just like you have if you have got two of them for instance. If they were common, that would happen a lot and then your opponent just draws cards if they can't cast, just keeps drawing too tough just creatures or want different creatures and doesn't even get to cast their spells. So those creatures are considered permanent. They can sit there and invalidate.</v>
+
+00:19:52.030 --> 00:19:55.720
+<v Aaron Forsythe>Large numbers of draw steps are generally frowned upon.</v>
+
+00:19:56.910 --> 00:19:57.240
+<v Aaron Forsythe>I</v>
+
+00:19:58.110 --> 00:19:58.870
+<v Aaron Forsythe>it is.</v>
+
+00:20:00.750 --> 00:20:03.810
+<v Aaron Forsythe>Interesting, like how Prodigal Sorcerer being blue,</v>
+
+00:20:04.870 --> 00:20:15.880
+<v Aaron Forsythe>which was, you know, gave gave blue an angle that it didn't otherwise have with any other cards. But in red it's kind of forgettable, you know, it just vanishes into the sea of ways to kill things in red. Yeah.</v>
+
+00:20:17.050 --> 00:20:46.960
+<v Mark Rosewater>Yeah, it's interesting that one of the things that I one of the balances on doing sets in general, not just Magic 2010, but is this balance of nostalgia and then sort of simplicity in residence, right? That some of the times, you know, you want to bring back things to people, just have fond memories of them. And sometimes there's things that are just so clean and simple and then that cross section of the little Venn diagram, like what are the nostalgic things? But they're very clean and simple. And I know</v>
+
+00:20:47.040 --> 00:20:49.930
+<v Mark Rosewater>we, we examined a lot of them for this, a lot of them are in this side.</v>
+
+00:20:53.320 --> 00:20:58.630
+<v Aaron Forsythe>Yeah, another another big addition to set made to magic is the cycle of dual lands,</v>
+
+00:20:59.720 --> 00:21:01.880
+<v Aaron Forsythe>M10 lands or buddy lands like</v>
+
+00:21:03.470 --> 00:21:07.200
+<v Aaron Forsythe>Dragon Skull Summit I guess is a good example if you wanna read that one aloud.</v>
+
+00:21:07.270 --> 00:21:13.910
+<v Mark Rosewater>Sure, Dragons called summit enters battlefield tapped unless you control a swamp or mountain. Tap add black or regimental</v>
+
+00:21:14.780 --> 00:21:18.830
+<v Mark Rosewater>that that that's that as printed it. Now we just say tap your have red or black right?</v>
+
+00:21:20.700 --> 00:21:31.680
+<v Aaron Forsythe>We wanted we wanted do Lance. We knew those were things players like. They're kind of an important thing to learn early on in your magic journey that they, you know, you can build more ambitious manna basis if you get the right lands.</v>
+
+00:21:34.110 --> 00:21:37.850
+<v Aaron Forsythe>And a lot of the lands that we liked for constructed</v>
+
+00:21:38.890 --> 00:22:09.040
+<v Aaron Forsythe>both the pain lands from Ice Age, which do a damage to you every time you tap them for one of the two colors or the we call the shock lands from the first Ravnica, which you could put into play untapped. If you pay 2 life, there's life payments. We just figured, you know, we, we've seen it over and over again that newer players bounce off those really hard. They don't have any interest in lands that hurt you because you have free access to infinite basic lands that don't hurt you. Why would I want to do this to myself if they they overvalue</v>
+
+00:22:09.110 --> 00:22:12.020
+<v Aaron Forsythe>their own life totals, especially at higher life totals.</v>
+
+00:22:13.130 --> 00:22:30.580
+<v Aaron Forsythe>So instead of trying to like play into that tension, we wanted to come up with what's, what's a good cycle of constructed level dual lands that doesn't involve life loss or damage or anything like that. And it took us quite a few iterations to land on this one,</v>
+
+00:22:31.920 --> 00:22:37.320
+<v Aaron Forsythe>but I'm really happy with it. We obviously finished the cycle later and have reprinted them a couple of times</v>
+
+00:22:38.180 --> 00:22:39.400
+<v Aaron Forsythe>and they show up in</v>
+
+00:22:40.210 --> 00:22:45.770
+<v Aaron Forsythe>tons of different formats. You know, Commander Modern now and again. Pioneer for sure.</v>
+
+00:22:46.720 --> 00:22:47.500
+<v Aaron Forsythe>I I love him.</v>
+
+00:22:48.600 --> 00:23:18.930
+<v Mark Rosewater>So Speaking of lands, here's the story I remember from this set is we decided that we were going to try to do for the basic lands is find our four favorite pieces of art, like what were the what were the best plain art we've ever done? And I remember we had like there's a lot of discussion in the pit about like what's the best planes, What's the best island? And I mean, obviously the art director of the final columnist, but but there was a lot of discussion about like what what is the all time best planes and magic stuff like that. And I know we spent a lot of time on picking</v>
+
+00:23:19.020 --> 00:23:22.080
+<v Mark Rosewater>which which of the basic land this was gonna have.</v>
+
+00:23:22.370 --> 00:23:32.540
+<v Aaron Forsythe>I think it has a couple new ones and a couple of reprints. I'm trying to remember if that's how we did it. Like it's got a John Avon one and I'd Rob Alexander one. I think we might have commissioned a couple, like 2 new, 2 old, something like that.</v>
+
+00:23:32.650 --> 00:23:33.600
+<v Mark Rosewater>It's possible maybe?</v>
+
+00:23:33.610 --> 00:23:36.940
+<v Aaron Forsythe>Definitely a lot of care put into the land art,</v>
+
+00:23:39.290 --> 00:23:46.080
+<v Aaron Forsythe>but I think beyond lightning bolt and dual lands and resonant new card designs the thing Magic 2010</v>
+
+00:23:49.220 --> 00:23:52.860
+<v Aaron Forsythe>most impacted Magic with Worcester rules changes that went along with it.</v>
+
+00:23:54.580 --> 00:23:58.020
+<v Mark Rosewater>So let's talk about that. So what what, what? What prompted the rules changes?</v>
+
+00:24:00.040 --> 00:24:00.630
+<v Aaron Forsythe>Um,</v>
+
+00:24:02.060 --> 00:24:11.530
+<v Aaron Forsythe>so I think 6th edition was the last major rules update that magic had gone through. And that's when, gosh, you know, you'll have to remind me of what 6th edition rules did kind of unify.</v>
+
+00:24:11.540 --> 00:24:13.650
+<v Mark Rosewater>6th edition added damage to the stack.</v>
+
+00:24:13.780 --> 00:24:14.180
+<v Aaron Forsythe>Right.</v>
+
+00:24:14.860 --> 00:24:16.930
+<v Mark Rosewater>Stack, added the stack and added the stack.</v>
+
+00:24:16.980 --> 00:24:21.740
+<v Aaron Forsythe>Interruption whatnot down to just the stack, including combat damage going on the stack.</v>
+
+00:24:23.050 --> 00:24:28.560
+<v Aaron Forsythe>It it was a good rules change. Like 6 edition did a lot to streamline Magic</v>
+
+00:24:30.530 --> 00:24:41.110
+<v Aaron Forsythe>and that one was that one. Those rule sets were created with the idea that Magic was going to be a digital game at some point. You know, pre Magic online. And if we wanted to, if we wanted it to be codable,</v>
+
+00:24:41.940 --> 00:24:55.420
+<v Aaron Forsythe>there needed to be a lot more cohesion to the ruleset. 6th edition did that, but between 6th and 10th, there's like a backlog of little nitpicky things, stuff that popped up in our consumer research about where people got stuck and what didn't feel right.</v>
+
+00:24:57.020 --> 00:24:58.880
+<v Aaron Forsythe>Some of the terminology we'd used</v>
+
+00:25:00.040 --> 00:25:11.940
+<v Aaron Forsythe>and, you know, some of the rules that were just extraneous and felt like we did, we didn't need them anymore. So as part of the whole like RIP the Band-Aid off and feel like we're starting over with Alpha, he said. Well, here's the chain. Here's our chance to</v>
+
+00:25:12.580 --> 00:25:14.030
+<v Aaron Forsythe>to fix the rules up again.</v>
+
+00:25:14.420 --> 00:25:19.330
+<v Mark Rosewater>So here I'm going to list. I have a list in front of me of all the changes that happen with Media 2010.</v>
+
+00:25:20.770 --> 00:25:36.020
+<v Aaron Forsythe>So this was very contentious internally as well. I don't want people to think that like we all held hands and felt really good about this. There was a lot of there's definitely some nervousness, uncertainty and whatnot. I but</v>
+
+00:25:37.270 --> 00:25:39.050
+<v Aaron Forsythe>I I'm glad we ended up where we did.</v>
+
+00:25:39.360 --> 00:25:45.970
+<v Mark Rosewater>OK, so so probably the one that got the most people talked the most about was mana burn went away.</v>
+
+00:25:47.380 --> 00:25:52.140
+<v Mark Rosewater>So how how manifolds worked and and manna burn going away. What was a big change?</v>
+
+00:25:53.490 --> 00:26:01.700
+<v Mark Rosewater>We label. We labeled a bunch of things definitely. For example, the term battlefield started in Magic 2010. Exile started in Magic 2010.</v>
+
+00:26:03.380 --> 00:26:07.550
+<v Mark Rosewater>Certain keywords like death touch and life link sort of got the premiere in Magic 2010.</v>
+
+00:26:09.040 --> 00:26:09.640
+<v Mark Rosewater>We.</v>
+
+00:26:09.770 --> 00:26:15.960
+<v Aaron Forsythe>The exile, I think it just feels so natural now. It's just like it's always been there. Battlefield. I still think</v>
+
+00:26:19.790 --> 00:26:23.220
+<v Aaron Forsythe>it isn't quite as natural a term and or is necessary, but</v>
+
+00:26:24.940 --> 00:26:27.170
+<v Aaron Forsythe>ETB has finally fully replaced.</v>
+
+00:26:27.640 --> 00:26:28.190
+<v Mark Rosewater>CIP.</v>
+
+00:26:28.200 --> 00:26:35.820
+<v Aaron Forsythe>CIP or whatever comes into play, as in yeah, they used to be called. So I'm happy that the vernacular has fully adopted</v>
+
+00:26:36.580 --> 00:26:41.350
+<v Aaron Forsythe>those terms in the decade plus. It's this this set came out.</v>
+
+00:26:41.680 --> 00:26:50.460
+<v Mark Rosewater>So actually I I said man, I said mana burn was the most talked about. It was not combat damage leaving leaving the staff, but probably the most talked about. So</v>
+
+00:26:51.550 --> 00:27:03.560
+<v Mark Rosewater>in in 6th edition rules when the stack got introduced, damage was kind of treated like spells were and why did we change that? What? What caused us to change that?</v>
+
+00:27:05.680 --> 00:27:06.160
+<v Aaron Forsythe>Um,</v>
+
+00:27:06.970 --> 00:27:09.300
+<v Aaron Forsythe>there was just a lot of cases where</v>
+
+00:27:11.600 --> 00:27:12.260
+<v Aaron Forsythe>either</v>
+
+00:27:13.660 --> 00:27:33.110
+<v Aaron Forsythe>you, where people would put damage on the stack and then do something and, and oftentimes with newer or less experienced players or players that hadn't played as part of larger tournament communities, they just would not believe. They just could not fathom that what you just told them was true. Right. I block your two one with my 21</v>
+
+00:27:34.640 --> 00:27:46.290
+<v Aaron Forsythe>and then I'm going to put damage on the stack and then bounce by two one back to my hand or sack it to some other effect like a something like a goblin bombardment or whatever and kill another one of your creatures.</v>
+
+00:27:48.360 --> 00:27:52.910
+<v Aaron Forsythe>Gonna work like the mod. The mod fanatic is kind of the poster child. It's OR for a 11</v>
+
+00:27:53.640 --> 00:28:22.110
+<v Aaron Forsythe>that have sacrificed this to deal one damage to any target and you would you block it 2/2 with the 11 Mogg fanatic put the one damage on the stack and then sacrifice it to do the second damage and kill the two 2. It made all those cards a lot more powerful of those effects a lot more powerful, but it was not intuitive. It just wasn't. And you know, a lot of players liked it and they felt really smart whenever they could pull off these tricks. But like over and over and over again, every time we</v>
+
+00:28:22.760 --> 00:28:44.730
+<v Aaron Forsythe>teach somebody new or have somebody new show up at the at the company that wasn't wanted to learn magic. They just could not believe that this stuff and found it very daunting and frustrating and just kind of came to the realization that it wasn't necessary for that to work that way, that we can have the damage be dealt just in one quick motion. If the creature is there, it does damage. If it's not, it doesn't do damage.</v>
+
+00:28:45.860 --> 00:28:57.950
+<v Mark Rosewater>Yeah. And the other, that was the main reason. The secondary reason, which I think was also important, is we actually thought it was better game play that you had to make a decision like do you want to use your month fanatic to kill the two one, Yeah.</v>
+
+00:28:57.960 --> 00:29:14.350
+<v Aaron Forsythe>People like it's less skill testing now, but it's not. It's more skill testing right? If I block your dark confidant with my Sakura tribe elder, which is a one one that I can sacrifice to get a land out of my library. I used to be able to just kill your Dark Confidant and get the land.</v>
+
+00:29:15.410 --> 00:29:22.640
+<v Aaron Forsythe>But now it's like, what do I wanna do more? Do I need the land, or do I need to kill your creature? And you can, you know, lose a game by making the wrong decision there.</v>
+
+00:29:23.790 --> 00:29:35.170
+<v Aaron Forsythe>And I, and I think a lot of the higher level players saw that just like this isn't easier. It's easier to explain in simpler from a rules perspective, but the gameplay decisions are actually harder.</v>
+
+00:29:36.680 --> 00:29:40.960
+<v Mark Rosewater>Another big change that is we change how blocking multiple blockers worked,</v>
+
+00:29:42.300 --> 00:29:43.050
+<v Mark Rosewater>um.</v>
+
+00:29:43.140 --> 00:29:52.790
+<v Aaron Forsythe>You would. That was kind of a necessary thing to go with the combat damage, not on the stack. We still wanted the defending player to have some ability to react.</v>
+
+00:29:53.590 --> 00:29:54.390
+<v Aaron Forsythe>What the</v>
+
+00:29:56.640 --> 00:29:58.790
+<v Aaron Forsythe>The attacker was doing. So</v>
+
+00:30:00.580 --> 00:30:04.010
+<v Aaron Forsythe>if we didn't institute the, the kind of order the blockers</v>
+
+00:30:05.040 --> 00:30:05.770
+<v Aaron Forsythe>part of the</v>
+
+00:30:06.470 --> 00:30:07.890
+<v Aaron Forsythe>of combat, it would be,</v>
+
+00:30:09.040 --> 00:30:09.630
+<v Aaron Forsythe>um,</v>
+
+00:30:11.170 --> 00:30:11.970
+<v Aaron Forsythe>you block</v>
+
+00:30:12.740 --> 00:30:14.670
+<v Aaron Forsythe>A4 four with</v>
+
+00:30:15.780 --> 00:30:17.170
+<v Aaron Forsythe>32 twos.</v>
+
+00:30:19.080 --> 00:30:19.600
+<v Aaron Forsythe>And then</v>
+
+00:30:21.190 --> 00:30:33.440
+<v Aaron Forsythe>if you have a giant growth, it doesn't I'll just kill the other two No matter what your giant growth, I'll just kill the other two. If the if you didn't kind of put a step in there to indicate what at what the attackers intent was.</v>
+
+00:30:35.180 --> 00:30:39.670
+<v Aaron Forsythe>And that was not intuitive either. It was just like, well, I'm gonna kill these. Well, no,</v>
+
+00:30:40.790 --> 00:30:58.260
+<v Aaron Forsythe>if you said you're gonna kill this one, that's the one I want a giant growth. No. Well, then I'll just kill the other two. And it just was very frustrating and it made this kind of damage prevention effects and things like that really bad in in multi blocking scenarios. So we had to add this. If there are multiple blockers, the attacker has to order them</v>
+
+00:30:59.270 --> 00:31:02.350
+<v Aaron Forsythe>kind of in a row of how he plans to damage them down the line.</v>
+
+00:31:03.080 --> 00:31:04.730
+<v Aaron Forsythe>That took some getting used to.</v>
+
+00:31:06.450 --> 00:31:19.140
+<v Aaron Forsythe>People kind of held that Epas like see, this system doesn't work. They have to add in this dumb step. But hopefully by now it's it's second nature and just it makes sense why we had to do it and it it makes all the cards work the way they intended.</v>
+
+00:31:20.780 --> 00:31:26.540
+<v Mark Rosewater>So I can see my desk from here so I'm not too far from work. Any final thoughts about Magic 2010?</v>
+
+00:31:28.990 --> 00:31:29.530
+<v Aaron Forsythe>Um,</v>
+
+00:31:31.320 --> 00:31:33.070
+<v Aaron Forsythe>I thought it was just a great</v>
+
+00:31:33.890 --> 00:31:47.240
+<v Aaron Forsythe>way to open up the door for us as a group to embrace more resonant designs. And that stuff went on to influence, I think how we did Zendikar, Innistrad and all those other really awesome sets that came after it. It gave the Corset</v>
+
+00:31:47.900 --> 00:31:52.210
+<v Aaron Forsythe>family of products a lot more legs for the coming years.</v>
+
+00:31:54.130 --> 00:32:02.010
+<v Aaron Forsythe>Not endless. Obviously we've stopped doing them for now and there's just, we've just found there's better ways like with Arena to teach people to play</v>
+
+00:32:03.540 --> 00:32:19.110
+<v Aaron Forsythe>then to create a specific product just for, you know, newer people to engage with. But yeah, I mean, all that stuff added together, it makes the set stand out a lot as one of the kind of turning points for Magic that's</v>
+
+00:32:21.280 --> 00:32:30.310
+<v Aaron Forsythe>Legacy still lives on today in various forms. And then, umm, for as simple as as the cards are themselves to set that I'm so very proud of today.</v>
+
+00:32:31.050 --> 00:32:45.970
+<v Mark Rosewater>So I did a a podcast with Matt place so you guys can all go listen to just a few weeks ago where Matt and I listed what we thought the 10 most influential Magic sets of all time were. And Magic 2010 made my top 10. So I feel like</v>
+
+00:32:46.650 --> 00:32:54.750
+<v Mark Rosewater>sort of the push of resonance, there was a lot of sort of things it said this is important that really sort of shaped the things that came after it. So,</v>
+
+00:32:56.370 --> 00:33:11.670
+<v Mark Rosewater>you know, I just a little fight that I, I do think that Magic 2010 was not just was it a good set in a vacuum, but it really sort of highlighted some things and stressed to R&amp;D as a whole things that were important that really much influenced all the sets that came after it. So.</v>
+
+00:33:13.280 --> 00:33:13.910
+<v Aaron Forsythe>Great to hear that.</v>
+
+00:33:15.520 --> 00:33:25.490
+<v Mark Rosewater>Anyway, I can now see my desk, so we all know what that means. It's the end of my drive to work. Instead of talking Magic, it's time for me to be making Magic. So, Aaron, thanks for being with us today.</v>
+
+00:33:25.580 --> 00:33:26.250
+<v Aaron Forsythe>You got it.</v>
+
+00:33:26.500 --> 00:33:29.340
+<v Mark Rosewater>And all you I will see you next time. Bye bye.</v>

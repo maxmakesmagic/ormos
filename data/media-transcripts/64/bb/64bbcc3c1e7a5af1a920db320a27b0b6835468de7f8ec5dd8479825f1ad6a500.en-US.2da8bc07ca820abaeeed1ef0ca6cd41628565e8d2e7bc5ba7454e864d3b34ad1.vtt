@@ -1,0 +1,598 @@
+WEBVTT
+
+00:00:00.860 --> 00:00:30.910
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been using my time at home to interview people and today I have a fun guest Ari Zirulnik, who is I guess on on paper is a senior copywriter, but we're going to talk about what he does today and that one of the things that I've the reason I want to have Ari on is there's a lot of cool things that go on behind the scenes making Magic and I think people focus on a very few of them. So one of my goals is to sort of, you know, introduce you guys to</v>
+
+00:00:31.050 --> 00:00:34.530
+<v Mark Rosewater>other things that happen that you don't even think about that are key to making Magic.</v>
+
+00:00:35.520 --> 00:00:36.190
+<v Mark Rosewater>Hey, Ari.</v>
+
+00:00:36.560 --> 00:00:37.310
+<v Ari Zirulnik>Hey, Mark, how's it?</v>
+
+00:00:37.320 --> 00:00:56.550
+<v Mark Rosewater>Going, OK, so we're going to break down. You actually have, I know you wear a lot of hats and do a lot of things. So we're going to start with sort of your official main job and then go to other things. You also, because I know you, you do lots of stuff. OK, so let's start by talking about package copyright. What is package copywriting? What is that?</v>
+
+00:00:58.010 --> 00:01:28.200
+<v Ari Zirulnik>The, the key component of packaged copywriting is first you have the package of Magic cards and they have the copy that's written to go on it. But more specifically, I, well, actually up until this week, and I give that later, wrote all of the words that went on every single physical Magic product. So that's like the tagline that's on the back of your box of draft boosters to the, the sales tax that's under it. That's the extremely and delightfully unhinged Secret Lair product</v>
+
+00:01:28.290 --> 00:01:39.320
+<v Ari Zirulnik>copy on the website. I don't do all the web copy, just secret layer, but if there is words on a box or pack or sleeve of Magic cards I put them there.</v>
+
+00:01:39.580 --> 00:01:42.930
+<v Mark Rosewater>And for those, I mean, it's funny that a lot of people don't think about</v>
+
+00:01:43.680 --> 00:02:01.780
+<v Mark Rosewater>the packs on some level have to do more than sell themselves like you, we have to the packs themselves have to say why they're exciting and what's going on. That I think the enfranchised audience, things like everybody knows everything, but no, most audience don't. Most people pick up magic, don't exactly know what's going on. They they need more information.</v>
+
+00:02:02.450 --> 00:02:32.940
+<v Ari Zirulnik>Yeah, and I mean, with us adding new types of boosters like collector boosters and set boosters, the audience reached individual products. We now have more direct audiences than ever before. So the language that I'm using on a draft booster is kind of more open and acquisitional, right? We're trying to let anyone who's picking us understand they're doing. But for a collector booster, you know, if you're buying a collector booster, you know what it's about. You love magic, you want all the the coolest, shiniest toys. So the copy on that is kind of more</v>
+
+00:02:33.060 --> 00:02:38.090
+<v Ari Zirulnik>informative, telling you about what kind of cool stuff you're going to find and you know, getting excited because it's an exciting thing to open.</v>
+
+00:02:38.640 --> 00:02:45.970
+<v Mark Rosewater>Yeah, one of the things that is a theme that I always bring up is how there's lots of different audiences and like every product is aimed at somebody different.</v>
+
+00:02:47.290 --> 00:03:15.120
+<v Mark Rosewater>And, and like there's interesting because I I think in some ways it's very easy to think like everything just happens. Like it just magically somehow and people forget that there's somebody behind the scenes on everything. You know, like somebody had made the logo, somebody had to do the packaging, somebody, you know, and I think that's fascinating. Now, another thing that you do beyond just writing the copy is you do a lot of work with the legendary creature. So let's talk a little bit about what what you do there.</v>
+
+00:03:15.310 --> 00:03:17.170
+<v Ari Zirulnik>Yeah and first of all, just</v>
+
+00:03:17.240 --> 00:03:46.630
+<v Ari Zirulnik>for the sake of discussing this, I'm gonna say eye a lot. It's not just me. There's a whole team of incredible world builders working on everything. Everyone is really talented and super smart and awesome to work with. So if I ever say I by accident, it's a wee but yeah. So legendary creatures on this first one and when I first started here it was right after El Drain had released. We've been putting more legendary creatures and stuff than ever before because,</v>
+
+00:03:47.390 --> 00:04:19.450
+<v Ari Zirulnik>you know, creators, popular lesser creatures are fun, they're cool, they have personality. But a lot of legendary creatures were kind of falling through the cracks. Like like tell me the back story for Wrinkle. But you can't because he doesn't have one that's anywhere publicly visible. So starting, we started a little bit with M20, but then the first actual one of these articles was for Zendikar Rising. I worked with the team to create BIOS for every single legendary creature</v>
+
+00:04:19.530 --> 00:04:34.740
+<v Ari Zirulnik>that comes out in every single set. Because when I when I build a commander deck, I want to know exactly what my commander is doing and I want to care about them. And I want to be like, oh, this guy's cool because he got this big sword when he killed the dragon man. There's better bias that.</v>
+
+00:04:34.750 --> 00:04:40.410
+<v Mark Rosewater>One so, but back in the day, just to get the audience some concept, some sort of larger subtext to everything</v>
+
+00:04:42.840 --> 00:05:11.070
+<v Mark Rosewater>when by for example, when I started working on magic many years ago, there were like a set would have like 3 or 4 legendary characters in it. And like in order to become a legendary card, you had to have a role in the story. Like we it's, it's not as if we sort of made legendary characters and figure out what are they. It was like, oh, well, this has to be legendary. This is so and so and that, you know, we would make cards to represent characters in the story, but pretty much one for one, if you are a legendary creature, you showed up in the story.</v>
+
+00:05:11.750 --> 00:05:41.800
+<v Mark Rosewater>Um, so flash forward many years, you know, and now they're like commander, especially there's reasons to, to want more, you know, legendary creatures. So we've, we've expanded larger than the story. Like we, there's no way for every legendary creature to play a role in the story. That just can't happen anymore. And so we have the dynamic you're talking about where a car got made legendary because it's a cool commander or it's it's it's a cool character, but it's not necessarily being drawn directly from the story.</v>
+
+00:05:41.900 --> 00:05:57.560
+<v Mark Rosewater>And like, right, the players are like, well, who is this person? I get that question all the time. This is my commander. Can you tell me more about them? What plane are they from? What it is is you know what what who is this character? I don't know who this is. And I know you spent a lot of time and energy trying to make them know who that is.</v>
+
+00:05:57.740 --> 00:06:12.930
+<v Ari Zirulnik>Yeah, that that, that product process has now kind of been spread out amongst the world building team more so it's a I'm very excited. It's been widely implemented actually for Neo. I'm super excited about the face commanders in this one. They're kind of the the characters</v>
+
+00:06:13.010 --> 00:06:19.480
+<v Ari Zirulnik>I had my hands in the most. Like I, I developed BIOS for them before we commissioned the art and</v>
+
+00:06:20.330 --> 00:06:32.860
+<v Ari Zirulnik>then kind of handed it off to Roy, the story lead, and Emily Tang, everyone else who's developing the set to write these really cool side stories for them as well. So there, there, there's like a lot of layers to them, like.</v>
+
+00:06:32.900 --> 00:06:38.700
+<v Mark Rosewater>So pick one of your favorites, one of your, one of your favorite new characters, and we'll talk about the making of the character.</v>
+
+00:06:39.780 --> 00:06:43.710
+<v Ari Zirulnik>Uh, yes Sir. So we have a cheese hero who is the red green</v>
+
+00:06:45.210 --> 00:07:15.290
+<v Ari Zirulnik>snake commander. Also Snake. Why am I blinking on the Orochi? Yeah, her Rochi. Thank you. Like is the Orochi commander. And we wanted to hit some really cool resonant tropes with the Japanese pop culture. Like he he definitely has a lot of Kristala in him. He's a wandering samurai. He's also like really anime like his. Ultimately, if you read a story, it's kind of about the power of friendship at the core</v>
+
+00:07:15.370 --> 00:07:25.750
+<v Ari Zirulnik>that. So there's a lot of outside influences. And then we thought, like the floating broken charge of the blade are cool. Don Morin was the art director for that card, and he turned out really, really awesome.</v>
+
+00:07:26.930 --> 00:07:34.130
+<v Mark Rosewater>Now, how often when you do characters like that, how often are you working with the artists so that the the visuals are matching the story of the.</v>
+
+00:07:34.140 --> 00:07:34.860
+<v Ari Zirulnik>Character</v>
+
+00:07:35.780 --> 00:07:47.310
+<v Ari Zirulnik>the timeline keeps changing and evolving with how we handle this side stories and like we brought them back with the Sunday car and have been kind of just trying to figure out the best way to line everything up so</v>
+
+00:07:48.520 --> 00:07:52.570
+<v Ari Zirulnik>it's different every time. I don't have I don't have a satisfying answer with that one. I'm sorry.</v>
+
+00:07:53.500 --> 00:08:11.270
+<v Mark Rosewater>Yeah, so when I just, I want people to understand like how often is like what tends to come first in making a legendary creature? I mean, I know it varies from card to card, but like, like when did you get involved normally? Like how? How early in the creation of a character do you even get involved?</v>
+
+00:08:11.560 --> 00:08:17.830
+<v Ari Zirulnik>So for me it's much later, like the set lead and the card designers,</v>
+
+00:08:18.710 --> 00:08:46.220
+<v Ari Zirulnik>they they have come up with characters they know are going to be important in the story. Those come in ahead of time and kind of get work together to it's not really top down, but it's like we need this this card to play like this character and they'll make that happen. My role in this process is kind of picking up the pieces like it is right. These are the legendary characters that we couldn't find a spot for in the story, but we want them to be cool and exciting and have stuff about them. So I feel I'm a blank filler.</v>
+
+00:08:46.750 --> 00:08:48.510
+<v Mark Rosewater>Right. So, you know, your job is sort of</v>
+
+00:08:48.590 --> 00:08:56.910
+<v Mark Rosewater>like these are characters that didn't get the love in the main part of the story, but we we want them to have some, some character work and, and stories built into that. That's the stuff you work on.</v>
+
+00:08:57.380 --> 00:09:18.450
+<v Ari Zirulnik>Yeah, yeah, yeah, that's getting spread out a little more now, but for a while that was just like me and the set lead for whatever given set Bing your heads together, you're making cool characters come out. So my favorite Violet I ever wrote. If you look it up in Commander Legends, those for oh, Becca the ogre who punches time because she's really cool and also</v>
+
+00:09:18.600 --> 00:09:20.880
+<v Ari Zirulnik>some of some pretty good jokes in there.</v>
+
+00:09:21.650 --> 00:09:33.640
+<v Mark Rosewater>Ohh, speak speaking, which a little. Throw forward here to a potential future podcast. You and I had a chance to work together because you were in charge of names and flavor text for Infinity.</v>
+
+00:09:33.770 --> 00:09:41.220
+<v Ari Zirulnik>That is true. I was. I got to hire a very exciting team and Mark was also foisted upon me and it was great.</v>
+
+00:09:42.440 --> 00:09:59.120
+<v Mark Rosewater>At some point we'll have a pocket once that sadly, we can't really get into it until it's all public because the audience has seen a few cards. But so I promise you at some point later when when the set comes out, I I will have infinite podcast on Infinity. I promise you that. So.</v>
+
+00:10:00.470 --> 00:10:06.730
+<v Ari Zirulnik>Seems like second booster pack ever was on glued. That whole process was such an honor for me though. I'm so excited to talk about it.</v>
+
+00:10:06.800 --> 00:10:11.160
+<v Mark Rosewater>Yeah, no, it's it's. Well, one of the things is you also have a comedy background.</v>
+
+00:10:13.280 --> 00:10:39.090
+<v Ari Zirulnik>Sort of. I mean, I really like attention, that's true. But my, my, my, my background is straight up from advertising. I worked in a an ad agency before I came over to Wizards. But I did do a lot of humor based writing in a marketing context. And I think I'm really funny and sometimes the people around me will laugh like a couple times out of courtesies and that's a win.</v>
+
+00:10:40.350 --> 00:10:42.350
+<v Mark Rosewater>It's interesting that like I always talk about</v>
+
+00:10:43.080 --> 00:10:52.120
+<v Mark Rosewater>that like a lot of people say, how do I, how do I work on magic? And it's like, well, there's infinite entry points, right? Like advertising is very interesting because</v>
+
+00:10:53.330 --> 00:10:59.840
+<v Mark Rosewater>I mean, like marketing is a huge part of magic. I mean, you, you're sort of tangentially connected to marketing, obviously.</v>
+
+00:11:00.250 --> 00:11:08.960
+<v Ari Zirulnik>Yeah, I I've often the bridge between creative and marketing and I really enjoy being able to work with all the different departments.</v>
+
+00:11:09.410 --> 00:11:10.410
+<v Mark Rosewater>Yeah, and it's,</v>
+
+00:11:11.190 --> 00:11:41.140
+<v Mark Rosewater>it's very funny that I, I'm so focused on design. Like listen to my podcast is about making the cards, but there's a huge, like once the cards are done, there's a huge gap between that being true and the set being out. And that's a lot like just for example, just getting back to your main copywriting job. Like there's a lot of communication that have to go on. Like we make a set, OK, the audience doesn't know what that set is. And we have to do a lot to sort of convey all that. And at every level,</v>
+
+00:11:41.260 --> 00:12:11.470
+<v Mark Rosewater>I think, I mean, my podcast listeners are a little more on the enfranchised end of the spectrum, right? If you, if you're regularly listening to a podcast about Magic design, odds are you're very invested into magic. But there's lots and lots of people who play And like, I one thing I always point out is there are basic things like the average Magic player doesn't know what a planeswalker is. That blows people's minds. But you know that they like, they don't open enough packs. They always see a planeswalker. So they might not even own a planeswalker card, let alone</v>
+
+00:12:11.590 --> 00:12:29.880
+<v Mark Rosewater>understand story wise what a planeswalker is. And I know for people who are very enfranchised to like, well, it's one of the card types. How do you not know that? You know, And that's a big part of this is every set when we make a set, I mean, I guess your job is why is this exciting? Why? Why should random person want this thing?</v>
+
+00:12:30.510 --> 00:12:41.760
+<v Ari Zirulnik>Yeah, and I absolutely. And that's also why, like you said, people don't really know what a planeswalker is per se off the get go. That's when we have stuff like the welcome booster that at its core level is just</v>
+
+00:12:41.830 --> 00:13:00.190
+<v Ari Zirulnik>like it's vertical slice of everything that makes magic magic. Like for those, I write BIOS each set about whatever the main planeswalker is and we put them in there and you get like, you get a planeswalker card and a foil and just a whole bunch of cool stuff. That's a great way to just kind of induct people into everything that Magic is about.</v>
+
+00:13:01.770 --> 00:13:03.450
+<v Mark Rosewater>Yeah. And like I said, it's, it's</v>
+
+00:13:04.710 --> 00:13:08.860
+<v Mark Rosewater>my, my background communications, right? So I, you and I sort of overlap a little bit.</v>
+
+00:13:10.490 --> 00:13:34.440
+<v Mark Rosewater>I, I, I was forced to take like advertising classes in CPR classes, even though I was on the broadcasting film side of the thing. But, but it really made me realize like the power, like one of the things where there's a lot of overlap between our jobs is that, you know, we have to use words to convey a lot of different things. I mean, I'm doing it through rule text and you're doing it through copy, but there's a lot of sort of like,</v>
+
+00:13:35.260 --> 00:13:43.690
+<v Mark Rosewater>how do I get somebody excited? So let's just say Kamigawa's example. So let's say you're making OK, you got to write text for Kamigawa.</v>
+
+00:13:45.150 --> 00:14:11.380
+<v Mark Rosewater>The really interesting question there is how do you do that? And so one of the things that I'm interested in sort of having you walk through is there's a lot of different products. Like I don't think the average audience understands maybe how many different things we make when you talk about something like Tamagawa. So here's what I like to do. Let's talk about all the different products that came out of Kamigawa and how those are different from each other. So what do you want to start? Pick up? Pick a commercial product to start with.</v>
+
+00:14:11.530 --> 00:14:14.760
+<v Ari Zirulnik>All right, sure. Well, I'll try to go in the order that I usually write my documents</v>
+
+00:14:15.050 --> 00:14:16.070
+<v Ari Zirulnik>so they've sorted in my head.</v>
+
+00:14:16.080 --> 00:14:16.650
+<v Mark Rosewater>OK.</v>
+
+00:14:17.020 --> 00:14:32.690
+<v Ari Zirulnik>So we have the the baseline product is the the set in the draft boosters, those usually share copy. We develop a tagline for those that's kind of universal to the set and addictive the whole thing and then.</v>
+
+00:14:33.620 --> 00:14:35.200
+<v Mark Rosewater>Tagline ohh.</v>
+
+00:14:35.210 --> 00:14:36.370
+<v Ari Zirulnik>You're going to make me look it up.</v>
+
+00:14:38.090 --> 00:14:49.750
+<v Ari Zirulnik>Like I know that the marketing tagline through that one was lighted up, but the marketing tagline and the the packaging taglines are different because the timeline between those two things are extremely different.</v>
+
+00:14:50.470 --> 00:15:00.200
+<v Ari Zirulnik>So if you look at the back of a set booster or a draft booster comedy gala, you will see that the I clicked the wrong button. I thought I was being so smooth with my timing.</v>
+
+00:15:01.480 --> 00:15:03.370
+<v Ari Zirulnik>Main package copy here we go.</v>
+
+00:15:04.740 --> 00:15:08.030
+<v Ari Zirulnik>So for Kamigawa, obviously I wrote this like</v>
+
+00:15:09.610 --> 00:15:10.680
+<v Ari Zirulnik>over a year ago.</v>
+
+00:15:10.690 --> 00:15:11.770
+<v Mark Rosewater>Yeah.</v>
+
+00:15:12.160 --> 00:15:23.440
+<v Ari Zirulnik>Yeah, so for Kamigawa, it was the future is now was our tagline for for drafting set, which, you know, a big core of the set is the conflict between tradition and modernity. And we're kinda</v>
+
+00:15:24.760 --> 00:15:38.070
+<v Ari Zirulnik>also like this is kind of the biggest foot magic has ever set forward into the future. So it's kind of just a compressing this big birth of timeline into a single sentence. Was the the the goal there.</v>
+
+00:15:39.200 --> 00:15:41.290
+<v Ari Zirulnik>Up to you all. We succeeded, I suppose.</v>
+
+00:15:42.350 --> 00:15:43.130
+<v Ari Zirulnik>Yeah. So</v>
+
+00:15:43.850 --> 00:15:48.590
+<v Ari Zirulnik>that bundle copy or that bundle is that copy is shared across draft, set and bundle.</v>
+
+00:15:49.450 --> 00:16:15.300
+<v Ari Zirulnik>Then you have the collector boosters, which is much more about look at all this cool stuff. That's it's really exciting. You have the, the samurai cards, the ninja cards and the, the neon cards and the neon ink Hidetsugu and all that crazy stuff. So that one we, it's cutting edge booster technology is how we describe that set. And we can describe the cards. There's cybernetically enhanced Deon Dynasty boosters with tons of exciting cards just like that. Kind of like</v>
+
+00:16:16.680 --> 00:16:19.850
+<v Ari Zirulnik>language that captures the cyberpunk feel. The set,</v>
+
+00:16:20.600 --> 00:16:24.480
+<v Ari Zirulnik>while still being very specific to this is the product that you are getting</v>
+
+00:16:25.330 --> 00:16:26.360
+<v Ari Zirulnik>Um,</v>
+
+00:16:28.100 --> 00:16:58.550
+<v Ari Zirulnik>and obviously have the commander decks and the commander decks have a different tone than everything else. The commander decks are more like this is social game play. We're gonna all hang out. And so they're less about taglines and more about like the names of the decks which we have buckle up for the vehicles. Yeah. So I name all the decks as well. We have buckle up and upgrades unleashed for those. And the tone on those are much more like, hey, get together your friends and kick their butts. But we're all friends. But you're going to win. But we're friends. So that kind of</v>
+
+00:16:58.960 --> 00:17:06.090
+<v Ari Zirulnik>language and that's it for the outer package copy, but we also have the inserts. That's a big part of my job so I could talk about.</v>
+
+00:17:06.100 --> 00:17:10.470
+<v Mark Rosewater>Those So what? So what were the inserts for Neon Dynasty?</v>
+
+00:17:10.560 --> 00:17:13.470
+<v Ari Zirulnik>So the near point didn't actually have copies, so I'm gonna rewind.</v>
+
+00:17:13.480 --> 00:17:14.330
+<v Mark Rosewater>OK.</v>
+
+00:17:14.480 --> 00:17:15.810
+<v Ari Zirulnik>2 mid and valve.</v>
+
+00:17:15.820 --> 00:17:16.190
+<v Mark Rosewater>OK.</v>
+
+00:17:16.200 --> 00:17:18.070
+<v Ari Zirulnik>Sure, mid and Val</v>
+
+00:17:19.510 --> 00:17:45.420
+<v Ari Zirulnik>had, I thought pretty exciting in search so often, but not always the pre release and the bundle share insert art and our goal with the inserts, the packaging team's goal is to kind of create a immersive object that well, it looks really nice and it gets you excited about being there. So Forbid and Val, we got the starters name Jeremy Solomon, who's extremely good, and he did these kind of</v>
+
+00:17:47.430 --> 00:17:49.070
+<v Ari Zirulnik>Taro esque</v>
+
+00:17:50.790 --> 00:18:13.560
+<v Ari Zirulnik>illustrations. And for mid I wrote a prayer to Sagada that goes around it and it actually loops infinitely and I was kind of proud of it, proud of that. And then for Val, we had the vows between Olivia and Edgar in the yeah, the spoiler alert for the plot of Crimson Vow right there. But yeah, that was really cool.</v>
+
+00:18:14.820 --> 00:18:26.190
+<v Mark Rosewater>And so now do you that's all the stuff that literally like there's stuff inside or outside the booster pack. Do you do text beyond that? Like is there other texts that you have hand in?</v>
+
+00:18:26.900 --> 00:18:56.790
+<v Ari Zirulnik>Yeah, yeah, yeah. Just real quick, still impacting. We tried to put some little Easter eggs somewhere like we as we've been losing the plastic from our packaging, something I'm very excited about. We have a lot more tear strips on stuff to make sure you're secure. So we're trying to up a number of hidden messages under tear strips. OK. Also actually real quick is a challenge to everyone out there. There is an Easter egg on since you're spellbook Chandra that I haven't seen anyone talk about. So someone find that and tag me when he posted it?</v>
+
+00:18:57.090 --> 00:18:58.150
+<v Mark Rosewater>Okay, challenge.</v>
+
+00:18:58.160 --> 00:18:59.730
+<v Ari Zirulnik>I was excited about it. A chance.</v>
+
+00:18:59.740 --> 00:19:04.740
+<v Mark Rosewater>We have a lot of listeners here, so a challenge to find out what the secret message was. The secret key string.</v>
+
+00:19:04.970 --> 00:19:05.880
+<v Ari Zirulnik>Yeah, secret thing.</v>
+
+00:19:05.890 --> 00:19:07.580
+<v Mark Rosewater>A secret thing with any string secret thing.</v>
+
+00:19:07.830 --> 00:19:13.540
+<v Ari Zirulnik>But it's true, my copy extends beyond packaging. I also do a lot of writing for Secret Lair.</v>
+
+00:19:14.250 --> 00:19:18.320
+<v Mark Rosewater>Before your secret layer, I just want to share one story and then we'll jump to secret layer.</v>
+
+00:19:20.050 --> 00:19:31.050
+<v Mark Rosewater>I don't have a lot of experience writing packaging, but I did do one thing that is was an Easter egg of my own doing. So four, I think it was Unhinged.</v>
+
+00:19:31.830 --> 00:19:35.730
+<v Mark Rosewater>They let me write the legal text for the packaging of Unhinged</v>
+
+00:19:36.910 --> 00:19:54.980
+<v Mark Rosewater>and it is very silly and I and I was very proud of it. Like the the lawyer said, you have to say AB and C and beyond that whatever. I mean, I had to show it to them. But so anyway, if you ever get a package of unhinged, I wrote the book, I wrote the legal text on the packaging and it is quite silly. So anyway.</v>
+
+00:19:55.330 --> 00:19:59.560
+<v Ari Zirulnik>You did all you did slightly contribute to some of the packaging for Infinity as well.</v>
+
+00:19:59.630 --> 00:20:00.480
+<v Mark Rosewater>I did. I did.</v>
+
+00:20:00.490 --> 00:20:03.700
+<v Ari Zirulnik>It a certain Greg that made in the period.</v>
+
+00:20:03.950 --> 00:20:05.290
+<v Mark Rosewater>Yes, yes, there's</v>
+
+00:20:06.390 --> 00:20:31.150
+<v Mark Rosewater>you can't touch Infinity, but there's a, there's a character that didn't make it into a flavor text that Ari so kindly got him into the the, the, the text on the box. So anyway, OK, we'll talk about Infinity. I promise, I promise we'll have Infinity Jack. OK, let's talk secret layer. So I know you have a lot of involvement in secret layers. So what all do you do in secret layer?</v>
+
+00:20:32.580 --> 00:21:02.600
+<v Ari Zirulnik>Yeah, So I write, I think it's the most of the art descriptions for Secret Lair. And I also do most of the creative text, most of the flavor text talk about the arts subscriptions first. OK, so writing our descriptions for Secret Layer is not the same as writing our descriptions for regular magic. Most of the time, like regular magic, there's in general you want to leave stuff up to the artist because artists are all amazing and we want them to put themselves into the work. We don't want them doing exactly what you said, but</v>
+
+00:21:02.670 --> 00:21:04.200
+<v Ari Zirulnik>your secret layer that's like</v>
+
+00:21:04.960 --> 00:21:21.450
+<v Ari Zirulnik>to the infinite power. Like for secret layer, we want artists express themselves and going wild. Yeah, yeah. Some of the art descriptions for secret layer are like this is a black sorcery. Draw the end of the world. Thanks. And that's it. Just really it's. It's</v>
+
+00:21:22.410 --> 00:21:26.270
+<v Ari Zirulnik>certainly an easier task than writing the flavor the</v>
+
+00:21:26.920 --> 00:21:45.630
+<v Ari Zirulnik>the art descriptions for main set stuff. But you can get some really wacky stuff too. Like once I started working with artists for a second time and kind of have an idea of what they're about, you can kind of start giving them suggestions and be like, hey, you know, be really fun. If you he drew this goblin skateboarding or whatever, we could get that kind of stuff.</v>
+
+00:21:46.490 --> 00:22:05.540
+<v Mark Rosewater>Yeah. The interesting thing of working with artists is that you start, I mean, the more you work with them, you learn like, what they enjoy and what they're good at, and you can sort of lean in. I know art directors do this all the time of like, ohh, for this concept, this artist would be really good at it. And it's fun to let the artist play in areas where their strengths lie.</v>
+
+00:22:06.170 --> 00:22:16.620
+<v Ari Zirulnik>Yeah, I mean, to me, and I think to to the team's secret layer is ultimately a passion project, like it was initially pitched top. It's a love letter to the game of Magic</v>
+
+00:22:16.700 --> 00:22:27.340
+<v Ari Zirulnik>Gathering. It's just, we're just trying to like do all this cool and fun stuff because it's a fun game and it's it's all different kinds of expressions that you don't normally get to see within normal sets.</v>
+
+00:22:28.800 --> 00:22:56.190
+<v Ari Zirulnik>Yeah. Which I also think finds its way into the flavor text. Like, you know, the the flavor text that I wrote for Void Slime in the Wizard of Barge Prime slime set. I know a lot of people were really excited about that. But just like the the person getting slammed in the face from trying to cast Cyclonic Rift. And we can't really make like that kind of like tongue in cheek joke in the main set very often. But we have that kind of room to play in secret layer.</v>
+
+00:22:56.440 --> 00:22:58.010
+<v Mark Rosewater>Yeah, the interesting thing for me,</v>
+
+00:22:58.160 --> 00:23:20.780
+<v Mark Rosewater>I think the same reason I really have joy making onsets is the same reason you like playing secret layer, which is it's kind of fun when the boundaries aren't there, you know? Like it's like I can do almost anything, you know? And it's it's intimidating that freedom can be intimidating, but it's also really exciting. Just like pushing in places that you normally we don't get a push, that's there's a lot of fun of just doing things you normally aren't allowed to do.</v>
+
+00:23:21.590 --> 00:23:38.410
+<v Ari Zirulnik>Yeah, definitely. I've definitely listed some eye rolls from the audience that I've seen and you know, like alright, I won't do that again. But definitely it is a product that we enjoy having push boundaries. Actually, the really cool thing I've been able to do with the text is with the artist series</v>
+
+00:23:39.380 --> 00:23:45.760
+<v Ari Zirulnik>is that you get to get to really like collaborate with the artists. We've been reaching out to the artists and be like, hey, I'm Ari,</v>
+
+00:23:46.630 --> 00:23:59.800
+<v Ari Zirulnik>what do you wanna do here? You do. I like like Voss wrote that haiku that spanned across the sport cards we have. We have more poetry coming up. We have people whose family wrote. We have</v>
+
+00:24:01.040 --> 00:24:04.120
+<v Ari Zirulnik>it. Yeah, some stuff that I can't mention. Yeah, it's awesome.</v>
+
+00:24:04.850 --> 00:24:27.340
+<v Mark Rosewater>Yeah, it is fun that you really gotta push boundaries and I've even for those people who don't necessarily purchase Secret Lair, there's a lot of fun to look at. I would always recommend for the people, even if you never actually purchased a singular product, look at the Secret Lair cards. They are. They're very, very fun. I mean, not saying you can't buy them, you want to buy them all by them, but they're a lot of fun to look at.</v>
+
+00:24:27.390 --> 00:24:28.400
+<v Ari Zirulnik>Please buy them.</v>
+
+00:24:30.610 --> 00:24:31.860
+<v Ari Zirulnik>Yeah, No, it's a</v>
+
+00:24:32.820 --> 00:24:44.240
+<v Ari Zirulnik>no. It's a pure joy. And also, if you go to Secret Larry website and read my product descriptions, they've become more unhinged overtime, and I'm getting encouraged to do that. So there's an extra level of silliness if you want it.</v>
+
+00:24:44.290 --> 00:24:49.420
+<v Mark Rosewater>So real quickly for the artist might not know this, so there's a secret letter website. How do you find the secret website?</v>
+
+00:24:50.170 --> 00:25:02.620
+<v Ari Zirulnik>Well, you see, you go to secretlayer.wizards.com. It's a really badly kept secret. Actually, it's kind of embarrassing, but it's really easy to find justsecretlairthatwas.com</v>
+
+00:25:02.810 --> 00:25:15.560
+<v Ari Zirulnik>and there's actually a sale going on right now. Ohh. I didn't, I didn't even get into how exciting it was to like, write art descriptions for Street Fighter cards. As a a lifelong Street Fighter fan, I jammed as many Easter eggs those as possible.</v>
+
+00:25:16.210 --> 00:25:18.820
+<v Mark Rosewater>Yeah, one of the things a lot of fun is like</v>
+
+00:25:19.480 --> 00:25:49.650
+<v Mark Rosewater>something I'm hoping that I mean hope hoping people are getting from you, from this, is that one of the things I love about Magic is everybody really enjoys what they do. You know, everybody really has a passion for like I'll bring on art directors and they love art, you know, and bring on designers and they love making cards or play designers, love play testing and balancing, you know. And so you and I have a share for words that we have a love of words. And it is I get a great kick. I always love reading your copy because it's, it's fun to see.</v>
+
+00:25:49.760 --> 00:26:13.400
+<v Mark Rosewater>How do you take this very complex idea and boil it down like me? And Dynasty is a great example of there is so much going on in that set. There's a lot, you know, we packed a lot in and there's something really challenging about how do I take this large concept and bake it down right into a line? How do I get a single line or a few lines, a few sentences that describe the essence of what it is. And that's always fascinating to me.</v>
+
+00:26:13.770 --> 00:26:20.380
+<v Ari Zirulnik>Oh yeah, no, it's, it's a lot of fun to do. Like you said, a passion for words is definitely the required baseline,</v>
+
+00:26:20.460 --> 00:26:22.530
+<v Ari Zirulnik>but there's so many different ways to express that passion.</v>
+
+00:26:23.870 --> 00:26:35.020
+<v Mark Rosewater>No, no, yes, definitely. So any where I can see my desk here. So we're not I'm not too far from work. Any stories you want to share? Any fun stories of the making of of your job?</v>
+
+00:26:37.040 --> 00:26:43.880
+<v Ari Zirulnik>Let's see, I I accidentally said them the one the ones I had in the past, you were going but.</v>
+
+00:26:47.510 --> 00:27:05.020
+<v Mark Rosewater>Well, how about this? Here's something we can do that might be fun. Can you pull up, pull up the unhinge. Let's pull up the unhinged cards, that upside unhinged unfinished cards that are public. Oh yeah. And we will share a story about the making of. Let me look real quick. So</v>
+
+00:27:05.660 --> 00:27:07.810
+<v Mark Rosewater>and we will, we'll share the story of one of them.</v>
+
+00:27:08.890 --> 00:27:09.560
+<v Mark Rosewater>Let's see,</v>
+
+00:27:11.150 --> 00:27:11.980
+<v Mark Rosewater>OK?</v>
+
+00:27:12.550 --> 00:27:13.760
+<v Ari Zirulnik>Killer cosplay.</v>
+
+00:27:14.070 --> 00:27:21.970
+<v Mark Rosewater>So there's assembled ensemble saw in half killer cosplay space on the Dobinson, there's and then lots of lands, so.</v>
+
+00:27:22.010 --> 00:27:22.660
+<v Ari Zirulnik>Pretty.</v>
+
+00:27:22.750 --> 00:27:41.330
+<v Mark Rosewater>OK, Kill Cosplay. That's the story of Killer Cosplay. Sure. So let me read what the card is and then I'll read the flavor text and talk about how we got there. So Killer Cosplay Costa Green Artifact Equipment. Whenever Killer Cosplay becomes attached to a creature, choose a creature card name with an identical manner cost. That creature becomes a copy of the card with the chosen name,</v>
+
+00:27:41.400 --> 00:27:59.250
+<v Mark Rosewater>the killer cosplay becomes unattached from it, equipped 3, and the art is of a little bear in a luggage costume walking with their mother. And then the flavor text is Occam's run. Get the camera, he's adorable. Steffi Bob's daughter. Next words</v>
+
+00:28:00.430 --> 00:28:02.780
+<v Mark Rosewater>OK, how did we get that flavor text? How did that happen?</v>
+
+00:28:02.930 --> 00:28:16.460
+<v Ari Zirulnik>Well, I pulled up our our, our history of text development here, so I think I got the I got the full scoop. But yeah, actually it looks like Killer Cosplay was actually the very first game submitted for this card, so that one was easy.</v>
+
+00:28:17.810 --> 00:28:28.390
+<v Mark Rosewater>Ohh. So the the way it works, by the way, there's a place that everybody who's on the team submits stuff so that everybody who submitted can seem everybody else's submissions so that we can riff off each other. That happens a lot.</v>
+
+00:28:29.520 --> 00:28:53.150
+<v Ari Zirulnik>And this is this might be like a little pretentious underwriters, but I think that there's some significance in getting very modern terminology like cosplay into magic. Like obviously that word would not fit in a normal Magic set in a standard one another. But Infinity is where we do get to push those boundaries and put in more recent terminology and concepts. Recent from not that recent, you know what I mean?</v>
+
+00:28:54.490 --> 00:28:57.190
+<v Ari Zirulnik>That's for the flavor text. It looks like.</v>
+
+00:28:58.870 --> 00:29:17.470
+<v Ari Zirulnik>Well, you have a a a submission from Mark Rosewater says you're such a cute little Tarmogoyf and then immediately have Graham Stark of Loadingreadyrun fame coming in with the with the lurgy for reference with I hate look, It's adorable and it kind of everyone really leaned into the the we're going</v>
+
+00:29:18.750 --> 00:29:28.920
+<v Ari Zirulnik>reference and it kind of evolved into where we got here. But I think the the next words is a very US joke, isn't it? Yes, it's supposed to last words.</v>
+
+00:29:29.430 --> 00:29:48.760
+<v Mark Rosewater>Yeah, so the original quote from Largo if is Akans Ron it's the logo. If Safi, Eric's daughter last words that that's so we're we're part of what we get to do in unseats is we're making fun of you know, we're doing parodies of something that the art in the card is a character dressed like a Largo. I've so we're having fun</v>
+
+00:29:48.830 --> 00:30:09.070
+<v Mark Rosewater>Hitler, Goif and Occam's run. There's few pieces of flavor text that inspired more cards than that piece of flavor text. There's a card called icons run. Eric Sophia. Sorry, Sophia Eric daughter became a card. Hans became a card. So like, you know, there's this infinite that flavor text is much beloved by the the audience.</v>
+
+00:30:10.720 --> 00:30:22.970
+<v Mark Rosewater>And I think right, what happened was I said he's adorable and then Graham came back with let's do it as a reference to Largo if Occam's run or Akans. He's adorable.</v>
+
+00:30:24.260 --> 00:30:37.760
+<v Mark Rosewater>And then I think I'm the one that said, well, can we weave the Huns run back into it? Right. Why would you tell Hans to run? And it's like, wow, he's so cute. OK, go get your camera. He's he's so cute. I think I pitched that right. Is that how the order?</v>
+
+00:30:37.770 --> 00:30:39.590
+<v Ari Zirulnik>Went that sounds right to me.</v>
+
+00:30:40.780 --> 00:30:46.900
+<v Mark Rosewater>And then we, you and I had a lot of discussion about the, the attribution. Yes.</v>
+
+00:30:48.460 --> 00:31:08.120
+<v Mark Rosewater>And I think I submitted Steffi Bobs daughter. So the original character is Sophie, Eric's daughter. So we wanted to sound like Saffi Eriksdotter in Eric's daughter means like literally Eric's daughter in whatever, in Swedish or whatever, whatever language that is. It's some Scandinavian language.</v>
+
+00:31:09.640 --> 00:31:27.130
+<v Mark Rosewater>So, so I liked the idea that, well, it's a modern day. So instead of having older names, let's use modern names. So instead of Sophie, we did Steffi because Stephanie is a more, you know, current name. And then I just was trying to come up with the silliest name, like somebody's daughter. And I know Bob's daughter struck me as being funny.</v>
+
+00:31:27.560 --> 00:31:35.200
+<v Ari Zirulnik>Bob is Bob is a go to. Apologies to all bobs out there. I usually immediately go to Greg. Also apology to all Gregs whenever.</v>
+
+00:31:36.870 --> 00:31:59.620
+<v Mark Rosewater>When the set comes out, there is a Greg, although on I guess he's in the box, he's in the box next and not not on the card text, but that's the story to be told in the future. But anyway, so like this is a good example where there was a lot of fun riffing on the card right where like, you know, everybody in the the writers got to see all the components, we got to see the art and everything. So like we were working to make a whole cohesive card.</v>
+
+00:32:01.580 --> 00:32:05.430
+<v Ari Zirulnik>So that card is really cool. I'm excited to play with that one. That's really fun.</v>
+
+00:32:05.780 --> 00:32:16.830
+<v Mark Rosewater>OK, why don't we share one more story and then then we'll call it a day. I wanna talk about until Donald. Yes. Unsettled, unstable. This car took forever for us to do.</v>
+
+00:32:16.880 --> 00:32:17.940
+<v Ari Zirulnik>Yeah, I think,</v>
+
+00:32:18.640 --> 00:32:22.850
+<v Ari Zirulnik>Oh my God, I I'm trying to pull it up here. I I just found the right name. Right, There we go.</v>
+
+00:32:22.900 --> 00:32:49.650
+<v Mark Rosewater>So, so the, the here's the history of this card. When we did the world building, the initial world building, 1 of the artists who did the world building made this giant robot that played the triangle. And we thought that was the cutest thing in the world. So we said, OK, we're going to make a card for this giant robot that plays a triangle. And then the artist ended up making a whole band. I mean, the centerpiece is the giant by playing the triangle, but there's a whole band playing</v>
+
+00:32:50.110 --> 00:33:09.040
+<v Mark Rosewater>the the clowns in the central robots. For those that don't already know that to make the crowns fun in science fiction and a little less creepy, we made all the clowns robots. And they're very colorful robots. They're very fun. OK, so we had to name this card and we knew that we wanted it to represent, I mean, we had the art, so we had to represent a band. So what did we do?</v>
+
+00:33:09.690 --> 00:33:30.210
+<v Ari Zirulnik>Yeah, so this card, when we finalized the creative text process, the Super duper final creative text process, which spoiler, it was not the final creative text process. They ship this card with the name Dingo Matic as a triangle playing robot. It's the Dingo Matic, that name from Kathleen Devair and</v>
+
+00:33:31.360 --> 00:33:49.250
+<v Ari Zirulnik>we had a so the the text that had for a really long time was 45 tons, 1 clear purpose. But you're looking at the art and like it's it's really not that clear that it's playing the triangle right off the bat. That text is not not quite going to work. So we put our heads together.</v>
+
+00:33:50.800 --> 00:34:14.470
+<v Mark Rosewater>Quickly that the the way the the picture got laid out just of of the the the main character is playing the the triangle, but there's so much else going on that your attention isn't drawn there visually. And so you more notice it's a band of clowns than it's specifically this one. And we were trying to focus on the triangle player, but it was throwing the joke and like it just wasn't working. That's that was the problem.</v>
+
+00:34:14.670 --> 00:34:20.960
+<v Ari Zirulnik>Yeah, and so Sailor was clear and the flavor text was absolutely not working. Like all we need to get this text final</v>
+
+00:34:21.110 --> 00:34:42.780
+<v Ari Zirulnik>it still dingo matic in our hearts. So we we developed a new flavor text, which is 1,267,594 blurb alloy gears 876 meters of Iridium plated wiring 1 slightly used triangle and we're like, alright, this is great. We still have our triangle choke still trip but how big he is and we shipped it and we were done forever and like.</v>
+
+00:34:43.290 --> 00:34:45.180
+<v Mark Rosewater>We were done. Except we're done. We worked.</v>
+
+00:34:45.710 --> 00:34:48.840
+<v Ari Zirulnik>And that and that's why the card sitting in front of you looks completely different.</v>
+
+00:34:49.250 --> 00:34:51.090
+<v Mark Rosewater>So, so So what happened? Why?</v>
+
+00:34:51.170 --> 00:34:52.400
+<v Mark Rosewater>And we use that flavor tax.</v>
+
+00:34:52.850 --> 00:34:59.980
+<v Ari Zirulnik>Ohh cause we showed it to a lot more people and they were like, what is this business with the triangle? You see that? We see a little</v>
+
+00:35:01.400 --> 00:35:07.330
+<v Ari Zirulnik>clown robot orchestra. This is a band, this is the triangle robot. And we were like, ohh fine.</v>
+
+00:35:07.340 --> 00:35:16.870
+<v Mark Rosewater>Right. We had to focus on the band. The the problem was we couldn't focus on the triangle player. We had to focus on the whole band. Yeah, so we had a. We had to completely rewrite the name and redo the flavor text.</v>
+
+00:35:16.960 --> 00:35:19.870
+<v Ari Zirulnik>Yeah, it was me, you and Matt Tabak at the last minute, right?</v>
+
+00:35:19.880 --> 00:35:21.710
+<v Mark Rosewater>Matt was the editor for this app, so.</v>
+
+00:35:21.720 --> 00:35:26.670
+<v Ari Zirulnik>Yeah, Yeah. So we got to assemble the ensemble, which is the card that you have before you today.</v>
+
+00:35:26.950 --> 00:35:31.260
+<v Mark Rosewater>Right, so the name now references. The name now references the fact that's the whole band,</v>
+
+00:35:31.330 --> 00:35:32.460
+<v Mark Rosewater>not just the triangle player.</v>
+
+00:35:33.700 --> 00:35:40.650
+<v Ari Zirulnik>Exactly. Actually, I believe this latest comes from Tamarac. It's very funny what's on there right now. I'm a fan.</v>
+
+00:35:40.700 --> 00:36:00.630
+<v Mark Rosewater>I think you have the combination. I think what happened was we liked the idea that since it was a band, let's talk about what their song is. And then we were, we were ripping on songs and then we came across your weight. Your weight from this point is some number of hours. And we argued about how many hours was the funniest number of hours.</v>
+
+00:36:00.820 --> 00:36:03.700
+<v Ari Zirulnik>And because of since it's an acorn card</v>
+
+00:36:03.770 --> 00:36:20.810
+<v Ari Zirulnik>as the stamp that has the little bump on the bottom of the alright, yes, we're like the rear stamp would go. The time couldn't be too long because like anything longer than the word 7 would push the flavor text into the bump. So there's a lot of like weird little considerations like that when it comes to putting text on cards.</v>
+
+00:36:20.890 --> 00:36:33.710
+<v Mark Rosewater>Yeah. And I think early on we had like a 2 digit number, like that's funny, you know, like 22. But then we said, well, it wouldn't fit and they'll get maybe, maybe we need a weight that's long, but like you could imagine</v>
+
+00:36:33.790 --> 00:36:36.740
+<v Mark Rosewater>it could be that long. So and then.</v>
+
+00:36:36.750 --> 00:36:41.800
+<v Ari Zirulnik>We the funny number. It's like someone tried to draw a straight line and they messed up really bad. They're good.</v>
+
+00:36:43.500 --> 00:37:06.390
+<v Mark Rosewater>But this is just a good, I mean, I, I promise when the set comes out, you and I, I'll get Ari back and we can do more of this. But it's, it's fun talking about how you think you have something. And this is true, by the way, for, for any naming or flavor text. We're just talking about the onsets. And because it's comedy, we're obviously we're trying to be funny on top of everything else. We're also trying to be funny so hard. I know comedy, comedy, it's so easy. But</v>
+
+00:37:07.870 --> 00:37:20.810
+<v Mark Rosewater>anyway, I I can see my desk. So we all know that means, I mean, this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank you all for coming and sharing, talking about all you do with magic.</v>
+
+00:37:20.940 --> 00:37:22.130
+<v Ari Zirulnik>It was my pleasure.</v>
+
+00:37:22.780 --> 00:37:23.780
+<v Mark Rosewater>So thank you so much</v>
+
+00:37:25.010 --> 00:37:28.600
+<v Mark Rosewater>and everybody else. I will see you all next time. Bye bye.</v>

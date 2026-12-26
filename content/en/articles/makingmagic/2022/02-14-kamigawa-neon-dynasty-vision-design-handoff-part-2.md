@@ -436,13 +436,11 @@ Until then, may you enjoy exploring Kamigawa.
 
 ##### #905: Kamigawa: Neon Dynasty Commander
 
-##### #905: Kamigawa: Neon Dynasty Commander
-
 31:44
 
 I sit down with Designer Corey Bowen to talk about the design of *Kamigawa: Neon Dynasty* Commander decks and Set Booster cards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork905_necwithcorey_3Nq7bdty.mp3) 
+[Listen and read the transcript](/podcasts/fd08c4f8b1d256c63721f12be2693cf6d8841e47ea098a86b178064caab64292) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork905_necwithcorey_3Nq7bdty.mp3)
 
   
 
@@ -450,12 +448,10 @@ I sit down with Designer Corey Bowen to talk about the design of *Kamigawa: Neon
 
 ##### #906: R&D Vocabulary, Part 5
 
-##### #906: R&D Vocabulary, Part 5
-
 This is another in my "R&D Vocabulary" series where I explain various lingo R&D uses.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork906_randdvocabularypart5_nw7ndywe.mp3) 
+[Listen and read the transcript](/podcasts/65d85848804ce34b7f6282b24958abd234d982df8617759c192f7fbed11f08d4) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork906_randdvocabularypart5_nw7ndywe.mp3)
 
-*   [**Episode 904**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork904_neowithdave_nu237snb.mp3) NEO with Dave Humpherys
-*   [**Episode 903**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork903_neovisiondesign_N28sndy1.mp3) NEO Early Design
-*   [**Episode 902**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork902_chkmechanics_nweu72se.mp3) *Champions of Kamigawa* Block Mechanics
+*   [**Episode 904**](/podcasts/9c30ae716ac6206706cdfb38ff00ed9ce59838cbe813c5d16a4af4ad9f36e3df) NEO with Dave Humpherys · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork904_neowithdave_nu237snb.mp3)
+*   [**Episode 903**](/podcasts/f3c59047b7c2b04babf02c53dd28cf771afc658579a621acbd3960b09f92c14e) NEO Early Design · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork903_neovisiondesign_N28sndy1.mp3)
+*   [**Episode 902**](/podcasts/4000bdd5a17d3cc1acc0b63515567331fb22d9e731d974a186910fe29cb55c70) *Champions of Kamigawa* Block Mechanics · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork902_chkmechanics_nweu72se.mp3)

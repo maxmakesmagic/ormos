@@ -1,0 +1,556 @@
+WEBVTT
+
+00:00:01.140 --> 00:00:14.230
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing a lot of fun interviews. That continues today. So I have Graeme Hopkins with us. Hi, Graeme.</v>
+
+00:00:14.540 --> 00:00:15.450
+<v Graeme Hopkins>Hey, Mark.</v>
+
+00:00:15.780 --> 00:00:22.990
+<v Mark Rosewater>OK, so I I'll start by asking you the question that I ask all of my guests. How did you start playing Magic?</v>
+
+00:00:24.100 --> 00:00:27.070
+<v Graeme Hopkins>Ohh started playing Magic? That was a long time ago.</v>
+
+00:00:29.220 --> 00:00:30.550
+<v Graeme Hopkins>I believe it was,</v>
+
+00:00:32.030 --> 00:00:34.930
+<v Graeme Hopkins>let's say this late in 1993,</v>
+
+00:00:36.250 --> 00:01:06.700
+<v Graeme Hopkins>I had some friends that went to this, this math and science private school that they started hanging out with them. One day they started talking about this, you know, crazy card game called Magic. So I think a couple of days later, I walked down to my local store, which was really just kind of a sports card store, which had some games, right? And they had a box of unlimited starter decks. And so I bought a few of those, brought them back to my friends, handed them out, we all opened them up.</v>
+
+00:01:06.770 --> 00:01:07.000
+<v Graeme Hopkins>We</v>
+
+00:01:07.640 --> 00:01:13.050
+<v Graeme Hopkins>kind of played the entire weekend and like, that was the hook, right?</v>
+
+00:01:13.300 --> 00:01:13.690
+<v Mark Rosewater>OK, so.</v>
+
+00:01:13.700 --> 00:01:19.290
+<v Graeme Hopkins>That's I got that amazing crawl worm that was obviously the rare like the best thing I've ever seen.</v>
+
+00:01:20.570 --> 00:01:24.130
+<v Mark Rosewater>OK. So this is like 949594, probably unlimited, right?</v>
+
+00:01:25.560 --> 00:01:28.970
+<v Graeme Hopkins>I'm not sure when that came out. I think it was like late 93, early 90.</v>
+
+00:01:28.980 --> 00:01:34.270
+<v Mark Rosewater>Four, yeah, limited came out, ended 93 beginning 94. So that's yeah, yeah, yeah. OK. So you've been at this a long time.</v>
+
+00:01:34.280 --> 00:01:35.240
+<v Graeme Hopkins>I wanna say yeah.</v>
+
+00:01:35.640 --> 00:01:42.490
+<v Mark Rosewater>OK, so you played Magic for a while. Did you play Magic straight up until the great the first Great Designer Search?</v>
+
+00:01:42.600 --> 00:01:55.360
+<v Graeme Hopkins>Not necessarily, I played it quite a bit for a number of years until I went off to college a few years later. And surprisingly enough, I mean, I'm a little anti socialist.</v>
+
+00:01:55.430 --> 00:02:25.410
+<v Graeme Hopkins>I didn't really find a bunch of friends that played Magic. So I kind of took a little bit of a break there. Believe it or not, it was actually Magic Online that got me back into playing Magic. I saw an ad for it in like 2000 or something like that helped beta tested a little bit. But yeah, that I, I remember coming back and seeing cards like Spiritmonger at the time that just made my jaw drop. Like this is, this is not quite the Magic I remember. It's a really made a lot of leap since then and so</v>
+
+00:02:25.480 --> 00:02:30.140
+<v Graeme Hopkins>I mean I dove back into it pretty heavily there and have been playing ever since from that.</v>
+
+00:02:30.350 --> 00:02:34.980
+<v Mark Rosewater>OK, So what got you to apply for the the very first Great Designer Search?</v>
+
+00:02:36.520 --> 00:02:41.760
+<v Graeme Hopkins>Oh, my goodness. So I, I was, I was one of these guys who I mean,</v>
+
+00:02:43.000 --> 00:02:43.710
+<v Graeme Hopkins>I, I was</v>
+
+00:02:44.480 --> 00:03:10.970
+<v Graeme Hopkins>already for years, I was making my own Magic sets like, you know, by myself right at home, not for reals necessarily, but I mean, I was making full sets. I actually programmed up some tools of my own because I didn't know that there were some that existed for creating magic content. Would print them out and print on sticker sheets, cut out all the stickers, stick them on basic lands and Commons play test them. So I had already been doing that for a number of years. And so when I,</v>
+
+00:03:11.940 --> 00:03:25.410
+<v Graeme Hopkins>and I wanna say in 2006, when I saw that your article saying, hey, we're doing this Great Designer Search, it was just the strangest feeling. I just saw that and I'm like, ohh, I've been waiting for this. Here we go. It's time to do it.</v>
+
+00:03:26.730 --> 00:03:28.070
+<v Graeme Hopkins>Don't do this. No problem.</v>
+
+00:03:28.800 --> 00:03:48.570
+<v Mark Rosewater>So let's talk a little bit. So what was it like? So the Great Designer Search. So you have to write essays, right? You wrote 3000 words of essays. Hmm. Then there was a multiple choice test. Yep. And then there was a design test. We had a design cards. What is your memory of all the tests? What's your memory of going through all that?</v>
+
+00:03:49.770 --> 00:03:51.490
+<v Graeme Hopkins>Memory of that was</v>
+
+00:03:53.570 --> 00:04:01.980
+<v Graeme Hopkins>staying up really late every night because of course I had a day job too, right? So this was sort of my second job of</v>
+
+00:04:03.470 --> 00:04:10.040
+<v Graeme Hopkins>just kind of going over it and over it and over it again. The the multiple question, actually the multiple</v>
+
+00:04:10.680 --> 00:04:40.690
+<v Graeme Hopkins>question or the multiple choice question test part, I remember that being pretty like quick and simple. I'm just like just kind of buzzed right through it. If my memory was correct. I think I was like just above the bar of what was accepted for correct answers there. But yeah, as far as the USA and the design stuff, I certainly spent a lot of time on that. In fact, that whole period, I don't remember exactly how long it was, but in my mind it was at least</v>
+
+00:04:40.780 --> 00:04:42.780
+<v Graeme Hopkins>three months.</v>
+
+00:04:44.680 --> 00:04:55.150
+<v Graeme Hopkins>It was long nights, every night. It was, it really was the second job, but it was super fun. Like it wasn't grueling or anything like that. It was just like, this is my second job I love.</v>
+
+00:04:55.160 --> 00:05:15.130
+<v Mark Rosewater>It OK, so may not know the very first Great Designer Search origin is gonna have 16 contestants 1 dropped out of the last minutes. We actually had 15 contestants and then there were still 5 like it the, the, IT works similarly to the other ones and that there were five different challenges, but we would knock out multiple people</v>
+
+00:05:15.230 --> 00:05:31.260
+<v Mark Rosewater>and, and in each challenge. So like, I think we knocked out like 3 people and three people, then two people and then two people. So what was that? What was that part of it? Like what was part of sort of, what's your member? I know late nights, but what was your memory of getting judged and having pods and?</v>
+
+00:05:31.950 --> 00:05:45.140
+<v Graeme Hopkins>It was certainly of it was a very mixed bag, right? It was very stressful. It was very at both difficult to hear all the you know, hundreds of places. I fell over like this is this is what you did wrong here?</v>
+
+00:05:45.230 --> 00:05:54.270
+<v Graeme Hopkins>This is what you did wrong here. But at the same time, I'm not sure if there's a period where I learned so much about something I was very interested in, right?</v>
+
+00:05:55.540 --> 00:05:59.450
+<v Graeme Hopkins>So it was really eye opening to be able to</v>
+
+00:06:00.310 --> 00:06:01.140
+<v Graeme Hopkins>apply</v>
+
+00:06:01.830 --> 00:06:03.060
+<v Graeme Hopkins>the actual</v>
+
+00:06:04.370 --> 00:06:10.690
+<v Graeme Hopkins>discipline of really making Magic cards to like, you know, to what I had been doing and, and what's going through my head.</v>
+
+00:06:11.070 --> 00:06:27.610
+<v Mark Rosewater>So if I remember correctly, the way it would work is we would send you all the judge comments and the new assignment was like on a Friday or something like and you had like the weekend to do it. You had I think 48 hours roughly to do each each challenge.</v>
+
+00:06:29.640 --> 00:06:42.750
+<v Mark Rosewater>And then I think we did it 5 weeks in a row. Like later on we started spacing them apart. So like there was a week for you guys and then a week off. But you guys were like, we like 5 weeks in a row, like every weekend for five weeks in a row. I think you guys had a challenge.</v>
+
+00:06:42.820 --> 00:06:44.070
+<v Graeme Hopkins>It was intense, yeah.</v>
+
+00:06:44.280 --> 00:06:48.680
+<v Mark Rosewater>What is your biggest memory? What are your proudest memory of the whole GDS of</v>
+
+00:06:50.410 --> 00:06:51.050
+<v Mark Rosewater>Do You Remember?</v>
+
+00:06:52.730 --> 00:06:55.720
+<v Graeme Hopkins>I'm not sure. Gosh, that was a long time ago.</v>
+
+00:06:58.180 --> 00:06:58.800
+<v Graeme Hopkins>I was,</v>
+
+00:06:59.830 --> 00:07:17.940
+<v Graeme Hopkins>I guess my proudest memory is I had, I sort of had some aspirations of being a game designer, right? But I've never really been tested. I mean, there was a period where I ran an online game for, for many years, but it was a it was a different thing. It was very small audience. So I guess my biggest memory was sort of</v>
+
+00:07:18.560 --> 00:07:43.870
+<v Graeme Hopkins>just feeling just a sense of validation, I guess of like I, I've always thought I, I could do this to some extent. And it's, it's, it's a very good feeling to see that I'm not just getting shut down at every angle, right? Like the Nuggets of like, of that. I would get like some good feedback, some praise of like something, a cool design or something like that. It really, really sunk in and.</v>
+
+00:07:44.920 --> 00:07:48.650
+<v Mark Rosewater>OK, so if I remember correctly, it was like 15, not to 12,</v>
+
+00:07:48.740 --> 00:07:59.700
+<v Mark Rosewater>knock to 9, not to seven, knock to five, knock to three, and then three people. So you, Alexis Jansen and Ken Nagle all got brought to Wizards. What was that like?</v>
+
+00:08:00.310 --> 00:08:07.480
+<v Graeme Hopkins>Ohh, that was that was a very interesting couple of nights. I mean, it coincided with the Wizards Holiday party. I believe so.</v>
+
+00:08:07.490 --> 00:08:08.040
+<v Mark Rosewater>I mean, we kind.</v>
+
+00:08:08.050 --> 00:08:19.460
+<v Graeme Hopkins>Of came out and had a pretty and it was also right after these really intense windstorms in Seattle. So I came out the first time I've ever been to Seattle, right? And I get out there and there's a tree on the road</v>
+
+00:08:19.780 --> 00:08:23.290
+<v Graeme Hopkins>and I just, I this major road, right? I just thought that was so strange.</v>
+
+00:08:24.510 --> 00:08:28.400
+<v Graeme Hopkins>But yeah, it was it was a windstorm of a day. And then at the end of the day, when I'm</v>
+
+00:08:29.570 --> 00:08:34.540
+<v Graeme Hopkins>about ready to fall over, right, it's like, OK, now it's time to go party and.</v>
+
+00:08:34.550 --> 00:08:35.280
+<v Mark Rosewater>Dancing.</v>
+
+00:08:36.830 --> 00:08:39.500
+<v Graeme Hopkins>And so, you know, just kind of like turn it up a little bit.</v>
+
+00:08:40.990 --> 00:08:45.570
+<v Graeme Hopkins>So it was just a really crazy day, just filled with</v>
+
+00:08:46.280 --> 00:08:53.400
+<v Graeme Hopkins>so much, so many fun things. And I mean, seeing The Office for the first time and just, yeah, it was just a magical day, really.</v>
+
+00:08:53.410 --> 00:09:11.060
+<v Mark Rosewater>Yeah, so I think that day was first I gave you guys a tour of the building, so you got to sort of see and right, none of you have ever been there before. Umm. And then we did what we called the Gauntlet where you had three one hour interviews where there were three groups that would rotate between the three of you. So you basically had three hours of interviews. Then I.</v>
+
+00:09:11.070 --> 00:09:11.970
+<v Graeme Hopkins>Remember those and then.</v>
+
+00:09:11.980 --> 00:09:16.720
+<v Mark Rosewater>We had lunch or somewhere on there, we had lunch and then we had a live challenge,</v>
+
+00:09:16.790 --> 00:09:37.730
+<v Mark Rosewater>the final challenge with a live challenge where I gave you guys all challenge. You had one hour to do it. And then you guys plus a few of our team members would like then review all the work at once and you would sort of talk about your stuff. And we had to pick the best, the best of all the things that have been done. We were sort of looking at how you interacted with people, assume you were aware of that.</v>
+
+00:09:38.180 --> 00:09:47.210
+<v Graeme Hopkins>Yeah, that was, that was a really fun moment there, Like that room, once we all got convened and looked at our design and we brought in the rest of our and we're all packed.</v>
+
+00:09:47.280 --> 00:10:04.560
+<v Graeme Hopkins>I think it was the Danger room, right? Yeah, we were, there were just like 20 people packed in this tiny little room like with this. And you guys were great with sort of playing the scenario of like, it's the last minute, we need to print this set right now. We need to make this decision. Yeah, it was crazy and fun.</v>
+
+00:10:04.750 --> 00:10:17.640
+<v Mark Rosewater>Yeah, the basic premise in SO is usually the premise I do. The final challenge is we have to change something the last minute. And this is the set we're making is actual Magic set, right? Like this card and this set had to be changed.</v>
+
+00:10:17.710 --> 00:10:44.450
+<v Mark Rosewater>So like it has to fit all those criteria. We can't change collector numbers. Like there's all these things you have to worry about to try to in the last minute fitted. And so it's really like a very specific design and that has happened. Not quite as crazy, I think is what we said to you guys. But we have had some last minute changes. OK, so and then after that, right, it just so happened that we coincide that with our holiday party. And so we announced the winner at the holiday party.</v>
+
+00:10:46.000 --> 00:10:53.040
+<v Mark Rosewater>And so anyway, you you did not win Alexis Jansen one, but you did get offered internship. So what happened there?</v>
+
+00:10:53.120 --> 00:11:07.990
+<v Graeme Hopkins>I did, yeah. Yeah. In fact, on the way over to the to the to the party, I was Randy Bueller gave me a ride over there and he was already planning the seeds of of what I was going to be doing. We were talking a lot about programming and games we like and stuff like that.</v>
+
+00:11:09.920 --> 00:11:23.490
+<v Graeme Hopkins>So yeah, I was offered a position to help with some of the digital initiatives that we were working on the time, working on programming some of the games that we had, which we ended up doing for a number of years</v>
+
+00:11:24.650 --> 00:11:27.840
+<v Graeme Hopkins>after that. So I'm sort of my job at that point was</v>
+
+00:11:29.260 --> 00:11:38.380
+<v Graeme Hopkins>two programming on these games we're working on in addition to working on Magic design, sort of like as the secondary job that I had. And</v>
+
+00:11:39.910 --> 00:11:50.510
+<v Graeme Hopkins>yeah, just interesting things on all sides. So it's like hit all of my interests, right. It was it was almost perfect. I was almost happy that I didn't win right in a way.</v>
+
+00:11:50.790 --> 00:11:56.300
+<v Mark Rosewater>So you've worked on a bunch of sets, so little memory, some Magic sets you've worked on. So what?</v>
+
+00:11:57.520 --> 00:11:59.330
+<v Graeme Hopkins>Yeah, I've worked on quite a few.</v>
+
+00:12:00.440 --> 00:12:29.940
+<v Graeme Hopkins>I think. I mean, the the first thing I ever did was actually a development team, believe it or not, for conflicts, but I think that was sort of the last minute addition there. But I mean, Zendikar, Innistrad, Rise of the Eldrazi, there are a lot of really, really interesting sets that that matched up with my interest really early on. It was it was really cool, like the adventuring stuff and the horror. I love the horror side, the Eldrazi with</v>
+
+00:12:30.920 --> 00:12:34.330
+<v Graeme Hopkins>crazy tentacles everywhere. Yeah,</v>
+
+00:12:37.310 --> 00:12:39.000
+<v Graeme Hopkins>yeah, those are those are from my favorites.</v>
+
+00:12:39.040 --> 00:13:07.120
+<v Mark Rosewater>So, so we'll talk through real quickly. So let's talk about those three. Those are pretty cool. So, so Zendikar, so the story behind Zendikar. So I'll fill the audience in and then you can is I had pitched for a while this idea of a land set and the the the Rd. wasn't really up on it. So the challenge that I was given from Bill Bill Rose was OK, we'll give you, I think it was three months to prove to prove the concept. And so I said to the team, OK, OK, guys, we have to prove that Lance can work and we just,</v>
+
+00:13:07.270 --> 00:13:11.390
+<v Mark Rosewater>you would have big land design after land design. What was that like? The memory of that?</v>
+
+00:13:11.460 --> 00:13:27.030
+<v Graeme Hopkins>It was crazy. I mean, I think we went a little bit off the rails of like things that we wouldn't necessarily do and things we wouldn't do in certain colors and things like that. But yeah, I mean, we did. I have a lot of memories. I mean, that was the first design set I worked on. So I mean, just sort of</v>
+
+00:13:28.880 --> 00:13:42.570
+<v Graeme Hopkins>crazy things all over the place that I wouldn't necessarily expect to see, but it's worth saying anyway, right, Because it brings up interesting ideas, interesting discussions. Yeah, at one point I remember like Red was searching for lands and putting them into play and things like that.</v>
+
+00:13:43.490 --> 00:13:53.340
+<v Mark Rosewater>OK, so then we got the OK to do the land set and then Doug came up with a cool idea of making an adventure world. So what's your memory of that of of turning into adventure world?</v>
+
+00:13:54.110 --> 00:14:00.900
+<v Graeme Hopkins>I think it it, my memory was that it, it, it blended in really well because it kind of, it gave,</v>
+
+00:14:01.980 --> 00:14:04.630
+<v Graeme Hopkins>he gave it a foundation that that people are</v>
+
+00:14:06.600 --> 00:14:20.500
+<v Graeme Hopkins>very used to seeing of like, you know, in video games, you see lots of adventures, lots of exploring lands. I kind of remember thinking of other games that I would play at the time and how I could sort of implement those, that type of design into the cards we were making.</v>
+
+00:14:21.850 --> 00:14:42.440
+<v Graeme Hopkins>Yeah. I thought it was a great blend. I remember when that started to come together, there was this sort of, there was sort of a tension building in R&amp;D of like, I don't know if this sets gonna work right. And I remember, yeah, once this adventure came in, it really I could feel it sort of curve around like, Oh yeah, yeah, this is good. We're going places out.</v>
+
+00:14:43.900 --> 00:14:49.630
+<v Mark Rosewater>Interesting thing is when you say adventure where old people, ohh, that sounds fine. We say lands that they're like, I don't get it. So yeah.</v>
+
+00:14:49.670 --> 00:14:52.100
+<v Graeme Hopkins>The most boring part of magic, right lands.</v>
+
+00:14:53.180 --> 00:15:09.760
+<v Mark Rosewater>So, OK, so let's talk about industry a little bit. So industry is an interesting also where I had pitched the idea of doing a horse at for a while and it kept getting pushed back a little bit. And finally I got the go ahead from Bill. And</v>
+
+00:15:11.390 --> 00:15:22.220
+<v Mark Rosewater>one of interesting things about that set was it really was the first top down I had done really where it's like, OK, the whole set screen built on the flavor is going to determine everything we do.</v>
+
+00:15:23.270 --> 00:15:25.230
+<v Mark Rosewater>So what was that like an industry? Remember that.</v>
+
+00:15:25.360 --> 00:15:52.850
+<v Graeme Hopkins>Yeah, I remember that a lot of that. So I had certainly on very small scales, like like maybe late at night I I just feel like doing a little Magic design and I designed and Iron Man card or something like that, you know, a top down thing. But for the most part that was not how I thought about Magic cards. I sort of more of a mechanical and like numbers based guy and I'm the kind of guy who can sometimes might forget the cards names, right, that sort of thing.</v>
+
+00:15:53.630 --> 00:16:23.200
+<v Graeme Hopkins>So coming at it from that angle, like made me think about the cards in a very different way. And I felt like some of the best things I had made came out of that. Some of the best things a lot of people have made came out of that because it was something we weren't used to doing and we hadn't really done before. I remember sitting in our meetings of going through everyone's lists of like, here's all the cool horror top down horror cards I've made and just continuously just going wow, like, wow, this,</v>
+
+00:16:23.290 --> 00:16:25.110
+<v Graeme Hopkins>this is we can't make all of these.</v>
+
+00:16:26.060 --> 00:16:29.010
+<v Mark Rosewater>What is your favorite Your favorite car you made that ended up being print?</v>
+
+00:16:29.760 --> 00:16:46.280
+<v Graeme Hopkins>I think my favorite card is probably Evil Twin, one of the few cards I've made that just from top to bottom got printed like exactly as how it came out of my brain, right? Just really trying to play on, you know, that idea of like</v>
+
+00:16:47.170 --> 00:16:56.630
+<v Graeme Hopkins>the the the evil twin comes out and and takes out the original and assume assumes the identity, right. I really liked how that one came came together. I was proud of that.</v>
+
+00:16:56.640 --> 00:17:05.800
+<v Mark Rosewater>One, OK, So last one, Rizzo, Drazi, Brian Tinsman was the lead for that and Brian has very bold ideas.</v>
+
+00:17:06.090 --> 00:17:08.200
+<v Graeme Hopkins>Wow, that set was insane. Yeah.</v>
+
+00:17:08.840 --> 00:17:16.970
+<v Mark Rosewater>And Brian was really excited. The idea of just giant these giant monsters. I know Brian is a big fan of like</v>
+
+00:17:17.080 --> 00:17:27.450
+<v Mark Rosewater>Hulu and that that sort of style story. So it was fun to do, you know, to do giant horror, mystical sort of creatures. Hmm. So what was that set like?</v>
+
+00:17:27.720 --> 00:17:29.870
+<v Graeme Hopkins>That yeah, that was</v>
+
+00:17:30.880 --> 00:17:43.030
+<v Graeme Hopkins>quite possibly the most, what are the most fun design sets? I had been on the mentality of that whole room. I'm trying to remember exactly what it was. I know it was Brian. I believe Greg Marks was in there. I want to say</v>
+
+00:17:44.810 --> 00:17:46.540
+<v Graeme Hopkins>I I think Aaron was in there.</v>
+
+00:17:46.910 --> 00:17:48.460
+<v Mark Rosewater>Was Matt plays on those nine team?</v>
+
+00:17:49.020 --> 00:17:49.970
+<v Graeme Hopkins>I'm not.</v>
+
+00:17:49.980 --> 00:17:52.420
+<v Mark Rosewater>Sure, he might have led the development team. He might have the development team.</v>
+
+00:17:52.460 --> 00:17:56.820
+<v Graeme Hopkins>Yeah, Brian Miller I think was on that. So it was just lots of</v>
+
+00:17:57.760 --> 00:18:25.750
+<v Graeme Hopkins>a lot of like crazy, crazy designers in a room, I guess I want to say. And like sort of from the beginning, the dictate from Brian was like, hey, there's no boundaries here. This we're doing crazy things. I want to do even crazier things. I wanna take magic and a place that it really hasn't gone necessarily. So yeah, that was probably the most like out there.</v>
+
+00:18:26.780 --> 00:18:33.110
+<v Graeme Hopkins>Like out outside of the box design team that I've necessarily been on, there was just chaos.</v>
+
+00:18:34.660 --> 00:18:48.400
+<v Mark Rosewater>OK, so let's talk so you let's talk a little bit about program because one of the things that I'm enjoying on these interviews is getting people to see a side of Matthew that don't normally see. So right, what do you do right now? What are your date? Your day job right now?</v>
+
+00:18:48.690 --> 00:18:52.080
+<v Graeme Hopkins>Right now I work on the Arena client. I do programming</v>
+
+00:18:53.510 --> 00:18:56.320
+<v Graeme Hopkins>mostly on the front end client side.</v>
+
+00:18:56.370 --> 00:18:58.400
+<v Mark Rosewater>So what we say the front end for the audience.</v>
+
+00:18:58.410 --> 00:19:04.320
+<v Graeme Hopkins>What does that mean? Yeah, sorry. So this is what you actually play with, right? So when you, when you play Rita, you open up the game, you,</v>
+
+00:19:05.610 --> 00:19:18.680
+<v Graeme Hopkins>you're, you're building decks, you're joining events, um, you're, you know, viewing your collection, things like that. You're playing duels against other people. So I work on that actual app that you interact with.</v>
+
+00:19:18.750 --> 00:19:28.180
+<v Mark Rosewater>So just to give people a sense, how many design and how many programmers and such are there on arena, like how many people do that, do all the different program, not just the front end?</v>
+
+00:19:29.170 --> 00:19:32.500
+<v Graeme Hopkins>So for all on the programming side, there's</v>
+
+00:19:34.390 --> 00:20:03.640
+<v Graeme Hopkins>I would, I would say there's on the order of like 20 to 30 that work directly on the app and probably another like at least 15. I'd say that work on more things like building, like building the app and deploying. Then of course you have the art, you have like the support player, support event design. There's lots of non programming tasks.</v>
+
+00:20:04.460 --> 00:20:10.110
+<v Graeme Hopkins>People working on it too, so it's a fairly big project.</v>
+
+00:20:11.520 --> 00:20:11.930
+<v Mark Rosewater>So.</v>
+
+00:20:11.940 --> 00:20:21.650
+<v Graeme Hopkins>So the thing with programming is like the, the more you throw together sort of in some ways, the more difficult it becomes. So it's,</v>
+
+00:20:24.560 --> 00:20:29.050
+<v Graeme Hopkins>yeah. So there may not be quite as many programmers as one might expect, but there's still quite a few.</v>
+
+00:20:29.360 --> 00:20:29.830
+<v Mark Rosewater>So</v>
+
+00:20:30.430 --> 00:20:48.630
+<v Mark Rosewater>scale idea. So let's say we're doing a brand new Magic set. So I'll I'll just pick out Cory because that that's the last sort of, I mean, we had the course, but of course, a little more Grove example and it's a complex set, so we want to do it Korea. So we we do our work. So how do you guys Start learning about new sets? What, what what?</v>
+
+00:20:49.380 --> 00:20:50.850
+<v Mark Rosewater>How does that work on your end?</v>
+
+00:20:51.320 --> 00:20:54.050
+<v Graeme Hopkins>Well, these days</v>
+
+00:20:55.370 --> 00:21:09.690
+<v Graeme Hopkins>we're moving more and more towards working kind of early on with, with studio, with R&amp;D Studio X. So we have our GRE team, which is our games rules engine. This is the code</v>
+
+00:21:09.770 --> 00:21:15.220
+<v Graeme Hopkins>that sort of runs the actual game and processes all the rules and make sure everything works.</v>
+
+00:21:16.780 --> 00:21:25.690
+<v Graeme Hopkins>They will get together with some of the designers more early on to see what the problems are going to come up.</v>
+
+00:21:25.840 --> 00:21:35.610
+<v Mark Rosewater>This happens during vision design. So I meet with him first, bring it. So it's during the point where I'm working. I or my other people are working on the set. So very, very early is when we start meeting them for the first time.</v>
+
+00:21:35.760 --> 00:21:46.660
+<v Graeme Hopkins>Good, good. Yeah, it's yeah. In the past that may have been not quite as strict there, but yeah, we're hoping to, I mean, at some point we may move to where like we just designed the cards</v>
+
+00:21:46.730 --> 00:22:02.230
+<v Graeme Hopkins>together. But yeah, so very early on, we sort of cut, try to hammer out the potential problems that like, hey, this is going to be a real issue for Arena, Maybe we shouldn't do that. Or like, here's something Arena is good at, maybe that can help out</v>
+
+00:22:04.320 --> 00:22:13.870
+<v Graeme Hopkins>later on as we start to get card files in progress. Card files, we'll start running them through our</v>
+
+00:22:14.230 --> 00:22:16.060
+<v Graeme Hopkins>parser, right? So we</v>
+
+00:22:16.970 --> 00:22:30.380
+<v Graeme Hopkins>when it comes to actually programming the cards, a good amount of that we just kind of get for free these days, we have some some code that can actually try to read the cards and figure out what it should be doing.</v>
+
+00:22:31.770 --> 00:22:36.780
+<v Graeme Hopkins>It doesn't always get it right and it it it, it gets some percentage of it close right.</v>
+
+00:22:36.840 --> 00:23:01.980
+<v Mark Rosewater>So then let's explain the eyes real quick what a parser is. So essentially there's a language to magic and we've taught the computer for all intensive purposes this language. And so anything it already knows. For example, let's say we make a simple car like a French vanilla or something, you know, a creature with flying like he goes, Oh yeah, I know that. And every time we make a template, we teach at the template. So if you're just using</v>
+
+00:23:02.050 --> 00:23:19.280
+<v Mark Rosewater>all existing templates that we've used before, usually the parcel goes oh, oh, yeah, yeah, I, I know that. I know all the pieces to that. I can figure that out. And right, sometimes it kind of knows like it. It varies from completely knows it to kind of knows it to like, I have no idea what you're asking me.</v>
+
+00:23:19.400 --> 00:23:32.080
+<v Graeme Hopkins>Right, right. Yeah. So most cards I would say at some point require some sort of human work, right. But I mean, if cards like Lightning Bolt comes through, I mean it can just, it can just spit out like</v>
+
+00:23:32.160 --> 00:23:33.650
+<v Graeme Hopkins>rules for Lightning Bolt, right?</v>
+
+00:23:36.090 --> 00:23:44.260
+<v Mark Rosewater>OK, so you get, you get the parser, you figure out, and then. So what happens? Then? What? So now you have cards to. The computer knows and cares. The computer doesn't know. What's that next step?</v>
+
+00:23:44.630 --> 00:23:48.760
+<v Graeme Hopkins>The next step is we start doing a lot of price testing. I mean, we do a lot of play testing internally</v>
+
+00:23:50.410 --> 00:24:04.900
+<v Graeme Hopkins>will have card sets come through and we'll just, we'll just run events on the on the 2nd floor, right? To see like, hey, here's a here's a sealed event, here's a draft event, here's an event with some preconstructed decks we put together just because here's some cards we want to test.</v>
+
+00:24:07.780 --> 00:24:26.390
+<v Graeme Hopkins>Usually at that point most of the things are working. There will be some cards that are just sort of hang the engine indefinitely because they're not quite there yet. But at that point we are start really just looking at finding the issues and and fixing any problematic cards.</v>
+
+00:24:27.100 --> 00:24:36.540
+<v Mark Rosewater>Yeah. So one of the things I find very fascinating is one of the things that we have to learn on the design side is where are there problems like what is hard to</v>
+
+00:24:36.620 --> 00:24:57.700
+<v Mark Rosewater>what is hard to for Arena to do or actually online to do? And there's some weird things like there's a few things I'll share with the audience and you can jump in here. Like one of the things is having mana have us particular function like you can only use this mana to do this particular thing. I know it's hard. It's hard for computers to do.</v>
+
+00:24:58.500 --> 00:25:06.550
+<v Graeme Hopkins>Yeah, I mean, the human brain is a pretty amazing computer. And by comparison computers, at least right now are, are pretty dumb.</v>
+
+00:25:07.480 --> 00:25:23.280
+<v Graeme Hopkins>So yeah, it's it's certain things that might interact with the auto paying system for mana. Like, you know, Arena has a system where it tries to detect what you should, what you should be tapping to pay for your cars and things like that. And so yeah, things like that will really throw it for a loop.</v>
+
+00:25:23.490 --> 00:25:30.670
+<v Mark Rosewater>Another thing I know that's problematic is blocking more than one creature. I know it's very problematic for Arena.</v>
+
+00:25:31.330 --> 00:25:36.900
+<v Graeme Hopkins>Yeah, there's of course, you know, UI issues. I guess I'd say not just not I wouldn't</v>
+
+00:25:36.980 --> 00:25:49.910
+<v Graeme Hopkins>they call it an issue, but you I a different additional challenges that we have in the digital world where humans can just swoop cards around on the table and just sort of invisibly see the connections, right? Whereas on the computer it has to be</v>
+
+00:25:50.930 --> 00:25:55.740
+<v Graeme Hopkins>not only usable, but very clear. And sometimes that gets very difficult and very complicated, right?</v>
+
+00:25:55.810 --> 00:26:20.780
+<v Mark Rosewater>Yeah, the the the two things also remember, I guess is 1 is some things are harder program, meaning it's just difficult to make it do what we want to do. Other things are it can do it. It just would be annoying for the players that like one of things we have to watch out for is right. Let's say you do something that's constantly triggering. That means you just it's asking you all the time, do you want to do something? And if that thing is constant, you know, let's say we make something</v>
+
+00:26:20.850 --> 00:26:35.550
+<v Mark Rosewater>that you in the gameplay you only want to do a tiny, tiny portion of the time, but it would be asking you constantly, that would get really annoying. So even though the computer can do it, it's a matter of is that would people want to do that, not that it can't do it.</v>
+
+00:26:35.680 --> 00:26:50.850
+<v Graeme Hopkins>Right. Exactly. And and then we've implemented some things that go towards that. Like for example, arena has this full control mode where normally you're not in full control. Normally arenas kind of making a few assumptions for you like, hey,</v>
+
+00:26:50.940 --> 00:26:54.690
+<v Graeme Hopkins>you probably don't want to stop before your draw step, that sort of thing.</v>
+
+00:26:56.210 --> 00:27:16.260
+<v Graeme Hopkins>Or you, you might not want to do this trigger because the only thing it can hit is your opponents creature. And why would you want to give your opponents creature +2, +2, right? But you, but we've given you the option of always opting into this like no, slow down, stop. I I want to make all the decisions. I want to make the decisions you wouldn't expect me to make.</v>
+
+00:27:17.910 --> 00:27:19.300
+<v Graeme Hopkins>Yeah, yeah.</v>
+
+00:27:19.350 --> 00:27:37.030
+<v Mark Rosewater>So, OK, so we so you guys play with it, you sort of make sure that things are working. Is there any other interaction? Like one of the things that I find interesting is on your end of making Magic, Like what? What is something that you do near the end part that maybe people aren't aware that you're you're doing?</v>
+
+00:27:40.800 --> 00:27:49.810
+<v Mark Rosewater>Or I guess I should say, what's the end part, right? The audience probably doesn't know since, you know, this is not a job they hear a lot about. So OK, so now you play tested. What's What's the next step?</v>
+
+00:27:51.220 --> 00:27:54.490
+<v Graeme Hopkins>Well, I mean, the next step is we figure out</v>
+
+00:27:55.860 --> 00:28:09.070
+<v Graeme Hopkins>there's all the like, event design. So like, how were we going to be interacting with this car? Just having them is one thing, right? But we might want to implement special events that showcase the new set or showcase new mechanics.</v>
+
+00:28:11.530 --> 00:28:19.580
+<v Graeme Hopkins>So there's there's a lot of work being done for on the design side of Arena, which is, you know, figuring out what we're going to be offering to the players,</v>
+
+00:28:21.570 --> 00:28:34.650
+<v Graeme Hopkins>especially currently in that we're in many ways players, a lot of players are moving to arena right now due to the challenges of face to face play. And so there's been</v>
+
+00:28:36.040 --> 00:28:37.480
+<v Graeme Hopkins>one thing we've been trying to</v>
+
+00:28:38.440 --> 00:28:40.670
+<v Graeme Hopkins>stay on top of is keeping things interesting</v>
+
+00:28:42.780 --> 00:29:01.880
+<v Graeme Hopkins>in the accelerated play that Arena offers, right? So like, the games are a lot easier to turn through on Arena. A lot of them can be quicker sometimes. So we want to make sure we keep things sort of keep what we're offering as far as events rotating around to keep play shaken up a little bit and interesting, right?</v>
+
+00:29:02.140 --> 00:29:12.880
+<v Mark Rosewater>Yeah, that's interesting point you make that tabletop and digital have different play patterns. Like one of the things about digital, right, is you can just burn through</v>
+
+00:29:12.950 --> 00:29:35.990
+<v Mark Rosewater>comes much faster. You can, you can play a lot more at once, right? And So what happens is there's concerns on digital about having more options available because you know, once you do the same thing so many times, you want to do something different. And I know one of the things we always talk about with you guys is, is there ways we can work with you to help, you know, create more opportunities and more different ways to play and stuff.</v>
+
+00:29:37.590 --> 00:29:58.770
+<v Mark Rosewater>And I think in the future, it's something that we've been ramping up. So it's something I know that we want to have more like a stronger relationship between Arena and Magic online and and R&amp;D so that we can help generate things that might even be, you know, unique or, or something that that is used differently online that it's used maybe in tabletop and such.</v>
+
+00:29:59.470 --> 00:30:00.150
+<v Graeme Hopkins>Yeah, well, so.</v>
+
+00:30:00.610 --> 00:30:06.700
+<v Mark Rosewater>So anyway, we are wrapping up here. I'm almost to work, so is there any final thoughts you want to say of your</v>
+
+00:30:07.110 --> 00:30:10.350
+<v Mark Rosewater>time in Magic or Wizards before we wrap up for today?</v>
+
+00:30:11.300 --> 00:30:12.950
+<v Graeme Hopkins>Just just that I'm</v>
+
+00:30:13.680 --> 00:30:19.100
+<v Graeme Hopkins>stunned by how quickly and</v>
+
+00:30:20.310 --> 00:30:28.530
+<v Graeme Hopkins>of fun or I I don't know the right word is there, but there's so much work that goes into making a Magic set that much more than I had ever</v>
+
+00:30:29.210 --> 00:30:41.950
+<v Graeme Hopkins>thought. Just be. I was like, well, you designed the cars and someone paints the picture right. It's incredible how many, how much coordination it is to make a set and to do that every</v>
+
+00:30:42.640 --> 00:30:50.950
+<v Graeme Hopkins>three months or, you know, every couple of months. It's just, it's very stunning. And I've, I felt very, very lucky to, to be able to be a part of that, you know?</v>
+
+00:30:51.680 --> 00:31:12.710
+<v Mark Rosewater>Well, it is fun having you around. So I'm excited. Actually, Graham is on a design team right now that I'm working on. So it's fun to write. It's fun to work with Graham again. So anyway, I want to thank you for being with us. But guys, I'm at my desk, so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank Fran for being with us. Thank you, Graham.</v>
+
+00:31:12.810 --> 00:31:13.180
+<v Graeme Hopkins>Thank you.</v>
+
+00:31:13.190 --> 00:31:17.510
+<v Mark Rosewater>Mark and guys, I will see all of you next time. Bye bye.</v>

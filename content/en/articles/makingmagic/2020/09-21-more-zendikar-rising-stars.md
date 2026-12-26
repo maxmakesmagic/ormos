@@ -184,13 +184,11 @@ Until then, may you create new stories with these cards.
 
 ##### #775: Rachel Agnes
 
-##### #775: Rachel Agnes
-
 31:16
 
 In this podcast, I interview Rachel Agnes, *Magic* brand manager. What does she do and how did she come to do it? Listen in and find out.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork775_rachelagnes_8Ds9sSWa.mp3)
+[Listen and read the transcript](/podcasts/bd35398d9607d2c0f54038c3c8f2650638bbbd0332a2f5d033d515b6db36f401) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork775_rachelagnes_8Ds9sSWa.mp3)
 
   
 
@@ -198,14 +196,12 @@ In this podcast, I interview Rachel Agnes, *Magic* brand manager. What does she 
 
 ##### #776: Zendikar Rising
 
-##### #776: Zendikar Rising
-
 34:57
 
 I tell the story of *Zendikar Rising*'s design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork776_zendikarrising_olDw82oS.mp3)
+[Listen and read the transcript](/podcasts/973d2d420967dbc599211d12a2f3031c794ca4dc95a70fcc3163bc7d70040a66) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork776_zendikarrising_olDw82oS.mp3)
 
-*   [**Episode 774**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork774_replieswithrachel5_su23S9dD.mp3) Replies with Rachel #5
-*   [**Episode 773**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork773_adamprosak_Kw4O32Pd.mp3) Adam Prosak
-*   [**Episode 772**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork772_makingmagicinapandemic_su72Ss93.mp3) Making *Magic* in the Pandemic
+*   [**Episode 774**](/podcasts/a2d4a59e9f7618ddedcd9020b15f488e35bcabf0321ffe0ed732053e4779566d) Replies with Rachel #5 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork774_replieswithrachel5_su23S9dD.mp3)
+*   [**Episode 773**](/podcasts/8600442f8f1e81d75e9a4db42b33f369e22a258b78af45edbf7c8c6a7e820377) Adam Prosak · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork773_adamprosak_Kw4O32Pd.mp3)
+*   [**Episode 772**](/podcasts/6da7ec0eaa82fb0eed240de1ebb328b25e0f778c861e199062dfbbd0cb298758) Making *Magic* in the Pandemic · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork772_makingmagicinapandemic_su72Ss93.mp3)

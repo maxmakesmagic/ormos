@@ -69,17 +69,13 @@ Nov 24 2021
 
 ##### #890: Ravnica & RTR Storm Scale
 
-##### #890: Ravnica & RTR Storm Scale
-
 33:17
 
 I go through all the guild mechanics from original *Ravnica* block and *Return to Ravnica* block to discuss what chance each has in returning to a premier set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3) 
+[Listen and read the transcript](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
 
 Nov 24 2021 
-
-##### #889: Secret Lair with Mark Heggen
 
 ##### #889: Secret Lair with Mark Heggen
 
@@ -87,27 +83,23 @@ Nov 24 2021
 
 I sit down with Producer Mark Heggen to talk about the creation of the *Secret Lair* product line.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3) 
+[Listen and read the transcript](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
 
 Nov 19 2021 
-
-##### #888: Crimson Vow Design
 
 ##### #888: Crimson Vow Design
 
 I walk through the larger design story of *Innistrad: Crimson Vow*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3) 
+[Listen and read the transcript](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
 
 Nov 19 2021 
 
 ##### #887: Crimson Vow with Chris Mooney
 
-##### #887: Crimson Vow with Chris Mooney
-
 I sit down with Designer Chris Mooney, and we talk about the design of *Innistrad: Crimson Vow*, especially some of the top-down card designs for Vampires and weddings.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3) 
+[Listen and read the transcript](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
 
 Nov 12 2021 
 
@@ -125,35 +117,27 @@ Nov 12 2021
 
 ##### #885: Amonkhet with Ethan Fleischer
 
-##### #885: Amonkhet with Ethan Fleischer
-
 In this podcast, I sit down with R&D member Ethan Fleischer to talk about the design of *Amonkhet*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3) 
+[Listen and read the transcript](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3)
 
 Nov 5 2021 
-
-##### #884: Color Pie Changes 2021, Part 2
 
 ##### #884: Color Pie Changes 2021, Part 2
 
 This is part two of a two-part series where I go over the various changes to the color pie as outlined in the 2021 Mechanical Color Pie article.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3) 
+[Listen and read the transcript](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)
 
 Nov 5 2021 
 
 ##### #883: Khans of Tarkir with Erik Lauer
 
-##### #883: Khans of Tarkir with Erik Lauer
-
 I sit down with Designer Erik Lauer, and we talk about the design of *Khans of Tarkir*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3) 
+[Listen and read the transcript](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3)
 
 Oct 29 2021 
-
-##### #882: Color Pie Changes 2021, Part 1
 
 ##### #882: Color Pie Changes 2021, Part 1
 
@@ -161,11 +145,9 @@ Oct 29 2021
 
 I recently posted an update to my Mechanical Color Pie article. This is part one of a two-part series where I talk about the changes.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3) 
+[Listen and read the transcript](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
 
 Oct 29 2021 
-
-##### #881: Strixhaven with Yoni Skolnik
 
 ##### #881: Strixhaven with Yoni Skolnik
 
@@ -173,11 +155,9 @@ Oct 29 2021
 
 I sit down with Designer Yoni Skolnik, and we talk about the design of *Strixhaven: School of Mages*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3) 
+[Listen and read the transcript](/podcasts/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3)
 
 Oct 22 2021 
-
-##### #879: Magic 2010 with Aaron Forsythe
 
 ##### #879: Magic 2010 with Aaron Forsythe
 
@@ -185,11 +165,9 @@ Oct 22 2021
 
 I sit down with Designer Aaron Forsythe, and we talk about the design of *Magic 2010*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3) 
+[Listen and read the transcript](/podcasts/6eabff48425c9f6197353d239570e1920ccb5bf998beb06c0c6003423ee8313c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork879_magic2010withaaron_23sydgwE.mp3)
 
 Oct 22 2021 
-
-##### #880: Card Starting with X
 
 ##### #880: Card Starting with X
 
@@ -197,11 +175,9 @@ Oct 22 2021
 
 There are eighteen cards in *Magic* that start (in English) with the letter X. I talk about them all in this podcast.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3) 
+[Listen and read the transcript](/podcasts/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3)
 
 Oct 15 2021 
-
-##### #878: Planar Chaos Color Pie
 
 ##### #878: Planar Chaos Color Pie
 
@@ -209,11 +185,9 @@ Oct 15 2021
 
 In this podcast, I explore the alternate-reality color pie of *Planar Chaos*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3) 
+[Listen and read the transcript](/podcasts/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3)
 
 Oct 15 2021 
-
-##### #877: Most Influential Magic Sets with Matt Place
 
 ##### #877: Most Influential Magic Sets with Matt Place
 
@@ -221,11 +195,9 @@ Oct 15 2021
 
 I sit down with Designer Matt Place, and we compare our Top 10 lists of the most influential *Magic* sets.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork877_mostinfluentialmagicexpansions_DN237sdE.mp3) 
+[Listen and read the transcript](/podcasts/8043c63fbd95ace368ec0cd288dadbd0eea3bd55870593a3696ac8d93a4b6a9a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork877_mostinfluentialmagicexpansions_DN237sdE.mp3)
 
 Oct 8 2021 
-
-##### #875: Modern Horizons with Adam Prosak
 
 ##### #875: Modern Horizons with Adam Prosak
 
@@ -233,11 +205,9 @@ Oct 8 2021
 
 I sit down with Designer Adam Prosak to talk about the design of *Modern Horizons*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3) 
+[Listen and read the transcript](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3)
 
 Oct 8 2021 
-
-##### #876: World Enchantments
 
 ##### #876: World Enchantments
 
@@ -245,7 +215,7 @@ Oct 8 2021
 
 In this podcast, I talk all about World Enchantments (originally called "Enchant Worlds").
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3) 
+[Listen and read the transcript](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3)
 
 Oct 7 2021 
 
@@ -259,25 +229,19 @@ Oct 1 2021
 
 ##### #874: Zombies, Part 2
 
-##### #874: Zombies, Part 2
-
 This is another podcast in my Zombie series where I talk about the history of Zombie card design. It includes many card-by-card design stories of individual Zombie cards.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3) 
+[Listen and read the transcript](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3)
 
 Oct 1 2021 
 
 ##### #873: Portal Three Kingdoms with Henry Stern
 
-##### #873: Portal Three Kingdoms with Henry Stern
-
 I sit down with Designer Henry Stern to talk about the design of *Portal Three Kingdoms*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork873_ptkwithhenry_J283sdhy.mp3) 
+[Listen and read the transcript](/podcasts/bf8442c89ed22a1a429e057ed24e0f4e2754c322ff5b243e6d52a3f16f183705) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork873_ptkwithhenry_J283sdhy.mp3)
 
 Sep 24 2021 
-
-##### #872: Zombies, Part 1
 
 ##### #872: Zombies, Part 1
 
@@ -285,6 +249,6 @@ Sep 24 2021
 
 In this podcast, I look back at the history of Zombies and share some card-by-card design stories of some of the earliest Zombies.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork872_zombiespart1_suw3s7df.mp3) 
+[Listen and read the transcript](/podcasts/46718393232538b88a4e58b5d911977227d529bcacdbbfc438e70e9aff69c9b6) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork872_zombiespart1_suw3s7df.mp3)
 
 Load more Podcasts

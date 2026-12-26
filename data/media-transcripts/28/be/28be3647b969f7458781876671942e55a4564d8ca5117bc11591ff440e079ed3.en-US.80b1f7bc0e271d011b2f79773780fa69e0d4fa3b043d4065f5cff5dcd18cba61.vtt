@@ -1,0 +1,433 @@
+WEBVTT
+
+00:00:01.020 --> 00:00:17.070
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So using my time at home to do interviews. And today I have Yoni, who is the lead designer of Strixhaven. Hey, Yoni. Yoni Skolnik. Hey.</v>
+
+00:00:17.980 --> 00:00:19.350
+<v Yoni Skolnik>Hey Mark, thanks for having me on.</v>
+
+00:00:20.000 --> 00:00:30.320
+<v Mark Rosewater>OK, so this is an interesting, I actually had a podcast with Ari, Ari Nieh. We were talking about the vision design of this set and</v>
+
+00:00:30.400 --> 00:00:55.700
+<v Mark Rosewater>had it with Taylor and we talked about the art design of the set. So you're on to talk about the set design. So the the audience, if they really want to get a sense of all the different parts, this one set have had a lot of different people on. So you can get a lot of facets about what different people are doing. So, so let's talk a little bit about set design. So I finished this set, I led the vision and I handed you a file and the document. So pick it up. Let's pick up the story from there.</v>
+
+00:00:56.580 --> 00:01:26.270
+<v Yoni Skolnik>Yeah, so Erik Lauer led the first month of set design as kind of a transition period. Our biggest focus there was looking at what would be the mechanic that added casting more spells to the game. We decided that flashback, which you handed off, didn't make a lot of sense. We wanted to save it for Innistrad, and we felt like doing it in both sets wasn't something that felt right. So we kind of got right away to looking for</v>
+
+00:01:27.130 --> 00:01:31.200
+<v Yoni Skolnik>thing to replace flashback with, which ended up being learned lesson.</v>
+
+00:01:32.460 --> 00:01:38.090
+<v Mark Rosewater>OK, how, how did you get to learn lesson? How did, how, how, how did you get there? Like what process got you to there?</v>
+
+00:01:38.320 --> 00:01:59.650
+<v Yoni Skolnik>Umm, yeah. I think we just had a meeting or two to kind of brainstorm a lot of ideas. Eric and I both kind of separately pitched something in the space of learn lesson and then we reconciled our ideas. I know Eric had been inspired partially by the we considered using a similar mechanic in Calabash, which you may have talked about before.</v>
+
+00:01:59.700 --> 00:02:02.890
+<v Mark Rosewater>Called Inventions. Inventions was the name of the mechanic.</v>
+
+00:02:03.450 --> 00:02:06.320
+<v Yoni Skolnik>Getting artifacts out of your sideboard,</v>
+
+00:02:07.730 --> 00:02:37.480
+<v Yoni Skolnik>and it seemed to make a lot of sense. For instance, in sorceries, instants, sorceries have a lot of narrow effects that are make sense living in the sideboard. And also it was a good way to justify spells, making tokens, to have them act as creatures. And so when we got to putting it all together, it just pretty quickly made a lot of sense and felt like something that Eric, after having looked at the artifact version in Calabash, felt we could execute on pretty well.</v>
+
+00:02:39.040 --> 00:02:42.430
+<v Mark Rosewater>So how? How long do you think it took from removing</v>
+
+00:02:43.580 --> 00:02:47.110
+<v Mark Rosewater>taking out flashback to adding in? Lesson learned? How? How long did that process take?</v>
+
+00:02:48.420 --> 00:02:58.740
+<v Yoni Skolnik>Probably only a couple weeks. It was basically the the first major thing we tried and after our first play test, we had enough confidence in it that we decided to plan for it to be the thing.</v>
+
+00:03:00.300 --> 00:03:01.790
+<v Mark Rosewater>OK. So it's pretty, it's pretty quick.</v>
+
+00:03:02.440 --> 00:03:02.690
+<v Yoni Skolnik>Yeah,</v>
+
+00:03:04.030 --> 00:03:07.990
+<v Yoni Skolnik>within within that one month that Eric led the team before handing it off to me to lead.</v>
+
+00:03:08.930 --> 00:03:15.180
+<v Mark Rosewater>OK umm, so the the one other thing you added was</v>
+
+00:03:15.960 --> 00:03:21.450
+<v Mark Rosewater>the idea of the Mystic archive that that was added. When did that happen?</v>
+
+00:03:21.940 --> 00:03:27.650
+<v Yoni Skolnik>That happened later in design. We maybe around the halfway point of set design,</v>
+
+00:03:29.160 --> 00:03:46.300
+<v Yoni Skolnik>just had some concerns in the company that Strict Savan wasn't really showing people why it was a plain worth caring about. We had this idea that it was the most prestigious school for Magic in the universe in the multiverse, but nothing to really show that as concrete proof to our players.</v>
+
+00:03:47.970 --> 00:04:02.500
+<v Yoni Skolnik>So I think we we got to the idea of doing this kind of, you know, bonus sheet, as we kind of call it, of extra cards from another set that was considering doing it, but then ended up thinking it didn't make sense. And once again, similar to how</v>
+
+00:04:03.470 --> 00:04:04.070
+<v Yoni Skolnik>um,</v>
+
+00:04:04.880 --> 00:04:20.340
+<v Yoni Skolnik>Kaladesh looked at doing Learn Lesson, but with artifacts, their idea for what they're kind of mystical archive would be was a lot more problematic because it had a lot of permanence. But then us doing it with instance and sorceries, we kind of immediately realized how to make the gameplay aspect of it work better in draft.</v>
+
+00:04:21.030 --> 00:04:33.190
+<v Mark Rosewater>Count Caltech did have I forgot what they were called did have the the artifacts from the past just had a much much much lower rarity than than like a bonus sheet it was.</v>
+
+00:04:35.020 --> 00:04:35.660
+<v Yoni Skolnik>Yeah, I was,</v>
+
+00:04:37.130 --> 00:05:06.420
+<v Yoni Skolnik>you know, always a big fan of what we did when we called them masterpieces, I believe. Yeah. In Battle for Zendikar and Kaladesh and Evan Kat, I think the biggest issue the audience had with them as they felt just a bit too rare and not something that you were really going to encounter unless you're opening boxes upon boxes. And so with what we did in Strixhaven, we really wanted to make something that showed up every single time. And you know, there was a lot of work to look at different drop methods and different</v>
+
+00:05:07.080 --> 00:05:37.250
+<v Yoni Skolnik>methods of distribution, especially since we had already kind of figured out what we wanted to look limited to look like. And we were halfway through the process. We wanted to find something that wouldn't totally upend the format and would allow still a lot of focus to be on the stuff that was going in in Strixhaven. And we found this method of having all the uncommons which you get 2/3 of a time, be cards from Standard that people would already be familiar with and would have lower impact in limited games than all these iconic</v>
+
+00:05:37.330 --> 00:05:40.440
+<v Yoni Skolnik>rare and mythic cards we wanted to bring back from throughout Magic history.</v>
+
+00:05:42.860 --> 00:06:08.010
+<v Mark Rosewater>So let's, I want to tackle that, uh, one of the big challenges, I think like one of the things about vision design is I come over the really grand idea and then I give it out something to actually make it work right? That. And so one of the really big challenges I think of this that was making instance in sorceries matter in a big way that it's something we've talked about forever, but it was a really big challenge. So let's talk a little bit about like,</v>
+
+00:06:08.840 --> 00:06:14.610
+<v Mark Rosewater>I mean, I the visions, I gave you some tools and some tools you had to build on your own, but what was it like to make that work?</v>
+
+00:06:16.750 --> 00:06:18.120
+<v Yoni Skolnik>Yeah, I think that,</v>
+
+00:06:19.010 --> 00:06:49.340
+<v Yoni Skolnik>you know, we we got in the handoff, we kind of decided to keep that Magecraft was the main thing that was compelling you to put these extra instance in sorceries in your deck. We liked that each school would have its own reasons for caring more or less about instance and sorceries and what their own Magecraft effects would have. The most challenging part of getting it to work was that Maycraft as an ability just adds a ton of complexity, being triggers on the board that can happen multiple times in a turn or at instant speed on your opponents</v>
+
+00:06:49.420 --> 00:06:58.850
+<v Yoni Skolnik>turn. Your opponent, it's always aware it's something that could happen and so designing was set around those abilities meant we had to be very careful with what,</v>
+
+00:07:01.300 --> 00:07:07.440
+<v Yoni Skolnik>with what other cards did that were complex and on the board. I think a lot of our</v>
+
+00:07:08.600 --> 00:07:25.320
+<v Yoni Skolnik>a lot of our reasoning for iterating on schools in various ways was making sure we were giving them ways to express their mechanics and their school, their school identities in ways that weren't adding too much complexity on top of the Maycraft and tons of instance and sorceries environment.</v>
+
+00:07:27.360 --> 00:07:39.130
+<v Mark Rosewater>So what? What is like a concern that like as someone who has to build the SAT that maybe the average player don't even think about, But like what? What problems does caring instance sources what? What do you have to solve?</v>
+
+00:07:40.770 --> 00:08:09.920
+<v Yoni Skolnik>Um, let's see, I'll say as an example of what I was just talking about, for example, for Wither bloom, we got pretty quickly too. We love it's about life game. One of our favorite ways to care about life gain is to trigger whenever you gain life. But that had a lot of similarities to magecraft. So we had to look for abilities in Weber Bloom that care about life gain but aren't adding a bunch of triggers to the board. We got to cards like Brackish Trudge, which you gained life that's turn and return from your artifact,</v>
+
+00:08:10.030 --> 00:08:15.790
+<v Yoni Skolnik>or Vianor Troll which increases how much life you gain and cares about you having a life high life total.</v>
+
+00:08:17.980 --> 00:08:34.700
+<v Yoni Skolnik>Other issues with instants and sorceries, Well, every set, every color just had one or two more instance in sorceries than it normally gets. So there was just a higher quantity of them and that meant we just had to reach further for more design space that instance and sorceries could use.</v>
+
+00:08:36.500 --> 00:09:03.790
+<v Yoni Skolnik>It did help that we have the learned mechanic which you can take something that's, you know, a very small effect at learn to it like you would add cantrip to something and now it's a very useful card, like our white card that gives a single plus 1 + 1 counter. Usually that has a very low impact in your deck and isn't maybe you have one or two slots for combat trick like that. But making it a learned card means it now kind of constant creature. And because you can get the summoning sorceries</v>
+
+00:09:05.150 --> 00:09:10.520
+<v Yoni Skolnik>and you can, you're able to print a lot more of those niche effects because they have that extra utility.</v>
+
+00:09:11.580 --> 00:09:40.250
+<v Mark Rosewater>Yeah, it's interesting the as you brought up the the as fan. So as fan for those I'd use this terminal time, but for those that don't happen to the term stands for as fanned. It talks about what percentage of something when you open up a booster pack, how often does a sub a theme show up? And one of the biggest problems instant sorceries provided to you is right, the as fans a little low on something that you want to care about. And so part of the challenge is how do we get more on the set? Part of it is making more instant sorceries,</v>
+
+00:09:41.460 --> 00:09:52.750
+<v Mark Rosewater>part of it is the right recurring them or finding ways to reuse them. Like one of the reasons that flashback was something I was interested in is it allowed you for one card to get 22 spoils, you know,</v>
+
+00:09:54.060 --> 00:10:03.230
+<v Mark Rosewater>and then lesson learned can do some of that as well that you a lot of times the lesson learned themselves or spells and then they get you spells. And so lesson learned filled a similar void.</v>
+
+00:10:03.910 --> 00:10:33.810
+<v Yoni Skolnik>Yeah, finding instance and sorceries that could replace effects from traditionally other card type was really important. The biggest example of that is finding reasons for instance and sorceries to make tokens. So the biggest aspect of that was just having every school have their own iconic token, which it made sense for them to make. Part of what we also liked about quadrics was because they're the quadrics, fractals being variable, is that it helped justify putting those on instance and sorceries.</v>
+
+00:10:33.890 --> 00:10:59.070
+<v Yoni Skolnik>But you know, a sorcery that just makes a single token just kind of asks you why shouldn't this be a creature? So making them lessons that you get from the sideboard may help justify that. But also the quadratic cards, like I was saying of it counts how many lines you have and then makes a token of that size. Well, you already need to track something unusual with this card. So it's a lot more normal for it to be a token than just a creature.</v>
+
+00:11:01.700 --> 00:11:16.210
+<v Yoni Skolnik>Another example of that is we have a lot more plus 1 + 1 counters which worked well with us getting to Silver Quill needing to me more about combat. So they get cards that give plus 1 + 1 counters instead of auras or equipment that buff your creatures.</v>
+
+00:11:17.080 --> 00:11:26.830
+<v Yoni Skolnik>Umm. And then the way we got to having colorless sorceries, which ended up all being lessons, was actually from asking the question of why,</v>
+
+00:11:28.240 --> 00:11:40.880
+<v Yoni Skolnik>you know, in Ravnica we have signets or lockets that are artifacts that fix your mana. Can we make those sorceries? And that got us to kind of an early version of environmental sciences, which ended up being one of the most important lessons in the format.</v>
+
+00:11:44.330 --> 00:11:56.460
+<v Mark Rosewater>OK, so another I'm just jumping around here. You, you can if you have more to say any topic let me know. I'm just jumping around and talk about interesting things. So another challenge for you. This was all on me giving you this one.</v>
+
+00:11:57.800 --> 00:12:27.700
+<v Mark Rosewater>Originally fencing was the was the only fencing was the code name for originally. Strixhaven was the only set that was going to have the the modal double faced cards. And the idea originally was, oh, this is one of the techniques to get spells in your deck because they could be permanent on one side and spell on the other. And then we broke them out. We ended up making a year long thing. We did lands in the first set and the gods in the second set, but you were kind of obligated to do them because we've sort of set it up as a year long thing.</v>
+
+00:12:27.840 --> 00:12:32.240
+<v Mark Rosewater>So I know there's some challenges to this. I'll talk a little bit about the challenges of MFC and you're set.</v>
+
+00:12:33.760 --> 00:12:35.430
+<v Yoni Skolnik>Yeah, So,</v>
+
+00:12:36.840 --> 00:13:06.760
+<v Yoni Skolnik>uh, what what the biggest challenge to start was just finding, you know, we wanted a lot of them to be a permanent upfront and a sorcery on the back. And for that it meant that I felt the source related have kind of a higher level of complexity and do more to not differentiate itself from upper mechanics that are a permanent that a spell like adventure or channel. So we put a lot of time into trying to make sure that these combinations of permanent and spell were unique.</v>
+
+00:13:07.030 --> 00:13:30.130
+<v Yoni Skolnik>Um, and that also kind of carried over to our permanent, permanent cards like video games where we had to make, where I felt the pressure to make both sides be kind of unique and deep in their game play. And that ended up with a lot of them being quite overly complicated, which is one of the aspects of a set that I feel came out the roughest in the end.</v>
+
+00:13:33.720 --> 00:14:03.660
+<v Yoni Skolnik>I never aspect of a challenge is we really wanted to show kind of opposites with these schools having like a white and a black effect that showed different sides of it. And usually that was fairly straightforward with just a wide effect and a black effect are pretty opposite. And if you put them in any white effect, in any black effect that are at all similar, they'll look kind of like opposites. So my favorite of those was always one that was, I believe, handed off from design of a white</v>
+
+00:14:03.730 --> 00:14:15.230
+<v Yoni Skolnik>creature that gives your other creatures indestructible and a black destroy all your creatures spell that spares one thing to kind of contrast selfless selflessness and selfishness.</v>
+
+00:14:15.940 --> 00:14:16.490
+<v Yoni Skolnik>Um,</v>
+
+00:14:17.500 --> 00:14:27.390
+<v Yoni Skolnik>but it was pretty challenging to find and many of the designs ways that felt cohesive in the same deck, but played out like opposites.</v>
+
+00:14:29.230 --> 00:14:52.520
+<v Yoni Skolnik>One of those examples that I'll give is some one I think you handed over of the blue sides a permanent control magic and the red side is an active freeze and a temporary control magic. Well, typically those go in very different decks. Act of treason is something you want as a finished the game and end it right there. And control Magic is because you're playing for a longer game and you're trying to</v>
+
+00:14:53.710 --> 00:14:56.990
+<v Yoni Skolnik>steal your opponents resources and kind of beat them on card advantage.</v>
+
+00:14:58.470 --> 00:15:08.060
+<v Yoni Skolnik>That's the kind of example of something else looking to avoid, where I wanted to make sure that all those DFCS both sides felt like opposites but really made sense in the same deck.</v>
+
+00:15:10.750 --> 00:15:40.090
+<v Mark Rosewater>So another big challenge of this product was we were trying to sort of revisit a theme we've done, but make it its own. And so clearly Ravnica had established sort of the model of the faction set and this set was trying to sort of reclaim that a little bit. It was a two color faction world, but it was trying very hard, trying not to be Ravnica. What challenge did like? What were the challenges of not being Ravnica for you in building this at?</v>
+
+00:15:40.870 --> 00:15:55.720
+<v Yoni Skolnik>Umm, yeah. So we made the decision, you know, kind of the biggest on its face change was not having one mechanic perfection and instead having less spell mechanics be shared across all of them. And so,</v>
+
+00:15:57.730 --> 00:16:17.330
+<v Yoni Skolnik>you know, one of the big challenges there was making the factions feel cohesive and like all their cards went together and gave you a story about what it did and also a strategy about what it did, but not kind of using the same line of text over and over again so much that it felt strange that we weren't keywording it and making it a mechanic.</v>
+
+00:16:18.170 --> 00:16:25.590
+<v Yoni Skolnik>So we ended up with a good deal of lines of text that were repeated kind of three or four time below that bar for a mechanic to</v>
+
+00:16:26.430 --> 00:16:31.800
+<v Yoni Skolnik>give you a clear strategy and limited and tell you, hey, if you're building a quadric stack,</v>
+
+00:16:33.300 --> 00:16:53.540
+<v Yoni Skolnik>there's always kind of wacky cards that care about numbers. But the thing you maybe see the most often is if you control 8 or more lands and you can kind of figure out all those eight or more lands go together to end up with a cohesive deck where if you ever Quantrix cards also fit in really well. And hopefully it feels like you're counting to 8 and that's something maffy.</v>
+
+00:16:53.710 --> 00:17:02.000
+<v Mark Rosewater>So Congrats, by the way, was the school that changed the most from what Vision Design handed over to what ended up in the printed set</v>
+
+00:17:03.310 --> 00:17:10.520
+<v Mark Rosewater>cares to talk a little bit about This is definitely something you guys have big impact on. So when we hand it over Quandrix Charm,</v>
+
+00:17:10.940 --> 00:17:31.690
+<v Mark Rosewater>we had modeled it as like a go wide strategy, like very salesman kind of thing. And fractals in our version you made a lot of fraction. It was variable how many fractals you made, but they were all 11 creatures. They weren't. And so we hand it over to you, this go wide strategy, that is not what happened. So how did it get to where it ended up?</v>
+
+00:17:32.540 --> 00:17:37.370
+<v Yoni Skolnik>Yeah. So Eric and I talked through it and decided that</v>
+
+00:17:38.680 --> 00:17:43.160
+<v Yoni Skolnik>the first big issue was just that the quadrants were making one ones and</v>
+
+00:17:43.970 --> 00:18:03.110
+<v Yoni Skolnik>Weaver Bloom also wanted to make one once, and we wanted the tokens to be a little more different than that. And then we also felt like somewhere in the set there should be a faction that is making huge creatures. Prismarine got up to 4 fours, but we felt like having something even bigger was an opportunity that we shouldn't that,</v>
+
+00:18:03.920 --> 00:18:04.990
+<v Yoni Skolnik>you know, we shouldn't miss.</v>
+
+00:18:05.700 --> 00:18:35.850
+<v Yoni Skolnik>Um, and then a Faraday issue was we wanted another, another faction to play in the kind of big mana space next to Prismari charm to go together with them better and to have more cohesion when you're mixing those two themes. And so all that kind of combined for us to decide that it made sense for quadrics to be the big mana faction with the big creatures. And that brought us to OK, they've got these variable sized preachers and we can make</v>
+
+00:18:35.920 --> 00:18:39.320
+<v Yoni Skolnik>all sorts of different effects that tell you how to make them.</v>
+
+00:18:42.520 --> 00:18:45.250
+<v Mark Rosewater>OK, another faction that I mean, obviously you you've</v>
+
+00:18:46.240 --> 00:18:53.330
+<v Mark Rosewater>you you stuck close to what vision designer was envisioning, but I know it was a big challenge with lower hold. The red white.</v>
+
+00:18:54.780 --> 00:19:15.580
+<v Mark Rosewater>We're trying like one of our goals in making these was we were trying to be very not the kind of low hanging fruit version that was the Ravnica version. And I think Lord Hold is the most divergent from what we traditionally do with red white. We like we made the choice not to be an aggro deck, which is what red white and most of the time is while we're the challenges withhold.</v>
+
+00:19:17.280 --> 00:19:18.450
+<v Yoni Skolnik>Yeah, so</v>
+
+00:19:19.890 --> 00:19:32.670
+<v Yoni Skolnik>a big challenge was just figuring out what, wherever ways they would care about the artifact. Brad White has some pretty strict lines in the color pie of how it interacts with the artifact and how it deals with that. The great and we wanted to.</v>
+
+00:19:33.810 --> 00:19:36.020
+<v Mark Rosewater>Sorry, you said the artifact but you met the graveyard.</v>
+
+00:19:36.090 --> 00:19:41.240
+<v Yoni Skolnik>Yes, I meant the graveyard. Yeah, artifacts. Spoiler for something else. Transition into in a moment</v>
+
+00:19:42.480 --> 00:19:44.400
+<v Yoni Skolnik>more of graveyard and</v>
+
+00:19:45.550 --> 00:20:10.950
+<v Yoni Skolnik>so so finding those lines of text was challenging. We found a few things that I'm very happy with. My favorite is to get a card back of four different card types. Instant sorcery, artifact enchantment, since red and white can each do some of those pieces. But getting back just one of those cards isn't really enough on its own. But when you combine it all, it makes for kind of a unique package.</v>
+
+00:20:11.640 --> 00:20:12.270
+<v Yoni Skolnik>Um,</v>
+
+00:20:13.030 --> 00:20:43.100
+<v Yoni Skolnik>and then also leveraging the whenever one or more cards leaves your graveyard text to work with some of the recursive elements that we were aiming at giving red white. We didn't wanna kinda go all the way to making it a control deck. We felt that it was a little bit too big of a departure for red white. So we're always aiming at it's kind of a more mid range attrition deck that has these aggressive spirits and this spirit of tribal strategy to transition to attacking your opponent,</v>
+
+00:20:43.170 --> 00:20:50.270
+<v Yoni Skolnik>ending the game. But if that didn't work out, then it had these graveyard recursive methods to kind of make the game go along.</v>
+
+00:20:51.350 --> 00:20:51.910
+<v Yoni Skolnik>Um,</v>
+
+00:20:53.150 --> 00:21:23.820
+<v Yoni Skolnik>one thing I think that worked out great that I'm happy we did is I made sure Cory Bowen leading commander team knew that he could take factions and different directions than we did in the main set. So always it was important. It's about history, graveyards and aspect of it. But Corey's team also brought in artifacts as a thing for lore whole to care about, which very much makes sense for the history to kind of give them more vacant do in commander where them caring about</v>
+
+00:21:23.890 --> 00:21:29.370
+<v Yoni Skolnik>they are just couldn't really possibly compete with the way other colors care about graveyard in commander.</v>
+
+00:21:30.700 --> 00:21:45.600
+<v Yoni Skolnik>Another good example of that is I think with Silver Quill, where for limited we felt Silver Quill needed to be the agro faction and it kind of, you know, we tweaked for five to have that makes sense and give them the FEMA of plus 1 + 1 counters.</v>
+
+00:21:46.300 --> 00:22:14.360
+<v Yoni Skolnik>Um, but in commander that wasn't especially compelling. And they sort of got to a unique point of it being a politics commander deck where they had all these effects that care about interacting with your opponents and helping pit them against each other. And I felt that was never great way to show affection off in a different light. That totally felt cohesive with the flavor and worked alongside a lot of the cards in the main set, but had a very different core mechanical identity.</v>
+
+00:22:15.270 --> 00:22:33.240
+<v Mark Rosewater>Yeah, I know that it's interesting for us in vision design silver quote is when we struggle the most with like we knew we wanted to be the aggro because since red white wasn't going to be aggro, it made the most sense for black white to be aggro. But like trying to make sense with what silver quill creatively what like it took a lot of time to make all that package come together, but</v>
+
+00:22:34.560 --> 00:22:38.380
+<v Mark Rosewater>I've I was happy with how it's sort of the end result came out when the windows hand done.</v>
+
+00:22:41.370 --> 00:22:46.440
+<v Mark Rosewater>OK, so let's see there's two there's 2 ones we talked about. So let's go on to Prismari Charm. So</v>
+
+00:22:47.850 --> 00:22:54.890
+<v Mark Rosewater>the challenge with Prismarine from our end, which handed off to you, was we were trying to not be the Ravnica Guild,</v>
+
+00:22:55.700 --> 00:23:01.410
+<v Mark Rosewater>and the blue red Ravnica Guild is about spells, so that there's some big challenges there.</v>
+
+00:23:02.330 --> 00:23:08.130
+<v Yoni Skolnik>Yeah, I think pretty early on in Vision we landed about on they're going to cast big spells.</v>
+
+00:23:09.690 --> 00:23:28.210
+<v Yoni Skolnik>Ravnica Izzet in Ravnica had a lot of different spell mechanics, but the way that kind of always played out and constructed was the Wee Dragonauts act. The Guttersnipe deck where you were awarded essentially have a macro deck where you rewarded for casting spells repeatedly rather than ramping up to big spells. And so</v>
+
+00:23:29.570 --> 00:23:55.430
+<v Yoni Skolnik>Prismarine was relatively one of the easier ones to execute on where we got to OK, they're made craft abilities are going to reward you less for repeating them and more for just casting one spell per turn. I think the biggest thing we changed and set design was just adding a little bit of treasure to the equation, which both made sense mechanically as a way to ramp in the spells and made sense flavorfully as it's the art school. They're making treasures.</v>
+
+00:23:57.850 --> 00:24:18.870
+<v Yoni Skolnik>Several of the cards have, you know, treasure cycling, quote UN quote, where you pay 2 mana and you discard the card to make a treasure. That adds a very small amount of power to the card, but it helps a lot to smooth out the draws and make it so you can put a higher amount of these cards in your deck, since if you draw, you know, casting your turn 7 spell on turn 6 is actually a very big difference.</v>
+
+00:24:19.600 --> 00:24:24.400
+<v Yoni Skolnik>Um, we got to that starting with the Benthic Magma Opus</v>
+
+00:24:25.100 --> 00:24:39.010
+<v Yoni Skolnik>where I just kind of asked my team, OK, I want to have a big flashy spell for them to cast to Amit constructed, but we also have these ultimatums and standard. So how are we gonna make this a big expensive spell of casts? But with</v>
+
+00:24:39.620 --> 00:24:51.630
+<v Yoni Skolnik>very different dynamics than the ultimatums. And we got to a make it an instant and B, give it this kind of out clause at a lower mana cost so that you can put more spots in your deck and it has the second usage.</v>
+
+00:24:53.610 --> 00:25:23.360
+<v Mark Rosewater>So before we get on to weather bloom, you mentioned something that I just wanted to reaffirm you and I know this, but the audience might not. When I talk about the vision design team, Yanni was on the vision design team. He was part of the vision design team. So it, I mean, while we were handing this off to Yanni, Yanni was there the whole time. You know, different set designers work differently. Yanni, Dave, like being on the set design. Eric likes not to be on the visioning team. So it it varies from set designer, set designer, but</v>
+
+00:25:24.480 --> 00:25:27.760
+<v Mark Rosewater>I I thought I I liked having you thought was very helpful.</v>
+
+00:25:28.540 --> 00:25:57.620
+<v Yoni Skolnik>Yeah, I love being involved in every part of the process. I'm an anxious types of away. I feel more comfortable in life is just by always checking in and making sure I know what's going on. And so it felt very good to be there seeing all this stuff. And then when I was making changes and set design, I knew exactly why we had put things there in the 1st place for that reason. And that gave me a lot more confidence that I knew the changes I was making were the correct direction to move in.</v>
+
+00:25:58.870 --> 00:26:18.980
+<v Mark Rosewater>OK, so our last school to talk about our college, sorry, college, we caught in divisions that we called them schools and we later decided to call them colleges. So I always forget to call them colleges. OK, So Wither Bloom, that's the one that changed the lives. I think Wither Bloom was the one that we handed over. And I mean, you guys did a lot of tweaking, but it didn't fundamentally change, I don't think.</v>
+
+00:26:19.790 --> 00:26:49.900
+<v Yoni Skolnik>Yeah, yeah, It was pretty clear that it was about life game, but it also had a bit of a sacrifice element with these pests as part of it. The main struggle was just finding effects that cared about life gain that we felt wasn't adding an excessive amount of complexity to the board. We love a Johnny's pridemate and so we had the common blood researcher doing that, but we didn't want too many things that trigger repeatedly when you're gaining life, and so</v>
+
+00:26:49.980 --> 00:26:53.900
+<v Yoni Skolnik>finding different versions of those was our main focus.</v>
+
+00:26:56.150 --> 00:26:59.200
+<v Mark Rosewater>OK, so I I can see my I can see my desk.</v>
+
+00:26:59.210 --> 00:27:01.800
+<v Yoni Skolnik>Here I'll briefly circle back around to quadratic.</v>
+
+00:27:01.810 --> 00:27:02.700
+<v Mark Rosewater>Ohh sure, sure.</v>
+
+00:27:03.960 --> 00:27:11.080
+<v Yoni Skolnik>Yeah, I think one of the criticism a lot of people have this set, which is somewhat valid is that other than</v>
+
+00:27:12.540 --> 00:27:21.040
+<v Yoni Skolnik>lower hold set, the the factions aren't extremely different than their Ravnica components. They're moderately different to different extents,</v>
+
+00:27:22.850 --> 00:27:24.280
+<v Yoni Skolnik>but we did want to</v>
+
+00:27:25.730 --> 00:27:55.840
+<v Yoni Skolnik>it, you know, we, we wanted to give a different faction, but not necessarily to rewrite the wheel with all five color pairs. Felt like that would be a pretty big challenge. Quadrics ended up skewing a bit closer in appearance to Simic by using the plus 1 + 1 counters. But we felt that their focus was still kind of on ramping, getting to big Nana and just going big in general. So even though they had that aesthetic of plus 1 + 1 counters, we felt it was</v>
+
+00:27:55.910 --> 00:28:00.970
+<v Yoni Skolnik>sufficiently differentiated from SEMEC and that it might be upside that oh, you could play the</v>
+
+00:28:02.190 --> 00:28:09.360
+<v Yoni Skolnik>cards that create a lot of plus 1 + 1 counters, but then it's up to your Simic cards to manipulate or get extra value out of them.</v>
+
+00:28:10.600 --> 00:28:11.820
+<v Yoni Skolnik>And we also felt that,</v>
+
+00:28:12.590 --> 00:28:26.600
+<v Yoni Skolnik>you know, green Blues so often is the color pair of just draw a bunch of cards and get a bunch of manna and go big. And we were kind of happy to have this actually be the first Green blue faction that was really about that.</v>
+
+00:28:28.280 --> 00:28:43.390
+<v Yoni Skolnik>It's kind of always the unofficial theme of green blue. Drop a bunch of cards, get a bunch of lands, go big. And we liked it. For Simic we were kind of making it official when before it had just been plus 1 + 1 counters. Weird biology, wonky stuff.</v>
+
+00:28:43.620 --> 00:28:57.970
+<v Mark Rosewater>I do want to point something important you're mentioning is if we had made a set we took every other colleges just went as weird as we could go. You know, if if Lord Hold was the base in which all of them worked, it would be really disorienting.</v>
+
+00:28:58.220 --> 00:29:28.380
+<v Mark Rosewater>But I don't what the audience doesn't really or needs understand, which is magic wants to always have something be different. We want to change something, but you need a lot of things to be the same that it's possible for us to make a game of magic using the rules of magic that don't remotely feel like a game of magic. And our goal is not to be as different as we can be. Our goal is to make a compelling game of magic. And that does require there's a certain threshold of normalcy that affect needs to have. And while we had fun</v>
+
+00:29:28.460 --> 00:29:45.120
+<v Mark Rosewater>taking our hold and it it's cool that we can do stuff like that. It's kind of like having a cake of all icing. Like, you know, like icing, it's cool to have on a cake, but you need some cake with your icing and that too much icing really detracts if there's not cake there. And I think that's a lot of what the weird stuff can be.</v>
+
+00:29:46.040 --> 00:30:15.980
+<v Yoni Skolnik>Yeah. That said, I do hope that we will one day go back to Strixhaven and we will be able to get a little bit of extra icing on those other factions. We had a lot of complexity that we were figuring out between just being an instance and source reset being a set like Ravnica but different. So we did need to keep complexity low for a lot of the faction based. What are they doing? What are they building around? But I do think similar to how the main set and the commander deck showed different,</v>
+
+00:30:16.160 --> 00:30:39.370
+<v Yoni Skolnik>it's in different mechanical interpretations of Silver Quill and Lower Hold that a future Rap Strixhaven set could have. Green Blue will still care about numbers and going big. Qualtrics will care about numbers and going big in some way, but they might have some more unique hooks that we can figure out in the future when a lot of the other structure of a set is already established.</v>
+
+00:30:39.540 --> 00:30:46.610
+<v Mark Rosewater>Yeah, I mean, the schools have such strong identities that what math magic means really. Can we have some flexibility</v>
+
+00:30:47.150 --> 00:30:56.370
+<v Mark Rosewater>when I wanna stress to the audience, Strict Savan did really, really, really well. Yeah. So the the the chances of returning one day is very, very high That this that did amazingly well.</v>
+
+00:30:58.060 --> 00:31:04.600
+<v Mark Rosewater>So any last I I can see my desk here, Yannis, I'm almost to work. Any any final thoughts on Strixhaven?</v>
+
+00:31:06.030 --> 00:31:09.260
+<v Yoni Skolnik>Umm, I think I got Ohh, yeah,</v>
+
+00:31:09.930 --> 00:31:39.750
+<v Yoni Skolnik>on learn lesson. A big thing for us to figure out was the out clause with or figuring out how many of each we're gonna have is going to be a problem when you get too many learns and not enough lessons, too many lessons and not enough learns. So a big innovation that there was a lot of discussion around was learn having the option of if you don't put a card, bring in a card from outside the game, you can discard a card to draw a card. I got a lot of pressure of saying, oh, is this too a little too finicky?</v>
+
+00:31:39.840 --> 00:32:10.440
+<v Yoni Skolnik>It's, you know, so often going to be stronger to bring in a card from outside the game when that's an option. But I kinda, that was my big thing that I felt I had to stick to my guns for that. We needed this out clause in case you drafted too many learn cards and didn't get enough lessons. And then when we got to testing constructed, we also found it was very important there of sometimes you're just struggling with tempo and you don't have time to cast an extra spell. And what you really need is just more selection in that moment. And so it was very gratifying.</v>
+
+00:32:10.520 --> 00:32:27.330
+<v Yoni Skolnik>See, at the World Championships, that kind of the most exciting moment was when somebody casts when Andre Stransky casts Divide by Zero. Needed to cast another spell of that term that cost one mana discarded card Andrew into his Spikefield Hazard for the big win.</v>
+
+00:32:28.610 --> 00:32:58.410
+<v Mark Rosewater>So my, my last thing before we sign off for today, Yanni. So I'm not sure the audience knows this, but this was your first. I mean, you had worked on corsets, but this was your first sort of non core premier set. And I just want to say I was super, super happy. Like I there was. I said I was very personally attached to I really felt really strongly about it and I love how it turned out. So I'm really happy with all the work you and your team did and I just haven't one of the sets. I'm proud.</v>
+
+00:32:58.490 --> 00:33:00.720
+<v Mark Rosewater>I love having worked on so thank you for all your.</v>
+
+00:33:00.730 --> 00:33:28.580
+<v Yoni Skolnik>Hard work. Ohh since you threw me a compliment I'll for you 1. You know people know you're a great designer, but the thing that I sometimes managed to forget is how amazing of a world builder you are. And on Strixhaven the idea of it's a magic school but they're actually learning life skills like math and history. It really is kind of a unique thing you brought to the table and I'm just so impressed that people had speculated is Strixhaven.</v>
+
+00:33:28.650 --> 00:33:47.920
+<v Yoni Skolnik>Maybe just like every other book I've ever read about a magic school and it's really not. It's such a unique world and it ended up there because you had this kind of thing that both gave it such an interesting creative event and a great mechanical grounding of we get to do math magic and we get to do history magic. So thanks for that. It's.</v>
+
+00:33:47.930 --> 00:33:58.690
+<v Mark Rosewater>One of my pet peeves of of like all that kind of like why don't they ever study math, like studying potions and things like don't they have to know math and reading and writing and like, you know, so but anyway,</v>
+
+00:33:58.780 --> 00:34:28.130
+<v Mark Rosewater>so say thank you so much, Danny for joining us today. There's a lot of fun. I I obviously I love talking about tricks and this is the third interview I've done it. So if you haven't listened, by the way, to me and already talking about vision design or me and Taylor talking about the art direction, it's a great compliment to mini talking about the set design. So please give us a listen and thank you so much for joining us, Yanni. But I can see my desk. So we all know what that means. Means this is the end of drive to work. So instead of talking Magic, it's time for me to be making Magic. Thanks Yanni.</v>
+
+00:34:29.890 --> 00:34:33.060
+<v Mark Rosewater>And I'll I'll of you. I will see you next time. Bye. Bye.</v>

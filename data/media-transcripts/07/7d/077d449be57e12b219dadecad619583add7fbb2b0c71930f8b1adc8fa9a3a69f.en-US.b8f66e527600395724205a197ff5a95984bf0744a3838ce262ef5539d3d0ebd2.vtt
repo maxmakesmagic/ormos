@@ -1,0 +1,535 @@
+WEBVTT
+
+00:00:01.090 --> 00:00:31.020
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so today's topic came from my blog. I talk a lot when answering questions about market research. I talk a lot about why we will or won't do something because all of you are aren't interested in it. And so someone said, hey, could you talk about market research? So yes, I can. That is today's topic. So let me when I say market research, by the way, I'm using a a broader term.</v>
+
+00:00:31.120 --> 00:01:02.330
+<v Mark Rosewater>And what I mean by that is the collection of any data that we can use to then make decisions about how we make the game. So when I talk about market research today, I'm going a bit broader than, I mean, I will talk about questionnaires and things like that, which are more traditional market research, but I'm talking in the broader sense of finding out what you all like and acting accordingly. OK, so today's podcast breaks into three parts. The first part, and probably the lengthiest part is about gathering the data.</v>
+
+00:01:02.680 --> 00:01:32.240
+<v Mark Rosewater>Well, how do we gather data? What data do we gather? I'll talk all about that. The second part is analyzing data. How do we analyze the data? And a big part of doing market research is not just collecting the data, It is understanding the data and using it to, to realize things. The third part is using the information in design is like, OK, we've done market research, we've learned things. How how do we use that? What how exactly does it affect the game?</v>
+
+00:01:32.700 --> 00:02:02.740
+<v Mark Rosewater>So that is my topic today. I want to talk all about sort of the gathering of the data, the analyzing the data and the use of the data. So let's start with the gathering of the data. OK, so let's begin. And the most traditional sense of market research, which is actual like technical surveys and things. OK, so there's two different ways to do surveys. 1 is online and 1 is in person. So let's talk about each of those. So online is we often will do surveys where what</v>
+
+00:02:02.820 --> 00:02:26.510
+<v Mark Rosewater>do is we make a link to the survey on our website, on our social media channels and it's like, hey, come let us know what you think about thing X. Now, surveys can have a lot of different forms. They can be about a particular set. They could be about a particular product that's not a set. They could be about some general things sometimes we're trying to learn about.</v>
+
+00:02:28.250 --> 00:02:41.580
+<v Mark Rosewater>We're trying to learn about how people feel about categories of things. Sometimes we're trying out new ideas and want to test what people think of new ideas before we do them. We've gotten more and more into do market testing of,</v>
+
+00:02:42.600 --> 00:03:04.550
+<v Mark Rosewater>of ideas that we're thinking of doing now. Surveys can be done online or they can be done in person. And a person is where we bring the people in personally, show them information. Sometimes we let them interact in a way that we can't online and then we, we ask people about it. Online surveys.</v>
+
+00:03:06.080 --> 00:03:36.580
+<v Mark Rosewater>Ohh. The other thing we always do whenever we do a survey, this is just normal market research, is we will ask questions about the person answering the questions, biographical data. Why is that important? Because part of what we're trying to do is our audience is not a singular audience. It is not as if everybody who plays Magic wants the exact same thing. Different people want different things. And so one of the ways to help chop up the information is to get biographical information for all you, you know, who are you? How long have you played Magic? How often do you play Magic?</v>
+
+00:03:36.680 --> 00:04:06.280
+<v Mark Rosewater>How much money do you spend on magic? What is your age, your gender? You know, where do you live? You know, we'll, we'll do a lot of things to sort of be able to chop some information so we can use it in bite sizable chunks, if you will. A lot of the important parts of gathering data is having the means by which to analyze it. And so the biographical information is very important. It also allows us, if we have similar information between sources, we can start strapping,</v>
+
+00:04:06.980 --> 00:04:37.200
+<v Mark Rosewater>organizing that information together. And so when you take a survey there, now there are many different kinds of surveys you can take. They range from surveys that are very short and just a few questions to things that are pretty long and can take a while. The example of long things is sometimes if you take surveys on our sets, we will ask, we'll ask you about specific mechanics, about specific cards, you know, we'll go in depth about what do you feel about things. Oh, the one thing we always do, by the way,</v>
+
+00:04:37.270 --> 00:05:07.930
+<v Mark Rosewater>on our written surveys is most of the survey is multi, has multiple choices. Pick the range or whatever of your answer. But we do have a write in boxes on most of our surveys and we do read that information. That is probably if you want to get a message across to us, that is the cleanest way to get a particular message across. There are other means like social media, which we'll get to, But if you're taking their surveys, please the the there's a box. Sometimes it's more than one, but usually there's one box into the end where it's like, OK,</v>
+
+00:05:08.060 --> 00:05:31.900
+<v Mark Rosewater>if anything else you want to say, we read that. So if you have something you want to say and it's not communicated through a lot of the other part of the survey, please use that as an opportunity to let us know. One of the themes of today is the reason we do all the market research is we want to learn what you guys want. Like my job, all all of our jobs is to make a game that you all want to buy.</v>
+
+00:05:33.850 --> 00:05:55.900
+<v Mark Rosewater>Is that something that you enjoy? And in order to do that, well, one of the easiest ways to do that is to actually ask you guys what you do and don't like and use that information to constantly adapt. Like I talked about how Magic design iteration. Well, iteration is about making something, getting feedback and then adapting to the feedback. Well, the feedback, some of the feedback is</v>
+
+00:05:56.950 --> 00:06:11.450
+<v Mark Rosewater>this kind of research that we're getting, anything that we learn from you is used as a means to try to understand what it is you like and don't like. OK, so that is an online survey. Online survey is the problem with online surveys is that</v>
+
+00:06:12.490 --> 00:06:42.500
+<v Mark Rosewater>they're self selecting based on where you put the survey. Meaning if we put it on our website, we can only get Magic players that come to our website and that is not a cross section of Magic players that tends to skew in certain directions. For example, the more enfranchised you are, which means the longer you've played, the more often you play, the more you spend on you know, the the more involved you are with Magic, the likelier you are to be involved like to come to our website to be to be looking at our social media. So when we put out</v>
+
+00:06:42.570 --> 00:07:12.610
+<v Mark Rosewater>survey where it's sort of like, hey, people who are already paying attention to us now that's our most in franchise crowd. We care what the most in franchise crowd thinks. You guys spend a lot of money and we we definitely care what you guys think, but it's not necessarily a cross section of Magic. So one of the reasons that we do non written surveys is the non written surveys is us trying to track you down. Meaning a written survey is like, we just put it in places where Magic players will be and say, please take the survey. We don't</v>
+
+00:07:12.680 --> 00:07:42.580
+<v Mark Rosewater>reflects you. You select us. You choose to take the survey in a live. What we do is we usually hire a service that will go out and find people that meet a certain criteria. It depends on what the survey is. Sometimes we want Magic players, sometimes we want Magic Jason players. Sometimes we want people that have never even heard of Magic. Depending on what it is we're doing, they'll get different kinds of audiences. And, and when we sort of the, the difference there is we're seeking out the audience we want,</v>
+
+00:07:42.690 --> 00:07:48.200
+<v Mark Rosewater>we tell them the criteria we care about. And then they, in their, you know, they will,</v>
+
+00:07:49.120 --> 00:08:19.080
+<v Mark Rosewater>usually they go to malls or sometimes during the telephone, not sure where they find people. But the, the, the, these services, they mean to go find people and then they ask the right questions. They need to, to narrow down the audience such that the people they bring in are of an audience we're looking for or audience we're interested in getting information from. So the difference there from the printed surveys online is that's us selecting the audience, not the audience selecting the test. Both of them are valuable,</v>
+
+00:08:19.150 --> 00:08:49.790
+<v Mark Rosewater>not like the only service aren't very valuable. We do them. It's just that the online servers are probably the easiest way. And like I said, we tend to ask our most in franchise players the most questions because you guys are the easiest to talk to. Now, on the flip side, in franchise players tend to spend the most money, are the most invested. I mean, there's a reason to pay attention to the franchise players, obviously, but when we're trying to learn things about beginners or stuff in which it's less about the franchise player, we more often have to go out</v>
+
+00:08:51.130 --> 00:09:12.200
+<v Mark Rosewater>every couple of years. We do, we call it deep dive. So when a deep dive is is we go out and we get a large section of the public and we start asking them questions. And the idea of a deep dive is to understand things like what percentage of the of the audience, usually Americans, but we also do market research in other countries.</v>
+
+00:09:14.180 --> 00:09:43.630
+<v Mark Rosewater>Portion of the audience is aware of magic. What portion knows someone who plays magic? What portion plays magic? And then allows us to get some biographical information from a big picture. Like one of the things when we have you take the test online is because that self selecting the data we get is a little bit limited, Meaning it doesn't always tell us some of the broader information we need about some of the biographical information. The deep dive and stuff lets us have a better sense of sort of magic awareness and magic adjacency and magic</v>
+
+00:09:43.700 --> 00:09:58.370
+<v Mark Rosewater>play and stuff like that. We also do these things called focus tests. So normally we bring people in, we ask them questions, and then they collect the information. What a focus test is, is people come in</v>
+
+00:09:59.930 --> 00:10:08.020
+<v Mark Rosewater>and then they are either being interviewed or they are playing something. A very common thing to do in a focus group might be</v>
+
+00:10:09.340 --> 00:10:34.280
+<v Mark Rosewater>to give them material of a new game and let them play without us interfering with them all seeing what do they do with, you know, like for example, when we're trying to learn how to magic starter stuff, we bring people that don't know magic and they say, OK, we're not going to here's the material and we watch them to see how they do on the idea of a focus task is that we are watching them either through two way mirror or cameras.</v>
+
+00:10:36.880 --> 00:11:05.950
+<v Mark Rosewater>And then it's an idea to say, OK, let's see how the players interact without us. You know, sort of we get to see it directly. Sometimes focus testing can also be interviews and stuff. And the reason you would bring those in is some there's some questions that are a little more complex that are hard to do in a written thing where you get in the focus group, you have an interview and usually it's a professional, someone not tied to the company who is, you know, we want to</v>
+
+00:11:06.040 --> 00:11:36.320
+<v Mark Rosewater>learn certain things and they're trained in what it is that we're trying to learn. And so they can ask questions and try to draw information out to people in a way that is really hard to do in a written test. So we do. So murder research spans the traditional market research spans a bunch of different areas. We in Wizards have a market research group. We have people who are in charge of overseeing it. Like I said, they work with a lot of external groups to do a lot of the people collecting and stuff. OK, that is just,</v>
+
+00:11:36.390 --> 00:12:08.290
+<v Mark Rosewater>but that is the most that often when people think of market research, they think of that traditional market research like we are asking people directly, we are asking them questions, you know and and while that is an important part of market research and you know definitely the sort of most market research sheet of our market research, there are other things that we do together information, let me explain. OK, so next sales data. So we sell our game. One of the things as a business is we care very much</v>
+
+00:12:08.400 --> 00:12:35.390
+<v Mark Rosewater>sort of how the game sell. So the short version is we sell the product to distributors, which are kind of like middle men or middle people and they sell it to the store directly. And then what we do is we gather data on how sales go out to distributors and how the distributors sell to the stores. And then we have something we call sell through, which is how long does it take a product before it is gone.</v>
+
+00:12:37.000 --> 00:12:56.650
+<v Mark Rosewater>And depending on the product, some products can be very, very short amount of sell through time. There's some products we make in small, you know, like high demand products we make in small number that sell quickly. Sometimes we make something like our our standard legal sets that are meant to be out for quite a while. And so we printed demand. So you know, if they sell it, we'll print more</v>
+
+00:12:57.930 --> 00:13:07.110
+<v Mark Rosewater>often. When we talk about cell through, if we're, if we have a product that has multiple printings, we'll look at sell through per printing, like how long it took the first printing to sell through.</v>
+
+00:13:08.460 --> 00:13:23.030
+<v Mark Rosewater>And the reason this is important, I mean, First off, we're business products. Selling is important. We monitored a because we need to know our like how our business is doing. But from a market research standpoint, sales are a good indicator of</v>
+
+00:13:23.760 --> 00:13:35.450
+<v Mark Rosewater>um player happiness with the product or made the wrong thing players that happiness is the wrong word. Actually, players willingness to buy the product,</v>
+
+00:13:36.950 --> 00:14:01.480
+<v Mark Rosewater>meaning that if we make something and it sells well, that means there are players that want to buy it. That doesn't always mean they're happy for every choice we made. We can make a product where players just like some aspect of the product, but they still want the product and they buy it. So sales is not the be all end all to understand what the players like or dislike something, but it is an important factor. Like one of the things that we really want to care about is,</v>
+
+00:14:02.160 --> 00:14:02.650
+<v Mark Rosewater>you know,</v>
+
+00:14:03.460 --> 00:14:33.430
+<v Mark Rosewater>if we make something, let's say we make something in players go, this is awesome, this is amazing. And we get nothing but rave reviews and excitement online and then it doesn't sell well. That tells us something interesting. Like it tells us the players in concept liked it, but they really liked it. They would probably buy it, you know. So if something struggles in the sales, there's something about that product that that is a problem. Now, it might not be the content. You know, sometimes, for example, something suffers not because people don't like the content, but the price point</v>
+
+00:14:33.500 --> 00:15:04.310
+<v Mark Rosewater>wrong or some aspect of it is wrong or it doesn't match the format it's made for whatever. There's there's different reasons why people might like the product but not buy the product. And that's something else we need to learn. But a product is not successful if we don't sell it. A product doesn't sell well is not as successful product. No, no how much people say they like it. If people don't buy it, we consider that a failure there. Doesn't mean we might not learn from that and try to do something similar that addresses the issue players had, but it does mean that that product in its current</v>
+
+00:15:04.380 --> 00:15:06.030
+<v Mark Rosewater>form is is a problem.</v>
+
+00:15:07.300 --> 00:15:20.100
+<v Mark Rosewater>So another thing that we do with things like sales is we are interested. I'll get when I get to the analyze part, I'll explain this in a little more detail. But we really think it's important to look over time.</v>
+
+00:15:21.410 --> 00:15:47.740
+<v Mark Rosewater>And so we like to gather data from the same thing at the same time. So for example, with sales, one of the things we'll do is we will look at the first week of sales, second week of sales, third week of sales for sales every week. But we think we compare them to other sales of the same size set at the same time. Oh, well, this is a fault, a large fall set, let's compare it against other large fall sets. Well, how did it do in its first week?</v>
+
+00:15:49.230 --> 00:15:58.920
+<v Mark Rosewater>And usually by comparing sales versus other sales, it also gives us a sense of momentum. Like one of the things that sales is really good for is</v>
+
+00:15:59.740 --> 00:16:04.230
+<v Mark Rosewater>our players are growing tired of it, Our players excited by it. You know, watching the</v>
+
+00:16:05.470 --> 00:16:34.960
+<v Mark Rosewater>watching sort of its growth, its sales pattern can tell you a lot about the momentum of the product, the direction of the product, whether people are getting more excited about or less excited about it. It, it gives us a lot of information that we then can use later on about sort of what it's doing right and doing wrong. To give you an example of one of the kind of places where something like this becomes really important is I use unstable as my example. So we made Unglued back in 1998. We made Unhinge in 2004,</v>
+
+00:16:35.700 --> 00:16:39.450
+<v Mark Rosewater>so we had not made when when this product came out in 2017</v>
+
+00:16:40.800 --> 00:16:49.480
+<v Mark Rosewater>it was perfect. 2000, 2017, it was 14 years since we had made 1313 years, 13 years since we made the previous unset.</v>
+
+00:16:51.670 --> 00:17:23.740
+<v Mark Rosewater>Well, I believe that there was an audience for the early onsets and that we overprinted it, which is why we had stuff we had to destroy. A lot of other people felt that it was a failed product, that it didn't have an audience. So there's a big uphill battle to get unstable made. And so one of the things when we were measuring things, it's very important for us to sort of see how things do because, for example, I was saying there was an audience. Well, how do I prove there is an audience? Sales was a big part of it that what I had to say is, hey, look, people were buying the product.</v>
+
+00:17:23.840 --> 00:17:53.290
+<v Mark Rosewater>If people if, if no one was buying the product, well then there wouldn't be an audience. But if people are buying the product, well then I can make my argument. There's an audience, there's somebody buying the product and unstable, not only do people buy the product, we reprinted it numerous times. So people liked it so much that we had to make more and do that numerous times. So now when I'm making my argument for the 4th unset, I can look at sales data and say, hey, look, this demonstrates there's an audience there. There's people who bought the product.</v>
+
+00:17:54.370 --> 00:18:06.980
+<v Mark Rosewater>OK, next organized play data. So we run millions of tournaments all around the world and we gather that data. That data is important for a couple of ways. 1 is</v>
+
+00:18:08.110 --> 00:18:35.650
+<v Mark Rosewater>in. Talk tells us about formats. It tells us about what formats people are playing, what they enjoy playing, you know, and we can compare formats against each other. The OneNote I'll make here is that certain formats lend themselves more toward tournaments. So the organized play data is a little geared more toward tournament play. While we do have sanctioned stuff like commander play, umm, a lot of people play Commander aren't playing in</v>
+
+00:18:36.810 --> 00:19:07.280
+<v Mark Rosewater>you're at their store necessarily was Mr. But whereas if you're talking about a standard tournament or a modern tournament, more of that's happening in stores. I mean, there are people playing standard outside of stores and modern outside of stores, but we gives us a little better gauge. So a organized play data tells us a lot about the formats being played. It can tell us information about how cards are used. I know play design cares a lot about sort of what gets played and what tournament and what's doing well that a lot of we can use the data of the meta game</v>
+
+00:19:07.370 --> 00:19:16.530
+<v Mark Rosewater>as a means to understand sort of what isn't isn't working and you know what cards are hitting and what cards are not hitting. Another thing you can tell us is it gives us,</v>
+
+00:19:18.240 --> 00:19:31.250
+<v Mark Rosewater>we track DCI number so we know when new players join, we know how often people play. You know it it it lets us look at sort of the trends of the people who are involved in organized play system. And I should note</v>
+
+00:19:32.220 --> 00:20:01.370
+<v Mark Rosewater>the majority of members aren't involved in organized play system, but the ones that are more enfranchised, more invested and, you know, spend more money. So we, we, we get quite a bit about who's playing on play system. And we have a system that we do, we just like Magic is trying to optimize itself, our organized play system is trying to optimize itself as well. And that this data helps do that. We also can learn about sort of what sets are bringing in new players, what sets are bringing back players.</v>
+
+00:20:02.160 --> 00:20:08.360
+<v Mark Rosewater>We can look geographically to try to understand is certain play more popular in certain regions?</v>
+
+00:20:09.360 --> 00:20:25.730
+<v Mark Rosewater>And so the the organized playing is a lot of very interesting data that gives us a better understanding of kind of who is playing and how they're playing and where they're playing and how often they're playing. There's a lot of very valuable information that comes from there.</v>
+
+00:20:26.690 --> 00:20:27.910
+<v Mark Rosewater>OK, next,</v>
+
+00:20:28.490 --> 00:20:59.060
+<v Mark Rosewater>digital data. So right now we have 2 digital Magic games with Magic Gathering online and we have Magic: The Gathering Arena. So we need to think about digital is it is a data sponge. Anything that happens online or most things that happen online can get tracked. In fact, digital data is kind of opposite. Most of the time we're struggling to get as much data as we can that if you ask us for, you know, it, we're talking about sales data, we're talking about organized play data.</v>
+
+00:20:59.850 --> 00:21:15.190
+<v Mark Rosewater>Our answers are is like, ohh, we would love to get more data. You know, we, we're always trying to get as much data as we can. Digital data is the one that's the options. Like whoa, whoa, whoa, fire hose of data, fire hose of data. The problem with digital data is not getting the data. It's being able like</v>
+
+00:21:15.870 --> 00:21:45.490
+<v Mark Rosewater>it's trying to find the needles in the haystack could do well. And that we have to figure out from the data we have what do we want to learn. And so a lot of the data online is us specifically trying to figure out what to look for, that there's so much raw data that it's intimidating. And So what we want is to figure out how we can use this data to get information, interesting information. Now, the one thing about online play is there's certain kinds of data that it's hard for us to get in tabletop Magic.</v>
+
+00:21:45.810 --> 00:22:15.690
+<v Mark Rosewater>For example, we can track on in digital Magic how often cards get played. Like literally we can say, OK, how often did that card get put in a deck? How often did that card get casts? How often did that card, umm, you know, did some internal wild card into that card in Magic Arena? You know how we can look and get really interesting data about game play. Now, as with anything digital, versions of Magic, especially Magic</v>
+
+00:22:15.830 --> 00:22:25.980
+<v Mark Rosewater>line for example, skews toward a much more established player. When we look at data online, we have to understand that it's not a complete cross section of Magic that everyone plays. Magic plays online,</v>
+
+00:22:27.740 --> 00:22:33.090
+<v Mark Rosewater>but all of the people who play it gives us a lot of information and it helps us understand.</v>
+
+00:22:34.240 --> 00:23:05.670
+<v Mark Rosewater>Like for example, we look at tournament data so we can really get a sense of meta games. It's probably the place that's the most thorough when you're trying to study manual meta games because we have literally all the data. So it, you know, it is, you know, we look at real-world stuff tabletop, we have data like we can get deck listed things. So we have some of that, but we don't know, for example, you know, they like in casual play. Something we can get on on the online stuff is we can see what people are playing for fun</v>
+
+00:23:05.790 --> 00:23:20.160
+<v Mark Rosewater>and, and, and learn like, ohh, well this card that if not at all turn card, but people are playing and they're having fun. And one of the things we always look for is things that are popular without being powerful. It is very easy for powerful things to be popular.</v>
+
+00:23:21.470 --> 00:23:24.620
+<v Mark Rosewater>Winning is fun, and so people will play cards that help them win.</v>
+
+00:23:25.780 --> 00:23:43.010
+<v Mark Rosewater>What is more interesting is when people play something that isn't powerful because that's a really good indicator that it's fun. Because why would you play something that isn't powerful if you're not enjoying playing it? And so that that kind of information can really kind of inform us on what things are fun outside of things that are powerful.</v>
+
+00:23:44.790 --> 00:24:05.040
+<v Mark Rosewater>Next I I'll have what I call miscellaneous. Essentially, I'll put it this way. Anything that is that is put into numbers or put into a clean, simple way to categorize, we will collect all data. We can collect any and all data. For example, I do a thing called Head to Head on my</v>
+
+00:24:06.340 --> 00:24:06.910
+<v Mark Rosewater>my Twitter</v>
+
+00:24:08.300 --> 00:24:11.680
+<v Mark Rosewater>where every three weeks I take a topic. There's 16 things in the topic</v>
+
+00:24:12.620 --> 00:24:39.210
+<v Mark Rosewater>and they go up against each other and we'll get down to it's like a Sweet 16 and they go to those one. And now given that's people on my Twitter somewhere between like 2500 and 5000, people tend to vote on a thing. It is not a cross section of Magic players. Obviously people who are on my Twitter lean toward a little the more serious Magic player or more in franchise that inside serious, but more in franchise I mean serious and how often they play not in whether they play for fun or not.</v>
+
+00:24:40.640 --> 00:24:45.300
+<v Mark Rosewater>And for example, the very first one I did was on creature types and Wizards</v>
+
+00:24:46.460 --> 00:25:16.210
+<v Mark Rosewater>did better than we expected. You know, we, we normally see them and Wizards did pretty well. And so when I was making Dominaria, not too much later, I was looking for a travel component for Dominaria. And I remembered, ohh, wow, Wizards did better than I thought. Hey, maybe we should do Wizards here. There's, there's some evidence of people like Wizards. Wizards really thematically fits what I'm trying to do. Hey, OK, let's do Wizards. And so like I said, any place we can collect data, we will, any place where people are giving information, like we'll, we will soak up any information</v>
+
+00:25:16.290 --> 00:25:28.180
+<v Mark Rosewater>can. And I just say miscellaneous because there's lots of different kinds of information that are out there, some gathered by other people, you know, some gathered, you know, we anytime people gather information,</v>
+
+00:25:29.350 --> 00:25:59.860
+<v Mark Rosewater>we're interested and we'll look at it and you know, we'll, we will incorporate whatever data we can get our hands on as they get to the analyzed part. The more data the better for us. The final thing is what I would call anecdotal data and that is mostly social media and in person contact. For example, I have a blog, I answer questions every day in the blog I've answered like 10,000 plus question, I'm sorry, 100,000 plus questions and I get approached. All my different social media people ask me questions</v>
+
+00:25:59.930 --> 00:26:02.550
+<v Mark Rosewater>or just tell me things and that always questions.</v>
+
+00:26:05.400 --> 00:26:25.310
+<v Mark Rosewater>Plus I go out and I read different magic threads. I read different magic articles. I, I will follow conversations on social media. You know, when on a day-to-day basis, things come up and happen and you know, there's always something that people, there's always a topic of the day, sometimes more than one,</v>
+
+00:26:26.580 --> 00:26:36.900
+<v Mark Rosewater>sometimes for like that, spurred by an article or spurred by something that happened in event or whatever. And I'm, I and the rest of our entire involved in those conversations. Well, we, we, we observe them. We tend not to.</v>
+
+00:26:37.570 --> 00:26:41.730
+<v Mark Rosewater>That would be depending. We don't get that involved too often, mostly with listen to what you guys have to say,</v>
+
+00:26:43.020 --> 00:26:49.510
+<v Mark Rosewater>but it's something that we do. And like I said, it's anecdotal in the sense that it's not A lot of what we do with our official data collecting is</v>
+
+00:26:51.640 --> 00:26:53.200
+<v Mark Rosewater>the science behind it is</v>
+
+00:26:54.940 --> 00:27:20.250
+<v Mark Rosewater>you don't need a lot of something, what they call sampling that you can learn about large groups by sampling a small percentage of them, assuming you correctly have a cross section of the the kind of sampling you're doing. And so one of the things we're trying to do when we collect data is make sure that we get enough data that we can use it for sampling. Different data has has different elements to it. I mean, there's</v>
+
+00:27:21.850 --> 00:27:31.480
+<v Mark Rosewater>part of what we try to do is get enough data that we can wash a little bit. The noise between between the data we collect by the fact that we're getting from different places and listening to different people.</v>
+
+00:27:32.790 --> 00:27:48.100
+<v Mark Rosewater>There is an anecdotal data is important. It's not that it is. We're not analyzing it quite in the same way we do sort of the hard crunchy data, if you will. But it does put a human face on things. It puts emotion on things. For example,</v>
+
+00:27:49.570 --> 00:28:04.660
+<v Mark Rosewater>let's say we do something and it upsets players. Well, players will write to me and tell me why they're upset and we'll explain they're upset in more human, emotional terms. Umm, sometimes and not always, but. And I, I think</v>
+
+00:28:05.340 --> 00:28:13.790
+<v Mark Rosewater>one of the things that's important is it's very easy when something comes up to get detached from how it affects people on a personal level. And just being connected to the people</v>
+
+00:28:15.450 --> 00:28:45.500
+<v Mark Rosewater>and hearing of that from them helps you understand sort of contextually how things affect people. Like one of the things I care a lot about if you listen to, you know, in my podcast is I'm big on emotional response, right? Like I'm trying to evoke some emotion out of you. I want to know what emotion is. And that is hard to collect in, in hard data form. It's hard in, in a, in a survey to say, well, what emotions were you feeling is kind of hard to collect. So a lot of that kind of of information collecting is more anecdotal,</v>
+
+00:28:45.610 --> 00:28:58.850
+<v Mark Rosewater>talking to players and getting a sense by listening to enough players communicate to get a general sense of how someone makes them feel. And so the anecdotal stuff, like the reason that I continue to answer questions and interact with the public is</v>
+
+00:29:00.940 --> 00:29:31.450
+<v Mark Rosewater>that anecdotal data is very, very important. It tells me things that other data we collect can't tell me. And it also is a good barometer for me to understand just what people are thinking about, what people are caring about. If something the hot button issue, guess what? I will get asked a lot about it. If people don't care about something, I won't get asked a lot about it. So you know, it it it's a good way to gauge how invested and how much people care about particular topic based on sort of how much they're asking me about it. Once again, my audience asked me questions is not representative of a large magic audience.</v>
+
+00:29:31.570 --> 00:29:53.000
+<v Mark Rosewater>I'm aware of that. That is why on my blog, sometimes a lot of people will bug me for one particular thing and I come back with ohh, well, research shows that this is not something that's very popular and people have but wait, everybody here seems to like it. I'm like, well, this is not a cross section and there is a dynamic that can happen on social media where</v>
+
+00:29:53.750 --> 00:30:17.350
+<v Mark Rosewater>when people know they're being heard, will push agendas they care about and it's easier to rally other people with the same agenda. It's the nature of social media. So people being loud on social media, it's not that we don't listen to it, but we we always compare that against the other data we have. And Jessica allowed minority might want something doesn't necessarily mean that's what the majority of players want.</v>
+
+00:30:18.790 --> 00:30:48.410
+<v Mark Rosewater>Anyway, as I get to how we use the data, I'll explain a little bit like there's different kinds of data that we can and can't use in different ways. OK, so that was all about collecting the data. So let's talk about analyzing the data. So we have a couple of teams that Wizards whose job it is to analyze data too. Two major teams, 1 is what we call BMI. And I'll be honest, I don't know BMI stands for, I know it's not body mass index, but they are the team that do the hard, crunchy data</v>
+
+00:30:48.800 --> 00:30:54.100
+<v Mark Rosewater>analysis and they're making use of computers. And, you know,</v>
+
+00:30:55.510 --> 00:31:03.290
+<v Mark Rosewater>the ability to analyze data has gotten very technical and complex. And these are people who studied this kind of thing,</v>
+
+00:31:04.660 --> 00:31:36.050
+<v Mark Rosewater>the data nerds, I think they call them, they're really, really get the into sort of how to process the information. And that there are a lot of people that get very excited by that. And this team is able to sort of take the flood of information we have and then be able to get really usable hard crunchy things out of it so that we can understand things. And that team works with R&amp;D. Like part of what they say is can you explain to us how we could figure things out? And then we'll, we'll say, Oh, well, if you look at these factors and these factors</v>
+
+00:31:36.130 --> 00:31:41.040
+<v Mark Rosewater>and then we will give him some guidance on how we can sort of figure out what players do and don't like.</v>
+
+00:31:42.900 --> 00:31:50.220
+<v Mark Rosewater>For example, I know we spent a lot play design spend some time with them trying to analyze sort of what gets played and how it gets played and try to get a good sense of</v>
+
+00:31:51.060 --> 00:31:56.040
+<v Mark Rosewater>using the data we have to have the best understanding of how the meta game is working and stuff like that.</v>
+
+00:31:57.070 --> 00:31:57.670
+<v Mark Rosewater>Um,</v>
+
+00:31:59.180 --> 00:32:03.290
+<v Mark Rosewater>there's another team. I don't know that the other team's name, they keep changing names.</v>
+
+00:32:04.900 --> 00:32:05.680
+<v Mark Rosewater>It's</v>
+
+00:32:06.910 --> 00:32:07.600
+<v Mark Rosewater>yeah,</v>
+
+00:32:08.290 --> 00:32:20.800
+<v Mark Rosewater>I don't know, the team was called like player analytics or something. And that team is more about is less about crunching the data than it is about understanding the data</v>
+
+00:32:22.310 --> 00:32:49.720
+<v Mark Rosewater>that they like. For example, one of the things they do is they create some of the surveys that we do to gather kind of the branching information. A lot of times what we want to do is understand how our information correlates with one another. And so sometimes we will make some surveys that act as sort of the glue, if you will, to sort of understand different components and how they come together. And that group is very much about understanding player insights</v>
+
+00:32:51.320 --> 00:33:15.100
+<v Mark Rosewater>like BMI is about crunching the data and and making the tools necessary for us to be able to produce content that we then can analyze and understand. And the consumer insights are player insights is more about a helping provide the right kind of information so it can be crunched and then</v>
+
+00:33:15.800 --> 00:33:24.390
+<v Mark Rosewater>understanding what it means and having larger sense of who our audience is and what they care about. The reason that's very important is</v>
+
+00:33:25.240 --> 00:33:38.390
+<v Mark Rosewater>from a marketing standpoint, from a, you know, selling the game standpoint, we want to know like R&amp;D wants to know what people like so we can replicate things and we can, you know, make the game better and make it more enjoyable.</v>
+
+00:33:39.640 --> 00:33:41.300
+<v Mark Rosewater>You know, brand wants to know</v>
+
+00:33:41.970 --> 00:34:01.080
+<v Mark Rosewater>what players like so that they can better sort of cater things toward them both in product mix and in how we advertise, how we market our product. Like part of marketing is who wants to buy this product? Where are they, how do we communicate with them? And a lot of this information gathered we do can help us. Like</v>
+
+00:34:02.130 --> 00:34:06.060
+<v Mark Rosewater>I talk a lot about how Magic is many different games to many different people, right? So</v>
+
+00:34:06.990 --> 00:34:31.560
+<v Mark Rosewater>not every product is for every Magic player. And so part of what we need to understand is, OK, who is this product for and where would I find these Magic puts? I want to talk to this Magic players, let's say, for example, making commander decks. OK, who's the audience for this? What commander players on TV? OK, well, where we want to advertise the commander players, where do we go? OK, well, maybe there are certain podcasts and and different, you know,</v>
+
+00:34:32.680 --> 00:35:04.020
+<v Mark Rosewater>creation that's about that format that's popular. Maybe we go there, maybe there's certain places they're likely to look. They there's certain places that commander players go to read or something. Maybe we advertise there. Or maybe in our larger thing, we figure out the kind of players that play commander and maybe some of our broader magic advertising. We just skew it a little bit and where we put it on social media or on where we're at, guys go so that we kind of can hit the kind of player</v>
+
+00:35:04.100 --> 00:35:17.040
+<v Mark Rosewater>that would like Commander. The other thing that the information tells us is what about the product they like? Why do they like it? Part of good advertising is not just making you aware of the product exists, but making sure the product is what you want the product to be.</v>
+
+00:35:18.150 --> 00:35:44.040
+<v Mark Rosewater>And so a lot of times we'll work with the player insights as we like. One of the things that happens is R&amp;D and brand work together. So we understand what are the products we are making. We want to make sure we're making the best products we can make. And that part of that is understanding audience need. And oh, there's players that want thing extra thing why? And if we made a project, they did thing X, we think we could sell well. And so you use, you can analyze stuff like that.</v>
+
+00:35:46.370 --> 00:36:04.780
+<v Mark Rosewater>Also, as I mentioned before, we do have a market research team. They also do some analyzing. Mostly what they tend to do is they do the surveys and they correlate the surveys and they can say, you know, based on the various questions and how they interact with each other, they can make some conclusions.</v>
+
+00:36:07.160 --> 00:36:36.380
+<v Mark Rosewater>One of the things that our and enjoys, I know is whenever we do surveys is R&amp;D love seeing the hard, the hard data because Rd. will analyze some of the data itself. One of the things that's funny also is the market research. People are experts in market research. They're not experts in magic. You know, that's, that's our need. And so it's funny sometimes when they're collecting data. So the story I always tell, I might have told the story before, but it's a funny story. So we were doing market research</v>
+
+00:36:36.460 --> 00:36:51.440
+<v Mark Rosewater>delivered with the very first unset and the two worst rank cards in the set was Blacker Lotus and Chaos Confetti. While the thing they have in common is the person who made this ad is oh there were two cars that you ripped up when you used</v>
+
+00:36:52.820 --> 00:37:00.680
+<v Mark Rosewater>And so when I saw those are the two worst cards, I immediately knew. Ohh well I guess players look like ripping up their cards. But The funny thing was</v>
+
+00:37:02.130 --> 00:37:02.860
+<v Mark Rosewater>the,</v>
+
+00:37:03.500 --> 00:37:33.760
+<v Mark Rosewater>the way that the market research people do their analysis is they take all the questions they ask and try to find extrapolated data from what they're doing. So what they did is, ohh, these two cars were by far the least popular, but we can't find any correlative evidence, you know that because they're looking at how people rated names and flavor texts and art and all this different stuff. And from the data they asked, they go, wow, we, we can't find any correlation between these two cars. But wow, these are by far the most hated cards in the set. And I laughed.</v>
+
+00:37:34.920 --> 00:38:03.790
+<v Mark Rosewater>The thing that's funny about it is they're using the tools they have at hand. The thing they didn't ask is they didn't do a question of do you like ripping up cards? You know, people go, no, I don't ohh, 99.9% don't like pick up their cards. That's not a question they asked. And so was instantly turned to me what the problem was. But it wasn't really apparent to them because they're analyzing the questions they asked and from the questions they asked, there's no way to understand why those two cards are the most hated. But I find that funny. OK,</v>
+
+00:38:03.910 --> 00:38:31.400
+<v Mark Rosewater>so we have a lot of different teams that do a lot of analysis and are trying to look at everything from what is selling well, what makes people play a lot, what is seeing what kind of card showing up in the meta game, you know, all the different vectors that we can do everything about us at. Oh, another thing, like I said before, is a very, very important point of, of data analysis is having data over time.</v>
+
+00:38:32.220 --> 00:39:03.250
+<v Mark Rosewater>And so one of the things we do is once we decide to measure something, we keep measuring it. So for example, if we want to understand what players think of, let's say different worlds, well, we can do surveys and ask them against each other of how do these worlds do? And we also have the data that every time we ask, we ask the same questions. So we can look across time and saying when the set came out and we asked them about the world or the names or the art for the cats, whatever. We can look and see if you ever see me do my storm scale or my Rabiah,</v>
+
+00:39:03.330 --> 00:39:33.860
+<v Mark Rosewater>the articles I talk a lot about what people thought of it. And that is just me straight lifting information out of market research of what players say. How do you know how popular mechanic is? Well, people rate it on a scale and we compare that scale to to the same scale to the rate of other mechanics. And so I can go, oh, well, over time, you know, over the last whatever, 15 some years we've been measuring this. Oh, well, this fell in the top 10% of mechanics. That's a pretty good sign. This fell in the bottom 10%. That's not a great sign. And so we can use</v>
+
+00:39:33.930 --> 00:39:37.150
+<v Mark Rosewater>that and we can. There's a lot of comparative stuff that we do as well.</v>
+
+00:39:38.670 --> 00:39:54.310
+<v Mark Rosewater>Magic has become more and more data-driven as far as using data as a tool to understand. The other thing we've started doing more of is using market research, not on finished products, but on ideas that we're experimenting with to see what people think.</v>
+
+00:39:55.670 --> 00:40:15.130
+<v Mark Rosewater>Because one of the things that we're trying to do is if we're trying to make something you guys like, some of it might be early in the process, you know, develop things a little bit so we can get some ideas from audiences and get some general, hey, first impression. Is this exciting to you? Is this something you want to do? And so that that also is a very useful tool, OK.</v>
+
+00:40:16.280 --> 00:40:19.680
+<v Mark Rosewater>So now let's talk about how we use the data.</v>
+
+00:40:22.040 --> 00:40:51.910
+<v Mark Rosewater>First and foremost, there's a couple different ways. Number one is just popularity. OK, we made mechanics. People rated the mechanics and and it's not just people rated mechanics. I talked to people, people give feedback and there's a lot of feedback when people think about things. So we have a good sense of was this mechanic beloved? Was it liked? But not, you know, you know, like people liked it, but it wasn't their favorite, was something they thought was OK. It wasn't hated, but it wasn't, you know,</v>
+
+00:40:52.090 --> 00:41:21.920
+<v Mark Rosewater>OK. Or do they write dislike it? They really not like the mechanic. And popularity teaches us a bunch of things. In general, the more people like something, the more likely we are to bring it back. In fact, the more they like it, the more specifically it might return. But let's think mechanics as an example. If we make a mechanic, players really love it, assuming that it can fit other worlds and their design space, you know, we'll bring back from again. And people like, you know, we often bring back a mechanic in asset</v>
+
+00:41:22.060 --> 00:41:27.760
+<v Mark Rosewater>and we bring back mechanics where there's evidence that players liked it. So popularity is one thing. No,</v>
+
+00:41:29.090 --> 00:41:59.460
+<v Mark Rosewater>that is possible for players not to light something and us to believe that there's certain execution of it that we somehow could change. Chroma being the poster child here promo was a mechanic that we hinted at in future sight and showed it for the first time. Even Tide, it didn't go over that well. It wasn't just like it just kind of hand. And I decided there was a mechanic that I thought had a lot more potential than it sort of showed. So in Theros, I brought it back, I dressed it up, I I tweaked it a little bit, gave a better flavor and it became devotion. And devotion</v>
+
+00:41:59.530 --> 00:42:18.000
+<v Mark Rosewater>was very popular. So just example of sometimes we do something and we can use the information to say, OK, something about this isn't quite right. If we're going to do it again, let's figure how to do it right. And there's a lot of using the market research to try to get a better understanding of why things did or didn't work.</v>
+
+00:42:19.730 --> 00:42:48.740
+<v Mark Rosewater>Another thing that we can do is sometimes players show interest. Like sometimes there's a thing that was just a minor theme, but that player short interest in it or it was just a single card. Well played or showed interest in it. You know, a lot of magic mechanics have been designed because we made a single card and players liked the single card and like, hmm, maybe we could do more with this. A classic example would be Mistform Ultimus misformed. Altimus was a legendary creature in</v>
+
+00:42:48.970 --> 00:42:50.270
+<v Mark Rosewater>I think Betrayers Come Agawa</v>
+
+00:42:51.710 --> 00:43:21.670
+<v Mark Rosewater>and the mist forms could change their creature type. Mission also said, I'm just having creature type. They're gonna change me. I'm everything. And later in Lorwyn, when we needed a way to sort of make glue to mix things up, we ended up using that mechanic because I said, ohh, well, I know people like it. We put it on a single card and people really like the individual card. OK. You know, like, in some ways I find that some of our field testing is individual Magic cards that sometimes we want to do something a little out there. Try one card,</v>
+
+00:43:21.890 --> 00:43:38.410
+<v Mark Rosewater>maybe put it in a supplemental savage really out there or in an unsaid if it's really, really out there, engage. What do people think? What do people think of this? And you know, that is a is a needed interesting way to sort of do some some research while in that process of making the game.</v>
+
+00:43:40.300 --> 00:44:06.560
+<v Mark Rosewater>Another thing that we will do is we will sort of figure out what elements players liked and disliked about something. So one of the things is even the best said in the world has things that could have been better. Even the worst said in the world has things that did well. So another reason you the data is to try to understand within things we did, where do the successes and failures lie and where was the room and potential to do something different.</v>
+
+00:44:08.020 --> 00:44:13.770
+<v Mark Rosewater>That's one of the reasons why the open-ended comments and the social media are so important is</v>
+
+00:44:15.660 --> 00:44:45.520
+<v Mark Rosewater>nowhere else do we really ask your opinion about what could we do? And those are the two places where we gather information about what would you like us to do That is very important. Like on my blog, I, I make a conscious effort when people ask me questions that I think are interesting questions that I don't know the answer to that I'll turn the question back on the on the audience and say, don't you know, I called people who read my blog question marks. So say question marks, What do you think? Do you like this? Do you not like this? Should we do more of this in the future? Should be less of it.</v>
+
+00:44:45.860 --> 00:45:05.890
+<v Mark Rosewater>And then I will use Engage to get a general sense of what people feel about an aspect. And that helps guide me in the future when I'm making new sets to figure out where I can push. And you know, where are there areas of player happiness in areas of player unhappiness? And obviously lean toward the the former and lean away from the ladder.</v>
+
+00:45:08.550 --> 00:45:13.220
+<v Mark Rosewater>Another way that we use market research is like I said, it's for marketing.</v>
+
+00:45:15.900 --> 00:45:44.930
+<v Mark Rosewater>I mean, I would say that marketing. So one of the things that I have to do when I work on vision design. So we have something we called KSPS, which means key selling points. And that's just, I don't know in insider way to talk about what's, what's the compelling part of this set? One of the things that I get asked about any set that I make is why will players want this set? What about this that's exciting? What what what will make plays? Ooh, I want this set. And if I can't answer that question,</v>
+
+00:45:45.010 --> 00:46:15.220
+<v Mark Rosewater>I can't say here is why players want to set. My bosses will say, well, I'll keep working on it. Get back to us, Tell us what you know, there needs to be a reason people want to buy this that usually multiple reasons and envision as somebody who's setting sort of the guideline of what makes this set and exciting. I have to figure that out. I got to figure out, you know, and the reason the market research is so important is that a lot of me finding new spaces to play in is me looking at things</v>
+
+00:46:15.300 --> 00:46:24.380
+<v Mark Rosewater>they did. They got a positive response. So for example, when I was trying to sell Bill Rose on on slot having a major tribal theme,</v>
+
+00:46:25.190 --> 00:46:40.710
+<v Mark Rosewater>a lot of the evidence I was using with him was what the data we had that showed players at the time were playing tribal decks. Even though they sucked, they were horrible. Early tribal decks were not powerful, yet they were popular.</v>
+
+00:46:41.390 --> 00:46:57.780
+<v Mark Rosewater>And so I was able to sort of say to Bill, look, once again, anytime something is popular without being powerful, that's a big indicator that there's something about the players like. And I was able to use that data as a means to convince Bill to let me use that topic as a theme.</v>
+
+00:46:59.480 --> 00:47:05.050
+<v Mark Rosewater>And I'm always on lookout for new themes that I think are exciting. Well, the only way to quote</v>
+
+00:47:06.680 --> 00:47:12.580
+<v Mark Rosewater>the major way to find that is do sampling intercepts and then look at the sampling and see what people think.</v>
+
+00:47:13.990 --> 00:47:35.290
+<v Mark Rosewater>And one of the cool things is because we're constantly making new cards, we have lots of opportunities to sort of try out new things. And then we can gauge from that what players do and don't like. So it it's a perpetuating system, which is good, which is we make cards, players like some of the cards, we use cards, they like to make a new thing, which now creates images to make more cards. And that's ongoing.</v>
+
+00:47:39.330 --> 00:47:43.180
+<v Mark Rosewater>The other thing that I personally use market research for is</v>
+
+00:47:45.110 --> 00:47:53.130
+<v Mark Rosewater>I like to communicate to all of you why we do the things we do and that one of the things that's very important for us is</v>
+
+00:47:53.840 --> 00:47:54.390
+<v Mark Rosewater>um,</v>
+
+00:47:55.420 --> 00:47:56.150
+<v Mark Rosewater>when we are</v>
+
+00:47:57.460 --> 00:48:04.660
+<v Mark Rosewater>not every Magic player is the same. Not every Magic player wants the same thing. And so where I can,</v>
+
+00:48:05.450 --> 00:48:06.140
+<v Mark Rosewater>for example,</v>
+
+00:48:07.600 --> 00:48:14.120
+<v Mark Rosewater>it depends on the decisions, what elements the game they fill up. So let's say we're talking on a card level.</v>
+
+00:48:15.410 --> 00:48:27.000
+<v Mark Rosewater>So for example, the psychographics. I like to make Timmy and Tammy cards, Johnny and Jenny cards, and Spike cards. I want to make sure that all, all of the graphics are have stuff that makes them happy.</v>
+
+00:48:28.120 --> 00:48:58.310
+<v Mark Rosewater>And traditionally, for example, the Johnny, Johnny, Johnny cards, when we do our rare, our rare poll don't tend to score well. And the reason is the things that that Johnny and Jenny like about those cards is they make you build around them in weird, interesting ways. There's something about it that's quirky, that says, hey, maybe there's something that you can do with me. But if it's too straightforward, they tend not to like it. So what they most like is here's a weird thing. What are you going to do with this? And for somebody</v>
+
+00:48:58.380 --> 00:49:18.060
+<v Mark Rosewater>and vacuum that isn't excited by what are you going to do with this? They look and they go, I know this is weird. Why would I use this card and they rate it low. But because I know they're players out there, they're really value those cards that those cards can be the thing that makes magic Magic for them. We make sure to keep those. But that's on a card by card level basis, that's easier to do.</v>
+
+00:49:18.860 --> 00:49:48.540
+<v Mark Rosewater>And that one of the things that when we gather information is we spread out to understand that, like I said, there's not a singular Magic audience. There's many Magic audiences that want different things. So part of making people happy and part of using this information is not like just making one singular decision. It's making a lot of small decisions. Oh, certain players like these kind of cards, let's make those. Other players like these kind of cards, let's make those. And we'll look at formats, we'll look at style, second graphic, we'll look at the aesthetics, you know,</v>
+
+00:49:48.870 --> 00:50:19.170
+<v Mark Rosewater>now in Porthos, we'll look at all the different aspects of why people like things and make sure that we address all those different aspects. You know, some people really about art, we want to focus on that. Some people read story, we want to focus on that. Some people are very about world building. There's a lot of different ways to enjoy Magic. There's a lot of different formats to enjoy Magic in. And each one of those we have to be very specific. The air we'll get into a little bit of trouble is where we have to make a unified decision for the whole set. So for example, the setting, the plane that we're on, one of the things I get</v>
+
+00:50:19.260 --> 00:50:49.610
+<v Mark Rosewater>as a a vocal minority will want us to do something. Kamigawa being a very classic example on my blog where there's a lot of people that are fans of Kamigawa, lot maybe the wrong word. There's a very invested group that is excited about Comic Con. They tend to be enfranchised players and they tend to be on my social media. So whenever I ask about it, I get a lot of people jumping in about how much they love Kamigawa. And then I have to say, Oh, well, we have a lot of data, and the data is saying</v>
+
+00:50:49.680 --> 00:51:19.730
+<v Mark Rosewater>that while there's a small group that was really excited by it, the larger group not excited by it, and there's other things that they're more excited about. And when I point that out, I'm just trying to explain, like one of the things I know it's hard is for players is that you play Magic and you feel about things strongly, and then we do something that seems to contradict what you feel strongly about. Now, if it's something where we can deliver on a small amount, like on a single card, then we do that.</v>
+
+00:51:20.280 --> 00:51:49.910
+<v Mark Rosewater>Now there are ways to deliver on planes. One of the things we try is in supplemental sets to do individual cards that might visit those plans and things. You know, we've definitely done a bunch of different sets, Commander especially we're like, hey, here's some cards set on Kamigawa that are Kamigawa things, you know, and we do that from time to time because we understand there's an audience likes come Agawa. It's not a large enough audience necessarily to do a whole set dedicated to Kamogawa, but it leads to something we can sort of do at a smaller level. But anyway,</v>
+
+00:51:50.040 --> 00:51:54.830
+<v Mark Rosewater>players are very invested in how they see the game and whenever the message is</v>
+
+00:51:55.670 --> 00:52:25.380
+<v Mark Rosewater>that's what the game is to you isn't necessarily that to the majority of players, it's a little disheartening. Like, for example, let's say you love Kamigawa and you want us to go back there. Me constantly saying, I don't know, you know, on a scale of 1 to 10 with 10 being I doubt we're doing it, It's an 8 does not make people happy because they want me to say, Oh, well, OK, the thing you love for sure, we'll do that, you know, And so one of the tricky things is as someone who communicates to the audience is</v>
+
+00:52:25.740 --> 00:52:28.630
+<v Mark Rosewater>the reason I communicate is I want you to understand</v>
+
+00:52:30.040 --> 00:52:46.520
+<v Mark Rosewater>our decision making process. I'm big on transparency. I'm big on you understanding why we do or don't make decisions. And a big part of that is the market research. And the reason I did today's podcast is I think there's a lot of misunderstanding how we collect the data or how we use the data or why we care about the data.</v>
+
+00:52:47.990 --> 00:52:50.020
+<v Mark Rosewater>And part of that trying to say is</v>
+
+00:52:53.840 --> 00:52:56.890
+<v Mark Rosewater>we want to make Magic the game that you guys wanted to be.</v>
+
+00:52:59.110 --> 00:52:59.730
+<v Mark Rosewater>And</v>
+
+00:53:00.620 --> 00:53:31.450
+<v Mark Rosewater>it is a tricky thing to do. There's a lot of different requests. There's a lot of contradicting requests. But we do the best we can with what we can understand. And the reason we gather all the data we can and the reason we analyze it the way we do and the reason we use it in our decision making is we truly believe it ends up with a game that is closer to what you, the audience want the game to be. And the reason I'm, I'm spending all this time today talking about this is we do not do market research as a means to</v>
+
+00:53:31.540 --> 00:53:54.960
+<v Mark Rosewater>will not give players what they want. It is not a means to somehow create evidence to not do the thing players are asking for. The reason we do market research is to make the best magic part that we can to make people the happiest that we can. And, well, I know it can be frustrating when I explain that what market research is telling us might not be exactly what you want</v>
+
+00:53:56.230 --> 00:54:03.550
+<v Mark Rosewater>It it is. It is not a it is done out of a means of trying to make magic the best it can be. Not</v>
+
+00:54:04.250 --> 00:54:20.780
+<v Mark Rosewater>we never want to ignore the voice of the audience. The audience wanting something doesn't always mean it happens, Partly because sometimes the audience does represent the full audience, or sometimes there's other factors at hand. There's things the players might want us to do that other factors keep us from doing,</v>
+
+00:54:22.200 --> 00:54:52.170
+<v Mark Rosewater>you know, like there there's things that players might go, this would be awesome. And we're like, OK, there's business reasons why we can't do that or logistical reasons or or whatever. Like a lot. I remember when I first did industry, I talked about the way I wanted to do the double faced cards where you had a single face card that then got the double faced cards. And when I explained that, a lot of people got mad like why didn't you do that? And I'm like, well, we couldn't like logistically we couldn't do it. The printer wasn't able to do it or not at the accuracy rate that was acceptable to us. So anyway, just</v>
+
+00:54:52.240 --> 00:55:22.360
+<v Mark Rosewater>because we can't do something doesn't necessarily mean that I mean, it can mean it's not what the majority wants. It can mean that something we can't do or we choose not to do. But anyway, I just want to understand that that the data collecting is very important to us. Oh, I see today. I a lot of traffic today. So you got an extra long podcast all about market research. Who who wouldn't want to learn as much as they can about market research. So anyway, hope you guys enjoy Day's podcast and that it illuminated some things and told you a little bit about how we function. But</v>
+
+00:55:22.450 --> 00:55:29.770
+<v Mark Rosewater>I'm now parked so we all know that means means the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

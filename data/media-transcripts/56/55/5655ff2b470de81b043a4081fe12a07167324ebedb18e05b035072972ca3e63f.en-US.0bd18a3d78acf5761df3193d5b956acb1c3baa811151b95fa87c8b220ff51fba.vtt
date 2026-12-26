@@ -1,0 +1,544 @@
+WEBVTT
+
+00:00:00.770 --> 00:00:07.190
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition.</v>
+
+00:00:07.820 --> 00:00:25.860
+<v Mark Rosewater>So using my time at home to interview people past and present and today is interesting. Today I had a topic I wanted to do which was on templating, and I realized I needed an expert to come join me because templating is far from my something I'm good at. So Matt Tabak, editor extraordinaire, is joining us.</v>
+
+00:00:26.760 --> 00:00:27.620
+<v Matt Tabak>Hey, Mark.</v>
+
+00:00:27.940 --> 00:00:35.550
+<v Mark Rosewater>OK, so First off let's define to play what is templating. So we talk about templating what? What do we mean by templating?</v>
+
+00:00:35.940 --> 00:00:57.770
+<v Matt Tabak>So templating is basically the process where we take what a Magic card does, its function, and we translate that into the words that we put on the card. So whatever whatever designer wants the card to do, we write the words that we put on the card. So when a player reads it, they know what the card does, they know what to, when they're in the game,</v>
+
+00:00:57.880 --> 00:01:15.610
+<v Matt Tabak>they know what the creature does, they know what the sorcery does, they know what the enchantment does, et cetera. So it's the kind of the language that we use that the magic rules know how to interpret the effect. And so we're, you know, players know what the game does and how to play. That's template.</v>
+
+00:01:15.680 --> 00:01:18.650
+<v Mark Rosewater>I often call it magic ease that it's.</v>
+
+00:01:18.660 --> 00:01:27.850
+<v Matt Tabak>The language, right? Magic has its own language, it says. So the game and the rules and the players and Magic Arena and Magic Online, they all speak the same language as Magic.</v>
+
+00:01:28.970 --> 00:01:36.360
+<v Mark Rosewater>OK, so let's talk. I want have a little bit about the history of templating and then we're gonna get into the the nuts and bolts, the nitty gritty part of actual templating.</v>
+
+00:01:36.430 --> 00:01:39.880
+<v Matt Tabak>Yes. So in the beginning there was none.</v>
+
+00:01:41.370 --> 00:02:04.880
+<v Mark Rosewater>Yeah, Alpha. So the people were, I've talked about this a lot from a design standpoint, but it's true from an editing standpoint as well. Alpha was very card centric, which means every decision was made for that car to maximize that card in a total vacuum. And so one of the things that Alpha did is you could have two cards that basically did the same thing, but the words weren't the same,</v>
+
+00:02:05.730 --> 00:02:07.900
+<v Mark Rosewater>and that caused some confusion early on.</v>
+
+00:02:08.290 --> 00:02:35.800
+<v Matt Tabak>Yeah. I mean, Magic, you know, when it started it, it was kind of the first game. I mean, in one sense, it was the first game of its kind, right? Trading card games were not a popular genre at the time. No, there were certainly games. There were certainly board games. Board games had cards. So it wasn't completely unprecedented for a game to have cards that told players what to do. So it wasn't like they were, you know, completely new. But in a very real sense,</v>
+
+00:02:35.870 --> 00:02:53.140
+<v Matt Tabak>Magic was the first of its kind. So they didn't really have a lot to draw on when kind of putting this product out into the universe or the multiverse, as it were. But when you look at a lot of the early cards, it was kind of flying by the seat of their pants. So</v>
+
+00:02:54.160 --> 00:03:08.250
+<v Matt Tabak>the early like time walk, you know, if you look at like an alpha time walk, which I'm gonna start talking noticeably slower as I look at gatherer to bring up so.</v>
+
+00:03:08.480 --> 00:03:24.110
+<v Mark Rosewater>Why are you looking at me? Explain something real quick. The when Richard first made the game, no one could predict magic as the giant monstrosity of a game it became. And the idea was look, you're playing with your friends. If issues come up, you and your friends figure out what</v>
+
+00:03:24.180 --> 00:03:52.720
+<v Mark Rosewater>happens. This idea of, you know, everything has to work the same. So major tournaments can happen. That's all down the road, you know? And so really what Richard was trying to do is be evocative. He wanted the cars to be as evocative, as cool as possible. The the idea of them all working the same, just that wasn't super important in early magic, just because the early vision of magic was not what it eventually would become. No, no one could have predicted the juggernaut that magic would become. So do you have time walk?</v>
+
+00:03:53.220 --> 00:03:54.000
+<v Matt Tabak>Oh, I'm sorry. Go ahead.</v>
+
+00:03:54.190 --> 00:03:55.930
+<v Mark Rosewater>You have time walk. Do you have the Alpha time walk?</v>
+
+00:03:56.000 --> 00:04:01.990
+<v Matt Tabak>Yeah, so like time walk, very simple card, very simple words. Nailed it, right?</v>
+
+00:04:03.410 --> 00:04:05.160
+<v Mark Rosewater>What was really the text for alpha time?</v>
+
+00:04:05.170 --> 00:04:09.400
+<v Matt Tabak>Walk Alpha time walk. Take an extra turn after this one.</v>
+
+00:04:09.810 --> 00:04:26.090
+<v Mark Rosewater>So by the way, a funny story talk about templating in in beta when they were play testing originally it said target player loses next turn right? And they misinterpret that as meaning when I cast it, I win because they lose next turn.</v>
+
+00:04:26.880 --> 00:04:37.110
+<v Matt Tabak>Right. So, and this is a lot of, a lot of what templating is, is kind of anticipating what the player is going to think the words mean.</v>
+
+00:04:38.950 --> 00:05:08.940
+<v Matt Tabak>So you read the text and, and thinking about, OK, if I'm a player in the context of the game and in the context of not only while I'm sitting at the table, you have to think about like, OK, a player opens us in a booster pack, right? Cuz rule text isn't just important in the middle of the game. You have to get the player to put the card in their deck, right? So when we're talking about what words we put on cards, a lot of that is coming up with attractive, fun text.</v>
+
+00:05:09.010 --> 00:05:24.330
+<v Matt Tabak>At the end of the day, we're making a game, right? We want this to be approachable and fun. And you know, we want players to be excited about the cards that they open. So you have to get the players to get to the table and put the card in their.</v>
+
+00:05:24.340 --> 00:05:25.270
+<v Mark Rosewater>Deck.</v>
+
+00:05:25.320 --> 00:05:25.610
+<v Matt Tabak>Right.</v>
+
+00:05:25.620 --> 00:05:38.900
+<v Mark Rosewater>So, and that's attention with templating is you both want to make it as cool a card as you can and as understandable as you can, but you want things that are the same to work the same. So like it's important.</v>
+
+00:05:39.020 --> 00:05:54.500
+<v Mark Rosewater>One reason templating exists is if three different cards do the same function, we don't want them having three different sets of words because that's going to confuse people, right? And so templating is sort of says, hey, this is a fact is worded this way. So every time you see it, you learn it works the same.</v>
+
+00:05:55.800 --> 00:06:26.250
+<v Matt Tabak>Right. And then you have so just I'm just picking kind of the first alpha card I came to with reasonably long rules Texas Keldon Warlord. So it's you know, it's a creature, it has axes where its power and toughness are. And this was at the time very unusual because all the other creatures, at least most of the other creatures had numbers there. So Keldon warlord explains to you, the X is below are the number of non wall creatures on your side, including warlord. Thus, if you have two other non wall creatures, warlord is 3/3.</v>
+
+00:06:26.350 --> 00:06:56.780
+<v Matt Tabak>If one of those creatures is killed during the turn, warlord immediately becomes 22. So one of the functions of rules text is kind of to explain unusual situations to you. Now, having one of your creatures killed is not what I would call an unusual situation. This function has sort of been taken over in modern times by reminder text, sometimes reminder text. There's kind of two flavors of reminder text. So we'll get into all this, you know, as we go on, but we don't have a ton of time because this drive, though fake is not that long.</v>
+
+00:06:57.030 --> 00:07:27.190
+<v Matt Tabak>Um, there's kind of these standard explain a keyword reminder text. So this is kind of remind you, this is, this is what a keyword does. Then there's the, this ability is kind of unusual. So let's give you an example of a situation that might come up to give you an idea of what happens. And this is kind of what the Keldon warlord tax is hinting at. It's like, here's an example of something that might come up and play that we think will come up during play. And here's how it happens. And this, if we give you this example, hopefully the player can extrapolate</v>
+
+00:07:27.260 --> 00:07:32.620
+<v Matt Tabak>what will happen in other common situations and you'll just have a greater understanding of what's going on.</v>
+
+00:07:32.850 --> 00:07:42.540
+<v Mark Rosewater>So when we talk about the hierarchy, so when you're looking to edit and template a card, what is like, what's the order of importance that you look at?</v>
+
+00:07:42.750 --> 00:07:47.720
+<v Matt Tabak>Now, do you mean when I'm looking to template a card or whenever I'm looking to template a card?</v>
+
+00:07:47.790 --> 00:07:49.860
+<v Mark Rosewater>Exactly. We'll get to that later.</v>
+
+00:07:51.370 --> 00:07:52.030
+<v Matt Tabak>So</v>
+
+00:07:52.790 --> 00:07:53.620
+<v Matt Tabak>kind of the</v>
+
+00:07:54.530 --> 00:08:06.750
+<v Matt Tabak>there are several factors that come into play or enter the battlefield, but really come into play when I'm looking at Temple of the card. The most important thing actually, like practically, is that it fits on the card.</v>
+
+00:08:07.450 --> 00:08:14.840
+<v Matt Tabak>Words have to fit, right. If they don't fit on the card, that's the ball game. We can't print the card. Nothing else really matters.</v>
+
+00:08:15.510 --> 00:08:31.190
+<v Mark Rosewater>Yeah, classic example of that was in Pharaohs the the the equipment for the gods. We wanted to make it equipment, but there's no way to make enchantment artifact like equipment just didn't fit legendary legendary gem equipment.</v>
+
+00:08:32.750 --> 00:08:36.900
+<v Matt Tabak>And then there's the the tax box. Yeah. And they both like everything.</v>
+
+00:08:37.630 --> 00:08:59.680
+<v Matt Tabak>Magic cards are only so big. Everything is kind of a fight for real estate, right? The some. Every once in a while, though, it's rarer than the other real estate fights, the name and the mana cost will fight, right? If the name is really long and there's a lot of mana symbols in the mana cost, they'll fight, right? That's kind of the easiest fight to settle, because names can usually just get shorter. That's simple.</v>
+
+00:08:59.850 --> 00:09:03.820
+<v Mark Rosewater>Unless you're under Underworld. Cook, cook and then then we have to.</v>
+
+00:09:03.990 --> 00:09:07.440
+<v Matt Tabak>Create a more whatever. I'm not Ethan Fleischer. I can't do it.</v>
+
+00:09:08.960 --> 00:09:30.090
+<v Matt Tabak>I think like of the like 25,000 cards plus in Magic history I think 1 and I can't remember which one it was but I remember like one card lost a man. A symbol to accommodate a name. Like it went from multiple colored mana symbols to fewer and more generic manner.</v>
+
+00:09:30.140 --> 00:09:37.000
+<v Mark Rosewater>Spirit of the Night in Mirage was originally Spirit of the Night Stalker and that didn't fit, so we had to shorten that. We've done some.</v>
+
+00:09:37.560 --> 00:09:41.950
+<v Matt Tabak>Like several cards have had their name shortened but I think like 1</v>
+
+00:09:42.570 --> 00:09:48.140
+<v Matt Tabak>and maybe it was Nicol Bolas planeswalker. Now that was something I can't remember off top my.</v>
+
+00:09:48.150 --> 00:09:50.250
+<v Mark Rosewater>Head OK, so so number one you gotta fit so tell.</v>
+
+00:09:50.260 --> 00:10:13.200
+<v Matt Tabak>Anyone. So like, yeah, so that happens. Timelines are often a thing of contention. And so we have standards as far as how large text can be because cards are game pieces that should be usable by humans, you know, with reasonable eyesight limitations. We don't want the text to be too tiny,</v>
+
+00:10:13.280 --> 00:10:41.770
+<v Matt Tabak>so we have standards as far as how text can be. There are some variations. We do make exceptions on occasion because rules text is, you know, pretty awesome. That's what makes the game go. Abilities are great. Cards without abilities are sometimes awesome high smaro, but not often. Creatures that with abilities do cool things. We like printing abilities. Abilities are cool. Too many abilities can be overwhelming and don't fit on cards.</v>
+
+00:10:41.820 --> 00:10:43.300
+<v Mark Rosewater>Also we translate the cards</v>
+
+00:10:43.370 --> 00:10:49.510
+<v Mark Rosewater>as well, so not only do we have to keep it short, but like German I know is long ends up being longer on average than than English.</v>
+
+00:10:49.520 --> 00:11:10.010
+<v Matt Tabak>Yeah, German. German tends to have more text. Some alphabets are unpredictable. We print in 11 languages, so we have to be accommodating globally. So rules text must fit on the card, and that applies to, of course, the type line also, and the name and the mana cost. Everything must fit.</v>
+
+00:11:11.680 --> 00:11:25.290
+<v Matt Tabak>We want to make the game as approachable as possible. Magic is complex or can be complex. We don't mind complexity. Complexity can often be a hook. It can be exciting. It can be</v>
+
+00:11:26.240 --> 00:11:41.400
+<v Matt Tabak>well, the game is not tic Tac toe. We want it to be intriguing and intellectually stimulating and all these other wonderful adjectives. We don't mind complexity. We don't want it to be complicated. We don't want it to be</v>
+
+00:11:42.340 --> 00:11:43.580
+<v Matt Tabak>daunting,</v>
+
+00:11:45.000 --> 00:12:15.240
+<v Matt Tabak>but we don't want people to get hung up on kind of the minutia. Like the rules are very, there are a lot of them, right? Magic is a big game with lots of interconnected pieces that interact in sometimes surprising ways. And it's big. It's been around forever. And we put out new cards constantly, thousands and thousands of cards, and they all work together, right? It's not like we put out Magic, you know, 2021. And yeah, it doesn't really work</v>
+
+00:12:15.310 --> 00:12:31.940
+<v Matt Tabak>with Magic 1994. It's not like the the Madden games or whatever where they look similar and they're kind of basically the same game. But it's I can't import my 1994 team to, you know, it all works together. So there's a big, big machine that</v>
+
+00:12:33.570 --> 00:12:46.940
+<v Matt Tabak>all the cards talk to each other, and there's a big system that makes that happen. So we want every player, when they look at their cards, to be able to read the card and kind of get a fundamental understanding of what's going on. And the way we do that</v>
+
+00:12:47.940 --> 00:12:52.550
+<v Matt Tabak>on the ground level is templating. We use the same words. At least we tried to.</v>
+
+00:12:53.330 --> 00:13:06.250
+<v Matt Tabak>We use the same words to describe the same effects. Magic has a handful of things that it does right On a basic level. There's damage. We move cards from here to there.</v>
+
+00:13:07.380 --> 00:13:08.320
+<v Mark Rosewater>Targeting.</v>
+
+00:13:08.520 --> 00:13:14.950
+<v Matt Tabak>They're targeting, there's tapping and untapping. There's like a handful of basic actions that Magic cards take,</v>
+
+00:13:16.840 --> 00:13:45.910
+<v Matt Tabak>and then there's like some more complex ones. And every once in a while we'll innovate something new, right? There's like bidding, and then there's, you know, wacky things like mutate. And it's all just kind of like a handful effects remixed for, you know, different things. And then we just kind of build on top of those building blocks. We're like the Hasbro version of the other building block</v>
+
+00:13:46.030 --> 00:13:58.420
+<v Matt Tabak>toy. Someone will fill that in with the right trademark. Didn't the Hasbro one the I can't think of the things. I don't have kids, so I don't have these references available.</v>
+
+00:13:58.850 --> 00:13:59.820
+<v Mark Rosewater>I forget as well</v>
+
+00:14:01.330 --> 00:14:21.540
+<v Mark Rosewater>via so also not only do we have to make it work on the cards, but remember there's digital as well like Arena and you know, Magic Arena and Magic Origin, not Origins. Magic Online exists and you need to be able to like the cars have to not only work in our system, but also computers have to make them work.</v>
+
+00:14:21.710 --> 00:14:31.100
+<v Matt Tabak>Yes, the the computers and robots that run Arena and Magic online. So, so Magic, the</v>
+
+00:14:31.330 --> 00:14:42.910
+<v Matt Tabak>magic templating and the magic rules are basically a language and a code that facilitates both human game play. That's of primary importance. We want, you know,</v>
+
+00:14:44.110 --> 00:14:45.550
+<v Matt Tabak>and we also makes</v>
+
+00:14:46.480 --> 00:15:16.400
+<v Matt Tabak>digital play possible. And really one of the advantages of templating is that as a player, you start recognizing the patterns of the words we use. And it when you start seeing like some of magic templating is a little bit long, right? You see an ability, but ability to start showing up and you start recognizing familiar phrases like triggered abilities all kind of fit the same pattern.</v>
+
+00:15:16.850 --> 00:15:37.080
+<v Matt Tabak>Like when an event happens effect or whenever an event happens affect. And you start kind of recognizing these patterns and it kind of builds a shorthand in your mind and you stop really needing to focus on every word</v>
+
+00:15:37.740 --> 00:15:50.190
+<v Matt Tabak>and you start recognizing phrases and it kind of builds and understanding. You sort of building a language where you start understanding cards on an intuitive level because we have used consistent templating,</v>
+
+00:15:51.500 --> 00:16:06.440
+<v Matt Tabak>have to set and from card to card, which is why when we deviate, we have to do so with a great deal of thought and care. Like if we stick a word in the middle of a sentence that changes the functionality of something. We have to be real intentional and real careful about how and when we do it,</v>
+
+00:16:08.220 --> 00:16:15.240
+<v Matt Tabak>because the more subtle we are about it, the more likely players are to miss it and for it to be misinterpreted. So you.</v>
+
+00:16:15.250 --> 00:16:27.150
+<v Mark Rosewater>Brought this up earlier, So let me let me let's try this as an example. Let's use win and whenever as an example of how they mean slightly different things. So let's so the audience can be aware of what does win mean versus what does whenever mean.</v>
+
+00:16:27.660 --> 00:16:36.830
+<v Matt Tabak>So when and whenever, from a rules point of view, they're the same, they're just there are two words, there are two of the three words that indicate a trigger ability and we just use them. What's the?</v>
+
+00:16:36.840 --> 00:16:37.250
+<v Mark Rosewater>3rd</v>
+
+00:16:38.380 --> 00:16:39.060
+<v Mark Rosewater>I'm sorry, what's?</v>
+
+00:16:39.070 --> 00:16:57.410
+<v Matt Tabak>The third. The third is at and they're just used in different contexts. At is used if we're talking about a part of the turn. So like at the beginning of your upkeep, do a thing when and whenever are used if the triggered ability triggers on</v>
+
+00:16:59.800 --> 00:17:27.260
+<v Matt Tabak>like something happening like when we use when if we anticipate that the ability will trigger only once and we use whenever if we anticipate that the ability will trigger more than once. So like whenever you draw a card, you gain one life, we anticipate you'll draw more than one card. You know, in most scenarios, you'll draw more than one card. Disability will trigger more than once. We do one ever. And it's just a nod to English.</v>
+
+00:17:28.430 --> 00:17:41.180
+<v Matt Tabak>It just sort of a subtle reminder that this ability will trigger more than once we use when, like when this creature enters the battlefield, this ability will trigger only one time. Now the creature may leave the battlefield and then come back.</v>
+
+00:17:42.330 --> 00:18:07.380
+<v Matt Tabak>Now the the we can get into the details, the nuances here. It's a new object. That ability is actually different than the ability it was the first time it was on the battlefield. The important thing is we in most situations that creature is only entering the battlefield one time. I mean, technically it definitely is only entering the battlefield one time, but for practical purposes, that ability is only triggered one time when the stretches the battlefield use rock guard. Oh, and then I gained life because the other ability.</v>
+
+00:18:08.670 --> 00:18:18.580
+<v Matt Tabak>So they're both from the rules point of view, the same. It's just a a kind of a a little subtle thing we do for an English. Is this ability in the trigger once or more than once?</v>
+
+00:18:18.770 --> 00:18:22.990
+<v Mark Rosewater>Yeah. I mean, one of the things that I know is something you guys always think about is</v>
+
+00:18:23.630 --> 00:18:45.800
+<v Mark Rosewater>we want the audience to both understand it and get excited by it. And so like, for example, sometimes, sometimes we have fun, you know, sometimes the, you know, the land still continues to burn. You know, like sometimes we'll use some templating that really captures flavor and does something a little off the beaten track, assuming it's a unique thing and not something that we're doing other places.</v>
+
+00:18:46.210 --> 00:18:53.660
+<v Matt Tabak>Yeah, flavor can be a great ally of ours. We definitely look for opportunities to lean on it. They are</v>
+
+00:18:53.730 --> 00:19:00.120
+<v Matt Tabak>not super common. I mean where's rules? Tax kind of has to be,</v>
+
+00:19:00.960 --> 00:19:09.610
+<v Matt Tabak>you know, it kind of has to stick to the system as closely as it can. Reminder text is a good opportunity to kind of inject a little,</v>
+
+00:19:10.300 --> 00:19:31.470
+<v Matt Tabak>um, flare if you were, if you will, like Obsidian. Fireheart was kind of an unusual situation where other reminder texts weren't performing well in testing. Like we'll often just test out different templates internally just to see how people react to it And well, especially tested on people outside</v>
+
+00:19:33.330 --> 00:20:03.500
+<v Matt Tabak>the studio and just to see like people who have not seen the cards a lot, do they on 1st read, do they understand it? Do they get it? Like what are their reactions to it? And so we just sort of like kind of threw a Hail Mary and just, I believe it was dull Logal, principal editor, fantastic editor who came up with that text and it just worked. Like people just got it. And it's one of the more famous kind of offbeat.</v>
+
+00:20:03.600 --> 00:20:17.090
+<v Matt Tabak>Reminder text talked about to this day. So, you know, we'll look for opportunities when it's appropriate to do those sort of offbeat reminder texts. They can be effective, though the opportunities to use them don't pop up that often.</v>
+
+00:20:17.140 --> 00:20:33.770
+<v Mark Rosewater>I want to stretch the reminder text doesn't have the same rules weight normal templating. There's a very exacting wording we have to use so it matches the rules. Reminder text doesn't sort of have that. It's not quite as technically exact, so we we are allowed to be a little</v>
+
+00:20:34.040 --> 00:20:43.270
+<v Mark Rosewater>more more English if you will get a little more common sense in the wording in reminder texts, more so that we can always be in normal, normal templating.</v>
+
+00:20:43.480 --> 00:21:03.890
+<v Matt Tabak>Yeah, technically speaking, reminder text has no rules at all. Like it doesn't carry any weight. It doesn't actually. I mean, from a strict rules point of view, there are no rules. Like it's not actual text, it doesn't do anything. It's strictly there, you know, as advertised to remind players what's going on. Now, there are some internal</v>
+
+00:21:03.990 --> 00:21:11.070
+<v Matt Tabak>guidelines for what we do in reminder text. Reminder text can be incomplete. It can be</v>
+
+00:21:12.630 --> 00:21:22.650
+<v Matt Tabak>vague. What it cannot do is lie like we we don't do unless we make mistakes, which happens. It can't be incorrect.</v>
+
+00:21:23.170 --> 00:21:26.120
+<v Mark Rosewater>It can leave things out though, right? It cannot tell you everything.</v>
+
+00:21:26.290 --> 00:21:30.320
+<v Matt Tabak>Yeah, it can be incomplete and it can't miss.</v>
+
+00:21:32.530 --> 00:22:02.490
+<v Matt Tabak>Yeah, hello. Take to misrepresent what kind of ability it is. For example, if it's reminder text of a triggered ability, it has to look like a triggered ability. Like it if it is a keyword that is a triggered ability, it will say whenever or when as appropriate. You know it'll it'll take the form of a triggered ability. It may not be the exact rules tax it would be if it were rules text, but it won't not look like a triggered ability if it's a reminder</v>
+
+00:22:02.630 --> 00:22:04.320
+<v Matt Tabak>of a trigger ability, for example.</v>
+
+00:22:04.370 --> 00:22:27.100
+<v Mark Rosewater>So one of the tricks we use all the time are we use a lot is we're trying to do something. If we make a keyword out of it, that gives us the flexibility of defining it in rules text on the card and reminder text on the card. And then technically we can do it, you know, elsewhere. So sometimes when we have hard things to template, we make use of</v>
+
+00:22:27.980 --> 00:22:35.350
+<v Mark Rosewater>keyword technology to allow us to, you know, youth reminder text to explain a little easier than the technical thing we normally would have to do.</v>
+
+00:22:35.570 --> 00:22:58.330
+<v Matt Tabak>Yeah, keywords are great for a couple reasons. One, it lets us inject a little flavor, whereas maybe we couldn't before because it lets us put a flavorful stamp on maybe an ability or maybe a collection of abilities, right? Like some keywords are actually two or more abilities behind the scenes. And yeah, it it can be a space saving measure</v>
+
+00:22:58.410 --> 00:22:59.770
+<v Matt Tabak>because it lets us kind of</v>
+
+00:23:01.340 --> 00:23:31.280
+<v Matt Tabak>approximate what the rules tax would be in reminder text. Keywords can also sometimes be a space lengthening measure because whereas normally we we could just put the rules tax, now we have to put the rules tax to basically in reminder tax plus put the keyword there. So oftentimes keywords actually make cards longer than they would be if they weren't keywords. So a lot of people will sometimes suggest why don't we just make this a keyword to make things shorter, when in reality they actually just make</v>
+
+00:23:31.350 --> 00:23:44.630
+<v Matt Tabak>runs longer. But sometimes a price we're happy to pay because the card ends up a little more flavorful and a little more cool with the keyword. But people sometimes don't understand that they actually just make their cards longer by adding a keyword.</v>
+
+00:23:44.680 --> 00:24:02.290
+<v Mark Rosewater>Right, but there's also a big difference between one thing. A reminder text is once the player understands it, they stop tending to reference the reminder text. So the practical language gets shorter, even if they're actually more words on the card. It it feels shorter, even though might actually be longer.</v>
+
+00:24:02.550 --> 00:24:20.140
+<v Matt Tabak>Yeah. And sometimes, because especially nowadays when we're often producing multiple versions of a card, they'll be, you know, your basic version of a card that appears in draft boosters, but they'll also be like collector versions and other special versions. Sometimes we will chop reminder text off of those more</v>
+
+00:24:21.370 --> 00:24:40.500
+<v Matt Tabak>awesome versions of the card. So sometimes having reminder text gives us a tool to, you know, omit it from other versions of the card. So it makes us, you know, it lets us print some versions of the card that, you know, without as much text on it for, you know, people that don't need that reminder text.</v>
+
+00:24:40.730 --> 00:24:51.100
+<v Mark Rosewater>OK, so something because I can see my desk here. We know too much time left. One big topic I do want to talk about before we end is talking about the order of abilities. How do we decide</v>
+
+00:24:51.360 --> 00:24:56.670
+<v Mark Rosewater>in what order things happen? What order keywords happen? What order abilities that like? How do we decide the order of things?</v>
+
+00:24:57.040 --> 00:25:16.060
+<v Matt Tabak>So keywords, basically, we kind of have a set order. It's roughly speaking the order in which we think the abilities will be relevant, with some exceptions. Haste is kind of always first, because it's generally useful immediately, and then never again.</v>
+
+00:25:16.070 --> 00:25:17.780
+<v Mark Rosewater>There's one that comes before hate though, isn't there?</v>
+
+00:25:18.910 --> 00:25:20.220
+<v Matt Tabak>Well, there's</v>
+
+00:25:20.960 --> 00:25:22.130
+<v Matt Tabak>there are some exceptions.</v>
+
+00:25:22.140 --> 00:25:24.920
+<v Mark Rosewater>But I mean, flash is always the absolute first one right? Cause it's in.</v>
+
+00:25:24.930 --> 00:25:52.250
+<v Matt Tabak>Your hand, right? So and then some keyword abilities go on different lines. So basically they're kind of separated by paragraph by when they are relevant. So keywords that apply as a spell is cast go on their own line. So like Flash and there are a couple of exceptions to this. So everything I'm about to say is kind of the general case. You will find exceptions to this</v>
+
+00:25:52.360 --> 00:26:08.610
+<v Matt Tabak>and we can get into semicolons, but I don't think we have that kind of time. So flash things that apply as the spell is cast. So flash can't be countered like.</v>
+
+00:26:09.940 --> 00:26:12.240
+<v Matt Tabak>Well, I'm just trying to think of like.</v>
+
+00:26:14.010 --> 00:26:16.380
+<v Mark Rosewater>Can't, can't, can't be countered additional additional.</v>
+
+00:26:16.390 --> 00:26:33.580
+<v Matt Tabak>Costs, yeah, alternative costs, things like that kind of appear on their first line kind of by themselves. And then like battlefield relevant keywords for creatures or other permanents. Haste appears first because it's generally.</v>
+
+00:26:35.470 --> 00:26:36.600
+<v Mark Rosewater>You use it right away.</v>
+
+00:26:36.810 --> 00:26:40.320
+<v Matt Tabak>Yeah, I'm sorry. Casts appears. Sorry, I'm</v>
+
+00:26:41.560 --> 00:27:04.110
+<v Matt Tabak>speaking out of turn here. Flying usually appears first because kind of just by tradition, flying is just sort of the most intuitive kind of keyword we have. Everybody kind of understands it. You don't really like it. Used to. Flying used to have a reminder text, at least on Commons and uncommons kind of</v>
+
+00:27:05.940 --> 00:27:12.070
+<v Matt Tabak>explaining about, you know, not being able or can't, you know, can't be blocked except like creatures have flying or reach. And</v>
+
+00:27:14.040 --> 00:27:44.560
+<v Matt Tabak>we've sort of moved away from reminder checks on flying because people just kind of get it. Like even people that you just taught magic to people just kind of intuitively understand what flying means. Haste, apologies for misspeaking before haste appears last in the list of keywords before haste is, you know, useful on the first turn and then you just kind of forget about it. So haste always appears at the end of the list of keywords. And then as far as the other battlefield relevant keywords, your village, your vigilance, your trample, your reach,</v>
+
+00:27:44.630 --> 00:28:15.220
+<v Matt Tabak>etcetera, they're kind of roughly ordered in how we think they'll be relevant. So defensive abilities are probably first, because we think you'll be blocking before you'll be attacking with most creatures, things that are relevant as you're attacking, like vigilance would come before trample because you attack, you know, you, you don't tap to attack before you assign combat damage. So we sort of roughly work out. There's</v>
+
+00:28:15.360 --> 00:28:18.930
+<v Matt Tabak>kind of basically just look at old Magic cards that kind of get the pattern.</v>
+
+00:28:20.180 --> 00:28:32.240
+<v Matt Tabak>When we have a new keyword ability, we just sort of think about, you know, where it is normally. Now new keyword abilities come with reminder text, and basically if a keyword has reminder text, it gets its own paragraph. So we just sort of work kind of</v>
+
+00:28:33.130 --> 00:28:48.040
+<v Matt Tabak>think about the logical flow if we're talking about the order of abilities on with other abilities, not keywords, it's just sort of thinking about the kind of the order we think they'll be relevant in. So like enters the battlefield, abilities will come before dies abilities,</v>
+
+00:28:48.800 --> 00:28:49.570
+<v Matt Tabak>um,</v>
+
+00:28:50.370 --> 00:29:20.450
+<v Matt Tabak>they'll be like every once in a while there'll be some exceptions like a disability will appear before a say an ability that lets you cast it from your graveyard on some zombie cards or things like that. So we just want to basically make it as easy as possible for the reader. Put everything in kind of a logical order, make everything as clear as possible. We sort of operate under the assumption that, you know, players read their cards in order. That's not always true. They don't always read everything. We all</v>
+
+00:29:20.520 --> 00:29:23.720
+<v Matt Tabak>kind of operate the same way. We're players too.</v>
+
+00:29:25.630 --> 00:29:42.700
+<v Matt Tabak>So that's basically it that there are, you know, there are some rules, some of it, some of it are judgment calls and design, you know, gives us a never ending buffet of odd abilities to kind of think about and argue about and and talk about. So templating meetings are never a bore.</v>
+
+00:29:42.830 --> 00:29:55.100
+<v Mark Rosewater>Right. So just so people are aware, part of the process is usually during set design, although vision design will sometimes get like really rough versions of things. So we can understand where we're where we're heading, but during set</v>
+
+00:29:55.230 --> 00:30:19.820
+<v Mark Rosewater>design, there are meetings that are called templating meetings where the lead set designer and the editor of the of the set, we'll get together and talk through like what, what are the a the new mechanics doing? And then just individual cards, you know, where, where are their problem child? Where are you doing something Magic hasn't done before? And where are you doing something that there is template. They sometimes you, you want to do something new and the editor go, well, we have words for that. And those words are this.</v>
+
+00:30:20.640 --> 00:30:21.130
+<v Matt Tabak>Right.</v>
+
+00:30:22.700 --> 00:30:23.490
+<v Matt Tabak>You know,</v>
+
+00:30:24.430 --> 00:30:33.510
+<v Matt Tabak>as I said before, Magic has a handful of things it does. And every once in a while something brand new will come out of the blue and we'll just have to talk about like,</v>
+
+00:30:34.420 --> 00:31:04.470
+<v Matt Tabak>is there something truly new? Does this remind us of something? How did we handle it before? What have we learned since then? Like we do a lot of we pay a lot of attention to what players talk about, what some of us are plugged into social media. We pay a lot of attention to the kind of rules questions that people ask. We pay attention to how people react to things like release notes and previews. And, you know, how do people</v>
+
+00:31:04.590 --> 00:31:22.400
+<v Matt Tabak>react to new abilities and how things are worded? And sometimes there are complex things and there are reactions we don't anticipate and we just, we constantly try to iterate and improve and, you know, better anticipate how the public will react. And</v>
+
+00:31:23.090 --> 00:31:45.360
+<v Matt Tabak>there it's in some ways kind of an impossible task, right? The, the public is a incredibly wide swath of amazing people. The, the breadth of people that play magic would astound you, right? The you can't anticipate every reaction but you.</v>
+
+00:31:45.370 --> 00:31:53.280
+<v Mark Rosewater>Can one of the things that I know comes up, we have to wrap up soon here, but one of the things that comes up all the time is the more enfranchised players</v>
+
+00:31:53.350 --> 00:32:16.750
+<v Mark Rosewater>honestly, like continually shrink language and add more keywords because to them, they understand it. And so, hey, why isn't this a keyword? Why you do this enough? Make it a keyword. And then one of the tensions is we need the guy that's, you know, the person that's never played before who picks up their very first card to be able to understand it. And if there's too much vocabulary, it just becomes a wall they can't get past.</v>
+
+00:32:17.020 --> 00:32:24.090
+<v Matt Tabak>Right. Should flying just be a little like wing icon on the pipeline?</v>
+
+00:32:24.320 --> 00:32:53.830
+<v Matt Tabak>Like there are good arguments that it should be, there are good arguments that it shouldn't be. We could talk about this forever, You know, should magic like develop a, a complex system of iconography in year 27? I don't know, maybe, maybe not. I, you know, these are conversations that take, you know, they're just go on forever and ever and ever. And I've been like, there are a lot of text improvements that we've made. There are text improvements we will continue to make that we are far from done</v>
+
+00:32:55.250 --> 00:33:17.260
+<v Matt Tabak>magic. There are a lot of words. Word count is in some ways the enemy. Like words are great. We love words, words communicate, but we don't. We definitely want people to love playing and not, you know, reading is great and fundamental and all those things we were taught in school. We want people to be excited by the words that they read on the card and not kind of scared by them so.</v>
+
+00:33:17.630 --> 00:33:21.420
+<v Mark Rosewater>So anyway, here's my wrap up and then you get your two cents. OK?</v>
+
+00:33:22.950 --> 00:33:35.570
+<v Mark Rosewater>Essentially, Magic uses its own language. There's a whole team of people whose job it is to understand that language, adapt the language, and invent new language when new things happen. And that templating is,</v>
+
+00:33:36.780 --> 00:34:07.310
+<v Mark Rosewater>I talk about design and I every every week you guys come and I talk about design templating. There could be a templating. I don't know if anyone wants a templating podcast, but there's just as much material and templating. The, the, the amount of decisions that have been made over the years. It's a very wide, deep, complex thing. And there's a dedicated team that has to constantly be working on that. And it's an ever evolving thing. It is not, it is not like, oh, we're done. We've templated everything. It is a forever changing thing. And it's a whole skill set that there's a whole team dedicated to making it happen.</v>
+
+00:34:07.410 --> 00:34:15.260
+<v Mark Rosewater>And today's podcast is trying to like, just dip the toe into, hey, there's this major thing that matters. That is one of the many things that we have to care about when making the game.</v>
+
+00:34:16.400 --> 00:34:20.370
+<v Matt Tabak>Well, now I'm just thinking that every part of the card could have their own podcast.</v>
+
+00:34:21.010 --> 00:34:24.510
+<v Matt Tabak>It's like, hey everybody, welcome to the Power and Toughness podcast.</v>
+
+00:34:25.150 --> 00:34:30.580
+<v Matt Tabak>This is Gavin Verhey, and today we're talking about the slash.</v>
+
+00:34:31.870 --> 00:34:33.790
+<v Mark Rosewater>It's 2/1 day here on it. It's.</v>
+
+00:34:33.840 --> 00:34:41.030
+<v Matt Tabak>It's like weak. It's week 17 of my 22 week series on 4/3. Yeah.</v>
+
+00:34:41.260 --> 00:35:02.150
+<v Mark Rosewater>Let's talk about 0 toughness today. So anyway, I part of my goal of today's podcast is just to get the idea that this is a very like there's a lot that goes into making a Magic card. Magic cards are a very complex thing and that this the language, the, the, the language of what the card says is its own specialty. And like I said, the reason I brought somebody on,</v>
+
+00:35:02.260 --> 00:35:18.980
+<v Mark Rosewater>I've been making Magic cards for over 25 years and I'm horrible at templating. I mean, I understand it better, the average person, obviously, but I am not a good template. And I've been doing this forever because it's a very, it's a skill and it requires a lot of knowledge and it's forever changing. So I bring an expert to talk.</v>
+
+00:35:19.230 --> 00:35:27.920
+<v Matt Tabak>Well, it makes feel better Mark. I've been templating for about ohh dear like 13 years now and I'm really bad at art.</v>
+
+00:35:30.610 --> 00:35:31.920
+<v Mark Rosewater>So anyway.</v>
+
+00:35:32.210 --> 00:35:33.280
+<v Matt Tabak>And the cycle.</v>
+
+00:35:33.290 --> 00:35:38.810
+<v Mark Rosewater>Continues so any final thoughts here because I can see my desk so I'm I'm I'm just rides closed over.</v>
+
+00:35:39.010 --> 00:35:40.640
+<v Matt Tabak>Ohh we still doing the driving gimmick?</v>
+
+00:35:41.760 --> 00:35:43.020
+<v Mark Rosewater>Gimmick we're driving to.</v>
+
+00:35:43.030 --> 00:35:45.340
+<v Matt Tabak>Work great. Fantastic.</v>
+
+00:35:45.350 --> 00:35:47.410
+<v Mark Rosewater>Any final thoughts on templating final and final?</v>
+
+00:35:47.420 --> 00:36:00.000
+<v Matt Tabak>Thoughts. Quite a drive, no thanks for having me on. Always a pleasure to come and talk about kind of how the inner workings, how the sausage gets made, the room where it happens, all that good stuff.</v>
+
+00:36:00.600 --> 00:36:26.570
+<v Matt Tabak>I'm happy to chat about how we do what we do. Always a pleasure and hopefully your listeners got some insight out of it. I'll be happy to come back for the sequel or if you want to talk about any topics in the future. I don't know what kind of ideas you have, if you have any, until</v>
+
+00:36:26.700 --> 00:36:28.010
+<v Matt Tabak>puts or.</v>
+
+00:36:28.020 --> 00:36:38.570
+<v Mark Rosewater>Yes Matt. Matt was my editor for Infinity, which if you think templating is hard in a normal set, ohh, imagine the crazy things I throw at him in Infinity. So.</v>
+
+00:36:38.940 --> 00:36:41.130
+<v Matt Tabak>Ohh Infinity. Is that a thing we can talk about?</v>
+
+00:36:41.380 --> 00:36:48.810
+<v Mark Rosewater>They know it exists. They don't know what's in it yet. But maybe I'll have you come back and we'll talk about trying to edit Magic cards when I ask you to do.</v>
+
+00:36:49.130 --> 00:36:57.870
+<v Matt Tabak>Some templating in that sense, so stay tuned. Cats and kittens and beings of all kinds.</v>
+
+00:36:57.990 --> 00:37:01.200
+<v Matt Tabak>Because we have some fun. Yeah, in store.</v>
+
+00:37:01.250 --> 00:37:09.740
+<v Mark Rosewater>So anyway, guys, I can see my desk. So we all know that means means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. Thanks for joining us, Matt.</v>
+
+00:37:10.790 --> 00:37:13.340
+<v Matt Tabak>Thank you, Mark. Thanks everybody. We'll see you next.</v>
+
+00:37:13.350 --> 00:37:15.420
+<v Mark Rosewater>Time. Yep, see you next time. Bye bye.</v>

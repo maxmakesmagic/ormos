@@ -299,13 +299,11 @@ Until then, may you enjoy looking back at the last year of whatever you've been 
 
 ##### #665: Lessons Learned – Unstable
 
-##### #665: Lessons Learned – Unstable
-
 37:28
 
 This is another in my series "Lessons Learned" where I examine the lessons I've learned from sets I led or co-led. Today, I talk about the third *Un*\- set, *Unstable*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork665_lessonslearnedunstable_Hw9U2oOl.mp3)
+[Listen and read the transcript](/podcasts/14ab79b1c392105b287d9560da079b60968a5673e02cf3a76e381c8c6535cf65) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork665_lessonslearnedunstable_Hw9U2oOl.mp3)
 
   
 
@@ -313,14 +311,12 @@ This is another in my series "Lessons Learned" where I examine the lessons I've 
 
 ##### #666: Demons
 
-##### #666: Demons
-
 29:46
 
 This podcast is about the history of the Demon creature type.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3)
+[Listen and read the transcript](/podcasts/0dce1ba2facaff37632ca106a39976934bb6f4df794183648e84eddc3a6b5c62) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork666_demons_jY38UuwE.mp3)
 
-*   [**Episode 664**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3) Milling
-*   [**Episode 663**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork663_modernhorizonscardspart4_H1YuTt78.mp3) *Modern Horizons* Cards, Part 4
-*   [**Episode 662**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork662_modernhorizonscardspart3_kJd0wU13.mp3) *Modern Horizons* Cards, Part 3
+*   [**Episode 664**](/podcasts/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e) Milling · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3)
+*   [**Episode 663**](/podcasts/f8414ac5b8cf66722a647f60d2771c729389db359ebb0b1113e45e5fefec6a89) *Modern Horizons* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork663_modernhorizonscardspart4_H1YuTt78.mp3)
+*   [**Episode 662**](/podcasts/0d257b0c95f53cc5ec8dfb14c83df2defdeb60bf0c6a778ae9aee571df81b55c) *Modern Horizons* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork662_modernhorizonscardspart3_kJd0wU13.mp3)

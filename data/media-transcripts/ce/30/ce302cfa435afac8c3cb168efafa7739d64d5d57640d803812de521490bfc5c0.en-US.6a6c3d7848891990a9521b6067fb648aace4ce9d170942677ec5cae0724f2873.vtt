@@ -1,0 +1,412 @@
+WEBVTT
+
+00:00:00.830 --> 00:00:22.560
+<v Mark Rosewater>I'm not pulling any driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been using my time at home to interview people. And today I have Corey Bowen with us to talk about Midnight Hunt commander decks. So we're going to dive in deep into making commanders. So, hey, Corey.</v>
+
+00:00:23.440 --> 00:00:24.770
+<v Corey Bowen>Hey, Mark, how's it going?</v>
+
+00:00:24.960 --> 00:00:30.110
+<v Mark Rosewater>OK. So I first want to give a little overview and then we'll dive into midnight specifically. So</v>
+
+00:00:30.980 --> 00:00:35.300
+<v Mark Rosewater>one of your jobs really is doing a lot of the commander designs correct?</v>
+
+00:00:36.280 --> 00:00:43.070
+<v Corey Bowen>Yeah, I let a lot of commander sets in my time here, and I've done a lot of car design specifically for Commander.</v>
+
+00:00:43.710 --> 00:00:51.300
+<v Mark Rosewater>So I mean you, you are on other teams and such, but one of the probably your primary job is you. Do you lead a lot of commander sets?</v>
+
+00:00:51.770 --> 00:01:02.780
+<v Corey Bowen>Yeah, I would say that's my primary job and yeah, you are right on on different standards and main sets all the time helping out. But my primary job and my responsibilities all stem from leading commander sets.</v>
+
+00:01:02.950 --> 00:01:13.620
+<v Mark Rosewater>OK. So in particular today we're talk about Midnight Hunt, but I'm hoping today not only to talk about Midnight Hunt, but kind of explain it in general making commander decks. That's something we haven't talked a lot about</v>
+
+00:01:13.690 --> 00:01:27.190
+<v Mark Rosewater>on this on this podcast. OK, so you have Midnight Haunting, you have a set. We're talk about midnight. We'll use Midnight Hunt as the example here, but OK, we're going to make Commander X for a new set. What's the first thing you do like with Midnight Hot? What did you have to do?</v>
+
+00:01:27.820 --> 00:01:57.950
+<v Corey Bowen>Yeah. So for Midnight Hunts, first thing we do is we try to think about what kind of deck themes would be cool. And for these commander decks that were doing that are kind of attached to main sets, we like to think about the world, what are like some cool top lines of the world, what is popular with players and commander of that world. So from there, we were thinking about industrywide. We knew we were going to do 2 Innistrad sets. It's Midnight Hunt and</v>
+
+00:01:58.270 --> 00:02:02.020
+<v Corey Bowen>Crimson Vow, and so we knew there would be 4 decks.</v>
+
+00:02:02.850 --> 00:02:33.460
+<v Corey Bowen>So for Midnight Hunts we were thinking about, I think the idea came out very early with Chris Mooney and Vision that we could start doing decks that reflect a bit of the Tribes of Amstrad. And so for Midnight Hunts, we kind of really zeroed in on a blue black zombies deck and a green white deck that kind of had, it's not a strictly human tribal deck, but the green white deck does have some human tribal elements. It definitely reflects the human</v>
+
+00:02:33.660 --> 00:03:04.100
+<v Corey Bowen>mechanics from the main set because that's another thing we do think about is what is new in the main set, What is the mechanics in the main set and how can we reflect that in a command or capacity. So the blue black zombies deck, it is making a lot of classic zombie plays, but it's also using the decayed mechanic from the main set, which is new decade is mechanic that comes on to 2 zombie tokens. And it means that the tokens can't block and when they attack</v>
+
+00:03:04.170 --> 00:03:27.590
+<v Corey Bowen>to sacrifice them at the end of combat. And so it was a new way that the main set was doing to just allow themselves to make hordes and hordes of zombies without it being as as intimidating, I guess, and and more for sacrifice spotter. And so we wanted to make a commander that generated decay tokens and used those to their advantage. So.</v>
+
+00:03:28.140 --> 00:03:33.970
+<v Mark Rosewater>Before we get into the Dax, I just there's an elephant in the room. I want to talk with Elephant real quick and then we'll get into the decks.</v>
+
+00:03:34.180 --> 00:03:44.880
+<v Mark Rosewater>So Midnight Hunt is the werewolves at wait, where's where's the werewolf deck? Let's talk a little bit about why there's no werewolf deck and then we'll get into the next week that you did make.</v>
+
+00:03:46.380 --> 00:03:51.200
+<v Mark Rosewater>So what? Why? Why is there no how? How is it a werewolf theme set and there's no werewolf tag?</v>
+
+00:03:51.890 --> 00:04:22.290
+<v Corey Bowen>Yeah, I also asked this question. Many of us, you know, we went in saying, hey, should we do werewolves? So the big, big limiter for werewolves is that they are all double sided cards, they're all DCS transforming DFCS. And we have never been able to put a DFC in a commander preconstructed product for a variety of reasons. Some of it is it's just a logistical production challenge for us. Some of it is, you know, these decks don't come with sleeves,</v>
+
+00:04:22.360 --> 00:04:51.800
+<v Corey Bowen>you don't assume you have sleeves, and so it would take up token space by putting the checklist cards and the tokens. But overall, it's just been a big block. We've just never been able to do the DFCS, let alone having a deck completely full of DFCS. Even if we were able to get over the production logistical challenges, we probably wouldn't be able to fit the raw number of checklist cards in the packaging itself. So for those reasons, it's just too many challenges.</v>
+
+00:04:52.380 --> 00:05:06.390
+<v Corey Bowen>What do a werewolf preconstructed deck? But the commander designers all came together and we worked together with the main set to make sure that we came up with a good werewolf commander in the main set, which we believe we have accomplished with Tovar.</v>
+
+00:05:07.020 --> 00:05:15.180
+<v Mark Rosewater>Right. One of the things for the audience to understand that is it's very frustrating. I know from outside the walls when you're like, this seems like the obvious thing to do. Like</v>
+
+00:05:15.980 --> 00:05:46.010
+<v Mark Rosewater>it's very easy for the outside person to not care about logistics, but it's very hard for us to not care about logistics. And when you make a product, one of the things that happens is what's called a product architect. And they will lay out parameters like you have a budget and you have certain things you like, there's certain things that you have access to. You have so many new pieces of art, like there's certain parameters that you have access to and you, the person like, like you have to meet the parameters. I, I know</v>
+
+00:05:46.090 --> 00:06:15.660
+<v Mark Rosewater>the audience just like once we should do whatever we want to do, but that's not true sometimes. And we, we did, we did want to make like everybody wanted to make a werewolf. It's not like no one wanted to make a werewolf deck. It's just on many different vectors, both on a printing thing and you're right on the checklist. They, it just, there are so many things that it wasn't something we're capable of doing. It wasn't because we didn't want to. It wasn't because we didn't think it'd be cool idea. It wasn't because we didn't know people would ask where's the wolf back? It just logistically didn't work. And that, that's why, that's why there's no werewolf deck,</v>
+
+00:06:16.760 --> 00:06:24.810
+<v Mark Rosewater>OK, but there is there is a zombie deck and there is a, we'll call it a human deck. You're correct. It's not so human tribally, but.</v>
+
+00:06:25.120 --> 00:06:46.490
+<v Corey Bowen>Right, it's not so you've been tribally, but in the main set humans and green white in general are using this new mechanic called Coven on cards with Coven have a trigger or a condition that turns on when you have three or more creatures with different powers. So if I have a 13A23</v>
+
+00:06:46.560 --> 00:07:16.640
+<v Corey Bowen>23 three, that is 3 different powers I've activated my coven. So the coven deck kind of takes advantage of this. We thought it would, you know, this is not something that commander decks have ever had to think about, players have ever think about. And so we took this very limited centric mechanic and tried to scale it up a little bit with commander with some of the new cards. So the deck has a bunch of plus 1 + 1 counter synergies because that's a very</v>
+
+00:07:16.820 --> 00:07:44.100
+<v Corey Bowen>fun way to manipulate your powers. So you can get those three or more powers. And we have a few new cards that instead of turning on at a threshold of three or more powers, they're going to scale upwards or however many different powers you can achieve during the game. Which I think is kind of a great way to example of taking a limited mechanic and scaling it towards the slower gains or the higher dreams that Commander has to offer.</v>
+
+00:07:44.350 --> 00:07:46.860
+<v Mark Rosewater>Yeah, one of the things that I think is really important</v>
+
+00:07:46.940 --> 00:07:56.990
+<v Mark Rosewater>for the audience to get is we make a lot of commander cards, right. Obviously there's lots and lots of commanders are super popular format. But one of the challenges is,</v>
+
+00:07:57.640 --> 00:08:22.770
+<v Mark Rosewater>yeah, we can make the same thing we made, like we can make a card that plays into the same theme that we've done, you know, many times before. But really what we're wanting to do as much as we can is how can I make something that makes a commander deck no one's ever made before, right? Like, there is a lot of importance of trying to lean into the newness because we're trying to sort of expose you to like, well, commanders fun. But here's what this offers commander that others might not offer Commander.</v>
+
+00:08:23.300 --> 00:08:27.710
+<v Corey Bowen>Commander is all about expressing your identity and in a lot of sense</v>
+
+00:08:27.830 --> 00:08:50.110
+<v Corey Bowen>you're unique identity. And it's interesting that you know that we are, you know, trying to do all of these new themes, different takes on stuff because we've done blue black zombies, at least black zombies has been a theme that's been very popular in the past. So why do blue black zombies again if it's an archetype that already exists with many popular commanders like Grim, Grim or Greece and Darrell?</v>
+
+00:08:51.560 --> 00:09:21.780
+<v Corey Bowen>So I think that the black zombie deck is kind of achieving 2 things on one end. We have to move back zombies before, but it's kind of been a while and a lot of people have started to play Magic since the last in Astride. Magic is a very fast growing game and there's a lot of new players. I think it's also really valuable to take something that is kind of very endemic to the DNA of Magic and the DNA of Innistrad and bring it back and say, hey, for all those who never got to experience those classic zombie decks of the past,</v>
+
+00:09:21.900 --> 00:09:52.070
+<v Corey Bowen>here's a precon that you can pick up and kind of fall in love with blueback zombies the same way all of these other veteran players did a bunch of years ago. On on the other side of that, this deck is trying to play up a little bit more in the blue black sacrifice angle. So zombies are very classically about recursion or about creating forwards of zombies. And this deck does play in those angles, but is also at the same time trying to offer a little bit</v>
+
+00:09:52.160 --> 00:10:10.580
+<v Corey Bowen>different of a play style with playing up sacrificing. So it it is a return to something that is beloved. But as you're saying, it is also subtly trying to offer a differing game experience so we can have people be able to express what they want to with their fullbacks zombie deck.</v>
+
+00:10:10.620 --> 00:10:22.100
+<v Mark Rosewater>Yeah, something funny just tapping into my holidays real quick. I remember taking a class on pitching, like when you have to go sell an idea, you know, there's there's a lot of things they teach you about</v>
+
+00:10:22.170 --> 00:10:52.130
+<v Mark Rosewater>how do you, how do you pick something go well? And one of the the truisms of pitching is old, but new, right, right. Here's the thing that, you know, that's comfortable and acceptable, but here's the new twist that makes it different, right? And that I feel like a lot of this is like, well, hey, zombies, here's blue black zombie. Here's something that you've seen before. But oh, here's our new twist. Here's here's why this is not just the same thing you've seen before. And it reminds me a lot of sort of that of like magic has this nice thing of you want some</v>
+
+00:10:52.200 --> 00:11:01.300
+<v Mark Rosewater>unfamiliarity, you want some amount of, ohh, that's something I I can connect to. But you also want some about of I've not seen this before. And how do we, how do we put that in?</v>
+
+00:11:03.690 --> 00:11:33.610
+<v Corey Bowen>So yeah, old but new magic does this a lot and Midnight hunt commander does a lot, something I like to do, especially when we have these two decks, you know, like I said, the blue black zombies deck, it feels very classically old, has a bit of a new twist. But the green light coven deck, you know, there really isn't a strategy that cares about manners or sorry that cares about covin. There's plenty of strategies to care about counters and there really isn't a green white option for humans either. So that</v>
+
+00:11:33.690 --> 00:11:55.300
+<v Corey Bowen>think is more approaching new than it is approaching old. And that's kind of on purpose that between these two decks, one of them kind of leans more classical and the other one kind of leans more of like a newer, innovative space. Magic is a huge audience. There's a lot of veteran players and there's a lot of newer players, and I like making</v>
+
+00:11:56.050 --> 00:12:04.780
+<v Corey Bowen>thought that kind of dichotomy between decks or the differences between decks for their audiences, so different people have something to latch on to among different acts.</v>
+
+00:12:04.850 --> 00:12:10.680
+<v Mark Rosewater>So in general, when you have two decks, you try to make one more hitting an old theme and one more hitting a new theme.</v>
+
+00:12:11.030 --> 00:12:16.760
+<v Corey Bowen>Yeah, that's something I try to do is to make sure that they're hitting like that's.</v>
+
+00:12:18.660 --> 00:12:36.220
+<v Corey Bowen>Yeah, I would say that's certainly true. It's not gonna be true all the time, obviously, but it's something I think about a lot when I'm doing 2 decks. And even when I'm doing four or five decks, you know, I want some portion of them to be clearly new and some portion of them to be clearly classical in some way sense.</v>
+
+00:12:36.780 --> 00:12:44.070
+<v Mark Rosewater>Right. I mean, I, I do think for example, it's interesting you bring up that like different sets sort of prompt different numbers of decks.</v>
+
+00:12:45.590 --> 00:12:55.200
+<v Mark Rosewater>And like usually when you have 5, it's like there's a fat, usually it's a faction thing, right? Usually the set has built into it some sort of divisible by five thing that's built into what the set is.</v>
+
+00:12:56.030 --> 00:13:09.980
+<v Corey Bowen>Yeah, in the past few years it's been I Coria, which in have factions, but I have strong three color identities. So it made sense to make 5 three color decks. And then Stricks Haven, which was very heavily factionalized, definitely called for five decks.</v>
+
+00:13:11.100 --> 00:13:11.770
+<v Mark Rosewater>Now do you,</v>
+
+00:13:13.080 --> 00:13:36.440
+<v Mark Rosewater>do you, do you and wish you as as the commander sorta designer? Do you like something where it's kind of inherent what you have to do, like Stricks haven, like clearly you're just going to do the fight schools right That that's pretty obvious what you're going to do. Or do you like it was kind of open-ended like, Ooh, what what am I doing? It doesn't like which do you enjoy more? That sort of tells you kind of what you want or like. It's open-ended and do whatever you want to do.</v>
+
+00:13:36.670 --> 00:13:42.880
+<v Corey Bowen>Yeah, I I think both are fun. I think I like it when it</v>
+
+00:13:42.960 --> 00:14:00.160
+<v Corey Bowen>is factionalized. I think I like it when I know what color pairs and I know kind of what the aesthetic is gonna be. You know, with the strokes Haven colleges, I knew the colleges they have all the colleges have these all these amazing attributes and</v>
+
+00:14:00.830 --> 00:14:31.080
+<v Corey Bowen>qualities and like these quirks and personalities. And within each college there's still was room to kind of think about it and move around. You know, I could we could be making the lore hold deck and we could make a spirits deck. We're graveyard deck or what we went with was an artifact recursion deck. And I think I like that a lot when there was a faction, but I had a ton, a ton of depth to it. I Coria was was a little harder. It was factionalized, but not really factionalized. It was a bunch of three color stuff, but we really</v>
+
+00:14:31.150 --> 00:14:45.190
+<v Corey Bowen>have to figure out what we wanted from that. Nichoria have had a lot of themes that were a little bit harder to work around and Commander within Estrada, it's been pretty fun because it's felt like doing something based off of</v>
+
+00:14:45.990 --> 00:15:14.840
+<v Corey Bowen>this is humans and zombies felt like a really solid starting point. I guess I'll say I love a really strong starting point with a lot of depth because within the depth we can kind of pick and choose what directions we want to go. Sometimes when we're sitting there trying to make some stuff up out of nowhere, it's a little bit more challenging, but that could just be fun too. Like I think the ads and keywords deck and Acoria Commander, I, I don't know, that deck came out</v>
+
+00:15:15.620 --> 00:15:28.210
+<v Corey Bowen>pretty quirky. I really like it. I'm pretty proud of doing that. I definitely thought that that was a good way to emphasize some of the Cure Cannery stuff in Aquaria by making a very unique deck and that just came out of</v>
+
+00:15:29.080 --> 00:15:29.380
+<v Corey Bowen>just</v>
+
+00:15:30.150 --> 00:15:30.990
+<v Corey Bowen>in our mostly.</v>
+
+00:15:32.030 --> 00:15:34.570
+<v Mark Rosewater>Do you? So here's another question for you. Do you enjoy like</v>
+
+00:15:35.570 --> 00:15:40.290
+<v Mark Rosewater>two color three color like is more colors easier or harder for you to do?</v>
+
+00:15:41.690 --> 00:15:42.440
+<v Corey Bowen>I think</v>
+
+00:15:44.750 --> 00:15:46.140
+<v Corey Bowen>that's interesting. I thinking like</v>
+
+00:15:47.480 --> 00:16:02.420
+<v Corey Bowen>I think. For me I found it easier to think about wedge colored legends than Shard colored legends. I think my brain when I think about like Jund or dance</v>
+
+00:16:03.290 --> 00:16:17.620
+<v Corey Bowen>or something like that, I I tend to like silo those shards into some very particular strategies. Like I particularly have a pretty hard time thinking about what else Jund can do. Then specifically crashed the blood brain.</v>
+
+00:16:19.660 --> 00:16:42.200
+<v Corey Bowen>But with wedges I feel like there's because there hasn't been a ton explored for wedges in the past. There's just a lot of room to explore and make some stuff up and buy for new directions. I don't know what I prefer between two color and three color. I think I've always been partial to three color decks,</v>
+
+00:16:43.230 --> 00:17:04.090
+<v Corey Bowen>but I think 2 color decks are also a lot of fun and I also enjoy making monocolor legends quite a bit. I think monocolor legends are really interesting. You can make them do like small subsets of different strategies that allow people who just fall in love with character car to make very unique looking decks.</v>
+
+00:17:05.470 --> 00:17:06.340
+<v Corey Bowen>So</v>
+
+00:17:07.090 --> 00:17:14.700
+<v Corey Bowen>my guess my answer is I like all of them. I don't particularly enjoy making four color stuff because I'm confused by it.</v>
+
+00:17:15.530 --> 00:17:19.710
+<v Mark Rosewater>Ohh designing for car cards is hard too so right?</v>
+
+00:17:19.720 --> 00:17:20.520
+<v Corey Bowen>Yeah.</v>
+
+00:17:21.810 --> 00:17:28.910
+<v Mark Rosewater>OK, so to the Midnight Hunt deck. So you pick your themes and also the other thing I</v>
+
+00:17:30.250 --> 00:17:32.780
+<v Mark Rosewater>there's a certain amount of color balance that has to happen too, right?</v>
+
+00:17:33.810 --> 00:18:00.530
+<v Corey Bowen>Yeah, there's a certain amount of color balance. Kind of the theory behind this is that if you are a Magic player, you likely have a favorite color. So when we release commander decks, we would love to you to go to the shelf of the stores you go to and see a new deck that contains your favorite color. So among the two decks, 4 colors are presented right? It's green white and blue black. And that that is purposeful. With two decks, we can't really get to</v>
+
+00:18:01.150 --> 00:18:14.800
+<v Corey Bowen>having all the colors represented. We could have made one of the next three color and one of the decks 2 color. We did this in Zendikar Rising, but I kind of prefer for Innistrad. It felt very,</v>
+
+00:18:15.550 --> 00:18:20.050
+<v Corey Bowen>it felt, it felt very obvious to do the two colors to align with the tribes, I guess.</v>
+
+00:18:20.670 --> 00:18:22.470
+<v Mark Rosewater>Right. And sometimes a set sort of like</v>
+
+00:18:23.490 --> 00:18:31.670
+<v Mark Rosewater>nothing about Innistrad says three colors. So it's it's a little bit harder to do 3 color where it allows you to do 2 cholera because the themes are very two car focused.</v>
+
+00:18:32.580 --> 00:18:33.060
+<v Corey Bowen>Right.</v>
+
+00:18:34.740 --> 00:18:37.950
+<v Mark Rosewater>OK, so let's let's on the zombie deck.</v>
+
+00:18:39.700 --> 00:18:43.650
+<v Mark Rosewater>Let's talk a little bit about about decade. I'm I'm a big fan of the decade mechanic.</v>
+
+00:18:45.340 --> 00:19:04.850
+<v Mark Rosewater>Why you have to listen to my other part. I'm talking about midnight hunt in another podcast and I talk about where the cake the cake actually wasn't even from the design at midnight. It was from Crimson Valve. But let's talk a little bit about designing like trying to design with with with that mechanic. So it's a brand new mechanic is doing things a little differently. How do you sort of embody that in in in a new deck?</v>
+
+00:19:05.930 --> 00:19:36.020
+<v Corey Bowen>Yeah, so Decade has a few things going on with its the first thing it does is it lets you create more zombie tokens for less mana. And there's this inherent zombie fantasy that's like, OK, I think about all of the media that is cool with zombies and all of these tropes flow like like hordes and hordes of zombies is is very evident trope and Decade can create more zombie bodies.</v>
+
+00:19:36.280 --> 00:20:03.910
+<v Corey Bowen>Umm, so for keeper mana, we can make a ton of decay tokens and that lets you serve that fantasy more because scores and hordes of zombie tokens. It's like never ending flow of zombie tokens. And it's not as much of A game play problem because usually when they make a bunch of tokens, it can spell out the board. But Kate tokens, they don't stall out the board. They can't walk, so they're not going to be good chump blockers. And when they attack, they go away. So you got to keep making them.</v>
+
+00:20:05.070 --> 00:20:34.750
+<v Corey Bowen>So step one is decayed sweet because hordes of zombies are cool. Step 2 is what do you do with decayed zombies? You can't attack with them. It's like obviously the very default notion of them is that you attack with them and that's fun, but you can also sacrifice them because they're not really worth a full tokens. Sacrificing them as if you were sacrificing a creature is just good value. So that's again where the deck kind of leans into more of a sacrifice theme.</v>
+
+00:20:36.000 --> 00:20:50.500
+<v Corey Bowen>I just I think doing my research, I found there was not that many other blue black sacrifice commanders. I think it was Grim Grin, but I think Riggins also a little harder for newer players to Grock. So I enjoyed making</v>
+
+00:20:51.630 --> 00:20:53.180
+<v Corey Bowen>meaning. It's a sacrifice stands</v>
+
+00:20:53.840 --> 00:21:00.270
+<v Corey Bowen>and so we can make a lot of zombie tokens. We can make them have decayed. Zombie hordes are cool. Sacrificing is cool</v>
+
+00:21:01.790 --> 00:21:06.470
+<v Corey Bowen>and I started we started thinking about what else can we do with the decayed mechanic?</v>
+
+00:21:08.400 --> 00:21:11.920
+<v Corey Bowen>Can we give things other than zombie tokens dictated?</v>
+
+00:21:13.540 --> 00:21:25.040
+<v Corey Bowen>So let me look at my thing real quick. I believe we made this really cool card called Ghouls Night Out that is a very multiplayer oriented card. Do you want me to describe the?</v>
+
+00:21:25.050 --> 00:21:26.850
+<v Mark Rosewater>Card. Sure. Yeah, Tell the audience.</v>
+
+00:21:26.980 --> 00:21:42.760
+<v Corey Bowen>Yeah, of Ghouls Night Out. It's five mana, three and two black mana. It's a sorcery for each player. You choose a creature card and that players graveyard and then you put those cards onto the battlefield under your control. They're black zombies in addition to the other</v>
+
+00:21:42.830 --> 00:22:13.140
+<v Corey Bowen>colors and types, and they gain decayed. So you are zombifying 3 creatures in Commander from OHH. 4 creatures because it's each player's graveyard. So in a four player game of commander, you are getting 4 creatures onto the battlefield zombified for five mana usually. That's a very pretty insane value. However, they have decade, so they're only here for a little bit. This is kind of interesting because, oh, you know, I'm going to get my opponents 10/10 so I can hit someone</v>
+
+00:22:13.210 --> 00:22:23.450
+<v Corey Bowen>for 10 and then sacrifice it. Or I'm gonna get this powerful static ability or triggered ability or something that I can just like leave back for a while. And it's like I'm resurrecting just that.</v>
+
+00:22:25.230 --> 00:22:30.170
+<v Corey Bowen>So we really enjoyed messing around with Decade a little bits in that sense as well.</v>
+
+00:22:31.040 --> 00:23:01.390
+<v Mark Rosewater>Yeah, one of the things that the designers always like to do whenever we have a new mechanic is understand the strengths and the weaknesses of the mechanic. Like for example, decayed is like, well, obviously its weaknesses. It's it's, you know, it's it's it's less real in some ways and it doesn't last as long. And it's not as good in attacking and blocking, obviously. But what is its strengths? And the strengths is I get a full creature for kind of the half the cost of the creature now. I can't do a lot of things with it. I can't</v>
+
+00:23:01.460 --> 00:23:21.950
+<v Mark Rosewater>back with it. I can only talk once with it, but for sacrifice purposes for that right, It's kind of neat that it's all sacrifice cares as the creature. It's all full creature for sacrifice purposes. Even though you didn't pay like you, it's sort of a discount creature. You paid less for it, but there's ways to use it as a as a full value of a creature and that that's how you can take advantage of it.</v>
+
+00:23:23.120 --> 00:23:32.080
+<v Corey Bowen>Right, exactly. So I, I had, I had a lot of fun working with the kids stuff on making this sacrifice stuff. I think the deck came out really well.</v>
+
+00:23:34.390 --> 00:23:39.070
+<v Mark Rosewater>OK, well let's let's let's jump together talk a little bit about coping. So what? What was unique about Covin?</v>
+
+00:23:40.610 --> 00:24:10.500
+<v Corey Bowen>Right, so I talked about this a little bit, you know, covering carried out having all these different powers. Usually that feels like a very limited thing, but we thought it would be cool to try to approach it from commander angle on some of the things we thought about, especially for green White is kind of the reprints seemed really fun with covin. You know each Joel menace is a sorcery that makes a 11A2 and A33 Tristani Summoner, so makes 3 tokens of different power and different powers already. So there's all these like</v>
+
+00:24:10.820 --> 00:24:38.820
+<v Corey Bowen>cards that were token makers that were already kind of doing this for us was like, OK, there seems to be in the deck. You can play your commander and you can play Beastial menace. Bam, you've already got Kevin going. Seems really fun. Let's make some other cards that care about covin or have covin or let's make some cards like I'm going to the card here on my list of things. I think there's a really fun green one,</v>
+
+00:24:40.050 --> 00:25:03.930
+<v Corey Bowen>Celebrate the Harvest, which is a green sorcery passport mana, three generic 1 green. You search your library for up to X basic land cards, where X is the number of different powers among creatures or control. You get those on the battlefield and then you shuffle battlefield tapped. So this was, you know, a card effect that is very crucial to commander being land ramp</v>
+
+00:25:05.730 --> 00:25:28.880
+<v Corey Bowen>scaling on your coven. So let's say I have just regular coven. I've got three different powers. Bam, this for four man. It gives you 3 lands, which is well above rates by, you know, this is commander. This is the format of dreams, I guess. And if you have like 10 different powers, you've achieved a great dream. You can pay 4 mana for 10 lands, which I thought was just really cool.</v>
+
+00:25:31.220 --> 00:25:39.810
+<v Corey Bowen>So we have multiple cards in that deck that are scaling on the number of different powers you control. I think that's kind of where</v>
+
+00:25:40.530 --> 00:25:45.940
+<v Corey Bowen>we take the mechanic and breakthrough from limited and kind of scale it up in Commander.</v>
+
+00:25:47.420 --> 00:25:54.130
+<v Mark Rosewater>So just we, I mentioned earlier about parameters. So when you make a deck like for the Midnight Hunt decks, how many new cars did you have access to?</v>
+
+00:25:54.990 --> 00:26:00.420
+<v Corey Bowen>Yeah. So for each deck I believe there are 15 new cards and these ones.</v>
+
+00:26:02.190 --> 00:26:04.820
+<v Corey Bowen>So for the</v>
+
+00:26:05.650 --> 00:26:15.950
+<v Corey Bowen>for each tech they have 15 new cards. There is a base card that is gold. There is a secondary commander that is also gold. Each deck also has a</v>
+
+00:26:16.630 --> 00:26:26.500
+<v Corey Bowen>3rd commander, but those third commanders are mono color within this subset of the two colors, just for fun. And then there's just a bunch of other monocolor cards hanging out with them,</v>
+
+00:26:28.080 --> 00:26:32.990
+<v Corey Bowen>right? 15 yeah, then there should be 6 cards of each other monocolor hanging out as well.</v>
+
+00:26:34.550 --> 00:26:41.820
+<v Mark Rosewater>And so, so I mean, is that does that change from set to set or is that roughly when you make a commander said how many cars you got?</v>
+
+00:26:42.730 --> 00:26:48.850
+<v Corey Bowen>It it changes, it kind of depends on what's going on. Different commander sets.</v>
+
+00:26:50.020 --> 00:27:05.980
+<v Corey Bowen>Well, sometimes the number of new cards will fluctuate depending on our philosophy at the time and where we want to be landing with number of new cards. Sometimes the makeup of how many secondary, how many other legends are there in the deck will change. Like for example,</v>
+
+00:27:07.190 --> 00:27:13.240
+<v Corey Bowen>comes in value or have a slightly different setup for a reason I'm not going to elaborate into.</v>
+
+00:27:14.560 --> 00:27:44.450
+<v Corey Bowen>And also I depend on who's leading the product, what are their ideals? And a lot of the commander set leads. We, we, we do work together. We talk together every week in a stand up and we are very collaborative, but we do have different ideals sometimes. So maybe something that I do in my sets won't be the same exact structure someone else do does in their sets. Depending on the number of new cards, how they feel about stuff, their philosophy on stuff, or, you know, the philosopher. The whole group changes over time.</v>
+
+00:27:44.540 --> 00:27:45.860
+<v Corey Bowen>Magic is a very</v>
+
+00:27:47.040 --> 00:27:53.150
+<v Corey Bowen>design philosophy is always changing. People are, we're always improving on ourselves, so things are always gonna be a little bit different</v>
+
+00:27:53.830 --> 00:27:56.580
+<v Corey Bowen>and I think they're always iterate and improve in that way.</v>
+
+00:27:56.650 --> 00:28:13.640
+<v Mark Rosewater>And I do know when you make 5 that also sometimes you can overlap cards like it wouldn't in Midnight Hunt when 1 blue black and ones green white is it's tricky to make a card that goes in both decks. But I know sometimes when you're building like five decks where there's more colors that overlap, you guys sometimes can overlap things.</v>
+
+00:28:14.010 --> 00:28:15.380
+<v Corey Bowen>Yeah, we</v>
+
+00:28:16.410 --> 00:28:46.600
+<v Corey Bowen>we actually started doing that as much, I believe. So Glenn Jones, who is kind of our commander commander, he led C19. And then you start talking to the group and saying, hey, in these other pre cons in the past, we used to have these kind of uncommons, so to speak, these new card uncommons that would be shared between decks. But he was questioning what those were doing. Were they adding appeal? Were they</v>
+
+00:28:46.680 --> 00:28:47.090
+<v Corey Bowen>are</v>
+
+00:28:47.710 --> 00:29:17.320
+<v Corey Bowen>being too limited by being restricted to a theoretical uncommon status? Should we just not make those uncommons and instead, you know, just new rares and the dax goes kind of the goals of the new cards were to provide more commander cards that people would play in their decks. And an uncommon is limited in its complexity and theoretical appeal, which was kind of a strange point. The uncommons were never like, I think I think</v>
+
+00:29:18.070 --> 00:29:46.140
+<v Corey Bowen>time there there, there was a time where maybe the shared uncommons and preconstructed packs were meant to kind of smooth over the games or like have some cards that would be shared among the decks and smoother over the gameplay. But there have been so many cards printed in the past ten years or whatever that I, I don't think we need that padding in the commander decks to make the decks feel like multiplayer decks. I feel like there's enough reprints to bring stuff over.</v>
+
+00:29:46.870 --> 00:29:47.500
+<v Corey Bowen>Um,</v>
+
+00:29:48.340 --> 00:30:14.470
+<v Corey Bowen>so we don't actually do those on comments that much. However, in Aquaria commander, you know, in Strixhaven commander, I still made a land that was common between all the decks just because that's something I like to experiment with every now and then. Sometimes we'll do something like that or we'll have a colorless card that is in every deck if we think if they pretty cool land that we want to have high accessibility for the players or</v>
+
+00:30:15.290 --> 00:30:45.280
+<v Corey Bowen>it's just, uh, something that we think is fun And all decks and Acoria commander, there was a man a rock and every deck that was called Bonder's ornament cost 3 mana tapped for mana of any color. But you can also pay for and tap it. Have any or every player who had a bonders ornaments with draw card. So in play testing, this was called the commander friendship book bracelet because the idea is anyone else who had a commander friendship bracelet would benefit off of it. And I thought that was a cool card to put in all 5 decks</v>
+
+00:30:45.430 --> 00:30:48.710
+<v Corey Bowen>and it wouldn't really work was only in one deck for example.</v>
+
+00:30:49.300 --> 00:30:52.510
+<v Mark Rosewater>So we're all I'm almost to my desk here. I can see it in the distance.</v>
+
+00:30:53.890 --> 00:31:08.770
+<v Mark Rosewater>Any final thoughts? Does for people that maybe have never bought a commander product, like a commander deck associated with the main set or something? What what is your give? Give a one minute pitch here of why why Midnight Hunt might be might be the thing to try the try out.</v>
+
+00:31:09.480 --> 00:31:39.700
+<v Corey Bowen>Yeah, I think midnight hand is a perfect precon for people who haven't experienced preconstructed decks or that much commander at all. The blueprint zombies deck is just such a tried and true archetype. It's very beloved. It's very like history warn people love black zombies. It's very fun to play with these cars. There's a lot of fun if you had if you love graveyard, if you love creepy things, you love hordes of tokens, play the stack the coven deck also very fun. You know, it also plays with</v>
+
+00:31:39.770 --> 00:31:57.810
+<v Corey Bowen>really, you know, beloved stuff people players love. Plus 1 + 1 counters and green, white plus 1 + 1 counters are just a very fun mechanic to build up, to manipulate, to have synergy off. There's a little bit of human tribal that's also very cool. And there's a cool unique being accounting powers. I think these two decks</v>
+
+00:31:58.960 --> 00:32:05.900
+<v Corey Bowen>are just really, really great entry points for perspective commander players, so I really would recommend them to people who are on the fence.</v>
+
+00:32:06.710 --> 00:32:24.970
+<v Mark Rosewater>Well, anyway, I want to thank you for joining us, Cory. It's I don't commanders the one area where I don't have a lot of involvement. I mean, I have a little tiny bit, but so it is fun to bring somebody in who's just doing a very different kind of design, not what I normally do. So I don't talk about it on the show a lot, obviously. So thanks for joining us.</v>
+
+00:32:25.320 --> 00:32:27.030
+<v Corey Bowen>Yeah. Thank you for having me, Mark.</v>
+
+00:32:27.180 --> 00:32:37.600
+<v Mark Rosewater>And for everybody else, I'm at my desk. So we all know what that means. It means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thanks once again for Corey for being here.</v>
+
+00:32:37.680 --> 00:32:40.380
+<v Mark Rosewater>Ah, and I'll see all you guys next time.</v>

@@ -1,0 +1,457 @@
+WEBVTT
+
+00:00:00.860 --> 00:00:22.730
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing a lot of interviews, going back in the past and digging up people who've worked on Magic. So today I have a very special guest, Randy Buehler, longtime Magic developer, and we'll talk today about all the many things he's done on Magic, which is a pretty long list. So how you doing Randy?</v>
+
+00:00:23.640 --> 00:00:30.930
+<v Randy Buehler>I'm alright that we did. The whole pandemic thing is not my favorite year in the history of time, but I'm doing alright. How are you holding up?</v>
+
+00:00:31.060 --> 00:00:39.660
+<v Mark Rosewater>I'm doing OK. Well, let's go back to the past where there was no pandemic. That's good. So we always start with the question, how did you get into magic?</v>
+
+00:00:40.940 --> 00:00:57.610
+<v Randy Buehler>I got into Magic at a literal kitchen table. I was visiting friends for a summer gathering. I, I used to play college Bowl, which is basically Team Jeopardy, right? Buzzers and competitions that colleges would go to have tournaments and stuff. And so there was this</v>
+
+00:00:58.470 --> 00:01:29.170
+<v Randy Buehler>gathering of a tournament at a guy's house who was like his, you know, his parents had this farm on top of the mountain and we all would like descend upon the house with buzzer sets and questions. And people were playing this game at the kitchen table. And I'm like, what's that? And like, now I understand it was like A5 player free for all multiplayer game circa 1994. Like one guy was just this if refried is the best card of all time. Anyway, I pulled up a chair and by the end of the weekend, I this game seemed awesome. And they set me off</v>
+
+00:01:29.250 --> 00:01:41.490
+<v Randy Buehler>face the world with an all Commons deck that they had made out of like leftover cards is pestilence circle of protection black deck. I sort of went off with that. Anyway, that was that was my intro story.</v>
+
+00:01:41.530 --> 00:01:44.160
+<v Mark Rosewater>OK, this is 94. So what was the first set you played with?</v>
+
+00:01:44.850 --> 00:01:59.160
+<v Randy Buehler>Well, so I then went back to campus. I had to like find players or whatever. The first the set that was on sale, I guess this is 95 by then is Ice Age. I remember being on sale when I started. So it's funny because people tend to think of me as an old timer and I don't think of myself as an old timer.</v>
+
+00:01:59.250 --> 00:02:13.240
+<v Randy Buehler>OK, I never, I never bought a pack with Amox in it. Like I missed the the true old timers had, you know, power cards. I was like, I started with Ice Age. The first new set that released was Homeland. So certainly the early days, but</v>
+
+00:02:14.220 --> 00:02:17.830
+<v Randy Buehler>not a true old timer. It's in everybody's eyes anyway.</v>
+
+00:02:17.920 --> 00:02:26.730
+<v Mark Rosewater>OK, so your story is long so I'm gonna try to go quickly through, but the first part of your story is you decided to go to the pro tour. So let's talk a little bit about your first pro tour.</v>
+
+00:02:27.390 --> 00:02:43.060
+<v Randy Buehler>Sure. Yeah, I got totally hooked on competitive play. I was a competitive guy and Magic became the outlet for that. Decided to try to qualify for the Pro Tour, moved to Pittsburgh, which is where I met a lot of the the guys that I sort of formed team CMU with. Andrew, I'm sure have been on your show from time to time and</v>
+
+00:02:43.970 --> 00:02:46.580
+<v Randy Buehler>got to the pro tour and my goal was</v>
+
+00:02:47.480 --> 00:03:17.380
+<v Randy Buehler>I just want to figure it out if I can actually hang at this level. So I wanted to make sure however I did it my first pro tour it was going to be because that's how good I was, right? I put in the time, I put in the effort. I did the research. I found the decks that had done well in the in the extended format, which had just been put together, which was not trivial, right? This is sort of, there are no real websites, like the Dojo is just starting to become a thing, but basically like I'm tracking down Usenet news groups and I managed to get my hands on the top extended decks from the worlds where the format</v>
+
+00:03:17.460 --> 00:03:30.180
+<v Randy Buehler>just started. Anyway, go to my first pro tour. I'm just like, I just wanna make top 32. I just want to get a second qualification. That was my real goal and I wound up winning the whole thing. So that was pretty awesome and basically changed my life completely.</v>
+
+00:03:30.920 --> 00:03:34.790
+<v Mark Rosewater>OK. So from there you spend couple years on the pro tour, right?</v>
+
+00:03:35.100 --> 00:04:01.780
+<v Randy Buehler>Yeah, like 2 full seasons, like season 3, season 4. I'm a when I won the pro Tour, I basically became a full-time Magic player for the next two years. I was one of the first Americans that started flying to Europe to go to Grand Prix's kind of chasing the player of the year title, which you know in retrospect wasn't, there wasn't enough money to actually justify that, but it was, it was awesome. Like I didn't made enough money to pay the bills and sort of see the world. So it was awesome. I did that for two years and then just a little bit</v>
+
+00:04:01.860 --> 00:04:03.650
+<v Randy Buehler>for the next season before I started at Wizards.</v>
+
+00:04:03.940 --> 00:04:31.800
+<v Mark Rosewater>OK, so the next part of the story is I was asked by Bill Rose, were there people I thought might might be good developers for magic? And one of the things that had happened was Urza saga. It happened. And like clearly was the people who are working on Wizards were not not as fine-tuned at understanding power level as we we needed to have. And so I, I gave him your name to talk a little bit about that. What what, What's your</v>
+
+00:04:31.870 --> 00:04:33.610
+<v Mark Rosewater>story of of getting hired?</v>
+
+00:04:33.920 --> 00:05:01.910
+<v Randy Buehler>Yeah, thanks. I appreciate it. I definitely was. You know, if you would let me keep telling the story, I would have introduced you as the next main character for sure. I mean, you and I had got to know each other just because you were always the guy from Argue. He was at the approach for sort of hanging out, seeing what was happening. I always saw you as the guy sort of bringing me intelligence back to R&amp;D. So I certainly enjoyed our conversation. So when I mean, when you suggested it, it, it sounded pretty cool. It made a lot of sense to me too. Saga I, I definitely saw Saga</v>
+
+00:05:01.980 --> 00:05:02.400
+<v Randy Buehler>as</v>
+
+00:05:03.170 --> 00:05:14.810
+<v Randy Buehler>a I mean, those cards were just broken and you know, I made my living my second year on the pro tour by just continuously breaking Urza's Saga cards. You know, I consider the the Memory Jar deck that</v>
+
+00:05:15.510 --> 00:05:22.060
+<v Randy Buehler>we put together. That was mostly me, in fact. And then Eric and I flew it, flew over to what was it Grand Prix,</v>
+
+00:05:24.240 --> 00:05:28.590
+<v Randy Buehler>whatever. We flew to Europe, Rome, populated. No, it's not Madrid. It's.</v>
+
+00:05:28.640 --> 00:05:30.630
+<v Mark Rosewater>Ohh Grand Prix. Sorry the the pro-choice wrong.</v>
+
+00:05:30.900 --> 00:05:47.710
+<v Randy Buehler>Yeah, no, the pro tour was wrong. I thought our Academy deck was in fact the best Academy deck, even if we didn't think, you know, he's the one who wanted. But then the memory chart deck, like not very many people have gotten card emergency band in the history of Magic. I definitely have that on my resume, sort of one of the highlights. I'm like, yeah, that's what got me my job, that Wizards. So</v>
+
+00:05:48.780 --> 00:06:14.830
+<v Randy Buehler>I always thought of that as switching teams, right, Instead of breaking the cards after they came out, my job was then to break the cards before they got published. But, you know, different sets of incentives, You know, you don't really get rewarded with fame on the Internet. Whatever passes for famed Magic world, you don't get rewarded with prize money. In fact, what happens when you break a card inside is they take your toys away. You have to go play with something else. But it was fun. It was super fun. And yeah, trying to break the cards before they came out was</v>
+
+00:06:16.120 --> 00:06:17.700
+<v Randy Buehler>that was that became my new job.</v>
+
+00:06:18.380 --> 00:06:26.120
+<v Mark Rosewater>OK, so you get hired originally as a developer, that's what your first job at Wizards? Yep. And the first set you worked on was invasion, correct?</v>
+
+00:06:27.040 --> 00:06:32.050
+<v Randy Buehler>Yep, yeah, It's funny, everybody who comes into Wizards has kind of a black hole set. Like it's like the set that</v>
+
+00:06:33.160 --> 00:07:02.670
+<v Randy Buehler>it came out after you joined, but it was already being done, worked on. So like Mercadian Mask is just this black hole in my mind. I went I went straight from the saga block to invasion and I was pretty happy. I felt like I got put on the invasion development team sort of first day on the job. And I felt like I was able to contribute right away. I was able to make some suggestions. You know, I came in with just, I think a pretty good understanding of where the power level of Magic was at and sort of what you needed to do to print cards that were relevant, but what you also needed to do to make sure those cards work too good</v>
+
+00:07:03.510 --> 00:07:05.950
+<v Randy Buehler>and gap hit the ground running with the invasion block.</v>
+
+00:07:06.810 --> 00:07:14.420
+<v Mark Rosewater>Yeah, the story I always tell about you is you had to convince us that the tap lands, the tap dual lands were OK and not too powerful.</v>
+
+00:07:14.510 --> 00:07:36.460
+<v Randy Buehler>Yes, no, it definitely the invasion comes into place after land. We're not in the same like you can't do a gold set without good, good dual lands. And that was what passes for gold dual lands back in the day, like now they're whatever common draft filler. But yeah, that was definitely, you know, it's pendulums. I know you love your pendulum analogies. And that pendulum needed to swing toward just having lands that were better,</v>
+
+00:07:36.580 --> 00:07:41.710
+<v Randy Buehler>right? And you know, by the time I've been there for a year or two, we got all the way to fetch lands, right? That's that pendulum swinging.</v>
+
+00:07:42.480 --> 00:07:47.070
+<v Mark Rosewater>OK. So the first that you led, you led the development of Odyssey. Let's talk about that.</v>
+
+00:07:47.460 --> 00:07:48.480
+<v Randy Buehler>I mean, I actually,</v>
+
+00:07:50.150 --> 00:08:20.560
+<v Randy Buehler>I sort of Co led playing shifts like William Jaquish was the lead, but they sort of put me in a position to go sort of represent R&amp;D for the rest of the company. So I pretty quickly moved up the ranks. Is is I think the point of the story. I felt like I came in, was able to hit the ground running for power level point of view. And then I was able also to sort of understand what our and was trying to accomplish and how that needed to interact with the rest of the company. So it was a pretty quick rise up the ladder. And then, yeah, honestly was the first set where I was just, OK, so lowly, you're in charge of the development side</v>
+
+00:08:20.630 --> 00:08:21.830
+<v Randy Buehler>anyway, go do this.</v>
+
+00:08:21.960 --> 00:08:35.920
+<v Mark Rosewater>Now, just so the audience might not know this, but coming to work at Wizards and within a year leading something is super fast that that is not normally how it works. So yes, it was very, very fast. OK, so that's a lot of it. Do you remember Odyssey?</v>
+
+00:08:37.230 --> 00:08:37.830
+<v Randy Buehler>Uh,</v>
+
+00:08:39.190 --> 00:08:51.560
+<v Randy Buehler>it's funny, I think of Odysseus, a lot of stuff I like about honestly, but at the same time I also recognize that it's like there's a third of the audience that loves it and then there's 2/3 of the audience is kind of, well, you know, it was a little fiddly. It was a little little bit too much.</v>
+
+00:08:53.200 --> 00:09:19.620
+<v Randy Buehler>I was definitely happy with what we did with the power level of standard, right. I mean, for me, a lot of those first couple of years of magic was look, the creatures need to be better. The spells are too good, right. I'm coming out of this era where, you know, I was the guy with the deck of 23 counterspells. And so for for me, a lot of was like, so counterspell is just too efficient, right. You you stop whatever the hell the opponent is up to two good source to plowshares too good. These</v>
+
+00:09:20.520 --> 00:09:29.510
+<v Randy Buehler>answer cards are just better than the threats, and so I look at the invasion block Odyssey does this you know onslaught, I think, does this as well. Where</v>
+
+00:09:30.430 --> 00:10:00.500
+<v Randy Buehler>he was really a matter of making sure the threats were actually good enough. Can we get people to play big creatures in particular was, I think the the icon. I mean, it's not really Odyssey, but I mean, for me, the my favorite memory of sort of that art, you know, but by the time I'm leading Odyssey, I'm watching what invasion is doing in the real world, right. And so, you know, that fall we're an Odyssey development are going to the pro tour and you know, Brian Kibler playing a riff in the top eight of a pro tour. Brian Kibler enchanting his Rith the Awakener with an armadillo</v>
+
+00:10:00.570 --> 00:10:30.650
+<v Randy Buehler>quote, attacking John Finkel for the win. I mean, it's Kibler's. What a Kibler's favorite stories. Like almost his origin story, right? The Dragon Master, he's been posting off that story for years. But I love the story because for me, it's just, yeah, that's what we were trying to do, right? We got a guy to play a six man and dragon in his Pro Tour deck and not just play A6 manned dragon, but enchanted with an armadillo cloak. That was, for me, the sign that, yeah, OK, we're headed in the right direction, right? We're pushing the game toward creatures being playable and not</v>
+
+00:10:30.720 --> 00:10:34.740
+<v Randy Buehler>plus, you know, the random rush creatures, but big creatures being playable. They're just</v>
+
+00:10:35.450 --> 00:10:47.240
+<v Randy Buehler>aren't answer cards that are efficient enough to stop people from enchanting armor, enchanting A rift with an army. Look, so that was. It's not an Odyssey specific story, but that's what that time in Magic was about from my perspective.</v>
+
+00:10:47.370 --> 00:11:07.450
+<v Mark Rosewater>Yeah, I mean, that's the big thing about that time period is it really was this major shift in how we thought about how we developed the game. I mean, you, you were really the leader. I mean, they hired you and then the other people came and, and you were definitely part of getting other people to come. And, you know, development, really, that's the era where the idea of the Pro Tour players really became the developers</v>
+
+00:11:07.530 --> 00:11:07.740
+<v Mark Rosewater>play.</v>
+
+00:11:08.620 --> 00:11:24.910
+<v Randy Buehler>Yeah, I was sort of, I mean, Henry Stern came off the pro tour, right? And and so I was not like I was the first pro tour player that got hired. But yeah, there were a bunch of us in a row. I mean, some of which was, you know, me starting to recruit people, some of which was just there were some other people that were sort of things that were in flight when I started.</v>
+
+00:11:26.580 --> 00:11:54.530
+<v Randy Buehler>But yeah, and a lot of it was getting that pro tour deck building mentality to just understand, you know what, Sarah Angel's not too good. Sarah Angel's not even good enough. Like I remember getting there and hearing that Sarah Angel had taken out of the course that because she was over the over the curb, over the line. What are you guys talking about? Like this? The the understanding of how the expensive cards need to be to be good enough for tournament play. I mean, Sarah is awesome, obviously, but she wasn't good enough for tournament play. And I think that that</v>
+
+00:11:56.050 --> 00:12:05.860
+<v Randy Buehler>just getting that sort of updated sense of where power level actually needed to be to make cards playable, that was a yeah. It's one of the things I'm proudest about, honestly. I mean, just I think</v>
+
+00:12:06.730 --> 00:12:13.180
+<v Randy Buehler>Wizards, the development side, right, the play testing, the number side, I think just got better in that stretch. And</v>
+
+00:12:14.110 --> 00:12:14.880
+<v Randy Buehler>yeah, I'm pretty proud of.</v>
+
+00:12:14.890 --> 00:12:37.200
+<v Mark Rosewater>That OK, So what happens now is used to start leaving a lot of sets. So I'm gonna list some sets here you can jump into anyone interested to talk about. But you called judgment, you let onslaught, you led scourge, you led mirrored in you let savers comically let cold snap like you were just leading a lot of sets. Now at some point during there you go from being just a developer to being the head developer. When did that happen? How did that happen?</v>
+
+00:12:38.600 --> 00:12:41.240
+<v Randy Buehler>Remember the exact set, But yeah, I mean, I think</v>
+
+00:12:42.490 --> 00:13:04.800
+<v Randy Buehler>I went from leading a set to sort of overseeing the development process in general. I, I, I can't point to the exact set when that happened. And then eventually to director of Magic R&amp;D like they essentially a position was. I mean those positions didn't even really exist as such at the time. But I mean, I think that the work we were doing on the development side was was better, like that standard was</v>
+
+00:13:05.540 --> 00:13:32.670
+<v Randy Buehler>much more stable and the game sort of stabilized after the chaos of going from Tempest to Saga turn Mercadian Mask, right? You're like probably too fast. Definitely combo broke in, sort of not interesting enough, kind of powered down, which I assume was on purpose, right? Mercadian Masque was like, clearly it always looks to me like people said, look, just don't mess this one up. We're going to go hire some approach where players try not to break anything before we get in here and actually get this development process fixed.</v>
+
+00:13:35.150 --> 00:13:41.420
+<v Mark Rosewater>We we, we were threatened that we fired if Mercadian Mask broke like has a saga. So we made sure that didn't happen.</v>
+
+00:13:41.550 --> 00:13:44.520
+<v Randy Buehler>Yeah, exactly. I mean, there's some stuff in there that that is fun, but</v>
+
+00:13:45.740 --> 00:14:06.190
+<v Randy Buehler>I think that the, you know, invasion into Odyssey into Onslaught, which was sort of my first three blocks, I felt, yeah, we stabilized the power level of the game. We sort of got to a point where, OK, this is a power level for standard that we can work with on an ongoing basis, right? We don't have to just keep out doing the previous here. You know, we can do cool things and we sort of</v>
+
+00:14:07.030 --> 00:14:14.410
+<v Randy Buehler>help the game transition from, you know, is this a fad? Is this thing gonna be around forever to? OK, this looks like sort of a stable Evergreen brand.</v>
+
+00:14:15.100 --> 00:14:31.120
+<v Randy Buehler>And yeah, that was going well. So I was getting promotions. I think because of that I got head developer, which is essentially I was overseeing the development side of the process and then eventually director of Magic Card where I was overseeing design and development and to I mean I had the the art team for awhile as well.</v>
+
+00:14:31.520 --> 00:14:44.980
+<v Mark Rosewater>So a bunch of things happened in this time. So one is I contribute, I attribute you to a lot of recruitment. You, you got a lot, I mean, some of which you had obviously people you'd worked with before, but you did a lot to just bring in a lot of sort of</v>
+
+00:14:45.070 --> 00:14:46.480
+<v Mark Rosewater>magic talent, if you will.</v>
+
+00:14:47.330 --> 00:14:58.660
+<v Randy Buehler>Yeah, no, we hired Brian Schneider on my watch. Erik Lauer, you know, my turn came in. Erin Forsyth came in, although that one was more for the website and was probably you as much as it was me.</v>
+
+00:14:59.990 --> 00:15:07.320
+<v Randy Buehler>But certainly I was grabbing Erin from the website and pulling it into R&amp;D, Definitely a thing I I had my hands on as well.</v>
+
+00:15:08.540 --> 00:15:20.270
+<v Mark Rosewater>And another big thing that happened so, so Bill Rose was the head designer. Actually, he was like sort of both head designer, developer for a while and then Bill got promoted and becoming the VP of R&amp;D.</v>
+
+00:15:21.760 --> 00:15:29.720
+<v Mark Rosewater>And then you were the person that finally convinced Bill that he couldn't both be head designer and be VP of R&amp;D, although he tried for a while.</v>
+
+00:15:31.240 --> 00:15:35.270
+<v Mark Rosewater>And you're the one that made me the head designer. So I thank you for that.</v>
+
+00:15:35.540 --> 00:15:37.710
+<v Randy Buehler>You're welcome. Yeah, I know. Well deserved.</v>
+
+00:15:39.670 --> 00:15:50.740
+<v Mark Rosewater>OK so I named a bunch of sets here. Odyssey, Judgment on flat scourge, Mirrodin, Saviors, cults out. Any stories from any of them that strike you as a fun developer history?</v>
+
+00:15:50.930 --> 00:16:08.580
+<v Randy Buehler>You know, it's funny, the one that I'm proudest of is 1. You didn't name OK, which which is Ravnica. And the reason I'm so proud of Ravnica is I think I was on literally every single team. I wasn't necessarily leading them, but I was on the development team for every set in those in those years,</v>
+
+00:16:08.680 --> 00:16:38.750
+<v Randy Buehler>right, Just there wasn't a magic that I didn't have my hands, you know, in the details as a developer. But you know, as we talked about this career where, you know, I wind up getting promoted to this director of magic R&amp;D spot Ravnica is the first set that was led by people who reported up through me. There's the first set where I felt like I built the team. You know, I didn't do all the work myself, but I sort of assembled the talent and, you know, helped put the vision in place and then, you know, let let the thing go. And it wasn't me, but it turned out spectacularly. And honestly, I felt like</v>
+
+00:16:38.820 --> 00:16:39.180
+<v Randy Buehler>that,</v>
+
+00:16:39.900 --> 00:16:44.920
+<v Randy Buehler>you know, helping to build the infrastructure of and such that it could do something like Ravnica for me was,</v>
+
+00:16:45.750 --> 00:16:49.820
+<v Randy Buehler>you know, better than just being in their tweaking all the numbers myself.</v>
+
+00:16:50.480 --> 00:17:20.270
+<v Mark Rosewater>Yeah, Ravnica was the first block. I mean, I I became a designer in the middle of of champions, but like it, that was a train of in motion by the time I was there. So Raffica was kind of my first time getting to do something, getting to lead as head designer. So yeah. And, and another big thing you did. So when I originally pitched Ravnica, the 433 model, there's a lot of skepticism and you were one of the people that like backed me up because I mean, really, I have other things I had to fight very hard for. I didn't have to fight that hard for it</v>
+
+00:17:20.420 --> 00:17:27.160
+<v Mark Rosewater>because you backed me up and I and you said, yeah, we should do this and we did it. So thank you. Thank you for that. I</v>
+
+00:17:28.820 --> 00:17:38.590
+<v Mark Rosewater>there's a lot of things in the past, I pitched that with a much bigger fight and that was while it was very, a lot of people are very skeptical of it. You always had faith in it. So that was much appreciated.</v>
+
+00:17:40.870 --> 00:17:44.910
+<v Randy Buehler>Yeah, no, that, that that's how the I thought that's how the process should work, right. I I felt like</v>
+
+00:17:45.920 --> 00:17:52.190
+<v Randy Buehler>I talked. I take that success as evidence that sort of the system was working as intended. Certainly you as the head designer were</v>
+
+00:17:53.320 --> 00:17:54.480
+<v Randy Buehler>that was a good set.</v>
+
+00:17:55.920 --> 00:18:04.960
+<v Mark Rosewater>Yeah, rampaging Raptor turn it pretty well. So, OK, so let's talk a little bit before we move away from your time at Wizards. Is there any other Wizards things you want to talk about?</v>
+
+00:18:05.790 --> 00:18:07.100
+<v Randy Buehler>I mean, there's all kinds of</v>
+
+00:18:07.920 --> 00:18:10.130
+<v Randy Buehler>small fun stories, but I don't know.</v>
+
+00:18:11.840 --> 00:18:12.970
+<v Mark Rosewater>What so?</v>
+
+00:18:13.700 --> 00:18:16.840
+<v Randy Buehler>You've got the basic arc of my career. I don't know if you're fishing for particular.</v>
+
+00:18:16.850 --> 00:18:29.290
+<v Mark Rosewater>No, no, no, I mean, I'm just I I wanna make sure that there's stories you want to tell during your Wizards time. I mean there's some non wizard stuff gonna get to, but if you know anything during the Wizards years that I would like to talk about that I didn't really hit.</v>
+
+00:18:30.620 --> 00:18:34.430
+<v Randy Buehler>I mean, one of the way back at the beginning, one of the stories that</v>
+
+00:18:35.890 --> 00:18:45.560
+<v Randy Buehler>I think this this idea of this transition from okay, Wizards wasn't particularly good at development too. I think by the time, you know, I get up the director of Magic Word and eventually promoted out of Rd.</v>
+
+00:18:46.540 --> 00:19:15.430
+<v Randy Buehler>I think of that as, you know, my legacy being to help Wizards get good at development. That's really the thing that I mean, I guess everybody's the hero of their own story. Yeah, that's the way I look at that story. And it's funny, like the future future league is, is that is that legacy almost Incarnate? Right. When I showed up, there was no future future league. I remember, you know, I moved to town. I'm saying something like, you know, random corporate apartment in Tukwila while I'm looking for a place to stay and there's like, ohh, the future leagues going to get together. And the future league was once a week</v>
+
+00:19:16.540 --> 00:19:20.380
+<v Randy Buehler>we would people would get together and build decks and it was</v>
+
+00:19:21.050 --> 00:19:24.150
+<v Randy Buehler>current real world standard plus one set.</v>
+
+00:19:25.140 --> 00:19:42.870
+<v Randy Buehler>And so it was an effort to try to understand what was likely to happen in the real world, but hadn't happened yet. And so I do this, you know, I show up with this deck and whatever my dad was terrible because I was sort of try. I was drinking from the fire hose and I'm trying to learn all of a sudden, the same time I didn't know the Mercadian masks block yet. So for me it's not plus one set. For me it was plus four sets</v>
+
+00:19:44.930 --> 00:20:14.840
+<v Randy Buehler>if I get there and it's like, OK, we played, you know, what did we learn? And we can't do anything with this information, right? The next set that is coming after we're playing in the future league is already been put to bed, right? This we're working on invasion. What good does it do us to test these prophecy cards is essentially where we are. So the future league, I basically said, look, this is we need to move farther into the future. We actually need a future future league. We need to be play testing to set. That's currently in development where we can actually.</v>
+
+00:20:14.930 --> 00:20:35.130
+<v Randy Buehler>Change the cards if we find something. So future, future league was me. That's definitely a thing that, you know, goes on my resume if it goes on my tombstone. But sort of inventing the future future was sort of the beginning of that push to helping put better development processes in place. Help help the help the company get better. Bring the cards before they come out.</v>
+
+00:20:35.510 --> 00:20:44.770
+<v Mark Rosewater>And for example, just I give a like, I think like drain. So I led the SAT. You're the one that made me head designer. I handed off to Erik Lauer. You were</v>
+
+00:20:44.940 --> 00:20:58.560
+<v Mark Rosewater>recruited him. My architect was Mike Turian. He recruited him. So your your legacy lasts a long time. You know, even though it's been a little while since you worked at Wizards, you know, your influences is long, long felt. So it is definitely</v>
+
+00:21:00.300 --> 00:21:30.210
+<v Mark Rosewater>one of the things is fun for me interviewing people. I want the audience to understand like people come in and their influence can last a long time, especially people that had a lot like you. I think it's very correct. When you started, we we didn't know what we were doing from a development standpoint. And by the time you left, yeah, as I'm, you know, a pretty good system like I said it would. It went it's funny because I was there before that and and I never pretended to know like I I had no illusion that I knew how to develop and others others think they did. I mean, I at least said, look,</v>
+
+00:21:30.280 --> 00:21:42.920
+<v Mark Rosewater>you, I knew I didn't know. But the story I always tell is you and Eric put together whatever deck it was from Urza Saga that you guys were showing to me that it was broken. What would that have been?</v>
+
+00:21:43.110 --> 00:21:44.820
+<v Randy Buehler>If it could have been the Academy back in Rome.</v>
+
+00:21:45.570 --> 00:21:59.420
+<v Mark Rosewater>So you, you send the deck to me to prove to R&amp;D that that this is broken. And the reason that they listened was I never lost and I wasn't good. And they're like, we can't be marked. If something's wrong, we can't be Mark.</v>
+
+00:22:01.660 --> 00:22:02.390
+<v Randy Buehler>That's great.</v>
+
+00:22:02.560 --> 00:22:09.530
+<v Mark Rosewater>And yes, I think, I think that was, I think that incident was the thing when I pitched a bill you he's like, OK, yeah, we should hire this person.</v>
+
+00:22:11.250 --> 00:22:13.460
+<v Randy Buehler>That's great. Yeah, the Academy deck was,</v>
+
+00:22:15.030 --> 00:22:45.260
+<v Randy Buehler>remember when we were play testing like Teamviewer, this is, you know, we would always go to the O This is basically a restaurant on campus at Carnegie Mellon University. And the set was like just getting spoiled. We didn't necessarily know even what all the cards were yet in, in Urza's Saga and Andrew Cuneo had found Larian Academy. He was like, there's this Tolarian Academy card. It's all, you know, we're just play testing. And so you had a bunch of zeros. You had like, you know, Mitch was bobbles and a bunch of 0 mean artifacts to turn this thing in</v>
+
+00:22:45.350 --> 00:23:04.750
+<v Randy Buehler>and what he was doing with clarity academies was casting Mahamoti Djinn and he was just crushing people with like turn one in turn 2 Baha Modi jigs. And then like we find that the rest of the set, you know, have you seen this time spiral card? Oh my God, what if we casts time spiral, untap our Academy and then do stuff. It was,</v>
+
+00:23:05.490 --> 00:23:10.020
+<v Randy Buehler>yeah, that that was those that were kind of crazy powerful relative to what else is going on at the time.</v>
+
+00:23:10.230 --> 00:23:26.780
+<v Mark Rosewater>OK, so post Wizards. So the next sort of in my mind, the big chapter is you were affiliated with the pro tour from the very beginning, but you you kept your your toe in the pro tour all the time that you were a Wizards and then post leaving Wizards, you had a big role. So let's talk about that a little bit.</v>
+
+00:23:27.130 --> 00:23:35.890
+<v Randy Buehler>Sure. I mean, honestly, I think I was following in your example here in that, you know, I'd always watched when I was approached for player. I could tell that, you know, you were a guy who was at the pro tour and sort of</v>
+
+00:23:35.980 --> 00:23:55.150
+<v Randy Buehler>bringing intelligence back to party. And yeah, but certainly by, you know, the last year of my pro tour career, I knew if I thought a car need to be banned, I need to tell Mark, Right. We had conversation. I remember having a phone call with you about the about land tax at one point where I had won an extended turn with a land tax scroll rack deck. That was absurd. One of my favorite decks. And</v>
+
+00:23:56.880 --> 00:24:21.720
+<v Randy Buehler>so for me, I saw R&amp;D Guy going to the Pro Tour. It was clear that you could get out of touch if you were inside the ivory tower. And I didn't want that to happen to me. So, you know, when I got to Wizards, I decided I wanted to keep going through the Pro Tours, especially given my role in development. I wanted to make sure I stayed in touch with, you know, what the pros were doing with the cards that we were publishing. So I had started dabbling in commentary. I mean, you, you gave me those breaks.</v>
+
+00:24:22.550 --> 00:24:45.660
+<v Randy Buehler>You know, I remember there was a world where Chris Pikula, who was normally your go to, actually made it into the top 8. So you had to replace Bacula because he was too busy playing to do commentary. That was the first commentary I did and I wasn't great. But you gave me another shot and it became this thing where once I get knocked out of the tournament, you would ask me, hey, did I want to do top 8 commentary? So I enjoyed doing that, and</v>
+
+00:24:46.330 --> 00:24:54.750
+<v Randy Buehler>when I got to Wizards, I wanted to keep doing that. And so essentially I brokered a deal with the organized play department. Was Jeff Denay at the time it was running it and</v>
+
+00:24:55.900 --> 00:25:26.790
+<v Randy Buehler>he was willing to let me do commentary and sort of pay to send me to the events and then went back to R&amp;D and I talked to Rose and I'm like, look, why don't you? As long as they're willing to pay for it, Can I have the time to just keep going to the pro-choice, right? Am I allowed to, you know, stop doing my day job and go off to the pro tours, collect information to bring back to R&amp;D and then also do the do the top 8 broadcasts that that the OP team needed somebody to do. So yeah, I just kept doing commentary. I didn't I didn't miss approach for I mean, I went to my first pro Tour in Season 2, you know, and from the one that I won,</v>
+
+00:25:26.890 --> 00:25:27.650
+<v Randy Buehler>I went to,</v>
+
+00:25:28.360 --> 00:25:37.980
+<v Randy Buehler>I don't know a ton. I wait, I didn't miss approach or for I don't know, 8910 years, something like that was probably more like 11 years and did commentary basically every single one of</v>
+
+00:25:38.880 --> 00:25:40.030
+<v Randy Buehler>I loved it. I,</v>
+
+00:25:40.900 --> 00:25:47.410
+<v Randy Buehler>you know, I definitely grew up watching sports with my dad. So it had this, you know, sports fan element to it. And</v>
+
+00:25:48.770 --> 00:26:19.040
+<v Randy Buehler>I was pretty good, I think, at being able to figure out what players were up to. That was always one of the things I thought, you know, coming from being a player and being a developer, I was able to, one of my strengths as a player is, I think what I'm trying to say, one of my strengths as a player is it when my phone made a move, I was pretty good at figuring out what are they up to? Like, what does this move actually tell me about what's going on in the game and how they see the game? And that translated directly to commentary where, you know, people would move place. I was able to kind of narrate the action by sort of understanding what the plays were up to. So commentary was super fun. I think I was pretty good.</v>
+
+00:26:19.110 --> 00:26:23.850
+<v Randy Buehler>Edit And yeah, that was my way of staying in touch with the game while I was in R&amp;D. So</v>
+
+00:26:24.710 --> 00:26:37.920
+<v Randy Buehler>I did that all the way through my Wizards career. Even continued doing it after I got after I left Rd. for the last couple of years with the VP of Digital Gaming role. Still went back to the pro Tour. Those were those were my people. That was definitely the place I felt.</v>
+
+00:26:37.930 --> 00:26:48.460
+<v Mark Rosewater>Most at home. OK, so two things I want to hit before we run our time here. 1 was a big event that happened to you I sort of skipped over, but you got into the Hall of Fame, So what was that like?</v>
+
+00:26:49.440 --> 00:27:09.970
+<v Randy Buehler>That felt spectacular. I mean, that definitely felt like this vindication of the way in which I had chosen to spend my life. And you know, I'm definitely weird as a Hall of Fame candidate, right? I don't have the counting stats that everybody else has for the for the two years I was playing. My results are are are kind of awesome. Like if you look at rate stats like how you know, average finish or</v>
+
+00:27:11.440 --> 00:27:35.430
+<v Randy Buehler>you know, accumulating, I had like 7 Grand Prix top aides in two years I think is what it was. And you know, my average traditional approach where was 16th or 17th or so. So I have this awesome couple of years, but then I went inside, right? I went to R&amp;D and I think people gave me credit for that, right. I think I got voted in without quite the counting stats. I didn't have the raw top 8 counts that that you would think. So I look like a statistical outlier, but I was definitely</v>
+
+00:27:36.070 --> 00:27:38.420
+<v Randy Buehler>it felt great that people recognize I both you know,</v>
+
+00:27:39.130 --> 00:27:48.060
+<v Randy Buehler>what's playing at Hall of Fame level for these couple of years. And I think people gave me credit for my impact on the game both inside and but it's actually think from approach for point of view as as a commentator as well.</v>
+
+00:27:48.430 --> 00:27:51.940
+<v Mark Rosewater>Yeah, I used to joke that I I think I could get the whole fame if I just get 100 pro points.</v>
+
+00:27:56.100 --> 00:27:59.190
+<v Randy Buehler>The result? Maybe the Hall of Fame should be rather than.</v>
+
+00:27:59.470 --> 00:28:02.320
+<v Mark Rosewater>I think it should be, but anyway, that's that's a topic for another day.</v>
+
+00:28:03.620 --> 00:28:22.760
+<v Randy Buehler>Doing the commentary even after I left Wizards, right, I left Wizards went off, you know, work for other companies continued to do commentary for awhile left, but then it came back even later and just that commentary piece was just it was the thing that I enjoyed. It was the thing that people seem to like a roll. People seem to enjoy me in so that's just,</v>
+
+00:28:23.350 --> 00:28:32.260
+<v Randy Buehler>I don't know, that's been my connection to the game longer than I was, than I was approached player, longer than I was an IT guy, then a commentator, longer than I did basically anything else in my life.</v>
+
+00:28:32.330 --> 00:28:41.750
+<v Mark Rosewater>OK. So the last piece before we wrap up is something you been doing more recently is being sort of a producer of of putting on sort of online events you want talk about that?</v>
+
+00:28:42.450 --> 00:29:12.530
+<v Randy Buehler>Yeah, I mean, when it's funny, it all happened because Vintage Masters was coming to Magic Online at about the same time. There was this new website called Twitch. I don't know if you've heard of it, but people would stream video games and then other people would watch them. And like, I'm looking at this new website. Twitch is like our commentary from the Pro Tour. We've been streaming top eight since the 90s, right? Wizards was super cutting edge from the point of view of streaming a game to the Internet, you know, and eventually this upstart Twitch thing shows up and you</v>
+
+00:29:12.610 --> 00:29:32.120
+<v Randy Buehler>OK, fine, the prosecuting stream to Twitch. But I'll look at that saying what can I do with that and with Magic Online? And I knew as soon as interest Masters came out that I was going to draft the hell out of that set. I was going to acquire a set of power. I was going to be playing vintage on Magic Online. I just, yeah, vintage has always been for me. You wouldn't want all your magic to be vintage, but</v>
+
+00:29:32.980 --> 00:30:03.330
+<v Randy Buehler>you know, occasionally to feel the power sort of coursing through your veins. It's, you know, the the kid looking through the candy, looking at the candy shop. That's fun for a little while. It would look a steady diet of candy. But anyway, I got into producing shows because I thought vintage was just a super spectator friendly way to play magic. And so, you know, my first insight was just vintage is super spectator friendly. Let's see what we can do with vintage on Magic online through Twitch. This turned into vintage Super League</v>
+
+00:30:03.830 --> 00:30:19.840
+<v Randy Buehler>venture Super League turned into a bunch of other super leagues. You know, Wizards loved the show that I was making. I initially just made the show to see if I could do it right, to see how compelling this would be. And you know, first time we went live, we went up over, you know, 1000 concurrents for, you know, for</v>
+
+00:30:20.500 --> 00:30:23.860
+<v Randy Buehler>brave new Twitch page, brand new show. It's like, alright, there's something here</v>
+
+00:30:24.600 --> 00:30:39.590
+<v Randy Buehler>and that's been awesome. So I've been doing that for what was, I think that was 2014 fifteen. I mean, it's been over five years of Super Leagues and various incarnations, vintage Super League One, we've gone back to sort of the most often and then as well</v>
+
+00:30:40.360 --> 00:30:52.490
+<v Randy Buehler>have demonstrated that I could make Magic Online look good on Twitch. I got the gig from Wizards to do the Max broadcast as well. So sort of the same people who were putting the Super League. It's not all me by any stretch. Imagination</v>
+
+00:30:53.880 --> 00:30:59.970
+<v Randy Buehler>got the gig to do the Magic Online Championship broadcasts and yeah, that's been, that's been fun. It's certainly been</v>
+
+00:31:01.120 --> 00:31:02.350
+<v Randy Buehler>content I am proud of.</v>
+
+00:31:03.380 --> 00:31:12.760
+<v Mark Rosewater>Well, I I see my desk, which means that I've actually made it to work. So any as we wrap up any any final thoughts about your your many years on magic?</v>
+
+00:31:13.570 --> 00:31:18.460
+<v Randy Buehler>I'm impressed that you managed to cover the spectrum in just whatever. It's been half an hour.</v>
+
+00:31:18.470 --> 00:31:23.210
+<v Mark Rosewater>Or so interviews. I've been getting good at getting things to half an hour or so.</v>
+
+00:31:23.830 --> 00:31:26.780
+<v Randy Buehler>Can be hard to keep me on task like that. That's fun.</v>
+
+00:31:27.190 --> 00:31:36.860
+<v Mark Rosewater>So anyway guys, I can see my desk. So we all know that means this is the end of this, the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So, Randy, I want to thank you for being on the show.</v>
+
+00:31:37.110 --> 00:31:38.200
+<v Randy Buehler>Thanks for having me what's fun.</v>
+
+00:31:38.370 --> 00:31:41.650
+<v Mark Rosewater>And guys, I will see you all next time. Bye bye.</v>

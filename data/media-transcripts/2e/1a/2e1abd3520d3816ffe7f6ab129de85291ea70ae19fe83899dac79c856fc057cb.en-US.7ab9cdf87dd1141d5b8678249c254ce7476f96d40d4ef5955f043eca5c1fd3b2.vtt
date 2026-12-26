@@ -1,0 +1,487 @@
+WEBVTT
+
+00:00:01.440 --> 00:00:18.000
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been asking different people that make magic or have made magic to come on my show. So today I have Donald Smith Jr. So welcome, Donald.</v>
+
+00:00:18.910 --> 00:00:19.820
+<v Donald Smith Jr.>Yo, what's up? I'm Donald.</v>
+
+00:00:19.990 --> 00:00:23.730
+<v Mark Rosewater>So why don't we start by telling people what you do What? What is your job?</v>
+
+00:00:25.390 --> 00:00:35.530
+<v Donald Smith Jr.>Yeah, so I'm on, uh, play design. So we do the competitive balance for limited and standard. And yeah, I mean, that's really the gist of it.</v>
+
+00:00:36.600 --> 00:00:40.530
+<v Mark Rosewater>OK, so let's let's start from the beginning. How did you get into magic?</v>
+
+00:00:41.970 --> 00:01:11.560
+<v Donald Smith Jr.>Alright, so I was in college. I actually started pretty late compared to most professional players and most Wizards employees. So I started in right, went through the original Theros, came out and I've always been like a competitive player at heart. So I, I got like super into the LGS tournament scene, started going to Grand Prix and just kind of worked my way up the the professional chain and then landed up Wizards.</v>
+
+00:01:12.110 --> 00:01:15.480
+<v Mark Rosewater>OK, so you what was your best performance at a pro tour?</v>
+
+00:01:16.850 --> 00:01:19.870
+<v Donald Smith Jr.>Yeah, I got top four at Pro Tour. Either revolt,</v>
+
+00:01:20.610 --> 00:01:34.100
+<v Donald Smith Jr.>that was my best performance and then other than that I don't have any huge finishes, but I changed like a lot of like top 30 twos and whatnot and I actually got a worlds invite so that that's like those 2 are my 2 best accomplishments.</v>
+
+00:01:34.570 --> 00:01:41.620
+<v Mark Rosewater>OK. So one of the things that's very interesting about you is that you have not been playing Magic all that long comparative to a lot of R&amp;D.</v>
+
+00:01:43.020 --> 00:02:12.790
+<v Mark Rosewater>And so one of the things that's very interesting is you, one of the things that I think got you hired is you pick up things very fast. You, you have the ability to sort of very on the fly understand what's working and what's not working. And when we make brand new stuff, that's a really important skill because the brand new stuff, no one played with that before. And it's kind of, I mean, when I think of sort of what you're known for is that you're able to take new things and understand them way, way quicker than most people can.</v>
+
+00:02:14.390 --> 00:02:20.280
+<v Donald Smith Jr.>Yeah, it's a, it's kind of a blessing it of course, but mostly a blessing of like,</v>
+
+00:02:21.020 --> 00:02:22.580
+<v Donald Smith Jr.>yeah, it's super valuable that</v>
+
+00:02:23.410 --> 00:02:33.410
+<v Donald Smith Jr.>I don't really get these like old references. Like the first cards I've saw were from original Innistrad because my cousin gave me his collection that started there. And</v>
+
+00:02:34.650 --> 00:02:43.340
+<v Donald Smith Jr.>yeah, it's just super interesting in the meetings when people throw out these cards from like early 2000s and honestly even like 2008. Just like a black hole for me.</v>
+
+00:02:44.240 --> 00:02:59.210
+<v Mark Rosewater>Yeah, one of the things that's super entertaining, you probably know this, but it's super entertaining for a lot of us in R&amp;D is we love watching you experience the card for the first time. So when we mentioned some famous card, you don't know, like, ohh, I'd give you the one to show you this card, you know,</v>
+
+00:03:00.580 --> 00:03:10.860
+<v Mark Rosewater>and I don't remember what the cards are, but it's like, we'll have we'll have a conversation, we'll say something and you'll go what? And I go, ohh, wait, you've never seen this guy. The book We'll pull out, whatever that that's always a lot of fun.</v>
+
+00:03:12.200 --> 00:03:21.490
+<v Donald Smith Jr.>Yeah, some notable ones that come up is like I think this Dream Halls where it's just like you don't spend any manual on your cards for the rest of the game. And</v>
+
+00:03:22.630 --> 00:03:32.500
+<v Donald Smith Jr.>it also happens to a lot where like I'll pitch a card design for like any set design or vision design meeting and people be like, oh, it's just like this card from Odyssey or whatever. I'm like,</v>
+
+00:03:33.440 --> 00:03:37.260
+<v Donald Smith Jr.>OK, well I didn't know that. So it's original to me at least.</v>
+
+00:03:37.270 --> 00:03:52.310
+<v Mark Rosewater>So here I'm gonna tell a little story about dream halls cause I may, I may dream halls that you might find entertaining. So I made it just cause we we you know, the pitch cards are from from alliances force while, you know, force. Well, yeah. OK, so</v>
+
+00:03:53.760 --> 00:04:16.680
+<v Mark Rosewater>so there's a lot of back in alliances, we made a cycle of five cards, fortunately was the famous one, but you could pitch another card to cast it. And so I was inspired by that to make an enchantment that just said, well, that's how all spells work. You can just pitch another card to cast it. And when the when there used to be a magazine called, what was the magazine It was</v>
+
+00:04:17.340 --> 00:04:26.110
+<v Mark Rosewater>I'm blinking the magazine. Don't come to me in a second. But anyway, there's a magazine that used to grade the cards and give them for every set. They picked the worst card of the set</v>
+
+00:04:26.730 --> 00:04:36.710
+<v Mark Rosewater>and they picked Dream Halls as the worst card. Ohh, in Inquest magazine they picked they picked Dream Halls as the worst card from I think it was in Stronghold.</v>
+
+00:04:37.390 --> 00:04:49.540
+<v Mark Rosewater>And I remember time going how did I thought this card? I don't know whether it's completely broken, but it might be. How did you pick this as the worst card in the set and later got banned? And I thought that was very funny, so.</v>
+
+00:04:50.900 --> 00:05:00.430
+<v Donald Smith Jr.>Yeah, when I first saw the car and I'm like, wait, why don't you just play like a bunch of card draw spells with this and draw your deck and people like, Yep, that's that's what happened back then. I'm like OK.</v>
+
+00:05:00.580 --> 00:05:14.770
+<v Mark Rosewater>Yeah, it was. We had, we, it took us some time in the early days. We, we made a lot of cards that overrode casting costs and we, that that burned us all. Not that it never burns us now, but it burns a lot more in the past and it burns us now.</v>
+
+00:05:15.650 --> 00:05:17.520
+<v Mark Rosewater>OK, so let's let's talk a little bit about</v>
+
+00:05:18.680 --> 00:05:24.120
+<v Mark Rosewater>what I I wanna get. Like I know people. I mean, we've talked a lot, I've talked about</v>
+
+00:05:25.760 --> 00:05:34.240
+<v Mark Rosewater>sort of what you do, but I, I want, I want to get into what exactly it means to be doing, doing the, the, the end part of design.</v>
+
+00:05:36.110 --> 00:06:05.640
+<v Mark Rosewater>So yeah, let's talk a little bit. OK, so I work on vision design. So we come up with, we're gonna do something that like, OK, let's take, we'll take out Acorus and said Corey is out. OK, so I'm envisioning design and I'm like, is a monster set and there's monsters and you build monsters with mutate and there's companion and cycling and ooh, there's giant monsters everywhere. OK, so I, we come up with that, we hand it off to Dave and then Dave the set designer. And so Dave is like, OK, well,</v>
+
+00:06:05.720 --> 00:06:23.660
+<v Mark Rosewater>Mark had a lot of crazy ideas. I how do we make those crazy ideas more? Yeah, how do we build a set and, and make use of that? And, you know, he took mutate and and massage mutate and figure out how to make companion work, right? And, you know, he took all the ideas that we had envisioned and then brought him to life and like figured out the practicality of it. Right.</v>
+
+00:06:24.530 --> 00:06:30.090
+<v Mark Rosewater>OK, so when you guys get involved, what what do you guys do when it when you're seeing I Cory for the first time?</v>
+
+00:06:31.760 --> 00:06:44.270
+<v Donald Smith Jr.>Yes, I always joke that like the the most common thing we do at work is just to like add, add or subtract toughness from creatures, which is kind of true. But yeah, so we</v>
+
+00:06:45.980 --> 00:06:47.010
+<v Donald Smith Jr.>we</v>
+
+00:06:47.950 --> 00:07:18.020
+<v Donald Smith Jr.>it's hard because it's not like we're just play testing all the time and and doing stuff like adding stats or whatnot. We we do a lot of design work too. So I guess a good example of this would be a luminous Broodmoth actually wrote like a pretty funny in files story about how that came to be. But that was actually kind of like a play designed design. Not that play design made it, but it was, it was the perfectly fine design, but because we're taking</v>
+
+00:07:18.130 --> 00:07:18.830
+<v Donald Smith Jr.>into account</v>
+
+00:07:19.450 --> 00:07:33.970
+<v Donald Smith Jr.>the the whole format of standard, whereas set design really only focus on their set, it ended up being too similar to a pardon in 20. So that's like something we had to do to redesign it and</v>
+
+00:07:34.810 --> 00:07:40.390
+<v Donald Smith Jr.>we just make sure all these pieces, all these game pieces from all the sets and standard just</v>
+
+00:07:41.040 --> 00:07:53.730
+<v Donald Smith Jr.>interact with each other and there's not too much overlap. There's cool synergies and it's a lot of designing around that. Sometimes it's just ability tweaking, but sometimes we do have to like make our own new cards and</v>
+
+00:07:54.970 --> 00:07:56.340
+<v Donald Smith Jr.>do actual design work.</v>
+
+00:07:56.410 --> 00:08:20.520
+<v Mark Rosewater>Yeah, one of the, I, I think the misconceptions a lot of people have about play design is that all you guys do is adjust power level. And while that is something you do, a lot of making things work is, oh, this doesn't work, Let's make the thing that will do the thing we need to do and that there's actually a lot of design done. I mean, that's why design is in play design. There's a lot of design that gets done then,</v>
+
+00:08:22.380 --> 00:08:31.950
+<v Mark Rosewater>so talk a little bit about, I mean, like I use anything for my quarry, but like, give me an example where you go, ohh, we need this and more concrete example of how how you'll craft something.</v>
+
+00:08:34.610 --> 00:08:35.620
+<v Donald Smith Jr.>Yeah,</v>
+
+00:08:37.480 --> 00:09:08.380
+<v Donald Smith Jr.>so this isn't Acoria, but this is a from Pharos. This is what jumps out to me. So we there was like the Orzhov Guild in Ravnica Allegiance and they had afterlife, so a lot of kind of aristocratic game play, death triggers. And we didn't it was a fun deck, but we didn't actually like it just never worked. It never clicked and just the nature of the sets, you know, we have to move on to the next set and</v>
+
+00:09:08.470 --> 00:09:28.070
+<v Donald Smith Jr.>maybe there's not a specific card slot. So when it came to El Dorado and Theros, we we didn't think the sacrifice package, like with all these death triggers was that strong. So we added Witches Oven and Woe Strider to like really tie that together. And that's like an example of something that is flushing out in the real world. Like,</v>
+
+00:09:29.080 --> 00:09:59.110
+<v Donald Smith Jr.>I don't want to say close, like we didn't have the exact deck or whatever, but like we planned that we we had some support with Midnight Reaper and Guilds of Ravnica and just a lot of Orzoff cards. Then we added sacrifice outlets and that's kind of us like going to set the the set leads and saying like, we need these specific elements to tie this package together. And that's like, that's us innocence designing the format, even though we're not like designing specific cards here and there, although we do that too.</v>
+
+00:09:59.580 --> 00:10:02.070
+<v Mark Rosewater>Yeah. I mean, one of the things that I think is,</v>
+
+00:10:04.040 --> 00:10:04.410
+<v Mark Rosewater>I mean,</v>
+
+00:10:05.660 --> 00:10:35.890
+<v Mark Rosewater>when, when I set designers making, they're sad, they're very, very focused on kind of what they're set is doing. They do think about the sets around them, but their main job is bringing their sets of life. And a lot of what I, I know play design does is kind of bring in the perspective of because like when players open up a like a brand new set, they've been playing with it for quite a while. And a lot of the way they treat a new set is how does this new set interact with all my old sets?</v>
+
+00:10:36.180 --> 00:10:48.890
+<v Mark Rosewater>Like I have decks, I've made decks. Well, what, what do I gonna add for my deck from this set? You know, and I think that perspective of what's going on is a very important part. I I'm sort of curious,</v>
+
+00:10:50.800 --> 00:10:57.960
+<v Mark Rosewater>how do you guys handle that? Let's get some of the technical How do you make sure that each new set is gonna play well with what comes before it?</v>
+
+00:10:59.620 --> 00:11:13.530
+<v Donald Smith Jr.>Yeah, it's honestly just a lot of negotiation and it it really is like what most of her job is. Again, we're we're we're not only play testing, we we're crafting and designing an environment. So</v>
+
+00:11:15.260 --> 00:11:18.560
+<v Donald Smith Jr.>I mean, there's so many situations that come up whether it's like,</v>
+
+00:11:19.630 --> 00:11:20.940
+<v Donald Smith Jr.>ohh, your card is</v>
+
+00:11:23.880 --> 00:11:33.870
+<v Donald Smith Jr.>it goes both ways, like ohh, your card. So like with Luminous Broodmoth, this is too similar to the card we already made. So like we really think we should change it to just add more texture to the environment. Sometimes it's</v>
+
+00:11:34.940 --> 00:11:40.830
+<v Donald Smith Jr.>ohh. Maybe this is gonna be too similar to something in a future set and that future set is like it's a</v>
+
+00:11:42.260 --> 00:11:44.620
+<v Donald Smith Jr.>like a really key part to the set. So</v>
+
+00:11:45.490 --> 00:11:46.940
+<v Donald Smith Jr.>kind of for example,</v>
+
+00:11:48.050 --> 00:11:54.550
+<v Donald Smith Jr.>Theros doesn't have too many like like huge auras and there's no like Voltron style gameplay</v>
+
+00:11:55.270 --> 00:12:14.440
+<v Donald Smith Jr.>because that's kind of what mutate was going to do in the set after it. So we didn't want to just like, ohh, here, stack up one creature with a bunch of orders and then the next set, OK, mutate a bunch of creatures on to each other because that's just like similar game play. So that's why the the constellation rewards are more about like going wide, you know, drawing cards, making tokens. And</v>
+
+00:12:15.450 --> 00:12:18.890
+<v Donald Smith Jr.>I like doing just more mid rangey stuff.</v>
+
+00:12:19.790 --> 00:12:20.500
+<v Donald Smith Jr.>And</v>
+
+00:12:23.250 --> 00:12:24.030
+<v Donald Smith Jr.>yeah,</v>
+
+00:12:25.090 --> 00:12:39.410
+<v Donald Smith Jr.>it's, it's a little bit beyond me because it's, it's like we have all this feedback and it's, it's just so day-to-day to me that it's, yeah, go, go like too technical about it, I guess. But I hope those examples at least are somewhat enlightening.</v>
+
+00:12:39.560 --> 00:12:55.690
+<v Mark Rosewater>So also another thing that people might not be aware of is, well, play. The majority of play design is done at the end of the, you know, the end of the design process. You guys actually are involved much earlier. For, for example, whenever I run a vision design team, I normally have a play designer on it</v>
+
+00:12:55.800 --> 00:13:03.480
+<v Mark Rosewater>because I want to make sure that the things we're making can be made appropriately down the road. Talk a little bit about that. I know you've done some of that too.</v>
+
+00:13:04.460 --> 00:13:23.250
+<v Donald Smith Jr.>Yeah, yeah. So again, we're we're play designers, were game designers. So we are on different teams. I'm I'm a vision team with you right now. I was actually on the Acoria set team also. And yeah, we just kind of, we get rotated around between different sets of different part in the process.</v>
+
+00:13:24.800 --> 00:13:34.660
+<v Donald Smith Jr.>It's just, I guess at least for me, I get a lot of value because I like seeing like, ohh, how did we get here? And being in all parts of the process lets me realize that.</v>
+
+00:13:35.500 --> 00:13:47.590
+<v Mark Rosewater>Well, when, when, when you're in a vision design team, when we're looking at raw mechanics, meaning we haven't, we're just coming up with them. What are the things that are important as a play designer? What are you looking out for in a new mechanic?</v>
+
+00:13:48.570 --> 00:13:53.760
+<v Donald Smith Jr.>Yeah. So the the big buzzword we use is knobs, right? So we we want to make sure that</v>
+
+00:13:55.320 --> 00:14:00.840
+<v Donald Smith Jr.>we have opportunities to tweak numbers or or just turned jobs as.</v>
+
+00:14:00.850 --> 00:14:04.030
+<v Mark Rosewater>Well, explain what knobs are. Explain to them what is a knob. What does that?</v>
+
+00:14:04.040 --> 00:14:22.550
+<v Donald Smith Jr.>Mean so a knob is just like something we could turn up or down. Basically it's the most obvious knob is a number, right? So if like a power and toughness of a creature that those are knobs we could turn, we could, we could increase it, decrease it, depending on what we need.</v>
+
+00:14:24.490 --> 00:14:50.830
+<v Donald Smith Jr.>Just like mana costs are huge knob to it's. And that's why I like play designers love activated abilities is because, ohh, we could like really fine tune this car because now we have the mana cost, the power and toughness, and this ability could also cost more, cost less than if you put a number on the ability, like let's say it deals 3 damage. Oh, now we could increase that up or down, but then it's like a puzzle. Whereas it's a lot harder to</v>
+
+00:14:53.520 --> 00:14:55.650
+<v Donald Smith Jr.>like some of the ultimatums, like the</v>
+
+00:14:56.570 --> 00:15:22.380
+<v Donald Smith Jr.>the Sultai Ultimatum in Acoria is like, that card doesn't have many knobs because you're like searching for three monocolored cards and, and like casting two of them. And yeah, you could technically change the number 3, but then the design kind of breaks. And also the ultimatums have a specific casting cost, so you can't change that either. And they're all sorcery. So some cards have a lot of knobs, some cards that and.</v>
+
+00:15:22.500 --> 00:15:23.090
+<v Mark Rosewater>Right, so we.</v>
+
+00:15:23.100 --> 00:15:23.940
+<v Donald Smith Jr.>Have to have both.</v>
+
+00:15:23.990 --> 00:15:26.590
+<v Mark Rosewater>As you pointed out, so numbers are knobs</v>
+
+00:15:26.890 --> 00:15:56.930
+<v Mark Rosewater>and here's some other examples of kind of knobs is like whether it's an instant or a sorcery, for example, like you were saying you were locked into a sorcerer, but one of the ways to make a card more powerful is to make an instant or make or make it a little weaker is to make it a sorcery. We also have a lot of effects. Like for example, let's say we're doing a bounce effect. Well, I could just bounce. I the what I can target is, is is a knob, right? If I just hit a creature versus hit a non land permanent, for example, Also how strong the effect is, You know, am I going to bounce</v>
+
+00:15:57.000 --> 00:16:10.310
+<v Mark Rosewater>creature to your hand and make a bunch of to the top of your library? Having knobs means that there's a there's a lot of different ways to allow people down the road to adjust and change it. OK, so we're making a mechanic.</v>
+
+00:16:10.940 --> 00:16:13.750
+<v Mark Rosewater>You wanna look at knobs? What? What else are you looking for?</v>
+
+00:16:17.220 --> 00:16:18.890
+<v Donald Smith Jr.>Honestly, just play pattern.</v>
+
+00:16:21.440 --> 00:16:48.590
+<v Donald Smith Jr.>I just, yeah, I wanna make sure it's interactive. I don't like, I like to envision, OK, if if you were to build a, whether it's competitive or casual, if you were to build a deck around this mechanic, like what would that deck play like? Like let's say you just had as many cards with the mechanic as reasonable into this one deck is. Is that deck going to be super slow? Is it going to like lock you out the game? Is it going to, you know, kill you on turn 3 or whatever?</v>
+
+00:16:50.110 --> 00:16:52.020
+<v Donald Smith Jr.>They just kinda,</v>
+
+00:16:52.890 --> 00:16:57.340
+<v Donald Smith Jr.>I just have to like conceptualize like what would a deck built around this be? And</v>
+
+00:16:58.350 --> 00:17:13.620
+<v Donald Smith Jr.>it's, you know, that's just the game, right? So I'm just envisioning how the game plays out. So it, it gets kind of complicated and it, I just get into my own head and start daydreaming more or less. But at the end of result is like, OK, is it fun? You know so.</v>
+
+00:17:13.630 --> 00:17:16.920
+<v Mark Rosewater>Plays well. Another thing that I know that goes on is</v>
+
+00:17:18.300 --> 00:17:28.700
+<v Mark Rosewater>one of the problems sometimes that the vision designers have is we play the mechanic as we want it to be played rather than necessarily what would optimize it.</v>
+
+00:17:29.690 --> 00:17:33.750
+<v Mark Rosewater>Ohh, yeah, yeah. And so talk a little bit about of optimization of mechanics.</v>
+
+00:17:35.110 --> 00:17:36.040
+<v Donald Smith Jr.>Yeah, so</v>
+
+00:17:37.230 --> 00:18:04.180
+<v Donald Smith Jr.>yeah, it's interesting that you bring that up because like that's just second nature to me because I started Magic in like 3 months after playing Magic casually. I was like OK, I want to play tournament. So yeah it's just like when I'm imagining these decks, it's yeah, have no concept of like, oh, it would be cool if it did this. I'm like no, this is the mechanic in front of me. I will build the most savage cutthroat competitive deck. I can. You know, the cards aren't fleshed out yet, but like</v>
+
+00:18:05.160 --> 00:18:14.150
+<v Donald Smith Jr.>you, you still get a sense of like, if someone was trying to win a tournament with this mechanic, what would that look like? And sometimes that's fun, and sometimes that's not.</v>
+
+00:18:14.660 --> 00:18:32.740
+<v Mark Rosewater>Yeah, one of the things I I talk a lot about is how you have to put the fun where the strategy is. Meaning that you the correct way to play the card has to be the fun way. That if there's a fun way and a powerful but not fun way, people will play the powerful version even with less fun.</v>
+
+00:18:34.020 --> 00:18:56.680
+<v Donald Smith Jr.>Yeah, for sure that that is like we have so many conversations on the card by card basis with that. Like we know some cards are stronger than others, but at the end of the day, we ask, is this the fun place to put strength in? Is this the fun? Is this a fun card that we know people will play? So yeah, that's that's like a really fundamental play design question.</v>
+
+00:18:57.710 --> 00:19:14.670
+<v Mark Rosewater>Right, Like one of the things. So here's an interesting concept. The idea that a set only gets so much power in it that you know that everything can't be the best that it can be, that you have to pick and choose where to put it. So expanding that a little bit, like how did you decide what gets to be the best cards in the set?</v>
+
+00:19:16.320 --> 00:19:17.240
+<v Donald Smith Jr.>Yeah. So</v>
+
+00:19:17.950 --> 00:19:28.410
+<v Donald Smith Jr.>we, we have this process where we kind of like assign like a loose probability of how, how likely we think it's just, is gonna show up in standard.</v>
+
+00:19:30.330 --> 00:19:50.900
+<v Donald Smith Jr.>The probability parts really important because we don't have perfect information and like the probabilities like a very big range. Like we, we will think a card is between 33 and 66% to show up, which, which is like within that range. It could be, oh, I, I think it's less than half of the chance to show up or, or over 50% to show up.</v>
+
+00:19:52.640 --> 00:19:59.850
+<v Donald Smith Jr.>And and that's like 1 rating we could give a card and then we have a rating for less than that and a rating for like 66 plus percent.</v>
+
+00:20:01.190 --> 00:20:01.720
+<v Donald Smith Jr.>And</v>
+
+00:20:02.990 --> 00:20:15.730
+<v Donald Smith Jr.>there there's just some, each set has like a certain amount of points allocated to it basically. And and we just kind of divvy that up, but you know, we expect we're not going to get it 100% right. And</v>
+
+00:20:16.910 --> 00:20:20.870
+<v Donald Smith Jr.>it's really just a rough tool to make sure not one set is like</v>
+
+00:20:21.560 --> 00:20:23.190
+<v Donald Smith Jr.>eclipsing another, basically.</v>
+
+00:20:23.890 --> 00:20:26.280
+<v Mark Rosewater>So let's I'll talk a little bit about tools.</v>
+
+00:20:27.740 --> 00:20:33.410
+<v Mark Rosewater>One of my quotes I made a long time ago about Magic design is it it starts an art and it ends the science.</v>
+
+00:20:34.790 --> 00:20:42.190
+<v Mark Rosewater>One of the things I know the play design does a lot is there a lot of tools I you don't need to get into the nitty gritty of the tool to talk a little bit about the kind of tools you guys use.</v>
+
+00:20:43.690 --> 00:20:46.790
+<v Donald Smith Jr.>Yeah. So see we so we have a</v>
+
+00:20:48.300 --> 00:20:52.790
+<v Donald Smith Jr.>what I just described with the probability of it showing up in standard that's called Top 40.</v>
+
+00:20:54.610 --> 00:21:00.620
+<v Donald Smith Jr.>Then we have a quick pointing and limited which is A. We basically</v>
+
+00:21:01.870 --> 00:21:10.360
+<v Donald Smith Jr.>have like different letter grades and like for example, A is equivalent to wind Drake, which is 22 flyer for three.</v>
+
+00:21:12.780 --> 00:21:24.030
+<v Donald Smith Jr.>Even though, just to clarify, just that's it's an A, but that doesn't mean it's like a really good card. It just, it's just the way the quick pointing is works, which is kind of beyond me, but whatever.</v>
+
+00:21:26.220 --> 00:21:27.520
+<v Donald Smith Jr.>So yeah, we</v>
+
+00:21:28.590 --> 00:21:32.580
+<v Donald Smith Jr.>that's like a way to color ballot, like roughly color balance the set. So</v>
+
+00:21:33.800 --> 00:21:56.830
+<v Donald Smith Jr.>ohh, each color could get so many A's, A pluses, B's and C's at common and you just kind of map that up for each rarity and for each color. So that's like a rough way to balance the set just to get it play test ready. Then we have a more in depth version of that called bucket pointing, which is like pretty similar to what pro tour testing teams do or players just pro teams really</v>
+
+00:21:58.530 --> 00:22:28.370
+<v Donald Smith Jr.>where you, you just lay out the whole set, you print the whole set out and you, you just kind of stack rank the cards and you end up with like 20 buckets of, of just like categories that what cars do you think are the strongest? So that's limited. That's constructed. I, I've been doing like format analysis stuff, which is like I map out all the removal spells in a given standard environment and like see oh, how much exiles, what toughness breakpoints or can we easily hit,</v>
+
+00:22:28.600 --> 00:22:30.560
+<v Donald Smith Jr.>how much planeswalker removal do we have?</v>
+
+00:22:32.900 --> 00:22:40.200
+<v Donald Smith Jr.>I'm sure there's more tools honestly, but those are like the the big ones, the the limited, the Top 40 and the quick pointing are like</v>
+
+00:22:41.010 --> 00:22:47.540
+<v Donald Smith Jr.>that's like second nature to us and the removal things more about like tool that I use and that I've developed myself.</v>
+
+00:22:47.850 --> 00:22:59.100
+<v Mark Rosewater>OK, so here's one of my favorite things. As far as I'm concerned, this is my favorite part of your job is I'll make a card and then I'll come over to you and I go, OK, Donald cost this card for me.</v>
+
+00:23:00.890 --> 00:23:02.100
+<v Donald Smith Jr.>Yeah, that that's,</v>
+
+00:23:02.940 --> 00:23:17.110
+<v Donald Smith Jr.>I remember those kind of an infamous question with a Great Designer Search test where, yeah, you just, you just ask play design how much it cost and we'll give you an answer. And you know, we might not be right, but it'll be good enough at least.</v>
+
+00:23:17.320 --> 00:23:32.400
+<v Mark Rosewater>Yeah. Well, so how do you approach that? Because a lot of times when I'm coming to you, I'm coming to you with weird stuff. Because if it's not weird, I probably could figure it out. So if I'm coming to you, it's like, here's something we've never quite done before. How do you know? How do you balance stuff that you've never approached before? How do you do that?</v>
+
+00:23:33.570 --> 00:23:57.420
+<v Donald Smith Jr.>Yeah, so I have kind of two processes. I I try to liken it to a card that we had printed before. That's actually very hard for me because I just don't know that much about the history of magic. I'm learning a lot about the history of magic, but I just don't know if this like obscure uncommon from Mirrodin or whatever. That's just, I just have no insight into that. The other thing is</v>
+
+00:23:58.630 --> 00:24:00.350
+<v Donald Smith Jr.>I just like imagine</v>
+
+00:24:01.350 --> 00:24:06.720
+<v Donald Smith Jr.>this is especially useful for like cards lower on the curve like around 3 to 4 minutes. Like,</v>
+
+00:24:07.460 --> 00:24:12.110
+<v Donald Smith Jr.>OK, what happens if I'm on the play and not play this on curve, like on turn 3?</v>
+
+00:24:13.600 --> 00:24:34.720
+<v Donald Smith Jr.>Like, and then I, I try to think like, OK, if I'm playing against that, like am I like sighing and am I like punching the table? Am I happy? Is it, are we going to like now have an interesting combat phase? Or, you know, just kind of the the like grown meter, I guess you could call it just like, how fun is this car going to be if played on curve?</v>
+
+00:24:36.730 --> 00:24:37.760
+<v Donald Smith Jr.>And then</v>
+
+00:24:38.660 --> 00:24:42.190
+<v Donald Smith Jr.>and then I, I just like again, visualize this game state</v>
+
+00:24:43.630 --> 00:24:57.250
+<v Donald Smith Jr.>and you know, ohh, does it, is it just a four man off? Does it just have to come one turn later? Maybe it does like a little too much damage and kills too many creatures and you know, just turn the knobs from there.</v>
+
+00:24:58.070 --> 00:25:10.330
+<v Mark Rosewater>OK, so I'm gonna ask you a serious question here. So you see me walking up to you. So you know I'm coming to ask you something. Are you kind of excited because I'm gonna ask you something weird? Or are you kind of a little a little intimidated, like, Oh no, what is he gonna ask now?</v>
+
+00:25:11.600 --> 00:25:26.150
+<v Donald Smith Jr.>Normally I'm excited because it's actually for me, pretty like fun break from my desk basically, because I mean, usually you come to me when I'm at my desk doing something and I personally like having like short little 5 minute breaks and</v>
+
+00:25:27.680 --> 00:25:30.430
+<v Donald Smith Jr.>from my work from like typing away in Excel.</v>
+
+00:25:32.360 --> 00:25:54.130
+<v Donald Smith Jr.>I also like look at your facial expression too, to be like, OK, how weird is the car going to be? Because like if you, if you're when you come to me and you, you're just like kind of nonchalant and I can't really read you. I know it's just going to be like, Oh, here's like a a limited card is like tie these things together. But like sometimes you're really exciting. I'm like, OK, this is going to be a spicy rare.</v>
+
+00:25:55.620 --> 00:26:02.960
+<v Mark Rosewater>OK, so here's a question that gets asked a lot. How much are your job is playtesting? What percentage of your job do you think play testing is?</v>
+
+00:26:05.190 --> 00:26:09.900
+<v Donald Smith Jr.>It's so hard because for me to answer that because it it varies week by week.</v>
+
+00:26:11.390 --> 00:26:13.830
+<v Donald Smith Jr.>So ohh, no, I'd say</v>
+
+00:26:17.050 --> 00:26:38.710
+<v Donald Smith Jr.>I take roughly half. So like every for each set. We do like a like kind of a Mox tournament just to like this is a way we wrap up a set and you know, we really just like hammered out a few last things before we introduce a new set into the FL and that that is like actual play testing for like</v>
+
+00:26:39.630 --> 00:26:42.240
+<v Donald Smith Jr.>9090% of that week.</v>
+
+00:26:43.620 --> 00:26:45.090
+<v Donald Smith Jr.>Sometimes it's</v>
+
+00:26:46.470 --> 00:27:05.260
+<v Donald Smith Jr.>it's a lot less so And the tricky thing too is like it's hard for me to disentangle play testing and deck building. So when a, when a new set comes into FL, so like following a tournament, I actually don't play that many games, but I'll be building way more decks just because we have so many new tools.</v>
+
+00:27:06.780 --> 00:27:16.630
+<v Donald Smith Jr.>So that yeah, that's a, it depends if you count deck building as play testing, because if you do, it's actually like probably like 70 to 75% on average.</v>
+
+00:27:18.280 --> 00:27:20.410
+<v Mark Rosewater>How many teams are you on at a time usually?</v>
+
+00:27:21.610 --> 00:27:22.130
+<v Donald Smith Jr.>Um,</v>
+
+00:27:23.530 --> 00:27:24.380
+<v Donald Smith Jr.>see,</v>
+
+00:27:26.540 --> 00:27:32.710
+<v Donald Smith Jr.>my manager usually tries to keep play designers on like one set team and,</v>
+
+00:27:34.490 --> 00:27:48.680
+<v Donald Smith Jr.>and then basically, yeah, play design. And then I might have like floating projects here and there, but like as far as my calendar is, I have one set team. And then outside of that, it's just working on FL, whether it's</v>
+
+00:27:49.620 --> 00:28:07.350
+<v Donald Smith Jr.>thinking about the format, play testing, deck building. And and then a lot of that is also wrapped up into like drafting sets too, because we do do a lot of drafts. I talked mostly about constructive, but like we, we will draft the set of 10/20 times, right?</v>
+
+00:28:08.460 --> 00:28:17.450
+<v Mark Rosewater>Yeah, you mentioned FL real quickly. For those that don't know what that is, it stands for Future Future League, which is the league that about a year ahead, I guess, right, roughly.</v>
+
+00:28:17.600 --> 00:28:18.330
+<v Donald Smith Jr.>Yeah, roughly a.</v>
+
+00:28:18.340 --> 00:28:20.250
+<v Mark Rosewater>Year and</v>
+
+00:28:21.560 --> 00:28:26.830
+<v Mark Rosewater>people always ask this question so explain real quickly the reason is the future. You know why it's the future future league. Do you know Donald?</v>
+
+00:28:27.240 --> 00:28:33.770
+<v Donald Smith Jr.>I heard there's like some story about it used to be the future league but it was like you couldn't change the cards or something.</v>
+
+00:28:33.780 --> 00:28:51.040
+<v Mark Rosewater>Yeah, so we we made the future league and it was six months ahead of time and it proved to be a horrible spot because we could identify problems but not fix them. And so then they moved at six months further. And so it wasn't the future leaning more the future, future league. And that's where it came from.</v>
+
+00:28:51.120 --> 00:28:57.650
+<v Mark Rosewater>And the FI mean no one actually calls it the future future league, just the FFL. But the FFL names Duck so.</v>
+
+00:28:59.510 --> 00:29:07.820
+<v Mark Rosewater>So anyway, we're almost I'm almost to work. Any final thing, last chance? Something that a story or something you you wanted to share?</v>
+
+00:29:11.470 --> 00:29:19.880
+<v Donald Smith Jr.>No, I wish I would have prepared a storage right. I guess go check out the In Files from a Luminous Brutal Story. It's pretty humorous. I had a lot of fun with it.</v>
+
+00:29:21.120 --> 00:29:31.390
+<v Donald Smith Jr.>It's just like that was a card that play design again redesigned and but Dave was the set lead of Ikoria and he's</v>
+
+00:29:32.610 --> 00:29:44.090
+<v Donald Smith Jr.>it's very hard to convince Dave like which is a good and bad thing. It's hard to convince him. But you know when you do have him redesign a card that you really have something special. And Luminous Brood Mother was one of those moments.</v>
+
+00:29:44.790 --> 00:30:06.830
+<v Mark Rosewater>OK, that's cool. Well, anyway, I want to thank you for being here and and representing play design. But it appears I'm I'm approaching my den. So it seems like this is the, as we all know, the end of my drive to work. So instead of talking Magic with Donald, it's time for me to be making Magic. So I want to thank you for joining me Donald, and thank you all for tuning in. So bye, bye.</v>

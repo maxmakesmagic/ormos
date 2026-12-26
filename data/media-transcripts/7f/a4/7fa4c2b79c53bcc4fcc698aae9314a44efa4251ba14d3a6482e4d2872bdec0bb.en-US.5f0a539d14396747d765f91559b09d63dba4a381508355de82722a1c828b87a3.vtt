@@ -1,0 +1,766 @@
+WEBVTT
+
+00:00:00.930 --> 00:00:12.780
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing really fun interviews and I have a fun one today, so I'd like to introduce Christine Sprankle.</v>
+
+00:00:13.170 --> 00:00:18.000
+<v Christine Sprankle>Hello, I'm Christine Sprankle. You may have heard of me, unfortunately.</v>
+
+00:00:18.440 --> 00:00:30.580
+<v Mark Rosewater>It's OK. So let let's see we're going to walk through who is Christine Sprankle and what has she done? That's you are the you are the topic of today's podcast. So the question I've been asking everybody is to start with is</v>
+
+00:00:30.830 --> 00:00:32.060
+<v Mark Rosewater>how did you first come to play Magic?</v>
+
+00:00:33.130 --> 00:00:40.250
+<v Christine Sprankle>I first came to play Magic about a year before Scars of Mirrodin came out.</v>
+
+00:00:41.800 --> 00:00:55.820
+<v Christine Sprankle>It was just a bunch of cards, extra cards that my friend had and I. He helped me throw together a Tasa Orzhov Scion deck because he pretty much had just a bunch of the original Ravnica set</v>
+
+00:00:56.480 --> 00:01:00.190
+<v Christine Sprankle>and it was a hot mess. I didn't understand quite how to use</v>
+
+00:01:01.630 --> 00:01:07.380
+<v Christine Sprankle>some of like the Orzhov Basilica and all that, but I thought you just have to go.</v>
+
+00:01:09.900 --> 00:01:19.690
+<v Christine Sprankle>And yeah, that was a long time. And then I started drafting Scars of Mirrored in, which was really interesting because</v>
+
+00:01:21.510 --> 00:01:27.050
+<v Christine Sprankle>Mirrodin was just weird to learn a lot of magic more in depth when because it was also there</v>
+
+00:01:27.980 --> 00:01:32.040
+<v Christine Sprankle>forex Semana and poison. And it was just I was like, ohh, this is</v>
+
+00:01:33.160 --> 00:01:44.370
+<v Christine Sprankle>this is very different from the taste of deck that I had. And then call blade came out and I was like, this is a terrible game. Second.</v>
+
+00:01:45.970 --> 00:01:46.780
+<v Mark Rosewater>For the game.</v>
+
+00:01:48.630 --> 00:01:52.800
+<v Christine Sprankle>Yeah, because it was just like ohh, now these matches are super long and</v>
+
+00:01:53.860 --> 00:01:54.380
+<v Christine Sprankle>uh,</v>
+
+00:01:55.390 --> 00:02:01.440
+<v Christine Sprankle>but Scars Merrigan was also the reason I started cosplaying Magic because</v>
+
+00:02:02.390 --> 00:02:08.440
+<v Christine Sprankle>I in like my second draft ever, I pulled a Elspeth serial card</v>
+
+00:02:09.070 --> 00:02:10.600
+<v Christine Sprankle>and I fell in love with her.</v>
+
+00:02:10.930 --> 00:02:16.280
+<v Mark Rosewater>OK, so if if I'm correct, he was at Worlds in San Francisco. Do you know what year it was?</v>
+
+00:02:17.150 --> 00:02:18.040
+<v Christine Sprankle>2011.</v>
+
+00:02:18.050 --> 00:02:26.880
+<v Mark Rosewater>2011 OK, so the World Championship is being held in San Francisco. So let's let's tell this story. What? What happened in that world?</v>
+
+00:02:27.070 --> 00:02:39.030
+<v Christine Sprankle>OK, so my friends who all played magic, they were extremely excited about Worlds coming to an area near us. And they were like, oh, we're going to go. We got a hotel room, and I was like, OK,</v>
+
+00:02:39.110 --> 00:02:54.150
+<v Christine Sprankle>that sounds just like, you know, the conventions that I go to, which were like anime and gaming conventions. And I was like, I'm gonna make a costume because that's what I do at conventions. I dress up and I go for the weekend, have fun. And they're like, you shouldn't do that.</v>
+
+00:02:54.930 --> 00:03:02.100
+<v Christine Sprankle>That's not exactly what you do here. You just play magic. Nobody will be dressed up. And I was like, no, no, it'll be fine. It'll be really fun,</v>
+
+00:03:03.610 --> 00:03:10.340
+<v Christine Sprankle>it'll be great. And I've never made an armored costume before, but I'm gonna make this Elspeth chick and it's gonna be great.</v>
+
+00:03:11.090 --> 00:03:20.690
+<v Christine Sprankle>And I spent the longest time on that costume. It was such a mess. It was so hard. My chain mail was just a</v>
+
+00:03:21.430 --> 00:03:29.290
+<v Christine Sprankle>sweater, like a knitted sweater that I had spray painted silver to make it look like chain mail, and I actually like that. But it was so hot.</v>
+
+00:03:29.980 --> 00:03:32.020
+<v Christine Sprankle>And we went to worlds</v>
+
+00:03:32.980 --> 00:03:54.340
+<v Christine Sprankle>and I just remember walking up and there was this huge statue of Jace. I was like, oh, this is so cool. And then I walked past him and like everybody was just staring, like, what is this crazy chick doing here? And I was like, Oh no. And nobody wanted to talk to me. Everybody seemed very afraid of me almost. And.</v>
+
+00:03:55.690 --> 00:03:57.940
+<v Mark Rosewater>But for the record, I wasn't afraid of you.</v>
+
+00:03:58.010 --> 00:04:14.300
+<v Christine Sprankle>No, and that was the thing, though, was a man in a wizard. Magic: The Gathering, you know, Wizards of the Kosher, walks up. And my thought was, Oh no, they're going to ask me to leave right now because I clearly do not belong here.</v>
+
+00:04:15.430 --> 00:04:17.940
+<v Christine Sprankle>And I think that was, I believe that was you.</v>
+
+00:04:18.150 --> 00:04:19.480
+<v Mark Rosewater>OK, what did I say?</v>
+
+00:04:21.230 --> 00:04:30.680
+<v Christine Sprankle>This is like, it was something along the lines of, Oh my God, this is amazing. And can I get like, ask a few questions about what you're doing?</v>
+
+00:04:31.970 --> 00:04:33.680
+<v Christine Sprankle>And then my earring fell apart.</v>
+
+00:04:35.040 --> 00:04:39.590
+<v Mark Rosewater>I also took a picture. I also took a picture with you. Yeah, because I made a comic out of it.</v>
+
+00:04:39.880 --> 00:04:49.210
+<v Christine Sprankle>Yes. And I, I just remember being horrified because like part of my costume was literally like parts of my costume was literally just falling apart as I was walking.</v>
+
+00:04:49.850 --> 00:04:50.820
+<v Christine Sprankle>And</v>
+
+00:04:51.470 --> 00:05:02.860
+<v Christine Sprankle>yeah, once you took a picture with me, it like broke the ice. Everybody saw like I wasn't going to eat them or something. Or I don't even have the sword. So I I wasn't, I didn't feel like I was that threatening, but.</v>
+
+00:05:03.670 --> 00:05:32.650
+<v Mark Rosewater>I here's my memory of it. I'll do my my memory of this story is so I'm at worlds and working at worlds and I see you come up and it's it's immediately that you're dressed up as Elsa. That's right. The costume was amazing. And I just got I really see. I mean, I had been to Comic Con many, many years. I mean, I've seen cosplay. There's tons of cosplay Comic Con. So was it? I wasn't unfamiliar with cosplay. I hadn't seen a lot of magic cosplay, So I just thought that was awesome. So I was very excited.</v>
+
+00:05:33.610 --> 00:05:34.160
+<v Christine Sprankle>Yeah, it was</v>
+
+00:05:35.030 --> 00:05:45.630
+<v Christine Sprankle>worlds was an amazing experience. So like I met a ton of people I and like I said, once you took a picture, a ton of people started asking me for pictures. And I remember</v>
+
+00:05:46.690 --> 00:05:48.330
+<v Christine Sprankle>one of them was</v>
+
+00:05:49.210 --> 00:05:50.980
+<v Christine Sprankle>just this really tall guy</v>
+
+00:05:51.980 --> 00:05:59.210
+<v Christine Sprankle>in a nice like jacket suit. And I took a picture with them and then when I walked back to my friends, they were like, Oh my God,</v>
+
+00:05:59.900 --> 00:06:28.270
+<v Christine Sprankle>that was, do you know who you just took a picture with? And I was like, no, I have absolutely no idea because I'm not into like, I'm just casually playing Magic. I'm just drafting and making night decks and stuff right now with the Scars of Mirrodin. And they're like, oh, those Brian Kibler was the Elspeth guy. And I was like, oh, that's cool. And so I, when I found the picture online, I actually posted it and said I got a picture with that Elspeth guy and that was it</v>
+
+00:06:29.570 --> 00:06:36.940
+<v Christine Sprankle>because I couldn't remember his name. So for a while there's just a picture of me and Brian Kibler. And I just, I was like, ohh, I got a picture with that elbow guy.</v>
+
+00:06:36.990 --> 00:06:44.780
+<v Mark Rosewater>So I wanna I got to back up for a second before we get into your Magic house. Playing. Yeah. How did you get into his playing? How did that start? How did you become a Cos player?</v>
+
+00:06:46.410 --> 00:06:53.380
+<v Christine Sprankle>Way back in high school, I was one of those people that was obsessed with anime and</v>
+
+00:06:55.340 --> 00:07:00.240
+<v Christine Sprankle>I really wanted to be a character from Sailor Moon. And I went to a thrift store</v>
+
+00:07:00.970 --> 00:07:08.900
+<v Christine Sprankle>and got a lot of very mismatched pieces that kind of looks like one of the characters and</v>
+
+00:07:10.740 --> 00:07:19.750
+<v Christine Sprankle>through it together. Back then, there was no like wigs or anything. You couldn't buy costumes. It was very costly, was extremely new</v>
+
+00:07:20.560 --> 00:07:37.850
+<v Christine Sprankle>and that was like in 2004, I believe. And I went to I went trick or treating that year actually as a as a Sailor Moon character. And then the next year we want Mina. Couple friends went to our first convention and I haven't stopped since.</v>
+
+00:07:38.670 --> 00:07:49.520
+<v Mark Rosewater>OK, so you got into cosplaying so OK, so you come to San Francisco, you do your the first magic highs play that I remember. I mean, they're sure other cosplays going, but that's the one that like</v>
+
+00:07:50.480 --> 00:08:01.190
+<v Mark Rosewater>I just in my mind, when I think back, like the first time, I really remember somebody cosplaying and I remember you. That's why I remember. Yeah. So, OK, So what was the next step? You. What happened after after San Francisco?</v>
+
+00:08:03.440 --> 00:08:16.910
+<v Christine Sprankle>I was like, huh, this was a lot of fun, I should try and make another character. Magic is very hard to make cosplay for because you just have these tiny little pictures like the planeswalkers are a little bit better. They get, you know, more</v>
+
+00:08:17.660 --> 00:08:35.970
+<v Christine Sprankle>like space, like more art of them. Umm, but you hardly ever see like the backs of like a lot of the characters. So magic is like, it's great. And then it's like kind of hard at the same time because you just get to fill in the spaces with your own creativity.</v>
+
+00:08:36.860 --> 00:08:37.820
+<v Christine Sprankle>And</v>
+
+00:08:39.050 --> 00:08:45.070
+<v Christine Sprankle>so I was like, I'm gonna make a few more and I'm gonna start going to these GP's with my friends and,</v>
+
+00:08:45.800 --> 00:08:46.400
+<v Christine Sprankle>uh,</v>
+
+00:08:47.630 --> 00:08:59.600
+<v Christine Sprankle>which was really, I just met so many people. I just started meeting so many people. It was so much fun. And I just kept on going to these GP's and then you guys through the Ignite Your Spark contest.</v>
+
+00:09:00.210 --> 00:09:02.300
+<v Mark Rosewater>OK, tell people what was the what was that?</v>
+
+00:09:03.560 --> 00:09:13.460
+<v Christine Sprankle>Ignite Your Spark contest was a like photo and caption contest and it was pretty much, you know, you dress up as a planeswalker and</v>
+
+00:09:14.170 --> 00:09:20.660
+<v Christine Sprankle>it was like, why would you like you were auditioning to be that planeswalker pretty much. And it was just like, why would you, you know,</v>
+
+00:09:21.470 --> 00:09:27.480
+<v Christine Sprankle>make you know the best else path or a Johnny or Nisa and all that? So</v>
+
+00:09:28.350 --> 00:09:40.510
+<v Christine Sprankle>I did a whole photo shoot. I rebuilt like a ton of pieces on my Elspeth and I did a huge photo shoot with a friend from school and I entered and I</v>
+
+00:09:42.190 --> 00:09:43.880
+<v Christine Sprankle>1 The fan favorite</v>
+
+00:09:45.110 --> 00:09:45.840
+<v Christine Sprankle>somehow.</v>
+
+00:09:45.850 --> 00:09:48.700
+<v Mark Rosewater>What? What was it? What product was it? Do you remember what product was tied to?</v>
+
+00:09:48.950 --> 00:09:56.960
+<v Christine Sprankle>Ohh yeah I so the first the first place winner. She got a round trip to any of the packs.</v>
+
+00:09:58.540 --> 00:09:59.400
+<v Christine Sprankle>She</v>
+
+00:10:00.290 --> 00:10:06.280
+<v Christine Sprankle>I think it was a girl. I don't remember now. I'm pretty positive it was because it was mostly girls that entered but</v>
+
+00:10:07.650 --> 00:10:13.020
+<v Christine Sprankle>entered and you got a round trip to any of the packs like Australia packs East.</v>
+
+00:10:13.120 --> 00:10:13.660
+<v Mark Rosewater>That's cool.</v>
+
+00:10:14.210 --> 00:10:24.660
+<v Christine Sprankle>And the fan favorite got a Alienware laptop, which was huge because I didn't have a computer, so it was like a huge thing for me.</v>
+
+00:10:26.790 --> 00:10:33.840
+<v Mark Rosewater>OK, So what what's the gap between you show up at worlds and that your spark column, what was the gap between that?</v>
+
+00:10:35.850 --> 00:10:36.880
+<v Christine Sprankle>Two years I.</v>
+
+00:10:36.890 --> 00:10:44.500
+<v Mark Rosewater>Think And so in the meantime you're going, you're just dressing up as different characters and going to GP's mostly, right.</v>
+
+00:10:45.850 --> 00:10:51.700
+<v Mark Rosewater>So how was everyone a unique character? Did you reuse characters? How are you doing that?</v>
+
+00:10:52.270 --> 00:11:02.140
+<v Christine Sprankle>Mostly it was like I didn't have a huge array of costumes for magic at the time, so it was just a lot of repetitive. A lot of Elspeth got a lot of</v>
+
+00:11:03.210 --> 00:11:10.600
+<v Christine Sprankle>a huge track run. She was at the beginning. I wore her pretty much every GP at least one day.</v>
+
+00:11:11.930 --> 00:11:13.250
+<v Mark Rosewater>Other early characters you did.</v>
+
+00:11:13.780 --> 00:11:19.990
+<v Christine Sprankle>I did Liliana also her because soon after that it was her.</v>
+
+00:11:22.700 --> 00:11:24.990
+<v Christine Sprankle>Ohh I just blanked all the names, that was so funny.</v>
+
+00:11:25.400 --> 00:11:26.020
+<v Mark Rosewater>You talking?</v>
+
+00:11:26.780 --> 00:11:43.860
+<v Christine Sprankle>Yeah, like Innistrad came out, so her new look came out and I was like, ohh, I like that one. I made the. I made that. And then I made Eternal Witness because I used that card a lot for awhile and I just loved the art on that. And I wanted to try and make a</v>
+
+00:11:45.590 --> 00:11:53.350
+<v Christine Sprankle>more, even though she's not an elf, more elf looking creature. And then I can't remember what which like I did a couple more</v>
+
+00:11:54.430 --> 00:11:55.320
+<v Christine Sprankle>Hi</v>
+
+00:11:57.190 --> 00:12:01.140
+<v Christine Sprankle>well, and I can't remember exactly the timeline because it was just that was a while ago now.</v>
+
+00:12:01.210 --> 00:12:05.180
+<v Mark Rosewater>OK, OK, so let's get back to the OK, So you know your spark, you do the fan favorite.</v>
+
+00:12:06.590 --> 00:12:11.220
+<v Mark Rosewater>So what's the gap between that and you started to work with Wizards? Because I know you start doing some stuff with us.</v>
+
+00:12:11.490 --> 00:12:15.450
+<v Christine Sprankle>Yeah, because soon the first Theros was coming out</v>
+
+00:12:16.900 --> 00:12:37.540
+<v Christine Sprankle>and I get an A random e-mail from a Wizards of the Coast employee and they said have you know, would you be interested in going to a pro tour? And I was like, I guess I'm not. I I've never been. And I don't play magic at that level or anything. They're like, yeah, we would love to have you there as Elspeth and</v>
+
+00:12:39.090 --> 00:12:41.760
+<v Christine Sprankle>and that one was in Dublin, Ireland.</v>
+
+00:12:41.990 --> 00:12:42.700
+<v Mark Rosewater>Oh, that's cool.</v>
+
+00:12:42.970 --> 00:12:46.630
+<v Christine Sprankle>And that was like one of my first. That was my first time like over</v>
+
+00:12:47.590 --> 00:12:53.870
+<v Christine Sprankle>in Europe and stuff, and it was a super long flight. I was so nervous because I wasn't sure if my costumes would make it</v>
+
+00:12:54.690 --> 00:13:02.880
+<v Christine Sprankle>if my like, if one of my suitcases didn't make it, I was like, what's the point of me being there with no costumes? It was absolutely nerve wracking.</v>
+
+00:13:02.950 --> 00:13:05.590
+<v Mark Rosewater>Yeah, so do you play more than yourselves with?</v>
+
+00:13:06.590 --> 00:13:08.670
+<v Christine Sprankle>I brought Elspeth,</v>
+
+00:13:09.790 --> 00:13:10.760
+<v Christine Sprankle>um,</v>
+
+00:13:11.920 --> 00:13:18.110
+<v Christine Sprankle>I believe, I think I brought Liliana. I'm not sure if I brought Liliana that one. And</v>
+
+00:13:20.070 --> 00:13:22.300
+<v Christine Sprankle>who else did I bring? I brought somebody.</v>
+
+00:13:22.310 --> 00:13:26.210
+<v Mark Rosewater>Yeah, it's. Well, let's talk about the event. So you go to the event. What happens at the event?</v>
+
+00:13:29.040 --> 00:13:43.190
+<v Christine Sprankle>I go to the event and ohh, my gosh, that was so cool. The way that like Pro Tours are set up, it's very different there. There was just a lot of I actually had like a little schedule of just like I had to be here at a certain time.</v>
+
+00:13:44.730 --> 00:13:47.460
+<v Christine Sprankle>Did different interviews for</v>
+
+00:13:48.150 --> 00:13:53.440
+<v Christine Sprankle>the broadcast photo OPS with all the pros.</v>
+
+00:13:54.120 --> 00:13:54.980
+<v Christine Sprankle>And</v>
+
+00:13:56.050 --> 00:13:56.720
+<v Christine Sprankle>then</v>
+
+00:13:58.440 --> 00:13:58.910
+<v Christine Sprankle>just,</v>
+
+00:14:00.700 --> 00:14:19.190
+<v Christine Sprankle>yeah, it was just a lot of talking and taking photos and stand here now stand over here. And then just what's your fate? You know, Elspeth, what's you know, what are we going to expect for you, for you on Ferris? And I'm like, I have no idea. I'm going to be a knight and kill things but.</v>
+
+00:14:20.590 --> 00:14:21.300
+<v Mark Rosewater>Hydro</v>
+
+00:14:24.210 --> 00:14:36.740
+<v Mark Rosewater>OK, so let's have this. OK, so you do the you start you for the we get you for therapist. That's the first time. And then, if I remember correctly, it comes an endless number of things, right?</v>
+
+00:14:37.030 --> 00:14:38.980
+<v Christine Sprankle>Yeah. And then it just like</v>
+
+00:14:40.250 --> 00:14:44.380
+<v Christine Sprankle>just tumbled from there, which I just never expected. It was just,</v>
+
+00:14:45.520 --> 00:14:47.200
+<v Christine Sprankle>I was just trying to,</v>
+
+00:14:49.380 --> 00:14:57.630
+<v Christine Sprankle>you know, I, that's what I did. I just cosplayed. I cosplayed with my friends and stuff. I never expected or never wanted cosplay to turn into anything</v>
+
+00:14:58.340 --> 00:15:02.810
+<v Christine Sprankle>like professional or get paid to do it kind of thing. It was just,</v>
+
+00:15:03.830 --> 00:15:08.440
+<v Christine Sprankle>I just want to make stuff and magic was really, like I said, really fun to make stuff from because</v>
+
+00:15:09.260 --> 00:15:16.920
+<v Christine Sprankle>it was, you know, you get some references and then it was just fill in the blank kind of cosplay. So it was really easy for me to just kind of</v>
+
+00:15:18.100 --> 00:15:33.770
+<v Christine Sprankle>do whatever I felt like. But with this character, like I, I got asked all the time, like what Liliana are you doing specifically? Like what card? It was like, well, I took references from every, you know, all of her cards, like all the artists kind of do it a little different. And</v>
+
+00:15:34.420 --> 00:15:39.230
+<v Christine Sprankle>I just took little bits and pieces from whatever card I liked and then</v>
+
+00:15:40.010 --> 00:15:52.080
+<v Christine Sprankle>filled in the blanks where I couldn't find a piece. And that was my Liliana. And I think that's why I like a lot of Magic cosplay because you get to see the different versions of how people do that character.</v>
+
+00:15:53.040 --> 00:16:03.970
+<v Christine Sprankle>Like if you see my Nisa and then you see Nisa cosplays Nisa, it's they're similar, but you see what like little pieces we we liked and took from and I, I like that a lot.</v>
+
+00:16:04.640 --> 00:16:12.180
+<v Mark Rosewater>Real quickly about some of the more famous characters I know you played. We talked about Elizabeth. I know it's who's your favorite to play?</v>
+
+00:16:14.030 --> 00:16:15.080
+<v Christine Sprankle>Ohh, that's hard.</v>
+
+00:16:15.690 --> 00:16:17.360
+<v Mark Rosewater>What's your top three? I don't know.</v>
+
+00:16:17.490 --> 00:16:23.060
+<v Christine Sprankle>OK, top three top definitely Elspeth, Liliana and Chandra.</v>
+
+00:16:23.290 --> 00:16:27.710
+<v Mark Rosewater>OK, let's talk about each of them. Let's talk about each of those. So</v>
+
+00:16:29.000 --> 00:16:31.200
+<v Mark Rosewater>which you would pick one which we want to talk about first?</v>
+
+00:16:31.800 --> 00:16:34.390
+<v Christine Sprankle>We can talk about Chandra because she's like everybody's favorite.</v>
+
+00:16:34.500 --> 00:16:36.690
+<v Mark Rosewater>OK, well, what's it like cosplaying Chandra?</v>
+
+00:16:37.220 --> 00:16:40.750
+<v Christine Sprankle>I get to be very sassy and</v>
+
+00:16:42.020 --> 00:16:46.050
+<v Christine Sprankle>but that like that ones that probably the easiest for me because it's just very</v>
+
+00:16:46.740 --> 00:16:49.670
+<v Christine Sprankle>me. I guess I don't know, like</v>
+
+00:16:50.310 --> 00:16:56.330
+<v Christine Sprankle>Shonda is just like the easiest she I feel the most comfortable. I don't feel like I have to change a whole lot for it's just</v>
+
+00:16:57.550 --> 00:17:02.420
+<v Christine Sprankle>just be that sassy fiery redhead and I kind of just do what I want.</v>
+
+00:17:02.870 --> 00:17:10.090
+<v Mark Rosewater>Ohh we should stress the thing that people don't realize is not only do you dress up like the character, but then you're in character when you dress up like the character.</v>
+
+00:17:10.100 --> 00:17:17.320
+<v Christine Sprankle>Yeah, like at events like you, you can see when I drop it. Every once in awhile I drop it. But yeah, for the most part,</v>
+
+00:17:19.150 --> 00:17:28.260
+<v Christine Sprankle>at like wizard events specifically, I'm, I'm that. I'm trying to be that character. I'm not, I'm not Christine. I'm trying to be Chandra at that little moment.</v>
+
+00:17:28.350 --> 00:17:36.180
+<v Mark Rosewater>Yeah, it's always fun when I see you at events because you're usually sort of in your character and I love interacting with you in whatever character you're playing. That's always fun for me.</v>
+
+00:17:37.570 --> 00:17:44.820
+<v Mark Rosewater>Like when you're playing, you know, Leon, you're always a little more, you know, making, you know, being a little more. I don't know, the vibe is.</v>
+
+00:17:44.830 --> 00:17:54.480
+<v Christine Sprankle>Different time, yeah. Like most of the time if people come up to me as Liliana, if they're wearing like a blue Manish shirt or something, they ask for a picture. I go, I don't know,</v>
+
+00:17:55.510 --> 00:18:04.120
+<v Christine Sprankle>don't know if I can be seen in pictures with that shirt. That's not really part of my brand. You know, I don't really, I don't really go for that. And then</v>
+
+00:18:05.310 --> 00:18:24.510
+<v Christine Sprankle>I've even said just straight up no, just as like a joke for some people there if they have like a Jay shirt on or yeah, something else that pictures. I almost never smile because she doesn't ever really smile. And people go, why, you know, can you smile? And I'm like, what is there to smile about? Like yes.</v>
+
+00:18:26.030 --> 00:18:27.650
+<v Mark Rosewater>Life is endless problems.</v>
+
+00:18:27.740 --> 00:18:28.570
+<v Christine Sprankle>Yeah.</v>
+
+00:18:30.710 --> 00:18:35.900
+<v Mark Rosewater>OK, so we talked about that you they used Chandra is is a costume Chandra was that hard to make?</v>
+
+00:18:36.690 --> 00:18:38.840
+<v Christine Sprankle>Yeah, So the first one</v>
+
+00:18:40.370 --> 00:18:47.540
+<v Christine Sprankle>because I've made a couple of her now, but like the two main armor ones that I had, they were both pretty hard. It's a.</v>
+
+00:18:48.840 --> 00:18:49.630
+<v Christine Sprankle>It's just</v>
+
+00:18:51.580 --> 00:18:58.970
+<v Christine Sprankle>it's weird, she has a bunch of tubes that kind of lead to nowhere but just sticking out. And a lot of the</v>
+
+00:19:00.310 --> 00:19:17.420
+<v Christine Sprankle>a lot of fantasy armor it just like somehow it's just on your body just met like either magically floating on your shoulders or it's skin tight, but it moves effortlessly, you know, with your body. So hers was kind of hard. The chain mails, the pain,</v>
+
+00:19:18.620 --> 00:19:23.650
+<v Christine Sprankle>it gets heavy. Even though I have like a aluminum chainmail shirt, after</v>
+
+00:19:24.340 --> 00:19:40.030
+<v Christine Sprankle>8 hours of wearing it, that 5 LB shirt feels like it's £1,000,000. So you like, there's a couple of photos and it's funny, you could just see where my shoulders are just slowly like wilting. Yeah, as the day goes on and I just, it's like not, I'm not even like conscious about it.</v>
+
+00:19:41.900 --> 00:19:47.720
+<v Christine Sprankle>The Kaladesh 1 was really hard because I had a a very short time to make it. I had about</v>
+
+00:19:48.440 --> 00:19:51.110
+<v Christine Sprankle>two weeks to make that one. Hmm, cause</v>
+
+00:19:51.950 --> 00:20:04.700
+<v Christine Sprankle>weren't sure exactly what we were going to do for the packs Kaladesh and how we were going to introduce Shondra. They were like, at first they just wanted regular Chandra and then they wanted her new art costume.</v>
+
+00:20:05.350 --> 00:20:10.530
+<v Christine Sprankle>So that was like, OK, I need to get this out. And it was just two weeks of me trying to figure out</v>
+
+00:20:11.760 --> 00:20:17.110
+<v Christine Sprankle>that costume and I messed up on a couple of pieces. I started crying and then.</v>
+
+00:20:17.500 --> 00:20:26.250
+<v Mark Rosewater>How so? Let's take this a little bit. So cosplaying something that people don't realize is some of it is finding things and some of it is making things right.</v>
+
+00:20:26.260 --> 00:20:33.010
+<v Christine Sprankle>Yeah, So there are some people who say like cosplay, it's just you make everything. That's</v>
+
+00:20:33.680 --> 00:20:45.930
+<v Christine Sprankle>that's if you're very hardcore and you don't have to. I'm I'm a huge advocate of because like I was when I started Cosby, like I said, it was a long time ago and you couldn't buy things. Like, there wasn't even wigs at the time, except like</v>
+
+00:20:46.590 --> 00:20:50.110
+<v Christine Sprankle>around Halloween time, that was the only time you could get wigs.</v>
+
+00:20:50.780 --> 00:20:51.360
+<v Christine Sprankle>So</v>
+
+00:20:53.110 --> 00:21:03.860
+<v Christine Sprankle>back then everybody was just used to kind of piercing it together, just, you know, grabbing random things and trying to just alter them into it. So that's what I'm used to and</v>
+
+00:21:05.400 --> 00:21:13.020
+<v Christine Sprankle>Shondra was I made most of it, like all of the armor, the chain mail I got off of Etsy because I can't make chain mail.</v>
+
+00:21:15.110 --> 00:21:18.930
+<v Christine Sprankle>And like you know, I just bought some pants off of</v>
+
+00:21:19.670 --> 00:21:29.060
+<v Christine Sprankle>Amazon and all that and I just made the rest out of foam and a thermoplastic which is heat activated plastic</v>
+
+00:21:29.960 --> 00:21:34.450
+<v Christine Sprankle>called war blow and a lot of hot glue and tears.</v>
+
+00:21:37.210 --> 00:21:44.300
+<v Mark Rosewater>OK, how? We talked a little bit about Sean Ross moved to Liliana. How? How hard, How hard is it to play Liliana? How hard is it to make her costume?</v>
+
+00:21:45.090 --> 00:21:52.210
+<v Christine Sprankle>So the first one I made was, it was so hard, the Steve Argyle one especially because the corset,</v>
+
+00:21:53.130 --> 00:21:55.930
+<v Christine Sprankle>it's like such a weird corset. It doesn't quite</v>
+
+00:21:57.030 --> 00:22:05.920
+<v Christine Sprankle>do what a course that's supposed to do. Like it doesn't work in real life really. It's just very awkward. And I remember actually meeting C for the first time at</v>
+
+00:22:06.830 --> 00:22:09.280
+<v Christine Sprankle>the first GP Las Vegas,</v>
+
+00:22:10.660 --> 00:22:20.490
+<v Christine Sprankle>and I actually walked up to him as Liliana. And I was like, this was the one of the hardest costumes I've ever had to sew. And I hated it. And he was like, I'm sorry,</v>
+
+00:22:21.750 --> 00:22:31.360
+<v Christine Sprankle>but I pretty much just sat there and ragged on him for a second, just like venting my frustrations of how hard that Liliana costume was.</v>
+
+00:22:33.440 --> 00:22:33.940
+<v Christine Sprankle>But</v>
+
+00:22:35.560 --> 00:22:37.660
+<v Christine Sprankle>she she's really fun to play</v>
+
+00:22:38.810 --> 00:22:39.400
+<v Christine Sprankle>and</v>
+
+00:22:40.930 --> 00:22:46.550
+<v Christine Sprankle>that's like the one I get to. I feel like I can get away with just saying a few. Not like mean things, but way</v>
+
+00:22:47.600 --> 00:22:49.070
+<v Christine Sprankle>way sassier.</v>
+
+00:22:50.110 --> 00:23:00.410
+<v Christine Sprankle>I'm pushing the limit of the Wizards Hasbro PG thing as much as possible just because I feel that's what Liliana would do. She would just try and push her limits as much as possible.</v>
+
+00:23:00.420 --> 00:23:04.030
+<v Mark Rosewater>She has the boundary pusher and then what's it like playing Elspeth?</v>
+
+00:23:04.940 --> 00:23:05.490
+<v Christine Sprankle>Elspeth,</v>
+
+00:23:06.870 --> 00:23:13.980
+<v Christine Sprankle>that's the one. That's the best one. I'm tired because she's so stoic. I feel like that's Elspeth. She's just tired of everything.</v>
+
+00:23:16.180 --> 00:23:21.890
+<v Christine Sprankle>Like I say, I try to hardly ever smile in that costume because she there's like no pictures of her ever smiling.</v>
+
+00:23:21.900 --> 00:23:23.230
+<v Mark Rosewater>Yeah, I don't know if she smiles. I don't.</v>
+
+00:23:23.360 --> 00:23:30.340
+<v Christine Sprankle>Yeah, she's not a very happy character, unfortunately. She's very stoic. I love having a giant sword</v>
+
+00:23:31.150 --> 00:23:39.300
+<v Christine Sprankle>and then the giant sword on his stick later on. That was like, my favorite part was just having this huge sword to just hold.</v>
+
+00:23:40.090 --> 00:23:40.680
+<v Christine Sprankle>Um,</v>
+
+00:23:41.740 --> 00:23:44.820
+<v Christine Sprankle>but she was like, she's very, she's the hottest though</v>
+
+00:23:45.690 --> 00:23:46.500
+<v Christine Sprankle>armor wise.</v>
+
+00:23:46.510 --> 00:23:47.640
+<v Mark Rosewater>The costumes? The hottest?</v>
+
+00:23:47.710 --> 00:23:55.860
+<v Christine Sprankle>Yes, like I just everything with her. She is always the warmest costume I have to wear.</v>
+
+00:23:56.510 --> 00:23:56.980
+<v Christine Sprankle>But</v>
+
+00:23:58.440 --> 00:24:08.110
+<v Christine Sprankle>I don't know she, I think she's like one of yeah, she's one of my all time favorites. There's just something special I have with that with like with her now, I don't know exactly. I can't quite put it into words.</v>
+
+00:24:08.120 --> 00:24:10.570
+<v Mark Rosewater>But you always remember your first magic cosplay.</v>
+
+00:24:10.700 --> 00:24:13.590
+<v Christine Sprankle>Yeah, that kind of thing. She's very special to me.</v>
+
+00:24:14.850 --> 00:24:18.860
+<v Mark Rosewater>Otherwise, you brought up, I'm curious and I've seen you play a bunch of times, is Nessa what it's like to play Nisa?</v>
+
+00:24:19.410 --> 00:24:20.740
+<v Christine Sprankle>Nisa is really fun.</v>
+
+00:24:22.470 --> 00:24:30.040
+<v Christine Sprankle>She's such a polarizing character, especially cause like her character was very different there for a while at 1st and then she kind of had a,</v>
+
+00:24:31.870 --> 00:24:36.390
+<v Christine Sprankle>I don't know, a reawakening or a redesign pretty much of just how her character</v>
+
+00:24:38.740 --> 00:24:43.570
+<v Christine Sprankle>interacted with a lot of other, you know, yeah, planes, walkers and stuff. She</v>
+
+00:24:44.600 --> 00:24:47.130
+<v Christine Sprankle>she was quite Snooty at 1st and kind of.</v>
+
+00:24:47.200 --> 00:24:47.930
+<v Mark Rosewater>Yeah.</v>
+
+00:24:48.160 --> 00:24:54.510
+<v Christine Sprankle>Haughty and rude. And then she went to, I wouldn't say hippie, but kind of more hippyish. The hippie elf.</v>
+
+00:24:54.580 --> 00:24:55.040
+<v Mark Rosewater>Yeah.</v>
+
+00:24:55.500 --> 00:24:56.910
+<v Christine Sprankle>And so she was</v>
+
+00:24:58.480 --> 00:25:04.620
+<v Christine Sprankle>really, really fun to play because it's just you just be an elf and elves are just. So</v>
+
+00:25:05.600 --> 00:25:07.880
+<v Christine Sprankle>it's relaxing almost. You're just very</v>
+
+00:25:09.020 --> 00:25:11.150
+<v Christine Sprankle>going with the flow and</v>
+
+00:25:12.920 --> 00:25:15.570
+<v Christine Sprankle>one of my coldest costumes though I will have to say.</v>
+
+00:25:15.620 --> 00:25:17.190
+<v Mark Rosewater>And she requires makeup, right?</v>
+
+00:25:17.540 --> 00:25:23.210
+<v Christine Sprankle>A lot and OHH and I have for cause I did the world Waker version mostly.</v>
+
+00:25:24.340 --> 00:25:50.760
+<v Christine Sprankle>Um, so a lot of body paint and face paint. And then I got the giant sclera contact lenses. They're called where it covers your entire eye green and those are intense to put in if you've never, they're like putting in contacts, but like even harder. You have to basically pull your top eyelid up, shove the contact up under that,</v>
+
+00:25:51.500 --> 00:26:16.160
+<v Christine Sprankle>pull your bottom lid down, and then pull it down so it's completely in your eye. Wow. And there's actually like a warning on it to not wear it over like 5 hours just because your eyes aren't getting as much oxygen. You have to use a lot of eye drops to keep it moisturized. And then usually the next day I like no matter what my eyes are red and I look like I haven't slept and it's just the contacts.</v>
+
+00:26:16.800 --> 00:26:21.490
+<v Mark Rosewater>OK. So one thing I want to talk about, because we're not, we have not too much time.</v>
+
+00:26:21.570 --> 00:26:31.120
+<v Mark Rosewater>That is one of the things that I found really interesting is we go back to 2011, you know, to worlds you show up to now.</v>
+
+00:26:32.010 --> 00:26:46.180
+<v Mark Rosewater>When you showed up in costume, that was not a thing you saw at magic events. It was very rare is the magic events. Now you see cosplayer every magic event. So talk a little bit about that transition with the scene, the transition from cosplay being not being a thing to being a thing.</v>
+
+00:26:47.760 --> 00:26:50.500
+<v Christine Sprankle>Yeah, it's weird because like now I have like this,</v>
+
+00:26:51.270 --> 00:26:59.830
+<v Christine Sprankle>people keep on calling me like the godmother. I feel, I feel like a gangster. Now it's just Godmother of Magic cosplay, but</v>
+
+00:27:01.740 --> 00:27:15.100
+<v Christine Sprankle>it's it's really amazing. Honestly, I wish I had that. Like, I wish that it was like that in the beginning for me, because now there's such a support system for the cosplayers. It's</v>
+
+00:27:16.230 --> 00:27:22.960
+<v Christine Sprankle>because I, I do have to say when I first, like when pictures started popping up online of me as Elspeth,</v>
+
+00:27:23.920 --> 00:27:29.420
+<v Christine Sprankle>it was really positive. But there's also, you know, there's always the negative that's with it. And</v>
+
+00:27:30.310 --> 00:27:34.660
+<v Christine Sprankle>I pretty much had to like kind of deal with it alone because there's nobody really else that was</v>
+
+00:27:35.510 --> 00:27:37.700
+<v Christine Sprankle>doing what I was doing. There was no</v>
+
+00:27:38.960 --> 00:27:45.150
+<v Christine Sprankle>like support system of other cosplayers, you know, understanding what you know. We do and</v>
+
+00:27:46.060 --> 00:27:48.590
+<v Christine Sprankle>all that. So I have to say it's really,</v>
+
+00:27:50.340 --> 00:27:54.000
+<v Christine Sprankle>I don't know, because I've had a lot of people come up and say you inspired me to do this costume and it</v>
+
+00:27:54.720 --> 00:28:08.490
+<v Christine Sprankle>I don't. And it's weirdly like inspiring to me to to to see just so many more people cosplaying because it's just all it is, is just a self-expression of just the love of the game, the character. So it just,</v>
+
+00:28:09.160 --> 00:28:19.190
+<v Christine Sprankle>it gives me like fuzzy feelings. I don't know, I feel just and I, I just want to say I'm so sorry to all the cosplayers that now you have to spend money on Magic cards and Magic cosplays.</v>
+
+00:28:19.720 --> 00:28:20.200
+<v Mark Rosewater>So</v>
+
+00:28:21.620 --> 00:28:28.000
+<v Mark Rosewater>wrap up, what do you have to say to somebody out there that's never done cosplay but is but is interested in the idea?</v>
+
+00:28:29.220 --> 00:28:49.830
+<v Christine Sprankle>So you don't have to make it. It's totally OK if you didn't make your costume. Nobody actually cares except they're really mean, Snooty people. Do whatever makes you happy. Especially choose a character that that resonates with you because you'll go that extra mile, especially when you're wearing it and making it to just really bring out that character.</v>
+
+00:28:50.730 --> 00:29:04.220
+<v Christine Sprankle>And the biggest thing is just have fun. Don't take it serious. Like we're just playing dress up. It's it's really not that serious. Just have fun. That's all it is. That's like what magic is. Just have fun.</v>
+
+00:29:05.800 --> 00:29:14.710
+<v Mark Rosewater>Well I am almost to my desk so we need to wrap up but is there any final thoughts you have but before we before we wrap up for the day?</v>
+
+00:29:15.420 --> 00:29:16.080
+<v Christine Sprankle>Um,</v>
+
+00:29:18.350 --> 00:29:19.120
+<v Christine Sprankle>I don't know.</v>
+
+00:29:20.740 --> 00:29:29.930
+<v Mark Rosewater>I mean, it's, let me say something and you can respond is one of the things that I've enjoyed with my interaction with you and you I've interacted a lot over the years is</v>
+
+00:29:31.750 --> 00:29:58.740
+<v Mark Rosewater>it's always a joy to see you cosplaying like the, the, the, I mean, not only are you very good at it, but you, you clearly enjoy it. And so it is, it always, is it, it always brightens my day when, when I get to see you doing cosplay. So like I, I've really, really enjoyed as much interaction if I I've had with you, I've just, you've always been like a, a ray of sunshine for me. So I I enjoy that.</v>
+
+00:30:00.610 --> 00:30:01.060
+<v Christine Sprankle>Boom,</v>
+
+00:30:02.090 --> 00:30:03.280
+<v Christine Sprankle>hope you're all emotional.</v>
+
+00:30:04.710 --> 00:30:05.260
+<v Christine Sprankle>Um</v>
+
+00:30:06.880 --> 00:30:15.810
+<v Christine Sprankle>ohh God, uh yeah. Honestly, that's the biggest thing. I feel like there's people out there who think I have like some weird ulterior motive of just like</v>
+
+00:30:16.590 --> 00:30:29.220
+<v Christine Sprankle>I, you know, I'm doing cosplay for some weird reason and it's just, I literally just wanna make something or try and make it like these weird fantasy things. I want to just try and make it in real life and then</v>
+
+00:30:30.280 --> 00:30:35.010
+<v Christine Sprankle>just go and have fun with people. I, I'm, I'm not there for</v>
+
+00:30:35.610 --> 00:30:43.130
+<v Christine Sprankle>the hardcore magic part. I'm there for the gathering part and I'm just trying to make that gathering part all the more fun. That's it</v>
+
+00:30:44.390 --> 00:31:07.280
+<v Christine Sprankle>and I'm glad like it, it gets across, you know, like it makes me super happy if like you have no idea, like that's all I wanna do. Like when I have a little kid come up to me and I've had so many events come up to me and go Oh my God, Liliana, you're my favorite. And just being able to sit there as Liliana and interact with like a little kid or new player. It's</v>
+
+00:31:07.970 --> 00:31:22.870
+<v Christine Sprankle>it sounds so corny, but it is the best feeling ever. You it's just, it's undescribable. You get this connection like no other and that's why I do it. I just want to make stuff and do that. Just have fun and make people happy and smile.</v>
+
+00:31:23.940 --> 00:31:43.350
+<v Mark Rosewater>OK, well, that's that's a great place to end. That's that's a great sentiment. And I hope all everybody out there who is thinking of like who, who sort of kind of wants to cosplay but somehow is afraid or feels that it it it won't be something that can be a positive experience. I'm hoping your podcast today says go do it, go dress up, it's fun. Enjoy.</v>
+
+00:31:44.770 --> 00:31:48.470
+<v Christine Sprankle>Or just do it. It's fun. It that's all it is. Have fun.</v>
+
+00:31:49.480 --> 00:32:04.110
+<v Mark Rosewater>So anyway, guys, I, I'm, I'm arriving at my desk. So we have to, we have to wrap up the show here. And, and when I get to my desk, we all know what that means. It means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. But I want to thank you, Christine, for being with us.</v>
+
+00:32:04.750 --> 00:32:07.670
+<v Christine Sprankle>Thank you so much for having me, I really appreciate it.</v>
+
+00:32:07.990 --> 00:32:11.540
+<v Mark Rosewater>And draw you. I will see you next time. Bye bye.</v>

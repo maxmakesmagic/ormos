@@ -1,0 +1,520 @@
+WEBVTT
+
+00:00:01.060 --> 00:00:29.530
+<v Mark Rosewater>I'm pulling away from the parking lot. We all know what that means. It's time for another Drive to Work and I dropped my daughter off at camp. OK, so today is another in my lessons learned series. So this is where I talked about it that I let her cola the design for and I talk about all the lessons I learned from making it. So we are talking today about war of the spark. So that was quite the, the, the learning lesson. So</v>
+
+00:00:30.990 --> 00:00:49.310
+<v Mark Rosewater>I recently did a podcast all about the Bolas arc. And so I talked a little bit about this, but we go a little more in depth on on War of the spark. So OK, we started because Doug Beyer had made the outline for the story. And the ending of the story was</v>
+
+00:00:50.110 --> 00:00:58.080
+<v Mark Rosewater>a grandiose giant planeswalker war where the Gatewatch in mini Allies were taking on Nicol Bolas.</v>
+
+00:00:59.490 --> 00:01:17.380
+<v Mark Rosewater>And when Doug first pitched this, I, we first pitched it, I remember saying to him as a, as a writer, wow, that's exciting. That's an exciting ending to the story. That is a capper, you know, because we it was a three-year story in the making and we wanted a big glorious ending. And I said that really sounds cool,</v>
+
+00:01:18.290 --> 00:01:40.220
+<v Mark Rosewater>but as a designer, as the guy who has to design this, I don't know how to do it. I mean, I only normally the set we have, you know, a normal non corset, we'll have 3 mythic rare planeswalkers. And I'm like, I'm not sure how exactly you get planeswalker war when I only get 3 planeswalkers. But I said OK, well we'll figure. We'll figure it out.</v>
+
+00:01:41.610 --> 00:01:55.930
+<v Mark Rosewater>Um, so when we first started making it, the thing I really latched onto was we talked about how it was an event set, meaning normally we focus on where we are, but this set, OK, for the previous block</v>
+
+00:01:57.140 --> 00:02:25.250
+<v Mark Rosewater>on the previous two sats, we're basically going to be us doing normal Guild Ravnica. We've done Ravnica as you experience Ravnica, the fact that we're still here and remember when I started making this, this was going to be milk and cookies is going to be a large set down a small set. And it ended up being just a large set. But when I started, it was both. And so I had a block worth of stuff to do. And I'm like, OK, well, what if it being an event meant that there was some</v>
+
+00:02:26.160 --> 00:02:47.130
+<v Mark Rosewater>game component that really sort of overlaid onto the game, You know, something I'd experimented with with game components in silver border and I I'd, I'd mess with it in a few other sets, but we've never made one. And then go get maybe here's the place to introduce. This is a pretty radical concept. So the idea essentially is that you would,</v>
+
+00:02:48.650 --> 00:03:18.710
+<v Mark Rosewater>I think we called this skirmish. And so the way skirmish worked is you would start a skirmish, you brought up this card that told you how to how to have a skirmish. And then essentially there was you started in the middle and that you could go either direction depending on the way it's skirmish worked. It worked a couple different ways that basically you would advance your skirmish whenever you dealt damage to the opponent, but it only once</v>
+
+00:03:18.790 --> 00:03:31.420
+<v Mark Rosewater>air turn. So at the end of the turn I think there was three things is did I deal damage to my opponent? Did one of my opponent, one of my opponents creatures die and was a</v>
+
+00:03:32.260 --> 00:03:59.130
+<v Mark Rosewater>was one of these spells played? Was a skirmish spell, a spell that started a skirmish played and, and for each of those, if the answer was yes, you advanced 1 space in that direction. And I think in order to win you had to advance 4 spaces. But the idea was there's a tug of war as you would try to answer your opponent, they would try to events on you and there was this back and forth and we messed around a lot with sort of different components of what it would be.</v>
+
+00:04:00.380 --> 00:04:16.680
+<v Mark Rosewater>But I really like the idea that, you know, you were having this game that's kind of there's this meta game going on within the game. All of you're fighting this battle and that what you're doing in the game has, you know matters that we tried a bunch of different things with the skirmish cards.</v>
+
+00:04:18.810 --> 00:04:48.490
+<v Mark Rosewater>One of the ideas we tried was that there were different levels of the skirmish. So the idea like let's say there were 4 battles because there's there are certain number of battles in the story. So the idea is you start with the first battle and that the the winner of the battle would get something and then each battle the stakes went higher. It was the idea. So if you got through the 1st battle, someone got something, but I mention you started the second battle. So the idea is you battled as long as you could until the game ended. But each,</v>
+
+00:04:48.590 --> 00:05:07.500
+<v Mark Rosewater>each battle as you want, each skirmish as you want, it would reward the winner. Now, one of the problems we went into is whenever you put something in your deck, but it could result in your opponent's getting something, That's a hard thing to ask people to put in their back, like, oh, I'll play this, but maybe it'll benefit my opponent more than me.</v>
+
+00:05:08.970 --> 00:05:35.310
+<v Mark Rosewater>And so we did a bunch of things. You know, one of the reasons we triggered off you playing skirmish was it meant that bare minimum when you when you brought into play, you had an advantage that first turn, but it still was a challenge. There are a lot of different moving pieces to try to make it work. And so one of the lessons learned is, and this is something I don't talk too much about, is I learned a lot about this mechanic that we ended up not using,</v>
+
+00:05:36.000 --> 00:05:40.310
+<v Mark Rosewater>but magic's gonna last a long time. I'm going to make a lot of sense.</v>
+
+00:05:41.840 --> 00:05:48.460
+<v Mark Rosewater>Even though I learned lessons about this thing we didn't end up making, I learned lessons about it. You know, one of the lessons learned of this that was</v>
+
+00:05:49.240 --> 00:06:13.870
+<v Mark Rosewater>here's another space that we can play in. We're not playing in a right now, but we could play in it. And that one of the things that's, you know, that's very important is to be aware that when you're working on a set, it's not just the current that you're working on. I mean, yeah, you're working on the current set, but we discover things and that those things later could come back. I mean, like the classic example is</v>
+
+00:06:16.130 --> 00:06:28.930
+<v Mark Rosewater>the energy for example, got made for original Mirrodin. It ended up getting kicked out of original mirrored in but we learned a lot about it and it came, you know, we we tried in a couple different places and finally we find a place to do it, which was cowardice. So</v>
+
+00:06:30.190 --> 00:06:36.690
+<v Mark Rosewater>when you're working on something, you are learning things, whether those things get applied right away or whether they had applied later,</v>
+
+00:06:38.360 --> 00:06:39.950
+<v Mark Rosewater>you know, there's a lot to be learned.</v>
+
+00:06:41.680 --> 00:06:43.710
+<v Mark Rosewater>The other thing that was really interesting is</v>
+
+00:06:45.330 --> 00:07:16.060
+<v Mark Rosewater>that I approached this that very differently than I do most sets. Most sets is about an environment. It's like, ohh, OK, we're at a place. What is the place and how does it represent it? And what are the, the features of the place? And you know what, what about the place makes it different? Where this set I really focused on the idea that we're telling a story. Like one of the things was always in the front of my mind when we were designing more. The spark was there's a war, it's called war of the spark. There's a war, there's a giant planeswalker war.</v>
+
+00:07:16.160 --> 00:07:19.230
+<v Mark Rosewater>How do we capture the idea that this grandiose thing is going on?</v>
+
+00:07:20.980 --> 00:07:23.720
+<v Mark Rosewater>And like I said, the, the interesting thing is</v>
+
+00:07:24.840 --> 00:07:27.790
+<v Mark Rosewater>when you start the process, you don't always know where you're going to end up.</v>
+
+00:07:29.270 --> 00:07:46.660
+<v Mark Rosewater>And this, this is very, this is a very good example. Like one of the things I say to my, my designers, and it's a common mistake I see with young designers when they, when they start doing vision design is that they're afraid to commit. They sort of want to</v>
+
+00:07:47.580 --> 00:08:17.530
+<v Mark Rosewater>keep all avenues open. So they have like there's three possible ways. The second go, well, I'll straddle all three. And the correct answer is pick one. You got to pick one, you got to commit. Now sometimes you pick, you commit and by going down that path, you realize it's the wrong path. That's exactly what happens before the spark, I picked the path, I went down the I spent a lot of time on that path. We spent probably 3 months on that path. But in the end I'm like, oh, this isn't doing what we want. And that one of the traps is</v>
+
+00:08:17.670 --> 00:08:22.020
+<v Mark Rosewater>the more time you spend on something, the more you feel like, well, I have to do it now.</v>
+
+00:08:22.780 --> 00:08:48.550
+<v Mark Rosewater>I've committed so much resources to it and that it's really hard. Like when you try something and it doesn't work right off the bat, like whatever, we tried it. But when you try something and it kind of works and you adapt it and you really work on it and it's something you spend a lot of time on, you're like, wow, I'm kind of committed now. I spent so much time on it. But the reality is you have to figure out when it's working and when it's not. When you think it's working, you continue. When you realize it's not working, you got to move on to something else.</v>
+
+00:08:50.370 --> 00:08:59.970
+<v Mark Rosewater>And The funny thing is the epiphany for me of War of the Spark was I always knew I had to have a certain amount of planeswalker Ness to it.</v>
+
+00:09:01.550 --> 00:09:05.750
+<v Mark Rosewater>So one of the things that I have been while I was trying to do the main thing</v>
+
+00:09:06.630 --> 00:09:29.650
+<v Mark Rosewater>in the background while trying to make skirmish work, I was also trying to figure out how to get planeswalkers to show up in more volume. So the first thing I did is I went and I talked to play design and said, OK, how many planeswalkers, You know, assuming we shave things around us, if the sets around us have two planeswalkers instead of three planeswalkers, if,</v>
+
+00:09:31.280 --> 00:10:01.220
+<v Mark Rosewater>you know, we pushed this one a little bit and just a little bit more. You know, the other idea I played around with is maybe all the planeswalkers in the set would represent planeswalkers teaming up that there's no one single planeswalker. So like the idea was, well, what if we normally do 3, but if we scratch and push a little bit, maybe we can get up to like 8 and then maybe of all eight of them represent a team of planeswalkers rather than a single planeswalkers. Then I get a represent 16 different planeswalking. I was I was looking to figure out</v>
+
+00:10:01.290 --> 00:10:31.050
+<v Mark Rosewater>days how within the context of what we normally did, I could get across the idea of a lot of different planeswalkers. The other idea that we I had early on was what I ended up calling the signature spells, the idea that just every planeswalker that's in the battle gets a spell that represents them. That's a spell they would cast. And the idea I liked about signature spells was it was another way to get planeswalkers in the set without having planeswalkers. So while while</v>
+
+00:10:31.500 --> 00:10:38.770
+<v Mark Rosewater>all the skirmish stuff is going on, I need to figure out all that. And then there were other stuff going on as well. I mean, another challenge we had to figure out was</v>
+
+00:10:40.000 --> 00:10:41.050
+<v Mark Rosewater>how do we</v>
+
+00:10:42.590 --> 00:11:12.560
+<v Mark Rosewater>how do we get the army that so there's an eternal army, right? The Bolas is bringing his zombie army for Amcat. So originally when we made our of devastation, we made a mechanic for the Eternals or what do we call it? It was if you blocked it, it did they lost life if you blocked him looking on the name of it, but it would have a number. And then if you blocked it, they lost life. So the idea was no matter what I'm getting through for some amount, you can decide whether you want to block me or not. But even if you block me, you're still losing certain things in it. It portrayed a little bit of the ruthlessness</v>
+
+00:11:12.630 --> 00:11:23.020
+<v Mark Rosewater>of of the eternal army and the sort of they they're unstoppable, but the players didn't really take to it. It wasn't something like it was functional, but it wasn't really splashy. And</v>
+
+00:11:24.110 --> 00:11:25.610
+<v Mark Rosewater>when we were talking about what to do</v>
+
+00:11:26.740 --> 00:11:33.790
+<v Mark Rosewater>of the Army and while the sparks like ADD, I mean we tried this and the intent was to carry it over and have it be the eternal thing.</v>
+
+00:11:35.220 --> 00:11:35.510
+<v Mark Rosewater>How did</v>
+
+00:11:36.220 --> 00:11:46.050
+<v Mark Rosewater>it just wasn't that exciting and I just didn't think it would be the kind of thing that people be excited to see come back. So we, I, I opted out of bringing back bringing it back.</v>
+
+00:11:47.930 --> 00:11:58.740
+<v Mark Rosewater>So I mean, I guess there were two things. Innovation. There's Eternal eyes, which wasn't a balm variant, but we're not gonna do a bum variant. And then there was the one with the do damage when it's blocked.</v>
+
+00:12:00.310 --> 00:12:01.450
+<v Mark Rosewater>Relentless. The Black lives</v>
+
+00:12:03.240 --> 00:12:33.400
+<v Mark Rosewater>anyway, so like while this all, I was also trying to figure out how to make the the army work. What do we do to to make an army? Because one of the things that we were trying to solve is an army has to feel like there's numbers, but also we want game play to be good. So the one of the problems you normally have when you make tokens is if you get too many tokens, it just kind of gums everything up. And so the idea we played with for a long time was they were</v>
+
+00:12:33.470 --> 00:12:39.540
+<v Mark Rosewater>11 zombie soldiers, but you could if, if one attacked, they all attacked. If one blocked, they all blocked</v>
+
+00:12:40.690 --> 00:12:58.180
+<v Mark Rosewater>that you couldn't. The idea was they had a sort of function together. So if you attacked with one of them, you had a deck with all of them, you blocked with one of them, you had a block with all of them. And so it just made the the tokens function a little bit differently. So my example is let's say you have 31 ones and your opponent has a 44.</v>
+
+00:12:58.840 --> 00:13:21.560
+<v Mark Rosewater>Normally if I have a token deck, that means for three turns I can jump lock them right Every turn they attack the 4/4 I block with one one and I saw them for three turns. But now under this system, if they didn't the four four, I could block them once because I if I block with one of them, I have blocked with all of them and then OK, my three one runs blocked four and they all die. And your guy doesn't die. I'm Trump blocking.</v>
+
+00:13:23.640 --> 00:13:54.010
+<v Mark Rosewater>And it just, it really changed sort of how they functioned. I liked it. I thought they were kind of cool and I liked the idea of making tokens that had a relationship with one another. But in the end, Dave Humpherys, who was the set lead, he felt that it was still causing problems. And so he asked us to change. And then we got to a mass because we're like, OK, can we take a lot of the things we liked about the previous version of having to feel like they're working as a single unit and trying to capture that flavor?</v>
+
+00:13:54.170 --> 00:14:11.420
+<v Mark Rosewater>And that's what got the idea of what if the the internals, instead of being represented by a token, which represented by a + 1 + 1 counter, that the token represented the entirety of the army. And the army would grow and shrink based on sort of what you were doing. And the idea there was</v>
+
+00:14:12.820 --> 00:14:43.360
+<v Mark Rosewater>as you're amassing your army, your army is individually getting bigger, but it's one army and it's one sort of unit and they have to function together. A mass was really sort of, we called the conscript in design was really trying to take what we had done before and adapted a little bit so it worked better for play. And it ended up working really well. And I know I got some feedback on the idea of the army stacking vertical rather than going wide. I think people, the way we train them in general think armies is they go wide with tokens</v>
+
+00:14:43.440 --> 00:14:54.700
+<v Mark Rosewater>and so going going to all a little bit of an expectations. Sometimes you have to sort of invent something new because you need it for the gameplay, and this is a good example. I think once people played it,</v>
+
+00:14:56.060 --> 00:15:22.470
+<v Mark Rosewater>I got a lot of feedback on the play. People like how it played. There's a little feedback on the expectation, but one of the things I've learned is that, you know, just because you do something one way doesn't mean you never do it another way. That part of branching out, doing new mechanics and new things is is expressing things in different ways. And so I know it's a little different than how we normally do it, but part of finding good game play is pushing another direction. So into the lesson</v>
+
+00:15:24.370 --> 00:15:26.830
+<v Mark Rosewater>anyway. So what I was trying to say is, well,</v>
+
+00:15:28.090 --> 00:15:30.310
+<v Mark Rosewater>it's not as if when we were trying to figure out</v>
+
+00:15:31.080 --> 00:15:44.290
+<v Mark Rosewater>how to make skirmish work that we weren't working on other things. We were trying to solve the zombie army problem. We were trying to solve the planeswalker problem. We were trying to make sure that we oh, the other big thing that we wanted to hit was</v>
+
+00:15:45.050 --> 00:16:04.780
+<v Mark Rosewater>we are in a very unique situation, which was we were set on Ravnica, but we weren't beholden to Ravnica in a larger sense. It wasn't a Guild set. And what that meant was one of the problems with Guild sets is you have to kind of everything has to be balanced that you, you want an even number of each gill then. And whenever you,</v>
+
+00:16:06.180 --> 00:16:36.190
+<v Mark Rosewater>you know, you bounce your gold cards and you like, it is hard. Let's say, for example, you came up with a really cool vehicle for one of the guilds. It's very hard. And just do one vehicle that you know, that the system source says, oh, well, OK, this is the, this is the vehicle for that Guild. Show me the 9 vehicles for the other nine Guild. You know, it really begets sort of cycles and things. And the nice thing about where the spark was, look, we're here, we're on Ravnica. We can reference Ravnica, but we're not a Guild set. We don't</v>
+
+00:16:36.260 --> 00:17:06.300
+<v Mark Rosewater>have to worry so much about being In Sync and stuff. And that was very freeing and allowed us to do like one of the things is legendary creatures. We've told a lot of stories in Ravnica. There's a lot of characters that have never gotten the car. The players want to get a card. But normally when we structure things, we use the legends as a means to show off sort of the leaders and champions of the guilds. Let's say you have a character that's not a leader or a champion,</v>
+
+00:17:06.370 --> 00:17:10.500
+<v Mark Rosewater>maybe not even necessarily in a Guild. How do you show that? And</v>
+
+00:17:11.620 --> 00:17:20.640
+<v Mark Rosewater>War of the Spark gave us that opportunity. So one of the things we're constantly looking at is how to show off Ravnik in a way that made it feel like you're on Ravnica. Both out</v>
+
+00:17:21.260 --> 00:17:23.720
+<v Mark Rosewater>without having the limitations of being in a Guild set</v>
+
+00:17:25.220 --> 00:17:55.520
+<v Mark Rosewater>and that that allowed us to make a whole, but we've got to make a bunch of vehicles that we talked from the story, a bunch of characters we talked about the story. Ohh. The other thing that we got to do, which is something we don't normally do in a Guild thing is the idea was Bolas and his armies destroying Ravnica. So you know who's working together to stop it? The guilds of Ravnica. So we had to have a chance to sort of show off the guilds in a way where you could see them working together. And that was one of my big goals is I wanted to find things that are</v>
+
+00:17:55.590 --> 00:17:56.290
+<v Mark Rosewater>Ravnica said</v>
+
+00:17:57.750 --> 00:18:28.600
+<v Mark Rosewater>traditionally can't show you. That was one things I said my team, I go look, if this is something we can make in, you know, our fourth trip to rabbinical, do it there. If this is something that's cool and Ravnica and something we wanted to do, but it can't it doesn't easily fit in a in a Guild set. Let's do it here. And so I really embraced the idea of doing Ravnica, but things you have trouble doing in a normal Ravnica that. And so that was an interesting lesson of sort of seizing opportunities like one of the big things. But when you're making a sad</v>
+
+00:18:28.760 --> 00:18:59.120
+<v Mark Rosewater>is what cards can you make that? This is it. This is the set you can make those cards. And I always prioritize those cards because, look, my job is to save Magic design space. Well, if there are cards that can be made in this set, that can be made in any other set, Hey, hey, let's make them in this set. Those are cards that would essentially never be used otherwise. And I'm not saying that you use all those cards, but I'm, I am saying that you want to focus on them and make sure you you make space for them. And if I make a card that's a cool card,</v>
+
+00:18:59.720 --> 00:19:30.230
+<v Mark Rosewater>you could put it in any set. Well, then if you need to, I will cut those. I will cut it really neat universal card for a very specific make sense in this set card. Because that universal card, I will have lots of sets to make it this very narrow specific card. I don't. And once again, I mean, there's a mix of things. I mean, I you want to make sure you don't too many things that are narrow and stuff. So it's not as if the general card doesn't sometimes win the day, but I really do look out for that,</v>
+
+00:19:30.300 --> 00:19:43.000
+<v Mark Rosewater>the specific thing. So I was very eager to find Ravnica in, but not Guild Ravnica cards. And we had a bunch of those and like teaming up cards that that is unique to the story that you're not going to see probably most rocking guilt and stuff.</v>
+
+00:19:45.440 --> 00:19:52.700
+<v Mark Rosewater>So there. So here's the big lesson is I was working on solving a lot of different problems. I say I mean my team is working on it,</v>
+
+00:19:54.120 --> 00:19:55.200
+<v Mark Rosewater>but umm,</v>
+
+00:19:56.260 --> 00:19:59.310
+<v Mark Rosewater>the biggest problem I was running into was.</v>
+
+00:20:00.040 --> 00:20:06.880
+<v Mark Rosewater>I wasn't quite capturing what I wanted. I wasn't quite like one of the things I wanted was</v>
+
+00:20:08.480 --> 00:20:39.060
+<v Mark Rosewater>we're having a giant war and I what I wanted was the player to go, Oh my God, it feels like we're in a giant playing Walker war and the skirmish said war it it did feel like you're in a war, but I just couldn't communicate the planeswalkers and this wasn't really and that's when I realized that I was making planeswalker war and what players would expect is blames Walker war. So then I said, I mean, I just remember one night I I just was thinking about this. I came the next day. Peter was my strong</v>
+
+00:20:39.230 --> 00:20:40.500
+<v Mark Rosewater>and I said to Peter, I go Peter,</v>
+
+00:20:41.450 --> 00:20:42.660
+<v Mark Rosewater>we got our planeswalkers,</v>
+
+00:20:43.660 --> 00:20:45.270
+<v Mark Rosewater>we just got to figure how to make it happen.</v>
+
+00:20:46.660 --> 00:20:57.180
+<v Mark Rosewater>He said. If I told you there was a war of planeswalkers, almost every planeswalker, you know, fighting a giant war, what would you expect to be in the set? And the answer was planeswalkers.</v>
+
+00:20:58.560 --> 00:21:13.710
+<v Mark Rosewater>So the answer became, OK, I want to have a lot of planeswalkers. What do I need to do to make that happen? That that was the big leap was once I accepted like early on, I was trying to figure out how to get planeswalkers in in the context of how we normally make a set.</v>
+
+00:21:14.350 --> 00:21:44.260
+<v Mark Rosewater>And finally I'm like, OK, what what makes this set not a normal set is it's a giant boar planeswalkers. So how do we get planeswalkers in the set? So it made a couple things. One is the asfan. If I needed more than 15 planeswalkers, there were 15 rare cards. Sorry, mythic rare cards. I could they couldn't all be mythic rare, you know, And once I realized that not only did I want it to show up in the constructor play, Hey, I won the limited play people playing walkers. That's when I realized that I not only needed</v>
+
+00:21:44.360 --> 00:22:03.690
+<v Mark Rosewater>airplanes blockers, we needed uncommon planeswalkers. We had to solve that problem. How do you make uncommon plan and we're and rare as less worried about rare I I really thought you could take a mythic rare planeswalker, make it a little bit simpler, move to rare and know about it. I but uncommon was a lot bigger ask and a lot harder.</v>
+
+00:22:04.430 --> 00:22:04.980
+<v Mark Rosewater>Um,</v>
+
+00:22:06.920 --> 00:22:31.090
+<v Mark Rosewater>the so interestingly, the one of the solutions came from, I've been asked to solve a problem. I solved the problem and then my solution was not selected. And that was we started making planeswalker packs and Mark Lopez, who was in charge of them, really wanted planeswalker cards in the planeswalker packs because it's like, oh, this is a Chandra deck white. I need a Chandra.</v>
+
+00:22:32.640 --> 00:22:36.070
+<v Mark Rosewater>And so they came to us and they asked what? What would you do?</v>
+
+00:22:36.920 --> 00:23:04.100
+<v Mark Rosewater>And so my pitch was I said I would simplify them. I would make them much simpler. And my original suggestion was what if they were just static abilities? What if just, you know, you and Nisa and while Nisa was out, you had manna flair and if your opponent didn't want your mana flare, will they contact Nisa And when you and the idea. So when Richard first pitched back in original wrapping, the guy Richard pitched the idea of structures and structures were</v>
+
+00:23:05.080 --> 00:23:06.630
+<v Mark Rosewater>kind of a crummy.</v>
+
+00:23:07.770 --> 00:23:38.580
+<v Mark Rosewater>I don't know whether they're, I think they're artifacts technically, but the idea was that they were a thing that had a, a, a value on them and that the way you get rid of them was by attacking them. And every time you did damage, the damage was permanent. It would go away. So if they had a Oh no, I think Richard's earliest version might have been, they have a toughness like any creature, and you have to do enough damage in one turn to defeat them. I think that's where Richard first pitched it anyway. When we were making planes</v>
+
+00:23:38.660 --> 00:23:44.640
+<v Mark Rosewater>truckers, I remembered that and I incorporated some of what structures was into Planeswalkers,</v>
+
+00:23:46.090 --> 00:23:54.560
+<v Mark Rosewater>and we like the idea that they had this total. That's kind of like a life total. It was a loyalty total, but you know, you could attack them and whittle down what they had.</v>
+
+00:23:57.760 --> 00:24:02.810
+<v Mark Rosewater>And anyway, so one of the things that we had talked about for a while was</v>
+
+00:24:04.740 --> 00:24:23.570
+<v Mark Rosewater>planeswalkers have this problem where they're the most sought after card and they represent our main characters, but there's a least amount of design space in them that there's, you know, design space for. There's there's not infinite design space in plants walkers. There's a lot of requirements and there's a lot of things you need to do and it just they just can't do everything.</v>
+
+00:24:24.900 --> 00:24:55.430
+<v Mark Rosewater>And one of the things that kept coming up is people kept making static abilities for the Mac kept going. Whoa, whoa, whoa, whoa. You know, we need to slow roll our innovations on planeswalkers. That'd be very easy to innovate very fast, but then leave a lot on the table that we haven't done. And so I held back from, you know, people kept designing static abilities on planeswalkers. I kept saying not yet. And finally we decided when we were actually making Bolas for Amcat, I think they had made a static ability from I said, OK, hold on here. Here's what I think</v>
+
+00:24:55.500 --> 00:25:16.280
+<v Mark Rosewater>you do for the final finale. The final ball isn't in in in War of the Spark, we will make a four ability planeswalker, which one of the abilities will be a static ability will be the introduction of static abilities. Now I will note there's the commander planeswalkers that technically have a static does play your commander, although those about deck building and not in play.</v>
+
+00:25:17.790 --> 00:25:47.960
+<v Mark Rosewater>Both of the double faced planeswalkers I think had some stability or no, no, Arlene didn't, but Garrett did I think had a static ability that told you when he turned. But we really hadn't done a traditional simple static ability. So the plan was we were going to do it on Bolas anyway. I'm making my suggestion for the planeswalker pack and I'm like, Oh, well, what if we just made planeswalkers that just had a static ability? And that the idea was they were kind of like enchantments, but they were something you could attack and they represented the character.</v>
+
+00:25:48.030 --> 00:26:00.620
+<v Mark Rosewater>And I, I felt very favorable to me to say, ohh, it's Nisa. And while she's in play, you have mana flair or, or the, the red card, but what's the green one called? Every time you tap a land you tap you get an additional man of that color.</v>
+
+00:26:02.000 --> 00:26:12.290
+<v Mark Rosewater>I thought that was a nice simple way to do planeswalkers. And I thought the planeswalker packs one simpler planeswalkers. I got outvoted they ended up making. They ended up making them a little simpler but looking like normal planeswalkers.</v>
+
+00:26:13.510 --> 00:26:39.470
+<v Mark Rosewater>But when I remember that I'm like OK, well there's definitely ways to make simpler planeswalkers. So the idea we first started with was that uncommon planeswalkers would have won ability rares would have two abilities, and mythic rares would have 3 abilities. How we started? So the idea was that you could either have a static ability, you could have a plus loyalty ability or a minus loyalty ability.</v>
+
+00:26:40.110 --> 00:26:51.180
+<v Mark Rosewater>And we played with those and the static ones were very interesting and the minus ones very interesting. And the plus ones were it just kind of made you track like you had to track it because your opponent could attack it.</v>
+
+00:26:51.920 --> 00:27:15.920
+<v Mark Rosewater>Um, so like, let's say I had a + 1 something, you know, I understand it starts with three loyalty or whatever. So the idea is I needed but loyalty because my opponent could attack it. So I, I need, if I was going to +1 and I needed to keep track of that. But at some point it's like, oh, I have 17, you're going to tax 17, you know, like it required you to do bookkeeping. That sometimes mattered, but often didn't matter. It just</v>
+
+00:27:16.820 --> 00:27:46.850
+<v Mark Rosewater>felt very open-ended where the minus ones felt like OK, they get to do something, they get to do it a certain number of times and they're gone. Like OK, like I think Ireland originally or the island still made with Ireland made wolves. Originally she just made wolves. There was no second ability. Like OK, I'm comes and play. You know, she can make a wolf. I think I think she can make 3 wolves. So she comes every turn she make a wolf SO3 turns in she'll make 3 wolves, then she'll go away. That's what Alan does. And you don't want them to have three wolves will attack Iran before aren't able to make the balls you know. And every time you attack Arlen,</v>
+
+00:27:47.190 --> 00:27:53.440
+<v Mark Rosewater>even if you only did 2 damage, well that's a wolf. 2 loyalty was a wolf. So every two damage you've taken away a wolf.</v>
+
+00:27:54.140 --> 00:27:54.730
+<v Mark Rosewater>Um,</v>
+
+00:27:56.850 --> 00:28:03.600
+<v Mark Rosewater>so we didn't like the pluses, so we got rid of the pluses. So we had minus ones and static ones. That's how we turned it over.</v>
+
+00:28:05.160 --> 00:28:34.790
+<v Mark Rosewater>Dave and set design later realized that he liked it better, just he wanted plays Walker to be a little more complex than normal uncommon card. Just put you know, like one of the things about our themes is we tend to push our complexity for themes down a little bit so you can play them up. It's about legendary. We'll make uncommon legendary creatures that sometimes would be rare, but we'll push them down a little bit. And the idea was that this was the plant worker said. So he pushed it a little bit. So we ended up making the uncommons have two abilities, the rares that 3 abilities and the Myers have 4 abilities</v>
+
+00:28:35.090 --> 00:28:39.310
+<v Mark Rosewater>and then everybody got a static ability that just became an introduction to this.</v>
+
+00:28:40.640 --> 00:29:05.930
+<v Mark Rosewater>The other thing we had to solve was we had an asfan problem, which was, um, we wanted there to be an planeswalkers that no matter what color you were playing, you had access to planeswalkers, but the numbers weren't quite working out. And that's when we realized we could do we could do hybrid planeswalkers that uncommon. So and the nice thing about the hybrid was they just went in multiple decks and so</v>
+
+00:29:07.180 --> 00:29:15.350
+<v Mark Rosewater>originally for example we had 20 uncommons. So if we divide up colors evenly, there will be 4 of each mono color.</v>
+
+00:29:16.130 --> 00:29:45.920
+<v Mark Rosewater>And that meant OK, if I'm playing A2 color deck, I have access to 8 out of the out of the 20. But by making hybrid now if I'm playing a color, I have access. So the way it works out is there's two cycles of five and there's one hybrid cycle 10. OK. Now if I'm playing two color, so let's say I'm playing a white and blue, I have access to the 2 white and the 2 blue. Of the two mono power cycles I've access</v>
+
+00:29:45.990 --> 00:29:55.110
+<v Mark Rosewater>to 4 white gills and four blue gills. Although one of them is Azores, they overlap so that's 7 guilds. So I have access to</v>
+
+00:29:56.260 --> 00:29:56.890
+<v Mark Rosewater>11</v>
+
+00:29:57.940 --> 00:30:01.550
+<v Mark Rosewater>um, where before I would have access to 8</v>
+
+00:30:03.030 --> 00:30:23.440
+<v Mark Rosewater>and that was just enough to get us. I mean, The funny thing would asfan a lot of times is you don't need to get a lot to make something viable. And just getting that that little extra juice of something allowed us to sort of make an the other things We went to three colors. When you splash for a color, you know, all of a sudden. So let's say you're splashing for third color,</v>
+
+00:30:25.550 --> 00:30:55.440
+<v Mark Rosewater>you know, I now can pick up two of the mono color and there are two more of them of the the reason there's two more is there's 4 total, but one of each overlap with the first two colors you had. But anyway, that's four more. So instead of 11 naive 15, if you play 3. So it it really gives you options and, and make things work. And the other thing I was looking for when we were doing planeswalkers was I wanted to find innovations with planeswalkers. Because if you make planeswalkers, the theme, like</v>
+
+00:30:55.510 --> 00:31:25.400
+<v Mark Rosewater>one of the things is if once you understand your theme is you need to commit and really have some fun and express something with that theme. So the thing I liked was, OK, we're doing planeswalkers. We're going to do some things we've never done before #1 we're having 36 planeswalkers in the booster back, less than 37th as buy a box. We're having different rarities, plants, water planeswalkers are mythic rare. I mean, they were rare before mythic rares, they said, but they're basically the mythic rare and we're going to do them rare and we're going to do them in uncommon. And we've never done hybrid plants.</v>
+
+00:31:25.530 --> 00:31:31.780
+<v Mark Rosewater>Some players that always asked about, but it's really hard to do a hybrid planeswalker. But you do it uncommon. We have lost abilities. It's easier to do</v>
+
+00:31:33.200 --> 00:31:39.670
+<v Mark Rosewater>and then the idea was we didn't know how many we were going to do. When I handed it over, I basically said</v>
+
+00:31:41.690 --> 00:31:49.220
+<v Mark Rosewater>I think we've put 28 uncommon and then we said rare could have somewhere between. We thought we'd have</v>
+
+00:31:51.270 --> 00:31:53.500
+<v Mark Rosewater>our guest was somewhere between 30 and 50</v>
+
+00:31:54.790 --> 00:32:12.660
+<v Mark Rosewater>and I think 40 was what we turned over. I think we had 20 at rare and mythic rare. I think we knew we were gonna do three at mythic rare that, that that mythic rare would be what we normally do and then rare would fill the gaps. I think we turned in like 17 and it ended up being 13 I believe, instead of 17. But anyway,</v>
+
+00:32:15.780 --> 00:32:30.150
+<v Mark Rosewater>we we didn't know nothing by the way, we didn't know at the time what The Who playing records going to be. We knew the gate watch was going to be there. We knew that most, I mean, in the end, it was like most planeswalkers that could be there would be there and it was just a matter of OK, who's there.</v>
+
+00:32:31.590 --> 00:32:38.050
+<v Mark Rosewater>We knew that none of the dead planeswalkers would be there. There's a few planeswalkers that really were engrossed somewhere else,</v>
+
+00:32:40.110 --> 00:32:44.400
+<v Mark Rosewater>either because they were in an upcoming story, for example,</v>
+
+00:32:45.790 --> 00:33:02.250
+<v Mark Rosewater>you know, like Ronan. Well, we knew that they were the major characters of War of the Spark. So we we purposely didn't put them into the into the story just because we knew they were coming up later in the year and we only had so many slots</v>
+
+00:33:03.660 --> 00:33:06.270
+<v Mark Rosewater>anyway. So there was a lot of</v>
+
+00:33:09.080 --> 00:33:38.890
+<v Mark Rosewater>a lot of coordination and a lot of figuring out how to do that. We, we introduced the idea of the signature spells. So the idea that each, each planeswalker not only had a car to represent them, but had a spell to represent them and they would be in their spouse and stuff like that. And then their name would be at their name would be a possessive. But the interesting thing about the big lesson of all the planeswalker stuff was I think when we entered into it, I sort of eliminated the possibility of doing lots of planeswalkers</v>
+
+00:33:38.970 --> 00:33:40.980
+<v Mark Rosewater>because he was like, well, that we don't do that.</v>
+
+00:33:41.700 --> 00:34:03.020
+<v Mark Rosewater>Um, and the thing to be careful of in vision in general, I have to be careful of is I do want to follow our rules. I do wanna make sure that we're making a Magic set that sort of feels like a Magic set. But at the same sense I have to be willing to explore. Like I have to go and say, I know we don't normally do that, but</v>
+
+00:34:03.750 --> 00:34:19.480
+<v Mark Rosewater>and sometimes they get caught up in the what we don't do that. And I need to, I mean, there are, there are things that have to be careful with. I mean, planar chaos is a great example where what have we messed with the color pie, you know, And then looking back, I'm like, that was probably a mistake. We shouldn't have done that.</v>
+
+00:34:20.760 --> 00:34:21.670
+<v Mark Rosewater>And so,</v>
+
+00:34:22.490 --> 00:34:28.200
+<v Mark Rosewater>but I do in general, I, what I realize is I need to be asking what if I need to be exploring things,</v>
+
+00:34:29.780 --> 00:34:51.370
+<v Mark Rosewater>you know, and like I said, I, I think I always knew I wanted more planeswalkers, but I spent so much time not making more planeswalkers because I felt like there was a rule ahead of follow that said I couldn't. And once I broke out of that, once I said, OK, well, let's just like the big epiphany I kind of had was, OK,</v>
+
+00:34:51.970 --> 00:34:55.490
+<v Mark Rosewater>the players are going to want this. Well, let's explore that.</v>
+
+00:34:57.320 --> 00:35:27.630
+<v Mark Rosewater>That's another great lesson by the way, which is if you're working on something and you've got just says, oh man, this is the expectation of of what I'm doing. If I told them we were doing this and like one of my thought processes, I tell the audience we're doing the following thing and then I imagine what they think we're going to do. If there's a very clear cut the expectation, I have to think about that. That doesn't always mean have to follow the expectation, but I should at least explore and understand</v>
+
+00:35:27.830 --> 00:35:38.090
+<v Mark Rosewater>if we're not going to do it, why we're not going to do it Because you know, it is. You do want to lean into expectation. Just turn that in game design. You know, when I tell you what we're up to,</v>
+
+00:35:39.040 --> 00:36:09.080
+<v Mark Rosewater>like one of the things that makes me happy is, um, so for example, I at San Diego Comic Con, I introduced, you know, Thorm Eldran, I introduce everybody to what throne of Eldraine was. And one of the things that's been going on is I'm just getting a lot of people going. Are you going to do blah? Are you going to do this, do that? And the thing that makes me really happy is most of what people are suggesting we are doing. Like we sort of said to them, this is the space where playing in and they're going to do this. And that so much the idea that so many of the things that they're they're</v>
+
+00:36:09.150 --> 00:36:22.500
+<v Mark Rosewater>asking about is exactly what we're doing to me bodes really well that there's expectations and we're going to meet those expectations because when they're saying, you know, when they're sort of making guesses, that's the expectation and you know, we're not going to do everything like that. It's,</v>
+
+00:36:23.660 --> 00:36:31.590
+<v Mark Rosewater>I feel like we're meeting a lot of expectations. I think there's stuff doing that people aren't gonna expect. You want some surprise? But I do think it's important to lean in and like I said,</v>
+
+00:36:32.530 --> 00:36:52.410
+<v Mark Rosewater>the thing that got me to finally start working with planeswalkers is like, well, what do players think is going to happen? I'm like how they think this can be a lot of planeswalking. They could just and that's what got me to finally go down that path is OK. Why am I like, why am I just ruling it out? You know, and, and, and the thing that's always important to me is I like changing from,</v>
+
+00:36:53.290 --> 00:36:53.930
+<v Mark Rosewater>um,</v>
+
+00:36:55.740 --> 00:37:02.200
+<v Mark Rosewater>I, I like asking the question, OK, what if I did that? What would that mean? What would I have to do?</v>
+
+00:37:03.070 --> 00:37:25.120
+<v Mark Rosewater>And there's a lot of fun, like a lot of the design for world the Spark came from, I'm going, OK, OK, let's lean into what we're doing. Let's do what I think people would expect us to do and figure out how to do that. That a lot of my pride of the design of where this park is that there's many, many ways we could have done that where it wouldn't have worked, it would have gone wrong.</v>
+
+00:37:26.480 --> 00:37:39.170
+<v Mark Rosewater>And I think we find a way we really did work and really got people excited. And the other thing by the way is, and this is a big lesson. It's not the only place I've learned the lesson, but it really hammered it home for me is so</v>
+
+00:37:40.430 --> 00:37:56.010
+<v Mark Rosewater>in Dominaria we did this thing where we put a legend in every pack and then in one of the spark we put a planeswalker in every pack. And I thought back to a lot of our successes. In the shroud had a double faced card in every pack. Legions had 15,</v>
+
+00:37:57.230 --> 00:38:18.200
+<v Mark Rosewater>15 creatures in every pack. You know, we've had a lot of successes where we give the audience some certainty of what they're. I mean, not, not certainly like like it's not you know what planeswalker you're going to get, but you know you're going to get a planeswalker. You know you're going to get a legendary creature. You know you can get a double faced card. You don't know which one because it's still random, but you</v>
+
+00:38:19.530 --> 00:38:24.270
+<v Mark Rosewater>there's some expectation of what you know you get. And so if we do something cool</v>
+
+00:38:26.120 --> 00:38:55.770
+<v Mark Rosewater>like an unstable, like all the units, for example, put a full, a full art land in that you knew you were getting that unstable, for example, put in contraption, you knew you're getting 2 contraptions. Every booster pack had two contraptions. And that some of that consistency I think is super important because I think the audience when they're thinking about buying the pack, they, they want to feel like, OK, I know I'm going to, I'm going to get something that I really want. And that by putting some certainty in there, it just makes it easier. I think one of the successes of On the Spark is</v>
+
+00:38:55.940 --> 00:39:26.120
+<v Mark Rosewater>players planeswalkers. Like I know I'm getting a planeswalker now. Maybe it's an uncommon planeswalker, maybe it's a rare, maybe it's a mythic rare, you know, but it's I'm going to get that. It's a known certainty and the power of the known certainty is something that that, like I said, it's not the first time we've done it, but something about some of the world's work really hammered at home in a way that said, OK, we got to think like when I'm designing something, I got to be more conscious about where other opportunities for us to sort of do something.</v>
+
+00:39:26.190 --> 00:39:36.100
+<v Mark Rosewater>Players can expect something. And I, I think that there's a lot, there's, there's a something very visceral and exciting about that. And as we're making such, we got to remember,</v>
+
+00:39:36.840 --> 00:39:47.130
+<v Mark Rosewater>um, other lessons of where the spark, I mean, what the spark has done very, very well, but very well, by the way, I think it's the best selling spring set of all time.</v>
+
+00:39:48.340 --> 00:39:49.230
+<v Mark Rosewater>And</v>
+
+00:39:50.540 --> 00:39:51.220
+<v Mark Rosewater>um,</v>
+
+00:39:52.360 --> 00:39:59.520
+<v Mark Rosewater>ohh, so the other thing, the Japanese planes, walkers, that is something that was done by the Japanese office. We didn't.</v>
+
+00:40:00.390 --> 00:40:10.680
+<v Mark Rosewater>I mean, I didn't learn about somebody late in the process, but that's another interesting thing of how I mean, I I think that in some ways a lot of the booster fun,</v>
+
+00:40:12.380 --> 00:40:24.450
+<v Mark Rosewater>I mean, I, I think we had started on the butcher front path before those planeswalkers. But once again, that really hammered home the idea of it's so exciting to open up something where I get the option of getting an upgraded version of something that's very excited. So,</v>
+
+00:40:26.330 --> 00:40:45.190
+<v Mark Rosewater>and the other thing that I really enjoyed, I mean, like this is my first event set is being able to really convey a larger set. Like the one thing that's really cool about playing war, the War of the Spark is not that I know the exact outcome of the stories, not that I play the game and like, ohh, here's exactly what happened and what order. But I do get the larger</v>
+
+00:40:46.350 --> 00:41:12.430
+<v Mark Rosewater>sense, like when I get you to play a Magic set, you know, you're going to into stride, you're going to amend cat, you're going to Theros that I want you to get a sense of the world. That's something I spent a lot of time and energy on. Like one of the big things that I always try to do is what is the emotional connection I'm making? Like, oh, I'm in this place. What am I feeling about this place? This place is scary. This place is not what it seems. This place is, you know, encourages me to to</v>
+
+00:41:13.100 --> 00:41:27.650
+<v Mark Rosewater>be adventurous. Yeah. Whatever it does is doing something. And I wanted War of the Spark to make you feel like you were in the middle of something grandiose, that you were part of something big. And the idea that you're playing all these planes, walkers are there. It just, it just,</v>
+
+00:41:28.420 --> 00:41:58.900
+<v Mark Rosewater>it feels different from normal magic in a way that feels like something special. And I think that's one of the big successes of War of the Spark and one of the things I'm trying to do or the lessons I learned in general about making an event set because I want to do other events. We're going to have more story and we're going, you know, I love the idea of it's an event and something grandiose is happening and I want to make sure that we can recapture that and we can do that again. So one of the big lessons here also is this the first time we did something, how did we do? What did we do? Where, you know,</v>
+
+00:41:59.460 --> 00:42:02.570
+<v Mark Rosewater>in general, I like a lot of what we did in the sense of</v>
+
+00:42:04.020 --> 00:42:11.850
+<v Mark Rosewater>when you were playing, it did not feel like normal magic. It felt like something special and it felt like you were in the middle of something and I really enjoyed that.</v>
+
+00:42:13.250 --> 00:42:23.400
+<v Mark Rosewater>Now there were also, I mean, some some of the the the larger lessons aren't really vision design per se, but like our rares are a little balmy, especially they got the eternal gods</v>
+
+00:42:25.170 --> 00:42:49.630
+<v Mark Rosewater>are the static abilities. We had too many static abilities on planes, walkers that were didn't matter most of the time, but when they mattered, we're pretty serious. And it was very easy to forget because so much of the time it didn't matter. Nursing being the classic example. Nursing doesn't let you draw an extra card beyond the first card. And most the time you don't draw an extra card. But like all of a sudden I'm casting a cantrip and what, why don't I get my card?</v>
+
+00:42:51.600 --> 00:43:21.170
+<v Mark Rosewater>He said there were also lessons, but once again, a lot of those were more like things that more set design and play design was dealing with because like I don't set power level things, so that's not the visions I'm really focuses on. I do think the static ability thing was something we had to be careful with, which was when you got as many planeswalkers as we wanted and everyone had a static ability. Although once again, when I handed off the set, I didn't have a static ability over planeswalker, so that wasn't something I was concerned myself with at the time. So,</v>
+
+00:43:23.510 --> 00:43:45.100
+<v Mark Rosewater>so I mean, some of these are overall larger lessons to keep in mind. They weren't lessons that I had from running the vision design because when I was running it, certain the certain things weren't true. So I couldn't have learned it at the time. I mean, I one of the things I always do whenever our set comes out is, I mean, I do this all the time anyway, but I pay close attention what the audience says. I want to listen to what they like and don't like. And</v>
+
+00:43:46.010 --> 00:43:47.980
+<v Mark Rosewater>you know, it's important to sort of</v>
+
+00:43:49.040 --> 00:43:50.130
+<v Mark Rosewater>absorb that.</v>
+
+00:43:52.320 --> 00:43:55.620
+<v Mark Rosewater>Anyway, All in all, I was very happy with one of the spark. I mean, as</v>
+
+00:43:56.460 --> 00:44:11.150
+<v Mark Rosewater>you know, I mean, I've made a lot of sense, but as they line up my sense, I mean, one of the spark is in the my top tier sets where I'm very proud, right? I like it. It's the set, right? Did something very different and going to say I, my whole team. I tend to say I but I, I mean my, my team, not just me,</v>
+
+00:44:12.400 --> 00:44:38.540
+<v Mark Rosewater>that we managed to do something that was very different. We did the first event set ever. We did something we found a way to includes all these planeswalkers. You know, we really, we were, we were making a Magic set that was not your normal Magic set. That really was a template for others of its kind to follow. And so that always makes me proud. And it was just fun. It was a fun set. I'm glad we were bring proliferate back. I didn't even really talk about proliferate.</v>
+
+00:44:40.110 --> 00:44:45.050
+<v Mark Rosewater>You know, that that was one of those things. Also about, about about being patient is, you know,</v>
+
+00:44:45.910 --> 00:44:56.120
+<v Mark Rosewater>we, we really wanted to bring proliferate back, but we needed to find the right place in the right time. And it's a mechanic that is tricky. It's a mechanic that is</v>
+
+00:44:57.990 --> 00:45:28.250
+<v Mark Rosewater>easily abused in the wrong situations and you have to find the right set. And that's something I've learned time and again is that not every magic thing is for every Magic set. You have to find the time and place for it. And that I love proliferate. It really works in Scars and I wanted to bring it back, but there's a lot of places we did it where it didn't work. And that having the the willingness to find the right place for her to work is, is pretty important. And I'm happy we did. I think proliferate worked really well because</v>
+
+00:45:28.330 --> 00:45:50.440
+<v Mark Rosewater>the cause of all the planeswalkers, I thought it was important, specially with the minus planeswalkers, I thought it was important to find a way to to do that. But anyway, those are all my lessons and now it works. So I hope you guys enjoyed my jaunt through War of the Spark. But I'm here so we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye bye.</v>

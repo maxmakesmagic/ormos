@@ -245,7 +245,7 @@ Until then, may you dream of one day getting your own *Magic* design into print.
 
   
 
-Drive to Work #138—Playtesting
+[Drive to Work #138—Playtesting](/podcasts/7cf94dad52d959a3f8811d8fe620356b9d0b829c69c111a26e8c887bf72fa765) · [MP3](https://media.wizards.com/podcasts/magic/drivetowork138_playtesting.mp3)
 
 My first podcast talks all about what goes into playtesting during design (and a little bit during development).
 

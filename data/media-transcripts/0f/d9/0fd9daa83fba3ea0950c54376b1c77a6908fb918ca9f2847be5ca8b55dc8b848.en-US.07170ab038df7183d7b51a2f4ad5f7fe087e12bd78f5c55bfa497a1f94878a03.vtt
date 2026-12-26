@@ -1,0 +1,493 @@
+WEBVTT
+
+00:00:00.750 --> 00:00:31.040
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK so today I'm going to answer a question for my blog and talk all about power level. I'll explain what exactly that is and why we care about it and why for design is something we need to understand. OK, so the question asked me on my blog was we've been previewing Modern Horizons and someone said, hey, why couldn't all standard sets just be of the power level of Modern Horizons?</v>
+
+00:00:31.660 --> 00:00:44.500
+<v Mark Rosewater>And I said that's a good question, a good enough question that I could answer on my blog because there's a lot to it. It's actually very complex. It is. And I realized that I've never talked about power level and it's a pretty important concept, so I'm going to talk about it today.</v>
+
+00:00:45.330 --> 00:01:01.490
+<v Mark Rosewater>OK, So let me start by asking the question that the most basic question that I get asked, power level related that is. So we make cards, we then cost them. Not every card is costed to be</v>
+
+00:01:02.350 --> 00:01:15.020
+<v Mark Rosewater>tournament viable right? Not every card. Like a lot of times people will look at a car, they go oh that card costs one less I might play it, why? Why doesn't it cost 1 less? Why is every card not costed so that it's played?</v>
+
+00:01:15.780 --> 00:01:21.970
+<v Mark Rosewater>OK, so First off, let me explain a little bit about the idea of</v>
+
+00:01:22.780 --> 00:01:30.060
+<v Mark Rosewater>that there's a system, that power level is a, is inherent within the system. And what it means is when I say power level, I'm talking about how powerful something is</v>
+
+00:01:32.030 --> 00:01:51.030
+<v Mark Rosewater>if you just make everything well. So how about this one? Let me explain it this way. In design and vision design, we do a thing when we're testing early on where we put everything at an equal power level where every card is just costed so you could play it.</v>
+
+00:01:52.400 --> 00:02:22.250
+<v Mark Rosewater>Now the reason we do that in in vision design is we haven't there's the power level has been set for the set yet. That gets done by set design, play design. And early on I'm just trying to figure out in vision, I'm just trying to figure out like what what's the good stuff? Like what, you know, we're trying to sort of make an environment because vision design is all about sort of making the blueprint for the set. So we want everything kind to be playable just so we can sample everything and then we can try it. But the interesting thing about it is,</v>
+
+00:02:22.370 --> 00:02:52.680
+<v Mark Rosewater>hey, there's an environment where all the cars are costed of equal power level. OK, well, what's it like? I've experienced it many times. So there's a couple of issues with it. 1 is when everything is the same power level, it's a lot harder to make decisions. It's a lot more. Now one of the things that guides us in vision design is we are not trying to maximize the power. Meaning when we design vision design, what I'm saying to my, to my designers is sample things.</v>
+
+00:02:53.000 --> 00:03:06.940
+<v Mark Rosewater>I want you to play things you haven't played before. And the, the goal of, of vision design, vision design playtest is to understand the environment. And so we have a different motivation than most players. Most players when they play, are trying to win</v>
+
+00:03:08.310 --> 00:03:12.940
+<v Mark Rosewater>and so they are, you know, trying to play the best cards that they can play.</v>
+
+00:03:14.800 --> 00:03:29.490
+<v Mark Rosewater>If you're trying to do that and there's an equal power level, meaning if every cards is playable to every other card, it becomes very hard to understand how to build your deck and that you have to start understanding synergies and it gets very complex.</v>
+
+00:03:30.970 --> 00:04:03.460
+<v Mark Rosewater>Now on the upside, it does mean that the power level of the best players deck versus the worst players deck is a lot skinnier, but that just means skill matters less. It means that, you know, if if you have two even a thing, you can't go too far wrong, right? I mean, yeah, there's synergies that make certain cards better in combination with other cards, but in general, if all the cards have equal power level, you can't go that far wrong. You know, all the cars are roughly the same power level. The other thing that tends to happen is you have less variance.</v>
+
+00:04:04.190 --> 00:04:33.970
+<v Mark Rosewater>Now a lot of people might hear them to go that's good, less variance. But it's not long time listeners of my podcast will know that variance is what makes game is fine. Now the appearance of variance tends upset people. So there's a delicate balance between having enough variance for some the fund to happen, but not so much so that it feels like there's no control. But in general, having less variance means that you have less up and down moments, which is where a lot of the fun comes from playing. If you think about your most memorable games,</v>
+
+00:04:34.040 --> 00:05:04.750
+<v Mark Rosewater>for example, a lot of them are aware, you know, it looked like you were back to the walls. No way you're winning this, Alan. It turns around and somehow you managed to dig your way out. Those are very exciting and having the the lack of variance is the kind of thing that well, it sounds good on the surface really isn't we we know it from doing a lot of play that it just means the games would be a little more slog festy and a little less, you know, it would come down to a lot minute decisions. Now I will say by the way I'm describing this, if you were very hardcore series</v>
+
+00:05:04.820 --> 00:05:16.860
+<v Mark Rosewater>player, some of these though, that's awesome. Harder decisions, less variance. Oh that sounds awesome. But the reality is it is not what the majority of players would want. I'm not saying there aren't any players that would like it.</v>
+
+00:05:18.210 --> 00:05:41.210
+<v Mark Rosewater>The other thing that happens when everything's equal power level is the cards feel similar that just it's hard to get differentiation between things because they just everything sort of feels samy when the power level is all the same. Also another important thing is there's no learning curve. Like one of the important things about any environment is you want people to get better as they play more.</v>
+
+00:05:42.190 --> 00:06:11.280
+<v Mark Rosewater>And if your power level is too flat, just it's a very, the learning curve becomes very, very flat itself. And that one of the things that people really enjoyable playing is they play once and when they play a second time, they feel better than when they the first time. This idea of strategic, you know, learning is a big part of why people like to play. It's something they really enjoy. And so making that harder to do just really makes it more unapproachable. And just the overall experience is less fun.</v>
+
+00:06:12.320 --> 00:06:14.700
+<v Mark Rosewater>You know, I talked about less variants, they talk about lower,</v>
+
+00:06:16.240 --> 00:06:46.130
+<v Mark Rosewater>steeper learning curve, All these things combine that is just less fun. You know, I'm saying now, one of the things about vision design playtest is we're not playing for it to be fun. We're playing for to learn because we're trying to make the best that we can. And we're not like there's a lot of things that we're not maximizing in the vision design play task, meaning that because of what we're trying to do, the flat power level, OK, we're not trying to make it the most fun environment, we're trying to learn from it. But that's different than what you all do when you play, OK? The biggest problem</v>
+
+00:06:46.250 --> 00:07:01.220
+<v Mark Rosewater>so of all these problems, the biggest problem of having a flat power curve is what we call power creep. So let me let me explain power creep because power grips are pretty important idea when you're talking about power level. OK, so the concept of power creep is</v>
+
+00:07:03.340 --> 00:07:04.710
+<v Mark Rosewater>if sets</v>
+
+00:07:06.660 --> 00:07:16.540
+<v Mark Rosewater>one of the way to sell something is so in in a game that is ongoing like that keeps putting out new resources,</v>
+
+00:07:18.010 --> 00:07:24.340
+<v Mark Rosewater>one of the way you can get people to buy your new stuff is by just making it better than the old stuff.</v>
+
+00:07:25.250 --> 00:07:56.120
+<v Mark Rosewater>You know, So it could be, I make a set, set one and then set 2. Everything's just a little bit better than set 1. So why do you want to buy a set two? Well, set 2 is going to just make up more of what's going on. Like one of the problems in general of any ongoing game is, you know, when you have set one, set one matters. It's the only set there is. Of course that one matters. There's nothing to compete against it. But when set 2 comes along, now set one and set 2 are fighting against two sets worth of content. And we get to set three, you're fighting against three sets worth of content.</v>
+
+00:07:57.000 --> 00:08:27.170
+<v Mark Rosewater>And so one of the inherent problems of a trading card game is if you just put up more content and don't do anything to try to adjust for it, each set is just going to be less relevant than the set before. And one of the ways to see this is just take a Magic format that is bigger. Let's take vintage. So vintage is every card in existence, except there's a few cards banned and there's some cards restricted, but pretty much every card in existence. So how often does a new set</v>
+
+00:08:27.320 --> 00:08:28.590
+<v Mark Rosewater>impact vintage?</v>
+
+00:08:29.380 --> 00:08:59.680
+<v Mark Rosewater>Not often, I mean not never, but not often. There's whole such that go by that not a single card really gets added to. And when I say that I'm talking about high level tournament play. I should point out, by the way, whenever we discuss the format, there's a breadth of people that played the format On one end is what I'll call the casual players, which is the format is used to find what they're playing with, but they're just trying to find what's fun. Now that they're not trying to win, but winning is. They're not trying to maximize winning, they're trying to maximize them having a good</v>
+
+00:08:59.750 --> 00:09:19.330
+<v Mark Rosewater>time where the other end is sort of the competitive end of things where that's all about understanding meta game and net decking and trying to understand in this environment what is the best thing that can win. So when I talk about what adds to the environment, I'm talking more about the tournament stuff. Everything adds to the more casual environment because if I'm playing a Vintage</v>
+
+00:09:21.550 --> 00:09:52.650
+<v Mark Rosewater>merfolk deck and we make a new merfolk, well then you're Merfolk goes in there. Or the merfolk could go into the Merfolk deck. Now once again, the more things that are in the environment, the harder it is for anyone thing to be of value because it's competing in so many other things. Even a new merfolk you're vintage merfolk deck might not need it. There's been a lot of merfolk. Is this merfolk better than any of the previous merfolk already in the deck? And that's a pretty high bar after 26 years worth of of game. So one of the issues that Trading Card Game has to deal with</v>
+
+00:09:52.730 --> 00:09:58.690
+<v Mark Rosewater>is how do I, how do you, the people making the game, how do they encourage you to buy a new product?</v>
+
+00:09:59.700 --> 00:10:29.870
+<v Mark Rosewater>No one thing that helps is new product is new. That's exciting. But one of the things that we realized early on was we needed to have some answers because power creep is I just keep making sets more powerful. 2 is better than 1/3 is better than two. And you don't need a power creep much. You can very subtly power create. The problem is that that's not a long term strategy. It is a short term strategy. And the reason is there's a point at which the things you're making,</v>
+
+00:10:29.940 --> 00:10:31.820
+<v Mark Rosewater>we're just too powerful. They break the game.</v>
+
+00:10:32.530 --> 00:10:33.610
+<v Mark Rosewater>You know that if</v>
+
+00:10:34.360 --> 00:10:41.580
+<v Mark Rosewater>if I start making stuff, there's like turn 1 before my opponent even goes, I can just win. Well then there's not much game there</v>
+
+00:10:42.750 --> 00:10:43.310
+<v Mark Rosewater>and</v>
+
+00:10:45.690 --> 00:10:48.090
+<v Mark Rosewater>if you keep power creeping that it's just not,</v>
+
+00:10:48.750 --> 00:11:18.420
+<v Mark Rosewater>it is a solution for a short term game that is not trying to sell many components over a long period of time. It's not Magic though. Magic's whole business model is. We put out, you know, four sets a year that are standard sets. Look at standard second, we put out four sets a year plus other stuff as well. We put a lot of product out and how do we do that? So there were two solutions to our problem to the power creep problem. Meaning in alternative to power creep, how do you solve the problem?</v>
+
+00:11:18.690 --> 00:11:35.270
+<v Mark Rosewater>Parking is 1 answer. But power creep is not good long term answer because fundamentally power creep will crash the game. Your game will eventually die to keep power gripping it. So we did 2 important things. One is we introduced the concept of formats,</v>
+
+00:11:35.950 --> 00:11:39.340
+<v Mark Rosewater>and the idea of format is this sense of</v>
+
+00:11:40.540 --> 00:11:45.230
+<v Mark Rosewater>that not every way to play involves all the cards.</v>
+
+00:11:46.790 --> 00:12:01.770
+<v Mark Rosewater>The very first change we made when Magic first came out, there just was Magic. There was no formats. And then we introduced the idea of formats and we made what we called Type 1 and Type 2. So Type 1 is what you would now know is Vintage and Type 2 is what you now know as Standard.</v>
+
+00:12:03.380 --> 00:12:08.300
+<v Mark Rosewater>And the idea of Standard is, OK, we're going to have this environment that is not</v>
+
+00:12:09.300 --> 00:12:26.820
+<v Mark Rosewater>all the cards, it's just the last two years worth of cards. And there's a lot of advantages that Standard had now. When you first announced the format, there was a lot of rebelling because the initial reaction was one of, hey, what do you mean I can't play my cards? I bought my cards. Why can't I play my cards?</v>
+
+00:12:28.340 --> 00:12:49.530
+<v Mark Rosewater>And we explained, look, the we, we didn't get rid of vintage. Vintage exists. There's a format where you can play all your cards. But one of the nice things about standard, it was a couple of things about standard. One is you ever heard talk about the crispy hash brown theory? Why Magic is fun and short. The idea is the most the awesome part of a hash brown is the crispy outer shell</v>
+
+00:12:50.870 --> 00:13:20.480
+<v Mark Rosewater>and that when you finish that then you eat the inside, but not as good as the crispy undershell. Magic sort of secret to success is it keeps regrowing its outer shell, meaning that most games you explore, but at some point, once you sort of crack it, then you start getting to the point where you need to do rote memorization. You know, you get to the point In chess you have to memorize opening moves or in Scrabble you have to memorize 2 and three letter words because magic keeps reinventing itself and keeps sort of changing. You don't have to do that. You're constantly discovering Magic,</v>
+
+00:13:20.580 --> 00:13:47.110
+<v Mark Rosewater>but you need things like standard to make that work. And the reason for that is that when you only change through addition, it does not change nearly as much, but when you change through subtraction, it changes substantially. So, for example, if one of the things you really enjoy about Magic is that things keep changing, well, then Limited and Standard are for you. And those are two very, very popular formats.</v>
+
+00:13:49.000 --> 00:13:55.670
+<v Mark Rosewater>You know, people, like I said, people complain when standing first existed, but standards going on to be the most played thing in stores.</v>
+
+00:13:57.140 --> 00:14:16.980
+<v Mark Rosewater>And the reason for that is that a lot of people a they like the idea that I don't have to think about, you know, standard is 2 years worth of cards. That's you can wrap your brain around now that there are people that don't enjoy 26,000 or sorry, 20 years or 26 years of cards, which is many, many over 20,000 in this card unique cards</v>
+
+00:14:18.560 --> 00:14:27.600
+<v Mark Rosewater>that standard, it allows you to absorb. There's less information to take in and things change that. If I like having a dynamic meta game,</v>
+
+00:14:28.300 --> 00:14:52.270
+<v Mark Rosewater>standard radically changes because every year a year's worth of cards leaves the system, and cards leaving the system have a much bigger impact than just carts entering the system because ours entering the system. It's all about, oh, are there things that make other things viable? But usually it is hard to take the existing things and make them less viable with new stuff. Now, sometimes there's answers and I mean it's not impossible.</v>
+
+00:14:53.570 --> 00:15:07.300
+<v Mark Rosewater>The other solution to the Power Group issue was what R&amp;D refers to is the Esher stairwell. So Esher is an artist. He is known for drawing mostly black and white illustrations that involve,</v>
+
+00:15:08.570 --> 00:15:11.840
+<v Mark Rosewater>uh, what do you call them? Visual, um,</v>
+
+00:15:13.550 --> 00:15:18.180
+<v Mark Rosewater>optical illusions. So one of the classic thing he does is people on stairs</v>
+
+00:15:18.840 --> 00:15:21.660
+<v Mark Rosewater>in which the stairs always go up.</v>
+
+00:15:22.620 --> 00:15:31.730
+<v Mark Rosewater>So using optical illusions, you can draw stairs that each set of stairs goes up, but obviously you can't have a forever ending stairs go up.</v>
+
+00:15:33.070 --> 00:15:59.880
+<v Mark Rosewater>But one of the things that R&amp;D has learned as a way to make the audience feel like the power level is always going up is this thing we call the extra stairwell. So what it is is magic has mini component pieces. There's lots of different mechanics in magic. So whenever we do a new set, we focus on something that sets up about something, you know, where this problem without planeswalkers. So we can push planeswalkers a little bit and we can, you know, do new things with planeswalkers and we can</v>
+
+00:16:01.250 --> 00:16:02.000
+<v Mark Rosewater>for that set.</v>
+
+00:16:03.510 --> 00:16:27.410
+<v Mark Rosewater>So the way to think about this is we each set can have a certain amount of power in it. So the way I like people to think about it, it's not technically how we do it, but thinking instead of having PowerPoints that you have so many PowerPoints that you can, you can give to the set. And so the way that the extra staircase works is whatever the new thing is, whatever the thing, that's the selling point of the set. We put our our PowerPoint there</v>
+
+00:16:28.040 --> 00:16:57.750
+<v Mark Rosewater>is that about artifacts, it goes there about enchantments, it goes there. It's about whatever it's about, you know, and that one of the things we like to do is I often talk about how magic is like a pendulum swinging pendulum. Well, we push in One Direction and play up that and then we go down in power level on things we're not focusing on. So we are not adding any power to the system because we're using the same amount of PowerPoints per sat, but we're shifting where we put the PowerPoints and we always put the focus where the PowerPoints</v>
+
+00:16:58.000 --> 00:17:19.270
+<v Mark Rosewater>are. So the things we're showing off, the things we're previewing, the things that people are talking about are the powerful things. So whenever you see a new set, you players tend to talk more about the cards they think will get played and less about the cards that won't get played. So what happens is the conversation about the new set tends to dwell on the cards that matter with the PowerPoints were put at.</v>
+
+00:17:20.680 --> 00:17:22.890
+<v Mark Rosewater>And the effect that creates is</v>
+
+00:17:24.340 --> 00:17:27.050
+<v Mark Rosewater>every new set feels like something is going up,</v>
+
+00:17:27.670 --> 00:17:34.120
+<v Mark Rosewater>and that's just because you're focusing on what is going up. Meanwhile, in the background, things are going down South that later they can go up.</v>
+
+00:17:34.800 --> 00:18:05.670
+<v Mark Rosewater>And that's why, for example, you know, we might put lightning bolt in a corset. And the reason that worked was for years before it, we'd really lowered the power level, direct damage in standard. And then as a surprise, we're like, OK, we're going to put lightning button. Wow. All of a sudden there's really powerful direct damage in standard that radically changes standard. And then when that rotates out, then OK, we're going back to a lower power level in direct damage, but we're pushing somewhere else and that overall</v>
+
+00:18:05.890 --> 00:18:25.770
+<v Mark Rosewater>impact help. So the combination of rotation and of formats and the extra stairwell are how we avoid having to power creep. So let's get back to why can't every card be of equal power? Like why can't we just make every card so it's played? So two big things. 1 is</v>
+
+00:18:26.600 --> 00:18:43.650
+<v Mark Rosewater>power creep obviously, but let me talk a little bit about by why why the power group happens. Now that I explained all this, which is you only get so many points, you only get so many PowerPoints. If I spend more PowerPoints on the set than the set before it, we create power creep.</v>
+
+00:18:44.510 --> 00:18:52.220
+<v Mark Rosewater>So what that means is that I can't cost every card at its optimal costing. That would be using too many PowerPoints.</v>
+
+00:18:52.950 --> 00:19:01.790
+<v Mark Rosewater>Now there's another thing also to play here, which is that power is defined by overall relationship between the cards.</v>
+
+00:19:02.480 --> 00:19:07.670
+<v Mark Rosewater>So here's the other thing. If we made every card as powerful as it could be,</v>
+
+00:19:09.200 --> 00:19:30.350
+<v Mark Rosewater>that doesn't mean that every card would get played. That is not the impact. What it means is certain cards would still stand out and they would be the best cards. So my example there is so Ancestral Recall is an A1 Blue Man had draw 3 cards. That is a very powerful effect. If we put that in the set, it would get played. But</v>
+
+00:19:31.200 --> 00:19:31.520
+<v Mark Rosewater>if</v>
+
+00:19:32.330 --> 00:20:02.810
+<v Mark Rosewater>I said later we made a card that was blue mana draw 4 cards. Now given depending on the power level, what's maybe you played both, but the idea is you can anything can be obsoleted that the idea that anything is inherently powerful, it's only in context and social recall is only good because mostly car drawings. Divination, right? That's two you to draw 2 cards as a sorcery. Well, one card at instant to draw three. That's much better than divination. And so a lot of us trying to set things.</v>
+
+00:20:03.020 --> 00:20:19.990
+<v Mark Rosewater>Is trying to create an overall power level, understanding how things interact with each other. So another big reason why everything can't be the same power level. Everything can't be pushed is all it does is just raise the overall power level of the format. It doesn't make things any more played. The idea of everything.</v>
+
+00:20:20.800 --> 00:20:22.490
+<v Mark Rosewater>The idea of everything is</v>
+
+00:20:24.690 --> 00:20:33.980
+<v Mark Rosewater>the idea that if everything is pushed that it becomes played is not even true. So it's not even as if we just if every carpet cost that optimally all of them will be playable that that's not the case</v>
+
+00:20:35.050 --> 00:21:05.600
+<v Mark Rosewater>on a tournament level. Now in vision design, we do that once again, stress the guideline I give my people when we're play testing is sample, try different things. The reason that all the different cards get played in vision design with a flat power level is because the main guiding goal isn't make the best deck possible. If we said make the best deck possible, what would happen is we'd all test the same cards and in any one thing, there's going to be better cards. But the notion of how we have to cost, the meaning that things have to cost</v>
+
+00:21:05.680 --> 00:21:22.330
+<v Mark Rosewater>and rounded in numbers. Like for example, let's say I make one card and I costed at three mana. It might be the correct power level is 3.2 mana, but I can't cost at 3.2 mana. We can cost it 3 or 4 or I mean we can do double colored man and stuff, but the point is there's</v>
+
+00:21:23.350 --> 00:21:38.060
+<v Mark Rosewater>costing has to there's not exactness to costing. And what that means is the cards have become most powerful are the ones that are the closest where you know it needs to cost 3 and it costs three. That's a stronger card than the car that needs to cost,</v>
+
+00:21:39.410 --> 00:21:42.920
+<v Mark Rosewater>you know, 2.9 or 2.8 in cost 3.</v>
+
+00:21:44.260 --> 00:21:54.300
+<v Mark Rosewater>And so that that is why even if we tried even things, they're just cards that fundamentally and there's also synergy issues that are gonna happen as well where certain things within environment are just stronger.</v>
+
+00:21:55.540 --> 00:21:59.360
+<v Mark Rosewater>OK, so now let's talk a little bit about the impact on formats.</v>
+
+00:22:00.030 --> 00:22:00.690
+<v Mark Rosewater>So</v>
+
+00:22:01.380 --> 00:22:17.590
+<v Mark Rosewater>when we make a Magic set, a standard legal Magic set, we are not making, I mean, I say this all the time, Magic is not one game. It's multiple games with a shared rule set and card set, right? So we know that there's only so much PowerPoints that we can stick in the set.</v>
+
+00:22:18.240 --> 00:22:21.300
+<v Mark Rosewater>So the answer is, well, what do we do with the rest of the set?</v>
+
+00:22:22.750 --> 00:22:52.930
+<v Mark Rosewater>And this is where limited and casual constructed come in. So limited is really nice and that one of the things that we've set U and one of the cool things about Magic is there's a way to play. That is if you enjoy things being uniquely there for themselves, if you enjoy, if you like the crispy part of the hash brown, there's nothing quite like limited play. Seals are draft. And the reason for that is when you're playing an environment, if the only card you're playing is from that environment, it really matters.</v>
+
+00:22:53.030 --> 00:23:22.430
+<v Mark Rosewater>And the nice thing about Limited is it can take cards that wouldn't normally matter and make them matter. And so one of the things we learned early on was the sets, we're going to have some cards that weren't of the power level for constructing for Standard. Let's say. That's just going to be because the nature of it is we can't make every card standard level, standard power level. We can't. All we're doing here is we're pushing up the power level of the environment. We're not actually making more cards playable because there's just only so many cards that can be playable.</v>
+
+00:23:23.290 --> 00:23:23.860
+<v Mark Rosewater>Um,</v>
+
+00:23:25.200 --> 00:23:36.870
+<v Mark Rosewater>so one of the things that we wanted to do and the one of the reasons that formats in general are good is different formats have different requirements. And in general, the less cards you have in your format,</v>
+
+00:23:38.510 --> 00:24:08.700
+<v Mark Rosewater>the deeper you can have. The less the power level. The less cards in your format, the more cards of the format matter. So for example, if I'm playing limited, a lot of the cards matter because I'm playing unto itself. So the power levels at the lowest and more things can matter. If I'm playing standard, some of the cards can matter. Playing modern, OK, a few might matter. As you go up in formats, each format is going to have less things because the overall power level is less. And Simply put</v>
+
+00:24:09.060 --> 00:24:14.790
+<v Mark Rosewater>the power levels based on two things. One is how many cards are the environment. So</v>
+
+00:24:15.460 --> 00:24:20.060
+<v Mark Rosewater>as a general rule, if there's more cards in your environment, your power level is higher.</v>
+
+00:24:20.810 --> 00:24:37.520
+<v Mark Rosewater>Standard has the last two years worth of sets right now. Modern has the last 16 years worth of sets. I mean modern. Modern keeps growing. It doesn't change like standard. OK well which would be a higher power level? The set that has, you know, two years worth of cards or 16 years? Not even close. Modern is way more powerful</v>
+
+00:24:38.840 --> 00:25:09.000
+<v Mark Rosewater>and but legacy has more cards than modern so it is even more powerful. Vintage has all the cards legacy has plus some cars that legacy bands so even more powerful. The more cards you get environment more powerful. They are. The other thing that can matter is what I'll call synergy. For example, we'll take commander. There are certain things that matter in commander that are unique to that format. Legendary creatures are the biggest 1, so you need to play with the legendary creature as your commander. That means that there is a</v>
+
+00:25:09.070 --> 00:25:39.230
+<v Mark Rosewater>certain value put on legendary creatures in the format of Commander that is not normally there in other formats. So certain synergies for format can make certain cards have more value. Popper is a format that only plays with comment cards well. That means that the value of comments, what you need, goes up because you're playing with less cards and there's some synergy things in proper. For example, there's things we don't often do it comment just effects we don't do it</v>
+
+00:25:39.340 --> 00:25:47.490
+<v Mark Rosewater>come in. So if we ever introduce an effect we don't normally do a common, even though magic might do it all the time. It being in common would matter for a format like Popper.</v>
+
+00:25:49.230 --> 00:26:00.200
+<v Mark Rosewater>Um, so there are different formats and it is not a mistake. Like the fact that our formats stratify power levels is by design.</v>
+
+00:26:00.860 --> 00:26:02.250
+<v Mark Rosewater>Like we want</v>
+
+00:26:03.580 --> 00:26:24.660
+<v Mark Rosewater>he want seal to be of a lower power level than draft. We want draft to be of a lower power level than block constructed. Well, block constructed to be a lower level than standard. We want standard to be of a lower power level than I don't know, next. But modern we want we like the idea that the system is set up so that there's different things. And the reason for that is</v>
+
+00:26:25.490 --> 00:26:36.040
+<v Mark Rosewater>different players want different things out of their magic. Remember before when I said how if everything was even and there was like harder decisions and less variance and this and that?</v>
+
+00:26:37.310 --> 00:26:51.980
+<v Mark Rosewater>If you like having some people go, oh, I don't want to think about all those cars, just give me two years worth of cards. Other people like, no, no, no, I want as many cards as possible. And so one of the things that having different formats lets us do is cater to what players want.</v>
+
+00:26:53.270 --> 00:26:58.270
+<v Mark Rosewater>And so one of the nice things, now there's a couple of things to keep in mind. 1 is</v>
+
+00:26:59.150 --> 00:27:09.000
+<v Mark Rosewater>one of the reasons that we focus on Limited and Standard as the major things we focus on is those are the formats in which the new cards matter the most.</v>
+
+00:27:09.670 --> 00:27:27.660
+<v Mark Rosewater>They have the biggest impact. And as people who are, I mean, we're a business, we're trying to sell cards. There's a lot of reason to put major focus on the thing that most makes people want to buy cards, meaning that yes, you can play, you can play Magic and you could play Vintage.</v>
+
+00:27:28.670 --> 00:27:57.490
+<v Mark Rosewater>You don't need to buy a lot of new cards to play Vintage because you'll have your deck. There's not that often something even comes out that it's relevant in Vintage, let alone relevant in the deck that you play. And it's a locked format, meaning it doesn't change. So you know, barring abandoning a restriction, you know, your deck probably will be good for a long time. But like I said, some people really enjoy the idea that what's fun for me about Magic because I, I have a deck, I know it and I tweak it over time, but I played the same deck for</v>
+
+00:27:58.390 --> 00:28:16.940
+<v Mark Rosewater>15 years. Some people embrace that other people are like, ohh, no, no. When mixed Magic exciting for me is I'm constantly playing new things that I'm, I'm having new experiences and interacting with new cards. Like one of the things we found is when you look at players over time, one of the interesting dynamics is that</v>
+
+00:28:18.400 --> 00:28:22.370
+<v Mark Rosewater>limited play goes up the more time you have. You've been playing Magic.</v>
+
+00:28:23.110 --> 00:28:53.720
+<v Mark Rosewater>And The funny thing is, I don't know if that I don't know if that is inherently like seems obvious or not. The reason is the following, which is when you've been playing Magic for a long time, two things tend to be true. One is you're getting older because in order to have played Magic for 20 years, you have to at least spend old enough to play Magic 20 years ago, right? So one thing that happens is as people get older, they get more responsibilities. You know, when you first start playing, maybe your kid,</v>
+
+00:28:53.790 --> 00:29:24.310
+<v Mark Rosewater>you have all the time in the world to play. At some point you get married, you have kids like you have a job that you're responsibilities are not as easy. And the nice thing about limited play is I can show up at a place play for a set amount of time and requires no prep work. I mean, if you want prepper, you could read the cards and stuff. I mean, you don't need to do any prep work. So it requires a lower amount of investment and as you get older you have less time because other things are fighting for your time investment. The second thing is</v>
+
+00:29:24.430 --> 00:29:55.120
+<v Mark Rosewater>that one of the things that people tend to enjoy as they play longer is the reason I talk with the crispy hash brown effect is that one of the fun things about magic is that it does change and the way that it changes the most the way that like if you really want to experience the radical change limited is that in its strongest. You know, if I play, you know, guilds of Ravnica, Ravnica Allegiance, and then I go play War of the spark, those are really different. You know, then I go play modern Horizons or, you know, I play core 2020. They're they're all very, very different. The formats are very, very different.</v>
+
+00:29:55.290 --> 00:29:59.010
+<v Mark Rosewater>And if what I enjoy about Magic is experience, all this sort of</v>
+
+00:29:59.820 --> 00:30:28.910
+<v Mark Rosewater>difference is it has The other thing about limited is limited requires you to sort of it requires a more general knowledge of cards that in order to be good at limited, I have to be good at understanding on the fly what things are good and not good. And that is a skill that comes with time. So the reason that, and once again, when I say more, I don't, I don't mean this is true of everybody, but the reason that as you get older, you tend to play more of limited, especially draft, is because it just is more suited to the people that falls into.</v>
+
+00:30:30.550 --> 00:30:57.690
+<v Mark Rosewater>And so I mean, one of the reasons that I think draft is so popular is that it really does allow a lot of variance. And a lot of, you know, if I can only play Magic a little bit, but I go do drafts, I'm just having more variance in my game plan, having different things happen. And the other thing that's nice is because the power level of limited is lower, it just makes more cards actually viable in it</v>
+
+00:30:58.440 --> 00:31:28.550
+<v Mark Rosewater>that if I go play constructed, I'm just going to see the same cards again and again and again, where if I play limited, there's just a wider swath of cards that can matter. And so you're just seeing more of the game. There's more variety. So in general, I think the other reason that it's kind of popular over time is just it has higher variance and it has you just get more exposure to more things. And so if you've played Magic for a long time, I think that constant exposure is kind of fun. Now, that said, there are people who the way they play</v>
+
+00:31:28.620 --> 00:31:45.500
+<v Mark Rosewater>Vintage or the way the play is Legacy or Modern, whatever, who have the same deck and they keep the same deck forever. That is viable. I mean, like one of the big things for us as the people who make Magic is we want Magic to be what you want Magic to be. And that means making a lot of different things.</v>
+
+00:31:46.140 --> 00:31:52.130
+<v Mark Rosewater>OK, so the reason I bring this up is let's talk about power level now. So we want</v>
+
+00:31:55.040 --> 00:32:24.690
+<v Mark Rosewater>sealed and draft, we want limited to be at a certain power level. Now there's some variance, but we, we generally there's what we want is we want it at a level where there is the breadth of experience that players are looking for. Kind of what we want is we want limited to be what people who play limited enjoy. And over 26 years of iteration, we've learned we have a general sense of like, where's the power level in limited now? It ebbs and flows. Recently, for example, we've started turning up the power level of</v>
+
+00:32:24.760 --> 00:32:27.720
+<v Mark Rosewater>comments and you know, like there is some</v>
+
+00:32:28.940 --> 00:32:56.570
+<v Mark Rosewater>magic itself always is sort of influx by the nature of how we build it and we're always trying new things. As we're trying new things, things drift and we we keep changing, but there's a general sense of a power level we'd like for limited that we have a general sense of what we like. There's a whole grading system they do in play design where they grade cards on like a ABC scale and and that sort of says, how often are you taking things and what are you taking versus other stuff? And there's a lot of figuring out sort of like</v>
+
+00:32:57.730 --> 00:33:04.750
+<v Mark Rosewater>how how many cards should go in your deck and where you stretching, like where am I playing something I might not normally play, You know, it's going to be</v>
+
+00:33:05.980 --> 00:33:20.790
+<v Mark Rosewater>my 20th card, my 21st card, you know, or am I getting 27 cards and I only need 23 so that I have some choice. We vary a little bit how they work, but as in general, there's a power band we want for Limited</v>
+
+00:33:21.580 --> 00:33:51.430
+<v Mark Rosewater>and once again, sealed is a lower power level normally than draft, which is a little bit higher power level. Then we have standard and we have a certain power level we like for standard. We want a certain robustness to standard, and part of that is making sure that there's a certain like. Remember, the one thing to keep in mind is whenever we build an environment, play design has 10 plus people. You, the public have millions and millions of people. So if we make something that we understand, you all would crack it in</v>
+
+00:33:51.530 --> 00:34:18.260
+<v Mark Rosewater>in minutes. You know, I'm saying that we have to make a system robust enough that it'll take time for you all to figure it out, which means that we don't know the answers. We push certain things in certain directions and have a general idea where we think things will go, but we don't definitively know. We make a system complex enough that we can't figure it out ourselves because we want you all to have time, have fun figuring it out that we don't want it so simplistic that it's easy to figure out.</v>
+
+00:34:20.360 --> 00:34:37.710
+<v Mark Rosewater>And part of doing that, part of having the tools is having standards set at a certain power level so that they can balance some of that stuff. The higher the power level in general it is, the more the razor's edge you're trying to get stuff. So having the lower power level makes it easier to cost things.</v>
+
+00:34:39.180 --> 00:34:56.380
+<v Mark Rosewater>So anyway, we want standard. I'm sorry, we want limited, we want sealed and draft to be a certain power levels. We want standard to be a certain power level. And we tend to define the power levels based on the because those are the major things we do. And once again, I'll stress, look, we</v>
+
+00:34:57.160 --> 00:35:10.950
+<v Mark Rosewater>we want to make the format that most encourage you to want to buy the new cards as fun as possible because Magic health depends upon a robust sales of the cards. Like the thing I talked about a lot is</v>
+
+00:35:12.360 --> 00:35:35.620
+<v Mark Rosewater>we make a lot of formats, but if we if the formats that sort of cell the most cards aren't fun, then we're selling less cards. If we're selling less cards, we're generating less revenue. We have less revenue. We just have less resources to make the game. Like one of the reasons I think Magic is such a good game is because of the business model. We make so much money selling the game that we can get like</v>
+
+00:35:36.320 --> 00:35:45.110
+<v Mark Rosewater>I will work on stuff for years, for years. You know, like I remember one time when I was working on another project and I,</v>
+
+00:35:46.980 --> 00:36:16.890
+<v Mark Rosewater>I was given a month basically to do the design of something a month. I'm like in magic, like I have a month to just consider options of something. I'm saying like I had my entire from beginning to end of the design because there's a smaller product, it didn't have the resources. I got a month of design. Right now, for example, if I work on a set, I get 2 to three months of exploratory design. I get four months of design and sometimes there's work that goes before that. And then once I'm done, there's about a year of set design and play design.</v>
+
+00:36:16.960 --> 00:36:46.830
+<v Mark Rosewater>Well, we spent almost two years on every set we do to make the best possible sets we can. And the reason we can do that is that we have a business model that generates a lot of money that allows us to fund that resource. And then what ends up meeting is we have a really well designed game that the reason Magic is so good, I mean, a Richard made a very robust, awesome game system. But the reason I think Magic is so good is we spend a lot of time and energy now we've been iterating. I mean, one of the advantages of doing this for 26 years is</v>
+
+00:36:46.970 --> 00:36:55.400
+<v Mark Rosewater>I've gotten good at it. But the other thing is that we just put a lot of time and energy like there's things that you don't think about decisions and you don't think about that we will spend</v>
+
+00:36:56.140 --> 00:37:09.420
+<v Mark Rosewater>days and weeks and months on trying to get right. So anyway, the power level for for sealed and draft and standard are set at a way to maximize those sets.</v>
+
+00:37:10.720 --> 00:37:15.180
+<v Mark Rosewater>And then those power levels sort of dictate down the road. Like</v>
+
+00:37:16.850 --> 00:37:47.280
+<v Mark Rosewater>we don't really set the power level for modern. What we do is we make cards that make sense for Standard. And then I mean, every once in a while we'll think about Modern. I mean, once again, like I said, there's certain synergies. We know, for example, that modern might require something. So when we're making something, if we're aware that, oh, this is something moderate is lacking, you know, and it's something that won't in standard cause problems, that's what we can do, things that might help Modern. The other thing that we do is stuff like Modern Horizons where we put stuff directly into Modern.</v>
+
+00:37:47.420 --> 00:37:52.550
+<v Mark Rosewater>I'm for, for legacy and for vintage and for Commander. We make, you know, Commander products.</v>
+
+00:37:54.300 --> 00:37:59.240
+<v Mark Rosewater>They make a lot of different things to allow different formats to shine and have their fun.</v>
+
+00:38:00.680 --> 00:38:31.340
+<v Mark Rosewater>The main, the standard legal stuff, like I said in Forefront is making standard and limited work. But in the back of our brain we are also trying to be aware that we are adding things that add to the older formats. We're less focused on that. Like people ask me all the time, would you make something that is fine and standard but broken in Vintage? And the answer is, yeah, we will. If we don't hold the future hostage of the past. As I like to say it, if Vintage has a problem, it'll it'll ban or restrict it. Vintage has tools to deal with it.</v>
+
+00:38:31.480 --> 00:39:02.110
+<v Mark Rosewater>Um, and like some of the delve cards, for example, we may delve. It turns out that delve is just more powerful in older formats that can just fill the graveyard after. And so, you know, we had to delve was not a problem in standard, but was the problem older formats. OK, so we banned some cards. The older formats we accept. That's part of what comes with an older format is look, we're going to make new cards. We're gonna make fun stuff if it causes problems. The reason that banned and restricted lists,</v>
+
+00:39:02.190 --> 00:39:04.990
+<v Mark Rosewater>yes, it is as a means to deal with that in that format.</v>
+
+00:39:06.820 --> 00:39:27.420
+<v Mark Rosewater>So let's go now circle back to the question in the beginning, why not just make every standard legal pack the power level of Modern Horizons? And the answer is that would put standard at the wrong power level. We need standard be at a power level where we want a certain mix of plays. We want the ability to sort of adjust it.</v>
+
+00:39:31.190 --> 00:39:40.510
+<v Mark Rosewater>If you would like the power level of Modern, we have a format for you. It is called modern. So there's not a great advantage of taking our</v>
+
+00:39:41.670 --> 00:40:10.300
+<v Mark Rosewater>taking our slower format that we've spent years and years crafting the right power level for them and just changing them, just speeding them up. Because the reality is if you like your magic more high octane, if you like having higher power stuff, we'll go play modern. If that's not high enough octane for you, play legacy. If that's not high enough, play vintage. You know, I'm saying like there's there are formats where you can do crazy stuff in a very short amount of time. And those formats exist. They exist if you want to do that, but.</v>
+
+00:40:11.850 --> 00:40:36.840
+<v Mark Rosewater>We want to have the full breadth of of possibilities. You know, we want limited and we're happy we're limited that we want limited B to place where people who, like I said, there's a lot of people who the more they play Magic, they get into limited, especially in the draft. And that that is a very valuable part of our ecosystem. We want to make sure that we don't like this idea of why not just make everything so things are like modern and it's like, well, not everything wants to be modern.</v>
+
+00:40:37.580 --> 00:41:08.070
+<v Mark Rosewater>You know, I don't think sealed or draft or or standard get better trying to push a higher power level. They they don't. We're at the power level we want because over 26 years we've iterated to figure out what lets us do what we want to do. And like I said, there's ebb and flow. I'm not saying like we're constantly coming right now. We're pulling up some of the limited power level little bit by raising the power level. Some of the Commons we are constantly tweaking. I'm not saying that there's not some ebb and flow of the power level, but it's within a band. And so when people are like, why don't you just</v>
+
+00:41:08.290 --> 00:41:16.420
+<v Mark Rosewater>change over the system? It's like, no, no, no, we have a carefully thought out system that does stuff that is very exacting and</v>
+
+00:41:18.100 --> 00:41:27.320
+<v Mark Rosewater>kind of what I hear is people going, ohh, well this is what I enjoy. Why can't magic be more like what I enjoy? And the answer is, look, we try to make a</v>
+
+00:41:27.960 --> 00:41:33.330
+<v Mark Rosewater>wide birth of things for Magic players. We try to do a lot of different things to make Magic players happy</v>
+
+00:41:34.720 --> 00:42:04.680
+<v Mark Rosewater>and the answer is is Magic is in a better place with the current power levels of the formats where we have them. That making standard the power level of Modern A would do horrible things to standard and would just speed up everything down the road. Like if you speed up the standard legal sets, OK, now limited and sealed and draft are more powerful, that has an impact. Standards more powerful, that is an impact. Modern gets even more power like it just everything just gets speed up and like</v>
+
+00:42:04.760 --> 00:42:20.720
+<v Mark Rosewater>look, they're already as vintage. If you wanna play just crazy powerhouse stuff, we have that format for you. It is not like Magic doesn't have the I wanna play powerful things with the crazy power level. We have that format. We have, you know, we have formats for that. That is not,</v>
+
+00:42:21.710 --> 00:42:45.740
+<v Mark Rosewater>there is a reason, for example, I mean, there's multiple reasons, but one of the reasons that Vintage and Legacy have a smaller share of the market. Part of it is card availability. I get that. But part of it also is that not everybody wants to play souped up overpowered Magic. There's people that enjoy that and like I said, we have a format for them. But having the ability to have more things matter, like one of the things in general is</v>
+
+00:42:47.180 --> 00:43:02.590
+<v Mark Rosewater>what we find, what we tried for Standard to do is we like games to last a certain amount of time. And so in older formats, terms could be over on turn one. On turn 2, we try to balance standards. That doesn't do that. We want standard have a certain amount of play. So this is back and forth and that</v>
+
+00:43:04.180 --> 00:43:09.170
+<v Mark Rosewater>there's a lot of energy put into to, to considering that like play design and set design,</v>
+
+00:43:10.660 --> 00:43:16.650
+<v Mark Rosewater>spend many, many hours fine tuning to get something that's a real fun play experience. And</v>
+
+00:43:18.440 --> 00:43:27.170
+<v Mark Rosewater>I, I know it's very easy to just say, but I enjoy this. And why don't you just make the norm what I enjoy more? And the answer is, look,</v>
+
+00:43:28.090 --> 00:43:34.180
+<v Mark Rosewater>I mean that it's twofold. 1 is if we maximize Magic such that</v>
+
+00:43:36.100 --> 00:43:54.150
+<v Mark Rosewater>we didn't encourage a lot of players to want to play the formats that used most of the cards, Magic would get in big, big trouble. Like, you know, we want people to want to play standard and limit it. Luckily, they enjoy it. I mean, there's another big thing is there's a reason that those are the two formats that are most played in stores. People really do enjoy it.</v>
+
+00:43:55.560 --> 00:43:57.050
+<v Mark Rosewater>And so I mean that's</v>
+
+00:43:57.880 --> 00:44:28.090
+<v Mark Rosewater>there's method behind our madness. I get that there are people that want different things. And like I said, it is not as if we don't provide those things for you that if you like having Magic higher octane, there are formats that do that. But that is not good for general Magic. That is not good for everyday Magic. It wouldn't be good for the business model and it wouldn't be good just for general game play. I don't think people would enjoy it or not enough people would enjoy it. So that is why we don't do it. It is a very carefully thought out</v>
+
+00:44:28.200 --> 00:44:32.500
+<v Mark Rosewater>the system. I mean, the reason I wanted to talk about power level today is that</v>
+
+00:44:34.270 --> 00:45:05.700
+<v Mark Rosewater>this is something that we spend a huge amount of time on that we don't talk a lot about. I mean, every once in a while play design will write an article 7 talk about costing something. But like there's a lot of time and energy talk to balancing and costing and, and there is a like one of the things I do all the time is when I'm trying to make something go talk to play design to get a sense of where they think it should be posted. It's not an area of my expertise. I mean, I'm good enough that I can get in the ballpark, but I usually like to talk to them and sometimes when I talk to them, they'll bring up things. I might not think of the result</v>
+
+00:45:05.810 --> 00:45:35.860
+<v Mark Rosewater>through the cost of things. But anyway, that is power level guys. Power level is an important part of the game. It's important thing to understand. It is something that a lot in time and energy spent on it just isn't something vision design spends a lot of time on. So it's not something I talk all that much about because it is not something that I do and a lot of my talks are more about the things I do. So today was about something that other people do. I have very little to do with power level. That is after, you know, when I hand off the set. Like I said, normally we</v>
+
+00:45:35.940 --> 00:46:05.810
+<v Mark Rosewater>balance things so we can play it and test it, but then when it gets to set design, they figure out what makes the dynamic environment what's fun and they start pushing things to make a more layered environment and that is a lot more fun. I mean, I can just say that having played an environment, it's less fun. I've played that a lot. I'm probably played more of everybody on the face of the earth. I probably played more even keel balanced games than anybody and it is less fun. I mean</v>
+
+00:46:05.960 --> 00:46:36.450
+<v Mark Rosewater>it's informative, it helps us and we do for a reason. I learned a lot from it, but it's just less fun. So like I say, we play a lot of unfun games so you can play a lot of fun ones. Anyway, I hope you guys enjoyed my talk on power on power level. I think it's important to talk something interestingly 600 plus things I never talked about. So hopefully you guys enjoyed it, but I'm at work so we all know that means it's time to stop talking Magic and go mess up again. It's time to stop talking Magic. It's time to start making Magic.</v>
+
+00:46:36.560 --> 00:46:38.310
+<v Mark Rosewater>Anyway, I'll see you next time. Bye bye.</v>

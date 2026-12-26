@@ -330,13 +330,11 @@ Until then, may you learn much from playing *Strixhaven*.
 
 ##### #823: Strixhaven Design, Part 2
 
-##### #823: Strixhaven Design, Part 2
-
 30:48
 
 This is part two of a two-part series on the design of *Strixhaven*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork823_stxdesignpart2_6Dhweydf.mp3)
+[Listen and read the transcript](/podcasts/228003719eae9abdb3b4d90cfd9bbaf98cf790e3bd0bbc602965da56fc549b01) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork823_stxdesignpart2_6Dhweydf.mp3)
 
   
 
@@ -344,14 +342,12 @@ This is part two of a two-part series on the design of *Strixhaven*.
 
 ##### #824: Kaldheim with Ethan Fleischer
 
-##### #824: Kaldheim with Ethan Fleischer
-
 32:33
 
 I sit down with *Magic* designer Ethan Fleischer to talk about the design of *Kaldheim*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork824_khmwithethan_asdehydh.mp3)
+[Listen and read the transcript](/podcasts/3bc88612223bbc953a52d098351c2457f83e259d087ce632352450332f57ccf2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork824_khmwithethan_asdehydh.mp3)
 
-*   [**Episode 822**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork822_stxdesignpart1_37DwgeEd.mp3) *Strixhaven* Design, Part 1
-*   [**Episode 821**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork821_kldwshawn_7dDHesjD.mp3) *Kaladesh* with Shawn Main
-*   [**Episode 820**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3) Legendary Artifacts, Part 1
+*   [**Episode 822**](/podcasts/a6ebba63016fa6c6e48c2777f2c6d7caf1c512683bf5eec988854b203135a3a1) *Strixhaven* Design, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork822_stxdesignpart1_37DwgeEd.mp3)
+*   [**Episode 821**](/podcasts/326f8f3f8e04d417ffefa609b7d84b8e5d11b772ad8655e8c00b01dfc5e453d4) *Kaladesh* with Shawn Main · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork821_kldwshawn_7dDHesjD.mp3)
+*   [**Episode 820**](/podcasts/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082) Legendary Artifacts, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3)

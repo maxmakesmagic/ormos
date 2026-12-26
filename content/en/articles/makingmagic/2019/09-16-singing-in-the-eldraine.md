@@ -220,11 +220,9 @@ Until then, may your games also end happily ever after.
 
 ##### #671: Banned & Restricted, Part 2
 
-##### #671: Banned & Restricted, Part 2
-
 This is part two of a four-part series on all the banned or restricted cards I had a hand in designing.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork671_bannedrestrictedcardspart2_wDeILt23.mp3)
+[Listen and read the transcript](/podcasts/2efe8d0eb0613b842a41c39ce02af4e7ce2257b7d506eb16cfa50a5ae07b1555) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork671_bannedrestrictedcardspart2_wDeILt23.mp3)
 
   
 
@@ -232,12 +230,10 @@ This is part two of a four-part series on all the banned or restricted cards I h
 
 ##### #672: Banned & Restricted, Part 3
 
-##### #672: Banned & Restricted, Part 3
-
 This is part three of a four-part series on all the banned or restricted cards I had a hand in designing.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3)
+[Listen and read the transcript](/podcasts/232f582a0fac6da5dfc676b9d2aef6c2dc9217a7eb55e1bed75425ffe564ff7d) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork672_bannedrestrictedcardspart3_AHdwH38d.mp3)
 
-*   [**Episode 670**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3) Banned & Restricted, Part 1
-*   [**Episode 669**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork669_meetsarah_JeU34Hnw.mp3) Meet Sarah
-*   [**Episode 668**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3) Zones
+*   [**Episode 670**](/podcasts/7dbe880acb5dbd994553016e062d9190ba65a2e02a1edb991076084ded3760e8) Banned & Restricted, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork670_bannedrestrictedcardspart1_hD3uIL21.mp3)
+*   [**Episode 669**](/podcasts/160dcef7d49c25b5c93cdfcaf2d0aaae9593fd0ba6e8857b9c8ced04915ddd15) Meet Sarah · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork669_meetsarah_JeU34Hnw.mp3)
+*   [**Episode 668**](/podcasts/79b29a99611b6abb0664dbc9505db31e5242b03c55158958ba05d93e147f4c5e) Zones · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork668_zones_jwu62jdo.mp3)

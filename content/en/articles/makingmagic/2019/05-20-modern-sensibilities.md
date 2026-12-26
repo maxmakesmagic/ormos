@@ -197,11 +197,9 @@ Until then, may you too metaphorically enjoy this Autobahn.
 
 ##### #637: Social Media in Game Design
 
-##### #637: Social Media in Game Design
-
 In this podcast, I examine the role social media plays in modern game design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork637_socialmediaingamedesign_JeK6tyUi.mp3)
+[Listen and read the transcript](/podcasts/556f498641cf4348900b2e27f8a5809bc5e4a8161e9c25729b72ebd6ba2d8d52) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork637_socialmediaingamedesign_JeK6tyUi.mp3)
 
   
 
@@ -209,14 +207,12 @@ In this podcast, I examine the role social media plays in modern game design.
 
 ##### #638: War of the Spark
 
-##### #638: War of the Spark
-
 44:00
 
 This podcast talks about the vision design of *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork638_warofthespark_lw9U4iIJ.mp3)
+[Listen and read the transcript](/podcasts/63add8e8334a1a7987eee3940c3d72cf6d822026df838c513dc18736e23f0019) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork638_warofthespark_lw9U4iIJ.mp3)
 
-*   [**Episode 636**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork636_riseandfalloftheblocks_k83Ii3hH.mp3) Rise and Fall of the Blocks
-*   [**Episode 635**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork635_rabiahscalepart2_fjwDKod0.mp3) Rabiah Scale, Part 2
-*   [**Episode 634**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork634_rabiahscalepart1_asUwe45T.mp3) Rabiah Scale, Part 1
+*   [**Episode 636**](/podcasts/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23) Rise and Fall of the Blocks · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork636_riseandfalloftheblocks_k83Ii3hH.mp3)
+*   [**Episode 635**](/podcasts/77632d5ddadd5393dd9012ea5e75e142654b4c840dfd1eda8cd98f556473f5fe) Rabiah Scale, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork635_rabiahscalepart2_fjwDKod0.mp3)
+*   [**Episode 634**](/podcasts/08ec3ef1ac23c1fd63468be68518aac14e319a618cffac18c06ff12f5e5c348a) Rabiah Scale, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork634_rabiahscalepart1_asUwe45T.mp3)

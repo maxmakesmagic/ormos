@@ -1,0 +1,565 @@
+WEBVTT
+
+00:00:01.420 --> 00:00:30.860
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK so I have a new series that I'm called designing Blank in which I pick a basic effect that we do in magic and I talk about designing for that effect. The first time I did this was counter spells. So today I'm talking about designing direct damage. So first let me define direct damage. So direct damage means that the card is dealing</v>
+
+00:00:30.930 --> 00:00:33.570
+<v Mark Rosewater>some amount of damage to</v>
+
+00:00:34.830 --> 00:00:39.660
+<v Mark Rosewater>a player, a planeswalker, or a creature, or some combination of those.</v>
+
+00:00:42.010 --> 00:00:42.580
+<v Mark Rosewater>So</v>
+
+00:00:45.000 --> 00:01:06.760
+<v Mark Rosewater>mostly direct damages in red. So I'm going to start by talking about in red. There are actually some direct damage in other colors. We'll get to that eventually. So let's talk about designing a direct damage spell. OK, so there's a bunch of different factors when thinking about a direct damage spell. So let's walk through those #1 is the target</v>
+
+00:01:07.690 --> 00:01:08.930
+<v Mark Rosewater>is what is it hitting?</v>
+
+00:01:10.240 --> 00:01:36.050
+<v Mark Rosewater>And there's two different categories of the target. A um, is what kind of target? Is it hitting a creature? Is it hitting a player? Is it hitting a planeswalker? Is it hitting any target? Is it hitting a combination of targets? Second is how many targets is it hitting? Is it hitting one thing? Is it hitting two things? Is it hitting all things? Can you divide the damage up the way you want? You have choices of how you want to do that.</v>
+
+00:01:37.150 --> 00:01:49.690
+<v Mark Rosewater>So the first thing we're making direct damage spell is figuring out sort of what exactly what kind of spell are you making? What is it hitting? Obviously the other big knob on a drug damage spell is the amount of direct damage.</v>
+
+00:01:51.120 --> 00:01:52.640
+<v Mark Rosewater>Now be aware that,</v>
+
+00:01:54.010 --> 00:01:59.180
+<v Mark Rosewater>you know, a lot of times we'll do drug damage and we'll have riders on drug damage that will, you know,</v>
+
+00:02:00.950 --> 00:02:24.400
+<v Mark Rosewater>one of the most popular things when we make new mechanics is direct damage is a very easy thing to tie into almost any new mechanics that we make, assuming the new mechanic goes on spells. Also be aware that direct damage, I think when you think of direct damage spells, you tend to think of them as being instant sorceries. But obviously you could also do direct damage on creatures or on changements.</v>
+
+00:02:25.720 --> 00:02:55.980
+<v Mark Rosewater>You know, if you do it on a spell, it's gonna happen at the time of casting. If you put it on something else, it could be an enter the battlefield effect, it could be a death trigger, it could be something you activate, it could be a triggered ability that happens every turn into certain time or when you attack. So there's a lot of different times that you can trigger and make direct damage happen. OK, so let's start at common. OK, so we're making red common. What would you expect to have a common for direct damage spells? So the first thing that you would expect,</v>
+
+00:02:56.060 --> 00:03:08.320
+<v Mark Rosewater>usually we have 3 or 4 common drug damage cells in red. Traditionally we have one that hits creatures, one that hits players and one that can hit any target.</v>
+
+00:03:09.170 --> 00:03:09.810
+<v Mark Rosewater>Um,</v>
+
+00:03:11.670 --> 00:03:39.720
+<v Mark Rosewater>the sometimes we so a while ago for a long time, you only get hit creatures or players and that planeswalkers had this called the redirection rule, where if you wanted a planeswalker, you just hit a player and then redirect it to the planeswalker. We decided that that was a little bit confusing and so we changed it. So now we name what you can hit. So when I say you can hit a creature, sometimes we say or planeswalker and they say you can hit a player. Sometimes we say or planeswalker,</v>
+
+00:03:41.700 --> 00:04:12.030
+<v Mark Rosewater>more often than time we tie planeswalker with player than we tie it with creature, but there are exceptions. OK, so let's walk through the different kinds of spells. So First off, the spell that only hits creatures. So usually that is made as a usually it's more of a limited thing in constructed. It tends to be the versatile direct damage spells that tend to be more played and constructed. So usually if you're making a creature only drug damage spell, it's designed for limited and it gets you a little bit bigger</v>
+
+00:04:12.150 --> 00:04:14.180
+<v Mark Rosewater>of the damage, gets to be a little bit higher.</v>
+
+00:04:17.020 --> 00:04:44.750
+<v Mark Rosewater>And the reason for that is the most that it can do is kill the creature. Now, one of the things that's important and the one things we keep in mind for direct damage is we want to keep a separation between blocks. Creature destruction and red, direct damage, black and red are two of the colors that tend to blur the most, green and white being the other two. So one of the things that we try to avoid is, and obviously we have done this in the past, but it's something we do try to avoid</v>
+
+00:04:44.840 --> 00:05:15.490
+<v Mark Rosewater>is having direct damage that does more than 7 and even a common usually we don't do much past four or five a common. But the idea is we can do up to about 6 damage and then at 7 damage, not that different from a kill spell. You know, there's not too many things, you just can't kill A7 or more damage. So we tend to avoid having red do seven or more damage. The one exception which I will get to is expels, which is activated abilities or expels in which you've got to spend a lot of manage to do that</v>
+
+00:05:15.560 --> 00:05:29.820
+<v Mark Rosewater>want to damage is acceptable. It's like OK, well yeah, red could act like black when it spends a huge amount of manna and that feels very different. So we do make expels that allow you to do 7 or more damage. So the thing that can hit the creatures,</v>
+
+00:05:31.590 --> 00:06:01.780
+<v Mark Rosewater>more often than not, we will make it instant. Usually direct damage, we tend to air toward incident on direct damage. Just cause direct damage tends to be something that's interesting to be reactive. The reason we don't is it's one of the knobs we have to play with if we're trying to cost something. One of the tricky things about drug damage in general is there's not. There's only so many knobs to play around with. And so one of the knobs we will use is instant versus sorcery. Sometimes if we want to do something aggressively,</v>
+
+00:06:02.600 --> 00:06:16.370
+<v Mark Rosewater>we'll make it a sorcerer instead of instant to allow us to sort of make it a little bit cheaper. Sorcery doesn't allow you to have the flexibility. Obviously the instant does makes it less reactionary, but it does</v>
+
+00:06:17.740 --> 00:06:18.360
+<v Mark Rosewater>in</v>
+
+00:06:19.390 --> 00:06:34.600
+<v Mark Rosewater>in limited. The ability to kill creatures is so important that you'll play cards regardless of whether they're source or instant. You'll sometimes play source, direct damage and constructed, but usually usually instances are the ones people tend to play because they want the reaction stuff</v>
+
+00:06:36.680 --> 00:06:42.170
+<v Mark Rosewater>when hitting creatures. Sometimes we'll have riders on it.</v>
+
+00:06:44.080 --> 00:06:47.610
+<v Mark Rosewater>There's a couple different kinds of writers that we will put on direct damage.</v>
+
+00:06:48.990 --> 00:07:19.590
+<v Mark Rosewater>One is stuff that prevents it from being countered. That's not normally a common. That's usually higher rarity, but sometimes you encountered, sometimes we'll have riders that prevent it from being prevented. That prevents damage prevention. We don't do that one much anymore because we don't do a lot of damage prevention anymore. Back in the day where we did a lot of damage prevention because white tended to be the color that did damage prevention red and white enemies, we tended to give red whites damage that couldn't.</v>
+
+00:07:19.660 --> 00:07:20.150
+<v Mark Rosewater>He stopped</v>
+
+00:07:23.650 --> 00:07:52.400
+<v Mark Rosewater>another another rider we often will give is things that instead of going to the graveyard get exiled. That started an alpha with disintegrate. The flavor is I so destroy you. There's nothing of you left. You can't erase it from the dead. There's nothing of you left. I've I've, you know, burnt you to ash and so that's another rider we'll put on it. Sometimes we'll have riders where</v>
+
+00:07:52.490 --> 00:07:53.520
+<v Mark Rosewater>you care about</v>
+
+00:07:54.810 --> 00:08:18.140
+<v Mark Rosewater>the creature that you've killed that usually that's more in Black Hills spell than in red direct damage spells. There also our little riders. Sometimes we'll do, like I said, direct damage works well with mechanics. So direct damage was cry or you know, redheads rummaging, which is reverse looting where you discard and draw. You know, there's little tiny things that red can do that often get put on to drug damage.</v>
+
+00:08:20.590 --> 00:08:50.910
+<v Mark Rosewater>OK, a common, we also like to have a spell that hits players. Lava acts kind of being the typical spell there. Usually that spell is if you're going to hit a player, it usually is 3 or higher. We don't tend to do, I mean, if it's smaller than that and hit players, it's usually universal that you get other things that if we're going to make you spend a sorcery. And usually things that hit players are more often than not sorceries if they if they don't have other targets.</v>
+
+00:08:50.990 --> 00:08:56.940
+<v Mark Rosewater>If all you can do is hit a player, usually we make you make you commit to that on your turn,</v>
+
+00:08:58.440 --> 00:09:04.150
+<v Mark Rosewater>that if it's going, it's going to sort of go to the face. It's not at the last minute surprise. It's like you do it on your turn.</v>
+
+00:09:05.610 --> 00:09:20.420
+<v Mark Rosewater>Once again we're the same restrictions. Ohh well we have different restrictions on only hit players, only at creatures. We stop it at 6:00 because we don't want to feel like a black kill spell. You don't have that problem on a damage to creatures because</v>
+
+00:09:22.140 --> 00:09:35.110
+<v Mark Rosewater>black will do. I'll get to black in a second black hand do life loss and can do drain effects, which I'll get to in a second. The so one of the things that we're doing red because black will do like grand effects,</v>
+
+00:09:36.540 --> 00:09:57.300
+<v Mark Rosewater>people usually do a little bit more damage when we do damage to players. Like the typical 1 lava axe is five damage that is usually run the space we're hitting players. And like I say, whenever we hit players sometimes let you hit planeswalkers. Usually we type planeswalkers to players and not planeswalkers to creatures usually.</v>
+
+00:09:59.120 --> 00:10:14.830
+<v Mark Rosewater>OK, let me real quickly I'm realizing as I'm talking about black, let me talk a little bit about the other colors and where we'll use direct damage effects. Just so I can as I'm explaining this, Black uses direct damage</v>
+
+00:10:16.670 --> 00:10:20.930
+<v Mark Rosewater>usually only as a drain effect, which is</v>
+
+00:10:22.990 --> 00:10:27.480
+<v Mark Rosewater>do damage to a creature or damage to player or damage to both and then you gain life.</v>
+
+00:10:28.520 --> 00:10:34.110
+<v Mark Rosewater>The the first card ever do it drain life had you gain life equal to the damage. But no,</v>
+
+00:10:34.830 --> 00:10:48.580
+<v Mark Rosewater>we tend to we tell you how much like do 3 and gain 3 life. We don't we don't necessarily. It's just more words to make cause in the drain. The way drain life worked is you only gain the life that you don't damage. So if I had a creature,</v>
+
+00:10:49.900 --> 00:11:02.230
+<v Mark Rosewater>you know, I have 3 toughness creature, I could only ever get three life of it because I can only drain 3 from it. But now we just sort of say do damage, gain life, and the flavor feels dreamy enough that it's OK.</v>
+
+00:11:03.710 --> 00:11:33.830
+<v Mark Rosewater>Black will make the player lose life, which is kind of like it's version of Lava Axe. We were messing around for a while with black doing damage to players to try to make it more universal and its template players didn't like that. It ended up being wordier. So we have made the choice to roll that back. Black going back to life loss. Not 100% of the time with this. You guys hear this recording whether it's been instituted or not, it's been instituted in in the future that I live in.</v>
+
+00:11:33.930 --> 00:12:00.650
+<v Mark Rosewater>I just don't know if it's hit you players yet, but for those that like life lost in black, it is coming back so a little if I not mention that somewhere else, this might be the first place I mentioned that we're making that reversal. We were decided that it wasn't that hard to understand. The template was shorter and it did give black a little bit different feel from red. So that's a good example of the spells. Not technically a direct damage spell, but is it isn't very similar space.</v>
+
+00:12:02.900 --> 00:12:11.490
+<v Mark Rosewater>Usually when black is doing life loss versus a drain, it tends to be a little bit smaller in increments that we tend to.</v>
+
+00:12:12.270 --> 00:12:42.100
+<v Mark Rosewater>We oftentimes, for example, it it'll do incremental losses. When it does that well, it'll be like every time something happens, the opponent loses a life. We tend to like to do more drains than we like to do just plain life loss only because the flavor is really good, like drain your opponent for awhile and just feels like feels extra black. But we black can do the life loss. Usually black drain effects our sorcery. The default is to do sorcery. Don't do a lot of. Not that it can't be done,</v>
+
+00:12:42.210 --> 00:12:43.950
+<v Mark Rosewater>but usually it's a sorcery.</v>
+
+00:12:45.490 --> 00:12:45.950
+<v Mark Rosewater>Umm</v>
+
+00:12:47.260 --> 00:12:53.670
+<v Mark Rosewater>green. So green does direct damage in two ways. 1 is</v>
+
+00:12:55.210 --> 00:13:11.180
+<v Mark Rosewater>anything that green is allowed to kill basically being artifact creatures and Flyers? We allow it to do as a means to kill them. We do let it have direct damage. We don't often do direct damage to artifact creatures, but we do direct damage to Flyers from time to time.</v>
+
+00:13:13.820 --> 00:13:26.410
+<v Mark Rosewater>Green and Alpha did have hurricane, and because of hurricane a lot of people think that we're willing to direct damage to players in green. And the answer is not really. That is not in greens pie anymore.</v>
+
+00:13:28.150 --> 00:13:55.760
+<v Mark Rosewater>That that that I mean, hurricane, earthquake were kind of flavorful and they mirror each other and everything. But green really isn't about sort of standing back. Green wants to do damage with his creatures. So we don't do a lot of we don't really do direct damage to players from creature from in green from the player. The other thing that green can do is it can do damage based on creature power, sort of A1 sided fight. So green fur</v>
+
+00:13:56.590 --> 00:14:26.780
+<v Mark Rosewater>for a long time we had trouble Greens whole schtick is supposed to be it has problems killing creatures if it itself doesn't have creatures. We wanted to use its creatures to kill other creatures. And so eventually came up with fight and like OK green green kind of fights. But in order for green to win the fight, they want bigger creatures all about the bigger creatures. And it was very thematic and for originally we gave red what we called 1 sided fight, which is this creature does damage to another creature based on its power, but that that creature doesn't fight back. So it's like</v>
+
+00:14:26.850 --> 00:14:49.010
+<v Mark Rosewater>right, but it's not a true fighting that the creature doesn't fight back. We eventually decided that red just didn't need that red is overflowing with direct damage spells and that green, one of greens restrictions is it needs to have creatures, but 01 sided fight still needs to have creatures. And so we decided that we put that in the green. So Green now has the one sided fights in addition to the fight cards</v>
+
+00:14:52.480 --> 00:14:56.230
+<v Mark Rosewater>I think. Anyway, that's technically direct damage,</v>
+
+00:14:57.970 --> 00:15:10.100
+<v Mark Rosewater>then white. White does direct damage usually to attackers or blockers that we allow white to damage things in combat.</v>
+
+00:15:12.030 --> 00:15:18.760
+<v Mark Rosewater>And usually that's an instant speed because it's almost always an instant speed because it has to be during combat. So</v>
+
+00:15:19.850 --> 00:15:42.620
+<v Mark Rosewater>whites ability is instant. Ohh green. By the way green effects the kill Flyers usually aren't sorcery speed and green effects that are 1 sided fights are usually at sorcery speed. So green drug damage is mostly sorcery speed as is blocked. White is different and that whites direct damage which usually is 2 creatures in combat to attackers or blockers is instant speed.</v>
+
+00:15:44.030 --> 00:15:48.950
+<v Mark Rosewater>Mostly that is because they I mean in order to do that, you have to be,</v>
+
+00:15:51.130 --> 00:16:20.970
+<v Mark Rosewater>you have to be has to be instant have drunk combat. The one other thing that Whitewell occasionally do, but very occasionally is we occasionally do damage redirection where white takes damage being done to it or its creatures and then stops it or redirects it so it moves it so it hits something else. So the idea is you try to bolt white creature and white goes no, no, bolt this other thing you or another.</v>
+
+00:16:21.050 --> 00:16:30.570
+<v Mark Rosewater>Sure, we don't do tons of damage redirection just like we don't do a lot of damage prevention, but it is something that we</v>
+
+00:16:32.570 --> 00:16:43.620
+<v Mark Rosewater>we can't, I mean, it's not a whisper anything, something durable. In general, white redirection is pretty powerful because not only are you preventing the damage, but you're also dealing damage. And so</v>
+
+00:16:44.350 --> 00:16:55.950
+<v Mark Rosewater>it's we we treated a lot like we treat stuff like stealing and blue where you know, blue steeling is kind of like getting rid of creature and getting a creature. So it's pretty powerful and it tends to be a little higher rarities when we do it. We don't do it at a comment.</v>
+
+00:16:56.810 --> 00:17:01.440
+<v Mark Rosewater>OK, sorry. OK, back to red. OK, so at common</v>
+
+00:17:03.060 --> 00:17:15.910
+<v Mark Rosewater>we're going to have a a spell that his creatures black will normally at common have a drain. Sometimes it drains creatures, sometimes it drains players, sometimes it drains</v>
+
+00:17:18.360 --> 00:17:18.960
+<v Mark Rosewater>either.</v>
+
+00:17:19.710 --> 00:17:26.540
+<v Mark Rosewater>I'm sorry, I'm jumping around. Let me finish red and then I'll talk about other other colors and their rarities, I mean, and what they do at common.</v>
+
+00:17:27.240 --> 00:17:33.150
+<v Mark Rosewater>OK so red will have a spell that his creatures, Red will have a spell that his players, and then red will have a spell that is</v>
+
+00:17:34.300 --> 00:17:54.950
+<v Mark Rosewater>universal. We now say deals damage to any target. Ohh, real quickly let me explain a little templating thing. You always have to state when you're doing damage who is doing the damage. That is why the the card is usually reference. So if you have lightning bolt, lightning bolt deals 3 damage to target</v>
+
+00:17:55.680 --> 00:18:24.770
+<v Mark Rosewater>to any target. And the reason you do that is cards. Cards can care about what the target is. So for example, let's say you have hexproof from red or protection from rad. You have some ability in which you're protected from rad. Well a direct damage spell would be you couldn't target the creature with a red drug damage bell because it's the spell that's doing the damage and the spell has the quality being read.</v>
+
+00:18:26.190 --> 00:18:27.170
+<v Mark Rosewater>Also,</v>
+
+00:18:28.530 --> 00:18:42.000
+<v Mark Rosewater>just from a template standpoint, sometimes we use numerals and sometimes we use number words. Direct damage. Whenever you're dealing damage that always uses numerals</v>
+
+00:18:43.360 --> 00:18:49.730
+<v Mark Rosewater>where other factors like drawing cards or something, it's words that you write out that doesn't.</v>
+
+00:18:51.170 --> 00:19:02.640
+<v Mark Rosewater>Magic doesn't tend to separate like ONE and the numeral 1. I think in black bordered Magic I don't think. I don't think we differentiate between those.</v>
+
+00:19:04.190 --> 00:19:13.080
+<v Mark Rosewater>You are able to the the reason that direct damage and life gain are right out as numerals as there's means to interact with those</v>
+
+00:19:14.400 --> 00:19:14.810
+<v Mark Rosewater>and</v>
+
+00:19:15.460 --> 00:19:45.880
+<v Mark Rosewater>the other words that are written out as number words, there's not a lot of interaction, meaning you don't ever prevent the drawing of a card or something where you can prevent damage. Anyway, What I'm saying is direct damage, what we're talking about today is written out as a number and numeral, not as a number word. So lightning bolt deals 3 #3 to any target. And now if you're going to hit creatures and players and planes, walkers, we say to any target.</v>
+
+00:19:46.480 --> 00:20:00.890
+<v Mark Rosewater>If you're going to do less than all three of them, you spell it out. So you say to target creature or player. I believe the way we do it is those three things are alphabetical. So if you wanna hit a creature and planeswalker, you say creature or planeswalker.</v>
+
+00:20:02.150 --> 00:20:12.420
+<v Mark Rosewater>I think you say planeswalker or player. I think it's I think it's alphabetical and you say preacher or playscript comes before player. If you're going to do all three, you don't spell them out anymore. You didn't say any target.</v>
+
+00:20:13.560 --> 00:20:20.650
+<v Mark Rosewater>OK, the the general spell at common that tends to hit anything usually isn't instant.</v>
+
+00:20:22.370 --> 00:20:26.160
+<v Mark Rosewater>It the the the two reasons will make it a sorcery. Um,</v>
+
+00:20:27.080 --> 00:20:52.230
+<v Mark Rosewater>the two reasons we may hit any Target stores 31 is a power level knob turning thing where to get the effect we want, we need to make resources. Usually that comes about either it has to do with the numbers we're pushing or it has to do with we have an extra ability we're connecting to it. We often take the keywords from the set and we tie it to drug damage and sometimes</v>
+
+00:20:54.100 --> 00:21:07.290
+<v Mark Rosewater>to get the the costing right we will use sorcery. Another reason we sometimes use sorcery is if there's a rider on the card that that we don't want happening in combat,</v>
+
+00:21:08.620 --> 00:21:13.140
+<v Mark Rosewater>it's there. For example, we wanted to make a spell that</v>
+
+00:21:15.050 --> 00:21:16.100
+<v Mark Rosewater>I was a good example</v>
+
+00:21:17.600 --> 00:21:20.500
+<v Mark Rosewater>did direct damage, but also</v>
+
+00:21:22.550 --> 00:21:23.440
+<v Mark Rosewater>I don't know,</v>
+
+00:21:26.590 --> 00:21:28.840
+<v Mark Rosewater>I tried to give a good effect something you'd want to source your speed.</v>
+
+00:21:30.820 --> 00:22:00.630
+<v Mark Rosewater>Let's say for example, we want to do a spell that did drug damage and then still a creature for the threatened, still creature for the turn. That is something we do at common. But let's say we wanted to make that spell. It's like, ohh, I burn one creature and that scares this other creature into now serving me for temporarily. Let's say we want to make that card. We would have to make that a sorcery because threaten effects in red are sorcery. We tend to use steel effects in red aggressively in that defensively, so we don't put them on instance. So since</v>
+
+00:22:00.740 --> 00:22:31.020
+<v Mark Rosewater>the rider would have to be a sorcery, we'd make the host Bella sorcery because the rider effect needs to also happen at sorcery speed. So that's the two reasons we would make a direct damage spell at sorcery. The other thing and then there's the third reason. The third reason is we try to mix up because we make a lot of direct damage spells. This is one of the reasons, for example, a comment that one just as creatures and one just its players and one can hit any target is we want them to feel different from one another. And the way we do that is</v>
+
+00:22:31.120 --> 00:22:43.010
+<v Mark Rosewater>days we can change between their targets, B we can change how much damage they do, and C we can change between instant and sorcery. Those are the big things we can do.</v>
+
+00:22:44.530 --> 00:22:49.150
+<v Mark Rosewater>So one thing you'll notice a common is usually, um</v>
+
+00:22:50.580 --> 00:23:04.830
+<v Mark Rosewater>of the three direct damage spells. And like I said, sometimes we'll do a fork. But of direct damage spells, usually some will be instance and some with sorceries. They always will have some different combination of targets they can hit and usually the numbers are different, like a common, for example,</v>
+
+00:23:06.260 --> 00:23:36.130
+<v Mark Rosewater>we might it might be like OHH, DL3, you know, deal ohh and sorry. The other thing that we mix up is the converted mana cost that we try to make this dollar cost different amount of things. So I think I can imagine is doing, for example, is we might have a spell that's a sorcery for R that deals 3 damage to a creature. We might have an instant A2 man, a one hour one in a red instant that can any target that</v>
+
+00:23:36.200 --> 00:23:41.220
+<v Mark Rosewater>is tied to the mechanic of the SAT and A</v>
+
+00:23:42.250 --> 00:24:12.220
+<v Mark Rosewater>five men of sorcery that does damage to the opponent, let's say 5 make a lot of acts. So the idea there is to mix up. They're different mana costs, they're different amounts of damage there different targets. Like one of the things about direct damage more so than any other mechanic that we make is we make a lot of direct damage. In fact, I think there's no other ability that we put on this mini cards as we do direct damage, partly because it's very open-ended, like it's a game</v>
+
+00:24:12.290 --> 00:24:42.630
+<v Mark Rosewater>about sort of dealing with things and damaging the very useful tool. And in some ways I've made this point before that when you think of white, for example, I don't think that you think of Wrath of God effects in the same space as you think about destroy target attacking creature, let's say. But in red, sweeping the board of creatures and getting rid of a creature in combat would all be direct damage. And that you think of that as being one thing where when you shifted to another color, even though it has a very similar functionality</v>
+
+00:24:42.730 --> 00:25:13.770
+<v Mark Rosewater>because it's not exactly direct damage, you think of them as being a little more different effects. So direct damage kinds that have has a wider sweep than most things. And so it gives red a nice cohesive identity, but it does make it feel as if there's less going on in red. That's one of the issues we have. It adds a little bit of Reds idea of more oneness of red is more focused. So it gives red the utility in a way that makes it feel like it is a little bit less flexibility, which is flavorfully cool. But anyway, we get complaints about from time to time.</v>
+
+00:25:16.090 --> 00:25:16.710
+<v Mark Rosewater>OK,</v>
+
+00:25:20.090 --> 00:25:22.440
+<v Mark Rosewater>what is that? Ohh OK so</v>
+
+00:25:25.730 --> 00:25:38.200
+<v Mark Rosewater>I was gonna say ohh let me talk about the other colors. OK, Black in common is going to have a drain of fact. The drain effect is usually,</v>
+
+00:25:39.760 --> 00:25:47.870
+<v Mark Rosewater>well, it varies. It can be. It can be creature or keep player, or can be any target. Usually that comment will pick one of the two more often than not,</v>
+
+00:25:49.240 --> 00:25:53.550
+<v Mark Rosewater>and that if we do it uncommon it's more like we'll do it flexible. You can hit either thing.</v>
+
+00:25:54.850 --> 00:26:21.850
+<v Mark Rosewater>I think we do more hitting a player than we do hitting of creature. And the reason for that is that black has we're trying to mix U what black is doing. And normally we have a bunch of kills in black. So that common we more lean toward draining player than we do. And the most common drain player tends to be round drain three. That that's that's our like defaults. We can go up or down, but that that definitely is our default.</v>
+
+00:26:24.570 --> 00:26:25.320
+<v Mark Rosewater>OK,</v>
+
+00:26:27.640 --> 00:26:28.690
+<v Mark Rosewater>what else?</v>
+
+00:26:30.020 --> 00:26:56.720
+<v Mark Rosewater>Ohh. Black will sometimes also do a life loss. If black does a life loss to players, then black will drain creatures. So in a set that where we do a life loss of common, then we'll do drain players. We won't do drain player and life loss in the same rarity the same time. And once again part of blacks. One of blacks issues is black has a bunch of different effects that work different ways. So</v>
+
+00:26:57.660 --> 00:27:27.710
+<v Mark Rosewater>rain a creature and giving a creature minus X -, X are somewhat similar. And so like, part of figuring out what direct damage we do in black is balancing other things. Red is kind of balancing this direct damage against its other direct damage. Black is balancing his direct damage against other spells that have a similar function to them. So that that is, you know, the little bit different when dealing with damage in black, Black. Black has more variance, like red will almost always have 3 or 4 common direct damage.</v>
+
+00:27:28.350 --> 00:27:33.890
+<v Mark Rosewater>Black is a little more because if you're doing other things we might be doing more or less of black direct damage.</v>
+
+00:27:35.110 --> 00:27:41.000
+<v Mark Rosewater>And once again, blocked player isn't even direct damage anymore, it's lots of life. Although similar obvious.</v>
+
+00:27:42.260 --> 00:27:43.320
+<v Mark Rosewater>I mean, once again, that's</v>
+
+00:27:44.340 --> 00:27:49.090
+<v Mark Rosewater>are we, we opted for a while. The template, it is damaged. So it is not too far from damage.</v>
+
+00:27:50.520 --> 00:27:51.220
+<v Mark Rosewater>OK,</v>
+
+00:27:52.050 --> 00:27:54.680
+<v Mark Rosewater>the next is green.</v>
+
+00:27:56.360 --> 00:27:59.790
+<v Mark Rosewater>Green will normally have a fight card at common, which</v>
+
+00:28:00.430 --> 00:28:06.440
+<v Mark Rosewater>it's pseudo direct damage. Not exactly. Sometimes it will do a common,</v>
+
+00:28:08.630 --> 00:28:13.000
+<v Mark Rosewater>sometimes it will do a common spell that does damage. You go to creature power.</v>
+
+00:28:14.860 --> 00:28:17.830
+<v Mark Rosewater>You know what we call bite? But that is,</v>
+
+00:28:19.300 --> 00:28:46.910
+<v Mark Rosewater>that's just sometimes we do that. Usually that's more often than not at higher rarity, but it can be a common. And then Green always has a flying kill spell at common. More often or not, it's Plummet, which is just a damage spell. But every once in a while, the reason we'll do direct damage instead of Plummet is if somehow there's some synergy or something, or if there's some flavor we're trying to hit.</v>
+
+00:28:48.930 --> 00:28:58.170
+<v Mark Rosewater>Like I said, it's plummet is the default, but at common sometimes we'll do the kill spell of flying as drug damage white</v>
+
+00:29:02.540 --> 00:29:08.430
+<v Mark Rosewater>the damage to the creatures attacker blockers we used to do more common.</v>
+
+00:29:10.380 --> 00:29:29.300
+<v Mark Rosewater>We do it less than we used to, but we still do it from time to time. Why doesn't necessarily have that? And damage redirection is not that we ever do in common. So in the normal set, red will have three to four direct damage spells of common, black will have one to two, green will have 0 to</v>
+
+00:29:30.090 --> 00:30:00.420
+<v Mark Rosewater>two maybe, and white will have one at most zero to 1 blue. By the way, blue doesn't really do direct damage, historically speaking. There's a period of time that we used to do prodigal sorcerer effects, which is creatures that could tap to do damage. If you go back to alpha, for example, Particle Source did that. We used to call him Tim. Blue used to do that kind of. In fact, we then decided that blue doing damage really was kind of out of flavor for blue, and so we moved those effects into red.</v>
+
+00:30:00.680 --> 00:30:05.050
+<v Mark Rosewater>The red now has it and we move those out of New World Order said to us that</v>
+
+00:30:06.420 --> 00:30:16.730
+<v Mark Rosewater>a prodigal sorcerer, that cellfactor creature, that new one damage really, really complicates math. And so we tend to avoid doing that at common to avoid some of the math issues.</v>
+
+00:30:18.450 --> 00:30:37.780
+<v Mark Rosewater>I mean, we, we still do it at higher rarities, but we don't do it at common anymore. That it just from a newer order standpoint, the combinatorics of understanding like if I have three creatures and you have three creatures and they're all different powers, like the fact that any one of them could do one more damage with the creature or just made things more complicated. We'll get to that in a second.</v>
+
+00:30:39.430 --> 00:30:42.580
+<v Mark Rosewater>OK, That is common, so uncommon. Red</v>
+
+00:30:44.700 --> 00:30:45.120
+<v Mark Rosewater>ah</v>
+
+00:30:46.880 --> 00:30:52.730
+<v Mark Rosewater>ohh. The one thing we, the one other thing we sometimes do a common in red is um,</v>
+
+00:30:53.410 --> 00:31:05.860
+<v Mark Rosewater>we will sometimes do creatures that enter the battlefield and do damage to a player. Sometimes our lava axe type effect is as a rider on a creature. We don't tend to do it on</v>
+
+00:31:07.010 --> 00:31:11.790
+<v Mark Rosewater>Ohh. I'd say if damage is done to a player, it's usually,</v>
+
+00:31:12.540 --> 00:31:43.310
+<v Mark Rosewater>well you I'm sorry to a creature usually damage creatures done uncommon unpause that's a 2 for one. So let's say I have a creature that enters battlefield that does damage to something and it often will kill something. We tend not to do that at common cause we tend to avoid one card that destroys 2 things that common. The one that we will do occasionally is we'll have a creature that does one damage to a creature because most of the time that's not going to kill something. I mean, everyone's welcome. Kill a small thing, Absolutely, but so usually when we have a creature that</v>
+
+00:31:43.410 --> 00:32:00.130
+<v Mark Rosewater>enters battlefield until damage to any target or to a creature that tends to be uncommon and a common If it hits any target, it'll be one damage at most and usually it'll hit players. The other things we sometimes do are creatures that have death triggers that do damage.</v>
+
+00:32:01.840 --> 00:32:08.590
+<v Mark Rosewater>At common, we'll do death triggers hit players usually if we're going to hit creatures. More often than not, that's uncommon</v>
+
+00:32:11.070 --> 00:32:23.960
+<v Mark Rosewater>for the same reason that I have a creature, I blocked my creature, I kill your creature and then it dies. I get to kill another creature. It's a lot, you know, is is often 2 for wanting. So we usually don't do that. A common</v>
+
+00:32:26.820 --> 00:32:56.790
+<v Mark Rosewater>common also ohh. The other thing that we don't do, we do it uncommon. They don't tend to do it. Common is direct damage spells that hit multiple targets. Add add common. We tend to hit one thing at uncommon. We can start hitting multiple things and there's a couple different ways to do that. One is we just could target multiple things deal three damage to two different to target creatures. Second is we allow damaged splitting up damage. We do that in uncommon. So like, oh, do 4 damage divided as you like</v>
+
+00:32:56.860 --> 00:33:25.060
+<v Mark Rosewater>between any target or sometimes just between creatures. Finally, we also could do damage to all creatures. We started doing that at uncommon. We tend not to go much above too. So pyroclasm is the traditional do 2 damage to all creatures, usually red doing damage to all creatures, and these are uncommon usually hits everybody. When we start hitting red, do damage to all of opponents creatures, or all of everybody's creatures, but creatures we tend to do that at</v>
+
+00:33:27.050 --> 00:33:35.680
+<v Mark Rosewater>at at at rare. Usually one sided direct damage to multiple targets or to all targets that aren't yours. We tend to do it rare</v>
+
+00:33:38.270 --> 00:33:39.280
+<v Mark Rosewater>the</v>
+
+00:33:40.440 --> 00:34:10.590
+<v Mark Rosewater>at on come so so OK, so we'll do affects the hit everything, but no more than two damage. We'll do effects that you can divide up. Once again, we keep within the restriction of not having enough damage that if it all went to one creature, it wouldn't feel red. So usually we don't ever divvy up more than six. And usually because giving up is powerful, it's slightly less than that and we do a bunch of multiple targets. We also start putting more direct damage as repeatable, like we don't tend to do repeatable direct damage or comment that comment.</v>
+
+00:34:10.660 --> 00:34:41.070
+<v Mark Rosewater>It's like you're doing it once to do it. One time I had uncommon. We can start hitting multiple things and we can start doing repeatable damage. For example, a creature that when it deals damage to a player can deal damage to a creature or a creature or enchantment that every turn can trigger to do damage. Those start showing up at uncommon. We don't tend to do those at common. And if it's enough repeatable and soon enough damage, those start getting put at rare. So for example, if I'm going to do damage</v>
+
+00:34:41.140 --> 00:35:11.660
+<v Mark Rosewater>every upkeep, for example, like every turn I do damage, if I'm doing that uncommon, it tends to be a small amount of damage, one or maybe two of the most. If it's doing more than that, then that's going up to rare. The general sense of of direct damage is that as far as rarity goes is we like to keep common simple. Usually it's one target and there's not a lot of shenanigans. There might be some riders on it, but not too many writers on it. Now stuff like can't be countered, can't be prevented.</v>
+
+00:35:11.780 --> 00:35:20.630
+<v Mark Rosewater>That usually isn't done to comment. That's usually done at uncommon or higher. So things that say that affect how you can interact with the direct damage, Usually it's done uncommon or higher.</v>
+
+00:35:23.610 --> 00:35:27.630
+<v Mark Rosewater>The, the other thing that you'll see it start to do is, um,</v>
+
+00:35:28.970 --> 00:35:41.660
+<v Mark Rosewater>we tend, we mostly avoid things that do damage that you can sacrifice where you get it on the board and then you have the choice to sacrifice it to do damage later. We tend to do those in uncommon</v>
+
+00:35:43.730 --> 00:35:51.510
+<v Mark Rosewater>AH for example, like I have a creature that I play in. The creature has power and toughness, and I also have the ability to sacrifice that creature to damage later.</v>
+
+00:35:53.170 --> 00:36:00.080
+<v Mark Rosewater>More often than not, we tend to do those things at uncommon. There's been exceptions, but usually the default there is that they're uncommon,</v>
+
+00:36:02.850 --> 00:36:32.850
+<v Mark Rosewater>and like I said, the Prodigal Sorcerer type cards or the Prodigal Pyromancer now tends to be an uncommon or higher. That's a creature that can do damage to other creatures. Usually if it's repeatable, damage other creatures. If it can do it without restriction other than spending mana, it's one damage or less. If you have to jump with them, whoop. We sometimes let you have more, for example, if you're discarding a card or if you're sacrificing a creature or if there's some resource</v>
+
+00:36:32.920 --> 00:37:00.300
+<v Mark Rosewater>that I just can't necessarily do it every turn, that's when we allow it to do more damage. And even then, if you're talking uncommon, usually it's capped at 2, maybe 3 damage. If it's doing more than that, that's also going up to rare. That rare stuff in which rare tends to be I'm doing a lot of damage to a lot of targets and or either I'm doing it to a lot of targets or I'm doing it repeatedly that, you know, I'm</v>
+
+00:37:01.340 --> 00:37:02.670
+<v Mark Rosewater>red direct damage.</v>
+
+00:37:04.230 --> 00:37:34.590
+<v Mark Rosewater>More damage at rare is usually much more explosive and having a lot more card advantage for you. OK, The other thing is expels. So an X spells means that my damn it. Well, OK, there's three different ways to do damage. One is I tell you the number one is an expel where you get to dictate the number. And the last thing is the spell just says what's going to do damage. For example, you know, flip the top</v>
+
+00:37:34.660 --> 00:37:40.380
+<v Mark Rosewater>for your library and do damage you converted mana cost that that's where you quite don't quite know how much damage you're gonna do.</v>
+
+00:37:41.780 --> 00:38:00.330
+<v Mark Rosewater>There also might be things where like EX bells, well, there's two types of expels. There's the mana X bells where X is the mana and as much mana as I pump into it is how much damage I do. And what I mean excels is more what I mean. There are also are spells where we use X as an undefined variable that you can control</v>
+
+00:38:01.710 --> 00:38:31.400
+<v Mark Rosewater>and that is sometimes where you're caring about how many cards in your hand or other factors. One of the rules about red from a color perspective is red can really do just about any kind of direct damage. It doesn't. We tend to avoid if the things show up in other colors, we mostly avoid them. Like red doesn't traditionally limit itself to hitting attackers or blockers just because that's whites thing. The one exception is when we do red, white hybrid, because hybrid is so difficult,</v>
+
+00:38:32.120 --> 00:38:50.900
+<v Mark Rosewater>it doesn't kind of break anything to be in red. We just don't do it to separate it from white. But when red and white are trying to do hybrid cars, sometimes we'll do that likewise. I mean, red isn't really a life game color anyways, but we don't do drain effects in red just so it feels more black. I mean the fact that red doesn't gain life helps because they're not really going to do that effect in red. Because of that,</v>
+
+00:38:52.380 --> 00:39:13.630
+<v Mark Rosewater>our red will occasionally do damage to Flyers. Reds number 2IN flying height usually. If it's referencing flying in red, it tends to just do more damage to Flyers. Do 2 to any creature affordable flyer more so than just do damage to a flyer that tends to be more green anyway. X spells. We used to do expels that common because we were crazy</v>
+
+00:39:15.240 --> 00:39:33.510
+<v Mark Rosewater>expels. Now everyone's in a blue moon will do an uncommon more often than not these days we do them at rare just because they're so potent and limited that putting an uncommon just can cause problems, so we don't. We don't tend to put them at uncommon anymore. We tend to put them at rare. There are some exceptions</v>
+
+00:39:34.910 --> 00:39:43.520
+<v Mark Rosewater>and the idea of an EX full basically is something which you have control over the how much damage the creature dies and you usually by spending mana.</v>
+
+00:39:45.440 --> 00:39:55.580
+<v Mark Rosewater>The final category are I'm going to do direct damage, but the direct damage is is dictated by some other factor. You know, I'm doing damage equal to the number of cards in your hand</v>
+
+00:39:56.990 --> 00:40:26.860
+<v Mark Rosewater>and these kind from a flavour prospective, tap into two areas. One is I'm going to care about something that's mine. But the flavor is that thing is what's going to damage you. So sometimes, for example, might be I do damage you equal to creatures power. As I said, we move this to green mostly, but the flavor is oh, the creatures doing the damage often. The other category is where it's direct damage and you care about something of the opponents where I'm going to do damage to you based on.</v>
+
+00:40:27.010 --> 00:40:34.370
+<v Mark Rosewater>The fact of you, how many cards you have in your hand and that's flavored as I'm punishing you for having it. Usually how that's flavored.</v>
+
+00:40:36.000 --> 00:41:06.140
+<v Mark Rosewater>Another thing that red will do a bunch of the direct damage is, um, punishing. They could be creatures, they can be enchantments. And the idea there is whenever something happens, I'm going to trigger and do damage. And once again, these fall into two categories. There's a lot of splitting up of direct damage stuff. This one is there's proactive and there's sort of reactive. The proactive stuff is when I do a certain effect I get to damage you as reward for doing that</v>
+
+00:41:06.210 --> 00:41:36.350
+<v Mark Rosewater>effect. And those spells might be every time I play I play a spell or every time I attack with enough creatures or I have to do something. If I do it, my reward is I get it damage. You know any target or a player or whatever. Then there are ones where I say to my opponent, don't. If you ever do something, this will damage you. Sometimes red will make stuff that universal that hits everybody. Whenever this happens to anybody, it'll be damaged.</v>
+
+00:41:36.990 --> 00:41:40.040
+<v Mark Rosewater>We've tended to move away from those effects, that they exist</v>
+
+00:41:41.450 --> 00:41:53.110
+<v Mark Rosewater>Fully imagined did a lot more of the universal effect. Now it tends to be I'm punishing you, my opponent, or I'm punishing all their players, not me. And so if anybody else does this other than me, it does that</v>
+
+00:41:55.950 --> 00:41:58.900
+<v Mark Rosewater>once again. By the way, whenever I talk about direct damage spells,</v>
+
+00:42:00.460 --> 00:42:05.840
+<v Mark Rosewater>remember that the targeting is always something that we use for variety sake. The only</v>
+
+00:42:07.190 --> 00:42:11.180
+<v Mark Rosewater>I mean certain kinds of spells, mass creature spells obviously have to creatures</v>
+
+00:42:13.700 --> 00:42:25.390
+<v Mark Rosewater>the something that will occasionally do in red. One of the problems we've been having in red is trying to help a red a little bit in commander. And direct damage in general is not particularly</v>
+
+00:42:26.660 --> 00:42:57.140
+<v Mark Rosewater>often can cause problems for red. Usually we're red is helping the drug damage in Commander is where it's hitting many things. Something like Earthquake where hits creatures and hits players is very valuable in Commander. And so we try to get one thing we're trying to give red is a little bit more direct damage to that because the problem is direct damage with a single target. If I use up all my spells and take out one player that I'm weak and vulnerable, other players Take Me Out. But the idea is if I can hit many things, especially if it's</v>
+
+00:42:57.220 --> 00:43:14.830
+<v Mark Rosewater>about, you know, an explicit a lot of things, it's something where you can, you know, sort of build up, build up, build up and then make a bold move late in the game where I can maybe even take out multiple players in one big sweep that that is proving popular on commander. As far as the other colors,</v>
+
+00:43:16.910 --> 00:43:29.560
+<v Mark Rosewater>the same basic rules apply like black will do drains that come in that are single effects. When you start getting up at higher rarities, you'll start seeing black do trigger draining, maybe draining multiple things.</v>
+
+00:43:30.950 --> 00:43:52.710
+<v Mark Rosewater>You know, you started getting bigger, more glorified things and you start seeing repeatable things where it triggers and I get a drain something or every time I do a fact I get a drain something or punishment from my point of doing something, I get a drain stuff, all the stuff I was thinking about red. You can apply that to drain effects and black and do most of that as a drain effect.</v>
+
+00:43:52.820 --> 00:43:53.330
+<v Mark Rosewater>Um,</v>
+
+00:43:54.820 --> 00:44:02.200
+<v Mark Rosewater>but one thing is we don't tend to do a lot of repeatable drain as an activated ability where we do do that in red and direct damage</v>
+
+00:44:03.730 --> 00:44:33.780
+<v Mark Rosewater>green of I mean, we don't do a lot of flyer damage, but if we do flyer into multiple Flyers, that would be higher than common. So if you want to do damage to all Flyers or all non, your Flyers, that would be at higher rarities in green. And the rabbit bite type of 1 sided fight tends to be uncommon or higher will occasionally in common, but usually those effects because they're very effective and it's killing the creature without</v>
+
+00:44:33.860 --> 00:44:39.850
+<v Mark Rosewater>any threat of losing your creature. We tend to well we do. We do them a common sometimes, but</v>
+
+00:44:41.430 --> 00:45:07.280
+<v Mark Rosewater>the ones that were whenever we're going to do that kind of effect though, and it's more it's hitting more than one target. Those will be done at higher rarities night at common and white, once again, the damage to attackers are blockers. We don't do all that much. We don't tend to hit more than one thing all that often. If we did, that would be higher rarity. So blue has almost no direct damage. White is very little direct damage. Green is very little direct damage. Black has some.</v>
+
+00:45:08.780 --> 00:45:29.570
+<v Mark Rosewater>So for those that care in order, red is #1 by far, black is number 2 with a huge gap. And then there's a decent gap and you get to sort of green and white, both of which don't do that much. I think green does a little bit more than white. And then you get to blue, which other than very circular things, does very little damage per se.</v>
+
+00:45:32.400 --> 00:45:55.450
+<v Mark Rosewater>So one of the tricks, like I said, I'm almost to work, one of the tricks of doing direct damage is trying to make sure that there's enough differential and the type of effects I talked about the different things you can change. The other thing is the writer. There's a lot of flavor you can do with writers. Oftentimes in standard legal sets, those riders are the mechanics of the set.</v>
+
+00:45:56.780 --> 00:46:27.020
+<v Mark Rosewater>It is assuming that we are doing mechanics and the mechanics appear in red. It is almost a given there will be a direct damage version of that. The only reason not is if it can't be done. Well, even if you can only be done on creatures, creatures can do ETB effects and activated abilities and death triggers, and so it is almost impossible to have a new mechanic and not having to interact with direct damage. In fact, one of the running jokes is in R&amp;D is usually when we're first making a mechanic and starting to make cards</v>
+
+00:46:27.100 --> 00:46:57.650
+<v Mark Rosewater>that almost the go to thing to do is direct damage. It's such an easy, clean, clear thing to do. Like one of the things about direct damage, as I explained today is there's so many knobs on direct damage. They have so many choices of how to use direct damage that it really you have a lot of flexibility when trying to add riders to it. And so it makes it very easy to add riders. Plus because we do so many direct damage spells, the riders are pretty important. The other thing which I want to mention, something to think about is we also tried to differentiate in red.</v>
+
+00:46:57.730 --> 00:47:27.730
+<v Mark Rosewater>And this is a creative thing, but it's important of we don't want everything to be the same. So if we're going to do 3 common spells, we don't all of them to be like fire spells. Like one will be a fire spell and 1 might be lava, might be earth based, and 1 might be Sonic based. You know, we find one of things we've done over the years, find many, many different ways to sort of communicate that something that the we try to differentiate the flavor of direct damage as much as we try to differentiate the mechanical execution of it. And if you're making direct damage,</v>
+
+00:47:27.800 --> 00:47:31.640
+<v Mark Rosewater>well, just something to think about you, you definitely want to mix things up a bit so that you're</v>
+
+00:47:33.190 --> 00:48:03.500
+<v Mark Rosewater>not only do you want the spells and mechanically be different, but having the flavor be different just is sort of like this is a shock spell, which is electrical damage and that is a fireball. Or, you know, like just having those differences also just makes me feel a little bit different. And one of the things that's funny real quickly, a funny story is one of our problems whenever we make decks with Chandra is she's a fire based mage. So whenever we put spells in her deck, they're supposed to be fire based. And a lot of times like, Oh, well, let's put shock it. No no no no</v>
+
+00:48:03.590 --> 00:48:33.420
+<v Mark Rosewater>Chandra wouldn't shock she doesn't do electrical based damage she does fire based damage and so China has always been a you know you might notice, for example, over the time we've slowly filled out all the gaps with firebase things and so we do shinder we could use it anyway. That is my talking direct damage. Hope you guys enjoyed it once again I made this one before I got feedback on the counter spell 1 cuz I just thought you guys would like it. So hopefully you do. If this is if designing blank becomes a players like</v>
+
+00:48:33.590 --> 00:48:53.200
+<v Mark Rosewater>our our picking about how much they hate me doing them, I'll stop. But I I think you guys are like them. So anyway, that my friends is more than enough information. Actually had some traffic so extra today all about direct damage. But anyway, I'm now at work so we know what that means when this is the end of my drive to work instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time.</v>

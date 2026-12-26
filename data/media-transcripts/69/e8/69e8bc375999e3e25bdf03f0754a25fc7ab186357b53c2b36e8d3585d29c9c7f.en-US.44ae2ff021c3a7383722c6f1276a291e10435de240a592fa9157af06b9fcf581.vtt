@@ -1,0 +1,535 @@
+WEBVTT
+
+00:00:00.770 --> 00:00:16.620
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So one of the being home. I've had a lot of chance to talk to people. And today I'm an awesome interview with Richard Garfield. We're going to talk about Tempest. Hey, Richard.</v>
+
+00:00:19.130 --> 00:00:28.010
+<v Mark Rosewater>OK, so I'm gonna tell the very beginning of this story and then I'm curious to get your side of this story, which is how you and I ended up on Tempest.</v>
+
+00:00:28.950 --> 00:00:59.050
+<v Mark Rosewater>OK, OK, so you had designed Alpha, you did Arabian Nights, and then you went off and we're starting to do other things. You were designing, you know, Vampire the Eternal Struggle and and a bunch of other games that Netrunner and such. So when I was hired, I was hired in 95 by Mike Davis as a developer and I wanted to be a designer, but I was told at the time like they didn't need designers, they had you, they needed developers. And so I got hired as a developer. But my Secret</v>
+
+00:00:59.120 --> 00:01:29.840
+<v Mark Rosewater>Fashion was I really wanted to be a designer. And so I was trying to figure out how I could let, how I could design magic, what I could do. And so you and I were talking and you had said that you were interested in doing Magic design again. You hadn't done Magic design in a while. And so I took that and ran with it. And I went to Joel or whoever, whoever I had to convince of this and said, Richard, you know, would you let me make a Magic set if Richard did it with me? And they said sure. And so</v>
+
+00:01:29.980 --> 00:01:37.460
+<v Mark Rosewater>my, my big break was that you were on the team. That's, that's why they let me do it. So what? What is your memory of? How did you remember getting involved in Tempest?</v>
+
+00:01:39.820 --> 00:01:40.470
+<v Richard Garfield>I, I,</v>
+
+00:01:41.590 --> 00:01:49.840
+<v Richard Garfield>what I remember of Tempest was its focus on developing characters. So not</v>
+
+00:01:50.840 --> 00:02:06.130
+<v Richard Garfield>that, you know, not, not the context in our other design in particular. Umm, and I remember, of course, that was a very tied with you and that I was working with you and that we were to some degree partners in the design. But</v>
+
+00:02:07.660 --> 00:02:21.840
+<v Richard Garfield>yeah, that that's what I remember. And I, I did not actually remember that this was the first set that I worked on since Arabian Nights. I probably, you know, gave feedback on, I'm sure I gave feedback on a lot of them, but but</v>
+
+00:02:23.400 --> 00:02:26.580
+<v Richard Garfield>I did not remember this was the one that I I came back to.</v>
+
+00:02:26.930 --> 00:02:30.500
+<v Mark Rosewater>That and that was my memory as far as being on the design team, obviously.</v>
+
+00:02:30.990 --> 00:02:53.340
+<v Richard Garfield>Yeah, it's probably true. I know that that that after after doing Magic Arabian Nights, the reason I went off was because I wanted to focus on what else you could do with trading card games rather than, you know, Magic. And additionally, I wanted the Magic was such a big job. It it it had to deal with</v>
+
+00:02:53.410 --> 00:02:54.240
+<v Richard Garfield>so many different</v>
+
+00:02:55.510 --> 00:03:06.860
+<v Richard Garfield>types of players and people that I'm you that that we wanted to have lots of people who were good at making it. So I wanted the designers and developers who followed me to have the freedom to do that so.</v>
+
+00:03:07.210 --> 00:03:25.080
+<v Mark Rosewater>So the other big thing that you introduced, let me explain to the audience is so Michael Ryan and I went to the Magic brand team and pitched this idea of doing a story like Magic. Magic had like there are elements of story. The Brothers War was, you know, mentioned like antiquities</v>
+
+00:03:25.200 --> 00:03:52.980
+<v Mark Rosewater>sort of hinted at it having long ago, but there wasn't sort of an ongoing narrative that you saw in the cards necessarily. And so we pitched what we call the Weatherlight saga at the time or what ended up being called and we pitched it as that. But so whether like kind of we quickly did weather like to introduce the to get the story started, but Tempest was kind of the big starting in the story. So what you're talking about is for the first time, we were representing a story on cards in a way that we really hadn't done before.</v>
+
+00:03:53.440 --> 00:03:54.270
+<v Richard Garfield>Yeah, that's right.</v>
+
+00:03:55.810 --> 00:03:58.800
+<v Richard Garfield>The certainly the development magic had</v>
+
+00:03:59.970 --> 00:04:30.210
+<v Richard Garfield>whistled with the best way to do story and character and such with the cards with with the the original magic. It was all just elements that haven't been have didn't have any real context outside of their hooks into old myth and legend. Arabian Knights was the same, but it was more focused on a particular mythos. And then and then of course, antique antiquities, as you mentioned, had</v>
+
+00:04:30.970 --> 00:04:59.810
+<v Richard Garfield>I take it that as well? But it wasn't a current story. It was a still elements of a story, but they were ones that were original. And and since the designers felt that you couldn't get them in any order, that they having them be sort of archaeological remains were an appropriate way to do it. But this, yeah, this was the first time that people, you know, that we were serious about actually making what is more traditionally story which you follow.</v>
+
+00:05:01.230 --> 00:05:06.940
+<v Mark Rosewater>OK, so so my my one of my earliest memories of Tempest is for the very first week of Tempest.</v>
+
+00:05:07.670 --> 00:05:10.700
+<v Mark Rosewater>Do you remember where our first week of design was for Tempest?</v>
+
+00:05:12.020 --> 00:05:14.870
+<v Richard Garfield>I'm going to guess Tahoe.</v>
+
+00:05:14.940 --> 00:05:19.610
+<v Mark Rosewater>No, no, Yeah. It's not my family. It was your family.</v>
+
+00:05:19.680 --> 00:05:21.450
+<v Richard Garfield>OK. Yeah, yeah, yeah, yeah, yeah,</v>
+
+00:05:23.250 --> 00:05:26.520
+<v Richard Garfield>yeah. I remember a trip there. I did not remember that was a Tempest.</v>
+
+00:05:26.590 --> 00:05:35.050
+<v Mark Rosewater>Yeah. So we went down to Portland where your your parents lived and the first week of Tempest Design was in your parents house down in Portland.</v>
+
+00:05:36.190 --> 00:05:38.540
+<v Richard Garfield>Cool. Yeah, that was a fun time.</v>
+
+00:05:38.660 --> 00:05:40.980
+<v Mark Rosewater>When When is your memories of that week? Just curious</v>
+
+00:05:45.190 --> 00:05:47.140
+<v Mark Rosewater>here, I'll share a story while you think</v>
+
+00:05:48.420 --> 00:06:13.470
+<v Mark Rosewater>one of my one of my memories of that week was for some reason so that the design team was me and you, Mike Elliott and Charlotte Catino. And we decided for some reason that we weren't going to shave all week. And so we were trying to see in seven days who could make the best beard. And it was not a fair fight. Charlie was there. So it it just wasn't particularly fair. Like in seven days Charlie went to like full beard. It seemed like so.</v>
+
+00:06:15.060 --> 00:06:15.440
+<v Richard Garfield>Uh,</v>
+
+00:06:16.560 --> 00:06:32.570
+<v Richard Garfield>yeah. No, I, I don't, yeah, I don't really have any memories other than just generally working on design with you guys. And yeah, that it was a pleasant change of change of environment. I don't remember why we went there</v>
+
+00:06:33.370 --> 00:06:33.810
+<v Richard Garfield>of.</v>
+
+00:06:34.690 --> 00:06:52.510
+<v Mark Rosewater>I think I here's here's my guess is what happened is we had gone to Tahoe for a couple things and the idea of just getting away was kind of like we thought it might be fun to get away. And you offer, I think you offered up your parents house like, oh, we can go down to Portland and you know, my parents well don't mind. And so we went down there.</v>
+
+00:06:53.770 --> 00:06:58.520
+<v Mark Rosewater>Oh, OK. I, I think, I think that's how it happened. Yeah. Yeah. So.</v>
+
+00:06:58.530 --> 00:07:05.570
+<v Richard Garfield>That certainly especially makes sense if we had already done the Tahoe, yes, design stuff, which, yeah, OK.</v>
+
+00:07:05.580 --> 00:07:23.820
+<v Mark Rosewater>Yeah, that was before and after. There was Tahoe trips after the trip down to your parents, but there were stuff before. So I think we just, I don't know, My guess is you were inspired like, hey, went to my dad's about to go to your dad's. So that makes sense. OK, so this is so the, the way it worked was Mike</v>
+
+00:07:23.890 --> 00:07:46.490
+<v Mark Rosewater>Elliot and I were very in a similar boat at the time with both of us were hired as developers, really wanted to be designers and each of us had done lots and lots of design on our own, sort of, you know, just designing Magic cards in our spare time and such. And so that week what I had said to everybody is bring any ideas you have and then we'll just go through them whatever you want, you know, sort of carte blanche and</v>
+
+00:07:47.940 --> 00:08:08.080
+<v Mark Rosewater>Charlie brought a little bit and you brought, you know, not you brought some. And then Mike and I brought some insane amount of, of cards, like, you know, 50 pages of cards each or something. And then we just went, I remember we went through it, we sat in the downstairs at your parents place and we just, we went through like card by card. What do we like? What are we not like?</v>
+
+00:08:09.420 --> 00:08:17.030
+<v Richard Garfield>So something that that strikes me as strange as, uh, you said that you guys weren't the designers because</v>
+
+00:08:17.670 --> 00:08:22.600
+<v Richard Garfield>they had me, but if I wasn't doing Magic design, who was doing the design?</v>
+
+00:08:23.050 --> 00:08:40.100
+<v Mark Rosewater>Well, early on there were outside groups, right? Mirage was done by an outside group. Ice Age and alliances was done by an outside group. Tempest was the first time we had done in house. It was the first, it was the first large set that hey, inside the building. We were going to make it not exterior to the building.</v>
+
+00:08:41.520 --> 00:08:52.570
+<v Mark Rosewater>And I think when they they hired us like, oh, we have all these outside people doing stuff. And they eventually realized maybe we should have inside people doing it rather than all the outside people doing it. Yeah, that's, I think that's what happened. And</v>
+
+00:08:53.350 --> 00:09:04.720
+<v Mark Rosewater>I, I just, I, I, I positioned myself as I, I was very eager to do it. And then MM was also very eager. So I, that's one of the reasons Mike was on the team is Mike and I have been chatting a lot about wanting to do design. Sure.</v>
+
+00:09:05.450 --> 00:09:15.110
+<v Mark Rosewater>OK, so let's I'm gonna walk through some elements of Tempest and I'm curious to get your memory. So the first one is something that was your baby. So I'm curious to get your memories of this was buyback.</v>
+
+00:09:15.910 --> 00:09:19.060
+<v Mark Rosewater>So what what are your earliest memories of the making of buyback?</v>
+
+00:09:20.790 --> 00:09:27.860
+<v Richard Garfield>Buy back so, so this was something where that was the where where you pay mana to get it out of the discard pile.</v>
+
+00:09:28.150 --> 00:09:31.880
+<v Mark Rosewater>No, no, no. You pay me, you pay manager, not put it into the discard pile.</v>
+
+00:09:31.930 --> 00:09:35.110
+<v Richard Garfield>Yeah, OK. Yeah. Yeah, well, I was.</v>
+
+00:09:36.800 --> 00:09:45.640
+<v Richard Garfield>I like to see. I remember liking cards that had more life to it than than just,</v>
+
+00:09:46.630 --> 00:09:56.600
+<v Richard Garfield>than just being used and going into the discard pile or living outside for a little while, them being destroyed. So, so and, and, and I've always, you know, wanted to incorporate</v>
+
+00:09:58.400 --> 00:10:12.720
+<v Richard Garfield>more sorcery type effects into a structure other than fire and forget that they that they like creatures are so inherently interesting because they do something, they hang around, they interact with one another. But but you have to sort of work to make a</v>
+
+00:10:14.270 --> 00:10:33.000
+<v Richard Garfield>sorcery is exciting. And I think I was probably also thinking of the cosmic encounter as as well known as a a big inspiration to me here has these flare cards and the flare cards and cosmic when you played them, you get to keep them.</v>
+
+00:10:34.420 --> 00:10:53.440
+<v Richard Garfield>And that was much more interesting than playing them and having them discarded because when you played them and kept them, you're, you know, the the opponent was surprised by it perhaps, but it changed the entire context of the fight going forward as opposed to you play it and goes away. They might say, oh, that hurt. I hope that doesn't happen again,</v>
+
+00:10:55.330 --> 00:11:08.330
+<v Richard Garfield>but but here that you, you would know what was happening again. So buyback might be, you know, might have been in, I might have been thinking of it as a way to yeah, get, get a permanent change to the to the, to the hands landscape.</v>
+
+00:11:08.730 --> 00:11:21.460
+<v Mark Rosewater>Yeah. Another interesting thing about buyback is I think it was the first mechanic, what we now call it like kicker mechanics. It was the first mechanic where you could pay extra mana and then the card get got extra efficiency in some way.</v>
+
+00:11:23.550 --> 00:11:36.200
+<v Richard Garfield>Yeah, yeah, yeah. I mean, I think I think we were all talking about also ways to make it like a one of the art of magic is you begin out started from Anna and at the end you know, you've got more than you know what to do with.</v>
+
+00:11:37.680 --> 00:11:49.420
+<v Richard Garfield>And so you design your deck in some way around that. And cards which had extra utility later by being very expensive but didn't lose their utility early was was sort of interesting.</v>
+
+00:11:50.470 --> 00:12:19.220
+<v Mark Rosewater>Yeah, I know. I I think that buyback right, paves the way for a lot of things that followed. So here's an interesting, real quick story for the audience just behind the scenes stuff. I'm curious what you remember this. There's a mechanic that we tried to make work that we just could not make work at the time. So the idea was they were cards that had draw triggers that that when you literally drew them from your library, they would have an effect. Like, you know, there's a lightning bolt, but it did one damage to you when you drew it, you know?</v>
+
+00:12:20.470 --> 00:12:21.720
+<v Mark Rosewater>Do you remember this?</v>
+
+00:12:21.810 --> 00:12:31.780
+<v Richard Garfield>Absolutely, yeah. Although although it might be running together into the many times we tried these whatever you you probably the first example of that was</v>
+
+00:12:33.060 --> 00:12:39.700
+<v Richard Garfield>in in your unglued sets like the the the the the mail bomb or something.</v>
+
+00:12:39.830 --> 00:12:42.660
+<v Mark Rosewater>Ohh, yeah, yeah, I'm hand right? Yeah, but.</v>
+
+00:12:42.770 --> 00:12:50.260
+<v Richard Garfield>Yeah, draw triggers were something we, we, we returned to a bunch of times and so, yeah, yeah.</v>
+
+00:12:50.310 --> 00:13:03.430
+<v Mark Rosewater>I think I did my memory. I mean, maybe someone did it before or Tempest, but that was the first time I remember us messing around this space. Yeah. And we, I remember, like one of the things we thought about is, well, what if we just change the back? Because this is before, like</v>
+
+00:13:03.500 --> 00:13:14.630
+<v Mark Rosewater>believes were a thing. What if the backs were just different? And so when you saw it on top of your library, you and your opponent and everybody would know, ohh, that's one of these cards. So you gotta reveal when you draw it, you see what happens. Yeah.</v>
+
+00:13:15.300 --> 00:13:28.650
+<v Mark Rosewater>But that and and so originally we were going to try to do that. That didn't work out. And then you came up with like buyback was it kind of we took all those out of the set and we put buyback in buyback was kind of the the filter that that went in there.</v>
+
+00:13:28.700 --> 00:13:29.320
+<v Richard Garfield>It was replacing.</v>
+
+00:13:29.330 --> 00:13:29.500
+<v Mark Rosewater>That.</v>
+
+00:13:30.360 --> 00:13:31.380
+<v Richard Garfield>I did not remember that.</v>
+
+00:13:31.460 --> 00:13:45.990
+<v Mark Rosewater>So, yeah, another thing that you introduced in Tempest that was in Tempest design for a while was cycling. It was the first time we had ever done cycling. You, you, you actually, we put it into Tempest and then we could, we put too much into Tempest.</v>
+
+00:13:46.060 --> 00:13:52.490
+<v Mark Rosewater>They had to take stuff out, but we we overstuffed it. And so cycling was actually originally, remember this, putting cycling.</v>
+
+00:13:52.500 --> 00:14:13.080
+<v Richard Garfield>In do yeah, yeah, yeah, yeah, yeah. Cycle cycling was exactly the the same area where we're where we were thinking about how to handle the the wide variety of different manner you have during the game. And so cycling is another way to go about it. Where, where with, with</v>
+
+00:14:14.360 --> 00:14:35.000
+<v Richard Garfield>buy back it's useful at the beginning because you can play it for cheap and it's useful at the end because you can buy it back. And with cycling it's useful at the beginning because it's cheap or or it's contextual and it's useful late because you can always cycle away. So it's probably a good move not doing both at the same time because they are sort of covering some of the same design space.</v>
+
+00:14:35.040 --> 00:14:44.340
+<v Mark Rosewater>Yeah. I mean, it's exactly why you got pushed off it, was it right? Putting buyback and cycling the same set didn't make sense and I think we had made more use of buyback in the set.</v>
+
+00:14:44.410 --> 00:14:47.130
+<v Mark Rosewater>We the cycling was there in a lower level, so it's easier to pull out.</v>
+
+00:14:48.120 --> 00:14:57.590
+<v Mark Rosewater>Yeah, although we use it the next year. In fact both the main mechanics from Urza Saga, which was the next year. We're both things that were in Tempest design.</v>
+
+00:14:58.240 --> 00:15:11.910
+<v Richard Garfield>Yeah, I mean that that sounds like something I I seem to remember that happening a lot where we would, you know, we would over design sets and then a lot of stuff got pulled and got, you know, pushed off. But but maybe I'm mainly thinking of this design experience.</v>
+
+00:15:11.920 --> 00:15:28.330
+<v Mark Rosewater>It may, it did happen, but Tempest, one of the things that Tempest did for it's kind of funny story is we so overstuffed the design that I think like for seven years every set had at least one card that originally showed up in tempted design. So, but both Echo and Cycling</v>
+
+00:15:28.400 --> 00:15:34.220
+<v Mark Rosewater>were in originally in Tempest design and then Mike Elliott used them a year later when we needed Urza's Saga. So.</v>
+
+00:15:34.350 --> 00:15:34.940
+<v Richard Garfield>Right.</v>
+
+00:15:35.270 --> 00:15:45.700
+<v Mark Rosewater>Right. OK. So let me talk about other mechanics. These weren't created by you, but I'm curious what your memory of the early memory of them. So one of them is Shadow, which was Mike Elliott had made I think in.</v>
+
+00:15:47.060 --> 00:15:47.440
+<v Richard Garfield>Right.</v>
+
+00:15:47.590 --> 00:15:48.660
+<v Mark Rosewater>Or did you make shadow?</v>
+
+00:15:48.890 --> 00:15:53.300
+<v Richard Garfield>I don't know. I think this was a that we that we both did.</v>
+
+00:15:53.370 --> 00:15:54.520
+<v Mark Rosewater>OK, OK, great.</v>
+
+00:15:54.530 --> 00:15:56.130
+<v Richard Garfield>I remember, I remember</v>
+
+00:15:57.770 --> 00:16:08.670
+<v Richard Garfield>that one a lot. You know, we we of course have different names for it, but I do remember coming up with that independently. And we both, we both, because there's a pretty simple idea. Yeah, Yeah, I remember that.</v>
+
+00:16:08.680 --> 00:16:12.780
+<v Mark Rosewater>Well, let's hear I know Mike Stories. Let's hear your story. How did you get there?</v>
+
+00:16:14.150 --> 00:16:43.610
+<v Richard Garfield>Well, I was thinking about you. The interaction between the creatures is really is very interesting often and you have all these different things that modify the way they can interact. You've got flying, which of course is sort of the main one. Flyers can only block Flyers. And but then you had all the island walkers and swamp walkers, which which sort of weren't as big a part, have kind of kind of fell out</v>
+
+00:16:43.700 --> 00:16:46.540
+<v Richard Garfield>completely. And they they weren't quite as interesting</v>
+
+00:16:47.520 --> 00:17:02.780
+<v Richard Garfield>because they allowed you to bypass the creature combat as opposed to flying, which sort of made it different. And so there was a point when I realized that, you know, there was, was thinking about, I realized there's no reason why you couldn't have all sorts of different versions of flying.</v>
+
+00:17:04.180 --> 00:17:27.850
+<v Richard Garfield>They and they could have, they could act exactly the same as flying if you wanted, or, you know, they could be a little bit different. But the idea that you have a creature with, you know, you could, I, I thought of it as different tubes. You could fly, you could attack down tube or two BB or 2C tube C. And if you had a card that could attack down a particular tube, you could only block it with a card that could block that particular tube.</v>
+
+00:17:27.990 --> 00:17:30.980
+<v Mark Rosewater>So to be or not to be, is that the question?</v>
+
+00:17:32.830 --> 00:17:36.580
+<v Richard Garfield>Yes. So that sends me back to a Horizon sessions. So</v>
+
+00:17:38.730 --> 00:17:56.780
+<v Richard Garfield>and I remember there's a lot of of conflict about how how powerful you could make these guys because the one big difference between that flying, flying could block everybody. So it could block it, but it could only, but it could only be blocked</v>
+
+00:17:58.900 --> 00:18:09.120
+<v Richard Garfield>by people who could block that particular tube. Shadow was was like flying, except it couldn't block regular guys</v>
+
+00:18:10.980 --> 00:18:23.730
+<v Richard Garfield>and, and and so it was sort of locked in that sort of separate area. And the way certainly the way I pictured it was that it could be equal and opposite, that you wouldn't have to make them</v>
+
+00:18:24.860 --> 00:18:36.630
+<v Richard Garfield>particularly stronger or weaker because because they're they're no strong. Essentially, there are no stronger or weaker than than regular creatures.</v>
+
+00:18:38.350 --> 00:18:39.500
+<v Richard Garfield>And, but</v>
+
+00:18:41.050 --> 00:18:45.870
+<v Richard Garfield>we found that, uh, that we, we, we, we decided to go with making them all really pretty small though.</v>
+
+00:18:45.910 --> 00:19:00.440
+<v Mark Rosewater>Yeah, I think we made the the toughness low was the big thing that they weren't hard to destroy if you need to destroy them. But yeah, we they were on the smaller side. But when we even when we gotten bigger and power, we always left the toughness pretty small. We made them fragile.</v>
+
+00:19:03.150 --> 00:19:09.820
+<v Richard Garfield>Which is which is Yeah, it's fine if because because they had this, you know, they were part of the gonna be part of this set</v>
+
+00:19:10.530 --> 00:19:15.350
+<v Richard Garfield>and not, you know, necessarily continued forever. So, so</v>
+
+00:19:16.400 --> 00:19:19.080
+<v Richard Garfield>yeah. So even though they were not inherently</v>
+
+00:19:20.180 --> 00:19:29.320
+<v Richard Garfield>any more powerful or weaker than than regular creatures of you, you, you, you sort of had to treat them as exceptional anyway.</v>
+
+00:19:30.050 --> 00:19:41.820
+<v Richard Garfield>But you could certainly imagine magic from the beginning having been designed with shadow creatures and they were as tough and, you know, just exactly the same as regular creatures. You would decide how to distinguish, you know, distribute your army.</v>
+
+00:19:41.870 --> 00:19:52.900
+<v Mark Rosewater>Yeah, I think if they were a core part of the game, you could treat them differently. But because, right, if you play a shadow creature 10 years later, who has, you know, other people might have shadow, so it just becomes this unblockable creature.</v>
+
+00:19:53.370 --> 00:19:54.560
+<v Richard Garfield>Right. And</v>
+
+00:19:56.440 --> 00:19:59.640
+<v Richard Garfield>yeah, and yeah, so and the disadvantage, you can't block.</v>
+
+00:20:00.600 --> 00:20:18.010
+<v Richard Garfield>The other, well, the the the the defender in magic has such big, big advantages. You don't need as many creatures to block similar number of creatures. And so that's why that's that's one reason why having one shadow guy is a big advantage because you still can block everything pretty much with your other guys.</v>
+
+00:20:18.850 --> 00:20:20.860
+<v Mark Rosewater>OK, let's talk about another mechanic.</v>
+
+00:20:22.580 --> 00:20:27.980
+<v Mark Rosewater>You at least inspired this mechanical, Donald. The hand you had in this mechanic Slivers.</v>
+
+00:20:29.210 --> 00:20:34.810
+<v Mark Rosewater>What is your What is your map? So slivers are all creatures that grant the same ability to other other slivers.</v>
+
+00:20:36.430 --> 00:20:37.840
+<v Mark Rosewater>What is your memory at Flippers?</v>
+
+00:20:40.850 --> 00:20:42.370
+<v Richard Garfield>Yeah, I I certainly</v>
+
+00:20:43.390 --> 00:20:48.780
+<v Richard Garfield>don't remember having any particular part of slivers of I was</v>
+
+00:20:49.830 --> 00:20:55.060
+<v Richard Garfield>a little, I think I was a little skeptical of having cards that were. So</v>
+
+00:20:58.320 --> 00:21:20.990
+<v Richard Garfield>my my preference in general is for cards that don't combo. Obviously it's not that I want, you know, super subtle combos, but I want to feel like there's some cleverness in putting it together that you're a little surprised by it. And, and slippers felt to me a little bit on the nose where, where it's pretty obvious what you do. But,</v>
+
+00:21:22.260 --> 00:21:39.980
+<v Richard Garfield>but, but a lot, you know, they, they, they got a big response in part, I'm sure because of that. And also because, you know, so many clever things were done with them that, that even though they're obviously combo with one another, there's all sorts of different ways to go about that. So that was, you know, that was a good solution to the on the nose problem.</v>
+
+00:21:40.030 --> 00:21:45.510
+<v Mark Rosewater>OK, so here's my trivia question for you, Richard. There is a card that you made,</v>
+
+00:21:46.440 --> 00:21:52.230
+<v Mark Rosewater>ah, that inspired, that inspired it. What Car did you make then? Inspired slippers.</v>
+
+00:21:53.470 --> 00:21:55.440
+<v Richard Garfield>So sorry, sorry you froze.</v>
+
+00:21:55.450 --> 00:22:04.980
+<v Mark Rosewater>There for a minute. Ohh sorry. So my question is, there's the card you made to design that you made. That was the card that inspired slivers. What is the card that you made that inspired Slivers?</v>
+
+00:22:07.600 --> 00:22:09.000
+<v Richard Garfield>Ohh Playgrounds.</v>
+
+00:22:09.010 --> 00:22:33.110
+<v Mark Rosewater>Yes, playgrounds exactly so Mike Elliott was he he really liked plague rats and he was trying to sort of make a whole. How do you make a whole, you know, creature type of slate of playgrounds was the idea and that's where Slivers came from was trying to like take the fun to play grats. But just what if it wasn't just making things bigger? What if it granted flying and what it granted other abilities and so?</v>
+
+00:22:34.110 --> 00:22:37.040
+<v Mark Rosewater>So although you didn't directly do flavors, you inspired flavors, so.</v>
+
+00:22:38.690 --> 00:22:46.180
+<v Richard Garfield>So did you get my response because you were frozen there? I didn't hear what you said but but I I'm guessing playgrounds?</v>
+
+00:22:46.430 --> 00:22:50.380
+<v Mark Rosewater>Yes, yes, yes, Playgrounds, that is correct. OK.</v>
+
+00:22:52.260 --> 00:22:55.560
+<v Mark Rosewater>So do you what what we talked about the main mechanic?</v>
+
+00:22:55.570 --> 00:22:59.790
+<v Richard Garfield>Talking about an on the nose combo mechanic, Yeah like rats is certainly the one.</v>
+
+00:22:59.860 --> 00:23:02.570
+<v Mark Rosewater>Yes. So my question is</v>
+
+00:23:04.000 --> 00:23:11.530
+<v Mark Rosewater>open up a little bit. Do you have any particular memories of Tempest? Like when you think of Tempest, what do you tend to think of? What are? What are your strongest memories from Tempest?</v>
+
+00:23:11.800 --> 00:23:27.030
+<v Richard Garfield>I, I tend to think of, well, I, I thought of a shadow for some reason really stuck in my head. But beyond that, I really thought about the the characters of Gerard the Goblin.</v>
+
+00:23:27.260 --> 00:23:28.150
+<v Mark Rosewater>Squeeze so forth.</v>
+
+00:23:28.160 --> 00:23:33.080
+<v Richard Garfield>Yeah, and the way they were being handled and</v>
+
+00:23:33.910 --> 00:23:44.960
+<v Richard Garfield>sort of the challenges with the, with the, you know, making making a story fit with a player autonomy and the, the mix and match sort of nature of magic.</v>
+
+00:23:46.020 --> 00:23:52.660
+<v Mark Rosewater>So what? What are the challenges? What, what? What did we have to do that we never had to do before? What what? What was the added challenge?</v>
+
+00:23:53.480 --> 00:23:58.350
+<v Richard Garfield>Well, I mean, you have to sort of think about what it means to be defeated in the game,</v>
+
+00:23:59.810 --> 00:24:13.470
+<v Richard Garfield>and you have to think about how characters evolve overtime. They're not always the same, and they're much richer than a card can make them out to be. So. So you really want to make multiple Gerards, for example,</v>
+
+00:24:15.000 --> 00:24:18.660
+<v Richard Garfield>to sort of capture an arc, rather than just,</v>
+
+00:24:19.400 --> 00:24:21.590
+<v Richard Garfield>you know, just one instance of a character.</v>
+
+00:24:22.840 --> 00:24:23.500
+<v Richard Garfield>And</v>
+
+00:24:25.150 --> 00:24:27.290
+<v Richard Garfield>it is easy to take sort of a a,</v>
+
+00:24:28.300 --> 00:24:46.430
+<v Richard Garfield>it's easy to take a character and say, OK, this is what a goblin looks like and not think about it any longer. But when you're following a goblin through a story, there's gonna be more than you can fit on a card. And so choosing what to put there is a, is a, is a challenge. The mix and match nature of magic is something which,</v>
+
+00:24:47.750 --> 00:25:17.690
+<v Richard Garfield>you know, you also sort of have to think about. You've got to make it like the fact that the characters that were introduced in the weather light were sort of together on this ship and you have members of all sorts of different colors. Was was pretty important because when we've tried to do, you know, trading card games where there's more like with say Lord of the Rings, where there's more of a dark side and a light side and it looks weird when you start mixing,</v>
+
+00:25:18.310 --> 00:25:33.790
+<v Richard Garfield>you sort of want any story told within the Magic universe to have no, not necessarily infinite flexibility because that would mean you have no story really, but but at the same time you wanna have enough flexibility that whatever deck people put them in doesn't look too weird.</v>
+
+00:25:34.970 --> 00:25:59.960
+<v Mark Rosewater>Yeah, one of the big challenges, and this was a big creative challenge, is one of the visions that Mike and I had was we really wanted you to see the story in the cards. And the idea is if you took all the cards and put them in the right order, you literally could see the story that we were telling. In fact, the duelist at the time, we actually had an article where we we told the story, but we showed all the cards in order, like we showed you the story in order on the cards, basically.</v>
+
+00:26:01.320 --> 00:26:33.950
+<v Mark Rosewater>And I remember one of the big arguments. So how does Pulp Fiction tie into Magic? I remember I was arguing at the time, the reason that like one, that one of the problems with the trading card game is you don't know the order you're going to see things in, right? That, you know, you might get the middle of the story before you get the beginning of the story. And I was arguing that like Pulp Fiction demonstrated how you don't have to tell stories in order, that one of the fun things sometimes, you know, and there's some classic examples. Annie Hall does this as well, but you don't always have to tell the story in order for the audience to appreciate the story.</v>
+
+00:26:34.970 --> 00:26:49.020
+<v Mark Rosewater>And so I was using stuff like Annie Hall and Pulp Fiction to say, look, look, there's classic storytelling in which it's not in order. Hey, the audience can sort of piece things together. And part of the fun of it might be, oh, I've seen this piece, but now I get to see that piece and that</v>
+
+00:26:50.440 --> 00:27:20.850
+<v Mark Rosewater>the, the big argument the time was, hey, let's lean into trading card games. And maybe the story being out of order isn't such a horrible thing that there is some fun storytelling that still could be told. And that if you tell very archetypal stories, meaning, you know, the, the stories, the stories themselves aren't complex, that they're following very simple, you know, modes of how stories are told that it would be easier for the audience to understand because you're not like reinventing storytelling. You're using basic storytelling, but the, the means in which you're telling it is what makes it novel, not the story. The story itself is a very</v>
+
+00:27:20.940 --> 00:27:51.100
+<v Mark Rosewater>like Michael and I, there's a famous book by Joseph Campbell called the the faces of myth. I think, I think I maybe missing the name of the book, but he talks about this like 8 stories. Like there's eight stories in, in mankind. And we took the myth of the epic hero, which is the same story Star Wars is based on. And we just, we like literally he mapped out what the pieces you have to do to tell that story. And George Lucas did the exact same thing with Star Wars. So you could. And so we took the exact same story as Star Wars and made our story,</v>
+
+00:27:51.180 --> 00:28:10.560
+<v Mark Rosewater>which is not at All Star Wars, but shows how you can mix up stories. But we did a lot of like, you know, like the fact that the, the the main bad guy was the brother of the good guy is, you know, not not an accident or anything. So I don't, I don't want to give away Star Wars things, but the the main, the main good guy, main bad guy might have been related.</v>
+
+00:28:10.930 --> 00:28:21.420
+<v Richard Garfield>Spoiler Yeah, yeah, no, I remember that being being a topic of conversation. I know that that I was pretty</v>
+
+00:28:21.490 --> 00:28:24.490
+<v Richard Garfield>happy with the the way they went about it with</v>
+
+00:28:26.540 --> 00:28:48.910
+<v Richard Garfield>antiquities, the idea you couldn't tell it in order. So that is exactly like archaeology where you can't exactly tell what order you're going to get things in. But when you reframed it as sort of modern, you know, just the storytelling where where you don't necessarily get things in order, I think that makes a lot of sense and made a lot of sense and so sort of opened that up a lot more.</v>
+
+00:28:50.170 --> 00:29:00.320
+<v Mark Rosewater>So anyway I I can see my desk from here so I'm almost to work. Any last thoughts on Tempest? I know there's a lot there's just for the audience. Understand this was a long, long time ago</v>
+
+00:29:01.560 --> 00:29:11.800
+<v Mark Rosewater>and we're digging back deep and I talk about magic all the time. So like I kind of reminding myself of things Richard might not talk about temps for what, 20 years? I mean, it's been a while.</v>
+
+00:29:11.810 --> 00:29:33.020
+<v Richard Garfield>It's been a while. Yeah, yeah, yeah. No, it's certainly one of the reasons I was interested in joining this episode, because it's fun to fun to have my memory product. No, no, I I don't really remember beyond that. I'm sure that there were dozens of other things you could bring up though that would broaden me for me. Yeah, the development around that time</v>
+
+00:29:33.390 --> 00:29:37.420
+<v Richard Garfield>was sort of all ran together in a lot of different ways.</v>
+
+00:29:37.800 --> 00:30:03.400
+<v Mark Rosewater>Well, so let's wrap up one of my favorite memories of that is it is the first time that you and I had worked as closely as we have. I mean, we had worked together before, obviously, but it was the IT was the first like big project where we work very closely together. And I I consider you a mentor. So it was a really big deal for me to get a chance to work with you on making a magics. I mean, since then you've made some more magic sense, but it was a giant deal for me. And</v>
+
+00:30:03.480 --> 00:30:13.910
+<v Mark Rosewater>if the real turning point, I mean really what I went from being a developer in everyone's minds being a designer. So it was. I have very fond memories of Tempest and especially with your involvement on Tempest so.</v>
+
+00:30:14.140 --> 00:30:23.630
+<v Richard Garfield>Those are pretty, yeah, pretty exciting set as you mentioned all those mechanics that we were tossing around and obviously, yeah, anything, which</v>
+
+00:30:24.990 --> 00:30:35.760
+<v Richard Garfield>is the first, first official design of both you and Mike Elliott's gotta be cram packed with ideas because you guys are founts of design.</v>
+
+00:30:36.130 --> 00:30:56.120
+<v Mark Rosewater>Yeah, no, it was, I'm not kidding when I talked about like when I say 7 years, every single set had a card that was originally endemic design. You might sound like I'm exaggerating and I'm not exaggerating and it probably trickled past that. Just I think for seven years was every single set for like 7 years that we we had made this. It's crazy how many cards we had. We had a lot of cards,</v>
+
+00:30:56.190 --> 00:30:58.210
+<v Mark Rosewater>but it's.</v>
+
+00:30:58.220 --> 00:31:16.920
+<v Richard Garfield>It's, it's a lot of fun designing of when, when you get into it, yeah, there's just, and when you, and when you come up with one idea, you can just, there's just so many things you can do with it. It's it's, it's the light designing for something like Magic, where it's very flexible and you have an audience that really understands it.</v>
+
+00:31:17.820 --> 00:31:21.670
+<v Mark Rosewater>Yeah. And, and Tempest, like I said, it was, it was considered sort of</v>
+
+00:31:22.460 --> 00:31:53.550
+<v Mark Rosewater>at the time that we're trying something new. We're doing, you know, we're designing it in office and not outside, you know, not outside the Wizards, but within, within Wizards. And it ended up being a really big hit. The, the audience really, really liked it. And so, and like, like I said, it was the first a lot of firsts we talked about today, like, you know, buyback was kind of the first kicker mechanic and there's a lot of first that started there. So it was definitely a very instrumental set. And when I look back at sets that kind of shaped what came after them, Tempest was a big one that really did a lot of</v>
+
+00:31:53.650 --> 00:31:56.460
+<v Mark Rosewater>reshaping sort of how we thought the thought of things and stuff like that.</v>
+
+00:31:57.430 --> 00:32:04.780
+<v Mark Rosewater>But I want to thank you for being with us, Richard. It was, it's always fun having you on. It's always fun talking about just past things you and I did together. So</v>
+
+00:32:06.090 --> 00:32:17.070
+<v Mark Rosewater>maybe in the future we, you and I have a few more sets we worked on together. So maybe I'll I'll get you back at some point and we'll talk about like making a kissy or industry or in Ravnica lot of.</v>
+
+00:32:17.560 --> 00:32:22.960
+<v Richard Garfield>Yeah, there's a lot of design design to talk through. I always like talking games and it's always great to talk to you.</v>
+
+00:32:22.970 --> 00:32:32.060
+<v Mark Rosewater>Mark So anyway, guys, I'm now at my desk, so we all know what that means. Instead of talking Magic, it's time for me to be making Magic. So I want to thank you, Richard for being with us. Thanks SO.</v>
+
+00:32:32.070 --> 00:32:33.670
+<v Richard Garfield>Much a pleasure.</v>
+
+00:32:33.780 --> 00:32:36.070
+<v Mark Rosewater>And to all you, I will see you next time.</v>
+
+00:32:36.140 --> 00:32:37.040
+<v Mark Rosewater>Bye bye.</v>

@@ -1,0 +1,550 @@
+WEBVTT
+
+00:00:01.140 --> 00:00:30.900
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, Today's topic is retired mechanics. So there are things we've done in magic that we said, you know what, we're never doing that again. There are a bunch of mechanics that we might never do again. Today is not about things that if you ever look like my storm scale, for example stuff like storm which is a 10 every once in a while and supplemental product. Maybe we make</v>
+
+00:00:30.980 --> 00:00:32.500
+<v Mark Rosewater>your card is possible.</v>
+
+00:00:34.060 --> 00:00:52.130
+<v Mark Rosewater>You know the I'm not talking about mechanics saying hey, we don't make often, or maybe we don't make. I talk about things that we've said we're not making anymore. That's what today's topic is, and I'm going to walk through them all and explain why we're not doing them anymore. There's two basic categories. Category #1 is.</v>
+
+00:00:53.230 --> 00:00:56.570
+<v Mark Rosewater>There's just something about it that we don't think it makes sense to do</v>
+
+00:00:57.280 --> 00:01:24.120
+<v Mark Rosewater>complication or rules interaction or, or just something that says, you know what, we're not, we're just not gonna do this again. Second category is where sometimes we make a mechanic and realized that we aired a little bit and we make a new mechanic to kind of fixes the mechanic and the old ones retired because we're going to do it. We'll just do the new one, the fixed version. So some of the retired mechanics are just, we've since made a better version of it. And so the reason we'll never do that version is we've made a better version of it.</v>
+
+00:01:25.470 --> 00:01:45.260
+<v Mark Rosewater>OK, so I'm going to start with some mechanics that go all the way back to the beginning, to alpha. So we'll begin with banding. Now, I've talked about banding before. I did a whole podcast on banding once and I just talked about bands with others recently in my top Ten Worst Mechanics podcast.</v>
+
+00:01:46.910 --> 00:02:16.950
+<v Mark Rosewater>Ohh. Real quickly I'll for all these mechanics explain what they do. Just for people that never know. Banding is a combat mechanic that says on attack you may band together any number of creatures as long as all but one of them has the banding ability. They must be blocked as a single entity and then you, the control of the creatures decides how the damage happens to them, not the not the person blocking them, which is normally how it happens on defense. Similar thing</v>
+
+00:02:17.060 --> 00:02:47.730
+<v Mark Rosewater>that you've abandoned creatures that must block together and all of the creatures on defense. Ohh, I only one of the creatures on defense must have banding for you to have a defensive band. Anyway, the reason banding is been retired is a couple things. One is it's just complex. It's a very, very complex mechanic. I mean, I give you the Super, super short version here. I mean, I, I, I tell numerous stories about how you know, I'm, I'm interacting with like the top players in the world.</v>
+
+00:02:47.800 --> 00:03:18.120
+<v Mark Rosewater>I'm like, they just don't understand banding. On the other problem with banding is I don't know whether or not we can even write the reminder text and fit on a card. It is not a short reminder text. It's a very complicated reminder text. So early Magic, we didn't write reminder texts on the card. Just like this is a basic rule, you got to know it. And since then, especially in the course ads, we tend to put on at least low rarities reminder text banding doesn't have a reminder text that can fit. So that is a</v>
+
+00:03:18.220 --> 00:03:48.280
+<v Mark Rosewater>a big strike against banding. Here's a sign that mechanic is too complicated. You can't write out what it does in the confines of a magic text box because we do a lot of complicated things that do fit. So the fact that it can't fit is very telling. We have, by the way, we do, we have messed around with mechanics that are in similar space. Soul Bond probably being the most famous from Epson restored. We we like the idea of creatures cooperating,</v>
+
+00:03:48.350 --> 00:04:18.280
+<v Mark Rosewater>whether that that's the one we like and we've looked for ways to sort of help do that. But even, it's funny, even soul Bond, which was the replay, I mean sort of like a pseudo replacement for banding itself was kind of complicated and maybe too complicated. It caused a lot of confusion when it was out that it was the judges always tell us at privileges and things what people do and don't get. And Solband was like light years ahead of what most like the app with the average player can understand, understand. Sobon was beyond that</v>
+
+00:04:18.370 --> 00:04:23.800
+<v Mark Rosewater>and they caused a lot of judge concerns. OK next,</v>
+
+00:04:25.510 --> 00:04:30.780
+<v Mark Rosewater>OK, next is land walk. So land walk is umm,</v>
+
+00:04:33.050 --> 00:05:02.090
+<v Mark Rosewater>actually multiple mechanics forest walk. I mean take any basic land type. So in AA had I think everything but planes walk. It had swamp walk, it had island walk, it had mountain walk and it had forest walk. Planes walk was the one that we did the lease that the joke being it's very hard to sort of sneak through a planes, but most of the other abilities showed up at some rarity. We also did variants on land walk.</v>
+
+00:05:03.070 --> 00:05:09.080
+<v Mark Rosewater>There is desert walk in Arabian Nights. You know occasionally we would do blank walks of special lands that make sense.</v>
+
+00:05:10.940 --> 00:05:24.330
+<v Mark Rosewater>So the problem with land walk is the gameplay. This was actually killed by play design ultimately, cause the, the issue is if I have mountain walk and you are playing red,</v>
+
+00:05:25.180 --> 00:05:50.130
+<v Mark Rosewater>you just can't stop this creature. Like there's nothing you can do. I mean, you can destroy it with spells, but it's just an unblockable creature to you. Where if I play somebody that isn't playing red, it's, it's, it's a little too. It was the variance between people playing the right color, not playing the right color. And there wasn't even anything they really can do about it. I mean, barring killing the creature, you know, the reason that you</v>
+
+00:05:51.250 --> 00:06:21.160
+<v Mark Rosewater>now, if you look at a lot of our invasion mechanics, we like things where there's some means by which you can interact with it. Not that it's like, I mean, we make the occasional blockable creature. They tend to be small. We don't do it a lot. They usually the invasion we build into sort of like, OK, there's some answer to it. Maybe you have to block more creatures. You know, there there's some answer to it. And it's not just, oh, are you have been playing this color? Well, nothing you can do. And so it was especially problematic. Forest walk proved to be one of the biggest problems is green</v>
+
+00:06:21.320 --> 00:06:45.240
+<v Mark Rosewater>um has the least amount of creature, although does have fight cards and a lot of times forest walk it's like if they're playing a forest, it's not easy for them to kill creatures. You know a lot of greens defense is blocking and so making a oh, you're playing green, I guess just can't block. This was definitely problematic. So anyway, that is why land walk right away. And like I said, we removed all versions of it, like</v>
+
+00:06:46.850 --> 00:07:16.240
+<v Mark Rosewater>land walk and protection of these two mechanics that we we've made that kind of we there are one word, but there's a lot of branches off on how you can do it. And and so landmark was one of those. But anyway, landwalk retired OK, also from alpha regeneration. OHH. But land walk by didn't explain land walk was if you have the appropriate land type, you can't block me. That was landline. Okay, regeneration. So regeneration was an ability. It usually required mana</v>
+
+00:07:16.610 --> 00:07:32.060
+<v Mark Rosewater>and it said, um, well, it's changed a little bit. And alpha, when the creature died, you would pay the manna to bring it back to like originally was if this creature grows the graveyard, you can pay this mana cost and then returns to the play tapped.</v>
+
+00:07:33.590 --> 00:07:43.290
+<v Mark Rosewater>And then over time with six edition rules, it went from being sort of reactive to proactive. You kind of had to buff your person before the damage that would get them would happen.</v>
+
+00:07:45.940 --> 00:07:56.450
+<v Mark Rosewater>And so the idea is ohh I regenerate my creature and now the next time it would die. Instead it stays in play. Taft removed from combat?</v>
+
+00:07:57.910 --> 00:08:28.880
+<v Mark Rosewater>Regeneration definitely has a lot of moving pieces going on. Like the idea that it got removed from combat, the idea that it came back, it was tapped. There was a lot of little things about it. Also when we change regeneration from the original version to sort of the post 6th edition version, it kind of didn't match its its name anymore. Like one of the things about regeneration is like, oh, I'm harmed and then I regenerate. Kind of the way the mechanic was working was more buffing. Like, oh, I'm going to put a buffing spell on you, so if some harm comes to you,</v>
+
+00:08:29.000 --> 00:08:39.550
+<v Mark Rosewater>this bill will protect you. And so regeneration didn't quite fit like how it actually worked in the rules. Didn't quite. I mean originally it did, but the redone version didn't quite match the flavor.</v>
+
+00:08:41.240 --> 00:08:48.590
+<v Mark Rosewater>It also wasn't activated ability. Most of our Evergreen keywords aren't activated and it was. It was.</v>
+
+00:08:50.380 --> 00:08:51.750
+<v Mark Rosewater>There's a lot going on.</v>
+
+00:08:53.490 --> 00:09:05.970
+<v Mark Rosewater>So we ended up doing with regeneration is we realized that one of the things that's similar, not identical and there's some differences but similar was an activated in indestructible ended turn</v>
+
+00:09:07.260 --> 00:09:29.490
+<v Mark Rosewater>and a lot of places functions similarly, similarly to the way that regeneration works. So now we we don't do regeneration anymore, but we did move indestructible normally green and white destructible. We now allow black to do indestructible in the places where it would have regeneration. So that's how we replace for generation.</v>
+
+00:09:31.030 --> 00:09:31.880
+<v Mark Rosewater>OK,</v>
+
+00:09:32.730 --> 00:10:02.820
+<v Mark Rosewater>next land home. OK so land home was seen on sea serpent. It was an alpha. So the way land home works is an island home was the most common form of this is Cesar pregnant island home. What island home is is you cannot attack unless the opponent has an island and you have to sacrifice your creature unless you have an island. So it originally was</v>
+
+00:10:02.890 --> 00:10:33.390
+<v Mark Rosewater>designed as a means to explain water based creatures. So the idea is ohh, live at sea serpent, while my sea serpent can only live in the water. So if I don't have islands, meaning I don't have water, it it can't be there. And if you don't have islands, meaning you there's water on your side, it can't attack you. It was one of those things that was super flavorful, but not it didn't play particularly well. It had a lot of the issues that landlocked in where the variance between having something and not having something</v>
+
+00:10:33.490 --> 00:10:38.290
+<v Mark Rosewater>was a really big deal and it was wordy.</v>
+
+00:10:39.840 --> 00:11:06.060
+<v Mark Rosewater>Having something that kills itself under certain conditions was not ideal. So it just it sort of got killed for a lot of different reasons. I mean some play design, some sort of just templating, some just sort of ugliness. Also, we didn't tend to make a lot of them. It was most often used in with islands is called the flavor of the water made the most sense. We did make a forest home creature might have made a Mountain Home</v>
+
+00:11:06.810 --> 00:11:28.080
+<v Mark Rosewater>and we design 1. I don't know. We actually ever printed it, but anyway, land home got got removed just because it a we didn't use it enough to be in Evergreen keyword and BI just it just kind of it was clunky and it kind of did some stuff we didn't do anymore. We don't really do a lot of destroy your sacrifices if condition is true. We just don't do that much anymore on creatures.</v>
+
+00:11:29.490 --> 00:11:32.130
+<v Mark Rosewater>So anyway, it just kind of played out as something that didn't</v>
+
+00:11:32.780 --> 00:11:36.620
+<v Mark Rosewater>didn't quite do what it needed to do. And so land home went away</v>
+
+00:11:37.490 --> 00:12:07.610
+<v Mark Rosewater>also from alpha anti. So anti isn't technically a keyword. Um, although I mean we were, I don't know, maybe it's a keyword. I'm not sure how to technically count auntie. So when Magic first started, the way the game worked was when you started your game, you would draw 7 cards and then your eighth card would would be basically exiled. Some people played face up, some face down. I think was supposed to be face down officially in the rules. But some people play face down and then the winner of the game,</v>
+
+00:12:07.690 --> 00:12:38.330
+<v Mark Rosewater>not the losers anti card. So the reason anti existed was when Richard was first making the game, he assumed that people were going to purchase it like a normal board game or something. And so if you only spent 2030 bucks on it, the you would sort of work through your cars quickly and you might sort of get bored of your deck after a while. So the idea of auntie was Oh well, it'll create some flux within the system so that people's decks are constantly changing. Now, it turns out magics all way better than Richard</v>
+
+00:12:38.540 --> 00:12:54.700
+<v Mark Rosewater>anticipated. The the people were spending more than $20.00 so that it wasn't a, you know, people weren't having plenty of influx and change in their decks. And so the need for auntie wasn't there and for that regard and it just was not, not, not not liked by the audience.</v>
+
+00:12:56.170 --> 00:13:26.110
+<v Mark Rosewater>And it, it might be the mechanic most hated. Like when in early, early days, back when, you know, alpha, beta days, like if you would sit down and play somebody, the first thing you would say to them is no auntie. Like, like that's how you start games. No auntie. No, I mean, I won't say nobody. Most people didn't play for anti. I did have one friend who ran, He had a game store and we used to go to his game store to play. And one night, like once a month, he'd have Auntie night and we would play. And I had this my special anti deck that I would play</v>
+
+00:13:26.190 --> 00:13:30.770
+<v Mark Rosewater>that it was a monoblock deck that had all the black, had the best antique car. So anyway,</v>
+
+00:13:31.830 --> 00:13:33.360
+<v Mark Rosewater>Auntie's gone.</v>
+
+00:13:34.180 --> 00:13:39.180
+<v Mark Rosewater>OK, next, Fear and intimidate. So fear</v>
+
+00:13:39.840 --> 00:14:09.890
+<v Mark Rosewater>wasn't keyworded in alpha, but there was a card called fear that essentially had fear in alpha. So it was an ability that showed up in alpha. So what fear means is I cannot be blocked except by Blackridge, artifact creatures and black preachers. The idea being I'm so scary that only a fellow black preacher who's not that not that intimidated or an artifact creature that has no emotions can block me because I'm I'm generating a sense of fear.</v>
+
+00:14:11.320 --> 00:14:37.940
+<v Mark Rosewater>So that was in the game just on on things. And it's the kind of thing we for a while just put on cards and eventually we did it enough. We decided to keyword in and so we keyword fear. The reason we called it fear is called the card that that's what vernacularly everyone called it because that's the first card they had the ability. It turns out to be a weird name, since the idea is you're not the creature that has fear is itself not afraid. It is</v>
+
+00:14:39.710 --> 00:14:57.710
+<v Mark Rosewater>inspiring fear in others. So the name is a little wonky and we decided we wanted to branch it out a little bit to make it a little bit more flexible. So fear became intimidating. So intimidate was the same thing, except it was. Now I can only be blocked by artifact creatures or creatures that share my color.</v>
+
+00:14:58.570 --> 00:15:14.880
+<v Mark Rosewater>So, um, artifact creatures and she's from my house. So it was kind of like fear, but open-ended to ohh, who's on a black preacher is essentially fear puts on a red creature, can't remember artifacts or red creatures if it's on a black, red creature can't be blocked by artifacts or black magic or red pictures.</v>
+
+00:15:16.520 --> 00:15:23.010
+<v Mark Rosewater>And so now Intimidate went away for similar reasons to why Landlock went away.</v>
+
+00:15:24.390 --> 00:15:54.420
+<v Mark Rosewater>It was a little too harsh in that let's say I have, you know, a creature with intimidated that was red. OK, well, my opponent isn't playing artifact creatures or red creatures. It's just an unblockable creature they can't deal with. And so once again, the variance with a little bit high. So we ended up turning this into menace or got replaced by menace. And the reason is menace does a lot of what we like. It has the flavor of them scary. But what it means is it doesn't you can't block me just means, oh, I need to block it with two</v>
+
+00:15:54.490 --> 00:16:03.360
+<v Mark Rosewater>things. So any deck has the ability to make that happen. Like menace is nice and that it helps with evasion, helps get through, but it's not as if the opponent is just,</v>
+
+00:16:04.570 --> 00:16:05.200
+<v Mark Rosewater>you know,</v>
+
+00:16:05.870 --> 00:16:36.300
+<v Mark Rosewater>it's not as if, ohh, all the decisions about whether or I can do it have already been made. Ohh, you're playing, you know, black intimidate card and I'm not playing artifacts or black. Nothing I can do about it. I mean, I try to kill the creature, but there's no way to block it where if someone like men, that's like, OK, well, maybe I tackle this picture that whole thing back or play creatures in my hand. Like there's things I can do to I can interact with the fact that men have exist. I can do stuff. That's why we like Menace in that it's a little bit more interactive with all the various cars that can do that.</v>
+
+00:16:37.700 --> 00:16:39.130
+<v Mark Rosewater>OK, next</v>
+
+00:16:40.750 --> 00:17:08.360
+<v Mark Rosewater>Barry. So Barry was a keyword we had for a little while that said so in early Magic there's a card called tear. What terror said was destroyed target non artifact, nonblack creature. Black had this thing really on about having trouble affecting black and I guess in general were scaring things and you couldn't scare artifact of black writers. But anyway, destroy target non artifact, non black creature. It can't be regenerated</v>
+
+00:17:09.280 --> 00:17:36.990
+<v Mark Rosewater>and that it can't be regenerated was a rider that we put on a bunch of cards early on. I'm not sure why we Rosie were generation. It's kind of funny because we're generation wasn't causing a problem. It wasn't as if, ohh, wow, generation is so strong. We need some answers to it. But for some reason we made enough creature, enough cards that said you can't regenerate. I think a lot of the reason was flavor like, Oh, I'm I'm burning you to a crisp. What's there to regenerate, and I'm just integrating you. What's there to regenerate?</v>
+
+00:17:39.750 --> 00:17:40.320
+<v Mark Rosewater>But</v>
+
+00:17:41.180 --> 00:18:11.910
+<v Mark Rosewater>it was one of those things. Two things. One, we realized we didn't need a hose for generation regeneration just wasn't getting played that much. But last time we needed was all the good kill spells just kept like the whole point regeneration is to deal with instruction effects. Well, why are we putting can't be generated on their destruction effects? Like the whole point of, you know, maybe doing every once in a blue moon, but like as a never as a thing often enough have a keyword was a mistake. So we stopped putting that rider on them and we stopped making regeneration.</v>
+
+00:18:12.050 --> 00:18:20.690
+<v Mark Rosewater>Now The funny thing is even to today, I still get people asking me to bring back Barry. Like we don't even report we we don't even support generation anymore. So</v>
+
+00:18:21.720 --> 00:18:23.230
+<v Mark Rosewater>I don't know. People just like the word.</v>
+
+00:18:24.530 --> 00:18:25.290
+<v Mark Rosewater>But anyway,</v>
+
+00:18:26.490 --> 00:18:41.980
+<v Mark Rosewater>it was the work we supported for awhile and then I think we killed I think 6 addition. We killed it. We haven't used Barry in a long time. But interestingly, the old timers every once in a while will bring up like ohh, bring Barry back. And I'm like why would we bring Barry back? Like we don't even do the thing that Barry was.</v>
+
+00:18:43.590 --> 00:18:45.110
+<v Mark Rosewater>OK next.</v>
+
+00:18:46.520 --> 00:18:52.860
+<v Mark Rosewater>Umm, let's talk about phasing. Phasing first showed up in Mirage.</v>
+
+00:18:55.230 --> 00:19:24.500
+<v Mark Rosewater>Actually I don't, I'm not sure whether or not facing is supposed to be on this list or not. We did do a phasing card in a supplemental sense. I don't know, maybe phasing that supposed to be on the set. The one thing I will point out is a lot of the stuff we liked about phasing when we made flickering. So I made the flickering, the cart flicker in Versus Destiny and a lot of what the flickering mechanic was made to be was the part of phasing that I found the most interesting, which was the self phasing as a means of protection.</v>
+
+00:19:25.630 --> 00:19:26.360
+<v Mark Rosewater>So</v>
+
+00:19:27.200 --> 00:19:31.480
+<v Mark Rosewater>flickering was designed as sort of a more common way. I mean</v>
+
+00:19:32.370 --> 00:20:02.760
+<v Mark Rosewater>the phasing the the part of phasing in which the creatures only there half the time not particularly all that interesting. The idea of phasing as a meme to sort of protect things was interesting. And then when I made phasing that phasing, sorry, I didn't make phasing that was made by The Mirage team flickering, which I did make flickering was trying to plan the space where we thought it was interesting and and flickering fixed one thing that way phasing works is phasing does not trigger enter the battlefield effects. So when a Christian.</v>
+
+00:20:02.860 --> 00:20:32.850
+<v Mark Rosewater>Phased out and phases back in. It doesn't trigger, but a lot of the fun was the fact that could trigger. So for example, flickering does it? I mean, the thing that was that was weird about phasing was the creature goes away and comes back. Well, we have rules about creatures that are brand new creatures and facing didn't follow those rules. So what we did with Flickr is we changed it. So look the creatures gone away now act as if the creatures come for the first time and follow all those rules. And it just was a little bit more intuitive. So I have facing on this list. Like I said,</v>
+
+00:20:33.040 --> 00:20:51.260
+<v Mark Rosewater>maybe from a nostalgic purpose will make the the random phasing card installed metal set. But phasing in any practical ways mostly been replaced by flickering. And by flickering I mean excel target creature and then either return it immediately or return it at end of turn. There there's instant flicker which is right away, and normal flicker which is end of turn.</v>
+
+00:20:52.180 --> 00:20:53.220
+<v Mark Rosewater>OK, next</v>
+
+00:20:53.960 --> 00:20:54.490
+<v Mark Rosewater>umm,</v>
+
+00:20:55.230 --> 00:21:03.740
+<v Mark Rosewater>shroud. So Shroud wasn't ability. That said, I cannot be the target of anything of any any spells or abilities.</v>
+
+00:21:05.480 --> 00:21:12.790
+<v Mark Rosewater>We introduced a bunch of mechanics in Future Sight on Future Shift to Cars and that was one of the units we introduced there.</v>
+
+00:21:14.090 --> 00:21:17.840
+<v Mark Rosewater>And the idea of Shroud was, um,</v>
+
+00:21:18.630 --> 00:21:20.020
+<v Mark Rosewater>in some early sets, not</v>
+
+00:21:21.570 --> 00:21:41.880
+<v Mark Rosewater>lurker, I think was in the dark. And there was a card in legends that had pseudo, sort of pseudo shroud. But anyway, we had made cards over the over turn and just said, hey, you can't target me. And so we decided to make that into a mechanic and called shroud. The problem we had with shroud was that</v>
+
+00:21:44.800 --> 00:22:15.410
+<v Mark Rosewater>players were playing incorrect. The assumption was, ohh, things can't, you know, I can't be targeted by spells. Well, OK, my opponent can't harm me. I mean, of course I can play spells in myself because why would I? Why would I have a crucial didn't let me put you if I want to giant growth my creature or put in German on it. Why why wouldn't I be able to do that? It's my creature. And so people were playing it wrong. So eventually what we did is we said, OK, instead of trying to make people play it the way it's supposed to be played, let's just make it what people are playing because we can't seem to sway people.</v>
+
+00:22:15.490 --> 00:22:33.660
+<v Mark Rosewater>And so Shroud became hexproof. So what hex proof means is I can't be the target of spells or abilities. I'm sorry, by the by, by other players. I can target it, I can put an order on it. I can giant growth it. You know, it's my creature. I knew whatever I want. But it has resistance to magic from other things.</v>
+
+00:22:35.300 --> 00:22:45.930
+<v Mark Rosewater>Now interestingly, I do think shroud Shroud is the kind of thing that if the players played it right, Like I had a choice if I could control whether we did shroud or hexproof.</v>
+
+00:22:47.110 --> 00:23:15.960
+<v Mark Rosewater>From a design standpoint, there's some reasons to want shroud. Shroud is more of a negative than hex proof, but there are times where it's just nice to make it so you can't you can't target either. Like for example, invisible stalker from industry Rod was a creature that can't be blocked or targeted, but it was I think it was hex proof and not shroud. And that's the kind of card where nobody being able to target is better than</v>
+
+00:23:16.690 --> 00:23:21.130
+<v Mark Rosewater>just leaving on the target because unblockable with big creatures is and</v>
+
+00:23:21.880 --> 00:23:23.300
+<v Mark Rosewater>and I'm sorry, it's unblockable,</v>
+
+00:23:24.230 --> 00:23:51.590
+<v Mark Rosewater>right? I'm black. Yeah, unblockable, hexproof, sorry, hex proof. And any kind of evasion is really, really hard to deal with. And so the idea that I can have hexproof creature and you can buff it up makes it so sometimes it's problematic because you can't block of features, but you can't get it with spells. And so Shroud does some nice stuff in there. It says, oh, well, if shroud I'm hard to kill, but it also makes me hard to buff it up. And so there's some nicest for shroud. The problem is</v>
+
+00:23:53.660 --> 00:24:04.890
+<v Mark Rosewater>this is my number one lesson in my podcast for the 20 years, 20 lessons. You can't change human nature. Like if people intuitively believe something, you're really fighting a lot to try to fight it through the intuition. And</v>
+
+00:24:05.620 --> 00:24:16.510
+<v Mark Rosewater>man, people did not want to play Shroud. Shroud they want to play disprove. So while there are some reasons why I like Shroud, I do understand why it needs to be hexproof. So that is why Shroud became hexproof.</v>
+
+00:24:18.590 --> 00:24:19.930
+<v Mark Rosewater>OK, next</v>
+
+00:24:20.870 --> 00:24:22.630
+<v Mark Rosewater>um, fading</v>
+
+00:24:23.640 --> 00:24:35.490
+<v Mark Rosewater>Ohh, no. Next is substance. Substance is a funny story. OK so there's these 5 mechanic 5 cars cycle in Mirage, Mirage also phasing, and they were auras</v>
+
+00:24:36.120 --> 00:24:45.510
+<v Mark Rosewater>that if you cast them, you could cast them at instant speed. Basically they could gain flash essentially. Though this is prior to us naming flash.</v>
+
+00:24:47.260 --> 00:25:16.470
+<v Mark Rosewater>You could they, you could casts him with flash or casts essentially as instant. But if you did, then they went away, didn't turn you sacrifice them in turn. So the idea was, did you cast them on your turn sort at sorcery speed? When I say instant sorcery speed, that's not technically that's more vernacular than a real thing. There's only one speed of magic. But I mean, if you casts them like a sorcery and the time you could cast a sorcery, they were orders, they stuck around. Did you cast them essentially with flash? Meaning when you could cast an instant, you would get the,</v>
+
+00:25:16.690 --> 00:25:20.620
+<v Mark Rosewater>he would get the surprise and get the value for that turn. But then they would fall off.</v>
+
+00:25:22.200 --> 00:25:36.060
+<v Mark Rosewater>And there's a period of time back when Mark Gottlieb was rules manager that we had changed some stuff. And at the time the rules weren't working for those five cars, just the way we changed some rule stuff. And they were.</v>
+
+00:25:36.780 --> 00:25:45.700
+<v Mark Rosewater>I'm not sure exactly what the rules issues was. To solve this problem, Mark came over the creative solution, which he gave them an ability called substance.</v>
+
+00:25:46.600 --> 00:25:53.190
+<v Mark Rosewater>Um, and something's didn't do anything. It just was a sort of a Band-Aid that made them work in the rules.</v>
+
+00:25:54.720 --> 00:26:25.130
+<v Mark Rosewater>And it was kind of a running joke for a while. But literally substance was just like a quality you had that let the rules like with it as a quality, the rules could have find substance and and just make it so it worked, but it didn't really grant anything to the cars. It just sort of said if you have substance, the car works the way you would assume it works. And then later, I think Mark figured out a way to do it without substance. And so substance went away. So substance was a mechanic, kind of a joking mechanic in the sense that it literally did nothing. The Seinfeld</v>
+
+00:26:25.210 --> 00:26:47.090
+<v Mark Rosewater>magic mechanics it it was a mechanic about nothing. It it didn't do anything other than sort of bee and the rules could care about it being that fix something. But anyway substance has since gone away. So the mechanic didn't do anything now doesn't do anything officially. OK, next fading. So fading. We're fading for sure. Fading for showed up.</v>
+
+00:26:47.980 --> 00:26:48.590
+<v Mark Rosewater>Umm,</v>
+
+00:26:49.680 --> 00:26:52.200
+<v Mark Rosewater>we're just fading for sure. Fading for showed up in.</v>
+
+00:26:53.080 --> 00:26:53.810
+<v Mark Rosewater>Here is the</v>
+
+00:26:57.270 --> 00:27:18.760
+<v Mark Rosewater>for show up. Ohh no no Nemesis for sure. Nemesis I believe so Fading was a mechanic that the creature came out and it came out with a certain number of fade counters and then you remove them every turn and when you remove the left when you couldn't remove one it went away. So for example, you'd have a creature that would have 3 fave counters</v>
+
+00:27:19.460 --> 00:27:23.790
+<v Mark Rosewater>and then you played it and then the first upkeep it would go it would you take it off,</v>
+
+00:27:24.650 --> 00:27:34.930
+<v Mark Rosewater>you're gonna attack second. I'm keep you take the second one off, you're gonna attack third one, take the third one off, still can attack 4th turn you go to take a counter off it. The counter wasn't there and it went away.</v>
+
+00:27:35.750 --> 00:28:05.520
+<v Mark Rosewater>The problem with this mechanic was fighting intuition. So like, oh, it's got 3 counters on it, and when the counters are gone it goes away. But it wasn't when the last counter was removed and went away, It was when it couldn't have a counter removed. I think we did this because we're trying to match the way you get decked, because the way decking works is I don't lose by drawing the last card, I lose by being unable to draw a card. I think that's worth what we were mimicking. The problem is, ohh, that did not care. People did not understand that.</v>
+
+00:28:05.700 --> 00:28:07.560
+<v Mark Rosewater>Like people, you know,</v>
+
+00:28:08.410 --> 00:28:13.200
+<v Mark Rosewater>and I mean essentially what happened is people would play the card and then they</v>
+
+00:28:14.350 --> 00:28:33.700
+<v Mark Rosewater>they would sacrifice it and the cards were weak because the cards were designed to be around for three turns and you only let them be around for two turns. And some people like Alex mechanic sucky. And then like it turned out it was actually a decent mechanic. I mean strength wise, it could be a powerful mechanic. So essentially what happened was in time spiral block. In fact, in</v>
+
+00:28:35.260 --> 00:28:36.810
+<v Mark Rosewater>the second set in Planar Chaos,</v>
+
+00:28:38.700 --> 00:29:08.550
+<v Mark Rosewater>because it was all about the president, I like the idea of here's a mechanic that's about the now, right? It's not going to be here that much longer. Use it while you got it. But fading had that issue. So instead of making fading, we just made vanishing and all vanishing was just to fix fading. That's all it was. It was just like, OK, we'll put one extra counter on it and then just when you remove, the last counter goes away. So the Christians before that would have 3 counters on it, thus staying away for three turns. Now is 4 counters on it still staying around for three turns. Just</v>
+
+00:29:08.650 --> 00:29:21.680
+<v Mark Rosewater>when you remove that 4th counter, it goes away. And so vanishing was just a fix fading and and it's exactly fading minus when when exactly that the counter comes out. So that's the kind of thing where</v>
+
+00:29:22.950 --> 00:29:53.200
+<v Mark Rosewater>like, like it's funny when you go back and look at old mechanics that we have issues with. Like another classic example is flanking, which was from Mirage. So flanking was a mechanic that said if I am blocked by a non flanking creature, it gets -1 - 1 And the reason we said non flanking creature with the flavor of the mechanic was you were on horseback. And so if I on horseback fight someone not on horseback, I just tactical advantage because I'm on horseback. But if I fight someone who's on horseback,</v>
+
+00:29:53.290 --> 00:30:10.950
+<v Mark Rosewater>well, then I, you know, I don't have my title page with the same height. And while that flavor was cool, like, for starters, almost nobody understood that the flavor of flanking was horseback. It's one of those things that when I bring up an article, people always go, ohh, yeah, I didn't know that.</v>
+
+00:30:12.300 --> 00:30:31.160
+<v Mark Rosewater>And so the flavor of it, it was done mostly for flavor purpose, that people didn't get the flavor, even though every flanking creature -1 that was a Centaur, haha. We're showing on horse. But you know, at least horsemanship, we had the word horse in the, in the, in the ability. So like, oh, it's as we do with horses</v>
+
+00:30:32.690 --> 00:31:03.200
+<v Mark Rosewater>anyway, like flickers on the mechanic. I I didn't put it on this list today, but I will say we are more likely to bring slinking back in a renamed version then have that version that has the cares about flankers. Does no one remember that the flavor didn't carry through and this little tiny thing that just messed people up in a way that it didn't really make the mechanic. It wasn't it was done to make the mechanic play better. It was done for flavor reasons and the audience didn't catch the flavor reason. So it was kind of confusing people and causing problems</v>
+
+00:31:03.300 --> 00:31:32.860
+<v Mark Rosewater>and the whole reason for doing it thought, ooh, this is cool and flavorful. Most people even pick up. So anyway, a little side on flicking anyway, so fading became vanishing. I I'm not sure whether we'll even do vanishing again just because it's a downside mechanic and players that players are not super excited by downside mechanics. I mean, the idea is I'm getting something much more powerful for cheaper cost than I normally will because I'll get it for so many turns.</v>
+
+00:31:33.590 --> 00:31:59.480
+<v Mark Rosewater>I in my heart of hearts as a designer, there's reasons why we might want to use vanishing and there's places maybe I'll make a lot of sense. So vanishing is not, we'll never do it. But there is a barrier because players in general don't like negative, you know, mechanics perceived as being negative mechanics. And this mechanic that reads as, hey, you know how normally your creature for as long as, you know, until it dies. Yeah, this one is going to die early. is, is not, as far as sexy goes, one of the sexier things</v>
+
+00:32:00.490 --> 00:32:09.580
+<v Mark Rosewater>OK next Roma. So chroma was a mechanic, first scene in Future Sight on one card. And what Chroma was, it was mechanic that said</v>
+
+00:32:11.520 --> 00:32:12.900
+<v Mark Rosewater>I'm going to tell you where to look,</v>
+
+00:32:13.660 --> 00:32:18.380
+<v Mark Rosewater>count man a symbols. I'm going to tell you where to look and what mana symbols look for,</v>
+
+00:32:19.090 --> 00:32:23.060
+<v Mark Rosewater>and then that will be a number and they'll be affected based on that number.</v>
+
+00:32:26.610 --> 00:32:34.800
+<v Mark Rosewater>Now, Chroma was really widespread. You would look on look on the battlefield, looking her graveyard, looking your hand. It really went anywhere and everywhere</v>
+
+00:32:35.520 --> 00:32:40.890
+<v Mark Rosewater>and and we ended up so it was in future sight as one up and ended up showing up at even tide</v>
+
+00:32:42.400 --> 00:32:49.820
+<v Mark Rosewater>and it just didn't really go over well and even time. Hey the We were a little bit cautious with the cars we made, so they were pretty powerful, but B,</v>
+
+00:32:51.590 --> 00:32:57.340
+<v Mark Rosewater>it just wasn't quite evocative. Chrome with a pretty generic name. The chroma just means color in Latin I believe,</v>
+
+00:32:59.400 --> 00:33:08.900
+<v Mark Rosewater>so it had kind of a non flavorful name. It had enough different uses that it was hard to sort of remember exactly how it got used. And it just</v>
+
+00:33:09.700 --> 00:33:20.550
+<v Mark Rosewater>and, and, and it wasn't on particularly powerful facts. It just, it kind of just went like, like the response I got back from people. People didn't dislike it. They just like, it was just like, yeah, it's, it's OK.</v>
+
+00:33:21.990 --> 00:33:25.040
+<v Mark Rosewater>And on my heart of hearts, I knew that it was</v>
+
+00:33:26.700 --> 00:33:29.130
+<v Mark Rosewater>a core mechanic. So</v>
+
+00:33:30.680 --> 00:33:59.560
+<v Mark Rosewater>when we were making Pharaohs many years later, we were trying to solve the problem. It was an enchantment. Enchantment matters perfect didn't come to journey, but it it was it that had a lot of enchantments, especially auras, and that meant there were a lot of extra things sitting on the battlefield. You have more permits than normal. And we were trying to find a way to capitalize that. And one of the one of the design members game Zach Zach Hill suggested Chroma. And I'm like, I like that. I like the space as playing in, but we need to fix it. I think we did Chroma wrong,</v>
+
+00:34:00.500 --> 00:34:18.400
+<v Mark Rosewater>and what I said is I want to have a very flavorful name and I wanna reign in what you're looking for, so it's just cleaner what you're doing. We went back a little Chroma cards, I think all but two of them are. Three of them looked on the battlefield like, OK, let's stop looking at other zones. There's not that much design space. Let's just look on the battlefield</v>
+
+00:34:19.870 --> 00:34:21.670
+<v Mark Rosewater>and then, um,</v>
+
+00:34:22.330 --> 00:34:52.190
+<v Mark Rosewater>we changed it to the idea of devotion. Like, OK, we're on a, you know, Greek mythology world, Theros and the gods are there and we really like this idea of showing this allegiance to the gods. And then we realized that we could take the gods and use this mechanic. Like unless enough people believe in the God, they sort of stay this amorphism enchantment. But enough people believe they, they come down to the earth as a creature, right? And we thought that was super cool. And so we</v>
+
+00:34:53.060 --> 00:34:58.280
+<v Mark Rosewater>we did Devotion and it went over like gangbusters. That means it's kind of funny. Like</v>
+
+00:34:58.900 --> 00:35:02.450
+<v Mark Rosewater>one of the things I find very interesting and when we reduce stuff like this is</v>
+
+00:35:03.660 --> 00:35:05.100
+<v Mark Rosewater>we did a mechanic as Chroma.</v>
+
+00:35:06.220 --> 00:35:36.010
+<v Mark Rosewater>I mean, once again, not hated, but I mean, it's a very blah response. We change it up a little bit, we find tune it, we condense what it does. We give it a more flavorful name. We stick it in the world that's more organic to what's going on. And all of a sudden this mechanic and was like, yeah, people love like devotion was in very, very popular cannon. And that the thing that teaches me is how important execution is that you could have a mechanic like executed, right?</v>
+
+00:35:36.450 --> 00:35:58.430
+<v Mark Rosewater>The mechanic could be loved or could be sort of ignored. And there's a lot of details that go into doing something right. And so that that anyway, that story is a very interesting lesson in that. But anyway, because we have devotion, there's no reason to have chroma. Chroma is just a weaker version devotion. So if we're ever bring back mechanic and we come back and devotion, it will come back as</v>
+
+00:35:59.390 --> 00:36:06.860
+<v Mark Rosewater>and yes, that means we will not do like come think you're right here or something. But I I think that that cost is acceptable.</v>
+
+00:36:08.340 --> 00:36:22.200
+<v Mark Rosewater>That's another thing about, by the way, when you're designing mechanics is there's just worry sometimes. I know with, with, with more novice designers of giving up something that I wanna make my mechanic so it maximizes every possible thing I could do</v>
+
+00:36:23.390 --> 00:36:24.030
+<v Mark Rosewater>and that</v>
+
+00:36:25.050 --> 00:36:29.020
+<v Mark Rosewater>I, I, I get the desire to want it and make your thing as flexible as possible, but</v>
+
+00:36:30.280 --> 00:36:49.300
+<v Mark Rosewater>flexibility is not the primary goal you're looking for. It's important something that you do care about, but there are a lot of other things that have to matter. One of the big things is that your mechanic is organic and flavorful and conveys what it's doing and, and is evocative enough that, you know, like</v>
+
+00:36:51.470 --> 00:37:22.460
+<v Mark Rosewater>part of making mechanic is making sure that people can play it correctly and can enjoy it and making decisions that allows the most design orientation design company that that's just not the the primary goal. I know a lot of people when they're designing, that's really important. Like I got to maximize every moment and I have to put a number on it rather than lock it into a number because I, I just want to keep open the possibility that, you know, and the reality is most mechanics, there's a thin version of mechanic. That's the fun part</v>
+
+00:37:22.700 --> 00:37:39.680
+<v Mark Rosewater>and the goal is not to do everything, the goal to find the fun part of the mechanic and concentrate on the fun part. So if you have a design space and like 10% of its fun, I'd rather define it so that 10% it's fine. Is the power the majority of what you're doing not like, ohh, I, I can make a lot of cards there. The not fun part no</v>
+
+00:37:40.340 --> 00:37:43.930
+<v Mark Rosewater>designed it so that you can. You're concentrating, making much of the fun part.</v>
+
+00:37:45.770 --> 00:37:55.670
+<v Mark Rosewater>OK, next Flipkart. So in Champions of Kamigawa, we came up with this idea for creatures that could do something and then evolve into a second creature.</v>
+
+00:37:56.910 --> 00:38:17.820
+<v Mark Rosewater>Now we invest in that space before Threshold. A lot of threshold mechanics like Threshold, where did you meet a certain state? Then the creature gained some bonus. We had made stuff like that before, but the attempt was flipped cars with the new something a little bolder, you know, represents the two states. It's not just because the thing wasn't like Threshold was</v>
+
+00:38:18.540 --> 00:38:26.670
+<v Mark Rosewater>probably I show you the upgraded state, but I'm just showing you one state. And we liked the idea is because something changed and we show you both states. So</v>
+
+00:38:27.900 --> 00:38:54.450
+<v Mark Rosewater>the way flipcards work is you would have one side and it would the side that had mana cost on it. And then if you flipped it 180°, there was another card that you could see were upside down. And so and the art was done. So one of the arts was facing one way and one the other. So essentially you had a A-frame that led us. You could play the card as one of two different states in which way was up.</v>
+
+00:38:56.800 --> 00:39:05.060
+<v Mark Rosewater>The idea was really cool. The problem with one of the problems with flipcards A was</v>
+
+00:39:05.860 --> 00:39:13.310
+<v Mark Rosewater>when you tap the car, say you attacked the creature. Now there is no real way to tell which side like it was face up.</v>
+
+00:39:14.140 --> 00:39:28.820
+<v Mark Rosewater>I'm sorry it was untapped. You knew what it was. What what what's that top side? But if I attached like ohh, well, did he tap clockwise? Did he tap counterclockwise? Like all of a sudden like it's not understand. You just can't tell what it is and increase your combat. That's pretty important.</v>
+
+00:39:30.220 --> 00:39:31.200
+<v Mark Rosewater>And so</v>
+
+00:39:32.260 --> 00:39:40.050
+<v Mark Rosewater>the other thing was the frame was kind of ugly. It's just hard to get two different cards on one card. I mean flip card to kind of look cool just cause</v>
+
+00:39:40.860 --> 00:39:42.440
+<v Mark Rosewater>it looks like 2 little mini cards</v>
+
+00:39:43.970 --> 00:39:49.070
+<v Mark Rosewater>didn't it didn't quite work that way. You also kind of split cards on the battlefield. So</v>
+
+00:39:51.290 --> 00:39:54.640
+<v Mark Rosewater>it just, it ran into the problem of being a bit</v>
+
+00:39:56.330 --> 00:39:57.640
+<v Mark Rosewater>awkward to use</v>
+
+00:39:58.370 --> 00:40:27.520
+<v Mark Rosewater>and awkward and, and it didn't, it didn't look great. I mean, this is another big thing. I mean, one of the other lessons as we're getting to the batch mechanics and changed because we had a better way to do them is a lot of times you try something in a kernel of what you try. There's an interesting idea there, but some of the execution choices aren't quite right. So flash forward to Innistrad and we were trying to solve the whole problem and we were inspired by dual masters to make double faced cards, cards that had two different faces on them.</v>
+
+00:40:29.050 --> 00:40:36.930
+<v Mark Rosewater>And what we found was it had, it had its own challenge, you know, we had to come up with checklist cards. And how do you deal with it if you don't have, you know, opaque sleeves without?</v>
+
+00:40:38.740 --> 00:41:09.670
+<v Mark Rosewater>But what we found was that having two sides in which each side got to be its own thing, rather than trying to have two states of one card, just made a cleaner experience. It allowed us to more text per card, which allowed for design space. It allowed us to have more art that help. Like, the way it worked on Flipkart was it mostly just showed the creature. There wasn't much space for anything else. But now they had a full art box. We could tell a story, you know, you could see the human and then the werewolf.</v>
+
+00:41:09.750 --> 00:41:40.030
+<v Mark Rosewater>There's some story. It wasn't just a human and werewolf. It was a human that had some role and the werewolf and you could start to see the relationship between the role of the human and the role of them in werewolf form. And and a lot of a lot of the other of the double face cards really gave us this means to tell the story is this cute little girl that gets demonically possessed. It's a wizard that messes with things he's not and becomes the fly. You know, there's a doctor, you know, that is messing around and becomes a darker version of himself, stuff like that. And</v>
+
+00:41:40.810 --> 00:42:04.040
+<v Mark Rosewater>having the two sides really allowed us to convey things in a way that was just cleaner. And The funny thing is what we found out is logistics of dealing with a double faced card ended up being not nearly as problematic as two faces on the front of one card for a permanent in play. And so it was kind of cool and that we were, we had the opportunity to do something</v>
+
+00:42:06.390 --> 00:42:35.720
+<v Mark Rosewater>anyway. It's just a way to sort of take a lot of what like I think we took the cool thing with flip cards and we found a way to invest in them. Something that just made people focus on the things we wanted them to focus on. It wasn't like a lot of times distractions get in your way of enjoying the cool part. I mean, one of my themes today is as a designer, you want to figure out what makes mechanics you're doing the coolest they can be. And a lot of the things that makes us retired mechanics is</v>
+
+00:42:36.860 --> 00:42:52.810
+<v Mark Rosewater>when you are getting in your own way that you you've made a little tiny flavorful thing that mechanically doesn't work or it's non intuitive, or, you know, you've made a choice in how you've worded it or named it or something about it is keeping people from getting the flavor.</v>
+
+00:42:54.420 --> 00:43:05.630
+<v Mark Rosewater>You know, like I look back at something like blinking and like it's a really interesting thing of why didn't people get the horseback thing? Why wasn't that something they understood? You know,</v>
+
+00:43:06.990 --> 00:43:10.350
+<v Mark Rosewater>and you know, that definitely is something that I</v>
+
+00:43:11.950 --> 00:43:14.660
+<v Mark Rosewater>always want to keep in mind when making a new mechanic.</v>
+
+00:43:16.290 --> 00:43:43.540
+<v Mark Rosewater>Anyway, that is all the retired mechanics. I've now this list was a little bit subjective. I'm I'm I could have forgotten something and there's probably some mechanics. There are some mechanics. I don't think we'll ever do it again. You know, bands with others, although once again, I bands other she gets upset of banding. But for example, of some of the I did recently did a top ten of mechanics I don't like or not sorry, but what I thought were the worst mechanics. Obviously I don't like them mechanics. Some of those mechanics</v>
+
+00:43:45.090 --> 00:44:01.530
+<v Mark Rosewater>I don't know. I mean, I, I'm probably, if I listen to his worst mechanics of all time, the chances of coming back is low, although not impossible. And some of those might be like Chroma or you know, or like phasing or something in which we are flip cards. We're like, OK, there's something here we like.</v>
+
+00:44:02.790 --> 00:44:07.990
+<v Mark Rosewater>Like a good example is Haunt. Haunt. The flavor is amazing, the execution is not.</v>
+
+00:44:08.750 --> 00:44:20.400
+<v Mark Rosewater>I can imagine this one day saying OK, let's take this flavor and let's do what Haunt was trying to do originally and just do it better. I mean that would be very cool and someone that jot down. So then we should.</v>
+
+00:44:22.120 --> 00:44:25.490
+<v Mark Rosewater>Anyway, I hope you guys enjoyed today's podcast.</v>
+
+00:44:27.660 --> 00:44:34.410
+<v Mark Rosewater>One of the things that is really interesting to me about Magic, I mean Magic is in his 26 year now. It's constantly iterating</v>
+
+00:44:35.700 --> 00:45:05.700
+<v Mark Rosewater>does need to watch how our mechanics have changed. Like interestingly, even the mechanics that don't we don't haven't changed the name. We're constantly like whenever we bring back a mechanic, we we often will tweak it. You know, we brought back more, we brought back invoke, we're just bring back proliferate. And each of those cases we made little tiny changes that just made it a better mechanic. Now, if the changes are small enough, we don't need to change the name like proliferate of that example. So proliferate just came back and where the spark</v>
+
+00:45:05.790 --> 00:45:35.790
+<v Mark Rosewater>proliferate originally the way it worked was you for every player and Oregon permanent you may if you choose it, you then picked one counter type on it and gave it an extra 1. But if they had multiple counter types, you would choose which one you wanted. Now the new version of it says, look, they get every counter. So if they have, you know, an energy counter and experience counter, they get extra energy counter and experience counter. You know, now it as with any</v>
+
+00:45:35.860 --> 00:46:05.440
+<v Mark Rosewater>do we tweak there? There's the occasional problem where my opponent, for example, has a positive and a negative counter or I have a positive and a negative counter and have to decide what I want to do. A I don't think that's way back game play. I think having decisions every once in a while where I have to decide what to prioritize, I think you'd be pretty cool. But overall, more of the time we make more positive things and negative things. So you're more likely to get in a scenario where you have two positive counters than one in which you have a positive and negative.</v>
+
+00:46:05.880 --> 00:46:34.810
+<v Mark Rosewater>And, and on creatures plus 1 + 1 -, 1 -, 1 counters, the two most common counters, we do negate each other. So our creatures is even less likely that will happen. But anyway, it's a good example how we do try to update things from time to time. Sometimes we'll, if we need to, if the mechanic can't be salvaged, we will come up with a new version of it, you know, fading becomes vanishing and stuff. But a lot of time we'll try to fix up the mechanic in a way that we can keep the name and just tweak it slightly. And like I said, we that's something we do, we do a lot.</v>
+
+00:46:35.880 --> 00:46:38.950
+<v Mark Rosewater>Anyway, I hope today was a good insight into sort of</v>
+
+00:46:39.970 --> 00:47:09.500
+<v Mark Rosewater>in a lot of ways, retired mechanics is a story of lessons we've learned in how to make mechanics. You know, every time we remove something, you'll notice by the way that things get removed for a few main reasons. A is confusion. People aren't playing it right. B is non intuitive, which is people aren't playing right, but confusion is not playing. They understand it. Non intuitive is not playing right. It doesn't do what they think it will do. And then play design sort of game play reasons where it just doesn't play quite as well</v>
+
+00:47:09.600 --> 00:47:39.720
+<v Mark Rosewater>as we wanted. Those are the three main reasons that we will retire mechanics. And that covers, I think just about everything I talked about today. Let's see real quickly. Banding was confusion, fear. Intimidate was game play. Land walk was game play. Shroud wasn't intuition. Regeneration was game play. A little bit complicated. Complexity fading was intuition. Chromo was, Oh well, Chromo was, it just wasn't sexy enough. I guess that's the 4th category of we didn't present it in a way that was as flavorful as it could be.</v>
+
+00:47:39.840 --> 00:48:09.970
+<v Mark Rosewater>Uh, phasing was complexity, flipcards was presentation Berry was it's not being used enough. Land home was we didn't use it enough substance and nobody's in for that to be and auntie was, I guess players didn't like it. So that's another one. The players might it's really not like it, which kind of ties into also being non intuitive means it just doesn't do what they think it does. There's something tied into that. Anyway, my friend that is retired mechanic. So I hope you guys enjoyed it, but I'm now at work so we all know that means is that's the end of my drive to work.</v>
+
+00:48:10.060 --> 00:48:13.860
+<v Mark Rosewater>So instead of talking Magic, it's time for me to making Magic. See you guys next time.</v>

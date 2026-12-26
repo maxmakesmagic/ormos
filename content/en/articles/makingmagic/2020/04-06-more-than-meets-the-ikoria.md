@@ -233,13 +233,11 @@ Until then, may you have fun making monsters.
 
 ##### #727: Theros Beyond Death Cards, Part 4
 
-##### #727: Theros Beyond Death Cards, Part 4
-
 29:24
 
 This is the fourth part of a series (of five) of card-by-card design stories from *Theros Beyond Death*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork727_thbpart4_d19Uye8U.mp3)
+[Listen and read the transcript](/podcasts/5dc7c7b01da40754e9a54e369e4b02c85b876a6c5d57080d0907bed179cfe8e0) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork727_thbpart4_d19Uye8U.mp3)
 
   
 
@@ -247,14 +245,12 @@ This is the fourth part of a series (of five) of card-by-card design stories fro
 
 ##### #728: Theros Beyond Death Cards, Part 5
 
-##### #728: Theros Beyond Death Cards, Part 5
-
 31:15
 
 This is the fifth part of a series (of five) of card-by-card design stories from *Theros Beyond Death*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork728_thbpart5_jdj7Y29I.mp3)
+[Listen and read the transcript](/podcasts/6b81bc943f636658344a6c42e8b98fd9ed75827dffb1d9aa909431d8f330943d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork728_thbpart5_jdj7Y29I.mp3)
 
 *   [**Episode 726**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork726_bluered_kUd83ILd.mp3) Blue-Red
-*   [**Episode 725**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork725_thbcardspt3_KLs38Ysa.mp3) *Theros Beyond Death* Cards, Part 3
-*   [**Episode 724**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork724_thbcardspart2_js3Hd2E9.mp3) *Theros Beyond Death* Cards, Part 2
+*   [**Episode 725**](/podcasts/912f6615c209cf365ef3234e8c075b2651a805cc7cf39045218070f8752352f5) *Theros Beyond Death* Cards, Part 3 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork725_thbcardspt3_KLs38Ysa.mp3)
+*   [**Episode 724**](/podcasts/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3) *Theros Beyond Death* Cards, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork724_thbcardspart2_js3Hd2E9.mp3)

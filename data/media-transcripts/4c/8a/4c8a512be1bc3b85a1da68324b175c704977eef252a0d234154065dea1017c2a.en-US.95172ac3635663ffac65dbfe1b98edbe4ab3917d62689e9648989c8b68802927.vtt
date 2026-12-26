@@ -1,0 +1,430 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:15.900
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So today, as you know, lots of interviews at home today I have Chris Mooney and we're going to talk about the council of callers. Hey, Chris.</v>
+
+00:00:17.190 --> 00:00:20.460
+<v Chris Mooney>So I have to be here again, not driving to work.</v>
+
+00:00:20.530 --> 00:00:46.340
+<v Mark Rosewater>So I did once before do a podcast on the console callers in which I explained the basics. So today we're going to go in more into the nitty gritty of it, but let me do a quick two second recap for those that haven't listened to the other podcast for many years. I was kind of like the sole like defender of the color pie and I used to like try to keep us from not doing things we weren't supposed to do.</v>
+
+00:00:46.580 --> 00:01:09.830
+<v Mark Rosewater>Uh, but we started making way too many products and I'm, I'm but one man and I had other things like being head designer to do. So we created the council of colors, which is a whole team now. So I'm very excited that they have a whole team dedicated to defending the color pie versus just myself and Chris right now is sort of manages it.</v>
+
+00:01:11.540 --> 00:01:15.850
+<v Mark Rosewater>So the the team well, why don't you introduce the team? Why do the team Chris?</v>
+
+00:01:16.300 --> 00:01:18.590
+<v Chris Mooney>Alright, so yes, currently</v>
+
+00:01:20.050 --> 00:01:33.320
+<v Chris Mooney>because we we've had a lot of swaps in the past, you know, couple months or so, but currently the team is me. So I Chris Mooney on as the white council member, we have Ethan Fleischer as blue,</v>
+
+00:01:34.720 --> 00:02:01.970
+<v Chris Mooney>Corey Bowen as black jewels Robbins as red, Megan Smith as green. We have Ben Whites as our colorless representative. And then we also have you and then other Mark, Mark Gottlieb as sort of the the kind of over viewers of the entire council who sort of add into the discussions as as things come up and as they want to add their comments.</v>
+
+00:02:03.370 --> 00:02:33.080
+<v Mark Rosewater>So one of the things I want to get in today is, you know, people got really good sense of behind the scenes how it functions. So OK, let's say let's use chimps to Kamigawa. I'm not Kamigawa Neon dynasty as our example. So clearly this we have to go back in time. But OK, so I'm doing vision design and I'm leading chants of, keeping Comic Con and dynasty. What? So what what's the first thing that happens? What is the first thing that the council colors?</v>
+
+00:02:33.160 --> 00:02:33.390
+<v Mark Rosewater>Yes.</v>
+
+00:02:34.160 --> 00:03:04.380
+<v Chris Mooney>Right. So the the color of the color of the Council of color now sort of has a kind of a better setup on overall schedule. We kind of realized that we were looking at things, we were looking at cards a lot of sort of towards the end of the process. But we realized that it actually would be helpful for us to sort of check in earlier throughout assets life span, just so we can keep an eye on potentially mechanics that could be</v>
+
+00:03:04.530 --> 00:03:27.470
+<v Chris Mooney>difficult to work with the color pie or set themes that could be difficult to work with the color pie. So for for Kamigawa Neon Dynasty in vision design, we have a sort of check in where the set lead comes in and would talk about here are the themes of the set, Here are the mechanics of the set and the color council sort of weigh in as to any of those things seemed like potentially problematic.</v>
+
+00:03:28.010 --> 00:03:34.470
+<v Mark Rosewater>So as an example, with Neon Dynasty, one of the things that we wove into the SAT was there was a conflict</v>
+
+00:03:34.540 --> 00:04:04.680
+<v Mark Rosewater>in the set and we actually assign colors, like certain colors leaned in certain directions. And so we sort of said like, OK, one side of the modern side, one side tradition side. And we said, oh, well, Blues the most pro technology, you know, Green's the most pro sort of history and tradition. And so we and the conflict kind of fundamentally is a blue-green conflict. So we put blue and green at the ends and then we put red next to blue and white next to green because those are the sort of secondary. Then we put black in the middle,</v>
+
+00:04:05.100 --> 00:04:23.360
+<v Mark Rosewater>the call that would do whatever, But we we we present this to the council colors and say, Hey, it's what we're doing. Makes sense. Not every sense led by me. So like, I mean, I have a pretty good grasp on the color pie, but and we also went through all the mechanics like and mechanics can change this particular set</v>
+
+00:04:24.830 --> 00:04:42.450
+<v Mark Rosewater>other than I think Ninjitsu getting added and set design mechanics were all there in vision design. But we would say, ohh, here is reconfigure, Ohh, here is Saga creatures and we would sort of walk through and see if is there any problem? Are we, are we doing anything on a big picture level that might be problematic?</v>
+
+00:04:44.820 --> 00:04:45.280
+<v Mark Rosewater>Umm</v>
+
+00:04:46.620 --> 00:04:58.120
+<v Mark Rosewater>and normally, I mean every once in a while like things will come up about ohh yes, this is the theme, but wow, this color really doesn't do that. And so we need to be careful about whatever band we're doing or stuff like.</v>
+
+00:04:58.130 --> 00:05:01.710
+<v Chris Mooney>That yeah. So. So to use another recent example,</v>
+
+00:05:03.160 --> 00:05:33.050
+<v Chris Mooney>something that you know, for reasons I'm trying to think back, you know, like what what are some mechanics from from recent sets that have been released to the public that we would have talked about? I think one good example from a set, you know, one set back is in Crimson vow blood. Blood tokens, right, are a artifact token that lets you rummage. Rummaging is in effect that we very much, you know, associate with red, but we knew that since this was a</v>
+
+00:05:33.120 --> 00:06:03.560
+<v Chris Mooney>larger set mechanic, it would probably gonna show up in more than just red, especially since it was associated with the vampires. So we spent a lot of time or we definitely talked about that idea of all right, you know, how much of this are we okay bleeding into other colors? You know, black is the secondary vampire color, so it would make sense for black to get the most. Are we OK with having that amount of rummaging in black? How much do we expect the other colors to want to use blood? You know, how many cards are we OK with? How many blood counters could they make? All sorts of stuff like that. Because, you know,</v>
+
+00:06:03.630 --> 00:06:21.870
+<v Chris Mooney>right, that is an example of a mechanic that did end up appearing a little bit in all the colors. But we were sort of like, it's OK if every color gets a little bit of these blood counters, but we don't want colors that aren't black and red to make a lot of them. Because that felt sort of like it was pushing too far into giving these colors they don't normally.</v>
+
+00:06:21.880 --> 00:06:33.700
+<v Mark Rosewater>Have another note, for example, that the council gave was, hey, red is more about this than black. So if red could be a little more about generating blood counters and black can be a little more</v>
+
+00:06:33.800 --> 00:07:04.650
+<v Mark Rosewater>using blood counters because there's nothing if black is using, that's fine. There's nothing about, you know, it's not allowing you to look to use them. It's allowing you to look to generate them. And so now there were some black that generated. It wasn't. But it's the kind of notes that we'll give early on of hey, here's the things to think about. And usually, right, it's about where we're bending. So real quickly for terminology for the audience might not know this. There's normal things in, you know, in PIE you can normally do that.</v>
+
+00:07:04.750 --> 00:07:34.160
+<v Mark Rosewater>There was a band, which means it's not normally in π but it's not undermining the weakness of the colour. So in the right place for the right reason at the right time, we might let the color do this. And then a break is it is undermining the colors weakness. It is fundamentally letting the color do something that's not supposed to do. And so in the meetings we talk a lot about like, you know, we don't want breaks to happen. We do want some number of bends to happen, but only so many bends. And Ben should always be for reason.</v>
+
+00:07:34.820 --> 00:07:43.330
+<v Mark Rosewater>Just because the color could do something in a band doesn't mean it should do it. It like, is it serving the SAT? And that the Council will talk a lot about like, is this the right place to do that?</v>
+
+00:07:44.080 --> 00:08:06.110
+<v Chris Mooney>Right. And there's a lot of different, you know, when it comes to set mechanics. A lot of the time when we're talking about bends, we're looking for something that is kind of promoting good game play, not really cutting back on like specific weaknesses. So to use blood counters as an example, we were OK with all colors getting a little bit of blood counters because</v>
+
+00:08:06.800 --> 00:08:32.410
+<v Chris Mooney>mostly what blood lets you do is right filter your draw. So in the late game it's like, ohh, I drew too many lands and I can discard land drone on the card and we're OK with giving all colors a little bit of that. But for some other set mechanics, they're so sort of specifically geared towards certain colored strengths that we wouldn't really want to let that splash into all colors. It would kind of be giving away too much. Or it's something that we just isn't as fundamental to the game as sort of card filtering.</v>
+
+00:08:32.450 --> 00:08:37.290
+<v Mark Rosewater>So here's another example from a release that when we did</v>
+
+00:08:37.940 --> 00:09:07.410
+<v Mark Rosewater>the return to Pharaohs Theros Beyond death, we actually had big conversation about, OK, how are all the colors supposed to interact with enchantments? Because, for example, Redd's inability to destroy and champions is pretty important. Like we didn't, it's not like it's a champion said, I guess in this set red could destroy enchantments. So one of the big conversations was like, whenever we do a theme, every color wants to touch upon that theme if it's a big enough theme. But OK, how do we do that? And so one of the things the council will talk about is, OK,</v>
+
+00:09:07.550 --> 00:09:38.800
+<v Mark Rosewater>it's an enchantment set. I mean, same with Kamigawa had similar issues, although because Kamigawa chopped it up between two parts, it was easy to say, ohh, let this color be more that than this. But in theory there was all enchantments. We said we we actually spent like a whole meeting saying, OK, what can red do with enchantments, for example? Like it's very easy for white and green to do stuff in the comments. They do that normally all the time. But red in a normal non enchantment based set, actually, it's very little interacts with enchantments. So what, what would be appropriate? And like, like in that meeting we talked about, well, maybe red could</v>
+
+00:09:38.870 --> 00:09:46.680
+<v Mark Rosewater>sacrificing champions, maybe that's that's acceptable. You know, we found places where red can interact in a way that was inherently red and not sort of undermining anything.</v>
+
+00:09:48.080 --> 00:10:18.620
+<v Chris Mooney>And then the other, the other thing that we're checking for when we, when we're doing these vision design check-ins often, you know, vision design is very early. So it's usually the case that the everything in the set is not nailed down, far from it. But we do ask the set designers to give us an idea of what do you think that they're different limited archetypes might be? Where do you think that they're headed? And that also gives us the chance to sort of check in and make sure that those are making sense. So I don't have a great example.</v>
+
+00:10:18.690 --> 00:10:27.260
+<v Chris Mooney>It's going to make something up, but if someone came in and said we're doing a red white theme and it's about life game I.</v>
+
+00:10:27.300 --> 00:10:31.830
+<v Mark Rosewater>Have a good example? Why don't we use strict strict? Let's use red, white and strict save in this example.</v>
+
+00:10:31.840 --> 00:10:32.630
+<v Chris Mooney>OK, Yeah,</v>
+
+00:10:34.680 --> 00:11:03.170
+<v Chris Mooney>so right red white in Strixhaven is looking at the graveyard right It was the lore hold the red white college is themed around history graveyard were sort of picked as the how we're going to represent history here and red and white do both have ways that they interact with the graveyard. But red white graveyard as a theme is very, you know different from the norm off the beaten path. And so if the kind of theme where</v>
+
+00:11:03.780 --> 00:11:33.860
+<v Chris Mooney>that we can do it, but it was really important early on to check in and say, here are exactly the ways that these colors are gonna interact with the graveyard. You know, we, we don't just want to allow these colors to start bleeding and, and getting access to graveyard effects that they normally don't just because that was the theme, right? So if you're doing a theme that's a little bit more off the beaten path, a little bit more different than normal, it's important in these vision design check-ins to say, hey, here's how these colors interact with that theme and how they're going to be sort of enabled and limited in what they can do.</v>
+
+00:11:34.110 --> 00:12:04.550
+<v Mark Rosewater>And so and so that's the vision design check in, the feedback is a little more general. It's like here's areas of concern. You know, it, it is, it's not very specific. It's more of here's areas to watch out for. Here's areas where, you know, we'll be worried if you go too much, you know, it, it just gives the vision design sort of a general sense of, of, of what to think about it. It's not as we'll see we get much more tactical later on. But when it's really early, it's just like, OK, be aware of</v>
+
+00:12:04.620 --> 00:12:12.020
+<v Mark Rosewater>getting extra thing why or this mechanic with this color. Here's the ways you might want. You might have to think about this when you're designing it.</v>
+
+00:12:13.330 --> 00:12:35.270
+<v Mark Rosewater>There's a set coming up. I, I can't get the details of it, but like one of the notes I got when I was doing the vision design was this mechanic in this color is really problematic. So either don't put it in that color or you have to be very exact in how you use it because it's not the kind of thing we want to be in constructed, for example. So you can't push it. And then that was something I had to think about when I was designing it.</v>
+
+00:12:37.060 --> 00:12:40.490
+<v Mark Rosewater>OK, so that's the first check in. So what? What is the second check in?</v>
+
+00:12:41.340 --> 00:13:11.340
+<v Chris Mooney>So the second check in is the sort of mid set design check in. So this is several months after the vision design check in, the vision team finishes up their work. They hand off the set to the set design team. The set design team goes to work on it. They're making the file. And this check is basically just, it's very similar to the vision design check in in terms of it's looking at, OK, a couple months have passed, You guys have done a lot of testing. You might have changed the set mechanics, you might have changed the limited themes, you might have</v>
+
+00:13:11.410 --> 00:13:21.500
+<v Chris Mooney>they've set mechanics that weren't there before. And so this check in is to see what's changed since last time and has anything that's come up since then gone in a direction that's potentially problematic?</v>
+
+00:13:23.050 --> 00:13:26.670
+<v Mark Rosewater>And how does the such as in checking differ from the vision design check in?</v>
+
+00:13:27.810 --> 00:13:35.380
+<v Chris Mooney>I would say that this in the vision design check in because it's so early on. Well, you know, vision design is just an early part of the process.</v>
+
+00:13:36.080 --> 00:13:44.460
+<v Chris Mooney>The feedback is definitely more along the lines of, Hey, here's where we can see some potential problems and maybe, you know,</v>
+
+00:13:46.190 --> 00:14:16.080
+<v Chris Mooney>think about those things as you move forward division design this because the the mid set design check in is much deeper into the actual creation of the set. We have a better idea of where the set is actually going. And so that also means we have a better idea of saying, hey, this is going too far. Like when we do our final check in, like it's going to be a problem. You should you should really think about this now or right, like be careful with this. It's OK now, but if it goes any further, like that could potentially get into some troubling space. So it's a little bit more,</v>
+
+00:14:16.150 --> 00:14:20.660
+<v Chris Mooney>uh, pointed feedback because we have a better idea of how the set is actually going turn out at that point.</v>
+
+00:14:22.240 --> 00:14:26.190
+<v Mark Rosewater>Yeah. And also the other thing that happens in set design is</v>
+
+00:14:27.860 --> 00:14:58.340
+<v Mark Rosewater>we we're starting to see more concrete examples of how things will be used. And it's, it might be common during set design. We might say, hey, we're actually noticing execution in this way. Look, that's problematic. Like vision design is a lot more like, think about this. These are things that you might want to keep in mind where set design sometimes can be a little more hands on practical in look, we notice you're doing this thing. Yeah, maybe you shouldn't be doing this thing. Or if you're going to do it, really you have to pull back in these ways.</v>
+
+00:14:58.420 --> 00:15:28.650
+<v Mark Rosewater>And that one of the things we tend to do when ohh, whenever we have these meetings, by the way, the lead, whoever the lead is at the time, you know, when vision design is design lead, when set design, set design lead, they come to the meeting. So the person who has to act on the information, if they're, I mean, sometimes they're a member of the council, but if they're not, they're there so that they, they can ask questions. It's not, this isn't just a one way thing. You know, we're giving information, but they're asking questions and they can clarify. And what's very common sometimes is</v>
+
+00:15:29.680 --> 00:15:58.820
+<v Mark Rosewater>they will explain what they, the lead will explain what they care about. Like we might say, this is a problem, like, ohh, whatever final change it. Or we might say this is a problem. Go, whoa, whoa, this is fundamental. Help me because this is not an easy thing to change. And then we, we will give a lot of suggestions and a lot of what the council of colors will do is sort of say, Hey, here's what the color does do well, or, you know, we will give suggestions and push them in directions of here's how to do what you want to do. But in a way that's</v>
+
+00:15:58.890 --> 00:16:00.630
+<v Mark Rosewater>or what this color does.</v>
+
+00:16:03.500 --> 00:16:06.910
+<v Mark Rosewater>OK. Should we move on to the to the the third stage?</v>
+
+00:16:07.090 --> 00:16:32.770
+<v Chris Mooney>Yes, yeah, the so the 1st, 2:00 we call them, you know, we call them check-ins cause that we're really just talking to the lead and getting a sense of what's going on. The third stage, the third time we look at the set is our file pass. And this is really where we get to the, the meat and potatoes of the of the color council. So each council member goes through the entire set and focuses. Well,</v>
+
+00:16:33.160 --> 00:16:46.300
+<v Chris Mooney>each color counselor will look at the cards that are in their color. So for example, I am the white color counselor. So I will go through the set and I will look at every white card and I'll write, I'll make a list of any cards that I sort of have comments on.</v>
+
+00:16:47.690 --> 00:16:57.520
+<v Chris Mooney>Ohh. Usually you also go and check the any gold cards that are your color. So I'll go to the gold, I'll go to the multicolor section and look at any cards that are white plus another color.</v>
+
+00:16:58.900 --> 00:17:29.590
+<v Chris Mooney>I'll sort of create my list. I will put, you know, my list on Microsoft Teams and that's our software that we use to coordinate. So all the color councils will put all of their cards that they want to talk about in a thread. And then we will in our meeting, we will go over all of those. So when we do our file passes, there's sort of two kinds of cards that we pull out. The first kind is what we call a discussion and that is a card that we think is doing something that is really important</v>
+
+00:17:29.660 --> 00:17:59.590
+<v Chris Mooney>to get feedback on. So it could be something that is a a big band or a break, or it could be something that's just entirely new that we've never done before. And we should talk about, you know, is this the right color to do this effect in? And the second category is what we call a quick check. And quick check cards are just sort of this is banding a little bit or this looks a little odd to me or something about this doesn't quite feel right. So we'll just look over it. But but we might just look at it for a couple seconds and be like, this is fine and move on. So</v>
+
+00:17:59.710 --> 00:18:05.790
+<v Chris Mooney>the discussions are really the ones where we wanna stop and talk with everyone, and the quick checks are more. We'll give this a quick look.</v>
+
+00:18:06.370 --> 00:18:29.890
+<v Mark Rosewater>The other thing about the quick checks is usually a quick check means we're not, we're not gonna ask you to change it, but there's something about it we want to have a little discussion on, you know that it's a lot of times we part of the reason we have a meeting every week and part of the reason that we do this is we also want to evolve and understand our philosophies. And so as new cards come up and do things that maybe we haven't</v>
+
+00:18:29.960 --> 00:18:48.590
+<v Mark Rosewater>we've done before, it's good to sort of talk them through the quick checks usually aren't this needs to change as much as hey, this is doing something we as a group should talk about. And the discussions are more, yeah, heavy duty we might. So if I remember this correctly. So I think there's four suggestions, right we give.</v>
+
+00:18:49.940 --> 00:19:15.430
+<v Chris Mooney>We've, we've sort of always had this, but we've just recently kind of actually codified it so that we can, we can be more specific in our, in our feedback. So when it comes to cards, there are sort of 4/4 levels that we settle on in terms of kind of as a group, what we want to tell the settings. So the setting is always in the meeting, but we also like to give the set lead, you know, a collection of our notes so that they can, you know, keep track of everything that we said.</v>
+
+00:19:16.320 --> 00:19:29.380
+<v Chris Mooney>So the first level is fine for this set. And that basically means that, hey, this card might be, you know, it was maybe a little bit strange, a little bit of a color pie bend. But</v>
+
+00:19:30.490 --> 00:19:57.440
+<v Chris Mooney>just because, you know, the nature of magic and the nature of the color pie is that we need to do bands every now and again for various themes. And and so, you know, but we want what we want to make sure is that those bands are fitting, you know, they make sense for the set, that they're not undermining any important weaknesses of the color. So fine, fine for this set is basically, this is cool. Like, you can leave this card as is, but this might not always be a thing. That's OK. In every set,</v>
+
+00:19:59.280 --> 00:20:02.670
+<v Chris Mooney>the second category is. Take another look, which means.</v>
+
+00:20:03.340 --> 00:20:19.560
+<v Chris Mooney>We think that this card is a color pie bend. It's probably not gonna break anything. It's not going to cause any major issues. But you should look at it again and, and if you could change it, like if it's not causing any problems for limited or constructed for you to change this card, then you should you should consider</v>
+
+00:20:20.520 --> 00:20:34.950
+<v Chris Mooney>the third category is strongly reconsider. And that's when we see something where we're like, this is definitely a color pie band. It's getting into some weird space or some space that is potentially problematic. We would really like for you to think about changing this card.</v>
+
+00:20:35.730 --> 00:20:54.740
+<v Chris Mooney>But at the end of the day, ultimately, if it really, really has to be this way, sometimes there's big flavor constraints, sometimes there's big like mechanical constraints. Cards are are trying to serve specific roles and specific formats. So sometimes we're like, you should strongly reconsider this. But if it if it really has to do this, then it would be OK.</v>
+
+00:20:55.670 --> 00:21:14.360
+<v Chris Mooney>But the last category is must change. And those are cards where like this is a color pie break or it's a band that is so far that we we just can't do it. This is something that the color feels strongly about. We really need you to to change this card to fix an element of it that is outside of that colors jurisdiction.</v>
+
+00:21:15.410 --> 00:21:23.800
+<v Mark Rosewater>And there's two big reasons for changes. 1 is a break, right? Look, the color is not supposed to do this. Don't do this. Another one is</v>
+
+00:21:24.980 --> 00:21:55.690
+<v Mark Rosewater>abandoned. There's different levels of what a bend is. And so there's kind of an appropriate bend and an inappropriate bend. And what that means is, hey, it's a bend that's serving the SAT and it's there's a reason that you're doing it here. Sort of an inappropriate bend is look at this doesn't serve the set and it's just sort of not following the color pie for no particular reason. And sometimes when we had this final category, we're like, look, this might not be inappropriate in the right set. This isn't the right set. This isn't the set where that makes sense.</v>
+
+00:21:55.790 --> 00:22:06.780
+<v Mark Rosewater>And so the sort of must change is one of those two things. Either it's it's really nobody should ever make this card, or maybe someone should if this card but you in this set shouldn't make this card.</v>
+
+00:22:07.480 --> 00:22:37.110
+<v Chris Mooney>Yeah, and it's definitely something that I think is right, important to remember. And why it's good to have such a large group of people who are able to weigh in is because, yeah, these are all very nuanced discussions. You know, occasionally we're all unanimous, but almost all of the time we really discuss, you know, how big is this? How important is it? And we try to like, come to a consensus as a group. So there's lots of discussion. It's, it can get very, very specific and nitty gritty,</v>
+
+00:22:37.910 --> 00:22:45.580
+<v Chris Mooney>but generally speaking, right, it's it's very nuanced because what might be OK once set isn't in another. So, you know, for example, something that comes up often is</v>
+
+00:22:46.620 --> 00:23:03.920
+<v Chris Mooney>can I, can a black card get an artifact back from your graveyard? Well, usually we really don't want you to do that. You know, we really want getting artifacts back from your graveyard to be something more that white does. You know, black is really a lot more about getting creatures back. It's you know, necromancy and the dead and all that stuff.</v>
+
+00:23:04.780 --> 00:23:17.960
+<v Chris Mooney>But if you're set is an artifact set and it is really useful for this one card to get artifacts. I can give it OK, maybe we could allow it this one time right. So context really matters a lot. We the</v>
+
+00:23:18.750 --> 00:23:48.220
+<v Chris Mooney>and the reason why is because we want to make sure that things are always flowing and changing as we go from set to set. If we allow something to happen in a set with that theme, and then we say that's OK for every set to do well, now all of a sudden we're sort of just letting every color get get a lot, a lot of extra space throughout all of magic and that kind of becomes unwieldy. So we're, we want to be flexible to make sure that set themes work and then we can create fun, fun, different experiences. But we also want to make sure that we</v>
+
+00:23:48.820 --> 00:23:57.220
+<v Chris Mooney>pull it back into that core color pie so that we don't get too unwieldy in too far out from from from what the colors truly should be about.</v>
+
+00:23:58.710 --> 00:24:18.600
+<v Mark Rosewater>Yeah. So the OK, so probably the we have meeting every week. I would say the majority of weeks we're doing stuff that Chris and I are talking about the the checking in on existing things. But there's one other pretty important thing that the Council of Colors does. So I want to talk about that a little bit, which is we will argue about like,</v>
+
+00:24:19.590 --> 00:24:49.760
+<v Mark Rosewater>do we want to change things like a very I mean, having the white council here, like white was clearly having problems with the commander that the commander format warped a bunch of things that really were like the strengths of white were undermined in the commander format and that, you know, white is really good at white weeny fast strategies. While that does you nothing no good in 40 life. You have all these different people you're trying to beat and a lot of the things that the way white have been structured and read to some extent as well,</v>
+
+00:24:49.890 --> 00:25:11.030
+<v Mark Rosewater>we're really problematic. So like one of the things that we actually have a couple years back, we had a goal that an R&amp;D goal, which is like help white. And so that was put on this team to say, OK, what can white do? And there's two big things we can do. We have discussions like this one is, hey, there are tools that that color already has that we're not playing up enough.</v>
+
+00:25:12.000 --> 00:25:37.590
+<v Mark Rosewater>Like one of the things that came up is, hey, let's highlight some of white strengths and say, let's have whites do that over something. Like a good example is white is supposed to be primary in blinking or flickering and blue is secondary. But we had that we kept making like really good blue flickering cards and not really good white flickering cards. And it's sort of like, hey, guys, one of the ways to help white is let's just do more of the good ones in white, in less in blue.</v>
+
+00:25:38.900 --> 00:26:00.910
+<v Mark Rosewater>And then another big category is are there places we could push that we haven't before, like white white card drawing? So we'll talk a little bit about this as you're the white person. So I'm going to use this as an example of kind of what this team does, right? So OK, we're given the task. Hey, help help commander in white. So let's talk a little bit about how this team was able to do that.</v>
+
+00:26:02.180 --> 00:26:03.370
+<v Chris Mooney>Right. So</v>
+
+00:26:05.010 --> 00:26:06.700
+<v Chris Mooney>to to give the sort of like</v>
+
+00:26:07.370 --> 00:26:22.240
+<v Chris Mooney>eagle eyes view of the issue white in commander. And this is something that, you know, I've I thought a lot about and also Ari niece, who has the white color council before me. She also thought a lot about it and we talked a lot about it as well.</v>
+
+00:26:23.640 --> 00:26:27.940
+<v Chris Mooney>But so the main crux of the issue was that white as a color,</v>
+
+00:26:29.630 --> 00:26:36.980
+<v Chris Mooney>it's primary strength is or it's primary strength from a commander standpoint, like it's proactive game plan</v>
+
+00:26:37.650 --> 00:26:46.610
+<v Chris Mooney>is to write flood the board with lots of stuff, you know, make lots of small creatures or tokens or or as an equipment, right? Just put a lot of things out there,</v>
+
+00:26:47.990 --> 00:26:48.480
+<v Chris Mooney>but</v>
+
+00:26:49.820 --> 00:26:50.160
+<v Chris Mooney>it</v>
+
+00:26:50.910 --> 00:27:20.420
+<v Chris Mooney>it's strongest tool in the commander format was wrath effects, right board sweepers like that was the white effect that everybody went to white to get it. You know, it scales super well in a multiplayer game and there is a lot of like internal conflict between white wants to put a lot of stuff out there and also white strongest thing it can do is blow everything up. And so that was causing a lot of issues. And then that was compounded with the fact that classically whites,</v>
+
+00:27:21.080 --> 00:27:42.850
+<v Chris Mooney>one of White's weaknesses was that it couldn't draw cards. It had, you know, had really flexible tools. It had the ability to, you know, make multiple creatures with a single card. But it it wasn't able to regain those resources. And that was particularly problematic again, when your main game plan was put a lot of things out there and then also blow everything up so all of your stuff dies.</v>
+
+00:27:44.360 --> 00:27:47.680
+<v Chris Mooney>And so when we approach the sort of the question of white in commander,</v>
+
+00:27:48.540 --> 00:28:19.110
+<v Chris Mooney>we really tried to tackle all of those different categories and figure out what were the ways that we could help out white. You know, you don't change the fundamental identity, but right make each of these things more useful to white and commander. So for example, like one of the things that you were you were bringing up is that traditionally white is kind of supposed to be the color that is best at making lots of creature tokens, right? Like that is a super duper white thing to do is is make a ton of creature</v>
+
+00:28:19.210 --> 00:28:49.650
+<v Chris Mooney>experience. And one of the things that we were noticing is that there were just a lot of other colors that were as good or better than white and making a bunch of tokens. Like we kept on printing cards or really good at making tokens and other colors. And that was just really that was really challenging thing making tokens a super fun, but also we really wanted whites to be, you know, the king of making tokens. So one of the things we did was was we started to look at the other colors and look at their token making cards and be like, Hey, let you know this is more of a white space. Like</v>
+
+00:28:49.820 --> 00:29:08.970
+<v Chris Mooney>you can you other colors be able to make tokens for doing, you know, their various colored related things? But we really want just the ability to pump out a bunch, a bunch of creature tokens should be white. So like, that was an example of us looking at the strength of a color and saying let's really emphasize this in white and try to deemphasize it in other colors because they have other things they can do.</v>
+
+00:29:09.130 --> 00:29:19.740
+<v Mark Rosewater>And just to tie the two parts of this are podcast together here, as we're doing passes on cards, we that allows us to take these philosophies we're building in separate meetings and apply</v>
+
+00:29:19.820 --> 00:29:42.220
+<v Mark Rosewater>them. So we might do a pass and then somebody, you know, the, the green council member might go, ohh, look, here's a green card making tokens like a white card should move. Maybe we shouldn't do this. Maybe that that shouldn't be in a green card. And so as we start making philosophies and start understanding things like us doing passes is the way that we can make sure that the existing sets are reflecting what we're talking about.</v>
+
+00:29:43.020 --> 00:29:43.990
+<v Chris Mooney>Right, right.</v>
+
+00:29:45.420 --> 00:29:59.680
+<v Chris Mooney>Ohi, another example of like this white. So the second sort of category was like the white wrath effect, right, like white has these board sweepers. Traditionally, white has been the the best at having board sweepers that just blanket get rid of everything</v>
+
+00:30:01.310 --> 00:30:08.280
+<v Chris Mooney>that me and that made a lot of sense from a philosophical standpoint of white, sort of like right leveling the playing field. But</v>
+
+00:30:09.010 --> 00:30:23.240
+<v Chris Mooney>from mechanical standpoint, other colors like black especially was able to get sort of raft design, board sweeper designs that a lot of to keep some of its stuff or, you know, rewarded it for having more stuff. And we were like,</v>
+
+00:30:24.020 --> 00:30:55.050
+<v Chris Mooney>that feels like something maybe white should be able to do. So we actually, you know, we, we looked at a bunch of different white and black wrath designs and we talked a lot about which ones felt white, which ones felt black, which ones, you know, what, how we wanted to separate those two colors out so that they're, they're wrath effects felt philosophically matching with the colors, but also mechanically helped them out. And so I think over the next, you know, a bunch of sets that are being released, we'll start to see more and more examples of white board sweepers that either allow you to keep some of your own stuff or reward you for having lots of stuff in play</v>
+
+00:30:55.120 --> 00:31:08.850
+<v Chris Mooney>and you cast them or allow you to write. Like you get to pick a category of thing that lets you know as long as you've built your deck in a certain way, like I get to keep all of my creatures because they all fit under a certain condition. So that was an example of how we sort of have, we've</v>
+
+00:31:09.930 --> 00:31:15.470
+<v Chris Mooney>redistributed a little bit of the color pie. It makes sure that colors have the tools that they need to work in those various formats.</v>
+
+00:31:16.500 --> 00:31:47.330
+<v Mark Rosewater>And as we're doing that, we are doing write ups. So we'll have meetings where we talk this through and then as a group come to conclusions. And then we'll write up documents that we will post for the rest of our D saying, look, here's our new thoughts, here's how we're handling things. So when you're making a set, you know, this used to be this color, but it's not anymore, or here's the new thing you can do in this color that we haven't done before. And another thing that happens a lot is somebody on set designer play design will come to us and say, hey, here's a problem. We've been having</v>
+
+00:31:47.450 --> 00:32:00.580
+<v Mark Rosewater>a really classic example that was they came and said, hey, could Vigilance be in blue? Like we need, we need more combat stuff in blue. And it's really problematic that Blues mechanics aren't helping in combat.</v>
+
+00:32:00.770 --> 00:32:17.680
+<v Chris Mooney>Right, because traditionally like blue head, the two keywords it had flying and hex proof or you know, Ward is a is a variant of hex proof. And so it was just really difficult to make blue cards that had a keyword on them. And one of the things they especially were calling out was that,</v>
+
+00:32:17.750 --> 00:32:47.730
+<v Chris Mooney>um, we can make blue creatures that fly, We can make blue creatures that are unblockable, but it's, we're having a lot of trouble making a defensive blue creature because flying and unblockable are really good at attacking because, you know, they're evasion keywords, but there, but we don't have anything to give blue if it just wants a creature to sit back and block and defend. And so vigilance was they, they pitched that to us. We talked about the the pros and cons and we saw a lot more pros and cons and we were like, Hey everyone, vigilance is blue</v>
+
+00:32:47.800 --> 00:32:55.290
+<v Chris Mooney>now. And so, you know, we'll start to see that coming up. I forget what's the first set that that does it, but we'll definitely start seeing that more and.</v>
+
+00:32:55.300 --> 00:32:56.640
+<v Mark Rosewater>More Yeah. The</v>
+
+00:32:57.630 --> 00:33:27.660
+<v Mark Rosewater>something that's also keep in mind is one of the philosophies that we've been embracing a little more is a I think in the early days we we were more segmented in what colors did what. And like, for example, I'm, I'm under the belief now that keywords wanna it's OK to be in three colors. Like you want to be in all the colors because then you lose the definition. But like Once Upon a time, like early magic, they were one color, you know, like this is the color that does that. And eventually said, OK, we need a second color and we made a secondary color that did it.</v>
+
+00:33:27.740 --> 00:33:58.110
+<v Mark Rosewater>And now we're kind of going, you know what, on the lot of things, it's OK to be, you know, have some tertiary stuff that there's reasons and that as long as we can make cards that are different, you know, that's OK. And, and, and sort of hit our whole theme today. A lot of what the council colors is doing is adapting to the needs of the game that Magic keeps changing. So we need to change with it. But the we want the philosophies to hold through. Like we want, look, we want red to always feel like red and blue</v>
+
+00:33:58.200 --> 00:34:16.500
+<v Mark Rosewater>like blue one ever. But we do have to adapt. Like here's a brand new format that changes things. Here's new technology that changes things. And so we constantly like the reason the team meets every week is there's a lot of work to sort of constantly evolve and inform the rest of our and they're aware of what we're doing.</v>
+
+00:34:18.330 --> 00:34:49.210
+<v Chris Mooney>So the last category, which is which is the biggest one by far, is the sort of white card draw on the white card draw conversation, right? So we essentially for a long time white could not draw cards. That was the way that it was which and I you know, in a world where the game is only A1V1 game, I think you can a color not being able to draw cards I think is a totally reasonable downside to have. But in these big multiplayer games that go on for a long time,</v>
+
+00:34:49.280 --> 00:34:59.080
+<v Chris Mooney>there are a lot about resource accumulation. It was just really difficult to have no tools to draw cards. But it was very important to us that we</v>
+
+00:35:00.870 --> 00:35:01.530
+<v Chris Mooney>right like,</v>
+
+00:35:02.480 --> 00:35:31.910
+<v Chris Mooney>OK, so we want to give white some card draw, but we can't lose the core of what white is. It's very important that these cards are doing things in a white way. And we were really inspired by the success of a lot of the impulsive draw cards in red, because that is an example of red used to not really be able to draw cards. But then we said, OK, well, what if red draws it in this way that you have to use it right away? It's very red effect. You can't plan ahead. You, you have to, you know, just act on whatever was on the top of your deck.</v>
+
+00:35:32.510 --> 00:35:53.400
+<v Chris Mooney>And those cards ended up being very fun. They were very useful and they still felt red. So we were really inspired by that approach. And Ari was the really one who led the charge on this of coming up with a lot of different ideas. But essentially the way that we did it was as a color council. We we got together, Ari had a bunch of ideas of here's some potential ways that white could draw cards.</v>
+
+00:35:54.150 --> 00:36:23.370
+<v Chris Mooney>We went through all of those and we picked out some that we thought were maybe the most promising, maybe felt the best tryout first. And we started to, you know, distribute those tell set leads, Hey, start making a couple of these and let's see how it goes. And so we, we started doing a lot of experimenting and figuring out which of these would work, which of these were going to lead to good designs, which of these were performing well. And over time, we've, we've found a lot of things that we really enjoy that are really helping to alleviate some of those pressures in commander, but not,</v>
+
+00:36:24.610 --> 00:36:54.940
+<v Chris Mooney>but still in a way that is very core to White's identity. You know, and we've come up with a couple of different solutions, which I think have worked to varying degrees on, you know, we started introducing a lot of small cantrip creatures into white. This is especially useful in limited environments, just having the ability to play a lot of small creatures, but not necessarily lose out on, on your card flow. That was something really enjoyed, you know, the, the, the results of that being I have more small creatures in my deck. I'm able to flood the board with them.</v>
+
+00:36:55.090 --> 00:37:25.830
+<v Chris Mooney>They're really good with blink effects, which is again something that we wanted to like play up in white even more. We started to look at a lot of our taxing effects. These are effects that are traditionally kind of seen as pretty unfun things to have something that's like, oh, I players can only cast 1 spell perturbed or your spells cost more to cast or something. These are effects that a lot of players like to play, but a lot more players really don't like to play against. And a great idea that Ari had was, you know, could we make some of these cards where instead of preventing someone from doing something,</v>
+
+00:37:25.940 --> 00:37:55.250
+<v Chris Mooney>you get to draw card when they do it. So it's still having that effect of white sort of laying down the law and saying, here are here are the rules and you must obey them or you'll be punished. But instead of just strict restricting other people's access, you're able to gain an advantage off of them. So this was a really a really useful tool that that helped us to create some cards that felt like classic white designs, but were providing white the resources that it needed in commander. And then I think that the the last category, which is the one that we're still really sort of exploring out</v>
+
+00:37:55.970 --> 00:37:58.480
+<v Chris Mooney>what the right space is, is on</v>
+
+00:37:59.700 --> 00:38:15.950
+<v Chris Mooney>kind of the opposite of red. We saw red as if red wanted to draw cards. I had to do it right now. It was, you know, very temporary. White we sort of felt like was the opposite. It's a very, it's a color that can often wants to plan ahead and build up and have like a grand scheme of things.</v>
+
+00:38:17.140 --> 00:38:46.940
+<v Chris Mooney>And so we started to make a lot of cards that allow white to draw a card, only one card each turn, given that you've met some kind of condition. So if you're playing a white strategy and every turn you can meet the condition, you can draw one card every turn, which is quite strong, but it's still limited in a very white way because it's slow, it's methodical, and it requires you to plan ahead in order to get the best advantage out of it. So we're still exploring a lot of space in there. There's a lot of cards that are, you know, coming down the pipeline that are going</v>
+
+00:38:47.100 --> 00:39:06.740
+<v Chris Mooney>gonna be looking at these things. But that's something that has really allowed us to give white those tools that it needs in commander while still being very strict to the kind of white philosophy and the white ideal and the white game play that doesn't, you know, doesn't just allow white to draw cards Willy nilly like like some of these other colors can.</v>
+
+00:39:07.130 --> 00:39:08.740
+<v Mark Rosewater>And another important thing was</v>
+
+00:39:09.460 --> 00:39:31.760
+<v Mark Rosewater>commander had the issue with white Stander didn't like we had to make sure that the answers were giving tools to the format that needed the answers and not accidentally giving tools to formats that didn't need them that would cause problems. And that's one of the other challenges is we have a lot to balance. It's not like when we are trying to handle colors that like commanders part of Magic, but it's not all Magic. There's a lot of other things to think about.</v>
+
+00:39:33.270 --> 00:40:03.250
+<v Chris Mooney>Yeah, and I think that the, you know, certain effects like cantrip creatures are an example of something that right, is a little bit better in in standard and in limited and in these environments where right in commander, yeah, drawing one card is useful, but it it's probably not going to be, you know what you need to really like catch up the other players. Whereas in limited and standard, a good creature that draws you one card, that could be, you know, a huge advantage. So yeah, we really were.</v>
+
+00:40:03.320 --> 00:40:33.980
+<v Chris Mooney>Able to deploy various different tactics for the different formats. And that's really something that is key to the color pie, as well as making sure that we have many different formats in Magic. They all have very different needs, but at the end of the day, the color pie needs to be consistent throughout all of them. And so figuring out how do we make sure that every color has what it needs in every format while having a consistent identity is definitely a big challenge. And I think it's a large part of why the council is so like having a dedicated council for this is so important.</v>
+
+00:40:34.440 --> 00:40:36.890
+<v Mark Rosewater>Well, anyway, I'm, I can see my desk here, so we have to wrap up.</v>
+
+00:40:38.340 --> 00:41:08.180
+<v Mark Rosewater>Yeah. The the one thing, like I said, that hopefully people won't take away today is the, I honestly believe, I mean, there's no greater fan of the color pie than me, but I, I believe I used to call it the the secret sauce of magic. Like it, it is the the foundation of everything, right? The mechanics come from it, the creative comes from it. And I'm just really, really happy that we have a very dedicated team. And it brings me great joy. Like we have meetings and we argue about the minutia. You would not even imagine about the fine points of that.</v>
+
+00:41:08.350 --> 00:41:21.140
+<v Mark Rosewater>And it just it, I don't know. The fact there's a whole team dedicated, it really warms my heart because it used to be like, I'd argue against five other people and they're like, and they would do a car that one should make. And so I'm happy. I'm happy, yeah.</v>
+
+00:41:21.200 --> 00:41:25.410
+<v Chris Mooney>I think it's definitely right. It's great to see</v>
+
+00:41:26.450 --> 00:41:50.060
+<v Chris Mooney>it can definitely get very, very specific and you really have to like figure out like what matters and what doesn't matter and all these different formats and stuff. But yeah, it's super. I love being on the color council and and getting to have like these discussions that really right are are key to the fundamental design of Magic and helps to keep it both balanced and fresh sort of for for hopefully many, many years to come.</v>
+
+00:41:50.650 --> 00:41:56.380
+<v Mark Rosewater>So look, look, like I said, we've done a lot of work and you will see a lot of cool stuff, white especially, more and more stuff.</v>
+
+00:41:56.460 --> 00:42:10.290
+<v Mark Rosewater>And actually you'll see all our work in as sets come out. But I can see my desk. So we all know what that means. Means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. And thank you, Chris. Thanks for joining us.</v>
+
+00:42:10.300 --> 00:42:12.030
+<v Chris Mooney>Today thanks for having me.</v>
+
+00:42:12.100 --> 00:42:15.230
+<v Mark Rosewater>And all you I will see the rest of you next time. Bye bye.</v>

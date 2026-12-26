@@ -236,13 +236,11 @@ Until then, may you too escape death many times.
 
 ##### #705: Tempest Cards, Part 2
 
-##### #705: Tempest Cards, Part 2
-
 37:01
 
 This is part two of a four-part series of card-by-card design stories from *Tempest*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork705_tempestcardspart2_KldmS03D.mp3)
+[Listen and read the transcript](/podcasts/80e2cf2e3571ec0991b1a3e092b1ffa170151007715537bd618b74a24bebb8bd) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork705_tempestcardspart2_KldmS03D.mp3)
 
   
 
@@ -258,6 +256,6 @@ This is the second, of ten, in my two-color philosophy series.
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork706_blueblack_lsk73Ud9.mp3)
 
-*   [**Episode 704**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3) *Tempest* Cards, Part 1
-*   [**Episode 703**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork703_triviatop50creaturetypes_aDw9Oe30.mp3) Trivia – Top 50 Creature Types
+*   [**Episode 704**](/podcasts/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add) *Tempest* Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3)
+*   [**Episode 703**](/podcasts/c640ee0705569aa86927e27c3bbd6b6ec68df468694af53aa2cd5b96969292a8) Trivia – Top 50 Creature Types · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork703_triviatop50creaturetypes_aDw9Oe30.mp3)
 *   [**Episode 702**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork702_whiteblue_mdk92uUD.mp3) White-Blue

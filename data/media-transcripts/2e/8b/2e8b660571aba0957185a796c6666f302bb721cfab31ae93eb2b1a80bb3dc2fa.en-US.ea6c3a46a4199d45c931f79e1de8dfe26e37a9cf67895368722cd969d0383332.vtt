@@ -1,0 +1,343 @@
+WEBVTT
+
+00:00:00.800 --> 00:00:20.980
+<v Mark Rosewater>I'm pulling out of my driveway. We all know what that means. It's time for another Drive to Work. OK, so the last couple podcasts I've been talking about this at Legions and that's I've only gotten up to GI. I'm not yet done. So today I will continue with that task. OK, so I think I left off a G. So we're going to pick up today with H</v>
+
+00:00:21.730 --> 00:00:51.780
+<v Mark Rosewater>and my first card is Havoc Demon. So Havoc Demon is a demon for five black and black. So 7 mana total for a 55 demon. It has flying and when it dies, all creatures get -5 -, 5. So it's interesting one of the trends we've started doing more recently is making our defense 6X. So this is pre pre R66 demons. So the idea basically is here's a pretty scary demon,</v>
+
+00:00:51.880 --> 00:00:59.930
+<v Mark Rosewater>55 flying demon, and if you happened to kill it, it kills all your creatures mostly. And so it's pretty cool.</v>
+
+00:01:01.280 --> 00:01:28.080
+<v Mark Rosewater>I definitely think that we were beginning to experiment a little more with death triggers. I mean, obviously death triggers always been part of the game, but this was something where the idea of I have this thing and either you deal with it, but if you get rid of it, then it causes problems unto itself. And this is one of those cards where like some colors like white and blue have abilities to get rid of things that actually getting rid of them. And that was much, much better. You know, pacifying Havoc Demon was much, much better than actually killing it.</v>
+
+00:01:29.470 --> 00:02:00.020
+<v Mark Rosewater>OK, next Hollow specter 1B for A22 spectre. It is flying and when it does combat damage to a player they pay X. I'm sorry. You pay X and that player has to reveal X cards in their hand. You pick one of the cards and they have to get rid of it. So Spectras for the very first Spectra was an alpha called Hypnotic Specter. And specters not a lot of creatures. There is a few creatures in Magic.</v>
+
+00:02:00.090 --> 00:02:30.110
+<v Mark Rosewater>You're kind of tied one for one with the mechanic spectres on one of those creatures. Spectres always hit your opponent and make them discard in some way. There are creatures that make you discard that aren't spectors. We're pretty much all our spectors make you discard and so this one is 1 where you have some ability to influence it. Now obviously you have to pay at least one in order for them to at least show you a card, but the fact that you can pay more mana and make sure you more cards means if you can pay equal to their hand size. It's a coercion Spector if you</v>
+
+00:02:30.180 --> 00:02:32.280
+<v Mark Rosewater>to do that. OK</v>
+
+00:02:33.760 --> 00:03:03.790
+<v Mark Rosewater>next imperial imperial hell kite 5 red and a red for a 66 dragon. The demons aren't 66, the dragon 66 it's flying and there's a morph cost of 6 red and red, so an 8 morph cost. But when you unwrap it, when you morph it, turn it face up, you get a tutor for a dragon. So Imperial hell kite went really well and they dragon deck because what you can do is you could play it as a dragon if you're able to, but if not, you can play it as a morph,</v>
+
+00:03:03.860 --> 00:03:16.120
+<v Mark Rosewater>which are. And when you finally get a turn into a dragon, it gets a buddy to come with it. It gets another dragon. And I remember, I remember I had a dragon deck, one deck that used this card just because the ability to get Dragons can be useful.</v>
+
+00:03:17.190 --> 00:03:32.430
+<v Mark Rosewater>OK, next, Infernal Caretaker. So infernal caretaker is a three black. It's a four mana for A22 cleric for you can morph it for 3B. And if you do, you return all zombie cards and graveyard to their owner's hands.</v>
+
+00:03:33.180 --> 00:03:34.080
+<v Mark Rosewater>So</v>
+
+00:03:35.240 --> 00:04:05.150
+<v Mark Rosewater>basically this card is, like I said, the role of clerics in the set. We're all about doing nasty things that they say the two two cleric. He's nothing special. You know, even when you on morph him on morphing him doesn't make him any bigger. He's still too too. But getting back all your zombies is pretty good. Now note this doesn't get back just your zombies. It get back all zombies. So now, if you're playing a deck full of zombies, unless you have a mirror match or something, odds are it's better for you to get back to your zombies in your opponent. But it did give back your</v>
+
+00:04:05.240 --> 00:04:06.310
+<v Mark Rosewater>component zombies.</v>
+
+00:04:07.980 --> 00:04:22.710
+<v Mark Rosewater>OK, next Keeper of the 9 Gales. So it's a blue creature 2 and a blue three mana for 1/2 bird Wizards. So flying. Tap 2 untapped birds to boomerang to return a permanent to its owner's hand.</v>
+
+00:04:23.380 --> 00:04:53.370
+<v Mark Rosewater>Boomerang sugar from legends. That's sometimes one of the things we tend to do sometimes in R&amp;D is when we're making cars, sometimes we'll shorthand and a real common shorthand is you just write the name of the spell that's most famous for doing that thing. So bounce the permanent. First of all, they did that was boomerang back in legends. So a lot of times, like in my notes, I'll just say boomerang. But for those of you that might not have played legends since it came out in 94, it was return target permanent to its owners hand. OK, does this card is this familiar? This card is us riffing off of,</v>
+
+00:04:53.520 --> 00:05:23.460
+<v Mark Rosewater>I mean, this Magic card, and the Magic card was called Tradewind Rider from Tempest. So Tradewind Rider allowed you to tap it in two creatures to return anything to their hand. This requires you to tap two birds. So the idea is creating writer was really, really strong. So we were making a slightly weaker trade writer, but the idea is in a bird deck, it's Tradewind Rider, although you gotta play a bird deck. So that's the limitation. The bird decks were never particularly strong. OK, next Kilnmouth Dragon 5</v>
+
+00:05:23.530 --> 00:05:53.810
+<v Mark Rosewater>R so 7 mana for 5/5 dragon amplify 3. Which means when you play this dragon, for every dragon you reveal that's in your hand, you get 3 + 1 + 1 counters on it, Then tap to deal damage to target creature player equal to the number of counters on it. So essentially if you have just one drag in your hand when you play, dragon, it comes out as an 88 creature and can tap every turn to bolt something do three damage to a creature or player. Now, if you haven't</v>
+
+00:05:53.890 --> 00:06:18.390
+<v Mark Rosewater>two Dragons in your hand, it is a 11/11 that taps to do 6 damage. So anyway, this is one of those cards that like in the right deck and can end up being very powerful. But it is like like it's just a 55 dragon. So seven men for 5/5 dragon, nothing special. So you really, really want to have a drag in your hand when you play this. You really need to use the amplify because the amplifies what turns this into something really scary.</v>
+
+00:06:20.250 --> 00:06:29.690
+<v Mark Rosewater>Next, crossin cloud scraper 7 green green green such 10 man the three, which is green for a 1313 beef mutant.</v>
+
+00:06:30.640 --> 00:06:49.000
+<v Mark Rosewater>It has an upkeep cost of you have to pay green green during upkeep, something we used to do a lot that started an alpha and we did for quite a while and we sort of moved away from its upkeep costs. So this creature says each turn if you don't pay green green, you have to sack it. And there's a morph cost of seven green green.</v>
+
+00:06:49.740 --> 00:06:56.130
+<v Mark Rosewater>OK, so this car has a couple stories behind it. So the biggest is when Alpha first came out, Richard had made</v>
+
+00:06:58.380 --> 00:07:15.790
+<v Mark Rosewater>there's Lord of the Pit and there was force of nature and force of nature was an 88 and lower the pit was a 77. And so those were the biggest creatures in magic and then in antiquities they made a 99. What's it called? There was a</v>
+
+00:07:16.720 --> 00:07:22.950
+<v Mark Rosewater>colossus, Colossus of Sardia. It was a 99. And then along comes</v>
+
+00:07:24.310 --> 00:07:25.390
+<v Mark Rosewater>Was it Ice Age?</v>
+
+00:07:26.130 --> 00:07:27.630
+<v Mark Rosewater>I think Ice Age</v>
+
+00:07:28.660 --> 00:07:30.510
+<v Mark Rosewater>had a 10/10</v>
+
+00:07:31.920 --> 00:07:35.350
+<v Mark Rosewater>owner. I think there's a 10/10 and then</v>
+
+00:07:36.510 --> 00:07:38.490
+<v Mark Rosewater>ohh, maybe for 10/10 was in</v>
+
+00:07:39.470 --> 00:08:10.880
+<v Mark Rosewater>what's that was the 10:10 10/10 was in Legends are dark and then Ice Age had an 1111 we had never seen before 1111. Then when I, the first team that I, I mean, I worked on alliances, but the, the first team that I was sort of there for the whole time was Mirage. And during The Mirage, I really wanted to continue this game of 1 upmanship. So I wanted to make a 12/12. And so Bill Rose, who was the lead designer and developer of that set, said to me, well, make an interesting 1212 and then we'll talk</v>
+
+00:08:10.990 --> 00:08:17.440
+<v Mark Rosewater>until I came back with a one man at 1212 Trampler that required you to</v>
+
+00:08:18.440 --> 00:08:41.210
+<v Mark Rosewater>sacrifice up to 12 power worth of creatures. And it's called flexion dreadnought. They liked it went in. But anyway, so that was marriage. That was a while ago. So The Mirage, then Tempest block, then urged the saga block, then Mercadian masks block, then invasion block, then odyssey blocks when on flock, right. It's been a long time. So I, I went to</v>
+
+00:08:43.170 --> 00:09:12.980
+<v Mark Rosewater>I don't know wherever in driver said, you know, we really haven't went up to ourselves in a while. We you know, we decided that we wanted to slow down the pace, but I'm like occasionally we should be able to do it. And I go, I think it's time to make it 1313, you know, and I said, you know, what better place to do it? Morph and most of the design team is all on board on this. So we we we made this 1313 monstrosity. So why does have an upkeep of green green? And the answer is reanimation, because the 1313 creature, the biggest creature we've ever made so far,</v>
+
+00:09:13.150 --> 00:09:34.010
+<v Mark Rosewater>really something you might want to reanimate. And the problem with animation is, you know, this thing's expensive. But if you use reanimation, it's not so expensive. So we made sure that if you stole it, you actually had at least be playing green. And we figured if playing green, you can handle the the green green upkeep. If you're not OK, sorry. Sorry black player,</v>
+
+00:09:35.640 --> 00:09:40.350
+<v Mark Rosewater>you know you're necromantic. Black player, you cannot take my creature if you cannot pay for its upkeep.</v>
+
+00:09:41.600 --> 00:09:48.440
+<v Mark Rosewater>OK next lava born music, another one of the new cycle. So it was 3 in a red for 3/3 spirit.</v>
+
+00:09:49.110 --> 00:10:18.980
+<v Mark Rosewater>I bring the upkeep of the opponent. It did three damage to them if they had two or less cards. OK, so this muse so there are a lot of cars in on flat. We definitely were not to cards of old. So this was a notch another old card. Can you name the card this was the rack. So the rack there are two cards in antiquities, the rack and black vice. The rack did damage to you did one damage for each card under three you had. So either it would do one damage to get 2 cards,</v>
+
+00:10:19.060 --> 00:10:48.090
+<v Mark Rosewater>two damage if you had one card, or three damage you had no cards, and Black Vice would do one damage for every card you had over 4. So if you had five, it was 1/6 of his 27, it was 3. And anyway, those cards that in blackface and being a little more powerful, but both cars ended up being pretty good. A lot of discard decks used the rack. Anyway, we decided while looking for amuses to do things, we thought that it might be a fine ability to stick in red. So we made a a red rack</v>
+
+00:10:50.450 --> 00:10:59.810
+<v Mark Rosewater>and love one muse. Was was that card okay? Lowland Tracker 4 W for a 22 soldier with first strike and provoke.</v>
+
+00:11:00.450 --> 00:11:21.610
+<v Mark Rosewater>So the idea behind this card was 2 two first strike provoke is OK, it kills little things, but one of the white things is white has auras. You know, if you can somehow make this a little bit bigger, casts a little bit bigger, you can go to town because first strike provoke on a big creature is really powerful. Like I said previously, it's an abyss,</v>
+
+00:11:25.070 --> 00:11:27.200
+<v Mark Rosewater>the best being a legends car that kills a creature every</v>
+
+00:11:29.220 --> 00:11:59.560
+<v Mark Rosewater>OK, next master of the veil. So 2 blue blue for 2/3 Wizards. It has morphed to you put target morph creature face down. So this team shows up in blue a little bit. The blue was a color that tended to manipulate morphs and really blue if you wanted to get a morph back face down, blue was the color to do it. And there's a couple cars we'll talk about today and next podcast where blue was able to turn things based on this is one of those cards. So the idea is I play a more deck.</v>
+
+00:11:59.650 --> 00:12:21.370
+<v Mark Rosewater>They have a lot of morph reveals. Well, this card allows me to reuse a morph reveal because what I can do is I can take something I've already turned face up, turn it face down, and now I can use it again. And there are a bunch of more features where the reveal is really the cost of the card that when the car comes face up, it says it's, it's, you know, a tiny creature, sometimes smaller than Tutu. But really the advantage was the spell you got out of it. And this allows you to reuse those</v>
+
+00:12:25.650 --> 00:12:34.390
+<v Mark Rosewater>if you have enough mana, this even allows you to essentially turn this picture into that creature by, you know, you turn it face up and face down and you get turn that thing face up.</v>
+
+00:12:35.700 --> 00:12:38.250
+<v Mark Rosewater>There are a lot of fun shenanigans you got with Master of the Veil.</v>
+
+00:12:39.100 --> 00:12:46.800
+<v Mark Rosewater>OK, miss Form C Swift 31 illusion flying and for one mana it can turn into any creature type until end of turn.</v>
+
+00:12:47.810 --> 00:13:17.120
+<v Mark Rosewater>Rules wise, I believe the way this works is it doesn't overwrite the creature type. It merely becomes that in addition to so this allows you to do fun tricks where if there's multiple things in play that care, I believe that you can turn this like let's say you care about having merfolk and you care about having elves. Ingo, I'm a merfolk, I'm also an elf and then you count both as merfolk and his elves. And there's cards. I mean there's combinations where it matters, individual cards where it can matter. So I believe this card was</v>
+
+00:13:17.720 --> 00:13:28.520
+<v Mark Rosewater>or very similar to it when I first looked through Onslaught, when Bill had asked me was it, and I was trying to figure out of things we could play up a little more.</v>
+
+00:13:30.240 --> 00:14:00.050
+<v Mark Rosewater>I think this is the card I saw that I I said, Ohh, this card seems doing some fun things with tribal. You know, I think this set probably could, could up the notch of its tribal Ness. And this was the actual card and this was the mechanic. The misformed mechanic is what really made me feel like, Oh, I mean, I'd I'd wanted to do tribal something I'd wanted, but I when I saw that Mike was messing around with tribal, I was like, because the volume was like at 1 and I'm like, well, let's crank that up to like 8 or 9. But anyway, that this card was one of the cards really inspired me</v>
+
+00:14:00.160 --> 00:14:05.850
+<v Mark Rosewater>to help push the idea of doing of making travel much more of a louder thing in the set.</v>
+
+00:14:07.000 --> 00:14:17.680
+<v Mark Rosewater>Next Mistform Ultimus 3 in the blue for A33 Illusion Legend. It has every creature type and it it can attack as if it were not a wall.</v>
+
+00:14:18.550 --> 00:14:20.670
+<v Mark Rosewater>OK, so let me explain real quickly. At the time,</v>
+
+00:14:22.110 --> 00:14:52.190
+<v Mark Rosewater>there were two creature types that had rules baggage, which meant that having the creature type on your creature online actually gave you rules affected how you functioned. So one was legend. Legend at the time was not a super tight but a creature type. So if you had legend, it's like having legendary now, which meant that you only could have one of these and play at a time. There was a point actually early on where you're only allowed to have one legend of each legend in your deck, but that got got changed. Now remember with the release of</v>
+
+00:14:53.700 --> 00:15:16.670
+<v Mark Rosewater>no national champs Come go, champs come out, we'll change our legend rules work for the first time, then we change them again. So mistform Ultimus obviously was a very popular card. In fact, it inspired an entire mechanic. So in Lorwyn there were creatures called changelings and would changelings were we're basically in this form Altimus and that the changing meant you had every creature type.</v>
+
+00:15:18.400 --> 00:15:19.870
+<v Mark Rosewater>And so, um,</v>
+
+00:15:21.630 --> 00:15:51.720
+<v Mark Rosewater>oh, did I explain to jump? Ohh, I didn't finish explaining, sorry. There were two. I said there were two creature types that had rules baggage. I didn't finish that legend where you're legendary. The other one was wall up until sometime after this set walls meant that you automatically could not attack a defender built in. And eventually what we decided was we disconnected wall from having the rules baggage, created the defender keyword and then put everything with</v>
+
+00:15:51.790 --> 00:15:57.490
+<v Mark Rosewater>all had defender. So there was a one for one. If you had a wall, you had defend her. But then we put Defender on things that weren't walls.</v>
+
+00:15:59.270 --> 00:16:07.660
+<v Mark Rosewater>This allowed us creatively. One of the big issues we've had with walls is creatively, walls are not. They don't make a lot of sense as a a sentient creature.</v>
+
+00:16:09.940 --> 00:16:39.870
+<v Mark Rosewater>I mean, they're not really alive. And so anyway, I mean there are living walls as living walking example. But anyway, for awhile the creative team tried to kill walls. And so one of the ways to do that was to make defenders to defend on things other than walls. Players love walls too much Walls came back. But the reason this hasn't line that says you can attack is if it were not a wall was originally the original idea. I made this car and every creature type, and then we realized it because there's a wallet couldn't attack.</v>
+
+00:16:40.120 --> 00:16:52.870
+<v Mark Rosewater>And so Randy had made the suggestion, well, what of every creature type? Bought a wall? And I said no, that's lame. I could just make it a wall and say it contact anyway. And so that's what we did. It's funny, now</v>
+
+00:16:54.220 --> 00:17:08.940
+<v Mark Rosewater>no longer has that like in Oracle, it doesn't have that can attack without a wall because walls no longer mean you have to be able to attack. So for a little bit of trivia, this is the one wall I believe in magic that does not have defender.</v>
+
+00:17:09.650 --> 00:17:11.060
+<v Mark Rosewater>I think that is true.</v>
+
+00:17:12.360 --> 00:17:21.090
+<v Mark Rosewater>Anyway it is a wall and it does not have a defender. Another interesting thing about this is in Oracle, this is not technically have changeling.</v>
+
+00:17:25.270 --> 00:17:41.840
+<v Mark Rosewater>I mean it really does. I'm I'm I'm not sure. I guess they decided that. I don't know. I don't think it has changing technically, but for all kinds of purposes it does. I mean what it does is what changeling is, but I don't think we decided to give it a chance. I might be wrong. Someone could run Oracle and it has changed.</v>
+
+00:17:42.580 --> 00:17:57.860
+<v Mark Rosewater>OK next noxious ghoul. So noxious ghoul was a five man with three black black 33 zombie. Whenever it or any other zombie enters the battlefield all non zombies get -1 -. 1 till end of turn. So one of the flavors, I mean,</v>
+
+00:17:58.640 --> 00:18:28.720
+<v Mark Rosewater>different zombies will do different things nowadays zombies a little more graveyard centric, but I think during Onslaught, we really were playing up the the disease part of of zombies. The idea is zombies are these rotting, you know, rotting corpses that carry disease. And so whenever a zombie shows up, ohh, they're spreading disease and zombies can't catch disease. What do they care? But other creatures can. And so not just schools playing to the idea that it's kind of spreading the all zombies are spreading disease and that that makes some</v>
+
+00:18:28.790 --> 00:18:29.460
+<v Mark Rosewater>it's dangerous.</v>
+
+00:18:30.470 --> 00:18:38.440
+<v Mark Rosewater>Um, next patron of the whale. It's green for A11 elf with morph of two and a green 2 giant growth.</v>
+
+00:18:39.400 --> 00:18:41.810
+<v Mark Rosewater>So this is a good example of a creature where</v>
+
+00:18:43.700 --> 00:19:12.410
+<v Mark Rosewater>you can play on turn 1 if you if you need it. And there's some decks where you're just trying to get elves in play. So sometimes you actually play this one out, but that that's bent on having other things. But the real fun of this guy is that he can turn into a giant growth. Although he's cool. It's it's interesting that when he uses a giant growth, he actually shrinks like not only like he's a Tutu creature. One of the neat things about Morphic is sometimes you want him to be a 22 preacher and you don't care about his ability,</v>
+
+00:19:14.490 --> 00:19:37.270
+<v Mark Rosewater>and sometimes you want the ability. You also can do this fun thing, by the way, where you attack with him. If there, if you're trying to do some extra damage or you're trying to kill something, you attack with a 2 two and then it has the ability to turn itself into a 4/4, so it shrinks. So one of us 2 + 3. Now it could also affect other things. But anyway, it's definitely a very versatile card.</v>
+
+00:19:38.670 --> 00:19:57.420
+<v Mark Rosewater>OK, next, phage the untouchable 3 black black black black that's seven man A4, which is black for four 4 million legend. When it comes into play or as we say today enters the battlefield, you will lose. You will lose the game if it was not cast from your hand.</v>
+
+00:19:58.150 --> 00:20:27.760
+<v Mark Rosewater>Now it is 2 buildings is beyond beyond that. It has essentially Death touch written out, but Death Touch didn't yet exist as a keyword. And the most interesting 1 when it deals combat damage to a player, that player loses the game. OK so this is this is one of my babies. So I've been toying around with a Super basilisk. In fact, I think I made a card called Super Basilisk, and when Super Basilisk did was it killed anything it touched, whether it was a creature or a player.</v>
+
+00:20:28.440 --> 00:20:35.470
+<v Mark Rosewater>And I was trying to figure out where to use this and then I read about fate. So Phage was originally Jessica, which was</v>
+
+00:20:36.930 --> 00:21:06.630
+<v Mark Rosewater>um, Kamal sifter Kamal's the main character of both the odyssey and the onslaught story. By the way, we we joke a lot about Jessica that we thought we awesome and the cons of Turkey storyline. If nurses like pulls off a mask and you know, it's called Jess guy because she's Jessica. But anyway, that is not Canon, so don't. Anyway, so Phage was Kamal sifter and got changed by the couple. Patrioti thing changed dark magic of the ball into Phage</v>
+
+00:21:06.820 --> 00:21:11.150
+<v Mark Rosewater>and now her very touch kills She's Fate the untouchable.</v>
+
+00:21:11.920 --> 00:21:18.350
+<v Mark Rosewater>So I was thinking that I should have trouble dating. You know, on the dating site I'm Phage the untouchable.</v>
+
+00:21:20.750 --> 00:21:25.190
+<v Mark Rosewater>No, she hasn't minion. We don't support minion much anymore. Minions are,</v>
+
+00:21:26.700 --> 00:21:56.690
+<v Mark Rosewater>well, we haven't gotten rid of the creature type, but we no longer use it. I'm not sure there's some people that didn't like minions. I like minions. I would bring minion back, but we minion is supported in that there are still millions that exist in the game, but we currently don't make new minions. Why do you lose a game of enters the environment hand? We were very worried about this being reanimated and doing shenanigans because there are a lot of shenanigans you can do with it. It's really, really powerful. Obviously I hit you in. Your dad is super powerful. Ohh. Anyway, so I had super basilisk. I'm just jumping around.</v>
+
+00:21:57.010 --> 00:22:05.850
+<v Mark Rosewater>See one thing about this podcast is you really, really get how my head works because this is how I think. This is really how my brain function. That is bumping around why I forgot something and go back to it.</v>
+
+00:22:07.290 --> 00:22:13.860
+<v Mark Rosewater>Anyway I had the car super baskets I think it was really cool. I read about Phage. She was like Super Basalis. So I said I got it.</v>
+
+00:22:15.640 --> 00:22:24.210
+<v Mark Rosewater>And so I put this on a card. Originally I did not have the rider, and in playtesting they're just shenanigans that came up. And so he said, OK, well, what if,</v>
+
+00:22:24.850 --> 00:22:28.520
+<v Mark Rosewater>you know, we were we trying to come up with different like cutesy answers. And finally, we're like,</v>
+
+00:22:29.250 --> 00:22:45.930
+<v Mark Rosewater>yeah, whatever find you can't play, you must play from your hand, you lose. Now the fact that you, if you play her from other places, you lose has been used by some clever players to do weird things. And also by the way, I was once playing a game of online, it's called</v>
+
+00:22:48.340 --> 00:22:48.990
+<v Mark Rosewater>Momar Veg</v>
+
+00:22:50.280 --> 00:23:01.470
+<v Mark Rosewater>and I was playing actually, sorry, I wasn't playing online. I was playing a live version of it, a gunslinger spell slinging at world and playing in somebody playing a live version of Momir Veg</v>
+
+00:23:02.240 --> 00:23:31.890
+<v Mark Rosewater>Somebody has a live version. I played it. I played multiple times with them I believe. Anyway I was turn 8 and I had him dead to rights. Dead to rights. I was going in the game there's no way you could at me. And for fun I decided to see what creature I would get and I got Phage and lost the game. Which really makes me wonder why Sage was there since Phage does nothing but say hey you want me dumb and roll your eight. I didn't realize stage was even an option and I did. So I really like Page a lot. I think Page is pretty cool.</v>
+
+00:23:32.210 --> 00:23:45.630
+<v Mark Rosewater>Chroma invaded with the two most popular cards in the set. Interestingly they were the 2 legends. So we did something right. They would fight and make Corona the false God. But that's that's the next set. I have some words about Corona, the false God and we got there in</v>
+
+00:23:46.300 --> 00:24:16.340
+<v Mark Rosewater>what's the third set called in Scourge. OK, next slated sliver. So painted plated sliver was a one man for white 1 white 11 sliver. All slivers get plus plus one. Now remember the red version of this was 2R22. All slivers get plus 1 + O where this is the one one for W. So this one is a little cheaper because getting toughness is not quite as strong as getting power. But this is the other side. I said there was two sides</v>
+
+00:24:17.120 --> 00:24:30.850
+<v Mark Rosewater>next Primal Whisperer. I'm not quite sure what that means. I must whisper primarily anyway. 4 green for A22L soldier and it gets close. 2 + 2 for each other. Face down card in play</v>
+
+00:24:33.520 --> 00:24:35.760
+<v Mark Rosewater>and in has a Morphos of three in the green.</v>
+
+00:24:36.930 --> 00:24:45.270
+<v Mark Rosewater>Umm. So I think blue and green were the 2 cards and well, blue-green and red all had a little bit of shenanigans with</v>
+
+00:24:46.570 --> 00:25:17.030
+<v Mark Rosewater>with certain interacting with morphs. Morph. Here's an example of something that cares about face down things that says ohh, well I want to play this in a deck of all more for mostly morph because you know this guy can be very valuable while other things are faced down. Also notice once again he's five men into play face up, but he's only four men into morph. It's also interesting when you have multiples in play, whether you want to keep some morphed or put some up there. Interesting math. I've actually played a deck with multiple of these and it was very interesting.</v>
+
+00:25:18.060 --> 00:25:20.230
+<v Mark Rosewater>Next Riptide director.</v>
+
+00:25:22.220 --> 00:25:51.170
+<v Mark Rosewater>So remember the RIP the Riptide project was the people who brought back I guess they had found so when Wrath Wrath was its own separate plane and then the invasion of Dominaria. In invasion they overlaid the plan of Wrath. So they they made Wrath combine with Dominaria when that happens. Some of the slivers. Slivers aren't from Wrath but were brought to Wrath by Vollrath who was fascinated by them and wanted to study them and he made them</v>
+
+00:25:51.260 --> 00:25:56.300
+<v Mark Rosewater>Alex liver at something to study them but it wasn't a real sliver. That's why it doesn't grant abilities anyway,</v>
+
+00:25:57.530 --> 00:26:27.470
+<v Mark Rosewater>so the Riptide project we're trying to clone the slivers. It went horribly bad. But anyway, here's the director 2 blue blue for 2/3 Wizards for 2 blue blue and tap draw a card for each wizard you control. So it's very, very interesting by the way, that the templating we now use, which only counts your stuff shows up in onslaught only when developmentally we need it for control purposes, which is Oh well, this drew across for every wizard, even your opponent control. They'd be too good. Oh, we better make it new control. So anyway, it's</v>
+
+00:26:27.540 --> 00:26:37.500
+<v Mark Rosewater>only that the earliest use of you control is not a means to make it easier for players or make them play it more intuitively. It's for power level reasons. Very interesting.</v>
+
+00:26:39.400 --> 00:27:09.330
+<v Mark Rosewater>Anyway, in the story I think the Riptide director was not particularly smart, but in the game he draws lots of cards, so okay, Riptide Mangler so 1 you for 03 beast for one and a blue you change power of target creature that you change. You change the power of Riptide Mangler to target creatures power forever. Well, until the game ends. So the idea is let's say it comes out as 03. Let's say when it first comes out, there's a 2</v>
+
+00:27:09.400 --> 00:27:25.700
+<v Mark Rosewater>do while you spend one in blue. And now instead of being 03, it's a 23, but it's perfectly a 2 three. OK, let's say the following turn there's a 32IN play. Well, now you can spend 1 you. Now it's a 3 three. And so this thing keeps getting more and more powerful. The top just never goes out, but it keeps getting more powerful.</v>
+
+00:27:27.170 --> 00:27:31.420
+<v Mark Rosewater>There's some memory issues because it's permanent, but it was it was a pretty fun card and it definitely</v>
+
+00:27:32.720 --> 00:27:56.360
+<v Mark Rosewater>it was neat and that it wanted you to care about power. It's kind of funny if you ever mess around with Evolve, it sits in a very similar space as Evolved and that it kind of wants you to keep ramping up and getting bigger creatures and as they get bigger, it gets bigger. So I don't know if Ethan was ever even enters my I. My sense is Ethan got involved in a very different way than from this.</v>
+
+00:27:57.670 --> 00:27:58.240
+<v Mark Rosewater>But</v>
+
+00:28:00.730 --> 00:28:01.520
+<v Mark Rosewater>hold on a second. I'm</v>
+
+00:28:03.270 --> 00:28:33.360
+<v Mark Rosewater>OK next rock Shard elemental 5 red red for 4/3 elemental with double strike and morph 1 red red. So this was a pretty scary creature. This was one of the reasons I mean I think this guy is rare, but how sometimes when there's more creature in on flat like crazy things going to happen because this thing so it's a fourth wheel elemental. So if I attacked my morphine, you go, OK, I won't block. All of a sudden I spend 3 mana</v>
+
+00:28:33.440 --> 00:28:45.080
+<v Mark Rosewater>and I'm like, take 8, bam, our interview block. It's still, it's still a double striker. You know, it's still gonna do four first strike damage. And then if that's not enough, for more.</v>
+
+00:28:46.280 --> 00:28:47.790
+<v Mark Rosewater>But anyway, that's a pretty powerful card.</v>
+
+00:28:49.510 --> 00:29:10.720
+<v Mark Rosewater>OK, next with the card I promised I would talk about when I got to, and I got to it, so it's time to talk seeing cyan of darkness. So this is gonna be my final card of the day. The cyan of darkness. So sign of darkness is A5 black, black, black 66 avatar. Now, once again, all the six users aren't demons. This seems like it would be a demon sign of darkness.</v>
+
+00:29:12.210 --> 00:29:42.240
+<v Mark Rosewater>It's just turn. No, we've havoc Dean and so we had demons. I don't know. This seems like this would be a demon. So this was the card, by the way, that if you got the clerics and you got them all together, they summoned this. It was a 66 avatar with trample and combat damage. When it hits you, you got to reanimate a creature from the creature from the player who you damage. So if I hit my opponent, I then going to reanimate a creature card out of their graveyard every time I hit them. So this guy is pretty good. Oh wait, but there's even more. He has cycling</v>
+
+00:29:42.330 --> 00:30:10.310
+<v Mark Rosewater>three now. If you remember when you used the clerics, they went and got him wherever he was, including the graveyard. So the cool thing about him is early on when you got him, it was 3 managed to draw a card because sending him to the graveyard didn't matter because they could, you know, the clerics could go get him if your deck was doing that. But anyway, and he is a saucy, saucy, you know, you might want to sacrifice some clerks to go get him because he reanimates every turn, then you hit and he's got trampled. So</v>
+
+00:30:11.140 --> 00:30:12.230
+<v Mark Rosewater>I'm not. By the way,</v>
+
+00:30:13.460 --> 00:30:32.910
+<v Mark Rosewater>trample is primary in green, it is secondary in red, it is tertiary in black, white and blue. Which means that on large creatures, black, white and blue are allowed to have trample. White has trampled a lot less than others, but it still does get trample.</v>
+
+00:30:34.930 --> 00:31:04.800
+<v Mark Rosewater>Black and blue tend to have larger creatures, so they more often will have trample, but it's something that you're allowed to do. If you're a big black, blue, or white creature, you are allowed to have trample. It's allowable in our color pie. So it tramples one of those abilities every color can have. Just kind of like flying shows up in all the colors. Although green doesn't do it much. Every once in a while green will do it. OK, so I've gotten 2 S but I have a bunch more to do and look at the pages. So I have one more podcast I can tell of card. So</v>
+
+00:31:04.940 --> 00:31:08.620
+<v Mark Rosewater>hopefully you guys enjoyed listening all about it. And</v>
+
+00:31:09.950 --> 00:31:28.260
+<v Mark Rosewater>there's a little looks like it's gonna rain today. I thought maybe we'd have extra time, but it turned out not to rain. So my traffic was you got a normal average link podcast. But I've now parked my car. So I know that means it means it's time to end my drive to work and it's time for me to be making Magic. I'll talk to you guys next time.</v>

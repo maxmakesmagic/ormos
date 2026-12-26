@@ -1,0 +1,277 @@
+WEBVTT
+
+00:00:00.820 --> 00:00:30.260
+<v Mark Rosewater>I'm not pulling any driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so in in a previous podcast, I started talking about equipment. So I was going to do a second podcast on equipment. So I talked about how equipment got made and I mostly just talked about equipments up through mirrored and set that premiered them. So now I'm going to go a little faster pace. I'm not going to talk about all the ones in mirror, not talk about all the ones moving forward. I'm just going to talk about sort of certain ones</v>
+
+00:00:30.400 --> 00:00:36.880
+<v Mark Rosewater>for some stories and then talk about some evolution of equipment and we'll see how far we get. We we'll we'll get till I get to work.</v>
+
+00:00:38.120 --> 00:00:43.250
+<v Mark Rosewater>OK, so first up, we're in. So introducing mirrored in</v>
+
+00:00:44.720 --> 00:01:15.340
+<v Mark Rosewater>and then the next set after Merlin was Dark Steel. OK, so dark steel. So there there are three cars in dark steel that introduced a new concept. So those cards are a Heartseeker, Lean Ebola and Surestrike Trident. So they introduced something called unattached. So for example, Heartseeker costs four mana, equipped creature gets plus 2 + 1 and has tap unattached. Heartseeker destroy target creature equip 5 Leonin Bola was equipped, creature has tap unattached. Leonin Bola tapped out</v>
+
+00:01:15.410 --> 00:01:45.290
+<v Mark Rosewater>future equip 1 cost 1 cast and Sheridan tried and cost 200 casts. Equip creature has first strike and tap unattached. Church that Trident This creature deals damage equal to its power to target player equipped 4 OK so the idea of unattached is well here's something that we can do with equipment that we cannot do with auras, which is we can give it to somebody and that person can throw it and now they don't have it anymore and it can do something. So the idea of</v>
+
+00:01:45.520 --> 00:02:15.830
+<v Mark Rosewater>dark still introduce this, the idea of unattached as memes that represent using it. And now you don't have it. I'll start with A Bola as the simplest one. Like, okay, Ebola is a sort of a a chain with two balls on the end that you throw and like it goes around people's feet to trip them basically is the idea. So OK, so for one mana and equip one, I can put it on a creature and then I can for free unattached. It just tapped unattach it. I tap the creature, the creature has been attacked, but I can use the creature to use its ability to tap something. Now the Bola</v>
+
+00:02:15.910 --> 00:02:46.630
+<v Mark Rosewater>has equipped one. So the idea there is I could equip to a bunch of different creatures. So if I have a bunch of creatures, let's say for example, I have a creature that wants to get through, but I have a lot of small creatures, I can equip it to all the small creatures to block, you know, to tap all your creatures so my big creature can get through. And this example of using a low equip cost on an unattached Heartseeker, ensure Surestrike Trident are the opposite where they have high equipped cost. So Heartseeker, for example, you can destroy a creature, but it's equipped 5, right? It's four to cast and five</v>
+
+00:02:46.710 --> 00:03:16.640
+<v Mark Rosewater>equipped. So usually, unless it's really late game, you're not doing it all at once. But it is something in which you can sort of equipped the creature and when you need it, you can use it. But because it's equipped 5, it's not very easy. Like you can't use it on multiple creatures very easily. And that's one of the things, by the way, as we started working with equipment, one of the big things we realized is one of the knobs that's really important is the equipped thing. Like one of things we realize is some equipment we want to make easy to move, and some equipment we want to make</v>
+
+00:03:16.740 --> 00:03:29.450
+<v Mark Rosewater>or to move. Usually the easy equipment to move are things that are smaller in nature and it's kind of fun to move them around when you need them. Like I could attack with the creature and then has that build, but then I can move to a blocking creature, for example.</v>
+
+00:03:30.930 --> 00:03:59.520
+<v Mark Rosewater>But there are also some fun things that we wanna do is we wanna put high equipment costs. So like, look, you sort of commit to something, then you kind of really want to keep it on one creature. You don't want to move it around. And what we found is the equipped cost as as a knob was a really interesting knob for balancing reasons. The fact that this card has a man across the casket and equipped cost to equip it. Really there's when I say knobs in play design, what what knobs means is something that play design can change usually their numbers, but not always</v>
+
+00:04:00.190 --> 00:04:30.300
+<v Mark Rosewater>something they can change so that it allows them to fine tune a card. The most obvious knob is mana cost. For example on a spell. Equipment is nice because it doesn't equip cost, so it is a second knob. There are other knobs also, you know about sort of unspell that be instances of sorcerers and such. But anyway, the nice thing about equipment has there has been a lot of knobs there. One of the problems at least early on was it was always generic. They're always generic costs and that burned us, but</v>
+
+00:04:30.380 --> 00:04:44.180
+<v Mark Rosewater>it it it did give us a lot of tools and as we as we'll get into we eventually get to color. But anyway, that is Heartseeker Leonin Bola and share strike Trident. Next I want to mention Shield of Kaldra. Last time talked about,</v>
+
+00:04:45.600 --> 00:05:01.390
+<v Mark Rosewater>I talked about sort of caldera. So Shield of Kaldra is interesting. It does something we don't do very often. So it costs four mana. It says equipment named Sword of Kaldra, Shield of Kaldra and Helm of Kaldra, indestructible, equipped creatures indestructible. I should mention by the way that</v>
+
+00:05:04.100 --> 00:05:19.270
+<v Mark Rosewater>I don't know, I, I don't think in Mirrodin we had any cards that use a keyword that was just from that set set keyword. We use definitely Evergreen keywords, but indestructible at the time. It would later go on to be</v>
+
+00:05:20.370 --> 00:05:50.440
+<v Mark Rosewater>Evergreen, but at the time indestructible is something that was unique to Darksteel. It introduced indestructible. So the fact that it was doing this was it was equipment sort of making use of the mechanic of the set, I think for the first time in other thing anyway, she called her does is it? It says sort of called her shield, her helmet Caldera. Well, sort of Calder was in Mirrodin. This is shield Caldera. Helma Calder you hadn't seen before. There's no card called Helm of Kaldra. And I don't know, I think this might be the first time we named a card</v>
+
+00:05:50.540 --> 00:06:20.530
+<v Mark Rosewater>that the car didn't exist yet. We did it in kinds of took care block. We did it with the Eldrazi, sort of least we hinted that Eldrazi stuff coming. We've done it from time to time, like back in Tempest. We we had a mechanic that was coming in the next set, the spikes that we had one spike to share to show you that. So we we've done little things where we not of what's coming, but I think this is the first time we literally named a card that didn't exist. Now, the idea was, you know, there was a pattern blocks to three sets at the time.</v>
+
+00:06:20.940 --> 00:06:50.670
+<v Mark Rosewater>The first set of this card, the second set of that card, I mean, we were announcing pretty loudly that the search, the third set would have helm of Kaldra. But it's kind of fun, you know, that it was it's something we've done more of and and I I enjoy a lot in the right place where teasing something that doesn't yet exist is a lot of fun. I know in unsanctioned we I made a, a card unsanctioned that teased that teased mutate before mutate was even a known thing. And the cares about when they care about</v>
+
+00:06:50.740 --> 00:07:20.720
+<v Mark Rosewater>things get enchanted or, or I think yet augmented. But I mentioned mutate cause it thematically fit, even though mute wasn't out yet, but it's coming out soon. So it's, it's fun. I I enjoy sort of actually throwing things out. The audience can sort of speculate on what it means. Clearly with Helm of Kaldra, you knew was an equipment and you knew it. And they with the the payoff. I'll get to help of Calder in a second, but we didn't tell you what the payoff was yet. In fact, you didn't even know. The first card just seemed like a standalone. The second card sort of said was three of them and</v>
+
+00:07:20.850 --> 00:07:40.990
+<v Mark Rosewater>gave some, some sense that the relationship between them. The third, the third one would say, hey, they work together. We'll get to that in a second. OK. Next up, Skullclamp also in dark still. So Skullclamp costs one equip creature gets plus 1 -, 1 when a Crip creature is put into a graveyard, draw 2 cards, equip one. OK, so there's a card,</v>
+
+00:07:42.400 --> 00:08:12.890
+<v Mark Rosewater>old bequeathal I believe the name was. So bequeathal was from Exodus. It was an enchantment that said if enchanted creature is put into any graveyard, draw 2 cards. So the idea was all that really said is I'm going to offset the card advantage of this creature, right? So if I put it on this creature and you kill this creature, I get back the cards for the creature. I get the card for the the aura. It was really something we were messing around with. I, I was very intrigued by this card. It ended up not being good</v>
+
+00:08:12.960 --> 00:08:43.730
+<v Mark Rosewater>stuff like the I think the aura had to do something beyond just paying back for it when the creature died. Like we already didn't do anything. I mean I guess it paid you back for the creature dying but but it really wasn't enough. So when we were making this set I decided to make an equipment bequeathal and think okay bequeathal wasn't quite enough. So I was going to make 2 upgrades to it. One was it would be I put plus and plus one on it. And the second thing is that it was an equipment, so I wasn't losing the card for the equipment,</v>
+
+00:08:43.800 --> 00:09:13.700
+<v Mark Rosewater>right? So the fact that you drew 2 cards were like, OK, you know, so it is there was more cart, less card disadvantage or card equity, but you know, you actually were gaining cards and I put plus 1 + 1 on it. That's all I was trying to do. I was just trying to make an equipment bequeathal that really I was intrigued by bequeathal. It didn't quite work out. I was trying another bequeathal. And then as things would happen in development, this back when we design development rather than vision design, plan design, set design,</v>
+
+00:09:13.810 --> 00:09:40.820
+<v Mark Rosewater>because I'm they decided it would be clever instead of plus 1 + 1 to be plus 1 -, 1, you know, and they thought like, oh, they were being clever, you know, like as if plus 1 - 1 would be worse than plus 1 + 1 was the idea. Like I think the idea when they made that change is the thing like, oh, well, you know, hey, it'd be kind of cute. You can combo and maybe kill small things. And like the general thought was plus 1 + 1</v>
+
+00:09:41.590 --> 00:10:11.520
+<v Mark Rosewater>is better than plus 1 -, 1. Well, it turns out building into it the ability to kill the creature. So like you didn't need like when I made the car because it was plus 1 + 1, you still needed a way for the creature to die. You need another car to sacrifice the creature. Like you still needed some way to make it happen. Once they changed to plus 1 -, 1, it the combo always built in. And this card, I mean, for those who don't know, Skullclamp was a very powerful, there still is a very powerful card</v>
+
+00:10:11.650 --> 00:10:29.780
+<v Mark Rosewater>and ended up like causing all sorts of issues. I mean, it's a super powerful card, but it's a good example why sometimes making a change in a vacuum. Like you would think that turning plus 1 + 1 into plus 1 -, 1 is a downgrade, but it just so happens not here.</v>
+
+00:10:30.560 --> 00:11:00.710
+<v Mark Rosewater>OK, next spellbinder. So Spellbinder across three generic mana imprint. When Spellbinder comes into play, you may remove an instant card in your hand from the game. Whenever equipped creature deals combat damage to a player, you may copy the imprinted instant card and play the cop without paying its mana cost. OK, so spellbinder and shield the call draw are the 2 cards in this set that make use of a mechanic. A set mechanic. Now given Imprint first showed up in Mirrodin, it was a block mechanic,</v>
+
+00:11:01.300 --> 00:11:13.980
+<v Mark Rosewater>but for the first time they're non Evergreen mechanics. We're like ohh well one of the things we can do with equipment is make use of the mechanics specifically from the set it's in. And Imprint was mechanic from Mirrodin that allowed you to basically</v>
+
+00:11:15.010 --> 00:11:45.100
+<v Mark Rosewater>exile a card and then the card that exiles it cares about in some way. Imprint at the time only went on to artifacts. And the idea was that you're sort of customizing your equipment, right. So the cool thing here is, Oh well, I can go get an instant or sorcery card and then graph it on to my Spellbinder. And now every time I creature, you know, the equip creature deals, I get a set off that spell. I think the problem we ran into spellbinder is</v>
+
+00:11:46.520 --> 00:11:51.090
+<v Mark Rosewater>I think it got played with like some some some time walk. I don't know, some extra turn card.</v>
+
+00:11:52.490 --> 00:12:14.520
+<v Mark Rosewater>I was there was an instant extra extra term care. I think there was anyway, Spellbinder ended up seeing play and definitely you can. There's some dangerous things you can put into the spellbinder. Ohh, maybe. Oh, I know what it was. There is a red instant that you get an extra turn, but you'll lose the game next turn. And I think they played it with</v>
+
+00:12:15.720 --> 00:12:32.810
+<v Mark Rosewater>the Platinum Angel that kept you from losing. So if you put Spellbinder on your platinum Angel with final fortune number on it, it's like every time the Angel hits you, you get an extra turn and you're not going to lose the game because of of the Angel. I think that was the combo. OK Next up</v>
+
+00:12:33.810 --> 00:13:04.330
+<v Mark Rosewater>the last two things I'm going to talk about from darks Dale sword of fire and ice and sword of light and shadow. So sword of fire and ice caused 3 = + 2 and as protection from red and blue whenever creature just comment damage to a player sort of fire ice deals 2 damage to each creature or player and you made and you draw card equipped 2 and then sort of light and shadow three man equipped 2 has reaction from white and black. Whenever creature deals combat damage to a player, you gain 3 life and you may return up to 1 target creature card from graveyard your hand equipped 2. I swear</v>
+
+00:13:04.440 --> 00:13:14.570
+<v Mark Rosewater>that when we made these two cards, we just thought these were sort of cool and they were kind of made to sort of reflect in the sense that they're just different colors, ones red, blue, ones white, black.</v>
+
+00:13:16.760 --> 00:13:40.060
+<v Mark Rosewater>One thing that's really interesting is I think the public feels whenever something could be a cycle, we intended that and that's what it's meant to be. So as soon as you do, the car came out, like clearly there's a pattern. They cost 3, they grant plus 2 + 2. They get protection from the two colors, and then they give in ability. When you deal combat damage, the creature, you do an ability for each of the two colors, right?</v>
+
+00:13:41.100 --> 00:13:52.690
+<v Mark Rosewater>And so like, OK, so like as soon as we put these cards up, people like, oh, hey, where's the three other swords? And then once we made the three other swords, which we'll get to, it's like, oh, where, where the rest of the sword. So</v>
+
+00:13:54.240 --> 00:14:08.310
+<v Mark Rosewater>it's funny. And we just made one of these cards. I don't know whether people would have wanted more. They might. But making two, once you make 2 dots, ohh, the line is so clear. Anyway, sort of paradise and sort of light shadow, especially software. Nice</v>
+
+00:14:09.700 --> 00:14:20.410
+<v Mark Rosewater>soul out of play and very popular. I guess they all play where they they both stop play. But anyway, they inspired us cycle and then</v>
+
+00:14:21.800 --> 00:14:25.060
+<v Mark Rosewater>1st inspired A5 card cycle, then inspired A10 card cycle. So</v>
+
+00:14:26.500 --> 00:14:28.510
+<v Mark Rosewater>it is definitely one of those cards that I think</v>
+
+00:14:30.080 --> 00:14:44.270
+<v Mark Rosewater>once again, I think the way it worked is I think sort of light and shadow got made first and then we light source the template of it and made sort of fire and ice just because it is. I think white and black and red and blue are the are the two opposites that are kind of the cleanest.</v>
+
+00:14:46.280 --> 00:15:15.700
+<v Mark Rosewater>I I just think like the the other opposites all I'll actually have, you know, clear relationship. We've spent a lot of time on them, but these are the two that just sort of felt in the most natural in what you see in kind of other IP's and stuff, you know, sort in fire makes a lot of sense Laden dark makes a lot of sense. So anyway, we, we made these are popular, we make more. They ended up also being very strong. One of the things we're still in the range for the entire mirroring block. We really, it took us a little while to understand kind of how powerful equipment</v>
+
+00:15:15.770 --> 00:15:21.030
+<v Mark Rosewater>because and so we're still in the realm where equipment is more powerful than it should be.</v>
+
+00:15:21.820 --> 00:15:23.210
+<v Mark Rosewater>OK, let's get on to the next set.</v>
+
+00:15:24.840 --> 00:15:28.310
+<v Mark Rosewater>The next set was the final set in the</v>
+
+00:15:30.270 --> 00:15:59.740
+<v Mark Rosewater>Mirrodin black 5th on OK, so 5th dawn let me talk about cranial plating. This is actually this is actually a cycle plan is made of cycle. So cranial plating 2A creature gets plus 1 + O for each artifact you control black black attached cranial plating to target creature you control equip one. OK, couple things about this. So this was a cycle in fifth on where you could move the equipment with a manifold with a colored mana cost. Now, this is the first time that colored mana cost</v>
+
+00:15:59.820 --> 00:16:07.010
+<v Mark Rosewater>activation costs appeared in equipment. Obviously I talked last time about how</v>
+
+00:16:07.900 --> 00:16:38.230
+<v Mark Rosewater>we had a nightmare last that like clearly sort of said, I'm for black, I care about swamps. But this is the first time that we actually made cards that literally like if you want to maximize cranial plating, you really kind of need to be in a black deck that can activate this. Now, given nightmare last, you need to be in black. But I mean, the first time that there was colored activate colored cost, I will point out they weren't as funny when we made mirrored in. We redid the frames and one of the things they decided for Mirrodin block was that we no longer needed a color coat</v>
+
+00:16:38.320 --> 00:17:06.050
+<v Mark Rosewater>the activation costs and on it. So if you ever for example on cranial platings harder on crime playing cause black with black. But if you look at healers headdress which is white or horned helm which is green or neurok stealth suit which is blue or sparring collar which is red, it's very obvious the color is missing that the the in Mirrodin block the activation costs whenever a man a symbol appeared in the text box, it was not colored. That did not go over well. We quickly changed it</v>
+
+00:17:07.380 --> 00:17:31.360
+<v Mark Rosewater>is one of those things where I thought they're like, ohh, you know, it'd be a lot cheaper. We didn't have to do that. And like, well, people really care. And then the answer was yes, they care. And so we undid it. And anyway, I mean, I think we figured out pretty quickly if the mistake, but I I think we did it through the mirror block just to be consistent on mirror to block. But we went back after this. The coward cost on artifacts start happening in them being colored.</v>
+
+00:17:33.240 --> 00:17:40.990
+<v Mark Rosewater>I think the interesting thing is I actually made this cycle for Darksteel and then we ended up pushing them back. This the cycle was made</v>
+
+00:17:42.400 --> 00:17:51.150
+<v Mark Rosewater>creating a really, I mentioned cranial plating. Cranial plating ended up being a really good one. There was already a lot of artifact equipment that was strong</v>
+
+00:17:52.400 --> 00:18:01.820
+<v Mark Rosewater>and this one just kind of pushed it over top. Create a plane was very powerful and being in the sense that you were playing a lot of artifacts anyway. This is at a time like</v>
+
+00:18:03.430 --> 00:18:33.360
+<v Mark Rosewater>what was going on during married in black was we made affinity for artifacts, which was insanely strong, and so that deck just played so many artifacts. So your cranial plating was just so large and the fact that you can like the fact that you can move it was just gravy. Like it was just a crypto plus one plus for each artifact you control 2 equip one. That would be crazy powerful. The fact you can move it just made it even more so. In fact, I think there were that played it that might not even run that much black just because moving it wasn't the crucial thing about it. But anyway, we, we made</v>
+
+00:18:33.430 --> 00:19:03.470
+<v Mark Rosewater>those and they were they were definitely they were fun. OK, in Seoul Simitar 33 activation and sold symmetry becomes a 15 artifact creature with flying until end of turn equipped creature gets plus 1 + 5 equipped to. So this is the first time I think we had equipment that turned into a creature. So the idea here is it's a sword, but the sword itself can come to life. This is making references to called dancing scimitar, which was in Arabian Nights, which was a 15 flying creature.</v>
+
+00:19:03.590 --> 00:19:15.640
+<v Mark Rosewater>And so the joke is it's like, it's like flying sitar except you can just use it as a sword cause playing sitar was a, a flying, you know, a sword. So I think that was cool.</v>
+
+00:19:17.100 --> 00:19:43.100
+<v Mark Rosewater>Grafted wargear SO3 mana echoes plus 3 + 2. Whenever grafted wargear becomes unattached from a creature sacrifice that creature equips 0. So here's another equipped 0. There's not there's not a lot of those in Magic history. The interesting idea here was that there was a we've all we played around with equipment that were negative on the creature like they the grand creature, a positive and a negative. This is the first one where there's nothing but positive on the creatures people do, but</v>
+
+00:19:44.050 --> 00:20:13.980
+<v Mark Rosewater>under equipment comes at a cost. So the idea is I've grafted this war gear on gear, but it might kill you if I take it off and give it to somebody else. So it was interesting in that this really said, hey, you kinda wanna put it on a creature and leave it on the creature until the creature dies, then move it to a new creature. Now you can if you want to. It just comes at a very high cost and they have to sacrifice the creature. And once again, This Is Us playing around and sort of looking at the the spaces. We can do stuff like that. OK, Helm of Kaldra. So Helm of Kaldra costs three. I think they all cost.</v>
+
+00:20:14.050 --> 00:20:36.230
+<v Mark Rosewater>By the way, legendary artifact equipment equip creature has first right trample and haste 1: if you control equipment named Helm of Kaldra, sort of Caldera and shield of Kaldra. Put a 44 Collis avatar legendary creature Legend says Avatar legend creature now would be legendary token named Calder into play and attached those equipments to it. Once again, I'm always reading from the original card. Just fun to me. Read the original card</v>
+
+00:20:37.630 --> 00:21:07.590
+<v Mark Rosewater>anyway, so this is the card that sort of joined them all together and said hey, you know if you get all three of these on the battlefield at once, not only will you have these three piece of equipment, but we will make you know there'll be a giant 44 avatar and I think so the way it works is the sword grants plus 5 + 5 and then anything it deals damage to gets exiled. The shield grants an indestructible and</v>
+
+00:21:07.690 --> 00:21:37.680
+<v Mark Rosewater>it makes the equipments indestructible. So so and then Crano played hell, Caldera gives it first trample on haze. So basically what happens is you have a nine nine first striking trample, haste indestructible creature that any creature that deals exiles in addition to what else it's doing and all the equipment that's turning into this itself has become indestructible. So the idea is once you get it out, I mean, it's it's not that you automatically win, but man,</v>
+
+00:21:37.750 --> 00:21:44.750
+<v Mark Rosewater>you have a huge, huge upgrade to do so. So it definitely is something that pushes that direction. OK,</v>
+
+00:21:46.380 --> 00:21:54.170
+<v Mark Rosewater>OK, let's get to champions of Kamigawa. So OK, so Miranda blog ended. So the interesting thing about equipment was</v>
+
+00:21:54.950 --> 00:21:58.500
+<v Mark Rosewater>it almost felt like it just became Evergreen instantaneously. Like there,</v>
+
+00:22:00.070 --> 00:22:29.940
+<v Mark Rosewater>there there are one or two other examples of this. I think it also happened with prowess, but the idea was it's in a block. The the block uses the mechanic. The very next set just uses it like the next set was chance coming out. They're like, oh, we're doing Japan. You know what, there's a lot of cool equipment that we could do if we're in a Japanese inspired world. So we're just going to keep equipment. And then what happened was, I think, I mean, I would call equipment Evergreen and that most sets have equipment every once in a while.</v>
+
+00:22:30.010 --> 00:22:50.940
+<v Mark Rosewater>Well has that without equipment, but it is something that is just every, every set is access to an almost every set uses. So I would call it Evergreen rather than deciduous because it's infrequent that we don't use it and there's other Evergreen keywords like scribe every once while we don't use. So I would call it Evergreen. But anyway, we just realized what was kind of there and what the cool thing was. And so</v>
+
+00:22:51.850 --> 00:23:22.540
+<v Mark Rosewater>ohh, almost instantaneously we, we just, I mean, it, it wasn't like we even had to think about it was just like we made it. This is a cool thing, OK, This is not just part of magic and equipment really sort of just eased its way. I don't think there's a discussion. I don't believe there's even a meeting where we said, do we want this to be Evergreen? I think we just said it's Evergreen. And we just started making it like it was funny that we did that. So okay, condos banner, SO2 legendary artifact condos banner can be attached only to a legendary creature,</v>
+
+00:23:22.610 --> 00:23:52.470
+<v Mark Rosewater>creatures that share a copy with the creature plus 1 + 1 creatures that share creature type of creature gets plus one plus one. OK, so this is the first time we had equipment. I think that restricts what it can equip. We will later get two things where there's a discount for equipment to certain things, but this doesn't do that. This just says, hey, I can only equip a certain subset. Now, obviously there are things like Nightmare Lash, which kind of said, hey, you want to be in a black deck. You know, Nightmare Lash very encouraged you to.</v>
+
+00:23:52.780 --> 00:24:00.240
+<v Mark Rosewater>Yeah. So you probably put it on a black preacher, but you didn't have to. Where this is the first time to say, you know what? No really you have to do that.</v>
+
+00:24:01.400 --> 00:24:23.010
+<v Mark Rosewater>OK next Oathkeeper Tequenos Dicho SO3 legendary artifact equipment gets plus one Whenever equipped creature is put into a graveyard from play, return that card to play under your control for the samurai with Oathkeeper taking those dice shows put into graveyard from play. Ruben creature from the game equipped 2. OK, so here's a good example where you start saying, OK,</v>
+
+00:24:23.950 --> 00:24:54.030
+<v Mark Rosewater>we start caring about what gets equipped now kind of Banner says, well, you can only equip the legendary creatures where Oathkeeper sort of says, well, hey, I have a special bonus if you put me on a samurai. You don't have to put me on a samurai, but I, I get a bonus if you're on the set, I have an extra ability if you put me on a samurai. And so you can start seeing us playing one. So, and the reason behind this, by the way, is we start recognizing the problem of</v>
+
+00:24:54.350 --> 00:25:24.000
+<v Mark Rosewater>equipment because it's generic and can be powerful, just goes anywhere. So you used what we're starting to do here is find the first way. How can we control it so that things aren't sort of going everywhere? Because one of the problems we had mirrored in block was all the good equipment just went in any deck. Why wouldn't you play it anything, you know? And so we're trying to start giving things costs and things to make it such that they don't necessarily go everywhere, right. We were trying very hard to sort of think about that.</v>
+
+00:25:25.370 --> 00:25:54.620
+<v Mark Rosewater>So next Tetsuma's the dragon Fang 6 equip creature gets plus 5 + 5 six removed the Musa the Dragons Fang from the game. Put a 55 blue dragon creature token with flying into play return to music to play under its under control. When that token is put into a graveyard woke up 3. So once again we're playing around a little bit with space. The idea here is oh, the sword itself turns into a dragon, but if anything ever happens, the dragon well then turns back into a sword. Now note it costs six to do that</v>
+
+00:25:54.700 --> 00:26:25.410
+<v Mark Rosewater>it I mean, it costs six to play, so probably you're not turning dragging the turn you play it, Although if you can play it, you do have the man to then turn into a dragon. I also like the plus 5 + 5. So maybe look, maybe it's just better as a thing on your on your creature or equipment on your creature. But anyway, it's really interesting and you know, like how it I mean, I like the space we keep playing and the boundaries we push from flavor. That's a very flavorful card. In fact, I think a sword that turns your dragon is like Japanese mythology. I think we're playing into something fun there. OK, next, Tenzo's</v>
+
+00:26:25.510 --> 00:26:55.540
+<v Mark Rosewater>Tenza Godos Mall Mall legendary artifact equipment costs three. Agriculture goes plus 1 + 1. As long as it's legendary gets an additional +2, +2, as long as it's red, it has trample. OK, once again, you can see what we're sort of narrowing things in like, OK, hey, look, in limited, it's three mana plus 1 + 1 equip 1. Not great. Maybe if you really need it, you'll play it. But it says, OK, look, there's two things that I'll help you with if you're red looking at trample, right? So plus with the trample,</v>
+
+00:26:55.630 --> 00:27:11.590
+<v Mark Rosewater>maybe that's playing limited, playing red. And then if you're legendary is plus 3 + 3. Now if you're red and legendaries plus 3 + 3 and trample. So well, the thing very interesting here is I think there's a Godo was I think great Goda was a card. Is that right?</v>
+
+00:27:14.300 --> 00:27:18.740
+<v Mark Rosewater>Um, so goto was</v>
+
+00:27:19.450 --> 00:27:49.830
+<v Mark Rosewater>I go to a bandit warrior was 5 in red. When Godo bandit warlord enters the battlefield, you may search your library for equipment card and put it on the battlefield. If you do shuffle your library whenever go to attack for the first time each turn, untap it in all samurai you control after the phase. There's initial comment phase. So Gotos mall was literally made to play with Godo and we put all these restrictions on it. So it's it's really good with Godo man Godo Godo wants to play it, but it's not. You know it's us trying to segment so that other like this card is strong in the right deck that wants to use,</v>
+
+00:27:50.130 --> 00:27:52.010
+<v Mark Rosewater>but it's not necessarily strong everywhere.</v>
+
+00:27:52.780 --> 00:28:06.910
+<v Mark Rosewater>OK Next up, shuriken. Shuriken is 1 equip creature has tap. Unattached shuriken sure can deals 2 damage to target creature. That creature's controller gains control Shurkin unless it was unattached from a ninja equipped 2.</v>
+
+00:28:08.110 --> 00:28:38.810
+<v Mark Rosewater>So the reason I talk about this is 1. It's just a super clean, flat find design. So sugar cane is a little throwing stars people throw or I think, or is it or maybe I missed or maybe Sherkin is is it's a it's the blade anyway, it's something that ninjas are are known for throwing that it's a bladed throwing weapon. And so the idea here is look, this card is worth playing in limited. For example, if you don't have a ninja, it is definitely worth playing. It does damage to things,</v>
+
+00:28:39.700 --> 00:29:09.440
+<v Mark Rosewater>but the the idea here is if I throw something, well, my opponent can now pick it up and throw it back at me. That's right. The flavor is very awesome. But the idea is, well, if I'm a ninja, I'm a little better with my shurikens and I can make sure that you're not getting them. And so the idea is, if I thought I'm going to pick it up before you can get it, I'll get it, keep it. But one of the things that she can shows that I really like is how flavorful it. Like one of the reasons that equipment still exists to this day even though we've made a lot of changes with them is how really powerful</v>
+
+00:29:09.510 --> 00:29:11.470
+<v Mark Rosewater>and flavorful they can be.</v>
+
+00:29:12.330 --> 00:29:38.220
+<v Mark Rosewater>OK, so the last kind I want to talk about today is umezawa's Jitte because I can see my desk. So umezawa's Jitte Class 2 legendary artifact equipment. Whenever equipped creature just comment damage. Put 2 charge counters on umezawa's Jitte. Remove a charge counter from umezawa's Jitte. Choose one it cryptococcus 2 and return target creature is -1 - 1 until end of turn. It gives -1 -, 1 into one of turn or you gain 2 life equipped 2.</v>
+
+00:29:39.870 --> 00:29:49.210
+<v Mark Rosewater>OK, so this is another card that got kind of broken so I'm trying to remember. So what happened was one of the three abilities I think was untap a land.</v>
+
+00:29:49.950 --> 00:29:50.690
+<v Mark Rosewater>Um,</v>
+
+00:29:51.450 --> 00:30:20.900
+<v Mark Rosewater>I think it was plus 2 + 2 - 1 - 1 and I think the life gain was added when we couldn't, but I'm not 100% sure. Basically what happened was one of the ability was untap a land and it turns out when it was in templating that at the time you it just didn't work. It could have been adding mana. It's either adding manner, untapping land, it just didn't work at the time you needed to do it. It it wasn't functioning correctly and so it got killed in templating</v>
+
+00:30:21.370 --> 00:30:38.180
+<v Mark Rosewater>and what happens there is OK, the editor says to the lead at the timely developer, ohh, we can't do it. The template doesn't work, the card can't work this way. And so the last minute they changed the card and so it didn't get tested in its current form.</v>
+
+00:30:39.570 --> 00:31:10.230
+<v Mark Rosewater>And I, I, I think the life got added. Like it's one of those things you think like, ohh, instead Amanda, it's life. What could go wrong? And it turns out that the life, which is super important, I think it was the life. But anyway, it's a good example why you have to be super careful when things change late, because it changed so late that we didn't play test with it. And this is the kind of card the head we play tested with. I mean, for those who don't know who was agitate went on to be a very powerful car, still played in older formats. And it just came from us making a change real quickly,</v>
+
+00:31:10.300 --> 00:31:11.960
+<v Mark Rosewater>not double checking it. So</v>
+
+00:31:13.550 --> 00:31:43.380
+<v Mark Rosewater>but it's funny, like like I said, this and skull clamp, both of which I talked about today were cards that something got changed. It didn't really get played tested. And then that came to Bernie. So a good a good a lesson as we talk about equipment is true of all the cards, But play test your cards, make sure that what you do. And if you have to change something really last minute, be very super cautious. And the irony is I think they changed it to life, which sounds very super cautious, but ended up not being anyway. I'm at my</v>
+
+00:31:43.450 --> 00:32:14.720
+<v Mark Rosewater>ask, so I hope you guys enjoyed my jaunt through talking about equipment. I will stress that I think from time to time I'll come back. I don't think I'm gonna do I mean, I happen to do these two right near each other. Part 1, Part 2. But I think that something will come back at some point. I one thing that's fun for me is to take some mechanic like like equipment and just kind of watch it evolve over time. I I do think it's neat to see how we learn about things and equipment is nice enough that it's small enough that I can sort of look at and see little evolutions and stuff. So it's kind of fun to look at that. So anyway,</v>
+
+00:32:14.900 --> 00:32:27.730
+<v Mark Rosewater>I hope you guys enjoyed enjoyed this this series. But anyway I'm at my desk so we don't know what that means means the end of my drive to work. So instead of talking Magic, it's time for me to making Magic. I'll see you guys next time. Bye bye.</v>

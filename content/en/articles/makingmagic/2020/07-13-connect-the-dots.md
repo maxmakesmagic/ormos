@@ -211,13 +211,11 @@ Until next time, may you embrace your own topic of passion.
 
 ##### #755: Dave Humpherys
 
-##### #755: Dave Humpherys
-
 32:03
 
 In this podcast, I talk with Dave Humpherys about the Pro Tour and all the sets he's led.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork755_davehumpherys_jw37dnsD.mp3)
+[Listen and read the transcript](/podcasts/14e572fecced7a34678bc17ddfb69d8baed54a2c0aa0c2b3c67dcfa9f6bc606a) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork755_davehumpherys_jw37dnsD.mp3)
 
   
 
@@ -225,14 +223,12 @@ In this podcast, I talk with Dave Humpherys about the Pro Tour and all the sets 
 
 ##### #756: Chris Pikula
 
-##### #756: Chris Pikula
-
 32:17
 
 In this podcast, I talk with Chris Pikula about the Pro Tour and what it's like to win a *Magic* Invitational.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork756_chrispikula_ksdhf374.mp3)
+[Listen and read the transcript](/podcasts/94f0e76cbb800abf7c4e1f3f16bacad4ac2ee7d36ee89631271700fd113316a8) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork756_chrispikula_ksdhf374.mp3)
 
-*   [**Episode 754**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3) Cedric Phillips
-*   [**Episode 753**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork753_gabyspartz_sYbs832s.mp3) Gaby Spartz
-*   [**Episode 752**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3) April King
+*   [**Episode 754**](/podcasts/d52f87fed42dac75ed8587941a62ce350298647a578501b19c7d95d584bb3ed3) Cedric Phillips · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3)
+*   [**Episode 753**](/podcasts/6832cbdc8b6c5373298b3f8c59cf565cc9512777706d17200e0e367b29fd3ad7) Gaby Spartz · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork753_gabyspartz_sYbs832s.mp3)
+*   [**Episode 752**](/podcasts/c86b5cadbe7091dfd0e8cd60c719ec69930d2ec65fb24001dcaadb8c272a588a) April King · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork752_aprilking_ksYw82uY.mp3)

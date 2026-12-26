@@ -1,0 +1,715 @@
+WEBVTT
+
+00:00:00.740 --> 00:00:15.650
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing a fun interviews with different people involved with Magic and I got a great 1 today. So I'm here with Erik Lauer. Say hello, Eric.</v>
+
+00:00:16.580 --> 00:00:17.330
+<v Erik Lauer>Hello.</v>
+
+00:00:17.400 --> 00:00:20.930
+<v Mark Rosewater>So what? What do you do? First, let's tell the audience what exactly you do on Magic.</v>
+
+00:00:22.160 --> 00:00:35.970
+<v Erik Lauer>So I'm the head of final design, so you come up or the head of creating the vision of what it is and what we're making and I work on how can we bring your vision to life in the most practical way?</v>
+
+00:00:36.140 --> 00:00:45.100
+<v Mark Rosewater>Yeah, the the metaphor I always use is that my team is more like the architects, making blueprints, making architectural plans, and then Eric's team has to actually build the house.</v>
+
+00:00:46.160 --> 00:00:46.710
+<v Erik Lauer>Right.</v>
+
+00:00:47.660 --> 00:00:52.220
+<v Mark Rosewater>OK, so Eric, let's start what I've been asking everybody. I wanna know how did you get into magic?</v>
+
+00:00:53.490 --> 00:00:58.130
+<v Erik Lauer>How did I get into magic? Well I was at Carnegie Mellon and</v>
+
+00:00:58.980 --> 00:01:15.450
+<v Erik Lauer>there was a local game shop and some people bought some cards and it looked fun. So I started playing and at first we were basically playing multiplayer and then got bored of waiting for everyone turn to come around so we started playing two player. So that's how we got to do magic.</v>
+
+00:01:15.520 --> 00:01:21.720
+<v Mark Rosewater>So how long? How long was it between you starting to play two player games and the pro tour? What was the gap there?</v>
+
+00:01:22.760 --> 00:01:30.730
+<v Erik Lauer>Wow, I don't remember the number of years but it was I started playing. Really when beta came out is when I could buy cards.</v>
+
+00:01:30.740 --> 00:01:32.170
+<v Mark Rosewater>OK, like early 94?</v>
+
+00:01:32.840 --> 00:01:39.970
+<v Erik Lauer>Yeah, and I played in the first year of the Pro Tour, but the calendar year?</v>
+
+00:01:40.240 --> 00:01:41.590
+<v Mark Rosewater>First year total was 95.</v>
+
+00:01:42.960 --> 00:01:45.440
+<v Mark Rosewater>Oh no, no, I'm sorry, 969690.</v>
+
+00:01:45.450 --> 00:01:50.340
+<v Erik Lauer>696 Oh wait, maybe that wasn't it. Maybe it was 97. Now they think of it.</v>
+
+00:01:51.330 --> 00:01:59.130
+<v Mark Rosewater>Yeah, the the, the New York, right, Dallas was in Dallas was in 96th November of 96 I believe.</v>
+
+00:01:59.850 --> 00:02:02.970
+<v Erik Lauer>OK, that was the first time. It was the first time I was ever in Texas.</v>
+
+00:02:03.030 --> 00:02:22.570
+<v Mark Rosewater>OK, OK, so and in fact, it's funny, the first time I ever heard about you was when Randy Bueller won his pro tour in Chicago and I interviewed him. He credited with you with making the deck and I think they at time they called you like the mad doctor or something.</v>
+
+00:02:23.610 --> 00:02:25.310
+<v Erik Lauer>Yeah, the mad genius, Yes.</v>
+
+00:02:25.320 --> 00:02:26.300
+<v Mark Rosewater>Imagine. Yeah.</v>
+
+00:02:26.350 --> 00:02:27.480
+<v Erik Lauer>That deck, yeah,</v>
+
+00:02:28.890 --> 00:02:51.910
+<v Erik Lauer>it was a lot. It was a it was a necro deck, which is a black broken enchantment, but it was really partially just a red white blow stuff up deck with disenchant lightning bolt. But it was all the low casting cost fare cards. Well as far as lightning bolt is but just fuel to have lots of cards.</v>
+
+00:02:52.370 --> 00:02:57.740
+<v Mark Rosewater>So, OK, so you got, you had been part of the the Carnegie Mellon group</v>
+
+00:02:58.840 --> 00:03:02.580
+<v Mark Rosewater>and then I think your first really good showing was in Rome.</v>
+
+00:03:03.800 --> 00:03:20.870
+<v Erik Lauer>Was in Rome, yeah. So I had some health problems. I usually didn't do as well on the later days of the pro Tour. Robe was very combo, very broken. The deck advantage was so large to compensate for that and so I top aided that one.</v>
+
+00:03:21.920 --> 00:03:25.170
+<v Mark Rosewater>OK, so how long, how many years did you play on the pro tour?</v>
+
+00:03:26.770 --> 00:03:38.840
+<v Erik Lauer>Uh, for about 2 1/2 years, but I basically had didn't have enough energy to both plan the pro tour and go on with the rest of my life, so I chose to leave the pro tour.</v>
+
+00:03:38.930 --> 00:03:45.140
+<v Mark Rosewater>OK so now explain. So you were not on the proton anymore? How did you end up coming to Wizards?</v>
+
+00:03:46.260 --> 00:03:59.370
+<v Erik Lauer>So I was working in New Mexico and I was it was fine, but I wasn't having a lot of fun and Randy offered me a position here.</v>
+
+00:03:59.480 --> 00:04:01.320
+<v Mark Rosewater>Randy. Randy Bueller, real quick.</v>
+
+00:04:03.390 --> 00:04:11.420
+<v Erik Lauer>Right. I told you I built that deck, right? And so I came here and it was a, it was a lot of fun. So I decided to say.</v>
+
+00:04:12.330 --> 00:04:14.260
+<v Mark Rosewater>What was the first set you worked on?</v>
+
+00:04:16.400 --> 00:04:25.770
+<v Erik Lauer>The first that I worked on was Morning Tide. I was the person who was on both the design and development team of Morning Tide.</v>
+
+00:04:26.000 --> 00:04:27.960
+<v Mark Rosewater>Ohh, so that would be the first thing you and I worked on then.</v>
+
+00:04:29.080 --> 00:04:38.710
+<v Erik Lauer>Right. Paul said. Asanti was the lead designer, Right, And Mike Curion was the lead developer, OK. So that was interesting seeing the two of them.</v>
+
+00:04:39.040 --> 00:04:53.640
+<v Mark Rosewater>OK. So, OK, so you, you came in like most people, you start as a contractor, right? And then you get hired full time. So what was the first set that you led first? What was the first that you were in charge of the development for?</v>
+
+00:04:54.620 --> 00:05:06.590
+<v Erik Lauer>Well so before I let any main sets I worked on for Magic online only Masters Edition 2/3 and 4I led the design of</v>
+
+00:05:07.290 --> 00:05:11.500
+<v Erik Lauer>then the 1st paper said I LED was Magic 2010.</v>
+
+00:05:11.670 --> 00:05:12.240
+<v Mark Rosewater>OK.</v>
+
+00:05:12.940 --> 00:05:16.170
+<v Erik Lauer>It's called M Can't at the time led by Aaron Forsythe.</v>
+
+00:05:16.700 --> 00:05:18.540
+<v Mark Rosewater>And what was special about about that set?</v>
+
+00:05:19.580 --> 00:05:21.340
+<v Erik Lauer>Well, it was the first</v>
+
+00:05:22.090 --> 00:05:26.450
+<v Erik Lauer>a core set to offer new cards since beta</v>
+
+00:05:27.300 --> 00:05:57.330
+<v Erik Lauer>and it was really a he aired was saying what do you think was the best acquisition set of all time? Was this question to me and I said it must be alpha. It started the whole game and the game is a giant success. So really the idea there was to make what if we made the best modern version of Alpha? Learn all the lessons from Alpha, excluding probably Moxen and totally</v>
+
+00:05:57.400 --> 00:05:58.850
+<v Erik Lauer>broken turn 1</v>
+
+00:05:59.490 --> 00:06:28.320
+<v Erik Lauer>wind stuff. Just what was so engaging about it? The top down designs, the ability to brew little stories on cards and seeing how Aaron led the set. And then, OK, there's this gin and you had a contest of who could design the best gin. And I can see what you guys were trying to make. The actual cards. Not fun. I'll make it, but I can't get what you're trying to make here. So that was what the set was really about.</v>
+
+00:06:28.430 --> 00:06:29.960
+<v Mark Rosewater>And you hit on an important point.</v>
+
+00:06:30.030 --> 00:06:47.960
+<v Mark Rosewater>I just want to stress here is one of the jobs of final design is, you know, vision will come up with new ideas, but sometimes the execution is wrong. The idea is a cool idea, but how do you make it actually play so that it'll it'll do what you want it to do? And that's a big part of what you guys do.</v>
+
+00:06:50.120 --> 00:06:52.990
+<v Erik Lauer>Right. And but the important thing.</v>
+
+00:06:53.000 --> 00:06:53.630
+<v Mark Rosewater>Is.</v>
+
+00:06:53.700 --> 00:06:55.040
+<v Erik Lauer>The main way,</v>
+
+00:06:56.050 --> 00:06:59.410
+<v Erik Lauer>I believe the main communication between vision</v>
+
+00:07:00.290 --> 00:07:30.290
+<v Erik Lauer>and set design, final design, is the actual file of cards. Some people say, oh, why do you bother with the file of cards? Because we're making cards. And the best way to say, oh, here are the cards. I had types of cards I have in mind is the cards. But then you have to talk to the person and draw an inference of what is it they liked about this card. No, it's not that it's too powerful and you could win on turn 2. It's this other thing and you have to discover surely there's something here. Figure out what that is and figure out how to preserve that and deal with the parts</v>
+
+00:07:30.370 --> 00:07:44.740
+<v Erik Lauer>like you don't like about it. And that's that was a lot of what was learning there. But it was it was in a period where I think it was on something like 10 consecutive development teams and LED three of the ten. Yeah.</v>
+
+00:07:44.750 --> 00:07:48.950
+<v Mark Rosewater>You're the record, I believe, of being on the most development slash set design teams.</v>
+
+00:07:50.780 --> 00:07:52.170
+<v Erik Lauer>Yes, I'm.</v>
+
+00:07:52.180 --> 00:07:54.410
+<v Mark Rosewater>I'm actually close to you, but you beat me out.</v>
+
+00:07:55.440 --> 00:07:58.010
+<v Erik Lauer>Right, of course you have the most total.</v>
+
+00:07:58.140 --> 00:08:05.710
+<v Mark Rosewater>I have the most designs but I if I vision and design but I was on the development teams in the early days but not recently.</v>
+
+00:08:06.620 --> 00:08:12.050
+<v Erik Lauer>I think I just passed Mike Elliott for second most total.</v>
+
+00:08:12.120 --> 00:08:14.050
+<v Mark Rosewater>Ohh, might be. Yeah, that's possible. OK.</v>
+
+00:08:14.060 --> 00:08:15.150
+<v Erik Lauer>That's not a lot.</v>
+
+00:08:15.220 --> 00:08:25.440
+<v Mark Rosewater>He was on lot. OK, so after you did Magic 2010, what was your first? Finally you did. You did an expansion set. What was your first expansion set?</v>
+
+00:08:26.200 --> 00:08:40.990
+<v Erik Lauer>So what happened was I LED Badge 2010, Magic 2011, Mirrored Besieged What, which was designed by Mark Gottlieb, was my first expansion set. And then my next one was Innistrad, which you led.</v>
+
+00:08:41.040 --> 00:08:55.110
+<v Mark Rosewater>Right. So let's talk real quickly. Mirrodin Besieged. So that was a challenging set because we had this wonderful gimmick where at the pre release half the people got the flexion side and half the people got the mirrored inside. I'm sure that was a pain in the butt.</v>
+
+00:08:55.980 --> 00:08:58.210
+<v Erik Lauer>I will see what happened was</v>
+
+00:08:59.550 --> 00:09:03.360
+<v Erik Lauer>set was not designed with that in mind,</v>
+
+00:09:04.090 --> 00:09:34.580
+<v Erik Lauer>but Mike Turian thought this was a great idea. But in order for it to work, you have to have the right number of mirror mirror guards, the right number of flexion cards so that the set actually works when you split it in two. And this creates a grid of cards that needs to work for each color and very deliberately. And then you need enough of the little artifacts to make metal craft work that are on the marine side. So basically, I had to make my own grid,</v>
+
+00:09:34.680 --> 00:09:50.420
+<v Erik Lauer>figure out which of Mark Gottlieb's cards would fit in that grid and which ones would not, and start picking them Among the one side had too many, I got to pick which ones I liked the most, and the ones had too few. But then</v>
+
+00:09:52.050 --> 00:09:57.790
+<v Erik Lauer>Aaron decided he wanted with others, he wanted to change the flow of the story as well.</v>
+
+00:09:58.750 --> 00:10:23.370
+<v Erik Lauer>Uh, that, that the timeline of the events and where we were was different. And that meant we had to change the mechanic and change. My favorite thing about the set was it had snap on equipment, but it said that was removed. So there were just huge number of changes. It was for a first expansion set lead. It was just wow, a lot of work.</v>
+
+00:10:23.460 --> 00:10:28.520
+<v Mark Rosewater>OK, OK. So you did Mariners Siege, then the next one you said you did in Astrad and right that that</v>
+
+00:10:29.070 --> 00:10:34.620
+<v Mark Rosewater>thing of note for Introd is it's the first time that I LED a design to hand out to you leading the development.</v>
+
+00:10:36.280 --> 00:10:39.530
+<v Erik Lauer>Right. What is your Another thing that happened was</v>
+
+00:10:40.610 --> 00:10:53.920
+<v Erik Lauer>two of the other developers decided they wanted to move on and do other things. Mike carried in, Matt plays left. So we had this super green development team and this giant set of Innistrad</v>
+
+00:10:54.860 --> 00:11:00.030
+<v Erik Lauer>and it had what at the time was very contentious double faced cards.</v>
+
+00:11:00.960 --> 00:11:29.350
+<v Erik Lauer>And I was just trying to make the set work and get away from people who were so upset internally, as you can imagine, about the double faced cards. And you were trying to tell me, don't take them out. They're, they're great. And so that that was an experience to itself. But I also had ideas of here's how I wanted to make a limited environment work that I had different ideas that Matt and Mike had been working on.</v>
+
+00:11:31.330 --> 00:11:39.580
+<v Erik Lauer>So yeah, that was but I was very just trying to shovel off and finally Aaron took control of the whole what to do about double faced cards. So I</v>
+
+00:11:40.540 --> 00:11:43.190
+<v Erik Lauer>I could just shuttle people over to him. That was wonderful.</v>
+
+00:11:43.260 --> 00:11:44.070
+<v Mark Rosewater>Yeah,</v>
+
+00:11:45.730 --> 00:11:55.720
+<v Mark Rosewater>yeah. I mean industrial turned out to be, I think it's it's one of our, you know, we talked about like just great Magic sets. I think it turned out to be one of the all time greats of magic. So that was very exciting.</v>
+
+00:11:56.470 --> 00:12:06.880
+<v Erik Lauer>Yeah, my way of looking at the all time greats is they are the best set yet. So you don't compare them to future sets because we're intelligent people, we like, oh that was really good. What lessons can we learn?</v>
+
+00:12:08.450 --> 00:12:20.250
+<v Erik Lauer>But there are these big ones, which there's a whole bunch of new lessons to be learned because did a bunch of things that better than was before. And part of it was the idea that</v>
+
+00:12:22.370 --> 00:12:49.200
+<v Erik Lauer>there the allied color pairs, you could just pick it up. If you've read a little bit of the story or just look at the art, you can get the five tribes and the five enemy colored pairs aren't so obvious. So as you start playing with the allied pairs and you're like, oh, but I got a blue card in a green card. What do blue and green do together? Oh, maybe I could add red to this and discover overtime.</v>
+
+00:12:50.590 --> 00:12:51.640
+<v Erik Lauer>OK, so.</v>
+
+00:12:51.950 --> 00:12:55.400
+<v Mark Rosewater>Yeah, the industry went really well. So after industry, what was your next set?</v>
+
+00:12:57.820 --> 00:13:04.290
+<v Erik Lauer>Oh well, I led the next few fall sets, so my next one was Return to Ravnica.</v>
+
+00:13:04.520 --> 00:13:11.390
+<v Mark Rosewater>OK, so that can, can, can Eagle let that? So how is return to Ravnica?</v>
+
+00:13:13.560 --> 00:13:16.060
+<v Erik Lauer>Well, Return to Raphael was, so</v>
+
+00:13:18.090 --> 00:13:22.850
+<v Erik Lauer>there was this temptation to just do Ravnica</v>
+
+00:13:23.510 --> 00:13:24.200
+<v Erik Lauer>again,</v>
+
+00:13:24.980 --> 00:13:29.480
+<v Erik Lauer>but I thought they were lessons to learn of how Ravnica could have been done better,</v>
+
+00:13:30.160 --> 00:13:43.350
+<v Erik Lauer>which might make sense now, but was sort of heresy at the time. Yeah, and it was, though. See some of the color pairs linked into their neighbors. I think all of them should link into their neighbors where possible.</v>
+
+00:13:45.180 --> 00:13:48.610
+<v Erik Lauer>And so I tried to communicate that to Ken.</v>
+
+00:13:49.340 --> 00:14:17.750
+<v Erik Lauer>Can kind of didn't like all that constraint, so I just picked his best ones, the ones that he liked the most. He really loved the isn't mechanic overload, which I thought, oh, this is good, but it's not very easy. To me. It feels more green, but everything that can likes to make is green. But anyway, he liked it and it was a good mechanic. So I kept that there and tried to piece together what the rest would have to be to make things work.</v>
+
+00:14:19.590 --> 00:14:23.380
+<v Mark Rosewater>OK, so after Ravnica is Pharos.</v>
+
+00:14:23.390 --> 00:14:24.220
+<v Erik Lauer>Pharus.</v>
+
+00:14:24.310 --> 00:14:28.360
+<v Mark Rosewater>Ferris. The Ferris will be the second set that I led, and I hand it off to you.</v>
+
+00:14:29.610 --> 00:14:32.490
+<v Mark Rosewater>So what made what was unique about making Theros?</v>
+
+00:14:33.970 --> 00:14:38.170
+<v Erik Lauer>So what was unique about making Thoros was</v>
+
+00:14:38.830 --> 00:14:44.230
+<v Erik Lauer>you had very much latched into the building up as exciting and how to make that work.</v>
+
+00:14:45.200 --> 00:15:10.200
+<v Erik Lauer>And the problem was some players, there are a lot of players who want to do that, but there are some players who don't. So it was trying to create enough stuff for the other players that it wasn't all about slapping aura on and build up and up and up. And I think we partially succeeded with that. More devotion going wide.</v>
+
+00:15:11.250 --> 00:15:13.910
+<v Erik Lauer>Some contentious cards. The Gray Merchant,</v>
+
+00:15:15.930 --> 00:15:34.970
+<v Erik Lauer>But basically it was how are we going to get these orders to work? Maybe we need is creatures with high toughness that bounce off each other so you play an aura and lets you get through. But that that was really different, both how to make ORS work because that's hard by itself, and then how to make things that aren't all about auras work.</v>
+
+00:15:35.940 --> 00:15:41.000
+<v Erik Lauer>But a big tool you gave was heroic. That was a very I loved that mechanic.</v>
+
+00:15:41.280 --> 00:15:45.730
+<v Mark Rosewater>That I too. I like her too. OK, so after Pharaohs we get to cons.</v>
+
+00:15:46.710 --> 00:15:47.410
+<v Erik Lauer>Cons.</v>
+
+00:15:47.420 --> 00:15:55.350
+<v Mark Rosewater>Yes. OK. So contact here is another like Industrial, it's considered to be one of the sort of pinnacle sets. So let's talk a little bit how Conn's got made.</v>
+
+00:15:56.130 --> 00:15:59.110
+<v Erik Lauer>So cons, the comparison said.</v>
+
+00:15:59.850 --> 00:16:03.940
+<v Erik Lauer>Oh boy was I want to say it's Esper chargeable, Laura. Yeah,</v>
+
+00:16:05.380 --> 00:16:13.320
+<v Erik Lauer>so there's how Sharks have allowed. The thing was, too many games came down to the first player to get 3 all three colors on line widths.</v>
+
+00:16:14.100 --> 00:16:19.520
+<v Erik Lauer>So there was a thought of first of all, much like Artr, make all the neighboring</v>
+
+00:16:21.280 --> 00:16:22.110
+<v Erik Lauer>cons,</v>
+
+00:16:23.230 --> 00:16:23.730
+<v Erik Lauer>uh,</v>
+
+00:16:24.710 --> 00:16:26.230
+<v Erik Lauer>where they can't all the.</v>
+
+00:16:26.450 --> 00:16:28.220
+<v Mark Rosewater>Clans, the clans, we called them.</v>
+
+00:16:28.410 --> 00:16:30.360
+<v Erik Lauer>The clans make them all</v>
+
+00:16:31.130 --> 00:16:34.060
+<v Erik Lauer>cooperate in some way so you can build together a bit.</v>
+
+00:16:34.130 --> 00:16:35.900
+<v Mark Rosewater>And we, I did that. I did that for you.</v>
+
+00:16:36.090 --> 00:16:49.300
+<v Erik Lauer>You definitely did that and then internally the problem was I came up with we just need a lot more manifesting than other sets. I thought that was the biggest problem with Shards of Alara was not enough mana fixing.</v>
+
+00:16:50.840 --> 00:16:55.520
+<v Erik Lauer>So just put in piles of mana fixers, Alton dual lands,</v>
+
+00:16:57.500 --> 00:17:16.900
+<v Erik Lauer>just just everything just to make and then medium ish mantis tones which aren't obvious to some people why they're there. They're there because I assume we're wrong and either a manifest saying is too weak or too strong or not enough. So there's just this buffer of if we were too weak, you could play these managed tones,</v>
+
+00:17:18.180 --> 00:17:30.030
+<v Erik Lauer>but otherwise, you know, maybe you don't need them. And so that. And then there were arguments about morph and some people wanted morph and some people didn't want morph and you really did. So we kept them,</v>
+
+00:17:30.630 --> 00:17:45.420
+<v Erik Lauer>but then I decided morph could also be a tool for what to do with your three color cards. At least comment when you don't have all three colors. So not so many games would come down to the first person to get three colors wins. And so you could play a morph and bluff,</v>
+
+00:17:46.100 --> 00:17:57.700
+<v Erik Lauer>but actually you don't have your third color and then surprise your opponent when you do. So those were the tools that you gave, which I don't think you were thinking more it was manifesting, but I think it sort of was.</v>
+
+00:17:57.710 --> 00:18:14.520
+<v Mark Rosewater>I I did. I did. I actually did think I did. Yeah. I was aware. I mean, the secret behind the story of that set was it was a morph set first that kind of later became a wedge set. And then I realized that ohh, the morphing, the wedge could work together. That's why we kept them together. But.</v>
+
+00:18:14.860 --> 00:18:16.110
+<v Erik Lauer>Ohh, I remember when you were</v>
+
+00:18:16.230 --> 00:18:19.720
+<v Erik Lauer>to entertain experiments other than three man A.</v>
+
+00:18:19.730 --> 00:18:22.090
+<v Mark Rosewater>Tutu. Yes, yes, the BORF experiment.</v>
+
+00:18:22.850 --> 00:18:42.050
+<v Erik Lauer>And there was a two man at 2/1 at one point. Yeah. So I was playing Dave Humpherys and both of us came up with the same deck design of every single 2/1 was in her deck, every single dual landed, her pool was in her deck was just whatever other powerful cards. But we were just spamming the board with two men and two ones,</v>
+
+00:18:44.120 --> 00:18:54.550
+<v Erik Lauer>and we realized, OK, this, this is a good. He thought it was bad. And I said this is a great experiment because now we don't have to wonder whether this is a good idea or not. It's clearly is messed up.</v>
+
+00:18:55.080 --> 00:18:57.530
+<v Mark Rosewater>OK, so yeah, give.</v>
+
+00:18:57.540 --> 00:18:58.460
+<v Erik Lauer>Me a good experiment.</v>
+
+00:18:58.500 --> 00:19:03.090
+<v Mark Rosewater>OK, so that's cons. So the next thing is that the next one?</v>
+
+00:19:03.770 --> 00:19:05.920
+<v Erik Lauer>Battle for Zendikar. Yeah, that,</v>
+
+00:19:06.630 --> 00:19:11.520
+<v Erik Lauer>yeah, I think $0.10, one of them is going to be the weakest of the tent. That's yeah. Watch.</v>
+
+00:19:11.840 --> 00:19:18.980
+<v Mark Rosewater>That is the weak from my send that as far as me handing off, I said to you that is the worst handoff I ever gave you. Was that sad? So.</v>
+
+00:19:19.030 --> 00:19:20.240
+<v Erik Lauer>Yeah, so.</v>
+
+00:19:20.290 --> 00:19:21.860
+<v Mark Rosewater>It had a lot of problems.</v>
+
+00:19:21.990 --> 00:19:36.910
+<v Erik Lauer>This led to timeline problems because the way it worked was I get a set and just a couple weeks later the art team starts illustrate making cards, the illustrations. So they were like, well, which allies?</v>
+
+00:19:36.980 --> 00:19:42.820
+<v Erik Lauer>Their soldiers are clerics. And I was like, I don't know. I've been told to redo a lot of the set,</v>
+
+00:19:44.330 --> 00:19:52.020
+<v Erik Lauer>so this that was created a lot of stress and led to in part the whole idea of</v>
+
+00:19:52.660 --> 00:19:58.970
+<v Erik Lauer>changing from design development to having vision and set so the timeline is different.</v>
+
+00:19:58.980 --> 00:19:59.990
+<v Mark Rosewater>Yeah, yes, yes.</v>
+
+00:20:02.420 --> 00:20:07.810
+<v Mark Rosewater>OK, so after Battle for Zendikar we 2 Kaladesh, is that next?</v>
+
+00:20:09.450 --> 00:20:11.020
+<v Erik Lauer>Yes, so.</v>
+
+00:20:11.090 --> 00:20:25.880
+<v Mark Rosewater>So Cal, this was interesting in that you and I both did the same thing in that we had a junior person we were training. And so I did the first half of design and hand it off to Sean Main. And you did the first half of development and hand it off to Ian Duke, right?</v>
+
+00:20:26.950 --> 00:20:34.550
+<v Erik Lauer>Right. So I ended up to Ian Duke, and my biggest concern was the set would be too complicated,</v>
+
+00:20:35.340 --> 00:21:01.580
+<v Erik Lauer>and then that would overwhelm the testing and the set would break. That was my my big concern is trying to work on. Yeah. And so I made some progress towards making it less complicated. There was a whole, in addition to everything else, there was a whole additional mechanic which involved drafting cards, getting them out of your sideboard. And I was like, this is too much. It's just going to break and overwhelm people.</v>
+
+00:21:02.450 --> 00:21:08.130
+<v Erik Lauer>And then I handed it off and surely enough it just climbed to complexity and broke.</v>
+
+00:21:10.270 --> 00:21:15.330
+<v Erik Lauer>So I was learning how to mentor someone and I just didn't use a heavy enough hand.</v>
+
+00:21:15.410 --> 00:21:22.820
+<v Mark Rosewater>So I I'm very happy. I think college is a very fun sad. I agree with you. It's a little more complex than it needed to be, but I thought it was a very fun set.</v>
+
+00:21:23.730 --> 00:21:28.750
+<v Erik Lauer>Yeah, but that, but the number of challenges was also just too much and was too likely to make too many.</v>
+
+00:21:28.760 --> 00:21:37.150
+<v Mark Rosewater>Promo I realized that like yeah, the for example, we should hand it off 1 less mechanic and you killed it pretty early in development, but we shouldn't even given it to you. So,</v>
+
+00:21:38.770 --> 00:21:43.100
+<v Mark Rosewater>but once again, I I was also training somebody, so it's definitely a learning experience.</v>
+
+00:21:43.810 --> 00:21:48.690
+<v Erik Lauer>OK, I think part of the lesson was let's not both train someone in hand it off on.</v>
+
+00:21:48.700 --> 00:21:54.620
+<v Mark Rosewater>The same same time. Yeah, it's probably good. OK, So after Kaladesh, what's the next set you led? Did you?</v>
+
+00:21:55.940 --> 00:22:01.390
+<v Mark Rosewater>You didn't do Almond Cat because that was Dave. Did you do now? Iceline was Sam.</v>
+
+00:22:02.120 --> 00:22:17.160
+<v Erik Lauer>It actually was. So we had a three person, three-step one as we transitioned from the previous thing to the new system. Domineer was actually three. Were you headed off to me at all?</v>
+
+00:22:18.670 --> 00:22:19.890
+<v Mark Rosewater>The next one that you had a handle on,</v>
+
+00:22:20.790 --> 00:22:22.260
+<v Mark Rosewater>right? OK.</v>
+
+00:22:23.530 --> 00:22:24.250
+<v Erik Lauer>And</v>
+
+00:22:25.340 --> 00:22:26.070
+<v Erik Lauer>that,</v>
+
+00:22:26.810 --> 00:22:30.810
+<v Erik Lauer>yeah. So what was interesting because I got to hand off to Dave Humpherys. Yeah.</v>
+
+00:22:31.000 --> 00:22:33.830
+<v Mark Rosewater>So what? What was Dominaria like? What was the challenge of Dominaria?</v>
+
+00:22:37.000 --> 00:22:39.430
+<v Erik Lauer>It was really strong</v>
+
+00:22:40.800 --> 00:22:50.420
+<v Erik Lauer>hand off. I thought it just didn't include enough stuff from the past. The most memorable thing was I don't think it had Sapara links so.</v>
+
+00:22:50.510 --> 00:22:51.330
+<v Mark Rosewater>You have exactly.</v>
+
+00:22:51.340 --> 00:23:00.160
+<v Erik Lauer>Exactly. With there, we're strong. There was just room for more stuff. Sure. It kind of description was getting the getting the gang back together.</v>
+
+00:23:00.230 --> 00:23:01.330
+<v Mark Rosewater>Yeah, yeah.</v>
+
+00:23:02.320 --> 00:23:03.600
+<v Erik Lauer>And.</v>
+
+00:23:03.760 --> 00:23:09.010
+<v Mark Rosewater>Well, the story was that they were gathering all the different characters that come together to solve the big problem.</v>
+
+00:23:09.270 --> 00:23:12.570
+<v Erik Lauer>Yeah, so I rewatched the Blues Brothers to get a sense.</v>
+
+00:23:12.580 --> 00:23:13.650
+<v Mark Rosewater>Of OK, that's good.</v>
+
+00:23:16.280 --> 00:23:27.980
+<v Erik Lauer>And then I was like, ohh, you've left some stuff out from the past that we could fill into more colors. Yeah. And also trying to describe to people why</v>
+
+00:23:29.980 --> 00:23:39.310
+<v Erik Lauer>how legends and artifacts have a similar mind space and how this is, this is a great mechanic. I was trying to</v>
+
+00:23:39.950 --> 00:23:45.700
+<v Erik Lauer>just back up the sales pitch that no, this is really good, but that's something I remember.</v>
+
+00:23:45.750 --> 00:23:51.160
+<v Mark Rosewater>OK, so OK, after Dominaria was Guilds of Ravnica your next?</v>
+
+00:23:52.070 --> 00:23:54.430
+<v Erik Lauer>Yes, so there was Guilds of Ravnica</v>
+
+00:23:55.380 --> 00:23:56.820
+<v Erik Lauer>and Ravnica.</v>
+
+00:23:56.830 --> 00:24:02.020
+<v Mark Rosewater>Allegiance, OK. And typically Sam did Ravnica allegiance and you to Gilda Radner, right?</v>
+
+00:24:02.690 --> 00:24:13.380
+<v Erik Lauer>Well, I did both, handed them both off OK, and then went back to guilds of Ravnica. So Gavin led guilds for a little while and Sam led RNA.</v>
+
+00:24:13.390 --> 00:24:17.260
+<v Mark Rosewater>OK, but you you go through in the beginning and the end of the girls Ravnica.</v>
+
+00:24:18.080 --> 00:24:20.170
+<v Erik Lauer>Right, so so.</v>
+
+00:24:20.240 --> 00:24:24.550
+<v Mark Rosewater>That was your second rap, so that's the first time you returned to a world, right? You let you let it return to a world</v>
+
+00:24:25.400 --> 00:24:26.050
+<v Mark Rosewater>that you had done.</v>
+
+00:24:26.060 --> 00:24:28.090
+<v Erik Lauer>Before that I'd done yes.</v>
+
+00:24:28.640 --> 00:24:31.710
+<v Mark Rosewater>So what was it like doing doing, doing Ravnica yet again?</v>
+
+00:24:33.550 --> 00:24:41.700
+<v Erik Lauer>Wow, it was a little odd because I was in that chain of Dominaria. 2 guilds to and back and forth.</v>
+
+00:24:42.790 --> 00:24:45.270
+<v Erik Lauer>So it was a bit of a blur that respect</v>
+
+00:24:46.980 --> 00:24:52.850
+<v Erik Lauer>there were new people. So it was interesting having the same discussions where I was saying, no, no, we've already discussed this,</v>
+
+00:24:53.510 --> 00:24:59.700
+<v Erik Lauer>here's why we did Blake. And then realizing, ohh yeah, you guys weren't here when we made Guilds of Ravnica.</v>
+
+00:24:59.750 --> 00:25:00.230
+<v Mark Rosewater>Yeah, yeah.</v>
+
+00:25:00.240 --> 00:25:06.370
+<v Erik Lauer>So that that was interesting, realizing I've been here so long, I'm just dealing with another generation of designers.</v>
+
+00:25:07.880 --> 00:25:08.700
+<v Erik Lauer>That was the lesson.</v>
+
+00:25:08.770 --> 00:25:10.880
+<v Mark Rosewater>Hey, tell me about it.</v>
+
+00:25:12.330 --> 00:25:19.350
+<v Mark Rosewater>So the OK, so after you did kill to Ravnica, it's thrown Eldran the next day you worked on</v>
+
+00:25:22.140 --> 00:25:28.070
+<v Mark Rosewater>because you didn't do our I mean you did a little bit of our in the beginning were spark was Dave. You didn't do War of the Spark, I don't believe.</v>
+
+00:25:29.550 --> 00:25:41.050
+<v Erik Lauer>No OK, so throw. So Elle drained. Actually, Godley was leading it for a while. OK, for quite a while and then but but he he</v>
+
+00:25:42.010 --> 00:25:52.700
+<v Erik Lauer>it's interesting. He was like stepping from design, from vision design, which used to be designed into set design. We got part way through and didn't really have a lot of</v>
+
+00:25:53.790 --> 00:26:08.140
+<v Erik Lauer>clarity as to how to continue it. So I took over and was like ohh. The most interesting spot to me was this discussion of what does it mean to draft a monocolor deck and he was on. You can have up to 5 cards of your second color</v>
+
+00:26:09.330 --> 00:26:16.560
+<v Erik Lauer>and I was thinking well what makes that different for drafting the two color deck? Like I have a blue white deck with</v>
+
+00:26:17.700 --> 00:26:19.760
+<v Erik Lauer>18 blue cards and five white cards</v>
+
+00:26:20.580 --> 00:26:44.390
+<v Erik Lauer>and I play these mono blue reward cards. Why is that different from the other one? So I came up with a new idea of you have these hybrid cards and it is your mono blue deck will play hybrid cards, quad hybrid, and you might get two of those and piece them together. And that's going to say what the blue deck is with the splash. It's something that can combine the elements of the hybrid cards.</v>
+
+00:26:44.830 --> 00:26:45.320
+<v Mark Rosewater>Interesting.</v>
+
+00:26:46.340 --> 00:26:49.890
+<v Erik Lauer>So that there were interesting puzzles like that to work on.</v>
+
+00:26:50.180 --> 00:27:01.890
+<v Mark Rosewater>Yeah, one of the things that I was very entertained by when you working through Drain was you were not as familiar with the source material just because fairy tales weren't something you had done a lot growing up, right. So I.</v>
+
+00:27:01.940 --> 00:27:04.610
+<v Erik Lauer>Tried to avoid throwing of Eldrine for that reason.</v>
+
+00:27:05.760 --> 00:27:12.970
+<v Mark Rosewater>That I don't know, you and I had would have fun conversations where I would like explain like that Little Red Riding Hood wasn't a Princess, stuff like that. So.</v>
+
+00:27:14.360 --> 00:27:21.950
+<v Erik Lauer>Yes, I was very confused by all the princesses. It's like, where's the where's the the warrior Princess in these stories?</v>
+
+00:27:22.010 --> 00:27:23.170
+<v Mark Rosewater>Yes. So</v>
+
+00:27:25.250 --> 00:27:35.950
+<v Mark Rosewater>yeah, OK. So OK. So I believe the next day you worked on is not out yet, right, Because you didn't, you didn't work on therapy and death and you didn't work on Acoria.</v>
+
+00:27:37.480 --> 00:27:39.550
+<v Erik Lauer>No. So the next set, yeah, not.</v>
+
+00:27:39.560 --> 00:27:41.870
+<v Mark Rosewater>Out yet? So Zendikar Rising is an ex that you worked on?</v>
+
+00:27:43.020 --> 00:28:00.470
+<v Mark Rosewater>Yes. OK, so we we can't talk too much about that. So we're actually we're we're I'm almost to the office here. So in the last few minutes, is there any interesting aspect you want to talk about your job or something that you, you know, for people that might not know what you do that it might be fun to sort of talk about?</v>
+
+00:28:02.510 --> 00:28:17.640
+<v Erik Lauer>Oh, interesting. Well, there's all the other sets I worked on, so along the way there was Masters Edition where the first Master Edition was. Aaron and Max McCall.</v>
+
+00:28:18.450 --> 00:28:21.660
+<v Erik Lauer>Believe created it and handed it off to me</v>
+
+00:28:24.490 --> 00:28:25.490
+<v Erik Lauer>and</v>
+
+00:28:26.210 --> 00:28:43.800
+<v Erik Lauer>that was tremendously fun. And we didn't really know at the time if it was going to become a series. So I would work out, worked on some of those. And at the time I got here, RT was just a much smaller group, so I was handed all the random mathy.</v>
+
+00:28:43.810 --> 00:28:45.920
+<v Mark Rosewater>Tasks, yeah.</v>
+
+00:28:46.050 --> 00:28:46.820
+<v Erik Lauer>But now.</v>
+
+00:28:46.830 --> 00:28:48.940
+<v Mark Rosewater>Because that's your background, your background math.</v>
+
+00:28:48.990 --> 00:28:53.240
+<v Erik Lauer>That's my background. I'm a mathematician, computer science and math.</v>
+
+00:28:54.750 --> 00:29:00.260
+<v Erik Lauer>But now we just have so many more people and more mathematicians. Ari is a mathematician too.</v>
+
+00:29:00.570 --> 00:29:01.820
+<v Mark Rosewater>And Kenny is a.</v>
+
+00:29:02.290 --> 00:29:04.780
+<v Erik Lauer>Right. Kenny is a economist.</v>
+
+00:29:04.790 --> 00:29:05.400
+<v Mark Rosewater>Yeah.</v>
+
+00:29:05.790 --> 00:29:11.040
+<v Erik Lauer>But even just have pure designer. Ari is a mathematician. Although we've had we've had others in the past.</v>
+
+00:29:13.020 --> 00:29:14.370
+<v Mark Rosewater>Well, and Richard obviously with my.</v>
+
+00:29:14.380 --> 00:29:16.130
+<v Erik Lauer>Physician Richard.</v>
+
+00:29:16.140 --> 00:29:18.300
+<v Mark Rosewater>Yes, discrete math</v>
+
+00:29:19.060 --> 00:29:42.800
+<v Mark Rosewater>anyway, so it is one of the things is fine. The reason I like having people on on my podcast is just so people can get different experiences. They hear me talk a lot because it's my show. But you know, there's a a lot downstream of me that goes on that, you know, my job is coming up with crazy ideas, but it is your job and your team's job to make those crazy ideas and turn them into reality, which is sometimes not so easy.</v>
+
+00:29:44.570 --> 00:29:49.580
+<v Erik Lauer>Right, but it's a lot of fun the the job changes with every set you make.</v>
+
+00:29:49.650 --> 00:29:50.280
+<v Mark Rosewater>That is true.</v>
+
+00:29:50.980 --> 00:30:14.510
+<v Mark Rosewater>So, so anyway, I need to round up because I, I'm now, I've now reached my den. So I want to thank you Eric, for joining me. Hopefully people got a little more insight in what you do. And, and I hope they have a, I'm hoping with all these interviews that I get to get people to get a larger sense of kind of how magic works because there's so many people involved in it. But thank you very much for joining me.</v>
+
+00:30:15.680 --> 00:30:25.720
+<v Mark Rosewater>Thank you, Mark. So as I reached my den, we all know what that means. It means at the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thank you so much, Eric.</v>
+
+00:30:26.810 --> 00:30:31.790
+<v Mark Rosewater>Thank you, Mark. And it is time to go. So I'll see you guys all next time. Bye bye.</v>

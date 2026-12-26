@@ -1,0 +1,274 @@
+WEBVTT
+
+00:00:01.060 --> 00:00:25.870
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK guys, today it's time to talk about Midnight Hunt. So I'm going to talk through the design and explain all the things went in to making the set. OK, so the first part of our story, we have to go all the way back to the very first industrial design.</v>
+
+00:00:26.890 --> 00:00:56.860
+<v Mark Rosewater>So one of the things I had said to the team was we had decided early on we wanted to do monsters, and that meant we wanted to vampires and werewolves and zombies. Spirits would come later and magic had done a lot of vampires, magic had done a lot of zombies, but we really hadn't done a lot of werewolves. I think there were three black werewolves that existed, 3 werewolves, all of which were black before we had done in Austrade. And I'm like, OK, if we're going to, if anything is really going to sort of like put our mark on,</v>
+
+00:00:56.990 --> 00:01:28.370
+<v Mark Rosewater>on magic, it's really going to be werewolf. That's the thing that magic, you know, we, we hadn't really done well before. So I said to my team, OK, I wanna make sure we hit werewolf out of the park. How do we do that? And so I, I laid some parameters to the biggest parameter is that they had to have a human version and they had to have a werewolf version. And that when whatever one human became aware of, all humans became werewolf. Like you became a werewolf all at the same time. So that was the parameters I gave basically. Like I I wanted to do top down werewolves</v>
+
+00:01:28.470 --> 00:01:30.940
+<v Mark Rosewater>and they wanted you in a way that I thought was splashy and fun.</v>
+
+00:01:31.730 --> 00:01:50.360
+<v Mark Rosewater>And so I sent my team off and they all came back with different ideas. So Tom LaPille came back. So he had worked on a bunch of dual master sets. Duel Masters is a trading card game we make for Japan and they had used double face technology.</v>
+
+00:01:51.820 --> 00:02:19.620
+<v Mark Rosewater>I think the way it worked in Duel Masters is you would have a cardiac and then you could go get a creature from the Uber dimensional zone and the double faced card has lived in this separate zone that you then brought them in. And Tom said, well, what if we just did that? What if we had doubled? Like we had one face card that went into deck that got you double faced cards were outside your deck. That was his original pitch. And the idea was one side was a human and one side was a werewolf. And then, you know, they be human and werewolf.</v>
+
+00:02:21.520 --> 00:02:51.050
+<v Mark Rosewater>I, I, my pitch was something that I called day night. And the idea of day night was it was a separate game component. And when you would bring a creature that cared about date night, you would bring in this outside game component. It was a double sided card. On one side was day on one side was night. And there's a little track on it. And every time anybody casts a spell, you'd advance along the track and basically every three spells would toggle it for all intents purposes. So it would start his day.</v>
+
+00:02:51.160 --> 00:03:22.750
+<v Mark Rosewater>After three spells got cast, it become night. After three more spells got cast, it become day again. We play tested there. I mean, I don't remember the other suggestion. There are a bunch of suggestions. Those were the top 2. Those were ones that were that both were very flavorful and very exciting and definitely a little more like we wanted to do something that was really exciting for werewolves. And we actually played tested both of those for a while. All suddenly we decided that that double faced cards was more exciting.</v>
+
+00:03:23.430 --> 00:03:53.780
+<v Mark Rosewater>There are some bookkeeping that went on with day night and just the idea of having two pieces of art of having two sides of the card was just it just was very exciting. And the more we played with it, the more we just saw the potential in it. And at the time I really thought like, well, we don't have a choice. Like like I didn't think we could do both. I'm like what we do one, we do the other. So we put day night aside and we did double faced cards. Obviously, for those that don't know the story, original industry and I've done podcasts on this,</v>
+
+00:03:53.880 --> 00:04:25.470
+<v Mark Rosewater>a double of his cars were a bit of a struggle. Not everybody in Rd. was very eager to do them. I obviously was very eager. I got behind them. You know, once we played that to them, I realize how awesome they were and I, I fought hard to get them to happen. Obviously they did happen. They came out anyway. Flash forward many years later. So we do this thing in R&amp;D we called a hackathon where we take a week off and we explore some facet of design. The very first hackathon was finding</v>
+
+00:04:25.640 --> 00:04:38.010
+<v Mark Rosewater>we're making supplemental products. Modern Horizons and Jump Start both came out of that hackathon. Anyway, we did a later hackathon at my request. We were looking at future design space</v>
+
+00:04:39.410 --> 00:05:10.090
+<v Mark Rosewater>and one of the teams, the one I ended up running was about using outside game components. And so one of the things that came up was I remember day night. And so we actually tried playing some day night. We mocked up some cards and it was a lot of fun. And I'm like, you know, I mean, I, I, I understand that we like it's this versus double faced cards don't have cards are more exciting and, and sexier, but I'm like, this is, this is pretty fun. And so I said, OK, maybe, maybe we could find a place to use this. I think it's kind of cool.</v>
+
+00:05:11.020 --> 00:05:38.090
+<v Mark Rosewater>OK, so then flash forward a little longer until we get to midnight hot vision design. So Ethan Fleischer was the lead vision designer and the team, let's see, the team was Ethan Dug Byer George Fan are knee James Rose, James Wyatt and myself. Both Doug and James were from the creative team and I I don't think they overlapped. I think there are different times</v>
+
+00:05:39.860 --> 00:05:58.690
+<v Mark Rosewater>James is from elsewhere in the company, but he's a cool designer. We use him from time to time. Are you guys would know as the winner of Great Designer Search 3. And then George Fan, who's the creator of Plants Versus Zombies, spent a year at Wizards as sort of filling a bucket list. And it was great fun having George for a year. Anyway, he was on that team as well.</v>
+
+00:06:00.180 --> 00:06:30.350
+<v Mark Rosewater>So early on, like very, very early on. I, I said to Ethan, I go, well, I, I have a suggestion. Here's the day night mechanic. We originally pitched it for original introd fine. And we did do it cuz we did double faced cards. But look, we've been play testing it. We, we in the hackathon, we made some more cards. It's fun. And so Ethan and team played it and they said, OK, we, we agree. It's fun having this track. It's flavorful. And the nice thing about having a track was that you could have multiple things that cared about it sort of said, hey, it's day, Hey, it's night. And then</v>
+
+00:06:30.420 --> 00:06:59.440
+<v Mark Rosewater>you have all sorts of different cards that cared about it. Um, Ethan was a little skeptical about the, the condition to change. Now, I will note when, when we made it originally like, so it had a tracks every three spells it changed. One of the things that day did is they said or say, Knight said, if you're a human werewolf, you become a werewolf. And Dave said if you're a werewolf, you become a human werewolf. Like you, you like turning to Dare Night just changed all werewolves. Like Override only changed all werewolves.</v>
+
+00:07:00.860 --> 00:07:17.590
+<v Mark Rosewater>But anyway, Ethan liked the general structure of day Night, but was dubious about the There's a lot of tracking of the every time you play spell, you have to track and everything. And so we played around with a bunch of different ways to flip conditions, you know, different ways to to change day to night.</v>
+
+00:07:19.600 --> 00:07:26.930
+<v Mark Rosewater>And in the end, the one that kind of worked best for us was what I would call the werewolf mechanic. Now the interesting thing about the whole mechanic, by the way. So</v>
+
+00:07:28.260 --> 00:07:58.450
+<v Mark Rosewater>once we decided we wanted to do double faced cards in original introd, there was the question of, well, how when did humans become werewolves? When werewolf become human and kind of borrowing from the day night will be done the day night. I'd like the idea of when you cast spells that mattered. And so we decided it was kind of cool if no spells or two spells, since those are both things that don't always happen, would be the things that's triggered. And then as we played them became clear both from a gameplay and from a flavor</v>
+
+00:07:58.560 --> 00:08:08.350
+<v Mark Rosewater>10 point that nothing would make you into, you know, into a werewolf and two spells would make you back into a human was the idea and the thought process there was</v>
+
+00:08:10.230 --> 00:08:40.280
+<v Mark Rosewater>it. There was right about the pressures of when you want to turn the werewolf and how many werewolves you had. And then later in the game it became it game harder to turn things back in today because you had less spells in your hand. So anyway, the the and then also the flavor we always liked was night time is when nothing happens or mostly nothing happened. So no spells represents less activity and days when things happen. So 2 spells represents more activity. So we like the flavor. The game played out pretty well. But anyway, once we realized, we said, you know what, we already had this mechanic</v>
+
+00:08:40.400 --> 00:08:49.820
+<v Mark Rosewater>that represents the the day night, essentially, what if we just apply that to the day night structure? And so we did and it played really well.</v>
+
+00:08:50.640 --> 00:08:57.870
+<v Mark Rosewater>And so, um, anyway, so that was one of the earliest things we put into that date night was in the set super early and later became day about night bound.</v>
+
+00:08:59.860 --> 00:09:30.510
+<v Mark Rosewater>Now, I will say just to answer some questions that I've been getting about this, it had always been my, my intent and I, I think the intent of the vision design team that we wanted old and new werewolves to work together. Obviously, that's why we picked the werewolf mechanic as the flip. It did turn out as we got into set design, it drifted a little bit. I think set design realized that there were a few weird things about how, how werewolves had flipped that we could fix. For example, if nobody played a spell, it would flip</v>
+
+00:09:30.580 --> 00:09:54.370
+<v Mark Rosewater>werewolf, but you could take off the turn, cast no spells and then your opponent complain incident at the very last moment and then you wouldn't get your werewolves. And it's not really the intent of just kind of how the template worked out. So they decided to fix that. There's this cool game play where it was night bound. Your Nippon things came on the night bound side. But anyway, I really did push to try to get them lined up. I I,</v>
+
+00:09:55.940 --> 00:10:26.350
+<v Mark Rosewater>I I spent time talking to the rules manager about putting data and making the old rules have debout nightgown. But in the end what happened was it just was a pretty big piece of errata that the the cars were changing significantly that I just lost that fight. And you know, we have the thing about not trying to do functional rattle. We can avoid it. And this was clearly functional rata. I thought it was functional data in a good purpose. I really did want the old, the new werewolves to work together as cleanly as they could.</v>
+
+00:10:26.460 --> 00:10:41.650
+<v Mark Rosewater>They they do work together in the sense that they do have the same flip trigger most of the time. But anyway, that that is why that that Ariada did not happen. OK, so so day night was in the set pretty early on.</v>
+
+00:10:43.170 --> 00:11:15.470
+<v Mark Rosewater>Oh, oh, OK, so others so early on we obviously did the exercise of, OK, we're back on Innistrad. Five previous sets were set on Innistrad. What were the elements we wanted to bring back? Double faced cards clearly were pretty loud. I mean, Avant restored is the one that proves an industry that didn't have double faced cards. And the biggest complaint was from the audience was where the double faced cards, ironically, the reason we didn't do them was there was a lot of worry that people wouldn't like them.</v>
+
+00:11:15.560 --> 00:11:45.430
+<v Mark Rosewater>And so we sort of hedged their bets by not doing them. Absent restored, ironically, people really did like them. And that's the biggest complaint was we didn't have them. But anyway, it was pretty clear we're going to double faced cards. I mean, it's kind of the first of all, we were going to do day night and you can't do date night with double faced cards. I think we're always going even before day night existed, we're going to double faced cards. And so do double faced cards means transform. We would do transform double face cards, unlike the modular ones that we use last year</v>
+
+00:11:45.710 --> 00:11:49.220
+<v Mark Rosewater>in Zendikar Rising and Kaldheim and Strixhaven</v>
+
+00:11:50.090 --> 00:12:12.140
+<v Mark Rosewater>anyway. So we knew early on we're going to do transforming and double faced cards. The other thing we had talked about early on was doing a flashback. I actually my master plan, you hear all the things I tried and failed at. My master plan was I actually wanted to do flashback both in Strixhaven and in</v>
+
+00:12:13.560 --> 00:12:44.090
+<v Mark Rosewater>in midnight hunt, because my thought process was one of the one of the things that's been going on in the changeover from the black model to the non black model is in the the current system, we do a lot more different designs, we're going to a lot more different worlds and there's less continuity in standard. And so one of the things that I've been trying to do is find ways to get more continuity. And so one of the ways, one of the ways to do that is I'm thinking we could just repeat mechanics more. We could, you know, mechanics has previously in standard,</v>
+
+00:12:44.180 --> 00:12:51.990
+<v Mark Rosewater>we could use again in standard. And so my thought process was, oh, and at the time, this is important,</v>
+
+00:12:53.550 --> 00:13:24.300
+<v Mark Rosewater>the in between them was a corset, which what was going to be a corset, there's a period of time where the where the dungeon Dragons sat was a dungeon Dragons themed corset. And so I was like, OK, well, there's a corset, but these are sort of back-to-back. I mean, if you count non corsets. But as dungeon Dragons became more of a thing, unless of course that like, well, is it weird to have flashback and then not have it and then have it again, You know, they weren't really consecutive to each other. And I'm like, but you know, we just have the same thing,</v>
+
+00:13:24.370 --> 00:13:27.720
+<v Mark Rosewater>two sets. And I really like the idea of the flashback was</v>
+
+00:13:28.650 --> 00:13:59.020
+<v Mark Rosewater>just use very differently in the two sets. You know, flashback in Strixhaven is all about spells mattering and getting to cast multiple spells. And then it it's more about graveyard manipulation and stuff. It just it both sets would like it both sets could use it, but it there was slightly different anyway, anyway, I lost that out. One of the things by the way, I will mention one of the things that we did in Strix Haven when we had when we had flashback in it is we did multi colored spells with flashback</v>
+
+00:13:59.120 --> 00:14:09.410
+<v Mark Rosewater>as that is not something we we hadn't previously made flashback, multicolor flashback spells. So interestingly, when it got moved to Innistrad or to Midnight Hunt,</v>
+
+00:14:10.950 --> 00:14:41.070
+<v Mark Rosewater>some of that got carried over so that the idea of having multi colored spells actually came from them being in Strixhaven. But once they got moved, they're like, ohh, we haven't done multicolor. That might be cool to do multicolor that that's kind of where that came from anyway. So I'm putting flashback spells when no one thought that it was one of those things where like we could do flashback. Yeah, let's do flashbacks. So flashback and transform and double face cards were in very early day. Night was happened very early. OK, so now let's see, we have a couple of them</v>
+
+00:14:41.340 --> 00:14:45.700
+<v Mark Rosewater>here that weren't that went through a little more rigmarole. So let's talk about Covin.</v>
+
+00:14:46.880 --> 00:15:16.090
+<v Mark Rosewater>So in the original, the original mechanic we had, so the creative team had always had the story of the humans turning disorder, witchcraft to try to find an answer for the monitors. Like one of the ongoing stories, you know, the ongoing sort of struggle, if you will, of Innistrad is that humans are being attacked on all sides by monsters and how they're going to do that. For a while. Avison helped them, but bad things happen to Avison. And while there still are some angels that they're, they're not quite as protected by the angels as they once were.</v>
+
+00:15:16.610 --> 00:15:34.680
+<v Mark Rosewater>So the idea that they played around with the creative played around with is what if they turn to using magic and using witchcraft? And so that became a big part of the story. So we were really trying to find a way to represent that flavorfully. So the the earliest thing we tried, which I think was Aries mechanic was I don't remember the name of it.</v>
+
+00:15:36.200 --> 00:16:07.510
+<v Mark Rosewater>I'll just call it witchcraft. I remember the name. But the idea was it was like a kicker spell, except in order to kick the spell, you had to tap 3 creatures. So the idea was, you know, do damage, but you have three creatures. It does more damage or damage might be bad examples since it was centered in white green, it was human, but or you know, giant growth growth more or whatever when it turned out was that just tapping 3 creatures was a little too much of A cost. And so it didn't quite play out right. And so they tried a bunch of different versions of it,</v>
+
+00:16:07.620 --> 00:16:14.760
+<v Mark Rosewater>like that's what Vision Vision handed that over, Vision handed that mechanic over and then it got changed in set design.</v>
+
+00:16:17.390 --> 00:16:19.170
+<v Mark Rosewater>So the,</v>
+
+00:16:23.090 --> 00:16:51.310
+<v Mark Rosewater>so since I was trying to figure out, OK, we like the idea that you care about 3 creatures, but tapping them is too much of A cost. So they're exploring like, OK, well, what if there's some threshold? Rather than having to tap them, you just had to have some threshold. And so they experimented with different thresholds trying to figure out like what kind of thing they need to do to balance it. In the end, they came across having different powers. That's like something that like, okay, most decks like one of the things is, you know, like they talk about getting</v>
+
+00:16:51.380 --> 00:17:13.120
+<v Mark Rosewater>the humans or like like other thresholds. But the thing they liked about different powers was it was something decks could do. And if something you can manipulate with cards, you could have plus 1 + 1 counters and things. And it just seemed like it was something that you could care about, but in a way that the deck of good naturally and you can make cards that can make it a little bit better. And so witchcraft don't turn to coven.</v>
+
+00:17:15.120 --> 00:17:31.210
+<v Mark Rosewater>And I think they tried. I mean, I I wasn't on the set design team. I know we vision handed over the witchcraft variant, the the kicker tap through creatures and they tried a bunch of different things. So they might have tried a bunch of different things before they landed on cabin, but that's how they ended up with Covin.</v>
+
+00:17:33.310 --> 00:17:34.780
+<v Mark Rosewater>OK, next,</v>
+
+00:17:35.980 --> 00:17:39.730
+<v Mark Rosewater>decayed. So this is an interesting story. So</v>
+
+00:17:41.020 --> 00:18:11.250
+<v Mark Rosewater>decayed creature tokens, decayed the mechanic, if you will, two things. One, it wasn't made in Midnight Hunt design, and two, it wasn't really made to be a keyword thing. So what happened was this was in Crimson Valves. I led the vision design for Crimson Valve and we were trying to figure out what to do with the other vampires, with the zombies. And one of the things we wanted is we really liked the idea. Like if you look at pop culture zombies, which is what we're trying to capture, there really is a sense,</v>
+
+00:18:11.320 --> 00:18:41.400
+<v Mark Rosewater>well, the danger of the zombie is not the individual zombie, right? Like individual zombie, they're slow, they're dumb. It it's the horde of zombies. And we had done a lot in previous sets of really trying to play up. But one of the things we found was that a lot of the way the strategy is played out was you tended to use your zombies just gum up the board and sometimes once you got control, you attacked the zombies. So it did happen some of the time, but we were wondering if there are ways to get you to attack with zombies rather than just as an end state wind condition all the time. Like there's</v>
+
+00:18:41.470 --> 00:19:11.980
+<v Mark Rosewater>they get attacked by zombies earlier than that. And so one of the questions was how do we get hordes of zombies? How can we make zombie decks have hordes of zombies? And the one thing we realized was that blocking was kind of problematic. That blocking really is what gummed up the board. So like, OK, well, what if we made zombies? So the first version we tried didn't block. There's what we some tokens that say can't block. And we tried that. And I mean, obviously you were aggressive with them because, well, they can't block and there was something cool there, but they still were</v>
+
+00:19:12.060 --> 00:19:42.810
+<v Mark Rosewater>little bit too strong. Like we couldn't make that many of them. Like it obviously kept you from being defensive with them, but it really made people sort of a little bit more aggressive than that was the intent. And it also it part of what we were trying to do was make something that we could let you make more zombies and it was a little bit still too good. So the next idea came up with is, OK, what if we made them more one shot rather than continuous? What if the idea was you make these zombies, but it's not the zombie keeps hitting them. It's like it hits them once,</v>
+
+00:19:42.890 --> 00:19:56.830
+<v Mark Rosewater>hit someone then falls apart or whatever. And so he came up with the idea of okay, camp lock and you know, it's destroyed after, after, after, after does combat damage, then it's destroyed or sacrifice stronger how it's totally ordered.</v>
+
+00:19:58.300 --> 00:20:28.400
+<v Mark Rosewater>Anyway, we tried that and it was it was really interesting. It was one of the like, one of the things I love when you're doing design is when you come up with something and it just makes you think in ways you've never thought before. And what we found with the kid was like, is it a creature? Is it a spell? Is it a temporary effect? Like it's, it's this weird crap. I mean, like it's a creature in the sense that it triggers creature things and you can sacrifice it as a creature. And I mean, it's a creature in some ways, but in other ways a little more like.</v>
+
+00:20:28.470 --> 00:20:38.890
+<v Mark Rosewater>Functional spelling is a one shot of fact, like it really is this weird hybrid of a different thing, which was really cool and fun and the more we played with it, the more we really enjoyed it.</v>
+
+00:20:40.470 --> 00:20:42.370
+<v Mark Rosewater>But anyway, um,</v>
+
+00:20:43.770 --> 00:21:12.300
+<v Mark Rosewater>so I should stress that when we made midnight hunt, we did not know Crimson Vow was coming, that at the time we made midnight envision design, there was no Crimson Valley didn't exist yet. The next set was going to be Kamogawa and, and you know, in the winter and in, in its normal slot. And then I won't get into the deep rigmarole here, but we decided that we wanted to change out the premier schedule and have a, a set in November. And there's a lot of discussion about what should that be</v>
+
+00:21:13.370 --> 00:21:24.970
+<v Mark Rosewater>when we get to Crimson Vow, I'll get more into this story. But anyway, in the end, we decided to make sense to have it also in industrywide. Once we did that, we then did Vision design on Crimson Vow and</v>
+
+00:21:26.860 --> 00:21:36.440
+<v Mark Rosewater>I think when they were doing basically what happened was they were doing set design on Midnight Hunt while we were finishing up, I think Vision Design And</v>
+
+00:21:38.290 --> 00:21:40.360
+<v Mark Rosewater>I think what happened was,</v>
+
+00:21:41.240 --> 00:22:12.230
+<v Mark Rosewater>um, they needed something for the. I think they saw what we had that it looked at what we had done and realized that there's, there's some synergies with how they were building the sat with decayed. And So what ended up happening was they took decade from Crimson Vow and then there was a, there was a different mechanic for the spirits that ended up going to 2 Crimson Vow. So they're kind of was a swap made where they took the zombie mechanic from Crimson vow but gave up, gave them the</v>
+
+00:22:13.200 --> 00:22:33.770
+<v Mark Rosewater>the spirit mechanic. And the reason that swap was made was each set. We knew the other mechanics in the set and it kind of that swap just worked better with what else was in the set. And so umm, but anyway, so decade counters made their way into midnight hunt. The interesting story behind the scenes, by the way, is</v>
+
+00:22:35.780 --> 00:23:05.370
+<v Mark Rosewater>the vision team was tickled by the Molly thought they were cool. But one thing we notice is they tended to get a a sort of negative first impression because it seems it just seems like such a big drawback, right? It really seems like why would I want creatures that can't block and and get use it once and you know it. It really made it feel like why would I want that? But what the play designers found is as they started playing with it, it really made interesting things come up. It made really interesting play decisions and I think that they finally saw what we saw</v>
+
+00:23:05.450 --> 00:23:17.880
+<v Mark Rosewater>usually and really came on board and it really became to like it. And so I will say, if you are, if you're, if on the surface you've read to Cape counters and said that's it sound like fun, please play them. It really is</v>
+
+00:23:18.590 --> 00:23:32.750
+<v Mark Rosewater>like just the dynamic of what it means, like for here's a really good example, which is I have your opponent as a Tutu, A tutus, not a zombie, but a Tutu creature in play. Now, normally if I attack with a Tutu,</v>
+
+00:23:33.500 --> 00:24:04.050
+<v Mark Rosewater>I mean, maybe they my 22 through, but a lot of times like, OK, one more block my 2232 and they were going to trade and they're gonna go away. Now I get a 22, I I get a Tutu decayed zombie, right? And so now if I attack now my opponent has interesting decision. It's like, why couldn't stop and trade with it, but it's going to die anyway. If I don't block it, it's going to die. So I'm not really trading my creature for that creature. That creature is already going away. What I'm trading for is my creature to stop the damage, which is 2 damage. OK, well, that's not nearly as good a trade,</v>
+
+00:24:04.120 --> 00:24:34.140
+<v Mark Rosewater>right? Trading creature creature has more value than trading creatures for damage. So what happens is like, oh, people are less inclined to want to block them. Like like what seems like a drawback has weird advantages at time where it's like, OK, I'm tacking it and you have you have to sort of question whether I'm willing to do, you know, like I'm getting less equity for this. Do I want to still do the block? Anyway, it turned out pretty cool and I'm glad I'm glad it's in the set. OK, next disturb.</v>
+
+00:24:34.470 --> 00:24:37.310
+<v Mark Rosewater>So I think what happened was</v>
+
+00:24:39.620 --> 00:24:45.250
+<v Mark Rosewater>when they gave up, so we came up with mechanic for in in midnight hunt for,</v>
+
+00:24:46.260 --> 00:25:01.770
+<v Mark Rosewater>for the, the, the spirits. It ended up getting traded to criminals. I can't talk about it now because it's not public yet, but it's coming. And then I think set design had to replace it. And I think the idea that came up with was</v>
+
+00:25:03.230 --> 00:25:32.730
+<v Mark Rosewater>basically the idea, is there some way to sort of flash it back, right? Is there some way that one of the cool things is it's a creature, it dies, and then it comes back as a spirit. So the idea that the front face was a creature and the back face was the spirit was flavorfully really compelling. And the question there is how exactly do you make that happen? I think they experimented with like, it's a human and a dies and becomes a spirit, like sort of a built-in transformation. But what they found was that that's pretty powerful. And both sides were kind of weak to make that true.</v>
+
+00:25:34.150 --> 00:25:54.860
+<v Mark Rosewater>And so they ended up deciding is to sort of go down the flashback path of saying, OK, well, what if it's a normal creature when it dies? OK, now you the ability to cast it out of your graveyard. And then the idea is if you ever leaves, it will get exiled sort of. It's a permanent. So that's a function a little bit differently than Flashback, but the same idea that you can only cast at once, that you don't get to keep recasting, you get a cast at once.</v>
+
+00:25:56.640 --> 00:26:20.930
+<v Mark Rosewater>And I do know that I've gotten a lot of feedback about people seem to think the costs are too high. It's funny, we get the same comments on Flashback. The best way I can explain to people is this is the card you're getting on the front of the card is not that far away from just being a card you can play. Usually it's a little less because you are in the backside, but the idea is that I get a creature,</v>
+
+00:26:21.780 --> 00:26:51.630
+<v Mark Rosewater>um, then the creature dies. The fact that I have a card, my graveyard that is active is a lot like drawing the card. It's a lot like when I die, draw card. There's a lot of equity in that. And so we have to sort of weigh how good the cart is that you get to draw. And so much like with flashback, how you have effects that are pretty costly, close to normal. If you do that, the other side has to, you know, be kind of expensive to flashback and</v>
+
+00:26:51.740 --> 00:27:17.180
+<v Mark Rosewater>it's just one of those things where it's just more valuable than you realize. It's just slightly better thing than you realize. And so we have to cost for it accordingly. I think when you play it, you will find that ohh, well, I got my creature, it died and then, hey, later in the game when I would have nothing because you get a creature and dies. All of a sudden I, I have this resource that I can access and the fact that it's a little more expensive than would be in my hand and to be not that big a deal. So,</v>
+
+00:27:18.580 --> 00:27:48.770
+<v Mark Rosewater>you know, I, I, I do like disturbing and it's super flavorful. I really like how it plays. OK, Next up, investigate. So I think when we made that list of what mechanics to bring back, we did talk about investigate and I think in design vision design, we put two cars with investigators very just a little tiny sampling. And the idea was it's kind of cute people like, you know, people like investigating. It's flavorful and yeah, maybe just a little tiny bit. Set design basically took that and</v>
+
+00:27:48.880 --> 00:28:01.960
+<v Mark Rosewater>they actually added three. I think there's five in the print. It's that. So they added a little bit, but not a button, you know, not a lot. And it it wasn't a archetype, you know, it wasn't, it didn't play a large role in limit. It just kind of a nice flavorful thing that got added</v>
+
+00:28:03.320 --> 00:28:18.920
+<v Mark Rosewater>and with which brings us to the point of let's see, we have Dabo Nightbound, we have Coven, we have disturbed, we have decayed, we have flashback, we've investigated, we have transformed. That said mechanics. That's a lot of mechanics. It is a lot of mechanics. I will say this one is</v>
+
+00:28:20.530 --> 00:28:24.020
+<v Mark Rosewater>I I do think databound nightbound is a lot like kind of like</v>
+
+00:28:24.720 --> 00:28:38.100
+<v Mark Rosewater>the werewolf. Like the big difference is players tend to count things. We name where a lot of times magical have sort of mechanics, but we don't name them like day bound up as I decayed</v>
+
+00:28:38.750 --> 00:28:57.360
+<v Mark Rosewater>all through visions and it it just the car just said it did that. It wasn't labeled. It wasn't it wasn't a named thing. And I think they ended up doing that because they there's some cool designs that added it to existing cards rather than just being on the creatures. And so that allowed them to sort of add the ability. So Decayed got to keyword.</v>
+
+00:28:59.220 --> 00:29:00.210
+<v Mark Rosewater>I think</v>
+
+00:29:02.240 --> 00:29:16.880
+<v Mark Rosewater>Disturbed didn't have a key early on. It was just sort of like, just like, but like ohh. But it's flavorful, you know? So there's some things that were in the set that we didn't that like didn't necessarily get keyword in the head words associated with them, but they decided it made sense to do that. So this is the stuff that, like</v>
+
+00:29:17.770 --> 00:29:27.820
+<v Mark Rosewater>most of the things that does is labeled and that is not true for all steps. So part of it is part of the reason it seems so high is there's some unlabeled things that here are labeled. Another thing is it is a little high,</v>
+
+00:29:29.080 --> 00:30:00.340
+<v Mark Rosewater>you know, there's a bunch of things going on. I, I, I think that some of it, like investigate in flashback are, are pretty established mechanics that aren't very complicated mechanics. Like it's not that hard to understand. And even something like decade. I mean, it's new, but I mean, if you read it, it's, it tells you what it does. It's not very confusing. So I mean, none of these, none of these mechanics are like none of these are mutate or morph or soul bond. Like there's mechanics we make that are like, OK, there's a lot going on. I have to understand it.</v>
+
+00:30:00.440 --> 00:30:10.290
+<v Mark Rosewater>These are not that. And so I think, I think they were flavorful. And you know, I think we're a little on the high end. I wouldn't expect 7 mechanics or seven named mechanics all the time.</v>
+
+00:30:11.550 --> 00:30:14.750
+<v Mark Rosewater>But anyway, that is all the mechanics. So we,</v>
+
+00:30:15.840 --> 00:30:38.990
+<v Mark Rosewater>we had a lot of fun making this ad. I mean, it's, uh, I have a soft spot in my heart for Innistrad, one of my babies from long ago. So it is fun to come back. It's amazing. This is our third trip, You know, the, the, the behind the scenes to I gotta, I gotta get my desk room here. But it took a while for me to get industrial made. There was a lot of skepticism industry Rod, and</v>
+
+00:30:40.370 --> 00:30:54.640
+<v Mark Rosewater>it is funny to go from, you know, sort of like begging people to make it to like this is our third trip back. So there's something very satisfying about that. So I do enjoy that. Anyway, guys, I hope you enjoyed this jaunt through the design of Midnight Hunt.</v>
+
+00:30:56.200 --> 00:31:17.070
+<v Mark Rosewater>It was fun fun going back and thinking about it and hopefully it's easy you for for Crimson the Crimson valid story to come because obviously there's a lot of interconnectivity between the two sets. But anyway, I can see my desk. So we all know that means into the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. I'll see you guys next time. Bye bye.</v>

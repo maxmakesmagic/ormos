@@ -69,17 +69,13 @@ Jan 14 2022
 
 ##### #897: ROE with Brian Tinsman
 
-##### #897: ROE with Brian Tinsman
-
 33:39
 
 In this podcast, I sit down with Designer Brian Tinsman to talk about the design of *Rise of the Eldrazi*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3) 
+[Listen and read the transcript](/podcasts/791eaddc54d516240e9a88cbe7ab737a68f1937bcdbaf19e5b77a8c6eb71a2a2) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork897_riseoftheeldraziwithbrian_n2sdy23D.mp3)
 
 Jan 14 2022 
-
-##### #898: 2017
 
 ##### #898: 2017
 
@@ -87,27 +83,23 @@ Jan 14 2022
 
 In this podcast, I talk about the year of *Magic* in 2017.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3) 
+[Listen and read the transcript](/podcasts/33733cac5c38b75752faf69418b5dc551ab3ab619a16c9b76cfe948fb9aa80d6) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork898_2017_J23hnsuy.mp3)
 
 Jan 7 2022 
-
-##### #896: Urza's Cards
 
 ##### #896: Urza's Cards
 
 In this podcast, I talk about the design of every card with "Urza" in its name.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3) 
+[Listen and read the transcript](/podcasts/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3)
 
 Jan 7 2022 
 
 ##### #895: Mirage with Bill Rose
 
-##### #895: Mirage with Bill Rose
-
 I sit down with Vice President Bill Rose to talk about the design of *Mirage*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork895_miragewithbill_237shywe.mp3) 
+[Listen and read the transcript](/podcasts/3a930cd36b5fc6f4d5db5ebbe746c05a729f5f0798c13c7ba1b39db6e55c9e7e) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork895_miragewithbill_237shywe.mp3)
 
 Dec 17 2021 
 
@@ -121,17 +113,13 @@ Dec 10 2021
 
 ##### #894: Maro Teasers
 
-##### #894: Maro Teasers
-
 30:10
 
 I talk about the history of my set teasers and talk about how I make them.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3) 
+[Listen and read the transcript](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)
 
 Dec 10 2021 
-
-##### #893: Shadowmoor with Devin Low
 
 ##### #893: Shadowmoor with Devin Low
 
@@ -139,11 +127,9 @@ Dec 10 2021
 
 I sit down with Designer Devin Low to talk about the design of *Shadowmoor*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3) 
+[Listen and read the transcript](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3)
 
 Dec 3 2021 
-
-##### #892: Lessons Learned – Throne of Eldraine
 
 ##### #892: Lessons Learned – Throne of Eldraine
 
@@ -151,11 +137,9 @@ Dec 3 2021
 
 I had an in-person playtest at Wizards to attend, so I'm actually driving to work after twenty-plus months (I'm not in the office full time yet, so there'll be a bunch more at-home podcasts). During my drive, I share the lessons I learned from designing *Throne of Eldraine*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3) 
+[Listen and read the transcript](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3)
 
 Dec 3 2021 
-
-##### #891: Tempest with Richard Garfield
 
 ##### #891: Tempest with Richard Garfield
 
@@ -163,7 +147,7 @@ Dec 3 2021
 
 I sit down with Richard Garfield to talk about the design of *Tempest*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3) 
+[Listen and read the transcript](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3)
 
 Dec 3 2021 
 
@@ -179,17 +163,13 @@ Nov 24 2021
 
 ##### #890: Ravnica & RTR Storm Scale
 
-##### #890: Ravnica & RTR Storm Scale
-
 33:17
 
 I go through all the guild mechanics from original *Ravnica* block and *Return to Ravnica* block to discuss what chance each has in returning to a premier set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3) 
+[Listen and read the transcript](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
 
 Nov 24 2021 
-
-##### #889: Secret Lair with Mark Heggen
 
 ##### #889: Secret Lair with Mark Heggen
 
@@ -197,27 +177,23 @@ Nov 24 2021
 
 I sit down with Producer Mark Heggen to talk about the creation of the *Secret Lair* product line.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3) 
+[Listen and read the transcript](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
 
 Nov 19 2021 
-
-##### #888: Crimson Vow Design
 
 ##### #888: Crimson Vow Design
 
 I walk through the larger design story of *Innistrad: Crimson Vow*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3) 
+[Listen and read the transcript](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
 
 Nov 19 2021 
 
 ##### #887: Crimson Vow with Chris Mooney
 
-##### #887: Crimson Vow with Chris Mooney
-
 I sit down with Designer Chris Mooney, and we talk about the design of *Innistrad: Crimson Vow*, especially some of the top-down card designs for Vampires and weddings.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3) 
+[Listen and read the transcript](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
 
 Nov 12 2021 
 
@@ -235,35 +211,27 @@ Nov 12 2021
 
 ##### #885: Amonkhet with Ethan Fleischer
 
-##### #885: Amonkhet with Ethan Fleischer
-
 In this podcast, I sit down with R&D member Ethan Fleischer to talk about the design of *Amonkhet*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3) 
+[Listen and read the transcript](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3)
 
 Nov 5 2021 
-
-##### #884: Color Pie Changes 2021, Part 2
 
 ##### #884: Color Pie Changes 2021, Part 2
 
 This is part two of a two-part series where I go over the various changes to the color pie as outlined in the 2021 Mechanical Color Pie article.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3) 
+[Listen and read the transcript](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)
 
 Nov 5 2021 
 
 ##### #883: Khans of Tarkir with Erik Lauer
 
-##### #883: Khans of Tarkir with Erik Lauer
-
 I sit down with Designer Erik Lauer, and we talk about the design of *Khans of Tarkir*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3) 
+[Listen and read the transcript](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3)
 
 Oct 29 2021 
-
-##### #882: Color Pie Changes 2021, Part 1
 
 ##### #882: Color Pie Changes 2021, Part 1
 
@@ -271,11 +239,9 @@ Oct 29 2021
 
 I recently posted an update to my Mechanical Color Pie article. This is part one of a two-part series where I talk about the changes.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3) 
+[Listen and read the transcript](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
 
 Oct 29 2021 
-
-##### #881: Strixhaven with Yoni Skolnik
 
 ##### #881: Strixhaven with Yoni Skolnik
 
@@ -283,6 +249,6 @@ Oct 29 2021
 
 I sit down with Designer Yoni Skolnik, and we talk about the design of *Strixhaven: School of Mages*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3) 
+[Listen and read the transcript](/podcasts/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3)
 
 Load more Podcasts

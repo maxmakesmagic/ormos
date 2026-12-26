@@ -1,0 +1,514 @@
+WEBVTT
+
+00:00:01.240 --> 00:00:07.600
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition.</v>
+
+00:00:08.370 --> 00:00:19.640
+<v Mark Rosewater>OK, so I've been getting together with different designers. and talking about sets we worked on together. So today I've pulled someone from the past. So Shawn Main is here to talk about the design of Kaladesh. Hey, Shawn.</v>
+
+00:00:19.970 --> 00:00:20.660
+<v Shawn Main>Hey, nice to be.</v>
+
+00:00:20.670 --> 00:00:37.020
+<v Mark Rosewater>Here, totally here. So let me give a little background for the audience. So Shawn came in second in the second Great Designer Search from that guided internship from the internship ended up getting a full time job. And how long did you work at Wizards?</v>
+
+00:00:37.410 --> 00:00:38.040
+<v Shawn Main>Six years.</v>
+
+00:00:38.600 --> 00:00:42.100
+<v Mark Rosewater>Six years exactly. So he's he's officially designing games that at.</v>
+
+00:00:42.110 --> 00:00:46.650
+<v Shawn Main>Other places versary of that right now in just about 3 weeks.</v>
+
+00:00:46.660 --> 00:00:50.230
+<v Mark Rosewater>Ohh, is it OK? Yeah. So, I mean, I spoke with you, Shawn.</v>
+
+00:00:51.020 --> 00:00:58.690
+<v Shawn Main>Yeah, I miss you and everyone else there. It was good times and it seems so weird to have been gone for a few years now.</v>
+
+00:00:58.940 --> 00:01:08.140
+<v Mark Rosewater>I know, I know. It's so anyway, we're going to go back back in. So, OK, so let me set up Calabash and then I'm interested. They've heard my take on Kaladesh.</v>
+
+00:01:08.260 --> 00:01:22.000
+<v Mark Rosewater>I'm more interested in your take on I'll jump in. So this product, so this was I think your first time leading a large set, a large. You'd led Magic Origins before this, right?</v>
+
+00:01:23.620 --> 00:01:24.250
+<v Mark Rosewater>Yes.</v>
+
+00:01:24.380 --> 00:01:30.410
+<v Shawn Main>OK, origins and then conspiracy though yeah this this was the first like outside of origins the.</v>
+
+00:01:30.420 --> 00:01:53.090
+<v Mark Rosewater>1st right. So this was the first sort of premier non corset and so you and I actually did it together. So the way it is, I sort of let it for the first half. It was a year long design. I LED for the first six months and you were on the team and then we swapped off and you let for the second six months and I'm still on the team, but sort of the leadership changed to because it was your first time start doing the premiere set. That's that's how we did it.</v>
+
+00:01:53.710 --> 00:01:56.060
+<v Mark Rosewater>So what? What are your memories of of the making of?</v>
+
+00:01:56.070 --> 00:02:20.900
+<v Shawn Main>Kaladesh So my memory is well, I remember like way back when we were doing the block planning for the Bolas Ark and we had penciled in I think just artifact world. And I'm not sure if we had too much other than that. But pretty pretty early on, we kind of had the the 2 themes that we were working with of</v>
+
+00:02:21.920 --> 00:02:44.600
+<v Shawn Main>like you, you wanted to revisit energy and creative was interested in kind of positive inventor world kind of as a flavor. And then I think we are also just kind of fundamentally aware of some of the challenges of artifacts given kind of mirrored in and things and like having too many colorless cards in the course.</v>
+
+00:02:44.610 --> 00:02:51.570
+<v Mark Rosewater>Of so by the way, I think the original pitch was, I mean, was not technically artifact world, it was steampunk world, right?</v>
+
+00:02:51.860 --> 00:03:13.940
+<v Mark Rosewater>Was it specific? Yeah. So the idea was we had never done steampunk. Although the irony is, as Jeremy Jarvis used to joke, it was steampunk without the steam or the punk. But I I think it started as a steampunk set now, which implied artifacts. I mean there was, it definitely was started being an artifact heavy thing, but I think it started from steampunk being the the impetus I believe.</v>
+
+00:03:14.070 --> 00:03:23.810
+<v Shawn Main>OK. Yeah, I can remember some conversations with like Kelly Digges where like, you know, before we'd really figured it out where it was possibly like more focused on kind of capping into</v>
+
+00:03:23.890 --> 00:03:33.350
+<v Shawn Main>the energy supply and stealing it from the I guess we we kept the theme of really the Renegades versus the government. So it was. It was punk esque.</v>
+
+00:03:34.950 --> 00:03:49.870
+<v Mark Rosewater>The other thing that because you did Magic origins, so one of the things that happened very early on was the idea of this being Kaladesh. Now you you actually had done the set that first introduced Kaladesh. So let's talk a smidgen about that. So, Magic Origins, How did Caliph end up in Magic Origins?</v>
+
+00:03:50.530 --> 00:04:20.440
+<v Shawn Main>Yeah. So as part of the the planeswalkers back stories, we needed to figure out, you know, what worlds they came from. And you know, it's it's one of those where we where we see far enough into the future that, you know, this thing is coming. And it's it's was a challenge for us because we we knew so little about it both creatively and mechanically at that point. But we kind of took those really early kind of explorations of what it might be</v>
+
+00:04:20.540 --> 00:04:36.470
+<v Shawn Main>and started seeding in some things. And that's where kind of the the thopter theme in Magic Origins came from is like, well, we don't know much about Kaladesh, but we're confident we're gonna do some artifact creatures. We're gonna lean into these like little little flying gizmos.</v>
+
+00:04:37.100 --> 00:04:50.490
+<v Mark Rosewater>So that's what people understand the timeline. So you had made Magic Origins. We had kind of decided while Magic Origins was being made that Kaladesh would be the steampunk plant. Like we, we had very lightly penciled in steampunk plane</v>
+
+00:04:50.630 --> 00:05:08.570
+<v Mark Rosewater>and then the Chandra's home world being that plane that all sort of started coming together. And then extra work was done during Magic Origins. Like more work was done in Kaladesh than normally we would have put on it because we were throwing forward for ourselves. Like we we decided during Magic Origins that that the steam punk that was going to be Calabash.</v>
+
+00:05:09.750 --> 00:05:28.140
+<v Shawn Main>Yeah. I'm trying to remember if there's like the timelines blur together in my head because we we had a very long predesigned. Where we were looking at the mechanics of Calabash and I can't remember if that actually overlapped origins or or whether it was all kind of this speculative. Do you remember?</v>
+
+00:05:28.190 --> 00:05:39.420
+<v Mark Rosewater>Yeah, it was all posts. So okay, Calendar says this weird thing that we we don't normally have. It was a brand new world, but we had a style guide done like before we started design.</v>
+
+00:05:39.490 --> 00:05:40.700
+<v Shawn Main>Ohh, I forgot about.</v>
+
+00:05:40.710 --> 00:06:09.570
+<v Mark Rosewater>That and that that I mean that never just for the audience, that never ever happens. Like normally it's not television finishes that the style guide even gets made, you know, saying like normally we do work and the style guy gets made after the work that we do not not before it. So like we didn't know 100% that energy was going to be in the set. So when we sat down in when we were doing exploratory and in fact, real quickly. So the set was originally the slot of the set was originally going to be</v>
+
+00:06:09.680 --> 00:06:18.520
+<v Mark Rosewater>what Almond casts. It's gonna be Almond Cat. And then halfway into exploratory, we swapped it. You remember this?</v>
+
+00:06:18.850 --> 00:06:27.490
+<v Shawn Main>I had forgotten that, but you're right because I I remember those real early explorations of what amendment was going to be in and suddenly everything right.</v>
+
+00:06:27.500 --> 00:06:33.140
+<v Mark Rosewater>Well, you, you would sign them for Amen Cat, because you, you would actually spent time growing up in in Egypt, right?</v>
+
+00:06:33.190 --> 00:06:35.920
+<v Shawn Main>I had I had pitched going doing in Egypt set.</v>
+
+00:06:35.930 --> 00:06:39.590
+<v Mark Rosewater>So, right. And that's why you were in this lot, because you were supposed to be leading the Egypt</v>
+
+00:06:40.000 --> 00:06:46.550
+<v Mark Rosewater>and then it changed on us, but we were always sort of midway into it. And so you you got Kaladesh instead of the Egypt said.</v>
+
+00:06:46.960 --> 00:06:49.290
+<v Shawn Main>That's right. I'd forgotten that entirely, Yeah.</v>
+
+00:06:50.360 --> 00:07:00.990
+<v Mark Rosewater>So I think in exploratory design, we talked about energy and we talked about vehicles, both of those like got brought up in exploratory.</v>
+
+00:07:02.220 --> 00:07:06.170
+<v Shawn Main>If we we solved for both of them in in exploratory design.</v>
+
+00:07:06.320 --> 00:07:13.050
+<v Mark Rosewater>Well, we, we solve for energy mostly because there's like three ways to do energy. Do you remember all this to me? Like walked through all the different ways.</v>
+
+00:07:13.060 --> 00:07:21.190
+<v Shawn Main>Remember, yes, making a lot of charts with like, you know, here's the pros and cons of each of these approaches. Have you talked about that in the on the podcast?</v>
+
+00:07:22.760 --> 00:07:27.560
+<v Mark Rosewater>Top Gun depth on that. So we talk a little about that. Do you remember the three different ways?</v>
+
+00:07:28.030 --> 00:07:33.460
+<v Shawn Main>Ohh yeah. So. So we had the three. I remember what we called them, but there was</v>
+
+00:07:35.400 --> 00:07:42.130
+<v Shawn Main>a little bit more like Muradin, where kind of you have charge counters, but you could spend them freely between your different artifacts.</v>
+
+00:07:43.720 --> 00:08:12.680
+<v Shawn Main>And then there was energy as we did it, where it just kind of accumulates in a single single pile on you, the player. And then the third one that at the time I know I really liked was Gizmos, where the artifacts were just artifact tokens that didn't do anything intrinsically. And kind of the energy equivalent was like sacrifice artifacts, which is funny because that, you know, is so much of what food kind of became drain. Yeah.</v>
+
+00:08:13.980 --> 00:08:43.430
+<v Mark Rosewater>Yeah, So what happened was so the the real quick version of the story is I had put energy in original mirrored in and then there was too much in it. And Bill Rose told me I had to take something out. And it was the thing that was easiest to take. It was the least intertwined with everything. And so I took it out and I just been waiting for a place to use it. And then in I think like the very first meeting of exploratory, I was like, guys, this could be where we use energy. Do you remember anything of of my pitch of?</v>
+
+00:08:44.730 --> 00:08:53.460
+<v Shawn Main>I remember, I remember you being excited and we went off and we kind of explored those three directions. I can't remember if there were others that we explored as part of it.</v>
+
+00:08:54.910 --> 00:09:01.050
+<v Shawn Main>And I mean, I think we yeah, we who, who was the team? Do you remember? It was me and.</v>
+
+00:09:01.110 --> 00:09:03.660
+<v Mark Rosewater>Ethan, I know me, you and Ethan's all remember.</v>
+
+00:09:04.350 --> 00:09:04.650
+<v Shawn Main>OK.</v>
+
+00:09:06.160 --> 00:09:36.090
+<v Shawn Main>But yeah, yeah, we did a lot of play tests with the three different versions and a lot of like pros and cons on kind of the, yeah, the charge counters and spending them across cards, which I think has certain, has certain pluses of like, OK, you can disrupt your opponents energy and there's a lot of like, but there was so much micromanagement and so much challenge to looking across the board. And like, OK, that card has four counters, that card has two counters that that output uses 3 counters,</v>
+
+00:09:36.170 --> 00:09:45.470
+<v Shawn Main>got output uses 4 counters. And like being able to figure that out was was so complicated that we we went with kind of the single reserve of energy.</v>
+
+00:09:46.440 --> 00:10:06.930
+<v Mark Rosewater>Yeah, which is interestingly what happened was I knew how we had done it in mirrored in. I didn't tell you guys. I just said here are different ways we can do it and what do you think the right way? And then the team went through the exercise in the end, picked the same way I picked originally, but I didn't tell you because I didn't want to like sort of sway for another way was the better way.</v>
+
+00:10:08.950 --> 00:10:21.890
+<v Mark Rosewater>And then vehicles says memory here. So vehicles have been an idea that had come up numerous, numerous times. And I think we said steampunk world. I think we're like, well, how do we not do vehicles? So what is your memory of early exploration of vehicles?</v>
+
+00:10:23.730 --> 00:10:53.000
+<v Shawn Main>So I know we went through a lot of iterations there too, with a lot that we're focused on kind of the inverse of equipment where like I'm attaching creatures to the vehicle and therefore they're getting kind of like for every creature attached to this, like they're getting some kind of bonus. I was glancing back at things this morning and saw like a hot air balloon. It was like, you know, every, every creature boarded on this has flying things like that.</v>
+
+00:10:54.050 --> 00:11:22.130
+<v Shawn Main>Uh, but yeah, we then, then we went through, through a bunch because we, we kind of shifted more towards what they became. But there were huge questions of like, is it natively an artifact creature? Is it an artifact that like once you get in the car, now the, now the car has power. So yeah, yeah. I can't remember all the versions that we went through though. I don't know if you have memories of other ones.</v>
+
+00:11:22.360 --> 00:11:22.990
+<v Mark Rosewater>Well, so</v>
+
+00:11:23.260 --> 00:11:48.640
+<v Mark Rosewater>here's the big one is we came out of vision with the idea of you somehow crude the vehicle, but we really hadn't settled on how that how that worked quite yet. And then the main way, the way we turned it off to development was crew N meant you had to tap that many creatures, not that much power of creatures, but that many creatures.</v>
+
+00:11:49.230 --> 00:11:50.120
+<v Shawn Main>Oh, that's right.</v>
+
+00:11:50.130 --> 00:11:53.410
+<v Mark Rosewater>Yeah. And what happened was that was causing some</v>
+
+00:11:53.480 --> 00:12:22.140
+<v Mark Rosewater>problems because it made you have to play vehicles that are go wide deck. And then in Exelon we were trying to make lands. We wanted to do double faced lands. And so we wanted you to somehow like conquer the land or something. We ended up not going that direction. But some ideas like you, you find the land or something. I mean, maybe conquer the wrong word, but you find the land and to try to keep it off of vehicles. We did power there. That's right. And then I came back to Ian who at the time</v>
+
+00:12:23.490 --> 00:12:30.110
+<v Mark Rosewater>Erik Lauer Earth and Ian together just like you and I had copy done. They had codon the development and I came to Ian and I said</v>
+
+00:12:32.060 --> 00:12:44.180
+<v Mark Rosewater>we're trying this, you could try this on vehicles. We were trying this here and it seemed to work well and and Ian was a little skeptical at first, but they tried it and then it worked. So that changed.</v>
+
+00:12:44.190 --> 00:13:01.890
+<v Shawn Main>OK, Yeah, the the piece that I distinctly remember is at that time they were just an artifact, not kind of they didn't have the OR no mechanically we were very interested in after that that they were an artifact creature that was dormant</v>
+
+00:13:01.980 --> 00:13:32.260
+<v Shawn Main>unless you hit tapped the the the right number, the right power of creatures. And Jeremy at that time was like, no, it shouldn't be an artifact creature. It should be an artifact. And we're like, ohh, OK, that's that might be challenging. Now we have to hide the power and toughness box inside the frame of the card. And I, I think it was me, although I hate to steal credit here, if it was someone else said,</v>
+
+00:13:32.340 --> 00:13:32.770
+<v Shawn Main>uh,</v>
+
+00:13:34.000 --> 00:13:52.530
+<v Shawn Main>well, let's, let's just put it on the card anyway. We've never done that before. That's, that's a little bit weird and unique. That might serve the fact that they're, you know, that this it's this special card type a little bit better because we haven't done anything quite like that before with giving power and toughness, even though it's not natively an artifact creature.</v>
+
+00:13:53.140 --> 00:14:03.990
+<v Mark Rosewater>Yeah, I mean, we, we ended up having to make a frame for it. Yeah, we got the version. We talked for a long time, right. It was always an artifact creature. You just couldn't attack or block with it until you crude it.</v>
+
+00:14:04.200 --> 00:14:16.220
+<v Mark Rosewater>And then, right, I remember that might have been Jeremy. I remember exactly who made us like it was decided that it should not be a creature until you sort of turn it on. And then when someone's driving it, now it's like a creature.</v>
+
+00:14:16.530 --> 00:14:34.110
+<v Shawn Main>Yeah, I believe that came from creative because we we had talked about that, but at the time we've been kind of nervous because like, oh, now you get this extra value of like it's, it's protected from sorcery speed removal and things like that. And I mean, I think it ended up being</v>
+
+00:14:34.180 --> 00:14:38.140
+<v Shawn Main>the right call. They're just like you. You end up with something a little bit more unique now.</v>
+
+00:14:39.570 --> 00:14:46.800
+<v Mark Rosewater>OK. So let's talk about the other mechanics that we talked about energy, talked about vehicles. What is your memory of Fabricate?</v>
+
+00:14:48.390 --> 00:14:49.580
+<v Shawn Main>So Fabricate,</v>
+
+00:14:51.880 --> 00:14:58.990
+<v Shawn Main>I don't remember where in the process it came, but we were looking for sort of modular mechanics that,</v>
+
+00:15:00.760 --> 00:15:12.070
+<v Shawn Main>you know, we we thought could kind of represent the inventor flavor and let the player be a little bit clever, let the they could like tie into other things. And so</v>
+
+00:15:13.420 --> 00:15:38.810
+<v Shawn Main>he we had fabricate as kind of this, you know, either I've built, you know, used my, my gear to build myself a little buddy or have used it to build myself like a ray gun or whatever it is. And that that was kind of trying to get at that, that core inventor flavor. I think for a while they were sockers to kind of fit in with like the magic origins. Yeah.</v>
+
+00:15:38.820 --> 00:15:43.100
+<v Mark Rosewater>They started. They started as thought. They started stopped ears because we're trying to match Magic Origins,</v>
+
+00:15:43.590 --> 00:16:13.820
+<v Mark Rosewater>but flying was too good. You you always picked the flying. So here's here's what I believe happened. So here's my my. So we were in a meeting and we were trying to figure out what are we knew we were missing a mechanic. We thought we were missing a mechanic. And so I wrote up on the board all the like, what were the team like? We brainstormed and wrote up on the board all the things we needed. So we had like a list of all the criteria that the mechanic needed to have. And then I was spitballing in the meeting and I said, how about this? And then</v>
+
+00:16:13.890 --> 00:16:20.370
+<v Mark Rosewater>he's like, yeah, that's that's pretty good. So it was just me spitballing in the meeting based on the list of criteria we'd written on the on the board,</v>
+
+00:16:22.100 --> 00:16:22.790
+<v Mark Rosewater>but.</v>
+
+00:16:23.640 --> 00:16:29.290
+<v Shawn Main>Do you remember the mechanics that we we didn't end up using because we had a few that we pursued for?</v>
+
+00:16:29.300 --> 00:16:33.570
+<v Mark Rosewater>Awhile. Well, let's let's talk about those. That's what one mechanics didn't we use, Shawn.</v>
+
+00:16:34.320 --> 00:16:38.880
+<v Shawn Main>So the two that stand out in my memory that we really spent a long time with,</v>
+
+00:16:40.120 --> 00:16:58.590
+<v Shawn Main>that one was reverse engineer. That was really cool. Was like as a kicker on things, make a temporary copy of an artifact you control, which which was a super, super cool mechanic for getting it to feel it was just</v>
+
+00:16:59.960 --> 00:17:13.900
+<v Shawn Main>boy, there were so many level levers that we couldn't deal with there. And you know, copying and inherently is a is a challenging mechanic to develop. It kind of became what we did come back to it for syphilis.</v>
+
+00:17:13.910 --> 00:17:22.250
+<v Mark Rosewater>Ability, right? That's exactly. So here's ability was us making a nod for it. Well, this used to be a whole mechanic, but I guess we'll just make it up one ability on the planeswalker.</v>
+
+00:17:22.660 --> 00:17:27.080
+<v Shawn Main>And that kind of shows where they're developmental challenges given syphilis history.</v>
+
+00:17:27.090 --> 00:17:28.610
+<v Mark Rosewater>Yeah, yeah. No, no,</v>
+
+00:17:29.940 --> 00:17:37.500
+<v Mark Rosewater>he wants to Healy was us making a throw to OK, this is a cool ability. Maybe we can't do as a whole mechanic, but you know, it would be cool on a plane flocker, so.</v>
+
+00:17:37.570 --> 00:17:42.380
+<v Shawn Main>Yeah, he's a super fun, fun mechanic in those early playtests, we just knew.</v>
+
+00:17:42.430 --> 00:17:48.380
+<v Mark Rosewater>You know, Oh yeah, it was, it was a really fun mechanic. It just caused endless headaches for play design so.</v>
+
+00:17:49.060 --> 00:17:52.050
+<v Shawn Main>And then the other one that we spent a lot of time with,</v>
+
+00:17:53.500 --> 00:17:54.640
+<v Shawn Main>remember what we called.</v>
+
+00:17:54.650 --> 00:17:56.560
+<v Mark Rosewater>It we called it inventions, I believe.</v>
+
+00:17:56.610 --> 00:18:23.520
+<v Shawn Main>Inventions. OK, yeah, where you had kind of a subtype of artifact that would go in your sideboard and you could invent them into your hand. So it was like, you know, using your sideboard as kind of your your pool of things that you could invent. And that was another one that went really, really far into the process. And I remember it was like really at the handoff with kind of the,</v>
+
+00:18:23.610 --> 00:18:27.090
+<v Shawn Main>the development team where we,</v>
+
+00:18:27.790 --> 00:18:43.440
+<v Shawn Main>we were starting to see what those cards were going to need to look like to be at all balanced. And we had like 5 minute, 2 twos. And it was like, ohh, this is this is not getting at the inventor flavor if you're making these really crummy looking cards.</v>
+
+00:18:43.530 --> 00:18:58.680
+<v Mark Rosewater>Well, let me let me let me explain a little for the audience. What does mechanic how it worked is so there are a whole bunch of artifacts that they didn't need to go on your deck. I think I think they they had mana cost. You put them in your deck, but the idea was when you invented,</v>
+
+00:18:58.790 --> 00:19:17.620
+<v Mark Rosewater>you could go get anyone of these inventions. And the idea was that the flavor I think was like there's all sorts of doodads and tools and whatever, and you, the inventor at you can make whatever you need to in the moment to help you. And so the idea was that instead of getting, instead of like being a tutor for a specific thing, it was this broad category of things.</v>
+
+00:19:19.280 --> 00:19:24.130
+<v Mark Rosewater>And by the way, so it did get handed off like it didn't get caught till the 1st month of development</v>
+
+00:19:25.340 --> 00:19:27.720
+<v Mark Rosewater>because development came to us and said</v>
+
+00:19:28.910 --> 00:19:41.030
+<v Mark Rosewater>energy is very complex, inventions that is very complex. We can do one of them. Which would you prefer? And then we're like we have to do energy. Energy was more core to what was going on than inventions.</v>
+
+00:19:42.150 --> 00:19:57.460
+<v Shawn Main>Yeah, yeah, inventions was a was a cool idea that I mean maybe maybe someday would be able to find a version that works, but it was it was a challenging mechanic in that same way. And yeah, we had so many things that were kind of high complexity, high, like,</v>
+
+00:19:59.550 --> 00:20:05.860
+<v Shawn Main>like required a lot of like thought from the player. And yeah, yeah, energy was the core thing that the set was about.</v>
+
+00:20:05.870 --> 00:20:28.620
+<v Mark Rosewater>So, yeah, I mean, it's in that I will say this inventions was mega cool. It had had we, I mean development basically said that these are both really interesting mechanics and we could make one of them work. And then they just energy like we had woven energy into the the creative like energy was so like key to everything that there's just no way we could remove it. Remove</v>
+
+00:20:28.690 --> 00:20:31.130
+<v Mark Rosewater>energy so that that wasn't really decision.</v>
+
+00:20:31.990 --> 00:20:33.240
+<v Shawn Main>The Steam part of Steam.</v>
+
+00:20:33.420 --> 00:20:34.530
+<v Mark Rosewater>Yes, it was.</v>
+
+00:20:34.600 --> 00:20:35.100
+<v Shawn Main>Yeah.</v>
+
+00:20:36.850 --> 00:20:46.580
+<v Mark Rosewater>OK. So we talked about energy, we talked about vehicles, we talked about fabricate and we talked the two mechanisms that didn't make it any other sort of</v>
+
+00:20:47.910 --> 00:20:49.400
+<v Mark Rosewater>themes on the site. You remember</v>
+
+00:20:50.130 --> 00:20:51.320
+<v Mark Rosewater>the other things that like.</v>
+
+00:20:53.010 --> 00:21:15.180
+<v Shawn Main>Well, I can remember a couple others that kind of kind of got mostly cut along the way. We, we had the flavor of, you know, the World's Fair and we spend a lot of time trying to do some top down designs there that didn't end up making it in that were like prizes of you. You take an action and you start accumulating. Like</v>
+
+00:21:16.620 --> 00:21:31.890
+<v Shawn Main>if you take the action enough, you get a prize for having, you know, won the competition. And I think there's one or two enchantments in the set that are kind of the the remnants of that cycle, but that that ended up getting cut. And</v>
+
+00:21:32.810 --> 00:21:35.520
+<v Shawn Main>there was a bounce stuff to my hand theme</v>
+
+00:21:36.190 --> 00:21:41.650
+<v Shawn Main>that worked really well with fabricate and really well with energy and and some of that is still there, but I think</v>
+
+00:21:43.100 --> 00:21:47.930
+<v Shawn Main>either revolt explored that a little bit more in the in the final, final version.</v>
+
+00:21:48.040 --> 00:21:59.950
+<v Mark Rosewater>Yeah, I mean, some of the ideas that we had got pushed either Revolt picked up some of the themes that we played around a little bit. Ohh. Here's something else that we tried to put in the set that didn't end up making the set proliferate.</v>
+
+00:22:01.250 --> 00:22:01.660
+<v Shawn Main>OK.</v>
+
+00:22:01.670 --> 00:22:02.120
+<v Mark Rosewater>Yes, I.</v>
+
+00:22:02.130 --> 00:22:27.360
+<v Shawn Main>Mean we we explored that for a little while, either revolt when even further that they know they they carried through for a long time, but I think they ran into the same problem we did where it was. Well, this looks cool because you've got all these plus 1 + 1 counters and energy. But like this is a bad way to get energy. So it's all about, you know, spread out some plus 1 + 1 counters and and get use it that way.</v>
+
+00:22:27.650 --> 00:22:31.710
+<v Mark Rosewater>Yeah, I think actually Fabricate ended up taking the slot.</v>
+
+00:22:31.790 --> 00:22:38.490
+<v Mark Rosewater>They proliferate held like proliferate was in the set for a little while. We pulled it out and then the vacuum of that made us make Fabricate.</v>
+
+00:22:39.560 --> 00:22:43.230
+<v Shawn Main>OK, yes, I that sounds correct to me, Yeah.</v>
+
+00:22:45.440 --> 00:22:50.250
+<v Mark Rosewater>OK. So what is the other interesting thing about Kaladesh was</v>
+
+00:22:51.950 --> 00:22:56.150
+<v Mark Rosewater>we were trying to do this inventors fair like so early on.</v>
+
+00:22:57.070 --> 00:23:25.090
+<v Mark Rosewater>OK, so for Magic Origins, they had made Kaladesh and they made it very bright. Like like one of the things that Jeremy Jarvis, who was the art director of the time was very thought was very important was a lot of times when you see steampunk, it's done very dark and very like pessimistically. And he really wanted to do it optimistically, not pessimistically. And Magic had done a lot of really downbeat worlds. And we, we kind of felt like it was time for an upbeat world where.</v>
+
+00:23:25.100 --> 00:23:26.980
+<v Shawn Main>We knew that was coming. So</v>
+
+00:23:27.380 --> 00:23:28.810
+<v Shawn Main>yes, contrast there.</v>
+
+00:23:28.820 --> 00:23:43.120
+<v Mark Rosewater>Yeah. And so one of the things that happened early on was this idea of they had come up with this idea of this inventors fair. And I, I think from very, very early on, the idea of feel like an inventor was something that I was pushing from super early.</v>
+
+00:23:44.650 --> 00:23:51.450
+<v Mark Rosewater>So I also know we spent a lot of time like just try to come up with individual just crazy weird artifacts when you remember that.</v>
+
+00:23:52.460 --> 00:24:02.490
+<v Shawn Main>Ohh, yeah. I mean, we, we, we spent a bunch of time we made kind of like an updated version of the, the stations that fit together and</v>
+
+00:24:03.680 --> 00:24:06.620
+<v Shawn Main>they have a bunch of just like, you know,</v>
+
+00:24:09.090 --> 00:24:14.780
+<v Shawn Main>top down or like, you know, just mechanically cool artifacts That I think</v>
+
+00:24:16.410 --> 00:24:37.960
+<v Shawn Main>the, the one that stands out the most that that made it into the set was either flux reservoir that I believe was a dud buyer card that just tickled us so much. The like, that's the one that I'm every time you cast a spell, you gain a life or every spell you've cast, and then you pay 50 life to deal 50 damage. And that</v>
+
+00:24:40.270 --> 00:24:46.630
+<v Shawn Main>that Pay 50 Lifeline was just so entertaining to everyone that we were. We fell in love with that card.</v>
+
+00:24:47.920 --> 00:25:03.350
+<v Mark Rosewater>Yeah, my go ahead, sorry. Go ahead. I was gonna say my my contribution. I remember that the one of the while we made a whole bunch of wild card, we made a whole bunch. Not all of them made into this at the wild card that I made that I remember made it into the set was Panharmonicon.</v>
+
+00:25:03.520 --> 00:25:14.480
+<v Shawn Main>Ohh, yeah. Which is a beautiful car. Yeah. That's one of those, like, wonderful lines of text that, like, does all kinds of crazy things. And it's just like, yeah, yeah. That's a home run of a card.</v>
+
+00:25:15.060 --> 00:25:16.650
+<v Mark Rosewater>Yeah, I just like doubling things, so.</v>
+
+00:25:17.990 --> 00:25:18.740
+<v Shawn Main>I've heard that about.</v>
+
+00:25:20.350 --> 00:25:24.660
+<v Mark Rosewater>So what else? I mean, we, we have a little bit of time left. What other memories do you have of making Kaladesh?</v>
+
+00:25:27.460 --> 00:25:28.330
+<v Shawn Main>So</v>
+
+00:25:29.180 --> 00:25:30.940
+<v Shawn Main>in in terms of</v>
+
+00:25:32.320 --> 00:25:42.410
+<v Shawn Main>cards, I the other one that kind of stands out in my mind was like kind of fighting for Chandra to to be affordability planeswalker</v>
+
+00:25:44.060 --> 00:26:12.530
+<v Shawn Main>that we, you know, we we had so rarely done that at that point. But because she was kind of the face of the set, I thought that was that was important. And I remember actually for a long time she had on her, one of her abilities was destroy an artifact. I was like, she is from this world, but she is like outside it. Let's let's have her be the best way that like she's in here and wrecking things and that that didn't survive. But I always was was tickled by that that.</v>
+
+00:26:12.540 --> 00:26:13.730
+<v Mark Rosewater>Line so you bring up</v>
+
+00:26:13.800 --> 00:26:43.220
+<v Mark Rosewater>but the audience doesn't know. Let me expand the story a little bit. Originally, Shondra is going to be the face of Kaladesh. Hmm. But the problem was the Kaladesh was all about like invention, right? And they're like, well, the next set is about rebellion. Well that that seems more like makes sense for Shondra to be the face of the rebellion set. And we didn't have like who's who. So we ended up making Saheeli because we didn't have somebody to be the face of invention. We wanted a planeswalker that represented an invention.</v>
+
+00:26:43.980 --> 00:26:51.010
+<v Mark Rosewater>So when you were you were talking about how we wanted to have the four Chandra because at the time we made that, she was the face of the set. But that changed.</v>
+
+00:26:51.960 --> 00:27:06.490
+<v Shawn Main>OK, yes, you're, you're, you're totally right. I was forgetting that part of it. But yeah, it's, it was, it was such an inventor world that we needed someone who could more, you know, represent the local face of invention. And yeah, that's that's where he came.</v>
+
+00:27:06.500 --> 00:27:18.070
+<v Mark Rosewater>From right so he literally was we wanted an inventor on the bottom. It's adventure, it's inventor world. We need an inventor planeswalker to put on the box and to heal you. I thought it was an awesome. I like to help you out so.</v>
+
+00:27:21.680 --> 00:27:25.450
+<v Shawn Main>Yeah, I otherwise I, I remember, you know, a lot of like</v>
+
+00:27:27.080 --> 00:27:32.830
+<v Shawn Main>remember a lot of early card names with terrible puns in them and then.</v>
+
+00:27:33.100 --> 00:27:35.250
+<v Mark Rosewater>Do you remember any of the early puns? You everything.</v>
+
+00:27:36.250 --> 00:27:39.800
+<v Shawn Main>Oh, not no, I, I can't. I'm.</v>
+
+00:27:39.810 --> 00:27:46.360
+<v Mark Rosewater>Sorry I I put a lot of bad puns in in this in the set so not many of them stayed so.</v>
+
+00:27:46.840 --> 00:27:47.230
+<v Shawn Main>Yeah.</v>
+
+00:27:49.960 --> 00:27:56.350
+<v Mark Rosewater>Yeah, the the I will say this, like Kaladesh is one of my favorite sets I've ever made,</v>
+
+00:27:57.610 --> 00:28:27.480
+<v Mark Rosewater>a combination of AI, like the real upbeat positivity of the world, which not, not a lot of our worlds have that upbeat positivity. And it was really a Johnny Jenny sort of world. Yeah. It really was like a set all about like, let's be creative and see what you can do. And and one of the things that I had said really early on was I wanted the variance to be a little higher than normal. Meaning when you play Magic, if I played the same deck multiple times, how different are the is the plays of the deck?</v>
+
+00:28:27.620 --> 00:28:54.660
+<v Mark Rosewater>And my goal walking in was I wanted the very to be as high as a black bordered set, like silver border. We do crazy high variance because variance is fun. But in black border we, we, you know, we limit about how much variance we have because we want to make sure that, you know, the good players are, are winning. You know, we want, we want skill to matter. And if you get variants too high, skill matters a little bit less. But I know walking and we wanted that. I really sort of enjoyed how we tapped into that, and in a way that was really fun to me.</v>
+
+00:28:54.930 --> 00:28:57.630
+<v Shawn Main>Yeah, I think it's such a you, you mentioned</v>
+
+00:28:57.700 --> 00:29:20.790
+<v Shawn Main>creative and the, the, the positivity of the world. And I think there's just so many cool things about like the, the either born as this really unique take and like how, how black operates as a color or the gremlins as kind of, you know, the feeders of the world. And just generally like, yeah, the, the inventor flavor was just like such a delight to get to, to work with.</v>
+
+00:29:21.890 --> 00:29:28.610
+<v Mark Rosewater>So any final thoughts? I can see my desk here so we're almost to work, but any any final thoughts on the making of Kaladesh?</v>
+
+00:29:29.490 --> 00:29:32.570
+<v Shawn Main>No, it was, I remember like</v>
+
+00:29:34.590 --> 00:30:04.490
+<v Shawn Main>one, one thing that tickled us so much when we had vehicles was there was a ton of debate over like whether creatures could get in them as soon as they hit the board, whether the vehicle would kind of have haste or natively or not. And, and when we finally, we, you know, came to the conclusions that we did about, but how those would operate, we were really entertained by kind of the vehicles with haste that you kind of had the flavor of like</v>
+
+00:30:04.580 --> 00:30:13.030
+<v Shawn Main>that the car drives up and you hop right in and it takes off. And those are those are still some of my favorite vehicles from the set.</v>
+
+00:30:13.320 --> 00:30:19.590
+<v Mark Rosewater>Ohh, Another. It was funny, we we actually spent a lot of time talking about whether vehicles were allowed to get inside the vehicles.</v>
+
+00:30:21.120 --> 00:30:26.560
+<v Shawn Main>The car driving the car. Yeah, way more of a debate than yes, You, you are right.</v>
+
+00:30:27.070 --> 00:30:35.360
+<v Mark Rosewater>I think we ended up saying that it just wasn't worth the words to stop it because it didn't happen much and it was kind of novel when it did. So we we left it be. But.</v>
+
+00:30:35.470 --> 00:30:47.500
+<v Shawn Main>Yeah, there's those quirks at the edges of like, you know, putting boots on your ooze or whatever, but it kind of kind of embraced that you get into mean territory with those things, and that's OK. Mechanically, it's doing what you want.</v>
+
+00:30:48.580 --> 00:31:01.690
+<v Mark Rosewater>So anyway, I am now at my desk so we all know what that means. Means it's the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. But Shawn, I loved having you on. It was great. Talking, talking Kaladesh.</v>
+
+00:31:04.300 --> 00:31:09.560
+<v Mark Rosewater>Yeah. So anyway, guys, I'll see you all next time. Bye. Bye.</v>

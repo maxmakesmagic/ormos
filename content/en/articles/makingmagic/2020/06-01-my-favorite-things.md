@@ -304,13 +304,11 @@ Until then, may you find just as many things that makes *Magic* shine for you.
 
 ##### #743: Mark Heggen
 
-##### #743: Mark Heggen
-
 32:39
 
 I talk to product architect Mark Heggen to explain how he got into the game and just what exactly he does for *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork743_markheggen_4Ysh9YdW.mp3)
+[Listen and read the transcript](/podcasts/f1324ade5586f87d8a6e227def52b3e987ce1b607979031a4f84b0ffc9bc02b4) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork743_markheggen_4Ysh9YdW.mp3)
 
   
 
@@ -318,14 +316,12 @@ I talk to product architect Mark Heggen to explain how he got into the game and 
 
 ##### #744: Erik Lauer
 
-##### #744: Erik Lauer
-
 30:32
 
 Erik is my equivalent in set design. He and I talk about our many years of making *Magic* together.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)
+[Listen and read the transcript](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)
 
-*   [**Episode 742**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3) Brian Weissman
-*   [**Episode 741**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork741_billrose_Jduw237D.mp3) Bill Rose
-*   [**Episode 740**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3) Meghan & Maria
+*   [**Episode 742**](/podcasts/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e) Brian Weissman · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3)
+*   [**Episode 741**](/podcasts/0cf7e03551c69590cb9983affbe16d4446e79f292045ae2e03ba8589dccaab77) Bill Rose · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork741_billrose_Jduw237D.mp3)
+*   [**Episode 740**](/podcasts/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009) Meghan & Maria · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3)

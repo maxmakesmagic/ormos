@@ -1,0 +1,508 @@
+WEBVTT
+
+00:00:00.920 --> 00:00:12.860
+<v Mark Rosewater>So I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so I've been doing fun interviews. That continues. I today have Mike Turian.</v>
+
+00:00:13.560 --> 00:00:16.650
+<v Mike Turian>Hey, Mark, it's it's good to not be in your car.</v>
+
+00:00:16.820 --> 00:00:22.750
+<v Mark Rosewater>Yes, well, you, you join me on my drive to work. Man, this used to mean something.</v>
+
+00:00:23.980 --> 00:00:30.500
+<v Mark Rosewater>How It's sitting in my den. OK, so I'll start with a question I've been asking everybody. How did you get into magic?</v>
+
+00:00:31.520 --> 00:00:39.010
+<v Mike Turian>OK so I started playing magic. The first pack of Magic that I purchased was the Dark, so</v>
+
+00:00:40.300 --> 00:01:06.600
+<v Mike Turian>couple of years ago now. Yeah. And the way it sort of happened was originally had I had heard about Magic through. I was in high school at the time and, you know, in English class sort of in the back of the room, these guys that were playing this card game, I didn't really know what it was, but, you know, it looked fun. It looked interesting. And they actually taught me to play when we were at sort of this overnight camp.</v>
+
+00:01:07.450 --> 00:01:14.690
+<v Mike Turian>And, you know, I kind of treated it as like any other sort of board game of like, hey, that that was a fun evening activity. But</v>
+
+00:01:15.340 --> 00:01:26.380
+<v Mike Turian>then I ate. My mom sent me to a different leadership training program. I remember the name Slap very well. It was like student leadership. Something something and</v>
+
+00:01:28.770 --> 00:01:37.550
+<v Mike Turian>which I me and my high school friends of course had a fun times with and at that, at that activity, my friend Ari Stillman,</v>
+
+00:01:38.290 --> 00:01:48.670
+<v Mike Turian>every day there was a week long program. And on Monday he's like, hey, you gotta come check out this game. And on Tuesday he said it again. And I and finally, when you asked me for the third time on Wednesday,</v>
+
+00:01:49.500 --> 00:02:17.160
+<v Mike Turian>I was like, alright, fine. Like I could tell you it's just gonna ask me on Thursday and Friday too, right. So it was just easier to go along. We went down to the card store and lo and behold, it was that same card game that I've been playing a few months prior. Now I really wish I had sort of picked it up a few months prior right and just got in an even more the ground floor, of course. But yeah, we bought some dark. We started playing with Revised and</v>
+
+00:02:18.050 --> 00:02:46.720
+<v Mike Turian>you know, I, I remember opening it up and it totally blew my mind just at the time, it was so unlike any other game I've ever played. You know, the fact that you could customize the components as you went was such a novel and fun idea for me that I fell in love. And you know, here we are 25 plus years later and you know, I was, I was playing Jumpstart on Magic Arena last night. So I clearly still love it.</v>
+
+00:02:47.730 --> 00:02:49.380
+<v Mark Rosewater>OK, so how old were you when you started?</v>
+
+00:02:51.010 --> 00:02:56.780
+<v Mike Turian>Man, I it was between my freshman and sophomore years of high school. So I I think,</v>
+
+00:02:57.870 --> 00:03:10.580
+<v Mike Turian>I think that means I was either 13 or 14. You know, I yeah, I must, I must have been, I'm gonna say 14 if I'm, but that's is a long time ago that that's what I really remember.</v>
+
+00:03:10.810 --> 00:03:18.260
+<v Mark Rosewater>OK, so did you play continually since then, like up till we get to your Wizards days? Did you play continually or did you stop for a while?</v>
+
+00:03:19.630 --> 00:03:32.710
+<v Mike Turian>No, I, I mean, I, I was really hooked the first I played in my first event, you know, So if I started playing, I'll say in like August or September, right? Which if I recall is about when the Dark came out.</v>
+
+00:03:34.500 --> 00:03:46.750
+<v Mike Turian>I, I played in my first event in November and I came in second place. It was like an 80 person event and I really loved the, the tournament scene. I mean, eventually I would go on to, to play in Pro Tours and whatnot,</v>
+
+00:03:48.060 --> 00:03:48.410
+<v Mike Turian>but</v>
+
+00:03:49.510 --> 00:04:08.010
+<v Mike Turian>the, the tournaments and that, the, the constant events really always kept me engaged, right? So even if there was, you know, a month or two where, you know, I was focusing on other things, I would still be playing Magic, you know, in traveling to events, even at basically</v>
+
+00:04:08.870 --> 00:04:33.670
+<v Mike Turian>all the time. The only, the only sets for me that I really don't have as much experience with are actually when I joined Wizards later on. Like, you know, you have that sort of gap in time as we work on sets ahead of time, right. So there were there were a couple of sets in the Champions, like in the Kamigawa block that I just had a lot less experience with because of jumping ahead in time. But no, I mean, I've, I've played,</v>
+
+00:04:34.650 --> 00:04:40.660
+<v Mike Turian>I've played weekly, daily, monthly, you know, ever since I've started playing.</v>
+
+00:04:40.670 --> 00:04:54.140
+<v Mark Rosewater>OK, so we only have a half an hour and you've worked Wizards a long time. So you played on the pro tour, you did really well, You made the Hall of Fame. We're not going to get into that that that could be some podcast, but you obviously had a lot of success. So how did you get to Wizards?</v>
+
+00:04:55.190 --> 00:05:03.250
+<v Mike Turian>OK. So yes, that's sort of I like how we consolidated by Hall of Fame magic career into a small sound.</v>
+
+00:05:03.260 --> 00:05:06.710
+<v Mark Rosewater>Good 15 seconds. You did a lot. You made the whole fame boom. Moving on.</v>
+
+00:05:06.720 --> 00:05:21.130
+<v Mike Turian>Boom, yeah, it's it's a lot of played flights here and there and everywhere. So through through the course of that, I was fortunate enough to meet Randy Bueller and become teammates with Randy during that whole</v>
+
+00:05:22.990 --> 00:05:52.780
+<v Mike Turian>Hall of Fame proto her career time. And Randy would go on, you know, and join Magic R&amp;D. And at the time he was the director of Magic R&amp;D. And so he basically every fall they'd be looking for new interns or new contractors to join. And you know, Randy is the director of Magic R&amp;D at full hiring power. And so basically my interview with Randy was because they were looking for,</v>
+
+00:05:52.850 --> 00:05:57.810
+<v Mike Turian>you know, play designers, like people who could really play test and assess the power level of cards.</v>
+
+00:05:59.290 --> 00:06:29.210
+<v Mike Turian>So I, I drove out to Seattle after graduating from the University of Pittsburgh. And I was just crashing on a friend's couch, basically knowing that, hey, this contract opportunity would be coming up again. And so my interview process was actually ready, invited me out to lunch at a Mexican restaurant. And I had my interview for the contract position over the lunch. And basically Randy was like, look, you know, you're here. There's no one I would rather have join Magic.</v>
+
+00:06:29.290 --> 00:06:40.390
+<v Mike Turian>They're in this role. And so that was my, that was my interview, right? And it was so great that of course, the pro tour meant that, you know, I'd already met people like you, Mark.</v>
+
+00:06:41.530 --> 00:06:57.500
+<v Mike Turian>So I was already kind of known within Magic R&amp;D. So there was just a little less of that typical formality of interviews. So yeah, that was really it. I I went to Mexican restaurant for lunch and I started a couple of weeks later in Magic Word.</v>
+
+00:06:57.650 --> 00:06:59.100
+<v Mark Rosewater>What was the first thing you worked on?</v>
+
+00:07:00.940 --> 00:07:03.690
+<v Mike Turian>The first the first set I was</v>
+
+00:07:05.140 --> 00:07:06.630
+<v Mike Turian>does Aaron was</v>
+
+00:07:07.560 --> 00:07:14.170
+<v Mike Turian>Guild pact as that I was actually on the team for. I did play testing for Ravnica</v>
+
+00:07:15.250 --> 00:07:40.590
+<v Mike Turian>Saviors are come and go was basically totally done by the time that I had showed up. So like I was playing FL with those cards, but they were they were complete. So that sort of gives you the time frame. Also, I think cold Snap team sort of fired up around that time. So it was on the cold snap team as well. So yeah, it was</v>
+
+00:07:41.360 --> 00:07:54.560
+<v Mike Turian>many years ago. I remember, I remember I had a book of that that had all the Magic cards in it, right? All the Magic images in it. You know, I don't think Gatherer even existed back back when I started. I'd have to double check, but</v>
+
+00:07:55.250 --> 00:08:05.040
+<v Mike Turian>I remember at the time looking at that and then sort of being like, OK, this is all of Magic that has existed before I started working on Magic, right? And now,</v>
+
+00:08:05.670 --> 00:08:14.560
+<v Mike Turian>now, you know, the amount of cards we've put out, like would weigh would weigh overwhelm that. So I'm super proud of all the work that you know, we've done making so many fun cards.</v>
+
+00:08:14.630 --> 00:08:20.800
+<v Mark Rosewater>OK. So the first set you led that you on the development lead was Scars of Mirrodin, correct?</v>
+
+00:08:20.990 --> 00:08:25.100
+<v Mike Turian>Well, Scars of Mirrodin was the first the first large set that I.</v>
+
+00:08:25.690 --> 00:08:27.440
+<v Mark Rosewater>Where did you leave before Scarred in?</v>
+
+00:08:27.490 --> 00:08:32.240
+<v Mike Turian>So so the first set I was the lead for I believe was Future Sight.</v>
+
+00:08:33.010 --> 00:08:33.490
+<v Mark Rosewater>OK.</v>
+
+00:08:33.610 --> 00:08:35.200
+<v Mike Turian>Right. Yeah. So the</v>
+
+00:08:35.630 --> 00:08:51.870
+<v Mike Turian>he led as a developer or final designer as we now call them Ascarza mired in worldwide conflicts, Morningtide Future Sight. So, yeah. So imagine being, you know, I mean I've worked now in R&amp;D for a couple of years by the time this all came out, but then Future Sight was.</v>
+
+00:08:51.880 --> 00:08:59.530
+<v Mark Rosewater>The I think I have to list backwards so future sites you first set. So that was a challenging first set to lead the development on.</v>
+
+00:09:01.270 --> 00:09:22.840
+<v Mike Turian>That was that was something else like, hey, we're gonna show all these crazy mechanics and we want to be predicting the future of magic. And you know, so that was and of course, you know, as you've told many times before, it was a set where we were initially were planning on introducing planeswalkers, right? So all of this, all of this was</v>
+
+00:09:23.970 --> 00:09:27.200
+<v Mike Turian>we were looking to jam into I believe 180 cards that.</v>
+
+00:09:27.570 --> 00:09:47.400
+<v Mark Rosewater>Yeah, the the story I often tell is we do something called hole filling where we give out stuff for people to make cards. And so for Future Sight, we we had the future shift to cards with the cards from the future. And you, you did a whole filling and you came to me and you go, none of it works. Mark you, I need you to make me cards. Make me some future cards.</v>
+
+00:09:47.710 --> 00:09:53.800
+<v Mike Turian>Right. Yeah. No, that's totally that. That I think really encapsulates how Future Sight</v>
+
+00:09:54.340 --> 00:10:01.320
+<v Mike Turian>as a design, because it's just so out-of-the-box, right? Like it's outside, outside of the box</v>
+
+00:10:02.880 --> 00:10:22.290
+<v Mike Turian>and, and working on that, it just, you know, I, I was really glad to, to be able to tap into your insight and designs there, because you just need to really have a really strong fundamental understanding of what matters in design to sort of understand what the future could even be right. And to to project that.</v>
+
+00:10:22.970 --> 00:10:29.510
+<v Mark Rosewater>Yeah. So that was like I said, that was a challenging first set. So the, that's the first set you led. The second set you led was Morning Tide,</v>
+
+00:10:30.200 --> 00:10:33.710
+<v Mark Rosewater>which was in the Lorman block, and that was</v>
+
+00:10:35.320 --> 00:10:44.470
+<v Mark Rosewater>I had the brilliant idea of having the first set be a race tribal set and the second set being a class tribal set. So how did that go?</v>
+
+00:10:44.850 --> 00:11:00.970
+<v Mike Turian>Ohh you know there were definitely different challenges with Morning Tides than there were with a Future Sight, right? Future Sight had the that I remember. I remember really distinctly looking at this grid because I think Lorwyn had like 8 classes.</v>
+
+00:11:00.980 --> 00:11:02.670
+<v Mark Rosewater>8 races. Yeah, 8 races.</v>
+
+00:11:02.740 --> 00:11:05.170
+<v Mike Turian>Yeah, sorry, 8 races and then Morning Tide had</v>
+
+00:11:05.280 --> 00:11:09.340
+<v Mike Turian>five classes, right. And so like you know, and of course then.</v>
+
+00:11:09.350 --> 00:11:19.480
+<v Mark Rosewater>There's real quickly, just because I want to explain to the audience, a race would be like goblin or elf and a class would be like warrior or wizard.</v>
+
+00:11:19.490 --> 00:11:23.200
+<v Mike Turian>OK, go ahead. Yeah, Yeah, yeah, exactly right. And so then there were</v>
+
+00:11:24.190 --> 00:11:37.090
+<v Mike Turian>there, there, there were the the classes, there were the races. And then basically, and then you overlay the colors and you end up with this like huge matrix of of things. And so putting that together, it just</v>
+
+00:11:38.340 --> 00:11:50.770
+<v Mike Turian>there, there were pluses, there were minuses. I certainly, I certainly felt for players when, you know, they were experiencing that matrix through game play because, you know, it was just a little bit too much to care about.</v>
+
+00:11:51.560 --> 00:11:55.540
+<v Mark Rosewater>Yeah, that that sets directly led to New World Order getting created.</v>
+
+00:11:56.420 --> 00:12:17.770
+<v Mike Turian>Yeah, right, Right. Yeah. Because, right. I mean, when you're talking about matrix, like that is a mathematical thing. When you're talking about playing magic and having fun, it's like, of course math matters for magic. But yeah, the fun is really where you want to be focusing things. And so, yeah, New World Order came about around that time also. Yeah.</v>
+
+00:12:17.840 --> 00:12:22.570
+<v Mark Rosewater>Yeah. So I think the theme so far I see you just get very complicated sets to work on.</v>
+
+00:12:23.340 --> 00:12:26.190
+<v Mike Turian>Yeah, right. Yeah, definitely. Well, because</v>
+
+00:12:26.370 --> 00:12:52.680
+<v Mike Turian>here at the time, and I think that, you know, to New World Order is credit, it's sort of reset. How magic are you thought about it, right? We were we a lot of our innovation was coming through complexity. And so, you know, with New World order, with the reintroduction of the corset, you know, we sort of said, hey, let's step back, let's hit on more resonance. Let's hit on these tropes and these teams that make magic so much fun.</v>
+
+00:12:53.970 --> 00:13:00.620
+<v Mike Turian>And you can sort of you can sort of see that now in, in all of our newer, new, newer design sets.</v>
+
+00:13:00.950 --> 00:13:03.840
+<v Mark Rosewater>OK, so the next set you led was Conflux.</v>
+
+00:13:05.050 --> 00:13:20.820
+<v Mike Turian>Yeah, so conflicts, Conflicts was really fun, you know, because one of the things to me about conflicts was it was all about Nicol Bolas, right? And you know, it was one of the sets that had only that single planeswalker in the set and.</v>
+
+00:13:21.070 --> 00:13:34.900
+<v Mark Rosewater>She plays real quickly. So in planes, walkers got introduced in Laura Wynn. The plan at the time was it'd be a sporadic thing that every once in a while we do not. Not every step would have planeswalkers was the idea originally. And so</v>
+
+00:13:35.030 --> 00:13:38.630
+<v Mark Rosewater>yeah, you're set, right? The only planeswalker I think in conflicts was Nicol Bolas.</v>
+
+00:13:38.740 --> 00:13:55.330
+<v Mike Turian>Yeah, yeah, Nicol Bolas was the only, only one. And you're right, like like now typically a set will have around 3 planeswalkers in it, right? You know, three to five. And but yeah, so for conflicts, it was like, hey, OK, we're we're doing another planeswalker. And</v>
+
+00:13:56.370 --> 00:13:57.370
+<v Mike Turian>and I remember,</v>
+
+00:13:58.210 --> 00:14:28.840
+<v Mike Turian>I remember you being like, you know, basically saying, hey, the nickel ball is that we have just isn't cutting it. And you know, you sat down one day and you sent me, you know, this whole page, pages of design because basically you were like, look, you know, it's Nicol Bolas. It needs to be awesome. And it was exactly what the set needed. I was super happy with how Nicol Bolas came out. And that said it also I remember too, just a fun little aside that I believe that</v>
+
+00:14:28.910 --> 00:14:50.250
+<v Mike Turian>somehow the the names of the conflux cards were shown ahead of time, you know, we're leaked or whatnot. And but but none of the mechanics. And so I remember the internets excitement overseeing Nicol Bolas planeswalker, but just and then having no idea what he did and speculating. So it really to me that sort of focus on Nicol Bolas,</v>
+
+00:14:51.820 --> 00:14:54.870
+<v Mike Turian>that was one of the things I was happy with, how conflicts came out.</v>
+
+00:14:55.240 --> 00:15:04.280
+<v Mark Rosewater>OK, so after Conflux you next did Worldwide. So conflicts was the second set in Shards of Alara block. Next that you did was Worldwake which was the second set in Zendikar block.</v>
+
+00:15:05.060 --> 00:15:15.810
+<v Mike Turian>Yeah, it's in the car. Yeah. So I didn't. I'm sure you've told the audience about sort of your fights with landfall in getting landfall made, but always, really, always. Really.</v>
+
+00:15:15.880 --> 00:15:31.770
+<v Mark Rosewater>I gave you props here. So the story I tell was undercut. People know is that no one believed in the Lands matter set, but one person, one person did believe and that was you, Victorian. You're the only person that believed. So I want to give you props.</v>
+
+00:15:31.920 --> 00:15:35.430
+<v Mike Turian>Make thank you. Thank you. Yes, I I did believe in you, Mark.</v>
+
+00:15:35.510 --> 00:15:49.320
+<v Mike Turian>I I think that, you know, in retrospect, it sounds so obvious. It's like, of course, lands matter. Of course, that'll be awesome. But at the time, yeah, people really, really give you a lot of hard time and a lot of grief about how can Lance possibly better</v>
+
+00:15:50.760 --> 00:16:10.630
+<v Mike Turian>Funny How so as far as part of that, you know, cause I worked on the Zendikar team and and then I was leading worldwide. And Warwick is another set that's Jace, the mind sculptor was the only planeswalker in the set. And once again, it's like, all right, how are we going to make Jason awesome?</v>
+
+00:16:12.320 --> 00:16:21.020
+<v Mike Turian>You know what, what is what is the Super awesome planeswalker who's you know, in the gate watch and this and that like how?</v>
+
+00:16:21.030 --> 00:16:22.510
+<v Mark Rosewater>Is it pre gate watch? This is pretty.</v>
+
+00:16:22.520 --> 00:16:25.310
+<v Mike Turian>Good. It was pretty game watch at the time, but just.</v>
+
+00:16:25.410 --> 00:16:30.930
+<v Mark Rosewater>You know, he was in major players. Jason was after major player. Yeah, Jason was one of the most famous and popular planeswalkers.</v>
+
+00:16:31.140 --> 00:16:33.820
+<v Mike Turian>Yes, yes. And we knew that. And he was</v>
+
+00:16:35.310 --> 00:16:55.210
+<v Mike Turian>the most beloved of the original of the original Lorwin 5. And so alright, we wanna make Worldwake awesome. We wanna make Jason awesome. And then of course, everything around land matters. And you know, so those are really fun set to work on. And you know, of the sets that we're talking about, it's sort of,</v>
+
+00:16:56.690 --> 00:17:00.080
+<v Mike Turian>I don't know it, it, it has a special place in my heart for sure.</v>
+
+00:17:00.210 --> 00:17:02.900
+<v Mark Rosewater>If if only you made Jace the Mind sculptor good.</v>
+
+00:17:04.120 --> 00:17:06.210
+<v Mike Turian>It turns out, yeah, I,</v>
+
+00:17:08.120 --> 00:17:35.630
+<v Mike Turian>I, I always used to be. Yeah. It made the most powerful planeswalker of all time. Now, perhaps Oco is sort of in competition for that, but umm, yeah, Jase, he turned out really powerful. I mean, and we wanted to do, you know, we were looking to sort of brand build and awareness build around Jason, around planeswalkers. You know, I I probably would have gone back and done slightly differently given a given learnings of the past, but he certainly did come out powerful.</v>
+
+00:17:35.680 --> 00:17:38.160
+<v Mark Rosewater>Yeah, quick start behind that. Just people don't know when we</v>
+
+00:17:38.240 --> 00:18:07.840
+<v Mark Rosewater>originally made planeswalkers and they, they made the frames for planeswalkers. I said to them, design A3 loyalty planeswalker and design A foil loyalty. We're going to do a four loyalty. So design the frame. And I know when we, I came to you when we were doing this and I said it's time, it's time for the 4th. So the one thing we gave you from design, you designed the card, but we said it has four loyalty abilities. That's the one thing we knew about it from design, that we had planned the frame from the beginning.</v>
+
+00:18:08.620 --> 00:18:21.170
+<v Mike Turian>Right. Yeah, we knew for sure, yes, when when it was handed off to me, it was mostly a blank slate. And also the, this is going to have 4 abilities in sort of vision principles around</v>
+
+00:18:21.820 --> 00:18:39.010
+<v Mike Turian>how they, we thought the the, how those 4 abilities would would work together, right? We knew we wanted an ultimate and then, alright, what are these other three abilities going to work? And also, of course, since we're putting words on the card, there's abilities. Both need to be cool and awesome and bid on the card.</v>
+
+00:18:40.560 --> 00:18:47.240
+<v Mark Rosewater>Yeah, that's something people don't think a lot about. We think all the time. But let's like logistics, like that's awesome. It doesn't fit on the card. Redo it.</v>
+
+00:18:48.600 --> 00:18:49.150
+<v Mike Turian>Right.</v>
+
+00:18:49.200 --> 00:18:59.260
+<v Mark Rosewater>Right, that's for sure. OK. Next up is I think the last that you led the development for you. You've had many jobs at Wizards, we'll talk about in a second. So scars Mirrodin.</v>
+
+00:19:00.340 --> 00:19:02.320
+<v Mike Turian>Yeah, scars of Mirrodin. Mirrodin.</v>
+
+00:19:03.050 --> 00:19:24.410
+<v Mike Turian>The original Mirrodin was one of my all time favorite Magic sets. Right at the time I was working on Scars of Mirrodin. You know, I had a lot of success on the Pro Tour playing the set. I always really enjoyed equipment in the introduction of equipment and so now it was that blending of mirrored in with the introduction of Freccia,</v>
+
+00:19:25.290 --> 00:19:33.020
+<v Mike Turian>right. And you know, one of the things to to me that always stick it out about scars of Mirrodin was bringing poison</v>
+
+00:19:33.910 --> 00:19:49.030
+<v Mike Turian>back to magic. I mean, you know, been part of magic, of course, but really scars of Mirrodin folk within fact and how we're going to bring this poison mechanic back and do it in a new fun way. So a lot of scars of Mirrodin was both that</v>
+
+00:19:50.080 --> 00:20:01.380
+<v Mike Turian>the mirrored in representing doing equipment, which of course we had some power level challenges with prior and then doing in fact in the right way.</v>
+
+00:20:02.790 --> 00:20:12.100
+<v Mark Rosewater>Yeah. The other thing I the behind the scenes thing is I try to bring Affinity back but Rd. decided it was a little too risky so he didn't end up doing it but I tried.</v>
+
+00:20:12.510 --> 00:20:20.820
+<v Mike Turian>Yeah, I remember between the reintroduction of poison and wanting affinity to return, that had a lot of conversations with a lot of</v>
+
+00:20:21.580 --> 00:20:32.060
+<v Mike Turian>internal people around. OK, is this possible? Is that possible? Because both of the mechanics were, you know, controversial for for very different reasons.</v>
+
+00:20:33.180 --> 00:20:49.350
+<v Mark Rosewater>OK, so now, so the next I'm going to I'm going to do what I did with your profile career with your middle of magic career, middle of Wizards career. So you left R&amp;D to go work in various other sections of the company where where all did you work you worked?</v>
+
+00:20:49.400 --> 00:21:02.810
+<v Mike Turian>Yes. So I went from R&amp;D, I went over to organized play and worked on the organized play team for a couple years. Then that brought me down to the technology team and I worked as a</v>
+
+00:21:02.890 --> 00:21:22.020
+<v Mike Turian>a producer for the technology team. Eventually that would lead me to become product manager for Magic Online and then business and marketing manager for Magic Duels and then I got, I came back to Magic R&amp;D a few years ago as a principal product designer.</v>
+
+00:21:22.090 --> 00:21:30.200
+<v Mark Rosewater>OK, so let's explain what that is, since since you and I have some idea, but the audience is that what? What is a principal product designer? What do you do?</v>
+
+00:21:30.490 --> 00:21:33.120
+<v Mike Turian>So principal product designer,</v>
+
+00:21:33.380 --> 00:21:43.250
+<v Mike Turian>if you think of the vision designer sort of that initial like your role of Hey, what is the vision of the set and spending time and being like, OK, what matters for</v>
+
+00:21:44.030 --> 00:21:45.840
+<v Mike Turian>you know, well, let's the throne of Algeria.</v>
+
+00:21:45.850 --> 00:21:47.810
+<v Mark Rosewater>Yeah, throw out. They start throwing Adriana. Good example.</v>
+
+00:21:47.820 --> 00:22:14.110
+<v Mike Turian>Yeah, yeah, so, OK, throwing of Eldrine, ohh. How much of it is storybook? How much of it is fantasy? How much of it is fairy tale? Right. And the the vision designer spends a lot of time both figuring out what that vision is and then building the structure and outline around the vision. So in my role, one of the big things I do is then I, I'm one of the people that carry the vision, you know, through, through game design. I work with</v>
+
+00:22:14.180 --> 00:22:36.160
+<v Mike Turian>final designers to basically make sure that there's connections there. But then throughout the whole company, right? I mean, I know that we spend a lot of time here talking about Magic R&amp;D, but you know, just in my walk through Wizards, I was an organized play. I was on the brand team, I was on the technology team, and then there's sales team, customer service, etc, etc.</v>
+
+00:22:37.530 --> 00:23:07.530
+<v Mike Turian>And so a lot of my time and effort is spent to make sure that the vision for each of these sets gets carried through so that, you know, when you're at the prerelease, your experience there like, ohh, if there is a pre-release kid, what's in that pre release kit aligns with all the way back to the, the early work that the vision designer does. So that's, I mean, of course, and and then there's, there's plenty more to it, but that's sort of like a brief encapsulation of, you know, one of my main</v>
+
+00:23:07.600 --> 00:23:08.320
+<v Mike Turian>functions.</v>
+
+00:23:08.510 --> 00:23:37.460
+<v Mark Rosewater>Right, so one of the things that you and I interact all the time is a lot I feel of your job is I sort of I and my team establish a vision and then you sort of carry it through the product to make sure that the vision happens. A good example might be a Coria. I'm like it's a monster set and then once it's your job to make sure that everybody else knows it's a monster set, that the packaging looks like a monster set, that the marketing looks like a monster. You know, that that everybody's working in the same direction because</v>
+
+00:23:37.610 --> 00:24:08.570
+<v Mark Rosewater>kind of the kind of the whole point to a vision in the 1st place is it's about this, not about three other things. It's about this. Yeah, like I know for throwing L drain, you and I had a long talk cause so throw thrown El drain was fairy tales meets Camelot. That was kind of the pitch from the very beginning. And the thing I said to you is while Camelot is cool, it's not magic has done that 8000, you know, saying like, look, there's nights and you know, like that's that's cool. But that's something magic does all the time. And I'm like, you know, the fairy tale thing we don't do all the time.</v>
+
+00:24:08.680 --> 00:24:39.760
+<v Mark Rosewater>And I sort of explained to you that if you're going to sell the set, it's not that the set doesn't have the Camelot stuff, but that's not the exciting thing. Look, magic has Knights finally is not no one gets, you know, no ones going to go Knights and magic. But when you say, oh, look, it's Goldilocks people, what you know, they it makes people stand up. And part of my job is to say to you, look, this is what's going to sort of sell this at this is the part that's going to be the exciting thing. And then your job is to make sure that everybody understands that. So you know it all. It's all the teams that, like I said,</v>
+
+00:24:39.850 --> 00:24:49.420
+<v Mark Rosewater>just walking through what you've done, there's so many teams at Wizards. Part of the reason I'm doing these interviews is like, look at all these different teams that exist and yeah, go ahead.</v>
+
+00:24:49.590 --> 00:25:09.960
+<v Mike Turian>Yeah, you know, you mentioned the Corian being a monster set, and I think part of that, like when I was working on the the Godzilla, the Godzilla box Topper cards, right? It was like, hey, how come this is the right promotion to do with the set? It's like, well, it's the monster set. Godzilla is the king of the monsters. Hey, let's take</v>
+
+00:25:10.030 --> 00:25:40.070
+<v Mike Turian>look at, you know, building a partnership. How do we wanna successfully introduce these cards to Magic, right? In a way that complements the vision and complements the design. So that way players who are excited about that type of promotion can be excited about it. And players who want to focus on mutating companion and all the other monster mechanics can still be excited about that, right? And so that's that's, you know, the Godzilla promotion came along well after vision design</v>
+
+00:25:40.170 --> 00:25:50.330
+<v Mike Turian>and headed off. But sometimes those opportunities arise and, you know, it's my role to say, hey, that doesn't fit within the vision of the set. Let's let's stay away from that.</v>
+
+00:25:51.030 --> 00:26:21.140
+<v Mark Rosewater>Yeah, the other thing that people may not realize is there's a lot of things that surround us at, you know, like nowadays, for example, sometimes we have commander product tied to a sad or we might have and, or even just in any one set, you know, for example, the command not site, the collector packs. Like there's a lot of components that happen in a set now, like one that when I think of you right now these days, I'll be writing some article and I'm messaging you going, OK, what's in this, what's in that, you know, and, and making sure I have everything</v>
+
+00:26:21.230 --> 00:26:25.030
+<v Mark Rosewater>straight so that I can communicate it. And you have to keep track of all that stuff.</v>
+
+00:26:25.520 --> 00:26:51.690
+<v Mike Turian>Yeah, I do. Yeah. I both test to keep track of the collector booster information and I have to be working with the internal teams on planning it out, making sure that our print vendors have a good idea of it, making sure that our internal operations people have have a full understanding of, hey, this is what this is what this collector booster represents. Because a lot of what booster fun is, is, you know, we're trying to have fun with it. We're trying to go to these</v>
+
+00:26:51.780 --> 00:27:05.930
+<v Mike Turian>fun, amazing art styles and introduce these cards in a fun way. So tip, that means that there's just variation between what we did with Acoria and did with Algerian. And you know, there's beyond death like</v>
+
+00:27:06.560 --> 00:27:07.890
+<v Mike Turian>there's a little bit less</v>
+
+00:27:08.740 --> 00:27:18.390
+<v Mike Turian>have that typical cadence and we're just introducing more variation because for each step we want to be representing that set as well as possible.</v>
+
+00:27:18.520 --> 00:27:27.800
+<v Mark Rosewater>And you nowadays you, you do a lot of the what we call premier sets, the non core premiere sets is what you tend to work on, right?</v>
+
+00:27:28.450 --> 00:27:58.910
+<v Mike Turian>Yeah, right. So I mean, of sets that have been released, Eldrine, Throne of Eldrine, excuse me, Acoria, Lair of Behemoths, Zendikar Rising, which I know I think you have already talked about once once this goes live. And so those are some sets as well as double masters. So those are sets just coming out here and you know, 2019 and in this year 2020 that I, I've been the lead for.</v>
+
+00:27:59.870 --> 00:28:29.800
+<v Mark Rosewater>Yeah, the like I said, one of the things that I it's heart, I think what I tell stories about like I came up with the card and the people like and he got mad or something, you know, like I, I had an idea for a set and it got made. They they missed the hundreds of people working on it, you know, and not obviously R&amp;D is part of it, but as you're talking about, there's just so many different sections that all have to come together. It is not like like I talked a lot about getting R&amp;D on board, then you have to get everybody else on board, which is</v>
+
+00:28:29.910 --> 00:28:31.110
+<v Mark Rosewater>a huge number of teams.</v>
+
+00:28:31.320 --> 00:29:00.010
+<v Mike Turian>Yeah, totally. I mean, one of the things that's, you know, having gone from being a Magic designer to now a principal product designer from Magic, one of the things that's very clear is no matter how many times I've thought, oh, and now I've communicated all of the details, right now, it's now I've thought of everything. Basically, as soon as I make a poster communication, I get back, you know, 5.8 questions from the team that weren't in that because there are so many details. I think that I could</v>
+
+00:29:00.110 --> 00:29:29.970
+<v Mike Turian>will likely come on and do 1/2 hour talk about how we changed how we handle collector numbers in the in the bottom text of the of the card with Eldrine, right? And so it's just like, ohh, here it is. Here's a number that's on the card that you always see and look at and like somebody in and in fact, lots of somebodies are out there being like, all right, how are collector numbers being handled for the set? How do we want to order these, etcetera. You know what are the rules behind them?</v>
+
+00:29:30.180 --> 00:29:49.800
+<v Mark Rosewater>Yeah, that's interesting. Like the customers is a great example, but the average player doesn't think, I mean, they they know they exist and they use them, but I don't think people would think the amount of work hours that go into collector numbers. Like if you ask the average player, they go how how hard is it? And they have no idea. They have no idea the amount of hours.</v>
+
+00:29:50.610 --> 00:29:59.980
+<v Mike Turian>Yes, they have. They have, Yeah. And rightfully so, because I mean, from from our standpoint, it's like, oh, when you open a pack and when you're playing a game of Magic,</v>
+
+00:30:00.190 --> 00:30:25.730
+<v Mike Turian>you want you focused on on the fun, right? And if you're looking down at the footer, the footer and seeing ohh, I wonder why this card is 268 slash 270, right? Then then we haven't done our job. I want you focusing on, oh, this is a great Magic card. You know, look at this cool play made. This is the deck I want to build. Those are the things that you know that that's why we all play Magic.</v>
+
+00:30:25.920 --> 00:30:30.290
+<v Mark Rosewater>Yeah, and when you look at the Magic card, it's a great thing. Just take a normal Magic and look at it and</v>
+
+00:30:30.530 --> 00:30:57.820
+<v Mark Rosewater>every aspect of that car, no matter what part you look at, some team has spent a lot more time than you could possibly imagine on making sure that is what it needs to be. Whether it's the name, the manna cost, the art, the the card type, the collector number, the legal text, you know, the flavor text, they it's every piece of the card. There's a lot that goes on to every single piece and it is definitely anyway it's it's,</v>
+
+00:30:58.580 --> 00:31:02.920
+<v Mark Rosewater>I'm hoping a lot of these interviews get people to see that of all the people that are working on all these different things, so.</v>
+
+00:31:03.780 --> 00:31:33.570
+<v Mike Turian>Yeah, yeah, no, it's, it's, I'm, I'm glad you're doing them because I, I think that, you know, in a podcast it is, it is a, a really fun way to sort of open people's eyes. I mean, I, I remember back like your original question was talking about ohh, you know, how did you start at Wizards? Like people now ask me the question like, oh, did you always know you were going to be a game designer? Like is that something that when you were growing up you wanted to be? I was like, I didn't even realize that was a possibility. Like it wasn't even in my mind space that like,</v>
+
+00:31:33.740 --> 00:31:58.690
+<v Mike Turian>you know, when I'm playing it, you know, access and Allies with my dad or playing Risk with my cousin, that like somebody makes this game. And now of course, even, you know, with those games too, all of these details of how how this box of components gets onto a shelf and insulting me. I have a such a greater understanding of it. But, you know, as a kid, it wasn't like, Oh yeah,</v>
+
+00:31:59.660 --> 00:32:02.690
+<v Mike Turian>that'll be my career. But here we are now it is and it's.</v>
+
+00:32:02.750 --> 00:32:10.970
+<v Mark Rosewater>Yeah, it's funny. Now when I open a game and I play a brand new game how marvel at components sometimes like Wow, they really handle these components well.</v>
+
+00:32:11.460 --> 00:32:15.990
+<v Mike Turian>Right, right. Like ohh, look at these molds. Right. Goodness.</v>
+
+00:32:16.840 --> 00:32:29.860
+<v Mark Rosewater>So anyway, it's fun. It's kind of funny how I like my olden days when I used to be a writer. Like I, I go to a movie or something and you can see the structure when you understand it. And it's interesting how when you get to know something,</v>
+
+00:32:29.930 --> 00:32:34.080
+<v Mark Rosewater>you can't not see the behind the scenes stuff because that's what you do all the time. So.</v>
+
+00:32:35.090 --> 00:32:46.050
+<v Mike Turian>Yeah, well, and that's how I mean to me, it's one of the great ways that I know that I'm really, you know, still in love with Magic and into the game is like when I play, right, Like,</v>
+
+00:32:47.100 --> 00:33:00.250
+<v Mike Turian>yes, if I stop and think about it, I'll be like, oh, here's this, here's this aspect that sort of is unlocked. But typically I'm just in the game. I'm just having fun, right? I'm thinking about what my next play is, right? I'm.</v>
+
+00:33:00.260 --> 00:33:01.710
+<v Mark Rosewater>Wishing. Attacking I believe.</v>
+
+00:33:02.390 --> 00:33:09.310
+<v Mike Turian>Yeah, which is it's always attacking. Yes, Ohh, always attack. That's a good that's a good rule of thumb.</v>
+
+00:33:09.550 --> 00:33:18.080
+<v Mark Rosewater>OK so I I've I'm approaching my desk now so we need to wrap this up. So any last thoughts before I get to work?</v>
+
+00:33:18.900 --> 00:33:22.850
+<v Mike Turian>Any last thoughts? Well, you know, I, I think to me,</v>
+
+00:33:24.170 --> 00:33:54.030
+<v Mike Turian>man, I didn't, I didn't know about this. Uh, you know, I'm excited for Zendikar rising. It's, it's, it's gonna be, it's gonna be so much fun. I mean, every time that we go and we revisit a world that I worked on, you know, originally, right, Like you mentioned us working on original Zendikar together, there's always just that thrill of like, oh, where is, where is this world going to go next? Where is this plane going to go next? So I'm really excited</v>
+
+00:33:54.100 --> 00:33:58.400
+<v Mike Turian>about that upcoming release. You know that I guess I don't know.</v>
+
+00:33:59.140 --> 00:34:07.670
+<v Mark Rosewater>By the way, I did a great joy every time we do another Zendikar set just cause the the number of years that people just didn't believe we would ever do it. So anyway.</v>
+
+00:34:08.540 --> 00:34:29.410
+<v Mike Turian>I mean, that's, yeah, that's exactly what I'm going for. Like, you know, if we do a set with reprints, like I super love when we're doing a set with reprints and I'm like, oh, I made this card. Like I can go back and check my files and you know, talk about the design of it. You know, just seeing, seeing reprints, seeing</v>
+
+00:34:29.500 --> 00:34:59.580
+<v Mike Turian>let's revisit places in that way. There's so much fun. And of course too, I mean, since we mentioned Future Sight, I super love when the card from Future Sight is introduced into Magic. That's always fun because especially now so many years after future sites release, like, you know, the, the stars really need to align now for one of those feature safeguards to happen. Not not relating that to Zendikar Rising at all,</v>
+
+00:34:59.670 --> 00:35:02.700
+<v Mike Turian>I'm just just talking about that in general.</v>
+
+00:35:03.330 --> 00:35:13.180
+<v Mark Rosewater>Well, thank you, Mike. So I I see my desk. So we all know what that means. Means is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So thanks, Mike, for joining us.</v>
+
+00:35:14.050 --> 00:35:14.960
+<v Mike Turian>Thanks Mark for having.</v>
+
+00:35:14.970 --> 00:35:18.490
+<v Mark Rosewater>Me anyway guys, I will see you next time. Bye bye.</v>

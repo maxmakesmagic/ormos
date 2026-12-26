@@ -1,0 +1,463 @@
+WEBVTT
+
+00:00:00.740 --> 00:00:15.160
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So using my time at home to interview interesting people all about magic. So another interesting person has joined us, Melissa Detora.</v>
+
+00:00:16.040 --> 00:00:19.100
+<v Melissa DeTora>Welcome everyone, thanks for having me.</v>
+
+00:00:19.880 --> 00:00:37.580
+<v Mark Rosewater>So today we have a topic today because you recently wrote relatively recently put together a brand new team called the Casual play team. So we'll talk a little bit. What does that mean? What does what does this team up to? And then we're going to talk about casual playing, what casual play means.</v>
+
+00:00:39.330 --> 00:01:09.340
+<v Melissa DeTora>Sounds good. So I guess I could start by talking about what the casual play team is up to and like why did we even make it in the first place? Well, a big reason why we make it, why we made this team is because we are making more and more products these days and we need more resources for play testing these products. And we didn't really have an efficient way to playtest commander. So it was really important to us to like actually have a play testing team dedicated to play testing commander because it was not really something that was done,</v>
+
+00:01:09.480 --> 00:01:14.420
+<v Melissa DeTora>uh, as efficiently as we wanted to in the past. And</v>
+
+00:01:15.180 --> 00:01:24.810
+<v Melissa DeTora>like I said, as we're making more and more cards and sets and especially commander products, like, it's really important that we have ways to test them. So our team was born.</v>
+
+00:01:25.560 --> 00:01:43.230
+<v Mark Rosewater>So one of the things that's always fascinated me and I've, I've written articles on this and stuff is just what exactly casual play is. And I think there's no one, one single answer. I think cash will play actually covers a bunch of different things. So I wanted to talk a little bit with you about what what is casual play mean to you?</v>
+
+00:01:44.360 --> 00:02:14.360
+<v Melissa DeTora>Sure. So as some of you may know, I come from a very competitive background. I've been a pro player in the past, but I've actually done a lot of different magic playing in my life. I've played lots of casual games. I played lots of commander and I played lots of tournament magic. So for me, one thing that casual play means to me is something where you can just sit down and have a good time and have just very low stakes. Like you're not playing for any big prize. You're only playing to just have a good time with friends. There's nothing on the line if there's no tournament</v>
+
+00:02:14.430 --> 00:02:16.380
+<v Melissa DeTora>getting, just like low pressure games.</v>
+
+00:02:18.560 --> 00:02:23.010
+<v Mark Rosewater>Yeah. The one of the things that's interesting to me from a design standpoint is</v>
+
+00:02:24.740 --> 00:02:54.530
+<v Mark Rosewater>we have to think about like, like, I'm big on psychology, right? Like part of being a good game designer is understanding the end user. How are they using what you're going to use? And while there definitely are people that are very competitive that, you know, a big part of magic is can I make the best possible and can I maximize my win percentages that there's a lot of people for. That's not the priority when they sit down and play a game of magic. Like a lot of people, for example, it's like, did I have a good time? Doesn't matter what I want or lost, like did I enjoy? Was he experience worthwhile</v>
+
+00:02:54.660 --> 00:03:11.890
+<v Mark Rosewater>that I have fun just interacting with my friends? And did I, did I get to do things that were cool and different? You know, did I, did I get to have an experience when I played? And that it's not that I didn't want to win, but that whether I won or not was not the defining quality of did I, you know, was it a good experience for me?</v>
+
+00:03:13.740 --> 00:03:45.450
+<v Melissa DeTora>Yeah, definitely. And like, don't get me wrong, casual players, do you love to win? I mean, who doesn't love to win? But like for me, like what does a successful game of casual magic is? Did you get to do your awesome thing? Like did you get to put together your sweet infinite combo? Did you get to put together your card draw engine and like make a bunch of like resources and and that kind of thing? Or even something as simple as like, did I get to just attack my opponent to death with all of my sweet creatures? Like, right. Like so if I got to do my my thing, regardless of if I won or lost,</v>
+
+00:03:45.540 --> 00:03:47.460
+<v Melissa DeTora>like that's a successful game of magic to me.</v>
+
+00:03:48.790 --> 00:04:17.040
+<v Mark Rosewater>Right A lot of things it's interesting when the game ends. I think one of the game designer things I always think about is when the game ends, was it a net positive experience? Do you want to play this again? You know, did did you have a good time? And that I think it's very easy to get caught up in. I mean, it's not that like when it's it's not the casual play cares about when I mean, winning is fun, it's a goal. It's gives you something to do. Obviously you're trying to win the game, but</v>
+
+00:04:18.480 --> 00:04:40.090
+<v Mark Rosewater>weather like, for example, there are games you could play where you won, but it was a miserable game that maybe the person you're playing with, which was just being mean to you or, you know, you just have experience where look, I might have won the game, but the play experience was not was not something that meant something to me, you know, and that that's it's so important to me that we are making a product that people have a general positive experience with.</v>
+
+00:04:41.400 --> 00:05:01.770
+<v Melissa DeTora>Yeah, totally. Like, like one thing that I asked myself is like, did my game actions matter in this game? You know, like, was I able to effectively interact? Did I have agency? Did I get to do my cool thing? Like, you know, even if I lost, like, as long as I was able to like make meaningful decisions in a game is like something that I think is important for the play experience.</v>
+
+00:05:03.220 --> 00:05:06.490
+<v Mark Rosewater>Yeah, another thing I wrote about this is something I called narrative equity.</v>
+
+00:05:07.300 --> 00:05:13.990
+<v Mark Rosewater>And the concept of narrative equity is that one of the things that people value is the ability to tell stories,</v>
+
+00:05:14.710 --> 00:05:44.940
+<v Mark Rosewater>right? Is that if I play a Magic game and something happened that I now have a new story that I gotta tell my friends and I gotta share this story that that itself has a lot of value in. My example is at one of the world, the world that was in Memphis, I believe it was. There was a new set coming out and every R&amp;D person who was at the event was given a card to play in. There's a multiplayer event and we were saying play this card in the event.</v>
+
+00:05:45.040 --> 00:05:59.780
+<v Mark Rosewater>No one had ever seen the card before and just that's how we're going to show the that's how we're gonna preview the card. It's just it'll show up this and then and people will talk about it in the context of this game. And I hadn't I Colossus Chameleon.</v>
+
+00:06:00.740 --> 00:06:01.770
+<v Melissa DeTora>Yeah, Wheeling class.</v>
+
+00:06:01.780 --> 00:06:08.470
+<v Mark Rosewater>OK, classes and and basically during the game I managed to attack and gain like 55,000 life.</v>
+
+00:06:10.220 --> 00:06:16.980
+<v Mark Rosewater>And I've told the story many times. I wrote an article about it and like, I was really, really happy because like, look, that was a pretty grandiose story, right?</v>
+
+00:06:17.630 --> 00:06:48.140
+<v Mark Rosewater>And people were like, well, did you win? They go, why does it matter that the relevant to the story? It's irrelevant. I mean, and then at the end of the story is I was one of the two people to win that game in advance. But whatever. Like that wasn't the point of the story. And that a lot of what makes magic magic, right, is the the moments that happen or the the experiences or the interactions. And that a lot of what we're trying to do is, hey, give you the tools so that awesome, amazing things can happen and you bond with people and share things and you can tell stories. And that,</v>
+
+00:06:48.320 --> 00:06:54.540
+<v Mark Rosewater>you know, on some level, if we can make you experience something that's really joyful and something that really</v>
+
+00:06:55.260 --> 00:07:00.110
+<v Mark Rosewater>helps you, that whether you win or not is not key to whether that is a positive thing.</v>
+
+00:07:00.950 --> 00:07:29.780
+<v Melissa DeTora>Yeah, alright, I have a similar story. So first of all, I was at that world in Memphis. That was my first world championship. That was awesome, great experience. It was like 2008. That was sweet. But anyway, that's not the story, but like similar thing to what you said about how you like had this really awesome moment. So I was playing in the Pharaohs original Theros pre-release and there was this card and unfortunately I don't remember the name, but it was a Hydra and it like doubled the number of counters or something. I want to say it had Hero in the name or something, but I could be wrong about.</v>
+
+00:07:29.790 --> 00:07:30.660
+<v Mark Rosewater>That is it from there.</v>
+
+00:07:31.480 --> 00:07:33.810
+<v Mark Rosewater>Yes. Here, I'll look it up while you tell your story.</v>
+
+00:07:34.080 --> 00:07:35.170
+<v Melissa DeTora>Yeah, yeah. So like</v>
+
+00:07:36.130 --> 00:07:41.070
+<v Melissa DeTora>we had this huge board stall, it's a pre release so super casual event and like</v>
+
+00:07:42.380 --> 00:07:53.470
+<v Melissa DeTora>typically slower games, brand new cards, nobody knows what the cards or whatever. So like the games tend to go a little bit longer. So I kept pumping this card over and over. Did we get the name of the card yet?</v>
+
+00:07:53.820 --> 00:07:58.590
+<v Mark Rosewater>The two hydras are Mistcutter Hydra and Pelicanos, but neither of those are the cards you're talking about. Might have been.</v>
+
+00:07:58.600 --> 00:08:03.040
+<v Melissa DeTora>In maybe it was a different thorough set. Maybe it could have been born of the gods or something.</v>
+
+00:08:03.120 --> 00:08:04.770
+<v Mark Rosewater>OK, keep going.</v>
+
+00:08:06.720 --> 00:08:11.500
+<v Melissa DeTora>Um, OK now, now I need to know the name of this card. I think it's called Heroes. Bane does that.</v>
+
+00:08:12.720 --> 00:08:13.850
+<v Melissa DeTora>Wait, what is this card</v>
+
+00:08:14.560 --> 00:08:19.350
+<v Melissa DeTora>All right, anyway? Like I think you pay a mana cost and you double its counters, right? OK so</v>
+
+00:08:20.100 --> 00:08:50.460
+<v Melissa DeTora>so like the game was going on forever and ever and like both me and the opponent were building up mana and nobody could attack as we had like a million creatures in play and I got this heroes bane up to in the thousands of power but I could not win with it. My opponent probably had a death touch creature or something and like this creature did not have trample. But I remember like at the end of the game I don't even remember who won but like because that's not really the point. But I remember at the end of the game I took a picture of what this card looked like with all the dice on it and they were like easily like 10</v>
+
+00:08:50.650 --> 00:09:04.160
+<v Melissa DeTora>D6 is on this thing, you know, like or more, I don't know. It was like 20s or something. It was pretty ridiculous how many dice are on this card. They could not even fit on the card. I was just spewing dice all over the table with how big this card was.</v>
+
+00:09:05.250 --> 00:09:06.060
+<v Melissa DeTora>That's it.</v>
+
+00:09:06.490 --> 00:09:08.280
+<v Mark Rosewater>Primordial. Primordial Hydra?</v>
+
+00:09:09.870 --> 00:09:11.130
+<v Mark Rosewater>That's not a thorough set.</v>
+
+00:09:11.840 --> 00:09:13.720
+<v Mark Rosewater>It double s the number of counters each turn.</v>
+
+00:09:15.130 --> 00:09:15.580
+<v Melissa DeTora>Yes.</v>
+
+00:09:16.500 --> 00:09:17.040
+<v Mark Rosewater>OK, so you're.</v>
+
+00:09:17.050 --> 00:09:18.920
+<v Melissa DeTora>Sure, somebody. Ohh I I found it.</v>
+
+00:09:19.060 --> 00:09:19.850
+<v Mark Rosewater>OK, but is.</v>
+
+00:09:19.860 --> 00:09:27.460
+<v Melissa DeTora>This heroes Spain, but it's heroes has felt weird. It's like Heroes with the apostrophe at the end was HEROES apostrophe Bain</v>
+
+00:09:28.240 --> 00:09:34.040
+<v Melissa DeTora>and the activated ability is 4 mana. Put X counters on this, where X is its power.</v>
+
+00:09:36.230 --> 00:09:56.920
+<v Mark Rosewater>So, so one of the interesting things get a little behind the scenes here. One of the things about design is you are somewhat at the mercy of the structure of the system. So for example, when the end result of your system is play design and play design is very geared toward thinking about constructed play</v>
+
+00:09:57.730 --> 00:10:14.320
+<v Mark Rosewater>without even thinking about it. It's not like Plato's trying to push this. It's just when that's the the voice you hear it just whenever there's decisions to be made, it's just the loudest voices about constructive play. And that one of the things, I think the whole reason your team exists is like, like normally in the process</v>
+
+00:10:16.310 --> 00:10:46.640
+<v Mark Rosewater>in the old system, the sort of, you know, design development design was always in charge of kind of the casualness of play, right? A lot of what we're trying to do in the early part is pick themes and do things that are generally fun and exciting. And like we're trying to pick things we think that are universally fun for people. And then as the seconds progress later, they start making the individual cards for constructed constructive play. And so a lot of, I think our jobs overlap a lot in that a lot of what we both do is how do we make this fun?</v>
+
+00:10:46.740 --> 00:10:52.650
+<v Mark Rosewater>How do we make this lovable? How do we make you know, we we want people to enjoy the game of Magic and that</v>
+
+00:10:54.850 --> 00:11:24.970
+<v Mark Rosewater>it's not, I mean, obviously making strong competitive cards. People love strong competitive. I'm not saying that can't be fun and I want anybody to walk away saying winning can't be fun. Winning can be. I'm sure you have infinite stories of tournaments were like, Oh my God, you you've managed to win and it was amazing. And you know, there's great stories there that can be very, very fun. It's not like a competitive is not fun. I don't want like casuals fun and competitive not fun. They're both can be fun, but it's just like we want to make sure that everybody has the tools. So no matter what they care about, we've given you the tools to have a fun</v>
+
+00:11:25.040 --> 00:11:25.720
+<v Mark Rosewater>experience.</v>
+
+00:11:26.870 --> 00:11:56.800
+<v Melissa DeTora>Yeah. So the thought is if Standard is fun and balanced, like that'll kind of trickle down into other formats where like other formats will also be fun if we're adding new fun and balanced cards into the environment, right? So that was kind of the thought there. So like that, that's a big reason why play design exists, is to just make sure that Standard is fun and exciting and there's like lots of really cool things to do and stuff. So I was on play design for a very long time,</v>
+
+00:11:56.950 --> 00:12:28.950
+<v Melissa DeTora>as many of your listeners may know. So like a lot of what I say will kind of be about that here. But so a lot of what we did or like what we still do is like, we'll play tests and just find the cards that are fun and push on those. So if there's a theme that's super, super fun, we want that to be strong. We want that to be the thing that people go to in standard. And then likewise, if something is super unfun, we're not going to make that one of the stronger cards. That card, that particular card or theme might be fun for somebody, but if it's not</v>
+
+00:12:29.020 --> 00:12:33.030
+<v Melissa DeTora>one for like the general player base, it's not really something that we're going to want to push on.</v>
+
+00:12:33.920 --> 00:12:36.300
+<v Mark Rosewater>From from a power level we're talking about like that. Make it.</v>
+
+00:12:36.310 --> 00:12:48.860
+<v Melissa DeTora>Strong, yes. Yeah, exactly. Like if something is fun, we're gonna wanna make it stronger in power level so people have more fun with it. It shows up more often if it's stronger usually, but if it's not super fun,</v>
+
+00:12:49.540 --> 00:12:55.810
+<v Melissa DeTora>we're probably going to make it a little bit weaker. But like, maybe still appealing to like those specific players who might like that kind of play pattern.</v>
+
+00:12:56.400 --> 00:12:58.250
+<v Mark Rosewater>And another thing to keep in mind is</v>
+
+00:12:59.620 --> 00:13:29.910
+<v Mark Rosewater>we have some control over like certain formats push in certain directions. For example, standard is very, very sensitive to mana costs and that, you know, the difference between a card being played or not being played. It very much has to do with like, is there a window to play this card or something like commander is a little bit slower. It's more forgiving for more expensive cards, for example, in a way that standards sometimes can't be. Like it's it's really, really hard to make a six mana carton. Standard</v>
+
+00:13:30.000 --> 00:13:30.600
+<v Mark Rosewater>matters.</v>
+
+00:13:30.690 --> 00:13:52.730
+<v Melissa DeTora>Yep absolutely that's something that we've been struggling with forever and play design. How do we make sweet 6 mana cards that are A like worthwhile to put in your Sander deck and B are fun? Like take a look at a card like Dream Trawler. Like this card had a lot of mixed reactions as far as is this card fun? A lot of people didn't think it was fun, but</v>
+
+00:13:53.470 --> 00:14:13.820
+<v Melissa DeTora>this card has a six man card. Had to be of that power level to see play in standard and in nonstandard formats. It's a pretty sweet card. Like that card is a sweet commander card. It draws cards, it gets bigger against life. Like what more could you want? Add your commander card. So like in general the card is pretty sweet, but it was definitely a hard card to work on for standard.</v>
+
+00:14:14.980 --> 00:14:45.410
+<v Mark Rosewater>Right. And Commander, for example, like one of the things I talked about this a lot, how the Magic isn't really one game. It's kind of, you know, magic is more of a rule system than an individual game. There's a lot of ways to play and that draft is very different than standard, which is very different than commander and stuff. And that we also can sort of think about who's going to play it where. Like your team is very dedicated in saying, hey, for example, Commander is a very popular format and that there's things that Commander wants to do that other formats don't want to do. And that we can sort of</v>
+
+00:14:45.480 --> 00:14:54.230
+<v Mark Rosewater>fine-tuned things that will see playing Commander that might not see playing other formats based on, you know, Commander lets you do some things that is harder to do in other formats.</v>
+
+00:14:57.160 --> 00:15:09.190
+<v Melissa DeTora>Yeah, for sure. And commander like you can do a very wide variety of things. You know, it really comes down to like what color combination you're commanders are like what kind of build around your commander is. And like</v>
+
+00:15:09.950 --> 00:15:23.050
+<v Melissa DeTora>one thing that I think is great about commander, something that you were talking about earlier about the stories and the experience is like in commander, you can express yourself with with your deck building, right? Like you can tell a really cool story just in the deck you build.</v>
+
+00:15:25.400 --> 00:15:55.770
+<v Mark Rosewater>Yeah, and other than the commander does really well, I don't know if people think about the structure of the 100 card, you know, Singleton, for example. The reason that's built into the system is one of the things that casual tends to enjoy more is what we call variance, right? That if you're a really competitive player. If I sit down with my deck, I wanted to do the exact same thing as much as I can, right? I want my dad to do something, be very consistent what it does,</v>
+
+00:15:55.870 --> 00:16:02.840
+<v Mark Rosewater>and every game I wanna win in the way that it does that you like. Consistency is really important on high-end competitive tournament play.</v>
+
+00:16:03.890 --> 00:16:05.000
+<v Melissa DeTora>Yeah, exactly.</v>
+
+00:16:05.040 --> 00:16:19.420
+<v Mark Rosewater>But in casual play really you want the exact opposite, which is I don't want the same thing happening all the time, I want something to happen. This never happened before and so the reason commander is 100 card Singleton rather than 60 card 4 of is</v>
+
+00:16:20.100 --> 00:16:39.380
+<v Mark Rosewater>the the combinatorics means just like the chance of playing a commander game and playing the exact same commander game barring like tutoring or something. It's very low, right? Just the the chance that you get the same combination of cards when you have so many more cards in your deck and so many less repeats or no repeats. That's a big part of what makes Commander commander.</v>
+
+00:16:40.940 --> 00:17:10.990
+<v Melissa DeTora>Yep. And uh, like similar to that is we make tons of high variance cards all the time, like any like dice rolling cards like from the adventures in the forgotten realm set or like coin flipping cards or just cards that just pick things randomly. And like those cards are really fun and casual formats because they just give you a different experience every time. But if that card was, say in a standard set, it's not really the type of card that we want to be on the highest levels of competition, right? Like</v>
+
+00:17:11.090 --> 00:17:21.260
+<v Melissa DeTora>like imagine like the finals of a pro tour or something coming down to a coin flip, right? Like that's just not really the best experience for for any of the players involved.</v>
+
+00:17:22.690 --> 00:17:52.080
+<v Mark Rosewater>Yeah. And so one of the things we do like for example, I'll talk unset for example, because units are definitely very much in this camp. One of the the guiding high that I'm designing an unsat is I turned the variance dial up all the way. Like if you've ever played like unstable to good example and Infinity does this too. But you guys have played Infinity yet Unstable like was designed such that the chance that you having the same play experience between two games was just super high. Something like</v>
+
+00:17:52.360 --> 00:17:53.270
+<v Mark Rosewater>contraptions</v>
+
+00:17:54.090 --> 00:18:23.780
+<v Mark Rosewater>like every you have a completely different randomized deck every time you do it. So like my contractors aren't going to play out the same way. Host augment. It's all about combinatorics in that the left side and the right side, like every once in a while, maybe they're the same, but you know, very different things can happen based on what order you draw your things. It can be very different and like outside assistance talking to other people, people are huge variants. If I talk to my friend Bobby or my friend Cindy, they might say the same thing. So, you know, there's die rolling, like the unset specifically are very much like</v>
+
+00:18:24.030 --> 00:18:35.630
+<v Mark Rosewater>every possible where we can make it higher variance, we make it higher variance. And that one of the things that I, the reason I, I really enjoy the onsets is there's this mindset that even competitive players have when they sit down, they go, well,</v>
+
+00:18:36.290 --> 00:18:59.250
+<v Mark Rosewater>I don't expect this to be competitive because crazy things are going to happen and I know they're going to happen. So I'm just gonna enjoy the craziness of the experience. And that I, I wish more people in more games could just go, hey, I'm going to embrace the craziness because that can be a lot of fun. Like you're not trying to be competitive. If if winning everything isn't the point, that it's very high variance is a huge amount of fun.</v>
+
+00:19:00.370 --> 00:19:07.520
+<v Melissa DeTora>Yeah, yeah, for sure. I have a fun story about one of the sunsets. It was unstable. Not the one that's not out yet. The one that.</v>
+
+00:19:07.530 --> 00:19:08.940
+<v Mark Rosewater>Is unstable.</v>
+
+00:19:10.390 --> 00:19:32.900
+<v Melissa DeTora>So I'm, you know, I'm working at Wizards, just, you know, working at my desk, minding my own business. I was not in the playtest, but there was an unstable play test going on and Dave Humpherys was in it. And if you guys don't know Dave Humpherys, he's a very competitive person. He's played in like a bunch of pro tours in the Hall of Fame. You know, like I would guess unstable is not really his thing.</v>
+
+00:19:33.010 --> 00:19:33.620
+<v Mark Rosewater>So</v>
+
+00:19:35.030 --> 00:19:40.890
+<v Mark Rosewater>in development of the time, by the way, just part of the story is he was the lead developer of the set at the time, so he continued story.</v>
+
+00:19:41.020 --> 00:19:58.860
+<v Melissa DeTora>I didn't even realize that, but anyway, this was a long time ago. So he plays a card that's like a thoughtseize variant. So like the card is you ask a person next to you who's not in the game, hey, can you pick a card out of this player's hand and have them discard it?</v>
+
+00:19:59.640 --> 00:20:14.080
+<v Melissa DeTora>So he plays that card and he says, OK, Melissa, you're right here. Can you look at his hand and choose a card and have them discard the card? And I looked like, sure, whatever, sure, I'll play along. So I look at the person's hand and he has like Bob Rare and, you know, like.</v>
+
+00:20:14.920 --> 00:20:44.910
+<v Melissa DeTora>Lots of irrelevant cars. I'm like I, I, I'm supposed to take the bomb rare so Dave doesn't lose the bomb rare, but what's the fun in that? I can't possibly do that. So I just take, you know, some random irrelevant card and I'm just like, I'm really sorry, Dave, but like, I feel bad for you. What's coming? And then like the opponent of course plays the bomb rare and crushes him with it. So, you know, high variance. I could have just easily made the quote UN quote correct play and take the bomb rare like I I was supposed to but</v>
+
+00:20:45.010 --> 00:20:46.420
+<v Melissa DeTora>no I wasn't doing that.</v>
+
+00:20:46.490 --> 00:20:54.100
+<v Mark Rosewater>So I'm gonna have real quick outside assistance because I was when we first made unstable. I introduced the idea of what have we asked other people things</v>
+
+00:20:54.760 --> 00:21:24.980
+<v Mark Rosewater>and there was a lot of skepticism at the time when I first introduced that. They're like, well, why would you do that? And what he said is, look, 2, two reasons. One is we need a variance and people are high variance. And two, it's fun to interact with other people. Like it's fun. Like all of a sudden there's a story in which you, the person not even play a game of magic, got pulled into this game of magic and you affected the game in a way that was not something you normally get to do. And so we put them, we got a lot of notes, people we shouldn't do this and this and that. And then we started doing play testing</v>
+
+00:21:25.090 --> 00:21:51.180
+<v Mark Rosewater>and right, this kept coming up like, just like there's a great story with Tim. Tim wasn't Tim, Aiden was one of our editors. And I think Ben Hayes, who Tim and Ben are friends. Like there's a card called friend Slaver where it's like Mindslaver, but you get instead of you taking over your opponents turn, you, you get somebody else to take our opponents turn. And so he had Tim take over his opponents turn and then Tim just killed him and he's like, don't ask me to do that again.</v>
+
+00:21:52.740 --> 00:22:17.630
+<v Mark Rosewater>And then there's a great story. That's a great experience. That's a great story. And that's the kind of thing that the reason that outside assistance, I mean a little hinge Infinity will have more outside assistance. It's just a lot of fun because interacting with people is a lot of fun. And and like I said, stories are important and that there's just something fun about getting your friends or getting a stranger or you know, like it's just a lot of fun to interact with people and people are fun. And so</v>
+
+00:22:18.790 --> 00:22:49.400
+<v Mark Rosewater>I think one of the things that's really interesting to me, the more we, the what's happened over Magic's time is like what matters keeps changing as far as where is the focus. And this right now in Magic's life, this is the most casual friendly Magic has ever been. Like there, there's more resources allocated. Like you started a whole team about casual play. We, we've never had this many resources allocated just like let's make casual plays awesome as possible. And so I'm someone who loves casual plays like I, it's really exciting to me to see</v>
+
+00:22:49.560 --> 00:22:51.970
+<v Mark Rosewater>that we're spending a lot more time and energy on this, that that's great.</v>
+
+00:22:52.980 --> 00:23:14.350
+<v Melissa DeTora>Yeah, I, I mean, like, also, I, I would argue that this is like the first time that we really know that casual play is really important part of Magic. Like in the past, like we're like, Oh yeah, competitive Magic, you know, that's what everybody's doing. That's what like players care about. But we didn't really have a lot of visibility into like how</v>
+
+00:23:15.200 --> 00:23:44.790
+<v Melissa DeTora>people interacted with Magic casually, especially like years ago before like the Internet and social media and all that stuff. But now like we see so many like content creators, like YouTube videos of Commander games and like Commander podcast. I feel like Commander is everywhere. But like, I think it casual play has always been everywhere. We just weren't really aware of, it was not very visible to us, you know, because for us, like all we really saw was like, hey, here's some magic coverage of competitive games or like,</v>
+
+00:23:44.960 --> 00:23:59.130
+<v Melissa DeTora>that's like kind of what people were talking about mostly on the Internet. Like that's what the websites are all about, you know? But like, I just feel like things are just very, very different right now with like how much of like the Twitter community is talking about casual play and stuff like that.</v>
+
+00:23:59.930 --> 00:24:30.140
+<v Mark Rosewater>Yeah, it's, it's interesting because like, so 1996 was when Unglue came out, right? And I remember at the time I was like, guys, no, no, there's an audience doing goofy fun things that, you know, and it's just funny watching, watching that sort of evolution in R&amp;D. We refer to the group as Invisibles because there's, there's a certain group of people that we have high exposure to, right, That, you know, through social media and through all data mining and this and that. Like there's a certain audience that we see very loudly.</v>
+
+00:24:30.270 --> 00:25:00.700
+<v Mark Rosewater>And for many years there was this group that we just couldn't see. And that's called the invisibles. Like our market research didn't see them, but we would sort of get offshoots of them existing. Like we could look at sales like there's, there's, there's things that would say we're missing something, but we didn't quite understand why. And so we've come a long way. Like the fact that we have much better understanding of of who some of this casual audience is, is, I don't know, to me, really cool. Someone who's been at this forever of trying to convince people they existed at a time when</v>
+
+00:25:00.790 --> 00:25:02.460
+<v Mark Rosewater>we didn't have the metrics to say they existed.</v>
+
+00:25:03.400 --> 00:25:23.710
+<v Melissa DeTora>Yeah, Like, yeah, it's, it's super interesting because like there are some cards. So years and years ago I worked at a game store and like there were certain cards that were just so popular, like for example, angels or high men of value things or whatever, just like, and and it would always boggle my mind because I was like, wait,</v>
+
+00:25:24.470 --> 00:25:54.800
+<v Melissa DeTora>these cards are not playable in standard. I don't understand how people want them. But like they were more popular than like, you know, the chase standard rare at the time, you know, which was just at the time at like, you know, this is years ago when I was a pro tour player and I didn't really have a lot of visibility into like casual magic, you know, so it was just very weird to me, like, how are these angels flying off the shelves? You know, like they're angels. They're not competitive standard cars. I don't get it, you know, but but now I get it.</v>
+
+00:25:54.920 --> 00:25:56.870
+<v Melissa DeTora>Casual magic is just popular.</v>
+
+00:25:57.770 --> 00:26:03.740
+<v Mark Rosewater>And it came. That's the other big thing is like I this idea that casual magic is, is, has somehow found is</v>
+
+00:26:04.750 --> 00:26:17.290
+<v Mark Rosewater>I believe casual magic has always been a big part of magic. I I believe that from the very, very early days it was there, it just was a matter of us having the tools to see at. And I think as we started making more products for it so that more people could like</v>
+
+00:26:18.330 --> 00:26:31.080
+<v Mark Rosewater>part of part of the of making Magic is from our side is understanding an audience so that we can make a product for them. And then as we make products for them, we start seeing them more and more because the products exist for them to sort of react to.</v>
+
+00:26:34.320 --> 00:27:05.260
+<v Melissa DeTora>Yeah, yeah, definitely. Like I'm thinking about back when I first started playing Magic and like I was not a competitive player. I started playing casual like my first ex were cards I opened in booster packs, you know, and like people I played with, that was also their decks, you know, cards they own. dot deck is kind of what we call it sometimes. I didn't start playing competitively until years later, right. And like whenever I like ask somebody, you know, how did you get started in Magic? It's a very common story of like, oh, I started playing casually with friends and then I found out about</v>
+
+00:27:05.420 --> 00:27:16.690
+<v Melissa DeTora>the local game store, that kind of thing. But like, think about how many people started playing casually with friends and like, never found competitive magic. You know, they just like play casually forever. It's like a huge number of people.</v>
+
+00:27:17.340 --> 00:27:20.590
+<v Mark Rosewater>Yeah, so here's the stat I give to people. Some idea. So</v>
+
+00:27:21.420 --> 00:27:28.690
+<v Mark Rosewater>we believe that under 10% of all Magic players have ever played in a sanctioned event.</v>
+
+00:27:30.060 --> 00:27:43.790
+<v Mark Rosewater>So like all of the things we can see, like we see sanction events, right? You play in the store or online or whatever, you play somewhere we can see you playing. You know, we have some record. Like that is a tiny, tiny percentage.</v>
+
+00:27:43.800 --> 00:27:44.210
+<v Melissa DeTora>Of.</v>
+
+00:27:44.360 --> 00:28:00.030
+<v Mark Rosewater>Of the magic play and like you it's funny people often say what's the most popular format and my answer always is cards. I own right that that is the most popular format that probably have structured formats. Commanders is probably the most popular right now. But that is dwarfed by</v>
+
+00:28:00.120 --> 00:28:07.290
+<v Mark Rosewater>I play the cards I own and I put them in a deck that that is the way most people, probably the majority people, play Magic, yeah.</v>
+
+00:28:08.240 --> 00:28:17.310
+<v Melissa DeTora>I bought a couple packs and you know like I opened a red green multi colored card. Therefore I build a red green deck so I can play with this card I opened.</v>
+
+00:28:19.440 --> 00:28:35.910
+<v Mark Rosewater>So it's interesting for me, I mean, the one of the things that I'm happy with is that we're starting to sort of acknowledge this audience more. And like I say, actually designed for the audience in ways that in the past was harder to do. And I'm, I'm excited you have a team like I'm, I'm super like</v>
+
+00:28:37.100 --> 00:28:51.190
+<v Mark Rosewater>and some level I feel like I have new allies because, you know, a lot of a lot of my job is to come up with what like fun things. And then I had to argue with people whether they're fun or not. And so I love having more casual. Can you please back me up? This is a fun thing. People will enjoy this.</v>
+
+00:28:51.200 --> 00:29:00.590
+<v Melissa DeTora>Yeah, yeah. I'm really excited. Like we have a lot of very passionate people about commander and casual play, like very like vocal people. So like,</v>
+
+00:29:01.410 --> 00:29:28.380
+<v Melissa DeTora>I'm sure they will be on your side about that kind of stuff. You know, like they like a lot of them love like fun and wild stuff. And you know, we also a lot of our team has experience playing competitively as well, you know, so we have a good understanding of like finding a balance between like the right rates for a competitive card versus like what will this do in commander and like will it be fun in commander and, and that kind of stuff.</v>
+
+00:29:28.530 --> 00:29:31.060
+<v Mark Rosewater>And also the other thing your team gets to do is,</v>
+
+00:29:31.350 --> 00:29:46.350
+<v Mark Rosewater>um, there is trying to cost cards correctly so that they're played in commander in a way that's fun but fair. Like that's something that that play design has not been well suited for just cause it's a very different format from what they experience.</v>
+
+00:29:46.640 --> 00:30:01.510
+<v Melissa DeTora>That is going to be a lot of what our our team is going to be doing. Like, you know, our team just started like it's January, our team started literally in November. So like we are pretty new at this. But yeah, like we've worked on a couple of sets already and like, yeah, that is a lot of</v>
+
+00:30:01.580 --> 00:30:25.380
+<v Melissa DeTora>what we're doing. Like a lot of it is like, what is the right rate for for commander? At what point in the game is it appropriate for this card to like come down and begin doing its thing, right? Like that? That is a lot of what we do, you know, like we're definitely trying to avoid cards that are just like snowballing comes down too early and just kind of takes over a game. Like I can give a couple of examples. I don't know how we're doing on time. An example.</v>
+
+00:30:25.630 --> 00:30:29.880
+<v Mark Rosewater>Quick examples, we're OK. I can see my desk from here so we're close to ending though.</v>
+
+00:30:31.310 --> 00:31:01.370
+<v Melissa DeTora>Example of a card that that we are trying not to make is something like dockside extortionist like that card scales like exponentially well and commander like it comes down and like produces A gigantic amount of mana and like one of the problems with that card is just this rate. It just comes down like too early in the game and gives you such a man advantage that is just kind of hard for other players to come back from. So one thing that our team is trying to do is to make sure cards like that have the appropriate</v>
+
+00:31:01.440 --> 00:31:14.010
+<v Melissa DeTora>that, you know, because like it is fun to make cards that generate men. Making man is fun. Like cheating on resources is fun. We're going to do that, but we want to do it in a way that is like appropriate for everybody involved.</v>
+
+00:31:14.940 --> 00:31:17.180
+<v Mark Rosewater>Yeah, that's important thing that's funny is</v>
+
+00:31:17.950 --> 00:31:29.640
+<v Mark Rosewater>whenever people sort of say it's our job to like quantify fun on some level, like, you know, we have to make decisions, we have to cost things, but like we have to do concrete things. We're going to print a card and that</v>
+
+00:31:30.340 --> 00:31:38.110
+<v Mark Rosewater>part of understanding fun is what's the right level? When should this happen? There's a lot that goes into maximizing AA cards fund.</v>
+
+00:31:38.930 --> 00:31:56.190
+<v Melissa DeTora>Yeah, like we want it to be fun for like everybody involved, not just for the player casting it. Like I'm sure dockside extortionist is, is lots of fun for the player casting it. But like then three others players at the table are like groaning and being like, oh, you know, what are you doing? So, so yeah, like we're trying to just find the balance of like,</v>
+
+00:31:56.850 --> 00:32:01.280
+<v Melissa DeTora>what is the correct cost that makes this card fun for all four players involved?</v>
+
+00:32:03.260 --> 00:32:09.190
+<v Mark Rosewater>So anyway, as we said, I I can see my desk from here so we need to wrap this up here. So</v>
+
+00:32:11.130 --> 00:32:15.260
+<v Mark Rosewater>a final, final, final thoughts on casual play before we before we wrap up for the day.</v>
+
+00:32:16.160 --> 00:32:31.610
+<v Melissa DeTora>Yeah, I mean, I'm just like really excited that our team is here now. Like like we're going to be working on some awesome things. It's tough because I, there's a lot of things I can't talk about and I really want to, but I can't. But like, I'm really happy.</v>
+
+00:32:31.680 --> 00:32:32.550
+<v Mark Rosewater>I feel your pain.</v>
+
+00:32:32.560 --> 00:32:34.270
+<v Melissa DeTora>Is as popular as it is,</v>
+
+00:32:36.040 --> 00:32:38.190
+<v Melissa DeTora>and that when we get to make awesome commander cards.</v>
+
+00:32:39.100 --> 00:33:02.270
+<v Mark Rosewater>Yeah, I feel your pain. There's lots of awesome things that we can't talk about yet, but I'm so happy your team is got informed and maybe we'll have you in the future when we have more concrete once the public, we work years ahead. So like, you know, we're working something, you guys don't see it for a while, but maybe once the audience has seen some stuff, we can talk again. But so I want to thank you for joining us. This was fun talking casual play.</v>
+
+00:33:02.740 --> 00:33:06.930
+<v Melissa DeTora>It was fun, thanks. It's been a while since I've been on this show, but thanks for having me again.</v>
+
+00:33:07.020 --> 00:33:09.130
+<v Mark Rosewater>And you didn't have to drive my car so.</v>
+
+00:33:09.360 --> 00:33:11.950
+<v Melissa DeTora>Oh, you're right, I could just sit here at home.</v>
+
+00:33:11.960 --> 00:33:24.440
+<v Mark Rosewater>Great, I know. So anyway, by the way, Melissa was one of the few people who said I want to be on your show. I will drive to your house so that I can sit in your car while you drive to work, which is dedication. Only a few people did that so.</v>
+
+00:33:24.580 --> 00:33:30.670
+<v Melissa DeTora>And he lives far away from Wizards. Like, believe me, I had to drive. I drove like, I don't know, 30 minutes or something.</v>
+
+00:33:30.740 --> 00:33:39.480
+<v Mark Rosewater>Yes, have some dedication. So I wanna nowadays I call people up. It's really easy to be on my podcast. So this is not the job, but Melissa was there when it meant something to be on my podcast.</v>
+
+00:33:39.560 --> 00:33:40.880
+<v Mark Rosewater>You know, I always appreciated that.</v>
+
+00:33:41.520 --> 00:33:42.170
+<v Melissa DeTora>Nice.</v>
+
+00:33:42.360 --> 00:33:52.140
+<v Mark Rosewater>But anyway, guys, I can see my desk, so we all know that means means it's the end of my drive to work. So instead of talking Magic, it's time for me to making Magic. So thank you once again, Melissa, for being with us.</v>
+
+00:33:52.810 --> 00:33:53.540
+<v Melissa DeTora>Thanks for having.</v>
+
+00:33:53.550 --> 00:33:57.030
+<v Mark Rosewater>Me and I'll see all of you guys next time. Bye bye.</v>

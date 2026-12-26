@@ -168,13 +168,11 @@ Until then, may you find ways to add diversity to your own projects.
 
 ##### #663: Modern Horizons Cards, Part 4
 
-##### #663: Modern Horizons Cards, Part 4
-
 55:10
 
 This is part four of a four-part series on card-by-card design stories from *Modern Horizons*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork663_modernhorizonscardspart4_H1YuTt78.mp3)
+[Listen and read the transcript](/podcasts/f8414ac5b8cf66722a647f60d2771c729389db359ebb0b1113e45e5fefec6a89) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork663_modernhorizonscardspart4_H1YuTt78.mp3)
 
   
 
@@ -182,14 +180,12 @@ This is part four of a four-part series on card-by-card design stories from *Mod
 
 ##### #664: Milling
 
-##### #664: Milling
-
 43:50
 
 In this podcast, I talk about the history of *Magic*'s oldest alternate-win condition.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3)
+[Listen and read the transcript](/podcasts/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3)
 
-*   [**Episode 662**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork662_modernhorizonscardspart3_kJd0wU13.mp3) *Modern Horizons* Cards, Part 3
-*   [**Episode 661**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork661_powerlevel_H1Trs9Ui.mp3) Power Level
-*   [**Episode 660**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork660_modernhorizonscardspart2_fjUe88tI.mp3) *Modern Horizons* Cards, Part 2
+*   [**Episode 662**](/podcasts/0d257b0c95f53cc5ec8dfb14c83df2defdeb60bf0c6a778ae9aee571df81b55c) *Modern Horizons* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork662_modernhorizonscardspart3_kJd0wU13.mp3)
+*   [**Episode 661**](/podcasts/0fd9daa83fba3ea0950c54376b1c77a6908fb918ca9f2847be5ca8b55dc8b848) Power Level · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork661_powerlevel_H1Trs9Ui.mp3)
+*   [**Episode 660**](/podcasts/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5) *Modern Horizons* Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork660_modernhorizonscardspart2_fjUe88tI.mp3)

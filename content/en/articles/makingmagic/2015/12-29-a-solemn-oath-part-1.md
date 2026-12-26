@@ -271,6 +271,6 @@ This podcast is based on a column I did several years ago where I talk about the
 *   [**Episode 289**](http://media.wizards.com/2015/podcasts/magic/drivetowork289_dragonsoftarkirpart2.mp3) *Dragons of Tarkir*, Part 2 (20.5 MB)
 *   [**Episode 288**](http://media.wizards.com/2015/podcasts/magic/drivetowork288_dragonsoftarkirpart1.mp3) *Dragons of Tarkir*, Part 1 (16.5 MB)
 *   [**Episode 287**](http://media.wizards.com/2015/podcasts/magic/drivetowork287_newplayers.mp3) New Players (20.8 MB)
-*   [**Episode 286**](https://web.archive.org/web/20151229000000/http://media.wizards.com/2015/podcasts/magic/drivetowork286_designinglimited.mp3%20) Designing for Limited (18.5 MB)
+*   [**Episode 286**](/podcasts/8c37d82e064961dbefe7c31492d22e649a37ac68d0fd1a93b4c38955ce433eb6) Designing for Limited (18.5 MB) · [MP3](https://media.wizards.com/2015/podcasts/magic/drivetowork286_designinglimited.mp3)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -1,0 +1,667 @@
+WEBVTT
+
+00:00:00.830 --> 00:00:22.120
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So I've been doing a lot of interviews while I've been stuck at home and some of them have been with people from the present and some from the past. So today I'm going way back. Have Chris Page with me today to talk about the design of Ice Age. So welcome, Chris.</v>
+
+00:00:22.960 --> 00:00:23.630
+<v Chris Page>Hi.</v>
+
+00:00:24.240 --> 00:00:53.080
+<v Mark Rosewater>OK, so I want to do a little setup for the audience because not a lot of them know some of the. So way back when we're magic first started, Richard had a lot of play testers, which you were one of them back before the game came out. Yeah. And then Richard sensing that maybe one day he didn't realize how quickly, but maybe one day there should be more magic. He had some of the playtesters different groups went off and made their own set as as some of the magic might need. So you were among</v>
+
+00:00:53.150 --> 00:01:00.250
+<v Mark Rosewater>we could not we now call the East Coast plate afters which was you scaffold alias group. I'm sorry. Go ahead.</v>
+
+00:01:00.660 --> 00:01:03.890
+<v Chris Page>He added me to that group. There was three people,</v>
+
+00:01:05.130 --> 00:01:07.090
+<v Chris Page>Scaff, Jim and Dave.</v>
+
+00:01:07.310 --> 00:01:10.240
+<v Mark Rosewater>Right. So Scaffold alias Jim, Lynn, Dave, Dave, Patty, go ahead.</v>
+
+00:01:11.530 --> 00:01:18.670
+<v Chris Page>Yeah, and Richard Adam to those people, because I had already been feeding him lists of card ideas</v>
+
+00:01:20.060 --> 00:01:22.500
+<v Chris Page>back in the beta part of the play test.</v>
+
+00:01:23.360 --> 00:01:26.740
+<v Chris Page>Some my card ideas got used in the Gamma play test so</v>
+
+00:01:28.030 --> 00:01:35.110
+<v Chris Page>he wanted to grab me for someone for one of the groups and I was not a pushy as far as being part of a group.</v>
+
+00:01:35.990 --> 00:01:59.750
+<v Mark Rosewater>So let's go back to the very beginning of Ice Age cause so people understand your group when Richard said go off and make a sat Joel, Mick and Bill Rose and Charlie Catino, that group went and made Mirage. Yeah, Barry Reich went and made a thing called spectral chaos that we borrowed for some of invasion. But you guys went off and made a set code named Ice Age I believe, right?</v>
+
+00:02:00.210 --> 00:02:01.060
+<v Chris Page>Correct.</v>
+
+00:02:01.130 --> 00:02:06.220
+<v Mark Rosewater>So let's talk about that. How did why did you guys do that? You could make anything. Why was it Ice Age?</v>
+
+00:02:07.080 --> 00:02:15.210
+<v Chris Page>It was Jim's idea to do a themed expansion to go. In the past I'd done one of my</v>
+
+00:02:15.930 --> 00:02:41.480
+<v Chris Page>April fools posts about how to redo gathering green and it ended. It started saying and ended rare with a card called the cookie monster where like chaos orb you would mesley destroy artifacts by putting your mouth and chewing them and ended with me going and derail until we should start a Sesame Street expansion with letters from man and such and such.</v>
+
+00:02:42.200 --> 00:02:51.910
+<v Chris Page>And Jim said well maybe we should do a scenes expansion but let's try doing some sort of historical thing going back in time. What about Ice Age?</v>
+
+00:02:52.760 --> 00:02:58.610
+<v Chris Page>And that's that's what got the idea for doing an Ice Age thing. So my best of my memory.</v>
+
+00:02:58.940 --> 00:03:04.750
+<v Mark Rosewater>OK, So what what is your earliest memories of making Ice Age? What do you guys do first?</v>
+
+00:03:06.510 --> 00:03:14.980
+<v Chris Page>Basically we sat in rooms of DRL David Rittenhouse Laboratory, where three of the four of us were grad students,</v>
+
+00:03:15.870 --> 00:03:18.100
+<v Chris Page>and made</v>
+
+00:03:18.770 --> 00:03:31.150
+<v Chris Page>took the existing list of what was currently Magic and made small changes in it. These are some cards we'd like for different environment change. Maybe</v>
+
+00:03:34.100 --> 00:03:38.110
+<v Chris Page>30% of the cards. 25% of the cards</v>
+
+00:03:38.970 --> 00:03:57.800
+<v Chris Page>and we'd see what would happen of the idea back then was, you know, to slow. You'd have a fixed set for Magic, the original Magic which was the black border and then after those sold out after a year or two transition from different blackboard except Ice Age.</v>
+
+00:03:58.250 --> 00:04:09.420
+<v Mark Rosewater>Right. Let me explain that for the audience. The original idea for Magic wasn't expansions in the sense that we have now, where you keep building on top of magic. The idea was Magic would come out,</v>
+
+00:04:09.510 --> 00:04:23.880
+<v Mark Rosewater>it would sell until it's gone, and then just a new magic which started being sold. And so, but you guys were trying to make a, a base set, but just a tweaked version of the base set because it wasn't going to be additive. It's going to be replacement sort of</v>
+
+00:04:26.370 --> 00:04:26.970
+<v Mark Rosewater>so</v>
+
+00:04:27.870 --> 00:04:33.840
+<v Mark Rosewater>well, let let's let's talk through something like of the mechanics and stuff that ended up in the set. Do you remember what happened first?</v>
+
+00:04:34.980 --> 00:04:53.780
+<v Chris Page>Uh, what happened very early on was the coop, the cards that crossed colors like Tinder wall where you had a green card, but it also was even better if you had red, basically was a 03 wall, but</v>
+
+00:04:54.760 --> 00:05:09.110
+<v Chris Page>you could spend a red manner and do some damage. I think those were scarce idea very early on. In fact, Richard borrowed one of those for his last five cards, Stitch, Troll and Alpha.</v>
+
+00:05:10.650 --> 00:05:32.010
+<v Chris Page>Cumulative upkeep was also a very early one. It was scafe way of I believe, wanting to fix Illusionary forces, which in original play testing was 4/4 for four mana with the upkeep of a blue mana. And it was. It's caused blue to dominate with combat on top of all the counter spelling</v>
+
+00:05:33.240 --> 00:05:48.450
+<v Chris Page>and so scaff fix was to have it. Richard fix was dropped the toughness to 1 which is what happened in the in the final release of magic Scas. Fix was to give it a cumulative upkeep so you could only have for a limited amount of time.</v>
+
+00:05:49.690 --> 00:05:51.570
+<v Mark Rosewater>And that was early that the human factor very.</v>
+
+00:05:51.580 --> 00:05:54.460
+<v Chris Page>Early. Those were the early mechanics.</v>
+
+00:05:56.050 --> 00:06:04.280
+<v Chris Page>There were some. There were 5 multi colored spells. They were the color hosers that</v>
+
+00:06:04.980 --> 00:06:13.990
+<v Chris Page>the multi colored ones that really hurt. The one color that they were opposed to. Ghostly Flame being one of those.</v>
+
+00:06:16.760 --> 00:06:27.340
+<v Mark Rosewater>So just I'm curious, so in actual sort of Magic history, Legends was the first set that had gold cards in it, but did you guys have gold cards in your in your set?</v>
+
+00:06:27.620 --> 00:06:43.190
+<v Chris Page>Ohh yeah we had gold cards are set before camp gold cards. We didn't know they were gold border but multi colored cards were something we kicked around during the play test. During play test period on the mailing list that was a known thing</v>
+
+00:06:45.940 --> 00:06:51.830
+<v Chris Page>avoiding the original release just to keep it simple and because it developed late in the play test phase. But.</v>
+
+00:06:52.810 --> 00:06:56.200
+<v Mark Rosewater>Can you talk with the mailing list real quick? What? What was that? Ohh.</v>
+
+00:06:56.390 --> 00:07:16.360
+<v Chris Page>There was some mailing list I joined in. There was a mailing list, Magic Dash L that all the people with the coast and we're on, a number of the play testers were on both our group and Steve Conrad's Canadian group. It was my way of contacting people.</v>
+
+00:07:17.350 --> 00:07:37.570
+<v Chris Page>Um, after Richard graduate finished his thesis and got a job in Washington the summer of 1992, that that made me actually get an e-mail account as a way of discussing what was going on. Posting card lists, analyzing stuff, Richard making announcements,</v>
+
+00:07:38.290 --> 00:07:44.340
+<v Chris Page>proposing changes, and also Peter Axton talking about development issues</v>
+
+00:07:45.090 --> 00:07:48.930
+<v Chris Page>as far as dealing with printing and stuff like that.</v>
+
+00:07:50.160 --> 00:07:50.930
+<v Mark Rosewater>OK, so.</v>
+
+00:07:51.010 --> 00:07:56.690
+<v Chris Page>That was the main list. That was the main discussion mailing list that connected these various groups.</v>
+
+00:07:57.910 --> 00:08:08.320
+<v Mark Rosewater>So I think if I remember correctly, when Richard first asked you guys to make something that there was no timeline, like they had no idea when they would happen. He just was preparing for what he thought would eventually be needed. What?</v>
+
+00:08:09.110 --> 00:08:11.200
+<v Chris Page>A year, a year or two after</v>
+
+00:08:12.740 --> 00:08:16.370
+<v Chris Page>a new thing would come out every year. Would think with the rough thing, but yeah.</v>
+
+00:08:16.560 --> 00:08:25.000
+<v Mark Rosewater>OK, so Magic Takes Off is a little more successful than everybody guessed, and they realized they needed things a little sooner than that.</v>
+
+00:08:25.930 --> 00:08:32.310
+<v Chris Page>Yeah, there he goes. I think if you there was that one picture of all of us, we're</v>
+
+00:08:33.240 --> 00:08:40.530
+<v Chris Page>like October of 93 realizing that this stuff is selling really quickly and we're planning expansion a month.</v>
+
+00:08:41.210 --> 00:08:43.890
+<v Chris Page>At that point, Ice Age was set to come out,</v>
+
+00:08:44.880 --> 00:08:55.620
+<v Chris Page>um, October, but maybe we should be ready to have in September kind of thing, umm, but got pushed back some because we realized that was crazy.</v>
+
+00:08:55.970 --> 00:08:56.660
+<v Mark Rosewater>Yeah.</v>
+
+00:08:56.770 --> 00:09:02.050
+<v Chris Page>The big thing was that we realized people wanted new cards</v>
+
+00:09:03.000 --> 00:09:04.090
+<v Chris Page>and</v>
+
+00:09:04.850 --> 00:09:12.470
+<v Chris Page>the idea of having only having 70 to 80% recycled cards, especially in the rares,</v>
+
+00:09:13.140 --> 00:09:26.400
+<v Chris Page>was problematic. So there was a fair number of discussion. There was discussion about what should we do about Ice Age and Richard suggestion was to let them let us just rework the set completely and add in lots of new cards,</v>
+
+00:09:27.060 --> 00:09:28.300
+<v Chris Page>tweak other cards.</v>
+
+00:09:29.260 --> 00:09:34.010
+<v Mark Rosewater>OK, so I just want to ask about some other things that were in the set and sort of how they got.</v>
+
+00:09:34.020 --> 00:09:35.420
+<v Chris Page>Made sure.</v>
+
+00:09:35.760 --> 00:09:52.950
+<v Mark Rosewater>So let's talk about can trips. So we just for the audience who doesn't know, we refer to a cantrip now as spells where you draw an extra card that when you play the spell that you get to draw card. You guys did a slightly slower version of cantrips. You first introduced them. You want to talk about how that came to be?</v>
+
+00:09:53.450 --> 00:09:58.380
+<v Chris Page>Sure. That was one of Richard. That was a thing that Richard proposed</v>
+
+00:09:59.080 --> 00:10:04.180
+<v Chris Page>of one or two ideas be probably sometime in the year before Magic was released,</v>
+
+00:10:05.130 --> 00:10:21.590
+<v Chris Page>and that was something I latched onto and pushed to include during Ice Age. We include the delay loop because we didn't have strong plate testing at that point. So we want to make avoid degeneracy where</v>
+
+00:10:22.400 --> 00:10:27.050
+<v Chris Page>you could just cycle through your entire deck in one turn. So that was just hesitancy</v>
+
+00:10:27.920 --> 00:10:28.640
+<v Chris Page>for the loop.</v>
+
+00:10:29.400 --> 00:10:34.910
+<v Mark Rosewater>Yeah, In early magic, there wasn't a lot of development. I mean, there was a little bit, but not like we have now where we have, you know, Plato.</v>
+
+00:10:35.450 --> 00:10:51.890
+<v Chris Page>Tires and Ice Age we're actually the first. There was one serious play test group which I basically ran and that was beginning of play testing. So some of the cars were play tested like Necropotence was originally did not have the delay looping just cycle through cars immediately.</v>
+
+00:10:52.890 --> 00:10:58.260
+<v Chris Page>And thankfully we managed to catch at least that much off of necropotence during. But we had a book.</v>
+
+00:10:59.180 --> 00:11:25.660
+<v Chris Page>I mean, we spent like 60. I can't see that this is a play test book with like 60 pages worth of notes on just testing various combinations where we and we wouldn't we throw in 18 of a card, 18 of 18 of the problem card, 18 of a land and force something else kind of thing. So we were not a bit. We were trying to see what happened when you had gross amounts or something.</v>
+
+00:11:25.960 --> 00:11:29.120
+<v Mark Rosewater>So you brought next opponent just because that's a pretty famous car from Ice</v>
+
+00:11:29.190 --> 00:11:31.550
+<v Mark Rosewater>Age. Do you remember the origin of necropotence?</v>
+
+00:11:32.140 --> 00:11:50.150
+<v Chris Page>No unfortunately Litch which is a similar one was came about because we were talking about greed from legends and we were worried it was might be degenerate. I think it was the first expansion card we ever play tested.</v>
+
+00:11:51.510 --> 00:12:02.630
+<v Chris Page>And you wonder, well what if you tweak this and said that's dangerous, we should save it for later. And we did with Greed and Necropotence may have come out of that same kind of thought space.</v>
+
+00:12:04.950 --> 00:12:05.700
+<v Mark Rosewater>OK, next</v>
+
+00:12:06.950 --> 00:12:09.080
+<v Mark Rosewater>snow. Snow lands. Where did snow?</v>
+
+00:12:09.090 --> 00:12:10.060
+<v Chris Page>Lands come from.</v>
+
+00:12:10.290 --> 00:12:12.490
+<v Mark Rosewater>That's your fault. How did it happen?</v>
+
+00:12:13.190 --> 00:12:18.030
+<v Chris Page>And that happened just because I was trying to think how could you give a basic Landon?</v>
+
+00:12:18.700 --> 00:12:25.790
+<v Chris Page>How could you do snowy land? And I thought, well what if you just give basic land and attribute that other cards trigger off of?</v>
+
+00:12:27.720 --> 00:12:30.900
+<v Chris Page>Other people liked it, we added it in,</v>
+
+00:12:31.750 --> 00:12:53.040
+<v Chris Page>and it turned out to be a bookkeeping mess. What you don't see, an Ice Age is about 40 cards that have or 20 cards that have minor tweaks like a + 1 + 1 + 0 if there's snow covered plains in play or costs one extra manner if you don't have snow covered. Such and such and play.</v>
+
+00:12:53.750 --> 00:12:56.350
+<v Chris Page>And since we were worried that snow covered land</v>
+
+00:12:57.660 --> 00:13:04.430
+<v Chris Page>we were so worried is still covered. I'm gonna be better than regular land that we had. All the pluses and minuses kind of balance each other out,</v>
+
+00:13:05.740 --> 00:13:19.730
+<v Chris Page>so it became a logistics pain towards the end. I tried to RIP the whole thing out, but thanks to Art, we couldn't RIP it out entirely. So we still had it. And I was very happy to see that you actually made it work in Cold Snap.</v>
+
+00:13:20.710 --> 00:13:25.400
+<v Chris Page>And if you wonder why there is essentially no snow cover stuff and alliances, that's why.</v>
+
+00:13:26.490 --> 00:13:38.500
+<v Mark Rosewater>Yeah, the the audience doesn't really unaware of this. I've worked on alliances on the development side. When you guys made alliances, it wasn't really made as an Ice Age set, right? It was just made as its own set.</v>
+
+00:13:38.710 --> 00:13:46.580
+<v Chris Page>We were just having fun. Originally the idea was that there would be back in like 93 there be two expansions for Ice Age,</v>
+
+00:13:47.320 --> 00:13:53.550
+<v Chris Page>but one of them got shunted off to the Homelands group.</v>
+
+00:13:56.960 --> 00:13:57.990
+<v Mark Rosewater>Anything else I've tried,</v>
+
+00:13:59.640 --> 00:14:07.440
+<v Mark Rosewater>we talked about kimbap, keep, cantrip, snow lands. Anything else that's memorable from from Ice Age that you want to talk about? Things that were a component of the set.</v>
+
+00:14:08.480 --> 00:14:09.250
+<v Chris Page>Um,</v>
+
+00:14:10.620 --> 00:14:11.420
+<v Chris Page>here we are.</v>
+
+00:14:13.300 --> 00:14:15.920
+<v Chris Page>Uh, we had number six. We were trying to match.</v>
+
+00:14:17.540 --> 00:14:34.660
+<v Chris Page>Well, one memorable thing was that we had not yet had the idea that common cars should not have the smallest font size on them. So we had some cards like Valdivian Shaman, whose whole idea you could change the color of</v>
+
+00:14:35.480 --> 00:14:42.910
+<v Chris Page>the circles of protection. Basically you could do. You could change one word the.</v>
+
+00:14:43.230 --> 00:14:43.730
+<v Mark Rosewater>Yeah, let.</v>
+
+00:14:43.740 --> 00:14:49.010
+<v Chris Page>Me color name on a card and give that illusion cumulative upkeep.</v>
+
+00:14:49.100 --> 00:15:05.980
+<v Mark Rosewater>Let me read Chris, let me read the card to them just so they can understand. So this is a common guys for the common and Ice Age. So Costa Blue Man up Alduin shaman. I'm reading it as is written on the Ice Age cards. Summon Cleric tap permanently change the text of target white enchantment you control</v>
+
+00:15:06.080 --> 00:15:20.600
+<v Mark Rosewater>that does not have come of upkeep by replacing all instances of one color word with another. For example, you may change counter black spells to counters blue spells. Valdivian Shaman cannot change man assembles. That enchantment now has Queen of Upkeep 1.</v>
+
+00:15:22.520 --> 00:15:24.140
+<v Chris Page>Yeah. So that was</v>
+
+00:15:27.300 --> 00:15:33.050
+<v Chris Page>and also turned to be turned out to be. We made we tried to follow the gathering</v>
+
+00:15:34.400 --> 00:15:42.980
+<v Chris Page>hardly is like swap out creature for creature, that kind of stuff, but it turned out to be more defensive than regular magic.</v>
+
+00:15:45.640 --> 00:16:00.110
+<v Mark Rosewater>So here's a question for you. This is true of this is true of Ice Age and a few other sets like Fun Empires. You got your team design. You see, your team seems to not be a big fan of flying. Like there's just less flying than normal than in other sets.</v>
+
+00:16:00.160 --> 00:16:15.150
+<v Chris Page>Yeah, I think that because we all had strong personalities and all we had the unfortunate mechanism on a car could only get in if all four people approved of that, which sometimes man.</v>
+
+00:16:15.230 --> 00:16:16.110
+<v Chris Page>Well, we had</v>
+
+00:16:16.990 --> 00:16:24.940
+<v Chris Page>two hours discussion discussion about what to do with giant Spider, for instance, whatever our</v>
+
+00:16:27.080 --> 00:16:28.870
+<v Chris Page>I don't remember the name of the replacement.</v>
+
+00:16:28.880 --> 00:16:31.990
+<v Mark Rosewater>But the 23?</v>
+
+00:16:32.000 --> 00:16:48.270
+<v Chris Page>That would get plus 0 + 2 if you could block flying creatures. And certain people have their colors they really liked or things they like, and some people, I don't remember who thought flying was really, really powerful. So we didn't include much of it at all.</v>
+
+00:16:50.390 --> 00:16:53.540
+<v Mark Rosewater>Yeah, I think. I think Scaff was not a big fan of flying if I remember correctly.</v>
+
+00:16:53.550 --> 00:16:59.260
+<v Chris Page>Yeah, that, that's my, that's my memory, but I'm not certain of it. But yeah, that would track.</v>
+
+00:16:59.330 --> 00:17:08.340
+<v Mark Rosewater>Yeah, Woolly Spider was the card you're thinking of. Yeah, 1 green green 2/3 can block riches with flying. If Woolly spider is assigned to black creature with flying, it gets plus 0 + 2 end of turn.</v>
+
+00:17:09.300 --> 00:17:09.930
+<v Chris Page>Yeah.</v>
+
+00:17:10.540 --> 00:17:20.850
+<v Mark Rosewater>So let's talk a little bit about. It's very interesting to me. I love hearing how other teams have done. Stop this idea that all four of you need to agree to add something. Talk a little bit about that. That's very intriguing to me.</v>
+
+00:17:22.510 --> 00:17:29.560
+<v Chris Page>It's being in a room and arguing back and forth and trying to find some sort of compromise</v>
+
+00:17:30.320 --> 00:17:49.710
+<v Chris Page>card. We'd have lists on the blackboard often of cars either back in the physics department or there was one time where I came out for a week to which is the coast to develop that in there basically in their house with three of them shared</v>
+
+00:17:51.200 --> 00:17:56.720
+<v Chris Page>and various Wizards of Coast meeting rooms, wherever those were at that point.</v>
+
+00:17:58.170 --> 00:17:59.180
+<v Mark Rosewater>Yeah, that, yeah.</v>
+
+00:17:59.300 --> 00:18:06.060
+<v Chris Page>Yes, occasionally it would be over. Three of us would come to agreement while the 4th person was asleep. That would sometimes happen.</v>
+
+00:18:08.070 --> 00:18:11.480
+<v Chris Page>I remember Ian Incinerate was a rough one because</v>
+
+00:18:12.290 --> 00:18:16.950
+<v Chris Page>we wanted to recognize lightning bolt was too powerful.</v>
+
+00:18:17.810 --> 00:18:20.120
+<v Chris Page>Some people left like balls too powerful. So we</v>
+
+00:18:21.160 --> 00:18:27.220
+<v Chris Page>duplicate it. But if we made a car that cost 2 mana and did three damage,</v>
+
+00:18:28.140 --> 00:18:39.560
+<v Chris Page>there would be a strictly worse cart, and we were generally trying to avoid strictly worse, Strictly better. Unless it was really extreme, like wall of wood, we didn't care that we made a card better than a 03 wall</v>
+
+00:18:41.010 --> 00:18:44.480
+<v Chris Page>and the eventual compromise was to give it a tiny plus.</v>
+
+00:18:45.460 --> 00:18:49.710
+<v Chris Page>Doesn't incinerate also prevents regeneration?</v>
+
+00:18:51.620 --> 00:18:55.900
+<v Mark Rosewater>Yeah, so it's one hour GL3 and then nobody can regenerate damaged by it.</v>
+
+00:18:57.460 --> 00:18:59.890
+<v Mark Rosewater>What? What Here? Whatever. Quick tell a quick story. Just</v>
+
+00:19:00.980 --> 00:19:05.110
+<v Mark Rosewater>I tell you and I had never worked together. You never worked at Wizards. You're 3,</v>
+
+00:19:06.450 --> 00:19:37.830
+<v Mark Rosewater>a fellow designers, Scaff and Jim and Dave, I did work with all three of them and Scaff and Jim were, I mean Dave, Dave left a little bit after I got there. So Dave and I overlapped by maybe a year. But the story I always tell, but Scaff and Jim just because it's to show like when you have to argue things is I remember it was late at night, Scaff and Jim were arguing. I was, I was tired of the argument. I went home, went to sleep, had a full night sleep, got up, had breakfast. I come into the office. I mean, it's hours and hours and hours and hours later</v>
+
+00:19:37.920 --> 00:19:43.700
+<v Mark Rosewater>and they're in the same spot, having the same argument. They hadn't left since I had gone to bed the night before.</v>
+
+00:19:44.070 --> 00:19:45.480
+<v Chris Page>That sounds about right.</v>
+
+00:19:46.300 --> 00:19:55.020
+<v Chris Page>Yeah, Dave was. Dave and I were somewhat less opinionated than Jim and Scaff,</v>
+
+00:19:55.680 --> 00:20:03.350
+<v Chris Page>which isn't hard, but we still had fairly significant opinions. So it was a four eagles trying to find compromise, so.</v>
+
+00:20:04.530 --> 00:20:05.980
+<v Chris Page>Yeah, it was.</v>
+
+00:20:07.720 --> 00:20:12.720
+<v Chris Page>Some of the cars had a long discussion.</v>
+
+00:20:13.870 --> 00:20:17.040
+<v Mark Rosewater>What it What's the card do you remember having the most arguments about?</v>
+
+00:20:17.250 --> 00:20:21.980
+<v Chris Page>Probably Woolly Spider just because 244</v>
+
+00:20:23.070 --> 00:20:24.330
+<v Chris Page>244</v>
+
+00:20:26.690 --> 00:20:31.000
+<v Chris Page>four mana seemed just too weak</v>
+
+00:20:32.640 --> 00:20:35.710
+<v Chris Page>and the other alternative table I think was</v>
+
+00:20:36.530 --> 00:20:38.260
+<v Chris Page>just a 22</v>
+
+00:20:39.940 --> 00:20:45.100
+<v Chris Page>and this was a creature that looked fine. I think the final compromise was get</v>
+
+00:20:45.740 --> 00:20:49.890
+<v Chris Page>a larger defense, but only one was blocking flying creatures.</v>
+
+00:20:50.610 --> 00:21:02.730
+<v Chris Page>I think the plus 0 + 2 when blocking a flying creature was to compromise and then we could talk. We could put it at 3 mana because it wasn't always</v>
+
+00:21:04.160 --> 00:21:14.310
+<v Chris Page>24, and be able to block whatever the three, three creatures that came out were. A lot of this discussion was also theoretical. We almost never sat down and tried it out</v>
+
+00:21:15.630 --> 00:21:26.820
+<v Chris Page>this because we didn't have the resources, we didn't have time, we hadn't really done this before. But so we probably argue into a number of theoretical things that were wrong.</v>
+
+00:21:27.190 --> 00:21:38.900
+<v Mark Rosewater>All right. Well, one of the things early on is that the ability to play test. I know in alpha, Richard sort of had, you know, made cards, he wrote them on a little tiny pieces of cardboard. Did you guys do much play testing?</v>
+
+00:21:39.740 --> 00:21:40.820
+<v Chris Page>I develop.</v>
+
+00:21:41.640 --> 00:21:44.730
+<v Chris Page>The four of us did not do much</v>
+
+00:21:45.870 --> 00:22:12.260
+<v Chris Page>play test groups. There were problems with actually just at this point just sending the cards, getting that organized that one of the groups got the cards like one week before the deadline for play testing and we lost a few playtest groups like that. I developed Play Test Group that started doing rigorous play testing. Myself, Steven Wahlen, Bill Brickman and some of Tamra Duran, Mike Clark,</v>
+
+00:22:13.410 --> 00:22:41.120
+<v Chris Page>Brad Kirkegaard, Friend, one of them's, a friend I had in my lab, and some other gamers who ran a game store, and we just started testing the cards. The big thing was since we assigned background, we tested against known standards. We created a couple standard decks, started creating statistics for how these compete against known, what we call touchdown decks and analyzing them,</v>
+
+00:22:42.450 --> 00:22:45.700
+<v Chris Page>and that did catch a number of cars.</v>
+
+00:22:46.390 --> 00:23:00.000
+<v Chris Page>I think our motto was discard sucks, our job is done. So at this point we were looking for cars that were too powerful. We weren't focusing cars which were too weak, which was something that would be covered later</v>
+
+00:23:01.660 --> 00:23:04.170
+<v Chris Page>in later years, which is something else was important,</v>
+
+00:23:05.100 --> 00:23:08.270
+<v Chris Page>but we were. We were looking for degeneracy at this point.</v>
+
+00:23:09.620 --> 00:23:18.770
+<v Mark Rosewater>So what else when you think back to making Ice Age what what what are your any other memories that really stand out as being like this is a very strong memory of making Ice Age.</v>
+
+00:23:20.770 --> 00:23:21.510
+<v Chris Page>Um,</v>
+
+00:23:23.430 --> 00:23:25.680
+<v Chris Page>uh, it's release was interesting.</v>
+
+00:23:27.530 --> 00:23:30.690
+<v Chris Page>Also just cream cards,</v>
+
+00:23:32.170 --> 00:23:35.960
+<v Chris Page>spending lots of time going through various</v>
+
+00:23:37.030 --> 00:23:38.250
+<v Chris Page>files</v>
+
+00:23:39.530 --> 00:23:42.260
+<v Chris Page>and they were all written up in tech,</v>
+
+00:23:42.960 --> 00:23:52.100
+<v Chris Page>which is a mathematics language because that's what Richard used for original thing, printing out various sheets</v>
+
+00:23:53.530 --> 00:23:59.350
+<v Chris Page>while we were designing various play test sheets using some sort of cheap graphics program</v>
+
+00:24:01.070 --> 00:24:01.790
+<v Chris Page>and</v>
+
+00:24:03.030 --> 00:24:04.320
+<v Chris Page>playing them.</v>
+
+00:24:05.380 --> 00:24:13.550
+<v Mark Rosewater>Can we you, you mentioned the release that that's a great story. So let's talk a little bit about the release of Ice Age. So what is your your memory of the release of Ice Age?</v>
+
+00:24:13.760 --> 00:24:14.480
+<v Chris Page>Well, you were there.</v>
+
+00:24:14.490 --> 00:24:15.870
+<v Mark Rosewater>Weren't you? I was there, yes.</v>
+
+00:24:16.000 --> 00:24:20.630
+<v Chris Page>Yeah, yeah. Sorry I left you about the Zuran Orb thing.</v>
+
+00:24:21.020 --> 00:24:21.340
+<v Mark Rosewater>Yeah.</v>
+
+00:24:21.350 --> 00:24:35.610
+<v Chris Page>That's the reaction I was expecting most people to have because at this idea we are the idea of Saran Orb, which is for a zero mana and sacrifice of life, sacrifice of land. You</v>
+
+00:24:35.680 --> 00:24:36.210
+<v Chris Page>the two</v>
+
+00:24:36.860 --> 00:24:41.010
+<v Chris Page>you get 2 life and you're just seeing how far people would go to sacrifice</v>
+
+00:24:41.820 --> 00:24:42.950
+<v Chris Page>to gain life.</v>
+
+00:24:43.860 --> 00:24:47.220
+<v Chris Page>But turned out to be an interesting stalling card.</v>
+
+00:24:47.740 --> 00:25:03.070
+<v Mark Rosewater>Yeah, there's the real quick story is for the audience is so we're in Toronto, we're going to that in a second. We're in Toronto, we're at the event. The previous. There was one previous event and I had been playing with a card called Dark Heart of the Wood, which is similar to Zorn Orb.</v>
+
+00:25:03.880 --> 00:25:04.790
+<v Chris Page>Inspiration.</v>
+
+00:25:04.830 --> 00:25:13.680
+<v Mark Rosewater>Right. And so anyway, I play and I thought that card was I thought the wood was stronger than people realize. So I saw like how could we print this? And I went,</v>
+
+00:25:13.820 --> 00:25:18.140
+<v Mark Rosewater>went to Christian, said isn't this broken? And Chris goes, no, no, no, it's fine.</v>
+
+00:25:20.150 --> 00:25:21.760
+<v Mark Rosewater>I remember that. So that was a.</v>
+
+00:25:22.210 --> 00:25:23.060
+<v Chris Page>Sorry about that.</v>
+
+00:25:23.190 --> 00:25:28.420
+<v Mark Rosewater>That's good. So let's talk about Toronto and like what was the pre release like? So let's talk a little bit.</v>
+
+00:25:28.430 --> 00:25:40.920
+<v Chris Page>I don't really have many strong memories of it, just is a does weird because it was a giant room with all the people playing something that you'd helped design. So I guess the word surreal comes to mind.</v>
+
+00:25:42.500 --> 00:25:45.620
+<v Mark Rosewater>Yeah, so it was, it was the very first pre-release ever.</v>
+
+00:25:45.630 --> 00:25:59.910
+<v Chris Page>It's a large room, yeah, with lots of tables, with all the people playing some sort of maybe Swiss tournament of these brand new Ice Age cards, and also just getting you see the play them for the first time and discover what was out there because nobody knew.</v>
+
+00:26:00.790 --> 00:26:30.780
+<v Mark Rosewater>Yeah, so the tournament just for the audience was it was run with Auntie. So when you defeated your opponent, you you played with Auntie. So you would win and lose cards as you played and then it was done. I think there was a cut on day one. So everybody played and the people with a certain record would get cut to day 2. And then and by the trivia was I played in the event because I was reporting on it for the dualist. I made the cut today too. And I was, I had to like you can't play day 2. So I had to step out. I had to drop out because</v>
+
+00:26:30.900 --> 00:26:32.650
+<v Mark Rosewater>I wouldn't vote to win the thing, so.</v>
+
+00:26:33.860 --> 00:26:36.630
+<v Chris Page>I vaguely remember there was discussion about that, yeah.</v>
+
+00:26:38.180 --> 00:26:41.980
+<v Mark Rosewater>But yeah, so I I wrapped on the next person, got my spot. So that's what happened,</v>
+
+00:26:43.960 --> 00:26:49.750
+<v Mark Rosewater>Yeah. And the other fun thing about Ice Age was like, do you remember? They brought in like armed guards brought it in</v>
+
+00:26:51.090 --> 00:26:52.260
+<v Mark Rosewater>and they remember that.</v>
+
+00:26:53.410 --> 00:26:56.920
+<v Chris Page>Nope, I take your word for it, but yeah.</v>
+
+00:26:58.530 --> 00:27:05.290
+<v Mark Rosewater>So, OK, so finally it comes out. So what was it like seeing this that you'd spent a long time on finally, finally come out?</v>
+
+00:27:06.260 --> 00:27:07.010
+<v Chris Page>That's cool.</v>
+
+00:27:09.570 --> 00:27:20.240
+<v Chris Page>Yeah, I wasn't. I didn't get so many people play it. I was at a gentleman that year so did get to see people play it there which was really neat.</v>
+
+00:27:21.420 --> 00:27:33.310
+<v Mark Rosewater>Yeah, it's funny looking back that in some ways, I mean, I guess Legends was the first large set, you know, large set other than the course that. But in a lot of ways, I Ice Age to me was kind of the first sort of</v>
+
+00:27:34.570 --> 00:27:50.450
+<v Mark Rosewater>a little more modern. I mean, legends have a legends had a lot of issues in that it didn't really understand how the structured. It had a lot of neat ideas. But Ice Age really felt to me like the first kind of cohesive large set in in in a way that paved the future. You know, it's it's, it's a very.</v>
+
+00:27:50.500 --> 00:27:56.790
+<v Chris Page>I remember development of Legends, Yeah, Ice Age was kind of a transition point somewhat.</v>
+
+00:27:57.660 --> 00:28:10.870
+<v Chris Page>It still is a problematic set, just in length, just installing kind of thing. But I think for the time it came out, it was good.</v>
+
+00:28:11.580 --> 00:28:17.400
+<v Chris Page>What it really could have used was a lot more time for play testing just to find out this stuff.</v>
+
+00:28:18.100 --> 00:28:32.280
+<v Mark Rosewater>Yeah. The other thing I should stress is at the time of Ice Age, I mean you guys were aware of limited as a concept, but the sets weren't really developed for limited per se. Mirage was were the first set that was really consciously made with limited in in mind.</v>
+
+00:28:33.290 --> 00:28:49.010
+<v Chris Page>Yeah, yeah, a lot. We were doing this one in a vacuum. Alliances, we started putting out cards to respond to particular decks that came out. But yeah, by I say Ice Age, we were not responding to the current environment.</v>
+
+00:28:50.110 --> 00:28:56.240
+<v Mark Rosewater>So what is I'm I'm almost at my desk here, so we have to wrap up, but what is your favorite car from Ice Age?</v>
+
+00:29:00.680 --> 00:29:01.450
+<v Chris Page>Um</v>
+
+00:29:03.190 --> 00:29:04.700
+<v Chris Page>ohh pick me outsource.</v>
+
+00:29:05.510 --> 00:29:07.140
+<v Chris Page>OK, still got the dinosaur in.</v>
+
+00:29:07.450 --> 00:29:15.850
+<v Mark Rosewater>OK so pick me always real quick. I'll just tell him what it does. Here it is. 2 in a green 22 some in dinosaur and at swamp walk.</v>
+
+00:29:16.980 --> 00:29:18.880
+<v Mark Rosewater>So you just happy you got a dinosaur into magic?</v>
+
+00:29:19.610 --> 00:29:31.590
+<v Chris Page>Yep I'm I'm dinosaur fan and I was able to justify because there was a Scientific American article about dinosaurs that they found in Antarctica and one of them was pygmy Allosaurus so.</v>
+
+00:29:32.260 --> 00:29:45.450
+<v Mark Rosewater>Oh, that's cool. Yeah. That that's Magic's first dinosaur. And like, it's funny, at some point we, we moved away from dinosaurs. I think we made it a beast for awhile, whatever. And then Epsilon came back like, no, there's dinosaurs and it got to go back to being a dinosaur, so.</v>
+
+00:29:46.150 --> 00:29:47.620
+<v Chris Page>Well, that an old fogey.</v>
+
+00:29:47.790 --> 00:29:48.700
+<v Mark Rosewater>And old fogey, yes.</v>
+
+00:29:50.260 --> 00:30:01.880
+<v Mark Rosewater>Well, anyway, Chris, I want to thank you for joining us today. It's been it's fun for me to go back and such that predate me that that doesn't happen a lot these days, but it's fun to hear stuff that I wasn't even there for. So thank you for joining us for that.</v>
+
+00:30:02.740 --> 00:30:02.990
+<v Chris Page>Yeah.</v>
+
+00:30:03.810 --> 00:30:13.280
+<v Mark Rosewater>And guys, I'm at my desk, so we all know what that means. It means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So once again, thanks Chris.</v>
+
+00:30:14.520 --> 00:30:15.250
+<v Chris Page>Thank you for having.</v>
+
+00:30:15.260 --> 00:30:18.440
+<v Mark Rosewater>Me and I'll. I'll see all of you next time. Bye bye.</v>

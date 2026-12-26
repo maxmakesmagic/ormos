@@ -218,13 +218,11 @@ Until then, may you have fun with *Magic*'s past, present, and "future."
 
 ##### #811: Mark Tedin
 
-##### #811: Mark Tedin
-
 35:31
 
 In this podcast, I interview longtime *Magic* artist Mark Tedin.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork811_marktedin_y38SuD0D.mp3)
+[Listen and read the transcript](/podcasts/15bc3c8e4d56d4068b3917ccc08fe656ac4f11e5341f02d9177a31472822325c) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork811_marktedin_y38SuD0D.mp3)
 
   
 
@@ -232,14 +230,12 @@ In this podcast, I interview longtime *Magic* artist Mark Tedin.
 
 ##### #812: Timeshifted Sheets
 
-##### #812: Timeshifted Sheets
-
 31:12
 
 I talk about the creation and design of the timeshifted sheets from *Time Spiral*, *Planar Chaos*, and *Future Sight*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork812_timeshiftedsheets_TsSUsDp3.mp3)
+[Listen and read the transcript](/podcasts/9da9f0692b069709ed3e0764b53af9cb03948ca4cc623219af859bfc4d266d87) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork812_timeshiftedsheets_TsSUsDp3.mp3)
 
-*   [**Episode 810**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3) Arabian Nights with Richard, Part 2
-*   [**Episode 809**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork809_arabiannightswithrichardpart1_sh7stD9w.mp3) Arabian Nights with Richard, Part 1
-*   [**Episode 808**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork808_evanerwin_ys6tR67s.mp3) Evan Erwin
+*   [**Episode 810**](/podcasts/ab0a4ae1ffe5c36fe1c9a3e204d6ee06b4b97c224406c25542bfb02d55d5c4a7) Arabian Nights with Richard, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork810_arabiannightswithrichardpart2_hsye63Ad.mp3)
+*   [**Episode 809**](/podcasts/a9c545e7cb6f3a339aacddfaf31479c33e6c31e7897107dcdf1ef5611cafde25) Arabian Nights with Richard, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork809_arabiannightswithrichardpart1_sh7stD9w.mp3)
+*   [**Episode 808**](/podcasts/aba5b747dd162ec541c1dfa7daf260ef398e800456be7d23867ab7e6bb696c99) Evan Erwin · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork808_evanerwin_ys6tR67s.mp3)

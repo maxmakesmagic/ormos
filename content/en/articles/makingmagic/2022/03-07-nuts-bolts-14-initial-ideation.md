@@ -232,11 +232,9 @@ Until then, may you have as much fun making your own set as we do making ours.
 
 ##### #911: Good Morning Magic with Gavin
 
-##### #911: Good Morning Magic with Gavin
-
 I sit down with Designer Gavin Verhey to discuss the making of his Good Morning *Magic* videos.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork911_gmmwithgavin_yn23ubsd.mp3)
+[Listen and read the transcript](/podcasts/b5fc6797690419d889eb49e11828025d0a941c44ae64625cc705ed1c3c9983d1) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork911_gmmwithgavin_yn23ubsd.mp3)
 
   
 
@@ -244,12 +242,10 @@ I sit down with Designer Gavin Verhey to discuss the making of his Good Morning 
 
 ##### #912: Watermarks
 
-##### #912: Watermarks
-
 In this podcast, I explain the history of watermarks, talk about the various ways we use them, and explain why we can't mechanically care about them outside of *Un-* sets.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3)
+[Listen and read the transcript](/podcasts/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3)
 
-*   [**Episode 910**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork910_thebigpicture_p27sdhbD.mp3) The Big Picture
-*   [**Episode 909**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork909_councilofcolorswithchris_N27bsdyw.mp3) Council of Colors with Chris Mooney
-*   [**Episode 908**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2022/podcasts/magic/drivetowork908_gods_Mn237bsd.mp3) Gods
+*   [**Episode 910**](/podcasts/06d2c25b42e1556c398f764fefb4839ae78d1d29afab2bf47e92592fe820346b) The Big Picture · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork910_thebigpicture_p27sdhbD.mp3)
+*   [**Episode 909**](/podcasts/4c8a512be1bc3b85a1da68324b175c704977eef252a0d234154065dea1017c2a) Council of Colors with Chris Mooney · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork909_councilofcolorswithchris_N27bsdyw.mp3)
+*   [**Episode 908**](/podcasts/f3a84b39ed52c82e272abe3f2b5c7972e8c49dae93dbc3f63a5efb6e39b4bf64) Gods · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork908_gods_Mn237bsd.mp3)

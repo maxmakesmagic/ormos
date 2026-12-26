@@ -289,13 +289,11 @@ Until then, may something you do pay off 24 years later.
 
 ##### #835: Unsanctioned with Matt Tabak
 
-##### #835: Unsanctioned with Matt Tabak
-
 38:56
 
 I sit down with *Magic* editor Matt Tabak to talk about the creation of *Unsanctioned*, the *Un-* box set.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork835_undwithmatt_U237sdhW.mp3)
+[Listen and read the transcript](/podcasts/8566f7f64c1fa64fe2d768a05b71cf28ea09a65d598e2f6972b95d656795696e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork835_undwithmatt_U237sdhW.mp3)
 
   
 
@@ -303,14 +301,12 @@ I sit down with *Magic* editor Matt Tabak to talk about the creation of *Unsanct
 
 ##### #836: Unglued, Part 2
 
-##### #836: Unglued, Part 2
-
 32:38
 
 This podcast is part two of a three-part series where I discuss the design of every card in *Unglued*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3)
+[Listen and read the transcript](/podcasts/3bb27a391d4b183ed1931f50ce7ac1e608da45c98ad344a6f2dbc69bc900ce0b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork836_uglcardspart2_8wndwe23.mp3)
 
-*   [**Episode 834**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork834_uglcardspt1_en248sd7.mp3) *Unglued*, Part 1
-*   [**Episode 833**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork833_wwkwithken_237DHsey.mp3) *Worldwake* with Ken Nagle
-*   [**Episode 832**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork832_morecodenames_Uwe237sd.mp3) More Codenames
+*   [**Episode 834**](/podcasts/b5cebc7601b36c6601d17f203dee2dc347e948e0fe28e93e942b5d1337b45bf7) *Unglued*, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork834_uglcardspt1_en248sd7.mp3)
+*   [**Episode 833**](/podcasts/a63e15d5ca20e0b4344e38adb8f44d2f8859533b1df3d898ed1e48dbe33eeb22) *Worldwake* with Ken Nagle · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork833_wwkwithken_237DHsey.mp3)
+*   [**Episode 832**](/podcasts/f62d311756dff4cfc2cd9883e391efd5699eeb6e58803d39b610501109f40afc) More Codenames · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork832_morecodenames_Uwe237sd.mp3)

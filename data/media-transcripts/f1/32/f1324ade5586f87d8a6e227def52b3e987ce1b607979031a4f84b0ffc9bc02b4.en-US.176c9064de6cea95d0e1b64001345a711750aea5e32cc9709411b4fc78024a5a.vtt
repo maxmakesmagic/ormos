@@ -1,0 +1,469 @@
+WEBVTT
+
+00:00:01.130 --> 00:00:17.180
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, so while I'm stuck at home, I decided to interview people that have stuff to do with magic from all over the spectrum. So today I have a very exciting guest, Mark Heggen.</v>
+
+00:00:18.010 --> 00:00:19.590
+<v Mark Rosewater>So say hi, Mark.</v>
+
+00:00:19.590 --> 00:00:20.300
+<v Mark Heggen>Hello.</v>
+
+00:00:20.750 --> 00:00:21.160
+<v Mark Rosewater>OK, so…</v>
+
+00:00:21.170 --> 00:00:26.520
+<v Mark Heggen>It's truly an honor to be on the podcast. Long time listener, first time guest, thank you.</v>
+
+00:00:26.650 --> 00:00:35.680
+<v Mark Rosewater>OK, so First off, the the thing I've been asking everybody is, well, what is your title? So the audience knows what we'll get into, what you do, but it's what's your title?</v>
+
+00:00:37.090 --> 00:00:47.420
+<v Mark Heggen>Architect. So within the group that makes tabletop paper magic, within that group there's a team called the Product Strategy Team, and I'm part of that team as the product architect.</v>
+
+00:00:47.460 --> 00:00:55.180
+<v Mark Rosewater>OK, we will get into what you do, but I want the way I've been starting all these interviews is by asking the following question of everybody. How did you get into magic?</v>
+
+00:00:56.820 --> 00:01:14.890
+<v Mark Heggen>OK, I was in 4th grade when Beta came out. I was at my friend Paul's house. I still remember his Big Brother who was kind of like we both looked up to. He ran in the door. He was like, guys, get all the money you can and follow me down to the gaming store down on Central Ave.</v>
+
+00:01:16.300 --> 00:01:29.340
+<v Mark Heggen>You know, we went down there. He's like just trust me by this new thing, it's called Magic cards. So we, I think we had enough money for like maybe 2 boosters back then. You could either boosters or like the starter deck. I think we have money for two boosters each.</v>
+
+00:01:30.940 --> 00:01:31.800
+<v Mark Heggen>We</v>
+
+00:01:32.520 --> 00:01:47.060
+<v Mark Heggen>opened them up, started looking through, and immediately, immediately I was like, this is the most interesting thing I've ever seen. The idea of cards combining, the idea that I got to make my own deck, the idea that I had to</v>
+
+00:01:48.210 --> 00:02:00.520
+<v Mark Heggen>you, I didn't even know what all the cards were and someone would show me a new card from their pack. And like, not only was I not aware of it, I didn't, I didn't even understand whole parts of the game, you know, So I just immediately fell in love with it and, and never looked back.</v>
+
+00:02:00.830 --> 00:02:04.830
+<v Mark Rosewater>OK, so you started in 4th grade. What was the first thing you purchased?</v>
+
+00:02:05.820 --> 00:02:26.730
+<v Mark Heggen>Yeah, so I got it right. I got 2, two, we were super, we had no money. 4th graders don't have money. We had like, you know, lawn mowing allowance money. So I gotta, I would get like a booster every couple weeks. So, you know, me and my friends would we'd like, I remember going halfers on boosters. Me and me and our friends would like chip in enough money to buy a booster and then we'd like split the cards up.</v>
+
+00:02:28.090 --> 00:02:46.620
+<v Mark Heggen>We had to, we traded a lot because we needed to see new stuff. And we, we picked colors because like if I, I picked green and purple, blue and then we could just like, it just kind of sorted itself out. So I ended up with green and then I moved into blue. So I had like this huge collection, huge for me, like 100 Blue Magic arts that felt very powerful.</v>
+
+00:02:46.760 --> 00:02:48.420
+<v Mark Rosewater>What was the first set though? What was your first set?</v>
+
+00:02:49.560 --> 00:03:03.850
+<v Mark Heggen>What's that first set, dude? Beta. So yeah, this is Beta. And I think we was like early magic would would come into the store and then quickly evaporate. So when it would come in, you know, we'd go in and ask every day after school. Like now. We're gonna get some more tomorrow.</v>
+
+00:03:05.180 --> 00:03:11.640
+<v Mark Heggen>And yeah, we were just playing beta back then. I mean, some people were certainly more connected, but being as young as we were, we,</v>
+
+00:03:12.720 --> 00:03:39.770
+<v Mark Heggen>we literally didn't know what the cards were. There was no, you know, we weren't looking at any list or anything. We had no idea how the rarity worked or value. I remember just like gleefully trading away dual lands and moxies for like crawl worms and like walls of stone. I'm like you, you idiot, I'm invincible, like you'll never get past my wall of stone. Have fun with your artifact that makes a man. And it didn't matter like it was. We were truly like engaging it on the the the most joyful level.</v>
+
+00:03:40.880 --> 00:03:42.840
+<v Mark Rosewater>OK, so yeah, let's Fast forward</v>
+
+00:03:42.960 --> 00:03:48.600
+<v Mark Rosewater>that. OK, right. So you're in your 4th grade. How long have you played consecutively? Since 4th grade.</v>
+
+00:03:49.520 --> 00:04:19.720
+<v Mark Heggen>I've, I've no, there's been gaps of years. So every, there's like 2 year gaps kind of sprinkled between then and now. But I'll say this, ever since I was like once I got to high school and the Internet was kind of around from that point on, I was, I've been continually kind of tuned into Magic. So even in stretches where I wasn't playing much for me, I, I really enjoy Magic just as kind of a, a spectator sport, like seeing what The thing is, hearing about what the new meta is, you know, reading about the debate over if a card should be.</v>
+
+00:04:19.790 --> 00:04:26.310
+<v Mark Heggen>They're not even in the parts of my life where I wasn't playing, I was always kind of just reading both the articles it would go up on on the website.</v>
+
+00:04:27.840 --> 00:04:29.650
+<v Mark Heggen>I just enjoyed being being around it.</v>
+
+00:04:30.370 --> 00:04:36.420
+<v Mark Rosewater>OK, so let's talk about how you went from being a Magic fan to being a Magic employee. So how did that happen?</v>
+
+00:04:37.370 --> 00:04:48.740
+<v Mark Heggen>Yeah, I had, I was, I went to school, I went to college for graphic design. So I went to undergrad and then grad school for graphic design and I was kind of like lined up to do</v>
+
+00:04:50.000 --> 00:05:20.270
+<v Mark Heggen>typography and poster design and that kind of stuff. And when I got to grad school, I went to a school where you had a lot of freedom. There weren't really classes or grades or assignment. You kind of do what you wanted. And I, I realized one day, Oh my God, I could, I think they mean it. I think when they say I could do whatever I want, I think they're, they actually mean that. And I realized games, which I've always loved, I'd always played, I'd always thought about, I was like, oh, maybe I should just be thinking about games with my, you know, with my education. So I started doing game design.</v>
+
+00:05:20.970 --> 00:05:45.890
+<v Mark Heggen>I don't know, I just kind of dove in. I started like reading what I could, designing stuff, making stuff up, like submitting board game prototypes to companies and never hearing back, you know, whatever. Just like all the stuff that, that felt so fun. And through that process, I realized, no, I actually could, could get into game design. So I, I got an internship while in grad school in, in game design for a studio in New York. And then from that point on, I was just always in gaming. I was always in digital gaming</v>
+
+00:05:47.260 --> 00:06:04.380
+<v Mark Heggen>and I just kind of went through a series of jobs doing kind of different elements of game stuff. There's interesting to me and fun to me. But that whole time I always thought, yeah, but Wizards are. And like Wizards road to me just go. My whole life had been this kind of like, I don't know, it's like the city of Oz. It's just like this thing and</v>
+
+00:06:05.790 --> 00:06:06.030
+<v Mark Heggen>and.</v>
+
+00:06:06.080 --> 00:06:11.630
+<v Mark Rosewater>So how did that happen? How did you, how did you, how did you get into the city of Oz? How did you how did that how the actual job?</v>
+
+00:06:12.430 --> 00:06:42.030
+<v Mark Heggen>Yeah, what I did was I, I set a for like a decade, I had you could subscribe. You probably still you can subscribe to the Wizards job postings. So every time there's a new job that goes up, they e-mail you. So for literally a decade I would I was aware of every job that was posted. I knew I wasn't like I I was not a strong Magic player. I was not a strong super strong, like pure game designer. But I thought there's something someday there's going to be a job that's for me. And one day this job showed up is called principal product designer was the job that came up. And I started reading this description and it was like,</v>
+
+00:06:42.880 --> 00:07:12.870
+<v Mark Heggen>you know, help craft magic, like be the kind of Nexus between business and design and experience. And and it was it was things that were very similar to what I had been doing at the time. And I was living in New York at the time. I had a great job. I loved it very much. But I read that description and I was like, I think this is it. So I went home. I told my wife, hey, I want to move to Seattle. Is there a chance we should to take a run at this thing? And so after a decade of looking at this stuff, I sent in my application and before, you know, I was having interviews, I came out, I sat down with you</v>
+
+00:07:13.510 --> 00:07:22.990
+<v Mark Heggen>and, and, and all these people that I had been, you know, like looking at your tiny head shots, you know, while reading articles for forever. And I was talking to you.</v>
+
+00:07:23.000 --> 00:07:26.520
+<v Mark Rosewater>Guys, I remember your interview. That was fun you.</v>
+
+00:07:26.630 --> 00:07:28.190
+<v Mark Heggen>Remember what happened when you walked in the?</v>
+
+00:07:28.200 --> 00:07:29.610
+<v Mark Rosewater>Room. What happened when I walked in?</v>
+
+00:07:30.260 --> 00:07:42.880
+<v Mark Heggen>I ran this tiny room and the way the interviews were done then is you have like 4 people for half an hour, then they leave, then four more people than it was grueling day. And halfway through this day, I'm like, I look up and you walk in the room and say, hey, I'm Mark. And</v>
+
+00:07:42.970 --> 00:07:56.830
+<v Mark Heggen>just then there's a clock on the wall behind you and it falls off the wall and it explodes on the ground, like shatters. This plastic clock explodes on the wall. And I'm like, oh this is some kind of test to see how I react under pressure or something though.</v>
+
+00:07:57.380 --> 00:08:11.570
+<v Mark Rosewater>I remember seeing, I remember your first remember the clock full, but OK, OK, so you get the job. So let's talk a little bit about what you actually do. Like you gave a name and that sounds impressive, but what exactly? What do you do?</v>
+
+00:08:12.500 --> 00:08:17.250
+<v Mark Heggen>Yeah, there are. There's kind of two main parts to, to what we do.</v>
+
+00:08:18.510 --> 00:08:48.570
+<v Mark Heggen>We are not, we are working on the product of Magic, not the game of Magic, if that makes sense. So I'm not working on card designs. I am not spending my time like crafting sets or worlds. I'm, I'm spending my time thinking about the ways that, that we, that our building and our group can take those cards and those sets and those worlds and turn them into products that people can actually buy and own and, and open. So sometimes I'm thinking about what I like our product strategy like, hey, should we be doing more fixed decks like commander decks or planes</v>
+
+00:08:48.670 --> 00:08:58.850
+<v Mark Heggen>critics, or should we be doing less right? That's kind of, it's not obvious how that works. Should we be releasing a set, you know, in this month or should we push it back to the following month that kind of.</v>
+
+00:08:58.860 --> 00:09:04.720
+<v Mark Rosewater>Stuff, what is the released product that you worked, You worked a lot on just that we can talk about guys. It's been released.</v>
+
+00:09:05.440 --> 00:09:17.050
+<v Mark Heggen>Yeah, let's see, I've worked on a combination of of individual products and sets. So some sets I've been we have a product architect assigned to every set. So modern horizons or.</v>
+
+00:09:18.110 --> 00:09:23.570
+<v Mark Rosewater>Horizons you, you were, you were the. So what does that mean? You're the product. What's the technical?</v>
+
+00:09:23.580 --> 00:09:26.150
+<v Mark Heggen>Term the product the product architect. Okay, product.</v>
+
+00:09:26.160 --> 00:09:35.240
+<v Mark Rosewater>Architect OK, so my horizons come. So OK, so Ethan and I pitched Modern Horizons during the hackathon. It gets picked</v>
+
+00:09:35.400 --> 00:09:43.300
+<v Mark Rosewater>with the product and then Ethan leads the vision design. We make it. It passes off to, I think Adam Prozac, who did the set design.</v>
+
+00:09:44.790 --> 00:09:52.010
+<v Mark Rosewater>And So what happens when you get involved, when you, when are you and what are you? What are you do with Modern Horizons?</v>
+
+00:09:52.260 --> 00:10:10.050
+<v Mark Heggen>Right. That's a great question. So if you can. So all the people you just you just listed are kind of working on how this thing plays. But you can imagine kind of in parallel for the whole life of a set like that, there's a bunch of questions about how this thing will work, not mechanically, but just kind of in the world. So for example,</v>
+
+00:10:10.800 --> 00:10:40.790
+<v Mark Heggen>there were questions early on around how legality of this set should work, like should this like in what formats can you play this set? And it's not my decision to make that, but it's my job to kind of help facilitate that, get our heads around that, have the right conversations. There's also questions about like when it should come out. So it's not obvious when, when to release a set. There's a lot of constraints and, and so I worked on that stuff. But then there's also stuff like what's in the pack, like should this have a foil in every pack? Should it have some new interesting stuff that we've never done before? What should the frames look like?</v>
+
+00:10:40.890 --> 00:10:44.170
+<v Mark Heggen>What should the expansion symbol look like? All that stuff is stuff that I'm really helping.</v>
+
+00:10:44.180 --> 00:10:46.400
+<v Mark Rosewater>Run and it's price point part of what you do.</v>
+
+00:10:46.730 --> 00:11:10.970
+<v Mark Heggen>And price point, right? Like how is this thing meant to work? Is it limit? Do we print only little little bit and let it run out? Is it printed demand? How much do we sell it in for all that stuff? So yeah, as you can see with One Horizons, we did a bunch of interesting stuff. The formats are unusual. You look in a booster and it had those art card. That's a great example. It had these little art cards. It's not a Magic card. It's just kind of a collectible piece of art that came out of thinking I was doing</v>
+
+00:11:11.300 --> 00:11:39.830
+<v Mark Heggen>with other people. Like we had a lot of beautiful artwork in this set. This set works a little bit different. It feels appropriate to try some new stuff. So after a lot of brainstorming, we said, hey, what if we just took a shot with these kind of weird objects? And then from that point I had to work with, OK, like how many of them will fit on the form and how much will that add to the production cost? And will it slow things down and who picks them and all this stuff? So I'm kind of like working alongside. I'm kind of advocating for a product all the way through. Again, I'm not designing it. I'm not,</v>
+
+00:11:40.970 --> 00:11:51.960
+<v Mark Heggen>I'm not building it myself, but I'm I'm the kind of through line as it's going between groups like the legal department and the production and sales and world building and game design. I'm the kind of constant threat who can go through all that.</v>
+
+00:11:52.270 --> 00:11:55.050
+<v Mark Rosewater>And it sounds like your job is to ask a lot of questions</v>
+
+00:11:55.830 --> 00:12:04.970
+<v Mark Rosewater>like, yeah, absolutely. You have to say ABC&amp;D, I'll have to get answered. Not that you answer them, but you make sure that people who have to answer them know that they have to answer it.</v>
+
+00:12:05.370 --> 00:12:25.730
+<v Mark Heggen>Right, right. There's so many like these sets are so complicated that we can't afford to play like a game of telephone each time something comes through. So for example, I work on the it's it's my job for the products I'm on to make sure that the kind of finances that we can afford to to make what we want to make, for example. So if someone has an idea, if game</v>
+
+00:12:25.800 --> 00:12:30.480
+<v Mark Heggen>client has an idea, hey, what if we did a thing with double faced cards that sounds fun from their side.</v>
+
+00:12:31.940 --> 00:13:01.590
+<v Mark Heggen>We I can't, I can't ask that person to then go talk to the finance department and see if we have the budget to to run the printers in that way. They're too busy. But people don't have time to answer those questions. And it's too like it would never work. So, so I'm the person I I hear from. So game design comes to me and says, Hey, Mark, we would love to be able to put double face cards in the set. And I say, say no more. I got it. I'll report back. Then I go to a whole different part of the building. I talked to production, I talked to legal, I talked to whatever whoever I need to talk to, I get the answer. I go back,</v>
+
+00:13:01.660 --> 00:13:22.840
+<v Mark Heggen>help make decisions, I advocate or adjudicate or whatever needs to be done. And then at the end of the day, I come back and I say, we got it. Here's how you know, go forward. We got this. Or sometimes I have to say, you know what? Unfortunately, double faced cards aren't really on the table. Let's work together to find out other exciting stuff We could do that that that is in bounds.</v>
+
+00:13:22.970 --> 00:13:31.840
+<v Mark Rosewater>Yeah. One of the things that you that I don't talk a lot about the the business side of things, but like when I'm making a set and I'm doing something that I know</v>
+
+00:13:31.910 --> 00:14:01.530
+<v Mark Rosewater>is not normal, One of the things I have to do is go talk to my product architect and say, hey, like exactly what I did industry for the first time very early on, I had to go and say double faced cards, right. Is this the thing we can do? It requires extra sheets and it requires different stuff or even more recently, like a Korea. This wasn't I know you didn't protect this, but like the punch out cards, you know, I want to punch out cards. Well, now that magic can't do it, but it costs something and, and it</v>
+
+00:14:01.920 --> 00:14:33.030
+<v Mark Rosewater>like every set has so much budget. And when you're trying to do something, you have to figure out whether it fits in the budget. And I think your job is somebody's got to be kind of the overseer that's coordinating everything. And the way I interact with you and with all the different project architects is I've grandiose ideas and I got to go, OK, is this something I can explore? And usually the answer I get from from you guys is go explore it and then let us know what you need and then we'll go figure out whether or not it's</v>
+
+00:14:33.100 --> 00:14:45.660
+<v Mark Rosewater>feasible or not. And they come back and it's either it's feasible, but there's some you know, it it because you're doing this, you can't do something else or ohh, here's why it's not feasible. Maybe you want to consider something else?</v>
+
+00:14:46.400 --> 00:14:49.710
+<v Mark Heggen>Right, exactly. Yeah. So I think when things work well,</v>
+
+00:14:51.550 --> 00:15:12.680
+<v Mark Heggen>I'm hopefully taking as much. I'm just, I'm letting all the different parts of the system be as creative and kind of expansive as possible, whether that's game design or world building or our sales department or our partners in Arena. I want all those people just feel like they can have ideas all the time. They don't have to self censor. And then I'll help figure out what we can or can't do.</v>
+
+00:15:13.740 --> 00:15:28.190
+<v Mark Heggen>But, you know, hopefully I'm kind of making everyone else around me be a little bit more aggressive and, and creative and, and experimental because they feel like, well, I have the support. And if I'm causing trouble to some other part of the system, Hagan, we'll figure that out and I won't get in trouble.</v>
+
+00:15:28.600 --> 00:15:44.140
+<v Mark Rosewater>I mean, one of the things that's nice. I mean, like I said, one of the reasons I've been doing all these interviews, I am stuck at home. But B is so many people make magic that I think the average player doesn't understand all the nuances of things. And I find the business</v>
+
+00:15:44.210 --> 00:16:14.910
+<v Mark Rosewater>heard of things like a lot of times people ask me something and I'm like, oh, we didn't have the budget. It's like they don't think in that terms and we have to think of that terms, but they don't think in that terms of why did you do A or do B? And I'm like, ohh, like for example, another big thing that comes up is how many cards do you get? How much, how many pieces of arts do you get? You know, that's one of the questions I'm always asking is like, OK, how big can my set be? And the main sets. The normal sets are somewhat have a structure, but the supplemental sets can be all over the board depending on what you're trying to do.</v>
+
+00:16:15.210 --> 00:16:15.640
+<v Mark Heggen>Right.</v>
+
+00:16:16.010 --> 00:16:17.900
+<v Mark Rosewater>OK, I'm gonna come oht Yeah.</v>
+
+00:16:19.070 --> 00:16:37.990
+<v Mark Heggen>I was just gonna say this game is so it's so complex and so many different ways and it's everyday I'm surprised thinking, realizing more kind of like impacts and the realities that that happen when, you know, you push 1 button on one side of the machine and on the other side something dramatic happened. So</v>
+
+00:16:38.700 --> 00:16:39.520
+<v Mark Heggen>there's a lot going on.</v>
+
+00:16:40.220 --> 00:16:46.510
+<v Mark Rosewater>Yeah. Were you the were you the project architect firm sanction or is that is that purpose?</v>
+
+00:16:46.520 --> 00:17:01.080
+<v Mark Heggen>No, that that's not me. Yes, we for the listeners, we there's multiple people who act as part of architects on sets and each assigned different products. And so some of these things I'm very, very close to and then other sets it's like, Oh no, that had very.</v>
+
+00:17:01.090 --> 00:17:04.770
+<v Mark Rosewater>Little and you tend to a lot of the corset stuff like what what, what is your specialty?</v>
+
+00:17:05.320 --> 00:17:10.210
+<v Mark Heggen>Yeah, I started off doing when I first kind of showed up. The first sets they gave me were the corsets.</v>
+
+00:17:10.280 --> 00:17:19.020
+<v Mark Heggen>I was doing all our acquisition stuff. So I still oversee our acquisition strategy. So anything that we're creating in paper to try to welcome people into the game, that's under me. So yeah, so I did</v>
+
+00:17:20.470 --> 00:17:27.440
+<v Mark Heggen>M19 and M20M21 and then after that I started doing other stuff. So War of the Spark, Modern Horizons,</v>
+
+00:17:29.020 --> 00:17:46.170
+<v Mark Heggen>yeah, those those things just kind of layered in it as I spent more time here. And then some of the stuff I'm doing is like Guild kits. So when we did Ravnica, we wanted to make these Guild kits, which are like little special boxes that celebrated one of the guilds. And those were just very interesting kind of standalone product with lots of, you know, we spent a lot of time figuring out like</v>
+
+00:17:47.610 --> 00:17:57.600
+<v Mark Heggen>what the taxation on a metallic pin was in Italy. You know, like these very specialty solutions that you just end up answering once for one product and then never deal with again.</v>
+
+00:17:57.850 --> 00:18:07.590
+<v Mark Rosewater>OK, so another project that you were very involved in I want to talk about is Secret Lair, right. So talk about the, the, the, the origin of Secret Lair. How did that come about?</v>
+
+00:18:08.670 --> 00:18:23.790
+<v Mark Heggen>Yeah, the so when I first got here, I've been a wizard for three years. When I first got here, we didn't sell anything direct to consumer. We also weren't selling on Amazon. We really were running everything through basically one sales channel through our distributors then to WPN or to mass market.</v>
+
+00:18:25.270 --> 00:18:43.270
+<v Mark Heggen>Meanwhile, I was, I'm a shoe, a sneaker collector. I was really getting into sneaker collecting at the time. And so every morning I was setting my alarm clock and waking up to compete for these little like flash sales they were having for specialty release sneakers. And then I would go home at night and I would look at like</v>
+
+00:18:44.270 --> 00:18:47.780
+<v Mark Heggen>old sneakers or or decide, you know what to put next to my collection. By the way, let's.</v>
+
+00:18:47.890 --> 00:18:56.860
+<v Mark Rosewater>Look behind you. Ohh, they can't see it. I can visually see you. This is an audio. Sorry, but all behind you. All these sneakers though. Yeah, I know.</v>
+
+00:18:56.990 --> 00:18:57.920
+<v Mark Heggen>I mean my shoe closet.</v>
+
+00:18:57.930 --> 00:19:07.400
+<v Mark Rosewater>During this? That's funny. Anyway, there's not video, but I forgot for a second it's not video but he's behind him. Is all these sneakers though? OK, so.</v>
+
+00:19:07.410 --> 00:19:09.040
+<v Mark Heggen>You were into sneakers.</v>
+
+00:19:10.570 --> 00:19:13.120
+<v Mark Heggen>I was. It was so much fun. It was like I enjoyed</v>
+
+00:19:14.510 --> 00:19:45.060
+<v Mark Heggen>shopping for these things in collecting these things and every and I but, and they have so much in common with with Magic cards. They're collectible. They kind of have reissued, which is kind of like our, our, our reprints and, and special versions, special edition, all that stuff. And Magic would just doing none of that. And I thought there's got to be some version of this for Magic cards. It's just there's a joyful, like there's a fun way to buy Magic cards for some people that involves just interesting ways of buying things. You can't just get it off the shelf. It works a little differently. So I started thinking about what would it mean if we released cards in different ways,</v>
+
+00:19:45.210 --> 00:20:14.960
+<v Mark Heggen>maybe only available in limited numbers or limited time or, or we could just do different things with them. We could surprise you with them. We didn't have to worry about, I don't know, the person at the store seeing it before we wanted to announce it, all that stuff. And so I started thinking hard about this idea of of kind of a Direct Line where we could sell special versions of cards, get them in the hands of people who are interested. And it's kind of totally optional. So people who are interested can just ignore the whole thing. That's fine. It's like sneakers. Most people on the planet don't care at all when they come out with a new version of.</v>
+
+00:20:15.240 --> 00:20:31.270
+<v Mark Heggen>Um, shoes, but for the people who do it it, it's a, it's kind of a, a beautiful part of the hobby. And so, yeah, we, it took years, frankly, we work with a lot of groups, a lot of the partners to solve problems. And then we ended up launching at the end of last year the Secret Lair drop series. And yeah, we're going strong.</v>
+
+00:20:32.220 --> 00:20:45.130
+<v Mark Rosewater>So, so one of the things I enjoy about Secret Lair is how they just has such variety to it that it's just who knows for the actual, there's going to be there's something very fun about that. Like</v>
+
+00:20:45.310 --> 00:20:49.480
+<v Mark Rosewater>like for example the talk a little bit about how the April Fools one came to be.</v>
+
+00:20:50.500 --> 00:21:19.150
+<v Mark Heggen>Yeah, we was secretly, we like, you can do small things, which isn't the case with a set. You're like, if you're gonna build a set or a world or a mechanic, nothing can be small. It's like, it's too big of a thing. But secretly you can just have little, sometimes dumb little ideas and just they're great. They're fantastic. It's the right size. So we had a bunch of brainstorming around like, OK, we're gonna do secret layers. We're going to do a back about rats, we're going to do a pack about goblins. We're going to ask about this art style. And actually Brian Hawley from Play Design came to me and he was like,</v>
+
+00:21:20.250 --> 00:21:50.440
+<v Mark Heggen>here's what April Fools should be. It should be full Art Squire. And we, we just thought it was so funny. We laughed so hard. And so, yeah, we worked really hard on, on kind of fleshing that out. I worked with him and Play Design actually very closely. Like, what are the funniest bad cards? Like, you know, is, is Stormcrow more or less funny than than this other option? And we ended up with, with a list, we got our artist to do these like gorgeous full art cards. And then, yeah. And then we, we always knew the launch was like the, the actual sale</v>
+
+00:21:50.510 --> 00:22:13.870
+<v Mark Heggen>was gonna be special. We ended up getting kind of blown out by the coronavirus and everything. But in it ended up, you know, these things are gonna go out. They will exist in the world. Stores will have these these beautiful, terrible cards and it's going to go down. And you know, for people who like this stuff like you just never would, there's no other way to do this. You could not have done that in a set. You could not have done that in some kind of big, expensive,</v>
+
+00:22:15.380 --> 00:22:19.940
+<v Mark Heggen>I don't know, commander deck. I don't know how else you would ever get to these things. So that's what Secret Lair is for.</v>
+
+00:22:20.110 --> 00:22:23.100
+<v Mark Rosewater>OK. So my next question for you is,</v>
+
+00:22:24.460 --> 00:22:28.910
+<v Mark Rosewater>what is your favorite impact you've had on a Magic product?</v>
+
+00:22:30.660 --> 00:22:31.550
+<v Mark Heggen>It's a great question.</v>
+
+00:22:33.850 --> 00:22:38.720
+<v Mark Heggen>That is a great question there. There's some upcoming stuff I'm really proud of, but I've.</v>
+
+00:22:38.970 --> 00:22:44.700
+<v Mark Rosewater>I've I've stopped. The audience knows we can't preview things. They don't know There's cool stuff coming though, let's say that.</v>
+
+00:22:45.550 --> 00:22:55.180
+<v Mark Heggen>Yeah, the, you know, I, I will say like when I look at some of the stuff we're doing with Secret Lair, the artists we're working with, the styles we're bringing into cards,</v>
+
+00:22:57.100 --> 00:23:21.120
+<v Mark Heggen>to me that is really, it's so exciting to me, Magic has always been about a lot of kind of, we're telling a lot of different stories. There's a lot of characters. We have a lot of different worlds that we point the camera at. But to me, looking at something like the Serum Visions cards that we created, which just have art styles that are stuff we probably never would have gotten to ever, just just visiting world after World. To me, that's really</v>
+
+00:23:22.110 --> 00:23:46.470
+<v Mark Heggen>I hope other people, I hope some people out there enjoy it because to me it means so much that we've kind of opened up magic in a way and and let let it kind of explore on the sides. Not, you know, we're not changing the the the bread and butter. Mainstream magic is is always going to be mainstream magic. But the fact would be kind of like open our door and invited a few more people in to to just fall in love with Magic card to who who to which that art really speaks to. That's something I'm very proud of.</v>
+
+00:23:46.710 --> 00:23:48.780
+<v Mark Rosewater>OK. So you mentioned that you did one of the Spark,</v>
+
+00:23:49.720 --> 00:23:56.670
+<v Mark Rosewater>Yeah, there was another very well received product. So what was your involvement where the Spark, what sort of what were the challenges of War of the Spark?</v>
+
+00:23:57.660 --> 00:24:25.220
+<v Mark Heggen>Yeah, we're the spark was one where when I picked that up, I think, you know, the idea of going big, having a lot of planes, walkers, all that stuff was worked out. We hadn't we had never done an event set. I mean as as you talked about, it really was new in so many ways. So a lot of my challenge was explaining this to people, honestly, just to start inside the building. Like we go to our partners who are going to be doing a marketing campaign for this. And we really had to spend a lot of time</v>
+
+00:24:26.190 --> 00:24:45.000
+<v Mark Heggen>really getting their heads around what this thing even was. Like, what do you mean in event set? What do you mean 36? You can't do 36. What do you mean? How will there be bad or like? And, and so we spend a lot of time is working with them, kind of getting them, you know, like bringing them on to our page and like, here's the vision of this thing so that they could then go out and spread that to the audience.</v>
+
+00:24:45.190 --> 00:24:55.950
+<v Mark Rosewater>One of the original things that people don't realize that in the building is they thought that us staying on Ravnica for a third set was like, insane. And we kept saying it's not really about rapping. I mean, yeah,</v>
+
+00:24:56.020 --> 00:25:01.830
+<v Mark Rosewater>one Ravnica, but it's not about Ravnica. And that I know that was a hard sell inside the building.</v>
+
+00:25:02.810 --> 00:25:32.600
+<v Mark Heggen>Yeah, so we had all these conversations around around that kind of stuff. We did the the Japanese ALT planeswalker promotion and that was that was brand new. We've never really done anything like that. And so, yeah, it took a lot of work from a lot of people. I was one of them, but a lot of people worked very hard to figure out how would that even work? What's that going to mean for collectibility? How will you get these cards? Will they be too rare or too common or will people enjoy them? So yeah, we did a lot of work on on a lot of those kind of things to to just kind of make the final product,</v>
+
+00:25:32.750 --> 00:25:33.070
+<v Mark Heggen>OK.</v>
+
+00:25:33.690 --> 00:25:35.400
+<v Mark Rosewater>Were you involved with the trailer in any way?</v>
+
+00:25:37.090 --> 00:25:47.120
+<v Mark Heggen>No, the trailer. No, the trailer comes out of a different group. I, I, I, I kind of, there's a big part of my job to get that group up to speed. But then they did the trailer work itself</v>
+
+00:25:48.690 --> 00:25:50.550
+<v Mark Heggen>and worked with us. We, you know, we were kind of like</v>
+
+00:25:52.570 --> 00:25:54.380
+<v Mark Heggen>chipping in and answering questions, but.</v>
+
+00:25:55.370 --> 00:25:57.330
+<v Mark Rosewater>How how much do you guys work with marketing?</v>
+
+00:25:59.000 --> 00:26:20.670
+<v Mark Heggen>I'm a lot, I think they are, we are very close partnership. We spend a lot of time making sure they understand what we're trying to do. They spend a lot of time making sure that what we're that what they want to say about the set is true. You know, you can imagine with something like a tagline for a set, it's, it's kind if you're not paying attention, it's easy to get that stuff out of alignment with what's inside the set.</v>
+
+00:26:21.490 --> 00:26:22.700
+<v Mark Heggen>So like, you know,</v>
+
+00:26:24.210 --> 00:26:25.680
+<v Mark Heggen>with something like War of the Spark, like</v>
+
+00:26:26.590 --> 00:26:44.090
+<v Mark Heggen>what is, you know, if you have to sum that all up in a poster in one image and one tagline or, or, or a little bit of copy, they want to make sure that that's going to match what's inside the boosters. And so we become their conduit where they can come to us, bounce ideas off, show us straps of stuff, and we can say, you know, oh, actually this sets not really about Ravnica,</v>
+
+00:26:44.750 --> 00:26:57.080
+<v Mark Heggen>you know, yes, it takes place, but for the sparks, not really a Ravnica set. So maybe, you know, play down this part about Ravnica or really the highlight here. What we really want to focus on is the planeswalkers or that kind of thing. So we work with them all the time</v>
+
+00:26:58.390 --> 00:27:01.480
+<v Mark Heggen>and set them up to then to do the work that they need to do.</v>
+
+00:27:03.600 --> 00:27:08.850
+<v Mark Rosewater>So you, you were the product. We can't talk too much because it's not out yet, but on the next course at.</v>
+
+00:27:09.600 --> 00:27:10.090
+<v Mark Heggen>Yep.</v>
+
+00:27:10.140 --> 00:27:23.260
+<v Mark Rosewater>Yep. So we'll talk, we'll talk in oblique terms. So I don't want to give anything away, but was it, did you find that to be a challenging set to do our our corsets? What are the challenge of corsets? I mean what does it require you?</v>
+
+00:27:24.370 --> 00:27:31.880
+<v Mark Heggen>I'll tell you what. So when I first came back up, my first set was was 19, which at the time was the return of corset. We had taken a break. We came back to corsets</v>
+
+00:27:34.020 --> 00:27:46.030
+<v Mark Heggen>our our approach to acquisition into what what new players should be handed has has evolved a lot since then. And so I think when we were doing M19, we were spending a lot of time thinking about how to</v>
+
+00:27:47.250 --> 00:28:17.210
+<v Mark Heggen>kind of comfort new players like, OK, it magic is very confusing. There's so much going on the rule, there's a lot of rules, there's a lot of words, a lot of lingo, all that stuff. And so back then we, you know, a lot of our effort was thought like, OK, how can we make sure we're not overwhelming or, or confusing players? How can we make this work on their terms? It's changed a bit as we've gone. We've kind of learned a lot. We've done a lot of research and we've kind of changed a lot of our acquisition strategy. And these days, as you'll see with them 21 when it comes out, we want it to be</v>
+
+00:28:17.280 --> 00:28:47.150
+<v Mark Heggen>welcoming. We don't want to confuse people, but also we realize that a lot of what we the power here is how not to not, not not confuse players, but to excite players that even a new player, it doesn't, it's not good enough just to have words they can understand or rules that are simple enough that they can get it. We also have to get them excited and help them fall in love with the game. So over time, my approach to corsets and our whole buildings approach to corsets has evolved, which has been really fun. It's been interesting to see what that what that does to a card set,</v>
+
+00:28:47.290 --> 00:29:00.100
+<v Mark Heggen>what it does to the things we do or don't allow ourselves to do with these products. And so, yeah, it's been great to kind of evolve personally and professionally and from a product side between M19M20 and now M21.</v>
+
+00:29:01.180 --> 00:29:12.550
+<v Mark Rosewater>Yeah, One of the things that are except for 21, like I said, we only talking oblique terms here, but the fact that the how Jumpstart connected to it and they sort of they're two products, they had some synergy with each other.</v>
+
+00:29:13.870 --> 00:29:22.290
+<v Mark Rosewater>I think Jumpstart, like once again, we can't talk too much about it, but I it's a very innovative and cool product and it's something I'm like really excited for the public to to eventually get their hands on.</v>
+
+00:29:23.090 --> 00:29:52.800
+<v Mark Heggen>Yeah, jump, jump start is I'm right there with you. And, and people will see Jumpstart is it's a very, it's not just a different kind of set. Like it is a set. Technically it's a set of Magic cards, but it's not just like a different approach to designing a set. It is a different approach to every part of Magic. What it means to be a booster, what it means to open boosters, what it means to play sealed, what it means to build the deck, what it means to to wrap up cards within a booster in plastic. Like all of those things we rethought for Jumpstart. It was super fun. It was</v>
+
+00:29:53.320 --> 00:30:09.550
+<v Mark Heggen>one of the hardest products we've ever made, but it's so rewarding because, yeah, when you, I think when people get their hands on it, they're going to see like, maybe for them, maybe it's not. But I think everyone's gonna agree like, wow, this is not business as usual. This is not what I expected from a corset. This is a very different kind of experience.</v>
+
+00:30:09.720 --> 00:30:15.370
+<v Mark Rosewater>I mean, one of the things they say I'm almost to work here, so we got to wrap up. But one thing I will say is</v>
+
+00:30:16.440 --> 00:30:46.510
+<v Mark Rosewater>I'm very impressed that Arnie doesn't tend to rest on its laurels. I mean, magic's been doing very well, but we're like, we're constantly pushing to try to do things. And I mean, jump starts a great example of that. There's things in the future that you guys don't know yet that I can't even talk about, but we are, we are definitely pushing a lot to see what we can do. And a lot of that job rests on Mark and, and that project architects guys, you know, we're constantly like, here's a new idea of something we've never done before. How about that? And</v>
+
+00:30:46.790 --> 00:31:07.960
+<v Mark Rosewater>I I always get a, you're always enthusiastic. The thing I like about you guys is like, I'll come with some crazy idea and you're like, OK, how can we make that work? And you don't, you never say to me or rarely do you say to me, yeah, we can't do that. I mean, sometimes you eventually, sometimes you come back, but it's always like, OK, And then at least you gather data. Like when you turn me down, it's more like, well, here's the reason why we can't do it, right, Right. So.</v>
+
+00:31:08.130 --> 00:31:16.520
+<v Mark Heggen>Yeah, it's, it's so true. And it's it, it's, I think it really is that it's the centerpiece of why this is such a great place to work and a great team to be a part of.</v>
+
+00:31:17.860 --> 00:31:19.650
+<v Mark Heggen>It's just a very people have</v>
+
+00:31:20.480 --> 00:31:36.970
+<v Mark Heggen>people are hungry, people here have big appetites and big eyes and they're like, well, what if? And they just let we let ourselves fall in love with these crazy ideas. And then, you know, for some like Jumpstart, we, you know, we literally had to, there were people who built like a new robot to work in the factory into invent a robot to make that product work.</v>
+
+00:31:38.770 --> 00:31:39.540
+<v Mark Heggen>It was worth it, right?</v>
+
+00:31:39.580 --> 00:31:48.210
+<v Mark Rosewater>Yeah, I mean this fight like the printing the people are printers couldn't do it and like we want to do this, OK, we'll figure out how to do it, right. They had to innovate so that they could make the product so right.</v>
+
+00:31:48.840 --> 00:31:50.120
+<v Mark Heggen>OK, that shows up shows.</v>
+
+00:31:50.130 --> 00:32:08.850
+<v Mark Rosewater>Up Well, I want to thank you for joining me. This has been a lot of fun and once again, I I hope the audience hope this very illuminating in that while people like me might be on the forefront, you know, I'm a little more visible than most magic is made. There's a whole network of people doing all sorts of important jobs and</v>
+
+00:32:08.970 --> 00:32:30.550
+<v Mark Rosewater>I just want to stress like you, you do a lot of you. You're the center of a lot of the chaos in trying to control things. So hey, I appreciate very much thank you and I'm that that's why I wanted to have you on my show. But I've now come to my den. So we all know that means this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. So I want to thank you for being on the show.</v>
+
+00:32:31.350 --> 00:32:33.120
+<v Mark Heggen>Yes. Thank you so much, Mark. Thank you.</v>
+
+00:32:33.170 --> 00:32:33.810
+<v Mark Rosewater>And</v>
+
+00:32:35.770 --> 00:32:39.200
+<v Mark Rosewater>that's a wrap guys. So I will see you all next time. Bye bye.</v>

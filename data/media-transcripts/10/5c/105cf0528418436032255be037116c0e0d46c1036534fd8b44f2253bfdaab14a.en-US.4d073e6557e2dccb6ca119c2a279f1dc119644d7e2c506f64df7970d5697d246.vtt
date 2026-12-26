@@ -1,0 +1,883 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:16.150
+<v Mark Rosewater>I'm not pulling out of the driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK. So for today's interview, I have one of the early Magic designers, Mike Elliott. So, Mike, thanks for joining us.</v>
+
+00:00:16.360 --> 00:00:19.650
+<v Mike Elliott>Hi, Mark. Hi, Mark. Listeners, good to be here.</v>
+
+00:00:20.080 --> 00:00:25.280
+<v Mark Rosewater>OK, so Mike, I'm going to start where I start. I'll make all these interviews is how did you get into magic?</v>
+
+00:00:26.720 --> 00:00:37.060
+<v Mike Elliott>Ohh wow that's a interesting story. I got introduced to Magic by one of my friends named Jeff Goldsmith. He's a very avid gamer. I actually still</v>
+
+00:00:37.930 --> 00:00:41.780
+<v Mike Elliott>stay in touch with them. I see them every year at the Gathering of Friends, which is kind of a</v>
+
+00:00:42.510 --> 00:00:44.520
+<v Mike Elliott>game convention for game designers.</v>
+
+00:00:45.680 --> 00:00:49.300
+<v Mike Elliott>I started playing bridge back in 1987,</v>
+
+00:00:50.030 --> 00:00:55.900
+<v Mike Elliott>and I played with a group of people from college and grad school, and we would kind of travel around to all these events</v>
+
+00:00:56.630 --> 00:00:58.940
+<v Mike Elliott>and all around the West Coast.</v>
+
+00:00:59.580 --> 00:01:05.970
+<v Mike Elliott>And I was at an event in Pasadena like the end of May, early June of 94.</v>
+
+00:01:06.980 --> 00:01:08.830
+<v Mike Elliott>And we were staying at Jeff's house.</v>
+
+00:01:09.640 --> 00:01:29.110
+<v Mike Elliott>Uh, and after the events, we would basically like the events would end around midnight and we would go back and we would basically play games until like two or three in the morning, get up, play bridge, go back home, play games again and repeat that for like 3 or 4 days. And he would always introduce like all of these weird, like core hobby board games.</v>
+
+00:01:30.810 --> 00:01:32.860
+<v Mike Elliott>Some of the ones we played were like</v>
+
+00:01:33.900 --> 00:01:37.940
+<v Mike Elliott>Barbu Acquire just come out. So we would play a lot of Acquire</v>
+
+00:01:38.990 --> 00:02:08.850
+<v Mike Elliott>of kind of formula day. And one night he pulled out like kind of this deck of cards and he's like, oh, this is a new game called Magic. I'm like, OK, this sounds fun. And they were like five of us. And he's like, it's a multiplayer game and he's like everyone starts with 7 cards and he's like, and there's there's a bunch of decks in the middle. Like you have a center deck where you can draw like land cards. And then there's one deck of each color where you can draw like white cards or red cards or blue cards or black</v>
+
+00:02:08.920 --> 00:02:22.240
+<v Mike Elliott>cards is like, so each turn you get to the side, like which color car do you wanna draw? So I'm like, OK, this sounds like fun. So we, we kind of played a game and got like we had the attack in it was kind of like a, a regular multiplayer free for all Magic game.</v>
+
+00:02:23.430 --> 00:02:26.880
+<v Mike Elliott>And at the end I, I, Jeff ended up winning. I came in second</v>
+
+00:02:27.890 --> 00:02:52.740
+<v Mike Elliott>and I'm like, oh, this is fun. So when I got back to this was in Pasadena. When I got back to Phoenix, which is where I was living at the time, I went to a court hobby game store and I'm like, oh, I want to buy some of these cards. And there were some guys playing there and I like started watching it play and I'm like, wow, that's not anything like the way we played. So I like read the robot. They're like, wow, this is this is a lot different game. So I learned the actual rule, started playing</v>
+
+00:02:53.530 --> 00:02:53.870
+<v Mike Elliott>UH,</v>
+
+00:02:54.580 --> 00:03:06.510
+<v Mike Elliott>and basically kind of abandoned all my bridge friends because I started playing Magic so much and I started getting pissed at me because I was like now playing all these Magic tournaments and not playing bridge with them anymore.</v>
+
+00:03:08.330 --> 00:03:14.210
+<v Mark Rosewater>OK, so at some point, if I if I remember your story correctly, someone from Wizards comes to Phoenix, right?</v>
+
+00:03:14.450 --> 00:03:20.490
+<v Mike Elliott>Yeah, so one of my friends there was a that I kind of played in the local stores was a guy named Dancer.</v>
+
+00:03:22.250 --> 00:03:31.680
+<v Mike Elliott>And he had told me that some of his friends were gonna be like showing up from Wizards. But I didn't actually like know who they were or what, what their</v>
+
+00:03:32.350 --> 00:03:54.750
+<v Mike Elliott>like who, who they were. He was like, oh, it's like some of my friends from Wizards going out there like maybe I'll introduce you. So I was playing in a tournament at Arizona State University and these these guys walk up to me and they're like asking me like, oh, what do you think of the game? And I like start unloading on them about like how ohh, everything like no one plays with creatures and everything is about balance and fireball and,</v>
+
+00:03:56.230 --> 00:03:59.880
+<v Mike Elliott>and controlled X and like just how like balance everything is. And</v>
+
+00:04:00.860 --> 00:04:04.710
+<v Mike Elliott>uh, like there's just not a lot of diversity And they're like, ohh, we work for the company.</v>
+
+00:04:05.910 --> 00:04:12.300
+<v Mike Elliott>It turns out it was Joel Nick who was at the time the the head of Rd. and David Lee, who was at the time</v>
+
+00:04:13.380 --> 00:04:19.470
+<v Mike Elliott>working on legal for for Wizard of the Coast. They're like, why don't you come on out and interview and we'll, we'll</v>
+
+00:04:21.350 --> 00:04:26.430
+<v Mike Elliott>like, yeah, that sounds like a lot of fun. I was working at A at a hospital at the time on the night shift.</v>
+
+00:04:27.660 --> 00:04:30.980
+<v Mike Elliott>Ohh like yeah, this sounds like like it might be an interesting comment.</v>
+
+00:04:32.540 --> 00:04:37.150
+<v Mark Rosewater>OK. So you started in January of 1996, is that right?</v>
+
+00:04:37.490 --> 00:04:45.140
+<v Mike Elliott>Yeah, I came out in December and found a place, and that's kind of an interesting story too, because the the weekend that came out was the</v>
+
+00:04:46.140 --> 00:04:47.530
+<v Mike Elliott>Black Friday weekend.</v>
+
+00:04:47.940 --> 00:04:48.690
+<v Mark Rosewater>Yeah.</v>
+
+00:04:48.880 --> 00:04:55.820
+<v Mike Elliott>So like I, I, I come out and I'm being introduced around and, and they just had a layoff where they've laid off like 100 people or so.</v>
+
+00:04:56.610 --> 00:05:02.790
+<v Mike Elliott>And Mike Davis, who was a a head of our idea at the time and, and sadly passed away a few years ago,</v>
+
+00:05:05.230 --> 00:05:10.300
+<v Mike Elliott>was introducing me around and everyone's like you're, you're like a new hire. They just, they just like fire.</v>
+
+00:05:11.790 --> 00:05:16.120
+<v Mike Elliott>So I wasn't like particularly well received</v>
+
+00:05:17.260 --> 00:05:24.240
+<v Mike Elliott>for the first few days. I had been working at a hospital and I was under contract. So I came out like as soon as my contract ended</v>
+
+00:05:25.940 --> 00:05:28.980
+<v Mike Elliott>and then started working the first day of January in in</v>
+
+00:05:30.100 --> 00:05:31.370
+<v Mike Elliott>1996.</v>
+
+00:05:31.380 --> 00:05:49.650
+<v Mark Rosewater>So one of the interesting things which we'll time the next part of our story is so both you and I, I started in October, you started in January, the following January, you and I were both hired not as designers, but hired as developers. And you and I used to gripe each other time that we wanted to design this, we really wanted to do.</v>
+
+00:05:51.030 --> 00:06:10.950
+<v Mark Rosewater>And so I finally, I, I convinced them to let me do a set cause Richard said he'd be on it. And they said I could pick my team. So I, I had you. So this Tempest we're talking about and I, you and I talked all the time how we wanted to design. So I, I had you join the team because I, I, I had great faith in your design. So talk a little bit about about Tempest.</v>
+
+00:06:11.440 --> 00:06:21.010
+<v Mike Elliott>Yeah. So yeah, that was like one of the, the, the that was one of the first like teams. Like other than the weather like Saga, that was the first like</v>
+
+00:06:21.120 --> 00:06:31.670
+<v Mike Elliott>team. We're actually got to the kind of throwing some stuff that actually got printed. I have very fond memories of kind of the sessions you and I had where we would kind of sit and bounce ideas back and forth.</v>
+
+00:06:32.990 --> 00:06:45.450
+<v Mike Elliott>You were were kind of what I called like the spigot. Like you would just throw out like idea after idea after idea after idea. And I would like just listen to a bunch of these ideas. And it was, it was just really,</v>
+
+00:06:46.170 --> 00:06:46.650
+<v Mike Elliott>uh,</v>
+
+00:06:48.030 --> 00:07:05.360
+<v Mike Elliott>like, just like spurred me on creatively to like come up with some of the stuff. I mean, a lot of some kind of my better cards I came up with like after listening to some of the stuff you were, were proposing. So working with you on the first team was really fun and we're certainly working with Charlie and Richard was was great as well.</v>
+
+00:07:05.610 --> 00:07:18.660
+<v Mark Rosewater>Yeah, one of the things that's funny just behind the scenes for people is so Mike and I, this is our first team. We just poured out so many cards like like, like I think for what was I think for the next seven years,</v>
+
+00:07:18.780 --> 00:07:31.010
+<v Mark Rosewater>a card we designed in Tempest Design showed up in one of the sets. Like they're mechanics that showed up in cards that showed up. And so I want to talk a little bit about Astral Ways. You want to talk a little bit after Ways?</v>
+
+00:07:31.380 --> 00:07:38.510
+<v Mike Elliott>Yeah, sure. So as I mentioned, I didn't start until January, but they actually like offered me the job in in August.</v>
+
+00:07:40.230 --> 00:07:40.620
+<v Mike Elliott>But</v>
+
+00:07:42.270 --> 00:07:48.450
+<v Mike Elliott>I had been, prior to working at Wizards, I had been working on like a kind of a fan set</v>
+
+00:07:49.050 --> 00:07:55.110
+<v Mike Elliott>because I'm like, oh, this is kind of a fun game. Like it would, it would kind of be cool if you could do like some of these things as well.</v>
+
+00:07:57.290 --> 00:08:27.100
+<v Mike Elliott>And so I, I made like a set of about 300 cards and I called it Astral Wiz. And the concept of the set was it was about this, this massive creature that was kind of caught between these two dimensions and the door, the door closed while he was like holding the dimensions apart. And half of them ended up in one dimension, half ended up in the other. And that's kind of was the inspiration for Slivers, which which were kind of evolved from,</v>
+
+00:08:27.260 --> 00:08:27.850
+<v Mike Elliott>uh,</v>
+
+00:08:28.520 --> 00:08:31.590
+<v Mike Elliott>the Richards car play grats from, from Alpha.</v>
+
+00:08:32.580 --> 00:08:32.900
+<v Mike Elliott>Uh,</v>
+
+00:08:33.700 --> 00:08:39.450
+<v Mike Elliott>I was like, what if you had playground spoon? Instead of just adding stats, they they gave everyone other abilities</v>
+
+00:08:40.100 --> 00:08:48.440
+<v Mike Elliott>and so that's kind of where the the slivers came from. And that was kind of the basis. And then I had like other stuff like Lucid and Shadow and</v>
+
+00:08:49.340 --> 00:08:55.570
+<v Mike Elliott>a few kind of other things that were kind of based on this whole idea that there were like these two dimensions that were were set apart.</v>
+
+00:08:55.640 --> 00:08:58.240
+<v Mark Rosewater>If I'm right, wasn't echo also in that set?</v>
+
+00:08:58.340 --> 00:09:01.330
+<v Mike Elliott>No echo came later in this saga.</v>
+
+00:09:01.380 --> 00:09:02.690
+<v Mark Rosewater>No, but what I mean is.</v>
+
+00:09:02.860 --> 00:09:08.270
+<v Mike Elliott>What was it originally? Was it? Yeah, it might have been originally been. There was, there was a number of things that were kind of</v>
+
+00:09:10.530 --> 00:09:13.220
+<v Mike Elliott>kind of half thought out there that we kind of later developed.</v>
+
+00:09:14.050 --> 00:09:14.510
+<v Mike Elliott>Uh,</v>
+
+00:09:15.290 --> 00:09:15.800
+<v Mike Elliott>there were,</v>
+
+00:09:17.410 --> 00:09:44.080
+<v Mike Elliott>uh, there were a lot of kind of one off cards that eventually that's, that's kind of one of the things that I did a lot. I mean, when you have to do like hundreds of cards a set, it's like, oh, I've got this idea. I'm going to expand it out to 20 cards. And there were kind of a lot of kind of hidden gems that I kind of considered one card at the time. But after I kind of got more experiences designer, I'm like, you know, I could probably do like 20 cards on this.</v>
+
+00:09:44.970 --> 00:09:47.350
+<v Mark Rosewater>Yeah, one of the things is always how can I make more cars?</v>
+
+00:09:47.510 --> 00:09:49.340
+<v Mark Rosewater>Just one idea rather than one card.</v>
+
+00:09:49.770 --> 00:09:57.100
+<v Mike Elliott>It's like, ohh, I've got a mechanic. What's blue razor flying version? White House defensive version right? Has attacking version.</v>
+
+00:09:57.470 --> 00:10:13.620
+<v Mark Rosewater>OK, so you you brought one explained the real quickly. So what happened is Temperance was a large set and whether it was a small set. So Tempest started earlier. But obviously you had a lot of success on Tempest and they asked you to work on weather like we talk a little bit about weather like that was your first release that.</v>
+
+00:10:13.870 --> 00:10:17.740
+<v Mike Elliott>Yeah. So I mean, the first set I worked development on was</v>
+
+00:10:18.350 --> 00:10:21.560
+<v Mike Elliott>Mirage. Like I, I got there just as,</v>
+
+00:10:23.640 --> 00:10:25.320
+<v Mike Elliott>as alliances was kind of going to,</v>
+
+00:10:26.200 --> 00:10:27.600
+<v Mike Elliott>to, to press</v>
+
+00:10:29.700 --> 00:10:35.930
+<v Mike Elliott>and you and I work together on The Mirage development team. And that's kind of what was one of the first.</v>
+
+00:10:36.650 --> 00:11:01.560
+<v Mark Rosewater>Right when, when, when? Just for the audience, all history, when Mike and I started at the same time William Jockish started and Bill Rose started and the four of us were the development like we did development for everything because there wasn't like teams like we just for the first couple of years, we development everything. Henry Stern would get hired a year and a half later and he would join that team. But early on, it wasn't like there was different development teams have just the four guys that did Magic did.</v>
+
+00:11:01.570 --> 00:11:05.640
+<v Mike Elliott>It because like it's like, well, all four of us are new. It's like who is doing this before?</v>
+
+00:11:06.900 --> 00:11:09.310
+<v Mark Rosewater>Well, they all went to do other stuff. They're like we want to make.</v>
+
+00:11:09.320 --> 00:11:11.050
+<v Mike Elliott>New games in the management mostly.</v>
+
+00:11:11.060 --> 00:11:16.930
+<v Mark Rosewater>Yeah, they went to management. OK. So do you want a little bit with the light? So when was the first release that?</v>
+
+00:11:17.360 --> 00:11:23.590
+<v Mike Elliott>Yeah. So whether light was basically the first kind of 1 where the whole</v>
+
+00:11:25.080 --> 00:11:37.190
+<v Mike Elliott>like marriage was kind of one of the story blocks. Like back then the whole idea was kind of like, let's make magic more about story in addition to like just like instead of just mechanics and game. So we had kind of a lot of</v>
+
+00:11:38.190 --> 00:11:54.240
+<v Mike Elliott>kind of set things like you have to do these characters. So there was a lot of kind of top down design, which is there's kind of two. I mean, I'm sure you've talked about this many times about top down versus bottom up for story design versus mechanics.</v>
+
+00:11:55.020 --> 00:11:56.870
+<v Mark Rosewater>I've I've done whole podcast on this I guess.</v>
+
+00:11:58.680 --> 00:12:06.520
+<v Mike Elliott>So yeah, so for weather light, we were basically just trying to follow like come up with interesting twist on things that we've done previously</v>
+
+00:12:07.410 --> 00:12:15.980
+<v Mike Elliott>in the in the block and kind of make it feel like it was like that was like one of the first like really thematic blocks like you had kind of</v>
+
+00:12:19.040 --> 00:12:31.820
+<v Mike Elliott>prior to that, like most of the sets were kind of just one of us, like you had Fallen Empires was sort of related to Ice Age, but it was all quite different and there wasn't really a lot of thematic ties. Homelands was a one off</v>
+
+00:12:32.660 --> 00:12:41.410
+<v Mike Elliott>uh, and like legends, Arabian nights, all of those are we're just one offs. So yeah. And it was, it was basically, I mean, it's a small team.</v>
+
+00:12:43.840 --> 00:12:46.090
+<v Mike Elliott>William was on it and.</v>
+
+00:12:46.140 --> 00:12:47.410
+<v Mark Rosewater>And Dan was on right.</v>
+
+00:12:47.720 --> 00:12:50.550
+<v Mike Elliott>Dance. Really. Yeah. Tell you what? Also,</v>
+
+00:12:52.450 --> 00:12:56.820
+<v Mike Elliott>and it was, it was so we would get together and maybe we'd come up with with</v>
+
+00:12:58.060 --> 00:13:03.590
+<v Mike Elliott>card ideas and then eventually we kind of locked the set down and then it went on to development.</v>
+
+00:13:05.770 --> 00:13:06.080
+<v Mike Elliott>But</v>
+
+00:13:07.200 --> 00:13:12.510
+<v Mike Elliott>it was a, it was a first kind of Magic set where I kind of got to to step in and kind of lead toward the end.</v>
+
+00:13:12.920 --> 00:13:26.570
+<v Mark Rosewater>OK, so the first set that you led the whole way through, I mean the first that you led was Stronghold. You let both Stronghold and Exodus which were the second, second and third sets in the in The Tempest block. You want talk a little bit about Stronghold and or Exodus?</v>
+
+00:13:26.840 --> 00:13:37.450
+<v Mike Elliott>Yeah. So Stronghold was, was, was very easy because as you mentioned, we had just so much stuff from Tempest that like it basically filled out like the next two sets without</v>
+
+00:13:37.540 --> 00:13:39.800
+<v Mike Elliott>even really doing a whole lot of work.</v>
+
+00:13:41.030 --> 00:13:50.300
+<v Mike Elliott>I was basically said like, OK, here's here's the 700 cards we didn't use in Tempest. What can I pull out here to make 165 cars?</v>
+
+00:13:52.220 --> 00:13:54.810
+<v Mike Elliott>So it was like one of the, one of the easiest</v>
+
+00:13:56.790 --> 00:13:58.100
+<v Mike Elliott>sets to kind of pull together,</v>
+
+00:13:59.060 --> 00:14:04.400
+<v Mike Elliott>uh, just had kind of extensions like, well, here's how we're twisting slivers. Here's how we're we're twisting shadow</v>
+
+00:14:05.300 --> 00:14:11.290
+<v Mike Elliott>and you kind of like set out like little goals and then just try and make sure there's enough hooks in the set</v>
+
+00:14:12.220 --> 00:14:12.610
+<v Mike Elliott>of</v>
+
+00:14:13.750 --> 00:14:15.800
+<v Mike Elliott>and that there's just enough interesting cards.</v>
+
+00:14:16.190 --> 00:14:31.320
+<v Mark Rosewater>Ohh so once again I'm trying to get the audience up to speed, some behind the scenes stuff. So another thing that happened with Tempest was Mike and I had been hired as developers, but then Tempest happens and it went very well and then all of a sudden like and I thought as designers and they let their designing things.</v>
+
+00:14:32.750 --> 00:14:40.870
+<v Mike Elliott>It was like it was almost like a switch flipped. It's like OK, your designer is now like after tipis. It's like I think I left like 4 sets in a row.</v>
+
+00:14:40.920 --> 00:14:42.010
+<v Mark Rosewater>You did. You did.</v>
+
+00:14:42.340 --> 00:14:48.910
+<v Mike Elliott>You and then you let us out and then like it was kind of like we were rotating for a while where each of us would do like</v>
+
+00:14:50.810 --> 00:14:55.990
+<v Mike Elliott>I do a set, you do a set, I do a set, you do a set. It went on for that like for like 3 or 4 years.</v>
+
+00:14:56.000 --> 00:15:02.740
+<v Mark Rosewater>Yeah, Yeah, it did. It did. OK, so you did shrunk on Exodus. OK, then comes a whole new block. Urza Saga.</v>
+
+00:15:03.800 --> 00:15:20.580
+<v Mike Elliott>Saga. So there's a very interesting story on Urza Saga. So Urza Saga had probably like one of the loosest design teams of of any magic things at the time. Watsu is trying to put out three products at the same time</v>
+
+00:15:20.800 --> 00:15:24.100
+<v Mike Elliott>They were trying to put out or is a saga. They were trying to put out</v>
+
+00:15:26.150 --> 00:15:29.110
+<v Mike Elliott>Portal 3 kingdoms and they were trying to put unglued.</v>
+
+00:15:30.020 --> 00:15:38.190
+<v Mike Elliott>So Mark you would you were in charge of Unglued. Henry was in charge of, of Portal 3 Kingdoms and I was in charge of Urza site.</v>
+
+00:15:38.980 --> 00:15:57.330
+<v Mike Elliott>So Urza's Saga, like you, you provided me with probably like a hundred 130 cards for Urza Saga. And I, I kind of folded in the stuff that you provided that Bill provided. And we had like a few informal meetings, but it wasn't like there was a full kind of set down</v>
+
+00:15:58.230 --> 00:16:07.180
+<v Mike Elliott>like let's let's do like solid design stuff. It was more like, here's some stuff, put this together with what you're doing. And so the set kind of got</v>
+
+00:16:08.890 --> 00:16:17.120
+<v Mike Elliott>not quite hastily put together, but it wasn't, it didn't have kind of the full design method that that most of the other sets have what kind of.</v>
+
+00:16:17.910 --> 00:16:24.780
+<v Mark Rosewater>Also I want to point out people that so the two main mechanics in the set were echo and cycling, both of which were in Tempest design.</v>
+
+00:16:25.530 --> 00:16:26.080
+<v Mike Elliott>Right.</v>
+
+00:16:27.980 --> 00:16:39.160
+<v Mark Rosewater>You had made EE, I thought was from from my memory was from after waves, but maybe it was your mechanic. I I don't know where you got it from. I always thought it was afterwards. Maybe that's wrong. And then Richard, there were.</v>
+
+00:16:39.170 --> 00:16:42.970
+<v Mike Elliott>Like yeah, there was the original version of kind of the</v>
+
+00:16:43.610 --> 00:16:53.980
+<v Mike Elliott>the cycling stuff in Astral Ways before Richard did the the version that went to the graveyard. OK, I had three cards in the early one where</v>
+
+00:16:54.720 --> 00:17:00.840
+<v Mike Elliott>when you play them there you could pay our. There were only in red you could pay our and they went to the bottom of the library.</v>
+
+00:17:01.120 --> 00:17:01.540
+<v Mark Rosewater>Now that's.</v>
+
+00:17:01.550 --> 00:17:11.170
+<v Mike Elliott>Cool. Yeah. And then when I was talking to Richard about it, he's like, well, why are you having them go to the bottom of the library? They should go to the graveyard. And I'm like, yeah, that makes a lot more sense</v>
+
+00:17:12.680 --> 00:17:15.030
+<v Mike Elliott>like that. That's a way better version.</v>
+
+00:17:15.920 --> 00:17:16.290
+<v Mike Elliott>Ohh.</v>
+
+00:17:17.870 --> 00:17:25.160
+<v Mike Elliott>And so that's what that's the version we ended up using. At the time I was kind of like super paranoid about Animate Dead.</v>
+
+00:17:26.640 --> 00:17:42.260
+<v Mike Elliott>There was like this whole time frame when everyone was like, well, you can't put stuff in the graveyard because people will just animate it and bring it back and that's going to be a disaster. And then we finally realized look like, well, Oh well, you can kind of control that with things like disenchant and like just having a lot of anti enchantment stuff.</v>
+
+00:17:43.950 --> 00:17:48.680
+<v Mike Elliott>But so those are, those are kind of the two major mechanics</v>
+
+00:17:50.330 --> 00:17:51.250
+<v Mike Elliott>and</v>
+
+00:17:52.420 --> 00:17:55.970
+<v Mike Elliott>the but as I said, said, like kind of the</v>
+
+00:17:56.920 --> 00:18:08.390
+<v Mike Elliott>interesting thing was how quickly the set came together. I I kind of tell a story like ohh, well, it, it came the, the set went from like not being there to complete and like over a weekend.</v>
+
+00:18:10.510 --> 00:18:21.420
+<v Mark Rosewater>I mean, a lot of the cards we've made, we've made in previous times. I mean, right, just so the audience understands. Not like in a week and we made all the cars in a weekend. You sort of put everything together to make the set.</v>
+
+00:18:21.750 --> 00:18:33.030
+<v Mike Elliott>But the the then it went to like development. And as I said, like the whole company was under a crunch then. So like a lot of the development team was just me and William playtesting</v>
+
+00:18:33.770 --> 00:18:44.740
+<v Mike Elliott>while everyone else was working on like their individual projects. Yeah. So a lot of stuff kind of like that. That was one of the more like less developed sets that we put out and.</v>
+
+00:18:44.810 --> 00:18:45.940
+<v Mark Rosewater>That's an interesting event.</v>
+
+00:18:50.140 --> 00:18:52.130
+<v Mark Rosewater>Yeah. So I go ahead.</v>
+
+00:18:52.340 --> 00:18:56.180
+<v Mike Elliott>I'm sure you've told the like the the story about like how Peter called us in and all.</v>
+
+00:18:56.190 --> 00:19:00.950
+<v Mark Rosewater>That I just want to say that I, I have told the story of us getting chewed out by Peter. So,</v>
+
+00:19:02.260 --> 00:19:11.540
+<v Mark Rosewater>so this is a good lead into the next part is so Peter has said to us, if you do this again, if the next set is broken, you're all fired. So let's talk about the next set. Mercadian masks.</v>
+
+00:19:14.490 --> 00:19:35.770
+<v Mike Elliott>So, so we got kind of mixed messages out of out of like Peter saying it's like he he called us and he told us like, ohh, like we've got six or seven cars that like people are really unhappy with like flaring Academy and Windfall and the like. We had a car that was banned the first day. I mean, like, that's not, that's never a good sign.</v>
+
+00:19:36.830 --> 00:19:39.960
+<v Mike Elliott>Ohh that's, that's probably like one of the most broken cards I've done.</v>
+
+00:19:40.980 --> 00:19:41.300
+<v Mike Elliott>Uh,</v>
+
+00:19:42.340 --> 00:19:55.130
+<v Mike Elliott>so he called us and he's like, ohh, like don't, don't do this again. And then like everyone's real dejected. And then a few seconds after that he's like, but we have even gained these reports that all the stores are selling it really well</v>
+
+00:19:58.380 --> 00:20:15.270
+<v Mike Elliott>and went on for like 5 more minutes after chewing us out for, for 20 minutes about how, how excited he was about sales. And so I walked out and I was talking to Bill and I'm like, well, that was kind of a like little mixed message there at the end. So on Mercadian masks, we we still try to do.</v>
+
+00:20:17.310 --> 00:20:22.330
+<v Mike Elliott>Like push things, but we we aired more on the side of caution than we than we do normally on sets.</v>
+
+00:20:22.970 --> 00:20:25.160
+<v Mike Elliott>So like we had mechanics like the rebels,</v>
+
+00:20:26.160 --> 00:20:26.560
+<v Mike Elliott>uh,</v>
+
+00:20:27.290 --> 00:20:37.980
+<v Mike Elliott>but we weren't able to kind of push some of this stuff and, and so some of the mechanics were a lot weaker and the set wasn't as well received. We still had a few</v>
+
+00:20:38.900 --> 00:20:41.220
+<v Mike Elliott>kind of broken carbs like Rashad and pork</v>
+
+00:20:42.620 --> 00:20:48.370
+<v Mike Elliott>was a was a problem for the environment for a while. I think that was a Mercadian mask, but I'm not positive.</v>
+
+00:20:48.460 --> 00:20:52.670
+<v Mark Rosewater>Yeah, that was that was a Mercadian masks that I made. I made that car. That was a mistake.</v>
+
+00:20:57.190 --> 00:21:10.090
+<v Mike Elliott>Yeah, and that, but like at the end, everyone was kind of like pushing like ohh, can we make this more powerful? More powerful? And and then everyone's like, well, we don't want to have the same thing happen that happened. There was a saga, so we were kind of forced to dial it back a little bit.</v>
+
+00:21:11.870 --> 00:21:16.480
+<v Mark Rosewater>OK, so after Mercadian mask you didn't MSIS which was the the second that so.</v>
+
+00:21:16.550 --> 00:21:17.760
+<v Mike Elliott>That was a fading set.</v>
+
+00:21:17.830 --> 00:21:25.060
+<v Mark Rosewater>Right. One of the things we used to do was whoever did the large that often would do the small set right after a large set that that we did that a lot. So</v>
+
+00:21:26.730 --> 00:21:28.660
+<v Mark Rosewater>giving you Nemesis? Any Nemesis stories?</v>
+
+00:21:29.290 --> 00:21:35.850
+<v Mike Elliott>That had failing, which was was a fairly popular mechanic, mostly because of the Green 45</v>
+
+00:21:37.330 --> 00:21:38.150
+<v Mike Elliott>passes out. Yes,</v>
+
+00:21:40.490 --> 00:21:47.040
+<v Mike Elliott>that's a that's and there was another one where you could take the that was kind of like a slow I think or.</v>
+
+00:21:47.720 --> 00:21:48.300
+<v Mark Rosewater>Was that one</v>
+
+00:21:49.760 --> 00:21:50.780
+<v Mark Rosewater>never blastoderm?</v>
+
+00:21:52.040 --> 00:21:59.170
+<v Mark Rosewater>But yeah, that was that was the fading set. OK, so you know, I'm just trying to, I want to get through all your sets before we run out of time.</v>
+
+00:21:59.260 --> 00:22:10.060
+<v Mike Elliott>Yeah, there wasn't really anything super remarkable about Nemesis. It was just kind of a small set with, with like one. We tried to do kind of an anchor mechanic in every set at the time,</v>
+
+00:22:10.980 --> 00:22:11.270
+<v Mike Elliott>Uh,</v>
+
+00:22:12.480 --> 00:22:15.120
+<v Mike Elliott>and that was, that was the mechanic for that one.</v>
+
+00:22:15.270 --> 00:22:26.700
+<v Mark Rosewater>Yeah, interesting. Early on we used to do 2 mechanics at in the first set and then just we would do those mechanics throughout the block. But then as we advance, we started wanted to introduce a new mechanic for each side and we started doing new mechanics that would change.</v>
+
+00:22:27.190 --> 00:22:34.830
+<v Mike Elliott>Which was one of your big things you were pushing was like every set should have some sort of easy hook that you can kind of point to and say this is what's going to sell this at.</v>
+
+00:22:35.650 --> 00:22:42.400
+<v Mark Rosewater>OK, so after Nemesis you work 5th edition, which I think similarly course that you led. Do you have any memories of 5th edition?</v>
+
+00:22:42.470 --> 00:22:49.370
+<v Mike Elliott>Just the rules. I mean, I, I that was really painful sitting through like hours and hours of rules meetings on</v>
+
+00:22:50.310 --> 00:22:51.770
+<v Mike Elliott>on what what the</v>
+
+00:22:52.480 --> 00:22:56.150
+<v Mike Elliott>rules changes we're going to be and all of that. The the set itself wasn't</v>
+
+00:22:57.060 --> 00:23:06.680
+<v Mike Elliott>like it was just kind of picking like which cards from alter all their sets you're going to put in here, but like having the the rules meaning through Beth and and Tom and was just like,</v>
+
+00:23:07.790 --> 00:23:09.220
+<v Mike Elliott>uh, painful.</v>
+
+00:23:10.030 --> 00:23:11.000
+<v Mark Rosewater>OK, so next.</v>
+
+00:23:11.010 --> 00:23:12.200
+<v Mike Elliott>Not one of the areas I enjoy.</v>
+
+00:23:12.250 --> 00:23:18.540
+<v Mark Rosewater>Next up is actually an interesting project. So Vanguard, you led Vanguard, so explain people what Vanguard is?</v>
+
+00:23:18.670 --> 00:23:28.460
+<v Mike Elliott>So Vanguard was the big oversized cards where you put them in front of yourself and you have kind of a special power that you play when you're when you're playing during the game.</v>
+
+00:23:30.150 --> 00:23:44.120
+<v Mike Elliott>We originally did 8 and then there was there was the first set was 8 of them and there was a second later set of eight of them. But we had done like all of the designs for them in the original things. And we just said like, well, here's the other ones we can do kind of later.</v>
+
+00:23:44.190 --> 00:23:54.340
+<v Mark Rosewater>We actually did a third and 4th one, by the way, as well. OK. But yeah, I think, I mean, I think you're the one that came up with Vanguard. I I was in charge of making it Weatherlight soccer.</v>
+
+00:23:56.700 --> 00:24:04.030
+<v Mark Rosewater>We we Saturday would be all the characters and like and I had done that. So I like who is going to be Gerard? Who's gonna be? But I, I think.</v>
+
+00:24:04.040 --> 00:24:15.630
+<v Mike Elliott>That it was a, it was an idea that I, I've been pushing around and other people were, had been kind of discussing it as well. So I can't, can't take full credit for that one. But it was,</v>
+
+00:24:17.210 --> 00:24:22.340
+<v Mike Elliott>it was the idea that like, ohh, what would happen if you had kind of the static power,</v>
+
+00:24:23.140 --> 00:24:31.970
+<v Mike Elliott>uh, that, that only you had in your opponents didn't. The the biggest problem was that some of them were much more powerful than others and it was really hard to balance those.</v>
+
+00:24:32.040 --> 00:24:36.410
+<v Mark Rosewater>Yeah, they were. But the thing that's important is want to stress here. One thing is you. You were</v>
+
+00:24:37.600 --> 00:24:54.070
+<v Mark Rosewater>the idea of Magic has many different ways to play, you know, like the vanguards are very early version of what we now call supplemental sets where, hey, you can play magic in this way and and you know, you were one of the people that was very pushing for hey, look, there's lots of fun ways to play. We really should push different ways to play Magic and.</v>
+
+00:24:55.060 --> 00:25:02.250
+<v Mike Elliott>Part of that actually ties in with like one of one of the non magic designs that I did</v>
+
+00:25:03.380 --> 00:25:06.910
+<v Mike Elliott>when I used to play back in Phoenix. We, we would play booster drafts</v>
+
+00:25:07.650 --> 00:25:11.340
+<v Mike Elliott>like where we would basically each take a couple of boosters, reshuffle them up</v>
+
+00:25:12.030 --> 00:25:21.760
+<v Mike Elliott>and we play a game and there wasn't any land in the boosters. So we would play when you had a card, you could either play it as a land of that color or you could play it as</v>
+
+00:25:22.410 --> 00:25:23.850
+<v Mike Elliott>the the card itself.</v>
+
+00:25:24.790 --> 00:25:30.610
+<v Mike Elliott>And so that's how we kind of got around the fact that like there wasn't any land in these really boosters. Yeah. Ohh. You've got like a a</v>
+
+00:25:31.620 --> 00:25:55.270
+<v Mike Elliott>6 cost thing that you're never gonna play you put that down that's your mountain and now now you can use that to cast your goblets and I later used that as kind of a a basis for trading card game I did called dual masters. That was that was kind of like hey, this would make a great like this. This magic ran would make a great like actual game if you like and.</v>
+
+00:25:55.780 --> 00:26:01.480
+<v Mark Rosewater>Yeah, the real, the real, the real quick behind the scenes is we poke. We had magic Wizards,</v>
+
+00:26:01.560 --> 00:26:14.010
+<v Mark Rosewater>ginseng, Pokémon and then we stopped because they've got their own company, but we wanted to make a game for the Japanese market. That's the dual masters, right And it went on it it's still still played today in Japan that.</v>
+
+00:26:14.210 --> 00:26:19.610
+<v Mike Elliott>You know, it's that's yeah, like that after, I mean</v>
+
+00:26:20.250 --> 00:26:26.490
+<v Mike Elliott>that after I left Wizards, I basically kept working on trading card games. I've done like 20 trading card games now.</v>
+
+00:26:27.860 --> 00:26:38.570
+<v Mike Elliott>The most successful ones are are dual masters and Battle spirits. Yeah, but I've done like all it does kind of have been my my bread and butter for many, many years, even as a freelancer.</v>
+
+00:26:38.620 --> 00:26:41.090
+<v Mark Rosewater>Yeah, me too. Just I stuck to one game,</v>
+
+00:26:44.270 --> 00:26:50.990
+<v Mark Rosewater>but OK, so after 5th edition was plane shipped. So you, Bill and I were the invasion team.</v>
+
+00:26:52.510 --> 00:26:55.130
+<v Mark Rosewater>We did the initial work in my dad's house in Tahoe.</v>
+
+00:26:55.220 --> 00:27:04.300
+<v Mike Elliott>Yeah, it was really fun going to Jane's place that that was like one of my other really fond memories was hanging out and kind of living together</v>
+
+00:27:05.000 --> 00:27:06.020
+<v Mike Elliott>like it's.</v>
+
+00:27:06.030 --> 00:27:10.570
+<v Mark Rosewater>Yeah, well, we were like design for a couple days and go skiing for a day and then we designed some more.</v>
+
+00:27:10.850 --> 00:27:16.890
+<v Mike Elliott>Right. And we there was only for a few days, so we didn't get kind of the roommates had each other stuff. Yeah.</v>
+
+00:27:18.840 --> 00:27:21.090
+<v Mark Rosewater>So Plains Planeshift was the middle set right?</v>
+
+00:27:23.430 --> 00:27:25.150
+<v Mark Rosewater>Do you have any any plane shift stories?</v>
+
+00:27:26.140 --> 00:27:28.700
+<v Mike Elliott>Not that I can remember after 20.</v>
+
+00:27:28.710 --> 00:27:30.290
+<v Mark Rosewater>Years. OK we'll move on</v>
+
+00:27:31.680 --> 00:27:44.370
+<v Mark Rosewater>Next up OK in the next block was on slot. So you did both onslaught and legions cause once again often we do the first and second set would be done by the same person. Even encouraging stories, Legions was the all Creature said.</v>
+
+00:27:45.140 --> 00:27:48.880
+<v Mike Elliott>That was one where we were specifically given a goal of let's do a</v>
+
+00:27:49.780 --> 00:27:51.090
+<v Mike Elliott>creature set like.</v>
+
+00:27:51.260 --> 00:27:52.790
+<v Mark Rosewater>Right lesions was all creatures.</v>
+
+00:27:52.840 --> 00:28:04.830
+<v Mike Elliott>Right. So, so we did a lot of stuff wherever you have creatures with comes into play effects so that we can kind of simulate the the spells without actually having spells. So there's all kinds of</v>
+
+00:28:05.970 --> 00:28:10.040
+<v Mike Elliott>of of things in the set where it's like you play this and you get this happens.</v>
+
+00:28:10.130 --> 00:28:15.620
+<v Mark Rosewater>Right. Or we had static abilities. And I mean, there's a lot of ways to make creatures kind of like other car types.</v>
+
+00:28:17.010 --> 00:28:21.730
+<v Mike Elliott>So I was kind of an interesting like design parameter because it was</v>
+
+00:28:22.370 --> 00:28:28.460
+<v Mike Elliott>the decision going in was making an all creature set. And so we we kind of had to live under those parameters.</v>
+
+00:28:29.130 --> 00:28:37.860
+<v Mark Rosewater>Yeah, it's for a long time legions of the best selling small set. I mean, it's since been passed, but for for many, many years, for like 10 years if the best selling small set. And</v>
+
+00:28:38.730 --> 00:28:52.280
+<v Mark Rosewater>it was one of the interesting behind the scenes once again. It was one of the things that kind of showed us that there was a very big, what we called the Invisibles at the time, but like this casual crowd that really enjoyed, you know, they weren't necessarily tournament players but enjoyed casual play and legions.</v>
+
+00:28:52.600 --> 00:28:53.420
+<v Mike Elliott>Into tribal days.</v>
+
+00:28:53.430 --> 00:29:04.740
+<v Mark Rosewater>Yeah, and so Legions really showed us that that group for the first time. OK, so next is Betrayers of Kamigawa, which was the middle set in the Champions of Command block. What's your memory of that?</v>
+
+00:29:05.950 --> 00:29:09.980
+<v Mike Elliott>So that was a was one where we were kind of trying to do a job</v>
+
+00:29:10.680 --> 00:29:17.030
+<v Mike Elliott>like an Asian theme on the set. So we had things like the ninja mechanic and.</v>
+
+00:29:18.700 --> 00:29:19.900
+<v Mark Rosewater>Ninjitsu wasn't.</v>
+
+00:29:23.190 --> 00:29:32.300
+<v Mike Elliott>But again, it was kind of like a, a small set building on a previous set. So we didn't do like a whole lot of kind of new innovative stuff. It was just kind of</v>
+
+00:29:33.360 --> 00:29:33.580
+<v Mike Elliott>like</v>
+
+00:29:34.230 --> 00:29:38.930
+<v Mike Elliott>we did Bushido and some of these other things in the first set and we kind of expanded them out and like.</v>
+
+00:29:38.970 --> 00:29:44.320
+<v Mark Rosewater>Yeah, I think ninjas were the thing, right? That was the thing that we didn't put ninjas in the first set. The ninja showed up in the second set.</v>
+
+00:29:44.390 --> 00:29:52.120
+<v Mike Elliott>Right. We we saved ninjas for for betrayers so that they that we'd have a hook in the second set and they they went across pretty well.</v>
+
+00:29:52.510 --> 00:30:01.720
+<v Mark Rosewater>OK the last the last magic that you led is Guild Pact, which was the second set in the Revenant Ravnica block which what's your memory of Guild Pact?</v>
+
+00:30:02.190 --> 00:30:04.090
+<v Mike Elliott>So that one there were, there were 10</v>
+
+00:30:04.190 --> 00:30:12.560
+<v Mike Elliott>builds and they were broken up 433. Yeah. And we had the middle 3. So we had to, we basically did a mechanic for each of the three</v>
+
+00:30:13.450 --> 00:30:18.940
+<v Mike Elliott>of guilds and then all the cards in the in the,</v>
+
+00:30:19.800 --> 00:30:32.300
+<v Mike Elliott>each of the guilds was kind of themed around those particular mechanics. And it was almost like we were making 3 theme decks and then building prints and some extra cards in around those those stacks.</v>
+
+00:30:33.210 --> 00:30:34.960
+<v Mike Elliott>So it was kind of interesting way to build a set,</v>
+
+00:30:36.260 --> 00:30:38.190
+<v Mike Elliott>but it was a it was a fun one to work on.</v>
+
+00:30:39.070 --> 00:30:52.600
+<v Mark Rosewater>Yeah, no, it is A Rahman has gone on. I mean, just, I'm, I assume you keep up with magic, but Ravnik has gone on to be one of our most popular, I mean, if not the most popular setting we've done so the audience loves Rajika so.</v>
+
+00:30:52.610 --> 00:30:54.960
+<v Mike Elliott>No, I know you've gone back several times.</v>
+
+00:30:56.480 --> 00:31:01.710
+<v Mike Elliott>What do you, what do you do something for 25 years? You have to, Yeah, keep going back to the well a lot of times.</v>
+
+00:31:02.520 --> 00:31:12.200
+<v Mark Rosewater>OK, that's actually is there any, I mean, I'm I'm almost to my desk here, but is there any, anything else from time of Wizards I didn't hit? Any other memories you want to touch upon before we wrap up?</v>
+
+00:31:13.080 --> 00:31:16.700
+<v Mike Elliott>It was just interesting, like seeing the company kind of did all about from</v>
+
+00:31:17.390 --> 00:31:41.960
+<v Mike Elliott>kind of like a garage band to a, a, like a major trading company. Yeah, it was kind of fun being there during those years. I mean, we had a lot of days where we come in at at at 9:00 and we wouldn't go home until like 1:30 or two in the morning. And we we kind of take a few breaks for like dinner. And it was, it was really fun, like experience.</v>
+
+00:31:43.680 --> 00:31:48.310
+<v Mike Elliott>Uh, I, I still keep in touch with a lot of people from, even though I haven't</v>
+
+00:31:49.050 --> 00:31:51.130
+<v Mike Elliott>have it there at the company for 15 years,</v>
+
+00:31:52.320 --> 00:31:57.470
+<v Mike Elliott>It's, it's still like I saw a very fine memories of, of my time there and,</v>
+
+00:31:58.820 --> 00:32:02.950
+<v Mike Elliott>and it kind of made me who I am today. So like I can't really</v>
+
+00:32:04.690 --> 00:32:06.080
+<v Mike Elliott>can't really have any complaints.</v>
+
+00:32:06.250 --> 00:32:33.940
+<v Mark Rosewater>And one thing I want to stress is just for people who are, I like to think of myself as a magic historian. Mike, you, you contributed so much. There's so much stuff that's just a part of what magic is that you really contributed. And like I said, we, we hit about on some of them stuff like slavers and the stuff that you know, but a lot of early magic, so much of what we built upon was a lot of the work that you did. And like, when you go back and look at these early sets and watch a lot of the evolution, a lot of that was was due to you. So I,</v>
+
+00:32:35.440 --> 00:33:01.070
+<v Mark Rosewater>the reason I wanted to have you on is, you know, you were very, very big part of early magic, you know, early and middle magic. And so I just, I, I'm trying the best I can these interviews to all these different people in and I'm interviewing lots of people from all across the thing. But I believe you still hold it. I mean, you're, I believe you are #2 in most design sets LED, which is impressive 15 years later, that's impressive. Why I'm number one, I, I got to beat by bed, but</v>
+
+00:33:02.660 --> 00:33:06.990
+<v Mark Rosewater>find words. So you are #1 for a while, but I did manage to pass you So.</v>
+
+00:33:09.120 --> 00:33:29.510
+<v Mark Rosewater>But like I said, it's I, one reason I want to bring you on is you, you were super influential and I, I if you play magic and there's things you enjoy magic that Mike has his fingerprints on a lot of that. So I, I hopefully I just, a lot of the audience might not know you just because you, you know, 15 years ago for a lot of them with a long time ago, some of them that's along, but for a lot of players. So anyway, I'm glad to have you on.</v>
+
+00:33:30.040 --> 00:33:36.100
+<v Mike Elliott>Oh, thanks. Yeah, I think probably. I mean the ones that seem to be most popular like Slivers and Madness</v>
+
+00:33:37.460 --> 00:33:38.730
+<v Mike Elliott>are probably like the two that</v>
+
+00:33:39.740 --> 00:33:45.940
+<v Mike Elliott>we're most. Madness wasn't even my set. That was just like a kind of a magic they can't get through into</v>
+
+00:33:46.720 --> 00:33:47.450
+<v Mike Elliott>to torment.</v>
+
+00:33:47.570 --> 00:34:01.060
+<v Mark Rosewater>And by the way, I was, I was unaware of this till this meeting. I, I always thought of cycling more as being a richer thing. But it that you had your hand in cycling and that, that we've used that mechanic for the, I mean, as far as not an Evergreen mechanic, we brought that back, you know, five times so far or whatever. So,</v>
+
+00:34:01.800 --> 00:34:02.260
+<v Mark Rosewater>um.</v>
+
+00:34:02.960 --> 00:34:04.600
+<v Mike Elliott>Yeah, that was a</v>
+
+00:34:05.470 --> 00:34:06.720
+<v Mike Elliott>but the</v>
+
+00:34:07.680 --> 00:34:09.240
+<v Mike Elliott>as I said, it's kind of like</v>
+
+00:34:09.970 --> 00:34:10.350
+<v Mike Elliott>like</v>
+
+00:34:11.340 --> 00:34:23.250
+<v Mike Elliott>crafted my life. I mean, I'm sure, I'm sure it's crafted your life much better. But like I would I wouldn't be the designer I am today if it hadn't been for working with Richard Garfield. Bill Rose in you.</v>
+
+00:34:23.900 --> 00:34:26.660
+<v Mike Elliott>I mean, I learned from you. I kind of learned</v>
+
+00:34:27.390 --> 00:34:36.750
+<v Mike Elliott>like how to just throw out a bunch of ideas and see like even if some of them seem like really crazy, it's like one of these crazy ones might actually be something that</v>
+
+00:34:37.390 --> 00:34:38.060
+<v Mike Elliott>that, uh,</v>
+
+00:34:39.500 --> 00:34:41.810
+<v Mike Elliott>that is something that you could make a game out of.</v>
+
+00:34:43.270 --> 00:34:45.980
+<v Mark Rosewater>And also sometimes less crazy version works.</v>
+
+00:34:46.490 --> 00:34:53.020
+<v Mike Elliott>Let me last tell I want to tell one of my favorite kind of design stories that goes back all the way to Mirage.</v>
+
+00:34:53.090 --> 00:34:53.640
+<v Mark Rosewater>OK.</v>
+
+00:34:54.750 --> 00:34:59.760
+<v Mike Elliott>So during marriage, they had this idea that like we should put in kind of like a marquee card.</v>
+
+00:35:01.570 --> 00:35:24.900
+<v Mike Elliott>And you and I like immediately glommed on this. We're like, well, what can we come up with some marquee card? So you and I had probably like several like hour long kind of jam sessions where we went back and forth. I'm like, well, what can we do for this And this and one of them we were kind of sitting over by Carnes desk. We were throwing ideas back and forth and we had this idea. Well, what about if you had something where you kind of messed with your appointment a lot</v>
+
+00:35:25.920 --> 00:35:27.120
+<v Mike Elliott>and you pitch like this,</v>
+
+00:35:27.870 --> 00:35:33.800
+<v Mike Elliott>this idea of like, well, what if you just took over your opponent? Like you just took over their hand and took took over,</v>
+
+00:35:35.400 --> 00:35:48.480
+<v Mike Elliott>took over like what what they were doing and and like you just played their hand for them. How cool would that be? I'm like, well, I don't think you could do something like that. But if you like maybe like stole one of their cards and you could play like one of their cards</v>
+
+00:35:49.290 --> 00:35:51.900
+<v Mike Elliott>and you're like, well, that's not nearly as exciting.</v>
+
+00:35:54.750 --> 00:36:07.620
+<v Mike Elliott>Oh my God. We might be able to like like do that one with the rules. So The funny thing was that 1 ended up kind of morphing into Grinning Totem, but the other card I think you ended up doing like 15 years later.</v>
+
+00:36:07.690 --> 00:36:09.690
+<v Mark Rosewater>Yeah, Mindslaver in Mirrodin.</v>
+
+00:36:10.290 --> 00:36:16.470
+<v Mike Elliott>But I don't know if a lot of people realize that like Mindslaver was actually designed way back in Terry Mirage.</v>
+
+00:36:17.150 --> 00:36:24.780
+<v Mark Rosewater>Yeah, yeah. It's the history of trying things. I mean, told you can't do that. And then I wait and like 1015 years later. How</v>
+
+00:36:24.860 --> 00:36:26.360
+<v Mark Rosewater>Discarded glass sure sounds good.</v>
+
+00:36:27.440 --> 00:36:32.350
+<v Mike Elliott>But that, but that was kind of one of the funny things is because it was just like going back and forth, like,</v>
+
+00:36:33.670 --> 00:36:41.300
+<v Mike Elliott>uh, just like some of the ideas we're starting out, we're just like so crazy. And then yet later on, some of these actually ended up getting published.</v>
+
+00:36:41.470 --> 00:36:45.900
+<v Mark Rosewater>Yeah, yeah. So anyway, Mike, it was great talking with you, but I can.</v>
+
+00:36:45.910 --> 00:36:47.020
+<v Mike Elliott>See with you again to.</v>
+
+00:36:47.030 --> 00:36:56.620
+<v Mark Rosewater>Mark, I can see I'm at my desk so we all know what that means. And this is the end of my drive to work. So instead of talking Magic, it's time for me to be making Magic. But I want to thank you for being here like this was great.</v>
+
+00:36:56.780 --> 00:36:58.300
+<v Mike Elliott>You're welcome, Thanks for having me on.</v>
+
+00:36:58.660 --> 00:37:04.220
+<v Mark Rosewater>And guys, so Mike, thank you much for being here and all the rest of you. I will see you next time.</v>
+
+00:37:04.300 --> 00:37:05.000
+<v Mark Rosewater>Bye bye.</v>

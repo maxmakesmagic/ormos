@@ -287,13 +287,11 @@ Until then, try not to change Norses in midstream.
 
 ##### #799: Planar Chaos Colorshifted Cards, Part 2
 
-##### #799: Planar Chaos Colorshifted Cards, Part 2
-
 32:15
 
 This is the second of a two-part series talking about the 45 colorshifted cards in *Planar Chaos*. I talk about which cards they were colorshifted from and why they were in the set. I also talk about which ones were us testing changes for the future.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork799_planarchaoscolorshiftedcardspart2_Uj82uSso.mp3)
+[Listen and read the transcript](/podcasts/a738444497c54f443d61e4fafd083b454abd08a8dca0fb050d998433b574cf5c) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork799_planarchaoscolorshiftedcardspart2_Uj82uSso.mp3)
 
   
 
@@ -301,14 +299,12 @@ This is the second of a two-part series talking about the 45 colorshifted cards 
 
 ##### #800: Charlie Catino
 
-##### #800: Charlie Catino
-
 31:26
 
 In this podcast, I interview Charlie Catino, one of the original *Alpha* playtesters and longtime Wizards of the Coast employee.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork800_charliecatino_Juwn837D.mp3)
+[Listen and read the transcript](/podcasts/e7c4857d65e9cb6e98b27b6c05df74a88803d09188bbc71d6d0d1357ad4fd9cf) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork800_charliecatino_Juwn837D.mp3)
 
-*   [**Episode 798**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3) *Planar Chaos* Colorshifted Cards, Part 1
-*   [**Episode 797**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork797_randybuehler_L48Dsd0D.mp3) Randy Buehler
+*   [**Episode 798**](/podcasts/73118c9c31e44026aefa013962e0581929bdda27b6aaf90815edb428e46dc313) *Planar Chaos* Colorshifted Cards, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork798_planarchaoscolorshiftedcardspart1_j37suAsd.mp3)
+*   [**Episode 797**](/podcasts/c61f064976169d7f4e19f144156008d2bfa3f161276a4bf40c4adcada1b2845e) Randy Buehler · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork797_randybuehler_L48Dsd0D.mp3)
 *   [**Episode 796**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork796_greenblue_s202Isp0.mp3) Green-Blue Philosophy

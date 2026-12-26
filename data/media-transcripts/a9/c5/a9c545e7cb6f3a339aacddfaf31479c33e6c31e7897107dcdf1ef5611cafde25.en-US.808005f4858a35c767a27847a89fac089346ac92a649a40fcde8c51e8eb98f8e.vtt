@@ -1,0 +1,460 @@
+WEBVTT
+
+00:00:00.940 --> 00:00:15.850
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. OK, So I've been doing a lot of interviews. This was the interview you guys really enjoyed. So I brought him back. So Richard Garfield, thanks for joining us.</v>
+
+00:00:16.220 --> 00:00:17.590
+<v Richard Garfield>Hi, Mark. It's great to be back.</v>
+
+00:00:17.600 --> 00:00:27.170
+<v Mark Rosewater>OK, so last time you were on my show, we talked about Alpha and the creation of Alpha, but you've done other Magic sets, so we're going to keep going.</v>
+
+00:00:28.540 --> 00:00:31.640
+<v Mark Rosewater>So I thought today we would talk Arabian Nights.</v>
+
+00:00:32.320 --> 00:00:32.770
+<v Mark Rosewater>So.</v>
+
+00:00:32.780 --> 00:00:33.440
+<v Richard Garfield>OK.</v>
+
+00:00:33.640 --> 00:00:43.930
+<v Mark Rosewater>So here's the first question I have for you. Can you set the scene of how in the world did Arabian Nights even happen? Like why what? How did it get made? Well, what? What's the origin story to eat even happening?</v>
+
+00:00:44.220 --> 00:01:00.640
+<v Richard Garfield>Well, that's, that's a, that's a really good question because, because it isn't straightforward and I have to really think about it to get my head in my self back then. But when Arabian Knights was first conceived of,</v>
+
+00:01:01.300 --> 00:01:21.200
+<v Richard Garfield>I thought that magic was going to be a, a collection of disjoint sets. So that Magic: The Gathering would come out and then when we finished printing it, we would go on to magic Ice Age and it wouldn't be mixed with Magic: The Gathering. It would have been tested separately and so forth and so on. And</v>
+
+00:01:23.070 --> 00:01:52.460
+<v Richard Garfield>but the demand of it was such that Peter came to me and said we really, really want an expansion that you can shuffle into the base set. And it took some convincing, but I agreed to do it provided that players didn't feel obligated to purchase the expansion or obligated to play against it. Because I was afraid that it would feel like it was strong arming people into this arms race, which</v>
+
+00:01:52.890 --> 00:02:04.480
+<v Richard Garfield>sort of inherently a part of the game. But, but I think we as designers and publishers should sort of minimize because it makes it as accessible as possible for people.</v>
+
+00:02:06.550 --> 00:02:13.860
+<v Richard Garfield>So that I, I think that sets the stage for where where my head was at when we began talking about Arabian Nights and the first expansion.</v>
+
+00:02:14.190 --> 00:02:35.580
+<v Mark Rosewater>So quick question, I know that magic sold out very quickly that that we you know, they alpha they made enough they thought was like 6 months and it sold out in a week. And then they made beta and they thought that was gonna be 6 months and they sold out in a week. You know, was Arabian Nights like when they came to you, did you already have an idea or you had not even thought about it because you didn't think was going to happen that fast?</v>
+
+00:02:35.740 --> 00:02:38.920
+<v Richard Garfield>It was completely cold. I, I, I, I was</v>
+
+00:02:39.610 --> 00:03:09.610
+<v Richard Garfield>in the mindset that the next thing we would publish would be Ice Age, which was essentially designed at that time. It changed a lot before it was put out, but in my mind back then it was close to public publishable. So, so, so, yeah, it was cold. I had no idea. So which is one of the reasons why with Arabian Nights, it's so disjoint from the flavor of Magic of I wanted to experiment with a completely different flavor and had been reading some</v>
+
+00:03:09.680 --> 00:03:15.870
+<v Richard Garfield>Arabian Nights at the time, and so it seemed like a natural place to try to get flavor from.</v>
+
+00:03:16.760 --> 00:03:23.310
+<v Mark Rosewater>So the question I have to ask is why? Why not put Ice Age out? Why? Why? Why do Arabian Nights? Why not just put Ice Age out?</v>
+
+00:03:24.310 --> 00:03:25.430
+<v Richard Garfield>Well, at the time,</v>
+
+00:03:26.470 --> 00:03:50.610
+<v Richard Garfield>Ice Age was doing a very different thing. Ice Age was similar to Magic: The Gathering, but with twists. So so even though I I saw the game as being a series of disjoint sets being expanded in that way, I saw all the sets as being similar to one another. So, so for example, there might have been a lot of a common cards at the same and and so</v>
+
+00:03:51.310 --> 00:04:04.900
+<v Richard Garfield>if Peter decided to publish that instead, it wasn't gonna do the same thing. It wasn't a bunch of new cards that people were gonna be excited about shuffling into their deck would have would be a bunch of old cards with new arts and a few new cards.</v>
+
+00:04:06.160 --> 00:04:14.690
+<v Richard Garfield>And that's not what he wanted. He wanted, you know, bang a slug of all new cards to to, you know, get get players excited.</v>
+
+00:04:15.450 --> 00:04:19.650
+<v Mark Rosewater>OK, so Peter came to you. How much time did you have to make this thing that Peter wanted?</v>
+
+00:04:20.520 --> 00:04:21.580
+<v Richard Garfield>That's all a little hard</v>
+
+00:04:22.310 --> 00:04:31.900
+<v Richard Garfield>for me to remember, but I'm guessing that he gave me a few months and it probably took me all that time.</v>
+
+00:04:33.140 --> 00:04:35.870
+<v Richard Garfield>I was at the time teaching at Whitman College</v>
+
+00:04:37.140 --> 00:04:39.040
+<v Richard Garfield>and, UH,</v>
+
+00:04:39.740 --> 00:04:44.450
+<v Richard Garfield>I, the first thing I did was I actually took my reading of</v>
+
+00:04:45.520 --> 00:05:02.820
+<v Richard Garfield>Arabian Nights quite seriously. I read a couple more versions of it took a lot of notes because I wanted to really get the flavor reflected as accurately as possible within the the the genre of trading card game, which was kind of a new one to work with.</v>
+
+00:05:04.890 --> 00:05:17.360
+<v Mark Rosewater>OK, so Arabian Nights was your choice. You you wanted to Arabian Nights. So how did you go like in those two months or three months? How did you where just like how do you decide to make the set? What were the key decisions that first started forming what the set was?</v>
+
+00:05:17.690 --> 00:05:35.660
+<v Richard Garfield>Well, unlike the previous said, I didn't have easy access to play testers face to face. Since I was teaching now my play testers were in another area. So basically I was designing a cold without testing and sending it to Wizards to test themselves and</v>
+
+00:05:35.730 --> 00:06:06.120
+<v Richard Garfield>I didn't really know what their capabilities were. But. But in those couple months I did that research and then I laid out a whole lot of cards, decided that your Commons should be sort of generic characters that appeared in Arabian Nights. So you might get ASPs, for instance, and there's not a particular story which involves ASPs. They're sort of a generic character of jackals, things like that. Whereas the</v>
+
+00:06:06.290 --> 00:06:19.570
+<v Richard Garfield>uncommon slash rares, we're gonna be more characters and specific stories like Sinbad and the the weird island, island fish to Conus and things like that.</v>
+
+00:06:21.060 --> 00:06:34.930
+<v Richard Garfield>And and then I began to brainstorm appropriate levels, you know, appropriate new powers for these. And one of the things that made it really much easier than I probably would have expected going into it was</v>
+
+00:06:37.980 --> 00:06:38.640
+<v Richard Garfield>are</v>
+
+00:06:39.820 --> 00:07:09.550
+<v Richard Garfield>ability to make creative cards and, and fun cards was really getting a lot better. As we understood the game more towards the end of of of the play test for Magic: The Gathering, the cards were becoming much, much more interesting and flavorful. And so this was just basically a continuation of that process. There was a a lot of exciting things floating around, a lot of exciting concepts</v>
+
+00:07:09.720 --> 00:07:38.660
+<v Richard Garfield>that I wanted to test. Even even if I wasn't sure about having this expansion be just mixable with the old set. I was very worried about that because it wasn't going to have the same level of play test because of the circumstances in which I was in and because of the the time frame. You know, Magic: The Gathering had been play tested for years. This. Even if I had my play testers hand it would only be play testable for a couple months.</v>
+
+00:07:39.170 --> 00:07:39.630
+<v Mark Rosewater>So you,</v>
+
+00:07:39.730 --> 00:07:41.570
+<v Mark Rosewater>I made one decision, I'm curious now of</v>
+
+00:07:42.450 --> 00:07:57.610
+<v Mark Rosewater>you did Arabian Nights, but you didn't just do the book like you sort of some of the stuff you like there was inspired by the book, but you definitely made some stuff up that was sort of your flavor on stuff from the book. Why was it was just 100% exactly Arabian Nights?</v>
+
+00:07:58.440 --> 00:07:59.120
+<v Richard Garfield>So</v>
+
+00:08:00.350 --> 00:08:08.240
+<v Richard Garfield>are you thinking there's there's only one, Ohh, there's only one card in particular I can think about that way. Is there anything in your mind in particular?</v>
+
+00:08:08.250 --> 00:08:15.220
+<v Mark Rosewater>Well, do you think that I mean, OK, maybe I I was at least the naming was I thinking of the naming of a lot of stuff, but.</v>
+
+00:08:15.310 --> 00:08:31.120
+<v Richard Garfield>Certainly with the naming, so with the with the characters in the flavor, I pretty much followed straight Arabian Nights. I could be wrong. You show me some cards and I would correct myself. With the exception of the City in a Bottle, which is a very special card. And that was instead of</v>
+
+00:08:31.190 --> 00:08:36.460
+<v Richard Garfield>taken being taken from Arabian Nights was taken from Neil Gaiman's Sandman</v>
+
+00:08:38.490 --> 00:09:08.060
+<v Richard Garfield>issue 50 or something like that. Excellent issue and and very appropriate for its purpose, for the for the flavor though like ASPs, for instance, were from Arabian Nights in this sort of general sense. And same thing with the gins and a freeze. But the names were taken from two places. Most of them were if they weren't taken directly from stories, which is most of the uncommons were</v>
+
+00:09:08.410 --> 00:09:10.870
+<v Richard Garfield>the comments were taken from</v>
+
+00:09:12.560 --> 00:09:41.110
+<v Richard Garfield>anglicised Arabian words that that I was able to get. So Nas naps for some for for instance, might have been I forget jungle right and gas band Ogre, you know was another word in Arabian. The exception to that there was a handful of cards which were made for other people. So like my sister and my brother-in-law were getting married that</v>
+
+00:09:42.840 --> 00:09:51.340
+<v Richard Garfield>that summer. And so there's if Biff Freet. If Biff is my childhood nickname for Elizabeth and</v>
+
+00:09:52.620 --> 00:10:04.230
+<v Richard Garfield>Air Nam is her husband's name. Herman Herman Herman. Sort of an anagram of that. Similarly as another wedding that summer, I was the best man at</v>
+
+00:10:05.490 --> 00:10:15.090
+<v Richard Garfield>Jamies Freestream or Jamie Radcliffe's wedding, and he was marrying Wendy. And so you've got Edwin and and and the BJ.</v>
+
+00:10:16.350 --> 00:10:19.400
+<v Mark Rosewater>OK. Yeah, that's I'm thinking a lot. You have a lot of names like that that were.</v>
+
+00:10:19.410 --> 00:10:28.030
+<v Richard Garfield>Sort of you were so, so so yeah, some of the names were were personal, not not so many, but but most of them were Arabian. But yeah, yeah, I did. I did sneak in a few there.</v>
+
+00:10:29.190 --> 00:10:37.330
+<v Mark Rosewater>OK, so you're two months, you started, you mapped out the, you know, you mapped out all the cool stuff you you found in the source material.</v>
+
+00:10:38.270 --> 00:10:44.410
+<v Mark Rosewater>How, how did you go about making like this is the first time we ever had a small expansion, right? You had never done that. How do you figure out?</v>
+
+00:10:45.530 --> 00:10:48.590
+<v Richard Garfield>I forget how we settled on that size of,</v>
+
+00:10:49.830 --> 00:10:57.860
+<v Richard Garfield>I think. I think maybe I just aimed for half the size. I think we ended up at a third of the size, though. It wasn't really. It was really a very small expansion.</v>
+
+00:10:57.930 --> 00:10:59.580
+<v Mark Rosewater>In 998 cards I think.</v>
+
+00:10:59.630 --> 00:11:03.660
+<v Richard Garfield>Yeah, yeah. So we ended up like about 1/3 of the size of the face.</v>
+
+00:11:04.590 --> 00:11:14.150
+<v Mark Rosewater>Ohh, no, 90 actually less set 78 cards. And then there were some variants that if you want to count those, there's 92 if you count the variance, but it's 78 cards I believe.</v>
+
+00:11:14.810 --> 00:11:19.460
+<v Richard Garfield>Yeah, I remember we had a rare, rare mountain too.</v>
+
+00:11:19.500 --> 00:11:20.060
+<v Mark Rosewater>Yes.</v>
+
+00:11:21.460 --> 00:11:23.540
+<v Mark Rosewater>How did that happen? How did the rear mountain happen?</v>
+
+00:11:23.800 --> 00:11:32.680
+<v Richard Garfield>I, I, I, I really, I do not remember, I know how the rare islands happened in the original. I don't know if we talked about that, but</v>
+
+00:11:34.130 --> 00:11:40.350
+<v Richard Garfield>I mean, it's, it's worth mentioning that until Magic actually</v>
+
+00:11:41.030 --> 00:11:59.480
+<v Richard Garfield>got printed, I was hoping that we could randomize it in a similar way to how I randomized it and play test, which was gigantic garbage bags. You shake them and you pull out 60 cards. And that's very, very different than the randomization that we ended up using because we were using</v>
+
+00:12:01.050 --> 00:12:01.770
+<v Richard Garfield>trading card</v>
+
+00:12:02.650 --> 00:12:32.600
+<v Richard Garfield>of machinery which works in a particular way. So the, the distribution was much flatter. You always got the same number of rare cards. And, and at the time I thought it was important that, that all the lands be equally printed. And so the rare islands were a consequence of the fact that if you sort of add up all the ones we were managed to fit on the common sheet and the uncommon sheet, that that it, it sort of made it so that it all ended up equal. Which of course, with the amount of cards,</v>
+
+00:12:32.670 --> 00:12:39.790
+<v Richard Garfield>the amount of land that was needed was ridiculous. There's just for all there was more than you needed. And so that didn't really matter.</v>
+
+00:12:41.570 --> 00:12:49.920
+<v Richard Garfield>But anyway, I forget how the the, the, the, the, the mountain in particular came about. It might have been the same thing. What did we do other lands in?</v>
+
+00:12:49.990 --> 00:13:05.610
+<v Mark Rosewater>In no. So here's my guess real quick is the back was going to be done with this in a second. The back was going to be different. So you made lands on the sheets so that you could play without having to have a different back. And then when you change that, they had to take the basic lands off the sheets and they missed one.</v>
+
+00:13:06.690 --> 00:13:07.730
+<v Richard Garfield>Yeah, that might be.</v>
+
+00:13:09.180 --> 00:13:10.670
+<v Mark Rosewater>Let's can we talk about the back?</v>
+
+00:13:11.180 --> 00:13:12.290
+<v Richard Garfield>Yeah, yeah, yeah.</v>
+
+00:13:12.300 --> 00:13:15.480
+<v Mark Rosewater>So how, how, how did the back tell me the story of the back?</v>
+
+00:13:16.950 --> 00:13:24.500
+<v Richard Garfield>Yeah, that was one of the one of the biggest key moments in Magic development was the</v>
+
+00:13:25.290 --> 00:13:37.060
+<v Richard Garfield>Arabian Nights card back until possibly, possibly the very last minute, we were gonna use a purple card back, a very handsome purple card back.</v>
+
+00:13:38.140 --> 00:13:52.910
+<v Richard Garfield>And so the reason for that was because I did, again, I did not want to make people feel obligated to play with or against Arabian Nights because I wasn't sure. I couldn't vouch for the quality the same way I could with the original set</v>
+
+00:13:54.110 --> 00:14:20.990
+<v Richard Garfield>and, and, and so making it with a different card back I felt would make it feel like a separate game that was optional to opt into. There's the obvious problem is that if you're playing with two different card backs, then you're going to be able to see what you're playing with. You know what, what what set the next card is coming from. You can look at somebody's hand and see that they've got 3 purple cards in it. They've got 3 Arabian Nights cards in their hand.</v>
+
+00:14:22.510 --> 00:14:29.640
+<v Richard Garfield>To me, that was less important than not feeling like the players were being bullied.</v>
+
+00:14:31.040 --> 00:14:31.300
+<v Richard Garfield>But</v>
+
+00:14:32.170 --> 00:15:01.840
+<v Richard Garfield>the response from the players on the Usenet in those days was very, very negative on that behalf. And, and, and most of the people I talked to within the company also were against it. I, I did have some allies who were in the same mind space that I was. Peter was against it, but he was not so much against it that he wasn't going to let me choose which way to go. But</v>
+
+00:15:02.120 --> 00:15:32.990
+<v Richard Garfield>in any case, at the last, at the last minute, I relented and decided that we should make them the same card back and rely on the little tiny symbol on the card front to allow people to separate them, which was absolutely the right decision. I think my concerns were accurate and they foreshadowed the, the new concerns, which are how do you make this game going interesting in the long run</v>
+
+00:15:33.080 --> 00:16:03.720
+<v Richard Garfield>where you continually dump new cards into the environment, which was the, the probably the biggest issue that we faced after just the, the, the issue of just managing to publish the cards in the next few years. Because because the more cards you make for people to have, there's just you, just each card becomes so subsequently less interesting. The environment becomes more complicated, The new players become more daunted,</v>
+
+00:16:03.790 --> 00:16:22.990
+<v Richard Garfield>the entrenched players become more, more jaded and, and, and less interested in what you've got. So you, you, you end up wanting to have power creep and all these other things which I didn't want to see. And this all stems back to this decision not to do</v>
+
+00:16:23.840 --> 00:16:39.250
+<v Richard Garfield>a different card back in some way or another. But we put off that problem till later and later, of course, we did manage to solve it. It was a huge issue and we did manage to solve it by by getting people to</v>
+
+00:16:43.030 --> 00:16:49.390
+<v Richard Garfield>make a principal play model which involved playing limited sets the previous year of the previous two years, that sort of thing.</v>
+
+00:16:50.840 --> 00:16:55.560
+<v Richard Garfield>But but yeah, it was a, it was a really, really big moment in Magic.</v>
+
+00:16:55.850 --> 00:17:02.410
+<v Mark Rosewater>So I have a question. I just, I'm, I'm trying to, there's stories I've heard of Arabian Nights and you're telling something. I'm trying to understand the order here. So</v>
+
+00:17:03.100 --> 00:17:12.100
+<v Mark Rosewater>I know that when you decided to change the back, that City in a Bottle was made to so you could get rid of the Arabian Nights set, right?</v>
+
+00:17:12.850 --> 00:17:18.200
+<v Mark Rosewater>Yeah. Did City in a Bottle exist Because you must have had art? Did it exist at that time to do something?</v>
+
+00:17:18.210 --> 00:17:42.930
+<v Richard Garfield>Different. No, no, no. It, it, it existed and it was already there. I've probably told the story in a number of different ways, but but I did not make City in the Bottle in reaction to that. I think my fear of Arabian Nights and how it would affect the way players thought about the game and how it would be perceived as far as quality was concerned was such that</v>
+
+00:17:43.010 --> 00:18:12.660
+<v Richard Garfield>wanted to give people tools to get rid of it, even if they weren't going to go with the card back now. And and so that it was already there in that way, but it was serving a similar purpose. I could be wrong and, you know, I might have the timing wrong and maybe, maybe, maybe I did relent earlier than I think. But the way I remember it is all, you know, all that was in place. And then at the very last minute, I flipped the switch. But yeah, that that is a good moment to mention Arabian Nights.</v>
+
+00:18:13.020 --> 00:18:25.280
+<v Richard Garfield>I'm sorry, a city in the bottle. City in the bottle. The effect of it is that when you play it, you remove all Arabian Nights from both your deck and your opponents deck.</v>
+
+00:18:26.840 --> 00:18:30.290
+<v Richard Garfield>And so the reasoning behind that was that</v>
+
+00:18:32.210 --> 00:18:58.640
+<v Richard Garfield>players, if they really hated Arabian Nights and felt obliged to play with it or against it, that they could choose to play with that card and undo it. And and and that's why it was there. And it sort of fitting that that's the only card which isn't actually from Arabian Nights mythos. It's from, as I mentioned, Neil Gaiman's Sandman, and the story it comes from is, is</v>
+
+00:18:59.470 --> 00:19:04.680
+<v Richard Garfield>probably my favorite from that series. But it was a about,</v>
+
+00:19:05.860 --> 00:19:07.860
+<v Richard Garfield>yeah, a</v>
+
+00:19:08.680 --> 00:19:15.440
+<v Richard Garfield>Sultan in the age of magic in the Arabian Knights who recognized that</v>
+
+00:19:16.320 --> 00:19:19.350
+<v Richard Garfield>his Kingdom was</v>
+
+00:19:20.170 --> 00:19:50.010
+<v Richard Garfield>his sultanate, I guess was at the height. It could not get any better. There was it was just wonderfully magical and charming and exciting and beautiful. And so he went to the keeper of dreams, which is Sandman, and, and asked him to preserve this and forever in dreams. And Sandman said, you know, there is a cost to this. And he acknowledged the cost. And at the end of the end of the story, which still sends chills up my back, he's</v>
+
+00:19:50.080 --> 00:20:19.280
+<v Richard Garfield>walking away in the distance and he's got the city in it, which is the Baghdad of magic. And it's panning out to sort of a modern Baghdad, which is war-torn and and kids running in the street barefoot with sort of a smoldering stuff and sort of like a A anyway. So that fits, as you can see just in in my mind perfectly for what it was intended to do, get rid of the Arabian Nights from my play experience.</v>
+
+00:20:20.090 --> 00:20:40.960
+<v Mark Rosewater>OK, so you have your two months, you, you, you build the set. Is there any other than we talked about the back, is there any other like things you had to face for the first time? Because like one of the things that's important for the audience to understand is you were just doing things that have never been done in a like you made the first trading card game. So no one had ever made a expansion to a trading card game and what that meant?</v>
+
+00:20:42.800 --> 00:20:44.370
+<v Richard Garfield>Yeah, I think this was the first</v>
+
+00:20:45.180 --> 00:20:45.900
+<v Richard Garfield>time</v>
+
+00:20:47.080 --> 00:21:13.730
+<v Richard Garfield>I'm, I'm not, I'm not sure this is accurate, but it's close to accurate. It was the first time that I actually tried to reflect specific stories and characters in cards. I'm thinking back to the first set of Magic: The Gathering and there were some, there were some flavor there and there were sort of some general mythos. But, but I, I don't think I actually tried to have a particular story</v>
+
+00:21:15.200 --> 00:21:30.510
+<v Richard Garfield>reflected or a particular character. It was all much more my own creation. It was one of the reasons why I went with fantasy in the 1st place is you could, you know, come up with some wacky thing like you take damage for cards in your hand and say, well, that's the first. What was that? The Curse of the Rack</v>
+
+00:21:33.000 --> 00:21:35.350
+<v Richard Garfield>OK, first of all, I forget what they all are.</v>
+
+00:21:35.740 --> 00:21:41.660
+<v Mark Rosewater>The other neat thing about Arabian Knights is it also you see yourself playing like playing with in new space,</v>
+
+00:21:42.300 --> 00:21:54.990
+<v Mark Rosewater>like like for example, lands in alpha only tapped for mana. That's all that lambs did. But we get Rabie Knights and all of a sudden there's lands, some of them deeming tap for mana, but they did other things than than than many production.</v>
+
+00:21:55.690 --> 00:22:25.040
+<v Richard Garfield>Yeah, yeah, yeah, that's true. We we, I, I did begin to stretch that boundary a lot in Arabian Nights. And I think that was, I mean, I was clearly thinking of special lands back in the old day. But as you say, they were all mana. There's like the the the dual lands. And I don't know whether I had just put that offer really began to think about it for the first time till Arabian Nights. But but yeah, we had the I, I forget</v>
+
+00:22:26.600 --> 00:22:34.010
+<v Richard Garfield>them. There was the desert, which does damage, and then there was a the ivory tower was out of land.</v>
+
+00:22:34.400 --> 00:22:38.800
+<v Mark Rosewater>Ivory Tower was not an in Arabian Nights, that's in Library of Alexandria. Maybe switching?</v>
+
+00:22:38.810 --> 00:22:40.910
+<v Richard Garfield>Go yeah, that's one of the great library of Alexandria.</v>
+
+00:22:40.980 --> 00:22:45.810
+<v Mark Rosewater>Yeah, yeah. There was like, I wanna walk, walk. There were a bunch of lands so.</v>
+
+00:22:45.860 --> 00:22:47.160
+<v Richard Garfield>Yeah, Ohh.</v>
+
+00:22:48.280 --> 00:23:14.270
+<v Richard Garfield>But to illustrate the exercise of actually translating particular characters or stories into cards, there's a couple good examples that are on the tip of that I've just been thinking about recently. One is the one that I always go back to the Shahrazad. That's my I've cited that a number of times, being my favorite Magic card.</v>
+
+00:23:15.480 --> 00:23:17.090
+<v Richard Garfield>And Shahrazad</v>
+
+00:23:18.520 --> 00:23:46.070
+<v Richard Garfield>was the character from Arabian Nights is telling all the stories. She she is telling the stories. And one of the most fascinating things about her is that she's telling stories within stories. And the whole idea she has to keep on telling stories in order to keep from being executed because she was with a charming Sultan who liked to like to do that. And,</v>
+
+00:23:47.380 --> 00:24:17.230
+<v Richard Garfield>and and so she always wanted to leave a cliffhanger. And one way to do that was to delay stories and tell stories with their stories. And it's a fascinating thing because you get all these sort of meta structures of her stories are are very interesting. And so to reflect that, I decided to have it make you play games within games. And so when you play Shahrazad, instead of telling the story within a story, you you, you begin a sub game of magic. And,</v>
+
+00:24:17.650 --> 00:24:20.380
+<v Richard Garfield>and to me, that reflected</v>
+
+00:24:22.570 --> 00:24:28.780
+<v Richard Garfield>as simply as I could imagine, the wonderful meta qualities of Shahrazad.</v>
+
+00:24:29.190 --> 00:24:52.750
+<v Mark Rosewater>I'm gonna read this is the actual tax number shares. I just for the audience might not know it. It costs 2 white men. It's a sorcery. This is the Arabian Night text. Players must leave game in progress as it is and use the cards left in their libraries as decks with which to play a subgame of Magic. When subgame is over, players shuffle these cards, return to their libraries, and resume game in progress, with any loser of subgame having his or her remaining</v>
+
+00:24:52.820 --> 00:25:01.040
+<v Mark Rosewater>eight points rounding down. Effects that prevent damage may not be used to counter this loss of life. The subgame has no ante. Using less than 40 cards may be necessary.</v>
+
+00:25:02.630 --> 00:25:32.800
+<v Richard Garfield>Yep, Yep, Yep. That sounds about right. And as a minor aside, it was a some delight to me that that there was a, a killer deck made with Shahrazad, which I don't think anybody's ever actually used. But as an exercise for the audience, you can think about it involves A at the time, there was no limit to how many cards of a particular type he could play. So you could play with all planes</v>
+
+00:25:32.890 --> 00:25:55.540
+<v Richard Garfield>and Shahrazad and you could throw in as many marks of pearls as you want and, and you can see how this would be a killer deck. A that would take a long, long time to resolve. You just need to make sure you have at least one or two more cards than your opponent</v>
+
+00:25:57.390 --> 00:26:15.020
+<v Richard Garfield>and the the second though, so the other. The other story card which is easy for me to recall was A Touch of Honey because I ran across the playtest card the other day, a drop of.</v>
+
+00:26:16.720 --> 00:26:18.110
+<v Mark Rosewater>Can I? Can I read it first?</v>
+
+00:26:18.200 --> 00:26:18.970
+<v Richard Garfield>Absolutely.</v>
+
+00:26:19.080 --> 00:26:34.920
+<v Mark Rosewater>OK, so a drop of honey Once again, this is the original Arabian Nights text. Casts 1 Green Man. It's an enchantment. During your upkeep, the creature in play with the lowest power is destroyed and cannot be regenerated. If there is a tie, you choose which to destroy. Drop of honey must be discarded if there are no creatures in play.</v>
+
+00:26:35.990 --> 00:26:39.470
+<v Richard Garfield>Yeah. So to somebody who doesn't,</v>
+
+00:26:40.560 --> 00:26:51.580
+<v Richard Garfield>no, the original story, that's just a sort of a, a weird flavor for a, an effect which is reasonably straightforward.</v>
+
+00:26:53.660 --> 00:27:23.230
+<v Richard Garfield>But, uh, but the touch of honey, the drop of honey is, is a short story that Shahrazad told in some of the versions of Arabian Nights in which there's a drop of honey on, on the ground and some ants find it and then some other ants decide they want to fight for it. And then, I don't know, bird decides they want to fight for the ants. And then, and then this thing escalates until it leads to a war between kingdoms of, or sultanates of,</v>
+
+00:27:23.660 --> 00:27:40.350
+<v Richard Garfield>of, of humankind. And, and, and so it all came from this touch of honey, drop of honey. So it's a, it's a pretty short story, pretty straightforward. And it's reflected in this card and that this touch of money goes out and the weakest creatures get destroyed progressively until there's nothing, there's nobody left.</v>
+
+00:27:40.730 --> 00:27:52.060
+<v Mark Rosewater>So my guess is, So what you did is you went through Arabian Nights and then you just took notes on things you thought that might inspire cards and then just did a lot of top down design. Is that how how most does that guy made?</v>
+
+00:27:52.630 --> 00:27:53.220
+<v Richard Garfield>The</v>
+
+00:27:53.910 --> 00:27:55.340
+<v Richard Garfield>Yeah, there were two,</v>
+
+00:27:56.510 --> 00:28:03.750
+<v Richard Garfield>I guess there were two halves to that. There was the top down, which were from specific cards and stories like how do you do Sinbad and Aladdin and</v>
+
+00:28:05.140 --> 00:28:23.330
+<v Richard Garfield>and and so forth. And then there was the ones where it was more more what I was used to, which are are things like how do you do a Jackal? Because there's no specific Jackal, so you just want to give them a little flavor. I forget what he had. Maybe he had Desert Walk. No, no, that was something else.</v>
+
+00:28:23.340 --> 00:28:24.490
+<v Mark Rosewater>Which we're talking about.</v>
+
+00:28:25.240 --> 00:28:26.570
+<v Richard Garfield>Her Jackal, I think.</v>
+
+00:28:26.640 --> 00:28:34.570
+<v Mark Rosewater>Oh yeah, her Jackal. Here I can read you her Jackal. Her Jackal is cost 1 red mana. It's a 11. It's a Jackal tapped to prevent</v>
+
+00:28:35.070 --> 00:28:37.320
+<v Mark Rosewater>creature from regenerating for the remainder of the turn.</v>
+
+00:28:37.570 --> 00:28:49.140
+<v Richard Garfield>Alright. So yeah, that that was more more along the lines of a sort of a more generic creature, not anything in particular in mind when that when that was made.</v>
+
+00:28:49.960 --> 00:29:00.080
+<v Mark Rosewater>Do you, do you were any of the cards like here's a cool new space to play in mechanically and I'll figure out a flavor to match it? Or was it mostly just top down like here's a cool rainy night thing? Let me figure how to design that.</v>
+
+00:29:00.790 --> 00:29:01.630
+<v Richard Garfield>I'd say the</v>
+
+00:29:02.570 --> 00:29:15.140
+<v Richard Garfield>almost entirely top down there was there was so much interesting room that was opening up in design that it was really easy to do the top do do the design in exciting areas with that</v>
+
+00:29:15.900 --> 00:29:16.830
+<v Richard Garfield>restriction.</v>
+
+00:29:18.340 --> 00:29:39.210
+<v Richard Garfield>There's there might be some exceptions where I might have been looking for an excuse to do lands like the Library of Alexandria, although that could have easily been topped down as well where I had this Library of Alexandria and thought of that as being the effect I wanted as opposed to the other way around.</v>
+
+00:29:40.860 --> 00:30:00.590
+<v Mark Rosewater>So Richard, I'm almost at my desk here. So what I'd like to do is I there's a lot left on the table here. So we're gonna wrap up this interview, but we will do another one, guys. So we'll come back the next episode and we'll talk more about Arabian Nights because there's lots more to talk about. So anyway, Richard, I just want to thank you for being here.</v>
+
+00:30:01.750 --> 00:30:02.290
+<v Richard Garfield>It's a pleasure.</v>
+
+00:30:02.380 --> 00:30:03.230
+<v Mark Rosewater>And as.</v>
+
+00:30:03.240 --> 00:30:03.850
+<v Richard Garfield>Other stuff.</v>
+
+00:30:03.900 --> 00:30:19.790
+<v Mark Rosewater>As I see my desk, that means it's the end of my drive to work. And so instead of talking Magic, it's time for me to be making Magic. So Richard, thank you so much for being here. And like I said, next episode will have Richard back. So thanks for joining me guys, and I'll see you next time. Bye bye.</v>

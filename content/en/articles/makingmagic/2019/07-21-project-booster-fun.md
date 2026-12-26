@@ -400,11 +400,9 @@ Until then, may you share my excitement of things to come.
 
 ##### #655: War of the Spark Cards, Part 5
 
-##### #655: War of the Spark Cards, Part 5
-
 This is part five of a five-part series on card-by-card design stories from *War of the Spark*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork655_warofthesparkcardspart5_HuwW73Tt.mp3)
+[Listen and read the transcript](/podcasts/b57e71ecb1929430b5aea62c8a98b8244102f3ea490c248128e93d60f3e67595) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork655_warofthesparkcardspart5_HuwW73Tt.mp3)
 
   
 
@@ -412,14 +410,12 @@ This is part five of a five-part series on card-by-card design stories from *War
 
 ##### #656: Modern Horizons
 
-##### #656: Modern Horizons
-
 38:26
 
 This podcast is all about the design of *Modern Horizons*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork656_modernhorizons_fjY49Ii4.mp3)
+[Listen and read the transcript](/podcasts/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork656_modernhorizons_fjY49Ii4.mp3)
 
-*   [**Episode 654**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork654_warofthesparkcardspart4_fjE30Iop.mp3) *War of the Spark* Cards, Part 4
-*   [**Episode 653**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork653_otherlessonsideasandexecution_aSm78Yrt.mp3) Other Lessons – Ideas & Execution
-*   [**Episode 652**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork652_warofthesparkcardspart3_fajU73Ye.mp3) *War of the Spark* Cards, Part 3
+*   [**Episode 654**](/podcasts/4575351f7f317c6a38d40afd061593fda00d990fb1f8753bcc3affa2d2328073) *War of the Spark* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork654_warofthesparkcardspart4_fjE30Iop.mp3)
+*   [**Episode 653**](/podcasts/c38167c1330869bf4a97dab3285342451edeab8888fbf168051a8737791806a7) Other Lessons – Ideas & Execution · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork653_otherlessonsideasandexecution_aSm78Yrt.mp3)
+*   [**Episode 652**](/podcasts/89a3670a6f02fe0fb6e6205e7c400f4d794f62787095d16be68479b7dbabe4d5) *War of the Spark* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork652_warofthesparkcardspart3_fajU73Ye.mp3)

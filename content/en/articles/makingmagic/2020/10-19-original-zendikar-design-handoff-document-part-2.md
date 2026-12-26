@@ -313,13 +313,11 @@ Until then, may you find your own Zendikar.
 
 ##### #783: Jules Robins
 
-##### #783: Jules Robins
-
 33:23
 
 In this podcast, I interview Jules Robins, an R&D designer who's worked on numerous products and is the lead set designer of both *Commander Legends* and *Dungeons & Dragons: Adventures in the Forgotten Realms*. (We only talk a little about his two...
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3) 
+[Listen and read the transcript](/podcasts/83efa09da9da4d63f24fb579eb648dc898522024cadceb48ed1e162ac1017029) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork783_julesrobins_Us23ShdD.mp3)
 
   
 
@@ -327,14 +325,12 @@ In this podcast, I interview Jules Robins, an R&D designer who's worked on numer
 
 ##### #784: It's All Magic
 
-##### #784: It's All Magic
-
 30:57
 
 I talk about an issue that's near and dear to my heart: how to make the *Magic* community even better.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3) 
+[Listen and read the transcript](/podcasts/7464682e8a46b403481d454704fb00a3615da4db14173d2c6e10a0efe0665343) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork784_itsallmagic_M2Sds8iU.mp3)
 
 *   [**Episode 782**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork782_redwhite_s3Us9Ysu.mp3) Red-White
-*   [**Episode 781**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork781_kennagle_Ouw86Ds0.mp3) Ken Nagle
-*   [**Episode 780**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork780_fourcolorfactions_28Ysh8Ds.mp3) Four-Color Factions
+*   [**Episode 781**](/podcasts/a89501c0b9c9e0d46558b54080ed1a281bc7dbb73e6360291af12bd556b10efe) Ken Nagle · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork781_kennagle_Ouw86Ds0.mp3)
+*   [**Episode 780**](/podcasts/9d7613ec1572dba92e480e13a539906f665f61f3967fbf2d36b9d3dd882119de) Four-Color Factions · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork780_fourcolorfactions_28Ysh8Ds.mp3)

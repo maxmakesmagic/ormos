@@ -196,13 +196,11 @@ Until then, may you double your excitement thinking about this set.
 
 ##### #757: Brian Hacker
 
-##### #757: Brian Hacker
-
 35:25
 
 In this podcast, I talk with Brian Hacker about his time on the Pro Tour and how he and other *Magic* pros ended up on MTV.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork757_brianhacker_s92Djsu9.mp3)
+[Listen and read the transcript](/podcasts/d44535275993931616a80615ba44c14c9b852d0fd62cc76029bff8e0be3ab824) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork757_brianhacker_s92Djsu9.mp3)
 
   
 
@@ -210,14 +208,12 @@ In this podcast, I talk with Brian Hacker about his time on the Pro Tour and how
 
 ##### #758: Doug Beyer
 
-##### #758: Doug Beyer
-
 31:20
 
 Doug just celebrated his 20th year at Wizards, so I had him on the podcast to talk all about his work on the Creative team.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork758_dougbeyer_83ndsuUD.mp3)
+[Listen and read the transcript](/podcasts/4df7fd0a0509eb20b4f1f93d4c819b6a5265a25a02b87cd756c8b2d4ead112f0) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork758_dougbeyer_83ndsuUD.mp3)
 
-*   [**Episode 756**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork756_chrispikula_ksdhf374.mp3) Chris Pikula
-*   [**Episode 755**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork755_davehumpherys_jw37dnsD.mp3) Dave Humpherys
-*   [**Episode 754**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3) Cedric Phillips
+*   [**Episode 756**](/podcasts/94f0e76cbb800abf7c4e1f3f16bacad4ac2ee7d36ee89631271700fd113316a8) Chris Pikula · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork756_chrispikula_ksdhf374.mp3)
+*   [**Episode 755**](/podcasts/14e572fecced7a34678bc17ddfb69d8baed54a2c0aa0c2b3c67dcfa9f6bc606a) Dave Humpherys · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork755_davehumpherys_jw37dnsD.mp3)
+*   [**Episode 754**](/podcasts/d52f87fed42dac75ed8587941a62ce350298647a578501b19c7d95d584bb3ed3) Cedric Phillips · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork754_cedricphillips_sjsYg72s.mp3)

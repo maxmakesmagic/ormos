@@ -1,0 +1,889 @@
+WEBVTT
+
+00:00:01.390 --> 00:00:28.880
+<v Mark Rosewater>I'm not pulling out of my driveway. We all know what that means. It's time for another Drive to Work, Coronavirus Edition. So as you guys know, every week I try to do a fun interview. So I'm going back to the past to somebody who's probably been on this podcast more than anybody else other than maybe my daughter Rachel. Matt Cavotta, who has had many, many hats. He's waving, but we he can't you can't see him wave because this is an audio interview. But let's you know he's waiting. OK, So Matt, hello.</v>
+
+00:00:28.990 --> 00:00:29.780
+<v Matt Cavotta>Hello.</v>
+
+00:00:29.950 --> 00:00:32.060
+<v Mark Rosewater>OK, Matt. So we're going to start with the question,</v>
+
+00:00:32.140 --> 00:00:35.050
+<v Mark Rosewater>starting with everybody, which is how did you get into magic?</v>
+
+00:00:36.250 --> 00:00:36.700
+<v Matt Cavotta>Um,</v>
+
+00:00:37.880 --> 00:00:43.000
+<v Matt Cavotta>what? We have to go way back to 1994 and</v>
+
+00:00:44.230 --> 00:01:03.810
+<v Matt Cavotta>some friends of mine and I would frequent a comic book shop. And while we were there, the guy behind the counter saw a few potential rubes that he could rope into playing this game with him that at the time not a lot of people were playing. And he showed us</v>
+
+00:01:04.550 --> 00:01:19.460
+<v Matt Cavotta>some cards and I could say that for the three of us, you know, we've absolutely bit the the lure. But I am particular was immediately captivated by</v>
+
+00:01:20.780 --> 00:01:21.530
+<v Matt Cavotta>the artwork</v>
+
+00:01:22.200 --> 00:01:29.150
+<v Matt Cavotta>and the the variation there. There were so many different things at play on the cards and I was like,</v>
+
+00:01:30.050 --> 00:01:40.310
+<v Matt Cavotta>sign me up. We bought a bunch there. We didn't buy any packs. This is what was weird. We just flipped through his binder and picked out individual cards in piles</v>
+
+00:01:41.040 --> 00:01:43.210
+<v Matt Cavotta>and went back to our house and</v>
+
+00:01:44.700 --> 00:01:52.200
+<v Matt Cavotta>fudged together decks and played, breaking every rule you could imagine. We played wrong for months before we realized that</v>
+
+00:01:53.270 --> 00:01:58.160
+<v Matt Cavotta>there was a real way to do it. But it didn't matter. It didn't matter the</v>
+
+00:01:59.950 --> 00:02:05.460
+<v Matt Cavotta>is it the red pill or the blue pill that you take when you when you accept the reality?</v>
+
+00:02:06.150 --> 00:02:08.010
+<v Mark Rosewater>I forget the greater blue one of.</v>
+
+00:02:08.020 --> 00:02:09.640
+<v Matt Cavotta>Them took the brown pill.</v>
+
+00:02:11.390 --> 00:02:15.040
+<v Matt Cavotta>We were, we were, we were deep in right from the start.</v>
+
+00:02:15.250 --> 00:02:18.860
+<v Mark Rosewater>So what was the first set? When you what were the cards from like? What set was it?</v>
+
+00:02:19.250 --> 00:02:24.390
+<v Matt Cavotta>It was mostly revised that was being flung around at that time,</v>
+
+00:02:26.300 --> 00:02:28.520
+<v Matt Cavotta>so I think that was the contemporary</v>
+
+00:02:29.360 --> 00:02:30.420
+<v Matt Cavotta>OK recent set.</v>
+
+00:02:31.370 --> 00:02:44.270
+<v Mark Rosewater>OK, so the first sort of interaction you had sort of working on magic was as an illustrator, yes. So how did you go from fan playing magic to someone making Magic illustrations?</v>
+
+00:02:45.280 --> 00:02:54.180
+<v Matt Cavotta>Well, at the time that I was getting hooked on playing Magic, I was already working on DND art. I started</v>
+
+00:02:56.520 --> 00:03:03.070
+<v Matt Cavotta>working on projects that will remain unnamed because they look horrible while I was still in college</v>
+
+00:03:05.160 --> 00:03:10.480
+<v Matt Cavotta>for D&amp;D, which was my first gaming passion.</v>
+
+00:03:11.350 --> 00:03:11.870
+<v Matt Cavotta>Um,</v>
+
+00:03:12.530 --> 00:03:21.580
+<v Matt Cavotta>so while I was playing the cards and, and enjoying the art, of course there was a little voice in the back of my head saying, yeah, you could do this, Come on.</v>
+
+00:03:22.350 --> 00:03:22.880
+<v Matt Cavotta>Um,</v>
+
+00:03:24.020 --> 00:03:24.570
+<v Matt Cavotta>and</v>
+
+00:03:25.980 --> 00:03:27.940
+<v Matt Cavotta>going from, you know,</v>
+
+00:03:29.890 --> 00:03:38.290
+<v Matt Cavotta>being inspired to try to work on magic and actually getting a job working on magic, that was probably at least a couple years</v>
+
+00:03:39.950 --> 00:03:45.000
+<v Matt Cavotta>of trying, failing, trying and failing and trying and failing until finally,</v>
+
+00:03:46.710 --> 00:03:57.600
+<v Matt Cavotta>I mean, I must have submitted four or five separate portfolios before Dana Knutson gave me a call. We actually used phones back then to communicate.</v>
+
+00:03:59.060 --> 00:04:01.000
+<v Matt Cavotta>He called me and</v>
+
+00:04:01.920 --> 00:04:05.070
+<v Matt Cavotta>told me he had some work for me and I was</v>
+
+00:04:07.560 --> 00:04:10.810
+<v Matt Cavotta>beyond ecstatic. I I was so stoked</v>
+
+00:04:12.300 --> 00:04:14.680
+<v Matt Cavotta>and I tried harder on on those</v>
+
+00:04:15.670 --> 00:04:19.940
+<v Matt Cavotta>first 3 cards than I had on anything I'd ever worked on before.</v>
+
+00:04:20.010 --> 00:04:21.490
+<v Mark Rosewater>What were they were the first 3 cards?</v>
+
+00:04:22.690 --> 00:04:28.200
+<v Matt Cavotta>Subterranean hanger, muzzle and remotion. Skymarshall</v>
+
+00:04:29.310 --> 00:04:33.280
+<v Matt Cavotta>three. You know, tournament staples, I'm sure.</v>
+
+00:04:33.350 --> 00:04:35.000
+<v Mark Rosewater>And what's that? What's that with us from?</v>
+
+00:04:35.550 --> 00:04:36.490
+<v Matt Cavotta>Mercadian mask.</v>
+
+00:04:38.940 --> 00:04:40.150
+<v Matt Cavotta>Yeah. So</v>
+
+00:04:41.610 --> 00:04:43.720
+<v Matt Cavotta>I I found out years later that</v>
+
+00:04:45.720 --> 00:04:46.350
+<v Matt Cavotta>when</v>
+
+00:04:47.060 --> 00:04:49.440
+<v Matt Cavotta>the art director called me and we had talked</v>
+
+00:04:50.120 --> 00:05:03.690
+<v Matt Cavotta>that I had like instantaneously become one of his favorites because apparently my voice sounds just like his best friend's voice and it made it so he couldn't help but like me. So you never know.</v>
+
+00:05:05.870 --> 00:05:07.440
+<v Mark Rosewater>OK, so how long?</v>
+
+00:05:08.170 --> 00:05:23.630
+<v Mark Rosewater>So OK, that's that's Mercadian mask. So you you were an illustrated for a while bunch of years. OK, so let's jump to the next sort of evolution here is well before we get there. What was it like being a freelance illustrator with that for a second? What was it like?</v>
+
+00:05:24.440 --> 00:05:25.210
+<v Matt Cavotta>I loved it.</v>
+
+00:05:26.590 --> 00:05:28.710
+<v Matt Cavotta>I I really enjoyed how</v>
+
+00:05:29.640 --> 00:05:40.350
+<v Matt Cavotta>the world of magic was bigger than just drawing pictures for artists. Of course, it was super fun to be given</v>
+
+00:05:42.050 --> 00:05:48.260
+<v Matt Cavotta>a really wide open playground for imagination in in making art. That's awesome.</v>
+
+00:05:49.210 --> 00:06:01.220
+<v Matt Cavotta>But then once the art is made, there's forum, there are forums for actually interfacing with the people who love the art. And as someone who has been an an artist and a musician,</v>
+
+00:06:02.150 --> 00:06:30.780
+<v Matt Cavotta>I've always preferred the instant connection to the audience that being a musician does because you do your, you perform you, you work your art, but they're the audience is in it with you at the time. And that's not true of being an illustrator. So at least it was, it was super cool that Magic gives artists an opportunity to go to pre releases or to tournaments or to conventions and meet the people who love their art and</v>
+
+00:06:31.450 --> 00:06:34.380
+<v Matt Cavotta>sort of recharge their batteries that way.</v>
+
+00:06:34.570 --> 00:06:45.460
+<v Mark Rosewater>OK, so Speaking of, you got a chance to sort of travel the world and meet people you and I, I believe met for the first time. Do you remember where we met for the here's my member the first time? Where do we meet for the first time?</v>
+
+00:06:45.590 --> 00:06:50.060
+<v Matt Cavotta>We were in the lobby of the hotel in Sydney, Australia,</v>
+
+00:06:51.440 --> 00:06:55.230
+<v Matt Cavotta>which I love telling the story. It's kind of, it's kind of funny that</v>
+
+00:06:56.620 --> 00:06:58.800
+<v Matt Cavotta>you and I met for the first time</v>
+
+00:06:59.400 --> 00:07:08.530
+<v Matt Cavotta>think like 6000 miles from where we grew up and we just so happened to grow up within like 3 miles of each other. So crazy.</v>
+
+00:07:08.600 --> 00:07:28.530
+<v Mark Rosewater>Yeah, we went. So for the audience, Matt and I know this, but Matt, I went to the same high school, not the same time, or I guess when I was a senior, you were in 8th grade. So it, the 8th graders had just started coming to the high school because they were condensing things. But anyway, we overlap like by one year, but they kept the 8th grader separate. So like I, I didn't know Matt at the time.</v>
+
+00:07:29.690 --> 00:07:33.180
+<v Mark Rosewater>And then right, we met in Australia and said, ohh, we both came from the same city.</v>
+
+00:07:35.260 --> 00:07:37.010
+<v Matt Cavotta>Strange. Strange.</v>
+
+00:07:38.670 --> 00:07:39.410
+<v Matt Cavotta>Yeah, that</v>
+
+00:07:41.370 --> 00:07:42.710
+<v Matt Cavotta>traveling the world</v>
+
+00:07:43.430 --> 00:07:50.640
+<v Matt Cavotta>normally when you get into the business of being an artist, you sort of make a commitment in your soul to</v>
+
+00:07:51.670 --> 00:07:53.800
+<v Matt Cavotta>loneliness and poverty.</v>
+
+00:07:55.150 --> 00:08:03.180
+<v Matt Cavotta>You know, the artists lifestyle and magic really allowed me to, to bust out of that</v>
+
+00:08:03.930 --> 00:08:16.170
+<v Matt Cavotta>old and, and dusty reputation that the life of an artist has, which I, I could not be more thankful for. It's it's, it's been a a real blessing.</v>
+
+00:08:16.960 --> 00:08:25.300
+<v Mark Rosewater>OK, so let's Fast forward. So there's a job opening at Wizards of the Coast for somebody on the creative team.</v>
+
+00:08:26.580 --> 00:08:45.810
+<v Mark Rosewater>And I at the time was actually in charge of, I, I ran the creative team for a little while. When I first became head designer, for some reason, they decided that I had to be both head designer and the creative team, which I never understood, but they told me I needed to do that. So I did for a little while and I was in charge of hiring somebody for the team. And</v>
+
+00:08:48.100 --> 00:08:56.660
+<v Mark Rosewater>what I asked for was I said on an 8 1/2 by 11 piece of paper, be creative and tell me about yourself, I think was what I said right?</v>
+
+00:08:58.280 --> 00:09:02.170
+<v Matt Cavotta>Yeah, the rules where it had to be on the piece of paper,</v>
+
+00:09:02.990 --> 00:09:03.520
+<v Matt Cavotta>um,</v>
+
+00:09:04.610 --> 00:09:06.440
+<v Matt Cavotta>and we couldn't add anything to it</v>
+
+00:09:07.100 --> 00:09:08.970
+<v Matt Cavotta>or expand the piece of paper.</v>
+
+00:09:08.980 --> 00:09:15.700
+<v Mark Rosewater>Where it had been in it by 11 piece of paper. You do whatever you wanted on the paper, but it had to be on the piece of paper. So what did you do?</v>
+
+00:09:17.410 --> 00:09:21.640
+<v Matt Cavotta>Well, before I I get into that OK, I I wanna</v>
+
+00:09:23.130 --> 00:09:26.520
+<v Matt Cavotta>sort of set the scene. OK, The only reason I was looking</v>
+
+00:09:27.500 --> 00:09:28.270
+<v Matt Cavotta>4</v>
+
+00:09:29.170 --> 00:09:36.290
+<v Matt Cavotta>something something other than being a magic artist because like I said, I was I was</v>
+
+00:09:37.720 --> 00:09:41.860
+<v Matt Cavotta>please this punch about that job is that</v>
+
+00:09:43.260 --> 00:09:48.590
+<v Matt Cavotta>my wife and I were expecting our second child and we wanted very much to have</v>
+
+00:09:50.030 --> 00:09:52.480
+<v Matt Cavotta>Kylie stay home with the kids for a few years.</v>
+
+00:09:53.780 --> 00:09:58.670
+<v Matt Cavotta>And that meant that I had to float the family boat by myself, which,</v>
+
+00:10:00.050 --> 00:10:05.800
+<v Matt Cavotta>you know, I said that, you know, artists don't necessarily live a life of poverty. Well,</v>
+
+00:10:07.410 --> 00:10:15.940
+<v Matt Cavotta>I, I couldn't exactly support a family of four with, you know, health insurance and all that just on my,</v>
+
+00:10:17.120 --> 00:10:19.450
+<v Matt Cavotta>my artist earnings at the time. So,</v>
+
+00:10:20.800 --> 00:10:32.250
+<v Matt Cavotta>so I had to look elsewhere. Like what, what kind of actual nine to five job could I find would even like come close to being as cool as a magic artist? Well</v>
+
+00:10:33.060 --> 00:10:59.610
+<v Matt Cavotta>enter Mark Rosewater, posting a job on the creative team for Magic. Like holy I was about to swear. Holy moly there it is. Like I had no interest in leaving my hometown, but wow what a crazy opportunity that was. So even though the job did not have anything to do with art, I was like, I got to take a shot at this because who knows.</v>
+
+00:11:01.680 --> 00:11:02.900
+<v Matt Cavotta>Anyway, the</v>
+
+00:11:04.890 --> 00:11:05.790
+<v Matt Cavotta>the</v>
+
+00:11:06.690 --> 00:11:11.480
+<v Matt Cavotta>solution that I came up with for my 8 1/2 by 11 piece of paper was to</v>
+
+00:11:13.320 --> 00:11:25.970
+<v Matt Cavotta>sort of spoof a I don't even know what they call them. There was like a draft report, people wrote up a a summary of what their draft and tournament experience was like back in the old days.</v>
+
+00:11:27.520 --> 00:11:50.290
+<v Matt Cavotta>And I did that, but I did it using cards that I invented that helped illustrate the story that I was trying to tell in my quote draft report. But really, what that draft did was it tells the story of the artist breaking out of his shell, moving out of his hometown, getting a job far away and becoming a writer.</v>
+
+00:11:52.090 --> 00:11:52.780
+<v Matt Cavotta>It was sort of</v>
+
+00:11:55.070 --> 00:11:57.850
+<v Matt Cavotta>meta levels on levels of</v>
+
+00:11:58.550 --> 00:11:59.790
+<v Matt Cavotta>Magic and</v>
+
+00:12:00.730 --> 00:12:01.410
+<v Matt Cavotta>Matt</v>
+
+00:12:04.020 --> 00:12:07.350
+<v Matt Cavotta>colliding on cards. Anyway, that was what I did.</v>
+
+00:12:07.420 --> 00:12:18.130
+<v Mark Rosewater>OK, so anyway, it, it impressed me. You were one of the people we interviewed. You did very well. We offered you the job. OK, so talk a little bit about being on the creative team. What was that like? Well, hold on.</v>
+
+00:12:18.330 --> 00:12:19.830
+<v Matt Cavotta>Wait, offered me the job.</v>
+
+00:12:19.870 --> 00:12:20.430
+<v Mark Rosewater>Yes.</v>
+
+00:12:21.470 --> 00:12:32.000
+<v Matt Cavotta>You offered me the job. It was early in the day on the day my daughter was born. Yeah. So that was definitely</v>
+
+00:12:33.390 --> 00:12:34.300
+<v Matt Cavotta>one of the more</v>
+
+00:12:36.650 --> 00:12:56.670
+<v Matt Cavotta>like joyous and stressful days of my life because you know, when a child is born, Oh my God, there's so wonderful, but at the same time, holy crap, what? I have this new responsibility. And the, the, the call from you was similar, was like, Oh my God, this could, this is like could be for real. But then on the other hand, Oh my God, this could be for real.</v>
+
+00:12:58.860 --> 00:12:59.730
+<v Matt Cavotta>Yeah, I</v>
+
+00:13:00.870 --> 00:13:06.010
+<v Matt Cavotta>I was already starting to lose my hair at that point, but that they pushed me over the edge.</v>
+
+00:13:06.170 --> 00:13:08.440
+<v Mark Rosewater>Do you know where I was when this all happened by the way?</v>
+
+00:13:09.540 --> 00:13:10.210
+<v Matt Cavotta>I do not.</v>
+
+00:13:10.280 --> 00:13:20.700
+<v Mark Rosewater>It was the world championship in San Francisco. I was at the world champion San Francisco on the phone with you having conversations, you know. So anyway, it was, yes, it was a very,</v>
+
+00:13:21.520 --> 00:13:23.070
+<v Mark Rosewater>very crazy day all around.</v>
+
+00:13:23.400 --> 00:13:24.850
+<v Matt Cavotta>Yeah, yeah.</v>
+
+00:13:26.810 --> 00:13:27.750
+<v Matt Cavotta>So anyway,</v>
+
+00:13:30.000 --> 00:13:35.530
+<v Matt Cavotta>Needless to say, I I accepted the job and moved my</v>
+
+00:13:36.280 --> 00:13:39.770
+<v Matt Cavotta>young family across the country. And</v>
+
+00:13:41.160 --> 00:13:43.170
+<v Matt Cavotta>I will say that it was a,</v>
+
+00:13:44.630 --> 00:13:49.900
+<v Matt Cavotta>it was a A2 year exercise in like,</v>
+
+00:13:51.620 --> 00:13:53.770
+<v Matt Cavotta>I don't wanna be hyperbolic, but it was like</v>
+
+00:13:54.700 --> 00:13:57.630
+<v Matt Cavotta>heaven and hell all all at the same time.</v>
+
+00:14:00.320 --> 00:14:06.380
+<v Matt Cavotta>I loved that job. Like it was ridiculous. I couldn't, but everyday I couldn't believe they were paying me to do it.</v>
+
+00:14:08.770 --> 00:14:13.550
+<v Matt Cavotta>It was so much fun and such an eye opening</v>
+
+00:14:16.330 --> 00:14:23.460
+<v Matt Cavotta>like treat to meet people who are so smart and so talented and so passionate. It it was,</v>
+
+00:14:24.850 --> 00:14:32.050
+<v Matt Cavotta>it was probably the most fun I've had working in all of the years I've done any work. It was. It was super cool.</v>
+
+00:14:32.300 --> 00:14:43.430
+<v Mark Rosewater>Real quickly for the audience, because you were in charge of names and flavor text. I mean, you worked on the creative team, but specifically you were in charge of names and flavor text and you did some card concepting, some world building, but.</v>
+
+00:14:45.140 --> 00:14:54.870
+<v Matt Cavotta>All that was super cool. That was the heaven part. The hell part was having a family with a newborn and a one year old</v>
+
+00:14:56.720 --> 00:15:01.740
+<v Matt Cavotta>2000 miles from any of our family and any of our support network.</v>
+
+00:15:03.510 --> 00:15:10.020
+<v Matt Cavotta>I mean, honestly, Mark, I don't think we would have been able to survive the two years that we did without you and Laura sort of</v>
+
+00:15:11.120 --> 00:15:19.380
+<v Matt Cavotta>rolling out the red carpet for us. So I I super appreciate that. But ultimately that reality got the best of us and we</v>
+
+00:15:20.770 --> 00:15:30.680
+<v Matt Cavotta>we couldn't quite hold it together. And I had to do something that was super hard for me to do, which was come in and</v>
+
+00:15:31.440 --> 00:15:41.760
+<v Matt Cavotta>tell you and and Randy that I had to, I had to leave. And I remember this being so crappy because it was like a week after</v>
+
+00:15:42.420 --> 00:15:53.650
+<v Matt Cavotta>are performance reviews and and you guys like, you're doing so great. We have such high hopes for you. This is gonna be awesome. And in the back of my mind I was like, ohh, God, ohh.</v>
+
+00:15:54.720 --> 00:15:56.030
+<v Matt Cavotta>They don't know.</v>
+
+00:15:58.320 --> 00:16:01.230
+<v Matt Cavotta>Anyway, so that was that was the end of that</v>
+
+00:16:02.470 --> 00:16:03.420
+<v Matt Cavotta>sort of era.</v>
+
+00:16:03.490 --> 00:16:15.190
+<v Mark Rosewater>Right. So you, you went back-to-back to Cleveland where you know from. OK, but that's not the end of the story. So flash forward, how many years was it? How long were you back in Cleveland?</v>
+
+00:16:15.200 --> 00:16:18.820
+<v Matt Cavotta>There were four years, four years, OK, four years in between</v>
+
+00:16:23.080 --> 00:16:24.790
+<v Matt Cavotta>be gone. Potential spam.</v>
+
+00:16:26.250 --> 00:16:26.870
+<v Matt Cavotta>Um,</v>
+
+00:16:27.520 --> 00:16:35.780
+<v Matt Cavotta>yeah. In the four years in between, I continued to do some writing for themagicthegathering.com and</v>
+
+00:16:36.770 --> 00:16:38.360
+<v Matt Cavotta>I continued to</v>
+
+00:16:40.320 --> 00:16:49.850
+<v Matt Cavotta>create illustrations for the cards and also write names and flavor texts as a like individual contributor.</v>
+
+00:16:50.580 --> 00:16:51.620
+<v Matt Cavotta>And that kept my</v>
+
+00:16:52.700 --> 00:16:53.310
+<v Matt Cavotta>my sort of</v>
+
+00:16:54.520 --> 00:17:07.030
+<v Matt Cavotta>fingers in the pot in my head in the game, so to speak. I mean, really, since that day in the comic book shop, there have been zero days in which magic wasn't a big part of</v>
+
+00:17:08.300 --> 00:17:11.540
+<v Matt Cavotta>what I was doing, either for work or for fun or both.</v>
+
+00:17:12.850 --> 00:17:21.540
+<v Matt Cavotta>Ohh, we didn't even mention in in here how for a short short period of time I had a distributor's license</v>
+
+00:17:22.760 --> 00:17:26.490
+<v Matt Cavotta>too. Ohh like my buddy and I were gonna open a Magic card store.</v>
+
+00:17:26.610 --> 00:17:27.630
+<v Mark Rosewater>Ohh I didn't know that.</v>
+
+00:17:28.020 --> 00:17:29.860
+<v Matt Cavotta>Yeah, this is before</v>
+
+00:17:31.380 --> 00:17:33.250
+<v Matt Cavotta>before I started doing art.</v>
+
+00:17:33.440 --> 00:17:35.030
+<v Mark Rosewater>No, I did not know that.</v>
+
+00:17:35.180 --> 00:17:41.230
+<v Matt Cavotta>Yeah, it was deeply, deeply in meanwhile, Hey, how about this one? The guy that I was</v>
+
+00:17:42.650 --> 00:17:50.010
+<v Matt Cavotta>working on that with also went to our high school and also worked at Wizards for a time running the Magic online team.</v>
+
+00:17:50.400 --> 00:18:12.590
+<v Mark Rosewater>Ohh, that was Justin. Yeah. Ohh. Wow. OK yeah, yeah. What? At one point there were three people working on magic full time. That all went to our high school. It was kind of, I mean, this little high school in Ohio, which is kind of crazy. So anyway, OK, so you were you were back in Cleveland, you were freelancing and stuff. OK, so how did you get back? How did we pull you back?</v>
+
+00:18:12.770 --> 00:18:13.180
+<v Matt Cavotta>Um,</v>
+
+00:18:14.610 --> 00:18:15.050
+<v Matt Cavotta>I,</v>
+
+00:18:15.940 --> 00:18:21.190
+<v Matt Cavotta>I, I think it was Brady who called me at one point and, and.</v>
+
+00:18:21.240 --> 00:18:24.330
+<v Mark Rosewater>Said I bring Damoth, who was that used to be the creative director.</v>
+
+00:18:24.560 --> 00:18:25.150
+<v Matt Cavotta>Yeah,</v>
+
+00:18:26.510 --> 00:18:28.380
+<v Matt Cavotta>hey, there's a job opening up.</v>
+
+00:18:30.500 --> 00:18:33.490
+<v Matt Cavotta>The folks are having a hard time finding somebody. Who? Who</v>
+
+00:18:34.410 --> 00:18:35.320
+<v Matt Cavotta>fits the bill?</v>
+
+00:18:36.810 --> 00:18:38.510
+<v Matt Cavotta>I don't know. Are you interested? And</v>
+
+00:18:39.950 --> 00:18:46.550
+<v Matt Cavotta>I'm just in my career at that point, I felt like I was hitting a bit of a, a plateau.</v>
+
+00:18:47.400 --> 00:18:47.980
+<v Matt Cavotta>Um,</v>
+
+00:18:48.730 --> 00:18:52.760
+<v Matt Cavotta>and, you know, I'm always hungry for a new kind of challenge.</v>
+
+00:18:53.810 --> 00:19:14.470
+<v Matt Cavotta>And at that point, our kids were, you know, 6:00-ish years old, so things were a lot more in hand and stable. And my wife was back working. And we talked about it, my wife and me, and we both felt like it was at least worth exploring.</v>
+
+00:19:15.290 --> 00:19:15.770
+<v Matt Cavotta>Um,</v>
+
+00:19:16.640 --> 00:19:19.880
+<v Matt Cavotta>so I threw my hat back in the ring and</v>
+
+00:19:22.010 --> 00:19:37.120
+<v Matt Cavotta>I've managed to trick a lot of people in my interviews that they offered me the job. It was the second time that that Wizards was willing to take a flyer on me to do work that I had not done before, which</v>
+
+00:19:39.140 --> 00:19:41.680
+<v Matt Cavotta>has not been lost on me</v>
+
+00:19:42.610 --> 00:19:45.160
+<v Matt Cavotta>in in my job over the last</v>
+
+00:19:46.220 --> 00:20:06.090
+<v Matt Cavotta>10 plus years at Wizards, I've had to interview all a boatload of people and I always stop myself when reading resumes or even in interviews when it seems like somebody well they they don't have any examples of having done this before and rather than writing that person off I.</v>
+
+00:20:06.880 --> 00:20:08.670
+<v Matt Cavotta>I take a pause and I think about</v>
+
+00:20:09.540 --> 00:20:12.130
+<v Matt Cavotta>what what you guys did for me</v>
+
+00:20:14.160 --> 00:20:17.400
+<v Matt Cavotta>and I tried to recognize, is there raw talent here?</v>
+
+00:20:18.120 --> 00:20:19.770
+<v Matt Cavotta>Is there a Is there a brain</v>
+
+00:20:20.410 --> 00:20:25.220
+<v Matt Cavotta>in this room interviewing for this job? And if the answers are yes, then,</v>
+
+00:20:25.980 --> 00:20:26.590
+<v Matt Cavotta>um,</v>
+
+00:20:27.530 --> 00:20:29.690
+<v Matt Cavotta>that person's probably worth considering</v>
+
+00:20:31.800 --> 00:20:33.610
+<v Matt Cavotta>anyway. I don't know how I got.</v>
+
+00:20:34.370 --> 00:20:39.050
+<v Mark Rosewater>OK, so you, you, you get back. So what did you do? You weren't on the creative team anymore. What? What was your, Your. Your.</v>
+
+00:20:39.060 --> 00:20:40.490
+<v Matt Cavotta>New job I worked on</v>
+
+00:20:41.980 --> 00:20:44.490
+<v Matt Cavotta>if a creative team but not the.</v>
+
+00:20:44.560 --> 00:20:49.770
+<v Mark Rosewater>I'm sorry, not the when I say creation, I mean the the normal magic makes worlds creative texts.</v>
+
+00:20:49.780 --> 00:20:50.430
+<v Matt Cavotta>Stuff, right?</v>
+
+00:20:52.350 --> 00:20:57.780
+<v Matt Cavotta>I was the lead creative on the team that builds the</v>
+
+00:20:58.230 --> 00:20:59.150
+<v Matt Cavotta>sort of the</v>
+
+00:21:00.080 --> 00:21:03.650
+<v Matt Cavotta>marketing facade around the card game.</v>
+
+00:21:04.920 --> 00:21:11.950
+<v Matt Cavotta>We designed the packaging and the branding and in a lot of cases we produced marketing art.</v>
+
+00:21:14.050 --> 00:21:14.840
+<v Matt Cavotta>And</v>
+
+00:21:15.610 --> 00:21:17.180
+<v Matt Cavotta>at one point we</v>
+
+00:21:17.980 --> 00:21:20.530
+<v Matt Cavotta>started to put together the video team</v>
+
+00:21:21.890 --> 00:21:32.550
+<v Matt Cavotta>that has now grown and blossomed into an awesome team of its own makes marketing videos. It was basically the the the</v>
+
+00:21:34.750 --> 00:21:37.280
+<v Matt Cavotta>sort of creative left hand that</v>
+
+00:21:38.010 --> 00:21:43.120
+<v Matt Cavotta>helps bring magic to the world. Aside from the right hand, which is what</v>
+
+00:21:43.960 --> 00:21:58.420
+<v Matt Cavotta>you and and the creative team proper is making the actual game. So that was pretty cool because that gave me a chance to to grow from being a person who makes stuff to a person who</v>
+
+00:21:59.930 --> 00:22:10.340
+<v Matt Cavotta>managers and mentors and leads people to make stuff. And I have found a lot of joy and reward in that in the last 10 years. That's been pretty cool.</v>
+
+00:22:11.460 --> 00:22:37.070
+<v Mark Rosewater>Yeah, one of the things that's important to understand is I'll go in at length about, you know, designing a set or something and all the time and energy in equal amount of energy goes to the packaging, to the marketing. Like all that stuff that might seem like, oh, they just threw that together. No, no, no, no, no. There is hours upon hours upon weeks upon months of iteration and planning and redesign. And I mean, you talk a little bit about it. There's a lot that goes into it.</v>
+
+00:22:37.360 --> 00:22:38.550
+<v Matt Cavotta>Yeah. Yeah, it was.</v>
+
+00:22:39.190 --> 00:22:42.840
+<v Matt Cavotta>It was super cool. A very different facet of</v>
+
+00:22:44.190 --> 00:22:50.500
+<v Matt Cavotta>of the work, but important and rewarding. And the people are awesome,</v>
+
+00:22:51.970 --> 00:22:59.220
+<v Matt Cavotta>just as passionate as the folks who work on the cards. I mean this. It probably bores people to hear about,</v>
+
+00:23:02.170 --> 00:23:12.950
+<v Matt Cavotta>but the folks who who I have had the the the pleasure to work with on magic in any of the teams that I've worked on and at this point it's been like 5.</v>
+
+00:23:15.280 --> 00:23:23.590
+<v Matt Cavotta>It's been awesome at to rub elbows with people who are also different and yet so committed and and love,</v>
+
+00:23:24.500 --> 00:23:27.010
+<v Matt Cavotta>love making the game as good as it can be. It's awesome.</v>
+
+00:23:28.250 --> 00:23:33.440
+<v Mark Rosewater>OK, so you went from that team. What was the next thing you went to? You, you got a bunch of things.</v>
+
+00:23:34.910 --> 00:23:44.880
+<v Matt Cavotta>After that, I moved on to the franchise team, which was new at Newish at the time. That team was splintered off to</v>
+
+00:23:45.590 --> 00:24:05.280
+<v Matt Cavotta>try to manage Magic as a brand separate from any particular game expression, to try to build up its profile for entertainment and licensing and new game expressions. And I think that</v>
+
+00:24:06.650 --> 00:24:09.970
+<v Matt Cavotta>the people who worked on magic for the previous</v>
+
+00:24:11.040 --> 00:24:13.660
+<v Matt Cavotta>5 to 10 years did a really good job</v>
+
+00:24:14.560 --> 00:24:16.570
+<v Matt Cavotta>leveling up magic from a</v>
+
+00:24:18.220 --> 00:24:25.030
+<v Matt Cavotta>kitchy basement type game. I mean, wildly successful, but in kind</v>
+
+00:24:26.920 --> 00:24:31.640
+<v Matt Cavotta>to something that that could be more where there was more</v>
+
+00:24:32.270 --> 00:24:43.980
+<v Matt Cavotta>built into the story where the the artwork was leveled up to a point where people could see it in the same light that they see Batman or that they see The Avengers or whatever.</v>
+
+00:24:46.220 --> 00:24:55.770
+<v Matt Cavotta>And that was super exciting to work on that team, even though that was just for maybe a year or two, because it was like simultaneously being</v>
+
+00:24:59.180 --> 00:25:14.180
+<v Matt Cavotta>A's, an established thing, but also the little guy in the room. It was like being a, a startup in a way, because even though Magic is clearly A, A, like an established player in the game industry</v>
+
+00:25:14.950 --> 00:25:21.420
+<v Matt Cavotta>as an entertainment brand, it was just, it was just putting its pinky toe in the pool.</v>
+
+00:25:22.910 --> 00:25:26.810
+<v Matt Cavotta>So that was super fun and, and, and very challenging.</v>
+
+00:25:27.680 --> 00:25:33.330
+<v Matt Cavotta>Um, but then six months ago there was some reorganization that happened and</v>
+
+00:25:35.140 --> 00:25:38.130
+<v Matt Cavotta>I was moved back home,</v>
+
+00:25:39.430 --> 00:25:51.100
+<v Matt Cavotta>so to speak, to the first, the, the first team that I had worked on and that is the, the Magic cards creative team, sort of the creative team proper.</v>
+
+00:25:53.610 --> 00:25:55.380
+<v Matt Cavotta>And wow, has it changed.</v>
+
+00:25:55.390 --> 00:25:56.350
+<v Mark Rosewater>Since.</v>
+
+00:25:57.210 --> 00:25:59.410
+<v Matt Cavotta>What was that 16 years ago?</v>
+
+00:26:00.330 --> 00:26:05.340
+<v Matt Cavotta>Yeah, it's a very. It's a very different animal, but still, well, invigorating When.</v>
+
+00:26:05.350 --> 00:26:08.040
+<v Mark Rosewater>You were on the team. I believe the team had</v>
+
+00:26:09.470 --> 00:26:15.980
+<v Mark Rosewater>4 member, not counting me because I, I oversaw but I, I wasn't doing the work, had four, four or five members.</v>
+
+00:26:17.960 --> 00:26:21.790
+<v Matt Cavotta>Outside of you, there were three of us as full time.</v>
+
+00:26:21.800 --> 00:26:23.420
+<v Mark Rosewater>And right in the Jarvis was.</v>
+
+00:26:23.430 --> 00:26:24.170
+<v Matt Cavotta>The contractor.</v>
+
+00:26:24.180 --> 00:26:31.690
+<v Mark Rosewater>Yeah. So there there were four people. So the team was I oversaw, there were four people, the team was four people, roughly happy people on the team. Now, I mean, it's.</v>
+
+00:26:33.070 --> 00:26:37.650
+<v Matt Cavotta>Don't even know enough that I don't even know all their names. It's crazy.</v>
+
+00:26:37.880 --> 00:26:38.430
+<v Mark Rosewater>Yeah, it's.</v>
+
+00:26:38.440 --> 00:26:44.190
+<v Matt Cavotta>Although I will admit that I don't know all their names, mostly because we are working at home,</v>
+
+00:26:45.700 --> 00:26:53.870
+<v Matt Cavotta>but if we don't intermingle in the office right now. But yeah, it's gotta be 30 or something.</v>
+
+00:26:53.880 --> 00:26:55.000
+<v Mark Rosewater>Yeah. I mean, it's, I mean,</v>
+
+00:26:55.860 --> 00:26:59.420
+<v Mark Rosewater>right, It's, it's, it's magnitudes larger than than last time you were.</v>
+
+00:26:59.430 --> 00:27:01.870
+<v Matt Cavotta>There. It's more than that. Yeah, it's crazy.</v>
+
+00:27:02.080 --> 00:27:02.790
+<v Mark Rosewater>Yeah,</v>
+
+00:27:03.990 --> 00:27:32.830
+<v Mark Rosewater>so I remember it's funny, back when you were on the team or close to when you were on the team, I pitched something and Brady said to me, we can't do this. It's a cool concept. We can't do it because this, the, the premise was we'd see a world, the prehistoric world, and then like 4000 years would go out for a second set and like 4000 more years will go out for the third set. So and Brady said, look, that's a neat idea, but it's three unique worlds. For all intents and purposes, we're not. We can't make 3 worlds in a year.</v>
+
+00:27:34.000 --> 00:27:34.770
+<v Matt Cavotta>He was right.</v>
+
+00:27:35.150 --> 00:27:40.000
+<v Mark Rosewater>I'm saying it's time we couldn't, by the time we couldn't. But it's funny looking looking back.</v>
+
+00:27:40.150 --> 00:27:47.040
+<v Matt Cavotta>Sometimes ideas get shot down not because they aren't good, but because they are there before their time.</v>
+
+00:27:47.170 --> 00:27:47.470
+<v Mark Rosewater>Yeah.</v>
+
+00:27:48.490 --> 00:27:49.010
+<v Mark Rosewater>Um,</v>
+
+00:27:49.770 --> 00:27:55.860
+<v Mark Rosewater>so we don't have a lot of time left, so talk a little bit about what it's like being back now, sort of going full circle ish.</v>
+
+00:27:56.520 --> 00:28:00.270
+<v Matt Cavotta>Well, I mean, what it's like being back now is</v>
+
+00:28:04.450 --> 00:28:15.330
+<v Matt Cavotta>I, I'm hesitant to say what it is like because we've all been thrown this curveball of, of working, you know, as sort of solo acts at home.</v>
+
+00:28:16.360 --> 00:28:18.520
+<v Matt Cavotta>So some of what I have always</v>
+
+00:28:19.250 --> 00:28:24.360
+<v Matt Cavotta>loved about Wizards is is not quite there. And that is the,</v>
+
+00:28:26.790 --> 00:28:30.820
+<v Matt Cavotta>the direct interconnection of humans.</v>
+
+00:28:31.660 --> 00:28:46.750
+<v Matt Cavotta>I mean, we still get some of that, like we're zooming right now, but it's, it's not exactly the same. Also, I am hesitant to say what things are like, partly because the things I'm working on, I can't be talked about</v>
+
+00:28:48.080 --> 00:28:51.200
+<v Matt Cavotta>and because the things I'm working on I, I,</v>
+
+00:28:52.010 --> 00:29:02.940
+<v Matt Cavotta>even in just the six months that I've been back on the team, my role has shifted significantly in the last month. So I'm I'm in brand new territory. I'm still feeling it out</v>
+
+00:29:04.260 --> 00:29:05.940
+<v Matt Cavotta>and it's, uh,</v>
+
+00:29:06.990 --> 00:29:09.260
+<v Matt Cavotta>it's the kind of thing right now where</v>
+
+00:29:10.050 --> 00:29:11.040
+<v Matt Cavotta>the, the,</v>
+
+00:29:12.110 --> 00:29:16.980
+<v Matt Cavotta>the challenge is, is big, but I like that. And</v>
+
+00:29:18.860 --> 00:29:29.670
+<v Matt Cavotta>when I get something sort of thrown at my feet like that, that is, that seems too much to, to, to bite off and chew, that's when it, that's when my energy level like ramps up.</v>
+
+00:29:31.450 --> 00:29:33.980
+<v Matt Cavotta>So I'm I'm pretty excited about things right now.</v>
+
+00:29:34.050 --> 00:29:54.660
+<v Mark Rosewater>Yeah, the one thing I will say, having obviously been here for a long, long time, is I feel like it's like magic's doing really well, very well right now. So you say we could rest on our laurels and like, you know, just do things the way we've always done them and make no changes. And like, that is not our philosophy. It's like things are going well, let's let's keep improving it. And so there's.</v>
+
+00:29:54.700 --> 00:29:56.840
+<v Matt Cavotta>Never really been that way, which is</v>
+
+00:29:59.260 --> 00:30:00.390
+<v Matt Cavotta>pretty amazing.</v>
+
+00:30:03.130 --> 00:30:12.820
+<v Matt Cavotta>I guess the we've continued to make some of the same kinds of products and we just continue to do it better and and more efficiently.</v>
+
+00:30:14.080 --> 00:30:23.660
+<v Matt Cavotta>But that doesn't stop us from doing more or to aim higher, or like you said, for Wow, it had to be 10 plus years. We were making</v>
+
+00:30:24.300 --> 00:30:31.290
+<v Matt Cavotta>three sets a year based in one place. Yeah. And because we thought that's all we could do. Well,</v>
+
+00:30:32.390 --> 00:30:35.470
+<v Matt Cavotta>that turned out. Well, that turned out to be</v>
+
+00:30:37.570 --> 00:30:44.500
+<v Matt Cavotta>untrue, but it took growing from 4 to 30 plus, yeah, you know, to to make it happen.</v>
+
+00:30:45.620 --> 00:30:50.730
+<v Mark Rosewater>So anyway, um, it's I can see my desk here. So we have to wrap up almost almost to work.</v>
+
+00:30:51.940 --> 00:30:56.680
+<v Mark Rosewater>So you you still do keep your hand and you do an occasional illustrations, right. I mean infrequent, but.</v>
+
+00:30:57.130 --> 00:31:04.680
+<v Matt Cavotta>Yeah, few and far between. The last one I did was for a card in</v>
+
+00:31:08.280 --> 00:31:09.960
+<v Matt Cavotta>archery. What's it called?</v>
+
+00:31:11.380 --> 00:31:11.940
+<v Matt Cavotta>Children.</v>
+
+00:31:13.470 --> 00:31:14.750
+<v Matt Cavotta>Yeah, there was a</v>
+
+00:31:15.750 --> 00:31:23.680
+<v Matt Cavotta>a mix up or something in one of our art directors was in a pinch and couldn't find illustrators quick enough. So I, I threw my hat in the ring and</v>
+
+00:31:25.240 --> 00:31:31.630
+<v Matt Cavotta>did one up and it was super fun to to shake off the rust and, and, and paint again.</v>
+
+00:31:33.290 --> 00:31:36.670
+<v Matt Cavotta>Yeah, I've been toying with the idea of,</v>
+
+00:31:37.410 --> 00:31:37.930
+<v Matt Cavotta>um,</v>
+
+00:31:39.000 --> 00:31:43.500
+<v Matt Cavotta>doing that again soon. Maybe I will, maybe I will.</v>
+
+00:31:44.440 --> 00:31:57.890
+<v Mark Rosewater>Yeah, I will say this is that one thing I'm excited about is I have fun working with you. And so in the early days we got to work a lot together and then you sort of drifted to do other things. But I'm happier at least coming closer to my area so you and I can.</v>
+
+00:31:58.340 --> 00:32:04.550
+<v Matt Cavotta>Maybe in the not so distant future, we'll find a project where we can roll up our sleeves and dig in.</v>
+
+00:32:04.560 --> 00:32:14.530
+<v Mark Rosewater>Yeah, that'd be exciting. So anyway, Matt, I'm at my desk, so we all know that means this is the end of my drive to work. Instead of talking Magic, it's time for me to be making Magic.</v>
+
+00:32:14.640 --> 00:32:16.680
+<v Mark Rosewater>But I want to thank you for being here, Matt. This is a lot of fun.</v>
+
+00:32:17.530 --> 00:32:24.120
+<v Matt Cavotta>Hey, I wanna thank you for bringing me here literally not just today, but</v>
+
+00:32:25.430 --> 00:32:27.190
+<v Matt Cavotta>16 plus years ago.</v>
+
+00:32:27.890 --> 00:32:28.600
+<v Matt Cavotta>Yeah.</v>
+
+00:32:28.790 --> 00:32:29.150
+<v Mark Rosewater>Wow.</v>
+
+00:32:29.160 --> 00:32:31.050
+<v Matt Cavotta>You were. You were the catalyst.</v>
+
+00:32:31.980 --> 00:32:40.470
+<v Mark Rosewater>Well, I'm, I'm, I'm glad to have brought you here because I mean on, on many levels, some of them personal, some professional, it's been awesome. So I'm glad he did so.</v>
+
+00:32:41.970 --> 00:32:43.310
+<v Matt Cavotta>All right, let's go to work.</v>
+
+00:32:43.370 --> 00:32:48.220
+<v Mark Rosewater>OK, that's great. So guys, I will see you all next time. Bye. Bye, Matt. Thanks.</v>

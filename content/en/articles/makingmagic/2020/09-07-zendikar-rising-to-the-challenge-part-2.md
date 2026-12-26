@@ -273,11 +273,9 @@ Until then, may you have fun playing both sides of the card.
 
 ##### #771: Corey Bowen
 
-##### #771: Corey Bowen
-
 In this podcast, I interview Corey Bowen, a current member of R&D, one who focuses on Commander design.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork771_coreybowen_we2Ds992.mp3)
+[Listen and read the transcript](/podcasts/9f30e2c689c52d4b9dfa5da0ee0197164750adbf59a6186ea97ae73c6f1785cb) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork771_coreybowen_we2Ds992.mp3)
 
   
 
@@ -285,14 +283,12 @@ In this podcast, I interview Corey Bowen, a current member of R&D, one who focus
 
 ##### #772: Making Magic in the Pandemic
 
-##### #772: Making Magic in the Pandemic
-
 32:31
 
 Curious how COVID has affected the making of *Magic*? That's my topic for this podcast.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork772_makingmagicinapandemic_su72Ss93.mp3)
+[Listen and read the transcript](/podcasts/6da7ec0eaa82fb0eed240de1ebb328b25e0f778c861e199062dfbbd0cb298758) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork772_makingmagicinapandemic_su72Ss93.mp3)
 
-*   [**Episode 770**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork770_ikoriapart2_8Hdw7HHs.mp3) Ikoria, Part 2
-*   [**Episode 769**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork769_jimlin_Ims32uDs.mp3) Jim Lin
-*   [**Episode 768**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork768_ikoriapart1_suw32kai.mp3) Ikoria, Part 1
+*   [**Episode 770**](/podcasts/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1) Ikoria, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork770_ikoriapart2_8Hdw7HHs.mp3)
+*   [**Episode 769**](/podcasts/23aa51ed6f336d30c4669a49613a19c8bbeb14adcbaca5a305565ff5fca07896) Jim Lin · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork769_jimlin_Ims32uDs.mp3)
+*   [**Episode 768**](/podcasts/7153795e39fb0bce58f3a9d74036a38360387ef8fae0d0f539020f0aeab7d894) Ikoria, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork768_ikoriapart1_suw32kai.mp3)

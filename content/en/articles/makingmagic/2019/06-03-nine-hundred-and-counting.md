@@ -931,13 +931,11 @@ Until then, may you know the joy of doing something you love for nine hundred we
 
 ##### #641: Booster Packs
 
-##### #641: Booster Packs
-
 32:42
 
 In this podcast, I talk all about the history of the booster pack, how it's evolved, and what impact it has on the design of *Magic*.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork641_boosterpacks_Kwo043Yt.mp3)
+[Listen and read the transcript](/podcasts/3432c4a5b84021e125d500bca70f39ede590d5b1c91751c2ebbe432958aa51f9) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork641_boosterpacks_Kwo043Yt.mp3)
 
   
 
@@ -945,14 +943,12 @@ In this podcast, I talk all about the history of the booster pack, how it's evol
 
 ##### #642: Retired Mechanics
 
-##### #642: Retired Mechanics
-
 48:16
 
 In this podcast, I talk about *Magic* mechanics that just didn't make the cut and had to be retired.
 
-[Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork642_retiredmechanics_fHOk9j64.mp3)
+[Listen and read the transcript](/podcasts/ddf8e892a9fb7d8a3462518da028bf7374f506c0b7c57d12ae2ffe125ce179c0) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork642_retiredmechanics_fHOk9j64.mp3)
 
-*   [**Episode 640**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork640_planeswalkerwhoswho_ghf49Jji.mp3) Planeswalker Who's Who
-*   [**Episode 639**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork639_top10worstmechanics_Jut339oi.mp3) Top 10 Worst Mechanics
-*   [**Episode 638**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork638_warofthespark_lw9U4iIJ.mp3) War of the Spark
+*   [**Episode 640**](/podcasts/ee87f9339bb9e0ee711332ac8c4acfcb5f0af04e8e6187fcc54c2602839f430c) Planeswalker Who's Who · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork640_planeswalkerwhoswho_ghf49Jji.mp3)
+*   [**Episode 639**](/podcasts/896dbc7fdc7e93e40cc9af600c72d42e7d7513df9f765a83167173337db7a854) Top 10 Worst Mechanics · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork639_top10worstmechanics_Jut339oi.mp3)
+*   [**Episode 638**](/podcasts/63add8e8334a1a7987eee3940c3d72cf6d822026df838c513dc18736e23f0019) War of the Spark · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork638_warofthespark_lw9U4iIJ.mp3)
