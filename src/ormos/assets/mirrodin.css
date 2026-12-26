@@ -1,0 +1,166 @@
+main:has(.panorama) {
+  width: min(100%, 1920px);
+  padding-block: 0 1rem;
+}
+/* The panel and the artwork share a stage at desktop sizes. */
+.panorama {
+  display: grid;
+  grid-template-columns: clamp(2rem, 50% - 32rem, 25rem) min(52%, 40rem) 1fr;
+  grid-template-rows: 4.75rem auto minmax(0, 1fr) 1.75rem;
+  height: clamp(36rem, 48vw, 700px);
+  background: #161512;
+  color: #fff8e1;
+}
+.panorama svg {
+  grid-area: 1 / 1 / -1 / -1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+.panorama .phyrexian { opacity: 0; }
+.panorama:has([value="phyrexian"]:checked) .phyrexian { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .panorama .phyrexian { transition: opacity .7s; }
+}
+
+/* Keep the original faction seal centered on the black navigation bar. */
+.panorama fieldset {
+  position: relative;
+  grid-area: 1 / 1 / 2 / -1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5.5rem;
+  --seal: url("https://i.ormos.uk/ac/bb/acbb0e03be65be0d18a1e82d50fdc18c3356eac3e4b015548cb4c088f5b74d19.png");
+  background: var(--seal) center / auto 100% no-repeat,
+              linear-gradient(#151310d9, #151310d9) center 53% / 100% 29% no-repeat;
+  height: 4.75rem;
+}
+.panorama fieldset:has([value="phyrexian"]:checked) {
+  --seal: url("https://i.ormos.uk/39/cb/39cb877933b4c3e83a25530b10e8d7d660baaf0a85ab1ca1cf3d59c0b9ee7b22.png");
+}
+.panorama label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 9rem;
+  min-height: 2.75rem;
+  cursor: pointer;
+  color: white;
+  font: bold .86rem/1.5 Arial, sans-serif;
+  letter-spacing: .07em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.panorama label:has(:checked) { color: #ffda82; }
+.panorama input { accent-color: #ffda82; margin: 0 .4rem 0 0; }
+
+.mirrodin-title {
+  position: relative;
+  grid-area: 2 / 2;
+  text-align: center;
+  text-shadow: 0 2px 4px #000, 0 0 .75rem #130f09;
+}
+.mirrodin-title h1 {
+  margin: 0 0 .7rem;
+  font-size: clamp(1.8rem, 3.1vw, 2.85rem);
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.mirrodin-title nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  font-weight: 600;
+  background: #17130ff2;
+}
+.mirrodin-title a { color: white; padding: .6rem .35rem; }
+.mirrodin-title a:hover { color: #ffda82; }
+
+.panorama .article-body { position: relative; grid-area: 3 / 2; min-height: 0; }
+.panorama section h2 { margin: 0 0 .8rem; }
+.panorama ul { list-style: none; margin: 0; padding: 0; }
+#stories a { display: flex; gap: .7rem; align-items: center; padding-block: .22rem; }
+#stories img { clip-path: circle(46%); flex: none; }
+#reports li { break-inside: avoid; padding-block: .3rem; }
+#reports p { font: .94rem/1.6 var(--sans); }
+#excerpts > div {
+  position: relative;
+  display: flow-root;
+  margin-bottom: 1.25rem;
+}
+#excerpts img, #excerpts > div::after {
+  width: var(--portrait);
+  height: var(--portrait);
+}
+#excerpts img { float: left; margin: 0 .75rem .4rem 0; }
+#excerpts > div::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: url("https://i.ormos.uk/76/41/76410e90e8d2974c2a46441dd8664cf7a09664196fe6a7bb97188958f9d0cb82.png") center / contain;
+}
+#excerpts h3 { margin: 0 0 .3rem; }
+#excerpts p { margin: .3rem 0; }
+
+/* Hash links switch panels without JavaScript. The captured page opens
+   with the chapter excerpts. At narrow widths the same links jump down. */
+@media (min-width: 58rem) {
+  .panorama section {
+    display: none;
+    height: 100%;
+    overflow: auto;
+    padding: 1rem;
+    scroll-margin-top: 12rem;
+    background: #18150fb5;
+    scrollbar-color: #e5d2a4 #2a241b;
+    font: 1.12rem/1.5 var(--sans);
+  }
+  .panorama section:target,
+  .panorama:not(:has(section:target)) #excerpts { display: block; }
+  .panorama section h2 { position: absolute; clip-path: inset(50%); }
+  .panorama section a { color: #ffdf9b; }
+  .panorama section a:hover { color: white; }
+  .panorama:not(:has(#stories:target, #reports:target)) [href="#excerpts"],
+  .panorama:has(#stories:target) [href="#stories"],
+  .panorama:has(#reports:target) [href="#reports"] {
+    color: #ffda82;
+    text-decoration-thickness: .16em;
+  }
+  #reports ul { columns: 2 15rem; }
+  #excerpts { --portrait: clamp(5rem, 7vw, 116px); font: .9rem/1.4 Arial, sans-serif; }
+  #excerpts h3 { font: 900 1.35rem Arial, sans-serif; text-transform: uppercase; }
+  #excerpts > div {
+    padding: 0 0 1rem calc(var(--portrait) + .75rem);
+    background: url("https://i.ormos.uk/e2/7b/e27bd7384f61357f20c2cf4f0a1d8ee1685946d5151c38f1cda890ddf149bf0f.png") right bottom / 90% auto no-repeat;
+  }
+  #excerpts img { position: absolute; top: 0; left: 0; }
+}
+.mirrodin .article-header nav { margin-bottom: 1.25rem; }
+.mirrodin .byline { display: block; }
+.mirrodin [id^="post-"] { scroll-margin-top: 18rem; }
+.mirrodin footer {
+  margin-inline: auto;
+  max-width: min(100%, 44rem);
+  justify-content: space-between;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+@media (width < 58rem) {
+  .panorama { display: block; height: auto; }
+  .panorama fieldset { height: 4.5rem; gap: 3.5rem; min-width: 0; }
+  .panorama label { width: 7.5rem; font-size: .78rem; }
+  .panorama svg { display: block; height: min(55vw, 24rem); }
+  .mirrodin-title { padding-top: 1.25rem; }
+  .mirrodin-title h1 { font-size: clamp(1.8rem, 8vw, 3rem); }
+  .mirrodin-title nav { font-size: .94rem; }
+  .panorama .article-body { padding-inline: 1.25rem; background: var(--paper); color: var(--ink); }
+  .panorama section { padding-block: 1.25rem; }
+  .panorama section + section { border-top: 1px solid var(--line); }
+  #excerpts { --portrait: 4rem; }
+  .mirrodin footer { padding-inline: 1.25rem; }
+}

@@ -504,3 +504,61 @@ def test_visions_oracle(tmp_path: Path) -> None:
     assert text["meta"]["title"] == "Visions: The Oracle · Endings"
     assert "The battle begins" in text["content"]
     assert "Rules and prizes" not in text["content"]
+
+
+def test_mirrodin_reports(tmp_path: Path) -> None:
+    """Keep the panorama on the homepage and credit each transcription separately."""
+    root = tmp_path / "source"
+    output = tmp_path / "web"
+    data = root / "data"
+    data.mkdir(parents=True)
+    product = "/sets/scars-of-mirrodin"
+    base = f"{product}/minisite"
+    thread = "http://community.wizards.com/content/forum-topic/2993811"
+    replay = f"https://web.archive.org/web/20150922105711/{thread}"
+    article = "/en/articles/feature/2011/ria"
+    write_new(
+        root / f"content{article}.md",
+        f"---\nid: ria\npath: {article}\nkind: article\ntitle: Ria\n---\n"
+        f'[Report]({thread}#post-2)\n\n<h3 id="chapter-2">Chapter Two</h3>\n',
+    )
+    write_new(
+        root / f"{product[1:]}/index.md",
+        "---\ntitle: Scars of Mirrodin\nreleased: '2010-10-01'\ncategory: Expansion\n"
+        f"source:\n  url: {_URL}/som\n---\nThe set.\n",
+    )
+    write_new(
+        root / f"{base[1:]}/index.md",
+        "---\nlabel: Mirrodin\nsource:\n  url: http://www.wizards.com/magic/mirrodin/\n---\n"
+        f'[Read More]({article}#chapter-2)\n\n<h2 id="reports">War reports</h2>\n\n'
+        f"[Geth]({base}/geth)\n[Ezuri]({base}/ezuri)\n",
+    )
+    for number, name in enumerate(("Geth", "Ezuri"), 1):
+        write_new(
+            root / f"{base[1:]}/{name.lower()}.md",
+            f"---\nlabel: {name}\nsource:\n  transcriber: DavFlamerock\n"
+            f"  url: {thread}#post-{number}\n"
+            f'  wayback_url: {replay}#post-{number}\n---\n<div id="post-{number}">\n\n'
+            f"The report from {name}.\n\n</div>\n",
+        )
+    ArchiveBuilder(root, data, output, 1).build()
+
+    def page(path: str) -> str:
+        return site_file(output, path).read_text()
+
+    assert f'href="{base}">Scars of Mirrodin</a>' in page("/minisites")
+    assert f'href="{base}">Mirrodin</a>' in page(product)
+    assert f'href="{article}#chapter-2"' in page(base)
+    assert 'src="/assets/mirrodin.js"' in page(base)
+    assert 'href="/assets/mirrodin.css"' in page(base)
+    assert 'value="mirran"' in page(base) and 'value="phyrexian"' in page(base)
+    assert f'href="{base}/ezuri#post-2"' in page(article)
+    assert f'href="{replay}#post-1"' in page(f"{base}/geth")
+    assert f'href="{replay}#post-2"' in page(f"{base}/ezuri")
+    assert f'href="{base}#reports"' in page(f"{base}/ezuri")
+    for path in (product, article, f"{base}/geth", f"{base}/ezuri"):
+        assert "mirrodin.js" not in page(path)
+    record = _search_records(output, titles=False)[f"{base}/ezuri"]
+    assert record["meta"]["title"] == "Scars of Mirrodin · Ezuri"
+    assert "The report from Ezuri." in record["content"]
+    assert "DavFlamerock" not in record["content"]

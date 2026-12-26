@@ -57,6 +57,8 @@ SITE_ASSETS = (
     "oasis.css",
     "oasis.js",
     "oracle.css",
+    "mirrodin.css",
+    "mirrodin.js",
     "duelist.css",
     "planeswalkers.css",
     "sets.js",

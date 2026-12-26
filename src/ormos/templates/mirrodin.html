@@ -1,0 +1,80 @@
+{% extends "page.html" %}
+{% set home = path == root_path %}
+{% set source = current.source.get('wayback_url', current.source.url) %}
+{% block metadata %}
+<link rel="stylesheet" href="/assets/mirrodin.css">
+{% if home %}<script type="module" src="/assets/mirrodin.js"></script>{% endif %}
+<meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
+{% if product.art %}<meta property="og:image" content="{{ product.art }}">{% endif %}
+{% endblock %}
+{% block content %}
+<article class="mirrodin" data-pagefind-body>
+{% if home %}
+<div class="panorama">
+  <fieldset data-pagefind-ignore>
+    <legend class="visually-hidden">Choose the background</legend>
+    <label><input type="radio" name="faction" value="mirran" checked>Mirran</label>
+    <label><input type="radio" name="faction" value="phyrexian">Phyrexian</label>
+  </fieldset>
+  {# Wizards' panoramas/mirrodin.html and panoramas/phrexian.html use a 1920 × 700 stage.
+     Each group keeps the original layer's z-index for parallax.js. #}
+  <svg viewBox="0 0 1920 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g class="mirran">
+      <image href="https://i.ormos.uk/cc/e1/cce176272f89c3f8766a70a8bdc665a16805cd3f88fe89d2c607e785091b83f8.jpg" width="1921" height="705"/>
+      <g data-depth="100">
+        <image href="https://i.ormos.uk/7b/34/7b3433abe84639f57f4a91d08c8a3210a6a405b6d78fc3307a916e9b773a8ede.png" x="-6" y="300" width="1976" height="452"/>
+        <image href="https://i.ormos.uk/e2/db/e2db7479818a3d8559a62fd91d01313013302b6d6f9b05a7c6f7a622cc3a3c3e.png" x="-6" y="300" width="1976" height="452"/>
+      </g>
+      <image data-depth="200" href="https://i.ormos.uk/e0/e7/e0e7773c0daf0062a3401b5d59ac9636e892b294339583eb561c66de571859a8.png" x="290" y="15" width="1119" height="757"/>
+      <g data-depth="400">
+        <image href="https://i.ormos.uk/b8/13/b813041a50f1cb4db68ad63267a85fa6dd87d43758ad6001f38945d50ce17dde.png" x="600" y="40" width="1164" height="680"/>
+        <image href="https://i.ormos.uk/e0/8c/e08c59218ca5cc7843b005a590aca110dfa77fe8551e66ff34bf1fd9292b2344.png" x="600" y="40" width="1164" height="680"/>
+      </g>
+      <g data-depth="800">
+        <image href="https://i.ormos.uk/ba/73/ba73fcdd69c0f6ec8da5238f614378165c13cba5f3462138b38cf6847335b22d.png" x="-100" y="-150" width="1989" height="1016"/>
+        <image href="https://i.ormos.uk/90/f9/90f9ed76d9d7ff35f281bc282745513bcb5909cf2cc1f344106cf2af34692451.png" x="-100" y="-150" width="1989" height="1016"/>
+      </g>
+    </g>
+    <g class="phyrexian">
+      <image href="https://i.ormos.uk/6b/ef/6befff94ceb832bdf284b36a95baf3d7dbb9b1ec48c0236ca7c53534571918f7.jpg" width="1921" height="698"/>
+      <g data-depth="100">
+        <image href="https://i.ormos.uk/d3/03/d303f3746aa2a46c2dcd8d7001e82b8d68870ac7c6000a26998718d6d845006d.png" x="-150" y="-10" width="2220" height="796"/>
+        <image href="https://i.ormos.uk/3e/38/3e387c83a3a97f07922be764d2edbe730ac19d2dffcb52688a975183cc48ae1a.png" x="-150" y="-10" width="2220" height="796"/>
+      </g>
+      <image data-depth="200" href="https://i.ormos.uk/e0/e7/e0e7773c0daf0062a3401b5d59ac9636e892b294339583eb561c66de571859a8.png" x="200" width="1119" height="757"/>
+      <g data-depth="500">
+        <image href="https://i.ormos.uk/09/64/09647024989b5f406d7623ccf3dde7cf3dd1b62d336859e930448166403a4ed5.png" x="930" y="70" width="826" height="752"/>
+        <image href="https://i.ormos.uk/b3/cd/b3cd0b929eaf6494b282983ef18843faf5bb00e580d36236bb098eb7b71e9632.png" x="930" y="70" width="826" height="752"/>
+      </g>
+    </g>
+  </svg>
+  <header class="mirrodin-title">
+    <h1><span>Scars of</span> Mirrodin</h1>
+    <nav aria-label="Scars of Mirrodin" data-pagefind-ignore>
+      <a href="#excerpts">Chapter excerpts</a>
+      <a href="#stories">Stories</a>
+      <a href="#reports">War reports</a>
+    </nav>
+  </header>
+  <div class="article-body">{{ body }}</div>
+</div>
+{% else %}
+<header class="article-header">
+  <nav class="record-meta" data-pagefind-ignore>
+    <a href="{{ root_path }}">Scars of Mirrodin</a>
+    <a href="{{ root_path }}#reports">All war reports</a>
+  </nav>
+  <h1>{{ current.label }}</h1>
+  {% if current.source.get("transcriber") %}
+  <p class="byline" data-pagefind-ignore>Transcribed by {{ current.source.transcriber }} on the <a href="{{ source }}">Wizards Community forums</a></p>
+  {% endif %}
+</header>
+<div class="article-body">{{ body }}</div>
+{% endif %}
+<footer class="record-meta" data-pagefind-ignore>
+  <a href="{{ product.path }}">Scars of Mirrodin set page</a>
+  {% if home %}<a href="{{ source }}">Original Mirrodin site</a>
+  {% else %}<a href="{{ root_path }}#reports">All war reports</a>{% endif %}
+</footer>
+</article>
+{% endblock %}

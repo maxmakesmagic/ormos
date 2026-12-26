@@ -22,6 +22,7 @@ if TYPE_CHECKING:
 SET_MINISITES = {
     f"{SETS_ROUTE}/mirage/minisite/oasis": ("Mirage: Oasis", "oasis.html"),
     f"{SETS_ROUTE}/visions/minisite/oracle": ("Visions: The Oracle", "oracle.html"),
+    f"{SETS_ROUTE}/scars-of-mirrodin/minisite": ("Scars of Mirrodin", "mirrodin.html"),
 }
 
 
