@@ -159,9 +159,11 @@ Keep each article in its own [column](../content/en/articles/duelist-the-draftin
 
 Use the cover year for the directory and the `published` field. Set `duelist_issue` to the issue number and add `duelist_page` if the contents give a page number. The archive uses these fields to list the article under its issue, author, column and year.
 
+For a web feature, set `duelist_online: true` and omit `duelist_page`. The article appears under **Online features** on its issue page. Compare the text before linking it to an entry in the printed contents. For example, [issue 35](https://archive.org/details/the-duelist-35/page/n41/mode/1up) printed Eric Tam’s “Rage Against the Machine”. Wizards filed his follow-up, [“Kickstarting Your Brain”](../content/en/articles/duelist-the-drafting-table/1999/35-kickstarting-your-brain.md), under the same issue online.
+
 The [back issues](../sites/the-duelist/) use the dates and contents from Wizards' site. Link the title in the issue's Markdown file to the article. Leave an entry as plain text if the article is unavailable. Keep the original URL in `source` and record other Wizards addresses for the same page in `source_aliases` on articles or `aliases` on issues.
 
-The Interactive Encyclopedia sometimes includes a different edition of the same article. Compare the texts before you set `encyclopedia_slug` to the directory name under `/library/`. The article links to the CD edition when `site.encyclopedia_origin` is set in [config.toml](../src/ormos/config.toml).
+The [Interactive Encyclopedia](https://encyclopedia.ormos.uk/library/) sometimes includes a different edition of the same article. Compare the texts before you set `encyclopedia_slug` to the directory name under `/library/`. For example, the CD chapter [Reanimator Decks](https://encyclopedia.ormos.uk/library/reanimator-decks/) includes the original [Bring Out Your Dead](../content/en/articles/duelist-deck-deconstruction/1997/20-bring-out-your-dead.md) followed by updated decklists.
 
 ## Add a set
 

@@ -7,4 +7,4 @@ source:
 aliases:
 - http://www.wizards.com/duelist/DOL_Back_Issues.asp
 ---
-Browse the *Magic* articles from *The Duelist* by issue or [by column](#columns).
+Wizards published articles from *The Duelist* online alongside reports written for the website, including Will McDermott’s [Barcelona Diary](/columns/duelist-barcelona-diary). Browse by issue or [by column](#columns).

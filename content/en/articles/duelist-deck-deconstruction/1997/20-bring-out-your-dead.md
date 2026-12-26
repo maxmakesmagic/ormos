@@ -13,6 +13,7 @@ authors:
 - slug: bethmoursund
   name: Beth Moursund
   byline: Beth "Bethmo" Moursund
+encyclopedia_slug: reanimator-decks
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_20/20-Deck_Deconstruction.html
   wayback_url: https://web.archive.org/web/19980207235312id_/http://www.wizards.com/Duelist_Online/Issue_20/20-Deck_Deconstruction.html

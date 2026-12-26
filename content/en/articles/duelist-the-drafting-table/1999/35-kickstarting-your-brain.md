@@ -8,6 +8,7 @@ published: '1999'
 column_slug: duelist-the-drafting-table
 column: 'The Duelist: The Drafting Table'
 duelist_issue: 35
+duelist_online: true
 authors:
 - slug: eric-tam
   name: Eric Tam

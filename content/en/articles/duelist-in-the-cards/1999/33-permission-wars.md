@@ -11,6 +11,7 @@ duelist_issue: 33
 authors:
 - slug: randybuehler
   name: Randy Buehler
+encyclopedia_slug: permission-wars
 source:
   url: http://www.wizards.com/duelist/compendium/33-IntheCards.asp
   wayback_url: https://web.archive.org/web/20010212020824id_/http://www.wizards.com/duelist/compendium/33-IntheCards.asp

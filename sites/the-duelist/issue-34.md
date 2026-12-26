@@ -36,7 +36,7 @@ One-stop shopper's guide for **Magic** singles. Single card prices for everythin
 
 **Columns and Strategy**
 
-**In the Cards**<br>
+<a href="/en/articles/duelist-in-the-cards/1999/34-kobayashi-maru">**In the Cards**</a><br>
 *by Randy Buehler*<br>
 How to play to win when you're facing the "no win" scenario.
 

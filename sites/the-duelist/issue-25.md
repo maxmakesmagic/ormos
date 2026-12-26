@@ -1,5 +1,6 @@
 ---
 date: May 1998
+cover: https://i.ormos.uk/52/24/52248bba5dd88894a4318620132a8adc628a7cf3983f09879a302d6544b5efd1.jpg
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_25/Welcome.html
   wayback_url: https://web.archive.org/web/19990219114250id_/http://www.wizards.com/Duelist_Online/Issue_25/Welcome.html

@@ -1,5 +1,6 @@
 ---
 date: March 1999
+cover: https://i.ormos.uk/8c/f6/8cf64764c33ed6ade53e0fc3598918a381ac139267b250485b47113ad9b93ad9.jpg
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_35/Welcome.html
   wayback_url: https://web.archive.org/web/19990508153716id_/http://www.wizards.com/Duelist_Online/Issue_35/Welcome.html

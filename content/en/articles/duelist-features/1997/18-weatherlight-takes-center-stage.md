@@ -20,6 +20,8 @@ source:
 source_aliases:
 - http://www.wizards.com/duelist/Issue_18/Weatherlight.html
 - http://wizards.com/duelist/Issue_18/Weatherlight.html
+- http://www.wizards.com/duelist/features/weatherlight.asp
+- http://www.wizards.com/duelist/features/Weatherlight.asp
 ---
 As you probably know by now, **Magic** has a brand-new story called The <em>Weatherlight </em>Saga. Each expansion will continue the epic story until it reaches its conclusion some time from now. Last issue, we introduced you to the planning of the tale, the characters, and the first short story to get the saga rolling. This issue we present you with a summary of the story behind the *Weatherlight* expansion, plus another short story that serves as a bookend to last issue's fiction.
 

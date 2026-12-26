@@ -397,6 +397,7 @@ class Document:
     history: HistoryVersion | None = None
     duelist_issue: int | None = None
     duelist_page: int | None = None
+    duelist_online: bool = False
     encyclopedia_slug: str = ""
 
     @classmethod
@@ -410,7 +411,10 @@ class Document:
             raise ValueError(f"Expected a search exclusion reason for {metadata['id']}")
         issue = metadata.get("duelist_issue")
         page = metadata.get("duelist_page")
-        if issue is not None or page is not None:
+        online = metadata.get("duelist_online", False)
+        if not isinstance(online, bool) or (online and page is not None):
+            raise ValueError(f"Invalid Duelist online feature on {metadata['path']}")
+        if issue is not None or page is not None or online:
             if not isinstance(issue, int) or isinstance(issue, bool) or issue < 1:
                 raise ValueError(f"Invalid Duelist issue on {metadata['path']}")
             if page is not None and (
@@ -460,6 +464,7 @@ class Document:
             search_exclusion=exclusion.strip(),
             duelist_issue=issue,
             duelist_page=page,
+            duelist_online=online,
             encyclopedia_slug=component(metadata["encyclopedia_slug"])
             if "encyclopedia_slug" in metadata
             else "",

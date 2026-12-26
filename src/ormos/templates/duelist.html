@@ -19,10 +19,10 @@
   <div><h1 data-pagefind-meta="title">{{ title }}</h1>
   <p>{{ current.date }}</p></div>
 </header>
-{% if articles %}
-<h2>Magic articles</h2>
+{% for online, entries in articles | groupby("duelist_online") %}
+{% if online %}<h2 id="online">Online features</h2>{% else %}<h2>Magic articles</h2>{% endif %}
 <ol class="contents">
-{% for article in articles %}
+{% for article in entries %}
   <li>
     <div>
       <a class="series" href="{{ article.column_route() }}">{{ article.column.removeprefix("The Duelist: ") }}</a>
@@ -33,7 +33,7 @@
   </li>
 {% endfor %}
 </ol>
-{% endif %}
+{% endfor %}
 {% if body %}
 <details class="full-contents"{% if not articles %} open{% endif %}>
 <summary>Full table of contents</summary>

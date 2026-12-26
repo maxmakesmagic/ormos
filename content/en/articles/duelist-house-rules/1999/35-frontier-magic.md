@@ -11,6 +11,7 @@ duelist_issue: 35
 authors:
 - slug: david-noonan-1883bf64
   name: David Noonan
+encyclopedia_slug: frontier-magic
 source:
   url: http://www.wizards.com/duelist/compendium/35-HouseRules.asp
   wayback_url: https://web.archive.org/web/20000529112811id_/http://www.wizards.com/duelist/compendium/35-HouseRules.asp

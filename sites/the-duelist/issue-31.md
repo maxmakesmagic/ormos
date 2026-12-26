@@ -1,5 +1,6 @@
 ---
 date: November 1998
+cover: https://i.ormos.uk/b3/9e/b39eb6d7c1a455ead06a6f217edb3ae50a5947ad171460cd93dd099bf25e0db3.jpg
 source:
   url: http://www.wizards.com/Duelist_Online/Issue_31/Welcome.html
   wayback_url: https://web.archive.org/web/19990427182556id_/http://www.wizards.com/Duelist_Online/Issue_31/Welcome.html

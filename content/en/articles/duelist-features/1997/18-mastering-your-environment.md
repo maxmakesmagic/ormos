@@ -17,6 +17,8 @@ source:
   wayback_url: https://web.archive.org/web/19990506192809id_/http://www.wizards.com/Duelist_Online/Issue_18/Mastering_Your_Environment.html
   captured_at: '1999-05-06T19:28:09+00:00'
   sha256: 9820b0a0d21d63003013ef50cb8ff933023cb18ca6975a962336439d0643f91d
+source_aliases:
+- http://www.wizards.com/duelist/features/Mastering_Your_Environment.asp
 ---
 **Tracking the Trends**
 

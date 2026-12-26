@@ -1,7 +1,7 @@
 {% from "components.html" import contributor_links, link, publication_time %}
 
 {% macro issue_date(entry) -%}
-<a href="/the-duelist/issue-{{ entry.duelist_issue }}">{{ entry.year }} · #{{ entry.duelist_issue }}</a>
+<a href="/the-duelist/issue-{{ entry.duelist_issue }}{% if entry.duelist_online %}#online{% endif %}">{{ entry.year }} · #{{ entry.duelist_issue }}{% if entry.duelist_online %} Online{% endif %}</a>
 {%- endmacro %}
 
 {% macro records_list(title, records, event_labels) -%}
