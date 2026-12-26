@@ -1,0 +1,1369 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:05.600
+<v Blake Rasmussen>Hello and welcome to the Magic Story Podcast where we go behind the scenes with the people</v>
+
+00:00:05.600 --> 00:00:09.280
+<v Blake Rasmussen>who create the worlds and characters of Magic: The Gathering.</v>
+
+00:00:09.280 --> 00:00:14.880
+<v Blake Rasmussen>I'm Blake Rasmussen and today we're here to talk with Mel Li</v>
+
+00:00:14.880 --> 00:00:19.360
+<v Blake Rasmussen>who was part of the Kaladesh creative team.</v>
+
+00:00:19.360 --> 00:00:24.880
+<v Blake Rasmussen>We'll talk about the inspirations that helped create the world from the</v>
+
+00:00:24.880 --> 00:00:28.080
+<v Blake Rasmussen>worlds of science and fantasy.</v>
+
+00:00:28.080 --> 00:00:32.320
+<v Blake Rasmussen>We'll explore the Inventors' Fair, talk about what makes the Renegades tick,</v>
+
+00:00:32.320 --> 00:00:38.000
+<v Blake Rasmussen>and what mirrors Rashmi's experiences in the consulate with that of real life</v>
+
+00:00:38.000 --> 00:00:39.280
+<v Blake Rasmussen>research scientists.</v>
+
+00:00:39.280 --> 00:00:40.350
+<v Blake Rasmussen>Welcome, Mel.</v>
+
+00:00:40.350 --> 00:00:41.300
+<v Mel Li>Hi.</v>
+
+00:00:41.310 --> 00:00:42.110
+<v Blake Rasmussen>How are you doing?</v>
+
+00:00:42.110 --> 00:00:43.710
+<v Mel Li>Oh, doing pretty well, thanks.</v>
+
+00:00:43.710 --> 00:00:47.700
+<v Blake Rasmussen>Good. Are you enjoying the rollout of the world of Kaladesh?</v>
+
+00:00:47.790 --> 00:00:48.990
+<v Mel Li>Yeah, absolutely.</v>
+
+00:00:48.990 --> 00:00:51.790
+<v Mel Li>My friends and I drafted last week and it was a whole bunch of fun.</v>
+
+00:00:51.790 --> 00:00:58.030
+<v Blake Rasmussen>Yeah, when you play, do you ever do the story in your mind with the cards you pick?</v>
+
+00:00:58.030 --> 00:01:01.150
+<v Mel Li>Yeah, it's actually, I mean, more often than not,</v>
+
+00:01:01.150 --> 00:01:07.060
+<v Mel Li>I find sometimes my story desires are in direct conflict with my desires as a player.</v>
+
+00:01:07.150 --> 00:01:10.110
+<v Mel Li>Yeah, so that's always a challenge.</v>
+
+00:01:10.110 --> 00:01:14.340
+<v Blake Rasmussen>Well, let's start by talking about the consulate.</v>
+
+00:01:14.350 --> 00:01:17.310
+<v Blake Rasmussen>As we know from Chandra's origin story,</v>
+
+00:01:17.310 --> 00:01:22.750
+<v Blake Rasmussen>there was trouble on the plane even before Tezzeret, the big bad guy of this arc,</v>
+
+00:01:22.750 --> 00:01:24.020
+<v Blake Rasmussen>showed up.</v>
+
+00:01:24.650 --> 00:01:30.000
+<v Blake Rasmussen>Tell us a little bit about what the consulate wants and how they aim to achieve it.</v>
+
+00:01:30.010 --> 00:01:35.210
+<v Mel Li>Yeah, so about 60 years ago from when we joined the Planeswalkers today,</v>
+
+00:01:35.210 --> 00:01:38.810
+<v Mel Li>Kaladesh underwent what they called the Great Aether Boom.</v>
+
+00:01:38.810 --> 00:01:44.490
+<v Mel Li>And this is when the great aetherologist Avaati Vya discovered how to refine aether</v>
+
+00:01:44.490 --> 00:01:48.810
+<v Mel Li>to make these large amounts of clean energy available to the public.</v>
+
+00:01:48.810 --> 00:01:53.610
+<v Mel Li>So during this time, the consulate government wanted to own these means of aether</v>
+
+00:01:53.610 --> 00:01:55.290
+<v Mel Li>refinement and production.</v>
+
+00:01:55.290 --> 00:02:00.490
+<v Mel Li>And they decided that they wanted to be the sole owners of the facilities that collect,</v>
+
+00:02:00.490 --> 00:02:03.770
+<v Mel Li>transport, store, and distribute aether.</v>
+
+00:02:03.770 --> 00:02:09.210
+<v Mel Li>So when they did this, they tried to make sure to place all of these extensive regulations</v>
+
+00:02:09.210 --> 00:02:15.520
+<v Mel Li>to ensure that the aether was accessible to everybody, but while preserving public safety.</v>
+
+00:02:15.580 --> 00:02:18.540
+<v Mel Li>So at the same time that they're building in all these rules,</v>
+
+00:02:18.540 --> 00:02:23.260
+<v Mel Li>there's a growing number of these people who called themselves renegades who believed that</v>
+
+00:02:23.260 --> 00:02:25.660
+<v Mel Li>aether should actually be freely available,</v>
+
+00:02:25.660 --> 00:02:28.300
+<v Mel Li>that it shouldn't really come with a lot of regulations,</v>
+
+00:02:28.300 --> 00:02:32.140
+<v Mel Li>and that the government shouldn't be allowed to ration it and control it.</v>
+
+00:02:32.140 --> 00:02:34.220
+<v Mel Li>And so over time, they were kind of...</v>
+
+00:02:34.220 --> 00:02:36.860
+<v Mel Li>they were punished for demonstrating this opinion.</v>
+
+00:02:36.860 --> 00:02:39.650
+<v Mel Li>At first it was kind of subtle, and then</v>
+
+00:02:39.980 --> 00:02:43.010
+<v Mel Li>more and more aether started getting cut off,</v>
+
+00:02:43.020 --> 00:02:47.250
+<v Mel Li>in particular to this renegade neighborhood called the Weldfast.</v>
+
+00:02:47.260 --> 00:02:52.220
+<v Mel Li>So soon afterwards, the renegades felt that they were forced to turn to aether smuggling in</v>
+
+00:02:52.220 --> 00:02:55.420
+<v Mel Li>order to return the resources to that targeted area.</v>
+
+00:02:55.420 --> 00:03:00.140
+<v Mel Li>And this was really the environment that Chandra's parents, Pia and Kiran Nalaar,</v>
+
+00:03:00.140 --> 00:03:01.170
+<v Mel Li>grew up in.</v>
+
+00:03:01.790 --> 00:03:07.310
+<v Mel Li>So, a lot of this happened mostly due to the leadership of a guy</v>
+
+00:03:07.310 --> 00:03:10.900
+<v Mel Li>named Kambal, who is the consul of allocation,</v>
+
+00:03:10.910 --> 00:03:13.550
+<v Mel Li>who appeared in the Kaladesh main set.</v>
+
+00:03:13.550 --> 00:03:18.430
+<v Mel Li>And now, he has zero problems with the underhanded exchanges of consulate and Aetherborn</v>
+
+00:03:18.430 --> 00:03:22.270
+<v Mel Li>money in order to skew this distribution of government aether.</v>
+
+00:03:22.270 --> 00:03:26.350
+<v Mel Li>And this serves his purposes and the purposes of the wealthy.</v>
+
+00:03:26.350 --> 00:03:30.830
+<v Mel Li>And really, wealth has really never been something that the renegades themselves care for,</v>
+
+00:03:30.830 --> 00:03:33.230
+<v Mel Li>so that puts them at a disadvantage.</v>
+
+00:03:33.230 --> 00:03:37.710
+<v Mel Li>So, fast forward to Tezzeret's arrival, and things just escalate really quickly.</v>
+
+00:03:37.710 --> 00:03:42.350
+<v Mel Li>So, Tezzeret convinced the consulate to divert even more of this aether supply away from</v>
+
+00:03:42.350 --> 00:03:46.030
+<v Mel Li>the renegades and the weldfast and into his own experiments.</v>
+
+00:03:46.030 --> 00:03:50.670
+<v Mel Li>So, now the reins of power are firmly within the hands of someone who has a very selfish</v>
+
+00:03:50.670 --> 00:03:55.810
+<v Mel Li>agenda. And the consulate's relationship to the interests of its people really break down.</v>
+
+00:03:55.900 --> 00:04:01.020
+<v Blake Rasmussen>Okay. So it sounds like it started out essentially as a government management program of</v>
+
+00:04:01.020 --> 00:04:06.770
+<v Blake Rasmussen>resources, which is generally pretty benign and then escalated into something else.</v>
+
+00:04:06.780 --> 00:04:12.380
+<v Mel Li>Right. Really the the consulate is trying its best to care for the people that it</v>
+
+00:04:12.380 --> 00:04:14.940
+<v Mel Li>it it believes that it serves.</v>
+
+00:04:14.940 --> 00:04:20.300
+<v Mel Li>And the trouble really comes when the consulate um the power of the consulate is controlled</v>
+
+00:04:20.300 --> 00:04:21.570
+<v Mel Li>by someone else.</v>
+
+00:04:21.580 --> 00:04:25.900
+<v Blake Rasmussen>Okay. So a lot of uh um the initial steps,</v>
+
+00:04:25.900 --> 00:04:29.260
+<v Blake Rasmussen>obviously not the revol Revolution or or the Planeswalkers and stuff,</v>
+
+00:04:29.260 --> 00:04:33.980
+<v Blake Rasmussen>but a lot of the uh initial stuff came from real world inspirations.</v>
+
+00:04:33.980 --> 00:04:39.580
+<v Blake Rasmussen>Uh what kind of things did your team look at when you were creating the consulate and</v>
+
+00:04:39.580 --> 00:04:42.450
+<v Blake Rasmussen>uh bringing up the inventors fair?</v>
+
+00:04:42.610 --> 00:04:47.970
+<v Mel Li>Yeah, so a thing that was really big on our minds is that we live in this really</v>
+
+00:04:47.970 --> 00:04:52.690
+<v Mel Li>fascinating age where there's all of this information freely available on the internet.</v>
+
+00:04:52.690 --> 00:04:57.570
+<v Mel Li>And so there's this whole like DIY or do-it-yourself kind of attitude.</v>
+
+00:04:57.570 --> 00:05:02.210
+<v Mel Li>And there's some really amazing projects that people every day at home can do that we never</v>
+
+00:05:02.210 --> 00:05:04.530
+<v Mel Li>would have thought possible a few years ago.</v>
+
+00:05:04.530 --> 00:05:09.090
+<v Mel Li>And then just as individuals, we can share all these experiences and we can learn from</v>
+
+00:05:09.090 --> 00:05:15.250
+<v Mel Li>others on how to improve our cooking, our gaming skills, building stuff.</v>
+
+00:05:15.250 --> 00:05:17.890
+<v Mel Li>And a lot of people have referred to this as the maker movement.</v>
+
+00:05:17.890 --> 00:05:22.440
+<v Mel Li>So we really wanted to express this in our own new setting.</v>
+
+00:05:22.970 --> 00:05:27.770
+<v Mel Li>And also the feeling of being an inventor is the way that a lot of us in Creative talk</v>
+
+00:05:27.770 --> 00:05:31.530
+<v Mel Li>about magic and the way that we feel about magic and making decks.</v>
+
+00:05:31.530 --> 00:05:32.080
+<v Mel Li>So</v>
+
+00:05:32.970 --> 00:05:38.010
+<v Mel Li>we actually have these commander days where we all play together on Fridays and we're huge</v>
+
+00:05:38.010 --> 00:05:39.130
+<v Mel Li>commander players.</v>
+
+00:05:39.130 --> 00:05:43.290
+<v Mel Li>And there's really nothing like putting the pieces to your crazy commander deck,</v>
+
+00:05:43.290 --> 00:05:44.560
+<v Mel Li>whether it's like this</v>
+
+00:05:45.290 --> 00:05:51.290
+<v Mel Li>crazy mill deck, James, or this land recycling deck, Ari, or this like...</v>
+
+00:05:51.290 --> 00:05:55.600
+<v Mel Li>this machine that pumps out giant monsters, Doug.</v>
+
+00:05:55.610 --> 00:05:59.690
+<v Mel Li>And you put this machine together and you just watch it run and it's so much fun to do</v>
+
+00:05:59.690 --> 00:06:03.610
+<v Mel Li>that. And you're seeing everything fall into place.</v>
+
+00:06:03.610 --> 00:06:04.160
+<v Mel Li>And</v>
+
+00:06:04.490 --> 00:06:08.570
+<v Mel Li>when we talk about things like tuning decks, I really think about it like tuning a real</v>
+
+00:06:08.570 --> 00:06:09.880
+<v Mel Li>life machine.</v>
+
+00:06:09.880 --> 00:06:14.280
+<v Mel Li>And we wanted a world where we could really capture this thrill of creating something and</v>
+
+00:06:14.280 --> 00:06:15.560
+<v Mel Li>sharing it with other people.</v>
+
+00:06:15.560 --> 00:06:19.150
+<v Mel Li>And to me, that's so much of what magic's about.</v>
+
+00:06:20.360 --> 00:06:24.040
+<v Mel Li>So yeah, we really wanted to bring out those kinds of feelings.</v>
+
+00:06:24.040 --> 00:06:26.430
+<v Blake Rasmussen>Okay. What's your commander?</v>
+
+00:06:26.440 --> 00:06:30.760
+<v Mel Li>My commander, I like to call it Grenzo's Dungeon Pals.</v>
+
+00:06:30.760 --> 00:06:34.600
+<v Mel Li>Okay. So I really like playing Grenzo, Dungeon Warden.</v>
+
+00:06:34.600 --> 00:06:39.080
+<v Mel Li>And I guess it should actually be called Grenzo's Value Dungeon Pals.</v>
+
+00:06:39.080 --> 00:06:44.120
+<v Mel Li>Because really all he does is he likes to go randomly search through his dungeon to find</v>
+
+00:06:44.120 --> 00:06:46.760
+<v Mel Li>friends with power of three or less normally.</v>
+
+00:06:46.760 --> 00:06:47.790
+<v Mel Li>Okay.</v>
+
+00:06:48.200 --> 00:06:49.790
+<v Blake Rasmussen>And you guys play every Friday?</v>
+
+00:06:49.790 --> 00:06:50.750
+<v Mel Li>Oh, we try to.</v>
+
+00:06:50.750 --> 00:06:54.030
+<v Mel Li>We try to. It's one of the things I look forward to every week.</v>
+
+00:06:54.030 --> 00:06:55.140
+<v Blake Rasmussen>Nice.</v>
+
+00:06:55.550 --> 00:06:57.390
+<v Blake Rasmussen>So let's get back to the Inventors' Fair.</v>
+
+00:06:57.390 --> 00:07:01.550
+<v Blake Rasmussen>Did you yourself participate in any science fairs or anything like that when you were</v>
+
+00:07:01.550 --> 00:07:02.270
+<v Blake Rasmussen>younger?</v>
+
+00:07:02.270 --> 00:07:07.870
+<v Mel Li>Yeah, I mean, I was actually a professional scientist/slash engineer for about nine years</v>
+
+00:07:07.870 --> 00:07:09.700
+<v Mel Li>before I started wizarding.</v>
+
+00:07:09.950 --> 00:07:13.070
+<v Mel Li>And I actually went to a bunch of science conferences during that time.</v>
+
+00:07:13.070 --> 00:07:19.070
+<v Mel Li>And it used to crack me up how I'd spend a weekend at PAX and I'd be like in costume,</v>
+
+00:07:19.070 --> 00:07:20.750
+<v Mel Li>I'd be, you know, fanning out.</v>
+
+00:07:20.750 --> 00:07:23.390
+<v Mel Li>And then like a month later, I'd show up at the same venue,</v>
+
+00:07:23.390 --> 00:07:27.070
+<v Mel Li>but I'd be talking about like blood diagnostics with professional scientists.</v>
+
+00:07:27.070 --> 00:07:31.620
+<v Mel Li>And it's so funny to me because there's so much like regular gaming conventions.</v>
+
+00:07:31.910 --> 00:07:36.870
+<v Mel Li>So like you get the same awkward feels going up to some fancy scientist as I would like</v>
+
+00:07:36.870 --> 00:07:42.220
+<v Mel Li>going up and seeing like a pro player or you know some magic celebrity like Maria and Megan</v>
+
+00:07:42.230 --> 00:07:44.470
+<v Mel Li>or like Reid Duke or Melissa DeTora.</v>
+
+00:07:44.470 --> 00:07:47.590
+<v Mel Li>P.S. That one's really awkward because I work with her and every time I see her I'm like,</v>
+
+00:07:47.590 --> 00:07:49.750
+<v Mel Li>oh my god, it's actually Melissa DeTora.</v>
+
+00:07:49.750 --> 00:07:54.390
+<v Mel Li>But anyway, there's also like, you know, panels and exhibit floors and that kind of thing.</v>
+
+00:07:54.390 --> 00:07:57.020
+<v Mel Li>Only instead of cards and comics, you see like</v>
+
+00:07:57.350 --> 00:08:02.550
+<v Mel Li>you know like a coronary stent or some like pumping system and you know come to think of it</v>
+
+00:08:02.550 --> 00:08:06.790
+<v Mel Li>it it is kind of like the lower fantasy version of the inventor's fair you know you're like</v>
+
+00:08:06.790 --> 00:08:10.220
+<v Mel Li>going around and seeing people's amazing inventions.</v>
+
+00:08:11.310 --> 00:08:15.950
+<v Mel Li>And I guess like as far as like a fair or something, like with the diagnostic stuff,</v>
+
+00:08:15.950 --> 00:08:18.270
+<v Mel Li>I used to work a lot with microcontrollers.</v>
+
+00:08:18.270 --> 00:08:22.670
+<v Mel Li>So there's this big convention for the maker movement, and it's called the Maker Fair.</v>
+
+00:08:22.670 --> 00:08:26.260
+<v Mel Li>And they celebrate a lot of DIY makers.</v>
+
+00:08:27.310 --> 00:08:27.860
+<v Mel Li>And</v>
+
+00:08:28.190 --> 00:08:33.150
+<v Mel Li>so these people who make Arduino, which is this consumer-based microcontroller,</v>
+
+00:08:33.150 --> 00:08:36.260
+<v Mel Li>a lot of cosplayers actually use it to make their lights work.</v>
+
+00:08:36.430 --> 00:08:41.950
+<v Mel Li>They invited me over, and so I made a motorized interactive costume</v>
+
+00:08:41.950 --> 00:08:46.750
+<v Mel Li>thing for them. So I got to go to a couple maker fairs, one of them in Rome,</v>
+
+00:08:46.750 --> 00:08:47.710
+<v Mel Li>which was pretty cool.</v>
+
+00:08:47.710 --> 00:08:48.660
+<v Blake Rasmussen>Very cool.</v>
+
+00:08:49.050 --> 00:08:55.130
+<v Blake Rasmussen>So, when the creative team was talking about the Inventors' Fair and sculpting</v>
+
+00:08:55.130 --> 00:08:59.210
+<v Blake Rasmussen>what that looked like, did they lean on you a lot for your experiences and those types of</v>
+
+00:08:59.210 --> 00:09:00.000
+<v Blake Rasmussen>things?</v>
+
+00:09:00.090 --> 00:09:05.050
+<v Mel Li>It was surreal, actually, because I remember that was one of the first worlds that I worked</v>
+
+00:09:05.050 --> 00:09:07.290
+<v Mel Li>on, and it was in progress when I got there.</v>
+
+00:09:07.290 --> 00:09:08.970
+<v Mel Li>And so, they were giving me the top line.</v>
+
+00:09:08.970 --> 00:09:11.370
+<v Mel Li>They were like, It's crazy, Engineer World.</v>
+
+00:09:11.370 --> 00:09:13.130
+<v Mel Li>And I'm like, No, you guys are pranking me.</v>
+
+00:09:13.130 --> 00:09:16.090
+<v Mel Li>Like, this feels so dead on.</v>
+
+00:09:16.090 --> 00:09:20.090
+<v Mel Li>But yeah, I had a great time just answering questions and stuff.</v>
+
+00:09:20.090 --> 00:09:22.170
+<v Mel Li>And yeah, it was a lot of fun.</v>
+
+00:09:22.170 --> 00:09:23.200
+<v Blake Rasmussen>Okay.</v>
+
+00:09:24.330 --> 00:09:30.240
+<v Blake Rasmussen>One of the characters to come out of Kaladesh that's become kind of a fan favorite</v>
+
+00:09:30.330 --> 00:09:36.480
+<v Blake Rasmussen>is Dovin Baan, especially for how he represents the consulate and how he seems</v>
+
+00:09:36.730 --> 00:09:41.770
+<v Blake Rasmussen>Kind of, I guess if you put him on the lawful neutral good scale,</v>
+
+00:09:41.770 --> 00:09:46.410
+<v Blake Rasmussen>he seems kind of lawful neutral, but he ends up as a bad guy sometimes.</v>
+
+00:09:46.410 --> 00:09:52.240
+<v Blake Rasmussen>So, what can you tell us about how the creative team concepted him and how he came to be?</v>
+
+00:09:52.250 --> 00:09:55.210
+<v Mel Li>Yeah, he's actually one of my favorite types of villains.</v>
+
+00:09:55.210 --> 00:09:57.610
+<v Mel Li>And, you know, there's all kinds of story villains,</v>
+
+00:09:57.610 --> 00:10:02.010
+<v Mel Li>and certainly Magic likes variety in both its villains and its heroes.</v>
+
+00:10:02.010 --> 00:10:07.850
+<v Mel Li>And Dovin is a great, you know, single-person representation of the consulate itself.</v>
+
+00:10:07.850 --> 00:10:11.210
+<v Mel Li>He's not really by nature a bad guy, just like you said.</v>
+
+00:10:11.210 --> 00:10:14.010
+<v Mel Li>In fact, he has some really admirable qualities.</v>
+
+00:10:14.010 --> 00:10:17.530
+<v Mel Li>He cares really deeply for the city of Ghirapur, and he, you know,</v>
+
+00:10:17.530 --> 00:10:20.360
+<v Mel Li>he personally just wants everything to move smoothly.</v>
+
+00:10:20.360 --> 00:10:24.920
+<v Mel Li>He's a man of principle and really considerable technical skills.</v>
+
+00:10:24.920 --> 00:10:30.280
+<v Mel Li>And his one flaw, if you could call it that, is just that he dislikes disorder.</v>
+
+00:10:30.280 --> 00:10:32.360
+<v Mel Li>He doesn't like revolution either.</v>
+
+00:10:32.360 --> 00:10:37.240
+<v Mel Li>So he's much more likely to want to stick with whoever holds the greatest authority at the</v>
+
+00:10:37.240 --> 00:10:38.030
+<v Mel Li>time.</v>
+
+00:10:38.760 --> 00:10:43.230
+<v Mel Li>In the colour pie sense, he's very orderly and hierarchical.</v>
+
+00:10:43.800 --> 00:10:48.680
+<v Mel Li>So, you know, he's much more likely to follow people like Tezzeret,</v>
+
+00:10:48.680 --> 00:10:50.760
+<v Mel Li>who are these figures of authority.</v>
+
+00:10:50.760 --> 00:10:54.840
+<v Mel Li>And he's the kind of character that I personally love a lot,</v>
+
+00:10:54.840 --> 00:10:59.640
+<v Mel Li>and I think our whole team loves to create, because his, you know, villainy, quote unquote,</v>
+
+00:10:59.640 --> 00:11:05.730
+<v Mel Li>springs from this, like, morally ambiguous situation that readers can really identify with.</v>
+
+00:11:05.730 --> 00:11:10.520
+<v Mel Li>Dovin is powerful and gifted, but his flaw, if anything,</v>
+
+00:11:10.530 --> 00:11:12.690
+<v Mel Li>is that he's also not the type to raise a fuss.</v>
+
+00:11:12.690 --> 00:11:17.170
+<v Mel Li>And I think we've all been in that situation before and can sort of identify with the way</v>
+
+00:11:17.170 --> 00:11:18.360
+<v Mel Li>that he feels.</v>
+
+00:11:19.810 --> 00:11:24.440
+<v Blake Rasmussen>How early in the process are characters like Dovin created?</v>
+
+00:11:24.450 --> 00:11:27.330
+<v Mel Li>Dovin came along pretty early in the set.</v>
+
+00:11:27.330 --> 00:11:33.960
+<v Mel Li>We really liked him as representing a lot of the qualities of the consulate himself.</v>
+
+00:11:34.690 --> 00:11:39.890
+<v Mel Li>We figured he was probably a vedalken to go with his power suite as this very discerning</v>
+
+00:11:39.890 --> 00:11:42.840
+<v Mel Li>ivory tower academic type.</v>
+
+00:11:43.570 --> 00:11:49.170
+<v Mel Li>As a side note, vedalken on Kaladesh uniquely have six fingers because we figured that in</v>
+
+00:11:49.170 --> 00:11:54.140
+<v Mel Li>an inventor world it's a big deal to have superior dexterity like that.</v>
+
+00:11:54.140 --> 00:11:56.540
+<v Mel Li>Now we really like this idea during world building,</v>
+
+00:11:56.540 --> 00:11:59.900
+<v Mel Li>but it did cause us some headaches when we were doing art review and we were going through</v>
+
+00:11:59.900 --> 00:12:03.090
+<v Mel Li>and counting the fingers on each of the art pieces.</v>
+
+00:12:03.420 --> 00:12:08.860
+<v Blake Rasmussen>Okay. So characters like Dovin, the rest of Kaladesh, at first blush,</v>
+
+00:12:08.860 --> 00:12:10.530
+<v Blake Rasmussen>everything seems kinda great.</v>
+
+00:12:10.540 --> 00:12:15.900
+<v Blake Rasmussen>It's a big, shiny, happy world that on the surface is there's cool inventions,</v>
+
+00:12:15.900 --> 00:12:21.500
+<v Blake Rasmussen>there's thopters flying around, it's all really, really neat and fantastic looking.</v>
+
+00:12:21.500 --> 00:12:25.730
+<v Blake Rasmussen>Did you guys struggle at all painting the consulate as the bad guys?</v>
+
+00:12:25.980 --> 00:12:26.940
+<v Mel Li>I mean, I think you're right.</v>
+
+00:12:26.940 --> 00:12:29.820
+<v Mel Li>It is a really great place and it's full of amazing things.</v>
+
+00:12:29.820 --> 00:12:34.540
+<v Mel Li>But, you know, just like Dovin, I don't think that the consulate is really bad per se,</v>
+
+00:12:34.540 --> 00:12:36.940
+<v Mel Li>but I think it does show that these, you know,</v>
+
+00:12:36.940 --> 00:12:42.300
+<v Mel Li>authoritarian shades that can be really unpleasant for people who don't want to conform to</v>
+
+00:12:42.300 --> 00:12:47.010
+<v Mel Li>its rules. So, you can think of the consulate as kind of this over-protective parent.</v>
+
+00:12:47.010 --> 00:12:51.490
+<v Mel Li>And the danger is really when it might drift to represent its own interests and not the</v>
+
+00:12:51.490 --> 00:12:55.240
+<v Mel Li>interests of the people that it's supposed to be there to protect and represent.</v>
+
+00:12:56.130 --> 00:12:58.520
+<v Blake Rasmussen>And I thought that was really well done</v>
+
+00:12:58.850 --> 00:13:02.370
+<v Blake Rasmussen>when we have this story, and I'm drawing a blank on the name of it,</v>
+
+00:13:02.370 --> 00:13:05.330
+<v Blake Rasmussen>but where Gideon struggled with, why are we there?</v>
+
+00:13:05.330 --> 00:13:07.560
+<v Blake Rasmussen>Why are we fighting the government?</v>
+
+00:13:08.130 --> 00:13:09.170
+<v Blake Rasmussen>Why are we doing this?</v>
+
+00:13:09.170 --> 00:13:11.000
+<v Blake Rasmussen>We're not necessarily</v>
+
+00:13:11.410 --> 00:13:13.730
+<v Blake Rasmussen>helping some people, but we're hurting others.</v>
+
+00:13:13.730 --> 00:13:14.280
+<v Blake Rasmussen>And</v>
+
+00:13:14.690 --> 00:13:17.570
+<v Blake Rasmussen>he struggled with, they're not that bad.</v>
+
+00:13:17.570 --> 00:13:18.770
+<v Blake Rasmussen>Why are we doing this?</v>
+
+00:13:18.770 --> 00:13:23.800
+<v Mel Li>Yeah, and Gideon, in particular, is one of those guys who really values.</v>
+
+00:13:24.580 --> 00:13:25.530
+<v Mel Li>You know,</v>
+
+00:13:25.940 --> 00:13:28.820
+<v Mel Li>systems of order and safety,</v>
+
+00:13:28.820 --> 00:13:32.100
+<v Mel Li>and a lot of the same things that the consulate believes in.</v>
+
+00:13:32.100 --> 00:13:36.900
+<v Mel Li>So it is a struggle for him to figure out when is it right to speak out against things that</v>
+
+00:13:36.900 --> 00:13:38.730
+<v Mel Li>you perceive as being wrong.</v>
+
+00:13:39.300 --> 00:13:43.300
+<v Blake Rasmussen>Well, and there were some other characters that came out of the consulate and turned a</v>
+
+00:13:43.300 --> 00:13:47.620
+<v Blake Rasmussen>little bit, including Rashmi, who's a pretty central character to come out of the</v>
+
+00:13:47.620 --> 00:13:51.130
+<v Blake Rasmussen>consulate, who ultimately joins the renegades.</v>
+
+00:13:51.140 --> 00:13:54.900
+<v Blake Rasmussen>Can you talk a little bit about where the inspiration for Rashmi came from and her life in</v>
+
+00:13:54.900 --> 00:13:55.940
+<v Blake Rasmussen>the consulate?</v>
+
+00:13:55.940 --> 00:14:00.900
+<v Mel Li>Yeah, I think Rashmi really represents well the, I guess,</v>
+
+00:14:00.900 --> 00:14:03.140
+<v Mel Li>like a real-world career scientist.</v>
+
+00:14:03.140 --> 00:14:07.300
+<v Mel Li>So Kimberly Kreines wrote a lot of her character in our fiction,</v>
+
+00:14:07.300 --> 00:14:10.340
+<v Mel Li>and Kimberly herself was a professional scientist for a while.</v>
+
+00:14:10.340 --> 00:14:11.690
+<v Mel Li>So I think she.</v>
+
+00:14:12.040 --> 00:14:17.560
+<v Mel Li>She understands a lot of the struggle between do I want to have all</v>
+
+00:14:17.560 --> 00:14:20.520
+<v Mel Li>the funding to do all the things I've ever wanted,</v>
+
+00:14:20.520 --> 00:14:23.870
+<v Mel Li>but not actually get to study the thing that I want.</v>
+
+00:14:24.120 --> 00:14:25.150
+<v Mel Li>So I think</v>
+
+00:14:27.000 --> 00:14:31.960
+<v Mel Li>we feel pretty deeply Rashmi's struggle between her passion for her work and the promise of</v>
+
+00:14:31.960 --> 00:14:35.560
+<v Mel Li>this career where she can have all the tools and resources that she wants,</v>
+
+00:14:35.560 --> 00:14:37.240
+<v Mel Li>but with a lot less freedom.</v>
+
+00:14:37.240 --> 00:14:40.600
+<v Mel Li>And I think regardless of whether or not you work in science,</v>
+
+00:14:40.600 --> 00:14:45.480
+<v Mel Li>I think the struggle between money versus happiness is pretty real wherever you're working</v>
+
+00:14:45.480 --> 00:14:46.270
+<v Mel Li>at.</v>
+
+00:14:46.280 --> 00:14:48.110
+<v Blake Rasmussen>Yep, absolutely.</v>
+
+00:14:49.550 --> 00:14:53.230
+<v Blake Rasmussen>Rashmi isn't kind of what we think of when we think of a renegade.</v>
+
+00:14:53.230 --> 00:14:57.230
+<v Blake Rasmussen>She's a scientist where we got a lot of the renegades where when we first saw them,</v>
+
+00:14:57.230 --> 00:14:59.390
+<v Blake Rasmussen>they were smashing things and stealing things.</v>
+
+00:14:59.390 --> 00:15:03.460
+<v Blake Rasmussen>And of course, our first introduction to them was Chandra's parents.</v>
+
+00:15:04.030 --> 00:15:08.590
+<v Blake Rasmussen>Can you talk a little bit about how the renegades were initially concepted?</v>
+
+00:15:08.590 --> 00:15:11.460
+<v Blake Rasmussen>And kind of like we asked about the consulate,</v>
+
+00:15:11.630 --> 00:15:14.510
+<v Blake Rasmussen>what did they want and how did they aim to achieve it?</v>
+
+00:15:14.510 --> 00:15:19.150
+<v Mel Li>Yeah, and I don't even think Rashmi herself thinks of herself as a renegade.</v>
+
+00:15:19.150 --> 00:15:22.590
+<v Mel Li>I think she's a little bit too, you know, going back to the D&amp;D references,</v>
+
+00:15:22.590 --> 00:15:24.180
+<v Mel Li>she's a little too lawful good</v>
+
+00:15:25.630 --> 00:15:27.860
+<v Mel Li>for us to really call her a renegade.</v>
+
+00:15:28.130 --> 00:15:32.370
+<v Mel Li>So, I think that title is a lot more apt for people like her friend Saheeli.</v>
+
+00:15:32.370 --> 00:15:37.170
+<v Mel Li>And these are people who don't think as much about the theory of things like Rashmi does.</v>
+
+00:15:37.170 --> 00:15:40.690
+<v Mel Li>Saheeli just likes to invent and build because it feels right.</v>
+
+00:15:40.690 --> 00:15:43.490
+<v Mel Li>And those are the kinds of people that the renegades are.</v>
+
+00:15:43.490 --> 00:15:48.290
+<v Mel Li>They're less about the thinking part and more about the thrill of creating.</v>
+
+00:15:48.290 --> 00:15:48.840
+<v Mel Li>And</v>
+
+00:15:49.730 --> 00:15:54.450
+<v Mel Li>you know, the renegades were a chance for us to really show off a side of red that we don't</v>
+
+00:15:54.450 --> 00:15:57.970
+<v Mel Li>often see, and that's this compassionate, empathic side,</v>
+
+00:15:57.970 --> 00:15:59.650
+<v Mel Li>where they all care for each other.</v>
+
+00:15:59.650 --> 00:16:03.240
+<v Mel Li>And really, what they want to do is to create art.</v>
+
+00:16:03.650 --> 00:16:08.930
+<v Mel Li>Create these welcoming environments for each other and to care for one another and create a</v>
+
+00:16:08.930 --> 00:16:10.280
+<v Mel Li>community. And</v>
+
+00:16:10.690 --> 00:16:13.730
+<v Mel Li>that was a really fun side for us to show of red,</v>
+
+00:16:13.730 --> 00:16:18.370
+<v Mel Li>which is typically shown as very destructive or warlike.</v>
+
+00:16:18.370 --> 00:16:23.810
+<v Mel Li>And for us, it was a really interesting angle to spin renegades in.</v>
+
+00:16:23.810 --> 00:16:27.400
+<v Blake Rasmussen>Yeah, I think back on Doug Beyer,</v>
+
+00:16:28.210 --> 00:16:31.650
+<v Blake Rasmussen>I believe this was his preview card was Cathartic Reunion.</v>
+
+00:16:31.650 --> 00:16:35.560
+<v Blake Rasmussen>Yes, yeah. And he talked a lot about making red.</v>
+
+00:16:35.890 --> 00:16:40.200
+<v Blake Rasmussen>Red has always been about emotion, but it's typically been portrayed as.</v>
+
+00:16:40.340 --> 00:16:42.730
+<v Blake Rasmussen>Angry or irrational or</v>
+
+00:16:43.380 --> 00:16:43.930
+<v Blake Rasmussen>just</v>
+
+00:16:44.500 --> 00:16:46.980
+<v Blake Rasmussen>acting outside its own head,</v>
+
+00:16:46.980 --> 00:16:50.650
+<v Blake Rasmussen>where there are a whole spectrum of emotions that it can embrace.</v>
+
+00:16:50.660 --> 00:16:56.340
+<v Mel Li>Yeah, and we really tried to highlight that within the stories of the block</v>
+
+00:16:56.340 --> 00:17:00.660
+<v Mel Li>as well. The story of Kaladesh is a much more personal story than, for example,</v>
+
+00:17:00.660 --> 00:17:04.820
+<v Mel Li>the Eldrazi arc, which is a lot about war and greater conflicts.</v>
+
+00:17:04.820 --> 00:17:09.540
+<v Mel Li>But a lot of Kaladesh centers around the way that Chandra feels about her home and her</v>
+
+00:17:09.540 --> 00:17:15.050
+<v Mel Li>family and this, you know, this city that she's kind of at odds with.</v>
+
+00:17:15.210 --> 00:17:18.490
+<v Mel Li>And what do you do when you're not allowed your freedom?</v>
+
+00:17:18.490 --> 00:17:22.160
+<v Mel Li>So, a lot more like abstract personal questions like that</v>
+
+00:17:22.570 --> 00:17:24.170
+<v Mel Li>versus like monster punching.</v>
+
+00:17:24.170 --> 00:17:26.810
+<v Mel Li>And we still have face punching, that's for sure.</v>
+
+00:17:26.810 --> 00:17:29.680
+<v Blake Rasmussen>You can't have a magic story without some face punching.</v>
+
+00:17:29.690 --> 00:17:33.600
+<v Mel Li>It is fun to write the action stories, and I'm sure Doug will attest to that.</v>
+
+00:17:34.570 --> 00:17:37.610
+<v Blake Rasmussen>Now, I'm trying to picture in my head,</v>
+
+00:17:37.610 --> 00:17:41.690
+<v Blake Rasmussen>you're talking about all these traits of these characters and thinking them as lawful,</v>
+
+00:17:41.690 --> 00:17:45.520
+<v Blake Rasmussen>good, lawful, neutral, or what their aims are.</v>
+
+00:17:46.410 --> 00:17:48.330
+<v Blake Rasmussen>How do you come up with this stuff?</v>
+
+00:17:48.330 --> 00:17:51.920
+<v Blake Rasmussen>So, when you come up with real-world examples for inspiration,</v>
+
+00:17:52.490 --> 00:17:54.880
+<v Blake Rasmussen>How does the team go about utilizing them?</v>
+
+00:17:54.890 --> 00:18:00.800
+<v Blake Rasmussen>In my head, I'm picturing a giant whiteboard with evil science fair scribbled on it.</v>
+
+00:18:01.130 --> 00:18:02.560
+<v Blake Rasmussen>I mean, is that close?</v>
+
+00:18:03.450 --> 00:18:05.370
+<v Mel Li>So, alright, okay.</v>
+
+00:18:05.370 --> 00:18:09.200
+<v Mel Li>So, this trope of evil scientists just kills me.</v>
+
+00:18:09.610 --> 00:18:14.330
+<v Mel Li>So, this is something that we tried really hard to dispel in this block.</v>
+
+00:18:14.330 --> 00:18:18.720
+<v Mel Li>I mean, personally, it's just one of my pet peeves, because you watch these movies and</v>
+
+00:18:19.610 --> 00:18:21.690
+<v Mel Li>some James Bond movie or something.</v>
+
+00:18:21.690 --> 00:18:24.010
+<v Mel Li>And the villain is like this, this, you know,</v>
+
+00:18:24.010 --> 00:18:29.690
+<v Mel Li>this evil scientist trope where he just wants to create biohazardous weapons</v>
+
+00:18:29.690 --> 00:18:32.880
+<v Mel Li>or some kind of, yeah, it's usually some kind of planet's mashed weapons.</v>
+
+00:18:33.530 --> 00:18:35.520
+<v Mel Li>But, you know, everybody,</v>
+
+00:18:36.330 --> 00:18:38.970
+<v Mel Li>if anything, the people of Kaladesh, on the other hand,</v>
+
+00:18:38.970 --> 00:18:42.870
+<v Mel Li>just really love making stuff and they just want to understand the world around him.</v>
+
+00:18:42.870 --> 00:18:47.350
+<v Mel Li>And these are very human desires, and we wanted to make sure that that wasn't portrayed in</v>
+
+00:18:47.350 --> 00:18:53.580
+<v Mel Li>a way that was negative, which I feel like a lot of that evil scientist trope deals with.</v>
+
+00:18:53.990 --> 00:18:54.860
+<v Mel Li>And I think</v>
+
+00:18:55.190 --> 00:19:00.620
+<v Mel Li>the evil part in Kaladesh lies more with those who are allowed to make the decisions</v>
+
+00:19:00.710 --> 00:19:03.980
+<v Mel Li>for people on how they get to use their inventions.</v>
+
+00:19:04.470 --> 00:19:08.230
+<v Mel Li>It's people like Tezzeret who are kind of behind the scenes and saying, Hey,</v>
+
+00:19:08.230 --> 00:19:11.260
+<v Mel Li>you need to build this thing for me, or I won't give you</v>
+
+00:19:11.750 --> 00:19:16.460
+<v Mel Li>the aether that you need to make your part of the city survive.</v>
+
+00:19:16.950 --> 00:19:18.470
+<v Mel Li>So it's questions like that.</v>
+
+00:19:18.470 --> 00:19:20.550
+<v Mel Li>And frankly, I hope that,</v>
+
+00:19:20.550 --> 00:19:26.030
+<v Mel Li>or I like to think of Kaladesh as kind of this refutation of the evil scientist trope.</v>
+
+00:19:26.030 --> 00:19:31.790
+<v Blake Rasmussen>Okay, so it does you do bake in a lot of the feelings you the creative team</v>
+
+00:19:31.790 --> 00:19:35.940
+<v Blake Rasmussen>has towards these sorts of things and you want to change</v>
+
+00:19:36.910 --> 00:19:38.510
+<v Blake Rasmussen>how people view them.</v>
+
+00:19:38.510 --> 00:19:43.470
+<v Mel Li>Yeah, I mean I think that's actually one of the really valuable points of getting to work</v>
+
+00:19:43.470 --> 00:19:49.150
+<v Mel Li>on a creative team and to work on you know expanding people's idea of what fantasy</v>
+
+00:19:49.150 --> 00:19:49.940
+<v Mel Li>means</v>
+
+00:19:50.270 --> 00:19:55.230
+<v Mel Li>and just expanding people's idea of you know how to interpret the world around them.</v>
+
+00:19:55.230 --> 00:19:56.260
+<v Blake Rasmussen>Okay.</v>
+
+00:19:56.990 --> 00:20:02.340
+<v Blake Rasmussen>Now, Kaladesh was your first world that you worked on when you moved here and You're also</v>
+
+00:20:02.340 --> 00:20:06.820
+<v Blake Rasmussen>very big in the cosplay community and you've been doing cosplay and really cool cosplay for</v>
+
+00:20:06.820 --> 00:20:07.690
+<v Blake Rasmussen>a while.</v>
+
+00:20:08.740 --> 00:20:11.370
+<v Blake Rasmussen>Have you done any Kaladesh characters?</v>
+
+00:20:11.780 --> 00:20:14.020
+<v Mel Li>I've done a few pieces for Kaladesh.</v>
+
+00:20:14.020 --> 00:20:17.930
+<v Mel Li>And in the past, I've made a Tezzeret costume before.</v>
+
+00:20:18.340 --> 00:20:23.050
+<v Mel Li>I know he's not the most morally appealing character, but he's also pretty rad-looking.</v>
+
+00:20:23.460 --> 00:20:28.740
+<v Mel Li>And I do think there's something endearing about his sort of like competitive desire for</v>
+
+00:20:28.740 --> 00:20:32.900
+<v Mel Li>excellence. I think that's a pretty identifiable feature, but yeah,</v>
+
+00:20:32.900 --> 00:20:34.660
+<v Mel Li>he's a jerk in the way that he goes about that.</v>
+
+00:20:34.660 --> 00:20:38.530
+<v Mel Li>I probably wouldn't stab my colleagues and become a murderer for hire.</v>
+
+00:20:38.530 --> 00:20:40.130
+<v Mel Li>But you know, his arm is really cool.</v>
+
+00:20:40.130 --> 00:20:41.960
+<v Blake Rasmussen>His arm is really cool.</v>
+
+00:20:41.970 --> 00:20:46.130
+<v Mel Li>Oh, yeah. Recently, I saw that, I think it was Atlas Crafts Cosplay,</v>
+
+00:20:46.130 --> 00:20:48.850
+<v Mel Li>who did a KLD version of Tezzeret.</v>
+
+00:20:48.850 --> 00:20:52.600
+<v Mel Li>I did a Tezzeret classic from way back in the day.</v>
+
+00:20:52.610 --> 00:20:57.240
+<v Mel Li>And there's this awesome video going around of him unwrapping a pack of cosplayers</v>
+
+00:20:57.410 --> 00:20:59.640
+<v Mel Li>beforehand, and it's just so gold.</v>
+
+00:21:00.050 --> 00:21:05.170
+<v Mel Li>Anyway, yeah, I see so much of Kaladesh in the cosplay community itself.</v>
+
+00:21:05.170 --> 00:21:10.290
+<v Mel Li>It's just this idea of regular people who were driven to build these fantastic things,</v>
+
+00:21:10.290 --> 00:21:13.250
+<v Mel Li>like to try to bring their fantasies to life.</v>
+
+00:21:13.250 --> 00:21:17.490
+<v Mel Li>And I think that's such a cool and admirable thing about them.</v>
+
+00:21:17.490 --> 00:21:19.090
+<v Mel Li>And, you know, that's me too.</v>
+
+00:21:19.090 --> 00:21:21.480
+<v Mel Li>I'm just happier making stuff.</v>
+
+00:21:21.880 --> 00:21:24.120
+<v Mel Li>And I guess like individually for this block,</v>
+
+00:21:24.120 --> 00:21:27.630
+<v Mel Li>I made a Sword of Feast and Famine and a Chandra Gauntlet.</v>
+
+00:21:27.960 --> 00:21:32.670
+<v Mel Li>I really liked for this block the idea of letting a robot make my stuff.</v>
+
+00:21:33.320 --> 00:21:36.600
+<v Mel Li>So I used a lot of 3D printing kind of techniques.</v>
+
+00:21:36.600 --> 00:21:41.320
+<v Mel Li>And the files are available online if anybody wants to kind of like send them to a 3D</v>
+
+00:21:41.320 --> 00:21:43.470
+<v Mel Li>printing service and make their own.</v>
+
+00:21:43.720 --> 00:21:46.110
+<v Mel Li>I thought that was kind of a neat way to</v>
+
+00:21:47.080 --> 00:21:51.390
+<v Mel Li>personally embody some of what I thought the values of Kaladesh were.</v>
+
+00:21:52.040 --> 00:21:57.000
+<v Mel Li>And I guess like, so I actually had a few other plans for this block.</v>
+
+00:21:57.000 --> 00:21:59.710
+<v Mel Li>And cosplay in general is kind of rough because</v>
+
+00:22:00.050 --> 00:22:04.290
+<v Mel Li>You know, half or more than that of your dreams get crushed by, you know, lack of time,</v>
+
+00:22:04.290 --> 00:22:07.810
+<v Mel Li>or you ran out of resources or something, or whatever.</v>
+
+00:22:07.810 --> 00:22:11.970
+<v Mel Li>And Kaladesh in general is just pretty tough to build for because it is just crazy</v>
+
+00:22:11.970 --> 00:22:15.330
+<v Mel Li>intricate. You know, we do that on purpose because it's like, you know,</v>
+
+00:22:15.330 --> 00:22:16.930
+<v Mel Li>fantasy maker stuff.</v>
+
+00:22:16.930 --> 00:22:20.770
+<v Mel Li>And magic schedule is just, I mean, other magic cosplayers will agree.</v>
+
+00:22:20.770 --> 00:22:21.650
+<v Mel Li>It's pretty crazy.</v>
+
+00:22:21.650 --> 00:22:24.850
+<v Mel Li>So, you know, if you don't get that costume up in the first few weeks,</v>
+
+00:22:24.850 --> 00:22:29.890
+<v Mel Li>you're kind of hosed because the train of magic, you know, will just plow on without you.</v>
+
+00:22:29.890 --> 00:22:34.850
+<v Mel Li>And if you're a month, if it takes you a month, then you know, we're on to the next thing.</v>
+
+00:22:34.850 --> 00:22:37.480
+<v Mel Li>And gosh, it goes really fast.</v>
+
+00:22:37.490 --> 00:22:39.400
+<v Mel Li>So I had actually.</v>
+
+00:22:39.610 --> 00:22:42.090
+<v Mel Li>Bought a bunch of my parts, prototyped electronics,</v>
+
+00:22:42.090 --> 00:22:45.530
+<v Mel Li>and started the 3D modeling on Scrapper Champion.</v>
+
+00:22:45.530 --> 00:22:49.290
+<v Mel Li>But then I couldn't get it done in time for the pre-release, and I was just like,</v>
+
+00:22:49.290 --> 00:22:50.810
+<v Mel Li>oh my God.</v>
+
+00:22:50.810 --> 00:22:54.570
+<v Mel Li>So that was Dreams Crushed, and it was pretty sad.</v>
+
+00:22:54.570 --> 00:22:56.880
+<v Blake Rasmussen>Well, I suppose that's some of the appeal</v>
+
+00:22:57.210 --> 00:23:01.690
+<v Blake Rasmussen>of people cosplaying as Planeswalkers, because we know they'll be back.</v>
+
+00:23:01.690 --> 00:23:02.730
+<v Mel Li>We hope they will be back.</v>
+
+00:23:02.730 --> 00:23:03.770
+<v Blake Rasmussen>We hope they'll be back.</v>
+
+00:23:03.770 --> 00:23:04.410
+<v Blake Rasmussen>Sorry, Venser.</v>
+
+00:23:04.410 --> 00:23:05.610
+<v Mel Li>Who knows? Who's going to be?</v>
+
+00:23:05.610 --> 00:23:06.890
+<v Mel Li>Oh, God. Too soon, man.</v>
+
+00:23:06.890 --> 00:23:08.480
+<v Mel Li>It's always soon.</v>
+
+00:23:11.050 --> 00:23:15.040
+<v Mel Li>But yeah, I mean, that's actually a challenge, too, because, I mean,</v>
+
+00:23:15.450 --> 00:23:17.360
+<v Mel Li>it's hard for...</v>
+
+00:23:17.370 --> 00:23:21.610
+<v Mel Li>I remember before I was in the building, I didn't know who was going to be in which block,</v>
+
+00:23:21.610 --> 00:23:23.850
+<v Mel Li>and it was just a crazy shot in the dark.</v>
+
+00:23:23.850 --> 00:23:27.280
+<v Mel Li>I mean, we still have like 30 planeswalkers out there, so it's tough.</v>
+
+00:23:27.290 --> 00:23:28.250
+<v Mel Li>Struggle is real.</v>
+
+00:23:28.250 --> 00:23:29.600
+<v Blake Rasmussen>Yes, that's true.</v>
+
+00:23:30.620 --> 00:23:34.770
+<v Blake Rasmussen>So if, and this is not a spoiler alert, everyone listening,</v>
+
+00:23:34.780 --> 00:23:41.410
+<v Blake Rasmussen>this is just me asking Mel, if we were to ever return to Kaladesh,</v>
+
+00:23:41.500 --> 00:23:43.970
+<v Blake Rasmussen>what would you like to see happen?</v>
+
+00:23:44.060 --> 00:23:50.220
+<v Mel Li>Well, specific to Kaladesh, I would love to see what a consulate renegade coalition</v>
+
+00:23:50.220 --> 00:23:51.810
+<v Mel Li>government would look like.</v>
+
+00:23:52.140 --> 00:23:57.260
+<v Mel Li>So we know now that Pia is going to be the new consul of allocation, who's the, you know,</v>
+
+00:23:57.260 --> 00:24:03.100
+<v Mel Li>she's taking the place of the same guy who screwed over a lot of what happened to Kaladesh</v>
+
+00:24:03.100 --> 00:24:06.180
+<v Mel Li>in the You know, pre-Chandra years.</v>
+
+00:24:06.510 --> 00:24:10.420
+<v Mel Li>So, you know, I'd love to see how she improves</v>
+
+00:24:10.910 --> 00:24:12.190
+<v Mel Li>the consulate.</v>
+
+00:24:12.190 --> 00:24:16.030
+<v Mel Li>And she herself is a great representation of that, you know, empathic,</v>
+
+00:24:16.030 --> 00:24:17.710
+<v Mel Li>compassionate side of red.</v>
+
+00:24:17.710 --> 00:24:22.910
+<v Mel Li>And, you know, she, I think, would bring a lot of the idea of rights of the individual to</v>
+
+00:24:22.910 --> 00:24:26.190
+<v Mel Li>the consulate who cares a lot about authority of the state.</v>
+
+00:24:26.190 --> 00:24:28.350
+<v Mel Li>And, you know, Blake, I don't know about you, but you know,</v>
+
+00:24:28.350 --> 00:24:32.030
+<v Mel Li>RWU sounds like a pretty good color combination for government.</v>
+
+00:24:32.030 --> 00:24:34.670
+<v Mel Li>You know, it's pretty resonant to what we've got here.</v>
+
+00:24:34.670 --> 00:24:35.860
+<v Blake Rasmussen>Makes sense to me.</v>
+
+00:24:35.950 --> 00:24:40.430
+<v Mel Li>So, you know, and in general, though, I'm a fan of going to new places and seeing new</v>
+
+00:24:40.430 --> 00:24:45.150
+<v Mel Li>things. And sometimes they fit into reimaginings of settings like what you're describing.</v>
+
+00:24:45.150 --> 00:24:49.310
+<v Mel Li>You know, maybe we'd go back to Kaladesh someday, or maybe we'd go someplace new.</v>
+
+00:24:49.310 --> 00:24:54.110
+<v Mel Li>And, you know, sometimes that gives us an opportunity to expand what people think of when</v>
+
+00:24:54.110 --> 00:24:55.620
+<v Mel Li>they think fantasy.</v>
+
+00:24:56.090 --> 00:25:00.490
+<v Mel Li>One of the things I like about magic a lot is that it doesn't always have to be swords and</v>
+
+00:25:00.490 --> 00:25:03.600
+<v Mel Li>sorcery, even though there's a pretty healthy dose of that.</v>
+
+00:25:03.690 --> 00:25:09.120
+<v Mel Li>And then I guess like the final thing I'll say about Kaladesh is that I think that the</v>
+
+00:25:09.610 --> 00:25:15.770
+<v Mel Li>it presented, for me at least, a really interesting crossover between science and fantasy.</v>
+
+00:25:15.770 --> 00:25:18.960
+<v Mel Li>And I think that's a line that is thinner than</v>
+
+00:25:19.370 --> 00:25:21.290
+<v Mel Li>we imagine sometimes.</v>
+
+00:25:21.290 --> 00:25:26.890
+<v Mel Li>So I used to work in a place in a lab that was headed by a guy who had this amazing</v>
+
+00:25:26.890 --> 00:25:31.370
+<v Mel Li>sci-fi novel collection that he kept in his office and it wrapped all the way around the</v>
+
+00:25:31.370 --> 00:25:33.040
+<v Mel Li>office and back again.</v>
+
+00:25:33.080 --> 00:25:38.040
+<v Mel Li>And I remember, you know, a lot of us were inspired by the science and magic that we saw in</v>
+
+00:25:38.040 --> 00:25:43.160
+<v Mel Li>media, you know, whether it was Star Trek's medical bays or from the sigils from clerics in</v>
+
+00:25:43.160 --> 00:25:44.200
+<v Mel Li>D&amp;D.</v>
+
+00:25:44.200 --> 00:25:48.600
+<v Mel Li>And I think in a lot of ways, fantasy helps us, helps, you know, guide us, you know,</v>
+
+00:25:48.600 --> 00:25:49.480
+<v Mel Li>whether we're...</v>
+
+00:25:49.480 --> 00:25:53.160
+<v Mel Li>whether we're just players or whether we're like technicians in another field.</v>
+
+00:25:53.160 --> 00:25:57.000
+<v Mel Li>It helps guide us towards what's important and exciting.</v>
+
+00:25:57.000 --> 00:25:59.480
+<v Mel Li>And it's about the thrill of what's possible.</v>
+
+00:25:59.480 --> 00:26:02.040
+<v Mel Li>And that's something that changes a lot over time.</v>
+
+00:26:02.040 --> 00:26:07.080
+<v Mel Li>So to me, it makes a lot of sense for us to keep evolving what we fantasize or dream about.</v>
+
+00:26:07.080 --> 00:26:09.810
+<v Mel Li>And so I think that having magic.</v>
+
+00:26:09.810 --> 00:26:14.450
+<v Mel Li>Keep evolving the worlds that we're going to and keep changing those is actually a pretty</v>
+
+00:26:14.450 --> 00:26:16.040
+<v Mel Li>important thing to do.</v>
+
+00:26:16.450 --> 00:26:22.520
+<v Blake Rasmussen>Well, before we go, um, I want to ask you who your favorite character from Kaladesh is.</v>
+
+00:26:22.530 --> 00:26:26.920
+<v Mel Li>You can't, you can't ask me to change for my children.</v>
+
+00:26:27.010 --> 00:26:32.610
+<v Mel Li>Oh man, I mean, I personally empathize the most with Pia, I think,</v>
+
+00:26:32.610 --> 00:26:33.960
+<v Mel Li>because she's so</v>
+
+00:26:34.850 --> 00:26:37.250
+<v Mel Li>different from what we normally see from Red.</v>
+
+00:26:37.250 --> 00:26:42.440
+<v Mel Li>And I guess I like to think of myself as someone who likes to make things and also someone</v>
+
+00:26:42.610 --> 00:26:45.400
+<v Mel Li>who likes to think about feelings and</v>
+
+00:26:46.370 --> 00:26:48.930
+<v Mel Li>community interactions.</v>
+
+00:26:48.930 --> 00:26:54.210
+<v Mel Li>And for me, I think she embodies so many of the things that I love about magic itself,</v>
+
+00:26:54.210 --> 00:27:00.520
+<v Mel Li>which is a sense of community, like my playgroup, getting to build something like a deck.</v>
+
+00:27:00.630 --> 00:27:04.310
+<v Mel Li>And then getting to share that thing that I just built with other people.</v>
+
+00:27:04.310 --> 00:27:05.750
+<v Blake Rasmussen>Very cool.</v>
+
+00:27:05.750 --> 00:27:10.230
+<v Blake Rasmussen>Well, thank you very much, Mel, and thanks to the audience for joining us on this week's</v>
+
+00:27:10.230 --> 00:27:12.630
+<v Blake Rasmussen>episode of the Magic Story Podcast.</v>
+
+00:27:12.630 --> 00:27:17.110
+<v Blake Rasmussen>Next week is Modern Masters previews week, so we'll be taking that week off,</v>
+
+00:27:17.110 --> 00:27:20.150
+<v Blake Rasmussen>but we'll return the following week with another episode,</v>
+
+00:27:20.150 --> 00:27:22.310
+<v Blake Rasmussen>Taking a Peek Behind the Creative Curtain.</v>
+
+00:27:22.310 --> 00:27:24.710
+<v Blake Rasmussen>I'm Blake Rasmussen, and we'll see you then.</v>
+
+00:27:24.710 --> 00:27:25.900
+<v Blake Rasmussen>See ya!</v>

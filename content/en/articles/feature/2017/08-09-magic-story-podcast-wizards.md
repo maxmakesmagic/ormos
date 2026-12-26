@@ -74,8 +74,6 @@ Also, since people requested it, our good friend and community member Cary Thoma
 
 ##### The Magic Story Podcast: Wizards
 
-##### The Magic Story Podcast: Wizards
-
 Blake and Alison continue exploring the tribes of *Commander (2017 Edition)*, this week focusing on Wizards!
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3)
+[Listen and read the transcript](/podcasts/521c9a845d22dc9f9e6ba9515443631bdb94734313d8815daa7716c678cc9670) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3)

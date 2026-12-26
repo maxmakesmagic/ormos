@@ -1,0 +1,1357 @@
+WEBVTT
+
+00:00:00.640 --> 00:00:04.320
+<v Blake Rasmussen>Hello and welcome to the Magic Story Podcast,</v>
+
+00:00:04.320 --> 00:00:08.240
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:08.240 --> 00:00:09.680
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:09.680 --> 00:00:12.480
+<v Blake Rasmussen>I'm Blake Rasmussen and I'll be your host.</v>
+
+00:00:12.480 --> 00:00:17.600
+<v Blake Rasmussen>I'm joined today, as I often am, by story guru Alison Luhrs.</v>
+
+00:00:17.600 --> 00:00:18.240
+<v Blake Rasmussen>Hey, Alison.</v>
+
+00:00:18.240 --> 00:00:18.960
+<v Alison Luhrs>Hi, Blake.</v>
+
+00:00:18.960 --> 00:00:19.600
+<v Blake Rasmussen>How are you doing?</v>
+
+00:00:19.600 --> 00:00:20.880
+<v Alison Luhrs>I'm doing pretty good.</v>
+
+00:00:20.880 --> 00:00:24.720
+<v Blake Rasmussen>Are you excited to talk about some tribes for the Commander product?</v>
+
+00:00:24.720 --> 00:00:27.040
+<v Alison Luhrs>I'm extraordinarily excited.</v>
+
+00:00:27.040 --> 00:00:28.470
+<v Blake Rasmussen>Me too.</v>
+
+00:00:29.200 --> 00:00:34.480
+<v Blake Rasmussen>So, what we're going to do, dear listeners, is over the next five weeks,</v>
+
+00:00:34.480 --> 00:00:39.780
+<v Blake Rasmussen>we're going to be talking about the tribes of The Commander release, their stories,</v>
+
+00:00:39.780 --> 00:00:41.450
+<v Blake Rasmussen>the legends,</v>
+
+00:00:41.780 --> 00:00:44.100
+<v Blake Rasmussen>and the lore, and more.</v>
+
+00:00:44.100 --> 00:00:46.740
+<v Alison Luhrs>So, those of you at home may be wondering: hey,</v>
+
+00:00:46.740 --> 00:00:49.220
+<v Alison Luhrs>the last time that they did this sort of podcast thing,</v>
+
+00:00:49.220 --> 00:00:52.980
+<v Alison Luhrs>didn't Alison say that they were going to do more story with less gaps?</v>
+
+00:00:52.980 --> 00:00:54.100
+<v Alison Luhrs>And you are correct.</v>
+
+00:00:54.100 --> 00:00:56.420
+<v Alison Luhrs>Past Alison did say that.</v>
+
+00:00:56.420 --> 00:01:01.700
+<v Alison Luhrs>She did not know that current Alison would be that the story team's kind of in a state of</v>
+
+00:01:01.700 --> 00:01:06.330
+<v Alison Luhrs>transition right now, with one of the key goals being don't leave Alison</v>
+
+00:01:06.820 --> 00:01:10.170
+<v Alison Luhrs>sobbing from overwork under her desk.</v>
+
+00:01:10.580 --> 00:01:15.140
+<v Alison Luhrs>And as awesome as it would be to have five stories in a row over the next couple of weeks,</v>
+
+00:01:15.140 --> 00:01:19.380
+<v Alison Luhrs>unfortunately, I really don't want to die from writing four in a row like I did a couple of</v>
+
+00:01:19.380 --> 00:01:20.650
+<v Alison Luhrs>weeks ago.</v>
+
+00:01:20.740 --> 00:01:24.020
+<v Alison Luhrs>So these podcasts are meant to be informative.</v>
+
+00:01:24.020 --> 00:01:27.140
+<v Alison Luhrs>We're going to get you hyped about Commander, and we're going to talk about each of the</v>
+
+00:01:27.140 --> 00:01:29.370
+<v Alison Luhrs>ones that will be introduced in these sets.</v>
+
+00:01:29.370 --> 00:01:33.290
+<v Blake Rasmussen>And just because we're podcasting doesn't mean you're not going to get story tidbits that</v>
+
+00:01:33.290 --> 00:01:34.810
+<v Blake Rasmussen>you haven't heard before.</v>
+
+00:01:34.810 --> 00:01:40.490
+<v Blake Rasmussen>We'll be talking about each of the commander tribes as well as their legends,</v>
+
+00:01:40.490 --> 00:01:44.490
+<v Blake Rasmussen>a little bit about the legend stories, what we know, what we don't know,</v>
+
+00:01:44.490 --> 00:01:48.090
+<v Blake Rasmussen>and maybe even a few things you've never heard before from Alison.</v>
+
+00:01:48.090 --> 00:01:50.890
+<v Alison Luhrs>Yep, all of that will be in here, so listen up.</v>
+
+00:01:50.890 --> 00:01:56.080
+<v Blake Rasmussen>So we're going to start today with the Toothiest tribe, Vampires.</v>
+
+00:01:56.090 --> 00:01:58.410
+<v Blake Rasmussen>Since commander previews don't start till next week,</v>
+
+00:01:58.410 --> 00:02:01.690
+<v Blake Rasmussen>we aren't going to spend a ton of time talking about specific cards,</v>
+
+00:02:01.690 --> 00:02:07.640
+<v Blake Rasmussen>but we will talk about some of the characters you might see for the first time in C17.</v>
+
+00:02:07.640 --> 00:02:09.000
+<v Blake Rasmussen>But we will get to that.</v>
+
+00:02:09.000 --> 00:02:14.680
+<v Blake Rasmussen>Let's just start, Alison, by talking about vampires kind of generally.</v>
+
+00:02:14.680 --> 00:02:19.400
+<v Blake Rasmussen>So, in magic, vampires aren't the same across the multiverse.</v>
+
+00:02:19.400 --> 00:02:21.640
+<v Blake Rasmussen>So, Zendikar vampires are different from Innistrad,</v>
+
+00:02:21.640 --> 00:02:24.510
+<v Blake Rasmussen>vampires are different from Sengir vampires.</v>
+
+00:02:24.520 --> 00:02:28.360
+<v Blake Rasmussen>Can you talk a little bit about the different types of vampires in the multiverse?</v>
+
+00:02:28.360 --> 00:02:31.960
+<v Alison Luhrs>Sure. So, vampires vary depending on which plane you're on.</v>
+
+00:02:31.960 --> 00:02:33.960
+<v Alison Luhrs>With a lot of our main creature types,</v>
+
+00:02:33.960 --> 00:02:37.160
+<v Alison Luhrs>they're kind of different depending on what place in the multiverse you're looking at them</v>
+
+00:02:37.160 --> 00:02:42.840
+<v Alison Luhrs>at. So, Innistrad is home to some of the more familiar vampires that you'll think of if you</v>
+
+00:02:42.840 --> 00:02:45.560
+<v Alison Luhrs>think of vampires in pop culture.</v>
+
+00:02:45.560 --> 00:02:51.800
+<v Alison Luhrs>They have fangs, they look kind of pasty, and they are quite mean.</v>
+
+00:02:51.800 --> 00:02:56.280
+<v Alison Luhrs>They're the classic archetypal vampires that fit in really nicely with the horror</v>
+
+00:02:56.280 --> 00:02:58.430
+<v Alison Luhrs>trope-heavy Innistrad.</v>
+
+00:02:58.570 --> 00:03:03.930
+<v Alison Luhrs>So all of the empires on Innistrad call all the vampires from Innistrad come from one sire,</v>
+
+00:03:03.930 --> 00:03:05.210
+<v Alison Luhrs>that's Edgar Markov.</v>
+
+00:03:05.210 --> 00:03:08.810
+<v Alison Luhrs>He's the grandfather of Sorin, everybody's favorite wallflower.</v>
+
+00:03:08.810 --> 00:03:10.330
+<v Alison Luhrs>Yeah, yeah, you're welcome.</v>
+
+00:03:10.330 --> 00:03:10.970
+<v Blake Rasmussen>Thanks, Alison.</v>
+
+00:03:10.970 --> 00:03:15.690
+<v Alison Luhrs>Yeah, no problem. But those vampires are regal, extremely fancy,</v>
+
+00:03:15.690 --> 00:03:17.850
+<v Alison Luhrs>and most recognizable by their eyes.</v>
+
+00:03:17.850 --> 00:03:20.730
+<v Alison Luhrs>They have black sclera, so that white part in your eyes,</v>
+
+00:03:20.730 --> 00:03:24.330
+<v Alison Luhrs>that's all black with Innistrad vampires, and gold, silver,</v>
+
+00:03:24.330 --> 00:03:27.530
+<v Alison Luhrs>or like red irises in the middle.</v>
+
+00:03:27.530 --> 00:03:29.530
+<v Alison Luhrs>But heavy, heavy emphasis on the fancy.</v>
+
+00:03:29.530 --> 00:03:35.050
+<v Alison Luhrs>On Dominaria, Sengir vampires are all descendants of Baron Sengir on Ulgrotha and can be</v>
+
+00:03:35.050 --> 00:03:38.810
+<v Alison Luhrs>found in Aerona and in the pits of the Cabal on Otaria.</v>
+
+00:03:38.810 --> 00:03:42.080
+<v Alison Luhrs>So these vampires are very monstrous nowadays.</v>
+
+00:03:42.090 --> 00:03:44.410
+<v Alison Luhrs>They're looking pretty rough around the edges.</v>
+
+00:03:44.410 --> 00:03:47.210
+<v Alison Luhrs>On Zendikar, we have even more rough around the edges.</v>
+
+00:03:47.210 --> 00:03:50.730
+<v Alison Luhrs>These vampires are not immortal, but they do need to feed on blood.</v>
+
+00:03:50.730 --> 00:03:52.410
+<v Alison Luhrs>It doesn't have to be sentient blood.</v>
+
+00:03:52.410 --> 00:03:55.290
+<v Alison Luhrs>Sometimes they just feed on whatever critters nearby.</v>
+
+00:03:55.290 --> 00:03:59.290
+<v Alison Luhrs>And long ago, the Eldrazi warped them and adapted their anatomy for servitude.</v>
+
+00:03:59.290 --> 00:04:03.530
+<v Alison Luhrs>So they've got these hooks on them that are easily pulled them around by their shoulders.</v>
+
+00:04:03.530 --> 00:04:07.600
+<v Alison Luhrs>They physically look very different from other vampires.</v>
+
+00:04:07.610 --> 00:04:12.170
+<v Alison Luhrs>Perhaps the most different looking vampire of all of them are the vampires of Tarkir.</v>
+
+00:04:12.170 --> 00:04:16.960
+<v Alison Luhrs>They're the ones with like the huge tongue and they look really, really spooky and scary.</v>
+
+00:04:17.390 --> 00:04:22.100
+<v Alison Luhrs>Whereas on Kaladesh, their vampires aren't really like any others.</v>
+
+00:04:22.110 --> 00:04:26.510
+<v Alison Luhrs>There's a few Aetherborn that are able to draw from the life force of others,</v>
+
+00:04:26.510 --> 00:04:28.830
+<v Alison Luhrs>which kind of qualifies them as vampires.</v>
+
+00:04:28.830 --> 00:04:32.350
+<v Alison Luhrs>It's a very rare skill, and it allows them to gain a little bit more time on their</v>
+
+00:04:32.350 --> 00:04:34.430
+<v Alison Luhrs>lifetimes, but not too much.</v>
+
+00:04:34.430 --> 00:04:37.870
+<v Alison Luhrs>So no fangs for them since they don't have mouths,</v>
+
+00:04:37.870 --> 00:04:40.350
+<v Alison Luhrs>but they do live off of the life force of others.</v>
+
+00:04:40.350 --> 00:04:43.700
+<v Alison Luhrs>So it's kind of an umbrella term vampire.</v>
+
+00:04:43.710 --> 00:04:49.310
+<v Blake Rasmussen>Okay, so it sounds like there's not many singularly defining characteristics</v>
+
+00:04:49.310 --> 00:04:50.910
+<v Blake Rasmussen>about magic vampires.</v>
+
+00:04:50.910 --> 00:04:55.710
+<v Alison Luhrs>I think the closest one would be that they gain something from someone else losing</v>
+
+00:04:55.710 --> 00:04:59.460
+<v Alison Luhrs>something, which is also the definition of lifelink.</v>
+
+00:05:00.590 --> 00:05:04.030
+<v Alison Luhrs>But at its core, I think that's probably what you can drill it down to.</v>
+
+00:05:04.030 --> 00:05:06.170
+<v Alison Luhrs>And then there's a myriad of possibilities from there.</v>
+
+00:05:06.170 --> 00:05:07.440
+<v Blake Rasmussen>Okay. So</v>
+
+00:05:08.490 --> 00:05:11.770
+<v Blake Rasmussen>if that's the main thrust of what makes a vampire in magic,</v>
+
+00:05:11.770 --> 00:05:15.930
+<v Blake Rasmussen>what are the mechanics that are typically associated with magic vampires?</v>
+
+00:05:15.930 --> 00:05:20.890
+<v Alison Luhrs>So Lifelink, again, is the most obvious one, draining life in others to gain it in oneself.</v>
+
+00:05:20.890 --> 00:05:26.410
+<v Alison Luhrs>Flying is also a thing, depending on what brand of vampires in pop culture you roll</v>
+
+00:05:26.410 --> 00:05:28.890
+<v Alison Luhrs>with. Sometimes they can fly, sometimes they can't.</v>
+
+00:05:28.890 --> 00:05:30.810
+<v Alison Luhrs>And it's kind of the same with our vamps as well.</v>
+
+00:05:30.810 --> 00:05:34.410
+<v Alison Luhrs>Sometimes they're able to magically lift themselves off the ground.</v>
+
+00:05:34.410 --> 00:05:38.890
+<v Alison Luhrs>Sometimes they're able to just kind of like float up and have their parties three feet</v>
+
+00:05:38.890 --> 00:05:43.680
+<v Alison Luhrs>above the ground. And other times they're very, very much like terrestrial bound.</v>
+
+00:05:43.850 --> 00:05:48.240
+<v Alison Luhrs>But yeah, there's obviously a couple of other one-offs, but those are the two, I think,</v>
+
+00:05:48.970 --> 00:05:50.410
+<v Alison Luhrs>main mechanics for them.</v>
+
+00:05:50.410 --> 00:05:52.400
+<v Blake Rasmussen>Okay. So what...</v>
+
+00:05:53.100 --> 00:05:59.330
+<v Blake Rasmussen>What are some aspects of popular culture vampires that are found in magic vampires?</v>
+
+00:05:59.580 --> 00:06:03.180
+<v Alison Luhrs>Definitely blood draining, usually with sapient beings.</v>
+
+00:06:03.180 --> 00:06:05.980
+<v Alison Luhrs>So in pop culture, like usually in order to be a vampire,</v>
+
+00:06:05.980 --> 00:06:07.970
+<v Alison Luhrs>you have to drink the blood of humans.</v>
+
+00:06:08.060 --> 00:06:09.260
+<v Alison Luhrs>Sorry about that.</v>
+
+00:06:09.260 --> 00:06:13.180
+<v Alison Luhrs>There's a couple of times where vampires in pop culture will get around that by drinking</v>
+
+00:06:13.180 --> 00:06:15.570
+<v Alison Luhrs>the blood of animals, but they're wimps.</v>
+
+00:06:15.580 --> 00:06:16.450
+<v Alison Luhrs>And so</v>
+
+00:06:17.580 --> 00:06:18.130
+<v Alison Luhrs>those</v>
+
+00:06:18.540 --> 00:06:24.210
+<v Alison Luhrs>really classic, like troped sort of descriptors do apply to magic vampires too.</v>
+
+00:06:24.940 --> 00:06:29.410
+<v Alison Luhrs>I can pretty firmly say that you will never find a vampire in</v>
+
+00:06:29.740 --> 00:06:35.260
+<v Alison Luhrs>our world that owns an Audi and lives in the Pacific Northwest and dates human</v>
+
+00:06:35.260 --> 00:06:36.300
+<v Alison Luhrs>girls.</v>
+
+00:06:36.300 --> 00:06:37.970
+<v Alison Luhrs>But you never know.</v>
+
+00:06:38.010 --> 00:06:38.730
+<v Alison Luhrs>You never know.</v>
+
+00:06:38.730 --> 00:06:39.530
+<v Blake Rasmussen>Maybe someday.</v>
+
+00:06:39.530 --> 00:06:40.410
+<v Alison Luhrs>Maybe someday.</v>
+
+00:06:40.410 --> 00:06:42.160
+<v Alison Luhrs>Someday, someday.</v>
+
+00:06:42.650 --> 00:06:45.040
+<v Blake Rasmussen>What about ones that are not</v>
+
+00:06:45.770 --> 00:06:48.960
+<v Blake Rasmussen>besides not living in the Pacific Northwest?</v>
+
+00:06:49.130 --> 00:06:54.000
+<v Blake Rasmussen>What are some traits that magic vampires don't share with popular culture vampires?</v>
+
+00:06:54.090 --> 00:06:59.930
+<v Alison Luhrs>Usually the like aversion to holy relics is sometimes a thing.</v>
+
+00:06:59.930 --> 00:07:06.010
+<v Alison Luhrs>Sort of with Innistrad, there are a couple of symbols that do keep away specific vampires.</v>
+
+00:07:06.010 --> 00:07:11.120
+<v Alison Luhrs>But for the most part, that isn't really a rule that applies across all vampires in magic.</v>
+
+00:07:11.450 --> 00:07:14.810
+<v Alison Luhrs>Aversion to silver is also sometimes a thing.</v>
+
+00:07:14.810 --> 00:07:19.770
+<v Alison Luhrs>It's called out pretty specifically in Innistrad that certain vampires can't really deal</v>
+
+00:07:19.770 --> 00:07:21.370
+<v Alison Luhrs>with types of wood very well.</v>
+
+00:07:21.370 --> 00:07:23.530
+<v Alison Luhrs>Like there are very specific sorts of wood.</v>
+
+00:07:23.530 --> 00:07:29.200
+<v Alison Luhrs>And I think that's kind of how stakes and staking vampires came into magic's lore.</v>
+
+00:07:29.620 --> 00:07:31.780
+<v Alison Luhrs>Let's see. Seeing oneself in a mirror,</v>
+
+00:07:31.780 --> 00:07:37.130
+<v Alison Luhrs>I honestly can't think of any time that one of our vamps has seen themselves in a mirror.</v>
+
+00:07:37.620 --> 00:07:40.980
+<v Blake Rasmussen>I can't think of anything, but I wouldn't rule it out.</v>
+
+00:07:40.980 --> 00:07:43.540
+<v Alison Luhrs>Yeah, so whoever at home wants to yell at me,</v>
+
+00:07:43.540 --> 00:07:46.410
+<v Alison Luhrs>don't just yell it out at the internet instead.</v>
+
+00:07:46.980 --> 00:07:50.580
+<v Alison Luhrs>But yeah, I think those are the kind of the biggest what about turning into a bat?</v>
+
+00:07:50.580 --> 00:07:52.100
+<v Alison Luhrs>Oh, sometimes that is a thing.</v>
+
+00:07:52.100 --> 00:07:56.980
+<v Alison Luhrs>There is, I remember there is one card that does transform literally into a bat,</v>
+
+00:07:56.980 --> 00:07:59.860
+<v Alison Luhrs>which I wish we did more often, because that was always my favorite, like,</v>
+
+00:07:59.860 --> 00:08:01.540
+<v Alison Luhrs>weird power of vampires.</v>
+
+00:08:01.540 --> 00:08:04.100
+<v Alison Luhrs>Like, why, why a tiny bat?</v>
+
+00:08:04.100 --> 00:08:05.860
+<v Alison Luhrs>I don't know. I don't know.</v>
+
+00:08:05.860 --> 00:08:10.570
+<v Alison Luhrs>It's kind of weird. Maybe it's some deviation of them flying, but only like sometimes.</v>
+
+00:08:10.930 --> 00:08:11.490
+<v Blake Rasmussen>Maybe.</v>
+
+00:08:11.490 --> 00:08:13.010
+<v Alison Luhrs>What if they turned into like fruit bats?</v>
+
+00:08:13.010 --> 00:08:14.290
+<v Alison Luhrs>That would be kind of confusing.</v>
+
+00:08:14.290 --> 00:08:19.890
+<v Blake Rasmussen>Fruit bats, I could be pretty entertained by a vampire turning into a snake because both</v>
+
+00:08:19.890 --> 00:08:21.410
+<v Blake Rasmussen>of them are terrifying.</v>
+
+00:08:21.410 --> 00:08:22.610
+<v Alison Luhrs>Oh, you don't like snakes?</v>
+
+00:08:22.610 --> 00:08:24.930
+<v Alison Luhrs>I hate snakes. Oh, oh, I'm sorry.</v>
+
+00:08:24.930 --> 00:08:29.800
+<v Blake Rasmussen>It's a whole thing. I was listening to a podcast the other day that tried to say that</v>
+
+00:08:30.370 --> 00:08:32.520
+<v Blake Rasmussen>that hissing was not on purpose there.</v>
+
+00:08:32.610 --> 00:08:38.370
+<v Blake Rasmussen>Tried to say that if you understood how snakes moved, it would clear some of the fear up.</v>
+
+00:08:38.370 --> 00:08:44.050
+<v Blake Rasmussen>Oh, it's not. And so they explained how snakes moved to the best of science's ability and</v>
+
+00:08:44.050 --> 00:08:44.850
+<v Blake Rasmussen>did not help.</v>
+
+00:08:44.850 --> 00:08:49.250
+<v Alison Luhrs>Well, I feel like with our lizard brains, there's only so much that you can tell it.</v>
+
+00:08:49.250 --> 00:08:51.570
+<v Alison Luhrs>Like, hey, brain, logically, you shouldn't be scared of this,</v>
+
+00:08:51.570 --> 00:08:54.050
+<v Alison Luhrs>that your brain will still just be like, no, idiot.</v>
+
+00:08:54.050 --> 00:08:55.010
+<v Alison Luhrs>This is terrifying.</v>
+
+00:08:55.010 --> 00:08:56.770
+<v Blake Rasmussen>Terrifying. Want no part of it.</v>
+
+00:08:56.770 --> 00:08:58.360
+<v Alison Luhrs>Well, I like snakes.</v>
+
+00:08:58.490 --> 00:09:01.930
+<v Alison Luhrs>It's but I hate that we're all allowed to have irrational fears of stuff.</v>
+
+00:09:01.930 --> 00:09:02.970
+<v Alison Luhrs>Don't worry about that.</v>
+
+00:09:02.970 --> 00:09:04.160
+<v Blake Rasmussen>Irrational?</v>
+
+00:09:04.970 --> 00:09:06.240
+<v Alison Luhrs>These are terrifying.</v>
+
+00:09:07.690 --> 00:09:09.120
+<v Blake Rasmussen>Anyway,</v>
+
+00:09:09.930 --> 00:09:11.930
+<v Blake Rasmussen>so let's go back to C17.</v>
+
+00:09:11.930 --> 00:09:12.800
+<v Blake Rasmussen>Heck yeah.</v>
+
+00:09:13.210 --> 00:09:14.000
+<v Blake Rasmussen>So what</v>
+
+00:09:14.410 --> 00:09:16.970
+<v Blake Rasmussen>there are a ton of different types of vampires in magic.</v>
+
+00:09:16.970 --> 00:09:19.850
+<v Blake Rasmussen>What types will we be seeing in C17?</v>
+
+00:09:19.850 --> 00:09:22.880
+<v Alison Luhrs>We'll be seeing a tour of vampires.</v>
+
+00:09:22.890 --> 00:09:24.490
+<v Alison Luhrs>Innistrad, Zendikar.</v>
+
+00:09:24.490 --> 00:09:26.720
+<v Alison Luhrs>There's even a Tarkir vampire in there.</v>
+
+00:09:26.890 --> 00:09:28.970
+<v Alison Luhrs>Yeah, so it's a pretty good spread.</v>
+
+00:09:28.970 --> 00:09:33.130
+<v Alison Luhrs>If I get any more specific than that, I think that you guys will be able to guess which</v>
+
+00:09:33.130 --> 00:09:34.250
+<v Alison Luhrs>specific cards they are.</v>
+
+00:09:34.250 --> 00:09:35.920
+<v Alison Luhrs>So I'm not going to say anything else.</v>
+
+00:09:36.180 --> 00:09:39.700
+<v Blake Rasmussen>Well, I'm gonna let you off the leash for one of them.</v>
+
+00:09:39.700 --> 00:09:40.970
+<v Blake Rasmussen>Okay. So</v>
+
+00:09:41.780 --> 00:09:46.260
+<v Blake Rasmussen>pick a cool character that we're reintroducing in C17.</v>
+
+00:09:46.260 --> 00:09:49.050
+<v Blake Rasmussen>Maybe one that we haven't seen on a card before.</v>
+
+00:09:49.140 --> 00:09:53.220
+<v Blake Rasmussen>Maybe one that I'm leading the question into, and I already know what you're gonna say.</v>
+
+00:09:53.220 --> 00:09:54.730
+<v Alison Luhrs>Oh, I think you do.</v>
+
+00:09:54.900 --> 00:09:59.540
+<v Alison Luhrs>So one character that our fans have been asking for for forever and that we've been wanting</v>
+
+00:09:59.540 --> 00:10:05.780
+<v Alison Luhrs>to show on cards for forever is the one, the only, the grandfather of all grandfathers,</v>
+
+00:10:05.780 --> 00:10:07.300
+<v Alison Luhrs>Edgar Markov.</v>
+
+00:10:07.300 --> 00:10:09.620
+<v Blake Rasmussen>Ooh, I feel like there should be like some applied.</v>
+
+00:10:09.620 --> 00:10:10.820
+<v Alison Luhrs>Yeah, yeah, yeah, yeah.</v>
+
+00:10:10.820 --> 00:10:12.810
+<v Blake Rasmussen>Edgar Markov. Edgar Markov.</v>
+
+00:10:12.900 --> 00:10:15.300
+<v Blake Rasmussen>So tell us about Edgar Markov.</v>
+
+00:10:15.300 --> 00:10:17.210
+<v Blake Rasmussen>What do we know about him already?</v>
+
+00:10:17.220 --> 00:10:21.370
+<v Alison Luhrs>So Edgar Markov was the first vampire of Innistrad.</v>
+
+00:10:21.370 --> 00:10:27.200
+<v Alison Luhrs>Uh, so I actually like wrote down his intro because it's just so like awesome.</v>
+
+00:10:27.850 --> 00:10:33.530
+<v Alison Luhrs>Thousands of years ago, he was an alchemist seeking immortality for himself and his</v>
+
+00:10:33.530 --> 00:10:35.210
+<v Alison Luhrs>grandson Sorin.</v>
+
+00:10:35.210 --> 00:10:41.130
+<v Alison Luhrs>Encouraged by a demon, Edgar performed a dark ritual, feeding on the blood of other beings,</v>
+
+00:10:41.130 --> 00:10:44.810
+<v Alison Luhrs>and was transformed into an immortal vampire.</v>
+
+00:10:44.810 --> 00:10:47.370
+<v Alison Luhrs>He shared the secret with his most loyal subjects,</v>
+
+00:10:47.370 --> 00:10:52.890
+<v Alison Luhrs>each of whom became a founder of one of Innistrad's vampiric bloodlines and lives</v>
+
+00:10:52.890 --> 00:10:53.920
+<v Alison Luhrs>today.</v>
+
+00:10:54.810 --> 00:10:57.360
+<v Alison Luhrs>That's all I had. I should have had an anticipated</v>
+
+00:10:59.690 --> 00:11:00.330
+<v Blake Rasmussen>dollars.</v>
+
+00:11:00.330 --> 00:11:02.720
+<v Alison Luhrs>Oh, yeah, still who got it.</v>
+
+00:11:02.880 --> 00:11:05.830
+<v Alison Luhrs>Look, Ma, I'm using my degree.</v>
+
+00:11:07.200 --> 00:11:12.550
+<v Blake Rasmussen>So, why did we pick Edgar Markov to highlight in C17?</v>
+
+00:11:12.560 --> 00:11:17.830
+<v Alison Luhrs>He is one of the cards that our fans have been asking for for a really, really long time.</v>
+
+00:11:17.920 --> 00:11:20.000
+<v Alison Luhrs>Lore-wise, he's a really big deal.</v>
+
+00:11:20.000 --> 00:11:25.360
+<v Alison Luhrs>I mean, he's the granddaddy of Sorin, and he's like the papa of all vampires on Innistrad.</v>
+
+00:11:25.360 --> 00:11:27.030
+<v Alison Luhrs>That's pretty badass.</v>
+
+00:11:27.520 --> 00:11:33.280
+<v Alison Luhrs>But mostly, we just wanted to show this really classic figure in a really,</v>
+
+00:11:33.280 --> 00:11:34.950
+<v Alison Luhrs>really prominent light.</v>
+
+00:11:35.120 --> 00:11:37.110
+<v Alison Luhrs>And so, if you like,</v>
+
+00:11:37.440 --> 00:11:43.680
+<v Alison Luhrs>I am not able to share what the card does, but I can assure you that his art is amazing.</v>
+
+00:11:43.680 --> 00:11:45.440
+<v Alison Luhrs>And I brought his art description.</v>
+
+00:11:45.440 --> 00:11:46.950
+<v Alison Luhrs>Would you like to hear it?</v>
+
+00:11:46.960 --> 00:11:47.680
+<v Blake Rasmussen>I would.</v>
+
+00:11:47.680 --> 00:11:48.870
+<v Alison Luhrs>All right. So,</v>
+
+00:11:49.200 --> 00:11:51.350
+<v Alison Luhrs>I clipped out the juiciest bit for you.</v>
+
+00:11:51.560 --> 00:11:54.040
+<v Alison Luhrs>So, uh picture with your brain.</v>
+
+00:11:54.040 --> 00:11:59.400
+<v Alison Luhrs>Uh this is a glamour shot of Edgar Markov, the progenitor of all vampires on Innistrad.</v>
+
+00:11:59.400 --> 00:12:02.760
+<v Alison Luhrs>He's never been seen on cards before, but he is known as one of the most powerful</v>
+
+00:12:02.760 --> 00:12:04.680
+<v Alison Luhrs>characters on Innistrad.</v>
+
+00:12:04.680 --> 00:12:09.400
+<v Alison Luhrs>He is a tall, imposing figure in his mid-forties with long white hair drawn back away from</v>
+
+00:12:09.400 --> 00:12:13.080
+<v Alison Luhrs>his face, his golden yellow eyes with black scleras.</v>
+
+00:12:13.080 --> 00:12:17.000
+<v Alison Luhrs>His expression is both cruel and confident with an air of superiority.</v>
+
+00:12:17.000 --> 00:12:18.520
+<v Alison Luhrs>Think Hannibal Lecter.</v>
+
+00:12:18.520 --> 00:12:22.680
+<v Alison Luhrs>In this shot, we see him standing straight with his arms held out to either side as vampire</v>
+
+00:12:22.680 --> 00:12:26.600
+<v Alison Luhrs>squires buckle him into red enameled plate armor with silver accents.</v>
+
+00:12:26.600 --> 00:12:29.080
+<v Alison Luhrs>See, reference packet for armor style.</v>
+
+00:12:29.080 --> 00:12:33.560
+<v Alison Luhrs>Two other squires kneel before him, one with a two-handed sword raised towards Edgar,</v>
+
+00:12:33.560 --> 00:12:35.400
+<v Alison Luhrs>the other with a goblet of blood.</v>
+
+00:12:35.400 --> 00:12:39.390
+<v Alison Luhrs>We don't have to see these squires in their entirety, but we need to see Edgar.</v>
+
+00:12:39.990 --> 00:12:44.390
+<v Blake Rasmussen>So, I'm pretty sure that this podcast is going to set a record for saying scleras more than</v>
+
+00:12:44.390 --> 00:12:44.630
+<v Blake Rasmussen>once.</v>
+
+00:12:44.630 --> 00:12:47.660
+<v Alison Luhrs>Scleras? I've never said it more than once in</v>
+
+00:12:48.870 --> 00:12:49.670
+<v Alison Luhrs>a day before.</v>
+
+00:12:49.670 --> 00:12:51.190
+<v Blake Rasmussen>We're up to at least four.</v>
+
+00:12:51.190 --> 00:12:52.540
+<v Alison Luhrs>Do you have a count?</v>
+
+00:12:52.550 --> 00:12:53.990
+<v Blake Rasmussen>I think that's four.</v>
+
+00:12:53.990 --> 00:12:55.430
+<v Blake Rasmussen>Cool. It's super important.</v>
+
+00:12:55.430 --> 00:12:57.190
+<v Alison Luhrs>Yeah, I think you're right. Yeah, keep that tally.</v>
+
+00:12:57.190 --> 00:13:02.780
+<v Blake Rasmussen>There you go. So, my question after hearing that fantastic art description:</v>
+
+00:13:04.710 --> 00:13:09.740
+<v Blake Rasmussen>we didn't see Edgar on modern-day Innistrad, so where, again,</v>
+
+00:13:09.830 --> 00:13:12.380
+<v Blake Rasmussen>you can't say what the card does yet, but</v>
+
+00:13:12.790 --> 00:13:17.580
+<v Blake Rasmussen>what's the timeline for the snapshot that we're seeing Edgar in on the card?</v>
+
+00:13:17.590 --> 00:13:19.990
+<v Alison Luhrs>To be entirely honest, I don't know.</v>
+
+00:13:19.990 --> 00:13:24.070
+<v Alison Luhrs>I'm pretty sure that this is before everything got all Eldrazified.</v>
+
+00:13:24.070 --> 00:13:28.210
+<v Alison Luhrs>There's no hint of any sort of Emrakuliness.</v>
+
+00:13:28.210 --> 00:13:29.650
+<v Alison Luhrs>Which is my new favorite word.</v>
+
+00:13:29.650 --> 00:13:32.450
+<v Alison Luhrs>It's totally a word. It's totally a word in the art.</v>
+
+00:13:32.450 --> 00:13:33.000
+<v Alison Luhrs>So</v>
+
+00:13:33.330 --> 00:13:34.930
+<v Alison Luhrs>this is Edgar at his height.</v>
+
+00:13:34.930 --> 00:13:39.650
+<v Alison Luhrs>Whether that height is two years ago or like 2000, it doesn't matter.</v>
+
+00:13:39.650 --> 00:13:40.610
+<v Alison Luhrs>He's an immortal.</v>
+
+00:13:40.610 --> 00:13:43.560
+<v Alison Luhrs>This is him powerful always.</v>
+
+00:13:43.650 --> 00:13:49.640
+<v Alison Luhrs>And I'm really excited for you guys to see both the card and the character himself.</v>
+
+00:13:50.050 --> 00:13:50.600
+<v Blake Rasmussen>So</v>
+
+00:13:50.930 --> 00:13:53.800
+<v Blake Rasmussen>you sound pretty high on Edgar.</v>
+
+00:13:54.210 --> 00:13:55.250
+<v Alison Luhrs>I'm so hyped.</v>
+
+00:13:55.250 --> 00:13:57.330
+<v Alison Luhrs>So hyped on Granddaddy Edgar.</v>
+
+00:13:57.330 --> 00:13:59.960
+<v Blake Rasmussen>Would you say he's your favorite magic vampire?</v>
+
+00:14:00.370 --> 00:14:01.890
+<v Alison Luhrs>No, I don't think I would.</v>
+
+00:14:01.890 --> 00:14:04.250
+<v Blake Rasmussen>Okay. Who would qualify there?</v>
+
+00:14:04.420 --> 00:14:07.300
+<v Alison Luhrs>I will always have a soft spot for Yahenni.</v>
+
+00:14:07.300 --> 00:14:08.490
+<v Alison Luhrs>Yahenni only</v>
+
+00:14:08.980 --> 00:14:14.170
+<v Alison Luhrs>is technically, like card-wise, a vampire, but they're an Aetherborn.</v>
+
+00:14:14.260 --> 00:14:20.010
+<v Alison Luhrs>So they are one of the races of Kaladesh that sprung from ether itself.</v>
+
+00:14:20.100 --> 00:14:22.900
+<v Alison Luhrs>They are just kind of like sentient living energy,</v>
+
+00:14:22.900 --> 00:14:27.530
+<v Alison Luhrs>and they only have about like two years before their lifespan just like flatlines.</v>
+
+00:14:27.540 --> 00:14:32.340
+<v Alison Luhrs>And so they have a real passion for life and they want to go out and experience as much as</v>
+
+00:14:32.340 --> 00:14:33.610
+<v Alison Luhrs>possible.</v>
+
+00:14:33.700 --> 00:14:39.460
+<v Alison Luhrs>So Yahenni in the Venn diagram of vampires and self-aware tragic figures.</v>
+
+00:14:39.460 --> 00:14:42.730
+<v Alison Luhrs>They're that like tiny little sliver in the middle.</v>
+
+00:14:42.960 --> 00:14:44.480
+<v Alison Luhrs>I loved writing their story.</v>
+
+00:14:44.480 --> 00:14:50.080
+<v Alison Luhrs>I loved being able to find a way to talk about the vampiric struggle of how do I</v>
+
+00:14:50.080 --> 00:14:53.600
+<v Alison Luhrs>cope with staying alive by any means necessary,</v>
+
+00:14:53.600 --> 00:14:56.720
+<v Alison Luhrs>knowing the harm and feeling the harm that I inflict on others.</v>
+
+00:14:56.720 --> 00:14:58.080
+<v Alison Luhrs>That was really, really fun.</v>
+
+00:14:58.080 --> 00:15:02.070
+<v Blake Rasmussen>Yeah, Yahenni was kind of one of those characters that</v>
+
+00:15:04.240 --> 00:15:09.280
+<v Blake Rasmussen>was represented on a card and was kind of cool, but really, really came to life,</v>
+
+00:15:09.280 --> 00:15:11.030
+<v Blake Rasmussen>and I'll pay you a compliment now</v>
+
+00:15:12.000 --> 00:15:13.200
+<v Blake Rasmussen>through the stories you told.</v>
+
+00:15:13.200 --> 00:15:17.990
+<v Blake Rasmussen>And I know the community was really, really high on Yahenni after that as well.</v>
+
+00:15:18.160 --> 00:15:19.760
+<v Blake Rasmussen>Yeah, solid answer.</v>
+
+00:15:19.760 --> 00:15:25.270
+<v Alison Luhrs>Yahenni's character themselves is very loosely based off of my Gran.</v>
+
+00:15:26.530 --> 00:15:32.290
+<v Alison Luhrs>She is tremendously British and just like really loves going out of her way to host</v>
+
+00:15:32.290 --> 00:15:34.770
+<v Alison Luhrs>parties, make sure everyone's feeling fantastic.</v>
+
+00:15:34.770 --> 00:15:36.930
+<v Blake Rasmussen>And suck the life from some of them everyone's.</v>
+
+00:15:36.930 --> 00:15:40.360
+<v Alison Luhrs>Man, you know, when she's in a bad mood, she does a lot of things.</v>
+
+00:15:41.090 --> 00:15:46.610
+<v Alison Luhrs>But yeah, it's always been her passion for making other people happy</v>
+
+00:15:46.610 --> 00:15:49.170
+<v Alison Luhrs>and being happy in return that really inspired me.</v>
+
+00:15:49.170 --> 00:15:52.770
+<v Alison Luhrs>And so I kind of put a little bit of her into her honey.</v>
+
+00:15:52.770 --> 00:15:55.730
+<v Alison Luhrs>I will never tell her that because she won't understand.</v>
+
+00:15:55.730 --> 00:15:57.250
+<v Blake Rasmussen>Unless she listens to this podcast.</v>
+
+00:15:57.250 --> 00:15:58.450
+<v Alison Luhrs>You know, she might be right.</v>
+
+00:15:58.450 --> 00:15:59.410
+<v Alison Luhrs>She could be a fan.</v>
+
+00:15:59.410 --> 00:16:00.690
+<v Alison Luhrs>Hi, Gran. No idea.</v>
+
+00:16:00.690 --> 00:16:02.840
+<v Alison Luhrs>I love you. I'll give you a call later.</v>
+
+00:16:03.750 --> 00:16:07.670
+<v Blake Rasmussen>Well, my favorite Magic Vampire is.</v>
+
+00:16:07.670 --> 00:16:09.190
+<v Blake Rasmussen>It's got to be Baron Sengir.</v>
+
+00:16:09.190 --> 00:16:09.430
+<v Blake Rasmussen>Oh,</v>
+
+00:16:09.430 --> 00:16:10.550
+<v Alison Luhrs>yeah. Tell me why.</v>
+
+00:16:10.550 --> 00:16:12.710
+<v Blake Rasmussen>What are you feeling? I mean, if I'm being honest,</v>
+
+00:16:12.710 --> 00:16:17.020
+<v Blake Rasmussen>it's because it was during my formative years and it was just amazing.</v>
+
+00:16:17.510 --> 00:16:22.620
+<v Blake Rasmussen>But it's also, you know, the Homelands story is really cool, actually.</v>
+
+00:16:22.710 --> 00:16:26.060
+<v Blake Rasmussen>It is. It's, you know, Homelands gets a bad rap.</v>
+
+00:16:26.070 --> 00:16:30.860
+<v Blake Rasmussen>It has some pretty fun cards in it, but the story's just, the story's really cool</v>
+
+00:16:31.590 --> 00:16:36.470
+<v Blake Rasmussen>because it was one of those stories that had a lot of.</v>
+
+00:16:36.470 --> 00:16:41.350
+<v Blake Rasmussen>It almost had a commandery feel to it because it had a lot of legends all fighting with</v>
+
+00:16:41.350 --> 00:16:44.140
+<v Blake Rasmussen>each other and it had a lot of like.</v>
+
+00:16:45.070 --> 00:16:46.830
+<v Blake Rasmussen>Weird relationships.</v>
+
+00:16:46.830 --> 00:16:49.060
+<v Blake Rasmussen>Baron had a grandmother.</v>
+
+00:16:50.350 --> 00:16:52.100
+<v Blake Rasmussen>Well, not technically.</v>
+
+00:16:52.510 --> 00:16:54.820
+<v Blake Rasmussen>There is a grandmother Sengir.</v>
+
+00:16:54.990 --> 00:16:59.460
+<v Blake Rasmussen>God, and I'm not up on the lore on Grandmother Sengir entirely.</v>
+
+00:16:59.870 --> 00:17:01.300
+<v Blake Rasmussen>I believe</v>
+
+00:17:01.630 --> 00:17:07.310
+<v Blake Rasmussen>she's supposed to have been a former planeswalker that went mad or</v>
+
+00:17:07.310 --> 00:17:12.270
+<v Blake Rasmussen>something like that. I'm going to get roasted online or just told a million different ways.</v>
+
+00:17:12.270 --> 00:17:15.470
+<v Alison Luhrs>Outside of my expertise, so by my account, you're fine.</v>
+
+00:17:15.470 --> 00:17:18.260
+<v Blake Rasmussen>Yeah. And then he also had</v>
+
+00:17:19.310 --> 00:17:21.950
+<v Blake Rasmussen>a daughter, the daughter of Sengir.</v>
+
+00:17:21.950 --> 00:17:23.780
+<v Blake Rasmussen>Her card was not very good.</v>
+
+00:17:24.510 --> 00:17:26.690
+<v Blake Rasmussen>But the daughter of Sengir was.</v>
+
+00:17:26.690 --> 00:17:29.160
+<v Blake Rasmussen>Irini, I believe.</v>
+
+00:17:29.170 --> 00:17:32.120
+<v Blake Rasmussen>And it wasn't his act, again, it wasn't his actual daughter.</v>
+
+00:17:32.290 --> 00:17:37.000
+<v Blake Rasmussen>It was, I think, a dwarf that he kidnapped as a child.</v>
+
+00:17:37.090 --> 00:17:38.530
+<v Alison Luhrs>Who hasn't done that?</v>
+
+00:17:38.530 --> 00:17:43.320
+<v Blake Rasmussen>Well, you know, that's just like standard evil barren vampire fair family.</v>
+
+00:17:43.490 --> 00:17:47.730
+<v Alison Luhrs>I could really go for having, you know, some just some kiddos running around.</v>
+
+00:17:47.730 --> 00:17:49.890
+<v Alison Luhrs>It's cliché. Let's go snag one.</v>
+
+00:17:49.890 --> 00:17:51.480
+<v Blake Rasmussen>You did some dwarves.</v>
+
+00:17:52.290 --> 00:17:55.010
+<v Blake Rasmussen>But yeah, he was just, he was very powerful.</v>
+
+00:17:55.010 --> 00:17:57.000
+<v Blake Rasmussen>The art was amazing.</v>
+
+00:17:58.050 --> 00:18:01.810
+<v Blake Rasmussen>And he was, you know, a little bit of vampire tribal back in the day.</v>
+
+00:18:01.810 --> 00:18:05.810
+<v Blake Rasmussen>Always helps. So, yeah, I definitely have to go with Baron Sengir.</v>
+
+00:18:05.810 --> 00:18:11.410
+<v Blake Rasmussen>Nice. And someone on the internet can tell me all about his lore that I completely missed.</v>
+
+00:18:11.410 --> 00:18:13.240
+<v Alison Luhrs>Thanks, Internet.</v>
+
+00:18:14.050 --> 00:18:14.840
+<v Blake Rasmussen>So.</v>
+
+00:18:16.070 --> 00:18:19.510
+<v Blake Rasmussen>We're not going to kill you with stories during this period,</v>
+
+00:18:19.510 --> 00:18:22.860
+<v Blake Rasmussen>but if we were to kill you with stories</v>
+
+00:18:23.430 --> 00:18:28.150
+<v Blake Rasmussen>and we made you write a vampire story, who would you most like to write one about?</v>
+
+00:18:28.150 --> 00:18:30.950
+<v Alison Luhrs>Olivia. Olivia Voldaren for days.</v>
+
+00:18:30.950 --> 00:18:34.220
+<v Alison Luhrs>Probably just because she's Yahenni without a conscience, but still,</v>
+
+00:18:34.230 --> 00:18:37.590
+<v Alison Luhrs>eccentric bon vivants are like my bread and butter.</v>
+
+00:18:37.590 --> 00:18:40.550
+<v Blake Rasmussen>So that's kind of fancy clothes, parties.</v>
+
+00:18:40.550 --> 00:18:43.910
+<v Alison Luhrs>Fancy people, parties, marginally caring about other people.</v>
+
+00:18:43.910 --> 00:18:45.270
+<v Alison Luhrs>Yes, I'm in.</v>
+
+00:18:45.270 --> 00:18:47.260
+<v Alison Luhrs>That is exactly what I'm here for.</v>
+
+00:18:47.670 --> 00:18:51.740
+<v Alison Luhrs>An alternative, a bit less obvious for me, I think would be Sorin.</v>
+
+00:18:51.750 --> 00:18:52.460
+<v Alison Luhrs>Okay.</v>
+
+00:18:52.950 --> 00:18:54.310
+<v Alison Luhrs>He's a complicated-ass dude.</v>
+
+00:18:54.310 --> 00:18:55.590
+<v Alison Luhrs>He's been around for a long time.</v>
+
+00:18:55.590 --> 00:18:59.750
+<v Alison Luhrs>He's had his fingers in lots of different stories and lots of different parts of magic</v>
+
+00:18:59.750 --> 00:19:00.860
+<v Alison Luhrs>lore.</v>
+
+00:19:01.430 --> 00:19:04.020
+<v Alison Luhrs>And I don't think he's going to be in that wall forever.</v>
+
+00:19:04.020 --> 00:19:09.140
+<v Alison Luhrs>Like that, no, no, I know it's I think that's a little bit heartbreaking that Sorin won't</v>
+
+00:19:09.140 --> 00:19:11.060
+<v Alison Luhrs>be stuck in a wall for forever.</v>
+
+00:19:11.060 --> 00:19:15.140
+<v Alison Luhrs>But he's he's got he's got a good reason to go after somebody right now.</v>
+
+00:19:15.140 --> 00:19:17.050
+<v Alison Luhrs>Like what Nahiri did</v>
+
+00:19:17.460 --> 00:19:18.570
+<v Alison Luhrs>warrants</v>
+
+00:19:19.700 --> 00:19:20.900
+<v Alison Luhrs>one hell of a comeback.</v>
+
+00:19:20.900 --> 00:19:23.380
+<v Alison Luhrs>So I would love to be able to write that story.</v>
+
+00:19:23.380 --> 00:19:24.500
+<v Alison Luhrs>That sounds like a blast.</v>
+
+00:19:24.500 --> 00:19:25.690
+<v Blake Rasmussen>Okay. Yeah.</v>
+
+00:19:26.580 --> 00:19:27.930
+<v Blake Rasmussen>Next question.</v>
+
+00:19:28.420 --> 00:19:33.690
+<v Blake Rasmussen>What non-vampire character do you think would make the best vampire?</v>
+
+00:19:34.420 --> 00:19:40.500
+<v Alison Luhrs>Oh, I can't think of a character</v>
+
+00:19:40.500 --> 00:19:41.370
+<v Alison Luhrs>that.</v>
+
+00:19:41.760 --> 00:19:46.710
+<v Alison Luhrs>Could be a vampire without absolutely ruining that character.</v>
+
+00:19:46.960 --> 00:19:50.870
+<v Alison Luhrs>The best I can think of is someone like dumb and unexpected.</v>
+
+00:19:50.880 --> 00:19:55.520
+<v Alison Luhrs>So, my go-to dumb and unexpected character for these kinds of questions is always Tibalt.</v>
+
+00:19:55.520 --> 00:19:57.680
+<v Alison Luhrs>God bless him. Tibalt, a vampire.</v>
+
+00:19:57.680 --> 00:19:59.280
+<v Alison Luhrs>Oh, God, yeah. No, he would dig that.</v>
+
+00:19:59.280 --> 00:20:02.480
+<v Alison Luhrs>He would dig being a vampire in addition to being a demon.</v>
+
+00:20:02.480 --> 00:20:03.760
+<v Blake Rasmussen>It would give him something to do.</v>
+
+00:20:03.760 --> 00:20:04.800
+<v Alison Luhrs>He's so extra.</v>
+
+00:20:04.800 --> 00:20:06.160
+<v Alison Luhrs>Like, yeah, exactly.</v>
+
+00:20:06.160 --> 00:20:06.800
+<v Alison Luhrs>He would love that.</v>
+
+00:20:06.800 --> 00:20:09.120
+<v Blake Rasmussen>That is the perfect way to describe Tibalt.</v>
+
+00:20:09.120 --> 00:20:10.320
+<v Blake Rasmussen>He is so extra.</v>
+
+00:20:10.320 --> 00:20:11.590
+<v Alison Luhrs>He's so extra.</v>
+
+00:20:11.760 --> 00:20:14.240
+<v Blake Rasmussen>He's there. He doesn't really need to be.</v>
+
+00:20:14.240 --> 00:20:16.240
+<v Alison Luhrs>He doesn't really need to be there, but you know what?</v>
+
+00:20:16.240 --> 00:20:19.350
+<v Alison Luhrs>He's going to dress real fancy and, I don't know, like, just</v>
+
+00:20:19.760 --> 00:20:22.800
+<v Alison Luhrs>throw a rock at someone, but also be a vampire.</v>
+
+00:20:22.800 --> 00:20:24.070
+<v Alison Luhrs>Yeah, that sounds great.</v>
+
+00:20:24.300 --> 00:20:26.460
+<v Alison Luhrs>That's tough. It will never happen.</v>
+
+00:20:26.460 --> 00:20:27.660
+<v Alison Luhrs>But maybe.</v>
+
+00:20:27.660 --> 00:20:28.940
+<v Alison Luhrs>Maybe. Maybe.</v>
+
+00:20:28.940 --> 00:20:31.180
+<v Alison Luhrs>You never know. You know, we should just throw...</v>
+
+00:20:31.180 --> 00:20:35.820
+<v Blake Rasmussen>Tomorrow we're going to see like 20 Tumblr posts that are all Tibalt as a vampire.</v>
+
+00:20:35.820 --> 00:20:38.380
+<v Alison Luhrs>Hell yeah. The world needs more Tibalt fan art.</v>
+
+00:20:38.380 --> 00:20:39.340
+<v Alison Luhrs>I love that character.</v>
+
+00:20:39.340 --> 00:20:43.170
+<v Alison Luhrs>He gets so much trash, but I love it.</v>
+
+00:20:44.860 --> 00:20:47.810
+<v Blake Rasmussen>So that's about all we have time for today.</v>
+
+00:20:47.820 --> 00:20:53.420
+<v Blake Rasmussen>Are there any, before we go, are there any other fascinating vampire tidbits you</v>
+
+00:20:53.420 --> 00:20:54.450
+<v Blake Rasmussen>can share?</v>
+
+00:20:54.540 --> 00:21:00.460
+<v Alison Luhrs>Yeah, so I pulled up some info on the Eldrazified vamps of Innistrad in Eldritch Moon.</v>
+
+00:21:00.460 --> 00:21:05.020
+<v Alison Luhrs>And, you know, I was really struck by the Stromkirk vampires.</v>
+
+00:21:05.020 --> 00:21:08.530
+<v Alison Luhrs>So one of the lineages of vamps on Innistrad.</v>
+
+00:21:08.720 --> 00:21:09.270
+<v Alison Luhrs>And</v>
+
+00:21:09.840 --> 00:21:13.200
+<v Alison Luhrs>in the world guide that we write for us internally to write from,</v>
+
+00:21:13.200 --> 00:21:17.600
+<v Alison Luhrs>it mentions that they gave themselves over to the Nephalian coastal cults.</v>
+
+00:21:17.600 --> 00:21:20.480
+<v Alison Luhrs>Like they just handed their bodies and themselves over.</v>
+
+00:21:20.480 --> 00:21:25.750
+<v Alison Luhrs>And they were some of Innistrad's first to be transformed into like emercoolified,</v>
+
+00:21:26.160 --> 00:21:29.350
+<v Alison Luhrs>awful, you know, half-monster people.</v>
+
+00:21:29.360 --> 00:21:33.910
+<v Alison Luhrs>I thought that was really interesting that they would just like voluntarily be like, okay,</v>
+
+00:21:34.000 --> 00:21:35.040
+<v Alison Luhrs>let's go for it.</v>
+
+00:21:35.040 --> 00:21:39.040
+<v Alison Luhrs>If this is going to be our future, then we might as well say, yep, sign me up.</v>
+
+00:21:39.040 --> 00:21:42.860
+<v Blake Rasmussen>Like at least be first in the line if you're going to be turned into an.</v>
+
+00:21:42.860 --> 00:21:44.300
+<v Blake Rasmussen>Awful tentacle monster.</v>
+
+00:21:44.300 --> 00:21:45.100
+<v Alison Luhrs>Right, right.</v>
+
+00:21:45.100 --> 00:21:47.660
+<v Blake Rasmussen>Because like you'll get the best tentacle parts, I guess, maybe.</v>
+
+00:21:47.660 --> 00:21:50.620
+<v Alison Luhrs>Maybe. And I mean, they're the coastal, they're the coastal cults,</v>
+
+00:21:50.620 --> 00:21:54.530
+<v Alison Luhrs>so maybe they'll have like cool fish claws or, you know,</v>
+
+00:21:54.860 --> 00:21:57.980
+<v Alison Luhrs>like some kind of like little crab, little crab legs.</v>
+
+00:21:57.980 --> 00:22:00.380
+<v Alison Luhrs>Who knows? But we also don't really,</v>
+
+00:22:00.380 --> 00:22:05.650
+<v Alison Luhrs>it was never really clarified whether the process of transformation like hurts or not.</v>
+
+00:22:05.820 --> 00:22:08.460
+<v Alison Luhrs>So, you know, maybe it's, maybe it's not so bad.</v>
+
+00:22:08.460 --> 00:22:11.260
+<v Alison Luhrs>Maybe the entire town of Hanbury was okay with it.</v>
+
+00:22:11.260 --> 00:22:11.580
+<v Alison Luhrs>So.</v>
+
+00:22:11.580 --> 00:22:17.260
+<v Blake Rasmussen>Yeah, the Gatewatch, they were coming in, just imposing their non-Emerical ways just</v>
+
+00:22:17.260 --> 00:22:18.460
+<v Blake Rasmussen>without ever asking.</v>
+
+00:22:18.460 --> 00:22:19.420
+<v Alison Luhrs>I could be bigger.</v>
+
+00:22:19.420 --> 00:22:21.260
+<v Alison Luhrs>I could have more limbs.</v>
+
+00:22:21.260 --> 00:22:23.010
+<v Alison Luhrs>I could have less</v>
+
+00:22:23.420 --> 00:22:24.770
+<v Alison Luhrs>spine.</v>
+
+00:22:24.780 --> 00:22:27.020
+<v Blake Rasmussen>You could always have your horse with you?</v>
+
+00:22:27.020 --> 00:22:27.980
+<v Alison Luhrs>Yeah, yeah.</v>
+
+00:22:27.980 --> 00:22:30.460
+<v Alison Luhrs>I could, you know, and that doesn't sound so bad.</v>
+
+00:22:30.460 --> 00:22:31.660
+<v Blake Rasmussen>I know, horses are great.</v>
+
+00:22:31.660 --> 00:22:33.010
+<v Blake Rasmussen>Horses are great.</v>
+
+00:22:33.320 --> 00:22:36.670
+<v Alison Luhrs>I could be the horse.</v>
+
+00:22:36.760 --> 00:22:39.390
+<v Blake Rasmussen>Well, thank you, Alison.</v>
+
+00:22:39.480 --> 00:22:40.840
+<v Alison Luhrs>That went to a weird place.</v>
+
+00:22:40.840 --> 00:22:43.240
+<v Blake Rasmussen>That went to a very strange place, but that's okay.</v>
+
+00:22:43.240 --> 00:22:45.080
+<v Alison Luhrs>It, that podcast says one.</v>
+
+00:22:45.080 --> 00:22:46.190
+<v Blake Rasmussen>Yes.</v>
+
+00:22:46.840 --> 00:22:51.320
+<v Blake Rasmussen>Thank you, Alison, for that injection of vampire knowledge straight to the jugular.</v>
+
+00:22:51.320 --> 00:22:52.200
+<v Alison Luhrs>Oh, nice.</v>
+
+00:22:52.200 --> 00:22:54.120
+<v Blake Rasmussen>Thanks. There's going to be a lot of puns in these.</v>
+
+00:22:54.120 --> 00:22:55.390
+<v Blake Rasmussen>I'm into it. Let's see.</v>
+
+00:22:56.200 --> 00:22:58.440
+<v Blake Rasmussen>That's all for today's episode.</v>
+
+00:22:58.440 --> 00:23:04.040
+<v Blake Rasmussen>So, we will be back next Wednesday to talk about the next tribe on our list: Wizards.</v>
+
+00:23:04.040 --> 00:23:05.080
+<v Blake Rasmussen>Wizards.</v>
+
+00:23:05.080 --> 00:23:07.800
+<v Blake Rasmussen>Which are not just for blue anymore.</v>
+
+00:23:07.800 --> 00:23:10.670
+<v Blake Rasmussen>What? We will see you then.</v>

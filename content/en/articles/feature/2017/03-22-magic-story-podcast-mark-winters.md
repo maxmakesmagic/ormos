@@ -69,10 +69,8 @@ The *Magic* Story Podcast goes behind the scenes with the people who make the wo
 
 ##### The Magic Story Podcast: Mark Winters
 
-##### The Magic Story Podcast: Mark Winters
-
 20:10
 
 Mark Winters stops by to talk about illustrating a world in revolt and details you might have missed in the art of *Aether Revolt*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3)
+[Listen and read the transcript](/podcasts/e4fd9c57d1cf0e41d6e2531958d71b722859efad8586e818e54b53eab536b3b4) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3)

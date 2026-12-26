@@ -14675,6 +14675,42 @@
       "playback_url": "https://media.ormos.uk/0d/dd/0dddc13986e7e970f5f4b364c4d7a5d4750ebdcce4e1f22d137a810fbd05bbb1.m4a"
     },
     {
+      "id": "403bfa427f9f0459d003e4611aea294322f3946597e70ce3b18a9104d98c404a",
+      "url": "https://media.ormos.uk/40/3b/403bfa427f9f0459d003e4611aea294322f3946597e70ce3b18a9104d98c404a.mp3",
+      "playback_url": "https://media.ormos.uk/79/0c/790c86647704f223c6563d021cfac2b7ce9de470b2967034528b426fb128d14d.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Doug Beyer",
+      "published": "2017-02-08",
+      "duration_seconds": 1841.084081,
+      "description": "Blake sat down with Doug Beyer to learn all about Magic's creative process.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170208_dougbeyer.mp3",
+      "article_ids": [
+        "0dbdy2dj"
+      ],
+      "text_sha256": "a13640fcdb0474c361a277e7d14f87661126057e817e8eddaf1310252e7e0487",
+      "vtt_sha256": "87f64efad37f691b035cbc1b03da08a061c82121b512bc92cd4627fd8fb3d9b9",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170208_dougbeyer.mp3",
+            "pubDate": "Wed, 8 Feb 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "e841c41e7f904b6e9f852dc0149b751a35dacfc7b2b1e246c42d3ce3f6dd06d8",
       "url": "https://media.ormos.uk/e8/41/e841c41e7f904b6e9f852dc0149b751a35dacfc7b2b1e246c42d3ce3f6dd06d8.mp3",
       "title": "#408: Replies with Rachel 3",
@@ -14718,6 +14754,42 @@
       "playback_url": "https://media.ormos.uk/01/1f/011f04f630d88400902e433bd60d25c84e75c030c5680a9c01b334eea3c84e0d.m4a"
     },
     {
+      "id": "610c4ccf05dbccdd6c86dcca767e4bca54265917b0d3abc8840513772e6946cd",
+      "url": "https://media.ormos.uk/61/0c/610c4ccf05dbccdd6c86dcca767e4bca54265917b0d3abc8840513772e6946cd.mp3",
+      "playback_url": "https://media.ormos.uk/18/1e/181eef8a2cfd1f56e32d55ef6528bea70401e2292fcc19c9df31df5acd420267.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: James Wyatt",
+      "published": "2017-02-15",
+      "duration_seconds": 1064.254693,
+      "description": "This week, the Magic Story Podcast sits down with writer extraordinaire James Wyatt!",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170215_jameswyatt.mp3",
+      "article_ids": [
+        "4mvy52jp"
+      ],
+      "text_sha256": "c4c6abc31bcf194d99750b40c21566a2fc73147b57bbaf97a1adc9729a52f9fb",
+      "vtt_sha256": "f283f431ab56b604be8501c163bc20f128575ee6ea668947326f8fb594ed52d3",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170215_jameswyatt.mp3",
+            "pubDate": "Wed, 15 Feb 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "569e4313fdacf8aba23dedbfc6e1cc60a2a2f70373bf4e3892fdc373a800532c",
       "url": "https://media.ormos.uk/56/9e/569e4313fdacf8aba23dedbfc6e1cc60a2a2f70373bf4e3892fdc373a800532c.mp3",
       "title": "#410: Ravnica Cards, Part 2",
@@ -14759,6 +14831,42 @@
       "text_sha256": "48294eecf0ea71f0484330727fa7015d12fde94e643d90cae9662109e457e41f",
       "vtt_sha256": "387379355807de9e0a9d5d92826bce8db9afc0ab96beb21d5f2f0dc975cce1f5",
       "playback_url": "https://media.ormos.uk/9d/69/9d690a49b371fdbdcafcdf8b1813c126e88a6c6e3c941f2cd71590f1c5416182.m4a"
+    },
+    {
+      "id": "dc42213229fe7514336b5ac213c7a0e2a9a67f5b51fb68b9db39b7cc5a0d9fd8",
+      "url": "https://media.ormos.uk/dc/42/dc42213229fe7514336b5ac213c7a0e2a9a67f5b51fb68b9db39b7cc5a0d9fd8.mp3",
+      "playback_url": "https://media.ormos.uk/13/95/13959bb9eb4ea2279b4cd5a4348c2117f9519d6eb3b2796d98631a9fb45a2590.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Mel Li",
+      "published": "2017-02-22",
+      "duration_seconds": 1645.949387,
+      "description": "This week, Blake is joined by Mel Li to talk about real-world inspirations for Kaladesh block, what makes Rashmi tick, cosplaying, and more!",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170222_melli.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170222_melli.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170222_melli.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170222_melli.mp3",
+      "article_ids": [
+        "rf8qzwjf"
+      ],
+      "text_sha256": "efae9d0acf09f04a146a2390f2da93ff29828f8c263c8bb8c0cfc2ac4276cfbf",
+      "vtt_sha256": "48d713eced19f39f5c3baccccd7efc91fb234b9e07d67876e845d02f4093c6ab",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170222_melli.mp3",
+            "pubDate": "Wed, 22 Feb 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "a6dd1d41c67c7f743d66853e9b9f846cb6542cb689c6ee4d45e0556c04eb6f78",
@@ -14847,6 +14955,42 @@
       "playback_url": "https://media.ormos.uk/1b/71/1b71f7c707e2b4071ae0a36fc4959e87227407988deef18f3048f545d00cc2af.m4a"
     },
     {
+      "id": "cd43a197e03262ac2e115114f26d3b8f97c15467880d6b9802572aa02af062ea",
+      "url": "https://media.ormos.uk/cd/43/cd43a197e03262ac2e115114f26d3b8f97c15467880d6b9802572aa02af062ea.mp3",
+      "playback_url": "https://media.ormos.uk/36/66/3666c515c501422dc92ff06ef63aaef3e480315220950efd828049a09655adba.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Alison Luhrs",
+      "published": "2017-03-08",
+      "duration_seconds": 1235.043265,
+      "description": "Yahenni's creator, Alison Luhrs, joins Blake to discuss her contributions and feelings toward Magic's story.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170308_alisonluhrs.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170308_alisonluhrs.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170308_alisonluhrs.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170308_alisonluhrs.mp3",
+      "article_ids": [
+        "aagq5g7f"
+      ],
+      "text_sha256": "976a349ced4d5976a2d12cd358d4c4adf486ff807ecb0fed1c4be205df3cf4fd",
+      "vtt_sha256": "66d894f93851406498aefa7f94e3f11b3e2b9ab91968484b0bc843cdfa2d3a36",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170308_alisonluhrs.mp3",
+            "pubDate": "Wed, 8 Mar 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "bf87480a7a529ded4f3fd4d0ac9610fdd5006ce6d10e8042be48d428fbac1792",
       "url": "https://media.ormos.uk/bf/87/bf87480a7a529ded4f3fd4d0ac9610fdd5006ce6d10e8042be48d428fbac1792.mp3",
       "title": "#416: Early Worlds",
@@ -14891,6 +15035,42 @@
       "playback_url": "https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a"
     },
     {
+      "id": "e5d89e0ed7ae75299a0b15be21e608720fa3d1d8b3562a430d132f9903bffc17",
+      "url": "https://media.ormos.uk/e5/d8/e5d89e0ed7ae75299a0b15be21e608720fa3d1d8b3562a430d132f9903bffc17.mp3",
+      "playback_url": "https://media.ormos.uk/10/be/10be690b518fec86884e890ab1a23680fc1e5683f166e4f541bc1b0dea5d9f22.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Ari Levitch",
+      "published": "2017-03-15",
+      "duration_seconds": 1521.972244,
+      "description": "This week, Blake is joined by Ari Levitch to talk about building Kaladesh and shaking things up with Aether Revolt.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170315_arilevitch.mp3",
+      "article_ids": [
+        "khqchkbc"
+      ],
+      "text_sha256": "2081e8551a007e066d8a7c70cc237241ff95e63377f8e1b5358400427b42d8e9",
+      "vtt_sha256": "d423565f9f6cdd62d0b04a9d853b034dddf4c6db8585d3c0e7b4d49fafb42c5a",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170315_arilevitch.mp3",
+            "pubDate": "Wed, 15 Mar 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "6b6161a44d17964fc3064cafa800d70a0def3db06d85b43119a4e313d88ac0d0",
       "url": "https://media.ormos.uk/6b/61/6b6161a44d17964fc3064cafa800d70a0def3db06d85b43119a4e313d88ac0d0.mp3",
       "title": "#418: Designing Rares",
@@ -14932,6 +15112,42 @@
       "text_sha256": "96a2b7d3e26f4b81374512191814c3165c5d38835c0519df8c023b08f8d1abcc",
       "vtt_sha256": "ffb90e0a81ee693dd26a53dc1573d05cad340e98a32005ae96071e4b75f54a18",
       "playback_url": "https://media.ormos.uk/21/ce/21cee4ade71644fad84e455cf842395b3809b9e77fc8ad134b5a32537a4831da.m4a"
+    },
+    {
+      "id": "e4fd9c57d1cf0e41d6e2531958d71b722859efad8586e818e54b53eab536b3b4",
+      "url": "https://media.ormos.uk/e4/fd/e4fd9c57d1cf0e41d6e2531958d71b722859efad8586e818e54b53eab536b3b4.mp3",
+      "playback_url": "https://media.ormos.uk/16/b3/16b3322fb429571d332dcbaaeef5de57f431e808b81c153e7183b7af687150f0.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Mark Winters",
+      "published": "2017-03-22",
+      "duration_seconds": 1209.782857,
+      "description": "Mark Winters stops by to talk about illustrating a world in revolt and details you might have missed in the art of Aether Revolt.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170322_markwinters.mp3",
+      "article_ids": [
+        "zss492gr"
+      ],
+      "text_sha256": "a7fdd4147c7ca7fedf9b5113eb57611077cd0576f973c813387eca656e173a72",
+      "vtt_sha256": "616e3577bcf4f8efc56326dfd9f0e207e18d90497c51490d8a2ede84dd53099b",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170322_markwinters.mp3",
+            "pubDate": "Wed, 22 Mar 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "ca7863c1d8cdb232b8db195ae9fc26c981caf061a8db928709f628851ad3bbf4",
@@ -15315,6 +15531,42 @@
       ],
       "text_sha256": "6dd46fe940e1611c8d55525cd724db62ee45b1991577422d0ae41939e1c115e9",
       "vtt_sha256": "f2cd8bb0045085b3739e5f5dd275569b7802cf6ab5f72bd622d6da24717b58f2"
+    },
+    {
+      "id": "8b5e96b159bc3d19c1d07bc86899010f549b196aa23c3525aebf827fd8123398",
+      "url": "https://media.ormos.uk/8b/5e/8b5e96b159bc3d19c1d07bc86899010f549b196aa23c3525aebf827fd8123398.mp3",
+      "playback_url": "https://media.ormos.uk/bc/85/bc852057b29da014a319dea5942b762d84a10e1f540c7a696207180fb7fb0b30.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Alison Luhrs and Kelly Digges",
+      "published": "2017-05-24",
+      "duration_seconds": 2064.456,
+      "description": "Blake sits down with Alison Luhrs and Kelly Digges to answer a slew of fan questions.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170524_luhrs-digges.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170524_luhrs-digges.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170524_luhrs-digges.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170524_luhrs-digges.mp3",
+      "article_ids": [
+        "4kftn2pn"
+      ],
+      "text_sha256": "865ce90a552fbb6c97a806d9c1fb60ec2eb5180acdf4db02ab85938d8c3df4d5",
+      "vtt_sha256": "20e4ea3eb5fce6ecf4268b5ee2804638714c85a16dba5b4b92a3417d60ede75b",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170524_luhrs-digges.mp3",
+            "pubDate": "Wed, 24 May 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "0f73dd093323cb9257080b0fc08b08041d85e065f644a7d083bff105c39470d8",
@@ -15733,6 +15985,42 @@
       "vtt_sha256": "c0873f1f6cb1fc3ac3c73a12980462041c925097ad52e78d1adf7be2cbc6dd4a"
     },
     {
+      "id": "b7f8790f12805649c1cff865ab71f371cb61d4114ac2fdeac22ed6ea02c4d9d3",
+      "url": "https://media.ormos.uk/b7/f8/b7f8790f12805649c1cff865ab71f371cb61d4114ac2fdeac22ed6ea02c4d9d3.mp3",
+      "playback_url": "https://media.ormos.uk/e5/e5/e5e586e5908d75a5a9f59cd7c9e8612e4618c9de28ee2e8b2e5d1c19dce1a628.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Vampires",
+      "published": "2017-08-02",
+      "duration_seconds": 1390.992,
+      "description": "In the first of four podcasts about Commander (2017 Edition), Alison shares all she can about Magic's Vampires.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170802_vampires.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170802_vampires.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170802_vampires.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170802_vampires.mp3",
+      "article_ids": [
+        "zq17za0h"
+      ],
+      "text_sha256": "0264cc5bfab95b891d3956df77bbf9598ed8f8d236171320d47c54455d0913cc",
+      "vtt_sha256": "9da9e267191759df3fd60586edf74583816e1036a672158c3a59a036cd4ea36e",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170802_vampires.mp3",
+            "pubDate": "Wed, 2 Aug 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "b59b48b3f4f3094bfdfd32f1cda743253383204c3fb0f3e54032a5cd639a7615",
       "url": "https://media.ormos.uk/b5/9b/b59b48b3f4f3094bfdfd32f1cda743253383204c3fb0f3e54032a5cd639a7615.mp3",
       "title": "#458: Change",
@@ -15772,6 +16060,42 @@
       ],
       "text_sha256": "3b25a6fa52d353fb30b42ce7f308da498088519b6784bed36d3807a9d4576c61",
       "vtt_sha256": "32dc64544879fc696e23cd23228a86f85b9aa0104d5162068de4a679cd1ed3ea"
+    },
+    {
+      "id": "521c9a845d22dc9f9e6ba9515443631bdb94734313d8815daa7716c678cc9670",
+      "url": "https://media.ormos.uk/52/1c/521c9a845d22dc9f9e6ba9515443631bdb94734313d8815daa7716c678cc9670.mp3",
+      "playback_url": "https://media.ormos.uk/e0/00/e00085761f30cbec921f180bd1285976a01193627ec4ae5af21e1618db6cf2b6.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Wizards",
+      "published": "2017-08-09",
+      "duration_seconds": 1048.368,
+      "description": "Blake and Alison continue exploring the tribes of Commander (2017 Edition), this week focusing on Wizards!",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170809_wizards.mp3",
+      "article_ids": [
+        "y7hjw4xc"
+      ],
+      "text_sha256": "fd85349f1371942eca28db0ac0a004995dbef2b32f8e088f94dd56661bc34ea2",
+      "vtt_sha256": "db3484a98a329d7ba80133ea84e6a2acb8b548782cc0e2bcefac099e2a6cb79a",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170809_wizards.mp3",
+            "pubDate": "Wed, 9 Aug 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "223586f4f419442c5d1693bd4cf4467ebc495457e0ba52d15354f2589bf35bc2",
@@ -15815,6 +16139,42 @@
       "vtt_sha256": "317aef5ad294d036e5c991968f6209f02f8f87a98aa1a3579502cfb629e119dc"
     },
     {
+      "id": "b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1",
+      "url": "https://media.ormos.uk/b2/d5/b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1.mp3",
+      "playback_url": "https://media.ormos.uk/77/6d/776d969fb22b04ea222d2152ca7b0d7015f90105654b03424332f8ec06e1398f.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Dragons",
+      "published": "2017-08-16",
+      "duration_seconds": 1673.76,
+      "description": "Blake and Alison sit down to chat about the most iconic tribe in Commander (2017 Edition)—Dragons!",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170816_dragons.mp3",
+      "article_ids": [
+        "fpg6f6jz"
+      ],
+      "text_sha256": "4b016114324eaa7b1fc3fa48736560616f7735f44ca2c8ab1d8803f370809085",
+      "vtt_sha256": "2a81a5af12c648196c2ec2f1c0e6657598459abc75181ceec6be40d80d9a9079",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3",
+            "pubDate": "Wed, 16 Aug 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "56fc94d3f7e138a12dbe774dc988db90a5cde875ba3a2c10e7ad8b5cbce2c400",
       "url": "https://media.ormos.uk/56/fc/56fc94d3f7e138a12dbe774dc988db90a5cde875ba3a2c10e7ad8b5cbce2c400.mp3",
       "title": "#462: VidCon 2017",
@@ -15856,6 +16216,42 @@
       "vtt_sha256": "e68812c12e7a4a5e3787b1f534c7bd23f5e7ae2006fb6469d8d561659e4af312"
     },
     {
+      "id": "fad878892530346db7ee784c4a1a52b6e1a675295339376afbe66810c17e9aa9",
+      "url": "https://media.ormos.uk/fa/d8/fad878892530346db7ee784c4a1a52b6e1a675295339376afbe66810c17e9aa9.mp3",
+      "playback_url": "https://media.ormos.uk/ed/bb/edbba638fbbb63f05925ee80b0fd4a3705b26efd0446d6519f3ee6e7102fc21c.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Cats",
+      "published": "2017-08-23",
+      "duration_seconds": 1138.392,
+      "description": "This week, Blake and Alison talk about the most temperamental tribe in Commander (2017 Edition)—Cats!",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170823_cats.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170823_cats.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170823_cats.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170823_cats.mp3",
+      "article_ids": [
+        "2eh4e6pf"
+      ],
+      "text_sha256": "ae8abfa105454948040e3f097889b71339a64ada51e259c6c7926d4ac8d0ad27",
+      "vtt_sha256": "49fe3e86a25e8ad37b982ba230e8b8a38a393ee3ae531c572f7864c95915ae32",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170823_cats.mp3",
+            "pubDate": "Wed, 23 Aug 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
+    },
+    {
       "id": "458dc508b5b4ea802d01045fe44fbac9c6601262fa041306d3060b42e5748585",
       "url": "https://media.ormos.uk/45/8d/458dc508b5b4ea802d01045fe44fbac9c6601262fa041306d3060b42e5748585.mp3",
       "title": "#464: Old Formats",
@@ -15895,6 +16291,42 @@
       ],
       "text_sha256": "c279453612455165b565ecc8d86b1aeec80a4cf785d7babbd30feabc6ff2b58a",
       "vtt_sha256": "c61cc4f13c5e6a2e61abf879708f0aa9720a8da1b7431e12629fb54d96142b2a"
+    },
+    {
+      "id": "1c8634c171f8dd299642cf6127993c3dd2afb3bf0c7f3361c4136618254b7190",
+      "url": "https://media.ormos.uk/1c/86/1c8634c171f8dd299642cf6127993c3dd2afb3bf0c7f3361c4136618254b7190.mp3",
+      "playback_url": "https://media.ormos.uk/ae/25/ae25d73b3b7ac29d9daf416a0c57e37d00b6a46c7432794f5d788737584b8ebc.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Ixalan",
+      "published": "2017-08-30",
+      "duration_seconds": 1146.264,
+      "description": "Blake and Alison spent the last four weeks talking about Commander (2017 Edition), but they're switching gears to prepare for Ixalan.",
+      "original_urls": [
+        "http://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3",
+        "https://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3",
+      "locale": "en-US",
+      "filename": "magicstory_20170830_ixalan.mp3",
+      "article_ids": [
+        "k9hbzr3b"
+      ],
+      "text_sha256": "1de4b21189cc27151da2e9ec6bf9eb96c4373352833660cbdf7cf74f930829fa",
+      "vtt_sha256": "a964be2451a0fd5e14be25c8e8c4fdf9a85b549affd2be81143d339f626196c4",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2017/podcasts/magic/magicstory_20170830_ixalan.mp3",
+            "pubDate": "Wed, 30 Aug 2017 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "a52de16d5608cd9bbe3162f1e7bfbca46bcb9af01b653768037a21d70ce9dd65",
@@ -16813,6 +17245,42 @@
       ],
       "text_sha256": "80c515e0534bc1e0704f691d0185ca74ba0f224bc8c65c99b2acd0eccf31d680",
       "vtt_sha256": "9ddd8b373020dd69fe3e5b9b920fc5f14b341e444b526225828424081e138428"
+    },
+    {
+      "id": "d44a8e129be4909cce13e3f26145bf787515655ea7a4086fd14027a169121b5d",
+      "url": "https://media.ormos.uk/d4/4a/d44a8e129be4909cce13e3f26145bf787515655ea7a4086fd14027a169121b5d.mp3",
+      "playback_url": "https://media.ormos.uk/18/e4/18e460cc9ee5df87abe4d7971a976246dc1322b390c23dce0ccc41e193e61936.m4a",
+      "download_version": 2,
+      "title": "The Magic Story Podcast: Introducing Martha Wells",
+      "published": "2018-02-14",
+      "duration_seconds": 828.16,
+      "description": "Doug introduces Martha Wells, author of the upcoming Dominaria entries for Magic Story!",
+      "original_urls": [
+        "http://media.wizards.com/2018/podcasts/magic/story_20180214_vx6z8c.mp3",
+        "https://media.wizards.com/2018/podcasts/magic/story_20180214_vx6z8c.mp3"
+      ],
+      "source_url": "https://media.wizards.com/2018/podcasts/magic/story_20180214_vx6z8c.mp3",
+      "locale": "en-US",
+      "filename": "story_20180214_vx6z8c.mp3",
+      "article_ids": [
+        "06vtvcm3"
+      ],
+      "text_sha256": "5be6adf18d184cd318d00886813e15a6649334bb76772910432e04630c1072ad",
+      "vtt_sha256": "792d6e147ea737e59eaf76c0d15eff13d4bb10241ea86c0e491af6d535b9826e",
+      "publication_evidence": {
+        "rule": "rss_exact_enclosure",
+        "sources": [
+          {
+            "enclosure": "http://media.wizards.com/2018/podcasts/magic/story_20180214_vx6z8c.mp3",
+            "pubDate": "Wed, 14 Feb 2018 09:05:00 PDT",
+            "feed_url": "http://www.wizards.com/magicstorypodcast.xml",
+            "archived_feed_year": 2018,
+            "capture_id": 4045411,
+            "wayback_url": "https://web.archive.org/web/20180610225306/http://www.wizards.com/magicstorypodcast.xml",
+            "sha256": "7c85f03be9d2bfa1c39b68660575d62147f61b8605546c5a485fdc20c45400da"
+          }
+        ]
+      }
     },
     {
       "id": "af42ac03b1a5fcb32fef0d8c60505077f63864f3d6f2afac0bc2592024399d39",

@@ -74,10 +74,8 @@ Also, since people requested it, our good friend and community member Cary Thoma
 
 ##### The Magic Story Podcast: Dragons
 
-##### The Magic Story Podcast: Dragons
-
 27:54
 
 Blake and Alison sit down to chat about the most iconic tribe in *Commander (2017 Edition)*—Dragons!
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3)
+[Listen and read the transcript](/podcasts/b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3)

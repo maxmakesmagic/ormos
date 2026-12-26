@@ -1,0 +1,1615 @@
+WEBVTT
+
+00:00:02.160 --> 00:00:06.880
+<v Blake Rasmussen>Hello, and welcome to the first episode of the Magic Story Podcast,</v>
+
+00:00:06.880 --> 00:00:10.560
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:10.560 --> 00:00:11.840
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:11.840 --> 00:00:14.560
+<v Blake Rasmussen>I'm Blake Rasmussen, and I'll be your host.</v>
+
+00:00:14.560 --> 00:00:19.270
+<v Blake Rasmussen>And today, we're here talking with senior game designer Doug Beyer</v>
+
+00:00:19.600 --> 00:00:25.680
+<v Blake Rasmussen>about what was easily the most requested topic for this show: the creative process.</v>
+
+00:00:25.680 --> 00:00:31.430
+<v Blake Rasmussen>So, we'll talk about where the stories start, how characters and concepts come to be,</v>
+
+00:00:31.600 --> 00:00:34.470
+<v Blake Rasmussen>where the creative and the card set interact.</v>
+
+00:00:34.590 --> 00:00:38.910
+<v Blake Rasmussen>And how the final story ends up on your screen and on your card.</v>
+
+00:00:38.910 --> 00:00:40.110
+<v Blake Rasmussen>So, welcome, Doug.</v>
+
+00:00:40.110 --> 00:00:41.310
+<v Doug Beyer>Hello, thanks for having me.</v>
+
+00:00:41.310 --> 00:00:42.430
+<v Blake Rasmussen>Yeah, of course.</v>
+
+00:00:42.430 --> 00:00:45.310
+<v Blake Rasmussen>So, let's start at the beginning and work our way forward.</v>
+
+00:00:45.310 --> 00:00:49.380
+<v Blake Rasmussen>Tell us first about the creative team: how many people are on it?</v>
+
+00:00:49.390 --> 00:00:51.710
+<v Blake Rasmussen>What are their roles, that sort of deal?</v>
+
+00:00:51.710 --> 00:00:57.390
+<v Doug Beyer>We have about 10 to 12 folks split across the sort of story half of the team,</v>
+
+00:00:57.390 --> 00:01:03.230
+<v Doug Beyer>which are writers and game designers who focus on the lore and words</v>
+
+00:01:03.230 --> 00:01:03.780
+<v Doug Beyer>that</v>
+
+00:01:04.110 --> 00:01:09.310
+<v Doug Beyer>occur in the card, and the art team, which is concept illustrators,</v>
+
+00:01:09.310 --> 00:01:11.710
+<v Doug Beyer>graphic designers, and art directors.</v>
+
+00:01:11.710 --> 00:01:13.460
+<v Blake Rasmussen>Okay. And what</v>
+
+00:01:13.950 --> 00:01:17.390
+<v Blake Rasmussen>I know the team has a lot of various different backgrounds,</v>
+
+00:01:17.390 --> 00:01:20.500
+<v Blake Rasmussen>very diverse backgrounds in some cases.</v>
+
+00:01:20.590 --> 00:01:22.260
+<v Blake Rasmussen>Where do you find all these people?</v>
+
+00:01:22.830 --> 00:01:24.190
+<v Doug Beyer>All over the place, really.</v>
+
+00:01:24.190 --> 00:01:30.000
+<v Doug Beyer>So, People have had all kinds of trajectories in coming to the creative team.</v>
+
+00:01:30.000 --> 00:01:33.920
+<v Doug Beyer>We've had folks who were originally magic illustrators,</v>
+
+00:01:33.920 --> 00:01:38.400
+<v Doug Beyer>folks who were history teachers or journalism majors.</v>
+
+00:01:38.400 --> 00:01:41.680
+<v Doug Beyer>I came through the web team years ago.</v>
+
+00:01:41.680 --> 00:01:43.680
+<v Doug Beyer>I was initially a software developer.</v>
+
+00:01:43.680 --> 00:01:45.680
+<v Doug Beyer>So people just from all walks of life,</v>
+
+00:01:45.680 --> 00:01:50.230
+<v Doug Beyer>and that really helps all those inputs help our world feel richer,</v>
+
+00:01:50.400 --> 00:01:53.840
+<v Doug Beyer>the breadth of experiences that we weave into the characters.</v>
+
+00:01:53.840 --> 00:01:56.880
+<v Doug Beyer>We really look everywhere to find creatives.</v>
+
+00:01:56.880 --> 00:01:58.550
+<v Blake Rasmussen>Yeah, absolutely.</v>
+
+00:01:58.640 --> 00:01:59.190
+<v Blake Rasmussen>So</v>
+
+00:01:59.600 --> 00:02:02.310
+<v Blake Rasmussen>let's talk a little bit about Kaladesh.</v>
+
+00:02:02.320 --> 00:02:06.240
+<v Blake Rasmussen>How long ago did you start working on Kaladesh?</v>
+
+00:02:06.240 --> 00:02:07.430
+<v Doug Beyer>We always start</v>
+
+00:02:07.920 --> 00:02:09.270
+<v Doug Beyer>the initial.</v>
+
+00:02:09.410 --> 00:02:10.760
+<v Doug Beyer>ideas for a world</v>
+
+00:02:11.090 --> 00:02:16.440
+<v Doug Beyer>up to a couple or or two or three years in advance of when it releases in the real world.</v>
+
+00:02:16.530 --> 00:02:17.080
+<v Doug Beyer>So</v>
+
+00:02:17.490 --> 00:02:23.010
+<v Doug Beyer>we were looking at the glimmer of an idea for Kaladesh up you know two plus</v>
+
+00:02:23.010 --> 00:02:24.040
+<v Doug Beyer>years ago.</v>
+
+00:02:24.050 --> 00:02:27.490
+<v Blake Rasmussen>Okay. So let's talk about that glimmer of an idea.</v>
+
+00:02:27.490 --> 00:02:28.760
+<v Blake Rasmussen>When you</v>
+
+00:02:29.090 --> 00:02:31.240
+<v Blake Rasmussen>come up with the concept for</v>
+
+00:02:31.810 --> 00:02:35.720
+<v Blake Rasmussen>a block story, do you start with</v>
+
+00:02:36.050 --> 00:02:38.050
+<v Blake Rasmussen>the place or the story?</v>
+
+00:02:38.050 --> 00:02:39.240
+<v Blake Rasmussen>So for example,</v>
+
+00:02:39.650 --> 00:02:44.130
+<v Blake Rasmussen>did you know we were going to Kaladesh and then figured out that Tezzeret was there doing</v>
+
+00:02:44.130 --> 00:02:48.130
+<v Blake Rasmussen>something weird? Or did you know Tezzeret was doing something despicable and you figured</v>
+
+00:02:48.130 --> 00:02:49.880
+<v Blake Rasmussen>out it was happening on Kaladesh?</v>
+
+00:02:49.880 --> 00:02:52.190
+<v Doug Beyer>There's definitely an interaction between</v>
+
+00:02:52.520 --> 00:02:57.470
+<v Doug Beyer>the mechanical themes and the setting that we're going to head to and the story.</v>
+
+00:02:57.560 --> 00:03:02.590
+<v Doug Beyer>Largely, it's the setting that goes first, and then the story builds around that.</v>
+
+00:03:03.800 --> 00:03:09.800
+<v Doug Beyer>There'll be exceptions in Magic's history, but in large part, we know the world first,</v>
+
+00:03:09.800 --> 00:03:12.040
+<v Doug Beyer>and then we're building the characters all around it.</v>
+
+00:03:12.040 --> 00:03:13.000
+<v Doug Beyer>Like, who's going here?</v>
+
+00:03:13.000 --> 00:03:14.920
+<v Doug Beyer>Why are they showing up in this place?</v>
+
+00:03:14.920 --> 00:03:15.800
+<v Doug Beyer>Why is it exciting?</v>
+
+00:03:15.800 --> 00:03:19.400
+<v Doug Beyer>Like, given that we're going to Kaladesh, who's up to what here?</v>
+
+00:03:19.400 --> 00:03:23.960
+<v Doug Beyer>And then we latched onto this idea of Tezzeret, who is an artifact mage.</v>
+
+00:03:23.960 --> 00:03:28.200
+<v Doug Beyer>He'd be a natural fit in this place, and he's connected.</v>
+
+00:03:28.200 --> 00:03:31.160
+<v Doug Beyer>We weave him into the plot after we know the, you know,</v>
+
+00:03:31.160 --> 00:03:33.790
+<v Doug Beyer>the backdrop of where it's all going to go down.</v>
+
+00:03:34.360 --> 00:03:39.390
+<v Doug Beyer>And, you know, then we're like, who's an awesome antagonist or protagonist to</v>
+
+00:03:40.060 --> 00:03:44.460
+<v Doug Beyer>Get in Tezzeret's way, and we see Chandra and the Gatewatch.</v>
+
+00:03:44.460 --> 00:03:46.220
+<v Doug Beyer>But again, all these things interact.</v>
+
+00:03:46.220 --> 00:03:49.090
+<v Doug Beyer>It's not just one than the other.</v>
+
+00:03:49.260 --> 00:03:51.980
+<v Doug Beyer>The ideas reinforce each other the more sense they make.</v>
+
+00:03:51.980 --> 00:03:56.700
+<v Doug Beyer>It's like, it would be awesome to go to Chandra's homeworld and for her to face Tezzeret,</v>
+
+00:03:56.700 --> 00:03:58.530
+<v Doug Beyer>for them to be at odds.</v>
+
+00:03:58.940 --> 00:03:59.490
+<v Doug Beyer>And</v>
+
+00:03:59.820 --> 00:04:02.130
+<v Doug Beyer>like I said, they reinforce each other.</v>
+
+00:04:02.300 --> 00:04:05.500
+<v Doug Beyer>We get more excited about these ideas interacting.</v>
+
+00:04:05.500 --> 00:04:07.500
+<v Doug Beyer>They come together and they all make sense as one package.</v>
+
+00:04:07.500 --> 00:04:09.890
+<v Doug Beyer>And then we're like, okay, we know what we're going to do.</v>
+
+00:04:10.620 --> 00:04:14.370
+<v Doug Beyer>This next fall, we're going to go to Kaladesh or two falls from now.</v>
+
+00:04:15.340 --> 00:04:20.060
+<v Blake Rasmussen>So when you're painting out that picture and there's all that back and forth,</v>
+
+00:04:20.060 --> 00:04:21.420
+<v Blake Rasmussen>how does that process work?</v>
+
+00:04:21.420 --> 00:04:25.180
+<v Blake Rasmussen>So is everybody in a writer's room and you're throwing ideas at a whiteboard?</v>
+
+00:04:25.180 --> 00:04:26.460
+<v Blake Rasmussen>Is there a team lead?</v>
+
+00:04:26.460 --> 00:04:27.420
+<v Blake Rasmussen>What's the deal there?</v>
+
+00:04:27.420 --> 00:04:30.610
+<v Doug Beyer>Right. So when we were setting down.</v>
+
+00:04:30.920 --> 00:04:36.600
+<v Doug Beyer>When we started kind of with Tarkir to focus more on sequential short</v>
+
+00:04:36.600 --> 00:04:40.760
+<v Doug Beyer>story fiction on the web, we were trying to come up with a process of how we're going to</v>
+
+00:04:40.760 --> 00:04:41.710
+<v Doug Beyer>approach this.</v>
+
+00:04:43.160 --> 00:04:45.230
+<v Doug Beyer>We're going to turn away from</v>
+
+00:04:46.120 --> 00:04:50.910
+<v Doug Beyer>so much focus on individual one-off stories and more like creating</v>
+
+00:04:51.320 --> 00:04:52.990
+<v Doug Beyer>one woven narrative.</v>
+
+00:04:53.000 --> 00:04:57.160
+<v Doug Beyer>So we looked around for models of other companies doing this kind of thing,</v>
+
+00:04:57.160 --> 00:05:00.360
+<v Doug Beyer>other examples of this going on on the web.</v>
+
+00:05:00.360 --> 00:05:02.680
+<v Doug Beyer>And there aren't a lot of models.</v>
+
+00:05:02.680 --> 00:05:05.000
+<v Doug Beyer>There aren't too many other companies that are doing something like this.</v>
+
+00:05:05.000 --> 00:05:07.470
+<v Doug Beyer>So our main model is really television.</v>
+
+00:05:09.030 --> 00:05:12.140
+<v Doug Beyer>We found much more information and much more</v>
+
+00:05:12.470 --> 00:05:18.070
+<v Doug Beyer>sort of process examples for doing this in TV writers' rooms.</v>
+
+00:05:18.070 --> 00:05:19.180
+<v Doug Beyer>So we</v>
+
+00:05:19.590 --> 00:05:22.630
+<v Doug Beyer>had a standing meeting that was called the Writer's Room that we're like, okay,</v>
+
+00:05:22.630 --> 00:05:27.110
+<v Doug Beyer>we're going to bring together everybody who's going to be working on the storyline of this</v>
+
+00:05:27.110 --> 00:05:29.580
+<v Doug Beyer>set or this world, and</v>
+
+00:05:30.070 --> 00:05:32.390
+<v Doug Beyer>we'll plot out who takes what episodes.</v>
+
+00:05:32.390 --> 00:05:33.590
+<v Doug Beyer>We'll sort of break the episodes.</v>
+
+00:05:33.590 --> 00:05:35.660
+<v Doug Beyer>A lot of terminology, again, brought from</v>
+
+00:05:35.990 --> 00:05:37.910
+<v Doug Beyer>television storywriting.</v>
+
+00:05:37.910 --> 00:05:38.460
+<v Doug Beyer>And</v>
+
+00:05:39.670 --> 00:05:42.630
+<v Doug Beyer>we'll create this arc across multiple episodes,</v>
+
+00:05:42.630 --> 00:05:45.340
+<v Doug Beyer>and then we'll assign out each one who's going to write what.</v>
+
+00:05:45.930 --> 00:05:47.440
+<v Doug Beyer>We decide that based on</v>
+
+00:05:47.770 --> 00:05:53.530
+<v Doug Beyer>who's excited about a particular plot point in the story or who's excited about a character</v>
+
+00:05:53.530 --> 00:05:55.850
+<v Doug Beyer>or an interaction between characters.</v>
+
+00:05:55.850 --> 00:05:56.720
+<v Doug Beyer>And then</v>
+
+00:05:57.050 --> 00:05:59.690
+<v Doug Beyer>those folks go off and write their episodes.</v>
+
+00:05:59.690 --> 00:06:02.730
+<v Doug Beyer>They come back and they pitch a direction.</v>
+
+00:06:02.730 --> 00:06:07.200
+<v Doug Beyer>They have sort of scratch dialogue and we improve on that dialogue and</v>
+
+00:06:07.530 --> 00:06:09.930
+<v Doug Beyer>they eventually come up with a final script.</v>
+
+00:06:09.930 --> 00:06:12.640
+<v Doug Beyer>And then that's one final rewrite.</v>
+
+00:06:13.130 --> 00:06:18.650
+<v Doug Beyer>many rounds of rewrites and that sort of thing to make sure all these individual episodes</v>
+
+00:06:18.650 --> 00:06:21.130
+<v Doug Beyer>cohere as one giant story plan.</v>
+
+00:06:21.130 --> 00:06:24.890
+<v Doug Beyer>Like you can't, please don't kill off that character in episode four because I'm going to</v>
+
+00:06:24.890 --> 00:06:28.080
+<v Doug Beyer>have a cool moment with them in episode seven.</v>
+
+00:06:29.420 --> 00:06:32.530
+<v Doug Beyer>Yeah, so and the hope then is that we</v>
+
+00:06:33.100 --> 00:06:33.970
+<v Doug Beyer>get this</v>
+
+00:06:34.300 --> 00:06:38.460
+<v Doug Beyer>unbroken narrative that is built by many different authors.</v>
+
+00:06:38.460 --> 00:06:42.530
+<v Blake Rasmussen>Okay. So you said you started that process around Tarkir.</v>
+
+00:06:43.180 --> 00:06:48.300
+<v Blake Rasmussen>Now that we're on Kaladesh, that one was a bit unique because we had just been there with</v>
+
+00:06:48.300 --> 00:06:49.260
+<v Blake Rasmussen>Origins.</v>
+
+00:06:49.260 --> 00:06:55.420
+<v Blake Rasmussen>So what were some of the unique challenges working with what had been put forth in Origins</v>
+
+00:06:55.420 --> 00:06:57.660
+<v Blake Rasmussen>in developing the stories for Kaladesh?</v>
+
+00:06:57.660 --> 00:07:00.700
+<v Doug Beyer>Right. Because of our planning schedule,</v>
+
+00:07:00.700 --> 00:07:05.660
+<v Doug Beyer>because of how far out R&amp;D knows the pattern and the schedule of Magic sets,</v>
+
+00:07:05.660 --> 00:07:08.690
+<v Doug Beyer>we knew we were going to Kaladesh this last fall</v>
+
+00:07:09.420 --> 00:07:11.490
+<v Doug Beyer>by the time we were writing.</v>
+
+00:07:11.840 --> 00:07:15.430
+<v Doug Beyer>Origin stories and stories for also BFZ</v>
+
+00:07:16.640 --> 00:07:18.960
+<v Doug Beyer>that we already knew we were heading to Kaladesh.</v>
+
+00:07:18.960 --> 00:07:24.880
+<v Doug Beyer>So Chandra's storyline in particular was kind of like putting her in a position where she's</v>
+
+00:07:24.880 --> 00:07:28.640
+<v Doug Beyer>part of the Gatewatch and also ready to head home.</v>
+
+00:07:28.640 --> 00:07:31.350
+<v Doug Beyer>Like she, you know, what would make her face</v>
+
+00:07:31.920 --> 00:07:32.470
+<v Doug Beyer>the</v>
+
+00:07:32.880 --> 00:07:35.990
+<v Doug Beyer>world where she had not been back to for years.</v>
+
+00:07:36.400 --> 00:07:38.550
+<v Doug Beyer>And that was a real challenge because</v>
+
+00:07:40.160 --> 00:07:45.840
+<v Doug Beyer>building Kaladesh into origins well before Kaladesh</v>
+
+00:07:45.840 --> 00:07:51.430
+<v Doug Beyer>releases, we had to sort of do some of, you know, pieces of our process way ahead of time.</v>
+
+00:07:51.440 --> 00:07:55.280
+<v Doug Beyer>You know, we didn't want to contradict ourselves with what Kaladesh was going to look like,</v>
+
+00:07:55.280 --> 00:08:00.080
+<v Doug Beyer>but we knew we were going to do the main bulk of our work on the world of Kaladesh much</v>
+
+00:08:00.080 --> 00:08:06.150
+<v Doug Beyer>later. So we dug down and focused in on some of the visuals</v>
+
+00:08:06.150 --> 00:08:09.190
+<v Doug Beyer>of Kaladesh that we really liked with Origins.</v>
+
+00:08:09.190 --> 00:08:10.540
+<v Doug Beyer>So that would, you know,</v>
+
+00:08:10.870 --> 00:08:16.550
+<v Doug Beyer>most of the time a core set has a lot of different fantasy</v>
+
+00:08:16.550 --> 00:08:18.470
+<v Doug Beyer>illustration inspirations for it.</v>
+
+00:08:18.470 --> 00:08:22.060
+<v Doug Beyer>But in particular, we wanted to get these little pieces of Kaladesh right</v>
+
+00:08:22.470 --> 00:08:26.630
+<v Doug Beyer>almost two years ahead of when we were going to head to Kaladesh.</v>
+
+00:08:26.630 --> 00:08:27.180
+<v Doug Beyer>So</v>
+
+00:08:27.670 --> 00:08:31.900
+<v Doug Beyer>then when we actually got to building the Kaladesh set itself,</v>
+
+00:08:32.470 --> 00:08:37.180
+<v Doug Beyer>there were lots of final illustrations from Origins that we were really excited with.</v>
+
+00:08:37.580 --> 00:08:39.020
+<v Doug Beyer>We could build from that.</v>
+
+00:08:39.020 --> 00:08:40.610
+<v Blake Rasmussen>Okay. So</v>
+
+00:08:41.900 --> 00:08:46.050
+<v Blake Rasmussen>while we're talking about Origins, Origins was kind of cool in that</v>
+
+00:08:46.700 --> 00:08:50.060
+<v Blake Rasmussen>it was, in my opinion, and a lot of other people's,</v>
+
+00:08:50.060 --> 00:08:53.100
+<v Blake Rasmussen>the story was really well woven into the cards.</v>
+
+00:08:53.100 --> 00:08:57.410
+<v Blake Rasmussen>And I know that was the intention of your guys and R&amp;D.</v>
+
+00:08:57.740 --> 00:09:00.210
+<v Blake Rasmussen>Can you tell us a little bit about how</v>
+
+00:09:00.620 --> 00:09:06.060
+<v Blake Rasmussen>the story team and the mechanics and the card creators all work together to create that</v>
+
+00:09:06.060 --> 00:09:07.890
+<v Blake Rasmussen>sort of feel for sets?</v>
+
+00:09:08.060 --> 00:09:13.820
+<v Doug Beyer>So Origins was a good case study in Creative and other members of R&amp;D working</v>
+
+00:09:13.820 --> 00:09:15.250
+<v Doug Beyer>closely together. So</v>
+
+00:09:15.580 --> 00:09:17.970
+<v Doug Beyer>Sam Stoddard, who was the lead dev for</v>
+
+00:09:18.620 --> 00:09:24.220
+<v Doug Beyer>Origins worked with Ari Levitch in this case, who is heading up creative,</v>
+
+00:09:24.220 --> 00:09:25.730
+<v Doug Beyer>sort of the point person for</v>
+
+00:09:26.220 --> 00:09:31.100
+<v Doug Beyer>Creative for Magic Origins, and they worked together to make sure that the needs of both</v>
+
+00:09:31.100 --> 00:09:32.690
+<v Doug Beyer>ends were met.</v>
+
+00:09:33.020 --> 00:09:36.210
+<v Doug Beyer>Ari's focusing on, like, we really want to see</v>
+
+00:09:37.980 --> 00:09:40.690
+<v Doug Beyer>Gideon's spark moment and</v>
+
+00:09:41.740 --> 00:09:45.980
+<v Doug Beyer>points of view and elements of his life in the art of the set.</v>
+
+00:09:45.980 --> 00:09:46.530
+<v Doug Beyer>And</v>
+
+00:09:47.100 --> 00:09:50.530
+<v Doug Beyer>if those moments are going to be shown in the art, what do the cards do?</v>
+
+00:09:51.340 --> 00:09:55.420
+<v Doug Beyer>And that got built out into this, especially in the spell mastery cycle.</v>
+
+00:09:55.420 --> 00:09:59.410
+<v Doug Beyer>So each color in Origins had a cycle of.</v>
+
+00:10:01.090 --> 00:10:03.970
+<v Doug Beyer>At each rarity, there was one depiction of that Planeswalker,</v>
+
+00:10:03.970 --> 00:10:06.290
+<v Doug Beyer>and you kind of see that Planeswalker's progression.</v>
+
+00:10:06.290 --> 00:10:08.520
+<v Blake Rasmussen>So, like, fiery impulse for Chandra,</v>
+
+00:10:09.010 --> 00:10:12.770
+<v Doug Beyer>right? Right, and then you see her, Chandra's ignition at a higher rarity that's like</v>
+
+00:10:12.770 --> 00:10:17.160
+<v Doug Beyer>focusing on the big blast when her spark ignites, that sort of thing.</v>
+
+00:10:17.330 --> 00:10:21.730
+<v Doug Beyer>And they work back and forth together to make sure that these spells all felt like the</v>
+
+00:10:21.730 --> 00:10:23.970
+<v Doug Beyer>appropriate moment in their lives.</v>
+
+00:10:23.970 --> 00:10:26.840
+<v Doug Beyer>And then, you know, from our end, we get these cool spells.</v>
+
+00:10:27.170 --> 00:10:28.850
+<v Doug Beyer>The names focus on that story.</v>
+
+00:10:28.850 --> 00:10:32.040
+<v Doug Beyer>It kind of tells the story of that Planeswalker's early life.</v>
+
+00:10:32.130 --> 00:10:36.130
+<v Doug Beyer>And you get these awesome pieces of art that show these moments we always wanted to</v>
+
+00:10:36.130 --> 00:10:38.710
+<v Doug Beyer>illustrate. From their origin story.</v>
+
+00:10:38.720 --> 00:10:42.160
+<v Blake Rasmussen>So, I heard the other day actually from Sam Stoddard.</v>
+
+00:10:42.160 --> 00:10:47.590
+<v Blake Rasmussen>He was telling me that, for example, Creative has this rule against</v>
+
+00:10:48.000 --> 00:10:52.950
+<v Blake Rasmussen>dies triggers going on legends who don't actually, you know, die.</v>
+
+00:10:53.840 --> 00:10:56.720
+<v Blake Rasmussen>Whether this is an actual rule or not, I have no idea.</v>
+
+00:10:56.720 --> 00:11:02.400
+<v Blake Rasmussen>But do you have any other examples of that creative likes to hold the cards to?</v>
+
+00:11:02.400 --> 00:11:06.000
+<v Doug Beyer>Well, definitely, we always approach the card design with like,</v>
+
+00:11:06.000 --> 00:11:09.110
+<v Doug Beyer>what is this in-world sense?</v>
+
+00:11:09.120 --> 00:11:14.540
+<v Doug Beyer>And if there is something that doesn't make sense with the card mechanic, Uh,</v>
+
+00:11:14.540 --> 00:11:20.380
+<v Doug Beyer>like the card sort of like fighting itself in terms of what this uh the creative concept</v>
+
+00:11:20.380 --> 00:11:23.020
+<v Doug Beyer>that this card represents, then we will push back.</v>
+
+00:11:23.020 --> 00:11:25.100
+<v Doug Beyer>We'll talk to a developer and we'll say, like,</v>
+
+00:11:25.100 --> 00:11:28.620
+<v Doug Beyer>what the heck is this thing that has both island walk and flying?</v>
+
+00:11:28.620 --> 00:11:33.500
+<v Doug Beyer>Or what is this, you know, this thing that can't attack or block, but its power is eight?</v>
+
+00:11:33.500 --> 00:11:37.340
+<v Doug Beyer>Or, like, what does this make, you know, how do we make this make sense?</v>
+
+00:11:37.340 --> 00:11:39.020
+<v Doug Beyer>And if the answer is like, oh, you know,</v>
+
+00:11:39.020 --> 00:11:42.380
+<v Doug Beyer>let's come up with figure out a cool idea and a creative solution, awesome.</v>
+
+00:11:42.380 --> 00:11:45.020
+<v Doug Beyer>But sometimes it's like, yeah, that doesn't make sense.</v>
+
+00:11:45.020 --> 00:11:47.740
+<v Doug Beyer>Let's change the card and make your jobs easier.</v>
+
+00:11:47.740 --> 00:11:49.490
+<v Doug Beyer>So that's that's the kind of thing.</v>
+
+00:11:49.580 --> 00:11:55.180
+<v Doug Beyer>One of the main visual cues that we definitely focus</v>
+
+00:11:55.180 --> 00:11:56.930
+<v Doug Beyer>on to make gameplay.</v>
+
+00:11:57.120 --> 00:12:00.960
+<v Doug Beyer>more accessible is to make sure that if the creature has flying,</v>
+
+00:12:00.960 --> 00:12:02.160
+<v Doug Beyer>it looks like it has flying.</v>
+
+00:12:02.160 --> 00:12:04.480
+<v Doug Beyer>And if it doesn't have flying, it doesn't look like it has flying.</v>
+
+00:12:04.480 --> 00:12:09.840
+<v Doug Beyer>Yeah. That you know the kind of the whipper will example is like was it that lemure from</v>
+
+00:12:09.840 --> 00:12:11.680
+<v Doug Beyer>Ice Age? Yeah, it's the same idea.</v>
+
+00:12:11.680 --> 00:12:16.320
+<v Doug Beyer>Like the you know if it looks like it's up in the sky or it's poised you know on a high</v>
+
+00:12:16.320 --> 00:12:20.470
+<v Doug Beyer>place or it has a blowy cloak or wings then</v>
+
+00:12:20.880 --> 00:12:24.000
+<v Doug Beyer>for you know for the love of please give it flying.</v>
+
+00:12:24.000 --> 00:12:28.000
+<v Doug Beyer>And if there's some situation where the card has to change and development says like, oh,</v>
+
+00:12:28.000 --> 00:12:29.280
+<v Doug Beyer>this would be better as a ground creature.</v>
+
+00:12:29.280 --> 00:12:31.440
+<v Doug Beyer>It's like, well, sorry, we have the art in already.</v>
+
+00:12:31.440 --> 00:12:33.040
+<v Doug Beyer>This is what it looks like.</v>
+
+00:12:33.040 --> 00:12:34.080
+<v Doug Beyer>Can you work with us here?</v>
+
+00:12:34.080 --> 00:12:35.190
+<v Doug Beyer>And that sort of thing.</v>
+
+00:12:35.210 --> 00:12:36.080
+<v Blake Rasmussen>Okay.</v>
+
+00:12:36.490 --> 00:12:42.170
+<v Blake Rasmussen>And I think one of the best examples of that collaboration in recent sets have been</v>
+
+00:12:42.170 --> 00:12:45.760
+<v Blake Rasmussen>the story spotlight cards, which are relatively new.</v>
+
+00:12:46.010 --> 00:12:47.610
+<v Blake Rasmussen>What's the process for those?</v>
+
+00:12:47.610 --> 00:12:49.920
+<v Blake Rasmussen>Do you have an example you can walk us through?</v>
+
+00:12:50.170 --> 00:12:51.200
+<v Doug Beyer>Yeah, so</v>
+
+00:12:51.930 --> 00:12:53.920
+<v Doug Beyer>in Kaladesh there was</v>
+
+00:12:54.810 --> 00:12:57.360
+<v Doug Beyer>the final story spotlight, which was the</v>
+
+00:12:57.850 --> 00:12:59.290
+<v Doug Beyer>confiscation of all the artifacts.</v>
+
+00:12:59.290 --> 00:13:01.520
+<v Doug Beyer>This is the moment in the story when</v>
+
+00:13:01.930 --> 00:13:04.810
+<v Doug Beyer>Tezzeret has unveiled his plan.</v>
+
+00:13:04.810 --> 00:13:08.080
+<v Doug Beyer>The entire Inventors' Fair was just meant as a ruse</v>
+
+00:13:08.490 --> 00:13:14.090
+<v Doug Beyer>for inventors to bring their most ingenious inventions to him and that he would,</v>
+
+00:13:14.090 --> 00:13:18.010
+<v Doug Beyer>in a moment of distraction, have the consulate confiscate all these artifacts.</v>
+
+00:13:18.010 --> 00:13:20.480
+<v Doug Beyer>So that's a moment we knew was going to happen in the story.</v>
+
+00:13:20.570 --> 00:13:22.320
+<v Doug Beyer>This was part of the story plan.</v>
+
+00:13:22.650 --> 00:13:24.800
+<v Doug Beyer>We have a step in the process we call</v>
+
+00:13:25.130 --> 00:13:30.490
+<v Doug Beyer>just episode planning, which is that kind of writer's room feel where we're building out</v>
+
+00:13:30.490 --> 00:13:32.490
+<v Doug Beyer>all the beats and the moments in the story.</v>
+
+00:13:32.490 --> 00:13:33.770
+<v Doug Beyer>So we knew this moment was going to happen.</v>
+
+00:13:33.770 --> 00:13:37.360
+<v Doug Beyer>We knew we wanted it to be on cards, and we wanted to express it</v>
+
+00:13:37.850 --> 00:13:44.000
+<v Doug Beyer>in the card mechanic somehow and flag it with that story spotlight tag.</v>
+
+00:13:44.650 --> 00:13:48.080
+<v Doug Beyer>So we worked with development at the time.</v>
+
+00:13:48.250 --> 00:13:48.800
+<v Doug Beyer>And</v>
+
+00:13:50.570 --> 00:13:55.200
+<v Doug Beyer>development, for example, was like, we don't want a really powerful</v>
+
+00:13:55.770 --> 00:13:59.290
+<v Doug Beyer>gain control of all your artifacts spell in Kaladesh,</v>
+
+00:13:59.290 --> 00:14:02.970
+<v Doug Beyer>which is a set that is just trying to introduce a bunch of sweet artifacts.</v>
+
+00:14:02.970 --> 00:14:06.160
+<v Doug Beyer>And we don't want standard to be about.</v>
+
+00:14:06.280 --> 00:14:10.520
+<v Doug Beyer>You know, I confiscate all your artifacts, you confiscate all of mine, or more likely,</v>
+
+00:14:10.520 --> 00:14:14.520
+<v Doug Beyer>no one plays artifacts because there's this looming blue spell that just would like grab</v>
+
+00:14:14.520 --> 00:14:17.160
+<v Doug Beyer>everything. Yeah. It would portray the story really well.</v>
+
+00:14:17.160 --> 00:14:19.960
+<v Doug Beyer>Be like, yeah, we really, you know, Creative really likes this design,</v>
+
+00:14:19.960 --> 00:14:23.000
+<v Doug Beyer>how it takes all your artifacts, but standard becomes miserable.</v>
+
+00:14:23.000 --> 00:14:25.880
+<v Doug Beyer>So instead, we found a spot where it made sense,</v>
+
+00:14:25.880 --> 00:14:29.560
+<v Doug Beyer>where it's sort of like it plays into the set themes, it uses energy,</v>
+
+00:14:29.560 --> 00:14:33.070
+<v Doug Beyer>it also hits creatures, so it's not useless in a deck</v>
+
+00:14:33.400 --> 00:14:36.200
+<v Doug Beyer>that's fighting against something that doesn't have artifacts.</v>
+
+00:14:36.200 --> 00:14:42.110
+<v Doug Beyer>So we kind of massage both ends so that we come at a card that's</v>
+
+00:14:42.600 --> 00:14:47.880
+<v Doug Beyer>satisfyingly delivering on that story moment, but also plays a cool role in standard.</v>
+
+00:14:47.880 --> 00:14:49.640
+<v Blake Rasmussen>And that ended up being confiscation coup.</v>
+
+00:14:49.640 --> 00:14:50.670
+<v Blake Rasmussen>Right, right. Yep.</v>
+
+00:14:51.670 --> 00:14:53.500
+<v Blake Rasmussen>So now let's look at</v>
+
+00:14:53.910 --> 00:14:58.470
+<v Blake Rasmussen>when you're not quite as worried about the cards and you're just looking at creating</v>
+
+00:14:58.470 --> 00:15:02.780
+<v Blake Rasmussen>characters, many of which make it onto the cards, but not all of them do.</v>
+
+00:15:03.030 --> 00:15:07.420
+<v Blake Rasmussen>What's the process like for creating a character?</v>
+
+00:15:07.670 --> 00:15:13.670
+<v Doug Beyer>This is another situation where sometimes the genesis is creative first and sometimes it's</v>
+
+00:15:13.670 --> 00:15:14.630
+<v Doug Beyer>card first.</v>
+
+00:15:14.630 --> 00:15:17.340
+<v Doug Beyer>So in some cases, there's a situation where</v>
+
+00:15:18.150 --> 00:15:20.540
+<v Doug Beyer>a designer is looking to</v>
+
+00:15:21.110 --> 00:15:23.340
+<v Doug Beyer>create an awesome card that could be</v>
+
+00:15:24.310 --> 00:15:25.750
+<v Doug Beyer>the core of a commander deck.</v>
+
+00:15:25.750 --> 00:15:27.030
+<v Doug Beyer>And it's just like, who is this person?</v>
+
+00:15:27.030 --> 00:15:32.150
+<v Doug Beyer>I know we want them to be these colors and do this thing, but who could this person be?</v>
+
+00:15:32.150 --> 00:15:33.510
+<v Doug Beyer>And sometimes it's the other way around.</v>
+
+00:15:33.510 --> 00:15:39.740
+<v Doug Beyer>We're like, there's this character, Dovin Baan, and we really want them to show up in...</v>
+
+00:15:40.130 --> 00:15:44.840
+<v Doug Beyer>In the story, and have a card to solidify how important he is.</v>
+
+00:15:45.250 --> 00:15:45.800
+<v Doug Beyer>But</v>
+
+00:15:46.210 --> 00:15:50.760
+<v Doug Beyer>we don't know exactly what his card should do, help us out and work that way.</v>
+
+00:15:51.650 --> 00:15:52.200
+<v Doug Beyer>So</v>
+
+00:15:53.090 --> 00:15:57.970
+<v Doug Beyer>in cases where it's card first, we will look to the world guide.</v>
+
+00:15:57.970 --> 00:16:02.290
+<v Doug Beyer>We'll be like, is there someone that we've mentioned on a stray page here or there?</v>
+
+00:16:02.290 --> 00:16:06.690
+<v Doug Beyer>Or if there's a cool concept illustration of someone we don't know what they are,</v>
+
+00:16:06.690 --> 00:16:10.850
+<v Doug Beyer>but they look cool, let's bring these together and tell a story about this person.</v>
+
+00:16:10.850 --> 00:16:13.170
+<v Doug Beyer>Or if it's someone we're already excited about,</v>
+
+00:16:13.170 --> 00:16:16.310
+<v Doug Beyer>we'll actually work with the The designers and say, you know,</v>
+
+00:16:16.310 --> 00:16:19.830
+<v Doug Beyer>it would make more sense if she had a monkey and that kind of thing.</v>
+
+00:16:19.830 --> 00:16:24.550
+<v Doug Beyer>Like, really express the thing we're really excited about about this character.</v>
+
+00:16:24.550 --> 00:16:28.860
+<v Blake Rasmussen>Well, since you brought up Kari Zev, can you tell us a little bit about how,</v>
+
+00:16:28.950 --> 00:16:34.630
+<v Blake Rasmussen>in that process, how were the five model-colored legends in Aether Revolt created?</v>
+
+00:16:34.630 --> 00:16:37.430
+<v Doug Beyer>Kari Zev was definitely illustration first.</v>
+
+00:16:37.430 --> 00:16:41.900
+<v Doug Beyer>So she was in the world guide in a section where we just let</v>
+
+00:16:42.310 --> 00:16:48.140
+<v Doug Beyer>concept illustrators go crazy and just, you know, just draw us awesome people who</v>
+
+00:16:48.470 --> 00:16:50.710
+<v Doug Beyer>would make this world more exciting.</v>
+
+00:16:50.710 --> 00:16:52.470
+<v Doug Beyer>And Kari Zev came out of that.</v>
+
+00:16:52.470 --> 00:16:57.020
+<v Doug Beyer>We're like, no, if there's a way to make a card out of this lady, she needs to exist.</v>
+
+00:16:58.160 --> 00:16:59.030
+<v Doug Beyer>And then</v>
+
+00:16:59.520 --> 00:17:02.790
+<v Doug Beyer>I think Aether Revolt's Legends,</v>
+
+00:17:02.960 --> 00:17:07.520
+<v Doug Beyer>we came out of a scheme where we wanted the color balance of the legends to make sense</v>
+
+00:17:07.520 --> 00:17:10.240
+<v Doug Beyer>across Kaladesh and Aether Revolt.</v>
+
+00:17:10.240 --> 00:17:16.320
+<v Doug Beyer>And the way it made most sense was a variety of mono and gold legends</v>
+
+00:17:16.320 --> 00:17:22.230
+<v Doug Beyer>in set one, and then for there to be a straight cycle of monocolo legends in set two that</v>
+
+00:17:22.240 --> 00:17:24.390
+<v Doug Beyer>made all the colors work out and made</v>
+
+00:17:25.360 --> 00:17:30.470
+<v Doug Beyer>all decks have like sort of equal access to powerful legends in this way.</v>
+
+00:17:30.640 --> 00:17:34.870
+<v Doug Beyer>So Kari Zev was sort of built from the</v>
+
+00:17:35.280 --> 00:17:37.350
+<v Doug Beyer>illustration in the world guide.</v>
+
+00:17:38.510 --> 00:17:42.900
+<v Doug Beyer>Baral and Sram were also characters from the World Guide.</v>
+
+00:17:42.990 --> 00:17:47.390
+<v Doug Beyer>Rishkar also was in The World Guide, although we hadn't seen art of him yet,</v>
+
+00:17:47.390 --> 00:17:49.300
+<v Doug Beyer>so he was kind of new for the.</v>
+
+00:17:49.710 --> 00:17:53.460
+<v Doug Beyer>We had the card illustrator make up what he looked like.</v>
+
+00:17:54.750 --> 00:17:55.790
+<v Doug Beyer>And who am I forgetting?</v>
+
+00:17:55.790 --> 00:17:57.150
+<v Doug Beyer>Yahenni. Yahenni, of course.</v>
+
+00:17:57.150 --> 00:18:00.420
+<v Doug Beyer>So Yahenni was a big part of this story and</v>
+
+00:18:01.550 --> 00:18:06.270
+<v Doug Beyer>sort of took on more prominence the more Alison Luhrs wrote about them.</v>
+
+00:18:06.270 --> 00:18:09.540
+<v Doug Beyer>So it was really cool to see</v>
+
+00:18:10.190 --> 00:18:12.510
+<v Doug Beyer>expectations grow about this character.</v>
+
+00:18:12.510 --> 00:18:13.060
+<v Doug Beyer>And</v>
+
+00:18:13.730 --> 00:18:18.360
+<v Doug Beyer>So yeah, there were and Yahenni's look was based on</v>
+
+00:18:18.850 --> 00:18:22.130
+<v Doug Beyer>several different illustrations in the Aetherborn section of the World Guide.</v>
+
+00:18:22.130 --> 00:18:26.450
+<v Blake Rasmussen>Okay. Well, now you mentioned Alison's run with Yahenni.</v>
+
+00:18:26.450 --> 00:18:31.650
+<v Blake Rasmussen>How when you're creating these characters, how much of their creation is done by committee,</v>
+
+00:18:31.650 --> 00:18:37.170
+<v Blake Rasmussen>people talking about it, and how much is it one person owning the voice or owning the</v>
+
+00:18:37.170 --> 00:18:38.690
+<v Blake Rasmussen>characterization of that person?</v>
+
+00:18:38.690 --> 00:18:43.250
+<v Doug Beyer>There's definitely some tendencies in certain writers will gravitate to certain characters</v>
+
+00:18:43.250 --> 00:18:46.930
+<v Doug Beyer>and just be like, I love this person, I want to write about them more, and then we're like,</v>
+
+00:18:46.930 --> 00:18:49.490
+<v Doug Beyer>okay, this person's awesome at writing that character.</v>
+
+00:18:49.490 --> 00:18:53.400
+<v Doug Beyer>Let's just give them all of the stories that feature that person.</v>
+
+00:18:55.250 --> 00:19:00.520
+<v Doug Beyer>For the Kaladesh block, we looked at both sets and tried to</v>
+
+00:19:01.090 --> 00:19:05.650
+<v Doug Beyer>create little opportunities or look for opportunities where we could feature the same</v>
+
+00:19:05.650 --> 00:19:11.410
+<v Doug Beyer>character in a Kaladesh story and an Aether Revolt story so that there would be little mini</v>
+
+00:19:11.410 --> 00:19:13.720
+<v Doug Beyer>arcs for each of these characters.</v>
+
+00:19:14.050 --> 00:19:18.850
+<v Doug Beyer>So we're going to see that Liliana has her little mission that she's working on within</v>
+
+00:19:18.850 --> 00:19:20.760
+<v Doug Beyer>Kaladesh. She's looking to</v>
+
+00:19:21.890 --> 00:19:26.200
+<v Doug Beyer>sort of test the abilities of this newfound Gatewatch that are around her.</v>
+
+00:19:26.290 --> 00:19:32.440
+<v Doug Beyer>These goody two-shoes who she travels with, who might be really useful someday,</v>
+
+00:19:32.850 --> 00:19:37.160
+<v Doug Beyer>as opposed to Gideon, who's looking at what his role should be</v>
+
+00:19:37.810 --> 00:19:40.770
+<v Doug Beyer>in guiding what the Gatewatch is about.</v>
+
+00:19:40.770 --> 00:19:44.760
+<v Doug Beyer>And of course, Chandra has tons of investment in what happens in.</v>
+
+00:19:45.040 --> 00:19:46.080
+<v Doug Beyer>The story here as well.</v>
+
+00:19:46.080 --> 00:19:48.390
+<v Doug Beyer>But even minor characters are getting</v>
+
+00:19:48.720 --> 00:19:54.630
+<v Doug Beyer>opportunities for little mini arcs, and we looked for ways to deliver those</v>
+
+00:19:54.880 --> 00:19:58.150
+<v Doug Beyer>mini storylines to the same writer so that they could</v>
+
+00:19:59.200 --> 00:20:05.190
+<v Doug Beyer>just spike the set in Aether Revolt and deliver the second half of</v>
+
+00:20:05.520 --> 00:20:06.880
+<v Doug Beyer>their mini story.</v>
+
+00:20:06.880 --> 00:20:11.030
+<v Blake Rasmussen>Sure. Now, you write stories yourself, too.</v>
+
+00:20:11.360 --> 00:20:15.030
+<v Blake Rasmussen>What have been some of your favorite ones or favorite characters to write?</v>
+
+00:20:15.840 --> 00:20:18.000
+<v Doug Beyer>I'm a pretty big Chandra fan.</v>
+
+00:20:18.000 --> 00:20:18.550
+<v Doug Beyer>So</v>
+
+00:20:21.360 --> 00:20:23.830
+<v Doug Beyer>I was the sort of creative lead for</v>
+
+00:20:24.320 --> 00:20:27.520
+<v Doug Beyer>the Kaladesh block and oversaw the whole story arc.</v>
+
+00:20:27.520 --> 00:20:31.590
+<v Doug Beyer>That won't be always me, but it happened to be for this world.</v>
+
+00:20:32.480 --> 00:20:33.270
+<v Doug Beyer>And.</v>
+
+00:20:33.610 --> 00:20:36.250
+<v Doug Beyer>It's no accident that I'm also a giant Chandra fan.</v>
+
+00:20:36.250 --> 00:20:42.080
+<v Doug Beyer>So, you know, episodes where Chandra was going to be prominent or</v>
+
+00:20:42.810 --> 00:20:47.130
+<v Doug Beyer>there needs to be rash behavior or, you know,</v>
+
+00:20:47.130 --> 00:20:49.210
+<v Doug Beyer>poorly thought through impulsive ideas.</v>
+
+00:20:49.210 --> 00:20:51.680
+<v Doug Beyer>We're like, have Doug write those.</v>
+
+00:20:53.210 --> 00:20:56.640
+<v Doug Beyer>And other authors have different strengths that I don't have.</v>
+
+00:20:57.210 --> 00:21:00.000
+<v Doug Beyer>Chris L'Etoile is awesome at</v>
+
+00:21:00.410 --> 00:21:04.800
+<v Doug Beyer>quiet moments between the Gatewatch characters and just the</v>
+
+00:21:05.130 --> 00:21:07.760
+<v Doug Beyer>interesting character dynamics that go between them.</v>
+
+00:21:08.630 --> 00:21:13.900
+<v Doug Beyer>We focus on James Wyatt when it's a story about</v>
+
+00:21:14.230 --> 00:21:17.660
+<v Doug Beyer>the meaning of faith or the importance of</v>
+
+00:21:18.550 --> 00:21:20.950
+<v Doug Beyer>what your relationship is to a group and that sort of thing.</v>
+
+00:21:20.950 --> 00:21:21.500
+<v Doug Beyer>So</v>
+
+00:21:22.070 --> 00:21:25.990
+<v Doug Beyer>we sort of look at the strengths of individual writers and find,</v>
+
+00:21:25.990 --> 00:21:30.860
+<v Doug Beyer>and sometimes that means specializing in a character, but not always.</v>
+
+00:21:31.110 --> 00:21:32.940
+<v Doug Beyer>Many people have written Jace,</v>
+
+00:21:33.270 --> 00:21:35.020
+<v Doug Beyer>but there's definitely</v>
+
+00:21:36.790 --> 00:21:37.740
+<v Doug Beyer>we try to</v>
+
+00:21:38.070 --> 00:21:43.270
+<v Doug Beyer>take advantage when a writer has gravitated to a character and certainly I've shown myself</v>
+
+00:21:43.270 --> 00:21:45.420
+<v Doug Beyer>to gravitate to genre.</v>
+
+00:21:46.730 --> 00:21:50.400
+<v Blake Rasmussen>How much does community feedback play into</v>
+
+00:21:50.810 --> 00:21:51.680
+<v Blake Rasmussen>later</v>
+
+00:21:52.090 --> 00:21:53.370
+<v Blake Rasmussen>character and plot developments?</v>
+
+00:21:53.370 --> 00:21:55.210
+<v Blake Rasmussen>I mean, obviously, Chandra's been around for a while now.</v>
+
+00:21:55.210 --> 00:21:55.920
+<v Blake Rasmussen>Sure.</v>
+
+00:21:56.250 --> 00:22:01.440
+<v Blake Rasmussen>So you can't help but hear things about how people think of her.</v>
+
+00:22:01.450 --> 00:22:04.560
+<v Blake Rasmussen>So how does that play into later characterizations?</v>
+
+00:22:04.730 --> 00:22:08.400
+<v Doug Beyer>So we're always building Magic's future</v>
+
+00:22:08.810 --> 00:22:11.290
+<v Doug Beyer>as every story comes out, as every set comes out,</v>
+
+00:22:11.290 --> 00:22:13.290
+<v Doug Beyer>and we're monitoring feedback all the time.</v>
+
+00:22:13.290 --> 00:22:13.840
+<v Doug Beyer>So</v>
+
+00:22:14.650 --> 00:22:15.520
+<v Doug Beyer>we are</v>
+
+00:22:16.330 --> 00:22:18.800
+<v Doug Beyer>can't go into massive detail, but</v>
+
+00:22:19.210 --> 00:22:22.080
+<v Doug Beyer>we're looking at what players are gravitated to.</v>
+
+00:22:23.330 --> 00:22:24.920
+<v Doug Beyer>What do they seize on?</v>
+
+00:22:25.650 --> 00:22:26.930
+<v Doug Beyer>Sometimes it's a minor character.</v>
+
+00:22:26.930 --> 00:22:28.040
+<v Doug Beyer>Sometimes it's</v>
+
+00:22:28.370 --> 00:22:33.090
+<v Doug Beyer>a kind of story or kind of episode that people responded to really well.</v>
+
+00:22:33.090 --> 00:22:38.610
+<v Doug Beyer>And we're using that information to plot courses or make judgment</v>
+
+00:22:38.610 --> 00:22:42.680
+<v Doug Beyer>calls about what we should do sometimes many years down the road.</v>
+
+00:22:43.650 --> 00:22:44.200
+<v Doug Beyer>And</v>
+
+00:22:46.690 --> 00:22:50.680
+<v Doug Beyer>I am at the point where it's harder for me to go into specifics, but</v>
+
+00:22:52.370 --> 00:22:58.050
+<v Doug Beyer>I think that players will see that we're always sort of ingesting their feedback</v>
+
+00:22:58.050 --> 00:23:00.360
+<v Doug Beyer>like an Eldrazi monster and</v>
+
+00:23:02.050 --> 00:23:05.090
+<v Doug Beyer>I guess processing it into future storylines.</v>
+
+00:23:05.090 --> 00:23:06.360
+<v Blake Rasmussen>Nice. Well done.</v>
+
+00:23:08.240 --> 00:23:13.190
+<v Blake Rasmussen>Well, let's switch gears a little bit before we start running into all of our secrets.</v>
+
+00:23:14.640 --> 00:23:20.480
+<v Blake Rasmussen>Magic is a game where we reflect the story as much in the cards as we possibly</v>
+
+00:23:20.480 --> 00:23:25.120
+<v Blake Rasmussen>can, but sometimes you get things like enemies fighting on the same side.</v>
+
+00:23:25.120 --> 00:23:28.230
+<v Blake Rasmussen>You have consulate and renegades in the same deck.</v>
+
+00:23:28.240 --> 00:23:31.360
+<v Blake Rasmussen>That happens just because of how magic is played.</v>
+
+00:23:31.360 --> 00:23:34.720
+<v Blake Rasmussen>But sometimes it works out in Creative's favor.</v>
+
+00:23:34.720 --> 00:23:39.200
+<v Blake Rasmussen>So, how satisfying is it when you see those play patterns, like, for example,</v>
+
+00:23:39.200 --> 00:23:44.880
+<v Blake Rasmussen>Liliana versus Emrakul in the finals of a Pro Tour or Avacyn saving tons</v>
+
+00:23:44.880 --> 00:23:47.600
+<v Blake Rasmussen>of creatures from destruction?</v>
+
+00:23:47.600 --> 00:23:48.960
+<v Blake Rasmussen>How does that make you feel?</v>
+
+00:23:48.960 --> 00:23:53.040
+<v Doug Beyer>Right. I mean, that is awesome from our perspective when that can line up.</v>
+
+00:23:53.040 --> 00:23:54.550
+<v Doug Beyer>We always want.</v>
+
+00:23:54.900 --> 00:23:56.580
+<v Doug Beyer>Designers and developers, to you know,</v>
+
+00:23:56.580 --> 00:24:00.260
+<v Doug Beyer>we want to help empower them to make the game as fun as possible.</v>
+
+00:24:00.260 --> 00:24:05.780
+<v Doug Beyer>You know, when it works out that a prominent story character winds up being also a powerful</v>
+
+00:24:05.780 --> 00:24:08.010
+<v Doug Beyer>card in the format, and</v>
+
+00:24:08.500 --> 00:24:11.690
+<v Doug Beyer>they see play and they're on camera, and there's the art that we</v>
+
+00:24:12.340 --> 00:24:14.820
+<v Doug Beyer>spent extra effort to make sure was awesome.</v>
+
+00:24:14.820 --> 00:24:15.850
+<v Doug Beyer>That's just a</v>
+
+00:24:16.900 --> 00:24:17.700
+<v Doug Beyer>triple play.</v>
+
+00:24:17.700 --> 00:24:23.220
+<v Doug Beyer>That's a you know, multiple factors coming together perfectly from our perspective.</v>
+
+00:24:23.220 --> 00:24:25.370
+<v Doug Beyer>Yeah, it's it's really awesome.</v>
+
+00:24:25.460 --> 00:24:31.140
+<v Blake Rasmussen>Um, tell me a little bit about a character that changed the most through</v>
+
+00:24:31.140 --> 00:24:32.650
+<v Blake Rasmussen>the process.</v>
+
+00:24:32.920 --> 00:24:34.670
+<v Blake Rasmussen>Or significantly?</v>
+
+00:24:36.600 --> 00:24:40.830
+<v Doug Beyer>I do think that Yahenni was a great example.</v>
+
+00:24:41.000 --> 00:24:47.000
+<v Doug Beyer>Yahenni started as a, you know, a couple lines in the world guide,</v>
+
+00:24:47.000 --> 00:24:47.550
+<v Doug Beyer>and</v>
+
+00:24:47.880 --> 00:24:52.760
+<v Doug Beyer>it was Alison who made that character meaningful, you know,</v>
+
+00:24:52.760 --> 00:24:58.120
+<v Doug Beyer>granted them this personality and mannerisms and a backstory and a,</v>
+
+00:24:58.120 --> 00:25:00.270
+<v Doug Beyer>you know, what's going to be</v>
+
+00:25:00.680 --> 00:25:02.990
+<v Doug Beyer>a beautiful conclusion</v>
+
+00:25:03.320 --> 00:25:04.590
+<v Doug Beyer>very soon.</v>
+
+00:25:05.400 --> 00:25:05.950
+<v Doug Beyer>And</v>
+
+00:25:06.600 --> 00:25:07.150
+<v Doug Beyer>the</v>
+
+00:25:08.150 --> 00:25:09.990
+<v Doug Beyer>Maybe that's in the past based on when this runs.</v>
+
+00:25:09.990 --> 00:25:10.630
+<v Blake Rasmussen>That's in the past.</v>
+
+00:25:10.630 --> 00:25:12.310
+<v Doug Beyer>Great. Awesome.</v>
+
+00:25:12.310 --> 00:25:14.220
+<v Doug Beyer>Hello, future selves.</v>
+
+00:25:15.270 --> 00:25:15.820
+<v Doug Beyer>And</v>
+
+00:25:16.870 --> 00:25:22.470
+<v Doug Beyer>that's just a great situation where someone can make a character blossom beyond what</v>
+
+00:25:22.470 --> 00:25:24.620
+<v Doug Beyer>they were meant to be at the beginning.</v>
+
+00:25:24.950 --> 00:25:30.550
+<v Doug Beyer>We actually cleared out more room for Yahenni in the storyline because of what we were</v>
+
+00:25:30.550 --> 00:25:31.830
+<v Doug Beyer>seeing Alison doing.</v>
+
+00:25:31.830 --> 00:25:36.540
+<v Doug Beyer>It was just sort of like, oh, yeah, we want to hear more about them because</v>
+
+00:25:37.910 --> 00:25:41.340
+<v Doug Beyer>this is funny and touching and</v>
+
+00:25:41.750 --> 00:25:43.190
+<v Doug Beyer>beautiful.</v>
+
+00:25:43.190 --> 00:25:46.940
+<v Doug Beyer>And, you know, we didn't think that this, you know,</v>
+
+00:25:47.190 --> 00:25:50.380
+<v Doug Beyer>2-2 black creature was really going to.</v>
+
+00:25:50.560 --> 00:25:55.200
+<v Doug Beyer>You know, seize our hearts this way, but we're like, okay, well, we clearly have to make,</v>
+
+00:25:55.200 --> 00:25:59.600
+<v Doug Beyer>like, push this subplot out of the way so Yahenni can have another episode and that sort of</v>
+
+00:25:59.600 --> 00:26:00.310
+<v Doug Beyer>thing.</v>
+
+00:26:00.720 --> 00:26:02.080
+<v Blake Rasmussen>And what about the opposite direction?</v>
+
+00:26:02.080 --> 00:26:05.990
+<v Blake Rasmussen>What about a character that pretty much ended up how it was concepted?</v>
+
+00:26:08.240 --> 00:26:10.720
+<v Doug Beyer>Most, I mean, because of our planning process,</v>
+
+00:26:10.720 --> 00:26:14.710
+<v Doug Beyer>most of them have been implemented the way we drew it up.</v>
+
+00:26:14.720 --> 00:26:16.150
+<v Doug Beyer>You know, we</v>
+
+00:26:16.560 --> 00:26:22.160
+<v Doug Beyer>don't have too many that went massively off the rails in a bad or unplanned way.</v>
+
+00:26:22.160 --> 00:26:23.270
+<v Doug Beyer>And most of them</v>
+
+00:26:25.600 --> 00:26:27.670
+<v Doug Beyer>were conjuring a story that.</v>
+
+00:26:27.950 --> 00:26:31.470
+<v Doug Beyer>Goes beyond any one episode, goes beyond any one set.</v>
+
+00:26:31.470 --> 00:26:32.260
+<v Doug Beyer>It really</v>
+
+00:26:32.590 --> 00:26:36.430
+<v Doug Beyer>is part of a larger plan that's going to play out for quite a while.</v>
+
+00:26:36.430 --> 00:26:36.980
+<v Doug Beyer>So</v>
+
+00:26:39.150 --> 00:26:43.070
+<v Doug Beyer>we've really been focusing on keeping that plan clear,</v>
+
+00:26:43.070 --> 00:26:49.060
+<v Doug Beyer>making sure that every creative lead along the way, every story developer along the way</v>
+
+00:26:49.950 --> 00:26:52.740
+<v Doug Beyer>knows what the plan is and is</v>
+
+00:26:53.950 --> 00:26:59.630
+<v Doug Beyer>please don't blow up the enterprise in season one because we want there to we have</v>
+
+00:26:59.630 --> 00:27:00.820
+<v Doug Beyer>plans for</v>
+
+00:27:01.390 --> 00:27:02.590
+<v Doug Beyer>that further along.</v>
+
+00:27:02.590 --> 00:27:04.020
+<v Doug Beyer>So that kind of thing.</v>
+
+00:27:04.020 --> 00:27:06.260
+<v Doug Beyer>So it's, you know, it's going well.</v>
+
+00:27:06.260 --> 00:27:11.770
+<v Doug Beyer>I'm, there are things I want to improve, but there's, you know, I'm really excited at how</v>
+
+00:27:12.180 --> 00:27:17.380
+<v Doug Beyer>the magic story has kind of become another one of our releases.</v>
+
+00:27:17.380 --> 00:27:19.860
+<v Doug Beyer>It's another, it's, it's kind of another product.</v>
+
+00:27:19.860 --> 00:27:23.220
+<v Doug Beyer>You know, there's an entire other kind of consumer who are like, yes,</v>
+
+00:27:23.220 --> 00:27:25.290
+<v Doug Beyer>that's the thing I show up for.</v>
+
+00:27:26.100 --> 00:27:28.900
+<v Doug Beyer>Or, you know, I play standard, but I also read the story.</v>
+
+00:27:28.900 --> 00:27:31.140
+<v Doug Beyer>Or I'm a commander fan and I also read the story.</v>
+
+00:27:31.140 --> 00:27:32.330
+<v Doug Beyer>That sort of thing.</v>
+
+00:27:32.900 --> 00:27:34.570
+<v Doug Beyer>I'm excited how</v>
+
+00:27:35.140 --> 00:27:40.340
+<v Doug Beyer>we're learning along the way and playing into creating just another way to experience</v>
+
+00:27:40.340 --> 00:27:41.610
+<v Doug Beyer>magic. Yeah.</v>
+
+00:27:42.680 --> 00:27:45.710
+<v Blake Rasmussen>What's been your favorite story arc?</v>
+
+00:27:46.600 --> 00:27:50.120
+<v Doug Beyer>I've really enjoyed seeing Pia Nalaar.</v>
+
+00:27:50.120 --> 00:27:55.390
+<v Doug Beyer>So, as we were drawing up the Kaladesh story,</v>
+
+00:27:55.560 --> 00:28:00.680
+<v Doug Beyer>Pia's role was mostly to shine a light on Chandra's development.</v>
+
+00:28:00.680 --> 00:28:03.160
+<v Doug Beyer>So, she's facing challenges through this story.</v>
+
+00:28:03.160 --> 00:28:07.480
+<v Doug Beyer>Her impulsive, you know, Chandra's impulsiveness gets in the way of plans that are supposed</v>
+
+00:28:07.480 --> 00:28:09.790
+<v Doug Beyer>to help the renegades and that sort of thing.</v>
+
+00:28:10.120 --> 00:28:15.160
+<v Doug Beyer>But it's been fun to see Pia become a real character in her own right.</v>
+
+00:28:15.160 --> 00:28:15.710
+<v Doug Beyer>And</v>
+
+00:28:17.720 --> 00:28:19.550
+<v Doug Beyer>we have now seen</v>
+
+00:28:20.200 --> 00:28:20.750
+<v Doug Beyer>that</v>
+
+00:28:21.080 --> 00:28:26.200
+<v Doug Beyer>Pia has gained prominence in the very society that she was fighting against.</v>
+
+00:28:26.200 --> 00:28:30.830
+<v Doug Beyer>Like, by the end, she is one of the best candidates to</v>
+
+00:28:31.280 --> 00:28:36.640
+<v Doug Beyer>lead Ghirapur and Kaladesh in a new direction because she was so intimate.</v>
+
+00:28:36.640 --> 00:28:39.600
+<v Doug Beyer>You know, her passion for the city was clear.</v>
+
+00:28:39.600 --> 00:28:41.430
+<v Doug Beyer>She was always fighting for</v>
+
+00:28:42.480 --> 00:28:47.190
+<v Doug Beyer>the plight of the inventors who filled Ghirapur, and now she's in a position where she can</v>
+
+00:28:47.520 --> 00:28:50.230
+<v Doug Beyer>be made fun of by her daughter, but also</v>
+
+00:28:51.120 --> 00:28:54.710
+<v Doug Beyer>take a role in developing the city in a way</v>
+
+00:28:55.040 --> 00:28:56.560
+<v Doug Beyer>to her own vision.</v>
+
+00:28:56.560 --> 00:28:57.590
+<v Blake Rasmussen>Okay.</v>
+
+00:28:59.360 --> 00:29:00.560
+<v Blake Rasmussen>What are you working on now?</v>
+
+00:29:00.560 --> 00:29:03.830
+<v Blake Rasmussen>And be as vague as possible.</v>
+
+00:29:05.120 --> 00:29:10.960
+<v Doug Beyer>We are always working on multiple sets and multiple worlds at one time.</v>
+
+00:29:10.960 --> 00:29:12.710
+<v Doug Beyer>Right now we're working.</v>
+
+00:29:12.720 --> 00:29:15.430
+<v Doug Beyer>I was just working on the</v>
+
+00:29:17.120 --> 00:29:20.480
+<v Doug Beyer>winter 2019 set.</v>
+
+00:29:20.480 --> 00:29:21.110
+<v Blake Rasmussen>Okay.</v>
+
+00:29:21.930 --> 00:29:26.170
+<v Doug Beyer>Looking at the art descriptions that are going to lead to pieces of art that go on those</v>
+
+00:29:26.170 --> 00:29:29.930
+<v Doug Beyer>cards. So that was what I literally got done, you know,</v>
+
+00:29:29.930 --> 00:29:33.040
+<v Doug Beyer>working on at my desk when you came and grabbed me.</v>
+
+00:29:34.410 --> 00:29:36.720
+<v Blake Rasmussen>All right, and one last thing before we go.</v>
+
+00:29:36.730 --> 00:29:39.850
+<v Blake Rasmussen>Amonkhet is our next set coming up.</v>
+
+00:29:39.850 --> 00:29:44.250
+<v Blake Rasmussen>Can you give us any hints about what we're going to see in Amonkhet?</v>
+
+00:29:44.250 --> 00:29:47.120
+<v Doug Beyer>So, Amonkhet, we will finally get to</v>
+
+00:29:47.530 --> 00:29:52.320
+<v Doug Beyer>see the direct actions of a Magic villain who's been lurking in</v>
+
+00:29:52.730 --> 00:29:55.200
+<v Doug Beyer>the wings for too long.</v>
+
+00:29:55.610 --> 00:29:57.120
+<v Doug Beyer>We know that</v>
+
+00:29:58.090 --> 00:30:00.970
+<v Doug Beyer>this dragon's reputation is great,</v>
+
+00:30:00.970 --> 00:30:06.330
+<v Doug Beyer>but we haven't seen too much stuff on camera where he's actually taken direct action.</v>
+
+00:30:06.330 --> 00:30:09.360
+<v Doug Beyer>And by the end of that block, we will definitely have seen</v>
+
+00:30:09.690 --> 00:30:11.920
+<v Doug Beyer>the impact of this character.</v>
+
+00:30:11.920 --> 00:30:14.310
+<v Blake Rasmussen>Very cool. Looking forward to that.</v>
+
+00:30:14.320 --> 00:30:15.840
+<v Blake Rasmussen>Well, thank you, Doug.</v>
+
+00:30:15.840 --> 00:30:20.320
+<v Blake Rasmussen>And thanks to the audience for joining us on this week's episode of the Magic Story</v>
+
+00:30:20.320 --> 00:30:25.920
+<v Blake Rasmussen>Podcast. We'll be back next week with James Wyatt to look behind the scenes at the</v>
+
+00:30:25.920 --> 00:30:28.480
+<v Blake Rasmussen>creation of the Magic Art Books,</v>
+
+00:30:28.480 --> 00:30:31.990
+<v Blake Rasmussen>as well as the Plane Shift D&amp;D supplement and</v>
+
+00:30:33.120 --> 00:30:37.920
+<v Blake Rasmussen>how he straddles the line between the D&amp;D world and the Magic world.</v>
+
+00:30:37.920 --> 00:30:39.120
+<v Blake Rasmussen>And we'll see you then.</v>
+
+00:30:39.120 --> 00:30:41.030
+<v Blake Rasmussen>Thanks for listening.</v>

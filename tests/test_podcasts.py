@@ -44,11 +44,14 @@ def podcast_record(tmp_path: Path) -> dict[str, object]:
     return row
 
 
+@pytest.mark.parametrize("version", [1, 2])
 @pytest.mark.parametrize("corrected", [False, True])
 def test_podcast_playback_routes(
-    tmp_path: Path, podcast_record: dict[str, object], *, corrected: bool
+    tmp_path: Path, podcast_record: dict[str, object], version: int, *, corrected: bool
 ) -> None:
     """Play the selected audio in both views and retain original media links."""
+    if version != 1:
+        podcast_record["download_version"] = version
     if corrected:
         podcast_record["playback_url"] = _DERIVED_URL
     expected = _DERIVED_URL if corrected else _ORIGINAL_URL
@@ -65,7 +68,8 @@ def test_podcast_playback_routes(
     page = site_file(output, episode_path).read_text(encoding="utf-8")
     assert f'<audio class="podcast-player" src="{expected}"' in page
     assert (
-        f'href="{_ORIGINAL_URL}?download=1" download="grand-prix-example.mp3"' in page
+        f'href="{_ORIGINAL_URL}?download={version}" download="grand-prix-example.mp3"'
+        in page
     )
     captions = f"podcast-transcripts/{_STEM}.en-US.{podcast_record['vtt_sha256']}.vtt"
     assert f'href="/{captions}"' in page
@@ -88,4 +92,14 @@ def test_invalid_podcast_playback_url(
     """Require corrected streams to use a hashed M4A on the media origin."""
     podcast_record["playback_url"] = playback_url
     with pytest.raises(ValueError, match="Invalid podcast playback URL"):
+        Podcast.read(tmp_path, podcast_record)
+
+
+@pytest.mark.parametrize("version", [None, False, True, 0, -1, 1.5, "2"])
+def test_invalid_podcast_download_version(
+    tmp_path: Path, podcast_record: dict[str, object], version: object
+) -> None:
+    """Only positive integers can identify a download version."""
+    podcast_record["download_version"] = version
+    with pytest.raises(ValueError, match="Invalid podcast download version"):
         Podcast.read(tmp_path, podcast_record)

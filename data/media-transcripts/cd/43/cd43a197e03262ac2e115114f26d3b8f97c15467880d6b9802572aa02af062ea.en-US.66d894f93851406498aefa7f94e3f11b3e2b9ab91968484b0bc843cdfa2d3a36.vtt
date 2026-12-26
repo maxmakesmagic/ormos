@@ -1,0 +1,1231 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.560
+<v Blake Rasmussen>Hello and welcome to this episode of the Magic Story Podcast,</v>
+
+00:00:04.560 --> 00:00:08.480
+<v Blake Rasmussen>where we go behind the scenes with the people who create the worlds and characters of</v>
+
+00:00:08.480 --> 00:00:09.840
+<v Blake Rasmussen>Magic: The Gathering.</v>
+
+00:00:09.840 --> 00:00:12.560
+<v Blake Rasmussen>I'm Blake Rasmussen and I'll be your host.</v>
+
+00:00:12.560 --> 00:00:18.080
+<v Blake Rasmussen>Today we're talking with Alison Luhrs, community manager, storyteller,</v>
+
+00:00:18.080 --> 00:00:20.640
+<v Blake Rasmussen>extraordinaire, and creator of Yahenni.</v>
+
+00:00:20.640 --> 00:00:21.440
+<v Blake Rasmussen>Welcome, Alison.</v>
+
+00:00:21.440 --> 00:00:22.560
+<v Alison Luhrs>Hi, how's it going?</v>
+
+00:00:22.560 --> 00:00:23.600
+<v Blake Rasmussen>Great, how are you?</v>
+
+00:00:23.600 --> 00:00:25.040
+<v Alison Luhrs>I'm doing pretty swell.</v>
+
+00:00:25.040 --> 00:00:27.600
+<v Blake Rasmussen>Cool. Well, a few weeks back,</v>
+
+00:00:27.600 --> 00:00:32.080
+<v Blake Rasmussen>we talked to Doug Beyer about all kinds of story things.</v>
+
+00:00:32.080 --> 00:00:36.400
+<v Blake Rasmussen>And one of the things that he singled out was Yahenni, as I mentioned,</v>
+
+00:00:36.400 --> 00:00:38.310
+<v Blake Rasmussen>who he credited you</v>
+
+00:00:38.960 --> 00:00:43.990
+<v Blake Rasmussen>with coming up with basically out of one line in a world guide.</v>
+
+00:00:44.320 --> 00:00:46.300
+<v Blake Rasmussen>Tell us how you came up with Yahenni.</v>
+
+00:00:46.300 --> 00:00:50.460
+<v Alison Luhrs>So I'm a person who gets overexcited about things.</v>
+
+00:00:50.460 --> 00:00:55.820
+<v Alison Luhrs>That's sort of my primary characteristic as a human being is I tend to get kind of excited</v>
+
+00:00:55.820 --> 00:00:56.930
+<v Alison Luhrs>about things.</v>
+
+00:00:57.340 --> 00:01:01.820
+<v Alison Luhrs>So I come from a background of playwriting as well as unscripted theater.</v>
+
+00:01:01.820 --> 00:01:06.380
+<v Alison Luhrs>So coming up with a character based off of a single suggestion is kind of my bag.</v>
+
+00:01:06.380 --> 00:01:07.890
+<v Alison Luhrs>That's what I do.</v>
+
+00:01:07.980 --> 00:01:10.460
+<v Alison Luhrs>So when I got the story assignment, it was for,</v>
+
+00:01:10.460 --> 00:01:12.700
+<v Alison Luhrs>I knew it was going to be about an Aetherborn,</v>
+
+00:01:12.700 --> 00:01:16.540
+<v Alison Luhrs>and I knew that it was going to be about this character named Yahenni.</v>
+
+00:01:16.540 --> 00:01:22.220
+<v Alison Luhrs>And the only like further explanation from there was that it's supposed to be like a Gatsby</v>
+
+00:01:22.220 --> 00:01:26.780
+<v Alison Luhrs>party, like 1920s jazz age, like everything's wonderful, let's have a party.</v>
+
+00:01:26.780 --> 00:01:29.900
+<v Alison Luhrs>And that was literally like the only suggestion that I had.</v>
+
+00:01:29.900 --> 00:01:32.530
+<v Alison Luhrs>So from there, I took that.</v>
+
+00:01:32.690 --> 00:01:35.890
+<v Alison Luhrs>Information that I had, and I went back into the world guide to see, okay,</v>
+
+00:01:35.890 --> 00:01:36.850
+<v Alison Luhrs>so what's this race about?</v>
+
+00:01:36.850 --> 00:01:38.520
+<v Alison Luhrs>Like, what do I have to work with?</v>
+
+00:01:38.530 --> 00:01:44.290
+<v Alison Luhrs>I knew that they were non-binary, so learning to write and use they-them</v>
+
+00:01:44.290 --> 00:01:46.450
+<v Alison Luhrs>pronouns took a little bit of getting used to,</v>
+
+00:01:46.450 --> 00:01:49.970
+<v Alison Luhrs>but doing it from like a first-person perspective made that a lot easier.</v>
+
+00:01:49.970 --> 00:01:53.010
+<v Alison Luhrs>And from there, you just kind of you know reel off: like, okay,</v>
+
+00:01:53.010 --> 00:01:55.330
+<v Alison Luhrs>this is a race that can't eat.</v>
+
+00:01:55.330 --> 00:01:56.370
+<v Alison Luhrs>How do they party?</v>
+
+00:01:56.370 --> 00:01:58.290
+<v Alison Luhrs>Like, they can't eat or you know,</v>
+
+00:01:58.290 --> 00:02:00.850
+<v Alison Luhrs>do lots of other things that you would normally do with a body.</v>
+
+00:02:00.850 --> 00:02:01.890
+<v Alison Luhrs>So, how do they have fun?</v>
+
+00:02:01.890 --> 00:02:03.170
+<v Alison Luhrs>Like, what do you do?</v>
+
+00:02:03.170 --> 00:02:05.090
+<v Alison Luhrs>And it just kind of spun off from there.</v>
+
+00:02:05.090 --> 00:02:09.170
+<v Alison Luhrs>So, if they are made out of energy, can they perhaps sense the energies of people around</v>
+
+00:02:09.170 --> 00:02:12.450
+<v Alison Luhrs>them? I think it was Kimberly actually who had that suggestion:</v>
+
+00:02:12.450 --> 00:02:16.690
+<v Alison Luhrs>if they're made out of energy, like, can they sense the energies of others around them?</v>
+
+00:02:16.690 --> 00:02:19.810
+<v Alison Luhrs>And so, that's where the empathic abilities kind of came in.</v>
+
+00:02:19.810 --> 00:02:22.280
+<v Alison Luhrs>It wasn't inherent in the Godbook itself.</v>
+
+00:02:22.590 --> 00:02:28.190
+<v Alison Luhrs>But it was something that I thought was really important to a race that was</v>
+
+00:02:28.190 --> 00:02:31.300
+<v Alison Luhrs>made out of this thing that we can't perceive or feel.</v>
+
+00:02:31.630 --> 00:02:35.780
+<v Alison Luhrs>And it also kind of helped in making Yahenni specifically</v>
+
+00:02:36.110 --> 00:02:39.300
+<v Alison Luhrs>kind of a good mono-black character.</v>
+
+00:02:39.310 --> 00:02:43.790
+<v Alison Luhrs>As a community manager, most of what I do is listening to what our fans want,</v>
+
+00:02:43.790 --> 00:02:46.030
+<v Alison Luhrs>like what they really want to see more of in a story.</v>
+
+00:02:46.030 --> 00:02:50.590
+<v Alison Luhrs>And one of the big pieces of feedback that we always got is that there weren't really any</v>
+
+00:02:50.590 --> 00:02:53.470
+<v Alison Luhrs>like decent mono black line characters.</v>
+
+00:02:53.470 --> 00:02:56.830
+<v Alison Luhrs>Like there's no one that you'd actually want to like go and like sit down and like,</v>
+
+00:02:56.830 --> 00:03:01.470
+<v Alison Luhrs>I don't know, play a game of like monopoly with and not worry about them like eating you</v>
+
+00:03:01.470 --> 00:03:02.340
+<v Alison Luhrs>later.</v>
+
+00:03:02.750 --> 00:03:08.330
+<v Alison Luhrs>So making sure that whoever Yahenni turned out to be Was a like a</v>
+
+00:03:08.330 --> 00:03:10.730
+<v Alison Luhrs>likable person, was really important to me.</v>
+
+00:03:10.730 --> 00:03:16.090
+<v Alison Luhrs>And having them be able to sense the emotions and energies of them around them made that a</v>
+
+00:03:16.090 --> 00:03:17.530
+<v Alison Luhrs>lot easier in a way.</v>
+
+00:03:17.530 --> 00:03:22.490
+<v Blake Rasmussen>Okay. Speaking of black-aligned characters devouring you over Monopoly,</v>
+
+00:03:22.490 --> 00:03:24.650
+<v Blake Rasmussen>where did the vampire thing come from?</v>
+
+00:03:24.650 --> 00:03:26.250
+<v Alison Luhrs>The vampire thing was built in.</v>
+
+00:03:26.250 --> 00:03:29.370
+<v Alison Luhrs>That was on the mechanic of the card itself.</v>
+
+00:03:29.370 --> 00:03:34.170
+<v Alison Luhrs>So before I started writing, I looked to the mechanics of the card to kind of inform their</v>
+
+00:03:34.170 --> 00:03:35.210
+<v Alison Luhrs>character.</v>
+
+00:03:35.210 --> 00:03:39.130
+<v Alison Luhrs>And Yahenni is an Aetherborn vampire, which is pretty cool.</v>
+
+00:03:39.130 --> 00:03:44.650
+<v Alison Luhrs>But it's also, what really stuck out to me is that there aren't really any other sort of</v>
+
+00:03:44.650 --> 00:03:46.890
+<v Alison Luhrs>vampiric things on the card itself.</v>
+
+00:03:46.890 --> 00:03:49.530
+<v Alison Luhrs>Like, there's no death touch, there's no lifelink.</v>
+
+00:03:49.530 --> 00:03:54.090
+<v Alison Luhrs>So that to me meant that it's a character that is vampiric, but they don't like it.</v>
+
+00:03:54.090 --> 00:03:57.680
+<v Alison Luhrs>Like, they don't go out of their way to kill people after playing Monopoly.</v>
+
+00:03:57.700 --> 00:03:59.690
+<v Alison Luhrs>Uh, and so I</v>
+
+00:04:00.260 --> 00:04:04.580
+<v Alison Luhrs>used that um as a further proof that, hey, I should try and make this like a decent,</v>
+
+00:04:04.580 --> 00:04:07.460
+<v Alison Luhrs>a decent person who wouldn't try and just murder anyone else.</v>
+
+00:04:07.460 --> 00:04:12.660
+<v Blake Rasmussen>Sure. Um, so obviously, the Aetherborn have short lives,</v>
+
+00:04:12.660 --> 00:04:16.820
+<v Blake Rasmussen>but did you always know that you would you would be writing Yahenni's death scene,</v>
+
+00:04:16.820 --> 00:04:18.580
+<v Blake Rasmussen>that Yahenni would die on camera?</v>
+
+00:04:18.580 --> 00:04:19.460
+<v Alison Luhrs>Okay, oh, yeah, totally.</v>
+
+00:04:19.460 --> 00:04:22.260
+<v Alison Luhrs>Yeah, no, that would be such a lame promise if we promised someone, hey,</v>
+
+00:04:22.260 --> 00:04:24.820
+<v Alison Luhrs>this person's gonna die, and then you never followed through on that.</v>
+
+00:04:24.820 --> 00:04:28.900
+<v Alison Luhrs>But I knew that their death would have to be something that they chose,</v>
+
+00:04:28.900 --> 00:04:32.500
+<v Alison Luhrs>they would have to come around to the idea of, yes, this is death.</v>
+
+00:04:32.500 --> 00:04:37.250
+<v Alison Luhrs>This doesn't have to be like a thing I have to do, but For me,</v>
+
+00:04:37.250 --> 00:04:42.130
+<v Alison Luhrs>a big part of black alignment is knowledge of the self.</v>
+
+00:04:42.130 --> 00:04:46.440
+<v Alison Luhrs>It's understanding who you are and sticking to that no matter what.</v>
+
+00:04:46.610 --> 00:04:51.170
+<v Alison Luhrs>And so Yahenni's journey is one of identity, of coming around to the fact that, yes,</v>
+
+00:04:51.170 --> 00:04:54.050
+<v Alison Luhrs>they have the capability to kill, but they choose not to.</v>
+
+00:04:54.050 --> 00:04:56.610
+<v Alison Luhrs>And in choosing that, they choose their own death,</v>
+
+00:04:56.610 --> 00:05:01.010
+<v Alison Luhrs>which in a way is an ownership that I think most black aligned characters would really</v>
+
+00:05:01.010 --> 00:05:01.890
+<v Alison Luhrs>appreciate.</v>
+
+00:05:01.890 --> 00:05:06.290
+<v Blake Rasmussen>Okay. So what, you've given a lot of characteristics of Yahenni.</v>
+
+00:05:06.290 --> 00:05:11.730
+<v Blake Rasmussen>What was it about Yahenni or the Aetherborn that made you connect with this particular</v>
+
+00:05:11.730 --> 00:05:12.760
+<v Blake Rasmussen>character?</v>
+
+00:05:12.770 --> 00:05:14.760
+<v Alison Luhrs>I love writing party animals.</v>
+
+00:05:15.170 --> 00:05:20.930
+<v Alison Luhrs>I love writing people I find fascinating and folks that can go like for days on nothing</v>
+
+00:05:20.930 --> 00:05:26.040
+<v Alison Luhrs>but like vapors and like pop music are fascinating to me.</v>
+
+00:05:26.130 --> 00:05:28.360
+<v Alison Luhrs>I really wanted to write.</v>
+
+00:05:28.590 --> 00:05:34.500
+<v Alison Luhrs>Someone who comes off as selfish and self-absorbed, and they are, but have</v>
+
+00:05:34.990 --> 00:05:36.820
+<v Alison Luhrs>a little bit more depth to them.</v>
+
+00:05:36.910 --> 00:05:41.790
+<v Alison Luhrs>And the depth comes in where they aren't going to live for longer than four years.</v>
+
+00:05:41.790 --> 00:05:46.430
+<v Alison Luhrs>That to me speaks of someone who has a lot going on with them.</v>
+
+00:05:46.430 --> 00:05:49.150
+<v Blake Rasmussen>Okay. What other characters have you worked on?</v>
+
+00:05:49.150 --> 00:05:54.420
+<v Alison Luhrs>I wrote for Teysa, for Commander 2015.</v>
+
+00:05:54.590 --> 00:05:56.350
+<v Alison Luhrs>She was a side character.</v>
+
+00:05:56.350 --> 00:05:59.950
+<v Alison Luhrs>The main story was about Karlov, Grandfather Karlov,</v>
+
+00:05:59.950 --> 00:06:02.030
+<v Alison Luhrs>who was one of the legendaries in that set.</v>
+
+00:06:02.030 --> 00:06:04.740
+<v Alison Luhrs>But it was primarily about Teysa and her experience.</v>
+
+00:06:04.910 --> 00:06:08.670
+<v Alison Luhrs>I also wrote for Gisa and Geralf, which was a lot of fun.</v>
+
+00:06:08.670 --> 00:06:10.340
+<v Alison Luhrs>Those two are a blast.</v>
+
+00:06:10.830 --> 00:06:11.790
+<v Alison Luhrs>They're just so sweet.</v>
+
+00:06:11.790 --> 00:06:13.710
+<v Alison Luhrs>My sweet little children.</v>
+
+00:06:13.710 --> 00:06:15.150
+<v Blake Rasmussen>Which ones were your favorite?</v>
+
+00:06:15.150 --> 00:06:17.220
+<v Alison Luhrs>Oh, I love Teysa so much.</v>
+
+00:06:17.370 --> 00:06:20.410
+<v Alison Luhrs>Teysa is so smart, so so smart.</v>
+
+00:06:20.410 --> 00:06:23.050
+<v Alison Luhrs>And what makes her fascinating isn't her power set.</v>
+
+00:06:23.050 --> 00:06:24.490
+<v Alison Luhrs>Like, she's a lawyer.</v>
+
+00:06:24.490 --> 00:06:27.690
+<v Alison Luhrs>Like, she's a lawyer, and people are afraid of her and respect her because of her</v>
+
+00:06:27.690 --> 00:06:28.960
+<v Alison Luhrs>intelligence.</v>
+
+00:06:28.970 --> 00:06:34.810
+<v Alison Luhrs>I find that dynamic very fascinating in a world that's so dominated by magic and magical</v>
+
+00:06:34.810 --> 00:06:38.650
+<v Alison Luhrs>abilities that one of the most powerful players isn't really that strong of a mage,</v>
+
+00:06:38.650 --> 00:06:40.320
+<v Alison Luhrs>but she's just wicked smart.</v>
+
+00:06:40.650 --> 00:06:43.610
+<v Blake Rasmussen>Okay. How long, so when you're working on these stories,</v>
+
+00:06:43.610 --> 00:06:45.440
+<v Blake Rasmussen>how long do they typically take you?</v>
+
+00:06:45.610 --> 00:06:47.530
+<v Alison Luhrs>So I can usually crank one out.</v>
+
+00:06:47.530 --> 00:06:52.330
+<v Alison Luhrs>I usually crank out like a draft or an outline in like a couple of days,</v>
+
+00:06:52.330 --> 00:06:55.770
+<v Alison Luhrs>but we go through a lot of revisions and notes.</v>
+
+00:06:55.770 --> 00:06:59.450
+<v Alison Luhrs>So after I finish with an outline, it'll take like a week and a half or two weeks for</v>
+
+00:06:59.450 --> 00:07:02.010
+<v Alison Luhrs>people to go through it and mark up what needs to be changed.</v>
+
+00:07:02.010 --> 00:07:06.730
+<v Alison Luhrs>There are usually about two or three passes between a story and the rest of the creative</v>
+
+00:07:06.730 --> 00:07:10.410
+<v Alison Luhrs>team before it ends up going to be localized and then put up on the website.</v>
+
+00:07:10.410 --> 00:07:11.600
+<v Blake Rasmussen>Okay. And</v>
+
+00:07:12.090 --> 00:07:16.960
+<v Blake Rasmussen>you said Teysa was your favorite character to write, but was that also your favorite story?</v>
+
+00:07:19.210 --> 00:07:24.090
+<v Alison Luhrs>I don't know. Teysa is definitely like my favorite character I've written for.</v>
+
+00:07:24.090 --> 00:07:29.120
+<v Alison Luhrs>I tied with Yahenni so far, but writing for Gisa and Geralf was so much fun.</v>
+
+00:07:29.370 --> 00:07:34.250
+<v Alison Luhrs>So that story, Games, was a series of letters between the two.</v>
+
+00:07:34.250 --> 00:07:38.330
+<v Alison Luhrs>And challenging long prose is cool.</v>
+
+00:07:38.330 --> 00:07:39.850
+<v Alison Luhrs>But again, I'm a playwright.</v>
+
+00:07:39.850 --> 00:07:43.610
+<v Alison Luhrs>So writing like long monologues is my jam.</v>
+
+00:07:43.610 --> 00:07:44.570
+<v Alison Luhrs>It's my bread and butter.</v>
+
+00:07:44.570 --> 00:07:48.650
+<v Alison Luhrs>I love it. And so being able to kind of flex that was really, really fun.</v>
+
+00:07:48.650 --> 00:07:52.890
+<v Alison Luhrs>Plus, they're both deeply unstable people, which is so just such a blast.</v>
+
+00:07:52.890 --> 00:07:53.520
+<v Alison Luhrs>Yeah.</v>
+
+00:07:54.530 --> 00:07:58.280
+<v Blake Rasmussen>So, you're also a community manager in Magic.</v>
+
+00:07:58.450 --> 00:08:00.920
+<v Blake Rasmussen>Tell us what that means.</v>
+
+00:08:00.930 --> 00:08:06.530
+<v Alison Luhrs>Mostly, it means that it is literally my job to see what our players are talking</v>
+
+00:08:06.530 --> 00:08:10.210
+<v Alison Luhrs>about and to take that feedback up to the people who can actually make change.</v>
+
+00:08:10.210 --> 00:08:14.130
+<v Alison Luhrs>So, if there's ever a problem in the community or someone's not happy with something,</v>
+
+00:08:14.130 --> 00:08:16.370
+<v Alison Luhrs>or someone's really happy about something,</v>
+
+00:08:16.370 --> 00:08:21.890
+<v Alison Luhrs>it's my job to take a screen cap or take a letter and deliver it to the person</v>
+
+00:08:21.890 --> 00:08:27.000
+<v Alison Luhrs>who can decide to either make something happen or change something or do more of something.</v>
+
+00:08:27.410 --> 00:08:30.930
+<v Alison Luhrs>My job is very invisible to the community often.</v>
+
+00:08:30.930 --> 00:08:33.490
+<v Alison Luhrs>Usually, you only see me if something's like really wrong.</v>
+
+00:08:33.490 --> 00:08:39.090
+<v Alison Luhrs>But for the most part, it is forming personal relationships and making sure that our</v>
+
+00:08:39.090 --> 00:08:42.770
+<v Alison Luhrs>fans' voices are heard here in the building, whether they know it or not.</v>
+
+00:08:42.770 --> 00:08:44.200
+<v Blake Rasmussen>Okay. So.</v>
+
+00:08:44.370 --> 00:08:49.650
+<v Blake Rasmussen>So, I guess part of your shtick is hearing a bunch of questions about everything,</v>
+
+00:08:49.650 --> 00:08:53.320
+<v Blake Rasmussen>about Magic Story, about the next set, about all that stuff.</v>
+
+00:08:53.490 --> 00:08:55.170
+<v Blake Rasmussen>We're going to focus on Magic Story.</v>
+
+00:08:55.170 --> 00:08:57.880
+<v Blake Rasmussen>You gave me a list of a bunch of questions</v>
+
+00:08:58.690 --> 00:08:59.960
+<v Blake Rasmussen>before this.</v>
+
+00:08:59.970 --> 00:09:05.640
+<v Blake Rasmussen>So, these are just random story-related questions that our fans have asked.</v>
+
+00:09:06.130 --> 00:09:07.330
+<v Alison Luhrs>I will do my best.</v>
+
+00:09:07.330 --> 00:09:08.600
+<v Blake Rasmussen>Okay. All right.</v>
+
+00:09:08.690 --> 00:09:10.610
+<v Blake Rasmussen>We'll see how many of these you can actually answer.</v>
+
+00:09:10.610 --> 00:09:11.480
+<v Blake Rasmussen>Sounds good.</v>
+
+00:09:12.290 --> 00:09:15.240
+<v Blake Rasmussen>Some of them are kind of weird and awesome.</v>
+
+00:09:15.490 --> 00:09:16.690
+<v Blake Rasmussen>That's a good combination.</v>
+
+00:09:16.690 --> 00:09:17.560
+<v Blake Rasmussen>Yeah.</v>
+
+00:09:17.890 --> 00:09:20.200
+<v Blake Rasmussen>Okay. I like this one because</v>
+
+00:09:21.490 --> 00:09:25.730
+<v Blake Rasmussen>since I read it, it's such an obvious question, and I have no idea what the answer is.</v>
+
+00:09:25.730 --> 00:09:28.360
+<v Blake Rasmussen>Oh, it's fun. So, how does it work?</v>
+
+00:09:28.890 --> 00:09:32.570
+<v Blake Rasmussen>When planeswalkers planeswalk with an object, I mean, obviously,</v>
+
+00:09:32.570 --> 00:09:35.130
+<v Blake Rasmussen>they're all wearing clothes, so you can planeswalk with a bunch of them.</v>
+
+00:09:35.130 --> 00:09:37.210
+<v Alison Luhrs>You can planeswalk with clothes, yes.</v>
+
+00:09:37.210 --> 00:09:41.690
+<v Blake Rasmussen>But, like, what's the largest object a planeswalker could travel with?</v>
+
+00:09:41.690 --> 00:09:46.170
+<v Alison Luhrs>So, I like to think that you have to be able to physically carry it.</v>
+
+00:09:46.170 --> 00:09:50.250
+<v Alison Luhrs>Like, you have to be able to pick it up and hold it for longer than like five seconds.</v>
+
+00:09:50.250 --> 00:09:54.170
+<v Alison Luhrs>I don't know how much time it takes to travel, like to actually planeswalk,</v>
+
+00:09:54.170 --> 00:09:56.970
+<v Alison Luhrs>whether it takes like two minutes or like half a day.</v>
+
+00:09:56.970 --> 00:09:59.130
+<v Alison Luhrs>I have no idea how time works in the blind eternities.</v>
+
+00:09:59.130 --> 00:10:02.960
+<v Alison Luhrs>But I imagine you have to be able to hold it to your person.</v>
+
+00:10:03.130 --> 00:10:08.490
+<v Alison Luhrs>Uh, travel through this space that's in between space and time, not drop it, uh,</v>
+
+00:10:08.490 --> 00:10:09.690
+<v Alison Luhrs>and end up on the other side.</v>
+
+00:10:09.690 --> 00:10:11.610
+<v Alison Luhrs>Again, yeah, they're everyone's like wearing clothes.</v>
+
+00:10:11.610 --> 00:10:15.770
+<v Alison Luhrs>Like, there's no like super like obviously naked planeswalker because that would be</v>
+
+00:10:15.770 --> 00:10:17.610
+<v Alison Luhrs>problematic for like several reasons.</v>
+
+00:10:17.610 --> 00:10:22.570
+<v Alison Luhrs>But uh, I imagine that you can travel with like a duffel bag or oh, hey,</v>
+
+00:10:22.570 --> 00:10:26.170
+<v Alison Luhrs>I picked up this really cool rolling suitcase in Tarkir.</v>
+
+00:10:26.170 --> 00:10:28.730
+<v Alison Luhrs>Wow, I super need that back at my house.</v>
+
+00:10:28.730 --> 00:10:33.450
+<v Alison Luhrs>Uh, like, I imagine that you can take things as long as it's like reasonable.</v>
+
+00:10:33.450 --> 00:10:37.290
+<v Alison Luhrs>I'm sure someone out there is going to get down to like the nitty-gritty of like, okay,</v>
+
+00:10:37.290 --> 00:10:39.210
+<v Alison Luhrs>but like, how much is like now?</v>
+
+00:10:39.210 --> 00:10:40.410
+<v Alison Luhrs>I have no idea, it's magic.</v>
+
+00:10:40.410 --> 00:10:42.730
+<v Blake Rasmussen>Like, can Gideon Gideon carry more?</v>
+
+00:10:42.730 --> 00:10:43.610
+<v Blake Rasmussen>He's pretty beefy.</v>
+
+00:10:43.610 --> 00:10:47.290
+<v Alison Luhrs>Yeah, he is. But yeah, and Nissa can like lift a lot.</v>
+
+00:10:47.290 --> 00:10:48.250
+<v Alison Luhrs>She is very strong.</v>
+
+00:10:48.250 --> 00:10:51.930
+<v Alison Luhrs>So, I imagine, like, if you can hold it without falling over, maybe, like,</v>
+
+00:10:51.930 --> 00:10:53.760
+<v Alison Luhrs>maybe that's that's the limit.</v>
+
+00:10:53.770 --> 00:10:56.010
+<v Blake Rasmussen>Okay. And without like dropping it in the blind attorneys,</v>
+
+00:10:56.010 --> 00:10:58.010
+<v Blake Rasmussen>because that would be horribly embarrassing.</v>
+
+00:10:58.010 --> 00:11:03.610
+<v Alison Luhrs>Oh, I bet there's just like a ton of like floating like debris that like that's</v>
+
+00:11:03.610 --> 00:11:07.610
+<v Alison Luhrs>gathered up over the millennia of Planeswalkers just like dropping stuff accidentally.</v>
+
+00:11:07.610 --> 00:11:09.290
+<v Blake Rasmussen>That's actually what the Eldrazi are made of.</v>
+
+00:11:09.290 --> 00:11:11.610
+<v Alison Luhrs>The Eldrazi are just other people's garbage.</v>
+
+00:11:11.610 --> 00:11:13.200
+<v Alison Luhrs>That's literally it.</v>
+
+00:11:13.450 --> 00:11:15.050
+<v Blake Rasmussen>That is not true. That is not.</v>
+
+00:11:15.050 --> 00:11:17.770
+<v Alison Luhrs>That's not canon. That's absolutely not.</v>
+
+00:11:17.770 --> 00:11:22.320
+<v Alison Luhrs>Yeah, as a member of Wizards of the Coast, I can confirm that's not canon.</v>
+
+00:11:22.410 --> 00:11:24.720
+<v Blake Rasmussen>All right. Next question.</v>
+
+00:11:25.290 --> 00:11:26.960
+<v Blake Rasmussen>This one's right up your alley.</v>
+
+00:11:27.290 --> 00:11:33.280
+<v Blake Rasmussen>How do writers get selected to write for Magic Story?</v>
+
+00:11:33.930 --> 00:11:35.280
+<v Alison Luhrs>I begged.</v>
+
+00:11:36.330 --> 00:11:37.520
+<v Alison Luhrs>I basically</v>
+
+00:11:37.850 --> 00:11:41.280
+<v Alison Luhrs>kind of like begged and pleaded the right people.</v>
+
+00:11:41.450 --> 00:11:44.160
+<v Alison Luhrs>When I arrived, I.</v>
+
+00:11:44.270 --> 00:11:49.540
+<v Alison Luhrs>was, I mean, I played magic before, but I wasn't like super, super duper deep into</v>
+
+00:11:50.110 --> 00:11:51.150
+<v Alison Luhrs>the lore of everything.</v>
+
+00:11:51.150 --> 00:11:55.630
+<v Alison Luhrs>So once I got here, I started studying up and like reading as much as I could.</v>
+
+00:11:55.630 --> 00:11:58.990
+<v Alison Luhrs>And as soon as I figured out that there were like actual human beings in here who actually</v>
+
+00:11:58.990 --> 00:12:04.270
+<v Alison Luhrs>wrote things, me, the playwright who's been writing stuff since I was 12, was like,</v>
+
+00:12:04.270 --> 00:12:05.460
+<v Alison Luhrs>can I please,</v>
+
+00:12:05.870 --> 00:12:06.830
+<v Alison Luhrs>can I please do something?</v>
+
+00:12:06.830 --> 00:12:10.020
+<v Alison Luhrs>And Jenna was like very, very kind and said, yeah,</v>
+
+00:12:10.990 --> 00:12:11.860
+<v Alison Luhrs>write up</v>
+
+00:12:12.910 --> 00:12:16.030
+<v Alison Luhrs>a story sample, send it in, and if it's good enough, then yeah,</v>
+
+00:12:16.030 --> 00:12:19.790
+<v Alison Luhrs>we'll let you test it out on some random product here or there.</v>
+
+00:12:19.790 --> 00:12:21.460
+<v Alison Luhrs>So I wrote this.</v>
+
+00:12:21.760 --> 00:12:22.310
+<v Alison Luhrs>Like</v>
+
+00:12:22.640 --> 00:12:25.030
+<v Alison Luhrs>4,000-word story.</v>
+
+00:12:25.120 --> 00:12:26.560
+<v Alison Luhrs>I've never told anyone this.</v>
+
+00:12:26.560 --> 00:12:29.510
+<v Alison Luhrs>I wrote this 4,000-word story about a</v>
+
+00:12:30.080 --> 00:12:34.710
+<v Alison Luhrs>witch who specializes in fortuna-mancy, so luck magic,</v>
+
+00:12:34.960 --> 00:12:40.960
+<v Alison Luhrs>who shows up to this vampire's bakery because vampires are bakers, to fix their oven.</v>
+
+00:12:40.960 --> 00:12:44.960
+<v Alison Luhrs>Clearly. Yeah, well, I mean, vampires, like, they have naturally cold hands,</v>
+
+00:12:44.960 --> 00:12:46.480
+<v Alison Luhrs>so they wouldn't mess up the yeast.</v>
+
+00:12:46.480 --> 00:12:48.480
+<v Alison Luhrs>They're usually awake at the same time bakers stay up.</v>
+
+00:12:48.480 --> 00:12:52.310
+<v Alison Luhrs>So it was just this like really stupidly cute story.</v>
+
+00:12:52.800 --> 00:12:56.320
+<v Alison Luhrs>And I remember finishing it and going, this is the opposite of magic.</v>
+
+00:12:56.320 --> 00:13:00.080
+<v Alison Luhrs>I don't know if anyone's going to like this, but I sent it in and I said, yeah, sure,</v>
+
+00:13:00.080 --> 00:13:02.160
+<v Alison Luhrs>you can test it out on one of the commander stories.</v>
+
+00:13:02.160 --> 00:13:05.990
+<v Alison Luhrs>So that was the first story I wrote was Teysa Karlov story.</v>
+
+00:13:06.010 --> 00:13:07.210
+<v Alison Luhrs>And that's where that came from.</v>
+
+00:13:07.210 --> 00:13:10.570
+<v Blake Rasmussen>Do you know how many people are going to get demanding to read that story after this</v>
+
+00:13:10.570 --> 00:13:11.210
+<v Blake Rasmussen>podcast?</v>
+
+00:13:11.210 --> 00:13:15.280
+<v Alison Luhrs>I have it. I need to upload it to Pastebin or something.</v>
+
+00:13:15.530 --> 00:13:18.170
+<v Alison Luhrs>It is extraordinarily cute.</v>
+
+00:13:18.170 --> 00:13:23.450
+<v Alison Luhrs>So, if you're okay with a vampire romance that's not like that kind of vampire romance,</v>
+
+00:13:23.450 --> 00:13:25.120
+<v Alison Luhrs>you'll have a good time.</v>
+
+00:13:25.850 --> 00:13:28.480
+<v Blake Rasmussen>All right. On that note,</v>
+
+00:13:29.530 --> 00:13:30.800
+<v Blake Rasmussen>next question.</v>
+
+00:13:30.810 --> 00:13:33.930
+<v Blake Rasmussen>This is just an awkward segue because these questions have nothing to do with each other.</v>
+
+00:13:33.930 --> 00:13:35.040
+<v Blake Rasmussen>Bring it on, do it.</v>
+
+00:13:35.690 --> 00:13:37.050
+<v Blake Rasmussen>Back to Planeswalkers.</v>
+
+00:13:37.050 --> 00:13:40.010
+<v Blake Rasmussen>Yep. Is the spark genetic?</v>
+
+00:13:40.010 --> 00:13:43.530
+<v Blake Rasmussen>So, what they mean by this, they further explained:</v>
+
+00:13:43.530 --> 00:13:48.970
+<v Blake Rasmussen>if two planeswalkers had a child together, would the baby carry the spark,</v>
+
+00:13:48.970 --> 00:13:50.330
+<v Blake Rasmussen>or is it purely random?</v>
+
+00:13:50.330 --> 00:13:54.080
+<v Blake Rasmussen>I guess in this scenario, the spark is.</v>
+
+00:13:54.870 --> 00:13:57.510
+<v Blake Rasmussen>Is it a trait that's easily passed on?</v>
+
+00:13:57.510 --> 00:14:00.950
+<v Alison Luhrs>I love this question because the first thing that came to mind was like a baby</v>
+
+00:14:00.950 --> 00:14:03.430
+<v Alison Luhrs>planeswalking, which is like really pathetic.</v>
+
+00:14:03.430 --> 00:14:04.620
+<v Alison Luhrs>Like just like some</v>
+
+00:14:05.510 --> 00:14:08.870
+<v Alison Luhrs>infant just like kind of rolling over and like accidentally like, I don't know,</v>
+
+00:14:08.870 --> 00:14:10.790
+<v Alison Luhrs>rolling into like an ocean or something.</v>
+
+00:14:10.790 --> 00:14:14.300
+<v Alison Luhrs>It kind of, yeah, that's definitely not what the question was asking.</v>
+
+00:14:14.310 --> 00:14:17.020
+<v Alison Luhrs>So to preface this,</v>
+
+00:14:17.350 --> 00:14:22.790
+<v Alison Luhrs>I am not, I am not like an expert, but I am pretty sure that the spark is not genetic.</v>
+
+00:14:22.790 --> 00:14:25.750
+<v Alison Luhrs>It's just sort of this thing that just sort of like randomly happens,</v>
+
+00:14:25.750 --> 00:14:28.620
+<v Alison Luhrs>but not in the sense of like genetics randomly happens.</v>
+
+00:14:28.870 --> 00:14:31.580
+<v Alison Luhrs>Yeah, I don't believe it's an inherent trait.</v>
+
+00:14:31.760 --> 00:14:32.950
+<v Blake Rasmussen>Okay. Yeah.</v>
+
+00:14:33.280 --> 00:14:34.880
+<v Alison Luhrs>Planeswalking babies is hilarious.</v>
+
+00:14:34.880 --> 00:14:36.950
+<v Blake Rasmussen>Planeswalking babies would be amazing.</v>
+
+00:14:36.960 --> 00:14:38.710
+<v Alison Luhrs>Gatewatch babies.</v>
+
+00:14:40.880 --> 00:14:43.670
+<v Alison Luhrs>I got great ideas for the future.</v>
+
+00:14:44.480 --> 00:14:45.680
+<v Blake Rasmussen>She writes our stories everywhere.</v>
+
+00:14:45.680 --> 00:14:47.670
+<v Alison Luhrs>Supplemental product that's just like</v>
+
+00:14:52.480 --> 00:14:54.080
+<v Alison Luhrs>well, it's been great work in here.</v>
+
+00:14:54.080 --> 00:14:56.070
+<v Alison Luhrs>Oh my god, I'll see you later.</v>
+
+00:14:57.520 --> 00:15:01.030
+<v Blake Rasmussen>Speaking of the age of Planeswalkers.</v>
+
+00:15:01.440 --> 00:15:02.150
+<v Blake Rasmussen>Yeah,</v>
+
+00:15:02.880 --> 00:15:05.030
+<v Blake Rasmussen>that's close to a good segue.</v>
+
+00:15:05.280 --> 00:15:08.160
+<v Blake Rasmussen>How old are the main Planeswalkers?</v>
+
+00:15:08.160 --> 00:15:10.470
+<v Blake Rasmussen>So the Gatewatch and such?</v>
+
+00:15:10.640 --> 00:15:13.040
+<v Alison Luhrs>So I, oh, I wrote this down.</v>
+
+00:15:13.040 --> 00:15:17.040
+<v Alison Luhrs>It didn't bring it. So I'll just kind of go in age ranges.</v>
+
+00:15:17.040 --> 00:15:20.630
+<v Alison Luhrs>Chandra is like early 20s or so.</v>
+
+00:15:20.880 --> 00:15:24.800
+<v Alison Luhrs>Uh, Jace is uh mid to late 20s.</v>
+
+00:15:24.800 --> 00:15:30.720
+<v Alison Luhrs>Uh, Nissa is around 60, uh, but appears to be uh like in her like mid-20s as well.</v>
+
+00:15:30.720 --> 00:15:33.590
+<v Alison Luhrs>Uh, Gideon, I believe, is like</v>
+
+00:15:34.640 --> 00:15:35.760
+<v Alison Luhrs>mid-late 20s.</v>
+
+00:15:35.760 --> 00:15:39.280
+<v Alison Luhrs>They're all kind of in the same range, and then there's Liliana, who's like over 200,</v>
+
+00:15:39.280 --> 00:15:40.640
+<v Alison Luhrs>but she looks 29.</v>
+
+00:15:40.640 --> 00:15:44.960
+<v Alison Luhrs>And I feel like she's spiteful enough, she's spiteful enough to like choose to look how she</v>
+
+00:15:44.960 --> 00:15:48.160
+<v Alison Luhrs>did when she was 29, like just because she thinks that's hilarious.</v>
+
+00:15:48.160 --> 00:15:51.680
+<v Alison Luhrs>Uh, so there's there's that.</v>
+
+00:15:51.680 --> 00:15:56.000
+<v Blake Rasmussen>Uh, next question: What's the deal with Jace's facial markings?</v>
+
+00:15:56.000 --> 00:15:57.440
+<v Blake Rasmussen>Paint, tattoo,</v>
+
+00:15:57.440 --> 00:15:59.110
+<v Alison Luhrs>they are tattoos, okay,</v>
+
+00:15:59.200 --> 00:15:59.910
+<v Blake Rasmussen>okay.</v>
+
+00:16:00.260 --> 00:16:02.340
+<v Blake Rasmussen>Do we know yet where he got them or is that?</v>
+
+00:16:02.340 --> 00:16:03.540
+<v Alison Luhrs>You know, that's not...</v>
+
+00:16:03.540 --> 00:16:04.900
+<v Alison Luhrs>He doesn't know where he got them.</v>
+
+00:16:04.900 --> 00:16:06.100
+<v Alison Luhrs>No. Oh, yeah.</v>
+
+00:16:06.100 --> 00:16:07.300
+<v Alison Luhrs>How about that? Get it?</v>
+
+00:16:07.300 --> 00:16:08.580
+<v Alison Luhrs>Do you see what I did there?</v>
+
+00:16:08.580 --> 00:16:09.300
+<v Blake Rasmussen>What did I do?</v>
+
+00:16:09.300 --> 00:16:11.610
+<v Alison Luhrs>That was a convenient answer, huh?</v>
+
+00:16:12.660 --> 00:16:15.050
+<v Blake Rasmussen>Let's stick with the gatewatch.</v>
+
+00:16:16.020 --> 00:16:20.500
+<v Blake Rasmussen>How does Gideon feel towards his home plane in Theros?</v>
+
+00:16:20.500 --> 00:16:22.580
+<v Alison Luhrs>Probably like super complicated.</v>
+
+00:16:22.580 --> 00:16:24.810
+<v Alison Luhrs>Like, there's a lot going on there.</v>
+
+00:16:24.980 --> 00:16:30.580
+<v Alison Luhrs>I imagine that he's sad because of what it could have been versus the reality</v>
+
+00:16:30.580 --> 00:16:34.580
+<v Alison Luhrs>of what things are, which is a crisis of faith I think a lot of people can relate to,</v>
+
+00:16:34.580 --> 00:16:38.980
+<v Alison Luhrs>you know? Raising yourself to believe one thing and being confronted with reality.</v>
+
+00:16:38.980 --> 00:16:42.340
+<v Alison Luhrs>But the thing about faith is you kind of get to decide.</v>
+
+00:16:42.340 --> 00:16:45.860
+<v Alison Luhrs>So I imagine that he feels really complicated towards Theros,</v>
+
+00:16:45.860 --> 00:16:49.380
+<v Alison Luhrs>but still holds the idea of what it could be in his mind very strongly.</v>
+
+00:16:49.380 --> 00:16:50.570
+<v Blake Rasmussen>Okay. Mm-hmm.</v>
+
+00:16:51.000 --> 00:16:53.240
+<v Blake Rasmussen>All right, this question didn't come from a fan.</v>
+
+00:16:53.240 --> 00:16:54.680
+<v Blake Rasmussen>This one came from a brain.</v>
+
+00:16:54.680 --> 00:16:59.720
+<v Blake Rasmussen>Cool. But I hear you guys talk along these lines about it in the community manager pit</v>
+
+00:16:59.720 --> 00:17:01.000
+<v Blake Rasmussen>every once in a while. So we're going to play.</v>
+
+00:17:01.000 --> 00:17:02.040
+<v Alison Luhrs>They're very talkative people.</v>
+
+00:17:02.040 --> 00:17:03.470
+<v Blake Rasmussen>You guys are very talkative.</v>
+
+00:17:03.880 --> 00:17:06.110
+<v Alison Luhrs>I'm not sorry at all.</v>
+
+00:17:07.080 --> 00:17:12.440
+<v Blake Rasmussen>So we're going to play the magic version of this game: Kiss, Marry, Kill,</v>
+
+00:17:12.440 --> 00:17:14.200
+<v Blake Rasmussen>or Abandon with the Phyrexians.</v>
+
+00:17:14.200 --> 00:17:15.710
+<v Alison Luhrs>Yes. Oh my gosh, yes.</v>
+
+00:17:15.880 --> 00:17:17.560
+<v Blake Rasmussen>Those are your four choices.</v>
+
+00:17:17.560 --> 00:17:18.920
+<v Alison Luhrs>I love these four choices.</v>
+
+00:17:18.920 --> 00:17:21.000
+<v Blake Rasmussen>So they don't have to be Planeswalkers.</v>
+
+00:17:21.000 --> 00:17:23.560
+<v Blake Rasmussen>Okay. Any magic character.</v>
+
+00:17:23.560 --> 00:17:25.800
+<v Alison Luhrs>Oh, man. Oh, that's broad.</v>
+
+00:17:25.800 --> 00:17:26.830
+<v Alison Luhrs>Okay.</v>
+
+00:17:27.560 --> 00:17:29.630
+<v Alison Luhrs>Like, all of them?</v>
+
+00:17:29.640 --> 00:17:31.400
+<v Blake Rasmussen>Do you want to limit it to Planeswalkers?</v>
+
+00:17:31.400 --> 00:17:32.520
+<v Alison Luhrs>No, no, no, no, no.</v>
+
+00:17:32.520 --> 00:17:34.670
+<v Alison Luhrs>Okay. So, okay.</v>
+
+00:17:34.680 --> 00:17:37.390
+<v Alison Luhrs>So my options are Kiss, Marry, Kill,</v>
+
+00:17:37.400 --> 00:17:38.750
+<v Blake Rasmussen>Abandon with the Phyrexians.</v>
+
+00:17:38.840 --> 00:17:40.520
+<v Alison Luhrs>Okay, great. Okay.</v>
+
+00:17:40.520 --> 00:17:43.220
+<v Alison Luhrs>So Kiss. I'm going to go with Liliana.</v>
+
+00:17:43.220 --> 00:17:44.820
+<v Alison Luhrs>She has a lot of experience.</v>
+
+00:17:44.820 --> 00:17:46.090
+<v Alison Luhrs>That's true.</v>
+
+00:17:46.100 --> 00:17:47.860
+<v Alison Luhrs>Also, yeah, she's pretty cute.</v>
+
+00:17:47.860 --> 00:17:49.540
+<v Alison Luhrs>I imagine, yeah, very, very kissable.</v>
+
+00:17:49.540 --> 00:17:51.210
+<v Alison Luhrs>That's probably her.</v>
+
+00:17:51.620 --> 00:17:53.130
+<v Alison Luhrs>Marry.</v>
+
+00:17:53.220 --> 00:17:54.340
+<v Alison Luhrs>Ooh.</v>
+
+00:17:54.340 --> 00:17:58.250
+<v Alison Luhrs>Okay. No, this is hard if it's everybody.</v>
+
+00:17:58.740 --> 00:18:03.060
+<v Alison Luhrs>Okay, I'm going to kind of like narrow it down to focusing on Planeswalkers just because</v>
+
+00:18:03.060 --> 00:18:04.570
+<v Alison Luhrs>that's easy.</v>
+
+00:18:04.580 --> 00:18:09.370
+<v Alison Luhrs>I feel like being married to Sorin would be easy because he's a wall.</v>
+
+00:18:11.220 --> 00:18:12.580
+<v Alison Luhrs>That's kind of a cop-out though.</v>
+
+00:18:12.580 --> 00:18:15.690
+<v Alison Luhrs>Tamiyo's like already got someone.</v>
+
+00:18:15.940 --> 00:18:16.970
+<v Alison Luhrs>Let's see.</v>
+
+00:18:18.020 --> 00:18:18.980
+<v Alison Luhrs>You know, it might be Gideon.</v>
+
+00:18:18.980 --> 00:18:22.330
+<v Alison Luhrs>It might be Gideon. He seems like he would take care of you.</v>
+
+00:18:22.420 --> 00:18:27.460
+<v Alison Luhrs>He's a good dude. He would like make muffins because he's like just really generous.</v>
+
+00:18:27.460 --> 00:18:28.010
+<v Alison Luhrs>And</v>
+
+00:18:28.500 --> 00:18:30.810
+<v Alison Luhrs>he seems like the kind of guy who.</v>
+
+00:18:30.870 --> 00:18:33.750
+<v Alison Luhrs>Would predict what you were going to be angry about and then just like go out of his way to</v>
+
+00:18:33.750 --> 00:18:36.310
+<v Alison Luhrs>make sure that you're okay and then check in and ask if you're okay.</v>
+
+00:18:36.310 --> 00:18:39.830
+<v Alison Luhrs>Like, that sounds like a really good foundation for a long-lasting relationship.</v>
+
+00:18:39.830 --> 00:18:41.820
+<v Alison Luhrs>That sounds about right. Yeah, yeah, yeah.</v>
+
+00:18:42.470 --> 00:18:44.780
+<v Alison Luhrs>Kill. Kill.</v>
+
+00:18:45.190 --> 00:18:46.620
+<v Alison Luhrs>Kill.</v>
+
+00:18:47.030 --> 00:18:48.140
+<v Alison Luhrs>Kill.</v>
+
+00:18:49.590 --> 00:18:51.830
+<v Blake Rasmussen>And no fair answering someone who's already dead.</v>
+
+00:18:51.830 --> 00:18:53.750
+<v Alison Luhrs>Oh, damn. Okay, that's fair.</v>
+
+00:18:53.750 --> 00:18:55.510
+<v Alison Luhrs>I probably killed Jace.</v>
+
+00:18:55.510 --> 00:18:57.750
+<v Alison Luhrs>Okay. Yeah, I think I killed Jace.</v>
+
+00:18:57.750 --> 00:19:01.990
+<v Alison Luhrs>He seems tired, but he's, I mean, he, he, I, I,</v>
+
+00:19:01.990 --> 00:19:06.060
+<v Alison Luhrs>I don't know if he'd remember me killing him if I killed him anyway, so there's that.</v>
+
+00:19:06.630 --> 00:19:11.350
+<v Alison Luhrs>I feel bad. Now everyone who likes Jace is going to be mad that I said we should kill Jace.</v>
+
+00:19:11.350 --> 00:19:13.030
+<v Alison Luhrs>I have no control over any of this.</v>
+
+00:19:13.030 --> 00:19:13.990
+<v Alison Luhrs>This is just.</v>
+
+00:19:13.990 --> 00:19:16.780
+<v Alison Luhrs>Yeah. No. Sorry, Jace.</v>
+
+00:19:16.870 --> 00:19:20.140
+<v Blake Rasmussen>Well, at least you didn't abandon him with the Phyrexians.</v>
+
+00:19:21.270 --> 00:19:24.940
+<v Alison Luhrs>I think abandoning with the Phyrexians, that will have to go to,</v>
+
+00:19:25.510 --> 00:19:30.550
+<v Alison Luhrs>you know, I think I'd chisel Sorin out of the wall and then abandon the wall to the</v>
+
+00:19:30.550 --> 00:19:31.510
+<v Alison Luhrs>Phyrexians.</v>
+
+00:19:31.510 --> 00:19:34.060
+<v Alison Luhrs>Okay. Yeah, I think that seems fair.</v>
+
+00:19:34.230 --> 00:19:39.590
+<v Alison Luhrs>Because, you know, I'm sure that they could just make a really neat, glisteny, oily,</v>
+
+00:19:39.590 --> 00:19:41.830
+<v Alison Luhrs>really metallic wall out of him.</v>
+
+00:19:41.830 --> 00:19:44.070
+<v Alison Luhrs>And that would be a really nice design choice.</v>
+
+00:19:44.070 --> 00:19:46.140
+<v Alison Luhrs>I would like to see aesthetically what</v>
+
+00:19:46.470 --> 00:19:49.350
+<v Alison Luhrs>Phyrexian wall Sorin looks like.</v>
+
+00:19:49.350 --> 00:19:53.270
+<v Alison Luhrs>Probably like a really nice, like, they'd probably turn him into like a vase or something.</v>
+
+00:19:53.270 --> 00:19:56.630
+<v Alison Luhrs>Some kind of like nice household decoration.</v>
+
+00:19:56.630 --> 00:19:58.140
+<v Blake Rasmussen>I think they could pull that off.</v>
+
+00:19:58.210 --> 00:19:59.560
+<v Alison Luhrs>Probably. Yeah.</v>
+
+00:19:59.810 --> 00:20:05.720
+<v Blake Rasmussen>All right. Well, on that note, on Phyrexian Sorin Wall, lovely.</v>
+
+00:20:05.810 --> 00:20:07.010
+<v Blake Rasmussen>Thank you, Alison.</v>
+
+00:20:07.010 --> 00:20:08.200
+<v Blake Rasmussen>Thank you.</v>
+
+00:20:09.250 --> 00:20:12.280
+<v Blake Rasmussen>And thank you to the audience for bearing with us</v>
+
+00:20:12.610 --> 00:20:16.050
+<v Blake Rasmussen>on this week's episode of the Magic Story Podcast.</v>
+
+00:20:16.050 --> 00:20:19.090
+<v Blake Rasmussen>We'll be back next week with Ari Levitch,</v>
+
+00:20:19.090 --> 00:20:23.970
+<v Blake Rasmussen>who was the creative lead for Aether Revolt and one of the members of the Kaladesh world</v>
+
+00:20:23.970 --> 00:20:25.090
+<v Blake Rasmussen>building team.</v>
+
+00:20:25.090 --> 00:20:29.170
+<v Blake Rasmussen>He'll talk to us about building Kaladesh and then about shaking the whole thing up with</v>
+
+00:20:29.170 --> 00:20:30.210
+<v Blake Rasmussen>Aether Revolt.</v>
+
+00:20:30.210 --> 00:20:31.330
+<v Blake Rasmussen>We'll see you then.</v>
+
+00:20:31.330 --> 00:20:32.760
+<v Alison Luhrs>Thanks.</v>
