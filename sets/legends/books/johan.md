@@ -39,7 +39,7 @@ The city of Bryce is being watched by unfriendly eyes. A mysterious prophesy, a 
 ### Related Links
 
 - [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
-- [Author Bio: Clayton Emery](https://web.archive.org/web/20050301040808/http://www.wizards.com/default.asp?x=books/bio/ClaytonEmery)
+- [Author Bio: Clayton Emery](/books/bio/clayton-emery)
 
 ### Other Books in This Series
 

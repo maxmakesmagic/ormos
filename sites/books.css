@@ -26,6 +26,20 @@
 }
 #book-cycles span + a { font: .9rem/1.4 var(--sans); }
 
+#book-releases {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+  text-align: center;
+}
+#book-releases img {
+  display: block;
+  height: 7.5rem;
+  width: auto;
+  margin: 0 auto .5rem;
+  object-fit: contain;
+}
+
 @media (max-width: 40rem) {
   #book-cycles ul { grid-template-columns: 1fr; }
   #book-cycles li { display: flow-root; }

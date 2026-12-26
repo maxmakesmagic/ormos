@@ -165,6 +165,6 @@ If you missed the first two articles in this four-part series, catch up by readi
 [Part One: Breaking with Tradition](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20)  
 [Part Two: A New World Order](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-2-2002-05-27)
 
-*Go to the [books main news page](https://web.archive.org/web/20020603000000/http://archive.wizards.com/books/main.asp?x=welcome,3&b=main&ab=t) for more Wizards Book Publishing news, or the **Magic: The Gathering**[novel page](/books) for **Magic: The Gathering** novel features.*
+*Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 
 *Send comments and questions to editor@wizards.com.*

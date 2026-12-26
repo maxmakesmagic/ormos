@@ -106,16 +106,30 @@ def test_nested_minisite(tmp_path: Path) -> None:
     write_new(library / "index.js", "export const menu = true;\n")
     write_new(library / "history.md", '# History\n\n<p id="note">A note</p>\n')
     write_new(library / "history.js", "export const notes = true;\n")
+    write_new(library / "books/history.md", "# History books\n")
+    books = "/journal/library/books/history"
     url = "http://www.wizards.com/history/note.html"
     capture = f"https://web.archive.org/web/19990101000000/{url}"
     note = "/journal/library/history#note"
     sources = library / "sources.jsonl"
-    write_new(sources, json.dumps({"url": url, "wayback_url": capture, "path": note}))
+    book_url = "http://www.wizards.com/books/history.html"
+    book_capture = f"https://web.archive.org/web/20020203000000/{book_url}"
+    write_new(
+        sources,
+        json.dumps({"url": url, "wayback_url": capture, "path": note})
+        + "\n"
+        + json.dumps({"url": book_url, "wayback_url": book_capture, "path": books}),
+    )
 
     ArchiveBuilder(source, data, output, 1).build()
     listing = site_file(output, "/minisites").read_text()
     assert '<a href="/journal/library">Library</a>' in listing
     assert "/journal/library/history" not in listing
+    assert books not in listing
+    book_page = site_file(output, books).read_text()
+    assert "History books" in book_page
+    assert "/assets/sites/journal/library.css" in book_page
+    assert "history.js" not in book_page
     home = site_file(output, "/journal/library").read_text()
     history = site_file(output, "/journal/library/history").read_text()
     assert "/assets/sites/journal/library/index.js" in home
@@ -126,10 +140,15 @@ def test_nested_minisite(tmp_path: Path) -> None:
     assert "/assets/sites/journal/library.css" in history
     assert (output / "assets/sites/journal/library.css").is_file()
     assert "/journal/library/history</loc>" in (output / "sitemap-001.xml").read_text()
-    for address in (url, capture):
+    for address, target in (
+        (url, note),
+        (capture, note),
+        (book_url, books),
+        (book_capture, books),
+    ):
         key = sha1(address.encode(), usedforsecurity=False).hexdigest()
         bucket = output / "assets/url-lookup" / f"{key[:2]}.json"
-        assert json.loads(bucket.read_text())[key[2:]] == note
+        assert json.loads(bucket.read_text())[key[2:]] == target
 
     sources.write_text(sources.read_text().replace(note, "/journal/unknown"))
     with pytest.raises(ValueError, match="Unknown minisite page"):

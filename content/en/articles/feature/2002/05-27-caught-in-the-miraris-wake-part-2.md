@@ -123,6 +123,6 @@ So, by the end of the summit, we had a plot and a populated world. All we needed
 
 If you missed the first article in this four-part series, read [Part One: Breaking with Tradition](https://web.archive.org/web/20020527000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20) right now!
 
-*Go to the [books main news page](https://web.archive.org/web/20020527000000/http://archive.wizards.com/books/main.asp?x=welcome,3&b=main&ab=t) for more Wizards Book Publishing news, or the **Magic: The Gathering**[novel page](/books) for **Magic: The Gathering** novel features.*
+*Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 
 *Send comments and questions to editor@wizards.com.*

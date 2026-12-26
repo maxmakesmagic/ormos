@@ -1,10 +1,10 @@
 # Books
 
-[Minisites](/minisites) · [Author interviews](#interviews) · [Novels](#novels) · [Novel guides](#guides)
+[Minisites](/minisites) · [Publishing news](/books/news) · [Author interviews](#interviews) · [Novels](#novels) · [Novel guides](#guides)
 
 <h2 id="interviews">Author interviews</h2>
 
-- [Clayton Emery](/books/2001-04-02-author-profile-clayton-emery) on *Johan* and Robin Hood, April 2, 2001
+- [Clayton Emery](/books/2001-04-02-author-profile-clayton-emery) on *Johan* and Robin Hood, April 2, 2001 · [Biography](/books/bio/clayton-emery)
 - [Scott McGough](/books/2002-01-21-author-profile-scott-mcgough) on *Chainer’s Torment*, January 21, 2002
 - [Brandon Sanderson](/en/articles/feature/2018/12-12-naming-the-nameless-with-brandon-sanderson) on *Children of the Nameless*, December 12, 2018
 

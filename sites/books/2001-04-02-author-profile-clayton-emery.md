@@ -2,7 +2,7 @@
 
 [Books](/books) · Wizards of the Coast · [April 2, 2001](https://web.archive.org/web/20020614131209/http://www.wizards.com/books/main.asp?x=archives/magic_archive,2&b=magic)
 
-<img class="archive-float-left" src="https://i.ormos.uk/22/8f/228f49ead273ea37627c6dc3829e3506b8818a47668fdcba5af6c975df87d95b.jpg" width="120" height="154" alt="Clayton Emery"> [Clayton Emery](https://web.archive.org/web/20020619173415/http://www.wizards.com/books/main.asp?b=main&x=authors/ClaytonEmery,2), author of [<em>Johan</em>](/sets/legends/books/johan), one of this month's new releases, loves Robin Hood. In fact, the Robin Hood myth colors pretty much every hero and story he writes, to one degree or another.
+<img class="archive-float-left" src="https://i.ormos.uk/22/8f/228f49ead273ea37627c6dc3829e3506b8818a47668fdcba5af6c975df87d95b.jpg" width="120" height="154" alt="Clayton Emery"> [Clayton Emery](/books/bio/clayton-emery), author of [<em>Johan</em>](/sets/legends/books/johan), one of this month's new releases, loves Robin Hood. In fact, the Robin Hood myth colors pretty much every hero and story he writes, to one degree or another.
 
 **Wizards of the Coast: How did you get your start as an author?**
 
@@ -52,7 +52,7 @@ Check out these other novels by Clayton Emery:<br>
 
 <em>Read [a sample chapter](https://web.archive.org/web/20040106080438/http://shadow.wizards.com/books/magic/samples/TSR21803.pdf) from Clayton's latest novel,</em> Johan.
 
-<em>Go to the [books main news page](https://web.archive.org/web/20020803044154/http://www.wizards.com/books/main.asp?ab=t&b=main&x=welcome,3) for more Wizards Book Publishing news or the [<strong>Magic: The Gathering</strong> novel page](/books) for <strong>Magic: The Gathering</strong> novel features.</em>
+<em>Go to the [books main news page](/books/news) for more Wizards Book Publishing news or the [<strong>Magic: The Gathering</strong> novel page](/books) for <strong>Magic: The Gathering</strong> novel features.</em>
 
 ---
 

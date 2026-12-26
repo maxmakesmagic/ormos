@@ -37,7 +37,7 @@ Revealing the previously untold story of one of the Magic: The Gathering game's 
 ### Related Links
 
 - [Author Profile: Clayton Emery](/books/2001-04-02-author-profile-clayton-emery)
-- [Author Bio: Clayton Emery](https://web.archive.org/web/20050301040818/http://www.wizards.com/default.asp?x=books/bio/ClaytonEmery)
+- [Author Bio: Clayton Emery](/books/bio/clayton-emery)
 
 ### Other Books in This Series
 
