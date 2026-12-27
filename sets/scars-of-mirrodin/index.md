@@ -5,6 +5,10 @@ category: Expansion
 code: SOM
 archive: /en/articles/card-set-archive/undated/scars-of-mirrodin-card-set-archive-products-game-info
 related:
+- label: Mirrodin stories
+  path: /sets/scars-of-mirrodin/minisite#stories
+- label: War reports
+  path: /sets/scars-of-mirrodin/minisite#reports
 - label: Mechanics
   path: /en/articles/feature/2010/09-06-scars-of-mirrodin-mechanics
 - label: Prerelease primer
