@@ -1821,13 +1821,16 @@
       "duration_seconds": 2552.084938,
       "description": "More than 370 players showed up in Hollywood with dreams of Pro Tour glory. This episode takes you from the first match all the way up to the Top 8 semifinals.",
       "original_urls": [
+        "http://webcast2.wizards.com/podcasts/08hollywood/PTH%20Highlight%201.mp3",
         "http://webcast2.wizards.com/podcasts/08hollywood/PTHHighlight1.mp3"
       ],
       "locale": "en-US",
       "text_sha256": "84ed2570288511767a3e31994eedb27b69f2d72702a6f8f7657f3901b681c7d6",
       "vtt_sha256": "09441a9728133882fe66462e9f6b7fd68dd899bcb4aba44bac92cb729f2dce98",
       "filename": "PTHHighlight1.mp3",
-      "article_ids": [],
+      "article_ids": [
+        "712yrbfe"
+      ],
       "playback_url": "https://media.ormos.uk/5c/ac/5caca984e29988908d0908f2fae2915aa9376f9c671e639a6f34f29888e1a97e.m4a"
     },
     {
@@ -1838,13 +1841,16 @@
       "duration_seconds": 2734.08,
       "description": "Here's your full recap of the finals match between Charles Gindy and Jan Ruess, plus an in-depth interview with the winner recorded moments after his victory.",
       "original_urls": [
+        "http://webcast2.wizards.com/podcasts/08hollywood/PTH%20Highlight%202.mp3",
         "http://webcast2.wizards.com/podcasts/08hollywood/PTHHighlight2.mp3"
       ],
       "locale": "en-US",
       "text_sha256": "32ae6b31bf76e5a8939f591fdce7e7b6160662ba2dfeff09faefd0ae3ea4f925",
       "vtt_sha256": "ade73ed0215052bb902cd18e71190944e9143d163b65f33106604f4b299486fd",
       "filename": "PTHHighlight2.mp3",
-      "article_ids": [],
+      "article_ids": [
+        "712yrbfe"
+      ],
       "playback_url": "https://media.ormos.uk/86/21/8621de2bc0bab135a16f3f6b24f588258613aba0af0160390c03971c31f0512d.m4a"
     },
     {
