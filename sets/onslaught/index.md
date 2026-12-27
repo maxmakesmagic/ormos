@@ -51,13 +51,13 @@ The *Onslaught* expansion includes randomly inserted foil-finished premium cards
 
 **Magic** rules manager, Paul Barclay, explains the new Morph mechanic in the MagicTheGathering.com feature article - **[Morph: Onslaught's New Ability](/en/articles/rules-update/2002/09-06-morph-s-new-ability)**
 
-Have questions about the new mechanics? In a rules quandry? Check out the *Onslaught* **[Frequently Asked Questions](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions)** (or the [text version](https://web.archive.org/web/20070930043743/http://www.wizards.com/dci/FAQ_onslaught.txt) of the FAQ).
+Have questions about the new mechanics? In a rules quandry? Check out the *Onslaught* **[Frequently Asked Questions](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions)** (or the [text version](https://media.ormos.uk/8f/df/8fdfe9bd3e48e329fd72e934ca9d8fb2b03122c601806402d365444568925547.txt) of the FAQ).
 
 ## Cardlists
 
-[TXT](https://web.archive.org/web/20070930043743/http://www.wizards.com/magic/generic/cardlists/on_spoiler_en.txt) (124k)
+[TXT](https://media.ormos.uk/05/35/05359839f788378670c79571d9c5660c88a2d8338ffc27956caf27411f5ef95f.txt) (124k)
 
-[TXT](https://web.archive.org/web/20070930043743/http://www.wizards.com/magic/generic/cardlists/on_checklist_en.txt) (26k)
+[TXT](https://media.ormos.uk/65/3d/653d702c59fee261a57e4e7baade352fec0d49c0cb8e84a83472486f24c908ca.txt) (26k)
 
 [Sortable](/en/articles/card-checklists/2002/09-28-onslaught)
 

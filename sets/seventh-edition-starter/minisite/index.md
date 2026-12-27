@@ -63,15 +63,15 @@ You'll find a downloadble demo game and information about how to get started
 
 in **Magic: The Gathering**.
 
-You can also Download the [**Rulebook**](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/advanced/7e/7e_rulebook_en.zip) for a glossary of terms and instructions how to play. - English (3MB zipped PDF).
+You can also Download the [**Rulebook**](https://media.ormos.uk/25/43/2543c7387d616dc02c1ace00df6756e6d9ea6ebd0b0614071a876bcb9935ea2f.zip) for a glossary of terms and instructions how to play. - English (3MB zipped PDF).
 
-If you have questions regarding some of the cards, you can also check out the [**Seventh Edition FAQ**](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/advanced/7e/7EFAQ.txt)
+If you have questions regarding some of the cards, you can also check out the [**Seventh Edition FAQ**](https://media.ormos.uk/0c/ce/0cce54d07efaa55dd606a8e17623be1c7bbf37f58bd457b518b9f2cc8bb3b769.txt)
 
 ## Cardlists:
 
 Spoiler List · Checklist · Other Languages
 
-[.TXT](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/generic/cardlists/7e_spoiler.txt) (120k) · [.TXT](https://web.archive.org/web/20020614071835/http://www.wizards.com/magic/generic/cardlists/7e_checklist.txt) (28k) · SP | PT | IT | DE | FR |
+[.TXT](https://media.ormos.uk/58/12/5812102b37293ffa4abdbe208fbc3be802640026df75165099d43292b461fd5b.txt) (120k) · [.TXT](https://media.ormos.uk/67/1d/671d97799506d3271a7fb8ab4f708689fc7e1571fa416ed07128b50816916905.txt) (28k) · SP | PT | IT | DE | FR |
 
 ## Famous Cards
 

@@ -73,6 +73,6 @@ The *Magic* Story Podcast goes behind the scenes with the people who make the wo
 
 This week, Blake is joined by Mel Li to talk about real-world inspirations for *Kaladesh* block, what makes Rashmi tick, cosplaying, and more!
 
-[Listen and read the transcript](/podcasts/dc42213229fe7514336b5ac213c7a0e2a9a67f5b51fb68b9db39b7cc5a0d9fd8) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170222_melli.mp3)
+[Listen and read the transcript](/podcasts/dc42213229fe7514336b5ac213c7a0e2a9a67f5b51fb68b9db39b7cc5a0d9fd8) · [Download MP3 Format](https://media.ormos.uk/dc/42/dc42213229fe7514336b5ac213c7a0e2a9a67f5b51fb68b9db39b7cc5a0d9fd8.mp3?download=2)
 
  

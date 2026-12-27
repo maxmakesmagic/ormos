@@ -98,7 +98,7 @@ Information
 
 Pro Tour Archives amp; Announcements 
 
-*   [Consent and Release Form](https://magic.wizards.com/dci/downloads/Consent_and_Release_Form_2013.pdf) (30k [Adobe PDF](http://www.adobe.com/products/acrobat/readstep2.html))
+*   [Consent and Release Form](https://media.ormos.uk/40/2c/402cfb9e17026762b2919eb61a729eab42ece2b270b3766e56652898bdb3ed1a.pdf) (30k [Adobe PDF](http://www.adobe.com/products/acrobat/readstep2.html))
 *   [DCI Appeals Policy](https://web.archive.org/web/20061222000000/https://magic.wizards.com/dci/main.asp?x=appeals)
 *   [Tournament Rules](https://web.archive.org/web/20061222000000/http://archive.wizards.com/wpn/Events/Rules.aspx?category=magic:thegathering)
 *   [High-Level Tournament Information](https://magic.wizards.com/protour/images/HighlevelRules.pdf) (53k [Adobe PDF](http://www.adobe.com/products/acrobat/readstep2.html))

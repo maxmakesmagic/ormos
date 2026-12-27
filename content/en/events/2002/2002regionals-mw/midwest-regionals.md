@@ -828,7 +828,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a4/19/a4195b2b7d58ab3ae673ededea0091a6dcb933e229fb13b793c95719021666d8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 2nd Place: G/R/U/W Mystic Enforcer</h2>
@@ -891,7 +891,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/76/67/7667aae7285a783c8c2bc9595f63be0245660fa7d905edd6f58d225753f02369.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 3rd Place: R/G Beats</h2>
@@ -949,7 +949,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/5c/d6/5cd60401c8c78351f6f0b09c82e5786d4da45e5207d63a921e6e7eff845eb404.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 4th Place: R/U/G Threshold</h2>
@@ -1007,7 +1007,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/93/f2/93f20ff6451598b5f4863f9634301efe15919e9809553c97b1cccc8b9a654a9f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 5th Place: G/W/R Beats</h2>
@@ -1073,7 +1073,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/bb/ee/bbeee0cffb4015edb27ac30a0670e34b40d58bd1e797177ea49fa6ba16f487be.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 6th Place: G/U/R/W Mystic Enforcer</h2>
@@ -1138,7 +1138,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/57/54/5754d6a5d582c444297e3fd166ed7bf16b6f4c5a553d80eb0803e644eb724bc4.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 7th Place: B/R/G Braids</h2>
@@ -1196,7 +1196,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/69/91/69913d318b2e5091a16d8eec0c7adf38d2fcd3d246233bab79795b45b377709b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Midwest Regionals 8th Place: Psychatog</h2>
@@ -1251,4 +1251,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051128033123/http://www.wizards.com/magic/decks/2002regionals-midwest8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/2b/72/2b72bc727508dcf24681c0644526af8b91c6f551cd0ef98a59038f0e27be93ee.dec)

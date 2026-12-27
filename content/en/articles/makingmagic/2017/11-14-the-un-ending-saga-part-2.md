@@ -295,7 +295,7 @@ Until then, may you know the joy of finally doing something that you've talked a
 
 I'm joined by carpooling guest Mark Purvis, *Magic* senior brand director, to talk about how we took a product that no one at Wizards was asking for us to make, *Unstable*, and got it all the way to print.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork486_gettingunstablemade.mp3)
+[Download MP3 Format](https://media.ormos.uk/2d/ef/2def5b743ffc5a0f9b937458a4caa04b8dd6d8ead6420b4f21265beefbe5e82a.mp3)
 
  
 
@@ -307,8 +307,8 @@ I'm joined by carpooling guest Mark Purvis, *Magic* senior brand director, to ta
 
 An important skill is selling your ideas live in a meeting. In this podcast, I talk about how to deliver a good pitch.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork487_pitching.mp3)
+[Download MP3 Format](https://media.ormos.uk/70/69/706936ccab64de023afb83f4204a4f3de04cd8d6f309f52cf054126398101aa2.mp3)
 
-*   [**Episode 485**](http://media.wizards.com/2017/podcasts/magic/drivetowork485_hascon2017.mp3) HASCON 2017 (24.5 MB)
-*   [**Episode 484**](http://media.wizards.com/2017/podcasts/magic/drivetowork484_earlymagicevolution.mp3) Early *Magic* Evolution (22.2 MB)
-*   [**Episode 483**](http://media.wizards.com/2017/podcasts/magic/drivetowork483_ixalan_pt-3.mp3) *Ixalan*, Part 3 (21.0 MB)
+*   [**Episode 485**](https://media.ormos.uk/70/2d/702d4e6c4573dfff250d8b6bde81a9b9a1867f60f256258f58091226c9de0cfc.mp3) HASCON 2017 (24.5 MB)
+*   [**Episode 484**](https://media.ormos.uk/f6/0b/f60ba53b6002660dbc7622f8f9c274df2f4f03ee2cafe43a92d6b2e4b7450087.mp3) Early *Magic* Evolution (22.2 MB)
+*   [**Episode 483**](https://media.ormos.uk/c7/3a/c73a619f4d131eb95035bf00af5e4826bbee9f4d27c758e1ada42de9aabfc915.mp3) *Ixalan*, Part 3 (21.0 MB)

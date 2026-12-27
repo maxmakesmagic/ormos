@@ -62,13 +62,13 @@ The final title in the exciting trilogy dealing with the new Magic: The Gatherin
 
 **Downloadable FAQs**
 
-- [English](https://web.archive.org/web/20080512023803/http://www.wizards.com/dci/downloads/DISFAQ041306.doc)
+- [English](https://media.ormos.uk/c7/8c/c78c3df263e128bc586e8df1af454d9bf500ac440223e23c98e4ff159ebc7fa6.doc)
 
 ## Cardlists
 
 - [Sortable Spoiler](/sets/dissension/spoiler)
-- [Spoiler List](https://web.archive.org/web/20080512023803/http://www.wizards.com/magic/generic/cardlists/dissension_spoiler_en.txt)
-- [Checklist](https://web.archive.org/web/20080512023803/http://www.wizards.com/magic/generic/cardlists/dissension_checklist_en.txt)
+- [Spoiler List](https://media.ormos.uk/f4/12/f41224270e6167d937fd9f6bdfcab0ddbc7225357743eb0491560502e59ab26c.txt)
+- [Checklist](https://media.ormos.uk/0d/63/0d6318fb041aff5c8db0bb49db8686608dc51d15ba01a168011e2346b611041a.txt)
 
 **Preview Articles**
 

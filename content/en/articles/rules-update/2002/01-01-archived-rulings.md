@@ -197,7 +197,7 @@ render_recovery: []
 > 
 > The change means that Wormfang Crab can no longer remove itself from the game.
 
-"You can find the *Judgment* FAQ [here](https://web.archive.org/web/20020101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_JUD_FAQ.rtf).
+"You can find the *Judgment* FAQ [here](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf).
 
 "
 

@@ -888,7 +888,7 @@ This gets the nod over Krosan Colossus only because it's bigger, but both will d
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/serious/tf27_cliffdivers.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/f2/c4/f2c4e266ba102e97e06a7565e9044fc1ce712ddc273afdc2bc247875c12b3fd2.dec">Download deck file</a></p>
 </section>
 
 Get used to this phrase: "At the end of turn, Contested Cliffs your creature." Contested Cliffs turns any large beast into a multi-cannon, shooting everyone else with abandon. 

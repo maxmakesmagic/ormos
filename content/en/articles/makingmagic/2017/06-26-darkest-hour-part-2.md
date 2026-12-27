@@ -235,7 +235,7 @@ Until then, may you learn to cackle properly as your plans to dominate your oppo
 
 This podcast is the fourteenth in my 20-podcast series based on a GDC speech I gave in 2016 about 20 of the lessons I've learned designing *Magic* for 20 years. The lesson of this podcast is "Don't be afraid to be blunt."
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork446_20lessons_bluntness.mp3)
+[Download MP3 Format](https://media.ormos.uk/74/c0/74c0411b015d102d594460792285365bb76a78efed4334891370c5f930238af3.mp3)
 
  
 
@@ -247,8 +247,8 @@ This podcast is the fourteenth in my 20-podcast series based on a GDC speech I g
 
 *Magic* is just one of the games Wizards of the Coast has made. Today, I walk through the many, many others.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork447_otherwizardsgames_pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/15/bd/15bde60ec30320f538ee2b059d00107618589e692a40425690fc6cdf1ad20cf7.mp3)
 
-*   [**Episode 445**](http://media.wizards.com/2017/podcasts/magic/drivetowork445_frames.mp3) Frames (24.5 MB)
-*   [**Episode 444**](http://media.wizards.com/2017/podcasts/magic/drivetowork444_vanillamatters.mp3) Vanilla Matters (28.0 MB)
-*   [**Episode 443**](http://media.wizards.com/2017/podcasts/magic/drivetowork443_sparks.mp3) "Sparks" (27.0 MB)
+*   [**Episode 445**](https://media.ormos.uk/a7/1d/a71d5ce7948fbce080f116dec52ca3ad641c99ba3687111751b62dfa7d83eb20.mp3) Frames (24.5 MB)
+*   [**Episode 444**](https://media.ormos.uk/5f/fa/5ffaf2eb01666f7df346820fb3334803c40dd68e87d3a48a569ca574069d5e4b.mp3) Vanilla Matters (28.0 MB)
+*   [**Episode 443**](https://media.ormos.uk/5b/65/5b655cba75661bd0f4a57191ea3130df934d18d62303c73e9174055901c11278.mp3) "Sparks" (27.0 MB)

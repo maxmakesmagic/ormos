@@ -268,7 +268,7 @@ Until then, be careful who you ask to help you when you Kindslaver.
 
 I talk a lot about the process of creating what the cards do, but part of making *Magic* cards is also physically creating them. In this podcast, I talk about how we print *Magic* cards and what impact that has on designing them.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork492_printing.mp3)
+[Download MP3 Format](https://media.ormos.uk/01/c0/01c086f3aef33f3161cad75e33110c72d86d1c66d450860ceaaa37d83d67c10c.mp3)
 
  
 
@@ -280,8 +280,8 @@ I talk a lot about the process of creating what the cards do, but part of making
 
 This is the sixteenth installment in my "20 Lessons, 20 Podcasts" series where I talk about each of my lessons from my 2016 Game Developers Conference talk. In this podcast, I talk about the lesson "Be more afraid of boring your players than...
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork493_20lessons_challenging-players.mp3)
+[Download MP3 Format](https://media.ormos.uk/e5/7d/e57de972cacde896d06a46fa7f5647eb86d9c643e0d41be42346df0a17202a06.mp3)
 
-*   [**Episode 491**](http://media.wizards.com/2017/podcasts/magic/drivetowork491_beingspokesperson.mp3) Being Spokesperson (21.8 MB)
-*   [**Episode 490**](http://media.wizards.com/2017/podcasts/magic/drivetowork490_unstable_pt-3.mp3) *Unstable*, Part 3 (28.3 MB)
-*   [**Episode 489**](http://media.wizards.com/2017/podcasts/magic/drivetowork489_unstable_pt-2.mp3) *Unstable*, Part 2 (28.1 MB)
+*   [**Episode 491**](https://media.ormos.uk/40/03/4003bd569191647ca15b0b85c11e81cdac9082713ad171e413f3d2224ab3faeb.mp3) Being Spokesperson (21.8 MB)
+*   [**Episode 490**](https://media.ormos.uk/d9/d3/d9d34a2eb37a9b448780fa8a3cc701e17190fda0fef38d75fc126d26ebb470c6.mp3) *Unstable*, Part 3 (28.3 MB)
+*   [**Episode 489**](https://media.ormos.uk/57/39/5739bc25161348e77ae7e19b3332dc33ae8892bcc7125b356578798014642f9e.mp3) *Unstable*, Part 2 (28.1 MB)

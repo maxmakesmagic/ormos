@@ -93,7 +93,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** M12  
 **Twitter Hashtag:** #MTGM12
 
-[FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160718094531/http://archive.wizards.com/dci/downloads/MTGM12_FAQ_EN.rtf))
+[FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/4e/b4/4eb463bad376af7ce5401b6954c138133ab7a8936f43bde1aa2520faef397816.rtf))
 
 **Initial Concept and Game Design:** Mark Globus (lead), Doug Beyer, Aaron Forsythe, and Kenneth Nagle
 

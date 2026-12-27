@@ -326,14 +326,14 @@ Until then, may your conflicts be as interesting as your philosophies.
 
 * * *
 
-**"[Drive to Work #382—Mirrodin Showdown](http://media.wizards.com/2016/podcasts/magic/drivetowork382_mirrodinshowdown.mp3)"**
+**"[Drive to Work #382—Mirrodin Showdown](https://media.ormos.uk/15/8b/158b27f3876f208c65bd7288b2722551c90e1ec293f27bf6c7877dab2afccc20.m4a)"**
 
 My "Ravnica Showdown" podcast was so popular I've decided to have another one, this time pitting the mechanics of the original *Mirrodin* block against the mechanics of the *Scars of Mirrodin* block. Who wins? Check it out and see.
 
-**"[Drive to Work #383—20 Lessons: Customization](http://media.wizards.com/2016/podcasts/magic/drivetowork383_customization.mp3)"**
+**"[Drive to Work #383—20 Lessons: Customization](https://media.ormos.uk/9b/88/9b884a9588134943c843a7ac5e2c6cb5678babb8dcbb2cedb2686f36d7ad9949.m4a)"**
 
 This is number nine in my 20-part series "20 Lessons, 20 Podcasts" based on my GDC speech. (The three articles I wrote based on this speech can be read [here](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [here](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [here](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3).) In this podcast, I talk about why it's so important to let your players have an input into what they're playing.
 
-*   [**Episode 381**](http://media.wizards.com/2016/podcasts/magic/drivetowork381_cardconcepting.mp3) Card Concepting (25.0 MB)
-*   [**Episode 380**](http://media.wizards.com/2016/podcasts/magic/drivetowork380_quickcreativity.mp3) Quick Creative (24.7 MB)
-*   [**Episode 379**](http://media.wizards.com/2016/podcasts/magic/drivetowork379_replieswithrachel2.mp3) Replies with Rachel #2 (26.6 MB)
+*   [**Episode 381**](https://media.ormos.uk/8e/2a/8e2a78f705ab06a9a4bd25ab0809350bab9ae64275ba298961a68ab83ff9ae5e.m4a) Card Concepting (25.0 MB)
+*   [**Episode 380**](https://media.ormos.uk/9d/b7/9db74d05f6a8977e84012fab945fd7e3cdac7cfbdfc41640bbb1ad7b224811b6.m4a) Quick Creative (24.7 MB)
+*   [**Episode 379**](https://media.ormos.uk/15/86/1586a4c8bc00ffb8ab055f9f174190c40ff09b569e534d1d7c476cc5252a1177.m4a) Replies with Rachel #2 (26.6 MB)

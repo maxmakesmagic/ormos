@@ -129,7 +129,9 @@ The builder indexes table rows directly from the articles in all three histories
 
 `data/media-urls.jsonl` records public destinations for historical image and media URLs. Each line contains `original_url`, `target_url`, and `kind`. An original URL can have several entries when the archive holds different versions.
 
-For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. This lets the builder repair links to the full image without changing inline thumbnails.
+When a Wizards or Wayback link maps to one file on `media.ormos.uk`, use the full Ormos URL in the Markdown. Keep the link text and any fragment, such as `#page=4`. Use the same URL in clickable menus. Keep the original URLs in the media map and source citations. Leave the link in place if the map has no Ormos copy or several possible destinations.
+
+For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. Link to the full image on `i.ormos.uk` only when the map gives one download URL. Leave inline images and thumbnails alone.
 
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
 
@@ -149,7 +151,7 @@ Open the file before you decide where to record it. A Wayback capture can return
 
 The `media-review` artifact lists other downloads that still need review, such as Word documents and deck files. Each row gives the original URL, an example link and the Markdown file that contains it. These links do not block a build.
 
-Keep the original video link and label in the article. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
+For videos, link to the original MP4 on `media.ormos.uk`. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
 
 Add a matching record to `data/video-transcripts.json` for each video. Use `transcribed` for timed captions and searchable text, `no_speech` for clips without dialogue, and `unavailable` when the speech is unclear. For clips without captions, set both checksums to `null`. If you cannot identify the language, set `locale` to `null`.
 
@@ -192,7 +194,7 @@ Set `released` to the date the product went on sale, for example `released: '200
 
 Host set images on `i.ormos.uk` and use their full URLs in the Markdown and page headers. Set `art` to the original artwork and `thumb` to the directory thumbnail when available. The directory uses `art` if you omit `thumb`.
 
-Put the product page in `index.md`. For a separate launch site, use `minisite/index.md` and put its other pages in the same directory. Use `book.md` for a novel’s product page and `primer.md` for a rules primer. Keep the original Wizards links for downloads in the Markdown. Record verified copies on `media.ormos.uk` in `data/media-urls.jsonl`. Give each page a label. Record the original URL, capture date, capture link and source hash under `source`. Use `aliases` for other Wizards URLs that led to the same page. If Wizards reused a URL across releases, set `dated_only: true` under `source` and include the dated `wayback_url`. This keeps links without a date from pointing to the wrong release.
+Put the product page in `index.md`. For a separate launch site, use `minisite/index.md` and put its other pages in the same directory. Use `book.md` for a novel’s product page and `primer.md` for a rules primer. Give each page a label. Record the original URL, capture date, capture link and source hash under `source`. Use `aliases` for other Wizards URLs that led to the same page. If Wizards reused a URL across releases, set `dated_only: true` under `source` and include the dated `wayback_url`. This keeps links without a date from pointing to the wrong release.
 
 If the Card Set Archive article exists in `content/`, set `archive` to its public path. The builder uses the article as the main page if there is no product page. Otherwise it adds the article at `/sets/<slug>/archive`. Keep the original article in its column. Save a separately restored archive page as `archive.md` only if there is no article.
 
@@ -204,7 +206,7 @@ For an illustrated menu, record the image dimensions and clickable areas under `
 
 Link to the Flash player at `/flash/<sha256>` from any page that uses it. The player lists the pages that link to it, including illustrated menus. A link and an embedded player on the same page produce one return link.
 
-Keep the original download links for text card lists, translated rules primers and sample chapters. Before you add a copy to the media map, make sure that its bytes match the archived file and that the file opens in the expected format.
+Follow the [media link instructions](#media-links) for text card lists, translated rules primers and sample chapters. Before you add a copy to the media map, make sure that its bytes match the archived file and that the file opens in the expected format.
 
 ## Restore a crossword
 

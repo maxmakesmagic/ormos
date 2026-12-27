@@ -220,10 +220,10 @@ This podcast is another in my "Top 10" series. Today I talk about my Top 10 favo
 
 I chaperoned my eldest daughter, Rachel, at VidCon 2016. In this podcast I explain what the con is and the lessons I learned from it that will affect how I do my job making *Magic*.
 
-*   [**Episode 355**](http://media.wizards.com/2016/podcasts/magic/drivetowork355_vidcon2016.mp3) VidCon 2016 (14.7 MB)
-*   [**Episode 354**](http://media.wizards.com/2016/podcasts/magic/drivetowork354_top10cards.mp3) Top 10 Cards (16.9 MB)
-*   **[Episode 353](http://media.wizards.com/2016/podcasts/magic/drivetowork353_2014.mp3)** 2014 (20.1 MB)
-*   **[Episode 352](http://media.wizards.com/2016/podcasts/magic/drivetowork352_vocabulary.mp3)** Vocabulary (18.0 MB)
-*   [**Episode 351**](http://media.wizards.com/2016/podcasts/magic/drivetowork351_replieswithrachel1.mp3) Replies with Rachel #1 (20.4 MB)
+*   [**Episode 355**](https://media.ormos.uk/2c/9c/2c9cbbebffd1718b188b4e319577836e651eae7f4e0b956771b989e4c2b530f9.mp3) VidCon 2016 (14.7 MB)
+*   [**Episode 354**](https://media.ormos.uk/79/db/79db50873db2b528486196034b520a73a43c4d91e9d9c2ee209a2feb1a85cfbd.mp3) Top 10 Cards (16.9 MB)
+*   **[Episode 353](https://media.ormos.uk/d0/23/d0235bedee6f521c75824312bd9e4559e14a6468a0e5d761ca16111f8e2e61ed.mp3)** 2014 (20.1 MB)
+*   **[Episode 352](https://media.ormos.uk/84/89/84896bdf5a6c67b491c6f9686fed141f0a5f607be697ee2c5893ed263b033a6a.mp3)** Vocabulary (18.0 MB)
+*   [**Episode 351**](https://media.ormos.uk/b1/3b/b13b41726b46fdb6abecb388abe5912ac64c9a1892ddda93a12f849eb91027c3.mp3) Replies with Rachel #1 (20.4 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

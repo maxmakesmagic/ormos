@@ -935,7 +935,7 @@ Little did I know when I started out to do a podcast on *Innistrad* how many wee
 
   
 
-*   [**Episode 20**](https://web.archive.org/web/20130809000000/http://media.wizards.com/podcasts/magic/drivetoworkep20_lvbdooap7o.mp3%20): *Innistrad Part 2* (14.6 MB)
+*   [**Episode 20**](https://media.ormos.uk/71/47/7147ec92368a7b8f98fb84531bbc9f7c392bb418aa8734b6f1844e648dd7008a.mp3): *Innistrad Part 2* (14.6 MB)
 
 Last week's podcast was about *Innistrad*, **Magic**'s take on the horror genre. I didn't finish, so this week is more on *Innistrad*. 
 

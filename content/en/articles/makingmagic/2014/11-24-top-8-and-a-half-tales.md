@@ -482,10 +482,10 @@ This podcast is a spiritual sequel to a podcast called "[Tales from the Boat](ht
 
 This is the first podcast in a now ongoing 10-part series called "10 Things Every Game Needs," based on my [article](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2) and [podcast](https://web.archive.org/web/20141124000000/http://www.wizards.com/drivetoworkpodcast.xml) of the same name. Each podcast, I go in depth on one aspect. For the first one, I talk all about the needs of a game having a goal or goals.
 
-*   [**Episode 177**](http://media.wizards.com/2014/podcasts/magic/drivetowork177_10thingsgoal.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)
-*   [**Episode 176**](http://media.wizards.com/2014/podcasts/magic/drivetowork176_talesfromeurope.mp3) : Tales from Europe (23.5 MB)
-*   [**Episode 175**](http://media.wizards.com/2014/podcasts/magic/drivetowork175_exploratorydesign.mp3) : Exploratory Design (19.5 MB)
-*   [**Episode 174**](http://media.wizards.com/2014/podcasts/magic/drivetowork174_meetingexpectations.mp3) : Meeting Expectations (15.0 MB)
-*   [**Episode 173**](http://media.wizards.com/2014/podcasts/magic/drivetowork173_whiteblue.mp3) : White-Blue (14.2 MB)  
+*   [**Episode 177**](https://media.ormos.uk/bd/92/bd922e4e256a3e224e9d4fba22fa215d771dcde83dbf2de57be54126f9840a9f.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)
+*   [**Episode 176**](https://media.ormos.uk/98/f7/98f7aed26b409f1cdfeea15d75f7cc3d0061fba65fabdaa3aa94561faae73600.mp3) : Tales from Europe (23.5 MB)
+*   [**Episode 175**](https://media.ormos.uk/aa/d4/aad4c6cdb5f5e4bbdf81ba1852d97f3ee0c6be62b34e078a1ee0627f25b78528.mp3) : Exploratory Design (19.5 MB)
+*   [**Episode 174**](https://media.ormos.uk/b7/71/b7712ceebeabe53595a997c8d608f3566f9f558033c6e5e3ad57aeb03c1b66a4.mp3) : Meeting Expectations (15.0 MB)
+*   [**Episode 173**](https://media.ormos.uk/da/72/da72f139721a0fb16c67aaa0015626f3ca8e88a96e6578ccf358446d3f7cfffe.mp3) : White-Blue (14.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -238,7 +238,7 @@ Until then, may your task be slightly easier than getting historic to print.
 
 Having just read 94 design tests for the GDS3, I spend a podcast talking about many of the common mistakes novice designers make.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork525_rookiemistakes.mp3)
+[Download MP3 Format](https://media.ormos.uk/9f/87/9f87ad48f41c29f38fc831f106c62da6df40cea2ac54c417c134fe641d5e21d2.mp3)
 
  
 
@@ -250,11 +250,11 @@ Having just read 94 design tests for the GDS3, I spend a podcast talking about m
 
 I finally get around to the third and final set in original *Ravnica* block, *Dissension*. This is part one of three, where I share many card-by-card design stories from the set.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork526_dissension_pt1.mp3)
+[Download MP3 Format](https://media.ormos.uk/f9/b3/f9b3f2fc8215d7a70286d4fa2477bbfc1c00c4494c63c85d1966966f50646666.mp3)
 
-*   [**Episode 524**](https://media.wizards.com/2018/podcasts/magic/drivetowork524_gds3t3.mp3) GDS3, Trial 3
-*   [**Episode 523**](https://media.wizards.com/2018/podcasts/magic/drivetowork523_gds3t2p3.mp3) GDS3, Trial 2, Part 1
-*   [**Episode 522**](https://media.wizards.com/2018/podcasts/magic/drivetowork522_gds3t2p2.mp3) GDS3, Trial 2, Part 2
+*   [**Episode 524**](https://media.ormos.uk/b4/4d/b44d739aee1e0a07728ac87774ca533b64c89bb21391cfc23f0363f09b133caa.mp3) GDS3, Trial 3
+*   [**Episode 523**](https://media.ormos.uk/2c/ad/2cadaebbedab47fa7e773c8ab64ddfbf15f3e431c951568d8dc621dcf36502a2.mp3) GDS3, Trial 2, Part 1
+*   [**Episode 522**](https://media.ormos.uk/cf/ec/cfec374ff96a4b658298936ff41e19d4b4104fdd93763bbc4fe1f7179f609aa0.mp3) GDS3, Trial 2, Part 2
 
 [![](https://i.ormos.uk/8a/fa/8afac255a84978a093e069b3bffcb85eb70a78b32d2c2dd689c914a6e5751a10.jpg)![](https://i.ormos.uk/71/ea/71eadf53362509a5343ab7e8e9370de0c1b4fe06bcb60c28620dc4a517401bd7.jpg)![](https://i.ormos.uk/39/d9/39d9440172c449cbf72532b53b5e56cca52a3cec9bd3932731e3c0ce16406042.jpg)](https://web.archive.org/web/20180409000000/https://magic.wizards.com/en/products/Buy-a-Box/)
 

@@ -850,11 +850,11 @@ Listed below are notable decklists from Antoine Ruel's Pro Tour career.
 ### Video
 
   
- [Pro Tour–Los Angeles 2005 Finals](http://webcast2.wizards.com/05losangeles/sunday/ptla_final.wmv.zip): Antoine Ruel vs. Billy Moreno (101 MB WMP zip)  
-[Pro Tour–Los Angeles 2005 Semfinals, Part I](http://webcast2.wizards.com/05losangeles/sunday/ptla_sf1.wmv.zip) (75 MB WMP zip)  
-[Pro Tour–Los Angeles 2005 Semifinals, Part II](http://webcast2.wizards.com/05losangeles/sunday/ptla_sf2.wmv.zip) (84 MB WMP zip)  
-[Pro Tour–Los Angeles 2005 Quarterfinals, Part I](http://webcast2.wizards.com/05losangeles/sunday/ptla_qf1.wmv.zip) (80 MB WMP zip)  
-[Pro Tour–Los Angeles 2005 Quarterfinals, Part II](http://webcast2.wizards.com/05losangeles/sunday/ptla_qf2.wmv.zip) (60 MB WMP zip)  
+ [Pro Tour–Los Angeles 2005 Finals](https://media.ormos.uk/29/8f/298fcdd45021bb316378e8f2cc4447327651372d7ce425a230dccd140a7b2fd4.mp4): Antoine Ruel vs. Billy Moreno (101 MB WMP zip)  
+[Pro Tour–Los Angeles 2005 Semfinals, Part I](https://media.ormos.uk/59/10/591072d42ca496d2d1e45877f24155a6e261d5ae14d54d5f54f77a361b111701.mp4) (75 MB WMP zip)  
+[Pro Tour–Los Angeles 2005 Semifinals, Part II](https://media.ormos.uk/b1/a0/b1a0146d83309b80f7d78fc9d73a2940131e5dba5c54a87e57a366223160cb74.mp4) (84 MB WMP zip)  
+[Pro Tour–Los Angeles 2005 Quarterfinals, Part I](https://media.ormos.uk/f2/a7/f2a7d607b146312b97ac22dfe304ba1e7dd3593922df7641fcf2630b1f71abc3.mp4) (80 MB WMP zip)  
+[Pro Tour–Los Angeles 2005 Quarterfinals, Part II](https://media.ormos.uk/74/18/7418b5e3962454f0b8e945f65ccf0b020d3d5266cae63bc7c379dd087d00477e.mp4) (60 MB WMP zip)  
 [Pro Tour–San Diego 2004 Finals Game 1](https://media.ormos.uk/df/83/df83cef6f2147d41934c172c650c25acef7b0f3ec992e6191c2983f63988cbeb.mp4): Antoine Ruel vs. Nicolai Herzog (15.9 MB Quicktime/Zip)  
 [Pro Tour–San Diego 2004 Finals Game 2](https://media.ormos.uk/c8/ae/c8aeba55e93263647d98342d4474723fc5e08de7ea866a1e8fdfd5fa286c775d.mp4): Antoine Ruel vs. Nicolai Herzog (12.6 MB Quicktime/Zip)  
 [Pro Tour–San Diego 2004 Finals Game 3](https://media.ormos.uk/72/ea/72eaf1bea656d23b221ccfe99e6aeea417b64df5b7dae0a04bb59b1d787191de.mp4): Antoine Ruel vs. Nicolai Herzog (26.3 MB Quicktime/Zip)  

@@ -25,7 +25,7 @@ art_source: https://media.wizards.com/2018/images/magic/GRN/featured/en_oc8wMFOz
 aliases:
 - https://magic.wizards.com/en/products/guilds-ravnica#quiz
 ---
-[Watch the video](https://web.archive.org/web/20180907061255/https://magic.wizards.com/sites/mtg/files/SkQ9pRVwjT.mp4)
+[Watch the video](https://media.ormos.uk/eb/ef/ebef75a4782a7c3d8a958833a8e31c94e1ecd2237354c3ea26e9f4cdfd85cfbf.mp4)
 
 ## Stand with your Guild Prerelease September 29-30, 2018 | On Sale October 5, 2018 | #MTGGRN
 

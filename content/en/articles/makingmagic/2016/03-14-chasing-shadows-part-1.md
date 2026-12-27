@@ -293,10 +293,10 @@ This is part five of a six-part series on the design of *Magic*'s very first set
 
 This is part six of a six-part series on the design of *Magic*'s very first set.
 
-*   [**Episode 313**](http://media.wizards.com/2016/podcasts/magic/drivetowork313_limitededitionpart6.mp3) *Limited Edition*, Part 6 (16.0 MB)
-*   [**Episode 312**](http://media.wizards.com/2016/podcasts/magic/drivetowork312_limitededitionpart5.mp3) *Limited Edition*, Part 5 (15.9 MB)
-*   [**Episode 311**](http://media.wizards.com/2016/podcasts/magic/drivetowork311_limitededitionpart4.mp3) *Limited Edition*, Part 4 (16.4 MB)
-*   [**Episode 310**](http://media.wizards.com/2016/podcasts/magic/drivetowork310_traveling.mp3) Traveling (20.2 MB)
-*   [**Episode 309**](http://media.wizards.com/2016/podcasts/magic/drivetowork309_limitededitionpart3.mp3) *Limited Edition*, Part 3 (14.7 MB)
+*   [**Episode 313**](https://media.ormos.uk/4d/b3/4db3e6e2129bf06dc460033b9455777a82ae907be2eb024f94e66ce49f0b5c5c.mp3) *Limited Edition*, Part 6 (16.0 MB)
+*   [**Episode 312**](https://media.ormos.uk/16/cc/16cc8f872ac8a61fe09e720e98277b5b2b745e1f0039679119cb281e8f162098.mp3) *Limited Edition*, Part 5 (15.9 MB)
+*   [**Episode 311**](https://media.ormos.uk/09/4a/094a0632e580e5cb364b5445dcdfafe401fcf1315ba9cabac8d14875d8f3ae5d.mp3) *Limited Edition*, Part 4 (16.4 MB)
+*   [**Episode 310**](https://media.ormos.uk/17/76/1776d9d52e19173dd983b6e2ba3248facb9c5e4a43f7fa0460057878c5e158b6.mp3) Traveling (20.2 MB)
+*   [**Episode 309**](https://media.ormos.uk/9c/c3/9cc38aa9e7931466809f1de95801c9d6bbaa1b2b697b9f17afe21269c32ea0f1.mp3) *Limited Edition*, Part 3 (14.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

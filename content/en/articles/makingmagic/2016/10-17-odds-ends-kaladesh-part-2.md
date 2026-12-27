@@ -228,14 +228,14 @@ Join me next week for *Commander (2016 Edition)* previews. The third and final "
 
 * * *
 
-**"[Drive to Work #374—Discontinued Rules](http://media.wizards.com/2016/podcasts/magic/drivetowork374_discontinuedrules.mp3)"**
+**"[Drive to Work #374—Discontinued Rules](https://media.ormos.uk/02/cc/02cc414050cc170e784334f70e9b483dc198fd2ef404198653e4663a059276d4.m4a)"**
 
 In this podcast, I talk about many of the rules that *Magic* has abandoned over the years—everything from mana burn to artifacts turning off when tapped. Join me for a trip through history as I explain many rules you might not have known ever existed (or have played with if you're an old-timer).
 
-**"[Drive to Work #375—20 Lessons: Details Matter](http://media.wizards.com/2016/podcasts/magic/drivetowork375_detailsmatter.mp3)"**
+**"[Drive to Work #375—20 Lessons: Details Matter](https://media.ormos.uk/e9/73/e97391df6da32c20b81f6945e259f701a2fe4c52aace059ce6c69b73365537f6.m4a)"**
 
 This is my eighth podcast in my "20 Lessons, 20 Podcasts" series where I go in depth on each of the twenty lessons I talk about in my "Twenty Years, Twenty Lessons" speech I gave at this year's Game Developers Conference. I also covered the same topic in a [three](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1)-[part](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2) [column](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3) earlier this year. In this podcast, I explore why details are important and how they can help your players fall in love with your game.
 
-*   [**Episode 373**](http://media.wizards.com/2016/podcasts/magic/drivetowork373_perspective.mp3) Perspective (20.7 MB)
-*   [**Episode 372**](http://media.wizards.com/2016/podcasts/magic/drivetowork372_phyrexians.mp3) Phyrexians (20.6 MB)
-*   [**Episode 371**](http://media.wizards.com/2016/podcasts/magic/drivetowork371_sixages.mp3) 20 Lessons: Six Ages of Design (19.2 MB)
+*   [**Episode 373**](https://media.ormos.uk/04/b9/04b9bfbd5e72e5f211059dc22b471a4999eb0e5661b1fc1aebaf0e562c3841df.m4a) Perspective (20.7 MB)
+*   [**Episode 372**](https://media.ormos.uk/6b/a1/6ba126708cfcb9cd4c09640c0a45d2168571fea94a9e13fc3d60ffe7cde9bb75.m4a) Phyrexians (20.6 MB)
+*   [**Episode 371**](https://media.ormos.uk/89/f4/89f41359844158f273f99a9cdb40a2f165e9d3adf6da681d8a299ac848aa259d.m4a) 20 Lessons: Six Ages of Design (19.2 MB)

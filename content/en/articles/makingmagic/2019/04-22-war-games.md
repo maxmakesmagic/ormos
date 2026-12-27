@@ -226,7 +226,7 @@ Until then, may you create some *War of the Spark* stories of your own.
 
 This is another in my "Designing \_\_\_\_\_" series where I walk through making basic effects. In this podcast, I talk about making all the various destruction cards.
 
-[Listen and read the transcript](/podcasts/8c922d41da0a804442123b8a7c3406d23a66cbcb844f687426904d5d04e4eb24) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork629_designingdestruction_YiP3L2i9.mp3)
+[Listen and read the transcript](/podcasts/8c922d41da0a804442123b8a7c3406d23a66cbcb844f687426904d5d04e4eb24) · [Download MP3 Format](https://media.ormos.uk/8c/92/8c922d41da0a804442123b8a7c3406d23a66cbcb844f687426904d5d04e4eb24.mp3?download=1)
 
   
 
@@ -238,8 +238,8 @@ This is another in my "Designing \_\_\_\_\_" series where I walk through making 
 
 Based on my previous article, I explain why we just can't do some of the things fans request for *Magic*.
 
-[Listen and read the transcript](/podcasts/1dfb1e9bd51d5dd298ab57ba73f704124f2bc471cbdce032ec6eb99acfc3ba96) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork630_fiverequestsiignore_fj7U8IiL.mp3)
+[Listen and read the transcript](/podcasts/1dfb1e9bd51d5dd298ab57ba73f704124f2bc471cbdce032ec6eb99acfc3ba96) · [Download MP3 Format](https://media.ormos.uk/1d/fb/1dfb1e9bd51d5dd298ab57ba73f704124f2bc471cbdce032ec6eb99acfc3ba96.mp3?download=1)
 
-*   [**Episode 628**](/podcasts/f62d199602ecde151ba989e6f450837f32292bdafd1fdfaaa2948d8925826b11) Greg Weisman · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork628_gregweisman_sdf8ds93.mp3)
-*   [**Episode 627**](/podcasts/4c76121cd7152f74e137c632a88edc66c2a7c558a4d549405494afe759c53845) Empathy · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork627_empathy_h89H2iJa.mp3)
-*   [**Episode 626**](/podcasts/844b05c398c28c8b7e95ef2a21888e09e712c9abcc703e730aa8ef61e8ffb4bf) *Magic* Golden Rules · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork626_magicgoldenrules_u2U5gSjI.mp3)
+*   [**Episode 628**](/podcasts/f62d199602ecde151ba989e6f450837f32292bdafd1fdfaaa2948d8925826b11) Greg Weisman · [MP3](https://media.ormos.uk/f6/2d/f62d199602ecde151ba989e6f450837f32292bdafd1fdfaaa2948d8925826b11.mp3?download=1)
+*   [**Episode 627**](/podcasts/4c76121cd7152f74e137c632a88edc66c2a7c558a4d549405494afe759c53845) Empathy · [MP3](https://media.ormos.uk/4c/76/4c76121cd7152f74e137c632a88edc66c2a7c558a4d549405494afe759c53845.mp3?download=1)
+*   [**Episode 626**](/podcasts/844b05c398c28c8b7e95ef2a21888e09e712c9abcc703e730aa8ef61e8ffb4bf) *Magic* Golden Rules · [MP3](https://media.ormos.uk/84/4b/844b05c398c28c8b7e95ef2a21888e09e712c9abcc703e730aa8ef61e8ffb4bf.mp3?download=1)

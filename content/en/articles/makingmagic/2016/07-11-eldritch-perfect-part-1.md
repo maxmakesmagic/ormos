@@ -204,10 +204,10 @@ Inspired by an [article by Brian David-Marshall](/en/articles/feature/2016/12-29
 
 Based on a request from my blog, this podcast talks about the things I learned from my days of doing stand-up comedy and how those lessons affect how I design *Magic*.
 
-*   **[Episode 347](http://media.wizards.com/2016/podcasts/magic/drivetowork347_standupcomedy.mp3)** Stand-up Comedy (19.3 MB)
-*   [**Episode 346**](http://media.wizards.com/2016/podcasts/magic/drivetowork346_historyoflimited.mp3) History of Limited (17.5 MB)
-*   [**Episode 345**](http://media.wizards.com/2016/podcasts/magic/drivetowork345_20lessons_resonance.mp3) Twenty Lessons: Resonance (15.4 MB)
-*   [**Episode 344**](http://media.wizards.com/2016/podcasts/magic/drivetowork344_urzassagapart4.mp3) *Urza's Saga*, Part 4 (24.9 MB)
-*   **[Episode 343](http://media.wizards.com/2016/podcasts/magic/drivetowork343_urzassagapart3.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
+*   **[Episode 347](https://media.ormos.uk/66/e0/66e0db6ce1ec69d5a2081353f08f01f93526165ed906308f9113a4143c09b177.mp3)** Stand-up Comedy (19.3 MB)
+*   [**Episode 346**](https://media.ormos.uk/d6/8c/d68ca1dc1f40372db73fbd6495dc1d10e71cb5fea57e21de2dba6ca36d6c25a8.mp3) History of Limited (17.5 MB)
+*   [**Episode 345**](https://media.ormos.uk/98/97/9897a44f9498569dc3a2b352cf4459bad9a3cf777ba72492a672a41a684d11dd.mp3) Twenty Lessons: Resonance (15.4 MB)
+*   [**Episode 344**](https://media.ormos.uk/58/6d/586d1edea2218057c715239ce62126929d2af93c707b537c3bcd0c53c4e384e8.mp3) *Urza's Saga*, Part 4 (24.9 MB)
+*   **[Episode 343](https://media.ormos.uk/26/90/2690e310a85c6d49881f16d0a8ca70926ecb0d1aebe24e95d53b9bd8772a5d33.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

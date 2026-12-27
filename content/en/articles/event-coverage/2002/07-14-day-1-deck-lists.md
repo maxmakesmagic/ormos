@@ -123,7 +123,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-ruel_antoine.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3f/68/3f68d9b590bf5802bf5bf936099add0a2d8ae254087e3a7f2f1241eea29da423.dec)
 
 <section class="archive-deck" data-deck id="carlos_jabaiano_romao">
 <h2>Carlos &quot;Jabaiano&quot; Romao</h2>
@@ -192,7 +192,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-romao_carlos.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/bf/26/bf26e069bd7d2d0b0f19690a165fdb81bd15d71153993b3ee8a29d4b7c5ff114.dec)
 
 <section class="archive-deck" data-deck id="steven_omahoney-schwartz">
 <h2>Steven O'Mahoney-Schwartz</h2>
@@ -266,7 +266,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-oms_steven.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f1/22/f1224e250eefd939667abf4198ce0956970b2ddcc76bbccdd6c670f40ae21a43.dec)
 
 <section class="archive-deck" data-deck id="caio_da_silva">
 <h2>Caio da Silva</h2>
@@ -328,7 +328,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-dasilva_caio.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/2e/ff/2eff3bd841e9f342fcbfb219e4e449bd6dc910781faa9eb476300c75fd07726d.dec)
 
 <section class="archive-deck" data-deck id="luis_massaro">
 <h2>Luis Massaro</h2>
@@ -403,7 +403,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-massaro_luis.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1a/e6/1ae6f27d7fa9a72fedca96e22f25d30e7cb7840fb451a10d5a1bed204da57d8a.dec)
 
 <section class="archive-deck" data-deck id="bernardo_cabral">
 <h2>Bernardo Cabral</h2>
@@ -476,7 +476,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-cabral_bernardo.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/44/ad/44adb726b5b915dab1996acebc6ede45f90c284064b9a1bcc8e8bc4647b6e611.dec)
 
 <section class="archive-deck" data-deck id="michael_pustilnik">
 <h2>Michael Pustilnik</h2>
@@ -557,7 +557,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-pustilnik_michael.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8b/11/8b11a1eaae7912d600970486ecc12bfa9513e46a3c3877fa683ec026e3e3a57b.dec)
 
 <section class="archive-deck" data-deck id="rodrigo_castro">
 <h2>Rodrigo Castro</h2>
@@ -625,7 +625,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-castro_rodrigo.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/97/77/9777e1887fa0d7f5b43d35b2c04dcb94a9c280e85807777a4f47c842166449cb.dec)
 
 <section class="archive-deck" data-deck id="leopoldo_martins">
 <h2>Leopoldo Martins</h2>
@@ -693,7 +693,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-martins_leopoldo.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/7a/89/7a895e0087a711aa6cdb9c50ce05008a7f86ec8c61624cd36289f9919bb1db0b.dec)
 
 <section class="archive-deck" data-deck id="julian_brown-santirso">
 <h2>Julian Brown-Santirso</h2>
@@ -765,7 +765,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-brownsantirso_julian.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c4/5d/c45d5668c07100bd66b26b6c9b8098fdb66f45aa1e09932b845065b9fd6cb789.dec)
 
 <section class="archive-deck" data-deck id="raphael_gunther">
 <h2>Raphael Gunther</h2>
@@ -827,7 +827,7 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-gunther_raphael.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/00/f8/00f8931fa8ca1d09100f7806c5c69290b2d86ee554955dfac3df20e1dd34db36.dec)
 
 <section class="archive-deck" data-deck id="guilherme_svaldi">
 <h2>Guilherme Svaldi</h2>
@@ -904,4 +904,4 @@ We all know this is the reason you are checking the coverage. You want to know w
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020714000000/http://archive.wizards.com/default.asp?x=magic/decks/gpsp02-svaldi_guilherme.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/5a/8b/5a8b95230be13bc566efd6bd4fbccc80bf7d931a9a0d6a0338e6d5e736b3baa3.dec)

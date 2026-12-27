@@ -66,7 +66,7 @@ render_recovery: []
 Document last modified July 12, 2016.
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20160822000000/http://media.wizards.com/2016/downloads/CN2_Release_Notes/EN_MTGCN2_ReleaseNotes.docx) | [中国话,汉语;中文](https://web.archive.org/web/20160822000000/http://media.wizards.com/2016/downloads/CN2_Release_Notes/CS_MTGCN2_ReleaseNotes.docx) | [日本語](https://web.archive.org/web/20160822000000/http://media.wizards.com/2016/downloads/CN2_Release_Notes/JP_MTGCN2_ReleaseNotes.docx)
+[English](https://media.ormos.uk/25/27/2527470ce60a5e2f9293751575486ee16b5838a4f900030aeb87330ccb3a7178.docx) | [中国话,汉语;中文](https://media.ormos.uk/bc/12/bc12db4736218266efd4f76c84505aabfdb92cfaa892caed47eaba4401a479be.docx) | [日本語](https://media.ormos.uk/c6/8e/c68e59cef306e60939017b38296484234aa794895c0484d50e41dca904dc5270.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [**Wizards.com/CustomerService**](https://web.archive.org/web/20160822000000/http://www.wizards.com/CustomerService).
 

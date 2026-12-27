@@ -202,10 +202,10 @@ This is the sixth and final part of my series on the design of *Dragons of Tarki
 
 Three different times during my 20 years at Wizards, I had to dress up as an animal for work. This podcast tells those three stories.
 
-*   [**Episode 295**](http://media.wizards.com/2016/podcasts/magic/drivetowork295_chickenrabbitdonkey.mp3) Chicken Rabbit Donkey (22.1 MB)
-*   [**Episode 294**](http://media.wizards.com/2016/podcasts/magic/drivetowork294_dragonsoftarkirpart6.mp3) *Dragons of Tarkir*, Part 6 (25.4 MB)
-*   [**Episode 293**](http://media.wizards.com/2015/podcasts/magic/drivetowork293_dragonsoftarkirpart5.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
-*   [**Episode 292**](http://media.wizards.com/2015/podcasts/magic/drivetowork292_dragonsoftarkirpart4.mp3) *Dragons of Tarkir*, Part 4 (18.2 MB)
-*   [**Episode 291**](http://media.wizards.com/2015/podcasts/magic/drivetowork291_livelikeagamer.mp3) Live Life Like a Gamer (14.9 MB)
+*   [**Episode 295**](https://media.ormos.uk/53/30/5330bac02dda3fd2a4b37f995845343f8cd93872b92f66a0fcbdb07e821e2289.mp3) Chicken Rabbit Donkey (22.1 MB)
+*   [**Episode 294**](https://media.ormos.uk/a0/45/a045e09730d1377c828165e8629ab3aefb8f9e326bdea22dab1c105a27c4d01d.mp3) *Dragons of Tarkir*, Part 6 (25.4 MB)
+*   [**Episode 293**](https://media.ormos.uk/4c/43/4c43df196611ba39d8f9cce810b7f50612ae6ade8d532746bd3845eb8453cc29.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
+*   [**Episode 292**](https://media.ormos.uk/60/c6/60c62f32bb3927254f72871714fc752d986b140c84bbd14ea4458f4c2c13228b.mp3) *Dragons of Tarkir*, Part 4 (18.2 MB)
+*   [**Episode 291**](https://media.ormos.uk/66/69/6669c553db79ffbbcb764730c52778d340be8c8aea01f29cfa7328c1a83ab15f.mp3) Live Life Like a Gamer (14.9 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

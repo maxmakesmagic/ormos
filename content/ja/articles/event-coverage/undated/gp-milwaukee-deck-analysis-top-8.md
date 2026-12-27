@@ -934,7 +934,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
 4 位に終わった Neil Reeves（聞き慣れない名前かもしれないが、彼はプロツアー・サンディエゴで 7 位入賞を果たしている） が使用したのはクローシスカラーのサイカトグ。
 
@@ -1001,7 +1001,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec)
 
 "Super Grow" で GP Houston 以降のエクステンデッドメタゲームを一変させた Brian "Dragon Lord" Kibler は意外にも普通のサイカトグを持ち込んできていた。  
  Kibler が普通のデッキをプレイ。これは事件だ。
@@ -1070,7 +1070,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-cassell_steve.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f5/1d/f51dd75e69e734197005e28fb6e5084d8c817b0f078771b5f17f47561a682593.dec)
 
 8 位の Steve Cassell は純粋な Zevatog 。
 
@@ -1136,7 +1136,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: UGr Squirrel-Opposition</h2>
@@ -1196,7 +1196,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
 なぜ今になってリス対立なのだろうか？
 
@@ -1268,7 +1268,7 @@ Chapin の方が《日を浴びるルートワラ/Basking Rootwalla》《尊大�
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
 カウンターと火力によるコントロールでデュエルを長期化した後に《ゴブリンの塹壕》単体でゲームを決める。
 
@@ -1354,7 +1354,7 @@ Brian Kibler がタッチ赤のバージョンを本家 Sideboard Online に掲�
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-petersen_david.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cc/45/cc458e2ed8ca37bf3d9dabe42f6492640503447a8f8f79407a473035bdc96f6e.dec)
 
 なんと驚異の 4 色構成。  
  絶句。
@@ -1468,7 +1468,7 @@ Brian Kibler がタッチ赤のバージョンを本家 Sideboard Online に掲�
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050110214551/http://www.wizards.com/magic/decks/gpmil02-jensen_william.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)
 
 笹沼が使用していたようなクリーチャーも使用するタイプではなく、 Parker が使っていたクリーチャーを《火炎舌のカヴー》のみに抑えた 4 色バージョン。  
  《マーフォークの物あさり》などは使ってみたいような気もするが、 トレンチコントロールと同じくノンクリーチャーのメリットを優先したということなのだろう。

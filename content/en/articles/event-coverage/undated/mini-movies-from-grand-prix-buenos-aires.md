@@ -35,6 +35,6 @@ archive_source:
   template: classic_asp
   sha256: 493d65e2433cc010792154e6831c7e55d1c760acba2eec403f2f1ce23e4b86e5
 ---
-*   \[[view](https://web.archive.org/web/20090602144212/https://www.wizards.com/sideboard/images/gpba00/movie%201.mpg)\] The action begins at Grand Prix Buenos Aires. (864KB MPEG)
-*   \[[view](https://web.archive.org/web/20090602144212/https://www.wizards.com/sideboard/images/gpba00/movie%202.mpg)\] Centro Cultural Borges, the site of Grand Prix Buenos Aires. (680KB MPEG)
-*   \[[view](https://web.archive.org/web/20090602144212/https://www.wizards.com/sideboard/images/gpba00/movie3.mpg)\] A walk through the crowd at the Grand Prix. (984KB MPEG)
+*   \[[view](https://media.ormos.uk/10/f3/10f3fa886c3f7c4261773677e4191236c13230e03ff14d6c717f6a780c2cf93c.mp4)\] The action begins at Grand Prix Buenos Aires. (864KB MPEG)
+*   \[[view](https://media.ormos.uk/5f/2e/5f2eb380bf0c51281e0de9038ae8189e2c7312452579d9712d3237c2e2794e6a.mp4)\] Centro Cultural Borges, the site of Grand Prix Buenos Aires. (680KB MPEG)
+*   \[[view](https://media.ormos.uk/0e/68/0e68ac709b63e6505ce8614959a295e5356025eac19a8d16fd45db4799a56525.mp4)\] A walk through the crowd at the Grand Prix. (984KB MPEG)

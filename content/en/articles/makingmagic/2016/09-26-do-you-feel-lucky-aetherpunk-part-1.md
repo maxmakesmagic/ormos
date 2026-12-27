@@ -206,14 +206,14 @@ Until then, may you create some card-by-card stories of your own.
 
 * * *
 
-**"[Drive to Work #368—20 Lessons—Make It Personal](http://media.wizards.com/2016/podcasts/magic/drivetowork368_lessonsmakeitpersonal.mp3)"**
+**"[Drive to Work #368—20 Lessons—Make It Personal](https://media.ormos.uk/da/8f/da8fc2ff0aa2b9c20e80fe2d97c8a39fb51b7a2a0b2dd06810e89993bd49ea77.m4a)"**
 
 This is the seventh podcast in my series "20 Lessons, 20 Podcasts" based on [my GDC speech](https://youtu.be/QHHg99hwQGY) from earlier this year about many of the lessons I've learned in my twenty years making *Magic*. This lesson is "Allow the player the ability to make the game personal."
 
-**"[Drive to Work #369—Lessons Learned—*Khans of Tarkir*](http://media.wizards.com/2016/podcasts/magic/drivetowork369_lessonslearnedkhanstarkir.mp3)"**
+**"[Drive to Work #369—Lessons Learned—*Khans of Tarkir*](https://media.ormos.uk/46/f6/46f6afa82109347c0d2fbdffd6f16b5871d25f0232bc806e2c9410ad50e89cb1.m4a)"**
 
 This is another in my "Lessons Learned" series, where I explain the design lessons I got from sets I've led. Today I talk about a set I learned a lot from, *Khans of Tarkir*.
 
-*   [**Episode 367**](http://media.wizards.com/2016/podcasts/magic/drivetowork367_flux.mp3) Urza's Flux (23.4 MB)
-*   [**Episode 366**](http://media.wizards.com/2016/podcasts/magic/drivetowork366_ravnicashowdown.mp3) Ravnica Showdown (25.9 MB)
-*   [**Episode 365** ](http://media.wizards.com/2016/podcasts/magic/drivetowork365_urzaslegacypart2.mp3)Urza's Legacy, Part 2 (25.5 MB)
+*   [**Episode 367**](https://media.ormos.uk/fa/aa/faaa5a069dceb4f61e61d49b692260ccd3efb21c23e2231a87170ed48d79d061.m4a) Urza's Flux (23.4 MB)
+*   [**Episode 366**](https://media.ormos.uk/f1/a7/f1a7a623d30c4748f211113e5aa660291047723adf5cf4d4c68aa22385543ec0.m4a) Ravnica Showdown (25.9 MB)
+*   [**Episode 365** ](https://media.ormos.uk/21/c2/21c22157beb54314e808e7e0c97b86260c96a8fe69a7b78204f672de0c5575f3.m4a)Urza's Legacy, Part 2 (25.5 MB)

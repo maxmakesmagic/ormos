@@ -203,59 +203,59 @@ The first five podcasts are on the general color pie philosophies of each color.
 
 The next five podcasts are what I call my "Color Talk" series. In each one, I talk as the color to let the audience hear the color from its own perspective. You can see how the color sees the world, expresses its own philosophy, and views the other colors.
 
-[#569 – White Speaks](https://media.wizards.com/2018/podcasts/magic/drivetowork569_whitespeaks_dI94DjeR.mp3)
+[#569 – White Speaks](https://media.ormos.uk/64/7c/647c63a341401ad6771340e5cc80b1825a3d3d34a7a8818bcd46503c3ccecb36.mp3)
 
-[#570 – Blue Speaks](https://media.wizards.com/2018/podcasts/magic/drivetowork570_bluespeaks_hIl3e0D1.mp3)
+[#570 – Blue Speaks](https://media.ormos.uk/3e/47/3e4786bd571c916ecc7c5a946a49a5f21cf0347a4b7f1f514fff22e1f3b110e5.mp3)
 
-[#571 – Black Speaks](https://media.wizards.com/2018/podcasts/magic/drivetowork571_blackspeaks_u8SdiP21.mp3)
+[#571 – Black Speaks](https://media.ormos.uk/8a/2e/8a2ee083c2ef8bafa87c30390884743adef7bbd3a66b88db4619307b52f8d092.mp3)
 
-[#572 – Red Speaks](https://media.wizards.com/2018/podcasts/magic/drivetowork573_redspeaks_ido0T129.mp3)
+[#572 – Red Speaks](https://media.ormos.uk/bf/c6/bfc6f0ad0c2a3e24653c82ebba449d8f862c1ebe9345618c87acd63e8dcb9930.mp3)
 
-[#573 – Green Speaks](https://media.wizards.com/2018/podcasts/magic/drivetowork574_greenspeaks_Uta176Ds.mp3)
+[#573 – Green Speaks](https://media.ormos.uk/b2/2d/b22dd386a3a77cc0331d194c885c1bc6c5a6263c5c568dbbb77eef384f66a57f.mp3)
 
 In these ten podcasts, I talk about two-color pairs and how the combination of the colors defines their philosophy.
 
-[#702 – White-Blue Philosophy](https://media.wizards.com/2019/podcasts/magic/drivetowork702_whiteblue_mdk92uUD.mp3)
+[#702 – White-Blue Philosophy](https://media.ormos.uk/ed/46/ed467359d2282ece0194ff389b194fea94199de6c5f8d1675887fa519873af1f.mp3)
 
-[#706 – Blue-Black Philosophy](https://media.wizards.com/2019/podcasts/magic/drivetowork706_blueblack_lsk73Ud9.mp3)
+[#706 – Blue-Black Philosophy](https://media.ormos.uk/06/4f/064ff4f3d1f3be655a43b4522b632e75768ea24af13ef8aa0198cc6a4f26608c.mp3)
 
-[#709 – Black-Red Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork709_blackred_Kld2Ud9O.mp3)
+[#709 – Black-Red Philosophy](https://media.ormos.uk/b8/00/b80038878f6a767e8396d91e086c7c7b8f1e9a471f062ad7fbb41ae32ad4b3bb.mp3)
 
-[#714 – Red-Green Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork714_redgreen_dJ1j3D0A.mp3)
+[#714 – Red-Green Philosophy](https://media.ormos.uk/9f/6d/9f6d6808974e9c27b583df96b324fdebfeed87c14927ed4887ef8b24cab7e0b2.mp3)
 
-[#718 – Green-White Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork718_greenwhite_ksUd39Ud.mp3)
+[#718 – Green-White Philosophy](https://media.ormos.uk/bc/1b/bc1b6137dafd9fa9ff7ca218171c26a4a462b18656c576efd34ff76c6b657d82.mp3)
 
-[#721 – White-Black Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork721_whiteblack_Hd2jD40s.mp3)
+[#721 – White-Black Philosophy](https://media.ormos.uk/ee/f2/eef20640994051020aafa996fc5a0a7625b5aab18a3bad7803180923980d9ba9.mp3)
 
-[#726 – Blue-Red Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork726_bluered_kUd83ILd.mp3)
+[#726 – Blue-Red Philosophy](https://media.ormos.uk/d5/ab/d5abf38776d5b07bcc8768716b4ff7153eb1bf32fc17c7d811f06bf65a466bbf.mp3)
 
-[#766 – Black-Green Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork766_blackgreen_7HS2dhsA.mp3)
+[#766 – Black-Green Philosophy](https://media.ormos.uk/95/77/95775a3ba2e237753bc05f618faf3c467d65f2bdaadf283aa1d5a9fbd6b2d1b9.mp3)
 
-[#782 – Red-White Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork782_redwhite_s3Us9Ysu.mp3)
+[#782 – Red-White Philosophy](https://media.ormos.uk/41/b1/41b137b8b9880ddfa1325fa9c212f9c5baabd76925f4492288db01ffb1ed56f0.mp3)
 
-[#796 – Green-Blue Philosophy](https://media.wizards.com/2020/podcasts/magic/drivetowork796_greenblue_s202Isp0.mp3)
+[#796 – Green-Blue Philosophy](https://media.ormos.uk/0e/da/0edaab292296d2443e566eb2cd31658245ebb8b73938796abbba60c5fa6b5117.mp3)
 
 These ten podcasts are about the ten Ravnica guilds, but as their identity is tied into color philosophy, I think they're worth a listen to color pie philosophy fans.
 
-[#615 – Azorius (White-Blue)](https://media.wizards.com/2019/podcasts/magic/drivetowork615_azorius_klQ43Iu5.mp3)
+[#615 – Azorius (White-Blue)](https://media.ormos.uk/86/71/86715262ad9722ccc541e18316564f1967804c00640fff0f84e5fa8acfc4d9cf.mp3)
 
-[#594 – Dimir (Blue-Black)](https://media.wizards.com/2018/podcasts/magic/drivetowork594_dimir_0Oi72oPl.mp3)
+[#594 – Dimir (Blue-Black)](https://media.ormos.uk/b1/f9/b1f9d367adcbe23429b9832c7f301fb4c90977d08db7ece1db3da0d2a30099cb.mp3)
 
-[#616 – Rakdos (Black-Red)](https://media.wizards.com/2019/podcasts/magic/drivetowork616_rakdos_vH84Yudi.mp3)
+[#616 – Rakdos (Black-Red)](https://media.ormos.uk/5c/4a/5c4ab180110f2d06aea0b2d709354f6a07cbf0890cae5545796823a97259fe7d.mp3)
 
-[#617 – Gruul (Red-Green)](https://media.wizards.com/2019/podcasts/magic/drivetowork617_gruul_lUr9dIus.mp3)
+[#617 – Gruul (Red-Green)](https://media.ormos.uk/02/e4/02e40aa6d00280a45985c9c2bf5aa4bdebbbae0bd35a1f4ed2be21b6641d0ea6.mp3)
 
-[#595 – Selesnya (Green-White)](https://media.wizards.com/2018/podcasts/magic/drivetowork595_selesnya_myU013it.mp3)
+[#595 – Selesnya (Green-White)](https://media.ormos.uk/fd/9c/fd9c319c879658d898140bf0666d239015406c1593b9d5d89114b9ec3c37a022.mp3)
 
-[#620 – Orzhov (White-Black)](https://media.wizards.com/2019/podcasts/magic/drivetowork620_orzhov_b34Fd0aD.mp3)
+[#620 – Orzhov (White-Black)](https://media.ormos.uk/c3/50/c3503dc926a51465156c2e324d3934a5f20ff2864498e9fe4f2071176eb91c9c.mp3)
 
-[#596 – Izzet (Blue-Red)](https://media.wizards.com/2018/podcasts/magic/drivetowork596_izzet_bCyqQ23m.mp3)
+[#596 – Izzet (Blue-Red)](https://media.ormos.uk/96/b4/96b44c140479faae28a8964076bad570d4c3aa7680acaff2f7a9f1bf02ce5a3e.mp3)
 
-[#598 – Golgari (Black-Green)](https://media.wizards.com/2018/podcasts/magic/drivetowork598_golgari_84YywC89.mp3)
+[#598 – Golgari (Black-Green)](https://media.ormos.uk/91/7e/917ee95132ea79ebd4bea42799addec6bbf5ae5360379fa4f4e8927f0cf7c326.mp3)
 
-[#599 – Boros (Red-White)](https://media.wizards.com/2018/podcasts/magic/drivetowork599_boros_i1LotYu3.mp3)
+[#599 – Boros (Red-White)](https://media.ormos.uk/f7/30/f730a42c157aa86fb51620e4e74115a90ae6eb620754b3847c0d5531c26868f9.mp3)
 
-[#621 – Simic (Green-Blue)](https://media.wizards.com/2019/podcasts/magic/drivetowork621_simic_hTd9301L.mp3)
+[#621 – Simic (Green-Blue)](https://media.ormos.uk/25/22/252249eae4833b86ed8ee5a5595c367e6ed83aa21761a907b202293c170c97f3.mp3)
 
 Next is a podcast where I explain the importance of the color pie (as part of a three-part series where I explained what I consider to be the three great inventions of Richard Garfield when he made *Magic*—the other two concern TCGs as a genre and the mana system).
 
@@ -263,29 +263,29 @@ Next is a podcast where I explain the importance of the color pie (as part of a 
 
 These next two podcasts explain the color pie conflicts and alliances.
 
-[#402 – Color Pie Conflicts](https://media.wizards.com/2017/podcasts/magic/drivetowork402_colorpieconflicts.mp3)
+[#402 – Color Pie Conflicts](https://media.ormos.uk/06/3b/063b901791df32e9d2dea8570274b6324998f28463f8215d891f609a4eb00ded.m4a)
 
-[#403 – Color Pie Alliances](https://media.wizards.com/2017/podcasts/magic/drivetowork403_colorpiealliances.mp3)
+[#403 – Color Pie Alliances](https://media.ormos.uk/16/36/1636c753d406dc3f049fa7f8e0ad89579643095d1495a2008bc2426b490bf3d3.m4a)
 
 This podcast talks about the "Mechanical Color Pie" article and how I made it.
 
-[#456 – Mechanical Color Pie](https://media.wizards.com/2017/podcasts/magic/drivetowork456_mechanicalcolorpie.mp3)
+[#456 – Mechanical Color Pie](https://media.ormos.uk/54/4d/544d5dea57a776b3aae47c0dfd1e1d9dc76218f8f0b62153ec0024d07b8bfd21.mp3)
 
 This podcast is a follow-up on the mechanical color pie where I explain how each color deals with a subset of effects, things that help you deal with other creatures.
 
-[#457 – Color Pie: Dealing with Creatures](https://media.wizards.com/2017/podcasts/magic/drivetowork457_colorpie_dealingwithcreatures.mp3)
+[#457 – Color Pie: Dealing with Creatures](https://media.ormos.uk/9b/ed/9bed93213b88ffd8ac647fc3e802e65c3352f52174bca18b30995ed020ae0e8e.mp3)
 
 Here's an article where I talk about the Council of Colors and explain how we monitor the color pie.
 
-[#385 – Council of Colors](https://media.wizards.com/2016/podcasts/magic/drivetowork385_councilofcolors.mp3)
+[#385 – Council of Colors](https://media.ormos.uk/69/63/69639de22ae9fc59f9c2be6da2c4cab32c57ef6e9eb40dd0bba71c640d82b10a.m4a)
 
 This podcast talks about how we label abilities outside the normal slice of a color.
 
-[#610 – Color Pie Bends and Breaks](https://media.wizards.com/2019/podcasts/magic/drivetowork610_bendsandbreaks_k4JeR340.mp3)
+[#610 – Color Pie Bends and Breaks](https://media.ormos.uk/14/91/1491c6bfcb6ccddb82db672dfe8174b3651d19d26e34a51ea40d04ae1b3f89aa.mp3)
 
 This podcast talks about how we decide to mechanically make a change in a color.
 
-[#679 – Changing the Color Pie](https://media.wizards.com/2019/podcasts/magic/drivetowork679_changingthecolorpie_Hd83Uds1.mp3)
+[#679 – Changing the Color Pie](https://media.ormos.uk/b2/1d/b21d2aae170b53ead04578cc920a1142d4d47bdd59ac738ba9ec44d72c7394fa.mp3)
 
 * * *
 
@@ -303,7 +303,7 @@ Until then, may you have many hours of info to absorb.
 
 I sit down with Designer Adam Prosak to talk about the design of *Modern Horizons*.
 
-[Listen and read the transcript](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3)
+[Listen and read the transcript](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) · [Download MP3 Format](https://media.ormos.uk/18/2e/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b.mp3?download=1)
 
   
 
@@ -315,8 +315,8 @@ I sit down with Designer Adam Prosak to talk about the design of *Modern Horizon
 
 In this podcast, I talk all about World Enchantments (originally called "Enchant Worlds").
 
-[Listen and read the transcript](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3)
+[Listen and read the transcript](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) · [Download MP3 Format](https://media.ormos.uk/1c/40/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f.mp3?download=1)
 
-*   [**Episode 874**](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) Zombies, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3)
-*   [**Episode 873**](/podcasts/bf8442c89ed22a1a429e057ed24e0f4e2754c322ff5b243e6d52a3f16f183705) *Portal Three Kingdoms* with Henry Stern · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork873_ptkwithhenry_J283sdhy.mp3)
-*   [**Episode 872**](/podcasts/46718393232538b88a4e58b5d911977227d529bcacdbbfc438e70e9aff69c9b6) Zombies, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork872_zombiespart1_suw3s7df.mp3)
+*   [**Episode 874**](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) Zombies, Part 2 · [MP3](https://media.ormos.uk/2a/cc/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4.mp3?download=1)
+*   [**Episode 873**](/podcasts/bf8442c89ed22a1a429e057ed24e0f4e2754c322ff5b243e6d52a3f16f183705) *Portal Three Kingdoms* with Henry Stern · [MP3](https://media.ormos.uk/bf/84/bf8442c89ed22a1a429e057ed24e0f4e2754c322ff5b243e6d52a3f16f183705.mp3?download=1)
+*   [**Episode 872**](/podcasts/46718393232538b88a4e58b5d911977227d529bcacdbbfc438e70e9aff69c9b6) Zombies, Part 1 · [MP3](https://media.ormos.uk/46/71/46718393232538b88a4e58b5d911977227d529bcacdbbfc438e70e9aff69c9b6.mp3?download=1)

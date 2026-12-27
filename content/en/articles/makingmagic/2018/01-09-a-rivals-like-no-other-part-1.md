@@ -224,7 +224,7 @@ Until then, may you do something awesome in a game of *Magic*.
 
 The entire third floor was recently remodeled, which resulted in R&D being moved to a different section of the floor. This podcast is all about the move and the many pieces of *Magic* history I discovered while moving.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork498_themove.mp3)
+[Download MP3 Format](https://media.ormos.uk/a3/fd/a3fdd1c9f3cace17b3b1025886a6112cb61ba65ed08e03d5b9c467715c23699b.mp3)
 
  
 
@@ -236,8 +236,8 @@ The entire third floor was recently remodeled, which resulted in R&D being moved
 
 This is another in my "Lessons Learned" series where I talk about a design I led (or in this case co-led) and walk through all the lessons I learned from doing it.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork499_lessonslearned_kld.mp3)
+[Download MP3 Format](https://media.ormos.uk/83/d7/83d70093436c07466960be66ba76fa0a6ca961478b061c6b0ff182691830e8df.mp3)
 
-*   [**Episode 497**](http://media.wizards.com/2017/podcasts/magic/drivetowork497_symbols.mp3) Symbols (21.6 MB)
-*   [**Episode 496**](http://media.wizards.com/2017/podcasts/magic/drivetowork496_vision-design.mp3) Vision Design (20.5 MB)
-*   [**Episode 495**](http://media.wizards.com/2017/podcasts/magic/drivetowork495_visionset-playdesign.mp3) Vision, Set, and Play Design (22.1 MB)
+*   [**Episode 497**](https://media.ormos.uk/98/ce/98ce56defbf8ff6cdddc64e7356905bc254283d02c0b7fa8c46c4958ddad6048.mp3) Symbols (21.6 MB)
+*   [**Episode 496**](https://media.ormos.uk/62/e7/62e7b01390b963095ae0c9231e47c3f1fe1acd57c833d8d0ff3963a954b3ea25.mp3) Vision Design (20.5 MB)
+*   [**Episode 495**](https://media.ormos.uk/75/30/7530e95049a32a9abeccef693bf588ef56e68bd7a73cca676368e94c14373976.mp3) Vision, Set, and Play Design (22.1 MB)

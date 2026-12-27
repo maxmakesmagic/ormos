@@ -68,7 +68,7 @@ Compiled by Matt Tabak, with contributions from Laurie Cheers, Carsten Haese, El
 Document last modified April 10, 2015
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20150512000000/http://media.wizards.com/2015/downloads/mm2/EN_MTGMM2_RELEASENOTES.docx) | [\# 中国话,汉语;中文](https://web.archive.org/web/20150512000000/http://media.wizards.com/2015/downloads/mm2/CS_MTGMM2_RELEASENOTES.docx) |  [日本語](https://web.archive.org/web/20150512000000/http://media.wizards.com/2015/downloads/mm2/JP_MTGMM2_RELEASENOTES.docx)
+[English](https://media.ormos.uk/df/55/df55e79c6a3fee22b1eff383517d993956481273de579ab93f465c0e108b191b.docx) | [\# 中国话,汉语;中文](https://media.ormos.uk/8f/4e/8f4ef812b1e9a8464bba109ac9b8c71ed8a88beea320078d376859cfc81ba467.docx) |  [日本語](https://media.ormos.uk/12/c9/12c9fa234abb524c3625b738f4eda7d929f9da11df46aaee3bd869413c928a2e.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [**Wizards.com/CustomerService**](https://web.archive.org/web/20150512000000/http://www.wizards.com/CustomerService).
 

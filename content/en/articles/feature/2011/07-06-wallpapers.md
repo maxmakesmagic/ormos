@@ -65,9 +65,9 @@ render_recovery: []
 
 ### ***Magic** 2012* Wallpaper 3
 
-[![Wallpaper](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1280x960.jpg)](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1280x960.jpg)  
-[1024x768 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_2560x1600.jpg)  
-[640x960 pixels (iPhone)](http://media.wizards.com/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_640x960.jpg)
+[![Wallpaper](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/m12/wp_dragon_xhdn52rl3i_1280x960.jpg)](https://i.ormos.uk/9c/2d/9c2d32165536a372ea98a0f7f01eb0c1ce3afb70ec91fcbd975b868cad2e60bc.jpg)  
+[1024x768 pixels](https://i.ormos.uk/d9/07/d907920f4c4a1ea3bab5fc5e2fe7e86e9185a8899d814fcd2ed9f9e9bd4c0682.jpg)  
+[1280x960 pixels](https://i.ormos.uk/9c/2d/9c2d32165536a372ea98a0f7f01eb0c1ce3afb70ec91fcbd975b868cad2e60bc.jpg)  
+[1280x1024 pixels](https://i.ormos.uk/40/15/4015649424c098b25dd4eb6d256524b9c17f6f410023e90a3197f2d954a86355.jpg)  
+[2560x1600 pixels](https://i.ormos.uk/30/44/3044766d571b0429b8ee0ffdc10064e181dd7be663dcf6787e946b5f227c8593.jpg)  
+[640x960 pixels (iPhone)](https://i.ormos.uk/0e/0c/0e0c2a71bdef9999947ffd8647de0a09d7fd8dce6bf827df7386a343edd06185.jpg)

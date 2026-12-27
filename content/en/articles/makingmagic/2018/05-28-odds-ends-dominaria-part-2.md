@@ -225,7 +225,7 @@ Until then, may your own sagas play out in *Dominaria*.
 
 Not every card is new. In this podcast, I talk about when and how we use reprints in design.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork539_reprints_ABx4i1eE.mp3)
+[Download MP3 Format](https://media.ormos.uk/5b/d9/5bd92b57590b6ca98bbd4ea0b29ba6017ab5b0a9fc7877648278a2e60dd3643b.mp3)
 
  
 
@@ -237,8 +237,8 @@ Not every card is new. In this podcast, I talk about when and how we use reprint
 
 This is the first of a three-part series on the vision design of *Dominaria*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork540_dominariapart1_3tYb975F.mp3)
+[Download MP3 Format](https://media.ormos.uk/62/e0/62e02248d189dcca75c1ec1c45787f6548ef7fd44a34b94b2f1291c1c2044208.mp3)
 
-*   [**Episode 538**](https://media.wizards.com/2018/podcasts/magic/drivetowork538_makingvideos_jT34ctwP.mp3) Making Videos
-*   [**Episode 537**](https://media.wizards.com/2018/podcasts/magic/drivetowork537_pollposition_d3j1pTj3.mp3) Pole Position #1
-*   [**Episode 536**](https://media.wizards.com/2018/podcasts/magic/drivetowork536_LessonsLearnedAmonkhet.mp3) Lessons Learned – Amonkhet
+*   [**Episode 538**](https://media.ormos.uk/31/f0/31f09400095965518bac7215aa60df26cc6e8b5542d1dce6b6f92c06d4ba28bb.mp3) Making Videos
+*   [**Episode 537**](https://media.ormos.uk/78/11/78119057d96270bcb523d463f290df5bfef70a52c71fe3da3c777c21312a80bf.mp3) Pole Position #1
+*   [**Episode 536**](https://media.ormos.uk/d6/62/d662754c1ffc9285bc829e48790b33b21b5e19125c1cb672300f703d1ce96300.mp3) Lessons Learned – Amonkhet

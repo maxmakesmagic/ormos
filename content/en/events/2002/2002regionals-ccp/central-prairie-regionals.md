@@ -836,7 +836,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/cf/e8/cfe8852a92581ead1f3ed2c69f7776625f6bc1e7096d241c0db136ba391ac88b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Prarie Regionals 2nd Place: B/G Braids</h2>
@@ -894,7 +894,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/57/02/570201e548cdf335a9274b8cbd1f05cbff12c8a4df9f4f1f40d3d9e768f5827f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Prarie Regionals 3rd Place: R/G Beats</h2>
@@ -949,7 +949,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/77/d1/77d1d007d3b417a745d35f672c58c419cbe41ba66167f72d675d79ee4f2383ac.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Prarie Regionals 4th Place: R/U/G Madness</h2>
@@ -1013,7 +1013,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/eb/08/eb089db9c3ca8f066a1b15d806f08da7df5ce0715cdda1212a825952264dfbbc.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Prarie Regionals 5th Place: R/G Beats</h2>
@@ -1122,7 +1122,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1f/4d/1f4d2db7e3dbf63d3fbcc08b2264ace1017d4766de1e42833f5a47a4f19ab155.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Prarie Regionals 7th Place: U/G Tempo</h2>
@@ -1235,4 +1235,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509040938/http://www.wizards.com/magic/decks/2002regionals-canadacentralprairie8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ef/ff/efff3402522199614f3e6d1872f0794897f31e170993a40e80d007baab478a85.dec)

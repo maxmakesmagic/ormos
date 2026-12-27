@@ -65,9 +65,9 @@ render_recovery: []
 
 ### ***Magic** 2012* Wallpaper 1
 
-[![Wallpaper](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1280x960.jpg)](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1280x960.jpg)  
-[1024x768 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_2560x1600.jpg)  
-[640x960 pixels (iPhone)](http://media.wizards.com/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_640x960.jpg)
+[![Wallpaper](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/tcg/products/m12/wp_dungroveelder_173p4ay9nj_1280x960.jpg)](https://i.ormos.uk/9c/cf/9ccf3f4af77ffd758e756a4c2e336e998eb97330b633a1fa579b056872af7d48.jpg)  
+[1024x768 pixels](https://i.ormos.uk/b7/58/b7588028859a7525dfa35f881e818548b720db15ac2c98da876dac79697fb6d2.jpg)  
+[1280x960 pixels](https://i.ormos.uk/9c/cf/9ccf3f4af77ffd758e756a4c2e336e998eb97330b633a1fa579b056872af7d48.jpg)  
+[1280x1024 pixels](https://i.ormos.uk/39/d0/39d0303bdc8d214d54c61f1a9957afce35d349a86613764840a17b989f6b10a1.jpg)  
+[2560x1600 pixels](https://i.ormos.uk/7d/19/7d19d816c5ff569f95b01b372791ce62cb9ed7bb5d44be47a8146729ee6aff6f.jpg)  
+[640x960 pixels (iPhone)](https://i.ormos.uk/1b/74/1b741535a7d29969a01a33aa9c75b7b318e1f3610d7177d382f4c215c2ce8696.jpg)

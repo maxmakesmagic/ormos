@@ -225,7 +225,7 @@ Remember, ***Magic** Online* is a large download, and over a 56k modem will take
 *   Type the address of the file into your browser's address field.
 *   Press Enter.
 
-For example, if you want to download the **tos.txt** file, type: **http://mtgodownloads.wizards.com/mtgo/tos.txt** into your browser's address window and press Enter.
+For example, if you want to download the **tos.txt** file, type: **[http://mtgodownloads.wizards.com/mtgo/tos.txt](https://media.ormos.uk/a9/65/a965853e1956a908abdea09908018ee6cf99258cea7ec6e12af2889094d80df2.txt)** into your browser's address window and press Enter.
 
 If you can't download the file using your browser, then recheck your [proxy](#Proxy) information.
 

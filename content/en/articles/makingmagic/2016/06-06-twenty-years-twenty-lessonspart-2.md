@@ -88,7 +88,7 @@ This year I spoke at the Game Developers Conference about my 20 years designing 
 
 # Lesson #7
 
-This story begins on a plane bound for Milwaukee, Wisconsin. I, and much of Wizards, was flying to Gen Con, the biggest American game convention. (The event has since moved from Milwaukee.) I was seated next to Christopher Rush, who sadly passed away earlier this year. (I did a [whole podcast dedicated to Chris](http://media.wizards.com/2016/podcasts/magic/drivetowork306_chrisrush.mp3). Beware, it's a tearjerker.) For those who might not know, Chris worked at Wizards for many years, and I'm very happy I got a chance to know him. Anyway, Chris was sitting next to me on the plane and we started talking.
+This story begins on a plane bound for Milwaukee, Wisconsin. I, and much of Wizards, was flying to Gen Con, the biggest American game convention. (The event has since moved from Milwaukee.) I was seated next to Christopher Rush, who sadly passed away earlier this year. (I did a [whole podcast dedicated to Chris](https://media.ormos.uk/c6/9f/c69f6cdbbd18155f90822abefb9dbc828c7af7e229b222fbdd26f60bbb73762b.mp3). Beware, it's a tearjerker.) For those who might not know, Chris worked at Wizards for many years, and I'm very happy I got a chance to know him. Anyway, Chris was sitting next to me on the plane and we started talking.
 
 Chris had an idea for a different way to do a basic land. "Everyone knows what basic lands do," Chris said. "We don't need to waste space telling you. Let's just use the whole card for art."
 
@@ -240,10 +240,10 @@ This podcast is another in my "Top 10" series, where I explore Top 10 lists I've
 
 A lot has changed about gaming and how it's publicly perceived since my youth. In this podcast, I explore those changes and talk about how it affects today's games.
 
-*   **[Episode 337](http://media.wizards.com/2016/podcasts/magic/drivetowork337_gamingspast.mp3)** Gaming's Past (17.8 MB)
-*   [**Episode 336**](http://media.wizards.com/2016/podcasts/magic/drivetowork336_nonevergreen.mp3) Top 10: Non-Evergreen Mechanics (16.6 MB)
-*   [**Episode 335**](http://media.wizards.com/2016/podcasts/magic/drivetowork335_interviews.mp3) Interviews (16.7 MB)
-*   [**Episode 334**](http://media.wizards.com/2016/podcasts/magic/drivetowork334_20lessons_aesthetics.mp3) Twenty Lessons: Aesthetics (13.4 MB)
-*   **[Episode 333](http://media.wizards.com/2016/podcasts/magic/drivetowork333_marketresearch.mp3)** Market Research (15.0 MB)
+*   **[Episode 337](https://media.ormos.uk/0e/8f/0e8fff9e5df4976b34c1633f0d716b57011e0880053e8faa50c55ddf4ef92245.mp3)** Gaming's Past (17.8 MB)
+*   [**Episode 336**](https://media.ormos.uk/3d/fd/3dfde52805fffb67d14cd3aa5aa07c9cd79a94bd72c2059998e7a2f625d8cf77.mp3) Top 10: Non-Evergreen Mechanics (16.6 MB)
+*   [**Episode 335**](https://media.ormos.uk/77/e7/77e76f852cf49c71554997ab1a5fe76dec0381ca9eee207b74cf589599751c56.mp3) Interviews (16.7 MB)
+*   [**Episode 334**](https://media.ormos.uk/7a/80/7a80ecf2c3055c5b31aade4df89a57f6638753ea8423b53e58be52350e89b5f9.mp3) Twenty Lessons: Aesthetics (13.4 MB)
+*   **[Episode 333](https://media.ormos.uk/1f/c1/1fc15142c2bc8382e819867506a52a3a8fa712c332cb26280b66a04444ed237f.mp3)** Market Research (15.0 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -626,10 +626,10 @@ This is the second podcast of a six-part series on the design of *Limited Editio
 
 This is part three of a six-part series on the design of *Limited Edition (Alpha)*, *Limited Edition (Beta)*, and *Unlimited Edition*.
 
-*   [**Episode 309**](http://media.wizards.com/2016/podcasts/magic/drivetowork309_limitededitionpart3.mp3) *Limited Edition*, Part 3 (14.7 MB)
-*   [**Episode 308**](http://media.wizards.com/2016/podcasts/magic/drivetowork308_limitededitionpart2.mp3) *Limited Edition*, Part 2 (19.4 MB)
-*   [**Episode 307**](http://media.wizards.com/2016/podcasts/magic/drivetowork307_limitededitionpart1.mp3) *Limited Edition*, Part 1 (18.2 MB)
-*   [**Episode 306**](http://media.wizards.com/2016/podcasts/magic/drivetowork306_chrisrush.mp3) Chris Rush (16.2 MB)
-*   [**Episode 305**](http://media.wizards.com/2016/podcasts/magic/drivetowork305_reprints.mp3) Reprints (16.6 MB)
+*   [**Episode 309**](https://media.ormos.uk/9c/c3/9cc38aa9e7931466809f1de95801c9d6bbaa1b2b697b9f17afe21269c32ea0f1.mp3) *Limited Edition*, Part 3 (14.7 MB)
+*   [**Episode 308**](https://media.ormos.uk/ba/23/ba238877de553eed418d0a82a3e8d91ecc089e18010c60adf5b5e9625eee1a93.mp3) *Limited Edition*, Part 2 (19.4 MB)
+*   [**Episode 307**](https://media.ormos.uk/b6/74/b67437b72c0966f3d2bc3b3dbe46ae494ec559abb4484c3dcdd42ce76c081b70.mp3) *Limited Edition*, Part 1 (18.2 MB)
+*   [**Episode 306**](https://media.ormos.uk/c6/9f/c69f6cdbbd18155f90822abefb9dbc828c7af7e229b222fbdd26f60bbb73762b.mp3) Chris Rush (16.2 MB)
+*   [**Episode 305**](https://media.ormos.uk/ef/f0/eff012782246365411264ec5be334e12b4f8c5d3344e90d2ba8a12175a96cbdf.mp3) Reprints (16.6 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

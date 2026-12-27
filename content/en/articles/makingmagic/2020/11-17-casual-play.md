@@ -248,7 +248,7 @@ Until then, may you enjoy the casual side of *Magic*.
 
 This is part two of a two-part series on the design of *Antiquities*, *Magic*'s second-ever expansion, where I talk about how the set got made and then go through the design of every card.
 
-[Listen and read the transcript](/podcasts/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork791_antiquitiespart2_Uswo87Ss.mp3)
+[Listen and read the transcript](/podcasts/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367) · [Download MP3 Format](https://media.ormos.uk/37/b2/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367.mp3?download=1)
 
   
 
@@ -260,8 +260,8 @@ This is part two of a two-part series on the design of *Antiquities*, *Magic*'s 
 
 In this podcast, I interview George Fan, creator of *Plants vs. Zombies*. I talk with him about his love of *Magic* and his year spent on the *Magic* design team.
 
-[Listen and read the transcript](/podcasts/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork792_georgefan_sjw82Dsu.mp3)
+[Listen and read the transcript](/podcasts/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62) · [Download MP3 Format](https://media.ormos.uk/29/a3/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62.mp3?download=1)
 
-*   [**Episode 790**](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) *Antiquities*, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3)
-*   [**Episode 789**](/podcasts/22646ed92bb7c037a037a8ac18a4795faf2012559bb217d166ea27ce747c9bec) Brian David-Marshall · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork789_briandavidmarshall_7TwU6sDd.mp3)
-*   [**Episode 788**](/podcasts/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b) 25 Years · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork788_25years_J2dUs09D.mp3)
+*   [**Episode 790**](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) *Antiquities*, Part 1 · [MP3](https://media.ormos.uk/fd/46/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e.mp3?download=1)
+*   [**Episode 789**](/podcasts/22646ed92bb7c037a037a8ac18a4795faf2012559bb217d166ea27ce747c9bec) Brian David-Marshall · [MP3](https://media.ormos.uk/22/64/22646ed92bb7c037a037a8ac18a4795faf2012559bb217d166ea27ce747c9bec.mp3?download=1)
+*   [**Episode 788**](/podcasts/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b) 25 Years · [MP3](https://media.ormos.uk/3a/42/3a423b3a2e554eee091fbc782a8bf9781046e440874c60e5b3df5ec8616b872b.mp3?download=1)

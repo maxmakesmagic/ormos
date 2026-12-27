@@ -893,7 +893,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d4/f4/d4f44a73b74c0c63986526a1b91e9b604ff223fe4ae133e5bb85601aa2592246.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southeast Regionals 2nd Place: U/G/W Mystic Enforcer</h2>
@@ -951,7 +951,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8c/57/8c5773115891a7884a4557dd15df59683e27f89400782e4fcc771d420dd30c3c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southeast Regionals 3rd Place: B/R/G Beats</h2>
@@ -1121,7 +1121,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e6/2e/e62e58ac2ef3447773b8e5c980f3c8f5f5d61dc49102900bdf25cb12d987bd42.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southeast Regionals 6th Place: R/G/W Beats</h2>
@@ -1184,7 +1184,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b8/df/b8df621758e5fcdf9d5d9fc3170fd7dd1ce96683ca569e646e01a4fa75a7da8e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southeast Regionals 7th Place: Star Spangled Slaughter</h2>
@@ -1245,7 +1245,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/5a/33/5a33cf6410724b4e43179dfb7ec1c74ae22a1415b53c54865fddccc957fceac3.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southeast Regionals 8th Place: R/U/G Madness</h2>
@@ -1302,4 +1302,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208021319/http://www.wizards.com/magic/decks/2002regionals-southeast8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/eb/38/eb38d017eb576a731cf43d0492eec8246e202ef27dbd7e21525cec145762d9f1.dec)

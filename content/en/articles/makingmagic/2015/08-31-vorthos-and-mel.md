@@ -212,8 +212,8 @@ This is part three of a seven-part series on the design of *Khans of Tarkir*.
 
 A lead designer has a lot of responsibilities, and those responsibilities change as a set winds its way through design and beyond. Today's podcast talks about all the things tangent to the design that a designer must keep his eye out for.
 
-*   [**Episode 257**](http://media.wizards.com/2015/podcasts/magic/drivetowork257_keepinganeyeout.mp3) Keeping an Eye Out (14.9 MB)
-*   [**Episode 256**](http://media.wizards.com/2015/podcasts/magic/drivetowork256_khansoftarkirpart3.mp3) *Khans of Tarkir*, Part 3 (15.2 MB)
-*   [**Episode 255**](http://media.wizards.com/2015/podcasts/magic/drivetowork255_khansoftarkirpart2.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)
-*   **[Episode 254](http://media.wizards.com/2015/podcasts/magic/drivetowork254_khansoftarkirpart1.mp3)** *Khans of Tarkir*, Part 1 (14.2 MB)
-*   [****Episode 253****](http://media.wizards.com/2015/podcasts/magic/drivetowork253_redwhite.mp3) Red-White (13.9 MB)
+*   [**Episode 257**](https://media.ormos.uk/83/c0/83c06eb85d66b682cf265fe694651a96d4d20a6157b8f6b2019521f123b0479c.mp3) Keeping an Eye Out (14.9 MB)
+*   [**Episode 256**](https://media.ormos.uk/3c/57/3c57405d7b413c6a59058c0f4ae6471c22d3cce2b3d8f09921671c46ee5d213c.mp3) *Khans of Tarkir*, Part 3 (15.2 MB)
+*   [**Episode 255**](https://media.ormos.uk/80/7d/807d79f46958788ace2776221c227683509d1190a3fe0b8abfc747e41951419b.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)
+*   **[Episode 254](https://media.ormos.uk/68/54/68540611fdcc565586c8564e26b31364a420ae6c09550688baee358364eb69e1.mp3)** *Khans of Tarkir*, Part 1 (14.2 MB)
+*   [****Episode 253****](https://media.ormos.uk/26/0f/260f9b23816518a7e978981cf95a8a7c45591641341160eb38113dc764752175.mp3) Red-White (13.9 MB)

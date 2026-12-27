@@ -205,7 +205,7 @@ Lifelink works slightly differently now too. Firstly, it doesn't get better if y
 
 ![](https://i.ormos.uk/83/0c/830c695b0be91a5bd2856b02ec7c72f40a87a20cb3d04bbe41a2f188c76cb969.jpg)
 
-If it sounds like there is a lot to remember for your Prerelease, don't worry. We've made [a handy 23K PDF](http://www.wizards.com/dci/downloads/M10Summary.pdf) summarizing the changes, suitable for printing out on one double-sided piece of paper.
+If it sounds like there is a lot to remember for your Prerelease, don't worry. We've made [a handy 23K PDF](https://media.ormos.uk/92/89/928923f53067f71b75c0dc1ae52ab5cf4b8cd28ff84dc2fe7fd67459cb2457f9.pdf) summarizing the changes, suitable for printing out on one double-sided piece of paper.
 
 And of course, every event will be packed with a whole bunch of people looking to have a good time, who will be happy to help. If you remember to have fun, the rest will all work out just fine.
 

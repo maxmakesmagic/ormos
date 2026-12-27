@@ -48,7 +48,7 @@ The *Planeshift* expansion includes randomly inserted foil-finished premium card
 - **Domains** - are cards that get better with the more types of basic land you control.
 - **Kickers** - are cards that allow you to pay an additional cost to make creatures and spells bigger and better.
 
-Read the [Planeshift FAQ](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift_faq.txt) for more info.
+Read the [Planeshift FAQ](https://media.ormos.uk/ff/0f/ff0f24599d36101dd084bf303d8a38ab7a4b1e2fcb908492b1e7dadf0b8bd8db.txt) for more info.
 
 <img class="archive-float-left" src="https://i.ormos.uk/8c/bb/8cbb878d8ad47a6f1871f7d494c8c95cbf7771173860080c37f4112cf1caeedd.jpg" width="36" height="60" alt="Planeshift novel">[Novel Sample Chapter](/sets/planeshift/book)\
 Read the [story summary](/sets/planeshift/story) and first chapter of Planeshift by J. Robert King.
@@ -61,11 +61,11 @@ Checklist
 
 Other Languages
 
-[.TXT](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/planeshift_spoiler.txt) (53k)
+[.TXT](https://media.ormos.uk/63/6f/636f54233aac448284b82418ce04f7df320c5bba8b1793eb88e1959ac1d5dc94.txt) (53k)
 
-[.TXT](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/planeshift_checklist.txt) (9k)
+[.TXT](https://media.ormos.uk/6e/5a/6e5a4cd66f3dc483fe69b198092c9bf61a7a52f5ca10ffcd5bed3888916b5ab2.txt) (9k)
 
-[SP](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/pl_checklist_sp.txt) | [PT](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/pl_checklist_pt.txt) | [IT](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/pl_checklist_it.txt) | [DE](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/pl_checklist_de.txt) | [FR](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/generic/cardlists/pl_checklist_fr.txt) |
+[SP](https://media.ormos.uk/14/df/14df4bbc6151a9018cfc1fbd54852c4faf77bf12d43d3e59f73e723b7a27a6b6.txt) | [PT](https://media.ormos.uk/c2/59/c259b521148c16152e09564b1fdabf87ae648fd0d0e952583310cfe2cedcd26b.txt) | [IT](https://media.ormos.uk/0c/5d/0c5db9281d51e033238509e638d1333403efa47bed235a61cb052e9047c4cf5b.txt) | [DE](https://media.ormos.uk/9d/e4/9de401b9697f0780427ecc6ae22c82a6017e464122a1c34ad1fe164f0f0fce04.txt) | [FR](https://media.ormos.uk/82/30/823074c1278e7c4255e07110cb0538ff966b1dec5b799f124013930c3a30c529.txt) |
 
 ## Theme Decks
 
@@ -89,12 +89,12 @@ Other Languages
 
 ![](https://i.ormos.uk/aa/72/aa724df1fb59c3a562e198c5f274e16de3a7bb3f031f001f08237712de5fba74.jpg)
 
-[1024x768](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift1_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift1_800x600.bmp)\
-[640x480](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift1_640x480.bmp)
+[1024x768](https://i.ormos.uk/f4/8c/f48c03d8bee10044cbcd7fda5e271e58540a24f191ee3712e390ebcbdc735f8b.bmp)\
+[800x600](https://i.ormos.uk/8b/f4/8bf49515867ad49cb826604f68c9186bed6cd0a99618b11c58f5da760c5147b4.bmp)\
+[640x480](https://i.ormos.uk/ee/6a/ee6a26df0af4f15f23f45df8343e866adc93e46b585935f0851055d1f26bf490.bmp)
 
 ![](https://i.ormos.uk/8a/60/8a603bdd9d3845816c76b2eb4393b8e966f62646d605ac3ff3a383f5510ec3ef.jpg)
 
-[1024x768](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift2_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift2_800x600.bmp)\
-[640x480](https://web.archive.org/web/20060303060019/http://www.wizards.com/magic/expert/planeshift/planeshift2_640x480.bmp)
+[1024x768](https://i.ormos.uk/45/ec/45ec1629e086349a6d6a60f062bb7c596bf1cac1c03e7719da861747ea39f0ed.bmp)\
+[800x600](https://i.ormos.uk/6b/a6/6ba6c7663d2030450cdc01ec62355abb65a676340f184eb3dce146ff4cdd4793.bmp)\
+[640x480](https://i.ormos.uk/08/f2/08f2b05b853b5067d7bcceda6c369d28052066ba3e6d99f9de2f1ffb648c09af.bmp)

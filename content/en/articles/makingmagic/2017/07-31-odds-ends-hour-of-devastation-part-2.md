@@ -253,7 +253,7 @@ Until then, may you have fun in Bolas's shoes, um, I mean wings.
 
 A few months ago, I wrote [an article](/en/articles/makingmagic/2017/06-05-mechanical-color-pie-2017) where I spelled out what colors did what in the color pie. In this podcast, I talk all about the making of this article and why the mechanical color pie is so important.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork456_mechanicalcolorpie.mp3)
+[Download MP3 Format](https://media.ormos.uk/54/4d/544d5dea57a776b3aae47c0dfd1e1d9dc76218f8f0b62153ec0024d07b8bfd21.mp3)
 
  
 
@@ -265,8 +265,8 @@ A few months ago, I wrote [an article](/en/articles/makingmagic/2017/06-05-mecha
 
 This is my first mechanical color pie podcast where I go in depth on one mechanical aspect. For my maiden voyage, I chose to talk about how the five colors handle creatures.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork457_colorpie_dealingwithcreatures.mp3)
+[Download MP3 Format](https://media.ormos.uk/9b/ed/9bed93213b88ffd8ac647fc3e802e65c3352f52174bca18b30995ed020ae0e8e.mp3)
 
-*   [**Episode 455**](http://media.wizards.com/2017/podcasts/magic/drivetowork455_complexity.mp3) Complexity (30.3 MB)
-*   [**Episode 454**](http://media.wizards.com/2017/podcasts/magic/drivetowork454_flashback.mp3) Flashback (27.9 MB)
-*   [**Episode 453**](http://media.wizards.com/2017/podcasts/magic/drivetowork453_amonkhet_pt-2.mp3) Amonkhet, Part 2 (24.9 MB)
+*   [**Episode 455**](https://media.ormos.uk/da/55/da55b875c904f26a0d52b9db1cfe7cf96c04b57c92f89dd29408bbdb23a71c97.mp3) Complexity (30.3 MB)
+*   [**Episode 454**](https://media.ormos.uk/d1/f0/d1f0caf6792a39471b1948f8ff7ece9968dbdc85a0518b430636713aa725181e.mp3) Flashback (27.9 MB)
+*   [**Episode 453**](https://media.ormos.uk/77/e8/77e8b8466d6937a1285c1c5854ffd5ea90ce6e7c956490cb592576cb43169c46.mp3) Amonkhet, Part 2 (24.9 MB)

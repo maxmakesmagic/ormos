@@ -871,7 +871,7 @@ The deck Robby sent me was legal in Tribal Wars, with twenty-one Humans (and a s
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm9_eternalwarriorredux.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/d8/5a/d85a1042a2fabf89525c029dc3b44a5734a8fef3a5b278dc9224f4080141cd39.dec">Download deck file</a></p>
 </section>
 
 Many of the cards are not useful in multiples, but are necessary for the combo, including Oathkeeper itself. I've found that Serum Visions, Thought Courier, and Thirst for Knowledge have been enough to keep my hand from being clogged with irrelevant cards.
@@ -935,7 +935,7 @@ There's a Tribal Wars deck this week after all!
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm9_harryplotter.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/05/d6/05d651fc74c81be3a1d86932a9be7e7baff33e7e4f7a53882b409a32c8086209.dec">Download deck file</a></p>
 </section>
 
 If you've got some, it might be worth trying Spawnbroker in the deck, too. I just couldn't find room.
@@ -990,7 +990,7 @@ Matt didn't send me a decklist, so I put one together myself (So much for lettin
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm9_untidaled.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ae/02/ae02bd9f2e8d5bebab6ce83d2512e8316ffcd0806757351da85f5d1f87bbd56d.dec">Download deck file</a></p>
 </section>
 
 Now that *Guildpact* is out, we can take the same basic structure and build a Blue-Red version of the deck. This time, the deck is entirely made of Commons. Since only the mono-Blue Transmute cards can be used (and no Diabolic Tutors) this deck is a little heavier on the card drawing, with Compulsive Research, Sleight of Hand, and Sift doing the work of tutors. Freed from the Real can still be found via Transmuting Drift of Phantasms, while Pyromatics can be fetched with Muddle the Mixture. Like Dimir Infiltrator in the previous deck, Muddle can also find the appropriate Signet, as well as Volcanic Hammer to deal with creatures.
@@ -1032,7 +1032,7 @@ Now that *Guildpact* is out, we can take the same basic structure and build a Bl
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm9_crimsontide.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/45/9a/459a6092522c0b5acfa9a6d70c40c8e14d6e791afd51a1406d7ef7b72529a546.dec">Download deck file</a></p>
 </section>
 
 I'll wrap things up by saying thanks to everyone who's sent me decks, or just combos looking for decks. I can always use more! Nobody writes a column like this week-in and week-out without lots of help from the readers (that's you). Thinking for myself is hard work, so I need all the help I can get. Show me the money! Or, if you prefer, show me your wacky decks!

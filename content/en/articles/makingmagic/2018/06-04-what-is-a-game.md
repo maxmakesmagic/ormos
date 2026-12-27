@@ -76,7 +76,7 @@ render_recovery:
   - email me
   occurrences: 1
 ---
-Today's column started as a "Drive to Work" podcast. (You can listen to it [here](https://media.wizards.com/2018/podcasts/magic/drivetowork530_whatIsAGame_Rv4mL.mp3).) It got a lot of positive feedback, so I thought I'd adapt it to my column as some people prefer reading things to listening to them. There will be a few concepts in this article not on the podcast and vice versa, so if this topic interests you, you might want to check out both of them.
+Today's column started as a "Drive to Work" podcast. (You can listen to it [here](https://media.ormos.uk/8f/2f/8f2f8f088c374bda1f85454d39f901032d671d63b7d1d0f61aa8c633d73f86e3.mp3).) It got a lot of positive feedback, so I thought I'd adapt it to my column as some people prefer reading things to listening to them. There will be a few concepts in this article not on the podcast and vice versa, so if this topic interests you, you might want to check out both of them.
 
 When I first got to Wizards of the Coast back in 1995, R&D had a series of folders in which we could discuss various subjects. We had a folder for each *Magic* set (as well as all the other games we were making). We had a folder for playtesting. We had a folder for new product ideas. We basically had a folder for any subject people thought R&D might want to talk about. One of the folders was mysteriously titled "Kickshaw." (For those curious where it got its name, Richard Garfield, *Magic*'s creator, likes to name his projects randomly out of a dictionary.)
 
@@ -204,7 +204,7 @@ Until then, may you play many games, and toys, and activities, and events, and l
 
 This is the second part of a three-part series on the vision design of *Dominaria.*
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork541_dominariapart2_xTvW2zYY.mp3)
+[Download MP3 Format](https://media.ormos.uk/d5/a8/d5a89563fa67ad32e11f31c8106bb95224113621d38cf3e64333e7b203a9b3f2.mp3)
 
  
 
@@ -216,8 +216,8 @@ This is the second part of a three-part series on the vision design of *Dominari
 
 This is the third and final part of a three-part series on the vision design of *Dominaria*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork542_dominariapart3_uHoQ7nIi.mp3)
+[Download MP3 Format](https://media.ormos.uk/32/38/3238e8dbae9505fb2cfc0bdc0096663f8c8357a26d3066a9f5fc07eb67593301.mp3)
 
-*   [**Episode 540**](https://media.wizards.com/2018/podcasts/magic/drivetowork540_dominariapart1_3tYb975F.mp3) *Dominaria*, Part 1
-*   [**Episode 539**](https://media.wizards.com/2018/podcasts/magic/drivetowork539_reprints_ABx4i1eE.mp3) Reprints
-*   [**Episode 538**](https://media.wizards.com/2018/podcasts/magic/drivetowork538_makingvideos_jT34ctwP.mp3) Making Videos
+*   [**Episode 540**](https://media.ormos.uk/62/e0/62e02248d189dcca75c1ec1c45787f6548ef7fd44a34b94b2f1291c1c2044208.mp3) *Dominaria*, Part 1
+*   [**Episode 539**](https://media.ormos.uk/5b/d9/5bd92b57590b6ca98bbd4ea0b29ba6017ab5b0a9fc7877648278a2e60dd3643b.mp3) Reprints
+*   [**Episode 538**](https://media.ormos.uk/31/f0/31f09400095965518bac7215aa60df26cc6e8b5542d1dce6b6f92c06d4ba28bb.mp3) Making Videos

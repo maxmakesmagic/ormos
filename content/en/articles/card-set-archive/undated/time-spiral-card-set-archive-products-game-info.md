@@ -85,7 +85,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish, German
 
-[FAQ](https://web.archive.org/web/20160709213006/https://archive.wizards.com/dci/downloads/MTGTSP%20FAQ%20083006.doc)
+[FAQ](https://media.ormos.uk/73/08/73086096bfb978f49300349a5b95a9ee227ad0e8d585cdbb60f42b54db88e862.doc)
 
 **Game Design:** Brian Tinsman (lead), Aaron Forsythe, Devin Low, and Mark Rosewater
 
@@ -103,6 +103,6 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)PRERELEASE PRIMER](/en/articles/feature/2006/09-18-time-spiral-prerelease-primer) [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)FAQ](https://web.archive.org/web/20160709213006/http://archive.wizards.com/dci/downloads/MTGTSP%20FAQ%20083006.doc)
+[![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)PRERELEASE PRIMER](/en/articles/feature/2006/09-18-time-spiral-prerelease-primer) [![](https://i.ormos.uk/ba/81/ba81caa04652bf822bb0f378364fcf3e7bbc87bb4b1bbe2ab80b5ce31fe9ab01.png)FAQ](https://media.ormos.uk/73/08/73086096bfb978f49300349a5b95a9ee227ad0e8d585cdbb60f42b54db88e862.doc)
 
 </div>

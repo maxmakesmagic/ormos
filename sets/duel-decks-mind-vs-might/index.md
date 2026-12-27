@@ -20,7 +20,7 @@ thumb: https://i.ormos.uk/a7/bd/a7bdd0ea325a0fb4911e9892fb3fea2cfc0b2c9b8096129b
 art: https://i.ormos.uk/ef/3f/ef3f265d9a127a1f8c8a93add013af3b35a2c59a0f0615d91f52f306f1a4c0a8.jpg
 art_source: http://magic.wizards.com/sites/mtg/files/3iHu7mGqFG.jpg
 ---
-[Watch the video](https://web.archive.org/web/20170413125628/http://magic.wizards.com/sites/mtg/files/3iHu7mGqFG.mp4)
+[Watch the video](https://media.ormos.uk/93/a6/93a6ea957363ffa40ec41d2de4e439adda967870ff854a4c921ec880ac8a2f32.mp4)
 
 ## March 31, 2017
 

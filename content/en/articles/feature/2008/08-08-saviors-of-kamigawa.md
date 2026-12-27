@@ -92,7 +92,7 @@ As the O-Kagachi raged against Konda, who was protected only by the power of the
 #### FAQs
 
 *   [Online FAQ](/en/articles/faq/2005/05-18-saviors-of-kamigawa-frequently-asked-questions)
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/SOKFAQ050517.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/58/18/581881c78649bcc2f5cc228a5a266b51b52b9d7de5bc7c1d2972ee77cfe32954.rtf)
 
 (For the Saviors of Kamigawa FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

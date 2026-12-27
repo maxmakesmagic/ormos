@@ -57,18 +57,18 @@ The *Mirrodin* expansion includes randomly inserted foil-finished premium cards 
 
 Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, seeking the secrets of her past, daring the perils of her present.
 
-[Download a sample chapter](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/mir_sample_chapter.pdf) (227k - pdf)
+[Download a sample chapter](https://media.ormos.uk/67/ec/67ecc24ec9d01d82321a9f16f33f5432040a21c67ad599d363a7639c6dc636ca.pdf) (227k - pdf)
 
 ## Cardlists
 
 - [Sortable Spoiler](/en/articles/card-checklists/2003/09-22-mirrodin)
-- [Spoiler List (txt)](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/generic/cardlists/mirrodin_EN.txt)
-- [Checklist (txt)](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/generic/cardlists/mirrodin_checklist_EN.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/58/07/5807d00bff9dee7712cf02bb2c1d6dacb7a88df8d2d0ed233ef3077a3d012226.txt)
+- [Checklist (txt)](https://media.ormos.uk/ee/40/ee40f311ca32759fa73cc40a976a7d34af5b31eea59ff130953780996e0f8585.txt)
 
 ## FAQs
 
 - [Online FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2)
-- [Download FAQ (.rtf)](https://web.archive.org/web/20070626164817/http://www.wizards.com/dci/downloads/MirrodinFAQ091103.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf)
 
 **European Contest**
 
@@ -110,15 +110,15 @@ The Mirrodin contest is now closed.\
 
 ![Glissa Sunseeker wallpaper](https://i.ormos.uk/86/5c/865cb527385cb97adae4cee47c42f0eae4e765bb00b11e5e3d9ef5838fe82c1c.jpg)
 
-[1024x768](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/sunseeker_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/sunseeker_800x600.jpg)
+[1024x768](https://i.ormos.uk/1f/11/1f119f614918635076d7ed2051ebecfecb446d22b759192c09ffefa886e5cbef.jpg?v=1f119f614918)\
+[800x600](https://i.ormos.uk/4c/e5/4ce5328d13553daf1b392ec4307faa866e50f2030ec3d1dc80cdb9685c0d063b.jpg?v=4ce5328d1355)
 
 ![Platinum Angel wallpaper](https://i.ormos.uk/3f/d1/3fd139de65183a95c176bf84fff0119d3a3a3e86e32fa3b0ace89f53643f4401.jpg)
 
-[1024x768](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/platinum_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/platinum_800x600.jpg)
+[1024x768](https://i.ormos.uk/18/e4/18e4f230a1b93cbc1b135a624848f9c4b24c73681c8998d47cd191cdee309466.jpg?v=18e4f230a1b9)\
+[800x600](https://i.ormos.uk/f6/d1/f6d15aa5cc4005d7a491d8d663769c0f4068a132feb4d0d9eeee4ba8c5423c88.jpg?v=f6d15aa5cc40)
 
 ![Pentavus wallpaper](https://i.ormos.uk/9f/12/9f12a01c389847ad0f3bb27cd78b14c92a2cb84b9d85d5652bf445e69ee035f8.jpg)
 
-[1024x768](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/pentavus_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070626164817/http://www.wizards.com/magic/expert/mirrodin/wallpaper/pentavus_800x600.jpg)
+[1024x768](https://i.ormos.uk/23/6b/236bde05d22b06762f450191d3315a2c10e95375dcabb12f4090a5707e5656f0.jpg?v=236bde05d22b)\
+[800x600](https://i.ormos.uk/ad/1e/ad1e4bf2a0e34ee4ef88a70b1c3081b2d4f6cda7281e0261b8611052d38acdda.jpg?v=ad1e4bf2a0e3)

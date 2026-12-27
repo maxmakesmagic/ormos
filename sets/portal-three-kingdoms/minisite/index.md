@@ -37,7 +37,7 @@ Read about the real people of the Three Kingdoms period in our [Storybook](https
 
 Spoiler List · Checklist · Other Languages
 
-[73KB](https://web.archive.org/web/20191120145952/https://www.wizards.com/magic/generic/cardlists/p3k_en_spoiler.txt) · [15KB](https://web.archive.org/web/20191120145952/https://www.wizards.com/magic/generic/cardlists/p3k_en_checklist.txt) · | Coming Soon |
+[73KB](https://media.ormos.uk/75/46/75461e9c3e47f1026a63b6ce75d5e539dcc4fdf8138f36a420980407c8ee7adf.txt) · [15KB](https://media.ormos.uk/fd/ba/fdba9bc5b56c3f833524584f4d007556bdf531e86b7dbd235d050169c9a383d9.txt) · | Coming Soon |
 
 ## The Three Kingdoms - Famous Cards
 

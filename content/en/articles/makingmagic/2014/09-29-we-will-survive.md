@@ -608,10 +608,10 @@ This podcast is another in my "20 Years in 20 Podcasts" series, where I'm going 
 
 I'm often asked how I figure out how much design space a mechanic or theme has. Today, I use my podcast to walk you through how I figure it out.
 
-*   [**Episode 161**](http://media.wizards.com/2014/podcasts/magic/drivetowork161_designspace.mp3) : *Design Space* (14.1 MB)
-*   [**Episode 160**](http://media.wizards.com/2014/podcasts/magic/drivetowork160_2003.mp3) : *2003* (14.4 MB)
-*   [**Episode 159**](http://media.wizards.com/2014/podcasts/magic/drivetowork159_blockplanspart2.mp3) : *Block Plans, Part 2* (14.1 MB)
-*   [**Episode 158**](http://media.wizards.com/2014/podcasts/magic/drivetowork158_blockplanspart1.mp3) : *Block Plans, Part 1* (14.4 MB)
+*   [**Episode 161**](https://media.ormos.uk/a8/bf/a8bfa20cf4b8c4b889c0defce4b7102f5918248876e3f5a7e645e09b3612472f.mp3) : *Design Space* (14.1 MB)
+*   [**Episode 160**](https://media.ormos.uk/cb/bd/cbbdab37253f9061d1f9b0bca17a9e1abe15fdebd6d473cf6a978d51e3c55a6c.mp3) : *2003* (14.4 MB)
+*   [**Episode 159**](https://media.ormos.uk/16/ef/16ef45ab1c42463a68f8d89b55612992ee193046c6c674938f8bb98a57d4c9d8.mp3) : *Block Plans, Part 2* (14.1 MB)
+*   [**Episode 158**](https://media.ormos.uk/53/2f/532fde9da98afced387d74887d4274f7a08504fe5c02ca71bf524ea72a4635ef.mp3) : *Block Plans, Part 1* (14.4 MB)
 *   [**Episode 157**](https://media.ormos.uk/67/06/670696a28337f8931d595415a4376fc01fddc90c94153af0b3540c3832d81ac9.mp3) : *SDCC* (15.7 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -21,8 +21,8 @@ aliases:
 
 Ready for a real blast from the past? With *Coldsnap* right around the corner, we thought we'd help get you in the mood by posting the original *Ice Age* comics for your web viewing pleasure! These aren't exactly the kind of thing we'd put out nowadays, but if you're looking for some relatively harmless nostalgia we think you'll find these right up your alley. Originally published by Armada Comics in 1995 as a series of four, the link to Volume 1 shows *Ice Age* comics #1 and #2, while Volume 2 shows comics #3 and #4. Enjoy!
 
-- [Volume 1](/sets/coldsnap/minisite/volume1) or [download](https://web.archive.org/web/20060707033717/http://www.wizards.com/magic/images/mtgcom/products/coldsnap/IceAge_V1.zip) (58MB .zip file)
-- [Volume 2](/sets/coldsnap/minisite/volume2) or [download](https://web.archive.org/web/20060707033717/http://www.wizards.com/magic/images/mtgcom/products/coldsnap/IceAge_V2.zip) (55MB .zip file)
+- [Volume 1](/sets/coldsnap/minisite/volume1) or [download](https://media.ormos.uk/25/73/25738b42f9baebf986c1accbe7988e8c10682ea224f709cb9f1a194e954fcba2.zip) (58MB .zip file)
+- [Volume 2](/sets/coldsnap/minisite/volume2) or [download](https://media.ormos.uk/9a/23/9a23f0a5478126ea668a3eb82e50cbb623d688e9e98ba4ab1f7f35c9464bcf4d.zip) (55MB .zip file)
 
 ## *Coldsnap* Unaired Commercials
 

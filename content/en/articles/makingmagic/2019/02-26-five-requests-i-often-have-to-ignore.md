@@ -178,7 +178,7 @@ Until then, may you continue to be a source of endless requests.
 
 This podcast is the third in a four-part series about the card-by-card design stories of *Lorwyn*.
 
-[Listen and read the transcript](/podcasts/2c4896f620cd6b91edf7e05d73db65e02dadd7a23b230a301c2993c7a05533ff) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork613_lorwyncardspart3_Ku80btT2.mp3)
+[Listen and read the transcript](/podcasts/2c4896f620cd6b91edf7e05d73db65e02dadd7a23b230a301c2993c7a05533ff) · [Download MP3 Format](https://media.ormos.uk/2c/48/2c4896f620cd6b91edf7e05d73db65e02dadd7a23b230a301c2993c7a05533ff.mp3?download=1)
 
   
 
@@ -190,8 +190,8 @@ This podcast is the third in a four-part series about the card-by-card design st
 
 This podcast is the fourth in a four-part series about the card-by-card design stories of *Lorwyn*.
 
-[Listen and read the transcript](/podcasts/0ae98ca9b00a667460f57e2aafbd75f62f486402384739d7016ab12a0642c633) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork614_lorwyncardspart4_h1nA43yA.mp3)
+[Listen and read the transcript](/podcasts/0ae98ca9b00a667460f57e2aafbd75f62f486402384739d7016ab12a0642c633) · [Download MP3 Format](https://media.ormos.uk/0a/e9/0ae98ca9b00a667460f57e2aafbd75f62f486402384739d7016ab12a0642c633.mp3?download=1)
 
-*   [**Episode 612**](/podcasts/ded9a64c88450e3dc3113bccb873c02c3af0405f893154dde06acbb75894a86c) *Lorwyn* Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork612_lorwyncardspart2_9iU20dD3.mp3)
-*   [**Episode 611**](/podcasts/aa046e9992a8dffe8f8f5f66f45eb1a2d2bece983ca033e0697bfabaaa70b3f6) *Lorwyn* Cards, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork611_lorwyncardspart1_l0Pz14o1.mp3)
+*   [**Episode 612**](/podcasts/ded9a64c88450e3dc3113bccb873c02c3af0405f893154dde06acbb75894a86c) *Lorwyn* Cards, Part 2 · [MP3](https://media.ormos.uk/de/d9/ded9a64c88450e3dc3113bccb873c02c3af0405f893154dde06acbb75894a86c.mp3?download=1)
+*   [**Episode 611**](/podcasts/aa046e9992a8dffe8f8f5f66f45eb1a2d2bece983ca033e0697bfabaaa70b3f6) *Lorwyn* Cards, Part 1 · [MP3](https://media.ormos.uk/aa/04/aa046e9992a8dffe8f8f5f66f45eb1a2d2bece983ca033e0697bfabaaa70b3f6.mp3?download=1)
 *   [**Episode 610**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork610_bendsandbreaks_k4JeR340.mp3) Bends and Breaks

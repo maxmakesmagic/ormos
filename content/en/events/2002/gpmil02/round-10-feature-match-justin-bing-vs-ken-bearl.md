@@ -387,7 +387,7 @@ Justin Bing is now the only 10-0 in the tournament.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051130222357/http://www.wizards.com/magic/decks/gpmil02-bearl_ken.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -446,4 +446,4 @@ Justin Bing is now the only 10-0 in the tournament.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051130222357/http://www.wizards.com/magic/decks/gpmil02-bing_justin.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/3f/a5/3fa54388ecae11356a8aa63c11e833fff9ab7ee4ae59cf8cc55bf430ca3c6f6e.dec)

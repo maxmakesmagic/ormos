@@ -17,7 +17,7 @@ thumb: https://i.ormos.uk/6a/34/6a34c8bf16acff538ed0cd4236041c1d77c451a7cfe1d233
 art: https://i.ormos.uk/65/74/6574d3aa358eeb0ae3004aa095c042cf2a533314a6298854638d60f7399cff48.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/39K7eKUd4e.jpg
 ---
-[Watch the video](https://web.archive.org/web/20180105194844/https://magic.wizards.com/sites/mtg/files/OyZmHI96cT.mp4.mp4)
+[Watch the video](https://media.ormos.uk/68/23/68234b6ca6ccdbb433c78f9b22a463ecc9d4a87ee36d786a4c0aedf1415aa08c.mp4)
 
 ![Discover the Power Hidden Within](https://i.ormos.uk/90/ea/90ea5f8d95d104cb93fdd7773312b58b57f191f3419da25416ecc50d684e7cf2.png)
 

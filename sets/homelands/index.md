@@ -30,8 +30,8 @@ art_source: http://magic.wizards.com/sites/mtg/files/images/featured/011_HML_Hea
 
 ## Cardlists & FAQs
 
-- [Spoiler List](https://web.archive.org/web/20070930031337/http://www.wizards.com/magic/generic/cardlists/Homelands.txt)
-- [Checklist](https://web.archive.org/web/20070930031337/http://www.wizards.com/magic/generic/cardlists/Homelands_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/59/fa/59fa6fafdd67fafb40fa3ba7dd7348afbae8d1165fe11c9176b18572f641a86c.txt)
+- [Checklist](https://media.ormos.uk/20/72/2072d19d922de9b580fdf27d5dfa55d31f475b6e2a9655aea5a891c62a778da0.txt)
 - [FAQ](https://web.archive.org/web/20070930031337/http://www.wizards.com/default.asp?x=magic/products/homelands-faq)
 - [Checklist](https://web.archive.org/web/20070930031337/http://www.wizards.com/default.asp?x=magic/products/homelands-checklists,,de) (German)
 - [Checklist](https://web.archive.org/web/20070930031337/http://www.wizards.com/default.asp?x=magic/products/homelands-checklists,,es) (Spanish)

@@ -489,7 +489,7 @@ Until then, I hope you've been enjoying the *Great Designer Search 3* so far and
 
 This is a companion podcast to one I did about designing sets that revisit worlds we've been to before. In this podcast, I talk about designing for a new world.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork515_buildingnewworlds.mp3)
+[Download MP3 Format](https://media.ormos.uk/92/20/9220e25fa841390ea9b080f31f09902ce08622d78dd69295303a5a56a8cc6a32.mp3)
 
  
 
@@ -501,8 +501,8 @@ This is a companion podcast to one I did about designing sets that revisit world
 
 This podcast was made for you to share with someone new to *Magic*. I walk through the basics and demonstrate the important things to do when introducing the game.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork516_newtomagic.mp3)
+[Download MP3 Format](https://media.ormos.uk/24/1a/241adef60cdd988bdbf832f864029366d9a1f7d2160cf38000e26145d73ac9a3.mp3)
 
-*   [**Episode 514**](http://media.wizards.com/2018/podcasts/magic/drivetowork514_unstablepre-prerelease.mp3) *Unstable* Pre-Prelease (22.1 MB)
-*   [**Episode 513**](http://media.wizards.com/2018/podcasts/magic/drivetowork513_unstablevariants.mp3) *Unstable* Variants (24.6 MB)
-*   [**Episode 512**](http://media.wizards.com/2018/podcasts/magic/drivetowork512_playtestcards.mp3) Playtest Cards (25.7 MB)
+*   [**Episode 514**](https://media.ormos.uk/df/0d/df0d545a7a96d065be474dd54ded63877d9b72563d4d25c1ebdb4ee2051b6266.mp3) *Unstable* Pre-Prelease (22.1 MB)
+*   [**Episode 513**](https://media.ormos.uk/7e/5c/7e5cbc1fb76f7010cdd5d20e6c9916ecc820bc0f1a6fcf07556c9b8e6c602f3c.mp3) *Unstable* Variants (24.6 MB)
+*   [**Episode 512**](https://media.ormos.uk/19/d3/19d32193c1276ef11fbe6a0d5350010e4b828a6a2adb922c528ee7dc127dc739.mp3) Playtest Cards (25.7 MB)

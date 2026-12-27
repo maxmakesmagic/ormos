@@ -226,7 +226,7 @@ Final Result Neil "JT Money" Reeves 2, Baby Huey 1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702084222/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Battle of Wits</h2>
@@ -324,4 +324,4 @@ Final Result Neil "JT Money" Reeves 2, Baby Huey 1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702084222/http://www.wizards.com/magic/decks/gpmil02-jensen_william.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)

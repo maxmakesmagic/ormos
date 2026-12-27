@@ -987,7 +987,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia1.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/9a/039ad6e5b49395e7ea05791a000b3f643c84761940e843ca2399ca407cbeb405.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 2nd Place</h2>
@@ -1049,7 +1049,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia2.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0d/a4/0da4b32acd0e06eb5b82c687f2fe47335699bf11f1429f7cfa0e8892493812c6.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 3rd Place</h2>
@@ -1107,7 +1107,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia3.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/ef/ac/efac0b5fb96065656a32afe1adf1410465e84221ad45cfb59669d87e8332df82.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 4th Place</h2>
@@ -1165,7 +1165,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia4.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/3b/85/3b854d9736f9323061e39cc3146a51ba721666ef23f1177fefe982c2aed04d9e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 5th Place</h2>
@@ -1221,7 +1221,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia5.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c1/c1/c1c15ac020556789aab342c36188e4e1304fee4464e2e978e1c8b119d0b91875.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 6th Place</h2>
@@ -1278,7 +1278,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia6.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a4/7f/a47fbc84080bd5b9593919f9e697c463d04553bc4dc4f5171a0c0729b979eeda.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 7th Place</h2>
@@ -1334,7 +1334,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia7.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/3d/03/3d0350cd50d1281cf604fefcdc1b10340fe181c41ab2ec9558adc7c4cade69fe.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Malaysian Nationals - 8th Place</h2>
@@ -1390,4 +1390,4 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://www.wizards.com/magic/decks/2002nats-malaysia8.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/ec/9b/ec9b5884027a91493131c37dcb873e6a3f94dfa9e3c6ff702179c1a64d284b99.dec)

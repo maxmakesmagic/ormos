@@ -262,8 +262,8 @@ This is another podcast in my series "20 Years in 20 Podcasts." Today I talk all
 
 This is part one of a two-part series talking about the inspirations for each of *Magic*'s twenty blocks.
 
-*   [**Episode 251**](http://media.wizards.com/2015/podcasts/magic/drivetowork251_blockinspirationspart1.mp3) Block Inspirations, Part 1 (14.6 MB)
-*   [**Episode 250**](http://media.wizards.com/2015/podcasts/magic/drivetowork250_2011.mp3) 2011 (16.2 MB)
-*   **[Episode 249](http://media.wizards.com/2015/podcasts/magic/drivetowork249_evergreenkeywords.mp3)** Evergreen Keywords (21.0 MB)
-*   **[**Episode 248**](http://media.wizards.com/2015/podcasts/magic/drivetowork248_10thingsstrategy.mp3)** 10 Things Every Game Needs – Strategy (20.1 MB)
-*   ******[**Episode 247**](http://media.wizards.com/2015/podcasts/magic/drivetowork247_judging.mp3)****** Judging (16.3 MB)
+*   [**Episode 251**](https://media.ormos.uk/12/03/120316dfdf1adefd071cdcb674e7d47273ceda36fdebe6ab74da508e8786ae57.mp3) Block Inspirations, Part 1 (14.6 MB)
+*   [**Episode 250**](https://media.ormos.uk/a3/74/a374e327a71059b76b0d16c78be66afe6a65ba649bc54bdcbbe7e26d4548e251.mp3) 2011 (16.2 MB)
+*   **[Episode 249](https://media.ormos.uk/3b/f8/3bf857786fc14caefeba0c55fd4a4c5d879549b925d60993bb364bfe3cdb070d.mp3)** Evergreen Keywords (21.0 MB)
+*   **[**Episode 248**](https://media.ormos.uk/0e/55/0e5546f6856a1af13a9468ef8a32ce6c19d11d0d4d0f321a9b6081f108c62f95.mp3)** 10 Things Every Game Needs – Strategy (20.1 MB)
+*   ******[**Episode 247**](https://media.ormos.uk/fc/fd/fcfd00bba15b5d159c07624876b16d106bfe65f7495755ce72c1f56584f658ca.mp3)****** Judging (16.3 MB)

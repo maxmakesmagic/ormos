@@ -254,10 +254,10 @@ I started a new activity on my Twitter where I put sixteen items from a particul
 
 Melissa DeTora joins me again as my carpool guest for a two-parter (to *and* from work). This is the first part of a two-part series where she and I talk all about our *Magic* firsts.
 
-*   [**Episode 303**](http://media.wizards.com/2016/podcasts/magic/drivetowork303_firstspart1.mp3) First, Part 1 (17.2 MB)
-*   [**Episode 302**](http://media.wizards.com/2016/podcasts/magic/drivetowork302_headtohead.mp3) Head-to-Head (17.0 MB)
-*   [**Episode 301**](http://media.wizards.com/2016/podcasts/magic/drivetowork301_celebrity.mp3) Celebrity (19.2 MB)
-*   [**Episode 300**](http://media.wizards.com/2016/podcasts/magic/drivetowork300_2013.mp3) 2013 (17.4 MB)
-*   [**Episode 299**](http://media.wizards.com/2016/podcasts/magic/drivetowork299_choicevsoption.mp3) Choices vs. Options (19.1 MB)
+*   [**Episode 303**](https://media.ormos.uk/fa/61/fa614bfbd39040ea8a10857898e5a953e36e8178bec6f224176212339c66f0b9.mp3) First, Part 1 (17.2 MB)
+*   [**Episode 302**](https://media.ormos.uk/8a/86/8a86967d152cea8ae871b819f17ad6998b6e5ab36d000c482a9a55377b61b586.mp3) Head-to-Head (17.0 MB)
+*   [**Episode 301**](https://media.ormos.uk/18/1b/181b2468b1ab56be4324a52bde82fe0d52889573da747140c4e459c7e6a0d7c5.mp3) Celebrity (19.2 MB)
+*   [**Episode 300**](https://media.ormos.uk/84/5d/845d374766386e6371fd97db18af99798df51973c298e1075e398553a16d5776.mp3) 2013 (17.4 MB)
+*   [**Episode 299**](https://media.ormos.uk/55/a3/55a3e2ef5d2b86b5a545a4727812b45e78500e6dda8461e989753f8b75b1e284.mp3) Choices vs. Options (19.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

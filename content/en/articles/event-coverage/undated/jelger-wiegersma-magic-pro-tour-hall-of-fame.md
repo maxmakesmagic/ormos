@@ -583,7 +583,7 @@ Listed below are notable decklists from Jelger Wiegersma's Pro Tour career.
 *   [Pro Tour–Seattle 2004 Semifinals:](https://media.ormos.uk/38/24/382413abec473bdc70f89bc345989fb8fb41359ae0234368b3e3973d90b0ef9f.mp4) Von Dutch vs. Pocket Rockets (73 MB WMP)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 3:](https://media.ormos.uk/91/24/9124bee7e96283bc42c342ee078e3c83e1af406f72058bd8ae2029684869b64b.mp4) Jelger Wiegersma vs. Gabriel Nassif (15.8 MB QT)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 4:](https://media.ormos.uk/bf/9b/bf9bcdbd601c8d7fb2d59e90a8751a438f894f5f3fb7781ea0f0d4c0a1f9be9c.mp4) Jelger Wiegersma vs. Gabriel Nassif (24.6 MB QT)
-*   [Pro Tour–Kobe 2004 Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/wiegersma.zip) Jelger Wiegersma (1.31 MB QT)
+*   [Pro Tour–Kobe 2004 Player Intro:](https://media.ormos.uk/72/25/7225074b9009ca5834f750df799f43e7dfaaf6d26b9213a50412538ed702eac5.mp4) Jelger Wiegersma (1.31 MB QT)
 
 ### Photo Gallery
 

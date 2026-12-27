@@ -54,20 +54,20 @@ The *Fifth Dawn* expansion includes randomly inserted foil-finished premium card
 
 In a world changed by the appearance of a new sun, the only ally Glissa knows she can depend on in the fight against Memnarch is the goblin, Slobad.
 
-[Download a sample chapter](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/expert/fifth_dawn/5dn_sample_chapter.pdf) (201k - pdf)
+[Download a sample chapter](https://media.ormos.uk/93/d6/93d64d6222615fafdd027eb97ab98fbd6191489fda4233001b303e2f02c8eeb3.pdf) (201k - pdf)
 
 ## Cardlists & FAQs
 
 ### Cardlists
 
 - [Sortable Spoiler](/sets/fifth-dawn/spoiler)
-- [Spoiler List (txt)](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/generic/cardlists/fifthdawn_spoiler_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/generic/cardlists/fifthdawn_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/c2/c7/c2c7d4b31feb1c7d8f009d3bb538fb3924cdf282d2d878a556fefe027f47974f.txt)
+- [Checklist (txt)](https://media.ormos.uk/de/b2/deb2f49a1c1ff15b9550ffd209402e9a8bfdf93ef3cac392a3a96e8652217a2f.txt)
 
 ### FAQs
 
 - [Online FAQ](/en/articles/faq/2004/05-19-fifth-dawn-frequently-asked-questions)
-- [Download FAQ (.rtf)](https://web.archive.org/web/20060831231631/http://www.wizards.com/dci/downloads/FifthDawnFAQ051904.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/5a/36/5a3632cbfee703ee8cce0eed68fec98e9c28c5c05b37dc3bbf98ed0116970f04.rtf)
 
 ## Theme Decks
 
@@ -109,12 +109,12 @@ In a world changed by the appearance of a new sun, the only ally Glissa knows sh
 
 ![Fifth Dawn wallpaper](https://i.ormos.uk/6e/0e/6e0ed96c594b8690cff9bdf1e7dbb7e3b9143d3e5a1c45f49a71ad8bd8293cdb.jpg)
 
-[1280x960](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/expert/Fifth_Dawn/wallpaper_synod_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/expert/Fifth_Dawn/wallpaper_synod_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/expert/Fifth_Dawn/wallpaper_synod_800x600.jpg)
+[1280x960](https://i.ormos.uk/09/6b/096b835e631b424147e8174ef58dd446b42630bf54aa5514b5408977c88c460f.jpg)\
+[1024x768](https://i.ormos.uk/fc/13/fc136891c8459c5be32a947945b7284da58c6ad86bed36286ee3b4d7eb1362c8.jpg)\
+[800x600](https://i.ormos.uk/ff/dd/ffdd4d0b4746fb413ae7e622451d85adf67325a56f03b90cf55d733c0b79103d.jpg)
 
 ![Fifth Dawn wallpaper](https://i.ormos.uk/6b/bb/6bbb9d8d954bf829ec43592b92165deaeae7a69b0813b571e4009998db08decb.jpg)
 
-[1280x960](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/images/mtgcom/wallpapers/wallpaper_RMasticore_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/images/mtgcom/wallpapers/wallpaper_RMasticore_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060831231631/http://www.wizards.com/magic/images/mtgcom/wallpapers/wallpaper_RMasticore_800x600.jpg)
+[1280x960](https://i.ormos.uk/52/f9/52f98ae8017565b83823c0b6c2fc3a6c6c4c1b26363c9ca8582f32eb01413e79.jpg)\
+[1024x768](https://i.ormos.uk/e5/2e/e52ea7317e883e7137f5ac1f8ad83d2dd5e8a88259c2b0e2408e128de3c00716.jpg)\
+[800x600](https://i.ormos.uk/77/02/77022e523946a879662d6b3e2f335469159479b8957daec9314bfb8734f6698f.jpg)

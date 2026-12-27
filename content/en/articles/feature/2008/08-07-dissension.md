@@ -114,7 +114,7 @@ In this final expansion set in the city-plane of Ravnica, players will be introd
 #### FAQs
 
 *   Download FAQ:
-    [EN](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/DISFAQ041306.doc "Click to view 'EN.doc'.")
+    [EN](https://media.ormos.uk/c7/8c/c78c3df263e128bc586e8df1af454d9bf500ac440223e23c98e4ff159ebc7fa6.doc "Click to view 'EN.doc'.")
 
 (For the Dissension FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 
 

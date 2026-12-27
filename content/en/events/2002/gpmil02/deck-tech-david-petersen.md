@@ -341,4 +341,4 @@ Petersen is now in good position to make Top 8 and get back to the Pro Tour agai
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051204182108/http://www.wizards.com/magic/decks/gpmil02-petersen_david.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cc/45/cc458e2ed8ca37bf3d9dabe42f6492640503447a8f8f79407a473035bdc96f6e.dec)

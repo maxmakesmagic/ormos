@@ -241,7 +241,7 @@ Until then, may you enjoy some good stories.
 
 In this podcast, I talk about my time as editor-in-chief of *Duelist*, the *Magic*-themed magazine Wizards used to produce.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork533_EditorInChief_avX3b.mp3)
+[Download MP3 Format](https://media.ormos.uk/bf/2e/bf2ea8dc7925cd189df997d2234472cffc205802748455f4b883b773b3e9574a.mp3)
 
  
 
@@ -251,8 +251,8 @@ In this podcast, I talk about my time as editor-in-chief of *Duelist*, the *Magi
 
 In this podcast, I talk about how we design legendary cards.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork534_DesigningLegendaries_fv2Og.mp3)
+[Download MP3 Format](https://media.ormos.uk/6b/75/6b7551b787738b9f492bce9233cd749c788630c03992a1597652c6cb2ef9f8fa.mp3)
 
-*   [**Episode 532**](https://media.wizards.com/2018/podcasts/magic/drivetowork532_morph_nNs3oL.mp3) Morph
-*   [**Episode 531**](https://media.wizards.com/2018/podcasts/magic/drivetowork531_magicEvolutionPart3_s8Eoe3N.mp3) Magic Evolution, Part 3
-*   [**Episode 530**](https://media.wizards.com/2018/podcasts/magic/drivetowork530_whatIsAGame_Rv4mL.mp3) What Is a Game
+*   [**Episode 532**](https://media.ormos.uk/50/52/5052d62f228a2647235b3c94988db8718dd02f9ddccf4cc831dc4361e4821281.mp3) Morph
+*   [**Episode 531**](https://media.ormos.uk/f5/40/f540c3a880095dbf2c61dc1479b5f1dbdca4bb3fc498dc37c4220a29d22bd4eb.mp3) Magic Evolution, Part 3
+*   [**Episode 530**](https://media.ormos.uk/8f/2f/8f2f8f088c374bda1f85454d39f901032d671d63b7d1d0f61aa8c633d73f86e3.mp3) What Is a Game

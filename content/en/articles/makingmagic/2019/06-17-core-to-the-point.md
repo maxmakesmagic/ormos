@@ -208,7 +208,7 @@ Until then, may you have fun starting to plan your Chandra deck.
 
 *Magic* is printed in eleven languages. In this podcast, I talk about how that came to be and how making a game printed in so many languages impacts game design.
 
-[Listen and read the transcript](/podcasts/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork645_languages_J3si99Rr.mp3)
+[Listen and read the transcript](/podcasts/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b) · [Download MP3 Format](https://media.ormos.uk/cb/08/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b.mp3?download=1)
 
   
 
@@ -220,8 +220,8 @@ Until then, may you have fun starting to plan your Chandra deck.
 
 Working on *Magic* has taken me to many countries around the world. In this podcast, I reminisce about all the places I've visited on *Magic*'s dime.
 
-[Listen and read the transcript](/podcasts/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork646_seeingtheworld_gJr2Jsk4.mp3)
+[Listen and read the transcript](/podcasts/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49) · [Download MP3 Format](https://media.ormos.uk/ac/ae/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49.mp3?download=1)
 
-*   [**Episode 644**](/podcasts/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c) Ajani's Pridemate · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork644_ajanispridemate_gEu83I44.mp3)
-*   [**Episode 643**](/podcasts/094dff74b4644b66bfabde5b81f2b3c946e111bced956f7e9eca4490d691d603) Breaking Rules · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork643_breakingrules_Jk35Ue22.mp3)
-*   [**Episode 642**](/podcasts/ddf8e892a9fb7d8a3462518da028bf7374f506c0b7c57d12ae2ffe125ce179c0) Retired Mechanics · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork642_retiredmechanics_fHOk9j64.mp3)
+*   [**Episode 644**](/podcasts/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c) Ajani's Pridemate · [MP3](https://media.ormos.uk/bc/32/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c.mp3?download=1)
+*   [**Episode 643**](/podcasts/094dff74b4644b66bfabde5b81f2b3c946e111bced956f7e9eca4490d691d603) Breaking Rules · [MP3](https://media.ormos.uk/09/4d/094dff74b4644b66bfabde5b81f2b3c946e111bced956f7e9eca4490d691d603.mp3?download=1)
+*   [**Episode 642**](/podcasts/ddf8e892a9fb7d8a3462518da028bf7374f506c0b7c57d12ae2ffe125ce179c0) Retired Mechanics · [MP3](https://media.ormos.uk/dd/f8/ddf8e892a9fb7d8a3462518da028bf7374f506c0b7c57d12ae2ffe125ce179c0.mp3?download=1)

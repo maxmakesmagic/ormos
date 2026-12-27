@@ -147,7 +147,7 @@ People who win a Trial event are awarded 3 byes in the Grand Prix that it feeds.
 
 [![](https://i.ormos.uk/b5/42/b5429627c1a6ead8c1e42b8db83d22270e6edf5cc898f156c4ea7002852e45c4.jpg)](https://i.ormos.uk/da/2e/da2e354cb33793b4b0ba8aeaccb068fe4112a2b059bcd355d2e7217b99ee9e11.jpg)Get a FOIL **[Crystalline Sliver](https://i.ormos.uk/da/2e/da2e354cb33793b4b0ba8aeaccb068fe4112a2b059bcd355d2e7217b99ee9e11.jpg)** when playing a Side Event on Sunday @ the Summer GP (\*Until stock lasts).  
   
- Click [here](https://web.archive.org/web/20130703161552/http://www.wizards.com/magic/images/ads/SE%20Madrid.doc) for the side events schedule
+ Click [here](https://media.ormos.uk/35/2c/352ccbb38416140b2c8c09cfd5f4a42ebe73dbb357bd720dd08710474b805413.doc) for the side events schedule
 
 ### Side entertainment [](<#GP Factsheet>)
 

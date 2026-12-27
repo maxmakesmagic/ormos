@@ -918,7 +918,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/74/80/7480760015314a8191152bc2fa7f4adee2c7dddbf75240ce3a9bf0aaf5f530eb.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Maritimes Regionals 2nd Place: U/G/R Snaketongue</h2>
@@ -981,7 +981,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b1/77/b177031322c4422a6f25ab64371a3ec3baa99b40b4b48f777dabe9c47878d52c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Maritimes Regionals 3rd Place: B/R Braids</h2>
@@ -1101,7 +1101,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/fa/8c/fa8c13665b56f06be3c1dff6215c1014be1da8f4edfba2ed3418fc77bea2f3d8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Maritimes Regionals 5th Place: B/U/G Beats</h2>
@@ -1158,7 +1158,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/5a/41/5a41ed49dd6fca96f21a82bf0c6a4465cb7d2814112fe3b2d1f44ea4c258755d.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Deck</h2>
@@ -1216,7 +1216,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e0/53/e0534645467fd4c3d79823e7baf8a23cb1d76dfda8f2e97dc73526ec298f5bb3.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Maritimes Regionals 7th Place: Psychatog</h2>
@@ -1271,7 +1271,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b5/32/b532aaddc113b8f32105159f177328bf1b90e463124c0859bed804ea83fde1c6.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Maritimes Regionals 8th Place: R/G/B Beats</h2>
@@ -1329,4 +1329,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010027/http://www.wizards.com/magic/decks/2002regionals-canadacentralmaritimes8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ea/7e/ea7e756df58890cce395ed3aedc186725f9f8ebf6ab2bd92215efccd1bdee62d.dec)

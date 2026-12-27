@@ -302,7 +302,7 @@ Until then, may you know the joy of winning with a Zombie Camel.
 
 I asked for feedback about my podcast, and one of the most common replies I got was that people would like me to occasionally mix in more recent design stories. So, this is part one of a two-part series on the design of *Amonkhet*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork452_amonkhet_pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/b6/be/b6beb68d18dfc5fa6cacfa55dac938505d0a4a1603c445339b78f48106edf250.mp3)
 
  
 
@@ -314,8 +314,8 @@ I asked for feedback about my podcast, and one of the most common replies I got 
 
 This is second part of my two-part series on the design of *Amonkhet*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork453_amonkhet_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/77/e8/77e8b8466d6937a1285c1c5854ffd5ea90ce6e7c956490cb592576cb43169c46.mp3)
 
-*   [**Episode 451**](http://media.wizards.com/2017/podcasts/magic/drivetowork451_becomingagamedesigner.mp3) Becoming a Game Designer (26.5 MB)
-*   [**Episode 450**](http://media.wizards.com/2017/podcasts/magic/drivetowork450_rndwavethree.mp3) R&D Wave Three (26.3 MB)
-*   [**Episode 449**](http://media.wizards.com/2017/podcasts/magic/drivetowork449_counters.mp3) Counters (30.1 MB)
+*   [**Episode 451**](https://media.ormos.uk/d7/7e/d77ed9356665c0a056c7941b864b9e771fe3fbc10abde4b662942aed7cf828c5.mp3) Becoming a Game Designer (26.5 MB)
+*   [**Episode 450**](https://media.ormos.uk/83/74/8374eaa9d29e3cdeeb08db65d613d126aca99b2b06597f9999022d7310954363.mp3) R&D Wave Three (26.3 MB)
+*   [**Episode 449**](https://media.ormos.uk/19/d1/19d10900e9ba69166031a406583b4543363d1d0ee3a864ac24bfbeb0958f5c69.mp3) Counters (30.1 MB)

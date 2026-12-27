@@ -308,8 +308,8 @@ This podcast is the second in a two-part series where I talk about the inspirati
 
 This is another in my series on two-color pairs. Today is the ninth in the ten-part series.
 
-*   [****Episode 253****](http://media.wizards.com/2015/podcasts/magic/drivetowork253_redwhite.mp3) Red-White (13.9 MB)
-*   [********Episode 252********](http://media.wizards.com/2015/podcasts/magic/drivetowork252_blockinspirationspart2.mp3) Block Inspirations, Part 2 (15.9 MB)
-*   [**Episode 251**](http://media.wizards.com/2015/podcasts/magic/drivetowork251_blockinspirationspart1.mp3) Block Inspirations, Part 1 (14.6 MB)
-*   [**Episode 250**](http://media.wizards.com/2015/podcasts/magic/drivetowork250_2011.mp3) 2011 (16.2 MB)
-*   **[Episode 249](http://media.wizards.com/2015/podcasts/magic/drivetowork249_evergreenkeywords.mp3)** Evergreen Keywords (21.0 MB)
+*   [****Episode 253****](https://media.ormos.uk/26/0f/260f9b23816518a7e978981cf95a8a7c45591641341160eb38113dc764752175.mp3) Red-White (13.9 MB)
+*   [********Episode 252********](https://media.ormos.uk/3c/f6/3cf679996067d47d973b831942ee064f0d7c68b7af9ba9d2fe20a466374cc060.mp3) Block Inspirations, Part 2 (15.9 MB)
+*   [**Episode 251**](https://media.ormos.uk/12/03/120316dfdf1adefd071cdcb674e7d47273ceda36fdebe6ab74da508e8786ae57.mp3) Block Inspirations, Part 1 (14.6 MB)
+*   [**Episode 250**](https://media.ormos.uk/a3/74/a374e327a71059b76b0d16c78be66afe6a65ba649bc54bdcbbe7e26d4548e251.mp3) 2011 (16.2 MB)
+*   **[Episode 249](https://media.ormos.uk/3b/f8/3bf857786fc14caefeba0c55fd4a4c5d879549b925d60993bb364bfe3cdb070d.mp3)** Evergreen Keywords (21.0 MB)

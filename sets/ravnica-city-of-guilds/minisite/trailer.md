@@ -32,7 +32,7 @@ layout:
     width: 307
     height: 35
   - label: Ravnica trailer (MP4)
-    href: http://www.wizards.com/magic/images/mtgcom/arcana300/RavnicaTrailerQuicktime.zip
+    href: https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4
     left: 316
     top: 202
     width: 131
@@ -40,6 +40,6 @@ layout:
 ---
 - [Ravnica Trailer - Small Flash](/flash/70042c4fb69d02073dd24ef99a00c963752cf0c7b3ef1254ec558e681dc571a1)
 - [Ravnica Trailer - Large Flash](/flash/73cad2dc4b058499b770198300a0183710c7edc66983c1be3eb23d6cdde4ab3f)
-- [Ravnica trailer (MP4)](http://www.wizards.com/magic/images/mtgcom/arcana300/RavnicaTrailerQuicktime.zip)
+- [Ravnica trailer (MP4)](https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4)
 
 [Ravnica: City of Guilds](/sets/ravnica-city-of-guilds/minisite)

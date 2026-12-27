@@ -34,7 +34,7 @@ Three more planeswalkers are dead or lost. How many more will allow themselves t
 
 For once in his life, Teferi can’t run away.
 
-[Read a sample chapter (PDF in a ZIP file)](http://ww2.wizards.com/Books/Downloads/products_magicnovel_959357400.zip)
+[Read a sample chapter (PDF in a ZIP file)](https://media.ormos.uk/96/22/9622413b8eb82fa241368a42cf7d17f393e2855cbb2a5d63c1146be10fa5024b.zip)
 
 | Book | Future Sight |
 |---|---|

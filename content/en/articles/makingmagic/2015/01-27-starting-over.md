@@ -377,10 +377,10 @@ I flash Richard, and by the time he comes out of it I am long gone.
 
 This week have the the last two parts (of a four-part series) on the design of Scourge. Dragon-themed sets have come a long way.
 
-*   [**Episode 195**](http://media.wizards.com/2015/podcasts/magic/drivetowork195_scourgepart4.mp3) *Scourge*, Pt. 4 (15.2 MB)
-*   [**Episode 194**](http://media.wizards.com/2015/podcasts/magic/drivetowork194_scourgepart3.mp3) *Scourge*, Pt. 3 (15.2 MB)
-*   [**Episode 193**](http://media.wizards.com/2015/podcasts/magic/drivetowork193_scourgepart2.mp3) *Scourge*, Pt. 2 (14.8 MB)
-*   [**Episode 192**](http://media.wizards.com/2015/podcasts/magic/drivetowork192_scourgepart1.mp3) *Scourge*, Pt. 1 (14.4 MB)
-*   [**Episode 191**](http://media.wizards.com/2015/podcasts/magic/drivetowork191_worldbuilding.mp3) : World Building (13.4 MB)  
+*   [**Episode 195**](https://media.ormos.uk/44/73/4473fa9ed4985817588a73974c8280c67c885b3f450124c2cd52467299382c20.mp3) *Scourge*, Pt. 4 (15.2 MB)
+*   [**Episode 194**](https://media.ormos.uk/61/10/61104e8c385d39fa91c4d1130557665ab17f71105be3d9f4eb7f72f5e1d1b26a.mp3) *Scourge*, Pt. 3 (15.2 MB)
+*   [**Episode 193**](https://media.ormos.uk/b1/7b/b17b35fa986d14763659dd8efcd960b28bd74e5d2297b4691abb373fc98524b2.mp3) *Scourge*, Pt. 2 (14.8 MB)
+*   [**Episode 192**](https://media.ormos.uk/15/ad/15ad2cbe42a088bc3daac0b36153cb5f5392fd15ea751998ffe4494e9c5071f1.mp3) *Scourge*, Pt. 1 (14.4 MB)
+*   [**Episode 191**](https://media.ormos.uk/c7/e3/c7e3061a53810ebe4c7d81540fdf70f4d31b385986e740aeb02a60284d48968d.mp3) : World Building (13.4 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

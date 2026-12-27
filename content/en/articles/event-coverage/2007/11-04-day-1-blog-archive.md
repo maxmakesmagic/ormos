@@ -338,7 +338,7 @@ Luis Scott-Vargas 2 – 1 Olivier Ruel
 
 With their three byes now a distant memory, the Pros must prove round after round that they deserve to be on top of the pile. Join our six gaming gladiators as they attempt to negotiate their early matchups. This show includes a fantastic battle between Raphael Levy and Tiago Chan, and wise words from those in the know.
 
-[Click here for the Podcast](https://web.archive.org/web/20071104000000/http://webcast2.wizards.com/podcasts/07krakow/GP_Krakow_3.mp3%20)!
+[Click here for the Podcast](https://media.ormos.uk/a2/0a/a20a358b60f8029ac6e675fc690d49dac3c72c1a3908aeae741dea3d463b2f85.mp3)!
 
 ## Saturday, November 3: 8:17 p.m. – Round 8: André Coimbra vs Willy Edel
 

@@ -139,7 +139,7 @@ render_recovery: []
 *   [Pro Tour–Seattle 2004 Semifinals:](https://media.ormos.uk/38/24/382413abec473bdc70f89bc345989fb8fb41359ae0234368b3e3973d90b0ef9f.mp4) Von Dutch vs. Pocket Rockets (73 MB WMP)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 3:](https://media.ormos.uk/91/24/9124bee7e96283bc42c342ee078e3c83e1af406f72058bd8ae2029684869b64b.mp4) Jelger Wiegersma vs. Gabriel Nassif (15.8 MB QT)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 4:](https://media.ormos.uk/bf/9b/bf9bcdbd601c8d7fb2d59e90a8751a438f894f5f3fb7781ea0f0d4c0a1f9be9c.mp4) Jelger Wiegersma vs. Gabriel Nassif (24.6 MB QT)
-*   [Pro Tour–Kobe 2004 Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/wiegersma.zip) Jelger Wiegersma (1.31 MB QT)
+*   [Pro Tour–Kobe 2004 Player Intro:](https://media.ormos.uk/72/25/7225074b9009ca5834f750df799f43e7dfaaf6d26b9213a50412538ed702eac5.mp4) Jelger Wiegersma (1.31 MB QT)
 
 ### Olivier Ruel
 
@@ -310,7 +310,7 @@ You can also watch Randy's many Pro Tour webcasts by visiting the [Webcast Archi
 ### Alan Comer
 
 *   [1997 U.S. Nationals Interview](https://media.ormos.uk/6f/ee/6fee6aa8c058258cc3e6f5545808b2d05b7737c5356ff9e71d0a6b0ccf6ecf0b.mp4) (5.3 MB)
-*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](http://webcast2.wizards.com/archives/Comer/PTLA97HoviComer_Semifinals3_WM9_256Kbps.wmv.zip) (13 MB)
+*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](https://media.ormos.uk/8d/2e/8d2e7f73739073a0e0dd0c3c08aff5d0d2e707bc01acc3f25c70e031e749976d.mp4) (13 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 1](https://media.ormos.uk/e9/84/e984eba747953fc32563ee950daf3f9ec54e9d4b478f24490a0aad4fea703f05.mp4): Alan Comer vs. Kai Budde (28 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 2](https://media.ormos.uk/4a/6a/4a6a9a4fe1beefd9261779ad94c378fd837f2bc9fbddc50d6217a6284296d98d.mp4): Alan Comer vs. Kai Budde (26 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 3](https://media.ormos.uk/84/90/84908fcc5cf210b0fbfdbebd35436f80b72be890d3d36d0c6606301fd047dfe1.mp4): Alan Comer vs. Kai Budde (11 MB)

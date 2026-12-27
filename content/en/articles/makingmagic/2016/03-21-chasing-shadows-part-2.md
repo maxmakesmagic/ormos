@@ -188,10 +188,10 @@ One of the most common questions I get is "How can I get a job in *Magic* R&D/at
 
 *Magic* is created through teams working together, so in this podcast I talk all about how to work well with others.
 
-*   [**Episode 315**](http://media.wizards.com/2016/podcasts/magic/drivetowork315_collaboration.mp3) Collaboration (22.3 MB)
-*   [**Episode 314**](http://media.wizards.com/2016/podcasts/magic/drivetowork314_gettingajob.mp3) Getting a Job (21.0 MB)
-*   [**Episode 313**](http://media.wizards.com/2016/podcasts/magic/drivetowork313_limitededitionpart6.mp3) *Limited Edition*, Part 6 (16.0 MB)
-*   [**Episode 312**](http://media.wizards.com/2016/podcasts/magic/drivetowork312_limitededitionpart5.mp3) *Limited Edition*, Part 5 (15.9 MB)
-*   [**Episode 311**](http://media.wizards.com/2016/podcasts/magic/drivetowork311_limitededitionpart4.mp3) *Limited Edition*, Part 4 (16.4 MB)
+*   [**Episode 315**](https://media.ormos.uk/f2/62/f262023bcc076cb82da9902dd54ac416de67e76aa7bb98d697983d39cb4891bd.mp3) Collaboration (22.3 MB)
+*   [**Episode 314**](https://media.ormos.uk/b6/62/b662559c6625f9530eaa24debd21f0327fcbc3ede861b31d82374c27492ff3fd.mp3) Getting a Job (21.0 MB)
+*   [**Episode 313**](https://media.ormos.uk/4d/b3/4db3e6e2129bf06dc460033b9455777a82ae907be2eb024f94e66ce49f0b5c5c.mp3) *Limited Edition*, Part 6 (16.0 MB)
+*   [**Episode 312**](https://media.ormos.uk/16/cc/16cc8f872ac8a61fe09e720e98277b5b2b745e1f0039679119cb281e8f162098.mp3) *Limited Edition*, Part 5 (15.9 MB)
+*   [**Episode 311**](https://media.ormos.uk/09/4a/094a0632e580e5cb364b5445dcdfafe401fcf1315ba9cabac8d14875d8f3ae5d.mp3) *Limited Edition*, Part 4 (16.4 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

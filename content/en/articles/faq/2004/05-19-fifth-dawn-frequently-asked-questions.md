@@ -571,7 +571,7 @@ render_recovery:
 
 *Compiled by Paul Barclay, David DeLaney, and Jeff Jordan*
 
-[Fifth Dawn FAQ in Rich Text format (74k)](https://web.archive.org/web/20040519000000/http://www.wizards.com/dci/downloads/FifthDawnFAQ051904.rtf)
+[Fifth Dawn FAQ in Rich Text format (74k)](https://media.ormos.uk/5a/36/5a3632cbfee703ee8cce0eed68fec98e9c28c5c05b37dc3bbf98ed0116970f04.rtf)
 
 ![](https://i.ormos.uk/9e/9f/9e9f97d017416bca2546a0dc61751ede14ddc86929bee51fc9de14b9fd85437f.jpg)
 

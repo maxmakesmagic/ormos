@@ -166,7 +166,7 @@ Some notes on this card and cycle:
 
 As you can see, we did our best to give the “bodies” abilities that really highlighted one color. You'll have to trust me that the comes-into-play abilities really highlight the other color. Or, just go see for yourself [this weekend at the Prerelease](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer)! I, along with other members of R&D, will be at the Seattle event rubbing elbows with the players.
 
-If you plan on going and want to bone up on the three new mechanics (forecast, hellbent, and graft), plus get a refresher on the ins and outs of split cards, check out [the *Dissension* FAQ here](https://web.archive.org/web/20060421000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/DISFAQ041306.doc) (doc file).
+If you plan on going and want to bone up on the three new mechanics (forecast, hellbent, and graft), plus get a refresher on the ins and outs of split cards, check out [the *Dissension* FAQ here](https://media.ormos.uk/c7/8c/c78c3df263e128bc586e8df1af454d9bf500ac440223e23c98e4ff159ebc7fa6.doc) (doc file).
 
 ### Last Week's Poll:
 

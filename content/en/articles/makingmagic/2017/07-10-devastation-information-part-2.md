@@ -258,7 +258,7 @@ Until then, may you devastate an opponent or two.
 
 From time to time, I dedicate a show to talking about the many people who have worked on *Magic*. In this podcast, I'm talking again about R&D—this time covering the group I dub the "third wave."
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork450_rndwavethree.mp3)
+[Download MP3 Format](https://media.ormos.uk/83/74/8374eaa9d29e3cdeeb08db65d613d126aca99b2b06597f9999022d7310954363.mp3)
 
  
 
@@ -270,8 +270,8 @@ From time to time, I dedicate a show to talking about the many people who have w
 
 One of the questions I get most often is "How can I become a game designer?" I answer that question in this podcast.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork451_becomingagamedesigner.mp3)
+[Download MP3 Format](https://media.ormos.uk/d7/7e/d77ed9356665c0a056c7941b864b9e771fe3fbc10abde4b662942aed7cf828c5.mp3)
 
-*   [**Episode 449**](http://media.wizards.com/2017/podcasts/magic/drivetowork449_counters.mp3) Counters (30.1 MB)
-*   [**Episode 448**](http://media.wizards.com/2017/podcasts/magic/drivetowork448_otherwizardsgames_pt-2.mp3) Other Wizards Games, Part 2 (24.2 MB)
-*   [**Episode 447**](http://media.wizards.com/2017/podcasts/magic/drivetowork447_otherwizardsgames_pt-1.mp3) Other Wizards Games (26.5 MB)
+*   [**Episode 449**](https://media.ormos.uk/19/d1/19d10900e9ba69166031a406583b4543363d1d0ee3a864ac24bfbeb0958f5c69.mp3) Counters (30.1 MB)
+*   [**Episode 448**](https://media.ormos.uk/de/aa/deaa9a11a0e9efbec09b6ba8bd244282eabe8b92c8ed9eedf3320e66e12c3412.mp3) Other Wizards Games, Part 2 (24.2 MB)
+*   [**Episode 447**](https://media.ormos.uk/15/bd/15bde60ec30320f538ee2b059d00107618589e692a40425690fc6cdf1ad20cf7.mp3) Other Wizards Games (26.5 MB)

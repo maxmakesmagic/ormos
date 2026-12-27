@@ -82,7 +82,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 **Official Three-Letter Code:** SOM  
 **Twitter Hashtag:** #MTGSOM
 
-[FAQ](https://web.archive.org/web/20160719044619/https://archive.wizards.com/dci/downloads/EN_MTGSOM_FAQ_20100922.rtf)
+[FAQ](https://media.ormos.uk/d1/c9/d1c9417ffdb0f98cd3497dea1f0bd21a5e001f125da7934a8ed62e1af3f01be2.rtf)
 
 **Initial Concept and Game Design:** Mark Rosewater (lead), Mark L. Gottlieb, Alexis Janson, Erik Lauer, Matt Place, Mark Globus, Nate Heiss
 
@@ -124,6 +124,6 @@ A dark contagion is taking over this metal planet, breeding wave after wave of P
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/f2/a6/f2a6fdfdfe6ab845ce71bb711c19ed94dfcd469e53a3a970dcdb2b907aefaa7e.png)FAQ](https://web.archive.org/web/20160719044619/http://archive.wizards.com/dci/downloads/EN_MTGSOM_FAQ_20100922.rtf)
+[![](https://i.ormos.uk/f2/a6/f2a6fdfdfe6ab845ce71bb711c19ed94dfcd469e53a3a970dcdb2b907aefaa7e.png)FAQ](https://media.ormos.uk/d1/c9/d1c9417ffdb0f98cd3497dea1f0bd21a5e001f125da7934a8ed62e1af3f01be2.rtf)
 
 </div>

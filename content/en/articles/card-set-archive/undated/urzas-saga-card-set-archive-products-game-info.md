@@ -79,7 +79,7 @@ This 350-card set marks the beginning of the Urza block, which features new mech
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Simplified, Chinese Traditional, Korean
 
-[FAQ](https://web.archive.org/web/20160719045033/http://archive.wizards.com/dci/downloads/EN_MTGUZFAQ_20100324.rtf)
+[FAQ](https://media.ormos.uk/dd/52/dd52d46f51b24f9ff0514c36905b1296237264d017c674bfad775a4d677ed910.rtf)
 
 **Design Team:** Mike Elliott (lead), Richard Garfield, Bill Rose, Mark Rosewater
 

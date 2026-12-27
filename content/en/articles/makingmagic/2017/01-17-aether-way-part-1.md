@@ -234,26 +234,26 @@ Until then, may you make some stories of your own with *Aether Revolt*.
 
 I put out two "Drive to Work" podcasts each week, even during hiatus. I forgot to account for that when I came back, so we're going to catch up today and print the six episodes that get us up to date. Enjoy!
 
-**"[Drive to Work #396—R&D Vocabulary, Part 3](http://media.wizards.com/2016/podcasts/magic/drivetowork396_rdvocabularypart3.mp3)"**
+**"[Drive to Work #396—R&D Vocabulary, Part 3](https://media.ormos.uk/57/c4/57c4bb23395b969778b6c10c03fd72f4b51b3e3ab36bbbcc64c265eb50f2758f.m4a)"**
 
 In November, I wrote a column called "[A Few More Words with R&D](/en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d)" where I talked about slang used by R&D. This is the third in a three-part series where I go over all that vocabulary (and more) in detail.
 
-**"[Drive to Work #397—Innistrad Showdown](http://media.wizards.com/2016/podcasts/magic/drivetowork397_innistradshowdown.mp3)"**
+**"[Drive to Work #397—Innistrad Showdown](https://media.ormos.uk/d1/7d/d17d658916b0a115cfe84d29d5c43350a04c06a842211cfef44314287888ba46.m4a)"**
 
 Ravnica Showdown was a success. That led to Mirrodin Showdown, which was also a success. That led to Innistrad Showdown, where I pit the mechanics from the two blocks set on Innistrad against one another. Who will win?
 
-**"[Drive to Work #398—You Make the Card](http://media.wizards.com/2016/podcasts/magic/drivetowork398_youmakethecard.mp3)"**
+**"[Drive to Work #398—You Make the Card](https://media.ormos.uk/69/23/6923a70c2a9baf9162c0f7631704896fc7bc01e7f39694824f0688adb4c0f350.m4a)"**
 
 Four times, we've gone to the public and sought your help in creating a *Magic* card. Today's podcast talks all about this special series of events.
 
-**"[Drive to Work #399—20 Lessons: Exploring](http://media.wizards.com/2016/podcasts/magic/drivetowork399_20lessons_exploring.mp3)"**
+**"[Drive to Work #399—20 Lessons: Exploring](https://media.ormos.uk/f2/70/f270572c4499f63c45fee623a86068102fe47028183872d2da5844dde1ceab34.m4a)"**
 
 This is the tenth podcast in my 20-part series about 20 of the lessons I've learned designing *Magic* for 20 years. This is based on a speech I gave last year at the Game Developers Conference. I wrote a three-part article on it you can see [here](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [here](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [here](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3).
 
-**"[Drive to Work #400—Top 10 Supplemental Products](http://media.wizards.com/2017/podcasts/magic/drivetowork400_top10supplementalproducts.mp3)"**
+**"[Drive to Work #400—Top 10 Supplemental Products](https://media.ormos.uk/04/00/04002b6e1d20d22be3302b6711121669b2874d248588694be1ebdb3219d7a73a.m4a)"**
 
 It's time for another Top 10 podcast. I talk about my choice for the Top 10 supplemental products *Magic* has made.
 
-**"[Drive to Work #401—An Average Day](http://media.wizards.com/2017/podcasts/magic/drivetowork401_anaverageday.mp3)"**
+**"[Drive to Work #401—An Average Day](https://media.ormos.uk/f3/c8/f3c83058ddc7a06657b0abf3c5dfd22eb7e6e1d784393bd4123d2e2299890486.m4a)"**
 
 One of the most common questions I get is "What is an average day of my job like?" In today's podcast, I answer this question.

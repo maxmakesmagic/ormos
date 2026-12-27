@@ -198,7 +198,7 @@ Until then, may you have fun playing whichever guild speaks most to you.
 
 I turn over my podcast to the color white, which explains in its own words what it believes. This is part one of a five-part series I'm calling "Color Talk."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork569_whitespeaks_dI94DjeR.mp3)
+[Download MP3 Format](https://media.ormos.uk/64/7c/647c63a341401ad6771340e5cc80b1825a3d3d34a7a8818bcd46503c3ccecb36.mp3)
 
   
 
@@ -212,8 +212,8 @@ I turn over my podcast to the color white, which explains in its own words what 
 
 I turn over my podcast to the color blue, which explains in its own words what it believes. This is part two of my five-part series "Color Talk."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork570_bluespeaks_hIl3e0D1.mp3)
+[Download MP3 Format](https://media.ormos.uk/3e/47/3e4786bd571c916ecc7c5a946a49a5f21cf0347a4b7f1f514fff22e1f3b110e5.mp3)
 
-*   [**Episode 568**](https://media.wizards.com/2018/podcasts/magic/drivetowork568_throwingparties_4hj2Eo94.mp3) Throwing Parties
-*   [**Episode 567**](https://media.wizards.com/2018/podcasts/magic/drivetowork567_magicevolutionpart5_si8Djf4w.mp3) *Magic* Evolution, Part 5
-*   [**Episode 566**](https://media.wizards.com/2018/podcasts/magic/drivetowork566_vidcon2018_vHs04sUd.mp3) Vidcon 2018
+*   [**Episode 568**](https://media.ormos.uk/2c/0b/2c0be9abeadbe5f7df356ee6e624b4ff514fa845bc033fbfb3222bf8c1b47ca8.mp3) Throwing Parties
+*   [**Episode 567**](https://media.ormos.uk/41/9a/419adf0412fbc0de8a4e54de798ed050fa0fbdc381f80f30761d9b239f249e72.mp3) *Magic* Evolution, Part 5
+*   [**Episode 566**](https://media.ormos.uk/98/97/989750056e3d69c115ce8ac8e75093cb3858d77646fcf72b68a02b5cba598166.mp3) Vidcon 2018

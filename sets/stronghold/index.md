@@ -32,8 +32,8 @@ The second expansion in the Rath Cycle, *Stronghold* adds 143 new expert level c
 
 ## Cardlists & FAQs
 
-- [Spoiler List](https://web.archive.org/web/20080512123059/http://www.wizards.com/magic/generic/cardlists/Stronghold.txt)
-- [Checklist](https://web.archive.org/web/20080512123059/http://www.wizards.com/magic/generic/cardlists/Stronghold_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/37/66/3766972ad95c9648b0f7417ffc4da68ed7a737af2d819227fd33a9df9ec664c7.txt)
+- [Checklist](https://media.ormos.uk/03/ba/03ba4072c049a4e46a9478646016022f375374c98f4384a4dfb8d3b74dc70dcf.txt)
 - [FAQ](https://web.archive.org/web/20080512123059/http://www.wizards.com/magic/expert/Stronghold/ST_QandA.asp)
 - [Checklist](https://web.archive.org/web/20080512123059/http://www.wizards.com/magic/generic/cardlists/Stronghold_Spanish.html) (Spanish)
 - [Checklist](https://web.archive.org/web/20080512123059/http://www.wizards.com/magic/generic/cardlists/Stronghold_French.html) (French)

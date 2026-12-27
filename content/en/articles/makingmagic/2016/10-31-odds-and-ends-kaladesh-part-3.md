@@ -222,14 +222,14 @@ Join me next week when I talk the talk.
 
 * * *
 
-**"[Drive to Work #378—PAX West 2016](http://media.wizards.com/2016/podcasts/magic/drivetowork378_pax2016.mp3)"**
+**"[Drive to Work #378—PAX West 2016](https://media.ormos.uk/91/f1/91f126657b7f4e2b948f05d75ccb2ab13ccafdba73230fe5e52572ffc5c7d16a.m4a)"**
 
 *Magic* had a giant presence at PAX West this year as we officially premiered *Kaladesh*. In this podcast, I walk you through my entire busy weekend.
 
-**"[Drive to Wortk #379—Replies with Rachel #2](http://media.wizards.com/2016/podcasts/magic/drivetowork379_replieswithrachel2.mp3)"**
+**"[Drive to Wortk #379—Replies with Rachel #2](https://media.ormos.uk/15/86/1586a4c8bc00ffb8ab055f9f174190c40ff09b569e534d1d7c476cc5252a1177.m4a)"**
 
 School started back up, and that meant Rachel returned to carpooling with me, so it was time for another mailbag podcast.
 
-*   **[Episode 377](http://media.wizards.com/2016/podcasts/magic/drivetowork377_creature.mp3)** Top 20 Creatures (22.8 MB)
-*   [**Episode 376**](http://media.wizards.com/2016/podcasts/magic/drivetowork376_magician.mp3) Magician (24.4 MB)
-*   [**Episode 375**](http://media.wizards.com/2016/podcasts/magic/drivetowork375_detailsmatter.mp3) 20 Lessons: Details Matter (25.1 MB)
+*   **[Episode 377](https://media.ormos.uk/35/5d/355db409626dd517438c16926c21508206364fd8dd506226ba68c24039ff63f1.m4a)** Top 20 Creatures (22.8 MB)
+*   [**Episode 376**](https://media.ormos.uk/2a/cb/2acbfb5253ecdce26dd5d46ad1b67ebb03d1f59b0e6132a51662e9a2988e5b7b.m4a) Magician (24.4 MB)
+*   [**Episode 375**](https://media.ormos.uk/e9/73/e97391df6da32c20b81f6945e259f701a2fe4c52aace059ce6c69b73365537f6.m4a) 20 Lessons: Details Matter (25.1 MB)

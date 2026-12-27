@@ -127,11 +127,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-foley_mike.dec)
+[](https://media.ormos.uk/fd/59/fd596cd2379a185beb5392637441301aa96e1df120af18f4c0172830f638884c.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-foley_mike.dec)
+[](https://media.ormos.uk/fd/59/fd596cd2379a185beb5392637441301aa96e1df120af18f4c0172830f638884c.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-foley_mike.dec)
+[](https://media.ormos.uk/fd/59/fd596cd2379a185beb5392637441301aa96e1df120af18f4c0172830f638884c.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_need_vore_speed">
 <h2>GP Milwaukee: Need Vore Speed</h2>
@@ -201,11 +201,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_russell.dec)
+[](https://media.ormos.uk/c3/ab/c3abd977a2a81c561f126c20c3107ca029a078e20bf28f32fbf9e268d0a54d12.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_russell.dec)
+[](https://media.ormos.uk/c3/ab/c3abd977a2a81c561f126c20c3107ca029a078e20bf28f32fbf9e268d0a54d12.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_russell.dec)
+[](https://media.ormos.uk/c3/ab/c3abd977a2a81c561f126c20c3107ca029a078e20bf28f32fbf9e268d0a54d12.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_jump_around">
 <h2>GP Milwaukee: Jump Around</h2>
@@ -283,11 +283,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-beck_cory.dec)
+[](https://media.ormos.uk/ac/04/ac04b1137f22720ffc8502f9bff4079d430275c012721b778dbcb42292f38766.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-beck_cory.dec)
+[](https://media.ormos.uk/ac/04/ac04b1137f22720ffc8502f9bff4079d430275c012721b778dbcb42292f38766.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-beck_cory.dec)
+[](https://media.ormos.uk/ac/04/ac04b1137f22720ffc8502f9bff4079d430275c012721b778dbcb42292f38766.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_martyr_attack">
 <h2>GP Milwaukee: Martyr Attack</h2>
@@ -384,11 +384,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-faga_ben.dec)
+[](https://media.ormos.uk/49/1f/491f058d1c5f08287734fe7ddf3aaee076636a01578a7c3fa4b780952f6b1a6d.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-faga_ben.dec)
+[](https://media.ormos.uk/49/1f/491f058d1c5f08287734fe7ddf3aaee076636a01578a7c3fa4b780952f6b1a6d.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-faga_ben.dec)
+[](https://media.ormos.uk/49/1f/491f058d1c5f08287734fe7ddf3aaee076636a01578a7c3fa4b780952f6b1a6d.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_radiohead">
 <h2>GP Milwaukee: Radiohead</h2>
@@ -435,11 +435,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-myers_chris.dec)
+[](https://media.ormos.uk/06/be/06be683a8b18a4f8b9194bbaa098f03b8d925cd33d30910a8b5612c4917ed235.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-myers_chris.dec)
+[](https://media.ormos.uk/06/be/06be683a8b18a4f8b9194bbaa098f03b8d925cd33d30910a8b5612c4917ed235.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-myers_chris.dec)
+[](https://media.ormos.uk/06/be/06be683a8b18a4f8b9194bbaa098f03b8d925cd33d30910a8b5612c4917ed235.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_hold_off">
 <h2>GP Milwaukee: Hold Off</h2>
@@ -504,11 +504,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-free_curtis.dec)
+[](https://media.ormos.uk/75/8e/758e59020e6ad653e3f48c4826c307f35fbfea7fe042c33b0be6005ef3ac896e.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-free_curtis.dec)
+[](https://media.ormos.uk/75/8e/758e59020e6ad653e3f48c4826c307f35fbfea7fe042c33b0be6005ef3ac896e.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-free_curtis.dec)
+[](https://media.ormos.uk/75/8e/758e59020e6ad653e3f48c4826c307f35fbfea7fe042c33b0be6005ef3ac896e.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_black_eye">
 <h2>GP Milwaukee: Black Eye</h2>
@@ -570,11 +570,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-burke_alex.dec)
+[](https://media.ormos.uk/f1/2c/f12cbb9c4f4adeb866f0f8cc140a42968a92f465a633e01d640900cce917b339.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-burke_alex.dec)
+[](https://media.ormos.uk/f1/2c/f12cbb9c4f4adeb866f0f8cc140a42968a92f465a633e01d640900cce917b339.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-burke_alex.dec)
+[](https://media.ormos.uk/f1/2c/f12cbb9c4f4adeb866f0f8cc140a42968a92f465a633e01d640900cce917b339.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_black_death">
 <h2>GP Milwaukee: Black Death</h2>
@@ -666,11 +666,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-murray_rodger.dec)
+[](https://media.ormos.uk/b9/62/b96252d0bf78c151e86266e9aadd8763648939ae64a362cf7dd6b62c48785d79.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-murray_rodger.dec)
+[](https://media.ormos.uk/b9/62/b96252d0bf78c151e86266e9aadd8763648939ae64a362cf7dd6b62c48785d79.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-murray_rodger.dec)
+[](https://media.ormos.uk/b9/62/b96252d0bf78c151e86266e9aadd8763648939ae64a362cf7dd6b62c48785d79.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_merfolk_attack">
 <h2>GP Milwaukee: Merfolk Attack!</h2>
@@ -723,11 +723,11 @@ Open tournamnets as large as this one tend to draw players from all sections of 
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_david.dec)
+[](https://media.ormos.uk/ad/51/ad519e87cc63dd98de899bec77794e3fc0d9afce79d1b4a6f30fd5a4bc351c3c.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_david.dec)
+[](https://media.ormos.uk/ad/51/ad519e87cc63dd98de899bec77794e3fc0d9afce79d1b4a6f30fd5a4bc351c3c.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-irwin_david.dec)
+[](https://media.ormos.uk/ad/51/ad519e87cc63dd98de899bec77794e3fc0d9afce79d1b4a6f30fd5a4bc351c3c.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_malice">
 <h2>GP Milwaukee: Malice</h2>

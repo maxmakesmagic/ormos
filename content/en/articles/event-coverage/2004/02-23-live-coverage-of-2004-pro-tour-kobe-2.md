@@ -121,7 +121,7 @@ Don't worry if you missed any of the action, all the videos are available here f
 
 ### Video Coverage
 
-<table><tbody><tr><td><a href="http://video.wizards.com/ptamsterdam/Final_Herzog_vs_Fujita_g1.zip">Finals: Herzog vs. Fujita Game 1</a></td>&#10;					<td>18.6 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/Final_Herzog_vs_Fujita_g2.zip">Finals: Herzog vs. Fujita Game 2</a></td>&#10;					<td>10.8 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/Final_Herzog_vs_Fujita_g3.zip">Finals: Herzog vs. Fujita Game 3</a></td>&#10;					<td>16.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Herzog_vs_Ruel_g3.zip">Semifinals: Herzog vs. Ruel Game 3</a></td>&#10;					<td>5.6 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Jonsson_vs_Fujita_g1.zip">Semifinals: Jonsson vs. Fujita Game 1</a></td>&#10;					<td>14.9 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Jonsson_vs_Fujita_g2.zip">Semifinals: Jonsson vs. Fujita Game 2</a></td>&#10;					<td>6.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Jonsson_vs_Fujita_g3.zip">Semifinals: Jonsson vs. Fujita Game 3</a></td>&#10;					<td>5.5 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Jonsson_vs_Fujita_g4.zip">Semifinals: Jonsson vs. Fujita Game 4</a></td>&#10;					<td>21.1 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/QF_Fujita_vs_Cornellisen_g4.zip">Quarterfinals: Fujita vs. Cornellisen Game 4</a></td>&#10;					<td>12.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/QF_Herzog_vs_Meraghni_g4.zip">Quarterfinals: Herzog vs. Meraghni Game 4</a></td>&#10;					<td>11.9 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/QF_Turian_vs_Ruel_g4.zip">Quarterfinals: Turian vs. Ruel Game 4</a></td>&#10;					<td>15.0 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/Rochester_Draft.zip">Rochester Draft</a></td>&#10;					<td>49.8 MB Quicktime/Zip</td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><a href="https://media.ormos.uk/91/bb/91bb437186a285b263d501467c1decdd1a6a3a0b7eae1a921b6bb6b4fa9f3d9b.mp4">Finals: Herzog vs. Fujita Game 1</a></td>&#10;					<td>18.6 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/d4/5f/d45fc30d1dbbba61b3ef1857beb2703cb9f87492e583c4d64a09466052c54341.mp4">Finals: Herzog vs. Fujita Game 2</a></td>&#10;					<td>10.8 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/04/4f/044f0e39c0d1b13659e29e7c1c6ac1895de42bb65f6877eb0237fa2b5f172555.mp4">Finals: Herzog vs. Fujita Game 3</a></td>&#10;					<td>16.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/4b/5c/4b5ca28b55ea8b9bf1ed187fa34ec9482e93fb413686cb78cb5d5e5bad9fcad7.mp4">Semifinals: Herzog vs. Ruel Game 3</a></td>&#10;					<td>5.6 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/fa/61/fa6161a6132698902527555bc936b544ab3d6110cc5b6c6bdb1c8a0294496237.mp4">Semifinals: Jonsson vs. Fujita Game 1</a></td>&#10;					<td>14.9 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="http://video.wizards.com/ptamsterdam/SF_Jonsson_vs_Fujita_g2.zip">Semifinals: Jonsson vs. Fujita Game 2</a></td>&#10;					<td>6.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/cb/e4/cbe40dbb39e7650c4e657872b51e4b4a1141d10f5f19f9cd828ec7330710b3ea.mp4">Semifinals: Jonsson vs. Fujita Game 3</a></td>&#10;					<td>5.5 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/b6/8b/b68b4ccbef9aecb450b6dc1f83c308c037f5f67ef70d892b32ac05481a9ed4a1.mp4">Semifinals: Jonsson vs. Fujita Game 4</a></td>&#10;					<td>21.1 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/60/46/60460740b54f62ed983c15b8571981c680cc1e12a0a9f8e7ae36eb512df76945.mp4">Quarterfinals: Fujita vs. Cornellisen Game 4</a></td>&#10;					<td>12.7 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/fc/c1/fcc1ca327000e47972e059e9e8b834ec725da23adf4c1be5979a1f98c9d0a2a1.mp4">Quarterfinals: Herzog vs. Meraghni Game 4</a></td>&#10;					<td>11.9 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/40/a1/40a16fa9593aa528dcb97ffe8029891dcae9a2ce9c9ef6ed2bff396ff1f44be3.mp4">Quarterfinals: Turian vs. Ruel Game 4</a></td>&#10;					<td>15.0 MB Quicktime/Zip</td>&#10;				</tr><tr><td><a href="https://media.ormos.uk/d0/76/d07631be03fb6aa9914bf572826770eb11a22746272cc7c7a61f7f5cdaf79d8d.mp4">Rochester Draft</a></td>&#10;					<td>49.8 MB Quicktime/Zip</td>&#10;				</tr></tbody></table>
 
 ## Top 8 Final Standing
 
@@ -171,7 +171,7 @@ Osamu Fujita, 3-2
 
 ## EVENT COVERAGE
 
-*   [Video Wrap-up](http://www.wizards.com/sideboard/images/ptams04/final-edit.mp4): PT Amsterdam Final
+*   [Video Wrap-up](https://media.ormos.uk/da/f5/daf513247b96293dc6922566c158bb998480242003da26d518f2ec2296f8fcc8.mp4): PT Amsterdam Final
 
     MPG-4 Movie
 
@@ -199,35 +199,35 @@ Osamu Fujita, 3-2
 
     *by Toby Wachter*
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-olivia-ruel.mp4): Olivier Ruel
+*   [Video Intro](https://media.ormos.uk/12/57/1257de5bdcb3838e93bf39fb63464619c2c8179a4121d9aafb849c56167f6c2f.mp4): Olivier Ruel
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-farid-maraghni.mp4): Farid Meraghni
+*   [Video Intro](https://media.ormos.uk/38/ad/38add7967bca0a093c585b40083c2296239fc32f5dbfa5ad5293f36d3a88f3af.mp4): Farid Meraghni
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-kamiel-cornelisun.mp4): Kamiel Cornelissen
+*   [Video Intro](https://media.ormos.uk/63/df/63dffb065bda003678f849f9f26075cb05340525d3d89837b56461fcccfcaa83.mp4): Kamiel Cornelissen
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-aeo-paquette.mp4): Aeo Paquette
+*   [Video Intro](https://media.ormos.uk/b8/9b/b89b89c9a31295e9cd8f4f332e5e01fe9181016f609bc5a36771aac79b5ea1f2.mp4): Aeo Paquette
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-mike-turian.mp4): Michael Turian
+*   [Video Intro](https://media.ormos.uk/be/46/be46c8b57f1e58f1c8b7f275335cd5a2313a25af4420374e5f8e4068671f0aa4.mp4): Michael Turian
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-nicholia-herzog.mp4): Nicolai Herzog
+*   [Video Intro](https://media.ormos.uk/e8/49/e849d5ccda746ceb705fa5fd308a329826d24c95483e0bb50732857dd4cfc262.mp4): Nicolai Herzog
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-osama-fugita.mp4): Osamu Fujita
+*   [Video Intro](https://media.ormos.uk/05/d2/05d279ce15c2f63334e8b414256640e190bd79f971dea42009de927969968782.mp4): Osamu Fujita
 
     MPG-4 Movie
 
-*   [Video Intro](http://www.wizards.com/sideboard/images/ptams04/intro-anton-jansen.mp4): Anton Jonsson
+*   [Video Intro](https://media.ormos.uk/69/12/6912c988b89657374ceb283ce6a33e8bbb6938380fca43c39207cdda73984b4c.mp4): Anton Jonsson
 
     MPG-4 Movie
 

@@ -29,7 +29,7 @@ Join the crew of the Weatherlight as we explore the last journey of the *Rath Cy
 
 Spoiler List · Checklist · Other Languages
 
-[54K](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus.txt) · [9KB](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Checklist.txt) · [FR](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_French.html)|[IT](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Italian.html)|[PT](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Portugese.html)|[SP](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Spanish.html)
+[54K](https://media.ormos.uk/f8/a4/f8a4d68fae309c77f626b00b01463413f0f08c5b3d0c1ec04578c5a29974d06f.txt) · [9KB](https://media.ormos.uk/db/32/db328d13d3822ef7f85fc48cdbe3abca8a2f636bdcdb17bda5ec4610e9890035.txt) · [FR](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_French.html)|[IT](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Italian.html)|[PT](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Portugese.html)|[SP](https://web.archive.org/web/20090601220208/https://www.wizards.com/magic/generic/cardlists/Exodus_Spanish.html)
 
 ## Famous Cards
 

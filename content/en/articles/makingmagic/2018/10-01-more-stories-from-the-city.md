@@ -208,7 +208,7 @@ Until then, may you play and make some stories of your own.
 
 Every year, I attend San Diego Comic-Con where I run a *Magic* panel among other responsibilities. Upon my return, I always record a podcast about it. This is that podcast.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork575_sdcc2018_7yTu98dD.mp3)
+[Download MP3 Format](https://media.ormos.uk/38/10/38105b514e70fe5e262bcbfc461fc70e12af1523a9151f8b4b61d3363919a607.mp3)
 
   
 
@@ -222,8 +222,8 @@ Every year, I attend San Diego Comic-Con where I run a *Magic* panel among other
 
 At my SDCC *Magic* panel, I gave a little presentation about the history of *Magic*. This podcast is a slightly longer version of that talk.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork576_historyofmagic_h3Rs7rEe.mp3)
+[Download MP3 Format](https://media.ormos.uk/c7/00/c70055ff0a6ba72be3ec68672dd62ce2855d16f9719dbe5ad9b165f533a45400.mp3)
 
-*   [**Episode 574**](https://media.wizards.com/2018/podcasts/magic/drivetowork574_greenspeaks_Uta176Ds.mp3) Color Talk – Green Speaks
-*   [**Episode 573**](https://media.wizards.com/2018/podcasts/magic/drivetowork573_redspeaks_ido0T129.mp3) Color Talk – Red Speaks
-*   [**Episode 572**](https://media.wizards.com/2018/podcasts/magic/drivetowork572_badcards_iJSr99oI.mp3) Bad Cards
+*   [**Episode 574**](https://media.ormos.uk/b2/2d/b22dd386a3a77cc0331d194c885c1bc6c5a6263c5c568dbbb77eef384f66a57f.mp3) Color Talk – Green Speaks
+*   [**Episode 573**](https://media.ormos.uk/bf/c6/bfc6f0ad0c2a3e24653c82ebba449d8f862c1ebe9345618c87acd63e8dcb9930.mp3) Color Talk – Red Speaks
+*   [**Episode 572**](https://media.ormos.uk/32/a7/32a7686060de30cd342a7e307fd4a5ba2f90ab180328ab6ae6ce3ccaf0b23072.mp3) Bad Cards

@@ -2185,7 +2185,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_a.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/1e/90/1e90a0a35b48758fefb0a1134543bd432701a71f0074d66ee107f90015b0b4e1.dec)
 
 <section class="archive-deck" data-deck>
 <h2>B</h2>
@@ -2279,7 +2279,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_b.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/ce/ec/ceec6a9cc47aa099c9e81f69436a5060a829dceb713f96af0e6cf0a4cc939ecc.dec)
 
 <section class="archive-deck" data-deck>
 <h2>C</h2>
@@ -2366,7 +2366,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_c.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/22/4f/224f9a9d14b97ceb942390614996401413b4ddc57e2bd799c6a32aceab4c4e4c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>D</h2>
@@ -2419,7 +2419,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_d.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/4b/dc/4bdc2089008d388cca3bdaf33f8c678640a595d9932a7ffeaec9963eab88c308.dec)
 
 <section class="archive-deck" data-deck>
 <h2>F</h2>
@@ -2463,7 +2463,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_f.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/19/f5/19f58eb2e65a084d81941b374888b31601b31642484a8ef569cd130e56abd86d.dec)
 
 <section class="archive-deck" data-deck>
 <h2>G</h2>
@@ -2508,7 +2508,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_g.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/24/a0/24a013db0c49ac376b9ecd03bd251710802ebca6f1bd9de3ce6eebc8ebf7c69e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>J</h2>
@@ -2548,7 +2548,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_j.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/7d/db/7ddbe974840d894a1c6eb257f154fddd616807117b8247172e99a1551566f6ff.dec)
 
 <section class="archive-deck" data-deck>
 <h2>L</h2>
@@ -2590,7 +2590,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_l.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/b9/fd/b9fd0aa3b0b8de3a036cb5dea5604b4a69159e9a3dfea730177d6c4c0b894228.dec)
 
 <section class="archive-deck" data-deck>
 <h2>O</h2>
@@ -2635,7 +2635,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_o.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/d9/c1/d9c1a33aaa3e9a2f400db9f1922db697dc7f3fbe59fc5a1327a21950e0cecabe.dec)
 
 <section class="archive-deck" data-deck>
 <h2>P</h2>
@@ -2676,7 +2676,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_p.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/55/e3/55e3cbea823c742654bc6f8af742d40ef198bc8b28c6e129e9e23b31f1f7163e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Q</h2>
@@ -2720,7 +2720,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_q.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/7e/fb/7efb54063eac2c9ba601804c127087c37817ce4085e4a38e9efb31c42180ef5a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>R</h2>
@@ -2762,7 +2762,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_r.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/f1/b5/f1b5a6945405089478b6c4a5a8754fbcf99cfba03252e7276b258333c9d48166.dec)
 
 <section class="archive-deck" data-deck>
 <h2>S</h2>
@@ -2804,7 +2804,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_s.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/ff/b7/ffb73850331cda260672731a9fd4be302ca425e3dd0dfce2a32b6f979bdefa45.dec)
 
 <section class="archive-deck" data-deck>
 <h2>U</h2>
@@ -2845,7 +2845,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_u.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/07/dd/07dd82153e47b7f6341af804ee573d9cbc43f970bd6c88f9cb0f65c42423f867.dec)
 
 <section class="archive-deck" data-deck>
 <h2>V</h2>
@@ -2889,7 +2889,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_v.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/89/27/89279375b2a3741023feac11ce9819c56487cad0024f155117fc897573a2eed7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>W</h2>
@@ -2934,7 +2934,7 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_w.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/ef/3e/ef3edb2aa027200b21c726d61eac78b52d092e4148a5a2b9018d4aa747c91f39.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Z</h2>
@@ -2975,4 +2975,4 @@ After sifting through over 500 decks, we've narrowed down the field to the final
 </div>
 </section>
 
-[Download Download Magic Online .dec file](https://web.archive.org/web/20021009000000/http://www.wizards.com/magic/decks/mi02_z.dec)
+[Download Download Magic Online .dec file](https://media.ormos.uk/ab/58/ab589ee1c4c9bd34480d586ba3219a34769217971304eaa5f2a6089a636ead37.dec)

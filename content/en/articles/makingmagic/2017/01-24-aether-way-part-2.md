@@ -217,14 +217,14 @@ Until then, may you have a fun revolt.
 
 * * *
 
-**"[Drive to Work #402—Color Pie Conflicts](http://media.wizards.com/2017/podcasts/magic/drivetowork402_colorpieconflicts.mp3)"**
+**"[Drive to Work #402—Color Pie Conflicts](https://media.ormos.uk/06/3b/063b901791df32e9d2dea8570274b6324998f28463f8215d891f609a4eb00ded.m4a)"**
 
 There are five conflicts between the five colors. In this podcast, I discuss them all.
 
-**"[Drive to Work #403—Color Pie Alliances](http://media.wizards.com/2017/podcasts/magic/drivetowork403_colorpiealliances.mp3)"**
+**"[Drive to Work #403—Color Pie Alliances](https://media.ormos.uk/16/36/1636c753d406dc3f049fa7f8e0ad89579643095d1495a2008bc2426b490bf3d3.m4a)"**
 
 There are also five alliances between the five colors. In this podcast, I discuss them all.
 
-*   [**Episode 401**](http://media.wizards.com/2017/podcasts/magic/drivetowork401_anaverageday.mp3) An Average Day (30.2 MB)
-*   [**Episode 400**](http://media.wizards.com/2017/podcasts/magic/drivetowork400_top10supplementalproducts.mp3) Top 10 Supplemental Products (29.5 MB)
-*   [**Episode 399**](http://media.wizards.com/2016/podcasts/magic/drivetowork399_20lessons_exploring.mp3) 20 Lessons: Exploring (27.0 MB)
+*   [**Episode 401**](https://media.ormos.uk/f3/c8/f3c83058ddc7a06657b0abf3c5dfd22eb7e6e1d784393bd4123d2e2299890486.m4a) An Average Day (30.2 MB)
+*   [**Episode 400**](https://media.ormos.uk/04/00/04002b6e1d20d22be3302b6711121669b2874d248588694be1ebdb3219d7a73a.m4a) Top 10 Supplemental Products (29.5 MB)
+*   [**Episode 399**](https://media.ormos.uk/f2/70/f270572c4499f63c45fee623a86068102fe47028183872d2da5844dde1ceab34.m4a) 20 Lessons: Exploring (27.0 MB)

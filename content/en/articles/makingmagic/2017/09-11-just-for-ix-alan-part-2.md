@@ -207,7 +207,7 @@ Until then, may you keep plugging along until you find the answer you're looking
 
 In this podcast, I talk about the history of poison counters in the game.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork468_poison.mp3)
+[Download MP3 Format](https://media.ormos.uk/d2/99/d2995a296f4f6dfab228d260246d2faa762d22ef6240ec0e10bd1897528d3ad6.mp3)
 
  
 
@@ -219,8 +219,8 @@ In this podcast, I talk about the history of poison counters in the game.
 
 I'm often asked questions about how best to start a design. In this podcast, I go into detail about how to do just that.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork469_startingadesign.mp3)
+[Download MP3 Format](https://media.ormos.uk/38/ba/38bac1e4e955edbbde4cde0b04a08c582dd18fc3cc4c64a8b7ab9b09aefa8ce6.mp3)
 
-*   [**Episode 467**](http://media.wizards.com/2017/podcasts/magic/drivetowork467_multicolorblocks.mp3) Multicolor Blocks (22.4 MB)
-*   [**Episode 466**](http://media.wizards.com/2017/podcasts/magic/drivetowork466_generationdecks.mp3) Generation Decks (19.6 MB)
-*   [**Episode 465**](http://media.wizards.com/2017/podcasts/magic/drivetowork465_tweaks.mp3) Tweaks (22.1 MB)
+*   [**Episode 467**](https://media.ormos.uk/f7/f6/f7f61b1a8e5ec5758b3d320a3dd4f9db6aa5ea613d210164c9388d9fa35b357b.mp3) Multicolor Blocks (22.4 MB)
+*   [**Episode 466**](https://media.ormos.uk/a5/2d/a52de16d5608cd9bbe3162f1e7bfbca46bcb9af01b653768037a21d70ce9dd65.mp3) Generation Decks (19.6 MB)
+*   [**Episode 465**](https://media.ormos.uk/b3/1f/b31f6c026bc14d9d96d75f43c530250adb67a115c0de581de0f17c7a8a908426.mp3) Tweaks (22.1 MB)

@@ -232,7 +232,7 @@ Until then, may *Unstable* be as fun for you playing as it was for me making it.
 
 The *Un*\- sets are where I try new things, so it seemed only apropos to experiment with having the podcast be about the design when the set is being previewed. This is part 1 of 3.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork488_unstable_pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/ad/ad/adadad821a8ea95c6b0d9edc9d80b5eab0a51ba3a2a2ad352fd9cd983a1f8424.mp3)
 
  
 
@@ -244,8 +244,8 @@ The *Un*\- sets are where I try new things, so it seemed only apropos to experim
 
 This podcast is part 2 of 3 of the story of *Unstable*'s design.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork489_unstable_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/57/39/5739bc25161348e77ae7e19b3332dc33ae8892bcc7125b356578798014642f9e.mp3)
 
-*   [**Episode 487**](http://media.wizards.com/2017/podcasts/magic/drivetowork487_pitching.mp3) Pitching (23.0 MB)
-*   [**Episode 486**](http://media.wizards.com/2017/podcasts/magic/drivetowork486_gettingunstablemade.mp3) Getting Unstable Made (21.7 MB)
-*   [**Episode 485**](http://media.wizards.com/2017/podcasts/magic/drivetowork485_hascon2017.mp3) HASCON 2017 (24.5 MB)
+*   [**Episode 487**](https://media.ormos.uk/70/69/706936ccab64de023afb83f4204a4f3de04cd8d6f309f52cf054126398101aa2.mp3) Pitching (23.0 MB)
+*   [**Episode 486**](https://media.ormos.uk/2d/ef/2def5b743ffc5a0f9b937458a4caa04b8dd6d8ead6420b4f21265beefbe5e82a.mp3) Getting Unstable Made (21.7 MB)
+*   [**Episode 485**](https://media.ormos.uk/70/2d/702d4e6c4573dfff250d8b6bde81a9b9a1867f60f256258f58091226c9de0cfc.mp3) HASCON 2017 (24.5 MB)

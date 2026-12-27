@@ -77,4 +77,4 @@ Welcome, Martha!
 
 Doug introduces Martha Wells, author of the upcoming Dominaria entries for Magic Story!
 
-[Listen and read the transcript](/podcasts/d44a8e129be4909cce13e3f26145bf787515655ea7a4086fd14027a169121b5d) · [Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/story_20180214_vx6z8c.mp3)
+[Listen and read the transcript](/podcasts/d44a8e129be4909cce13e3f26145bf787515655ea7a4086fd14027a169121b5d) · [Download MP3 Format](https://media.ormos.uk/d4/4a/d44a8e129be4909cce13e3f26145bf787515655ea7a4086fd14027a169121b5d.mp3?download=2)

@@ -144,6 +144,6 @@ What will go 3-0? I'd like to say I have an idea, but our testing showed so many
 
 **Card I'd Put In If I Could:** [Cursed Scroll](https://web.archive.org/web/20060510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll), just to taunt people.
 
-Download this cardpool as a [***Magic** Online* .dec file here](https://web.archive.org/web/20060510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/tournamentcenter/2006/invitational/DuplicateSealed.dec) and try building a 40-card deck yourself!
+Download this cardpool as a [***Magic** Online* .dec file here](https://media.ormos.uk/8b/f2/8bf28cba306e5663f262a4f84e609bbc5e628541a12af2259a197dce119ba7b6.dec) and try building a 40-card deck yourself!
 
 Thanks to my super-gamer coworkers for taking time out of their more-important-game-stuff to help me balance and playtest this crazy pile: Frank Gilson, Mark Gottlieb, Paul Sottosanti, Mike Turian, Mons Johnson, Michael "Elf" Feuell, and Alan "[One with Nothing](https://web.archive.org/web/20060510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One+with+Nothing)" Comer.

@@ -212,10 +212,10 @@ This is part nine of my ten-part "10 Things Every Game Needs" series. Today, I t
 
 This podcast is about one of my jobs that I don't talk about much: being the rules manager for silver-bordered *Magic*.
 
-*   [**Episode 271**](http://media.wizards.com/2015/podcasts/magic/drivetowork271_unrulesmanager.mp3) *Un*-Rules Manager (16.7 MB)
-*   [**Episode 270**](http://media.wizards.com/2015/podcasts/magic/drivetowork270_10thingsflavor.mp3) 10 Things Every Game Needs: Flavor (15.4 MB)
-*   [**Episode 269**](http://media.wizards.com/2015/podcasts/magic/drivetowork269_breakingrules.mp3) Breaking Rules (15.1 MB)
-*   [**Episode 268**](http://media.wizards.com/2015/podcasts/magic/drivetowork268_pax2015.mp3) PAX 2015 (20.5 MB)
-*   [**Episode 267**](http://media.wizards.com/2015/podcasts/magic/drivetowork267_greenwhite.mp3) Green-Blue (15.3 MB)
+*   [**Episode 271**](https://media.ormos.uk/75/b6/75b6f5f54783e19647fd9692e294e1d75f4e97610a57259d0be956f2c8304f05.mp3) *Un*-Rules Manager (16.7 MB)
+*   [**Episode 270**](https://media.ormos.uk/7f/09/7f09d6275600e7ec4f4ffcede033496f09820ec909f7a078a65eea1e4a6797bb.mp3) 10 Things Every Game Needs: Flavor (15.4 MB)
+*   [**Episode 269**](https://media.ormos.uk/d5/55/d555f0e79ed911a8007a6f91cec04c1737db9c732748ba07ae5b30fa77ac740a.mp3) Breaking Rules (15.1 MB)
+*   [**Episode 268**](https://media.ormos.uk/19/77/1977ea818181ad939fe5bb74379cffc6a0168177735ad8d9bd358a4654d2e7d6.mp3) PAX 2015 (20.5 MB)
+*   [**Episode 267**](https://media.ormos.uk/e9/32/e932c4a93a608c9f470c61ec1267b8f6fac6c38b85dcc8d8078891c0aa72d8a5.mp3) Green-Blue (15.3 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -19,7 +19,7 @@ The devastation that ended the Brother's War has lasting effects. On the souther
 
 Spoiler List · Checklist · Other Languages
 
-*Fallen Empires* · [34K File](https://web.archive.org/web/20200119040150/http://www.wizards.com/magic/generic/cardlists/Fallen_Empires.txt) · [12K File](https://web.archive.org/web/20200119040150/http://www.wizards.com/magic/generic/cardlists/Fallen_Empires_Checklist.txt) · (None)
+*Fallen Empires* · [34K File](https://media.ormos.uk/e3/41/e341fb50181283e7d3f7132f81a8cd0f19c3b8f1f5daad022bda184ac743d019.txt) · [12K File](https://media.ormos.uk/04/7b/047b0d00a297a1c83907022f7951eeb7e3f94c28346276fce3155d2aa566059e.txt) · (None)
 
 **Frequently Asked Questions**:
 

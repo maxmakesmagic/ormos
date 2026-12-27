@@ -132,7 +132,7 @@ Amateur Status A team is considered to have Amateur status if all of the individ
 
 ### Side Events: [](<#GP Factsheet>)
 
-Click [here](https://web.archive.org/web/20130707093200/http://www.wizards.com/magic/images/ads/SE%20Amsterdam.doc) for the side events schedule
+Click [here](https://media.ormos.uk/5f/6b/5f6b01a27fe9d3313518ab1db75ef11e3e3864ee37808445e690f456993bda0b.doc) for the side events schedule
 
 ### Side entertainment [](<#GP Factsheet>)
 

@@ -52,12 +52,12 @@ The war against the spirits rages on, and the *Betrayers of Kamigawa* set thicke
 ### Cardlists
 
 - [Sortable Spoiler](/en/articles/card-checklists/2005/01-22-betrayers-of-kamigawa)
-- [Spoiler List (txt)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/generic/cardlists/BetrayersOfKamigawa_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/generic/cardlists/betrayersofkamigawa_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/20/2e/202e717b9968cdb8d1028c0de70a018ae992c68651e15a5549c16dd7a2afee0c.txt)
+- [Checklist (txt)](https://media.ormos.uk/ff/89/ff89c3e8c7551e5a7e98b9ba93c9359144801c7666b5c11f5442a86aa6741bfa.txt)
 
 ### FAQs
 
-- [Download FAQ (.rtf)](https://web.archive.org/web/20060310211615/http://www.wizards.com/dci/downloads/BOKFAQ0106055.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/3d/64/3d64e00f1afdaed39fef8b80ded5958244006aaf9a7d54e24b5009f6ba23520f.rtf)
 
 ![Betrayers of Kamigawa novel](https://i.ormos.uk/bd/92/bd9270909342d9d085bf3a5d5607a4cbfeba4cc01acdf284202b1a4ece8b9323.jpg)
 
@@ -68,7 +68,7 @@ Now in the employ of Princess Michiko and beholden to Myojin of Night’s Reach,
 
 But as the Kami War threatens to engulf Kamigawa, an unimaginably powerful spirit beast threatens the world. And at the heart of the battle moves the figure of the Daimyo, whose impassive features conceal a sinister crime that gnaws at the world’s heart.
 
-[Download a sample chapter](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/expert/bok/BOK_sample_chapter.pdf) (129k - pdf)
+[Download a sample chapter](https://media.ormos.uk/4d/c5/4dc574da7929b997a6f4feb7943dcb74379b618735342fdbc991e3410e20acfc.pdf) (129k - pdf)
 
 ## Theme Decks
 
@@ -87,7 +87,7 @@ But as the Kami War threatens to engulf Kamigawa, an unimaginably powerful spiri
 
 Kamigawa is a land of infinite stories, and *Betrayers of Kamigawa* continues to feature storylines both big and small as the Kami War begins in earnest. And since it was so popular with *Champions of Kamigawa*, we are pleased to be able to once more present the legends behind the Legends.
 
-[Betrayers of Kamiagawa Frequently Asked Questions](https://web.archive.org/web/20060310211615/http://www.wizards.com/dci/downloads/BOKFAQ010605_EN.doc)
+[Betrayers of Kamiagawa Frequently Asked Questions](https://media.ormos.uk/69/6a/696a80985ac6c82f80a8d0a65abb41e2cb33d9b795efb469385127c5c63fb302.doc)
 
 <img class="archive-float-left" src="https://i.ormos.uk/64/6a/646a5b9d1bfd2cf7c512856108e3a1f39123450fb538707b28e1e1c7f20b598b.jpg" width="222" height="183" alt=""> Kamigawa is still a world of Kami, Orochi, and Nezumi, a place where the spiritual and "real" worlds intermingle, but the Kami War has changed things. The schism between the kakuriyo and utsushiyo has effects no one can guess. The mighty patron kami are no longer so easily appeased. And Konda's mighty samurai have been devastated by an unexpected attack.
 
@@ -141,37 +141,37 @@ Welcome to the *Betrayers of Kamigawa* Card Previews Archive page! Once card pre
 
 *Betrayers of Kamigawa* is a beautiful set, and we're very proud to present some of the most dazzling **Magic**-themed wallpapers ever. And just like with *Champions of Kamigawa*, we're going to make all the *Betrayers* wallpapers available right here for your browsing pleasure!
 
-[![Higure, the Still Wind (1280x960)](https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg)
+[![Higure, the Still Wind (1280x960)](https://i.ormos.uk/c7/5a/c75a810bb7018db2b78e92496e0aae00e4ca681b445f79aac616f0ff26c7c546.jpg)](https://i.ormos.uk/0c/cf/0ccf3894289247a7fbd33683ee59830bb9e471409ed8c4eeceaf907c08abdb67.jpg)
 
 Christopher Moeller's **Higure, the Still Wind**\
-[1280x960 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HiguretheStillWind_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/0c/cf/0ccf3894289247a7fbd33683ee59830bb9e471409ed8c4eeceaf907c08abdb67.jpg)\
+[1024x768 pixels](https://i.ormos.uk/45/52/45529912d5ec94d33cc97e42124df1f1366c075bb498222f2632fac796ffb780.jpg)\
+[800x600 pixels](https://i.ormos.uk/f0/80/f0809d1dc2b05fc81741f0ca7a1c3eb926d05262bd3c6c41563611644a1f86bd.jpg)
 
-[![Kentaro, the Smiling Cat (1280x960)](https://i.ormos.uk/a6/cf/a6cfa44fa4d0b172128dbe96cdc94cf9f5fc4e94e0e7645c384300d6938356ee.jpg)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg)
+[![Kentaro, the Smiling Cat (1280x960)](https://i.ormos.uk/a6/cf/a6cfa44fa4d0b172128dbe96cdc94cf9f5fc4e94e0e7645c384300d6938356ee.jpg)](https://i.ormos.uk/e4/da/e4da2d1f7d7bce61d63d0b3c3701a11cff4ec9f2ce9afd203e462dd553233514.jpg)
 
 Donato Giancola's **Kentaro, the Smiling Cat**\
-[1280x960 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KentaroTheSmilingCat_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/e4/da/e4da2d1f7d7bce61d63d0b3c3701a11cff4ec9f2ce9afd203e462dd553233514.jpg)\
+[1024x768 pixels](https://i.ormos.uk/7b/d3/7bd39d25adba58486d4b92d5a63b769a6cf0c0b0e581acb401b45f992ed856e3.jpg)\
+[800x600 pixels](https://i.ormos.uk/ba/1c/ba1caa9776692aab0541fffa8c6c4c9b60ac1d45f428af1ef480c56598c02cb1.jpg)
 
-[![Iwamori of the Open Fist (1280x960)](https://i.ormos.uk/b4/d5/b4d52fd864be8e137c3cf39c18f96172a43d06aa55858575d983193d62668d2f.jpg)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_IwamoriOfTheOpenFist_1280x960.jpg)
+[![Iwamori of the Open Fist (1280x960)](https://i.ormos.uk/b4/d5/b4d52fd864be8e137c3cf39c18f96172a43d06aa55858575d983193d62668d2f.jpg)](https://i.ormos.uk/59/25/59250d3ec921b860b8873445ba7b55366c50338c85532ece2c0bf82806558e38.jpg)
 
 Paolo Parente's **Iwamori of the Open Fist**\
-[1280x960 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_IwamoriOfTheOpenFist_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_IwamoriOfTheOpenFist_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_IwamoriOfTheOpenFist_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/59/25/59250d3ec921b860b8873445ba7b55366c50338c85532ece2c0bf82806558e38.jpg)\
+[1024x768 pixels](https://i.ormos.uk/7f/4e/7f4e4301e3e9088884c44a2c84ebdd784a10920a64d941a65143e65f9ee77b70.jpg)\
+[800x600 pixels](https://i.ormos.uk/79/4c/794cb7275deb33222babdcb293c228366bbd111e1fdfc90ad0bc75b0745f3b7f.jpg)
 
-[![Patron of the Akki (1280x960)](https://i.ormos.uk/1c/e3/1ce33febdc6d91524dbea07081b4c2db849afc7ef74527bfd7e0d47586679376.jpg)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_PatronOfTheAkki_1280x960.jpg)
+[![Patron of the Akki (1280x960)](https://i.ormos.uk/1c/e3/1ce33febdc6d91524dbea07081b4c2db849afc7ef74527bfd7e0d47586679376.jpg)](https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg)
 
 Jim Nelson's **Patron of the Akki**\
-[1280x960 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_PatronOfTheAkki_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_PatronOfTheAkki_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_PatronOfTheAkki_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/61/d4/61d450101a33ab4b54b7a9e3204549793f149962d3f2997aa90f9095d6c9cfab.jpg)\
+[1024x768 pixels](https://i.ormos.uk/c5/8b/c58b11fc5b15142dfbe5789a211126e67a0ad8db10ab8376cb2118afd948e94b.jpg)\
+[800x600 pixels](https://i.ormos.uk/b3/b0/b3b03abcce08d880fc83add222d57df8198fc56ac1a4f35244b497b754f172db.jpg)
 
-[![Ink-Eyes, Servant of Oni (1280x960)](https://i.ormos.uk/88/80/8880778953bccc5a2e8f08e6aa795f6aea03a184eebd05fa48a11a208667ccba.jpg)](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InkEyesServantOfOni_1280x960.jpg)
+[![Ink-Eyes, Servant of Oni (1280x960)](https://i.ormos.uk/88/80/8880778953bccc5a2e8f08e6aa795f6aea03a184eebd05fa48a11a208667ccba.jpg)](https://i.ormos.uk/cc/41/cc41873068a75e56bb0ab0e9ba697f131aa8eefde2b989783341f6b14c7a2e9a.jpg)
 
 Wayne Reynold's **Ink-Eyes, Servant of Oni**\
-[1280x960 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InkEyesServantOfOni_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InkEyesServantOfOni_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20060310211615/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InkEyesServantOfOni_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/cc/41/cc41873068a75e56bb0ab0e9ba697f131aa8eefde2b989783341f6b14c7a2e9a.jpg)\
+[1024x768 pixels](https://i.ormos.uk/e9/7d/e97d8663ca2bcb9fb7655ed10f8c0cccd135b00694be7695b4e92570010be0b0.jpg)\
+[800x600 pixels](https://i.ormos.uk/19/b4/19b46fc9f3d79e1a317d1dead071b654ee32ca4202df515a7490c2b788be2917.jpg)

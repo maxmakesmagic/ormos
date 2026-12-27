@@ -92,4 +92,4 @@ An exciting first for Wizards of the Coast, *Masters Edition* is a **Magic Onlin
 
 #### FAQs
 
-*   [*Masters Edition FAQ*](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MOLMED%20FAQ%20083107.doc "Click to view 'EN.doc'.")
+*   [*Masters Edition FAQ*](https://media.ormos.uk/de/ad/deada6effbe4e41df550fb638b6903e4b13fca0d2941298692a6960a11ef5a11.doc "Click to view 'EN.doc'.")

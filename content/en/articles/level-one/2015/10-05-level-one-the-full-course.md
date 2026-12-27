@@ -84,7 +84,7 @@ That's why we've put together this full course syllabus for anyone looking to im
 
 [![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://web.archive.org/web/20151005000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-Kindle.mobi)
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://web.archive.org/web/20151005000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-iBooks.epub)
+[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 
 1.  The Basics
     1.  [What is *Magic*?](/en/articles/feature/2014/08-11-what-is-magic)

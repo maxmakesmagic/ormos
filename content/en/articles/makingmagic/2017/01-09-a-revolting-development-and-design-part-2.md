@@ -178,15 +178,15 @@ Until then, may you find time to join our little revolt.
 
 * * *
 
-**"[Drive to Work #394—R&D Vocabulary, Part 1](http://media.wizards.com/2016/podcasts/magic/drivetowork394_rdvocabularypart1.mp3)"**
+**"[Drive to Work #394—R&D Vocabulary, Part 1](https://media.ormos.uk/e4/34/e43441d2456af327c3d7eeb2c947e391a82fe1eeb9c85072405137d12f923dec.m4a)"**
 
-**"[Drive to Work #395—R&D Vocabulary, Part 2](http://media.wizards.com/2016/podcasts/magic/drivetowork395_rdvocabularypart2.mp3)"**
+**"[Drive to Work #395—R&D Vocabulary, Part 2](https://media.ormos.uk/c3/10/c310d0ea36d73e67790a306c559d7c9dea841570e92c407f4a8762c2cf92b6a4.m4a)"**
 
 In November, I wrote a column called "[A Few More Words with R&D](/en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d)" where I talked about slang used by R&D. In these two podcasts I go over all that vocabulary and more in detail.
 
-*   [**Episode 393**](http://media.wizards.com/2016/podcasts/magic/drivetowork393_evergreencreature.mp3) Top 10: Evergreen Creature Keywords" (22.9 MB)
-*   [**Episode 392**](http://media.wizards.com/2016/podcasts/magic/drivetowork392_designinguncommons.mp3) Designing Uncommons (27.9 MB)
-*   [**Episode 391**](http://media.wizards.com/2016/podcasts/magic/drivetowork391_cohesion.mp3) Cohesion (20.5 MB)
+*   [**Episode 393**](https://media.ormos.uk/bb/a9/bba92c144d96c24e4fe2f66ada4d504e85a8effd6345639ccc94942c603bde8c.m4a) Top 10: Evergreen Creature Keywords" (22.9 MB)
+*   [**Episode 392**](https://media.ormos.uk/75/47/754701953082e4e1e9f14bac0029842d21ded49b114a4db2ad808446b2079f5d.m4a) Designing Uncommons (27.9 MB)
+*   [**Episode 391**](https://media.ormos.uk/cc/b9/ccb9174a52495314b38e0f1db68814287aaf7d13658756b09fef176aeccbff49.m4a) Cohesion (20.5 MB)
 
  
 
@@ -204,7 +204,7 @@ In November, I wrote a column called "[A Few More Words with R&D](/en/articles/m
 
 In November, I wrote a column called "[A Few More Words with R&D](/en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d)" where I talked about slang used by R&D. In these two podcasts I go over all that vocabulary, and more, in...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork394_rdvocabularypart1.mp3)
+[Download MP3 Format](https://media.ormos.uk/e4/34/e43441d2456af327c3d7eeb2c947e391a82fe1eeb9c85072405137d12f923dec.m4a)
 
  
 
@@ -222,7 +222,7 @@ In November, I wrote a column called "[A Few More Words with R&D](/en/articles/m
 
 In November, I wrote a column called "[A Few More Words with R&D](/en/articles/makingmagic/2016/11-08-a-few-more-words-from-r-d)" where I talked about slang used by R&D. In these two podcasts I go over all that vocabulary, and more, in...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork395_rdvocabularypart2.mp3)
+[Download MP3 Format](https://media.ormos.uk/c3/10/c310d0ea36d73e67790a306c559d7c9dea841570e92c407f4a8762c2cf92b6a4.m4a)
 
  
 
@@ -236,7 +236,7 @@ In November, I wrote a column called "[A Few More Words with R&D](/en/articles/m
 
 **Episode 393** Drive to Work #393—*Top 10: Evergreen Creature Keywords*
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork393_evergreencreature.mp3)
+[Download MP3 Format](https://media.ormos.uk/bb/a9/bba92c144d96c24e4fe2f66ada4d504e85a8effd6345639ccc94942c603bde8c.m4a)
 
  
 
@@ -248,7 +248,7 @@ In November, I wrote a column called "[A Few More Words with R&D](/en/articles/m
 
 **Episode 392** Drive to Work #392—*Designing Uncommons*
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork392_designinguncommons.mp3)
+[Download MP3 Format](https://media.ormos.uk/75/47/754701953082e4e1e9f14bac0029842d21ded49b114a4db2ad808446b2079f5d.m4a)
 
  
 
@@ -260,6 +260,6 @@ In November, I wrote a column called "[A Few More Words with R&D](/en/articles/m
 
 **Episode 391** Drive to Work #391—*Cohesion*
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork391_cohesion.mp3)
+[Download MP3 Format](https://media.ormos.uk/cc/b9/ccb9174a52495314b38e0f1db68814287aaf7d13658756b09fef176aeccbff49.m4a)
 
  

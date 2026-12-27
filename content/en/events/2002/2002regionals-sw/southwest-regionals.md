@@ -798,7 +798,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/95/b8/95b850ae4d12b0f2cb47f04386bdcb73a404d22965204d0da9dc99f503d2ef92.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals 2nd Place: R/G Beats</h2>
@@ -854,7 +854,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/79/b2/79b265e1dac8e5ae867d10379a4436567872ec0c20d7961536c65639920ca030.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals, 3rd Place: Psychatog</h2>
@@ -914,7 +914,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/fb/e0/fbe0170fa840cb0006a98f95d2aa479cfb4ccff540639b67475da6afa0df57db.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals 4th Place: R/G Beats</h2>
@@ -969,7 +969,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d7/30/d73044c2438c0bc8514645c379ca62e8c1b9ce79cbd99b14151b8afbe216dc85.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals, 5th Place: B/G Braids</h2>
@@ -1026,7 +1026,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/09/0a/090a6804ff262e10b188d54caaff9bb47e175f97ca780fa7470e205bb1026e1a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals 6th Place: U/G Madness</h2>
@@ -1083,7 +1083,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c2/86/c2868d2409112bc4e5806181fadaf6064e97be7c4344241727036f792a92b28f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals 7th Place: R/G Beats</h2>
@@ -1141,7 +1141,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f6/58/f658d0c70f6e6e58275be441621187598da10a945e81a99525fa3f5cb0cf68dc.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Southwest Regionals, 8th Place: Zevatog</h2>
@@ -1196,4 +1196,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051117231846/http://www.wizards.com/magic/decks/2002regionals-southwest8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/90/1a/901aa700d19c37b7a23d965a7df339b448b30ff9d5abf5f6e5b2c5472f2e7adc.dec)

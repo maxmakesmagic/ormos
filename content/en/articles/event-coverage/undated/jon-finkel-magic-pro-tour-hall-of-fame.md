@@ -1445,21 +1445,21 @@ All files are Windows Media Player format.
 
 *   [Hall of Fame Highlight Reel](https://media.ormos.uk/31/0f/310f8668d780468958e71f1fc53ee86f0f5b87ab2c43fc9a035d35eab85805b8.mp4) (53 MB)
 *   [Worlds 2005: Jon Finkel Interview](https://media.ormos.uk/14/a3/14a3018a48ee07047849931be52758bedb0dfb51fefdb8dd20372ef09cfbfa8f.mp4) (6.3 MB)
-*   [Pro Tour-Chicago 1997 Semifinals, Jon Finkel vs. David Mills](http://webcast2.wizards.com/archives/Finkel/PTChi97%20Finkel%20-%20Mills,%20Semifinals%202_WM9_256Kbps.wmv.zip) (26 MB)
-*   [1997 U.S. Nationals Awards Ceremony](http://webcast2.wizards.com/archives/Finkel/USN97%20Awards%20Ceremony_WM9_256Kbps.wmv.zip) (10 MB)
-*   [1997 U.S. Nationals Interview](http://webcast2.wizards.com/archives/Finkel/USN97%20Interview%20-%20John%20Finkel_WM9_256Kbps.wmv.zip) (4.5 MB)
-*   [Pro Tour-New York 1998 Semifinals, Jon Finkel vs. David Bachmann](http://webcast2.wizards.com/archives/Finkel/PTNY98%20Finkel%20-%20Bachman,%20Semifinals%205_WM9_256Kbps.wmv.zip) (30 MB)
-*   [Pro Tour-New York 1998 Finals, Jon Finkel vs. Dominic Crapuchettes](http://webcast2.wizards.com/archives/Finkel/PTNY98%20Finkel%20-%20Crapuchettes,%20Finals%204-2_WM9_256Kbps.wmv.zip) (37 MB)
-*   [1998 World Championships on ESPN2](http://webcast2.wizards.com/archives/Finkel/Worlds%201998%20-%20ESPN%202%20Broadcast-1_WM9_256Kbps.wmv.zip) (35 MB)
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-1_WM9_256Kbps.wmv.zip) (31 MB)  
+*   [Pro Tour-Chicago 1997 Semifinals, Jon Finkel vs. David Mills](https://media.ormos.uk/e0/63/e06347ebd2b74ea9c16d764b07df6dd70a9236db6b5b2a0d312eabbfcbe17c67.mp4) (26 MB)
+*   [1997 U.S. Nationals Awards Ceremony](https://media.ormos.uk/4d/e0/4de0c19ff05404457628e763c30f718b5343f9f7b868f40a3690c238dca0626c.mp4) (10 MB)
+*   [1997 U.S. Nationals Interview](https://media.ormos.uk/ac/cb/accb3657f8ad99a6748135979be5c83007a5bbc2cfcb786f43ce8d228919e1e6.mp4) (4.5 MB)
+*   [Pro Tour-New York 1998 Semifinals, Jon Finkel vs. David Bachmann](https://media.ormos.uk/7b/20/7b202100c96f7229afa7e074f36f73fa6da5190def727d987c096e94e5eb40cb.mp4) (30 MB)
+*   [Pro Tour-New York 1998 Finals, Jon Finkel vs. Dominic Crapuchettes](https://media.ormos.uk/97/e6/97e6fcd7982ca1db7e478d7ce347c62eb6c1d48c460bb1cc2dbe8a92f6051cc3.mp4) (37 MB)
+*   [1998 World Championships on ESPN2](https://media.ormos.uk/b3/1e/b31e947d4e0725d8fdacb9773dec003935bce72f2ed705fbddb07d925eaff763.mp4) (35 MB)
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](https://media.ormos.uk/17/a3/17a3788a8a0439bb0e62a1d4a3979f8144c85e310b24be26ea8576bf718b0f22.mp4) (31 MB)  
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-2_WM9_256Kbps.wmv.zip) (27 MB)  
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](https://media.ormos.uk/bb/4e/bb4ed1efabf00c538c79fd8102a1cba998947574f0fc31f0b0a574d251680460.mp4) (27 MB)  
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinals: Darwin Kastle (Your Move Games) vs. Jon Finkel (Antarctica)](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Kastle%20-%20Finkel%20Semifinals%204_WM9_256Kbps.wmv.zip) (29 MB)  
+*   [Pro Tour-Washington, D.C. 1999 Semifinals: Darwin Kastle (Your Move Games) vs. Jon Finkel (Antarctica)](https://media.ormos.uk/0c/2b/0c2b9cb37fd476722c736d469c16ff7dfdca55f1d6445ea0dcc04a02eb7c90a5.mp4) (29 MB)  
 
-*   [2000 U.S. Nationals, Finals Game 3: Jon Finkel vs. Chris Benafel](http://webcast2.wizards.com/archives/Finkel/US%20Nationals%202000%20-%20ESPN%202%20broadcast-2_WM9_256Kbps.wmv.zip) (22 MB)
-*   [2000 World Championships Finals, Jon Finkel vs. Bob Maher](http://webcast2.wizards.com/archives/Finkel/Worlds%202000,%20Individuals%20-%20ESPN%202%20Broadcast-3_WM9_256Kbps.wmv.zip) (37 MB)
-*   [Pro Tour-Yokohama 2003 Awards Ceremony](http://webcast2.wizards.com/archives/Finkel/PT%20Yoka03%20Awards%20Ceremony_WM9_256Kbps.wmv.zip) (21 MB)
+*   [2000 U.S. Nationals, Finals Game 3: Jon Finkel vs. Chris Benafel](https://media.ormos.uk/95/fd/95fda68917d8f1bafdb37c378fb203e05a6fbd0679661048562e22199d6dd27f.mp4) (22 MB)
+*   [2000 World Championships Finals, Jon Finkel vs. Bob Maher](https://media.ormos.uk/db/87/db8737a3a4312f3fa28a98dbd7c32f501c5dcf77ffa34472e8693a8eaadd2d53.mp4) (37 MB)
+*   [Pro Tour-Yokohama 2003 Awards Ceremony](https://media.ormos.uk/8c/f6/8cf6b5de5ac3e2363f6c01af6c5d20e026557d855658557863967c9b72c0cad5.mp4) (21 MB)
 
 ### Photo Gallery
 

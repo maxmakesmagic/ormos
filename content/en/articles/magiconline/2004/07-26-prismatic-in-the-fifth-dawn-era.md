@@ -2429,7 +2429,7 @@ I'll leave you today with some stories from the front lines of Prismatic games, 
 
 *Fifth Dawn* and Prismatic—those two crazy kids who were always meant for each other—are now finally hitched. Fire up [***Magic** Online*](https://web.archive.org/web/20080314051100/http://www.wizards.com/magiconline/download_client.asp) and celebrate!
 
- *P.S. For the curious, here's the [Prismatic/Singleton deck](https://web.archive.org/web/20040726000000/https://www.wizards.com/magic/decks/prismatic_singleton_post5thdawn.dec) (a la [Doctor Wombat](/en/articles/houseofcards/2004/04-29-doctor-wombats-wild-ride)) that I've been playing recently. And here's my more competitive [IOwnLotsOfBringers.dec](https://web.archive.org/web/20040726000000/https://www.wizards.com/magic/decks/prismatic_post5thdawn.dec), taking full advantage of the collection of a Wizards employee.* 
+ *P.S. For the curious, here's the [Prismatic/Singleton deck](https://media.ormos.uk/f1/ac/f1ac5e34c8f2fe26b004befd9cd4ad4e99a6fb48157ce520e5159946f8d6e35a.dec) (a la [Doctor Wombat](/en/articles/houseofcards/2004/04-29-doctor-wombats-wild-ride)) that I've been playing recently. And here's my more competitive [IOwnLotsOfBringers.dec](https://media.ormos.uk/02/70/02709e802d4395f6e9cce4be38fd43072327a871421a7fd4b82679324cac4ae2.dec), taking full advantage of the collection of a Wizards employee.* 
 
 *And by request, here are the full decklists right here in the article. Warning: these are really long lists, especially the Singleton one!* 
 

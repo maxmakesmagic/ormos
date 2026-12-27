@@ -262,14 +262,14 @@ Until then, may you break a rule for the right reasons.
 
 * * *
 
-**"[Drive to Work #388—*Urza's Destiny*, Part 2](http://media.wizards.com/2016/podcasts/magic/drivetowork388_urzapart2.mp3)"**
+**"[Drive to Work #388—*Urza's Destiny*, Part 2](https://media.ormos.uk/04/05/040551a3a15627ede151129100862d62764a85b4f7c973b652844c3d1dbd970e.m4a)"**
 
 This is part two of a four-part series on the design of *Urza's Destiny*.
 
-**"[Drive to Work #389—*Urza's Destiny*, Part 3](http://media.wizards.com/2016/podcasts/magic/drivetowork389_urzapart3.mp3)"**
+**"[Drive to Work #389—*Urza's Destiny*, Part 3](https://media.ormos.uk/25/a3/25a32a20692e69469ef00b9f9efde5f9d5fcc78572f4878152098dc577dc8001.m4a)"**
 
 This is part three of a four-part series on the design of *Urza's Destiny*.
 
-*   [**Episode 387**](http://media.wizards.com/2016/podcasts/magic/drivetowork387_urzapart1.mp3) *Urza's Destiny*, Part 1 (25.9 MB)
-*   [**Episode 386**](http://media.wizards.com/2016/podcasts/magic/drivetowork386_previewseason.mp3) Preview Season (25.4 MB)
-*   [**Episode 385**](http://media.wizards.com/2016/podcasts/magic/drivetowork385_councilofcolors.mp3) Council of Colors (24.9 MB)
+*   [**Episode 387**](https://media.ormos.uk/ee/17/ee17d7d017aab8e5a03a6108a105d85328acc72bf80fc001225eb52f07597458.m4a) *Urza's Destiny*, Part 1 (25.9 MB)
+*   [**Episode 386**](https://media.ormos.uk/24/89/2489a87f0562ed9a1cdfbad7ad474103105bbec43267e4c4993e33bf383d1551.m4a) Preview Season (25.4 MB)
+*   [**Episode 385**](https://media.ormos.uk/69/63/69639de22ae9fc59f9c2be6da2c4cab32c57ef6e9eb40dd0bba71c640d82b10a.m4a) Council of Colors (24.9 MB)

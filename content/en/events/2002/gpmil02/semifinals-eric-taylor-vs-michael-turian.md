@@ -455,7 +455,7 @@ Taylor wins 2-1
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051205145816/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -515,4 +515,4 @@ Taylor wins 2-1
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051205145816/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)

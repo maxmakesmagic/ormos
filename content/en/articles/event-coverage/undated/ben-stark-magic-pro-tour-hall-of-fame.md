@@ -722,7 +722,7 @@ Listed below are notable decklists from Ben Stark's Pro Tour career.
 *   [Pro Tour Kobe 2003-04 Quarterfinals, Game 1:](https://media.ormos.uk/64/64/6464a92c7acd521a77ee859d057e83dca04f662f936622f4ddb3a366dbf076c5.mp4) Ben Stark vs. Gabriel Nassif (15.8 MB QT)
 *   [Pro Tour Kobe 2003-04 Quarterfinals, Game 2:](https://media.ormos.uk/5f/4c/5f4c7ab7bd898b8301a0e45454ae744f5653310c5ed7c4ffd28439f4dae9e64f.mp4) Stark vs. Nassif (6.46 MB QT)
 *   [Pro Tour Kobe 2003-04 Quarterfinals, Game 5:](https://media.ormos.uk/dd/86/dd86ca831d218dd1cafd2524b1fc34f0846da4d0a8dd5d6dd13fcfa83f3d11bf.mp4) Stark vs. Nassif (27.6 MB QT)
-*   [Pro Tour Kobe Top 8 Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/stark.zip) Ben Stark (1.01 MB QT)
+*   [Pro Tour Kobe Top 8 Player Intro:](https://media.ormos.uk/d0/bc/d0bcfd3a233177760a47a546ffddc40556922201af7df170e167ca057e1c3275.mp4) Ben Stark (1.01 MB QT)
 *   [Pro Tour San Diego 2003-04 Quarterfinals Game 2](https://media.ormos.uk/36/c0/36c07f200f61eb92261d889a5cdd5035b3950eb7f22d043c7ecb2653db68f7ac.mp4): Ben Stark vs. Nicolai Herzog (18.2 MB Quicktime/Zip)
 *   [Pro Tour San Diego 2003-04 Quarterfinals Game 3](https://media.ormos.uk/ff/a3/ffa34554e22bbcbc9e50843c6202830d4e387cfb149be183fa39b078beab256a.mp4): Ben Stark vs. Nicolai Herzog (18.6 MB Quicktime/Zip)
 *   [Pro Tour San Diego 2003-04 Top 8 Player Interview: Ben Stark](https://media.ormos.uk/73/29/73299f656e54c597069f1cae306f3ef4275ceb778345a5a1ded5f528ddcc9ee6.mp4) (1.01 MB Quicktime/Zip)

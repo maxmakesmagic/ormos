@@ -231,7 +231,7 @@ Until then, may *Rivals of Ixalan* bring you some answers as well as questions.
 
 R&D started a new process called a "hackathon" where we take off a week and work on future speculative products. Today, I'm going to explain how it works and walk you through our first two hackathons.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork504_hackathons.mp3)
+[Download MP3 Format](https://media.ormos.uk/e1/d6/e1d6e54ee9a541c84f0f403b6d4982c3b61832666b6001bbd3ea0fb54e166239.mp3)
 
  
 
@@ -243,8 +243,8 @@ R&D started a new process called a "hackathon" where we take off a week and work
 
 I've often said the hardest part of my job is making cool things and then not being able to talk about them for a long time. This podcast is all about the joy of getting to finally tell people news through the lens of the fun I had watching...
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork505_reactions.mp3)
+[Download MP3 Format](https://media.ormos.uk/4c/23/4c23e19577bfaeacaabccda2233b1c1111f8a522f83a6c25c3ddc7db030b20db.mp3)
 
-*   [**Episode 503**](http://media.wizards.com/2018/podcasts/magic/drivetowork503_unstablerules.mp3) *Unstable* Rules (22.7 MB)
-*   [**Episode 502**](http://media.wizards.com/2018/podcasts/magic/drivetowork502_slivers.mp3) Slivers (28.3 MB)
-*   [**Episode 501**](http://media.wizards.com/2017/podcasts/magic/drivetowork501_200andcounting.mp3) 200 and Counting (28.5 MB)
+*   [**Episode 503**](https://media.ormos.uk/68/df/68dfff8711dd94c35a14fe2aba4631e933a0819eeb1939c51f889335e8831f3d.mp3) *Unstable* Rules (22.7 MB)
+*   [**Episode 502**](https://media.ormos.uk/22/78/2278d5e8642d1f2ca3dacd7ec5fd77ed40ac7c5f29357730452ff0ace7e8e8dc.mp3) Slivers (28.3 MB)
+*   [**Episode 501**](https://media.ormos.uk/ce/bf/cebf7fb71d9ed1490d2c665ceed0dc4c9a0947b847c639edf4aff419baaf3c03.mp3) 200 and Counting (28.5 MB)

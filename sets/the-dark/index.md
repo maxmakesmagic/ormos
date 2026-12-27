@@ -30,8 +30,8 @@ The fourth **Magic** expansion, *The Dark*, focuses on taking magic to its extre
 
 ## Cardlists
 
-- [Spoiler List](https://web.archive.org/web/20070930061826/http://www.wizards.com/magic/generic/cardlists/The_Dark.txt)
-- [Checklist](https://web.archive.org/web/20070930061826/http://www.wizards.com/magic/generic/cardlists/The_Dark_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/fa/e9/fae9f4e672cce4adcc838829527346c6706bffa0c786b816d71a638c5539e11c.txt)
+- [Checklist](https://media.ormos.uk/5b/85/5b859402140ed4af676f5654759f66a81f8fe6855d730676e5cd19b89f8cff06.txt)
 - [Checklist](https://web.archive.org/web/20070930061826/http://www.wizards.com/default.asp?x=magic/products/thedark-italian) (Italian)
 
 ## Famous Cards

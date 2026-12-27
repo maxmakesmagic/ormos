@@ -224,7 +224,7 @@ Until then, may your *Hour of Devastation* be a little less devastating than it 
 
 Wizards has made many games other than *Magic*. So many, in fact, that I needed two podcasts to talk about them all.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork448_otherwizardsgames_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/de/aa/deaa9a11a0e9efbec09b6ba8bd244282eabe8b92c8ed9eedf3320e66e12c3412.mp3)
 
  
 
@@ -234,8 +234,8 @@ Wizards has made many games other than *Magic*. So many, in fact, that I needed 
 
 In this podcast, I talk about one of the design tools we use—counters. I go through the various kinds and talk about how counters help us expand what we can do in design.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork449_counters.mp3)
+[Download MP3 Format](https://media.ormos.uk/19/d1/19d10900e9ba69166031a406583b4543363d1d0ee3a864ac24bfbeb0958f5c69.mp3)
 
-*   [**Episode 447**](http://media.wizards.com/2017/podcasts/magic/drivetowork447_otherwizardsgames_pt-1.mp3) Other Wizards Games (26.5 MB)
-*   [**Episode 446**](http://media.wizards.com/2017/podcasts/magic/drivetowork446_20lessons_bluntness.mp3) 20 Lessons: Bluntness (26.7 MB)
-*   [**Episode 445**](http://media.wizards.com/2017/podcasts/magic/drivetowork445_frames.mp3) Frames (24.5 MB)
+*   [**Episode 447**](https://media.ormos.uk/15/bd/15bde60ec30320f538ee2b059d00107618589e692a40425690fc6cdf1ad20cf7.mp3) Other Wizards Games (26.5 MB)
+*   [**Episode 446**](https://media.ormos.uk/74/c0/74c0411b015d102d594460792285365bb76a78efed4334891370c5f930238af3.mp3) 20 Lessons: Bluntness (26.7 MB)
+*   [**Episode 445**](https://media.ormos.uk/a7/1d/a71d5ce7948fbce080f116dec52ca3ad641c99ba3687111751b62dfa7d83eb20.mp3) Frames (24.5 MB)

@@ -66,7 +66,7 @@ missing_images:
 <div class="illustrated-story">
 <div>
 
-[Download the first chapter (PDF)](http://mi.wizards.com/magic/expert/odyssey/od_samplechapter.pdf)
+[Download the first chapter (PDF)](https://media.ormos.uk/09/0a/090a756a84347c5bf3b0bbe8291f71668999ff65ce963f32a9cfd7c01615e1b1.pdf)
 
 </div>
 <div class="story-art">

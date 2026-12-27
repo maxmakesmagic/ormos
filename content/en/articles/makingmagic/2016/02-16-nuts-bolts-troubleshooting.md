@@ -250,10 +250,10 @@ This is the second and final part of my podcast with carpool guest Melissa DeTor
 
 This podcast talks about when and how we decide to use reprints in a design.
 
-*   [**Episode 305**](http://media.wizards.com/2016/podcasts/magic/drivetowork305_reprints.mp3) Reprints (16.6 MB)
-*   [**Episode 304**](http://media.wizards.com/2016/podcasts/magic/drivetowork304_firstspart2.mp3) Firsts, Part 2 (15.4 MB)
-*   [**Episode 303**](http://media.wizards.com/2016/podcasts/magic/drivetowork303_firstspart1.mp3) First, Part 1 (17.2 MB)
-*   [**Episode 302**](http://media.wizards.com/2016/podcasts/magic/drivetowork302_headtohead.mp3) Head-to-Head (17.0 MB)
-*   [**Episode 301**](http://media.wizards.com/2016/podcasts/magic/drivetowork301_celebrity.mp3) Celebrity (19.2 MB)
+*   [**Episode 305**](https://media.ormos.uk/ef/f0/eff012782246365411264ec5be334e12b4f8c5d3344e90d2ba8a12175a96cbdf.mp3) Reprints (16.6 MB)
+*   [**Episode 304**](https://media.ormos.uk/f3/d3/f3d3e547aae3c172c1d17d94c73f971636e6ba11f9e529983b8f4223fc2660e6.mp3) Firsts, Part 2 (15.4 MB)
+*   [**Episode 303**](https://media.ormos.uk/fa/61/fa614bfbd39040ea8a10857898e5a953e36e8178bec6f224176212339c66f0b9.mp3) First, Part 1 (17.2 MB)
+*   [**Episode 302**](https://media.ormos.uk/8a/86/8a86967d152cea8ae871b819f17ad6998b6e5ab36d000c482a9a55377b61b586.mp3) Head-to-Head (17.0 MB)
+*   [**Episode 301**](https://media.ormos.uk/18/1b/181b2468b1ab56be4324a52bde82fe0d52889573da747140c4e459c7e6a0d7c5.mp3) Celebrity (19.2 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

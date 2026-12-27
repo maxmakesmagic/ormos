@@ -10,8 +10,8 @@ The Windows and Mac screensavers both play the same animation. A card spins thro
 
 <div id="screensaver-files">
 <img src="https://i.ormos.uk/63/de/63def9f0f70a9e873171235e684cd3f4a4e29ccd79fa966a381fbc5141988baa.jpg" width="100" height="75" alt="Planeshift screensaver">
-<a href="https://web.archive.org/web/20051117021335/http://www.wizards.com/magic/expert/invasion/magicinvasion/PSScrSaver.zip">Windows · PSScrSaver.zip</a>
-<a href="https://web.archive.org/web/20051116042847/http://www.wizards.com/magic/expert/invasion/magicinvasion/PSScrSaver.sit">Mac · PSScrSaver.sit</a>
+<a href="https://media.ormos.uk/51/d8/51d8f24fc00ef4745fa168f316caab2c8bc39baf2d7ab19c7ab22902558d511c.zip">Windows · PSScrSaver.zip</a>
+<a href="https://media.ormos.uk/4e/f3/4ef314ee22adb425f8fe1666edf055fa28abfe27df8b7e61bc277ad40e8866d1.sit">Mac · PSScrSaver.sit</a>
 </div>
 
 <div class="archive-note">These downloads contain the original Windows and Mac software from 2001. The preview above plays the same Flash movie.</div>
@@ -19,8 +19,8 @@ The Windows and Mac screensavers both play the same animation. A card spins thro
 ## Desktop backgrounds
 
 <div id="planeshift-wallpapers">
-<figure><img src="https://i.ormos.uk/aa/72/aa724df1fb59c3a562e198c5f274e16de3a7bb3f031f001f08237712de5fba74.jpg" width="100" height="75" alt="Doomsday Specter"><figcaption><a href="https://web.archive.org/web/20010808160546/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift1_1024x768.bmp">1024×768</a> · <a href="https://web.archive.org/web/20010808161257/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift1_800x600.bmp">800×600</a> · <a href="https://web.archive.org/web/20010808160910/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift1_640x480.bmp">640×480</a></figcaption></figure>
-<figure><img src="https://i.ormos.uk/8a/60/8a603bdd9d3845816c76b2eb4393b8e966f62646d605ac3ff3a383f5510ec3ef.jpg" width="100" height="75" alt="The battle on the plains"><figcaption><a href="https://web.archive.org/web/20010808161533/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift2_1024x768.bmp">1024×768</a> · <a href="https://web.archive.org/web/20010808163024/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift2_800x600.bmp">800×600</a> · <a href="https://web.archive.org/web/20010808162306/http://wizards.com/magic/expert/invasion/magicinvasion/images/backgrounds/planeshift2_640x480.bmp">640×480</a></figcaption></figure>
+<figure><img src="https://i.ormos.uk/aa/72/aa724df1fb59c3a562e198c5f274e16de3a7bb3f031f001f08237712de5fba74.jpg" width="100" height="75" alt="Doomsday Specter"><figcaption><a href="https://i.ormos.uk/f4/8c/f48c03d8bee10044cbcd7fda5e271e58540a24f191ee3712e390ebcbdc735f8b.bmp">1024×768</a> · <a href="https://i.ormos.uk/8b/f4/8bf49515867ad49cb826604f68c9186bed6cd0a99618b11c58f5da760c5147b4.bmp">800×600</a> · <a href="https://i.ormos.uk/ee/6a/ee6a26df0af4f15f23f45df8343e866adc93e46b585935f0851055d1f26bf490.bmp">640×480</a></figcaption></figure>
+<figure><img src="https://i.ormos.uk/8a/60/8a603bdd9d3845816c76b2eb4393b8e966f62646d605ac3ff3a383f5510ec3ef.jpg" width="100" height="75" alt="The battle on the plains"><figcaption><a href="https://i.ormos.uk/45/ec/45ec1629e086349a6d6a60f062bb7c596bf1cac1c03e7719da861747ea39f0ed.bmp">1024×768</a> · <a href="https://i.ormos.uk/6b/a6/6ba6c7663d2030450cdc01ec62355abb65a676340f184eb3dce146ff4cdd4793.bmp">800×600</a> · <a href="https://i.ormos.uk/08/f2/08f2b05b853b5067d7bcceda6c369d28052066ba3e6d99f9de2f1ffb648c09af.bmp">640×480</a></figcaption></figure>
 </div>
 
 Select the background and size for your monitor resolution by clicking a link. Save the file to your hard drive and then browse and select it as your background.

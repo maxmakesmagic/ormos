@@ -151,7 +151,7 @@ People who win a Trial event are awarded 3 byes in the Grand Prix that it feeds.
 
 ### Side Events:
 
-Click [here](https://web.archive.org/web/20071204000000/http://www.wizards.com/magic/images/ads/SE%20Brussels.doc) for the side events schedule
+Click [here](https://media.ormos.uk/f0/ba/f0ba2cec74118b31dee594b2218a5f2c713a2312e66d60f5116c08b313cf417a.doc) for the side events schedule
 
 ### Side entertainment
 
@@ -176,7 +176,7 @@ Besides the main tournament and plenty of side events, GP Brussels has a lot to 
 
 Low-budget accommodations can be found [here](http://www.opbrussel.be/)  
 **HOW TO REACH**  
- A handy printable document can be found [here](https://web.archive.org/web/20071204000000/http://www.wizards.com/magic/images/ads/Expo.doc)
+ A handy printable document can be found [here](https://media.ormos.uk/6c/93/6c93abad0fcb4cc22597de5abc5ca35cc006c6c731725633b163ceee7ef225b2.doc)
 
 ### Local Last Chance GPT Information[![](https://i.ormos.uk/92/12/92123813650397c32cf6c9c091f43728edd511c37f19fee30bcfdbf932261304.gif)](#GP%20Factsheet)
 

@@ -276,8 +276,8 @@ Join me next week when the colors talk to me. (Well, three of them.)
 
 Last month, I talked about the introduction of the [Two-Block Paradigm](/en/articles/makingmagic/2014/08-25-metamorphosis). I realized that I had been head designer for ten three-set blocks and as things are about to change over, I thought I'd spend two podcasts looking at what went into each of those ten block designs. Part 1 is Ravnica block through *Zendikar* block. Part 2 is *Scars of Mirrodin* block through *Khans of Tarkir* block.
 
-*   [**Episode 159**](http://media.wizards.com/2014/podcasts/magic/drivetowork159_blockplanspart2.mp3) : *Block Plans, Part 2* (14.1 MB)
-*   [**Episode 158**](http://media.wizards.com/2014/podcasts/magic/drivetowork158_blockplanspart1.mp3) : *Block Plans, Part 1* (14.4 MB)
+*   [**Episode 159**](https://media.ormos.uk/16/ef/16ef45ab1c42463a68f8d89b55612992ee193046c6c674938f8bb98a57d4c9d8.mp3) : *Block Plans, Part 2* (14.1 MB)
+*   [**Episode 158**](https://media.ormos.uk/53/2f/532fde9da98afced387d74887d4274f7a08504fe5c02ca71bf524ea72a4635ef.mp3) : *Block Plans, Part 1* (14.4 MB)
 *   [**Episode 157**](https://media.ormos.uk/67/06/670696a28337f8931d595415a4376fc01fddc90c94153af0b3540c3832d81ac9.mp3) : *SDCC* (15.7 MB)
 *   [**Episode 156**](https://media.ormos.uk/05/75/0575efd2a26a7106406576e14fac606ea7e032b0a33920cbae2e61d93f9452f2.mp3) : *Vanguard* (15.9 MB)
 *   [**Episode 155**](https://media.ormos.uk/ef/aa/efaa2ef048304c38c4b73a3890f89397743f3e5eb1772e4bcfd43d22ebb7e9c8.mp3) : *Keeping Secrets* (13.1 MB)  

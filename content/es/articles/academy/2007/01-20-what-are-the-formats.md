@@ -216,7 +216,7 @@ Construido por equipos tiene una buena cantidad de apoyo, con una temporada de c
 
 **Puntuaciones**: Los torneos oficiales de Wizards of the Coast están sancionados, y los resultados oficiales se guardan y contabilizan para la puntuación DCI. Bloque, Standard y Construido están englobados en la puntuación de “Construido”, mientras que los torneos Vintage y Legacy están englobados en la puntuación de "Eternal". Los torneos por internet tienen su propia puntuación. 
 
-Puedes encontrar información oficial en las [reglas de salón](https://web.archive.org/web/20070120000000/http://www.wizards.com/dci/downloads/MTG_FLR_1Dec06_EN.txt) descargables. 
+Puedes encontrar información oficial en las [reglas de salón](https://media.ormos.uk/7e/f0/7ef0867e5facf158f7d41c313dc4a5c9092ba261a16224c3fd3b9883c59e3355.txt) descargables. 
 
 Nos vemos la semana que viene, en la que hablaremos de los diferentes tipos de mazos Construidos. 
 

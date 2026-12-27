@@ -66,7 +66,7 @@ render_recovery: []
 Document last modified January 10, 2018.
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20180308000000/http://media.wizards.com/2018/downloads/A25_Release_Notes/EN_MTGA25_ReleaseNotes.docx) | [中国话,汉语;中文](https://web.archive.org/web/20180308000000/http://media.wizards.com/2018/downloads/A25_Release_Notes/CS_MTGA25_ReleaseNotes.docx) | [日本語](https://web.archive.org/web/20180308000000/http://media.wizards.com/2018/downloads/A25_Release_Notes/JP_MTGA25_ReleaseNotes.docx)
+[English](https://media.ormos.uk/33/a4/33a45b02a7805fb1d8f45811e6046387bab91e57dc90fe3370891ebea43a7acd.docx) | [中国话,汉语;中文](https://media.ormos.uk/09/a6/09a6f1491edb5e9b7157d3b5e83e3a434ad7b1825d6c8022d862b09ead14bb3c.docx) | [日本語](https://media.ormos.uk/ae/cf/aecf39912d2bdfbcde14a02fc7b24cf6d95725b7615b514607963d9e6a98152f.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [https://magic-support.wizards.com](https://web.archive.org/web/20180308000000/https://magic-support.wizards.com/).
 

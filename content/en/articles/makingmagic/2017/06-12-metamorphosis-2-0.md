@@ -256,7 +256,7 @@ Until then, may your relationship with *Magic* evolve as the game evolves.
 
 In this podcast, I talk about the difference of designing a set for a new world and designing for a returning one.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork442_new-returning-worlds.mp3)
+[Download MP3 Format](https://media.ormos.uk/05/fa/05fa012a590f5e434d0aa819deb94c22ce453b779ae2a2f50dd1bc114b4567d8.mp3)
 
  
 
@@ -268,8 +268,8 @@ In this podcast, I talk about the difference of designing a set for a new world 
 
 One of my popular features in my "Tales from the Pit" comic is an ongoing "sit-com" with planeswalkers I make using the Funko Pop! figures. I call the recurring feature "Sparks." In this podcast, I talk about how it came about and what I did to...
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork443_sparks.mp3)
+[Download MP3 Format](https://media.ormos.uk/5b/65/5b655cba75661bd0f4a57191ea3130df934d18d62303c73e9174055901c11278.mp3)
 
-*   [**Episode 441**](http://media.wizards.com/2017/podcasts/magic/drivetowork441_prereleases.mp3) Prereleases (24.3 MB)
-*   [**Episode 440**](http://media.wizards.com/2017/podcasts/magic/drivetowork440_dnd.mp3) Dungeons & Dragons (26.3 MB)
-*   [**Episode 439**](http://media.wizards.com/2017/podcasts/magic/drivetowork439_otherteams.mp3) Other Teams (18.1 MB)
+*   [**Episode 441**](https://media.ormos.uk/a6/6a/a66a363faa331fc50d43b1993209e6e55f18019e477eceb1780d53b468d1bddd.mp3) Prereleases (24.3 MB)
+*   [**Episode 440**](https://media.ormos.uk/3a/b5/3ab53db6530241aa75fc40a39cb1bef0f685fc776b3cfda615f7b3035a809b8b.mp3) Dungeons & Dragons (26.3 MB)
+*   [**Episode 439**](https://media.ormos.uk/86/9d/869d67cc414dfa1b7169b9c1ebdb68eb369027e43d14362b82935629c2b2ea27.m4a) Other Teams (18.1 MB)

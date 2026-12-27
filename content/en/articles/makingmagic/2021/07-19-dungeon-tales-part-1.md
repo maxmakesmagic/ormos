@@ -445,7 +445,7 @@ Until then, may you have your own D&D adventures with the new set.
 
 I sit down with former R&D member Kelly Digges to talk about the making of *Dominaria*.
 
-[Listen and read the transcript](/podcasts/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork851_domwithkelly_nw7dhhwy.mp3)
+[Listen and read the transcript](/podcasts/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033) · [Download MP3 Format](https://media.ormos.uk/c1/04/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033.mp3?download=1)
 
   
 
@@ -457,8 +457,8 @@ I sit down with former R&D member Kelly Digges to talk about the making of *Domi
 
 In this podcast, I talk about the history of creature tokens in *Magic*.
 
-[Listen and read the transcript](/podcasts/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork852_tokenspart1_2377sdhd.mp3)
+[Listen and read the transcript](/podcasts/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd) · [Download MP3 Format](https://media.ormos.uk/2a/8e/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd.mp3?download=1)
 
-*   [**Episode 850**](/podcasts/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7) Faeries · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork850_faeries_suwed76D.mp3)
-*   [**Episode 849**](/podcasts/c840b0bde8a9367cd8e85d17ca05ea93bffd3428439c8aa9dcedcd7a4e185abf) *Future Sight* with Mike Turian · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork849_futwithmike_j3sdy7sd.mp3)
-*   [**Episode 848**](/podcasts/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6) Mini-Master · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork848_minimaster_J3hsdyfw.mp3)
+*   [**Episode 850**](/podcasts/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7) Faeries · [MP3](https://media.ormos.uk/6c/fa/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7.mp3?download=1)
+*   [**Episode 849**](/podcasts/c840b0bde8a9367cd8e85d17ca05ea93bffd3428439c8aa9dcedcd7a4e185abf) *Future Sight* with Mike Turian · [MP3](https://media.ormos.uk/c8/40/c840b0bde8a9367cd8e85d17ca05ea93bffd3428439c8aa9dcedcd7a4e185abf.mp3?download=1)
+*   [**Episode 848**](/podcasts/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6) Mini-Master · [MP3](https://media.ormos.uk/4f/1b/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6.mp3?download=1)

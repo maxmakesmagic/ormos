@@ -276,7 +276,7 @@ Until then, may you have fun in Ravnica without falling under Bolas's thrall.
 
 In this podcast, I talk about the design of the *Lorwyn* set.
 
-[Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork603_lorwyn_gO3tZhu1.mp3)
+[Download MP3 Format](https://media.ormos.uk/12/2d/122d3fe94d2f4990db5c999ae9a2a62e1a114341ccac458dda40b2629ae997d7.mp3)
 
   
 
@@ -290,8 +290,8 @@ In this podcast, I talk about the design of the *Lorwyn* set.
 
 This is the first in my "Designing \[Blank\]" series where I talk about how to design basic *Magic* effects.
 
-[Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork604_designingcounterspells_l4M2ji5d.mp3)
+[Download MP3 Format](https://media.ormos.uk/23/9c/239ce21f2ee6a04a04cc65d67c4bb7937d5b41012411642a24876271bc69707e.mp3)
 
-*   [**Episode 602**](https://media.wizards.com/2018/podcasts/magic/drivetowork602_magicevolutionpart7_kI0451jD.mp3) *Magic* Evolution, Part 7
-*   [**Episode 601**](https://media.wizards.com/2018/podcasts/magic/drivetowork601_factions_iL13Bd67.mp3) Factions
-*   [**Episode 600**](https://media.wizards.com/2018/podcasts/magic/drivetowork600_conventions_kmLyuR45.mp3) Conventions
+*   [**Episode 602**](https://media.ormos.uk/c4/9d/c49da7134b85c58451c56e706737ce384e1764a9e1a4cd6cb82708e10efaa3aa.mp3) *Magic* Evolution, Part 7
+*   [**Episode 601**](https://media.ormos.uk/b8/e9/b8e9c6c0954c3fa16ec82a33d52d2c3f46b346d7b229496b925530b33c40fb43.mp3) Factions
+*   [**Episode 600**](https://media.ormos.uk/13/ee/13eeaab40054561d03bc139ee7e727cbca3e5b384961bc0b4f361f19f84cc641.mp3) Conventions

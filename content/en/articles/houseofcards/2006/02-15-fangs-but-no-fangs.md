@@ -898,7 +898,7 @@ Anyway, here's the deck. It's definitely new, and you'd better believe it's *fan
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm6_majorblood.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/1f/93/1f936f7daa78dc682b03111b65fa9c694d68ce525095a9854695eacb9fee69fd.dec">Download deck file</a></p>
 </section>
 
 Stinkweed Imp's Dredge ability works pretty well with Toshiro. Quicksand provides you with another way to punish attacking creatures, and it's also your only out against Paladin en-Vec. If you face a lot of them, you might try adding some Icy Manipulators to the deck. They can keep the Protection creatures at bay, while also tag-teaming nicely with Royal Assassin for more old school comboliciousness.
@@ -972,7 +972,7 @@ Good Gravy! Of course, that's with the proverbial “God draw.” Even without i
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm6_terraridiculis.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a6/c0/a6c0107cdef63dcad2a6e313864433cd0cd21dc9c9134d337141ddff4cb78955.dec">Download deck file</a></p>
 </section>
 
 Last Stand and Crystal Quarry is a trick that some old Mono-Black Control decks would use. Since all of your non-Crystal Quarry lands were Swamps, a Last Stand would cause massive life-loss for your opponent. Terraformer makes this trick even more versatile. Nightmare and Uktabi Wildcats are in the deck mostly for fun. The problem is, they will die the minute you change your lands to something other than Forests or Swamps. One way to keep them alive, is to put a Blanchwood Armor on the Nightmare, or Nightmare Lash on the Wildcats. That way, you can have them both at “full strength” at the same time.
@@ -1034,7 +1034,7 @@ The “Maro” cycle from *Saviors of Kamigawa* hasn't had too much exposure (at
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm6_congregation.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ae/23/ae23cb2a6988bfae14bfd37611ec22a96f0c406bbeb6c766c7c9b489d446015d.dec">Download deck file</a></p>
 </section>
 
 Drift of Phantasms can Transmute for Congregation at Dawn, but it can also fetch Heed the Mists, by way of Eerie Procession. Sakura-Tribe Elder and Carven Caryatid can keep all sorts of nasty critters at bay while accelerating your mana and keeping your hand full.

@@ -236,7 +236,7 @@ Join me next week as I start to tell the design story of *Guilds of Ravnica*.
 
 This is another in my series where I go through *Magic* sets and talk about what each one added to design technology. In this podcast, I talk about original *Mirrodin* block.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork567_magicevolutionpart5_si8Djf4w.mp3)
+[Download MP3 Format](https://media.ormos.uk/41/9a/419adf0412fbc0de8a4e54de798ed050fa0fbdc381f80f30761d9b239f249e72.mp3)
 
   
 
@@ -250,8 +250,8 @@ This is another in my series where I go through *Magic* sets and talk about what
 
 My wife and I love throwing parties, so in this podcast, I talk about the numerous lessons we've learned over the years and how I've been able to apply those lessons to designing *Magic* sets.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork568_throwingparties_4hj2Eo94.mp3)
+[Download MP3 Format](https://media.ormos.uk/2c/0b/2c0be9abeadbe5f7df356ee6e624b4ff514fa845bc033fbfb3222bf8c1b47ca8.mp3)
 
-*   [**Episode 566**](https://media.wizards.com/2018/podcasts/magic/drivetowork566_vidcon2018_vHs04sUd.mp3) Vidcon 2018
-*   [**Episode 565**](https://media.wizards.com/2018/podcasts/magic/drivetowork565_replieswithrachel4_tY90dj7i.mp3) Replies with Rachel 4
-*   [**Episode 564**](https://media.wizards.com/2018/podcasts/magic/drivetowork564_gplasvegas_6Ytd8lo9.mp3) GP Las Vegas
+*   [**Episode 566**](https://media.ormos.uk/98/97/989750056e3d69c115ce8ac8e75093cb3858d77646fcf72b68a02b5cba598166.mp3) Vidcon 2018
+*   [**Episode 565**](https://media.ormos.uk/3a/7a/3a7a289031a0f732034fe43c980ec1aa494f003cdbf644ccf48962d15783bc85.mp3) Replies with Rachel 4
+*   [**Episode 564**](https://media.ormos.uk/a1/b3/a1b3c9b752f906751a91a58cc8b86283afb957bcf763cc5c474d34887fa39f00.mp3) GP Las Vegas

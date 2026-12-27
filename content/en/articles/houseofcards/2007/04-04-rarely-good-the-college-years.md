@@ -753,7 +753,7 @@ Christian also notes, "One thing to remember when playing this deck is to use yo
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/houseofcards/cm65_AuPair.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/b9/df/b9dfc51dc235dfc4992144f042708b627048ab882698cd6f36906bbbf3579e06.dec">Download deck file</a></p>
 </section>
 
 The only thing I might want to add is Corcordant Crossroads or Lightning Greaves, which would allow you to use your mana elves right away, making the deck a little more explosive.
@@ -816,7 +816,7 @@ Momentary Blink does its usual thing, allowing your critters to dodge spot remov
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/houseofcards/cm65_Blinkbroker.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a1/df/a1dfd9bd40ab83becf76ebfc080b65d82d0926a0d82befbe4a90e7c1d0f037dc.dec">Download deck file</a></p>
 </section>
 
 ### Roilin' Roilin' Roilin'
@@ -865,7 +865,7 @@ Still, I wanted to take ol' Roily out for a spin. There were a bunch of other *P
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/houseofcards/cm65_RoilCall.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/d3/b7/d3b7bd1b63317dac8f7385a466c8e127620349f21cf849dedcff06f12c0428b9.dec">Download deck file</a></p>
 </section>
 
 It has often been said that life-gain is bad because it prevents you from losing instead of helping you to win. Hmm. Now, I wonder what would happen if we combined a win-more card like Roiling Horror with a bunch of win-less cards? Surely, they would have to balance each other out and leave me with a win-*some* deck.
@@ -917,7 +917,7 @@ Faith's Fetters and Chastise provide more life-gain while handling problem perma
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/houseofcards/cm65_RoilCall2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/84/05/84051bf564ee75fd6aca8091687cdc706c7e3546eef630ea7d7b3daac23b3541.dec">Download deck file</a></p>
 </section>
 
 Until next time, win more!

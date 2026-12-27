@@ -116,7 +116,7 @@ Innistrad has been overrun by creatures of the night. Vampires, werewolves, and 
 
 *   [*Dark Ascension* Mechanics](https://web.archive.org/web/20111025000000/https://magic.wizards.com/en/node/655536)
 *   [Double-Faced Card Rules](https://web.archive.org/web/20111025000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/dfcrules)
-*   [*Dark Ascension* FAQ](https://web.archive.org/web/20111025000000/https://magic.wizards.com/en/node/633946) (or download [as RTF](https://web.archive.org/web/20111025000000/http://media.wizards.com/images/magic/tcg/products/dka/EN_MTGDKA_FAQ_20120112.rtf))
+*   [*Dark Ascension* FAQ](https://web.archive.org/web/20111025000000/https://magic.wizards.com/en/node/633946) (or download [as RTF](https://media.ormos.uk/f5/cb/f5cb06767bcce1bbc8a2b40027fbbbe346b0136a387a1372f2cbafe14f7e79c0.rtf))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20111025000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 *   [Launch Parties Information](https://web.archive.org/web/20111025000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

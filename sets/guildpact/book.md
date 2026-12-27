@@ -25,7 +25,7 @@ But as he watches the guilds nip and tear at each other like snakes . . . someth
 
 Now his mind is clear, as are his options. A disaster grows under the city's crowded streets. He knows what he must do.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20060813110807/http://www.wizards.com/books/downloads/products_magicnovel_954717400.zip)
+[Read a sample chapter (ZIP)](https://media.ormos.uk/4d/86/4d86acb5e286da681c72bf307e4cb6014431af839e5a69802eb35299c4a57ce6.zip)
 
 | Book | Guildpact |
 |---|---|

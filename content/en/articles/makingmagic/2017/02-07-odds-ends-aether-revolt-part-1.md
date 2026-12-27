@@ -257,14 +257,14 @@ Until then, may you have fun playing *Aether Revolt* to generate ever more quest
 
 * * *
 
-**"[Drive to Work #406—Answering Questions](http://media.wizards.com/2017/podcasts/magic/drivetowork406_answeringquestions.mp3)"**
+**"[Drive to Work #406—Answering Questions](https://media.ormos.uk/98/67/98672168bcf9adc81cfced831a364f945e21f31dc2e6cd44faac875aff78d1a4.m4a)"**
 
 I spend a lot of time answering questions. In this podcast, I talk about that aspect of my job and explain what I've learned over the years about how to best answer questions.
 
-**"[Drive to Work #407—Let the Best Idea Win](http://media.wizards.com/2017/podcasts/magic/drivetowork407_letthebestideawin.mp3)"**
+**"[Drive to Work #407—Let the Best Idea Win](https://media.ormos.uk/0d/dd/0dddc13986e7e970f5f4b364c4d7a5d4750ebdcce4e1f22d137a810fbd05bbb1.m4a)"**
 
 I spend this podcast talking about an important lesson I've learned doing *Magic* design.
 
-*   [**Episode 405**](http://media.wizards.com/2017/podcasts/magic/drivetowork405_evaluation.mp3) Evaluation (24.0 MB)
-*   [**Episode 404**](http://media.wizards.com/2017/podcasts/magic/drivetowork404_historyofstandard.mp3) History of Standard (22.9 MB)
-*   [**Episode 403**](http://media.wizards.com/2017/podcasts/magic/drivetowork403_colorpiealliances.mp3) Color Pie Alliances (24.3 MB)
+*   [**Episode 405**](https://media.ormos.uk/f3/d6/f3d6794f6990d6e57d4c2dff9c93a35973fffe5398937fe7d32f9ca6f2a1dfc6.m4a) Evaluation (24.0 MB)
+*   [**Episode 404**](https://media.ormos.uk/2f/79/2f796d8741b15ecbc8831a7fa3020fb980b9481d09ebd9c0ec69b403b076efd4.m4a) History of Standard (22.9 MB)
+*   [**Episode 403**](https://media.ormos.uk/16/36/1636c753d406dc3f049fa7f8e0ad89579643095d1495a2008bc2426b490bf3d3.m4a) Color Pie Alliances (24.3 MB)

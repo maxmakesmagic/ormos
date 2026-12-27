@@ -273,7 +273,7 @@ Until then, may your tribe always be plentiful.
 
 In this podcast, I talk all about the design of *Hour of Devastation*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork476_hou.mp3)
+[Download MP3 Format](https://media.ormos.uk/83/ef/83ef14cd3e511a3df888e64496c457673b388cba78d588cab9e97581fa47039a.mp3)
 
  
 
@@ -285,8 +285,8 @@ In this podcast, I talk all about the design of *Hour of Devastation*.
 
 In my "Making *Magic*" column, I occasionally write articles where I blend together *Magic* and non-*Magic* topics selected by the audience. In this podcast, I talk all about the articles I've written in this format.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork477_topicalblend.mp3)
+[Download MP3 Format](https://media.ormos.uk/d2/89/d2894bfd924037854c110baf3a7a6863342b97772724b02063f932aa32e0285d.mp3)
 
-*   [**Episode 475**](http://media.wizards.com/2017/podcasts/magic/drivetowork475_givinginput.mp3) Giving Input (18.8 MB)
-*   [**Episode 474**](http://media.wizards.com/2017/podcasts/magic/drivetowork474_keepingthingsdifferent.mp3) Keeping Things Different (24.6 MB)
-*   [**Episode 473**](http://media.wizards.com/2017/podcasts/magic/drivetowork473_gavinverhey.mp3) Gavin Verhey (4.6 MB)
+*   [**Episode 475**](https://media.ormos.uk/b3/4e/b34e434c541100d5a25083283f2ba48961fcdfffb37673dfb5010716ee63ac4a.mp3) Giving Input (18.8 MB)
+*   [**Episode 474**](https://media.ormos.uk/2b/1e/2b1ed68682692097f3402b160f3779b7cfb5b87a5fe6cbacc5090a0084ef100e.mp3) Keeping Things Different (24.6 MB)
+*   [**Episode 473**](https://media.ormos.uk/13/4c/134c02819904b69c06259916d03ee7c53c8dc3e6ee655c60d7828e8e7931613f.mp3) Gavin Verhey (4.6 MB)

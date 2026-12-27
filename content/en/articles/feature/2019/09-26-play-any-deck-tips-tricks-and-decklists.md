@@ -146,7 +146,7 @@ For those of you unsure where to start, we've put together a few decklists to he
 </div>
 </section>
 
-[Get ???????? Decklist for Arena Import](https://web.archive.org/web/20190926000000/https://media.wizards.com/2019/arena/Arena_PAD_1.txt)
+[Get ???????? Decklist for Arena Import](https://media.ormos.uk/88/3e/883e6c7c7b477defa439e574b65cac08e0349fc5256c6d007de805bdb6d73d58.txt)
 
 <section class="archive-deck" data-deck id="if_they_die_they_die">
 <h2>If They Die, They Die</h2>
@@ -195,7 +195,7 @@ For those of you unsure where to start, we've put together a few decklists to he
 </div>
 </section>
 
-[Get If They Die, They Die Decklist for Arena Import](https://web.archive.org/web/20190926000000/https://media.wizards.com/2019/arena/Arena_PAD_2.txt)
+[Get If They Die, They Die Decklist for Arena Import](https://media.ormos.uk/ae/8c/ae8c085704eb7489e6ef5ae8ad6ff003e8059e4c85227408e625c3a3c16dd459.txt)
 
 <section class="archive-deck" data-deck id="green_around_the_gills">
 <h2>Green Around the Gills</h2>
@@ -251,7 +251,7 @@ For those of you unsure where to start, we've put together a few decklists to he
 </div>
 </section>
 
-[Get Green Around the Gills Decklist for Arena Import](https://web.archive.org/web/20190926000000/https://media.wizards.com/2019/arena/Arena_PAD_3.txt)
+[Get Green Around the Gills Decklist for Arena Import](https://media.ormos.uk/b7/c2/b7c2519efd1a95559af26bc95b21dd8e9fa302d818cb3c222fe8ec499a0e0b8e.txt)
 
 <section class="archive-deck" data-deck id="living_twice">
 <h2>Living Twice</h2>
@@ -301,6 +301,6 @@ For those of you unsure where to start, we've put together a few decklists to he
 </div>
 </section>
 
-[Get Living Twice Decklist for Arena Import](https://web.archive.org/web/20190926000000/https://media.wizards.com/2019/arena/Arena_PAD_4.txt)
+[Get Living Twice Decklist for Arena Import](https://media.ormos.uk/15/95/15952760f44de475caae4785d373cfd4e9d699f2f2b173843794ea3b34014c60.txt)
 
  

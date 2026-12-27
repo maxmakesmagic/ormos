@@ -652,7 +652,7 @@ Until then, may your favorite mechanics return.
 
 This is another Top 10 podcast. In this episode, I talk about the Top 10 coolest things about working in R&D.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork420_coolthingsaboutrandd.mp3)
+[Download MP3 Format](https://media.ormos.uk/95/75/95752df16e75f39b47dbc7848eb731ba51361131db0541d6445db9c289239b62.m4a)
 
  
 
@@ -664,8 +664,8 @@ This is another Top 10 podcast. In this episode, I talk about the Top 10 coolest
 
 In this podcast, I talk all about the importance of elements in your game having strengths and weaknesses.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork421_strengthsandweaknesses.mp3)
+[Download MP3 Format](https://media.ormos.uk/2b/5f/2b5f9981f56e497b0ae90752e0efe2fe7a4746726e5f1168218df0089a4bbf45.m4a)
 
-*   [**Episode 419**](http://media.wizards.com/2017/podcasts/magic/drivetowork419_aroundtheworld.mp3) Around the World (24.9 MB)
-*   [**Episode 418**](http://media.wizards.com/2017/podcasts/magic/drivetowork418_designingrares.mp3) Designing Rares (22.3 MB)
-*   [**Episode 417**](http://media.wizards.com/2017/podcasts/magic/drivetowork417_duelmasterstcg.mp3) *Duel Masters* TCG (22.9 MB)
+*   [**Episode 419**](https://media.ormos.uk/21/ce/21cee4ade71644fad84e455cf842395b3809b9e77fc8ad134b5a32537a4831da.m4a) Around the World (24.9 MB)
+*   [**Episode 418**](https://media.ormos.uk/cb/98/cb98cfc3f14ba46aa4d3f14a464560ded7e643ffdae83d8cc6991797dfd96f43.m4a) Designing Rares (22.3 MB)
+*   [**Episode 417**](https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a) *Duel Masters* TCG (22.9 MB)

@@ -45,12 +45,12 @@ The war with the Spirit World has begun.\
 ### Cardlists
 
 - [Sortable Spoiler](/en/articles/card-checklists/2004/09-20-champions-of-kamigawa)
-- [Spoiler List (txt)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/generic/cardlists/ChampionsOfKamigawa_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/generic/cardlists/championsofkamigawa_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/90/33/90339ca77151fb8a85d89d5e1b502cf31c45a5cfadd61490580468a3b3ebc8e5.txt)
+- [Checklist (txt)](https://media.ormos.uk/92/4a/924a9382b835fb6c577d2085d923213fb0243036fd907f80dd870b0c0b7a768f.txt)
 
 ### FAQs
 
-- [Download FAQ (.rtf)](https://web.archive.org/web/20041104031123/http://www.wizards.com/dci/downloads/CHKFAQ090204a.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/ed/33/ed33f8b51d4bb9c4515416c95bb166a57c481a4049bd6d77fc1b031a12420cc6.rtf)
 
 ![Champions of Kamigawa novel](https://i.ormos.uk/74/16/741605def8623f8094d31519b2d46875d69c9723f1f3a55b6080da28648a094d.jpg)
 
@@ -59,7 +59,7 @@ The war with the Spirit World has begun.\
 
 In a world of mysticism and honor, the daughter of the warlord must work side-by-side with a thief to stop the war that is about to sweep the land.
 
-[Download a sample chapter](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/expert/CHK/CHK_sample_chapter.pdf) (142k - pdf)
+[Download a sample chapter](https://media.ormos.uk/be/99/be997e6bd4111b2f93696d8bdceb30dc302cd0348923c57980c2015b489d6772.pdf) (142k - pdf)
 
 ## Theme Decks
 
@@ -168,85 +168,85 @@ Over the upcoming weeks, we'll have a new *Champions of Kamigawa* wallpaper ever
 
 *Champions of Kamigawa* Screensaver
 
-[PC Version](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/chkSS_PC_setup.zip) (1764KB zip file)\
-[Mac OS9 Version](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/chkSS_OS9.hqx) (2053KB sit file)\
-[Max OSX Version](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/chkSS_OSX.hqx) (1879KB sit file)
+[PC Version](https://media.ormos.uk/ef/22/ef22306fdf386fdbfc2537614870a44a84663dd75edae7499a6d0ba83c9d126f.zip) (1764KB zip file)\
+[Mac OS9 Version](https://media.ormos.uk/2c/10/2c100b610fe910a8fa12fbcfbdfeb9d877b5e598ae1e1ac410b4a61cb534b2fb.hqx) (2053KB sit file)\
+[Max OSX Version](https://media.ormos.uk/b0/af/b0afb266e1510368886c4aba3b5b4711d4cede25f51a2d311e9a238c44e25e1a.hqx) (1879KB sit file)
 
 ### Wallpaper
 
-[![The Unspeakable (1280x960)](https://i.ormos.uk/9c/22/9c225414505782f77233887be4990fa923df05044c985be4e6df6aae6090d6a0.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TheUnspeakable_1280x960.jpg)
+[![The Unspeakable (1280x960)](https://i.ormos.uk/9c/22/9c225414505782f77233887be4990fa923df05044c985be4e6df6aae6090d6a0.jpg)](https://i.ormos.uk/80/e2/80e2c969b0088e54d457fd7f41302ea3cd1e73ca9d19860a73244ad3d60875f6.jpg)
 
 Khang Le's **The Unspeakable**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TheUnspeakable_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TheUnspeakable_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TheUnspeakable_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/80/e2/80e2c969b0088e54d457fd7f41302ea3cd1e73ca9d19860a73244ad3d60875f6.jpg)\
+[1024x768 pixels](https://i.ormos.uk/28/e1/28e1ff6e817129166849fd5f02a58b8519c6b385b63fbe403846d0ca4d7d55aa.jpg)\
+[800x600 pixels](https://i.ormos.uk/27/19/2719079dc8160e48dd9d61f02616d5ad3319ed1300c497f6b878568d37dca4e7.jpg)
 
-[![Jugan, the Rising Star (1280x960)](https://i.ormos.uk/e3/8e/e38e077b3631a7100c519c23c264c5198c239c24e04388ad714f4e7d8c5b21c0.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1280x960.jpg)
+[![Jugan, the Rising Star (1280x960)](https://i.ormos.uk/e3/8e/e38e077b3631a7100c519c23c264c5198c239c24e04388ad714f4e7d8c5b21c0.jpg)](https://i.ormos.uk/d8/c1/d8c1170864f4850ab8cbfb4d250e5944141bd940d74ff752759329ca140510aa.jpg)
 
 Shishizaru's **Jugan, the Rising Star**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_JuganTheRisingStar_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/d8/c1/d8c1170864f4850ab8cbfb4d250e5944141bd940d74ff752759329ca140510aa.jpg)\
+[1024x768 pixels](https://i.ormos.uk/20/f9/20f9d16c7d6c3a65de1f6287b491fe7f089cfea1ac7490582a1693df12a49794.jpg)\
+[800x600 pixels](https://i.ormos.uk/f8/15/f8153449a2f05be52624b332953e15011562323a21f04116ee98c16a3b49df14.jpg)
 
-[![Brothers Yamazaki (1280x960)](https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg)
+[![Brothers Yamazaki (1280x960)](https://i.ormos.uk/f0/2a/f02a6c0c211f98945a307ec41fc9b719d795d9608085fd814786867fd43df151.jpg)](https://i.ormos.uk/96/cf/96cfffbdae7b2e04ab2fbc3357330a3ad42350e85aaff8938467baaf4e0fe518.jpg)
 
 Ron Spears' **Brothers Yamazaki**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_BrothersYamazaki_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/96/cf/96cfffbdae7b2e04ab2fbc3357330a3ad42350e85aaff8938467baaf4e0fe518.jpg)\
+[1024x768 pixels](https://i.ormos.uk/fc/52/fc52c3f34197bc28174458c631509be80c229b2e1dd7004a23502ef66057ea7f.jpg)\
+[800x600 pixels](https://i.ormos.uk/82/7c/827c8cd6d72ae1611c82554898d6707ddadf33d92754ae3775620eb3cd956a5d.jpg)
 
-[![Iname, Life Aspect (1280x960)](https://i.ormos.uk/ee/d0/eed0bc3112da8789d7afc6fcfc0f6089e78b7542629580bf38427b06d5040fe4.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameLifeAspect_1280x960.jpg)
+[![Iname, Life Aspect (1280x960)](https://i.ormos.uk/ee/d0/eed0bc3112da8789d7afc6fcfc0f6089e78b7542629580bf38427b06d5040fe4.jpg)](https://i.ormos.uk/4e/f3/4ef3b408062715283d2ecf2320d59e3e41b4660c4f9c8f98e9025832f46946e9.jpg)
 
 Justin Sweet's **Iname, Life Aspect**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameLifeAspect_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameLifeAspect_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameLifeAspect_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/4e/f3/4ef3b408062715283d2ecf2320d59e3e41b4660c4f9c8f98e9025832f46946e9.jpg)\
+[1024x768 pixels](https://i.ormos.uk/54/0b/540b3c0a2dc1d1e509b78b16033af42ff4947be11d30719b31ef88cae77f0720.jpg)\
+[800x600 pixels](https://i.ormos.uk/58/01/58019248b64b33755fde11a4e9c721950f3f99de64882395ccb97f610f725969.jpg)
 
-[![Iname, Death Aspect (1280x960)](https://i.ormos.uk/0b/1a/0b1aadd67fc18e67d914b959e4076e82110fe0e5f27193f04f1a97b56125adb8.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameDeathAspect_1280x960.jpg)
+[![Iname, Death Aspect (1280x960)](https://i.ormos.uk/0b/1a/0b1aadd67fc18e67d914b959e4076e82110fe0e5f27193f04f1a97b56125adb8.jpg)](https://i.ormos.uk/03/9d/039d34abdd188fc16df9891b339973c8fa3bc313fec8103892c2407f56db5391.jpg)
 
 Justin Sweet's **Iname, Death Aspect**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameDeathAspect_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameDeathAspect_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InameDeathAspect_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/03/9d/039d34abdd188fc16df9891b339973c8fa3bc313fec8103892c2407f56db5391.jpg)\
+[1024x768 pixels](https://i.ormos.uk/6f/82/6f829087a636af9dde498f1e3f084a311b911285f3532fea094590b7c8233beb.jpg)\
+[800x600 pixels](https://i.ormos.uk/fd/38/fd38b2139d8237a83f47b6e71b1cb60602cc00512ce5824df6b92d52831d357f.jpg)
 
-[![Kiki-Jiki, Mirror Breaker (1280x960)](https://i.ormos.uk/12/10/1210131cc3166374624ff2a37598911122c321f0d18549fadb01e9112f7c8055.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1280x960.jpg)
+[![Kiki-Jiki, Mirror Breaker (1280x960)](https://i.ormos.uk/12/10/1210131cc3166374624ff2a37598911122c321f0d18549fadb01e9112f7c8055.jpg)](https://i.ormos.uk/df/bb/dfbb960ce3602bcbbd5e1029c02d05fecb2a0b5a03508f1ad2ae0b96c1ca3cd7.jpg)
 
 Pete Venters's **Kiki-Jiki, Mirror Breaker**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KikiJikiMirrorBreaker_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/df/bb/dfbb960ce3602bcbbd5e1029c02d05fecb2a0b5a03508f1ad2ae0b96c1ca3cd7.jpg)\
+[1024x768 pixels](https://i.ormos.uk/dd/a5/dda52e64627ad81eb3ee85a852c99e48c40b4fb486a2e57b921b65af4faa4bd7.jpg)\
+[800x600 pixels](https://i.ormos.uk/e2/83/e283b32b41eb7eb95edbbcc86c6a644e18a38f7daf34f12e6bb1937a5fb4c7c2.jpg)
 
-[![Horobi, Death's Wail (1280x960)](https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1280x960.jpg)
+[![Horobi, Death's Wail (1280x960)](https://i.ormos.uk/bb/dc/bbdc2bac6ae30d1221fc3dfd12dd72f15d313e6600f5833aed3995a8eec43300.jpg)](https://i.ormos.uk/b6/ea/b6ea5102127a15de540c1bdfdb2ffccce571ee0895f9edf01a790bb2b03edcd5.jpg)
 
 John Bolton's **Horobi, Death's Wail**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HorobiDeathsWail_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/b6/ea/b6ea5102127a15de540c1bdfdb2ffccce571ee0895f9edf01a790bb2b03edcd5.jpg)\
+[1024x768 pixels](https://i.ormos.uk/0c/77/0c77d9666a65f72610066a3ed45c3df7f4d9abb84a61da891adc5f0e8f90db9a.jpg)\
+[800x600 pixels](https://i.ormos.uk/51/43/51436df4a174273bff03b1914e3cc3a199881f84870b5a257375efd09e5a9999.jpg)
 
-[![Eight-and-a-Half Tails (1280x960)](https://i.ormos.uk/97/e0/97e066c27e9e394cf5d669ef92bab6eaf5ea06e093641e5415ddbcf85c644b19.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_EightAndAHalfTails_1280x960.jpg)
+[![Eight-and-a-Half Tails (1280x960)](https://i.ormos.uk/97/e0/97e066c27e9e394cf5d669ef92bab6eaf5ea06e093641e5415ddbcf85c644b19.jpg)](https://i.ormos.uk/31/64/316447a030f4304ac5bb63a0ee065b0a4f34ac29b8c760dd72c43a91bb2f0886.jpg)
 
 Daren Bader's **Eight-and-a-Half Tails**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_EightAndAHalfTails_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_EightAndAHalfTails_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_EightAndAHalfTails_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/31/64/316447a030f4304ac5bb63a0ee065b0a4f34ac29b8c760dd72c43a91bb2f0886.jpg)\
+[1024x768 pixels](https://i.ormos.uk/13/89/13892912980d9fcabe2bc6f67a909943db44ece33eed5679cfd305f187cdffcd.jpg)\
+[800x600 pixels](https://i.ormos.uk/da/fc/dafc21fa18f6eb3ecd850ef632430d8a97954eecb7167dad83c7292dd0301535.jpg)
 
-[![Azami, Lady of Scrolls (1280x960)](https://i.ormos.uk/5d/ff/5dff99723a048323b73fabb5651cbfc684055bcd22251f6bb1bddf781d65f3fd.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AzamiLadyOfScrolls_1280x960.jpg)
+[![Azami, Lady of Scrolls (1280x960)](https://i.ormos.uk/5d/ff/5dff99723a048323b73fabb5651cbfc684055bcd22251f6bb1bddf781d65f3fd.jpg)](https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg)
 
 Ittoku's **Azami, Lady of Scrolls**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AzamiLadyOfScrolls_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AzamiLadyOfScrolls_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AzamiLadyOfScrolls_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/21/c0/21c0929f0a7a6c49e86e5c9391443e2829b34cb75cb70a8971eae018d7c1b31c.jpg)\
+[1024x768 pixels](https://i.ormos.uk/d5/96/d596dd0475d55476d531bc8cbbbdee986328d9d463770e9048ce6637598072e8.jpg)\
+[800x600 pixels](https://i.ormos.uk/6d/53/6d53715026f487c63c452cb8b3393813a988ed79c49401cdc3bb00117f830e2d.jpg)
 
-[![Takeno, Samurai General (1280x960)](https://i.ormos.uk/f8/45/f84538600abc0bc0034d8c3ce9bee9130343a16503d029d8f14ac1bc6ff22497.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TakenoMasterSamurai_1280x960.jpg)
+[![Takeno, Samurai General (1280x960)](https://i.ormos.uk/f8/45/f84538600abc0bc0034d8c3ce9bee9130343a16503d029d8f14ac1bc6ff22497.jpg)](https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg)
 
 Matt Cavotta's **Takeno, Samurai General**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TakenoMasterSamurai_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TakenoMasterSamurai_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TakenoMasterSamurai_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/fe/5c/fe5c70a769139cca0c8a3400f7a314efa438ea9ad9e61bde3d42976dae1c5b5b.jpg)\
+[1024x768 pixels](https://i.ormos.uk/13/ab/13ab14d471aafd48c89b426b4908fd236787bec55c4d0d1406bbde378855a65d.jpg)\
+[800x600 pixels](https://i.ormos.uk/cb/4d/cb4d9916c2158d79a6014b90ca0be889fccb4b7254e534742dd6a502c9e99777.jpg)
 
-[![Kumano, Master Yamabushi (1280x960)](https://i.ormos.uk/5a/9d/5a9d5bcaf31dc49f091d48f7f59a6877ba7a5e341250b611a94c4d2be78c2ce9.jpg)](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KumanoMasterYamabushi_1280x960.jpg)
+[![Kumano, Master Yamabushi (1280x960)](https://i.ormos.uk/5a/9d/5a9d5bcaf31dc49f091d48f7f59a6877ba7a5e341250b611a94c4d2be78c2ce9.jpg)](https://i.ormos.uk/cc/f8/ccf89479547be47b6f1100a002bb7bbf1553c8e0fa4a77c59a9801987467505f.jpg)
 
 Adam Rex's **Kumano, Master Yamabushi**.\
-[1280x960 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KumanoMasterYamabushi_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KumanoMasterYamabushi_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20041104031123/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KumanoMasterYamabushi_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/cc/f8/ccf89479547be47b6f1100a002bb7bbf1553c8e0fa4a77c59a9801987467505f.jpg)\
+[1024x768 pixels](https://i.ormos.uk/a7/e3/a7e35046a4f2bb4ea7ce2b15726bfe97d0c58a4a230c72d290c02a6e9f4d98f8.jpg)\
+[800x600 pixels](https://i.ormos.uk/ed/f1/edf1849013a983d59c6209a30c400723594112ca5896b465733ff846b23a4164.jpg)

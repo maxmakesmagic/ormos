@@ -1669,7 +1669,7 @@ Kai won "Another" at 6/13.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_another.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/42/3e/423ea0eab37eaddaf687d9dd3a793de58cb780e9daf5bbecc9a40487ed1516ae.dec">Download deck file</a></p>
 </section>
 
   
@@ -1725,7 +1725,7 @@ Kuroda wins "Light" at 5/15.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_light.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/53/99/5399d2e59f69fb47863909de0ae2d21ae904b51da39e2013d1e2ccc81f96bd19.dec">Download deck file</a></p>
 </section>
 
   
@@ -1775,7 +1775,7 @@ Terry wins "Master" at 5/22.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_master.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/68/6f/686f99fdd2d82353dcde6cd981582dff949d8021c1a2766dff316aa0bee8f491.dec">Download deck file</a></p>
 </section>
 
   
@@ -1826,7 +1826,7 @@ Antoine wins "Top" at 5/16.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_top.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/1a/31/1a31b3eccf8d64bf1c9ec319c4a42273c25c7be3a700075c71163c382c7062c5.dec">Download deck file</a></p>
 </section>
 
   
@@ -1878,7 +1878,7 @@ Pierre wins "Voice" at 6/12.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_voice.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/57/ae/57ae6ce815821afa400d14ce9bd7e866bf9ef47713b482d87b24a2a857a75d38.dec">Download deck file</a></p>
 </section>
 
   
@@ -1927,7 +1927,7 @@ Julien wins "Additional" at 6/19.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_additional.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/fd/93/fd939bdf5f3ef4b9f018338057367ea8fdfd990e4b25be2d7e922d3b959417b1.dec">Download deck file</a></p>
 </section>
 
   
@@ -1980,7 +1980,7 @@ Olivier wins "Blood" at 6/20.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_blood.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/15/4b/154b6ea4c946fbc612bf4ee57fcfe511f08bddd4689f859c7d76599d65f13195.dec">Download deck file</a></p>
 </section>
 
   
@@ -2037,7 +2037,7 @@ Jeroen wins "Blue" at 7/15.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_blue.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a1/25/a12582701b6a45aea006aeddcb167fb154e517f458f38fe4a256a6df70306d49.dec">Download deck file</a></p>
 </section>
 
   
@@ -2087,7 +2087,7 @@ Sam wins "Burn" at 7/15.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_burn.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/00/27/0027ca3c4d50a882cd3dbd22d26a8afccb018bb67c1db0cf3ba5159af8dc88f5.dec">Download deck file</a></p>
 </section>
 
   
@@ -2136,7 +2136,7 @@ Nassif wins "Pit" at 7/19.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_pit.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/cd/87/cd878df1bf6babbbc3f08f22d53f2e5be445f869a72adf9f68224acfa5514180.dec">Download deck file</a></p>
 </section>
 
   
@@ -2187,7 +2187,7 @@ Eugene wins "Two" at 8/24.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_two.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/f6/9e/f69ea58cd23a5731c311e197ca80923a49a01698846782f9dcf4806c00d6e5c9.dec">Download deck file</a></p>
 </section>
 
   
@@ -2234,7 +2234,7 @@ Osyp wins "Word" at 8/25.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_word.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/04/2c/042cde6a69abb05f47433864f09df00af9d9a5c42a9ead0f128cf49047e1df73.dec">Download deck file</a></p>
 </section>
 
 ### Ability
@@ -2283,7 +2283,7 @@ Fujita wins "Ability" at 6/17.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_ability.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/dc/f9/dcf992f2c2156f2ee0d9b803011389c14e1b68586af1a45a11e343c5aeb6dd5a.dec">Download deck file</a></p>
 </section>
 
   
@@ -2334,7 +2334,7 @@ It was down to three bidders and they fired off staccato bids in incremental lif
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_lose.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/dd/ec/ddec60d88063770cdc9703e389304944c9898c5d1d5ea9e08c7e9893cf1f0988.dec">Download deck file</a></p>
 </section>
 
   
@@ -2388,7 +2388,7 @@ Carlos let Bob take the deck for 8/25 and took "No" for himself at full price.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_pool.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/d9/33/d933c84bb56fe1b6e5730a51d17a07edf5660514dca96f36f7b21bdb0206911b.dec">Download deck file</a></p>
 </section>
 
 
@@ -2433,7 +2433,7 @@ Carlos let Bob take the deck for 8/25 and took "No" for himself at full price.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/mi05_aotp_no.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/24/37/2437f8a707bb5ee8f9b18ef01d53cd8bcf309ca1ef809344c2a42a17c9c3f0e3.dec">Download deck file</a></p>
 </section>
 
   

@@ -45,7 +45,7 @@ Spoiler List · Checklist · Other Languages
 
 n/a
 
-[.txt 5K](https://web.archive.org/web/20090603131343/https://www.wizards.com/magic/generic/cardlists/wcd1999_list.txt)
+[.txt 5K](https://media.ormos.uk/d0/38/d038a06d0b5b922619af5657a41f0171dae0e5d7a4c42c05524cfd827b810198.txt)
 
 n/a
 

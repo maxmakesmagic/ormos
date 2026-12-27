@@ -800,7 +800,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1c/23/1c23134c2197fcac0254bc57c300dcee434f95c6fb20000a659080efc3649923.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 2nd Place: R/U/G Tempo</h2>
@@ -858,7 +858,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c6/f6/c6f63309ccf883db6aa47a6ada05cc77976e15907ec3539c5262a7ac4634cbab.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 3rd Place: Star Spangled Slaughter</h2>
@@ -920,7 +920,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/05/4d/054d5d6649f6112e4a97973d5bf9f64a2765d09844a4f0e6289cd649645ab9f7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 4th Place: R/U/G Tempo</h2>
@@ -977,7 +977,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/72/1c/721cd73b2828ae4909e9fc70fc6a25c14e9e2a8d0fc6ef70edfc28524dd94116.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 5th Place: U/G Threshold</h2>
@@ -1032,7 +1032,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/dd/0d/dd0dbeb87611f433d7871d8c42852aabf50b0dc247f45a47446a18615819479c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 6th Place: B/R/G Zombie Infestation</h2>
@@ -1151,7 +1151,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/99/38/9938dd31eb54eae6317d47ff8a80bef4ea71d2bdabf09ba4697c7cf7ee4cb45c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Ohio Valley Regionals 8th Place: Psychatog</h2>
@@ -1208,4 +1208,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051202111955/http://www.wizards.com/magic/decks/2002regionals-ohiovalley8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/37/91/37918680b4058aac8213fe73c167175a604ec9345f961e51925bb353d564dfa9.dec)

@@ -26,7 +26,7 @@ thumb: https://i.ormos.uk/98/ec/98ec06976d0f12bb731cc6c5f2a4ff68aeb000d278f20b14
 art: https://i.ormos.uk/3c/49/3c495c0c043b229c4bd12f1c3b000ff2290307e24747dbae441d22394e0e0604.webp
 art_source: https://media.wizards.com/2019/images/magic/m20/products/Buyabox/en_m9XNGkMunb.jpg
 ---
-[Watch the video](https://media.wizards.com/2019/images/magic/m20/M20_Key_Sav4t0n.mp4)
+[Watch the video](https://media.ormos.uk/68/ea/68eae11bc74d289395adfcc525c391d495990b793020918d7efa8262c3a3751f.mp4)
 
 ![Core Set 2020](https://i.ormos.uk/0f/60/0f60988bc431380b8ca3fb5706997760270bc7b0f6137df07c5562bb9d6898f0.png)
 
@@ -54,7 +54,7 @@ Whether you’re a spell-slinging veteran or totally new to the game, there’s 
 
 **Don't Miss Out**
 
-[Watch the video](https://web.archive.org/web/20191019004334/https://magic.wizards.com/sites/mtg/files/images/featured/EN_M20_KeyArt_Products_Available-Now_0.mp4)
+[Watch the video](https://media.ormos.uk/6c/44/6c443cfeb9cea90dc2b0bf56cee7b58656a6fb4b54009ea80d27cc789696e0a2.mp4)
 
 **July 2 | Play Core Set 2020 Early on MTG Arena**
 

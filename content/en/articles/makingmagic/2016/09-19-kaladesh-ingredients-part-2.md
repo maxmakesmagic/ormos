@@ -171,16 +171,16 @@ Until then, may you invent wondrous things.
 
 * * *
 
-**"[Drive to Work #366—Ravnica Showdown](http://media.wizards.com/2016/podcasts/magic/drivetowork366_ravnicashowdown.mp3)"**
+**"[Drive to Work #366—Ravnica Showdown](https://media.ormos.uk/f1/a7/f1a7a623d30c4748f211113e5aa660291047723adf5cf4d4c68aa22385543ec0.m4a)"**
 
 This podcast starts a new series called "Showdown," where I pit two designs against one another. For this podcast, I am pitting the guild mechanics of original *Ravnica* block versus the guild mechanics of *Return to Ravnica* block. Who will win?
 
-**"[Drive to Work #367—Flux](http://media.wizards.com/2016/podcasts/magic/drivetowork367_flux.mp3)"**
+**"[Drive to Work #367—Flux](https://media.ormos.uk/fa/aa/faaa5a069dceb4f61e61d49b692260ccd3efb21c23e2231a87170ed48d79d061.m4a)"**
 
 *Magic* is an ever-changing, ever-evolving game. In this podcast, I talk about the impact of flux on design.
 
-*   [**Episode 365** ](http://media.wizards.com/2016/podcasts/magic/drivetowork365_urzaslegacypart2.mp3)Urza's Legacy, Part 2 (25.5 MB)
-*   [**Episode 364**](http://media.wizards.com/2016/podcasts/magic/drivetowork364_urzaslegacypart1.mp3) Urza's Legacy, Part 1 (26.5 MB)
-*   [**Episode 363**](http://media.wizards.com/2016/podcasts/magic/drivetowork363_packaging.mp3) Packaging (31.9 MB)
+*   [**Episode 365** ](https://media.ormos.uk/21/c2/21c22157beb54314e808e7e0c97b86260c96a8fe69a7b78204f672de0c5575f3.m4a)Urza's Legacy, Part 2 (25.5 MB)
+*   [**Episode 364**](https://media.ormos.uk/f2/94/f29456758bafb595426ff9a08064a1b7926c42ccf27019d44bcb9e5c99cf6d48.m4a) Urza's Legacy, Part 1 (26.5 MB)
+*   [**Episode 363**](https://media.ormos.uk/5a/ff/5affcd8bd9a1270ec26868a5166434e867bac3843c77e844fe9e40b50120c815.m4a) Packaging (31.9 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

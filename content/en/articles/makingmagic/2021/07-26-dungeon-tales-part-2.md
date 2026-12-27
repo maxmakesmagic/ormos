@@ -327,7 +327,7 @@ Until next week, may you all have as much fun playing the cards as we had design
 
 I sit down with former R&D member Randy Buehler to talk about the making of *Odyssey*.
 
-[Listen and read the transcript](/podcasts/3c9629f711db59ab25b3bf7a83e283b108ec84d27f97820902e5059fbc541344) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork853_odywithrandybuehler_DJj237fh.mp3)
+[Listen and read the transcript](/podcasts/3c9629f711db59ab25b3bf7a83e283b108ec84d27f97820902e5059fbc541344) · [Download MP3 Format](https://media.ormos.uk/3c/96/3c9629f711db59ab25b3bf7a83e283b108ec84d27f97820902e5059fbc541344.mp3?download=1)
 
   
 
@@ -339,8 +339,8 @@ I sit down with former R&D member Randy Buehler to talk about the making of *Ody
 
 In this podcast, I continue to talk about the history of creature tokens in *Magic*.
 
-[Listen and read the transcript](/podcasts/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork854_creaturetokenspart2_DKj23hfh.mp3)
+[Listen and read the transcript](/podcasts/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f) · [Download MP3 Format](https://media.ormos.uk/e5/ea/e5ea362f4649c1d35fc8cb421a13ea329f368c378294bf04a19dff0c3accb26f.mp3?download=1)
 
-*   [**Episode 852**](/podcasts/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd) Creature Tokens, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork852_tokenspart1_2377sdhd.mp3)
-*   [**Episode 851**](/podcasts/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033) *Dominaria* with Kelly Digges · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork851_domwithkelly_nw7dhhwy.mp3)
-*   [**Episode 850**](/podcasts/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7) Faeries · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork850_faeries_suwed76D.mp3)
+*   [**Episode 852**](/podcasts/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd) Creature Tokens, Part 1 · [MP3](https://media.ormos.uk/2a/8e/2a8e179d0d29a2da1c42177b2a818f5b2731fd5e6d2a6701b3d9912bfbe9e3dd.mp3?download=1)
+*   [**Episode 851**](/podcasts/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033) *Dominaria* with Kelly Digges · [MP3](https://media.ormos.uk/c1/04/c10499007dd979f34e88ced05f6deab8c5ae49e61b96b21b4f882e219c914033.mp3?download=1)
+*   [**Episode 850**](/podcasts/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7) Faeries · [MP3](https://media.ormos.uk/6c/fa/6cfaf0d3fb5eb0a99129990334bbac06b31050bdf57ec15836e4187bbf0492c7.mp3?download=1)

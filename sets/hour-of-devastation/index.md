@@ -21,7 +21,7 @@ thumb: https://i.ormos.uk/44/69/446952c61efea9bb32d78ea4f295d79edd758fc16e99d7bc
 art: https://i.ormos.uk/69/b2/69b205b3223463d3dd8e1493c242b147bc62d6f11f828b9193113759b10aabbe.jpg
 art_source: http://magic.wizards.com/sites/mtg/files/HOU_Header_preloader_0.jpg
 ---
-[Watch the video](https://web.archive.org/web/20170716204531/http://magic.wizards.com/sites/mtg/files/HOU_Header_2_0.mp4)
+[Watch the video](https://media.ormos.uk/0b/82/0b82a7599a35795a3d55bc1e991f592feca59f56244c0f063fbdec0ec4685391.mp4)
 
 ## Available July 14
 

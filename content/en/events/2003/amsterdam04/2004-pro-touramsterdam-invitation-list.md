@@ -47,7 +47,7 @@ render_recovery: []
 ---
 ### 
 
-This list is periodically updated (usually weekly - except when intervening events interfere) with the DCI's most accurate information. This list is subject to change to stay in accordance with the [2003-2004 Magic Premier Event Invitation Policy](https://web.archive.org/web/20040725102414/http://www.wizards.com/dci/downloads/03-04_Universal_Tournament_Rules92603.doc).
+This list is periodically updated (usually weekly - except when intervening events interfere) with the DCI's most accurate information. This list is subject to change to stay in accordance with the [2003-2004 Magic Premier Event Invitation Policy](https://media.ormos.uk/bd/0d/bd0d2eb3529c97f9a0bc89e4830eeec3997521d706dc7d2186072fd87076772e.doc).
 
 If your name does not appear here, but you believe you have earned an invitation, please check the status of the tournament report at [webapp.wizards.com/dcitournament](https://web.archive.org/web/20040725102414/http://webapp.wizards.com/dcitournament).
 

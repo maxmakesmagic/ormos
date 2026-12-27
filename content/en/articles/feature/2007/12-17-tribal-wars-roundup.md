@@ -2519,7 +2519,7 @@ Here's one tribal-themed entry where all eight *Lorwyn* tribes somehow have fall
 
 ![Delicious!](https://i.ormos.uk/96/e3/96e3e3927e3a7a4f948eb794bf2728f50950c8e7d69cbf07d69783c22a5054a6.jpg "Delicious!")
 
-Complete rules can be found [here](https://web.archive.org/web/20071217000000/http://www.wizards.com/magic/images/mtgcom/arcana1000/1469_HolidayCookieContestRules.doc).
+Complete rules can be found [here](https://media.ormos.uk/0a/87/0a8726d67cd6f6255f0d55c8733c79c19928282538548cd4071b8b24e2d8a434.doc).
 
 ### Tournament Decklists
 

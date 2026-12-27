@@ -254,7 +254,7 @@ Until then, may *Magic* provide the variance level you enjoy most.
 
 In this podcast, I talk about the many different ways we've evolved the planeswalker card type since its introduction.
 
-[Listen and read the transcript](/podcasts/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork697_planeswalkerevolutions_dU29Iue3.mp3)
+[Listen and read the transcript](/podcasts/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca) · [Download MP3 Format](https://media.ormos.uk/12/ee/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca.mp3?download=1)
 
   
 
@@ -264,8 +264,8 @@ In this podcast, I talk about the many different ways we've evolved the planeswa
 
 Part of *Magic* design is reusing things you've used before. This podcast talks all about when and how we reuse things in design.
 
-[Listen and read the transcript](/podcasts/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork698_reusingthings_ghD93Ydu.mp3)
+[Listen and read the transcript](/podcasts/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712) · [Download MP3 Format](https://media.ormos.uk/15/25/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712.mp3?download=1)
 
-*   [**Episode 696**](/podcasts/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335) When to Change · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork696_whentochange_jsy63U8W.mp3)
-*   [**Episode 695**](/podcasts/dcb1d18e170d59540e59ce03585c08f2e5a79ca0f8ea339d4b8b1932d98b6f92) Core of Planes · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork695_coreofplanes_kmY2IldO.mp3)
-*   [**Episode 694**](/podcasts/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984) Trivia – Top 50 Words · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork694_triviatop50words_jDhe92y7.mp3)
+*   [**Episode 696**](/podcasts/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335) When to Change · [MP3](https://media.ormos.uk/c7/0f/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335.mp3?download=1)
+*   [**Episode 695**](/podcasts/dcb1d18e170d59540e59ce03585c08f2e5a79ca0f8ea339d4b8b1932d98b6f92) Core of Planes · [MP3](https://media.ormos.uk/dc/b1/dcb1d18e170d59540e59ce03585c08f2e5a79ca0f8ea339d4b8b1932d98b6f92.mp3?download=1)
+*   [**Episode 694**](/podcasts/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984) Trivia – Top 50 Words · [MP3](https://media.ormos.uk/e4/fa/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984.mp3?download=1)

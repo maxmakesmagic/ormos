@@ -44,4 +44,4 @@ archive_source:
   sha256: ce691a51071c18d713d4439848e00578576994cff72d074bd3074099948945a7
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/GPNOR01/LongOpening.mpg)\] Michael Long was very happy about the sealed deck he opened proclaiming "I love black/blue!"
+*   \[[view](https://media.ormos.uk/03/18/0318908c64c327bf65b6be6df0adde0bf767355e9f181437732bf40367f922e5.mp4)\] Michael Long was very happy about the sealed deck he opened proclaiming "I love black/blue!"

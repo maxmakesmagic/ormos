@@ -93,7 +93,7 @@ So watch your step, white wizard. Don't get too cocky, blue mage. You can strate
 
 ### Side Note: Rules and Terminology
 
-If you're confused by "cast" and "battlefield" in the card's text, you might want to check out the [***Magic** 2010* Rules Changes](https://web.archive.org/web/20090707000000/https://magic.wizards.com/en/node/683706) article, which details several changes to rules and terminology that will be in force starting this Saturday. Monday's [Prerelease Primer](/en/articles/feature/2009/07-06-magic-2010-prerelease-primer) has a nice summary of the changes. There's also [a 23K PDF](https://web.archive.org/web/20090707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/M10Summary.pdf) with a bare-bones list of the changes, suitable for printing on one two-sided page.
+If you're confused by "cast" and "battlefield" in the card's text, you might want to check out the [***Magic** 2010* Rules Changes](https://web.archive.org/web/20090707000000/https://magic.wizards.com/en/node/683706) article, which details several changes to rules and terminology that will be in force starting this Saturday. Monday's [Prerelease Primer](/en/articles/feature/2009/07-06-magic-2010-prerelease-primer) has a nice summary of the changes. There's also [a 23K PDF](https://media.ormos.uk/92/89/928923f53067f71b75c0dc1ae52ab5cf4b8cd28ff84dc2fe7fd67459cb2457f9.pdf) with a bare-bones list of the changes, suitable for printing on one two-sided page.
 
 ### Three's a Crowd
 

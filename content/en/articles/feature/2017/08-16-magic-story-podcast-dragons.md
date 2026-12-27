@@ -78,4 +78,4 @@ Also, since people requested it, our good friend and community member Cary Thoma
 
 Blake and Alison sit down to chat about the most iconic tribe in *Commander (2017 Edition)*—Dragons!
 
-[Listen and read the transcript](/podcasts/b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170816_dragons.mp3)
+[Listen and read the transcript](/podcasts/b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1) · [Download MP3 Format](https://media.ormos.uk/b2/d5/b2d54eefef16386c7b22f6de2ce7aed7ff507e20fd2705d0818086abd1a8f7c1.mp3?download=2)

@@ -218,7 +218,7 @@ Last year, I did a podcast on [New World Order](/en/articles/makingmagic/2011/12
 
 My second podcast today answers the most common question I get: "How can I get a job in R&D?"
 
-*   [**Episode 145**](http://media.wizards.com/podcasts/magic/drivetowork145gettingajobinrandd.mp3) : *Getting a Job in R&D* (15.7 MB)
+*   [**Episode 145**](https://media.ormos.uk/19/87/19871da42142278c243d5e20ff725bbe265f556f355e7772f29b303ea58e68a8.mp3) : *Getting a Job in R&D* (15.7 MB)
 *   [**Episode 144**](https://media.ormos.uk/73/2d/732d435a54ce2390d112d86ae525c889903e39892f9ab5e5dbf7249b56607691.mp3) : *Redflagging* (15.4 MB)
 *   [**Episode 143**](https://media.ormos.uk/df/4b/df4ba659cfb515a6cb049f51825400f6f87d6103236359456002e7b13672cb4f.mp3) : *Invitational, Part 5* (16.9 MB)
 *   [**Episode 142**](https://media.ormos.uk/07/cf/07cf54bc62b05b2d44c743bf3a3f7695342d32567355c77b2f95cb884a26ff40.mp3) : *Inspiraction* (12.3 MB)

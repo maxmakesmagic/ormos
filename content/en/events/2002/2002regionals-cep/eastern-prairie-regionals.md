@@ -818,7 +818,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/48/47/484774bb7bd4fd9c8a76d6e4b3aa7b76b74f90019a744d923d7c1806bcfc5232.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 2nd Place: B/W Braids</h2>
@@ -875,7 +875,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/6a/36/6a3609493915dce5f9f8cfcd80233df9a216fc5d1f5eddf56f104b100658b625.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 3rd Place: G/W Beats</h2>
@@ -936,7 +936,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f9/26/f92679c0f8d175fd7db000d1ce359526174a9ad5e150c32c2ec9a2c79f57cbe4.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 4th Place: R/G Beats</h2>
@@ -991,7 +991,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/48/47/484774bb7bd4fd9c8a76d6e4b3aa7b76b74f90019a744d923d7c1806bcfc5232.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 5th Place: R/G Beats</h2>
@@ -1048,7 +1048,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/cf/6a/cf6a3062e474c3fbbe83fa854dca9fa6f9615e3adf9bcd9d03175d6230627394.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 6th Place: B/R Burning Bridge</h2>
@@ -1164,7 +1164,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0e/d9/0ed93095bddeb10ae1845595cd53de5718a61ca35ffa103f536aada4cf0fe20d.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Eastern Prairie Regionals 8th Place: Mono Green Beats</h2>
@@ -1215,4 +1215,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175536/http://www.wizards.com/magic/decks/2002regionals-canadaeasternprairie8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/06/5a/065aa535b23668a8d66598ef81a9212b6e271506d9b48accb9e6ff15e4b5dff0.dec)

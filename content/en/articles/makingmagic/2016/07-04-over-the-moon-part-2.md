@@ -209,10 +209,10 @@ This is the fourth and final podcast of my four-part series on the design of *Ur
 
 This is the third part of my 20-part series "Twenty Lessons, Twenty Podcasts" where I cover the 20 lessons from my speech "Twenty Years, Twenty Lessons," which covered what I've learned working on the same game for 20 years. (You can read my three-part article [here](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [here](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [here](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3).)
 
-*   [**Episode 345**](http://media.wizards.com/2016/podcasts/magic/drivetowork345_20lessons_resonance.mp3) Twenty Lessons: Resonance (15.4 MB)
-*   [**Episode 344**](http://media.wizards.com/2016/podcasts/magic/drivetowork344_urzassagapart4.mp3) *Urza's Saga*, Part 4 (24.9 MB)
-*   **[Episode 343](http://media.wizards.com/2016/podcasts/magic/drivetowork343_urzassagapart3.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
-*   **[Episode 342](http://media.wizards.com/2016/podcasts/magic/drivetowork342_urzassagapart2.mp3)** *Urza's Saga*, Part 2 (15.7 MB)
-*   [**Episode 341**](http://media.wizards.com/2016/podcasts/magic/drivetowork341_urzassagapart1.mp3) *Urza's Saga*, Part 1 (17.7 MB)
+*   [**Episode 345**](https://media.ormos.uk/98/97/9897a44f9498569dc3a2b352cf4459bad9a3cf777ba72492a672a41a684d11dd.mp3) Twenty Lessons: Resonance (15.4 MB)
+*   [**Episode 344**](https://media.ormos.uk/58/6d/586d1edea2218057c715239ce62126929d2af93c707b537c3bcd0c53c4e384e8.mp3) *Urza's Saga*, Part 4 (24.9 MB)
+*   **[Episode 343](https://media.ormos.uk/26/90/2690e310a85c6d49881f16d0a8ca70926ecb0d1aebe24e95d53b9bd8772a5d33.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
+*   **[Episode 342](https://media.ormos.uk/3f/86/3f8695b43acfe7bcff4b251a97ec2314d68a311db2a81c00bbc9738d5325a5b5.mp3)** *Urza's Saga*, Part 2 (15.7 MB)
+*   [**Episode 341**](https://media.ormos.uk/c6/ce/c6ce9e1010fac1de4c5b80e893392bfac86166e0cdacbcfed8aff3a7c9a6a562.mp3) *Urza's Saga*, Part 1 (17.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

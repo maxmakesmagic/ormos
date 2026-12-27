@@ -86,7 +86,7 @@ This black-bordered, 350-card set features randomly inserted foil premium cards 
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160719044808/https://archive.wizards.com/dci/downloads/FAQ_Onslaught_17sep2002.doc))
+[FAQ](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/4a/06/4a06387935dc411c0ed19bb1802d97b6664e1ca62c1a35e6bad306b9f4622309.doc))
 
 **Game Design:** Mike Elliott (lead) and Michael Donais
 

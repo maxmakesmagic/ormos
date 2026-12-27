@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Missed any of these stories from *Oath of the Gatewatch*? We've collected them for you in mobi and ePUB formats, compatible with most e-reader devices and web applications.
 
-[![](http://media.wizards.com/2016/images/daily/FEAT20160302_ePUB.png)](https://web.archive.org/web/20160302000000/http://media.wizards.com/2016/downloads/ebooks/Oath-of-the-Gatewatch-iBooks.epub)
+[![](http://media.wizards.com/2016/images/daily/FEAT20160302_ePUB.png)](https://media.ormos.uk/73/92/739272e4808e727578c577e63dd7d34f56a107b99fb8f0e2f16c03df59c05f2c.epub)
 
 [![](http://media.wizards.com/2016/images/daily/FEAT20160302_mobi.png)](https://web.archive.org/web/20160302000000/http://media.wizards.com/2016/downloads/ebooks/Oath-of-the-Gatewatch-Kindle.mobi)
 

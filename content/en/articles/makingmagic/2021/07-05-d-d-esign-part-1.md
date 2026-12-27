@@ -236,7 +236,7 @@ Until then, may you embrace a property you already love or learn more about a ne
 
 I sit down with R&D member Ben Hayes to talk about the making of *Unstable*.
 
-[Listen and read the transcript](/podcasts/6b176182cfd3553194aa6b42a13afd204fb6ceb5f2324a2c3bfe3cbe1b368606) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork847_ustwithben_n23sdyse.mp3)
+[Listen and read the transcript](/podcasts/6b176182cfd3553194aa6b42a13afd204fb6ceb5f2324a2c3bfe3cbe1b368606) · [Download MP3 Format](https://media.ormos.uk/6b/17/6b176182cfd3553194aa6b42a13afd204fb6ceb5f2324a2c3bfe3cbe1b368606.mp3?download=1)
 
   
 
@@ -248,8 +248,8 @@ I sit down with R&D member Ben Hayes to talk about the making of *Unstable*.
 
 This podcast talks about one of my favorite formats, including its origin, which digs into the early days of the Los Angeles *Magic* scene.
 
-[Listen and read the transcript](/podcasts/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork848_minimaster_J3hsdyfw.mp3)
+[Listen and read the transcript](/podcasts/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6) · [Download MP3 Format](https://media.ormos.uk/4f/1b/4f1b6439bd339b471935ab30786f63ac351b3615840c3b7941071ee80af26ad6.mp3?download=1)
 
-*   [**Episode 846**](/podcasts/aaee3a4186c9f9b4b8b58973a963387f001809cafb524d51ca356332127b4715) Planeswalkers, Part 3 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork846_planeswalkerspart3_wnfy8sdy.mp3)
-*   [**Episode 845**](/podcasts/bc510bd672987235c1bb6de1bf3c43715b1feb635f4e1c55527f8d972e8e603e) *Modern Horizons* with Mark Globus · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork845_mh1withmarkglobus_7Hey23ee.mp3)
-*   [**Episode 844**](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) *Tempest* Story, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3)
+*   [**Episode 846**](/podcasts/aaee3a4186c9f9b4b8b58973a963387f001809cafb524d51ca356332127b4715) Planeswalkers, Part 3 · [MP3](https://media.ormos.uk/aa/ee/aaee3a4186c9f9b4b8b58973a963387f001809cafb524d51ca356332127b4715.mp3?download=1)
+*   [**Episode 845**](/podcasts/bc510bd672987235c1bb6de1bf3c43715b1feb635f4e1c55527f8d972e8e603e) *Modern Horizons* with Mark Globus · [MP3](https://media.ormos.uk/bc/51/bc510bd672987235c1bb6de1bf3c43715b1feb635f4e1c55527f8d972e8e603e.mp3?download=1)
+*   [**Episode 844**](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) *Tempest* Story, Part 2 · [MP3](https://media.ormos.uk/69/de/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1.mp3?download=1)

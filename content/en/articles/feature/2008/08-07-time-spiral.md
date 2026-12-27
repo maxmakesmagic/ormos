@@ -110,18 +110,18 @@ To learn more, go to the [Time Spiral book product page.](https://web.archive.or
 
 *   [*Time Spiral* Sortable Spoiler](https://web.archive.org/web/20080509092646/http://www.wizards.com/default.asp?x=magic/cardlist/timespiral)
 *   [*Time Spiral* Timeshifted Sortable Spoiler](https://web.archive.org/web/20080430152627/http://www.wizards.com/default.asp?x=magic/cardlist/timespiral-timeshifted)
-*   [*Time Spiral* Spoiler List](https://web.archive.org/web/20080807000000/http://www.wizards.com/magic/generic/cardlists/timespiral_spoiler_en.txt)
-*   [*Time Spiral* Timeshifted Spoiler List](https://web.archive.org/web/20080807000000/http://www.wizards.com/magic/generic/cardlists/timespiral_timeshifted_spoiler_en.txt)
-*   [*Time Spiral* Checklist](https://web.archive.org/web/20080807000000/http://www.wizards.com/magic/generic/cardlists/timespiral_checklist_en.txt)
-*   [*Time Spiral* Timeshifted Checklist](https://web.archive.org/web/20080807000000/http://www.wizards.com/magic/generic/cardlists/timespiral_timeshifted_checklist_en.txt)
+*   [*Time Spiral* Spoiler List](https://media.ormos.uk/98/5b/985b20a0a038b213da14e06b241226e2d384d37c4b1c019fee12ebfd7c7e5041.txt)
+*   [*Time Spiral* Timeshifted Spoiler List](https://media.ormos.uk/4e/db/4edb3a40cd488c04b10c28617ea9169dbbfa7bb220978bd6e3f96af0e2358132.txt)
+*   [*Time Spiral* Checklist](https://media.ormos.uk/6b/7f/6b7f9f6c282569744cd61c03ec2b235483676f882f58eaedcbdefeaf370f0e14.txt)
+*   [*Time Spiral* Timeshifted Checklist](https://media.ormos.uk/8b/ef/8bef0f8139b906cfa2b9623469986ec3dbecf546ef8677b286c4b596fcf0b6a1.txt)
 
 #### Downloadable Rules Primers
 
 *   [English Rules Primer](/sets/time-spiral/primer "Click to view 'EN.doc'.")
-*   [Japanese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/JA%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Japanese Rules'.")
-*   [French Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/FR%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'French Rules'.")
-*   [Italian Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/IT%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Italian Rules'.")
-*   [Chinese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/CS%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Chinese Rules'.")
+*   [Japanese Rules Primer](https://media.ormos.uk/0b/77/0b77801409d9a7cd74ea88c0287752ac8fda3ef03d7e7edbefe3827d4f774f6b.rtf "Click to view 'Japanese Rules'.")
+*   [French Rules Primer](https://media.ormos.uk/12/f0/12f0b9c8c3e7c1449f0981b0118f24fb2afbf4612c3bd0ab8195a97f4814fde0.rtf "Click to view 'French Rules'.")
+*   [Italian Rules Primer](https://media.ormos.uk/fc/08/fc08977565a96bba9aaed1be95596eedcfc1ade26bf8fac797a2df6ae089ddae.rtf "Click to view 'Italian Rules'.")
+*   [Chinese Rules Primer](https://media.ormos.uk/93/60/9360324a32ba8c4d22655d5a5883b213fc89d9d6767e229d4ea1fe478206aa5f.rtf "Click to view 'Chinese Rules'.")
 *   [Portuguese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/PT%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Portfuguese Rules'.")
 
 (For the Time Sprial FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 

@@ -45,5 +45,5 @@ archive_source:
 render_recovery: []
 ---
 *   \[[view](https://media.ormos.uk/d4/37/d437f179c965554708f63ff441bcd889e1bbab1c81b4f70ac4290861c63abf1d.mp4)\] In the semifinals, Potato Nation drafts vs. Draften und Spielen. (750K MPEG)
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/PTNY0001/images/qmark.mpg)\] Mark Rosewater's Question Mark trivia game, live! (630K MPEG)
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/PTNY0001/images/ymghcp.mpg)\] Your Move Games and Hampton Court Palace draft. (1.1MB MPEG)
+*   \[[view](https://media.ormos.uk/9a/f2/9af23b1f45ee2af00b6f7c0243eca147c82fad9ed1999b54a33ce5e280f6aa7f.mp4)\] Mark Rosewater's Question Mark trivia game, live! (630K MPEG)
+*   \[[view](https://media.ormos.uk/38/1b/381be25de127f0183e8ae1bca7402f7490a13c500368d47ba9835f45cc0e8a18.mp4)\] Your Move Games and Hampton Court Palace draft. (1.1MB MPEG)

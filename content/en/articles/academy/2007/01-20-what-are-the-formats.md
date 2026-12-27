@@ -201,7 +201,7 @@ Team Constructed sees a fair amount of support, with a Pro Tour Qualifier season
 
 **Ratings**: Official Wizards of the Coast tournaments are sanctioned, and individual results are kept and tallied for DCI ratings. Block, Standard, and Extended tournaments are categorized under a “Constructed” rating, while Vintage and Legacy tournaments are categorized under an “Eternal” rating. Online tournaments have their own separate rating.
 
-Official information can be found in the downloadable [floor rules](https://web.archive.org/web/20070120000000/http://www.wizards.com/dci/downloads/MTG_FLR_1Dec06_EN.txt). 
+Official information can be found in the downloadable [floor rules](https://media.ormos.uk/7e/f0/7ef0867e5facf158f7d41c313dc4a5c9092ba261a16224c3fd3b9883c59e3355.txt). 
 
 See you next week, when we'll look at the different types of Constructed decks.
 

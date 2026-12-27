@@ -139,7 +139,7 @@ When building a Brawl deck, the first thing you should do is decide which card s
 
 ![](https://media.wizards.com/2019/images/daily/brawl_done.png)
 
-And for those of you interested in sharing your deck ideas, [here](https://web.archive.org/web/20191018000000/http://media.wizards.com/2019/downloads/chulune_deck.txt) is an example output of the what a Brawl deck exported from *MTG Arena* will look like.
+And for those of you interested in sharing your deck ideas, [here](https://media.ormos.uk/9f/a3/9fa3ac65bdb87a4ec0666c5cdd16ffcac5057105ffcab9dff8b04f9bb0403820.txt) is an example output of the what a Brawl deck exported from *MTG Arena* will look like.
 
 # Wednesday Brawl
 

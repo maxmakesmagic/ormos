@@ -46,7 +46,7 @@ The *Invasion* expansion introduces new mechanics around mana costs as well as e
 - **Domains** - cards with effects dependant on the types of basic lands in play.
 - All these plus new **Djinns**, **Leeches**, and **"Divvy"** cards.
 
-Learn about the new mechanics and rules in this official [Invasion FAQ](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion_faq.txt) text file.
+Learn about the new mechanics and rules in this official [Invasion FAQ](https://media.ormos.uk/22/bb/22bbbd03fb077a89c6760295e723b9735629e5be5cc83f4544c141b45a4fd36f.txt) text file.
 
 ## Cardlists
 
@@ -54,9 +54,9 @@ Spoiler
 
 Checklist
 
-[.TXT](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/generic/cardlists/in_spoiler_en_alpha.txt) (115k)
+[.TXT](https://media.ormos.uk/2e/d6/2ed60dc7a2f46ec78a3ddd69b4088bbc188792b649af0806de09fd4c6767fd20.txt) (115k)
 
-[.TXT](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/generic/cardlists/in_checklist_en.txt) (28k)
+[.TXT](https://media.ormos.uk/c6/2e/c62ed82573bf2ea2df7e1915872c5920cb8e0c9dea5b62160ca0da9f3ba20d8f.txt) (28k)
 
 ## Theme Decks
 
@@ -80,12 +80,12 @@ Checklist
 
 ![](https://i.ormos.uk/20/ce/20ce3046fdf4ddd61915ee2a94e73dbe614e784a6d13039e06479a07c953592f.jpg)
 
-[1024x768](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion1_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion1_800x600.bmp)\
-[640x480](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion1_640x480.bmp)
+[1024x768](https://i.ormos.uk/a5/51/a5514f2f16701661197ac562d4f0f236c67a4537cbca8ffd5cc6d7212686ee47.bmp)\
+[800x600](https://i.ormos.uk/2b/a4/2ba4779fb5c07be503bfec97efb1d23f42f91f0b91d47af7940f18d537b71b85.bmp)\
+[640x480](https://i.ormos.uk/82/e9/82e9dc76cb484b6111d371bf2bfc2a9eb72fe6bf0f656925854a07048f70eee7.bmp)
 
 ![](https://i.ormos.uk/30/38/303838a8c9536bf6aeb4d309096650bbe1f4c408ebd7f6a4786a366a6198462c.jpg)
 
-[1024x768](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion2_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion2_800x600.bmp)\
-[640x480](https://web.archive.org/web/20070930013054/http://www.wizards.com/magic/expert/invasion/invasion2_640x480.bmp)
+[1024x768](https://i.ormos.uk/0f/54/0f54c261ce6fc4a35137fe9f3d77990d2c25126a130413e0d29a027721b33590.bmp)\
+[800x600](https://i.ormos.uk/16/dc/16dcf1a0a444c4d5af37291f5dc1e4ab7afc2bafca8716b57f5c94d6478c909f.bmp)\
+[640x480](https://i.ormos.uk/0f/fe/0ffe2efb28cd1fb525219e88a712f2273dc3995bc77ced5c6845f9f51b6a2f34.bmp)

@@ -267,10 +267,10 @@ One of the perks of my job is that I've had the chance to travel around the worl
 
 This podcast is part four of a six-part series on the design of *Limited Edition* (aka *Alpha* and *Beta*).
 
-*   [**Episode 311**](http://media.wizards.com/2016/podcasts/magic/drivetowork311_limitededitionpart4.mp3) *Limited Edition*, Part 4 (16.4 MB)
-*   [**Episode 310**](http://media.wizards.com/2016/podcasts/magic/drivetowork310_traveling.mp3) Traveling (20.2 MB)
-*   [**Episode 309**](http://media.wizards.com/2016/podcasts/magic/drivetowork309_limitededitionpart3.mp3) *Limited Edition*, Part 3 (14.7 MB)
-*   [**Episode 308**](http://media.wizards.com/2016/podcasts/magic/drivetowork308_limitededitionpart2.mp3) *Limited Edition*, Part 2 (19.4 MB)
-*   [**Episode 307**](http://media.wizards.com/2016/podcasts/magic/drivetowork307_limitededitionpart1.mp3) *Limited Edition*, Part 1 (18.2 MB)
+*   [**Episode 311**](https://media.ormos.uk/09/4a/094a0632e580e5cb364b5445dcdfafe401fcf1315ba9cabac8d14875d8f3ae5d.mp3) *Limited Edition*, Part 4 (16.4 MB)
+*   [**Episode 310**](https://media.ormos.uk/17/76/1776d9d52e19173dd983b6e2ba3248facb9c5e4a43f7fa0460057878c5e158b6.mp3) Traveling (20.2 MB)
+*   [**Episode 309**](https://media.ormos.uk/9c/c3/9cc38aa9e7931466809f1de95801c9d6bbaa1b2b697b9f17afe21269c32ea0f1.mp3) *Limited Edition*, Part 3 (14.7 MB)
+*   [**Episode 308**](https://media.ormos.uk/ba/23/ba238877de553eed418d0a82a3e8d91ecc089e18010c60adf5b5e9625eee1a93.mp3) *Limited Edition*, Part 2 (19.4 MB)
+*   [**Episode 307**](https://media.ormos.uk/b6/74/b67437b72c0966f3d2bc3b3dbe46ae494ec559abb4484c3dcdd42ce76c081b70.mp3) *Limited Edition*, Part 1 (18.2 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

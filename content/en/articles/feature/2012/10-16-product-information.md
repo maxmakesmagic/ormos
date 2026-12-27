@@ -79,7 +79,7 @@ render_recovery: []
 
 **[Complete *Gatecrash* Credits](/en/articles/feature/2012/10-18-gatecrash-credits)**
 
-*   [*Gatecrash* FAQ](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/node/634111) (or download [as DOC](https://web.archive.org/web/20121016000000/http://media.wizards.com/images/magic/tcg/products/gtc/EN_MTGGTC_FAQ.doc))
+*   [*Gatecrash* FAQ](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/node/634111) (or download [as DOC](https://media.ormos.uk/c8/d7/c8d752c825a9de1fb9efb5eeab3e47008c631c45bab389c02043f5f08629b51b.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20121016000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

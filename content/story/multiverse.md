@@ -40,7 +40,7 @@ Across the harsh landscape of <em>Mirrodin</em>, an orphaned elf must make her w
 
 It is in this strange new world that she must tear aside the veil that hides the face of a hidden enemy whose power extends across all <em>Mirrodin</em>.
 
-[Download a sample chapter.](http://www.wizards.com/magic/expert/mirrodin/mir_sample_chapter.pdf) (227k pdf)
+[Download a sample chapter.](https://media.ormos.uk/67/ec/67ecc24ec9d01d82321a9f16f33f5432040a21c67ad599d363a7639c6dc636ca.pdf) (227k pdf)
 
 ## [Storyline FAQ](/story/multiverse/faq)
 

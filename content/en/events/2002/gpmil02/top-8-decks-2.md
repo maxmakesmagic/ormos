@@ -226,7 +226,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: 3 Color Psychatog</h2>
@@ -294,7 +294,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: 4 Color Braids</h2>
@@ -358,7 +358,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-petersen_david.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cc/45/cc458e2ed8ca37bf3d9dabe42f6492640503447a8f8f79407a473035bdc96f6e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: Psychatog</h2>
@@ -419,7 +419,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: Squirrel/Opposition</h2>
@@ -483,7 +483,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: Squirrel/Opposition</h2>
@@ -543,7 +543,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: Battle of Wits</h2>
@@ -641,7 +641,7 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-jensen_william.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 8: Psychatog</h2>
@@ -700,4 +700,4 @@ render_recovery:
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628211213/http://www.wizards.com/magic/decks/gpmil02-cassell_steve.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f5/1d/f51dd75e69e734197005e28fb6e5084d8c817b0f078771b5f17f47561a682593.dec)

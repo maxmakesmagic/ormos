@@ -228,10 +228,10 @@ This is the fifth podcast in my 20-part series "Twenty Lessons, Twenty Podcasts,
 
 This podcast explores the history of hybrid mana and talks about how it came to be and how we design with it.
 
-*   [**Episode 357**](http://media.wizards.com/2016/podcasts/magic/drivetowork357_hybridmana.mp3) Hybrid Mana (15.7 MB)
-*   [**Episode 356**](http://media.wizards.com/2016/podcasts/magic/drivetowork356_20lessons_interestingvsfun.mp3) Twenty Lessons: Interesting vs. Fun (15.3 MB)
-*   [**Episode 355**](http://media.wizards.com/2016/podcasts/magic/drivetowork355_vidcon2016.mp3) VidCon 2016 (14.7 MB)
-*   [**Episode 354**](http://media.wizards.com/2016/podcasts/magic/drivetowork354_top10cards.mp3) Top 10 Cards (16.9 MB)
-*   [**Episode 353**](http://media.wizards.com/2016/podcasts/magic/drivetowork353_2014.mp3) 2014 (20.1 MB)
+*   [**Episode 357**](https://media.ormos.uk/02/d6/02d6b46f2fdb87542702e8d0caa51d50c7b5a6295c47a3439a0d23a43752f865.mp3) Hybrid Mana (15.7 MB)
+*   [**Episode 356**](https://media.ormos.uk/4e/56/4e5602be86819098a61833c8df7f458bb9cd7dc7672b767ef66118ef54a62fdb.mp3) Twenty Lessons: Interesting vs. Fun (15.3 MB)
+*   [**Episode 355**](https://media.ormos.uk/2c/9c/2c9cbbebffd1718b188b4e319577836e651eae7f4e0b956771b989e4c2b530f9.mp3) VidCon 2016 (14.7 MB)
+*   [**Episode 354**](https://media.ormos.uk/79/db/79db50873db2b528486196034b520a73a43c4d91e9d9c2ee209a2feb1a85cfbd.mp3) Top 10 Cards (16.9 MB)
+*   [**Episode 353**](https://media.ormos.uk/d0/23/d0235bedee6f521c75824312bd9e4559e14a6468a0e5d761ca16111f8e2e61ed.mp3) 2014 (20.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

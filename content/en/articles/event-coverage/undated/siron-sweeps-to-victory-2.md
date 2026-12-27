@@ -52,18 +52,18 @@ For the first time in memory, a **Magic** player swept through the entire final 
 
 ## VIDEO COVERAGE
 
-*   Top 8 Preview: [16.3 MB zip](http://webcast.wizards.com/05london/Sunday/london_pregame.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_pregame.wmv.torrent)
-*   Top 8 Draft: [39.9 MB zip](http://webcast.wizards.com/05london/Sunday/london_draft.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_draft.wmv.torrent)
-*   Quarterfinals, Part I: [108.6 MB zip](http://webcast.wizards.com/05london/Sunday/london_quarters1.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_quarters1.wmv.torrent)
-*   Quarterfinals, Part II: [46.6 MB zip](http://webcast.wizards.com/05london/Sunday/london_quarters2.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_quarters2.wmv.torrent)
-*   Semifinals: [63.6 MB zip](http://webcast.wizards.com/05london/Sunday/london_semis.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_semis.wmv.torrent)
-*   Finals: [50.5 MB zip](http://webcast.wizards.com/05london/Sunday/london_final.wmv.zip) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_final.wmv.torrent)
+*   Top 8 Preview: [16.3 MB zip](https://media.ormos.uk/f0/85/f085fa591668fe3ed6d030efbdb55ff9ee539af32b9710550f3a86b9554f0c2f.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_pregame.wmv.torrent)
+*   Top 8 Draft: [39.9 MB zip](https://media.ormos.uk/b5/c7/b5c7f3c82262094e1832ca5965a0f38dcc6985d0054150f13abb5c98d805d0c3.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_draft.wmv.torrent)
+*   Quarterfinals, Part I: [108.6 MB zip](https://media.ormos.uk/bd/1a/bd1a5e7ae7e2c2f1b601c6c349c30070ec1f94dd01dadd341a56bf2d9ca2b273.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_quarters1.wmv.torrent)
+*   Quarterfinals, Part II: [46.6 MB zip](https://media.ormos.uk/ef/81/ef819a8da5449437680d38358fe2dc6ffa13ba5a9d21c1a8d1c4d50473f3b9c8.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_quarters2.wmv.torrent)
+*   Semifinals: [63.6 MB zip](https://media.ormos.uk/47/a5/47a5bb55e0e6deea060300aace6d9a95a6407cdb0c89e472457e71bc82a5498f.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_semis.wmv.torrent)
+*   Finals: [50.5 MB zip](https://media.ormos.uk/18/e4/18e452102228e2f79e98c6c1e8988633114218556f68a0f32f106f27f5f6e6e6.mp4) | [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_final.wmv.torrent)
 *   Complete Sunday Webcast: [BitTorrent](https://web.archive.org/web/20221002034749/http://webcast.wizards.com/torrents/london_uncut_320x240.wmv.torrent)
 *   [Day Two Wrap-up](https://media.ormos.uk/50/eb/50eb9953f4f46e36b1d3bcb5d906ae416715c7f351be5e04049c2dafdfed17a6.mp4) (6.3 MB zip)
 *   [Top 8 Introduction](https://media.ormos.uk/36/bf/36bf9cf5e21556b8e1f19044b9c19a14e1bb2398be6e80cbb3fc3823782c48c7.mp4) (5.2 MB zip)
 *   [Arnost Zidek's Climb to the Top](https://media.ormos.uk/db/81/db81876e877f4a403e1f08b755dce115dc99e5bf750cd9e4d490b5a9c21ae88e.mp4) (4.1 MB zip)
 *   [Looking Ahead to Russian 9th Edition](https://media.ormos.uk/89/a4/89a4374dbb1d970ea2f85d03082ebba2d8c9f50b6b9067ccc1906285904dfb63.mp4) (8.1 MB zip)
-*   [Day 1 Wrap-up](http://webcast.wizards.com/05london/Thursday/day_1_wrap.wmv.zip) (4.6 MB zip)
+*   [Day 1 Wrap-up](https://media.ormos.uk/52/84/52842e5b5c1a0e26b3c8303061b88cb5013acd54e6f74a08fe30998c98ce157f.mp4) (4.6 MB zip)
 *   [Pros Discuss the Hall of Fame](https://media.ormos.uk/a5/68/a5686ff14fd2f3c0e226a0fbb6c0f4cabfca61ca6dcbc33f9586255f2c29b1ce.mp4) (5.6 MB zip)
 
 **Chatting with:**

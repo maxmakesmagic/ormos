@@ -244,10 +244,10 @@ As part of my job, I get interviewed a lot. This podcast is me talking about the
 
 On October 30, I celebrated my 20th anniversary working at Wizards of the Coast. This podcast talks about the differences in both *Magic* and Wizards between when I started working and today, 20 years later.
 
-*   [**Episode 283**](http://media.wizards.com/2015/podcasts/magic/drivetowork283_20years.mp3) 20 Years Later (17.0 MB)
-*   [**Episode 282**](http://media.wizards.com/2015/podcasts/magic/drivetowork282_mostaskedquestions.mp3) Most Asked Questions (17.9 MB)
-*   [**Episode 281**](http://media.wizards.com/2015/podcasts/magic/drivetowork281_socialmedia.mp3) Social Media (16.7 MB)
-*   [**Episode 280**](http://media.wizards.com/2015/podcasts/magic/drivetowork280_badcardsrevisited.mp3) Bad Cards Revisited (21.2 MB)
-*   [**Episode 279**](http://media.wizards.com/2015/podcasts/magic/drivetowork279_badcards.mp3) Bad Cards (14.1 MB)
+*   [**Episode 283**](https://media.ormos.uk/b2/f8/b2f8d19864e33efef70238373fa766f484131919b772d02d493a27c28b494ecd.mp3) 20 Years Later (17.0 MB)
+*   [**Episode 282**](https://media.ormos.uk/1f/f5/1ff5751fa54bee420208f6cc92093a096864a8a993838b1f8d57148c4bbb294b.mp3) Most Asked Questions (17.9 MB)
+*   [**Episode 281**](https://media.ormos.uk/fc/f8/fcf835cc6269c3db2fc5a8193a738aafdacf2e3e53780bf3e748db9668d4363a.mp3) Social Media (16.7 MB)
+*   [**Episode 280**](https://media.ormos.uk/db/06/db06980e1eeb57249966741a65c1bbb417e770b793a2d5af819810c5fd4d6293.mp3) Bad Cards Revisited (21.2 MB)
+*   [**Episode 279**](https://media.ormos.uk/04/20/042090b062e7fba745f5a2d26e6924650155fb1f3b94268bab86dc06509c6f5b.mp3) Bad Cards (14.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

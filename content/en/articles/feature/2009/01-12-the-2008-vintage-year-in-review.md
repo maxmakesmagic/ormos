@@ -3364,7 +3364,7 @@ Most importantly, the DCI announced that the Rules Team had finally decided to r
 
   
 
-Because of abuse with cards like Twiddle, and most importantly Animate Artifact and Instill Energy, Time Vault was restricted in [the very first DCI floor rules announcement](https://web.archive.org/web/20090112000000/http://www.wizards.com/dci/downloads/firstdcifloorrules.txt) back in January of 1994. A few months later, the card was banned. It history and its many subsequent errata are far too convoluted to recite here. But after many years in the wilderness, Time Vault was finally coming home. It is a decision that Vintage players will celebrate—and live with—for many years. 
+Because of abuse with cards like Twiddle, and most importantly Animate Artifact and Instill Energy, Time Vault was restricted in [the very first DCI floor rules announcement](https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt) back in January of 1994. A few months later, the card was banned. It history and its many subsequent errata are far too convoluted to recite here. But after many years in the wilderness, Time Vault was finally coming home. It is a decision that Vintage players will celebrate—and live with—for many years. 
 
 ### October – *Shards of Alara*
 

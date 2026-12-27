@@ -72,7 +72,7 @@ render_recovery: []
 *Compiled by Paul Barclay, David DeLaney,  
  Jeff Jordan, Del Laugel, and Mark Gottlieb*
 
-*[Text version of this FAQ](https://web.archive.org/web/20020925000000/http://wizards.com/dci/FAQ_Onslaught.txt)*
+*[Text version of this FAQ](https://media.ormos.uk/8f/df/8fdfe9bd3e48e329fd72e934ca9d8fb2b03122c601806402d365444568925547.txt)*
 
 ![Onslaught FAQ](https://i.ormos.uk/53/12/5312ffae830f21e9a4afa3c7718c5f67063035a467ec4b780ce5e346a88b46fc.jpg)
 

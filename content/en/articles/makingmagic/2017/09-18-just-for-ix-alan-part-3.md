@@ -205,7 +205,7 @@ Until then, may you have fun exploring the world of Ixalan.
 
 In this podcast, I talk about the history of the Pit—the area where R&D works.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork470_thepit.mp3)
+[Download MP3 Format](https://media.ormos.uk/6a/40/6a40a761bbcba1aa9edbdc15ab5989816f23ebb425ec19a9fffc19499e99705f.mp3)
 
  
 
@@ -217,8 +217,8 @@ In this podcast, I talk about the history of the Pit—the area where R&D works.
 
 I attended another SDCC and had another Blogatog Live *Magic* panel where I talked for the first time about *Unstable*. In this podcast, I talk all about what happened, including a few tidbits about *Unstable* from the panel that didn't make it out to...
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork471_sdcc2017.mp3)
+[Download MP3 Format](https://media.ormos.uk/14/65/146545894a4c4dc18b4714b7f06eaf110684646a07bd37b800d98311c2450178.mp3)
 
-*   [**Episode 469**](http://media.wizards.com/2017/podcasts/magic/drivetowork469_startingadesign.mp3) Starting a Design (25.2 MB)
-*   [**Episode 468**](http://media.wizards.com/2017/podcasts/magic/drivetowork468_poison.mp3) Poison (20.8 MB)
-*   [**Episode 467**](http://media.wizards.com/2017/podcasts/magic/drivetowork467_multicolorblocks.mp3) Multicolor Blocks (22.4 MB)
+*   [**Episode 469**](https://media.ormos.uk/38/ba/38bac1e4e955edbbde4cde0b04a08c582dd18fc3cc4c64a8b7ab9b09aefa8ce6.mp3) Starting a Design (25.2 MB)
+*   [**Episode 468**](https://media.ormos.uk/d2/99/d2995a296f4f6dfab228d260246d2faa762d22ef6240ec0e10bd1897528d3ad6.mp3) Poison (20.8 MB)
+*   [**Episode 467**](https://media.ormos.uk/f7/f6/f7f61b1a8e5ec5758b3d320a3dd4f9db6aa5ea613d210164c9388d9fa35b357b.mp3) Multicolor Blocks (22.4 MB)

@@ -30,8 +30,8 @@ Released in June of 1997, *Weatherlight* was the eleventh **Magic** expansion, a
 
 ## Cardlists & FAQs
 
-- [Spoiler List](https://web.archive.org/web/20070930065324/http://www.wizards.com/magic/generic/cardlists/Weatherlight.txt)
-- [Checklist](https://web.archive.org/web/20070930065324/http://www.wizards.com/magic/generic/cardlists/Weatherlight_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/0f/e3/0fe34451c65689828f7475b49fa5ce85230a2fdfa0bbf19fbd53254a7c532af0.txt)
+- [Checklist](https://media.ormos.uk/20/74/2074fbbf264f3ee06b587a0fa533b7581236fc204507bac3004a6b2b9dc6ed56.txt)
 - [FAQ](https://web.archive.org/web/20070930065324/http://www.wizards.com/magic/expert/Weatherlight/Weatherlight_FAQ.asp)
 - [Checklist](https://web.archive.org/web/20070930065324/http://www.wizards.com/magic/generic/cardlists/Weatherlight_German.html) (German)
 - [Checklist](https://web.archive.org/web/20070930065324/http://www.wizards.com/magic/generic/cardlists/Weatherlight_Spanish.html) (Spanish)

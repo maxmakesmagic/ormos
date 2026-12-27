@@ -178,7 +178,7 @@ render_recovery:
   
  
 
- **[Download Magic Online Deck File](https://web.archive.org/web/20130706150123/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Victor%20van%20den%20Broek.dec)** 
+ **[Download Magic Online Deck File](https://media.ormos.uk/de/4c/de4c89cdacac2df5e94662aa8c5294a724e38774c351fd2734fa6a085847035a.dec)** 
 
 <section class="archive-deck" data-deck>
 <h2>2002 Worlds (Type 2): Squirrel Opposition</h2>
@@ -240,7 +240,7 @@ render_recovery:
   
  
 
- **[Download Magic Online Deck File](https://web.archive.org/web/20130706150123/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Sim%20Han%20How.dec)** 
+ **[Download Magic Online Deck File](https://media.ormos.uk/1b/f5/1bf5901e28d5bcac06af09e1134bfc6a47795da7355530571acb656efa3b3815.dec)** 
 
 <section class="archive-deck" data-deck>
 <h2>2002 Worlds (Type 2): UB Psychatog</h2>
@@ -307,4 +307,4 @@ render_recovery:
   
  
 
- **[Download Magic Online Deck File](https://web.archive.org/web/20130706150123/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Carlos%20Romao.dec)**
+ **[Download Magic Online Deck File](https://media.ormos.uk/3b/a2/3ba2cbbea1188829048aa70a71b9741a7f2e00a8a3ea2e8478fd603773551b87.dec)**

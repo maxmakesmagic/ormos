@@ -92,11 +92,11 @@ Day 1 of Pro Tour - Washington D.C. features six rounds of Urza block sealed dec
 
 [Finals Pictures](https://web.archive.org/web/20201020010734/https://magic.wizards.com/en/articles/archive/feature/pro-tour-washington-dcfinals-pictures-2015-12-16)  
 [Semifinals Pictures](https://web.archive.org/web/20201020010734/https://magic.wizards.com/en/articles/archive/feature/pro-tour-washington-dcsemifinals-pictures-2015-12-16)  
-[Video Clip of Draft Coverage](https://web.archive.org/web/20201020010734/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTDC99/Draft.MPG)  
-[Video Clip of the Finals Room](https://web.archive.org/web/20201020010734/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTDC99/FinalsRoom.MPG)  
-[Video Clip of Final Draft](https://web.archive.org/web/20201020010734/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTDC99/FinalDraft.MPG)  
+[Video Clip of Draft Coverage](https://media.ormos.uk/15/2c/152c7abfe5d0d5df2a9c618082b4387f1dbf1779605050c7bdcdf6eed26fce4e.mp4)  
+[Video Clip of the Finals Room](https://media.ormos.uk/71/b6/71b62931843233f3e4fb22814c3e66b058e6493f0cffc93e32db27f7a5f9cb5d.mp4)  
+[Video Clip of Final Draft](https://media.ormos.uk/c7/b2/c7b2616512b5fde670f2caca6ee3d5aba028b207c20d71b2baf5ea692a135e96.mp4)  
 [Judge Staff](https://web.archive.org/web/20201020010734/https://magic.wizards.com/en/articles/archive/feature/pro-tour-washington-dcjudge-staff-2015-12-16)  
-[Video Clip of Randy Buehler vs. David Humpherys](https://web.archive.org/web/20201020010734/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTDC99/BuehlerHumphery.MPG)  
+[Video Clip of Randy Buehler vs. David Humpherys](https://media.ormos.uk/58/b2/58b2aaced1bdbba68ba49706d9d3b07b8dc4ce7e5386ca2b9f229d8ecb8841aa.mp4)  
 [Day 2 Draft Pictures](https://web.archive.org/web/20201020010734/https://magic.wizards.com/en/articles/archive/feature/pro-tour-washington-dcday-2-draft-1-scenes-2015-12-16)  
 [Day 1 Scenes](https://web.archive.org/web/20201020010734/https://magic.wizards.com/en/articles/archive/feature/pro-tour-washington-dcday-1-scenes-2015-12-16)  
  Team Photos  

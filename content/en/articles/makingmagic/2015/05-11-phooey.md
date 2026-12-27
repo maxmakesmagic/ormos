@@ -230,10 +230,10 @@ Everything has an origin story, and today I tell *Magic*'s.
 
 This is the sixth installment in my series on the two-color pairs.
 
-*   **[Episode 225](http://media.wizards.com/2015/podcasts/magic/drivetowork225_blackwhite.mp3)** White-Black (15.5 MB)
-*   **[Episode 224](http://media.wizards.com/2015/podcasts/magic/drivetowork224_originstory.mp3)** Origin Story (19.0 MB)
-*   **[Episode 223](http://media.wizards.com/2015/podcasts/magic/drivetowork223_10principles.mp3)** 10 Principles (14.2 MB)
-*   [**Episode 222** ](http://media.wizards.com/2015/podcasts/magic/drivetowork222_gdc2015.mp3)GDC 2015 (18.8 MB)
-*   **[**Episode 221**](http://media.wizards.com/2015/podcasts/magic/drivetowork221_innistradscardspart5.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)  
+*   **[Episode 225](https://media.ormos.uk/2d/e6/2de6a03df1319a71089dd9e5078fec12ef565ddfcfc951dca7745eadef023784.mp3)** White-Black (15.5 MB)
+*   **[Episode 224](https://media.ormos.uk/1d/db/1ddbff511d938b9a299f3a657d50f4a99d9af968da5d2eb11f4cfe0b929359ac.mp3)** Origin Story (19.0 MB)
+*   **[Episode 223](https://media.ormos.uk/1f/34/1f3465751a264e729ee6195554e11b17998814154f096a96b806b2b25dbf62a7.mp3)** 10 Principles (14.2 MB)
+*   [**Episode 222** ](https://media.ormos.uk/be/25/be257384392433fc3ce68b83dfb9e7c95c738db34506d7ea0dab42202c934f58.mp3)GDC 2015 (18.8 MB)
+*   **[**Episode 221**](https://media.ormos.uk/69/73/6973cc74d43a1e57880acdc5fdd19e013840dad52652533f69a91a6bf0e6ce3b.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -261,7 +261,7 @@ Until then, may you dream of cool new planeswalker innovations.
 
 This podcast is part three of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork555_unstablecardspart3_s43dF40s.mp3)
+[Download MP3 Format](https://media.ormos.uk/d6/6d/d66dea57d388837c3c06210b10d7c0a701e6268ec425a0135a0001a7a3c0b818.mp3)
 
   
 
@@ -275,8 +275,8 @@ This podcast is part three of a six-part series on the design of each and every 
 
 For the 25th Anniversary Grand Prix, I recorded a video with Richard Garfield and Peter Adkison. This podcast is all about the day I spent shooting that video. I also talk quite a bit about the early days of *Magic*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork556_videowithrichardandpeter_5ifJ30jJ.mp3)
+[Download MP3 Format](https://media.ormos.uk/2b/36/2b36ed9c1e790c1e6cde89f31eab6305c53a353b23a024b150a4cc7466969fee.mp3)
 
-*   [**Episode 554**](https://media.wizards.com/2018/podcasts/magic/drivetowork554_unstablecardspart2_G3ku9oOl.mp3) *Unstable* Cards, Part 2
-*   [**Episode 553**](https://media.wizards.com/2018/podcasts/magic/drivetowork553_unstablecardspart1_lEr34eLL.mp3) *Unstable* Cards, Part 1
-*   [**Episode 552**](https://media.wizards.com/2018/podcasts/magic/drivetowork552_whentokeyword_7uYi90oz.mp3) When to Keyword
+*   [**Episode 554**](https://media.ormos.uk/b6/f2/b6f2c54154fd8a6ec460e4cd49448ec0e61095dddb72e367c46943cf51dd53d1.mp3) *Unstable* Cards, Part 2
+*   [**Episode 553**](https://media.ormos.uk/a7/24/a7248ea9e45cb6c527c2efed55a94189e8ae7b6d81df3551344118d9bc831fcf.mp3) *Unstable* Cards, Part 1
+*   [**Episode 552**](https://media.ormos.uk/02/8f/028f466029b1971336cc530ae50af6014a2500f0adbcc45b553b71669469a4f2.mp3) When to Keyword

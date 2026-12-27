@@ -236,10 +236,10 @@ This podcast is part two of my five-part podcast on the design of *Fate Reforged
 
 This podcast is part three of my five-part podcast on the design of *Fate Reforged*.
 
-*   [**Episode 275**](http://media.wizards.com/2015/podcasts/magic/drivetowork275_fatereforgedpart3.mp3) *Fate Reforged* Part 3 (14.8 MB)
-*   [**Episode 274**](http://media.wizards.com/2015/podcasts/magic/drivetowork274_fatereforgedpart2.mp3) *Fate Reforged*, Part 2 (15.7 MB)
-*   [**Episode 273**](http://media.wizards.com/2015/podcasts/magic/drivetowork273_fatereforgedpart1.mp3) *Fate Reforged*, Part 1 (21.6 MB)
-*   [**Episode 272**](http://media.wizards.com/2015/podcasts/magic/drivetowork272_arcsystem.mp3) ARC System (17.9 MB)
-*   [**Episode 271**](http://media.wizards.com/2015/podcasts/magic/drivetowork271_unrulesmanager.mp3) *Un*-Rules Manager (16.7 MB)
+*   [**Episode 275**](https://media.ormos.uk/1d/4a/1d4a0c10a4b8c6c8c3e35df912e42c2e82ef73c45d4b2433e1967786668145b3.mp3) *Fate Reforged* Part 3 (14.8 MB)
+*   [**Episode 274**](https://media.ormos.uk/e8/68/e8685a50649f98e270b6544aa364ab886dc770f8433ac252d0c96e98b4ec1ce2.mp3) *Fate Reforged*, Part 2 (15.7 MB)
+*   [**Episode 273**](https://media.ormos.uk/40/be/40beeddbe1562114edc22cc781796a7f93f19751e8add4ddd9f5ce4da3a5bbfb.mp3) *Fate Reforged*, Part 1 (21.6 MB)
+*   [**Episode 272**](https://media.ormos.uk/6a/e2/6ae2d652005702234e50a38beb7aea37f39eb9d5de525cf1d316496d1419f47d.mp3) ARC System (17.9 MB)
+*   [**Episode 271**](https://media.ormos.uk/75/b6/75b6f5f54783e19647fd9692e294e1d75f4e97610a57259d0be956f2c8304f05.mp3) *Un*-Rules Manager (16.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

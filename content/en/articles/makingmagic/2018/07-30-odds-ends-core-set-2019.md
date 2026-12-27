@@ -202,7 +202,7 @@ Until then, may you play a lot of *Core Set 2019* and come up with even more que
 
 This podcast is part four of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork557_unstablecardspart4_T6dE91tc.mp3)
+[Download MP3 Format](https://media.ormos.uk/5c/bf/5cbf7793f62ff677e4cf359f9598dba486a217ae21337e84008983dc56366beb.mp3)
 
   
 
@@ -216,8 +216,8 @@ This podcast is part four of a six-part series on the design of each and every n
 
 This podcast is part five of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork558_unstablecardspart5_oe30sJ8E.mp3)
+[Download MP3 Format](https://media.ormos.uk/f3/dc/f3dc787011c9cf6ab4e44d47ac54babdbf6af103d9613728e9f26bb7d3b10e08.mp3)
 
-*   [**Episode 556**](https://media.wizards.com/2018/podcasts/magic/drivetowork556_videowithrichardandpeter_5ifJ30jJ.mp3) Video with Richard and Peter
-*   [**Episode 555**](https://media.wizards.com/2018/podcasts/magic/drivetowork555_unstablecardspart3_s43dF40s.mp3) *Unstable* Cards, Part 3
-*   [**Episode 554**](https://media.wizards.com/2018/podcasts/magic/drivetowork554_unstablecardspart2_G3ku9oOl.mp3) *Unstable* Cards, Part 2
+*   [**Episode 556**](https://media.ormos.uk/2b/36/2b36ed9c1e790c1e6cde89f31eab6305c53a353b23a024b150a4cc7466969fee.mp3) Video with Richard and Peter
+*   [**Episode 555**](https://media.ormos.uk/d6/6d/d66dea57d388837c3c06210b10d7c0a701e6268ec425a0135a0001a7a3c0b818.mp3) *Unstable* Cards, Part 3
+*   [**Episode 554**](https://media.ormos.uk/b6/f2/b6f2c54154fd8a6ec460e4cd49448ec0e61095dddb72e367c46943cf51dd53d1.mp3) *Unstable* Cards, Part 2

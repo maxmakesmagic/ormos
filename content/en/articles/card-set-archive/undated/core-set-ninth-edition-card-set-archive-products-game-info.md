@@ -86,7 +86,7 @@ Ninth Edition features 350 cards, including some of the greatest **Magic** cards
 
 **Languages**: English, Italian, French, Japanese, Portuguese (Brazil), German, Russian, Chinese Simplified, Spanish
 
-[FAQ](/sets/ninth-edition/faq) (or download as [RTF](https://web.archive.org/web/20160718093750/https://archive.wizards.com/dci/downloads/NinthEdition_FAQ_EN.rtf))
+[FAQ](/sets/ninth-edition/faq) (or download as [RTF](https://media.ormos.uk/2a/63/2a63bfcaee6e6da84b7c846e938515de320960b1e9d9bd27f6625c1390eeb079.rtf))
 
 **Game Design:** Brian Schneider (lead) and Aaron Forsythe
 

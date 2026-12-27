@@ -774,7 +774,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b2/90/b2905364467af4f3e237b6e6f2fd9e249a7e8bc7e35a657144b596c87362bc26.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 2nd Place: Psychatog</h2>
@@ -834,7 +834,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8b/f4/8bf430d8edda0d7a9976140ed0a5e45f465c5334895d2c4a9f7fd356fd2800d3.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 3rd Place: Mono Black Control</h2>
@@ -890,7 +890,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/93/3a/933a7c3edbc8c09ad05021346f1e50b666022543880c2318d1ae7017c60bae23.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 4th Place: R/G Beats</h2>
@@ -948,7 +948,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/9d/65/9d653aa4d0e3349a34dc2c6419a06d7ea0725d610853a06c5050c6f88b7f8997.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 5th Place: Psychatog</h2>
@@ -1006,7 +1006,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/5f/6f/5f6f85d603db497b26cf78776ed924185994bf60c77cf0287c068e82ed590a70.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 6th Place: R/G Beats</h2>
@@ -1062,7 +1062,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/71/16/7116449a561ef0a371802b755801bbc637be2d3daedffc75a3e935a37c6bb1be.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 7th Place: Psychatog</h2>
@@ -1116,7 +1116,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3b/6c/3b6cf7496d6ce78ee1f3af21cf87f76985bec8c5aac7899ff0e6c0c74e09a9c9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mountain Regionals 8th Place: R/G Beats</h2>
@@ -1174,4 +1174,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175402/http://www.wizards.com/magic/decks/2002regionals-mountain8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f6/d2/f6d2cccb81f7d66a6b69c85611f279cff72ed65b4834777f3125fc99ef6b9adf.dec)

@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** DKA  
 **Twitter Hashtag:** #MTGDKA
 
-*Dark Ascension* [FAQ](/en/articles/feature/2012/01-19-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719043916/http://media.wizards.com/images/magic/tcg/products/dka/EN_MTGDKA_FAQ_20120112.rtf))
+*Dark Ascension* [FAQ](/en/articles/feature/2012/01-19-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/f5/cb/f5cb06767bcce1bbc8a2b40027fbbbe346b0136a387a1372f2cbafe14f7e79c0.rtf))
 
 **Design Team:** Mark Rosewater (lead), Jenna Helland, Zac Hill, Graeme Hopkins, Matt Tabak
 

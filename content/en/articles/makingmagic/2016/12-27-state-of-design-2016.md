@@ -262,10 +262,10 @@ This podcast talks about how we tweak old cards in design to make new cards that
 
 This is part six of my 20-part series "Twenty Years, Twenty Lessons" where I cover the lessons from my GDC talk about the many things I've learned from designing the same game for 20 years. This podcast I talk about how to not confuse "interesting" with "fun."
 
-*   [**Episode 361**](http://media.wizards.com/2016/podcasts/magic/drivetowork361_lessonsemotion.mp3) Twenty Lessons: Emotional Response (20.9 MB)
-*   [**Episode 360**](http://media.wizards.com/2016/podcasts/magic/drivetowork360_tweaking.mp3) Tweaking (14.9 MB)
-*   [**Episode 359**](http://media.wizards.com/2016/podcasts/magic/drivetowork359_top10nondesignjobs.mp3) Top 10 Non-Design Jobs (18.6 MB)
-*   [**Episode 358**](http://media.wizards.com/2016/podcasts/magic/drivetowork358_twitter.mp3) Twitter (13.8 MB)
-*   [**Episode 357**](http://media.wizards.com/2016/podcasts/magic/drivetowork357_hybridmana.mp3) Hybrid Mana (15.7 MB)
+*   [**Episode 361**](https://media.ormos.uk/3b/7e/3b7e17b0848a6d749fcc05ea4386611f0c7b8d2345afefa0e6ce440d07b18617.mp3) Twenty Lessons: Emotional Response (20.9 MB)
+*   [**Episode 360**](https://media.ormos.uk/8c/2b/8c2b381a258425ded8098d993c0f62e843874f53ed47f484df2dcf80df081441.mp3) Tweaking (14.9 MB)
+*   [**Episode 359**](https://media.ormos.uk/7c/0e/7c0e2bdd1ed8a96e0872ccbcaad5def5e9cc3f49e51bca5d87a965d2beb0b7c5.mp3) Top 10 Non-Design Jobs (18.6 MB)
+*   [**Episode 358**](https://media.ormos.uk/49/c4/49c401db9b7abc1e58ca2a473cbc93437162d7354cfc49649309230de313da3e.mp3) Twitter (13.8 MB)
+*   [**Episode 357**](https://media.ormos.uk/02/d6/02d6b46f2fdb87542702e8d0caa51d50c7b5a6295c47a3439a0d23a43752f865.mp3) Hybrid Mana (15.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

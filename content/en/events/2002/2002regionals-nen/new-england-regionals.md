@@ -827,7 +827,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/06/47/0647ec388242f5cb843d4bd2776deb72316db3d88033f950346ca54ae5a8892c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 2nd Place: Orbosition</h2>
@@ -883,7 +883,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/94/30/9430042ef30f3486d9333cd7039dbe9ca76cf23bae3b136e7d4da8f3a707668a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 3rd Place: Mono Black Control</h2>
@@ -939,7 +939,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/53/2d/532d788cb7ab1e3c57dd1b2ab7a1d7caee7a563c202a394e8bb909ae48bfa0a8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 4th Place: Psychatog</h2>
@@ -997,7 +997,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1b/08/1b082c076dde62e7cbb828b01c2aefc00d428d1a36992bf95d9795d402402b9e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 5th Place: R/U/G Tempo</h2>
@@ -1053,7 +1053,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/4c/59/4c59846e93f2caa3677ba6e6e48e4e246b352dcddc6fe36bcbf4645b7fec4fd4.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 6th Place: R/G/U Beats</h2>
@@ -1110,7 +1110,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/67/50/6750ad975ff689fd0ad14a0802263bd49d232a267a27167b799c378f9e9f91cb.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 7th Place: Mono Black Control</h2>
@@ -1163,7 +1163,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051203203617/http://www.wizards.com/magic/decks/2002regionals-newengland7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/7d/82/7d82b5aea6e2de9a990c2c9b594a25de17dc94c8a253bfe4e3a18dfd1e80049a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 New England Regionals 8th Place: Psychatog</h2>

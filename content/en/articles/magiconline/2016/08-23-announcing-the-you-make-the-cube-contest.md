@@ -89,7 +89,7 @@ Submissions will be judged on the following criteria:
 5.  Cube Submission Format
     1.  Should be 540 cards. It does not have to be color balanced, though. For example, you could submit a mono-green cube if you wanted to!
     2.  The submission can only contain cards that are playable on *Magic Online* as of the *Eldritch Moon* release.
-    3.  Download and fill out [this spreadsheet](https://web.archive.org/web/20160823000000/http://media.wizards.com/2016/mtgo/YouMakeTheCubeTemplate.xlsx).
+    3.  Download and fill out [this spreadsheet](https://media.ormos.uk/2d/92/2d92832af782940c18ed3447661b9a7cd654b81943d6af86ae5eb2300341a269.xlsx).
     4.  Must email the completed spreadsheet as an attachment to magiconlinefeedback@wizards.com before September 15, 2016.
         1.  Do not add images, macros, non-text objects, or change the format of the above spreadsheet, or it may cause your submission to be rejected.
     5.  Adherence to the Contest Rules—We're asking for cube submissions in a specific format because we're expecting to get a bunch of people entering. We will have to toss out any submissions that don't follow the above formatting and/or [the contest terms and conditions](#terms).
@@ -113,7 +113,7 @@ Submissions will be judged on the following criteria:
 
          Employees, officers, and directors of Wizards, its parent companies, affiliated companies, advertising agencies, promotion agencies, production agencies, and each of their immediate family members (spouse, parents, siblings and children) and members of their same households (related or not) are not eligible to participate in the Contest.
 
-    2.   **How to Enter:** You may enter the Contest by downloading and completing [this spreadsheet](https://web.archive.org/web/20160823000000/http://media.wizards.com/2016/mtgo/YouMakeTheCubeTemplate.xlsx) and submitting it to Wizards at magiconlinefeedback@wizards.com by or before midnight PST September 15, 2016.
+    2.   **How to Enter:** You may enter the Contest by downloading and completing [this spreadsheet](https://media.ormos.uk/2d/92/2d92832af782940c18ed3447661b9a7cd654b81943d6af86ae5eb2300341a269.xlsx) and submitting it to Wizards at magiconlinefeedback@wizards.com by or before midnight PST September 15, 2016.
          1.  Do not add images, macros, non-text objects, or change the format of the spreadsheet, or it might cause your submission to be rejected.
          2.  Your submission must be 540 cards and may only include cards playable on *Magic Online* as of the *Eldritch Moon* release.
          3.  On the submission spreadsheet, you must provide the following information:

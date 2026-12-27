@@ -213,14 +213,14 @@ Until then, may you find a way to improvise your own way to victory.
 
 * * *
 
-**"[Drive to Work #392—Designing Uncommons](http://media.wizards.com/2016/podcasts/magic/drivetowork392_designinguncommons.mp3)"**
+**"[Drive to Work #392—Designing Uncommons](https://media.ormos.uk/75/47/754701953082e4e1e9f14bac0029842d21ded49b114a4db2ad808446b2079f5d.m4a)"**
 
 In this podcast, I talk about the challenges of designing uncommon cards.
 
-**"[Drive to Work #393—Top 10: Evergreen Creature Keywords](http://media.wizards.com/2016/podcasts/magic/drivetowork393_evergreencreature.mp3)"**
+**"[Drive to Work #393—Top 10: Evergreen Creature Keywords](https://media.ormos.uk/bb/a9/bba92c144d96c24e4fe2f66ada4d504e85a8effd6345639ccc94942c603bde8c.m4a)"**
 
 This is another Top 10 podcast. In this episode, I pick my Top 10 favorite evergreen creature keywords.
 
-*   [**Episode 391**](http://media.wizards.com/2016/podcasts/magic/drivetowork391_cohesion.mp3) Cohesion (20.5 MB)
-*   [**Episode 390**](http://media.wizards.com/2016/podcasts/magic/drivetowork390_urzapart4.mp3) *Urza's Destiny*, Part 4 (22.8 MB)
-*   [**Episode 389**](http://media.wizards.com/2016/podcasts/magic/drivetowork389_urzapart3.mp3) *Urza's Destiny*, Part 3 (29.0 MB)
+*   [**Episode 391**](https://media.ormos.uk/cc/b9/ccb9174a52495314b38e0f1db68814287aaf7d13658756b09fef176aeccbff49.m4a) Cohesion (20.5 MB)
+*   [**Episode 390**](https://media.ormos.uk/c3/bd/c3bd723b9149181a4314860d67ad358ec9abf8d376b1e9c195d5bcccec8728d8.m4a) *Urza's Destiny*, Part 4 (22.8 MB)
+*   [**Episode 389**](https://media.ormos.uk/25/a3/25a32a20692e69469ef00b9f9efde5f9d5fcc78572f4878152098dc577dc8001.m4a) *Urza's Destiny*, Part 3 (29.0 MB)

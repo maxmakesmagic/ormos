@@ -23,4 +23,4 @@ So Kamahl begins his journey, unaware that Laquatus, the Order, and the Cabal ar
 
 Will Kamahl be the final holder of the Mirari? If not, who? And what will this mean for the rest of Otaria? Some of these questions must wait until <em>Onslaught</em> for answers, but you can be sure that <em>Judgment</em> will provide an explosive ending to the block, and bring many key events, not to mention key characters, to their final conclusions.
 
-[Download a sample chapter (PDF)](https://web.archive.org/web/20020807230052/http://mi.wizards.com/books/magic/samples/88603.pdf)
+[Download a sample chapter (PDF)](https://media.ormos.uk/3c/23/3c23527635a02dbc82efa49ad93def298cefdeea09f884ac38e7889c67ab985a.pdf)

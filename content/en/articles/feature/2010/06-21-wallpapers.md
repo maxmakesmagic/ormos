@@ -65,9 +65,9 @@ render_recovery: []
 
 ### ***Magic** 2011* Wallpaper 1
 
-[![Wallpaper](https://media.magic.wizards.com/image_legacy_migration/images/magic/M11/WP_M11_iuww8zb7j6_thumb.jpg)](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_1280x960.jpg)  
-[1024x768 pixels](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_1024x768.jpg)  
-[1280x960 pixels](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_1280x960.jpg)  
-[1280x1024 pixels](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_1280x1024.jpg)  
-[2560x1600 pixels](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_2560x1600.jpg)  
-[320x480 pixels (iPhone)](http://media.wizards.com/images/magic/M11/WP_M11_iuww8zb7j6_320x480.jpg)
+[![Wallpaper](https://media.magic.wizards.com/image_legacy_migration/images/magic/M11/WP_M11_iuww8zb7j6_thumb.jpg)](https://i.ormos.uk/1f/d4/1fd4eacc2fce88c2cf6e4a13f3edca031538410018d158c26d8e6a40b3b99e52.jpg)  
+[1024x768 pixels](https://i.ormos.uk/06/47/0647845b5bc1109f16cbc845e093feb174a6fc9f2bf78124d6703754e2a079db.jpg)  
+[1280x960 pixels](https://i.ormos.uk/1f/d4/1fd4eacc2fce88c2cf6e4a13f3edca031538410018d158c26d8e6a40b3b99e52.jpg)  
+[1280x1024 pixels](https://i.ormos.uk/35/6d/356d0223a5609fb978fb5ccc679a95bc82db8449431ab9db7460120b2cc689c2.jpg)  
+[2560x1600 pixels](https://i.ormos.uk/c4/86/c48657315df5abbb4a6650a870bc1431a209a002b121187d32ed67d8d1821769.jpg)  
+[320x480 pixels (iPhone)](https://i.ormos.uk/5f/76/5f769b4b30acbb25b5db51e897743dce618481dd53f83fd2497341799af4710b.jpg)

@@ -300,7 +300,7 @@ For 2009, the ratings levels for byes at Grand Prix will use the following distr
 
 "Every Grand Prix will use two ratings to determine byes this year," Scott concluded. "Limited GPs will use Limited and Total, Constructed GPs will use Constructed and Total. Players will get the higher number of byes based on these two ratings."
 
-You can see the 2009 Invitation Policy [**here as a Microsoft Word document**](https://web.archive.org/web/20090109000000/http://www.wizards.com/dci/downloads/MTG_PEIP-09_09Jan01_EN.doc).
+You can see the 2009 Invitation Policy [**here as a Microsoft Word document**](https://media.ormos.uk/69/03/6903336c87e4d6260646e84973ea6096e6ce24c175231cf9c6fe46d200e1d6c8.doc).
 
 ### $50,000 Standard Stimulus Package
 

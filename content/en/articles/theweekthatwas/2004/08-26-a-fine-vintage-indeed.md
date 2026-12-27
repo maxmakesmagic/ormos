@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
-<table><tbody><tr><td>&#10;			<p><b>Worlds preview</b><br>&#10;			The <a href="https://web.archive.org/web/20080704141900/http://www.wizards.com/default.asp?x=events/magic/worlds">2004 <b>Magic</b> World Championships</a> are just around the corner, with opening ceremonies kicking off the event Wednesday, Sept. 1 in San Francisco. Randy Buehler sets the stage with this <a href="https://web.archive.org/web/20040826000000/http://webcast.wizards.com/04sf-worlds/worlds_preview__2004.wmv%20">video preview</a> (Windows Media Player, 20 MB).</p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td>&#10;			<p><b>Worlds preview</b><br>&#10;			The <a href="https://web.archive.org/web/20080704141900/http://www.wizards.com/default.asp?x=events/magic/worlds">2004 <b>Magic</b> World Championships</a> are just around the corner, with opening ceremonies kicking off the event Wednesday, Sept. 1 in San Francisco. Randy Buehler sets the stage with this <a href="https://media.ormos.uk/37/4b/374b713b2a0fe019ae0e93594651f558707e72a2ec2abc11d6cf9ffb6d135be9.mp4">video preview</a> (Windows Media Player, 20 MB).</p>&#10;			</td>&#10;		</tr></tbody></table>
 
 Vintage is a tricky format.
 

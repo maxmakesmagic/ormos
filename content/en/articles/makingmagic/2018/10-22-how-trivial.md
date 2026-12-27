@@ -580,7 +580,7 @@ Until then, may you soak up all the *Magic* trivia as you play.
 
 This podcast is about a concept that I wrote about in an article [earlier this year](/en/articles/makingmagic/2018/07-09-narrative-equity) which talks about the importance of games allowing its players to tell stories about the game.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork581_narrativeequity_tXy0072i.mp3)
+[Download MP3 Format](https://media.ormos.uk/7b/51/7b51b057a8bfb520bc955b2d4faa992d1fa8674d22397158ecdefc3d29af92bc.mp3)
 
   
 
@@ -594,8 +594,8 @@ This podcast is about a concept that I wrote about in an article [earlier this y
 
 This podcast talks about how *Magic* uses creature types and the role they play in design.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork582_creaturetypes_o1iJtpO3.mp3)
+[Download MP3 Format](https://media.ormos.uk/70/78/7078e9dec1fae9b062e53b4906beffcdbd39360bc296196c1fb5f0d20a570059.mp3)
 
-*   [**Episode 580**](https://media.wizards.com/2018/podcasts/magic/drivetowork580_busyrnd_8iOp99et.mp3) Busy R&D
-*   [**Episode 579**](https://media.wizards.com/2018/podcasts/magic/drivetowork579_desingingkaladesh_jI73dDij.mp3) Designing Kaladesh
-*   [**Episode 578**](https://media.wizards.com/2018/podcasts/magic/drivetowork578_transformerstcg_0mloT3u7.mp3) *Transformers TCG*
+*   [**Episode 580**](https://media.ormos.uk/90/f0/90f0c4e61f1799045309c30938abaa342ae04585e2477aad256d9eb6f6a21fad.mp3) Busy R&D
+*   [**Episode 579**](https://media.ormos.uk/22/72/22728fea353893bbcca252a90102b861d7cb4f4e77c2bbce8e841a5b3739d738.mp3) Designing Kaladesh
+*   [**Episode 578**](https://media.ormos.uk/02/a8/02a8d4b6d7500d555f4ebcdcc0b9cbf54696ecb02dd9de164ea3c2f89ecd83e6.mp3) *Transformers TCG*

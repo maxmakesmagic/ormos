@@ -592,7 +592,7 @@ Until then, may you have all the answers—or at least enough to advance to the 
 
 This is part seventeen in my 20-part series "20 Lessons, 20 Podcasts" based on my 2016 Game Developers Conference speech. In this podcast, I talk about the lesson "You don't have to change much to change everything."
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork511_20lessons_lessismore.mp3)
+[Download MP3 Format](https://media.ormos.uk/af/42/af42ac03b1a5fcb32fef0d8c60505077f63864f3d6f2afac0bc2592024399d39.mp3)
 
  
 
@@ -604,8 +604,8 @@ This is part seventeen in my 20-part series "20 Lessons, 20 Podcasts" based on m
 
 In this podcast, I talk all about the history of playtest cards in R&D, including a discussion on the latest technology.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork512_playtestcards.mp3)
+[Download MP3 Format](https://media.ormos.uk/19/d3/19d32193c1276ef11fbe6a0d5350010e4b828a6a2adb922c528ee7dc127dc739.mp3)
 
-*   [**Episode 510**](http://media.wizards.com/2018/podcasts/magic/drivetowork510_gds3.mp3) Great Designer Search 3 (40.0 MB)
-*   [**Episode 509**](http://media.wizards.com/2018/podcasts/magic/drivetowork509_magic-evolution_pt-2.mp3) *Magic* Evolution, Part 2 (40.6 MB)
-*   [**Episode 508**](http://media.wizards.com/2018/podcasts/magic/drivetowork508_unstable-talk_pt-2.mp3) *Unstable* Talk, Part 2 (16.4 MB)
+*   [**Episode 510**](https://media.ormos.uk/b8/82/b882597ae91599a2a17a6fab814da396c127f44caa07ba270a4fc39b46de1561.mp3) Great Designer Search 3 (40.0 MB)
+*   [**Episode 509**](https://media.ormos.uk/7a/7d/7a7da622a3bd3b450354058d3c8941e6a100b73e675cad34f355425bf98a3ccd.mp3) *Magic* Evolution, Part 2 (40.6 MB)
+*   [**Episode 508**](https://media.ormos.uk/14/62/1462e8ea7d246fe9d5e4eaf1fbd0244e5b7c4c9bfd2c74f1cf12d46ce0bbcc0c.mp3) *Unstable* Talk, Part 2 (16.4 MB)

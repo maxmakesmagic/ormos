@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** AVR  
 **Twitter Hashtag:** #MTGAVR
 
-[Avacyn Restored FAQ](/en/articles/feature/2012/04-16-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160712040214/http://media.wizards.com/images/magic/tcg/products/avr/EN_MTGAVR_FAQ_20120327.doc))
+[Avacyn Restored FAQ](/en/articles/feature/2012/04-16-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/03/92/039236cc93c57c085139106094bb1affc82d16f0948faaab816615e6d6a58b1b.doc))
   
 
 **Design Team:** Brian Tinsman (lead), Mark L. Gottlieb, Dave Guskin, Kenneth Nagle, Bill Rose, Mark Rosewater

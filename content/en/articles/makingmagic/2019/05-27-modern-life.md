@@ -194,7 +194,7 @@ Until then, may you smile as much playing *Modern Horizons* as we did making it.
 
 I realized I hadn't done a Top 10 list in a while, so I decided to talk about bad mechanics.
 
-[Listen and read the transcript](/podcasts/896dbc7fdc7e93e40cc9af600c72d42e7d7513df9f765a83167173337db7a854) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork639_top10worstmechanics_Jut339oi.mp3)
+[Listen and read the transcript](/podcasts/896dbc7fdc7e93e40cc9af600c72d42e7d7513df9f765a83167173337db7a854) · [Download MP3 Format](https://media.ormos.uk/89/6d/896dbc7fdc7e93e40cc9af600c72d42e7d7513df9f765a83167173337db7a854.mp3?download=1)
 
   
 
@@ -206,8 +206,8 @@ I realized I hadn't done a Top 10 list in a while, so I decided to talk about ba
 
 In this podcast, I walk through all the Planeswalkers to explain who they are and how they're mechanically represented on cards.
 
-[Listen and read the transcript](/podcasts/ee87f9339bb9e0ee711332ac8c4acfcb5f0af04e8e6187fcc54c2602839f430c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork640_planeswalkerwhoswho_ghf49Jji.mp3)
+[Listen and read the transcript](/podcasts/ee87f9339bb9e0ee711332ac8c4acfcb5f0af04e8e6187fcc54c2602839f430c) · [Download MP3 Format](https://media.ormos.uk/ee/87/ee87f9339bb9e0ee711332ac8c4acfcb5f0af04e8e6187fcc54c2602839f430c.mp3?download=1)
 
-*   [**Episode 638**](/podcasts/63add8e8334a1a7987eee3940c3d72cf6d822026df838c513dc18736e23f0019) War of the Spark · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork638_warofthespark_lw9U4iIJ.mp3)
-*   [**Episode 637**](/podcasts/556f498641cf4348900b2e27f8a5809bc5e4a8161e9c25729b72ebd6ba2d8d52) Social Media in Game Design · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork637_socialmediaingamedesign_JeK6tyUi.mp3)
-*   [**Episode 636**](/podcasts/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23) Rise and Fall of the Blocks · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork636_riseandfalloftheblocks_k83Ii3hH.mp3)
+*   [**Episode 638**](/podcasts/63add8e8334a1a7987eee3940c3d72cf6d822026df838c513dc18736e23f0019) War of the Spark · [MP3](https://media.ormos.uk/63/ad/63add8e8334a1a7987eee3940c3d72cf6d822026df838c513dc18736e23f0019.mp3?download=1)
+*   [**Episode 637**](/podcasts/556f498641cf4348900b2e27f8a5809bc5e4a8161e9c25729b72ebd6ba2d8d52) Social Media in Game Design · [MP3](https://media.ormos.uk/55/6f/556f498641cf4348900b2e27f8a5809bc5e4a8161e9c25729b72ebd6ba2d8d52.mp3?download=1)
+*   [**Episode 636**](/podcasts/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23) Rise and Fall of the Blocks · [MP3](https://media.ormos.uk/e2/7c/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23.mp3?download=1)

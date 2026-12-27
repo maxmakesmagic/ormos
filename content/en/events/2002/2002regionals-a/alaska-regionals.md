@@ -880,7 +880,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c4/88/c48882a84f1ec6e2314bbe5d5db4555d6a863dc3568a83952578fb244c522ff8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals 2nd Place: B/W Braids</h2>
@@ -936,7 +936,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ab/18/ab1865f905362880676c6f131da04dad83bf43a374f05d095102b2f148083a1e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals Top 8: G/R Beats</h2>
@@ -994,7 +994,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ef/19/ef1941781334ad577ddd65d8d7726e5354e263f6808f26e1046a776ea7123591.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals Top 8: Star Spangled Slaughter</h2>
@@ -1056,7 +1056,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/75/b0/75b0843d8c6a1d1b9f8d8090183a6fdf7f14998076a309c58aa56dfda69e7af0.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals Top 8: U/G/W Threshold</h2>
@@ -1119,7 +1119,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e9/d3/e9d39d679eac4666ec09cd76064186f050a5ca6dea0896177a076ffe89dafbfd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals Top 8: G/U/W Threshold</h2>
@@ -1238,7 +1238,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8c/10/8c105b0e66ba22edeb58e9c732a46bf4629e0a2049477b008311fd3986e7bc4a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Alaska Regionals Top 8: U/G Tempo</h2>
@@ -1294,4 +1294,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050509010035/http://www.wizards.com/magic/decks/2002regionals-alaska8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8a/b1/8ab1f30da4cd8e598c509a2ac20877cc128eab25387010dbb47ff98673263f23.dec)

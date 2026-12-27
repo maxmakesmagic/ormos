@@ -43,7 +43,7 @@ The *Battle Royale* box itself is designed as a card box to hold more than 700 c
 
 The Battle Royale set contains 4 decks of 40 cards, each deck constructed for balanced multiplayer play.
 
-[4 deck checklist (txt)](https://web.archive.org/web/20090603131554/https://www.wizards.com/magic/generic/cardlists/battle_royale_checklist.txt)
+[4 deck checklist (txt)](https://media.ormos.uk/55/8f/558f448865a1239c45906e44f2dabb7d56f0f4e1a7795ed7b3e1a96179c1e6d7.txt)
 
 ## Famous Cards
 
@@ -67,6 +67,6 @@ You told us why your group of **Magic**-playing, trash-talking, sharp-as-nails f
 
 **Battle Royale Box Art**
 
-- 640x480 - [download 901k BMP](https://web.archive.org/web/20090603131554/https://www.wizards.com/magic/expert/battle_royale/images/broyale_640.bmp)
-- 800x600 - [download 1.4mb BMP](https://web.archive.org/web/20090603131554/https://www.wizards.com/magic/expert/battle_royale/images/broyale.bmp)
-- 1024x768 - [download 2.3mb BMP](https://web.archive.org/web/20090603131554/https://www.wizards.com/magic/expert/battle_royale/images/broyale_1024.bmp)
+- 640x480 - [download 901k BMP](https://i.ormos.uk/fd/d5/fdd5033197ccdb710eaed9e0bbd9f970e6c464baae749e51a01a8e665a6d7ee2.bmp)
+- 800x600 - [download 1.4mb BMP](https://i.ormos.uk/1b/2d/1b2d2bdbb87adc3e4fcac1c1ea3b176e3dcc7a67c2ffdf2cbddf61d2f2655f2d.bmp)
+- 1024x768 - [download 2.3mb BMP](https://i.ormos.uk/05/e2/05e2a72b073f7eb9abb9f95a2f3887f90cefa4fcd7bfef73c8b40fe79d293d9e.bmp)

@@ -598,7 +598,7 @@ Dave DeLaney, Jeff Jordan, and Lee Sharpe*
 
 *Document last modified May 17, 2005*
 
-*[.RTF Version](https://web.archive.org/web/20050518000000/http://www.wizards.com/dci/downloads/SOK_EN_FAQ050517.rtf)*
+*[.RTF Version](https://media.ormos.uk/b7/04/b7040a5a2302f8a3d9a7821f6b5cd76bccf27e5d6e4e905b7e8a98ff9dbd7a67.rtf)*
 
 * * *
 

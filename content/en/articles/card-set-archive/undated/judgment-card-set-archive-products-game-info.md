@@ -80,7 +80,7 @@ This 143-card, black-bordered set includes the powerful new Wish mechanic, intri
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](/en/articles/faq/2003/05-21-judgment-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719043954/https://archive.wizards.com/dci/downloads/EN_JUD_FAQ.rtf))
+[FAQ](/en/articles/faq/2003/05-21-judgment-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf))
 
 **Game Design:** Brian Tinsman (lead), Richard Garfield, Bill Rose, Mark Rosewater, and Mike Elliott
 

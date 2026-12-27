@@ -439,7 +439,7 @@ Mike Turian defeated Brian Kibler 2-0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051129151631/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -496,4 +496,4 @@ Mike Turian defeated Brian Kibler 2-0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051129151631/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec)

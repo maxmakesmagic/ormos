@@ -210,10 +210,10 @@ For my last drive with my daughter Rachel (for this school year anyway), I try a
 
 This podcast is another in my "20 Years in 20 Podcasts" series. This time I talk all about 2014.
 
-*   **[Episode 353](http://media.wizards.com/2016/podcasts/magic/drivetowork353_2014.mp3)** 2014 (20.1 MB)
-*   **[Episode 352](http://media.wizards.com/2016/podcasts/magic/drivetowork352_vocabulary.mp3)** Vocabulary (18.0 MB)
-*   [**Episode 351**](http://media.wizards.com/2016/podcasts/magic/drivetowork351_replieswithrachel1.mp3) Replies with Rachel #1 (20.4 MB)
-*   [**Episode 350**](http://media.wizards.com/2016/podcasts/magic/drivetowork350_25randomthings.mp3) 25 Random Things (17.0 MB)
-*   [**Episode 349**](http://media.wizards.com/2016/podcasts/magic/drivetowork349_20lessons_piggybacking.mp3) Twenty Lessons: Piggybacking (15.4 MB)
+*   **[Episode 353](https://media.ormos.uk/d0/23/d0235bedee6f521c75824312bd9e4559e14a6468a0e5d761ca16111f8e2e61ed.mp3)** 2014 (20.1 MB)
+*   **[Episode 352](https://media.ormos.uk/84/89/84896bdf5a6c67b491c6f9686fed141f0a5f607be697ee2c5893ed263b033a6a.mp3)** Vocabulary (18.0 MB)
+*   [**Episode 351**](https://media.ormos.uk/b1/3b/b13b41726b46fdb6abecb388abe5912ac64c9a1892ddda93a12f849eb91027c3.mp3) Replies with Rachel #1 (20.4 MB)
+*   [**Episode 350**](https://media.ormos.uk/95/df/95dff233f806372328f352d7a1c7c3b51281f1100a57bc0e5dd356643f02e1a3.mp3) 25 Random Things (17.0 MB)
+*   [**Episode 349**](https://media.ormos.uk/3a/8d/3a8d966ecdc96597c3b36c431b12e32b7ba5a7894f443ad053cad94f2ec3f51e.mp3) Twenty Lessons: Piggybacking (15.4 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

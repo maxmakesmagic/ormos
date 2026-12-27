@@ -70,7 +70,7 @@ render_recovery: []
 
 The *Battle Royale* set contains 4 decks of 40 cards, each deck constructed for balanced multiplayer play.
 
-*   [4 Deck Checklist(txt)](https://web.archive.org/web/20080814000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/battle_royale_checklist.txt)
+*   [4 Deck Checklist(txt)](https://media.ormos.uk/55/8f/558f448865a1239c45906e44f2dabb7d56f0f4e1a7795ed7b3e1a96179c1e6d7.txt)
 
 ### Exclusive *Battle Royale* Desktop Images
 

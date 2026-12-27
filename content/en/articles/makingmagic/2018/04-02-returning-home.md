@@ -244,7 +244,7 @@ Until then, may you have as much fun playing with *Dominaria* as we did making i
 
 In this podcast, I go over the answers for the final 25 questions in the Trial 2 multiple-choice test for the *Great Designer Search 3*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork523_gds3t2p3.mp3)
+[Download MP3 Format](https://media.ormos.uk/2c/ad/2cadaebbedab47fa7e773c8ab64ddfbf15f3e431c951568d8dc621dcf36502a2.mp3)
 
  
 
@@ -254,10 +254,10 @@ In this podcast, I go over the answers for the final 25 questions in the Trial 2
 
 In this podcast, I go over the design test, the third trial for the *Great Designer Search 3*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork524_gds3t3.mp3)
+[Download MP3 Format](https://media.ormos.uk/b4/4d/b44d739aee1e0a07728ac87774ca533b64c89bb21391cfc23f0363f09b133caa.mp3)
 
-*   [**Episode 522**](https://media.wizards.com/2018/podcasts/magic/drivetowork522_gds3t2p2.mp3) GDS3, Trial 2, Part 2
-*   [**Episode 521**](https://media.wizards.com/2018/podcasts/magic/drivetowork521_gds3t2p1.mp3) GDS3, Trial 2, Part 1
-*   [**Episode 520**](https://media.wizards.com/2018/podcasts/magic/drivetowork520_gds3t1.mp3) GDS3, Trial 1
+*   [**Episode 522**](https://media.ormos.uk/cf/ec/cfec374ff96a4b658298936ff41e19d4b4104fdd93763bbc4fe1f7179f609aa0.mp3) GDS3, Trial 2, Part 2
+*   [**Episode 521**](https://media.ormos.uk/c8/28/c8284b6b3936d6a004959618fa6d9b5d9b0cc2bf795fff2ddfc94a19dcd5c6c8.mp3) GDS3, Trial 2, Part 1
+*   [**Episode 520**](https://media.ormos.uk/1a/9d/1a9dd18ba91a48cce006d16fb6480faa0f7287c27e5c7c758421d88420937a18.mp3) GDS3, Trial 1
 
 [![](https://i.ormos.uk/8a/fa/8afac255a84978a093e069b3bffcb85eb70a78b32d2c2dd689c914a6e5751a10.jpg)![](https://i.ormos.uk/71/ea/71eadf53362509a5343ab7e8e9370de0c1b4fe06bcb60c28620dc4a517401bd7.jpg)![](https://i.ormos.uk/39/d9/39d9440172c449cbf72532b53b5e56cca52a3cec9bd3932731e3c0ce16406042.jpg)](https://web.archive.org/web/20180402000000/https://magic.wizards.com/en/products/Buy-a-Box/)

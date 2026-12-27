@@ -360,10 +360,10 @@ This is the fifth and final part of a five-part series on the design of *Fate Re
 
 This podcast is based on [one of the most popular columns I ever wrote](/en/articles/makingmagic/2002/01-28-when-cards-go-bad), talking about why bad cards exist.
 
-*   [**Episode 279**](http://media.wizards.com/2015/podcasts/magic/drivetowork279_badcards.mp3) Bad Cards (14.1 MB)
-*   [**Episode 278**](http://media.wizards.com/2015/podcasts/magic/drivetowork278_fatereforgedpart5.mp3) *Fate Reforged*, Part 5 (15.3 MB)
-*   [**Episode 277**](http://media.wizards.com/2015/podcasts/magic/drivetowork277_fatereforgedpart4.mp3) *Fate Reforged*, Part 4 (18.5 MB)
-*   [**Episode 276**](http://media.wizards.com/2015/podcasts/magic/drivetowork276_primarysecondarytertiary.mp3) Primary/Secondary/Tertiary (16.3 MB)
-*   [**Episode 275**](http://media.wizards.com/2015/podcasts/magic/drivetowork275_fatereforgedpart3.mp3) *Fate Reforged* Part 3 (14.8 MB)
+*   [**Episode 279**](https://media.ormos.uk/04/20/042090b062e7fba745f5a2d26e6924650155fb1f3b94268bab86dc06509c6f5b.mp3) Bad Cards (14.1 MB)
+*   [**Episode 278**](https://media.ormos.uk/aa/d8/aad869b9ab448f6de950ca43168b347bb3264b84e36146bcd5ae550a99e2c7cb.mp3) *Fate Reforged*, Part 5 (15.3 MB)
+*   [**Episode 277**](https://media.ormos.uk/91/21/9121035747bc6c3e7618693b442373afc70b27747917c8d0bc0a5bb17aa9af35.mp3) *Fate Reforged*, Part 4 (18.5 MB)
+*   [**Episode 276**](https://media.ormos.uk/3e/b6/3eb68c83ee57a8a02c4086f6c19b0d1e2e5bab321fe2d2e3f3f7243ef295f645.mp3) Primary/Secondary/Tertiary (16.3 MB)
+*   [**Episode 275**](https://media.ormos.uk/1d/4a/1d4a0c10a4b8c6c8c3e35df912e42c2e82ef73c45d4b2433e1967786668145b3.mp3) *Fate Reforged* Part 3 (14.8 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

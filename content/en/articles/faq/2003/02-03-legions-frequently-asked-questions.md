@@ -409,7 +409,7 @@ render_recovery:
 
 ![Legions](https://i.ormos.uk/b7/8e/b78eeeac205d206f91ee01c7f2929458343f990c2d2d0e3a076951e600530cf9.jpg)
 
-[*Legions* FAQ in Rich Text format](https://web.archive.org/web/20030203000000/http://wizards.com/magic/products/Legions_FAQ_EN.rtf) (33k) 
+[*Legions* FAQ in Rich Text format](https://media.ormos.uk/8b/d0/8bd03e102f1b0a953f93a2397ac9797c8fa3587e97a61ef63bec749d827bd405.rtf) (33k) 
 
   
 

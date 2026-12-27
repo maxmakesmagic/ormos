@@ -230,16 +230,16 @@ Until then, may you start to think of all the inventing you're going to do.
 
 * * *
 
-**"[Drive to Work #362—Work/Life Balance](http://media.wizards.com/2016/podcasts/magic/drivetowork362_worklifebalance.mp3)"**
+**"[Drive to Work #362—Work/Life Balance](https://media.ormos.uk/c6/0f/c60f2e26bf177acd29a3868994ed962a82ac2ee402debec32e21179981c83dc4.m4a)"**
 
 In this podcast, I talk about a topic suggested by a reader from my blog: balancing work with the rest of your life.
 
-**"[Drive to Work #363—Packaging](http://media.wizards.com/2016/podcasts/magic/drivetowork363_packaging.mp3)"**
+**"[Drive to Work #363—Packaging](https://media.ormos.uk/5a/ff/5affcd8bd9a1270ec26868a5166434e867bac3843c77e844fe9e40b50120c815.m4a)"**
 
 This podcast looks back at the history of *Magic* packaging.
 
-*   [**Episode 361**](http://media.wizards.com/2016/podcasts/magic/drivetowork361_lessonsemotion.mp3) Twenty Lessons: Emotional Response (20.9 MB)
-*   [**Episode 360**](http://media.wizards.com/2016/podcasts/magic/drivetowork360_tweaking.mp3) Tweaking (14.9 MB)
-*   [**Episode 359**](http://media.wizards.com/2016/podcasts/magic/drivetowork359_top10nondesignjobs.mp3) Top 10 Non-Design Jobs (18.6 MB)
+*   [**Episode 361**](https://media.ormos.uk/3b/7e/3b7e17b0848a6d749fcc05ea4386611f0c7b8d2345afefa0e6ce440d07b18617.mp3) Twenty Lessons: Emotional Response (20.9 MB)
+*   [**Episode 360**](https://media.ormos.uk/8c/2b/8c2b381a258425ded8098d993c0f62e843874f53ed47f484df2dcf80df081441.mp3) Tweaking (14.9 MB)
+*   [**Episode 359**](https://media.ormos.uk/7c/0e/7c0e2bdd1ed8a96e0872ccbcaad5def5e9cc3f49e51bca5d87a965d2beb0b7c5.mp3) Top 10 Non-Design Jobs (18.6 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

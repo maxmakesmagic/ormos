@@ -224,7 +224,7 @@ There was a Ronaldo here, and he led Brazil to victory.
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020818000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Carlos%20Romao.dec)**
+**[](https://media.ormos.uk/3b/a2/3ba2cbbea1188829048aa70a71b9741a7f2e00a8a3ea2e8478fd603773551b87.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__rub_psychatog">
 <h2>2002 Worlds (Type 2): RUB Psychatog</h2>
@@ -295,4 +295,4 @@ There was a Ronaldo here, and he led Brazil to victory.
 </div>
 </section>
 
-**[Download Magic Online Deck File](https://web.archive.org/web/20020818000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%Mark%20Ziegner.dec)**
+**[Download Magic Online Deck File](https://media.ormos.uk/25/26/2526b78476afbdc845e7385b0d9af286a87e11611315129aec20ecca745a3a4d.dec)**

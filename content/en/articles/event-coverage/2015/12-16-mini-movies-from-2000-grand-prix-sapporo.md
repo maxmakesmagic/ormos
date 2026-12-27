@@ -44,6 +44,6 @@ archive_source:
   sha256: 5ac15b3c92bc7ea9f15c6a3e5c95b86d9de868f4e1b9d7f15557a11ad3b0081f
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20151216000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/GPSAP00/images/Sapporo1.mpg)\] A walk through the tournament floor. (864K MPEG)
-*   \[[view](https://web.archive.org/web/20151216000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/GPSAP00/images/beerfactory.mpg)\] The famous Sapporo beer factory. (768K MPEG)
-*   \[[view](https://web.archive.org/web/20151216000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/GPSAP00/images/draft2.mpg)\] The second draft. (504K MPEG)
+*   \[[view](https://media.ormos.uk/68/34/68346179cf0336c55ae13f980d728f66a77a898745fab547c6957e2221c12cb9.mp4)\] A walk through the tournament floor. (864K MPEG)
+*   \[[view](https://media.ormos.uk/a2/c9/a2c97eee2a3ce90e9240aa53e9a73dd2a761096774b4ee02d474a2c26d8929ef.mp4)\] The famous Sapporo beer factory. (768K MPEG)
+*   \[[view](https://media.ormos.uk/1c/40/1c4007387dd84f25757e3a6210731afff5eec2cbf5259f759fde4f72ff698949.mp4)\] The second draft. (504K MPEG)

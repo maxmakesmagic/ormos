@@ -80,7 +80,7 @@ This 143-card set includes randomly inserted foil-finished premium cards and new
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](/en/articles/faq/2003/05-19-scourge-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719044257/https://archive.wizards.com/dci/downloads/Scourge_FAQ_4-7.rtf))
+[FAQ](/en/articles/faq/2003/05-19-scourge-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/80/d9/80d98519151ce4456a1831ebb309e559243f84a161247c86dbd9c8d960888317.rtf))
 
 **Game Design:** Brian Tinsman (lead) and Worth Wollpert
 

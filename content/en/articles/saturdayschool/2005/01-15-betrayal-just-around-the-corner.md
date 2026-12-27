@@ -186,7 +186,7 @@ The *Betrayers of Kamigawa* previews have started, and the [prereleases](https:/
 
 **Q**: I just purchased some [Shattering Pulse](https://web.archive.org/web/20050115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Pulse)s signed by Donato Giancola - can I use them in sanctioned play? --Angelo R.
 
-**A**: Absolutely. As long as the card is identifiable, artistic modifications and artist signatures are no problem. \[[DCI UTR](https://web.archive.org/web/20050115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/DCI_UTR_20June04.doc) 28\] As a matter of fact, Pro Tours and Grand Prix events make a point of hosting artists so fans can meet the creative folks behind the iconic images of **Magic**.
+**A**: Absolutely. As long as the card is identifiable, artistic modifications and artist signatures are no problem. \[[DCI UTR](https://media.ormos.uk/9b/35/9b3589abdc3337a411cd6ee969b54ed7411b5247d11a04f68de2c28bf0455354.doc) 28\] As a matter of fact, Pro Tours and Grand Prix events make a point of hosting artists so fans can meet the creative folks behind the iconic images of **Magic**.
 
 **Q**: We have been trying to find out for about a year now which series the cards originate from that have the copyright year 1996 and are white bordered. Could you please help us out here? We know it's not *Fourth Edition* because that's 1995, and it isn't Fifth because that has 1997. So what came in between??? –Vincent
 

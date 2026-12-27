@@ -78,7 +78,7 @@ render_recovery: []
 
 **Development Team:** Erik Lauer (lead), Zac Hill, Dave Humpherys, Tom LaPille, Adam Lee, Billy Moreno, Shawn Main
 
-*   [*Return to Ravnica* Core Set FAQ](https://web.archive.org/web/20120716000000/https://magic.wizards.com/en/node/634916) (or download [as DOC](https://web.archive.org/web/20120716000000/http://media.wizards.com/images/magic/tcg/products/rtr/EN_MTGRTR_FAQ_20120823.doc))
+*   [*Return to Ravnica* Core Set FAQ](https://web.archive.org/web/20120716000000/https://magic.wizards.com/en/node/634916) (or download [as DOC](https://media.ormos.uk/a5/fa/a5fa50d9ec5bfb68a9867a3ffba70a57bfd2bdc84c63d566327195fd7d3e7ec9.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20120716000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

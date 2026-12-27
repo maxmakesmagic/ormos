@@ -271,7 +271,7 @@ But enough of staples and general comments. The top ten *multiplayer* cards for 
 
 **1\. [Glory](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory).** I ranked this a bit lower when it first came out, and simply underestimated it. It is a one-card reason for your opponents to play graveyard hosers like [Withered Wretch](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch). It's perfectly good on the board, but of course you eventually want it dead, where its benevolent corpse will grant your surviving army untold powers. The threat, power, and reusability are all there – and that's what makes a #1 card happen.
 
-If you want to see the specific stats on these ten cards, and the other 30 white cards in the Hall, you can view and/or download the white Hall **[here](https://web.archive.org/web/20030923000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_white.xls)**.
+If you want to see the specific stats on these ten cards, and the other 30 white cards in the Hall, you can view and/or download the white Hall **[here](https://media.ormos.uk/0b/68/0b682350bb64729c54fd86de340c29818139aee688ea000bf5f9b4bfc05b3fcc.xls)**.
 
 ### THE HALL OF SAPPHIRE: BLUE
 
@@ -320,7 +320,7 @@ And the top ten multiplayer cards for blue? Here they are:
 
 **1\. [Zur's Weirding](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding).** A combo piece, to be sure (see [Words of Worship](https://web.archive.org/web/20030923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Worship)) – and I don't love combo pieces that much. But the Weirding can go beyond life gain cards, and does two big things at once in giving perfect game information and pushing players to use resources strategically. It has such a long-lasting, powerful effect and increases each player's impact, that it stands above every other blue card.
 
-If you want to see the specific stats on these ten cards, and the other 30 blue cards in the Hall, you can view and/or download the blue Hall **[here](https://web.archive.org/web/20030923000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_blue.xls)**.
+If you want to see the specific stats on these ten cards, and the other 30 blue cards in the Hall, you can view and/or download the blue Hall **[here](https://media.ormos.uk/16/8a/168ac9327c513a9d16e90685c3058579247d4408e77aaa5a925cf6a78b889e05.xls)**.
 
 Stay tuned: black, red, and lands are coming up in the next installment.
 

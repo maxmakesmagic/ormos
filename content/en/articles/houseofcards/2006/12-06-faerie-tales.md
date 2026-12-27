@@ -728,7 +728,7 @@ I built it. I played it. I smashed face with it. Sometimes. To win, you basicall
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm48_TheyProbablyAreGiants.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/c6/0a/c60ab169de0a5e25800843a56944a1a3b47c2b911d3a30bd495dd1997cf11ff4.dec">Download deck file</a></p>
 </section>
 
 Yes, that's a Hill Giant. Four of ‘em. Normally, I wouldn't use a vanilla animal unless I was baking a cake that for some reason wanted animals in it. In this case, I didn't have much say in the matter, since at the time, the only R/W Giant sitting on the sidelines was *Ninth Edition's* Marble Titan. Don't get me wrong. I like ol' Marbles. He rules the schoolyard. Unfortunately, he quite inconveniently hoses the rest of the deck. He's the black sheep of the Giant family, an attention-hog who picks on others his own size (and larger). You'd be much better off slipping him into a weenie deck, something with Knights or Soldiers or one of the other tribes I'm going to look at this week.
@@ -782,7 +782,7 @@ With all these new tools, can Giants be a contender? Robby Bullis, aka Redland J
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm48_PennantWinner.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/8a/e0/8ae092ddb55fb64babfe304267477f931d9827cb627b6ccef420aac1d27004a6.dec">Download deck file</a></p>
 </section>
 
 In one particularly long, drawn-out game against Jack345's Insect deck, I had three Sunhome Enforcers, an Ivory Giant, a Chronosavant, and Oathsworn Giant holding off his Gleancrawlers and Grave-Shell Scarabs. In the meantime, I was slowly being poisoned to death by a Swamp Mosquito. A turn before I could reanimate my second Ivory Giant, tap down his guys, and swing for the win, he played Hex, killing six of my Giants with one blow. Unbelievable!
@@ -842,7 +842,7 @@ The rest of the starting five include Surveilling Sprite, Silkwing Scout, and Di
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm48_FaeriesWearCloaks.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/4d/35/4d353136a3e28547cbefc93e61fcfd37f2ddb11036552aa9903d56e02f60aa5a.dec">Download deck file</a></p>
 </section>
 
 Budget players will probably want to forgo the Ohran Vipers, as awesome as they are, in favour of something that won't break the bank. If you want to maintain a certain level of snowiness, I'd recommend Frost Raptor. It's common, it gets pumped by both Diamond Faerie and Sprite Noble, and it shrugs off removal like so many, uh, loose-fitting shoulder accessories. 
@@ -899,7 +899,7 @@ Scryb Ranger does many of the same things in this deck as it did in the Faerie d
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm48_GreatForestSpirit.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/05/67/05675624848f799888a5cdbece9404370a414526dce8169f9cd5c2b597c7283a.dec">Download deck file</a></p>
 </section>
 
 Until next time, get your tribal on!

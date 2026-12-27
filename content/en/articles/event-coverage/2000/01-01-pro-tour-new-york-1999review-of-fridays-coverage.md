@@ -60,15 +60,15 @@ render_recovery: []
 
 **Video Scenes**
 
-[Walkthrough from the outside of the site all the way to the Pro Tour judge station](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY99/Site.mpg) - *1.2 MB MPEG*
+[Walkthrough from the outside of the site all the way to the Pro Tour judge station](https://media.ormos.uk/31/ac/31acb7a5ba0176d2d7b4f5f20a2a0c4807392d8058e9f550dbaf5a09d45cd968.mp4) - *1.2 MB MPEG*
 
  
 
-[Walkthrough the play area of Pro Tour-New York, starting with Jon Finkel, and passing by Steve O'Mahoney-Schwartz and Sigurd Eskeland.](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY99/PlayArea.mpg) - *1 MB MPEG*
+[Walkthrough the play area of Pro Tour-New York, starting with Jon Finkel, and passing by Steve O'Mahoney-Schwartz and Sigurd Eskeland.](https://media.ormos.uk/12/ec/12ec344cbc7b3194b8e6ab12fbad6b09d736479844277a45fbce48bce1656f41.mp4) - *1 MB MPEG*
 
  
 
-[A look at the Feature Match area during Round 6.](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY99/Feature.mpg) - *1 MB MPEG*
+[A look at the Feature Match area during Round 6.](https://media.ormos.uk/55/7b/557b9ec4cd741cdf677fc05c1f17a15a691e86eafc55b496d37776372a608cb5.mp4) - *1 MB MPEG*
 
  
 

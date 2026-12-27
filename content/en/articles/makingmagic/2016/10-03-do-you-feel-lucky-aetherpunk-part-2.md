@@ -229,14 +229,14 @@ Join me next week when I answer your questions about *Kaladesh* design.
 
 * * *
 
-**"[Drive to Work #370—Learning from Mistakes](http://media.wizards.com/2016/podcasts/magic/drivetowork370_learningmistakes.mp3)"**
+**"[Drive to Work #370—Learning from Mistakes](https://media.ormos.uk/e6/c3/e6c339405b9e8b9dbe0914e382e9cc49fa106ad74db3dc38ffdede501a5336af.m4a)"**
 
 Inspired by the previous podcast, I talk about how one can best learn from their mistakes.
 
-**"[Drive to Work # 371—Six Ages of Design](http://media.wizards.com/2016/podcasts/magic/drivetowork371_sixages.mp3)"**
+**"[Drive to Work # 371—Six Ages of Design](https://media.ormos.uk/89/f4/89f41359844158f273f99a9cdb40a2f165e9d3adf6da681d8a299ac848aa259d.m4a)"**
 
 Also inspired by podcast #369, I explain the six ages of design, including the sixth age that I've never talked about before.
 
-*   [**Episode 369**](http://media.wizards.com/2016/podcasts/magic/drivetowork369_lessonslearnedkhanstarkir.mp3) Lessons Learned—*Khans of Tarkir* (29.1 MB)
-*   [**Episode 368**](http://media.wizards.com/2016/podcasts/magic/drivetowork368_lessonsmakeitpersonal.mp3) 20 Lessons: Make It Personal (24.3 MB)
-*   [**Episode 367**](http://media.wizards.com/2016/podcasts/magic/drivetowork367_flux.mp3) Urza's Flux (23.4 MB)
+*   [**Episode 369**](https://media.ormos.uk/46/f6/46f6afa82109347c0d2fbdffd6f16b5871d25f0232bc806e2c9410ad50e89cb1.m4a) Lessons Learned—*Khans of Tarkir* (29.1 MB)
+*   [**Episode 368**](https://media.ormos.uk/da/8f/da8fc2ff0aa2b9c20e80fe2d97c8a39fb51b7a2a0b2dd06810e89993bd49ea77.m4a) 20 Lessons: Make It Personal (24.3 MB)
+*   [**Episode 367**](https://media.ormos.uk/fa/aa/faaa5a069dceb4f61e61d49b692260ccd3efb21c23e2231a87170ed48d79d061.m4a) Urza's Flux (23.4 MB)

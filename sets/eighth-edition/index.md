@@ -46,17 +46,17 @@ So welcome back your old favorites and see why the *Core Set - Eighth Edition* i
 
 Look for *Core Set - Eighth Edition* products at your local retailer or hobby store. If you are new to **Magic**, the new Core Game has everything you need to get started.
 
-<img class="archive-float-left" src="https://i.ormos.uk/ac/66/ac66750d3ba63e677ff0590a0b5dedb086fd1c37e9eaac4a8a12877fac2b4c09.jpg" width="73" height="100" alt=""> **[Rulebook PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_8e_Rulebook.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/ac/66/ac66750d3ba63e677ff0590a0b5dedb086fd1c37e9eaac4a8a12877fac2b4c09.jpg" width="73" height="100" alt=""> **[Rulebook PDF](https://media.ormos.uk/e3/99/e399e68bad05428243ea06577537339bcf7558652313eafeec77eecf688c9906.pdf)**\
 Check your facts, answer questions or just use the glossary. This Rulebook will help you understand the game. (1.3mb)
 
-<img class="archive-float-left" src="https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg" width="73" height="100" alt=""> **[Online Manual PDF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/rules/EN_Mol_Manual.pdf)**\
+<img class="archive-float-left" src="https://i.ormos.uk/72/20/72204211b4d4c6d789875fd7bce9ea03441084600467751e467c949736342f6f.jpg" width="73" height="100" alt=""> **[Online Manual PDF](https://media.ormos.uk/0f/76/0f7696b40c9df9d266211d97a8b1bf04efac507eed9a9047dcaedbc2b2052840.pdf)**\
 Covers installation, setting up an account, learning to play online as well as play room info. (5.4mb)
 
 <img class="archive-float-left" src="https://i.ormos.uk/01/19/01196b05e0963ccec48a53e503ef4f224fc71d3de20e31a8e3b083508d70bf7f.jpg" width="73" height="94" alt=""> **Help Files**\
-[Rules FAQ RTF](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/products/EighthEdition_FAQ_EN.rtf)\
+[Rules FAQ RTF](https://media.ormos.uk/e8/84/e884b3d1e746b03d98e1c99b42537faf9399d8d7148e673cadd01dcfdbb7640e.rtf)\
 [Sortable Checklist](/en/articles/card-checklists/2003/07-29-eighth-edition)\
-[Spoiler TXT 130k](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/generic/cardlists/8e_spoiler_en.txt)\
-[Checklist TXT 26k](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/generic/cardlists/8E_checklist.txt)\
+[Spoiler TXT 130k](https://media.ormos.uk/bf/e0/bfe0542ecb51741dba3e27b7cb045c09a1a87c4b11ce0ee59231152626dc7c22.txt)\
+[Checklist TXT 26k](https://media.ormos.uk/25/0c/250c3ab8a10984f1c103ade9ab4dcd334737ec7a8a8c20cd8d9fe7b459335d8b.txt)\
 [Core Game Decklists](/en/articles/feature/2004/07-16-eighth-edition-core-game-decklists)
 
 ## Theme Decks
@@ -77,25 +77,25 @@ Covers installation, setting up an account, learning to play online as well as p
 ## Exclusive Eighth Edition Desktop Images
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/8e/f7/8ef752f38cd96fef98dfdbd9e88b5ae7bf4a370fe01e97b15003e5ff42e71da5.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_white_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_white_800.jpg)
+[1024x768](https://i.ormos.uk/27/ba/27baae1698db7303f8999cab9006f98b4f24b9a8796e68e72a2e485a7f98d41d.jpg)\
+[800x600](https://i.ormos.uk/8c/d3/8cd3e1ddef5c0dc82d3ad5578a3c067d53800c0360d13f086ce561b19ac37dda.jpg)
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/43/44/4344b294f1345ebc8179e06e92d5483e1acc31774eb749e024a1da8caad5fbc7.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_black_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_black_800.jpg)
+[1024x768](https://i.ormos.uk/09/03/090368dec0594dd0bc7e55b04a8acd30f98644a93e73f1778f288b16af194896.jpg)\
+[800x600](https://i.ormos.uk/ba/8b/ba8b7797457582690849690bc183d9bc39712d29487ccf756e8f5f3c6218a356.jpg)
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/4a/79/4a7949bb8e557e60f72677b4175ae005feb38ccbac95669c0dcef8c110b1a006.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_red_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_red_800.jpg)
+[1024x768](https://i.ormos.uk/fa/12/fa122294797fc235cd9c946302ca06a37746487529186a3cc02d4086d93363ce.jpg)\
+[800x600](https://i.ormos.uk/d9/78/d97849741a3d257bb8642b4a73976e62223db89f8d4eba7cb5f308bbfcb1aa5b.jpg)
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/1a/ac/1aac7ebbeaba56d070ec66719a6c305e5436ccde6985ad39afba0f6eb0eaa563.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_green_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_green_800.jpg)
+[1024x768](https://i.ormos.uk/12/ed/12ed00e0a3450aa96ea32e2f27329ae24d90fbadb3b78a1f6b211c684d12168e.jpg)\
+[800x600](https://i.ormos.uk/4a/d9/4ad9bada0c4b444dcf45d18258e6933ec31b9986daee85dc48ff356d23bd3223.jpg)
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/4f/ca/4fca3886d9df1d7d0e4382678d7a14cb5f8fef9879620269898a058f15081019.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_blue_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_blue_800.jpg)
+[1024x768](https://i.ormos.uk/df/0a/df0a914e7c0a9235139b93c6681a6af4c637bc88923372ef991d9848e53462b0.jpg)\
+[800x600](https://i.ormos.uk/d5/a1/d5a11d5ebe05f2f4f6795ba219149f6042dcb50910eca7ce47f1a5e7fb03b626.jpg)
 
 ![Eighth Edition wallpaper](https://i.ormos.uk/c1/20/c1205a0c083c89d7c812b9bd3320826fa5e39ea511691dc292e59e9396937102.jpg)\
-[1024x768](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_artifact_1024.jpg)\
-[800x600](https://web.archive.org/web/20060715145447/http://www.wizards.com/magic/advanced/8e/images/8e_wallpaper_artifact_800.jpg)
+[1024x768](https://i.ormos.uk/e1/bf/e1bf74d822729ea8d70c1d12c1a6f217c4960d485eadcdffdd2156b6596a20ef.jpg)\
+[800x600](https://i.ormos.uk/3e/d3/3ed3ae64e7bced8caf02cc5ad5dbe9264419596a6964c22c1894b5bc16f8eea2.jpg)

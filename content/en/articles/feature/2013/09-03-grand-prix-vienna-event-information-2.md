@@ -132,7 +132,7 @@ Tournament Format and Schedule
 *   Saturday, November 30: Grand Prix Vienna begins at 9:30 a.m.
 *   Sunday, December 1: Day Two begins at 9 a.m.
 
-Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](http://archive.wizards.com/dci/downloads/Consent_form_2013_Magic.pdf) (100k PDF) and will be available onsite. Consent forms are usually collected during registration (contact the event organizer for details). 
+Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](https://media.ormos.uk/bb/f8/bbf8d7e0772b36b14455f73f841d83d5c3dbc5ff753ac8a30b428a0d6260a118.pdf) (100k PDF) and will be available onsite. Consent forms are usually collected during registration (contact the event organizer for details). 
 
 **Tournament Format**  
 

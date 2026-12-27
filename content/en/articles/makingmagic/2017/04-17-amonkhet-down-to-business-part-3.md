@@ -226,7 +226,7 @@ Until then, may you feel a little Bolas-y when you play at the Prerelease.
 
 I often talk about the many fights in R&D that I managed to win. Well, I didn't win them all, and this podcast talks about a bunch of the fights I lost.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork426_fightsilost.mp3)
+[Download MP3 Format](https://media.ormos.uk/b4/30/b430ecf934ea29fafb6ba22ae5923aa4e2b21756128a0cdd9135e84f50162dea.m4a)
 
  
 
@@ -238,8 +238,8 @@ I often talk about the many fights in R&D that I managed to win. Well, I didn't 
 
 There was a lot of discussion online about what exactly "top-down" and "bottom-up" designs were, so I dedicate a podcast to talk all about what the terms mean.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork427_topdownvsbottomup.mp3)
+[Download MP3 Format](https://media.ormos.uk/13/69/13690e68021b757245e89ad14e9fbe679936169c6dca1f8eba40ac833d75dec5.m4a)
 
-*   [**Episode 425**](http://media.wizards.com/2017/podcasts/magic/drivetowork425_lessonslearned_bfz.mp3) Lessons Learned: Battle for Zendikar (26.5 MB)
-*   [**Episode 424**](http://media.wizards.com/2017/podcasts/magic/drivetowork424_20lessons_dontprove.mp3) 20 Lessons: Don't Prove (32.4 MB)
-*   [**Episode 423**](http://media.wizards.com/2017/podcasts/magic/drivetowork423_virtualtour.mp3) Virtual Tour (24.4 MB)
+*   [**Episode 425**](https://media.ormos.uk/65/6a/656a0be698115be03aa2d2837af2ce131608d1336400c1f2cc2d26298c1d3ac9.m4a) Lessons Learned: Battle for Zendikar (26.5 MB)
+*   [**Episode 424**](https://media.ormos.uk/50/dc/50dc99533cafa2f125e6d674f01f8a99269afb0a1d667561da44678eb23b2e8e.m4a) 20 Lessons: Don't Prove (32.4 MB)
+*   [**Episode 423**](https://media.ormos.uk/b9/f5/b9f5bd54903b90147498972fe3f83ebd3a87e2acd6a535026667eda6003565aa.m4a) Virtual Tour (24.4 MB)

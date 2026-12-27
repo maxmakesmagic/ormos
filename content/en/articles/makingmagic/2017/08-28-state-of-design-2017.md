@@ -293,7 +293,7 @@ Until then, may you enjoy the aspects of *Magic* that brought you joy in the las
 
 In this podcast, I look back at some of the different formats from the early days of *Magic* including things likes Grand Melee and Emperor.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork464_oldformats.mp3)
+[Download MP3 Format](https://media.ormos.uk/45/8d/458dc508b5b4ea802d01045fe44fbac9c6601262fa041306d3060b42e5748585.mp3)
 
  
 
@@ -305,8 +305,8 @@ In this podcast, I look back at some of the different formats from the early day
 
 We have to make a lot of *Magic* sets, and while we always make new things, a lot of our job is taking the staple things we do all the time and finding small ways to make them feel different. In today's podcast, I talk about how we do that.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork465_tweaks.mp3)
+[Download MP3 Format](https://media.ormos.uk/b3/1f/b31f6c026bc14d9d96d75f43c530250adb67a115c0de581de0f17c7a8a908426.mp3)
 
-*   [**Episode 463**](http://media.wizards.com/2017/podcasts/magic/drivetowork463_cycles.mp3) Cycles (27.5 MB)
-*   [**Episode 462**](http://media.wizards.com/2017/podcasts/magic/drivetowork462_vidcon-2017.mp3) VidCon 2017 (19.3 MB)
-*   [**Episode 461**](http://media.wizards.com/2017/podcasts/magic/drivetowork461_collegevisits.mp3) College Visits (22.0 MB)
+*   [**Episode 463**](https://media.ormos.uk/8e/ee/8eee9623c0fd5e52ce13457702e2c4082d72b2b472285c3b9ede7ac8c38c27e5.mp3) Cycles (27.5 MB)
+*   [**Episode 462**](https://media.ormos.uk/56/fc/56fc94d3f7e138a12dbe774dc988db90a5cde875ba3a2c10e7ad8b5cbce2c400.mp3) VidCon 2017 (19.3 MB)
+*   [**Episode 461**](https://media.ormos.uk/65/63/65630764a6093124a75b961e82c5542718c339b129b49b14a513e65ed38abb05.mp3) College Visits (22.0 MB)

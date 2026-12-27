@@ -129,11 +129,11 @@ Chapin wins 2-1
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-chapin_pat.dec)
+[](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-chapin_pat.dec)
+[](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-chapin_pat.dec)
+[](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top___color_braids">
 <h2>GP Milwaukee Top 64: 4 Color Braids</h2>

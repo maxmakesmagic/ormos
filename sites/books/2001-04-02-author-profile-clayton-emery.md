@@ -50,7 +50,7 @@ Check out these other novels by Clayton Emery:<br>
 [<em>Mortal Consequences</em>](https://web.archive.org/web/20020527183450/http://www.wizards.com/catalog/product.asp?TSR08573)<br>
 [<em>Star of Cursrah</em>](https://web.archive.org/web/20020527183450/http://www.wizards.com/catalog/product.asp?TSR21322)
 
-<em>Read [a sample chapter](https://web.archive.org/web/20040106080438/http://shadow.wizards.com/books/magic/samples/TSR21803.pdf) from Clayton's latest novel,</em> Johan.
+<em>Read [a sample chapter](https://media.ormos.uk/fc/fb/fcfb96de165e145afd6408982318a6c777d81c3add746df844cc1074e2d6e695.pdf) from Clayton's latest novel,</em> Johan.
 
 <em>Go to the [books main news page](/books/news) for more Wizards Book Publishing news or the [<strong>Magic: The Gathering</strong> novel page](/books) for <strong>Magic: The Gathering</strong> novel features.</em>
 

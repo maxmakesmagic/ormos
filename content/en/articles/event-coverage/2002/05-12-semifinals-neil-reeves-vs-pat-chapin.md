@@ -192,11 +192,11 @@ Pat Chapin 2-Neil Reeves 0.
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-reeves_neil.dec)
+[](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-reeves_neil.dec)
+[](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-reeves_neil.dec)
+[](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__squirrelopposition">
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>

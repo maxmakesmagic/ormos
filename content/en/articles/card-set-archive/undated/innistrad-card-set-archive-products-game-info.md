@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** ISD  
 **Twitter Hashtag:** #MTGINN
 
-*Innistrad* [FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719050257/http://archive.wizards.com/dci/downloads/MTGISD_FAQ_20110909_EN.rtf))
+*Innistrad* [FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/10/29/1029f4421782f5e08b34b50bb0674e8566d0b76cce7f24cc88e63b80aa1086f8.rtf))
   
 
 **Design Team:** Mark Rosewater (lead), Richard Garfield, Jenna Helland, Graeme Hopkins, Tom LaPille

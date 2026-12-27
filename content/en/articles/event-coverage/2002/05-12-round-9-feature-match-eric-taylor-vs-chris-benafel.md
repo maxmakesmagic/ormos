@@ -156,11 +156,11 @@ Eric Taylor over Chris Benafel 2-1
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-taylor_eric.dec)
+[](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-taylor_eric.dec)
+[](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-taylor_eric.dec)
+[](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__trenches">
 <h2>GP Milwaukee Top 64: Trenches</h2>

@@ -508,10 +508,10 @@ This podcast is another in my "20 Years in 20 Podcasts" mega-series where I expl
 
 In this podcast, I talk about the process of playtesting in design and walk through the various stages we go through.
 
-*   [**Episode 197**](http://media.wizards.com/2015/podcasts/magic/drivetowork197_playtesting.mp3) Play Testing (14.1 MB)
-*   [**Episode 196**](http://media.wizards.com/2015/podcasts/magic/drivetowork196_2006.mp3) 2006 (16.7 MB)
-*   [**Episode 195**](http://media.wizards.com/2015/podcasts/magic/drivetowork195_scourgepart4.mp3) *Scourge*, Pt. 4 (15.2 MB)
-*   [**Episode 194**](http://media.wizards.com/2015/podcasts/magic/drivetowork194_scourgepart3.mp3) *Scourge*, Pt. 3 (15.2 MB)
-*   [**Episode 193**](http://media.wizards.com/2015/podcasts/magic/drivetowork193_scourgepart2.mp3) *Scourge*, Pt. 2 (14.8 MB)  
+*   [**Episode 197**](https://media.ormos.uk/51/82/518236a0877d0d227d74cac11985c27852bf50a9a4df1d6c4743042b0dfd028b.mp3) Play Testing (14.1 MB)
+*   [**Episode 196**](https://media.ormos.uk/f3/37/f33768d708b5daa78b1a9649b62f208ec3b68e29360c9fdadd12943ef48a1af0.mp3) 2006 (16.7 MB)
+*   [**Episode 195**](https://media.ormos.uk/44/73/4473fa9ed4985817588a73974c8280c67c885b3f450124c2cd52467299382c20.mp3) *Scourge*, Pt. 4 (15.2 MB)
+*   [**Episode 194**](https://media.ormos.uk/61/10/61104e8c385d39fa91c4d1130557665ab17f71105be3d9f4eb7f72f5e1d1b26a.mp3) *Scourge*, Pt. 3 (15.2 MB)
+*   [**Episode 193**](https://media.ormos.uk/b1/7b/b17b35fa986d14763659dd8efcd960b28bd74e5d2297b4691abb373fc98524b2.mp3) *Scourge*, Pt. 2 (14.8 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

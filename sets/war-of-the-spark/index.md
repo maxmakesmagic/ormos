@@ -23,7 +23,7 @@ thumb: https://i.ormos.uk/28/f7/28f7a6a086cff3d58834f7574231803ff1263af2df083a9a
 art: https://i.ormos.uk/24/c3/24c379d53e614643252b5bb35b72c34fa6b9e8385cec4e00e8b643b668e95f6b.webp
 art_source: https://media.wizards.com/2019/images/magic/war/product/en_DhYTsD2RtQ.jpg
 ---
-[Watch the video](https://media.wizards.com/2019/images/magic/war/AVS2efHWWj.mp4)
+[Watch the video](https://media.ormos.uk/e7/66/e766f35d004d67b6159b98da35d809bb0f085322b16ed5549ee48827610f92ce.mp4)
 
 ![Prerelease April 27-28.](https://i.ormos.uk/37/4c/374cad27ed15e0785e9c061222996283a79e9797ae3de22e766c5734c1d65659.png)
 

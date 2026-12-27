@@ -160,7 +160,7 @@ Registration to the Grand Prix main event closes Friday night. There will be no 
 
 The main tournament at Grand Prix Vienna is open to **Magic** players of all ages. 
 
-Players must have a signed waiver and consent form to compete at Grand Prix Vienna. Forms can be [downloaded here](http://www.wizards.com/dci/downloads/Consent_form_2013_Magic.pdf). 
+Players must have a signed waiver and consent form to compete at Grand Prix Vienna. Forms can be [downloaded here](https://media.ormos.uk/bb/f8/bbf8d7e0772b36b14455f73f841d83d5c3dbc5ff753ac8a30b428a0d6260a118.pdf). 
 
 The main tournament at Grand Prix Vienna is open to **Magic** players of all ages, however some additional requirements must be met for Minors to be able to participate in events at Grand Prix Vienna: 
 

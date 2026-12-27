@@ -138,7 +138,7 @@ render_recovery: []
 *   [Pro Tour–Seattle 2004 Semifinals:](https://media.ormos.uk/38/24/382413abec473bdc70f89bc345989fb8fb41359ae0234368b3e3973d90b0ef9f.mp4) Von Dutch vs. Pocket Rockets (73 MB WMP)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 3:](https://media.ormos.uk/91/24/9124bee7e96283bc42c342ee078e3c83e1af406f72058bd8ae2029684869b64b.mp4) Jelger Wiegersma vs. Gabriel Nassif (15.8 MB QT)
 *   [Pro Tour–Kobe 2004 Semifinals, Game 4:](https://media.ormos.uk/bf/9b/bf9bcdbd601c8d7fb2d59e90a8751a438f894f5f3fb7781ea0f0d4c0a1f9be9c.mp4) Jelger Wiegersma vs. Gabriel Nassif (24.6 MB QT)
-*   [Pro Tour–Kobe 2004 Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/wiegersma.zip) Jelger Wiegersma (1.31 MB QT)
+*   [Pro Tour–Kobe 2004 Player Intro:](https://media.ormos.uk/72/25/7225074b9009ca5834f750df799f43e7dfaaf6d26b9213a50412538ed702eac5.mp4) Jelger Wiegersma (1.31 MB QT)
 
 ### Olivier Ruel
 
@@ -174,7 +174,7 @@ render_recovery: []
 *   [Pro Tour-London 2005 Finals](https://media.ormos.uk/18/e4/18e452102228e2f79e98c6c1e8988633114218556f68a0f32f106f27f5f6e6e6.mp4): Geoffrey Siron vs. Tsuyoshi Fujita (51 MB zip)
 *   [Pro Tour-London 2005 Quarterfinals](https://media.ormos.uk/bd/1a/bd1a5e7ae7e2c2f1b601c6c349c30070ec1f94dd01dadd341a56bf2d9ca2b273.mp4): Tsuyoshi Fujita vs. Arnost Zidek (second half of clip, 109 MB zip)
 *   [Pro Tour-Los Angeles 2005 Quarterfinals](https://media.ormos.uk/f2/a7/f2a7d607b146312b97ac22dfe304ba1e7dd3593922df7641fcf2630b1f71abc3.mp4): Tsuyoshi Fujita vs. Antoine Ruel (80 MB zip)
-*   [Pro Tour-Tokyo 2001 Semifinals, Game 1](https://web.archive.org/web/20051122000000/http://webcast2.wizards.com/hof_2007/fujita/pttokyo01_sf1.mp4.zip%20): Tsuyoshi Fujita vs. Lucas Hager (54 MB zip)
+*   [Pro Tour-Tokyo 2001 Semifinals, Game 1](https://media.ormos.uk/46/21/4621c5052a9456b54bcd93eb1658de4013da9a7795ff64e2f88dead945014755.mp4): Tsuyoshi Fujita vs. Lucas Hager (54 MB zip)
 *   [Pro Tour-Tokyo 2001 Semifinals, Game 3](https://media.ormos.uk/69/5d/695db1a38cb265cd4974f1d730e492a37b954d05d2f30732891e3589b717850a.mp4): Tsuyoshi Fujita vs. Lucas Hager (34 MB zip)
 *   [Pro Tour-Tokyo 2001 Semifinals, Game 4](https://media.ormos.uk/dc/b8/dcb854c5b92aca5da627211f8f192405c51ff384adc693f17bdccbc0a64723af.mp4): Tsuyoshi Fujita vs. Lucas Hager (64 MB zip)
 *   [Pro Tour-Tokyo 2001](https://media.ormos.uk/f7/64/f7647ca5e7aa0d383344e4c702bc9ba145a21d940fdf6b02fc9f584b26405a80.mp4): Awards Ceremony (21 MB zip)
@@ -309,7 +309,7 @@ You can also watch Randy's many Pro Tour webcasts by visiting the [Webcast Archi
 ### Alan Comer
 
 *   [1997 U.S. Nationals Interview](https://media.ormos.uk/6f/ee/6fee6aa8c058258cc3e6f5545808b2d05b7737c5356ff9e71d0a6b0ccf6ecf0b.mp4) (5.3 MB)
-*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](http://webcast2.wizards.com/archives/Comer/PTLA97HoviComer_Semifinals3_WM9_256Kbps.wmv.zip) (13 MB)
+*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](https://media.ormos.uk/8d/2e/8d2e7f73739073a0e0dd0c3c08aff5d0d2e707bc01acc3f25c70e031e749976d.mp4) (13 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 1](https://media.ormos.uk/e9/84/e984eba747953fc32563ee950daf3f9ec54e9d4b478f24490a0aad4fea703f05.mp4): Alan Comer vs. Kai Budde (28 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 2](https://media.ormos.uk/4a/6a/4a6a9a4fe1beefd9261779ad94c378fd837f2bc9fbddc50d6217a6284296d98d.mp4): Alan Comer vs. Kai Budde (26 MB)
 *   [Pro Tour-Barcelona 2001 Finals, Game 3](https://media.ormos.uk/84/90/84908fcc5cf210b0fbfdbebd35436f80b72be890d3d36d0c6606301fd047dfe1.mp4): Alan Comer vs. Kai Budde (11 MB)

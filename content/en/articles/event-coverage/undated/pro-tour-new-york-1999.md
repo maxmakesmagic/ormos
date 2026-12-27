@@ -70,11 +70,11 @@ Shawn Keller (3) def Nicolas Labarre (6), 3-1
 
 **Video Scenes**
 
-[Inside look at the video control room](https://web.archive.org/web/20170721052143/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTNY99/ControlRoom.mpg) - *1.3 MB MPEG*
+[Inside look at the video control room](https://media.ormos.uk/b6/12/b6123d44c3584d2af2ff9f5c6d60730b55b7399a873c64a60d783955fd59fd4b.mp4) - *1.3 MB MPEG*
 
-[A look at the area where the finals are played, along with some nearby spectators](https://web.archive.org/web/20170721052143/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTNY99/Finals.mpg) - *1.2 MB MPEG*
+[A look at the area where the finals are played, along with some nearby spectators](https://media.ormos.uk/34/fa/34fa1f7eec691d2f8cee6f7e940b8bb5c111e3dc0ce386ca12458618c440dd2c.mp4) - *1.2 MB MPEG*
 
-[Clip from the finals viewing area](https://web.archive.org/web/20170721052143/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=PTNY99/Commentary.mpg) - *1.4 MB MPEG*
+[Clip from the finals viewing area](https://media.ormos.uk/eb/83/eb8379158783285a61726e9b32d512988eddff635d4f2bf36e2c6a5cdd0e55a8.mp4) - *1.4 MB MPEG*
 
 **[Top 8 Decklists](https://web.archive.org/web/20170721052143/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-new-york-1999top-8-decklists-2015-12-16)**
 

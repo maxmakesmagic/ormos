@@ -83,7 +83,7 @@ Okay, I have three scenarios for you:
 
 Three relatively dire situations, no? What if I told you that I have one thing that could reverse your fortune in each of these scenarios, and save you from all of these catastrophic ends? Well, guess what—I'm telling you that I have that very thing. One thing that can preserve your friendship with your best friend, prevent the loss of a new intellectual soul mate, and save you from certain death. What is it, you ask? The *Magic* Fiction eBook collection!
 
-Don't know who asked whom on a date? Open up [*Prologue to Battle for Zendikar: Collected Stories*](https://web.archive.org/web/20150923000000/http://media.wizards.com/2015/downloads/bfz/Prologue-to-Battle-for-Zendikar-Collected-Stories.epub) on your phone (or other favorite eReader), flip to "Catching Up" by Kelly Digges, and read it for yourself:
+Don't know who asked whom on a date? Open up [*Prologue to Battle for Zendikar: Collected Stories*](https://media.ormos.uk/e1/ef/e1efd5b3f86c426bbeb16607b2feb3dd310776e11c42f44b094bbb548d89e7c4.epub) on your phone (or other favorite eReader), flip to "Catching Up" by Kelly Digges, and read it for yourself:
 
 *She grinned wickedly.*
 
@@ -91,7 +91,7 @@ Don't know who asked whom on a date? Open up [*Prologue to Battle for Zendikar: 
 
 That would be Liliana asking Jace, for the win!
 
-Need your new acquaintance (quickly turning friend, rapidly approaching soul mate) to catch up on the Planeswalkers' stories so you can debate the politics and economics of multiple planes at the same time? Share the link for *[Origins: Collected Stories](https://web.archive.org/web/20150923000000/http://media.wizards.com/2015/downloads/ori/Origins-Collected-Stories.epub)*, wait for said companion to devour the content, and then proceed to a well-earned and fulfilling debate sequence.
+Need your new acquaintance (quickly turning friend, rapidly approaching soul mate) to catch up on the Planeswalkers' stories so you can debate the politics and economics of multiple planes at the same time? Share the link for *[Origins: Collected Stories](https://media.ormos.uk/60/06/6006fa8af33c4dbc31eb8a188cdf2770da1aec91521b098f471046925caeb2b7.epub)*, wait for said companion to devour the content, and then proceed to a well-earned and fulfilling debate sequence.
 
 Stuck on Zendikar? Surrounded by Eldrazi? Open up *Prologue to Battle for Zen*—Er*,* I mean . . . two out of three isn't bad, right?
 
@@ -103,8 +103,8 @@ The files below are in ePUB format and require an eReader. Most eReaders should 
 
 Cheers!
 
-[![](http://media.wizards.com/2015/images/daily/FEAT20150923_ORI-Button-Inactive-Wide.png)](https://web.archive.org/web/20150923000000/http://media.wizards.com/2015/downloads/ori/Origins-Collected-Stories.epub)
+[![](http://media.wizards.com/2015/images/daily/FEAT20150923_ORI-Button-Inactive-Wide.png)](https://media.ormos.uk/60/06/6006fa8af33c4dbc31eb8a188cdf2770da1aec91521b098f471046925caeb2b7.epub)
 
-[![](http://media.wizards.com/2015/images/daily/FEAT20150923_BFZ-Button-Inactive-Wide.png)](https://web.archive.org/web/20150923000000/http://media.wizards.com/2015/downloads/bfz/Prologue-to-Battle-for-Zendikar-Collected-Stories.epub)
+[![](http://media.wizards.com/2015/images/daily/FEAT20150923_BFZ-Button-Inactive-Wide.png)](https://media.ormos.uk/e1/ef/e1efd5b3f86c426bbeb16607b2feb3dd310776e11c42f44b094bbb548d89e7c4.epub)
 
  

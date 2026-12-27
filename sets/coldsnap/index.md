@@ -53,20 +53,20 @@ The first book of the Ice Age cycle and one of the most popular **Magic** novels
 
 **Downloadable FAQs**
 
-- [English](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)
-- [Chinese Simplified](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/CS%20MTGCSP%20FAQ.rtf)
-- [Spanish](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/ES%20MTGCSP%20FAQ.rtf)
-- [Italian](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/IT%20MTGCSP%20FAQ.rtf)
-- [Portuguese](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/PT%20MTGCSP%20FAQ.rtf)
-- [German](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/DE%20MTGCSP%20FAQ.rtf)
-- [French](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/FR%20MTGCSP%20FAQ.rtf)
-- [Japanese](https://web.archive.org/web/20070505190041/http://www.wizards.com/dci/downloads/JA%20MTGCSP%20FAQ.rtf)
+- [English](https://media.ormos.uk/9e/5f/9e5f93c2f82b5e99bf7ec4ef739eba9ad1c64fb1ceda2dd1d3f9336fda98083f.doc)
+- [Chinese Simplified](https://media.ormos.uk/f8/1c/f81cd7c75d91c0329cc8a8529af858b5da9454ab3f5884919388163e48219e86.rtf)
+- [Spanish](https://media.ormos.uk/37/75/37751fe3dfa89272947cbfbd58592b9cca0b50502d2e968852f0ec10016bc137.rtf)
+- [Italian](https://media.ormos.uk/4b/75/4b750645eedfad350d5029b46b07dd4e279df3431182d08a74ad9f6aac2c8459.rtf)
+- [Portuguese](https://media.ormos.uk/33/81/3381b2b5f9cbe4cca0d1c2b8023d7b3d465e66e27260bfc861f8612c785d405b.rtf)
+- [German](https://media.ormos.uk/ce/33/ce33af5a3ce6f99691c9638813b7ec51dd0f7744c30e83fee20c5203fb5da555.rtf)
+- [French](https://media.ormos.uk/f3/4f/f34fce21c2520f76e6f5abe517644f56afb7f5e73fa68c61be68453201254212.rtf)
+- [Japanese](https://media.ormos.uk/b1/f8/b1f87ec5a292510edc01b3af8b75c83d7b34266275589dbd03031a757ccb64a4.rtf)
 
 ## Cardlists
 
 - [Sortable Spoiler](/sets/coldsnap/spoiler)
-- [Spoiler List](https://web.archive.org/web/20070505190041/http://www.wizards.com/magic/generic/cardlists/coldsnap_spoiler_en.txt)
-- [Checklist](https://web.archive.org/web/20070505190041/http://www.wizards.com/magic/generic/cardlists/coldsnap_checklist_en.txt)
+- [Spoiler List](https://media.ormos.uk/c5/ea/c5ea66aaf7074e0cc11c36e6d99b75c944174ce17ea2cfb1cb8c4acb7522a822.txt)
+- [Checklist](https://media.ormos.uk/4c/f4/4cf453a24e0e9c70768dcb6a8ddb92723c4595881fee6e735f38940f43a0f7fd.txt)
 
 **Coldsnap Articles**
 

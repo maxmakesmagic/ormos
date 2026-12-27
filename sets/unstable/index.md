@@ -29,7 +29,7 @@ thumb: https://i.ormos.uk/c7/8b/c78bedcb2bf40a60365cea90e258a2c833719d4e67103009
 art: https://i.ormos.uk/3f/b7/3fb73a82e8621dc477b82025452b37f5307e88425f9d51c3804f0331dd0289e3.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/UST_Header_Preloader%5B1%5D.jpg
 ---
-[Watch the video](https://web.archive.org/web/20171208182105/https://magic.wizards.com/sites/mtg/files/UST_Header_1%5B1%5D.mp4)
+[Watch the video](https://media.ormos.uk/ec/b1/ecb10cebd020e4c3714d7a1ab7389917993f41847282c898ddc04465e7fe5235.mp4)
 
 ![____ + ____ = Unstable](https://i.ormos.uk/0e/eb/0eebdec046db8b2e9448c8304d0b9bce31fda1ff6ef40e129dc712d7fc669276.png)
 

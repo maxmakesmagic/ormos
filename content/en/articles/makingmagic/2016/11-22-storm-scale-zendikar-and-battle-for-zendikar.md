@@ -786,14 +786,14 @@ Until then, may your favorite mechanic rank low on the Storm Scale.
 
 * * *
 
-**"[Drive to Work #384—Group Creation](http://media.wizards.com/2016/podcasts/magic/drivetowork384_groupcreation.mp3)"**
+**"[Drive to Work #384—Group Creation](https://media.ormos.uk/cc/30/cc3046d742357058aeb60c20078831d84091dd00aac4ec33a8e4054b28e42fb8.m4a)"**
 
 In this podcast, I talk about how to create in a group setting. Many *Magic* cards are made in design meetings, and I talk about ways we help facilitate this.
 
-**"[Drive to Work #385—Council of Colors](http://media.wizards.com/2016/podcasts/magic/drivetowork385_councilofcolors.mp3)"**
+**"[Drive to Work #385—Council of Colors](https://media.ormos.uk/69/63/69639de22ae9fc59f9c2be6da2c4cab32c57ef6e9eb40dd0bba71c640d82b10a.m4a)"**
 
 This is the latest tool R&D has created to help monitor the color wheel. In this podcast, I talk about why the group was formed and how it works.
 
-*   [**Episode 383**](http://media.wizards.com/2016/podcasts/magic/drivetowork383_customization.mp3) 20 Lessons: Customization (25.9 MB)
-*   [**Episode 382**](http://media.wizards.com/2016/podcasts/magic/drivetowork382_mirrodinshowdown.mp3) Mirrodin Showdown (27.1 MB)
-*   [**Episode 381**](http://media.wizards.com/2016/podcasts/magic/drivetowork381_cardconcepting.mp3) Card Concepting (25.0 MB)
+*   [**Episode 383**](https://media.ormos.uk/9b/88/9b884a9588134943c843a7ac5e2c6cb5678babb8dcbb2cedb2686f36d7ad9949.m4a) 20 Lessons: Customization (25.9 MB)
+*   [**Episode 382**](https://media.ormos.uk/15/8b/158b27f3876f208c65bd7288b2722551c90e1ec293f27bf6c7877dab2afccc20.m4a) Mirrodin Showdown (27.1 MB)
+*   [**Episode 381**](https://media.ormos.uk/8e/2a/8e2a78f705ab06a9a4bd25ab0809350bab9ae64275ba298961a68ab83ff9ae5e.m4a) Card Concepting (25.0 MB)

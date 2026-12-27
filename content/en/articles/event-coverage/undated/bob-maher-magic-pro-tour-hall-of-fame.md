@@ -774,7 +774,7 @@ Listed below are notable decklists from Bob Maher Jr.'s Pro Tour career.
 *   [Pro Tour-Chicago 1999 Final](https://media.ormos.uk/f7/1c/f71c00cd5d0f9420e922c3aaaca8807fedcd0a46c4eff0cabc96684358f5bbe6.mp4): Bob Maher vs. Brian Davis, Game 4 (127 MB zip)
 *   [Pro Tour-Chicago 1999 Final](https://media.ormos.uk/a1/eb/a1eb299e845d539f912d424f642e33bb8b5838c7925ea40908ed36b0dad36042.mp4): Bob Maher vs. Brian Davis, Game 5 (111 MB zip)
 *   [Pro Tour-Chicago 1999 Semifinals: Bob Maher vs. Christian Luhrs](https://media.ormos.uk/cb/56/cb56251046d9535b46da8ec5d175be3c44c75314ecf1722917d961d719af30b8.mp4) (32.1 MB mp4 zip)
-*   [2000 World Championships Finals: Bob Maher vs. Jon Finkel](http://webcast2.wizards.com/archives/Finkel/Worlds%202000,%20Individuals%20-%20ESPN%202%20Broadcast-3_WM9_256Kbps.wmv.zip) (37 MB WMP zip)
+*   [2000 World Championships Finals: Bob Maher vs. Jon Finkel](https://media.ormos.uk/db/87/db8737a3a4312f3fa28a98dbd7c32f501c5dcf77ffa34472e8693a8eaadd2d53.mp4) (37 MB WMP zip)
 *   [2003 Yokohama Masters Series Final: Bob Maher vs. Gabriel Nassif, Part I](https://media.ormos.uk/da/57/da5762890a9c28a8f65f9349684d76e6b19721895fce6de5a961632f1de802f4.mp4) (22.1 MB mp4 zip)
 *   [2003 Yokohama Masters Series Final: Bob Maher vs. Gabriel Nassif, Part II](https://media.ormos.uk/10/f4/10f4df6c2f5bc09d3dbdfd51d272c6e826e631b6f5355cf002519ae4ef5beb5c.mp4) (23.9 MB mp4 zip)
 

@@ -186,11 +186,11 @@ William Jensen 2-Anthony Justice 0
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-jensen_william.dec)
+[](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-jensen_william.dec)
+[](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-jensen_william.dec)
+[](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__counter_burn">
 <h2>GP Milwaukee Top 64: Counter Burn</h2>

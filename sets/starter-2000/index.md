@@ -51,7 +51,7 @@ The CD-ROM includes the full **Magic: The Gathering** instructional video.
 
 Spoiler List · Checklist · Other Languages
 
-[.TXT](https://web.archive.org/web/20090603131431/https://www.wizards.com/magic/generic/cardlists/starter2000_spoiler.txt) · [.TXT](https://web.archive.org/web/20090603131431/https://www.wizards.com/magic/generic/cardlists/s2k_checklist.txt) · | coming soon |
+[.TXT](https://media.ormos.uk/94/a5/94a5ef9b55d40ddd3c147926cf0b317e6e9b668da5c5ba7683e44a6903f3e3d0.txt) · [.TXT](https://media.ormos.uk/ef/93/ef93d49eab76df613c09d2bfd8861c80868df7ff1980afdcf1708e7519569b0b.txt) · | coming soon |
 
 ## Famous Cards
 

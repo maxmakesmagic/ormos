@@ -25,7 +25,7 @@ supplemental_sources:
 
 The city of Bryce is being watched by unfriendly eyes. A mysterious prophesy, a desperate wizard, and an extraordinary tiger man are somehow caught up in the city's destiny. One man must race against time to understand how -- and why -- or risk the enslavement of his people.
 
-[Read a sample chapter (PDF)](https://web.archive.org/web/20040106080438/http://shadow.wizards.com/books/magic/samples/TSR21803.pdf) | [Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040808/http://www.wizards.com/books/downloads/products_magicnovel_880930000.zip)
+[Read a sample chapter (PDF)](https://media.ormos.uk/fc/fb/fcfb96de165e145afd6408982318a6c777d81c3add746df844cc1074e2d6e695.pdf) | [Read a sample chapter (ZIP)](https://media.ormos.uk/73/ed/73ed650e55dde910b17c2a95f7362c6c7e49d67b680c754b5a5210d727ca6650.zip)
 
 | Book | Johan |
 |---|---|

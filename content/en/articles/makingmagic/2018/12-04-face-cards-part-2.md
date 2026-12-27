@@ -210,7 +210,7 @@ Until then, may you have fun playing one of the *Weatherlight* crew.
 
 In this podcast, I talk about the various ways we create *Magic* mechanics to answer the question "Where do mechanics come from?"
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork593_mechanicinspirations_3m4U19dO.mp3)
+[Download MP3 Format](https://media.ormos.uk/02/55/025552b7fa8a0edcb5875443708298bbb5ca1132cb7b1114d32b747289a9d789.mp3)
 
   
 
@@ -224,8 +224,8 @@ In this podcast, I talk about the various ways we create *Magic* mechanics to an
 
 This is the first of ten guild podcasts. I'll be doing five now and five when *Ravnica Allegiance* comes out. In this one, I talk about how we first created Dimir and the three guild mechanics.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork594_dimir_0Oi72oPl.mp3)
+[Download MP3 Format](https://media.ormos.uk/b1/f9/b1f9d367adcbe23429b9832c7f301fb4c90977d08db7ece1db3da0d2a30099cb.mp3)
 
-*   [**Episode 592**](https://media.wizards.com/2018/podcasts/magic/drivetowork592_CAPS_W3rDy2oO.mp3) CAPS
-*   [**Episode 591**](https://media.wizards.com/2018/podcasts/magic/drivetowork591_guildsofravnica_u10qxALu.mp3) *Guilds of Ravnica*
-*   [**Episode 590**](https://media.wizards.com/2018/podcasts/magic/drivetowork590_lettinggo_6YuSlo0.mp3) Letting Go
+*   [**Episode 592**](https://media.ormos.uk/66/cc/66ccc24d904f8a6f3242ac15d31e7cf558a7fd865b7c2f4bb5647aa14ab3d52d.mp3) CAPS
+*   [**Episode 591**](https://media.ormos.uk/2c/a2/2ca21dc1410c058e69a36af4ab4021ab7857835cd574ef96e23d75094d81425f.mp3) *Guilds of Ravnica*
+*   [**Episode 590**](https://media.ormos.uk/97/7d/977d0c69da40587781843857ba58a9d923fba128aab2954a4226e894db9aaf2c.mp3) Letting Go

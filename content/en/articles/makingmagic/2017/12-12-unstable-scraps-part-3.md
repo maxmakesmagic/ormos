@@ -260,7 +260,7 @@ Until then, please, please, please give *Unstable* a try. It's a really fun set.
 
 In this podcast, I talk all about the history of the kicker mechanic, from its start in *Invasion* to modern day.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork494_kicker.mp3)
+[Download MP3 Format](https://media.ormos.uk/57/19/57196ca20e24443b062ac80114541a2b842e1c0706d2d1d79c96461600ea25f6.mp3)
 
  
 
@@ -272,8 +272,8 @@ In this podcast, I talk all about the history of the kicker mechanic, from its s
 
 Last year, R&D changed the structure of how we make *Magic* cards. In this podcast, I explain the change and introduce the three new parts of *Magic* design in R&D.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork495_visionset-playdesign.mp3)
+[Download MP3 Format](https://media.ormos.uk/75/30/7530e95049a32a9abeccef693bf588ef56e68bd7a73cca676368e94c14373976.mp3)
 
-*   [**Episode 493**](http://media.wizards.com/2017/podcasts/magic/drivetowork493_20lessons_challenging-players.mp3) 20 Lessons: Challenging Players (21.0 MB)
-*   [**Episode 492**](http://media.wizards.com/2017/podcasts/magic/drivetowork492_printing.mp3) Printing (22.1 MB)
-*   [**Episode 491**](http://media.wizards.com/2017/podcasts/magic/drivetowork491_beingspokesperson.mp3) Being Spokesperson (21.8 MB)
+*   [**Episode 493**](https://media.ormos.uk/e5/7d/e57de972cacde896d06a46fa7f5647eb86d9c643e0d41be42346df0a17202a06.mp3) 20 Lessons: Challenging Players (21.0 MB)
+*   [**Episode 492**](https://media.ormos.uk/01/c0/01c086f3aef33f3161cad75e33110c72d86d1c66d450860ceaaa37d83d67c10c.mp3) Printing (22.1 MB)
+*   [**Episode 491**](https://media.ormos.uk/40/03/4003bd569191647ca15b0b85c11e81cdac9082713ad171e413f3d2224ab3faeb.mp3) Being Spokesperson (21.8 MB)

@@ -209,10 +209,10 @@ This is the tenth and final podcast in my "10 Things Every Game Needs" series. I
 
 This is another in my "Lessons Learned" series where I talk about the design lessons I got from sets I led. Today, I talk about the first set I co-led (with Mark Gottlieb), *Gatecrash*.
 
-*   [**Episode 285**](http://media.wizards.com/2015/podcasts/magic/drivetowork285_lessonslearnedgatecrash.mp3) Lessons Learned—Gatecrash (15.9 MB)
-*   [**Episode 284**](http://media.wizards.com/2015/podcasts/magic/drivetowork284_10thingshook.mp3) 10 Things Every Game Needs—Hook (17.4 MB)
-*   [**Episode 283**](http://media.wizards.com/2015/podcasts/magic/drivetowork283_20years.mp3) 20 Years Later (17.0 MB)
-*   [**Episode 282**](http://media.wizards.com/2015/podcasts/magic/drivetowork282_mostaskedquestions.mp3) Most Asked Questions (17.9 MB)
-*   [**Episode 281**](http://media.wizards.com/2015/podcasts/magic/drivetowork281_socialmedia.mp3) Social Media (16.7 MB)
+*   [**Episode 285**](https://media.ormos.uk/45/1b/451b23bb8ab826f2e222b7080c1e20fd06dd17c428159eee4784ce796c8bf440.mp3) Lessons Learned—Gatecrash (15.9 MB)
+*   [**Episode 284**](https://media.ormos.uk/77/ad/77adce81bd8aff9b9be55bf7a9337e524c29969a162ca774e059fdcf6ba95436.mp3) 10 Things Every Game Needs—Hook (17.4 MB)
+*   [**Episode 283**](https://media.ormos.uk/b2/f8/b2f8d19864e33efef70238373fa766f484131919b772d02d493a27c28b494ecd.mp3) 20 Years Later (17.0 MB)
+*   [**Episode 282**](https://media.ormos.uk/1f/f5/1ff5751fa54bee420208f6cc92093a096864a8a993838b1f8d57148c4bbb294b.mp3) Most Asked Questions (17.9 MB)
+*   [**Episode 281**](https://media.ormos.uk/fc/f8/fcf835cc6269c3db2fc5a8193a738aafdacf2e3e53780bf3e748db9668d4363a.mp3) Social Media (16.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

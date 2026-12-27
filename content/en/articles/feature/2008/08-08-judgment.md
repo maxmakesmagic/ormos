@@ -115,7 +115,7 @@ Deep within the Krosan Forest, the final showdown for the Mirari will begin. Not
 
 #### Faqs
 
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_JUD_FAQ.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf)
 
 (For the Judgment FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

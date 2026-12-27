@@ -8,7 +8,7 @@ The Phyrexian invasion of Dominaria reaches a climactic conclusion.
 
 Urza Planeswalker has spent 3,000 years preparing for this very moment -- the finale to the bloody Phyrexian invasion. He stands ready to find out if all of his planning, training, and stockpiling will pay off. *Apocalypse* will be an all-out war where even heroes must pay the ultimate price.
 
-[Read the first chapter (PDF)](https://web.archive.org/web/20010519082648/http://www.wizards.com/magic/expert/apocalypse/ap_samplechapter.pdf)
+[Read the first chapter (PDF)](https://media.ormos.uk/bd/92/bd92ab67dad1e1f95b397ac998c355eb5b115c4154ecbdf1565e561ab40dc7f6.pdf)
 
 [Apocalypse Novel Summary](/sets/apocalypse/story)
 

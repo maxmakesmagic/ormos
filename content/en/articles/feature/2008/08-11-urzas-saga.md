@@ -61,7 +61,7 @@ render_recovery: []
 
 ### New Features
 
-Learn the answers to your new rules questions in the [Urza's Saga FAQ](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_MTGUZFAQ_20100324.rtf). (**Updated March 2010**)
+Learn the answers to your new rules questions in the [Urza's Saga FAQ](https://media.ormos.uk/dd/52/dd52d46f51b24f9ff0514c36905b1296237264d017c674bfad775a4d677ed910.rtf). (**Updated March 2010**)
 
 Explore the [new rules and card abilities](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/Urzas_Saga/UZ_Rules.asp) appearing in *Urza's Saga*.
 

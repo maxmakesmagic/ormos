@@ -203,7 +203,7 @@ Ce format est très présent en tournois, avec une saison de Pro Tour Qualifier 
 
 **Classements** : Les tournois officiels Wizards of the Coast sont homologués, et les résultats individuels sont gardés et classés par la DCI. Les tournois en format Bloc, Standard et Étendu sont réunis dans le classement format 'Construit', et les tournois Vintage et Legacy sont en classement dit 'Éternel'. Les tournois en ligne on leur propre classement distinct.
 
-Les informations officielles peuvent être téléchargées dans les [règles de tournoi](https://web.archive.org/web/20070120000000/http://www.wizards.com/dci/downloads/MTG_FLR_1Dec06_EN.txt). 
+Les informations officielles peuvent être téléchargées dans les [règles de tournoi](https://media.ormos.uk/7e/f0/7ef0867e5facf158f7d41c313dc4a5c9092ba261a16224c3fd3b9883c59e3355.txt). 
 
 on se retrouve la semaine prochaine, où je vous parlerai des différents types de decks Construits.
 

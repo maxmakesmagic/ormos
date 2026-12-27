@@ -71,7 +71,7 @@ Everything you need in one ready-made deck. The 60-card deck includes a strategi
 
 **Languages:** English, German, Spanish, French, Italian, Portugese (Brazil), Japanese, Chinese Traditional Korean
 
-[FAQ](https://web.archive.org/web/20160707014454/http://archive.wizards.com/dci/downloads/MTGST_FAQ_02242009.rtf)
+[FAQ](https://media.ormos.uk/22/f6/22f6b36ad2cc2d2e76b09b3413eebe578b0a69973163030e2d91b9ed0717d131.rtf)
 
 **Design Team:** Mike Elliott (lead), Bill Rose, Mark Rosewater  
 **Development Team:** Mike Elliott (lead), William Jockusch, Bill Rose, Mark Rosewater, Henry Stern

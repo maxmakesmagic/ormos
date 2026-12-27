@@ -55,6 +55,6 @@ Day 1 Pictures \[ [1](https://web.archive.org/web/20201022211057/http://archive.
 
 [Day 2 Pictures](https://web.archive.org/web/20201022211057/http://archive.wizards.com/eventarticle.asp?event=GPMANILA99&name=scenes6)
 
-[Draft - Top 8 Players](https://web.archive.org/web/20201022211057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=GPMANILA99/images/Top8draft.MPG) (568K MPEG)
+[Draft - Top 8 Players](https://media.ormos.uk/2c/aa/2caaa18b7e955c7d610216ba5b1d689d4335cdb0ac5e6359cacdb4592f2bd11c.mp4) (568K MPEG)
 
-[Ron Spears movie](https://web.archive.org/web/20201022211057/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=GPMANILA99/images/ronspears1.MPG) (720K MPEG)
+[Ron Spears movie](https://media.ormos.uk/f6/45/f6456d5ddfb0ac3b0c9e5333ebc8ed114d090538e772547e852a9d67353d011a.mp4) (720K MPEG)

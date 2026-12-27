@@ -68,7 +68,7 @@ render_recovery:
   - srittau@jroger.in-berlin.de
   occurrences: 1
 ---
-**Note:** This article is based on the [March 2008 Penalty Guide](https://web.archive.org/web/20080416000000/http://www.wizards.com/dci/downloads/dci_pg_080301.doc).
+**Note:** This article is based on the [March 2008 Penalty Guide](https://media.ormos.uk/99/be/99bef41e4fb8e0e7d58288acbc60849c848b4622d81eb4abd9a2f0b23f8a4e5c.doc).
 
 ![missed trigger flowchart](http://archive.wizards.com/dci/judge/images/20080416a_missed_trigger.png) The current Penalty Guide contains a rather sophisticated but also complex section for Missed Trigger infractions. This article aims to clear up the section and provide an "algorithm" for determining the correct remedy. Please have a look at the flowchart on the right. It might look a bit intimidating at first, but the basic principle is simple. Once you get the hang of it, determining the correct resolution of a Missed Trigger situation should be easy. Of course, this chart can't help you in your investigation of a situation which you have to do before you apply any penalties and remedies. This chart is only used for the last step after you've determined the infraction to be Game Play Error—Missed Trigger.
 

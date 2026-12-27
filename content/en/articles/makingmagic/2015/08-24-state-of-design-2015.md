@@ -251,8 +251,8 @@ This is part one of a seven-part series on the design of *Khans of Tarkir*.
 
 This is part two of a seven-part series on the design of *Khans of Tarkir*.
 
-*   [**Episode 255**](http://media.wizards.com/2015/podcasts/magic/drivetowork255_khansoftarkirpart2.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)
-*   **[Episode 254](http://media.wizards.com/2015/podcasts/magic/drivetowork254_khansoftarkirpart1.mp3)** *Khans of Tarkir*, Part 1 (14.2 MB)
-*   [****Episode 253****](http://media.wizards.com/2015/podcasts/magic/drivetowork253_redwhite.mp3) Red-White (13.9 MB)
-*   [********Episode 252********](http://media.wizards.com/2015/podcasts/magic/drivetowork252_blockinspirationspart2.mp3) Block Inspirations, Part 2 (15.9 MB)
-*   [**Episode 251**](http://media.wizards.com/2015/podcasts/magic/drivetowork251_blockinspirationspart1.mp3) Block Inspirations, Part 1 (14.6 MB)
+*   [**Episode 255**](https://media.ormos.uk/80/7d/807d79f46958788ace2776221c227683509d1190a3fe0b8abfc747e41951419b.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)
+*   **[Episode 254](https://media.ormos.uk/68/54/68540611fdcc565586c8564e26b31364a420ae6c09550688baee358364eb69e1.mp3)** *Khans of Tarkir*, Part 1 (14.2 MB)
+*   [****Episode 253****](https://media.ormos.uk/26/0f/260f9b23816518a7e978981cf95a8a7c45591641341160eb38113dc764752175.mp3) Red-White (13.9 MB)
+*   [********Episode 252********](https://media.ormos.uk/3c/f6/3cf679996067d47d973b831942ee064f0d7c68b7af9ba9d2fe20a466374cc060.mp3) Block Inspirations, Part 2 (15.9 MB)
+*   [**Episode 251**](https://media.ormos.uk/12/03/120316dfdf1adefd071cdcb674e7d47273ceda36fdebe6ab74da508e8786ae57.mp3) Block Inspirations, Part 1 (14.6 MB)

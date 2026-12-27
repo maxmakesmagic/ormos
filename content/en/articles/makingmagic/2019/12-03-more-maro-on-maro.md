@@ -182,7 +182,7 @@ Until then, may you ask yourself some hard-hitting questions.
 
 I'm trying something new, what I'm calling a cluster podcast, where I pick a topic and talk about a whole bunch of little topics in that category. For my first cluster podcast, I have chosen to talk about food.
 
-[Listen and read the transcript](/podcasts/2efb9acd1261319a3c30ca1f1d2b42b5f6f827253301acfab33eae27d1f63d9b) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork693_foodcluster_bv6Yd9Ud.mp3)
+[Listen and read the transcript](/podcasts/2efb9acd1261319a3c30ca1f1d2b42b5f6f827253301acfab33eae27d1f63d9b) · [Download MP3 Format](https://media.ormos.uk/2e/fb/2efb9acd1261319a3c30ca1f1d2b42b5f6f827253301acfab33eae27d1f63d9b.mp3?download=1)
 
   
 
@@ -194,8 +194,8 @@ I'm trying something new, what I'm calling a cluster podcast, where I pick a top
 
 What are the 50 words that show up in the most *Magic* card titles? In this podcast, I go through that list and talk a bit about how we name cards.
 
-[Listen and read the transcript](/podcasts/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork694_triviatop50words_jDhe92y7.mp3)
+[Listen and read the transcript](/podcasts/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984) · [Download MP3 Format](https://media.ormos.uk/e4/fa/e4fa97351a28e801d4196f53ede82430f0ad8fa6dbab5b98177a51402b852984.mp3?download=1)
 
-*   [**Episode 692**](/podcasts/6d490d94f81af663431336b6c953d4b2c00c027ef6984e27e2c8337479db5ee0) *Throne of Eldraine* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork692_eldcardspart4_HjdU97Ty.mp3)
-*   [**Episode 691**](/podcasts/2bda7dd4059e74573849350265c43443e54add42358390a5acbdaa360955b69b) *Throne of Eldraine* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork691_eldcardspart3_w72YuuD2.mp3)
-*   [**Episode 690**](/podcasts/f18e83d0bf5b21193e147c1fa06db53a58ee8ca50b74b379946d56bca557bee0) The Priority Problem · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork690_thepriorityproblem_Ihfy74De.mp3)
+*   [**Episode 692**](/podcasts/6d490d94f81af663431336b6c953d4b2c00c027ef6984e27e2c8337479db5ee0) *Throne of Eldraine* Cards, Part 4 · [MP3](https://media.ormos.uk/6d/49/6d490d94f81af663431336b6c953d4b2c00c027ef6984e27e2c8337479db5ee0.mp3?download=1)
+*   [**Episode 691**](/podcasts/2bda7dd4059e74573849350265c43443e54add42358390a5acbdaa360955b69b) *Throne of Eldraine* Cards, Part 3 · [MP3](https://media.ormos.uk/2b/da/2bda7dd4059e74573849350265c43443e54add42358390a5acbdaa360955b69b.mp3?download=1)
+*   [**Episode 690**](/podcasts/f18e83d0bf5b21193e147c1fa06db53a58ee8ca50b74b379946d56bca557bee0) The Priority Problem · [MP3](https://media.ormos.uk/f1/8e/f18e83d0bf5b21193e147c1fa06db53a58ee8ca50b74b379946d56bca557bee0.mp3?download=1)

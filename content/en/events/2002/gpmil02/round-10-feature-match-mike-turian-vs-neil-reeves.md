@@ -503,7 +503,7 @@ Neil Reeves 2-Mike Turian 0.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051201161255/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -563,4 +563,4 @@ Neil Reeves 2-Mike Turian 0.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051201161255/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)

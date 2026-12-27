@@ -54,16 +54,16 @@ The *Odyssey* expansion includes randomly inserted foil-finished premium cards i
 - **Threshold** - cards get bigger and better with at least 7 cards in graveyard.
 
 **Official Odyssey FAQ**\
-Have questions about the new mechanics? In a rules quandry? Check out the [Odyssey Frequently Asked Questions](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/expert/odyssey/OdysseyFAQ.txt).
+Have questions about the new mechanics? In a rules quandry? Check out the [Odyssey Frequently Asked Questions](https://media.ormos.uk/ea/a9/eaa937d56eb6d50175200635c28ecbedeb2e1ec0cf522d51fbd44fa067bed1dd.txt).
 
 <img class="archive-float-left" src="https://i.ormos.uk/7f/74/7f74fef3c4e2127a03d90c55d117892906fe5d6d994c91576988d19d3cd93e79.jpg" width="50" height="82" alt="Odyssey novel">[Odyssey](/sets/odyssey/story)\
-Read the story summary and download a [sample chapter](https://web.archive.org/web/20040830212025/http://www.wizards.com/books/magic/samples/WTC21900.pdf) of the novel by Vance Moore.
+Read the story summary and download a [sample chapter](https://media.ormos.uk/09/0a/090a756a84347c5bf3b0bbe8291f71668999ff65ce963f32a9cfd7c01615e1b1.pdf) of the novel by Vance Moore.
 
 ## Cardlists
 
-[EN Spoiler (txt)](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/generic/cardlists/od_spoiler_en.txt)
+[EN Spoiler (txt)](https://media.ormos.uk/c8/ea/c8ea292b08a94bfd6fda49cd1a361d55def0cb7ad26de31b47c6935d67e5ea69.txt)
 
-| [EN Checklist (txt)](https://web.archive.org/web/20070930070521/http://www.wizards.com/magic/generic/cardlists/od_checklist_en.txt)
+| [EN Checklist (txt)](https://media.ormos.uk/4d/e8/4de814aa21ad3f59b8770b2f2b2a7173a71f1f003fa1f7495d98c8ac1f51fe52.txt)
 
 ## Theme Decks
 

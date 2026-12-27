@@ -71,7 +71,7 @@ That's for our entrenched fans. For those of you just starting out, we have anot
 
 [![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-Kindle-Button.png)](https://web.archive.org/web/20151210000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-Kindle.mobi)
 
-[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://web.archive.org/web/20151210000000/http://media.wizards.com/2015/downloads/ebooks/Level-One-iBooks.epub)
+[![](http://media.wizards.com/2015/images/daily/ARC20151210_L1-iPad-Button.png)](https://media.ormos.uk/c1/ae/c1ae490c52ee74e069a0070061032b3e138449bbe9b38bf934c3b753fc122e8b.epub)
 
 Additionally, there might be a few surprises, both on DailyMTG and around the internet. Tomorrow marks the start of the [World *Magic* Cup](https://web.archive.org/web/20151210000000/http://magic.wizards.com/en/content/2015-world-magic-cup-event-information), and with that will come some hints and surprises about what we've got in store for 2016, including, yes, some *Oath of the Gatewatch* information.
 

@@ -115,7 +115,7 @@ The Kastle-Lauer match took longer, as Kastle was able to trade creatures, killi
   
  After David Humpherys took advantage of Randy Buehler's poor start in game two, it was down to the third game between the two of them to decide the match between the teams. Randy played a third-turn Thornwind Faeries, only to have it countered by the only Miscalculation in Humphery's deck. On Humphery's turn, he played his own Thornwind Faeries.
 
-[Video Clip of Randy Buehler vs. David Humpherys](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=PTDC99/BuehlerHumphery.MPG) The game was long and complex, with moves and counter-moves by both players. To kill a Buehler Bouncing Beebles (3/4), Humpherys waited until it attacked, pumped it up to 4/5 with his Angelic Page, and played Radiant's Judgement on it. Unfortunately for him, Buehler played Snap, returning the Beebles to his hand, and played them again right away. In the end, Humpherys squeaked out a win in the five extra turns given at the end of timed play.
+[Video Clip of Randy Buehler vs. David Humpherys](https://media.ormos.uk/58/b2/58b2aaced1bdbba68ba49706d9d3b07b8dc4ce7e5386ca2b9f229d8ecb8841aa.mp4) The game was long and complex, with moves and counter-moves by both players. To kill a Buehler Bouncing Beebles (3/4), Humpherys waited until it attacked, pumped it up to 4/5 with his Angelic Page, and played Radiant's Judgement on it. Unfortunately for him, Buehler played Snap, returning the Beebles to his hand, and played them again right away. In the end, Humpherys squeaked out a win in the five extra turns given at the end of timed play.
 
 ![](https://i.ormos.uk/79/b0/79b0b989fb20fedf88205397ef3b686e05ad3a2fe439275632bf780b8bfca403.jpg)
 

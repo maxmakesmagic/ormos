@@ -27,7 +27,7 @@ supplemental_sources:
 
 [Decklist](#decklist) · [Strategy](#strategy)
 
-[Download Turnaround.xml](http://www.wizards.com/magic/expert/prophecy/Turnaround.xml) for *Magic: Interactive Encyclopedia*.
+[Download Turnaround.xml](https://media.ormos.uk/6e/4a/6e4ac7e4ceb4c781faf7d57b18d35cba9951736a1a0ddbd6f843fb693c95f939.xml) for *Magic: Interactive Encyclopedia*.
 
 <h3 id="decklist">Decklist</h3>
 
@@ -83,7 +83,7 @@ The biggest weakness of the **Turnaround** deck is its vulnerability to big crea
 
 ### Interactive Encyclopedia Owners: Free Download
 
-1. [RIGHT CLICK HERE](http://www.wizards.com/magic/expert/prophecy/Turnaround.xml) &amp; save the Turnaround.xml file to your computer
+1. [RIGHT CLICK HERE](https://media.ormos.uk/6e/4a/6e4ac7e4ceb4c781faf7d57b18d35cba9951736a1a0ddbd6f843fb693c95f939.xml) &amp; save the Turnaround.xml file to your computer
 2. then import the *Turnaround* deck via the Deckbox to play with this deck right now!
 
 Note: This deck requires the [Prophecy Upgrade Patch](https://web.archive.org/web/20000902223927/http://www.wizards.com/electronic/mtg_downloads.asp).

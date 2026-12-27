@@ -37,7 +37,7 @@ archive_source:
   sha256: 1195cabdf5700bb47fdcd4e4df4c13792facb5561eaffc8e75556363b39b9d0e
 render_recovery: []
 ---
-[**Episode 167**](http://media.wizards.com/2014/podcasts/magic/drivetowork167_onslaughtpart4.mp3): *Onslaught, Part 4* (13.0 MB)
+[**Episode 167**](https://media.ormos.uk/b4/f1/b4f1c9689eae8125ae982641df277cf57655f0deafe6b5d0500ffb84df82e1b4.mp3): *Onslaught, Part 4* (13.0 MB)
 
 This week's podcast is Part 4 of my six-part series on the design of *Onslaught*.
 

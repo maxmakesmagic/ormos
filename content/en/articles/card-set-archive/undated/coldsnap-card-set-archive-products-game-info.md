@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish, German
 
-[FAQ](https://web.archive.org/web/20160718094225/https://archive.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)
+[FAQ](https://media.ormos.uk/9e/5f/9e5f93c2f82b5e99bf7ec4ef739eba9ad1c64fb1ceda2dd1d3f9336fda98083f.doc)
 
 **Game Design:** Bill Rose (lead), Aaron Forsythe, Devin Low, and Mark Rosewater, with special thanks to Skaff Elias, Jim Lin, Chris Page, and Dave Pettey
 
@@ -99,6 +99,6 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP Q&A](/en/articles/feature/2005/10-26-coldsnap-q-a) [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP FAQ](https://web.archive.org/web/20160718094225/http://archive.wizards.com/dci/downloads/CSPFAQ061406_EN.doc)
+[![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP Q&A](/en/articles/feature/2005/10-26-coldsnap-q-a) [![](https://i.ormos.uk/79/22/792236ea87bd1a0ec3514b039cfd76e752c8f01eedee081036fb190d129fb582.png)COLDSNAP FAQ](https://media.ormos.uk/9e/5f/9e5f93c2f82b5e99bf7ec4ef739eba9ad1c64fb1ceda2dd1d3f9336fda98083f.doc)
 
 </div>

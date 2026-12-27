@@ -32,8 +32,8 @@ There is no calm before the storm There is only *Tempest* Released in October of
 
 ## Cardlists & FAQs
 
-- [Spoiler List](https://web.archive.org/web/20070505051105/http://www.wizards.com/magic/generic/cardlists/Tempest.txt)
-- [Checklist](https://web.archive.org/web/20070505051105/http://www.wizards.com/magic/generic/cardlists/Tempest_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/5d/86/5d862241a5a8d832b53e880b8f07b395ecfd30535bc987708d268e64b140dc6a.txt)
+- [Checklist](https://media.ormos.uk/aa/0c/aa0c9e2b7ece4e11a9ecf3cadcf02148cd2a62e2821a29ca274c1412ded763d5.txt)
 - [FAQ](https://web.archive.org/web/20070505051105/http://www.wizards.com/magic/expert/Tempest/Tempest_FAQ.asp)
 - [Checklist](https://web.archive.org/web/20070505051105/http://www.wizards.com/magic/generic/cardlists/Tempest_German.html) (German)
 - [Checklist](https://web.archive.org/web/20070505051105/http://www.wizards.com/magic/generic/cardlists/Tempest_Spanish.html) (Spanish)

@@ -309,10 +309,10 @@ Until then, may you be blessed with choices.
 
 I've already done three podcasts talking about the design of *Innistrad* (episodes [19](https://media.ormos.uk/56/78/56782509a4563c29c44d9044a9cb2067ccd27fc256408edc67263ccacf7fd324.mp3), [20](https://media.ormos.uk/71/47/7147ec92368a7b8f98fb84531bbc9f7c392bb418aa8734b6f1844e648dd7008a.mp3), & [21](https://media.ormos.uk/ad/83/ad83562258f42b33cc2f9f30ed5f50a7a88d96514eb6b31dce038f08fe3ac84b.mp3)) **,** but that was before I started running through the cards and telling stories, so these two podcasts are parts 1 and 2 of a 5-part series on card-by-card stories of *Innsitrad* cards.
 
-*   [**Episode 217** ](http://media.wizards.com/2015/podcasts/magic/drivetowork217_innistradcardspart2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)
-*   ****[Episode 2](http://media.wizards.com/2015/podcasts/magic/drivetowork216_innistradcardspart1.mp3)**[**16**](http://media.wizards.com/2015/podcasts/magic/drivetowork216_innistradcardspart1.mp3)** *Innistrad* Cards, Part 1 (16.0 MB)
-*   **[Episode 215](http://media.wizards.com/2015/podcasts/magic/drivetowork215_traveling.mp3)** Traveling  (14.3 MB)
-*   **[Episode 214](http://media.wizards.com/2015/podcasts/magic/drivetowork214_2008.mp3)** 2008 (14.1 MB)
-*   [**Episode 213** ](http://media.wizards.com/2015/podcasts/magic/drivetowork213_10thingscatchup.mp3)10 Things Every Game Needs (14.0 MB)  
+*   [**Episode 217** ](https://media.ormos.uk/8a/b3/8ab36ebf0790907b68bc301bcd78cdf905a48344577154d80e0574b21dd25fd2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)
+*   ****[Episode 2](https://media.ormos.uk/1a/39/1a39a4fce39e02e1022a3c6f7e7184b7d2537414c52a77da71f11dd47d55aa34.mp3)**[**16**](https://media.ormos.uk/1a/39/1a39a4fce39e02e1022a3c6f7e7184b7d2537414c52a77da71f11dd47d55aa34.mp3)** *Innistrad* Cards, Part 1 (16.0 MB)
+*   **[Episode 215](https://media.ormos.uk/0d/6c/0d6c51378c924914e99d89a1986e6f297b7441c57f79cfbb9f0efe9c85f24987.mp3)** Traveling  (14.3 MB)
+*   **[Episode 214](https://media.ormos.uk/0b/84/0b8452b4cc8b7a801144c218994d70a238b658092f51ca063f52340b2424b4ec.mp3)** 2008 (14.1 MB)
+*   [**Episode 213** ](https://media.ormos.uk/3d/92/3d929978e04305a257102d0d7316ec45a3e15df5e13bd9d867fd15ea10049845.mp3)10 Things Every Game Needs (14.0 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

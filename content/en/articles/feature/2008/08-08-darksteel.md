@@ -83,13 +83,13 @@ Glissa, Bosh, and Slobad must flee across the harsh world of Mirrodin, running f
 
 #### Cardlists
 
-*   [*Darksteel* Spoiler List](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/darksteel_spoiler_en.txt)
-*   [*Darksteel* Checklist](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/darksteel_checklist_en.txt)
+*   [*Darksteel* Spoiler List](https://media.ormos.uk/65/f3/65f337f0f50758f3bf60f06280c4257c1bbbb938da8e0509f4f79df1e233a7b5.txt)
+*   [*Darksteel* Checklist](https://media.ormos.uk/3c/fa/3cfa8ff94794db61aa3ff6c13cb4e3908386c8e0d8b942af5c6c488c05efcb77.txt)
 
 #### Faqs
 
 *   [Online FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions)
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/dci/downloads/DarksteelFAQ012204.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/c3/53/c35399992fc709aaa7fef178fc72473f647ee544e1aa65180df884a063d02da5.rtf)
 
 (For the Darksteel FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

@@ -208,7 +208,7 @@ Until then, may you have as much fun playing *Ravnica Allegiance* as we had maki
 
 This podcast is about how we design factions and build sets around them.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork601_factions_iL13Bd67.mp3)
+[Download MP3 Format](https://media.ormos.uk/b8/e9/b8e9c6c0954c3fa16ec82a33d52d2c3f46b346d7b229496b925530b33c40fb43.mp3)
 
   
 
@@ -222,8 +222,8 @@ This podcast is about how we design factions and build sets around them.
 
 This is another in my "*Magic* Evolution" series that goes through sets and explains the innovations of each expansion. This podcast is about the original *Ravnica* block.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork602_magicevolutionpart7_kI0451jD.mp3)
+[Download MP3 Format](https://media.ormos.uk/c4/9d/c49da7134b85c58451c56e706737ce384e1764a9e1a4cd6cb82708e10efaa3aa.mp3)
 
-*   [**Episode 600**](https://media.wizards.com/2018/podcasts/magic/drivetowork600_conventions_kmLyuR45.mp3) Conventions
-*   [**Episode 599**](https://media.wizards.com/2018/podcasts/magic/drivetowork599_boros_i1LotYu3.mp3) Boros
-*   [**Episode 598**](https://media.wizards.com/2018/podcasts/magic/drivetowork598_golgari_84YywC89.mp3) Golgari
+*   [**Episode 600**](https://media.ormos.uk/13/ee/13eeaab40054561d03bc139ee7e727cbca3e5b384961bc0b4f361f19f84cc641.mp3) Conventions
+*   [**Episode 599**](https://media.ormos.uk/f7/30/f730a42c157aa86fb51620e4e74115a90ae6eb620754b3847c0d5531c26868f9.mp3) Boros
+*   [**Episode 598**](https://media.ormos.uk/91/7e/917ee95132ea79ebd4bea42799addec6bbf5ae5360379fa4f4e8927f0cf7c326.mp3) Golgari

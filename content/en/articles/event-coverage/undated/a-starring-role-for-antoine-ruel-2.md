@@ -54,15 +54,15 @@ render_recovery:
 
 ### Sunday Webcast
 
-*   Finals: [101 MB zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_final.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_final.wmv.torrent)
-*   Semfinals, Part I: [75 MB zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_sf1.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_sf1.wmv.torrent)
-*   Semifinals, Part II: [84 MB zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_sf2.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_sf2.wmv.torrent)
-*   Quarterfinals, Part I: [80 MB zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_qf1.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_qf1.wmv.torrent)
-*   Quarterfinals, Part II: [60 MB zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_qf2.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_qf2.wmv.torrent)
-*   Top 8 Preview: [24 MB WMP zip](http://webcast.wizards.com/05losangeles/Sunday/ptla_pregame.wmv.zip) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_pregame.wmv.torrent)
+*   Finals: [101 MB zip](https://media.ormos.uk/29/8f/298fcdd45021bb316378e8f2cc4447327651372d7ce425a230dccd140a7b2fd4.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_final.wmv.torrent)
+*   Semfinals, Part I: [75 MB zip](https://media.ormos.uk/59/10/591072d42ca496d2d1e45877f24155a6e261d5ae14d54d5f54f77a361b111701.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_sf1.wmv.torrent)
+*   Semifinals, Part II: [84 MB zip](https://media.ormos.uk/b1/a0/b1a0146d83309b80f7d78fc9d73a2940131e5dba5c54a87e57a366223160cb74.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_sf2.wmv.torrent)
+*   Quarterfinals, Part I: [80 MB zip](https://media.ormos.uk/f2/a7/f2a7d607b146312b97ac22dfe304ba1e7dd3593922df7641fcf2630b1f71abc3.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_qf1.wmv.torrent)
+*   Quarterfinals, Part II: [60 MB zip](https://media.ormos.uk/74/18/7418b5e3962454f0b8e945f65ccf0b020d3d5266cae63bc7c379dd087d00477e.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_qf2.wmv.torrent)
+*   Top 8 Preview: [24 MB WMP zip](https://media.ormos.uk/ec/01/ec013fc3d41f2d1923df18582e713e3d708358f0f9498e498c41dca24a407b3e.mp4) | [BT](https://web.archive.org/web/20220810201540/http://webcast.wizards.com/torrents/ptla_pregame.wmv.torrent)
 
-*   [Day Three Wrap-Up](http://webcast.wizards.com/05losangeles/Sunday/day_3_wrap.wmv.zip) (9.9 MB zip)
-*   [Day Two Wrap-Up](http://webcast.wizards.com/05losangeles/Saturday/day_2_wrap.wmv.zip) (14 MB zip)
+*   [Day Three Wrap-Up](https://media.ormos.uk/d6/c6/d6c6f7ee99ac665a178ee14c4e88e56e54939983db7bf040cbe48b31c021237c.mp4) (9.9 MB zip)
+*   [Day Two Wrap-Up](https://media.ormos.uk/b6/44/b6445fd92240cbfa5951bef0dbf19737beceedcbeba489b2fc152c4acc5664bd.mp4) (14 MB zip)
 *   [Deck Clinic: Heartbeat Combo](https://media.ormos.uk/52/61/5261dce3cb60fbf1a920ba9e1ec47b10ca7876c4cb34446c6f11a0d3205e8f6b.mp4) (18 MB zip)
 *   [Play the Game, See…Bob Barker?](https://media.ormos.uk/ed/74/ed7440ada2f6cd4dda69ed416e7f14cea7bc373d1241952fc6964078caacba9f.mp4) (6.3 MB zip)
 *   [Inside the LA Lounge Life](https://media.ormos.uk/ea/9c/ea9c4914deec8af48442772a9e24a08286fbeab3013b34ee23a57a1181cc6569.mp4) (6.1 MB zip)
@@ -70,7 +70,7 @@ render_recovery:
 *   [Magic Art on Your Cellphone](https://media.ormos.uk/37/d4/37d4e4f3ee97b89f1daba6014b4e92f55bdbad3b48cc083566eb4a53c1bfda9d.mp4) (4.8 MB zip)
 *   [Olivier on Day Two](https://media.ormos.uk/e2/fe/e2feb63818d31f0a84463e5d9cbaa403c9bdbe112c4d2218967d6594557018d1.mp4) (7 MB zip)
 
-*   [Day One Wrap-Up](http://webcast.wizards.com/05losangeles/Friday/ptla_day_1_wrap.wmv.zip) (9.8 MB zip)
+*   [Day One Wrap-Up](https://media.ormos.uk/61/62/6162c394b9050415c69f083b1632046678c472d11d2ce0e0d06f301a51de06f0.mp4) (9.8 MB zip)
 *   [Mike Flores, Pro Tour Player](https://media.ormos.uk/11/2f/112f12a07fa213309121b2aa22e3984adce8b0f018e6f7279821c46424d5024e.mp4) (15 MB zip)
 *   [Deck Clinic: Elemental Bidding](https://media.ormos.uk/90/fd/90fd5846a9b0847254e1efdfd3f07ab11b2d100020e1d112d0118cf539dc41dc.mp4) (22 MB zip)
 *   [Mr. Undefeated: Craig Jones](https://media.ormos.uk/aa/48/aa48b88b6196ed6dc193735f519c06404cff23b05159d0bb372d9b7951226453.mp4) (9.3 MB zip)

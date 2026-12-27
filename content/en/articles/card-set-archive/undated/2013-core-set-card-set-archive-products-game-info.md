@@ -99,7 +99,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** M13  
 **Twitter Hashtag:** #MTGM13
 
-[2013 Core Set FAQ](/en/articles/feature/2012/07-02-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160707021155/http://media.wizards.com/images/magic/tcg/products/m13/EN_MTGM13_FAQ_20120615.doc))
+[2013 Core Set FAQ](/en/articles/feature/2012/07-02-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/18/bd/18bdab470986497fef101d79c6a0a31d0f4f969a3fd3d47613a07ef11bed2908.doc))
 
 **Initial Concept and Game Design:** Doug Beyer (lead), Aaron Forsythe, Graeme Hopkins, Ryan Miller, and Mark Purvis
 

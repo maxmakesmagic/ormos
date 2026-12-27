@@ -338,7 +338,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-bearl_ken.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -398,7 +398,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-benafel_chris.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e5/c2/e5c2821996f8f82f6e552de2bd50fb0cc80c8b283db271ffbde8661ab36f437f.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -458,7 +458,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-bernat_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/0e/d00e0b09b61967471147d57917025cf678a9fe4f9956805b6dd683f03fe6e22f.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -521,7 +521,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-bing_justin.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/3f/a5/3fa54388ecae11356a8aa63c11e833fff9ab7ee4ae59cf8cc55bf430ca3c6f6e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -582,7 +582,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-bridy_dan.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -644,7 +644,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-buffi_geno.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/4f/fb/4ffbb2bae0ef9c0c12b8760b4bf073f4d0d67527686d53d1b1bebd7bc4030c43.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Counter Burn</h2>
@@ -699,7 +699,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-burt_jarod.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/ef/60/ef60159b39d93a7e523d6e8905383c2274d30e5489690658603ef0b3ed4998a8.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -758,7 +758,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-cassell_steve.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f5/1d/f51dd75e69e734197005e28fb6e5084d8c817b0f078771b5f17f47561a682593.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -818,7 +818,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -881,7 +881,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-cooper_geddes.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cb/cf/cbcf192154c368572b1e8b8e75639c83ddfd2dbddad9582b746ea192e215d045.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -944,7 +944,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-deguzman_ray.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/fa/e5/fae58f9b058506e99922826a41abed35f05184a9cd2fb91e998e065e5bcb52df.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -1008,7 +1008,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-diesch_matt.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/72/d6/72d69fa1e2b2e3a9b352f8b42fdd3ffcdad8ed6d12dbdc6772c7e8ecf846f466.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -1069,7 +1069,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-dougherty_rob.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/75/7b/757b281bb2d7176b1725bf88486900b81588d05868681aa2ca4b4d0997487608.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -1130,7 +1130,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-douglass_morgan.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Zombie Upheaval</h2>
@@ -1188,7 +1188,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-ellis_ryan.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/82/2a/822a0416531dfc1a8c0713cbab6d210faba3c7acd134a79a15641a0889f8f5af.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: B/G Braids</h2>
@@ -1248,7 +1248,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-faulkner_brant.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/11/fb/11fb51b272f5fd07a2fbdb349a32e77b83f311de284feb22c22c7af7ac2286bb.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 3 Color Psychatog</h2>
@@ -1313,7 +1313,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-finn_william.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/9d/b4/9db419aee7c77b0b2612158baec3df916e815a54b3d1a6a0ec124e76c683050b.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Orb/Opposition</h2>
@@ -1373,7 +1373,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-flores_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/98/f5/98f558361ad65ce0767391419b92ffdb5c53b69bb98e57fa6c4663ae3a56d3db.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -1434,7 +1434,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-fox_adam.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0d/8d/0d8dbd6b3b254493e71e17ee17c88118f09e05c75c11b334de92d333608348fc.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -1494,7 +1494,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-gimelli_dominic.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/b6/db/b6db36c908c96fb85cffa278bb2833c8b61f9d414ff69d5003df107a8859429d.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -1553,7 +1553,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-godinez_gerardo.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/96/4b/964bd112bb67e1d0935704838ee602cfe64df2a4f47fb2908ba150ebf9e35025.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: R/G/U Santuary</h2>
@@ -1619,7 +1619,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-heaser_brent.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0a/b9/0ab91c524f35701067b1909e4e08a227ee56bbfb3d44097fc064fa211176347b.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -1680,7 +1680,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-hegstad_brian.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Nefarious Lich</h2>
@@ -1737,7 +1737,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-huebert_klaus.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f4/5e/f45e6e06a4c8c8b17044d8bdc85ab65106d1226342d69866d38a161c0b5e42b2.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Battle of Wits</h2>
@@ -1835,7 +1835,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-jensen_william.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Mono Black Control</h2>
@@ -1895,7 +1895,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-johnson_david.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/2b/b5/2bb52c4a35875ef4d57ec18ac8498bdc027a24a97f1be6ec689b26fdb29b0507.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -1956,7 +1956,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-johnson_matt.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e5/a7/e5a794a484a412091788c503bca816d9de60fb33ece0b71971a5c1e51850d095.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -2023,7 +2023,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-jones_trevor.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/37/b6/37b60282b2edf97e5de6212037d4fcc6406e3939182c8cb71ffb6ff9f1800a61.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Counter Burn</h2>
@@ -2078,7 +2078,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-justice_anthony.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/8a/ce/8acee9af4564a591dbe672f041409888e4ea47caac4a40033b3487de43c0841c.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Mono Black Control</h2>
@@ -2135,7 +2135,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-kesselman_eric.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/ca/db/cadb35a5c067c5adc248292b36fdfe7b0aa48d84db4f2777f362d84ba97c8973.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -2196,7 +2196,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: R/G Beats</h2>
@@ -2256,7 +2256,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-kowal_brian.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d7/00/d700374f9fbdc8ae8297fcc6c6f4e20ab83c35153ed1b1e0b4b333503152a5b1.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: B/W Millstone</h2>
@@ -2314,7 +2314,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-krakower_gary.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/81/31/81310907e413d8158c2cf329132ee1221ed20eda89757ed8fd4c76b08933e7bb.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -2377,7 +2377,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-lempicki_liz.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -2437,7 +2437,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-mckenna_tim.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/8c/ae/8caea2093714cb946d0889d80bc79845f70fbad252ee5b301bcb73d2081e8866.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 3 Color Psychatog</h2>
@@ -2502,7 +2502,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-novekoff_jeff.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a4/96/a496dc9f7cc30703a6637859312d393f8a212a87cfc9617f5590646dba422e98.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 4 Color Braids</h2>
@@ -2566,7 +2566,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-petersen_david.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cc/45/cc458e2ed8ca37bf3d9dabe42f6492640503447a8f8f79407a473035bdc96f6e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: U/G Madness</h2>
@@ -2628,7 +2628,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-prawdzik_nathaniel.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/39/ab/39abb193ba4d7038707a828519be115390cfab2ae8ea061dff7230dc9271c0ba.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -2690,7 +2690,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-pustilnik_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/02/30/023072f8ec330bb0aa8b66d367b871f957fbc0765ff99310d6e2a9357df3dabd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 3 Color Psychatog</h2>
@@ -2751,7 +2751,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-raymond_ben.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0e/80/0e806c7dd600c4fbb4a92b840b4e3428398fc29942528b34f3849d398cbd2fe6.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 3 Color Psychatog</h2>
@@ -2819,7 +2819,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -2878,7 +2878,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-reid_kyle.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f5/1d/f51dd75e69e734197005e28fb6e5084d8c817b0f078771b5f17f47561a682593.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Mono Black Control</h2>
@@ -2935,7 +2935,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-rocco_christopher.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0e/13/0e1364d0011a6a14c0c5138e0c77ebd189f0bce4a26612be64f20cb321f907a6.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -2999,7 +2999,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-rodemann_dan.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/dd/f8/ddf84ebb493123b6189a0647ec8edb54bd5ea4ea460ec530a6b916f204ac12e5.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -3060,7 +3060,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-rubin_matt.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0d/8d/0d8dbd6b3b254493e71e17ee17c88118f09e05c75c11b334de92d333608348fc.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -3120,7 +3120,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-sears_jerry.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/01/3f/013f64f9a1c3c6de4abf6a3df214f277d20bddb31f99a34c59b29ebd04eef054.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Mono Black Control</h2>
@@ -3175,7 +3175,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-slack_mark.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/97/18/9718d75847952633f957d1d66b12022ff1da0fe6c1ca3b4968f7e35a66f2df5f.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -3233,7 +3233,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-smerling_lester.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e2/77/e277407893cfb4272784692754bd518e59f306d29c4b2e1c997d76f9b9e6875d.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -3294,7 +3294,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-stark_ben.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0d/8d/0d8dbd6b3b254493e71e17ee17c88118f09e05c75c11b334de92d333608348fc.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -3355,7 +3355,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-staudenraous_josh.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/18/aa/18aa28c09467927f69ac55479b97e7084c3ec3f1882b0cdf4a6e160695557bfe.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: BUG Zombies</h2>
@@ -3417,7 +3417,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-szigeti_peter.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f6/b8/f6b8c684069c02437456712b41bd91f13a3793d77a0128a6c688888a917bcab6.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: W/U/G Enforcer</h2>
@@ -3481,7 +3481,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-taylor_dale.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c5/a1/c5a101259b6fe138d736dd8609b03ef9535fc4b92ad65ee77f94fd198d226331.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -3538,7 +3538,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -3604,7 +3604,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-topham_erik.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/b5/b9/b5b9315bcef6b391165e03280518af4ab7caa2dd80ce1826b8441a427aff47ba.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: BUG Zombies</h2>
@@ -3666,7 +3666,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-tsang_gab.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e3/e6/e3e635f5011f631cb863fd821a349d634e889107a29a733e5c9adc83e1478f49.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -3730,7 +3730,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: W/U/G Enforcer</h2>
@@ -3796,7 +3796,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-watson_brad.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/3b/fd/3bfdba3ad8f9229c71e7626628a8a1ebf41f4dd8e97fdfb508dc5ffc2e08dca6.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: W/U/G Enforcer</h2>
@@ -3861,7 +3861,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-weil_noah.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/48/e5/48e5f458d63066ab8a4f950875bb66c2b9140171b4753fb5036ed88810471b81.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: G/R Beats</h2>
@@ -3922,7 +3922,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-wheeler_alex.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/2c/66/2c66eb74545d77642433adc0ccc708126d86be57310cc10e66baa17048ac47d3.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: G/U/W Enforcer</h2>
@@ -3987,7 +3987,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-williams_brady.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/9f/b0/9fb0427fa8050c5ade26a4336a00c8e6d7b4eb9b3ce364cf4029e94d26e417e7.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -4049,7 +4049,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-willoughby_thom.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/9c/52/9c527df4f5c9b6e4b0ad73e636e73cc6c36a60f9db082571a905bc6a5639ec84.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -4112,7 +4112,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-woodward_jamie.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/fc/01/fc01fe93a6a294aef76f36409dbb22ad29ad6ad96d071072beb9eb07ce31bdda.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: RUG</h2>
@@ -4175,7 +4175,7 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-ziegler_paul.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0f/f7/0ff714bfae892822dd3af7fe5ef863cc6574d8f4b7bea6c7e938afabca3d1c24.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -4243,4 +4243,4 @@ Here are the decklists for the Top 64 competitors, sorted alphabetically by last
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702113316/http://www.wizards.com/magic/decks/gpmil02-zoz_ben.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/5e/45/5e450eaa0775f7a528d873e2bb2a43ea19fb9007e9115ba4de989a921c2f2875.dec)

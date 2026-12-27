@@ -242,7 +242,7 @@ Until then, may you conquer the rough elements of *Amonkhet*.
 
 This is first part of a three-part series on the design of *Guildpact*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork430_guildpact-pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/24/21/2421421e08375aca91c66bcd5dc59fe06f24551100a2438118ad158a624f20f8.m4a)
 
  
 
@@ -254,8 +254,8 @@ This is first part of a three-part series on the design of *Guildpact*.
 
 This is second part of a three-part series on the design of *Guildpact*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork431_guildpact-pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/33/e4/33e42ba797610f32e94ba0c5fadda748123ea540c90741bc6609fb5f6969233b.m4a)
 
-*   [**Episode 429**](http://media.wizards.com/2017/podcasts/magic/drivetowork429_planes.mp3) Planes (32.7 MB)
-*   [**Episode 428**](http://media.wizards.com/2017/podcasts/magic/drivetowork428_2015.mp3) 2015 (36.9 MB)
-*   [**Episode 427**](http://media.wizards.com/2017/podcasts/magic/drivetowork427_topdownvsbottomup.mp3) Top-Down vs. Bottom-Up (28.1 MB)
+*   [**Episode 429**](https://media.ormos.uk/55/0d/550d55087e0cb5511fd7f45575a116b92417692257b2b86fb620ab27aeb13028.m4a) Planes (32.7 MB)
+*   [**Episode 428**](https://media.ormos.uk/30/6b/306b9660a2fa8ca5a4f66fd5e89781553d5a7042c3410be0ea1a961b6dca3247.m4a) 2015 (36.9 MB)
+*   [**Episode 427**](https://media.ormos.uk/13/69/13690e68021b757245e89ad14e9fbe679936169c6dca1f8eba40ac833d75dec5.m4a) Top-Down vs. Bottom-Up (28.1 MB)

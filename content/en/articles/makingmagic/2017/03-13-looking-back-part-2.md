@@ -234,7 +234,7 @@ Until then, may you have fun playing with your favorite oldies in *Modern Master
 
 In this podcast, I talk about the first five *Magic* World Championships.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork416_earlyworlds.mp3)
+[Download MP3 Format](https://media.ormos.uk/7c/3b/7c3bd86ad68d61958d31612ac16bb618b5aec783ee91c85474f8c2ef3238d5a4.m4a)
 
  
 
@@ -246,8 +246,8 @@ In this podcast, I talk about the first five *Magic* World Championships.
 
 In this podcast, I explore the design of a trading card game, but one other than *Magic*. I talk about the creation of *Duel Masters*, a trading card game we created for the Japanese market.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork417_duelmasterstcg.mp3)
+[Download MP3 Format](https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a)
 
-*   [**Episode 415**](http://media.wizards.com/2017/podcasts/magic/drivetowork415_teaching.mp3) Teaching (30.5 MB)
-*   [**Episode 414**](http://media.wizards.com/2017/podcasts/magic/drivetowork414_ravnicacardspart5.mp3) Ravnica Cards, Part 5 (28.0 MB)
-*   [**Episode 413**](http://media.wizards.com/2017/podcasts/magic/drivetowork413_ravnicacardspart4.mp3) Ravnica Cards, Part 4 (26.1 MB)
+*   [**Episode 415**](https://media.ormos.uk/1b/71/1b71f7c707e2b4071ae0a36fc4959e87227407988deef18f3048f545d00cc2af.m4a) Teaching (30.5 MB)
+*   [**Episode 414**](https://media.ormos.uk/c0/21/c02103941aaa60bc2824897c11bc66df62182412b548ee330fd571ce1add0279.m4a) Ravnica Cards, Part 5 (28.0 MB)
+*   [**Episode 413**](https://media.ormos.uk/af/5c/af5c2458bd9de02e52520c3fd90c951ce784d39df45f93a2b09debf9131aea78.m4a) Ravnica Cards, Part 4 (26.1 MB)

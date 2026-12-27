@@ -1005,7 +1005,7 @@ Zevatog's early game of bounce and sitting behind Standstill works great when th
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020520000000/http://www.wizards.com/magic/decks/2002regionals-northeast1.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/22/e8/22e87a5d71a4140825e0be7623fdf95193bc970bd4a0659e768381e0749542bd.dec)
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/c9/07/c907675a7eb027009b9b82c14778b1313f325e25d765cb479da1b293b37c2e79.jpg"><br><i>This guy gets under the countermagic and attacks early.</i>&#10;</td></tr>&#10;</tbody></table>
 
@@ -1064,7 +1064,7 @@ Despite the conscious effort on the part of g-r decks in opposition to ZevAtog, 
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020520000000/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
 ![](https://i.ormos.uk/13/fe/13fe5371ce2e425217d65b9fe1ec35b24f4470f5a12ae02cca8a493d185d0a19.jpg)
 
@@ -1137,7 +1137,7 @@ Much as Counter-Trenches has jumped in popularity, Squirrel Nest/Opposition came
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020520000000/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)
 
 > *"The enemy's gate is down."*  
 >  -Ender Wiggen, then Julian "Bean" Delphiki, then Brian Kibler
@@ -1207,4 +1207,4 @@ If there is any specific disadvantage to Kibler's configuration, it is that a wi
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20020520000000/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec)

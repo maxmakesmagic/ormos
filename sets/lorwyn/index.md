@@ -66,15 +66,15 @@ To learn more, go to [the Lorwyn book product page](https://ww2.wizards.com/book
 
 ## Downloadable Rules Primers
 
-- [English Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/MTGLRW%20primer%20082307.doc)
-- [French Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/FR_MTGLRW_primer_082307.rtf)
-- [Italian Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/IT_MTGLRW_primer_082307.rtf)
-- [Chinese Simplified Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/CS_MTGLRW_primer_082307.rtf)
-- [Portuguese Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/PT_MTGLRW_primer_082307.rtf)
-- [German Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/DE_MTGLRW_primer_082307.rtf)
-- [Spanish Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/ES_MTGLRW_primer_082307.rtf)
-- [Russian Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/RU_MTGLRW_primer_082307_tr.rtf)
-- [Japanese Rules Primer](https://web.archive.org/web/20071016045229/http://www.wizards.com/dci/downloads/JA_MTGLRW_primer_082307.rtf)
+- [English Rules Primer](https://media.ormos.uk/a2/50/a250fbb01c01ea507fe90dbf3b8b9e7cec03709d7c6a2c82409df9d786d63ab3.doc)
+- [French Rules Primer](https://media.ormos.uk/9e/25/9e25a90dd2c9a7c0f476c04cf48e730712d5051625d848447052e830fbdf2c05.rtf)
+- [Italian Rules Primer](https://media.ormos.uk/5c/5d/5c5d7611667ed1c4645ec42d28eaca39d848371d02753c0f15ac5204fda49968.rtf)
+- [Chinese Simplified Rules Primer](https://media.ormos.uk/19/37/19378327a8d1ec61d0773ed9240beba13d3c6c4e7e87951feb34712249de7b32.rtf)
+- [Portuguese Rules Primer](https://media.ormos.uk/d4/38/d43853f39ad3f1ddf1a96a38f3e9472744bcb06e6e2a2ebf8397351c2b142049.rtf)
+- [German Rules Primer](https://media.ormos.uk/13/a9/13a9aaa6b7ffe834fc99e8cbc6d5d1d6cd84470180147382be9df0d400c986a0.rtf)
+- [Spanish Rules Primer](https://media.ormos.uk/81/99/8199e2d2f995e75797bd3b30188432726ef2a907eae0e213a6c0125583962046.rtf)
+- [Russian Rules Primer](https://media.ormos.uk/4e/09/4e099e6f56d57d0df264e585acd05e4b63be56c25cc74654d7fd202781655dcc.rtf)
+- [Japanese Rules Primer](https://media.ormos.uk/16/ee/16eed842b34e9e772aa3cf92ec8bea33779b676c93237ed9c31c01ef41e84998.rtf)
 
 (For the Lorwyn FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20071016045229/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

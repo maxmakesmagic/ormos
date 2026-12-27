@@ -210,10 +210,10 @@ Wizards pulled out all the stops with *Magic* at the Penny Arcade Expo held in S
 
 *Magic* is a game that often breaks its own rules. Today's podcast talks about when, why, and how you should break the rules in game design.
 
-*   [**Episode 269**](http://media.wizards.com/2015/podcasts/magic/drivetowork269_breakingrules.mp3) Breaking Rules (15.1 MB)
-*   [**Episode 268**](http://media.wizards.com/2015/podcasts/magic/drivetowork268_pax2015.mp3) PAX 2015 (20.5 MB)
-*   [**Episode 267**](http://media.wizards.com/2015/podcasts/magic/drivetowork267_greenwhite.mp3) Green-Blue (15.3 MB)
-*   [**Episode 266**](http://media.wizards.com/2015/podcasts/magic/drivetowork266_returningtoworlds.mp3) Returning to Worlds (17.4 MB)
-*   [**Episode 265**](http://media.wizards.com/2015/podcasts/magic/drivetowork265_creativeprocesspart2.mp3) Creative Process, Part 2 (18.0 MB)
+*   [**Episode 269**](https://media.ormos.uk/d5/55/d555f0e79ed911a8007a6f91cec04c1737db9c732748ba07ae5b30fa77ac740a.mp3) Breaking Rules (15.1 MB)
+*   [**Episode 268**](https://media.ormos.uk/19/77/1977ea818181ad939fe5bb74379cffc6a0168177735ad8d9bd358a4654d2e7d6.mp3) PAX 2015 (20.5 MB)
+*   [**Episode 267**](https://media.ormos.uk/e9/32/e932c4a93a608c9f470c61ec1267b8f6fac6c38b85dcc8d8078891c0aa72d8a5.mp3) Green-Blue (15.3 MB)
+*   [**Episode 266**](https://media.ormos.uk/1a/e4/1ae46851c05b6c5eed1af45f4bb00f872b97f8becff7eeb79461974051f4a9f3.mp3) Returning to Worlds (17.4 MB)
+*   [**Episode 265**](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3) Creative Process, Part 2 (18.0 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

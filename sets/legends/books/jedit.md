@@ -23,7 +23,7 @@ supplemental_sources:
 
 Revealing the previously untold story of one of the Magic: The Gathering game's most popular characters, this book will give fans a glimpse into the history of the Magic universe and provide an alternative storyline to the current stories being told in the Invasion trilogy and the Odyssey Cycle series.
 
-[Read a sample chapter (PDF)](https://web.archive.org/web/20040106070849/http://shadow.wizards.com/books/magic/samples/WTC21907.pdf) | [Read a sample chapter (ZIP)](https://web.archive.org/web/20050301040818/http://www.wizards.com/books/downloads/products_magicnovel_886980000.zip)
+[Read a sample chapter (PDF)](https://media.ormos.uk/27/c2/27c2ccc262938b3ac1a8b4c490bed3c48bdfa5d650db057c60462dc52e55092b.pdf) | [Read a sample chapter (ZIP)](https://media.ormos.uk/bb/05/bb0576d3084b6696b36355529d2a5885ca2b7d38fb0da522d9873098123a7737.zip)
 
 | Book | Jedit |
 |---|---|

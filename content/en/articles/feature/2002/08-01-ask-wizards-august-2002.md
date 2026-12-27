@@ -114,7 +114,7 @@ render_recovery: []
 
 ### August 26
 
-**Q:** "In the [comprehensive rulebook](https://web.archive.org/web/20020801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/MagicCompRules_022002.doc) of **Magic**, Rule 502.9d reads 'Ignore this rule.' What was the original rule that we are now commanded to ignore, and why was it dropped from the rulebook? This has been bugging me for quite some time."  
+**Q:** "In the [comprehensive rulebook](https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc) of **Magic**, Rule 502.9d reads 'Ignore this rule.' What was the original rule that we are now commanded to ignore, and why was it dropped from the rulebook? This has been bugging me for quite some time."  
  -- Juan Cuadros, Citrus Heights, CA
 
 **A:** From **Paul Barclay**, TCG Rules Manager:  

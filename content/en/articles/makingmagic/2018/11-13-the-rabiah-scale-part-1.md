@@ -445,7 +445,7 @@ Until them, may we return to your favorite plane.
 
 In this podcast, I walk through each set and talk about what plane it takes place on.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork587_setsbyplane_1oP8tTy0.mp3)
+[Download MP3 Format](https://media.ormos.uk/55/b5/55b5057fb1bd8699c3e20f791e2f831f3cfec1d0fe964f6407a3eeaec07d4ac9.mp3)
 
   
 
@@ -459,8 +459,8 @@ In this podcast, I walk through each set and talk about what plane it takes plac
 
 I was about to take my daughter off to college, so I dedicated a podcast to talking about what lessons college taught me that impact my life and how I design *Magic*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork588_college_IJkl214a.mp3)
+[Download MP3 Format](https://media.ormos.uk/20/0b/200bcca443361bf1678ed89a9990403b112c83933f5e37d4231af02f0e570f5c.mp3)
 
-*   [**Episode 586**](https://media.wizards.com/2018/podcasts/magic/drivetowork586_flickering_Hy2l18iO.mp3) Flickering
-*   [**Episode 585**](https://media.wizards.com/2018/podcasts/magic/drivetowork585_magicevolutionpart6_w3IoLa9c.mp3) *Magic* Evolution, Part 6
-*   [**Episode 584**](https://media.wizards.com/2018/podcasts/magic/drivetowork584_alphaplaytesters.mp3) *Alpha* Playtesters
+*   [**Episode 586**](https://media.ormos.uk/2c/3a/2c3a0b0a08d0f316ca366b73b770133b52d85c791ca38cebf9cc9086064d8c6f.mp3) Flickering
+*   [**Episode 585**](https://media.ormos.uk/ff/e6/ffe6cd0ab6150d8a0033e21a123c63f8d60a2eb1c7ff21f62ddbc50ce6186fe4.mp3) *Magic* Evolution, Part 6
+*   [**Episode 584**](https://media.ormos.uk/3d/50/3d508cbaebe4ede6bdf6bdf7576cf4eaf6337185253df3a7e6fa476d3a805a42.mp3) *Alpha* Playtesters

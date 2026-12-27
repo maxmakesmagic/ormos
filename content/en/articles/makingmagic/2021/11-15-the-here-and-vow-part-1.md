@@ -355,7 +355,7 @@ Until then, may you have a plus-one for all your *Magic* games.
 
 In this podcast, I sit down with R&D member Ethan Fleischer to talk about the design of *Amonkhet*.
 
-[Listen and read the transcript](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3)
+[Listen and read the transcript](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) · [Download MP3 Format](https://media.ormos.uk/99/a9/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a.mp3?download=1)
 
   
 
@@ -371,6 +371,6 @@ In this podcast, I go over all the set sizes of the main sets over the years, ex
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3)
 
-*   [**Episode 884**](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) Color Pie Changes 2021, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)
-*   [**Episode 883**](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) *Khans of Tarkir* with Erik Lauer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3)
-*   [**Episode 882**](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) Color Pie Changes 2021, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
+*   [**Episode 884**](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) Color Pie Changes 2021, Part 2 · [MP3](https://media.ormos.uk/29/28/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118.mp3?download=1)
+*   [**Episode 883**](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) *Khans of Tarkir* with Erik Lauer · [MP3](https://media.ormos.uk/fc/f5/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2.mp3?download=1)
+*   [**Episode 882**](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) Color Pie Changes 2021, Part 1 · [MP3](https://media.ormos.uk/6e/b2/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f.mp3?download=1)

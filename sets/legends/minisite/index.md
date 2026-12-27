@@ -15,7 +15,7 @@ Released in June 1994, *Legends*; was originally intended to be the first "stand
 
 Spoiler List · Checklist · Other Languages
 
-*Legends* · [84K File](https://web.archive.org/web/20090603115157/https://www.wizards.com/magic/generic/cardlists/Legends.txt) · [19K File](https://web.archive.org/web/20090603115157/https://www.wizards.com/magic/generic/cardlists/Legends_Checklist.txt) · [IT](https://web.archive.org/web/20090603115157/https://www.wizards.com/magic/generic/cardlists/Legends_Italian.html)
+*Legends* · [84K File](https://media.ormos.uk/46/4c/464cfc3d26537bff44bd370dd75ab76cc839183e53041bdbbcc4fec84e957f84.txt) · [19K File](https://media.ormos.uk/f0/0d/f00d8ccd7bdeb098f6caa64ec0126a5650db3503a80c6b25e17faa8640bb4629.txt) · [IT](https://web.archive.org/web/20090603115157/https://www.wizards.com/magic/generic/cardlists/Legends_Italian.html)
 
 **Frequently Asked Questions**:
 

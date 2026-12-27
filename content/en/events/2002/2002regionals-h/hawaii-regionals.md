@@ -951,7 +951,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175332/http://www.wizards.com/magic/decks/2002regionals-hawaii1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/04/e6/04e673a1be5d356cbfdbd34a4f61cf46834f5c4862ed05d263cb38d2d70acf12.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Hawaii Regionals 2nd Place: R/U/G Snaketongue</h2>
@@ -1052,7 +1052,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175332/http://www.wizards.com/magic/decks/2002regionals-hawaii3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/41/90/419095a3769a0a466ad20f848752bf0d3f6dde00e8902d39428ebe6c3940e256.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Hawaii Regionals 4th Place: Psychatog</h2>
@@ -1160,7 +1160,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175332/http://www.wizards.com/magic/decks/2002regionals-hawaii5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3a/11/3a1198f13f683d43d00ec0e1e053aafd80b465a561191e3d8681bc88b821a4d5.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Hawaii Regionals 6th Place: Balancing Tings</h2>
@@ -1221,7 +1221,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175332/http://www.wizards.com/magic/decks/2002regionals-hawaii6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/fa/80/fa80f8c0f85d586ce5b561b45102fdd78b83b864c53b1f98d0cc082bb1428ab5.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Hawaii Regionals 7th Place: R/G Beats</h2>
@@ -1280,7 +1280,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175332/http://www.wizards.com/magic/decks/2002regionals-hawaii7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d4/d3/d4d3d0f7b05b88b1c62ee21c41b1a4e55d0f7b38e5e43073d1a8b9dd3c679aac.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Hawaii Regionals 8th Place: Psychatog</h2>

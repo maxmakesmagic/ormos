@@ -207,7 +207,7 @@ Until then, may you explore *Hour of Devastation* and find even more questions a
 
 In this podcast, I talk about the mechanic flashback. I discuss how it got originally designed and the many different blocks that have used it.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork454_flashback.mp3)
+[Download MP3 Format](https://media.ormos.uk/d1/f0/d1f0caf6792a39471b1948f8ff7ece9968dbdc85a0518b430636713aa725181e.mp3)
 
  
 
@@ -219,8 +219,8 @@ In this podcast, I talk about the mechanic flashback. I discuss how it got origi
 
 In this podcast, I talk about the role complexity plays in game design.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork455_complexity.mp3)
+[Download MP3 Format](https://media.ormos.uk/da/55/da55b875c904f26a0d52b9db1cfe7cf96c04b57c92f89dd29408bbdb23a71c97.mp3)
 
-*   [**Episode 453**](http://media.wizards.com/2017/podcasts/magic/drivetowork453_amonkhet_pt-2.mp3) Amonkhet, Part 2 (24.9 MB)
-*   [**Episode 452**](http://media.wizards.com/2017/podcasts/magic/drivetowork452_amonkhet_pt-1.mp3) Amonkhet, Part 1 (28.5 MB)
-*   [**Episode 451**](http://media.wizards.com/2017/podcasts/magic/drivetowork451_becomingagamedesigner.mp3) Becoming a Game Designer (26.5 MB)
+*   [**Episode 453**](https://media.ormos.uk/77/e8/77e8b8466d6937a1285c1c5854ffd5ea90ce6e7c956490cb592576cb43169c46.mp3) Amonkhet, Part 2 (24.9 MB)
+*   [**Episode 452**](https://media.ormos.uk/b6/be/b6beb68d18dfc5fa6cacfa55dac938505d0a4a1603c445339b78f48106edf250.mp3) Amonkhet, Part 1 (28.5 MB)
+*   [**Episode 451**](https://media.ormos.uk/d7/7e/d77ed9356665c0a056c7941b864b9e771fe3fbc10abde4b662942aed7cf828c5.mp3) Becoming a Game Designer (26.5 MB)

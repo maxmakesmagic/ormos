@@ -75,7 +75,7 @@ render_recovery: []
 
 #### Set Information
 
-*   [*Scars of Mirrodin* FAQ](https://web.archive.org/web/20100518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_MTGSOM_FAQ_20100922.rtf) (RTF File)
+*   [*Scars of Mirrodin* FAQ](https://media.ormos.uk/d1/c9/d1c9417ffdb0f98cd3497dea1f0bd21a5e001f125da7934a8ed62e1af3f01be2.rtf) (RTF File)
 *   [Prerelease Events Information](https://web.archive.org/web/20100518000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 *   [Launch Parties Information](https://web.archive.org/web/20100518000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)
 

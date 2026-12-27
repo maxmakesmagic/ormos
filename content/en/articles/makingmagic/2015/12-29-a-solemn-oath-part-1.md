@@ -266,11 +266,11 @@ This is the third part of a six-part series on the design of *Dragons of Tarkir*
 
 This podcast is based on a column I did several years ago where I talk about the important life skills people pick up from gaming.
 
-*   [**Episode 291**](http://media.wizards.com/2015/podcasts/magic/drivetowork291_livelikeagamer.mp3) Live Life Like a Gamer (14.9 MB)
-*   [**Episode 290**](http://media.wizards.com/2015/podcasts/magic/drivetowork290_dragonsoftarkirpart3.mp3) *Dragons of Tarkir*, Part 3 (26.8 MB)
-*   [**Episode 289**](http://media.wizards.com/2015/podcasts/magic/drivetowork289_dragonsoftarkirpart2.mp3) *Dragons of Tarkir*, Part 2 (20.5 MB)
-*   [**Episode 288**](http://media.wizards.com/2015/podcasts/magic/drivetowork288_dragonsoftarkirpart1.mp3) *Dragons of Tarkir*, Part 1 (16.5 MB)
-*   [**Episode 287**](http://media.wizards.com/2015/podcasts/magic/drivetowork287_newplayers.mp3) New Players (20.8 MB)
-*   [**Episode 286**](/podcasts/8c37d82e064961dbefe7c31492d22e649a37ac68d0fd1a93b4c38955ce433eb6) Designing for Limited (18.5 MB) · [MP3](https://media.wizards.com/2015/podcasts/magic/drivetowork286_designinglimited.mp3)
+*   [**Episode 291**](https://media.ormos.uk/66/69/6669c553db79ffbbcb764730c52778d340be8c8aea01f29cfa7328c1a83ab15f.mp3) Live Life Like a Gamer (14.9 MB)
+*   [**Episode 290**](https://media.ormos.uk/0e/51/0e51f13aa8dad691cee9b854ab1a5cb46d55c06db809f80c9a8f274a6f92277a.mp3) *Dragons of Tarkir*, Part 3 (26.8 MB)
+*   [**Episode 289**](https://media.ormos.uk/17/83/1783414216badae69b91e36b6dbb2b3956e45117a5c36b4d3f73fcf74ca88a15.mp3) *Dragons of Tarkir*, Part 2 (20.5 MB)
+*   [**Episode 288**](https://media.ormos.uk/02/65/0265de1dbffc05bbd8f9dd345f2f0b819bce4968405086048eda79000a99373c.mp3) *Dragons of Tarkir*, Part 1 (16.5 MB)
+*   [**Episode 287**](https://media.ormos.uk/35/a2/35a2baba9cc1e248ad1f2c6a3c26b219a5c5781c819e30aa03f5a84a3f8cc91a.mp3) New Players (20.8 MB)
+*   [**Episode 286**](/podcasts/8c37d82e064961dbefe7c31492d22e649a37ac68d0fd1a93b4c38955ce433eb6) Designing for Limited (18.5 MB) · [MP3](https://media.ormos.uk/8c/37/8c37d82e064961dbefe7c31492d22e649a37ac68d0fd1a93b4c38955ce433eb6.mp3?download=1)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

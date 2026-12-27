@@ -276,7 +276,7 @@ Until then, may all your plans come together close to how you planned them.
 
 In game design, as in any creation—and life really—things don't always go according to plan. In this podcast, I talk about numerous times *Magic* design ended up having to go in a different direction.
 
-[Listen and read the transcript](/podcasts/011698a169e68e0f7946b97fc535f6001a6b2887202f357a5bb502fdbb7fa384) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork685_thingsnotgoingtoplan_aJhDu10Y.mp3)
+[Listen and read the transcript](/podcasts/011698a169e68e0f7946b97fc535f6001a6b2887202f357a5bb502fdbb7fa384) · [Download MP3 Format](https://media.ormos.uk/01/16/011698a169e68e0f7946b97fc535f6001a6b2887202f357a5bb502fdbb7fa384.mp3?download=1)
 
   
 
@@ -288,8 +288,8 @@ In game design, as in any creation—and life really—things don't always go ac
 
 This is part one of a four-part series on card-by-card design stories from *Throne of Eldraine*.
 
-[Listen and read the transcript](/podcasts/c0dda9a2956dc03a67b7b3d2343637b300e92a6131aab01b2ae42f2e4579412c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork686_throneofeldrainecardspart1_mjDs33U7.mp3)
+[Listen and read the transcript](/podcasts/c0dda9a2956dc03a67b7b3d2343637b300e92a6131aab01b2ae42f2e4579412c) · [Download MP3 Format](https://media.ormos.uk/c0/dd/c0dda9a2956dc03a67b7b3d2343637b300e92a6131aab01b2ae42f2e4579412c.mp3?download=1)
 
-*   [**Episode 684**](/podcasts/eb6b6f346e1414cb20b38ae6429eb852d8f4620a550544f754db1fb9dcbd5642) *Throne of Eldraine* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork684_throneofeldraine_Kd7Ey4Tt.mp3)
-*   [**Episode 683**](/podcasts/cdfab78a85d16335a00336702f1058f409a3c7731771f9644bab0affeba16692) *Throne of Eldraine* Stream · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork683_throneofeldrainestream_GheE35Ue.mp3)
-*   [**Episode 682**](/podcasts/c99669749fae26dc973a77bff63b69cc02f554ba73a7b869732e0ef672137f30) Connecting Set & Story · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork682_connectingsetandstory_mg3tTdsS.mp3)
+*   [**Episode 684**](/podcasts/eb6b6f346e1414cb20b38ae6429eb852d8f4620a550544f754db1fb9dcbd5642) *Throne of Eldraine* · [MP3](https://media.ormos.uk/eb/6b/eb6b6f346e1414cb20b38ae6429eb852d8f4620a550544f754db1fb9dcbd5642.mp3?download=1)
+*   [**Episode 683**](/podcasts/cdfab78a85d16335a00336702f1058f409a3c7731771f9644bab0affeba16692) *Throne of Eldraine* Stream · [MP3](https://media.ormos.uk/cd/fa/cdfab78a85d16335a00336702f1058f409a3c7731771f9644bab0affeba16692.mp3?download=1)
+*   [**Episode 682**](/podcasts/c99669749fae26dc973a77bff63b69cc02f554ba73a7b869732e0ef672137f30) Connecting Set & Story · [MP3](https://media.ormos.uk/c9/96/c99669749fae26dc973a77bff63b69cc02f554ba73a7b869732e0ef672137f30.mp3?download=1)

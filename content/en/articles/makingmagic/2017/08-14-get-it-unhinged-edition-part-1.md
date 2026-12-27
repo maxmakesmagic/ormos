@@ -310,7 +310,7 @@ Until then, may you remember that while *Magic* can be serious, it can also be s
 
 Back in June, we had a week with more announcements packed into it than we had ever done before in that condensed amount of time. This podcast walks through all the reveals of that week with some behind-the-scenes info about making it happen.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork460_announcementweek.mp3)
+[Download MP3 Format](https://media.ormos.uk/22/35/223586f4f419442c5d1693bd4cf4467ebc495457e0ba52d15354f2589bf35bc2.mp3)
 
  
 
@@ -322,8 +322,8 @@ Back in June, we had a week with more announcements packed into it than we had e
 
 My daughter and I visited eight colleges in five days, which spawned this podcast.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork461_collegevisits.mp3)
+[Download MP3 Format](https://media.ormos.uk/65/63/65630764a6093124a75b961e82c5542718c339b129b49b14a513e65ed38abb05.mp3)
 
-*   [**Episode 459**](http://media.wizards.com/2017/podcasts/magic/drivetowork459_earlymagictrivia.mp3) Early Magic Trivia (21.0 MB)
-*   [**Episode 458**](http://media.wizards.com/2017/podcasts/magic/drivetowork458_change.mp3) Changes (25.5 MB)
-*   [**Episode 457**](http://media.wizards.com/2017/podcasts/magic/drivetowork457_colorpie_dealingwithcreatures.mp3) Color Pie: Dealing with Creatures (32.2 MB)
+*   [**Episode 459**](https://media.ormos.uk/7e/53/7e53c99b8e66ab6801bf60c0369c2648a9716c419c3944c7befef5ba60b0a181.mp3) Early Magic Trivia (21.0 MB)
+*   [**Episode 458**](https://media.ormos.uk/b5/9b/b59b48b3f4f3094bfdfd32f1cda743253383204c3fb0f3e54032a5cd639a7615.mp3) Changes (25.5 MB)
+*   [**Episode 457**](https://media.ormos.uk/9b/ed/9bed93213b88ffd8ac647fc3e802e65c3352f52174bca18b30995ed020ae0e8e.mp3) Color Pie: Dealing with Creatures (32.2 MB)

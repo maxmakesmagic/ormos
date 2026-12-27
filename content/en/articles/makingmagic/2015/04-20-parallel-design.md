@@ -134,7 +134,7 @@ In many ways this category is less parallel than the others because they're corr
 
 # Parallel Design #4—Disparate Approaches
 
-As this is Exploit Week, it seemed only right to talk about the creation of the exploit mechanic. Let me start by walking through the two different designs that led to exploit. The first happened back in 2000, while we were working on *Onslaught*. The design of *Onslaught* block had a lot of twists and turns (one day I'll write an article about it; I've already recorded a podcast about it which you can listen to [here](http://media.wizards.com/2014/podcasts/magic/drivetowork163_onslaughtpart1.mp3)), but the important point for this story is that I was pushing hard for the block to have a tribal theme.
+As this is Exploit Week, it seemed only right to talk about the creation of the exploit mechanic. Let me start by walking through the two different designs that led to exploit. The first happened back in 2000, while we were working on *Onslaught*. The design of *Onslaught* block had a lot of twists and turns (one day I'll write an article about it; I've already recorded a podcast about it which you can listen to [here](https://media.ormos.uk/fc/42/fc42f483a9e5683bb5c61b32a6a8ef15d698fdaba80b1dfd7d2cdf90cf7c6af6.mp3)), but the important point for this story is that I was pushing hard for the block to have a tribal theme.
 
 This was back before the tribal theme was a proven thing, so I was making the case for why I believed players would enjoy it. Part of making the case was designing enough cards and mechanics that cared to make it relevant. I started by exploring all the obvious avenues. I made creature lords, cards that targeted certain creature types, and cards that needed a threshold of that creature type to work. I was making a lot of cool designs, but I found that the effects I was generating were getting a bit on the complex side.
 
@@ -214,10 +214,10 @@ This is part 3 of a 5-part series talking about card-by-card design stories from
 
 This is part 5 of a 10-part series on the two-color pairs, and their philosophies and mechanical overlap. Today is the final of the allied-color pairs, Green-White.
 
-*   **[Episode 219](http://media.wizards.com/2015/podcasts/magic/drivetowork219_greenwhite.mp3)** Green-White (17.2 MB)
-*   **[Episode 218](http://media.wizards.com/2015/podcasts/magic/drivetowork218_innistradcardspart3.mp3)** *Innistrad* Cards, Part 3 (15.0 MB)
-*   [**Episode 217** ](http://media.wizards.com/2015/podcasts/magic/drivetowork217_innistradcardspart2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)
-*   ****[Episode 2](http://media.wizards.com/2015/podcasts/magic/drivetowork216_innistradcardspart1.mp3)**[**16**](http://media.wizards.com/2015/podcasts/magic/drivetowork216_innistradcardspart1.mp3)** *Innistrad* Cards, Part 1 (16.0 MB)
-*   **[Episode 215](http://media.wizards.com/2015/podcasts/magic/drivetowork215_traveling.mp3)** Traveling  (14.3 MB)  
+*   **[Episode 219](https://media.ormos.uk/62/ad/62ad6028b65e872b05dd591e8edf3d6515a9cdacd5c3dbd2aa728b544c95bf2b.mp3)** Green-White (17.2 MB)
+*   **[Episode 218](https://media.ormos.uk/8c/81/8c81aef374ab3382f3a67fe94989a6569d4dffb2eafa5c5ce9b99232156a71ab.mp3)** *Innistrad* Cards, Part 3 (15.0 MB)
+*   [**Episode 217** ](https://media.ormos.uk/8a/b3/8ab36ebf0790907b68bc301bcd78cdf905a48344577154d80e0574b21dd25fd2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)
+*   ****[Episode 2](https://media.ormos.uk/1a/39/1a39a4fce39e02e1022a3c6f7e7184b7d2537414c52a77da71f11dd47d55aa34.mp3)**[**16**](https://media.ormos.uk/1a/39/1a39a4fce39e02e1022a3c6f7e7184b7d2537414c52a77da71f11dd47d55aa34.mp3)** *Innistrad* Cards, Part 1 (16.0 MB)
+*   **[Episode 215](https://media.ormos.uk/0d/6c/0d6c51378c924914e99d89a1986e6f297b7441c57f79cfbb9f0efe9c85f24987.mp3)** Traveling  (14.3 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

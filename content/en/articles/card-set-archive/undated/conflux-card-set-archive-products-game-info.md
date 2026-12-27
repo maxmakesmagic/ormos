@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719045023/https://archive.wizards.com/dci/downloads/EN_MTGCON%20FAQ%20121608.doc)
+[FAQ](https://media.ormos.uk/70/e7/70e7a919d57d0dde0b108f6a6ddc9d8366f77361953eb8a88df14123531d3df5.doc)
 
 **Initial Concept and Game Design:** Bill Rose (lead), Mark Globus, Mark L. Gottlieb, and Kenneth Nagle
 
@@ -113,6 +113,6 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/04/7a/047a24dffd27d3b441e644f329bd2f470dcec78379f5d0817e149346e950bab1.png)FAQ](https://web.archive.org/web/20160719045023/http://archive.wizards.com/dci/downloads/EN_MTGCON%20FAQ%20121608.doc)
+[![](https://i.ormos.uk/04/7a/047a24dffd27d3b441e644f329bd2f470dcec78379f5d0817e149346e950bab1.png)FAQ](https://media.ormos.uk/70/e7/70e7a919d57d0dde0b108f6a6ddc9d8366f77361953eb8a88df14123531d3df5.doc)
 
 </div>

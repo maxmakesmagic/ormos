@@ -101,7 +101,7 @@ One of my duties as a spokesperson of the game is to do a lot of interviews. Thi
 
 *Magic: The Gathering* Head...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork335_interviews.mp3) 
+[Download MP3 Format](https://media.ormos.uk/77/e7/77e76f852cf49c71554997ab1a5fe76dec0381ca9eee207b74cf589599751c56.mp3) 
 
 May 27 2016 
 
@@ -113,7 +113,7 @@ I have turned my GDC talk into a series of 20 podcasts, one on each of my lesson
 
 *Magic: The Gathering* Head Designer Mark...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork334_20lessons_aesthetics.mp3) 
+[Download MP3 Format](https://media.ormos.uk/7a/80/7a80ecf2c3055c5b31aade4df89a57f6638753ea8423b53e58be52350e89b5f9.mp3) 
 
 May 20 2016 
 
@@ -125,7 +125,7 @@ I often talk about how we use market research to get a better understanding of w
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories,...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork333_marketresearch.mp3) 
+[Download MP3 Format](https://media.ormos.uk/1f/c1/1fc15142c2bc8382e819867506a52a3a8fa712c332cb26280b66a04444ed237f.mp3) 
 
 May 20 2016 
 
@@ -137,7 +137,7 @@ In this podcast, I walk through a *Magic* card and talk about each element on it
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and more while driving to work. Listen in and learn more about Magic!
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork332_cardelements.mp3) 
+[Download MP3 Format](https://media.ormos.uk/fa/9b/fa9bb0148b54b60e84fa16f231347a2a8da8b1c171f206c83960d4e22d2c5953.mp3) 
 
 May 13 2016 
 
@@ -149,7 +149,7 @@ In this podcast, I look at all the mechanics from *Khans of Tarkir* block and pu
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and more while driving to...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork331_stormscale_khanstarkir.mp3) 
+[Download MP3 Format](https://media.ormos.uk/70/61/7061936528d83c353f9b5d1e6991cb75d9c44bac80808321d568820a21a3bf16.mp3) 
 
 May 13 2016 
 
@@ -161,7 +161,7 @@ In this podcast I explain what the Storm Scale is and how it will help you have 
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories,...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork330_stormscale.mp3) 
+[Download MP3 Format](https://media.ormos.uk/a0/6e/a06eb3915a22e4c5571149e6d54ed0335ba959d7c9803ea7e11c27a136484146.mp3) 
 
 May 6 2016 
 
@@ -171,7 +171,7 @@ Drive to Work: Episode 329
 
 At the Game Developers Conference this year, I gave a speech called "Twenty Years, Twenty Lessons" where I talked about many of the things I've learned about game design from having worked on the same game for 20...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork329_20lessonshumannature.mp3) 
+[Download MP3 Format](https://media.ormos.uk/4d/91/4d911d8b217d1ff8bf613d5071e9873040fbc599e0ac85a35570717928c9b8b0.mp3) 
 
 May 6 2016 
 
@@ -181,7 +181,7 @@ Drive to Work: Episode 328
 
 My drive to work has changed a bit, as I'm now driving my daughter to school each morning. As she carpools every day, it seemed only right to let her join me for a podcast. This is another in my "Meet My Family Member"...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork328_meetmydaughter.mp3) 
+[Download MP3 Format](https://media.ormos.uk/7b/79/7b790437d9687d1da8ce207ef74fa05b454b1be5d7c8a53bcc8775f8d765a8ae.mp3) 
 
 Apr 29 2016 
 
@@ -193,7 +193,7 @@ This year I went to the Game Developers Conference in San Francisco and gave an 
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork327_gdc2016.mp3) 
+[Download MP3 Format](https://media.ormos.uk/ee/fc/eefc4cbbd003927e837c2eee2910313d1d99e7b013a9f939d7f4edba39895c2c.mp3) 
 
 Apr 29 2016 
 
@@ -205,7 +205,7 @@ This podcast I talk all about the many design issues that come about when you cr
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and more while driving to work. Listen in and...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork326_creaturedesign.mp3) 
+[Download MP3 Format](https://media.ormos.uk/95/04/9504a02007e790b981d30b46f53a69826d5a52fad5c70e9c67fcbb1cbe70813d.mp3) 
 
 Apr 22 2016 
 
@@ -213,7 +213,7 @@ Drive to Work: Episode 325
 
 This podcast looks back to the thing that first got me involved with Wizards and making *Magic*-related things—my puzzle column from the *Duelist*.
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork325_magicthepuzzling.mp3) 
+[Download MP3 Format](https://media.ormos.uk/94/a4/94a48b029524a17bff08dac898ed97db9ee5d4c97fa73bb5669449b484fd2b17.mp3) 
 
 Apr 22 2016 
 
@@ -221,7 +221,7 @@ Drive to Work: Episode 324
 
 In this podcast I talk about my dislike for leaks and explain why in detail.
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork324_leaks.mp3) 
+[Download MP3 Format](https://media.ormos.uk/0a/fd/0afdbf9be71b8a07648f3aa845d6fc1823875044ef8ad7f5c9c0982342f69eaf.mp3) 
 
 Apr 18 2016 
 
@@ -233,7 +233,7 @@ In this podcast, I talk about how we often have to change things late in the pro
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork323_latechanges.mp3) 
+[Download MP3 Format](https://media.ormos.uk/7e/e2/7ee21109fc460d3564dda35b0d4eca62cf4b602d8866521b6259c58a5d250a4b.mp3) 
 
 Apr 18 2016 
 
@@ -245,7 +245,7 @@ I love T-shirts. I love Magic. It should come as no surprise then that I have a 
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork322_tshirts.mp3) 
+[Download MP3 Format](https://media.ormos.uk/95/c9/95c94312e19fd75d083effc50d46900f0aae5e3f83f3aac4dbd8b1a6f1103281.mp3) 
 
 Apr 8 2016 
 
@@ -257,7 +257,7 @@ This is the first in a new series of Top 10 lists. I start by choosing my top te
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork321_top10sets.mp3) 
+[Download MP3 Format](https://media.ormos.uk/d7/85/d785173b8a54f797992f0650775d127dbf8423950ab14fb5b0a11e311a5a964a.mp3) 
 
 Apr 8 2016 
 
@@ -269,7 +269,7 @@ In this podcast, I take a look back at the many different advertisements *Magic*
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and more while driving to work. Listen in and...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork320_advertising.mp3) 
+[Download MP3 Format](https://media.ormos.uk/8b/8c/8b8c5f9971fcef72b870c2407e6ce6743d15eb12b5797df9e388c01f787f1f70.mp3) 
 
 Apr 1 2016 
 
@@ -281,7 +281,7 @@ This is a continuation of my stories about my early days, focused on a few high-
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories,...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork319_earlytournaments.mp3) 
+[Download MP3 Format](https://media.ormos.uk/82/25/82258df4be529abf70f61742e77bf57c837d78d81a6c90ba10e25e75dcd5264e.mp3) 
 
 Apr 1 2016 
 
@@ -293,7 +293,7 @@ This podcast is about stories from when I was just a *Magic* player, before I ca
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares stories, insights, and more while driving to work....
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork318_earlydays.mp3) 
+[Download MP3 Format](https://media.ormos.uk/06/d4/06d401584b209ab32fdfc1499b755892756aa0e0d509d81c9935d23b571f992f.mp3) 
 
 Mar 25 2016 
 
@@ -305,7 +305,7 @@ This is another in my Lessons Learned series, where I examine sets I led the des
 
 *Magic: The Gathering* Head...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork317_lessonslearnedtheros.mp3) 
+[Download MP3 Format](https://media.ormos.uk/64/30/6430dd3fabc84dc9b1cc202a4e2203ff4fb8a90e569f6044d0aca27dd11b795a.mp3) 
 
 Mar 25 2016 
 
@@ -317,6 +317,6 @@ I am often asked how we can tell how many cards we can make out of a particular 
 
 *Magic: The Gathering* Head Designer Mark Rosewater shares...
 
-[Download MP3 Format](http://media.wizards.com/2016/podcasts/magic/drivetowork316_designspace.mp3) 
+[Download MP3 Format](https://media.ormos.uk/27/02/2702b1203047728c4dc3be75705a1170aac306a16f721da699e47aab20c4364a.mp3) 
 
 Load more Podcasts

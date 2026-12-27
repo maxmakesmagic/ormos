@@ -235,10 +235,10 @@ In this podcast, I look back at an old column where I talk about a bunch of vari
 
 In the style of "Mailbag with Matt," I have a mailbag podcast, except my carpooling helper is my daughter Rachel.
 
-*   [**Episode 351**](http://media.wizards.com/2016/podcasts/magic/drivetowork351_replieswithrachel1.mp3) Replies with Rachel #1 (20.4 MB)
-*   [**Episode 350**](http://media.wizards.com/2016/podcasts/magic/drivetowork350_25randomthings.mp3) 25 Random Things (17.0 MB)
-*   [**Episode 349**](http://media.wizards.com/2016/podcasts/magic/drivetowork349_20lessons_piggybacking.mp3) Twenty Lessons: Piggybacking (15.4 MB)
-*   **[Episode 348](http://media.wizards.com/2016/podcasts/magic/drivetowork348_twoblockmodel.mp3)** Two-Block Model (15.2 MB)
-*   **[Episode 347](http://media.wizards.com/2016/podcasts/magic/drivetowork347_standupcomedy.mp3)** Stand-up Comedy (19.3 MB)
+*   [**Episode 351**](https://media.ormos.uk/b1/3b/b13b41726b46fdb6abecb388abe5912ac64c9a1892ddda93a12f849eb91027c3.mp3) Replies with Rachel #1 (20.4 MB)
+*   [**Episode 350**](https://media.ormos.uk/95/df/95dff233f806372328f352d7a1c7c3b51281f1100a57bc0e5dd356643f02e1a3.mp3) 25 Random Things (17.0 MB)
+*   [**Episode 349**](https://media.ormos.uk/3a/8d/3a8d966ecdc96597c3b36c431b12e32b7ba5a7894f443ad053cad94f2ec3f51e.mp3) Twenty Lessons: Piggybacking (15.4 MB)
+*   **[Episode 348](https://media.ormos.uk/7d/d5/7dd5aac864fca6a5bfeb723d9d6a4760f13e617f2ad3e62d09dcd472b3242624.mp3)** Two-Block Model (15.2 MB)
+*   **[Episode 347](https://media.ormos.uk/66/e0/66e0db6ce1ec69d5a2081353f08f01f93526165ed906308f9113a4143c09b177.mp3)** Stand-up Comedy (19.3 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

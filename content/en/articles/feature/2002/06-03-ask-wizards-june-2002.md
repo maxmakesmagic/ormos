@@ -110,7 +110,7 @@ render_recovery:
  -- Ryan Branum, Beaverton, OR
 
 **A:** From **Aaron Forsythe**, Content Manager:  
- "This particular quirk was covered in the *Judgment* [FAQ](https://web.archive.org/web/20020603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_JUD_FAQ.rtf), but based on the number of questions I get about it, the FAQ must not be popular reading material. Here is the relevant text:
+ "This particular quirk was covered in the *Judgment* [FAQ](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf), but based on the number of questions I get about it, the FAQ must not be popular reading material. Here is the relevant text:
 
 "'Choosing a creature at random can be tricky. The simplest fair way to do it is to find a die with more sides than the number of creatures in play (ignoring any creatures Infectious Rage can't enchant). Give each creature a different number, and roll the die. Reroll any number that's higher than the number of creatures in play. (Don't start counting again at the beginning or the selection will be biased toward the lower-numbered creatures.) Put the Rage on the creature whose number was rolled.'
 

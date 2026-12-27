@@ -77,7 +77,7 @@ Includes two 30-card decks, one 14-card booster, a collectable premium card, two
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Chinese Traditional, Spanish
 
-[FAQ](https://web.archive.org/web/20160718094013/http://archive.wizards.com/magic/advanced/7e/7EFAQ.txt)
+[FAQ](https://media.ormos.uk/0c/ce/0cce54d07efaa55dd606a8e17623be1c7bbf37f58bd457b518b9f2cc8bb3b769.txt)
 
 **Game Design and Development:** Randy Buehler, Charlie Catouto, Michael Donais, Mike Elliott, Robert Gutschera, William Jockusch, Mark Rosewater, Henry Stern, and Teeuwynn Woodruff
 

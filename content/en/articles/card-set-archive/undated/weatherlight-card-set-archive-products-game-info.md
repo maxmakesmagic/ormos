@@ -72,7 +72,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Traditional, Korean
 
-[FAQ](https://web.archive.org/web/20160719043935/http://archive.wizards.com/dci/downloads/WL%20FAQ%20120707.doc)
+[FAQ](https://media.ormos.uk/05/29/0529a307f7b81b8758a225a31e8959c2478bf0b74bc29b0195d221898cadd8cc.doc)
 
 **Design Team:** Dan Cervelli (lead), Mike Elliott, Joel Mick
 

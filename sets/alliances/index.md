@@ -30,8 +30,8 @@ The eighth **Magic** expansion, *Alliances*, continued several themes introduced
 
 ## Cardlists
 
-- [Spoiler List](https://web.archive.org/web/20080502022858/http://www.wizards.com/magic/generic/cardlists/Alliances.txt)
-- [Checklist](https://web.archive.org/web/20080502022858/http://www.wizards.com/magic/generic/cardlists/Alliances_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/33/70/33705cf278a61fb8d59e84282ec32166b771eb08ae0794e0a4083f9e43d41c0d.txt)
+- [Checklist](https://media.ormos.uk/94/f2/94f21a164640a96998f0419845b77c3c7b33581f8ebbeb8d2d21b1a9459a16d2.txt)
 - [Checklist](https://web.archive.org/web/20080502022858/http://www.wizards.com/default.asp?x=magic/products/alliances-checklists,,de) (German)
 - [Checklist](https://web.archive.org/web/20080502022858/http://www.wizards.com/default.asp?x=magic/products/alliances-checklists,,es) (Spanish)
 - [Checklist](https://web.archive.org/web/20080502022858/http://www.wizards.com/default.asp?x=magic/products/alliances-checklists,,fr) (French)

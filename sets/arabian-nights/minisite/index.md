@@ -13,7 +13,7 @@ Released in December 1993, five months after the release of the basic game, *Ara
 
 Spoiler List · Checklist · Other Languages
 
-*Arabian Nights* · [24K File](https://web.archive.org/web/20190915105827/http://www.wizards.com/magic/generic/cardlists/Arabian_Nights.txt) · [5K File](https://web.archive.org/web/20190915105827/http://www.wizards.com/magic/generic/cardlists/Arabian_Nights_Checklist.txt) · None
+*Arabian Nights* · [24K File](https://media.ormos.uk/f4/d2/f4d251f01399f3d23bca654b5b3d6cb7e2eea8f6f4e357c10a323a45f9aa80d0.txt) · [5K File](https://media.ormos.uk/93/ab/93ab7d7da193899e099ab3b484b60842538cd5088d8a064bf47a68db3eeba0b3.txt) · None
 
 **Frequently Asked Questions**:
 

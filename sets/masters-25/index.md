@@ -27,7 +27,7 @@ thumb: https://i.ormos.uk/43/cf/43cf9f265e9628303539412b73fd3c7ff15ef0c25ce2b75c
 art: https://i.ormos.uk/d8/ef/d8ef0e3ca77c3d65cdd35307c53119ab8980950e6abf318f9eb3e950e2a49da7.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/FXZ4kG6VAW.jpg
 ---
-[Watch the video](https://web.archive.org/web/20180308150046/https://magic.wizards.com/sites/mtg/files/FXZ4kG6VAW.mp4)
+[Watch the video](https://media.ormos.uk/30/e4/30e4cd22d0822fd9eb9c50b1417b35235d41f4eb75c80f40cae2d2ea8ecc2367.mp4)
 
 ![25 Years in the Making](https://i.ormos.uk/db/66/db66c29b69e23149942535f17495e752fe9f1b98a241241b5f30ac5e9e78eb84.png)
 

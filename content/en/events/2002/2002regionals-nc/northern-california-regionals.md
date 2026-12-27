@@ -795,7 +795,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/6a/90/6a9020298ce4a7efd8fba489cb5a09efb113922e8089e41a5695958ee3b8f153.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 2nd Place: B/G Beats</h2>
@@ -849,7 +849,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/21/64/2164c28158f7b1708d1c022be50ac743ba9387f398b066e56554e20668255a3a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 3rd Place: U/G Madness</h2>
@@ -904,7 +904,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/83/01/8301b05a6a957995c1b68f0132f25224b19a6e64abbaf23a28084702c9e26a2b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 4th Place: U/G Threshold</h2>
@@ -964,7 +964,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3b/c6/3bc6bc1f4610bd6a32f6a65f8476e4c2a7d6e9ace194bd80bf8c7bfbe106c8a5.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 5th Place: B/W Braids</h2>
@@ -1021,7 +1021,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/4c/14/4c14539202516c6f424150d5e899b44b57475ebee0a17c1cd3cf4f918dbac7e7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 6th Place: Psychatog</h2>
@@ -1085,7 +1085,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0d/cf/0dcfd0ee75c12cc0a57b24406ca6409ce5203e25f8bcce4d6c07e8bab2169473.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 7th Place: B/W Braids</h2>
@@ -1140,7 +1140,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b0/6d/b06df56486c5bb79771746c84c38f17d6ac5ee10cf7e22f444ea4cc32d114cb0.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northern California Regionals 8th Place: U/G Madness</h2>
@@ -1194,4 +1194,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095111/http://www.wizards.com/magic/decks/2002regionals-northerncalifornia8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3e/5b/3e5b5519405aefc9fa08d6146abc204a02556368f4e0542a52ab710b5d5fb035.dec)

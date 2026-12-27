@@ -224,10 +224,10 @@ This podcast is based on an article I wrote about a speech I gave at my daughter
 
 In this podcast, I talk all about this one tiny aspect of cards and all the design and creative work it creates.
 
-*   [**Episode 297**](http://media.wizards.com/2016/podcasts/magic/drivetowork297_creaturetypes.mp3) Creature Types (18.1 MB)
-*   [**Episode 296**](http://media.wizards.com/2016/podcasts/magic/drivetowork296_dreamjob.mp3) Dream Job (16.1 MB)
-*   [**Episode 295**](http://media.wizards.com/2016/podcasts/magic/drivetowork295_chickenrabbitdonkey.mp3) Chicken Rabbit Donkey (22.1 MB)
-*   [**Episode 294**](http://media.wizards.com/2016/podcasts/magic/drivetowork294_dragonsoftarkirpart6.mp3) *Dragons of Tarkir*, Part 6 (25.4 MB)
-*   [**Episode 293**](http://media.wizards.com/2015/podcasts/magic/drivetowork293_dragonsoftarkirpart5.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
+*   [**Episode 297**](https://media.ormos.uk/0d/d3/0dd3354c1a5b979ada8df95936e895a0afbace6ae209fd155bcc6e2966c1581f.mp3) Creature Types (18.1 MB)
+*   [**Episode 296**](https://media.ormos.uk/cd/55/cd556e6d3903d492595c19825131d368e9249465c87dec0cba54ce725423905a.mp3) Dream Job (16.1 MB)
+*   [**Episode 295**](https://media.ormos.uk/53/30/5330bac02dda3fd2a4b37f995845343f8cd93872b92f66a0fcbdb07e821e2289.mp3) Chicken Rabbit Donkey (22.1 MB)
+*   [**Episode 294**](https://media.ormos.uk/a0/45/a045e09730d1377c828165e8629ab3aefb8f9e326bdea22dab1c105a27c4d01d.mp3) *Dragons of Tarkir*, Part 6 (25.4 MB)
+*   [**Episode 293**](https://media.ormos.uk/4c/43/4c43df196611ba39d8f9cce810b7f50612ae6ade8d532746bd3845eb8453cc29.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

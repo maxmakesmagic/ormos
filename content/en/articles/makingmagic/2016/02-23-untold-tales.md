@@ -202,10 +202,10 @@ Until then, may you share some of your own stories that you haven't thought abou
 
 Today's first podcast is part one of a six-part podcast on the design of *Limited Edition (Alpha)*, *Limited Edition (Beta)*, and *Unlimited Edition*.
 
-*   [**Episode 307**](http://media.wizards.com/2016/podcasts/magic/drivetowork307_limitededitionpart1.mp3) *Limited Edition*, Part 1 (18.2 MB)
-*   [**Episode 306**](http://media.wizards.com/2016/podcasts/magic/drivetowork306_chrisrush.mp3) Chris Rush (16.2 MB)
-*   [**Episode 305**](http://media.wizards.com/2016/podcasts/magic/drivetowork305_reprints.mp3) Reprints (16.6 MB)
-*   [**Episode 304**](http://media.wizards.com/2016/podcasts/magic/drivetowork304_firstspart2.mp3) Firsts, Part 2 (15.4 MB)
-*   [**Episode 303**](http://media.wizards.com/2016/podcasts/magic/drivetowork303_firstspart1.mp3) First, Part 1 (17.2 MB)
+*   [**Episode 307**](https://media.ormos.uk/b6/74/b67437b72c0966f3d2bc3b3dbe46ae494ec559abb4484c3dcdd42ce76c081b70.mp3) *Limited Edition*, Part 1 (18.2 MB)
+*   [**Episode 306**](https://media.ormos.uk/c6/9f/c69f6cdbbd18155f90822abefb9dbc828c7af7e229b222fbdd26f60bbb73762b.mp3) Chris Rush (16.2 MB)
+*   [**Episode 305**](https://media.ormos.uk/ef/f0/eff012782246365411264ec5be334e12b4f8c5d3344e90d2ba8a12175a96cbdf.mp3) Reprints (16.6 MB)
+*   [**Episode 304**](https://media.ormos.uk/f3/d3/f3d3e547aae3c172c1d17d94c73f971636e6ba11f9e529983b8f4223fc2660e6.mp3) Firsts, Part 2 (15.4 MB)
+*   [**Episode 303**](https://media.ormos.uk/fa/61/fa614bfbd39040ea8a10857898e5a953e36e8178bec6f224176212339c66f0b9.mp3) First, Part 1 (17.2 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

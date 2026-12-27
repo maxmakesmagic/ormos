@@ -85,7 +85,7 @@ The *Mirage* expansion, originally released in 1996, is a limited, 350 all-new, 
 
 #### Faqs
 
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MirageFAQ120505.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/16/82/1682b46ed8a7a3a7f953f43a64c8f0102c28968954a7b004f7ec260e6db2a2be.rtf)
 
 (For the Mirage FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 
 

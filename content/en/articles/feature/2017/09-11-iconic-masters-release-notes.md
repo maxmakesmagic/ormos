@@ -68,7 +68,7 @@ This article contains information that will become accurate with the release of 
 Document last modified June 29, 2017
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20170911000000/http://media.wizards.com/2017/downloads/IMA_Release_Notes/EN_MTGIMA_ReleaseNotes.docx) | [中国话,汉语;中文](https://web.archive.org/web/20170911000000/http://media.wizards.com/2017/downloads/IMA_Release_Notes/CS_MTGIMA_ReleaseNotes.docx) | [日本語](https://web.archive.org/web/20170911000000/http://media.wizards.com/2017/downloads/IMA_Release_Notes/JP_MTGIMA_ReleaseNotes.docx)
+[English](https://media.ormos.uk/58/c5/58c520d91c5d385c816c576a10693b376f52f3326516b39d16f4a39cc09b7684.docx) | [中国话,汉语;中文](https://media.ormos.uk/d5/19/d519d7dfe05933ea5c49061b7ddc7ddd7281b6447facf46aab79888edd82b15e.docx) | [日本語](https://media.ormos.uk/4e/b4/4eb43d6681e24ab6db1773ac1ad7bd4cc56e8eb1d536585bc8a0ab3b0cf76a99.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [Wizards.com/CustomerService](https://web.archive.org/web/20170911000000/http://www.wizards.com/CustomerService).
 

@@ -56,23 +56,23 @@ render_recovery:
 
 ![Josh Bennett brings you all the interesting stories from behind the scenes at Pro Tour Atlanta 2005!](https://i.ormos.uk/c2/16/c2169a25f81ced07492e569fd02200e0c6377c0b6920f43f0d62365e026ab06d.jpg)
 
-*   [Final](http://webcast.wizards.com/05atlanta/day3/atlantafinal.wmv.zip) (65 MB zip)
-*   [Final Draft](http://webcast.wizards.com/05atlanta/day3/atlantafindraft.wmv.zip) (46 MB zip)
+*   [Final](https://media.ormos.uk/54/17/5417dc364b226b5bea9620283a4de483a8669dca548fcc81ba01b2743ca5ccb1.mp4) (65 MB zip)
+*   [Final Draft](https://media.ormos.uk/80/44/8044704d64dafd366caa1454defc140311091edc701f415b070954e60279a84c.mp4) (46 MB zip)
 
 Semifinal: We Add vs. Les baltringues de Ludipia:
 
-*   [Part I](http://webcast.wizards.com/05atlanta/day3/atlantasfmatch1a.wmv.zip) (36 MB zip)
-*   [Part II](http://webcast.wizards.com/05atlanta/day3/atlantasfmatch1b.wmv.zip) (60 MB zip)
-*   [Draft](http://webcast.wizards.com/05atlanta/day3/atlantasfdraft1.wmv.zip) (50 MB zip)
+*   [Part I](https://media.ormos.uk/b9/87/b9878a393eda8a2e57371707610832315b3b45ee119503be35dbaa5d828918cf.mp4) (36 MB zip)
+*   [Part II](https://media.ormos.uk/d9/51/d951387854492794a2fc7242c073bf7d2e59d1aef0d4c020d2333edd5f14c583.mp4) (60 MB zip)
+*   [Draft](https://media.ormos.uk/06/99/069946156f964dcd363a27fca2baae137b51ad68d1f418bedfdfe05cf98935b2.mp4) (50 MB zip)
 
 Semifinal: Nova vs. One Spin
 
-*   [Part I](http://webcast.wizards.com/05atlanta/day3/atlantasfmatch2.wmv.zip) (53 MB zip)
-*   [Draft](http://webcast.wizards.com/05atlanta/day3/atlantasfdraft2.wmv.zip) (37 MB zip)
+*   [Part I](https://media.ormos.uk/07/1f/071f5fa46ddf69a5edb8c643fca7c6916ed94d41a985623170ad33c851643de6.mp4) (53 MB zip)
+*   [Draft](https://media.ormos.uk/28/d7/28d7e4d92ec220e6e1665a520d527a36d197f24ae6036c15036192e9a3c06ef8.mp4) (37 MB zip)
 *   [Team Spirit on the Pro Tour](https://media.ormos.uk/59/9b/599b790a9f1242406bee450cb79984fbb1dd9d0d28c3b4a4c11eac1a2792b889.mp4) (10.5 MB zip)
-*   [Day 1 wrap-up](http://webcast.wizards.com/05atlanta/day_1_wrap_up.wmv.zip) (3.8 MB zip)
-*   [Day 2 wrap-up](http://webcast.wizards.com/05atlanta/day_2_wrap.wmv.zip) (4.2 MB zip)
-*   [Day 3 wrap-up](http://webcast.wizards.com/05atlanta/day_3_wrap.wmv.zip) (4.2 MB zip)
+*   [Day 1 wrap-up](https://media.ormos.uk/84/16/8416e349d0080b39935ef9784afb54a18a02e59931055a717e7c7d67a147e320.mp4) (3.8 MB zip)
+*   [Day 2 wrap-up](https://media.ormos.uk/f3/a6/f3a6c9deccf8520beb445bf50c538c5472a86a1fbeeeba2e2ab35d3bb95bd0a3.mp4) (4.2 MB zip)
+*   [Day 3 wrap-up](https://media.ormos.uk/ec/77/ec776c126f4c4dd0a349d94602c656c56cf12e67895d7f22fa7fc1b7e4cdf01c.mp4) (4.2 MB zip)
 
 A Few Good Minutes With...
 

@@ -219,7 +219,7 @@ Until then, may your trip to *Amonkhet* be as much fun as our job was making it.
 
 This is the third and final podcast in my three-part series on the design of *Guildpact*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork432_guildpact-pt-3.mp3)
+[Download MP3 Format](https://media.ormos.uk/93/a0/93a0b1005c70cf7bb7b52a77de088cabf20b3015bd26ba7d1b920c06d9acab85.m4a)
 
  
 
@@ -231,8 +231,8 @@ This is the third and final podcast in my three-part series on the design of *Gu
 
 Telling a story can be difficult in any medium, but it's especially hard through the medium of a trading card game. In this podcast, I walk through the difficulties and how we overcome them.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork433_story-through-tcg.mp3)
+[Download MP3 Format](https://media.ormos.uk/5b/c0/5bc09e17283513fe188f1d50dcd1efb16b3a58cf2260ba44622a3399ced9a89a.m4a)
 
-*   [**Episode 431**](http://media.wizards.com/2017/podcasts/magic/drivetowork431_guildpact-pt-2.mp3) *Guildpact*, Part 2 (25.9 MB)
-*   [**Episode 430**](http://media.wizards.com/2017/podcasts/magic/drivetowork430_guildpact-pt-1.mp3) *Guildpact*, Part 1 (25.5 MB)
-*   [**Episode 429**](http://media.wizards.com/2017/podcasts/magic/drivetowork429_planes.mp3) Planes (32.7 MB)
+*   [**Episode 431**](https://media.ormos.uk/33/e4/33e42ba797610f32e94ba0c5fadda748123ea540c90741bc6609fb5f6969233b.m4a) *Guildpact*, Part 2 (25.9 MB)
+*   [**Episode 430**](https://media.ormos.uk/24/21/2421421e08375aca91c66bcd5dc59fe06f24551100a2438118ad158a624f20f8.m4a) *Guildpact*, Part 1 (25.5 MB)
+*   [**Episode 429**](https://media.ormos.uk/55/0d/550d55087e0cb5511fd7f45575a116b92417692257b2b86fb620ab27aeb13028.m4a) Planes (32.7 MB)

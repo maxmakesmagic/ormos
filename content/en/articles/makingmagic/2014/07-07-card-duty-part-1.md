@@ -213,8 +213,8 @@ Until then, may you have a job fun enough that others want a chance to do it.
 
 Today's two podcasts are parts two and three of a five-part series about the design of the final set of the *Zendikar* block, *Rise of the Eldrazi*.
 
-*   [**Episode 137**](http://media.wizards.com/podcasts/magic/drivetowork137_rizeoftheeldrazipart3.mp3) : *Rise of the Eldrazi, Part 3* (13.6 MB)
-*   [**Episode 136**](http://media.wizards.com/podcasts/magic/drivetowork136_rizeoftheeldrazipart2.mp3) : *Rise of the Eldrazi, Part 2* (16.6 MB)
+*   [**Episode 137**](https://media.ormos.uk/36/95/3695c475e4736272fff5c1f54de862a1c9d900d536882b934261409829a39cc1.mp3) : *Rise of the Eldrazi, Part 3* (13.6 MB)
+*   [**Episode 136**](https://media.ormos.uk/92/01/920120619383c2ef7cb40c0a129172e5e83da9acec6e2f4ed285b940ebf360f3.mp3) : *Rise of the Eldrazi, Part 2* (16.6 MB)
 *   [**Episode 135**](https://media.ormos.uk/c2/36/c2368f1a8c93c17079c5d493c21a1e737f54e9cfdcb7dcf9572c1dc48335b508.mp3) : *Rise of the Eldrazi, Part 1* (16.3 MB)
 *   [**Episode 134**](https://media.ormos.uk/37/07/370729660d539113ec554b4e5e6eb8b0d6a42745d23cb2cfe1c1c1c300098849.mp3) : *Art* (15.9 MB)
 *   [**Episode 133**](https://media.ormos.uk/e8/a4/e8a4d602e3eee7af8bc99bb9d7f65dcd30a7f5a31ed313820e3b9ea7fede934e.mp3) : *Designing Commons* (14.2 MB)  

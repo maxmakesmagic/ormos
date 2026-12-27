@@ -15,7 +15,7 @@ The fourth **Magic** expansion, *The Dark*;, focuses on taking magic to its extr
 
 Spoiler List · Checklist · Other Languages
 
-*The Dark* · [32K File](https://web.archive.org/web/20191118105213/https://www.wizards.com/magic/generic/cardlists/The_Dark.txt) · [6K File](https://web.archive.org/web/20191118105213/https://www.wizards.com/magic/generic/cardlists/The_Dark_Checklist.txt) · [IT](https://web.archive.org/web/20191118105213/https://www.wizards.com/magic/generic/cardlists/The_Dark_Italian.html)
+*The Dark* · [32K File](https://media.ormos.uk/fa/e9/fae9f4e672cce4adcc838829527346c6706bffa0c786b816d71a638c5539e11c.txt) · [6K File](https://media.ormos.uk/5b/85/5b859402140ed4af676f5654759f66a81f8fe6855d730676e5cd19b89f8cff06.txt) · [IT](https://web.archive.org/web/20191118105213/https://www.wizards.com/magic/generic/cardlists/The_Dark_Italian.html)
 
 *[The Dark](https://web.archive.org/web/20191118105213/https://www.wizards.com/magic/expert/Dark/DA_story.asp)* Storybook
 

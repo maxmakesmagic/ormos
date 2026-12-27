@@ -68,7 +68,7 @@ missing_images:
 
 ![Chainer's Torment - by Scott McGough](https://i.ormos.uk/d4/fd/d4fd622525eee79efab70a123fb596e623aaed86141eaacee3721d16eb67a092.jpg)
 
-[Download a sample chapter (PDF)](https://web.archive.org/web/20020614130954/http://mi.wizards.com/magic/expert/torment/to_sample_chapter.pdf)
+[Download a sample chapter (PDF)](https://media.ormos.uk/03/70/0370cd88ec7dac3d2147465f6476ad0d2f7b5e2767fc82ca932d16f575dab4ab.pdf)
 
 </div>
 <div class="story-art">

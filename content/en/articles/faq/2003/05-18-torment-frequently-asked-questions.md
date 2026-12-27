@@ -687,7 +687,7 @@ render_recovery:
 
 ![Torment](https://i.ormos.uk/95/3a/953aaa26f6d1188de23ebcef4844b80fe703f98308387bc929f179d337890751.jpg)
 
-[*TormentTM* FAQ in Rich Text format](https://web.archive.org/web/20030518000000/http://wizards.com/magic/products/Torment_FAQ_EN.rtf) (62k) 
+[*TormentTM* FAQ in Rich Text format](https://media.ormos.uk/f0/92/f0928b6000e1870df0f4875950a703e40f0e3a075e900e373234c9e3d10c0f75.rtf) (62k) 
 
   
 

@@ -497,7 +497,7 @@ Daily Wrap-ups (QT): [Day One](https://media.ormos.uk/24/e4/24e472b05a636ba88805
 
 [**Pro Tour-Kobe**](/en/events/2004/ptkob04/live-coverage-of-2004-pro-tour-kobe) (Feb. 27-29, 2004) - Block Constructed
 
-[Finals:](http://www.wizards.com/sideboard/images/ptkob04/kobe_finwrap.zip) Wrap-up (5.34 MB QT)
+[Finals:](https://media.ormos.uk/76/e4/76e487411d1c1b93b8180e8d2a3de13b6e2abefee0c704d8332a0972b38f6e92.mp4) Wrap-up (5.34 MB QT)
 
 [Finals, Game 1:](https://media.ormos.uk/32/c9/32c9f5b3705484f1669bbf5a2cf414ebdb15d8d052a39c0b0e7c4bf31630c0ad.mp4) Masashiro Kuroda vs. Gabriel Nassif (32.9 MB QT)
 
@@ -540,28 +540,28 @@ Daily Wrap-ups (QT): [Day One](https://media.ormos.uk/24/e4/24e472b05a636ba88805
   
   
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/sbrozzi.zip) Luigi Sbrozzi (1.31 MB QT)
+[Player Intro:](https://media.ormos.uk/0b/44/0b44a3485694bed19df347efc32a64c1132ceac985dcc0d495309f25ca987542.mp4) Luigi Sbrozzi (1.31 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/lomoro.zip) Raffaele Lo Moro (0.96 MB QT)
+[Player Intro:](https://media.ormos.uk/c3/a7/c3a782d7efc853622608d4ebf71c074a08d8993936fe5de750a0379933e0173c.mp4) Raffaele Lo Moro (0.96 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/peset.zip) Alexandre Peset (1.80 MB QT)
+[Player Intro:](https://media.ormos.uk/c2/6c/c26cd4e76be59503812fdb2460802947af7fe3d96f9042868d6b68f2d8bf092e.mp4) Alexandre Peset (1.80 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/stark.zip) Ben Stark (1.01 MB QT)
+[Player Intro:](https://media.ormos.uk/d0/bc/d0bcfd3a233177760a47a546ffddc40556922201af7df170e167ca057e1c3275.mp4) Ben Stark (1.01 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/nassif.zip) Gabriel Nassif (1.02 MB QT)
+[Player Intro:](https://media.ormos.uk/86/7c/867c5c234a273b72b073791f9350c6497044c0e79441b95383c5363aa33cb418.mp4) Gabriel Nassif (1.02 MB QT)
 
-[Player Intro](http://www.wizards.com/sideboard/images/ptkob04/fiori.zip): Stefano Fiori (1.06 MB QT)
+[Player Intro](https://media.ormos.uk/4d/a8/4da8f83b19b7593b68994aff84ff188427d9772eb4e5170b5cf3a6a2face2111.mp4): Stefano Fiori (1.06 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/kurodae.zip) Masashiro Kuroda (4.26 MB QT)
+[Player Intro:](https://media.ormos.uk/27/d2/27d243d73ddf8c0dde7d126f45946aab0301364193fc5eb9d901b91c637764cf.mp4) Masashiro Kuroda (4.26 MB QT)
 
-[Player Intro:](http://www.wizards.com/sideboard/images/ptkob04/wiegersma.zip) Jelger Wiegersma (1.31 MB QT)
+[Player Intro:](https://media.ormos.uk/72/25/7225074b9009ca5834f750df799f43e7dfaaf6d26b9213a50412538ed702eac5.mp4) Jelger Wiegersma (1.31 MB QT)
 
-[Interview with Masashiro Kuroda](http://www.wizards.com/sideboard/images/ptkob04/kuroda_interview.zip) (9.62 MB QT)
+[Interview with Masashiro Kuroda](https://media.ormos.uk/d4/00/d40085f2c295520b02e8d504b5e8057002f5819273a123f8f9381f9985e3dc08.mp4) (9.62 MB QT)
 
   
   
 
-Daily Wrap-ups (QT): [Day One](http://www.wizards.com/sideboard/images/ptkob04/kobe_day1wrap.zip) (2.56 MB) | [Day Two](http://www.wizards.com/sideboard/images/ptkob04/kobe_day2wrap.zip) (4.62 MB) | [Day Three](http://www.wizards.com/sideboard/images/ptkob04/kobe_day3wrap.zip) (5.24 MB)
+Daily Wrap-ups (QT): [Day One](https://media.ormos.uk/96/c1/96c1b3094d486eec400bc5732a21dd40ce29f08996c808c5b91ef52546f7f546.mp4) (2.56 MB) | [Day Two](https://media.ormos.uk/0a/e9/0ae978116a6c6f8234cdf9ddc862f5cf731a188e561bcf5870269e235026903c.mp4) (4.62 MB) | [Day Three](https://media.ormos.uk/92/ea/92eaccce7a4bb4a1eb681be49e14805d1402338c8f84923a0e6c789ef0b4f5e1.mp4) (5.24 MB)
 
   
   

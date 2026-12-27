@@ -282,7 +282,7 @@ Until next time, may you have twice the fun when playing *Double Masters*.
 
 In this podcast, I talk with Sheldon Menery about his days of judging and his role in helping to create the Commander format.
 
-[Listen and read the transcript](/podcasts/f0d41744202ca426d1e7001fecac8b8c2d0c1bb17bcf84492dc2d540124c6c3c) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork759_sheldonmenery_27dhyGs7.mp3)
+[Listen and read the transcript](/podcasts/f0d41744202ca426d1e7001fecac8b8c2d0c1bb17bcf84492dc2d540124c6c3c) · [Download MP3 Format](https://media.ormos.uk/f0/d4/f0d41744202ca426d1e7001fecac8b8c2d0c1bb17bcf84492dc2d540124c6c3c.mp3?download=1)
 
   
 
@@ -294,8 +294,8 @@ In this podcast, I talk with Sheldon Menery about his days of judging and his ro
 
 In this podcast, I talk with Shivam Bhatt about his role with Commander and his podcast.
 
-[Listen and read the transcript](/podcasts/a3e803ad594158037b0db2e8b6eb0ed720695b45cb5729ec4f6c7de019a82ac9) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork760_shivambhatt_jYw2sJd8.mp3)
+[Listen and read the transcript](/podcasts/a3e803ad594158037b0db2e8b6eb0ed720695b45cb5729ec4f6c7de019a82ac9) · [Download MP3 Format](https://media.ormos.uk/a3/e8/a3e803ad594158037b0db2e8b6eb0ed720695b45cb5729ec4f6c7de019a82ac9.mp3?download=1)
 
-*   [**Episode 758**](/podcasts/4df7fd0a0509eb20b4f1f93d4c819b6a5265a25a02b87cd756c8b2d4ead112f0) Doug Beyer · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork758_dougbeyer_83ndsuUD.mp3)
-*   [**Episode 757**](/podcasts/d44535275993931616a80615ba44c14c9b852d0fd62cc76029bff8e0be3ab824) Brian Hacker · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork757_brianhacker_s92Djsu9.mp3)
-*   [**Episode 756**](/podcasts/94f0e76cbb800abf7c4e1f3f16bacad4ac2ee7d36ee89631271700fd113316a8) Chris Pikula · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork756_chrispikula_ksdhf374.mp3)
+*   [**Episode 758**](/podcasts/4df7fd0a0509eb20b4f1f93d4c819b6a5265a25a02b87cd756c8b2d4ead112f0) Doug Beyer · [MP3](https://media.ormos.uk/4d/f7/4df7fd0a0509eb20b4f1f93d4c819b6a5265a25a02b87cd756c8b2d4ead112f0.mp3?download=1)
+*   [**Episode 757**](/podcasts/d44535275993931616a80615ba44c14c9b852d0fd62cc76029bff8e0be3ab824) Brian Hacker · [MP3](https://media.ormos.uk/d4/45/d44535275993931616a80615ba44c14c9b852d0fd62cc76029bff8e0be3ab824.mp3?download=1)
+*   [**Episode 756**](/podcasts/94f0e76cbb800abf7c4e1f3f16bacad4ac2ee7d36ee89631271700fd113316a8) Chris Pikula · [MP3](https://media.ormos.uk/94/f0/94f0e76cbb800abf7c4e1f3f16bacad4ac2ee7d36ee89631271700fd113316a8.mp3?download=1)

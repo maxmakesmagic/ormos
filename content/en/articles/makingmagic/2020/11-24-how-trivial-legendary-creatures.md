@@ -708,7 +708,7 @@ Until then, may every game you play improve your *Magic* knowledge.
 
 In this podcast, I interview Mike Elliott, a prolific *Magic* designer from back in the day.
 
-[Listen and read the transcript](/podcasts/105cf0528418436032255be037116c0e0d46c1036534fd8b44f2253bfdaab14a) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork793_mikeelliott_JhU28Ds0.mp3)
+[Listen and read the transcript](/podcasts/105cf0528418436032255be037116c0e0d46c1036534fd8b44f2253bfdaab14a) · [Download MP3 Format](https://media.ormos.uk/10/5c/105cf0528418436032255be037116c0e0d46c1036534fd8b44f2253bfdaab14a.mp3?download=1)
 
   
 
@@ -720,8 +720,8 @@ In this podcast, I interview Mike Elliott, a prolific *Magic* designer from back
 
 This is a trivia column where I give clues about the biggest creatures in the game's history and you guess who they are.
 
-[Listen and read the transcript](/podcasts/2d108818d114197c5a11007651475ab6fd1371503685752dd772f8ae085ed467) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork794_trivialargestcreatures_j3S9At21.mp3)
+[Listen and read the transcript](/podcasts/2d108818d114197c5a11007651475ab6fd1371503685752dd772f8ae085ed467) · [Download MP3 Format](https://media.ormos.uk/2d/10/2d108818d114197c5a11007651475ab6fd1371503685752dd772f8ae085ed467.mp3?download=1)
 
-*   [**Episode 792**](/podcasts/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62) George Fan · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork792_georgefan_sjw82Dsu.mp3)
-*   [**Episode 791**](/podcasts/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367) *Antiquities*, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork791_antiquitiespart2_Uswo87Ss.mp3)
-*   [**Episode 790**](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) *Antiquities*, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork790_antiquitiespart1_Yus83Ydo.mp3)
+*   [**Episode 792**](/podcasts/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62) George Fan · [MP3](https://media.ormos.uk/29/a3/29a39fd082f7acd50181aac3419eb4edafd18733a99b64fdac3ab46157c47f62.mp3?download=1)
+*   [**Episode 791**](/podcasts/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367) *Antiquities*, Part 2 · [MP3](https://media.ormos.uk/37/b2/37b22cb94079ca6343c7a84ea63d481cf064110638a527c4e56b7c55cc2b9367.mp3?download=1)
+*   [**Episode 790**](/podcasts/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e) *Antiquities*, Part 1 · [MP3](https://media.ormos.uk/fd/46/fd46be6ad3512e5d6fdb690e1fd2854fbbb59833b1c4aedf32eb35e747a27a5e.mp3?download=1)

@@ -53,13 +53,13 @@ The *Scourge* expansion includes randomly inserted foil-finished premium cards i
 ## Cardlists
 
 - [Sortable Spoiler List](/en/articles/card-checklists/2003/05-17-scourge)
-- [Checklist .txt (11k)](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/generic/cardlists/sc_checklist_en.txt)
-- [Spoiler list .txt (58k)](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/generic/cardlists/Scourge_Spoiler_en.txt)
+- [Checklist .txt (11k)](https://media.ormos.uk/d1/a5/d1a516daf3ad427dbfc961aa1252010977ca7bc6b9bf59aabebcda42635a8f61.txt)
+- [Spoiler list .txt (58k)](https://media.ormos.uk/96/60/96603115780e6a8b63089ffac012d98a1cb34f2fd1695aefdf64b9f42da1d754.txt)
 
 ## FAQs
 
 - [Scourge FAQ Page](/en/articles/faq/2003/05-19-scourge-frequently-asked-questions)
-- [Scourge FAQ .rtf (38k)](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/products/scourge_faq_en.rtf)
+- [Scourge FAQ .rtf (38k)](https://media.ormos.uk/35/6b/356bf22e2ab41b6ef62dfd890ff11c7cf8a389f86432878c562238ca9f9551a6.rtf)
 
 ![](https://i.ormos.uk/be/fd/befdb25cc846d4c5c46c282174c2f6223ad561e4b34e7730bdb97831203af85c.jpg)
 
@@ -88,11 +88,11 @@ The Exclusive *Scourge* contest is back Online and ready for your entries! Answe
 
 ## Exclusive Scourge Desktop Images
 
-<img class="archive-float-left" src="https://i.ormos.uk/a9/ce/a9cec60b633afed62d59f272f4fc6ef910351d00e9b60d45964ec0e464442486.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_1024x768_en.jpg)\
-[800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_1_800x600_en.jpg)
+<img class="archive-float-left" src="https://i.ormos.uk/a9/ce/a9cec60b633afed62d59f272f4fc6ef910351d00e9b60d45964ec0e464442486.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://i.ormos.uk/b4/d3/b4d307cc4c23ca3fda6fd01ecdf4e755fb1522228920b1e81d60e6de647327a4.jpg)\
+[800x600](https://i.ormos.uk/ef/57/ef57de3b89cfb19fe0674e0cd41a78ff4be92e3d577e4b82eafc2752623247a2.jpg)
 
-<img class="archive-float-left" src="https://i.ormos.uk/be/78/be781fa824f721e03bebfb8f3772c43d72faa58d07f5d344f9c68bd007845b65.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_1024x768_en.jpg)\
-[800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_2_800x600_en.jpg)
+<img class="archive-float-left" src="https://i.ormos.uk/be/78/be781fa824f721e03bebfb8f3772c43d72faa58d07f5d344f9c68bd007845b65.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://i.ormos.uk/4c/78/4c78987414928208d2d5531cccfa9f7b94017a27fa6c1107747f74b69e551a9c.jpg)\
+[800x600](https://i.ormos.uk/22/bd/22bdd590815952e6318b217e76188d3029115dd8b18a958b456824a9b2660157.jpg)
 
-<img class="archive-float-left" src="https://i.ormos.uk/8d/1d/8d1dcd5297636fd5d97e8f66a8d2bab5aa18a302cdcc68ecead638e7914d6771.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_1024x768_en.jpg)\
-[800x600](https://web.archive.org/web/20070505050457/http://www.wizards.com/magic/expert/scourge/images/wallpaper/sc_wallpaper_3_800x600_en.jpg)
+<img class="archive-float-left" src="https://i.ormos.uk/8d/1d/8d1dcd5297636fd5d97e8f66a8d2bab5aa18a302cdcc68ecead638e7914d6771.jpg" width="100" height="75" alt="Scourge wallpaper">[1024x768](https://i.ormos.uk/0d/b2/0db28fe93ce02963ddba6b2bbb0fb42c1d8e9f17163967b493123d982192c2d3.jpg)\
+[800x600](https://i.ormos.uk/12/7b/127b714bb71c14f01fac86b86eb95de2b8682172bdc7d893cef40de86463074c.jpg)

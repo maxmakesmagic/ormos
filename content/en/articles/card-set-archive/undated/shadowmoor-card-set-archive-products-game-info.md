@@ -85,7 +85,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ ](https://web.archive.org/web/20160719043931/https://archive.wizards.com/dci/downloads/MTGSHM%20FAQ%20042108.doc)
+[FAQ ](https://media.ormos.uk/49/ec/49ec1fad2a73db073e0b7e6b9eeef453759dc91fdc1d274399b742db1c45df8e.doc)
 
 **Initial Concept and Game Design:** Mark Rosewater (lead), Sean Fletcher, Mark L. Gottlieb, Devin Low, and Ken Troop
 
@@ -111,6 +111,6 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/1d/ab/1dabdd865058b11479ef17dd7ae5a09f69ece3e20e17c1b9b26d6ed5572e2b57.png)FAQ](https://web.archive.org/web/20160719043931/http://archive.wizards.com/dci/downloads/MTGSHM%20FAQ%20042108.doc)
+[![](https://i.ormos.uk/1d/ab/1dabdd865058b11479ef17dd7ae5a09f69ece3e20e17c1b9b26d6ed5572e2b57.png)FAQ](https://media.ormos.uk/49/ec/49ec1fad2a73db073e0b7e6b9eeef453759dc91fdc1d274399b742db1c45df8e.doc)
 
 </div>

@@ -295,11 +295,11 @@ This is the fourth and final installment of my series on the design of *Avacyn R
 
 This is the eighth podcast in my ten-part series on the two-color pairs.
 
-*   **[**Episode 245**](http://media.wizards.com/2015/podcasts/magic/drivetowork245_blackgreen.mp3)** Black/Green (13.9 MB)
-*   **[Episode 244](http://media.wizards.com/2015/podcasts/magic/drivetowork244_avacynrestoredpart4.mp3)** *Avacyn Restored*, Part 4 (16.1 MB)
-*   [**Episode 243**](http://media.wizards.com/2015/podcasts/magic/drivetowork243_avacynrestoredpart3.mp3) *Avacyn Restored*, Part 3 (15.4 MB)
-*   [**Episode 242**](http://media.wizards.com/2015/podcasts/magic/drivetowork242_avacynrestoredpart2.mp3) *Avacyn Restored*, Part 2 (14.8 MB)
-*   **[**Episode 241**](http://media.wizards.com/2015/podcasts/magic/drivetowork241_avacynrestoredpart1.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
+*   **[**Episode 245**](https://media.ormos.uk/38/02/3802c44ee451dda48bd2482d12cdc3ff0b4961168ccf61d82cd3d6f552fa20dd.mp3)** Black/Green (13.9 MB)
+*   **[Episode 244](https://media.ormos.uk/5b/35/5b35c6230ab85b09989c6d1749ea3fb02cc93c90fae653b11220c7d659401f50.mp3)** *Avacyn Restored*, Part 4 (16.1 MB)
+*   [**Episode 243**](https://media.ormos.uk/74/30/7430ccbacadfa29c87493a75e8fcd7eebf9120b6e6462cb3aa3ad23466e3b072.mp3) *Avacyn Restored*, Part 3 (15.4 MB)
+*   [**Episode 242**](https://media.ormos.uk/67/df/67df0657a64a175bf1c1de919c5ab3da9a975f7584ba4e184b18c5c2fd25b5f5.mp3) *Avacyn Restored*, Part 2 (14.8 MB)
+*   **[**Episode 241**](https://media.ormos.uk/fa/28/fa28902f6d879bbefcf637822ce34ff9bb13642822eb5ed83b7d0564b21151a3.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
 
   
 

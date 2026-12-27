@@ -93,7 +93,7 @@ Just looking at the card, the new artwork by Carl Critchlow pays homage to the o
 
 More importantly, you’ll notice that the text on [Clone](https://web.archive.org/web/20020918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) has gone from a massive seven lines of microscopic writing to a new, sleek four lines of readable rules. The rules team finally streamlined the complicated copy-card rules far enough that [Clone](https://web.archive.org/web/20020918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) could see print without causing massive rules headaches in and of itself, mostly by defining the term "copy" in the rules themselves as opposed to trying to do it on the cards.
 
-Here are the relevant bits of the current copy rules (Full Comp Rules **[here](https://web.archive.org/web/20020918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/MagicCompRules_022002.doc)**):
+Here are the relevant bits of the current copy rules (Full Comp Rules **[here](https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc)**):
 
 **503\. Copying Spells and Abilities**
 

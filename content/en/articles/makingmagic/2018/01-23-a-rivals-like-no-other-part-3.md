@@ -239,7 +239,7 @@ Until then, may your rivals become your friends.
 
 In this podcast, I talk all about the history of one of the most popular creature types in *Magic*, Slivers.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork502_slivers.mp3)
+[Download MP3 Format](https://media.ormos.uk/22/78/2278d5e8642d1f2ca3dacd7ec5fd77ed40ac7c5f29357730452ff0ace7e8e8dc.mp3)
 
  
 
@@ -251,8 +251,8 @@ In this podcast, I talk all about the history of one of the most popular creatur
 
 One of my many jobs is *Un*-rules manager. In this podcast, I talk about my role and about many of the weird rules of *Unstable*.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork503_unstablerules.mp3)
+[Download MP3 Format](https://media.ormos.uk/68/df/68dfff8711dd94c35a14fe2aba4631e933a0819eeb1939c51f889335e8831f3d.mp3)
 
-*   [**Episode 501**](http://media.wizards.com/2017/podcasts/magic/drivetowork501_200andcounting.mp3) 200 and Counting (28.5 MB)
-*   [**Episode 500**](http://media.wizards.com/2017/podcasts/magic/drivetowork500_100andcounting.mp3) 100 and Counting (31.5 MB)
-*   [**Episode 499**](http://media.wizards.com/2017/podcasts/magic/drivetowork499_lessonslearned_kld.mp3) Lessons Learned: *Kaladesh* (22.0 MB)
+*   [**Episode 501**](https://media.ormos.uk/ce/bf/cebf7fb71d9ed1490d2c665ceed0dc4c9a0947b847c639edf4aff419baaf3c03.mp3) 200 and Counting (28.5 MB)
+*   [**Episode 500**](https://media.ormos.uk/f0/ec/f0ec7fcfe6a21a1e4e0e34279a70aa6a7d5b97fad2c6b3c1cb2dc4bffc4cb419.mp3) 100 and Counting (31.5 MB)
+*   [**Episode 499**](https://media.ormos.uk/83/d7/83d70093436c07466960be66ba76fa0a6ca961478b061c6b0ff182691830e8df.mp3) Lessons Learned: *Kaladesh* (22.0 MB)

@@ -254,10 +254,10 @@ This podcast is about stories from when I was just a *Magic* player, before I ca
 
 This is a continuation of my stories about my early days, focused on a few high-profile tournaments I played in before becoming a Wizards employee.
 
-*   [**Episode 319**](http://media.wizards.com/2016/podcasts/magic/drivetowork319_earlytournaments.mp3) Early Tournaments (18.1 MB)
-*   [**Episode 318**](http://media.wizards.com/2016/podcasts/magic/drivetowork318_earlydays.mp3) Early Days (14.0 MB)
-*   [**Episode 317**](http://media.wizards.com/2016/podcasts/magic/drivetowork317_lessonslearnedtheros.mp3) Lessons Learned: *Theros* (15.5 MB)
-*   [**Episode 316**](http://media.wizards.com/2016/podcasts/magic/drivetowork316_designspace.mp3) Design Space (19.5 MB)
-*   [**Episode 315**](http://media.wizards.com/2016/podcasts/magic/drivetowork315_collaboration.mp3) Collaboration (22.3 MB)
+*   [**Episode 319**](https://media.ormos.uk/82/25/82258df4be529abf70f61742e77bf57c837d78d81a6c90ba10e25e75dcd5264e.mp3) Early Tournaments (18.1 MB)
+*   [**Episode 318**](https://media.ormos.uk/06/d4/06d401584b209ab32fdfc1499b755892756aa0e0d509d81c9935d23b571f992f.mp3) Early Days (14.0 MB)
+*   [**Episode 317**](https://media.ormos.uk/64/30/6430dd3fabc84dc9b1cc202a4e2203ff4fb8a90e569f6044d0aca27dd11b795a.mp3) Lessons Learned: *Theros* (15.5 MB)
+*   [**Episode 316**](https://media.ormos.uk/27/02/2702b1203047728c4dc3be75705a1170aac306a16f721da699e47aab20c4364a.mp3) Design Space (19.5 MB)
+*   [**Episode 315**](https://media.ormos.uk/f2/62/f262023bcc076cb82da9902dd54ac416de67e76aa7bb98d697983d39cb4891bd.mp3) Collaboration (22.3 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

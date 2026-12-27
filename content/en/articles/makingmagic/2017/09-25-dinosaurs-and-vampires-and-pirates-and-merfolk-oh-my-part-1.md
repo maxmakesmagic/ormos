@@ -292,7 +292,7 @@ Until then, may you make some *Ixalan* stories of your very own.
 
 This is the fifteenth podcast in my 20-podcast series "20 Years, 20 Lessons." In this podcast, I talk about the importance of designing a component for the audience it's intended for.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork472_20lessons_designingcomponents.mp3) 
+[Download MP3 Format](https://media.ormos.uk/18/cd/18cd706b4ff0ad1c28975fc6866cbd3de9cf64ed8da55664dadd1838d6e2f137.mp3) 
 
  
 
@@ -302,8 +302,8 @@ This is the fifteenth podcast in my 20-podcast series "20 Years, 20 Lessons." In
 
 For the first time ever, I have a guest who isn't in the car with me. Thanks to new technology, I now have the ability to have a guest phone in. Gavin Verhey of *Magic* R&D tests out this new technology with me.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork473_gavinverhey.mp3) 
+[Download MP3 Format](https://media.ormos.uk/13/4c/134c02819904b69c06259916d03ee7c53c8dc3e6ee655c60d7828e8e7931613f.mp3) 
 
-*   [**Episode 471**](http://media.wizards.com/2017/podcasts/magic/drivetowork471_sdcc2017.mp3) San Diego Comic-Con 2017 (23.0 MB)
-*   [**Episode 470**](http://media.wizards.com/2017/podcasts/magic/drivetowork470_thepit.mp3) The Pit (21.0 MB)
-*   [**Episode 469**](http://media.wizards.com/2017/podcasts/magic/drivetowork469_startingadesign.mp3) Starting a Design (25.2 MB)
+*   [**Episode 471**](https://media.ormos.uk/14/65/146545894a4c4dc18b4714b7f06eaf110684646a07bd37b800d98311c2450178.mp3) San Diego Comic-Con 2017 (23.0 MB)
+*   [**Episode 470**](https://media.ormos.uk/6a/40/6a40a761bbcba1aa9edbdc15ab5989816f23ebb425ec19a9fffc19499e99705f.mp3) The Pit (21.0 MB)
+*   [**Episode 469**](https://media.ormos.uk/38/ba/38bac1e4e955edbbde4cde0b04a08c582dd18fc3cc4c64a8b7ab9b09aefa8ce6.mp3) Starting a Design (25.2 MB)

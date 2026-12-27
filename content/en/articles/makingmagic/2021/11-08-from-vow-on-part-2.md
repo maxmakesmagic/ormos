@@ -240,7 +240,7 @@ Until then, may you enjoy surviving the world of Innistrad in *Innistrad: Crimso
 
 I sit down with Designer Erik Lauer, and we talk about the design of *Khans of Tarkir*.
 
-[Listen and read the transcript](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork883_ktkwitherik_jwsdh223.mp3)
+[Listen and read the transcript](/podcasts/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2) · [Download MP3 Format](https://media.ormos.uk/fc/f5/fcf58ff2c27090ac02bf5a7098b572c60aa0aa76fabfe4064cc1e15e2cd459b2.mp3?download=1)
 
   
 
@@ -250,8 +250,8 @@ I sit down with Designer Erik Lauer, and we talk about the design of *Khans of T
 
 This is part two of a two-part series where I go over the various changes to the color pie as outlined in the 2021 Mechanical Color Pie article.
 
-[Listen and read the transcript](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)
+[Listen and read the transcript](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) · [Download MP3 Format](https://media.ormos.uk/29/28/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118.mp3?download=1)
 
-*   [**Episode 882**](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) Color Pie Changes 2021, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork882_colorpiechanges2021part1_Mwu23snw.mp3)
-*   [**Episode 881**](/podcasts/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3) *Strixhaven* with Yoni Skolnik · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork881_stxwithyoni_Mwusdy23.mp3)
-*   [**Episode 880**](/podcasts/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1) Cards Starting with X · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork880_cardsstartingwithx_js7dhswy.mp3)
+*   [**Episode 882**](/podcasts/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f) Color Pie Changes 2021, Part 1 · [MP3](https://media.ormos.uk/6e/b2/6eb210469cfdbc122db279cd4888eb5ed8f5032e13684bc7c0cf25dee896804f.mp3?download=1)
+*   [**Episode 881**](/podcasts/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3) *Strixhaven* with Yoni Skolnik · [MP3](https://media.ormos.uk/28/be/28be3647b969f7458781876671942e55a4564d8ca5117bc11591ff440e079ed3.mp3?download=1)
+*   [**Episode 880**](/podcasts/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1) Cards Starting with X · [MP3](https://media.ormos.uk/34/09/34096e39dfe88578ee1aa1ae76d8b7acc5baf1f92975ffe534536eb529ce15a1.mp3?download=1)

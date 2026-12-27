@@ -73,4 +73,4 @@ The *Magic* Story Podcast goes behind the scenes with the people who make the wo
 
 Yahenni's creator Alison Luhrs joins Blake to discuss her contributions and feelings toward *Magic*'s story.
 
-[Listen and read the transcript](/podcasts/cd43a197e03262ac2e115114f26d3b8f97c15467880d6b9802572aa02af062ea) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170308_alisonluhrs.mp3)
+[Listen and read the transcript](/podcasts/cd43a197e03262ac2e115114f26d3b8f97c15467880d6b9802572aa02af062ea) · [Download MP3 Format](https://media.ormos.uk/cd/43/cd43a197e03262ac2e115114f26d3b8f97c15467880d6b9802572aa02af062ea.mp3?download=2)

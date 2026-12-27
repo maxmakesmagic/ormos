@@ -74,7 +74,7 @@ Compiled by Matt Tabak, with contributions from Laurie Cheers, Carsten Haese, El
 Document last modified March 27, 2014
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20140604000000/http://media.wizards.com/images/magic/tcg/products/cns/834gnjrgv/EN_MTGCNS_RELEASENOTES.doc) | [\# 中国话,汉语;中文](https://web.archive.org/web/20140604000000/http://media.wizards.com/images/magic/tcg/products/cns/834gnjrgv/CS_MTGCNS_RELEASENOTES.doc) | [日本語](https://web.archive.org/web/20140604000000/http://media.wizards.com/images/magic/tcg/products/cns/834gnjrgv/JP_MTGCNS_RELEASENOTES.doc)
+[English](https://media.ormos.uk/10/da/10da55626328c93b6db9f14bcb674afdf8d3aa304266a385d17defb0c93f53e2.doc) | [\# 中国话,汉语;中文](https://media.ormos.uk/87/88/8788b3504e5424fdbac324d69ed1096b92f341e188733844f65bdfcbb444c94c.doc) | [日本語](https://media.ormos.uk/35/f1/35f12bd0b4ef5f1782d1f5ed2b4cab3746808e9884464c9ce17bf31d72a3771f.doc)
 
 The Release Notes include information concerning the release of a new **Magic: The Gathering** set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the **Magic** rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [Wizards.com/CustomerService](http://wizards.custhelp.com/).
 

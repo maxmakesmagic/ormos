@@ -30,7 +30,7 @@ But as Ravnica crumbles, a method emerges from the madness, and it becomes clear
 
 Something must be done. And unfortunately for Kos, being dead doesn't mean you don't have a job to do.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20060813112325/http://www.wizards.com/books/downloads/products_magicnovel_955327400.zip)
+[Read a sample chapter (ZIP)](https://media.ormos.uk/4c/b0/4cb0e456a8ab84c4934f7e8a94c26838cafef909474cd8c1b76597daba48abd2.zip)
 
 | Book | Dissension |
 |---|---|

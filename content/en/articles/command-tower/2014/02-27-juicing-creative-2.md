@@ -802,7 +802,7 @@ A Commander idea I haven't been able to try building for myself is using a point
 
 > —Kenneth
 
-Kenneth shared [the points system his local game store uses](https://web.archive.org/web/20140227000000/http://media.wizards.com/images/magic/daily/ct/2014/PointsCommander.txt), and if keeping track of a few extra details sounds like a better plan than aggressive defeat of your enemies, give it a try and let me know how it works out for you. 
+Kenneth shared [the points system his local game store uses](https://media.ormos.uk/87/47/8747c1568fcbb568ba313a67e8bdf3f60f615371c13920a200c078ea6f21d925.txt), and if keeping track of a few extra details sounds like a better plan than aggressive defeat of your enemies, give it a try and let me know how it works out for you. 
 
 The Road Less Traveled
 

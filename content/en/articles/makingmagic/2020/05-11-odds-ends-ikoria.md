@@ -234,7 +234,7 @@ Until then, may you make and play a lot of monsters.
 
 For years, this has been the number-one request for a carpool guest for the podcast, but as Richard doesn't live near me, nor work at Wizards anymore, it's been an unobtainable goal. Thus, he seemed like a great guest for my at-home edition where...
 
-[Listen and read the transcript](/podcasts/692bb3f64205118381178227b8304514ebd783f2dbdafe84c3ea0f941602d051) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork737_richardgarfield_Y83uI3oO.mp3)
+[Listen and read the transcript](/podcasts/692bb3f64205118381178227b8304514ebd783f2dbdafe84c3ea0f941602d051) · [Download MP3 Format](https://media.ormos.uk/69/2b/692bb3f64205118381178227b8304514ebd783f2dbdafe84c3ea0f941602d051.mp3?download=1)
 
   
 
@@ -246,8 +246,8 @@ For years, this has been the number-one request for a carpool guest for the podc
 
 Donald Smith Jr. is a member of the Play Design team, and I talk with him about what Play Design does.
 
-[Listen and read the transcript](/podcasts/2e1abd3520d3816ffe7f6ab129de85291ea70ae19fe83899dac79c856fc057cb) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork738_donaldsmith_Hu28Yhd8.mp3)
+[Listen and read the transcript](/podcasts/2e1abd3520d3816ffe7f6ab129de85291ea70ae19fe83899dac79c856fc057cb) · [Download MP3 Format](https://media.ormos.uk/2e/1a/2e1abd3520d3816ffe7f6ab129de85291ea70ae19fe83899dac79c856fc057cb.mp3?download=1)
 
-*   [**Episode 736**](/podcasts/635932495b9fc61c60733197df19345460b5c72d788fc38c3fda75f2445f34e8) Matt Place, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork736_mattplacept2_jOud28IS.mp3)
-*   [**Episode 735**](/podcasts/df71040e19d756554c6b39bee598d8c78bf47094ef2d21edcf38530a5cadbad3) Matt Place, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork735_mattplacept1_wiUd928K.mp3)
-*   [**Episode 734**](/podcasts/2a97bfc3901859de7fc70192f9fad586fae29d3fe541763bef91009f12a25b9e) Chris Mooney · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork734_chrismooney_8Uds9uYt.mp3)
+*   [**Episode 736**](/podcasts/635932495b9fc61c60733197df19345460b5c72d788fc38c3fda75f2445f34e8) Matt Place, Part 2 · [MP3](https://media.ormos.uk/63/59/635932495b9fc61c60733197df19345460b5c72d788fc38c3fda75f2445f34e8.mp3?download=1)
+*   [**Episode 735**](/podcasts/df71040e19d756554c6b39bee598d8c78bf47094ef2d21edcf38530a5cadbad3) Matt Place, Part 1 · [MP3](https://media.ormos.uk/df/71/df71040e19d756554c6b39bee598d8c78bf47094ef2d21edcf38530a5cadbad3.mp3?download=1)
+*   [**Episode 734**](/podcasts/2a97bfc3901859de7fc70192f9fad586fae29d3fe541763bef91009f12a25b9e) Chris Mooney · [MP3](https://media.ormos.uk/2a/97/2a97bfc3901859de7fc70192f9fad586fae29d3fe541763bef91009f12a25b9e.mp3?download=1)

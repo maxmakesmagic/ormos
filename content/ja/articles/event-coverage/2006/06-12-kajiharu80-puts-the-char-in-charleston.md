@@ -56,11 +56,11 @@ render_recovery:
 ## VIDEO COVERAGE
 
 *   [Prelude to a Championship](https://media.ormos.uk/54/ad/54ad568a9b10a0922d46b97f07de8010eeb57e673b85526298c9ac2c70f5766b.mp4) (18 MB zip)
-*   [Semifinal 1: Kajiharu80 vs. D-25](http://webcast.wizards.com/06charleston/sunday/ptcharleston_sf1.zip) (66 MB zip)
-*   [Semifinal 2: Raaala Pumba vs. Big Timing with Big Oots](http://webcast.wizards.com/06charleston/sunday/ptcharleston_sf2.zip) (44 MB zip)
-*   [Final: Kajiharu80 vs. Raaala Pumba](http://webcast.wizards.com/06charleston/sunday/ptcharleston_final.zip) (69 MB zip)
-*   [Day Two Wrap-up](http://webcast.wizards.com/06charleston/saturday/day_2_wrap.mp4.zip) (10.7 MB zip)
-*   [Day One Wrap-up](http://webcast.wizards.com/06charleston/friday/day_1_.mp4.zip) (14 MB zip)
+*   [Semifinal 1: Kajiharu80 vs. D-25](https://media.ormos.uk/f5/37/f537a7ef6cf8859cfc8fdf3f8e918cc1f6bdc057285146739093f3e722a4b779.mp4) (66 MB zip)
+*   [Semifinal 2: Raaala Pumba vs. Big Timing with Big Oots](https://media.ormos.uk/96/7a/967a60a24ff1bac148c7f1a8615b90e93dabb3aeb26cbf3df6af259e970df85b.mp4) (44 MB zip)
+*   [Final: Kajiharu80 vs. Raaala Pumba](https://media.ormos.uk/2a/a3/2aa36822ab8fc8951fad9fec896c74733ce25e72f4e30a821981394d9d66212f.mp4) (69 MB zip)
+*   [Day Two Wrap-up](https://media.ormos.uk/4c/a8/4ca88ddbe56550663fa7fc68d2014cf62285bab076f61fd0c65d998e06bce211.mp4) (10.7 MB zip)
+*   [Day One Wrap-up](https://media.ormos.uk/4b/56/4b56d0efc5517ffa7596f8a6964d3e28fe652b25460d30cd9f23647e21faa2db.mp4) (14 MB zip)
 *   [Top 4 Interview: Raaala Pumba](https://media.ormos.uk/02/d1/02d18dcbdc6de7fe240a02d4848a702ad9cb5560f5babe28961c63abbfe188e2.mp4) (7.9 MB zip)
 *   [Top 4 Interview: Kajiharu80](https://media.ormos.uk/41/cb/41cbe40e72e21f0ea0b0b2caabf3235c43e470ef72194dad22270fb0acb0e0f0.mp4) (7.6 MB zip)
 *   [Top 4 Interview: D-25](https://media.ormos.uk/35/55/355513c6ca54f3ca4a1b49136627522fe273e3c9eb530c2522438c53bea8067c.mp4) (7.2 MB zip)

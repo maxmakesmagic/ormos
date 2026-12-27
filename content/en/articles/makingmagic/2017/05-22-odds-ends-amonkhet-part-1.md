@@ -283,7 +283,7 @@ Until then, may you continue to explore *Amonkhet* and discover even more questi
 
 This is part one of a two-part series where I examine the first *Great Designer Search* in detail. I walk through all the tests to get in and then all the challenges given to the contestants.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork436_gds-pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/e5/13/e5130e075861c22b53f3573255c3a1f210ba064f9b4f19b06c2b4d2c62dec238.mp3)
 
  
 
@@ -295,8 +295,8 @@ This is part one of a two-part series where I examine the first *Great Designer 
 
 This is part two of a two-part series where I examine the first *Great Designer Search* in detail. I walk through all the tests to get in and then all the challenges given to the contestants.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork437_gds-pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/b8/14/b814416427247246b7986b858c9317e207aa4f7f1960704df8e9630f2589d85c.mp3)
 
-*   [**Episode 435**](http://media.wizards.com/2017/podcasts/magic/drivetowork435_principles-magic-rnd.mp3) Principles of Magic R&D (28.2 MB)
-*   [**Episode 434**](http://media.wizards.com/2017/podcasts/magic/drivetowork434_20lessons_fun.mp3) 20 Lessons: Fun (26.0 MB)
-*   [**Episode 433**](http://media.wizards.com/2017/podcasts/magic/drivetowork433_story-through-tcg.mp3) Telling a Story Through a Trading Card Game (22.0 MB)
+*   [**Episode 435**](https://media.ormos.uk/83/ed/83ed9ba443334eb7efeee004ea929d3bc0bed4bdbae51d8e038b10d3674b8da1.mp3) Principles of Magic R&D (28.2 MB)
+*   [**Episode 434**](https://media.ormos.uk/0c/c7/0cc71a3ac1bc211a36a3d58f37ed948b88b6e668c6e7a34ca7b843e9ba2c3ac8.mp3) 20 Lessons: Fun (26.0 MB)
+*   [**Episode 433**](https://media.ormos.uk/5b/c0/5bc09e17283513fe188f1d50dcd1efb16b3a58cf2260ba44622a3399ced9a89a.m4a) Telling a Story Through a Trading Card Game (22.0 MB)

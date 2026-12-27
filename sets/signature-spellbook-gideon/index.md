@@ -12,7 +12,7 @@ thumb: https://i.ormos.uk/5c/09/5c0996607494b10f1906aa33d82a54dba8a23788be233ddc
 art: https://i.ormos.uk/89/c5/89c522faaed1ec53e77d5f148c7651c2d9903eafb8a28bb8ad9d38a16f0dfbd7.webp
 art_source: https://media.wizards.com/2019/images/magic/ss2/Gideon_ss2.jpg
 ---
-[Watch the video](https://media.wizards.com/2019/images/magic/ss2/Gideon_ss2.mp4)
+[Watch the video](https://media.ormos.uk/39/a9/39a9d69cf1ac975e86c1ae957401abeaf2076c0996d9f7ee1bdf1ebe7b3a0126.mp4)
 
 ![Signature Spellbook: Gideon](https://i.ormos.uk/ca/3c/ca3cfbb482da89d1ec2804ca272ad561b6d65b94105a09db0728226a831270fa.png)
 

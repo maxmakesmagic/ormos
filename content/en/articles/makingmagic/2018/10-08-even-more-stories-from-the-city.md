@@ -251,7 +251,7 @@ Until next time, may you find the guild that speaks to you.
 
 In this podcast, I examine the history of Squirrels in *Magic*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork577_squirrels_ty901iLo.mp3)
+[Download MP3 Format](https://media.ormos.uk/46/4f/464fdc989196a26f38d8f04752e11bd266fd5df9c287e5865ca1d7e30bf00f1b.mp3)
 
   
 
@@ -265,8 +265,8 @@ In this podcast, I examine the history of Squirrels in *Magic*.
 
 My carpool guest Scott Van Essen and I talk about the design of the new *Transformers Trading Card Game*, which he and I both worked on.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork578_transformerstcg_0mloT3u7.mp3)
+[Download MP3 Format](https://media.ormos.uk/02/a8/02a8d4b6d7500d555f4ebcdcc0b9cbf54696ecb02dd9de164ea3c2f89ecd83e6.mp3)
 
-*   [**Episode 576**](https://media.wizards.com/2018/podcasts/magic/drivetowork576_historyofmagic_h3Rs7rEe.mp3) History of *Magic*
-*   [**Episode 575**](https://media.wizards.com/2018/podcasts/magic/drivetowork575_sdcc2018_7yTu98dD.mp3) SDCC 2018
-*   [**Episode 574**](https://media.wizards.com/2018/podcasts/magic/drivetowork574_greenspeaks_Uta176Ds.mp3) Color Talk – Green Speaks
+*   [**Episode 576**](https://media.ormos.uk/c7/00/c70055ff0a6ba72be3ec68672dd62ce2855d16f9719dbe5ad9b165f533a45400.mp3) History of *Magic*
+*   [**Episode 575**](https://media.ormos.uk/38/10/38105b514e70fe5e262bcbfc461fc70e12af1523a9151f8b4b61d3363919a607.mp3) SDCC 2018
+*   [**Episode 574**](https://media.ormos.uk/b2/2d/b22dd386a3a77cc0331d194c885c1bc6c5a6263c5c568dbbb77eef384f66a57f.mp3) Color Talk – Green Speaks

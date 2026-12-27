@@ -52,7 +52,7 @@ The players of team **Godzilla** comment on their strategy:
 
 ### Mini-Movie
 
-[View a mini-movie of Godzilla in action.](https://web.archive.org/web/20130520132210/http://wizards.com/sideboard/GPNAGOYA00/images/godzillamovie.MPG)
+[View a mini-movie of Godzilla in action.](https://media.ormos.uk/c5/77/c5778b18dfe5f6072081f8bb813a0c010b5eec388e5cedaeb947679df9713d55.mp4)
 
 <div class="archive-note">
 

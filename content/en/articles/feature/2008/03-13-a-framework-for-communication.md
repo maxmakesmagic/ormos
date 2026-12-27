@@ -74,7 +74,7 @@ The manner in which we discuss communication is in terms of information, since e
 2.  Information that players should not be allowed to directly lie about, but *should* be able to represent poorly.
 3.  Information that players have no responsibility to represent correctly at all.
 
-By classifying these types of information, we can provide a strong framework for communication. Our new Communication Policy, found under [section 50 of the March 2008 Penalty Guide, provides that framework](https://web.archive.org/web/20080313000000/http://archive.wizards.com/dci/downloads/dci_pg_080301.doc).
+By classifying these types of information, we can provide a strong framework for communication. Our new Communication Policy, found under [section 50 of the March 2008 Penalty Guide, provides that framework](https://media.ormos.uk/99/be/99bef41e4fb8e0e7d58288acbc60849c848b4622d81eb4abd9a2f0b23f8a4e5c.doc).
 
 ### Interesting Implications
 

@@ -67,19 +67,19 @@ Checklist
 
 Other Languages
 
-[.TXT (54K)](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/generic/cardlists/ap_spoiler_en.txt)
+[.TXT (54K)](https://media.ormos.uk/ae/8d/ae8d2ccd551572c671dee485558a84ec023d057e32c2ca2a4c9684149cc8f3c6.txt)
 
-[.TXT (11K)](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/generic/cardlists/ap_checklist_en.txt)
+[.TXT (11K)](https://media.ormos.uk/7b/34/7b345bdff7352bacb499706d3199b50a593b39ce0b1af3bee5b10b94d2076c71.txt)
 
 SP | PT | IT | DE | FR |
 
 Spoiler PDF\
 (1.7 MB)
 
-[English](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_en.pdf)
+[English](https://media.ormos.uk/1d/c1/1dc144129d71831f37f5d93029a73e97da10120cd2108bcdccdc40e40fcca2cf.pdf)
 
-[SP](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_sp.pdf) | [PT](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_pt.pdf) | [IT](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_it.pdf)\
-[DE](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_de.pdf) | [FR](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_fr.pdf) | [JP (14 MB)](https://mi.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_jp.pdf)
+[SP](https://media.ormos.uk/2e/97/2e970baa34f585752d0d8c3a2f9690ef2038046dbcd8ab98f7ba9f095581bc3f.pdf) | [PT](https://media.ormos.uk/2d/a1/2da11cb5e26a3d38a2f97fc6e521c4f3bf5b6489090e5b5d964e64efe2e531e2.pdf) | [IT](https://media.ormos.uk/f8/d7/f8d7717c31d1352e158f1ff642ff8a056b2c2bac6d266b80594fb64666285970.pdf)\
+[DE](https://media.ormos.uk/38/b4/38b44241cf2d8029ab38303596f8258242f9803658fe087aa452a363cf6c4d3b.pdf) | [FR](https://media.ormos.uk/ea/d0/ead021f2b534b4f9f8d317dd82e5ffb561d8cfd52583ce99c6618361f5903aea.pdf) | [JP (14 MB)](https://media.ormos.uk/58/af/58afe9883544ab6e81cb525eac8d51d32628913af5cfafab3b024acc7e276a06.pdf)
 
 ## Theme Decks
 
@@ -105,18 +105,18 @@ Spoiler PDF\
 
 ![](https://i.ormos.uk/73/55/7355a499955da09f995a6ed1b5aa010160a128ac98496a3b6068095327375028.jpg)
 
-[1024x768](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse1_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse1_800x600.bmp)\
-[640x480](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse1_640x480.bmp)
+[1024x768](https://i.ormos.uk/79/22/7922fe467e59b84dff86cb28dd1952200b06c7a667a9f851b6f366d3cc0a44a3.bmp)\
+[800x600](https://i.ormos.uk/12/c1/12c131321d4c555e9697f8fe80f52594255ca36535b76227e4b6be5046c5357d.bmp)\
+[640x480](https://i.ormos.uk/81/53/8153536304f5083258145936acc788204f1a2f9894d2702dbec1e8cad3685b4b.bmp)
 
 ![](https://i.ormos.uk/05/bc/05bc77f3a72b32e2142c9c71e946b02f4765a87061256342d32948a942e4673d.jpg)
 
-[1024x768](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse2_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse2_800x600.bmp)\
-[640x480](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse2_640x480.bmp)
+[1024x768](https://i.ormos.uk/70/f2/70f29506ea17b020adf0d8f800ab4393207e10675a58e58cb8747ecd3c52a2a2.bmp)\
+[800x600](https://i.ormos.uk/63/19/63199bc59503b9c8f6c89e75693c5de91ee2866a3fc8a76bf54d983674185ba4.bmp)\
+[640x480](https://i.ormos.uk/ad/43/ad436b3608b83e44f574d53e23a0097b2128850bb7205d5e241cc224e5c17df4.bmp)
 
 ![](https://i.ormos.uk/76/c4/76c49463c7e64b54916af9ee9acf8de5c5bf2717e7976fe1372914e58bcf43bb.jpg)
 
-[1024x768](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse3_1024x768.bmp)\
-[800x600](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse3_800x600.bmp)\
-[640x480](https://web.archive.org/web/20070930064847/http://www.wizards.com/magic/expert/apocalypse/apocalypse3_640x480.bmp)
+[1024x768](https://i.ormos.uk/0d/46/0d4657ba19f8112e6ac15910d4bd5435412db25b13c09e84b019fedda6a4bec2.bmp)\
+[800x600](https://i.ormos.uk/a7/cc/a7cc31a36ec2f0f25eb1a24855840eda61ddb1c696badbdf068da7d645925fe7.bmp)\
+[640x480](https://i.ormos.uk/10/f1/10f1064cceac66c527275d4ccec26c99695db1fff8be61757e46a9ca1bfd3ed0.bmp)

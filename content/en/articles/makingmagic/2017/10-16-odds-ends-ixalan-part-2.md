@@ -286,7 +286,7 @@ Until then, may you play *Ixalan* and come up with even more questions.
 
 In this podcast, I talk about how Wizards interacts with our freelance artists.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork478_artists.mp3)
+[Download MP3 Format](https://media.ormos.uk/51/be/51becd416377fa9500eacd53e174c5901f425d8e6cba1be8f661e1e85c6f91bb.mp3)
 
  
 
@@ -298,8 +298,8 @@ In this podcast, I talk about how Wizards interacts with our freelance artists.
 
 I am often asked what factors determine when we choose to keyword a mechanic. In this podcast, I talk all about this topic.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork479_whentokeyword.mp3)
+[Download MP3 Format](https://media.ormos.uk/63/56/63564992d6dce1623ce7dba0c9b15e3bdf49b42c0c5a17b45260a30a23e22878.mp3)
 
-*   [**Episode 477**](http://media.wizards.com/2017/podcasts/magic/drivetowork477_topicalblend.mp3) Topical Blend (20.8 MB)
-*   [**Episode 476**](http://media.wizards.com/2017/podcasts/magic/drivetowork476_hou.mp3) *Hour of Devastation* (18.5 MB)
-*   [**Episode 475**](http://media.wizards.com/2017/podcasts/magic/drivetowork475_givinginput.mp3) Giving Input (18.8 MB)
+*   [**Episode 477**](https://media.ormos.uk/d2/89/d2894bfd924037854c110baf3a7a6863342b97772724b02063f932aa32e0285d.mp3) Topical Blend (20.8 MB)
+*   [**Episode 476**](https://media.ormos.uk/83/ef/83ef14cd3e511a3df888e64496c457673b388cba78d588cab9e97581fa47039a.mp3) *Hour of Devastation* (18.5 MB)
+*   [**Episode 475**](https://media.ormos.uk/b3/4e/b34e434c541100d5a25083283f2ba48961fcdfffb37673dfb5010716ee63ac4a.mp3) Giving Input (18.8 MB)

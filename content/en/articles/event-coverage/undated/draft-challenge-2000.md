@@ -53,5 +53,5 @@ archive_source:
 
 *   [Draft Picks](https://web.archive.org/web/20020220220659/http://www.wizards.com/sideboard/eventarticle.asp?event=MSDC00&name=draftpicks)
 *   [Deck Lists](https://web.archive.org/web/20020220220659/http://www.wizards.com/sideboard/eventarticle.asp?event=MSDC00&name=decks)
-*   [Draft Challenge Mini-Movie](https://web.archive.org/web/20020220220659/http://www.wizards.com/sideboard/MSDC00/images/DraftChallenge.MPG)
+*   [Draft Challenge Mini-Movie](https://media.ormos.uk/05/1b/051b2b6e6f81cdd2201b4ac66d5beb9be4357766bdcadb5484fedf92397d10ea.mp4)
 *   [Photo Coverage](https://web.archive.org/web/20020220220659/http://www.wizards.com/sideboard/photos.asp?event=MSDC00&sort=bysubject)

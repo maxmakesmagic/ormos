@@ -242,10 +242,10 @@ This is part two of my four-part series on the design of *Urza's Saga*.
 
 This is part three of my four-part series on the design of *Urza's Saga*.
 
-*   **[Episode 343](http://media.wizards.com/2016/podcasts/magic/drivetowork338_thegathering.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
-*   **[Episode 342](http://media.wizards.com/2016/podcasts/magic/drivetowork337_gamingspast.mp3)** *Urza's Saga*, Part 2 (15.7 MB)
-*   [**Episode 341**](http://media.wizards.com/2016/podcasts/magic/drivetowork341_urzassagapart1.mp3) *Urza's Saga*, Part 1 (17.7 MB)
-*   [**Episode 340**](http://media.wizards.com/2016/podcasts/magic/drivetowork340_subtypes.mp3) Subtypes (17.0 MB)
-*   [**Episode 339**](http://media.wizards.com/2016/podcasts/magic/drivetowork339_supertypes.mp3) Supertypes (22.5 MB)
+*   **[Episode 343](https://media.ormos.uk/0b/cb/0bcbee38cb7ad1ab481c1f0255d9937e9e315cbe230f65c860125d3d5a48c26f.mp3)** *Urza's Saga*, Part 3 (16.7 MB)
+*   **[Episode 342](https://media.ormos.uk/0e/8f/0e8fff9e5df4976b34c1633f0d716b57011e0880053e8faa50c55ddf4ef92245.mp3)** *Urza's Saga*, Part 2 (15.7 MB)
+*   [**Episode 341**](https://media.ormos.uk/c6/ce/c6ce9e1010fac1de4c5b80e893392bfac86166e0cdacbcfed8aff3a7c9a6a562.mp3) *Urza's Saga*, Part 1 (17.7 MB)
+*   [**Episode 340**](https://media.ormos.uk/24/4a/244a15624be51e5aa94cc4f6cd86b617a723633cc0e1b194ae62046484b9673d.mp3) Subtypes (17.0 MB)
+*   [**Episode 339**](https://media.ormos.uk/9e/9e/9e9e709cc4a44239a4f470689a029b61e9aea1e75007e45a2275aa9a4237d53c.mp3) Supertypes (22.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

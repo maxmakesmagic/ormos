@@ -29,6 +29,6 @@ As Kamahl fights to hold Ixidor and Akroma at bay long enough to heal his sister
 <figure><img src="https://i.ormos.uk/91/bb/91bbfd39628bfe3d7b2507b16b69bf8ccba67cd3e09fa4222cdcbc725923ddb6.jpg" width="160" height="125" alt="Illus by Ron Spears"><figcaption>Phage</figcaption></figure>
 </div>
 
-[Download PDF sample chapter](http://www.wizards.com/books/magic/samples/886180000.pdf)
+[Download PDF sample chapter](https://media.ormos.uk/04/9e/049e256f47d3eaa8f1cf1b93bd17aa7669fe0039b0202500f4f54b6bceec6260.pdf)
 
 [Onslaught Main Page](/sets/onslaught) · [Storyline Summaries](/story/multiverse/summaries) · [Onslaught Characters](/en/articles/feature/2002/09-18-onslaught-character-information)

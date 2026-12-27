@@ -280,7 +280,7 @@ Until then, may you, like the ally colors, all get along.
 
 This is another in my series on designing different rarities. In this podcast, I talk about designing rares and mythic rares.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork418_designingrares.mp3)
+[Download MP3 Format](https://media.ormos.uk/cb/98/cb98cfc3f14ba46aa4d3f14a464560ded7e643ffdae83d8cc6991797dfd96f43.m4a)
 
  
 
@@ -292,8 +292,8 @@ This is another in my series on designing different rarities. In this podcast, I
 
 In my 21 years at Wizards, *Magic* has helped me travel all over the world. In this podcast, I talk about the sixteen different countries I've visited.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork419_aroundtheworld.mp3)
+[Download MP3 Format](https://media.ormos.uk/21/ce/21cee4ade71644fad84e455cf842395b3809b9e77fc8ad134b5a32537a4831da.m4a)
 
-*   [**Episode 417**](http://media.wizards.com/2017/podcasts/magic/drivetowork417_duelmasterstcg.mp3) *Duel Masters* TCG (22.9 MB)
-*   [**Episode 416**](http://media.wizards.com/2017/podcasts/magic/drivetowork416_earlyworlds.mp3) Early Worlds (22.3 MB)
-*   [**Episode 415**](http://media.wizards.com/2017/podcasts/magic/drivetowork415_teaching.mp3) Teaching (30.5 MB)
+*   [**Episode 417**](https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a) *Duel Masters* TCG (22.9 MB)
+*   [**Episode 416**](https://media.ormos.uk/7c/3b/7c3bd86ad68d61958d31612ac16bb618b5aec783ee91c85474f8c2ef3238d5a4.m4a) Early Worlds (22.3 MB)
+*   [**Episode 415**](https://media.ormos.uk/1b/71/1b71f7c707e2b4071ae0a36fc4959e87227407988deef18f3048f545d00cc2af.m4a) Teaching (30.5 MB)

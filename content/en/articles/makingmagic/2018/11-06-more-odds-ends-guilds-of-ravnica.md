@@ -238,7 +238,7 @@ Until then, may you play enough *Guilds of Ravnica* that you come up with even m
 
 This is another in my "*Magic* Evolution" series, where I go through the history of the game and talk about the design innovations each set brought to the table. In this podcast, I talk about *Champions of Kamigawa* block.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork585_magicevolutionpart6_w3IoLa9c.mp3)
+[Download MP3 Format](https://media.ormos.uk/ff/e6/ffe6cd0ab6150d8a0033e21a123c63f8d60a2eb1c7ff21f62ddbc50ce6186fe4.mp3)
 
   
 
@@ -252,8 +252,8 @@ This is another in my "*Magic* Evolution" series, where I go through the history
 
 This podcast is all about an unnamed but commonly used mechanic, one where you exile a permanent and then return it to the battlefield. R&D calls this ability "flickering" (it's also known as "blinking"), and this podcast will talk about its...
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork586_flickering_Hy2l18iO.mp3)
+[Download MP3 Format](https://media.ormos.uk/2c/3a/2c3a0b0a08d0f316ca366b73b770133b52d85c791ca38cebf9cc9086064d8c6f.mp3)
 
-*   [**Episode 584**](https://media.wizards.com/2018/podcasts/magic/drivetowork584_alphaplaytesters.mp3) *Alpha* Playtesters
-*   [**Episode 583**](https://media.wizards.com/2018/podcasts/magic/drivetowork583_lessonslearned_ixalan.mp3) Lessons Learned – *Ixalan*
-*   [**Episode 582**](https://media.wizards.com/2018/podcasts/magic/drivetowork582_creaturetypes_o1iJtpO3.mp3) Creature Types
+*   [**Episode 584**](https://media.ormos.uk/3d/50/3d508cbaebe4ede6bdf6bdf7576cf4eaf6337185253df3a7e6fa476d3a805a42.mp3) *Alpha* Playtesters
+*   [**Episode 583**](https://media.ormos.uk/24/bb/24bb398d6faadd7100a6843594b384e3e9bb6977a3038d6aa6fa1f01e229ac46.mp3) Lessons Learned – *Ixalan*
+*   [**Episode 582**](https://media.ormos.uk/70/78/7078e9dec1fae9b062e53b4906beffcdbd39360bc296196c1fb5f0d20a570059.mp3) Creature Types

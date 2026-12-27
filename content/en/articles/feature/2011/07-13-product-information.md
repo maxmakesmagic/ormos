@@ -78,7 +78,7 @@ render_recovery:
 
 *   [*Innistrad* Mechanics](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/node/697631)
 *   [Double-Faced Card Rules](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/node/697576)
-*   [*Innistrad* FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) (or download [as RTF](https://web.archive.org/web/20110713000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MTGISD_FAQ_20110909_EN.rtf))
+*   [*Innistrad* FAQ](/en/articles/feature/2011/09-16-innistrad-frequently-asked-questions) (or download [as RTF](https://media.ormos.uk/10/29/1029f4421782f5e08b34b50bb0674e8566d0b76cce7f24cc88e63b80aa1086f8.rtf))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20110713000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 *   [Launch Parties Information](https://web.archive.org/web/20110713000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

@@ -273,7 +273,7 @@ Until then, may your monsters do much mashing.
 
 I've started recording "Drive to Work" from home due to the pandemic, so I decided to use the opportunity to do something that's hard to do in the car, interview people over the phone. This podcast is part one of a talk I have with Michael Ryan,...
 
-[Listen and read the transcript](/podcasts/9613da25c4d606c63bb66a24bceed078d45427a23e658db522db4b9eee917040) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork729_michaelryanp1_82Hyeh76.mp3)
+[Listen and read the transcript](/podcasts/9613da25c4d606c63bb66a24bceed078d45427a23e658db522db4b9eee917040) · [Download MP3 Format](https://media.ormos.uk/96/13/9613da25c4d606c63bb66a24bceed078d45427a23e658db522db4b9eee917040.mp3?download=1)
 
   
 
@@ -285,8 +285,8 @@ I've started recording "Drive to Work" from home due to the pandemic, so I deci
 
 This podcast is part 2 of my interview with Michael Ryan. We continue talking about the making of the *Weatherlight* Saga.
 
-[Listen and read the transcript](/podcasts/a244b60e256d15d42c4cba5827f02c55d8d87500638ce770569b32f53a5a512b) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork730_michaelryanp2_Hujs77yY.mp3)
+[Listen and read the transcript](/podcasts/a244b60e256d15d42c4cba5827f02c55d8d87500638ce770569b32f53a5a512b) · [Download MP3 Format](https://media.ormos.uk/a2/44/a244b60e256d15d42c4cba5827f02c55d8d87500638ce770569b32f53a5a512b.mp3?download=1)
 
-*   [**Episode 728**](/podcasts/6b81bc943f636658344a6c42e8b98fd9ed75827dffb1d9aa909431d8f330943d) *Theros Beyond Death* Cards, Part 5 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork728_thbpart5_jdj7Y29I.mp3)
-*   [**Episode 727**](/podcasts/5dc7c7b01da40754e9a54e369e4b02c85b876a6c5d57080d0907bed179cfe8e0) *Theros Beyond Death* Cards, Part 4 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork727_thbpart4_d19Uye8U.mp3)
+*   [**Episode 728**](/podcasts/6b81bc943f636658344a6c42e8b98fd9ed75827dffb1d9aa909431d8f330943d) *Theros Beyond Death* Cards, Part 5 · [MP3](https://media.ormos.uk/6b/81/6b81bc943f636658344a6c42e8b98fd9ed75827dffb1d9aa909431d8f330943d.mp3?download=1)
+*   [**Episode 727**](/podcasts/5dc7c7b01da40754e9a54e369e4b02c85b876a6c5d57080d0907bed179cfe8e0) *Theros Beyond Death* Cards, Part 4 · [MP3](https://media.ormos.uk/5d/c7/5dc7c7b01da40754e9a54e369e4b02c85b876a6c5d57080d0907bed179cfe8e0.mp3?download=1)
 *   [**Episode 726**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork726_bluered_kUd83ILd.mp3) Blue-Red

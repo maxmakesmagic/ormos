@@ -242,7 +242,7 @@ Until then, may you shuffle a lot less when choosing which of two lands to play.
 
 In this podcast, I interview Adam Prosak, a *Magic* designer who most recently led the set design for *Core Set 2021*.
 
-[Listen and read the transcript](/podcasts/8600442f8f1e81d75e9a4db42b33f369e22a258b78af45edbf7c8c6a7e820377) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork773_adamprosak_Kw4O32Pd.mp3)
+[Listen and read the transcript](/podcasts/8600442f8f1e81d75e9a4db42b33f369e22a258b78af45edbf7c8c6a7e820377) · [Download MP3 Format](https://media.ormos.uk/86/00/8600442f8f1e81d75e9a4db42b33f369e22a258b78af45edbf7c8c6a7e820377.mp3?download=1)
 
   
 
@@ -254,8 +254,8 @@ In this podcast, I interview Adam Prosak, a *Magic* designer who most recently l
 
 Before Rachel heads back to college, I thought it would be fun to do another mailbag podcast with her.
 
-[Listen and read the transcript](/podcasts/a2d4a59e9f7618ddedcd9020b15f488e35bcabf0321ffe0ed732053e4779566d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork774_replieswithrachel5_su23S9dD.mp3)
+[Listen and read the transcript](/podcasts/a2d4a59e9f7618ddedcd9020b15f488e35bcabf0321ffe0ed732053e4779566d) · [Download MP3 Format](https://media.ormos.uk/a2/d4/a2d4a59e9f7618ddedcd9020b15f488e35bcabf0321ffe0ed732053e4779566d.mp3?download=1)
 
-*   [**Episode 772**](/podcasts/6da7ec0eaa82fb0eed240de1ebb328b25e0f778c861e199062dfbbd0cb298758) Making *Magic* in the Pandemic · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork772_makingmagicinapandemic_su72Ss93.mp3)
-*   [**Episode 771**](/podcasts/9f30e2c689c52d4b9dfa5da0ee0197164750adbf59a6186ea97ae73c6f1785cb) Corey Bowen · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork771_coreybowen_we2Ds992.mp3)
-*   [**Episode 770**](/podcasts/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1) *Ikoria*, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork770_ikoriapart2_8Hdw7HHs.mp3)
+*   [**Episode 772**](/podcasts/6da7ec0eaa82fb0eed240de1ebb328b25e0f778c861e199062dfbbd0cb298758) Making *Magic* in the Pandemic · [MP3](https://media.ormos.uk/6d/a7/6da7ec0eaa82fb0eed240de1ebb328b25e0f778c861e199062dfbbd0cb298758.mp3?download=1)
+*   [**Episode 771**](/podcasts/9f30e2c689c52d4b9dfa5da0ee0197164750adbf59a6186ea97ae73c6f1785cb) Corey Bowen · [MP3](https://media.ormos.uk/9f/30/9f30e2c689c52d4b9dfa5da0ee0197164750adbf59a6186ea97ae73c6f1785cb.mp3?download=1)
+*   [**Episode 770**](/podcasts/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1) *Ikoria*, Part 2 · [MP3](https://media.ormos.uk/ec/fe/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1.mp3?download=1)

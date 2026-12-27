@@ -77,7 +77,7 @@ Kenichi Fujita (Grand Prix Taipei 1998 winner, Grand Prix Tokyo winner, 1999 Jap
 
 **Player C:** Kenichi Fujita (green/black) versus Takayuki Nagaoka (green/black/red) Result: 2-1 (Fujita wins)
 
-[View a mini-movie of Executioners versus Team Unluckys.](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/gpnagoya00/images/exec_movie9.MPG)
+[View a mini-movie of Executioners versus Team Unluckys.](https://media.ormos.uk/c6/94/c69429a2816df69528f61bcec0e8c4077d261dd0eae4c2f3fda9449735704098.mp4)
 
 ### Photos of Executioners versus Team Unluckys.
 

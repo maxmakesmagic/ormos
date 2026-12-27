@@ -52,14 +52,14 @@ render_recovery:
 
 ### Multimedias
 
-*   [Day Three Wrap-up](http://webcast.wizards.com/06kobe/sunday/day_3_wrap.mp4.zip) (9.7 MB zip)
-*   [Top 8 Draft](http://webcast.wizards.com/06kobe/sunday/ptkobe06_draft.wmv.zip) (28 MB zip)
-*   [Pregame](http://webcast.wizards.com/06kobe/sunday/ptkobe06_pregame.wmv.zip) (16 MB zip)
+*   [Day Three Wrap-up](https://media.ormos.uk/8b/8f/8b8f4a027d370ef95c16406a04ba1b1d8c5e24ad015b5c69d843732a555a5118.mp4) (9.7 MB zip)
+*   [Top 8 Draft](https://media.ormos.uk/96/9d/969d8f9bfa1472b511e9acc166ec7ed41772af4ba0ab9e61dc030f57eca95596.mp4) (28 MB zip)
+*   [Pregame](https://media.ormos.uk/66/54/6654fff9a832be781a7392c73fba017514c1ee10c09ecc959b9e761e6d64804f.mp4) (16 MB zip)
 *   [Quarterfinals](https://media.ormos.uk/14/8a/148a23c2309d29548d303d21c716329564eb1e661080feb5c23457465b6103e1.mp4) (110 MB zip)
-*   [Semifinals](http://webcast.wizards.com/06kobe/sunday/ptkobe06_sf.wmv.zip) (66 MB zip)
-*   [Final](http://webcast.wizards.com/06kobe/sunday/ptkobe06_final.wmv.zip) (69 MB zip)
-*   [The Great Designer Search Finalists](http://webcast.wizards.com/06kobe/sunday/ptkobe06_tgds.wmv.zip) (13 MB zip)
-*   [Day Two Wrap-up](http://webcast.wizards.com/06kobe/saturday/day_2_wrap.mp4.zip) (11 MB zip)
+*   [Semifinals](https://media.ormos.uk/48/ae/48ae8eb25697df36a34ac4d7721c2159c0b9cf6561187f4c4a20a3359ee518bc.mp4) (66 MB zip)
+*   [Final](https://media.ormos.uk/ad/dd/addd2f5516431f599a9cc8deddc73b39bb1bb7bd35d3e06af9455e15f98ee52e.mp4) (69 MB zip)
+*   [The Great Designer Search Finalists](https://media.ormos.uk/40/71/407134a3ba3bd7ea7f7140c7f6b8e55d5de26a776e3b116a0553bafff3a32474.mp4) (13 MB zip)
+*   [Day Two Wrap-up](https://media.ormos.uk/0a/da/0adaa283ba11f46a4d820ebe35eb91e25d58b09776a2b1f4252bb60c6b02c1ce.mp4) (11 MB zip)
 *   [Tricks with Momentary Blink](https://media.ormos.uk/bc/97/bc9723fe71cab50f7449c0a04075b87424d922cc0f728d43a728fed832a2c8f0.mp4) (21 MB zip)
 *   [First-pick Fantasies](https://media.ormos.uk/84/3d/843db763a7843e62c2694c16df5a9653a33153b3213be8f906244c85abcc7bca.mp4) (4.1 MB zip)
 *   [Sage Advice](https://media.ormos.uk/80/d8/80d86f490bfa72482c4e9659b0ea2834632fe1a80841c08700af5dc21b075c01.mp4) (2.9 MB zip)

@@ -19,13 +19,13 @@ source:
 
 **Spoiler List** · **Checklist** · **Other Languages**
 
-*Classic* Sixth Edition · [106K/txt](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/6ESpoiler.txt) · [17K/txt](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/6EList.txt)
+*Classic* Sixth Edition · [106K/txt](https://media.ormos.uk/7d/e7/7de72adc3f559ca24e59d32ac0f39497cce4138bf04dd7fcf499803231e79ecb.txt) · [17K/txt](https://media.ormos.uk/0f/ef/0fef753fe47e87f2d6ed2440f6b7a90c9d00967b7f82919be2416006c4e7268f.txt)
 
 [56K/xls](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/6EList.xls) · [FR](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/FR6EList.html) | [DE](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/DE6EList.html) | [IT](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/IT6EList.html) | [PT](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/PT6EList.html) | [SP](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/cardlists/SP6EList.html)
 
 **Comprehensive Rulebook**
 
-Frames | [PDF](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/official/Rulings/archive/rules042399.pdf) | [Text](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/generic/official/Rulings/archive/rules042399.txt)
+Frames | [PDF](https://media.ormos.uk/91/dc/91dc748c1dd01199432dc2742f820fd9ea6b5b52e8bf8d69d421dc47ff1ee6d7.pdf) | [Text](https://media.ormos.uk/65/f7/65f72fa3a89e88bf73396cdc995fe8049c2ecea4517b3fc9eb42b11d5ae41ba0.txt)
 
 [**Classic Cut 99 Update Center**](https://web.archive.org/web/20000302174533/http://www.classicmtg.com)
 
@@ -33,6 +33,6 @@ Frames | [PDF](https://web.archive.org/web/20000302174533/http://www.wizards.com
 
 Lead designer Bill Rose addresses and explains each rules change for the next edition of the game.
 
-[**Bill Rose's *Classic Edition* Question and Answer List**](https://web.archive.org/web/20000302174533/http://www.wizards.com/magic/advanced/6e/C6EFAQ.txt)
+[**Bill Rose's *Classic Edition* Question and Answer List**](https://media.ormos.uk/ce/c0/cec08a5d3ca66b8643d757ba102cbbf5fac13f587831570590d420fca3fcd2f2.txt)
 
 Lead designer Bill Rose answers some questions about the rules changes.

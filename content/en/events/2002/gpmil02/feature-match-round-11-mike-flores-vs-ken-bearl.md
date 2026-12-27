@@ -439,7 +439,7 @@ Ken Bearl wins 2-0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051129012517/http://www.wizards.com/magic/decks/gpmil02-bearl_ken.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Orb/Opposition</h2>
@@ -495,4 +495,4 @@ Ken Bearl wins 2-0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051129012517/http://www.wizards.com/magic/decks/gpmil02-flores_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/98/f5/98f558361ad65ce0767391419b92ffdb5c53b69bb98e57fa6c4663ae3a56d3db.dec)

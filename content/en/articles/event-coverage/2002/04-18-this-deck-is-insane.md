@@ -499,7 +499,7 @@ For inspiration, we looked at one of the best ever Texas-rules decks, Brian Kibl
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020418000000/http://wizards.com/magic/decks/20020418_kiblers_rug.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/6c/b5/6cb5e0fbb5499f5470be362aa0cc1f0cdf40c5f79b0583de3625dca028669b76.dec)
 
 ![](https://i.ormos.uk/fc/d3/fcd303e216c832a96e5657bf356203e657af86193465daa8f87aac71517049b4.jpg)
 

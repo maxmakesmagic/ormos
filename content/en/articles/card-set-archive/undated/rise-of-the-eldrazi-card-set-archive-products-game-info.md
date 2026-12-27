@@ -82,7 +82,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 **Official Three-Letter Code:** ROE  
 **Twitter Hashtag:** #MTGROE
 
-[FAQ](https://web.archive.org/web/20160719051013/https://archive.wizards.com/dci/downloads/ROE_FAQ_20100407_EN.rtf)
+[FAQ](https://media.ormos.uk/01/52/01522b1272ac75a32991998e4dcf21b13d62f3c7aec7f47804bdb21bf579c959.rtf)
 
 **Initial Concept and Game Design:** Brian Tinsman (lead), Aaron Forsythe, Graeme Hopkins, Devin Low, Gregory Marques, and Bill McQuillan
 
@@ -124,6 +124,6 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/e9/ce/e9ceda2d35b52868841e054ab2078e45cef810d42f271c2725d45f2cf55c1916.png)FAQ](https://web.archive.org/web/20160719051013/http://archive.wizards.com/dci/downloads/roe_faq_20100407_en.rtf)
+[![](https://i.ormos.uk/e9/ce/e9ceda2d35b52868841e054ab2078e45cef810d42f271c2725d45f2cf55c1916.png)FAQ](https://media.ormos.uk/01/52/01522b1272ac75a32991998e4dcf21b13d62f3c7aec7f47804bdb21bf579c959.rtf)
 
 </div>

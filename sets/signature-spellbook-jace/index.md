@@ -15,7 +15,7 @@ thumb: https://i.ormos.uk/49/04/490468a47f37a923005c70d02b254ca32ffa55962add92bd
 art: https://i.ormos.uk/a2/85/a285d9564556fcc1cab7d501e53255fc6466885ab8819bfd929ebbdf34eb61df.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/3YwIH9E1fr.jpg
 ---
-[Watch the video](https://web.archive.org/web/20190421215640/https://magic.wizards.com/sites/mtg/files/3YwIH9E1fr.mp4.mp4)
+[Watch the video](https://media.ormos.uk/11/a3/11a3af918118bd04590465a11a212c54661cb0761363645760a2d02ded9e2c55.mp4)
 
 ![Sculpt Minds in Style](https://i.ormos.uk/77/93/7793f7eb0a6eaf05d3fd8e3809d5893899e9a9fdd83197b2ea6ccf2486bf64bd.png)
 

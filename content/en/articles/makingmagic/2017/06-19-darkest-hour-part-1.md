@@ -237,7 +237,7 @@ Until then, may you know the joy of getting Nicol Bolas onto the battlefield.
 
 On my blog, there was some discussion about the mechanical theme of "vanilla matters." (Vanilla creatures are creatures without rules text.) It was a complex topic, so I decided to spend a whole car ride explaining why the theme is so hard to do.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork444_vanillamatters.mp3)
+[Download MP3 Format](https://media.ormos.uk/5f/fa/5ffaf2eb01666f7df346820fb3334803c40dd68e87d3a48a569ca574069d5e4b.mp3)
 
  
 
@@ -249,8 +249,8 @@ On my blog, there was some discussion about the mechanical theme of "vanilla mat
 
 I talk about the use of different frames and walk through the many times we've used frames to aid the game mechanically.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork445_frames.mp3)
+[Download MP3 Format](https://media.ormos.uk/a7/1d/a71d5ce7948fbce080f116dec52ca3ad641c99ba3687111751b62dfa7d83eb20.mp3)
 
-*   [**Episode 443**](http://media.wizards.com/2017/podcasts/magic/drivetowork443_sparks.mp3) "Sparks" (27.0 MB)
-*   [**Episode 442**](http://media.wizards.com/2017/podcasts/magic/drivetowork442_new-returning-worlds.mp3) New vs. Returning Worlds (26.4 MB)
-*   [**Episode 441**](http://media.wizards.com/2017/podcasts/magic/drivetowork441_prereleases.mp3) Prereleases (24.3 MB)
+*   [**Episode 443**](https://media.ormos.uk/5b/65/5b655cba75661bd0f4a57191ea3130df934d18d62303c73e9174055901c11278.mp3) "Sparks" (27.0 MB)
+*   [**Episode 442**](https://media.ormos.uk/05/fa/05fa012a590f5e434d0aa819deb94c22ce453b779ae2a2f50dd1bc114b4567d8.mp3) New vs. Returning Worlds (26.4 MB)
+*   [**Episode 441**](https://media.ormos.uk/a6/6a/a66a363faa331fc50d43b1993209e6e55f18019e477eceb1780d53b468d1bddd.mp3) Prereleases (24.3 MB)

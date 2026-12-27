@@ -957,7 +957,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/66/27/66276ee9a67ac53b2723e4299b0ed66e3d9e734c55caf66dc8dd7af7b26764ca.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 3rd Place: Psychatog</h2>
@@ -1014,7 +1014,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/00/d3/00d35c0bd5f2d11abd309c498050f75cb5ea8f1e2d5ac873845469a2208321da.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 4th Place: B/W Braids</h2>
@@ -1073,7 +1073,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c9/28/c9282c0ede98625ae402bd72013139142482d0985d12d8df24b4b69ecbb64a7b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 5th Place: R/G Beats</h2>
@@ -1129,7 +1129,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/87/1e/871e8c44b903649bd7cf7d6051dd098a7f43e905c1974c273696de2f7809c4fc.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 6th Place: R/G Beats</h2>
@@ -1184,7 +1184,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/fd/b8/fdb8ed1f677a96a0b31489993e31db174a31b60f9827c23675266a1de38150af.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 7th Place: Zevatog</h2>
@@ -1241,7 +1241,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/20/ae/20ae64f178d85fb2d75a133ab0c05f6b55b313fa0b8aa1a1aa3a8f51f5f181fd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Mid-Atlantic Regionals 8th Place: Psychatog</h2>
@@ -1301,4 +1301,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051114095041/http://www.wizards.com/magic/decks/2002regionals-midatlantic8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d1/10/d11074b3475e25561d1d751ec66e1e7d1306c68886923295f042c1f7a7c93ce9.dec)

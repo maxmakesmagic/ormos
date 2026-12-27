@@ -216,7 +216,7 @@ Benafel is now eliminated from Top 8 contention. Liz needs to win round 14 to ha
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702044302/http://www.wizards.com/magic/decks/gpmil02-lempicki_liz.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -276,4 +276,4 @@ Benafel is now eliminated from Top 8 contention. Liz needs to win round 14 to ha
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702044302/http://www.wizards.com/magic/decks/gpmil02-benafel_chris.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e5/c2/e5c2821996f8f82f6e552de2bd50fb0cc80c8b283db271ffbde8661ab36f437f.dec)

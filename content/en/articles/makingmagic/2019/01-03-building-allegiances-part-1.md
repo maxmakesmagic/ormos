@@ -194,7 +194,7 @@ Until then, may you have fun exploring five more guilds.
 
 In this podcast, I talk about an aspect of the game I don't discuss often—collecting. I discuss the many ways we make the game collectible and what impact that has on how we design.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork597_collecting_kq9Dtn11.mp3)
+[Download MP3 Format](https://media.ormos.uk/c8/ac/c8acf394dd2fa3d06f78df216fa4298a600a412c9d59e33df3aa42f27d37ba9d.mp3)
 
   
 
@@ -208,8 +208,8 @@ In this podcast, I talk about an aspect of the game I don't discuss often—coll
 
 This podcast is part of my guild series where I walk through the history of each guild through all three visits to Ravnica. In this podcast, I talk all about the black-green guild, the Golgari Swarm.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork598_golgari_84YywC89.mp3)
+[Download MP3 Format](https://media.ormos.uk/91/7e/917ee95132ea79ebd4bea42799addec6bbf5ae5360379fa4f4e8927f0cf7c326.mp3)
 
-*   [**Episode 596**](https://media.wizards.com/2018/podcasts/magic/drivetowork596_izzet_bCyqQ23m.mp3) Izzet
-*   [**Episode 595**](https://media.wizards.com/2018/podcasts/magic/drivetowork595_selesnya_myU013it.mp3) Selesnya
-*   [**Episode 594**](https://media.wizards.com/2018/podcasts/magic/drivetowork594_dimir_0Oi72oPl.mp3) Dimir
+*   [**Episode 596**](https://media.ormos.uk/96/b4/96b44c140479faae28a8964076bad570d4c3aa7680acaff2f7a9f1bf02ce5a3e.mp3) Izzet
+*   [**Episode 595**](https://media.ormos.uk/fd/9c/fd9c319c879658d898140bf0666d239015406c1593b9d5d89114b9ec3c37a022.mp3) Selesnya
+*   [**Episode 594**](https://media.ormos.uk/b1/f9/b1f9d367adcbe23429b9832c7f301fb4c90977d08db7ece1db3da0d2a30099cb.mp3) Dimir

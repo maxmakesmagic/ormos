@@ -214,10 +214,10 @@ This is the second of a four-part series on the design of *Dark Ascension*.
 
 This is the third of a four-part series on the design of *Dark Ascension*.
 
-*   **[**Episode 231**](http://media.wizards.com/2015/podcasts/magic/drivetowork231_darkascensionpart3.mp3)** Dark Ascension, Part 3 (15.8 MB)
-*   **[Episode 230](http://media.wizards.com/2015/podcasts/magic/drivetowork230_darkascensionpart2.mp3)** Dark Ascension, Part 2 (14.0 MB)
-*   **[Episode 229](http://media.wizards.com/2015/podcasts/magic/drivetowork229_darkascensionpart1.mp3)** Dark Ascension, Part 1 (16.0 MB)
-*   **[Episode 228](http://media.wizards.com/2015/podcasts/magic/drivetowork228_legendary.mp3)** Legendary (13.7 MB)
-*   [**Episode 227**](http://media.wizards.com/2015/podcasts/magic/drivetowork227_2009.mp3) 2009 (14.6 MB)  
+*   **[**Episode 231**](https://media.ormos.uk/65/c0/65c0b89fd1b8575361d7e059daf0da06bb09518f75dcfeb3fc885d6cc7b36a64.mp3)** Dark Ascension, Part 3 (15.8 MB)
+*   **[Episode 230](https://media.ormos.uk/1f/bc/1fbc37b621c63dfa4043dfe1b4401b374ebfdbffdc144a9fbf76127152e00596.mp3)** Dark Ascension, Part 2 (14.0 MB)
+*   **[Episode 229](https://media.ormos.uk/c9/b1/c9b15c25f28c395eace12ac70c704e243eda08bf0f7ecd67f902a4a5f8917eb3.mp3)** Dark Ascension, Part 1 (16.0 MB)
+*   **[Episode 228](https://media.ormos.uk/c9/a6/c9a66fb4a8ecfb4c4f22ac55ebb23f30f7bb4a8ac56c318c1953ec93b1453784.mp3)** Legendary (13.7 MB)
+*   [**Episode 227**](https://media.ormos.uk/4d/c1/4dc166d6aec95dc2a45723f48aca4130e585d29a73f58d27134366cb4519e8e9.mp3) 2009 (14.6 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

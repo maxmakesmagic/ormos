@@ -52,7 +52,7 @@ The *Torment* expansion includes randomly inserted foil-finished premium cards i
 - **Madness** - cards that when discarded can be replayed at a cheaper cost for their same effect.
 - **Nightmares** - cards that temporarily remove your opponent’s resources from the game when they come into play.
 
-Have questions about the new mechanics? In a rules quandry? Check out the *Torment*[Frequently Asked Questions](https://web.archive.org/web/20060305121725/http://www.wizards.com/dci/downloads/TOR_FAQ_EN.txt).
+Have questions about the new mechanics? In a rules quandry? Check out the *Torment*[Frequently Asked Questions](https://media.ormos.uk/1c/cd/1ccd02ad536340dab7b1442c31181e088a370189870464fe7ab2e9f5893453c0.txt).
 
 ## Cardlists
 
@@ -62,9 +62,9 @@ Checklist
 
 Table
 
-[.TXT](https://web.archive.org/web/20060305121725/http://www.wizards.com/magic/generic/cardlists/to_spoiler_en.txt)
+[.TXT](https://media.ormos.uk/dd/8e/dd8e0f108f94b9ffd979291f5b58016a6b9d3c2df03024602a6b2fd2b2c3890a.txt)
 
-[.TXT](https://web.archive.org/web/20060305121725/http://www.wizards.com/magic/generic/cardlists/to_checklist_en.txt)
+[.TXT](https://media.ormos.uk/aa/bd/aabdddbd60c7d5a0b9d049ddd3af1c4f1dbd46fba9db9979cac399ea24475c6b.txt)
 
 [Sortable](/sets/torment/spoiler)
 

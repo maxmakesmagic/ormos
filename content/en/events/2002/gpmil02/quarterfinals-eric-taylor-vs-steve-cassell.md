@@ -181,7 +181,7 @@ Taylor defeats Cassell, 2-1.
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702053503/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -240,4 +240,4 @@ Taylor defeats Cassell, 2-1.
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702053503/http://www.wizards.com/magic/decks/gpmil02-cassell_steve.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f5/1d/f51dd75e69e734197005e28fb6e5084d8c817b0f078771b5f17f47561a682593.dec)

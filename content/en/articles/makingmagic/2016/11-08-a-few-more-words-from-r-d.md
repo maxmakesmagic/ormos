@@ -324,14 +324,14 @@ Join me next week when I get into some fights. Until then, may you have fun with
 
 * * *
 
-**"[Drive to Work #380—Quick Creative](http://media.wizards.com/2016/podcasts/magic/drivetowork380_quickcreativity.mp3)"**
+**"[Drive to Work #380—Quick Creative](https://media.ormos.uk/9d/b7/9db74d05f6a8977e84012fab945fd7e3cdac7cfbdfc41640bbb1ad7b224811b6.m4a)"**
 
 In this podcast I share some tips on how to be creative quickly.
 
-**"[Drive to Work #381—Card Concepting](http://media.wizards.com/2016/podcasts/magic/drivetowork381_cardconcepting.mp3)"**
+**"[Drive to Work #381—Card Concepting](https://media.ormos.uk/8e/2a/8e2a78f705ab06a9a4bd25ab0809350bab9ae64275ba298961a68ab83ff9ae5e.m4a)"**
 
 This podcast explains an important process of the card-making process where we figure out what exactly a card represents flavorfully.
 
-*   [**Episode 379**](http://media.wizards.com/2016/podcasts/magic/drivetowork379_replieswithrachel2.mp3) Replies with Rachel #2 (26.6 MB)
-*   [**Episode 378**](http://media.wizards.com/2016/podcasts/magic/drivetowork378_pax2016.mp3) PAX West 2016 (26.1 MB)
-*   **[Episode 377](http://media.wizards.com/2016/podcasts/magic/drivetowork377_creature.mp3)** Top 20 Creatures (22.8 MB)
+*   [**Episode 379**](https://media.ormos.uk/15/86/1586a4c8bc00ffb8ab055f9f174190c40ff09b569e534d1d7c476cc5252a1177.m4a) Replies with Rachel #2 (26.6 MB)
+*   [**Episode 378**](https://media.ormos.uk/91/f1/91f126657b7f4e2b948f05d75ccb2ab13ccafdba73230fe5e52572ffc5c7d16a.m4a) PAX West 2016 (26.1 MB)
+*   **[Episode 377](https://media.ormos.uk/35/5d/355db409626dd517438c16926c21508206364fd8dd506226ba68c24039ff63f1.m4a)** Top 20 Creatures (22.8 MB)

@@ -76,7 +76,7 @@ render_recovery: []
 
 *   [***Magic** 2012* Booster Battle Packs](/en/articles/arcana/2011/06-23-announcing-booster-battle-packs)
 
-*   [***Magic** 2012* FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download [as RTF](https://web.archive.org/web/20110523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MTGM12_FAQ_EN.rtf))
+*   [***Magic** 2012* FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download [as RTF](https://media.ormos.uk/4e/b4/4eb463bad376af7ce5401b6954c138133ab7a8936f43bde1aa2520faef397816.rtf))
 
 ### Intro Packs
 

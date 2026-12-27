@@ -201,7 +201,7 @@ Chris Benafel 1-Mike Pustilnik 1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702024359/http://www.wizards.com/magic/decks/gpmil02-pustilnik_mike.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/02/30/023072f8ec330bb0aa8b66d367b871f957fbc0765ff99310d6e2a9357df3dabd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -261,4 +261,4 @@ Chris Benafel 1-Mike Pustilnik 1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702024359/http://www.wizards.com/magic/decks/gpmil02-benafel_chris.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e5/c2/e5c2821996f8f82f6e552de2bd50fb0cc80c8b283db271ffbde8661ab36f437f.dec)

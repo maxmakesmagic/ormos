@@ -80,4 +80,4 @@ Enjoy!
 
 In the first of four podcasts about *Commander (2017 Edition)*, Alison shares all she can about *Magic*'s Vampires.
 
-[Listen and read the transcript](/podcasts/b7f8790f12805649c1cff865ab71f371cb61d4114ac2fdeac22ed6ea02c4d9d3) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170802_vampires.mp3)
+[Listen and read the transcript](/podcasts/b7f8790f12805649c1cff865ab71f371cb61d4114ac2fdeac22ed6ea02c4d9d3) · [Download MP3 Format](https://media.ormos.uk/b7/f8/b7f8790f12805649c1cff865ab71f371cb61d4114ac2fdeac22ed6ea02c4d9d3.mp3?download=2)

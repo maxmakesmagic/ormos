@@ -238,7 +238,7 @@ Until then, may you start making some *Theros Beyond Death* stories of your own.
 
 What are the top 50 creature types in order of how often they show up on *Magic* cards? In this podcast, I give listeners clues for guessing as I go through the list.
 
-[Listen and read the transcript](/podcasts/c640ee0705569aa86927e27c3bbd6b6ec68df468694af53aa2cd5b96969292a8) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork703_triviatop50creaturetypes_aDw9Oe30.mp3)
+[Listen and read the transcript](/podcasts/c640ee0705569aa86927e27c3bbd6b6ec68df468694af53aa2cd5b96969292a8) · [Download MP3 Format](https://media.ormos.uk/c6/40/c640ee0705569aa86927e27c3bbd6b6ec68df468694af53aa2cd5b96969292a8.mp3?download=1)
 
   
 
@@ -250,8 +250,8 @@ What are the top 50 creature types in order of how often they show up on *Magi
 
 This is part one of a four-part series of card-by-card design stories from *Tempest*.
 
-[Listen and read the transcript](/podcasts/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork704_tempestcardspart1_dU39DeiO.mp3)
+[Listen and read the transcript](/podcasts/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add) · [Download MP3 Format](https://media.ormos.uk/d8/68/d868ba41612df38d686ecc072b3c58ae2c227b35afb054b52f6f104a0cac5add.mp3?download=1)
 
 *   [**Episode 702**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2019/podcasts/magic/drivetowork702_whiteblue_mdk92uUD.mp3) White-Blue
-*   [**Episode 701**](/podcasts/9a12beed3cce2a2e4e6ad8fccdfd336c64fff1fbdf6a97dcf55007a507e9df88) Collecting · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork701_collecting_Md92YrR2.mp3)
-*   [**Episode 700**](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) Plane Diversity · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3)
+*   [**Episode 701**](/podcasts/9a12beed3cce2a2e4e6ad8fccdfd336c64fff1fbdf6a97dcf55007a507e9df88) Collecting · [MP3](https://media.ormos.uk/9a/12/9a12beed3cce2a2e4e6ad8fccdfd336c64fff1fbdf6a97dcf55007a507e9df88.mp3?download=1)
+*   [**Episode 700**](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) Plane Diversity · [MP3](https://media.ormos.uk/d0/12/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6.mp3?download=1)

@@ -281,7 +281,7 @@ Until then, may you keep asking interesting questions.
 
 This is part two of a two-part series exploring the Rabiah Scale, a scale talking about how likely we are to visit or revisit certain planes in a Standard-legal set.
 
-[Listen and read the transcript](/podcasts/77632d5ddadd5393dd9012ea5e75e142654b4c840dfd1eda8cd98f556473f5fe) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork635_rabiahscalepart2_fjwDKod0.mp3)
+[Listen and read the transcript](/podcasts/77632d5ddadd5393dd9012ea5e75e142654b4c840dfd1eda8cd98f556473f5fe) · [Download MP3 Format](https://media.ormos.uk/77/63/77632d5ddadd5393dd9012ea5e75e142654b4c840dfd1eda8cd98f556473f5fe.mp3?download=1)
 
   
 
@@ -293,8 +293,8 @@ This is part two of a two-part series exploring the Rabiah Scale, a scale talkin
 
 This podcast is about the history of the block, how they came about and why they went away.
 
-[Listen and read the transcript](/podcasts/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork636_riseandfalloftheblocks_k83Ii3hH.mp3)
+[Listen and read the transcript](/podcasts/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23) · [Download MP3 Format](https://media.ormos.uk/e2/7c/e27cde7f2da5543a6d4ab99e46d876139f1a3dc118cb95118590263f35a2ac23.mp3?download=1)
 
-*   [**Episode 634**](/podcasts/08ec3ef1ac23c1fd63468be68518aac14e319a618cffac18c06ff12f5e5c348a) Rabiah Scale, Part 1 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork634_rabiahscalepart1_asUwe45T.mp3)
-*   [**Episode 633**](/podcasts/cc7244ac7dbd426b3f9569ef64a6a71d9d28bbe882b02e0ceab1676a73ec27ac) *Morningtide*, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork633_morningtidepart3_J4hT1ifT.mp3)
-*   [**Episode 632**](/podcasts/c8c05d56e3fbf068716f9db293dec286e3589c929a97548a80b2395e6c581f5d) *Morningtide*, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork632_morningtidepart2_fjDe93Ii.mp3)
+*   [**Episode 634**](/podcasts/08ec3ef1ac23c1fd63468be68518aac14e319a618cffac18c06ff12f5e5c348a) Rabiah Scale, Part 1 · [MP3](https://media.ormos.uk/08/ec/08ec3ef1ac23c1fd63468be68518aac14e319a618cffac18c06ff12f5e5c348a.mp3?download=1)
+*   [**Episode 633**](/podcasts/cc7244ac7dbd426b3f9569ef64a6a71d9d28bbe882b02e0ceab1676a73ec27ac) *Morningtide*, Part 3 · [MP3](https://media.ormos.uk/cc/72/cc7244ac7dbd426b3f9569ef64a6a71d9d28bbe882b02e0ceab1676a73ec27ac.mp3?download=1)
+*   [**Episode 632**](/podcasts/c8c05d56e3fbf068716f9db293dec286e3589c929a97548a80b2395e6c581f5d) *Morningtide*, Part 2 · [MP3](https://media.ormos.uk/c8/c0/c8c05d56e3fbf068716f9db293dec286e3589c929a97548a80b2395e6c581f5d.mp3?download=1)

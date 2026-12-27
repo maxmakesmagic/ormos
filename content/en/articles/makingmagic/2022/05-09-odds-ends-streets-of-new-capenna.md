@@ -231,4 +231,4 @@ Until then, may you continue to explore the streets of New Capenna.
 
 ### Drive to Work
 
-*   [**Episode 926**](/podcasts/4b730c836b78681084eab99f07e7d4c9e0303b2d79df941b6b82deafb11737a7) Myr · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork926_myr_237sndye.mp3)
+*   [**Episode 926**](/podcasts/4b730c836b78681084eab99f07e7d4c9e0303b2d79df941b6b82deafb11737a7) Myr · [MP3](https://media.ormos.uk/4b/73/4b730c836b78681084eab99f07e7d4c9e0303b2d79df941b6b82deafb11737a7.mp3?download=1)

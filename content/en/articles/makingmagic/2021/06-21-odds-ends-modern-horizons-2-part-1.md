@@ -211,7 +211,7 @@ Until then, may you enjoy the fun chaos that is *Modern Horizons 2*.
 
 This podcast is part one of a two-part series where I sit down with Michael Ryan to talk about creating the story for *Tempest* and integrating it with the set.
 
-[Listen and read the transcript](/podcasts/b5f298ae59a6207ce5ca84d126632e879c2ac1a754ab201f3e4d32048d535886) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork843_tmpstorypart1_237dhwwe.mp3)
+[Listen and read the transcript](/podcasts/b5f298ae59a6207ce5ca84d126632e879c2ac1a754ab201f3e4d32048d535886) · [Download MP3 Format](https://media.ormos.uk/b5/f2/b5f298ae59a6207ce5ca84d126632e879c2ac1a754ab201f3e4d32048d535886.mp3?download=1)
 
   
 
@@ -223,8 +223,8 @@ This podcast is part one of a two-part series where I sit down with Michael Ryan
 
 This podcast is part two of a two-part series where I sit down with Michael Ryan to talk about creating the story for *Tempest* and integrating it with the set.
 
-[Listen and read the transcript](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork844_tmpstorypart2_3nYeh237.mp3)
+[Listen and read the transcript](/podcasts/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1) · [Download MP3 Format](https://media.ormos.uk/69/de/69de9f13ebd985cedb10c688f1dde0d9fc02bcfd3b15b5c6906d4ffb6215caf1.mp3?download=1)
 
-*   [**Episode 842**](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) Planeswalkers, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3)
-*   [**Episode 841**](/podcasts/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc) Shadowmoor with Sean Fletcher · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork841_shmwithsean_3jFHweye.mp3)
-*   [**Episode 840**](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) Planeswalkers, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3)
+*   [**Episode 842**](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) Planeswalkers, Part 2 · [MP3](https://media.ormos.uk/84/5c/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096.mp3?download=1)
+*   [**Episode 841**](/podcasts/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc) Shadowmoor with Sean Fletcher · [MP3](https://media.ormos.uk/0b/1e/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc.mp3?download=1)
+*   [**Episode 840**](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) Planeswalkers, Part 1 · [MP3](https://media.ormos.uk/dc/e9/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3.mp3?download=1)

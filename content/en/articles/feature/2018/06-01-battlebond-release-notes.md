@@ -82,7 +82,7 @@ render_recovery: []
 Document last modified March 1, 2018.
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20180601000000/http://media.wizards.com/2018/downloads/BBD_Release_Notes/EN_MTGBBD_ReleaseNotes.docx) | [中国话,汉语;中文](https://web.archive.org/web/20180601000000/http://media.wizards.com/2018/downloads/BBD_Release_Notes/CS_MTGBBD_ReleaseNotes.docx) | [日本語](https://web.archive.org/web/20180601000000/http://media.wizards.com/2018/downloads/BBD_Release_Notes/JP_MTGBBD_ReleaseNotes.docx)
+[English](https://media.ormos.uk/3e/08/3e088af6e9b13716d9be29c9306bdc0dce514c86f3f28efc9366f429899a9c28.docx) | [中国话,汉语;中文](https://media.ormos.uk/02/68/02686dcc10884f182eb2e2692dd702bdd23eac2efa3aa52ad068bee056617552.docx) | [日本語](https://media.ormos.uk/44/b6/44b66ac80bd19f5bde4f408c108e26e5981190a431fcccbcb47e475669678cb9.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [https://magic-support.wizards.com](https://web.archive.org/web/20180601000000/https://magic-support.wizards.com/).
 

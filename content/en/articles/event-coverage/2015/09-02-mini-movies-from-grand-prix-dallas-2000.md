@@ -44,5 +44,5 @@ archive_source:
   sha256: 7b7b7bcb260e81ab23fd9f63d170c308ddc05d5c471f427a0e114f12fadc249a
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20150902000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/GPDAL00/deckopening.mpg)\] The deckbuilding begins. (1.0MB MPEG)
-*   \[[view](https://web.archive.org/web/20150902000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/GPDAL00/moreopening.mpg)\] The deckbuilding continues. (340K MPEG)
+*   \[[view](https://media.ormos.uk/b6/0c/b60cdf350205eda9b234d9930f4817e99daf4fb477435cb187e9de643ff257ae.mp4)\] The deckbuilding begins. (1.0MB MPEG)
+*   \[[view](https://media.ormos.uk/96/15/96158b78672bd15244df51602f27e6df2089180b48c3ad5ff80d710c0938d0f8.mp4)\] The deckbuilding continues. (340K MPEG)

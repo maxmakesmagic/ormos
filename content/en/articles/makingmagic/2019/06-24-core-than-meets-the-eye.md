@@ -244,7 +244,7 @@ Until then, may you have fun playing with the cycle (or parts of a cycle) that e
 
 This episode is another in my "Designing \_\_\_\_\_" series where I talk about how we design certain basic effects. In this episode, I talk about effects interacting with the library.
 
-[Listen and read the transcript](/podcasts/25a96a41b25ba6f59aca7617d5aecd6c2224ae14a74b0df9324f3a5141c78c7c) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork647_designinglibraryeffects_neX3p0q2.mp3)
+[Listen and read the transcript](/podcasts/25a96a41b25ba6f59aca7617d5aecd6c2224ae14a74b0df9324f3a5141c78c7c) · [Download MP3 Format](https://media.ormos.uk/25/a9/25a96a41b25ba6f59aca7617d5aecd6c2224ae14a74b0df9324f3a5141c78c7c.mp3?download=1)
 
   
 
@@ -256,8 +256,8 @@ This episode is another in my "Designing \_\_\_\_\_" series where I talk about h
 
 Part of my job is traveling. This podcast talks about what it's like working when traveling as well as the many things that have to be done before or after you've traveled.
 
-[Listen and read the transcript](/podcasts/c7db0f54873b2de44490240f492b51e32811de702b4bfc9c8ea53581b8d56eeb) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork648_workingontheroad_Jag21UwI.mp3)
+[Listen and read the transcript](/podcasts/c7db0f54873b2de44490240f492b51e32811de702b4bfc9c8ea53581b8d56eeb) · [Download MP3 Format](https://media.ormos.uk/c7/db/c7db0f54873b2de44490240f492b51e32811de702b4bfc9c8ea53581b8d56eeb.mp3?download=1)
 
-*   [**Episode 646**](/podcasts/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49) Seeing the World · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork646_seeingtheworld_gJr2Jsk4.mp3)
-*   [**Episode 645**](/podcasts/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b) Languages · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork645_languages_J3si99Rr.mp3)
-*   [**Episode 644**](/podcasts/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c) Ajani's Pridemate · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork644_ajanispridemate_gEu83I44.mp3)
+*   [**Episode 646**](/podcasts/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49) Seeing the World · [MP3](https://media.ormos.uk/ac/ae/acaeb0a7e570e45218bae8822b26b460c2100b2a27f659b05f1d0140ae866b49.mp3?download=1)
+*   [**Episode 645**](/podcasts/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b) Languages · [MP3](https://media.ormos.uk/cb/08/cb08d17b35139ebca9b0fb370df8f698e317d1f8dfe3179490e972203501f45b.mp3?download=1)
+*   [**Episode 644**](/podcasts/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c) Ajani's Pridemate · [MP3](https://media.ormos.uk/bc/32/bc32e2798967e0830397577fcf196fa236ecab786d8af6740b4601c5e372145c.mp3?download=1)

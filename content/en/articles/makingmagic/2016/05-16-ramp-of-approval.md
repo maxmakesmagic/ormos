@@ -233,10 +233,10 @@ In this podcast I explain what the Storm Scale is and how it will help you have 
 
 In this podcast, I look at all the mechanics from *Khans of Tarkir* block and put them on the Storm Scale.
 
-*   [**Episode 331**](http://media.wizards.com/2016/podcasts/magic/drivetowork331_stormscale_khanstarkir.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
-*   [**Episode 330**](http://media.wizards.com/2016/podcasts/magic/drivetowork330_stormscale.mp3) Storm Scale (17.6 MB)
-*   [**Episode 329**](http://media.wizards.com/2016/podcasts/magic/drivetowork329_20lessonshumannature.mp3) 20 Lessons: Human Nature (17.5 MB)
-*   **[Episode 328](http://media.wizards.com/2016/podcasts/magic/drivetowork328_meetmydaughter.mp3)** Meet My Daughter (14.5 MB)
-*   **[Episode 327](http://media.wizards.com/2016/podcasts/magic/drivetowork327_gdc2016.mp3)** GDC 2016 (19.9 MB)
+*   [**Episode 331**](https://media.ormos.uk/70/61/7061936528d83c353f9b5d1e6991cb75d9c44bac80808321d568820a21a3bf16.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
+*   [**Episode 330**](https://media.ormos.uk/a0/6e/a06eb3915a22e4c5571149e6d54ed0335ba959d7c9803ea7e11c27a136484146.mp3) Storm Scale (17.6 MB)
+*   [**Episode 329**](https://media.ormos.uk/4d/91/4d911d8b217d1ff8bf613d5071e9873040fbc599e0ac85a35570717928c9b8b0.mp3) 20 Lessons: Human Nature (17.5 MB)
+*   **[Episode 328](https://media.ormos.uk/7b/79/7b790437d9687d1da8ce207ef74fa05b454b1be5d7c8a53bcc8775f8d765a8ae.mp3)** Meet My Daughter (14.5 MB)
+*   **[Episode 327](https://media.ormos.uk/ee/fc/eefc4cbbd003927e837c2eee2910313d1d99e7b013a9f939d7f4edba39895c2c.mp3)** GDC 2016 (19.9 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -69,8 +69,8 @@ Play with pain. Deliver a Beatdown.
 
 ![](https://i.ormos.uk/d4/93/d493282aaa34a1b64eff3c15a32820a62149fdd765934965842219d9f9a109f5.jpg)
 
-[640x480](https://web.archive.org/web/20040203025325/http://www.wizards.com/magic/expert/beatdown/images/backgrounds/bdown_640x480.bmp)
+[640x480](https://i.ormos.uk/63/7d/637d166e802b75271827acaa054918ef9c63b1ae7edf0ce4d0315abf14836e1f.bmp)
 
 [800x600](https://web.archive.org/web/20040203025325/http://www.wizards.com/magic/expert/beatdown/images/backgrounds/bdown_800x640.bmp)
 
-[1024x768](https://web.archive.org/web/20040203025325/http://www.wizards.com/magic/expert/beatdown/images/backgrounds/bdown_1024x768.bmp)
+[1024x768](https://i.ormos.uk/8d/76/8d762dca00185b27f562c0ace5135b54ac5caaa8c7460d7d35d900c3e9bf06dd.bmp)

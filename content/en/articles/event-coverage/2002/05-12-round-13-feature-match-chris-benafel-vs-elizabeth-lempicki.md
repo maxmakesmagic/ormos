@@ -175,11 +175,11 @@ Benafel is now eliminated from Top 8 contention. Liz needs to win round 14 to ha
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__trenches">
 <h2>GP Milwaukee Top 64: Trenches</h2>

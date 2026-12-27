@@ -393,7 +393,7 @@ Until then, go see if you can find all the *Unhinged* jokes I didn't talk about.
 
 For the second year, I took my daughter to VidCon, the convention for YouTube stars. As an outsider looking in, I always get a lot of insights that I can apply to *Magic*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork462_vidcon-2017.mp3)
+[Download MP3 Format](https://media.ormos.uk/56/fc/56fc94d3f7e138a12dbe774dc988db90a5cde875ba3a2c10e7ad8b5cbce2c400.mp3)
 
  
 
@@ -405,8 +405,8 @@ For the second year, I took my daughter to VidCon, the convention for YouTube st
 
 In this podcast, I talk about one of the most important tools for a *Magic* designer.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork463_cycles.mp3)
+[Download MP3 Format](https://media.ormos.uk/8e/ee/8eee9623c0fd5e52ce13457702e2c4082d72b2b472285c3b9ede7ac8c38c27e5.mp3)
 
-*   [**Episode 461**](http://media.wizards.com/2017/podcasts/magic/drivetowork461_collegevisits.mp3) College Visits (22.0 MB)
-*   [**Episode 460**](http://media.wizards.com/2017/podcasts/magic/drivetowork460_announcementweek.mp3) Announcements (29.0 MB)
-*   [**Episode 459**](http://media.wizards.com/2017/podcasts/magic/drivetowork459_earlymagictrivia.mp3) Early Magic Trivia (21.0 MB)
+*   [**Episode 461**](https://media.ormos.uk/65/63/65630764a6093124a75b961e82c5542718c339b129b49b14a513e65ed38abb05.mp3) College Visits (22.0 MB)
+*   [**Episode 460**](https://media.ormos.uk/22/35/223586f4f419442c5d1693bd4cf4467ebc495457e0ba52d15354f2589bf35bc2.mp3) Announcements (29.0 MB)
+*   [**Episode 459**](https://media.ormos.uk/7e/53/7e53c99b8e66ab6801bf60c0369c2648a9716c419c3944c7befef5ba60b0a181.mp3) Early Magic Trivia (21.0 MB)

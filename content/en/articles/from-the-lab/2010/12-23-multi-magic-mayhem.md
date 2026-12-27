@@ -168,4 +168,4 @@ The other neat quirk is with planeswalkers. As flavorful equivalents to players,
 
 Customizin'
 
-I hope you like all these formats, and feel free to customize them as you will. Add *Planechase*! Make all the decks EDH! Play [Two-Headed Giant](https://web.archive.org/web/20101223000000/http://archive.wizards.com/dci/downloads/2HG_FAQ_1May07_EN.txt) with Mind Swap **Magic** and let opposing teammates swap! Hopefully, as always, I got your mind churning with ideas! Until next time!
+I hope you like all these formats, and feel free to customize them as you will. Add *Planechase*! Make all the decks EDH! Play [Two-Headed Giant](https://media.ormos.uk/29/ee/29ee381d0f3fc56deb43585c923ec805bae990c90afcbf7fa2ce9cdfb2436a0d.txt) with Mind Swap **Magic** and let opposing teammates swap! Hopefully, as always, I got your mind churning with ideas! Until next time!
