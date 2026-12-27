@@ -134,7 +134,10 @@ class MediaLinks:
                 url = row.get("url")
                 if _wizards_url(url) is None:
                     raise ValueError(f"Invalid missing media address: {url!r}")
-                missing.add(row["url"].partition("#")[0])
+                address = row["url"].partition("#")[0]
+                if address in missing:
+                    raise ValueError(f"Duplicate missing media address: {address!r}")
+                missing.add(address)
 
         hosted: defaultdict[tuple[str, str, str], set[str]] = defaultdict(set)
         external: defaultdict[tuple[str, str, str], set[str]] = defaultdict(set)
@@ -192,25 +195,37 @@ class MediaLinks:
             inline_images,
         )
 
-    def destination(self, url: str) -> tuple[str | None, bool]:
-        """Return the replacement destination and whether a warning is needed."""
-        address, marker, fragment = url.partition("#")
-        # Match dated captures first. Wizards reused some addresses for later sets.
-        if url in self.page_urls:
-            return self.page_urls[url], False
+    def download_key(self, url: str) -> tuple[str, tuple[str, str, str]] | None:
+        """Return the original address for warnings and the key for recovered files."""
+        address = url.partition("#")[0]
         if replay := _WAYBACK_SOURCE.fullmatch(address):
             address = replay[1]
-            if target := self.page_urls.get(address + marker + fragment):
-                return target, False
         if (parts := _wizards_url(address)) is None:
-            return None, False
+            return None
         key = _recovery_key(parts)
         if address not in self.missing and key not in self.recovered:
             path, separator, query = address.partition("?")
             address = _TRAILING_SPACE.sub("", path) + separator + query
             key = (key[0], _TRAILING_SPACE.sub("", key[1]), key[2])
+        return address, key
+
+    def destination(self, url: str) -> tuple[str | None, bool]:
+        """Return the replacement destination and whether a warning is needed."""
+        # Match dated captures first. Wizards reused some addresses for later sets.
+        if url in self.page_urls:
+            return self.page_urls[url], False
+        if (
+            self.page_urls
+            and (replay := _WAYBACK_SOURCE.fullmatch(url))
+            and (target := self.page_urls.get(replay[1]))
+        ):
+            return target, False
+        if (download := self.download_key(url)) is None:
+            return None, False
+        address, key = download
         if key in self.recovered:
             target = self.recovered[key]
+            _, marker, fragment = url.partition("#")
             return (target + marker + fragment if target else None), False
         if address in self.missing:
             return f"{MEDIA_NOT_FOUND_ROUTE}?{urlencode({'url': url})}", True

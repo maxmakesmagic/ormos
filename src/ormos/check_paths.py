@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import argparse
 import sys
 from pathlib import Path
 
+from .check_media import MediaCheck
 from .content import ArticleSource
 from .html import STORY_DIRECTORIES
 
@@ -41,16 +43,19 @@ def expected_path(article: ArticleSource) -> Path:
     return lang / "articles" / document.column_slug / year / filename
 
 
-def check_paths(content: Path) -> int:
+def check_paths(content: Path, *, media_report: Path | None = None) -> int:
     """Report every misplaced document and return a nonzero status on failure."""
     files = sorted(content.rglob("*.md"))
     if not files:
         print(f"No Markdown files found in {content}", file=sys.stderr)
         return 1
+    media = MediaCheck(content.parent / "data") if media_report else None
     errors = 0
     for source in files:
         try:
             article = ArticleSource.read(source)
+            if media is not None:
+                media.scan(source, article.markdown)
             expected = content / expected_path(article)
             declared = content / (article.document.path.lstrip("/") + ".md")
             if source != declared:
@@ -62,6 +67,9 @@ def check_paths(content: Path) -> int:
         except (OSError, ValueError, KeyError, TypeError) as error:
             print(f"{source}: {error}", file=sys.stderr)
             errors += 1
+    if media is not None and media_report is not None:
+        media.scan_sites(content.parent)
+        errors += media.finish(media_report)
     print(
         f"Checked {len(files):,} Markdown files in {content}. Found {errors:,} errors."
     )
@@ -69,4 +77,11 @@ def check_paths(content: Path) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(check_paths(Path("content")))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--media-report",
+        type=Path,
+        help="Check missing media and list other unreviewed downloads in this CSV",
+    )
+    args = parser.parse_args()
+    sys.exit(check_paths(Path("content"), media_report=args.media_report))
