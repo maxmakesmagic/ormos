@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-wits-end-2012-07-18
     captured_at: '2022-01-23 12:34:28+00'
     rule: url.article_section
+  duplicate_sources:
+  - wvhpmrpx
 sources:
 - document_id: mxam4aac
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-wits-end-2012-07-18
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-23 12:34:28+00'
   capture_id: 1231027
   wayback_url: https://web.archive.org/web/20220123123428id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-wits-end-2012-07-18
-source_selection: The catalog's primary source rendered.
+- document_id: wvhpmrpx
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1018
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1018
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:05:15+00'
+  capture_id: 319776
+  wayback_url: https://web.archive.org/web/20130905220515id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1018
+  sha256: 3dce0b75bf0a35d4e76ccd4384e153c6e5a5ff351529ada6e78c1a04aec1d31a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mxam4aac
   capture_id: 1231027

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-27 18:46:37+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zbd6m4gk
 sources:
 - document_id: 5jjcy4x1
   url: https://magic.wizards.com/en/articles/archive/arcana/bannedrestricted-icons-2010-03-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-27 18:46:37+00'
   capture_id: 152927
   wayback_url: https://web.archive.org/web/20211127184637id_/https://magic.wizards.com/en/articles/archive/arcana/bannedrestricted-icons-2010-03-22
-source_selection: The catalog's primary source rendered.
+- document_id: zbd6m4gk
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/411
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/411
+  lang: en
+  template: aspx
+  captured_at: '2010-06-15 01:39:31+00'
+  capture_id: 359242
+  wayback_url: https://web.archive.org/web/20100615013931id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/411
+  sha256: a2b383f87529f0ae302b152224d6e5bd067b973c960981c7ed9b0d89a01cde86
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5jjcy4x1
   capture_id: 152927

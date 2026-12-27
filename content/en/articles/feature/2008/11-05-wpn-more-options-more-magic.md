@@ -7,7 +7,9 @@ title: 'WPN: More Options, More Magic'
 published: '2008-11-05'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2012-11-05 13:55:25+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+    lang_detected: en
+    capture_id: 1121890
+    url: http://magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+    captured_at: '2017-08-16 18:01:59+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - agrsmdw8
 sources:
 - document_id: 8ds33snr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/11052008
@@ -41,15 +52,24 @@ sources:
   captured_at: '2012-11-05 13:55:25+00'
   capture_id: 658448
   wayback_url: https://web.archive.org/web/20121105135525id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/11052008
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 8ds33snr
-  capture_id: 658448
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/11052008
-  wayback_url: https://web.archive.org/web/20121105135525id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/11052008
-  captured_at: '2012-11-05 13:55:25+00'
-  template: aspx
   sha256: 6550d4f9fe139bbb65bbfaacf541e479046c2c896dd67effcf93dc5b9bb47888
+- document_id: agrsmdw8
+  url: http://magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+  page_key: magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 18:01:59+00'
+  capture_id: 1121890
+  wayback_url: https://web.archive.org/web/20170816180159id_/http://magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: agrsmdw8
+  capture_id: 1121890
+  url: http://magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+  wayback_url: https://web.archive.org/web/20170816180159id_/http://magic.wizards.com/en/articles/archive/news/wpn-more-options-more-magic-2008-11-05
+  captured_at: '2017-08-16 18:01:59+00'
+  template: drupal
+  sha256: 3002708dae414c151b9a860780122b539d1b807655abb8994d7993ce6a5c78a5
 render_recovery: []
 ---
 The Wizards Play Network (WPN) expands your options for playing **Magic: The Gathering** and puts a global directory of play locations at your fingertips. WPN locations are convenient places to take your friends to play **Magic**, meet new people, and socialize. With locations offering a robust selection of activities, formats, and ways to excel, getting into **Magic** has never been easier. Beginning in November 2008, play how, when, and where you want with the WPN.

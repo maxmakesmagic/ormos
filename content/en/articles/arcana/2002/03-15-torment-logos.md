@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2011-09-07 22:46:07+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - npxst7d4
 sources:
 - document_id: 1tvn4z00
   url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/arcana/52
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:49:59+00'
   capture_id: 1891167
   wayback_url: https://web.archive.org/web/20080503194959id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/52
-source_selection: The catalog's primary source rendered.
+- document_id: npxst7d4
+  url: https://magic.wizards.com/en/articles/archive/arcana/torment-logos-2002-03-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/torment-logos-2002-03-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 23:07:07+00'
+  capture_id: 217090
+  wayback_url: https://web.archive.org/web/20220625230707id_/https://magic.wizards.com/en/articles/archive/arcana/torment-logos-2002-03-15
+  sha256: 0df5ee71fe688077a4f96d9d0e6975dd6ec378521bb105324abbf84d8eccd4a3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1tvn4z00
   capture_id: 756397

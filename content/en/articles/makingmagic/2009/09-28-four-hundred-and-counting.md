@@ -419,7 +419,7 @@ What was I doing during Mimic Week? Pretending to be Doug Beyer writing "Savor t
 
 This week's column was inspired by a letter in the thread of another author's column (Latest Developments, for those who care). The issue at hand was whether or not chroma should be a keyword, so I got into the role of ability words. The article's a little technical, but it's important in understanding why we put words on cards that don't mechanically need to have those words.
 
-**Week #345 (August 4, 2008) – "**[**After Party**](/en/articles/makingmagic/2008/08-04-after-party-2)**"**
+**Week #345 (August 4, 2008) – "**[**After Party**](/en/articles/makingmagic/2008/08-04-after-party)**"**
 
 ![](https://i.ormos.uk/9a/d9/9ad96cb65f6cd2aae4070a20b54a288b4cca8d436f1bf87055f85b5aca21010d.jpg)![](https://i.ormos.uk/97/c6/97c6489bcafae631eb5f04a8f4e2e251b78960cc448b4c8a11178fe1f950e72f.jpg)
 

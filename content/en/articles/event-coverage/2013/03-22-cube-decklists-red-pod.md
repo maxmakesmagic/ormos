@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22-0
     captured_at: '2021-12-09 06:22:17+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - ejzv0vwf
 sources:
 - document_id: 57tdkeyq
   url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-12-09 06:22:17+00'
   capture_id: 337437
   wayback_url: https://web.archive.org/web/20211209062217id_/https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22-0
-source_selection: The catalog's primary source rendered.
+- document_id: ejzv0vwf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 04:42:56+00'
+  capture_id: 337432
+  wayback_url: https://web.archive.org/web/20220815044256id_/https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-red-pod-2013-03-22
+  sha256: da6fcbf302b75837bb1993085b73d55b4e9c75f19091edf6f1becf290de3f1da
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 57tdkeyq
   capture_id: 337437

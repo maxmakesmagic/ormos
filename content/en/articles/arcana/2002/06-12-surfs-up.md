@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-03-06 07:38:43+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - m33va279
 sources:
 - document_id: 7fq9awc3
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-07-06 18:46:44+00'
   capture_id: 1850540
   wayback_url: https://web.archive.org/web/20080706184644id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/115
-source_selection: The catalog's primary source rendered.
+- document_id: m33va279
+  url: https://magic.wizards.com/en/articles/archive/arcana/surfs-2002-06-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/surfs-2002-06-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:07:06+00'
+  capture_id: 215610
+  wayback_url: https://web.archive.org/web/20220625020706id_/https://magic.wizards.com/en/articles/archive/arcana/surfs-2002-06-12
+  sha256: d65084d2e9182271a9900930889a0140dc6d929c6aec4d62738ad0d4332eb9d0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7fq9awc3
   capture_id: 733027
@@ -77,7 +88,7 @@ render_recovery:
   - Flame Wave
   occurrences: 1
 ---
-The art description for the *Stronghold* uncommon Flame Wave reads: "Show a literal wave of flame that travels down the exterior of Volrath’s mountain. The Vec soldiers advancing up the mountainside are being fried by the oncoming wave. They don’t have a chance to escape."
+The art description for the *Stronghold* uncommon [Flame Wave](https://web.archive.org/web/20020612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave) reads: "Show a literal wave of flame that travels down the exterior of Volrath’s mountain. The Vec soldiers advancing up the mountainside are being fried by the oncoming wave. They don’t have a chance to escape."
 
 ![Flame Wave](https://i.ormos.uk/ea/c0/eac0a4dc5539bf4e5f76ce395f40df58dbbe5ce48ee90c1ae5d289c890ea1c5b.jpg)
 

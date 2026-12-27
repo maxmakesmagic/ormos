@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-06 03:30:11+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zrmshmx0
 sources:
 - document_id: w4315mcw
   url: https://magic.wizards.com/en/articles/archive/feature/new-phyrexia-product-section-2011-04-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-06 03:30:11+00'
   capture_id: 650763
   wayback_url: https://web.archive.org/web/20221006033011id_/https://magic.wizards.com/en/articles/archive/feature/new-phyrexia-product-section-2011-04-20
-source_selection: The catalog's primary source rendered.
+- document_id: zrmshmx0
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/139a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/139a
+  lang: en
+  template: aspx
+  captured_at: '2013-07-06 02:08:47+00'
+  capture_id: 578876
+  wayback_url: https://web.archive.org/web/20130706020847id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/139a
+  sha256: 4f6730074d38fe1f35d147a71740b6ccd0e8304129c549c74cdd2aa8fb636678
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: w4315mcw
   capture_id: 650763

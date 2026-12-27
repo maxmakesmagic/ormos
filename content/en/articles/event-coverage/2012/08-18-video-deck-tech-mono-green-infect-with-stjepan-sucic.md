@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
     captured_at: '2021-10-26 00:11:52+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - fh90d6c7
 sources:
 - document_id: 06tjxdzv
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
@@ -33,21 +35,25 @@ sources:
   captured_at: '2021-10-26 00:11:52+00'
   capture_id: 594110
   wayback_url: https://web.archive.org/web/20211026001152id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 06tjxdzv
-  capture_id: 594110
-  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
-  wayback_url: https://web.archive.org/web/20211026001152id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18
-  captured_at: '2021-10-26 00:11:52+00'
-  template: drupal
   sha256: dba975fabfd251177228d4e7f32884c38ef777be334a6e41efdf696ce6437ccd
+- document_id: fh90d6c7
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 19:17:02+00'
+  capture_id: 594116
+  wayback_url: https://web.archive.org/web/20220523191702id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: fh90d6c7
+  capture_id: 594116
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  wayback_url: https://web.archive.org/web/20220523191702id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-mono-green-infect-stjepan-su%C4%8Di%C4%87-2012-08-18-0
+  captured_at: '2022-05-23 19:17:02+00'
+  template: drupal
+  sha256: 243889cbc508eee6952da69e1e4b48437fe2bf47bc3ccd5e9b292cc6058a4909
 render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: //www.youtube.com/embed/axPPHurTKj8
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
 - code: deck_widget_requires_review
   element: a
   reason: The archived deck widget has no visible card rows. The source capture may
@@ -57,6 +63,10 @@ render_recovery:
   occurrences: 1
 ---
 Croatia National Team member Stjepan Sučić shares his Standard deck with Brian David-Marshall that ended up being an excellent metagame choice, powering them to a No. 1 seed after Day One and Day Two.
+
+![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/v/axPPHurTKj8&hl=en&fs=1&rel=0)
+
+[](#)
 
 <section class="archive-deck" data-deck id="stjepan_sui__standard">
 <h2>Stjepan Sučić – Standard</h2>

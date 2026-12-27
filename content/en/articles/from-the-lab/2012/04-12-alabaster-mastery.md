@@ -131,7 +131,7 @@ render_recovery:
   - Noble Hierarch
   occurrences: 79
 ---
-Hello and welcome back to the Lab. Previews and spoilers for *Avacyn Restored* abound this week, and I can already tell this set is going to shake things up. The first addictive whiffs of spoiler spring were made manifest last week, during [a surprise preview of Avacyn herself](/en/articles/arcana/2012/04-03-facebooks-helvault-2). After I picked up my jaw, everything seemed to click into place. Angels are swooping down upon battlefields like never before with this set. Check out some other previews to see what I mean. These majestic warriors are descending to save Innistrad, a plane formerly slotted for desolation and monster takeover. It's a neat third-act twist, and one ripe for radical riffing on third sets in general.
+Hello and welcome back to the Lab. Previews and spoilers for *Avacyn Restored* abound this week, and I can already tell this set is going to shake things up. The first addictive whiffs of spoiler spring were made manifest last week, during [a surprise preview of Avacyn herself](/en/articles/arcana/2012/04-03-facebooks-helvault). After I picked up my jaw, everything seemed to click into place. Angels are swooping down upon battlefields like never before with this set. Check out some other previews to see what I mean. These majestic warriors are descending to save Innistrad, a plane formerly slotted for desolation and monster takeover. It's a neat third-act twist, and one ripe for radical riffing on third sets in general.
 
 I'm happy to unveil another mythic rare Angel from the new set today. I could try to subtly tease the card through an exquisitely detailed sequence... but I won't, because the card's block of text hits with major impact. Witness a cool Angel here.
 

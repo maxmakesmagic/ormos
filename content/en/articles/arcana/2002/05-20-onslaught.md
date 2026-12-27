@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:40:54+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wa3dr4zg
 sources:
 - document_id: hkcawqmz
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/98
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:40:54+00'
   capture_id: 1908573
   wayback_url: https://web.archive.org/web/20080503204054id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/98
-source_selection: The catalog's primary source rendered.
+- document_id: wa3dr4zg
+  url: https://magic.wizards.com/en/articles/archive/arcana/onslaught-2002-05-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/onslaught-2002-05-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 02:52:22+00'
+  capture_id: 186351
+  wayback_url: https://web.archive.org/web/20220121025222id_/https://magic.wizards.com/en/articles/archive/arcana/onslaught-2002-05-20
+  sha256: 3a193561f825ba05770e594132dd0528aa44e2f99e2b43a3a97ca4914bc1eb6c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: hkcawqmz
   capture_id: 1908573

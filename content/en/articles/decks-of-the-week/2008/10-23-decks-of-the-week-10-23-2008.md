@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10232008-2008-10-23
     captured_at: '2022-01-26 20:07:46+00'
     rule: url.article_section
+  duplicate_sources:
+  - armrp553
 sources:
 - document_id: 3p56b96p
   url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10232008-2008-10-23
@@ -49,52 +51,63 @@ sources:
   captured_at: '2022-01-26 20:07:46+00'
   capture_id: 298603
   wayback_url: https://web.archive.org/web/20220126200746id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10232008-2008-10-23
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 3p56b96p
-  capture_id: 298603
-  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10232008-2008-10-23
-  wayback_url: https://web.archive.org/web/20220126200746id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10232008-2008-10-23
-  captured_at: '2022-01-26 20:07:46+00'
-  template: drupal
   sha256: 93ea0b5d9483ee9fe357eef137535e5f145fdb82f001588304e4e3026f585606
+- document_id: armrp553
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/44
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/44
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 15:43:01+00'
+  capture_id: 326370
+  wayback_url: https://web.archive.org/web/20090603154301id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/44
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: armrp553
+  capture_id: 326370
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/44
+  wayback_url: https://web.archive.org/web/20090603154301id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/44
+  captured_at: '2009-06-03 15:43:01+00'
+  template: aspx
+  sha256: 584390041fcd2c9aac5ac67078a0d280ef3db08ead66c30e35f98b1d7d4866a0
 render_recovery: []
 ---
-Week three of the [Pro Tour Qualifier–Kyoto](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/kyoto08-qualifiers) season has come and gone and some 2,600 players battled between two Grand Prixs. Check out the coverage for [Grand Prix–Kansas City](/en/articles/event-coverage/undated/heroics-in-the-heartland) and [Grand Prix–Paris](/fr/articles/event-coverage/2008/10-18-grand-prixparis-2008), and of course scope out the Top 8 lists below. 
+Week three of the [Pro Tour Qualifier–Kyoto](/en/events/2008/kyoto08-qualifiers/pro-tourkyoto-2009-qualifiers) season has come and gone and some 2,600 players battled between two Grand Prixs. Check out the coverage for [Grand Prix–Kansas City](/en/events/2008/gpkc08/heroics-in-the-heartland) and [Grand Prix–Paris](/en/events/2008/gppar08/arjan-van-leeuwen-devours-paris), and of course scope out the Top 8 lists below.
 
 After that we've got your weekly PTQ update, the Worlds Qualifier on **Magic Online**, and your Premier Event lists too. Enjoy! (And don't forget, *Shards of Alara* has been released on **Magic Online**. Find out how you can get involved with casual drafts, Release Events, and more [here](/en/articles/magiconline/2008/10-13-shards-of-alara-release-events).)
 
+* * *
+
 *   **Grand Prix–Kansas City**
 
-*   [Undefeated Draft decks from Draft 1](/nob/articles/event-coverage/2008/10-18-undefeated-draft-decklists-draft-1)
-*   [Undefeated Draft decks from Draft 2](/swe/articles/event-coverage/2008/10-18-undefeated-draft-decklists-draft-2)
-*   [Top 8 Draft decks](/nob/articles/event-coverage/2008/10-18-top-8-decklists-2)
+*   [Undefeated Draft decks from Draft 1](/en/events/2008/gpkc08/undefeated-draft-decklists-draft-1)
+*   [Undefeated Draft decks from Draft 2](/en/events/2008/gpkc08/undefeated-draft-decklists-draft-2)
+*   [Top 8 Draft decks](/en/events/2008/gpkc08/top-8-decklists)
 
 *   **Grand Prix–Paris**
 
-*   [Top 8 Draft decks](/nob/articles/event-coverage/2008/10-18-top-8-decklists)
+*   [Top 8 Draft decks](/en/events/2008/gppar08/top-8-decklists)
 
 *   **Pro Tour Qualifier—Kyoto**
 
-*   [All](https://web.archive.org/web/20081023000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93kyoto-qualifying-season-top-8-decklists)
-*   [Atlanta](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1018atlanta)
-*   [Milford](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1018milford)
-*   [Montreal](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1018montreal)
-*   [San Antonio](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1018sanantonio)
-*   [Seattle](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1018seattle)
-*   [Kansas City](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/kyoto09ptq/1019kansascity)
+*   [All](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-45)
+*   [Atlanta](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-24)
+*   [Milford](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-19)
+*   [Montreal](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-48)
+*   [San Antonio](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-23)
+*   [Seattle](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-14)
+*   [Kansas City](/en/events/2008/kyoto09ptq/pro-tourkyoto-qualifying-season-top-8-decklists-3)
 
 *   **Worlds Qualifier on Magic Online**
 
-*   [10/18/2008 (Event #85707)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol85707)
+*   [10/18/2008 (Event #85707)](https://web.archive.org/web/20081026162419/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol85707)
 
 *   **Standard on Magic Online**
 
-*   [10/21/2008 (Event #86121)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol86121)
-*   [10/21/2008 (Event #86122)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol86122)
-*   [10/22/2008 (Event #86123)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol86123)
+*   [10/21/2008 (Event #86121)](https://web.archive.org/web/20081026162425/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol86121)
+*   [10/21/2008 (Event #86122)](https://web.archive.org/web/20081026162430/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol86122)
+*   [10/22/2008 (Event #86123)](https://web.archive.org/web/20081026162435/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol86123)
 
 *   **Classic on Magic Online**
 
-*   [10/19/2008 (Event #85691)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol85691)
-*   [10/19008 (Event #85692)](https://web.archive.org/web/20081023000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/decks/mol85692)
+*   [10/19/2008 (Event #85691)](https://web.archive.org/web/20081026162409/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol85691)
+*   [10/19008 (Event #85692)](https://web.archive.org/web/20081026162414/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol85692)

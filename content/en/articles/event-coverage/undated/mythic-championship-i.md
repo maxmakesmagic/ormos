@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/2019MC1
     captured_at: '2022-01-21 14:28:16+00'
     rule: meta.og_title
+  duplicate_sources:
+  - jfvd9qrx
 sources:
 - document_id: 7820pkng
   url: https://magic.wizards.com/en/events/coverage/2019MC1
@@ -34,7 +36,16 @@ sources:
   captured_at: '2021-05-02 13:47:59+00'
   capture_id: 12799
   wayback_url: https://web.archive.org/web/20210502134759id_/https://magic.wizards.com/en/events/coverage/2019MC1/
-source_selection: The catalog's primary source rendered.
+- document_id: jfvd9qrx
+  url: https://magic.wizards.com/en/events/coverage/2019MC1?tracking=DailyMTGPost
+  page_key: magic.wizards.com/en/events/coverage/2019MC1?tracking=DailyMTGPost
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 18:38:01+00'
+  capture_id: 13487
+  wayback_url: https://web.archive.org/web/20220127183801id_/https://magic.wizards.com/en/events/coverage/2019MC1?tracking=DailyMTGPost
+  sha256: 785dae144864f85f30bd58543f27e606760452529703ae03fbb397e9fb106d63
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7820pkng
   capture_id: 12801

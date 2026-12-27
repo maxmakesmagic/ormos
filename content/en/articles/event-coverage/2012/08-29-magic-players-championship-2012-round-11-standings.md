@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29-0
     captured_at: '2022-05-17 08:28:41+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - xpak411z
 sources:
 - document_id: 792z1rgg
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-17 08:28:41+00'
   capture_id: 451291
   wayback_url: https://web.archive.org/web/20220517082841id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: xpak411z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 17:46:14+00'
+  capture_id: 451290
+  wayback_url: https://web.archive.org/web/20220520174614id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-standings-2012-08-29
+  sha256: 22216dfa7c811631f720b84ada0a9fba208e3c431c3d3ee03ca613506d48195b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 792z1rgg
   capture_id: 451291

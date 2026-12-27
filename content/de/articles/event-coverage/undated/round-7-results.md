@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-9
     captured_at: '2022-05-21 16:52:14+00'
     rule: meta.og_title
+  duplicate_sources:
+  - pbp87caj
 sources:
 - document_id: k3ctdqnq
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-9
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 16:52:14+00'
   capture_id: 561238
   wayback_url: https://web.archive.org/web/20220521165214id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-9
-source_selection: The catalog's primary source rendered.
+- document_id: pbp87caj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-3
+  lang: de
+  template: drupal
+  captured_at: '2022-05-20 20:13:48+00'
+  capture_id: 561232
+  wayback_url: https://web.archive.org/web/20220520201348id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-results-2000-01-01-3
+  sha256: 3f4839b64958d1e4a98040f6ff3661981b32ea44f843097ef6f283dd3b90f35a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: k3ctdqnq
   capture_id: 561238

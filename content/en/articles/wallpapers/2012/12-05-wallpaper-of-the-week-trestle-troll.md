@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-trestle-troll-2012-12-05
     captured_at: '2022-01-22 21:11:23+00'
     rule: url.article_section
+  duplicate_sources:
+  - n3ja0146
 sources:
 - document_id: d2nqn1w1
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-trestle-troll-2012-12-05
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-22 21:11:23+00'
   capture_id: 1231015
   wayback_url: https://web.archive.org/web/20220122211123id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-trestle-troll-2012-12-05
-source_selection: The catalog's primary source rendered.
+- document_id: n3ja0146
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1118
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1118
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:15:05+00'
+  capture_id: 320379
+  wayback_url: https://web.archive.org/web/20130905191505id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1118
+  sha256: 6a448b47e9548ec15c6c475f7913accce3b9a2ecb1414fb02a39114b1f8e703f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d2nqn1w1
   capture_id: 1231015

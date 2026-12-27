@@ -1093,7 +1093,7 @@ Quite simply, this card was [Demonfire](https://web.archive.org/web/200706140000
 
 We needed a few more days to iron out some technical problems, fix some poor or confusing submissions, and get everything organized. Swimming with Sharks will be here in seven days with more little boxes and new or expected deck lists than you can reasonably cram into your brain; don't worry, you won't be disappointed.
 
-For the raw data, click [here](/en/articles/event-coverage/undated/2007-regionals-2).
+For the raw data, click [here](/en/articles/event-coverage/undated/2007-regionals).
 
 ### *Post Script 2: New deck list*
 

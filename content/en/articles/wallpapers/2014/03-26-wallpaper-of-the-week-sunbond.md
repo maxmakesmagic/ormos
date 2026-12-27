@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-sunbond-2014-03-26-0
     captured_at: '2022-01-25 05:05:51+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - y9fr3kx3
 sources:
 - document_id: r03y4g0a
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-sunbond-2014-03-26-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-25 05:05:51+00'
   capture_id: 1230113
   wayback_url: https://web.archive.org/web/20220125050551id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-sunbond-2014-03-26-0
-source_selection: The catalog's primary source rendered.
+- document_id: y9fr3kx3
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1458&dcmp=ilc-mtgrss
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1458
+  lang: en
+  template: aspx
+  captured_at: '2014-03-28 16:59:01+00'
+  capture_id: 166720
+  wayback_url: https://web.archive.org/web/20140328165901id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1458&dcmp=ilc-mtgrss
+  sha256: 318f7030fcc269f17705194df412dac33aefc2bc2f3fb1b9a1196a34d1f3b50c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: r03y4g0a
   capture_id: 1230113

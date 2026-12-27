@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-28 05:29:13+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fp17qn2k
 sources:
 - document_id: 15d3h0p5
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2003-03-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-28 05:29:13+00'
   capture_id: 179597
   wayback_url: https://web.archive.org/web/20220628052913id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2003-03-10
-source_selection: The catalog's primary source rendered.
+- document_id: fp17qn2k
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/303
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/303
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:08:34+00'
+  capture_id: 1873673
+  wayback_url: https://web.archive.org/web/20080503190834id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/303
+  sha256: 004295002dcda5824c89f566c9c26ee97807f5b89505939e14a728c6037e0303
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 15d3h0p5
   capture_id: 179597
@@ -63,7 +74,7 @@ render_recovery: []
 ---
 ![Nantuko Husk](https://i.ormos.uk/cf/97/cf97032bffe8ee8317474d8fec2509157774d4fbf3ac6b7c42933751a64d9b9e.jpg)
 
-Here is our answer to Friday's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle-2):
+Here is our answer to Friday's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle):
 
 1.   During Carrot Top's end of turn step, tap any five of your Zombies to activate [Gravespawn Sovereign](https://web.archive.org/web/20030310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravespawn+Sovereign), putting Carrot Top's [Crested Craghorn](https://web.archive.org/web/20030310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crested+Craghorn) into play under you control. Carrot Top loses one life from his [Wretched Anurid](https://web.archive.org/web/20030310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid) and is at 16.
 2.   Still during Carrot Top's end of turn step, tap all your lands for mana. Use [Smokespew Invoker](https://web.archive.org/web/20030310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smokespew+Invoker)'s ability to give Carrot Top's [Wretched Anurid](https://web.archive.org/web/20030310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wretched+Anurid) -3/-3. It's destroyed.

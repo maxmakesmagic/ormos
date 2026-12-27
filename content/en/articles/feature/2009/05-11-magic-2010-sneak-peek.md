@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-28 03:40:16+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - r9rxqdev
 sources:
 - document_id: dz5gnkty
   url: https://magic.wizards.com/en/articles/archive/feature/magic-2010-sneak-peek-2009-05-11
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-28 03:40:16+00'
   capture_id: 641352
   wayback_url: https://web.archive.org/web/20220528034016id_/https://magic.wizards.com/en/articles/archive/feature/magic-2010-sneak-peek-2009-05-11
-source_selection: The catalog's primary source rendered.
+- document_id: r9rxqdev
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/38
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/38
+  lang: en
+  template: aspx
+  captured_at: '2010-01-16 05:44:04+00'
+  capture_id: 601892
+  wayback_url: https://web.archive.org/web/20100116054404id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/38
+  sha256: e63a5eca30e41840978382d09a231e4b66f6098212838b6de1a0c37d6b67b3e8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dz5gnkty
   capture_id: 641352

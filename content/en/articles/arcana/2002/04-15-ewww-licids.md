@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-08-23 00:07:03+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - x38eawwf
 sources:
 - document_id: qq13084y
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/73
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:22:19+00'
   capture_id: 1903599
   wayback_url: https://web.archive.org/web/20080503202219id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/73
-source_selection: The catalog's primary source rendered.
+- document_id: x38eawwf
+  url: https://magic.wizards.com/en/articles/archive/arcana/ewww-licids-2002-04-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/ewww-licids-2002-04-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 04:50:28+00'
+  capture_id: 162895
+  wayback_url: https://web.archive.org/web/20211021045028id_/https://magic.wizards.com/en/articles/archive/arcana/ewww-licids-2002-04-15
+  sha256: 193c4e12ff0807131b5e18120d414ebcd4daea750bfeb254cde902a127462bf4
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: qq13084y
   capture_id: 761059
@@ -81,6 +92,6 @@ Licids were one of the more interesting twists on creature enchantments. There w
 
 ![licids](http://www.wizards.com/global/images/mtgcom_arcana_73_pic2_en.jpg)
 
-In the card art, licids were always show attached to a "host." At least one non-licid card contains a licid: Mage il-Vec from *Exodus*. The John Matson illustration on this card was originally commissioned for a licid. (It's attached to the back of the mage's head.) The *Tempest* team joked that perhaps it was fashionable to wear licids in Rath.
+In the card art, licids were always show attached to a "host." At least one non-licid card contains a licid: [Mage il-Vec](https://web.archive.org/web/20020415000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mage+il-Vec) from *Exodus*. The John Matson illustration on this card was originally commissioned for a licid. (It's attached to the back of the mage's head.) The *Tempest* team joked that perhaps it was fashionable to wear licids in Rath.
 
 ![Mage il-Vec](http://www.wizards.com/global/images/mtgcom_arcana_73_pic3_en.jpg)

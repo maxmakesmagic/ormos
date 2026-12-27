@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/guess-playtest-card-2008-06-24
     captured_at: '2022-06-29 20:07:42+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - kczazyxe
 sources:
 - document_id: 2nw5dgp0
   url: https://magic.wizards.com/en/articles/archive/guess-playtest-card-2008-06-24
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-06-29 20:07:42+00'
   capture_id: 704122
   wayback_url: https://web.archive.org/web/20220629200742id_/https://magic.wizards.com/en/articles/archive/guess-playtest-card-2008-06-24
-source_selection: The catalog's primary source rendered.
+- document_id: kczazyxe
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1618
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1618
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:30:36+00'
+  capture_id: 749387
+  wayback_url: https://web.archive.org/web/20090604073036id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1618
+  sha256: 302c48cf07266945ca2d24900e4843f29f31413720f57d29c8b05557fd2fe803
+- document_id: kczazyxe
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1618
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1618
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-20 23:16:26+00'
+  capture_id: 1859932
+  wayback_url: https://web.archive.org/web/20080720231626id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1618
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2nw5dgp0
   capture_id: 704122

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:40:19+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - xvhyn67q
 sources:
 - document_id: 423ejphk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/971
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:40:19+00'
   capture_id: 1908490
   wayback_url: https://web.archive.org/web/20080503204019id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/971
-source_selection: The catalog's primary source rendered.
+- document_id: xvhyn67q
+  url: https://magic.wizards.com/en/articles/archive/arcana/guildpact-theme-deck-3-2005-12-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/guildpact-theme-deck-3-2005-12-15
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 14:35:28+00'
+  capture_id: 168473
+  wayback_url: https://web.archive.org/web/20220122143528id_/https://magic.wizards.com/en/articles/archive/arcana/guildpact-theme-deck-3-2005-12-15
+  sha256: 9d483b9873906474addb211e81b6021f4c05405c31ac7148c1d6e057ef7d5706
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 423ejphk
   capture_id: 1908490

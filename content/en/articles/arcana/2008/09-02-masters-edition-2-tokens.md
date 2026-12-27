@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-09 02:23:47+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ssft6hxs
 sources:
 - document_id: jg09w7f7
   url: https://magic.wizards.com/en/articles/archive/arcana/masters-edition-2-tokens-2008-09-02
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-09 02:23:47+00'
   capture_id: 180169
   wayback_url: https://web.archive.org/web/20211209022347id_/https://magic.wizards.com/en/articles/archive/arcana/masters-edition-2-tokens-2008-09-02
-source_selection: The catalog's primary source rendered.
+- document_id: ssft6hxs
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1668
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1668
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:40:12+00'
+  capture_id: 347831
+  wayback_url: https://web.archive.org/web/20090604074012id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1668
+  sha256: 681602e7d23461c786128447209465efd4e739fabc16b538923f3d61b7005f03
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jg09w7f7
   capture_id: 180169

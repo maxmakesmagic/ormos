@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/alpha-playtest-cards-2003-05-22
     captured_at: '2021-10-22 04:50:26+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - n77ja14r
 sources:
 - document_id: m45e7dep
   url: https://magic.wizards.com/en/articles/archive/alpha-playtest-cards-2003-05-22
@@ -42,7 +44,24 @@ sources:
   captured_at: '2021-10-22 04:50:26+00'
   capture_id: 142025
   wayback_url: https://web.archive.org/web/20211022045026id_/https://magic.wizards.com/en/articles/archive/alpha-playtest-cards-2003-05-22
-source_selection: The catalog's primary source rendered.
+- document_id: n77ja14r
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/352
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/352
+  lang: en
+  template: aspx
+  captured_at: '2010-11-29 08:23:06+00'
+  capture_id: 752036
+  wayback_url: https://web.archive.org/web/20101129082306id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/352
+  sha256: ed5e65192fdd4aa7f0da78d10518932db7f2f1c82dfb5baff7c80e359978957c
+- document_id: n77ja14r
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/352
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/352
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-06 18:46:49+00'
+  capture_id: 1877721
+  wayback_url: https://web.archive.org/web/20080706184649id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/352
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: m45e7dep
   capture_id: 142025

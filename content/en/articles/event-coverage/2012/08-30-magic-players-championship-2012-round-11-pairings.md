@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30-0
     captured_at: '2022-05-26 05:22:45+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - 7ebskz0s
 sources:
 - document_id: 2v7wcjnk
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-26 05:22:45+00'
   capture_id: 451283
   wayback_url: https://web.archive.org/web/20220526052245id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30-0
-source_selection: The catalog's primary source rendered.
+- document_id: 7ebskz0s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 04:16:38+00'
+  capture_id: 451282
+  wayback_url: https://web.archive.org/web/20220926041638id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-pairings-2012-08-30
+  sha256: 080444adce6219aa0fa312c4d7544b8415aea8cf56b707507832f73d9f86a515
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2v7wcjnk
   capture_id: 451283

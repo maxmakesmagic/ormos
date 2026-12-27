@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:28:45+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - w7g1yxk1
 sources:
 - document_id: a979yxdz
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/826
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:28:45+00'
   capture_id: 1906057
   wayback_url: https://web.archive.org/web/20080503202845id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/826
-source_selection: The catalog's primary source rendered.
+- document_id: w7g1yxk1
+  url: https://magic.wizards.com/en/articles/archive/arcana/terry-soh-wins-magic-invitational-2005-2005-05-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/terry-soh-wins-magic-invitational-2005-2005-05-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 08:37:58+00'
+  capture_id: 215905
+  wayback_url: https://web.archive.org/web/20211020083758id_/https://magic.wizards.com/en/articles/archive/arcana/terry-soh-wins-magic-invitational-2005-2005-05-23
+  sha256: 75195c54ee243292df7b4b991a101d8b7f35c5862e6544223782bbe70a54d5aa
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a979yxdz
   capture_id: 1906057

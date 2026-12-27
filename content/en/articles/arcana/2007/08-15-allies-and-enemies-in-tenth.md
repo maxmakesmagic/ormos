@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-03 05:26:46+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mk07754p
 sources:
 - document_id: 7mcygdcr
   url: https://magic.wizards.com/en/articles/archive/arcana/allies-and-enemies-tenth-2007-08-15
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-03 05:26:46+00'
   capture_id: 147873
   wayback_url: https://web.archive.org/web/20211203052646id_/https://magic.wizards.com/en/articles/archive/arcana/allies-and-enemies-tenth-2007-08-15
-source_selection: The catalog's primary source rendered.
+- document_id: mk07754p
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1398
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1398
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:46:12+00'
+  capture_id: 1855831
+  wayback_url: https://web.archive.org/web/20080503184612id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1398
+  sha256: b1ce91613e6b22c817f2587cf0ea5e749650019351930f532196e57927b29c90
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7mcygdcr
   capture_id: 147873
@@ -63,7 +74,7 @@ render_recovery: []
 ---
 Part of the beauty of **Magic**'s five color system is that it naturally creates a network of allies and enemies—factions to create both cooperation and conflict—for each color. *Tenth Edition*, as part of its mission as a teaching tool for new **Magic** players, contains cards that help demonstrate these allied and enemy relationships as clearly as possible.
 
-Each card in the [cycle of five Weavers](/en/articles/arcana/2007/08-01-five-weavers-weaving-2), reprinted from *Invasion,* gives benefits to its color's allies. The demonstration of the colors' enemy relationships is a bit more subtle, but is present in the form of *Coldsnap's* "color hosers": [Luminesce](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminesce), [Flashfreeze](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze), [Deathmark](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), [Cryoclasm](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm), and [Karplusan Strider](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider).
+Each card in the [cycle of five Weavers](/en/articles/arcana/2007/08-01-five-weavers-weaving), reprinted from *Invasion,* gives benefits to its color's allies. The demonstration of the colors' enemy relationships is a bit more subtle, but is present in the form of *Coldsnap's* "color hosers": [Luminesce](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminesce), [Flashfreeze](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze), [Deathmark](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathmark), [Cryoclasm](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryoclasm), and [Karplusan Strider](https://web.archive.org/web/20070815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karplusan+Strider).
 
 ![](https://i.ormos.uk/2a/d3/2ad3ddecf7bae095d2b90fec01cb3453baceffac99634b8aa1a1b6c71275577d.jpg)
 

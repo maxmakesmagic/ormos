@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/whose-desk-2008-03-31
     captured_at: '2022-06-30 01:42:12+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - nyt5jvas
 sources:
 - document_id: jfhgmnwy
   url: https://magic.wizards.com/en/articles/archive/whose-desk-2008-03-31
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-06-30 01:42:12+00'
   capture_id: 1242581
   wayback_url: https://web.archive.org/web/20220630014212id_/https://magic.wizards.com/en/articles/archive/whose-desk-2008-03-31
-source_selection: The catalog's primary source rendered.
+- document_id: nyt5jvas
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1558
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1558
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-16 11:02:47+00'
+  capture_id: 1858928
+  wayback_url: https://web.archive.org/web/20080516110247id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1558
+  sha256: 62eaa730ffafa384f92139871bbcb11c36526730cb7c1adbbab469f2f20d253c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jfhgmnwy
   capture_id: 1242581

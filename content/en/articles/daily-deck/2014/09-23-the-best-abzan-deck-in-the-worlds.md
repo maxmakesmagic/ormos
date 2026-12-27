@@ -7,7 +7,9 @@ title: The Best Abzan Deck in the Worlds
 published: '2014-09-23'
 column_slug: daily-deck
 column: Daily Deck
-authors: []
+authors:
+- slug: adam-prosak-76cf4169
+  name: Adam Prosak
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/dd/best-abzan-deck-worlds-2014-09-23
     captured_at: '2014-11-25 07:03:26+00'
     rule: url.article_section
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/daily-deck/best-abzan-deck-worlds-2014-09-23
+    lang_detected: en
+    capture_id: 273719
+    url: https://magic.wizards.com/en/articles/archive/daily-deck/best-abzan-deck-worlds-2014-09-23
+    captured_at: '2022-08-16 23:19:29+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - vz820tzk
 sources:
 - document_id: 3bvse5b9
   url: http://magic.wizards.com/en/articles/archive/dd/best-abzan-deck-worlds-2014-09-23
@@ -40,7 +51,16 @@ sources:
   captured_at: '2014-11-25 07:03:26+00'
   capture_id: 295327
   wayback_url: https://web.archive.org/web/20141125070326id_/http://magic.wizards.com/en/articles/archive/dd/best-abzan-deck-worlds-2014-09-23
-source_selection: The catalog's primary source rendered.
+- document_id: vz820tzk
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/best-abzan-deck-worlds-2014-09-23
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/best-abzan-deck-worlds-2014-09-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 23:19:29+00'
+  capture_id: 273719
+  wayback_url: https://web.archive.org/web/20220816231929id_/https://magic.wizards.com/en/articles/archive/daily-deck/best-abzan-deck-worlds-2014-09-23
+  sha256: 559698c78d9edf84713b4fcb72836f0f3cb04ad0e090432c04c33736a3ebffd8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3bvse5b9
   capture_id: 295327

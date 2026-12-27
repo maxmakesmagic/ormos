@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/old-spells-new-concepts-2007-08-08
     captured_at: '2021-04-29 22:14:55+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z8xtbcjd
 sources:
 - document_id: sadcg7jk
   url: https://magic.wizards.com/en/articles/archive/old-spells-new-concepts-2007-08-08
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-04-29 22:14:55+00'
   capture_id: 1122478
   wayback_url: https://web.archive.org/web/20210429221455id_/https://magic.wizards.com/en/articles/archive/old-spells-new-concepts-2007-08-08
-source_selection: The catalog's primary source rendered.
+- document_id: z8xtbcjd
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1393
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1393
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:45:57+00'
+  capture_id: 1855799
+  wayback_url: https://web.archive.org/web/20080503184557id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1393
+  sha256: d42b8b1d7bd98309eaf68715c6700afc45dd5332de8c644569502b88696d2e62
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: sadcg7jk
   capture_id: 1122478

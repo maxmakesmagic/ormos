@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-03 18:41:21+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kgayq80a
 sources:
 - document_id: k93vaea2
   url: https://magic.wizards.com/en/articles/archive/arcana/holiday-cube-moxes-2013-12-17
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-03 18:41:21+00'
   capture_id: 170794
   wayback_url: https://web.archive.org/web/20220703184121id_/https://magic.wizards.com/en/articles/archive/arcana/holiday-cube-moxes-2013-12-17
-source_selection: The catalog's primary source rendered.
+- document_id: kgayq80a
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1387
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1387
+  lang: en
+  template: aspx
+  captured_at: '2014-01-11 07:06:59+00'
+  capture_id: 343822
+  wayback_url: https://web.archive.org/web/20140111070659id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1387
+  sha256: ee3551d3e69c6c234b7feec2032a79f16f4e2e2795c9d6fc13ade5b4d0997aa2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: k93vaea2
   capture_id: 170794

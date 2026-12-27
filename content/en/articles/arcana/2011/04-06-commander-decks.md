@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-05 00:00:24+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vcyh4pts
 sources:
 - document_id: hfpx190x
   url: https://magic.wizards.com/en/articles/archive/arcana/commander-decks-2011-04-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-05 00:00:24+00'
   capture_id: 155198
   wayback_url: https://web.archive.org/web/20221005000024id_/https://magic.wizards.com/en/articles/archive/arcana/commander-decks-2011-04-06
-source_selection: The catalog's primary source rendered.
+- document_id: vcyh4pts
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/683
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/683
+  lang: en
+  template: aspx
+  captured_at: '2014-04-28 18:32:53+00'
+  capture_id: 372283
+  wayback_url: https://web.archive.org/web/20140428183253id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/683
+  sha256: c1ad06a7b966c855353db9384904b8d410dbdb69ce41a7d30fbe3799762eebcf
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hfpx190x
   capture_id: 155198

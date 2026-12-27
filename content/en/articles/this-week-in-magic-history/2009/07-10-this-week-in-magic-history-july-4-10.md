@@ -7,7 +7,9 @@ title: 'This Week in Magic History: July 4-10'
 published: '2009-07-10'
 column_slug: this-week-in-magic-history
 column: This Week in Magic History
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/230
     captured_at: '2010-01-22 12:01:59+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/week-magic-history-july-4-10-2009-07-10
+    lang_detected: en
+    capture_id: 1234689
+    url: https://magic.wizards.com/en/articles/archive/week-magic-history-july-4-10-2009-07-10
+    captured_at: '2022-01-16 19:15:59+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - qcv9bwb3
 sources:
 - document_id: nfr29p48
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/230
@@ -40,7 +51,17 @@ sources:
   captured_at: '2010-01-22 12:01:59+00'
   capture_id: 325657
   wayback_url: https://web.archive.org/web/20100122120159id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/230
-source_selection: The catalog's primary source rendered.
+- document_id: qcv9bwb3
+  url: https://magic.wizards.com/en/articles/archive/week-magic-history-july-4-10-2009-07-10
+  page_key: magic.wizards.com/en/articles/archive/week-magic-history-july-4-10-2009-07-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-16 19:15:59+00'
+  capture_id: 1234689
+  wayback_url: https://web.archive.org/web/20220116191559id_/https://magic.wizards.com/en/articles/archive/week-magic-history-july-4-10-2009-07-10
+  sha256: 2692914aa7a54bd5aabe147d52b5b63e58deef513a14a86175458467ad391a2b
+source_selection: Kept the matching 60-card deck and 15-card sideboard with the link
+  to Herzog's profile.
 archive_source:
   document_id: nfr29p48
   capture_id: 325657
@@ -229,7 +250,7 @@ This Top 8 had two Norwegians: Sigurd Eskeland and Nicolai Herzog. Both were vet
 
   
 
-<section class="archive-deck" data-deck>
+<section class="archive-deck" data-deck id="nicolai_herzog">
 <h2>Nicolai Herzog</h2>
 <p class="archive-deck-subtitle">Blue-Green</p>
 <div class="archive-deck-lists">

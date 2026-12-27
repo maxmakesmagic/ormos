@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2016-08-01 14:57:18+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - cs9hfd8f
 sources:
 - document_id: 4ytdfbcz
   url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-geist-honored-monk-2011-11-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2016-08-01 14:57:18+00'
   capture_id: 219516
   wayback_url: https://web.archive.org/web/20160801145718id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-geist-honored-monk-2011-11-04
-source_selection: The catalog's primary source rendered.
+- document_id: cs9hfd8f
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/835
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/835
+  lang: en
+  template: aspx
+  captured_at: '2013-10-17 15:18:25+00'
+  capture_id: 375608
+  wayback_url: https://web.archive.org/web/20131017151825id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/835
+  sha256: 917f31a413037b0ef5c8f31d8b68d193d0ab71e02b564f7b2b5a582f924256c5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4ytdfbcz
   capture_id: 219516

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 15:44:46+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - sgcxyzzy
 sources:
 - document_id: 5fn7zz6k
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/788
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:14:28+00'
   capture_id: 1905073
   wayback_url: https://web.archive.org/web/20080503181428id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/788
-source_selection: The catalog's primary source rendered.
+- document_id: sgcxyzzy
+  url: https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-4-2005-03-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-4-2005-03-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 14:29:12+00'
+  capture_id: 186113
+  wayback_url: https://web.archive.org/web/20211027142912id_/https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-4-2005-03-30
+  sha256: 9bac5bb0277c99f047a045f584db4e08bed01a12de817599d47cce4355d93a45
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5fn7zz6k
   capture_id: 761689

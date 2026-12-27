@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:48:22+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - v2js27s9
 sources:
 - document_id: da6radjc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/498
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:48:22+00'
   capture_id: 1889342
   wayback_url: https://web.archive.org/web/20080503194822id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/498
-source_selection: The catalog's primary source rendered.
+- document_id: v2js27s9
+  url: https://magic.wizards.com/en/articles/archive/bacon-lettuce-2004-02-09
+  page_key: magic.wizards.com/en/articles/archive/bacon-lettuce-2004-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 02:41:16+00'
+  capture_id: 225948
+  wayback_url: https://web.archive.org/web/20220702024116id_/https://magic.wizards.com/en/articles/archive/bacon-lettuce-2004-02-09
+  sha256: 9dbf51e30b820be4aa201eb47726736cb0588416f9cb57374bfca21345db330c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: da6radjc
   capture_id: 1889342

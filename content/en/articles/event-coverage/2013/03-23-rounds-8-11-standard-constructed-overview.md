@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23-0
     captured_at: '2021-11-28 00:21:21+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - fy7aht73
 sources:
 - document_id: 6pmgg33p
   url: https://magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-11-28 00:21:21+00'
   capture_id: 581908
   wayback_url: https://web.archive.org/web/20211128002121id_/https://magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23-0
-source_selection: The catalog's primary source rendered.
+- document_id: fy7aht73
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 05:30:18+00'
+  capture_id: 581902
+  wayback_url: https://web.archive.org/web/20220820053018id_/https://magic.wizards.com/en/articles/archive/event-coverage/rounds-8-11-standard-constructed-overview-2013-03-23
+  sha256: ee75f3b21b5f485112f59e86a4eebc8b79f97de41c057f08ec7c47092bcbbcff
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6pmgg33p
   capture_id: 581908

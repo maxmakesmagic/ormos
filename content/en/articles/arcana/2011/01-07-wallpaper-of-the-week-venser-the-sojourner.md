@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-03 17:25:42+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gwxgmhtb
 sources:
 - document_id: 6bhzb1xj
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-venser-sojourner-2011-01-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-03 17:25:42+00'
   capture_id: 219775
   wayback_url: https://web.archive.org/web/20220703172542id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-venser-sojourner-2011-01-07
-source_selection: The catalog's primary source rendered.
+- document_id: gwxgmhtb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/620
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/620
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:22:48+00'
+  capture_id: 368933
+  wayback_url: https://web.archive.org/web/20130905192248id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/620
+  sha256: 25913992f939e3d8e78e4d1c45227399fa473d083a79373df166af62501e0af5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6bhzb1xj
   capture_id: 219775

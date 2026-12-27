@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:00:05+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - nvvc736q
 sources:
 - document_id: 28jwnbk9
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/572
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:00:05+00'
   capture_id: 1895058
   wayback_url: https://web.archive.org/web/20080503200005id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/572
-source_selection: The catalog's primary source rendered.
+- document_id: nvvc736q
+  url: https://magic.wizards.com/en/articles/archive/arcana/greenulate-2004-05-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/greenulate-2004-05-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 11:25:31+00'
+  capture_id: 168380
+  wayback_url: https://web.archive.org/web/20220704112531id_/https://magic.wizards.com/en/articles/archive/arcana/greenulate-2004-05-25
+  sha256: b9cea97f0cb6ec5ce9836cfdf0236da9864670ab0facc76cb9cef5dec432b5a7
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 28jwnbk9
   capture_id: 1895058
@@ -87,11 +98,11 @@ render_recovery:
 ---
 * * *
 
-The art for *Fifth Dawn's* artifact-destruction spell **Granulate**, by Brian Snoddy, was originally a lot greener. The goblins in the art were losing their weapons to a green mold-like effect (see smaller image below), similar in concept to Oxidize or Creeping Mold.
+The art for *Fifth Dawn's* artifact-destruction spell **[Granulate](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granulate)**, by Brian Snoddy, was originally a lot greener. The goblins in the art were losing their weapons to a green mold-like effect (see smaller image below), similar in concept to [Oxidize](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidize) or [Creeping Mold](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Creeping+Mold).
 
 ![Granulate - in green?](https://i.ormos.uk/55/4c/554cd1816ddd0dde7ae8b70119a5edea49eed8fec340a2c468e417b2f0f2d9b3.jpg)  
-*Brian Snoddy's Granulate gets a color touchup*
+*Brian Snoddy's [Granulate](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granulate) gets a color touchup*
 
-When the art was moved to the card that would become Granulate, the green-colored melting effect became inappropriate; the artifact-destruction effect in the art needed to change to red. So the image was re-colored to become the card you'll see in *Fifth Dawn* booster packs.
+When the art was moved to the card that would become [Granulate](https://web.archive.org/web/20040525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Granulate), the green-colored melting effect became inappropriate; the artifact-destruction effect in the art needed to change to red. So the image was re-colored to become the card you'll see in *Fifth Dawn* booster packs.
 
 <figure class="card-frame"><a><img alt="Granulate" src="https://i.ormos.uk/da/66/da66233d467a9cc91f5bba8f735c6cecfcdaf4f4a3aba20d01960bc6a7ca222b.jpg"></a></figure>

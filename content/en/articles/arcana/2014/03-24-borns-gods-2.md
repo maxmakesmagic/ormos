@@ -87,7 +87,7 @@ It's God Week here at DailyMTG, so let's look at the [Gods of *Born of the Gods*
 
 [Phenax, God of Deception](https://web.archive.org/web/20140324000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phenax%2C+God+of+Deception) | Art by [Ryan Barger](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Ryan+Barger%22%5D) 
 
-[Xenagos key art wallpaper](/en/articles/wallpapers/2014/01-08-wallpaper-of-the-week-born-of-the-gods-key-art-2) | [Xenagos, God of Revels wallpaper.](/en/articles/wallpapers/2014/02-12-wallpaper-of-the-week-xenagos-god-of-revels)
+[Xenagos key art wallpaper](/en/articles/wallpapers/2014/01-08-wallpaper-of-the-week-born-of-the-gods-key-art) | [Xenagos, God of Revels wallpaper.](/en/articles/wallpapers/2014/02-12-wallpaper-of-the-week-xenagos-god-of-revels)
 
 ![](https://i.ormos.uk/42/f1/42f11ddf2d265ee22f657f4b1bb5b525240fccb2b28210c0cd4bbc3575575877.jpg)
 

@@ -153,7 +153,7 @@ The leader of the Tuktuk tribe aside, the Eldrazi are making a massive impact on
 
 [Keening Stone](https://web.archive.org/web/20100407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keening+Stone) | Art by [Jung Park](https://web.archive.org/web/20100407000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5BJung%5D+%5BPark%5D)
 
-The best way to see that is to check out any [*Rise of the Eldrazi* basic land](/en/articles/arcana/2010/03-29-rise-of-the-eldrazi-swamps-2). The art of the four *Rise* [Island](https://web.archive.org/web/20100407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, for example, forms a panorama that shows the mysterious structures the hedrons have formed.
+The best way to see that is to check out any [*Rise of the Eldrazi* basic land](/en/articles/arcana/2010/03-29-rise-of-the-eldrazi-swamps). The art of the four *Rise* [Island](https://web.archive.org/web/20100407000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s, for example, forms a panorama that shows the mysterious structures the hedrons have formed.
 
 ![stf85 island](/flash/10d8f2055e9c0d7451d7558268844dd747be04f1c366fbb1ce75daaa26555136)
 

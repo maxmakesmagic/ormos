@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-06-30 21:31:36+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - tese1e18
 sources:
 - document_id: 9sc7fx87
   url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/253
@@ -58,7 +60,16 @@ sources:
   captured_at: '2010-10-05 15:04:21+00'
   capture_id: 165262
   wayback_url: https://web.archive.org/web/20101005150421id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/253&;dcmp=ilc-mtgrss
-source_selection: The catalog's primary source rendered.
+- document_id: tese1e18
+  url: https://magic.wizards.com/en/articles/archive/arcana/zendikar-swamps-2009-08-12-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/zendikar-swamps-2009-08-12-0
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 05:15:49+00'
+  capture_id: 221588
+  wayback_url: https://web.archive.org/web/20210927051549id_/https://magic.wizards.com/en/articles/archive/arcana/zendikar-swamps-2009-08-12-0
+  sha256: 5b52b86745cf675dd29018bf5dcf838655e6bd29b0db3f324c168261b5a2ff28
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 9sc7fx87
   capture_id: 353470
@@ -76,7 +87,7 @@ render_recovery:
   - Swamp
   occurrences: 2
 ---
-This week, we're showing off some of the keen *Zendikar* lands. Monday was [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) and Tuesday was [Islands](/en/articles/arcana/2009/08-11-zendikar-islands-2), so today is clearly going to be Swamps.
+This week, we're showing off some of the keen *Zendikar* lands. Monday was [Plains](/en/articles/arcana/2009/08-10-zendikar-plains) and Tuesday was [Islands](/en/articles/arcana/2009/08-11-zendikar-islands), so today is clearly going to be Swamps.
 
 First, let's look at the ones that come in Intro Packs.
 
@@ -94,9 +105,9 @@ And that's just two of the four Swamps! Tune in tomorrow, when we'll have a pair
 
 ![](https://i.ormos.uk/b8/49/b849b42c17b7abc5ba2ae4a2fd117844c8fa6a5f1927841db72183daac923e52.jpg) 
 
-Zendikar *Swamp art by Jung Park*  
+Zendikar *[Swamp](https://web.archive.org/web/20090812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) art by Jung Park*\
   
 
 ![](https://i.ormos.uk/d5/25/d525d18fd55d7713d84d90de1e476b39568dad3c67137fd33079599065031d2d.jpg) 
 
-Zendikar *Swamp art by Vincent Proce*
+Zendikar *[Swamp](https://web.archive.org/web/20090812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp) art by Vincent Proce*

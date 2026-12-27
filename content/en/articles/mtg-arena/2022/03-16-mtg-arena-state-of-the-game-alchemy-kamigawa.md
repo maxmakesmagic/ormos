@@ -42,6 +42,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
     captured_at: '2024-05-18 01:45:41+00'
     rule: url.article_section
+  duplicate_sources:
+  - sbqnag18
 sources:
 - document_id: mwxtkvs9
   url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
@@ -51,16 +53,34 @@ sources:
   captured_at: '2024-05-18 01:45:41+00'
   capture_id: 239460
   wayback_url: https://web.archive.org/web/20240518014541id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: mwxtkvs9
-  capture_id: 239460
-  url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
-  wayback_url: https://web.archive.org/web/20240518014541id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
-  captured_at: '2024-05-18 01:45:41+00'
-  template: contentful
   sha256: 55cba40f4421955d7a4162464be59e03690222e63d5bf80f5169819e595cf432
+- document_id: sbqnag18
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  page_key: magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 16:58:00+00'
+  capture_id: 769387
+  wayback_url: https://web.archive.org/web/20220520165800id_/https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+- document_id: sbqnag18
+  url: https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  page_key: magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  lang: en
+  template: drupal
+  captured_at: '2022-03-16 21:32:46+00'
+  capture_id: 769382
+  wayback_url: https://web.archive.org/web/20220316213246id_/https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: sbqnag18
+  capture_id: 769387
+  url: https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  wayback_url: https://web.archive.org/web/20220520165800id_/https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-alchemy-kamigawa-2022-03-16
+  captured_at: '2022-05-20 16:58:00+00'
+  template: drupal
+  sha256: f38fa73a443a0ca581eec35c038b1c3ed683052596e332c540fac4d7c418056a
 render_recovery: []
+display_byline: Megan O'Malley and Jay Parker
 ---
 The future looks even brighter with new cards, a new digital mechanic, and some quality-of-life improvements coming to you very soon in *MTG Arena*! Let's shine some light on these changes, shall we?
 
@@ -72,7 +92,7 @@ Futurist Spellthief | Art by: [Michele Giorgi](https://web.archive.org/web/20220
 
 # *MTG Arena* Economy Discussion on Weekly MTG
 
-. . .But before we get to that, in case you missed it, tomorrow, Thursday, March 17 at 2:30 p.m. PT, we'll be [live on Weekly MTG](https://www.twitch.tv/magic) ([audio and transcript](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6)) to talk about the *MTG Arena* economy. We know this has been a hot topic amongst our players, especially since the release of Alchemy, and we wanted to acknowledge some of the feedback we've received, give some insight on our design philosophies and intentions, as well as open it up for a live Q&A.
+. . . But before we get to that, in case you missed it, tomorrow, Thursday, March 17 at 2:30 p.m. PT, we'll be [live on Weekly MTG](https://www.twitch.tv/magic) ([audio and transcript](/podcasts/e255fbb612d1d9fe32e23600f5d0031fe0dc6bc813d8e5eb70a73f496a3218e6)) to talk about the *MTG Arena* economy. We know this has been a hot topic amongst our players, especially since the release of Alchemy, and we wanted to acknowledge some of the feedback we've received, give some insight on our design philosophies and intentions, as well as open it up for a live Q&A.
 
 There will be an accompanying article that will cover some of these topics in good old-fashioned written form, however, we encourage you to watch the stream for more information and insight.
 
@@ -116,7 +136,7 @@ Alongside *Alchemy: Kamigawa*, we're making a few adjustments to our play blade 
 
 ![Events play blade in MTG Arena client](https://media.wizards.com/2022/images/daily/ttgwppf745t.png)
 
-Secondly, our Last Played tab has been expanded and will also show some of your recently played events and queues alongside the. . .well, whatever it was that you last played.
+Secondly, our Last Played tab has been expanded and will also show some of your recently played events and queues alongside the . . . well, whatever it was that you last played.
 
 ![Last Played play blade in MTG Arena client](https://media.wizards.com/2022/images/daily/hy2c25zgmrf.png)
 

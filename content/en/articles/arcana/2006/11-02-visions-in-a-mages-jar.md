@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-11 08:53:43+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - x3vg7tft
 sources:
 - document_id: h1d62sr8
   url: https://magic.wizards.com/en/articles/archive/arcana/visions-mage%E2%80%99s-jar-2006-11-02
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-11 08:53:43+00'
   capture_id: 218092
   wayback_url: https://web.archive.org/web/20220911085343id_/https://magic.wizards.com/en/articles/archive/arcana/visions-mage%E2%80%99s-jar-2006-11-02
-source_selection: The catalog's primary source rendered.
+- document_id: x3vg7tft
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1198
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1198
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:33:10+00'
+  capture_id: 1851311
+  wayback_url: https://web.archive.org/web/20080503183310id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1198
+  sha256: 2cb873a19719aa764e8dd01267a799fd4699da1691ba85107c3d3b114978d19e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h1d62sr8
   capture_id: 218092

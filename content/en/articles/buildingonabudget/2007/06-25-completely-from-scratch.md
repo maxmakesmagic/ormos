@@ -131,7 +131,7 @@ As I went through the list of available cards, I wrote down every card that I pa
 
 Likewise, I discounted several dredge cards outright when making my list—cards like [Golgari Brownscale](https://web.archive.org/web/20070625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Brownscale). I know from experience—in Draft, in Constructed, and in playing against it—that it is not a very strong dredge enabler compared to other options available.
 
-I also read up on **Magic** a ton each day. There are several great content-based web sites that publish strategy articles, along with any number of **Magic** forums where decks and deck construction are discussed. Just at a glance, did you know that there are hundreds of decks available for your perusal right now at the [**Magic** Regionals results page](/en/articles/event-coverage/undated/2007-regionals-2)? These decks contain a lot of great ideas that can be expanded on, tweaked, or changed entirely based on one card or one particular combo.
+I also read up on **Magic** a ton each day. There are several great content-based web sites that publish strategy articles, along with any number of **Magic** forums where decks and deck construction are discussed. Just at a glance, did you know that there are hundreds of decks available for your perusal right now at the [**Magic** Regionals results page](/en/articles/event-coverage/undated/2007-regionals)? These decks contain a lot of great ideas that can be expanded on, tweaked, or changed entirely based on one card or one particular combo.
 
 ### Step Four: Make Cuts (A Different Deck)
 

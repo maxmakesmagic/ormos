@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:49:03+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wxxeqr84
 sources:
 - document_id: 2jep00rf
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1447
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:49:03+00'
   capture_id: 1856811
   wayback_url: https://web.archive.org/web/20080503184903id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1447
-source_selection: The catalog's primary source rendered.
+- document_id: wxxeqr84
+  url: https://magic.wizards.com/en/articles/archive/states-and-champs-2007-promos-2007-10-24
+  page_key: magic.wizards.com/en/articles/archive/states-and-champs-2007-promos-2007-10-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 13:47:56+00'
+  capture_id: 1196198
+  wayback_url: https://web.archive.org/web/20211024134756id_/https://magic.wizards.com/en/articles/archive/states-and-champs-2007-promos-2007-10-24
+  sha256: e8fa1d69a741172a8f7b8ad9f185eb0a5d792c75e713eaf25fad107dd0a59f39
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2jep00rf
   capture_id: 1856811

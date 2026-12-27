@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-ajani-mentor-heroes-2014-04-09-0
     captured_at: '2022-01-24 12:11:36+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - zm8jwga9
 sources:
 - document_id: y0qe96zk
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-ajani-mentor-heroes-2014-04-09-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-24 12:11:36+00'
   capture_id: 1229117
   wayback_url: https://web.archive.org/web/20220124121136id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-ajani-mentor-heroes-2014-04-09-0
-source_selection: The catalog's primary source rendered.
+- document_id: zm8jwga9
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ajani-mentor-heroes-2014-04-09
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ajani-mentor-heroes-2014-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 13:00:39+00'
+  capture_id: 1230752
+  wayback_url: https://web.archive.org/web/20220813130039id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ajani-mentor-heroes-2014-04-09
+  sha256: df853bf3d25e361dce691466b3e7014a7ea0ad0e58d2c4fdc188d60fb0847187
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: y0qe96zk
   capture_id: 1229117

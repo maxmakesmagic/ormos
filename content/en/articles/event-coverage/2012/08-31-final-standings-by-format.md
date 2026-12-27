@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31-0
     captured_at: '2022-05-17 05:40:41+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - sp1qwjpf
 sources:
 - document_id: jxen9t6s
   url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-17 05:40:41+00'
   capture_id: 355615
   wayback_url: https://web.archive.org/web/20220517054041id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31-0
-source_selection: The catalog's primary source rendered.
+- document_id: sp1qwjpf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 19:31:44+00'
+  capture_id: 355614
+  wayback_url: https://web.archive.org/web/20220519193144id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-format-2012-08-31
+  sha256: 2809823b90337d400fc6e826d5e84bf03febe29fdd80ad7c77d9ba6b7774969f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jxen9t6s
   capture_id: 355615

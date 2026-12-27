@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:28:25+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - sh1ybw3s
 sources:
 - document_id: 15h38gj3
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1136
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:28:25+00'
   capture_id: 1850294
   wayback_url: https://web.archive.org/web/20080503182825id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1136
-source_selection: The catalog's primary source rendered.
+- document_id: sh1ybw3s
+  url: https://magic.wizards.com/en/articles/archive/arcana/coldsnap-zoom-ins-2006-08-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/coldsnap-zoom-ins-2006-08-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 07:36:34+00'
+  capture_id: 154926
+  wayback_url: https://web.archive.org/web/20220705073634id_/https://magic.wizards.com/en/articles/archive/arcana/coldsnap-zoom-ins-2006-08-07
+  sha256: 446d04654fa86391cdbfc97861dccd3300d75b759d218a20dc2e130b92bb805b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 15h38gj3
   capture_id: 1850294
@@ -98,18 +109,18 @@ render_recovery:
 R&D's creative team plus a **Magic** artist is a powerful and sometimes *subtle* combination. Once design and development construct a card's mechanic, the creative team weaves it conceptually into the setting, and the artist realizes that vision in paint and pixels. In the course of all this collaboration, the **Magic** card gets flooded in rich detail, which all gets tucked into a few square inches of cardboard. We'd like to take a moment to zoom in on a few of the more subtle *Coldsnap* art pieces so you can appreciate some of that detail.
 
 ![](https://i.ormos.uk/6b/96/6b96501e7d2f81811d741487f9cdbb04025dd54242fe7186006116af30feda53.jpg)  
-*Krovikan Scoundrel art by Ralph Horsley*
+*[Krovikan Scoundrel](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Scoundrel) art by Ralph Horsley*
 
 Krovikan Scoundrel depicts a petty criminal from the plague-stricken city of Krov, fingering some coins he has recently plundered. In the upper left you can see the victim of his crime—and the victim's sliced-open coin purse.
 
 ![](https://i.ormos.uk/58/71/58717c23b916ee46f8146d0d3a2b7426f6c03d64c875871920d238c5b5a0b90b.jpg)  
-*Mystic Melting art by Chippy*
+*[Mystic Melting](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Melting) art by Chippy*
 
-Green has an answer to the Ice-Phyrexian war machines animated by Heidar—a quick thaw and those machines grind to a halt. In the art of Mystic Melting, you can see two travelers who have journeyed to see the ruined Phyrexian carcass.
+Green has an answer to the Ice-Phyrexian war machines animated by Heidar—a quick thaw and those machines grind to a halt. In the art of [Mystic Melting](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Melting), you can see two travelers who have journeyed to see the ruined Phyrexian carcass.
 
 ![](https://i.ormos.uk/1a/a4/1aa4f02cf3e41c428ccff3893749e6d52fb184bc155f0a204652c9834e0538f2.jpg)  
-*Disciple of Tevesh Szat art by Pete Venters*
+*[Disciple of Tevesh Szat](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disciple+of+Tevesh+Szat) art by Pete Venters*
 
 This creepy disciple to the dark lord Tevesh Szat performs a bloodletting ritual in his lair. Note how, in the disciple's scrying pool, you can see a barbarian suffering the effects of the ritual.
 
-See also [here](/en/articles/arcana/2006/07-27-the-mystery-of-skred-2) for a zoom-in on Skred!
+See also [here](/en/articles/arcana/2006/07-27-the-mystery-of-skred-2) for a zoom-in on [Skred](https://web.archive.org/web/20060807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skred)!

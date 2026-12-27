@@ -7,7 +7,9 @@ title: 'Decks of the Week: 4/30/2009'
 published: '2009-04-30'
 column_slug: decks-of-the-week
 column: Decks of the Week
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/179
     captured_at: '2010-01-14 23:44:53+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-4302009-2009-04-30
+    lang_detected: en
+    capture_id: 298654
+    url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-4302009-2009-04-30
+    captured_at: '2022-01-19 19:39:55+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - gp0t2wcb
 sources:
 - document_id: 0azz2h8p
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/179
@@ -40,7 +51,16 @@ sources:
   captured_at: '2010-01-14 23:44:53+00'
   capture_id: 325380
   wayback_url: https://web.archive.org/web/20100114234453id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/179
-source_selection: The catalog's primary source rendered.
+- document_id: gp0t2wcb
+  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-4302009-2009-04-30
+  page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-4302009-2009-04-30
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 19:39:55+00'
+  capture_id: 298654
+  wayback_url: https://web.archive.org/web/20220119193955id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-4302009-2009-04-30
+  sha256: c2cbaa92172004ec51951dc804bd84999179461d4a89b5f3c1aad0ee72901b0b
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 0azz2h8p
   capture_id: 325380
@@ -61,7 +81,7 @@ render_recovery:
 ---
 How did it go? How was your *Alara Reborn* Prerelease weekend? If you were like any of thousands of **Magic** fans, *Alara Reborn* is sure to have shaken up the game for you! So what will the new big decks be?
 
-Checking in with opinions this week are all of the Premier Events from **Magic Online**. See what the final versions of the top decks in Standard, Block, Extended, and Classic look like before *Alara Reborn* enters the format and shakes everything up! Will Faeries and Five Color continue to be omnipresent in Standard? Will Anathemancer change Extended forever? And will Classic find some new hits powerful enough to make a dent in the online world's largest card pool?
+Checking in with opinions this week are all of the Premier Events from **Magic Online**. See what the final versions of the top decks in Standard, Block, Extended, and Classic look like before *Alara Reborn* enters the format and shakes everything up! Will Faeries and Five Color continue to be omnipresent in Standard? Will [Anathemancer](https://web.archive.org/web/20090430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anathemancer) change Extended forever? And will Classic find some new hits powerful enough to make a dent in the online world's largest card pool?
 
 Find out first hand starting today [at a local Launch Party](/en/events/2008/release-facts/worldwide-launch-parties).
 

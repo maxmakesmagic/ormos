@@ -34,6 +34,8 @@ metadata_evidence:
     captured_at: '2008-06-22 19:47:46+00'
     rule: classic.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - 0dffgw97
 sources:
 - document_id: 01p2by1a
   url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=23,0
@@ -43,7 +45,16 @@ sources:
   captured_at: '2008-06-22 19:47:46+00'
   capture_id: 1394302
   wayback_url: https://web.archive.org/web/20080622194746id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=23,0
-source_selection: The catalog's primary source rendered.
+- document_id: 0dffgw97
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=27,0
+  page_key: wizards.com/default.asp?page=27,0&x=mtgcom/daily/db41a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 20:05:09+00'
+  capture_id: 1394349
+  wayback_url: https://web.archive.org/web/20080622200509id_/http://www.wizards.com/default.asp?x=mtgcom/daily/db41a&page=27,0
+  sha256: 8ef713fc1c4ea2c3fa54a84b6719fd9e9264839df716f1fac896a5850b3575d7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 01p2by1a
   capture_id: 1394302

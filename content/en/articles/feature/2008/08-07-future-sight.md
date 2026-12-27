@@ -111,7 +111,7 @@ To learn more, go to the [*Future Sight* book product page.](https://web.archive
 
 #### Cardlists
 
-*   [*Future Sight* Sortable Spoiler](/en/articles/feature/2007/04-23-future-sight-sortable-spoiler-2)
+*   [*Future Sight* Sortable Spoiler](/en/articles/feature/2007/04-23-future-sight-sortable-spoiler)
 
 #### Downloadable Rules Primers
 

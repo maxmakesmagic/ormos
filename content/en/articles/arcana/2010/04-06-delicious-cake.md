@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-18 02:19:47+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9e3a71hm
 sources:
 - document_id: 58bsnrws
   url: https://magic.wizards.com/en/articles/archive/arcana/delicious-cake-2010-04-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-18 02:19:47+00'
   capture_id: 158064
   wayback_url: https://web.archive.org/web/20220118021947id_/https://magic.wizards.com/en/articles/archive/arcana/delicious-cake-2010-04-06
-source_selection: The catalog's primary source rendered.
+- document_id: 9e3a71hm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/422
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/422
+  lang: en
+  template: aspx
+  captured_at: '2010-06-11 04:03:37+00'
+  capture_id: 359403
+  wayback_url: https://web.archive.org/web/20100611040337id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/422
+  sha256: a368ea4b7e72a52323f30b800b4fff7ca7802a280f4c55bb696a38d30b72f973
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 58bsnrws
   capture_id: 158064

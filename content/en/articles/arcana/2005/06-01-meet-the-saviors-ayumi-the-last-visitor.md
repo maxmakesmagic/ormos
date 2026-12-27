@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-27 00:38:54+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - r2dszrk7
 sources:
 - document_id: fvnqcxwg
   url: https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-ayumi-last-visitor-2005-06-01
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-07-27 00:38:54+00'
   capture_id: 180286
   wayback_url: https://web.archive.org/web/20220727003854id_/https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-ayumi-last-visitor-2005-06-01
-source_selection: The catalog's primary source rendered.
+- document_id: r2dszrk7
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/832
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/832
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 18:09:46+00'
+  capture_id: 762303
+  wayback_url: https://web.archive.org/web/20130630180946id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/832
+  sha256: d6a1a77c95f4183b4509cd0f511cc825be3c69610cf4c5231de01cac9fffca1a
+- document_id: r2dszrk7
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/832
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/832
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:29:23+00'
+  capture_id: 1906168
+  wayback_url: https://web.archive.org/web/20080503202923id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/832
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fvnqcxwg
   capture_id: 180286

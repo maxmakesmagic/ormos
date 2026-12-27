@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-17 19:21:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - za9eg159
 sources:
 - document_id: 1rpp8ct3
   url: http://magic.wizards.com/en/articles/archive/arcana/mask-suns-2004-05-10
@@ -50,15 +52,24 @@ sources:
   captured_at: '2017-08-17 19:21:09+00'
   capture_id: 180064
   wayback_url: https://web.archive.org/web/20170817192109id_/http://magic.wizards.com/en/articles/archive/arcana/mask-suns-2004-05-10
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1rpp8ct3
-  capture_id: 180064
-  url: http://magic.wizards.com/en/articles/archive/arcana/mask-suns-2004-05-10
-  wayback_url: https://web.archive.org/web/20170817192109id_/http://magic.wizards.com/en/articles/archive/arcana/mask-suns-2004-05-10
-  captured_at: '2017-08-17 19:21:09+00'
-  template: drupal
   sha256: 4b9ae8218a6265664c388cc72cd913df453577166ad991065fbd449fd54d6df7
+- document_id: za9eg159
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/561
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/561
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:53:13+00'
+  capture_id: 1894295
+  wayback_url: https://web.archive.org/web/20080503195313id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/561
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: za9eg159
+  capture_id: 1894295
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/561
+  wayback_url: https://web.archive.org/web/20080503195313id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/561
+  captured_at: '2008-05-03 19:53:13+00'
+  template: classic_asp
+  sha256: c44cc748723d145d1cc0c6585b61f88d60a65d3d9458208024e66a146b33e1fe
 render_recovery: []
 ---
 Last week in [Rei Nakazawa’s storyline article](/en/articles/feature/2004/05-03-the-breaking-fifth-dawn) we previewed the Legendary cat soldier Raksha Golden Cub. 
@@ -66,5 +77,7 @@ Last week in [Rei Nakazawa’s storyline article](/en/articles/feature/2004/05-0
 ![](https://i.ormos.uk/1b/47/1b471d3b4aaf9b5f670c5c17c92aed1ca85542826809cac893e4a1d71cc58254.jpg)
 
 If you look closely, you can see that Raksha wears a mask that covers only the top half of his face. 
+
+![](https://i.ormos.uk/08/a3/08a39887880b2a09884c87afce315c98861f59059449c1ecbe681f45295a7b51.jpg)
 
 This is actually the Mask of Suns, a Leonin battle artifact fashioned by Dakan and said to contain his strength and cunning. Though the mask didn’t end up getting its own card in *Fifth Dawn* it does find a home in this dramatic piece by Pete Venters.

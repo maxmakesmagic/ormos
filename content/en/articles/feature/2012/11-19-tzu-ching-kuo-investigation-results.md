@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-27 09:22:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - cn6d063e
 sources:
 - document_id: c845q07w
   url: https://magic.wizards.com/en/articles/archive/feature/tzu-ching-kuo-investigation-results-2012-11-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-27 09:22:58+00'
   capture_id: 687666
   wayback_url: https://web.archive.org/web/20220127092258id_/https://magic.wizards.com/en/articles/archive/feature/tzu-ching-kuo-investigation-results-2012-11-19
-source_selection: The catalog's primary source rendered.
+- document_id: cn6d063e
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/11192012-kuo-investigation
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/11192012-kuo-investigation
+  lang: en
+  template: aspx
+  captured_at: '2014-05-04 12:06:55+00'
+  capture_id: 666738
+  wayback_url: https://web.archive.org/web/20140504120655id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/11192012-kuo-investigation
+  sha256: 4fe7e14ad0b7a4b9ab8bf29f74d10a363611a978181b74ca78ddbc54dfa8c9d8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: c845q07w
   capture_id: 687666

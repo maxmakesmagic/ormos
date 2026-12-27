@@ -78,7 +78,7 @@ render_recovery: []
 ---
 # State of the Game – *Alchemy: Kamigawa*
 
-*Alchemy: Kamigawa* arrives in *MTG Arena* this Thursday, March 17, and Jay Parker gives us a look at the 30-card set, improvements coming to *MTG Arena*, and lots more in the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa-2).
+*Alchemy: Kamigawa* arrives in *MTG Arena* this Thursday, March 17, and Jay Parker gives us a look at the 30-card set, improvements coming to *MTG Arena*, and lots more in the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa).
 
 # *Alchemy: Kamigawa* Arrives March 17!
 
@@ -89,7 +89,7 @@ The *MTG Arena* Store will have *Alchemy: Kamigawa* packs and bundles available 
 
 Also, look for new bundles available in the Store, including the Tamiyo Compleat Bundle, Koi Pet Bundle, Spirited Companion Bundle, and several depth-art bundles!
 
-Read the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa-2) for details on the release and what's coming in *MTG Arena*.
+Read the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa) for details on the release and what's coming in *MTG Arena*.
 
 # *MTG Arena* Economy Discussion on Weekly MTG
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-18 08:16:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - shbvbnmc
 sources:
 - document_id: 733h4h6y
   url: https://magic.wizards.com/en/articles/archive/arcana/mutilations-2012-07-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-18 08:16:00+00'
   capture_id: 185719
   wayback_url: https://web.archive.org/web/20220818081600id_/https://magic.wizards.com/en/articles/archive/arcana/mutilations-2012-07-26
-source_selection: The catalog's primary source rendered.
+- document_id: shbvbnmc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1024
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1024
+  lang: en
+  template: aspx
+  captured_at: '2013-01-23 14:51:30+00'
+  capture_id: 332548
+  wayback_url: https://web.archive.org/web/20130123145130id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1024
+  sha256: 038ab9178cb68f2b0a65c59da5e554a3b6b705800b5dffa72e8d24343578b9a7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 733h4h6y
   capture_id: 185719

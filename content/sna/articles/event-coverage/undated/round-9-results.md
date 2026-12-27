@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-1
     captured_at: '2022-01-21 03:16:22+00'
     rule: meta.og_title
+  duplicate_sources:
+  - wh5r7rdv
 sources:
 - document_id: ntjjd2nm
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:16:22+00'
   capture_id: 577421
   wayback_url: https://web.archive.org/web/20220121031622id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: wh5r7rdv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-7
+  lang: sna
+  template: drupal
+  captured_at: '2022-05-20 06:34:40+00'
+  capture_id: 577441
+  wayback_url: https://web.archive.org/web/20220520063440id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-results-2000-01-01-7
+  sha256: 71a8ba85ba734f093db5778f7f8ee41e888dc28822bf3eca5af73335b5093d00
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ntjjd2nm
   capture_id: 577421

@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_berlin08ptq_welcome
     captured_at: '2009-06-03 16:40:15+00'
     rule: aspx.article_heading
+  duplicate_sources:
+  - 91ftxfwk
 sources:
 - document_id: w7sfxmc6
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_berlin08ptq_welcome
@@ -26,7 +28,16 @@ sources:
   captured_at: '2009-06-03 16:40:15+00'
   capture_id: 829266
   wayback_url: https://web.archive.org/web/20090603164015id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_berlin08ptq_welcome
-source_selection: The catalog's primary source rendered.
+- document_id: 91ftxfwk
+  url: https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93berlin-qualifying-season-top-8-decklists
+  page_key: magic.wizards.com/en/events/coverage/pro-tour%E2%80%93berlin-qualifying-season-top-8-decklists
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 17:53:52+00'
+  capture_id: 1442338
+  wayback_url: https://web.archive.org/web/20220127175352id_/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93berlin-qualifying-season-top-8-decklists
+  sha256: 23b0e015acbdd8397547b0cb5b0f0b47f141a6f849944cb9c537afb83dfbb622
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: w7sfxmc6
   capture_id: 829266
@@ -43,7 +54,7 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-![](https://www.wizards.com/protour/images/qt_lg.jpg)
+![](https://i.ormos.uk/22/68/22680fda65fd71b08a1354b155386a7c4b69431fb3baf7b75e09169611a9c8cc.jpg)
 
 Get your *Lorwyn/Shadowmoor* Block Constructed deck ready, because tickets to Berlin are up for grabs in this summer's Pro Tour Qualifier season! 
 

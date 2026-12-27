@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-01 18:55:14+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 91m1qz57
 sources:
 - document_id: 26eebw1v
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/150a
@@ -50,7 +52,16 @@ sources:
   captured_at: '2013-07-01 18:55:14+00'
   capture_id: 580429
   wayback_url: https://web.archive.org/web/20130701185514id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/150a
-source_selection: The catalog's primary source rendered.
+- document_id: 91m1qz57
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2012-core-set-minisite-update-2011-07-06
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2012-core-set-minisite-update-2011-07-06
+  lang: en
+  template: drupal
+  captured_at: '2022-10-03 08:00:38+00'
+  capture_id: 641394
+  wayback_url: https://web.archive.org/web/20221003080038id_/https://magic.wizards.com/en/articles/archive/feature/magic-2012-core-set-minisite-update-2011-07-06
+  sha256: 0663fcb86c2f4bb1faa31bf7f404821db699d378634eb57115fb9a53de3c2f16
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 26eebw1v
   capture_id: 580429

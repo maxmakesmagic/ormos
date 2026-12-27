@@ -46,6 +46,8 @@ metadata_evidence:
     captured_at: '2024-05-18 02:43:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xh362q4v
 sources:
 - document_id: rrdx43ct
   url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
@@ -55,15 +57,24 @@ sources:
   captured_at: '2024-05-18 02:43:58+00'
   capture_id: 189220
   wayback_url: https://web.archive.org/web/20240518024358id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: rrdx43ct
-  capture_id: 189220
-  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
-  wayback_url: https://web.archive.org/web/20240518024358id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
-  captured_at: '2024-05-18 02:43:58+00'
-  template: contentful
   sha256: f1539048d1467a1e8dfc671fafa93cc9c2486be337a613ea5105a04252608924
+- document_id: xh362q4v
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-29 05:01:47+00'
+  capture_id: 656042
+  wayback_url: https://web.archive.org/web/20220129050147id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: xh362q4v
+  capture_id: 656042
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
+  wayback_url: https://web.archive.org/web/20220129050147id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-2-2017-11-08
+  captured_at: '2022-01-29 05:01:47+00'
+  template: drupal
+  sha256: 273632bbed283f0348e5374d390c391c0ac33b3ec1572328814ea31c158427a7
 render_recovery: []
 ---
 # Conquest of Torrezon

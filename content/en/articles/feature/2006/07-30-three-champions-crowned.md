@@ -7,10 +7,10 @@ title: Three Champions Crowned
 published: '2006-07-30'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
-unresolved_authors:
-- Feature Article
 metadata_evidence:
   title:
     page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/349
@@ -27,12 +27,12 @@ metadata_evidence:
     captured_at: '2009-06-03 16:59:01+00'
     rule: aspx.byline_date
   authors:
-    page_key: wizards.com/default.asp?x=mtgcom/feature/349
+    page_key: magic.wizards.com/en/articles/archive/feature/three-champions-crowned-2006-07-30
     lang_detected: en
-    capture_id: 2017179
-    url: http://www.wizards.com/default.asp?x=mtgcom/feature/349
-    captured_at: '2008-04-28 07:50:51+00'
-    rule: classic.byline
+    capture_id: 686699
+    url: http://magic.wizards.com/en/articles/archive/feature/three-champions-crowned-2006-07-30
+    captured_at: '2016-08-26 08:16:46+00'
+    rule: drupal.div_author
   column:
     page_key: wizards.com/default.asp?x=mtgcom/feature/349
     lang_detected: en
@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-04-28 07:50:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - m6y5z5fb
 sources:
 - document_id: 37zc2mg3
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/349&print=true
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-04-28 07:50:51+00'
   capture_id: 2017179
   wayback_url: https://web.archive.org/web/20080428075051id_/http://www.wizards.com/default.asp?x=mtgcom/feature/349
-source_selection: The catalog's primary source rendered.
+- document_id: m6y5z5fb
+  url: http://magic.wizards.com/en/articles/archive/feature/three-champions-crowned-2006-07-30
+  page_key: magic.wizards.com/en/articles/archive/feature/three-champions-crowned-2006-07-30
+  lang: en
+  template: drupal
+  captured_at: '2016-08-26 08:16:46+00'
+  capture_id: 686699
+  wayback_url: https://web.archive.org/web/20160826081646id_/http://magic.wizards.com/en/articles/archive/feature/three-champions-crowned-2006-07-30
+  sha256: 401fc0a400766dedaac3cc70f4bf35a4776a29b411b77984644dd33b7b08ddf9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 37zc2mg3
   capture_id: 257622

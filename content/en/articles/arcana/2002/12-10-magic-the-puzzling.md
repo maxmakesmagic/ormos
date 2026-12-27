@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-12-10
     captured_at: '2021-10-23 21:40:15+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - ka3mjz9r
 sources:
 - document_id: 6h5nd1s0
   url: https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-12-10
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-23 21:40:15+00'
   capture_id: 832724
   wayback_url: https://web.archive.org/web/20211023214015id_/https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-12-10
-source_selection: The catalog's primary source rendered.
+- document_id: ka3mjz9r
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/245
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/245
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:03:24+00'
+  capture_id: 1868668
+  wayback_url: https://web.archive.org/web/20080503190324id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/245
+  sha256: 1b6d4ea0ecbba0caab947dd5786028c9f06c2257de7405ac48b08a27154fe5e6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6h5nd1s0
   capture_id: 832724

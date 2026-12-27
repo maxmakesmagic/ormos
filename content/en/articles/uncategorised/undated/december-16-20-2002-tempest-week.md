@@ -112,10 +112,10 @@ The theme week for December 16-20, 2002 was "*Tempest* Week".
 ### Thursday
 
 *   **House of Cards: [Root for the Funky Fish](/en/articles/houseofcards/2002/12-19-root-for-the-funky-fish), by Jay Moldenhauer-Salazar**. Wacky decks featuring Rootwater Matriarch and Rootwater Shaman
-*   **Arcana: [Dirty Medallions](/en/articles/arcana/2002/12-19-dirty-medallions-2)**. Close-up scans of a rare *Tempest* misprint.
+*   **Arcana: [Dirty Medallions](/en/articles/arcana/2002/12-19-dirty-medallions)**. Close-up scans of a rare *Tempest* misprint.
 
 ### Friday
 
 *   **Latest Developments: [Out of the Shadows](/en/articles/latestdevelopments/2002/12-20-out-of-the-shadows), by Randy Buehler**. Why Randy believes that shadow was the worst **Magic** mechanic ever.
 *   **Feature: [*Tempest* Storyboard](/en/articles/feature/2002/12-20-tempest-storyboard-2)**. Reprinted from Duelist #20, the entire *Tempest* story as portrayed in its artwork.
-*   **Arcana: [Squee's Resolve](/en/articles/arcana/2002/12-20-squees-resolve-2)**. The hidden Squee on Hero's Resolve.
+*   **Arcana: [Squee's Resolve](/en/articles/arcana/2002/12-20-squees-resolve)**. The hidden Squee on Hero's Resolve.

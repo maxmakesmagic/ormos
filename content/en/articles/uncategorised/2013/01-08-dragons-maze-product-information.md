@@ -93,7 +93,7 @@ Illustration by [Eric Deschamps](https://web.archive.org/web/20130108000000/http
 **Number of Cards:** 156  
 **Twitter Hashtag:**[#MTGDGM](https://twitter.com/#!/search/realtime/%23mtgdgm)
 
-**[*Dragon's Maze* Mechanics](/en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze-2)**
+**[*Dragon's Maze* Mechanics](/en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze)**
 
 **[Complete *Dragon's Maze* Credits](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/TCG/productarticle.aspx?x=mtg/tcg/dragonsmaze/credits)** 
 

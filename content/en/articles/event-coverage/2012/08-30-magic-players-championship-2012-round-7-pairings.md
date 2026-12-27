@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30
     captured_at: '2022-01-20 00:06:49+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - p3fwafm5
 sources:
 - document_id: b3ks7xb6
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-01-20 00:06:49+00'
   capture_id: 451375
   wayback_url: https://web.archive.org/web/20220120000649id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30
-source_selection: The catalog's primary source rendered.
+- document_id: p3fwafm5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 01:06:59+00'
+  capture_id: 451376
+  wayback_url: https://web.archive.org/web/20220524010659id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-7-pairings-2012-08-30-0
+  sha256: a29f490866482828abb10c8a00198b19f8ed20e4a561d6e191654e7de621f50f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: b3ks7xb6
   capture_id: 451375

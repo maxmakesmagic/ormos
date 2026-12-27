@@ -1361,7 +1361,7 @@ Important things to keep in mind when viewing these Grand Prix results are that 
 
 Lastly, I want to warn the Boros players for Sulfur Elemental. The creature base of Boros is full of one-toughness creatures; traditional builds run Savannah Lions, Soltari Priest, and Icatian Javelineers. These creatures were already questionable because Dralnu du Louvre often runs 4 Desert, but now that Sulfur Elemental is showing up in most red decks, the white one-toughness creatures are not safe anymore. A possible solution may be to run an all-Sliver creature base instead. Some online players have done that with good results. Cautery Sliver, Sinew Sliver, and Bonesplitter Sliver can replace the white creatures. This way, you can still play fast red and white beats along with Lightning Helix, but you are not vulnerable to Sulfur Elemental and Desert. On a side note, if you have Sacred Mesa in your white control deck, be wary. Your army of Pegasus tokens might just die at split second speed.
 
-With that, the Standard metagame is underway. Between a week of Magic Online tournaments and GP Kyoto, we have a lot of deck archetypes to try out. And don't forget your own creativity. In other news, did you see that we have IPA Qualifiers again? Read the announcement [here](/en/articles/feature/2007/03-16-magic-online-announces-new-ipa-qualifier-series-2). Good luck!
+With that, the Standard metagame is underway. Between a week of Magic Online tournaments and GP Kyoto, we have a lot of deck archetypes to try out. And don't forget your own creativity. In other news, did you see that we have IPA Qualifiers again? Read the announcement [here](/en/articles/feature/2007/03-16-magic-online-announces-new-ipa-qualifier-series). Good luck!
 
 ### Magic Online III
 

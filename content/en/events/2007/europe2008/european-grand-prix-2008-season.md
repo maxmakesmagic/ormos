@@ -80,7 +80,7 @@ Join players from everywhere - for serious **Magic** fun!
 
 Each Grand Prix tournament has a prize purse of $30,000, with a first-place prize of $3,500, except for the ***Summer Series*** including GP Madrid and GP Copenhagen which will feature increased prize money. To see the complete payout and Pro Point structure, click [here](/en/events/2002/prizes/worldwide-grand-prix-prize-structure)  
   
- You can also earn [Pro Points](/en/articles/event-coverage/undated/magic-the-gathering-pro-points-structure-2) by finishing high at a Grand Prix. These points count toward your [Pro Players Club levels](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) and in the Pro Tour Player of the Year Standing.
+ You can also earn [Pro Points](/en/articles/event-coverage/undated/magic-the-gathering-pro-points-structure) by finishing high at a Grand Prix. These points count toward your [Pro Players Club levels](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) and in the Pro Tour Player of the Year Standing.
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <b>Magic Impressions</b>&#10;      </td>&#10;    </tr>&#10;    <tr>&#10;      <td>&#10;        &#10;        <li>&#10;          <a href="https://media.ormos.uk/94/96/94964529138f2ed8731ae80548821afcd2a9ae1778aa4ac3655d4529fb2ab64c.mp4">Download now!</a> (13.5 MB zip WMP)</li>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

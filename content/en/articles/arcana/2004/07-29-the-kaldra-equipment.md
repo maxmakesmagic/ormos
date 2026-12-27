@@ -79,7 +79,7 @@ archive_source:
   sha256: d1af50c7c0c0f18d8e4c0852ec1663ef0057c1e416806450cc2ecb65dc234741
 render_recovery: []
 ---
-Ever since the wording of [Shield of Kaldra](https://web.archive.org/web/20040729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra)[made it (reasonably) clear](/en/articles/arcana/2004/01-29-whats-a-helm-of-kaldra-2) that a card called [Helm of Kaldra](https://web.archive.org/web/20040729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) would be printed, **Magic** players were looking forward to putting all of Kaldra's three legendary pieces of equipment on one creature.
+Ever since the wording of [Shield of Kaldra](https://web.archive.org/web/20040729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shield+of+Kaldra)[made it (reasonably) clear](/en/articles/arcana/2004/01-29-whats-a-helm-of-kaldra) that a card called [Helm of Kaldra](https://web.archive.org/web/20040729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) would be printed, **Magic** players were looking forward to putting all of Kaldra's three legendary pieces of equipment on one creature.
 
 Then [Helm of Kaldra](https://web.archive.org/web/20040729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) was printed in *Fifth Dawn*, and it became clear that producing the creature would not be an issue -- the Helm itself creates a Kaldra Avatar Legend creature token and equips them all up! 
 

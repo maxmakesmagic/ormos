@@ -7,7 +7,9 @@ title: Duels of the Planeswalkers Expansion 3 on PC
 published: '2010-10-27'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2021-10-18 12:04:04+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/digital/102610a
+    lang_detected: en
+    capture_id: 203207
+    url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/102610a&print=true
+    captured_at: '2013-07-02 10:36:43+00'
+    rule: aspx.byline
+  duplicate_sources:
+  - nn67hcdg
 sources:
 - document_id: n43x429s
   url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-expansion-3-pc-2014-02-13
@@ -41,7 +52,16 @@ sources:
   captured_at: '2021-10-18 12:04:04+00'
   capture_id: 304854
   wayback_url: https://web.archive.org/web/20211018120404id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-expansion-3-pc-2014-02-13
-source_selection: The catalog's primary source rendered.
+- document_id: nn67hcdg
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/102610a&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/digital/102610a
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 10:36:43+00'
+  capture_id: 203207
+  wayback_url: https://web.archive.org/web/20130702103643id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/102610a&print=true
+  sha256: 306c838b425a82b41bf2fd6418e7e596de27027b443e7e8e52d90083f58e3581
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: n43x429s
   capture_id: 304854

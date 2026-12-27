@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:08:59+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - g8q299t8
 sources:
 - document_id: ea245pt2
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/308
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:08:59+00'
   capture_id: 1873996
   wayback_url: https://web.archive.org/web/20080503190859id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/308
-source_selection: The catalog's primary source rendered.
+- document_id: g8q299t8
+  url: https://magic.wizards.com/en/articles/archive/arcana/colorless-kicker-2003-03-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/colorless-kicker-2003-03-17
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:43:30+00'
+  capture_id: 154944
+  wayback_url: https://web.archive.org/web/20220630144330id_/https://magic.wizards.com/en/articles/archive/arcana/colorless-kicker-2003-03-17
+  sha256: 6572385864fa16f0d62ebc94a75af5118e2218362f7ef5d5f2a05c69bcbc99d9
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ea245pt2
   capture_id: 1873996
@@ -95,7 +106,7 @@ render_recovery:
 ---
 * * *
 
-In the *Invasion* block, cards with the kicker ability usually contained a part of the [Coalition Symbol](/en/articles/arcana/2002/02-14-kicker-sacrifice-land-2) in their artwork—usually the part associated with the color of the kicker.
+In the *Invasion* block, cards with the kicker ability usually contained a part of the [Coalition Symbol](/en/articles/arcana/2002/02-14-kicker-sacrifice-land) in their artwork—usually the part associated with the color of the kicker.
 
 Cards with colorless kickers, however, usually contain the entire symbol in their art. Below are close-ups of four cards from Invasion that have colorless kickers. The Coalition Symbol in the art has been pointed out, but do you know what the cards are? Answers below.
 
@@ -115,4 +126,4 @@ Cards with colorless kickers, however, usually contain the entire symbol in thei
   
   
 
-**Answers:** Ardent Soldier, Vodalian Serpent, Kavu Aggressor, Urborg Skeleton.
+**Answers:** [Ardent Soldier](https://web.archive.org/web/20030317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Soldier), [Vodalian Serpent](https://web.archive.org/web/20030317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vodalian+Serpent), [Kavu Aggressor](https://web.archive.org/web/20030317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Aggressor), [Urborg Skeleton](https://web.archive.org/web/20030317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg+Skeleton).

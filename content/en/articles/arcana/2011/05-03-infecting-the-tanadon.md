@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/infecting-tanadon-2011-05-03
     captured_at: '2022-08-08 07:21:31+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - s758yr7m
 sources:
 - document_id: 4bz7xcx6
   url: https://magic.wizards.com/en/articles/archive/infecting-tanadon-2011-05-03
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-08-08 07:21:31+00'
   capture_id: 711568
   wayback_url: https://web.archive.org/web/20220808072131id_/https://magic.wizards.com/en/articles/archive/infecting-tanadon-2011-05-03
-source_selection: The catalog's primary source rendered.
+- document_id: s758yr7m
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/702
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/702
+  lang: en
+  template: aspx
+  captured_at: '2011-08-10 01:55:34+00'
+  capture_id: 372667
+  wayback_url: https://web.archive.org/web/20110810015534id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/702
+  sha256: 53a164d969126e2312cc95aeaf64c094f429c162625bff73c44abc0a7c318de4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4bz7xcx6
   capture_id: 711568

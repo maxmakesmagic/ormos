@@ -7,7 +7,9 @@ title: 'Decks of the Week: 12/18/2008'
 published: '2008-12-18'
 column_slug: decks-of-the-week
 column: Decks of the Week
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/84
     captured_at: '2010-01-19 06:16:29+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-12182008-2008-12-18
+    lang_detected: en
+    capture_id: 298620
+    url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-12182008-2008-12-18
+    captured_at: '2022-09-25 05:57:27+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - waa2291w
 sources:
 - document_id: n2fvgdvz
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/84
@@ -40,7 +51,16 @@ sources:
   captured_at: '2010-01-19 06:16:29+00'
   capture_id: 329821
   wayback_url: https://web.archive.org/web/20100119061629id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/84
-source_selection: The catalog's primary source rendered.
+- document_id: waa2291w
+  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-12182008-2008-12-18
+  page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-12182008-2008-12-18
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 05:57:27+00'
+  capture_id: 298620
+  wayback_url: https://web.archive.org/web/20220925055727id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-12182008-2008-12-18
+  sha256: 624d4cb7984042b3930493f633401039c3c15491bbdcf79c5d4775d6b8eda681
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: n2fvgdvz
   capture_id: 329821

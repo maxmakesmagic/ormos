@@ -8,8 +8,8 @@ published: '2018-07-23'
 column_slug: card-preview
 column: Card Preview
 authors:
-- slug: chas-andres-b109aaad
-  name: Chas Andres
+- slug: cassie-labelle-233ca8c0
+  name: Cassie LaBelle
 detected_lang: en
 metadata_evidence:
   title:
@@ -27,11 +27,11 @@ metadata_evidence:
     captured_at: '2019-03-12 11:05:33+00'
     rule: drupal.posted_in_date
   authors:
-    page_key: magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
+    page_key: magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23?ea
     lang_detected: en
-    capture_id: 266744
-    url: https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
-    captured_at: '2019-03-12 11:05:33+00'
+    capture_id: 266752
+    url: https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23?ea
+    captured_at: '2020-11-09 04:12:29+00'
     rule: drupal.div_author
   column:
     page_key: magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
     captured_at: '2019-03-12 11:05:33+00'
     rule: url.article_section
+  duplicate_sources:
+  - v310g9bm
 sources:
 - document_id: nd41vb0e
   url: https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
@@ -49,7 +51,16 @@ sources:
   captured_at: '2019-03-12 11:05:33+00'
   capture_id: 266744
   wayback_url: https://web.archive.org/web/20190312110533id_/https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23
-source_selection: The catalog's primary source rendered.
+- document_id: v310g9bm
+  url: https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23?ea
+  page_key: magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23?ea
+  lang: en
+  template: drupal
+  captured_at: '2020-11-09 04:12:29+00'
+  capture_id: 266752
+  wayback_url: https://web.archive.org/web/20201109041229id_/https://magic.wizards.com/en/articles/archive/card-preview/varchild-betrayer-kjeldor-2018-07-23?ea
+  sha256: 8c07183951415c818b13d0df8d2744dc72ba99ca2aec8aee209866ae4b6e0cbb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nd41vb0e
   capture_id: 266744

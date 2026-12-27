@@ -7,7 +7,9 @@ title: 'Decks of the Week: 3/26/2009'
 published: '2009-03-26'
 column_slug: decks-of-the-week
 column: Decks of the Week
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/154
     captured_at: '2010-01-18 06:27:01+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-3262009-2009-03-26
+    lang_detected: en
+    capture_id: 298643
+    url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-3262009-2009-03-26
+    captured_at: '2022-01-27 06:13:08+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - va85r6s3
 sources:
 - document_id: 428t47pe
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/154
@@ -40,7 +51,16 @@ sources:
   captured_at: '2010-01-18 06:27:01+00'
   capture_id: 325194
   wayback_url: https://web.archive.org/web/20100118062701id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/154
-source_selection: The catalog's primary source rendered.
+- document_id: va85r6s3
+  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-3262009-2009-03-26
+  page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-3262009-2009-03-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 06:13:08+00'
+  capture_id: 298643
+  wayback_url: https://web.archive.org/web/20220127061308id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-3262009-2009-03-26
+  sha256: 99b576812602d0f075b872d85730152dc1925fc8ba952db21f63ce335146fa8f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 428t47pe
   capture_id: 325194

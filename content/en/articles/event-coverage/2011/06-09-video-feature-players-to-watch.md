@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09-0
     captured_at: '2022-01-29 10:26:15+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - h4nfxtfg
 sources:
 - document_id: 5yqdsy4w
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2022-01-29 10:26:15+00'
   capture_id: 597273
   wayback_url: https://web.archive.org/web/20220129102615id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09-0
-source_selection: The catalog's primary source rendered.
+- document_id: h4nfxtfg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-08
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-08
+  lang: en
+  template: drupal
+  captured_at: '2022-08-16 06:58:17+00'
+  capture_id: 597265
+  wayback_url: https://web.archive.org/web/20220816065817id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-08
+  sha256: cf4b0eb403993478b676c1299416b63a63212ca46cb966bfa266632e70a191a9
+- document_id: h4nfxtfg
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09
+  lang: en
+  template: drupal
+  captured_at: '2015-10-20 02:04:06+00'
+  capture_id: 597266
+  wayback_url: https://web.archive.org/web/20151020020406id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-06-09
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5yqdsy4w
   capture_id: 597273

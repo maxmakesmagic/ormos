@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-17 13:57:23+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - nx6txr0t
 sources:
 - document_id: n4a97m01
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/289
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-17 13:57:23+00'
   capture_id: 355023
   wayback_url: https://web.archive.org/web/20100117135723id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/289
-source_selection: The catalog's primary source rendered.
+- document_id: nx6txr0t
+  url: https://magic.wizards.com/en/articles/archive/arcana/gomazoa-2009-10-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/gomazoa-2009-10-01
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 07:44:30+00'
+  capture_id: 168184
+  wayback_url: https://web.archive.org/web/20211208074430id_/https://magic.wizards.com/en/articles/archive/arcana/gomazoa-2009-10-01
+  sha256: d51742614749baab5d5485893ddd5b8668a2195dc311b962aa411fe599bb78a0
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: n4a97m01
   capture_id: 355023
@@ -69,7 +80,7 @@ render_recovery:
   - Gomazoa
   occurrences: 2
 ---
-Let's talk about Gomazoa for a minute, okay?
+Let's talk about [Gomazoa](https://web.archive.org/web/20091001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gomazoa) for a minute, okay?
 
   
 

@@ -47,7 +47,7 @@ render_recovery:
 ---
 ## Invited Players
 
-[Mythic Championship IV Barcelona 2019 Event Information](/en/articles/event-coverage/undated/mythic-championship-iv-event-information-2)
+[Mythic Championship IV Barcelona 2019 Event Information](/en/articles/event-coverage/undated/mythic-championship-iv-event-information)
 
 The following players are invited to Mythic Championship IV Barcelona 2019.
 

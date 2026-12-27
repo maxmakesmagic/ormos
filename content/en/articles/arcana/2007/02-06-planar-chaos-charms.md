@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-30 10:15:16+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - f393s4rd
 sources:
 - document_id: 4jwrbhe1
   url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-charms-2007-02-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-30 10:15:16+00'
   capture_id: 188174
   wayback_url: https://web.archive.org/web/20211130101516id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-charms-2007-02-06
-source_selection: The catalog's primary source rendered.
+- document_id: f393s4rd
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1264
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1264
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:37:53+00'
+  capture_id: 1852427
+  wayback_url: https://web.archive.org/web/20080503183753id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1264
+  sha256: f18bcfe21bd5336b44243ba136e01bb98588773bfc6020ab12d14cd7a1b6be73
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4jwrbhe1
   capture_id: 188174

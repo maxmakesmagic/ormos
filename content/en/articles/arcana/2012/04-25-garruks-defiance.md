@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-08 14:01:06+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fx091njd
 sources:
 - document_id: 5z110ngn
   url: https://magic.wizards.com/en/articles/archive/arcana/garruks-defiance-2012-04-25
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-08 14:01:06+00'
   capture_id: 167652
   wayback_url: https://web.archive.org/web/20220808140106id_/https://magic.wizards.com/en/articles/archive/arcana/garruks-defiance-2012-04-25
-source_selection: The catalog's primary source rendered.
+- document_id: fx091njd
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/958
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/958
+  lang: en
+  template: aspx
+  captured_at: '2014-02-19 06:33:10+00'
+  capture_id: 378474
+  wayback_url: https://web.archive.org/web/20140219063310id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/958
+  sha256: a7486ec6161c2dd14c676573ea3f197f7a6de5c5445845a997f054e2ce85c36b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5z110ngn
   capture_id: 167652

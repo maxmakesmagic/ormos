@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2022-01-19 14:47:51+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9wb0sjjk
 sources:
 - document_id: ej7a62m3
   url: https://magic.wizards.com/en/articles/archive/feature/sealed-deck-builder-1302014-2014-01-30
@@ -51,7 +53,16 @@ sources:
   captured_at: '2022-01-19 14:47:51+00'
   capture_id: 666530
   wayback_url: https://web.archive.org/web/20220119144751id_/https://magic.wizards.com/en/articles/archive/feature/sealed-deck-builder-1302014-2014-01-30
-source_selection: The catalog's primary source rendered.
+- document_id: 9wb0sjjk
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/sealed-deck-builder-1302014-2014-01-29
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/sealed-deck-builder-1302014-2014-01-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 00:55:19+00'
+  capture_id: 280840
+  wayback_url: https://web.archive.org/web/20211025005519id_/https://magic.wizards.com/en/articles/archive/daily-deck/sealed-deck-builder-1302014-2014-01-29
+  sha256: 054f88d15c32719b190827b693fe0c2759c1cc5e20fbcd2eb35b2cadfc22f6fe
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ej7a62m3
   capture_id: 666530

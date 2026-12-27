@@ -139,7 +139,7 @@ Anyway, *Champions* had decided to throw its proverbial hat into the Legends rin
 
 ### "Challenge Accepted."
 
-Now that I've talked about how we got here, it's time to talk about the problem at hand. It short, R&D is not fond of "legendary." To be clear, we love having cards that represent specific characters. We understand the desire for the game to have notable personalities and we wholeheartedly support it. Obviously, legendary creatures are also a huge part of the Commander format and, as this summer's [***Magic: The Gathering** Commander*](/en/articles/arcana/2011/04-06-commander-decks-2) shows, we are fully behind that format as well. Our issue is specifically with how the legendary supertype works.
+Now that I've talked about how we got here, it's time to talk about the problem at hand. It short, R&D is not fond of "legendary." To be clear, we love having cards that represent specific characters. We understand the desire for the game to have notable personalities and we wholeheartedly support it. Obviously, legendary creatures are also a huge part of the Commander format and, as this summer's [***Magic: The Gathering** Commander*](/en/articles/arcana/2011/04-06-commander-decks) shows, we are fully behind that format as well. Our issue is specifically with how the legendary supertype works.
 
 What don't we like? Let me explain:
 

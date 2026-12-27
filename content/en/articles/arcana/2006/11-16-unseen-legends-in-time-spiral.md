@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:34:00+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - scq7kx1x
 sources:
 - document_id: 9nab3xa3
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1208
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:34:00+00'
   capture_id: 1851524
   wayback_url: https://web.archive.org/web/20080503183400id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1208
-source_selection: The catalog's primary source rendered.
+- document_id: scq7kx1x
+  url: https://magic.wizards.com/en/articles/archive/arcana/unseen-legends-time-spiral-2006-11-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/unseen-legends-time-spiral-2006-11-16
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 08:18:14+00'
+  capture_id: 217729
+  wayback_url: https://web.archive.org/web/20220524081814id_/https://magic.wizards.com/en/articles/archive/arcana/unseen-legends-time-spiral-2006-11-16
+  sha256: 53003a44c644d1307e7c89b25516dd272865ddffd628bff430c8c2a7b05c656b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9nab3xa3
   capture_id: 1851524
@@ -123,11 +134,11 @@ Most of the legends in *Time Spiral* are front-and-center, nestled cozily inside
 
 ![](https://i.ormos.uk/b8/fd/b8fdadced2f94456a61265c0b3a92c1e19b36e15cb3ea54f88f83157de98a505.jpg)
 
-But some make their presence known more obliquely. Jedit Ojanen, a fierce legendary cat warrior from the *Legends* set, is referenced only through Jedit's Dragoons.
+But some make their presence known more obliquely. [Jedit Ojanen](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit+Ojanen), a fierce legendary cat warrior from the *Legends* set, is referenced only through [Jedit's Dragoons](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit%27s+Dragoons).
 
 ![](https://i.ormos.uk/44/4e/444e021c309490fcd3e3746200af24996043fe793912af9c7e0dc02ae9ff99b4.jpg)  
-*The cat warrior Jedit, and the Dragoons he inspired, years later - Jedit Ojanen art by Mark Poole*
+*The cat warrior Jedit, and the Dragoons he inspired, years later - [Jedit Ojanen](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit+Ojanen) art by Mark Poole*
 
-In a controversial move, Jedit left his tribe of fellow cat warriors to join the Robaran Mercenaries, and later battles the evil lord Johan (see the [comic book](/en/articles/arcana/2005/04-06-jedit-ojanen-comic-ii-2) for more). The tribe he left behind may have learned a lesson in survival, because Jedit's Dragoons are still kicking around Dominaria.
+In a controversial move, Jedit left his tribe of fellow cat warriors to join the Robaran [Mercenaries](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercenaries), and later battles the evil lord [Johan](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johan) (see the [comic book](/en/articles/arcana/2005/04-06-jedit-ojanen-comic-ii-2) for more). The tribe he left behind may have learned a lesson in survival, because [Jedit's Dragoons](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jedit%27s+Dragoons) are still kicking around Dominaria.
 
-Like Jedit, Jacques le Vert isn't timeshifted into the set himself, but he shows up on Pendelhaven Elder's flavor text. Jacques, Pendelhaven and Pendelhaven Elder all share the theme of protecting fellow forest-dwellers.
+Like Jedit, [Jacques le Vert](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jacques+le+Vert) isn't timeshifted into the set himself, but he shows up on [Pendelhaven Elder](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven+Elder)'s flavor text. Jacques, [Pendelhaven](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) and [Pendelhaven Elder](https://web.archive.org/web/20061116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven+Elder) all share the theme of protecting fellow forest-dwellers.

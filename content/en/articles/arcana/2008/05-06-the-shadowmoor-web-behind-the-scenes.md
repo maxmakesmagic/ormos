@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-03 14:05:04+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - qze1mmks
 sources:
 - document_id: 1e2a8f9p
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1584
@@ -50,6 +52,7 @@ sources:
   captured_at: '2009-06-03 14:05:04+00'
   capture_id: 748758
   wayback_url: https://web.archive.org/web/20090603140504id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1584
+  sha256: da655b56ea6f2cebf4aa8faad2719f5f5e56a1007aa5e90fe04b4352e0dc0fbd
 - document_id: 1e2a8f9p
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1584
   page_key: wizards.com/default.asp?x=mtgcom/arcana/1584
@@ -58,15 +61,23 @@ sources:
   captured_at: '2008-05-10 08:19:12+00'
   capture_id: 1859342
   wayback_url: https://web.archive.org/web/20080510081912id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1584
-source_selection: The catalog's primary source rendered.
+- document_id: qze1mmks
+  url: https://magic.wizards.com/en/articles/archive/shadowmoor-web-behind-scenes-2008-05-06
+  page_key: magic.wizards.com/en/articles/archive/shadowmoor-web-behind-scenes-2008-05-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 10:11:23+00'
+  capture_id: 1186152
+  wayback_url: https://web.archive.org/web/20211026101123id_/https://magic.wizards.com/en/articles/archive/shadowmoor-web-behind-scenes-2008-05-06
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
-  document_id: 1e2a8f9p
-  capture_id: 748758
-  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1584
-  wayback_url: https://web.archive.org/web/20090603140504id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1584
-  captured_at: '2009-06-03 14:05:04+00'
-  template: aspx
-  sha256: da655b56ea6f2cebf4aa8faad2719f5f5e56a1007aa5e90fe04b4352e0dc0fbd
+  document_id: qze1mmks
+  capture_id: 1186152
+  url: https://magic.wizards.com/en/articles/archive/shadowmoor-web-behind-scenes-2008-05-06
+  wayback_url: https://web.archive.org/web/20211026101123id_/https://magic.wizards.com/en/articles/archive/shadowmoor-web-behind-scenes-2008-05-06
+  captured_at: '2021-10-26 10:11:23+00'
+  template: drupal
+  sha256: 9c3e0ef10c9f54cc7d20d2aab0194d65e19917eae4afc8708b54335935c46148
 render_recovery:
 - code: unsupported_link
   element: a

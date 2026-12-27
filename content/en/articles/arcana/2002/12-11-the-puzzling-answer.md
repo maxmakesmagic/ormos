@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/puzzling-answer-2002-12-11
     captured_at: '2021-10-28 17:46:30+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - yvaerv48
 sources:
 - document_id: 33jg1asy
   url: https://magic.wizards.com/en/articles/archive/puzzling-answer-2002-12-11
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-28 17:46:30+00'
   capture_id: 1145226
   wayback_url: https://web.archive.org/web/20211028174630id_/https://magic.wizards.com/en/articles/archive/puzzling-answer-2002-12-11
-source_selection: The catalog's primary source rendered.
+- document_id: yvaerv48
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/246
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/246
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:03:29+00'
+  capture_id: 1868740
+  wayback_url: https://web.archive.org/web/20080503190329id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/246
+  sha256: 35beb669eea35f3f566e6349b840d7bb38baf2e256b9b5c41d72e57131915aa7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 33jg1asy
   capture_id: 1145226

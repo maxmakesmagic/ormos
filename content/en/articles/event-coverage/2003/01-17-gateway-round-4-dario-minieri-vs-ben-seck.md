@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17-0
     captured_at: '2022-07-03 15:15:32+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - a5zab91m
 sources:
 - document_id: 9c3hfpdb
   url: https://magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-07-03 15:15:32+00'
   capture_id: 361627
   wayback_url: https://web.archive.org/web/20220703151532id_/https://magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: a5zab91m
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 22:47:19+00'
+  capture_id: 361626
+  wayback_url: https://web.archive.org/web/20220124224719id_/https://magic.wizards.com/en/articles/archive/event-coverage/gateway-round-4-dario-minieri-vs-ben-seck-2003-01-17
+  sha256: 419ec24d52b475039d2de30dad55cbc3f5537434d2320781a9174b78f4467f7c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9c3hfpdb
   capture_id: 361627

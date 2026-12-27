@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:17:17+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qkafxff5
 sources:
 - document_id: 5y93a88h
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/667
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:17:17+00'
   capture_id: 1901014
   wayback_url: https://web.archive.org/web/20080503201717id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/667
-source_selection: The catalog's primary source rendered.
+- document_id: qkafxff5
+  url: http://magic.wizards.com/en/articles/archive/arcana/ninth-edition-elvish-piper-art-2004-10-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-elvish-piper-art-2004-10-11
+  lang: en
+  template: drupal
+  captured_at: '2016-02-20 04:05:09+00'
+  capture_id: 186088
+  wayback_url: https://web.archive.org/web/20160220040509id_/http://magic.wizards.com/en/articles/archive/arcana/ninth-edition-elvish-piper-art-2004-10-11
+  sha256: d1deb2558a125dbbe349129014e40033f916801413086782056f997060785f0f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5y93a88h
   capture_id: 1901014
@@ -79,18 +90,18 @@ render_recovery:
 ---
 * * *
 
-As has become our Monday tradition, it's time to see another finished piece of *Ninth Edition* art. You chose Rebecca Guay's sketch for Elvish Piper during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's take a look.
+As has become our Monday tradition, it's time to see another finished piece of *Ninth Edition* art. You chose Rebecca Guay's sketch for [Elvish Piper](https://web.archive.org/web/20041011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's take a look.
 
 First, that sketch again:
 
 ![Elvish Piper sketch by Rebecca Guay](http://www.wizards.com/global/images/mtgcom_arcana_667_pic1_en.jpg)  
-*Elvish Piper sketch by Rebecca Guay*
+*[Elvish Piper](https://web.archive.org/web/20041011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) sketch by Rebecca Guay*
 
 And here's the final art you'll see in packs of *Ninth*:
 
 ![Ninth Edition Elvish Piper art by Rebecca Guay](https://i.ormos.uk/93/41/9341d41ae0d998554c2169b2c3f27696f49a35418063b72b1cdcdd834b5d33c5.jpg)  
-*Ninth Edition Elvish Piper art by Rebecca Guay*
+*Ninth Edition [Elvish Piper](https://web.archive.org/web/20041011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper) art by Rebecca Guay*
 
 Wow. 
 
-Be sure to tune in next Monday to see the *fantastically disturbing* final art for Puddnhead's Grave Pact.
+Be sure to tune in next Monday to see the *fantastically disturbing* final art for Puddnhead's [Grave Pact](https://web.archive.org/web/20041011000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact).

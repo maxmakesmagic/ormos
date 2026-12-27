@@ -45,6 +45,8 @@ metadata_evidence:
     captured_at: '2024-05-28 02:55:20+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wva5gsr3
 sources:
 - document_id: qcqjp08d
   url: https://magic.wizards.com/en/news/feature/legends-strixhaven-2021-04-13
@@ -54,15 +56,32 @@ sources:
   captured_at: '2024-05-28 02:55:20+00'
   capture_id: 186862
   wayback_url: https://web.archive.org/web/20240528025520id_/https://magic.wizards.com/en/news/feature/legends-strixhaven-2021-04-13
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: qcqjp08d
-  capture_id: 186862
-  url: https://magic.wizards.com/en/news/feature/legends-strixhaven-2021-04-13
-  wayback_url: https://web.archive.org/web/20240528025520id_/https://magic.wizards.com/en/news/feature/legends-strixhaven-2021-04-13
-  captured_at: '2024-05-28 02:55:20+00'
-  template: contentful
   sha256: fae0f6b6902de9111de9ed9450b9ade233aed932e25c3d81149e2017fa932f1c
+- document_id: wva5gsr3
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-strixhaven-2021-04-13
+  page_key: magic.wizards.com/en/articles/archive/feature/legends-strixhaven-2021-04-13
+  lang: en
+  template: drupal
+  captured_at: '2022-08-29 04:22:38+00'
+  capture_id: 640511
+  wayback_url: https://web.archive.org/web/20220829042238id_/https://magic.wizards.com/en/articles/archive/feature/legends-strixhaven-2021-04-13
+- document_id: wva5gsr3
+  url: https://magic.wizards.com//en/articles/archive/feature/legends-strixhaven-2021-04-13
+  page_key: magic.wizards.com//en/articles/archive/feature/legends-strixhaven-2021-04-13
+  lang: en
+  template: drupal
+  captured_at: '2021-04-14 09:35:56+00'
+  capture_id: 640494
+  wayback_url: https://web.archive.org/web/20210414093556id_/https://magic.wizards.com//en/articles/archive/feature/legends-strixhaven-2021-04-13
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: wva5gsr3
+  capture_id: 640511
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-strixhaven-2021-04-13
+  wayback_url: https://web.archive.org/web/20220829042238id_/https://magic.wizards.com/en/articles/archive/feature/legends-strixhaven-2021-04-13
+  captured_at: '2022-08-29 04:22:38+00'
+  template: drupal
+  sha256: b7ab2625298c130681835e4bd3f90f94f61c41b91eb03f3510f4d5add1daf0f8
 render_recovery: []
 ---
 *Strixhaven: School of Mages* has as many legends as there are books in the Biblioplex. Ok, you got me—there are essentially infinite books in the Biblioplex, so that statement is a touch hyperbolic, but there are a *lot* of legends to learn about. So, get cozy with your mascot (this step may be challenging for Lorehold students) and educate yourself on the legends of *Strixhaven*.
@@ -177,7 +196,7 @@ Uvilda believes that good art comes from the head. To her, carefully measured st
 
 **Nassari, Dean of Expression**
 
-Dean Nassari of Prismari always wants to see art that is bigger—more radical in concept and more emotionally impactful. For their final project as a mage-student, Nassari famously once "turned in" an earthquake that almost destroyed three campus buildings. The piece received a standing ovation from the mage-student body. . .and a grumpy thumbs down from the campus construction golems.
+Dean Nassari of Prismari always wants to see art that is bigger—more radical in concept and more emotionally impactful. For their final project as a mage-student, Nassari famously once "turned in" an earthquake that almost destroyed three campus buildings. The piece received a standing ovation from the mage-student body . . . and a grumpy thumbs down from the campus construction golems.
 
 Nassari knows that true expression comes from the heart. They encourage their students to treat the entire world as their canvas, spreading emotion and excitement in their wake. Nassari takes little heed of Uvilda's quiet masterpieces—in fact, they often forget Uvilda works there at all.
 

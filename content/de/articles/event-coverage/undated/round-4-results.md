@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-4
     captured_at: '2022-05-20 11:01:29+00'
     rule: meta.og_title
+  duplicate_sources:
+  - ebr7qaf4
 sources:
 - document_id: 7cyrw1br
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-4
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-20 11:01:29+00'
   capture_id: 534567
   wayback_url: https://web.archive.org/web/20220520110129id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-4
-source_selection: The catalog's primary source rendered.
+- document_id: ebr7qaf4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-11
+  lang: de
+  template: drupal
+  captured_at: '2022-05-23 21:52:51+00'
+  capture_id: 534547
+  wayback_url: https://web.archive.org/web/20220523215251id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-results-2000-01-01-11
+  sha256: 49b418d63e4723b55fe28a8fc07ec0720cfb058896a223d44a35105c3b406677
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7cyrw1br
   capture_id: 534567

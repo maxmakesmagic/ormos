@@ -221,6 +221,6 @@ I'd like to try something a little bit different this time. Instead of writing a
 *   Be original! The more interesting the deck is, the more likely it is to get showcased
 *   The early bird gets the worm – ties go to early submitters
 
-Our newly returned Content Manager (back from [paternity leave](/en/articles/arcana/2005/04-11-violet-johns-2)) had suggested a change-up like this some time ago, and I thought it would be worth seeing how it went now that he's back. I'll be sure to remind you all in the coming weeks about the upcoming Tortured Existence Challenge, but don't give away too many of your ideas to the other readers unless you want to see their decks up in the column instead of yours!
+Our newly returned Content Manager (back from [paternity leave](/en/articles/arcana/2005/04-11-violet-johns)) had suggested a change-up like this some time ago, and I thought it would be worth seeing how it went now that he's back. I'll be sure to remind you all in the coming weeks about the upcoming Tortured Existence Challenge, but don't give away too many of your ideas to the other readers unless you want to see their decks up in the column instead of yours!
 
 Have a great rest of the week!

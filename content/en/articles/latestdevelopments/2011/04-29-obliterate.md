@@ -117,7 +117,7 @@ Hey, that's me! I write this column, so you know lots of things about me already
 
 ![](https://i.ormos.uk/62/d7/62d7e2c9ff49bab730e0151784d179a3178e53289b8a9fd4e5f808c086ac4351.jpg)
 
-The last time I told you about Erik in one of these articles, I said that *Mirrodin Besieged* was the eleventh major set in a row that he had been part of the team for. *New Phyrexia* is his twelfth. No one we know of has a run anywhere close to this. Unfortunately for the streak, Erik was not part of the ***Magic** 2012* development team. Regardless, he got that deep into the streak because he's really good at this. He led ***Magic** 2010*, ***Magic** 2011*, and *Mirrodin Besieged*, and you'll see his work again in six months or so when [*Innistrad* releases](/en/articles/arcana/2011/03-14-announcing-innistrad-2).
+The last time I told you about Erik in one of these articles, I said that *Mirrodin Besieged* was the eleventh major set in a row that he had been part of the team for. *New Phyrexia* is his twelfth. No one we know of has a run anywhere close to this. Unfortunately for the streak, Erik was not part of the ***Magic** 2012* development team. Regardless, he got that deep into the streak because he's really good at this. He led ***Magic** 2010*, ***Magic** 2011*, and *Mirrodin Besieged*, and you'll see his work again in six months or so when [*Innistrad* releases](/en/articles/arcana/2011/03-14-announcing-innistrad).
 
  
 

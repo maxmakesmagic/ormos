@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-fireminds-foresight-2012-11-14
     captured_at: '2022-08-08 11:27:19+00'
     rule: url.article_section
+  duplicate_sources:
+  - xzjcth77
 sources:
 - document_id: mvq1kkcd
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-fireminds-foresight-2012-11-14
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-08-08 11:27:19+00'
   capture_id: 1230832
   wayback_url: https://web.archive.org/web/20220808112719id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-fireminds-foresight-2012-11-14
-source_selection: The catalog's primary source rendered.
+- document_id: xzjcth77
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1103
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1103
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:06:29+00'
+  capture_id: 320302
+  wayback_url: https://web.archive.org/web/20130905210629id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1103
+  sha256: 80623020e372547fb5002c9ddc63d5a9e8f6391f5b3dfdd126aad613322ec7c6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mvq1kkcd
   capture_id: 1230832

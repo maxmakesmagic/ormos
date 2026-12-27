@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 22:19:37+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xmmy2y8c
 sources:
 - document_id: ncf1xb94
   url: https://magic.wizards.com/en/articles/archive/arcana/minotaur-house-2009-03-16
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 22:19:37+00'
   capture_id: 182256
   wayback_url: https://web.archive.org/web/20220630221937id_/https://magic.wizards.com/en/articles/archive/arcana/minotaur-house-2009-03-16
-source_selection: The catalog's primary source rendered.
+- document_id: xmmy2y8c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/146
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/146
+  lang: en
+  template: aspx
+  captured_at: '2010-01-17 07:53:36+00'
+  capture_id: 344612
+  wayback_url: https://web.archive.org/web/20100117075336id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/146
+  sha256: 91fdd6afd1d35205d0d9e47e433aee091f2fd85a233c6e6f473ecf994ded9c3f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ncf1xb94
   capture_id: 182256

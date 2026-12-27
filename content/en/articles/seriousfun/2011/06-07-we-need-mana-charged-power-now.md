@@ -221,7 +221,7 @@ Sometimes, good old-fashioned combat tricks are just what the doctor ordered. Wh
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Assault Strobe" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Assault%20Strobe&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Berserk" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Berserk&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
-Both Lightning Greaves and Sol Ring can be used to—oh, who am I kidding? These cards are *just amazing*, and they both happen to be featured as reprints in [*all five* of the upcoming decks](/en/articles/arcana/2011/04-06-commander-decks-2)! Both of these cards certainly help Mana-Charged Dragon, as shroud with haste is great and easy mana is a natural fit, but both cards are also just as solid in nearly *any* Commander-format deck.
+Both Lightning Greaves and Sol Ring can be used to—oh, who am I kidding? These cards are *just amazing*, and they both happen to be featured as reprints in [*all five* of the upcoming decks](/en/articles/arcana/2011/04-06-commander-decks)! Both of these cards certainly help Mana-Charged Dragon, as shroud with haste is great and easy mana is a natural fit, but both cards are also just as solid in nearly *any* Commander-format deck.
 
 ![](https://i.ormos.uk/93/2d/932db599b932568cf2d715d8a20773fc1d236985e9e5b5b83517dae86b558f11.jpg) 
 

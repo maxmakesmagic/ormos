@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mtgvalentines-2013-2013-02-15
     captured_at: '2022-09-28 17:06:17+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z4ym1sgh
 sources:
 - document_id: y6z5k4jc
   url: https://magic.wizards.com/en/articles/archive/mtgvalentines-2013-2013-02-15
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-09-28 17:06:17+00'
   capture_id: 1080160
   wayback_url: https://web.archive.org/web/20220928170617id_/https://magic.wizards.com/en/articles/archive/mtgvalentines-2013-2013-02-15
-source_selection: The catalog's primary source rendered.
+- document_id: z4ym1sgh
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1170
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1170
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 17:40:18+00'
+  capture_id: 336607
+  wayback_url: https://web.archive.org/web/20130519174018id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1170
+  sha256: fcb2458244a2155962ee0f530a104b570bb13176794220257ef3b8c4493669fa
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: y6z5k4jc
   capture_id: 1080160

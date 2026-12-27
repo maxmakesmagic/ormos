@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-01-16 21:28:08+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - kbjfgffe
 sources:
 - document_id: 9y0c8w2d
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1148
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:29:17+00'
   capture_id: 1850489
   wayback_url: https://web.archive.org/web/20080503182917id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1148
-source_selection: The catalog's primary source rendered.
+- document_id: kbjfgffe
+  url: https://magic.wizards.com/en/articles/archive/arcana/special-time-spiral-preview-2006-08-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/special-time-spiral-preview-2006-08-23
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 06:46:36+00'
+  capture_id: 213964
+  wayback_url: https://web.archive.org/web/20210924064636id_/https://magic.wizards.com/en/articles/archive/arcana/special-time-spiral-preview-2006-08-23
+  sha256: 076657d33b7e8383722ce6a982b16a269c550a7b67bd17248f2f8bd9625bd846
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9y0c8w2d
   capture_id: 732991

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/penumbra-tokens-2002-08-22
     captured_at: '2022-07-06 23:14:20+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - yph7rh6y
 sources:
 - document_id: egm456w2
   url: https://magic.wizards.com/en/articles/archive/penumbra-tokens-2002-08-22
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-07-06 23:14:20+00'
   capture_id: 1130528
   wayback_url: https://web.archive.org/web/20220706231420id_/https://magic.wizards.com/en/articles/archive/penumbra-tokens-2002-08-22
-source_selection: The catalog's primary source rendered.
+- document_id: yph7rh6y
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/166
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/166
+  lang: en
+  template: aspx
+  captured_at: '2011-02-07 10:47:48+00'
+  capture_id: 751421
+  wayback_url: https://web.archive.org/web/20110207104748id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/166
+  sha256: 412676c22802f2a0147c1f980dfd905525513601b7afaf4c2b8b51e7225606aa
+- document_id: yph7rh6y
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/166
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/166
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:55:27+00'
+  capture_id: 1861706
+  wayback_url: https://web.archive.org/web/20080503185527id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/166
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: egm456w2
   capture_id: 1130528

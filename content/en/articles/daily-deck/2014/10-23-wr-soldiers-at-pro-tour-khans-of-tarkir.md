@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Previously, we looked at Stanislav Cifka's [WR heroic beatdown deck](/en/articles/daily-deck/2014/10-02-rw-heroic-from-pro-tour-journey-into-nyx-2) during Block Constructed theme week; Yoshihiko Ikawa has made an impressive Standard version of this deck.
+Previously, we looked at Stanislav Cifka's [WR heroic beatdown deck](/en/articles/daily-deck/2014/10-02-rw-heroic-from-pro-tour-journey-into-nyx) during Block Constructed theme week; Yoshihiko Ikawa has made an impressive Standard version of this deck.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk%20of%20Urd)](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obelisk%20of%20Urd)
 

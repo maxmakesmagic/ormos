@@ -175,7 +175,7 @@ associated_pages:
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-17
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-18
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-19
-  - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-2
+  - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-20
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-21
   - /en/articles/tastethemagic/undated/choose-your-own-shadowmoor-adventure-22

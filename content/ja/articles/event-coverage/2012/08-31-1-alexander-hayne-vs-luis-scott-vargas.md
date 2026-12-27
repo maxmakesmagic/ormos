@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31
     captured_at: '2021-05-03 03:58:41+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - 95ec6rr0
 sources:
 - document_id: 2xvq88b2
   url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-05-03 03:58:41+00'
   capture_id: 309396
   wayback_url: https://web.archive.org/web/20210503035841id_/https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31
-source_selection: The catalog's primary source rendered.
+- document_id: 95ec6rr0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31-0
+  lang: cat
+  template: drupal
+  captured_at: '2022-05-17 05:41:41+00'
+  capture_id: 309397
+  wayback_url: https://web.archive.org/web/20220517054141id_/https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%91%E5%9B%9E%E6%88%A6%EF%BC%9A%E7%87%83%E3%81%88%E7%AB%8B%E3%81%A4%E6%82%AA%E5%A4%A2alexander-hayne%E3%82%AB%E3%83%8A%E3%83%80-vs-luis-scott-vargas%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-2012-08-31-0
+  sha256: d47ae511638f13e98b6594edb0bbed8384717d56622060d3d82d98aaae750e5f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2xvq88b2
   capture_id: 309396

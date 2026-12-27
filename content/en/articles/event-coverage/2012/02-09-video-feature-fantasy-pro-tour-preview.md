@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09-0
     captured_at: '2022-10-02 12:53:36+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - q3vpqybf
 sources:
 - document_id: mh5f5zxh
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-10-02 12:53:36+00'
   capture_id: 597090
   wayback_url: https://web.archive.org/web/20221002125336id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09-0
-source_selection: The catalog's primary source rendered.
+- document_id: q3vpqybf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 17:50:36+00'
+  capture_id: 597086
+  wayback_url: https://web.archive.org/web/20211028175036id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-fantasy-pro-tour-preview-2012-02-09
+  sha256: 8a67660be0a3ff2f4c040b6db362d5263aca9ac1530ea0dd75fb597eb127b43f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: mh5f5zxh
   capture_id: 597090

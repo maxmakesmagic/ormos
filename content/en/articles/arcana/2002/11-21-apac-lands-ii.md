@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-12-04 17:47:10+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - q7mbjr23
 sources:
 - document_id: 974bxs9y
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/232
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:01:41+00'
   capture_id: 1867478
   wayback_url: https://web.archive.org/web/20080503190141id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/232
-source_selection: The catalog's primary source rendered.
+- document_id: q7mbjr23
+  url: https://magic.wizards.com/en/articles/archive/arcana/apac-lands-ii-2002-11-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/apac-lands-ii-2002-11-21
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 06:58:31+00'
+  capture_id: 151680
+  wayback_url: https://web.archive.org/web/20210928065831id_/https://magic.wizards.com/en/articles/archive/arcana/apac-lands-ii-2002-11-21
+  sha256: 37af7b35cdecbf8fca87e2a88fc653d0eab064e7bd0c057f393c88ac114a51cd
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 974bxs9y
   capture_id: 751803

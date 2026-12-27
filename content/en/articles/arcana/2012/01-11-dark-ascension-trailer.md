@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-25 02:05:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - q93c5zq5
 sources:
 - document_id: 1j8bkr5x
   url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-trailer-2012-01-11
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-25 02:05:09+00'
   capture_id: 155552
   wayback_url: https://web.archive.org/web/20220525020509id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-trailer-2012-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: q93c5zq5
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/883
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/883
+  lang: en
+  template: aspx
+  captured_at: '2012-12-23 02:53:08+00'
+  capture_id: 376877
+  wayback_url: https://web.archive.org/web/20121223025308id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/883
+  sha256: d2192b571076e47ff42daa4476e837130c63449d4c3396dd3a24bfd68d30f760
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1j8bkr5x
   capture_id: 155552

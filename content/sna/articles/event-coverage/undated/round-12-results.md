@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-1
     captured_at: '2022-01-21 02:46:49+00'
     rule: meta.og_title
+  duplicate_sources:
+  - xxd6752x
 sources:
 - document_id: 9k0yzd06
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 02:46:49+00'
   capture_id: 499298
   wayback_url: https://web.archive.org/web/20220121024649id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: xxd6752x
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-7
+  lang: sna
+  template: drupal
+  captured_at: '2022-05-16 23:16:38+00'
+  capture_id: 499328
+  wayback_url: https://web.archive.org/web/20220516231638id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-results-2000-01-01-7
+  sha256: ac8186d1ecef7344a4429e45aef237ca4d75a78a28101f364e711f3c8a008f5d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9k0yzd06
   capture_id: 499298

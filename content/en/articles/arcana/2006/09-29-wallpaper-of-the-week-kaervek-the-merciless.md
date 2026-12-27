@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 14:03:39+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vhweq904
 sources:
 - document_id: p5sghs5k
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-kaervek-merciless-2006-09-29
@@ -50,19 +52,46 @@ sources:
   captured_at: '2022-07-06 14:03:39+00'
   capture_id: 219582
   wayback_url: https://web.archive.org/web/20220706140339id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-kaervek-merciless-2006-09-29
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: p5sghs5k
-  capture_id: 219582
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-kaervek-merciless-2006-09-29
-  wayback_url: https://web.archive.org/web/20220706140339id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-kaervek-merciless-2006-09-29
-  captured_at: '2022-07-06 14:03:39+00'
-  template: drupal
   sha256: f2c12ac7ba3d35c008d89715d541f3254a17982312afc131fbbaeb86f2a26e9d
-render_recovery: []
+- document_id: vhweq904
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1174
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1174
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:29:57+00'
+  capture_id: 733776
+  wayback_url: https://web.archive.org/web/20130905202957id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1174
+- document_id: vhweq904
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1174
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1174
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-12 00:26:21+00'
+  capture_id: 1850983
+  wayback_url: https://web.archive.org/web/20080612002621id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1174
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: vhweq904
+  capture_id: 1850983
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1174
+  wayback_url: https://web.archive.org/web/20080612002621id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1174
+  captured_at: '2008-06-12 00:26:21+00'
+  template: classic_asp
+  sha256: f8412c5564da17a8c38aeaa11777a72b992ceb08770b0aa7e72f19fe1b952741
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Kaervek_the_Merciless')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Kaervek the Merciless
+  occurrences: 2
 ---
 T this week's desktop wallpaper is rk post's **[Kaervek the Merciless](https://web.archive.org/web/20060929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kaervek+the+Merciless)** from the *Time Spiral* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KaervektheMerciless_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KaervektheMerciless_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KaervektheMerciless_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_KaervektheMerciless_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Kaervek the Merciless" src="https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20060929000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/22/ef/22ef01500be06cfe7fc7d9eeb9571fea59632250a45eff2498f72bcaaa04d910.jpg"><img alt="Kaervek the Merciless (1280x1024)" src="https://i.ormos.uk/3e/f0/3ef0d4304ec01abc6230cfc48a2fac66aee15dd0b4886ea74fedccccb1c7e5a5.jpg"></a><br><a href="https://i.ormos.uk/22/ef/22ef01500be06cfe7fc7d9eeb9571fea59632250a45eff2498f72bcaaa04d910.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/35/8b/358beb1424d5530bd36ae9c8dd592af40955b479230bed3c4895bdafb92054e4.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/0d/2e/0d2e2e0d01d812b248b2c662afb52ae62709b109c6dc8fb8e4a9e76c49dc857d.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Kaervek the Merciless" src="https://i.ormos.uk/89/45/8945d16cdea0fc22f1b9e4517967ec5f73e3895c062599e977974aaf8ece0989.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01
     captured_at: '2021-12-08 04:22:41+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - fb7jbtjv
 sources:
 - document_id: 1p08redk
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-12-08 04:22:41+00'
   capture_id: 459742
   wayback_url: https://web.archive.org/web/20211208042241id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01
-source_selection: The catalog's primary source rendered.
+- document_id: fb7jbtjv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01-0
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 23:50:32+00'
+  capture_id: 459744
+  wayback_url: https://web.archive.org/web/20220930235032id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93berlin-round-11-elves-battle-pink-robots-2008-11-01-0
+  sha256: 58086a96afe66247275645fac4231ee0eaa748a20ab6bcd137da571c6e43e9c7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1p08redk
   capture_id: 459742

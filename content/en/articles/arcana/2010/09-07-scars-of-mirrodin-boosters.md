@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-16 05:06:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z6w3dfnt
 sources:
 - document_id: 6gth0k6k
   url: https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-boosters-2010-09-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-16 05:06:52+00'
   capture_id: 191146
   wayback_url: https://web.archive.org/web/20220516050652id_/https://magic.wizards.com/en/articles/archive/arcana/scars-mirrodin-boosters-2010-09-07
-source_selection: The catalog's primary source rendered.
+- document_id: z6w3dfnt
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/532
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/532
+  lang: en
+  template: aspx
+  captured_at: '2010-12-11 17:01:01+00'
+  capture_id: 362261
+  wayback_url: https://web.archive.org/web/20101211170101id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/532
+  sha256: a64e605e5d09b011a8da35e524edd53ad32d02872248b8a275d4dbb89a9fa610
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6gth0k6k
   capture_id: 191146

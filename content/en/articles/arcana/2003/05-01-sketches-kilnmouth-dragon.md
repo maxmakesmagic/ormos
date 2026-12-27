@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:11:42+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 4yyv102b
 sources:
 - document_id: 1r74g81h
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/337
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:11:42+00'
   capture_id: 1876482
   wayback_url: https://web.archive.org/web/20080503191142id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/337
-source_selection: The catalog's primary source rendered.
+- document_id: 4yyv102b
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-kilnmouth-dragon-2003-05-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-kilnmouth-dragon-2003-05-01
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 00:14:20+00'
+  capture_id: 213176
+  wayback_url: https://web.archive.org/web/20220626001420id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-kilnmouth-dragon-2003-05-01
+  sha256: 514356d61c2644bdc7ddea2271eaf4b61d992f71e82a28186bec49f426b39028
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1r74g81h
   capture_id: 1876482
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at Kilnmouth Dragon, the enormous Amplifying, firebreathing Dragon from *Legions*. The card was illustrated by Carl Critchlow.
+This week's "Sketches" looks at [Kilnmouth Dragon](https://web.archive.org/web/20030501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon), the enormous Amplifying, firebreathing Dragon from *Legions*. The card was illustrated by Carl Critchlow.
 
 ### 1\. Art Description
 
@@ -84,7 +95,7 @@ These are the instructions given to the artist. The card was originally called "
 
 ### 2\. Sketch
 
-Here is Carl's first pass at what would become Kilnmouth Dragon: 
+Here is Carl's first pass at what would become [Kilnmouth Dragon](https://web.archive.org/web/20030501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kilnmouth+Dragon):
 
 ![Kilnmouth Dragon first draft](https://i.ormos.uk/dd/30/dd3068348836175f96c766abc8f49d408fc2e34ce59bcada1e029a19d974b40a.jpg)
 

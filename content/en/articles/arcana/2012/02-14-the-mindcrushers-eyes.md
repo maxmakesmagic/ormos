@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-18 08:26:36+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - k0ctwmrj
 sources:
 - document_id: 0eh9e1c9
   url: https://magic.wizards.com/en/articles/archive/arcana/mindcrushers-eyes-2012-02-14
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-18 08:26:36+00'
   capture_id: 182235
   wayback_url: https://web.archive.org/web/20220818082636id_/https://magic.wizards.com/en/articles/archive/arcana/mindcrushers-eyes-2012-02-14
-source_selection: The catalog's primary source rendered.
+- document_id: k0ctwmrj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/907
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/907
+  lang: en
+  template: aspx
+  captured_at: '2013-05-07 07:48:40+00'
+  capture_id: 377388
+  wayback_url: https://web.archive.org/web/20130507074840id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/907
+  sha256: 836a627e1b2800dda4166ebb7431dc5a92a0b45c35793d5308fdc952c93426b1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0eh9e1c9
   capture_id: 182235

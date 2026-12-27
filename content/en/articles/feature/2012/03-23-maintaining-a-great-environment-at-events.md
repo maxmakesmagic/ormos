@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-23 18:29:40+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zqvkz7wn
 sources:
 - document_id: 8351k221
   url: https://magic.wizards.com/en/articles/archive/feature/maintaining-great-environment-events-2012-03-23
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-23 18:29:40+00'
   capture_id: 644261
   wayback_url: https://web.archive.org/web/20220523182940id_/https://magic.wizards.com/en/articles/archive/feature/maintaining-great-environment-events-2012-03-23
-source_selection: The catalog's primary source rendered.
+- document_id: zqvkz7wn
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/03232012a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/03232012a
+  lang: en
+  template: aspx
+  captured_at: '2014-05-21 23:33:39+00'
+  capture_id: 660102
+  wayback_url: https://web.archive.org/web/20140521233339id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/03232012a
+  sha256: 34fd8e97a002b4d39ec764a61bc3ae7cb3c805fc3aa0698220f7f168a702db5e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8351k221
   capture_id: 644261

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-19 15:26:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - n91kfctp
 sources:
 - document_id: d1xm1nqb
   url: https://magic.wizards.com/en/articles/archive/feature/magic-2011-product-section-2010-07-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-19 15:26:05+00'
   capture_id: 641373
   wayback_url: https://web.archive.org/web/20220119152605id_/https://magic.wizards.com/en/articles/archive/feature/magic-2011-product-section-2010-07-07
-source_selection: The catalog's primary source rendered.
+- document_id: n91kfctp
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/98a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/98a
+  lang: en
+  template: aspx
+  captured_at: '2010-10-12 13:08:13+00'
+  capture_id: 605822
+  wayback_url: https://web.archive.org/web/20101012130813id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/98a
+  sha256: ec5c76704e849dea4f861f530523bfa7cce51870bd6f5bb577002dd3badfd08e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d1xm1nqb
   capture_id: 641373

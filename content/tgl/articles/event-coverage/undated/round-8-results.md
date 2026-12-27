@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-1
     captured_at: '2022-01-21 03:43:10+00'
     rule: meta.og_title
+  duplicate_sources:
+  - k6qqff72
 sources:
 - document_id: f2sn00d1
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:43:10+00'
   capture_id: 567949
   wayback_url: https://web.archive.org/web/20220121034310id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: k6qqff72
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-7
+  lang: tgl
+  template: drupal
+  captured_at: '2022-05-28 17:28:20+00'
+  capture_id: 567970
+  wayback_url: https://web.archive.org/web/20220528172820id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-results-2000-01-01-7
+  sha256: aabf0d87a77e16c91b6c502b81d354e5c5a17b5829553e7780d684274cc446e4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: f2sn00d1
   capture_id: 567949

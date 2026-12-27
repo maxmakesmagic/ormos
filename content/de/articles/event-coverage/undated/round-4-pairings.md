@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-11
     captured_at: '2022-05-19 02:27:13+00'
     rule: meta.og_title
+  duplicate_sources:
+  - zfcjk663
 sources:
 - document_id: 67x8khae
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-11
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-19 02:27:13+00'
   capture_id: 531513
   wayback_url: https://web.archive.org/web/20220519022713id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: zfcjk663
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-4
+  lang: de
+  template: drupal
+  captured_at: '2022-05-27 02:14:49+00'
+  capture_id: 531531
+  wayback_url: https://web.archive.org/web/20220527021449id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-pairings-2000-01-01-4
+  sha256: 196e1542f035f1bc4f8f616efec43fa86aa566f9f2db4c6e77c1b6a50b454ea7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 67x8khae
   capture_id: 531513

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29-0
     captured_at: '2022-05-22 04:29:53+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - zg5g7k5w
 sources:
 - document_id: h4m340t7
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-22 04:29:53+00'
   capture_id: 451257
   wayback_url: https://web.archive.org/web/20220522042953id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: zg5g7k5w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 02:30:41+00'
+  capture_id: 451256
+  wayback_url: https://web.archive.org/web/20220117023041id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-results-2012-08-29
+  sha256: 32483fd22e2b7a426215814a637b388c3d4113f48237b31149d254d23d6a367a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h4m340t7
   capture_id: 451257

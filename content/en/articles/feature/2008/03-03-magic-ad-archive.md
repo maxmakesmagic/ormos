@@ -152,7 +152,7 @@ In 1998 came a new series of ads that was less concerned with broad appeal than 
 
 ### Bob from Accounting
 
-Fun fact: In the "Bob from Accounting" ad—previously featured [here](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting-2) as a slightly less convenient 6.7 MB zipped file—the player on the right in the test game is played by Brian Selden, the 1998 **Magic** World Champion.
+Fun fact: In the "Bob from Accounting" ad—previously featured [here](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting) as a slightly less convenient 6.7 MB zipped file—the player on the right in the test game is played by Brian Selden, the 1998 **Magic** World Champion.
 
 Several of these ads were quite popular among **Magic** players at the time, and two of the characters were enduring enough to warrant their own cards in the never-completed *Unglued 2*. By the time *Unhinged* was released, it had been so long since these ads aired that the jokes no longer seemed timely enough, and the cards were shelved. Art, however, had already been commissioned, serving as a sort of monument to these iconic (and, in the case of Poodle Boy, downright creepy) characters:
 

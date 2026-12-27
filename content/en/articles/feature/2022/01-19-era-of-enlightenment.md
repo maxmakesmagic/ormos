@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2022-01-31 03:31:35+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - k0sdywc3
 sources:
 - document_id: 0kj8pj30
   url: https://magic.wizards.com/en/articles/archive/feature/era-enlightenment-2022-01-19
@@ -59,7 +61,16 @@ sources:
   captured_at: '2022-01-20 17:00:40+00'
   capture_id: 623209
   wayback_url: https://web.archive.org/web/20220120170040id_/https://magic.wizards.com//en/articles/archive/feature/era-enlightenment-2022-01-19
-source_selection: The catalog's primary source rendered.
+- document_id: k0sdywc3
+  url: https://magic.wizards.com/en/news/feature/era-enlightenment-2022-01-19
+  page_key: magic.wizards.com/en/news/feature/era-enlightenment-2022-01-19
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:49:44+00'
+  capture_id: 183581
+  wayback_url: https://web.archive.org/web/20240518014944id_/https://magic.wizards.com/en/news/feature/era-enlightenment-2022-01-19
+  sha256: 9ace64fbe52ef3fd36090e719abbf84dbe0c3062ce4a6f0e7fe332d403607a0e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0kj8pj30
   capture_id: 623210

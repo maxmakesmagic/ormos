@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-29 09:41:36+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rwnpd3je
 sources:
 - document_id: 5gf7epem
   url: https://magic.wizards.com/en/articles/archive/feature/ravens-eye-part-1-2010-06-17-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-29 09:41:36+00'
   capture_id: 661359
   wayback_url: https://web.archive.org/web/20220529094136id_/https://magic.wizards.com/en/articles/archive/feature/ravens-eye-part-1-2010-06-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: rwnpd3je
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/95a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/95a
+  lang: en
+  template: aspx
+  captured_at: '2010-09-25 17:30:27+00'
+  capture_id: 605620
+  wayback_url: https://web.archive.org/web/20100925173027id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/95a
+  sha256: 8864a1ec5daea227d610da576f9a584f0bc1f7335a0ddf9c1fddf8140fb77801
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5gf7epem
   capture_id: 661359

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:23:42+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - m3bdg5q7
 sources:
 - document_id: fgh1fyrn
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1082
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:14:24+00'
   capture_id: 1849245
   wayback_url: https://web.archive.org/web/20080616121424id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1082
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: m3bdg5q7
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-pit-dragon-2006-05-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-pit-dragon-2006-05-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-25 05:13:11+00'
+  capture_id: 219669
+  wayback_url: https://web.archive.org/web/20211025051311id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-pit-dragon-2006-05-19
+  sha256: 8597becb8b6ca60704818fe34e86ac5496ceef6e17adb9c3c6ae11ff8d0cdbd8
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: fgh1fyrn
   capture_id: 1849245
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Kev Walker's **Rakdos Pit Dragon** from the *Dissension* set. Enjoy.
+T this week's desktop wallpaper is Kev Walker's **[Rakdos Pit Dragon](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon)** from the *Dissension* set. Enjoy.
 
   
 

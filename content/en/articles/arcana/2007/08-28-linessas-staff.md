@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:46:42+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - tfx25rsj
 sources:
 - document_id: ceanzq3d
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1407
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:46:42+00'
   capture_id: 1856053
   wayback_url: https://web.archive.org/web/20080503184642id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1407
-source_selection: The catalog's primary source rendered.
+- document_id: tfx25rsj
+  url: https://magic.wizards.com/en/articles/archive/linessas-staff-2007-08-28
+  page_key: magic.wizards.com/en/articles/archive/linessas-staff-2007-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-08-26 21:02:30+00'
+  capture_id: 755630
+  wayback_url: https://web.archive.org/web/20220826210230id_/https://magic.wizards.com/en/articles/archive/linessas-staff-2007-08-28
+  sha256: 6402a1d2a32d922f350a034872ace0ee24caaf5966a717383a3aac2b160a82d4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ceanzq3d
   capture_id: 1856053
@@ -90,7 +101,7 @@ Linessa is a descendant of Alexi, Zephyr Mage (or will be, when that possible fu
 
 <figure class="card-frame"><a><img alt="Alexi, Zephyr Mage" src="https://i.ormos.uk/ff/11/ff115c6974f0e532c8c77be17a1efa01145824ae054709eb58ae655a49f5910e.jpg"></a></figure>
 
-Also note the building in the background of Linessa's art. That's part of [Tolaria West](/en/articles/arcana/2007/05-30-tolaria-west), a new mystical academy built among the storm-swept Spice Islands of Dominaria (since the old [Academy was destroyed](https://i.ormos.uk/5d/e9/5de9e52d0ebecc231256b30473c6e80aa639d80517c758740754ea98a2289922.jpg)). Linessa could be very useful in helping the fledgling academy face initial obstacles. Seriously, someone with some mastery of wind magic needs to do something about those [acid rainstorms](/en/articles/arcana/2007/03-12-blues-slag-islands-2)...
+Also note the building in the background of Linessa's art. That's part of [Tolaria West](/en/articles/arcana/2007/05-30-tolaria-west), a new mystical academy built among the storm-swept Spice Islands of Dominaria (since the old [Academy was destroyed](https://i.ormos.uk/5d/e9/5de9e52d0ebecc231256b30473c6e80aa639d80517c758740754ea98a2289922.jpg)). Linessa could be very useful in helping the fledgling academy face initial obstacles. Seriously, someone with some mastery of wind magic needs to do something about those [acid rainstorms](/en/articles/arcana/2007/03-12-blues-slag-islands)...
 
 ![Tolaria_West_640](https://i.ormos.uk/e3/8b/e38bde824a449abb123a5a345d3c075943142b571d76988754fde916be03dfd6.jpg)  
 *Tolaria West art by Khang Le*

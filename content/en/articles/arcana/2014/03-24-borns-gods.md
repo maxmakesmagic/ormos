@@ -94,7 +94,7 @@ Karametra, God of Harvests | Art by [Eric Deschamps](https://web.archive.org/web
 
 Mogis, God of Slaughter | Art by [Peter Mohrbacher](https://web.archive.org/web/20140324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22Peter%20Mohrbacher%22])
 
-[Phenax, God of Deception wallpaper.](/en/articles/wallpapers/2014/02-05-wallpaper-of-the-week-phenax-god-of-deception-2)
+[Phenax, God of Deception wallpaper.](/en/articles/wallpapers/2014/02-05-wallpaper-of-the-week-phenax-god-of-deception)
 
 ![](https://i.ormos.uk/6a/a6/6aa652e0e220610351480e48a6bae911153759ea995cade595f0089b8f58d85c.jpg) 
 

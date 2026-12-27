@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-03-08 19:17:02+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - yf7a44ny
 sources:
 - document_id: 7vbqmy9z
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/675
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:17:58+00'
   capture_id: 1901516
   wayback_url: https://web.archive.org/web/20080503201758id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/675
-source_selection: The catalog's primary source rendered.
+- document_id: yf7a44ny
+  url: https://magic.wizards.com/en/articles/archive/arcana/betrayers-kamigawa-logo-2004-10-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/betrayers-kamigawa-logo-2004-10-21
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 00:56:02+00'
+  capture_id: 153476
+  wayback_url: https://web.archive.org/web/20211018005602id_/https://magic.wizards.com/en/articles/archive/arcana/betrayers-kamigawa-logo-2004-10-21
+  sha256: d3752600abf14959d97cf980f0164a0a75cb4f2e2eaa73b9c1341d0c2ba2464e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7vbqmy9z
   capture_id: 760611

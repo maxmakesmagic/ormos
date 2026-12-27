@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/magic-meets-dd-2002-12-24
     captured_at: '2021-10-16 04:16:36+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - zxmvbz2p
 sources:
 - document_id: andw3nx4
   url: https://magic.wizards.com/en/articles/archive/magic-meets-dd-2002-12-24
@@ -42,22 +44,43 @@ sources:
   captured_at: '2021-10-16 04:16:36+00'
   capture_id: 775460
   wayback_url: https://web.archive.org/web/20211016041636id_/https://magic.wizards.com/en/articles/archive/magic-meets-dd-2002-12-24
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: andw3nx4
-  capture_id: 775460
-  url: https://magic.wizards.com/en/articles/archive/magic-meets-dd-2002-12-24
-  wayback_url: https://web.archive.org/web/20211016041636id_/https://magic.wizards.com/en/articles/archive/magic-meets-dd-2002-12-24
-  captured_at: '2021-10-16 04:16:36+00'
-  template: drupal
   sha256: 709eafd145edf4fc3304aa461491ff0f336f562e59d659fde1e2db254df4e78e
-render_recovery: []
+- document_id: zxmvbz2p
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/255
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/255
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:04:19+00'
+  capture_id: 1869565
+  wayback_url: https://web.archive.org/web/20080503190419id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/255
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: zxmvbz2p
+  capture_id: 1869565
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/255
+  wayback_url: https://web.archive.org/web/20080503190419id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/255
+  captured_at: '2008-05-03 19:04:19+00'
+  template: classic_asp
+  sha256: 74ba74d5cdb2a1089cae08ed9469bd06f8c9fbd1d8adef1a5a26e8cf01572656
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('The_Lady_of_the_Mountain')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - The Lady of the Mountain
+  occurrences: 1
 ---
+* * *
+
 *This Arcana first appeared on March 8, 2002.*
+
+* * *
 
 *Legends* designer Steve Conard writes:
 
-> I wanted to provide stats for one of the Legend characters out of my **Dungeons & Dragons** campaign for this week’s dedication to the *Legends* set. [The Lady of the Mountain](https://web.archive.org/web/20021224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Lady+of+the+Mountain) was the most up-to-date character, so I decided to use her. When I looked at her stats, I realized they were mostly gibberish. Until the release of the new **D&D** rules, the gaming group I hang out with played a hybrid, over-engineered **Dungeons & Dragons**-style game. We called it **D&D**, it was based on **D&D**, we used **D&D** terminology, but it wasn’t quite **D&D**. I don’t want to go into our gaming philosophy here, that would take entirely too long (if you ever read the *Primal Order* game system you will get a good sense of it). The reason I’m mentioning this is because the stats on the Lady of the Mountain are pretty impressive and over-the-top. I debated making up new stats, but that’s not what people want to see, so I kept her real ones. No one would easily understand our "personalized" system so we (Cliff "CJ" Jones and I) converted her to today's **D&D** rules (and liberally "bent" a few of them -- necessary when converting a character of this power level).
+> I wanted to provide stats for one of the Legend characters out of my **Dungeons & Dragons** campaign for this week’s dedication to the *Legends* set. The Lady of the Mountain was the most up-to-date character, so I decided to use her. When I looked at her stats, I realized they were mostly gibberish. Until the release of the new **D&D** rules, the gaming group I hang out with played a hybrid, over-engineered **Dungeons & Dragons**-style game. We called it **D&D**, it was based on **D&D**, we used **D&D** terminology, but it wasn’t quite **D&D**. I don’t want to go into our gaming philosophy here, that would take entirely too long (if you ever read the *Primal Order* game system you will get a good sense of it). The reason I’m mentioning this is because the stats on the Lady of the Mountain are pretty impressive and over-the-top. I debated making up new stats, but that’s not what people want to see, so I kept her real ones. No one would easily understand our "personalized" system so we (Cliff "CJ" Jones and I) converted her to today's **D&D** rules (and liberally "bent" a few of them -- necessary when converting a character of this power level).
 > 
 > We are currently playing solely with the new **D&D** rules. The system is so good, why should we play anything else? The power gamer in me can’t wait until the *Epic Level Handbook* and *Deities and Demigods* is released. I already peeked at the manuscripts; I couldn’t help myself. While most of the "unfamiliar" material below (including the magic items) was self-generated and specific to my campaign, some of it was taken from those as-yet-unreleased books. Shhh... Don’t tell anyone.
 
@@ -66,9 +89,11 @@ render_recovery: []
 Female Human  
  25th-Level Epic Fighter, 26th-Level Sorcerer, 20th-Level Epic Spellsword
 
-<table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td><b>STR</b></td>&#10;			<td>22(+6) (+4 <i>Belt of the Worldly</i>)</td>&#10;		</tr><tr><td><b>DEX</b></td>&#10;			<td>28(+9) (+6 <i>boots of swiftness</i>)</td>&#10;		</tr><tr><td><b>CON</b></td>&#10;			<td>27(+8) (+4 <i>Belt of the Worldly</i>)</td>&#10;		</tr><tr><td><b>INT</b></td>&#10;			<td>19(+4)</td>&#10;		</tr><tr><td><b>WIS</b></td>&#10;			<td>21(+5)</td>&#10;		</tr><tr><td><b>CHA</b></td>&#10;			<td>20(+5)</td>&#10;		</tr></tbody></table>
+![](https://i.ormos.uk/be/c8/bec8808e59ea8d2320e47e0cb6ea2ff320e4c932d04318df54e20222dc2bf593.jpg)
 
-<table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td>Fort Save:</td>&#10;			<td>+64 (+11 base, +26 epic, +15 <i>Gauntlets of the Saurian Warlord</i>, +12 resistance)</td>&#10;		</tr><tr><td>Ref Save:</td>&#10;			<td>+50 (+9 base, +26 epic, +12 resistance)</td>&#10;		</tr><tr><td>Will Save:</td>&#10;			<td>+47 (+9 base, +26 epic, +12 resistance)</td>&#10;		</tr><tr><td>Alignment:</td>&#10;			<td>LN (E)</td>&#10;		</tr><tr><td>Speed:</td>&#10;			<td>60 ft. (<i>boots of swiftness</i>)</td>&#10;		</tr><tr><td>Size:</td>&#10;			<td>Medium-size</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>STR</b></td>&#10;<td>22(+6) (+4 <i>Belt of the Worldly</i>)</td>&#10;</tr>&#10;<tr><td><b>DEX</b></td>&#10;<td>28(+9) (+6 <i>boots of swiftness</i>)</td>&#10;</tr>&#10;<tr><td><b>CON</b></td>&#10;<td>27(+8) (+4 <i>Belt of the Worldly</i>)</td>&#10;</tr>&#10;<tr><td><b>INT</b></td>&#10;<td>19(+4)</td>&#10;</tr>&#10;<tr><td><b>WIS</b></td>&#10;<td>21(+5)</td>&#10;</tr>&#10;<tr><td><b>CHA</b></td>&#10;<td>20(+5)</td>&#10;</tr>&#10;</tbody></table>
+
+<table><tbody><tr><td>Fort Save:</td>&#10;<td>+64 (+11 base, +26 epic, +15 <i>Gauntlets of the Saurian Warlord</i>, +12 resistance)</td>&#10;</tr>&#10;<tr><td>Ref Save:</td>&#10;<td>+50 (+9 base, +26 epic, +12 resistance)</td>&#10;</tr>&#10;<tr><td>Will Save:</td>&#10;<td>+47 (+9 base, +26 epic, +12 resistance)</td>&#10;</tr>&#10;<tr><td>Alignment: </td>&#10;<td>LN (E)</td>&#10;</tr>&#10;<tr><td>Speed: </td>&#10;<td>60 ft. (<i>boots of swiftness</i>)</td>&#10;</tr>&#10;<tr><td>Size: </td>&#10;<td>Medium-size</td>&#10;</tr>&#10;</tbody></table>
 
 **AC:** 59 (+9 DEX, +10 *Armor of Set*, +10 *Belt of the Worldy*, +10 natural armor, +10 deflection)  
 **HP:** 849 (25d10+26d4+20d8+568)
@@ -106,7 +131,7 @@ Melee Attack +50/+45/+40/+35 (+18/+13/+8/+3, +6 STR,+26 epic)
 **Spellsword Abilities**  
 **Channel Spell:** Once per day as a free action, the spellsword can cast a spell through her weapon (melee or ranged) as she attacks with it. This is a supernatural ability. The channeled spell counts against the spellsword’s normal daily limit and must specify a target. Thus, sleep is not eligible since it does not affect a “target creature.” The maximum allowable spell level increases as noted below.
 
-<table><tbody><tr><td><b>Channel Spell</b></td>&#10;			<td><b>Maximum Spell Level</b></td>&#10;		</tr><tr><td>VI</td>&#10;			<td>6th</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>Channel Spell</b></td>&#10;<td><b>Maximum Spell Level</b></td>&#10;</tr>&#10;<tr><td>VI</td>&#10;<td>6th</td>&#10;</tr>&#10;</tbody></table>
 
 If desired, the spellsword can cast two spells of one level lower or three spells of two levels lower. (A 0-level spell is treated as equivalent to a 1st-level spell for purposes of this ability.)  
  A channeled spell targets the creature hit by the spellsword’s weapon, which still gets a saving throw if the spell allows one. Even if a spell can target more than one creature, channeling it through the weapon limits its effect to the single opponent attacked. If the weapon attack misses, the channeled spell is wasted.  
@@ -115,8 +140,6 @@ If desired, the spellsword can cast two spells of one level lower or three spell
  The spellsword can store a (24) spells in her weapon equal to her level in this prestige class plus her Intelligence score. Cached spells are never accidentally lost during combat. If the weapon is ever broken, all the spells cached therein are immediately ruined.
 
 **Magical Items:**  
-  
-  
 
 *Ring of Freedom of Movement*  
   
@@ -131,8 +154,6 @@ If desired, the spellsword can cast two spells of one level lower or three spell
 *Eyes of the Eagle* (+5 to spot)
 
 *Sword of Divine Fury* (cosmic based artifact)  
-  
-  
 
 1.  +20 divine slaying long sword
 2.  Damage: 1d8+20
@@ -160,8 +181,6 @@ If desired, the spellsword can cast two spells of one level lower or three spell
 
 *Serpentine Armor of Set*  
  Description: snakeskin jumpsuit  
-  
-  
 
 1.  +8 leather armor
 2.  The armor protects the wearer from any combat weapon damage inflicted by enemies of the church of Set -- including paladins, clerics, creatures, minions, military machines, etc. DM discretion.
@@ -189,7 +208,7 @@ If desired, the spellsword can cast two spells of one level lower or three spell
      Range: 400 ft., Area: 10 ft. wide to 200 long
      A lightning bolt with the hue of yellow ichor. Targets who do not make their saving throw explode over a wide area -- 48d8 damage.
 
-    <table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td>Set save:</td>&#10;				<td>1st to 8th Level: DC 17</td>&#10;			</tr><tr><td> </td>&#10;				<td>9th to 14th Level: DC 15</td>&#10;			</tr><tr><td> </td>&#10;				<td>15th and higher: DC 13</td>&#10;			</tr></tbody></table>
+    <table><tbody><tr><td>Set save:</td>&#10;<td>1st to 8th Level: DC 17</td>&#10;</tr>&#10;<tr><td></td>&#10;<td>9th to 14th Level: DC 15</td>&#10;</tr>&#10;<tr><td></td>&#10;<td>15th and higher: DC 13</td>&#10;</tr>&#10;</tbody></table>
 
 9.  *Gray lightning*
      1/day DC: 40
@@ -216,8 +235,6 @@ If desired, the spellsword can cast two spells of one level lower or three spell
 3.  Should the owner be enclosed in an antimagic field or similar antimagic phenomenon the focus can power and thus allow the owner to cast spells. Treat the spells as if they were cast by a divine level creature, which are immune to mortal antimagics. This ability does not work on divine level antimagic sources.
 
 *elfin crystal*  
-  
-  
 
 An *elfin crystal* is a completely translucent small ice cube with a slight bluish tint that always produces a fine mist (e.g. dry ice). The crystal is very, very cold to the touch, but oddly, it is not uncomfortable to hold.
 

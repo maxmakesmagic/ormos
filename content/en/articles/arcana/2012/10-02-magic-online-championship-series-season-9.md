@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-06-01 19:17:13+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 372kexbd
 sources:
 - document_id: 2fr3acrm
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1072
@@ -50,20 +52,28 @@ sources:
   captured_at: '2013-06-01 19:17:13+00'
   capture_id: 334021
   wayback_url: https://web.archive.org/web/20130601191713id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1072
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 2fr3acrm
-  capture_id: 334021
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1072
-  wayback_url: https://web.archive.org/web/20130601191713id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1072
-  captured_at: '2013-06-01 19:17:13+00'
-  template: aspx
   sha256: abeaccf369d369d2921356c6f8d4d32a675ddd8eb5478dc97562a8a37e51484a
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/2sjAJQpSH0k
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+- document_id: 372kexbd
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-online-championship-series-season-9-2012-10-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-online-championship-series-season-9-2012-10-02
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 11:46:30+00'
+  capture_id: 178969
+  wayback_url: https://web.archive.org/web/20220626114630id_/https://magic.wizards.com/en/articles/archive/arcana/magic-online-championship-series-season-9-2012-10-02
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: 372kexbd
+  capture_id: 178969
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-online-championship-series-season-9-2012-10-02
+  wayback_url: https://web.archive.org/web/20220626114630id_/https://magic.wizards.com/en/articles/archive/arcana/magic-online-championship-series-season-9-2012-10-02
+  captured_at: '2022-06-26 11:46:30+00'
+  template: drupal
+  sha256: 559b8e480a9d528dc5e85892e291d34fb0cd0eef80c3ec256b4beeac027bcf66
+render_recovery: []
 ---
 Season 9 of the **Magic Online** Championship Series has just ended. And here's Rashad Miller with the wrap-up!
+
+![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/2sjAJQpSH0k)
+
+[](#)

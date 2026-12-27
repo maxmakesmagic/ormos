@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-28 09:02:32+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - bx4e5zq9
 sources:
 - document_id: a662chag
   url: https://magic.wizards.com/en/articles/archive/arcana/worldwake-booster-packs-2009-12-17
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-28 09:02:32+00'
   capture_id: 221381
   wayback_url: https://web.archive.org/web/20211128090232id_/https://magic.wizards.com/en/articles/archive/arcana/worldwake-booster-packs-2009-12-17
-source_selection: The catalog's primary source rendered.
+- document_id: bx4e5zq9
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/344
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/344
+  lang: en
+  template: aspx
+  captured_at: '2013-09-21 08:16:55+00'
+  capture_id: 357006
+  wayback_url: https://web.archive.org/web/20130921081655id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/344
+  sha256: 6b72ec6b3501459d7ddde5cc034694521d41d59188aaa971d869ad9bc266c9de
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a662chag
   capture_id: 221381

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28
     captured_at: '2022-05-16 22:07:20+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - v42ckgjs
 sources:
 - document_id: c0m4wnr6
   url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-16 22:07:20+00'
   capture_id: 589015
   wayback_url: https://web.archive.org/web/20220516220720id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28
-source_selection: The catalog's primary source rendered.
+- document_id: v42ckgjs
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28-0
+  lang: dan
+  template: drupal
+  captured_at: '2021-10-17 09:26:41+00'
+  capture_id: 589016
+  wayback_url: https://web.archive.org/web/20211017092641id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2007-10-28-0
+  sha256: de63e18df5d7d0e882cf10027d4202c2208e0d6a2d607afec1994203ee75085f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: c0m4wnr6
   capture_id: 589015

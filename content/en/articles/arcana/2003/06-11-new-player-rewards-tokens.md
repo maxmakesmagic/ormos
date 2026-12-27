@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:14:19+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r7x1c5g9
 sources:
 - document_id: bp03910c
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/366
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:14:19+00'
   capture_id: 1878786
   wayback_url: https://web.archive.org/web/20080503191419id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/366
-source_selection: The catalog's primary source rendered.
+- document_id: r7x1c5g9
+  url: https://magic.wizards.com/en/articles/archive/arcana/new-player-rewards-tokens-2003-06-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/new-player-rewards-tokens-2003-06-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:05:57+00'
+  capture_id: 186039
+  wayback_url: https://web.archive.org/web/20220628100557id_/https://magic.wizards.com/en/articles/archive/arcana/new-player-rewards-tokens-2003-06-11
+  sha256: b3841a567876665fc149c65ac85cf38df089bb856c1402c9b49583f4645d21ed
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: bp03910c
   capture_id: 1878786
@@ -85,8 +96,8 @@ Two new tokens have been created for the Magic Player Rewards program, and those
 
 ![Bear and Goblin tokens](https://i.ormos.uk/87/9b/879b7cf141d1401d54354f3f3899f668390b8c8b952c50e53e6ba7fbc1b3f0be.jpg)
 
-The first is an *Onslaught* Bear token by Glen Angus. It is mainly for use with the card Words of Wilding.
+The first is an *Onslaught* Bear token by Glen Angus. It is mainly for use with the card [Words of Wilding](https://web.archive.org/web/20030611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Wilding).
 
-The second is a *Legions* Goblin token by Darrell Riche. It is mainly for use with the card Warbreak Trumpeter.
+The second is a *Legions* Goblin token by Darrell Riche. It is mainly for use with the card [Warbreak Trumpeter](https://web.archive.org/web/20030611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warbreak+Trumpeter).
 
 You can click on the logo at the top of the page for more info on the Player Rewards Program.

@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-09-25 08:09:00+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  duplicate_sources:
+  - z0mkdmh1
 sources:
 - document_id: aqmggec1
   url: https://magic.wizards.com/en/articles/archive/walking-planes-episode-26-spotlightevent
@@ -53,7 +55,24 @@ sources:
   captured_at: '2022-09-25 08:09:00+00'
   capture_id: 1228950
   wayback_url: https://web.archive.org/web/20220925080900id_/https://magic.wizards.com/en/articles/archive/walking-planes-episode-26-spotlightevent
-source_selection: The catalog's primary source rendered.
+- document_id: z0mkdmh1
+  url: https://magic.wizards.com/en/articles/archive/feature/walking-planes-episode-26-spotlight-2014-08-15
+  page_key: magic.wizards.com/en/articles/archive/feature/walking-planes-episode-26-spotlight-2014-08-15
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 18:41:01+00'
+  capture_id: 689962
+  wayback_url: https://web.archive.org/web/20211206184101id_/https://magic.wizards.com/en/articles/archive/feature/walking-planes-episode-26-spotlight-2014-08-15
+  sha256: 1ac5281c2e3ec6e02dc72569cfd659d1ad4e83d29a3512ba76180974784acc76
+- document_id: z0mkdmh1
+  url: http://magic.wizards.com/en/articles/archive/walking-planes-episode-26-spotlight-2014-08-15
+  page_key: magic.wizards.com/en/articles/archive/walking-planes-episode-26-spotlight-2014-08-15
+  lang: en
+  template: drupal
+  captured_at: '2014-08-17 22:11:04+00'
+  capture_id: 1228948
+  wayback_url: https://web.archive.org/web/20140817221104id_/http://magic.wizards.com/en/articles/archive/walking-planes-episode-26-spotlight-2014-08-15
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: aqmggec1
   capture_id: 1228950

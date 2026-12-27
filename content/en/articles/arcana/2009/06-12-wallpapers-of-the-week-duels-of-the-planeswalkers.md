@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-08 07:16:27+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xhpc2r4w
 sources:
 - document_id: 81qz477t
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-duels-planeswalkers-2009-06-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-08 07:16:27+00'
   capture_id: 219800
   wayback_url: https://web.archive.org/web/20211208071627id_/https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-duels-planeswalkers-2009-06-12
-source_selection: The catalog's primary source rendered.
+- document_id: xhpc2r4w
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/210
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/210
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:44:28+00'
+  capture_id: 352664
+  wayback_url: https://web.archive.org/web/20130905194428id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/210
+  sha256: 7ef6332f128f155b972ace0eb7dc0d95801e25a26e2bb800a860a0bec5fe2ed8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 81qz477t
   capture_id: 219800

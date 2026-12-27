@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-15 01:41:04+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - nh9s1es8
 sources:
 - document_id: a7k00vd8
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/157
@@ -50,22 +52,29 @@ sources:
   captured_at: '2010-01-15 01:41:04+00'
   capture_id: 345385
   wayback_url: https://web.archive.org/web/20100115014104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/157
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: a7k00vd8
-  capture_id: 345385
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/157
-  wayback_url: https://web.archive.org/web/20100115014104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/157
-  captured_at: '2010-01-15 01:41:04+00'
-  template: aspx
   sha256: 3a22ba8a01dd4e2ea357a3146d6aea1e02048310b64b6f5d45cebe3d7b69a660
+- document_id: nh9s1es8
+  url: https://magic.wizards.com/en/articles/archive/arcana/igoogle-themes-2009-03-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/igoogle-themes-2009-03-31
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:50:17+00'
+  capture_id: 170969
+  wayback_url: https://web.archive.org/web/20211204115017id_/https://magic.wizards.com/en/articles/archive/arcana/igoogle-themes-2009-03-31
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: nh9s1es8
+  capture_id: 170969
+  url: https://magic.wizards.com/en/articles/archive/arcana/igoogle-themes-2009-03-31
+  wayback_url: https://web.archive.org/web/20211204115017id_/https://magic.wizards.com/en/articles/archive/arcana/igoogle-themes-2009-03-31
+  captured_at: '2021-12-04 11:50:17+00'
+  template: drupal
+  sha256: 0b8784225a6f30539afc22da68711c4520f3e61f23eca973895d75b425d17668
 render_recovery: []
 ---
-Google just launched its gaming themes for iGoogle, and **Magic: The Gathering** is one of the 25 featured games! You can see the cool stuff [right here](https://web.archive.org/web/20090331000000/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.google.com/help/ig/gaming/#mtg&origin=).
+Google just launched its gaming themes for iGoogle, and **Magic: The Gathering** is one of the 25 featured games! You can see the cool stuff [right here](http://www.google.com/help/ig/gaming/#mtg).
 
-![](https://i.ormos.uk/5c/8a/5c8aca0465ec3d21d3a6404d76ea1ca0dd0d4337a4296f6c635d0cd85bc3d2f3.jpg) 
-
-  
+![](https://i.ormos.uk/5c/8a/5c8aca0465ec3d21d3a6404d76ea1ca0dd0d4337a4296f6c635d0cd85bc3d2f3.jpg)\
 
 The themes change depending on the time of day, and there are twelve different themes. They feature artwork from **Magic**'s planeswalkers and giant monsters and there are even some preview images from *Alara Reborn*!
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:40:30+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 741ykncg
 sources:
 - document_id: 6f83kxft
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1306
@@ -50,62 +52,36 @@ sources:
   captured_at: '2008-05-03 18:40:30+00'
   capture_id: 1853389
   wayback_url: https://web.archive.org/web/20080503184030id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1306
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6f83kxft
-  capture_id: 1853389
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1306
-  wayback_url: https://web.archive.org/web/20080503184030id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1306
-  captured_at: '2008-05-03 18:40:30+00'
-  template: classic_asp
   sha256: cee62cb3d00a7e7c53ef4c387fd8194a37223b31241da6889eeda84f062e8db1
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Saltfield_Recluse')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Saltfield Recluse
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sanctum_Custodian')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sanctum Custodian
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Merfolk_Thaumaturgist')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Merfolk Thaumaturgist
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Samite_Healer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Samite Healer
-  occurrences: 1
+- document_id: 741ykncg
+  url: https://magic.wizards.com/en/articles/archive/saltfield-time-wizard-2007-04-05
+  page_key: magic.wizards.com/en/articles/archive/saltfield-time-wizard-2007-04-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 18:11:59+00'
+  capture_id: 1162499
+  wayback_url: https://web.archive.org/web/20220123181159id_/https://magic.wizards.com/en/articles/archive/saltfield-time-wizard-2007-04-05
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 741ykncg
+  capture_id: 1162499
+  url: https://magic.wizards.com/en/articles/archive/saltfield-time-wizard-2007-04-05
+  wayback_url: https://web.archive.org/web/20220123181159id_/https://magic.wizards.com/en/articles/archive/saltfield-time-wizard-2007-04-05
+  captured_at: '2022-01-23 18:11:59+00'
+  template: drupal
+  sha256: 0bc3805cfdd3e122d747d4593efc7e94be72b912c46e6b02470756bbf39a630f
+render_recovery: []
 ---
-* * *
+The card [Saltfield Recluse](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saltfield+Recluse) was designed to be a throwback to *Urza's Saga's* [Sanctum Custodian](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian). Instead of preventing damage, it reduces power, which lets it interact better with [power/toughness switching cards](/en/articles/arcana/2007/01-24-power-toughness-switching) such as [Merfolk Thaumaturgist](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Thaumaturgist). Render a creature powerless, then flip that zero around to the toughness half of the slash—die, 2-power guy!
 
-The card Saltfield Recluse was designed to be a throwback to *Urza's Saga's* Sanctum Custodian. Instead of preventing damage, it reduces power, which lets it interact better with [power/toughness switching cards](/en/articles/arcana/2007/01-24-power-toughness-switching) such as Merfolk Thaumaturgist. Render a creature powerless, then flip that zero around to the toughness half of the slash—die, 2-power guy!
+![Saltfield Recluse](https://i.ormos.uk/41/30/41302dbdaa27a36e726e0ddd03dec8a3568a0f3224e5719dde4acfa971851602.jpg)
 
-<figure class="card-frame"><a><img alt="Saltfield Recluse" src="https://i.ormos.uk/41/30/41302dbdaa27a36e726e0ddd03dec8a3568a0f3224e5719dde4acfa971851602.jpg"></a></figure>
-
-The Recluse's flavor text even references the link to Sanctum Custodian's "double Samite Healer" ability:
+The Recluse's flavor text even references the link to [Sanctum Custodian](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sanctum+Custodian)'s "double [Samite Healer](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samite+Healer)" ability:
 
 *He remembers a past of light and healing. But he lives the bitter present—parching salt, scouring wind, and the withering heat of the desert.*
 
-The art was originally commissioned for another card, a white-aligned wizard with some ability to "stutter through time." You'll recognize the design of Saltfield Recluse as being based on this shot from the *Time Spiral* style guide on white aligned *wizards*; clerics look slightly different and have a more rounded headdress rather than the tall tower mask.
+The art was originally commissioned for another card, a white-aligned wizard with some ability to "stutter through time." You'll recognize the design of [Saltfield Recluse](https://web.archive.org/web/20070405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saltfield+Recluse) as being based on this shot from the *Time Spiral* style guide on white aligned *wizards*; clerics look slightly different and have a more rounded headdress rather than the tall tower mask.
 
-![Saltfield_Recluse_640](https://i.ormos.uk/b0/a5/b0a5bb72777d187e4988fe095ea37ca26be9b6c44834d747213cf6d2561d63a3.jpg)  
-  
+![](https://i.ormos.uk/b0/a5/b0a5bb72777d187e4988fe095ea37ca26be9b6c44834d747213cf6d2561d63a3.jpg)
 
-![White Wizards](https://i.ormos.uk/17/3b/173b7056400843a50307567d0d3411c6eb390d9af970896e1325f6967544de4e.jpg "White Wizards")
+![White Wizards](https://i.ormos.uk/17/3b/173b7056400843a50307567d0d3411c6eb390d9af970896e1325f6967544de4e.jpg)

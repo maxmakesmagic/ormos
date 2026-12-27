@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:42:00+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - y7zn5v1z
 sources:
 - document_id: cfsvaf5h
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/994
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:42:00+00'
   capture_id: 1908806
   wayback_url: https://web.archive.org/web/20080503204200id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/994
-source_selection: The catalog's primary source rendered.
+- document_id: y7zn5v1z
+  url: https://magic.wizards.com/en/articles/archive/arcana/lurker-nivix-2006-01-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/lurker-nivix-2006-01-17
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 06:25:17+00'
+  capture_id: 174689
+  wayback_url: https://web.archive.org/web/20211129062517id_/https://magic.wizards.com/en/articles/archive/arcana/lurker-nivix-2006-01-17
+  sha256: 795fa193eba7c49854996410b4dd939df2640789aa326656a584425886c0ccda
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cfsvaf5h
   capture_id: 1908806

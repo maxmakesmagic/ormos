@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/art-crypt-2003-03-14
     captured_at: '2022-07-04 15:00:03+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - mtktafg1
 sources:
 - document_id: 5qc3tzss
   url: https://magic.wizards.com/en/articles/archive/art-crypt-2003-03-14
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-04 15:00:03+00'
   capture_id: 221934
   wayback_url: https://web.archive.org/web/20220704150003id_/https://magic.wizards.com/en/articles/archive/art-crypt-2003-03-14
-source_selection: The catalog's primary source rendered.
+- document_id: mtktafg1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/307
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/307
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:08:54+00'
+  capture_id: 1873934
+  wayback_url: https://web.archive.org/web/20080503190854id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/307
+  sha256: ee2c370c83f3e119fad20fb50a7a93a580b7d627ddf525e07a6ebe2aa5108581
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5qc3tzss
   capture_id: 221934

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-throne-eldraine-2019-09-19
     captured_at: '2022-07-04 21:32:44+00'
     rule: url.article_section
+  duplicate_sources:
+  - k20v1xd9
 sources:
 - document_id: 6e3zhvy0
   url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-throne-eldraine-2019-09-19
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-07-04 21:32:44+00'
   capture_id: 266343
   wayback_url: https://web.archive.org/web/20220704213244id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-throne-eldraine-2019-09-19
-source_selection: The catalog's primary source rendered.
+- document_id: k20v1xd9
+  url: https://magic.wizards.com/en/news/card-preview/tokens-throne-eldraine-2019-09-19
+  page_key: magic.wizards.com/en/news/card-preview/tokens-throne-eldraine-2019-09-19
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:28:41+00'
+  capture_id: 164064
+  wayback_url: https://web.archive.org/web/20240518022841id_/https://magic.wizards.com/en/news/card-preview/tokens-throne-eldraine-2019-09-19
+  sha256: 13254b21e23443a236a31d846e600ec526f3ff3e631c79555ee0b8936682dad3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6e3zhvy0
   capture_id: 266343

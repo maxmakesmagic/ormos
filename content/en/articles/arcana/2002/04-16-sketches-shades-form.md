@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:23:04+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - st62b4p0
 sources:
 - document_id: kkjxzszc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/74
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:23:04+00'
   capture_id: 1903819
   wayback_url: https://web.archive.org/web/20080503202304id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/74
-source_selection: The catalog's primary source rendered.
+- document_id: st62b4p0
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-shades-form-2002-04-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-shades-form-2002-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 00:17:53+00'
+  capture_id: 213495
+  wayback_url: https://web.archive.org/web/20220705001753id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-shades-form-2002-04-16
+  sha256: 93b938795a4a3721e493dcb9f3ee9a4879b85adbbc75c4f71d6f54dfb8ca724b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: kkjxzszc
   capture_id: 1903819
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Today's card is the *Torment* Enchant Creature Shade's Form, illustrated by Clyde Caldwell. Clyde has been doing fantasy art for almost twenty years and has a large portfolio of book covers and trading cards to his name.
+Today's card is the *Torment* Enchant Creature [Shade's Form](https://web.archive.org/web/20020416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shade%27s+Form), illustrated by Clyde Caldwell. Clyde has been doing fantasy art for almost twenty years and has a large portfolio of book covers and trading cards to his name.
 
 ### 1\. Art Description
 

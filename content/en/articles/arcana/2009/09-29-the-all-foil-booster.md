@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-02 23:50:16+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - j63fs11r
 sources:
 - document_id: 8dzf5b7t
   url: https://magic.wizards.com/en/articles/archive/arcana/all-foil-booster-2009-09-29-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-02 23:50:16+00'
   capture_id: 147864
   wayback_url: https://web.archive.org/web/20220702235016id_/https://magic.wizards.com/en/articles/archive/arcana/all-foil-booster-2009-09-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: j63fs11r
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/287
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/287
+  lang: en
+  template: aspx
+  captured_at: '2013-03-10 01:28:42+00'
+  capture_id: 354994
+  wayback_url: https://web.archive.org/web/20130310012842id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/287
+  sha256: 9e78cbeafab06c1207e3be19417119b5d500091638ac84128174c175ca6f7e54
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8dzf5b7t
   capture_id: 147864

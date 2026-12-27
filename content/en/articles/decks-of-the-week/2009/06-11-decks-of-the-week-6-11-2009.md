@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-6112009-2009-06-11
     captured_at: '2022-01-17 08:25:55+00'
     rule: url.article_section
+  duplicate_sources:
+  - 8xghj02k
 sources:
 - document_id: 5ecdsamn
   url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-6112009-2009-06-11
@@ -49,15 +51,24 @@ sources:
   captured_at: '2022-01-17 08:25:55+00'
   capture_id: 298670
   wayback_url: https://web.archive.org/web/20220117082555id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-6112009-2009-06-11
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 5ecdsamn
-  capture_id: 298670
-  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-6112009-2009-06-11
-  wayback_url: https://web.archive.org/web/20220117082555id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-6112009-2009-06-11
-  captured_at: '2022-01-17 08:25:55+00'
-  template: drupal
   sha256: 6691e2757ac261db330be15ac793d9d8d93307b02338412827dcc92022831428
+- document_id: 8xghj02k
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/209
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/209
+  lang: en
+  template: aspx
+  captured_at: '2010-01-16 04:29:28+00'
+  capture_id: 325578
+  wayback_url: https://web.archive.org/web/20100116042928id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/209
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 8xghj02k
+  capture_id: 325578
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/209
+  wayback_url: https://web.archive.org/web/20100116042928id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/209
+  captured_at: '2010-01-16 04:29:28+00'
+  template: aspx
+  sha256: 50338184f5653d4b2b4ee6701ed31005a07c1a5bc24bbb606dfacc70cc1ffd9e
 render_recovery: []
 ---
 Kazuya "The Chief" Mitamura is your Pro Tour-Honolulu champion! Making his third trip to the Top 8, the Japanese player finally managed to take down the big title. Of course, there are plenty of other decks from the event to check out, including what the best minds in the game came up with when confronted with the challenge of the *Shards of Alara* Block Constructed format. On top of that we continue bringing you Regionals, Pro Tour Qualifier, and **Magic Online** Premier Event Top 8s.
@@ -66,22 +77,22 @@ Enjoy!
 
 *   **Pro Tour–Honolulu**
 
-*   [Top 8 Decklists](/en/articles/event-coverage/2009/06-07-deck-lists-top-8-booster-draft-decks)
-*   [Top *Shards of Alara* Block Decklists](/en/articles/event-coverage/2009/06-07-deck-lists-top-block-constructed-lists)
+*   [Top 8 Decklists](/en/events/2009/pthon09/deck-lists-top-8-booster-draft-decks)
+*   [Top *Shards of Alara* Block Decklists](/en/events/2009/pthon09/deck-lists-top-block-constructed-lists)
 
 *   **Regionals (Standard)**
 
-*   [All](https://web.archive.org/web/20090611000000/https://magic.wizards.com/en/events/coverage/2009-regionals)
-*   [Osaka](/en/articles/event-coverage/2009/06-10-2009-regionals-2)
-*   [Nagano](/en/articles/event-coverage/2009/06-10-2009-regionals)
+*   [All](/en/events/2009/regionals09/2009-regionals-24)
+*   [Osaka](/en/events/2009/regionals09/2009-regionals-16)
+*   [Nagano](/en/events/2009/regionals09/2009-regionals-35)
 
 *   **Pro Tour–Austin Qualifiers (Standard)**
 
-*   [All](https://web.archive.org/web/20090611000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93austin-qualifying-season-top-8-decklists)
-*   [Boston](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-66)
-*   [Honolulu](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-43)
-*   [Mobile](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-17)
-*   [Rockville](/en/articles/event-coverage/undated/pro-touraustin-qualifying-season-top-8-decklists-63)
+*   [All](/en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-36)
+*   [Boston](/en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-3)
+*   [Honolulu](/en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-59)
+*   [Mobile](/en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-5)
+*   [Rockville](/en/events/2009/austin09ptq/pro-touraustin-qualifying-season-top-8-decklists-52)
 
 *   **Standard on Magic Online**
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:49:34+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - hm1w7c8q
 sources:
 - document_id: bm14df4q
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1455
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:49:34+00'
   capture_id: 1856999
   wayback_url: https://web.archive.org/web/20080503184934id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1455
-source_selection: The catalog's primary source rendered.
+- document_id: hm1w7c8q
+  url: http://magic.wizards.com/en/articles/archive/kithkin-art-cameos-2007-11-05
+  page_key: magic.wizards.com/en/articles/archive/kithkin-art-cameos-2007-11-05
+  lang: en
+  template: drupal
+  captured_at: '2017-08-17 17:29:17+00'
+  capture_id: 715487
+  wayback_url: https://web.archive.org/web/20170817172917id_/http://magic.wizards.com/en/articles/archive/kithkin-art-cameos-2007-11-05
+  sha256: e99d50e6d8324c0e410973b5548fe3cb8c629cabb3b598bbb96df1e9d121601a
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: bm14df4q
   capture_id: 1856999
@@ -133,20 +144,20 @@ render_recovery:
 
 There are 22 Kithkin creatures and spells in *Lorwyn* (plus the changelings). But as the plane is full of those fiercely community-oriented humanoids, kithkin show up on many more cards than that. Look for their squat, pumpkinlike faces on these and other *Lorwyn* cards.
 
-Sometimes kithkin are shown taking the brunt of spells or effects. Here’s a pair of kithkin experiencing the wrong end of a point of Tremor-like damage.
+Sometimes kithkin are shown taking the brunt of spells or effects. Here’s a pair of kithkin experiencing the wrong end of a point of [Tremor](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tremor)-like damage.
 
 ![Hurly-Burly_640](https://i.ormos.uk/f5/c5/f5c5b16bd05b479fbeb79ab6e87ed7494069870736042c6e0f31691fc9f20f42.jpg)  
-*Hurly-Burly art by Steve Prescott*
+*[Hurly-Burly](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurly-Burly) art by Steve Prescott*
 
 Here’s a kithkin about to make the unpleasant acquaintance of a marauding boggart with a hedgehog-loaded slingshot.
 
 ![Quill-Slinger_Boggart_640](http://www.wizards.com/magic/images/cardart/LRW/Quill-Slinger_Boggart_640.jpg)  
-*Quill-Slinger Boggart art by Warren Mahy*
+*[Quill-Slinger Boggart](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quill-Slinger+Boggart) art by Warren Mahy*
 
-Take a look at the full art of Cloudgoat Ranger to see the three little kithkin grooming the giant’s cloudgoat. The giant is grooming her nails with a kithkin longsword.
+Take a look at the full art of [Cloudgoat Ranger](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger) to see the three little kithkin grooming the giant’s cloudgoat. The giant is grooming her nails with a kithkin longsword.
 
 ![Cloudgoat_Ranger_640](https://i.ormos.uk/08/3c/083caf013812d7c8a7f52fe9e7c09f3b8b11f5519e88a40cb56c936bb1baa5e8.jpg)  
-*Cloudgoat Ranger art by Adam Rex*
+*[Cloudgoat Ranger](https://web.archive.org/web/20071105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudgoat+Ranger) art by Adam Rex*
 
 Here are just a few more of the *Lorwyn* cards that feature kithkin cameos—some subtle, some pretty obvious. Can you find more?
 

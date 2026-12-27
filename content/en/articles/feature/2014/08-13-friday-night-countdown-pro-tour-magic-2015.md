@@ -36,6 +36,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/friday-night-countdown-pro-tour-magic-2015-2014-08-13
     captured_at: '2022-10-05 22:08:25+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - scqmsrgy
 sources:
 - document_id: nzmde2nz
   url: https://magic.wizards.com/en/articles/archive/friday-night-countdown-pro-tour-magic-2015-2014-08-13
@@ -45,7 +47,16 @@ sources:
   captured_at: '2022-10-05 22:08:25+00'
   capture_id: 698121
   wayback_url: https://web.archive.org/web/20221005220825id_/https://magic.wizards.com/en/articles/archive/friday-night-countdown-pro-tour-magic-2015-2014-08-13
-source_selection: The catalog's primary source rendered.
+- document_id: scqmsrgy
+  url: http://magic.wizards.com/en/articles/archive/feature/friday-night-countdown-pro-tour-magic-2015event
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-night-countdown-pro-tour-magic-2015event
+  lang: en
+  template: drupal
+  captured_at: '2016-05-05 23:49:02+00'
+  capture_id: 627639
+  wayback_url: https://web.archive.org/web/20160505234902id_/http://magic.wizards.com/en/articles/archive/feature/friday-night-countdown-pro-tour-magic-2015event
+  sha256: e537994e989629b810bcfd2b01d08960717d87908c12bd9b87337f50e8ba8b81
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nzmde2nz
   capture_id: 698121

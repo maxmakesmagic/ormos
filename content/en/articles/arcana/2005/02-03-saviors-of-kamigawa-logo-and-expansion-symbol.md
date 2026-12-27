@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-03-08 19:17:08+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - sk6djxvq
 sources:
 - document_id: casjd50g
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/749
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-22 11:31:58+00'
   capture_id: 1904064
   wayback_url: https://web.archive.org/web/20080622113158id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/749
-source_selection: The catalog's primary source rendered.
+- document_id: sk6djxvq
+  url: https://magic.wizards.com/en/articles/archive/arcana/saviors-kamigawa-logo-and-expansion-symbol-2005-02-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/saviors-kamigawa-logo-and-expansion-symbol-2005-02-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 19:50:31+00'
+  capture_id: 191051
+  wayback_url: https://web.archive.org/web/20211017195031id_/https://magic.wizards.com/en/articles/archive/arcana/saviors-kamigawa-logo-and-expansion-symbol-2005-02-03
+  sha256: 375c27ce8d662a7b513c1832640757c83d469d846bfe78d201f0b340856e5366
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: casjd50g
   capture_id: 761269

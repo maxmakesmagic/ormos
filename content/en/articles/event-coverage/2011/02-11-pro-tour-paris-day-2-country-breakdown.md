@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11
     captured_at: '2022-06-28 15:30:06+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - tre181a5
 sources:
 - document_id: arwws57s
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-06-28 15:30:06+00'
   capture_id: 468857
   wayback_url: https://web.archive.org/web/20220628153006id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11
-source_selection: The catalog's primary source rendered.
+- document_id: tre181a5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 18:59:13+00'
+  capture_id: 468862
+  wayback_url: https://web.archive.org/web/20220123185913id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-paris-day-2-country-breakdown-2011-02-11-0
+  sha256: cb4c62b15db5459a8c1e3eeba662765c42b5fb8ccea3df5398e8313bbadae672
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: arwws57s
   capture_id: 468857

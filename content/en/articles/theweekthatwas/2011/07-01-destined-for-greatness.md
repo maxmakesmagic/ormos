@@ -107,7 +107,7 @@ It is a really tricky card to deal with, and one that you will be loathe to tap 
 
 ![](https://i.ormos.uk/96/cf/96cfd13b153ee7728ff4adbee82a36c9c2f5af5e5e96896186fd6a4163c72114.jpg)
 
-Angelic Destiny ([Wallpaper Version](/en/articles/arcana/2011/07-01-wallpaper-of-the-week-angelic-destiny-2)) | Illustration by [Jana Schirmer amp; Johannes Voss](https://web.archive.org/web/20110701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5BJana%5D+%5BVoss%5D)
+Angelic Destiny ([Wallpaper Version](/en/articles/arcana/2011/07-01-wallpaper-of-the-week-angelic-destiny)) | Illustration by [Jana Schirmer amp; Johannes Voss](https://web.archive.org/web/20110701000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5BJana%5D+%5BVoss%5D)
 
 The best way to deal with it is going to be by countering it—be it by classic means like [Mana Leak](https://web.archive.org/web/20110701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak) or by more fancypants methods like killing the targeted creature or making it an illegal target. Stave Off, I am looking at you! It is unlikely that an experienced player is going to just walk their first-pick Aura into untapped mana that threatens to kill the targeted creature, but what harm could come from one innocent-looking untapped white mana?
 

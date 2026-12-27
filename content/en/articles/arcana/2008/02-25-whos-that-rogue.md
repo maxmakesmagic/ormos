@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/whos-rogue-2008-02-25
     captured_at: '2022-07-03 14:33:01+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - g4yytvx4
 sources:
 - document_id: bvzc7v6a
   url: https://magic.wizards.com/en/articles/archive/whos-rogue-2008-02-25
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-07-03 14:33:01+00'
   capture_id: 1242571
   wayback_url: https://web.archive.org/web/20220703143301id_/https://magic.wizards.com/en/articles/archive/whos-rogue-2008-02-25
-source_selection: The catalog's primary source rendered.
+- document_id: g4yytvx4
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1533
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1533
+  lang: en
+  template: aspx
+  captured_at: '2008-10-03 11:18:55+00'
+  capture_id: 747031
+  wayback_url: https://web.archive.org/web/20081003111855id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1533
+  sha256: 2feeb5a3516acea35e2401d11a0e70cbc157ff0ab6876ad4304abdb6f3704ce7
+- document_id: g4yytvx4
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1533
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1533
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-09 09:40:44+00'
+  capture_id: 1858503
+  wayback_url: https://web.archive.org/web/20080509094044id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1533
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bvzc7v6a
   capture_id: 1242571

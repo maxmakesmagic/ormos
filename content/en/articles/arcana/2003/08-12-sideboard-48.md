@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-27 16:41:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zpnfmvb2
 sources:
 - document_id: pshchc62
   url: https://magic.wizards.com/en/articles/archive/arcana/sideboard-48-2003-08-12
@@ -50,17 +52,28 @@ sources:
   captured_at: '2022-07-27 16:41:48+00'
   capture_id: 193533
   wayback_url: https://web.archive.org/web/20220727164148id_/https://magic.wizards.com/en/articles/archive/arcana/sideboard-48-2003-08-12
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: pshchc62
-  capture_id: 193533
-  url: https://magic.wizards.com/en/articles/archive/arcana/sideboard-48-2003-08-12
-  wayback_url: https://web.archive.org/web/20220727164148id_/https://magic.wizards.com/en/articles/archive/arcana/sideboard-48-2003-08-12
-  captured_at: '2022-07-27 16:41:48+00'
-  template: drupal
   sha256: 956d66b133f332896b3526a84c9a7772b3b63550a1aa78971c409961225611be
+- document_id: zpnfmvb2
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/395
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/395
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:24:45+00'
+  capture_id: 1881098
+  wayback_url: https://web.archive.org/web/20080503192445id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/395
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: zpnfmvb2
+  capture_id: 1881098
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/395
+  wayback_url: https://web.archive.org/web/20080503192445id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/395
+  captured_at: '2008-05-03 19:24:45+00'
+  template: classic_asp
+  sha256: 8f22b23860448ec9f5cbc2f1eb035ca70c27b2cdc5d97454fbbd8abc2e6775ea
 render_recovery: []
 ---
+![Sideboard Magazine #48](https://i.ormos.uk/a1/83/a183d30028439bcc3b501ad1b2b1ccb6c03ed705f46a9a9ad9259ec3ebe4d111.jpg)
+
 *Sideboard Magazine* #48 is now available!
 
 Contains:

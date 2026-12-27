@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-6
     captured_at: '2022-05-25 14:00:42+00'
     rule: meta.og_title
+  duplicate_sources:
+  - cv52djhj
 sources:
 - document_id: 2k47fcsj
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-6
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-25 14:00:42+00'
   capture_id: 494584
   wayback_url: https://web.archive.org/web/20220525140042id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-6
-source_selection: The catalog's primary source rendered.
+- document_id: cv52djhj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-1
+  lang: sna
+  template: drupal
+  captured_at: '2022-01-21 02:57:16+00'
+  capture_id: 494570
+  wayback_url: https://web.archive.org/web/20220121025716id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-results-2000-01-01-1
+  sha256: c193c9fd39a40fe65a2064296777642c855cf979b4c4e04dd94036211b86d678
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2k47fcsj
   capture_id: 494584

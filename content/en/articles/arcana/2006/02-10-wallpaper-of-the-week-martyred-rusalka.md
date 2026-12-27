@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:25:11+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - x4eqmcap
 sources:
 - document_id: q8y9kv7v
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1012
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:13:22+00'
   capture_id: 1848024
   wayback_url: https://web.archive.org/web/20080616121322id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1012
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: x4eqmcap
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-martyred-rusalka-2006-02-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-martyred-rusalka-2006-02-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 18:54:03+00'
+  capture_id: 219629
+  wayback_url: https://web.archive.org/web/20211205185403id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-martyred-rusalka-2006-02-10
+  sha256: 38aecb2e5db70e232251cc9e80152524ca18acfff365112016dca7619bb55aef
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: q8y9kv7v
   capture_id: 1848024
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Alex Horley-Orlandelli's **Martyred Rusalka** from the *Guildpact* set. Enjoy.
+This week's desktop wallpaper is Alex Horley-Orlandelli's **[Martyred Rusalka](https://web.archive.org/web/20060210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyred+Rusalka)** from the *Guildpact* set. Enjoy.
 
   
 

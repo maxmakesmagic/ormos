@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22
     captured_at: '2022-05-23 19:14:56+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - msm5bhrm
 sources:
 - document_id: 998j7a6k
   url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22
@@ -33,7 +35,24 @@ sources:
   captured_at: '2022-05-23 19:14:56+00'
   capture_id: 337423
   wayback_url: https://web.archive.org/web/20220523191456id_/https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22
-source_selection: The catalog's primary source rendered.
+- document_id: msm5bhrm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-1
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 03:16:22+00'
+  capture_id: 337429
+  wayback_url: https://web.archive.org/web/20211201031622id_/https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-1
+  sha256: 067c6c2d0a16a80eb5f0c061e1d8ed076eb82e75386ea5bd3f195955d901d0b9
+- document_id: msm5bhrm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-0
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 11:32:29+00'
+  capture_id: 337424
+  wayback_url: https://web.archive.org/web/20211127113229id_/https://magic.wizards.com/en/articles/archive/event-coverage/cube-decklists-blue-pod-2013-03-22-0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 998j7a6k
   capture_id: 337423

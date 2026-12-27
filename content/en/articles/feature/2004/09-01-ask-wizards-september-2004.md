@@ -130,7 +130,7 @@ render_recovery: []
 
 "Hello Chris,
 
-"Thank you for your question. The answer is 'yes'; the [textless Terror spells](/en/articles/arcana/2004/09-13-new-promo-terror-2) sent out in the latest [Magic Player Rewards](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rewards/welcome) mailing are DCI-tournament legal. (We hope you like them!)
+"Thank you for your question. The answer is 'yes'; the [textless Terror spells](/en/articles/arcana/2004/09-13-new-promo-terror) sent out in the latest [Magic Player Rewards](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rewards/welcome) mailing are DCI-tournament legal. (We hope you like them!)
 
 "We decided not clarify this question in the September 2004 version of the [Magic: the Gathering DCI Floor Rules](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/utr/intro) as doing so might have spoiled the surprise. The January 2005 update of the **Magic** Floor Rules (Section 102 - Authorized cards) will make it clear that these cards are tournament legal.
 

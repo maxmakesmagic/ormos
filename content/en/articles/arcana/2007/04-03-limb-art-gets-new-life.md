@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:40:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - hgpwg4wx
 sources:
 - document_id: 5p08hpst
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1304
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:40:20+00'
   capture_id: 1853364
   wayback_url: https://web.archive.org/web/20080503184020id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1304
-source_selection: The catalog's primary source rendered.
+- document_id: hgpwg4wx
+  url: https://magic.wizards.com/en/articles/archive/limb-art-gets-new-life-2007-04-03
+  page_key: magic.wizards.com/en/articles/archive/limb-art-gets-new-life-2007-04-03
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 13:01:21+00'
+  capture_id: 746115
+  wayback_url: https://web.archive.org/web/20211128130121id_/https://magic.wizards.com/en/articles/archive/limb-art-gets-new-life-2007-04-03
+  sha256: 820344d12f9745fb326752815f587d1d3dc138e050c4679a5617df590b3856bf
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5p08hpst
   capture_id: 1853364

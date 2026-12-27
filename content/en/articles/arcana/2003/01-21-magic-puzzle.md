@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-21 12:22:04+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hvf1et4y
 sources:
 - document_id: 5gqv1s45
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-2003-01-21
@@ -50,16 +52,289 @@ sources:
   captured_at: '2021-10-21 12:22:04+00'
   capture_id: 179595
   wayback_url: https://web.archive.org/web/20211021122204id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-2003-01-21
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 5gqv1s45
-  capture_id: 179595
-  url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-2003-01-21
-  wayback_url: https://web.archive.org/web/20211021122204id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-2003-01-21
-  captured_at: '2021-10-21 12:22:04+00'
-  template: drupal
   sha256: a25315abe698d42892f9c0155863133eb2dccbf5a4a56d67c7c79f774a67f49e
-render_recovery: []
+- document_id: hvf1et4y
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/270
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/270
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:05:45+00'
+  capture_id: 1870803
+  wayback_url: https://web.archive.org/web/20080503190545id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/270
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: hvf1et4y
+  capture_id: 1870803
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/270
+  wayback_url: https://web.archive.org/web/20080503190545id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/270
+  captured_at: '2008-05-03 19:05:45+00'
+  template: classic_asp
+  sha256: 39c787d330290f39f73f6cbfcc4b841190573734698070f4edf02ddc77d609ec
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Living_Wish')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Living Wish
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Earthquake')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Earthquake
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Krosan_Tusker')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Krosan Tusker
+  occurrences: 3
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Persuasion')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Persuasion
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Mesmeric_Fiend')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Mesmeric Fiend
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Burning_Wish')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Burning Wish
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Death_Grasp')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Death Grasp
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Mirari')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Mirari
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Mirari[s_Wake')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Mirari's Wake
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Mountain')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Mountain
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Forest')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Forest
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Plains')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Plains
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Swamp')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Swamp
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Island')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Island
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Grand_Coliseum')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Grand Coliseum
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Lay_of_the_Land')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Lay of the Land
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Llanowar_Wastes')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Llanowar Wastes
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Harrow')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Harrow
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Memory_Lapse')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Memory Lapse
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Planar_Despair')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Planar Despair
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Flooded_Strand')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Flooded Strand
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Fact_or_Fiction')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Fact or Fiction
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Terminal_Moraine')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Terminal Moraine
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Diligent_Farmhand')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Diligent Farmhand
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Sulfurous_Springs')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Sulfurous Springs
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Underground_River')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Underground River
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Brushland')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Brushland
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Caves_of_Koilos')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Caves of Koilos
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Shivan_Reef')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Shivan Reef
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Flametongue_Kavu')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Flametongue Kavu
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Spiritmonger')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Spiritmonger
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Erhnam_Djinn')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Erhnam Djinn
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Shock')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Shock
+  occurrences: 1
 ---
 ### The Painland Problem
 
@@ -75,7 +350,7 @@ Assume your collection includes 4 copies of every card from *Seventh Edition, In
 
 You can click the image below for a full-size version.
 
-![Magic Puzzle](https://i.ormos.uk/3e/45/3e451197e7de4cc1831cfd75e74696442585e0caad3fc0b1850bbda300c358d4.jpg)
+[![Magic Puzzle](https://i.ormos.uk/3e/45/3e451197e7de4cc1831cfd75e74696442585e0caad3fc0b1850bbda300c358d4.jpg "Magic Puzzle")](https://i.ormos.uk/a1/1f/a11fc1e1258e41e509ba6b5d74b5407a1d5a991ef35408778f9bee8cb231e8ee.gif)
 
 I'll put the answers up on Thursday (there is more than one, but not many).
 

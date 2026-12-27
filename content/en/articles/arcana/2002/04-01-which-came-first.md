@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 15:00:45+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - y2jfckaz
 sources:
 - document_id: 1zvsvqsg
   url: https://magic.wizards.com/en/articles/archive/arcana/which-came-first-2002-04-01
@@ -50,16 +52,41 @@ sources:
   captured_at: '2022-06-30 15:00:45+00'
   capture_id: 220089
   wayback_url: https://web.archive.org/web/20220630150045id_/https://magic.wizards.com/en/articles/archive/arcana/which-came-first-2002-04-01
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1zvsvqsg
-  capture_id: 220089
-  url: https://magic.wizards.com/en/articles/archive/arcana/which-came-first-2002-04-01
-  wayback_url: https://web.archive.org/web/20220630150045id_/https://magic.wizards.com/en/articles/archive/arcana/which-came-first-2002-04-01
-  captured_at: '2022-06-30 15:00:45+00'
-  template: drupal
   sha256: e7fc82732384e49aafc7ccb94f11db0ab1df6dda5126c4481ea96139b71f04c0
-render_recovery: []
+- document_id: y2jfckaz
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/63
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/63
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:04:18+00'
+  capture_id: 1898853
+  wayback_url: https://web.archive.org/web/20080503200418id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/63
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: y2jfckaz
+  capture_id: 1898853
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/63
+  wayback_url: https://web.archive.org/web/20080503200418id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/63
+  captured_at: '2008-05-03 20:04:18+00'
+  template: classic_asp
+  sha256: 768e698a9eb361d7b5fb03ac1e24445d7abfedf319c37019504af39e1d85a761
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Rukh_Egg')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Rukh Egg
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Roc_of_Kher_Ridges')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Roc of Kher Ridges
+  occurrences: 1
 ---
 Which came first, the Rukh or the Egg?
 
@@ -68,3 +95,5 @@ Which came first, the Rukh or the Egg?
 But what is a Rukh exactly? According to *Webster's Unabridged Dictionary* it is a legendary bird of great size and strength believed to inhabit the Indian Ocean area. *Rukh* is the word's Arabic spelling; the "Westernized" version of it is *Roc*.
 
 Where did the first Roc appear in **Magic**? [Roc of Kher Ridges](https://web.archive.org/web/20020401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roc+of+Kher+Ridges) was in Alpha, which obviously predates *Arabian Nights*. So which came first? Nope, not the Egg.
+
+![Rukh and Roc](https://i.ormos.uk/b1/f7/b1f7c2e39ab6074a85e4a28b30b99b2ee17a0d559dffad819cd9a16148e29dc6.jpg)

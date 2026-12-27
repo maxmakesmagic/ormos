@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-03-14 15:55:52+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - f84xzth3
 sources:
 - document_id: f3zc7yhz
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/104
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:21:37+00'
   capture_id: 1848504
   wayback_url: https://web.archive.org/web/20080503182137id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/104
-source_selection: The catalog's primary source rendered.
+- document_id: f84xzth3
+  url: https://magic.wizards.com/en/articles/archive/arcana/sheep-2002-05-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/sheep-2002-05-28
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 01:58:40+00'
+  capture_id: 191781
+  wayback_url: https://web.archive.org/web/20211205015840id_/https://magic.wizards.com/en/articles/archive/arcana/sheep-2002-05-28
+  sha256: b400ca146f53cd78bf84bc45f7bfda4d2fbf4ce177694769a00ce9eaca1cd759
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: f3zc7yhz
   capture_id: 728104
@@ -84,6 +95,6 @@ render_recovery:
   - Warcraft
   occurrences: 1
 ---
-The *Visions* card Ovinomancer turns creatures into 0/1 sheep tokens (at quite a hefty cost). This card is a tribute to the Blizzard computer game *Warcraft*, in which the spell Polymorph turns opposing units into sheep. The game was an R&D favorite during the *Visions* design period.
+The *Visions* card [Ovinomancer](https://web.archive.org/web/20020528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ovinomancer) turns creatures into 0/1 sheep tokens (at quite a hefty cost). This card is a tribute to the Blizzard computer game *Warcraft*, in which the spell Polymorph turns opposing units into sheep. The game was an R&D favorite during the *Visions* design period.
 
 ![Ovinomancer](http://www.wizards.com/global/images/mtgcom_arcana_104_pic1_en.jpg)

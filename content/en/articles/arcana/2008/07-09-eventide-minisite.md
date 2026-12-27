@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/eventide-minisite-2008-07-09
     captured_at: '2021-10-22 11:13:53+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z958apk6
 sources:
 - document_id: as27t5gm
   url: https://magic.wizards.com/en/articles/archive/eventide-minisite-2008-07-09
@@ -42,7 +44,24 @@ sources:
   captured_at: '2021-10-22 11:13:53+00'
   capture_id: 598869
   wayback_url: https://web.archive.org/web/20211022111353id_/https://magic.wizards.com/en/articles/archive/eventide-minisite-2008-07-09
-source_selection: The catalog's primary source rendered.
+- document_id: z958apk6
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1629
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1629
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:30:43+00'
+  capture_id: 750602
+  wayback_url: https://web.archive.org/web/20090604073043id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1629
+  sha256: 604413df44b88c20d43b850c9a79cacfd676fd348e0f0379f5c166668b470f6b
+- document_id: z958apk6
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1629
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1629
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-19 08:31:24+00'
+  capture_id: 1860439
+  wayback_url: https://web.archive.org/web/20080719083124id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1629
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: as27t5gm
   capture_id: 598869

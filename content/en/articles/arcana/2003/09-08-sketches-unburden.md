@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:25:41+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9rn5gawb
 sources:
 - document_id: 5dt72dwy
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/411
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:25:41+00'
   capture_id: 1882406
   wayback_url: https://web.archive.org/web/20080503192541id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/411
-source_selection: The catalog's primary source rendered.
+- document_id: 9rn5gawb
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-unburden-2003-09-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-unburden-2003-09-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 13:44:51+00'
+  capture_id: 213632
+  wayback_url: https://web.archive.org/web/20220701134451id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-unburden-2003-09-08
+  sha256: 12ffe1ccb7b95302b5ad14e6b93b54a6a6a96db795d81c4bf7039c1f36048c2d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5dt72dwy
   capture_id: 1882406
@@ -95,7 +106,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" takes a look at the illustration of the cycling discard spell Unburden from *Scourge*. Wayne England was given the assignment.
+This week's "Sketches" takes a look at the illustration of the cycling discard spell [Unburden](https://web.archive.org/web/20030908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unburden) from *Scourge*. Wayne England was given the assignment.
 
 ### 1\. Art Description
 
@@ -106,11 +117,11 @@ These were the instructions given to the artist:
 
 ### 2\. Sketches
 
-Here is Wayne's first sketch. Notice especially the Cabal Patriarch-looking gent behind our foreground victim.
+Here is Wayne's first sketch. Notice especially the [Cabal Patriarch](https://web.archive.org/web/20030908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Patriarch)-looking gent behind our foreground victim.
 
 ![Unburden sketch](https://i.ormos.uk/95/2d/952df6065cbdfc14e2bb5b12c4f6bbd7af8a5fa34607b5317b97e80e2cb1ad21.jpg)
 
-The main problem here is the look of the Cabal cleric. As we've seen through several [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches) of *Legions* and *Scourge* cards, the art team wanted to make sure to emphasize the warped, mutated forms that the major tribes took on as the *Onslaught* block wore on. In particular, the Cabal cleric in the background was too stately and dignified-looking -- too much an *Odyssey* block Cabalist (like the aforementioned Cabal Patriarch, who didn't even have Cleric among his creature types). Contrast this with the bloated fellows in the art of *Scourge*'s Lingering Death or Unspeakable Symbol!
+The main problem here is the look of the Cabal cleric. As we've seen through several [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches) of *Legions* and *Scourge* cards, the art team wanted to make sure to emphasize the warped, mutated forms that the major tribes took on as the *Onslaught* block wore on. In particular, the Cabal cleric in the background was too stately and dignified-looking -- too much an *Odyssey* block Cabalist (like the aforementioned [Cabal Patriarch](https://web.archive.org/web/20030908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Patriarch), who didn't even have Cleric among his creature types). Contrast this with the bloated fellows in the art of *Scourge*'s [Lingering Death](https://web.archive.org/web/20030908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lingering+Death) or [Unspeakable Symbol](https://web.archive.org/web/20030908000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unspeakable+Symbol)!
 
 ### 3\. Final Art
 

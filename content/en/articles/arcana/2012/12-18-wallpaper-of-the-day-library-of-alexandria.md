@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-16 17:02:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gha7g2nb
 sources:
 - document_id: 4hnbpz7v
   url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-library-alexandria-2012-12-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-16 17:02:30+00'
   capture_id: 219363
   wayback_url: https://web.archive.org/web/20170816170230id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-library-alexandria-2012-12-18
-source_selection: The catalog's primary source rendered.
+- document_id: gha7g2nb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1127
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1127
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:16:43+00'
+  capture_id: 334797
+  wayback_url: https://web.archive.org/web/20130905231643id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1127
+  sha256: be2af1b80ebcfd12ce055bf6b51d75d8883477b1fe9285964a91aad1daa7936e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4hnbpz7v
   capture_id: 219363

@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-09-26 01:14:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - efapvpgv
 sources:
 - document_id: 1zg0t6t8
   url: https://magic.wizards.com/en/articles/archive/feature/walking-planes-greed-2013-01-25
@@ -53,7 +55,16 @@ sources:
   captured_at: '2022-09-26 01:14:00+00'
   capture_id: 690010
   wayback_url: https://web.archive.org/web/20220926011400id_/https://magic.wizards.com/en/articles/archive/feature/walking-planes-greed-2013-01-25
-source_selection: The catalog's primary source rendered.
+- document_id: efapvpgv
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/231c
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 20:44:26+00'
+  capture_id: 593385
+  wayback_url: https://web.archive.org/web/20130629204426id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231c
+  sha256: abd9503535d45ef3b4c044bf808ffdd7141c1e9332f8bd08d88c65f9382cd0f5
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1zg0t6t8
   capture_id: 690010
@@ -64,7 +75,7 @@ archive_source:
   sha256: a52b792933be092859f04bb4efa0787c44a2619b0f54c5d6f1b0ba821ac68080
 render_recovery: []
 ---
-What does it mean to be a "greedy" **Magic** player? Walking the Planes finds out at [Grand Prix Atlantic City](https://web.archive.org/web/20130125000000/https://magic.wizards.com/en/events/coverage/stern%E2%80%99s-bant-auras-take-atlantic-city). We also meet Josh (a real card shark), catch up with retired Wizards R&D member Zac Hill, and talk to the one and only Reid Duke about his illustrious career in competitive **Magic**. Plus, there's a scene that our producer describes as "Terrence Malick meets *Jersey Shore*!" 
+What does it mean to be a "greedy" **Magic** player? Walking the Planes finds out at [Grand Prix Atlantic City](/en/events/2013/gpatl13/sterns-bant-auras-take-atlantic-city). We also meet Josh (a real card shark), catch up with retired Wizards R&D member Zac Hill, and talk to the one and only Reid Duke about his illustrious career in competitive **Magic**. Plus, there's a scene that our producer describes as "Terrence Malick meets *Jersey Shore*!"
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](http://twitter.com/walktheplanes)) 
 

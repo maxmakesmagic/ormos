@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 21:47:30+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - phf22k0w
 sources:
 - document_id: 5s0av89d
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1189
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:30+00'
   capture_id: 1851181
   wayback_url: https://web.archive.org/web/20080616121530id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1189
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: phf22k0w
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-clockwork-hydra-2006-10-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-clockwork-hydra-2006-10-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 01:58:13+00'
+  capture_id: 219466
+  wayback_url: https://web.archive.org/web/20220706015813id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-clockwork-hydra-2006-10-20
+  sha256: 85010b225167ec7730d7f475e4fe8aa1b3422fa41212802c57ba565af8897ce8
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5s0av89d
   capture_id: 1851181
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Daren Bader's **Clockwork Hydra** from the *Time Spiral* set. Enjoy.
+T this week's desktop wallpaper is Daren Bader's **[Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockwork+Hydra)** from the *Time Spiral* set. Enjoy.
 
   
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-22 07:43:34+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mgwjyswc
 sources:
 - document_id: 6bwvcsvr
   url: https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-12-21
@@ -50,18 +52,35 @@ sources:
   captured_at: '2022-05-22 07:43:34+00'
   capture_id: 170879
   wayback_url: https://web.archive.org/web/20220522074334id_/https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-12-21
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6bwvcsvr
-  capture_id: 170879
-  url: https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-12-21
-  wayback_url: https://web.archive.org/web/20220522074334id_/https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-12-21
-  captured_at: '2022-05-22 07:43:34+00'
-  template: drupal
   sha256: a5e6507490b547ba6dcd6748819f20dbebdd9b6c02c4f79c611beaf05934c859
-render_recovery: []
+- document_id: mgwjyswc
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1231
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1231
+  lang: en
+  template: classic_asp
+  captured_at: '2008-03-04 13:04:22+00'
+  capture_id: 1851938
+  wayback_url: https://web.archive.org/web/20080304130422id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1231
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: mgwjyswc
+  capture_id: 1851938
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1231
+  wayback_url: https://web.archive.org/web/20080304130422id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1231
+  captured_at: '2008-03-04 13:04:22+00'
+  template: classic_asp
+  sha256: e0eca5bbda1c421c43bfda975a092ac18e6161e652aa8f10a26d340b10895545
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Loaming_Shaman')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Loaming Shaman
+  occurrences: 5
 ---
-As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless-2), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20061221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
+As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20061221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
 
 > \[Graveyard Guy\]  
 >  Creature  
@@ -104,4 +123,4 @@ It's tough to see in that sketch, but our recycling shaman does have the centaur
 ![Loaming Shaman art by Carl Critchlow](https://i.ormos.uk/25/1a/251a917ee173b72bc8e0b527eeaf45df4e5d568d90e16372529e0ea82ec45226.jpg)  
 *[Loaming Shaman](https://web.archive.org/web/20061221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman) art by Carl Critchlow*
 
-![Loaming Shaman](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loaming+Shaman)
+<figure class="card-frame"><a><img alt="Loaming Shaman" src="https://i.ormos.uk/26/35/26354dbb73ce227f1dce3beab5de0a389375811e1affe0805e03096af859f9c4.jpg"></a></figure>

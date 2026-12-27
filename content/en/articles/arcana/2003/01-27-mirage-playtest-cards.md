@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mirage-playtest-cards-2003-01-27
     captured_at: '2022-07-07 10:04:51+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - fea0p9zv
 sources:
 - document_id: f8vwf9x9
   url: https://magic.wizards.com/en/articles/archive/mirage-playtest-cards-2003-01-27
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-07 10:04:51+00'
   capture_id: 941790
   wayback_url: https://web.archive.org/web/20220707100451id_/https://magic.wizards.com/en/articles/archive/mirage-playtest-cards-2003-01-27
-source_selection: The catalog's primary source rendered.
+- document_id: fea0p9zv
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/274
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/274
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:06:05+00'
+  capture_id: 1871054
+  wayback_url: https://web.archive.org/web/20080503190605id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/274
+  sha256: da5b347f8aa868d482b90a74632f30344e8e253679fa0241a777a07d1571a434
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: f8vwf9x9
   capture_id: 941790

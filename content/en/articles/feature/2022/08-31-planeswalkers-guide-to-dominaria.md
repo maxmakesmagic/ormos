@@ -43,6 +43,8 @@ metadata_evidence:
     captured_at: '2024-05-18 01:34:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kpwf468d
 sources:
 - document_id: 1qk3xnx2
   url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-dominaria-2022-08-31
@@ -52,16 +54,34 @@ sources:
   captured_at: '2024-05-18 01:34:30+00'
   capture_id: 189133
   wayback_url: https://web.archive.org/web/20240518013430id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-dominaria-2022-08-31
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1qk3xnx2
-  capture_id: 189133
-  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-dominaria-2022-08-31
-  wayback_url: https://web.archive.org/web/20240518013430id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-dominaria-2022-08-31
-  captured_at: '2024-05-18 01:34:30+00'
-  template: contentful
   sha256: df3ee7c3ccc4c2d8d31a5545e5d9e9247a63add915575ad273ec2c8b3d397fe6
+- document_id: kpwf468d
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 05:55:32+00'
+  capture_id: 655870
+  wayback_url: https://web.archive.org/web/20220927055532id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+- document_id: kpwf468d
+  url: https://magic.wizards.com//en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  page_key: magic.wizards.com//en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  lang: en
+  template: drupal
+  captured_at: '2022-09-01 10:34:31+00'
+  capture_id: 655868
+  wayback_url: https://web.archive.org/web/20220901103431id_/https://magic.wizards.com//en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: kpwf468d
+  capture_id: 655870
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  wayback_url: https://web.archive.org/web/20220927055532id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-dominaria-2022-08-31
+  captured_at: '2022-09-27 05:55:32+00'
+  template: drupal
+  sha256: aec5b1a52e8181462583f1db75091558b9902dc6eba5d5afac8f3a2eceb73cb8
 render_recovery: []
+display_byline: Roy Graham and Ethan Fleischer
 ---
 [![](https://media.wizards.com/2022/images/magic/dmu/daily_banners/53exFIZCN7_EN_1023x200.jpg)](https://web.archive.org/web/20220831000000/https://magic.wizards.com/en/products/dominaria-united)
 

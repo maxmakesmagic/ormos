@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-28 15:02:16+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gfv409eb
 sources:
 - document_id: am17rapg
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-moat-2012-12-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-28 15:02:16+00'
   capture_id: 219374
   wayback_url: https://web.archive.org/web/20220928150216id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-moat-2012-12-20
-source_selection: The catalog's primary source rendered.
+- document_id: gfv409eb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1129
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1129
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:33:08+00'
+  capture_id: 334822
+  wayback_url: https://web.archive.org/web/20130905213308id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1129
+  sha256: 1d2d3425722d6b14fe25413bc54a145eac4cad0be27b9abe5742c6388131fe0d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: am17rapg
   capture_id: 219374

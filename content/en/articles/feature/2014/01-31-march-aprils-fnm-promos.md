@@ -7,7 +7,9 @@ title: March & April's FNM Promos
 published: '2014-01-31'
 column_slug: feature
 column: Feature
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2021-10-24 03:08:30+00'
     rule: drupal.posted_in_link
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/feature/march-aprils-fnm-promos-2014-01-31
+    lang_detected: en
+    capture_id: 644516
+    url: https://magic.wizards.com/en/articles/archive/feature/march-aprils-fnm-promos-2014-01-31
+    captured_at: '2022-08-08 04:45:35+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - tdcve0r1
 sources:
 - document_id: js48f79g
   url: https://magic.wizards.com/en/articles/archive/march-aprils-fnm-promos-2014-01-31
@@ -41,7 +52,16 @@ sources:
   captured_at: '2021-10-24 03:08:30+00'
   capture_id: 939928
   wayback_url: https://web.archive.org/web/20211024030830id_/https://magic.wizards.com/en/articles/archive/march-aprils-fnm-promos-2014-01-31
-source_selection: The catalog's primary source rendered.
+- document_id: tdcve0r1
+  url: https://magic.wizards.com/en/articles/archive/feature/march-aprils-fnm-promos-2014-01-31
+  page_key: magic.wizards.com/en/articles/archive/feature/march-aprils-fnm-promos-2014-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 04:45:35+00'
+  capture_id: 644516
+  wayback_url: https://web.archive.org/web/20220808044535id_/https://magic.wizards.com/en/articles/archive/feature/march-aprils-fnm-promos-2014-01-31
+  sha256: a8480986c0ca65d54e299d1c7f95344dbd4636f422d7a55d4f1d967331b25325
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: js48f79g
   capture_id: 939928

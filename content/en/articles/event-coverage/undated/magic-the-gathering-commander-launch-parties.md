@@ -85,7 +85,7 @@ For more information about running a Launch Party, visit the [information page](
 ### More Information
 
 *   [***Magic: The Gathering** - Commander* Product Page](https://web.archive.org/web/20130728050637/http://www.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander/productinfo)
-*   [***Magic: The Gathering** - Commander* Decks](/en/articles/arcana/2011/04-06-commander-decks-2)
+*   [***Magic: The Gathering** - Commander* Decks](/en/articles/arcana/2011/04-06-commander-decks)
 *   [Announcing ***Magic: The Gathering** - Commander*](/en/articles/arcana/2010/12-02-announcing-magic-the-gathering-commander)
 *   [Feature: ***Magic: The Gathering** - Commander*](/en/articles/feature/2010/12-02-magic-the-gathering-commander)
 *   [MTGCommander.net](http://mtgcommander.net/rules.php)

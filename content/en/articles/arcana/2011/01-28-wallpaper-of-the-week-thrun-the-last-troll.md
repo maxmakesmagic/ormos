@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-18 23:58:41+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v1whhy00
 sources:
 - document_id: rd4hn9ba
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thrun-last-troll-2011-01-28
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-18 23:58:41+00'
   capture_id: 219772
   wayback_url: https://web.archive.org/web/20220818235841id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thrun-last-troll-2011-01-28
-source_selection: The catalog's primary source rendered.
+- document_id: v1whhy00
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/635
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/635
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:00:46+00'
+  capture_id: 369287
+  wayback_url: https://web.archive.org/web/20130905230046id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/635
+  sha256: adc50b9ffefe3dd451de782abb4b556f58d88a23f4fa3ab305326157ce7a1f52
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: rd4hn9ba
   capture_id: 219772

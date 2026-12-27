@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-7
     captured_at: '2022-05-22 10:15:32+00'
     rule: meta.og_title
+  duplicate_sources:
+  - xwx8fkqt
 sources:
 - document_id: f5ftgbxw
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-7
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-22 10:15:32+00'
   capture_id: 566002
   wayback_url: https://web.archive.org/web/20220522101532id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-7
-source_selection: The catalog's primary source rendered.
+- document_id: xwx8fkqt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-1
+  lang: tgl
+  template: drupal
+  captured_at: '2022-01-21 03:32:43+00'
+  capture_id: 565983
+  wayback_url: https://web.archive.org/web/20220121033243id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-pairings-2000-01-01-1
+  sha256: 3a4ba228ed8ad05596f31bcbc8cff6c76ac8b9061fccd20a16afcda66ad5cc31
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: f5ftgbxw
   capture_id: 566002

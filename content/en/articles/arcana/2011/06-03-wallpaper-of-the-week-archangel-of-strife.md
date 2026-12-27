@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 21:33:20+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wtaehdgt
 sources:
 - document_id: bn1a096x
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-archangel-strife-2011-06-03
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 21:33:20+00'
   capture_id: 219425
   wayback_url: https://web.archive.org/web/20220705213320id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-archangel-strife-2011-06-03
-source_selection: The catalog's primary source rendered.
+- document_id: wtaehdgt
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/725
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/725
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:11:12+00'
+  capture_id: 373483
+  wayback_url: https://web.archive.org/web/20130905191112id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/725
+  sha256: d1cb0f828ea4fb7ae98c95a13867ee5e0b303fca0dfda2913703433ec6e240c7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bn1a096x
   capture_id: 219425

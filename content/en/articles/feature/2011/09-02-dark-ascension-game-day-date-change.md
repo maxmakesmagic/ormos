@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-01 02:24:11+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - mra5sb9a
 sources:
 - document_id: b8f7megt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/090211a
@@ -50,15 +52,24 @@ sources:
   captured_at: '2013-07-01 02:24:11+00'
   capture_id: 663123
   wayback_url: https://web.archive.org/web/20130701022411id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/090211a
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: b8f7megt
-  capture_id: 663123
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/090211a
-  wayback_url: https://web.archive.org/web/20130701022411id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/090211a
-  captured_at: '2013-07-01 02:24:11+00'
-  template: aspx
   sha256: 253dfd7a7a883e0c44703d6389e9e6e61ca0150de8e6fff740c07872cfda44de
+- document_id: mra5sb9a
+  url: https://magic.wizards.com/en/articles/archive/feature/dark-ascension-game-day-date-change-2011-09-02
+  page_key: magic.wizards.com/en/articles/archive/feature/dark-ascension-game-day-date-change-2011-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 20:56:38+00'
+  capture_id: 617024
+  wayback_url: https://web.archive.org/web/20220808205638id_/https://magic.wizards.com/en/articles/archive/feature/dark-ascension-game-day-date-change-2011-09-02
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: mra5sb9a
+  capture_id: 617024
+  url: https://magic.wizards.com/en/articles/archive/feature/dark-ascension-game-day-date-change-2011-09-02
+  wayback_url: https://web.archive.org/web/20220808205638id_/https://magic.wizards.com/en/articles/archive/feature/dark-ascension-game-day-date-change-2011-09-02
+  captured_at: '2022-08-08 20:56:38+00'
+  template: drupal
+  sha256: c125c31e2eb607598c0fc731a89c510bd11d0175b8e0e23287889064389d555e
 render_recovery: []
 ---
 Game Day events for the *Dark Ascension* set will take place on February 25-26, 2012, rather than March 3-4, 2012 as previously announced. More information about the *Dark Ascension* release is available in the [product announcement](/en/articles/arcana/2011/07-25-announcing-dark-ascension).

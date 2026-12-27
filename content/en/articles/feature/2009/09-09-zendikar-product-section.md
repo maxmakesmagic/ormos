@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2010-01-22 14:50:43+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - h4e2gc4q
 sources:
 - document_id: ftdrmwb6
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/55a
@@ -51,7 +53,16 @@ sources:
   captured_at: '2010-01-22 14:50:43+00'
   capture_id: 602802
   wayback_url: https://web.archive.org/web/20100122145043id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/55a
-source_selection: The catalog's primary source rendered.
+- document_id: h4e2gc4q
+  url: https://magic.wizards.com/en/articles/archive/feature/zendikar-product-section-2009-09-09
+  page_key: magic.wizards.com/en/articles/archive/feature/zendikar-product-section-2009-09-09
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 03:23:01+00'
+  capture_id: 696206
+  wayback_url: https://web.archive.org/web/20221005032301id_/https://magic.wizards.com/en/articles/archive/feature/zendikar-product-section-2009-09-09
+  sha256: efaf16b94d553c0508385464665c122a0aaefd20b74a0a8495659388e06de716
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ftdrmwb6
   capture_id: 602802

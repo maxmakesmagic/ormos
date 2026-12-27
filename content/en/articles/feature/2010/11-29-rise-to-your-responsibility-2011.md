@@ -74,7 +74,7 @@ Level One judges oversee WPN store tournaments, run at Regular REL. They are kno
 
 Level Two judges are Area Judges who want more to do more than judge inside one store. They wish to participate in Competitive level events, thus requiring IPG knowledge not required at Level One. They desire to see tournaments run to a higher standard, and are willing to travel to events sometimes four hours away or more. When a Level Two becomes a veteran in their level they begin to train and mentor other judges and they become responsible for more organization of complex events for several retail organizers. They judge at several locations and with a half-dozen or more judges each year with the goal to improve tournaments for their community.
 
-These changes will be announced on the Judge-L mailing list and updated on the [website](/en/articles/event-coverage/undated/judges-2) and judge wiki.
+These changes will be announced on the Judge-L mailing list and updated on the [website](/en/articles/event-coverage/undated/judges) and judge wiki.
 
 I'd like to thank the team who worked on this project: Jeff Morrow who has led this effort and the creation of the new L3 advancement process, Damian Hiller for all of L2, and Nick Sephton for finalizing the committee's efforts with L1. Additional thank you goes to many judges who participated in significant ways; Fabian Peck for his guides on testing, Cristiana Dionisio for messaging, and Brian Schenck for the exam content. More than twenty judges participated in this major project which provides the foundation for many of our other goals.
 

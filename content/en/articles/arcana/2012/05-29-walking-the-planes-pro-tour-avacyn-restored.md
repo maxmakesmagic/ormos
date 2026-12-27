@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-13 21:21:56+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - c33k1s93
 sources:
 - document_id: 6d9d3r27
   url: https://magic.wizards.com/en/articles/archive/arcana/walking-planes-pro-tour-avacyn-restored-2012-05-29
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-13 21:21:56+00'
   capture_id: 218221
   wayback_url: https://web.archive.org/web/20220813212156id_/https://magic.wizards.com/en/articles/archive/arcana/walking-planes-pro-tour-avacyn-restored-2012-05-29
-source_selection: The catalog's primary source rendered.
+- document_id: c33k1s93
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/982
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/982
+  lang: en
+  template: aspx
+  captured_at: '2013-01-23 17:53:35+00'
+  capture_id: 378936
+  wayback_url: https://web.archive.org/web/20130123175335id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/982
+  sha256: 436a11463d18d572fc4a3d2b5995c4050516f9afb0b4f10720fdc12fcd101f5f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6d9d3r27
   capture_id: 218221

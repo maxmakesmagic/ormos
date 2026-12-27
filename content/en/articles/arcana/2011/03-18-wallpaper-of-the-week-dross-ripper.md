@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 23:39:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ebhg34re
 sources:
 - document_id: c22grz2w
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-dross-ripper-2011-03-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 23:39:30+00'
   capture_id: 219506
   wayback_url: https://web.archive.org/web/20220630233930id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-dross-ripper-2011-03-18
-source_selection: The catalog's primary source rendered.
+- document_id: ebhg34re
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/670
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/670
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:39:09+00'
+  capture_id: 370950
+  wayback_url: https://web.archive.org/web/20130905213909id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/670
+  sha256: 7d742182e602293f869cf87a4a625cd6bfd40e041f68626acfa4e13d740eaed9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: c22grz2w
   capture_id: 219506

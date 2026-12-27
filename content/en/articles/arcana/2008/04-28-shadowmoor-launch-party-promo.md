@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-03-01 15:51:41+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - rj4h10wb
 sources:
 - document_id: jawm43n2
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1578
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-12 02:42:06+00'
   capture_id: 1859242
   wayback_url: https://web.archive.org/web/20080512024206id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1578
-source_selection: The catalog's primary source rendered.
+- document_id: rj4h10wb
+  url: https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-launch-party-promo-2008-04-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/shadowmoor-launch-party-promo-2008-04-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 16:08:21+00'
+  capture_id: 191566
+  wayback_url: https://web.archive.org/web/20220627160821id_/https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-launch-party-promo-2008-04-28
+  sha256: 44d558d375dbb4b28867872e1d8286436472d7a211da46498fdb32adff7f2a6f
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: jawm43n2
   capture_id: 748634
@@ -76,7 +87,7 @@ render_recovery:
   - Vexing Shusher
   occurrences: 1
 ---
-The Launch Parties for *Shadowmoor* are less than a week away! And here's the foil Vexing Shusher you'll get for participating:
+The Launch Parties for *Shadowmoor* are less than a week away! And here's the foil [Vexing Shusher](https://web.archive.org/web/20080428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Shusher) you'll get for participating:
 
 ![Vexing Shusher: Now 20% More Vexing!](https://i.ormos.uk/a6/f7/a6f7ba40e807a502309b1019a31f5419b4103276d32d12de52e0a7de0d4d1965.jpg)
 

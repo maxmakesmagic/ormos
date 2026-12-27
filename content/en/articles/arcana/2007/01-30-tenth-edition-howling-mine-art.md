@@ -43,6 +43,7 @@ metadata_evidence:
     registry_match: registry.explicit
   duplicate_sources:
   - n1smmcq8
+  - datkt9jf
 sources:
 - document_id: 473q931a
   url: https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-howling-mine-art-2007-01-30
@@ -52,6 +53,7 @@ sources:
   captured_at: '2022-08-20 00:27:40+00'
   capture_id: 215861
   wayback_url: https://web.archive.org/web/20220820002740id_/https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-howling-mine-art-2007-01-30
+  sha256: a5fef6e132522e258534fc986db9b7a78833703fbd39392ea1640bdf857b8498
 - document_id: n1smmcq8
   url: http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259,0
   page_key: wizards.com/default.asp?x=mtgcom%2Farcana%2F1259,0
@@ -60,20 +62,46 @@ sources:
   captured_at: '2012-01-17 22:12:42+00'
   capture_id: 1852318
   wayback_url: https://web.archive.org/web/20120117221242id_/http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259,0
-source_selection: Kept this article's selected capture and recorded the matching captures.
+- document_id: datkt9jf
+  url: http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259
+  page_key: wizards.com/default.asp?x=mtgcom%2Farcana%2F1259
+  lang: en
+  template: classic_asp
+  captured_at: '2012-01-11 07:43:48+00'
+  capture_id: 1852316
+  wayback_url: https://web.archive.org/web/20120111074348id_/http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259
+- document_id: datkt9jf
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1259
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1259
+  lang: en
+  template: aspx
+  captured_at: '2010-01-30 00:43:36+00'
+  capture_id: 737117
+  wayback_url: https://web.archive.org/web/20100130004336id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1259
+- document_id: datkt9jf
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1259
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1259
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:37:32+00'
+  capture_id: 1852314
+  wayback_url: https://web.archive.org/web/20080503183732id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1259
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
-  document_id: 473q931a
-  capture_id: 215861
-  url: https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-howling-mine-art-2007-01-30
-  wayback_url: https://web.archive.org/web/20220820002740id_/https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-howling-mine-art-2007-01-30
-  captured_at: '2022-08-20 00:27:40+00'
-  template: drupal
-  sha256: a5fef6e132522e258534fc986db9b7a78833703fbd39392ea1640bdf857b8498
+  document_id: datkt9jf
+  capture_id: 1852316
+  url: http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259
+  wayback_url: https://web.archive.org/web/20120111074348id_/http://www.wizards.com/default.asp?x=mtgcom%2Farcana%2F1259
+  captured_at: '2012-01-11 07:43:48+00'
+  template: classic_asp
+  sha256: 71289a7b7fad85fb193c494b2870558dbd82fd76d037b0fa54fefd2195516c4a
 render_recovery: []
 ---
-T*enth Edition* (expansion symbol: a big ol’ X) is coming this summer, a Core Set filled to the brim with cards [you chose](https://web.archive.org/web/20070130000000/https://magic.wizards.com/en/node/642121) *and* with some special goodies hand-picked by R&D.
+T*enth Edition* (expansion symbol: a big ol’ X) is coming this summer, a Core Set filled to the brim with cards [you chose](/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up)*and* with some special goodies hand-picked by R&D.
 
 If you recall, one card returning in *Tenth* is Howling Mine, that classic card-drawer eternally begging to have its symmetry broken. You selected Ralph Horsley’s sketch for the art of the card, and the final art is done! Here, Ralph takes you through the process of creating the new Howling Mine art, in his own words.
+
+* * *
 
   
 
@@ -130,6 +158,8 @@ The final touches are added, most of which are intended to convey a sense of mov
 ![](https://i.ormos.uk/b4/88/b4889e4520a3807983f97c9dc378f6f7bce7e01a0df73e7abf1ec054b7bc3459.jpg)
 
 Color corrected final art.
+
+* * *
 
   
 

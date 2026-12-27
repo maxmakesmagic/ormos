@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:01:11+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - m3chs2yj
 sources:
 - document_id: 7616jnqf
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/228
@@ -50,40 +52,25 @@ sources:
   captured_at: '2008-05-03 19:01:11+00'
   capture_id: 1867088
   wayback_url: https://web.archive.org/web/20080503190111id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/228
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 7616jnqf
-  capture_id: 1867088
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/228
-  wayback_url: https://web.archive.org/web/20080503190111id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/228
-  captured_at: '2008-05-03 19:01:11+00'
-  template: classic_asp
   sha256: deeaa35f5093cb31c697d51ccaf658dfea42ecf20568b81e6dc6227528111a65
+- document_id: m3chs2yj
+  url: https://magic.wizards.com/en/articles/archive/magic-puzzle-2002-11-15
+  page_key: magic.wizards.com/en/articles/archive/magic-puzzle-2002-11-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 16:02:15+00'
+  capture_id: 832657
+  wayback_url: https://web.archive.org/web/20211019160215id_/https://magic.wizards.com/en/articles/archive/magic-puzzle-2002-11-15
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: m3chs2yj
+  capture_id: 832657
+  url: https://magic.wizards.com/en/articles/archive/magic-puzzle-2002-11-15
+  wayback_url: https://web.archive.org/web/20211019160215id_/https://magic.wizards.com/en/articles/archive/magic-puzzle-2002-11-15
+  captured_at: '2021-10-19 16:02:15+00'
+  template: drupal
+  sha256: f9a081184f345e7acd6684f347f1b4d6f7904b3c84446965d1664b2480e34916
 render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Elven_Riders')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Elven Riders
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Krosan_Groundshaker')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Krosan Groundshaker
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Spy_Network')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Spy Network
-  occurrences: 1
 - code: image_map_requires_review
   element: map
   target: puzzle
@@ -97,11 +84,9 @@ render_recovery:
   reason: The preview kept the image and omitted the links to its clickable areas.
   occurrences: 1
 ---
-* * *
-
 ### Network Connection -- by Mark L. Gottlieb
 
-You're playing former First Lady Barbara Bush in an *Onslaught* Sealed Deck game. You're on the ropes: her unblockable Elven Riders has been beating you down, and she just played the massive Krosan Groundshaker. It's your first main phase, and the first thing you did was play Spy Network. You've seen Barbara's hand and the top card of her library, and now you have to figure out how to best rearrange the top four cards of your own library. You know Barbara's packing tons of burn, so you have to defeat her before she gets a chance to draw deeper than that mountain. Luckily, you can. How?
+You're playing former First Lady Barbara Bush in an *Onslaught* Sealed Deck game. You're on the ropes: her unblockable [Elven Riders](https://web.archive.org/web/20021115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elven+Riders) has been beating you down, and she just played the massive [Krosan Groundshaker](https://web.archive.org/web/20021115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Groundshaker). It's your first main phase, and the first thing you did was play [Spy Network](https://web.archive.org/web/20021115000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spy+Network). You've seen Barbara's hand and the top card of her library, and now you have to figure out how to best rearrange the top four cards of your own library. You know Barbara's packing tons of burn, so you have to defeat her before she gets a chance to draw deeper than that mountain. Luckily, you can. How?
 
 ***Rearrange the top four cards of your library and defeat Barbara this turn or your next turn without losing yourself.***
 

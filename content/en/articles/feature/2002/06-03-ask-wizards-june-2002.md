@@ -198,7 +198,7 @@ render_recovery:
 
 ### June 13
 
-**Q:** "In [Magic Arcana](/en/articles/arcana/2002/05-29-sketches-elephant-token-2) for May 29, the sketches for an Elephant Token card were shown. However, there already exists an Elephant Token card. So why did you choose to make a second Elephant Token? And does this mean that we will see other versions of token cards in the future as well?"  
+**Q:** "In [Magic Arcana](/en/articles/arcana/2002/05-29-sketches-elephant-token) for May 29, the sketches for an Elephant Token card were shown. However, there already exists an Elephant Token card. So why did you choose to make a second Elephant Token? And does this mean that we will see other versions of token cards in the future as well?"\
  -- Arjan Schuurmans, Eindhoven, Netherlands
 
 **A:** From **John Grant**, **Magic** Player Rewards Program Manager:  

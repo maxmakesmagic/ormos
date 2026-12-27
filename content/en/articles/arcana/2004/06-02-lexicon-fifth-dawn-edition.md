@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-04-28 00:51:11+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - sx1hd9bm
 sources:
 - document_id: sry4ka4m
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/578
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-04-28 00:51:11+00'
   capture_id: 1895482
   wayback_url: https://web.archive.org/web/20080428005111id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/578
-source_selection: The catalog's primary source rendered.
+- document_id: sx1hd9bm
+  url: https://magic.wizards.com/en/articles/archive/arcana/lexicon-fifth-dawn-edition-2004-06-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/lexicon-fifth-dawn-edition-2004-06-02
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 18:56:33+00'
+  capture_id: 173382
+  wayback_url: https://web.archive.org/web/20211023185633id_/https://magic.wizards.com/en/articles/archive/arcana/lexicon-fifth-dawn-edition-2004-06-02
+  sha256: 8b67a812f50d10019e4767cc40f0b515841788e4716d09ac5418fe3d8a069a8e
+source_selection: Kept the original card images and restored the Tyrranax link.
 archive_source:
   document_id: sry4ka4m
   capture_id: 1895482
@@ -101,7 +112,7 @@ render_recovery:
 ---
 * * *
 
-The goal of [The Lexicon](/en/articles/thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Tyrranax") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards. 
+The goal of [The Lexicon](/en/articles/thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Tyrranax](https://web.archive.org/web/20040602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards.
 
 * * *
 

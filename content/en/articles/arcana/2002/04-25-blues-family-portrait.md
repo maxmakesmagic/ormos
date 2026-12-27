@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 15:34:19+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - ymyww3da
 sources:
 - document_id: 4wwgjqxm
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/81
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:27:39+00'
   capture_id: 1905694
   wayback_url: https://web.archive.org/web/20080503202739id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/81
-source_selection: The catalog's primary source rendered.
+- document_id: ymyww3da
+  url: https://magic.wizards.com/en/articles/archive/arcana/blues-family-portrait-2002-04-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/blues-family-portrait-2002-04-25
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 09:14:44+00'
+  capture_id: 153626
+  wayback_url: https://web.archive.org/web/20221005091444id_/https://magic.wizards.com/en/articles/archive/arcana/blues-family-portrait-2002-04-25
+  sha256: 38a211b7af28a3893e65d73fd0d6a308ca2f9e396ae9e223166ddae5e80ecb0c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4wwgjqxm
   capture_id: 761908
@@ -87,6 +98,6 @@ render_recovery:
 ---
 This bit of Arcana is well-known by older players, but it's such a goody that it deserves mention here.
 
-The first version of Sage Owl (from *Weatherlight*) was illustrated by Mark Poole. Mark had illustrated another, more famous, blue card and decided to pay it respects in Sage Owl. The card? The original version of Counterspell. The painting in the background of Sage Owl is in fact of the same guy that is having his spell countered on Counterspell.
+The first version of [Sage Owl](https://web.archive.org/web/20020425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl) (from *Weatherlight*) was illustrated by Mark Poole. Mark had illustrated another, more famous, blue card and decided to pay it respects in [Sage Owl](https://web.archive.org/web/20020425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage+Owl). The card? The original version of [Counterspell](https://web.archive.org/web/20020425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). The painting in the background of Sage Owl is in fact of the same guy that is having his spell countered on [Counterspell](https://web.archive.org/web/20020425000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell).
 
 ![Sage Owl / Counterspell](https://www.wizards.com/global/images/mtgcom_arcana_81_pic1_en.jpg)

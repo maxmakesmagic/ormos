@@ -639,7 +639,7 @@ Note: The 2012 events are separated into the 2012 and 2012-13 seasons based on w
 [Niigata, Japan](/en/articles/event-coverage/undated/godos-gifts-keeps-on-giving-2) (July 23-24, 2005) – *Kamigawa* Block Constructed  
 [Minneapolis, USA](/en/articles/event-coverage/undated/comeback-kid-controls-minneapolis-2) (July 16-17, 2005) – *Kamigawa* Block Constructed  
 [Bologna, Italy](/en/articles/event-coverage/undated/the-ruel-rampage-road-trip-continues-2) (June 11-12, 2005) – Sealed with Booster Draft  
-[Matsuyama, Japan](/en/articles/event-coverage/undated/akira-levels-matsuyama-2) (May 14-15, 2005) – Sealed with Booster Draft  
+[Matsuyama, Japan](/en/articles/event-coverage/undated/akira-levels-matsuyama) (May 14-15, 2005) – Sealed with Booster Draft\
 [Detroit, USA](/en/articles/event-coverage/undated/berkowitz-destroys-detroit-2) (April 23-24, 2005) – Sealed with Booster Draft  
 [Lisbon, Portugal](/en/articles/event-coverage/undated/local-levels-lisbon-2) (April 23-24, 2005) – Sealed with Booster Draft  
 [Leipzig, Germany](/en/articles/event-coverage/undated/rustam-leaves-leipzig-in-ruins-2) (March 26-27, 2005) – Sealed with Booster Draft  

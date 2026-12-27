@@ -198,6 +198,6 @@ aliases:
 
 <div class="archive-note">
 
-We reconstructed the answer key from the clues and [the original forum discussion](https://web.archive.org/web/20080916231726/http://forums.gleemax.com/wotc_archive/index.php/t-968139). The thread contains spoilers. The preview image comes from [the next day’s Arcana](/en/articles/arcana/2008/01-17-morningtide-prerelease-card-2).
+We reconstructed the answer key from the clues and [the original forum discussion](https://web.archive.org/web/20080916231726/http://forums.gleemax.com/wotc_archive/index.php/t-968139). The thread contains spoilers. The preview image comes from [the next day’s Arcana](/en/articles/arcana/2008/01-17-morningtide-prerelease-card).
 
 </div>

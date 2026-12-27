@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2010-04-08 01:55:50+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - d13v7b07
 sources:
 - document_id: byd814bb
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/74a
@@ -51,7 +53,16 @@ sources:
   captured_at: '2010-04-08 01:55:50+00'
   capture_id: 603161
   wayback_url: https://web.archive.org/web/20100408015550id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/74a
-source_selection: The catalog's primary source rendered.
+- document_id: d13v7b07
+  url: https://magic.wizards.com/en/articles/archive/feature/worldwake-product-section-2010-01-20
+  page_key: magic.wizards.com/en/articles/archive/feature/worldwake-product-section-2010-01-20
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 21:14:28+00'
+  capture_id: 695750
+  wayback_url: https://web.archive.org/web/20220518211428id_/https://magic.wizards.com/en/articles/archive/feature/worldwake-product-section-2010-01-20
+  sha256: e4544c72f55b82f2463f12d641e4dbf906dfb732b9dc777a58cb0c4f44b0b796
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: byd814bb
   capture_id: 603161

@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01
     captured_at: '2022-05-19 00:34:52+00'
     rule: meta.og_title
+  duplicate_sources:
+  - skmwvt22
 sources:
 - document_id: m6njtfkb
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-19 00:34:52+00'
   capture_id: 349955
   wayback_url: https://web.archive.org/web/20220519003452id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01
-source_selection: The catalog's primary source rendered.
+- document_id: skmwvt22
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 22:22:54+00'
+  capture_id: 349957
+  wayback_url: https://web.archive.org/web/20220521222254id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-five-dave-humpherys-vs-alex-shvartsman-2000-01-0
+  sha256: 8331ffec2644e8d70a4908fff6171ebfd7a34a00ed55d1b6dd52227f0bc9888c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: m6njtfkb
   capture_id: 349955

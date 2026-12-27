@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:26:07+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - jeb06sq5
 sources:
 - document_id: 0fd7vpnj
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/42
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:26:07+00'
   capture_id: 1883139
   wayback_url: https://web.archive.org/web/20080503192607id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/42
-source_selection: The catalog's primary source rendered.
+- document_id: jeb06sq5
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-vengeful-dreams-2002-02-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-vengeful-dreams-2002-02-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 20:40:53+00'
+  capture_id: 213654
+  wayback_url: https://web.archive.org/web/20220120204053id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-vengeful-dreams-2002-02-28
+  sha256: 421e5d845422509b56fc360b470e01003f2861eca53d573c982c7a99e63ba4d2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0fd7vpnj
   capture_id: 1883139
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-"Sketches" is a new regular feature in Magic Arcana that will showcase the intermediate steps of the art process. Putting art on cards is a four step progression, starting with a description from the creative team and ending with the card itself. Today's card is *Torment*'s Vengeful Dreams, by Mark Tedin.
+"Sketches" is a new regular feature in Magic Arcana that will showcase the intermediate steps of the art process. Putting art on cards is a four step progression, starting with a description from the creative team and ending with the card itself. Today's card is *Torment*'s [Vengeful Dreams](https://web.archive.org/web/20020228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengeful+Dreams), by Mark Tedin.
 
 ### 1\. Art Description
 

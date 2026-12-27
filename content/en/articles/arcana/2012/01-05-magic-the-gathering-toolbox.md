@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-04-10 23:29:03+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - x7tza2fj
 sources:
 - document_id: e8g58s8d
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F879&print=true
@@ -50,7 +52,24 @@ sources:
   captured_at: '2012-04-10 23:29:03+00'
   capture_id: 199391
   wayback_url: https://web.archive.org/web/20120410232903id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg%2Fdaily%2Farcana%2F879&print=true
-source_selection: The catalog's primary source rendered.
+- document_id: x7tza2fj
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-toolbox-2012-01-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-gathering-toolbox-2012-01-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:32:20+00'
+  capture_id: 175937
+  wayback_url: https://web.archive.org/web/20220526053220id_/https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-toolbox-2012-01-05
+  sha256: 6b8970f732bb03984da95d98d46a3c918adddbaaa5681ee4eb4c4431f627d70e
+- document_id: x7tza2fj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/879
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/879
+  lang: en
+  template: aspx
+  captured_at: '2014-02-16 12:33:28+00'
+  capture_id: 376662
+  wayback_url: https://web.archive.org/web/20140216123328id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/879
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e8g58s8d
   capture_id: 199391

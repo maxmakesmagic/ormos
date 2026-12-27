@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 10:05:33+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - y73v6x1c
 sources:
 - document_id: 6a76s5rj
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angelic-destiny-2011-07-01
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-25 10:05:33+00'
   capture_id: 219413
   wayback_url: https://web.archive.org/web/20220625100533id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angelic-destiny-2011-07-01
-source_selection: The catalog's primary source rendered.
+- document_id: y73v6x1c
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/745
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/745
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:54:13+00'
+  capture_id: 373868
+  wayback_url: https://web.archive.org/web/20130905205413id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/745
+  sha256: 2cd38b4b21c7fb28686e52c61809bfa4ddb5324fac36642e60a6e5a0bc828606
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6a76s5rj
   capture_id: 219413

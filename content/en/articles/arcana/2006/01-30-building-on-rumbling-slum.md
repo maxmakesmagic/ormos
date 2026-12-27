@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:19:05+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qh5sywgq
 sources:
 - document_id: n5nntt4g
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1003
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:19:05+00'
   capture_id: 1847873
   wayback_url: https://web.archive.org/web/20080503181905id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1003
-source_selection: The catalog's primary source rendered.
+- document_id: qh5sywgq
+  url: https://magic.wizards.com/en/articles/archive/building-rumbling-slum-2006-01-30
+  page_key: magic.wizards.com/en/articles/archive/building-rumbling-slum-2006-01-30
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 12:49:26+00'
+  capture_id: 240393
+  wayback_url: https://web.archive.org/web/20211207124926id_/https://magic.wizards.com/en/articles/archive/building-rumbling-slum-2006-01-30
+  sha256: 6e61dc5cb27c73c1f17b2c7295720fd42ac92feb796486f38d81c54aa958359b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: n5nntt4g
   capture_id: 1847873
@@ -77,7 +88,7 @@ No doubt you've already drooled over this Gruul-licious monster (in which case g
 
 *Mmmmm... 5/5 for 4... "Drawback" hurt opponent and enable bloodthirst too... Rrrrrrrumbly slummmm... \*drool\**
 
-The art for Rumbling Slum depicts an animated slum-district, animated by the Izzet but adopted by the uncivilized Gruul. It's based on an image from the *Guildpact* style guide of a "debris elemental":
+The art for [Rumbling Slum](https://web.archive.org/web/20060130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rumbling+Slum) depicts an animated slum-district, animated by the Izzet but adopted by the uncivilized Gruul. It's based on an image from the *Guildpact* style guide of a "debris elemental":
 
 ![](https://i.ormos.uk/c4/bb/c4bbee782141f1b49f10453f93f406e3945d1d2148eeb214a72e4a4e60ff3eff.jpg)
 

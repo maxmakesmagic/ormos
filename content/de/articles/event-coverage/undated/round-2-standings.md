@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-11
     captured_at: '2022-05-17 05:39:22+00'
     rule: meta.og_title
+  duplicate_sources:
+  - wcmk1bf4
 sources:
 - document_id: fy3p1hvh
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-11
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-17 05:39:22+00'
   capture_id: 520714
   wayback_url: https://web.archive.org/web/20220517053922id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: wcmk1bf4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-4
+  lang: de
+  template: drupal
+  captured_at: '2022-05-18 22:54:25+00'
+  capture_id: 520731
+  wayback_url: https://web.archive.org/web/20220518225425id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-2-standings-2000-01-01-4
+  sha256: bd295585b54e09953bddcd518c09ae837b1868ebcaef2cd8acb1ee7f89184ec1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fy3p1hvh
   capture_id: 520714

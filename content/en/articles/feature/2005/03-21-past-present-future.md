@@ -125,7 +125,7 @@ Show me! | Hide it again!
 
 *Ninth Edition* will be releasing in late July and you can bet we'll have plenty of great sneak peeks in the meantime.
 
-And, lastly, we come to *Magic*'s next standalone, *Ravnica, City of Guilds*. So far we've only published one image from that set, which caused [quite a stir](/en/articles/arcana/2004/12-16-ravnica-revealed-2). Ready for more?
+And, lastly, we come to *Magic*'s next standalone, *Ravnica, City of Guilds*. So far we've only published one image from that set, which caused [quite a stir](/en/articles/arcana/2004/12-16-ravnica-revealed). Ready for more?
 
 Show me! | Hide it again!
 

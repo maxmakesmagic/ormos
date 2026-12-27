@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-08-09 23:13:31+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qextyhck
 sources:
 - document_id: 1zhpvgp5
   url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-kaldheim-part-2-2021-01-14
@@ -69,7 +71,16 @@ sources:
   captured_at: '2021-01-22 08:38:05+00'
   capture_id: 656227
   wayback_url: https://web.archive.org/web/20210122083805id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-kaldheim-part-2-2021-01-14?h
-source_selection: The catalog's primary source rendered.
+- document_id: qextyhck
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-kaldheim-part-2-2021-01-14
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-kaldheim-part-2-2021-01-14
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:11:31+00'
+  capture_id: 189342
+  wayback_url: https://web.archive.org/web/20240518021131id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-kaldheim-part-2-2021-01-14
+  sha256: 16e67777603bd32288512962813014be8d2f884675384ae03eed2fcb4e5cdb3c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1zhpvgp5
   capture_id: 656224

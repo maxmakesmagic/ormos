@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/sketch-quickies-time-spiral-legends-2006-11-13/
     captured_at: '2020-06-05 02:55:14+00'
     rule: url.article_section
+  duplicate_sources:
+  - zp047vnp
 sources:
 - document_id: w4y6bcse
   url: https://magic.wizards.com/en/articles/archive/sketch-quickies-time-spiral-legends-2006-11-13
@@ -57,7 +59,16 @@ sources:
   captured_at: '2020-06-05 02:55:14+00'
   capture_id: 1195323
   wayback_url: https://web.archive.org/web/20200605025514id_/https://magic.wizards.com/en/articles/archive/sketch-quickies-time-spiral-legends-2006-11-13/
-source_selection: The catalog's primary source rendered.
+- document_id: zp047vnp
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1205
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1205
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:33:45+00'
+  capture_id: 1851510
+  wayback_url: https://web.archive.org/web/20080503183345id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1205
+  sha256: b5fdcc2221cc94a694421b05bf3eaa92f30fe86a32509b4fb40b9b9907580922
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: w4y6bcse
   capture_id: 1195327

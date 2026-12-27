@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
     captured_at: '2022-08-14 06:55:48+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - aw5d8m7v
 sources:
 - document_id: 3psq4wzd
   url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-14 06:55:48+00'
   capture_id: 341359
   wayback_url: https://web.archive.org/web/20220814065548id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30
-source_selection: The catalog's primary source rendered.
+- document_id: aw5d8m7v
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 04:22:25+00'
+  capture_id: 341360
+  wayback_url: https://web.archive.org/web/20220517042225id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-two-chat-archive-2012-08-30-0
+  sha256: 730270fa36fedb7a0dcaeb778f5f33e73dcaa8627e668b3d8ef11d4d245fc147
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3psq4wzd
   capture_id: 341359

@@ -65,9 +65,9 @@ render_recovery: []
 
 We'll level with you: not much happened this week in **Magic** history. So instead of telling you all about the 2001 Mexico National Championships (which was won by [Francisco Barboza Garcia](https://i.ormos.uk/8f/9c/8f9cc7ac6b3e7ff1ad80ff5dc0f32fd7f7ef075b200d17e2a0f526f67f2c5bea.jpg), if you're curious), we're going to show you a selection of our favorite **Magic** Arcanas that showed up during this week. Ready? Go!
 
-*   **April 8, 2002:** [*Ice Age* Plains](/en/articles/arcana/2002/04-08-ice-age-plains-2)
+*   **April 8, 2002:** [*Ice Age* Plains](/en/articles/arcana/2002/04-08-ice-age-plains)
 *   **April 10, 2003:** [Alpha Artifacts](/en/articles/arcana/2003/04-10-alpha-artifacts-2)
-*   **April 4, 2003:** [Playtest Slivers](/en/articles/arcana/2003/04-04-playtest-slivers-2)
+*   **April 4, 2003:** [Playtest Slivers](/en/articles/arcana/2003/04-04-playtest-slivers)
 *   **April 6, 2004:** [*Mirrodin* Block Trolls](/en/articles/arcana/2004/04-06-mirrodin-block-trolls-2)
 *   **April 6, 2005:** [Jedit Ojanen Comic II](/en/articles/arcana/2005/04-06-jedit-ojanen-comic-ii-2)
 *   **April 10, 2006:** ["Non-X" Beware!](/en/articles/arcana/2006/04-10-non-x-beware-2)

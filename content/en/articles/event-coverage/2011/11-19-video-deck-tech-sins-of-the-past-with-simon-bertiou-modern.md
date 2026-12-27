@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19-0
     captured_at: '2021-12-08 09:42:22+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - n1319dfk
 sources:
 - document_id: 65e77t60
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2021-12-08 09:42:22+00'
   capture_id: 594299
   wayback_url: https://web.archive.org/web/20211208094222id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19-0
-source_selection: The catalog's primary source rendered.
+- document_id: n1319dfk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 00:53:49+00'
+  capture_id: 594295
+  wayback_url: https://web.archive.org/web/20220817005349id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-18
+  sha256: 906816d5b636815f1ccd237ac82504c12e43895c42bfee260ebee07c3b747447
+- document_id: n1319dfk
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19
+  lang: en
+  template: drupal
+  captured_at: '2015-09-10 23:53:26+00'
+  capture_id: 594296
+  wayback_url: https://web.archive.org/web/20150910235326id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-sins-past-simon-bertiou-modern-2011-11-19
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 65e77t60
   capture_id: 594299

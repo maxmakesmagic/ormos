@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-27 01:54:28+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - jbn5c16d
 sources:
 - document_id: 9n7343gb
   url: https://magic.wizards.com/en/articles/archive/arcana/2006-champs-promo-cards-limited-champs-2006-06-14
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-27 01:54:28+00'
   capture_id: 146378
   wayback_url: https://web.archive.org/web/20211027015428id_/https://magic.wizards.com/en/articles/archive/arcana/2006-champs-promo-cards-limited-champs-2006-06-14
-source_selection: The catalog's primary source rendered.
+- document_id: jbn5c16d
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1099
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1099
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:25:34+00'
+  capture_id: 1849499
+  wayback_url: https://web.archive.org/web/20080503182534id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1099
+  sha256: 97a0244891a037172b54d65f355f4576a4cf98903d6b142f0132b3058dcf6b1c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9n7343gb
   capture_id: 146378
@@ -63,7 +74,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)
 
-Maybe you got your promo [Electrolyze and Niv-Mizzet](/en/articles/arcana/2006/02-16-2006-champs-promo-cards-2) at the 2006 Limited Two-Headed Giant Champs, or maybe you didn't. Maybe you're admiring your promo cards right now and wondering how you can get more, or maybe you're staring at your empty hands right now and blinking back a tear.
+Maybe you got your promo [Electrolyze and Niv-Mizzet](/en/articles/arcana/2006/02-16-2006-champs-promo-cards) at the 2006 Limited Two-Headed Giant Champs, or maybe you didn't. Maybe you're admiring your promo cards right now and wondering how you can get more, or maybe you're staring at your empty hands right now and blinking back a tear.
 
 Either way, Champs are coming back this month, and this time around it's all *Ravnica* limited, all the time. Throw down in *Ravnica/Guildpact/Dissension* sealed deck and then test your draft skills and guild theories in the Top 8.
 

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/new-phyrexia-art-quiz-2011-05-16
     captured_at: '2022-07-01 20:45:48+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - sq7773wt
 sources:
 - document_id: n0e8n8ka
   url: https://magic.wizards.com/en/articles/archive/new-phyrexia-art-quiz-2011-05-16
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-01 20:45:48+00'
   capture_id: 1082467
   wayback_url: https://web.archive.org/web/20220701204548id_/https://magic.wizards.com/en/articles/archive/new-phyrexia-art-quiz-2011-05-16
-source_selection: The catalog's primary source rendered.
+- document_id: sq7773wt
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/711&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/711
+  lang: en
+  template: aspx
+  captured_at: '2011-09-15 17:51:28+00'
+  capture_id: 198925
+  wayback_url: https://web.archive.org/web/20110915175128id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/711&print=true
+  sha256: f34497b1880b9d5f2c848256468c67c1338a31053a36a6bf8c044cd3e97b5823
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: n0e8n8ka
   capture_id: 1082467

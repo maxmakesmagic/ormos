@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/card-preview/tokens-double-masters-2020-07-29
     captured_at: '2024-05-18 02:18:28+00'
     rule: url.article_section
+  duplicate_sources:
+  - x6bbzzzh
 sources:
 - document_id: 8g0czchc
   url: https://magic.wizards.com/en/news/card-preview/tokens-double-masters-2020-07-29
@@ -49,15 +51,24 @@ sources:
   captured_at: '2024-05-18 02:18:28+00'
   capture_id: 164013
   wayback_url: https://web.archive.org/web/20240518021828id_/https://magic.wizards.com/en/news/card-preview/tokens-double-masters-2020-07-29
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 8g0czchc
-  capture_id: 164013
-  url: https://magic.wizards.com/en/news/card-preview/tokens-double-masters-2020-07-29
-  wayback_url: https://web.archive.org/web/20240518021828id_/https://magic.wizards.com/en/news/card-preview/tokens-double-masters-2020-07-29
-  captured_at: '2024-05-18 02:18:28+00'
-  template: contentful
   sha256: eb319a06dcb7cc8862c9e5cadf8620c23c626d6d10b1a4724f4311cd4ef966bd
+- document_id: x6bbzzzh
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2020-07-29
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2020-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-11-01 02:04:04+00'
+  capture_id: 266112
+  wayback_url: https://web.archive.org/web/20221101020404id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2020-07-29
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: x6bbzzzh
+  capture_id: 266112
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2020-07-29
+  wayback_url: https://web.archive.org/web/20221101020404id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-double-masters-2020-07-29
+  captured_at: '2022-11-01 02:04:04+00'
+  template: drupal
+  sha256: fb3a838a0525d79f0e5bb4ff1dd0447c30dc021e4a8d1934921d16aeea545e94
 render_recovery: []
 ---
 With *Double Masters*, it's all in the name. Double the rares, double the fun! Not to mention the opportunity to double your tokens on the battlefield, and this set packs tons with the same beautiful full art you've come to expect.

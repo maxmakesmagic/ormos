@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/losing-types-2007-12-12
     captured_at: '2021-10-28 08:02:06+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - fmwt2t9q
 sources:
 - document_id: ddcazz4c
   url: https://magic.wizards.com/en/articles/archive/losing-types-2007-12-12
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-28 08:02:06+00'
   capture_id: 758544
   wayback_url: https://web.archive.org/web/20211028080206id_/https://magic.wizards.com/en/articles/archive/losing-types-2007-12-12
-source_selection: The catalog's primary source rendered.
+- document_id: fmwt2t9q
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1480
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1480
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:51:58+00'
+  capture_id: 1857500
+  wayback_url: https://web.archive.org/web/20080503185158id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1480
+  sha256: 31b2de3e321268ec593acfd6da58116902c9d55347d3174959f0552fba21c948
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ddcazz4c
   capture_id: 758544

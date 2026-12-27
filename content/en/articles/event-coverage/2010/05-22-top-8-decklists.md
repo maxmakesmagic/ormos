@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22-0
     captured_at: '2021-01-25 00:34:15+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - sbnrpbsk
 sources:
 - document_id: g16rxnxe
   url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-01-25 00:34:15+00'
   capture_id: 588666
   wayback_url: https://web.archive.org/web/20210125003415id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22-0
-source_selection: The catalog's primary source rendered.
+- document_id: sbnrpbsk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-26 23:35:50+00'
+  capture_id: 588663
+  wayback_url: https://web.archive.org/web/20211126233550id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2010-05-22
+  sha256: 59a32006f422fd6044cd7672ee46accc416d978c61a2605a405b3da5182c3d5c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g16rxnxe
   capture_id: 588666

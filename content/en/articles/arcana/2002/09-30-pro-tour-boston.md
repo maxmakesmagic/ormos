@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:57:58+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - gg6jznrj
 sources:
 - document_id: ewzn6y0r
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/193
@@ -50,19 +52,26 @@ sources:
   captured_at: '2008-05-03 18:57:58+00'
   capture_id: 1864066
   wayback_url: https://web.archive.org/web/20080503185758id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/193
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: ewzn6y0r
-  capture_id: 1864066
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/193
-  wayback_url: https://web.archive.org/web/20080503185758id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/193
-  captured_at: '2008-05-03 18:57:58+00'
-  template: classic_asp
   sha256: b205e161fdd88ea1413d458ce60419f51fd2e8ae647dd67a521cc32771146332
+- document_id: gg6jznrj
+  url: https://magic.wizards.com/en/articles/archive/arcana/pro-tour-boston-2002-09-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/pro-tour-boston-2002-09-30
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 07:58:25+00'
+  capture_id: 188641
+  wayback_url: https://web.archive.org/web/20211022075825id_/https://magic.wizards.com/en/articles/archive/arcana/pro-tour-boston-2002-09-30
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: gg6jznrj
+  capture_id: 188641
+  url: https://magic.wizards.com/en/articles/archive/arcana/pro-tour-boston-2002-09-30
+  wayback_url: https://web.archive.org/web/20211022075825id_/https://magic.wizards.com/en/articles/archive/arcana/pro-tour-boston-2002-09-30
+  captured_at: '2021-10-22 07:58:25+00'
+  template: drupal
+  sha256: b61cda06c4848081d4f67412ce2f79d082a82024720c1c78e867567bd1d9ea3f
 render_recovery: []
 ---
-* * *
-
 ![](https://i.ormos.uk/f9/98/f998c23ab7dc291e8f97ff12a94ec970e3a907dc13a494eb6979ca4a724da58a.jpg)
 
 Deep down inside, none of us are surprised. After an undefeated Day 2, Phoenix Foundation reaffirmed their dominance of the Team Rochester Format. Last year they took the tournament by storm, and after claiming the Team Masters they were just accepted as the best in the business. Lifetime undefeated isn't just a fancy turn of phrase.

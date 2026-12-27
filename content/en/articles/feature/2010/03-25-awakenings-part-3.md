@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-23 06:24:14+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fxg5wddq
 sources:
 - document_id: e4txzymd
   url: https://magic.wizards.com/en/articles/archive/feature/awakenings-part-3-2010-03-25-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-23 06:24:14+00'
   capture_id: 607979
   wayback_url: https://web.archive.org/web/20220523062414id_/https://magic.wizards.com/en/articles/archive/feature/awakenings-part-3-2010-03-25-0
-source_selection: The catalog's primary source rendered.
+- document_id: fxg5wddq
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/83b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/83b
+  lang: en
+  template: aspx
+  captured_at: '2010-06-23 05:24:05+00'
+  capture_id: 603317
+  wayback_url: https://web.archive.org/web/20100623052405id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/83b
+  sha256: 41441a67a07854480511eaeb891553f1c01c86cb0844abb05cb554da470740f9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e4txzymd
   capture_id: 607979

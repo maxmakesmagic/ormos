@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-10 20:28:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9brpzb2q
 sources:
 - document_id: 48bzjsp2
   url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-tokens-2009-04-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-10 20:28:17+00'
   capture_id: 147749
   wayback_url: https://web.archive.org/web/20220810202817id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-tokens-2009-04-20
-source_selection: The catalog's primary source rendered.
+- document_id: 9brpzb2q
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/171
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/171
+  lang: en
+  template: aspx
+  captured_at: '2011-08-11 05:19:43+00'
+  capture_id: 350990
+  wayback_url: https://web.archive.org/web/20110811051943id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/171
+  sha256: a3cf3614cadd8f18b74cd61e0cb65a38d9270bbd52f560a030c03ae3cc3fd694
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 48bzjsp2
   capture_id: 147749

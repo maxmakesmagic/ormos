@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:22:48+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - yfwrr1jw
 sources:
 - document_id: eawecaga
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/630
@@ -50,26 +52,31 @@ sources:
   captured_at: '2013-09-05 20:22:48+00'
   capture_id: 369149
   wayback_url: https://web.archive.org/web/20130905202248id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/630
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: eawecaga
-  capture_id: 369149
-  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/630
-  wayback_url: https://web.archive.org/web/20130905202248id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/630
-  captured_at: '2013-09-05 20:22:48+00'
-  template: aspx
   sha256: cf6d1a331e0f33c7fc64df3d530fed42d035a2d8aecb1836983232d022fce6ec
+- document_id: yfwrr1jw
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-tezzeret-agent-bolas-2011-01-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-tezzeret-agent-bolas-2011-01-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 08:55:28+00'
+  capture_id: 219757
+  wayback_url: https://web.archive.org/web/20220811085528id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-tezzeret-agent-bolas-2011-01-21
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: yfwrr1jw
+  capture_id: 219757
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-tezzeret-agent-bolas-2011-01-21
+  wayback_url: https://web.archive.org/web/20220811085528id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-tezzeret-agent-bolas-2011-01-21
+  captured_at: '2022-08-11 08:55:28+00'
+  template: drupal
+  sha256: dc54f8bb7bbcd0a7c23c7f3fcd04d29af318c049de8252c84e65a24db5722dbb
 render_recovery: []
 ---
-This week's wallpaper features Aleksi Briclot's Tezzeret, Agent of Bolas artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20130620142517/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+This week's wallpaper features Aleksi Briclot's Tezzeret, Agent of Bolas artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110121000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+<table><tbody><tr><td>&#10;						<a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x960.jpg">&#10;							<img alt="Tezzeret, Agent of Bolas" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/630_thumb.jpg"></a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1024x768.jpg">1024x768 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x960.jpg">1280x960 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x1024.jpg">1280x1024 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_2560x1600.jpg">2560x1600 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_320x480.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<img alt="Tezzeret, Agent of Bolas" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/mbs/g77jcee1z4_en.jpg"></td>&#10;				</tr></tbody></table>
 
   
-
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x960.jpg">&#10;        <img alt="Tezzeret, Agent of Bolas" src="http://media.wizards.com/images/magic/daily/arcana/630_thumb.jpg" title="Tezzeret, Agent of Bolas">&#10;      </a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1024x768.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x960.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_1280x1024.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_2560x1600.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_tezzeretagentofbolas_320x480.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img alt="Tezzeret, Agent of Bolas" src="http://media.wizards.com/images/magic/tcg/products/mbs/g77jcee1z4_en.jpg" title="Tezzeret, Agent of Bolas">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
-
-  
   
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers) 
-
-* * *
+[See past Wallpapers of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

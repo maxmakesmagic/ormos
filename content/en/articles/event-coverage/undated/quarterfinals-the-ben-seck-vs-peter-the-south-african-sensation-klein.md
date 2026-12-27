@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000-0
     captured_at: '2022-05-17 17:57:48+00'
     rule: meta.og_title
+  duplicate_sources:
+  - p6dsnkqr
 sources:
 - document_id: hmw38qv2
   url: https://magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-17 17:57:48+00'
   capture_id: 472356
   wayback_url: https://web.archive.org/web/20220517175748id_/https://magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000-0
-source_selection: The catalog's primary source rendered.
+- document_id: p6dsnkqr
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 05:54:12+00'
+  capture_id: 472353
+  wayback_url: https://web.archive.org/web/20220519055412id_/https://magic.wizards.com/en/articles/archive/event-coverage/quarterfinals-ben-seck-vs-peter-south-african-sensation-klein-2000
+  sha256: 3759452ddb269dd9bf1b8b9b80888a468dbde8060eebe3717b004287573bebe3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hmw38qv2
   capture_id: 472356

@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-1
     captured_at: '2022-01-21 03:15:01+00'
     rule: meta.og_title
+  duplicate_sources:
+  - w09ywwmw
 sources:
 - document_id: a606qsfn
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:15:01+00'
   capture_id: 488893
   wayback_url: https://web.archive.org/web/20220121031501id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: w09ywwmw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-7
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-7
+  lang: sna
+  template: drupal
+  captured_at: '2022-05-18 00:03:23+00'
+  capture_id: 488913
+  wayback_url: https://web.archive.org/web/20220518000323id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-pairings-2000-01-01-7
+  sha256: df2518a93cae56acb9c8403cebbbfa7b38628ef543232e647d29e0d75906225b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a606qsfn
   capture_id: 488893

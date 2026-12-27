@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-13 09:07:02+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hzc52t65
 sources:
 - document_id: dggkjp5k
   url: https://magic.wizards.com/en/articles/archive/arcana/know-your-magic-2012-06-11
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-13 09:07:02+00'
   capture_id: 173125
   wayback_url: https://web.archive.org/web/20220813090702id_/https://magic.wizards.com/en/articles/archive/arcana/know-your-magic-2012-06-11
-source_selection: The catalog's primary source rendered.
+- document_id: hzc52t65
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/991
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/991
+  lang: en
+  template: aspx
+  captured_at: '2013-02-14 23:53:31+00'
+  capture_id: 379051
+  wayback_url: https://web.archive.org/web/20130214235331id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/991
+  sha256: 25f13784da5ff69190d2337396d4d5ae36cac3286efe2fafd0d662ca8174734b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dggkjp5k
   capture_id: 173125

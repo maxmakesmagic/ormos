@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-28 00:08:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - taz1k22j
 sources:
 - document_id: jybe62ps
   url: https://magic.wizards.com/en/articles/archive/news/masters-edition-ii-faq-2008-09-23
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-28 00:08:48+00'
   capture_id: 1101560
   wayback_url: https://web.archive.org/web/20220528000848id_/https://magic.wizards.com/en/articles/archive/news/masters-edition-ii-faq-2008-09-23
-source_selection: The catalog's primary source rendered.
+- document_id: taz1k22j
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092308&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/092308
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:19:05+00'
+  capture_id: 233312
+  wayback_url: https://web.archive.org/web/20090604151905id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092308&print=true
+  sha256: 0aa9fbf85f126ea8536addedfb25d1f8f22a4330d3c751c8fe43678b5410f6ad
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jybe62ps
   capture_id: 1101560

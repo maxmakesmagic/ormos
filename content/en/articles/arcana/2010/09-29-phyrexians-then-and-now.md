@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-12-04 05:46:35+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9n3far02
 sources:
 - document_id: 17wex6nq
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/548
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-12-04 05:46:35+00'
   capture_id: 362753
   wayback_url: https://web.archive.org/web/20101204054635id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/548
-source_selection: The catalog's primary source rendered.
+- document_id: 9n3far02
+  url: https://magic.wizards.com/en/articles/archive/arcana/phyrexians-then-and-now-2010-09-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/phyrexians-then-and-now-2010-09-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 05:10:51+00'
+  capture_id: 188076
+  wayback_url: https://web.archive.org/web/20220810051051id_/https://magic.wizards.com/en/articles/archive/arcana/phyrexians-then-and-now-2010-09-29
+  sha256: 2334eef7503284a2eac0ccc9f0caceac8d56c32f66af44b8bd65c8de51a8ae4c
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 17wex6nq
   capture_id: 362753
@@ -101,11 +112,11 @@ Well, let's take a look at some cards from [Phyrexia vs. the Coalition](https://
 
 ![](https://i.ormos.uk/68/f1/68f11f3d61c1d84333d6c03629f4f7f08de0b205653208a77ab23979496c0bb3.jpg) 
 
-Phyrexian Hulk | Art by [Matthew D. Wilson](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matthew+d.+wilson%22])
+[Phyrexian Hulk](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Hulk) | Art by [Matthew D. Wilson](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22matthew+d.+wilson%22])
 
 ![](https://i.ormos.uk/a2/dd/a2dd2f456531ebf2210ddb62afe68165166e2fcf2fad71bcd23e5785f6f62d4d.jpg) 
 
-Geth, Lord of the Vault | Art by [Whit Brachna](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22whit+brachna%22])
+[Geth, Lord of the Vault](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geth%2C+Lord+of+the+Vault) | Art by [Whit Brachna](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22whit+brachna%22])
 
 * * *
 
@@ -113,10 +124,10 @@ Geth, Lord of the Vault | Art by [Whit Brachna](https://web.archive.org/web/2010
 
 ![](https://i.ormos.uk/15/66/1566956b97f8d60a2ee7cd21c3baba8cb0c8e27f41551536a791e3d597adad6b.jpg) 
 
-Phyrexian Plaguelord | Art by [Kev Walker](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev+walker%22])
+[Phyrexian Plaguelord](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord) | Art by [Kev Walker](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev+walker%22])
 
 ![](https://i.ormos.uk/e3/3c/e33c2d362e702212ae42e24e5eced1be9aa3e98ecf391adbb63d3090820a23b3.jpg) 
 
-Hand of the Praetors | Art by [Izzy](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22izzy%22])
+[Hand of the Praetors](https://web.archive.org/web/20100929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+the+Praetors) | Art by [Izzy](https://web.archive.org/web/20100929000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22izzy%22])
 
 If you'd like to know more about the Phyrexian incursion into Mirrodin, [the Mirrodin Site](https://web.archive.org/web/20101205075931/http://www.wizards.com/magic/mirrodin/#world) has much to show you.

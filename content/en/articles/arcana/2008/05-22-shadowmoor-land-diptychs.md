@@ -41,6 +41,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1596
     captured_at: '2008-05-25 18:48:09+00'
     rule: classic.byline_date
+  duplicate_sources:
+  - zdx47sfy
 sources:
 - document_id: 7fqh7ba8
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1596
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-25 18:48:09+00'
   capture_id: 1859496
   wayback_url: https://web.archive.org/web/20080525184809id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1596
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: zdx47sfy
+  url: https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-land-diptychs-2008-05-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/shadowmoor-land-diptychs-2008-05-22
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 03:31:47+00'
+  capture_id: 191561
+  wayback_url: https://web.archive.org/web/20210927033147id_/https://magic.wizards.com/en/articles/archive/arcana/shadowmoor-land-diptychs-2008-05-22
+  sha256: 4ef6fa9e9bccaffb8ebb7409b88cec4c1610d7f201deb0367caedd74a7fe15b8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7fqh7ba8
   capture_id: 1859496

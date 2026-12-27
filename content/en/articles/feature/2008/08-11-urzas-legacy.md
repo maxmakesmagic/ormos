@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 19:46:28+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qentcvt1
 sources:
 - document_id: 96ngnjgn
   url: https://magic.wizards.com/en/articles/archive/feature/urzas-legacy-2008-08-11
@@ -50,7 +52,17 @@ sources:
   captured_at: '2021-10-24 19:46:28+00'
   capture_id: 688255
   wayback_url: https://web.archive.org/web/20211024194628id_/https://magic.wizards.com/en/articles/archive/feature/urzas-legacy-2008-08-11
-source_selection: The catalog's primary source rendered.
+- document_id: qentcvt1
+  url: https://magic.wizards.com/en/articles/archive/feature/urzas-legacy-2008-08-11-0
+  page_key: magic.wizards.com/en/articles/archive/feature/urzas-legacy-2008-08-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 00:43:44+00'
+  capture_id: 688257
+  wayback_url: https://web.archive.org/web/20220526004344id_/https://magic.wizards.com/en/articles/archive/feature/urzas-legacy-2008-08-11-0
+  sha256: 25a636de9403e64f9620fdcb435641beef239e0410612127627238cfcd802820
+source_selection: Kept the story and the Urza's Legacy logo. Used the card and preview
+  images from the original set site.
 archive_source:
   document_id: 96ngnjgn
   capture_id: 688255
@@ -69,11 +81,11 @@ Look for foil-finished premium cards randomly inserted in select *Urza's Legacy*
 
 ### New Features
 
-Play with four brand new [preconstructed decks](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/Urzas_Legacy/UL_PCDs.asp) before the release of the expansion, exclusively through the [Arena League](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Arena/Welcome.asp) in the upcoming Tempest season.
+Play with four brand new [preconstructed decks](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks) before the release of the expansion, exclusively through the [Arena League](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=Arena/Welcome.asp) in the upcoming Tempest season.
 
 ### Story Line
 
-Urza continues to build a collection of artifacts that will defeat the Phyrexian invasion. Learn how with the assistance of his student Jhoira and Karn, the silver golem, Urza surveys the Thran mana rig in Shiv and uncovers its primary purpose. Find out this and more in the [Urza's Legacy Backstory](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/Urzas_Legacy/UZL_Backstory.asp)
+Urza continues to build a collection of artifacts that will defeat the Phyrexian invasion. Learn how with the assistance of his student Jhoira and Karn, the silver golem, Urza surveys the Thran mana rig in Shiv and uncovers its primary purpose. Find out this and more in the [Urza's Legacy Backstory](/sets/urzas-legacy/minisite/backstory)
 
 ### Cardlists & FAQs
 
@@ -92,10 +104,12 @@ Urza continues to build a collection of artifacts that will defeat the Phyrexian
 
 ### Preconstructed Decks
 
-*   [Crusher](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzaslegacy_themedeck#deck1 "Click to view 'Crusher'.")
-*   [Phyrexian Assault](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzaslegacy_themedeck#deck2 "Click to view 'Phyrexian Assault'.")
-*   [Radiant's Revenge](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzaslegacy_themedeck#deck3 "Click to view 'Radiant's Revenge'.")
-*   [Time Drain](https://web.archive.org/web/20080811000000/http://archive.wizards.com/productarticle.aspx?x=mtg_tcg_urzaslegacy_themedeck#deck4 "Click to view 'Time Drain'.")
+[All Decks](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks)
+
+*   [Crusher](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck1 "Click to view 'Crusher'.")
+*   [Phyrexian Assault](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck2 "Click to view 'Phyrexian Assault'.")
+*   [Radiant's Revenge](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck3 "Click to view 'Radiant's Revenge'.")
+*   [Time Drain](/en/articles/feature/2008/08-19-urzas-legacy-theme-decks#deck4 "Click to view 'Time Drain'.")
 
 In this follow-up to the *Urza's Saga* set, the obsessed planeswalker continues his quest across Dominaria for artifacts capable of holding off the Phyrexian invasion. The Yavimaya forest reluctantly provides the seed to grow a flying ship which, along with the artifacts, are to become *Urza's Legacy*.
 
@@ -103,13 +117,13 @@ In this follow-up to the *Urza's Saga* set, the obsessed planeswalker continues 
 
 ### Famous Cards
 
-![Future Sight Famous Card](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/UL_Multani.jpg)
+![Multani, Maro-Sorcerer](https://i.ormos.uk/d3/87/d3879725259d1c7e48f7b6f90ad7f0d465883dc603a8e712cab58b2d0551a34b.jpg)
 
 [More Preview Cards...](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/Urzas_Legacy/UL_Preview.asp)
 
 ### Art Preview
 
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/Urzas_Legacy/images/preview_bullet.jpg) [Click here to begin](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/Urzas_Legacy/preview1.html)
+*   ![](https://i.ormos.uk/aa/91/aa911618f202415e2813c4b44e58a20849925b1d0077ff1486b8e35c17495676.jpg) [Click here to begin](/sets/urzas-legacy/minisite/art-preview)
 
 ### Magazine Ads
 

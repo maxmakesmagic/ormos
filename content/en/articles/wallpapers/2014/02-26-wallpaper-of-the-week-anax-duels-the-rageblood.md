@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26-0
     captured_at: '2022-01-24 20:50:21+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - f2rpvqvp
 sources:
 - document_id: 2dtxyr57
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26-0
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-01-24 20:50:21+00'
   capture_id: 1229130
   wayback_url: https://web.archive.org/web/20220124205021id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26-0
-source_selection: The catalog's primary source rendered.
+- document_id: f2rpvqvp
+  url: http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-anax-duels-rageblood-2014-02-26
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-anax-duels-rageblood-2014-02-26
+  lang: en
+  template: drupal
+  captured_at: '2016-05-03 16:50:16+00'
+  capture_id: 1230758
+  wayback_url: https://web.archive.org/web/20160503165016id_/http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-anax-duels-rageblood-2014-02-26
+  sha256: cf927b3b4a66fdca32d084c8d5849682b68ee9c6f53566dd5efcb61929aa8780
+- document_id: f2rpvqvp
+  url: http://magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26
+  page_key: magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26
+  lang: en
+  template: drupal
+  captured_at: '2014-11-19 00:31:40+00'
+  capture_id: 1229125
+  wayback_url: https://web.archive.org/web/20141119003140id_/http://magic.wizards.com/en/articles/archive/wallpaper-week-anax-duels-rageblood-2014-02-26
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2dtxyr57
   capture_id: 1229130

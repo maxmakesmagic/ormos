@@ -70,7 +70,7 @@ The person whose team wins the most money at the event will be the winner. The w
 ![](https://i.ormos.uk/08/08/08087fdc4f3bc8b5c14245fe1a8fa569930cc0384ae2db946ecbab2d3727d620.jpg)
 
 *   [World Championships Results](/en/articles/event-coverage/2003/08-13-fantasy-pro-tour-worlds-results)
-*   [Pro Tour Yokohama Results](/en/articles/event-coverage/undated/fantasy-pro-tour-yokohama-results-2)
+*   [Pro Tour Yokohama Results](/en/articles/event-coverage/undated/fantasy-pro-tour-yokohama-results)
 *   [Pro Tour Venice Results](/en/articles/event-coverage/2003/03-26-fantasy-pro-tour-venice-results)
 *   [Pro Tour Chicago Results](/en/events/2003/ptchi03/fantasy-pro-tour-chicago-results)
 *   [Pro Tour Houston Results](/en/articles/event-coverage/2002/11-14-fantasy-pro-tour-houston-results)

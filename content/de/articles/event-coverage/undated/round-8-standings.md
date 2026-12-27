@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-3
     captured_at: '2022-05-21 18:27:57+00'
     rule: meta.og_title
+  duplicate_sources:
+  - nvjq6dkf
 sources:
 - document_id: em82mzj2
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 18:27:57+00'
   capture_id: 568990
   wayback_url: https://web.archive.org/web/20220521182757id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: nvjq6dkf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-9
+  lang: de
+  template: drupal
+  captured_at: '2022-05-19 00:19:31+00'
+  capture_id: 568997
+  wayback_url: https://web.archive.org/web/20220519001931id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-8-standings-2000-01-01-9
+  sha256: 2477aff6e46ed7fb25be935998e66a357d39f7273e1657ade6f8c128e6e2e5d6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: em82mzj2
   capture_id: 568990

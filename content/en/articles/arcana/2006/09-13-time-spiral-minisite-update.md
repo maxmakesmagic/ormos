@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:30:23+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - trsrme6m
 sources:
 - document_id: 5dd86e37
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1162
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:30:23+00'
   capture_id: 1850818
   wayback_url: https://web.archive.org/web/20080503183023id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1162
-source_selection: The catalog's primary source rendered.
+- document_id: trsrme6m
+  url: https://magic.wizards.com/en/articles/archive/arcana/time-spiral-minisite-update-2006-09-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/time-spiral-minisite-update-2006-09-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 07:55:11+00'
+  capture_id: 216099
+  wayback_url: https://web.archive.org/web/20211026075511id_/https://magic.wizards.com/en/articles/archive/arcana/time-spiral-minisite-update-2006-09-13
+  sha256: f65d9cccdf3245e6969fbe79e13e0dea799beda9179ddffb4d87e6488d77718a
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5dd86e37
   capture_id: 1850818

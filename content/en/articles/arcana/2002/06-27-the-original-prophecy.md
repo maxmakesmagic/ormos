@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-09-06 01:56:24+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - abcpbe8j
 sources:
 - document_id: 9q0d0jsw
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/126
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:37:37+00'
   capture_id: 1852337
   wayback_url: https://web.archive.org/web/20080503183737id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/126
-source_selection: The catalog's primary source rendered.
+- document_id: abcpbe8j
+  url: http://magic.wizards.com/en/articles/archive/arcana/original-prophecy-2002-06-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/original-prophecy-2002-06-27
+  lang: en
+  template: drupal
+  captured_at: '2016-04-25 11:35:43+00'
+  capture_id: 186418
+  wayback_url: https://web.archive.org/web/20160425113543id_/http://magic.wizards.com/en/articles/archive/arcana/original-prophecy-2002-06-27
+  sha256: 98654a414ed817352a29bf23bb29c449ecbf800128efc6a2dd106ef9842b15fa
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9q0d0jsw
   capture_id: 737119
@@ -93,8 +104,8 @@ render_recovery:
   - Baron Sengir
   occurrences: 1
 ---
-If you thought the set *Prophecy* was a little sub-par, check out the *card* Prophecy.
+If you thought the set *Prophecy* was a little sub-par, check out the *card* [Prophecy](https://web.archive.org/web/20020627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophecy).
 
-This *Homelands* common lifegain spell (I use the term loosely) is interesting because of it's art. In the center of the eye is reflected the real boss of *Homelands*, Ihsan's Shade. Baron Sengir had nothing on that guy.
+This *Homelands* common lifegain spell (I use the term loosely) is interesting because of it's art. In the center of the eye is reflected the real boss of *Homelands*, [Ihsan's Shade](https://web.archive.org/web/20020627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ihsan%27s+Shade). [Baron Sengir](https://web.archive.org/web/20020627000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baron+Sengir) had nothing on that guy.
 
 ![Prophecy - Ihsan's Shade](http://www.wizards.com/global/images/mtgcom_arcana_126_pic1_en.jpg)

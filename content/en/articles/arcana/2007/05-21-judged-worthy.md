@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/judged-worthy-2007-05-21
     captured_at: '2021-09-25 03:10:28+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - ft4y77zv
 sources:
 - document_id: 7968w7jy
   url: https://magic.wizards.com/en/articles/archive/judged-worthy-2007-05-21
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-09-25 03:10:28+00'
   capture_id: 714995
   wayback_url: https://web.archive.org/web/20210925031028id_/https://magic.wizards.com/en/articles/archive/judged-worthy-2007-05-21
-source_selection: The catalog's primary source rendered.
+- document_id: ft4y77zv
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1338
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1338
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:42:51+00'
+  capture_id: 1854274
+  wayback_url: https://web.archive.org/web/20080503184251id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1338
+  sha256: aabb5bdd5c5335f955e3b2013733114d567d66f9948060ee67688de1c47ea6bb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7968w7jy
   capture_id: 714995

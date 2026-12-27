@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/news/20030326a,0&amp;tablesort=4
     captured_at: '2005-12-01 16:59:57+00'
     rule: html.title
+  duplicate_sources:
+  - g72trhtb
 sources:
 - document_id: 4wq1xm0f
   url: http://www.wizards.com/default.asp?x=sideboard/news/20030326a,0&amp;tablesort=4
@@ -26,7 +28,16 @@ sources:
   captured_at: '2005-12-01 16:59:57+00'
   capture_id: 1353802
   wayback_url: https://web.archive.org/web/20051201165957id_/http://www.wizards.com/default.asp?x=sideboard/news/20030326a,0&amp;tablesort=4
-source_selection: The catalog's primary source rendered.
+- document_id: g72trhtb
+  url: http://www.wizards.com/default.asp?x=sideboard/news/20030326a,,it,0&amp;tablesort=2
+  page_key: wizards.com/default.asp?x=sideboard/news/20030326a,,it,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-12-04 01:47:30+00'
+  capture_id: 1343908
+  wayback_url: https://web.archive.org/web/20051204014730id_/http://www.wizards.com/default.asp?x=sideboard/news/20030326a,,it,0&amp;tablesort=2
+  sha256: 64fa721395e167b4ee12bd1126e45a57df8c09c2ab37234d3698ca0d90850428
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4wq1xm0f
   capture_id: 1353802

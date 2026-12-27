@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-sword-fire-and-ice-2013-06-12
     captured_at: '2022-01-25 14:41:24+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z9jzaxgh
 sources:
 - document_id: 0jd2qtwq
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-sword-fire-and-ice-2013-06-12
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-25 14:41:24+00'
   capture_id: 1230116
   wayback_url: https://web.archive.org/web/20220125144124id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-sword-fire-and-ice-2013-06-12
-source_selection: The catalog's primary source rendered.
+- document_id: z9jzaxgh
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1253
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1253
+  lang: en
+  template: aspx
+  captured_at: '2014-02-16 23:36:33+00'
+  capture_id: 321240
+  wayback_url: https://web.archive.org/web/20140216233633id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1253
+  sha256: 523180811b00e720e9ba070305a63fab7294fba3a037d6a88f7fa2c9fe1b69ee
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0jd2qtwq
   capture_id: 1230116

@@ -33,6 +33,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/vivid-land-art-2007-10-30
     captured_at: '2017-07-02 20:13:49+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - jk5t1631
 sources:
 - document_id: bbebxcy5
   url: http://magic.wizards.com/en/articles/archive/vivid-land-art-2007-10-30
@@ -42,7 +44,16 @@ sources:
   captured_at: '2017-07-02 20:13:49+00'
   capture_id: 1228904
   wayback_url: https://web.archive.org/web/20170702201349id_/http://magic.wizards.com/en/articles/archive/vivid-land-art-2007-10-30
-source_selection: The catalog's primary source rendered.
+- document_id: jk5t1631
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1451
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1451
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:49:24+00'
+  capture_id: 1856940
+  wayback_url: https://web.archive.org/web/20080503184924id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1451
+  sha256: 53a11cbe80a71efc2d36e154012dd974b329d974e8eea7e2f5e11d40be6deaa2
+source_selection: Kept the original card scan with the art and links.
 archive_source:
   document_id: bbebxcy5
   capture_id: 1228904
@@ -55,7 +66,7 @@ render_recovery: []
 ---
 *Lorwyn*'s cycle of uncommon "Vivid" lands help multicolor decks fix their mana, and also show off some of the more colorful places on the plane of Lorwyn.
 
-![Vivid Grove](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
+![Vivid Grove](https://i.ormos.uk/69/20/6920625267585bc8acabf6156caf6d41f77e4cef9b1d310a9b8c18066b399545.jpg)
 
 The art description of each card in the cycle contained a pretty simple request: to show a standard color-aligned location (a meadow, a creek, a marsh, a crag, or a grove) but with a rainbow of color somewhere in the piece. The five artists commissioned to illustrate the cards each solved the puzzle in a different way. Howard Lyon's [Vivid Grove](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Grove) shows a spectrum of sunlight filtering through the forest canopy, while Martina Pilcerova's [Vivid Crag](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Crag) shows prismatic light glinting off of shards of rock. Fred Fields's [Vivid Creek](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Creek) has the spray of a short waterfall creating the rainbow effect, and Rob Alexander's [Vivid Meadow](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Meadow) shows a traditional rainbow bending across the sky above the plain. Finally, John Avon's [Vivid Marsh](https://web.archive.org/web/20071030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vivid+Marsh) brings in the prismatic effect by showing an oily residue reflecting in the murky water. Check them all out below. Got a favorite?
 

@@ -87,7 +87,7 @@ Art by [Peter Mohrbacher](https://web.archive.org/web/20140110000000/http://gath
 
 What I love in this piece, aside from the total awesomeness, is that if you look at Mogis' feet you will see stones and at first you won't be sure what you're looking at. But as you look you might realize they are headstones marking a battlefield!
 
-Now that you've seen Mogis, let me remind you of the story of Arissa, an Iroan athlete. What? You don't remember Arissa? Let me remind you of her story, as told in [the second *Theros* Planeswalker's Guide](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2):
+Now that you've seen Mogis, let me remind you of the story of Arissa, an Iroan athlete. What? You don't remember Arissa? Let me remind you of her story, as told in [the second *Theros* Planeswalker's Guide](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2):
 
 > **Arissa**. A hero of recent Iroan games is a woman called Arissa. She comes from a little-known village and defeated all comers in javelin at the games, but that is not what gained her immortality. In a fit of jealousy, Mogis sent a black, bat-like creature to snatch the young son of an Akroan hero during the ceremony following the games. As it flew into the air with the child, Arissa threw her javelin farther than humanly possible, skewering the bat-thing; she caught the babe and returned it safe and sound.
 

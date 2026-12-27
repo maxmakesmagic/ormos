@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-04-28 00:50:21+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - yxsxw9sr
 sources:
 - document_id: b13jzgda
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1008
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-04-28 00:50:21+00'
   capture_id: 1847908
   wayback_url: https://web.archive.org/web/20080428005021id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1008
-source_selection: The catalog's primary source rendered.
+- document_id: yxsxw9sr
+  url: https://magic.wizards.com/en/articles/archive/arcana/lexicon-guildpact-edition-2006-02-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/lexicon-guildpact-edition-2006-02-06
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 20:43:34+00'
+  capture_id: 173383
+  wayback_url: https://web.archive.org/web/20211205204334id_/https://magic.wizards.com/en/articles/archive/arcana/lexicon-guildpact-edition-2006-02-06
+  sha256: 9d034fc9a296535c2eb80161b5eedd4e34a0dc279c942d7bc45bbf89b0ca916b
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: b13jzgda
   capture_id: 1847908
@@ -119,7 +130,7 @@ render_recovery:
 ---
 * * *
 
-The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Gigadrowse") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Guildpact* cards.
+The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Gigadrowse](https://web.archive.org/web/20060206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Guildpact* cards.
 
 * * *
 

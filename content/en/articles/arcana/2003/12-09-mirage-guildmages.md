@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 01:07:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gmzqm4ec
 sources:
 - document_id: 3s1vtk1r
   url: https://magic.wizards.com/en/articles/archive/arcana/mirage-guildmages-2003-12-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-24 01:07:58+00'
   capture_id: 182261
   wayback_url: https://web.archive.org/web/20211024010758id_/https://magic.wizards.com/en/articles/archive/arcana/mirage-guildmages-2003-12-09
-source_selection: The catalog's primary source rendered.
+- document_id: gmzqm4ec
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/467
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/467
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:44:04+00'
+  capture_id: 1886978
+  wayback_url: https://web.archive.org/web/20080503194404id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/467
+  sha256: 6fd652f1a32110b6e2ade72feb62c08f000fb50173d3c8e8778335f155684682
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3s1vtk1r
   capture_id: 182261

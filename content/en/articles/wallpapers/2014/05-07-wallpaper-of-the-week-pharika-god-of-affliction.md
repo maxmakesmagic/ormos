@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-pharika-god-affliction-2014-05-07
     captured_at: '2022-01-17 08:37:42+00'
     rule: url.article_section
+  duplicate_sources:
+  - e13z88b5
 sources:
 - document_id: bx01r3vc
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-pharika-god-affliction-2014-05-07
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-17 08:37:42+00'
   capture_id: 1230940
   wayback_url: https://web.archive.org/web/20220117083742id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-pharika-god-affliction-2014-05-07
-source_selection: The catalog's primary source rendered.
+- document_id: e13z88b5
+  url: https://magic.wizards.com/en/articles/archive/wallpaper-weekpharika-god-affliction-2014-05-07
+  page_key: magic.wizards.com/en/articles/archive/wallpaper-weekpharika-god-affliction-2014-05-07
+  lang: en
+  template: drupal
+  captured_at: '2022-09-25 12:47:18+00'
+  capture_id: 1230172
+  wayback_url: https://web.archive.org/web/20220925124718id_/https://magic.wizards.com/en/articles/archive/wallpaper-weekpharika-god-affliction-2014-05-07
+  sha256: 6985a541a183a7fa7ffd43a8f3f74b0007a81cca82a86993b2e665d9c5a4fa52
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bx01r3vc
   capture_id: 1230940

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-19 12:14:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - byggp5j2
 sources:
 - document_id: bs3dtjfz
   url: https://magic.wizards.com/en/articles/archive/arcana/secrets-cat-people-2008-04-17
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-01-19 12:14:44+00'
   capture_id: 191373
   wayback_url: https://web.archive.org/web/20220119121444id_/https://magic.wizards.com/en/articles/archive/arcana/secrets-cat-people-2008-04-17
-source_selection: The catalog's primary source rendered.
+- document_id: byggp5j2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1571
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1571
+  lang: en
+  template: aspx
+  captured_at: '2008-10-19 20:49:31+00'
+  capture_id: 748254
+  wayback_url: https://web.archive.org/web/20081019204931id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1571
+  sha256: 4ef6261b42d6fae4a8061793cb64b09a03cb083ed0931ec1427d304eecd066f9
+- document_id: byggp5j2
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1571
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1571
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-18 03:08:24+00'
+  capture_id: 1859180
+  wayback_url: https://web.archive.org/web/20080518030824id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1571
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bs3dtjfz
   capture_id: 191373

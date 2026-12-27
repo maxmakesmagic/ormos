@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:04:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - terj5s62
 sources:
 - document_id: 8zx76jm7
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/257
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:04:29+00'
   capture_id: 1869747
   wayback_url: https://web.archive.org/web/20080503190429id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/257
-source_selection: The catalog's primary source rendered.
+- document_id: terj5s62
+  url: https://magic.wizards.com/en/articles/archive/arcana/bambi-meets-wurm-2002-12-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/bambi-meets-wurm-2002-12-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 17:14:53+00'
+  capture_id: 152920
+  wayback_url: https://web.archive.org/web/20211024171453id_/https://magic.wizards.com/en/articles/archive/arcana/bambi-meets-wurm-2002-12-26
+  sha256: 9ba962133a9514c4376cc488737608fe94ca32b220f81abb69d630cd5ef5e8cc
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 8zx76jm7
   capture_id: 1869747

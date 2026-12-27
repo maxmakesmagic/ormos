@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-04-11 15:18:53+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - zcc032qt
 sources:
 - document_id: 11a3110j
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03052014
@@ -50,7 +52,16 @@ sources:
   captured_at: '2014-04-11 15:18:53+00'
   capture_id: 659777
   wayback_url: https://web.archive.org/web/20140411151853id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03052014
-source_selection: The catalog's primary source rendered.
+- document_id: zcc032qt
+  url: https://magic.wizards.com/en/articles/archive/feature/2014-eternal-weekend-set-october-2014-03-05
+  page_key: magic.wizards.com/en/articles/archive/feature/2014-eternal-weekend-set-october-2014-03-05
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 16:56:33+00'
+  capture_id: 600867
+  wayback_url: https://web.archive.org/web/20220527165633id_/https://magic.wizards.com/en/articles/archive/feature/2014-eternal-weekend-set-october-2014-03-05
+  sha256: 8bf38eba90a74f444bc96eaf6fdfc72954d4870fb34178e2c44847008824241d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 11a3110j
   capture_id: 659777

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 23:30:01+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z2c9n144
 sources:
 - document_id: vvfs7f0f
   url: https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-iizuka-ruthless-2005-05-25
@@ -50,19 +52,28 @@ sources:
   captured_at: '2021-10-24 23:30:01+00'
   capture_id: 180287
   wayback_url: https://web.archive.org/web/20211024233001id_/https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-iizuka-ruthless-2005-05-25
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: vvfs7f0f
-  capture_id: 180287
-  url: https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-iizuka-ruthless-2005-05-25
-  wayback_url: https://web.archive.org/web/20211024233001id_/https://magic.wizards.com/en/articles/archive/arcana/meet-saviors-iizuka-ruthless-2005-05-25
-  captured_at: '2021-10-24 23:30:01+00'
-  template: drupal
   sha256: 7542b400b82fb7977ec077254fbf77716aabc0b231a9d95546320934b9be1978
+- document_id: z2c9n144
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/828
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/828
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:29:02+00'
+  capture_id: 1906075
+  wayback_url: https://web.archive.org/web/20080503202902id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/828
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: z2c9n144
+  capture_id: 1906075
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/828
+  wayback_url: https://web.archive.org/web/20080503202902id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/828
+  captured_at: '2008-05-03 20:29:02+00'
+  template: classic_asp
+  sha256: 16fd4237efeb15ab2838d821975246f555457e60a4bba632f869638df7aa51aa
 render_recovery: []
 ---
-[](https://web.archive.org/web/20050525000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/sok/iizuka)
+[![Iizuka the Ruthless by Gwendolyn Kestrel](https://i.ormos.uk/71/b9/71b9571a0e663dc3de1cf1e9baf08f072f82b797df911f47b2aa75de473ab943.jpg)](https://web.archive.org/web/20080415035810/http://www.wizards.com/default.asp?x=magic/sok/iizuka)
 
 Ready for the next *Saviors of Kamigawa* legend vignette? 
 
-This week's story is "[Iizuka the Ruthless](https://web.archive.org/web/20050525000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/sok/iizuka)" by Gwendolyn Kestrel, the tale of an ambitious samurai willing to do whatever it took to fulfill his destiny. Enjoy!
+This week's story is "[Iizuka the Ruthless](https://web.archive.org/web/20080415035810/http://www.wizards.com/default.asp?x=magic/sok/iizuka)" by Gwendolyn Kestrel, the tale of an ambitious samurai willing to do whatever it took to fulfill his destiny. Enjoy!

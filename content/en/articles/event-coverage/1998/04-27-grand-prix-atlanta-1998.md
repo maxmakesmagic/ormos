@@ -24,6 +24,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/events/coverage/gpatl98
     captured_at: '2016-08-30 21:46:45+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - hkdygrhv
 sources:
 - document_id: 51v3vqts
   url: http://magic.wizards.com/en/events/coverage/gpatl98
@@ -33,7 +35,16 @@ sources:
   captured_at: '2016-08-30 21:46:45+00'
   capture_id: 21784
   wayback_url: https://web.archive.org/web/20160830214645id_/http://magic.wizards.com/en/events/coverage/gpatl98
-source_selection: The catalog's primary source rendered.
+- document_id: hkdygrhv
+  url: http://magic.wizards.com/en/node/940061
+  page_key: magic.wizards.com/en/node/940061
+  lang: en
+  template: drupal
+  captured_at: '2016-07-03 12:55:18+00'
+  capture_id: 2530773
+  wayback_url: https://web.archive.org/web/20160703125518id_/http://magic.wizards.com/en/node/940061
+  sha256: 2bb820e254eb5d7c30d45b6fd31d173ff3a9701cadb0e0a1c78e9b5ab58df527
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 51v3vqts
   capture_id: 21784

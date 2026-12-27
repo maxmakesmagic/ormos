@@ -197,7 +197,7 @@ No, only one premium card can appear per pack. You’ll have to settle with pack
 
 **Can you tell us what the 121 purple cards are?**
 
-If you’re interested, just check out this week’s feature article – [a sortable Time Spiral spoiler](/en/articles/feature/2006/09-25-time-spiral-sortable-spoiler-2).
+If you’re interested, just check out this week’s feature article – [a sortable Time Spiral spoiler](/en/articles/feature/2006/09-25-time-spiral-sortable-spoiler).
 
 **How did you decide which cards became one of the 121 cards?**
 

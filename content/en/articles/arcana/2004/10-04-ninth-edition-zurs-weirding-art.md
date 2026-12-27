@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:06:47+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qj9v0mbq
 sources:
 - document_id: a18a2cwk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/662
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:06:47+00'
   capture_id: 1900791
   wayback_url: https://web.archive.org/web/20080503200647id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/662
-source_selection: The catalog's primary source rendered.
+- document_id: qj9v0mbq
+  url: https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-zurs-weirding-art-2004-10-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-zurs-weirding-art-2004-10-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 06:40:32+00'
+  capture_id: 186117
+  wayback_url: https://web.archive.org/web/20211021064032id_/https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-zurs-weirding-art-2004-10-04
+  sha256: 4433f45bd1f527a68f1690a1cf612a831705e9d53f0b24347a830a4e28e9a91e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a18a2cwk
   capture_id: 1900791
@@ -79,16 +90,16 @@ render_recovery:
 ---
 * * *
 
-You chose rk post's sketch for Zur's Weirding during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. How'd you like to see the fruits of rk's labor?
+You chose rk post's sketch for [Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. How'd you like to see the fruits of rk's labor?
 
 First, the sketch again:
 
 ![Zur's Weirding sketch by rk post](https://i.ormos.uk/e3/76/e376d7471b4d65a3b01c3efb8eaa6edaa39269362fbb61dc27bfcea0e565c4be.jpg)  
-*Zur's Weirding sketch by rk post*
+*[Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) sketch by rk post*
 
 And here's the final piece:
 
 ![Ninth Edition Zur's Weirding art by rk post](https://i.ormos.uk/9a/89/9a89dba6b96a97e0b931bc3c567fb216f34dadcfc9c728c50af8b89769b900a4.jpg)  
-*Ninth Edition Zur's Weirding art by rk post*
+*Ninth Edition [Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) art by rk post*
 
-Clearly the art in *Ninth Edition* is going to be fantastic. Tune in to **magicthegathering.com** next Monday to see the final art for Rebecca Guay's Elvish Piper!
+Clearly the art in *Ninth Edition* is going to be fantastic. Tune in to **magicthegathering.com** next Monday to see the final art for Rebecca Guay's [Elvish Piper](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper)!

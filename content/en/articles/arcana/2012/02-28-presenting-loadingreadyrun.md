@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-02 05:51:15+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tphwsk0q
 sources:
 - document_id: nz7gg2mh
   url: https://magic.wizards.com/en/articles/archive/arcana/presenting-loadingreadyrun-2012-02-28
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-02 05:51:15+00'
   capture_id: 188607
   wayback_url: https://web.archive.org/web/20220702055115id_/https://magic.wizards.com/en/articles/archive/arcana/presenting-loadingreadyrun-2012-02-28
-source_selection: The catalog's primary source rendered.
+- document_id: tphwsk0q
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/917
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/917
+  lang: en
+  template: aspx
+  captured_at: '2013-05-20 06:06:53+00'
+  capture_id: 377528
+  wayback_url: https://web.archive.org/web/20130520060653id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/917
+  sha256: ebbbe179939f3c4ff580a7de4d87eeae3c9c1d1987dc3dd511991e53f418b5b5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nz7gg2mh
   capture_id: 188607

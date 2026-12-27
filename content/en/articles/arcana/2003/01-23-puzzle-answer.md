@@ -207,7 +207,7 @@ render_recovery:
 ---
 * * *
 
-As expected, there were multiple answers to [Tuesday's puzzle](/en/articles/arcana/2003/01-21-magic-puzzle-2). Some are a little crazier than others. All of the solutions begin with:
+As expected, there were multiple answers to [Tuesday's puzzle](/en/articles/arcana/2003/01-21-magic-puzzle). Some are a little crazier than others. All of the solutions begin with:
 
 1.  Tap Brushland and two other painlands for ![4 Mana](https://i.ormos.uk/36/29/3629288966daa042decf01d3752789ab6676fddd67c3679fa580cd3baecae158.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif).
 2.  Play Living Wish and copy it with Mirari, leaving ![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif) in your mana pool.

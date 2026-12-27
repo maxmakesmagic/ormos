@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-26 05:22:45+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gcm2x3m5
 sources:
 - document_id: 0qd9emxv
   url: https://magic.wizards.com/en/articles/archive/arcana/mirage-black-text-quiz-2004-12-21
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-26 05:22:45+00'
   capture_id: 182258
   wayback_url: https://web.archive.org/web/20211026052245id_/https://magic.wizards.com/en/articles/archive/arcana/mirage-black-text-quiz-2004-12-21
-source_selection: The catalog's primary source rendered.
+- document_id: gcm2x3m5
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/717
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/717
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:21:12+00'
+  capture_id: 1903256
+  wayback_url: https://web.archive.org/web/20080503202112id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/717
+  sha256: ff5b51207ebcb616ae439affa91a70dc590015dd7ab7d37d78395c9823209885
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0qd9emxv
   capture_id: 182258

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2011-08-07 19:48:26+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - xcmtz6mq
 sources:
 - document_id: chq3jxng
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/724
@@ -50,7 +52,16 @@ sources:
   captured_at: '2011-08-07 19:48:26+00'
   capture_id: 373448
   wayback_url: https://web.archive.org/web/20110807194826id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/724
-source_selection: The catalog's primary source rendered.
+- document_id: xcmtz6mq
+  url: https://magic.wizards.com/en/articles/archive/arcana/junes-fnm-card-2011-06-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/junes-fnm-card-2011-06-02
+  lang: en
+  template: drupal
+  captured_at: '2022-09-26 10:18:27+00'
+  capture_id: 172845
+  wayback_url: https://web.archive.org/web/20220926101827id_/https://magic.wizards.com/en/articles/archive/arcana/junes-fnm-card-2011-06-02
+  sha256: c3dd127b3e367453662a1af876a2e4a0bfba24713da6b8c887e2c145cd9f18ce
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: chq3jxng
   capture_id: 373448

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-mogis-god-slaughter-2014-01-22-0
     captured_at: '2022-01-24 16:05:44+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - chevwfbq
 sources:
 - document_id: 84nqm96b
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-mogis-god-slaughter-2014-01-22-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-24 16:05:44+00'
   capture_id: 1230068
   wayback_url: https://web.archive.org/web/20220124160544id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-mogis-god-slaughter-2014-01-22-0
-source_selection: The catalog's primary source rendered.
+- document_id: chevwfbq
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mogis-god-slaughter-2014-01-22
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mogis-god-slaughter-2014-01-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 15:49:51+00'
+  capture_id: 1230919
+  wayback_url: https://web.archive.org/web/20211016154951id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mogis-god-slaughter-2014-01-22
+  sha256: 725e24a5f82b04bec3058acee0aa4bcd56d31a3a1737368cf63dcfc6790ed712
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 84nqm96b
   capture_id: 1230068

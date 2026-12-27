@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-29 09:28:42+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - j8m2s9z7
 sources:
 - document_id: j1hzvfcd
   url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-product-section-2009-04-15
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-29 09:28:42+00'
   capture_id: 147741
   wayback_url: https://web.archive.org/web/20211129092842id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-product-section-2009-04-15
-source_selection: The catalog's primary source rendered.
+- document_id: j8m2s9z7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/168
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/168
+  lang: en
+  template: aspx
+  captured_at: '2014-02-25 00:48:43+00'
+  capture_id: 348068
+  wayback_url: https://web.archive.org/web/20140225004843id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/168
+  sha256: 4ce84371406ed05b41b6d70d7af4a546e22792c0f807d65b8a06f6587ba98dc7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: j1hzvfcd
   capture_id: 147741

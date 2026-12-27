@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-5232014-2014-05-23
     captured_at: '2022-01-25 04:29:45+00'
     rule: url.article_section
+  duplicate_sources:
+  - x00j3e9y
 sources:
 - document_id: h222z0j2
   url: https://magic.wizards.com/en/articles/archive/decks-week-5232014-2014-05-23-0
@@ -57,7 +59,16 @@ sources:
   captured_at: '2022-01-25 04:29:45+00'
   capture_id: 298663
   wayback_url: https://web.archive.org/web/20220125042945id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-5232014-2014-05-23
-source_selection: The catalog's primary source rendered.
+- document_id: x00j3e9y
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1500
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1500
+  lang: en
+  template: aspx
+  captured_at: '2014-05-28 13:01:09+00'
+  capture_id: 325131
+  wayback_url: https://web.archive.org/web/20140528130109id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1500
+  sha256: 04b5a52b15f3f07703ac23f6dd80035d5032e343a7852081c6e72df0667f3d80
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: h222z0j2
   capture_id: 298486
@@ -68,11 +79,11 @@ archive_source:
   sha256: cccef22f4a31cdfa00076751736f4ee40a41aa1e2cb573d1f2000f71439b36b8
 render_recovery: []
 ---
-Congratulations to Patrick Chapin, [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140523000000/https://magic.wizards.com/en/events/coverage/chapins-journey-takes-him-pro-tour-title) champion! Patrick overcame an impressive Top 8 that featured three Top 25 regulars—reigning Player of the Year Josh Utter-Leyton, [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20140523000000/https://magic.wizards.com/en/events/coverage/cifka-savors-pro-tour-breakfast-champions) Champion Stanislav Cifka, and now-No. 1-ranked player Reid Duke—and recent Grand Prix powerhouse Nam Sung Wook. The Top 8 also included relative newcomer Yuuki Ichikawa and [longtime King of the Hill](/en/articles/event-coverage/2014/05-18-feature-the-andrea-mengucci-story), Andrea Mengucci. If you dream of Pro Tour glory yourself, head to a Pro Tour Qualifier (PTQ) near you for Pro Tour ***Magic** 2015*. Find one with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#m15). Good luck and have fun!
+Congratulations to Patrick Chapin, [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title) champion! Patrick overcame an impressive Top 8 that featured three Top 25 regulars—reigning Player of the Year Josh Utter-Leyton, [Pro Tour *Return to Ravnica*](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) Champion Stanislav Cifka, and now-No. 1-ranked player Reid Duke—and recent Grand Prix powerhouse Nam Sung Wook. The Top 8 also included relative newcomer Yuuki Ichikawa and [longtime King of the Hill](/en/articles/event-coverage/2014/05-18-feature-the-andrea-mengucci-story), Andrea Mengucci. If you dream of Pro Tour glory yourself, head to a Pro Tour Qualifier (PTQ) near you for Pro Tour ***Magic** 2015*. Find one with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#m15). Good luck and have fun!
 
 *   **Pro Tour *Journey into Nyx* (Block Constructed)**
-    *   [Top 8 Decklists](https://web.archive.org/web/20140523000000/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decklists-2014-05-17)
-    *   [Top Decklists, 18 Points or More](https://web.archive.org/web/20140523000000/https://magic.wizards.com/en/articles/archive/event-coverage/top-block-constructed-decklists-2014-05-18)
+    *   [Top 8 Decklists](/en/events/2014/ptjou14/top-8-decklists)
+    *   [Top Decklists, 18 Points or More](/en/events/2014/ptjou14/top-block-constructed-decklists)
 
 *   **Pro Tour ***Magic** 2015* Qualifier Season (Sealed)**
     *   [Berkeley, California](/en/articles/event-coverage/2014/05-22-pro-tour-magic-2015-qualifier-season-top-8-standard-decklists-2)

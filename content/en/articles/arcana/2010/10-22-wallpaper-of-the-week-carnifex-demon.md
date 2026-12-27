@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 06:10:12+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - bq4gbqcr
 sources:
 - document_id: 32hcr4jk
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-carnifex-demon-2010-10-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-29 06:10:12+00'
   capture_id: 219461
   wayback_url: https://web.archive.org/web/20220629061012id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-carnifex-demon-2010-10-22
-source_selection: The catalog's primary source rendered.
+- document_id: bq4gbqcr
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/565
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/565
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:00:32+00'
+  capture_id: 363191
+  wayback_url: https://web.archive.org/web/20130905200032id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/565
+  sha256: 91bfb5dda3273f03380c51d2ac7d79a7b69515c01474221d137b7c2ee4275a9d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 32hcr4jk
   capture_id: 219461

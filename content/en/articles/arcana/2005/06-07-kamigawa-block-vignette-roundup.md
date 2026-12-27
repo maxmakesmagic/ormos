@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:29:37+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ws4fpxbp
 sources:
 - document_id: cpaptf36
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/836
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:29:37+00'
   capture_id: 1906202
   wayback_url: https://web.archive.org/web/20080503202937id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/836
-source_selection: The catalog's primary source rendered.
+- document_id: ws4fpxbp
+  url: https://magic.wizards.com/en/articles/archive/arcana/kamigawa-block-vignette-roundup-2005-06-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/kamigawa-block-vignette-roundup-2005-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 21:06:56+00'
+  capture_id: 172880
+  wayback_url: https://web.archive.org/web/20220120210656id_/https://magic.wizards.com/en/articles/archive/arcana/kamigawa-block-vignette-roundup-2005-06-07
+  sha256: 4283232cd73ac25343eb9b19a61bd735577dab5ef9068ea75b22005c5cb6aa06
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: cpaptf36
   capture_id: 1906202

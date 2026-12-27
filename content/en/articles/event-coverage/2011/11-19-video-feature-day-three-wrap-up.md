@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19-0
     captured_at: '2021-11-29 12:31:04+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - sdgj52bk
 sources:
 - document_id: 5q5nkwh5
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2021-11-29 12:31:04+00'
   capture_id: 596946
   wayback_url: https://web.archive.org/web/20211129123104id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19-0
-source_selection: The catalog's primary source rendered.
+- document_id: sdgj52bk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-20 05:48:10+00'
+  capture_id: 596942
+  wayback_url: https://web.archive.org/web/20220820054810id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-18
+  sha256: b622d8f3c34a1aac771d78b32595f597122d268a3fe0d2b8caa53187f41b8e81
+- document_id: sdgj52bk
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19
+  lang: en
+  template: drupal
+  captured_at: '2015-10-20 02:01:37+00'
+  capture_id: 596943
+  wayback_url: https://web.archive.org/web/20151020020137id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-three-wrap-2011-11-19
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5q5nkwh5
   capture_id: 596946

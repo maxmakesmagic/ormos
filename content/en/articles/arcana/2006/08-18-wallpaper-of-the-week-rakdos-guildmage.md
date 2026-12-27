@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:44:24+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - k1pz97pn
 sources:
 - document_id: 368wzzz2
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1145
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:05+00'
   capture_id: 1850471
   wayback_url: https://web.archive.org/web/20080616121505id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1145
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: k1pz97pn
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-guildmage-2006-08-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-guildmage-2006-08-18
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 00:16:47+00'
+  capture_id: 219667
+  wayback_url: https://web.archive.org/web/20220629001647id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-rakdos-guildmage-2006-08-18
+  sha256: f534715e8d3c49a8d571e236d5ddd31f7924373029ce8e704506537bcfa75714
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 368wzzz2
   capture_id: 1850471
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Jeremy Jarvis's **Rakdos Guildmage** from the *Dissension* set. Enjoy.
+T this week's desktop wallpaper is Jeremy Jarvis's **[Rakdos Guildmage](https://web.archive.org/web/20060818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage)** from the *Dissension* set. Enjoy.
 
   
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-07 14:31:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - j6wbrgj9
 sources:
 - document_id: 959hgw8w
   url: https://magic.wizards.com/en/articles/archive/arcana/how-enormous-2009-09-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-07 14:31:30+00'
   capture_id: 170877
   wayback_url: https://web.archive.org/web/20211207143130id_/https://magic.wizards.com/en/articles/archive/arcana/how-enormous-2009-09-08
-source_selection: The catalog's primary source rendered.
+- document_id: j6wbrgj9
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/272
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/272
+  lang: en
+  template: aspx
+  captured_at: '2010-01-17 10:00:43+00'
+  capture_id: 354806
+  wayback_url: https://web.archive.org/web/20100117100043id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/272
+  sha256: 1cf81622102140795df7704169c8002409ee6adcf2b4b1b31b565c339e6a1019
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 959hgw8w
   capture_id: 170877

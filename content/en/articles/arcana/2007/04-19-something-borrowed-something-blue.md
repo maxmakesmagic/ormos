@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/something-borrowed-something-blue-2007-04-19
     captured_at: '2021-09-25 04:48:49+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - 95rbjgk5
 sources:
 - document_id: 0zta15gd
   url: https://magic.wizards.com/en/articles/archive/something-borrowed-something-blue-2007-04-19
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-09-25 04:48:49+00'
   capture_id: 1195700
   wayback_url: https://web.archive.org/web/20210925044849id_/https://magic.wizards.com/en/articles/archive/something-borrowed-something-blue-2007-04-19
-source_selection: The catalog's primary source rendered.
+- document_id: 95rbjgk5
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1316
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1316
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:41:16+00'
+  capture_id: 1853624
+  wayback_url: https://web.archive.org/web/20080503184116id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1316
+  sha256: c08d325db25c010afd2e4d3cf5be02fe15b7127ec3c72da5bd731a1183e98069
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0zta15gd
   capture_id: 1195700

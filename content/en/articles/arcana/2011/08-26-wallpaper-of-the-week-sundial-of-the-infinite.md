@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:45:29+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - crs94j5w
 sources:
 - document_id: ayd1gxpe
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/785
@@ -50,31 +52,31 @@ sources:
   captured_at: '2013-09-05 22:45:29+00'
   capture_id: 374580
   wayback_url: https://web.archive.org/web/20130905224529id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/785
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: ayd1gxpe
-  capture_id: 374580
-  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/785
-  wayback_url: https://web.archive.org/web/20130905224529id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/785
-  captured_at: '2013-09-05 22:45:29+00'
-  template: aspx
   sha256: 37c764e233b5a5348b2dbdbe006db55d8404eddb7d0e81ee70783c49cf046f86
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Sundial of the Infinite
-  occurrences: 2
+- document_id: crs94j5w
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sundial-infinite-2011-08-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sundial-infinite-2011-08-26
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 21:11:38+00'
+  capture_id: 219749
+  wayback_url: https://web.archive.org/web/20220628211138id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sundial-infinite-2011-08-26
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: crs94j5w
+  capture_id: 219749
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sundial-infinite-2011-08-26
+  wayback_url: https://web.archive.org/web/20220628211138id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sundial-infinite-2011-08-26
+  captured_at: '2022-06-28 21:11:38+00'
+  template: drupal
+  sha256: fea8853ed4122dc1a043747d427ed57988e3b736a1d85aab2292e6a8ae0acbae
+render_recovery: []
 ---
-This week's wallpaper features Vincent Proce's Sundial of the Infinite, from the [***Magic** 2012* Core Set](https://web.archive.org/web/20130620141933/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+This week's wallpaper features Vincent Proce's [Sundial of the Infinite](https://web.archive.org/web/20110826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite), from the [***Magic** 2012* Core Set](https://web.archive.org/web/20110826000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/magic2012). Enjoy.
+
+<table><tbody><tr><td>&#10;						<a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x960.jpg">&#10;							<img alt="Sundial of the Infinite" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/785_thumb.jpg"></a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1024x768.jpg">1024x768 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x960.jpg">1280x960 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x1024.jpg">1280x1024 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_2560x1600.jpg">2560x1600 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_640x960.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td><div><div><img alt="Sundial of the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sundial+of+the+Infinite"></div></div></td>&#10;				</tr></tbody></table>
 
   
-
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x960.jpg">&#10;        <img alt="Sundial of the Infinite" src="http://media.wizards.com/images/magic/daily/arcana/785_thumb.jpg" title="Sundial of the Infinite">&#10;      </a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1024x768.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x960.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_1280x1024.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_2560x1600.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_sundialoftheinfinite_640x960.jpg">640x960 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Sundial of the Infinite" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sundial%20of%20the%20Infinite&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
-
-  
   
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers)
+[See past Wallpapers of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

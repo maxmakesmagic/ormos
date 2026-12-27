@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:37:32+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zvbwkq30
 sources:
 - document_id: 59bnpcgn
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1258
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:37:32+00'
   capture_id: 1852306
   wayback_url: https://web.archive.org/web/20080503183732id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1258
-source_selection: The catalog's primary source rendered.
+- document_id: zvbwkq30
+  url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-sliver-sketches-2007-01-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/planar-chaos-sliver-sketches-2007-01-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 17:05:24+00'
+  capture_id: 188207
+  wayback_url: https://web.archive.org/web/20211024170524id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-sliver-sketches-2007-01-29
+  sha256: 5ff08f13246dce1712f790f2c31eb82bfc960a9ddcfdd565abb7e0b553ac41ce
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 59bnpcgn
   capture_id: 1852306
@@ -112,7 +123,7 @@ Answer:
 
 ![](https://i.ormos.uk/fd/17/fd17d5a98eedf4e8a4dfb140878dfdde996169b004c481f2929f3a15ad47dd85.jpg)
 
-*Battering Sliver art by Greg Staples*
+*[Battering Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battering+Sliver) art by Greg Staples*
 
 <figure class="card-frame"><a><img alt="Battering Sliver" src="https://i.ormos.uk/f3/c7/f3c75ec31cf3eb813c0ec090b31abff7790a83245c0894a9bec3a6773acc5750.jpg"></a></figure>
 
@@ -125,7 +136,7 @@ Answer:
 
 ![](https://i.ormos.uk/83/c8/83c8579e07af0bdd1df0cb970e12ea422f63e440af47ed9658cfef4da259092f.jpg)
 
-*Spitting Sliver art by Steve Ellis*
+*[Spitting Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Sliver) art by Steve Ellis*
 
 <figure class="card-frame"><a><img alt="Spitting Sliver" src="https://i.ormos.uk/f8/d8/f8d8582c689943393af7db97c6e52bf2b298100d031c0dc6fd042d3c97b2dcd6.jpg"></a></figure>
 
@@ -138,7 +149,7 @@ Answer:
 
 ![](https://i.ormos.uk/e2/35/e235e6224e775e0e394aee973e9a0adb36d23b662cade54d44b5a51b69fe713f.jpg)
 
-*Dormant Sliver art by Lars Grant-West*
+*[Dormant Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Sliver) art by Lars Grant-West*
 
 <figure class="card-frame"><a><img alt="Dormant Sliver" src="https://i.ormos.uk/98/d3/98d3c5e9cc0907024a44f75128041e0fea5e1a499b45c3b40ec219391624f428.jpg"></a></figure>
 
@@ -151,6 +162,6 @@ Answer:
 
 ![](https://i.ormos.uk/23/6c/236cc8ec9722124fd855e9e31f93ba81047b5d425d85e73367ea814b862d6e21.jpg)
 
-*Cautery Sliver art by Danny Orizio*
+*[Cautery Sliver](https://web.archive.org/web/20070129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cautery+Sliver) art by Danny Orizio*
 
 <figure class="card-frame"><a><img alt="Cautery Sliver" src="https://i.ormos.uk/03/59/0359542d080a50ec6bee4577fdd9edbbb0b079add2a8f5d3d7d12baed818b95a.jpg"></a></figure>

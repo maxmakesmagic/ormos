@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 07:37:31+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - e60sqzxn
 sources:
 - document_id: bff90x8r
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1687
@@ -50,30 +52,29 @@ sources:
   captured_at: '2009-06-04 07:37:31+00'
   capture_id: 348333
   wayback_url: https://web.archive.org/web/20090604073731id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1687
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: bff90x8r
-  capture_id: 348333
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1687
-  wayback_url: https://web.archive.org/web/20090604073731id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1687
-  captured_at: '2009-06-04 07:37:31+00'
-  template: aspx
   sha256: 7952e2b667e00faee7681f798cffe57307f927d1a57ee84ecce04e5c72ce26ad
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Brilliant_Ultimatum')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Brilliant Ultimatum
-  occurrences: 1
+- document_id: e60sqzxn
+  url: https://magic.wizards.com/en/articles/archive/arcana/filigree-texts-2008-09-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/filigree-texts-2008-09-29
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:01:11+00'
+  capture_id: 166698
+  wayback_url: https://web.archive.org/web/20211130100111id_/https://magic.wizards.com/en/articles/archive/arcana/filigree-texts-2008-09-29
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: e60sqzxn
+  capture_id: 166698
+  url: https://magic.wizards.com/en/articles/archive/arcana/filigree-texts-2008-09-29
+  wayback_url: https://web.archive.org/web/20211130100111id_/https://magic.wizards.com/en/articles/archive/arcana/filigree-texts-2008-09-29
+  captured_at: '2021-11-30 10:01:11+00'
+  template: drupal
+  sha256: 20bcc1203eedcdc67160478a5ee39f15ef58ca02dbf67bb37d0be77a51b15c16
+render_recovery: []
 ---
-All Esper knowledge is encoded in twenty-three tomes called "The Filigree Texts", kept at the Sanctum Arcanum. The texts can be seen in the art for Brilliant Ultimatum, but unfortunately we don't have a filigree-to-English dictionary handy. Phooey! Still, they look pretty cool all blown up like this:
+All Esper knowledge is encoded in twenty-three tomes called "The Filigree Texts", kept at the Sanctum Arcanum. The texts can be seen in the art for [Brilliant Ultimatum](https://web.archive.org/web/20080929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brilliant+Ultimatum), but unfortunately we don't have a filigree-to-English dictionary handy. Phooey! Still, they look pretty cool all blown up like this:
 
-![Brilliant Ultimatum](https://i.ormos.uk/ef/42/ef42876a4fe5212ca59fee6632b5c0e6c874a48ef39c6ce8f804c0cfccf4c031.jpg "Brilliant Ultimatum") 
-
-  
+![Brilliant Ultimatum](https://i.ormos.uk/ef/42/ef42876a4fe5212ca59fee6632b5c0e6c874a48ef39c6ce8f804c0cfccf4c031.jpg)\
 
 On the card itself, Tezzeret is creeping into the Sanctum to learn the secrets of Esper. You can see him poking his head through the doorway in the background. Consider the flavor text:
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 44a83d8a689c1c27c84415b958dcdf0cd62977b6ab319ef8ae00af20dcebd292
 render_recovery: []
 ---
-This week's desktop wallpaper, following up on [Monday's](/en/articles/arcana/2005/08-29-the-basics-of-the-setting-2) and [Wednesday's](/en/articles/arcana/2005/08-31-the-basics-of-the-setting-part-ii-2) basic land art previews, is Stephan Martiniere's **[Forest](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)** from the *Ravnica: City of Guilds* set. Enjoy.
+This week's desktop wallpaper, following up on [Monday's](/en/articles/arcana/2005/08-29-the-basics-of-the-setting) and [Wednesday's](/en/articles/arcana/2005/08-31-the-basics-of-the-setting-part-ii) basic land art previews, is Stephan Martiniere's **[Forest](https://web.archive.org/web/20050902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)** from the *Ravnica: City of Guilds* set. Enjoy.
 
 ![](https://i.ormos.uk/38/3f/383fb8aee2baea4547d5fd0716ee20f30a518fa8c818c6c90a57e6dee027ed73.jpg)
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-19 08:08:10+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - m31c3j9b
 sources:
 - document_id: 1y45n18p
   url: https://magic.wizards.com/en/articles/archive/arcana/legions-2002-06-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-19 08:08:10+00'
   capture_id: 173302
   wayback_url: https://web.archive.org/web/20220119080810id_/https://magic.wizards.com/en/articles/archive/arcana/legions-2002-06-20
-source_selection: The catalog's primary source rendered.
+- document_id: m31c3j9b
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/121
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/121
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:34:05+00'
+  capture_id: 1851565
+  wayback_url: https://web.archive.org/web/20080503183405id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/121
+  sha256: aebece7e017f43ead492b0db1fa473d3db3eaa937696b22d4ec893b2c4c4bce0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1y45n18p
   capture_id: 173302

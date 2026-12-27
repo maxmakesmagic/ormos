@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 14:05:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yck9y1db
 sources:
 - document_id: bvy0sxdc
   url: https://magic.wizards.com/en/articles/archive/arcana/us-nationals-2002-06-03
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 14:05:00+00'
   capture_id: 217835
   wayback_url: https://web.archive.org/web/20220706140500id_/https://magic.wizards.com/en/articles/archive/arcana/us-nationals-2002-06-03
-source_selection: The catalog's primary source rendered.
+- document_id: yck9y1db
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/108
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/108
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:24:24+00'
+  capture_id: 1849154
+  wayback_url: https://web.archive.org/web/20080503182424id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/108
+  sha256: 7c48980defc2c67388fb9e6298355f2d2cd57d2139a9dd2f6b6c3b670c7bc23a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bvy0sxdc
   capture_id: 217835

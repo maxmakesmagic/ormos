@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-08-20 09:37:57+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7h0cgva6
 sources:
 - document_id: 264hh21w
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/265
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:05:15+00'
   capture_id: 1870388
   wayback_url: https://web.archive.org/web/20080503190515id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/265
-source_selection: The catalog's primary source rendered.
+- document_id: 7h0cgva6
+  url: https://magic.wizards.com/en/articles/archive/arcana/blue-beasts-2003-01-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/blue-beasts-2003-01-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 07:55:53+00'
+  capture_id: 153521
+  wayback_url: https://web.archive.org/web/20211020075553id_/https://magic.wizards.com/en/articles/archive/arcana/blue-beasts-2003-01-14
+  sha256: 0233c17606b8ce72db2e25b522690a0a214a8f42ba5b2a24bcd99568e78993bf
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 264hh21w
   capture_id: 751868

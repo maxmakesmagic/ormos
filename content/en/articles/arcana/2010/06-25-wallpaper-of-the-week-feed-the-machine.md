@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-22 12:07:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - b9b239wd
 sources:
 - document_id: 3nxc4xtj
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-feed-machine-2010-06-25
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-22 12:07:59+00'
   capture_id: 219512
   wayback_url: https://web.archive.org/web/20220122120759id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-feed-machine-2010-06-25
-source_selection: The catalog's primary source rendered.
+- document_id: b9b239wd
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/480
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/480
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:15:09+00'
+  capture_id: 360680
+  wayback_url: https://web.archive.org/web/20130905201509id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/480
+  sha256: 07b572a69a2ad187ad65f9b669c01495e17666eac116260b0e0fca9a97f21b6e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3nxc4xtj
   capture_id: 219512

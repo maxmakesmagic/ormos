@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:41:37+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ttg295tv
 sources:
 - document_id: py3sh8my
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/433
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:41:37+00'
   capture_id: 1884303
   wayback_url: https://web.archive.org/web/20080503194137id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/433
-source_selection: The catalog's primary source rendered.
+- document_id: ttg295tv
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-banshees-blade-2003-10-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-banshees-blade-2003-10-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 02:02:21+00'
+  capture_id: 212600
+  wayback_url: https://web.archive.org/web/20211021020221id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-banshees-blade-2003-10-16
+  sha256: a2ba5d290b3e8a8f6d148f0dc1765127bb83d3e7a8d9a497ca40e7f1a6d7ceb1
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: py3sh8my
   capture_id: 1884303
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at the art on *Mirrodin's* growing sword, Banshee's Blade. Bradley Williams was given the task of illustrating the card.
+This week's "Sketches" looks at the art on *Mirrodin's* growing sword, [Banshee's Blade](https://web.archive.org/web/20031016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade). Bradley Williams was given the task of illustrating the card.
 
 ### 1\. Art Description
 
@@ -106,7 +117,7 @@ But there is even more transformation to go.
 
 Many elements change in the final piece. Here the blade has even more of the center stage, with just one of gripping arms of the wielder (who now appears to be green-skinned, perhaps a goblin) remaining. Also, the blade itself has grown in size considerably; compare it with the scale in the second sketch. The mouth has changed again to a flatter, sharper-toothed maw, and the environment has changed slightly. Lastly, there is a dimly-seen figure in the background, perhaps a foe affected by the sonic damage streaming out of the sword's grimace. 
 
-In sum, these changes serve to focus on the artifact equipment, and illustrate its powerful, sinister wail effect. Think of that the next time you arm your creature with the Banshee's Blade.
+In sum, these changes serve to focus on the artifact equipment, and illustrate its powerful, sinister wail effect. Think of that the next time you arm your creature with the [Banshee's Blade](https://web.archive.org/web/20031016000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banshee%27s+Blade).
 
 ### 4\. Card
 

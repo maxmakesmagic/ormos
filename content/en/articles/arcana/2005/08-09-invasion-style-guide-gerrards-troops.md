@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-18 06:27:40+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - sx3ctyye
 sources:
 - document_id: 75nkp64z
   url: https://magic.wizards.com/en/articles/archive/arcana/invasion-style-guide-gerrards-troops-2005-08-09
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-08-18 06:27:40+00'
   capture_id: 171334
   wayback_url: https://web.archive.org/web/20220818062740id_/https://magic.wizards.com/en/articles/archive/arcana/invasion-style-guide-gerrards-troops-2005-08-09
-source_selection: The catalog's primary source rendered.
+- document_id: sx3ctyye
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/880
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/880
+  lang: en
+  template: aspx
+  captured_at: '2009-08-23 02:45:27+00'
+  capture_id: 766838
+  wayback_url: https://web.archive.org/web/20090823024527id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/880
+  sha256: ffd234473722c21c2e1d2cc873a9c899ab670f0e3f1dd5c4bc453b508ac18114
+- document_id: sx3ctyye
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/880
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/880
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:32:57+00'
+  capture_id: 1906906
+  wayback_url: https://web.archive.org/web/20080503203257id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/880
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 75nkp64z
   capture_id: 171334

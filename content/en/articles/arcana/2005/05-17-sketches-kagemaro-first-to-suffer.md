@@ -286,7 +286,7 @@ Here's the card in its final state, as you'll see in booster packs of *Saviors o
 
 ### Johnny Art Quiz answers
 
-Here are the answers to [yesterday's Arcana](/en/articles/arcana/2005/05-16-johnny-art-quiz-2) about Johnny, Combo Player:
+Here are the answers to [yesterday's Arcana](/en/articles/arcana/2005/05-16-johnny-art-quiz) about Johnny, Combo Player:
 
 > **A:** Johnny, Combo Player (Yes, the card is pictured in its own art)  
 > **B:** Mind Over Matter  

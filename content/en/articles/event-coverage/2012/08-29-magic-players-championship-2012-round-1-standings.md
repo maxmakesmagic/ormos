@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29-0
     captured_at: '2022-05-29 03:19:49+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - vtwy6aan
 sources:
 - document_id: hahznq0s
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-29 03:19:49+00'
   capture_id: 451262
   wayback_url: https://web.archive.org/web/20220529031949id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: vtwy6aan
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-01 13:52:48+00'
+  capture_id: 451261
+  wayback_url: https://web.archive.org/web/20221001135248id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-1-standings-2012-08-29
+  sha256: 9d2810e1572ea5bf14c3603b06f5e71f01c01b9a828764b621381cd3eefdd932
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hahznq0s
   capture_id: 451262

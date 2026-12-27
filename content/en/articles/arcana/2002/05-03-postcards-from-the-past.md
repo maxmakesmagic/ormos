@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:32:09+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r0t9dkrt
 sources:
 - document_id: 6kpxtmzd
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/87
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:32:09+00'
   capture_id: 1906670
   wayback_url: https://web.archive.org/web/20080503203209id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/87
-source_selection: The catalog's primary source rendered.
+- document_id: r0t9dkrt
+  url: https://magic.wizards.com/en/articles/archive/arcana/postcards-past-2002-05-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/postcards-past-2002-05-03
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 10:13:50+00'
+  capture_id: 188461
+  wayback_url: https://web.archive.org/web/20211024101350id_/https://magic.wizards.com/en/articles/archive/arcana/postcards-past-2002-05-03
+  sha256: f87e481472d9abd7950567cea9844272b5d87d7b4b961574cd45c3ad9ef4a55f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6kpxtmzd
   capture_id: 1906670

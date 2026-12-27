@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-23 21:19:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - aet36wq3
 sources:
 - document_id: 77ynz86k
   url: https://magic.wizards.com/en/articles/archive/arcana/ravnica-release-event-promo-card-2005-10-06
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-01-23 21:19:48+00'
   capture_id: 190565
   wayback_url: https://web.archive.org/web/20220123211948id_/https://magic.wizards.com/en/articles/archive/arcana/ravnica-release-event-promo-card-2005-10-06
-source_selection: The catalog's primary source rendered.
+- document_id: aet36wq3
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/921
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/921
+  lang: en
+  template: aspx
+  captured_at: '2012-03-01 16:35:36+00'
+  capture_id: 767424
+  wayback_url: https://web.archive.org/web/20120301163536id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/921
+  sha256: b50aab2fb08af099a2c700b337a73897a6580981f473d5f71495541c105b22fc
+- document_id: aet36wq3
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/921
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/921
+  lang: en
+  template: classic_asp
+  captured_at: '2008-03-04 14:24:11+00'
+  capture_id: 1907666
+  wayback_url: https://web.archive.org/web/20080304142411id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/921
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 77ynz86k
   capture_id: 190565

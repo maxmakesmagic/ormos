@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-09-27 03:24:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - x8ky04gp
 sources:
 - document_id: wcw00qhg
   url: https://magic.wizards.com/en/articles/archive/arcana/populating-twister-2006-03-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-09-27 03:24:44+00'
   capture_id: 188429
   wayback_url: https://web.archive.org/web/20210927032444id_/https://magic.wizards.com/en/articles/archive/arcana/populating-twister-2006-03-20
-source_selection: The catalog's primary source rendered.
+- document_id: x8ky04gp
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1038
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1038
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:21:27+00'
+  capture_id: 1848480
+  wayback_url: https://web.archive.org/web/20080503182127id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1038
+  sha256: f046de2638ccc087026222a004dc866dd83a74c287089b1a542eb900c0f0f13f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: wcw00qhg
   capture_id: 188429

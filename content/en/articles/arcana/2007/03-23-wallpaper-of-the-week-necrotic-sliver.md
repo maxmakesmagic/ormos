@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 21:13:43+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7dy6er62
 sources:
 - document_id: 5nzm04vh
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1297
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:16:35+00'
   capture_id: 1853020
   wayback_url: https://web.archive.org/web/20080616121635id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1297
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: 7dy6er62
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-necrotic-sliver-2007-03-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-necrotic-sliver-2007-03-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 05:29:40+00'
+  capture_id: 219648
+  wayback_url: https://web.archive.org/web/20211205052940id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-necrotic-sliver-2007-03-23
+  sha256: 6bc87df777a0e45537da819b2a323a1642a91e4f8e5acb48d540be5cd3f762e0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5nzm04vh
   capture_id: 1853020
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Dave Allsop's **Necrotic Sliver** from the *Planar Chaos* set. Enjoy.
+This week's desktop wallpaper is Dave Allsop's **[Necrotic Sliver](https://web.archive.org/web/20070323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrotic+Sliver)** from the *Planar Chaos* set. Enjoy.
 
   
 

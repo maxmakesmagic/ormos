@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-02 08:20:51+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - wxmf18tp
 sources:
 - document_id: 6tzb990a
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/081710a&print=true
@@ -50,15 +52,24 @@ sources:
   captured_at: '2013-07-02 08:20:51+00'
   capture_id: 203201
   wayback_url: https://web.archive.org/web/20130702082051id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/081710a&print=true
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6tzb990a
-  capture_id: 203201
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/081710a&print=true
-  wayback_url: https://web.archive.org/web/20130702082051id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/digital/081710a&print=true
-  captured_at: '2013-07-02 08:20:51+00'
-  template: aspx
   sha256: b8cd64ebdd98ecf8dc96cff823c8ffca0b5378f51b3a04ace8267bcca8358ed2
+- document_id: wxmf18tp
+  url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-reminder-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-reminder-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 10:08:49+00'
+  capture_id: 304859
+  wayback_url: https://web.archive.org/web/20220706100849id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-reminder-2014-02-13
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: wxmf18tp
+  capture_id: 304859
+  url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-reminder-2014-02-13
+  wayback_url: https://web.archive.org/web/20220706100849id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-launch-promotion-reminder-2014-02-13
+  captured_at: '2022-07-06 10:08:49+00'
+  template: drupal
+  sha256: af083f5484d43feb83a19bb2da78939dda694b6ebc4be5e5867b1aa0de243902
 render_recovery: []
 ---
 Have you picked up your promo card yet?
@@ -67,6 +78,6 @@ Congratulations on purchasing Duels of the Planeswalkers, you may be eligible to
 
 Grab yours now before they are gone!
 
-\* (while supplies last – [some restrictions apply](https://web.archive.org/web/20130511100605/https://www.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/dotp/terms))
+\* (while supplies last – [some restrictions apply](https://web.archive.org/web/20100817000000/http://archive.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/dotp/terms))
 
 ![Nissa Revane](https://i.ormos.uk/80/2d/802d3682bb370151d8ae73a3e04e1feab53afe3a23a3fd432ef35e5a17095e15.jpg "Nissa Revane")

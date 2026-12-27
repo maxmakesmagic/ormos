@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
     captured_at: '2022-08-19 15:31:31+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - p8fct1bb
 sources:
 - document_id: 9ymb779w
   url: https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-19 15:31:31+00'
   capture_id: 341043
   wayback_url: https://web.archive.org/web/20220819153131id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29
-source_selection: The catalog's primary source rendered.
+- document_id: p8fct1bb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 21:15:36+00'
+  capture_id: 341044
+  wayback_url: https://web.archive.org/web/20220520211536id_/https://magic.wizards.com/en/articles/archive/event-coverage/day-one-chat-archive-2012-08-29-0
+  sha256: 861d27412cb1e4167456050d00f33bce59143236fdc8f1126ffc0cbff48dd6ce
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9ymb779w
   capture_id: 341043

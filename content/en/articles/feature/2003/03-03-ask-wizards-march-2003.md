@@ -249,7 +249,7 @@ You can't have too many mechanics in one set that require building a new deck. (
 
 ### March 6, 2003
 
-**Q:** "In a previous [Magic Arcana](/en/articles/arcana/2003/02-05-legions-playtest-cards-2), I noticed that under the 'Striking Shroud' playtest sticker was the *Urza's Saga* rare [Planar Birth](https://web.archive.org/web/20030303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Birth). Normally when I am testing decks, the proxies I use are commons or lands. Do you guys just have a bunch of old packs that you use for the proxies of the Future Future League? At Wizards, are any rares actually rare? Are rares actually worth anything more than commons?  
+**Q:** "In a previous [Magic Arcana](/en/articles/arcana/2003/02-05-legions-playtest-cards), I noticed that under the 'Striking Shroud' playtest sticker was the *Urza's Saga* rare [Planar Birth](https://web.archive.org/web/20030303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Birth). Normally when I am testing decks, the proxies I use are commons or lands. Do you guys just have a bunch of old packs that you use for the proxies of the Future Future League? At Wizards, are any rares actually rare? Are rares actually worth anything more than commons?\
  --Max Rabin, Los Angeles, California
 
 **A:** From **Mike Donais,** Research & Development:  

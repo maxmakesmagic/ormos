@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:34:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - h89cyy3g
 sources:
 - document_id: 5aserjep
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/900
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:34:20+00'
   capture_id: 1907331
   wayback_url: https://web.archive.org/web/20080503203420id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/900
-source_selection: The catalog's primary source rendered.
+- document_id: h89cyy3g
+  url: https://magic.wizards.com/en/articles/archive/arcana/ravnica-preview-sketches-2005-09-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/ravnica-preview-sketches-2005-09-07
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 13:15:08+00'
+  capture_id: 190560
+  wayback_url: https://web.archive.org/web/20211026131508id_/https://magic.wizards.com/en/articles/archive/arcana/ravnica-preview-sketches-2005-09-07
+  sha256: dbd12353c17885e788e587d7ab8d1208ef87c5af739803698855ef6f994b3130
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 5aserjep
   capture_id: 1907331
@@ -89,7 +100,7 @@ Also on Monday you saw **[Selesnya Guildmage](/en/articles/makingmagic/2005/09-0
 ![Selesnya Guildmage final art by Mark Zug](https://i.ormos.uk/79/8d/798df04415c16ace00ab8a2a290d069e6cdb648b6dd221eeffb5d69a9fac2a8e.jpg "Selesnya Guildmage final art by Mark Zug")  
 *Selesnya Guildmage final art by Mark Zug*
 
-On Tuesday you saw **[Carven Caryatid](/en/articles/seriousfun/2005/09-06-this-week-a-very-special-blossom)**, a new, tougher Wall of Blossoms. Here's its art by Jim Nelson.
+On Tuesday you saw **[Carven Caryatid](/en/articles/seriousfun/2005/09-06-this-week-a-very-special-blossom)**, a new, tougher [Wall of Blossoms](https://web.archive.org/web/20050907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms). Here's its art by Jim Nelson.
 
 ![Carven Caryatid sketch by Jim Nelson](https://i.ormos.uk/51/2e/512ecea2dec873e6c122e21e8299434f82e6d15661e118ab7a57bfdccce67d94.jpg "Carven Caryatid sketch by Jim Nelson")  
 *Carven Caryatid sketch by Jim Nelson*

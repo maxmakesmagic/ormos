@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 11:20:54+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - jkqgn6jy
 sources:
 - document_id: gxb2ec44
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bogardan-hellkiite-2006-10-13
@@ -50,19 +52,46 @@ sources:
   captured_at: '2022-06-25 11:20:54+00'
   capture_id: 219455
   wayback_url: https://web.archive.org/web/20220625112054id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bogardan-hellkiite-2006-10-13
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: gxb2ec44
-  capture_id: 219455
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bogardan-hellkiite-2006-10-13
-  wayback_url: https://web.archive.org/web/20220625112054id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bogardan-hellkiite-2006-10-13
-  captured_at: '2022-06-25 11:20:54+00'
-  template: drupal
   sha256: 92474a390aee56bf9e070d57625fad83b03b787a73e3fb575d40e3deaa10fcfa
-render_recovery: []
+- document_id: jkqgn6jy
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1184
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1184
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:27:34+00'
+  capture_id: 734078
+  wayback_url: https://web.archive.org/web/20130905192734id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1184
+- document_id: jkqgn6jy
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1184
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1184
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-16 12:15:25+00'
+  capture_id: 1851140
+  wayback_url: https://web.archive.org/web/20080616121525id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1184
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: jkqgn6jy
+  capture_id: 1851140
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1184
+  wayback_url: https://web.archive.org/web/20080616121525id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1184
+  captured_at: '2008-06-16 12:15:25+00'
+  template: classic_asp
+  sha256: 5dfccacb9f3c1b80a855aac2e724e7e106e18ffe73923159148a2bf812273f7e
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Bogardan_Hellkite')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Bogardan Hellkite
+  occurrences: 2
 ---
 T this week's desktop wallpaper is Scott M. Fischer's **[Bogardan Hellkite](https://web.archive.org/web/20061013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)** from the *Time Spiral* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BogardanHellkite_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BogardanHellkite_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BogardanHellkite_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_BogardanHellkite_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Bogardan Hellkite" src="https://i.ormos.uk/e9/ce/e9cea74bdd84f190830bb2b227d8a979ae7ce4c401bb0018540d82d96fbfb995.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20061013000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg"><img alt="Bogardan Hellkite (1280x1024)" src="https://i.ormos.uk/a0/19/a019cb692854f9c1720659317bc247b4be4418f6b36dd5168802c07586eb8262.jpg"></a><br><a href="https://i.ormos.uk/5b/ee/5beed1cafd1380425d76fb286a5692e2b3409aa3a95c113c445cfc9d1092a374.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/38/6c/386c68145d6f0899379b79974978bd4a6508431f1aceed4680fcbca74d3e08e4.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/20/01/2001455f00b23d41711b072eb638c8bd61ac3caccd1e3e5ffadab4500535d23a.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Bogardan Hellkite" src="https://i.ormos.uk/26/2b/262bc5391c395a6056aceb6c0c5e0b4cccc833482e6ed44cf8bbd813828c4b54.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

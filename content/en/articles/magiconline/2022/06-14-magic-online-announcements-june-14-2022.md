@@ -8,8 +8,8 @@ published: '2022-06-14'
 column_slug: magiconline
 column: Magic Online
 authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+- slug: daybreak-games-5d7e18ed
+  name: Daybreak Games
 detected_lang: en
 metadata_evidence:
   title:
@@ -27,11 +27,11 @@ metadata_evidence:
     captured_at: '2022-06-14 15:07:23+00'
     rule: drupal.posted_in_date
   authors:
-    page_key: magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?hjbjhb
+    page_key: magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?l
     lang_detected: en
-    capture_id: 790396
-    url: https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?hjbjhb
-    captured_at: '2022-06-14 15:07:23+00'
+    capture_id: 790398
+    url: https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?l
+    captured_at: '2022-07-12 03:50:38+00'
     rule: drupal.div_author
   column:
     page_key: magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?hjbjhb
@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-14 15:07:23+00'
     rule: url.article_section
     registry_match: registry.separator_and_case
+  duplicate_sources:
+  - 389b44gb
 sources:
 - document_id: 1xb5729q
   url: https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?hjbjhb
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-06-14 15:07:23+00'
   capture_id: 790396
   wayback_url: https://web.archive.org/web/20220614150723id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?hjbjhb
-source_selection: The catalog's primary source rendered.
+- document_id: 389b44gb
+  url: https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?l
+  page_key: magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?l
+  lang: en
+  template: drupal
+  captured_at: '2022-07-12 03:50:38+00'
+  capture_id: 790398
+  wayback_url: https://web.archive.org/web/20220712035038id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022?l
+  sha256: d4c3030a636604105457ee358241faa483c4019bf53628b6f928048edb5b798f
+- document_id: 389b44gb
+  url: https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022
+  page_key: magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 22:30:21+00'
+  capture_id: 790395
+  wayback_url: https://web.archive.org/web/20220628223021id_/https://magic.wizards.com/en/articles/archive/magic-online/magic-online-announcements-june-14-2022
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1xb5729q
   capture_id: 790396

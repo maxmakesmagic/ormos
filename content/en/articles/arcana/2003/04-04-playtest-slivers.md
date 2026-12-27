@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-19 05:04:42+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - pjk1tbz6
 sources:
 - document_id: d8jksf92
   url: https://magic.wizards.com/en/articles/archive/arcana/playtest-slivers-2003-04-04
@@ -50,17 +52,28 @@ sources:
   captured_at: '2021-10-19 05:04:42+00'
   capture_id: 188402
   wayback_url: https://web.archive.org/web/20211019050442id_/https://magic.wizards.com/en/articles/archive/arcana/playtest-slivers-2003-04-04
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: d8jksf92
-  capture_id: 188402
-  url: https://magic.wizards.com/en/articles/archive/arcana/playtest-slivers-2003-04-04
-  wayback_url: https://web.archive.org/web/20211019050442id_/https://magic.wizards.com/en/articles/archive/arcana/playtest-slivers-2003-04-04
-  captured_at: '2021-10-19 05:04:42+00'
-  template: drupal
   sha256: 1b15e843aed74e018524a6a39d2ac33bd73140d10a6134a79af86e299250122d
+- document_id: pjk1tbz6
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/321
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/321
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:10:16+00'
+  capture_id: 1875106
+  wayback_url: https://web.archive.org/web/20080503191016id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/321
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: pjk1tbz6
+  capture_id: 1875106
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/321
+  wayback_url: https://web.archive.org/web/20080503191016id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/321
+  captured_at: '2008-05-03 19:10:16+00'
+  template: classic_asp
+  sha256: 711727945d531830ada5fb204ddfc1c4bc50bee2c96669baf10e0304785f38dd
 render_recovery: []
 ---
 In one of his recent "Latest Development" columns, Randy Buehler discussed the [development](/en/articles/latestdevelopments/2003/01-31-tales-from-the-crypt-sliver) of the *Legions* Slivers.
 
 Here are a few more playtest versions of Sliver cards that didn't make it into the set. Included is an artifact Sliver, and some members of a cycle that gave all Slivers "tap" abilities that did not target Slivers.
+
+![Playtest Slivers](https://i.ormos.uk/f6/e4/f6e4f33d414dc452033593b21c1d7bef32c864f92f079995e8487008f290c671.jpg)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:31:14+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - p3p2j3qf
 sources:
 - document_id: 5cwhhqwd
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/857
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:31:14+00'
   capture_id: 1906501
   wayback_url: https://web.archive.org/web/20080503203114id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/857
-source_selection: The catalog's primary source rendered.
+- document_id: p3p2j3qf
+  url: https://magic.wizards.com/en/articles/archive/pro-tour-los-angeles-qualifier-decklists-2005-07-07
+  page_key: magic.wizards.com/en/articles/archive/pro-tour-los-angeles-qualifier-decklists-2005-07-07
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 20:04:48+00'
+  capture_id: 1144530
+  wayback_url: https://web.archive.org/web/20211024200448id_/https://magic.wizards.com/en/articles/archive/pro-tour-los-angeles-qualifier-decklists-2005-07-07
+  sha256: 4cdb1fd5e2c0f52738dafe9d7fe9d66149fa298482408f3a9e065c3f6cefc187
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5cwhhqwd
   capture_id: 1906501

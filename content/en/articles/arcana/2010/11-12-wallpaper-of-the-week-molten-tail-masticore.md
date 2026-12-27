@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 03:11:06+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wwaqgfbm
 sources:
 - document_id: 298a42yj
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-molten-tail-masticore-2010-11-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-25 03:11:06+00'
   capture_id: 219640
   wayback_url: https://web.archive.org/web/20220625031106id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-molten-tail-masticore-2010-11-12
-source_selection: The catalog's primary source rendered.
+- document_id: wwaqgfbm
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/580
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/580
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:22:24+00'
+  capture_id: 366636
+  wayback_url: https://web.archive.org/web/20130905222224id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/580
+  sha256: de379c962b0fd4bc513ad8fbc0e72d2b8e7bf4a986f6ace095c9ae350858105e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 298a42yj
   capture_id: 219640

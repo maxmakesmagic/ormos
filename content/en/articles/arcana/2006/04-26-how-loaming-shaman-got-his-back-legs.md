@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:23:33+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wbt41f35
 sources:
 - document_id: egah4v7f
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1065
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:23:33+00'
   capture_id: 1848943
   wayback_url: https://web.archive.org/web/20080503182333id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1065
-source_selection: The catalog's primary source rendered.
+- document_id: wbt41f35
+  url: https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-04-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-04-26
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 23:38:49+00'
+  capture_id: 170878
+  wayback_url: https://web.archive.org/web/20220627233849id_/https://magic.wizards.com/en/articles/archive/arcana/how-loaming-shaman-got-his-back-legs-2006-04-26
+  sha256: fc29b4a3929076addab9507e0ff65dd52e750b6bcc85a1a5182adcdde47a147b
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: egah4v7f
   capture_id: 1848943
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **Loaming Shaman** started out with this text:
+As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20060426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
 
 > \[Graveyard Guy\]  
 >  Creature  
@@ -95,7 +106,7 @@ Meanwhile, the critter got a flavor facelift, giving him the concept of a recycl
 In line with this concept, artist Carl Critchlow sent in this sketch:
 
 ![Loaming Shaman sketch by Carl Critchlow](https://i.ormos.uk/a4/45/a445a46206d21a338a66ceeb18a98014a87054b9fa67ae2e616c1cb829256279.jpg "Loaming Shaman sketch by Carl Critchlow")  
-*Loaming Shaman sketch by Carl Critchlow*
+*[Loaming Shaman](https://web.archive.org/web/20060426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman) sketch by Carl Critchlow*
 
 The next thing to change was the critter's power and toughness. It became 3/2 in order to give it some beef after it had performed its graveyard-hosing duties:
 
@@ -107,11 +118,11 @@ The next thing to change was the critter's power and toughness. It became 3/2 in
 Suddenly, the flavor was off. This guy was too big to be represented by a single Human creature, especially a Shaman. The creative team suggested a switch to the Centaur creature type, and Carl Critchlow submitted this second sketch: 
 
 ![Loaming Shaman sketch by Carl Critchlow](https://i.ormos.uk/a2/7f/a27fffee89c2bd80139952b62c887bab665f9621f9d2365087e07e4a24c92240.jpg "Loaming Shaman sketch by Carl Critchlow")  
-*Loaming Shaman sketch by Carl Critchlow*
+*[Loaming Shaman](https://web.archive.org/web/20060426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman) sketch by Carl Critchlow*
 
 It's tough to see in that sketch, but our recycling shaman does have the centaur back-end. When the final art was in, the card was done:
 
 ![Loaming Shaman art by Carl Critchlow](https://i.ormos.uk/25/1a/251a917ee173b72bc8e0b527eeaf45df4e5d568d90e16372529e0ea82ec45226.jpg "Loaming Shaman art by Carl Critchlow")  
-*Loaming Shaman art by Carl Critchlow*
+*[Loaming Shaman](https://web.archive.org/web/20060426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman) art by Carl Critchlow*
 
 <figure class="card-frame"><a><img alt="Loaming Shaman" src="https://i.ormos.uk/26/35/26354dbb73ce227f1dce3beab5de0a389375811e1affe0805e03096af859f9c4.jpg"></a></figure>

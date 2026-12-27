@@ -8,8 +8,8 @@ published: '2013-08-28'
 column_slug: makingmagic
 column: Making Magic
 authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+- slug: the-magic-creative-team-8678250e
+  name: The Magic Creative Team
 detected_lang: en
 metadata_evidence:
   title:
@@ -27,12 +27,12 @@ metadata_evidence:
     captured_at: '2024-05-18 03:45:20+00'
     rule: jsonld.date_published
   authors:
-    page_key: magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+    page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-2-2013-08-28
     lang_detected: en
-    capture_id: 228520
-    url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
-    captured_at: '2024-05-18 03:45:20+00'
-    rule: jsonld.author
+    capture_id: 656524
+    url: http://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-2-2013-08-28
+    captured_at: '2016-05-21 07:16:42+00'
+    rule: drupal.div_author
   column:
     page_key: magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
     lang_detected: en
@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2024-05-18 03:45:20+00'
     rule: url.article_section
     registry_match: registry.separator_and_case
+  duplicate_sources:
+  - pp3fzcr0
 sources:
 - document_id: 71vz8km9
   url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
@@ -50,20 +52,45 @@ sources:
   captured_at: '2024-05-18 03:45:20+00'
   capture_id: 228520
   wayback_url: https://web.archive.org/web/20240518034520id_/https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 71vz8km9
-  capture_id: 228520
-  url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
-  wayback_url: https://web.archive.org/web/20240518034520id_/https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
-  captured_at: '2024-05-18 03:45:20+00'
-  template: contentful
   sha256: 2db5ead2c821b741681c10bd4843763c96aef738d6df0de48cc7c245b53def93
+- document_id: pp3fzcr0
+  url: https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+  page_key: magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 08:14:22+00'
+  capture_id: 904479
+  wayback_url: https://web.archive.org/web/20220128081422id_/https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+- document_id: pp3fzcr0
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/262c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/262c
+  lang: en
+  template: aspx
+  captured_at: '2014-02-17 18:52:37+00'
+  capture_id: 597667
+  wayback_url: https://web.archive.org/web/20140217185237id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/262c
+- document_id: pp3fzcr0
+  url: http://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-2-2013-08-28
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-2-2013-08-28
+  lang: en
+  template: drupal
+  captured_at: '2016-05-21 07:16:42+00'
+  capture_id: 656524
+  wayback_url: https://web.archive.org/web/20160521071642id_/http://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-2-2013-08-28
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: pp3fzcr0
+  capture_id: 904479
+  url: https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+  wayback_url: https://web.archive.org/web/20220128081422id_/https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-2-2013-08-28
+  captured_at: '2022-01-28 08:14:22+00'
+  template: drupal
+  sha256: 152fa23a7fabedfce16167be5d0e2e8914c1117c0477c7add8ea35ea44aabc90
 render_recovery: []
 ---
 ![](https://i.ormos.uk/e6/38/e63801474cdee53a6812ea40fee924184e2fac390ec17e68702271a91361f910.png)
 
-This is the second of three Planeswalker's Guides for the world of Theros and the eponymous first expansion set there. Catch up on the gods of Theros with [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2).
+This is the second of three Planeswalker's Guides for the world of Theros and the eponymous first expansion set there. Catch up on the gods of Theros with [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1).
 
 ### THE POLEIS
 

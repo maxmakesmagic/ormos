@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 22:22:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - khzadw40
 sources:
 - document_id: gc08ye55
   url: https://magic.wizards.com/en/articles/archive/arcana/pick-side-2010-10-27
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 22:22:08+00'
   capture_id: 188077
   wayback_url: https://web.archive.org/web/20220630222208id_/https://magic.wizards.com/en/articles/archive/arcana/pick-side-2010-10-27
-source_selection: The catalog's primary source rendered.
+- document_id: khzadw40
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/568
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/568
+  lang: en
+  template: aspx
+  captured_at: '2011-02-02 14:55:49+00'
+  capture_id: 363205
+  wayback_url: https://web.archive.org/web/20110202145549id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/568
+  sha256: 6fb7efc837a456620a8c93cd9922e123805205856c9251ef5d3ab41a09972eef
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: gc08ye55
   capture_id: 188077

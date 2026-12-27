@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:53:08+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ms0pp30w
 sources:
 - document_id: c9ec81bf
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/56
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:53:08+00'
   capture_id: 1894129
   wayback_url: https://web.archive.org/web/20080503195308id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/56
-source_selection: The catalog's primary source rendered.
+- document_id: ms0pp30w
+  url: https://magic.wizards.com/en/articles/archive/arcana/four-letter-words-2002-03-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/four-letter-words-2002-03-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 19:10:01+00'
+  capture_id: 167085
+  wayback_url: https://web.archive.org/web/20220630191001id_/https://magic.wizards.com/en/articles/archive/arcana/four-letter-words-2002-03-21
+  sha256: 5c97437c28d580cd40aa4711d1a3613ca50023420aef371b7ec01eb6ee642f2f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: c9ec81bf
   capture_id: 1894129
@@ -127,9 +138,9 @@ render_recovery:
 ---
 * * *
 
-Way back when, when *Mirage* flavor text was being written, the team was having trouble deciding what flavor text to put on Ray of Command. They were stumped. The card was brought up at a meeting, and Bill Rose -- now the head of R&D -- blurted out, "Heel."
+Way back when, when *Mirage* flavor text was being written, the team was having trouble deciding what flavor text to put on [Ray of Command](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Command). They were stumped. The card was brought up at a meeting, and Bill Rose -- now the head of R&D -- blurted out, "Heel."
 
-Simple, effective, hmmm… The team liked it; in fact, the shortness of it inspired them to continue making four-letter flavor text over the next few sets. Ray of Command was in *Mirage*, then two more four-letter flavor texts appeared in *Visions*, and then one each in *Weatherlight*, *Tempest*, *Stronghold*, and *Exodus*, culminating with one final hurrah in *Unglued*.
+Simple, effective, hmmm… The team liked it; in fact, the shortness of it inspired them to continue making four-letter flavor text over the next few sets. [Ray of Command](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Command) was in *Mirage*, then two more four-letter flavor texts appeared in *Visions*, and then one each in *Weatherlight*, *Tempest*, *Stronghold*, and *Exodus*, culminating with one final hurrah in *Unglued*.
 
 Can you name all of the four-letter flavor text cards? Answer below.
 
@@ -158,12 +169,12 @@ Can you name all of the four-letter flavor text cards? Answer below.
   
   
 
-*Mirage*: Ray of Command  
-*Visions*: Magma Mine, Goblin Recruiter  
-*Weatherlight*: Mwonvuli Ooze  
-*Tempest*: Jinxed Idol  
-*Stronghold*: Cannibalize  
-*Exodus*: Monstrous Hound  
-*Unglued*: Hungry Hungry Heifer
+*Mirage*: [Ray of Command](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ray+of+Command)\
+*Visions*: [Magma Mine](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Mine), [Goblin Recruiter](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Recruiter)\
+*Weatherlight*: [Mwonvuli Ooze](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Ooze)\
+*Tempest*: [Jinxed Idol](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Idol)\
+*Stronghold*: [Cannibalize](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cannibalize)\
+*Exodus*: [Monstrous Hound](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Monstrous+Hound)\
+*Unglued*: [Hungry Hungry Heifer](https://web.archive.org/web/20020321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Hungry+Heifer)
 
 ### *Mooo.*

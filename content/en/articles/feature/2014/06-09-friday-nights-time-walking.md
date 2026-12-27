@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-06-13 04:25:26+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - r9rbn52m
 sources:
 - document_id: pcw9s6vs
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/303&print=true
@@ -50,7 +52,16 @@ sources:
   captured_at: '2014-06-13 04:25:26+00'
   capture_id: 219316
   wayback_url: https://web.archive.org/web/20140613042526id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/303&print=true
-source_selection: The catalog's primary source rendered.
+- document_id: r9rbn52m
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%94-time-walking-2014-06-10
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%94-time-walking-2014-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 04:50:25+00'
+  capture_id: 627652
+  wayback_url: https://web.archive.org/web/20220810045025id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-%E2%80%94-time-walking-2014-06-10
+  sha256: b7466c41472cf436481f8c9c3912d69c8c7ec7010599ad3571d3f1ad1ba48876
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: pcw9s6vs
   capture_id: 219316

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-02 21:56:13+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rmjdkdnh
 sources:
 - document_id: f51mm87p
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-scorch-fields-2012-01-27
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-02 21:56:13+00'
   capture_id: 219677
   wayback_url: https://web.archive.org/web/20220702215613id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-scorch-fields-2012-01-27
-source_selection: The catalog's primary source rendered.
+- document_id: rmjdkdnh
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/895
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/895
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:14:41+00'
+  capture_id: 377154
+  wayback_url: https://web.archive.org/web/20130905221441id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/895
+  sha256: 5175a73630262ec18ef591e84ac3607dffa038d97de30a20189cf0f7bff3f512
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: f51mm87p
   capture_id: 219677

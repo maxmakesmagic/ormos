@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 18:01:48+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - pkjx7y95
 sources:
 - document_id: bazwfqgg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1568
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-04-20 23:28:49+00'
   capture_id: 1859096
   wayback_url: https://web.archive.org/web/20080420232849id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1568,0
-source_selection: The catalog's primary source rendered.
+- document_id: pkjx7y95
+  url: https://magic.wizards.com/en/articles/archive/shadowmoor-prerelease-card-2008-04-14
+  page_key: magic.wizards.com/en/articles/archive/shadowmoor-prerelease-card-2008-04-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 03:49:16+00'
+  capture_id: 1186126
+  wayback_url: https://web.archive.org/web/20220128034916id_/https://magic.wizards.com/en/articles/archive/shadowmoor-prerelease-card-2008-04-14
+  sha256: 8ac06b7078a17dc80959357290f8ea4b6294f32d8ccfdb5c9c0f9976d2950e50
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: bazwfqgg
   capture_id: 748221

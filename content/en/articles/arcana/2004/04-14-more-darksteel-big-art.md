@@ -91,7 +91,7 @@ As you may have read, **Magic** art is sometimes illustrated longer or taller th
 
 ![Pristine Angel sketch](https://i.ormos.uk/29/2b/292ba13aaf9dd12b07422d973a7b437f7cddc4e7979af9af15b1b1b04d6655a3.jpg)
 
-Many of you enjoyed our look at the full-sized art of some of **Magic**'s [Tall Angels](/en/articles/arcana/2004/02-26-tall-angels-2). So here are two more pieces from *Darksteel* that had to be cropped, but are shown here in their full glory:
+Many of you enjoyed our look at the full-sized art of some of **Magic**'s [Tall Angels](/en/articles/arcana/2004/02-26-tall-angels). So here are two more pieces from *Darksteel* that had to be cropped, but are shown here in their full glory:
 
 ![Sundering Titan](https://i.ormos.uk/c4/53/c45348430369df96421c4ef8032bcbf25498c492b5c73d3a36b60eb4b021755e.jpg)  
 **Sundering Titan** by Jim Murray 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 04:47:57+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - we6prk7p
 sources:
 - document_id: v8tjkatk
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-village-cannibals-2011-11-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-29 04:47:57+00'
   capture_id: 219777
   wayback_url: https://web.archive.org/web/20220629044757id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-village-cannibals-2011-11-18
-source_selection: The catalog's primary source rendered.
+- document_id: we6prk7p
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/845
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/845
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:44:20+00'
+  capture_id: 375869
+  wayback_url: https://web.archive.org/web/20130905194420id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/845
+  sha256: a8c17c6439005a6dac4a8fe35977a06456dce327175c7c496722da2c300adca0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: v8tjkatk
   capture_id: 219777

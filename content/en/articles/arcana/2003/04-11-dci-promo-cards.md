@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-04-26 02:15:22+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - q2wajdph
 sources:
 - document_id: psfysafc
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/326
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:10:42+00'
   capture_id: 1875526
   wayback_url: https://web.archive.org/web/20080503191042id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/326
-source_selection: The catalog's primary source rendered.
+- document_id: q2wajdph
+  url: https://magic.wizards.com/en/articles/archive/arcana/dci-promo-cards-2003-04-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/dci-promo-cards-2003-04-11
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 04:37:22+00'
+  capture_id: 155612
+  wayback_url: https://web.archive.org/web/20210927043722id_/https://magic.wizards.com/en/articles/archive/arcana/dci-promo-cards-2003-04-11
+  sha256: c8674bde3efbc069f29e31b4566d562a7f3fbdf4ad4715f7ea6a63d60b21ec34
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: psfysafc
   capture_id: 751971
@@ -77,6 +88,6 @@ render_recovery:
   - Counterspell
   occurrences: 2
 ---
-The DCI used to have a "Legends Membership" option several years ago. For a $30 fee, you got a package of goodies including two unique reprints of cards that were tournament staples at that time, Incinerate and Counterspell. Here are those two cards:
+The DCI used to have a "Legends Membership" option several years ago. For a $30 fee, you got a package of goodies including two unique reprints of cards that were tournament staples at that time, [Incinerate](https://web.archive.org/web/20030411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) and [Counterspell](https://web.archive.org/web/20030411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell). Here are those two cards:
 
 ![DCI Incinerate and DCI Counterspell](https://i.ormos.uk/4a/c4/4ac4a9d27c331e97cabb623bfe62e8ae3f3e0904151daaf454e3742a11eb894b.jpg)

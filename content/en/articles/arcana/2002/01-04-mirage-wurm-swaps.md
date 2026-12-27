@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-21 11:13:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xke8gays
 sources:
 - document_id: bm4d4sq1
   url: https://magic.wizards.com/en/articles/archive/arcana/mirage-wurm-swaps-2002-01-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-21 11:13:59+00'
   capture_id: 182262
   wayback_url: https://web.archive.org/web/20211021111359id_/https://magic.wizards.com/en/articles/archive/arcana/mirage-wurm-swaps-2002-01-04
-source_selection: The catalog's primary source rendered.
+- document_id: xke8gays
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/2
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/2
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:58:33+00'
+  capture_id: 1859645
+  wayback_url: https://web.archive.org/web/20080503185833id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/2
+  sha256: 0593b1a7a5747e77bb9b1b45dba51140aeb433d275967162a2317434672be514
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bm4d4sq1
   capture_id: 182262

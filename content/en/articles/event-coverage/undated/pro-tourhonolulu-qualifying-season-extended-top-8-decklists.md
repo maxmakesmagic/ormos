@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hon05ptq_welcome
     captured_at: '2009-06-03 15:04:49+00'
     rule: aspx.article_heading
+  duplicate_sources:
+  - zbtdmh8r
 sources:
 - document_id: 0xg9r5qm
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hon05ptq_welcome
@@ -26,7 +28,16 @@ sources:
   captured_at: '2009-06-03 15:04:49+00'
   capture_id: 829390
   wayback_url: https://web.archive.org/web/20090603150449id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hon05ptq_welcome
-source_selection: The catalog's primary source rendered.
+- document_id: zbtdmh8r
+  url: http://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93honolulu-qualifying-season-extended-top-8-decklists
+  page_key: magic.wizards.com/en/events/coverage/pro-tour%E2%80%93honolulu-qualifying-season-extended-top-8-decklists
+  lang: en
+  template: drupal
+  captured_at: '2017-07-04 00:42:22+00'
+  capture_id: 1442341
+  wayback_url: https://web.archive.org/web/20170704004222id_/http://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93honolulu-qualifying-season-extended-top-8-decklists
+  sha256: 0c3a9569b00cc96f807e93d2d48ecb0568c724bd949b2ee0061d53eb44b6adcc
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0xg9r5qm
   capture_id: 829390

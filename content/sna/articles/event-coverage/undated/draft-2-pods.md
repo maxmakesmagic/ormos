@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-1
     captured_at: '2022-01-21 03:13:29+00'
     rule: meta.og_title
+  duplicate_sources:
+  - ydaw6vzy
 sources:
 - document_id: jfysxhjy
   url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:13:29+00'
   capture_id: 346175
   wayback_url: https://web.archive.org/web/20220121031329id_/https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: ydaw6vzy
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-6
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-6
+  lang: sna
+  template: drupal
+  captured_at: '2022-05-25 02:13:40+00'
+  capture_id: 346194
+  wayback_url: https://web.archive.org/web/20220525021340id_/https://magic.wizards.com/en/articles/archive/event-coverage/draft-2-pods-2000-01-01-6
+  sha256: 5d9599aeac454a03d5f51df4af38001cb4f2b3ff80a7c590b69d3f389302c87f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jfysxhjy
   capture_id: 346175

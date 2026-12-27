@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:58:13+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - vybv5jar
 sources:
 - document_id: ahhkjmgc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/195
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:58:13+00'
   capture_id: 1864223
   wayback_url: https://web.archive.org/web/20080503185813id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/195
-source_selection: The catalog's primary source rendered.
+- document_id: vybv5jar
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-read-runes-2002-10-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-read-runes-2002-10-01
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 16:33:52+00'
+  capture_id: 213416
+  wayback_url: https://web.archive.org/web/20211018163352id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-read-runes-2002-10-01
+  sha256: 407111bad1d76955577818f3f8d9423914b674fe6ea2e49336a8e4b83d556fad
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ahhkjmgc
   capture_id: 1864223
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" focuses on a powerful blue instant from Onslaught, Read the Runes by Alan Pollack.
+This week's "Sketches" focuses on a powerful blue instant from Onslaught, [Read the Runes](https://web.archive.org/web/20021001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Read+the+Runes) by Alan Pollack.
 
 ### 1\. Art Description
 

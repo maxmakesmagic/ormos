@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-8
     captured_at: '2022-05-23 19:07:16+00'
     rule: meta.og_title
+  duplicate_sources:
+  - pzk51mc1
 sources:
 - document_id: 8pbpn65q
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-8
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-23 19:07:16+00'
   capture_id: 490872
   wayback_url: https://web.archive.org/web/20220523190716id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-8
-source_selection: The catalog's primary source rendered.
+- document_id: pzk51mc1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-3
+  lang: nl
+  template: drupal
+  captured_at: '2022-05-20 21:50:08+00'
+  capture_id: 490865
+  wayback_url: https://web.archive.org/web/20220520215008id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-10-standings-2000-01-01-3
+  sha256: a6fc3e2215a4cb5a92214399c6b4bb64a9f68ef233eb479fb5e6ed86b765ef44
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8pbpn65q
   capture_id: 490872

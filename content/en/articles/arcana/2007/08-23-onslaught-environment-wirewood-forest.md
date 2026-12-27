@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/onslaught-environment-wirewood-forest-2007-08-23
     captured_at: '2021-09-24 06:59:24+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - zg52krwb
 sources:
 - document_id: y6r1530e
   url: https://magic.wizards.com/en/articles/archive/onslaught-environment-wirewood-forest-2007-08-23
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-09-24 06:59:24+00'
   capture_id: 1122576
   wayback_url: https://web.archive.org/web/20210924065924id_/https://magic.wizards.com/en/articles/archive/onslaught-environment-wirewood-forest-2007-08-23
-source_selection: The catalog's primary source rendered.
+- document_id: zg52krwb
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1404
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1404
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:46:37+00'
+  capture_id: 1856022
+  wayback_url: https://web.archive.org/web/20080503184637id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1404
+  sha256: 62a28e00a294410cc5161dc57d41db4e8a0030625c4bf979ee99ff10688c798a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: y6r1530e
   capture_id: 1122576
@@ -53,7 +64,7 @@ archive_source:
   sha256: 1ec32ed0e7a392398139b5cd21117e58e5187aa9f259f48d01a53b4b7c4c1bf8
 render_recovery: []
 ---
-[Yesterday](/en/articles/arcana/2007/08-22-onslaught-environment-skirk-ridge-2) we looked at the Skirk Ridge, the area of Otaria dominated by goblins. Today we look at Otaria's Wirewood Forest and its elvish denizens.
+[Yesterday](/en/articles/arcana/2007/08-22-onslaught-environment-skirk-ridge) we looked at the Skirk Ridge, the area of Otaria dominated by goblins. Today we look at Otaria's Wirewood Forest and its elvish denizens.
 
 The look of Wirewood is defined by its tall, thin, light-barked birch trees. The backgrounds of many green *Onslaught* block cards show their trunks lined up shoulder to shoulder.
 

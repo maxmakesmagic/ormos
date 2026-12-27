@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-contaminated-ground-2013-02-13
     captured_at: '2022-01-27 11:15:57+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - vfawjdra
 sources:
 - document_id: sa4n3mnq
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-contaminated-ground-2013-02-13
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-27 11:15:57+00'
   capture_id: 1229166
   wayback_url: https://web.archive.org/web/20220127111557id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-contaminated-ground-2013-02-13
-source_selection: The catalog's primary source rendered.
+- document_id: vfawjdra
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1168
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1168
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:14:28+00'
+  capture_id: 320708
+  wayback_url: https://web.archive.org/web/20130905191428id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1168
+  sha256: 352d4f56846d382355652fd6e0657022f06e5ec691514b6ee82ea75283973286
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: sa4n3mnq
   capture_id: 1229166

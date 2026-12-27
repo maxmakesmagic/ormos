@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
     captured_at: '2022-08-15 19:41:26+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - qq49em87
 sources:
 - document_id: tss5nzfe
   url: https://magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-15 19:41:26+00'
   capture_id: 1357186
   wayback_url: https://web.archive.org/web/20220815194126id_/https://magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
-source_selection: The catalog's primary source rendered.
+- document_id: qq49em87
+  url: https://magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
+  page_key: magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
+  lang: dan
+  template: drupal
+  captured_at: '2021-02-07 13:16:35+00'
+  capture_id: 1357183
+  wayback_url: https://web.archive.org/web/20210207131635id_/https://magic.wizards.com/en/events/coverage/gpric18-legacy/saturday-highlights-2018-09-01
+  sha256: 490f9d287d9033d6f6f8a29200a61b799256c93383e913b703b0ef40c1203d96
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: tss5nzfe
   capture_id: 1357186

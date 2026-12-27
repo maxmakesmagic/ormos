@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/secret-wallpaper-week-halloween-2012-2012-10-31
     captured_at: '2022-01-23 05:17:41+00'
     rule: url.article_section
+  duplicate_sources:
+  - azng7mbb
 sources:
 - document_id: atfsm2kx
   url: https://magic.wizards.com/en/articles/archive/wallpaper/secret-wallpaper-week-halloween-2012-2012-10-31
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-23 05:17:41+00'
   capture_id: 1230505
   wayback_url: https://web.archive.org/web/20220123051741id_/https://magic.wizards.com/en/articles/archive/wallpaper/secret-wallpaper-week-halloween-2012-2012-10-31
-source_selection: The catalog's primary source rendered.
+- document_id: azng7mbb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1093a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1093a
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:32:05+00'
+  capture_id: 320234
+  wayback_url: https://web.archive.org/web/20130905193205id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1093a
+  sha256: b17235b67a1f9d54273735fa2b1a13f53f09d72d90aa7b68b68d5d9e0228ffb0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: atfsm2kx
   capture_id: 1230505

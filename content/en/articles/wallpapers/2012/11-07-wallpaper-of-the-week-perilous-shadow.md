@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-perilous-shadow-2012-11-07
     captured_at: '2022-01-20 14:36:06+00'
     rule: url.article_section
+  duplicate_sources:
+  - z7aw73q3
 sources:
 - document_id: 8f6wxhfa
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-perilous-shadow-2012-11-07
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-20 14:36:06+00'
   capture_id: 1230938
   wayback_url: https://web.archive.org/web/20220120143606id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-perilous-shadow-2012-11-07
-source_selection: The catalog's primary source rendered.
+- document_id: z7aw73q3
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1098
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1098
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:04:59+00'
+  capture_id: 320255
+  wayback_url: https://web.archive.org/web/20130905230459id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1098
+  sha256: 1357113a6b2c8b8356398f0952ee633ec4a256dd605a96762f7e89e754e3295c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8f6wxhfa
   capture_id: 1230938

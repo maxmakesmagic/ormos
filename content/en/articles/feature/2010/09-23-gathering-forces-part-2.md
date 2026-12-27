@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 17:16:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7mjg3xwb
 sources:
 - document_id: 28byksvk
   url: https://magic.wizards.com/en/articles/archive/feature/gathering-forces-part-2-2010-09-23
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-24 17:16:48+00'
   capture_id: 628328
   wayback_url: https://web.archive.org/web/20211024171648id_/https://magic.wizards.com/en/articles/archive/feature/gathering-forces-part-2-2010-09-23
-source_selection: The catalog's primary source rendered.
+- document_id: 7mjg3xwb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/109d
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/109d
+  lang: en
+  template: aspx
+  captured_at: '2011-01-01 08:00:06+00'
+  capture_id: 420815
+  wayback_url: https://web.archive.org/web/20110101080006id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/109d
+  sha256: bddcb954cc492c3fb939af2d997c65ab4fd5e57005332935a1673da2e4980e60
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 28byksvk
   capture_id: 628328

@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-4
     captured_at: '2022-05-24 00:29:13+00'
     rule: meta.og_title
+  duplicate_sources:
+  - zq2dkrqk
 sources:
 - document_id: txxzc1an
   url: https://magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-4
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-24 00:29:13+00'
   capture_id: 475112
   wayback_url: https://web.archive.org/web/20220524002913id_/https://magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-4
-source_selection: The catalog's primary source rendered.
+- document_id: zq2dkrqk
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-1
+  lang: dan
+  template: drupal
+  captured_at: '2022-01-21 03:34:46+00'
+  capture_id: 475108
+  wayback_url: https://web.archive.org/web/20220121033446id_/https://magic.wizards.com/en/articles/archive/event-coverage/quick-interview-archive-2000-01-01-1
+  sha256: e688bed66135ec0bf18f23b59ff5e837c3c9eb676213ed3543775bcf248fb4db
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: txxzc1an
   capture_id: 475112

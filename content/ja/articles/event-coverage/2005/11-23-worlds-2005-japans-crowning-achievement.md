@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
     captured_at: '2022-08-08 07:48:40+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - e8f0p9cj
 sources:
 - document_id: c4w7p0zv
   url: https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-08 07:48:40+00'
   capture_id: 598469
   wayback_url: https://web.archive.org/web/20220808074840id_/https://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
-source_selection: The catalog's primary source rendered.
+- document_id: e8f0p9cj
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
+  lang: nl
+  template: drupal
+  captured_at: '2016-07-23 21:12:39+00'
+  capture_id: 598462
+  wayback_url: https://web.archive.org/web/20160723211239id_/http://magic.wizards.com/en/articles/archive/event-coverage/worlds-2005-japans-crowning-achievement-2005-11-23
+  sha256: b268bb4eb24004a89cecdfbc5eb0ae03af2be5bd8adb9e304b0910a96dd16593
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: c4w7p0zv
   capture_id: 598469

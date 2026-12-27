@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13-0
     captured_at: '2021-05-03 08:35:42+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - dgtsk061
 sources:
 - document_id: 4tp8q09g
   url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-05-03 08:35:42+00'
   capture_id: 323787
   wayback_url: https://web.archive.org/web/20210503083542id_/https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13-0
-source_selection: The catalog's primary source rendered.
+- document_id: dgtsk061
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 05:39:40+00'
+  capture_id: 323783
+  wayback_url: https://web.archive.org/web/20220521053940id_/https://magic.wizards.com/en/articles/archive/event-coverage/2008-worlds-decklists-undefeated-extended-decklists-2008-12-13
+  sha256: 3248918bb987c2dbc5cf056e997ec106dcac9656410452715c3c83bb17b8f10b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4tp8q09g
   capture_id: 323787

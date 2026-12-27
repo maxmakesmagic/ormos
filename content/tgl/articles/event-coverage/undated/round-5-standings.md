@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-7
     captured_at: '2022-05-23 18:23:26+00'
     rule: meta.og_title
+  duplicate_sources:
+  - 39xkvbzt
 sources:
 - document_id: 1459a2wa
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-7
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-23 18:23:26+00'
   capture_id: 550357
   wayback_url: https://web.archive.org/web/20220523182326id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-7
-source_selection: The catalog's primary source rendered.
+- document_id: 39xkvbzt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-1
+  lang: tgl
+  template: drupal
+  captured_at: '2022-01-21 03:25:03+00'
+  capture_id: 550322
+  wayback_url: https://web.archive.org/web/20220121032503id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-standings-2000-01-01-1
+  sha256: 05213628588c28982733c00ae2d90391698fd4c12f00cbe5dde4c4673ce11179
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1459a2wa
   capture_id: 550357

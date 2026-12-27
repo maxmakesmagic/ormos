@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gift-immortality-2013-10-23
     captured_at: '2022-01-17 03:57:13+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - xfrp6s53
 sources:
 - document_id: x9by0w35
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gift-immortality-2013-10-23
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-17 03:57:13+00'
   capture_id: 1229996
   wayback_url: https://web.archive.org/web/20220117035713id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-gift-immortality-2013-10-23
-source_selection: The catalog's primary source rendered.
+- document_id: xfrp6s53
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1348
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1348
+  lang: en
+  template: aspx
+  captured_at: '2013-10-31 15:06:04+00'
+  capture_id: 321706
+  wayback_url: https://web.archive.org/web/20131031150604id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1348
+  sha256: 40917fe9dfb4e7d03a7d30acba09fccb0bded039f86c76ec2cf71dd91695f366
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: x9by0w35
   capture_id: 1229996

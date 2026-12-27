@@ -519,7 +519,7 @@ Perhaps the sneakiest trick in this deck is with a card from our first trip to M
 
   
 
-Speaking of strong robots, for reinforced deck strength Phyrexian Metamorph can be either another blue creature *or* a copy of the epic artifact you just whirled out. (**Pro Tip:** You may be able to receive a [super special version of it](/en/articles/arcana/2011/04-19-new-phyrexia-prerelease-and-launch-party-promos-2) by checking out a *New Phyrexia* Launch Party!)
+Speaking of strong robots, for reinforced deck strength Phyrexian Metamorph can be either another blue creature *or* a copy of the epic artifact you just whirled out. (**Pro Tip:** You may be able to receive a [super special version of it](/en/articles/arcana/2011/04-19-new-phyrexia-prerelease-and-launch-party-promos) by checking out a *New Phyrexia* Launch Party!)
 
 <table>&#10;    <tbody><tr>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/ec/05/ec0547796cc35e22a5be47c4c0f93c135a8d664848b5f64181f96f9c762807f1.jpg">&#10;        </div>&#10;        <div>&#10;          <i>Sheoldred, Whispering One (available exclusively at prereleases May 7-8) and Phyrexian Metamorph (available exclusively at launch parties May 13-16)</i>&#10;        </div>&#10;      </td>&#10;    </tr>&#10;  </tbody></table>
 

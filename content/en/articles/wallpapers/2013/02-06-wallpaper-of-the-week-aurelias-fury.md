@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-aurelias-fury-2013-02-06
     captured_at: '2022-01-27 04:47:57+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - rws6g0r3
 sources:
 - document_id: 7pdk8ka8
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-aurelias-fury-2013-02-06
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-27 04:47:57+00'
   capture_id: 1229153
   wayback_url: https://web.archive.org/web/20220127044757id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-aurelias-fury-2013-02-06
-source_selection: The catalog's primary source rendered.
+- document_id: rws6g0r3
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1163
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1163
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:02:04+00'
+  capture_id: 320679
+  wayback_url: https://web.archive.org/web/20130905230204id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1163
+  sha256: 6595ebf46680bab7be058ce11a34325b2da7eaeb494787a0366a8232b7e36b26
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7pdk8ka8
   capture_id: 1229153

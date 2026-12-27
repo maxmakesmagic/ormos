@@ -53,7 +53,7 @@ archive_source:
   sha256: ce9e69e6903a52be7150f5232b2d44c5d050cf9b0f2dc141ddd2deb66fb8423f
 render_recovery: []
 ---
-We've featured recent **Magic** advertising materials here on **magicthegathering.com** a number of times, including both [video](/en/articles/arcana/2007/11-26-playmagic-com-videos-2) and [images](/en/articles/askwizards/2006/04-03-ask-wizards-april-2006). But **Magic** also had some memorable advertising prior to the existence of the site that we've never featured systematically, much of which hasn't even been available online... until now. These fun ads from **Magic**'s past are available here and uploaded to YouTube for your viewing (and linking) pleasure. Enjoy!
+We've featured recent **Magic** advertising materials here on **magicthegathering.com** a number of times, including both [video](/en/articles/arcana/2007/11-26-playmagic-com-videos) and [images](/en/articles/askwizards/2006/04-03-ask-wizards-april-2006). But **Magic** also had some memorable advertising prior to the existence of the site that we've never featured systematically, much of which hasn't even been available online... until now. These fun ads from **Magic**'s past are available here and uploaded to YouTube for your viewing (and linking) pleasure. Enjoy!
 
 To accompany the release of *Portal* in 1997, Wizards produced a series of "lifestyle" ads representing **Magic** as—well, as exactly what it is: a unique and exciting mental competition. Note that because these two ads were intended to drive potential new players toward the new starter-level **Magic** product, all of the cards and packaging featured in them comes from *Portal*.
 

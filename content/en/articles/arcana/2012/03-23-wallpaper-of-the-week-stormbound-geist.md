@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 06:26:31+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mfttrvzn
 sources:
 - document_id: 0arzf02g
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-stormbound-geist-2012-03-23
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-29 06:26:31+00'
   capture_id: 219742
   wayback_url: https://web.archive.org/web/20220629062631id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-stormbound-geist-2012-03-23
-source_selection: The catalog's primary source rendered.
+- document_id: mfttrvzn
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/935
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/935
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:48:23+00'
+  capture_id: 377960
+  wayback_url: https://web.archive.org/web/20130905224823id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/935
+  sha256: 7249024cdec16430ca977d7ad18d53ff14cb5600ec90723a2e14485213bdcf80
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0arzf02g
   capture_id: 219742

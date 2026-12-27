@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:43:01+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - h5nwndej
 sources:
 - document_id: 3t9bc1eg
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/134
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:43:01+00'
   capture_id: 1854320
   wayback_url: https://web.archive.org/web/20080503184301id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/134
-source_selection: The catalog's primary source rendered.
+- document_id: h5nwndej
+  url: https://magic.wizards.com/en/articles/archive/arcana/dreamcycle-2002-07-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/dreamcycle-2002-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 21:09:41+00'
+  capture_id: 159154
+  wayback_url: https://web.archive.org/web/20211022210941id_/https://magic.wizards.com/en/articles/archive/arcana/dreamcycle-2002-07-09
+  sha256: 40619b0cbea402d9cdb63e4da81436043013961a3ce3e624268a217f3052d2be
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3t9bc1eg
   capture_id: 1854320
@@ -77,4 +88,4 @@ The Tainted lands and Possessed creatures, for example, did not contain black en
 
 ![Dreams](https://i.ormos.uk/77/42/774281dbe0a40a21c9e82e666df5bfc0527ecb8a1b36a07f3b4d0753e1723ed9.jpg)
 
-All the Dreams' mana costs bounced around for a while, but eventually it was decided that they would be "CC", where C stands for one colored mana. Insidious Dreams proved too good as a combo enabler at this cost, so it was bumped up to ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), where it remains. The other two black Dreams (black got three as opposed to one) were not powerful enough to cost ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), so they stayed at ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) and ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), making another "imperfect" cycle.
+All the Dreams' mana costs bounced around for a while, but eventually it was decided that they would be "CC", where C stands for one colored mana. [Insidious Dreams](https://web.archive.org/web/20020709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Dreams) proved too good as a combo enabler at this cost, so it was bumped up to ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), where it remains. The other two black Dreams (black got three as opposed to one) were not powerful enough to cost ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), so they stayed at ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif) and ![Black Mana](https://i.ormos.uk/e1/6b/e16bcf75cffdd1079b6ba1f9f43c9e6e7253bb89521acdf6b3e93d3c2e63dbb5.gif), making another "imperfect" cycle.

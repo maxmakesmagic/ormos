@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/Default.asp?x=sideboard/strategy/20030429a%2C%2Cen,0
     captured_at: '2005-05-05 12:27:53+00'
     rule: html.title
+  duplicate_sources:
+  - bwfcbvw1
 sources:
 - document_id: akd3hs57
   url: http://www.wizards.com/Default.asp?x=sideboard/strategy/20030429a%2C%2Cen,0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2005-05-05 12:27:53+00'
   capture_id: 2398955
   wayback_url: https://web.archive.org/web/20050505122753id_/http://www.wizards.com/Default.asp?x=sideboard/strategy/20030429a%2C%2Cen,0
-source_selection: The catalog's primary source rendered.
+- document_id: bwfcbvw1
+  url: http://www.wizards.com/Default.asp?x=sideboard/strategy/20030429a%2C%2Cen,,de,0
+  page_key: wizards.com/default.asp?x=sideboard/strategy/20030429a%2C%2Cen,,de,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-05-05 20:27:22+00'
+  capture_id: 2398943
+  wayback_url: https://web.archive.org/web/20050505202722id_/http://www.wizards.com/Default.asp?x=sideboard/strategy/20030429a%2C%2Cen,,de,0
+  sha256: 2a63cc7562af566f896b9aa223bef8c2d4b554699db0a90bd33ee79aaf39502c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: akd3hs57
   capture_id: 2398955

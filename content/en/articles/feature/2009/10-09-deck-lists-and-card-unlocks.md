@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
-NOTE: These are the cards for the in-game decks. The [physical decks](/en/articles/arcana/2010/01-07-announcing-duels-of-the-planeswalker-decks-2) based on these decks are inspired by them, but they are not identical.
+NOTE: These are the cards for the in-game decks. The [physical decks](/en/articles/arcana/2010/01-07-announcing-duels-of-the-planeswalker-decks) based on these decks are inspired by them, but they are not identical.
 
 *   **Core Game Decks**
 *   [Teeth of the Predator – Garruk Wildspeaker](https://web.archive.org/web/20091009000000/http://archive.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx?x=mtg/digital/dotp/decks/and/unlocks#garruk)

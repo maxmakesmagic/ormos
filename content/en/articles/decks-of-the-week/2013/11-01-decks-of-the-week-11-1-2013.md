@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week-1112013-2013-11-01
     captured_at: '2022-01-24 03:12:05+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - g0hpn5w3
 sources:
 - document_id: 9sxvxhw2
   url: https://magic.wizards.com/en/articles/archive/decks-week-1112013-2013-11-01
@@ -42,90 +44,109 @@ sources:
   captured_at: '2022-01-24 03:12:05+00'
   capture_id: 298445
   wayback_url: https://web.archive.org/web/20220124031205id_/https://magic.wizards.com/en/articles/archive/decks-week-1112013-2013-11-01
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 9sxvxhw2
-  capture_id: 298445
-  url: https://magic.wizards.com/en/articles/archive/decks-week-1112013-2013-11-01
-  wayback_url: https://web.archive.org/web/20220124031205id_/https://magic.wizards.com/en/articles/archive/decks-week-1112013-2013-11-01
-  captured_at: '2022-01-24 03:12:05+00'
-  template: drupal
   sha256: 5d835bae862c9b587d78ab259532a69c065a017e3b569ae779145ff352b6d709
+- document_id: g0hpn5w3
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1355
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1355
+  lang: en
+  template: aspx
+  captured_at: '2014-04-24 03:32:25+00'
+  capture_id: 321732
+  wayback_url: https://web.archive.org/web/20140424033225id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1355
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: g0hpn5w3
+  capture_id: 321732
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1355
+  wayback_url: https://web.archive.org/web/20140424033225id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1355
+  captured_at: '2014-04-24 03:32:25+00'
+  template: aspx
+  sha256: 9f2328aa0086c61380d0e9776fd9711cc06f8cf552a41410006d7b0e49c75e21
 render_recovery: []
 ---
-Last weekend's [Grand Prix Antwerp](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/events/coverage/dickmann-unleashes-twins-antwerp) set the bar for the largest Modern tournament ever with 1,600 players. German college student Patrick Dickmann won the tournament with a UR Splinter Twin deck. Congratulations Patrick! If you'd like to join Patrick at Pro Tour *Born of the Gods* in Valencia, Spain, one way is to win a Pro Tour Qualifier (PTQ)! This season's format is *Theros* Limited. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
+Last weekend's [Grand Prix Antwerp](/en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp) set the bar for the largest Modern tournament ever with 1,600 players. German college student Patrick Dickmann won the tournament with a UR Splinter Twin deck. Congratulations Patrick! If you'd like to join Patrick at Pro Tour *Born of the Gods* in Valencia, Spain, one way is to win a Pro Tour Qualifier (PTQ)! This season's format is *Theros* Limited. Find a PTQ near you with [this handy link](/en/articles/event-coverage/2012/02-24-pro-tour-qualifier-list#bog)! Good luck; have fun!
 
 *   **Grand Prix Antwerp (Modern)**
-    *   [Top 8 Decklists](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/events/coverage/dickmann-unleashes-twins-antwerp)
-    *   [Top 16 Decklists](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/events/coverage/dickmann-unleashes-twins-antwerp)
-    *   [Day One Undefeated Decklists](/en/articles/event-coverage/2013/10-26-grand-prix-antwerp-day-2-coverage)
-    *   [Grand Prix Trial Winning Decklists](/en/articles/event-coverage/2013/10-26-grand-prix-antwerp-day-1-coverage)
+
+*   [Top 8 Decklists](/en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp#2)
+*   [Top 16 Decklists](/en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp#1)
+*   [Day One Undefeated Decklists](/en/events/2013/gpant13/grand-prix-antwerp-day-2-coverage#2)
+*   [Grand Prix Trial Winning Decklists](/en/events/2013/gpant13/grand-prix-antwerp-day-1-coverage#1)
 
 *   **Pro Tour *Born of the Gods* Qualifier Season (*Theros* Limited)**
-    *   [Coon Rapids, Minnesota](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-qualifier-season-top-8-standard-decklists-2013-10-26)
-    *   [Nepean, Ontario](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-qualifier-season-top-8-standard-decklists-2013-10-26-1)
-    *   [Winnipeg, Manitoba](https://web.archive.org/web/20131101000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-qualifier-season-top-8-standard-decklists-2013-10-19-0)
+
+*   [Coon Rapids, Minnesota](/en/events/2013/bornofthegods14ptq/pro-tour-theros-qualifier-season-top-8-standard-decklists-5)
+*   [Nepean, Ontario](/en/events/2013/bornofthegods14ptq/pro-tour-theros-qualifier-season-top-8-standard-decklists-7)
+*   [Winnipeg, Manitoba](/en/events/2013/bornofthegods14ptq/pro-tour-theros-qualifier-season-top-8-standard-decklists-6)
 
 *   **Magic Online Pro Tour *Born of the Gods* Qualifier**
-    *   [10/20/2013 (Event #6162674)](https://web.archive.org/web/20131107102437/http://www.wizards.com/Magic/digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162674)
-    *   [10/20/2013 (Event #6162673)](https://web.archive.org/web/20131107102433/http://www.wizards.com/Magic/digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162673)
+
+*   [10/20/2013 (Event #6162674)](https://web.archive.org/web/20131107102437/http://www.wizards.com/Magic/digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162674)
+*   [10/20/2013 (Event #6162673)](https://web.archive.org/web/20131107102433/http://www.wizards.com/Magic/digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162673)
 
 *   **Standard on Magic Online**
-    *   [10/24/2013 (Event #6162693)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162693)
-    *   [10/24/2013 (Event #6162728)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162728)
-    *   [10/26/2013 (Event #6162785)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162785)
-    *   [10/26/2013 (Event #6162795)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162795)
-    *   [10/27/2013 (Event #6162812)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162812)
-    *   [10/27/2013 (Event #6162833)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162833)
-    *   [10/27/2013 (Event #6162840)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162840)
-    *   [10/28/2013 (Event #6162873)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162873)
-    *   [10/29/2013 (Event #6162905)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162905)
-    *   [10/29/2013 (Event #6162911)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162911)
+
+*   [10/24/2013 (Event #6162693)](https://web.archive.org/web/20131107091927/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162693)
+*   [10/24/2013 (Event #6162728)](https://web.archive.org/web/20131107091953/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162728)
+*   [10/26/2013 (Event #6162785)](https://web.archive.org/web/20131107092023/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162785)
+*   [10/26/2013 (Event #6162795)](https://web.archive.org/web/20131107092033/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162795)
+*   [10/27/2013 (Event #6162812)](https://web.archive.org/web/20131107092047/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162812)
+*   [10/27/2013 (Event #6162833)](https://web.archive.org/web/20131107092052/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162833)
+*   [10/27/2013 (Event #6162840)](https://web.archive.org/web/20131107092113/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162840)
+*   [10/28/2013 (Event #6162873)](https://web.archive.org/web/20131107092138/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162873)
+*   [10/29/2013 (Event #6162905)](https://web.archive.org/web/20140609071514/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162905)
+*   [10/29/2013 (Event #6162911)](https://web.archive.org/web/20131107102317/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162911)
 
 *   **Modern on Magic Online**
-    *   [10/24/2013 (Event #6162719)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162719)
-    *   [10/25/2013 (Event #6162761)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162761)
-    *   [10/26/2013 (Event #6162796)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162796)
-    *   [10/27/2013 (Event #6162834)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162834)
-    *   [10/27/2013 (Event #6162841)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162841)
-    *   [10/28/2013 (Event #6162872)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162872)
-    *   [10/29/2013 (Event #6162904)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162904)
-    *   [10/30/2013 (Event #6162922)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162922)
+
+*   [10/24/2013 (Event #6162719)](https://web.archive.org/web/20131101000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162719)
+*   [10/25/2013 (Event #6162761)](https://web.archive.org/web/20131107092018/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162761)
+*   [10/26/2013 (Event #6162796)](https://web.archive.org/web/20131107092039/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162796)
+*   [10/27/2013 (Event #6162834)](https://web.archive.org/web/20131107092058/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162834)
+*   [10/27/2013 (Event #6162841)](https://web.archive.org/web/20131104115256/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162841)
+*   [10/28/2013 (Event #6162872)](https://web.archive.org/web/20131107092133/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162872)
+*   [10/29/2013 (Event #6162904)](https://web.archive.org/web/20131101000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162904)
+*   [10/30/2013 (Event #6162922)](https://web.archive.org/web/20131107102332/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162922)
 
 *   **Legacy on Magic Online**
-    *   [10/24/2013 (Event #6162692)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162692)
-    *   [10/25/2013 (Event #6162737)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162737)
-    *   [10/26/2013 (Event #6162786)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162786)
-    *   [10/27/2013 (Event #6162836)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162836)
-    *   [10/28/2013 (Event #6162846)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162846)
-    *   [10/29/2013 (Event #6162883)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162883)
-    *   [10/30/2013 (Event #6162920)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162920)
+
+*   [10/24/2013 (Event #6162692)](https://web.archive.org/web/20131107085755/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162692)
+*   [10/25/2013 (Event #6162737)](https://web.archive.org/web/20131107092007/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162737)
+*   [10/26/2013 (Event #6162786)](https://web.archive.org/web/20131104115251/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162786)
+*   [10/27/2013 (Event #6162836)](https://web.archive.org/web/20131107092102/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162836)
+*   [10/28/2013 (Event #6162846)](https://web.archive.org/web/20131107092118/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162846)
+*   [10/29/2013 (Event #6162883)](https://web.archive.org/web/20131107092148/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162883)
+*   [10/30/2013 (Event #6162920)](https://web.archive.org/web/20131107102326/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162920)
 
 *   **Pauper on Magic Online**
-    *   [10/24/2013 (Event #6162717)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162717)
-    *   [10/25/2013 (Event #6162733)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162733)
-    *   [10/26/2013 (Event #6162800)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162800)
-    *   [10/27/2013 (Event #6162838)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162838)
-    *   [10/28/2013 (Event #6162870)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162870)
-    *   [10/29/2013 (Event #6162906)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162906)
-    *   [10/30/2013 (Event #6162916)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162916)
+
+*   [10/24/2013 (Event #6162717)](https://web.archive.org/web/20131107091930/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162717)
+*   [10/25/2013 (Event #6162733)](https://web.archive.org/web/20131107092004/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162733)
+*   [10/26/2013 (Event #6162800)](https://web.archive.org/web/20131107092043/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162800)
+*   [10/27/2013 (Event #6162838)](https://web.archive.org/web/20131105105714/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162838)
+*   [10/28/2013 (Event #6162870)](https://web.archive.org/web/20131107092132/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162870)
+*   [10/29/2013 (Event #6162906)](https://web.archive.org/web/20131107102312/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162906)
+*   [10/30/2013 (Event #6162916)](https://web.archive.org/web/20131107102322/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162916)
 
 *   **Theros Block Constructed on Magic Online**
-    *   [10/23/2013 (Event #6162689)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162689)
-    *   [10/25/2013 (Event #6162732)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162732)
-    *   [10/25/2013 (Event #6162756)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162756)
-    *   [10/26/2013 (Event #6162792)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162792)
-    *   [10/27/2013 (Event #6162837)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162837)
-    *   [10/28/2013 (Event #6162848)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162848)
-    *   [10/28/2013 (Event #6162875)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162875)
-    *   [10/29/2013 (Event #6162902)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162902)
-    *   [10/30/2013 (Event #6210665)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6210665)
+
+*   [10/23/2013 (Event #6162689)](https://web.archive.org/web/20131107085749/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162689)
+*   [10/25/2013 (Event #6162732)](https://web.archive.org/web/20131107091958/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162732)
+*   [10/25/2013 (Event #6162756)](https://web.archive.org/web/20131107092013/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162756)
+*   [10/26/2013 (Event #6162792)](https://web.archive.org/web/20131101000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162792)
+*   [10/27/2013 (Event #6162837)](https://web.archive.org/web/20131107092108/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162837)
+*   [10/28/2013 (Event #6162848)](https://web.archive.org/web/20131107092123/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162848)
+*   [10/28/2013 (Event #6162875)](https://web.archive.org/web/20131107092143/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162875)
+*   [10/29/2013 (Event #6162902)](https://web.archive.org/web/20131107092153/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162902)
+*   [10/30/2013 (Event #6210665)](https://web.archive.org/web/20131101000000/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6210665)
 
 *   ***Theros* Sealed on Magic Online**
-    *   [10/27/2013 (Event #6162673)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162673)
-    *   [10/26/2013 (Event #6162674)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162674)
+
+*   [10/27/2013 (Event #6162673)](https://web.archive.org/web/20131107085741/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162673)
+*   [10/26/2013 (Event #6162674)](https://web.archive.org/web/20131107085744/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6162674)
 
 *   **Hero's Path on Magic Online**
-    *   [10/26/2013 (Event #6172213)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172213)
-    *   [10/26/2013 (Event #6172214)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172214)
-    *   [10/28/2013 (Event #6172215)](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172215)
+
+*   [10/26/2013 (Event #6172213)](https://web.archive.org/web/20131107102337/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172213)
+*   [10/26/2013 (Event #6172214)](https://web.archive.org/web/20131107102344/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172214)
+*   [10/28/2013 (Event #6172215)](https://web.archive.org/web/20131107102347/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6172215)

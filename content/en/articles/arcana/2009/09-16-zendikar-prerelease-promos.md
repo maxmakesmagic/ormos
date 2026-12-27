@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 18:01:28+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - f438g3nc
 sources:
 - document_id: 58vbq2dz
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/278
@@ -50,7 +52,16 @@ sources:
   captured_at: '2012-02-29 18:01:28+00'
   capture_id: 354869
   wayback_url: https://web.archive.org/web/20120229180128id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/278
-source_selection: The catalog's primary source rendered.
+- document_id: f438g3nc
+  url: https://magic.wizards.com/en/articles/archive/arcana/zendikar-prerelease-promos-2009-09-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/zendikar-prerelease-promos-2009-09-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 11:01:42+00'
+  capture_id: 221584
+  wayback_url: https://web.archive.org/web/20220119110142id_/https://magic.wizards.com/en/articles/archive/arcana/zendikar-prerelease-promos-2009-09-16
+  sha256: 8485d01b90f70ba767d7015f523e22bba41b9d96a7d6a36b2d6ec5213b9eac3e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 58vbq2dz
   capture_id: 354869

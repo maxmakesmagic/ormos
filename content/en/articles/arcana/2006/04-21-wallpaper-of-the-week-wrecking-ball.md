@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:24:50+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - jdfmsb0h
 sources:
 - document_id: azpfhm2x
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1062
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:14:02+00'
   capture_id: 1848924
   wayback_url: https://web.archive.org/web/20080616121402id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1062
-source_selection: The catalog's primary source rendered.
+- document_id: jdfmsb0h
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-wrecking-ball-2006-04-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-wrecking-ball-2006-04-21
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 10:57:45+00'
+  capture_id: 219791
+  wayback_url: https://web.archive.org/web/20211209105745id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-wrecking-ball-2006-04-21
+  sha256: dbc4bb854e04266c47c8c8243f214686df2b39b69603c2b43bb231693d69836c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: azpfhm2x
   capture_id: 728466
@@ -76,7 +87,7 @@ render_recovery:
   - Wrecking Ball
   occurrences: 1
 ---
-T this week's desktop wallpaper is Ron Spears's **Wrecking Ball** from the *Dissension* set. Enjoy.
+T this week's desktop wallpaper is Ron Spears's **[Wrecking Ball](https://web.archive.org/web/20060421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball)** from the *Dissension* set. Enjoy.
 
   
 

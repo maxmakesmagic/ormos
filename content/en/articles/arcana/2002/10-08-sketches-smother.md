@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:58:43+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - rcv2zsng
 sources:
 - document_id: 7rr2gmyc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/200
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:58:43+00'
   capture_id: 1864768
   wayback_url: https://web.archive.org/web/20080503185843id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/200
-source_selection: The catalog's primary source rendered.
+- document_id: rcv2zsng
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-smother-2002-10-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-smother-2002-10-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 12:18:02+00'
+  capture_id: 213554
+  wayback_url: https://web.archive.org/web/20211024121802id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-smother-2002-10-08
+  sha256: ad594b2da76008542293341cbb5b750f60aa088665b3ee395b70ca397f7a9caa
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7rr2gmyc
   capture_id: 1864768
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at the new top-notch black removal spell, Smother by Carl Critchlow.
+This week's "Sketches" looks at the new top-notch black removal spell, [Smother](https://web.archive.org/web/20021008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother) by Carl Critchlow.
 
 ### 1\. Art Description
 

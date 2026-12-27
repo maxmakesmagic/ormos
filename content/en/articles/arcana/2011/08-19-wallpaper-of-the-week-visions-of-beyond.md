@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 13:20:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yyspjrct
 sources:
 - document_id: sbmpcv0e
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-visions-beyond-2011-08-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 13:20:00+00'
   capture_id: 219778
   wayback_url: https://web.archive.org/web/20220706132000id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-visions-beyond-2011-08-19
-source_selection: The catalog's primary source rendered.
+- document_id: yyspjrct
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/780
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/780
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:56:54+00'
+  capture_id: 374469
+  wayback_url: https://web.archive.org/web/20130905195654id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/780
+  sha256: fef75ea82e46d627f222b79d28a4f408c51952967f4ed0ea0cb78f5be1e726e5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: sbmpcv0e
   capture_id: 219778

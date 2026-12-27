@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-21 09:21:54+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p5vnfk9q
 sources:
 - document_id: mefb8bbp
   url: https://magic.wizards.com/en/articles/archive/feature/level-one-archive-2014-02-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-21 09:21:54+00'
   capture_id: 640582
   wayback_url: https://web.archive.org/web/20220121092154id_/https://magic.wizards.com/en/articles/archive/feature/level-one-archive-2014-02-10
-source_selection: The catalog's primary source rendered.
+- document_id: p5vnfk9q
+  url: https://magic.wizards.com/en/articles/archive/level-one-archive-2014-02-10
+  page_key: magic.wizards.com/en/articles/archive/level-one-archive-2014-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 09:09:01+00'
+  capture_id: 739849
+  wayback_url: https://web.archive.org/web/20220626090901id_/https://magic.wizards.com/en/articles/archive/level-one-archive-2014-02-10
+  sha256: 09f66278f73c722267473d6a1bfce3a3945b51a7d424bbe0ca23be0d515a366f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mefb8bbp
   capture_id: 640582

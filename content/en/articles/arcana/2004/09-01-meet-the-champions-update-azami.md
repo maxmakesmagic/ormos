@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:05:09+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - d0n3f8qs
 sources:
 - document_id: 4jyd2fns
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/640
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:05:09+00'
   capture_id: 1899559
   wayback_url: https://web.archive.org/web/20080503200509id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/640
-source_selection: The catalog's primary source rendered.
+- document_id: d0n3f8qs
+  url: https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-azami-2004-09-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/meet-champions-update-azami-2004-09-01
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 19:45:17+00'
+  capture_id: 180276
+  wayback_url: https://web.archive.org/web/20220629194517id_/https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-azami-2004-09-01
+  sha256: 1584f8973d6252f032fd4551174ea66d2c67205b3dacc7e68cd131cd8e4dab49
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4jyd2fns
   capture_id: 1899559

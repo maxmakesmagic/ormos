@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
     captured_at: '2004-12-26 20:29:45+00'
     rule: html.title
+  duplicate_sources:
+  - 1fe68rc7
 sources:
 - document_id: 1axqm9a9
   url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2004-12-26 20:29:45+00'
   capture_id: 2188992
   wayback_url: https://web.archive.org/web/20041226202945id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,ja,0
-source_selection: The catalog's primary source rendered.
+- document_id: 1fe68rc7
+  url: http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  page_key: wizards.com/default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  lang: en
+  template: classic_asp
+  captured_at: '2005-01-04 07:50:31+00'
+  capture_id: 2188989
+  wayback_url: https://web.archive.org/web/20050104075031id_/http://www.wizards.com/Default.asp?x=sideboard/feature/20030527a%2C%2Cja,,it,0
+  sha256: 622723b07babb48e77a26aeb9a51286bdee72b272fc1765b3e6eb5c969abc302
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1axqm9a9
   capture_id: 2188992

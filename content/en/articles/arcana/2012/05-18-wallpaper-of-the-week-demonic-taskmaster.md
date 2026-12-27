@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-09 01:52:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kcj71pzv
 sources:
 - document_id: 9tzftsd4
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-demonic-taskmaster-2012-05-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-09 01:52:59+00'
   capture_id: 219493
   wayback_url: https://web.archive.org/web/20220809015259id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-demonic-taskmaster-2012-05-18
-source_selection: The catalog's primary source rendered.
+- document_id: kcj71pzv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/975
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/975
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:06:38+00'
+  capture_id: 378807
+  wayback_url: https://web.archive.org/web/20130905190638id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/975
+  sha256: 2786d7fdd3ec2a55898daf428cdbe17450e04caa70360ca76626813628640161
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9tzftsd4
   capture_id: 219493

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:28:09+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ph4w1gqf
 sources:
 - document_id: 19hhy0yv
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1132
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:28:09+00'
   capture_id: 1850265
   wayback_url: https://web.archive.org/web/20080503182809id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1132
-source_selection: The catalog's primary source rendered.
+- document_id: ph4w1gqf
+  url: https://magic.wizards.com/en/articles/archive/arcana/draft-viewer-coldsnap-us-nationals-2006-08-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/draft-viewer-coldsnap-us-nationals-2006-08-01
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 05:14:59+00'
+  capture_id: 158435
+  wayback_url: https://web.archive.org/web/20220626051459id_/https://magic.wizards.com/en/articles/archive/arcana/draft-viewer-coldsnap-us-nationals-2006-08-01
+  sha256: 311f534710ae9aaddcbda0976c125ef9a44aa4068e688e89b4619b97c392a8f0
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 19hhy0yv
   capture_id: 1850265
@@ -175,72 +186,72 @@ The Draft Viewer allows you to watch every aspect of a draft: every decision aff
 
 One of the peculiarities of drafting triple-*Coldsnap* is that, since it's three packs of a small set, players have the opportunity to draft multiples of key cards. To be a top drafter, one has to carefully balance that against the need to draft Snow-Covered Lands before they're all gone.
 
-Incidentally, two people first-picked Zombie Musher: one went 3-0 and the other went 0-3. Go figure.
+Incidentally, two people first-picked [Zombie Musher](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher): one went 3-0 and the other went 0-3. Go figure.
 
 ### Ben Zoz
 
-**First Pick:** Zombie Musher  
+**First Pick:** [Zombie Musher](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher)\
 **First Snow-Covered Land Picked:** Fifth (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 1  
-**Most Multiple Card:** 5 Krovikan Mist  
+**Most Multiple Card:** 5 [Krovikan Mist](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krovikan+Mist)\
 **Draft Result:** 3-0
 
 ### <figure class="card-frame"><a><img alt="Surging Flame" src="https://i.ormos.uk/62/a1/62a1fdb4c81d947c293d553f325c0b541d275f495c9fc0b83fde93dd2e4a7c35.jpg"></a></figure>
 
 Luis-Scott Vargas
 
-**First Pick:** Surging Flame  
+**First Pick:** [Surging Flame](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame)\
 **First Snow-Covered Land Picked:** Fifth (Pack 1); Fourth (Pack 2)  
 **Total Snow-Covered Lands Drafted:** 5  
-**Most Multiple Card:** 4 Surging Flame  
+**Most Multiple Card:** 4 [Surging Flame](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame)\
 **Draft Result:** 2-1
 
 ### Alex Kudlick
 
-**First Pick:** Stalking Yeti  
+**First Pick:** [Stalking Yeti](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stalking+Yeti)\
 **First Snow-Covered Land Picked:** Eighth (Pack 1); First (Pack 2); Fourth (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 4  
-**Most Multiple Card:** 5 Sun's Bounty (all 14th-pick or later, so it's not like he was actively looking for them)  
+**Most Multiple Card:** 5 [Sun's Bounty](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun%27s+Bounty) (all 14th-pick or later, so it's not like he was actively looking for them)\
 **Draft Result:** 2-1
 
 ### Paul Cheon
 
-**First Pick:** Into the North  
+**First Pick:** [Into the North](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+North)\
 **First Snow-Covered Land Picked:** Third (Pack 2)  
 **Total Snow-Covered Lands Drafted:** 3  
-**Most Multiple Card:** 3 Rune Snag  
+**Most Multiple Card:** 3 [Rune Snag](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rune+Snag)\
 **Draft Result:** 2-1
 
 ### Gabe Walls
 
-**First Pick:** Gelid Shackles  
+**First Pick:** [Gelid Shackles](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelid+Shackles)\
 **First Snow-Covered Land Picked:** Fifth (Pack 1); Tenth (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 5  
-**Most Multiple Card:** 4 Boreal Centaur  
+**Most Multiple Card:** 4 [Boreal Centaur](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Centaur)\
 **Draft Result:** 1-2
 
 ### <figure class="card-frame"><a><img alt="Kjeldoran Outrider" src="https://i.ormos.uk/01/1b/011b041897a3a047598ba817405cc9a62afc629b32ecc15ec812f9ec6a0b8a39.jpg"></a></figure>
 
 Owen Turtenwald
 
-**First Pick:** Surging Flame  
+**First Pick:** [Surging Flame](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Flame)\
 **First Snow-Covered Land Picked:** Third (Pack 2); Sixth (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 4  
-**Most Multiple Card:** 5 Kjeldoran Outrider  
+**Most Multiple Card:** 5 [Kjeldoran Outrider](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kjeldoran+Outrider)\
 **Draft Result:** 1-2
 
 ### Billy Moreno
 
-**First Pick:** Aurochs Herd  
+**First Pick:** [Aurochs Herd](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aurochs+Herd)\
 **First Snow-Covered Land Picked:** Sixth (Pack 1); Sixth (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 4  
-**Most Multiple Card:** 3 Martyr of Ashes  
+**Most Multiple Card:** 3 [Martyr of Ashes](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes)\
 **Draft Result:** 1-2
 
 ### Ken Nowell
 
-**First Pick:** Zombie Musher  
+**First Pick:** [Zombie Musher](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Musher)\
 **First Snow-Covered Land Picked:** First (Pack 3)  
 **Total Snow-Covered Lands Drafted:** 2  
-**Most Multiple Card:** 4 Surging Dementia  
+**Most Multiple Card:** 4 [Surging Dementia](https://web.archive.org/web/20060801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surging+Dementia)\
 **Draft Result:** 0-3

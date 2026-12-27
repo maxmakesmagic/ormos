@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-19 08:31:04+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - s7c55dhs
 sources:
 - document_id: abvnbm2k
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/291
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-19 08:31:04+00'
   capture_id: 355066
   wayback_url: https://web.archive.org/web/20100119083104id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/291
-source_selection: The catalog's primary source rendered.
+- document_id: s7c55dhs
+  url: https://magic.wizards.com/en/articles/archive/arcana/zendikar-art-quiz-2009-10-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/zendikar-art-quiz-2009-10-05
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 08:26:47+00'
+  capture_id: 221514
+  wayback_url: https://web.archive.org/web/20211209082647id_/https://magic.wizards.com/en/articles/archive/arcana/zendikar-art-quiz-2009-10-05
+  sha256: 06dea32067eb8848d1f7c6adf42e75a7a80f0704ff4e4bcabb1b7604a11cef1f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: abvnbm2k
   capture_id: 355066

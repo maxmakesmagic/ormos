@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-20 12:02:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - pgzh34tw
 sources:
 - document_id: h4y7mn0k
   url: https://magic.wizards.com/en/articles/archive/arcana/back-back-2010-05-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-20 12:02:48+00'
   capture_id: 152836
   wayback_url: https://web.archive.org/web/20220520120248id_/https://magic.wizards.com/en/articles/archive/arcana/back-back-2010-05-20
-source_selection: The catalog's primary source rendered.
+- document_id: pgzh34tw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/454
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/454
+  lang: en
+  template: aspx
+  captured_at: '2012-02-29 10:08:45+00'
+  capture_id: 359923
+  wayback_url: https://web.archive.org/web/20120229100845id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/454
+  sha256: f64da06fbd8ebee29a9f7cac94e203b36a96450b96194ada55cc1875a67c00ca
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h4y7mn0k
   capture_id: 152836

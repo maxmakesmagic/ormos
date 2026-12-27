@@ -112,4 +112,4 @@ Judging is another way to love and play *Magic*—one that builds community, eng
 
 *A million thanks to Riki Hayashi, Toby Elliott, Katie Neal, and Serge Yager for their time and their wonderful and insightful answers to my very ordinary questions.*
 
-*To learn more about becoming a judge,* [*click here*](/en/articles/event-coverage/undated/judges-2)*.*
+*To learn more about becoming a judge,* [*click here*](/en/articles/event-coverage/undated/judges)*.*

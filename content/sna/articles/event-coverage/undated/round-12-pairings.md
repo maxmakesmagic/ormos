@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-1
     captured_at: '2022-01-21 03:01:47+00'
     rule: meta.og_title
+  duplicate_sources:
+  - vg9gse55
 sources:
 - document_id: g6eake30
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:01:47+00'
   capture_id: 498228
   wayback_url: https://web.archive.org/web/20220121030147id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-1
-source_selection: The catalog's primary source rendered.
+- document_id: vg9gse55
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-6
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-6
+  lang: sna
+  template: drupal
+  captured_at: '2022-05-21 16:15:35+00'
+  capture_id: 498241
+  wayback_url: https://web.archive.org/web/20220521161535id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-pairings-2000-01-01-6
+  sha256: c526a7408e0e6d48fe9b697fadc09b2a4124c63a34eb46ffa414e3fb6c05f1b7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g6eake30
   capture_id: 498228

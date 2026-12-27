@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 00:57:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - pgd4be9z
 sources:
 - document_id: a0zhfpvq
   url: https://magic.wizards.com/en/articles/archive/arcana/some-perspective-2012-06-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 00:57:52+00'
   capture_id: 213881
   wayback_url: https://web.archive.org/web/20220706005752id_/https://magic.wizards.com/en/articles/archive/arcana/some-perspective-2012-06-07
-source_selection: The catalog's primary source rendered.
+- document_id: pgd4be9z
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/989
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/989
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 03:04:02+00'
+  capture_id: 379011
+  wayback_url: https://web.archive.org/web/20130519030402id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/989
+  sha256: 747e77b9cd857b70c01fdd22928f6396dc0324f981c27cf8e736205a3eb45a52
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a0zhfpvq
   capture_id: 213881

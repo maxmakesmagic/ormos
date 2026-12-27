@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-02 16:49:12+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - q11h568f
 sources:
 - document_id: mcpy300z
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1412
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 00:52:42+00'
   capture_id: 1856181
   wayback_url: https://web.archive.org/web/20080616005242id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1412
-source_selection: The catalog's primary source rendered.
+- document_id: q11h568f
+  url: https://magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-1-2007-09-05
+  page_key: magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-1-2007-09-05
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 00:57:08+00'
+  capture_id: 758531
+  wayback_url: https://web.archive.org/web/20220122005708id_/https://magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-1-2007-09-05
+  sha256: c10e350d88a979a326f9aee094472ba0000100e153049e146a672bb9b71cd12c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mcpy300z
   capture_id: 743439
@@ -86,5 +97,3 @@ Okay, now we're getting somewhere. Let's try one more.
 ![Giant](https://i.ormos.uk/22/d3/22d30a2b0ec3630a269131b2b9312537796dc9b5ce389249ad3e06d296856132.jpg)*[Giant Poster in PDF (17MB)](https://media.ormos.uk/d6/7f/d67faae669bdbf0d4d3d28d3f8950d5412752d95c766bf1f1f24778f35025da1.pdf)*
 
 There we go. You can let go of your hat now.
-
-[](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4)

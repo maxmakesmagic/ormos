@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-17 09:22:49+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p6trbk6q
 sources:
 - document_id: 313b5pv2
   url: https://magic.wizards.com/en/articles/archive/arcana/ice-age-factoids-and-statistics-2004-08-04
@@ -50,20 +52,132 @@ sources:
   captured_at: '2022-01-17 09:22:49+00'
   capture_id: 170947
   wayback_url: https://web.archive.org/web/20220117092249id_/https://magic.wizards.com/en/articles/archive/arcana/ice-age-factoids-and-statistics-2004-08-04
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 313b5pv2
-  capture_id: 170947
-  url: https://magic.wizards.com/en/articles/archive/arcana/ice-age-factoids-and-statistics-2004-08-04
-  wayback_url: https://web.archive.org/web/20220117092249id_/https://magic.wizards.com/en/articles/archive/arcana/ice-age-factoids-and-statistics-2004-08-04
-  captured_at: '2022-01-17 09:22:49+00'
-  template: drupal
   sha256: af63cc9fea24824bd76223b103b3ff67998f2f91a5883736a0e8c9751e18442d
-render_recovery: []
+- document_id: p6trbk6q
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/620
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/620
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:03:38+00'
+  capture_id: 1898287
+  wayback_url: https://web.archive.org/web/20080503200338id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/620
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: p6trbk6q
+  capture_id: 1898287
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/620
+  wayback_url: https://web.archive.org/web/20080503200338id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/620
+  captured_at: '2008-05-03 20:03:38+00'
+  template: classic_asp
+  sha256: 183389ce7da884dc33381640c08685684e293c95f5b686de78344b7e200b7511
+render_recovery:
+- code: unsupported_link
+  element: a
+  target: javascript:autoCardWindow2('Abyssal_Specter','ia')
+  reason: The archived link runs JavaScript. The preview kept its text.
+  labels:
+  - Abyssal Specter
+  occurrences: 1
+- code: unsupported_link
+  element: a
+  target: javascript:autoCardWindow2('zuran_spellcaster','ia')
+  reason: The archived link runs JavaScript. The preview kept its text.
+  labels:
+  - Zuran Spellcaster
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Elkin_Bottle')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Polar_Kraken')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: unsupported_link
+  element: a
+  target: javascript:autoCardWindow2('Polar_kraken','ia')
+  reason: The archived link runs JavaScript. The preview kept its text.
+  labels:
+  - Polar Kraken
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Justice')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Justice
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Fiery_Justice')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Fiery Justice
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Winter[s_Chill')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Winter's Chill
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Glaciers')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Glaciers
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Blizzard')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Blizzard
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Skeleton_Ship')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Demonic_Consultation')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Demonic Consultation
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Necropotence')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Necropotence
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Amulet_of_Quoz')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Amulet of Quoz
+  occurrences: 1
 ---
 Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look at some of details of the *Ice Age* set from a numerical or factoid perspective.
 
-[![Ice Age](https://i.ormos.uk/cd/68/cd68b06e0a66ef7e111c6b5bb293dc13021af79f1b9eee344377d18e478a3646.jpg)](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expansion/iceage)
+[![Ice Age](https://i.ormos.uk/cd/68/cd68b06e0a66ef7e111c6b5bb293dc13021af79f1b9eee344377d18e478a3646.jpg "Ice Age")](https://web.archive.org/web/20080504005518/http://www.wizards.com/default.asp?x=magic/expansion/iceage)
 
 *   **Release date:** June, 1995.
 
@@ -71,13 +185,13 @@ Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look 
 
 *   **New mechanics:** Cumulative upkeep, cantrips, and snow-covered lands.
 
-*   **Alphabetical first and last cards:** [Abyssal Specter](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abyssal%2BSpecter); [zuran spellcaster](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=zuran%2Bspellcaster).
+*   **Alphabetical first and last cards:** [Abyssal Specter](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abyssal%2BSpecter); [Zuran Spellcaster](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=zuran%2Bspellcaster).
 
-![Elkin Bottle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elkin+Bottle)
+<figure class="card-frame"><a><img alt="Elkin Bottle" src="https://i.ormos.uk/96/02/9602826f05a180807c472459c677b5199d01f4c853b47a3141e62793c33e8883.jpg"></a></figure>
 
 *   **White mana symbol:** [Redesigned](/en/articles/arcana/2003/02-06-white-mana-symbol).
 
-*   **Plains art:** A [mural](/en/articles/arcana/2002/04-08-ice-age-plains-2).
+*   **Plains art:** A [mural](/en/articles/arcana/2002/04-08-ice-age-plains).
 
 *   **Number of cards involving single-surface topology:** [1](/en/articles/arcana/2002/03-29-single-surface-topology).
 
@@ -95,13 +209,13 @@ Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look 
 
 *   **Number of those artifact creatures that count as walls:** 3.
 
-![Polar Kraken](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polar+Kraken)
+<figure class="card-frame"><a><img alt="Polar Kraken" src="https://i.ormos.uk/01/d3/01d3a170f28296c45d5920d4872d0b6f3d26a94d079a8dfbc5c587b94224e15f.jpg"></a></figure>
 
 *   **Number of creatures that aren't artifacts:** 128.
 
-*   **Largest creature:** [Polar kraken](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polar%2Bkraken).
+*   **Largest creature:** [Polar Kraken](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polar%2Bkraken).
 
-*   **Card with the highest converted mana cost:** [Polar kraken](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polar%2Bkraken).
+*   **Card with the highest converted mana cost:** [Polar Kraken](https://web.archive.org/web/20040804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polar%2Bkraken).
 
 *   **Number of cards with "snow" in the name:** 11.
 
@@ -113,7 +227,7 @@ Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look 
 
 *   **Number of cards that mention cumulative upkeep:** 30.
 
-![Skeleton Ship](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skeleton+Ship)
+<figure class="card-frame"><a><img alt="Skeleton Ship" src="https://i.ormos.uk/75/30/75309ef2cc16b959e1bad4cf55bc555cbe9813841d054d64b2dce0b6e4573823.jpg"></a></figure>
 
 *   **Number of legends:** 4.
 

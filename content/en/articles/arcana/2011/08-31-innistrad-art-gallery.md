@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-16 06:46:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v3da33s1
 sources:
 - document_id: sgagphce
   url: http://magic.wizards.com/en/articles/archive/arcana/innistrad-art-gallery-2011-08-31
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-16 06:46:52+00'
   capture_id: 171035
   wayback_url: https://web.archive.org/web/20170816064652id_/http://magic.wizards.com/en/articles/archive/arcana/innistrad-art-gallery-2011-08-31
-source_selection: The catalog's primary source rendered.
+- document_id: v3da33s1
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/788
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/788
+  lang: en
+  template: aspx
+  captured_at: '2012-11-09 00:11:45+00'
+  capture_id: 374600
+  wayback_url: https://web.archive.org/web/20121109001145id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/788
+  sha256: 597c69462bf0ff342dd08577296de495a99419fbc6db94246a47c56d46658912
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: sgagphce
   capture_id: 171035

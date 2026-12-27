@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/more-alpha-playtest-cards-2008-06-09
     captured_at: '2021-10-25 19:29:32+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - p635kx7m
 sources:
 - document_id: 598qk2b3
   url: https://magic.wizards.com/en/articles/archive/more-alpha-playtest-cards-2008-06-09
@@ -42,7 +44,24 @@ sources:
   captured_at: '2021-10-25 19:29:32+00'
   capture_id: 947443
   wayback_url: https://web.archive.org/web/20211025192932id_/https://magic.wizards.com/en/articles/archive/more-alpha-playtest-cards-2008-06-09
-source_selection: The catalog's primary source rendered.
+- document_id: p635kx7m
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1607
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1607
+  lang: en
+  template: aspx
+  captured_at: '2010-11-28 01:12:58+00'
+  capture_id: 749218
+  wayback_url: https://web.archive.org/web/20101128011258id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1607
+  sha256: 4a10d81e82954f6b46539f8bb9aae9100e2e422596e99487a6ab55923bd87b22
+- document_id: p635kx7m
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1607,0
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1607
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-12 07:03:20+00'
+  capture_id: 1859715
+  wayback_url: https://web.archive.org/web/20080612070320id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1607,0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 598qk2b3
   capture_id: 947443
@@ -60,7 +79,7 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
-Some time ago (just over [five years ago](/en/articles/arcana/2003/05-22-alpha-playtest-cards-2), in fact!) we showed you a handful of Alpha playtest cards. We thought that was pretty cool. And the good news is that the planets have aligned and we've got more to show you.
+Some time ago (just over [five years ago](/en/articles/arcana/2003/05-22-alpha-playtest-cards), in fact!) we showed you a handful of Alpha playtest cards. We thought that was pretty cool. And the good news is that the planets have aligned and we've got more to show you.
 
 Can you guess which cards these Alpha playtest cards became? Click on each card to find out.
 

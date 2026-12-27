@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-16 19:12:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vg5g8pnf
 sources:
 - document_id: nw0chs6n
   url: https://magic.wizards.com/en/articles/archive/arcana/sketches-lovisa-coldeyes-2006-07-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-16 19:12:09+00'
   capture_id: 213201
   wayback_url: https://web.archive.org/web/20211016191209id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-lovisa-coldeyes-2006-07-06
-source_selection: The catalog's primary source rendered.
+- document_id: vg5g8pnf
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1114
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1114
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:26:45+00'
+  capture_id: 1849928
+  wayback_url: https://web.archive.org/web/20080503182645id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1114
+  sha256: 2c9b65a6ca28014b3663eec5f100f15ecb539462a7be97a4fcf7234ba77ad04f
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: nw0chs6n
   capture_id: 213201
@@ -111,6 +122,6 @@ The detail really jumps out in this final. Check out the intricate, slightly ani
 
 ### Finished Card
 
-Here's the card in its final state, as you can find in booster packs of *Coldsnap*. Get ready to beat down with berserkers (with a little help from Brian Snoddy) at the [prerelease](https://web.archive.org/web/20060706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases)!
+Here's the card in its final state, as you can find in booster packs of *Coldsnap*. Get ready to beat down with berserkers (with a little help from Brian Snoddy) at the [prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)!
 
 ![](https://i.ormos.uk/62/7f/627fea360c894fdacee1ab6ba290d384813b53875325c8b490b84193a5794e0b.jpg)

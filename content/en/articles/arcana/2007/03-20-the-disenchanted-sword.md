@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:39:39+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - z4v3g9rv
 sources:
 - document_id: s0hzv1vp
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1294
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:39:39+00'
   capture_id: 1852991
   wayback_url: https://web.archive.org/web/20080503183939id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1294
-source_selection: The catalog's primary source rendered.
+- document_id: z4v3g9rv
+  url: https://magic.wizards.com/en/articles/archive/disenchanted-sword-2007-03-20
+  page_key: magic.wizards.com/en/articles/archive/disenchanted-sword-2007-03-20
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 23:31:57+00'
+  capture_id: 301960
+  wayback_url: https://web.archive.org/web/20211128233157id_/https://magic.wizards.com/en/articles/archive/disenchanted-sword-2007-03-20
+  sha256: 970a12b07c507ef612d88eb2fbad2f5d3f2afdc4fd0c99b08408e00a20a77521
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: s0hzv1vp
   capture_id: 1852991
@@ -103,13 +114,13 @@ Two*Time Spiral* uncommons share a curious link, even deeper than their mechanic
 
   
 
-These two spells both blow up artifacts or enchantments—classic Disenchant/Naturalize effects with *Time Spiral* twists. But check out the cards' art—in each piece, the *same sword* is being destroyed. In Return to Dust it's crumbling into particles; in Krosan Grip it's seen with the "jump-cut" [split second visual cue](/en/articles/arcana/2006/10-09-split-second-visual-cue-2) between shiny and whole on the one side, and rotten by nature on the other.
+These two spells both blow up artifacts or enchantments—classic [Disenchant](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant)/[Naturalize](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) effects with *Time Spiral* twists. But check out the cards' art—in each piece, the *same sword* is being destroyed. In [Return to Dust](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) it's crumbling into particles; in [Krosan Grip](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) it's seen with the "jump-cut" [split second visual cue](/en/articles/arcana/2006/10-09-split-second-visual-cue) between shiny and whole on the one side, and rotten by nature on the other.
 
-But look closer. The swords were illustrated by different artists and vary on a couple of details, but obviously share the same design. Here we've rotated Wayne Reynolds's Return to Dust piece ninety degrees so you can focus on the similarities.
+But look closer. The swords were illustrated by different artists and vary on a couple of details, but obviously share the same design. Here we've rotated Wayne Reynolds's [Return to Dust](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) piece ninety degrees so you can focus on the similarities.
 
 ![](https://i.ormos.uk/bc/60/bc6001c1b60ed01908afe58a943c283b862ec6d07aaa915f91e8c9cf9d24c533.jpg)
 
   
-*Krosan Grip art by Zoltan Gabor & Boros Szikszai – Return to Dust art by Wayne Reynolds*
+*[Krosan Grip](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip) art by Zoltan Gabor & Boros Szikszai – [Return to Dust](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Return+to+Dust) art by Wayne Reynolds*
 
-What's the meaning of the same sword appearing on these two Disenchant effects? How can the same sword be destroyed multiple times? It's a mystery that may be solved sometime in the future.
+What's the meaning of the same sword appearing on these two [Disenchant](https://web.archive.org/web/20070320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) effects? How can the same sword be destroyed multiple times? It's a mystery that may be solved sometime in the future.

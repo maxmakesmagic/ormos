@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:42:33+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zrec2j07
 sources:
 - document_id: 951kkpnx
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/446
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:42:33+00'
   capture_id: 1885303
   wayback_url: https://web.archive.org/web/20080503194233id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/446
-source_selection: The catalog's primary source rendered.
+- document_id: zrec2j07
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-barbarian-outcast-2003-11-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-barbarian-outcast-2003-11-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 23:12:37+00'
+  capture_id: 212601
+  wayback_url: https://web.archive.org/web/20220701231237id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-barbarian-outcast-2003-11-06
+  sha256: 601e1793ac10b89de7ce500e84bb487d81412b0f3d2274f306913d8182cdf523
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 951kkpnx
   capture_id: 1885303
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we scan back to *Torment* to take a look at a little-used common, **Barbarian Outcast**, by Mark Tedin.
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we scan back to *Torment* to take a look at a little-used common, **[Barbarian Outcast](https://web.archive.org/web/20031106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast)**, by Mark Tedin.
 
 ### 1\. Art Description
 
@@ -91,7 +102,7 @@ The sketch captured the art team's vision quite well -- perhaps too well! They w
 
 ### 3\. Final Art
 
-Here's Barbarian Outcast's final art. You can see that the horns have been scaled back and the barbarian's face and nose shape have become more human. Tedin took the opportunity to tweak the figure's equipment: the axe is noticeably more fantastic-looking, and he's gained a matching right gauntlet (pity we can't see his double right hand as well anymore).
+Here's [Barbarian Outcast](https://web.archive.org/web/20031106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barbarian+Outcast)'s final art. You can see that the horns have been scaled back and the barbarian's face and nose shape have become more human. Tedin took the opportunity to tweak the figure's equipment: the axe is noticeably more fantastic-looking, and he's gained a matching right gauntlet (pity we can't see his double right hand as well anymore).
 
 ![Barbarian Outcast final art](https://i.ormos.uk/74/ca/74ca7d5479eb2f07490aea3c6709fc09ea4836897e43867b533a8c907a1a6334.jpg)
 

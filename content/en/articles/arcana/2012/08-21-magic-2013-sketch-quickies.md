@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-11 00:21:01+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 66vpz1mg
 sources:
 - document_id: 48ygrgkc
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-2013-sketch-quickies-2012-08-21
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-11 00:21:01+00'
   capture_id: 175030
   wayback_url: https://web.archive.org/web/20220811002101id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2013-sketch-quickies-2012-08-21
-source_selection: The catalog's primary source rendered.
+- document_id: 66vpz1mg
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1042
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1042
+  lang: en
+  template: aspx
+  captured_at: '2012-12-22 23:46:41+00'
+  capture_id: 333406
+  wayback_url: https://web.archive.org/web/20121222234641id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1042
+  sha256: c1cb104ad56c35e0457c4c1477ad511eab12c44e635c1edfeaac2b9876046667
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 48ygrgkc
   capture_id: 175030

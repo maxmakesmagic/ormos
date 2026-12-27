@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/legends-playtest-cards-2003-02-20
     captured_at: '2022-07-06 13:06:41+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - 4tc5c1mg
 sources:
 - document_id: 07vbbchh
   url: https://magic.wizards.com/en/articles/archive/legends-playtest-cards-2003-02-20
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-06 13:06:41+00'
   capture_id: 739748
   wayback_url: https://web.archive.org/web/20220706130641id_/https://magic.wizards.com/en/articles/archive/legends-playtest-cards-2003-02-20
-source_selection: The catalog's primary source rendered.
+- document_id: 4tc5c1mg
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/291
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/291
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:07:21+00'
+  capture_id: 1872639
+  wayback_url: https://web.archive.org/web/20080503190721id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/291
+  sha256: 4c6891f9546c3bd8c3cadb99aed005e2d6099ebdabf7ba8fd1badf36de7f23b6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 07vbbchh
   capture_id: 739748

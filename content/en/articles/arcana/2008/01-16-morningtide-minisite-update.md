@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:53:35+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - syq31eh3
 sources:
 - document_id: m2w6wjek
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1505
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:53:35+00'
   capture_id: 1857965
   wayback_url: https://web.archive.org/web/20080503185335id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1505
-source_selection: The catalog's primary source rendered.
+- document_id: syq31eh3
+  url: https://magic.wizards.com/en/articles/archive/morningtide-minisite-update-2008-01-16
+  page_key: magic.wizards.com/en/articles/archive/morningtide-minisite-update-2008-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 10:44:57+00'
+  capture_id: 947499
+  wayback_url: https://web.archive.org/web/20220706104457id_/https://magic.wizards.com/en/articles/archive/morningtide-minisite-update-2008-01-16
+  sha256: a5bde1680cd88574c4ff8003ab8e598b3dc8f3c5c860524c6fc2f457f3304891
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: m2w6wjek
   capture_id: 1857965

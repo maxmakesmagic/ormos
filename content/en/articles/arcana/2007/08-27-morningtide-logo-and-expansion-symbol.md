@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-07 02:50:16+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - gcq0f9r5
 sources:
 - document_id: g9ecmy73
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1406
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-15 15:08:53+00'
   capture_id: 1856045
   wayback_url: https://web.archive.org/web/20080615150853id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1406
-source_selection: The catalog's primary source rendered.
+- document_id: gcq0f9r5
+  url: https://magic.wizards.com/en/articles/archive/arcana/morningtide-logo-and-expansion-symbol-2007-08-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/morningtide-logo-and-expansion-symbol-2007-08-27
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 16:07:30+00'
+  capture_id: 185557
+  wayback_url: https://web.archive.org/web/20220707160730id_/https://magic.wizards.com/en/articles/archive/arcana/morningtide-logo-and-expansion-symbol-2007-08-27
+  sha256: 06b9357f3ee1d4cdda1ee74b88b4487aaa1cdc2f45adbf92e1e9888a4739e208
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g9ecmy73
   capture_id: 743352

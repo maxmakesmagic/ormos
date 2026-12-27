@@ -417,6 +417,6 @@ Poison, and its modern incarnation in infect, is a boatload of fun to run! I'm s
 
   
 
-So how do you feel about poison? Are you planning for or against piling on the bodies with infect? Will your decks remain pure or will the poison reach into your very heart? [Do you have an answer?](/en/articles/arcana/2010/10-27-pick-a-side-2)
+So how do you feel about poison? Are you planning for or against piling on the bodies with infect? Will your decks remain pure or will the poison reach into your very heart? [Do you have an answer?](/en/articles/arcana/2010/10-27-pick-a-side)
 
 The fate of Mirrodin lies with you.

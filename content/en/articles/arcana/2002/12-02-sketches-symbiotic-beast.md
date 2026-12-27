@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:02:53+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - fpkzarw1
 sources:
 - document_id: bz8vm4ek
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/239
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:02:53+00'
   capture_id: 1868092
   wayback_url: https://web.archive.org/web/20080503190253id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/239
-source_selection: The catalog's primary source rendered.
+- document_id: fpkzarw1
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-symbiotic-beast-2002-12-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-symbiotic-beast-2002-12-02
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 04:44:30+00'
+  capture_id: 213579
+  wayback_url: https://web.archive.org/web/20210927044430id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-symbiotic-beast-2002-12-02
+  sha256: 066843ca30696ef00a8935b8eb4a49d6de2b328c96a5304db5696e2a24a24a4d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: bz8vm4ek
   capture_id: 1868092
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" focuses on one of the new "Symbiotic" creatures from *Onslaught*, Symbiotic Beast by Franz Vohwinkel.
+This week's "Sketches" focuses on one of the new "Symbiotic" creatures from *Onslaught*, [Symbiotic Beast](https://web.archive.org/web/20021202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Symbiotic+Beast) by Franz Vohwinkel.
 
 ### 1\. Art Description
 

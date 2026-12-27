@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/judgment-playtest-cards-2002-06-04
     captured_at: '2022-06-25 08:02:38+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - ata2654c
 sources:
 - document_id: 6ed6mqy4
   url: https://magic.wizards.com/en/articles/archive/judgment-playtest-cards-2002-06-04
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-06-25 08:02:38+00'
   capture_id: 715118
   wayback_url: https://web.archive.org/web/20220625080238id_/https://magic.wizards.com/en/articles/archive/judgment-playtest-cards-2002-06-04
-source_selection: The catalog's primary source rendered.
+- document_id: ata2654c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/109
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/109
+  lang: en
+  template: aspx
+  captured_at: '2009-11-14 14:27:10+00'
+  capture_id: 730930
+  wayback_url: https://web.archive.org/web/20091114142710id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/109
+  sha256: ed8f9eaba5e41638f3ec9d441e433477bc522da0831d874a747ffdb3f306a61c
+- document_id: ata2654c
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/109
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/109
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:24:59+00'
+  capture_id: 1849326
+  wayback_url: https://web.archive.org/web/20080503182459id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/109
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6ed6mqy4
   capture_id: 715118

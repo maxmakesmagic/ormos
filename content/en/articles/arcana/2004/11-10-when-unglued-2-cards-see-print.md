@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:19:04+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r9zyza3s
 sources:
 - document_id: 22agxsa2
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/689
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:19:04+00'
   capture_id: 1902120
   wayback_url: https://web.archive.org/web/20080503201904id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/689
-source_selection: The catalog's primary source rendered.
+- document_id: r9zyza3s
+  url: https://magic.wizards.com/en/articles/archive/when-unglued-2-cards-see-print-2004-11-10
+  page_key: magic.wizards.com/en/articles/archive/when-unglued-2-cards-see-print-2004-11-10
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 06:11:38+00'
+  capture_id: 1242365
+  wayback_url: https://web.archive.org/web/20211127061138id_/https://magic.wizards.com/en/articles/archive/when-unglued-2-cards-see-print-2004-11-10
+  sha256: c426638c2c3a5531f6799dad175b537cd1a9d8d6e7db120713b4f0b9e14932b4
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 22agxsa2
   capture_id: 1902120
@@ -111,6 +122,6 @@ Some of **Magic**'s crazier cards in the last few years originated in the *Unglu
 
 Let's look at some examples of cards that were originally slated for *Unglued 2*, but eventually made it (in slightly modified form) into other sets:
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Sulam Djinn" src="https://i.ormos.uk/d6/24/d62426fe138856a68a841ec20097cc940ad682a1af6e9a33310e9aed0d0ecc82.jpg"></a></figure>&#10;</td>&#10;<td><i>Invasion</i>'s <a href="https://web.archive.org/web/20041110000000/http://gatherer.wizards.com/default.asp?term=djinn&amp;fields=%7Ctype&amp;format=InvasionBlock&amp;color=All&amp;output=summary&amp;sort=name&amp;first=1">color-sensitive djinns</a>,<br> and <a>Barrin's Unmaking</a></td>&#10;</tr>&#10;<tr><td><i>Invasion</i> block's <a href="https://web.archive.org/web/20041110000000/http://gatherer.wizards.com/default.asp?term=//&amp;fields=%7Cname&amp;format=InvasionBlock&amp;color=All&amp;output=summary&amp;sort=name&amp;first=1">split cards</a></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Fire/Ice" src="https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Atogatog" src="https://i.ormos.uk/d0/8a/d08aa17c94910044c849773f5ea61416b778adde9b9d99bde5a700ca1350a2f4.jpg"></a></figure>&#10;</td>&#10;<td><i>Odyssey</i>'s <a>Atogatog</a></td>&#10;</tr>&#10;<tr><td><i>Onslaught</i>'s <a>Artificial Evolution</a></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Mindslaver" src="https://i.ormos.uk/90/d1/90d1148877b6ec1ac407d8853d7c02bf60c9d7242871d442c1d99df810cfb663.jpg"></a></figure>&#10;</td>&#10;<td><i>Mirrodin</i>'s <a>Mindslaver</a></td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Sulam Djinn" src="https://i.ormos.uk/d6/24/d62426fe138856a68a841ec20097cc940ad682a1af6e9a33310e9aed0d0ecc82.jpg"></a></figure>&#10;</td>&#10;<td><i>Invasion</i>'s <a href="https://web.archive.org/web/20041110000000/http://gatherer.wizards.com/default.asp?term=djinn&amp;fields=%7Ctype&amp;format=InvasionBlock&amp;color=All&amp;output=summary&amp;sort=name&amp;first=1">color-sensitive djinns</a>,<br> and <a href="https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrin%27s+Unmaking">Barrin's Unmaking</a></td>&#10;</tr>&#10;<tr><td><i>Invasion</i> block's <a href="https://web.archive.org/web/20041110000000/http://gatherer.wizards.com/default.asp?term=//&amp;fields=%7Cname&amp;format=InvasionBlock&amp;color=All&amp;output=summary&amp;sort=name&amp;first=1">split cards</a></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Fire/Ice" src="https://i.ormos.uk/6f/66/6f6669b8c22e590527016a4f33cf1b129b979a8d234cbd0a074c29dc6577556e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Atogatog" src="https://i.ormos.uk/d0/8a/d08aa17c94910044c849773f5ea61416b778adde9b9d99bde5a700ca1350a2f4.jpg"></a></figure>&#10;</td>&#10;<td><i>Odyssey</i>'s <a href="https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Atogatog">Atogatog</a></td>&#10;</tr>&#10;<tr><td><i>Onslaught</i>'s <a href="https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution">Artificial Evolution</a></td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Artificial Evolution" src="https://i.ormos.uk/63/ed/63eda4eed737350967b4c9e008a5d08fe9b749f4ad6dee1d6ac1631e2973998d.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;<tr><td>&#10;<figure class="card-frame"><a><img alt="Mindslaver" src="https://i.ormos.uk/90/d1/90d1148877b6ec1ac407d8853d7c02bf60c9d7242871d442c1d99df810cfb663.jpg"></a></figure>&#10;</td>&#10;<td><i>Mirrodin</i>'s <a href="https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver">Mindslaver</a></td>&#10;</tr>&#10;</tbody></table>
 
 Of course, many *more* of the ideas from *Unglued 2* are now part of *Unhinged*. Don't believe us? See for yourself when you attend one of the [*Unhinged* release events](https://web.archive.org/web/20080416125625/http://www.wizards.com/default.asp?x=events/magic/prereleases) on November 20th!

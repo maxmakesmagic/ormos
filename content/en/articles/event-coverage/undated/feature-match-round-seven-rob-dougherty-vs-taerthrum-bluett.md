@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-01
     captured_at: '2022-05-20 20:15:11+00'
     rule: meta.og_title
+  duplicate_sources:
+  - z164rhmh
 sources:
 - document_id: 9m97tfcs
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-01
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-20 20:15:11+00'
   capture_id: 350013
   wayback_url: https://web.archive.org/web/20220520201511id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-01
-source_selection: The catalog's primary source rendered.
+- document_id: z164rhmh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-0-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-0-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 12:19:02+00'
+  capture_id: 350012
+  wayback_url: https://web.archive.org/web/20220520121902id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-seven-rob-dougherty-vs-taerthrum-bluett-2000-0-0
+  sha256: c3b589a62c570b4cdf4a7c42190dc5537497f1dc569a6cdfa8f113f6041b3d14
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9m97tfcs
   capture_id: 350013

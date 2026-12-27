@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 18:53:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hp8qgmw2
 sources:
 - document_id: gzdb12np
   url: https://magic.wizards.com/en/articles/archive/arcana/facebooks-helvault-2012-04-03
@@ -50,15 +52,24 @@ sources:
   captured_at: '2022-06-29 18:53:59+00'
   capture_id: 162986
   wayback_url: https://web.archive.org/web/20220629185359id_/https://magic.wizards.com/en/articles/archive/arcana/facebooks-helvault-2012-04-03
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: gzdb12np
-  capture_id: 162986
-  url: https://magic.wizards.com/en/articles/archive/arcana/facebooks-helvault-2012-04-03
-  wayback_url: https://web.archive.org/web/20220629185359id_/https://magic.wizards.com/en/articles/archive/arcana/facebooks-helvault-2012-04-03
-  captured_at: '2022-06-29 18:53:59+00'
-  template: drupal
   sha256: 3e055e7bedfca84f205507f0331ab2613eb18203b12172de9fdab36f9acc6003
+- document_id: hp8qgmw2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/942
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/942
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 11:35:51+00'
+  capture_id: 378061
+  wayback_url: https://web.archive.org/web/20130519113551id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/942
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: hp8qgmw2
+  capture_id: 378061
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/942
+  wayback_url: https://web.archive.org/web/20130519113551id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/942
+  captured_at: '2013-05-19 11:35:51+00'
+  template: aspx
+  sha256: 8243ed0a90834948f52022b3e0af7c8bb7fd18519ab53487483856c9d00b10be
 render_recovery:
 - code: unsupported_link
   element: a
@@ -66,11 +77,13 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 1
 ---
-We had a Facebook thing (on [our Facebook page](https://web.archive.org/web/20120403000000/https://magic.wizards.com/en/articles/archive/magicthegatheringcom-author-archive-magicthegatheringcom-staff-2003-02-06)) and people opened the Helvault very quickly. So let's see what your reward is for opening it so quickly!
+We had a Facebook thing (on [our Facebook page](http://www.facebook.com/magicthegathering)) and people opened the Helvault very quickly. So let's see what your reward is for opening it so quickly!
 
 Click on the Helvault to see a sneak preview from *Avacyn Restored*!
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/942_helvault_v86zw2ww30.jpg)  
+![](http://media.wizards.com/images/magic/daily/arcana/942_helvault_v86zw2ww30.jpg)
+
+
  
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/942_helvault_f58nlff4tb.jpg)
+![](http://media.wizards.com/images/magic/daily/arcana/942_helvault_f58nlff4tb.jpg)

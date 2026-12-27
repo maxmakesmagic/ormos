@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/morningtide-sketches-2008-01-28
     captured_at: '2022-06-25 22:45:10+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - wjq9c2hp
 sources:
 - document_id: k4jc64xy
   url: https://magic.wizards.com/en/articles/archive/morningtide-sketches-2008-01-28
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-06-25 22:45:10+00'
   capture_id: 947513
   wayback_url: https://web.archive.org/web/20220625224510id_/https://magic.wizards.com/en/articles/archive/morningtide-sketches-2008-01-28
-source_selection: The catalog's primary source rendered.
+- document_id: wjq9c2hp
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1513
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1513
+  lang: en
+  template: aspx
+  captured_at: '2012-01-10 06:20:50+00'
+  capture_id: 746712
+  wayback_url: https://web.archive.org/web/20120110062050id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1513
+  sha256: b7f286e6bddac1722d1aff4db7641b8249e60f8c4dc0b722a110ec949ccfdae3
+- document_id: wjq9c2hp
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1513
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1513
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:54:00+00'
+  capture_id: 1858143
+  wayback_url: https://web.archive.org/web/20080503185400id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1513
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: k4jc64xy
   capture_id: 947513

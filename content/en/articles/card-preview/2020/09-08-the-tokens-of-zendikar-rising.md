@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-zendikar-rising-2020-09-08
     captured_at: '2022-09-05 20:25:36+00'
     rule: url.article_section
+  duplicate_sources:
+  - tstz1wsj
 sources:
 - document_id: b3v5r061
   url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-zendikar-rising-2020-09-08
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-09-05 20:25:36+00'
   capture_id: 266409
   wayback_url: https://web.archive.org/web/20220905202536id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-zendikar-rising-2020-09-08
-source_selection: The catalog's primary source rendered.
+- document_id: tstz1wsj
+  url: https://magic.wizards.com/en/news/card-preview/tokens-zendikar-rising-2020-09-08
+  page_key: magic.wizards.com/en/news/card-preview/tokens-zendikar-rising-2020-09-08
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:17:30+00'
+  capture_id: 164081
+  wayback_url: https://web.archive.org/web/20240518021730id_/https://magic.wizards.com/en/news/card-preview/tokens-zendikar-rising-2020-09-08
+  sha256: 86524c60b52f2de02a933e6da5c9168b5b1349d9bb9b442455efd1d0b715bb46
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: b3v5r061
   capture_id: 266409

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mirage-black-text-quiz-2004-02-03
     captured_at: '2021-10-21 04:34:20+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - n228vprf
 sources:
 - document_id: 1xtx64pb
   url: https://magic.wizards.com/en/articles/archive/mirage-black-text-quiz-2004-02-03
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-21 04:34:20+00'
   capture_id: 941784
   wayback_url: https://web.archive.org/web/20211021043420id_/https://magic.wizards.com/en/articles/archive/mirage-black-text-quiz-2004-02-03
-source_selection: The catalog's primary source rendered.
+- document_id: n228vprf
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/495
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/495
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:48:11+00'
+  capture_id: 1889120
+  wayback_url: https://web.archive.org/web/20080503194811id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/495
+  sha256: ad1e632aeeb4e0ca8a8dbd60fbc6a64e07dc1e897a128b0881a934381008dae7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1xtx64pb
   capture_id: 941784

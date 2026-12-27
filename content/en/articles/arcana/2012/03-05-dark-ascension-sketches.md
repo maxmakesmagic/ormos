@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-01 16:17:03+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - h0yytkty
 sources:
 - document_id: 6mxaw8ma
   url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-sketches-2012-03-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-01 16:17:03+00'
   capture_id: 155539
   wayback_url: https://web.archive.org/web/20220701161703id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-sketches-2012-03-05
-source_selection: The catalog's primary source rendered.
+- document_id: h0yytkty
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/921
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/921
+  lang: en
+  template: aspx
+  captured_at: '2012-12-20 04:10:33+00'
+  capture_id: 377635
+  wayback_url: https://web.archive.org/web/20121220041033id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/921
+  sha256: 03732671e536c7daf279e015d12780a1103460360b2c47f40bfe858f826110a5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6mxaw8ma
   capture_id: 155539

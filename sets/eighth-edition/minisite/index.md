@@ -14,7 +14,7 @@ aliases:
 
 Rollout Expansion Pages:
 
-- *[Scourge](/en/articles/eighthedition/2003/06-09-eighth-edition-rollout-scourge-2)*
+- *[Scourge](/en/articles/eighthedition/2003/06-09-eighth-edition-rollout-scourge)*
 - *[Legions](/en/articles/eighthedition/2003/06-09-eighth-edition-rollout-legions)*
 - *[Onslaught](/en/articles/eighthedition/2003/06-10-eighth-edition-rollout-onslaught)*
 - *[Judgment](/en/articles/eighthedition/2003/06-10-eighth-edition-rollout-judgment-2)*
@@ -28,7 +28,7 @@ Rollout Expansion Pages:
 - *[Mercadian Masques](/en/articles/eighthedition/2003/06-14-eighth-edition-rollout-mercadian-masques)*
 - [*Starter 99* / Promotional](/en/articles/eighthedition/2003/06-16-eighth-edition-rollout-starter-promotional)
 - *[Urza's Destiny](/en/articles/eighthedition/2003/06-16-eighth-edition-rollout-urzas-destiny-2)*
-- [*Portal Three Kingdoms*](/en/articles/eighthedition/2003/06-17-eighth-edition-rollout-portal-three-kingdoms-2)
+- [*Portal Three Kingdoms*](/en/articles/eighthedition/2003/06-17-eighth-edition-rollout-portal-three-kingdoms)
 - *[Urza's Legacy](/en/articles/eighthedition/2003/06-17-eighth-edition-rollout-urzas-legacy)*
 - [*Urza's Saga*](/en/articles/eighthedition/2003/06-18-eighth-edition-rollout-urzas-saga-3)
 - *[Portal Second Age](/en/articles/eighthedition/2003/06-18-eighth-edition-rollout-portal-second-age-2)*
@@ -40,9 +40,9 @@ Rollout Expansion Pages:
 - *[Visions](/en/articles/eighthedition/2003/06-21-eighth-edition-rollout-visions)*
 - [*Mirage*](/en/articles/eighthedition/2003/06-23-eighth-edition-rollout-mirage)
 - *[Alliances](/en/articles/eighthedition/2003/06-23-eighth-edition-rollout-alliances-2)*
-- [*Homelands*](/en/articles/eighthedition/2003/06-24-eighth-edition-rollout-homelands-2)
+- [*Homelands*](/en/articles/eighthedition/2003/06-24-eighth-edition-rollout-homelands)
 - *[Ice Age](/en/articles/eighthedition/2003/06-24-eighth-edition-rollout-ice-age-2)*
-- [*Fallen Empires*](/en/articles/eighthedition/2003/06-25-eighth-edition-rollout-fallen-empires-2)
+- [*Fallen Empires*](/en/articles/eighthedition/2003/06-25-eighth-edition-rollout-fallen-empires)
 - *[The Dark](/en/articles/eighthedition/2003/06-25-eighth-edition-rollout-the-dark)*
 - [*Legends*](/en/articles/eighthedition/2003/06-26-eighth-edition-rollout-legends)
 - *[Antiquities](/en/articles/eighthedition/2003/06-26-eighth-edition-rollout-antiquities)*

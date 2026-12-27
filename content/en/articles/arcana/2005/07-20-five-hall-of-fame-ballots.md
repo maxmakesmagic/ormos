@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-22 13:41:22+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - x4a56am0
 sources:
 - document_id: cff4wh9n
   url: https://magic.wizards.com/en/articles/archive/arcana/five-hall-fame-ballots-2005-07-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-22 13:41:22+00'
   capture_id: 166916
   wayback_url: https://web.archive.org/web/20211022134122id_/https://magic.wizards.com/en/articles/archive/arcana/five-hall-fame-ballots-2005-07-20
-source_selection: The catalog's primary source rendered.
+- document_id: x4a56am0
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/866
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/866
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:31:55+00'
+  capture_id: 1906636
+  wayback_url: https://web.archive.org/web/20080503203155id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/866
+  sha256: 8bbfb43729ad2a4e30205889a8b645d1b74f4c22359335d684bb13e97e275d65
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cff4wh9n
   capture_id: 166916

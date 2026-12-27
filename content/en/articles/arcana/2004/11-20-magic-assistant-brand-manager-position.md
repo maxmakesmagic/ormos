@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:19:40+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - bm5g932c
 sources:
 - document_id: a66p49gb
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/697
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:19:40+00'
   capture_id: 1902431
   wayback_url: https://web.archive.org/web/20080503201940id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/697
-source_selection: The catalog's primary source rendered.
+- document_id: bm5g932c
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-assistant-brand-manager-position-2004-11-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-assistant-brand-manager-position-2004-11-20
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 21:11:14+00'
+  capture_id: 175419
+  wayback_url: https://web.archive.org/web/20220120211114id_/https://magic.wizards.com/en/articles/archive/arcana/magic-assistant-brand-manager-position-2004-11-20
+  sha256: a30856d13c27ce23d1b5ff717acfb2e421f3a67f77c7003ca7a94429d33cf373
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a66p49gb
   capture_id: 1902431
@@ -79,7 +90,7 @@ My name is Kyle Murray, and I am the Brand Director for **Magic: The Gathering**
 
 If you're ready to get out of the peanut gallery, and get into the game, then here's your chance. I'm looking for an Assistant Brand Manager for **Magic: The Gathering**. Now, we've posted this job on Monster, but I have a feeling that the person we're looking for will be found here, on **magicthegathering.com**. You'll find the offical job description and application [here](https://web.archive.org/web/20041120000000/http://www.wizards.com/jobs/welcome.htm), but basically what we are looking for is someone that is smart (pretty easy to find among **Magic** players), has a good education, understands the fundamentals of marketing, and most importantly, loves the game.
 
-If you think you fit the bill, and are ready to be thrown to the Tundra Wolves, then apply now, because this special offer won't last long...
+If you think you fit the bill, and are ready to be thrown to the [Tundra Wolves](https://web.archive.org/web/20041120000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tundra+Wolves), then apply now, because this special offer won't last long...
 
 Kyle Murray  
  Brand Director  

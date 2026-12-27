@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mirko-vosk-mind-drinker-2013-05-15
     captured_at: '2022-01-20 09:29:07+00'
     rule: url.article_section
+  duplicate_sources:
+  - qs0hvvh3
 sources:
 - document_id: kvqnh06f
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mirko-vosk-mind-drinker-2013-05-15
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-20 09:29:07+00'
   capture_id: 1230914
   wayback_url: https://web.archive.org/web/20220120092907id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mirko-vosk-mind-drinker-2013-05-15
-source_selection: The catalog's primary source rendered.
+- document_id: qs0hvvh3
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1233
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1233
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:38:50+00'
+  capture_id: 321132
+  wayback_url: https://web.archive.org/web/20130905203850id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1233
+  sha256: 52e41cdb2788b428414ab68bf8083083e610491af6f80072b77db1ab44cb15ad
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kvqnh06f
   capture_id: 1230914

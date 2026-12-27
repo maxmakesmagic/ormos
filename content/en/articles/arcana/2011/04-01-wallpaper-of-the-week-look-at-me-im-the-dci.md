@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:35:09+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - h9fksr3a
 sources:
 - document_id: 37yw6zk2
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/680
@@ -50,33 +52,31 @@ sources:
   captured_at: '2013-09-05 22:35:09+00'
   capture_id: 372231
   wayback_url: https://web.archive.org/web/20130905223509id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/680
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 37yw6zk2
-  capture_id: 372231
-  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/680
-  wayback_url: https://web.archive.org/web/20130905223509id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/680
-  captured_at: '2013-09-05 22:35:09+00'
-  template: aspx
   sha256: 13678d3e865b4d4b05782886e752bf0c1000a5a766a3ff5c8ea64745579807e0
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Look at Me, I'm the DCI
-  occurrences: 2
+- document_id: h9fksr3a
+  url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-look-me-im-dci-2011-04-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-look-me-im-dci-2011-04-01
+  lang: en
+  template: drupal
+  captured_at: '2017-08-29 03:05:35+00'
+  capture_id: 219626
+  wayback_url: https://web.archive.org/web/20170829030535id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-look-me-im-dci-2011-04-01
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: h9fksr3a
+  capture_id: 219626
+  url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-look-me-im-dci-2011-04-01
+  wayback_url: https://web.archive.org/web/20170829030535id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-look-me-im-dci-2011-04-01
+  captured_at: '2017-08-29 03:05:35+00'
+  template: drupal
+  sha256: 121acbd175705f6f49850207984e8812bc9179968d195ff370ed1c7ee5dbec40
+render_recovery: []
 ---
-This week's wallpaper features a card from an artist who's only illustrated one **Magic** card: Mark Rosewater's Look at Me, I'm the DCI artwork from *Unglued*. It's like having Mark Rosewater himself drawing on your monitor with crayons! Enjoy. If you can.
+This week's wallpaper features a card from an artist who's only illustrated one **Magic** card: Mark Rosewater's [Look at Me, I'm the DCI](https://web.archive.org/web/20110401000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Look+at+Me%2C+I%27m+the+DCI) artwork from *Unglued*. It's like having Mark Rosewater himself drawing on your monitor with crayons! Enjoy. If you can.
+
+<table><tbody><tr><td>&#10;						<a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x960.jpg">&#10;							<img alt="Look at Me, I'm the DCI" src="http://magic.wizards.com/sites/mtg/files/image_legacy_migration/images/magic/daily/arcana/680_thumb.jpg"></a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1024x768.jpg">1024x768 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x960.jpg">1280x960 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x1024.jpg">1280x1024 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_2560x1600.jpg">2560x1600 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_640x960.jpg">640x960 pixels (iPhone)</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Look at Me, I'm the DCI" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Look+at+Me%2C+I%27m+the+DCI"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
   
-
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x960.jpg">&#10;        <img alt="Look at Me, I'm the DCI" src="http://media.wizards.com/images/magic/daily/arcana/680_thumb.jpg" title="Look at Me, I'm the DCI">&#10;      </a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1024x768.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x960.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_1280x1024.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_2560x1600.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_lookatmeimthedci_640x960.jpg">640x960 pixels (iPhone)</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Look at Me, I'm the DCI" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Look%20at%20Me,%20I%27m%20the%20DCI&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
-
-  
   
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers) 
-
-* * *
+[See past Wallpapers of the Week](https://web.archive.org/web/20170818202603/http://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

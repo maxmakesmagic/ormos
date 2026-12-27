@@ -175,7 +175,7 @@ So two for three. Good but not great. Let's take a look at next year's goals:
 
 **Magic** has done top-down-designed blocks twice before: *Champions of Kamigawa* and *Innistrad*. One was a great success and the other was, well, *Champions of Kamigawa*. This goal basically asks, "Have we figured out how to do this or was *Innistrad* just lightning in a bottle?"
 
-Note that succeeding in this goal is not just merely making a popular block but doing one the audience feels captures the inspiration of the source material. As I have and will continue saying, remember that top-down design means we make a **Magic** world inspired by some real-world source. We are not trying to recreate it but rather use it as a means to make something of our very own shaped by that source. For example, we're not doing the Greek Gods (Zeus, Poseidon, Hades, and such) but rather [our versions of gods](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) influenced by the color wheel.
+Note that succeeding in this goal is not just merely making a popular block but doing one the audience feels captures the inspiration of the source material. As I have and will continue saying, remember that top-down design means we make a **Magic** world inspired by some real-world source. We are not trying to recreate it but rather use it as a means to make something of our very own shaped by that source. For example, we're not doing the Greek Gods (Zeus, Poseidon, Hades, and such) but rather [our versions of gods](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) influenced by the color wheel.
 
 **2014 Goal #2: Show That We Can Execute an Enchantment Block** 
 

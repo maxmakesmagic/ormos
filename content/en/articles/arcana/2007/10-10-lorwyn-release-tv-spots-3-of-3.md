@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:48:18+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - e12de23d
 sources:
 - document_id: 4675k8d4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1437
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:48:18+00'
   capture_id: 1856597
   wayback_url: https://web.archive.org/web/20080503184818id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1437
-source_selection: The catalog's primary source rendered.
+- document_id: e12de23d
+  url: https://magic.wizards.com/en/articles/archive/lorwyn-release-tv-spots-3-3-2007-10-10
+  page_key: magic.wizards.com/en/articles/archive/lorwyn-release-tv-spots-3-3-2007-10-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 10:29:27+00'
+  capture_id: 758515
+  wayback_url: https://web.archive.org/web/20220117102927id_/https://magic.wizards.com/en/articles/archive/lorwyn-release-tv-spots-3-3-2007-10-10
+  sha256: bdfba59116223ba81bd01fb8b9de97d196c093a9e803939af7a1fad849521048
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4675k8d4
   capture_id: 1856597
@@ -133,16 +144,16 @@ render_recovery:
 Here's the final batch of quick TV spots leading up to the [*Lorwyn* release events](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4) this weekend. Watching them is not your final assignment—your final assignment is, of course, to have fun cracking packs and building decks at your favorite local store. The buzz is clear: the fun level of *Lorwyn* is surprisingly high, and the atmosphere will be casual. Planeswalkers, clash, champion, changelings, and an all-new take on tribal synergies. What could be better?
 
   
-*Deathrender*
+*[Deathrender](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrender)*
 
   
-*Facevaulter*
+*[Facevaulter](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Facevaulter)*
 
   
-*Kinsbaile Balloonist*
+*[Kinsbaile Balloonist](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kinsbaile+Balloonist)*
 
   
-*Merrow Commerce*
+*[Merrow Commerce](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Commerce)*
 
   
-*Springjack Knight*
+*[Springjack Knight](https://web.archive.org/web/20071010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Knight)*

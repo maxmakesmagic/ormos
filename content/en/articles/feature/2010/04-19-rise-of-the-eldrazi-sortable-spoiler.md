@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-17 00:59:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - md37qm4c
 sources:
 - document_id: 4n1w81ae
   url: https://magic.wizards.com/en/articles/archive/feature/rise-eldrazi-sortable-spoiler-2010-04-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-17 00:59:44+00'
   capture_id: 664115
   wayback_url: https://web.archive.org/web/20220517005944id_/https://magic.wizards.com/en/articles/archive/feature/rise-eldrazi-sortable-spoiler-2010-04-19
-source_selection: The catalog's primary source rendered.
+- document_id: md37qm4c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/87
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/87
+  lang: en
+  template: aspx
+  captured_at: '2012-04-19 12:19:40+00'
+  capture_id: 605462
+  wayback_url: https://web.archive.org/web/20120419121940id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/87
+  sha256: fa672255cd3cc0ae398af6a8e02bc4a95f47f215d48d932279d165ccc2661a21
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4n1w81ae
   capture_id: 664115

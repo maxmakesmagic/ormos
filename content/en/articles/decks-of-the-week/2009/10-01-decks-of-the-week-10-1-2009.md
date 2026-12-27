@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-1012009-2009-10-01
     captured_at: '2022-01-21 05:06:02+00'
     rule: url.article_section
+  duplicate_sources:
+  - t44v5ysz
 sources:
 - document_id: 19a704c2
   url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-1012009-2009-10-01
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-21 05:06:02+00'
   capture_id: 298599
   wayback_url: https://web.archive.org/web/20220121050602id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-1012009-2009-10-01
-source_selection: The catalog's primary source rendered.
+- document_id: t44v5ysz
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/289
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/289
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 17:47:05+00'
+  capture_id: 325907
+  wayback_url: https://web.archive.org/web/20130411174705id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/289
+  sha256: 65f38c715a43d138f4a3c260cbc923636c3f4d26895b6af24f3aea4b94f36868
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 19a704c2
   capture_id: 298599

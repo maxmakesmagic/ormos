@@ -492,7 +492,7 @@ render_recovery: []
 
 [Venice](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice) (March 21-23, 2003) - Onslaught Block Constructed
 
-[Chicago](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2) (January 17-19, 2003) - Rochester
+[Chicago](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago) (January 17-19, 2003) - Rochester
 
 [Houston](/en/articles/event-coverage/2002/11-08-live-coverage-of-2002-pro-tour-houston) (November 8-10, 2002) - Extended
 

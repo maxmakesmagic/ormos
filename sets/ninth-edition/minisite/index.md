@@ -80,6 +80,6 @@ Ready to be a part of the **Magic** creation process?
 
 ### Week 1
 
-**[Emperor Crocodile vs. Jade Leech](/en/articles/selecting9e/2004/06-14-selecting-ninth-edition-week-1-2)** - Emperor Crocodile WINS!
+**[Emperor Crocodile vs. Jade Leech](/en/articles/selecting9e/2004/06-14-selecting-ninth-edition-week-1)** - Emperor Crocodile WINS!
 
 To vote and make submissions, you'll need to [register](https://web.archive.org/web/20050312041239/https://www.wizards.com/default.asp?x=company/person/register) first. (This keeps the results fair and secure.)

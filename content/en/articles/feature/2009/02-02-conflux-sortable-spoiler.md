@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-25 04:29:29+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xrqtks0r
 sources:
 - document_id: jsq7gtg0
   url: https://magic.wizards.com/en/articles/archive/feature/conflux-sortable-spoiler-2009-02-02
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-25 04:29:29+00'
   capture_id: 616105
   wayback_url: https://web.archive.org/web/20220925042929id_/https://magic.wizards.com/en/articles/archive/feature/conflux-sortable-spoiler-2009-02-02
-source_selection: The catalog's primary source rendered.
+- document_id: xrqtks0r
+  url: http://wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/24
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/24
+  lang: en
+  template: aspx
+  captured_at: '2010-01-17 16:15:56+00'
+  capture_id: 594880
+  wayback_url: https://web.archive.org/web/20100117161556id_/http://wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/24
+  sha256: 685e946fa5c9e865f8697bc4fbfc018dd480424ce85d12c08fd899cd2a11f42a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jsq7gtg0
   capture_id: 616105

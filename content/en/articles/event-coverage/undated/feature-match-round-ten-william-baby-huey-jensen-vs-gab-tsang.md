@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000-0
     captured_at: '2022-05-22 01:24:58+00'
     rule: meta.og_title
+  duplicate_sources:
+  - t9e0dmt5
 sources:
 - document_id: qgrbjb9m
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-22 01:24:58+00'
   capture_id: 350059
   wayback_url: https://web.archive.org/web/20220522012458id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000-0
-source_selection: The catalog's primary source rendered.
+- document_id: t9e0dmt5
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 18:51:54+00'
+  capture_id: 350058
+  wayback_url: https://web.archive.org/web/20220521185154id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-ten-william-baby-huey-jensen-vs-gab-tsang-2000
+  sha256: 672d3bbd4be10f79c88ba9bd3f2f983520036e6882d40ef3bfa22f9ff69fd83f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qgrbjb9m
   capture_id: 350059

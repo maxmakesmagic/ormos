@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-09 15:07:07+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8xp6vfzx
 sources:
 - document_id: 7h17pdwf
   url: https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-promotion-info-2011-06-06
@@ -58,7 +60,16 @@ sources:
   captured_at: '2013-07-06 03:11:58+00'
   capture_id: 233189
   wayback_url: https://web.archive.org/web/20130706031158id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06062011&print=true
-source_selection: The catalog's primary source rendered.
+- document_id: 8xp6vfzx
+  url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-promotion-info-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-planeswalkers-promotion-info-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 12:58:57+00'
+  capture_id: 304862
+  wayback_url: https://web.archive.org/web/20211024125857id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-promotion-info-2014-02-13
+  sha256: 25a5baee77e5cdc6e9c7994c1e468b79a1e3d7a674547b01a892d86d6a5f8439
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7h17pdwf
   capture_id: 621977

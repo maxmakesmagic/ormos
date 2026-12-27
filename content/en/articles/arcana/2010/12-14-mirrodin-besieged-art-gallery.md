@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-27 09:04:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zcf00b7n
 sources:
 - document_id: befbptf2
   url: https://magic.wizards.com/en/articles/archive/arcana/mirrodin-besieged-art-gallery-2010-12-14
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-27 09:04:52+00'
   capture_id: 182305
   wayback_url: https://web.archive.org/web/20220627090452id_/https://magic.wizards.com/en/articles/archive/arcana/mirrodin-besieged-art-gallery-2010-12-14
-source_selection: The catalog's primary source rendered.
+- document_id: zcf00b7n
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/602
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/602
+  lang: en
+  template: aspx
+  captured_at: '2013-04-08 09:15:45+00'
+  capture_id: 368652
+  wayback_url: https://web.archive.org/web/20130408091545id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/602
+  sha256: 78a73b9dc96bad2b676cdaea40bdc3d4f0fa337b6103cb1f1dd63608c92d9977
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: befbptf2
   capture_id: 182305

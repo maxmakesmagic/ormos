@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:10:27+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - n4twqfht
 sources:
 - document_id: 0n36c7m6
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/323
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:10:27+00'
   capture_id: 1875279
   wayback_url: https://web.archive.org/web/20080503191027id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/323
-source_selection: The catalog's primary source rendered.
+- document_id: n4twqfht
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-rotlung-reanimator-2003-04-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-rotlung-reanimator-2003-04-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 06:07:57+00'
+  capture_id: 213447
+  wayback_url: https://web.archive.org/web/20211021060757id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-rotlung-reanimator-2003-04-08
+  sha256: 3dfbc12fdfc9e0640fccd6fccc8f3036d757cd990805968a02c27d68fe5d437c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0n36c7m6
   capture_id: 1875279
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" subject is Rotlung Reanimator, a powerhouse from *Onslaught*. The art is a little difficult to make out on the card, so we'll look at it in more detail here.
+This week's "Sketches" subject is [Rotlung Reanimator](https://web.archive.org/web/20030408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), a powerhouse from *Onslaught*. The art is a little difficult to make out on the card, so we'll look at it in more detail here.
 
 ### 1\. Art Description
 

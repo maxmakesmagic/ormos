@@ -102,7 +102,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to the second week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition). We have quite a showdown lined up for you for this week's vote, but first things first -- the results from [last week](/en/articles/selecting9e/2004/06-14-selecting-ninth-edition-week-1-2).
+Welcome to the second week of [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition). We have quite a showdown lined up for you for this week's vote, but first things first -- the results from [last week](/en/articles/selecting9e/2004/06-14-selecting-ninth-edition-week-1).
 
 ![Emperor Crocodile beats Jade Leech](https://i.ormos.uk/2e/d3/2ed31e14e2e7537e4f74c8d81d562464a0bd5cf83e7c9e0b6aa3e3d224ad2332.jpg)  
 **Emperor Crocodile wins!**  

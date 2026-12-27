@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 20:25:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yw2xpw7n
 sources:
 - document_id: 6hm4tb4b
   url: https://magic.wizards.com/en/articles/archive/arcana/sweepstakes-2011-07-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 20:25:30+00'
   capture_id: 215616
   wayback_url: https://web.archive.org/web/20220705202530id_/https://magic.wizards.com/en/articles/archive/arcana/sweepstakes-2011-07-13
-source_selection: The catalog's primary source rendered.
+- document_id: yw2xpw7n
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/753&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/753
+  lang: en
+  template: aspx
+  captured_at: '2011-09-14 07:30:37+00'
+  capture_id: 199118
+  wayback_url: https://web.archive.org/web/20110914073037id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/753&print=true
+  sha256: 237aeb0fc20f962a733cddff8145b6e68dbbbdbb864581e9bd9203b3b90dfaeb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6hm4tb4b
   capture_id: 215616

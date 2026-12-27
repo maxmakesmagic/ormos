@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-06-04 01:29:12+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9jmcp42j
 sources:
 - document_id: 3tyzf0qn
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c
@@ -50,7 +52,16 @@ sources:
   captured_at: '2014-06-04 01:29:12+00'
   capture_id: 601648
   wayback_url: https://web.archive.org/web/20140604012912id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c
-source_selection: The catalog's primary source rendered.
+- document_id: 9jmcp42j
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-08 08:35:08+00'
+  capture_id: 627745
+  wayback_url: https://web.archive.org/web/20220808083508id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%94-mastery-2014-05-21
+  sha256: 3e6865de7210952b9f877ed795d9e2b32abe82dfb59bee81a91c88e16c502e82
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3tyzf0qn
   capture_id: 601648

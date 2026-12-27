@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:43:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - pwg14h0c
 sources:
 - document_id: 966wxbpc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1358
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:43:51+00'
   capture_id: 1854856
   wayback_url: https://web.archive.org/web/20080503184351id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1358
-source_selection: The catalog's primary source rendered.
+- document_id: pwg14h0c
+  url: https://magic.wizards.com/en/articles/archive/arcana/soldevi-reversal-2007-06-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/soldevi-reversal-2007-06-19
+  lang: en
+  template: drupal
+  captured_at: '2021-04-29 23:54:04+00'
+  capture_id: 213871
+  wayback_url: https://web.archive.org/web/20210429235404id_/https://magic.wizards.com/en/articles/archive/arcana/soldevi-reversal-2007-06-19
+  sha256: 8d632278a70db5d54507281edcec0bfbfbee39d6904cbe42114df881d3c9a52c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 966wxbpc
   capture_id: 1854856
@@ -86,7 +97,7 @@ render_recovery:
 ---
 * * *
 
-When Soldevi Sage from *Alliances* was reprinted in *Sixth Edition*, one of the two alternate pieces of *Alliances* art had to be chosen for the reprint. The seated woman was chosen for the *Sixth Edition* printing.
+When [Soldevi Sage](https://web.archive.org/web/20070619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Sage) from *Alliances* was reprinted in *Sixth Edition*, one of the two alternate pieces of *Alliances* art had to be chosen for the reprint. The seated woman was chosen for the *Sixth Edition* printing.
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/c8/e3/c8e3ad3d454c1ec7049b31e8bc7395521e761a83772f02b64701d9e131654c0b.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/5b/56/5b5645aaafdacad362ee30978edc7b219f5fdd07c2bf356b3ab470729616db61.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
@@ -97,4 +108,4 @@ However, the art was actually printed reversed left-to-right. In the *Sixth Edit
 How can you tell that the art was backwards? As you can see in the high-resolution art, the artist, Carol Heyer, inscribed her last name on the binder of the book that the Sage is reading. In the Alliances version, her name was backwards!
 
 ![](https://i.ormos.uk/50/cc/50ccedde381640582ca3e18677cefaab5b2b84259af743d32aa23329ddab02a0.jpg)  
-*Soldevi Sage art by Carol Heyer*
+*[Soldevi Sage](https://web.archive.org/web/20070619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Sage) art by Carol Heyer*

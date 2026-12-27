@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000-0
     captured_at: '2022-05-18 23:06:33+00'
     rule: meta.og_title
+  duplicate_sources:
+  - fz0g3c09
 sources:
 - document_id: ev7jx1je
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-18 23:06:33+00'
   capture_id: 350114
   wayback_url: https://web.archive.org/web/20220518230633id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000-0
-source_selection: The catalog's primary source rendered.
+- document_id: fz0g3c09
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 03:24:23+00'
+  capture_id: 350113
+  wayback_url: https://web.archive.org/web/20220517032423id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-mike-turian-vs-walter-goochie-egli-2000
+  sha256: 56ef1e935f8c53ae07610f54d30b48322dd28f1a8dae9b892e9837c374ca1c58
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ev7jx1je
   capture_id: 350114

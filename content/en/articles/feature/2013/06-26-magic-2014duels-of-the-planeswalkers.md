@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-07 12:49:28+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - btp935e4
 sources:
 - document_id: 047ghrbv
   url: https://magic.wizards.com/en/articles/archive/feature/magic-2014%E2%80%94duels-planeswalkers-2013-06-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-07 12:49:28+00'
   capture_id: 641425
   wayback_url: https://web.archive.org/web/20221007124928id_/https://magic.wizards.com/en/articles/archive/feature/magic-2014%E2%80%94duels-planeswalkers-2013-06-26
-source_selection: The catalog's primary source rendered.
+- document_id: btp935e4
+  url: https://magic.wizards.com/en/articles/archive/magic-2014-duels-planeswalkers-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/magic-2014-duels-planeswalkers-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 04:13:10+00'
+  capture_id: 758855
+  wayback_url: https://web.archive.org/web/20211024041310id_/https://magic.wizards.com/en/articles/archive/magic-2014-duels-planeswalkers-2014-02-13
+  sha256: 6f71d754424a6201c8657c9ed238875198b40e6f8688bf093f102f369af833db
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 047ghrbv
   capture_id: 641425
@@ -67,7 +78,7 @@ Today is the day! Today our latest installment in our hit video game franchise, 
 
 Whether you're playing on your PC via Steam, or PlayStation 3, Xbox 360, iPad, or Android Tablet device, today is your day to celebrate and go purchase your copy!
 
-Once you've purchased your copy, depending on what platform you purchase the game on, you'll be able to redeem your code on our website and then head into your local store to receive your ***Magic** 2014—Duels of the Planeswalkers* Promotional Booster Pack featuring an [alternate-art premium promo card](https://web.archive.org/web/20130626000000/https://magic.wizards.com/en/node/649246).
+Once you've purchased your copy, depending on what platform you purchase the game on, you'll be able to redeem your code on our website and then head into your local store to receive your ***Magic** 2014—Duels of the Planeswalkers* Promotional Booster Pack featuring an [alternate-art premium promo card](/en/articles/arcana/2013/06-05-magic-2014-intro-packs-d14-boosters).
 
 *   Steam, iPad, and Android Tablet - [Scavenging Ooze](https://i.ormos.uk/d0/70/d070ed32195098209f4ec755a0c812043cb245a7885ad09a8f883488e9ae07fd.jpg)
 *   Xbox 360 - [Bonescythe Sliver](https://i.ormos.uk/9f/14/9f1479b64b520b77e5af31033eb03575106bc1f5ff3e22cf62e20d4f689fac78.jpg)

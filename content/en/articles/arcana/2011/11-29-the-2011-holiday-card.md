@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-18 05:06:42+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - khqa9v05
 sources:
 - document_id: jcdn8qkp
   url: https://magic.wizards.com/en/articles/archive/arcana/2011-holiday-card-2011-11-29-0
@@ -50,20 +52,31 @@ sources:
   captured_at: '2022-08-18 05:06:42+00'
   capture_id: 146470
   wayback_url: https://web.archive.org/web/20220818050642id_/https://magic.wizards.com/en/articles/archive/arcana/2011-holiday-card-2011-11-29-0
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: jcdn8qkp
-  capture_id: 146470
-  url: https://magic.wizards.com/en/articles/archive/arcana/2011-holiday-card-2011-11-29-0
-  wayback_url: https://web.archive.org/web/20220818050642id_/https://magic.wizards.com/en/articles/archive/arcana/2011-holiday-card-2011-11-29-0
-  captured_at: '2022-08-18 05:06:42+00'
-  template: drupal
   sha256: f362fa90d23b00618cdf79449722d7e3d8f1cc25dfa32d20f05992a196fc9df5
+- document_id: khqa9v05
+  url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852
+  lang: en
+  template: aspx
+  captured_at: '2013-07-01 05:58:41+00'
+  capture_id: 376032
+  wayback_url: https://web.archive.org/web/20130701055841id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: khqa9v05
+  capture_id: 376032
+  url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852
+  wayback_url: https://web.archive.org/web/20130701055841id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852
+  captured_at: '2013-07-01 05:58:41+00'
+  template: aspx
+  sha256: e36baf7796678f6036ba0a643c2067e9f663727850c42a92993ee684d4222408
 render_recovery: []
 ---
-Since 2006, Wizards of the Coast has made special holiday-themed cards. The first four (Fruitcake Elemental, Gifts Given, Evil Presents, and Season's Beatings) are [here](https://web.archive.org/web/20111129000000/https://magic.wizards.com/en/articles/archive/wallpapers-week-holiday-cards-2009-12-11), and last year's card (Snow Mercy) is [here](/en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy-2). And this year's is, well, *here*.
+Since 2006, Wizards of the Coast has made special holiday-themed cards. The first four (Fruitcake Elemental, Gifts Given, Evil Presents, and Season's Beatings) are [here](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards), and last year's card (Snow Mercy) is [here](/en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy). And this year's is, well, *here*.
 
-![](https://i.ormos.uk/19/f0/19f0202307d8d2c2e444fd4a3bbc5e21a2751fca007168c0560664b7fdc5dacc.jpg)  
+![](https://i.ormos.uk/19/f0/19f0202307d8d2c2e444fd4a3bbc5e21a2751fca007168c0560664b7fdc5dacc.jpg)
+
+
 
 Shiny! But not all that readable. Let's try that again. Say hello to the 2011 **Magic: The Gathering** holiday card: Yule Ooze!
 

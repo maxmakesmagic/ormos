@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-04 00:18:36+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hj906yn8
 sources:
 - document_id: 9at37anh
   url: https://magic.wizards.com/en/articles/archive/feature/innistrad-product-section-2011-08-31
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-04 00:18:36+00'
   capture_id: 635984
   wayback_url: https://web.archive.org/web/20221004001836id_/https://magic.wizards.com/en/articles/archive/feature/innistrad-product-section-2011-08-31
-source_selection: The catalog's primary source rendered.
+- document_id: hj906yn8
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/158a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/158a
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 08:35:52+00'
+  capture_id: 580749
+  wayback_url: https://web.archive.org/web/20130702083552id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/158a
+  sha256: bdeb6159ffffb0194cb3c0071cabb41eb09b5da1fd8c329258b9309c1f35b4d3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9at37anh
   capture_id: 635984

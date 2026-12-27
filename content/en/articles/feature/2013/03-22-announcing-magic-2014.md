@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-07 13:25:22+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - pherdk1m
 sources:
 - document_id: 04y255s1
   url: https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2014-2013-03-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-07 13:25:22+00'
   capture_id: 604666
   wayback_url: https://web.archive.org/web/20221007132522id_/https://magic.wizards.com/en/articles/archive/feature/announcing-magic-2014-2013-03-22
-source_selection: The catalog's primary source rendered.
+- document_id: pherdk1m
+  url: https://magic.wizards.com/en/articles/archive/announcing-magic-2014-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/announcing-magic-2014-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 13:51:48+00'
+  capture_id: 142285
+  wayback_url: https://web.archive.org/web/20211024135148id_/https://magic.wizards.com/en/articles/archive/announcing-magic-2014-2014-02-13
+  sha256: c97eec2e16529209427236608778a912004ce576e3fd5e4ee73d85a1f496ce0a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 04y255s1
   capture_id: 604666

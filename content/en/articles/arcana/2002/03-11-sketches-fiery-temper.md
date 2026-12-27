@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:44:59+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - v75y5epw
 sources:
 - document_id: c8k3mym9
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/48
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:44:59+00'
   capture_id: 1887998
   wayback_url: https://web.archive.org/web/20080503194459id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/48
-source_selection: The catalog's primary source rendered.
+- document_id: v75y5epw
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-fiery-temper-2002-03-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-fiery-temper-2002-03-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 06:48:55+00'
+  capture_id: 212995
+  wayback_url: https://web.archive.org/web/20220703064855id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-fiery-temper-2002-03-11
+  sha256: 647fbb081d90c03c143a788daa0c4c01853b459b43fffb0d8d8acb3c62ad570d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: c8k3mym9
   capture_id: 1887998
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Today's card is *Torment*'s Fiery Temper, by the Brothers Hildebrandt. Greg and Tim are forty-year veterans of fantasy art.
+Today's card is *Torment*'s [Fiery Temper](https://web.archive.org/web/20020311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper), by the Brothers Hildebrandt. Greg and Tim are forty-year veterans of fantasy art.
 
 ### 1\. Art Description
 

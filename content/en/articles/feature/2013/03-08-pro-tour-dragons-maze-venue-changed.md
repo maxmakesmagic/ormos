@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-04 13:34:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - atzppbrj
 sources:
 - document_id: 2tmh36rw
   url: https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-venue-changed-2013-03-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-04 13:34:59+00'
   capture_id: 657836
   wayback_url: https://web.archive.org/web/20221004133459id_/https://magic.wizards.com/en/articles/archive/feature/pro-tour-dragons-maze-venue-changed-2013-03-08
-source_selection: The catalog's primary source rendered.
+- document_id: atzppbrj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/237d
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/237d
+  lang: en
+  template: aspx
+  captured_at: '2014-05-04 13:32:02+00'
+  capture_id: 594653
+  wayback_url: https://web.archive.org/web/20140504133202id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/237d
+  sha256: a7ff450762c1cae18248106dc9df7e070b78da112ca27a718cd1d58bdec2e16b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2tmh36rw
   capture_id: 657836

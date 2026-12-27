@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-06-19 16:29:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - q8xb3h03
 sources:
 - document_id: d0rn08pd
   url: https://magic.wizards.com/en/articles/archive/arcana/ravnica-theme-deck-3-2005-09-15
@@ -50,7 +52,24 @@ sources:
   captured_at: '2021-06-19 16:29:17+00'
   capture_id: 190599
   wayback_url: https://web.archive.org/web/20210619162917id_/https://magic.wizards.com/en/articles/archive/arcana/ravnica-theme-deck-3-2005-09-15
-source_selection: The catalog's primary source rendered.
+- document_id: q8xb3h03
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/906
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/906
+  lang: en
+  template: aspx
+  captured_at: '2012-11-11 22:20:47+00'
+  capture_id: 767202
+  wayback_url: https://web.archive.org/web/20121111222047id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/906
+  sha256: c472cb65cc6c1a59accc6d643467db55717aee4b2ab579fdb5c2e1b43f863be8
+- document_id: q8xb3h03
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/906
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/906
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:34:40+00'
+  capture_id: 1907393
+  wayback_url: https://web.archive.org/web/20080503203440id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/906
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d0rn08pd
   capture_id: 190599

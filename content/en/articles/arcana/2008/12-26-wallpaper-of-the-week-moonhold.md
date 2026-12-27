@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-15 15:37:42+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - vnc16mj4
 sources:
 - document_id: c3r1hbcn
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/90
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-15 15:37:42+00'
   capture_id: 377230
   wayback_url: https://web.archive.org/web/20100115153742id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/90
-source_selection: The catalog's primary source rendered.
+- document_id: vnc16mj4
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-moonhold-2008-12-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-moonhold-2008-12-26
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 03:48:14+00'
+  capture_id: 219644
+  wayback_url: https://web.archive.org/web/20220707034814id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-moonhold-2008-12-26
+  sha256: bd5d20f89ec67aeb818ca784d544c2973f79c4c97d633e2fbe3b577bb375a10e
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: c3r1hbcn
   capture_id: 377230
@@ -69,7 +80,7 @@ render_recovery:
   - Moonhold
   occurrences: 2
 ---
-This week's desktop wallpaper is Mike Dringenberg's **Moonhold** from the *Eventide* set. Enjoy.
+This week's desktop wallpaper is Mike Dringenberg's **[Moonhold](https://web.archive.org/web/20081226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonhold)** from the *Eventide* set. Enjoy.
 
   
 

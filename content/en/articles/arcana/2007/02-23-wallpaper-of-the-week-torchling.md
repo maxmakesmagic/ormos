@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 21:12:15+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - fh13kjwg
 sources:
 - document_id: 51v3j4gs
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1277
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-06 16:10:10+00'
   capture_id: 1852673
   wayback_url: https://web.archive.org/web/20080506161010id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1277
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: fh13kjwg
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-torchling-2007-02-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-torchling-2007-02-23
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 04:56:24+00'
+  capture_id: 219774
+  wayback_url: https://web.archive.org/web/20211209045624id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-torchling-2007-02-23
+  sha256: 066071c8ff9ace9d433a8b12be640786fdb59913fb9849aa5613df83513ef218
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 51v3j4gs
   capture_id: 1852673
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is rk post's **Torchling** from the *Planar Chaos* set. Enjoy.
+This week's desktop wallpaper is rk post's **[Torchling](https://web.archive.org/web/20070223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torchling)** from the *Planar Chaos* set. Enjoy.
 
   
 

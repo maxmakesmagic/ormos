@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:32:34+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wcbdhnzn
 sources:
 - document_id: sn3zyrgk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/119
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:32:34+00'
   capture_id: 1851197
   wayback_url: https://web.archive.org/web/20080503183234id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/119
-source_selection: The catalog's primary source rendered.
+- document_id: wcbdhnzn
+  url: https://magic.wizards.com/en/articles/archive/arcana/middle-mana-2002-06-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/middle-mana-2002-06-18
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 17:31:52+00'
+  capture_id: 182198
+  wayback_url: https://web.archive.org/web/20220702173152id_/https://magic.wizards.com/en/articles/archive/arcana/middle-mana-2002-06-18
+  sha256: ae792d9984c82a61215d3d34e725366ccdefe927048410c779e77aeab82432f9
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: sn3zyrgk
   capture_id: 1851197
@@ -107,6 +118,6 @@ render_recovery:
 
 The five *Invasion* Dragon Legends might all be three-colored gold cards, but their abilities are all tied closely to specific colors.
 
-Each dragon is made of three colors of mana that are next to each other on the color wheel. Rith, the Awakener, for example, costs ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif). The Dragon's activated abilities are all linked to the middle color in the cost. Rith is essentially the "green dragon," as his ability to put Saprolings into play is green.
+Each dragon is made of three colors of mana that are next to each other on the color wheel. [Rith, the Awakener](https://web.archive.org/web/20020618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rith%2C+the+Awakener), for example, costs ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif). The Dragon's activated abilities are all linked to the middle color in the cost. Rith is essentially the "green dragon," as his ability to put Saprolings into play is green.
 
-Crosis, the Purger is the black dragon, and forces discard. Treva, the Renewer is the white dragon that gains you life. Dromar, the Banisher is the blue bouncy dragon. And Darigaaz, the Igniter is red, and burns people up.
+[Crosis, the Purger](https://web.archive.org/web/20020618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crosis%2C+the+Purger) is the black dragon, and forces discard. [Treva, the Renewer](https://web.archive.org/web/20020618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treva%2C+the+Renewer) is the white dragon that gains you life. [Dromar, the Banisher](https://web.archive.org/web/20020618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dromar%2C+the+Banisher) is the blue bouncy dragon. And [Darigaaz, the Igniter](https://web.archive.org/web/20020618000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darigaaz%2C+the+Igniter) is red, and burns people up.

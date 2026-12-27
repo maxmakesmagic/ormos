@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-09 01:10:13+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - r13zhxp9
 sources:
 - document_id: kc19smrb
   url: https://magic.wizards.com/en/articles/archive/arcana/duelist-life-counters-2009-07-30
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-09 01:10:13+00'
   capture_id: 159652
   wayback_url: https://web.archive.org/web/20211209011013id_/https://magic.wizards.com/en/articles/archive/arcana/duelist-life-counters-2009-07-30
-source_selection: The catalog's primary source rendered.
+- document_id: r13zhxp9
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/244
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/244
+  lang: en
+  template: aspx
+  captured_at: '2010-01-18 06:27:06+00'
+  capture_id: 353157
+  wayback_url: https://web.archive.org/web/20100118062706id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/244
+  sha256: b4b8b9d6b2cd9fee07010e9bbdfe068006ad6d62c47fb2bbf01727c857022a51
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kc19smrb
   capture_id: 159652

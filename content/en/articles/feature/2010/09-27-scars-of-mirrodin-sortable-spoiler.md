@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-16 23:22:29+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wpjs6mz7
 sources:
 - document_id: jb8yb9cp
   url: https://magic.wizards.com/en/articles/archive/feature/scars-mirrodin-sortable-spoiler-2010-09-27
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-16 23:22:29+00'
   capture_id: 666302
   wayback_url: https://web.archive.org/web/20211016232229id_/https://magic.wizards.com/en/articles/archive/feature/scars-mirrodin-sortable-spoiler-2010-09-27
-source_selection: The catalog's primary source rendered.
+- document_id: wpjs6mz7
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/110
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/110
+  lang: en
+  template: aspx
+  captured_at: '2011-02-11 06:56:24+00'
+  capture_id: 576259
+  wayback_url: https://web.archive.org/web/20110211065624id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/110
+  sha256: b6b291a92332388968e0143436156ddd746e09c023166125539279ee00aadd8a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jb8yb9cp
   capture_id: 666302

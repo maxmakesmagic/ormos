@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 16:05:35+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - d0c9t6an
 sources:
 - document_id: 0rmddz4y
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-mishras-workshop-2012-12-21
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 16:05:35+00'
   capture_id: 219367
   wayback_url: https://web.archive.org/web/20220705160535id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-day-mishras-workshop-2012-12-21
-source_selection: The catalog's primary source rendered.
+- document_id: d0c9t6an
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1130
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1130
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:04:20+00'
+  capture_id: 334845
+  wayback_url: https://web.archive.org/web/20130905210420id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1130
+  sha256: 1b86c42484fc8a3f527659fccbbd2738a359c222bfa274e27300cc5e9412bc9a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0rmddz4y
   capture_id: 219367

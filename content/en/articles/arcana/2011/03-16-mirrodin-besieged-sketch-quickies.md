@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mirrodin-besieged-sketch-quickies-2011-03-16
     captured_at: '2022-07-04 12:40:41+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - qcqxxk89
 sources:
 - document_id: 81pqm6d9
   url: https://magic.wizards.com/en/articles/archive/mirrodin-besieged-sketch-quickies-2011-03-16
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-04 12:40:41+00'
   capture_id: 941808
   wayback_url: https://web.archive.org/web/20220704124041id_/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-sketch-quickies-2011-03-16
-source_selection: The catalog's primary source rendered.
+- document_id: qcqxxk89
+  url: http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/668
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/668
+  lang: en
+  template: aspx
+  captured_at: '2014-01-11 01:54:05+00'
+  capture_id: 370897
+  wayback_url: https://web.archive.org/web/20140111015405id_/http://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/668
+  sha256: 5a4844b8e778af220a3e47d56252ff9948fef570e2b0c408d64bb94df055b7be
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 81pqm6d9
   capture_id: 941808

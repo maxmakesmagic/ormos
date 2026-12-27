@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-05-19 02:37:10+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - z9kvyxcj
 sources:
 - document_id: d89xznzk
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1050
@@ -50,7 +52,16 @@ sources:
   captured_at: '2013-05-19 02:37:10+00'
   capture_id: 333592
   wayback_url: https://web.archive.org/web/20130519023710id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1050
-source_selection: The catalog's primary source rendered.
+- document_id: z9kvyxcj
+  url: http://magic.wizards.com/en/articles/archive/arcana/memorials-sword-2012-08-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/memorials-sword-2012-08-31
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 21:29:27+00'
+  capture_id: 180455
+  wayback_url: https://web.archive.org/web/20170816212927id_/http://magic.wizards.com/en/articles/archive/arcana/memorials-sword-2012-08-31
+  sha256: 8d5213196561b29fee0bc8ccab0484c994c4e221615e18f8cb30b42d6675568b
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: d89xznzk
   capture_id: 333592
@@ -69,16 +80,16 @@ render_recovery:
   - Sword of Vengeance
   occurrences: 5
 ---
-Hello! We're kind of busy around here, what with all the [Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) and [guild-choosing in Planeswalker Points](/en/articles/feature/2012/08-31-choose-your-guild). And *Return to Ravnica* previews are going to start this weekend at PAX Prime! So today's Arcana is going to be pretty quick. Check out Akroma's Memorial from ***Magic** 2013* and *Future Sight*.
+Hello! We're kind of busy around here, what with all the [Players Championship](/en/events/2012/tpc12/watanabe-wins-magic-players-championship) and [guild-choosing in Planeswalker Points](/en/articles/feature/2012/08-31-choose-your-guild). And *Return to Ravnica* previews are going to start this weekend at PAX Prime! So today's Arcana is going to be pretty quick. Check out [Akroma's Memorial](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial) from ***Magic** 2013* and *Future Sight*.
 
 ![](https://i.ormos.uk/e1/2d/e12d4d4b30f7e07df3d7f54529bbb05a61237717acaa19f5db4aae1553eb9c2b.jpg) 
 
-Akroma's Memorial | Art by [Dan Scott](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan%20scott%22])
+[Akroma's Memorial](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial) | Art by [Dan Scott](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan%20scott%22])
 
 Isn't it neat how the sword stands out from the rest of the statue? It looks like it's an actual sword. And in fact, it's this one:
 
 ![](https://i.ormos.uk/16/67/166707cedb2e5e74c32a329918a8d99d95af9781778e4e2d564a5775240be6f4.jpg) 
 
-Sword of Vengeance | Art by [Dan Scott](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan%20scott%22])
+[Sword of Vengeance](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Vengeance) | Art by [Dan Scott](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22dan%20scott%22])
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Akroma's Memorial" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Akroma%27s%20Memorial&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Sword of Vengeance" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Sword%20of%20Vengeance&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>

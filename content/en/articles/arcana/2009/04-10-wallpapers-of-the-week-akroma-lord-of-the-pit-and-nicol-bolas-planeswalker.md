@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-08 23:45:55+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - y01k0a27
 sources:
 - document_id: 7ms3tqge
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-akromalord-pit-and-nicol-bolas-planeswalker-2009-04-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-08 23:45:55+00'
   capture_id: 219799
   wayback_url: https://web.archive.org/web/20211208234555id_/https://magic.wizards.com/en/articles/archive/arcana/wallpapers-week-akromalord-pit-and-nicol-bolas-planeswalker-2009-04-10
-source_selection: The catalog's primary source rendered.
+- document_id: y01k0a27
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/165
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/165
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:35:28+00'
+  capture_id: 347692
+  wayback_url: https://web.archive.org/web/20130905223528id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/165
+  sha256: 81904b393345815e3e6e44769321afcc608d4787baf0885ac6e534d4b4d4814e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7ms3tqge
   capture_id: 219799

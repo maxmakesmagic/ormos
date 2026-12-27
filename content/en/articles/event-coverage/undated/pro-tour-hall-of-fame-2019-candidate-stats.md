@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
     captured_at: '2021-05-14 10:04:22+00'
     rule: meta.og_title
+  duplicate_sources:
+  - e9g60asm
 sources:
 - document_id: 6pnq2vk6
   url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
@@ -26,7 +28,16 @@ sources:
   captured_at: '2021-05-14 10:04:22+00'
   capture_id: 1507551
   wayback_url: https://web.archive.org/web/20210514100422id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats?&partner=CardsRealm&medium=cardsrealm&utm_source=CardsRealm&utm_medium=affiliate&utm_campaign=CardsRealm
-source_selection: The catalog's primary source rendered.
+- document_id: e9g60asm
+  url: https://magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats
+  page_key: magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 17:35:49+00'
+  capture_id: 1507550
+  wayback_url: https://web.archive.org/web/20220128173549id_/https://magic.wizards.com/en/events/coverage/top-players/pthof/2019/candidate-stats
+  sha256: 96b4b0327a97bf76732442429157a19ccaec4f1743862812750b6880be6b6246
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6pnq2vk6
   capture_id: 1507551

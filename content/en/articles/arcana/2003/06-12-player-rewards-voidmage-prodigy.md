@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-04-01 14:08:31+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - ykbq293b
 sources:
 - document_id: ps9dmdhw
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/367
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:14:24+00'
   capture_id: 1878855
   wayback_url: https://web.archive.org/web/20080503191424id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/367
-source_selection: The catalog's primary source rendered.
+- document_id: ykbq293b
+  url: https://magic.wizards.com/en/articles/archive/arcana/player-rewards-voidmage-prodigy-2003-06-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/player-rewards-voidmage-prodigy-2003-06-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 10:35:35+00'
+  capture_id: 188389
+  wayback_url: https://web.archive.org/web/20211023103535id_/https://magic.wizards.com/en/articles/archive/arcana/player-rewards-voidmage-prodigy-2003-06-12
+  sha256: 0d02493e7823da4d091d86de25e29e70649faa32b523572c868b6972182562a7
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ps9dmdhw
   capture_id: 752054

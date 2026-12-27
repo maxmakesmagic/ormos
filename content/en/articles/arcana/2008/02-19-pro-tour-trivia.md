@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-19 12:19:23+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kn1a6zt7
 sources:
 - document_id: 1m03mj7q
   url: https://magic.wizards.com/en/articles/archive/arcana/pro-tour-trivia-2008-02-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-19 12:19:23+00'
   capture_id: 188746
   wayback_url: https://web.archive.org/web/20220119121923id_/https://magic.wizards.com/en/articles/archive/arcana/pro-tour-trivia-2008-02-19
-source_selection: The catalog's primary source rendered.
+- document_id: kn1a6zt7
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1529
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1529
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-21 08:28:48+00'
+  capture_id: 1858392
+  wayback_url: https://web.archive.org/web/20080621082848id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1529
+  sha256: 314578e4cb2b14ad4c1a61dbf9352de6ac916aa83bad2ee0a16d004c882a4e87
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1m03mj7q
   capture_id: 188746

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-07 17:50:22+00'
     rule: url.article_section
     registry_match: registry.separator_and_case
+  duplicate_sources:
+  - ta1paw1d
 sources:
 - document_id: nqvddcp8
   url: https://magic.wizards.com/en/articles/archive/serious-fun/flight-undying-bombs-2006-06-27
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-07-07 17:50:22+00'
   capture_id: 1174609
   wayback_url: https://web.archive.org/web/20220707175022id_/https://magic.wizards.com/en/articles/archive/serious-fun/flight-undying-bombs-2006-06-27
-source_selection: The catalog's primary source rendered.
+- document_id: ta1paw1d
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa234
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/aa234
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 17:23:33+00'
+  capture_id: 776835
+  wayback_url: https://web.archive.org/web/20130707172333id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa234
+  sha256: 12b2ff1606f9bade687c48b166963363c80bed318c5238b0d5a00d954c7d26be
+- document_id: ta1paw1d
+  url: http://www.wizards.com/default.asp?x=mtgcom/daily/aa234
+  page_key: wizards.com/default.asp?x=mtgcom/daily/aa234
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 02:08:03+00'
+  capture_id: 1920795
+  wayback_url: https://web.archive.org/web/20080622020803id_/http://www.wizards.com/default.asp?x=mtgcom/daily/aa234
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nqvddcp8
   capture_id: 1174609

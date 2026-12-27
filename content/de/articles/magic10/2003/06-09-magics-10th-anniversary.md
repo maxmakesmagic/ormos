@@ -77,6 +77,6 @@ render_recovery: []
 
 Zeitgleich zum 10 jährigen Jubiläum von *Magic: The Gathering Sammelkartenspiel* veröffentlicht Wizards of the Coast ein neues *Magic: The Gathering* Haupt-Set indem einige der besten *Magic* Karten aller Zeiten enthalten sind. [Mehr ... (in englisch)](/en/articles/arcana/2003/02-17-10th-anniversary-press-release)
 
-[**Ankündigung zu den weltweiten Feierlichkeiten**](/en/articles/arcana/2003/04-09-global-celebration-announcement-2) - 9. April 2003
+[**Ankündigung zu den weltweiten Feierlichkeiten**](/en/articles/arcana/2003/04-09-global-celebration-announcement) - 9. April 2003
 
-Die weltweite Veranstaltung die für den Zeitraum vom 26. – 27. Juli 2003 geplant ist, findet zeitgleich mit der Veröffentlichung des neuen **Magic: The Gathering Haupt-Set™** statt. [Mehr… (in englisch)](/en/articles/arcana/2003/04-09-global-celebration-announcement-2)
+Die weltweite Veranstaltung die für den Zeitraum vom 26. – 27. Juli 2003 geplant ist, findet zeitgleich mit der Veröffentlichung des neuen **Magic: The Gathering Haupt-Set™** statt. [Mehr… (in englisch)](/en/articles/arcana/2003/04-09-global-celebration-announcement)

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30
     captured_at: '2022-10-02 12:09:46+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - ehabznw8
 sources:
 - document_id: 1s1ndrkv
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-10-02 12:09:46+00'
   capture_id: 451404
   wayback_url: https://web.archive.org/web/20221002120946id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30
-source_selection: The catalog's primary source rendered.
+- document_id: ehabznw8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 18:11:20+00'
+  capture_id: 451405
+  wayback_url: https://web.archive.org/web/20220516181120id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-pairings-2012-08-30-0
+  sha256: a82faa9b9932ed645f5cc33186a5c31cc333b49366f663b5b905ffb4452d4e76
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1s1ndrkv
   capture_id: 451404

@@ -33,6 +33,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17-0
     captured_at: '2016-09-26 01:28:23+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z0gfcgd3
 sources:
 - document_id: rhmpdhpy
   url: http://magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2016-09-26 01:28:23+00'
   capture_id: 298283
   wayback_url: https://web.archive.org/web/20160926012823id_/http://magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: z0gfcgd3
+  url: https://magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17
+  page_key: magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 09:14:44+00'
+  capture_id: 298278
+  wayback_url: https://web.archive.org/web/20220819091444id_/https://magic.wizards.com/en/articles/archive/deck-builders-toolkit-2010-05-17
+  sha256: c7ec63a3bfed019d046f7b7e70d00ad68e6715cb90afdb0818e937fa440c5dc8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: rhmpdhpy
   capture_id: 298283

@@ -77,6 +77,6 @@ Oracle
 - Richard Garfield, the creator of **Magic**, recounts the making of *Arabian Nights* in [this article](/en/articles/feature/2002/08-05-the-making-of-arabian-nights).
 - Mike Ryan explains all the card names in *Arabian Nights* in [this article](/en/articles/feature/2002/08-09-magic-the-naming-arabian-nights).
 - Skaff Elias discusses the bare-bones development of *Arabian Nights* in [this article](/en/articles/latestdevelopments/2002/08-09-better-late-than-never).
-- See the proposed card back that was almost used for *Arabian Nights* [here](/en/articles/arcana/2002/08-05-the-almost-different-back-2).
+- See the proposed card back that was almost used for *Arabian Nights* [here](/en/articles/arcana/2002/08-05-the-almost-different-back).
 
 ![](https://i.ormos.uk/63/cd/63cdb55c70bdb847c4dd5aba1dda56f4de87098cb8d0d2158a4ac60c45cdbfc6.jpg)

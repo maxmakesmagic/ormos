@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-04-15 20:06:38+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - dqn9cr7d
 sources:
 - document_id: amrk3mn1
   url: http://magic.wizards.com/en/articles/archive/feature/december-19-2008-dci-banned-and-restricted-list-announcement-2008-12-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-04-15 20:06:38+00'
   capture_id: 617291
   wayback_url: https://web.archive.org/web/20170415200638id_/http://magic.wizards.com/en/articles/archive/feature/december-19-2008-dci-banned-and-restricted-list-announcement-2008-12-19
-source_selection: The catalog's primary source rendered.
+- document_id: dqn9cr7d
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/17c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/17c
+  lang: en
+  template: aspx
+  captured_at: '2013-12-09 13:41:17+00'
+  capture_id: 589721
+  wayback_url: https://web.archive.org/web/20131209134117id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/17c
+  sha256: d2a2d977c08fd32a2ee9cbdf25c7c68b921fdff50f1d317947d9845cb62b1238
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: amrk3mn1
   capture_id: 617291

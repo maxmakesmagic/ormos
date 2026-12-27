@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022?_ga=2.115340867.555098209.1682980773-791797580.1676452140&_gl=1%2Axndjom%2A_ga%2ANzkxNzk3NTgwLjE2NzY0NTIxNDA.%2A_ga_50K5HJXM4Q%2AMTY4Mjk4MDc3My4xNjguMS4xNjgyOTgxMDgxLjAuMC4w
     captured_at: '2023-05-01 22:45:32+00'
     rule: url.article_section
+  duplicate_sources:
+  - qmq766d8
 sources:
 - document_id: nnj86w07
   url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022?_ga=2.115340867.555098209.1682980773-791797580.1676452140&_gl=1%2Axndjom%2A_ga%2ANzkxNzk3NTgwLjE2NzY0NTIxNDA.%2A_ga_50K5HJXM4Q%2AMTY4Mjk4MDc3My4xNjguMS4xNjgyOTgxMDgxLjAuMC4w
@@ -42,7 +44,16 @@ sources:
   captured_at: '2023-05-01 22:45:32+00'
   capture_id: 239161
   wayback_url: https://web.archive.org/web/20230501224532id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022?_ga=2.115340867.555098209.1682980773-791797580.1676452140&_gl=1%2Axndjom%2A_ga%2ANzkxNzk3NTgwLjE2NzY0NTIxNDA.%2A_ga_50K5HJXM4Q%2AMTY4Mjk4MDc3My4xNjguMS4xNjgyOTgxMDgxLjAuMC4w
-source_selection: The catalog's primary source rendered.
+- document_id: qmq766d8
+  url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022
+  page_key: magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022
+  lang: en
+  template: contentful
+  captured_at: '2024-03-16 07:47:10+00'
+  capture_id: 239145
+  wayback_url: https://web.archive.org/web/20240316074710id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-premier-play-in-2022
+  sha256: 2fd45d2c1ebbb4fbf7a98b4760d1b59e888121f6422adcbb12d5995381c1c569
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nnj86w07
   capture_id: 239161

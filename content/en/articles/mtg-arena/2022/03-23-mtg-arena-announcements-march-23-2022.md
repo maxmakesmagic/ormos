@@ -102,7 +102,7 @@ render_recovery: []
 ---
 # State of the Game—*Alchemy: Kamigawa*
 
-Last week, Jay Parker and Megan O'Malley gave us a look at the new 30-card set, improvements coming to *MTG Arena*, and lots more. In case you missed it, check out the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa-2).
+Last week, Jay Parker and Megan O'Malley gave us a look at the new 30-card set, improvements coming to *MTG Arena*, and lots more. In case you missed it, check out the [*Alchemy: Kamigawa* State of the Game article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa).
 
 # *Alchemy: Kamigawa* Packs and Bundles Available Now
 

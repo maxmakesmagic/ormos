@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/events/ptams04
     captured_at: '2021-02-11 22:22:52+00'
     rule: html.title
+  duplicate_sources:
+  - xqy2ncn6
 sources:
 - document_id: 2xk905xd
   url: http://www.wizards.com/default.asp?x=sideboard/events/ptams04
@@ -34,7 +36,16 @@ sources:
   captured_at: '2013-07-02 18:30:33+00'
   capture_id: 262969
   wayback_url: https://web.archive.org/web/20130702183033id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04&print=true
-source_selection: The catalog's primary source rendered.
+- document_id: xqy2ncn6
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard_events_ptams04
+  page_key: wizards.com/magic/magazine/article.aspx?x=sideboard_events_ptams04
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 18:05:32+00'
+  capture_id: 892832
+  wayback_url: https://web.archive.org/web/20090603180532id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard_events_ptams04
+  sha256: 4a29f603a8f28b3b3ceeec2eb0fededd86779a797feec81e27f1569a924b44de
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2xk905xd
   capture_id: 2183851

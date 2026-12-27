@@ -83,7 +83,7 @@ Welcome back once to again to Sketches! Today's card is ***Magic** 2011*'s Fauna
 
 ### Artist Portfolio
 
-Artist [Steve Prescott](https://web.archive.org/web/20100830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Steve%20Prescott%22]) has illustrated 72 **Magic** cards. He's been in Sketches before, for [Enlisted Wurm](/en/articles/arcana/2009/06-08-sketches-enlisted-wurm) and [Stonehewer Giant](/en/articles/arcana/2008/01-28-morningtide-sketches-2).
+Artist [Steve Prescott](https://web.archive.org/web/20100830000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=[%22Steve%20Prescott%22]) has illustrated 72 **Magic** cards. He's been in Sketches before, for [Enlisted Wurm](/en/articles/arcana/2009/06-08-sketches-enlisted-wurm) and [Stonehewer Giant](/en/articles/arcana/2008/01-28-morningtide-sketches).
 
 ### Art Description
 

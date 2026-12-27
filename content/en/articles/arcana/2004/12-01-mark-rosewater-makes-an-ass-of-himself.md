@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:20:10+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wxcm0pa6
 sources:
 - document_id: dzpn1pxa
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/703
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:20:10+00'
   capture_id: 1902716
   wayback_url: https://web.archive.org/web/20080503202010id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/703
-source_selection: The catalog's primary source rendered.
+- document_id: wxcm0pa6
+  url: https://magic.wizards.com/en/articles/archive/arcana/mark-rosewater-makes-ass-himself-2004-12-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/mark-rosewater-makes-ass-himself-2004-12-01
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 19:37:07+00'
+  capture_id: 180040
+  wayback_url: https://web.archive.org/web/20220810193707id_/https://magic.wizards.com/en/articles/archive/arcana/mark-rosewater-makes-ass-himself-2004-12-01
+  sha256: b156eae30d1706d5b2f070e57ab63275d81e02b30df13895abd4dd0af0880c2e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: dzpn1pxa
   capture_id: 1902716

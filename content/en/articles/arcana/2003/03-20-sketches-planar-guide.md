@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:09:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - q4bne49e
 sources:
 - document_id: 20w23n7c
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/311
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:09:20+00'
   capture_id: 1874250
   wayback_url: https://web.archive.org/web/20080503190920id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/311
-source_selection: The catalog's primary source rendered.
+- document_id: q4bne49e
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-planar-guide-2003-03-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-planar-guide-2003-03-20
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 21:40:15+00'
+  capture_id: 213343
+  wayback_url: https://web.archive.org/web/20220703214015id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-planar-guide-2003-03-20
+  sha256: fa76da71e7962c612123713808bf54dbea4400f3705d816f3da8d552bd149730
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 20w23n7c
   capture_id: 1874250
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at Eric Peterson's Planar Guide from *Legions*. 
+This week's "Sketches" looks at Eric Peterson's [Planar Guide](https://web.archive.org/web/20030320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Guide) from *Legions*.
 
 ### 1\. Art Description
 
@@ -89,7 +100,7 @@ These are the instructions given to the artist:
  Location: Daru Plains  
  Action: Show a refugee cleric standing in the Daru Plains as others around him in the background appear to be transparent."
 
-Planar Guide was called "Daru Flickerer" in playtest, due to its ability's family resemblance with the *Urza's Destiny* card Flicker.
+[Planar Guide](https://web.archive.org/web/20030320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Guide) was called "Daru Flickerer" in playtest, due to its ability's family resemblance with the *Urza's Destiny* card [Flicker](https://web.archive.org/web/20030320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flicker).
 
 ### 2\. Sketches
 

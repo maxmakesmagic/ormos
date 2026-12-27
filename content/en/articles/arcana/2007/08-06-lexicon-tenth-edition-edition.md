@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-04-27 03:33:11+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qbjjbky9
 sources:
 - document_id: 9rs82e66
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1391
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-04-27 03:33:11+00'
   capture_id: 1855780
   wayback_url: https://web.archive.org/web/20080427033311id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1391
-source_selection: The catalog's primary source rendered.
+- document_id: qbjjbky9
+  url: https://magic.wizards.com/en/articles/archive/arcana/lexicon-tenth-edition-edition-2007-08-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/lexicon-tenth-edition-edition-2007-08-06
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 14:02:22+00'
+  capture_id: 173391
+  wayback_url: https://web.archive.org/web/20211016140222id_/https://magic.wizards.com/en/articles/archive/arcana/lexicon-tenth-edition-edition-2007-08-06
+  sha256: 450e7cf5dc55d8c9af82870a0f35a6fe2927454808dbbe00b5890de95f82f28f
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 9rs82e66
   capture_id: 1855780
@@ -107,7 +118,7 @@ render_recovery:
 ---
 * * *
 
-The goal of the [Lexicon](https://web.archive.org/web/20080427031138/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=lexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Scalpelexis") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Since many of *Tenth Edition’s* cards came from sets that never had an edition of the Lexicon devoted to them, check out these words drawn from old favorites in *Tenth*.
+The goal of the [Lexicon](https://web.archive.org/web/20080427031138/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=lexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Scalpelexis](https://web.archive.org/web/20070806000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalpelexis)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Since many of *Tenth Edition’s* cards came from sets that never had an edition of the Lexicon devoted to them, check out these words drawn from old favorites in *Tenth*.
 
 * * *
 

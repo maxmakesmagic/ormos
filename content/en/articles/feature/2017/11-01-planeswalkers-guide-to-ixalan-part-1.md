@@ -46,6 +46,8 @@ metadata_evidence:
     captured_at: '2024-05-18 02:44:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - e8smd8jy
 sources:
 - document_id: b71mpz82
   url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
@@ -55,15 +57,24 @@ sources:
   captured_at: '2024-05-18 02:44:00+00'
   capture_id: 189214
   wayback_url: https://web.archive.org/web/20240518024400id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: b71mpz82
-  capture_id: 189214
-  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
-  wayback_url: https://web.archive.org/web/20240518024400id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
-  captured_at: '2024-05-18 02:44:00+00'
-  template: contentful
   sha256: 20f1cd1cd519a191770abaa41fe764450359b3119e74c3b602d4c2374a4e9c3a
+- document_id: e8smd8jy
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
+  lang: en
+  template: drupal
+  captured_at: '2022-09-28 22:15:15+00'
+  capture_id: 656012
+  wayback_url: https://web.archive.org/web/20220928221515id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: e8smd8jy
+  capture_id: 656012
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
+  wayback_url: https://web.archive.org/web/20220928221515id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-ixalan-part-1-2017-11-01
+  captured_at: '2022-09-28 22:15:15+00'
+  template: drupal
+  sha256: 4dd8856195028fbc145f162bee157689d5b9bc7e912e7b0c33ee1ae922f6bdf3
 render_recovery: []
 ---
 # History of Ixalan

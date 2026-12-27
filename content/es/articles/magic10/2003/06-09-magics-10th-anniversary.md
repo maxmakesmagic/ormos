@@ -78,6 +78,6 @@ En 1993, **Magic: El Encuentro** creó el género de los juegos de cartas colecc
 
 Coincidiendo con el 10º Aniversario de *Magic: El Encuentro* , Wizards of the Coast presentará un nuevo juevo básico de *Magic: El Encuentro* que incluirá algunas de las mejores cartas de *Magic* de todos los tiempos. [Más… (en inglés)](/en/articles/arcana/2003/02-17-10th-anniversary-press-release)
 
-[**Anuncio de los actos globales**](/en/articles/arcana/2003/04-09-global-celebration-announcement-2) - 9 de abril de 2003
+[**Anuncio de los actos globales**](/en/articles/arcana/2003/04-09-global-celebration-announcement) - 9 de abril de 2003
 
-Los actos globales, que están previstos para los días 26 y 27 de julio, coincide con la presentación prevista del nuevo juego básico de **Magic: El Encuentro** y la celebración de las GenCon. [Más… (en inglés)](/en/articles/arcana/2003/04-09-global-celebration-announcement-2)
+Los actos globales, que están previstos para los días 26 y 27 de julio, coincide con la presentación prevista del nuevo juego básico de **Magic: El Encuentro** y la celebración de las GenCon. [Más… (en inglés)](/en/articles/arcana/2003/04-09-global-celebration-announcement)

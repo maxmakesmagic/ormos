@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17-0
     captured_at: '2021-11-29 13:11:12+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - hfaqqddm
 sources:
 - document_id: 0z5vj15d
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-11-29 13:11:12+00'
   capture_id: 596892
   wayback_url: https://web.archive.org/web/20211129131112id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: hfaqqddm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-19 14:48:58+00'
+  capture_id: 596889
+  wayback_url: https://web.archive.org/web/20220819144858id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-day-one-wrap-2011-11-17
+  sha256: ae33d2f9138e49a8c77f9e7813f91e6d7e9de2b0ffdd8ceec1ac5239b29bb4ea
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0z5vj15d
   capture_id: 596892

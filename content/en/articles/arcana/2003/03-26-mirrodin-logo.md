@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:09:41+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - yvfzyk8w
 sources:
 - document_id: 29cd8w9q
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/315
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:09:41+00'
   capture_id: 1874532
   wayback_url: https://web.archive.org/web/20080503190941id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/315
-source_selection: The catalog's primary source rendered.
+- document_id: yvfzyk8w
+  url: https://magic.wizards.com/en/articles/archive/arcana/mirrodin-logo-2003-03-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/mirrodin-logo-2003-03-26
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 20:23:38+00'
+  capture_id: 182487
+  wayback_url: https://web.archive.org/web/20211017202338id_/https://magic.wizards.com/en/articles/archive/arcana/mirrodin-logo-2003-03-26
+  sha256: a8284cffbd8be201a5a646a533430b58500857d8a6d9027763fbbe75da919286
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 29cd8w9q
   capture_id: 1874532

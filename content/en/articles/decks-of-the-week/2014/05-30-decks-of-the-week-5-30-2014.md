@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-5302014-2014-05-30
     captured_at: '2022-01-20 02:42:15+00'
     rule: url.article_section
+  duplicate_sources:
+  - jazsppvj
 sources:
 - document_id: 4etxkt83
   url: https://magic.wizards.com/en/articles/archive/decks-week-5302014-2014-05-30-0
@@ -57,7 +59,16 @@ sources:
   captured_at: '2022-01-20 02:42:15+00'
   capture_id: 298666
   wayback_url: https://web.archive.org/web/20220120024215id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-5302014-2014-05-30
-source_selection: The catalog's primary source rendered.
+- document_id: jazsppvj
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1505
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1505
+  lang: en
+  template: aspx
+  captured_at: '2014-06-04 01:20:41+00'
+  capture_id: 325145
+  wayback_url: https://web.archive.org/web/20140604012041id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1505
+  sha256: 4aa1861b39e6280d0e4319803710aedefe9752ffc43f01e34b7977d9521f4899
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4etxkt83
   capture_id: 298487

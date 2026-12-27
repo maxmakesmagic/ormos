@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-14 10:47:07+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vpfa44mb
 sources:
 - document_id: nz89hvja
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-jin-gitaxias-core-augur-2011-05-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-14 10:47:07+00'
   capture_id: 219581
   wayback_url: https://web.archive.org/web/20220814104707id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-jin-gitaxias-core-augur-2011-05-06
-source_selection: The catalog's primary source rendered.
+- document_id: vpfa44mb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/705
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/705
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:00:52+00'
+  capture_id: 372772
+  wayback_url: https://web.archive.org/web/20130905210052id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/705
+  sha256: 35461fdc6bd2ef2bb98fa9176a081a6da965f3a81be118abffd53e8917e88bfa
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nz89hvja
   capture_id: 219581

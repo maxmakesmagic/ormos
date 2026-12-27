@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-04-05 07:33:18+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zymy9byb
 sources:
 - document_id: 09j1teqn
   url: https://magic.wizards.com/en/articles/archive/arcana/new-art-elves-vs-goblins-2007-11-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-04-05 07:33:18+00'
   capture_id: 185800
   wayback_url: https://web.archive.org/web/20220405073318id_/https://magic.wizards.com/en/articles/archive/arcana/new-art-elves-vs-goblins-2007-11-13
-source_selection: The catalog's primary source rendered.
+- document_id: zymy9byb
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1461
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1461
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:50:04+00'
+  capture_id: 1857131
+  wayback_url: https://web.archive.org/web/20080503185004id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1461
+  sha256: 727d8bbed9795389c07a93cf456f5b633975a722a15e0b7fb8d3e86f8eeecfbe
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 09j1teqn
   capture_id: 185800

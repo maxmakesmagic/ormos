@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-27 20:38:53+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p88g18q5
 sources:
 - document_id: e0b8srvz
   url: https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-achievement-cards-2012-09-28
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-27 20:38:53+00'
   capture_id: 190768
   wayback_url: https://web.archive.org/web/20220627203853id_/https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-achievement-cards-2012-09-28
-source_selection: The catalog's primary source rendered.
+- document_id: p88g18q5
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1070
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1070
+  lang: en
+  template: aspx
+  captured_at: '2013-05-18 23:43:41+00'
+  capture_id: 333959
+  wayback_url: https://web.archive.org/web/20130518234341id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1070
+  sha256: a6eb09613b1a749ab5b5ca0fbb43c0cedb6af2fe94b8c1cea8dee009ddb784a8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e0b8srvz
   capture_id: 190768

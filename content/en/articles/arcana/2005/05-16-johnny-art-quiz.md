@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-08 03:33:57+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - g34cq0e0
 sources:
 - document_id: drhszvds
   url: http://magic.wizards.com/en/articles/archive/arcana/johnny-art-quiz-2005-05-16
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-08 03:33:57+00'
   capture_id: 172571
   wayback_url: https://web.archive.org/web/20170808033357id_/http://magic.wizards.com/en/articles/archive/arcana/johnny-art-quiz-2005-05-16
-source_selection: The catalog's primary source rendered.
+- document_id: g34cq0e0
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/821
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/821
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:28:25+00'
+  capture_id: 1905980
+  wayback_url: https://web.archive.org/web/20080503202825id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/821
+  sha256: ed2f7ce37ff132a6fed9d1b2d03aeb57097a53e3c9cfd31ff2775bf2997350f5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: drhszvds
   capture_id: 172571

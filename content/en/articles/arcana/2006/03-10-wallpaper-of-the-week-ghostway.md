@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:28:09+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - wryat3hy
 sources:
 - document_id: gh66qc4a
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1032
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-07-05 18:32:49+00'
   capture_id: 1848444
   wayback_url: https://web.archive.org/web/20080705183249id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1032
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: wryat3hy
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghostway-2006-03-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghostway-2006-03-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-02 04:59:42+00'
+  capture_id: 219547
+  wayback_url: https://web.archive.org/web/20211202045942id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghostway-2006-03-10
+  sha256: f915b61b3c611dd0d66ca1af92a49e97589468a0d48b970869e64d812cbdf25d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: gh66qc4a
   capture_id: 1848444
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Jim Murray's **Ghostway** from the *Guildpact* set. Enjoy.
+This week's desktop wallpaper is Jim Murray's **[Ghostway](https://web.archive.org/web/20060310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghostway)** from the *Guildpact* set. Enjoy.
 
   
 

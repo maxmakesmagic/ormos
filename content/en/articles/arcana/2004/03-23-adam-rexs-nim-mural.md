@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 15:34:32+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - xxpw0m9k
 sources:
 - document_id: 5d1xpfqa
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/529
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:50:39+00'
   capture_id: 1891846
   wayback_url: https://web.archive.org/web/20080503195039id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/529
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: xxpw0m9k
+  url: https://magic.wizards.com/en/articles/archive/arcana/adam-rexs-nim-mural-2004-03-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/adam-rexs-nim-mural-2004-03-23
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 08:54:40+00'
+  capture_id: 147252
+  wayback_url: https://web.archive.org/web/20221005085440id_/https://magic.wizards.com/en/articles/archive/arcana/adam-rexs-nim-mural-2004-03-23
+  sha256: d23886a0fc0b0519355eba450048b372e84965514ab402aaa7c850957e2876ab
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5d1xpfqa
   capture_id: 1891846
@@ -105,7 +116,7 @@ render_recovery:
 
 Like a draft deck full of Nim creatures, **Magic** artist Adam Rex is full of tricks.
 
-When you line up the art from Nim Lasher, Nim Shrieker, Nim Devourer, and Nim Shambler, you can see that they form one large mural.
+When you line up the art from [Nim Lasher](https://web.archive.org/web/20040323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Lasher), [Nim Shrieker](https://web.archive.org/web/20040323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shrieker), [Nim Devourer](https://web.archive.org/web/20040323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Devourer), and [Nim Shambler](https://web.archive.org/web/20040323000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Shambler), you can see that they form one large mural.
 
 Here are the four individual cards in their proper placement:
 

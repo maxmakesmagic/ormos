@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-09 05:46:50+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - jnk5j1j4
 sources:
 - document_id: 0k2swsdz
   url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-sketch-quickies-2007-03-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-09 05:46:50+00'
   capture_id: 188202
   wayback_url: https://web.archive.org/web/20211209054650id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-sketch-quickies-2007-03-08
-source_selection: The catalog's primary source rendered.
+- document_id: jnk5j1j4
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1286
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1286
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:39:04+00'
+  capture_id: 1852835
+  wayback_url: https://web.archive.org/web/20080503183904id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1286
+  sha256: 2678cf5fdf8e0661be91bba74650f150c539add5ebd17734dd29995d422e3860
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0k2swsdz
   capture_id: 188202

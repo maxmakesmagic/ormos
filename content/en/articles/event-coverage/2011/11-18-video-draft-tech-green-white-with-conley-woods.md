@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18-0
     captured_at: '2021-12-04 02:51:00+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - k68ar20r
 sources:
 - document_id: d0nseyvh
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2021-12-04 02:51:00+00'
   capture_id: 596608
   wayback_url: https://web.archive.org/web/20211204025100id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18-0
-source_selection: The catalog's primary source rendered.
+- document_id: k68ar20r
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 14:23:40+00'
+  capture_id: 596604
+  wayback_url: https://web.archive.org/web/20211027142340id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-17
+  sha256: f1de8c48b60bb6cf1c9d78527dd03a28e0bc9d9fe35a697da8b275bfdf741d37
+- document_id: k68ar20r
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18
+  lang: en
+  template: drupal
+  captured_at: '2015-10-27 21:27:54+00'
+  capture_id: 596605
+  wayback_url: https://web.archive.org/web/20151027212754id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-draft-tech-green-white-conley-woods-2011-11-18
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: d0nseyvh
   capture_id: 596608

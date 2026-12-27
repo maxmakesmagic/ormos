@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/announcing-innistrad-2011-03-14
     captured_at: '2022-08-10 14:33:48+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - xgtj8c1w
 sources:
 - document_id: 98j91rbv
   url: https://magic.wizards.com/en/articles/archive/announcing-innistrad-2011-03-14
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-08-10 14:33:48+00'
   capture_id: 142263
   wayback_url: https://web.archive.org/web/20220810143348id_/https://magic.wizards.com/en/articles/archive/announcing-innistrad-2011-03-14
-source_selection: The catalog's primary source rendered.
+- document_id: xgtj8c1w
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/666
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/666
+  lang: en
+  template: aspx
+  captured_at: '2014-04-28 18:39:03+00'
+  capture_id: 370820
+  wayback_url: https://web.archive.org/web/20140428183903id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/666
+  sha256: 9dd8ab22723bb01ee1c0a8290b96e07852fa13768c7f754f12984c28abb27416
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 98j91rbv
   capture_id: 142263

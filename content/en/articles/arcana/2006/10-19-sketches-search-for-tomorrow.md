@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:32:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - mqfsj2dg
 sources:
 - document_id: fjkx0k53
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1188
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:32:29+00'
   capture_id: 1851173
   wayback_url: https://web.archive.org/web/20080503183229id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1188
-source_selection: The catalog's primary source rendered.
+- document_id: mqfsj2dg
+  url: https://magic.wizards.com/en/articles/archive/sketches-search-tomorrow-2006-10-19
+  page_key: magic.wizards.com/en/articles/archive/sketches-search-tomorrow-2006-10-19
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 05:38:20+00'
+  capture_id: 1195369
+  wayback_url: https://web.archive.org/web/20210924053820id_/https://magic.wizards.com/en/articles/archive/sketches-search-tomorrow-2006-10-19
+  sha256: 8c00789949b4dafc970a9e11085bc9dd4083ed98ab90dc41eb0a9bc606cd6569
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: fjkx0k53
   capture_id: 1851173
@@ -199,17 +210,17 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating a deceptively simple green land-fetch spell, Search for Tomorrow. But first, some background on the artist, Randy Gallegos.
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080510150332/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches)! Today we look at the process behind illustrating a deceptively simple green land-fetch spell, [Search for Tomorrow](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow). But first, some background on the artist, Randy Gallegos.
 
 ### Artist Portfolio
 
 ![Lotus_Blossom](https://i.ormos.uk/3e/d9/3ed9284bde06b09d40913db261e2a68bd0391442d631ea145e7a9c7cd4f92eea.jpg)
 
-Artist Randy Gallegos has contributed over 100 pieces of **Magic** artwork since *Ice Age*. His work can be seen on such cards as Vexing Arcanix, Stampeding Wildebeests, Earthcraft, Soul Warden, Lotus Blossom, Accumulated Knowledge, Plague Spores, Battle Screech, Mistform Stalker, Electrostatic Bolt, Hour of Reckoning, Martyr of Sands, and Sprite Noble, among many others.
+Artist Randy Gallegos has contributed over 100 pieces of **Magic** artwork since *Ice Age*. His work can be seen on such cards as [Vexing Arcanix](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vexing+Arcanix), [Stampeding Wildebeests](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stampeding+Wildebeests), [Earthcraft](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthcraft), [Soul Warden](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Warden), [Lotus Blossom](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Blossom), [Accumulated Knowledge](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Accumulated+Knowledge), [Plague Spores](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Spores), [Battle Screech](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+Screech), [Mistform Stalker](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Stalker), [Electrostatic Bolt](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Electrostatic+Bolt), [Hour of Reckoning](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Reckoning), [Martyr of Sands](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Sands), and [Sprite Noble](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprite+Noble), among many others.
 
 ### Art Description
 
-The first step of the creation of a card's art is its art description. The art description tells the artist what the card will do, what its flavor is, and what the mood of the illustration should be. Here were the instructions given to Randy for Search for Tomorrow:
+The first step of the creation of a card's art is its art description. The art description tells the artist what the card will do, what its flavor is, and what the mood of the illustration should be. Here were the instructions given to Randy for [Search for Tomorrow](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow):
 
 > *Color: Green "Delay Spell"  
 >  Location: Your choice (see below)  
@@ -221,12 +232,12 @@ The next step is for the artist to submit sketches of his or her vision of the a
 
 ### Sketches
 
-Here's Randy’s initial sketch submitted for Search for Tomorrow:
+Here's Randy’s initial sketch submitted for [Search for Tomorrow](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+for+Tomorrow):
 
 ![](https://i.ormos.uk/d4/5c/d45c39ba86711bb7b974c0edf855762a26a6ca24a46e95ae87739d75b9d53181.jpg)  
 *Search for Tomorrow sketch by Randy Gallegos*
 
-As you can see by his included notes, Randy put a lot of thought into that first submission. The *Time Spiral* style guide shows red-aligned humanoids with face masks to protect them from the harsh post-apocalyptic conditions (see also cards like Plunder, Flowstone Channeler or Magus of the Scroll), so as Randy illustrated the elf figure journeying from one land to another he incorporated the “face mask look” to cover the transition.
+As you can see by his included notes, Randy put a lot of thought into that first submission. The *Time Spiral* style guide shows red-aligned humanoids with face masks to protect them from the harsh post-apocalyptic conditions (see also cards like [Plunder](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plunder), [Flowstone Channeler](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler) or [Magus of the Scroll](https://web.archive.org/web/20061019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Scroll)), so as Randy illustrated the elf figure journeying from one land to another he incorporated the “face mask look” to cover the transition.
 
 The creative team liked the direction but asked for a scene that looked more like *temporal* travel and less like spatial travel. The face mask was seen as optional, since green elves in *Time Spiral* generally don’t wear masks but do have a characteristic emaciated look. This was Randy’s second sketch:
 

@@ -31,6 +31,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-phenax-god-deception-2014-02-05
     captured_at: '2022-06-29 03:16:34+00'
     rule: url.article_section
+  duplicate_sources:
+  - hf6bsswv
 sources:
 - document_id: 20yqx39e
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-phenax-god-deception-2014-02-05
@@ -40,7 +42,16 @@ sources:
   captured_at: '2022-06-29 03:16:34+00'
   capture_id: 1230941
   wayback_url: https://web.archive.org/web/20220629031634id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-phenax-god-deception-2014-02-05
-source_selection: The catalog's primary source rendered.
+- document_id: hf6bsswv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1423
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1423
+  lang: en
+  template: aspx
+  captured_at: '2014-05-28 11:35:33+00'
+  capture_id: 321942
+  wayback_url: https://web.archive.org/web/20140528113533id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1423
+  sha256: c70e3eae360dc0df67a63a41aac6c901875da2b9acc2fc32cd1020aefa4b3c9c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 20yqx39e
   capture_id: 1230941

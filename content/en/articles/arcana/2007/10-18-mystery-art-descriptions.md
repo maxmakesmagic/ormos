@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:48:48+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zvhzf5g6
 sources:
 - document_id: ah3paway
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1443
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:48:48+00'
   capture_id: 1856760
   wayback_url: https://web.archive.org/web/20080503184848id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1443
-source_selection: The catalog's primary source rendered.
+- document_id: zvhzf5g6
+  url: https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2007-10-18
+  page_key: magic.wizards.com/en/articles/archive/mystery-art-descriptions-2007-10-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 16:47:07+00'
+  capture_id: 1082197
+  wayback_url: https://web.archive.org/web/20220118164707id_/https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2007-10-18
+  sha256: d38fb610ec5d137305729e960cc5b2cccfedc40e907264934539461ff57f9e65
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ah3paway
   capture_id: 1856760

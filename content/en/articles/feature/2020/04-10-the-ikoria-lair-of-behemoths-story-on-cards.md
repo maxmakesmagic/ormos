@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2024-05-18 02:22:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - h1x3hb2s
 sources:
 - document_id: 758hdasg
   url: https://magic.wizards.com/en/news/feature/ikoria-lair-behemoths-story-cards-2020-04-10
@@ -50,15 +52,24 @@ sources:
   captured_at: '2024-05-18 02:22:09+00'
   capture_id: 184513
   wayback_url: https://web.archive.org/web/20240518022209id_/https://magic.wizards.com/en/news/feature/ikoria-lair-behemoths-story-cards-2020-04-10
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 758hdasg
-  capture_id: 184513
-  url: https://magic.wizards.com/en/news/feature/ikoria-lair-behemoths-story-cards-2020-04-10
-  wayback_url: https://web.archive.org/web/20240518022209id_/https://magic.wizards.com/en/news/feature/ikoria-lair-behemoths-story-cards-2020-04-10
-  captured_at: '2024-05-18 02:22:09+00'
-  template: contentful
   sha256: a0648140420fa155e005ca83cf95eaa9586c20a6b39ade5116613c26cfa7f95d
+- document_id: h1x3hb2s
+  url: https://magic.wizards.com/en/articles/archive/feature/ikoria-lair-behemoths-story-cards-2020-04-10
+  page_key: magic.wizards.com/en/articles/archive/feature/ikoria-lair-behemoths-story-cards-2020-04-10
+  lang: en
+  template: drupal
+  captured_at: '2022-09-04 12:12:05+00'
+  capture_id: 634666
+  wayback_url: https://web.archive.org/web/20220904121205id_/https://magic.wizards.com/en/articles/archive/feature/ikoria-lair-behemoths-story-cards-2020-04-10
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: h1x3hb2s
+  capture_id: 634666
+  url: https://magic.wizards.com/en/articles/archive/feature/ikoria-lair-behemoths-story-cards-2020-04-10
+  wayback_url: https://web.archive.org/web/20220904121205id_/https://magic.wizards.com/en/articles/archive/feature/ikoria-lair-behemoths-story-cards-2020-04-10
+  captured_at: '2022-09-04 12:12:05+00'
+  template: drupal
+  sha256: c6beba73d63d740cad88bf2f313a89e8193d9a82df0b394a27dc3935ac0b6bc9
 render_recovery: []
 ---
 The story of Ikoria contains a bounty of lore and monsters that can't be missed. So, as we move through *Ikoria: Lair of Behemoths* previews, certain cards will come with a bit of flavor, worldbuilding, or important story moments. We'll collect those story moments right here.

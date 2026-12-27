@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-1
     captured_at: '2022-01-27 06:28:55+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - p52tq6b9
 sources:
 - document_id: 8mfq667y
   url: https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-1
@@ -33,7 +35,24 @@ sources:
   captured_at: '2022-01-27 06:28:55+00'
   capture_id: 342538
   wayback_url: https://web.archive.org/web/20220127062855id_/https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-1
-source_selection: The catalog's primary source rendered.
+- document_id: p52tq6b9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 06:17:56+00'
+  capture_id: 342534
+  wayback_url: https://web.archive.org/web/20220629061756id_/https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11-0
+  sha256: ab6f63cf1b6f6426e93863bfe96ff493d1a47074e33f4ace0f6aa3e26aebccdb
+- document_id: p52tq6b9
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 06:38:43+00'
+  capture_id: 342533
+  wayback_url: https://web.archive.org/web/20220628063843id_/https://magic.wizards.com/en/articles/archive/event-coverage/deck-tech-big-kuldotha-red-simon-wechsler-2011-02-11
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8mfq667y
   capture_id: 342538

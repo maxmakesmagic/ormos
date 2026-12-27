@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-01-01 03:02:53+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - mw815cdx
 sources:
 - document_id: 3caw4vr7
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/240
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:02:59+00'
   capture_id: 1868268
   wayback_url: https://web.archive.org/web/20080503190259id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/240
-source_selection: The catalog's primary source rendered.
+- document_id: mw815cdx
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-interactive-encyclopedia-announcement-2002-12-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-gathering-interactive-encyclopedia-announcement-2002-12-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-09 05:30:47+00'
+  capture_id: 175901
+  wayback_url: https://web.archive.org/web/20211209053047id_/https://magic.wizards.com/en/articles/archive/arcana/magic-gathering-interactive-encyclopedia-announcement-2002-12-03
+  sha256: 36dd86762dd9714ef195a5606d7d7b8ed7a538b7e577fbfe82dc4f6f27f9c77c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3caw4vr7
   capture_id: 751820

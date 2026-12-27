@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-14 05:42:29+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mmp46acg
 sources:
 - document_id: eq2m2x50
   url: https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-preview-card-2009-03-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-14 05:42:29+00'
   capture_id: 147739
   wayback_url: https://web.archive.org/web/20220814054229id_/https://magic.wizards.com/en/articles/archive/arcana/alara-reborn-preview-card-2009-03-09
-source_selection: The catalog's primary source rendered.
+- document_id: mmp46acg
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/141
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/141
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 21:56:26+00'
+  capture_id: 344076
+  wayback_url: https://web.archive.org/web/20130411215626id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/141
+  sha256: df8696433dee4c960dfdbafa71f29fb6ccb5a42aef704a622b0874522cec31fe
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: eq2m2x50
   capture_id: 147739

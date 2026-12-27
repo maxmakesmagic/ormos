@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2008-05-16 11:32:09+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 74mq85dj
 sources:
 - document_id: 5z1avm0a
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/453b
@@ -59,7 +61,16 @@ sources:
   captured_at: '2008-05-16 11:32:09+00'
   capture_id: 2019814
   wayback_url: https://web.archive.org/web/20080516113209id_/http://www.wizards.com/default.asp?x=mtgcom/feature/453b
-source_selection: The catalog's primary source rendered.
+- document_id: 74mq85dj
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/453b&=RSS-MTGCOM
+  page_key: wizards.com/default.asp?=RSS-MTGCOM&x=mtgcom/feature/453b
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-22 04:32:14+00'
+  capture_id: 1262023
+  wayback_url: https://web.archive.org/web/20080622043214id_/http://www.wizards.com/default.asp?x=mtgcom/feature/453b&=RSS-MTGCOM
+  sha256: 65250051094e41824d8cc35c09a13f1492bebd0551d9326d09b6c5d7a9ad3d41
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5z1avm0a
   capture_id: 814122

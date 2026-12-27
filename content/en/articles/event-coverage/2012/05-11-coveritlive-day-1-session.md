@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11
     captured_at: '2022-08-08 14:19:33+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - n0128ghe
 sources:
 - document_id: a9cvh7hv
   url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-08 14:19:33+00'
   capture_id: 336282
   wayback_url: https://web.archive.org/web/20220808141933id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11
-source_selection: The catalog's primary source rendered.
+- document_id: n0128ghe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11-0
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:13:59+00'
+  capture_id: 336289
+  wayback_url: https://web.archive.org/web/20211204111359id_/https://magic.wizards.com/en/articles/archive/event-coverage/coveritlive-day-1-session-2012-05-11-0
+  sha256: 261d0a448d65e3024f897052e86db6c65919c4c4553db12ce97dcd04442e4835
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a9cvh7hv
   capture_id: 336282

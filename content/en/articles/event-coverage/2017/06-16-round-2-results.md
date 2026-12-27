@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
     captured_at: '2022-08-08 19:07:33+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - pg5y76e3
 sources:
 - document_id: 35y96v3n
   url: https://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-08 19:07:33+00'
   capture_id: 69851
   wayback_url: https://web.archive.org/web/20220808190733id_/https://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
-source_selection: The catalog's primary source rendered.
+- document_id: pg5y76e3
+  url: http://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
+  page_key: magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
+  lang: nl
+  template: drupal
+  captured_at: '2017-07-19 22:34:51+00'
+  capture_id: 69847
+  wayback_url: https://web.archive.org/web/20170719223451id_/http://magic.wizards.com/en/events/coverage/gplv17-limited/round-2-results-2017-06-16
+  sha256: 795d4b0f3999bf671bd29a465d8ebf6589481920317952f8e3a61531b61cb9dd
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 35y96v3n
   capture_id: 69851

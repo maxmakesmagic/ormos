@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29
     captured_at: '2022-01-18 20:29:35+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - aar6k8e1
 sources:
 - document_id: 5ymsk8ns
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-01-18 20:29:35+00'
   capture_id: 451367
   wayback_url: https://web.archive.org/web/20220118202935id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29
-source_selection: The catalog's primary source rendered.
+- document_id: aar6k8e1
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 11:18:52+00'
+  capture_id: 451368
+  wayback_url: https://web.archive.org/web/20220525111852id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-6-results-2012-08-29-0
+  sha256: 081c12bb0d7293bfcd2fc540bc81702c92c9f3e512fbff1690ffd2d1ec7a2fc2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5ymsk8ns
   capture_id: 451367

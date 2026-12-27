@@ -250,7 +250,7 @@ render_recovery: []
 
 "I'm glad you notice these cards. They are planned and commissioned that way. There are lots of them around if you look. I think the first mural used for several cards were the ["Ice Age" Plains](/en/articles/arcana/2002/04-08-ice-age-plains) land cards by Chris Rush. All of the basic lands were painted as one mural and then cropped into 4 cards. The forest painting by Rob Alexander was at least 4 feet long!
 
-"There is the set of [Nim zombie cards](/en/articles/arcana/2004/03-23-adam-rexs-nim-mural-2) by Adam Rex, the [Great Machine](/en/articles/arcana/2004/05-31-the-stations-mural) by Greg Staples and Steve Tappin, and the [Brothers Yamazaki](/en/articles/feature/2004/10-08-wallpaper-of-the-week-the-brothers-yamazaki) by Ron Spears.
+"There is the set of [Nim zombie cards](/en/articles/arcana/2004/03-23-adam-rexs-nim-mural) by Adam Rex, the [Great Machine](/en/articles/arcana/2004/05-31-the-stations-mural) by Greg Staples and Steve Tappin, and the [Brothers Yamazaki](/en/articles/feature/2004/10-08-wallpaper-of-the-week-the-brothers-yamazaki) by Ron Spears.
 
 "And that’s just a start, I'm sure there are more. I'm always looking for places to slip this sort of thing in when I can!"
 

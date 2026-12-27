@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-0-0
     captured_at: '2022-05-17 14:31:58+00'
     rule: meta.og_title
+  duplicate_sources:
+  - xjvz1r8h
 sources:
 - document_id: k7pbpy6s
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-0-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-17 14:31:58+00'
   capture_id: 350068
   wayback_url: https://web.archive.org/web/20220517143158id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-0-0
-source_selection: The catalog's primary source rendered.
+- document_id: xjvz1r8h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 07:50:22+00'
+  capture_id: 350069
+  wayback_url: https://web.archive.org/web/20220518075022id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-thirteen-jacob-janoska-vs-michael-krumb-2000-01
+  sha256: f6ce538e17cd9c99efee3a06ee36002ac4b81a2ed152f8f7fb4ba02711bb2858
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: k7pbpy6s
   capture_id: 350068

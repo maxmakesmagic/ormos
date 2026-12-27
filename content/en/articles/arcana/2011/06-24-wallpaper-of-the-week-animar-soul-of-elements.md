@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-16 06:09:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yqdq74j5
 sources:
 - document_id: 5q72wnfk
   url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-animar-soul-elements-2011-06-24
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-16 06:09:52+00'
   capture_id: 219419
   wayback_url: https://web.archive.org/web/20170816060952id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-animar-soul-elements-2011-06-24
-source_selection: The catalog's primary source rendered.
+- document_id: yqdq74j5
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/740
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/740
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:28:58+00'
+  capture_id: 373818
+  wayback_url: https://web.archive.org/web/20130905232858id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/740
+  sha256: fe553b38f614e4bb9e164ca34a4bc4ec5d458bdde459da79db9f07cafe1d8b7d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5q72wnfk
   capture_id: 219419

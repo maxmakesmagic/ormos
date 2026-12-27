@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-04-26 01:08:52+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - aqzrtjtf
 sources:
 - document_id: 1e2mxb89
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/296a
@@ -50,7 +52,16 @@ sources:
   captured_at: '2014-04-26 01:08:52+00'
   capture_id: 601498
   wayback_url: https://web.archive.org/web/20140426010852id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/296a
-source_selection: The catalog's primary source rendered.
+- document_id: aqzrtjtf
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 22:35:22+00'
+  capture_id: 627739
+  wayback_url: https://web.archive.org/web/20220701223522id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-heros-path-%E2%80%93-apotheosis-2014-04-23
+  sha256: efda86a78083dacf18dac78c6013287c96afcb457a350c6e23850b6641cc6740
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1e2mxb89
   capture_id: 601498

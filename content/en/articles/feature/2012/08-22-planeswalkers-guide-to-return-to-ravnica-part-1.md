@@ -41,6 +41,8 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/209
     captured_at: '2014-04-12 22:18:56+00'
     rule: aspx.byline
+  duplicate_sources:
+  - zy7wza4r
 sources:
 - document_id: jcs1n9r9
   url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-return-ravnica-part-1-2012-08-22
@@ -66,7 +68,16 @@ sources:
   captured_at: '2014-04-12 22:18:56+00'
   capture_id: 590917
   wayback_url: https://web.archive.org/web/20140412221856id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/209
-source_selection: The catalog's primary source rendered.
+- document_id: zy7wza4r
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-1
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-1
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 03:51:44+00'
+  capture_id: 191206
+  wayback_url: https://web.archive.org/web/20240518035144id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-to-return-to-ravnica-part-1
+  sha256: 0967d2b94c43508fbecc1aefcd02cf45799749a2517ecf3e618ddf03bd48f650
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jcs1n9r9
   capture_id: 656389

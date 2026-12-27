@@ -10,7 +10,7 @@ column: Feature
 authors:
 - slug: kylemurray
   name: Kyle Murray
-  byline: "Kyle Murray, Magic Marketing Director"
+  byline: Kyle Murray, Magic Marketing Director
 detected_lang: en
 metadata_evidence:
   title:
@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2005-01-21 01:10:10+00'
     rule: registry.known_article
     registry_match: registry.explicit
+  duplicate_sources:
+  - xy4vkx7p
 sources:
 - document_id: mktgz8bt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/42
@@ -51,6 +53,7 @@ sources:
   captured_at: '2013-06-20 08:50:54+00'
   capture_id: 812560
   wayback_url: https://web.archive.org/web/20130620085054id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/42
+  sha256: 87a009e2dadeb5b515a91864ceb4b02ef52457ecc9d19bfdcecda82bea4b3e2c
 - document_id: mktgz8bt
   url: http://www.wizards.com/default.asp?x=mtgcom/feature/42,0
   page_key: wizards.com/default.asp?x=mtgcom/feature/42
@@ -59,23 +62,24 @@ sources:
   captured_at: '2005-01-21 01:10:10+00'
   capture_id: 2019009
   wayback_url: https://web.archive.org/web/20050121011010id_/http://www.wizards.com/default.asp?x=mtgcom/feature/42,0
-source_selection: The catalog's primary source rendered.
+- document_id: xy4vkx7p
+  url: http://magic.wizards.com/en/articles/archive/feature/what-card-leak-2002-05-01
+  page_key: magic.wizards.com/en/articles/archive/feature/what-card-leak-2002-05-01
+  lang: en
+  template: drupal
+  captured_at: '2016-04-27 22:13:32+00'
+  capture_id: 691878
+  wayback_url: https://web.archive.org/web/20160427221332id_/http://magic.wizards.com/en/articles/archive/feature/what-card-leak-2002-05-01
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
-  document_id: mktgz8bt
-  capture_id: 812560
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/42
-  wayback_url: https://web.archive.org/web/20130620085054id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/42
-  captured_at: '2013-06-20 08:50:54+00'
-  template: aspx
-  sha256: 87a009e2dadeb5b515a91864ceb4b02ef52457ecc9d19bfdcecda82bea4b3e2c
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:alert("not implemented yet (mail)");
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - editor@wizards.com
-  occurrences: 1
+  document_id: xy4vkx7p
+  capture_id: 691878
+  url: http://magic.wizards.com/en/articles/archive/feature/what-card-leak-2002-05-01
+  wayback_url: https://web.archive.org/web/20160427221332id_/http://magic.wizards.com/en/articles/archive/feature/what-card-leak-2002-05-01
+  captured_at: '2016-04-27 22:13:32+00'
+  template: drupal
+  sha256: 52044679c3d8056c7facfbbf7ccf210851ef2f9d781ec141014a038aa10100eb
+render_recovery: []
 ---
 Dear **Magic** players,
 
@@ -106,7 +110,5 @@ I guess it all comes back to keeping **Magic** healthy and exciting. We believe 
 Kyle Murray  
  Marketing Director  
 **Magic: The Gathering**
-
-* * *
 
 *As always, responsible comments welcome at editor@wizards.com.*

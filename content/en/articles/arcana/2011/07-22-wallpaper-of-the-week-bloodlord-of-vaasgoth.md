@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-28 09:04:57+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tdn2d3hw
 sources:
 - document_id: 7pjcyhs2
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bloodlord-vaasgoth-2011-07-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-28 09:04:57+00'
   capture_id: 219454
   wayback_url: https://web.archive.org/web/20220928090457id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-bloodlord-vaasgoth-2011-07-22
-source_selection: The catalog's primary source rendered.
+- document_id: tdn2d3hw
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/760
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/760
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:05:21+00'
+  capture_id: 374064
+  wayback_url: https://web.archive.org/web/20130905200521id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/760
+  sha256: 1708ee9542c0e075e9c65083bbbf6c2be64a4bf5f862edf7c555a6b01244dd76
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7pjcyhs2
   capture_id: 219454

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-tarmogoyf-2013-06-19
     captured_at: '2022-01-20 09:24:15+00'
     rule: url.article_section
+  duplicate_sources:
+  - 6mq1s87c
 sources:
 - document_id: 2jfwsz96
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-tarmogoyf-2013-06-19
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-20 09:24:15+00'
   capture_id: 1231001
   wayback_url: https://web.archive.org/web/20220120092415id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-tarmogoyf-2013-06-19
-source_selection: The catalog's primary source rendered.
+- document_id: 6mq1s87c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1258
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1258
+  lang: en
+  template: aspx
+  captured_at: '2014-04-24 16:37:56+00'
+  capture_id: 321287
+  wayback_url: https://web.archive.org/web/20140424163756id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1258
+  sha256: 029964031a97e3784bfa2ed505d3d901350f8a7c275aa6228e521ab1150b5e34
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2jfwsz96
   capture_id: 1231001

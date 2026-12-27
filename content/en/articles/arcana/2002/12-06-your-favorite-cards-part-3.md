@@ -327,7 +327,7 @@ render_recovery:
 ---
 * * *
 
-[Wednesday](/en/articles/arcana/2002/12-04-your-favorite-cards-2), we showed the results of one question from our *Seventh Edition* "Godbook" study, specifically "What is your favorite card?" [Yesterday](/en/articles/arcana/2002/12-05-your-favorite-cards-part-2), we showed the results of the same question from similar studies done with the *Masques* and *Invasion* block sets.
+[Wednesday](/en/articles/arcana/2002/12-04-your-favorite-cards), we showed the results of one question from our *Seventh Edition* "Godbook" study, specifically "What is your favorite card?" [Yesterday](/en/articles/arcana/2002/12-05-your-favorite-cards-part-2), we showed the results of the same question from similar studies done with the *Masques* and *Invasion* block sets.
 
 Today's Arcana looks at the results of that same question from studies done during the *Odyssey* block; the sample was a several hundred person cross-section of **Magic** players.
 

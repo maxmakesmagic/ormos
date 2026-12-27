@@ -7,7 +7,9 @@ title: Qualify for Pro Tour Dragons of Tarkir
 published: '2014-12-01'
 column_slug: magiconline
 column: Magic Online
-authors: []
+authors:
+- slug: david-whitfield-21ba2ba3
+  name: David Whitfield
 detected_lang: en
 metadata_evidence:
   title:
@@ -24,6 +26,15 @@ metadata_evidence:
     url: http://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1
     captured_at: '2014-12-04 00:33:09+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1_2
+    lang_detected: en
+    capture_id: 115117
+    url: https://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1_2
+    captured_at: '2022-08-11 20:15:32+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - 4jf3f8v7
 sources:
 - document_id: 1m221y20
   url: http://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1
@@ -33,7 +44,16 @@ sources:
   captured_at: '2014-12-04 00:33:09+00'
   capture_id: 115113
   wayback_url: https://web.archive.org/web/20141204003309id_/http://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1
-source_selection: The catalog's primary source rendered.
+- document_id: 4jf3f8v7
+  url: https://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1_2
+  page_key: magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1_2
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 20:15:32+00'
+  capture_id: 115117
+  wayback_url: https://web.archive.org/web/20220811201532id_/https://magic.wizards.com/en/MTGO/articles/archive/qualify-pro-tour-dragons-tarkir-2014-12-1_2
+  sha256: 0ac060783dfc402e92854a198a25d2bbdb8f125c71370082c2f968dfc85c8c1b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1m221y20
   capture_id: 115113

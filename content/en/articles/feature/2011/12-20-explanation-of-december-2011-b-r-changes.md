@@ -69,7 +69,7 @@ archive_source:
   sha256: d59d129792fcbbcbb54c7886d18050fa25be39997b8abb83aaeadfdbce1ca9e2
 render_recovery: []
 ---
-*In reference to the [December 20, 2011, Banned and Restricted Announcement](/en/articles/feature/2011/12-20-december-20-2011-dci-banned-restricted-list-announcement-2).*
+*In reference to the [December 20, 2011, Banned and Restricted Announcement](/en/articles/feature/2011/12-20-december-20-2011-dci-banned-restricted-list-announcement).*
 
 ### Modern
 

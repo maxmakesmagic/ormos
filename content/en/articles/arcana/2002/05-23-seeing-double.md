@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:19:30+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - h0rytqcj
 sources:
 - document_id: c4q0av6f
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/101
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:19:30+00'
   capture_id: 1847933
   wayback_url: https://web.archive.org/web/20080503181930id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/101
-source_selection: The catalog's primary source rendered.
+- document_id: h0rytqcj
+  url: https://magic.wizards.com/en/articles/archive/arcana/seeing-double-2002-05-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/seeing-double-2002-05-23
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 09:57:06+00'
+  capture_id: 191386
+  wayback_url: https://web.archive.org/web/20220519095706id_/https://magic.wizards.com/en/articles/archive/arcana/seeing-double-2002-05-23
+  sha256: ee363df3477f1fa67695757f0de6baa45498c2776dfcf1de1a8d65eb63f7a464
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: c4q0av6f
   capture_id: 1847933
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-"The Advocates, called the 'regrowers' in playtesting, revolve around cooperation. So it's only fitting that their art reflect that as well. Each Advocate has two main figures in its art: the Advocate itself in the foreground and a helper in the background. But did you notice that each Advocate illustration has one green and one white figure? For example, the Shieldmage Advocate himself is a Cleric, and his partner is a Druid. Spurnmage Advocate is a Nomad, and he's assisted by a Centaur. The idea is that you're forming a temporary alliance with someone else in order to get what you want, and since the Advocates only appear in green and white, the partnerships were made to match."
+"The Advocates, called the 'regrowers' in playtesting, revolve around cooperation. So it's only fitting that their art reflect that as well. Each Advocate has two main figures in its art: the Advocate itself in the foreground and a helper in the background. But did you notice that each Advocate illustration has one green and one white figure? For example, the [Shieldmage Advocate](https://web.archive.org/web/20020523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate) himself is a Cleric, and his partner is a Druid. [Spurnmage Advocate](https://web.archive.org/web/20020523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spurnmage+Advocate) is a Nomad, and he's assisted by a Centaur. The idea is that you're forming a temporary alliance with someone else in order to get what you want, and since the Advocates only appear in green and white, the partnerships were made to match."
 
 ![Advocates](https://i.ormos.uk/36/83/368336363bc528cc4ad03350d625e0b211cdc91bf2cbce35d473c6bb8fb30420.jpg)![Judgment Player's Guide](https://i.ormos.uk/02/d4/02d4e7499611b0815df105cb4cecf8ff075ccc40ca571c9daf644cd723690c03.jpg)
 

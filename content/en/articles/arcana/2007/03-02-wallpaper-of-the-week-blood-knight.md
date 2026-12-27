@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:14:48+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - c1c8gmsc
 sources:
 - document_id: 5bqedhja
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1282
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-07-05 18:33:19+00'
   capture_id: 1852806
   wayback_url: https://web.archive.org/web/20080705183319id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1282
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: c1c8gmsc
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-blood-knight-2007-03-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-blood-knight-2007-03-02
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 11:31:51+00'
+  capture_id: 219452
+  wayback_url: https://web.archive.org/web/20211204113151id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-blood-knight-2007-03-02
+  sha256: a0d3799d47ec57a34415850c788fe7486fdc99a1ce3db5a49240caa94fe40d50
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 5bqedhja
   capture_id: 1852806
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Matt Cavotta's **Blood Knight** from the *Planar Chaos* set. Enjoy.
+This week's desktop wallpaper is Matt Cavotta's **[Blood Knight](https://web.archive.org/web/20070302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Knight)** from the *Planar Chaos* set. Enjoy.
 
   
 

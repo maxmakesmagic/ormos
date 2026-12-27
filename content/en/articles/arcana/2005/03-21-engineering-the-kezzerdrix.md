@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/engineering-kezzerdrix-2005-03-21
     captured_at: '2020-11-01 13:35:57+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - ne1qprbr
 sources:
 - document_id: 5esdn2k6
   url: https://magic.wizards.com/en/articles/archive/engineering-kezzerdrix-2005-03-21
@@ -42,7 +44,16 @@ sources:
   captured_at: '2020-11-01 13:35:57+00'
   capture_id: 305474
   wayback_url: https://web.archive.org/web/20201101133557id_/https://magic.wizards.com/en/articles/archive/engineering-kezzerdrix-2005-03-21
-source_selection: The catalog's primary source rendered.
+- document_id: ne1qprbr
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/781
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/781
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:25:40+00'
+  capture_id: 1904959
+  wayback_url: https://web.archive.org/web/20080503202540id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/781
+  sha256: ea6061f6ef9bc209cb5b8e4b796ff1fc4f16fec981333590841cc5f4e05b2dc3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5esdn2k6
   capture_id: 305474

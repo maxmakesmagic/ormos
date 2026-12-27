@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:33:15+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 2peb5jzc
 sources:
 - document_id: 1em2285z
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/12
@@ -50,55 +52,30 @@ sources:
   captured_at: '2008-05-03 18:33:15+00'
   capture_id: 1851341
   wayback_url: https://web.archive.org/web/20080503183315id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/12
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1em2285z
-  capture_id: 1851341
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/12
-  wayback_url: https://web.archive.org/web/20080503183315id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/12
-  captured_at: '2008-05-03 18:33:15+00'
-  template: classic_asp
   sha256: c41dd77ea756f669ad4676a0f1bb62b70bfcbd8eef0f777d22236b0dab564f89
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Erhnam_Djinn')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Erhnam Djinn
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Armageddon')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Armageddon
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Black_Vise')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Black Vise
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Balance')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Balance
-  occurrences: 1
+- document_id: 2peb5jzc
+  url: https://magic.wizards.com/en/articles/archive/arcana/deck-flashback-2002-01-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/deck-flashback-2002-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 01:03:28+00'
+  capture_id: 158054
+  wayback_url: https://web.archive.org/web/20220528010328id_/https://magic.wizards.com/en/articles/archive/arcana/deck-flashback-2002-01-18
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 2peb5jzc
+  capture_id: 158054
+  url: https://magic.wizards.com/en/articles/archive/arcana/deck-flashback-2002-01-18
+  wayback_url: https://web.archive.org/web/20220528010328id_/https://magic.wizards.com/en/articles/archive/arcana/deck-flashback-2002-01-18
+  captured_at: '2022-05-28 01:03:28+00'
+  template: drupal
+  sha256: be88a73772cb14e5050120829c13ebe25640e96fff5ee5c60b517ea52a44b69e
+render_recovery: []
 ---
-* * *
+In honor of France's Farid Meranghi winning [Pro Tour - San Diego](https://web.archive.org/web/20020118000000/http://archive.wizards.com/sideboard//event.asp?event=PTSD02), we present a real blast from the past.
 
-In honor of France's Farid Meranghi winning [Pro Tour - San Diego](https://web.archive.org/web/20020118000000/http://www.wizards.com/sideboard//event.asp?event=PTSD02), we present a real blast from the past.
+France's Bertrand Lestree piloted a green/white [Erhnam Djinn](https://web.archive.org/web/20020118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn)/[Armageddon](https://web.archive.org/web/20020118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon) deck to a second-place finish in the very first Pro Tour in 1996, back in the day when [Black Vise](https://web.archive.org/web/20020118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Vise) and [Balance](https://web.archive.org/web/20020118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance) were legal in Type 2 tournaments. Here is his actual decklist:
 
-France's Bertrand Lestree piloted a green/white Erhnam Djinn/Armageddon deck to a second-place finish in the very first Pro Tour in 1996, back in the day when Black Vise and Balance were legal in Type 2 tournaments. Here is his actual decklist:
-
-![Lestree's Deck](https://i.ormos.uk/f2/25/f225c92547b1e37b63271fe45261c71258990c41dc754825b8345174e5bf6626.jpg "Lestree's Deck")
+![Lestree's Deck](https://i.ormos.uk/f2/25/f225c92547b1e37b63271fe45261c71258990c41dc754825b8345174e5bf6626.jpg)
 
 It took six years for Meranghi to avenge Lestree's loss and finally capture a Pro Tour title for France.

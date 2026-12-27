@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:29:48+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - n91mv4wy
 sources:
 - document_id: 6bnvk08y
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1154
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:29:48+00'
   capture_id: 1850684
   wayback_url: https://web.archive.org/web/20080503182948id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1154
-source_selection: The catalog's primary source rendered.
+- document_id: n91mv4wy
+  url: https://magic.wizards.com/en/articles/archive/arcana/portfolio-lotus-2006-08-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/portfolio-lotus-2006-08-31
+  lang: en
+  template: drupal
+  captured_at: '2021-12-08 19:24:41+00'
+  capture_id: 188460
+  wayback_url: https://web.archive.org/web/20211208192441id_/https://magic.wizards.com/en/articles/archive/arcana/portfolio-lotus-2006-08-31
+  sha256: b962112567fed14b3157f9d3236d3ea401d3668b12f57870cdcb1a621717a5f3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6bnvk08y
   capture_id: 1850684
@@ -123,33 +134,33 @@ render_recovery:
 
 > <figure class="card-frame"><a><img alt="Black Lotus" src="https://i.ormos.uk/60/ac/60ac2d1616996ec5f1174f85d5040611e084b49ca3c1de4d1514bf329dd4b882.jpg"></a></figure>
 > 
-> *“Hard to imagine,” mused Hanna, stroking the petal, “such a lovely flower inspiring such greed.”* (Lotus Petal)
+> *“Hard to imagine,” mused Hanna, stroking the petal, “such a lovely flower inspiring such greed.”* ([Lotus Petal](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal))
 
-It's not really that hard to imagine, Hanna. Powerful cards break the rules of **Magic** all the time, but way back in **Magic's** first set, Black Lotus didn't just break the rules—it ripped them into little pieces like so many plucked petals.
+It's not really that hard to imagine, Hanna. Powerful cards break the rules of **Magic** all the time, but way back in **Magic's** first set, [Black Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) didn't just break the rules—it ripped them into little pieces like so many plucked petals.
 
 R&D exercises a little more caution with mana-for-free nowadays, but that doesn't mean that **Magic** is out of the lotus trade. Oh, no. Today we take a look at the cards and art associated with this famous flower.
 
-The very word “Lotus” has an almost supernatural gravity in **Magic**. When John Avon painted a field of lotus flowers for the *Weatherlight* set's Lotus Vale, he took care to deliver the same sense of respect and awe. See that seed-pod in the center of each bloom? You'll see that a lot.
+The very word “Lotus” has an almost supernatural gravity in **Magic**. When John Avon painted a field of lotus flowers for the *Weatherlight* set's [Lotus Vale](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale), he took care to deliver the same sense of respect and awe. See that seed-pod in the center of each bloom? You'll see that a lot.
 
   
   
 
 ![Lotus_Vale_640](https://i.ormos.uk/66/21/662110dfdf5f65c0d2b2acfb7d8b4f46b1164f85bfa7bd92981acab829892367.jpg)  
-*Lotus Vale art by John Avon*
+*[Lotus Vale](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Vale) art by John Avon*
 
-*Unglued* and *Unhinged* both had “bigger and better Lotus” gags in them. Who could resist making a card *better* than the legendary Black Lotus? Of course, one of them you have to tear up to get that mana out and the other costs 15, but the original is pretty hard to top.
+*Unglued* and *Unhinged* both had “bigger and better Lotus” gags in them. Who could resist making a card *better* than the legendary [Black Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)? Of course, one of them you have to tear up to get that mana out and the other costs 15, but the original is pretty hard to top.
 
 <table><tbody><tr><td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td>&#10;<td><a><img alt="Blacker Lotus" src="https://i.ormos.uk/b6/b0/b6b0c87be7e3ef9a9841ab8efcb328890d684bdf76bd048c38b3778b0c3438dd.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td><img alt="" src="https://i.ormos.uk/31/95/3195115cfd94e9463f37f598934c9439e674438b5bba16c806b335fbbbc8d886.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/34/94/3494c9dc026e3f3cce5d6ea8c010c6bb2b84ae5976aa969b7cdbcfbc9fc8d914.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/56/48/5648f6371b9647c7c63bd2dd1a71c0bbc2e4a23ce971bbcb42cc4e8a1938dad0.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/b3/e9/b3e958fa3109de31466be13eab35179efbe6b639829f2c003a2d233e772d952a.jpg"></td>&#10;<td><a><img alt="Mox Lotus" src="https://i.ormos.uk/b2/61/b261fae81203281a370e6c925da994c84abbb036f250d7ffded1fbe36607a379.jpg"></a></td>&#10;<td><img alt="" src="https://i.ormos.uk/cd/6d/cd6d80951604fb08c7416365a2bb6ea3b0bb910976077d5a66c8535e5dee6d36.jpg"></td>&#10;</tr>&#10;<tr>&#10;<td><img alt="" src="https://i.ormos.uk/f3/1f/f31f35b5d5300a1ec10b44749db0dfbe26e3ac54cdf84c80f6b4890973ebb00d.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/bf/b4/bfb41c09e490e02bf76b23852b58c9ae4d5327dfeae2cab5999f41c778fe7319.jpg"></td>&#10;<td><img alt="" src="https://i.ormos.uk/dc/74/dc7470aa7bd4cb03b3dec76b75229878ced26790c1265092cb5e5ef4e419724d.jpg"></td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-Take a look at Randy Gallegos's Lotus Blossom. The morning light of a Tolaria valley puts a coppery cast on the petals—a neat effect on this *Urza's Saga* iteration of the mana-generating artifact.
+Take a look at Randy Gallegos's [Lotus Blossom](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Blossom). The morning light of a Tolaria valley puts a coppery cast on the petals—a neat effect on this *Urza's Saga* iteration of the mana-generating artifact.
 
 ![Lotus_Blossom_640](https://i.ormos.uk/3b/61/3b61399b0ec9e2cb5acf69c52fbaeece14b3e757b8ffff5c2b6797decda1451e.jpg)  
-*Lotus Blossom art by Randy Gallegos*
+*[Lotus Blossom](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Blossom) art by Randy Gallegos*
 
-Martina Pilcerova's Gilded Lotus takes the artifact-lotus a step further. This is how a mana-flower looks when grown on the metal plane of *Mirrodin*.
+Martina Pilcerova's [Gilded Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) takes the artifact-lotus a step further. This is how a mana-flower looks when grown on the metal plane of *Mirrodin*.
 
 ![Gilded_Lotus_640](https://i.ormos.uk/61/25/6125badc5e4c88ae7ca093909327484c30ed9387f9e4f07b1f3a5b3bb507f200.jpg)  
-*Gilded Lotus art by Martina Pilcerova*
+*[Gilded Lotus](https://web.archive.org/web/20060831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilded+Lotus) art by Martina Pilcerova*
 
 Lotuses aren't common—but their petals were back in *Tempest*. And when *Invasion* got a 4/4 flyer with five-color mana generation abilities—well, the flavor text explains it all.
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:59:44+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - v18j0r9j
 sources:
 - document_id: t3wav2hc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/211
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:59:44+00'
   capture_id: 1865638
   wayback_url: https://web.archive.org/web/20080503185944id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/211
-source_selection: The catalog's primary source rendered.
+- document_id: v18j0r9j
+  url: https://magic.wizards.com/en/articles/archive/arcana/clone-art-2002-10-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/clone-art-2002-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 00:17:26+00'
+  capture_id: 154871
+  wayback_url: https://web.archive.org/web/20220626001726id_/https://magic.wizards.com/en/articles/archive/arcana/clone-art-2002-10-23
+  sha256: cf1661dd4d5fe1ea8dc4042d7e6d7607b9d957187945f90f92eb75ad8e059449
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: t3wav2hc
   capture_id: 1865638
@@ -102,19 +113,19 @@ render_recovery:
 ---
 * * *
 
-We discussed the card Clone and its new art in a [previous article](/en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones-2), but it's worth another look, especially if you weren't around when Clone was in print the first time.
+We discussed the card [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and its new art in a [previous article](/en/articles/uncommonknowledge/2002/09-18-attack-of-the-clones-2), but it's worth another look, especially if you weren't around when [Clone](https://web.archive.org/web/20021023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=clone) was in print the first time.
 
-Julie Baroh's Clone, from Alpha, was an interesting piece rendered in colored pencil that showed two soldiers staring at each other, not sure what to make of one another. Over time, it became one of the more recognizable **Magic** pieces. Carl Critchlow reiterpreted it (using paint) for the reprint of Clone in *Onslaught*. Same beach, same clothes, same soldiers, except they now brandish crossbows and look slightly more irritated. A fine homage to the original.
+Julie Baroh's [Clone](https://web.archive.org/web/20021023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=clone), from Alpha, was an interesting piece rendered in colored pencil that showed two soldiers staring at each other, not sure what to make of one another. Over time, it became one of the more recognizable **Magic** pieces. Carl Critchlow reiterpreted it (using paint) for the reprint of [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) in *Onslaught*. Same beach, same clothes, same soldiers, except they now brandish crossbows and look slightly more irritated. A fine homage to the original.
 
 ![Cloning Clone](https://i.ormos.uk/cd/a3/cda357ab0f37d7228ffad38b19de76c42fbbd9501693f06991be0d77f95440ca.jpg)
 
 ![Morphling](https://i.ormos.uk/52/5e/525e7d976e3ca0f6289774813feef2c2d70ba72ef55fbcd9ce9dd3178f6e3504.jpg)
 
-Another well-know piece of art, Morphling by rk post, is similar in appearance to Clone, even though it isn't a "copy" card per se. Morphling was actually designed to be a sort of "rules-friendly" Clone - a card that could simulate other creatures without actually copying them. That's why the art is similar to Clone's.
+Another well-know piece of art, [Morphling](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) by rk post, is similar in appearance to [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), even though it isn't a "copy" card per se. [Morphling](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling) was actually designed to be a sort of "rules-friendly" [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) - a card that could simulate other creatures without actually copying them. That's why the art is similar to [Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)'s.
 
   
   
 
-Two other blue cards use mirror image art: Quinton Hoover's Vesuvan Doppelganger from Alpha (Clone's big sister), and it's mild-mannered descendent, Greg Staples' Shifty Doppelganger from *Odyssey*.
+Two other blue cards use mirror image art: Quinton Hoover's [Vesuvan Doppelganger](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Doppelganger) from Alpha ([Clone](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)'s big sister), and it's mild-mannered descendent, Greg Staples' [Shifty Doppelganger](https://web.archive.org/web/20021023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifty+Doppelganger) from *Odyssey*.
 
 ![Vesuvan and Shifty Doppelgangers](https://i.ormos.uk/77/6f/776f10b42324ecb6d36fee2765940efe6d4004ec9a4fe2e965b2ca25f105303c.jpg)

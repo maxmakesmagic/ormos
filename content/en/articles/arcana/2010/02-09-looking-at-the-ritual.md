@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-04-15 07:29:33+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - k7xp262q
 sources:
 - document_id: 9bhepfqt
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/382
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-04-15 07:29:33+00'
   capture_id: 358105
   wayback_url: https://web.archive.org/web/20100415072933id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/382
-source_selection: The catalog's primary source rendered.
+- document_id: k7xp262q
+  url: https://magic.wizards.com/en/articles/archive/arcana/looking-ritual-2010-02-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/looking-ritual-2010-02-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 01:51:38+00'
+  capture_id: 173689
+  wayback_url: https://web.archive.org/web/20211201015138id_/https://magic.wizards.com/en/articles/archive/arcana/looking-ritual-2010-02-09
+  sha256: 2316a1682ab8475cefa33d50e8350876fb1b809829e0aa53afce2b0b6e8d7a7b
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 9bhepfqt
   capture_id: 358105
@@ -69,7 +80,7 @@ render_recovery:
   - Bloodhusk Ritualist
   occurrences: 3
 ---
-Behold! The fearsome Bloodhusk Ritualist!
+Behold! The fearsome [Bloodhusk Ritualist](https://web.archive.org/web/20100209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhusk+Ritualist)!
 
   
 
@@ -79,4 +90,4 @@ If you're wondering how to perform a bloodhusk ritual in the privacy of your own
 
 ![](http://www.wizards.com/mtg/images/daily/arcana/382_ritualist.jpg) 
 
-Bloodhusk Ritualist | Art by [Daarken](https://web.archive.org/web/20100209000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])
+[Bloodhusk Ritualist](https://web.archive.org/web/20100209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodhusk+Ritualist) | Art by [Daarken](https://web.archive.org/web/20100209000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22daarken%22])

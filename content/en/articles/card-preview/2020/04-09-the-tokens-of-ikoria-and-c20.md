@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-ikoria-and-c20-2020-04-09
     captured_at: '2022-05-26 18:09:59+00'
     rule: url.article_section
+  duplicate_sources:
+  - khjadxc0
 sources:
 - document_id: bdqwb2dv
   url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-ikoria-and-c20-2020-04-09
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-05-26 18:09:59+00'
   capture_id: 266187
   wayback_url: https://web.archive.org/web/20220526180959id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-ikoria-and-c20-2020-04-09
-source_selection: The catalog's primary source rendered.
+- document_id: khjadxc0
+  url: https://magic.wizards.com/en/news/card-preview/tokens-ikoria-and-c20-2020-04-09
+  page_key: magic.wizards.com/en/news/card-preview/tokens-ikoria-and-c20-2020-04-09
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:24:59+00'
+  capture_id: 164022
+  wayback_url: https://web.archive.org/web/20240518022459id_/https://magic.wizards.com/en/news/card-preview/tokens-ikoria-and-c20-2020-04-09
+  sha256: eb8e8c2897b7b5c33c6b22990de934d844a936ccbe8c3c7dcf83c6bf82f0470f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bdqwb2dv
   capture_id: 266187

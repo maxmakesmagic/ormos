@@ -68,7 +68,7 @@ The theme week for December 16-20, 2002 was "*Tempest* Week".
 ### Monday
 
 *   **Making Magic: [In a Teapot](/en/articles/makingmagic/2002/12-16-in-a-teapot)**, by Mark Rosewater. Design stories about individual *Tempest* cards.
-*   **Arcana: [Jinxed Items](/en/articles/arcana/2002/12-16-jinxed-items-2)**. The cycle that became [Jinxed Idol](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Idol), [Jinxed Ring](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Ring), and ... [Null Brooch](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Brooch)?
+*   **Arcana: [Jinxed Items](/en/articles/arcana/2002/12-16-jinxed-items)**. The cycle that became [Jinxed Idol](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Idol), [Jinxed Ring](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jinxed+Ring), and ... [Null Brooch](https://web.archive.org/web/20021216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Null+Brooch)?
 
 ### Tuesday
 

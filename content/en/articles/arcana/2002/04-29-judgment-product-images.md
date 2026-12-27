@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-03-08 19:16:19+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - y1sfaq30
 sources:
 - document_id: 67qfqjpg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/83
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-03-04 14:17:27+00'
   capture_id: 1906102
   wayback_url: https://web.archive.org/web/20080304141727id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/83
-source_selection: The catalog's primary source rendered.
+- document_id: y1sfaq30
+  url: https://magic.wizards.com/en/articles/archive/arcana/judgment-product-images-2002-04-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/judgment-product-images-2002-04-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 10:59:10+00'
+  capture_id: 172741
+  wayback_url: https://web.archive.org/web/20220117105910id_/https://magic.wizards.com/en/articles/archive/arcana/judgment-product-images-2002-04-29
+  sha256: 78a09f064aab54640b7cf05b058cd6735e5f85eb02ccecbed2b3a10cc82fad3e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 67qfqjpg
   capture_id: 762153

@@ -87,7 +87,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6b/1a/6b1a9b86431d7eaeec5a8707c2ccd0e10f6ca62a8f13b46c897d0015290ece54.png)
 
-This is the third of three Planeswalker's Guides for the world of Theros and the eponymous first expansion set there. Catch up on the gods of Theros with [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) and poleis of Theros with [Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2).
+This is the third of three Planeswalker's Guides for the world of Theros and the eponymous first expansion set there. Catch up on the gods of Theros with [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) and poleis of Theros with [Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2).
 
 ### NONHUMAN CREATURES
 

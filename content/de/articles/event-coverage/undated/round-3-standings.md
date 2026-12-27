@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-11
     captured_at: '2022-05-21 05:40:25+00'
     rule: meta.og_title
+  duplicate_sources:
+  - 5d51aw28
 sources:
 - document_id: 0w1dqg6m
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-11
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 05:40:25+00'
   capture_id: 527704
   wayback_url: https://web.archive.org/web/20220521054025id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: 5d51aw28
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-4
+  lang: de
+  template: drupal
+  captured_at: '2022-05-17 18:28:25+00'
+  capture_id: 527724
+  wayback_url: https://web.archive.org/web/20220517182825id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-standings-2000-01-01-4
+  sha256: ed1ea5829ca692ec05e3554d7a2f95b635066c5dc5e11d342eb7247dd46a61bc
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0w1dqg6m
   capture_id: 527704

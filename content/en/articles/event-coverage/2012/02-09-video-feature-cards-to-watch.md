@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09-0
     captured_at: '2022-06-25 18:24:29+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - nt7ex5pg
 sources:
 - document_id: 6y0e2gdd
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-06-25 18:24:29+00'
   capture_id: 596760
   wayback_url: https://web.archive.org/web/20220625182429id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09-0
-source_selection: The catalog's primary source rendered.
+- document_id: nt7ex5pg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09
+  lang: en
+  template: drupal
+  captured_at: '2022-08-15 09:45:12+00'
+  capture_id: 596757
+  wayback_url: https://web.archive.org/web/20220815094512id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-cards-watch-2012-02-09
+  sha256: a9385f32d27c0da5055ed16d1e002b34abc60648d55dac44173e467bdd0de1d1
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6y0e2gdd
   capture_id: 596760

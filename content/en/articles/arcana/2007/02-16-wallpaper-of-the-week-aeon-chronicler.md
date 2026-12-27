@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 18:08:19+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - svjb8r86
 sources:
 - document_id: 0r86mvt9
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1272
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-12 00:07:35+00'
   capture_id: 1852629
   wayback_url: https://web.archive.org/web/20080612000735id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1272
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: svjb8r86
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-aeon-chronicler-2007-02-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-aeon-chronicler-2007-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 18:27:16+00'
+  capture_id: 219375
+  wayback_url: https://web.archive.org/web/20211201182716id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-aeon-chronicler-2007-02-16
+  sha256: a86efe203d788464e8867fbeaabffd163704536f4047c77255fa8f14cf19d2ac
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 0r86mvt9
   capture_id: 1852629
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Dan Dos Santos' **Aeon Chronicler** from the *Planar Chaos* set. Enjoy.
+This week's desktop wallpaper is Dan Dos Santos' **[Aeon Chronicler](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler)** from the *Planar Chaos* set. Enjoy.
 
   
 

@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-10-08 09:34:25+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gqjbp1y9
 sources:
 - document_id: 891kn2w0
   url: https://magic.wizards.com//en/articles/archive/feature/unfinity-release-notes-2022-10-07
@@ -77,7 +79,16 @@ sources:
   captured_at: '2022-10-07 16:29:31+00'
   capture_id: 687974
   wayback_url: https://web.archive.org/web/20221007162931id_/https://magic.wizards.com/en/articles/archive/feature/unfinity-release-notes-2022-10-07?s
-source_selection: The catalog's primary source rendered.
+- document_id: gqjbp1y9
+  url: https://magic.wizards.com/en/news/feature/unfinity-release-notes-2022-10-07
+  page_key: magic.wizards.com/en/news/feature/unfinity-release-notes-2022-10-07
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:31:21+00'
+  capture_id: 194907
+  wayback_url: https://web.archive.org/web/20240518013121id_/https://magic.wizards.com/en/news/feature/unfinity-release-notes-2022-10-07
+  sha256: 36527bb01a124afe868e0951b69a2ba8af1bd90e0e9143e318b2a06cf3027513
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 891kn2w0
   capture_id: 687970

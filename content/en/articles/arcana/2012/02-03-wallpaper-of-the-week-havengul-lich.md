@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 12:48:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rszzbjcb
 sources:
 - document_id: 0wvc175q
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-havengul-lich-2012-02-03
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 12:48:52+00'
   capture_id: 219557
   wayback_url: https://web.archive.org/web/20220705124852id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-havengul-lich-2012-02-03
-source_selection: The catalog's primary source rendered.
+- document_id: rszzbjcb
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/900
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/900
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:47:45+00'
+  capture_id: 377253
+  wayback_url: https://web.archive.org/web/20130905214745id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/900
+  sha256: ffa3ec1ebf6b2b748a0f2e8678e7f64c3d797bbbd5a6b033dfd3962f3193ad00
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0wvc175q
   capture_id: 219557

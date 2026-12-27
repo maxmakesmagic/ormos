@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 08:44:20+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - evzde66r
 sources:
 - document_id: 3bbr1dab
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-onakke-catacomb-2012-05-25
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-25 08:44:20+00'
   capture_id: 219652
   wayback_url: https://web.archive.org/web/20220625084420id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-onakke-catacomb-2012-05-25
-source_selection: The catalog's primary source rendered.
+- document_id: evzde66r
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/980
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/980
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:21:54+00'
+  capture_id: 378879
+  wayback_url: https://web.archive.org/web/20130905232154id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/980
+  sha256: 350d8a05a5303705f5bc2c24aeecfab45cbc4dce2a2784765bd15fad6427a01c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3bbr1dab
   capture_id: 219652

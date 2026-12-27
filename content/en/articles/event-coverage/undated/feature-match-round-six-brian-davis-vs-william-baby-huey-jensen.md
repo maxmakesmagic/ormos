@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-20-0
     captured_at: '2022-05-20 14:48:19+00'
     rule: meta.og_title
+  duplicate_sources:
+  - xmk3f4dg
 sources:
 - document_id: fvktg9gj
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-20-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-20 14:48:19+00'
   capture_id: 350018
   wayback_url: https://web.archive.org/web/20220520144819id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-20-0
-source_selection: The catalog's primary source rendered.
+- document_id: xmk3f4dg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-2000
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-2000
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 11:08:28+00'
+  capture_id: 350020
+  wayback_url: https://web.archive.org/web/20220518110828id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-six-brian-davis-vs-william-baby-huey-jensen-2000
+  sha256: 95f52448fc2b3a051d04a4ebd6c1aa6718191f446eee874acabf8ef40f1097f4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fvktg9gj
   capture_id: 350018

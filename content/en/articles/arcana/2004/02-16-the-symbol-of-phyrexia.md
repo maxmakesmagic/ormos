@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-10-26 02:16:24+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - dr3w8s2a
 sources:
 - document_id: btn4gsqj
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/503
@@ -58,7 +60,16 @@ sources:
   captured_at: '2005-02-18 23:58:57+00'
   capture_id: 1889946
   wayback_url: https://web.archive.org/web/20050218235857id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/503,,ja
-source_selection: The catalog's primary source rendered.
+- document_id: dr3w8s2a
+  url: https://magic.wizards.com/en/articles/archive/arcana/symbol-phyrexia-2004-02-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/symbol-phyrexia-2004-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 23:29:48+00'
+  capture_id: 215648
+  wayback_url: https://web.archive.org/web/20211203232948id_/https://magic.wizards.com/en/articles/archive/arcana/symbol-phyrexia-2004-02-16
+  sha256: 30585eb0e9a745ce8cac155caffa26f16a9f7606241e04fbafbdfdd6f843b696
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: btn4gsqj
   capture_id: 755961
@@ -85,8 +96,8 @@ As we saw in an [earlier Arcana](/en/articles/arcana/2004/01-20-the-thran-symbol
 
   
 
-![Order of Yawgmoth from Urza's Saga](https://i.ormos.uk/8f/db/8fdb366d9394de2e4e3a9bed07695ef427ca0d444a51e981f1ad694171bfbe58.jpg) **Left:** *Urza's Saga's* Order of Yawgmoth 
+![Order of Yawgmoth from Urza's Saga](https://i.ormos.uk/8f/db/8fdb366d9394de2e4e3a9bed07695ef427ca0d444a51e981f1ad694171bfbe58.jpg) **Left:** *Urza's Saga's* [Order of Yawgmoth](https://web.archive.org/web/20040216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+Yawgmoth)
 
   
 
-![Yawgmoth's Edict from Seventh Edition](https://i.ormos.uk/05/d7/05d7ea5a85a2cee576a4f2abb0e1d368b035547b9f4dfc4e705be1ecc912c914.jpg) **Right:** *Seventh Edition's* Yawgmoth's Edict
+![Yawgmoth's Edict from Seventh Edition](https://i.ormos.uk/05/d7/05d7ea5a85a2cee576a4f2abb0e1d368b035547b9f4dfc4e705be1ecc912c914.jpg) **Right:** *Seventh Edition's* [Yawgmoth's Edict](https://web.archive.org/web/20040216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yawgmoth%2527s%2BEdict)

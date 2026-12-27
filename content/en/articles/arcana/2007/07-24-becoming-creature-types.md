@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:45:16+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - p1hstt83
 sources:
 - document_id: b8pb2daq
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1382
@@ -50,152 +52,38 @@ sources:
   captured_at: '2008-05-03 18:45:16+00'
   capture_id: 1855618
   wayback_url: https://web.archive.org/web/20080503184516id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1382
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: b8pb2daq
-  capture_id: 1855618
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1382
-  wayback_url: https://web.archive.org/web/20080503184516id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1382
-  captured_at: '2008-05-03 18:45:16+00'
-  template: classic_asp
   sha256: c5e3f23f5368c7f0b9e06fd3c238eb32d51c4f63463f956b6cf226b8d9d3ef2f
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Treetop_Village')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Treetop Village
-  occurrences: 3
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Forbidding_Watchtower')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Forbidding Watchtower
-  occurrences: 2
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Mobilization')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Mobilization
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Field_Marshal')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Field Marshal
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Faerie_Conclave')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Faerie Conclave
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Faerie_Noble')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Faerie Noble
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Spawning_Pool')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Spawning Pool
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Coat_of_Arms')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Coat of Arms
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Drudge_Spell')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Drudge Spell
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Ghitu_Encampment')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Ghitu Encampment
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Lovisa_Coldeyes')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Lovisa Coldeyes
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sosuke,_Son_of_Seshiro')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sosuke, Son of Seshiro
-  occurrences: 1
-- code: unsupported_link
-  element: a
-  target: javascript:autoCardWindow2('Treetop_Village','GU')
-  reason: The archived link runs JavaScript. The preview kept its text.
-  labels:
-  - Treetop Village
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('treetop_village')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Chimeric_Staff')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Chimeric Staff
-  occurrences: 1
+- document_id: p1hstt83
+  url: https://magic.wizards.com/en/articles/archive/becoming-creature-types-2007-07-24
+  page_key: magic.wizards.com/en/articles/archive/becoming-creature-types-2007-07-24
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 03:26:00+00'
+  capture_id: 226212
+  wayback_url: https://web.archive.org/web/20211203032600id_/https://magic.wizards.com/en/articles/archive/becoming-creature-types-2007-07-24
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: p1hstt83
+  capture_id: 226212
+  url: https://magic.wizards.com/en/articles/archive/becoming-creature-types-2007-07-24
+  wayback_url: https://web.archive.org/web/20211203032600id_/https://magic.wizards.com/en/articles/archive/becoming-creature-types-2007-07-24
+  captured_at: '2021-12-03 03:26:00+00'
+  template: drupal
+  sha256: c338609243fbb9e77c443d78e71417e0de2abc7fc5db3e3f922d0cc1fc401a57
+render_recovery: []
 ---
-* * *
+As you may have noticed on the *Tenth Edition* "man-lands," creature types are showing up in places where they haven't before.
 
-As you may have noticed on the *Tenth Edition* "man-lands," creature types are showing up in places where they haven't before. 
-
-<figure class="card-frame"><a><img alt="Treetop Village" src="https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg"></a></figure>
+![Treetop Village](https://i.ormos.uk/da/9a/da9afaaa00beb5a9a51b710660bc6b7259170d236599582ee2ccc5579bd51b18.jpg)
 
 When these lands animate, they become creatures—and creatures, the philosophy goes, should have creature types.
 
-<figure class="card-frame"><a><img alt="Forbidding Watchtower" src="https://i.ormos.uk/1c/85/1c85cdae7906b2f4a19bff18c8ab46771cab4019273cb2323a747b4e2dde17f6.jpg"></a></figure>
+![Forbidding Watchtower](https://i.ormos.uk/1c/85/1c85cdae7906b2f4a19bff18c8ab46771cab4019273cb2323a747b4e2dde17f6.jpg)
 
-Forbidding Watchtower, as a fortress full of soldiers, gains the creature type Soldier, and can reap benefits from Mobilization and Field Marshal. Faerie Conclave, logically enough, becomes a Faerie—finally a reasonable card to include in your Faerie Noble deck. Spawning Pool spawns a Skeleton, which matches **Magic**'s mechanical pattern of so many 1/1 black regenerating creatures being Skeletons, and might matter if you have a Coat of Arms in play and are building a Drudge Spell army. Ghitu Encampment, as the base camp of the rugged mountain warriors known as the Ghitu, becomes a Warrior—pumpable with Lovisa Coldeyes and a reasonably powerful combo with Sosuke, Son of Seshiro.
+[Forbidding Watchtower](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidding+Watchtower), as a fortress full of soldiers, gains the creature type Soldier, and can reap benefits from [Mobilization](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mobilization) and [Field Marshal](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Field+Marshal). [Faerie Conclave](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave), logically enough, becomes a Faerie—finally a reasonable card to include in your [Faerie Noble](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Noble) deck. [Spawning Pool](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spawning+Pool) spawns a Skeleton, which matches **Magic**'s mechanical pattern of so many 1/1 black regenerating creatures being Skeletons, and might matter if you have a [Coat of Arms](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) in play and are building a [Drudge Spell](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drudge+Spell) army. [Ghitu Encampment](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Encampment), as the base camp of the rugged mountain warriors known as the Ghitu, becomes a Warrior—pumpable with [Lovisa Coldeyes](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lovisa+Coldeyes) and a reasonably powerful combo with [Sosuke, Son of Seshiro](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro).
 
-So, why does Treetop Village become an Ape? Because the card depicts Yavimaya, a forest and valley where a race of sentient apes once made their home, and because the first printing of Treetop Village showed these apes inhabiting the village back in *Urza's Legacy*. (See also cards like Gorilla Pack or Yavimaya Wurm for more flavor text relevant to these apes.) 
+So, why does [Treetop Village](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) become an Ape? Because the card depicts Yavimaya, a forest and valley where a race of sentient apes once made their home, and because the first printing of [Treetop Village](https://web.archive.org/web/20070724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) showed these apes inhabiting the village back in *Urza's Legacy*. (See also cards like Gorilla Pack or Yavimaya Wurm for more flavor text relevant to these apes.)
 
-  
-  
+[![treetop village](https://i.ormos.uk/98/35/98357ba3ad75334480856ca5dabd65e19c2fd49daee4e66edc469b997531cc60.jpg)](https://web.archive.org/web/20070724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=treetop%2Bvillage) *Tenth Edition [Treetop Village](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Village) art by Rob Alexander*
 
-![treetop_village_640](https://i.ormos.uk/98/35/98357ba3ad75334480856ca5dabd65e19c2fd49daee4e66edc469b997531cc60.jpg)  
-*Tenth Edition Treetop Village art by Rob Alexander*
-
-There's another noncreature card in *Tenth Edition* that gains a creature type when it activates: Chimeric Staff, which becomes a Construct when you pour mana into it.
+There's another noncreature card in *Tenth Edition* that gains a creature type when it activates: [Chimeric Staff](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimeric+Staff), which becomes a Construct when you pour mana into it.

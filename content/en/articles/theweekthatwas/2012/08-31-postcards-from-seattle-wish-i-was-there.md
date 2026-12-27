@@ -149,7 +149,7 @@ Much like Finkel, [Brian Kibler](/en/articles/event-coverage/2012/08-23-player-p
 
 *David Ochoa*
 
-[David Ochoa](/en/articles/event-coverage/2012/08-26-player-profile-david-ochoa) is in the discussion for best player without a Pro Tour Top 8, but it is impossible to discuss him without acknowledging his outstanding comedic work in the recent [**Walking The Planes**](/en/articles/arcana/2012/08-03-walking-the-planes-meta-2) videos.
+[David Ochoa](/en/articles/event-coverage/2012/08-26-player-profile-david-ochoa) is in the discussion for best player without a Pro Tour Top 8, but it is impossible to discuss him without acknowledging his outstanding comedic work in the recent [**Walking The Planes**](/en/articles/arcana/2012/08-03-walking-the-planes-meta) videos.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw210_vargas.jpg)
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-28 06:25:56+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8e8wd0ws
 sources:
 - document_id: 6a131bg1
   url: https://magic.wizards.com/en/articles/archive/arcana/alan-comers-hair-2012-05-31
@@ -50,25 +52,38 @@ sources:
   captured_at: '2021-10-28 06:25:56+00'
   capture_id: 147658
   wayback_url: https://web.archive.org/web/20211028062556id_/https://magic.wizards.com/en/articles/archive/arcana/alan-comers-hair-2012-05-31
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6a131bg1
-  capture_id: 147658
-  url: https://magic.wizards.com/en/articles/archive/arcana/alan-comers-hair-2012-05-31
-  wayback_url: https://web.archive.org/web/20211028062556id_/https://magic.wizards.com/en/articles/archive/arcana/alan-comers-hair-2012-05-31
-  captured_at: '2021-10-28 06:25:56+00'
-  template: drupal
   sha256: 9ac033dd78e9e933277ef7a09f7a9364e44d77a967082b6e486842dfa724fedd
+- document_id: 8e8wd0ws
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/984
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/984
+  lang: en
+  template: aspx
+  captured_at: '2013-01-23 12:53:20+00'
+  capture_id: 378958
+  wayback_url: https://web.archive.org/web/20130123125320id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/984
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 8e8wd0ws
+  capture_id: 378958
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/984
+  wayback_url: https://web.archive.org/web/20130123125320id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/984
+  captured_at: '2013-01-23 12:53:20+00'
+  template: aspx
+  sha256: 84db6e8b7bdc75857f5c766d37fea136635761762f2904b2884a8d307d89b169
 render_recovery: []
 ---
-When the [**Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20120531000000/https://magic.wizards.com/en/node/574031) inducted its first class in 2005, the inductees were Jon Finkel, Darwin Kastle, Tommi Hovi, Olle Råde, and Alan Comer. Alan Comer's [Hall of Fame profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2) includes his five Top 8s and numerous innovative decks. But it doesn't mention his heart.
+When the [**Magic** Pro Tour Hall of Fame](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2) inducted its first class in 2005, the inductees were Jon Finkel, Darwin Kastle, Tommi Hovi, Olle Råde, and Alan Comer. Alan Comer's [Hall of Fame profile](/en/articles/event-coverage/undated/alan-comer-magic-pro-tour-hall-of-fame) includes his five Top 8s and numerous innovative decks. But it doesn't mention his heart.
 
 Here's what Alan Comer looked like a few days ago:
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/984_long.gif)  
+![](http://media.wizards.com/images/magic/daily/arcana/984_long.gif)
+
+
 
 He's been growing his hair long, intending to donate it to Locks of Love. So here's what he looks like now:
 
-![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/984_short.gif)  
+![](http://media.wizards.com/images/magic/daily/arcana/984_short.gif)
+
+
 
 Nice work, Alan!

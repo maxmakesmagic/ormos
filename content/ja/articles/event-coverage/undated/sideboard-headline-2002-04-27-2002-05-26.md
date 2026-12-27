@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,it,0
     captured_at: '2004-09-11 20:15:02+00'
     rule: html.title
+  duplicate_sources:
+  - yc3sd98r
 sources:
 - document_id: f6jy5e3m
   url: http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,it,0
@@ -26,15 +28,24 @@ sources:
   captured_at: '2004-09-11 20:15:02+00'
   capture_id: 2311803
   wayback_url: https://web.archive.org/web/20040911201502id_/http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,it,0
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: f6jy5e3m
-  capture_id: 2311803
-  url: http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,it,0
-  wayback_url: https://web.archive.org/web/20040911201502id_/http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,it,0
-  captured_at: '2004-09-11 20:15:02+00'
-  template: classic_asp
   sha256: 543efa562b2282bd5039c7f6d1a5bcaa3f709e5929cbf33a585ce8503cfc968f
+- document_id: yc3sd98r
+  url: http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,ja&tablesort=1
+  page_key: wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,ja
+  lang: ja
+  template: classic_asp
+  captured_at: '2003-07-28 22:42:57+00'
+  capture_id: 1465699
+  wayback_url: https://web.archive.org/web/20030728224257id_/http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,ja&tablesort=1
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: yc3sd98r
+  capture_id: 1465699
+  url: http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,ja&tablesort=1
+  wayback_url: https://web.archive.org/web/20030728224257id_/http://www.wizards.com/default.asp?x=sideboard/jpfeature/20020530c,,ja&tablesort=1
+  captured_at: '2003-07-28 22:42:57+00'
+  template: classic_asp
+  sha256: 57af9067e63c4d9023c0558c2f1f353cf99204e1cb24ad5b566e801b139ba5d7
 render_recovery: []
 ---
 ### 
@@ -73,7 +84,7 @@ render_recovery: []
 
 　このような様々なドラマと共に大会は進行していきます。そして勝ち残った８人の中には再びあの姿が。
 
-<table><tbody><tr><td><b>Rank</b></td>&#10;<td><b>Player</b></td>&#10;<td><b>Points</b></td>&#10;<td><b>Op.Win%</b></td>&#10;</tr>&#10;<tr><td> 1 </td>&#10;<td>Geertsen, Svend [DNK]</td>&#10;<td> 34</td>&#10;<td>65.1020%</td>&#10;</tr>&#10;<tr><td> 2 </td>&#10;<td>Budde, Kai [DEU]</td>&#10;<td> 33</td>&#10;<td>67.5170%</td>&#10;</tr>&#10;<tr><td> 3 </td>&#10;<td>Jonsson, Anton [SWE]</td>&#10;<td> 33</td>&#10;<td>64.7305%</td>&#10;</tr>&#10;<tr><td> 4 </td>&#10;<td>Talim, Gary [USA]</td>&#10;<td> 33</td>&#10;<td>61.7347%</td>&#10;</tr>&#10;<tr><td> 5 </td>&#10;<td>Nitter, Eivind [NOR]</td>&#10;<td> 33</td>&#10;<td>55.6122%</td>&#10;</tr>&#10;<tr><td> 6 </td>&#10;<td>Davis, Brian [USA]</td>&#10;<td> 32</td>&#10;<td>61.9048%</td>&#10;</tr>&#10;<tr><td> 7 </td>&#10;<td>Snepvangers, Abraham [NLD]</td>&#10;<td> 32</td>&#10;<td>60.6576%</td>&#10;</tr>&#10;<tr><td> 8 </td>&#10;<td>Niedrig, Benjamin [CHE]</td>&#10;<td> 32</td>&#10;<td>53.3673%</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><a href="/ja/articles/event-coverage/undated/sideboard-headline-2002-04-27-2002-05-26"><b>Rank</b></a></td>&#10;<td><a href="/ja/articles/event-coverage/undated/sideboard-headline-2002-04-27-2002-05-26"><b>Player</b></a></td>&#10;<td><a href="/ja/articles/event-coverage/undated/sideboard-headline-2002-04-27-2002-05-26"><b>Points</b></a></td>&#10;<td><a href="/ja/articles/event-coverage/undated/sideboard-headline-2002-04-27-2002-05-26"><b>Op.Win%</b></a></td>&#10;</tr>&#10;<tr><td> 1 </td>&#10;<td>Geertsen, Svend [DNK]</td>&#10;<td> 34</td>&#10;<td>65.1020%</td>&#10;</tr>&#10;<tr><td> 2 </td>&#10;<td>Budde, Kai [DEU]</td>&#10;<td> 33</td>&#10;<td>67.5170%</td>&#10;</tr>&#10;<tr><td> 3 </td>&#10;<td>Jonsson, Anton [SWE]</td>&#10;<td> 33</td>&#10;<td>64.7305%</td>&#10;</tr>&#10;<tr><td> 4 </td>&#10;<td>Talim, Gary [USA]</td>&#10;<td> 33</td>&#10;<td>61.7347%</td>&#10;</tr>&#10;<tr><td> 5 </td>&#10;<td>Nitter, Eivind [NOR]</td>&#10;<td> 33</td>&#10;<td>55.6122%</td>&#10;</tr>&#10;<tr><td> 6 </td>&#10;<td>Davis, Brian [USA]</td>&#10;<td> 32</td>&#10;<td>61.9048%</td>&#10;</tr>&#10;<tr><td> 7 </td>&#10;<td>Snepvangers, Abraham [NLD]</td>&#10;<td> 32</td>&#10;<td>60.6576%</td>&#10;</tr>&#10;<tr><td> 8 </td>&#10;<td>Niedrig, Benjamin [CHE]</td>&#10;<td> 32</td>&#10;<td>53.3673%</td>&#10;</tr>&#10;</tbody></table>
 
 もはや何と言っていいやら。試しに最近の Pro Tour における kai の成績はというと 
 
@@ -92,7 +103,7 @@ render_recovery: []
 
 ### ■ [Judgment Card Preview: Anurid Brushhopper](/en/articles/event-coverage/2002/05-01-judgment-card-preview-anurid-brushhopper)
 
-![](https://i.ormos.uk/43/2d/432d4e04319105e039322b14e4e32d7648cd3477ae99f236ae4a4eaa8326786d.jpg)
+![](https://i.ormos.uk/13/97/1397f3fc03b2fc348eb44cba694769a3a64e5da2f9be40806d9b15bd31d5e0c5.jpg)
 
 無事これ名馬。どんなに速い馬だろうとも、怪我や故障には勝てません。今まで何度泣かされてきたことでしょう。あまり信用すると痛い目にあいますよ。と、いつも通りマジックネタ全開でお届けしているわけですが、皆様いかがお過ごしでしょうか。
 
@@ -107,7 +118,7 @@ render_recovery: []
 さて、ちょっと気になるのが評価の違い。つまるところ、カードの順位付けには行った者のドラフト論やマジックに対する概念が大きく反映するわけで。 もっと拡大解釈すれば、それは作者の人生観を**穴の奥底まで**おっぴろげて大公開してるわけです。  
  その人生観を判断する好材料を発見しました。 
 
-![](https://i.ormos.uk/78/0e/780e38ffc7d3a66fdcb929b67cdaeca75d9c41d3e78a13e723553069abcd576c.jpg)
+![](https://i.ormos.uk/81/63/81638ae618ac73fc1ba4637abe7e3f18fe76248bd108b11921bd5fc6167ce2b7.jpg)
 
 白白白５、重いですが出せれば非常に強力なこの一枚。えーと、Gary は１４番目だけど、筆者は…  
  ３番目ですね。

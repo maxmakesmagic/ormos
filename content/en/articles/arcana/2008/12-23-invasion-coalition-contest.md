@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-19 06:41:06+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 84c2ygv6
 sources:
 - document_id: 5t722r29
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/87
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-19 06:41:06+00'
   capture_id: 376430
   wayback_url: https://web.archive.org/web/20100119064106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/87
-source_selection: The catalog's primary source rendered.
+- document_id: 84c2ygv6
+  url: https://magic.wizards.com/en/articles/archive/arcana/invasion-coalition-contest-2008-12-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/invasion-coalition-contest-2008-12-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 17:09:23+00'
+  capture_id: 171330
+  wayback_url: https://web.archive.org/web/20220627170923id_/https://magic.wizards.com/en/articles/archive/arcana/invasion-coalition-contest-2008-12-23
+  sha256: d4a59f33128c321cb7979f53580081d73c795259c2f81767587c9c61467cd191
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5t722r29
   capture_id: 376430

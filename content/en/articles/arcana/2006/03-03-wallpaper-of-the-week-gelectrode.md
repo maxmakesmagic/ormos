@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:16:34+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8xeqcchv
 sources:
 - document_id: 89xxznck
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1027
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:13:32+00'
   capture_id: 1848256
   wayback_url: https://web.archive.org/web/20080616121332id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1027
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: 8xeqcchv
+  url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-gelectrode-2006-03-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-gelectrode-2006-03-03
+  lang: en
+  template: drupal
+  captured_at: '2017-09-06 15:35:50+00'
+  capture_id: 219524
+  wayback_url: https://web.archive.org/web/20170906153550id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-gelectrode-2006-03-03
+  sha256: a0c945fb94d6209912ab4c5883d634740fffb25dcc7957f56d904e2f261ae7a7
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 89xxznck
   capture_id: 1848256
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Dan Scott's **Gelectrode** from the *Guildpact* set. Enjoy.
+This week's desktop wallpaper is Dan Scott's **[Gelectrode](https://web.archive.org/web/20060303000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode)** from the *Guildpact* set. Enjoy.
 
   
 

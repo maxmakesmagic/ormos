@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-11-09 05:18:53+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - wbyfsycy
 sources:
 - document_id: pxtksy3m
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/375&print=true
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-17 10:11:20+00'
   capture_id: 1879528
   wayback_url: https://web.archive.org/web/20080617101120id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/375
-source_selection: The catalog's primary source rendered.
+- document_id: wbyfsycy
+  url: https://magic.wizards.com/en/articles/archive/arcana/blue-hurricane-2003-06-24-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/blue-hurricane-2003-06-24-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-18 08:03:49+00'
+  capture_id: 153608
+  wayback_url: https://web.archive.org/web/20211018080349id_/https://magic.wizards.com/en/articles/archive/arcana/blue-hurricane-2003-06-24-0
+  sha256: 9273f5db7abea9475ac747ec9a5570557e52ad6daa215cf9ef9232e623123984
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: pxtksy3m
   capture_id: 249473
@@ -76,7 +87,7 @@ render_recovery:
   - Hurricane
   occurrences: 1
 ---
-The "blue Hurricane" is one of the rarest **Magic** cards on Earth.
+The "blue [Hurricane](https://web.archive.org/web/20030624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurricane)" is one of the rarest **Magic** cards on Earth.
 
 It was printed—in error—as part of a special reprinting of the *Revised* edition in 1994 (called "Summer **Magic**").
 

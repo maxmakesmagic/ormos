@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:28:47+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7jhfqbpk
 sources:
 - document_id: 775n5p88
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1194
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:35+00'
   capture_id: 1851286
   wayback_url: https://web.archive.org/web/20080616121535id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1194
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: 7jhfqbpk
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-three-halloween-2006-10-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-three-halloween-2006-10-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 09:37:28+00'
+  capture_id: 219768
+  wayback_url: https://web.archive.org/web/20220627093728id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-three-halloween-2006-10-27
+  sha256: 19f4b45cf90e5d52255f8b45f2a40b4f80dcea146af8affdca78a9fb6903c4e6
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 775n5p88
   capture_id: 1851286

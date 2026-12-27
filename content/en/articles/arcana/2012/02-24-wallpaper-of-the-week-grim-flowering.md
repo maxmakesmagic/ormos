@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-27 11:29:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z9mas5zh
 sources:
 - document_id: 0zbv7key
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-grim-flowering-2012-02-24
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-27 11:29:05+00'
   capture_id: 219548
   wayback_url: https://web.archive.org/web/20211027112905id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-grim-flowering-2012-02-24
-source_selection: The catalog's primary source rendered.
+- document_id: z9mas5zh
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/915
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/915
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:35:51+00'
+  capture_id: 377497
+  wayback_url: https://web.archive.org/web/20130905203551id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/915
+  sha256: bf1dccd21cf5d34aa7f8e72f0978f296f3d887880cfb0d00f7bbd574db26109f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0zbv7key
   capture_id: 219548

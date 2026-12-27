@@ -187,7 +187,7 @@ The latter (Lorescale Coatl) has seemingly made an impression on **Magic** playe
 
   
 
-Rems couldn't pass up the Coatl's best bud, Vedalken Heretic. Allow me to go off on a weird tangent for a moment: Every time I think of the Heretic's art (which was discussed in [a recent Arcana](/en/articles/arcana/2009/04-30-a-vedalken-in-alara-2)) I think of Sunny Baudelaire and the Incredibly Deadly Viper from a children's book series by Lemony Snicket. I'm sure that makes me quite odd.
+Rems couldn't pass up the Coatl's best bud, Vedalken Heretic. Allow me to go off on a weird tangent for a moment: Every time I think of the Heretic's art (which was discussed in [a recent Arcana](/en/articles/arcana/2009/04-30-a-vedalken-in-alara)) I think of Sunny Baudelaire and the Incredibly Deadly Viper from a children's book series by Lemony Snicket. I'm sure that makes me quite odd.
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Mask of Riddles" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Mask%20of%20Riddles&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div>&#10;        <div>&#10;          <a>&#10;            <img alt="Scarscale Ritual" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Scarscale%20Ritual&amp;options=">&#10;          </a>&#10;        </div>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 

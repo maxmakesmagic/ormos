@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-18 19:26:56+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - nnacwsmb
 sources:
 - document_id: a76d7rpe
   url: https://magic.wizards.com/en/articles/archive/feature/lab-now-wednesdays-2014-01-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-18 19:26:56+00'
   capture_id: 640172
   wayback_url: https://web.archive.org/web/20220518192656id_/https://magic.wizards.com/en/articles/archive/feature/lab-now-wednesdays-2014-01-06
-source_selection: The catalog's primary source rendered.
+- document_id: nnacwsmb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/1062014/ftl
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/1062014/ftl
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 20:25:58+00'
+  capture_id: 666350
+  wayback_url: https://web.archive.org/web/20140218202558id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/1062014/ftl
+  sha256: 387d4a28bfe1b4a4e4ca2c680376822d77c9563efd5bd524c34a8ee4ab52e936
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a76d7rpe
   capture_id: 640172

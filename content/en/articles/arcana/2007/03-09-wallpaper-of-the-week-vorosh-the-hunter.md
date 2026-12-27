@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-30 13:10:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - dhzmqvaq
 sources:
 - document_id: 3tm0b3qb
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-vorosh-hunter-2007-03-09
@@ -50,19 +52,46 @@ sources:
   captured_at: '2021-11-30 13:10:52+00'
   capture_id: 219785
   wayback_url: https://web.archive.org/web/20211130131052id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-vorosh-hunter-2007-03-09
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 3tm0b3qb
-  capture_id: 219785
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-vorosh-hunter-2007-03-09
-  wayback_url: https://web.archive.org/web/20211130131052id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-vorosh-hunter-2007-03-09
-  captured_at: '2021-11-30 13:10:52+00'
-  template: drupal
   sha256: 803c1a4ae08b6d3943d337f3695066cba2a6cffbfedb689139cd6b4541cb94e4
-render_recovery: []
+- document_id: dhzmqvaq
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1287
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1287
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:42:14+00'
+  capture_id: 738614
+  wayback_url: https://web.archive.org/web/20130905224214id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1287
+- document_id: dhzmqvaq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1287
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1287
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-16 12:16:30+00'
+  capture_id: 1852853
+  wayback_url: https://web.archive.org/web/20080616121630id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1287
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: dhzmqvaq
+  capture_id: 1852853
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1287
+  wayback_url: https://web.archive.org/web/20080616121630id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1287
+  captured_at: '2008-06-16 12:16:30+00'
+  template: classic_asp
+  sha256: 7bbdff728a9653cc1cabe937a3b4b5686d9119b3337e8a3b6d91ed6f1ecfa34a
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Vorosh,_the_Hunter')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Vorosh, the Hunter
+  occurrences: 2
 ---
 This week's desktop wallpaper is Mark Zug's **[Vorosh, the Hunter](https://web.archive.org/web/20070309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vorosh%2C+the+Hunter)** from the *Planar Chaos* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_vorosh_1280.jpg">&#10;							<img alt="Vorosh, the Hunter (1280x1024)" src="https://i.ormos.uk/38/ba/38ba6d53f793f8d698ba18b2f8aba60f9aa9c1db7944a255a419e643b6ba4dfe.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_vorosh_1280.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_vorosh_1024.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_vorosh_800.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Vorosh, the Hunter" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vorosh%2C+the+Hunter"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20070309000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg"><img alt="Vorosh, the Hunter (1280x1024)" src="https://i.ormos.uk/38/ba/38ba6d53f793f8d698ba18b2f8aba60f9aa9c1db7944a255a419e643b6ba4dfe.jpg" title="Vorosh, the Hunter (1280x1024)"></a><br><br><a href="https://i.ormos.uk/c5/f7/c5f7cd91b3d3bb617c0a03f317208f47b37dbe58a3c7bdb6e3149ab5b74415d6.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/3f/95/3f954d9a415289e05360103bdfbfc70d2748f1f7ea0846b3ca0733facde5593f.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/72/ae/72aed9ff8cf8909e66a6403abd9d1d0faecd2200e6e27268c6742141b59f34e7.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Vorosh, the Hunter" src="https://i.ormos.uk/e1/a6/e1a6033a47a8c41340459fa91851b16f889712857dd7f315732215a70c5198a2.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

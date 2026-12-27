@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-02-20 09:57:09+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - s8tfvckc
 sources:
 - document_id: 288a62fc
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/267
@@ -50,7 +52,16 @@ sources:
   captured_at: '2013-02-20 09:57:09+00'
   capture_id: 354755
   wayback_url: https://web.archive.org/web/20130220095709id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/267
-source_selection: The catalog's primary source rendered.
+- document_id: s8tfvckc
+  url: https://magic.wizards.com/en/articles/archive/arcana/planechase-release-promo-2009-09-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/planechase-release-promo-2009-09-01
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 12:48:47+00'
+  capture_id: 188295
+  wayback_url: https://web.archive.org/web/20210925124847id_/https://magic.wizards.com/en/articles/archive/arcana/planechase-release-promo-2009-09-01
+  sha256: a60d62ffcea9a91d887f849a713b531f094c19fb40f5a1de6cf3231de9f01e18
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 288a62fc
   capture_id: 354755
