@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
     captured_at: '2022-09-25 11:39:49+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - tvkdny44
 sources:
 - document_id: kw6vqws4
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-09-25 11:39:49+00'
   capture_id: 451408
   wayback_url: https://web.archive.org/web/20220925113949id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29
-source_selection: The catalog's primary source rendered.
+- document_id: tvkdny44
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 04:04:38+00'
+  capture_id: 451409
+  wayback_url: https://web.archive.org/web/20220526040438id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-results-2012-08-29-0
+  sha256: 9f0d963be5702b3a6fd65516ea4a75098f6e03446dcbf8fcdc3fd71cc8989c8e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kw6vqws4
   capture_id: 451408

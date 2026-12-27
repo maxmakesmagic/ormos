@@ -99,7 +99,7 @@ Sometimes it's nice for a little-played common to end up illustrating a powerful
 
 ### Art Close-Up Quiz #1 Answers
 
-Here are the answers from yesterday's [Art Close-Up Quiz](/en/articles/arcana/2004/04-12-art-close-up-quiz-1-2):
+Here are the answers from yesterday's [Art Close-Up Quiz](/en/articles/arcana/2004/04-12-art-close-up-quiz-1):
 
 ![Art Close-Up Quiz #1](https://i.ormos.uk/67/da/67dad769df2c62177f461f21912b9294219292c45c443f5736303848b4cc4dd5.jpg)
 

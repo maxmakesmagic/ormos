@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11-0
     captured_at: '2022-01-22 20:36:22+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - sw5ah6hp
 sources:
 - document_id: 7n16erg2
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2022-01-22 20:36:22+00'
   capture_id: 596783
   wayback_url: https://web.archive.org/web/20220122203622id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11-0
-source_selection: The catalog's primary source rendered.
+- document_id: sw5ah6hp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-10
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-10
+  lang: en
+  template: drupal
+  captured_at: '2022-08-17 02:05:53+00'
+  capture_id: 596775
+  wayback_url: https://web.archive.org/web/20220817020553id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-10
+  sha256: a7f9656e064ae8cffb051549a9d97530f2b80d1d5d948c7e199d43217f7a524f
+- document_id: sw5ah6hp
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11
+  lang: en
+  template: drupal
+  captured_at: '2015-10-17 13:47:50+00'
+  capture_id: 596776
+  wayback_url: https://web.archive.org/web/20151017134750id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-commander-overview-2011-06-11
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7n16erg2
   capture_id: 596783

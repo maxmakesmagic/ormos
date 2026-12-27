@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-08-24 13:04:56+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - qpt06x2p
 sources:
 - document_id: gxpje8et
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/452
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-08-24 13:04:56+00'
   capture_id: 359903
   wayback_url: https://web.archive.org/web/20100824130456id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/452
-source_selection: The catalog's primary source rendered.
+- document_id: qpt06x2p
+  url: https://magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-05-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-05-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 10:25:35+00'
+  capture_id: 172851
+  wayback_url: https://web.archive.org/web/20220119102535id_/https://magic.wizards.com/en/articles/archive/arcana/just-out-shot-2010-05-18
+  sha256: b029ff7f3460613d34220983b47fa7ed6101f87e855eea2e182952110bbb3cf1
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: gxpje8et
   capture_id: 359903
@@ -69,7 +80,7 @@ render_recovery:
   - Hand of Emrakul
   occurrences: 3
 ---
-Let's consider Hand of Emrakul.
+Let's consider [Hand of Emrakul](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Emrakul).
 
   
 
@@ -79,7 +90,7 @@ As you can see, this monstrosity is digging into the side of a mountain. It's fl
 
 ![](https://i.ormos.uk/8f/56/8f56f5cfb512bcd9f79004ccc15bf942dfef3aeafe6f9b965f2ebee3b8ce01f0.jpg) 
 
-Hand of Emrakul | Art by [Chippy](https://web.archive.org/web/20100518000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chippy%22])
+[Hand of Emrakul](https://web.archive.org/web/20100518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Emrakul) | Art by [Chippy](https://web.archive.org/web/20100518000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22chippy%22])
 
 See that bit up there next to the rock that's flying through the air?
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 23:25:41+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xndxes2y
 sources:
 - document_id: 8b5dbgj3
   url: https://magic.wizards.com/en/articles/archive/arcana/global-celebration-announcement-2003-04-09
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-06-29 23:25:41+00'
   capture_id: 168037
   wayback_url: https://web.archive.org/web/20220629232541id_/https://magic.wizards.com/en/articles/archive/arcana/global-celebration-announcement-2003-04-09
-source_selection: The catalog's primary source rendered.
+- document_id: xndxes2y
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/324
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/324
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:10:31+00'
+  capture_id: 1875351
+  wayback_url: https://web.archive.org/web/20080503191031id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/324
+  sha256: 8d4db19dc1654978fe819049bf8f198b3344de9eec88d749642787428b985845
+- document_id: xndxes2y
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/324/
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/324/
+  lang: en
+  template: classic_asp
+  captured_at: '2005-03-01 05:46:05+00'
+  capture_id: 1875406
+  wayback_url: https://web.archive.org/web/20050301054605id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/324/
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8b5dbgj3
   capture_id: 168037

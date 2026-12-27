@@ -185,11 +185,11 @@ Four matches, four win-and-ins for the Top 4. Four matches filled with some of t
 
 [![](https://i.ormos.uk/a8/96/a896c9144e50a2d161bf49e2e131b7687cb12506e54982ee38291d9014a2c875.jpg)](#) 
 
-[Article](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015-2) August 10, 2014 
+[Article](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015) August 10, 2014
 
-[MODERN AT THE PRO TOUR IN 2015](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015-2)
+[MODERN AT THE PRO TOUR IN 2015](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015)
 
-[by Helene Bergeot](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015-2)
+[by Helene Bergeot](/en/articles/uncategorised/2014/08-10-modern-at-the-pro-tour-in-2015)
 
 During Pro Tour Magic 2015, on August 2, we announced the schedule, locations, and formats for the 2015 Pro Tours. The Constructed format fo 
 

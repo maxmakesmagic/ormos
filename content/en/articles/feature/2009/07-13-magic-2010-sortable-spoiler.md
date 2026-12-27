@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-15 02:05:11+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7p0m0r50
 sources:
 - document_id: 1g6wady4
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/47
@@ -50,29 +52,32 @@ sources:
   captured_at: '2010-01-15 02:05:11+00'
   capture_id: 602513
   wayback_url: https://web.archive.org/web/20100115020511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/47
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1g6wady4
-  capture_id: 602513
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/47
-  wayback_url: https://web.archive.org/web/20100115020511id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/47
-  captured_at: '2010-01-15 02:05:11+00'
-  template: aspx
   sha256: 2f776310f112215368896f86ff29f0c659bbccae9876dc95641038a032fb6b7d
+- document_id: 7p0m0r50
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2010-sortable-spoiler-2009-07-13
+  page_key: magic.wizards.com/en/articles/archive/feature/magic-2010-sortable-spoiler-2009-07-13
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 19:59:52+00'
+  capture_id: 641354
+  wayback_url: https://web.archive.org/web/20220527195952id_/https://magic.wizards.com/en/articles/archive/feature/magic-2010-sortable-spoiler-2009-07-13
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 7p0m0r50
+  capture_id: 641354
+  url: https://magic.wizards.com/en/articles/archive/feature/magic-2010-sortable-spoiler-2009-07-13
+  wayback_url: https://web.archive.org/web/20220527195952id_/https://magic.wizards.com/en/articles/archive/feature/magic-2010-sortable-spoiler-2009-07-13
+  captured_at: '2022-05-27 19:59:52+00'
+  template: drupal
+  sha256: 9e45d63c12be27e1a146e0569063fa718b5585e575a6bdbf89116485460ac2cd
 render_recovery: []
 ---
-![Magic 2010](https://i.ormos.uk/a9/00/a900c7afc853dc186281979bf486292011f60f9e5447658ccbbc1787b1159210.jpg "Magic 2010")
+![Magic 2010](https://i.ormos.uk/a9/00/a900c7afc853dc186281979bf486292011f60f9e5447658ccbbc1787b1159210.jpg)
 
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2010* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
 
-  
-  
-  
+**[Launch the ***Magic** 2010* card list](/en/articles/feature/2009/07-08-magic-2010-sortable-spoiler)**
 
- **[Launch the ***Magic** 2010* card list](https://web.archive.org/web/20100119160536/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/cardlist/magic2010)** 
+**[Launch the ***Magic** 2010* Visual Spoiler](https://web.archive.org/web/20090713000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2010/spoiler)**
 
- **[Launch the ***Magic** 2010* Visual Spoiler](https://web.archive.org/web/20100115032117/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2010/spoiler)** 
-
-* * *
-
-[![](https://i.ormos.uk/8b/63/8b63facbe850141b6aa3a7d716952a063907a0a6ddb26824a8d7b6bf1ae077dd.jpg)](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4)
+[![](https://i.ormos.uk/8b/63/8b63facbe850141b6aa3a7d716952a063907a0a6ddb26824a8d7b6bf1ae077dd.jpg)](https://web.archive.org/web/20090713000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)

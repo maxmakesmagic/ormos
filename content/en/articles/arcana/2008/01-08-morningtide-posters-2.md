@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/morningtide-posters-2-2008-01-08
     captured_at: '2022-07-01 16:57:39+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - g1ewvdj1
 sources:
 - document_id: 11708fjg
   url: https://magic.wizards.com/en/articles/archive/morningtide-posters-2-2008-01-08
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-07-01 16:57:39+00'
   capture_id: 947503
   wayback_url: https://web.archive.org/web/20220701165739id_/https://magic.wizards.com/en/articles/archive/morningtide-posters-2-2008-01-08
-source_selection: The catalog's primary source rendered.
+- document_id: g1ewvdj1
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1499
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1499
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 17:21:25+00'
+  capture_id: 745448
+  wayback_url: https://web.archive.org/web/20130707172125id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1499
+  sha256: 4e2c7f2e1060685fb82aee37e1f7ca057d6ee8d2dd5a333ecbd76f37b914e00e
+- document_id: g1ewvdj1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1499
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1499
+  lang: en
+  template: classic_asp
+  captured_at: '2008-04-24 04:05:24+00'
+  capture_id: 1857752
+  wayback_url: https://web.archive.org/web/20080424040524id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1499
+source_selection: Restored the link to the first set of posters.
 archive_source:
   document_id: 11708fjg
   capture_id: 947503
@@ -55,7 +74,7 @@ render_recovery: []
 ---
 Hey! How about some more *Morningtide* posters?
 
-As you remember from [yesterday](https://web.archive.org/web/20080108000000/https://magic.wizards.com/en/node/603031), the tribes in *Morningtide* are more class-based than race-based. And do you know what makes a neat class? Soldiers!
+As you remember from [yesterday](/en/articles/arcana/2008/01-07-morningtide-posters-1), the tribes in *Morningtide* are more class-based than race-based. And do you know what makes a neat class? Soldiers!
 
 ![Soldier](https://i.ormos.uk/88/d9/88d955b4c7e796f6a4b1ff59538549bdd8cb18d8eef347ea3e84201d8d1cc55b.jpg)*[Soldier Poster in PDF (1.6MB)](https://media.ormos.uk/d3/ab/d3abdf18cb8b0a5ba17573a91f47da4a01d0dd1388b6255782365901e19fcb80.pdf)*
 

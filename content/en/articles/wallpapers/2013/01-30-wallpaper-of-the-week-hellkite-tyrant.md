@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-hellkite-tyrant-2013-01-30
     captured_at: '2022-01-25 12:13:02+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - dt20f8s7
 sources:
 - document_id: 2cg1wje9
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-hellkite-tyrant-2013-01-30
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-25 12:13:02+00'
   capture_id: 1230038
   wayback_url: https://web.archive.org/web/20220125121302id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-hellkite-tyrant-2013-01-30
-source_selection: The catalog's primary source rendered.
+- document_id: dt20f8s7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1158
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1158
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:38:08+00'
+  capture_id: 320654
+  wayback_url: https://web.archive.org/web/20130905223808id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1158
+  sha256: c85e4ae83919b9c461d59119854ec339ddb135fc2fe7ce690f83480b7f030563
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2cg1wje9
   capture_id: 1230038

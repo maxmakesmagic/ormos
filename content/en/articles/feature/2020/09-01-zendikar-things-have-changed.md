@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-01-28 02:13:39+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ebppp9wj
 sources:
 - document_id: cacxevyy
   url: https://magic.wizards.com/en/articles/archive/feature/zendikar-things-have-changed-2020-09-01
@@ -53,7 +55,16 @@ sources:
   captured_at: '2022-01-28 02:13:39+00'
   capture_id: 696345
   wayback_url: https://web.archive.org/web/20220128021339id_/https://magic.wizards.com/en/articles/archive/feature/zendikar-things-have-changed-2020-09-01
-source_selection: The catalog's primary source rendered.
+- document_id: ebppp9wj
+  url: https://magic.wizards.com/en/news/feature/zendikar-things-have-changed-2020-09-01
+  page_key: magic.wizards.com/en/news/feature/zendikar-things-have-changed-2020-09-01
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:19:45+00'
+  capture_id: 196794
+  wayback_url: https://web.archive.org/web/20240518021945id_/https://magic.wizards.com/en/news/feature/zendikar-things-have-changed-2020-09-01
+  sha256: d6a3bde7f6fde8d35a3de126b6e49dad9d9a48c2eb080b3ca2192794c6206f21
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cacxevyy
   capture_id: 696345

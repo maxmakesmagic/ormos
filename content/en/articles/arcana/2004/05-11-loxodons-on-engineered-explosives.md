@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:53:18+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - n2rqvmbe
 sources:
 - document_id: j2g2193h
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/562
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:53:18+00'
   capture_id: 1894343
   wayback_url: https://web.archive.org/web/20080503195318id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/562
-source_selection: The catalog's primary source rendered.
+- document_id: n2rqvmbe
+  url: https://magic.wizards.com/en/articles/archive/arcana/loxodons-engineered-explosives-2004-05-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/loxodons-engineered-explosives-2004-05-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 15:12:34+00'
+  capture_id: 174685
+  wayback_url: https://web.archive.org/web/20220118151234id_/https://magic.wizards.com/en/articles/archive/arcana/loxodons-engineered-explosives-2004-05-11
+  sha256: c312ac0ef16a01ec4ac2a6c482f90187d3309da35566036d9fe6c098778afd9a
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: j2g2193h
   capture_id: 1894343
@@ -77,7 +88,7 @@ Art in **Magic** is usually far more than just eye candy.
 
 First, the **Sunburst** mechanic says, "This card comes into play with a charge counter on it for each color of mana used to pay its cost". In the *Fifth Dawn* story, the five suns are used to represent the five colors, and thus appear in the background of the art (and if you look closely as you open up open your *Fifth Dawn* boosters, you'll see this theme repeated)
 
-Second, **Engineered Explosives** allows you to destroy each nonland permanent with converted mana cost equal to the number of charge counters on Engineered Explosives. To represent this, Ron Spears shows two Loxodons bursting into flames while a Soldier stands between unscathed. While you could debate which Loxodon's are exploding, my bet is that they are Loxodon Mystics since their casting cost of ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) fits perfect with a WUBRG deck.
+Second, **Engineered Explosives** allows you to destroy each nonland permanent with converted mana cost equal to the number of charge counters on Engineered Explosives. To represent this, Ron Spears shows two Loxodons bursting into flames while a Soldier stands between unscathed. While you could debate which Loxodon's are exploding, my bet is that they are [Loxodon Mystic](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic)s since their casting cost of ![3 Mana](https://i.ormos.uk/7f/5d/7f5d2f1e55eaa9d19a9a23027b63bfbb5b39dbf8642160dda1a477a03df23a6a.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif) fits perfect with a WUBRG deck.
 
 For more information on **Engineered Explosives** read ["A Dirtier Deed?"](/en/articles/seriousfun/2004/05-11-a-dirtier-deed) by Anthony Alongi.
 

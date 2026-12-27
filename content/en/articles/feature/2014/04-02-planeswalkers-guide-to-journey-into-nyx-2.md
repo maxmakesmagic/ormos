@@ -195,4 +195,4 @@ Kruphix knows the truth of the origins of Theros and its deities, and he underst
 
 * * *
 
-Learn more about the plane in the "Planeswalker's Guide to *Theros*," [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2), [Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2), [Part 3](/en/articles/makingmagic/2013/09-04-planeswalkers-guide-to-theros-part-3), and the "[Planeswalker's Guide to *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods)."
+Learn more about the plane in the "Planeswalker's Guide to *Theros*," [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1), [Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2), [Part 3](/en/articles/makingmagic/2013/09-04-planeswalkers-guide-to-theros-part-3), and the "[Planeswalker's Guide to *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods)."

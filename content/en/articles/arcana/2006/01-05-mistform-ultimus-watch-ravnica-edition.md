@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-19 02:15:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 3ncxfea9
 sources:
 - document_id: 2859dnwv
   url: https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-ravnica-edition-2006-01-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-19 02:15:17+00'
   capture_id: 183339
   wayback_url: https://web.archive.org/web/20220119021517id_/https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-ravnica-edition-2006-01-05
-source_selection: The catalog's primary source rendered.
+- document_id: 3ncxfea9
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/986
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/986
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:41:25+00'
+  capture_id: 1908666
+  wayback_url: https://web.archive.org/web/20080503204125id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/986
+  sha256: f25fe1c3368b753ed2a0b7e29051e7ef4d3e6ab744cedd2f04067070b60e2f82
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2859dnwv
   capture_id: 183339

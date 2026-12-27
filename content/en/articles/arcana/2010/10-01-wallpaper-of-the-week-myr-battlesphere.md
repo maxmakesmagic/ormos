@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-26 16:56:46+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yjzs1jrv
 sources:
 - document_id: gwy6pr1v
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-myr-battlesphere-2010-10-01
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-26 16:56:46+00'
   capture_id: 219647
   wayback_url: https://web.archive.org/web/20220626165646id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-myr-battlesphere-2010-10-01
-source_selection: The catalog's primary source rendered.
+- document_id: yjzs1jrv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/550
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/550
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:33:51+00'
+  capture_id: 362811
+  wayback_url: https://web.archive.org/web/20130905193351id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/550
+  sha256: 108436a5421988dbc81e082aa460339b3c7b773adb34a79afb05c8d5d36c3b63
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: gwy6pr1v
   capture_id: 219647

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-10
     captured_at: '2022-01-28 12:22:44+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - pafmds2s
 sources:
 - document_id: hbgjg5k1
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-10
@@ -41,7 +43,16 @@ sources:
   captured_at: '2015-09-11 21:07:02+00'
   capture_id: 468172
   wayback_url: https://web.archive.org/web/20150911210702id_/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11
-source_selection: The catalog's primary source rendered.
+- document_id: pafmds2s
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 23:24:08+00'
+  capture_id: 468179
+  wayback_url: https://web.archive.org/web/20220528232408id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-day-two-country-breakdown-2011-06-11-0
+  sha256: aa3ada9549e36beade4727a8d0a42f23b2d0117e9a26acc4f4ed2bfd0a209079
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hbgjg5k1
   capture_id: 468171

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:46:07+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - yjjcnkfe
 sources:
 - document_id: 164mpyse
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1396
@@ -50,82 +52,31 @@ sources:
   captured_at: '2008-05-03 18:46:07+00'
   capture_id: 1855819
   wayback_url: https://web.archive.org/web/20080503184607id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1396
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 164mpyse
-  capture_id: 1855819
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1396
-  wayback_url: https://web.archive.org/web/20080503184607id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1396
-  captured_at: '2008-05-03 18:46:07+00'
-  template: classic_asp
   sha256: b854ec27dd162bf12fbf8e7c8c6b1daf9fae9a94025035ead273a30f053d4c72
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Cloudseeder')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Cloudseeder
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Skirk_Ridge_Exhumer')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Skirk Ridge Exhumer
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sparkspitter')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sparkspitter
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Llanowar_Mentor')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Llanowar Mentor
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Sliversmith')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Sliversmith
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Metallic_Sliver')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Metallic Sliver
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Goldmeadow_Lookout')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Goldmeadow Lookout
-  occurrences: 2
+- document_id: yjjcnkfe
+  url: https://magic.wizards.com/en/articles/archive/arcana/spellshaped-tenth-2007-08-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/spellshaped-tenth-2007-08-13
+  lang: en
+  template: drupal
+  captured_at: '2022-01-28 09:41:53+00'
+  capture_id: 215303
+  wayback_url: https://web.archive.org/web/20220128094153id_/https://magic.wizards.com/en/articles/archive/arcana/spellshaped-tenth-2007-08-13
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: yjjcnkfe
+  capture_id: 215303
+  url: https://magic.wizards.com/en/articles/archive/arcana/spellshaped-tenth-2007-08-13
+  wayback_url: https://web.archive.org/web/20220128094153id_/https://magic.wizards.com/en/articles/archive/arcana/spellshaped-tenth-2007-08-13
+  captured_at: '2022-01-28 09:41:53+00'
+  template: drupal
+  sha256: 0cf04442d8951c291ee0886760e1a35670d8e0c6ae5530c2f98c4a2d31afc0a4
+render_recovery: []
 ---
-* * *
-
 What do these *Tenth Edition* creatures have in common?
-
-  
 
 ![](https://i.ormos.uk/ce/9d/ce9db1db72e1a3455a1461815b4bde1b656404d36dcc9b28b96bf2e852baac28.jpg)
 
-They are all creatures "shaped" by spellshapers in *Future Sight*: Cloudseeder, Skirk Ridge Exhumer, Sparkspitter, and Llanowar Mentor. 
+They are all creatures "shaped" by spellshapers in *Future Sight*: [Cloudseeder](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudseeder), [Skirk Ridge Exhumer](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Ridge+Exhumer), [Sparkspitter](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparkspitter), and [Llanowar Mentor](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Mentor).
 
 ![](https://i.ormos.uk/7b/83/7b8332b177102bb96496fd949b2fc6bc5dfdcbb267a6dadb01ea3ee5a3ed18ec.jpg)
 
@@ -133,8 +84,8 @@ They are all creatures "shaped" by spellshapers in *Future Sight*: Cloudseeder, 
 
 ![](https://i.ormos.uk/4a/f6/4af6fd7c2ae79b413160848841b19ca578b7b939d303732e546552fe10e51976.jpg)
 
-Sliversmith makes a Metallic Sliver token, which of course doesn't appear in *Tenth Edition*. A vanilla, artifact Sliver would have been pretty strange all by itself in a core set!
+[Sliversmith](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliversmith) makes a [Metallic Sliver](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Sliver) token, which of course doesn't appear in *Tenth Edition*. A vanilla, artifact Sliver would have been pretty strange all by itself in a core set!
 
-But the biggest mystery is Goldmeadow Lookout. It creates a token with the name of no existing **Magic** card. *Future Sight* indeed?
+But the biggest mystery is [Goldmeadow Lookout](https://web.archive.org/web/20070813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldmeadow+Lookout). It creates a token with the name of no existing **Magic** card. *Future Sight* indeed?
 
-<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Goldmeadow Lookout" src="https://i.ormos.uk/6b/8a/6b8affc94de1c63b673e8b2d1a7feafde00964e4c05d6bb1174b5e5aba1bf12e.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<div><img src="https://i.ormos.uk/51/db/51dba31372e3a7706106253ea570c7014da2fbee9d41853c9461d86acb54d935.jpg"></div>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><div><div><img alt="Goldmeadow Lookout" src="https://i.ormos.uk/6b/8a/6b8affc94de1c63b673e8b2d1a7feafde00964e4c05d6bb1174b5e5aba1bf12e.jpg"></div></div></td><td><img alt="" src="https://i.ormos.uk/51/db/51dba31372e3a7706106253ea570c7014da2fbee9d41853c9461d86acb54d935.jpg"></td></tr></tbody></table>

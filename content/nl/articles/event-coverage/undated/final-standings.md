@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-7
     captured_at: '2022-05-21 06:11:00+00'
     rule: meta.og_title
+  duplicate_sources:
+  - m0d2gvk3
 sources:
 - document_id: a3dh054y
   url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-7
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 06:11:00+00'
   capture_id: 354011
   wayback_url: https://web.archive.org/web/20220521061100id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-7
-source_selection: The catalog's primary source rendered.
+- document_id: m0d2gvk3
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-2
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-2
+  lang: nl
+  template: drupal
+  captured_at: '2022-05-22 18:33:09+00'
+  capture_id: 354003
+  wayback_url: https://web.archive.org/web/20220522183309id_/https://magic.wizards.com/en/articles/archive/event-coverage/final-standings-2000-01-01-2
+  sha256: 6b63a902e85b1e738d32b26b2f3776572149751ea9b5f2598c65adf1580b7a7f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: a3dh054y
   capture_id: 354011

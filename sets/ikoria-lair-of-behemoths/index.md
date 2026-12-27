@@ -162,7 +162,7 @@ Load More
 
 ![](https://i.ormos.uk/7b/a6/7ba653cc7b71a9dedbc80badb98fc23939aacf0c62e15fcc587a0d1906145ce1.png)
 
-### [Story on Cards](/en/articles/feature/2020/04-10-the-ikoria-lair-of-behemoths-story-on-cards-2)
+### [Story on Cards](/en/articles/feature/2020/04-10-the-ikoria-lair-of-behemoths-story-on-cards)
 
 Learn more about the story of Ikoria told through exciting new cards from the upcoming set.
 

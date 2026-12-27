@@ -70,7 +70,7 @@ Franck Canu has won the Chicago Masters! Using an innovative blue-green Oppositi
 
 Follow all the action on the [Bracket](/de/events/2003/masterschi03/2003-chicago-masters-bracket)
 
-[Pro Tour Chicago Coverage](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago-2) 
+[Pro Tour Chicago Coverage](/en/articles/event-coverage/2003/01-17-live-coverage-of-2003-pro-tour-chicago)
 
   
   

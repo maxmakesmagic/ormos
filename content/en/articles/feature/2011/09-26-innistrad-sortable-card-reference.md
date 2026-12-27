@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-25 19:07:35+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xymt25qy
 sources:
 - document_id: d9hfdjnm
   url: https://magic.wizards.com/en/articles/archive/feature/innistrad-sortable-card-reference-2011-09-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-25 19:07:35+00'
   capture_id: 635997
   wayback_url: https://web.archive.org/web/20220925190735id_/https://magic.wizards.com/en/articles/archive/feature/innistrad-sortable-card-reference-2011-09-26
-source_selection: The catalog's primary source rendered.
+- document_id: xymt25qy
+  url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/162
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/162
+  lang: en
+  template: aspx
+  captured_at: '2013-07-01 18:42:49+00'
+  capture_id: 584390
+  wayback_url: https://web.archive.org/web/20130701184249id_/https://www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/162
+  sha256: efee764877e7c9cb18ff6632f8784396218819882e5eb6e052854ce0af42df26
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d9hfdjnm
   capture_id: 635997

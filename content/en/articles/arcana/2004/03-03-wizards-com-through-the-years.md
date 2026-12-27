@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-27 18:13:12+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hjx159d1
 sources:
 - document_id: b5s6bvwr
   url: https://magic.wizards.com/en/articles/archive/arcana/wizardscom-through-years-2004-03-03
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-27 18:13:12+00'
   capture_id: 221316
   wayback_url: https://web.archive.org/web/20220127181312id_/https://magic.wizards.com/en/articles/archive/arcana/wizardscom-through-years-2004-03-03
-source_selection: The catalog's primary source rendered.
+- document_id: hjx159d1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/515
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/515
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:49:38+00'
+  capture_id: 1890807
+  wayback_url: https://web.archive.org/web/20080503194938id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/515
+  sha256: ad986dcf955dfcad18a7f2b8d40ebdbdde2a5144d3174ea0adf45da460d55bcb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: b5s6bvwr
   capture_id: 221316

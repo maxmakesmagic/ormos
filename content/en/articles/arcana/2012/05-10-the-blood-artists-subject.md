@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-07-15 22:17:35+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vjv7tnm3
 sources:
 - document_id: fpm9my5w
   url: http://magic.wizards.com/en/articles/archive/arcana/blood-artists-subject-2012-05-10-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-07-15 22:17:35+00'
   capture_id: 153517
   wayback_url: https://web.archive.org/web/20170715221735id_/http://magic.wizards.com/en/articles/archive/arcana/blood-artists-subject-2012-05-10-0
-source_selection: The catalog's primary source rendered.
+- document_id: vjv7tnm3
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/969
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/969
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 20:42:34+00'
+  capture_id: 378735
+  wayback_url: https://web.archive.org/web/20130411204234id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/969
+  sha256: a64fe5ee3eea42d84f381a81d592499f975b48661c77b2b84c1c8c268937ac8c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fpm9my5w
   capture_id: 153517

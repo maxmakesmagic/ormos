@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:25:10+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zscjf1t8
 sources:
 - document_id: yxesbxg1
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/772
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:25:10+00'
   capture_id: 1904772
   wayback_url: https://web.archive.org/web/20080503202510id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/772
-source_selection: The catalog's primary source rendered.
+- document_id: zscjf1t8
+  url: https://magic.wizards.com/en/articles/archive/arcana/samurai-flavored-2005-03-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/samurai-flavored-2005-03-08
+  lang: en
+  template: drupal
+  captured_at: '2022-05-25 01:39:18+00'
+  capture_id: 191050
+  wayback_url: https://web.archive.org/web/20220525013918id_/https://magic.wizards.com/en/articles/archive/arcana/samurai-flavored-2005-03-08
+  sha256: 7a8a1947972b77b6e4dc4106cb3afc61742cbe7ca670f2a7bfdace3d96f9605c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: yxesbxg1
   capture_id: 1904772
@@ -73,7 +84,7 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Indebted Samurai" src="https://i.ormos.uk/ea/20/ea20a157116286445153c080fca40f0011d02de047652c501d1405a280ce6fa7.jpg"></a></figure>
 
-Flavor is a powerful factor in the design of **Magic** -- in the Kamigawa block in particular. The original concept behind *Betrayers'* **Indebted Samurai** is a lone samurai becoming consumed with vengeful ire at the death of his samurai comrades (in the background of the [art](#art) you can see a pile of fallen samurai).
+Flavor is a powerful factor in the design of **Magic** -- in the Kamigawa block in particular. The original concept behind *Betrayers'* **[Indebted Samurai](https://web.archive.org/web/20050308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indebted+Samurai)** is a lone samurai becoming consumed with vengeful ire at the death of his samurai comrades (in the background of the [art](#art) you can see a pile of fallen samurai).
 
 During *Betrayers* development, a change was proposed to the card's mechanic, so that it would get a +1/+1 counter when another samurai came into play, instead of when one went to the graveyard. However, since that would have interfered with the flavor of the vengeful samurai, the card was printed as originally concepted. 
 

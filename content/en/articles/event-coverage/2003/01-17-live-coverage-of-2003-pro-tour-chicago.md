@@ -24,6 +24,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/events/ptchi03
     captured_at: '2006-03-10 23:32:27+00'
     rule: classic.byline_date
+  duplicate_sources:
+  - a0rtbpg4
 sources:
 - document_id: 873rx7zx
   url: http://www.wizards.com/default.asp?x=sideboard/events/ptchi03
@@ -33,7 +35,24 @@ sources:
   captured_at: '2006-03-10 23:32:27+00'
   capture_id: 2184205
   wayback_url: https://web.archive.org/web/20060310233227id_/http://www.wizards.com/default.asp?x=sideboard/events/ptchi03
-source_selection: The catalog's primary source rendered.
+- document_id: a0rtbpg4
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptchi03&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=sideboard/events/ptchi03
+  lang: nl
+  template: aspx
+  captured_at: '2013-06-25 17:30:25+00'
+  capture_id: 262988
+  wayback_url: https://web.archive.org/web/20130625173025id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptchi03&print=true
+  sha256: a5c673d14eadef05b7a049fe0c184565557c6f8a43e661d9dc811d9d864b2e45
+- document_id: a0rtbpg4
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard_events_ptchi03
+  page_key: wizards.com/magic/magazine/article.aspx?x=sideboard_events_ptchi03
+  lang: nl
+  template: aspx
+  captured_at: '2009-06-04 00:14:14+00'
+  capture_id: 892835
+  wayback_url: https://web.archive.org/web/20090604001414id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard_events_ptchi03
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 873rx7zx
   capture_id: 2184205

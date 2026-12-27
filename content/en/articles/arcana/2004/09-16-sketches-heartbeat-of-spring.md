@@ -165,7 +165,7 @@ Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181
 
 ### Artist Portfolio
 
-Rob Alexander's **Magic** art career spans the entire history of the game. A landscape specialist, he has contributed over seventy pieces of **Magic** card art from Taiga and Underground Sea in 1993 to Beacon of Immortality and Honden of Life's Web in 2004. Rob's work can be seen on such cards as Demonic Consultation, Volrath's Gardens, Spawning Pool, Lesser Gargadon, Llanowar Wastes, Shivan Reef, Lava Blister, four out of five of the *Onslaught* fetchlands (all except [Windswept Heath](/en/articles/arcana/2003/04-03-sketches-windswept-heath-2)), and three out of five of the *Mirrodin* [artifact lands](/en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells), among many others.
+Rob Alexander's **Magic** art career spans the entire history of the game. A landscape specialist, he has contributed over seventy pieces of **Magic** card art from Taiga and Underground Sea in 1993 to Beacon of Immortality and Honden of Life's Web in 2004. Rob's work can be seen on such cards as Demonic Consultation, Volrath's Gardens, Spawning Pool, Lesser Gargadon, Llanowar Wastes, Shivan Reef, Lava Blister, four out of five of the *Onslaught* fetchlands (all except [Windswept Heath](/en/articles/arcana/2003/04-03-sketches-windswept-heath)), and three out of five of the *Mirrodin* [artifact lands](/en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells), among many others.
 
 ### Art Description
 

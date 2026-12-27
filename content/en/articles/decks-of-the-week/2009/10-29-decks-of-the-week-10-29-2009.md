@@ -7,7 +7,9 @@ title: 'Decks of the Week: 10/29/2009'
 published: '2009-10-29'
 column_slug: decks-of-the-week
 column: Decks of the Week
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/309
     captured_at: '2013-04-11 21:21:02+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-10292009-2009-10-29
+    lang_detected: en
+    capture_id: 298605
+    url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10292009-2009-10-29
+    captured_at: '2022-01-25 16:11:25+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - xwc1620b
 sources:
 - document_id: rnb8zhts
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/309
@@ -40,7 +51,16 @@ sources:
   captured_at: '2013-04-11 21:21:02+00'
   capture_id: 325972
   wayback_url: https://web.archive.org/web/20130411212102id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/309
-source_selection: The catalog's primary source rendered.
+- document_id: xwc1620b
+  url: https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10292009-2009-10-29
+  page_key: magic.wizards.com/en/articles/archive/decks-week/decks-week-10292009-2009-10-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 16:11:25+00'
+  capture_id: 298605
+  wayback_url: https://web.archive.org/web/20220125161125id_/https://magic.wizards.com/en/articles/archive/decks-week/decks-week-10292009-2009-10-29
+  sha256: 0c9ca1d7fed9cb2cac03d6da07d35c54b0846f199b9812f9aa1e1395e360a3bd
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: rnb8zhts
   capture_id: 325972
@@ -71,7 +91,7 @@ Enjoy!
 *   [10/17/2009 (Event #629817)](https://web.archive.org/web/20100122094208/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol629817)
 *   [10/17/2009 (Event #629818)](https://web.archive.org/web/20100116031851/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol629818)
 *   [10/18/2009 (Event #629819)](https://web.archive.org/web/20091029000000/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol629819)
-*   [10/18/2009 (Event #631222)](https://web.archive.org/web/20091029000000/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol631222)
+*   [10/18/2009 (Event #631222)](/en/articles/decks-of-the-week/2009/10-28-magic-online-premier-event-top-8-decklists-6)
 *   [10/18/2009 (Event #631224)](https://web.archive.org/web/20091029000000/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol631224)
 *   [10/19/2009 (Event #632665)](https://web.archive.org/web/20091029000000/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol632665)
 *   [10/19/2009 (Event #633298)](https://web.archive.org/web/20100118203001/http://www.wizards.com/magic/magazine/events.aspx?x=mtg/daily/decks/mol633298)

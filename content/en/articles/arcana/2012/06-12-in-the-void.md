@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-27 08:24:26+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qfrn80sp
 sources:
 - document_id: 3zwnh98q
   url: http://magic.wizards.com/en/articles/archive/arcana/void-2012-06-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-27 08:24:26+00'
   capture_id: 218124
   wayback_url: https://web.archive.org/web/20170827082426id_/http://magic.wizards.com/en/articles/archive/arcana/void-2012-06-12
-source_selection: The catalog's primary source rendered.
+- document_id: qfrn80sp
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/992
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/992
+  lang: en
+  template: aspx
+  captured_at: '2012-12-21 10:05:42+00'
+  capture_id: 379061
+  wayback_url: https://web.archive.org/web/20121221100542id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/992
+  sha256: fe380957d64ceda578a600c1d2aad2f84984fe895c659087b8681a7459d177fd
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3zwnh98q
   capture_id: 218124

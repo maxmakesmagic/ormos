@@ -47,6 +47,8 @@ metadata_evidence:
     captured_at: '2022-07-02 20:03:20+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kqcvp7mm
 sources:
 - document_id: h8js8p08
   url: https://magic.wizards.com/en/articles/archive/feature/legends-youll-find-streets-new-capenna-2022-04-22
@@ -64,7 +66,16 @@ sources:
   captured_at: '2022-04-23 10:32:58+00'
   capture_id: 640523
   wayback_url: https://web.archive.org/web/20220423103258id_/https://magic.wizards.com//en/articles/archive/feature/legends-youll-find-streets-new-capenna-2022-04-22
-source_selection: The catalog's primary source rendered.
+- document_id: kqcvp7mm
+  url: https://magic.wizards.com/en/news/feature/the-legends-youll-find-in-streets-of-new-capenna
+  page_key: magic.wizards.com/en/news/feature/the-legends-youll-find-in-streets-of-new-capenna
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:41:50+00'
+  capture_id: 194567
+  wayback_url: https://web.archive.org/web/20240518014150id_/https://magic.wizards.com/en/news/feature/the-legends-youll-find-in-streets-of-new-capenna
+  sha256: 89f95cf07f72d9905f1e7f9588556e60c8fa79a23fa4021079d5e01f05e9479b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h8js8p08
   capture_id: 640526

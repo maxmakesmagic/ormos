@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
     captured_at: '2022-09-28 12:37:24+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - rtb2e6eg
 sources:
 - document_id: gtm6xc0b
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-09-28 12:37:24+00'
   capture_id: 451390
   wayback_url: https://web.archive.org/web/20220928123724id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30
-source_selection: The catalog's primary source rendered.
+- document_id: rtb2e6eg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 04:11:50+00'
+  capture_id: 451391
+  wayback_url: https://web.archive.org/web/20220518041150id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-pairings-2012-08-30-0
+  sha256: 9c4ab78b7cc6428ceb72bc89c263c8a882cd6b81e7842ed5f0b2a5a4f3df73dc
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: gtm6xc0b
   capture_id: 451390

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:45:30+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - v1v4cn5s
 sources:
 - document_id: s0bn3vmz
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1106
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-05 10:26:51+00'
   capture_id: 1849771
   wayback_url: https://web.archive.org/web/20080505102651id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1106
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: v1v4cn5s
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-island-2006-06-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-island-2006-06-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 02:58:39+00'
+  capture_id: 219569
+  wayback_url: https://web.archive.org/web/20220812025839id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-island-2006-06-23
+  sha256: 26904dcaee862cb7c78f51558115994c2f5583194c47b6d7343ef0d90edd1994
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: s0bn3vmz
   capture_id: 1849771
@@ -84,7 +95,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Stephan Martiniere's **Island** from the *Ravnica* set. Enjoy.
+T this week's desktop wallpaper is Stephan Martiniere's **[Island](https://web.archive.org/web/20060623000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)** from the *Ravnica* set. Enjoy.
 
   
 

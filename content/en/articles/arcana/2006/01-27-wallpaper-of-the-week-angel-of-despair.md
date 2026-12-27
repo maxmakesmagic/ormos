@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-02 15:13:36+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - txfe7mvr
 sources:
 - document_id: bzr39zx6
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angel-despair-2006-01-27
@@ -50,19 +52,46 @@ sources:
   captured_at: '2021-12-02 15:13:36+00'
   capture_id: 219381
   wayback_url: https://web.archive.org/web/20211202151336id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angel-despair-2006-01-27
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: bzr39zx6
-  capture_id: 219381
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angel-despair-2006-01-27
-  wayback_url: https://web.archive.org/web/20211202151336id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-angel-despair-2006-01-27
-  captured_at: '2021-12-02 15:13:36+00'
-  template: drupal
   sha256: b401f89195e2c2509c7086b5bf051bb6cca8c73cf19c43edef5bf76a2d9659c9
-render_recovery: []
+- document_id: txfe7mvr
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1002
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1002
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:27:29+00'
+  capture_id: 727571
+  wayback_url: https://web.archive.org/web/20130905212729id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1002
+- document_id: txfe7mvr
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1002
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1002
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-12 00:26:00+00'
+  capture_id: 1847865
+  wayback_url: https://web.archive.org/web/20080612002600id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1002
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: txfe7mvr
+  capture_id: 1847865
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1002
+  wayback_url: https://web.archive.org/web/20080612002600id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1002
+  captured_at: '2008-06-12 00:26:00+00'
+  template: classic_asp
+  sha256: e9179a3e6bb6b9398cde7fe89b9221aa0ecf984a58f158a20f0a8721ca9cffb0
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Angel_of_Despair')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Angel of Despair
+  occurrences: 2
 ---
 This week's desktop wallpaper is Todd Lockwood's **[Angel of Despair](https://web.archive.org/web/20060127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair)** from the *Guildpact* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofDespair_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofDespair_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofDespair_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_AngelofDespair_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Angel of Despair" src="https://i.ormos.uk/91/b7/91b7de13ea714b2853fb3f021b85173ee2e7f5f7564ca592e74cbd771db60457.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20060127000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg"><img alt="Angel of Despair (1280x1024)" src="https://i.ormos.uk/bb/de/bbde7edf899191b04b3580fc5a549cfc80f5cadbf621e3d0d820e3ef3ae784e0.jpg"></a><br><a href="https://i.ormos.uk/81/ff/81ff6b676e68b7be84c2c247f713619fd85340958030a1db414cb92644bbd77c.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/24/6c/246ca0d21ae8dd69a8093660abbd0de9d29394b1896b0e888f2ed7bc988f9dd1.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/e8/85/e8855917c590d2291ec74aa0c99f8585b8f552ca742e70a9f24003e848a5ed73.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Angel of Despair" src="https://i.ormos.uk/a0/c4/a0c4dd3149582e18a1ec766c46eb38474d4be4eb6d0f189ab30946b2698a6006.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

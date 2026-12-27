@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:04:54+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qj84e0x7
 sources:
 - document_id: 9g80ndvb
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/638
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:04:54+00'
   capture_id: 1899365
   wayback_url: https://web.archive.org/web/20080503200454id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/638
-source_selection: The catalog's primary source rendered.
+- document_id: qj84e0x7
+  url: https://magic.wizards.com/en/articles/archive/arcana/konda-and-eiganjo-concept-art-2004-08-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/konda-and-eiganjo-concept-art-2004-08-30
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 23:47:04+00'
+  capture_id: 173182
+  wayback_url: https://web.archive.org/web/20220624234704id_/https://magic.wizards.com/en/articles/archive/arcana/konda-and-eiganjo-concept-art-2004-08-30
+  sha256: 6168b3dfe744143b453a0d8af682ea9e5e300ddb442878a85bfaf9734f539ac5
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9g80ndvb
   capture_id: 1899365
@@ -85,7 +96,7 @@ Today we focus on a single man whose destiny was central to the set's main tale.
 
 ![Konda, Lord of Eiganjo](https://i.ormos.uk/6e/02/6e022f2a5eecbd9c290a441a5f68a71ae5f827f14303083ee4dc7a1372954f4b.jpg)
 
-<table><tbody><tr><td>&#10;<p>Lord Konda was a <i>daimyo</i> - a feudal lord and landowner who commanded a host of samurai soldiers. He ruled from Eiganjo Castle - hence &quot;Konda, Lord of Eiganjo.&quot; </p>&#10;<p> To the left you can see a concept sketch for Konda by Ittoku, an artist responsible for a lot of the look of the Kamigawa block. Ittoku is the illustrator of <a>Rude Awakening</a>, <a>Arcbound Fiend</a> and a few other cards in <i>Mirrodin</i> block. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<p>Lord Konda was a <i>daimyo</i> - a feudal lord and landowner who commanded a host of samurai soldiers. He ruled from Eiganjo Castle - hence &quot;Konda, Lord of Eiganjo.&quot; </p>&#10;<p> To the left you can see a concept sketch for Konda by Ittoku, an artist responsible for a lot of the look of the Kamigawa block. Ittoku is the illustrator of <a href="https://web.archive.org/web/20040830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening">Rude Awakening</a>, <a href="https://web.archive.org/web/20040830000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Fiend">Arcbound Fiend</a> and a few other cards in <i>Mirrodin</i> block. </p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
   
 

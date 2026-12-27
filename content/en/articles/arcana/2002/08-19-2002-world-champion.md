@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-23 03:16:19+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yqw29eb2
 sources:
 - document_id: 4vrvye5m
   url: https://magic.wizards.com/en/articles/archive/arcana/2002-world-champion-2002-08-19
@@ -50,7 +52,24 @@ sources:
   captured_at: '2021-10-23 03:16:19+00'
   capture_id: 146316
   wayback_url: https://web.archive.org/web/20211023031619id_/https://magic.wizards.com/en/articles/archive/arcana/2002-world-champion-2002-08-19
-source_selection: The catalog's primary source rendered.
+- document_id: yqw29eb2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/163
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/163
+  lang: en
+  template: aspx
+  captured_at: '2012-11-11 08:44:10+00'
+  capture_id: 750604
+  wayback_url: https://web.archive.org/web/20121111084410id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/163
+  sha256: 28e02315529cd97cd1fbd70ae1404b46fe88552f762eb34d5d1b5b6f62bb3557
+- document_id: yqw29eb2
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/163
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/163
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:55:11+00'
+  capture_id: 1860458
+  wayback_url: https://web.archive.org/web/20080503185511id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/163
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4vrvye5m
   capture_id: 146316

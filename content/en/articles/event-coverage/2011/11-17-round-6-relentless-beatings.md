@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17
     captured_at: '2021-10-23 20:16:23+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - avvf4smb
 sources:
 - document_id: 8w5bb6gx
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17
@@ -33,7 +35,24 @@ sources:
   captured_at: '2021-10-23 20:16:23+00'
   capture_id: 554509
   wayback_url: https://web.archive.org/web/20211023201623id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17
-source_selection: The catalog's primary source rendered.
+- document_id: avvf4smb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-1
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 04:24:03+00'
+  capture_id: 554515
+  wayback_url: https://web.archive.org/web/20220527042403id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-1
+  sha256: cee4c736032dbb91741f62db91d4f191a6deb10efb592d65d8f6e7af0ae963c1
+- document_id: avvf4smb
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-20 20:44:37+00'
+  capture_id: 554512
+  wayback_url: https://web.archive.org/web/20220520204437id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-relentless-beatings-2011-11-17-0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 8w5bb6gx
   capture_id: 554509

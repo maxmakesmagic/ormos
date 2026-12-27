@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:02:44+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - g0bc9vse
 sources:
 - document_id: 0t26mfas
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/238
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:02:44+00'
   capture_id: 1867999
   wayback_url: https://web.archive.org/web/20080503190244id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/238
-source_selection: The catalog's primary source rendered.
+- document_id: g0bc9vse
+  url: https://magic.wizards.com/en/articles/archive/arcana/white-borders-2002-11-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/white-borders-2002-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 00:02:20+00'
+  capture_id: 220132
+  wayback_url: https://web.archive.org/web/20220126000220id_/https://magic.wizards.com/en/articles/archive/arcana/white-borders-2002-11-29
+  sha256: cdb392ddba7b5aa6b5c9a330b4fd7641f6b8a56ef110b453f089c071ec1f74e2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0t26mfas
   capture_id: 1867999

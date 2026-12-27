@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-core-set-2020-2019-06-20
     captured_at: '2022-08-10 19:32:08+00'
     rule: url.article_section
+  duplicate_sources:
+  - yv8ndk59
 sources:
 - document_id: q9tnv25y
   url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-core-set-2020-2019-06-20
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-08-10 19:32:08+00'
   capture_id: 266064
   wayback_url: https://web.archive.org/web/20220810193208id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-core-set-2020-2019-06-20
-source_selection: The catalog's primary source rendered.
+- document_id: yv8ndk59
+  url: https://magic.wizards.com/en/news/card-preview/tokens-core-set-2020-2019-06-20
+  page_key: magic.wizards.com/en/news/card-preview/tokens-core-set-2020-2019-06-20
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:30:52+00'
+  capture_id: 163994
+  wayback_url: https://web.archive.org/web/20240518023052id_/https://magic.wizards.com/en/news/card-preview/tokens-core-set-2020-2019-06-20
+  sha256: 25923c263e848359e2856d78482652518ad9f6361a28746a169e0fdcb0b94761
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: q9tnv25y
   capture_id: 266064

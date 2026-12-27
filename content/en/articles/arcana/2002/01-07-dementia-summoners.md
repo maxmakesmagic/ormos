@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/dementia-summoners-2002-01-07
     captured_at: '2022-08-11 08:22:24+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - vxcpqrkm
 sources:
 - document_id: 46czh1pk
   url: https://magic.wizards.com/en/articles/archive/dementia-summoners-2002-01-07
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-08-11 08:22:24+00'
   capture_id: 300755
   wayback_url: https://web.archive.org/web/20220811082224id_/https://magic.wizards.com/en/articles/archive/dementia-summoners-2002-01-07
-source_selection: The catalog's primary source rendered.
+- document_id: vxcpqrkm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/3
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/3
+  lang: en
+  template: aspx
+  captured_at: '2009-08-23 00:16:37+00'
+  capture_id: 751947
+  wayback_url: https://web.archive.org/web/20090823001637id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/3
+  sha256: 7de9d39565b38c35c7db346cb2b40222fe894bb65b3695b560c037e9f8491ca4
+- document_id: vxcpqrkm
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/3
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/3
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:08:09+00'
+  capture_id: 1873301
+  wayback_url: https://web.archive.org/web/20080503190809id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 46czh1pk
   capture_id: 300755

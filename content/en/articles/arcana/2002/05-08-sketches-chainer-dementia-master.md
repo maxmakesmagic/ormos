@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:34:15+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wc6j9ffn
 sources:
 - document_id: 7gj4m6mz
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/90
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:34:15+00'
   capture_id: 1907267
   wayback_url: https://web.archive.org/web/20080503203415id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/90
-source_selection: The catalog's primary source rendered.
+- document_id: wc6j9ffn
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-chainer-dementia-master-2002-05-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-chainer-dementia-master-2002-05-08
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 16:30:47+00'
+  capture_id: 212829
+  wayback_url: https://web.archive.org/web/20220118163047id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-chainer-dementia-master-2002-05-08
+  sha256: 89577f5b072d173ec46daac4db6757be5a46f0a67754d38da4cfce87d60b4922
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7gj4m6mz
   capture_id: 1907267
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Even though we've been talking about *Judgment* lately, this edition of Sketches is going back to the face of *Torment*,Chainer, Dementia Master. Chainer was drawn by Mark Zug.
+Even though we've been talking about *Judgment* lately, this edition of Sketches is going back to the face of *Torment*,[Chainer, Dementia Master](https://web.archive.org/web/20020508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master). Chainer was drawn by Mark Zug.
 
 ### 1\. Art Description
 

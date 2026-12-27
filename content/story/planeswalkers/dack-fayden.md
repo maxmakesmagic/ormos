@@ -183,13 +183,13 @@ Dack Fayden is a human mage from Drakeston, a village on the plane of Fiora. As 
 
     s we've mentioned a few times, there's a Magic: The Gathering comic book coming out in January. And IDW's site has an interview with the writer, Matt Forbeck. Here's an excerpt! What's the...
 
-*   [![Comic Book!](https://i.ormos.uk/e2/42/e242eb05df0b535a90065848b3bc857bbdeb0ea0680def5ce0354cfcc54f45a6.jpg)](/en/articles/arcana/2011/10-13-comic-book-2)
+*   [![Comic Book!](https://i.ormos.uk/e2/42/e242eb05df0b535a90065848b3bc857bbdeb0ea0680def5ce0354cfcc54f45a6.jpg)](/en/articles/arcana/2011/10-13-comic-book)
 
-    [article Magic Arcana](/en/articles/arcana/2011/10-13-comic-book-2)
+    [article Magic Arcana](/en/articles/arcana/2011/10-13-comic-book)
 
-    [Comic Book!](/en/articles/arcana/2011/10-13-comic-book-2)
+    [Comic Book!](/en/articles/arcana/2011/10-13-comic-book)
 
-    [by j.e.eggerth](/en/articles/arcana/2011/10-13-comic-book-2)
+    [by j.e.eggerth](/en/articles/arcana/2011/10-13-comic-book)
 
     As you may remember, on September 8, we told you about a new Magic comic book that was coming out from IDW soon. The cover looks like this: Well, now we're prepared to tell you a little more...
 

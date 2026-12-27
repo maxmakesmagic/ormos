@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-20-0
     captured_at: '2022-05-21 06:53:03+00'
     rule: meta.og_title
+  duplicate_sources:
+  - wnnnr76h
 sources:
 - document_id: 3q3xmcz0
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-20-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 06:53:03+00'
   capture_id: 349943
   wayback_url: https://web.archive.org/web/20220521065303id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-20-0
-source_selection: The catalog's primary source rendered.
+- document_id: wnnnr76h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-2000
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-2000
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 00:09:34+00'
+  capture_id: 349944
+  wayback_url: https://web.archive.org/web/20220519000934id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-eleven-dave-humpherys-vs-cassius-weathersby-2000
+  sha256: e6e04f42eeef017deac7708b32ed1bf02c86427deb5327650a5e784d77b0713f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3q3xmcz0
   capture_id: 349943

@@ -55,7 +55,7 @@ render_recovery: []
 
 [Event Coverage](/en/articles/event-coverage/undated/past-event-coverage-2) - Coverage of all major **Magic** tournaments around the world.
 
-[Facts Book](/en/articles/event-coverage/undated/facts-book-2) - **Magic** related references, statistics and facts.
+[Facts Book](/en/articles/event-coverage/undated/facts-book) - **Magic** related references, statistics and facts.
 
 [Fantasy Pro Tour](/en/events/2002/fantasypt/fantasy-pro-tour) - Try your skill at picking the winners.
 

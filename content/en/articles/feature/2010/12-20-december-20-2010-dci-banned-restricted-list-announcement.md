@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-04 10:55:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qa7yzg3x
 sources:
 - document_id: 1adejp3f
   url: https://magic.wizards.com/en/articles/archive/feature/december-20-2010-dci-banned-restricted-list-announcement-2010-12-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-04 10:55:44+00'
   capture_id: 617305
   wayback_url: https://web.archive.org/web/20221004105544id_/https://magic.wizards.com/en/articles/archive/feature/december-20-2010-dci-banned-restricted-list-announcement-2010-12-20
-source_selection: The catalog's primary source rendered.
+- document_id: qa7yzg3x
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/122k
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/122k
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 16:56:35+00'
+  capture_id: 578159
+  wayback_url: https://web.archive.org/web/20130628165635id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/122k
+  sha256: a8f9ed97a0383afdea0d3df5b233d51647e01db02f13ee8ff04022bfd669b675
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1adejp3f
   capture_id: 617305

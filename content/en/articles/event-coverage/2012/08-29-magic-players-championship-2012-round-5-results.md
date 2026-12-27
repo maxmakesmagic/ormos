@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29-0
     captured_at: '2022-05-18 09:21:19+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - 5rk15mwd
 sources:
 - document_id: 2ev5191c
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-18 09:21:19+00'
   capture_id: 451355
   wayback_url: https://web.archive.org/web/20220518092119id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: 5rk15mwd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 02:59:19+00'
+  capture_id: 451354
+  wayback_url: https://web.archive.org/web/20221005025919id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-5-results-2012-08-29
+  sha256: fcdbb7ecd3e85013252ceed10d7bd313905c40d18063588fc85ee2926b1c0619
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2ev5191c
   capture_id: 451355

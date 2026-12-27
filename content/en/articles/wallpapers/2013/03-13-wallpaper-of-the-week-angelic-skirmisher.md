@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-angelic-skirmisher-2013-03-13
     captured_at: '2022-01-21 18:04:21+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - vv0xg07d
 sources:
 - document_id: tsfmdp6q
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-angelic-skirmisher-2013-03-13
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-21 18:04:21+00'
   capture_id: 1229134
   wayback_url: https://web.archive.org/web/20220121180421id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-angelic-skirmisher-2013-03-13
-source_selection: The catalog's primary source rendered.
+- document_id: vv0xg07d
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1188
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1188
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:15:17+00'
+  capture_id: 320833
+  wayback_url: https://web.archive.org/web/20130905191517id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1188
+  sha256: d61725bf7552726d4bf59fbd44037a86f9da43c71bc29e1ea957e331d1135875
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: tsfmdp6q
   capture_id: 1229134

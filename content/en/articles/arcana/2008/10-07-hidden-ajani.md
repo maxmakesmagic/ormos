@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-08-22 10:34:57+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - q9fv5qgr
 sources:
 - document_id: 35eqtc26
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1693
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-08-22 10:34:57+00'
   capture_id: 350052
   wayback_url: https://web.archive.org/web/20100822103457id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1693
-source_selection: The catalog's primary source rendered.
+- document_id: q9fv5qgr
+  url: https://magic.wizards.com/en/articles/archive/arcana/hidden-ajani-2008-10-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/hidden-ajani-2008-10-07
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 05:20:21+00'
+  capture_id: 170677
+  wayback_url: https://web.archive.org/web/20211204052021id_/https://magic.wizards.com/en/articles/archive/arcana/hidden-ajani-2008-10-07
+  sha256: 1bf6fe7ddf6d7551b56994de2c5f2fb710d714df74b68848c6de7b206a533e5e
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 35eqtc26
   capture_id: 350052
@@ -97,7 +108,7 @@ If you look carefully at *Shards of Alara* cards, you can sometimes see planeswa
 
   
 
-In Soul's Fire, Ajani is seen creating a fiery avatar of himself, an incarnation of his passion and fury.
+In [Soul's Fire](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire), Ajani is seen creating a fiery avatar of himself, an incarnation of his passion and fury.
 
  ![Soul's Fire](https://i.ormos.uk/5f/a5/5fa576c68a2dc93e06eba238e5eb3a537cd63f4c6be6f636b8f2e26811201ec3.jpg) 
 
@@ -107,13 +118,13 @@ In Soul's Fire, Ajani is seen creating a fiery avatar of himself, an incarnation
 
   
 
-In Soul's Grace, Ajani is again working from the background, bestowing his pridemate with a ghostly avatar of himself.
+In [Soul's Grace](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Grace), Ajani is again working from the background, bestowing his pridemate with a ghostly avatar of himself.
 
  ![Soul's Grace](https://i.ormos.uk/b9/6a/b96a3ad5d5b3682f79158b10e11e4f14c7473a03639a30e5b5aa6dc40e2ddbc7.jpg) 
 
   
 
-Finally, in Soul's Might, Ajani uses his otherworldly power and wisdom to imbue a cat warrior with more inner strength.
+Finally, in [Soul's Might](https://web.archive.org/web/20081007000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Might), Ajani uses his otherworldly power and wisdom to imbue a cat warrior with more inner strength.
 
 ![](https://i.ormos.uk/9d/5a/9d5a4760ba10bdbe2141163f8aea6ecb5f3069ffa52820bcb530da9734e74b9c.jpg) 
 

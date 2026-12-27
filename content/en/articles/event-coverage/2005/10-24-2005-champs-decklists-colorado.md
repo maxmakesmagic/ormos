@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24-0
     captured_at: '2022-07-03 06:43:02+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - pqbejgr6
 sources:
 - document_id: eq7kvmj4
   url: https://magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-07-03 06:43:02+00'
   capture_id: 322189
   wayback_url: https://web.archive.org/web/20220703064302id_/https://magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24-0
-source_selection: The catalog's primary source rendered.
+- document_id: pqbejgr6
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 12:40:47+00'
+  capture_id: 322188
+  wayback_url: https://web.archive.org/web/20211024124047id_/https://magic.wizards.com/en/articles/archive/event-coverage/2005-champs-decklists-colorado-2005-10-24
+  sha256: e2fb6e7bf9473770895bd83b0215745c273bbeb3c334292226ed90982ae6af12
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: eq7kvmj4
   capture_id: 322189

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:56:47+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8wjebd0r
 sources:
 - document_id: 2hnhhfby
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/180
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:56:47+00'
   capture_id: 1862980
   wayback_url: https://web.archive.org/web/20080503185647id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/180
-source_selection: The catalog's primary source rendered.
+- document_id: 8wjebd0r
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-snapping-thragg-2002-09-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-snapping-thragg-2002-09-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 16:07:44+00'
+  capture_id: 213555
+  wayback_url: https://web.archive.org/web/20220629160744id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-snapping-thragg-2002-09-10
+  sha256: 62a2871eba126d672adb949e0e151f50c04b4d1311ec82a535ae41bbedddcc11
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2hnhhfby
   capture_id: 1862980
@@ -76,7 +87,7 @@ render_recovery:
 ---
 * * *
 
-With a whole new 350-card set to look at, we're quickly turning "Sketches" sites to *Onslaught*. The first installment will cover the card Mark debuted [yesterday](/en/articles/makingmagic/2002/09-09-wait-theres-morph), Snapping Thragg by Iain McCaig.
+With a whole new 350-card set to look at, we're quickly turning "Sketches" sites to *Onslaught*. The first installment will cover the card Mark debuted [yesterday](/en/articles/makingmagic/2002/09-09-wait-theres-morph), [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Thragg) by Iain McCaig.
 
 ### 1\. Art Description
 

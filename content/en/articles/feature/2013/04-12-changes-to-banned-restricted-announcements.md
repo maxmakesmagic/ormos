@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-20 21:13:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xhd11cfc
 sources:
 - document_id: mhcm1kfr
   url: https://magic.wizards.com/en/articles/archive/feature/changes-banned-restricted-announcements-2013-04-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-20 21:13:58+00'
   capture_id: 613900
   wayback_url: https://web.archive.org/web/20220120211358id_/https://magic.wizards.com/en/articles/archive/feature/changes-banned-restricted-announcements-2013-04-12
-source_selection: The catalog's primary source rendered.
+- document_id: xhd11cfc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/042213&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/news/042213
+  lang: en
+  template: aspx
+  captured_at: '2013-07-01 15:45:19+00'
+  capture_id: 232899
+  wayback_url: https://web.archive.org/web/20130701154519id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/042213&print=true
+  sha256: e92bb438721d9a4ffb95961b8f4b3088e7bdf27052eec879b469453b1e1a2226
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mhcm1kfr
   capture_id: 613900

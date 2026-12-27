@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-01 01:01:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zbyb94hj
 sources:
 - document_id: 9qg42kff
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-radha-heir-keld-2007-03-16
@@ -50,19 +52,52 @@ sources:
   captured_at: '2021-12-01 01:01:30+00'
   capture_id: 219666
   wayback_url: https://web.archive.org/web/20211201010130id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-radha-heir-keld-2007-03-16
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 9qg42kff
-  capture_id: 219666
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-radha-heir-keld-2007-03-16
-  wayback_url: https://web.archive.org/web/20211201010130id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-radha-heir-keld-2007-03-16
-  captured_at: '2021-12-01 01:01:30+00'
-  template: drupal
   sha256: 35a7d1199ef7072f217909af351870d7bd2896cc0e862b018538569c94335b9b
-render_recovery: []
+- document_id: zbyb94hj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1292
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1292
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:12:15+00'
+  capture_id: 738688
+  wayback_url: https://web.archive.org/web/20130905181215id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1292
+- document_id: zbyb94hj
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1292
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1292
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-02 02:29:23+00'
+  capture_id: 1852971
+  wayback_url: https://web.archive.org/web/20080502022923id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1292
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: zbyb94hj
+  capture_id: 1852971
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1292
+  wayback_url: https://web.archive.org/web/20080502022923id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1292
+  captured_at: '2008-05-02 02:29:23+00'
+  template: classic_asp
+  sha256: 926a7a57c6a73b8128b1203b3a55d3caf140645e260a7bc2cb061c87bc4e688e
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Radha,_Heir_To_Keld')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Radha, Heir To Keld
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Radha,_Heir_to_Keld')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
 ---
 This week's desktop wallpaper is Jim Murray's **[Radha, Heir To Keld](https://web.archive.org/web/20070316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radha%2C+Heir+To+Keld)** from the *Planar Chaos* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_radha_1280.jpg">&#10;							<img alt="Radha (1280x1024)" src="https://i.ormos.uk/88/ef/88ef277316e6226e387fee6aeb74a5ab86b4ad8731e511931f3c9e15dcdbb119.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_radha_1280.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_radha_1024.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/wallpaper_radha_800.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Radha, Heir to Keld" src="https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20070316000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg"><img alt="Radha (1280x1024)" src="https://i.ormos.uk/88/ef/88ef277316e6226e387fee6aeb74a5ab86b4ad8731e511931f3c9e15dcdbb119.jpg" title="Radha (1280x1024)"></a><br><br><a href="https://i.ormos.uk/d4/51/d451b596743296fae558bbd5c528b5053ca3d0b4080920bc58ee1c401ebd6f83.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/5c/c8/5cc8f834cf8a192f2c1d99a62207be6bbe850c657bc70754e557568fb5addaac.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/ab/5f/ab5f290ea50f59a6f08bee136b40b1d5820d953f0d9a4d86e58668c987a6649d.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Radha, Heir to Keld" src="https://i.ormos.uk/e5/8a/e58a68d9ea2707c4729d8b2d135ab7734f0624ceb7f00aa9f834b6bfda9b4dd6.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080501130156/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

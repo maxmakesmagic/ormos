@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-01 08:23:03+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zv4462q8
 sources:
 - document_id: s22csjnf
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-banishment-decree-2011-04-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-01 08:23:03+00'
   capture_id: 219444
   wayback_url: https://web.archive.org/web/20221001082303id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-banishment-decree-2011-04-22
-source_selection: The catalog's primary source rendered.
+- document_id: zv4462q8
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/695
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/695
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:59:37+00'
+  capture_id: 372563
+  wayback_url: https://web.archive.org/web/20130905185937id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/695
+  sha256: e6ded124c196e71ff16ac15866202be5d1415391b1488223284824c779d9ea84
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: s22csjnf
   capture_id: 219444

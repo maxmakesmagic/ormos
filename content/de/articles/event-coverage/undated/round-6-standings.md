@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-9
     captured_at: '2022-05-16 18:52:48+00'
     rule: meta.og_title
+  duplicate_sources:
+  - 6qpntax4
 sources:
 - document_id: 3f5a2zj1
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-9
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-16 18:52:48+00'
   capture_id: 557316
   wayback_url: https://web.archive.org/web/20220516185248id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-9
-source_selection: The catalog's primary source rendered.
+- document_id: 6qpntax4
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-3
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-3
+  lang: de
+  template: drupal
+  captured_at: '2022-05-18 17:47:08+00'
+  capture_id: 556298
+  wayback_url: https://web.archive.org/web/20220518174708id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-standings-2000-01-01-3
+  sha256: d32926b240ecb10c9f99cae90d3bb7b53af31cfd268da60a4d8cb78e2ca3bf33
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3f5a2zj1
   capture_id: 557316

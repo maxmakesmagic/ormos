@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17-0
     captured_at: '2021-12-05 15:52:53+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - fh8vrb2z
 sources:
 - document_id: 2tm0d75a
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-12-05 15:52:53+00'
   capture_id: 597283
   wayback_url: https://web.archive.org/web/20211205155253id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: fh8vrb2z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-05-23 09:10:59+00'
+  capture_id: 597280
+  wayback_url: https://web.archive.org/web/20220523091059id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-players-watch-2011-11-17
+  sha256: 397c24f2a1d3d61249e1e6595e556abe30ff010c2d75ed1d32a1043bf136d977
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2tm0d75a
   capture_id: 597283

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-hover-barrier-2012-10-17
     captured_at: '2022-01-18 15:29:56+00'
     rule: url.article_section
+  duplicate_sources:
+  - wc43jsar
 sources:
 - document_id: qmhb6j09
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-hover-barrier-2012-10-17
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-18 15:29:56+00'
   capture_id: 1230851
   wayback_url: https://web.archive.org/web/20220118152956id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-hover-barrier-2012-10-17
-source_selection: The catalog's primary source rendered.
+- document_id: wc43jsar
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1083
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1083
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:00:37+00'
+  capture_id: 320179
+  wayback_url: https://web.archive.org/web/20130905200037id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1083
+  sha256: 74256bd399cfd39080f27db1e7c01bc038506e9327e1b511a71f8709d26b9476
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qmhb6j09
   capture_id: 1230851

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-06-20 03:05:23+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - nh5z8027
 sources:
 - document_id: g2mfhvcd
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/60&print=true
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:02:07+00'
   capture_id: 1897085
   wayback_url: https://web.archive.org/web/20080503200207id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/60
-source_selection: The catalog's primary source rendered.
+- document_id: nh5z8027
+  url: https://magic.wizards.com/en/articles/archive/arcana/battlemage-coalition-2002-03-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/battlemage-coalition-2002-03-27
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 18:23:39+00'
+  capture_id: 153238
+  wayback_url: https://web.archive.org/web/20211024182339id_/https://magic.wizards.com/en/articles/archive/arcana/battlemage-coalition-2002-03-27
+  sha256: df1e9e797907fcaaefeed2163cfd49e0ef20b18f535dd015e805b85472efbb91
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: g2mfhvcd
   capture_id: 250942
@@ -82,8 +93,8 @@ render_recovery:
 ---
 As Matt Cavotta referred to in his [interview](/en/articles/behind-the-canvas/2002/03-27-behind-the-canvas-matt-cavotta), each Battlemage from *Planeshift* contains two parts of the Coalition symbol in its artwork, corresponding to the two kicker colors each card has.
 
-The five Battlemages are shown below (clockwise from top-left: Thornscape Battlemage, Sunscape Battlemage, Stormscape Battlemage, Nightscape Battlemage, and Thunderscape Battlemage) with the Coalition symbols highlighted. Check your other kicker cards for Coalition symbols, too!
+The five Battlemages are shown below (clockwise from top-left: [Thornscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage), [Sunscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Battlemage), [Stormscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Battlemage), [Nightscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Battlemage), and [Thunderscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage)) with the Coalition symbols highlighted. Check your other kicker cards for Coalition symbols, too!
 
 ![](https://i.ormos.uk/b4/ae/b4ae5b24d5720f08d4475b852d4453765731eebc660b7907c419dfa8915f2b64.jpg)
 
-Notice the "black" Coalition symbol on the Thunderscape Battlemage's axe. Sure, it's black, but that's really the blue symbol. Sometimes the artists make small mistakes -- so small that no one catches them until the card is printed.
+Notice the "black" Coalition symbol on the [Thunderscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage)'s axe. Sure, it's black, but that's really the blue symbol. Sometimes the artists make small mistakes -- so small that no one catches them until the card is printed.

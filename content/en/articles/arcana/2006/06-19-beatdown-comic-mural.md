@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-28 06:48:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - t4bm3se0
 sources:
 - document_id: 10hs4ys1
   url: https://magic.wizards.com/en/articles/archive/arcana/beatdown-comic-mural-2006-06-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-28 06:48:30+00'
   capture_id: 153281
   wayback_url: https://web.archive.org/web/20211128064830id_/https://magic.wizards.com/en/articles/archive/arcana/beatdown-comic-mural-2006-06-19
-source_selection: The catalog's primary source rendered.
+- document_id: t4bm3se0
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1102
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1102
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:25:54+00'
+  capture_id: 1849742
+  wayback_url: https://web.archive.org/web/20080503182554id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1102
+  sha256: 0e52dbb685947b17756f9f723bc3f080b3e3c683de1e0b868ba4562fe87f3856
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 10hs4ys1
   capture_id: 153281

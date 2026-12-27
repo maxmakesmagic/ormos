@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:49:57+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - e4en8fsr
 sources:
 - document_id: 5nzh06t5
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/146
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:49:57+00'
   capture_id: 1857057
   wayback_url: https://web.archive.org/web/20080503184957id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/146
-source_selection: The catalog's primary source rendered.
+- document_id: e4en8fsr
+  url: https://magic.wizards.com/en/articles/archive/arcana/bad-oath-2002-07-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/bad-oath-2002-07-25
+  lang: en
+  template: drupal
+  captured_at: '2021-10-20 20:51:25+00'
+  capture_id: 152840
+  wayback_url: https://web.archive.org/web/20211020205125id_/https://magic.wizards.com/en/articles/archive/arcana/bad-oath-2002-07-25
+  sha256: f663b698eea3222f9ff9796965e5730389f80bd3a81870a21cf43c9bf8ceba26
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5nzh06t5
   capture_id: 1857057
@@ -119,8 +130,8 @@ render_recovery:
 ---
 * * *
 
-The five Oath cards from the *Exodus* expansion are very powerful enchantments, and many of them lends themselves to decks. Oath of Druids and Oath of Ghouls both power dominant *Extended* decks, and Oath of Scholars was tried in blue weenie decks as a source of card advantage. Even Oath of Lieges has seen play in weird creations featuring Stasis and Squandered Resources.
+The five Oath cards from the *Exodus* expansion are very powerful enchantments, and many of them lends themselves to decks. [Oath of Druids](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) and [Oath of Ghouls](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Ghouls) both power dominant *Extended* decks, and [Oath of Scholars](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Scholars) was tried in blue weenie decks as a source of card advantage. Even [Oath of Lieges](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Lieges) has seen play in weird creations featuring [Stasis](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) and [Squandered Resources](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources).
 
-But what about the red one? Oath of Mages? The red Oath was a victim of cycle symmetry. It was initially designed to do one damage per turn to the person with the least life, not the most. Red decks tend to do better when the opponent is down on life, not up, and this card was a good fit. But it was changed to fit the other Oath templates, where the player with "less" benefited.
+But what about the red one? [Oath of Mages](https://web.archive.org/web/20020725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Mages)? The red Oath was a victim of cycle symmetry. It was initially designed to do one damage per turn to the person with the least life, not the most. Red decks tend to do better when the opponent is down on life, not up, and this card was a good fit. But it was changed to fit the other Oath templates, where the player with "less" benefited.
 
 ![Oaths](https://i.ormos.uk/e6/1e/e61ef58103dc35e74f532bd0148459a53f65c327940757fc70e02ca913491454.jpg)

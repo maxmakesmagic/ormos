@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-04 02:29:31+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p2y76qb3
 sources:
 - document_id: nvsn325b
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-corrupted-conscience-2011-03-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-04 02:29:31+00'
   capture_id: 219476
   wayback_url: https://web.archive.org/web/20220704022931id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-corrupted-conscience-2011-03-04
-source_selection: The catalog's primary source rendered.
+- document_id: p2y76qb3
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/660
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/660
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:33:41+00'
+  capture_id: 370668
+  wayback_url: https://web.archive.org/web/20130905223341id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/660
+  sha256: 765ee49e18931b4b335916a413a48cce569ac1e6270ddd174f6fcef612f278af
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nvsn325b
   capture_id: 219476

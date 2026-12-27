@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:41:45+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - s2gqs8k5
 sources:
 - document_id: aznwzjmc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/990
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:41:45+00'
   capture_id: 1908776
   wayback_url: https://web.archive.org/web/20080503204145id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/990
-source_selection: The catalog's primary source rendered.
+- document_id: s2gqs8k5
+  url: https://magic.wizards.com/en/articles/archive/arcana/guildpact-minisite-update-izzet-2006-01-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/guildpact-minisite-update-izzet-2006-01-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-22 07:01:33+00'
+  capture_id: 168445
+  wayback_url: https://web.archive.org/web/20220122070133id_/https://magic.wizards.com/en/articles/archive/arcana/guildpact-minisite-update-izzet-2006-01-11
+  sha256: b3ed7193454f232bbb270bb9f1e53b22811cff9a18e3119b9326aa06cc147afc
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: aznwzjmc
   capture_id: 1908776

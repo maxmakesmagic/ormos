@@ -94,7 +94,7 @@ The **Magic** game has shown you a handful of other planes over the years, from 
 - [The Unspeakable Combo](/en/articles/arcana/2004/09-20-the-unspeakable-combo)
 - [Sketches: Heartbeat of Spring](/en/articles/arcana/2004/09-16-sketches-heartbeat-of-spring)
 - [A Kamigawa Glossary](/en/articles/arcana/2004/09-14-a-kamigawa-glossary-part-1)
-- [Orochi art previews](/en/articles/arcana/2004/09-09-orochi-art-previews-2)
+- [Orochi art previews](/en/articles/arcana/2004/09-09-orochi-art-previews)
 - [Kami "Energy Objects"](/en/articles/arcana/2004/09-07-kami-energy-objects)
 - [Sketches: Time Stop](/en/articles/arcana/2004/09-02-sketches-time-stop)
 - [The Araba: Kamigawa's Crater Plains](/en/articles/arcana/2004/08-31-the-araba-kamigawas-crater-plains-2)

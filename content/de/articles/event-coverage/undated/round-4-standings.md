@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-4
     captured_at: '2022-05-29 11:41:18+00'
     rule: meta.og_title
+  duplicate_sources:
+  - y6dqrhe0
 sources:
 - document_id: m0pmrdqr
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-4
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-29 11:41:18+00'
   capture_id: 535605
   wayback_url: https://web.archive.org/web/20220529114118id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-4
-source_selection: The catalog's primary source rendered.
+- document_id: y6dqrhe0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-11
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-11
+  lang: de
+  template: drupal
+  captured_at: '2022-05-19 00:26:16+00'
+  capture_id: 535586
+  wayback_url: https://web.archive.org/web/20220519002616id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-4-standings-2000-01-01-11
+  sha256: e3eaca84f41ed0d198925f6f570a486f28d945d6d24a843fcc26337cb0aca2c3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: m0pmrdqr
   capture_id: 535605

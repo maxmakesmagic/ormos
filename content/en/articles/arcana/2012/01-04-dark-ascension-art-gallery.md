@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 08:25:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wammj6nb
 sources:
 - document_id: jvg4eq19
   url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-gallery-2012-01-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-25 08:25:05+00'
   capture_id: 155471
   wayback_url: https://web.archive.org/web/20220625082505id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-gallery-2012-01-04
-source_selection: The catalog's primary source rendered.
+- document_id: wammj6nb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/878
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/878
+  lang: en
+  template: aspx
+  captured_at: '2013-01-23 13:55:10+00'
+  capture_id: 376616
+  wayback_url: https://web.archive.org/web/20130123135510id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/878
+  sha256: c2625387da3a66e795210f6b883d98f47ad8910652e1a4f72f8cc2f34d0716f6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jvg4eq19
   capture_id: 155471

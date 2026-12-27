@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
     captured_at: '2021-04-19 17:59:19+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - zpzqm1kw
 sources:
 - document_id: qwz0ww76
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-04-19 17:59:19+00'
   capture_id: 464757
   wayback_url: https://web.archive.org/web/20210419175919id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
-source_selection: The catalog's primary source rendered.
+- document_id: zpzqm1kw
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
+  lang: nob
+  template: drupal
+  captured_at: '2022-09-27 10:17:12+00'
+  capture_id: 464758
+  wayback_url: https://web.archive.org/web/20220927101712id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93san-diego-round-2-rumors-my-death-2010-02-19
+  sha256: a202db043aa854c6638796d011276bb4c6fe24074e162e7db7f763b9d274ec31
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qwz0ww76
   capture_id: 464757

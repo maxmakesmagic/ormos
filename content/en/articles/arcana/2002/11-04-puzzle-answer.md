@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:00:25+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zf7cdhad
 sources:
 - document_id: frjghtcb
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/219
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:00:25+00'
   capture_id: 1866321
   wayback_url: https://web.archive.org/web/20080503190025id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/219
-source_selection: The catalog's primary source rendered.
+- document_id: zf7cdhad
+  url: https://magic.wizards.com/en/articles/archive/puzzle-answer-2002-11-04
+  page_key: magic.wizards.com/en/articles/archive/puzzle-answer-2002-11-04
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 13:42:23+00'
+  capture_id: 1145223
+  wayback_url: https://web.archive.org/web/20211028134223id_/https://magic.wizards.com/en/articles/archive/puzzle-answer-2002-11-04
+  sha256: fb486dfb37caf3059cbc44d1935e899ab6ddbcca6759682bae7c7d16a5698b94
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: frjghtcb
   capture_id: 1866321
@@ -135,12 +146,12 @@ render_recovery:
 ---
 * * *
 
-Here is the solution to yesterday's [Magic: The Puzzling](/en/articles/arcana/2002/11-01-magic-the-puzzling-2), "Double Duty." The steps can be performed in a slightly different order, but the general idea is as follows:
+Here is the solution to yesterday's [Magic: The Puzzling](/en/articles/arcana/2002/11-01-magic-the-puzzling), "Double Duty." The steps can be performed in a slightly different order, but the general idea is as follows:
 
-1.  Tap the plains and two islands to add ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to your mana pool. One island is destroyed by Blight, but that doesn't matter.
-2.  Play Green Ward on Paul's Bog Imp. Both Webs fall off the Imp.
-3.  Play Enchantment Alteration on the Green Ward. Move it to your War Mammoth.
-4.  Play Unstable Mutation on the Mammoth.
-5.  Attack with the 6/6 War Mammoth. Because it has protection from green, it can not be blocked by the Grizzly Bears or the Giant Spider. Paul can block with the Bog Imp, but even if he does, you can assign five trample damage to Paul, killing him.
+1.  Tap the plains and two islands to add ![White Mana](https://i.ormos.uk/55/78/55785924f8cda9ab2a85364f807ba172c7530e43d94b14aad222ec4bbf2589ca.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif) to your mana pool. One island is destroyed by [Blight](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight), but that doesn't matter.
+2.  Play [Green Ward](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Ward) on Paul's [Bog Imp](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp). Both [Web](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Web)s fall off the Imp.
+3.  Play [Enchantment Alteration](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enchantment+Alteration) on the [Green Ward](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Ward). Move it to your [War Mammoth](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Mammoth).
+4.  Play [Unstable Mutation](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unstable+Mutation) on the Mammoth.
+5.  Attack with the 6/6 [War Mammoth](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War+Mammoth). Because it has protection from green, it can not be blocked by the [Grizzly Bears](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Bears) or the [Giant Spider](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider). Paul can block with the [Bog Imp](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp), but even if he does, you can assign five trample damage to Paul, killing him.
 
 ![6/6 pro green War Mammoth](https://i.ormos.uk/9f/00/9f00b6e50c35983711a228384647ae5f2365b65258e3d2d2bf2c6dfcda7ffbe8.jpg)

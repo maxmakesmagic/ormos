@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:30:08+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - dsrq8g6m
 sources:
 - document_id: 00w3h6qy
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/116
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:30:08+00'
   capture_id: 1850748
   wayback_url: https://web.archive.org/web/20080503183008id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/116
-source_selection: The catalog's primary source rendered.
+- document_id: dsrq8g6m
+  url: https://magic.wizards.com/en/articles/archive/arcana/rat-flavored-2002-06-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/rat-flavored-2002-06-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 20:24:37+00'
+  capture_id: 189566
+  wayback_url: https://web.archive.org/web/20220626202437id_/https://magic.wizards.com/en/articles/archive/arcana/rat-flavored-2002-06-13
+  sha256: a91046a931b485bafc0c7f6e25e6c29afd1c540e5282e3ac0e08722991cfe513
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 00w3h6qy
   capture_id: 1850748
@@ -87,6 +98,6 @@ render_recovery:
 ---
 * * *
 
-Being a Cabal grave robber must be the worst job on Otaria. How do we know? By reading flavor text! Throughout the block, one unnamed grave robber gives us three quotes that show his building frustration with pesky vermin. Check out Decompose from *Odyssey*, Carrion Rats from *Torment*, and Rats' Feast from *Judgment*:
+Being a Cabal grave robber must be the worst job on Otaria. How do we know? By reading flavor text! Throughout the block, one unnamed grave robber gives us three quotes that show his building frustration with pesky vermin. Check out [Decompose](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decompose) from *Odyssey*, [Carrion Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Rats) from *Torment*, and [Rats' Feast](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rats%27+Feast) from *Judgment*:
 
 ![Cabal grave robber compendium](https://i.ormos.uk/67/4a/674a4e87bcdb8ec98e4c0ad36e952e19beaeb502a6f7ec827693c170f1417c58.jpg)

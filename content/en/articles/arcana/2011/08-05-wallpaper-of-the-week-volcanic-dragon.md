@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-17 06:35:22+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xq3fv5ew
 sources:
 - document_id: 9p6fppsd
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-volcanic-dragon-2011-08-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-17 06:35:22+00'
   capture_id: 219782
   wayback_url: https://web.archive.org/web/20220817063522id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-volcanic-dragon-2011-08-05
-source_selection: The catalog's primary source rendered.
+- document_id: xq3fv5ew
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/770
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/770
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:12:30+00'
+  capture_id: 374279
+  wayback_url: https://web.archive.org/web/20130905181230id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/770
+  sha256: 0f163d62f9717ec4e3ae1bcda8f8ddb827d65cf3059557533179b58b123fe350
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9p6fppsd
   capture_id: 219782

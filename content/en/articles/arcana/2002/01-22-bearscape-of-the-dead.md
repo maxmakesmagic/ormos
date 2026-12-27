@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 13:52:46+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - b7hcp3x1
 sources:
 - document_id: 0r5d9dxm
   url: https://magic.wizards.com/en/articles/archive/arcana/bearscape-dead-2002-01-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-24 13:52:46+00'
   capture_id: 153240
   wayback_url: https://web.archive.org/web/20211024135246id_/https://magic.wizards.com/en/articles/archive/arcana/bearscape-dead-2002-01-22
-source_selection: The catalog's primary source rendered.
+- document_id: b7hcp3x1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/14
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/14
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:46:17+00'
+  capture_id: 1855854
+  wayback_url: https://web.archive.org/web/20080503184617id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/14
+  sha256: 1de23b2e3cd821d59d148180850d65a0d5d62a7cb3d6507802a5bf1ccd59580f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0r5d9dxm
   capture_id: 153240

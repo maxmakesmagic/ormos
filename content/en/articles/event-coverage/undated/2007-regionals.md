@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_regionals07_welcome
     captured_at: '2009-06-03 15:25:48+00'
     rule: aspx.article_heading
+  duplicate_sources:
+  - 861etsyx
 sources:
 - document_id: mfgzqemf
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_regionals07_welcome
@@ -26,7 +28,16 @@ sources:
   captured_at: '2009-06-03 15:25:48+00'
   capture_id: 829439
   wayback_url: https://web.archive.org/web/20090603152548id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_regionals07_welcome
-source_selection: The catalog's primary source rendered.
+- document_id: 861etsyx
+  url: https://magic.wizards.com/en/events/coverage/2007-regionals
+  page_key: magic.wizards.com/en/events/coverage/2007-regionals
+  lang: en
+  template: drupal
+  captured_at: '2022-10-02 02:48:01+00'
+  capture_id: 1628
+  wayback_url: https://web.archive.org/web/20221002024801id_/https://magic.wizards.com/en/events/coverage/2007-regionals
+  sha256: 4c25940083e59d8584f2289ac54a669785970ff09caec550ee6b4abd0d73e95b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mfgzqemf
   capture_id: 829439

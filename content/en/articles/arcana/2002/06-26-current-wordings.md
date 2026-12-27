@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:36:57+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - nm4ecjar
 sources:
 - document_id: 0h6yxrjr
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/125
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:36:57+00'
   capture_id: 1852153
   wayback_url: https://web.archive.org/web/20080503183657id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/125
-source_selection: The catalog's primary source rendered.
+- document_id: nm4ecjar
+  url: https://magic.wizards.com/en/articles/archive/arcana/current-wordings-2002-06-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/current-wordings-2002-06-26
+  lang: en
+  template: drupal
+  captured_at: '2022-05-27 23:15:07+00'
+  capture_id: 155460
+  wayback_url: https://web.archive.org/web/20220527231507id_/https://magic.wizards.com/en/articles/archive/arcana/current-wordings-2002-06-26
+  sha256: 7ad81deabca4250e4804d97d465a58bebd819ec976b995409ed5f435493ce045
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0h6yxrjr
   capture_id: 1852153
@@ -126,6 +137,6 @@ It isn't a creature card, since the type line has been changed from "Summon X" t
   
   
 
-The answer is Stream of Life. Many old cards referred to targets ambiguously, but Stream of Life had it right, and the text is the same now as it was then.
+The answer is [Stream of Life](https://web.archive.org/web/20020626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life). Many old cards referred to targets ambiguously, but [Stream of Life](https://web.archive.org/web/20020626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life) had it right, and the text is the same now as it was then.
 
 ![Stream of Life](https://i.ormos.uk/47/f6/47f6c6cc2ff0ec2544a768b3da96951999e1007bfc12822362c11122bdd4b8b7.jpg)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:56:36+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r0j0kjx8
 sources:
 - document_id: c81dv9hs
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/178
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:56:36+00'
   capture_id: 1862767
   wayback_url: https://web.archive.org/web/20080503185636id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/178
-source_selection: The catalog's primary source rendered.
+- document_id: r0j0kjx8
+  url: https://magic.wizards.com/en/articles/archive/early-phasing-2002-09-06
+  page_key: magic.wizards.com/en/articles/archive/early-phasing-2002-09-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 12:07:20+00'
+  capture_id: 304926
+  wayback_url: https://web.archive.org/web/20220704120720id_/https://magic.wizards.com/en/articles/archive/early-phasing-2002-09-06
+  sha256: db3dc96440f2fe91a974ce91ea68710e4b177b5a61797e336b4bd3026d4daa1f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: c81dv9hs
   capture_id: 1862767
@@ -75,7 +86,7 @@ I never realized phasing was so popular in the early days of **Magic**.
 
 <figure class="card-frame"><a><img alt="Tawnos's Coffin" src="https://i.ormos.uk/9d/25/9d25ebe7410e8ab64b7781fca8ebad9f416868d6f93bfa4b00144def7ab6c49d.jpg"></a></figure>
 
-Just like [Oubliette](/en/articles/arcana/2002/08-09-old-cards-new-words-2) before it, *Antiquities'* Tawnos's Coffin was created as a way to remove a creature from the game temporarily. The creature could let out of the coffin at which point it would return to play in tact, complete with counters, enchantments, and so on.
+Just like [Oubliette](/en/articles/arcana/2002/08-09-old-cards-new-words) before it, *Antiquities'* Tawnos's Coffin was created as a way to remove a creature from the game temporarily. The creature could let out of the coffin at which point it would return to play in tact, complete with counters, enchantments, and so on.
 
 Modern rules state that a creature that is removed from the game has no memory of ever being in play… so how does the Coffin handle such interactions under *Sixth Edition* rules? With phasing.
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-18 01:03:06+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ycg0r60m
 sources:
 - document_id: 3vypyg2k
   url: https://magic.wizards.com/en/articles/archive/arcana/hungry-hill-2004-12-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-18 01:03:06+00'
   capture_id: 170892
   wayback_url: https://web.archive.org/web/20211018010306id_/https://magic.wizards.com/en/articles/archive/arcana/hungry-hill-2004-12-22
-source_selection: The catalog's primary source rendered.
+- document_id: ycg0r60m
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/718
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/718
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:21:18+00'
+  capture_id: 1903281
+  wayback_url: https://web.archive.org/web/20080503202118id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/718
+  sha256: 3d9481b5e3e73e115dd312528cd292c0bfbd7787478f2af3688c7ca8b6268097
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3vypyg2k
   capture_id: 170892

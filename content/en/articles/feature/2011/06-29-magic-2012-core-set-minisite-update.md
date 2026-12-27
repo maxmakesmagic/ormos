@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-30 13:18:03+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - b4y1htnn
 sources:
 - document_id: 1f6eav5e
   url: https://magic.wizards.com/en/articles/archive/feature/magic-2012-core-set-minisite-update-2011-06-29
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-30 13:18:03+00'
   capture_id: 641393
   wayback_url: https://web.archive.org/web/20220930131803id_/https://magic.wizards.com/en/articles/archive/feature/magic-2012-core-set-minisite-update-2011-06-29
-source_selection: The catalog's primary source rendered.
+- document_id: b4y1htnn
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/149a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/149a
+  lang: en
+  template: aspx
+  captured_at: '2013-06-29 14:04:37+00'
+  capture_id: 580355
+  wayback_url: https://web.archive.org/web/20130629140437id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/149a
+  sha256: 22d6e0b745c0958acab3dc5fd30401929397209ca648558fe08e27222a61d150
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1f6eav5e
   capture_id: 641393

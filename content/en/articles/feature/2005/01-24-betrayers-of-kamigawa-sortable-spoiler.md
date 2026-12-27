@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-27 09:53:59+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mqyec9vk
 sources:
 - document_id: dbcm6996
   url: https://magic.wizards.com/en/articles/archive/feature/betrayers-kamigawa-sortable-spoiler-2005-01-24
@@ -50,7 +52,24 @@ sources:
   captured_at: '2021-10-27 09:53:59+00'
   capture_id: 609918
   wayback_url: https://web.archive.org/web/20211027095359id_/https://magic.wizards.com/en/articles/archive/feature/betrayers-kamigawa-sortable-spoiler-2005-01-24
-source_selection: The catalog's primary source rendered.
+- document_id: mqyec9vk
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/248
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/248
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 16:47:12+00'
+  capture_id: 809821
+  wayback_url: https://web.archive.org/web/20090603164712id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/248
+  sha256: 981d1278f891f2724ae1bd97d4eec88d9ab87fd0da9894d1716b49cf055e9c28
+- document_id: mqyec9vk
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/248
+  page_key: wizards.com/default.asp?x=mtgcom/feature/248
+  lang: en
+  template: classic_asp
+  captured_at: '2008-04-28 07:44:06+00'
+  capture_id: 2015315
+  wayback_url: https://web.archive.org/web/20080428074406id_/http://www.wizards.com/default.asp?x=mtgcom/feature/248
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dbcm6996
   capture_id: 609918

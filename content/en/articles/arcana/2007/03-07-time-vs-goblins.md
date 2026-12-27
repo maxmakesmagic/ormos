@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-04 10:29:30+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - s59n2gtn
 sources:
 - document_id: d836gw3h
   url: https://magic.wizards.com/en/articles/archive/arcana/time-vs-goblins-2007-03-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-04 10:29:30+00'
   capture_id: 216171
   wayback_url: https://web.archive.org/web/20211204102930id_/https://magic.wizards.com/en/articles/archive/arcana/time-vs-goblins-2007-03-07
-source_selection: The catalog's primary source rendered.
+- document_id: s59n2gtn
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1285
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1285
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:38:59+00'
+  capture_id: 1852828
+  wayback_url: https://web.archive.org/web/20080503183859id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1285
+  sha256: 387a1ec6f513a22850a41771988a258bc11a02b370452dcfc030ab8a78d45b44
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d836gw3h
   capture_id: 216171

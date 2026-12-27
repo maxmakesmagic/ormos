@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/lorwyn-legend-art-2008-01-03
     captured_at: '2022-06-30 10:19:16+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - rqh7c9rz
 sources:
 - document_id: cxtscp01
   url: https://magic.wizards.com/en/articles/archive/lorwyn-legend-art-2008-01-03
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-06-30 10:19:16+00'
   capture_id: 758453
   wayback_url: https://web.archive.org/web/20220630101916id_/https://magic.wizards.com/en/articles/archive/lorwyn-legend-art-2008-01-03
-source_selection: The catalog's primary source rendered.
+- document_id: rqh7c9rz
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1496
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1496
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:53:04+00'
+  capture_id: 1857724
+  wayback_url: https://web.archive.org/web/20080503185304id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1496
+  sha256: 2827b097eaea814c49cf9e655d94d4e514c4e76526719a903803e26a16552a4d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cxtscp01
   capture_id: 758453

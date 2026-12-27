@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:11:11+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - rb2x568x
 sources:
 - document_id: k2knbx4q
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/331
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:11:11+00'
   capture_id: 1875980
   wayback_url: https://web.archive.org/web/20080503191111id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/331
-source_selection: The catalog's primary source rendered.
+- document_id: rb2x568x
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-infernal-caretaker-2003-04-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-infernal-caretaker-2003-04-22
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 04:06:49+00'
+  capture_id: 213127
+  wayback_url: https://web.archive.org/web/20211019040649id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-infernal-caretaker-2003-04-22
+  sha256: 998a118245941e1709c98dcb2fd1232ef4cb387757c3cf00c448011734493c74
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: k2knbx4q
   capture_id: 1875980
@@ -95,7 +106,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at Infernal Caretaker, an uncommon black Cleric from *Legions*. The card was illustrated by Christopher Moeller, the man behind Meddling Mage and Pernicious Deed, among others.
+This week's "Sketches" looks at [Infernal Caretaker](https://web.archive.org/web/20030422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Caretaker), an uncommon black Cleric from *Legions*. The card was illustrated by Christopher Moeller, the man behind [Meddling Mage](https://web.archive.org/web/20030422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Meddling+Mage) and [Pernicious Deed](https://web.archive.org/web/20030422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed), among others.
 
 ### 1\. Art Description
 
@@ -112,7 +123,7 @@ This is the preliminary sketch submitted by Chistopher.
 
 ![Infernal Caretaker sketch](https://i.ormos.uk/48/90/48907fb839fde756287eec2b17257db32b9d93f89763c23ff2f59416880ae0fe.jpg)
 
-The card originally acted like a sort of Aphetto Dredging variant, allowing you to return all creatures of a chosen type from your graveyard to your hand when flipped. Development changed it to just Zombies, so the creatures in the portal had to be changed to be primarily zombies. 
+The card originally acted like a sort of [Aphetto Dredging](https://web.archive.org/web/20030422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Dredging) variant, allowing you to return all creatures of a chosen type from your graveyard to your hand when flipped. Development changed it to just Zombies, so the creatures in the portal had to be changed to be primarily zombies.
 
 ### 3\. Final Art
 

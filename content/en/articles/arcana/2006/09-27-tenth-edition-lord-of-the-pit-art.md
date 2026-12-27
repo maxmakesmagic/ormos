@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-18 11:30:15+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v3ywz8nj
 sources:
 - document_id: fjzrshe2
   url: https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-lord-pit-art-2006-09-27
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-18 11:30:15+00'
   capture_id: 215864
   wayback_url: https://web.archive.org/web/20211018113015id_/https://magic.wizards.com/en/articles/archive/arcana/tenth-edition-lord-pit-art-2006-09-27
-source_selection: The catalog's primary source rendered.
+- document_id: v3ywz8nj
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1172
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1172
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:31:08+00'
+  capture_id: 1850967
+  wayback_url: https://web.archive.org/web/20080503183108id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1172
+  sha256: b2a3695c3c9bce8411e25cb506ddc84ffa0a517b14ce96cb846264c9ab55ce18
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fjzrshe2
   capture_id: 215864

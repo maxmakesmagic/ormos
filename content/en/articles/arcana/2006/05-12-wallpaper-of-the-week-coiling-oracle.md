@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 12:10:43+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - y6bmgjny
 sources:
 - document_id: 6n3t1npa
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coiling-oracle-2006-05-12
@@ -50,19 +52,46 @@ sources:
   captured_at: '2022-07-05 12:10:43+00'
   capture_id: 219467
   wayback_url: https://web.archive.org/web/20220705121043id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coiling-oracle-2006-05-12
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6n3t1npa
-  capture_id: 219467
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coiling-oracle-2006-05-12
-  wayback_url: https://web.archive.org/web/20220705121043id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coiling-oracle-2006-05-12
-  captured_at: '2022-07-05 12:10:43+00'
-  template: drupal
   sha256: 7e3be32702cebbd602b97ea27e6b51c664c01de9634a88332738628e36de8dcd
-render_recovery: []
+- document_id: y6bmgjny
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1077
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1077
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:44:48+00'
+  capture_id: 730705
+  wayback_url: https://web.archive.org/web/20130905184448id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1077
+- document_id: y6bmgjny
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1077
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1077
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-16 12:14:19+00'
+  capture_id: 1849126
+  wayback_url: https://web.archive.org/web/20080616121419id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1077
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: y6bmgjny
+  capture_id: 1849126
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1077
+  wayback_url: https://web.archive.org/web/20080616121419id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1077
+  captured_at: '2008-06-16 12:14:19+00'
+  template: classic_asp
+  sha256: 73f2e8a1d8f7780a750302d9ab56a92e1b5a8c579f840f5ae20261a155f2f020
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Coiling_Oracle')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Coiling Oracle
+  occurrences: 2
 ---
 T this week's desktop wallpaper is Mark Zug's **[Coiling Oracle](https://web.archive.org/web/20060512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coiling+Oracle)** from the *Dissension* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CoilingOracle_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CoilingOracle_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CoilingOracle_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CoilingOracle_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Coiling Oracle" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20060512000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg"><img alt="Coiling Oracle (1280x1024)" src="https://i.ormos.uk/db/5f/db5f22b5ada7ca965b3601519496e17199db950e33366e8e81c2cc6ce99a4318.jpg"></a><br><a href="https://i.ormos.uk/c7/eb/c7eb87a17414c1a8c09756cbe0d89a9c339dc8115821cb1b500a2523dae2149e.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/39/05/3905c95f0e79a45fd2ab716c13ea6cc655e12115fb2aa4c42ffe5c590a2f5950.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/f2/ef/f2ef5d758fd51f0505402dabe757b92458d568dea31d937a57e24dbd1bf0f9f2.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Coiling Oracle" src="https://i.ormos.uk/01/69/01697972ceea82ab2ebf67a089fb9eb5a18ee2d1572c4a95aa900af0d88dc62b.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

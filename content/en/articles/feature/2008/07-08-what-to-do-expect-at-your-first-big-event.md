@@ -192,7 +192,7 @@ Almost all judges are also *Magic* players. Judges often draft, especially if th
 
 **Reviews:**
 
-The DCI is all about judge growth. Quality judges provide an enjoyable and consistent tournament experience across the entire *Magic*-playing world. No judge can improve without feedback, however, so it is important to a) provide that feedback to others and b) accept the feedback that others give you. The review area of the [judge center](/en/articles/event-coverage/undated/judges-2) is the tool of choice for this purpose.
+The DCI is all about judge growth. Quality judges provide an enjoyable and consistent tournament experience across the entire *Magic*-playing world. No judge can improve without feedback, however, so it is important to a) provide that feedback to others and b) accept the feedback that others give you. The review area of the [judge center](/en/articles/event-coverage/undated/judges) is the tool of choice for this purpose.
 
 It is recommended that you provide honest and useful reviews for at least two other judges after the event (more than two is also quite welcome). It is also recommended that you speak with the judges you intend to review in person before the event is over. An unexpected review (particularly a less-than-glowing one) can be a shocker.
 

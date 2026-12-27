@@ -18,6 +18,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car
     captured_at: '2022-08-07 22:37:38+00'
     rule: meta.og_title
+  duplicate_sources:
+  - q8ysgj93
 sources:
 - document_id: n6ysg0bh
   url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car
@@ -27,7 +29,16 @@ sources:
   captured_at: '2022-08-07 22:37:38+00'
   capture_id: 583466
   wayback_url: https://web.archive.org/web/20220807223738id_/https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car
-source_selection: The catalog's primary source rendered.
+- document_id: q8ysgj93
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-0
+  lang: dan
+  template: drupal
+  captured_at: '2022-05-27 20:19:52+00'
+  capture_id: 583469
+  wayback_url: https://web.archive.org/web/20220527201952id_/https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-dirk-baberowski-phoenix-foundation-vs-andrew-cuneo-car-0
+  sha256: 53d197505471c20c7a1a674020238d86d9080950801d0e23de98d4d5a776e109
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: n6ysg0bh
   capture_id: 583466

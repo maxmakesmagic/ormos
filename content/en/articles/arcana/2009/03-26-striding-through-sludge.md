@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-17 13:13:01+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - hr93gjms
 sources:
 - document_id: 6wd3jjre
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/154
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-17 13:13:01+00'
   capture_id: 345286
   wayback_url: https://web.archive.org/web/20100117131301id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/154
-source_selection: The catalog's primary source rendered.
+- document_id: hr93gjms
+  url: https://magic.wizards.com/en/articles/archive/arcana/striding-through-sludge-2009-03-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/striding-through-sludge-2009-03-26
+  lang: en
+  template: drupal
+  captured_at: '2021-11-27 18:42:58+00'
+  capture_id: 215512
+  wayback_url: https://web.archive.org/web/20211127184258id_/https://magic.wizards.com/en/articles/archive/arcana/striding-through-sludge-2009-03-26
+  sha256: 1b23e09a9720d047db495091fe7ec80337f18803916ddd02b4d41f35c8757825
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 6wd3jjre
   capture_id: 345286
@@ -71,7 +82,7 @@ render_recovery:
 ---
 When *Conflux* was concepted, the idea was that cards would show the results of planes overlapping, so there would be cards that combined the feel of Bant and Naya, for example.
 
-So when Franz Vohwinkel's initial sketch for Sludge Strider came back, there was a little concern that it looked too purely Grixis-y:
+So when Franz Vohwinkel's initial sketch for [Sludge Strider](https://web.archive.org/web/20090326000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sludge+Strider) came back, there was a little concern that it looked too purely Grixis-y:
 
 ![](https://i.ormos.uk/29/da/29da7e56fa481bfe56cc1cdc94a60f0b58562ec9d8a59815ba8e75ccd0b5f8a6.jpg) 
 

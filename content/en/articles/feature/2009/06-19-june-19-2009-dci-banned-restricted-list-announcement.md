@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-17 07:03:15+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vba9nqq2
 sources:
 - document_id: m43gaddm
   url: https://magic.wizards.com/en/articles/archive/news/june-19-2009-dci-banned-restricted-list-announcement-2009-06-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-17 07:03:15+00'
   capture_id: 1100399
   wayback_url: https://web.archive.org/web/20220817070315id_/https://magic.wizards.com/en/articles/archive/news/june-19-2009-dci-banned-restricted-list-announcement-2009-06-19
-source_selection: The catalog's primary source rendered.
+- document_id: vba9nqq2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/43d
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/43d
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 17:40:22+00'
+  capture_id: 602407
+  wayback_url: https://web.archive.org/web/20130411174022id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/43d
+  sha256: 48b39d90ae6ab45d657b56c4698ba3533e13c338f758e04141f43b188dba6c42
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: m43gaddm
   capture_id: 1100399

@@ -82,7 +82,7 @@ render_recovery:
   - Time Spiral
   occurrences: 12
 ---
-*To see the changes, click [here](/en/articles/feature/2010/12-20-december-20-2010-dci-banned-restricted-list-announcement-2).* 
+*To see the changes, click [here](/en/articles/feature/2010/12-20-december-20-2010-dci-banned-restricted-list-announcement).*
 
 The DCI has made efforts to control the size of the banned & restricted lists, especially for eternal formats where banned cards never rotate out of the format. Standard, Extended, and *Scars of Mirrodin* Block Constructed each have no banned cards. The current Legacy banned list is shorter than the Legacy banned list when the format [first debuted](/en/articles/latestdevelopments/2004/09-03-september-b-r-list-update) in its current form in 2004, and is equal in size to the shortest such list ever. Several thousand cards have been added to the format since then, and the percentage of the format that is on the banned list has plummeted. The current Vintage banned & restricted lists total to fewer cards than the lists had 10 years ago. Again, the percentage of the format that is on the banned list has fallen, to an all time low. While these lists may grow in the future, they have not been growing recently.
 

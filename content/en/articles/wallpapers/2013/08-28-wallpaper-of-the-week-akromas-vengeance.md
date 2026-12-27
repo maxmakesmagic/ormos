@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-akromas-vengeance-2013-08-28
     captured_at: '2022-01-24 16:12:31+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - hm0w584h
 sources:
 - document_id: 1p9racew
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-akromas-vengeance-2013-08-28
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-24 16:12:31+00'
   capture_id: 1229124
   wayback_url: https://web.archive.org/web/20220124161231id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-akromas-vengeance-2013-08-28
-source_selection: The catalog's primary source rendered.
+- document_id: hm0w584h
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1308
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1308
+  lang: en
+  template: aspx
+  captured_at: '2013-09-07 02:16:41+00'
+  capture_id: 321587
+  wayback_url: https://web.archive.org/web/20130907021641id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1308
+  sha256: 87f138eaeffe2a368f78a16e126c64c369acaf90dc6fd6d22c63efbf86d6e6d0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1p9racew
   capture_id: 1229124

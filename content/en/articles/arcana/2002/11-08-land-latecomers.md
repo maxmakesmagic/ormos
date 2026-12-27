@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:00:47+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 3nnj4654
 sources:
 - document_id: 0hqe1jvv
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/223
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:00:47+00'
   capture_id: 1866755
   wayback_url: https://web.archive.org/web/20080503190047id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/223
-source_selection: The catalog's primary source rendered.
+- document_id: 3nnj4654
+  url: https://magic.wizards.com/en/articles/archive/arcana/land-latecomers-2002-11-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/land-latecomers-2002-11-08
+  lang: en
+  template: drupal
+  captured_at: '2021-10-21 12:06:25+00'
+  capture_id: 173236
+  wayback_url: https://web.archive.org/web/20211021120625id_/https://magic.wizards.com/en/articles/archive/arcana/land-latecomers-2002-11-08
+  sha256: ae91c2cbbdc6bcd21a8027501169337e6ef2f854473ea95ffafefb1df2bbf298
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0hqe1jvv
   capture_id: 1866755

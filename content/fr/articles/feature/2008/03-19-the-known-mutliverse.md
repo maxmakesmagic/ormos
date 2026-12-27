@@ -499,7 +499,7 @@ Azoria apparaît dans la bande dessinée *Ice Age On the World of **Magic: The G
 
 **Cabralin**
 
-['Roreca's Tale'](/en/articles/arcana/2008/03-19-rorecas-tale-2) est une histoire écrite par Richard Garfield pour le *Guide du Joueur de **Magic: The Gathering*** de 1994. Dans cette nouvelle, l'arpenteur Worzel se souvient de Cabralin, 'un plan pacifique de collines et des champs'
+['Roreca's Tale'](/en/articles/arcana/2008/03-19-rorecas-tale) est une histoire écrite par Richard Garfield pour le *Guide du Joueur de **Magic: The Gathering*** de 1994. Dans cette nouvelle, l'arpenteur Worzel se souvient de Cabralin, 'un plan pacifique de collines et des champs'
 
 **Cridhe**
 
@@ -513,7 +513,7 @@ Dans le roman *Planeswalker* par Lynn Abbey, Urza visite Equilor, un des plans l
 
 **Ergamon**
 
-Ergamon est un 'petit plan caché' avec des 'pics colossaux et une faune exotique'. C'est dans ce plan que se déroule ['Roreca's Tale'](/en/articles/arcana/2008/03-19-rorecas-tale-2), une nouvelle écrite par Richard Garfield pour le *Guide du Joueur de **Magic: The Gathering*** de 1994.
+Ergamon est un 'petit plan caché' avec des 'pics colossaux et une faune exotique'. C'est dans ce plan que se déroule ['Roreca's Tale'](/en/articles/arcana/2008/03-19-rorecas-tale), une nouvelle écrite par Richard Garfield pour le *Guide du Joueur de **Magic: The Gathering*** de 1994.
 
 **Gastal**
 

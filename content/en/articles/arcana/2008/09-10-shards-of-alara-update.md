@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-08 22:16:40+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - psvbt4ef
 sources:
 - document_id: awntmksm
   url: https://magic.wizards.com/en/articles/archive/arcana/shards-alara-update-2008-09-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-08 22:16:40+00'
   capture_id: 191754
   wayback_url: https://web.archive.org/web/20211208221640id_/https://magic.wizards.com/en/articles/archive/arcana/shards-alara-update-2008-09-10
-source_selection: The catalog's primary source rendered.
+- document_id: psvbt4ef
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1674
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1674
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:39:22+00'
+  capture_id: 347958
+  wayback_url: https://web.archive.org/web/20090604073922id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1674
+  sha256: 4cd5d171c3e351800802b530d0207c163fd3818749a96a7b84a8960a6e9bf97a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: awntmksm
   capture_id: 191754

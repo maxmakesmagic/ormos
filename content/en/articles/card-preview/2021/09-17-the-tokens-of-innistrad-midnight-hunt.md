@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/news/card-preview/the-tokens-of-innistrad-midnight-hunt
     captured_at: '2024-05-18 01:55:33+00'
     rule: url.article_section
+  duplicate_sources:
+  - 5w8vz85r
 sources:
 - document_id: 45rcjwc1
   url: https://magic.wizards.com/en/news/card-preview/the-tokens-of-innistrad-midnight-hunt
@@ -49,15 +51,32 @@ sources:
   captured_at: '2024-05-18 01:55:33+00'
   capture_id: 163810
   wayback_url: https://web.archive.org/web/20240518015533id_/https://magic.wizards.com/en/news/card-preview/the-tokens-of-innistrad-midnight-hunt
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 45rcjwc1
-  capture_id: 163810
-  url: https://magic.wizards.com/en/news/card-preview/the-tokens-of-innistrad-midnight-hunt
-  wayback_url: https://web.archive.org/web/20240518015533id_/https://magic.wizards.com/en/news/card-preview/the-tokens-of-innistrad-midnight-hunt
-  captured_at: '2024-05-18 01:55:33+00'
-  template: contentful
   sha256: 8401c6697613e565520be465733a4ca60b052b9e654ae43b3817c993b753a55d
+- document_id: 5w8vz85r
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  page_key: magic.wizards.com/en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 17:39:18+00'
+  capture_id: 266200
+  wayback_url: https://web.archive.org/web/20220811173918id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+- document_id: 5w8vz85r
+  url: https://magic.wizards.com//en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  page_key: magic.wizards.com//en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  lang: en
+  template: drupal
+  captured_at: '2021-09-19 22:02:49+00'
+  capture_id: 266196
+  wayback_url: https://web.archive.org/web/20210919220249id_/https://magic.wizards.com//en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 5w8vz85r
+  capture_id: 266200
+  url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  wayback_url: https://web.archive.org/web/20220811173918id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-innistrad-midnight-hunt-2021-09-17
+  captured_at: '2022-08-11 17:39:18+00'
+  template: drupal
+  sha256: 8a3c21604eff16cff3459864d318b596264f1c44ee33547803f584745fb5f1f7
 render_recovery: []
 ---
 Shield your candle flame and huddle close to gaze upon the tokens of [*Innistrad: Midnight Hunt*](https://web.archive.org/web/20210917000000/https://magic.wizards.com/en/products/midnight-hunt)! The set and [its associated Commander decks](/en/articles/feature/2021/09-13-innistrad-midnight-hunt-commander-decklists) contain a combined 27 full-art tokens, two emblems, and one double-sided Day // Night token. In Draft and Set Boosters, you can find two emblems, sixteen full-art tokens, and the double-sided Day // Night token (exclusive to Draft and Set Boosters). In Collector Boosters, you can find many of these as traditional foil double-sided tokens.

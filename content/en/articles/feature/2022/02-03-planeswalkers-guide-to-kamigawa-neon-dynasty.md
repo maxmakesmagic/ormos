@@ -48,6 +48,8 @@ metadata_evidence:
     captured_at: '2022-02-21 13:22:04+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - htbdce4k
 sources:
 - document_id: 2mjjtjj7
   url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-kamigawa-neon-dynasty-2022-02-03
@@ -65,7 +67,16 @@ sources:
   captured_at: '2022-02-04 16:39:00+00'
   capture_id: 656230
   wayback_url: https://web.archive.org/web/20220204163900id_/https://magic.wizards.com//en/articles/archive/feature/planeswalkers-guide-kamigawa-neon-dynasty-2022-02-03
-source_selection: The catalog's primary source rendered.
+- document_id: htbdce4k
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-kamigawa-neon-dynasty-2022-02-03
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-kamigawa-neon-dynasty-2022-02-03
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:50:43+00'
+  capture_id: 189352
+  wayback_url: https://web.archive.org/web/20240518015043id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-kamigawa-neon-dynasty-2022-02-03
+  sha256: 83fa4cf8b4935c27c0e7a59a678e3a9d1627ed7b1ef0b36c5c0fd642668e562d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2mjjtjj7
   capture_id: 656233

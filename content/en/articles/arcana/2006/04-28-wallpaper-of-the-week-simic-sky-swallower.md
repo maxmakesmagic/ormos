@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 23:32:11+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tr4gw8k2
 sources:
 - document_id: dnj55esk
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-simic-sky-swallower-2006-04-28
@@ -50,19 +52,46 @@ sources:
   captured_at: '2022-06-29 23:32:11+00'
   capture_id: 219688
   wayback_url: https://web.archive.org/web/20220629233211id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-simic-sky-swallower-2006-04-28
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: dnj55esk
-  capture_id: 219688
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-simic-sky-swallower-2006-04-28
-  wayback_url: https://web.archive.org/web/20220629233211id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-simic-sky-swallower-2006-04-28
-  captured_at: '2022-06-29 23:32:11+00'
-  template: drupal
   sha256: 6901c39bf841cb94faef9c4140ae6db2a1ad3bc9ded54dd47deeee64ca096f85
-render_recovery: []
+- document_id: tr4gw8k2
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1067
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1067
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:51:19+00'
+  capture_id: 730537
+  wayback_url: https://web.archive.org/web/20130905195119id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1067
+- document_id: tr4gw8k2
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1067
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1067
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-16 12:14:08+00'
+  capture_id: 1848958
+  wayback_url: https://web.archive.org/web/20080616121408id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1067
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: tr4gw8k2
+  capture_id: 1848958
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1067
+  wayback_url: https://web.archive.org/web/20080616121408id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1067
+  captured_at: '2008-06-16 12:14:08+00'
+  template: classic_asp
+  sha256: 9597a616672a502258a0e6efd7c709765e6408632acbeff59ac974b5d098bbaa
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Simic_Sky_Swallower')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Simic Sky Swallower
+  occurrences: 2
 ---
 T this week's desktop wallpaper is rk post's **[Simic Sky Swallower](https://web.archive.org/web/20060428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simic+Sky+Swallower)** from the *Dissension* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SimicSkySwallower_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SimicSkySwallower_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SimicSkySwallower_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_SimicSkySwallower_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<div><div><img alt="Simic Sky Swallower" src="https://i.ormos.uk/1f/74/1f74023c57456893fed9cc0e6692871057c8dd903628dbfb76f725918a9d8f00.jpg"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20060428000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table><tbody><tr><td><a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg"><img alt="Simic Sky Swallower (1280x1024)" src="https://i.ormos.uk/37/9f/379f29d511150a806578a4fcfcb1e486bc3eff10e243d59308b006bed1481408.jpg"></a><br><a href="https://i.ormos.uk/f7/40/f740dd2b53bf3dbcd813dfc617a9d5e7b48f86968bfbcf9ea631f2504035ac66.jpg">1280x1024 pixels</a><br><a href="https://i.ormos.uk/fb/c0/fbc00676fe91ea3ce725752cb6ecc8982ca3186046b8ecb6ec41a09e8657448c.jpg">1024x768 pixels</a><br><a href="https://i.ormos.uk/a8/ec/a8ec2d0685811e5b044a11bfacc0f1d4c4e23190657cf60d8b3ff7ed94b304e4.jpg">800x600 pixels</a></td>&#10;<td> </td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Simic Sky Swallower" src="https://i.ormos.uk/0c/48/0c489ab6cffab94f0b8e62f4ff7d4014b2b909fee597858065d8b2592be04823.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20080516113235/http://www.wizards.com/default.asp?x=mtgcom/wpotwarchive)

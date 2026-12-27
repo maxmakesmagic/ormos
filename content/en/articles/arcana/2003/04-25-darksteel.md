@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:11:21+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ptf5wxjb
 sources:
 - document_id: 65hnbftw
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/333
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:11:21+00'
   capture_id: 1876141
   wayback_url: https://web.archive.org/web/20080503191121id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/333
-source_selection: The catalog's primary source rendered.
+- document_id: ptf5wxjb
+  url: https://magic.wizards.com/en/articles/archive/arcana/darksteel-2003-04-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/darksteel-2003-04-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 17:13:21+00'
+  capture_id: 155560
+  wayback_url: https://web.archive.org/web/20220701171321id_/https://magic.wizards.com/en/articles/archive/arcana/darksteel-2003-04-25
+  sha256: 2a1443ce14114effba0d33ea90496a3a07edb07aa41110447e7b3fcf93beaaa2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 65hnbftw
   capture_id: 1876141

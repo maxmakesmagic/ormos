@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-17 01:40:21+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rdrr3btm
 sources:
 - document_id: g20bx8rv
   url: https://magic.wizards.com/en/articles/archive/feature/magic-online-announces-new-ipa-qualifier-series-2007-03-16
@@ -50,7 +52,24 @@ sources:
   captured_at: '2021-10-17 01:40:21+00'
   capture_id: 642236
   wayback_url: https://web.archive.org/web/20211017014021id_/https://magic.wizards.com/en/articles/archive/feature/magic-online-announces-new-ipa-qualifier-series-2007-03-16
-source_selection: The catalog's primary source rendered.
+- document_id: rdrr3btm
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/394&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/394
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:03:58+00'
+  capture_id: 257680
+  wayback_url: https://web.archive.org/web/20090603170358id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/394&print=true
+  sha256: b75df8a593f27313686595a6b9eabefb94b062c6c29393fdf80da2e66dc1df66
+- document_id: rdrr3btm
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/394
+  page_key: wizards.com/default.asp?x=mtgcom/feature/394
+  lang: en
+  template: classic_asp
+  captured_at: '2008-04-28 07:53:18+00'
+  capture_id: 2017942
+  wayback_url: https://web.archive.org/web/20080428075318id_/http://www.wizards.com/default.asp?x=mtgcom/feature/394
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g20bx8rv
   capture_id: 642236

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2016-09-12 11:39:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8cxrjbd1
 sources:
 - document_id: 7961mewz
   url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-avacyn-angel-hope-2012-04-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2016-09-12 11:39:08+00'
   capture_id: 219434
   wayback_url: https://web.archive.org/web/20160912113908id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-avacyn-angel-hope-2012-04-13
-source_selection: The catalog's primary source rendered.
+- document_id: 8cxrjbd1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/950
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/950
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:30:44+00'
+  capture_id: 378359
+  wayback_url: https://web.archive.org/web/20130905183044id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/950
+  sha256: 2b3c910ee6b39d6bb6bab30ea578d3b83e328f9227117bd5b318ed6c997d91a0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7961mewz
   capture_id: 219434

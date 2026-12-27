@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-07 06:55:32+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yg09dhvq
 sources:
 - document_id: tm3718kq
   url: https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-%E2%80%93-time-spiral-2006-10-03
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-07 06:55:32+00'
   capture_id: 183312
   wayback_url: https://web.archive.org/web/20220707065532id_/https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-%E2%80%93-time-spiral-2006-10-03
-source_selection: The catalog's primary source rendered.
+- document_id: yg09dhvq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1176
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1176
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:31:24+00'
+  capture_id: 1851009
+  wayback_url: https://web.archive.org/web/20080503183124id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1176
+  sha256: 47c62c652ff85952cde3efc9f83f02d4c6fc69378b004b80ec15e4e8dc98a430
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: tm3718kq
   capture_id: 183312

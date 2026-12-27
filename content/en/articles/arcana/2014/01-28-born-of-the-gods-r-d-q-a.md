@@ -7,7 +7,9 @@ title: Born of the Gods R&D Q&A
 published: '2014-01-28'
 column_slug: arcana
 column: Arcana
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2022-05-28 18:11:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28-0
+    lang_detected: en
+    capture_id: 153772
+    url: https://magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28-0
+    captured_at: '2022-06-30 13:27:57+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - wnhhgbgp
 sources:
 - document_id: 12q8dtq4
   url: https://magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28
@@ -41,7 +52,16 @@ sources:
   captured_at: '2022-05-28 18:11:00+00'
   capture_id: 153759
   wayback_url: https://web.archive.org/web/20220528181100id_/https://magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28
-source_selection: The catalog's primary source rendered.
+- document_id: wnhhgbgp
+  url: https://magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 13:27:57+00'
+  capture_id: 153772
+  wayback_url: https://web.archive.org/web/20220630132757id_/https://magic.wizards.com/en/articles/archive/arcana/born-gods-rd-qa-2014-01-28-0
+  sha256: 895b9e292f7a7989d43ff45509462b287e5a09c56d3acc11f6e5a0ea4fc16dc7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 12q8dtq4
   capture_id: 153759

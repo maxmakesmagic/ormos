@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:11:12+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - a1mad4w2
 sources:
 - document_id: 0v9cftjk
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1159
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-07-05 18:33:09+00'
   capture_id: 1850723
   wayback_url: https://web.archive.org/web/20080705183309id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1159
-source_selection: The catalog's primary source rendered.
+- document_id: a1mad4w2
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-serra-avenger-2006-09-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-serra-avenger-2006-09-08
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 00:40:48+00'
+  capture_id: 219680
+  wayback_url: https://web.archive.org/web/20220704004048id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-serra-avenger-2006-09-08
+  sha256: ddc4e8f6f7ba7c57598ba52fb17a4d9c1d5dc6a32febc52fdfa0759fd5143238
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0v9cftjk
   capture_id: 733389

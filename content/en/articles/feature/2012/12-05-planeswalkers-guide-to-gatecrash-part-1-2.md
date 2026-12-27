@@ -65,7 +65,7 @@ render_recovery: []
 
  
 
-This is Part 1 of the *Gatecrash* Planeswalker's Guide. [Part 1](/en/articles/feature/2012/08-22-planeswalkers-guide-to-return-to-ravnica-part-1-2) of the *Return to Ravnica* Planeswalker's Guide introduced you to Ravnica and the Selesnya guild. [Part 2](/en/articles/feature/2012/05-09-planeswalkers-guide-to-return-to-ravnica-part-2) described the Izzet and Golgari guilds. [Part 3](/en/articles/feature/2012/11-19-planeswalkers-guide-to-return-to-ravnica-part-3) covered the Azorius and Rakdos guilds. The Dimir and Boros appear today.
+This is Part 1 of the *Gatecrash* Planeswalker's Guide. [Part 1](/en/articles/feature/2012/08-22-planeswalkers-guide-to-return-to-ravnica-part-1) of the *Return to Ravnica* Planeswalker's Guide introduced you to Ravnica and the Selesnya guild. [Part 2](/en/articles/feature/2012/05-09-planeswalkers-guide-to-return-to-ravnica-part-2) described the Izzet and Golgari guilds. [Part 3](/en/articles/feature/2012/11-19-planeswalkers-guide-to-return-to-ravnica-part-3) covered the Azorius and Rakdos guilds. The Dimir and Boros appear today.
 
 ### Ravnica Overview
 

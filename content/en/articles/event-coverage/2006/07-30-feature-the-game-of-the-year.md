@@ -7,7 +7,9 @@ title: 'Feature: The Game of the Year'
 published: '2006-07-30'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: dougbeyer
+  name: Doug Beyer
 detected_lang: en
 metadata_evidence:
   title:
@@ -24,6 +26,15 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/event-coverage/feature-game-year-2006-07-30
     captured_at: '2016-08-22 08:13:06+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/node/586191
+    lang_detected: en
+    capture_id: 2522081
+    url: http://magic.wizards.com/en/node/586191
+    captured_at: '2016-06-22 17:54:19+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - f4eka07m
 sources:
 - document_id: 39kxfke1
   url: http://magic.wizards.com/en/articles/archive/event-coverage/feature-game-year-2006-07-30
@@ -33,7 +44,16 @@ sources:
   captured_at: '2016-08-22 08:13:06+00'
   capture_id: 349416
   wayback_url: https://web.archive.org/web/20160822081306id_/http://magic.wizards.com/en/articles/archive/event-coverage/feature-game-year-2006-07-30
-source_selection: The catalog's primary source rendered.
+- document_id: f4eka07m
+  url: http://magic.wizards.com/en/node/586191
+  page_key: magic.wizards.com/en/node/586191
+  lang: en
+  template: drupal
+  captured_at: '2016-06-22 17:54:19+00'
+  capture_id: 2522081
+  wayback_url: https://web.archive.org/web/20160622175419id_/http://magic.wizards.com/en/node/586191
+  sha256: ffa1643f9a21382bc131f5c55fee6dce6e74b9ba76fc6ff4e68ec6771c7e1ec5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 39kxfke1
   capture_id: 349416

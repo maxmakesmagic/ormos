@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 13:45:34+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fd101jd5
 sources:
 - document_id: 5fw2r6gm
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-helvault-2012-01-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-29 13:45:34+00'
   capture_id: 219559
   wayback_url: https://web.archive.org/web/20220629134534id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-helvault-2012-01-20
-source_selection: The catalog's primary source rendered.
+- document_id: fd101jd5
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/890
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/890
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:33:32+00'
+  capture_id: 377051
+  wayback_url: https://web.archive.org/web/20130905193332id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/890
+  sha256: 95391fc431ef31b1c26dcf308a642cb89edc46190777a192470100d92b7df4c6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5fw2r6gm
   capture_id: 219559

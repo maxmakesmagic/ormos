@@ -40,6 +40,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-sewer-shambler-2012-11-28
     captured_at: '2017-08-14 19:25:35+00'
     rule: url.article_section
+  duplicate_sources:
+  - sm4besv1
 sources:
 - document_id: h4hdqrvt
   url: http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-sewer-shambler-2012-11-28
@@ -49,7 +51,16 @@ sources:
   captured_at: '2017-08-14 19:25:35+00'
   capture_id: 1230978
   wayback_url: https://web.archive.org/web/20170814192535id_/http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-sewer-shambler-2012-11-28
-source_selection: The catalog's primary source rendered.
+- document_id: sm4besv1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1113
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1113
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:02:00+00'
+  capture_id: 320353
+  wayback_url: https://web.archive.org/web/20130905230200id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1113
+  sha256: 7df42e6aba5128fde54b1ae0217d57e35efc066807631b27a0f76a2e284816ad
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h4hdqrvt
   capture_id: 1230978

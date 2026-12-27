@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:05:49+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - jn63mgf9
 sources:
 - document_id: 2rs2kr5d
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/65
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:05:49+00'
   capture_id: 1900060
   wayback_url: https://web.archive.org/web/20080503200549id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/65
-source_selection: The catalog's primary source rendered.
+- document_id: jn63mgf9
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-petravark-2002-04-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-petravark-2002-04-03
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 14:28:23+00'
+  capture_id: 213339
+  wayback_url: https://web.archive.org/web/20220628142823id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-petravark-2002-04-03
+  sha256: 7e3affd9044494ffa333b8c1a1d61da8f7e26ebae515b13f2a1fcd40ff761c31
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2rs2kr5d
   capture_id: 1900060
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-Today's card is Wayne England's Petravark, a type of land destruction card in its own right. Wayne has been illustrating **Magic** cards since *Prophecy*.
+Today's card is Wayne England's [Petravark](https://web.archive.org/web/20020403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark), a type of land destruction card in its own right. Wayne has been illustrating **Magic** cards since *Prophecy*.
 
 ### 1\. Art Description
 
@@ -101,6 +112,6 @@ Here is a large version of his final painting.
 
 ### 4\. Card
 
-Finally, here is the card as you all know it today. The art was flipped horizontally because the Petravark looked too much like one of Wayne's other red creatures -- Ember Beast -- from across the table.
+Finally, here is the card as you all know it today. The art was flipped horizontally because the [Petravark](https://web.archive.org/web/20020403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petravark) looked too much like one of Wayne's other red creatures -- [Ember Beast](https://web.archive.org/web/20020403000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Beast) -- from across the table.
 
 ![](https://i.ormos.uk/cd/88/cd8830b06de1d904bfaf6598b6fc4b2a4c76bd5846bf704134f704b76a816483.jpg)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:27:10+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - rq5qh1xa
 sources:
 - document_id: jd2hg5zm
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/112
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:27:10+00'
   capture_id: 1850003
   wayback_url: https://web.archive.org/web/20080503182710id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/112
-source_selection: The catalog's primary source rendered.
+- document_id: rq5qh1xa
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-burning-wish-2002-06-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-burning-wish-2002-06-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 03:02:04+00'
+  capture_id: 212823
+  wayback_url: https://web.archive.org/web/20220629030204id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-burning-wish-2002-06-07
+  sha256: 4e63e7c61f07729de3cead5e3e6a06d909c4b1b1d49caebebd2b3c066cd8e757
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: jd2hg5zm
   capture_id: 1850003
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's Sketches looks at the *Judgment* rare Burning Wish, illustrated by Scott Fischer. Scott made the art for this piece a lot larger (dimensionally) than most artists do, but it was done with the clear intention of being cropped.
+This week's Sketches looks at the *Judgment* rare [Burning Wish](https://web.archive.org/web/20020607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish), illustrated by Scott Fischer. Scott made the art for this piece a lot larger (dimensionally) than most artists do, but it was done with the clear intention of being cropped.
 
 ### 1\. Art Description
 

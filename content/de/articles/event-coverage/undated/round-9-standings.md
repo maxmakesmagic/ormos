@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-3
     captured_at: '2022-05-20 21:44:56+00'
     rule: meta.og_title
+  duplicate_sources:
+  - w787ssgj
 sources:
 - document_id: w55fr1sr
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-20 21:44:56+00'
   capture_id: 579486
   wayback_url: https://web.archive.org/web/20220520214456id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: w787ssgj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-9
+  lang: de
+  template: drupal
+  captured_at: '2022-05-20 17:57:20+00'
+  capture_id: 579492
+  wayback_url: https://web.archive.org/web/20220520175720id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-9-standings-2000-01-01-9
+  sha256: 240a630d4a95fb89df6ca986f775c926bcba852655b12839a2eb8a1cb87d20b0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: w55fr1sr
   capture_id: 579486

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-17 19:34:16+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - nsxh9s52
 sources:
 - document_id: 89d3w58v
   url: https://magic.wizards.com/en/articles/archive/news/public-events-2008-worlds-2008-11-12
@@ -50,20 +52,29 @@ sources:
   captured_at: '2022-08-17 19:34:16+00'
   capture_id: 1106581
   wayback_url: https://web.archive.org/web/20220817193416id_/https://magic.wizards.com/en/articles/archive/news/public-events-2008-worlds-2008-11-12
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 89d3w58v
-  capture_id: 1106581
-  url: https://magic.wizards.com/en/articles/archive/news/public-events-2008-worlds-2008-11-12
-  wayback_url: https://web.archive.org/web/20220817193416id_/https://magic.wizards.com/en/articles/archive/news/public-events-2008-worlds-2008-11-12
-  captured_at: '2022-08-17 19:34:16+00'
-  template: drupal
   sha256: 0f37afe20994503d384315a55c36a1b483a6481dcfa0baff2db2193474427c07
+- document_id: nsxh9s52
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111208a&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/111208a
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 15:18:15+00'
+  capture_id: 238964
+  wayback_url: https://web.archive.org/web/20090604151815id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111208a&print=true
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: nsxh9s52
+  capture_id: 238964
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111208a&print=true
+  wayback_url: https://web.archive.org/web/20090604151815id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111208a&print=true
+  captured_at: '2009-06-04 15:18:15+00'
+  template: aspx
+  sha256: 87f0a7823193043075a526610f1e4d786e298d043594fc22c885a01333699751
 render_recovery: []
 ---
-[![](https://i.ormos.uk/5e/26/5e26c943e120533bc98964e4afd77ea0c1c7cc76be9c8ea9f059d97266d710e5.jpg)](https://web.archive.org/web/20081112000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)
+[![](https://i.ormos.uk/5e/26/5e26c943e120533bc98964e4afd77ea0c1c7cc76be9c8ea9f059d97266d710e5.jpg)](/en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information)
 
-The 2008 [**Magic: The Gathering** World Championships](https://web.archive.org/web/20081112000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds) in Memphis, Tennessee is the place to be December 11-14. Even if you're not qualified for the main event, there's no shortage of all-around **Magic** goodness to experience. Take a shot at winning one of the great prizes in Public Events, meet the R&D minds behind the game and the artists who bring the cards to life, see how your knowledge of **Magic** trivia stacks up against your fellow players, and much more!
+The 2008 [**Magic: The Gathering** World Championships](/en/articles/event-coverage/2011/10-10-magic-weekend-san-francisco-and-2011-worlds-event-information) in Memphis, Tennessee is the place to be December 11-14. Even if you're not qualified for the main event, there's no shortage of all-around **Magic** goodness to experience. Take a shot at winning one of the great prizes in Public Events, meet the R&D minds behind the game and the artists who bring the cards to life, see how your knowledge of **Magic** trivia stacks up against your fellow players, and much more!
 
 Public Event highlights include: 
 
@@ -76,4 +87,4 @@ Public Event highlights include:
 
 So come on down to Memphis on Decemeber 11-14 and take part in the biggest **Magic** event of the year!
 
-*   [Complete Worlds 2008 Public Events Information and Schedule](https://web.archive.org/web/20081112000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds-08publicevents)
+*   [Complete Worlds 2008 Public Events Information and Schedule](/en/articles/event-coverage/2008/11-12-2008-magic-world-championships-public-events)

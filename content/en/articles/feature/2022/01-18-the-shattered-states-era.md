@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2024-05-18 01:50:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - cx6r5806
 sources:
 - document_id: ab6jcmba
   url: https://magic.wizards.com/en/news/feature/shattered-states-era-2022-01-18
@@ -50,15 +52,32 @@ sources:
   captured_at: '2024-05-18 01:50:17+00'
   capture_id: 192051
   wayback_url: https://web.archive.org/web/20240518015017id_/https://magic.wizards.com/en/news/feature/shattered-states-era-2022-01-18
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: ab6jcmba
-  capture_id: 192051
-  url: https://magic.wizards.com/en/news/feature/shattered-states-era-2022-01-18
-  wayback_url: https://web.archive.org/web/20240518015017id_/https://magic.wizards.com/en/news/feature/shattered-states-era-2022-01-18
-  captured_at: '2024-05-18 01:50:17+00'
-  template: contentful
   sha256: bf805ccf54f714da15741696b5fc95ff94f2acbd96beb166972a9581fae0566a
+- document_id: cx6r5806
+  url: https://magic.wizards.com/en/articles/archive/feature/shattered-states-era-2022-01-18
+  page_key: magic.wizards.com/en/articles/archive/feature/shattered-states-era-2022-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-08-14 17:39:41+00'
+  capture_id: 669919
+  wayback_url: https://web.archive.org/web/20220814173941id_/https://magic.wizards.com/en/articles/archive/feature/shattered-states-era-2022-01-18
+- document_id: cx6r5806
+  url: https://magic.wizards.com//en/articles/archive/feature/shattered-states-era-2022-01-18
+  page_key: magic.wizards.com//en/articles/archive/feature/shattered-states-era-2022-01-18
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 11:06:37+00'
+  capture_id: 669914
+  wayback_url: https://web.archive.org/web/20220119110637id_/https://magic.wizards.com//en/articles/archive/feature/shattered-states-era-2022-01-18
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: cx6r5806
+  capture_id: 669919
+  url: https://magic.wizards.com/en/articles/archive/feature/shattered-states-era-2022-01-18
+  wayback_url: https://web.archive.org/web/20220814173941id_/https://magic.wizards.com/en/articles/archive/feature/shattered-states-era-2022-01-18
+  captured_at: '2022-08-14 17:39:41+00'
+  template: drupal
+  sha256: 63851d8b83f72e7c048aba7a0b287aecf53479527d1b720b61b36a101b27cc74
 render_recovery: []
 ---
 The artisans of Kamigawa pride themselves on their ability to infuse storytelling into their craft. They felt the hilt of a masterwork sword would be the most appropriate place to immortalize the history of the devastating Shattered States Era.

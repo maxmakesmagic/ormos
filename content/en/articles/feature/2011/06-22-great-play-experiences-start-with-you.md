@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-21 15:40:21+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 49e15e92
 sources:
 - document_id: 2arzrzeq
   url: https://magic.wizards.com/en/articles/archive/feature/great-play-experiences-start-you-2011-06-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-21 15:40:21+00'
   capture_id: 633307
   wayback_url: https://web.archive.org/web/20211021154021id_/https://magic.wizards.com/en/articles/archive/feature/great-play-experiences-start-you-2011-06-22
-source_selection: The catalog's primary source rendered.
+- document_id: 49e15e92
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06222011e
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/06222011e
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 07:52:03+00'
+  capture_id: 662324
+  wayback_url: https://web.archive.org/web/20130628075203id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/06222011e
+  sha256: dc4ecd077bdc773bd5d579412e4dbdebc45cdfba25b83898d5eaac2f20c2d7d9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2arzrzeq
   capture_id: 633307

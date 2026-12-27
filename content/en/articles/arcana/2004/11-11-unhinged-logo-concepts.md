@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:19:15+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - sxzg0f4d
 sources:
 - document_id: 5w61j8rz
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/690
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:19:15+00'
   capture_id: 1902213
   wayback_url: https://web.archive.org/web/20080503201915id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/690
-source_selection: The catalog's primary source rendered.
+- document_id: sxzg0f4d
+  url: https://magic.wizards.com/en/articles/archive/arcana/unhinged-logo-concepts-2004-11-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/unhinged-logo-concepts-2004-11-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 09:31:27+00'
+  capture_id: 217724
+  wayback_url: https://web.archive.org/web/20220117093127id_/https://magic.wizards.com/en/articles/archive/arcana/unhinged-logo-concepts-2004-11-11
+  sha256: 46631f9d2246957536723b970c9d9da2e5f180f03c2ee625a0aae04911f88974
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5w61j8rz
   capture_id: 1902213
@@ -65,7 +76,7 @@ render_recovery: []
 
 There's more to the artistic development of a **Magic** set than the art of all the individual cards. There's also the logo, expansion symbol and packaging art for the set -- important stuff, since it's art that has to express the tone for the entire set.
 
-We've [already seen](/en/articles/arcana/2004/08-24-unhinged-logo-and-symbol-2) the final logo and expansion symbol for *Unhinged*, but those were not the only ideas, by any means.
+We've [already seen](/en/articles/arcana/2004/08-24-unhinged-logo-and-symbol) the final logo and expansion symbol for *Unhinged*, but those were not the only ideas, by any means.
 
 Here are some of the other ideas proposed for the logo design (thanks to **Magic** art director Jeremy Cranford for providing these):
 

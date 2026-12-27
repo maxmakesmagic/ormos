@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-10
     captured_at: '2022-05-25 19:24:44+00'
     rule: meta.og_title
+  duplicate_sources:
+  - yk2erj4f
 sources:
 - document_id: kptca2xn
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-10
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-25 19:24:44+00'
   capture_id: 543465
   wayback_url: https://web.archive.org/web/20220525192444id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-10
-source_selection: The catalog's primary source rendered.
+- document_id: yk2erj4f
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-4
+  lang: nl
+  template: drupal
+  captured_at: '2022-05-18 01:22:12+00'
+  capture_id: 543478
+  wayback_url: https://web.archive.org/web/20220518012212id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-pairings-2000-01-01-4
+  sha256: 4a386b2dc944f235184ed3b1d4c45219b16ec39e7c15bccc5e8c3ef0605cc096
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kptca2xn
   capture_id: 543465

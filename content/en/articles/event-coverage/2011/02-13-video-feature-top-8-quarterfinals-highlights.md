@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13-0
     captured_at: '2022-01-28 16:53:09+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - thbntdbz
 sources:
 - document_id: m04t3nxh
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13-0
@@ -33,7 +35,24 @@ sources:
   captured_at: '2022-01-28 16:53:09+00'
   capture_id: 597331
   wayback_url: https://web.archive.org/web/20220128165309id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13-0
-source_selection: The catalog's primary source rendered.
+- document_id: thbntdbz
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-12
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-12
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 18:02:31+00'
+  capture_id: 597325
+  wayback_url: https://web.archive.org/web/20220628180231id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-12
+  sha256: 5bcc412867aa54d16fd1b7c4d712acd92c3e4e93338cddabbca1dda2215a4f01
+- document_id: thbntdbz
+  url: http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13
+  lang: en
+  template: drupal
+  captured_at: '2015-10-24 20:04:19+00'
+  capture_id: 597326
+  wayback_url: https://web.archive.org/web/20151024200419id_/http://magic.wizards.com/en/articles/archive/event-coverage/video-feature-top-8-quarterfinals-highlights-2011-02-13
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: m04t3nxh
   capture_id: 597331

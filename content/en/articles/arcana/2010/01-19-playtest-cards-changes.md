@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-03-28 02:09:30+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - g1xdz80m
 sources:
 - document_id: 7h0y87d7
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/367&print=true
@@ -50,15 +52,24 @@ sources:
   captured_at: '2010-03-28 02:09:30+00'
   capture_id: 193442
   wayback_url: https://web.archive.org/web/20100328020930id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/367&print=true
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 7h0y87d7
-  capture_id: 193442
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/367&print=true
-  wayback_url: https://web.archive.org/web/20100328020930id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/367&print=true
-  captured_at: '2010-03-28 02:09:30+00'
-  template: aspx
   sha256: 23a480d189e97d4bab0c9fcc4a9ce5df2704633b05880c3ec08ca87ba668fb5a
+- document_id: g1xdz80m
+  url: https://magic.wizards.com/en/articles/archive/playtest-cards-changes-2010-01-19
+  page_key: magic.wizards.com/en/articles/archive/playtest-cards-changes-2010-01-19
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 22:48:30+00'
+  capture_id: 1141309
+  wayback_url: https://web.archive.org/web/20211130224830id_/https://magic.wizards.com/en/articles/archive/playtest-cards-changes-2010-01-19
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: g1xdz80m
+  capture_id: 1141309
+  url: https://magic.wizards.com/en/articles/archive/playtest-cards-changes-2010-01-19
+  wayback_url: https://web.archive.org/web/20211130224830id_/https://magic.wizards.com/en/articles/archive/playtest-cards-changes-2010-01-19
+  captured_at: '2021-11-30 22:48:30+00'
+  template: drupal
+  sha256: 75510367073b60a880e19ead89e3f4b0b85fc13da0ce78f4711bc7aa1a4a2c9b
 render_recovery:
 - code: unsupported_link
   element: a
@@ -72,4 +83,4 @@ It's time once again for a round of "Guess the Playtest Card!" This time, we've 
 
 Click on a card to see its real-life version.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <div id="playtestcard1">&#10;        <a>&#10;          <div>&#10;            <img alt="Forever Stalker" src="http://www.wizards.com/mtg/images/daily/arcana/367_1.jpg" title="Forever Stalker">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;      <div id="alphacard1">&#10;        <a>&#10;          <div>&#10;            <img alt="Kami of Empty Graves" src="http://www.wizards.com/mtg/images/daily/arcana/367_1a.jpg" title="Kami of Empty Graves">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="playtestcard2">&#10;        <a>&#10;          <div>&#10;            <img alt="Master of Disaster" src="http://www.wizards.com/mtg/images/daily/arcana/367_2.jpg" title="Master of Disaster">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;      <div id="alphacard2">&#10;        <a>&#10;          <div>&#10;            <img alt="Mindblaze" src="http://www.wizards.com/mtg/images/daily/arcana/367_2a.jpg" title="Mindblaze">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <div id="playtestcard3">&#10;        <a>&#10;          <div>&#10;            <img alt="Teferi, Archmage of Zhalfir" src="http://www.wizards.com/mtg/images/daily/arcana/367_3.jpg" title="Teferi, Archmage of Zhalfir">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;      <div id="alphacard3">&#10;        <a>&#10;          <div>&#10;            <img alt="Teferi, Mage of Zhalfir" src="http://www.wizards.com/mtg/images/daily/arcana/367_3a.jpg" title="Teferi, Mage of Zhalfir">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;    </td>&#10;    <td>&#10;      <div id="playtestcard4">&#10;        <a>&#10;          <div>&#10;            <img alt="Corrupt Infiltrator" src="http://www.wizards.com/mtg/images/daily/arcana/367_4.jpg" title="Corrupt Infiltrator">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;      <div id="alphacard4">&#10;        <a>&#10;          <div>&#10;            <img alt="Fist of Suns" src="http://www.wizards.com/mtg/images/daily/arcana/367_4a.jpg" title="Fist of Suns">&#10;          </div>&#10;          <i>Click to see!</i>&#10;        </a>&#10;      </div>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;			<div id="playtestcard1"><a><img alt="Forever Stalker" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_1.jpg"><i>Click to see!</i></a></div>&#10;&#10;			<div id="alphacard1"><a><img alt="Kami of Empty Graves" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_1a.jpg"><i>Click to see!</i></a></div>&#10;			</td>&#10;			<td>&#10;			<div id="playtestcard2"><a><img alt="Master of Disaster" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_2.jpg"><i>Click to see!</i></a></div>&#10;&#10;			<div id="alphacard2"><a><img alt="Mindblaze" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_2a.jpg"><i>Click to see!</i></a></div>&#10;			</td>&#10;		</tr><tr><td>&#10;			<div id="playtestcard3"><a><img alt="Teferi, Archmage of Zhalfir" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_3.jpg"><i>Click to see!</i></a></div>&#10;&#10;			<div id="alphacard3"><a><img alt="Teferi, Mage of Zhalfir" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_3a.jpg"><i>Click to see!</i></a></div>&#10;			</td>&#10;			<td>&#10;			<div id="playtestcard4"><a><img alt="Corrupt Infiltrator" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_4.jpg"><i>Click to see!</i></a></div>&#10;&#10;			<div id="alphacard4"><a><img alt="Fist of Suns" src="https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/arcana/367_4a.jpg"><i>Click to see!</i></a></div>&#10;			</td>&#10;		</tr></tbody></table>

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-26 18:49:56+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tre519vq
 sources:
 - document_id: 2bb75cj3
   url: https://magic.wizards.com/en/articles/archive/arcana/avatars-2010-2010-12-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-26 18:49:56+00'
   capture_id: 152728
   wayback_url: https://web.archive.org/web/20220126184956id_/https://magic.wizards.com/en/articles/archive/arcana/avatars-2010-2010-12-08
-source_selection: The catalog's primary source rendered.
+- document_id: tre519vq
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/598
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/598
+  lang: en
+  template: aspx
+  captured_at: '2011-03-20 11:29:36+00'
+  capture_id: 368507
+  wayback_url: https://web.archive.org/web/20110320112936id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/598
+  sha256: e7daa7a480f38791709832935c0918adb3a2a7950bd549bb84609df363881aa7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2bb75cj3
   capture_id: 152728

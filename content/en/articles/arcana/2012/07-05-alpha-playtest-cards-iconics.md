@@ -75,8 +75,8 @@ render_recovery:
 ---
 Before **Magic** went on sale, it was playtested with cards made with clip art. We've shown them several times:
 
-*   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards-2)** (May 22, 2003)
-*   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards-2)** (June 9, 2008)
+*   **[Alpha Playtest Cards](/en/articles/arcana/2003/05-22-alpha-playtest-cards)** (May 22, 2003)
+*   **[More Alpha Playtest Cards](/en/articles/arcana/2008/06-09-more-alpha-playtest-cards)** (June 9, 2008)
 *   **[Alpha Playtest Art](/en/articles/arcana/2008/08-28-alpha-playtest-art)** (August 28, 2008)
 *   **[Alpha Cards That Didn't Make It](/en/articles/arcana/2009/06-24-alpha-cards-that-didnt-make-it)** (June 24, 2009)
 *   **[Alpha Cards That Didn't Make It](/en/articles/arcana/2009/10-28-alpha-playtest-cards-more)** (October 28, 2009)

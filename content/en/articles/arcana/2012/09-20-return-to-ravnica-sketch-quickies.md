@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-02-18 21:07:08+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - z202txd2
 sources:
 - document_id: kgrk6ynq
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1064
@@ -50,28 +52,36 @@ sources:
   captured_at: '2014-02-18 21:07:08+00'
   capture_id: 333864
   wayback_url: https://web.archive.org/web/20140218210708id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1064
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: kgrk6ynq
-  capture_id: 333864
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1064
-  wayback_url: https://web.archive.org/web/20140218210708id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1064
-  captured_at: '2014-02-18 21:07:08+00'
-  template: aspx
   sha256: fdc2ca88bc49d81662e3c4001cd6149a8fddc5f3a03433e1ac87c61f9f44b61a
+- document_id: z202txd2
+  url: https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-sketch-quickies-2012-09-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/return-ravnica-sketch-quickies-2012-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 01:34:21+00'
+  capture_id: 190832
+  wayback_url: https://web.archive.org/web/20220630013421id_/https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-sketch-quickies-2012-09-20
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: z202txd2
+  capture_id: 190832
+  url: https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-sketch-quickies-2012-09-20
+  wayback_url: https://web.archive.org/web/20220630013421id_/https://magic.wizards.com/en/articles/archive/arcana/return-ravnica-sketch-quickies-2012-09-20
+  captured_at: '2022-06-30 01:34:21+00'
+  template: drupal
+  sha256: 4d1d3ac59327451fbb140859bcb7653e9640d4b1a3a967f8b5cbe952fc5aefb6
 render_recovery: []
 ---
 Let's look at some *Return to Ravnica* art! In fact, let's look at some sketches from before the art was finalized! For each of these pieces, just move your mouse over the sketch to see the final version.
 
-  
- ![](http://media.wizards.com/images/magic/daily/arcana/1064_sketch1_ylu1vl7b67.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1064_sketch1_ylu1vl7b67.jpg)
 
-Deathrite Shaman | Art by [Steve Argyle](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22steve%20argyle%22])
+Deathrite Shaman | Art by [Steve Argyle](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Steve%20Argyle%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/1064_sketch2_ylu1vl7b67.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1064_sketch2_ylu1vl7b67.jpg)
 
-Havoc Festival | Art by [Johannes Voss](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22johannes%20voss%22])
+Havoc Festival | Art by [Johannes Voss](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Johannes%20Voss%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/1064_sketch3_ylu1vl7b67.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1064_sketch3_ylu1vl7b67.jpg)
 
-Wild Beastmaster | Art by [Kev Walker](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22kev%20walker%22])
+Wild Beastmaster | Art by [Kev Walker](https://web.archive.org/web/20120920000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev%20Walker%22%5D)

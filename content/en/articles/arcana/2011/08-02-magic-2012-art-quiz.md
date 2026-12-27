@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/magic-2012-art-quiz-2011-08-02
     captured_at: '2022-07-01 23:33:51+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - m43dzbye
 sources:
 - document_id: kc9wb4ec
   url: https://magic.wizards.com/en/articles/archive/magic-2012-art-quiz-2011-08-02
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-01 23:33:51+00'
   capture_id: 758759
   wayback_url: https://web.archive.org/web/20220701233351id_/https://magic.wizards.com/en/articles/archive/magic-2012-art-quiz-2011-08-02
-source_selection: The catalog's primary source rendered.
+- document_id: m43dzbye
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/767
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/767
+  lang: en
+  template: aspx
+  captured_at: '2011-09-16 04:28:20+00'
+  capture_id: 374234
+  wayback_url: https://web.archive.org/web/20110916042820id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/767
+  sha256: d59e32d3a0a0c411f775db587e8e6e382dad8f1e46560f5edaf9d87f2843025c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kc9wb4ec
   capture_id: 758759

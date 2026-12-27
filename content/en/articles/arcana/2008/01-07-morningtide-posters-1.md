@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-07 05:17:14+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - bfxpkhe9
 sources:
 - document_id: 5md2qaew
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1498
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-14 05:48:45+00'
   capture_id: 1857743
   wayback_url: https://web.archive.org/web/20080514054845id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1498
-source_selection: The catalog's primary source rendered.
+- document_id: bfxpkhe9
+  url: https://magic.wizards.com/en/articles/archive/posters-1-2008-01-07
+  page_key: magic.wizards.com/en/articles/archive/posters-1-2008-01-07
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 18:14:43+00'
+  capture_id: 1141468
+  wayback_url: https://web.archive.org/web/20220707181443id_/https://magic.wizards.com/en/articles/archive/posters-1-2008-01-07
+  sha256: b38f7b6bfb32834cc112c337c09749a081e4449e603996b82b8fccecf67f8d54
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5md2qaew
   capture_id: 745437
@@ -84,5 +95,3 @@ And Warriors look like this:
 ![Warrior](https://i.ormos.uk/34/f9/34f9bbc36fd9002a488646b6c83bf91f484c459d9554896e8abab0beaac695f3.jpg)*[Warrior Poster in PDF (1.8MB)](https://media.ormos.uk/d9/b0/d9b04894a6638b94bd84d582f5810f19d92c9d5869ec07ddbfb015c6324f200d.pdf)*
 
 Tune in tomorrow for the other two classes!
-
-[](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3)

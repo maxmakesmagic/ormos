@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-04 15:44:55+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - c4gf4r0j
 sources:
 - document_id: 49d0147q
   url: https://magic.wizards.com/en/articles/archive/arcana/reconstruction-consecrate-land-2006-10-23
@@ -50,18 +52,45 @@ sources:
   captured_at: '2022-10-04 15:44:55+00'
   capture_id: 190638
   wayback_url: https://web.archive.org/web/20221004154455id_/https://magic.wizards.com/en/articles/archive/arcana/reconstruction-consecrate-land-2006-10-23
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 49d0147q
-  capture_id: 190638
-  url: https://magic.wizards.com/en/articles/archive/arcana/reconstruction-consecrate-land-2006-10-23
-  wayback_url: https://web.archive.org/web/20221004154455id_/https://magic.wizards.com/en/articles/archive/arcana/reconstruction-consecrate-land-2006-10-23
-  captured_at: '2022-10-04 15:44:55+00'
-  template: drupal
   sha256: 1adf979455f314345cd4fb015d307f08c37319690bf15b890abd82c86e83c499
-render_recovery: []
+- document_id: c4gf4r0j
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1190
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1190
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:32:39+00'
+  capture_id: 1851250
+  wayback_url: https://web.archive.org/web/20080503183239id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1190
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: c4gf4r0j
+  capture_id: 1851250
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1190
+  wayback_url: https://web.archive.org/web/20080503183239id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1190
+  captured_at: '2008-05-03 18:32:39+00'
+  template: classic_asp
+  sha256: 87a204eaec00ae32d7de2d95c393d0a0a8b36836f9b1605a53ea5499584620a4
+render_recovery:
+- code: unsupported_link
+  element: a
+  target: javascript:autoCardWindow2('Consecrate_Land','TSB')
+  reason: The archived link runs JavaScript. The preview kept its text.
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Consecrate_Land')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Consecrate Land
+  occurrences: 4
+- code: unsupported_link
+  element: a
+  target: javascript:autoCardWindow2('Consecrate_Land','beta')
+  reason: The archived link runs JavaScript. The preview kept its text.
+  occurrences: 1
 ---
-![Consecrate Land](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consecrate+Land)
+<figure class="card-frame"><a><img src="https://i.ormos.uk/e8/d4/e8d4a850ad62608e1f157d19a83334cd4803c1ee6a77d77a3da8f0d6a7539b11.jpg"></a></figure>
 
 Consecrate Land has the cool feature of being templated as granting indestructibility to the land it enchants, an ability that was invented *much* later than the card, which last saw print in Unlimited. When R&D wanted to show off [Consecrate Land](https://web.archive.org/web/20061023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrate+Land)’s new wording as part of the *Time Spiral* timeshifted cards, a problem arose.
 
@@ -73,7 +102,7 @@ With no high-resolution digital record of the [Consecrate Land](https://web.arch
 > 
 > *It was a rare opportunity to have—being asked to bring back a card that never made it as far as Revised. I didn't want to let it go simply because we couldn't track it down. Last spring, when Jeremy C. contacted me, I was enrolled in a class on blending traditional and digital mediums. William Low, a great digital illustrator and painter was teaching the course as part of F.I.T.'s Illustration MA program. One of his assignments involved using digital printouts on high-quality paper or canvas as underpaintings for fully painted finishes. Rather than lose the chance of the card’s inclusion (because we couldn't track it down), I asked if I could try to recreate the Consecrate Land image. I said—let me try it, if you don't like it, it's on me, if it works, then we can run with it. The trick was, it had to look like the old card, no "improvements". I had a bit over a week to do it.*
 
-\[In order to reconstruct [Consecrate Land](https://web.archive.org/web/20061023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consecrate+Land), Jeff then worked from low-resolution reproductions of the original art.\]
+\[In order to reconstruct Consecrate Land, Jeff then worked from low-resolution reproductions of the original art.\]
 
 > *This is from the email I sent to Jeremy C. when I sent him a first look at the work I had done—*
 > 
@@ -83,6 +112,8 @@ With no high-resolution digital record of the [Consecrate Land](https://web.arch
 
 Thanks to Jeff for his hard work for the sake of *Time Spiral*, and for bringing the story to **magicthegathering.com**! Below is the result. How many artists can say they forged their own work?
 
+![](https://i.ormos.uk/b0/40/b040e0806631b893c45268bee29dfda4c1780473638d24ad9ba7956ef0cf459c.jpg)
+
   
 
-<table><tbody><tr><td>&#10;							<div><div><img alt="Consecrate Land" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Consecrate+Land"></div></div>&#10;						</td><td>&#10;							<div><div><img alt="Consecrate Land" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Consecrate+Land"></div></div>&#10;						</td></tr></tbody></table>
+<table><tbody><tr><td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/e3/a4/e3a4bea8ed385d3c8f27a04b164d96b26972ffdc453613c299d78f07d21027a4.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img src="https://i.ormos.uk/e8/d4/e8d4a850ad62608e1f157d19a83334cd4803c1ee6a77d77a3da8f0d6a7539b11.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>

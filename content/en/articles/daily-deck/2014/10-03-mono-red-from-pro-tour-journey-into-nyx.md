@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/daily-deck/mono-red-pro-tour-journey-nyx-2014-10-03
     captured_at: '2022-08-14 03:48:19+00'
     rule: url.article_section
+  duplicate_sources:
+  - qsr6ma1c
 sources:
 - document_id: 91ty70kf
   url: https://magic.wizards.com/en/articles/archive/daily-deck/mono-red-pro-tour-journey-nyx-2014-10-03
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-08-14 03:48:19+00'
   capture_id: 279608
   wayback_url: https://web.archive.org/web/20220814034819id_/https://magic.wizards.com/en/articles/archive/daily-deck/mono-red-pro-tour-journey-nyx-2014-10-03
-source_selection: The catalog's primary source rendered.
+- document_id: qsr6ma1c
+  url: http://magic.wizards.com/en/articles/archive/dd/mono-red-pro-tour-journey-nyx-2014-10-03
+  page_key: magic.wizards.com/en/articles/archive/dd/mono-red-pro-tour-journey-nyx-2014-10-03
+  lang: en
+  template: drupal
+  captured_at: '2014-12-05 15:42:32+00'
+  capture_id: 295673
+  wayback_url: https://web.archive.org/web/20141205154232id_/http://magic.wizards.com/en/articles/archive/dd/mono-red-pro-tour-journey-nyx-2014-10-03
+  sha256: 48e3e847ea79acf7fa74175b77a1b99e4a3c1fbb40cb8f1ef37182434b72ea26
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 91ty70kf
   capture_id: 279608

@@ -7,7 +7,9 @@ title: 'Round 15: Jelly Got Back'
 published: '2005-07-09'
 column_slug: event-coverage
 column: Event Coverage
-authors: []
+authors:
+- slug: tedknutson
+  name: Ted Knutson
 detected_lang: en
 metadata_evidence:
   title:
@@ -24,6 +26,15 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-15-jelly-got-back-2005-07-09
     captured_at: '2022-03-09 07:33:55+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/node/543971
+    lang_detected: en
+    capture_id: 2520258
+    url: http://magic.wizards.com/en/node/543971
+    captured_at: '2016-07-03 13:21:33+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - 1b4h33r7
 sources:
 - document_id: prrwexw9
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-15-jelly-got-back-2005-07-09
@@ -33,7 +44,16 @@ sources:
   captured_at: '2022-03-09 07:33:55+00'
   capture_id: 512491
   wayback_url: https://web.archive.org/web/20220309073355id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-15-jelly-got-back-2005-07-09
-source_selection: The catalog's primary source rendered.
+- document_id: 1b4h33r7
+  url: http://magic.wizards.com/en/node/543971
+  page_key: magic.wizards.com/en/node/543971
+  lang: en
+  template: drupal
+  captured_at: '2016-07-03 13:21:33+00'
+  capture_id: 2520258
+  wayback_url: https://web.archive.org/web/20160703132133id_/http://magic.wizards.com/en/node/543971
+  sha256: 2278e9a7788b6165497fc0f52985474fb20cd8449e4e681f7b43521735d10723
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: prrwexw9
   capture_id: 512491

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-05-14 07:31:07+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - mafm8j4m
 sources:
 - document_id: h9a3ymks
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1106
@@ -50,42 +52,40 @@ sources:
   captured_at: '2013-05-14 07:31:07+00'
   capture_id: 334566
   wayback_url: https://web.archive.org/web/20130514073107id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1106
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: h9a3ymks
-  capture_id: 334566
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1106
-  wayback_url: https://web.archive.org/web/20130514073107id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1106
-  captured_at: '2013-05-14 07:31:07+00'
-  template: aspx
   sha256: 66e6be0fb698b5f88b07124021a3a933e51ff5b4abfdce9781125cc470f0a04b
-render_recovery:
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Heroes' Reunion
-  - Search the City
-  - Guild Feud
-  - Jarad's Orders
-  occurrences: 4
+- document_id: mafm8j4m
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketchstravaganza-2012-11-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketchstravaganza-2012-11-19
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 01:59:48+00'
+  capture_id: 213726
+  wayback_url: https://web.archive.org/web/20220702015948id_/https://magic.wizards.com/en/articles/archive/arcana/sketchstravaganza-2012-11-19
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: mafm8j4m
+  capture_id: 213726
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketchstravaganza-2012-11-19
+  wayback_url: https://web.archive.org/web/20220702015948id_/https://magic.wizards.com/en/articles/archive/arcana/sketchstravaganza-2012-11-19
+  captured_at: '2022-07-02 01:59:48+00'
+  template: drupal
+  sha256: 5b0d7455039407b1daa16cdebb94ec05e338b1e2c387c9f7d5e54e03c51da5d6
+render_recovery: []
 ---
 It's neat to look at **Magic** art. And it's also fun to look at the sketches the artists turn in before the art is finalized. So let's do that! For each sketch, just move your mouse over the art to see the final version.
 
-  
- ![](http://media.wizards.com/images/magic/daily/arcana/1106_sketch1a.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1106_sketch1a.jpg)
 
-Heroes' Reunion | Art by [Howard Lyon](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22howard%20lyon%22])
+[Heroes' Reunion](https://web.archive.org/web/20121119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heroes%27+Reunion) | Art by [Howard Lyon](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Howard%20Lyon%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/1106_sketch2.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1106_sketch2.jpg)
 
-Search the City | Art by [Jack Wang](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22jack%20wang%22])
+[Search the City](https://web.archive.org/web/20121119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Search+the+City) | Art by [Jack Wang](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Jack%20Wang%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/1106_sketch3.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1106_sketch3.jpg)
 
-Guild Feud | Art by [Karl Kopinski](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl%20kopinski%22])
+[Guild Feud](https://web.archive.org/web/20121119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guild+Feud) | Art by [Karl Kopinski](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl%20Kopinski%22%5D)
 
-![](http://media.wizards.com/images/magic/daily/arcana/1106_sketch4.jpg)
+![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/1106_sketch4.jpg)
 
-Jarad's Orders | Art by [Svetlin Velinov](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22svetlin%20velinov%22])
+[Jarad's Orders](https://web.archive.org/web/20121119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jarad%27s+Orders) | Art by [Svetlin Velinov](https://web.archive.org/web/20121119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Svetlin%20Velinov%22%5D)

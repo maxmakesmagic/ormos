@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:14:19+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - f2yayhyt
 sources:
 - document_id: 03hpa7at
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1204
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:40+00'
   capture_id: 1851505
   wayback_url: https://web.archive.org/web/20080616121540id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1204
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: f2yayhyt
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thelonite-hermit-2006-11-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thelonite-hermit-2006-11-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 09:06:25+00'
+  capture_id: 219767
+  wayback_url: https://web.archive.org/web/20220119090625id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thelonite-hermit-2006-11-10
+  sha256: 76f564053f4a644f62a207e94910126634feccf6be3d5e76a7b9e8c46661fa38
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 03hpa7at
   capture_id: 1851505
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Chippy's **Thelonite Hermit** from the *Time Spiral* set. Enjoy.
+This week's desktop wallpaper is Chippy's **[Thelonite Hermit](https://web.archive.org/web/20061110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Hermit)** from the *Time Spiral* set. Enjoy.
 
   
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 19:18:32+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - g5qz07fq
 sources:
 - document_id: ewajg3hb
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1227
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:55+00'
   capture_id: 1851841
   wayback_url: https://web.archive.org/web/20080616121555id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1227
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: g5qz07fq
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coral-trickster-2006-12-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coral-trickster-2006-12-15
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 06:55:41+00'
+  capture_id: 219475
+  wayback_url: https://web.archive.org/web/20220517065541id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-coral-trickster-2006-12-15
+  sha256: da3e9a061ee7bc6d36d7bfbb9b5e199a67195525c186bba4b5a8f6fed6f86b25
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ewajg3hb
   capture_id: 1851841
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is D. Alexander Gregory's **Coral Trickster** from the *Time Spiral* set. Enjoy.
+This week's desktop wallpaper is D. Alexander Gregory's **[Coral Trickster](https://web.archive.org/web/20061215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coral+Trickster)** from the *Time Spiral* set. Enjoy.
 
   
 

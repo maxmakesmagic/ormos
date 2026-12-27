@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01-0
     captured_at: '2022-05-22 02:22:26+00'
     rule: meta.og_title
+  duplicate_sources:
+  - h529fptf
 sources:
 - document_id: 60zbtee0
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-22 02:22:26+00'
   capture_id: 350095
   wayback_url: https://web.archive.org/web/20220522022226id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01-0
-source_selection: The catalog's primary source rendered.
+- document_id: h529fptf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 00:13:58+00'
+  capture_id: 350093
+  wayback_url: https://web.archive.org/web/20220519001358id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-match-round-twelve-craig-wescoe-vs-tony-del-barrio-2000-01
+  sha256: 42b229e92337171a6aeb8e09300c3521afbafe421635c9c5e9b4a1436a38adf3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 60zbtee0
   capture_id: 350095

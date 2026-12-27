@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 07:32:04+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - fxb167tb
 sources:
 - document_id: 2rs0n1kr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1645
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-08-15 20:17:30+00'
   capture_id: 1861033
   wayback_url: https://web.archive.org/web/20080815201730id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1645
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: fxb167tb
+  url: https://magic.wizards.com/en/articles/archive/eventide-art-quiz-2008-07-31
+  page_key: magic.wizards.com/en/articles/archive/eventide-art-quiz-2008-07-31
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 11:32:05+00'
+  capture_id: 598867
+  wayback_url: https://web.archive.org/web/20220626113205id_/https://magic.wizards.com/en/articles/archive/eventide-art-quiz-2008-07-31
+  sha256: ab8cfd0270f282a6e52eb8bcf3f70954bf819901c16558a946ab96380e34ce06
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2rs0n1kr
   capture_id: 1861033

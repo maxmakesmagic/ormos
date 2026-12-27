@@ -175,7 +175,7 @@ Many **Magic** cards have used this idea. Cards like [Kindle](https://web.archiv
 
 We've reached the bottom of Top-Down Week. When Aaron Forsythe [introduced ***Magic** 2010*](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010), he told you that many aspects of the set were inspired by conversations about top-down **Magic** design. You'll start seeing what came out of those conversations when ***Magic** 2010* previews start on June 29!
 
-We [announced](/en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement-2) some changes to the Vintage Restricted list today, as well as a banning in **Magic Online** Kaleidoscope. I don't have space to talk about our reasons for these changes in this article. I will cover this topic as part of next week's article.
+We [announced](/en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement) some changes to the Vintage Restricted list today, as well as a banning in **Magic Online** Kaleidoscope. I don't have space to talk about our reasons for these changes in this article. I will cover this topic as part of next week's article.
 
 ### Last Week's Poll
 

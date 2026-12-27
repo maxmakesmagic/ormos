@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 10:04:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v89j4eqt
 sources:
 - document_id: e4eb69rc
   url: https://magic.wizards.com/en/articles/archive/arcana/walking-planes-grand-prix-seatac-2012-03-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 10:04:17+00'
   capture_id: 218214
   wayback_url: https://web.archive.org/web/20220705100417id_/https://magic.wizards.com/en/articles/archive/arcana/walking-planes-grand-prix-seatac-2012-03-19
-source_selection: The catalog's primary source rendered.
+- document_id: v89j4eqt
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/931
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/931
+  lang: en
+  template: aspx
+  captured_at: '2013-04-10 10:45:43+00'
+  capture_id: 377839
+  wayback_url: https://web.archive.org/web/20130410104543id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/931
+  sha256: 1a0f18dd372754a6aeb4ac702b8c723ba1050da79c745f1f91d4c927069e1640
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: e4eb69rc
   capture_id: 218214
@@ -61,7 +72,7 @@ archive_source:
   sha256: 9d7d94631f7db8d2c3ff45ca0d47a8cc7ea18f74a7a9e08631a3d12805ee81b5
 render_recovery: []
 ---
-Did you see the videos that Nate Holt and Shawn Kornhauser put together after Pro Tour Philadelphia and the 2011 World Championships? If you did, you remember how great they were. If you didn't, you're going to want to go find them after you watch this. Becaue Nate and Shawn made a video at [Grand Prix SeaTac](https://web.archive.org/web/20120319000000/https://magic.wizards.com/en/events/coverage/robert-smiths-cackling-counterpart-wins-gp-seattle) two weeks ago, and we're going to show it to you right now!
+Did you see the videos that Nate Holt and Shawn Kornhauser put together after Pro Tour Philadelphia and the 2011 World Championships? If you did, you remember how great they were. If you didn't, you're going to want to go find them after you watch this. Becaue Nate and Shawn made a video at [Grand Prix SeaTac](/en/events/2012/gpsea12/robert-smiths-cackling-counterpart-wins-gp-seattle) two weeks ago, and we're going to show it to you right now!
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

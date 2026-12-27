@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-18
     captured_at: '2022-08-18 01:56:17+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - pd1dcyzp
 sources:
 - document_id: em7fb36x
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-18
@@ -41,7 +43,16 @@ sources:
   captured_at: '2015-09-11 00:55:45+00'
   capture_id: 348744
   wayback_url: https://web.archive.org/web/20150911005545id_/http://magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-19
-source_selection: The catalog's primary source rendered.
+- document_id: pd1dcyzp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-19-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-19-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-22 08:05:05+00'
+  capture_id: 348748
+  wayback_url: https://web.archive.org/web/20220522080505id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-2011-world-championships-saturday-photo-essay-2011-11-19-0
+  sha256: 75fa8fc8884fcbe45f526667a3c019607ed29c7d53c5b0e461586a3f7ead90b1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: em7fb36x
   capture_id: 348743

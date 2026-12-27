@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-0
     captured_at: '2022-08-18 23:06:19+00'
     rule: meta.og_title
+  duplicate_sources:
+  - bbsv6m6e
 sources:
 - document_id: 3n1fewwr
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-08-18 23:06:19+00'
   capture_id: 492538
   wayback_url: https://web.archive.org/web/20220818230619id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-0
-source_selection: The catalog's primary source rendered.
+- document_id: bbsv6m6e
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-2
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-2
+  lang: en
+  template: drupal
+  captured_at: '2022-05-28 18:03:53+00'
+  capture_id: 492540
+  wayback_url: https://web.archive.org/web/20220528180353id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-11-metagames-vs-les-plus-class-2000-01-01-2
+  sha256: a4aae4ddbf59718724662c95368625665988fd4360249b3677d4dd7f8cf9c271
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3n1fewwr
   capture_id: 492538

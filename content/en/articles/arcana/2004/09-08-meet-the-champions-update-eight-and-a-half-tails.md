@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:05:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 527128g6
 sources:
 - document_id: 1f9gme3f
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/645
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:05:29+00'
   capture_id: 1899795
   wayback_url: https://web.archive.org/web/20080503200529id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/645
-source_selection: The catalog's primary source rendered.
+- document_id: 527128g6
+  url: https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-eight-and-half-tails-2004-09-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/meet-champions-update-eight-and-half-tails-2004-09-08
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 05:08:30+00'
+  capture_id: 180280
+  wayback_url: https://web.archive.org/web/20220625050830id_/https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-eight-and-half-tails-2004-09-08
+  sha256: b3bbc74c870f4968f25565ef119c28e2b1405549228ab7ff3a6441f3a76782e5
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1f9gme3f
   capture_id: 1899795

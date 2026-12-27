@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-23 21:34:51+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gzx32mr4
 sources:
 - document_id: 3mn0f2kp
   url: https://magic.wizards.com/en/articles/archive/feature/honor-bound-part-1-2009-04-23-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-23 21:34:51+00'
   capture_id: 634040
   wayback_url: https://web.archive.org/web/20220523213451id_/https://magic.wizards.com/en/articles/archive/feature/honor-bound-part-1-2009-04-23-0
-source_selection: The catalog's primary source rendered.
+- document_id: gzx32mr4
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/35a
+  lang: en
+  template: aspx
+  captured_at: '2012-02-29 22:35:32+00'
+  capture_id: 601843
+  wayback_url: https://web.archive.org/web/20120229223532id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35a
+  sha256: ef59bf0ee224a5fe3953edd3a01456a89004a505bdc78a62c2e75f47480014e3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3mn0f2kp
   capture_id: 634040

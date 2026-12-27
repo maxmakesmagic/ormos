@@ -136,7 +136,7 @@ Late this spring, we identified that [Force of Will](https://web.archive.org/web
 
 ![](https://i.ormos.uk/b9/b0/b9b012c44c17d7702b45eebf98952ee2d972572c28aa0b01d97a2bfb4f3779c1.jpg)
 
-We [announced last Friday](/en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement-2) how the format was changing. Here's an explanation of each choice we made.
+We [announced last Friday](/en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement) how the format was changing. Here's an explanation of each choice we made.
 
 ### [Thirst for Knowledge](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) is restricted.
 

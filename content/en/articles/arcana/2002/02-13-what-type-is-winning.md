@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/what-type-winning-2002-02-13
     captured_at: '2021-10-27 04:50:14+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - 2cad7x8c
 sources:
 - document_id: 0bxmkmd2
   url: https://magic.wizards.com/en/articles/archive/what-type-winning-2002-02-13
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-27 04:50:14+00'
   capture_id: 1242162
   wayback_url: https://web.archive.org/web/20211027045014id_/https://magic.wizards.com/en/articles/archive/what-type-winning-2002-02-13
-source_selection: The catalog's primary source rendered.
+- document_id: 2cad7x8c
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/30
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/30
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:08:13+00'
+  capture_id: 1873393
+  wayback_url: https://web.archive.org/web/20080503190813id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/30
+  sha256: 1db02061afbbb594bf21aab4cf178f45300b175a646a7bfe3a0b5b47c622b6f5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0bxmkmd2
   capture_id: 1242162

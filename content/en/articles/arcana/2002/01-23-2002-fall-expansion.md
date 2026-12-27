@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:53:09+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - xv89aqjs
 sources:
 - document_id: m43gp9d2
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/15
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:53:09+00'
   capture_id: 1857777
   wayback_url: https://web.archive.org/web/20080503185309id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/15
-source_selection: The catalog's primary source rendered.
+- document_id: xv89aqjs
+  url: https://magic.wizards.com/en/articles/archive/arcana/2002-fall-expansion-2002-01-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/2002-fall-expansion-2002-01-23
+  lang: en
+  template: drupal
+  captured_at: '2021-10-28 11:58:10+00'
+  capture_id: 146315
+  wayback_url: https://web.archive.org/web/20211028115810id_/https://magic.wizards.com/en/articles/archive/arcana/2002-fall-expansion-2002-01-23
+  sha256: c39458a6fc257f0c0391858df0f833ea8c71292c977e0d985bf93501574a951f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: m43gp9d2
   capture_id: 1857777

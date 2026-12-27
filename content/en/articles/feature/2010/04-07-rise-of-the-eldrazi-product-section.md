@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-23 21:12:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p6mgb20c
 sources:
 - document_id: 796mpffv
   url: https://magic.wizards.com/en/articles/archive/feature/rise-eldrazi-product-section-2010-04-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-23 21:12:58+00'
   capture_id: 664103
   wayback_url: https://web.archive.org/web/20220523211258id_/https://magic.wizards.com/en/articles/archive/feature/rise-eldrazi-product-section-2010-04-07
-source_selection: The catalog's primary source rendered.
+- document_id: p6mgb20c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/85b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/85b
+  lang: en
+  template: aspx
+  captured_at: '2010-07-06 02:59:32+00'
+  capture_id: 603383
+  wayback_url: https://web.archive.org/web/20100706025932id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/85b
+  sha256: 5189e2225917116b72b368929455ce5fb1e4b5bb5665bdfa9f607606c8319265
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 796mpffv
   capture_id: 664103

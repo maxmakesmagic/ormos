@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-3
     captured_at: '2022-05-24 04:21:33+00'
     rule: meta.og_title
+  duplicate_sources:
+  - rg52ebbf
 sources:
 - document_id: 1yyby073
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-24 04:21:33+00'
   capture_id: 544618
   wayback_url: https://web.archive.org/web/20220524042133id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: rg52ebbf
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-9
+  lang: de
+  template: drupal
+  captured_at: '2022-05-20 13:47:09+00'
+  capture_id: 544637
+  wayback_url: https://web.archive.org/web/20220520134709id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-5-results-2000-01-01-9
+  sha256: 322fa9a8e8064f389c34c1ebadb3d61e674b4a1c1e32c072dffd35dc007d2e12
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1yyby073
   capture_id: 544618

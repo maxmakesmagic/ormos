@@ -96,7 +96,7 @@ Heroic abilities will resolve before the spell that caused them to trigger. Hero
 Unlike other Aura spells, an Aura spell with bestow isn't countered if its target is illegal as it begins to resolve. Rather, the effect making it an Aura spell ends, it loses enchant creature, it returns to being an enchantment creature spell, and it resolves and enters the battlefield as an enchantment creature.
 
 ![Anthousa, Setessan Hero](https://i.ormos.uk/86/73/86730c1b1e8c0594fb2b0d717550c12b28d7c46b3e2c98d65f7e2688947dd001.jpg)  
-Anthousa, Setessan Hero – *Theros*. Learn more about Anthousa and her home polis of Setessa with the [Planeswalker's Guide, Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2). 
+Anthousa, Setessan Hero – *Theros*. Learn more about Anthousa and her home polis of Setessa with the [Planeswalker's Guide, Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2).
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is complete! Be prepared for the Prerelease on September 21–22, 2013! ([The Prerelease Primer](/en/articles/top-decks/2013/09-16-prerelease-primer) can also help you get ready for it, so check that out as well!) 
 
@@ -141,27 +141,27 @@ Xenagos, the Reveler – *Theros*. Learn more about the party-loving satyrs of T
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 
 ![Erebos, God of the Dead](https://i.ormos.uk/63/65/6365cdb55ee40e99739d7c759a796b9fe155b64d4fd9230d03a78248fd246b78.jpg)  
-Erebos, God of the Dead – *Theros*. Learn more about Erebos from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) , which also covers the other four major gods of Theros. 
+Erebos, God of the Dead – *Theros*. Learn more about Erebos from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) , which also covers the other four major gods of Theros.
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 
 ![Thassa, God of the Sea](https://i.ormos.uk/2c/25/2c258319edcadc06b07cb6a58a06e7029456a5b679d51d3be8c559c36ca6d891.jpg)  
-Thassa, God of the Sea – *Theros*. Learn more about Thassa from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) , which also covers the other four major gods of *Theros*. 
+Thassa, God of the Sea – *Theros*. Learn more about Thassa from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) , which also covers the other four major gods of *Theros*.
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 
 ![Purphoros, God of the Forge](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/ths/obasdfkjw8324lz/5D7I9XiZ7xf_EN_LR.jpg)  
-Purphoros, God of the Forge – *Theros*. Learn more about Purphoros from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) , which also covers the other four major gods of *Theros*. 
+Purphoros, God of the Forge – *Theros*. Learn more about Purphoros from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) , which also covers the other four major gods of *Theros*.
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 
 ![Heliod, God of the Sun](https://i.ormos.uk/52/17/5217e058dd3a0f631a489178ff082b85a19cd2895fc473aeee1d63c847798cbf.jpg)  
-Heliod, God of the Sun – *Theros*. Learn more about Heliod from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) , which also covers the other four major gods of *Theros*. 
+Heliod, God of the Sun – *Theros*. Learn more about Heliod from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) , which also covers the other four major gods of *Theros*.
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 
 ![Nylea, God of the Hunt](https://i.ormos.uk/af/d5/afd5096eabc0a5b73554d0642cb8609e1b5777ddd5df3f0a4861cfa4a1467ac0.jpg)  
-Nylea, God of the Hunt – *Theros*. Learn more about Nylea from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2) , which also covers the other four major gods of *Theros*. 
+Nylea, God of the Hunt – *Theros*. Learn more about Nylea from the [Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1) , which also covers the other four major gods of *Theros*.
 
 The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is updated every day with the latest card previews. Be prepared for the Prerelease on September 21–22, 2013! 
 

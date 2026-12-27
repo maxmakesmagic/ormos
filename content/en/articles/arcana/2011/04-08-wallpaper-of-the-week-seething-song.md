@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-08 00:50:15+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 6vzybm9d
 sources:
 - document_id: 4wqmn67r
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-seething-song-2011-04-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-08 00:50:15+00'
   capture_id: 219679
   wayback_url: https://web.archive.org/web/20220808005015id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-seething-song-2011-04-08
-source_selection: The catalog's primary source rendered.
+- document_id: 6vzybm9d
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/685
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/685
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:01:06+00'
+  capture_id: 372349
+  wayback_url: https://web.archive.org/web/20130905200106id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/685
+  sha256: d9294c30621fc7c1d9df09ee98360c5814566644aee91e4bfac5448b448bcdd4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4wqmn67r
   capture_id: 219679

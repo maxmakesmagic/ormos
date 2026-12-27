@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:13:23+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - nmtrfvbh
 sources:
 - document_id: 2j1xdwwd
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/356
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:13:23+00'
   capture_id: 1877981
   wayback_url: https://web.archive.org/web/20080503191323id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/356
-source_selection: The catalog's primary source rendered.
+- document_id: nmtrfvbh
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-daru-warchief-2003-05-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-daru-warchief-2003-05-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 22:04:27+00'
+  capture_id: 212903
+  wayback_url: https://web.archive.org/web/20220629220427id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-daru-warchief-2003-05-28
+  sha256: 969cb0aa656a84edf2161667667c36478f318698e361186efc3ce27d9a869bb3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2j1xdwwd
   capture_id: 1877981
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" focuses on Tim Hildebrandt's Daru Warchief from *Scourge*. 
+This week's "Sketches" focuses on Tim Hildebrandt's [Daru Warchief](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Warchief) from *Scourge*.
 
 ### 1\. Art Description
 
@@ -89,11 +100,11 @@ These are the instructions given to the artist:
  Location: Daru plains  
  Action: Show a refugee soldier. Around its neck is a pearl medallion on a chain which designates this creature as a leader among its own kind. Other soldiers can be shown rallying around their leader."  
 
-As you may know, Daru Warchief is one of a cycle of creatures that reduce the mana cost of creatures of their fellow creature type, which were called the "Minibosses" in playtest. Daru Warchief is the Soldier version, so it was called the Soldier Miniboss.
+As you may know, [Daru Warchief](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Warchief) is one of a cycle of creatures that reduce the mana cost of creatures of their fellow creature type, which were called the "Minibosses" in playtest. [Daru Warchief](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Warchief) is the Soldier version, so it was called the Soldier Miniboss.
 
 ### 2\. Sketch
 
-Here is a preliminary sketch of the "Soldier Miniboss" submitted by Tim Hildebrandt. The sketch (and the card's flavor text) point out the lack of certain facial features on *Scourge* soldiers; the influence of the Mirari has mutated them such that they have lost their ears and mouths. They have also physically merged with their weapons -- these soldiers are focused on doing *battle*.
+Here is a preliminary sketch of the "Soldier Miniboss" submitted by Tim Hildebrandt. The sketch (and the card's flavor text) point out the lack of certain facial features on *Scourge* soldiers; the influence of the [Mirari](https://web.archive.org/web/20030528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) has mutated them such that they have lost their ears and mouths. They have also physically merged with their weapons -- these soldiers are focused on doing *battle*.
 
 ![Daru Warchief sketch](https://i.ormos.uk/88/67/8867881876c8da891597303c45e656437d781128bd4653b5a6b79e6d31cf97ff.jpg)
 

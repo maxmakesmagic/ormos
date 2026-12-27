@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-3
     captured_at: '2022-05-19 15:51:31+00'
     rule: meta.og_title
+  duplicate_sources:
+  - gvyttkpe
 sources:
 - document_id: ecb6ssyy
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-19 15:51:31+00'
   capture_id: 501183
   wayback_url: https://web.archive.org/web/20220519155131id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: gvyttkpe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-9
+  lang: de
+  template: drupal
+  captured_at: '2022-05-21 20:05:01+00'
+  capture_id: 501189
+  wayback_url: https://web.archive.org/web/20220521200501id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-12-standings-2000-01-01-9
+  sha256: 0dd0bd341582439a120f0feb0d018917e43ef28a30f25842024ec7da118f2da7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: ecb6ssyy
   capture_id: 501183

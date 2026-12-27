@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:15:05+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - pyn92ek9
 sources:
 - document_id: nhe9hgyk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/374
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:15:05+00'
   capture_id: 1879460
   wayback_url: https://web.archive.org/web/20080503191505id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/374
-source_selection: The catalog's primary source rendered.
+- document_id: pyn92ek9
+  url: https://magic.wizards.com/en/articles/archive/arcana/magic-phone-cards-2003-06-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-phone-cards-2003-06-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:17:36+00'
+  capture_id: 179590
+  wayback_url: https://web.archive.org/web/20220628101736id_/https://magic.wizards.com/en/articles/archive/arcana/magic-phone-cards-2003-06-23
+  sha256: 242c3746c417049fa54107de27bce17dd190f46cab8a79d509c0e9442a1edb94
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: nhe9hgyk
   capture_id: 1879460

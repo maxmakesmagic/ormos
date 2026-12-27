@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:06:52+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 59gq8j3j
 sources:
 - document_id: 4rxmyj9k
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/284
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:06:52+00'
   capture_id: 1871964
   wayback_url: https://web.archive.org/web/20080503190652id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/284
-source_selection: The catalog's primary source rendered.
+- document_id: 59gq8j3j
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-bloodstoke-howler-2003-02-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-bloodstoke-howler-2003-02-10
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 22:21:25+00'
+  capture_id: 212754
+  wayback_url: https://web.archive.org/web/20220628222125id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-bloodstoke-howler-2003-02-10
+  sha256: c6b359d00ba466f71e97b9e176e44a796934b3c60d8eab227f0e1c1cdc612c8a
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4rxmyj9k
   capture_id: 1871964
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at one of the Beasts of *Legions*, Bloodstoke Howler by industry great Christopher Moeller.
+This week's "Sketches" looks at one of the Beasts of *Legions*, [Bloodstoke Howler](https://web.archive.org/web/20030210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodstoke+Howler) by industry great Christopher Moeller.
 
 ### 1\. Art Description
 

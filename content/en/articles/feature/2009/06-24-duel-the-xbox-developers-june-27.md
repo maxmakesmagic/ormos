@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-09 15:18:34+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - b40fw7y3
 sources:
 - document_id: 4shz1tz8
   url: https://magic.wizards.com/en/articles/archive/feature/duel-xbox-developers-june-27-2009-06-24
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-09 15:18:34+00'
   capture_id: 621692
   wayback_url: https://web.archive.org/web/20211209151834id_/https://magic.wizards.com/en/articles/archive/feature/duel-xbox-developers-june-27-2009-06-24
-source_selection: The catalog's primary source rendered.
+- document_id: b40fw7y3
+  url: https://magic.wizards.com/en/articles/archive/duel-xbox-developers-june-27-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duel-xbox-developers-june-27-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 06:39:56+00'
+  capture_id: 302688
+  wayback_url: https://web.archive.org/web/20220704063956id_/https://magic.wizards.com/en/articles/archive/duel-xbox-developers-june-27-2014-02-13
+  sha256: 8411e77caa1ff0787f90fe13f1cb6499eeafba14d9fdd0d88ac91f58f85291d9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4shz1tz8
   capture_id: 621692

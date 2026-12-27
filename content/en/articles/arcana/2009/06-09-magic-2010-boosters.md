@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-07-02 20:04:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - s3zdq6gs
 sources:
 - document_id: 09a07g81
   url: http://magic.wizards.com/en/articles/archive/arcana/magic-2010-boosters-2009-06-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-07-02 20:04:05+00'
   capture_id: 174728
   wayback_url: https://web.archive.org/web/20170702200405id_/http://magic.wizards.com/en/articles/archive/arcana/magic-2010-boosters-2009-06-09
-source_selection: The catalog's primary source rendered.
+- document_id: s3zdq6gs
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/207
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/207
+  lang: en
+  template: aspx
+  captured_at: '2012-11-12 10:46:50+00'
+  capture_id: 352575
+  wayback_url: https://web.archive.org/web/20121112104650id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/207
+  sha256: bed02adbf3c0f8fa0bf0ec1577db458df1d06b193bfa8fbe86633d0f641aa41d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 09a07g81
   capture_id: 174728

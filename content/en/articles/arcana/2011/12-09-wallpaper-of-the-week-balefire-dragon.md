@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-13 21:59:00+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wjzcw9r5
 sources:
 - document_id: 3jnxqbzx
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-balefire-dragon-2011-12-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-13 21:59:00+00'
   capture_id: 219442
   wayback_url: https://web.archive.org/web/20220813215900id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-balefire-dragon-2011-12-09
-source_selection: The catalog's primary source rendered.
+- document_id: wjzcw9r5
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/860
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/860
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:27:13+00'
+  capture_id: 376181
+  wayback_url: https://web.archive.org/web/20130905202713id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/860
+  sha256: c0e9dc859d13022e8a457cc3089fa117b80694073a47165790da33ccce4942d4
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3jnxqbzx
   capture_id: 219442

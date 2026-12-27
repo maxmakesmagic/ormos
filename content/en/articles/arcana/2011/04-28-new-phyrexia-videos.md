@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/new-phyrexia-videos-2011-04-28
     captured_at: '2022-07-04 02:10:21+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - phm0x6sq
 sources:
 - document_id: 828xkjck
   url: https://magic.wizards.com/en/articles/archive/new-phyrexia-videos-2011-04-28
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-04 02:10:21+00'
   capture_id: 1082488
   wayback_url: https://web.archive.org/web/20220704021021id_/https://magic.wizards.com/en/articles/archive/new-phyrexia-videos-2011-04-28
-source_selection: The catalog's primary source rendered.
+- document_id: phm0x6sq
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/699
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/699
+  lang: en
+  template: aspx
+  captured_at: '2011-08-03 18:30:21+00'
+  capture_id: 372603
+  wayback_url: https://web.archive.org/web/20110803183021id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/699
+  sha256: bf6808d547a43a5001613ebf00170066a46c2495e3dc61b5d3ee52815265551b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 828xkjck
   capture_id: 1082488

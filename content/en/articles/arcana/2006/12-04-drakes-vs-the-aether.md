@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:34:46+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - g15qbfy7
 sources:
 - document_id: fr9s6q34
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1218
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:34:46+00'
   capture_id: 1851679
   wayback_url: https://web.archive.org/web/20080503183446id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1218
-source_selection: The catalog's primary source rendered.
+- document_id: g15qbfy7
+  url: https://magic.wizards.com/en/articles/archive/arcana/drakes-vs-aether-2006-12-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/drakes-vs-aether-2006-12-04
+  lang: en
+  template: drupal
+  captured_at: '2022-05-16 21:14:08+00'
+  capture_id: 159137
+  wayback_url: https://web.archive.org/web/20220516211408id_/https://magic.wizards.com/en/articles/archive/arcana/drakes-vs-aether-2006-12-04
+  sha256: 4726a810414ff7170a40d21d1fc150aa9b7a54389ead0702e899cf83843622a3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: fr9s6q34
   capture_id: 1851679

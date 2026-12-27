@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-journey-nyx-key-art-2014-04-16
     captured_at: '2022-10-04 09:21:14+00'
     rule: url.article_section
+  duplicate_sources:
+  - gyscj08j
 sources:
 - document_id: 17cc0mze
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-journey-nyx-key-art-2014-04-16
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-10-04 09:21:14+00'
   capture_id: 1230857
   wayback_url: https://web.archive.org/web/20221004092114id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-journey-nyx-key-art-2014-04-16
-source_selection: The catalog's primary source rendered.
+- document_id: gyscj08j
+  url: https://magic.wizards.com/en/articles/archive/wallpaper-weekjourney-nyx-key-art-2014-04-16
+  page_key: magic.wizards.com/en/articles/archive/wallpaper-weekjourney-nyx-key-art-2014-04-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 19:23:04+00'
+  capture_id: 1230160
+  wayback_url: https://web.archive.org/web/20220124192304id_/https://magic.wizards.com/en/articles/archive/wallpaper-weekjourney-nyx-key-art-2014-04-16
+  sha256: bce88592e2868b28603426d824bb9445a682e26e3de2496eec1617283d4e5a79
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 17cc0mze
   capture_id: 1230857

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-28 01:59:37+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zqvvzz22
 sources:
 - document_id: 009r6bg4
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-veteran-armorsmith-and-swordsmith-2009-07-24
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-28 01:59:37+00'
   capture_id: 219776
   wayback_url: https://web.archive.org/web/20211128015937id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-veteran-armorsmith-and-swordsmith-2009-07-24
-source_selection: The catalog's primary source rendered.
+- document_id: zqvvzz22
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/240
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/240
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:17:14+00'
+  capture_id: 353104
+  wayback_url: https://web.archive.org/web/20130905231714id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/240
+  sha256: c6c5bf7d46b316b1becbcc0ee7351935650cccf9aba547669ef9c4a7dc143cc2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 009r6bg4
   capture_id: 219776

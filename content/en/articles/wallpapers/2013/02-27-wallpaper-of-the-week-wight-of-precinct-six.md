@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-wight-precinct-six-2013-02-27
     captured_at: '2022-01-29 12:49:30+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - a3477kcw
 sources:
 - document_id: 1pknep9k
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-wight-precinct-six-2013-02-27
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-29 12:49:30+00'
   capture_id: 1230139
   wayback_url: https://web.archive.org/web/20220129124930id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-wight-precinct-six-2013-02-27
-source_selection: The catalog's primary source rendered.
+- document_id: a3477kcw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1178
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1178
+  lang: en
+  template: aspx
+  captured_at: '2013-11-11 04:24:34+00'
+  capture_id: 320787
+  wayback_url: https://web.archive.org/web/20131111042434id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1178
+  sha256: 08e73a859017ecfea25b0c82db8dc3f36e2342e217eaef3b25a3f479f4490401
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1pknep9k
   capture_id: 1230139

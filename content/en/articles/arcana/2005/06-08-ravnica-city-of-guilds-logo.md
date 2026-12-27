@@ -69,7 +69,7 @@ archive_source:
   sha256: 62dc17454f72cf68ea3e0ee67d76cef50936837e5a010fa824b03ee4fa1fa12d
 render_recovery: []
 ---
-Here's the expansion logo for *[Ravnica: City of Guilds](/en/articles/arcana/2004/12-16-ravnica-revealed-2)*, which releases October 7, 2005.
+Here's the expansion logo for *[Ravnica: City of Guilds](/en/articles/arcana/2004/12-16-ravnica-revealed)*, which releases October 7, 2005.
 
   
 

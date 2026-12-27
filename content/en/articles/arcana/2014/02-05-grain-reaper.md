@@ -7,7 +7,9 @@ title: Grain Reaper
 published: '2014-02-05'
 column_slug: arcana
 column: Arcana
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,16 @@ metadata_evidence:
     captured_at: '2022-07-03 16:49:38+00'
     rule: url.article_section
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05-0
+    lang_detected: en
+    capture_id: 168234
+    url: https://magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05-0
+    captured_at: '2022-08-18 06:20:06+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - fta8q8w9
+  - tx4sh719
 sources:
 - document_id: 3y3ca45f
   url: https://magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05
@@ -41,7 +53,32 @@ sources:
   captured_at: '2022-07-03 16:49:38+00'
   capture_id: 168231
   wayback_url: https://web.archive.org/web/20220703164938id_/https://magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05
-source_selection: The catalog's primary source rendered.
+- document_id: fta8q8w9
+  url: https://magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 06:20:06+00'
+  capture_id: 168234
+  wayback_url: https://web.archive.org/web/20220818062006id_/https://magic.wizards.com/en/articles/archive/arcana/grain-reaper-2014-02-05-0
+  sha256: 825858958f187ad18e7d1c4a5a0c8203a6758e45a60747d1e0ede3612338ecea
+- document_id: tx4sh719
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1423&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1423
+  lang: en
+  template: aspx
+  captured_at: '2014-03-09 10:12:40+00'
+  capture_id: 189792
+  wayback_url: https://web.archive.org/web/20140309101240id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1423&print=true
+- document_id: 867z2na6
+  url: https://magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
+  page_key: magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 18:52:32+00'
+  capture_id: 275343
+  wayback_url: https://web.archive.org/web/20220629185232id_/https://magic.wizards.com/en/articles/archive/daily-deck/grain-reaper-2014-02-04
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3y3ca45f
   capture_id: 168231

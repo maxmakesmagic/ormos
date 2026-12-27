@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
     captured_at: '2022-08-08 19:34:35+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - v15n6as8
 sources:
 - document_id: jga4ewtf
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-08-08 19:34:35+00'
   capture_id: 581677
   wayback_url: https://web.archive.org/web/20220808193435id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
-source_selection: The catalog's primary source rendered.
+- document_id: v15n6as8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
+  lang: dan
+  template: drupal
+  captured_at: '2021-10-22 09:34:25+00'
+  capture_id: 581676
+  wayback_url: https://web.archive.org/web/20211022093425id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-four-feature-match-2004-02-07
+  sha256: 9f1eb744f3029a3ae1cd464fb48df772e67d1f74457dfa48774f65473ea306b8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jga4ewtf
   capture_id: 581677

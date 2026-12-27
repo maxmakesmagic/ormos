@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:43:26+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - dwp6zr04
 sources:
 - document_id: 2g9c3rq3
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/135
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:43:26+00'
   capture_id: 1854627
   wayback_url: https://web.archive.org/web/20080503184326id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/135
-source_selection: The catalog's primary source rendered.
+- document_id: dwp6zr04
+  url: https://magic.wizards.com/en/articles/archive/suleiman-and-genies-2002-07-10
+  page_key: magic.wizards.com/en/articles/archive/suleiman-and-genies-2002-07-10
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 11:14:51+00'
+  capture_id: 1196389
+  wayback_url: https://web.archive.org/web/20211205111451id_/https://magic.wizards.com/en/articles/archive/suleiman-and-genies-2002-07-10
+  sha256: 09307e2b483e8e0104de127eb1769e16ea343daeb339b5474f51bcabe16b1971
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 2g9c3rq3
   capture_id: 1854627
@@ -149,13 +160,13 @@ There are four Djinns and four Efreets, one in each color except white. White is
 
 ![Djinns and Efreets](https://i.ormos.uk/5a/4e/5a4eeea1c043dc953e52d4aa515a5e70bb1e85bd56c8a862273ef41fb59c8e8a.jpg)
 
-The four Djinns: Serendib Djinn, Juzam Djinn, Mijae Djinn, Erhnam Djinn.  
-The four Efreets: Serendib Efreet, Junun Efreet, Ydwen Efreet, Ifh-Biff Efreet.
+The four Djinns: [Serendib Djinn](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serendib+Djinn), [Juzam Djinn](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juzam+Djinn), [Mijae Djinn](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mijae+Djinn), [Erhnam Djinn](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erhnam+Djinn).\
+The four Efreets: [Serendib Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serendib+Efreet), [Junun Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Junun+Efreet), [Ydwen Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ydwen+Efreet), [Ifh-Biff Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ifh-Biff+Efreet).
 
-Long-time players and collectors will remember that Serendib Efreet was reprinted in the English *Revised* edition with the illustration for Ifh-Biff Efreet, one of our more classic blunders.
+Long-time players and collectors will remember that [Serendib Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serendib+Efreet) was reprinted in the English *Revised* edition with the illustration for [Ifh-Biff Efreet](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ifh-Biff+Efreet), one of our more classic blunders.
 
-White did have one card related to Djinns and Efreets -- King Suleiman. The King tapped to destroy any Djinn or Efreet, and because he predated the invention of Legends, you can have more than one in play at a time.
+White did have one card related to Djinns and Efreets -- [King Suleiman](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=King+Suleiman). The King tapped to destroy any Djinn or Efreet, and because he predated the invention of Legends, you can have more than one in play at a time.
 
-The first (and only) white Djinn or Efreet appreared in *Invasion* -- Ruham Djinn.
+The first (and only) white Djinn or Efreet appreared in *Invasion* -- [Ruham Djinn](https://web.archive.org/web/20020710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruham+Djinn).
 
 ![King Suleiman - Ruham Djinn](https://i.ormos.uk/4b/42/4b4235a053045181949e93bc063b33084213fa0e793f388140e1e97dd3624147.jpg)

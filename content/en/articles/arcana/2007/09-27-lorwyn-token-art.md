@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:47:48+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ymj6bc39
 sources:
 - document_id: yj106tpn
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1428
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:47:48+00'
   capture_id: 1856392
   wayback_url: https://web.archive.org/web/20080503184748id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1428
-source_selection: The catalog's primary source rendered.
+- document_id: ymj6bc39
+  url: https://magic.wizards.com/en/articles/archive/arcana/lorwyn-token-art-2007-09-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/lorwyn-token-art-2007-09-27
+  lang: en
+  template: drupal
+  captured_at: '2021-04-29 03:31:21+00'
+  capture_id: 174584
+  wayback_url: https://web.archive.org/web/20210429033121id_/https://magic.wizards.com/en/articles/archive/arcana/lorwyn-token-art-2007-09-27
+  sha256: 8c4429ee1796f865c82d82821815a66e6480048fcfe4796fb553805d5dcaf206
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: yj106tpn
   capture_id: 1856392

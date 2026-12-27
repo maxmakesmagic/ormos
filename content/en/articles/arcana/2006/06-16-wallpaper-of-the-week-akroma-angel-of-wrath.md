@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 23:08:07+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - hk66y5th
 sources:
 - document_id: 6p2pdrhz
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1101
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-14 05:48:04+00'
   capture_id: 1849727
   wayback_url: https://web.archive.org/web/20080514054804id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1101
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: hk66y5th
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-akroma-angel-wrath-2006-06-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-akroma-angel-wrath-2006-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-01-25 03:14:13+00'
+  capture_id: 219376
+  wayback_url: https://web.archive.org/web/20220125031413id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-akroma-angel-wrath-2006-06-16
+  sha256: f254a22e0473d066b2116b10c77884cb151c6402ca4b6178560afb7bbee9a805
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6p2pdrhz
   capture_id: 1849727
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Ron Spears' **Akroma, Angel of Wrath** from the *Legions* set. Enjoy.
+T this week's desktop wallpaper is Ron Spears' **[Akroma, Angel of Wrath](https://web.archive.org/web/20060616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath)** from the *Legions* set. Enjoy.
 
   
 

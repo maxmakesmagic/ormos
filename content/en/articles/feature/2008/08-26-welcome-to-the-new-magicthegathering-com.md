@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-23 10:05:07+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - bwqhgwxp
 sources:
 - document_id: 65e5e9wf
   url: https://magic.wizards.com/en/articles/archive/feature/welcome-new-magicthegatheringcom-2008-08-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-23 10:05:07+00'
   capture_id: 691826
   wayback_url: https://web.archive.org/web/20220123100507id_/https://magic.wizards.com/en/articles/archive/feature/welcome-new-magicthegatheringcom-2008-08-26
-source_selection: The catalog's primary source rendered.
+- document_id: bwqhgwxp
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/082608
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/news/082608
+  lang: en
+  template: aspx
+  captured_at: '2009-06-18 06:46:38+00'
+  capture_id: 658181
+  wayback_url: https://web.archive.org/web/20090618064638id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/082608
+  sha256: fca712ce051ac25ad70502677380579d61546e4e2cc80c165b15094de33adba3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 65e5e9wf
   capture_id: 691826

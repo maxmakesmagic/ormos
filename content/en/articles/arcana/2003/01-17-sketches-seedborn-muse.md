@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:05:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - kzvcvev2
 sources:
 - document_id: h0njexq4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/268
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:05:29+00'
   capture_id: 1870606
   wayback_url: https://web.archive.org/web/20080503190529id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/268
-source_selection: The catalog's primary source rendered.
+- document_id: kzvcvev2
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-seedborn-muse-2003-01-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-seedborn-muse-2003-01-17
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 14:19:40+00'
+  capture_id: 213453
+  wayback_url: https://web.archive.org/web/20211022141940id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-seedborn-muse-2003-01-17
+  sha256: 92c62c4e61a87fe69f8f49d0f97bcef5b4da9aa8f8579bbb60534da95669e911
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: h0njexq4
   capture_id: 1870606
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at one of the new *Legions* "Muses," Seedborn Muse by Adam Rex. Adam has been doing **Magic** art since *Mirage*, so he is an old hand at it.
+This week's "Sketches" looks at one of the new *Legions* "Muses," [Seedborn Muse](https://web.archive.org/web/20030117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seedborn+Muse) by Adam Rex. Adam has been doing **Magic** art since *Mirage*, so he is an old hand at it.
 
 ### 1\. Art Description
 

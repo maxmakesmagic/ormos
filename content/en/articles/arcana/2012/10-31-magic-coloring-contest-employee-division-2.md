@@ -69,7 +69,7 @@ archive_source:
   sha256: e2dafbab8c6d38dabf843a9e43f621825fc8cd7b8eb9ceca03caad586f1fe5aa
 render_recovery: []
 ---
-It's time to revisit the [**Magic** Coloring Book](/en/articles/arcana/2012/10-18-the-magic-the-gathering-coloring-book)! After the [coloring contest at PAX](/en/articles/arcana/2012/10-05-coloring-contest-winners-2) was such a success, we decided to have one internally here at Wizards of the Coast!
+It's time to revisit the [**Magic** Coloring Book](/en/articles/arcana/2012/10-18-the-magic-the-gathering-coloring-book)! After the [coloring contest at PAX](/en/articles/arcana/2012/10-05-coloring-contest-winners) was such a success, we decided to have one internally here at Wizards of the Coast!
 
   
 

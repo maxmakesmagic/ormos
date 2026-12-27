@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-29 13:41:28+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - d54sc42p
 sources:
 - document_id: 3ggptvqj
   url: https://magic.wizards.com/en/articles/archive/arcana/what-if-odyssey-art-2002-12-23
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-29 13:41:28+00'
   capture_id: 220006
   wayback_url: https://web.archive.org/web/20220629134128id_/https://magic.wizards.com/en/articles/archive/arcana/what-if-odyssey-art-2002-12-23
-source_selection: The catalog's primary source rendered.
+- document_id: d54sc42p
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/254
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/254
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:04:14+00'
+  capture_id: 1869491
+  wayback_url: https://web.archive.org/web/20080503190414id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/254
+  sha256: b2e79046899d8fbadca6d8c73cd13a8f0bd4d9e7e892b87a3012aa2033784607
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3ggptvqj
   capture_id: 220006

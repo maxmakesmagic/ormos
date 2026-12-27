@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:21:07+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - kx4mvy0d
 sources:
 - document_id: e8rfbz2b
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1033
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:21:07+00'
   capture_id: 1848452
   wayback_url: https://web.archive.org/web/20080503182107id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1033
-source_selection: The catalog's primary source rendered.
+- document_id: kx4mvy0d
+  url: https://magic.wizards.com/en/articles/archive/trickiest-vanilla-crab-ever-2006-03-13
+  page_key: magic.wizards.com/en/articles/archive/trickiest-vanilla-crab-ever-2006-03-13
+  lang: en
+  template: drupal
+  captured_at: '2021-12-05 03:02:09+00'
+  capture_id: 1212340
+  wayback_url: https://web.archive.org/web/20211205030209id_/https://magic.wizards.com/en/articles/archive/trickiest-vanilla-crab-ever-2006-03-13
+  sha256: c13fafab11d4739e198827e9e1970614d0588e01062a7816b1aef54d297a67aa
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: e8rfbz2b
   capture_id: 1848452
@@ -111,4 +122,4 @@ The art from the defunct \[Crag Crab\] was swapped onto this new creature. It we
 
 <figure class="card-frame"><a><img alt="Chromeshell Crab" src="https://i.ormos.uk/6e/ba/6eba849c066feaafd426bb4e3ac9b33f8e8224d6620b34fc2a2f78b8f510703a.jpg"></a></figure>
 
-**Chromeshell Crab** -- which combines the creature-swapping abilities of Phyrexian Infiltrator with the surprise factor of morph -- started out as a vanilla 4/4 and ended up as one of the trickiest blue creatures in the game.
+**[Chromeshell Crab](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromeshell+Crab)** -- which combines the creature-swapping abilities of [Phyrexian Infiltrator](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Infiltrator) with the surprise factor of morph -- started out as a vanilla 4/4 and ended up as one of the trickiest blue creatures in the game.

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:56:21+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wbakagfm
 sources:
 - document_id: 9xyefapz
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/176
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:56:21+00'
   capture_id: 1862622
   wayback_url: https://web.archive.org/web/20080503185621id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/176
-source_selection: The catalog's primary source rendered.
+- document_id: wbakagfm
+  url: https://magic.wizards.com/en/articles/archive/arcana/song-nuts-2002-09-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/song-nuts-2002-09-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 16:10:09+00'
+  capture_id: 213883
+  wayback_url: https://web.archive.org/web/20220705161009id_/https://magic.wizards.com/en/articles/archive/arcana/song-nuts-2002-09-04
+  sha256: 4b41eb9c5f1c37a57d20b2a868da52e79941e346950b01354b79475dc7516d9f
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9xyefapz
   capture_id: 1862622
@@ -79,8 +90,8 @@ render_recovery:
 ---
 * * *
 
-Christopher Moeller's original art for Nut Collector (a green rare from *Odyssey*) is a little over the top. Originally commissioned for Druid's Call (an uncommon Enchant Creature), the painting was supposed to show "a bard playing music which lures out a small army of squirrels."
+Christopher Moeller's original art for [Nut Collector](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nut+Collector) (a green rare from *Odyssey*) is a little over the top. Originally commissioned for [Druid's Call](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Druid%27s+Call) (an uncommon Enchant Creature), the painting was supposed to show "a bard playing music which lures out a small army of squirrels."
 
-So what would lure out squirrels? A song about acorns, apparently. The art was just a little too *"Unglued"* for the team's taste, so they had the word balloon edited out, and eventually swapped art with the card now known as Nut Collector.
+So what would lure out squirrels? A song about acorns, apparently. The art was just a little too *"Unglued"* for the team's taste, so they had the word balloon edited out, and eventually swapped art with the card now known as [Nut Collector](https://web.archive.org/web/20020904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nut+Collector).
 
 ![Nut Collector](https://i.ormos.uk/5a/d7/5ad700b984498a423e9f60a51db6dd6016d1e667989a1a88fefb697b03473ea8.jpg)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:35:52+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zzj19c9p
 sources:
 - document_id: kg67fyke
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/924
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:35:52+00'
   capture_id: 1907713
   wayback_url: https://web.archive.org/web/20080503203552id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/924
-source_selection: The catalog's primary source rendered.
+- document_id: zzj19c9p
+  url: https://magic.wizards.com/en/articles/archive/ravnica-sketch-choices-2005-10-11
+  page_key: magic.wizards.com/en/articles/archive/ravnica-sketch-choices-2005-10-11
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 18:42:02+00'
+  capture_id: 1145800
+  wayback_url: https://web.archive.org/web/20220117184202id_/https://magic.wizards.com/en/articles/archive/ravnica-sketch-choices-2005-10-11
+  sha256: 06164ff527c0492f0f5393a31c473bed0a99468a8b3d6391c8b3a8e8e5bcac4e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kg67fyke
   capture_id: 1907713

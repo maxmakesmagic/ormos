@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-jaces-mindseeker-2013-07-10
     captured_at: '2022-01-18 21:01:32+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - p8j7dzcb
 sources:
 - document_id: e1vad373
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-jaces-mindseeker-2013-07-10
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-18 21:01:32+00'
   capture_id: 1230048
   wayback_url: https://web.archive.org/web/20220118210132id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-jaces-mindseeker-2013-07-10
-source_selection: The catalog's primary source rendered.
+- document_id: p8j7dzcb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1273
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1273
+  lang: en
+  template: aspx
+  captured_at: '2014-04-24 14:30:05+00'
+  capture_id: 321435
+  wayback_url: https://web.archive.org/web/20140424143005id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1273
+  sha256: 58380c00e92005eb16eb8ecf0a03a329cddb1881d7719ad6982e380fe1f310e6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e1vad373
   capture_id: 1230048

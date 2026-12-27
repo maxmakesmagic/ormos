@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 04:37:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qnqy85aw
 sources:
 - document_id: jsre2ys0
   url: https://magic.wizards.com/en/articles/archive/arcana/2006-standard-champs-promos-2006-10-16
@@ -50,22 +52,40 @@ sources:
   captured_at: '2022-07-06 04:37:17+00'
   capture_id: 146382
   wayback_url: https://web.archive.org/web/20220706043717id_/https://magic.wizards.com/en/articles/archive/arcana/2006-standard-champs-promos-2006-10-16
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: jsre2ys0
-  capture_id: 146382
-  url: https://magic.wizards.com/en/articles/archive/arcana/2006-standard-champs-promos-2006-10-16
-  wayback_url: https://web.archive.org/web/20220706043717id_/https://magic.wizards.com/en/articles/archive/arcana/2006-standard-champs-promos-2006-10-16
-  captured_at: '2022-07-06 04:37:17+00'
-  template: drupal
   sha256: a26a4c2699c21fb4dd3fed1874ce7c41b961a5f4bfbea19d9f25b9741a526e00
-render_recovery: []
+- document_id: qnqy85aw
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1185
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1185
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:32:14+00'
+  capture_id: 1851149
+  wayback_url: https://web.archive.org/web/20080503183214id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1185
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: qnqy85aw
+  capture_id: 1851149
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1185
+  wayback_url: https://web.archive.org/web/20080503183214id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1185
+  captured_at: '2008-05-03 18:32:14+00'
+  template: classic_asp
+  sha256: 70d901fab9914745a46badab6d6eb99ba940933fc02c59b894d6e640aafa58dc
+render_recovery:
+- code: unsupported_link
+  element: a
+  target: javascript:void(0)
+  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
+  labels:
+  - 2006 Standard Champs Participation Promo Card
+  - 2006 Standard Champs Top 8 Promo Card
+  occurrences: 2
 ---
 ![](https://i.ormos.uk/c3/0a/c30a22f69949d166a96cce84a73dab6a2b8c90abb3bf6a19ba852f7bc7090bf9.jpg)
 
-You haven’t been tuning in to the **magicthegathering.com** podcast, have you? Shame on you! If you had, you’d already know about the 2006 Standard Champs promo cards. You’d already know that the card you get for just participating in **2006 Standard Champs, October 21 or 28** (check the [schedule](https://web.archive.org/web/20061016000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/champs) for Champs in your area), is:
+You haven’t been tuning in to the [**magicthegathering.com** podcast](https://web.archive.org/web/20061016000000/http://www.wizards.com/default.asp?x=), have you? Shame on you! If you had, you’d already know about the 2006 Standard Champs promo cards. You’d already know that the card you get for just participating in **2006 Standard Champs, October 21 or 28** (check the [schedule](https://web.archive.org/web/20080505102450/http://www.wizards.com/default.asp?x=events/magic/champs) for Champs in your area), is:
 
   
+
 
 2006 Standard Champs Participation Promo Card
 
@@ -77,4 +97,4 @@ And you’d already know that the Top 8 prize card for **2006 Standard Champs, O
 
 ![](https://i.ormos.uk/99/52/99522a0bdb29d46f4d566058e43c38979f0b7f26574397b0a5cc73836cb5adef.jpg)
 
-We’re bailing you out this time, but be sure to tune in to that podcast. And start testing that *Time Spiral* Standard deck now, because [Champs](https://web.archive.org/web/20061016000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/champs) is just around the corner!
+We’re bailing you out this time, but be sure to tune in to that podcast. And start testing that *Time Spiral* Standard deck now, because [Champs](https://web.archive.org/web/20080505102450/http://www.wizards.com/default.asp?x=events/magic/champs) is just around the corner!

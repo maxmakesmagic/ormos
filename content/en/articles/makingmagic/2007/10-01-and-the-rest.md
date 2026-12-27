@@ -89,7 +89,7 @@ Welcometo my three hundredth week writing Making Magic. Okay, okay, one could ar
 
 ### Marking One in the *Lorwyn* Column
 
-All right, now that *Lorwyn* is finally public knowledge, (and please check out the [sortable spoiler](/en/articles/feature/2007/10-01-lorwyn-sortable-spoiler-2) in today's feature slot if you haven't had a chance to see the set—and want to.) it's time to start talking about how we designed all the different pieces of the set. We have two new card types and five new keywords so there's plenty of juicy stuff to dig into. Where should we start? How about we begin with the element that got [its own minisite](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/home)?
+All right, now that *Lorwyn* is finally public knowledge, (and please check out the [sortable spoiler](/en/articles/feature/2007/10-01-lorwyn-sortable-spoiler) in today's feature slot if you haven't had a chance to see the set—and want to.) it's time to start talking about how we designed all the different pieces of the set. We have two new card types and five new keywords so there's plenty of juicy stuff to dig into. Where should we start? How about we begin with the element that got [its own minisite](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/home)?
 
 ### Planeswalkers
 

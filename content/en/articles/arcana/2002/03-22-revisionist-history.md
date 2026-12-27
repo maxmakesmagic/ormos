@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:59:55+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - k6e4t999
 sources:
 - document_id: 28wa02pk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/57
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:59:55+00'
   capture_id: 1894843
   wayback_url: https://web.archive.org/web/20080503195955id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/57
-source_selection: The catalog's primary source rendered.
+- document_id: k6e4t999
+  url: https://magic.wizards.com/en/articles/archive/arcana/revisionist-history-2002-03-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/revisionist-history-2002-03-22
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 23:40:04+00'
+  capture_id: 190895
+  wayback_url: https://web.archive.org/web/20220625234004id_/https://magic.wizards.com/en/articles/archive/arcana/revisionist-history-2002-03-22
+  sha256: dc20785a8fcd2c9fe379091a601a20bc7563cc0ca7223661aabddc7757192ba2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 28wa02pk
   capture_id: 1894843
@@ -73,7 +84,7 @@ render_recovery:
 
 Even when flavor text is carried over from edition to edition, it gets scrutinized by the continuity and editing departments. Sometimes rules for capitalizing certain words are revised, or the way a quote is attributed is changed.
 
-But sometimes the quote gets tinkered with slightly just to make it clearer or "flow" better, or to use up space that magically appears when rules text gets consolidated. Hurkyl's Recall went through a few of these oh-so-minor tweaks.
+But sometimes the quote gets tinkered with slightly just to make it clearer or "flow" better, or to use up space that magically appears when rules text gets consolidated. [Hurkyl's Recall](https://web.archive.org/web/20020322000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hurkyl%27s+Recall) went through a few of these oh-so-minor tweaks.
 
 ![](https://i.ormos.uk/2c/8a/2c8ae093188b92f6fadc30a0bf1abb54baa91443cf2477849c93660842869c0e.jpg)
 

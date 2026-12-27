@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-06-04 02:44:54+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - ss1yw0yg
 sources:
 - document_id: 9bb2j20y
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/776
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:14:23+00'
   capture_id: 1904825
   wayback_url: https://web.archive.org/web/20080503181423id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/776
-source_selection: The catalog's primary source rendered.
+- document_id: ss1yw0yg
+  url: https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-3-2005-03-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-3-2005-03-14
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 20:03:42+00'
+  capture_id: 186112
+  wayback_url: https://web.archive.org/web/20211024200342id_/https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-theme-deck-3-2005-03-14
+  sha256: 87977c9aa97cbfa83704448e6f32d45b5cc65b6737b11bd2281686433f96ad56
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9bb2j20y
   capture_id: 761560

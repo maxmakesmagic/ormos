@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 19:28:57+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ze1322j6
 sources:
 - document_id: 63g6ajch
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2-2003-03-11
@@ -50,20 +52,133 @@ sources:
   captured_at: '2022-06-25 19:28:57+00'
   capture_id: 179596
   wayback_url: https://web.archive.org/web/20220625192857id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2-2003-03-11
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 63g6ajch
-  capture_id: 179596
-  url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2-2003-03-11
-  wayback_url: https://web.archive.org/web/20220625192857id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzle-answer-2-2003-03-11
-  captured_at: '2022-06-25 19:28:57+00'
-  template: drupal
   sha256: f4975a76201eefc9d687921a25a42ec7cd9ecb3a36183005e07e177b413a89e0
-render_recovery: []
+- document_id: ze1322j6
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/304
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/304
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:08:39+00'
+  capture_id: 1873732
+  wayback_url: https://web.archive.org/web/20080503190839id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/304
+source_selection: Combined the illustrations and links from both captures.
+archive_source:
+  document_id: ze1322j6
+  capture_id: 1873732
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/304
+  wayback_url: https://web.archive.org/web/20080503190839id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/304
+  captured_at: '2008-05-03 19:08:39+00'
+  template: classic_asp
+  sha256: 0b48c186877cb10f766cd889dfd0d354d3a57234b7255f00dc43be965a056847
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Cruel_Revival')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Cruel Revival
+  occurrences: 3
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Infest')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Infest
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Smokespew_Invoker')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Smokespew Invoker
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Wretched_Anurid')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Wretched Anurid
+  occurrences: 4
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Gravespawn_Sovereign')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Gravespawn Sovereign
+  occurrences: 2
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Festering_Goblin')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Festering Goblin
+  occurrences: 6
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Nantuko_Husk')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Nantuko Husk
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Prowling_Pangolin')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Prowling Pangolin
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Aphetto_Vulture')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Aphetto Vulture
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Noxious_Ghoul')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Noxious Ghoul
+  occurrences: 4
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Treespring_Lorian')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Treespring Lorian
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Canopy_Crawler')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Canopy Crawler
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Spitting_Gourna')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Spitting Gourna
+  occurrences: 2
 ---
-![Cruel Revival](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Revival)
+<figure class="card-frame"><a><img alt="Cruel Revival" src="https://i.ormos.uk/b7/d6/b7d6a439aa6aef7207871310cfe6938c267968a8bd42084c776af0c25a342551.jpg"></a></figure>
 
-Many people figured out last week's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle-2) the way we had anticipated, using [Infest](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) to eventually clear the board. But Arjan Schuurmans found out a way to deal a whopping 20 damage to Carrot Top, using the [Cruel Revival](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) instead of the [Infest](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest).
+Many people figured out last week's [**Magic** puzzle](/en/articles/arcana/2003/03-07-magic-puzzle) the way we had anticipated, using [Infest](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest) to eventually clear the board. But Arjan Schuurmans found out a way to deal a whopping 20 damage to Carrot Top, using the [Cruel Revival](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cruel+Revival) instead of the [Infest](https://web.archive.org/web/20030311000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest).
 
 Follow along…
 

@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-2
     captured_at: '2017-08-29 12:22:11+00'
     rule: meta.og_title
+  duplicate_sources:
+  - f2c9gs0y
 sources:
 - document_id: 8fw5ff99
   url: http://magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-2
@@ -26,7 +28,16 @@ sources:
   captured_at: '2017-08-29 12:22:11+00'
   capture_id: 587756
   wayback_url: https://web.archive.org/web/20170829122211id_/http://magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-2
-source_selection: The catalog's primary source rendered.
+- document_id: f2c9gs0y
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-0
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 15:41:52+00'
+  capture_id: 587752
+  wayback_url: https://web.archive.org/web/20220807154152id_/https://magic.wizards.com/en/articles/archive/event-coverage/team-names-2000-01-01-0
+  sha256: 0fded2df16e6ce154722edeffa9cc355fbc2ed1c9c813fc4babfdc15282e3c31
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8fw5ff99
   capture_id: 587756

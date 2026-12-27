@@ -166,7 +166,7 @@ The Dragon-Kami Reborn | Art by: [Alix Branwyn](https://web.archive.org/web/2022
 
 ## The Shattered States Era
 
-### [The Shattered States Era](/en/articles/feature/2022/01-18-the-shattered-states-era-2)
+### [The Shattered States Era](/en/articles/feature/2022/01-18-the-shattered-states-era)
 
 See the history of the devastating Shattered States Era immortalized on the hilt of a masterwork sword.
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-26 01:56:11+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - exdy9ycw
 sources:
 - document_id: 86q7719s
   url: https://magic.wizards.com/en/articles/archive/arcana/stealthy-zombie-and-friends-2002-09-19
@@ -50,15 +52,24 @@ sources:
   captured_at: '2022-06-26 01:56:11+00'
   capture_id: 215364
   wayback_url: https://web.archive.org/web/20220626015611id_/https://magic.wizards.com/en/articles/archive/arcana/stealthy-zombie-and-friends-2002-09-19
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 86q7719s
-  capture_id: 215364
-  url: https://magic.wizards.com/en/articles/archive/arcana/stealthy-zombie-and-friends-2002-09-19
-  wayback_url: https://web.archive.org/web/20220626015611id_/https://magic.wizards.com/en/articles/archive/arcana/stealthy-zombie-and-friends-2002-09-19
-  captured_at: '2022-06-26 01:56:11+00'
-  template: drupal
   sha256: 6e6e232b22ce2d7fdbadf7aa2d4f5638faea5cc5456263244291f16f89262847
+- document_id: exdy9ycw
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/187
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/187
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:57:22+00'
+  capture_id: 1863509
+  wayback_url: https://web.archive.org/web/20080503185722id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/187
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: exdy9ycw
+  capture_id: 1863509
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/187
+  wayback_url: https://web.archive.org/web/20080503185722id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/187
+  captured_at: '2008-05-03 18:57:22+00'
+  template: classic_asp
+  sha256: f9c189961cc54e77791610881007721fbc8d45631b68c325ac88866404362b92
 render_recovery: []
 ---
 These four playtest cards did not eventually become four real cards, but instead they became a whole mechanic.
@@ -68,5 +79,7 @@ If you read Mark's [article from last week,](/en/articles/makingmagic/2002/09-09
 Well, these are some of the basic mock-ups he made to do just that, by actually playing with some of the cards.
 
 You can see that it was called "stealth" in its first incarnation, and the "3" hints that there might have been plans to have creatures playable face-down for different costs (although it is now known that uniformity is the key to the mechanic's design). Also, you could reveal a creature without paying its cost with the option of sacrificing it.
+
+![stealth cards](https://i.ormos.uk/bf/d2/bfd2a158d005b4174775a874ab9d4ee4c73b7d4472dd944961b4099b8800da50.jpg)
 
 (The 1997 copyright date on the cards is a little off… Mark should fix his computer's calendar.)

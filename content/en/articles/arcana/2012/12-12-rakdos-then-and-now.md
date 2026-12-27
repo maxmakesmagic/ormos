@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-01 04:18:45+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - m63xrnx1
 sources:
 - document_id: be7z0cvf
   url: https://magic.wizards.com/en/articles/archive/arcana/rakdos-then-and-now-2012-12-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-01 04:18:45+00'
   capture_id: 190527
   wayback_url: https://web.archive.org/web/20221001041845id_/https://magic.wizards.com/en/articles/archive/arcana/rakdos-then-and-now-2012-12-12
-source_selection: The catalog's primary source rendered.
+- document_id: m63xrnx1
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1123
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1123
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 16:52:44+00'
+  capture_id: 334748
+  wayback_url: https://web.archive.org/web/20130519165244id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1123
+  sha256: 319079af11df05456e9af97ed133a9ec0323d63eb3d985c1d11f4b487341412e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: be7z0cvf
   capture_id: 190527

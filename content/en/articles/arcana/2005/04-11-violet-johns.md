@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-06-20 08:58:54+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - xh93a5dq
 sources:
 - document_id: j7ean6qj
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/796
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:26:30+00'
   capture_id: 1905276
   wayback_url: https://web.archive.org/web/20080503202630id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/796
-source_selection: The catalog's primary source rendered.
+- document_id: xh93a5dq
+  url: https://magic.wizards.com/en/articles/archive/arcana/violet-johns-2005-04-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/violet-johns-2005-04-11
+  lang: en
+  template: drupal
+  captured_at: '2021-06-25 13:25:54+00'
+  capture_id: 218085
+  wayback_url: https://web.archive.org/web/20210625132554id_/https://magic.wizards.com/en/articles/archive/arcana/violet-johns-2005-04-11
+  sha256: 675bd5563184fe90f55f1458e0cee508a21ab708f5a238916b8462c6620a78a1
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: j7ean6qj
   capture_id: 761781

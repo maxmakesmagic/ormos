@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2013-06-29 15:01:35+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8s9x8gha
 sources:
 - document_id: 594028k3
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/235b
@@ -53,7 +55,16 @@ sources:
   captured_at: '2013-06-29 15:01:35+00'
   capture_id: 594533
   wayback_url: https://web.archive.org/web/20130629150135id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/235b
-source_selection: The catalog's primary source rendered.
+- document_id: 8s9x8gha
+  url: https://magic.wizards.com/en/articles/archive/feature/friday-night-countdown-2013-02-22
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-night-countdown-2013-02-22
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 23:04:16+00'
+  capture_id: 627584
+  wayback_url: https://web.archive.org/web/20221005230416id_/https://magic.wizards.com/en/articles/archive/feature/friday-night-countdown-2013-02-22
+  sha256: 5864546164d08d1c04ea75a5b28e1d2bef0bb09ba07464e2e3a29c5216bea0e2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 594028k3
   capture_id: 594533

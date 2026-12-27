@@ -87,6 +87,6 @@ Over the summer we asked players to send us their favorite stories from 10 years
 
 Coinciding with *Magic: The Gathering TCG’s* 10th anniversary, Wizards of the Coast will release a new *Magic: The Gathering* core card set featuring some of the greatest *Magic* cards of all time. [More…](/en/articles/arcana/2003/02-17-10th-anniversary-press-release)
 
-[**Global Celebration announcement**](/en/articles/arcana/2003/04-09-global-celebration-announcement-2) - April 9, 2003
+[**Global Celebration announcement**](/en/articles/arcana/2003/04-09-global-celebration-announcement) - April 9, 2003
 
-The global event, slated for July 26-27, coincides with the planned release of the new **Magic: The Gathering Core Set™** and the GenCon game fair. [More…](/en/articles/arcana/2003/04-09-global-celebration-announcement-2)
+The global event, slated for July 26-27, coincides with the planned release of the new **Magic: The Gathering Core Set™** and the GenCon game fair. [More…](/en/articles/arcana/2003/04-09-global-celebration-announcement)

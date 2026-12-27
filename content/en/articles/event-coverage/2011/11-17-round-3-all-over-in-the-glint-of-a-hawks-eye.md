@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17
     captured_at: '2021-05-03 19:07:55+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - zvcy30gv
 sources:
 - document_id: 6g2d4jr5
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-05-03 19:07:55+00'
   capture_id: 522008
   wayback_url: https://web.archive.org/web/20210503190755id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17
-source_selection: The catalog's primary source rendered.
+- document_id: zvcy30gv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-19 14:41:23+00'
+  capture_id: 522012
+  wayback_url: https://web.archive.org/web/20220519144123id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-all-over-glint-hawks-eye-2011-11-17-0
+  sha256: 18507c449a2ec907f065c954d270d90effbd442a99f998b534a5970bb2e97277
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6g2d4jr5
   capture_id: 522008

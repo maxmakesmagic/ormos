@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vorel-hull-clade-2013-04-24
     captured_at: '2022-01-19 22:17:25+00'
     rule: url.article_section
+  duplicate_sources:
+  - fw7ptxt7
 sources:
 - document_id: 2zj7g03p
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vorel-hull-clade-2013-04-24
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-19 22:17:25+00'
   capture_id: 1231017
   wayback_url: https://web.archive.org/web/20220119221725id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vorel-hull-clade-2013-04-24
-source_selection: The catalog's primary source rendered.
+- document_id: fw7ptxt7
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1218
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1218
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:01:40+00'
+  capture_id: 321032
+  wayback_url: https://web.archive.org/web/20130905190140id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1218
+  sha256: b11ddc9b2973b927b9e7827801b743ce6f6dc928181d4fbe79695c0147f23824
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2zj7g03p
   capture_id: 1231017

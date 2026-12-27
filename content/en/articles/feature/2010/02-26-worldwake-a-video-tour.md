@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-18 15:57:21+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9bqr7jdx
 sources:
 - document_id: 4jj363vf
   url: https://magic.wizards.com/en/articles/archive/feature/worldwake-video-tour-2010-02-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-18 15:57:21+00'
   capture_id: 695793
   wayback_url: https://web.archive.org/web/20220118155721id_/https://magic.wizards.com/en/articles/archive/feature/worldwake-video-tour-2010-02-26
-source_selection: The catalog's primary source rendered.
+- document_id: 9bqr7jdx
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/79a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/79a
+  lang: en
+  template: aspx
+  captured_at: '2012-09-27 09:16:12+00'
+  capture_id: 603213
+  wayback_url: https://web.archive.org/web/20120927091612id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/79a
+  sha256: de2ad3d529be1076fdc4985cc1ad0d724bfea42c3167aa60e49e466edd4b4ae3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4jj363vf
   capture_id: 695793

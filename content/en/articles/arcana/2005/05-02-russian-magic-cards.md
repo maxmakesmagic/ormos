@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-01 23:25:24+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ryq7eh1y
 sources:
 - document_id: 1b1f7mhj
   url: https://magic.wizards.com/en/articles/archive/arcana/russian-magic-cards-2005-05-02
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-09-01 23:25:24+00'
   capture_id: 191016
   wayback_url: https://web.archive.org/web/20220901232524id_/https://magic.wizards.com/en/articles/archive/arcana/russian-magic-cards-2005-05-02
-source_selection: The catalog's primary source rendered.
+- document_id: ryq7eh1y
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/811
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/811
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 02:45:24+00'
+  capture_id: 761968
+  wayback_url: https://web.archive.org/web/20090604024524id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/811
+  sha256: d40221119b996571c563aabc3b84193c9b092608dcf11c41a7ada4c578b38ccc
+- document_id: ryq7eh1y
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/811
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/811
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:14:44+00'
+  capture_id: 1905789
+  wayback_url: https://web.archive.org/web/20080503181444id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/811
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1b1f7mhj
   capture_id: 191016

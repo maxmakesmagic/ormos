@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:40:35+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r5ym92vm
 sources:
 - document_id: 52622vy4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1308
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:40:35+00'
   capture_id: 1853409
   wayback_url: https://web.archive.org/web/20080503184035id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1308
-source_selection: The catalog's primary source rendered.
+- document_id: r5ym92vm
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-all-things-venser-2007-04-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-all-things-venser-2007-04-09
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 14:51:28+00'
+  capture_id: 212593
+  wayback_url: https://web.archive.org/web/20220630145128id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-all-things-venser-2007-04-09
+  sha256: 804dc6567cf91a320a03f67d2a0d1556f1d4ece45fe0be3583009aaaf82bd132
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 52622vy4
   capture_id: 1853409

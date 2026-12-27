@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 13:03:18+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - k1tt0t63
 sources:
 - document_id: 5ygf8mhx
   url: https://magic.wizards.com/en/articles/archive/arcana/unglueds-chicken-motif-2004-08-17
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 13:03:18+00'
   capture_id: 217699
   wayback_url: https://web.archive.org/web/20220630130318id_/https://magic.wizards.com/en/articles/archive/arcana/unglueds-chicken-motif-2004-08-17
-source_selection: The catalog's primary source rendered.
+- document_id: k1tt0t63
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/629
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/629
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:04:14+00'
+  capture_id: 1898803
+  wayback_url: https://web.archive.org/web/20080503200414id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/629
+  sha256: df5280f95f0543b2ce1effae8f649ca11a651f74ec109af09d0561d02005ab28
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5ygf8mhx
   capture_id: 217699

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/lorwyn-rules-cards-2007-10-17
     captured_at: '2022-06-26 00:02:08+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - tjr7gw82
 sources:
 - document_id: shrcekq3
   url: https://magic.wizards.com/en/articles/archive/lorwyn-rules-cards-2007-10-17
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-06-26 00:02:08+00'
   capture_id: 758521
   wayback_url: https://web.archive.org/web/20220626000208id_/https://magic.wizards.com/en/articles/archive/lorwyn-rules-cards-2007-10-17
-source_selection: The catalog's primary source rendered.
+- document_id: tjr7gw82
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1442
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1442
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:48:43+00'
+  capture_id: 1856748
+  wayback_url: https://web.archive.org/web/20080503184843id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1442
+  sha256: 798d0700a6347439ca7b627ecfb29071e9c853b15d0fe765c89e86416399dbd2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: shrcekq3
   capture_id: 758521

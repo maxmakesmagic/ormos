@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mirrodin-besieged-videos-2011-01-26
     captured_at: '2022-07-05 03:06:49+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - zej2t9pd
 sources:
 - document_id: 7ze11b6g
   url: https://magic.wizards.com/en/articles/archive/mirrodin-besieged-videos-2011-01-26
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-05 03:06:49+00'
   capture_id: 941813
   wayback_url: https://web.archive.org/web/20220705030649id_/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-videos-2011-01-26
-source_selection: The catalog's primary source rendered.
+- document_id: zej2t9pd
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/633
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/633
+  lang: en
+  template: aspx
+  captured_at: '2011-05-04 06:11:06+00'
+  capture_id: 369189
+  wayback_url: https://web.archive.org/web/20110504061106id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/633
+  sha256: 741d9f90ecf3a0951011799cb2acbc12c9a337820b51bbd80537b986f2c25f4d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7ze11b6g
   capture_id: 941813
@@ -53,7 +64,7 @@ archive_source:
   sha256: f72e6d98c8aef799e2f1bca780ec624c9cbec4a0748cab00a74c87a3655aae52
 render_recovery: []
 ---
-As we may have mentioned, the [*Mirrodin Besieged*](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) prerelease is this weekend. So here's something you might like to know. The entire *Mirrodin Besieged* set is in the [Visual Spoiler](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) right now. That's important, so I'm going to repeat it.
+As we may have mentioned, the [*Mirrodin Besieged*](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) prerelease is this weekend. So here's something you might like to know. The entire *Mirrodin Besieged* set is in the [Visual Spoiler](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) right now. That's important, so I'm going to repeat it.
 
 **The entire *Mirrodin Besieged* set is in the [Visual Spoiler](https://web.archive.org/web/20110126000000/http://archive.wizards.com/magic/tcg/Article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler) right now.**
 

@@ -44,6 +44,8 @@ metadata_evidence:
     captured_at: '2022-09-26 16:53:48+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - q2py4s68
 sources:
 - document_id: 9stvad01
   url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-strixhaven-2021-04-01
@@ -53,7 +55,16 @@ sources:
   captured_at: '2022-09-26 16:53:48+00'
   capture_id: 656483
   wayback_url: https://web.archive.org/web/20220926165348id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-strixhaven-2021-04-01
-source_selection: The catalog's primary source rendered.
+- document_id: q2py4s68
+  url: https://magic.wizards.com/en/news/feature/planeswalkers-guide-strixhaven-2021-04-01
+  page_key: magic.wizards.com/en/news/feature/planeswalkers-guide-strixhaven-2021-04-01
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:07:23+00'
+  capture_id: 189418
+  wayback_url: https://web.archive.org/web/20240518020723id_/https://magic.wizards.com/en/news/feature/planeswalkers-guide-strixhaven-2021-04-01
+  sha256: 8be9e8557229b0f72c5aac3b5d58b7d3a7646487883dd97c3172393c1c5f6bf5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9stvad01
   capture_id: 656483

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-25 21:28:38+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - gwfpk8sb
 sources:
 - document_id: 6e3n9h5z
   url: https://magic.wizards.com/en/articles/archive/arcana/future-sight-prerelease-card-2007-04-16
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-01-25 21:28:38+00'
   capture_id: 167466
   wayback_url: https://web.archive.org/web/20220125212838id_/https://magic.wizards.com/en/articles/archive/arcana/future-sight-prerelease-card-2007-04-16
-source_selection: The catalog's primary source rendered.
+- document_id: gwfpk8sb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1313
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1313
+  lang: en
+  template: aspx
+  captured_at: '2012-02-29 19:36:28+00'
+  capture_id: 738997
+  wayback_url: https://web.archive.org/web/20120229193628id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1313
+  sha256: 0cede3f32b98045edcc1217fc736d1479a87b3e9c17eb901e60ba1a65ef64a0c
+- document_id: gwfpk8sb
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1313
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1313
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:41:00+00'
+  capture_id: 1853558
+  wayback_url: https://web.archive.org/web/20080503184100id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1313
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6e3n9h5z
   capture_id: 167466

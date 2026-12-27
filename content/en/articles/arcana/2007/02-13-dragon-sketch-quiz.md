@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-01 22:33:51+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - cxy719dx
 sources:
 - document_id: cgthy44d
   url: https://magic.wizards.com/en/articles/archive/arcana/dragon-sketch-quiz-2007-02-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-01 22:33:51+00'
   capture_id: 158569
   wayback_url: https://web.archive.org/web/20211201223351id_/https://magic.wizards.com/en/articles/archive/arcana/dragon-sketch-quiz-2007-02-13
-source_selection: The catalog's primary source rendered.
+- document_id: cxy719dx
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1269
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1269
+  lang: en
+  template: classic_asp
+  captured_at: '2008-04-22 08:03:41+00'
+  capture_id: 1852464
+  wayback_url: https://web.archive.org/web/20080422080341id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1269
+  sha256: 6e3a2da102210f2dbb9c5e1fa9f44a437754dc8dddd06657af3691cfb89db1ef
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cgthy44d
   capture_id: 158569

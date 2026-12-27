@@ -43,6 +43,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/kamahl-heart-krosa-2020-10-28
     captured_at: '2022-10-19 14:10:59+00'
     rule: url.article_section
+  duplicate_sources:
+  - t5zf66dz
 sources:
 - document_id: amq8d91z
   url: https://magic.wizards.com/en/articles/archive/card-preview/kamahl-heart-krosa-2020-10-28
@@ -60,7 +62,16 @@ sources:
   captured_at: '2020-11-01 11:13:39+00'
   capture_id: 258399
   wayback_url: https://web.archive.org/web/20201101111339id_/https://magic.wizards.com//en/articles/archive/card-preview/kamahl-heart-krosa-2020-10-28
-source_selection: The catalog's primary source rendered.
+- document_id: t5zf66dz
+  url: https://magic.wizards.com/en/news/card-preview/kamahl-heart-krosa-2020-10-28
+  page_key: magic.wizards.com/en/news/card-preview/kamahl-heart-krosa-2020-10-28
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:14:33+00'
+  capture_id: 163587
+  wayback_url: https://web.archive.org/web/20240518021433id_/https://magic.wizards.com/en/news/card-preview/kamahl-heart-krosa-2020-10-28
+  sha256: 1896c32224df00f8d7d518e469f2f193c6c13236db001328baa0a05f9a6e3f15
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: amq8d91z
   capture_id: 258413

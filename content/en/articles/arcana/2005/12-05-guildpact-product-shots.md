@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-04 20:41:47+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z6t25em2
 sources:
 - document_id: awvcdqrp
   url: https://magic.wizards.com/en/articles/archive/arcana/guildpact-product-shots-2005-12-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-04 20:41:47+00'
   capture_id: 168456
   wayback_url: https://web.archive.org/web/20221004204147id_/https://magic.wizards.com/en/articles/archive/arcana/guildpact-product-shots-2005-12-05
-source_selection: The catalog's primary source rendered.
+- document_id: z6t25em2
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/963
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/963
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:39:39+00'
+  capture_id: 1908357
+  wayback_url: https://web.archive.org/web/20080503203939id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/963
+  sha256: 9407447e7e114325b35f2b2fb36076681f663aad955c1b760bb022ddbec52bf3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: awvcdqrp
   capture_id: 168456

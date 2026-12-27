@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-weekkeranos-god-storms-2014-04-30
     captured_at: '2022-01-28 23:21:47+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - kw8b137y
 sources:
 - document_id: 7kk6s8pz
   url: https://magic.wizards.com/en/articles/archive/wallpaper-weekkeranos-god-storms-2014-04-30
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-28 23:21:47+00'
   capture_id: 1230163
   wayback_url: https://web.archive.org/web/20220128232147id_/https://magic.wizards.com/en/articles/archive/wallpaper-weekkeranos-god-storms-2014-04-30
-source_selection: The catalog's primary source rendered.
+- document_id: kw8b137y
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-keranos-god-storms-2014-04-30
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-keranos-god-storms-2014-04-30
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 20:17:48+00'
+  capture_id: 1230860
+  wayback_url: https://web.archive.org/web/20220812201748id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-keranos-god-storms-2014-04-30
+  sha256: 5d171a4c39cf718a0f9576b2a146a592b3c4619c2cfbec32b94dcae151058a55
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7kk6s8pz
   capture_id: 1230163

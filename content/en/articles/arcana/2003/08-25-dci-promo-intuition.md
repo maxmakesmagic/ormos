@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-04-01 08:50:19+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - wadcxnwx
 sources:
 - document_id: v1h6pyds
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/403
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:25:21+00'
   capture_id: 1881841
   wayback_url: https://web.archive.org/web/20080503192521id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/403
-source_selection: The catalog's primary source rendered.
+- document_id: wadcxnwx
+  url: https://magic.wizards.com/en/articles/archive/arcana/dci-promo-intuition-2003-08-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/dci-promo-intuition-2003-08-25
+  lang: en
+  template: drupal
+  captured_at: '2021-09-26 02:57:16+00'
+  capture_id: 157840
+  wayback_url: https://web.archive.org/web/20210926025716id_/https://magic.wizards.com/en/articles/archive/arcana/dci-promo-intuition-2003-08-25
+  sha256: 44b293166f73e419f82667e47d933bd527499a362e82b5e3b75f40b576fa586b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: v1h6pyds
   capture_id: 752238
@@ -77,7 +88,7 @@ render_recovery:
   - Intuition
   occurrences: 1
 ---
-The DCI has created a premium version of the *Tempest* powerhouse Intuition.
+The DCI has created a premium version of the *Tempest* powerhouse [Intuition](https://web.archive.org/web/20030825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition).
 
 The card will be used primarily as a reward for judges at major events.
 

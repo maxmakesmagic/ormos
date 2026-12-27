@@ -1033,7 +1033,7 @@ Rhox. The commercial is available on [YouTube](https://web.archive.org/web/20071
 
 <figure class="card-frame"><a><img src="https://i.ormos.uk/8b/34/8b3428b9148ca47c02fa34fbf8dcdf08611c114dc31fdecc05ba1ea411c6a5c2.jpg"></a></figure>
 
-After the one with "[Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting-2)" this is my second favorite ever **Magic** ad.
+After the one with "[Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting)" this is my second favorite ever **Magic** ad.
 
 ### Question #25 (*Prophecy*)
 

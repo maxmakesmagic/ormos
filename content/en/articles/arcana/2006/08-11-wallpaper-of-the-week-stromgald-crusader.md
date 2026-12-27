@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 19:47:49+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - jbyt0a5e
 sources:
 - document_id: 4g2qf7nd
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1140
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-07-05 18:32:59+00'
   capture_id: 1850433
   wayback_url: https://web.archive.org/web/20080705183259id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1140
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: jbyt0a5e
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-stromgald-crusader-2006-08-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-stromgald-crusader-2006-08-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 00:41:51+00'
+  capture_id: 219744
+  wayback_url: https://web.archive.org/web/20220704004151id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-stromgald-crusader-2006-08-11
+  sha256: ae6ebba958d9d3cc4965949b065ab9571afb6d1d62649a365296a69b2ea72c86
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4g2qf7nd
   capture_id: 1850433
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Volkan Baga's **Stromgald Crusader** from the *Coldsnap* set. Enjoy.
+T this week's desktop wallpaper is Volkan Baga's **[Stromgald Crusader](https://web.archive.org/web/20060811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stromgald+Crusader)** from the *Coldsnap* set. Enjoy.
 
   
 

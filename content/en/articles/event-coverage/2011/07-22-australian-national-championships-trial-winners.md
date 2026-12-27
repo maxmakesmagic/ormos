@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22
     captured_at: '2022-01-27 08:18:00+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - wfyd8e2c
 sources:
 - document_id: 5xtgztmj
   url: https://magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-01-27 08:18:00+00'
   capture_id: 332510
   wayback_url: https://web.archive.org/web/20220127081800id_/https://magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22
-source_selection: The catalog's primary source rendered.
+- document_id: wfyd8e2c
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 06:14:31+00'
+  capture_id: 332511
+  wayback_url: https://web.archive.org/web/20220521061431id_/https://magic.wizards.com/en/articles/archive/event-coverage/australian-national-championships-trial-winners-2011-07-22-0
+  sha256: 100ead9ea067c1c6e6725b541d5e61974857fcd27188ffcd110492c08d5bae48
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5xtgztmj
   capture_id: 332510

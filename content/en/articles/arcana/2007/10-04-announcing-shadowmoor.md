@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-04 22:34:03+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - dnh0ecqc
 sources:
 - document_id: 7ew9pcmf
   url: https://magic.wizards.com/en/articles/archive/arcana/announcing-shadowmoor-2007-10-04
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-07-04 22:34:03+00'
   capture_id: 150503
   wayback_url: https://web.archive.org/web/20220704223403id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-shadowmoor-2007-10-04
-source_selection: The catalog's primary source rendered.
+- document_id: dnh0ecqc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1433
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1433
+  lang: en
+  template: aspx
+  captured_at: '2013-03-08 19:18:00+00'
+  capture_id: 744665
+  wayback_url: https://web.archive.org/web/20130308191800id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1433
+  sha256: a7367d1915c788db1334c1c4b78c7472f592e675af7f7885b0a6d711b8eb729a
+- document_id: dnh0ecqc
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1433
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1433
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-16 11:02:15+00'
+  capture_id: 1856531
+  wayback_url: https://web.archive.org/web/20080516110215id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1433
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7ew9pcmf
   capture_id: 150503

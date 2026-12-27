@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-29 20:05:06+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vep2vyry
 sources:
 - document_id: 65rsnkre
   url: https://magic.wizards.com/en/articles/archive/arcana/chandra-vs-chandra-2009-10-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-29 20:05:06+00'
   capture_id: 154635
   wayback_url: https://web.archive.org/web/20211129200506id_/https://magic.wizards.com/en/articles/archive/arcana/chandra-vs-chandra-2009-10-08
-source_selection: The catalog's primary source rendered.
+- document_id: vep2vyry
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/294&dcmp=ilc-mtgrss
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/294
+  lang: en
+  template: aspx
+  captured_at: '2010-01-23 09:24:15+00'
+  capture_id: 167939
+  wayback_url: https://web.archive.org/web/20100123092415id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/294&dcmp=ilc-mtgrss
+  sha256: 4ae504f2fb35fceef7cc2446ab187aa212bd213c32c4acf7f2ef62c76a78ba3b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 65rsnkre
   capture_id: 154635

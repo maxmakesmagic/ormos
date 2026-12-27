@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:26:39+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qpbx0z8h
 sources:
 - document_id: ezqmyd54
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1113
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:26:39+00'
   capture_id: 1849920
   wayback_url: https://web.archive.org/web/20080503182639id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1113
-source_selection: The catalog's primary source rendered.
+- document_id: qpbx0z8h
+  url: https://magic.wizards.com/en/articles/archive/arcana/final-coldsnap-minisite-update-2006-07-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/final-coldsnap-minisite-update-2006-07-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 20:57:13+00'
+  capture_id: 166702
+  wayback_url: https://web.archive.org/web/20220703205713id_/https://magic.wizards.com/en/articles/archive/arcana/final-coldsnap-minisite-update-2006-07-05
+  sha256: a4806099a3b40475c81d94cb52e002c4fe2982ded88d1550eee9e8238e8f825a
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ezqmyd54
   capture_id: 1849920
@@ -67,7 +78,7 @@ render_recovery: []
 
 This week, Adam Lee, *Coldsnap* flavor text writer extraordinaire, brings you a tale of icy drama to complete the offerings of the *Coldsnap* minisite.
 
-It answers the question, “When dying is not an option, what does a slain soldier do?” In other words, what are the advantages—and drawbacks—of fighting on the same battlefield as [Adarkar Valkyrie](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs-2)? You’ll see other *Coldsnap* cards and creatures make cameos in Adam’s story as well.
+It answers the question, “When dying is not an option, what does a slain soldier do?” In other words, what are the advantages—and drawbacks—of fighting on the same battlefield as [Adarkar Valkyrie](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs)? You’ll see other *Coldsnap* cards and creatures make cameos in Adam’s story as well.
 
 Additionally, this week the *Coldsnap* minisite reveals four Adult Swim ads that never made it to to air. You'll find them on the "[Lore From Terisiare](https://web.archive.org/web/20060707033717/http://www.wizards.com/default.asp?x=magic/coldsnaplore/home)" page for your viewing pleasure, along with an introduction from Jake Theis of Magic Brand fame. 
 

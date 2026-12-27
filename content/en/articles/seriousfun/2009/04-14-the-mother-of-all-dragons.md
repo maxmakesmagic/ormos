@@ -355,7 +355,7 @@ Let's pull all that together into a theoretical deck that you can bet I'll build
 
 ### Hands On
 
-Oh, and speaking of getting your hands on Dragon Broodmother ... did I mention it's the Prerelease participation card? Head down to your local [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) in a week and a half and sign up for a Sealed Deck flight, and while supplies last, you'll get a foil Dragon Broodmother stamped with the date. Check out next Tuesday's Magic Arcana for a look at the alternate art! And speaking of Magic Arcana, check out [today’s tidbit](/en/articles/arcana/2009/04-15-alara-reborn-product-section-2) about a dragon and its mother.
+Oh, and speaking of getting your hands on Dragon Broodmother ... did I mention it's the Prerelease participation card? Head down to your local [Prerelease](/en/articles/event-coverage/undated/magic-the-gathering-prereleases-3) in a week and a half and sign up for a Sealed Deck flight, and while supplies last, you'll get a foil Dragon Broodmother stamped with the date. Check out next Tuesday's Magic Arcana for a look at the alternate art! And speaking of Magic Arcana, check out [today’s tidbit](/en/articles/arcana/2009/04-15-alara-reborn-product-section) about a dragon and its mother.
 
 Even if you're not usually a tournament player, the Prerelease is a laid-back environment where most people are there primarily to drool on the new cards rather than play cutthroat Sealed Deck. At most Prereleases, there's also Two-Headed Giant Sealed Deck—as I've said, possibly my favorite format of all time—and while any Dragon Broodmothers you're lucky enough to open will "only" make tokens on each *team*'s upkeep, there's plenty of stuff in the set that gets exciting in 2HG.
 

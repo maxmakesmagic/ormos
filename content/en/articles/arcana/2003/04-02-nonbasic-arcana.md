@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-07 04:47:20+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rsafdq7c
 sources:
 - document_id: 21q38c2f
   url: https://magic.wizards.com/en/articles/archive/arcana/nonbasic-arcana-2003-04-02
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-07 04:47:20+00'
   capture_id: 186174
   wayback_url: https://web.archive.org/web/20220707044720id_/https://magic.wizards.com/en/articles/archive/arcana/nonbasic-arcana-2003-04-02
-source_selection: The catalog's primary source rendered.
+- document_id: rsafdq7c
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/319
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/319
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:10:01+00'
+  capture_id: 1874855
+  wayback_url: https://web.archive.org/web/20080503191001id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/319
+  sha256: ab82a7a8ef8446ab79e94e684d4927eaf0d747ef4ce9e4ae2a6410e626b6a46e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 21q38c2f
   capture_id: 186174

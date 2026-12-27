@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-11 05:11:56+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mva3cjr1
 sources:
 - document_id: 5z76ymjt
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-paraselene-2011-10-28
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-11 05:11:56+00'
   capture_id: 219654
   wayback_url: https://web.archive.org/web/20220811051156id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-paraselene-2011-10-28
-source_selection: The catalog's primary source rendered.
+- document_id: mva3cjr1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/830
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/830
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:21:46+00'
+  capture_id: 375471
+  wayback_url: https://web.archive.org/web/20130905222146id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/830
+  sha256: a9cbf5d913793f2757154a7d9244a6623511a8295767698f0fd8e2a0fc39f352
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5z76ymjt
   capture_id: 219654

@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-3
     captured_at: '2022-05-24 06:40:27+00'
     rule: meta.og_title
+  duplicate_sources:
+  - f9kkv9gh
 sources:
 - document_id: 0xzhgpt5
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-24 06:40:27+00'
   capture_id: 563254
   wayback_url: https://web.archive.org/web/20220524064027id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: f9kkv9gh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-9
+  lang: de
+  template: drupal
+  captured_at: '2022-05-21 05:27:08+00'
+  capture_id: 563260
+  wayback_url: https://web.archive.org/web/20220521052708id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-7-standings-2000-01-01-9
+  sha256: 3e401208d51abcfbbeca331cce12155577fce36067318fc4616ffb536f3124ab
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0xzhgpt5
   capture_id: 563254

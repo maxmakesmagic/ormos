@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:19:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ar9r4kwn
 sources:
 - document_id: 0gbgxhhw
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/699
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:19:51+00'
   capture_id: 1902479
   wayback_url: https://web.archive.org/web/20080503201951id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/699
-source_selection: The catalog's primary source rendered.
+- document_id: ar9r4kwn
+  url: https://magic.wizards.com/en/articles/archive/arcana/bid-tour-wizards-years-childs-play-2004-11-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/bid-tour-wizards-years-childs-play-2004-11-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 03:55:15+00'
+  capture_id: 153482
+  wayback_url: https://web.archive.org/web/20220704035515id_/https://magic.wizards.com/en/articles/archive/arcana/bid-tour-wizards-years-childs-play-2004-11-25
+  sha256: a241f3f5c2e5aec88770f27dca9a95e5d70dac19357c2d8c6a8fbc8d9b938213
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0gbgxhhw
   capture_id: 1902479

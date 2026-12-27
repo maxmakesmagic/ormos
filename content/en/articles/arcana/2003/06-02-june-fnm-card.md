@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 22:23:44+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - zaabrsmb
 sources:
 - document_id: 3vmspa60
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/359
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:13:38+00'
   capture_id: 1878198
   wayback_url: https://web.archive.org/web/20080503191338id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/359
-source_selection: The catalog's primary source rendered.
+- document_id: zaabrsmb
+  url: https://magic.wizards.com/en/articles/archive/arcana/june-fnm-card-2003-06-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/june-fnm-card-2003-06-02
+  lang: en
+  template: drupal
+  captured_at: '2021-11-29 13:17:30+00'
+  capture_id: 172780
+  wayback_url: https://web.archive.org/web/20211129131730id_/https://magic.wizards.com/en/articles/archive/arcana/june-fnm-card-2003-06-02
+  sha256: 5eb488caa1229761d7613e2fe20a521c7dbc45973f0d9a2ddfd69ebdca3efd0b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3vmspa60
   capture_id: 752044
@@ -76,7 +87,7 @@ render_recovery:
   - Scragnoth
   occurrences: 1
 ---
-This month's Friday Night Magic prize card is a premium version of the *Tempest* uncommon Scragnoth, the blue-hating green beast.
+This month's Friday Night Magic prize card is a premium version of the *Tempest* uncommon [Scragnoth](https://web.archive.org/web/20030602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scragnoth), the blue-hating green beast.
 
 ![Foil Scragnoth](https://i.ormos.uk/8b/51/8b51dd6b08b10d867eec9f2369ac403365bc154c90e3dfd1a4196bdde8b12ae8.jpg) 
 

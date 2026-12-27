@@ -10,6 +10,9 @@ column: Feature
 authors:
 - slug: ari-zirulnik-541669b6
   name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
 - slug: emily-teng-27b87b08
   name: Emily Teng
 - slug: gerritt-turner-22d18728
@@ -31,12 +34,12 @@ metadata_evidence:
     captured_at: '2024-05-18 01:45:45+00'
     rule: jsonld.date_published
   authors:
-    page_key: magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
+    page_key: magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
     lang_detected: en
-    capture_id: 186847
-    url: https://magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
-    captured_at: '2024-05-18 01:45:45+00'
-    rule: jsonld.author
+    capture_id: 640489
+    url: https://magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+    captured_at: '2022-07-06 19:44:13+00'
+    rule: drupal.div_author
   column:
     page_key: magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
     lang_detected: en
@@ -45,6 +48,8 @@ metadata_evidence:
     captured_at: '2024-05-18 01:45:45+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wwkapfm8
 sources:
 - document_id: m1dzb7bd
   url: https://magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
@@ -54,16 +59,34 @@ sources:
   captured_at: '2024-05-18 01:45:45+00'
   capture_id: 186847
   wayback_url: https://web.archive.org/web/20240518014545id_/https://magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: m1dzb7bd
-  capture_id: 186847
-  url: https://magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
-  wayback_url: https://web.archive.org/web/20240518014545id_/https://magic.wizards.com/en/news/feature/legends-kamigawa-neon-dynasty-2022-02-11
-  captured_at: '2024-05-18 01:45:45+00'
-  template: contentful
   sha256: 9bfb5c07591a0046b3c9a3a34071aa7215a888da945c555473306d80929f982a
+- document_id: wwkapfm8
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  page_key: magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 19:44:13+00'
+  capture_id: 640489
+  wayback_url: https://web.archive.org/web/20220706194413id_/https://magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+- document_id: wwkapfm8
+  url: https://magic.wizards.com//en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  page_key: magic.wizards.com//en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  lang: en
+  template: drupal
+  captured_at: '2022-02-12 11:39:07+00'
+  capture_id: 640480
+  wayback_url: https://web.archive.org/web/20220212113907id_/https://magic.wizards.com//en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: wwkapfm8
+  capture_id: 640489
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  wayback_url: https://web.archive.org/web/20220706194413id_/https://magic.wizards.com/en/articles/archive/feature/legends-kamigawa-neon-dynasty-2022-02-11
+  captured_at: '2022-07-06 19:44:13+00'
+  template: drupal
+  sha256: 5a5268ca8dccf8096582a88ae46ab3fa3b8f472ab8df3f1409c73e865a3a3327
 render_recovery: []
+display_byline: Ari Zirulnik, Grace Fong, Emily Teng, and Gerritt Turner
 ---
 The return to Kamigawa reveals a plane much changed since our last visit. Now in this modern era we meet a host of new legends while being reacquainted with a few familiar characters, including an ancient kami and spirit of Kamigawa itself.
 

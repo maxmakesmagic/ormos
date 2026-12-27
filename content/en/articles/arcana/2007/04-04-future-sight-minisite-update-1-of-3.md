@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:40:25+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - b357nr8r
 sources:
 - document_id: 0s4fny2g
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1305
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:40:25+00'
   capture_id: 1853380
   wayback_url: https://web.archive.org/web/20080503184025id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1305
-source_selection: The catalog's primary source rendered.
+- document_id: b357nr8r
+  url: https://magic.wizards.com/en/articles/archive/future-sight-minisite-update-1-3-2007-04-04
+  page_key: magic.wizards.com/en/articles/archive/future-sight-minisite-update-1-3-2007-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 02:14:24+00'
+  capture_id: 698507
+  wayback_url: https://web.archive.org/web/20220120021424id_/https://magic.wizards.com/en/articles/archive/future-sight-minisite-update-1-3-2007-04-04
+  sha256: 56d4d54dc07003776c6f39c62204bfe83c90a553d67a6af9d337327ed8e734a9
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0s4fny2g
   capture_id: 1853380

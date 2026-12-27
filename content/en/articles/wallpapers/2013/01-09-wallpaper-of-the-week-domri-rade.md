@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-domri-rade-2013-01-09
     captured_at: '2022-01-17 01:52:25+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - v7x2x5yc
 sources:
 - document_id: 3rsj645n
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-domri-rade-2013-01-09
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-17 01:52:25+00'
   capture_id: 1229173
   wayback_url: https://web.archive.org/web/20220117015225id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-domri-rade-2013-01-09
-source_selection: The catalog's primary source rendered.
+- document_id: v7x2x5yc
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1143
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1143
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:56:16+00'
+  capture_id: 320575
+  wayback_url: https://web.archive.org/web/20130905205616id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1143
+  sha256: 25b79c6fa3996d77c8bbfc995b1a3346f217b789fa6a5541d5eb38eb2732c6ae
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3rsj645n
   capture_id: 1229173

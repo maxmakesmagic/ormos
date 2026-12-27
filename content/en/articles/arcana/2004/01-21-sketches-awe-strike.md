@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:45:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - r7weghym
 sources:
 - document_id: 3t432rxv
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/486
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:45:29+00'
   capture_id: 1888395
   wayback_url: https://web.archive.org/web/20080503194529id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/486
-source_selection: The catalog's primary source rendered.
+- document_id: r7weghym
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-awe-strike-2004-01-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-awe-strike-2004-01-21
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 20:15:34+00'
+  capture_id: 212599
+  wayback_url: https://web.archive.org/web/20220629201534id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-awe-strike-2004-01-21
+  sha256: b4173f11b57e1af3b5e89e6716e7dc25746a19d10011fbb79c0206c4603b0eef
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3t432rxv
   capture_id: 1888395
@@ -87,7 +98,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take an look at the creation of *Mirrodin's* **Awe Strike**, by **Magic** art veteran Scott M. Fischer. 
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:). This week we take an look at the creation of *Mirrodin's* **[Awe Strike](https://web.archive.org/web/20040121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awe+Strike)**, by **Magic** art veteran Scott M. Fischer.
 
 ### 1\. Art Description
 
@@ -103,7 +114,7 @@ Mr. Fischer came up with this initial sketch:
 
 ![Awe Strike sketch](https://i.ormos.uk/63/45/63452ce8168e5f81bd9b72ad9e1bf56acbd8dc248bd7d4e13224a2d933887ab3.jpg)
 
-The perspective he chose was a look from between the towering limbs (upper right and left corners of the frame) of the authority figure in the implied foreground, at the spell's target (center), the prostrated creature. This fulfilled the final phase of the spell's flavor -- of producing a bowing figure. Note that the creature chosen was probably a Nim, with its hood/mask reminiscent of Nim Devourer and facial teeth/spikes reminiscent of Nim Replica.
+The perspective he chose was a look from between the towering limbs (upper right and left corners of the frame) of the authority figure in the implied foreground, at the spell's target (center), the prostrated creature. This fulfilled the final phase of the spell's flavor -- of producing a bowing figure. Note that the creature chosen was probably a Nim, with its hood/mask reminiscent of [Nim Devourer](https://web.archive.org/web/20040121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Devourer) and facial teeth/spikes reminiscent of [Nim Replica](https://web.archive.org/web/20040121000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nim+Replica).
 
 ### 3\. Final Art
 

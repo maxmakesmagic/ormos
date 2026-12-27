@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-08-23 02:54:29+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - bmvm6tyq
 sources:
 - document_id: 8f70cpj0
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/216
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:00:11+00'
   capture_id: 1866089
   wayback_url: https://web.archive.org/web/20080503190011id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/216
-source_selection: The catalog's primary source rendered.
+- document_id: bmvm6tyq
+  url: https://magic.wizards.com/en/articles/archive/arcana/styleguide-gix-2002-10-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/styleguide-gix-2002-10-30
+  lang: en
+  template: drupal
+  captured_at: '2022-05-26 05:28:30+00'
+  capture_id: 215594
+  wayback_url: https://web.archive.org/web/20220526052830id_/https://magic.wizards.com/en/articles/archive/arcana/styleguide-gix-2002-10-30
+  sha256: 489c74c14cd63c3948541f6c6736bf9cf8656054630f1f92ca898aff6b06b2e4
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 8f70cpj0
   capture_id: 751759
@@ -102,7 +113,7 @@ render_recovery:
 ---
  ![](https://i.ormos.uk/9d/94/9d9476f86cd54e057dc140a3af53db9fac412f68491592318ff22d8a197cf61b.jpg) 
 
-You see his name on cards like Ring of Gix, Claws of Gix, and Priest of Gix, and maybe you even know that's him on the art of the original *Urza's Saga* Oppression. But what else do we know of Gix?
+You see his name on cards like [Ring of Gix](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ring+of+Gix), [Claws of Gix](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Claws+of+Gix), and [Priest of Gix](https://web.archive.org/web/20021030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Priest+of+Gix), and maybe you even know that's him on the art of the original *Urza's Saga* [Oppression](https://web.archive.org/web/20021030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=oppression). But what else do we know of Gix?
 
 The *Urza's Saga* Styleguide doesn't offer much more help, descibing Gix simply as a "demonic construct of Yawgmoth himself, built of bone, machine parts, and soft yucky meat stuffs." Sounds delicious.
 

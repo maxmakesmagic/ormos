@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:00:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - deb62d4t
 sources:
 - document_id: 74s1q2mg
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/224
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:00:51+00'
   capture_id: 1866816
   wayback_url: https://web.archive.org/web/20080503190051id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/224
-source_selection: The catalog's primary source rendered.
+- document_id: deb62d4t
+  url: https://magic.wizards.com/en/articles/archive/arcana/pro-tour-houston-2002-11-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/pro-tour-houston-2002-11-11
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 12:25:49+00'
+  capture_id: 188699
+  wayback_url: https://web.archive.org/web/20211019122549id_/https://magic.wizards.com/en/articles/archive/arcana/pro-tour-houston-2002-11-11
+  sha256: f3e6835d27a7719bc148f4fb0760e61e32e936c3097bb34ccfbda842a5d4e5c2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 74s1q2mg
   capture_id: 1866816

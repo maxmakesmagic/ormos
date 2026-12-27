@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 19:28:00+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - hcezfpyn
 sources:
 - document_id: 4dcbzb09
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/349
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:13:42+00'
   capture_id: 1877423
   wayback_url: https://web.archive.org/web/20080503181342id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/349
-source_selection: The catalog's primary source rendered.
+- document_id: hcezfpyn
+  url: https://magic.wizards.com/en/articles/archive/arcana/scourge-prerelease-card-2003-05-19
+  page_key: magic.wizards.com/en/articles/archive/arcana/scourge-prerelease-card-2003-05-19
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 12:27:57+00'
+  capture_id: 191321
+  wayback_url: https://web.archive.org/web/20220626122757id_/https://magic.wizards.com/en/articles/archive/arcana/scourge-prerelease-card-2003-05-19
+  sha256: e5f2696320d86560f2a054dc5020f688668ab607fff4a8f309dfa2617d4e372e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 4dcbzb09
   capture_id: 752018
@@ -80,4 +91,4 @@ If you attended the *Scourge* prerelease tournament on the weekend of May 17, th
 
 ![Soul Collector](https://i.ormos.uk/ba/79/ba79aeb7325b4582292b40236e0b45784a7531b9fadfed39a3e41f5927ec6ff6.jpg) 
 
-The card is Soul Collector, a rare black creature, and the only Vampire in the *Onslaught* block. The card is a special kind of foil, with the focus of the art "cut out" of the foil background. The *Scourge* expansion symbol is foiled in the text box, and the date (17 May 03) is stamped on the type line in gold leaf.
+The card is [Soul Collector](https://web.archive.org/web/20030519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Collector), a rare black creature, and the only Vampire in the *Onslaught* block. The card is a special kind of foil, with the focus of the art "cut out" of the foil background. The *Scourge* expansion symbol is foiled in the text box, and the date (17 May 03) is stamped on the type line in gold leaf.

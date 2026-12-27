@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:39:59+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - tjh561w1
 sources:
 - document_id: 33y26xta
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1298
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:39:59+00'
   capture_id: 1853025
   wayback_url: https://web.archive.org/web/20080503183959id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1298
-source_selection: The catalog's primary source rendered.
+- document_id: tjh561w1
+  url: https://magic.wizards.com/en/articles/archive/planar-chaos-art-quiz-2007-03-26
+  page_key: magic.wizards.com/en/articles/archive/planar-chaos-art-quiz-2007-03-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 20:44:51+00'
+  capture_id: 1133068
+  wayback_url: https://web.archive.org/web/20211204204451id_/https://magic.wizards.com/en/articles/archive/planar-chaos-art-quiz-2007-03-26
+  sha256: 718f4bc1e68a201e5251c93d4a777b989faca790df7e2f760f640486e28b6a84
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 33y26xta
   capture_id: 1853025

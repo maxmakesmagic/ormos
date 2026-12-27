@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:52:53+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - wr2gzabj
 sources:
 - document_id: 1bwjpb71
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/557
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:52:53+00'
   capture_id: 1893953
   wayback_url: https://web.archive.org/web/20080503195253id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/557
-source_selection: The catalog's primary source rendered.
+- document_id: wr2gzabj
+  url: https://magic.wizards.com/en/articles/archive/arcana/art-close-quiz-3-2004-05-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/art-close-quiz-3-2004-05-03
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 06:56:55+00'
+  capture_id: 152055
+  wayback_url: https://web.archive.org/web/20220707065655id_/https://magic.wizards.com/en/articles/archive/arcana/art-close-quiz-3-2004-05-03
+  sha256: 642d4f4c804add57f058aa9a1b9a420b14af13ebf8a6100259ac5b51f736093e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1bwjpb71
   capture_id: 1893953
@@ -65,7 +76,7 @@ render_recovery: []
 
 While **magicthegathering.com** looks forward to *Fifth Dawn* for the next three weeks leading up to the [prerelease](https://web.archive.org/web/20080416125625/http://www.wizards.com/default.asp?x=events/magic/prereleases), today at Magic Arcana we're taking a bit of a look back. 
 
-This week's Art Close-Up Quiz may take a bit more research than [#1](/en/articles/arcana/2004/04-21-art-close-up-quiz-2-2) or [#2](/en/articles/arcana/2004/04-12-art-close-up-quiz-1): the cards pictured in ultra-close zoom below are *not* restricted just to the recent *Mirrodin* block. 
+This week's Art Close-Up Quiz may take a bit more research than [#1](/en/articles/arcana/2004/04-21-art-close-up-quiz-2) or [#2](/en/articles/arcana/2004/04-12-art-close-up-quiz-1): the cards pictured in ultra-close zoom below are *not* restricted just to the recent *Mirrodin* block.
 
 Can you identify the card to which each belongs? Be sure to hit the message boards discussion link near the bottom of the page to compare notes with your fellow **magicthegathering.com** readers.
 

@@ -140,7 +140,7 @@ Here you can find the Magic Floor Rules (MFR), the Penalty Guide (PG), the Unive
 
 **Judge Center**
 
-[judge.wizards.com](/en/articles/event-coverage/undated/judges-2)
+[judge.wizards.com](/en/articles/event-coverage/undated/judges)
 
 Go here for practice exams, reviewing other judges and reading other judges' reviews of you, as well as other useful features like looking up judges and reporting DQ investigations.
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:49:44+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 3wfh8y85
 sources:
 - document_id: 2en7ca9g
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1457
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:49:44+00'
   capture_id: 1857011
   wayback_url: https://web.archive.org/web/20080503184944id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1457
-source_selection: The catalog's primary source rendered.
+- document_id: 3wfh8y85
+  url: https://magic.wizards.com/en/articles/archive/arcana/through-legs-larger-folk-2007-11-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/through-legs-larger-folk-2007-11-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 13:43:01+00'
+  capture_id: 216065
+  wayback_url: https://web.archive.org/web/20220630134301id_/https://magic.wizards.com/en/articles/archive/arcana/through-legs-larger-folk-2007-11-07
+  sha256: 66d79a36c0d4d95c7d5c0c7c220cddb25f7ba72507ff1a4d5b80b66e2219650e
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 2en7ca9g
   capture_id: 1857011
@@ -93,11 +104,11 @@ render_recovery:
 ---
 * * *
 
-The first kithkin in **Magic**, Amrou Kithkin from *Legends*, is flavored as being so short and agile that it's able to "run between the legs" of creatures much larger than it. Its *Weatherlight* homage, Kithkin Armor, continued this flavor trend, granting the sneaky nimbleness of a kithkin to another creature.
+The first kithkin in **Magic**, [Amrou Kithkin](https://web.archive.org/web/20071107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Kithkin) from *Legends*, is flavored as being so short and agile that it's able to "run between the legs" of creatures much larger than it. Its *Weatherlight* homage, [Kithkin Armor](https://web.archive.org/web/20071107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kithkin+Armor), continued this flavor trend, granting the sneaky nimbleness of a kithkin to another creature.
 
 <table><tbody><tr><td>&#10;<figure class="card-frame"><a><img alt="Amrou Kithkin" src="https://i.ormos.uk/c9/88/c98898b8120772589016f994bc1b36e1de6fae4c228c942280501a9dbbb02e8e.jpg"></a></figure>&#10;</td>&#10;<td>&#10;<figure class="card-frame"><a><img alt="Kithkin Armor" src="https://i.ormos.uk/c3/f2/c3f20c4ce5a0b48216874b0122be466bfb992548126456083bff3c82f633da0e.jpg"></a></figure>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
-This established a pattern of kithkin being unaffected by "big stuff." *Future Sight's*Mistmeadow Skulk has a new look at that same flavor, with its protection from high converted mana costs. 
+This established a pattern of kithkin being unaffected by "big stuff." *Future Sight's*[Mistmeadow Skulk](https://web.archive.org/web/20071107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistmeadow+Skulk) has a new look at that same flavor, with its protection from high converted mana costs.
 
 <figure class="card-frame"><a><img alt="Mistmeadow Skulk" src="https://i.ormos.uk/80/a5/80a5a8955b34d125ade8a7d8ea3bf531c91693f4ed566813ce3de3cb24787c17.jpg"></a></figure>
 

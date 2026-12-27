@@ -7,7 +7,9 @@ title: Pain Seer
 published: '2014-01-16'
 column_slug: arcana
 column: Arcana
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2016-09-08 11:58:25+00'
     rule: url.article_section
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16-0
+    lang_detected: en
+    capture_id: 187854
+    url: https://magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16-0
+    captured_at: '2022-06-27 05:25:04+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - stt8p6wt
 sources:
 - document_id: k7g9kn8f
   url: http://magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16
@@ -41,7 +52,16 @@ sources:
   captured_at: '2016-09-08 11:58:25+00'
   capture_id: 187835
   wayback_url: https://web.archive.org/web/20160908115825id_/http://magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16
-source_selection: The catalog's primary source rendered.
+- document_id: stt8p6wt
+  url: https://magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 05:25:04+00'
+  capture_id: 187854
+  wayback_url: https://web.archive.org/web/20220627052504id_/https://magic.wizards.com/en/articles/archive/arcana/pain-seer-2014-01-16-0
+  sha256: d6f421f468815c9744d674baa0448db582d2cd5816953d2d85d8c0f19e8a099b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: k7g9kn8f
   capture_id: 187835

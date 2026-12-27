@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-17 08:00:52+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vht6nahh
 sources:
 - document_id: 922w7w1p
   url: https://magic.wizards.com/en/articles/archive/arcana/future-sight-product-shots-2007-02-27
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-01-17 08:00:52+00'
   capture_id: 167486
   wayback_url: https://web.archive.org/web/20220117080052id_/https://magic.wizards.com/en/articles/archive/arcana/future-sight-product-shots-2007-02-27
-source_selection: The catalog's primary source rendered.
+- document_id: vht6nahh
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1279
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1279
+  lang: en
+  template: aspx
+  captured_at: '2013-07-02 16:49:29+00'
+  capture_id: 737492
+  wayback_url: https://web.archive.org/web/20130702164929id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1279
+  sha256: 8eaa774c7873a1cc2abc6f4266484b25f430ff6e1e2b6849dade2a054c4e8ba1
+- document_id: vht6nahh
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1279
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1279
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-21 10:25:26+00'
+  capture_id: 1852699
+  wayback_url: https://web.archive.org/web/20080621102526id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1279
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 922w7w1p
   capture_id: 167486

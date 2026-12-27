@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:06:42+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qh4j6zfs
 sources:
 - document_id: dc1q5x3s
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/660
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:06:42+00'
   capture_id: 1900698
   wayback_url: https://web.archive.org/web/20080503200642id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/660
-source_selection: The catalog's primary source rendered.
+- document_id: qh4j6zfs
+  url: https://magic.wizards.com/en/articles/archive/arcana/mark-rosewaters-design-notes-2004-09-30
+  page_key: magic.wizards.com/en/articles/archive/arcana/mark-rosewaters-design-notes-2004-09-30
+  lang: en
+  template: drupal
+  captured_at: '2022-07-06 03:57:05+00'
+  capture_id: 180043
+  wayback_url: https://web.archive.org/web/20220706035705id_/https://magic.wizards.com/en/articles/archive/arcana/mark-rosewaters-design-notes-2004-09-30
+  sha256: f78e4c62957fb1f268a96d85ea7885cca8c1f91e95cc3a6438775901f4c25487
+source_selection: Kept both scans of the notes and restored the portrait.
 archive_source:
   document_id: dc1q5x3s
   capture_id: 1900698
@@ -61,7 +72,7 @@ archive_source:
   sha256: 2f94be6415daebddc01f52bd6534123da8c34463ea217b9c5a67b9d9830ad9e9
 render_recovery: []
 ---
-* * *
+[![Mark Rosewater](https://i.ormos.uk/36/f7/36f721b7d86cd6baa42e539d43b8e75e0b0213a5a1b8570f547b0e9cfc889867.jpg)](/en/authors/markrosewater)
 
 M**agic** Head Designer [Mark Rosewater](/en/authors/markrosewater) doesn't wait to sit down at his desk at Wizards to start designing cards. He carries with him a piece of paper so he can jot down a **Magic** card or mechanic idea whenever it occurs to him. 
 

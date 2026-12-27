@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-08-23 02:45:21+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - zxza7vvr
 sources:
 - document_id: vn2476pr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/799
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:26:49+00'
   capture_id: 1905357
   wayback_url: https://web.archive.org/web/20080503202649id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/799
-source_selection: The catalog's primary source rendered.
+- document_id: zxza7vvr
+  url: https://magic.wizards.com/en/articles/archive/arcana/kamigawa-style-guide-moth-mounts-2005-04-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/kamigawa-style-guide-moth-mounts-2005-04-14
+  lang: en
+  template: drupal
+  captured_at: '2022-01-19 12:19:00+00'
+  capture_id: 172924
+  wayback_url: https://web.archive.org/web/20220119121900id_/https://magic.wizards.com/en/articles/archive/arcana/kamigawa-style-guide-moth-mounts-2005-04-14
+  sha256: 3fb3c83abcf719c61d84ca43890037d784d29a59679bd81d48fa9475a44c3921
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: vn2476pr
   capture_id: 761782

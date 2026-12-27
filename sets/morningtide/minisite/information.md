@@ -16,5 +16,5 @@ On top of all that, the <em>Morningtide</em> minisite will be updating again Jan
 ### Information So Far
 - [Prerelease information](/en/articles/uncategorised/undated/prerelease-events-types-events)
 - [Launch Party information](/en/articles/event-coverage/undated/magic-the-gathering-launch-parties-4)
-- [Initial <em>Morningtide</em> announcement](/en/articles/arcana/2007/03-29-announcing-morningtide-2)
+- [Initial <em>Morningtide</em> announcement](/en/articles/arcana/2007/03-29-announcing-morningtide)
 - [Set logo and expansion symbol](/en/articles/arcana/2007/08-27-morningtide-logo-and-expansion-symbol)

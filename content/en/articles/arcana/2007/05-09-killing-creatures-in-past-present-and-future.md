@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:42:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 25r6q59t
 sources:
 - document_id: 0qdckgzy
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1330
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:42:20+00'
   capture_id: 1854094
   wayback_url: https://web.archive.org/web/20080503184220id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1330
-source_selection: The catalog's primary source rendered.
+- document_id: 25r6q59t
+  url: https://magic.wizards.com/en/articles/archive/arcana/killing-creatures-past-present-and-future-2007-05-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/killing-creatures-past-present-and-future-2007-05-09
+  lang: en
+  template: drupal
+  captured_at: '2021-09-23 18:29:17+00'
+  capture_id: 173079
+  wayback_url: https://web.archive.org/web/20210923182917id_/https://magic.wizards.com/en/articles/archive/arcana/killing-creatures-past-present-and-future-2007-05-09
+  sha256: f90910c4ad8289cb0478e12c4cc96b63cf4e81c0cb5a89e82950ba23d58c2c2c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0qdckgzy
   capture_id: 1854094

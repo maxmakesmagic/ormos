@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-03-04 14:03:06+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - f0qzzwx9
 sources:
 - document_id: 6vxhc5me
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/641
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-03-04 14:03:06+00'
   capture_id: 1899605
   wayback_url: https://web.archive.org/web/20080304140306id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/641
-source_selection: The catalog's primary source rendered.
+- document_id: f0qzzwx9
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-time-stop-2004-09-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-time-stop-2004-09-02
+  lang: en
+  template: drupal
+  captured_at: '2022-01-20 20:46:47+00'
+  capture_id: 213605
+  wayback_url: https://web.archive.org/web/20220120204647id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-time-stop-2004-09-02
+  sha256: b0a87c9abccbad35d156b4a3fc9035e4f364985a9ec27e20052eaeaf190ca351
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6vxhc5me
   capture_id: 1899605
@@ -124,7 +135,7 @@ Welcome to another edition of [Sketches](https://web.archive.org/web/20080320035
 
 ### Artist Portfolio
 
-Scott M. Fischer has contributed over ninety pieces of **Magic** card art since *Mirage*. You can see his work on such cards as Warping Wurm, Culling the Weak, Goblin Welder, the cycle of [Runes of Protection](/en/articles/arcana/2004/03-22-cycling-art-mystery), Cowardice, Rakavolver, Gurzigost, Puppeteer, [Awe Strike](/en/articles/arcana/2004/01-21-sketches-awe-strike), and [Pristine Angel](/en/articles/arcana/2004/04-30-wallpaper-of-the-week-pristine-angel), among many others.
+Scott M. Fischer has contributed over ninety pieces of **Magic** card art since *Mirage*. You can see his work on such cards as [Warping Wurm](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warping+Wurm), [Culling the Weak](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+the+Weak), [Goblin Welder](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Welder), the cycle of [Runes of Protection](/en/articles/arcana/2004/03-22-cycling-art-mystery), [Cowardice](https://web.archive.org/web/20040902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cowardice), [Rakavolver](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakavolver), [Gurzigost](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurzigost), [Puppeteer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer), [Awe Strike](/en/articles/arcana/2004/01-21-sketches-awe-strike), and [Pristine Angel](/en/articles/arcana/2004/04-30-wallpaper-of-the-week-pristine-angel), among many others.
 
 ### Art Description
 

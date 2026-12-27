@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-09-19 02:00:21+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - n30jackk
 sources:
 - document_id: j9emh76g
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/387
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:24:10+00'
   capture_id: 1880516
   wayback_url: https://web.archive.org/web/20080503192410id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/387
-source_selection: The catalog's primary source rendered.
+- document_id: n30jackk
+  url: https://magic.wizards.com/en/articles/archive/arcana/japan-junior-tournament-2003-07-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/japan-junior-tournament-2003-07-25
+  lang: en
+  template: drupal
+  captured_at: '2021-09-27 04:50:04+00'
+  capture_id: 172510
+  wayback_url: https://web.archive.org/web/20210927045004id_/https://magic.wizards.com/en/articles/archive/arcana/japan-junior-tournament-2003-07-25
+  sha256: 145547982b5ee5f8d5258cd8926dc768acd9d174adfabd489bf0800fcde95871
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: j9emh76g
   capture_id: 752168
@@ -81,4 +92,4 @@ render_recovery:
 
 The Japan Junior Tournaments are the Japanese equivalent of the Junior Super Series in the U.S. There are weekly tournaments, and at Grand Prix – Yokohama later this year the first Japan Junior Championships will take place.
 
-This premium promo Volcanic Hammer is used as a participation prize for the weekly events.
+This premium promo [Volcanic Hammer](https://web.archive.org/web/20030725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) is used as a participation prize for the weekly events.

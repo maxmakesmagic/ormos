@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/invasion-block-sketches-2005-01-03
     captured_at: '2022-11-09 17:42:59+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - tcnjn7sh
 sources:
 - document_id: d2yfd8g5
   url: https://magic.wizards.com/en/articles/archive/invasion-block-sketches-2005-01-03
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-11-09 17:42:59+00'
   capture_id: 714570
   wayback_url: https://web.archive.org/web/20221109174259id_/https://magic.wizards.com/en/articles/archive/invasion-block-sketches-2005-01-03
-source_selection: The catalog's primary source rendered.
+- document_id: tcnjn7sh
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/726
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/726
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:22:08+00'
+  capture_id: 1903523
+  wayback_url: https://web.archive.org/web/20080503202208id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/726
+  sha256: 4701d3fb00cb02f5d381247365c177716a084427e58c9e99548c3eaa4e71fa47
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: d2yfd8g5
   capture_id: 714570

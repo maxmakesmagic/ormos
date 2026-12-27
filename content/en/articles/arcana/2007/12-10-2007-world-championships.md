@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-04-29 12:51:27+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qg6n7dkd
 sources:
 - document_id: abxrwsdm
   url: https://magic.wizards.com/en/articles/archive/arcana/2007-world-championships-2007-12-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-04-29 12:51:27+00'
   capture_id: 146385
   wayback_url: https://web.archive.org/web/20210429125127id_/https://magic.wizards.com/en/articles/archive/arcana/2007-world-championships-2007-12-10
-source_selection: The catalog's primary source rendered.
+- document_id: qg6n7dkd
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1478
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1478
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:51:43+00'
+  capture_id: 1857393
+  wayback_url: https://web.archive.org/web/20080503185143id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1478
+  sha256: 5db92ba0b93ca968b217bfb6e97d36702e851ec6f1601d9a023b89566051ec22
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: abxrwsdm
   capture_id: 146385

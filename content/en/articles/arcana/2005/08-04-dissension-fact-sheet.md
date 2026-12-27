@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/dissension-fact-sheet-2005-08-04
     captured_at: '2021-09-27 03:23:50+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - knf0kwdb
 sources:
 - document_id: cwtbvycq
   url: https://magic.wizards.com/en/articles/archive/dissension-fact-sheet-2005-08-04
@@ -42,7 +44,24 @@ sources:
   captured_at: '2021-09-27 03:23:50+00'
   capture_id: 301967
   wayback_url: https://web.archive.org/web/20210927032350id_/https://magic.wizards.com/en/articles/archive/dissension-fact-sheet-2005-08-04
-source_selection: The catalog's primary source rendered.
+- document_id: knf0kwdb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/877
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/877
+  lang: en
+  template: aspx
+  captured_at: '2009-08-05 09:19:07+00'
+  capture_id: 766775
+  wayback_url: https://web.archive.org/web/20090805091907id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/877
+  sha256: 6216c676744ccb8c856e885af70ab7d3c6ac3234d2cabf5baae3fc5ad31ec3f6
+- document_id: knf0kwdb
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/877
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/877
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:32:39+00'
+  capture_id: 1906816
+  wayback_url: https://web.archive.org/web/20080503203239id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/877
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cwtbvycq
   capture_id: 301967

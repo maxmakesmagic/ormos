@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-25 11:11:06+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ytk7rngq
 sources:
 - document_id: 2rjh1sc3
   url: https://magic.wizards.com/en/articles/archive/arcana/pro-tour-san-diego-and-magic-invitational-2004-05-17
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-25 11:11:06+00'
   capture_id: 188742
   wayback_url: https://web.archive.org/web/20220625111106id_/https://magic.wizards.com/en/articles/archive/arcana/pro-tour-san-diego-and-magic-invitational-2004-05-17
-source_selection: The catalog's primary source rendered.
+- document_id: ytk7rngq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/566
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/566
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:53:33+00'
+  capture_id: 1894610
+  wayback_url: https://web.archive.org/web/20080503195333id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/566
+  sha256: 3deb386399adc6a8684b16308233b2725152da8d6fe0dd6f9aff81d06138c567
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 2rjh1sc3
   capture_id: 188742
@@ -69,7 +80,7 @@ Bob wins the right to design a card that will be included in a future Magic expa
 
 For those of you without access to Magic Online, we'll have web coverage of the finals posted on this page on Sunday. For those that do have Magic Online, you can watch replays of every game played in this wacky showcase event by logging on and clicking the Magic Invitational banner. Congratulations Bob!
 
-Read the full coverage of the Magic Invitational **[here](https://web.archive.org/web/20040517000000/https://magic.wizards.com/en/events/coverage/live-coverage-2004-magic-invitational)**.
+Read the full coverage of the Magic Invitational **[here](/en/events/2004/mi04/live-coverage-of-the-2004-magic-invitational)**.
 
   
   

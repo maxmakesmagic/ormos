@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-0
     captured_at: '2022-08-19 23:09:21+00'
     rule: meta.og_title
+  duplicate_sources:
+  - xkpmr5gj
 sources:
 - document_id: kfx7qc6j
   url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-0
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-08-19 23:09:21+00'
   capture_id: 588923
   wayback_url: https://web.archive.org/web/20220819230921id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-0
-source_selection: The catalog's primary source rendered.
+- document_id: xkpmr5gj
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-4
+  lang: nob
+  template: drupal
+  captured_at: '2022-05-25 12:59:40+00'
+  capture_id: 588944
+  wayback_url: https://web.archive.org/web/20220525125940id_/https://magic.wizards.com/en/articles/archive/event-coverage/top-8-decks-2000-01-01-4
+  sha256: 9cbeabf0a2552b55a5e5b37d0b75e7500f11ef7965d6733944cca3d3ccdbb84b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kfx7qc6j
   capture_id: 588923

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-gem-becoming-2012-07-11
     captured_at: '2022-01-20 23:01:36+00'
     rule: url.article_section
+  duplicate_sources:
+  - peewb24e
 sources:
 - document_id: 78yp2qz2
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-gem-becoming-2012-07-11
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-20 23:01:36+00'
   capture_id: 1230837
   wayback_url: https://web.archive.org/web/20220120230136id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-gem-becoming-2012-07-11
-source_selection: The catalog's primary source rendered.
+- document_id: peewb24e
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1013
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1013
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:47:42+00'
+  capture_id: 319750
+  wayback_url: https://web.archive.org/web/20130905194742id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1013
+  sha256: 9cd3e8b9cef010714f396660247887c8ba2aaeb46560c50200b15adf1d97b35d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 78yp2qz2
   capture_id: 1230837

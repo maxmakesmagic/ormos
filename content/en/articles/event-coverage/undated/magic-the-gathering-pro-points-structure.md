@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/Magic/TCG/Events.aspx?x=grandprix/points
     captured_at: '2011-11-29 09:26:43+00'
     rule: aspx.article_heading
+  duplicate_sources:
+  - 4g47jp9v
 sources:
 - document_id: 2t25xp07
   url: http://www.wizards.com/Magic/TCG/Events.aspx?x=grandprix/points
@@ -26,7 +28,16 @@ sources:
   captured_at: '2011-11-29 09:26:43+00'
   capture_id: 4000072
   wayback_url: https://web.archive.org/web/20111129092643id_/http://www.wizards.com/Magic/TCG/Events.aspx?x=grandprix/points
-source_selection: The catalog's primary source rendered.
+- document_id: 4g47jp9v
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/points&print=true&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=grandprix/points
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 00:24:35+00'
+  capture_id: 175129
+  wayback_url: https://web.archive.org/web/20090604002435id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/points&print=true&print=true
+  sha256: ff350c66b711ca837d28beae809c58fd9b4d1f9f13e456eae77154281793a8f1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2t25xp07
   capture_id: 4000072

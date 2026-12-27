@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:57:02+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - jta6zycr
 sources:
 - document_id: a3pqssmk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/183
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:57:02+00'
   capture_id: 1863197
   wayback_url: https://web.archive.org/web/20080503185702id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/183
-source_selection: The catalog's primary source rendered.
+- document_id: jta6zycr
+  url: https://magic.wizards.com/en/articles/archive/arcana/saddle-2002-09-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/saddle-2002-09-13
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 15:04:23+00'
+  capture_id: 191024
+  wayback_url: https://web.archive.org/web/20220630150423id_/https://magic.wizards.com/en/articles/archive/arcana/saddle-2002-09-13
+  sha256: 1cda9fcdcbe7d1ac43c8c8a520fb804d519d660fa9559ab57adef1b2ccbe8a91
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a3pqssmk
   capture_id: 1863197
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-If you compare the sketch below with the final painting (Seton's Scout - *Torment* uncommon - by Mark Romanoski), you'll see one major component missing: the saddle.
+If you compare the sketch below with the final painting ([Seton's Scout](https://web.archive.org/web/20020913000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Scout) - *Torment* uncommon - by Mark Romanoski), you'll see one major component missing: the saddle.
 
 ![Seton's Scout](https://i.ormos.uk/fa/c3/fac3e09b3591b016835337d415dc4f44eef078c2e0365e4fd7f8a5a965efaa1c.jpg)
 

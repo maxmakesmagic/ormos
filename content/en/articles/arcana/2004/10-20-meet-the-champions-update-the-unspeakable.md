@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:17:52+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - b67wj4rp
 sources:
 - document_id: 76pm0k41
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/674
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:17:52+00'
   capture_id: 1901477
   wayback_url: https://web.archive.org/web/20080503201752id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/674
-source_selection: The catalog's primary source rendered.
+- document_id: b67wj4rp
+  url: https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-unspeakable-2004-10-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/meet-champions-update-unspeakable-2004-10-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 02:54:36+00'
+  capture_id: 180285
+  wayback_url: https://web.archive.org/web/20211016025436id_/https://magic.wizards.com/en/articles/archive/arcana/meet-champions-update-unspeakable-2004-10-20
+  sha256: 3c9ffc2f4832c38993fa0fcabe6675e3e2dfdc079d1eadb3fb1a426035b90ce0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 76pm0k41
   capture_id: 1901477

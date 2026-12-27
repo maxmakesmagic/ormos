@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 19:28:46+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - sn1x5mej
 sources:
 - document_id: 3t4wz0e2
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1164
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:15+00'
   capture_id: 1850837
   wayback_url: https://web.archive.org/web/20080616121515id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1164
-source_selection: The catalog's primary source rendered.
+- document_id: sn1x5mej
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-jaya-ballard-2006-09-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-jaya-ballard-2006-09-15
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 23:42:08+00'
+  capture_id: 219578
+  wayback_url: https://web.archive.org/web/20220630234208id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-jaya-ballard-2006-09-15
+  sha256: eab85dad8259298ce9281e1c87878b30238c6f2224082f199d5e76e41ff843b0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3t4wz0e2
   capture_id: 733481

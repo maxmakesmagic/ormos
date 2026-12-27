@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/lurking-shadows-2007-10-16
     captured_at: '2021-12-04 23:48:40+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - wy8x2s0r
 sources:
 - document_id: hdycr5vm
   url: https://magic.wizards.com/en/articles/archive/lurking-shadows-2007-10-16
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-12-04 23:48:40+00'
   capture_id: 758640
   wayback_url: https://web.archive.org/web/20211204234840id_/https://magic.wizards.com/en/articles/archive/lurking-shadows-2007-10-16
-source_selection: The catalog's primary source rendered.
+- document_id: wy8x2s0r
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1441
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1441
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:48:39+00'
+  capture_id: 1856738
+  wayback_url: https://web.archive.org/web/20080503184839id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1441
+  sha256: 571d06016b8d5374e9bb30fea29959ed00344d082f515a6af9c15d6a34f9a7ee
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hdycr5vm
   capture_id: 758640

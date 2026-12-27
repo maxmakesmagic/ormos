@@ -79,7 +79,7 @@ render_recovery:
 
 ## Recap of *MTG Arena* Premier Play in 2022
 
-Back in April of last year, we announced [*MTG Arena* Premier Play in 2022](/en/articles/mtg-arena/undated/mtg-arena-premier-play-in-2022-2), which brought new events called Qualifier Play-Ins and Arena Championships (alongside our existing Qualifier Weekends and Arena Opens) to a path that looks like this:
+Back in April of last year, we announced [*MTG Arena* Premier Play in 2022](/en/articles/mtg-arena/undated/mtg-arena-premier-play-in-2022), which brought new events called Qualifier Play-Ins and Arena Championships (alongside our existing Qualifier Weekends and Arena Opens) to a path that looks like this:
 
 ![MTG Arena Premier Play paths showing progression through Qualifier Play-Ins, Qualifier Weekends, the Arena Championship, and paths into tabletop competitive Pro Tours and the Magic World Championship](https://media.wizards.com/2022/images/daily/pU38snweyD.jpg) 
 

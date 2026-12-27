@@ -94,7 +94,7 @@ Going to [Gen Con](http://www.gencon.com/) with a **Magic** itch to scratch? Tak
 **5 p.m.: Magic: The Gathering Vintage Championship Prelim**  
  Swiss rounds based on attendance plus single-elimination Top 8. Winner receives a 2-round bye at the 2007 Vintage Championship.
 
-[![](https://i.ormos.uk/8c/17/8c172986520dcaa2903f4f79a8453a44ac60eb3dcfa184cca748c774f595f2af.jpg)](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists-2)
+[![](https://i.ormos.uk/8c/17/8c172986520dcaa2903f4f79a8453a44ac60eb3dcfa184cca748c774f595f2af.jpg)](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists)
 
 **6 p.m.:** **Magic: The Gathering Valencia Pro Tour Qualifier**  
  Players compete playing with *Time Spiral* Block Constructed decks. Winner receives an invitation to Pro Tour–Valencia and a travel reward. Swiss rounds based on attendance plus single-elimination Top 8.

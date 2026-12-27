@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-11
     captured_at: '2022-05-19 13:24:35+00'
     rule: meta.og_title
+  duplicate_sources:
+  - rcgzj7qt
 sources:
 - document_id: cey97d41
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-11
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-19 13:24:35+00'
   capture_id: 479145
   wayback_url: https://web.archive.org/web/20220519132435id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-11
-source_selection: The catalog's primary source rendered.
+- document_id: rcgzj7qt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-4
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-4
+  lang: de
+  template: drupal
+  captured_at: '2022-05-20 06:58:10+00'
+  capture_id: 479161
+  wayback_url: https://web.archive.org/web/20220520065810id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-1-pairings-2000-01-01-4
+  sha256: a71ce5515fddad1ba2a2b2b85ae9cc0685fa990b08f7a4ce892ee638b4d5a077
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cey97d41
   capture_id: 479145

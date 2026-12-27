@@ -18,6 +18,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car-0
     captured_at: '2022-05-17 15:39:06+00'
     rule: meta.og_title
+  duplicate_sources:
+  - rkkys7mv
 sources:
 - document_id: 7nha6ajk
   url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car-0
@@ -27,7 +29,16 @@ sources:
   captured_at: '2022-05-17 15:39:06+00'
   capture_id: 583707
   wayback_url: https://web.archive.org/web/20220517153906id_/https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car-0
-source_selection: The catalog's primary source rendered.
+- document_id: rkkys7mv
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car
+  lang: en
+  template: drupal
+  captured_at: '2022-08-12 00:06:45+00'
+  capture_id: 583706
+  wayback_url: https://web.archive.org/web/20220812000645id_/https://magic.wizards.com/en/articles/archive/event-coverage/semifinals-kai-budde-phoenix-foundation-vs-andrew-johnson-car
+  sha256: 14b2852db84948ebe21e99f20e5e5843ee21cc14bf68b21f17ccbddb58594b98
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7nha6ajk
   capture_id: 583707

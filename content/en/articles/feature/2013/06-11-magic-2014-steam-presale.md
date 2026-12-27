@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-07 13:37:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - nb7bz3ye
 sources:
 - document_id: m0ycjcq3
   url: https://magic.wizards.com/en/articles/archive/feature/magic-2014-steam-presale-2013-06-11
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-07 13:37:08+00'
   capture_id: 641548
   wayback_url: https://web.archive.org/web/20221007133708id_/https://magic.wizards.com/en/articles/archive/feature/magic-2014-steam-presale-2013-06-11
-source_selection: The catalog's primary source rendered.
+- document_id: nb7bz3ye
+  url: https://magic.wizards.com/en/articles/archive/magic-2014-steam-presale-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/magic-2014-steam-presale-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 12:58:25+00'
+  capture_id: 758859
+  wayback_url: https://web.archive.org/web/20220707125825id_/https://magic.wizards.com/en/articles/archive/magic-2014-steam-presale-2014-02-13
+  sha256: 69c64f5e72a135e85df597e016fa5fe0d8800695d76c024c4b574e39965f2190
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: m0ycjcq3
   capture_id: 641548

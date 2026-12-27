@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/kithkin-powder-magic-2007-11-06
     captured_at: '2021-09-25 21:58:44+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - k7z4r3v1
 sources:
 - document_id: 43j7v400
   url: https://magic.wizards.com/en/articles/archive/kithkin-powder-magic-2007-11-06
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-09-25 21:58:44+00'
   capture_id: 715517
   wayback_url: https://web.archive.org/web/20210925215844id_/https://magic.wizards.com/en/articles/archive/kithkin-powder-magic-2007-11-06
-source_selection: The catalog's primary source rendered.
+- document_id: k7z4r3v1
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1456
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1456
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:49:39+00'
+  capture_id: 1857003
+  wayback_url: https://web.archive.org/web/20080503184939id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1456
+  sha256: 89648446bc52ff915d624c57b55c348492e3608d75eb15fec6e6603f0299eb2b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 43j7v400
   capture_id: 715517

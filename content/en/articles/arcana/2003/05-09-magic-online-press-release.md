@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-07 08:31:40+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - kznj93kc
 sources:
 - document_id: 2d4zhevy
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-online-press-release-2003-05-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-07 08:31:40+00'
   capture_id: 179000
   wayback_url: https://web.archive.org/web/20220707083140id_/https://magic.wizards.com/en/articles/archive/arcana/magic-online-press-release-2003-05-09
-source_selection: The catalog's primary source rendered.
+- document_id: kznj93kc
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/343
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/343
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:12:17+00'
+  capture_id: 1877017
+  wayback_url: https://web.archive.org/web/20080503191217id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/343
+  sha256: 5eb3db789979de63bcbdb7705b6c2374eed9b616d97370f067317834840461af
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2d4zhevy
   capture_id: 179000

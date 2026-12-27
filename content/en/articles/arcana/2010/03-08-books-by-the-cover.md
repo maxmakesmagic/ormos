@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-06 09:27:54+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rmncrtqa
 sources:
 - document_id: 1yf19zs5
   url: https://magic.wizards.com/en/articles/archive/arcana/books-cover-2010-03-08
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-06 09:27:54+00'
   capture_id: 153652
   wayback_url: https://web.archive.org/web/20211206092754id_/https://magic.wizards.com/en/articles/archive/arcana/books-cover-2010-03-08
-source_selection: The catalog's primary source rendered.
+- document_id: rmncrtqa
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/401
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/401
+  lang: en
+  template: aspx
+  captured_at: '2010-05-14 01:21:22+00'
+  capture_id: 358859
+  wayback_url: https://web.archive.org/web/20100514012122id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/401
+  sha256: 10cc8cdb6b7583bc5392d0d8bd1d788fcdbe2b0c15336a5840ade00b4e862cb9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1yf19zs5
   capture_id: 153652

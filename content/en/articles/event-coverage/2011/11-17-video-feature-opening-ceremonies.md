@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
     captured_at: '2021-12-09 11:55:09+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - pj83gtmp
 sources:
 - document_id: c5bx7f9h
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2021-12-09 11:55:09+00'
   capture_id: 597229
   wayback_url: https://web.archive.org/web/20211209115509id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: pj83gtmp
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-09 04:57:43+00'
+  capture_id: 597136
+  wayback_url: https://web.archive.org/web/20220809045743id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-feature-opening-ceremonies-2011-11-17
+  sha256: d0b65d89e867e984ccc2494520502b0ff4349a338d7f5a9cfb28a030ea51783c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: c5bx7f9h
   capture_id: 597229

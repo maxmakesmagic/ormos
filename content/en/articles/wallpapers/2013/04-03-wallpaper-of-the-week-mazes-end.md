@@ -7,7 +7,9 @@ title: 'Wallpaper of the Week: Maze''s End'
 published: '2013-04-03'
 column_slug: wallpapers
 column: Wallpapers
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1203
     captured_at: '2013-09-05 21:24:00+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mazes-end-2013-04-03
+    lang_detected: en
+    capture_id: 1230910
+    url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mazes-end-2013-04-03
+    captured_at: '2022-01-27 05:51:36+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - sn84ej6g
 sources:
 - document_id: 873kv2x5
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1203
@@ -40,7 +51,16 @@ sources:
   captured_at: '2013-09-05 21:24:00+00'
   capture_id: 320944
   wayback_url: https://web.archive.org/web/20130905212400id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1203
-source_selection: The catalog's primary source rendered.
+- document_id: sn84ej6g
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mazes-end-2013-04-03
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mazes-end-2013-04-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 05:51:36+00'
+  capture_id: 1230910
+  wayback_url: https://web.archive.org/web/20220127055136id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-mazes-end-2013-04-03
+  sha256: 6bd373ca65f08fe176dad7841d5d76d4f062b1957079cc2ce5945c1d45fbbea5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 873kv2x5
   capture_id: 320944

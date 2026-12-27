@@ -7,7 +7,9 @@ title: Existence Revoked
 published: '2014-01-23'
 column_slug: arcana
 column: Arcana
-authors: []
+authors:
+- slug: trick-jarrett-3abcfd17
+  name: Trick Jarrett
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2022-01-25 19:47:12+00'
     rule: url.article_section
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23-0
+    lang_detected: en
+    capture_id: 162913
+    url: https://magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23-0
+    captured_at: '2022-06-26 00:11:38+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - bd9pyp2v
 sources:
 - document_id: 2rpz4fes
   url: https://magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23
@@ -41,7 +52,16 @@ sources:
   captured_at: '2022-01-25 19:47:12+00'
   capture_id: 162912
   wayback_url: https://web.archive.org/web/20220125194712id_/https://magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23
-source_selection: The catalog's primary source rendered.
+- document_id: bd9pyp2v
+  url: https://magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23-0
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 00:11:38+00'
+  capture_id: 162913
+  wayback_url: https://web.archive.org/web/20220626001138id_/https://magic.wizards.com/en/articles/archive/arcana/existence-revoked-2014-01-23-0
+  sha256: 1145177814a4f3b6712dee911a0571c0b79517be346f17c75ac3a4ab8b5426cb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2rpz4fes
   capture_id: 162912

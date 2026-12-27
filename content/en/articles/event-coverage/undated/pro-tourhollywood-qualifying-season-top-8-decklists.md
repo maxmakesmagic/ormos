@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hollywood08ptq_welcome
     captured_at: '2009-06-03 16:20:04+00'
     rule: aspx.article_heading
+  duplicate_sources:
+  - nk4wzc5j
 sources:
 - document_id: 0229tj8h
   url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hollywood08ptq_welcome
@@ -26,7 +28,16 @@ sources:
   captured_at: '2009-06-03 16:20:04+00'
   capture_id: 829389
   wayback_url: https://web.archive.org/web/20090603162004id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent_hollywood08ptq_welcome
-source_selection: The catalog's primary source rendered.
+- document_id: nk4wzc5j
+  url: https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93hollywood-qualifying-season-top-8-decklists
+  page_key: magic.wizards.com/en/events/coverage/pro-tour%E2%80%93hollywood-qualifying-season-top-8-decklists
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 08:26:39+00'
+  capture_id: 1442339
+  wayback_url: https://web.archive.org/web/20220117082639id_/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93hollywood-qualifying-season-top-8-decklists
+  sha256: 81667d03e356ee691f74e9df6bf66d4219b97afc29a7052adb0e593973971985
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0229tj8h
   capture_id: 829389

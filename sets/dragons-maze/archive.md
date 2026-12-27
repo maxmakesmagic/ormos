@@ -90,7 +90,7 @@ A worldwide cityscape of grand halls, decrepit slums, and ancient ruins. Looming
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/2b/37/2b37796b68cc0821626057e4a7395cc01252d99a31a6eda74379a3ba78464779.png)MECHANICS](/en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze-2)
+[![](https://i.ormos.uk/2b/37/2b37796b68cc0821626057e4a7395cc01252d99a31a6eda74379a3ba78464779.png)MECHANICS](/en/articles/feature/2013/04-08-the-mechanics-of-dragons-maze)
 [![](https://i.ormos.uk/de/b8/deb83fd419f62ee3e962f999f28d779828aaad24014dca9721bebc791364a0aa.png)DRAGON'S MAZE PRERELEASE ANNOUNCEMENT](/en/articles/arcana/2013/03-26-dragons-maze-prerelease)
 
 </div>

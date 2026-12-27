@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
     captured_at: '2022-05-20 07:43:00+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - wvkywat8
 sources:
 - document_id: 93rfytj9
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-20 07:43:00+00'
   capture_id: 594187
   wayback_url: https://web.archive.org/web/20220520074300id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28-0
-source_selection: The catalog's primary source rendered.
+- document_id: wvkywat8
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 16:49:56+00'
+  capture_id: 594185
+  wayback_url: https://web.archive.org/web/20210503164956id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-next-level-bant-tom-martell-standard-2010-05-28
+  sha256: 60a1ccc4dcdc1766cd10be83c2b58090ef1aec5569a0f5a1c3ef1e83b39c5505
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 93rfytj9
   capture_id: 594187

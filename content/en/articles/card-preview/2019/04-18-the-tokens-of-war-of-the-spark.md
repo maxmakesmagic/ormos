@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-war-spark-2019-04-18
     captured_at: '2022-10-10 12:48:09+00'
     rule: url.article_section
+  duplicate_sources:
+  - s2j2v48t
 sources:
 - document_id: 3q0z8934
   url: https://magic.wizards.com/en/articles/archive/card-preview/tokens-war-spark-2019-04-18
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-10-10 12:48:09+00'
   capture_id: 266396
   wayback_url: https://web.archive.org/web/20221010124809id_/https://magic.wizards.com/en/articles/archive/card-preview/tokens-war-spark-2019-04-18
-source_selection: The catalog's primary source rendered.
+- document_id: s2j2v48t
+  url: https://magic.wizards.com/en/news/card-preview/tokens-war-spark-2019-04-18
+  page_key: magic.wizards.com/en/news/card-preview/tokens-war-spark-2019-04-18
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:32:29+00'
+  capture_id: 164076
+  wayback_url: https://web.archive.org/web/20240518023229id_/https://magic.wizards.com/en/news/card-preview/tokens-war-spark-2019-04-18
+  sha256: d6beb6e13569cb102a847dccfb5b0f4bc6a80f84885fb56c1a2c9b1a8933ef41
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3q0z8934
   capture_id: 266396

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:01:06+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 39r5g82s
 sources:
 - document_id: 032m4f4z
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/227
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:01:06+00'
   capture_id: 1867029
   wayback_url: https://web.archive.org/web/20080503190106id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/227
-source_selection: The catalog's primary source rendered.
+- document_id: 39r5g82s
+  url: https://magic.wizards.com/en/articles/archive/arcana/gun-control-2002-11-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/gun-control-2002-11-14
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 10:09:29+00'
+  capture_id: 170506
+  wayback_url: https://web.archive.org/web/20220930100929id_/https://magic.wizards.com/en/articles/archive/arcana/gun-control-2002-11-14
+  sha256: 241f3981ff258bf3067994dac5db0105f82e1f12938b617839e716554f2381d0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 032m4f4z
   capture_id: 1867029
@@ -87,7 +98,7 @@ render_recovery:
 ---
 * * *
 
-Recently there has been a little bit of discussion on this site about anachronisms in **Magic**, meaning items that seem "out of place" or "out of time" in the world of Magic. Many people point to cards like Rocket Launcher, Vindicate, and Urza's Rage as cards that have futuristic imagery that feels a little off-kilter compared to most others.
+Recently there has been a little bit of discussion on this site about anachronisms in **Magic**, meaning items that seem "out of place" or "out of time" in the world of Magic. Many people point to cards like [Rocket Launcher](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket+Launcher), [Vindicate](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vindicate), and [Urza's Rage](https://web.archive.org/web/20021114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage) as cards that have futuristic imagery that feels a little off-kilter compared to most others.
 
 But none of them come close to these cards from *Portal Second Age:*
 

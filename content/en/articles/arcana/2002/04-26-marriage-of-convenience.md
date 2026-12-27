@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:28:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9grh2rs7
 sources:
 - document_id: 6vhagtwv
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/82
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:28:20+00'
   capture_id: 1905913
   wayback_url: https://web.archive.org/web/20080503202820id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/82
-source_selection: The catalog's primary source rendered.
+- document_id: 9grh2rs7
+  url: https://magic.wizards.com/en/articles/archive/marriage-convenience-2002-04-26
+  page_key: magic.wizards.com/en/articles/archive/marriage-convenience-2002-04-26
+  lang: en
+  template: drupal
+  captured_at: '2021-12-04 10:31:25+00'
+  capture_id: 939935
+  wayback_url: https://web.archive.org/web/20211204103125id_/https://magic.wizards.com/en/articles/archive/marriage-convenience-2002-04-26
+  sha256: 8161966a44e91443710f7e35dc8f9f7a98d62c652b2bdce3b610d31f89710f95
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6vhagtwv
   capture_id: 1905913
@@ -94,7 +105,7 @@ Marriage of Convenience
  Instant  
  Remove target non-white attacking creature from the game. Gain life equal to that creature’s toughness.
 
-Marriage of Convenience was slated to be a removal spell in *Alliances*; the thematic gist was that the targeted creature was removed from the game because it "got married," similar to how a creature vanquished by Swords to Plowshares was said to have "gone farming."
+Marriage of Convenience was slated to be a removal spell in *Alliances*; the thematic gist was that the targeted creature was removed from the game because it "got married," similar to how a creature vanquished by [Swords to Plowshares](https://web.archive.org/web/20020426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) was said to have "gone farming."
 
 The art came back from Phil Foglio and can be seen on the right.
 
@@ -105,10 +116,10 @@ Once the whole thing was put together, the card was quite silly. Too silly, it w
 
 So the team starting moving art around, and after several swaps, the Rob Alexander piece on the left ended up on Marriage of Convenience. The problem was that it had nothing to do with marriage.
 
-Much brainstorming ensued, and eventually someone came up with the clean and clever solution of calling the card "Exile." The castle, he reasoned, was the place the target was exiled to.
+Much brainstorming ensued, and eventually someone came up with the clean and clever solution of calling the card "[Exile](https://web.archive.org/web/20020426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exile)." The castle, he reasoned, was the place the target was exiled to.
 
   
   
 ![Exile / Unlikely Alliance](https://i.ormos.uk/f4/2a/f42acfe92a8ced2fef6c3c009b8fb347fa377448a5d34562013ce5a9c6a62106.jpg)
 
-The Foglio art ended up on an enchantment called Unlikely Alliance.
+The Foglio art ended up on an enchantment called [Unlikely Alliance](https://web.archive.org/web/20020426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unlikely+Alliance).

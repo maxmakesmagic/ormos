@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-02-09 20:52:08+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7qqg60fw
 sources:
 - document_id: 3q64afrx
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/901
@@ -50,65 +52,61 @@ sources:
   captured_at: '2014-02-09 20:52:08+00'
   capture_id: 377272
   wayback_url: https://web.archive.org/web/20140209205208id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/901
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 3q64afrx
-  capture_id: 377272
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/901
-  wayback_url: https://web.archive.org/web/20140209205208id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/901
-  captured_at: '2014-02-09 20:52:08+00'
-  template: aspx
   sha256: f9bc0f2728cbb4ab465d31af451cedff980da2635c45e9f7d459c76225ff37e3
+- document_id: 7qqg60fw
+  url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-quiz-2012-02-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-quiz-2012-02-06
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 04:28:25+00'
+  capture_id: 155473
+  wayback_url: https://web.archive.org/web/20220629042825id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-quiz-2012-02-06
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 7qqg60fw
+  capture_id: 155473
+  url: https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-quiz-2012-02-06
+  wayback_url: https://web.archive.org/web/20220629042825id_/https://magic.wizards.com/en/articles/archive/arcana/dark-ascension-art-quiz-2012-02-06
+  captured_at: '2022-06-29 04:28:25+00'
+  template: drupal
+  sha256: a2482b88c322b48e5bf3e6e40c1104fcb72209847be001b45888af5c4fddc363
 render_recovery:
 - code: unsupported_link
   element: a
   target: javascript:void(0);
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
-- code: unsupported_link
-  element: a
-  target: javascript:void()
-  reason: The link uses a JavaScript placeholder. The preview kept any visible label.
-  labels:
-  - Farbog Boneflinger
-  - Archangel's Light
-  - Scorch the Fields
-  - Break of Day
-  - Deranged Outcast
-  occurrences: 10
 ---
 As of this weekend, *Dark Ascension* is available in stores. Possibly even *your* local store! And that means that you've presumably seen some of the cards. But can you recognize cards from the background characters? Let's find out!
 
-  
+<table><tbody><tr><td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_1.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_2.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_3.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_4.jpg"></a>&#10;					</td>&#10;					<td>&#10;						<a><img alt="Click to see!" src="https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_5a.jpg"></a>&#10;					</td>&#10;				</tr><tr><td colspan="5"><i>After you guess, click the images above to see the full art</i></td></tr></tbody></table>
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://media.wizards.com/images/magic/daily/arcana/901_1.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://media.wizards.com/images/magic/daily/arcana/901_2.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://media.wizards.com/images/magic/daily/arcana/901_3.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://media.wizards.com/images/magic/daily/arcana/901_4.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a>&#10;        <div>&#10;          <img alt="Click to see!" src="http://media.wizards.com/images/magic/daily/arcana/901_5a.jpg" title="Click to see!">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td colspan="5">&#10;      <i>After you guess, click the images above to see the full art</i>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+![Farbog Boneflinger](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_farbogboneflinger.jpg)
 
-![Farbog Boneflinger](http://media.wizards.com/images/magic/daily/arcana/901_farbogboneflinger.jpg "Farbog Boneflinger") 
+[Farbog Boneflinger](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farbog+Boneflinger) | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Tomasz+Jedruszek%22%5D)
 
-Farbog Boneflinger | Art by [Tomasz Jedruszek](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22tomasz+jedruszek%22])
+![Farbog Boneflinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farbog+Boneflinger)
 
- ![Farbog Boneflinger](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Farbog%20Boneflinger&options=) 
+![Archangel's Light](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_archangelslight.jpg)
 
-![Archangel's Light](http://media.wizards.com/images/magic/daily/arcana/901_archangelslight.jpg "Archangel's Light") 
+[Archangel's Light](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel%27s+Light) | Art by [Volkan Baga](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Volkan+Baga%22%5D)
 
-Archangel's Light | Art by [Volkan Baga](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22volkan+baga%22])
+![Archangel's Light](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Archangel%27s+Light)
 
- ![Archangel's Light](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Archangel%27s%20Light&options=) 
+![Scorch the Fields](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_scorchthefields.jpg)
 
-![Scorch the Fields](http://media.wizards.com/images/magic/daily/arcana/901_scorchthefields.jpg "Scorch the Fields") 
+[Scorch the Fields](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorch+the+Fields) | Art by [Jaime Jones](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Jaime+Jones%22%5D)
 
-Scorch the Fields | Art by [Jaime Jones](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/pages/search/default.aspx?action=advanced&artist=[%22jaime+jones%22])
+![Scorch the Fields](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scorch+the+Fields)
 
- ![Scorch the Fields](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Scorch%20the%20Fields&options=) 
+![Break of Day](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_breakofday.jpg)
 
-![Break of Day](http://media.wizards.com/images/magic/daily/arcana/901_breakofday.jpg "Break of Day") 
+[Break of Day](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Break+of+Day) | Art by [Karl Kopinski](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Karl+Kopinski%22%5D)
 
-Break of Day | Art by [Karl Kopinski](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22karl+kopinski%22])
+![Break of Day](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Break+of+Day)
 
- ![Break of Day](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Break%20of%20Day&options=) 
+![Deranged Outcast](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/arcana/901_derangedoutcast.jpg)
 
-![Deranged Outcast](http://media.wizards.com/images/magic/daily/arcana/901_derangedoutcast.jpg "Deranged Outcast") 
+[Deranged Outcast](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deranged+Outcast) | Art by [Nils Hamm](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Nils+Hamm%22%5D)
 
-Deranged Outcast | Art by [Nils Hamm](https://web.archive.org/web/20120206000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=[%22nils+hamm%22])
-
- ![Deranged Outcast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Deranged%20Outcast&options=)
+![Deranged Outcast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Outcast)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-10 10:09:32+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hyy5pgnc
 sources:
 - document_id: bnqfmyph
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-distant-memories-2011-02-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-10 10:09:32+00'
   capture_id: 219495
   wayback_url: https://web.archive.org/web/20220810100932id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-distant-memories-2011-02-04
-source_selection: The catalog's primary source rendered.
+- document_id: hyy5pgnc
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/640
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/640
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:23:35+00'
+  capture_id: 370201
+  wayback_url: https://web.archive.org/web/20130905202335id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/640
+  sha256: be648b7bdc3eeee40f9f05af9ecdd976c7988e7e4d696b5e86373a74ae2bd84c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bnqfmyph
   capture_id: 219495

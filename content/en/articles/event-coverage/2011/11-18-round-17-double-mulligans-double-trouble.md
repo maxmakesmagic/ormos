@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-17
     captured_at: '2021-05-03 18:34:52+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - n4pd1q34
 sources:
 - document_id: 9avjnggk
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-17
@@ -41,7 +43,16 @@ sources:
   captured_at: '2015-10-19 19:44:42+00'
   capture_id: 514735
   wayback_url: https://web.archive.org/web/20151019194442id_/http://magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-18
-source_selection: The catalog's primary source rendered.
+- document_id: n4pd1q34
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-18-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-18-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-17 00:54:29+00'
+  capture_id: 514737
+  wayback_url: https://web.archive.org/web/20220517005429id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-17-double-mulligans-double-trouble-2011-11-18-0
+  sha256: dd1ee07eb6aea1c312e7a446a49aa7a7e170ccb50ba64ca3edf8e4623ad0608c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9avjnggk
   capture_id: 514733

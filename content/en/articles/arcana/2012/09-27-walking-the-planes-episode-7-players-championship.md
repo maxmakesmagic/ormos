@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-26 02:44:37+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - t2gycewb
 sources:
 - document_id: b6ast279
   url: https://magic.wizards.com/en/articles/archive/arcana/walking-planes-episode-7-players-championship-2012-09-27
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-26 02:44:37+00'
   capture_id: 218207
   wayback_url: https://web.archive.org/web/20220626024437id_/https://magic.wizards.com/en/articles/archive/arcana/walking-planes-episode-7-players-championship-2012-09-27
-source_selection: The catalog's primary source rendered.
+- document_id: t2gycewb
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1069
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1069
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 03:38:55+00'
+  capture_id: 333939
+  wayback_url: https://web.archive.org/web/20130519033855id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1069
+  sha256: 9247630e29b69a3ab6b64e78d499318b44c81311c99f7ae86ee9dd7537945092
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: b6ast279
   capture_id: 218207

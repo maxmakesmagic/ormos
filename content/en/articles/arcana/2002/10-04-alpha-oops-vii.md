@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-10-26 01:52:32+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - sn2fbx2z
 sources:
 - document_id: pjrad7kg
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/198
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:58:23+00'
   capture_id: 1864439
   wayback_url: https://web.archive.org/web/20080503185823id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/198
-source_selection: The catalog's primary source rendered.
+- document_id: sn2fbx2z
+  url: https://magic.wizards.com/en/articles/archive/alpha-oops-vii-2002-10-04
+  page_key: magic.wizards.com/en/articles/archive/alpha-oops-vii-2002-10-04
+  lang: en
+  template: drupal
+  captured_at: '2021-09-28 06:32:33+00'
+  capture_id: 142017
+  wayback_url: https://web.archive.org/web/20210928063233id_/https://magic.wizards.com/en/articles/archive/alpha-oops-vii-2002-10-04
+  sha256: 9f739d190b0a56620821d774900d980be364d9c4fa1e9976c54a19d94de6259a
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: pjrad7kg
   capture_id: 751728
@@ -76,7 +87,7 @@ render_recovery:
   - Elvish Archers
   occurrences: 1
 ---
-One of the most famous misprints in Alpha (the very first edition of Magic) is the poor Elvish Archers.
+One of the most famous misprints in Alpha (the very first edition of Magic) is the poor [Elvish Archers](https://web.archive.org/web/20021004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Archers).
 
 The first printing of the card had the power and toughness reversed, making it a 1/2 first striker for ![1 Mana](https://i.ormos.uk/6b/4c/6b4cf558eab279fb9414f146ebdd0e0705ec92984fec530597dd2a3bce43ce24.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)! I'm sure there was some consternation among players once they figured out that it was a rare, as even the correct version doesn't knock anyone's socks off.
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-29 21:23:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - sbe7wq6b
 sources:
 - document_id: hs3ef40x
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-2012-art-gallery-2011-06-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-29 21:23:05+00'
   capture_id: 174868
   wayback_url: https://web.archive.org/web/20220929212305id_/https://magic.wizards.com/en/articles/archive/arcana/magic-2012-art-gallery-2011-06-20
-source_selection: The catalog's primary source rendered.
+- document_id: sbe7wq6b
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/736
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/736
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 21:52:42+00'
+  capture_id: 373703
+  wayback_url: https://web.archive.org/web/20130411215242id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/736
+  sha256: 9a85dacde26c7f386ee5fafefc16336d635c05c111993f2d883b6720a08b3fd7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: hs3ef40x
   capture_id: 174868

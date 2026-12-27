@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gilded-lotus-2013-08-14
     captured_at: '2021-12-06 19:07:07+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - q7bemz6c
 sources:
 - document_id: bd6prby9
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gilded-lotus-2013-08-14
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-12-06 19:07:07+00'
   capture_id: 1229999
   wayback_url: https://web.archive.org/web/20211206190707id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-gilded-lotus-2013-08-14
-source_selection: The catalog's primary source rendered.
+- document_id: q7bemz6c
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1298
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1298
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 21:48:11+00'
+  capture_id: 321550
+  wayback_url: https://web.archive.org/web/20140218214811id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1298
+  sha256: cb61a36be8a39a44f0824a0bf45bf5fc5525f3a46e7518fed7c5034bf9e552c8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bd6prby9
   capture_id: 1229999

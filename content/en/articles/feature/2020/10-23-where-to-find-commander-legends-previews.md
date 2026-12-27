@@ -119,7 +119,7 @@ So bookmark this page and check back regularly for all the latest previews from 
 *Live Previews*
 
 *   [CulturaPop](https://www.tomshw.it/culturapop/magic-the-gathering-esclusiva-rivelate-due-carte-dellespansione-commander-legends/)
-*   [DailyMTG](/en/articles/card-preview/2020/10-27-breeches-brazen-plunderer-2)
+*   [DailyMTG](/en/articles/card-preview/2020/10-27-breeches-brazen-plunderer)
 *   [Good Morning*Magic*](https://www.youtube.com/watch?v=ugq8xsLkpjA)
 *   [Gstonegames](https://www.gstonegames.com/article/detail-1795.html)
 *   [Herumkommandiert](https://www.youtube.com/watch?v=E5iXlkN0IkM)

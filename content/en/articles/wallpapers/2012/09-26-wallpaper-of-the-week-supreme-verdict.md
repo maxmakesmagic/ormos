@@ -7,7 +7,9 @@ title: 'Wallpaper of the Week: Supreme Verdict'
 published: '2012-09-26'
 column_slug: wallpapers
 column: Wallpapers
-authors: []
+authors:
+- slug: wizardsofthecoast
+  name: Wizards of the Coast
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1068
     captured_at: '2013-12-01 14:05:13+00'
     rule: aspx.archive_link_column
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-supreme-verdict-2012-09-26
+    lang_detected: en
+    capture_id: 1230991
+    url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-supreme-verdict-2012-09-26
+    captured_at: '2022-01-23 19:26:14+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - tmchfhaa
 sources:
 - document_id: 9948fzve
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1068
@@ -40,7 +51,16 @@ sources:
   captured_at: '2013-12-01 14:05:13+00'
   capture_id: 320063
   wayback_url: https://web.archive.org/web/20131201140513id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1068
-source_selection: The catalog's primary source rendered.
+- document_id: tmchfhaa
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-supreme-verdict-2012-09-26
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-supreme-verdict-2012-09-26
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 19:26:14+00'
+  capture_id: 1230991
+  wayback_url: https://web.archive.org/web/20220123192614id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-supreme-verdict-2012-09-26
+  sha256: 4e94949eb0e4a37f1ed5f3aba3732f13a52df3b5360c30443ad38c17f289b2f2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9948fzve
   capture_id: 320063

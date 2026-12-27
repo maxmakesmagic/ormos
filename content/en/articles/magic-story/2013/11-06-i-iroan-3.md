@@ -72,7 +72,7 @@ render_recovery: []
   
  The most famous composer of odes in the ancient Greek world was [Pindar](http://en.wikipedia.org/wiki/Pindar), who is credited with inventing the form. His poems memorialized the winners of athletic competitions but also incorporated lofty ideals of philosophy and religion.  
   
- In this piece, I attempted to recall the lyrical style of Pindar in a victory ode to the champion of [the Iroan Games in Akros](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2).* 
+ In this piece, I attempted to recall the lyrical style of Pindar in a victory ode to the champion of [the Iroan Games in Akros](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2).*
 
 —Jennifer
 

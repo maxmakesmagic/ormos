@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-09-23 18:48:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ztyvw904
 sources:
 - document_id: 0fgg66nz
   url: https://magic.wizards.com/en/articles/archive/arcana/images-planechase-2009-07-16
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-09-23 18:48:17+00'
   capture_id: 171014
   wayback_url: https://web.archive.org/web/20210923184817id_/https://magic.wizards.com/en/articles/archive/arcana/images-planechase-2009-07-16
-source_selection: The catalog's primary source rendered.
+- document_id: ztyvw904
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/234
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/234
+  lang: en
+  template: aspx
+  captured_at: '2013-07-03 15:25:49+00'
+  capture_id: 352969
+  wayback_url: https://web.archive.org/web/20130703152549id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/234
+  sha256: 695e1b5688a241dd1733faca6ebbcc71f4073cbcb0486903a1eaad28b3520d32
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0fgg66nz
   capture_id: 171014

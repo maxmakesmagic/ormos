@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 07:28:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - sypvn8eq
 sources:
 - document_id: h1jsh81a
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-silverskin-armor-2011-02-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 07:28:17+00'
   capture_id: 219686
   wayback_url: https://web.archive.org/web/20220706072817id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-silverskin-armor-2011-02-18
-source_selection: The catalog's primary source rendered.
+- document_id: sypvn8eq
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/650
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/650
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:22:14+00'
+  capture_id: 370469
+  wayback_url: https://web.archive.org/web/20130905192214id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/650
+  sha256: 2766c6bd436d3eab2830287f510a68d9d03e8e62e0c891d33180e9772bc89ace
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h1jsh81a
   capture_id: 219686

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-street-spasm-2012-11-21
     captured_at: '2022-01-17 05:13:39+00'
     rule: url.article_section
+  duplicate_sources:
+  - v2r1t1qp
 sources:
 - document_id: nee0dc0d
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-street-spasm-2012-11-21
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-17 05:13:39+00'
   capture_id: 1230990
   wayback_url: https://web.archive.org/web/20220117051339id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-street-spasm-2012-11-21
-source_selection: The catalog's primary source rendered.
+- document_id: v2r1t1qp
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1108
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1108
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:47:02+00'
+  capture_id: 320319
+  wayback_url: https://web.archive.org/web/20130905204702id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1108
+  sha256: 968009e8092ac255c5ea06dcf599bdec2fadb7c36452ca544e5519e9cc2990a2
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: nee0dc0d
   capture_id: 1230990

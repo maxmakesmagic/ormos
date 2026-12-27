@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:29:11+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - d56tdsat
 sources:
 - document_id: 0d81sxt6
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1146
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:29:11+00'
   capture_id: 1850476
   wayback_url: https://web.archive.org/web/20080503182911id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1146
-source_selection: The catalog's primary source rendered.
+- document_id: d56tdsat
+  url: https://magic.wizards.com/en/articles/archive/arcana/announcing-wizardsultra-pro-partnership-2006-08-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/announcing-wizardsultra-pro-partnership-2006-08-21
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 06:21:29+00'
+  capture_id: 151619
+  wayback_url: https://web.archive.org/web/20220704062129id_/https://magic.wizards.com/en/articles/archive/arcana/announcing-wizardsultra-pro-partnership-2006-08-21
+  sha256: 1422aa8b7adb080a91bff8824f4abb2fd96a6592ec7b4d637955c48cbfaf5acf
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0d81sxt6
   capture_id: 1850476
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Right now, millions of microbial breakdancers are moonwalking their way between your fingertips and that trackball of yours. The trackball doesn’t mind, but what about your Breeding Pools and draft rares? Frankly, they’re a little grossed out.
+Right now, millions of microbial breakdancers are moonwalking their way between your fingertips and that trackball of yours. The trackball doesn’t mind, but what about your [Breeding Pool](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breeding+Pool)s and draft rares? Frankly, they’re a little grossed out.
 
 Your Magic cards called. They asked us to help get you some good card sleeves to protect their valuable little faces.
 

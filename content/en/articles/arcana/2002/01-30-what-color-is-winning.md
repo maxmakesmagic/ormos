@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/what-color-winning-2002-01-30
     captured_at: '2021-10-27 11:30:12+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - era3p4bq
 sources:
 - document_id: e4g2vmsc
   url: https://magic.wizards.com/en/articles/archive/what-color-winning-2002-01-30
@@ -42,7 +44,16 @@ sources:
   captured_at: '2021-10-27 11:30:12+00'
   capture_id: 1242096
   wayback_url: https://web.archive.org/web/20211027113012id_/https://magic.wizards.com/en/articles/archive/what-color-winning-2002-01-30
-source_selection: The catalog's primary source rendered.
+- document_id: era3p4bq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/20
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/20
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:58:38+00'
+  capture_id: 1864675
+  wayback_url: https://web.archive.org/web/20080503185838id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/20
+  sha256: a88dfa8b8ae9a38ecb88252d97be74bcb924ec1ee00a2986af1c7fa9cea7cdd6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e4g2vmsc
   capture_id: 1242096

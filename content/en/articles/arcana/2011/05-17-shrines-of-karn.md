@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-01 05:18:33+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9mqa6556
 sources:
 - document_id: 0fmveh3j
   url: https://magic.wizards.com/en/articles/archive/arcana/shrines-karn-2011-05-17-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-01 05:18:33+00'
   capture_id: 193504
   wayback_url: https://web.archive.org/web/20221001051833id_/https://magic.wizards.com/en/articles/archive/arcana/shrines-karn-2011-05-17-0
-source_selection: The catalog's primary source rendered.
+- document_id: 9mqa6556
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/712&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/712
+  lang: en
+  template: aspx
+  captured_at: '2011-09-14 09:26:36+00'
+  capture_id: 198926
+  wayback_url: https://web.archive.org/web/20110914092636id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/712&print=true
+  sha256: 4e5cdfd84b9b08f237960af9daf0cf733cb4aa39c57c5bdc65a18fa9a994da03
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0fmveh3j
   capture_id: 193504

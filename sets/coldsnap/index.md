@@ -78,7 +78,7 @@ The first book of the Ice Age cycle and one of the most popular **Magic** novels
 **Card Preview Articles**
 
 - [There's No Business Like Snow Business](/en/articles/makingmagic/2006/06-26-theres-no-business-like-snow-business)
-- [Flight Of The Undying Bombs](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs-2)
+- [Flight Of The Undying Bombs](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs)
 - [I'm Mr. 100 Below](/en/articles/savortheflavor/2006/06-28-im-mr-100-below)
 - [Damned If You Do](/en/articles/swimmingwithsharks/2006/06-29-damned-if-you-do)
 - [Coldsnap: A Fine Recovery](/en/articles/latestdevelopments/2006/06-30-coldsnap-a-fine-recovery)

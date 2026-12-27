@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-16 02:15:42+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - hxzb5vgn
 sources:
 - document_id: dvb9jnwj
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/236
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-16 02:15:42+00'
   capture_id: 353021
   wayback_url: https://web.archive.org/web/20100116021542id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/236
-source_selection: The catalog's primary source rendered.
+- document_id: hxzb5vgn
+  url: https://magic.wizards.com/en/articles/archive/arcana/borderland-cudgel-2009-07-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/borderland-cudgel-2009-07-20
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 13:07:18+00'
+  capture_id: 153703
+  wayback_url: https://web.archive.org/web/20211130130718id_/https://magic.wizards.com/en/articles/archive/arcana/borderland-cudgel-2009-07-20
+  sha256: 9e194ba9558000e4866a8c365868b237592cab5e95fa97886e7d172a161ffe35
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: dvb9jnwj
   capture_id: 353021
@@ -77,7 +88,7 @@ render_recovery:
   - Borderland Ranger
   occurrences: 2
 ---
-This is Cudgel Troll, illustrated by Jesper Ejsing.
+This is [Cudgel Troll](https://web.archive.org/web/20090720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cudgel+Troll), illustrated by Jesper Ejsing.
 
   
 
@@ -90,7 +101,7 @@ This is Cudgel Troll, illustrated by Jesper Ejsing.
   
   
 
-This is Borderland Ranger, also illustrated by Jesper Ejsing.
+This is [Borderland Ranger](https://web.archive.org/web/20090720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borderland+Ranger), also illustrated by Jesper Ejsing.
 
  ![Borderland Ranger](https://i.ormos.uk/da/f0/daf0b4adce401818dce2fc91869cbfb8691d02bbbcfc42c9e99536a77228b03f.jpg) 
 

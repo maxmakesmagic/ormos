@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-03 04:09:55+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7z7e75xa
 sources:
 - document_id: 75t2p8r3
   url: https://magic.wizards.com/en/articles/archive/arcana/packing-cruise-2009-02-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-03 04:09:55+00'
   capture_id: 187832
   wayback_url: https://web.archive.org/web/20220703040955id_/https://magic.wizards.com/en/articles/archive/arcana/packing-cruise-2009-02-19
-source_selection: The catalog's primary source rendered.
+- document_id: 7z7e75xa
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/129
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/129
+  lang: en
+  template: aspx
+  captured_at: '2010-01-22 20:53:29+00'
+  capture_id: 341026
+  wayback_url: https://web.archive.org/web/20100122205329id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/129
+  sha256: 62fd697f45008b8a0d5ead5d9762f96c16b2f32050c34680849e86a87fa76f99
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 75t2p8r3
   capture_id: 187832

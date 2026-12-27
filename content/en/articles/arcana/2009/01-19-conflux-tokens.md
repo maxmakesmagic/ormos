@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-07 03:10:57+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tbm9n4e6
 sources:
 - document_id: e84nfzw9
   url: https://magic.wizards.com/en/articles/archive/arcana/conflux-tokens-2009-01-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-07 03:10:57+00'
   capture_id: 155339
   wayback_url: https://web.archive.org/web/20211207031057id_/https://magic.wizards.com/en/articles/archive/arcana/conflux-tokens-2009-01-19
-source_selection: The catalog's primary source rendered.
+- document_id: tbm9n4e6
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/106&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/106
+  lang: en
+  template: aspx
+  captured_at: '2012-02-28 23:48:25+00'
+  capture_id: 185291
+  wayback_url: https://web.archive.org/web/20120228234825id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/106&print=true
+  sha256: c283bed80d46ef144e01c6b33d529c770eac40ecfbe971fa52b47df16a2c85a8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e84nfzw9
   capture_id: 155339

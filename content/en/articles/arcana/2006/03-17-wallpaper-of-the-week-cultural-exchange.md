@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 23:06:31+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - zkxbqt5t
 sources:
 - document_id: 6q6hx3t9
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1037
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:13:42+00'
   capture_id: 1848473
   wayback_url: https://web.archive.org/web/20080616121342id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1037
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: zkxbqt5t
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-cultural-exchange-2006-03-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-cultural-exchange-2006-03-17
+  lang: en
+  template: drupal
+  captured_at: '2021-12-06 16:45:47+00'
+  capture_id: 219484
+  wayback_url: https://web.archive.org/web/20211206164547id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-cultural-exchange-2006-03-17
+  sha256: f6f3166b592c202bc6625485bed7cd76a2b94a9e939c2215cf8f3314f97c01c5
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6q6hx3t9
   capture_id: 1848473
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-In honor of Swap Week, this week's desktop wallpaper is Daren Bader's **Cultural Exchange** from the *Odyssey* set. Enjoy.
+In honor of Swap Week, this week's desktop wallpaper is Daren Bader's **[Cultural Exchange](https://web.archive.org/web/20060317000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cultural+Exchange)** from the *Odyssey* set. Enjoy.
 
   
 

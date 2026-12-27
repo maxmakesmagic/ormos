@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-6
     captured_at: '2022-05-24 12:42:51+00'
     rule: meta.og_title
+  duplicate_sources:
+  - pkzkpwbt
 sources:
 - document_id: 1jqb2hnf
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-6
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-24 12:42:51+00'
   capture_id: 504511
   wayback_url: https://web.archive.org/web/20220524124251id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-6
-source_selection: The catalog's primary source rendered.
+- document_id: pkzkpwbt
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-1
+  lang: sna
+  template: drupal
+  captured_at: '2022-01-21 02:28:21+00'
+  capture_id: 504501
+  wayback_url: https://web.archive.org/web/20220121022821id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-results-2000-01-01-1
+  sha256: 5a9e9a490c2d5f8a17efbadce3a4a520aa17529fd6a5a299b4f6b9d44df0781c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 1jqb2hnf
   capture_id: 504511

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-10-01 12:25:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qpbphnpn
 sources:
 - document_id: g8f5kq5m
   url: https://magic.wizards.com/en/articles/archive/feature/fuel-fire-part-1-2008-11-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-10-01 12:25:58+00'
   capture_id: 628019
   wayback_url: https://web.archive.org/web/20221001122558id_/https://magic.wizards.com/en/articles/archive/feature/fuel-fire-part-1-2008-11-05
-source_selection: The catalog's primary source rendered.
+- document_id: qpbphnpn
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/12
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/12
+  lang: en
+  template: aspx
+  captured_at: '2013-04-04 20:28:48+00'
+  capture_id: 577990
+  wayback_url: https://web.archive.org/web/20130404202848id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/12
+  sha256: ed364e31d69cfcd075c937b92189d99a4aff513d7adc1d1ae61e1c3e974349eb
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g8f5kq5m
   capture_id: 628019

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-temple-garden-2012-10-24
     captured_at: '2022-01-22 03:57:59+00'
     rule: url.article_section
+  duplicate_sources:
+  - y9rcm7ww
 sources:
 - document_id: 18an0rw2
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-temple-garden-2012-10-24
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-22 03:57:59+00'
   capture_id: 1231002
   wayback_url: https://web.archive.org/web/20220122035759id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-temple-garden-2012-10-24
-source_selection: The catalog's primary source rendered.
+- document_id: y9rcm7ww
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1088
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1088
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:07:10+00'
+  capture_id: 320193
+  wayback_url: https://web.archive.org/web/20130905220710id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1088
+  sha256: 504e15e7d094c66f5c5a6799aa984c82b501d51df575b5dc910a6bdea138c4d8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 18an0rw2
   capture_id: 1231002

@@ -91,7 +91,7 @@ To learn more, go to [the Lorwyn book product page](https://ww2.wizards.com/book
 - [Lorwyn crossword](/en/articles/arcana/2007/09-19-lorwyn-preview-crossword)
 - [Lorwyn art feature article by Jeremy Jarvis](/en/articles/feature/2007/09-17-lorwyn-the-human-shaped-hole)
 - [Arcana revealing Lorwyn prerelease promo card](/en/articles/arcana/2007/09-26-lorwyn-prerelease-card-2)
-- [Lorwyn Oracle Update](/en/articles/feature/2007/09-26-lorwyn-update-bulletin-2)
+- [Lorwyn Oracle Update](/en/articles/feature/2007/09-26-lorwyn-update-bulletin)
 
 **Card Preview Articles**
 

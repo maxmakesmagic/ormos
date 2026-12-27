@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 18:01:57+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - fndcz6ng
 sources:
 - document_id: db9w1k3n
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/361
@@ -50,7 +52,16 @@ sources:
   captured_at: '2012-02-29 18:01:57+00'
   capture_id: 357315
   wayback_url: https://web.archive.org/web/20120229180157id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/361
-source_selection: The catalog's primary source rendered.
+- document_id: fndcz6ng
+  url: https://magic.wizards.com/en/articles/archive/arcana/worldwake-promo-cards-2010-01-11
+  page_key: magic.wizards.com/en/articles/archive/arcana/worldwake-promo-cards-2010-01-11
+  lang: en
+  template: drupal
+  captured_at: '2022-05-18 13:24:30+00'
+  capture_id: 221425
+  wayback_url: https://web.archive.org/web/20220518132430id_/https://magic.wizards.com/en/articles/archive/arcana/worldwake-promo-cards-2010-01-11
+  sha256: b6f286a1ce5d60d8f2590e38afa1ddfa0b3d5ff6ca0803c17d625dc15ec2e6ad
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: db9w1k3n
   capture_id: 357315

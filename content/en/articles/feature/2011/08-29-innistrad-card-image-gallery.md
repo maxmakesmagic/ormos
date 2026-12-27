@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2024-05-18 03:56:37+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - dx90dv9m
 sources:
 - document_id: asfe6xxc
   url: https://magic.wizards.com/en/news/feature/innistrad-card-image-gallery-2011-08-29
@@ -50,15 +52,24 @@ sources:
   captured_at: '2024-05-18 03:56:37+00'
   capture_id: 184548
   wayback_url: https://web.archive.org/web/20240518035637id_/https://magic.wizards.com/en/news/feature/innistrad-card-image-gallery-2011-08-29
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: asfe6xxc
-  capture_id: 184548
-  url: https://magic.wizards.com/en/news/feature/innistrad-card-image-gallery-2011-08-29
-  wayback_url: https://web.archive.org/web/20240518035637id_/https://magic.wizards.com/en/news/feature/innistrad-card-image-gallery-2011-08-29
-  captured_at: '2024-05-18 03:56:37+00'
-  template: contentful
   sha256: 5f695ca8695d26e348822301fccb8c1ec1bb669f5148d1b5e1c9ed4a122b14fd
+- document_id: dx90dv9m
+  url: http://magic.wizards.com/en/articles/archive/feature/innistrad-card-image-gallery-2011-08-29
+  page_key: magic.wizards.com/en/articles/archive/feature/innistrad-card-image-gallery-2011-08-29
+  lang: en
+  template: drupal
+  captured_at: '2017-08-19 08:20:04+00'
+  capture_id: 634847
+  wayback_url: https://web.archive.org/web/20170819082004id_/http://magic.wizards.com/en/articles/archive/feature/innistrad-card-image-gallery-2011-08-29
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: dx90dv9m
+  capture_id: 634847
+  url: http://magic.wizards.com/en/articles/archive/feature/innistrad-card-image-gallery-2011-08-29
+  wayback_url: https://web.archive.org/web/20170819082004id_/http://magic.wizards.com/en/articles/archive/feature/innistrad-card-image-gallery-2011-08-29
+  captured_at: '2017-08-19 08:20:04+00'
+  template: drupal
+  sha256: f9b5d286f7ed89d4f8086b869fd66d1a299428aed509c1a6b902dfc42746e848
 render_recovery:
 - code: image_map_requires_review
   element: img
@@ -122,6 +133,6 @@ I have taken to wandering the cathedral grounds at night. The other students gat
 Tonight I will investigate the ash garden.
 
 Reika  
-38th of Harvest Moon, Ava. 716
+ 38th of Harvest Moon, Ava. 716
 
 [Twitter.com/brauerjosh](http://twitter.com/brauerjosh)

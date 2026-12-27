@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-28 00:13:32+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - c7b01bhm
 sources:
 - document_id: 2pspcg54
   url: https://magic.wizards.com/en/articles/archive/arcana/mega-mega-cycle-2005-10-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-28 00:13:32+00'
   capture_id: 180447
   wayback_url: https://web.archive.org/web/20220928001332id_/https://magic.wizards.com/en/articles/archive/arcana/mega-mega-cycle-2005-10-19
-source_selection: The catalog's primary source rendered.
+- document_id: c7b01bhm
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/930
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/930
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:36:27+00'
+  capture_id: 1907822
+  wayback_url: https://web.archive.org/web/20080503203627id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/930
+  sha256: 5829cd0b3b84e642383b8710edb7c0e49cb4d3d6bf1c515eeb7bc385954d43f5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2pspcg54
   capture_id: 180447

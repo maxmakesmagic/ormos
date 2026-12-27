@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 22:23:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - tskhf12f
 sources:
 - document_id: r184s9xk
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thalia-guardian-thraben-2012-02-17
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 22:23:17+00'
   capture_id: 219766
   wayback_url: https://web.archive.org/web/20220706222317id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-thalia-guardian-thraben-2012-02-17
-source_selection: The catalog's primary source rendered.
+- document_id: tskhf12f
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/910
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/910
+  lang: en
+  template: aspx
+  captured_at: '2014-02-18 01:48:23+00'
+  capture_id: 377459
+  wayback_url: https://web.archive.org/web/20140218014823id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/910
+  sha256: 5e4411c4ec9b26b16c1dc2bf6ecd8b6eae7e496bd3f6220b23a183f72d2470fa
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: r184s9xk
   capture_id: 219766

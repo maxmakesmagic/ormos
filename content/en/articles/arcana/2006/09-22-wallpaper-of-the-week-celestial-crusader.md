@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-04 15:46:29+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - d4amwbtj
 sources:
 - document_id: ccp0cfxj
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-celestial-crusader-2006-09-22
@@ -50,19 +52,38 @@ sources:
   captured_at: '2022-07-04 15:46:29+00'
   capture_id: 219462
   wayback_url: https://web.archive.org/web/20220704154629id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-celestial-crusader-2006-09-22
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: ccp0cfxj
-  capture_id: 219462
-  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-celestial-crusader-2006-09-22
-  wayback_url: https://web.archive.org/web/20220704154629id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-celestial-crusader-2006-09-22
-  captured_at: '2022-07-04 15:46:29+00'
-  template: drupal
   sha256: 0e04f4214b92cb1f0d38f7270b19cbe7175bda4dac586aed837af8649da08c1c
+- document_id: d4amwbtj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1169
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1169
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:46:05+00'
+  capture_id: 733624
+  wayback_url: https://web.archive.org/web/20130905214605id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1169
+- document_id: d4amwbtj
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1169
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1169
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-25 18:50:02+00'
+  capture_id: 1850881
+  wayback_url: https://web.archive.org/web/20080525185002id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1169
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: d4amwbtj
+  capture_id: 733624
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1169
+  wayback_url: https://web.archive.org/web/20130905214605id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1169
+  captured_at: '2013-09-05 21:46:05+00'
+  template: aspx
+  sha256: a349dfc683a30c497e34bda5b57b894c9db08879ce04f1336cb1618dcf141016
 render_recovery: []
 ---
 T this week's desktop wallpaper is Jim Murray's **Celestial Crusader** from the *Time Spiral* set. Enjoy.
 
-<table><tbody><tr><td>&#10;						<a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CelestialCrusader_1280x1024.jpg"></a>&#10;						<br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CelestialCrusader_1280x1024.jpg">1280x1024 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CelestialCrusader_1024x768.jpg">1024x768 pixels</a><br><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/Wallpaper_CelestialCrusader_800x600.jpg">800x600 pixels</a>&#10;					</td>&#10;					<td> </td>&#10;					<td>&#10;						<img src="https://i.ormos.uk/12/fe/12fee070be00fa9fa6c091fdf606fa8cd78ba75200eed197b25042123d5e417f.jpg"></td>&#10;				</tr></tbody></table>
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20060922000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2003-11-10)
+
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg">&#10;        <img alt="Celestial Crusader (1280x1024)" src="https://i.ormos.uk/e3/f6/e3f6e9bd5e80473a8080b0a59a91eb1cc65bfdf9145b146e804a6f3d0471e311.jpg">&#10;      </a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/18/16/1816a37465e8c84d85f356cbc0e55e49c83b46f4da567b73e5a1a7b09611f9b4.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/08/6a/086a97b4507f3ba3f9aa8400eebad04a4f7373f8ad81b93811852c0126650b5d.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/dc/98/dc980cf7c7961eb0be0b0560b0913e9115ae4474589ea8c0de52d27205bf1d10.jpg">800x600 pixels</a>&#10;    </td>&#10;    <td> </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/12/fe/12fee070be00fa9fa6c091fdf606fa8cd78ba75200eed197b25042123d5e417f.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+
+[See past Wallpapers of the Week](https://web.archive.org/web/20130628081404/https://www.wizards.com/Magic/Magazine/Downloads.aspx?x=mtg/daily/downloads/wallpapers?x=mtgcom/wpotwarchive)

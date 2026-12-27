@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:36:42+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - y8ecxp66
 sources:
 - document_id: vcdsp4s3
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1245
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:36:42+00'
   capture_id: 1852107
   wayback_url: https://web.archive.org/web/20080503183642id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1245
-source_selection: The catalog's primary source rendered.
+- document_id: y8ecxp66
+  url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-minisite-update-2007-01-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/planar-chaos-minisite-update-2007-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-05-21 00:06:05+00'
+  capture_id: 188175
+  wayback_url: https://web.archive.org/web/20220521000605id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-minisite-update-2007-01-10
+  sha256: 5d9b419ba19b991797b103eac09583c812c386f59e9bc5d0475ac95ef6955070
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: vcdsp4s3
   capture_id: 1852107

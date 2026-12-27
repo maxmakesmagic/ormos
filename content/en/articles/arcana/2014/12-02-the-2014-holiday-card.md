@@ -75,7 +75,7 @@ In case you're curious, here are the previous Holiday Cards:
 
 *   [2013](/en/articles/arcana/2013/12-06-a-visit-from-the-holiday-promo): Stocking Tiger
 *   [2012](/en/articles/arcana/2012/12-13-the-2012-holiday-card): Naughty // Nice
-*   [2011](/en/articles/arcana/2011/11-29-the-2011-holiday-card-2): Yule Ooze
+*   [2011](/en/articles/arcana/2011/11-29-the-2011-holiday-card): Yule Ooze
 *   [2010](/en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy): Snow Mercy
 *   [2009](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Season's Beatings
 *   [2008](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Evil Presents

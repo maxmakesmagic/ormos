@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vraska-unseen-2012-09-05
     captured_at: '2022-10-27 03:11:24+00'
     rule: url.article_section
+  duplicate_sources:
+  - qsa1w274
 sources:
 - document_id: 7bj5pjmq
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vraska-unseen-2012-09-05
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-10-27 03:11:24+00'
   capture_id: 1231022
   wayback_url: https://web.archive.org/web/20221027031124id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-vraska-unseen-2012-09-05
-source_selection: The catalog's primary source rendered.
+- document_id: qsa1w274
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1053
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1053
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:07:20+00'
+  capture_id: 319973
+  wayback_url: https://web.archive.org/web/20130905220720id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1053
+  sha256: bd5ce7fd46b9f556760606ba31f2669c537dbedc80b31f906db60120062fbe24
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7bj5pjmq
   capture_id: 1231022

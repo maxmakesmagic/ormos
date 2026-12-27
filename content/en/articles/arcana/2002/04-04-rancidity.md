@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:06:37+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ff328trz
 sources:
 - document_id: ehfcrc7m
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/66
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:06:37+00'
   capture_id: 1900625
   wayback_url: https://web.archive.org/web/20080503200637id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/66
-source_selection: The catalog's primary source rendered.
+- document_id: ff328trz
+  url: https://magic.wizards.com/en/articles/archive/arcana/rancidity-2002-04-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/rancidity-2002-04-04
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 05:31:55+00'
+  capture_id: 190528
+  wayback_url: https://web.archive.org/web/20220704053155id_/https://magic.wizards.com/en/articles/archive/arcana/rancidity-2002-04-04
+  sha256: 837432b77b666492fb4916368bea76f66437a872d11d082d7f00e6d8c5bb0e70
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ehfcrc7m
   capture_id: 1900625
@@ -79,10 +90,10 @@ render_recovery:
 ---
 * * *
 
-The slot allocated to Rancid Earth in *Torment* was originally going to be used for a creature enchantment, but 11th-hour playtesting showed that black needed another way to deal with the horde of squirrels green was capable of producing. And so Rancid Earth was born.
+The slot allocated to [Rancid Earth](https://web.archive.org/web/20020404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth) in *Torment* was originally going to be used for a creature enchantment, but 11th-hour playtesting showed that black needed another way to deal with the horde of squirrels green was capable of producing. And so [Rancid Earth](https://web.archive.org/web/20020404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancid+Earth) was born.
 
-Art had already been commissioned for the set at this point, and nothing was suitable for a land destruction card. Luckily, the original art for Tremble had been forced out of *Odyssey* due to some other necessary swaps, and it was without a home.
+Art had already been commissioned for the set at this point, and nothing was suitable for a land destruction card. Luckily, the original art for [Tremble](https://web.archive.org/web/20020404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tremble) had been forced out of *Odyssey* due to some other necessary swaps, and it was without a home.
 
-The original Tremble art showed some dwarves beset by some sort of land destruction, but the effect wasn't "black" enough. So the crack art team added in an evil spell-like effect, and the finished product is the card you all know today.
+The original [Tremble](https://web.archive.org/web/20020404000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tremble) art showed some dwarves beset by some sort of land destruction, but the effect wasn't "black" enough. So the crack art team added in an evil spell-like effect, and the finished product is the card you all know today.
 
 ![Rancid Earth(s)](https://i.ormos.uk/bc/8f/bc8fc65ad4fc92db5f72056042b6b8a81cf864ea232da393b0668e048a8a143c.jpg)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-25 08:53:13+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 75ez7q12
 sources:
 - document_id: 3teswf7c
   url: https://magic.wizards.com/en/articles/archive/feature/worldwake-sortable-spoiler-2010-02-01
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-10-25 08:53:13+00'
   capture_id: 695780
   wayback_url: https://web.archive.org/web/20211025085313id_/https://magic.wizards.com/en/articles/archive/feature/worldwake-sortable-spoiler-2010-02-01
-source_selection: The catalog's primary source rendered.
+- document_id: 75ez7q12
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/76
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/76
+  lang: en
+  template: aspx
+  captured_at: '2010-05-25 07:24:50+00'
+  capture_id: 603188
+  wayback_url: https://web.archive.org/web/20100525072450id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/76
+  sha256: 157a1392ff625a552118b1c8ea7b398016854bc1980a3003b0c820ae8618a046
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3teswf7c
   capture_id: 695780

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:44:33+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - fv191peg
 sources:
 - document_id: a3a34mh1
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1267
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:16:20+00'
   capture_id: 1852450
   wayback_url: https://web.archive.org/web/20080616121620id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1267
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: fv191peg
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-prodigal-pyromancer-2007-02-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-prodigal-pyromancer-2007-02-09
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 04:13:10+00'
+  capture_id: 219663
+  wayback_url: https://web.archive.org/web/20211203041310id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-prodigal-pyromancer-2007-02-09
+  sha256: 5bbd63b9fdc2381afeb11caec9914bd0a6ec0985779469ea5b818aaf3588702b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a3a34mh1
   capture_id: 1852450
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's desktop wallpaper is Jeremy Jarvis' **Prodigal Pyromancer** from the *Planar Chaos* set. Enjoy.
+This week's desktop wallpaper is Jeremy Jarvis' **[Prodigal Pyromancer](https://web.archive.org/web/20070209000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Pyromancer)** from the *Planar Chaos* set. Enjoy.
 
   
 

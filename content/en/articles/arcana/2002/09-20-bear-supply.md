@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:57:27+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - qqbsynf7
 sources:
 - document_id: 6dybgnxd
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/188
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:57:27+00'
   capture_id: 1863569
   wayback_url: https://web.archive.org/web/20080503185727id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/188
-source_selection: The catalog's primary source rendered.
+- document_id: qqbsynf7
+  url: https://magic.wizards.com/en/articles/archive/arcana/bear-supply-2002-09-20
+  page_key: magic.wizards.com/en/articles/archive/arcana/bear-supply-2002-09-20
+  lang: en
+  template: drupal
+  captured_at: '2022-06-26 17:29:30+00'
+  capture_id: 153239
+  wayback_url: https://web.archive.org/web/20220626172930id_/https://magic.wizards.com/en/articles/archive/arcana/bear-supply-2002-09-20
+  sha256: 1e57ed87368442f316fb1fbeee97dc984dd2d537ecd2245b2c331f9973d78af5
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6dybgnxd
   capture_id: 1863569
@@ -87,8 +98,8 @@ render_recovery:
 ---
 * * *
 
-After Bearscape was made [green instead of black](/en/articles/arcana/2002/01-22-bearscape-of-the-dead-2) and created Bears instead of Zombies, R&D had to come up with a name for it. Below is R&D's list of names that, once you read it, you'll be glad weren't used.
+After [Bearscape](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) was made [green instead of black](/en/articles/arcana/2002/01-22-bearscape-of-the-dead) and created Bears instead of Zombies, R&D had to come up with a name for it. Below is R&D's list of names that, once you read it, you'll be glad weren't used.
 
 ![Bearscape names](https://i.ormos.uk/81/0f/810f6bb053ad51ef4b1729aedabf2770b708eb32049376b0510215207fa204e6.jpg)
 
-It is interesting to note that Grizzly Fate was used in *Judgment* and Animal Magnetism in *Onslaught*. Don't expect a card called "Bear Supply" anytime soon, however.
+It is interesting to note that [Grizzly Fate](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate) was used in *Judgment* and [Animal Magnetism](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism) in *Onslaught*. Don't expect a card called "Bear Supply" anytime soon, however.

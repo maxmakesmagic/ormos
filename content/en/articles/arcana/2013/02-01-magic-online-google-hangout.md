@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-09 11:18:45+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - renjrtgt
 sources:
 - document_id: h0zn4nb9
   url: http://magic.wizards.com/en/articles/archive/arcana/magic-online-google-hangout-2013-02-01
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-09 11:18:45+00'
   capture_id: 178998
   wayback_url: https://web.archive.org/web/20170809111845id_/http://magic.wizards.com/en/articles/archive/arcana/magic-online-google-hangout-2013-02-01
-source_selection: The catalog's primary source rendered.
+- document_id: renjrtgt
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1160
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1160
+  lang: en
+  template: aspx
+  captured_at: '2013-05-20 01:38:37+00'
+  capture_id: 336456
+  wayback_url: https://web.archive.org/web/20130520013837id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1160
+  sha256: 45eb3894ec685e08da41fb63278d99819050b132237739bd968c5db158cdfbb8
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: h0zn4nb9
   capture_id: 178998

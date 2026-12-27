@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
     captured_at: '2022-05-22 22:30:22+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - rjt81wer
 sources:
 - document_id: ks80415g
   url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-22 22:30:22+00'
   capture_id: 594333
   wayback_url: https://web.archive.org/web/20220522223022id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03-0
-source_selection: The catalog's primary source rendered.
+- document_id: rjt81wer
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 18:14:46+00'
+  capture_id: 594330
+  wayback_url: https://web.archive.org/web/20210503181446id_/https://magic.wizards.com/en/articles/archive/event-coverage/video-deck-tech-splinter-twin-josh-hakakian-2011-09-03
+  sha256: bae2cd7866685b0c2432d1b71aaeae4821dc18f96ab05ab9cf651d67634d4a59
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: ks80415g
   capture_id: 594333

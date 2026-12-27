@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-30 19:18:38+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ynzb9gnw
 sources:
 - document_id: dbtr3mz6
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-puzzling-2002-11-01
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-30 19:18:38+00'
   capture_id: 179640
   wayback_url: https://web.archive.org/web/20211130191838id_/https://magic.wizards.com/en/articles/archive/arcana/magic-puzzling-2002-11-01
-source_selection: The catalog's primary source rendered.
+- document_id: ynzb9gnw
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/218
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/218
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:00:21+00'
+  capture_id: 1866240
+  wayback_url: https://web.archive.org/web/20080503190021id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/218
+  sha256: 1ba367c462231960ac2902430de6297207d928d70a7ac6747bc919b71631d1d9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dbtr3mz6
   capture_id: 179640

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gods-willing-2013-11-27
     captured_at: '2022-01-26 06:31:59+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z2h7jcn8
 sources:
 - document_id: 50ysv0pa
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-gods-willing-2013-11-27
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-26 06:31:59+00'
   capture_id: 1230004
   wayback_url: https://web.archive.org/web/20220126063159id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-gods-willing-2013-11-27
-source_selection: The catalog's primary source rendered.
+- document_id: z2h7jcn8
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1373
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1373
+  lang: en
+  template: aspx
+  captured_at: '2013-12-16 05:55:39+00'
+  capture_id: 321801
+  wayback_url: https://web.archive.org/web/20131216055539id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1373
+  sha256: a7a6f6b861e2e9fadcde4888ffa581231a23c09036f921a4e10c7482d488a36f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 50ysv0pa
   capture_id: 1230004

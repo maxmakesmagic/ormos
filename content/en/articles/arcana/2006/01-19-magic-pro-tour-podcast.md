@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-21 18:17:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xqpc90wj
 sources:
 - document_id: tasg4k1t
   url: https://magic.wizards.com/en/articles/archive/arcana/magic-pro-tour-podcast-2006-01-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-21 18:17:58+00'
   capture_id: 179591
   wayback_url: https://web.archive.org/web/20220121181758id_/https://magic.wizards.com/en/articles/archive/arcana/magic-pro-tour-podcast-2006-01-19
-source_selection: The catalog's primary source rendered.
+- document_id: xqpc90wj
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/996
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/996
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:42:10+00'
+  capture_id: 1908817
+  wayback_url: https://web.archive.org/web/20080503204210id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/996
+  sha256: 13d3db3ccde046c983b394790d02913037b7ad909e92ca88b82a3c49e76c0b74
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: tasg4k1t
   capture_id: 179591

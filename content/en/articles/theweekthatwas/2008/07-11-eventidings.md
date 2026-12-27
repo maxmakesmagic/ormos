@@ -131,7 +131,7 @@ If anyone manages to pull off this feat this weekend, please send in a pictureâ€
 
 ### Top 8 Decklists
 
-Don't forget to check the Top 8 Decklists page for the recent inclusions from the current PTQ season. I am always excited to see players I know and like do well but I was even more pleased than usual when I saw that Gavin Verhey had earned a blue envelope to Berlin this past weekend. Gavin is a tremendous community advocate, a producer of top-notch **Magic** content with his **Magic** podcast, and an up-and-coming player who will finally get his shot at the Pro Tour this fall. You can check out the deck lists [here](/en/articles/event-coverage/undated/pro-tourberlin-qualifying-season-top-8-decklists-2) and be sure to tune in next week for an in-depth interview with this Northwest PTQ stalwart. 
+Don't forget to check the Top 8 Decklists page for the recent inclusions from the current PTQ season. I am always excited to see players I know and like do well but I was even more pleased than usual when I saw that Gavin Verhey had earned a blue envelope to Berlin this past weekend. Gavin is a tremendous community advocate, a producer of top-notch **Magic** content with his **Magic** podcast, and an up-and-coming player who will finally get his shot at the Pro Tour this fall. You can check out the deck lists [here](/en/articles/event-coverage/undated/pro-tourberlin-qualifying-season-top-8-decklists) and be sure to tune in next week for an in-depth interview with this Northwest PTQ stalwart.
 
 ### Friday Night Magic (Pre-Midnight Edition)
 

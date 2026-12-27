@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-29 13:12:05+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fjwff5mw
 sources:
 - document_id: 3bz1ha2d
   url: https://magic.wizards.com/en/articles/archive/arcana/real-life-thrinaxes-2009-05-28
@@ -50,7 +52,24 @@ sources:
   captured_at: '2021-11-29 13:12:05+00'
   capture_id: 190628
   wayback_url: https://web.archive.org/web/20211129131205id_/https://magic.wizards.com/en/articles/archive/arcana/real-life-thrinaxes-2009-05-28
-source_selection: The catalog's primary source rendered.
+- document_id: fjwff5mw
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/199&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/199
+  lang: en
+  template: aspx
+  captured_at: '2013-10-30 01:37:48+00'
+  capture_id: 192596
+  wayback_url: https://web.archive.org/web/20131030013748id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/199&print=true
+  sha256: dae5b5117a02841c590794e47f4d7e05a00bb22795308dc1704e54a91314a35c
+- document_id: fjwff5mw
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/199&;dcmp=ilc-mtgrss&print=true&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?;dcmp=ilc-mtgrss&x=mtg/daily/arcana/199
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:51:12+00'
+  capture_id: 165238
+  wayback_url: https://web.archive.org/web/20090604075112id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/199&;dcmp=ilc-mtgrss&print=true&print=true
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3bz1ha2d
   capture_id: 190628

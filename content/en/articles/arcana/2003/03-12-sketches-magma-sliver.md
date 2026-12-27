@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:08:44+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - j6kfpf4w
 sources:
 - document_id: 9dx80mkb
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/305
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:08:44+00'
   capture_id: 1873796
   wayback_url: https://web.archive.org/web/20080503190844id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/305
-source_selection: The catalog's primary source rendered.
+- document_id: j6kfpf4w
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-magma-sliver-2003-03-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-magma-sliver-2003-03-12
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 18:16:45+00'
+  capture_id: 213202
+  wayback_url: https://web.archive.org/web/20211130181645id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-magma-sliver-2003-03-12
+  sha256: 6fbdc40c2b0aeb91c0ecd1349b5b7ec45d95bbaa2f8a02a40e6abe0faae2e2d9
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 9dx80mkb
   capture_id: 1873796
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at Wayne England's Magma Sliver from *Legions*. 
+This week's "Sketches" looks at Wayne England's [Magma Sliver](https://web.archive.org/web/20030312000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Sliver) from *Legions*.
 
 ### 1\. Art Description
 

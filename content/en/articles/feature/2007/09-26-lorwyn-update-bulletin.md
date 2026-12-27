@@ -10,7 +10,7 @@ column: Feature
 authors:
 - slug: markgottlieb
   name: Mark Gottlieb
-  byline: "Mark L. Gottlieb"
+  byline: Mark L. Gottlieb
 detected_lang: en
 metadata_evidence:
   title:
@@ -42,6 +42,8 @@ metadata_evidence:
     captured_at: '2022-06-22 20:19:10+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z165e689
 sources:
 - document_id: dat2a7w1
   url: https://magic.wizards.com/en/articles/archive/feature/lorwyn-update-bulletin-2007-09-26
@@ -51,7 +53,24 @@ sources:
   captured_at: '2022-06-22 20:19:10+00'
   capture_id: 641037
   wayback_url: https://web.archive.org/web/20220622201910id_/https://magic.wizards.com/en/articles/archive/feature/lorwyn-update-bulletin-2007-09-26
-source_selection: The catalog's primary source rendered.
+- document_id: z165e689
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/424a
+  lang: en
+  template: aspx
+  captured_at: '2013-07-07 19:21:37+00'
+  capture_id: 813396
+  wayback_url: https://web.archive.org/web/20130707192137id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a
+  sha256: 8116b1aedb6d74501071b8b3294ed30e453ce32598917c59d34f73311fe5658d
+- document_id: z165e689
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/424a
+  page_key: wizards.com/default.asp?x=mtgcom/feature/424a
+  lang: en
+  template: classic_asp
+  captured_at: '2008-06-16 00:54:13+00'
+  capture_id: 2019079
+  wayback_url: https://web.archive.org/web/20080616005413id_/http://www.wizards.com/default.asp?x=mtgcom/feature/424a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dat2a7w1
   capture_id: 641037

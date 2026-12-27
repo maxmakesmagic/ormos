@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 20:51:58+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - r5jhm1t1
 sources:
 - document_id: dtmmx22y
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1247
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:16:05+00'
   capture_id: 1852119
   wayback_url: https://web.archive.org/web/20080616121605id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1247
-source_selection: The catalog's primary source rendered.
+- document_id: r5jhm1t1
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-enslave-2007-01-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-enslave-2007-01-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 12:06:26+00'
+  capture_id: 219509
+  wayback_url: https://web.archive.org/web/20211019120626id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-enslave-2007-01-12
+  sha256: 93f29f873235a00f4d34abdd2166d9c0f5a746329ba7cefa8950131efed0fcf9
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: dtmmx22y
   capture_id: 736961

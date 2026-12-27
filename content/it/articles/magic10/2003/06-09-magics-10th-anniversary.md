@@ -78,6 +78,6 @@ Nel 1993, **Magic: The Gathering** ha creato la categoria dei giochi di carte co
 
 In contemporanea con il 10° Anniversario di *Magic: The Gathering* , Wizards of the Coast lancerà il nuovo set base di *Magic: The Gathering* con alcune delle più belle e famose carte di *Magic* di tutti i tempi. [Altro…](/en/articles/arcana/2003/02-17-10th-anniversary-press-release)
 
-[**Annuncio sul Global Celebration**](/en/articles/arcana/2003/04-09-global-celebration-announcement-2) - 9 Aprile, 2003
+[**Annuncio sul Global Celebration**](/en/articles/arcana/2003/04-09-global-celebration-announcement) - 9 Aprile, 2003
 
-L'evento mondiale, previsto per il 26-27Luglio, coincide con il lancio del nuovo **Set Base Magic: The Gathering™** e GenCon. [Altro…](/en/articles/arcana/2003/04-09-global-celebration-announcement-2)
+L'evento mondiale, previsto per il 26-27Luglio, coincide con il lancio del nuovo **Set Base Magic: The Gathering™** e GenCon. [Altro…](/en/articles/arcana/2003/04-09-global-celebration-announcement)

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2-2007-12-13
     captured_at: '2022-01-18 18:10:00+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - vw7fjjqb
 sources:
 - document_id: 6rzm0fk4
   url: https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2-2007-12-13
@@ -42,15 +44,24 @@ sources:
   captured_at: '2022-01-18 18:10:00+00'
   capture_id: 1082196
   wayback_url: https://web.archive.org/web/20220118181000id_/https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2-2007-12-13
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6rzm0fk4
-  capture_id: 1082196
-  url: https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2-2007-12-13
-  wayback_url: https://web.archive.org/web/20220118181000id_/https://magic.wizards.com/en/articles/archive/mystery-art-descriptions-2-2007-12-13
-  captured_at: '2022-01-18 18:10:00+00'
-  template: drupal
   sha256: 53e27d84d97f23d77e8b88ca784fce862e205a92e120f8d781d9eefa889095ee
+- document_id: vw7fjjqb
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1481
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1481
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:52:03+00'
+  capture_id: 1857508
+  wayback_url: https://web.archive.org/web/20080503185203id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1481
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: vw7fjjqb
+  capture_id: 1857508
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1481
+  wayback_url: https://web.archive.org/web/20080503185203id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1481
+  captured_at: '2008-05-03 18:52:03+00'
+  template: classic_asp
+  sha256: 76f55cd54c7bb7146b8371ec5fa0318fc46b635106620015cd7681783bdd3690
 render_recovery:
 - code: unsupported_link
   element: a
@@ -63,10 +74,40 @@ render_recovery:
   - Card D
   - Card E
   occurrences: 5
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Mistbind_Clique')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Pollen_Lullaby')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Brion_Stoutarm')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Deeptread_Merrow')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Flamekin_Harbinger')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  occurrences: 1
 ---
 A card's art description is an all-important bit of text that tells the artist how to illustrate the card. It's like a bridge between the mechanics of the card and the flavor of the setting—it expresses the creative concept behind the spell in visual terms.
 
-Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last time](/en/articles/arcana/2007/10-18-mystery-art-descriptions-2), we're going to leave it up to you to figure out what cards they're for! Click the links at the bottom of the page if you're stumped.
+Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last time](/en/articles/arcana/2007/10-18-mystery-art-descriptions), we're going to leave it up to you to figure out what cards they're for! Click the links at the bottom of the page if you're stumped.
 
 ### Card A
 
@@ -104,14 +145,15 @@ Today we take a look at a few art descriptions of *Lorwyn* cards. But like [last
 
 ### Answers
 
-Card A | Card B | Card C | Card D | Card E
+Card A | Card B | Card C | Card D | Card E\
 
-![Mistbind Clique](https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg)
 
-![Pollen Lullaby](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pollen+Lullaby)
+<figure class="card-frame"><a><img alt="Mistbind Clique" src="https://i.ormos.uk/d7/d9/d7d915fa9b8f6bd09dc68e7725c600305c83e40f9f19fe4a689282013506aa79.jpg"></a></figure>
 
-![Brion Stoutarm](https://i.ormos.uk/21/90/21904926fc1116ab0bc20bcabd274d64f54467f30c5697660eb2ac3524f34de4.jpg)
+<figure class="card-frame"><a><img alt="Pollen Lullaby" src="https://i.ormos.uk/96/aa/96aab90fe249c78c9786af1b3c50b941f55e8feeb7b8b6bb5998975943c3f202.jpg"></a></figure>
 
-![Deeptread Merrow](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deeptread+Merrow)
+<figure class="card-frame"><a><img alt="Brion Stoutarm" src="https://i.ormos.uk/67/57/67570ac167c03d68f9754f821abaf036ce3f1a3a530b561934c12eaf82e326c8.jpg"></a></figure>
 
-![Flamekin Harbinger](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Harbinger)
+<figure class="card-frame"><a><img alt="Deeptread Merrow" src="http://www.wizards.com/global/images/magic/general/Deeptread_Merrow.jpg"></a></figure>
+
+<figure class="card-frame"><a><img alt="Flamekin Harbinger" src="https://i.ormos.uk/96/12/9612daf9c0d6376e32a20c26e5b4cd3310e0e6c356896e8a017d58f7885f2a6a.jpg"></a></figure>

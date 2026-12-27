@@ -8,8 +8,8 @@ published: '2013-08-21'
 column_slug: makingmagic
 column: Making Magic
 authors:
-- slug: wizardsofthecoast
-  name: Wizards of the Coast
+- slug: the-magic-creative-team-8678250e
+  name: The Magic Creative Team
 detected_lang: en
 metadata_evidence:
   title:
@@ -27,12 +27,12 @@ metadata_evidence:
     captured_at: '2024-05-18 03:45:18+00'
     rule: jsonld.date_published
   authors:
-    page_key: magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+    page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c
     lang_detected: en
-    capture_id: 228489
-    url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
-    captured_at: '2024-05-18 03:45:18+00'
-    rule: jsonld.author
+    capture_id: 596382
+    url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c
+    captured_at: '2014-04-12 22:15:40+00'
+    rule: aspx.byline
   column:
     page_key: magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
     lang_detected: en
@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2024-05-18 03:45:18+00'
     rule: url.article_section
     registry_match: registry.separator_and_case
+  duplicate_sources:
+  - fqbe6gx6
 sources:
 - document_id: 66ewnb1n
   url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
@@ -50,15 +52,40 @@ sources:
   captured_at: '2024-05-18 03:45:18+00'
   capture_id: 228489
   wayback_url: https://web.archive.org/web/20240518034518id_/https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 66ewnb1n
-  capture_id: 228489
-  url: https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
-  wayback_url: https://web.archive.org/web/20240518034518id_/https://magic.wizards.com/en/news/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
-  captured_at: '2024-05-18 03:45:18+00'
-  template: contentful
   sha256: a564c105084086b48412d2a4ba2f0fad93f1057a2e0e8f58bb65459132bd7cad
+- document_id: fqbe6gx6
+  url: https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+  page_key: magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+  lang: en
+  template: drupal
+  captured_at: '2022-08-13 18:12:28+00'
+  capture_id: 904456
+  wayback_url: https://web.archive.org/web/20220813181228id_/https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+- document_id: fqbe6gx6
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c
+  lang: en
+  template: aspx
+  captured_at: '2014-04-12 22:15:40+00'
+  capture_id: 596382
+  wayback_url: https://web.archive.org/web/20140412221540id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c
+- document_id: fqbe6gx6
+  url: https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-1-2013-08-21
+  page_key: magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-1-2013-08-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 04:00:28+00'
+  capture_id: 656508
+  wayback_url: https://web.archive.org/web/20220123040028id_/https://magic.wizards.com/en/articles/archive/feature/planeswalkers-guide-theros-part-1-2013-08-21
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: fqbe6gx6
+  capture_id: 904456
+  url: https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+  wayback_url: https://web.archive.org/web/20220813181228id_/https://magic.wizards.com/en/articles/archive/making-magic/planeswalkers-guide-theros-part-1-2013-08-21
+  captured_at: '2022-08-13 18:12:28+00'
+  template: drupal
+  sha256: 54657f8f8a35dce64ab18870d418da1ef92ed2430787adbb9d407796d8a75ef9
 render_recovery: []
 ---
 ![](https://i.ormos.uk/fa/ba/fabafc9da4d52236b57b519900c2670ba01b4549bbd7e9cac7715c53fc96b6be.png)

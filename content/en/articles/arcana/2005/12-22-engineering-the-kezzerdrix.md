@@ -75,7 +75,7 @@ render_recovery:
 
 * * *
 
-From the depths of the **Magic: The Gathering** marketing archives comes another classic **Magic** TV commercial! Last December we showed you [Orgg vs. Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting-2); today we revisit another one.
+From the depths of the **Magic: The Gathering** marketing archives comes another classic **Magic** TV commercial! Last December we showed you [Orgg vs. Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting); today we revisit another one.
 
 You might have seen this spot that showcases the very special design process that led to the Kezzerdrix (7.2 MB Zipped MOV). Enjoy.
 

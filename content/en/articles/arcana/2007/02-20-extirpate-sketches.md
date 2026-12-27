@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-24 23:42:51+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - evt68arq
 sources:
 - document_id: c46f1dyj
   url: https://magic.wizards.com/en/articles/archive/arcana/extirpate-sketches-2007-02-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-24 23:42:51+00'
   capture_id: 162977
   wayback_url: https://web.archive.org/web/20220524234251id_/https://magic.wizards.com/en/articles/archive/arcana/extirpate-sketches-2007-02-20
-source_selection: The catalog's primary source rendered.
+- document_id: evt68arq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1274
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1274
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:38:13+00'
+  capture_id: 1852648
+  wayback_url: https://web.archive.org/web/20080503183813id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1274
+  sha256: 5e1a35ed6717b23f94951d83042f68c948e1918ed75fc11819fe2a940adb8241
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: c46f1dyj
   capture_id: 162977
@@ -79,7 +90,7 @@ However, the card art still contains a hint of the card's earlier persona. The v
 
 In the sketch, a mysterious face fixes its gaze at the viewer. See how the eyes are highlighted while the rest of the face is in shadow? A reference to [Word of Command](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command).
 
-As [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) took on its new rules text, it gained the split second mechanic, which has a distinctive "jump cut" [visual cue](/en/articles/arcana/2006/10-09-split-second-visual-cue-2) in card art.
+As [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) took on its new rules text, it gained the split second mechanic, which has a distinctive "jump cut" [visual cue](/en/articles/arcana/2006/10-09-split-second-visual-cue) in card art.
 
 <table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/90/f5/90f51964945019e41d6758219f2cc42c756a1558b11e393c724abae06a8a1eff.jpg"><i></i></td></tr><tr><td>&#10;						<p><i><a href="https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate">Extirpate</a> sketch by Jon Foster</i></p>&#10;					</td></tr></tbody></table>
 

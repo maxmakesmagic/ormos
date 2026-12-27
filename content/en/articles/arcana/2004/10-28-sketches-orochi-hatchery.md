@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:18:28+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - k1h3gvkv
 sources:
 - document_id: 6fxhbqt2
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/680
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:18:28+00'
   capture_id: 1901842
   wayback_url: https://web.archive.org/web/20080503201828id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/680
-source_selection: The catalog's primary source rendered.
+- document_id: k1h3gvkv
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-orochi-hatchery-2004-10-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-orochi-hatchery-2004-10-28
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 15:02:08+00'
+  capture_id: 213308
+  wayback_url: https://web.archive.org/web/20220630150208id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-orochi-hatchery-2004-10-28
+  sha256: 2649ca48d1663e6452e861a445b9ab8a443377245673e999dc2287772275e51b
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6fxhbqt2
   capture_id: 1901842
@@ -119,17 +130,17 @@ render_recovery:
 ---
 * * *
 
-Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **Orochi Hatchery** by veteran **Magic** artist Alex Horley-Orlandelli. Let's look behind the scenes of the creation of that piece. But first, some background on Alex's previous work.
+Welcome to another edition of [Sketches](https://web.archive.org/web/20080520181337/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! *Champions of Kamigawa's* **[Orochi Hatchery](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery)** by veteran **Magic** artist Alex Horley-Orlandelli. Let's look behind the scenes of the creation of that piece. But first, some background on Alex's previous work.
 
 ![Alex Horley-Orlandelli card fan](https://i.ormos.uk/54/57/54573da4ca33c4bf3c414f7384ec013bb2bfd90d51b5c1b4e6602ad36e30c18d.jpg "Alex Horley-Orlandelli card fan")
 
 ### Artist Portfolio
 
-Alex Horley-Orlandelli is a prolific fantasy/horror and comic artist who has contributed 40+ pieces of **Magic** card art since *Apocalypse*. You can see his work on such cards as Quicksilver Dagger, Cephalid Vandal, Decree of Savagery, Nantuko Vigilante, Grafted Wargear, and Myr Incubator, among many others.
+Alex Horley-Orlandelli is a prolific fantasy/horror and comic artist who has contributed 40+ pieces of **Magic** card art since *Apocalypse*. You can see his work on such cards as [Quicksilver Dagger](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dagger), [Cephalid Vandal](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cephalid+Vandal), [Decree of Savagery](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Savagery), [Nantuko Vigilante](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Vigilante), [Grafted Wargear](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear), and [Myr Incubator](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Incubator), among many others.
 
 ### Art Description
 
-The first step of the creation of a card's art is its art description. The art description tells the artist what the card will do, what its flavor is, and what the mood of the illustration should be. Here were the instructions given to Alex for Orochi Hatchery (called "Orochi Incubator" during playtest):
+The first step of the creation of a card's art is its art description. The art description tells the artist what the card will do, what its flavor is, and what the mood of the illustration should be. Here were the instructions given to Alex for [Orochi Hatchery](https://web.archive.org/web/20041028000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Hatchery) (called "Orochi Incubator" during playtest):
 
 >  *Color: (artifact)  
 >  Location: Snakefolk village  

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-28 21:06:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 60rhr340
 sources:
 - document_id: 20qkmx7f
   url: https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-game-fame-nov-14-2009-11-10
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-28 21:06:44+00'
   capture_id: 621972
   wayback_url: https://web.archive.org/web/20211128210644id_/https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-game-fame-nov-14-2009-11-10
-source_selection: The catalog's primary source rendered.
+- document_id: 60rhr340
+  url: https://magic.wizards.com/en/articles/archive/duels-planeswalkers-game-fame-nov-14-2014-02-13
+  page_key: magic.wizards.com/en/articles/archive/duels-planeswalkers-game-fame-nov-14-2014-02-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-27 20:58:13+00'
+  capture_id: 304857
+  wayback_url: https://web.archive.org/web/20211027205813id_/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-game-fame-nov-14-2014-02-13
+  sha256: c269cad97195111a8181fa741a953df4f501f4905c783b78ba671bd026e69aaf
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 20qkmx7f
   capture_id: 621972

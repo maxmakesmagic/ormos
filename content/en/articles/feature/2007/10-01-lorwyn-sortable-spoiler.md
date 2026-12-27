@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-06 08:56:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - s16vc5j1
 sources:
 - document_id: 9yey2hkx
   url: https://magic.wizards.com/en/articles/archive/feature/lorwyn-sortable-spoiler-2007-10-01
@@ -50,7 +52,24 @@ sources:
   captured_at: '2022-08-06 08:56:09+00'
   capture_id: 641011
   wayback_url: https://web.archive.org/web/20220806085609id_/https://magic.wizards.com/en/articles/archive/feature/lorwyn-sortable-spoiler-2007-10-01
-source_selection: The catalog's primary source rendered.
+- document_id: s16vc5j1
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/425&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/425
+  lang: en
+  template: aspx
+  captured_at: '2009-06-03 17:07:19+00'
+  capture_id: 257765
+  wayback_url: https://web.archive.org/web/20090603170719id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/425&print=true
+  sha256: 270fd4efec1a28fc6d75a5378cc98079675fd3808aa67867e7656ec5a454059c
+- document_id: s16vc5j1
+  url: http://www.wizards.com/default.asp?x=mtgcom/feature/425
+  page_key: wizards.com/default.asp?x=mtgcom/feature/425
+  lang: en
+  template: classic_asp
+  captured_at: '2008-04-28 07:55:42+00'
+  capture_id: 2019155
+  wayback_url: https://web.archive.org/web/20080428075542id_/http://www.wizards.com/default.asp?x=mtgcom/feature/425
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9yey2hkx
   capture_id: 641011

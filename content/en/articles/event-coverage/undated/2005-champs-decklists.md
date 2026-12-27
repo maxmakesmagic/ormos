@@ -65,7 +65,7 @@ As an added bonus, all the decklists are provided as ***Magic** Online* deck fil
 *   [Alaska](/en/articles/event-coverage/2005/10-25-2005-champs-decklists-alaska) | 1st Place: Mathew Jones
 *   [Arkansas](/en/articles/event-coverage/2005/10-24-2005-champs-decklists-arkansas) | 1st Place: Brian King
 *   [California](/en/articles/event-coverage/2005/10-25-2005-champs-decklists-california) | 1st Place: Luis Scott Vargas
-*   [Colorado](/en/articles/event-coverage/2005/10-24-2005-champs-decklists-colorado-2) | 1st Place: Todd Brewick
+*   [Colorado](/en/articles/event-coverage/2005/10-24-2005-champs-decklists-colorado) | 1st Place: Todd Brewick
 *   [Connecticut](/en/articles/event-coverage/2005/10-27-2005-champs-decklists-connecticut) | 1st Place: Nick Cogley
 *   [Delaware](/en/articles/event-coverage/2005/10-24-2005-champs-decklists-delaware) | 1st Place: Thomas Evaristo
 *   [Florida](/en/articles/event-coverage/2005/10-24-2005-champs-decklists-florida) | 1st Place: Robert Capalbo

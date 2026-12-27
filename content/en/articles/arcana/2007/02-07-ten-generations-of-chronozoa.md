@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-27 12:45:44+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - hsvbfygv
 sources:
 - document_id: 10dzmhak
   url: https://magic.wizards.com/en/articles/archive/arcana/ten-generations-chronozoa-2007-02-07
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-27 12:45:44+00'
   capture_id: 215834
   wayback_url: https://web.archive.org/web/20211127124544id_/https://magic.wizards.com/en/articles/archive/arcana/ten-generations-chronozoa-2007-02-07
-source_selection: The catalog's primary source rendered.
+- document_id: hsvbfygv
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1265
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1265
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:13:21+00'
+  capture_id: 1852433
+  wayback_url: https://web.archive.org/web/20080503181321id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1265
+  sha256: d08794921a46f146578fd07a7b32faf9e0fa79c66994d80ebe94a076e9f7c59c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 10dzmhak
   capture_id: 215834

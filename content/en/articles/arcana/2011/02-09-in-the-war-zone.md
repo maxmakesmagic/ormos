@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-09-26 23:14:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - yppxhz6p
 sources:
 - document_id: xp71m55b
   url: https://magic.wizards.com/en/articles/archive/arcana/war-zone-2011-02-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-09-26 23:14:17+00'
   capture_id: 218945
   wayback_url: https://web.archive.org/web/20220926231417id_/https://magic.wizards.com/en/articles/archive/arcana/war-zone-2011-02-09
-source_selection: The catalog's primary source rendered.
+- document_id: yppxhz6p
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/643
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/643
+  lang: en
+  template: aspx
+  captured_at: '2011-04-23 22:37:42+00'
+  capture_id: 370271
+  wayback_url: https://web.archive.org/web/20110423223742id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/643
+  sha256: 4e3a3bcae21ea4ff5f90c3fd33e3b86324a0ce17ef156714bc085ccda0ce87f3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: xp71m55b
   capture_id: 218945

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-06 17:18:39+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - s1tqe5xm
 sources:
 - document_id: f8ejpsdm
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-endless-ranks-dead-2011-09-09
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-06 17:18:39+00'
   capture_id: 219508
   wayback_url: https://web.archive.org/web/20220706171839id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-endless-ranks-dead-2011-09-09
-source_selection: The catalog's primary source rendered.
+- document_id: s1tqe5xm
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/795
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/795
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:01:40+00'
+  capture_id: 374703
+  wayback_url: https://web.archive.org/web/20130905210140id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/795
+  sha256: a9ba47c0cb8258c54f1941725248b3adab27cf0c318c0a5fcf3bb1b561dcd344
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: f8ejpsdm
   capture_id: 219508

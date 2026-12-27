@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-3
     captured_at: '2022-05-17 08:56:42+00'
     rule: meta.og_title
+  duplicate_sources:
+  - 6akh22dh
 sources:
 - document_id: 3ghm002z
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-3
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-17 08:56:42+00'
   capture_id: 505290
   wayback_url: https://web.archive.org/web/20220517085642id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-3
-source_selection: The catalog's primary source rendered.
+- document_id: 6akh22dh
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-8
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-8
+  lang: nl
+  template: drupal
+  captured_at: '2022-05-25 14:07:31+00'
+  capture_id: 505296
+  wayback_url: https://web.archive.org/web/20220525140731id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-13-standings-2000-01-01-8
+  sha256: 3b79ef39f35112aa25ff5dd4bcc6b2a5e4cca8810aa4351b980c5319c4e133c0
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3ghm002z
   capture_id: 505290

@@ -123,7 +123,7 @@ Before a the first game against an opponent, you must reset your deck to the ori
 
 **A:** You are allowed to use Alpha cards in tournaments as long as they are indistinguishable from the other cards in your deck, this is accomplished by using opaque card sleeves so you can't see the back of the cards. If you're using transparent sleeves, or no sleeves at all, you can only play Alpha cards if *all* your cards are from Alpha.
 
-Alpha cards, from the first edition of **Magic**, have slightly rounder corners than all the later editions, you can see the difference in this edition of [**Magic** Arcana](/en/articles/arcana/2002/10-04-alpha-oops-vii-2).
+Alpha cards, from the first edition of **Magic**, have slightly rounder corners than all the later editions, you can see the difference in this edition of [**Magic** Arcana](/en/articles/arcana/2002/10-04-alpha-oops-vii).
 
 **Q:** I have **[Culling Scales](https://web.archive.org/web/20040110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales)** in play, it's the only non-land permanent in play at the beginning of my upkeep. Do I have to destroy it? If not, is **[Culling Scales](https://web.archive.org/web/20040110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+Scales)**' ability optional?
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-27 19:14:39+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zngcsapq
 sources:
 - document_id: 1fnb54eb
   url: https://magic.wizards.com/en/articles/archive/arcana/sideboard-46-2003-05-07
@@ -50,18 +52,35 @@ sources:
   captured_at: '2022-07-27 19:14:39+00'
   capture_id: 193509
   wayback_url: https://web.archive.org/web/20220727191439id_/https://magic.wizards.com/en/articles/archive/arcana/sideboard-46-2003-05-07
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1fnb54eb
-  capture_id: 193509
-  url: https://magic.wizards.com/en/articles/archive/arcana/sideboard-46-2003-05-07
-  wayback_url: https://web.archive.org/web/20220727191439id_/https://magic.wizards.com/en/articles/archive/arcana/sideboard-46-2003-05-07
-  captured_at: '2022-07-27 19:14:39+00'
-  template: drupal
   sha256: 103abf2ae02df3c8e1dad11c8af30a21eadc7729868ca6c2faca342d437eaba3
-render_recovery: []
+- document_id: zngcsapq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/341
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/341
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:12:07+00'
+  capture_id: 1876889
+  wayback_url: https://web.archive.org/web/20080503191207id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/341
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: zngcsapq
+  capture_id: 1876889
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/341
+  wayback_url: https://web.archive.org/web/20080503191207id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/341
+  captured_at: '2008-05-03 19:12:07+00'
+  template: classic_asp
+  sha256: a7bd573e2672cb4889daaf5501d17863f79c315c584c67cb2186732bec920f45
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Forgotten_Ancient')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Forgotten Ancient
+  occurrences: 1
 ---
-[](https://web.archive.org/web/20030507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_arcana_341_pic2_en.jpg)
+[![Click to enlarge](https://i.ormos.uk/14/d1/14d1160902b7abf4bbee3d75950731a8e59d6fcf361c1759b8ee8fb464977275.jpg)](https://web.archive.org/web/20030507000000/http://www.wizards.com/leaving.asp?url=/global/images/mtgcom_arcana_341_pic2_en.jpg&origin=mtgcom_arcana_341)
 
 *Sideboard Magazine* #46 will be available soon!
 

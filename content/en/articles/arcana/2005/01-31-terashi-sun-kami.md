@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:23:29+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - gfm60frc
 sources:
 - document_id: bzc3nksg
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/746
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:23:29+00'
   capture_id: 1904018
   wayback_url: https://web.archive.org/web/20080503202329id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/746
-source_selection: The catalog's primary source rendered.
+- document_id: gfm60frc
+  url: https://magic.wizards.com/en/articles/archive/arcana/terashi-sun-kami-2005-01-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/terashi-sun-kami-2005-01-31
+  lang: en
+  template: drupal
+  captured_at: '2022-06-30 04:01:09+00'
+  capture_id: 215893
+  wayback_url: https://web.archive.org/web/20220630040109id_/https://magic.wizards.com/en/articles/archive/arcana/terashi-sun-kami-2005-01-31
+  sha256: 72ea77b7f73add0a1f91e68bffb285732cccba4344e72e6de2b97917700720ac
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bzc3nksg
   capture_id: 1904018

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-01-23 10:32:47+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - n90avrc0
 sources:
 - document_id: 5reyhfp6
   url: https://magic.wizards.com/en/articles/archive/arcana/sweepstakes-official-rules-2006-05-24
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-01-23 10:32:47+00'
   capture_id: 215618
   wayback_url: https://web.archive.org/web/20220123103247id_/https://magic.wizards.com/en/articles/archive/arcana/sweepstakes-official-rules-2006-05-24
-source_selection: The catalog's primary source rendered.
+- document_id: n90avrc0
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/charlestonpromorules
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/charlestonpromorules
+  lang: en
+  template: classic_asp
+  captured_at: '2006-06-14 09:54:56+00'
+  capture_id: 1908850
+  wayback_url: https://web.archive.org/web/20060614095456id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/charlestonpromorules
+  sha256: 53d3aa4d3a8726aafeeec030421691da6d4dda8c7ce747fc6b145c8e226895f7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5reyhfp6
   capture_id: 215618

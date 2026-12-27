@@ -43,6 +43,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-dominaria-united
     captured_at: '2022-11-09 18:53:27+00'
     rule: url.article_section
+  duplicate_sources:
+  - xet59w0c
 sources:
 - document_id: jha2d5ty
   url: https://magic.wizards.com/en/articles/archive/magic-digital/mtg-arena-state-game-dominaria-united
@@ -60,7 +62,16 @@ sources:
   captured_at: '2022-09-01 11:28:44+00'
   capture_id: 769513
   wayback_url: https://web.archive.org/web/20220901112844id_/https://magic.wizards.com//en/articles/archive/magic-digital/mtg-arena-state-game-dominaria-united
-source_selection: The catalog's primary source rendered.
+- document_id: xet59w0c
+  url: https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-dominaria-united
+  page_key: magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-dominaria-united
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 01:34:01+00'
+  capture_id: 239545
+  wayback_url: https://web.archive.org/web/20240518013401id_/https://magic.wizards.com/en/news/mtg-arena/mtg-arena-state-game-dominaria-united
+  sha256: e143f2b1001ba2b072dfeaca57e94d39c7794935ff4f97d3e98ee9793b6a09d6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: jha2d5ty
   capture_id: 769517

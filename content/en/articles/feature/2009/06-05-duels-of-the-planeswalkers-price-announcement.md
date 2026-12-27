@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-28 21:53:09+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - cthvwp6a
 sources:
 - document_id: 642dw4sp
   url: https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-price-announcement-2009-06-05
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-28 21:53:09+00'
   capture_id: 621976
   wayback_url: https://web.archive.org/web/20211128215309id_/https://magic.wizards.com/en/articles/archive/feature/duels-planeswalkers-price-announcement-2009-06-05
-source_selection: The catalog's primary source rendered.
+- document_id: cthvwp6a
+  url: https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/060509a&print=true
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/060509a
+  lang: en
+  template: aspx
+  captured_at: '2013-06-28 13:29:49+00'
+  capture_id: 233185
+  wayback_url: https://web.archive.org/web/20130628132949id_/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/060509a&print=true
+  sha256: 6657ad471a0c976901f7d0fa907ba22c0ccb10e7d19b4e8013a0a9005b9da33d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 642dw4sp
   capture_id: 621976

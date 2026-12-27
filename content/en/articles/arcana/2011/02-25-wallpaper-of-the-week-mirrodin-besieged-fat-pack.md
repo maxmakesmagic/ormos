@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 22:10:44+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - rwcpjchb
 sources:
 - document_id: 1vywc0ep
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/655
@@ -50,26 +52,31 @@ sources:
   captured_at: '2013-09-05 22:10:44+00'
   capture_id: 370584
   wayback_url: https://web.archive.org/web/20130905221044id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/655
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1vywc0ep
-  capture_id: 370584
-  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/655
-  wayback_url: https://web.archive.org/web/20130905221044id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/655
-  captured_at: '2013-09-05 22:10:44+00'
-  template: aspx
   sha256: e6dc25268d1e474f863ce5f35e7ca6ed923e0ab4e58264e7d72341804635804a
+- document_id: rwcpjchb
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-mirrodin-besieged-fat-pack-2011-02-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-mirrodin-besieged-fat-pack-2011-02-25
+  lang: en
+  template: drupal
+  captured_at: '2022-08-10 01:43:09+00'
+  capture_id: 219636
+  wayback_url: https://web.archive.org/web/20220810014309id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-mirrodin-besieged-fat-pack-2011-02-25
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: rwcpjchb
+  capture_id: 219636
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-mirrodin-besieged-fat-pack-2011-02-25
+  wayback_url: https://web.archive.org/web/20220810014309id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-mirrodin-besieged-fat-pack-2011-02-25
+  captured_at: '2022-08-10 01:43:09+00'
+  template: drupal
+  sha256: 5d65093d0c378470571f5d6ab93b57227e0e89756dd72e705ee85f2529524b2d
 render_recovery: []
 ---
-This week's wallpaper features Karl Kopinski's Fat Pack artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20130620142517/http://www.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+This week's wallpaper features Karl Kopinski's Fat Pack artwork from [*Mirrodin Besieged*](https://web.archive.org/web/20110225000000/http://archive.wizards.com/magic/tcg/Products.aspx?x=mtg/tcg/products/mirrodinbesieged). Enjoy.
+
+<table><tbody><tr><td>&#10;						<a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">&#10;							<img alt="Mirrodin Besieged Fat Pack" src="https://i.ormos.uk/66/6c/666c722f19e3fb307db54d86bfd3e78d1837a3cf581814b938fd3178c80cce44.jpg"></a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsfatpack_1024x768.jpg">1024x768 pixels</a>&#10;						<br><a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">1280x960 pixels</a>&#10;						<br><a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsfatpack_1280x1024.jpg">1280x1024 pixels</a>&#10;						<br><a href="https://i.ormos.uk/fb/16/fb163860408581187d47e1646409a8a873df22bf4528f456795496cb1ae5684f.jpg">2560x1600 pixels</a>&#10;						<br><a href="https://i.ormos.uk/85/78/8578ffb19610bbbd67d36ee94e6f62dc82a3bc74285755b08739a0eae5d000c8.jpg">320x480 pixels (iPhone)</a>&#10;					</td>&#10;				</tr></tbody></table>
 
   
-
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">&#10;        <img alt="Mirrodin Besieged Fat Pack" src="https://i.ormos.uk/66/6c/666c722f19e3fb307db54d86bfd3e78d1837a3cf581814b938fd3178c80cce44.jpg" title="Mirrodin Besieged Fat Pack">&#10;      </a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsfatpack_1024x768.jpg">1024x768 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/e5/24/e52442494c259be790184d349500ac2985eba629d80d3250d3d5410178e3b1f3.jpg">1280x960 pixels</a>&#10;      <br>&#10;      <a href="http://media.wizards.com/images/magic/daily/wallpapers/wp_mbsfatpack_1280x1024.jpg">1280x1024 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/fb/16/fb163860408581187d47e1646409a8a873df22bf4528f456795496cb1ae5684f.jpg">2560x1600 pixels</a>&#10;      <br>&#10;      <a href="https://i.ormos.uk/85/78/8578ffb19610bbbd67d36ee94e6f62dc82a3bc74285755b08739a0eae5d000c8.jpg">320x480 pixels (iPhone)</a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
-
-  
   
 
-[See past Wallpapers of the Week](https://web.archive.org/web/20130916111646/http://www.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers) 
-
-* * *
+[See past Wallpapers of the Week](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23)

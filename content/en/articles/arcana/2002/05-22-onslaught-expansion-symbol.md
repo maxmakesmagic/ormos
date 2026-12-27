@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:18:50+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - mrf8ger7
 sources:
 - document_id: f7pvqxw4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/100
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:18:50+00'
   capture_id: 1847766
   wayback_url: https://web.archive.org/web/20080503181850id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/100
-source_selection: The catalog's primary source rendered.
+- document_id: mrf8ger7
+  url: https://magic.wizards.com/en/articles/archive/arcana/onslaught-expansion-symbol-2002-05-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/onslaught-expansion-symbol-2002-05-22
+  lang: en
+  template: drupal
+  captured_at: '2021-11-28 07:12:04+00'
+  capture_id: 186352
+  wayback_url: https://web.archive.org/web/20211128071204id_/https://magic.wizards.com/en/articles/archive/arcana/onslaught-expansion-symbol-2002-05-22
+  sha256: 0916e8297bb252acb58461fc12b6dd4df011edbd1c183237496be3c12db891c8
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: f7pvqxw4
   capture_id: 1847766

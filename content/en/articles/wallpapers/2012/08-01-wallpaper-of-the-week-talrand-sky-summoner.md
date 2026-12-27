@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-talrand-sky-summoner-2012-08-01
     captured_at: '2022-01-19 17:21:50+00'
     rule: url.article_section
+  duplicate_sources:
+  - djbcyv5v
 sources:
 - document_id: 4zkeg2np
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-talrand-sky-summoner-2012-08-01
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-19 17:21:50+00'
   capture_id: 1230996
   wayback_url: https://web.archive.org/web/20220119172150id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-talrand-sky-summoner-2012-08-01
-source_selection: The catalog's primary source rendered.
+- document_id: djbcyv5v
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1028
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1028
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 20:05:11+00'
+  capture_id: 319814
+  wayback_url: https://web.archive.org/web/20130905200511id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1028
+  sha256: a3b481189888e318db598c4d590f2e382ace61cc1488f6dff7294e57e60358ec
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4zkeg2np
   capture_id: 1230996

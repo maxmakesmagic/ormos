@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:45:06+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - t6vrzja6
 sources:
 - document_id: g1bb6cw4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/138
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:45:06+00'
   capture_id: 1855515
   wayback_url: https://web.archive.org/web/20080503184506id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/138
-source_selection: The catalog's primary source rendered.
+- document_id: t6vrzja6
+  url: https://magic.wizards.com/en/articles/archive/arcana/not-quite-real-2002-07-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/not-quite-real-2002-07-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 07:46:52+00'
+  capture_id: 186180
+  wayback_url: https://web.archive.org/web/20211016074652id_/https://magic.wizards.com/en/articles/archive/arcana/not-quite-real-2002-07-15
+  sha256: d07307b9b8cddb161029d96e9be5f403ff3f0da488413936d1b4fe0c2264c8f2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: g1bb6cw4
   capture_id: 1855515
@@ -91,4 +102,4 @@ While a large percentage of cards in Alpha remained unchanged from how they were
 
 ![Dwarves, Superhero, Ecoshift](https://i.ormos.uk/f6/30/f6301d9313f5e0016103a7c58a7ac0a955442909ba414178de4bd8557d977317.jpg)
 
-Dwarves was kind of like a red Bog Rats, and was replaced by Dwarven Warriors, a creature proficient in making others unblockable as opposed to itself. Superhero was deemed way out of flavor for white, even then, and was more than likely morphed into Northern Paladin. And Ecoshift was a wacky card that randomly redistributed all the lands in play, but the switch was permanent, meaning you got to walk away with whatever lands ended up on your half when the game ended. Richard killed this card because it encouraged "hustling" by allowing you to pack your deck full of basic lands, swap them for more valuable lands, and then walk off with them.
+Dwarves was kind of like a red Bog Rats, and was replaced by [Dwarven Warriors](https://web.archive.org/web/20020715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Warriors), a creature proficient in making others unblockable as opposed to itself. Superhero was deemed way out of flavor for white, even then, and was more than likely morphed into [Northern Paladin](https://web.archive.org/web/20020715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Northern+Paladin). And Ecoshift was a wacky card that randomly redistributed all the lands in play, but the switch was permanent, meaning you got to walk away with whatever lands ended up on your half when the game ended. Richard killed this card because it encouraged "hustling" by allowing you to pack your deck full of basic lands, swap them for more valuable lands, and then walk off with them.

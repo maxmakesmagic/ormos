@@ -100,7 +100,7 @@ Ask Wizards is a weekly feature that allows you to ask us questions! If you'd li
 
  **A: Mike McArtor, copy editor for DailyMTG:** 
 
-Heliod wields Khrusor, the Sun Spear. Thassa carries Dekella, the one-time prize at the center of a maze (see [Part 1](/en/articles/feature/2013/11-13-the-sea-gods-labyrinth-part-1) and [Part 2](/en/articles/feature/2013/11-20-the-sea-gods-labyrinth-part-2) of an Uncharted Realms story about it). Erebos's powerful whip is named Mastix. The hammer that Purphoros wields is named Akmon. Nylea carries the bow, Ephixis. You can learn more about the weapons borne by the gods (and the gods themselves) in the "[Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2)." 
+Heliod wields Khrusor, the Sun Spear. Thassa carries Dekella, the one-time prize at the center of a maze (see [Part 1](/en/articles/feature/2013/11-13-the-sea-gods-labyrinth-part-1) and [Part 2](/en/articles/feature/2013/11-20-the-sea-gods-labyrinth-part-2) of an Uncharted Realms story about it). Erebos's powerful whip is named Mastix. The hammer that Purphoros wields is named Akmon. Nylea carries the bow, Ephixis. You can learn more about the weapons borne by the gods (and the gods themselves) in the "[Planeswalker's Guide to *Theros*, Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1)."
 
 Of course, *Born of the Gods* releases this week, and you can learn more about Ephara, Karametra, Mogis, Phenax, and Xenagos with the "[The Gods of *Born of the Gods*](/en/articles/magic-story/2014/01-28-the-gods-of-born-of-the-gods)" and the set's trailer, as well. 
 

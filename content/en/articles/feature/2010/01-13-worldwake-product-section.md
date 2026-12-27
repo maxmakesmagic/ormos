@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-19 13:21:02+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - z1bbvspn
 sources:
 - document_id: y1rpnjgb
   url: https://magic.wizards.com/en/articles/archive/feature/worldwake-product-section-2010-01-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-19 13:21:02+00'
   capture_id: 695749
   wayback_url: https://web.archive.org/web/20220519132102id_/https://magic.wizards.com/en/articles/archive/feature/worldwake-product-section-2010-01-13
-source_selection: The catalog's primary source rendered.
+- document_id: z1bbvspn
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/73b
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/73b
+  lang: en
+  template: aspx
+  captured_at: '2010-04-06 01:28:53+00'
+  capture_id: 603143
+  wayback_url: https://web.archive.org/web/20100406012853id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/73b
+  sha256: 42fba10cdf2c0afd27ca899c689a11dbaf982628882cd86f38999390273ed461
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: y1rpnjgb
   capture_id: 695749

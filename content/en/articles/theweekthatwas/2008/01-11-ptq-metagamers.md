@@ -180,7 +180,7 @@ Kentucky's Bluegrass Magic is quickly becoming a leading indicator in Constructe
 
 As you can imagine, this caused quite a buzz over the weekend and emails were flying about on various mailing lists about the New York results. Was it going to be like this all over the country? Would there be 192 [Tarmogoyf](https://web.archive.org/web/20080111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf)s in the six Top 8s? As reports began to trickle in from around the country, it became apparent that the local metagames were getting wildly different results than the New York tournament, with fewer copies of the Doran deck in the Top 8 of the other five North American events than were in the Top 8 of New York. What was also apparent that there was some pretty amazing national networking going on with some of the younger PTQ players hungry to participate in their first Pro Tour.
 
-While the [PTQ Top 8 decklist page](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists-2) is not updated until Wednesday each week (and I am sure the tech starved among you descend upon it almost immediately after it goes live), that was not good enough for Gavin Verhey and Asher Hecht. By Sunday evening I had the following scouting report blinking from my inbox from Gavin (I have included links to each individual result so you can see how close this info was, as of Sunday evening):
+While the [PTQ Top 8 decklist page](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists) is not updated until Wednesday each week (and I am sure the tech starved among you descend upon it almost immediately after it goes live), that was not good enough for Gavin Verhey and Asher Hecht. By Sunday evening I had the following scouting report blinking from my inbox from Gavin (I have included links to each individual result so you can see how close this info was, as of Sunday evening):
 
 ![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 
@@ -241,7 +241,7 @@ As Asher has watched a close friend elevate his game to the next level, it has s
 
 Are you ready to roll up your sleeves and dive into the Extended metagame? Here are a few links you should check out on **Magicthegathering.com**:
 
-*   [Hollywood PTQ Season Top 8 Decklists](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists-2)
+*   [Hollywood PTQ Season Top 8 Decklists](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists)
 *   [Pro Tour–Valencia Day Two Decklists](/en/articles/event-coverage/2007/10-14-day-two-decklists)
 *   [Gatherer: Legal Cards in Extended](https://web.archive.org/web/20080111000000/http://ww2.wizards.com/gatherer/index.aspx?term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Extended)
 *   [Forum: Extended Format](http://forums.gleemax.com/forumdisplay.php?f=158)

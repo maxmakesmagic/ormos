@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *This Arcana originally appeared on October 18, 2012.* 
 
-Two weeks ago, we [showed you the winners](/en/articles/arcana/2012/10-05-coloring-contest-winners-2) of the PAX Prime Coloring Contest. But we didn't show you the whole coloring book!
+Two weeks ago, we [showed you the winners](/en/articles/arcana/2012/10-05-coloring-contest-winners) of the PAX Prime Coloring Contest. But we didn't show you the whole coloring book!
 
 ![](https://i.ormos.uk/8d/a4/8da472ec897fa10cc65bfa046509e7c75779b76e793ac714bc5fda897acd3f23.jpg) 
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-19 07:19:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wc1nff9h
 sources:
 - document_id: g0g5n3nt
   url: https://magic.wizards.com/en/articles/archive/arcana/walking-planes-grand-prix-atlanta-2012-07-13
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-19 07:19:08+00'
   capture_id: 218212
   wayback_url: https://web.archive.org/web/20220819071908id_/https://magic.wizards.com/en/articles/archive/arcana/walking-planes-grand-prix-atlanta-2012-07-13
-source_selection: The catalog's primary source rendered.
+- document_id: wc1nff9h
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1015
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1015
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 22:59:46+00'
+  capture_id: 332166
+  wayback_url: https://web.archive.org/web/20130519225946id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1015
+  sha256: ce7fb2a878a552c7402bd6f181668d05b491bac2cb345a0ab77620dce7fb7ca1
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: g0g5n3nt
   capture_id: 218212

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-17 13:50:30+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 3j7ge504
 sources:
 - document_id: 05b5r9gc
   url: http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/95
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-17 13:50:30+00'
   capture_id: 378341
   wayback_url: https://web.archive.org/web/20100117135030id_/http://wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/95
-source_selection: The catalog's primary source rendered.
+- document_id: 3j7ge504
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-shadowmoor-lands-widescreen-2009-01-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-shadowmoor-lands-widescreen-2009-01-02
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 14:26:29+00'
+  capture_id: 219682
+  wayback_url: https://web.archive.org/web/20220702142629id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-shadowmoor-lands-widescreen-2009-01-02
+  sha256: 463d69314f93db9f8c7ab24df61fb89147abf478885797f4861b3fbe05df6853
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 05b5r9gc
   capture_id: 378341

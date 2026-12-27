@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-02-09 22:36:08+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - g6c6m2eb
 sources:
 - document_id: 5qv2t8gr
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/289
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:07:11+00'
   capture_id: 1872359
   wayback_url: https://web.archive.org/web/20080503190711id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/289
-source_selection: The catalog's primary source rendered.
+- document_id: g6c6m2eb
+  url: https://magic.wizards.com/en/articles/archive/arcana/2003-arena-lands-2003-02-18
+  page_key: magic.wizards.com/en/articles/archive/arcana/2003-arena-lands-2003-02-18
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 09:14:57+00'
+  capture_id: 146346
+  wayback_url: https://web.archive.org/web/20221005091457id_/https://magic.wizards.com/en/articles/archive/arcana/2003-arena-lands-2003-02-18
+  sha256: 0e57747c98b8600954a6eabfd7a4c2a6fb0e64349d45c1b2407c6411d1d5c7f2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 5qv2t8gr
   capture_id: 751921

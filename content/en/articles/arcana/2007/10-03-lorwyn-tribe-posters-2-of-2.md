@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:48:02+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - p1yyke14
 sources:
 - document_id: 79d6gfwe
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1432
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:48:02+00'
   capture_id: 1856516
   wayback_url: https://web.archive.org/web/20080503184802id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1432
-source_selection: The catalog's primary source rendered.
+- document_id: p1yyke14
+  url: https://magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-2-2-2007-10-03
+  page_key: magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-2-2-2007-10-03
+  lang: en
+  template: drupal
+  captured_at: '2022-01-17 11:17:35+00'
+  capture_id: 758535
+  wayback_url: https://web.archive.org/web/20220117111735id_/https://magic.wizards.com/en/articles/archive/lorwyn-tribe-posters-2-2-2007-10-03
+  sha256: 2cd41197b319a1f52ed1e312a09f39a29c4f7e202c2e5d8352e0dcb9aa7601bf
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 79d6gfwe
   capture_id: 1856516

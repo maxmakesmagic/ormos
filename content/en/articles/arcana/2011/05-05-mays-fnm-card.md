@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2011-08-02 05:36:12+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 39ffcw8a
 sources:
 - document_id: 0b47gr24
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/704
@@ -50,7 +52,16 @@ sources:
   captured_at: '2011-08-02 05:36:12+00'
   capture_id: 3726201
   wayback_url: https://web.archive.org/web/20110802053612id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/704
-source_selection: The catalog's primary source rendered.
+- document_id: 39ffcw8a
+  url: https://magic.wizards.com/en/articles/archive/arcana/mays-fnm-card-2011-05-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/mays-fnm-card-2011-05-05
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 17:49:17+00'
+  capture_id: 180272
+  wayback_url: https://web.archive.org/web/20220703174917id_/https://magic.wizards.com/en/articles/archive/arcana/mays-fnm-card-2011-05-05
+  sha256: d4de8fda5da666d83788d8f288a5caedf92c8c4d60525a4684f0baa3a407ef8b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0b47gr24
   capture_id: 3726201

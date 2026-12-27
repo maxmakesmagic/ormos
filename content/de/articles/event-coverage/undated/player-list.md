@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-5
     captured_at: '2022-05-25 19:08:15+00'
     rule: meta.og_title
+  duplicate_sources:
+  - t9synnpe
 sources:
 - document_id: eh91n2nr
   url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-5
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-25 19:08:15+00'
   capture_id: 455428
   wayback_url: https://web.archive.org/web/20220525190815id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-5
-source_selection: The catalog's primary source rendered.
+- document_id: t9synnpe
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-1
+  lang: de
+  template: drupal
+  captured_at: '2022-05-17 17:15:47+00'
+  capture_id: 455405
+  wayback_url: https://web.archive.org/web/20220517171547id_/https://magic.wizards.com/en/articles/archive/event-coverage/player-list-2000-01-01-1
+  sha256: 971df44ba2a91bb959bf35c4e687c79e8b757788b083a9c0d6dc8c695302117f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: eh91n2nr
   capture_id: 455428

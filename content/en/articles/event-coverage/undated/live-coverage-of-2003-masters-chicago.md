@@ -186,7 +186,7 @@ Ken Ho, 2-0
 
     *by Brian David-Marshall*
 
-*   [Gateway Round 4](/en/articles/event-coverage/2003/01-17-gateway-round-4-dario-minieri-vs-ben-seck-2): Dario Minieri vs. Ben Seck
+*   [Gateway Round 4](/en/articles/event-coverage/2003/01-17-gateway-round-4-dario-minieri-vs-ben-seck): Dario Minieri vs. Ben Seck
 
     *by Toby Wachter*
 

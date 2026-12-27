@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:36:27+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 4jz4z96z
 sources:
 - document_id: 04ncxnkh
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1241
@@ -50,19 +52,26 @@ sources:
   captured_at: '2008-05-03 18:36:27+00'
   capture_id: 1852082
   wayback_url: https://web.archive.org/web/20080503183627id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1241
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 04ncxnkh
-  capture_id: 1852082
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1241
-  wayback_url: https://web.archive.org/web/20080503183627id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1241
-  captured_at: '2008-05-03 18:36:27+00'
-  template: classic_asp
   sha256: 9ac4e424c4b61678d622e697b3989d37365c159f453411e08e911ccdc6aec267
+- document_id: 4jz4z96z
+  url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-booster-packaging-2007-01-04
+  page_key: magic.wizards.com/en/articles/archive/arcana/planar-chaos-booster-packaging-2007-01-04
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:13:52+00'
+  capture_id: 188169
+  wayback_url: https://web.archive.org/web/20211130101352id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-booster-packaging-2007-01-04
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: 4jz4z96z
+  capture_id: 188169
+  url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-booster-packaging-2007-01-04
+  wayback_url: https://web.archive.org/web/20211130101352id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-booster-packaging-2007-01-04
+  captured_at: '2021-11-30 10:13:52+00'
+  template: drupal
+  sha256: a8c207ada4fc9bf0f7dba08a838489880d1453835666b773b19b75b76c3226ae
 render_recovery: []
 ---
-* * *
-
 *Planar Chaos* previews begin on Monday!
 
 *Planar Chaos* previews begin on Monday!
@@ -84,7 +93,7 @@ Until then, peck away at the [Orb of Insight](/en/articles/feature/2007/01-01-th
 ![](https://i.ormos.uk/8a/70/8a701459b35aa5ff7ddad642b8ee76f4a615f407c53a3e7f35be28ec521799f9.jpg)  
 *Planar Chaos booster packaging*
 
-They all come in a display box at your friendly neighborhood hobby and game shop—arriving February 2 ([prerelease events](https://web.archive.org/web/20071020005522/http://wizards.com/default.asp?x=mtgcom/prerelease/planarchaos) occur January 20-21). Set your internal radar to something that looks thusly:
+They all come in a display box at your friendly neighborhood hobby and game shop—arriving February 2 ([prerelease events](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations) occur January 20-21). Set your internal radar to something that looks thusly:
 
 ![](https://i.ormos.uk/7b/30/7b3019b41f7d2fbdeb13f7a4ea638837e1a3998aa5d005a16c1ebe7692e5421a.jpg)  
 *Planar Chaos booster display packaging*

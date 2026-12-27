@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-06-05 09:52:45+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - gcg01yd2
 sources:
 - document_id: 7s8tzsaq
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/838
@@ -50,7 +52,16 @@ sources:
   captured_at: '2013-06-05 09:52:45+00'
   capture_id: 375665
   wayback_url: https://web.archive.org/web/20130605095245id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/838
-source_selection: The catalog's primary source rendered.
+- document_id: gcg01yd2
+  url: https://magic.wizards.com/en/articles/archive/arcana/visualize-more-vampires-2011-11-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/visualize-more-vampires-2011-11-09
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:04:43+00'
+  capture_id: 218118
+  wayback_url: https://web.archive.org/web/20220118170443id_/https://magic.wizards.com/en/articles/archive/arcana/visualize-more-vampires-2011-11-09
+  sha256: 9fedcdb3146daf4b271fbc81d30ab55157a38200a615e067bb5918752c2b0889
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7s8tzsaq
   capture_id: 375665

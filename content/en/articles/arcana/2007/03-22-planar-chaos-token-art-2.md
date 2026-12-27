@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-18 12:56:29+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - fdvf1q00
 sources:
 - document_id: dsvq2p7v
   url: https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-token-art-2-2007-03-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-18 12:56:29+00'
   capture_id: 188238
   wayback_url: https://web.archive.org/web/20220518125629id_/https://magic.wizards.com/en/articles/archive/arcana/planar-chaos-token-art-2-2007-03-22
-source_selection: The catalog's primary source rendered.
+- document_id: fdvf1q00
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1296
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1296
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:39:50+00'
+  capture_id: 1853007
+  wayback_url: https://web.archive.org/web/20080503183950id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1296
+  sha256: e7fdcec23511adbf14c9e94a1ace101fa3006adbe4ba258b279bb996dcf183e8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: dsvq2p7v
   capture_id: 188238

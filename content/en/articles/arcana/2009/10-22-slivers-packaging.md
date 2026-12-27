@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-08 21:06:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rdkm5t0v
 sources:
 - document_id: 5yv66xjk
   url: https://magic.wizards.com/en/articles/archive/arcana/slivers-packaging-2009-10-22
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-08 21:06:08+00'
   capture_id: 213819
   wayback_url: https://web.archive.org/web/20211208210608id_/https://magic.wizards.com/en/articles/archive/arcana/slivers-packaging-2009-10-22
-source_selection: The catalog's primary source rendered.
+- document_id: rdkm5t0v
+  url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/304
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/304
+  lang: en
+  template: aspx
+  captured_at: '2013-07-03 14:51:24+00'
+  capture_id: 355274
+  wayback_url: https://web.archive.org/web/20130703145124id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/304
+  sha256: dca40cb56d20c24ed477b7711d1bc3795e3ac9cc8dfab69b7203f144e406fd5b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5yv66xjk
   capture_id: 213819

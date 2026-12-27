@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/coloring-contest-winners-2012-10-05
     captured_at: '2022-01-27 13:58:15+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - khfcydn0
 sources:
 - document_id: 8k3221dq
   url: https://magic.wizards.com/en/articles/archive/coloring-contest-winners-2012-10-05
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-27 13:58:15+00'
   capture_id: 267690
   wayback_url: https://web.archive.org/web/20220127135815id_/https://magic.wizards.com/en/articles/archive/coloring-contest-winners-2012-10-05
-source_selection: The catalog's primary source rendered.
+- document_id: khfcydn0
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1075
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1075
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 13:01:56+00'
+  capture_id: 334052
+  wayback_url: https://web.archive.org/web/20130519130156id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1075
+  sha256: 649a74e85bf1ad88434fba297ef59a6686b7eb6a570e511d2456bf1dc68c7cfa
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8k3221dq
   capture_id: 267690

@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard/events/mastersosa02/finals,,ja
     captured_at: '2003-12-26 17:02:57+00'
     rule: html.title
+  duplicate_sources:
+  - z7ezfxdd
 sources:
 - document_id: 29whk9vt
   url: http://www.wizards.com/default.asp?x=sideboard/events/mastersosa02/finals,,ja
@@ -26,7 +28,16 @@ sources:
   captured_at: '2003-12-26 17:02:57+00'
   capture_id: 2183196
   wayback_url: https://web.archive.org/web/20031226170257id_/http://www.wizards.com/default.asp?x=sideboard/events/mastersosa02/finals,,ja
-source_selection: The catalog's primary source rendered.
+- document_id: z7ezfxdd
+  url: http://www.wizards.com/default.asp?x=sideboard/events/mastersosa02,,ja
+  page_key: wizards.com/default.asp?x=sideboard/events/mastersosa02
+  lang: fr
+  template: classic_asp
+  captured_at: '2004-02-03 21:50:03+00'
+  capture_id: 2183142
+  wayback_url: https://web.archive.org/web/20040203215003id_/http://www.wizards.com/default.asp?x=sideboard/events/mastersosa02,,ja
+  sha256: 6f232945f0c1e518a2ddbcf0b2ffd41d1e0e730e1fe2e475e05d570bf8f486fa
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 29whk9vt
   capture_id: 2183196

@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/card-preview/ask-urza-2017-11-21
     captured_at: '2019-04-02 17:38:39+00'
     rule: url.article_section
+  duplicate_sources:
+  - x91djya9
 sources:
 - document_id: qadehy02
   url: https://magic.wizards.com/en/articles/archive/card-preview/ask-urza-2017-11-21
@@ -49,7 +51,16 @@ sources:
   captured_at: '2019-04-02 17:38:39+00'
   capture_id: 253463
   wayback_url: https://web.archive.org/web/20190402173839id_/https://magic.wizards.com/en/articles/archive/card-preview/ask-urza-2017-11-21
-source_selection: The catalog's primary source rendered.
+- document_id: x91djya9
+  url: https://magic.wizards.com/en/news/card-preview/ask-urza-2017-11-21
+  page_key: magic.wizards.com/en/news/card-preview/ask-urza-2017-11-21
+  lang: en
+  template: contentful
+  captured_at: '2024-05-18 02:43:39+00'
+  capture_id: 160608
+  wayback_url: https://web.archive.org/web/20240518024339id_/https://magic.wizards.com/en/news/card-preview/ask-urza-2017-11-21
+  sha256: f2ff9f5a512c8132d76bb5bf4dc5590261cf8caec202aba574200726b359c074
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qadehy02
   capture_id: 253463

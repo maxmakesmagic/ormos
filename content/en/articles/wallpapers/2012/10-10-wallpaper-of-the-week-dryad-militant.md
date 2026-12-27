@@ -40,6 +40,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-dryad-militant-2012-10-10
     captured_at: '2017-06-25 11:52:26+00'
     rule: url.article_section
+  duplicate_sources:
+  - tmw8zzpp
 sources:
 - document_id: 9x5yn2xz
   url: http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-dryad-militant-2012-10-10
@@ -49,7 +51,16 @@ sources:
   captured_at: '2017-06-25 11:52:26+00'
   capture_id: 1230814
   wayback_url: https://web.archive.org/web/20170625115226id_/http://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-dryad-militant-2012-10-10
-source_selection: The catalog's primary source rendered.
+- document_id: tmw8zzpp
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1078
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1078
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 23:04:06+00'
+  capture_id: 320134
+  wayback_url: https://web.archive.org/web/20130905230406id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1078
+  sha256: bd49b17963b6a029eeb47610a6efed94b326c5df5c82a1d9d752004b72e31386
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9x5yn2xz
   capture_id: 1230814

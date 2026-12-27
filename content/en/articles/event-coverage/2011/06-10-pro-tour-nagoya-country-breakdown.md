@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-09
     captured_at: '2022-08-15 15:25:58+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - rxcw2cx2
 sources:
 - document_id: e9pwnb32
   url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-09
@@ -41,7 +43,16 @@ sources:
   captured_at: '2015-09-21 21:05:00+00'
   capture_id: 468164
   wayback_url: https://web.archive.org/web/20150921210500id_/http://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10
-source_selection: The catalog's primary source rendered.
+- document_id: rxcw2cx2
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 21:53:16+00'
+  capture_id: 468170
+  wayback_url: https://web.archive.org/web/20211023215316id_/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-nagoya-country-breakdown-2011-06-10-0
+  sha256: 34c7dba1480eee892b38fd57396b1f68df5f67d3d839a1eeb778c27c4fd75f5c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: e9pwnb32
   capture_id: 468163

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-19 01:22:15+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - sf7vcbx1
 sources:
 - document_id: bxhrhr77
   url: https://magic.wizards.com/en/articles/archive/feature/friday-nights-clanmanders-2014-10-02
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-19 01:22:15+00'
   capture_id: 627685
   wayback_url: https://web.archive.org/web/20220819012215id_/https://magic.wizards.com/en/articles/archive/feature/friday-nights-clanmanders-2014-10-02
-source_selection: The catalog's primary source rendered.
+- document_id: sf7vcbx1
+  url: http://magic.wizards.com/en/articles/archive/feature/friday-nights-orcs-dorks-2014-10-02
+  page_key: magic.wizards.com/en/articles/archive/feature/friday-nights-orcs-dorks-2014-10-02
+  lang: en
+  template: drupal
+  captured_at: '2014-12-04 18:04:19+00'
+  capture_id: 627821
+  wayback_url: https://web.archive.org/web/20141204180419id_/http://magic.wizards.com/en/articles/archive/feature/friday-nights-orcs-dorks-2014-10-02
+  sha256: f4006c2a4dafd59aa3f7261ed1e280332c26dada8a2afd089fbc0f8b59922672
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bxhrhr77
   capture_id: 627685

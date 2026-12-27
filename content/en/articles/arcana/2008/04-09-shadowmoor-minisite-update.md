@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-04 07:22:01+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zadfje8y
 sources:
 - document_id: q65z3jdm
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1565
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-04 07:22:01+00'
   capture_id: 1859069
   wayback_url: https://web.archive.org/web/20080504072201id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1565
-source_selection: The catalog's primary source rendered.
+- document_id: zadfje8y
+  url: https://magic.wizards.com/en/articles/archive/shadowmoor-minisite-update-2008-04-09
+  page_key: magic.wizards.com/en/articles/archive/shadowmoor-minisite-update-2008-04-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 08:36:47+00'
+  capture_id: 1186090
+  wayback_url: https://web.archive.org/web/20211017083647id_/https://magic.wizards.com/en/articles/archive/shadowmoor-minisite-update-2008-04-09
+  sha256: a9cab5441fd888c21a64cb708d786bc49d8fa39eca054cd3893f0ff1b592fe67
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: q65z3jdm
   capture_id: 1859069

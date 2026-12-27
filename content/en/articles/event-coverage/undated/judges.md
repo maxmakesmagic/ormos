@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/resources/judges?source=MX_Nav2020
     captured_at: '2020-01-30 02:30:36+00'
     rule: meta.og_title
+  duplicate_sources:
+  - vw9fgh8d
 sources:
 - document_id: 0y7c9vcj
   url: https://magic.wizards.com/en/events/resources/judges?source=MX_Nav2020
@@ -26,7 +28,16 @@ sources:
   captured_at: '2020-01-30 02:30:36+00'
   capture_id: 1531462
   wayback_url: https://web.archive.org/web/20200130023036id_/https://magic.wizards.com/en/events/resources/judges?source=MX_Nav2020
-source_selection: The catalog's primary source rendered.
+- document_id: vw9fgh8d
+  url: https://magic.wizards.com/en/events/resources/judges
+  page_key: magic.wizards.com/en/events/resources/judges
+  lang: en
+  template: drupal
+  captured_at: '2020-02-06 09:27:07+00'
+  capture_id: 1531433
+  wayback_url: https://web.archive.org/web/20200206092707id_/https://magic.wizards.com/en/events/resources/judges
+  sha256: fc6879b7e410550734cc77468005e2cfd0761e928ca0f650191d02f72cdda70c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0y7c9vcj
   capture_id: 1531462

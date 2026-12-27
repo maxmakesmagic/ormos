@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/changing-face-poison-2011-04-20
     captured_at: '2022-08-13 22:22:37+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - 1hv65c07
 sources:
 - document_id: 13femx34
   url: https://magic.wizards.com/en/articles/archive/changing-face-poison-2011-04-20
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-08-13 22:22:37+00'
   capture_id: 267447
   wayback_url: https://web.archive.org/web/20220813222237id_/https://magic.wizards.com/en/articles/archive/changing-face-poison-2011-04-20
-source_selection: The catalog's primary source rendered.
+- document_id: 1hv65c07
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/693&dcmp=ilc-mtgrss
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/693
+  lang: en
+  template: aspx
+  captured_at: '2011-05-01 11:47:32+00'
+  capture_id: 168511
+  wayback_url: https://web.archive.org/web/20110501114732id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/693&dcmp=ilc-mtgrss
+  sha256: 7db005798a16846307d2f016700c5fa00470855b48b93c6088d47f6a6f975458
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 13femx34
   capture_id: 267447

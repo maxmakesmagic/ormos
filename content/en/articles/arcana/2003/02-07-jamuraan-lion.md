@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-04-24 01:16:03+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 9pa8tws0
 sources:
 - document_id: 3ff49d1n
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/283
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:13:31+00'
   capture_id: 1871896
   wayback_url: https://web.archive.org/web/20080503181331id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/283
-source_selection: The catalog's primary source rendered.
+- document_id: 9pa8tws0
+  url: https://magic.wizards.com/en/articles/archive/arcana/jamuraan-lion-2003-02-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/jamuraan-lion-2003-02-07
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 04:48:13+00'
+  capture_id: 171487
+  wayback_url: https://web.archive.org/web/20220625044813id_/https://magic.wizards.com/en/articles/archive/arcana/jamuraan-lion-2003-02-07
+  sha256: 982fb4c562f99b9f27de5d71d8e613426e2b3d871fe58faa4d7da00c55b58f76
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3ff49d1n
   capture_id: 751905
@@ -76,6 +87,6 @@ render_recovery:
   - Jamuraan Lion
   occurrences: 1
 ---
-The *Visions* card Jamuraan Lion is interesting not because of its play mechanics, but because of how it looks across languages. The Lion is the most famous instance of a card whose art is cropped differently in different printings—tighter on the English version, and farther back on some foreign versions, including the Korean and Japanese versions shown below. Such a difference is purely accidental; we like for the cards to look the same when possible from language to language.
+The *Visions* card [Jamuraan Lion](https://web.archive.org/web/20030207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jamuraan+Lion) is interesting not because of its play mechanics, but because of how it looks across languages. The Lion is the most famous instance of a card whose art is cropped differently in different printings—tighter on the English version, and farther back on some foreign versions, including the Korean and Japanese versions shown below. Such a difference is purely accidental; we like for the cards to look the same when possible from language to language.
 
 ![English, Korean, and Japanese Jamuraan Lions](https://i.ormos.uk/c5/b7/c5b7dea9f62d22ef71bf3b405b0fc6742309e4bead47810bfa16cb3cdac0b766.jpg)

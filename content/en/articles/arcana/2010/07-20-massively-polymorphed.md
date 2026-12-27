@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/massively-polymorphed-2010-07-20
     captured_at: '2022-05-24 10:23:28+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - mx3t09h6
 sources:
 - document_id: 3g72x2xw
   url: https://magic.wizards.com/en/articles/archive/massively-polymorphed-2010-07-20
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-05-24 10:23:28+00'
   capture_id: 939943
   wayback_url: https://web.archive.org/web/20220524102328id_/https://magic.wizards.com/en/articles/archive/massively-polymorphed-2010-07-20
-source_selection: The catalog's primary source rendered.
+- document_id: mx3t09h6
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/497
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/497
+  lang: en
+  template: aspx
+  captured_at: '2010-10-17 23:07:37+00'
+  capture_id: 361026
+  wayback_url: https://web.archive.org/web/20101017230737id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/497
+  sha256: c06c4fff34825b35a622173d600ebef5b965577bc9cbba63ea8565557270b966
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3g72x2xw
   capture_id: 939943

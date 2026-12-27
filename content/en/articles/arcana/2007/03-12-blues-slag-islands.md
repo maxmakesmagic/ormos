@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-09-24 05:48:27+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - g3jyystd
 sources:
 - document_id: 78xgv0ca
   url: https://magic.wizards.com/en/articles/archive/arcana/blues-slag-islands-2007-03-12
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-09-24 05:48:27+00'
   capture_id: 153631
   wayback_url: https://web.archive.org/web/20210924054827id_/https://magic.wizards.com/en/articles/archive/arcana/blues-slag-islands-2007-03-12
-source_selection: The catalog's primary source rendered.
+- document_id: g3jyystd
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1288
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1288
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:39:09+00'
+  capture_id: 1852861
+  wayback_url: https://web.archive.org/web/20080503183909id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1288
+  sha256: bf664b1e2e3415edb6d6f2b787ce2c6bbab0dc41b51718b51629c169816d971a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 78xgv0ca
   capture_id: 153631

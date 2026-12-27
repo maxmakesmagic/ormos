@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:30:18+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - rsnb6nnw
 sources:
 - document_id: pqa5d76z
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1161
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:30:18+00'
   capture_id: 1850813
   wayback_url: https://web.archive.org/web/20080503183018id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1161
-source_selection: The catalog's primary source rendered.
+- document_id: rsnb6nnw
+  url: https://magic.wizards.com/en/articles/archive/arcana/aleksi-briclot%E2%80%99s-story-circle-2006-09-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/aleksi-briclot%E2%80%99s-story-circle-2006-09-12
+  lang: en
+  template: drupal
+  captured_at: '2021-12-01 13:50:11+00'
+  capture_id: 147766
+  wayback_url: https://web.archive.org/web/20211201135011id_/https://magic.wizards.com/en/articles/archive/arcana/aleksi-briclot%E2%80%99s-story-circle-2006-09-12
+  sha256: 2e9c242f660825de2947f7b7e09d7d004f4c4ee689b8b0af9c36aabf348238df
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: pqa5d76z
   capture_id: 1850813
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Ever since [you voted](/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up) for Aleksi Briclot’s Story Circle sketch in Selecting *Tenth Edition*, he’s been madly crafting new art for this powerful defensive enchantment. He was generous enough to share with us several work-in-progress stages of his piece, from his first sketches to **today’s premiere** of the final *Tenth Edition* art! Aleksi even provides some comments on each stage of the art. Check it out.
+Ever since [you voted](/en/articles/selecting10e/2006/08-23-selecting-tenth-edition-wrap-up) for Aleksi Briclot’s [Story Circle](https://web.archive.org/web/20060912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle) sketch in Selecting *Tenth Edition*, he’s been madly crafting new art for this powerful defensive enchantment. He was generous enough to share with us several work-in-progress stages of his piece, from his first sketches to **today’s premiere** of the final *Tenth Edition* art! Aleksi even provides some comments on each stage of the art. Check it out.
 
 ![](https://i.ormos.uk/0d/fb/0dfb77954390650f7f5929285cc9408c0eabbf90a1d53caaf05563927580618c.jpg)  
  Stage 1: “It was the first doodle, just trying to find an interesting composition focused on a circle.”  
@@ -95,4 +106,4 @@ Ever since [you voted](/en/articles/selecting10e/2006/08-23-selecting-tenth-edit
 
 * * *
 
-Thanks Aleksi! You’ll see Story Circle in its final form when *Tenth Edition* releases, Summer 2007.
+Thanks Aleksi! You’ll see [Story Circle](https://web.archive.org/web/20060912000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle) in its final form when *Tenth Edition* releases, Summer 2007.

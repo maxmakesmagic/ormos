@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-18 13:17:24+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - xw8bh2v2
 sources:
 - document_id: vyt5t03d
   url: https://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-prerelease-and-launch-party-promos-2011-04-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-18 13:17:24+00'
   capture_id: 186008
   wayback_url: https://web.archive.org/web/20220518131724id_/https://magic.wizards.com/en/articles/archive/arcana/new-phyrexia-prerelease-and-launch-party-promos-2011-04-19
-source_selection: The catalog's primary source rendered.
+- document_id: xw8bh2v2
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/692
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/692
+  lang: en
+  template: aspx
+  captured_at: '2013-04-11 20:27:57+00'
+  capture_id: 372495
+  wayback_url: https://web.archive.org/web/20130411202757id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/692
+  sha256: 47de8408dc7192484ee5c2c896fbc5d6a31e664bae16a6c1aa9fd3260be7aa39
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: vyt5t03d
   capture_id: 186008

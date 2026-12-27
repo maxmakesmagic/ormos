@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-15 13:56:25+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - 6btmmk6n
 sources:
 - document_id: 562v7zgp
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-chain-lightning-2010-11-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-15 13:56:25+00'
   capture_id: 219464
   wayback_url: https://web.archive.org/web/20220815135625id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-chain-lightning-2010-11-19
-source_selection: The catalog's primary source rendered.
+- document_id: 6btmmk6n
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/585
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/585
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 19:44:07+00'
+  capture_id: 368315
+  wayback_url: https://web.archive.org/web/20130905194407id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/585
+  sha256: b8ba4d836957404c9d43ac10d948efad1caf882bf87d6b66c80034d935120b29
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 562v7zgp
   capture_id: 219464

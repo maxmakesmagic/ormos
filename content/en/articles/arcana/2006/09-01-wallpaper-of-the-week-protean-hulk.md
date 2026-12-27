@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 21:36:49+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - zrpfe5g6
 sources:
 - document_id: qmy2hce7
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1155
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:15:10+00'
   capture_id: 1850689
   wayback_url: https://web.archive.org/web/20080616121510id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1155
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: zrpfe5g6
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-protean-hulk-2006-09-01
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-protean-hulk-2006-09-01
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 10:35:56+00'
+  capture_id: 219664
+  wayback_url: https://web.archive.org/web/20220702103556id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-protean-hulk-2006-09-01
+  sha256: 98117b934be09a7edefcc7ed599b8ea128c419d84ed4f8cbc68ef503f23ae464
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: qmy2hce7
   capture_id: 1850689
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Matt Cavotta's **Protean Hulk** from the *Dissension* set. Enjoy.
+T this week's desktop wallpaper is Matt Cavotta's **[Protean Hulk](https://web.archive.org/web/20060901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Protean+Hulk)** from the *Dissension* set. Enjoy.
 
   
 

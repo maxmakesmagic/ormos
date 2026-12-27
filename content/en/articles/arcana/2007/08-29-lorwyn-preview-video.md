@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 05:38:27+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - jd62sh4b
 sources:
 - document_id: 5znrj1v6
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1408
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 18:46:47+00'
   capture_id: 1856057
   wayback_url: https://web.archive.org/web/20080503184647id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1408
-source_selection: The catalog's primary source rendered.
+- document_id: jd62sh4b
+  url: https://magic.wizards.com/en/articles/archive/lorwyn-preview-video-2007-08-29
+  page_key: magic.wizards.com/en/articles/archive/lorwyn-preview-video-2007-08-29
+  lang: en
+  template: drupal
+  captured_at: '2021-10-17 17:07:07+00'
+  capture_id: 758508
+  wayback_url: https://web.archive.org/web/20211017170707id_/https://magic.wizards.com/en/articles/archive/lorwyn-preview-video-2007-08-29
+  sha256: 1b3af4fecc42a112411ca55d9edaee723ac9303d1993b70ed7e52acaea1819b6
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5znrj1v6
   capture_id: 743371

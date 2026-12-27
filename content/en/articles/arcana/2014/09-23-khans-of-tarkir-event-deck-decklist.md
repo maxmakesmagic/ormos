@@ -7,7 +7,9 @@ title: Khans of Tarkir Event Deck Decklist
 published: '2014-09-23'
 column_slug: arcana
 column: Arcana
-authors: []
+authors:
+- slug: blake-rasmussen-d7ec22f7
+  name: Blake Rasmussen
 detected_lang: en
 metadata_evidence:
   title:
@@ -32,6 +34,15 @@ metadata_evidence:
     captured_at: '2014-11-22 09:36:28+00'
     rule: url.article_section
     registry_match: registry.explicit
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-deck-decklist-2014-09-23
+    lang_detected: en
+    capture_id: 172964
+    url: https://magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-deck-decklist-2014-09-23
+    captured_at: '2022-08-18 22:33:30+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - mxpx8ws3
 sources:
 - document_id: h8efwwzs
   url: http://magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-decklist-2014-09-23
@@ -41,7 +52,16 @@ sources:
   captured_at: '2014-11-22 09:36:28+00'
   capture_id: 172971
   wayback_url: https://web.archive.org/web/20141122093628id_/http://magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-decklist-2014-09-23
-source_selection: The catalog's primary source rendered.
+- document_id: mxpx8ws3
+  url: https://magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-deck-decklist-2014-09-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-deck-decklist-2014-09-23
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 22:33:30+00'
+  capture_id: 172964
+  wayback_url: https://web.archive.org/web/20220818223330id_/https://magic.wizards.com/en/articles/archive/arcana/khans-tarkir-event-deck-decklist-2014-09-23
+  sha256: ec313c3106f365d3b68529f13ef139be885936d3ec01331f5bc86903ca08d6bc
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: h8efwwzs
   capture_id: 172971

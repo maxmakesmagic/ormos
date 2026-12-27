@@ -83,7 +83,7 @@ render_recovery:
   - Primal Command
   occurrences: 17
 ---
-Remember when we showed you [Yule Ooze](/en/articles/arcana/2011/11-29-the-2011-holiday-card-2), this year's holiday promotional card? After the finished cards arrived at Wizards, **Magic** designer and Great Designer Search 2 finalist Shawn Main made this casual holiday-themed deck to build the Ooze up to its greatest potential! Happy holidays, everyone!
+Remember when we showed you [Yule Ooze](/en/articles/arcana/2011/11-29-the-2011-holiday-card), this year's holiday promotional card? After the finished cards arrived at Wizards, **Magic** designer and Great Designer Search 2 finalist Shawn Main made this casual holiday-themed deck to build the Ooze up to its greatest potential! Happy holidays, everyone!
 
 **DailyMTG.com** will be rerunning our favorite 2011 articles for the next two weeks while our writers take a well-deserved vacation. We'll see you again on January 2 when Daily MTG returns with brand-new content for the new year, and don't miss *Dark Ascension* previews starting on January 9!
 

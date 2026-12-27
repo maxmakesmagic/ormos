@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/rorecas-tale-2008-03-19
     captured_at: '2022-06-30 14:44:39+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - wdffpvdr
 sources:
 - document_id: bmkpkzmw
   url: https://magic.wizards.com/en/articles/archive/rorecas-tale-2008-03-19
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-06-30 14:44:39+00'
   capture_id: 1151277
   wayback_url: https://web.archive.org/web/20220630144439id_/https://magic.wizards.com/en/articles/archive/rorecas-tale-2008-03-19
-source_selection: The catalog's primary source rendered.
+- document_id: wdffpvdr
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1550
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1550
+  lang: en
+  template: aspx
+  captured_at: '2009-08-18 03:25:52+00'
+  capture_id: 747304
+  wayback_url: https://web.archive.org/web/20090818032552id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1550
+  sha256: 1dc22b789c42ae61bfa53d10f8e8d5ff1c2208c11ec12918e4522d1092750744
+- document_id: wdffpvdr
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1550
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1550
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-01 01:36:34+00'
+  capture_id: 1858836
+  wayback_url: https://web.archive.org/web/20080501013634id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1550
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bmkpkzmw
   capture_id: 1151277

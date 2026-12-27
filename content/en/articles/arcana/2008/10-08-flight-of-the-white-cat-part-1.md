@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-04-30 20:40:35+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - s3mcpsqs
 sources:
 - document_id: 9tv1hrmj
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1694
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-04-30 20:40:35+00'
   capture_id: 350525
   wayback_url: https://web.archive.org/web/20100430204035id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1694
-source_selection: The catalog's primary source rendered.
+- document_id: s3mcpsqs
+  url: https://magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-1-2008-10-08
+  page_key: magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-1-2008-10-08
+  lang: en
+  template: drupal
+  captured_at: '2021-12-07 04:08:00+00'
+  capture_id: 167007
+  wayback_url: https://web.archive.org/web/20211207040800id_/https://magic.wizards.com/en/articles/archive/arcana/flight-white-cat-part-1-2008-10-08
+  sha256: a51b3cd9e0b6dbfff42479578b772c8e91b18aaec28b733e3115746a5b9e5dd1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 9tv1hrmj
   capture_id: 350525

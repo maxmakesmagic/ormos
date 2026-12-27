@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-08-11 12:29:07+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - zxgvx8jm
 sources:
 - document_id: wv03fx3x
   url: http://magic.wizards.com/en/articles/archive/arcana/pro-tour-badges-2011-06-06
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-08-11 12:29:07+00'
   capture_id: 188612
   wayback_url: https://web.archive.org/web/20170811122907id_/http://magic.wizards.com/en/articles/archive/arcana/pro-tour-badges-2011-06-06
-source_selection: The catalog's primary source rendered.
+- document_id: zxgvx8jm
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/726
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/726
+  lang: en
+  template: aspx
+  captured_at: '2011-08-12 06:47:36+00'
+  capture_id: 373496
+  wayback_url: https://web.archive.org/web/20110812064736id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/726
+  sha256: aaeebc269643243647d27de5100d246b6fe9023085c4defa03a0545ec423a53f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: wv03fx3x
   capture_id: 188612

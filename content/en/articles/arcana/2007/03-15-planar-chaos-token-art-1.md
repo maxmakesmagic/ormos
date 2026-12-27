@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2016-05-05 10:50:18+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qx75m8rz
 sources:
 - document_id: qp78gbb1
   url: http://magic.wizards.com/en/articles/archive/arcana/planar-chaos-token-art-1-2007-03-15
@@ -50,7 +52,24 @@ sources:
   captured_at: '2016-05-05 10:50:18+00'
   capture_id: 188212
   wayback_url: https://web.archive.org/web/20160505105018id_/http://magic.wizards.com/en/articles/archive/arcana/planar-chaos-token-art-1-2007-03-15
-source_selection: The catalog's primary source rendered.
+- document_id: qx75m8rz
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1291
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1291
+  lang: en
+  template: aspx
+  captured_at: '2009-01-07 21:59:39+00'
+  capture_id: 738622
+  wayback_url: https://web.archive.org/web/20090107215939id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1291
+  sha256: 168082c255072b7b2a7f83965fbbe3a4d257be5a3acb4d8b9cec576dcc4b1960
+- document_id: qx75m8rz
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1291
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1291
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:39:29+00'
+  capture_id: 1852956
+  wayback_url: https://web.archive.org/web/20080503183929id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1291
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qp78gbb1
   capture_id: 188212

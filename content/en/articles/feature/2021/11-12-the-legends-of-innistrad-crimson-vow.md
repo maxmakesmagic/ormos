@@ -12,6 +12,9 @@ authors:
   name: Doug Beyer
 - slug: ari-zirulnik-541669b6
   name: Ari Zirulnik
+- slug: grace-p-fong-38a7081c
+  name: Grace P. Fong
+  byline: Grace Fong
 detected_lang: en
 metadata_evidence:
   title:
@@ -29,12 +32,12 @@ metadata_evidence:
     captured_at: '2024-05-26 13:25:10+00'
     rule: jsonld.date_published
   authors:
-    page_key: magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
+    page_key: magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
     lang_detected: en
-    capture_id: 186825
-    url: https://magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
-    captured_at: '2024-05-26 13:25:10+00'
-    rule: jsonld.author
+    capture_id: 640453
+    url: https://magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+    captured_at: '2022-09-30 23:16:44+00'
+    rule: drupal.div_author
   column:
     page_key: magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
     lang_detected: en
@@ -43,6 +46,8 @@ metadata_evidence:
     captured_at: '2024-05-26 13:25:10+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - wxky5309
 sources:
 - document_id: nwhe9rx0
   url: https://magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
@@ -52,18 +57,36 @@ sources:
   captured_at: '2024-05-26 13:25:10+00'
   capture_id: 186825
   wayback_url: https://web.archive.org/web/20240526132510id_/https://magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: nwhe9rx0
-  capture_id: 186825
-  url: https://magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
-  wayback_url: https://web.archive.org/web/20240526132510id_/https://magic.wizards.com/en/news/feature/legends-innistrad-crimson-vow-2021-11-12
-  captured_at: '2024-05-26 13:25:10+00'
-  template: contentful
   sha256: 58c1caaf3db040efe12ae7c6da0880501b153c8721498f6412b4413d7093b697
+- document_id: wxky5309
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  page_key: magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 23:16:44+00'
+  capture_id: 640453
+  wayback_url: https://web.archive.org/web/20220930231644id_/https://magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+- document_id: wxky5309
+  url: https://magic.wizards.com//en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  page_key: magic.wizards.com//en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  lang: en
+  template: drupal
+  captured_at: '2021-11-13 11:33:47+00'
+  capture_id: 640449
+  wayback_url: https://web.archive.org/web/20211113113347id_/https://magic.wizards.com//en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: wxky5309
+  capture_id: 640453
+  url: https://magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  wayback_url: https://web.archive.org/web/20220930231644id_/https://magic.wizards.com/en/articles/archive/feature/legends-innistrad-crimson-vow-2021-11-12
+  captured_at: '2022-09-30 23:16:44+00'
+  template: drupal
+  sha256: d652e8e56183862cd87dd92feadcacf8798b5e2d7604b86c210d93334cc0ecbe
 render_recovery: []
+display_byline: Doug Beyer, Ari Zirulnik, and Grace Fong
 ---
-We managed to get ahold of the guest list for *Innistrad: Crimson Vow*, and it's looking kind of wild! We've got faces old and new, fanged and un-fanged, human and. . .uh. . .slime monster. Let's see who's in attendance:
+We managed to get ahold of the guest list for *Innistrad: Crimson Vow*, and it's looking kind of wild! We've got faces old and new, fanged and un-fanged, human and . . . uh . . . slime monster. Let's see who's in attendance:
 
 # NEW LEGENDS
 
@@ -117,7 +140,7 @@ There is no more bitter a rivalry among Nephalia's cults than that between the S
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dorothea%2C+Vengeful+Victim)](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dorothea%2C+Vengeful+Victim)
 
-Dorothea is among the countless humans mercilessly slaughtered by Olivia Voldaren over the years—and is now one of the numerous souls trapped in Olivia's wedding train. A skilled sorcerer in life, Dorothea specialized in bloodline magic. If she were freed from Olivia's accoutrement, she could lend considerable strength to a blood relative in battle. Coincidentally, her great-grandson is among the cathars rallied to attack Olivia's wedding. . .
+Dorothea is among the countless humans mercilessly slaughtered by Olivia Voldaren over the years—and is now one of the numerous souls trapped in Olivia's wedding train. A skilled sorcerer in life, Dorothea specialized in bloodline magic. If she were freed from Olivia's accoutrement, she could lend considerable strength to a blood relative in battle. Coincidentally, her great-grandson is among the cathars rallied to attack Olivia's wedding . . .
 
 **Kamber, the Plunderer and Laurine, the Diversion**
 
@@ -149,7 +172,7 @@ One by one, Millicent and her citizens rose again as spirits, each with their ow
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umbris%2C+Fear+Manifest)](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umbris%2C+Fear+Manifest)
 
-The bright light of Innistrad's silver moon casts long shadows as you travel through the Ulvenwald. Near imperceptibly, perhaps spotted in the corner of your eye, a black mist leaps between the darkness. It's impossible for you to tell if it's getting closer (it is). Is this *thing* you sense a demonic threat? A horror brought about by the monster's presence in the moon? A twig snaps, and you turn around quickly, just in time to see a figure made of teeth and claws pull itself up out of *your* shadow. . .
+The bright light of Innistrad's silver moon casts long shadows as you travel through the Ulvenwald. Near imperceptibly, perhaps spotted in the corner of your eye, a black mist leaps between the darkness. It's impossible for you to tell if it's getting closer (it is). Is this *thing* you sense a demonic threat? A horror brought about by the monster's presence in the moon? A twig snaps, and you turn around quickly, just in time to see a figure made of teeth and claws pull itself up out of *your* shadow . . .
 
 # RETURNING LEGENDS
 
@@ -165,7 +188,7 @@ Thalia had quite the storied career before The Travails. As a young cathar, she 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Katilda%2C+Dawnhart+Martyr)](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Katilda%2C+Dawnhart+Martyr)
 
-Katilda was the leader of the Dawnhart Coven. She led the effort to restore the balance of day and night to Innistrad. Working alongside Arlinn Kord and her fellow planeswalkers, they succeeded in obtaining the Moonsilver Key and starting a ritual to correct the cosmos. It was then that Olivia Voldaren and her vampire horde swept in, severing Katilda's spirit from her body and trapping it in the Moonsilver Key. There, she gathers strength and waits for the perfect moment. . .
+Katilda was the leader of the Dawnhart Coven. She led the effort to restore the balance of day and night to Innistrad. Working alongside Arlinn Kord and her fellow planeswalkers, they succeeded in obtaining the Moonsilver Key and starting a ritual to correct the cosmos. It was then that Olivia Voldaren and her vampire horde swept in, severing Katilda's spirit from her body and trapping it in the Moonsilver Key. There, she gathers strength and waits for the perfect moment . . .
 
 **Geralf, Visionary Stitcher**
 
@@ -193,7 +216,7 @@ Anje is an ancient scion, as clever as she is mean. She's totally aware of what 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eruth%2C+Tormented+Prophet)](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eruth%2C+Tormented+Prophet)
 
-Mad. Cursed. Tormented by devils. Speaker for demons. Eruth was called many things before her fellow townsfolk locked her away in a damp and miserable keep. For her health, they said. For her protection, they said. So, she would stop telling them how the world was going to end. They did not care that her dreams actually came true; they only cared that her prophecies did not spread chaos and panic. However, after a fated encounter with Torens, Fist of the Angels, she can now warn the world of what terrors were hidden in the keep with her. . .
+Mad. Cursed. Tormented by devils. Speaker for demons. Eruth was called many things before her fellow townsfolk locked her away in a damp and miserable keep. For her health, they said. For her protection, they said. So, she would stop telling them how the world was going to end. They did not care that her dreams actually came true; they only cared that her prophecies did not spread chaos and panic. However, after a fated encounter with Torens, Fist of the Angels, she can now warn the world of what terrors were hidden in the keep with her . . .
 
 [Read Eruth's story](/en/articles/magic-story/2021/11-12-survivors).
 
@@ -201,7 +224,7 @@ Mad. Cursed. Tormented by devils. Speaker for demons. Eruth was called many thin
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Old+Rutstein)](https://web.archive.org/web/20211112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Old+Rutstein)
 
-To fight the supernatural monsters of Innistrad, you need some special equipment. You can't deal with a geist infestation the same way you'd handle a rabid werewolf. That's where Old Rutstein comes in. Whatever you need, he's got it—and at a better price than any other merchant (according to him). He's got stakes of all shapes, sizes, and materials. Need holy water? He's got a whole fountain (no, you can't visit it). While he may have the air of a conman, Old Rutstein's wares never fail to deliver. . .most of the time.
+To fight the supernatural monsters of Innistrad, you need some special equipment. You can't deal with a geist infestation the same way you'd handle a rabid werewolf. That's where Old Rutstein comes in. Whatever you need, he's got it—and at a better price than any other merchant (according to him). He's got stakes of all shapes, sizes, and materials. Need holy water? He's got a whole fountain (no, you can't visit it). While he may have the air of a conman, Old Rutstein's wares never fail to deliver . . . most of the time.
 
 **Odric, Blood-Cursed**
 
@@ -239,7 +262,7 @@ Edgar Markov is the progenitor of all vampires on Innistrad and Sorin Markov's g
 
 Olivia, head of the Voldaren bloodline of vampires, never forgave Sorin Markov for the betrayal of creating Avacyn, the archangel who protected the humans from vampiric predation. She was pleased when Sorin was forced to unmake his own creation during The Travails, but now Sigarda and the other angels have taken Avacyn's place.
 
-With the darkening night, Olivia sees an opportunity to seize power on Innistrad and inflict delicious revenge on Sorin at the same time. Her plan is to revive and marry Edgar Markov in a grand vampiric wedding, solidifying her power. Edgar is the progenitor of all vampires on Innistrad and, as a bonus, is Sorin's grandfather. She only needs to find a way to stop those meddling planeswalkers from restoring the day-night balance. . .
+With the darkening night, Olivia sees an opportunity to seize power on Innistrad and inflict delicious revenge on Sorin at the same time. Her plan is to revive and marry Edgar Markov in a grand vampiric wedding, solidifying her power. Edgar is the progenitor of all vampires on Innistrad and, as a bonus, is Sorin's grandfather. She only needs to find a way to stop those meddling planeswalkers from restoring the day-night balance . . .
 
 **Strefan, Maurer Progenitor**
 

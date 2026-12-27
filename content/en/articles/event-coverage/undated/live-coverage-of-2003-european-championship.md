@@ -17,6 +17,8 @@ metadata_evidence:
     url: http://www.wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr1
     captured_at: '2022-03-14 22:08:15+00'
     rule: html.title
+  duplicate_sources:
+  - x2y68k15
 sources:
 - document_id: cyfx4xgn
   url: http://www.wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr1
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-03-14 22:08:15+00'
   capture_id: 2178431
   wayback_url: https://web.archive.org/web/20220314220815id_/http://www.wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr1
-source_selection: The catalog's primary source rendered.
+- document_id: x2y68k15
+  url: http://www.wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr2
+  page_key: wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr2
+  lang: en
+  template: classic_asp
+  captured_at: '2022-03-14 22:06:53+00'
+  capture_id: 2178432
+  wayback_url: https://web.archive.org/web/20220314220653id_/http://www.wizards.com/default.asp?x=sideboard%2Fevents%2Feuro03%2Fdr2
+  sha256: cdda83cc6ab2c8f0cc30fc8b89b011841775082fa8d04e200e6d61dd0e3bb0af
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cyfx4xgn
   capture_id: 2178431

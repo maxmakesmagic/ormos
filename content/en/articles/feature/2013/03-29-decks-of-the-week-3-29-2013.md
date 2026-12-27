@@ -67,7 +67,7 @@ Boston played host last weekend to both PAX East and the [**Magic Online** Champ
 
 *   [Standard](/en/articles/event-coverage/2013/03-22-standard-decklists)
 *   [Cube Draft (Red Pod)](/en/articles/event-coverage/2013/03-22-cube-decklists-red-pod)
-*   [Cube Draft (Blue Pod)](/en/articles/event-coverage/2013/03-22-cube-decklists-blue-pod-2)
+*   [Cube Draft (Blue Pod)](/en/articles/event-coverage/2013/03-22-cube-decklists-blue-pod)
 *   [*Gatecrash* Sealed Deck](/en/articles/event-coverage/2013/03-22-gatecrash-sealed-deck-decklists-2)
 
 *   **Grand Prix Pittsburgh (*Gatecrash* Limited)**

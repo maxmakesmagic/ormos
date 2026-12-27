@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-08-13 23:34:27+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - s20bfx4d
 sources:
 - document_id: er540wva
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/376
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:15:14+00'
   capture_id: 1879631
   wayback_url: https://web.archive.org/web/20080503191514id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/376
-source_selection: The catalog's primary source rendered.
+- document_id: s20bfx4d
+  url: https://magic.wizards.com/en/articles/archive/arcana/style-guide-akroma-2003-06-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/style-guide-akroma-2003-06-25
+  lang: en
+  template: drupal
+  captured_at: '2022-06-25 02:55:02+00'
+  capture_id: 215520
+  wayback_url: https://web.archive.org/web/20220625025502id_/https://magic.wizards.com/en/articles/archive/arcana/style-guide-akroma-2003-06-25
+  sha256: d557d7d1f172102dab641e42306ed9670ca7511b15f1ef30a46e9d8c831eeb1e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: er540wva
   capture_id: 752108
@@ -77,6 +88,6 @@ render_recovery:
   - Akroma
   occurrences: 1
 ---
-Here is Matthew Wilson's original sketch of Akroma from the *Onslaught* style guide. The final version that appeared on the card differs very little from this sketch.
+Here is Matthew Wilson's original sketch of [Akroma](https://web.archive.org/web/20030625000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma) from the *Onslaught* style guide. The final version that appeared on the card differs very little from this sketch.
 
 ![Akroma by Matthew D. Wilson](https://i.ormos.uk/85/38/85382c258088bc33e87acdb9fa76ece7668045a29c4f5fea0b814ef9ea85f266.jpg)

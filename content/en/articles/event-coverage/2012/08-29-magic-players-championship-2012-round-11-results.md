@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
     captured_at: '2022-05-26 01:24:02+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - rq6520gg
 sources:
 - document_id: fnbs0kcb
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-26 01:24:02+00'
   capture_id: 451286
   wayback_url: https://web.archive.org/web/20220526012402id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29
-source_selection: The catalog's primary source rendered.
+- document_id: rq6520gg
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  lang: en
+  template: drupal
+  captured_at: '2022-05-24 00:27:43+00'
+  capture_id: 451287
+  wayback_url: https://web.archive.org/web/20220524002743id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-11-results-2012-08-29-0
+  sha256: 2635cf2b0a660775730905665abfb7ef61b55e26e1fb9d2625cee9b55e377b5c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: fnbs0kcb
   capture_id: 451286

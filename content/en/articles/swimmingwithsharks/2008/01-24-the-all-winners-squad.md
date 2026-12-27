@@ -91,7 +91,7 @@ Welcome back to Swimming with Sharks!
 
 Now that the *Morningtide* previews are out of the way (how about that [Countryside Crusher](https://web.archive.org/web/20080124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Countryside+Crusher)?) it's time to roll up the old sleeves and sink our collective sharks' teeth into the 2008 Extended PTQ metagame. Thanks to last week's *Morningtide* Prereleases, we are only about two weeks behind... *Let's get to it!*
 
-[![](https://i.ormos.uk/6d/94/6d9454a7d12c1c62f49afa4e9ab527e2367c0fa0931c82549482816bd6c69c23.jpg)](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists-2)
+[![](https://i.ormos.uk/6d/94/6d9454a7d12c1c62f49afa4e9ab527e2367c0fa0931c82549482816bd6c69c23.jpg)](/en/articles/event-coverage/undated/pro-tourhollywood-qualifying-season-top-8-decklists)
 
 ### Preseason: Worlds 2007
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:05:19+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - sakjj85m
 sources:
 - document_id: gxwf1469
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/266
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:05:19+00'
   capture_id: 1870461
   wayback_url: https://web.archive.org/web/20080503190519id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/266
-source_selection: The catalog's primary source rendered.
+- document_id: sakjj85m
+  url: https://magic.wizards.com/en/articles/archive/arcana/logo-evolution-2003-01-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/logo-evolution-2003-01-15
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 21:26:53+00'
+  capture_id: 173458
+  wayback_url: https://web.archive.org/web/20220705212653id_/https://magic.wizards.com/en/articles/archive/arcana/logo-evolution-2003-01-15
+  sha256: b9fb33594bed84456ac82a82746b5ecc24bb7f81c3e8b9bca4bc38ccbb2610e8
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: gxwf1469
   capture_id: 1870461

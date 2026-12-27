@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/john-avon-land-sketches-2004-10-27
     captured_at: '2022-06-28 06:24:01+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - z3fns2kq
 sources:
 - document_id: scf0q2wj
   url: https://magic.wizards.com/en/articles/archive/john-avon-land-sketches-2004-10-27
@@ -42,7 +44,24 @@ sources:
   captured_at: '2022-06-28 06:24:01+00'
   capture_id: 714838
   wayback_url: https://web.archive.org/web/20220628062401id_/https://magic.wizards.com/en/articles/archive/john-avon-land-sketches-2004-10-27
-source_selection: The catalog's primary source rendered.
+- document_id: z3fns2kq
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/679
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/679
+  lang: en
+  template: aspx
+  captured_at: '2009-08-31 01:20:00+00'
+  capture_id: 760659
+  wayback_url: https://web.archive.org/web/20090831012000id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/679
+  sha256: bdebcb344df8930373ac600385d7ee2455cf6379ed2b9de727414d004553d297
+- document_id: z3fns2kq
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/679
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/679
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:18:13+00'
+  capture_id: 1901713
+  wayback_url: https://web.archive.org/web/20080503201813id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/679
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: scf0q2wj
   capture_id: 714838

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:41:00+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - ft31qanp
 sources:
 - document_id: a7t8srb8
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/980
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:41:00+00'
   capture_id: 1908622
   wayback_url: https://web.archive.org/web/20080503204100id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/980
-source_selection: The catalog's primary source rendered.
+- document_id: ft31qanp
+  url: https://magic.wizards.com/en/articles/archive/arcana/let-me-count-ways-2005-12-28
+  page_key: magic.wizards.com/en/articles/archive/arcana/let-me-count-ways-2005-12-28
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 04:12:45+00'
+  capture_id: 173350
+  wayback_url: https://web.archive.org/web/20220118041245id_/https://magic.wizards.com/en/articles/archive/arcana/let-me-count-ways-2005-12-28
+  sha256: a01ebd4d4b27804ec5448a8a6e5ab0e44d4cd818ff475bc922fcc92a0493f45e
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: a7t8srb8
   capture_id: 1908622
@@ -296,11 +307,11 @@ More detail?? Really. Okay. So the comprehensive rules say you win when your opp
 
 *Odyssey* Block has a cycle of 5 alternate win conditions:
 
-1.  Battle of Wits
-2.  Chance Encounter
-3.  Epic Struggle
-4.  Mortal Combat
-5.  Test of Endurance
+1.  [Battle of Wits](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits)
+2.  [Chance Encounter](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chance+Encounter)
+3.  [Epic Struggle](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Epic+Struggle)
+4.  [Mortal Combat](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat)
+5.  [Test of Endurance](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Test+of+Endurance)
 
 ### "5 Paths to Lose by Rules"
 
@@ -316,13 +327,13 @@ There are 5 ways your opponent can lose according to the [comprehensive rules](h
 
 There are 7 other alternate win conditions across various sets:
 
-1.  The Cheese Stands Alone
-2.  Now I Know My ABC's
-3.  Celestial Convergence
-4.  Coalition Victory
-5.  Darksteel Reactor
-6.  Door to Nothingness
-7.  Phage the Untouchable
+1.  [The Cheese Stands Alone](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Cheese+Stands+Alone)
+2.  [Now I Know My ABC's](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Now+I+Know+My+ABC%27s)
+3.  [Celestial Convergence](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Celestial+Convergence)
+4.  [Coalition Victory](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Victory)
+5.  [Darksteel Reactor](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor)
+6.  [Door to Nothingness](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Door+to+Nothingness)
+7.  [Phage the Untouchable](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable)
 
 (These last two are wins disguised as losses.)
 
@@ -330,26 +341,26 @@ There are 7 other alternate win conditions across various sets:
 
 There are 3 Final Fortunes:
 
-1.  Final Fortune
-2.  Last Chance
-3.  Warrior's Oath
+1.  [Final Fortune](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Fortune)
+2.  [Last Chance](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Chance)
+3.  [Warrior's Oath](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warrior%27s+Oath)
 
 ### "3 Liches to Live in Death"
 
 There are 3 Liches that can make your opponent lose the game:
 
-1.  Lich
-2.  Lich's Tomb
-3.  Nefarious Lich
+1.  [Lich](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich)
+2.  [Lich's Tomb](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Tomb)
+3.  [Nefarious Lich](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nefarious+Lich)
 
 ### "5 Risks for Those Who Find Them"
 
 And there are 5 other risky cards your opponent might use that can make him or her lose the game:
 
-1.  Amulet of Quoz
-2.  Forbidden Crypt
-3.  Form of the Squirrel
-4.  Rocket-Powered Turbo Slug
-5.  Transcendence
+1.  [Amulet of Quoz](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amulet+of+Quoz)
+2.  [Forbidden Crypt](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Crypt)
+3.  [Form of the Squirrel](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Squirrel)
+4.  [Rocket-Powered Turbo Slug](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rocket-Powered+Turbo+Slug)
+5.  [Transcendence](https://web.archive.org/web/20051228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Transcendence)
 
 Yup, 28.

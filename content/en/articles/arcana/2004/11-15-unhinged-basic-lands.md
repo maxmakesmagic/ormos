@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:19:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - vqm3t08e
 sources:
 - document_id: p6917kvm
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/692
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:19:20+00'
   capture_id: 1902288
   wayback_url: https://web.archive.org/web/20080503201920id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/692
-source_selection: The catalog's primary source rendered.
+- document_id: vqm3t08e
+  url: https://magic.wizards.com/en/articles/archive/arcana/unhinged-basic-lands-2004-11-15
+  page_key: magic.wizards.com/en/articles/archive/arcana/unhinged-basic-lands-2004-11-15
+  lang: en
+  template: drupal
+  captured_at: '2021-04-29 04:43:16+00'
+  capture_id: 217702
+  wayback_url: https://web.archive.org/web/20210429044316id_/https://magic.wizards.com/en/articles/archive/arcana/unhinged-basic-lands-2004-11-15
+  sha256: eb28e6ea0c3cf1f208f3b02906acfdea0acbd36f08cee50df6160a55998faf58
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: p6917kvm
   capture_id: 1902288

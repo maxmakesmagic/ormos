@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:44:56+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 7vgj10t4
 sources:
 - document_id: 6g2haqg9
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1378
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:44:56+00'
   capture_id: 1855467
   wayback_url: https://web.archive.org/web/20080503184456id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1378
-source_selection: The catalog's primary source rendered.
+- document_id: 7vgj10t4
+  url: https://magic.wizards.com/en/articles/archive/magic-invitational-apac-vote-2007-07-18
+  page_key: magic.wizards.com/en/articles/archive/magic-invitational-apac-vote-2007-07-18
+  lang: en
+  template: drupal
+  captured_at: '2021-10-19 05:35:29+00'
+  capture_id: 774422
+  wayback_url: https://web.archive.org/web/20211019053529id_/https://magic.wizards.com/en/articles/archive/magic-invitational-apac-vote-2007-07-18
+  sha256: 388b3e17775c29efe70e9c5d8d381e6ed59e0c93d4fd68b537d5afda08aaf5f6
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6g2haqg9
   capture_id: 1855467

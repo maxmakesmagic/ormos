@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:00:35+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - w2d284eh
 sources:
 - document_id: nm9avhs4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/58
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:00:35+00'
   capture_id: 1895613
   wayback_url: https://web.archive.org/web/20080503200035id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/58
-source_selection: The catalog's primary source rendered.
+- document_id: w2d284eh
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-cabal-surgeon-2002-03-25
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-cabal-surgeon-2002-03-25
+  lang: en
+  template: drupal
+  captured_at: '2022-07-04 00:53:00+00'
+  capture_id: 212824
+  wayback_url: https://web.archive.org/web/20220704005300id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-cabal-surgeon-2002-03-25
+  sha256: 33ac6f17296cb90cc1994a17721eec688717ec4db15d461554cde172388d7ba2
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: nm9avhs4
   capture_id: 1895613
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-Today's card is *Torment*'s Cabal Surgeon, by Donato Giancola. Donato is famous for his book covers as well as his **Magic** illustrations.
+Today's card is *Torment*'s [Cabal Surgeon](https://web.archive.org/web/20020325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Surgeon), by Donato Giancola. Donato is famous for his book covers as well as his **Magic** illustrations.
 
 ### 1\. Art Description
 

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2010-01-17 17:12:50+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - m4kbtrzp
 sources:
 - document_id: e7p0fngw
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/188
@@ -50,7 +52,16 @@ sources:
   captured_at: '2010-01-17 17:12:50+00'
   capture_id: 352222
   wayback_url: https://web.archive.org/web/20100117171250id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/188
-source_selection: The catalog's primary source rendered.
+- document_id: m4kbtrzp
+  url: https://magic.wizards.com/en/articles/archive/arcana/dauntlessly-escorting-2009-05-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/dauntlessly-escorting-2009-05-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 16:57:25+00'
+  capture_id: 155576
+  wayback_url: https://web.archive.org/web/20211024165725id_/https://magic.wizards.com/en/articles/archive/arcana/dauntlessly-escorting-2009-05-13
+  sha256: 859a2065814301c9c2119b3f00896945b8728e2e69c0ced174ce40bda905ef21
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: e7p0fngw
   capture_id: 352222
@@ -75,7 +86,7 @@ render_recovery:
     card text.
   occurrences: 1
 ---
-Let's talk about Dauntless Escort for a moment.
+Let's talk about [Dauntless Escort](https://web.archive.org/web/20090513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Escort) for a moment.
 
   
 

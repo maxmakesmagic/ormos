@@ -107,7 +107,7 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="keeper of kookus" src="https://i.ormos.uk/2f/28/2f28602fcc2db6bc06f2a86ef6d956d72818a891677b69ba960cb6ac12f4838d.jpg"></a></figure>
 
-Although goblins have [a distinctive look](/en/articles/arcana/2007/03-07-time-vs-goblins-2) in *Time Spiral* Block, the art for Thick-Skinned Goblin bears a number of similarities to *Visions*’ Keeper of Kookus. 
+Although goblins have [a distinctive look](/en/articles/arcana/2007/03-07-time-vs-goblins) in *Time Spiral* Block, the art for Thick-Skinned Goblin bears a number of similarities to *Visions*’ Keeper of Kookus.
 
   
 

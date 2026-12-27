@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=fc8007263a-EMAIL_CAMPAIGN_2019_07_26_09_25&utm_medium=email&utm_term=0_3cc7159252-fc8007263a-412580521&mc_cid=fc8007263a&mc_eid=517ff9110c
     captured_at: '2021-09-26 02:31:45+00'
     rule: meta.og_title
+  duplicate_sources:
+  - yyw67v1e
 sources:
 - document_id: qmheqvhw
   url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=fc8007263a-EMAIL_CAMPAIGN_2019_07_26_09_25&utm_medium=email&utm_term=0_3cc7159252-fc8007263a-412580521&mc_cid=fc8007263a&mc_eid=517ff9110c
@@ -26,7 +28,24 @@ sources:
   captured_at: '2021-09-26 02:31:45+00'
   capture_id: 1525873
   wayback_url: https://web.archive.org/web/20210926023145id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4?utm_source=ICO+Partners+Media+Contacts&utm_campaign=fc8007263a-EMAIL_CAMPAIGN_2019_07_26_09_25&utm_medium=email&utm_term=0_3cc7159252-fc8007263a-412580521&mc_cid=fc8007263a&mc_eid=517ff9110c
-source_selection: The catalog's primary source rendered.
+- document_id: yyw67v1e
+  url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4
+  page_key: magic.wizards.com/en/events/premierplay/mythicseries/2019MC4
+  lang: en
+  template: drupal
+  captured_at: '2022-11-06 15:08:53+00'
+  capture_id: 1525789
+  wayback_url: https://web.archive.org/web/20221106150853id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4
+  sha256: f50f069da3def7eb78f310c1dc6f4b3ae58c9756e8e45ba3ff1e786a336e8aa9
+- document_id: yyw67v1e
+  url: https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4/
+  page_key: magic.wizards.com/en/events/premierplay/mythicseries/2019MC4/
+  lang: en
+  template: drupal
+  captured_at: '2021-05-02 09:07:58+00'
+  capture_id: 1525786
+  wayback_url: https://web.archive.org/web/20210502090758id_/https://magic.wizards.com/en/events/premierplay/mythicseries/2019MC4/
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: qmheqvhw
   capture_id: 1525873

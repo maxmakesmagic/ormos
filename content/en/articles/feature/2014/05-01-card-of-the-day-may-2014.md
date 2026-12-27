@@ -170,7 +170,7 @@ The [*Vintage Masters* Card Image Gallery](https://web.archive.org/web/201405300
 
 ![Oakheart Dryads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oakheart+Dryads)
 
-[Oakheart Dryads](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oakheart+Dryads) – *Journey into Nyx*. Setessa (as you probably know) is one of [the three poleis of *Theros*](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2) . It is largely populated by women and children, and is [closely associated with the god of harvests, Karametra](/en/articles/magic-story/2014/01-28-the-gods-of-born-of-the-gods). Setessa has not been spared in the war between mortals and their gods, but its [well-trained warriors have acquitted themselves](/en/articles/magic-story/2014/03-26-seasons-in-setessa) well.
+[Oakheart Dryads](https://web.archive.org/web/20140501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oakheart+Dryads) – *Journey into Nyx*. Setessa (as you probably know) is one of [the three poleis of *Theros*](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2) . It is largely populated by women and children, and is [closely associated with the god of harvests, Karametra](/en/articles/magic-story/2014/01-28-the-gods-of-born-of-the-gods). Setessa has not been spared in the war between mortals and their gods, but its [well-trained warriors have acquitted themselves](/en/articles/magic-story/2014/03-26-seasons-in-setessa) well.
 
 ![Forgeborn Oreads](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgeborn+Oreads)
 

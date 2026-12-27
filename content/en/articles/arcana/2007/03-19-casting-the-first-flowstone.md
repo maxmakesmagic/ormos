@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-11-29 00:30:08+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - f4j46e04
 sources:
 - document_id: 8ptbtp3d
   url: https://magic.wizards.com/en/articles/archive/arcana/casting-first-flowstone-2007-03-19
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-11-29 00:30:08+00'
   capture_id: 154337
   wayback_url: https://web.archive.org/web/20211129003008id_/https://magic.wizards.com/en/articles/archive/arcana/casting-first-flowstone-2007-03-19
-source_selection: The catalog's primary source rendered.
+- document_id: f4j46e04
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1293
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1293
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:39:34+00'
+  capture_id: 1852982
+  wayback_url: https://web.archive.org/web/20080503183934id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1293
+  sha256: 2bf01fad62c7d4a6c45d2c96b88dd9138da6c0519d5068b3e1c537ea1d7cbd54
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8ptbtp3d
   capture_id: 154337

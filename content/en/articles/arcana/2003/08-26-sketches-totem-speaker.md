@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:25:26+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - w8pqy6w3
 sources:
 - document_id: 07g9p2yf
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/404
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:25:26+00'
   capture_id: 1881910
   wayback_url: https://web.archive.org/web/20080503192526id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/404
-source_selection: The catalog's primary source rendered.
+- document_id: w8pqy6w3
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-totem-speaker-2003-08-26
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-totem-speaker-2003-08-26
+  lang: en
+  template: drupal
+  captured_at: '2022-07-03 17:14:16+00'
+  capture_id: 213627
+  wayback_url: https://web.archive.org/web/20220703171416id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-totem-speaker-2003-08-26
+  sha256: e76d05302ea2340816e8c7ae4ca26d8789245f806697962234efd70b27ab1c3d
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 07g9p2yf
   capture_id: 1881910
@@ -103,7 +114,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" takes a look at the illustration of Totem Speaker from *Legions*. Darrell Riche was the man at the helm for the project.
+This week's "Sketches" takes a look at the illustration of [Totem Speaker](https://web.archive.org/web/20030826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Totem+Speaker) from *Legions*. Darrell Riche was the man at the helm for the project.
 
 ### 1\. Art Description
 
@@ -119,7 +130,7 @@ Here is Darrell's original sketch. The two creatures shown alongside the Elf Dru
 
 ![Totem Speaker sketch](https://i.ormos.uk/3c/6d/3c6d6cf23ceb03c2a9f269a79a7c178283b1f602873109ab62ef4040fbfffb06.jpg)
 
-First, the art team wanted to see bonespurs -- thick spikes made of bone -- coming out of the Speaker's companions, since they had to be recognizably beasts for the art to make sense; see also Enormous Baloth and Feral Throwback. Second, they wanted the elf himself to correspond to the *Legions* look for elves -- see also Wirewood Channeler and Elvish Soultiller. That meant a change to his chin (spikier) and hair (made of vines), and to be sure his skin ended up greenish, since by *Legions*, elves had acquired many characteristics of their buddies, the trees. 
+First, the art team wanted to see bonespurs -- thick spikes made of bone -- coming out of the Speaker's companions, since they had to be recognizably beasts for the art to make sense; see also [Enormous Baloth](https://web.archive.org/web/20030826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enormous+Baloth) and [Feral Throwback](https://web.archive.org/web/20030826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feral+Throwback). Second, they wanted the elf himself to correspond to the *Legions* look for elves -- see also [Wirewood Channeler](https://web.archive.org/web/20030826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Channeler) and [Elvish Soultiller](https://web.archive.org/web/20030826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Soultiller). That meant a change to his chin (spikier) and hair (made of vines), and to be sure his skin ended up greenish, since by *Legions*, elves had acquired many characteristics of their buddies, the trees.
 
 ### 3\. Final Art
 

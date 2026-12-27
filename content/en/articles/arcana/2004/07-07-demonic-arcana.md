@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:02:17+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - x7hk6rgc
 sources:
 - document_id: hnjrt6t4
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/601
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:02:17+00'
   capture_id: 1897214
   wayback_url: https://web.archive.org/web/20080503200217id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/601
-source_selection: The catalog's primary source rendered.
+- document_id: x7hk6rgc
+  url: https://magic.wizards.com/en/articles/archive/arcana/demonic-arcana-2004-07-07
+  page_key: magic.wizards.com/en/articles/archive/arcana/demonic-arcana-2004-07-07
+  lang: en
+  template: drupal
+  captured_at: '2022-08-07 22:44:10+00'
+  capture_id: 158072
+  wayback_url: https://web.archive.org/web/20220807224410id_/https://magic.wizards.com/en/articles/archive/arcana/demonic-arcana-2004-07-07
+  sha256: 19109e2733ed3b8317e8662c44d392bf734563aa6253afdc36a6a0c28f871248
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: hnjrt6t4
   capture_id: 1897214
@@ -101,16 +112,16 @@ Although it is Demon Week here on the site, we've shown lots of nifty demonic ti
 
 *   **[Sketches: Grinning Demon](/en/articles/arcana/2002/09-17-sketches-grinning-demon)** - See the development of the art of Ol' Grinny.
 
-*   **[*Onslaught* wallpaper and screensavers](/en/articles/arcana/2002/10-03-wallpaper-and-screensavers)** - A Grinning Demon desktop wallpaper is featured as one of the goodies linked from the *Onslaught* product page.
+*   **[*Onslaught* wallpaper and screensavers](/en/articles/arcana/2002/10-03-wallpaper-and-screensavers)** - A [Grinning Demon](https://web.archive.org/web/20040707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Demon) desktop wallpaper is featured as one of the goodies linked from the *Onslaught* product page.
 
-*   **[Sketches: Havoc Demon](/en/articles/arcana/2003/01-28-sketches-havoc-demon-2)** - Check out how the look of the Thomas Baxa demon came to be.
+*   **[Sketches: Havoc Demon](/en/articles/arcana/2003/01-28-sketches-havoc-demon)** - Check out how the look of the Thomas Baxa demon came to be.
 
-*   **[The new look of tokens](/en/articles/arcana/2003/09-24-the-new-look-of-tokens)** - A peek at token promo cards in the new card face, featuring the Promise of Power demon token.
+*   **[The new look of tokens](/en/articles/arcana/2003/09-24-the-new-look-of-tokens)** - A peek at token promo cards in the new card face, featuring the [Promise of Power](https://web.archive.org/web/20040707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) demon token.
 
 And now let's add to the list -- here's a new demonic tidbit for today.
 
 ### *Mirrodin* Demon Horns
 
-Although they were painted by three different artists, the look of demon horns in *Mirrodin* block is very consistent. Compare the jagged, curving horns of Reiver Demon, the Promise of Power token card, and of course, Demon's Horn:
+Although they were painted by three different artists, the look of demon horns in *Mirrodin* block is very consistent. Compare the jagged, curving horns of [Reiver Demon](https://web.archive.org/web/20040707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reiver+Demon), the [Promise of Power](https://web.archive.org/web/20040707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) token card, and of course, [Demon's Horn](https://web.archive.org/web/20040707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Horn):
 
 ![Demon horns](https://i.ormos.uk/04/82/04829662df2916f2ad7f0fa00740964b8c880572eddc95eb4fe0608e49a6ef02.jpg)

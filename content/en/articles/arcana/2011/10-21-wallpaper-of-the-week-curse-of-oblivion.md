@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 20:07:17+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - x6jwxxmf
 sources:
 - document_id: 3wkaps0n
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-curse-oblivion-2011-10-21
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 20:07:17+00'
   capture_id: 219485
   wayback_url: https://web.archive.org/web/20220630200717id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-curse-oblivion-2011-10-21
-source_selection: The catalog's primary source rendered.
+- document_id: x6jwxxmf
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/825
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/825
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 18:39:51+00'
+  capture_id: 375324
+  wayback_url: https://web.archive.org/web/20130905183951id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/825
+  sha256: 0f22279f84a4f622325641dc0a62b927c5727feb906a07c3a218051282e988e1
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3wkaps0n
   capture_id: 219485

@@ -33,6 +33,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/onslaught-green-tokens-2002-11-06
     captured_at: '2017-08-17 19:10:17+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - hr9k1xk0
 sources:
 - document_id: 5csw7919
   url: http://magic.wizards.com/en/articles/archive/onslaught-green-tokens-2002-11-06
@@ -42,7 +44,24 @@ sources:
   captured_at: '2017-08-17 19:10:17+00'
   capture_id: 1122583
   wayback_url: https://web.archive.org/web/20170817191017id_/http://magic.wizards.com/en/articles/archive/onslaught-green-tokens-2002-11-06
-source_selection: The catalog's primary source rendered.
+- document_id: hr9k1xk0
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/221
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/221
+  lang: en
+  template: aspx
+  captured_at: '2011-02-07 10:39:55+00'
+  capture_id: 751777
+  wayback_url: https://web.archive.org/web/20110207103955id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/221
+  sha256: d59f2deedc95e4d7a0cbd57bd5da5c654e35cab9ef545aa8ba6485ecbe542025
+- document_id: hr9k1xk0
+  url: http://wizards.com/default.asp?x=mtgcom/arcana/221
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/221
+  lang: en
+  template: classic_asp
+  captured_at: '2007-10-21 15:51:55+00'
+  capture_id: 1866584
+  wayback_url: https://web.archive.org/web/20071021155155id_/http://wizards.com/default.asp?x=mtgcom/arcana/221
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5csw7919
   capture_id: 1122583

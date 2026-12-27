@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2017-07-15 21:43:36+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - h5va2m3y
 sources:
 - document_id: g64mhfy6
   url: http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-griselbrand-2012-04-20
@@ -50,7 +52,16 @@ sources:
   captured_at: '2017-07-15 21:43:36+00'
   capture_id: 219552
   wayback_url: https://web.archive.org/web/20170715214336id_/http://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-griselbrand-2012-04-20
-source_selection: The catalog's primary source rendered.
+- document_id: h5va2m3y
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/955
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/955
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:21:58+00'
+  capture_id: 378431
+  wayback_url: https://web.archive.org/web/20130905212158id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/955
+  sha256: d848a3aa1c6d0ba4cf6d40105bf118050b4125148f559ffa1da32b232dd1b2ee
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: g64mhfy6
   capture_id: 219552

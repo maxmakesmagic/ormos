@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
     captured_at: '2018-12-05 02:47:33+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - aw43ymva
 sources:
 - document_id: 6n60nfvn
   url: https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
@@ -33,7 +35,16 @@ sources:
   captured_at: '2018-12-05 02:47:33+00'
   capture_id: 69162
   wayback_url: https://web.archive.org/web/20181205024733id_/https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
-source_selection: The catalog's primary source rendered.
+- document_id: aw43ymva
+  url: https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
+  page_key: magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
+  lang: nl
+  template: drupal
+  captured_at: '2022-08-08 19:46:18+00'
+  capture_id: 69166
+  wayback_url: https://web.archive.org/web/20220808194618id_/https://magic.wizards.com/en/events/coverage/gplv17-legacy/round-12-pairings-2017-06-16
+  sha256: 0dff319c3c47b0341481d2685eee4811b5aa16e76b8c6c3974b811e391c889be
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6n60nfvn
   capture_id: 69162

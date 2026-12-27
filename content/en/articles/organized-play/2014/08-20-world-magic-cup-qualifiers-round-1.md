@@ -7,7 +7,9 @@ title: World Magic Cup Qualifiers, Round 1
 published: '2014-08-20'
 column_slug: organized-play
 column: Organized Play
-authors: []
+authors:
+- slug: mike-rosenberg-59307b90
+  name: Mike Rosenberg
 detected_lang: en
 metadata_evidence:
   title:
@@ -31,6 +33,15 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/op/world-magic-cup-qualifiers-round-1-2014-08-20
     captured_at: '2014-08-25 23:08:51+00'
     rule: url.article_section
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-qualifiers-round-1-2014-08-20
+    lang_detected: en
+    capture_id: 1128950
+    url: https://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-qualifiers-round-1-2014-08-20
+    captured_at: '2021-10-23 19:43:26+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - y6gn4mgd
 sources:
 - document_id: assan7t3
   url: http://magic.wizards.com/en/articles/archive/op/world-magic-cup-qualifiers-round-1-2014-08-20
@@ -40,7 +51,16 @@ sources:
   captured_at: '2014-08-25 23:08:51+00'
   capture_id: 1122833
   wayback_url: https://web.archive.org/web/20140825230851id_/http://magic.wizards.com/en/articles/archive/op/world-magic-cup-qualifiers-round-1-2014-08-20
-source_selection: The catalog's primary source rendered.
+- document_id: y6gn4mgd
+  url: https://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-qualifiers-round-1-2014-08-20
+  page_key: magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-qualifiers-round-1-2014-08-20
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 19:43:26+00'
+  capture_id: 1128950
+  wayback_url: https://web.archive.org/web/20211023194326id_/https://magic.wizards.com/en/articles/archive/organized-play/world-magic-cup-qualifiers-round-1-2014-08-20
+  sha256: f5637f633a1828b9c6b45c1992faa4f7c81ab55dab769ba282a2e91adc470023
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: assan7t3
   capture_id: 1122833

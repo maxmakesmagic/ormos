@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-03 11:15:54+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v289mtnf
 sources:
 - document_id: khh5vqn9
   url: https://magic.wizards.com/en/articles/archive/arcana/ancestral-recall-wallpaper-2013-12-18
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-03 11:15:54+00'
   capture_id: 148162
   wayback_url: https://web.archive.org/web/20220703111554id_/https://magic.wizards.com/en/articles/archive/arcana/ancestral-recall-wallpaper-2013-12-18
-source_selection: The catalog's primary source rendered.
+- document_id: v289mtnf
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1388
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1388
+  lang: en
+  template: aspx
+  captured_at: '2014-05-09 09:55:07+00'
+  capture_id: 343826
+  wayback_url: https://web.archive.org/web/20140509095507id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1388
+  sha256: aa19ddbf03726ded6158434b23e2d0d15ef546e98bceffc48cc6e8861834716c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: khh5vqn9
   capture_id: 148162

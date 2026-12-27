@@ -79,7 +79,7 @@ render_recovery: []
 
 Entry fee varies from location to location. Check with local organizer for specific information.
 
-[![](https://i.ormos.uk/8c/17/8c172986520dcaa2903f4f79a8453a44ac60eb3dcfa184cca748c774f595f2af.jpg)](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists-2)
+[![](https://i.ormos.uk/8c/17/8c172986520dcaa2903f4f79a8453a44ac60eb3dcfa184cca748c774f595f2af.jpg)](/en/articles/event-coverage/undated/pro-tourvalencia-qualifying-season-top-8-decklists)
 
 ### Tournament Structure
 

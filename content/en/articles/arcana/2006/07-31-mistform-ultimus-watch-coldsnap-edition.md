@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-27 23:29:38+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - p9n62tp0
 sources:
 - document_id: kyd7n1j7
   url: https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-coldsnap-edition-2006-07-31
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-27 23:29:38+00'
   capture_id: 183316
   wayback_url: https://web.archive.org/web/20220627232938id_/https://magic.wizards.com/en/articles/archive/arcana/mistform-ultimus-watch-coldsnap-edition-2006-07-31
-source_selection: The catalog's primary source rendered.
+- document_id: p9n62tp0
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1131
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1131
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:28:03+00'
+  capture_id: 1850259
+  wayback_url: https://web.archive.org/web/20080503182803id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1131
+  sha256: 3901f4910888b6f3494a3c00bc58c4c751760a033d305eef3691ee109968e5e9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kyd7n1j7
   capture_id: 183316

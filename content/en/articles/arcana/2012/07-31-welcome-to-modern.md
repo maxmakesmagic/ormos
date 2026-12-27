@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/welcome-modern-2012-07-31
     captured_at: '2022-08-11 12:18:51+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - w97q0bj9
 sources:
 - document_id: kdnthyx2
   url: https://magic.wizards.com/en/articles/archive/welcome-modern-2012-07-31
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-08-11 12:18:51+00'
   capture_id: 1242018
   wayback_url: https://web.archive.org/web/20220811121851id_/https://magic.wizards.com/en/articles/archive/welcome-modern-2012-07-31
-source_selection: The catalog's primary source rendered.
+- document_id: w97q0bj9
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1027
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1027
+  lang: en
+  template: aspx
+  captured_at: '2013-05-19 13:42:04+00'
+  capture_id: 332600
+  wayback_url: https://web.archive.org/web/20130519134204id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1027
+  sha256: de91fb45f26a286fdc52f38102131b96d89e8f018e11b4b994e93398beb1903c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: kdnthyx2
   capture_id: 1242018

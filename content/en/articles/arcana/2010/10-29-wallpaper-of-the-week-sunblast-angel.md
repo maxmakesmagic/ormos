@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-10 23:35:22+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - y2b23pr1
 sources:
 - document_id: t18806xr
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sunblast-angel-2010-10-29
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-10 23:35:22+00'
   capture_id: 219748
   wayback_url: https://web.archive.org/web/20220810233522id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-sunblast-angel-2010-10-29
-source_selection: The catalog's primary source rendered.
+- document_id: y2b23pr1
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/570
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/570
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:34:12+00'
+  capture_id: 363249
+  wayback_url: https://web.archive.org/web/20130905213412id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/570
+  sha256: e149c2cdeba0cae7cbe5742d895f548d00dcf74eadfcb6436a4fe3c5f196eafd
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: t18806xr
   capture_id: 219748

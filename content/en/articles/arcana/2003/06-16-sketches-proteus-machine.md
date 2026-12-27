@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:14:34+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - xe7a69xg
 sources:
 - document_id: 8b8tvebf
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/369
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:14:34+00'
   capture_id: 1879006
   wayback_url: https://web.archive.org/web/20080503191434id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/369
-source_selection: The catalog's primary source rendered.
+- document_id: xe7a69xg
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-proteus-machine-2003-06-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-proteus-machine-2003-06-16
+  lang: en
+  template: drupal
+  captured_at: '2022-06-29 13:45:00+00'
+  capture_id: 213387
+  wayback_url: https://web.archive.org/web/20220629134500id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-proteus-machine-2003-06-16
+  sha256: 9d904e6ed72333d1b26e515bf2434af6511cf69ba9505c56854ea821e8eb7db3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 8b8tvebf
   capture_id: 1879006
@@ -71,7 +82,7 @@ render_recovery:
 ---
 * * *
 
-This week's "Sketches" looks at the only artifact creature in *Scourge*, Proteus Machine. The Machine was illustrated by Greg Staples (who, you may not know, also did the five creature-themed top banners for this very website).
+This week's "Sketches" looks at the only artifact creature in *Scourge*, [Proteus Machine](https://web.archive.org/web/20030616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proteus+Machine). The Machine was illustrated by Greg Staples (who, you may not know, also did the five creature-themed top banners for this very website).
 
 ### 1\. Art Description
 
@@ -81,7 +92,7 @@ These were the instructions given to the artist:
 
 ### 2\. Sketches
 
-Here is a preliminary sketch of Proteus Machine submitted by Greg. The word "Transformer" is at the bottom because that was the card's playtest name.
+Here is a preliminary sketch of [Proteus Machine](https://web.archive.org/web/20030616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Proteus+Machine) submitted by Greg. The word "Transformer" is at the bottom because that was the card's playtest name.
 
 ![Proteus Machine sketch #1](https://i.ormos.uk/4a/8c/4a8c40750b97b39f615fad955b8603408700b53ab27fb9b3775960b71e6c86cc.jpg)
 

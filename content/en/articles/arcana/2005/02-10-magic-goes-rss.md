@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:24:04+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - s20tdrme
 sources:
 - document_id: dkdggzm9
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/754
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:24:04+00'
   capture_id: 1904242
   wayback_url: https://web.archive.org/web/20080503202404id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/754
-source_selection: The catalog's primary source rendered.
+- document_id: s20tdrme
+  url: http://magic.wizards.com/en/articles/archive/arcana/magic-goes-rss-2005-02-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/magic-goes-rss-2005-02-10
+  lang: en
+  template: drupal
+  captured_at: '2017-08-16 18:01:19+00'
+  capture_id: 178744
+  wayback_url: https://web.archive.org/web/20170816180119id_/http://magic.wizards.com/en/articles/archive/arcana/magic-goes-rss-2005-02-10
+  sha256: 9198742b324b2e5fb9f66fad0dc7129e2f185e228984e9c33f6803cb1823c0e7
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: dkdggzm9
   capture_id: 1904242

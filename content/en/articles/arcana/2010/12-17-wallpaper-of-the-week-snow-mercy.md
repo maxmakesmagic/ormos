@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 18:57:33+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 6sqkhe8a
 sources:
 - document_id: 5ycy6v39
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/605
@@ -50,7 +52,16 @@ sources:
   captured_at: '2013-09-05 18:57:33+00'
   capture_id: 368736
   wayback_url: https://web.archive.org/web/20130905185733id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/605
-source_selection: The catalog's primary source rendered.
+- document_id: 6sqkhe8a
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-snow-mercy-2010-12-17
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-snow-mercy-2010-12-17
+  lang: en
+  template: drupal
+  captured_at: '2022-08-18 04:46:10+00'
+  capture_id: 219725
+  wayback_url: https://web.archive.org/web/20220818044610id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-snow-mercy-2010-12-17
+  sha256: 69d1ee9f5a20121cf66de754194e8884a867e817697054e68d3da5d3feb67372
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5ycy6v39
   capture_id: 368736

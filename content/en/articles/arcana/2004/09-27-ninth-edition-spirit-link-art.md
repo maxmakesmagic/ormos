@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:06:24+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - n28ym375
 sources:
 - document_id: 38mt3rjk
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/657
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:06:24+00'
   capture_id: 1900478
   wayback_url: https://web.archive.org/web/20080503200624id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/657
-source_selection: The catalog's primary source rendered.
+- document_id: n28ym375
+  url: https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-spirit-link-art-2004-09-27
+  page_key: magic.wizards.com/en/articles/archive/arcana/ninth-edition-spirit-link-art-2004-09-27
+  lang: en
+  template: drupal
+  captured_at: '2022-06-27 04:01:10+00'
+  capture_id: 186110
+  wayback_url: https://web.archive.org/web/20220627040110id_/https://magic.wizards.com/en/articles/archive/arcana/ninth-edition-spirit-link-art-2004-09-27
+  sha256: e05b9eb9411f220d10935d2c0b9d40081c510a8399e849042cf7fff7ff2626f3
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 38mt3rjk
   capture_id: 1900478
@@ -87,14 +98,14 @@ render_recovery:
 ---
 * * *
 
-In the [Selecting *Ninth Edition* Wrap-up article](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) you saw the final art for Dancing Scimitar and Mahamoti Djinn. As you can see, they turned out terrific; if you voted on the Selecting *Ninth Edition* sketches over the last few months, they just prove how good an art director you were. 
+In the [Selecting *Ninth Edition* Wrap-up article](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) you saw the final art for [Dancing Scimitar](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar) and [Mahamoti Djinn](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn). As you can see, they turned out terrific; if you voted on the Selecting *Ninth Edition* sketches over the last few months, they just prove how good an art director you were.
 
 ![Ron Spears' Dancing Scimitar and Greg Staples' Mahamoti Djinn](https://i.ormos.uk/67/b4/67b455cae7fb3a8d1866b86b8e913a0feaac555da56350b580eef738d70b57ba.jpg)  
-*Ron Spears' Dancing Scimitar and Greg Staples' Mahamoti Djinn*
+*Ron Spears' [Dancing Scimitar](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar) and Greg Staples' [Mahamoti Djinn](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mahamoti+Djinn)*
 
-Well, here's more proof of your artistic eye. Behold Kev Walker's amazing Spirit Link.
+Well, here's more proof of your artistic eye. Behold Kev Walker's amazing [Spirit Link](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Link).
 
 ![Kev Walker's Spirit Link](https://i.ormos.uk/6a/c4/6ac4ebb899f8c15109b3e9419e707aa7f292dcc367be64239b4844a8ca6e0537.jpg)  
-*Spirit Link art by Kev Walker*
+*[Spirit Link](https://web.archive.org/web/20040927000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+Link) art by Kev Walker*
 
 Watch Magic Arcana in the coming weeks for more previews of the final art from *Ninth Edition*.

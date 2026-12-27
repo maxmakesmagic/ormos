@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-12 05:38:24+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - rpykkmn7
 sources:
 - document_id: 1rckfcg0
   url: https://magic.wizards.com/en/articles/archive/arcana/friday-night-countdown-return-ravnica-2012-10-26
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-12 05:38:24+00'
   capture_id: 167258
   wayback_url: https://web.archive.org/web/20220812053824id_/https://magic.wizards.com/en/articles/archive/arcana/friday-night-countdown-return-ravnica-2012-10-26
-source_selection: The catalog's primary source rendered.
+- document_id: rpykkmn7
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1090
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1090
+  lang: en
+  template: aspx
+  captured_at: '2013-05-17 10:36:15+00'
+  capture_id: 334293
+  wayback_url: https://web.archive.org/web/20130517103615id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1090
+  sha256: 2e1a32ff19f75a37b01ec1222746474d4857f45c7e38b3104d9c57a3669808f6
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 1rckfcg0
   capture_id: 167258

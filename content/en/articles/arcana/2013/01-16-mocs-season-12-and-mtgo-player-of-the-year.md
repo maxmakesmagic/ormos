@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2014-04-24 16:22:29+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - xq3kjwfn
 sources:
 - document_id: 6wa9s92n
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1148
@@ -50,32 +52,37 @@ sources:
   captured_at: '2014-04-24 16:22:29+00'
   capture_id: 335194
   wayback_url: https://web.archive.org/web/20140424162229id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1148
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 6wa9s92n
-  capture_id: 335194
-  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1148
-  wayback_url: https://web.archive.org/web/20140424162229id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1148
-  captured_at: '2014-04-24 16:22:29+00'
-  template: aspx
   sha256: 4be2d534994548a36274bca04f3419d139d030a4487808672f5c0e29509bf940
-render_recovery:
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/armkeBHpzUc
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
-- code: unsupported_embedded_media
-  element: iframe
-  target: http://www.youtube.com/embed/-Hw66z80XPM
-  reason: The preview omitted the iframe that loads this separate page.
-  occurrences: 1
+- document_id: xq3kjwfn
+  url: https://magic.wizards.com/en/articles/archive/arcana/mocs-season-12-and-mtgo-player-year-2013-01-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/mocs-season-12-and-mtgo-player-year-2013-01-16
+  lang: en
+  template: drupal
+  captured_at: '2022-07-05 12:03:05+00'
+  capture_id: 183352
+  wayback_url: https://web.archive.org/web/20220705120305id_/https://magic.wizards.com/en/articles/archive/arcana/mocs-season-12-and-mtgo-player-year-2013-01-16
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: xq3kjwfn
+  capture_id: 183352
+  url: https://magic.wizards.com/en/articles/archive/arcana/mocs-season-12-and-mtgo-player-year-2013-01-16
+  wayback_url: https://web.archive.org/web/20220705120305id_/https://magic.wizards.com/en/articles/archive/arcana/mocs-season-12-and-mtgo-player-year-2013-01-16
+  captured_at: '2022-07-05 12:03:05+00'
+  template: drupal
+  sha256: efd879936f9753ffbfd0d02a53708481ebf1c54b5f5ffd0a2b37c368625b55f6
+render_recovery: []
 ---
 You're curious about how Season 12 of the **Magic Online** Championship Series went on December 8, 2012. And Rashad Miller has the news!
 
-  
+![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/armkeBHpzUc)
+
+[](#)
 
   
   
 
 And *now* you're wondering what happened with the **Magic Online** Player of the Year championship on December 15, 2012. Again, Rashad Miller saw you coming!
+
+![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)[.](http://www.youtube.com/embed/-Hw66z80XPM)
+
+[](#)

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:50:57+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - mmcm478p
 sources:
 - document_id: 51n94yj5
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1471
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:50:57+00'
   capture_id: 1857324
   wayback_url: https://web.archive.org/web/20080503185057id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1471
-source_selection: The catalog's primary source rendered.
+- document_id: mmcm478p
+  url: https://magic.wizards.com/en/articles/archive/boggart-weaponry-2007-11-29
+  page_key: magic.wizards.com/en/articles/archive/boggart-weaponry-2007-11-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-26 17:07:59+00'
+  capture_id: 230084
+  wayback_url: https://web.archive.org/web/20220126170759id_/https://magic.wizards.com/en/articles/archive/boggart-weaponry-2007-11-29
+  sha256: 1208ec9dd4e47b36129b4948b7f1e65f7f722a616d10032ab0cab3f07662843d
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 51n94yj5
   capture_id: 1857324

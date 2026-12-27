@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-02-03 05:58:19+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - ykgqzvg3
 sources:
 - document_id: wnz8kcvc
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1654&print=true
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-08-26 15:01:54+00'
   capture_id: 1861463
   wayback_url: https://web.archive.org/web/20080826150154id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1654
-source_selection: The catalog's primary source rendered.
+- document_id: ykgqzvg3
+  url: https://magic.wizards.com/en/articles/archive/arcana/shard-preview-esper-2008-08-13
+  page_key: magic.wizards.com/en/articles/archive/arcana/shard-preview-esper-2008-08-13
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 22:55:46+00'
+  capture_id: 191676
+  wayback_url: https://web.archive.org/web/20211022225546id_/https://magic.wizards.com/en/articles/archive/arcana/shard-preview-esper-2008-08-13
+  sha256: 9dcd260aca7467b69a6ee700d32104fcb9201658cd410a78c0d799f939518656
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: wnz8kcvc
   capture_id: 249346

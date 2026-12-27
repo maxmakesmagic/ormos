@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:51:53+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - w8f6ed3d
 sources:
 - document_id: 3v5wv3rs
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/148
@@ -50,7 +52,24 @@ sources:
   captured_at: '2008-05-03 18:51:53+00'
   capture_id: 1857422
   wayback_url: https://web.archive.org/web/20080503185153id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/148
-source_selection: The catalog's primary source rendered.
+- document_id: w8f6ed3d
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-18 17:37:50+00'
+  capture_id: 213225
+  wayback_url: https://web.archive.org/web/20220118173750id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29
+  sha256: 2ee5c3d1e8580aa351e31e7ee0899bff38dd6de603088ec85c6d5e0962bc5f11
+- document_id: w8f6ed3d
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29-0
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29-0
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:41:30+00'
+  capture_id: 213226
+  wayback_url: https://web.archive.org/web/20211015214130id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-mirror-wall-2002-07-29-0
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3v5wv3rs
   capture_id: 1857422
@@ -71,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-This week's Sketches looks at the *Judgment* common Mirror Wall. The story of this card's art is actually pretty funny.
+This week's Sketches looks at the *Judgment* common [Mirror Wall](https://web.archive.org/web/20020729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Wall). The story of this card's art is actually pretty funny.
 
 ### 1\. Art Description
 

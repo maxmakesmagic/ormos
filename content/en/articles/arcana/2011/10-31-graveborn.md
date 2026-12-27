@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-08-10 23:07:27+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - mjsvtyzx
 sources:
 - document_id: 2ezy6bbd
   url: https://magic.wizards.com/en/articles/archive/arcana/graveborn-2011-10-31
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-08-10 23:07:27+00'
   capture_id: 168331
   wayback_url: https://web.archive.org/web/20220810230727id_/https://magic.wizards.com/en/articles/archive/arcana/graveborn-2011-10-31
-source_selection: The catalog's primary source rendered.
+- document_id: mjsvtyzx
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/831
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/831
+  lang: en
+  template: aspx
+  captured_at: '2014-04-28 18:42:11+00'
+  capture_id: 375502
+  wayback_url: https://web.archive.org/web/20140428184211id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/831
+  sha256: d9554a918429643b4676276fefc73e78c4231a62568cf9588de025090b81e2b8
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2ezy6bbd
   capture_id: 168331
@@ -67,4 +78,4 @@ Anyway! In honor of the holiday on which you're *supposed* to read this, we've g
 
 ![](https://i.ormos.uk/fc/ba/fcba511b6ed02f0301e7d830e194f4ff66e6708a2bfb67d208fb055014fa185c.jpg)  
 
-*Premium Deck Series: Graveborn* will be available for sale on November 18, 2011 at an MSRP of $34.99. More information is available in [the announcement](/en/articles/arcana/2011/06-21-announcing-premium-deck-series-graveborn-2).
+*Premium Deck Series: Graveborn* will be available for sale on November 18, 2011 at an MSRP of $34.99. More information is available in [the announcement](/en/articles/arcana/2011/06-21-announcing-premium-deck-series-graveborn).

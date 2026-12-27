@@ -178,4 +178,4 @@ Thanks for reading and thanks for playing, and I'll see you next week.
 
  
 
-We [already showed you](/en/articles/arcana/2009/03-09-alara-reborn-preview-card-2) one multicolored card from *Alara Reborn*, so those of you who voted 0 get no points even if you were being snarky. Those of you who voted 1 would have caught us if that card was a deliberate trick on our part, but it wasn't. *Alara Reborn* will contain lots of new multicolored goodness.
+We [already showed you](/en/articles/arcana/2009/03-09-alara-reborn-preview-card) one multicolored card from *Alara Reborn*, so those of you who voted 0 get no points even if you were being snarky. Those of you who voted 1 would have caught us if that card was a deliberate trick on our part, but it wasn't. *Alara Reborn* will contain lots of new multicolored goodness.

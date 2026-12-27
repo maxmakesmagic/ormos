@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2011-09-15 17:48:16+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - 6s1ghntm
 sources:
 - document_id: 4hb2fxcj
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/659&print=true
@@ -50,7 +52,16 @@ sources:
   captured_at: '2011-09-15 17:48:16+00'
   capture_id: 198660
   wayback_url: https://web.archive.org/web/20110915174816id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/659&print=true
-source_selection: The catalog's primary source rendered.
+- document_id: 6s1ghntm
+  url: https://magic.wizards.com/en/articles/archive/arcana/marchs-fnm-card-2011-03-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/marchs-fnm-card-2011-03-03
+  lang: en
+  template: drupal
+  captured_at: '2022-10-05 16:57:06+00'
+  capture_id: 179966
+  wayback_url: https://web.archive.org/web/20221005165706id_/https://magic.wizards.com/en/articles/archive/arcana/marchs-fnm-card-2011-03-03
+  sha256: a67b7ee735c1cd333efd44f1902a8a48db2a800bd378fdfd8d647f9096886e5a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4hb2fxcj
   capture_id: 198660

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:38:54+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 2mhj598t
 sources:
 - document_id: 25tc6pb1
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1284
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:38:54+00'
   capture_id: 1852821
   wayback_url: https://web.archive.org/web/20080503183854id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1284
-source_selection: The catalog's primary source rendered.
+- document_id: 2mhj598t
+  url: https://magic.wizards.com/en/articles/archive/arcana/boombust-mural-2007-03-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/boombust-mural-2007-03-06
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:34:39+00'
+  capture_id: 153657
+  wayback_url: https://web.archive.org/web/20211130103439id_/https://magic.wizards.com/en/articles/archive/arcana/boombust-mural-2007-03-06
+  sha256: f893645fca0abe695c21fb5c1936a2e73b7f311e9ecad328d4f23a476ffdcb93
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 25tc6pb1
   capture_id: 1852821

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-06-30 14:56:58+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - csan6hjw
 sources:
 - document_id: 1e2emgdk
   url: https://magic.wizards.com/en/articles/archive/arcana/zendikar-islands-2009-08-11-0
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-06-30 14:56:58+00'
   capture_id: 221559
   wayback_url: https://web.archive.org/web/20220630145658id_/https://magic.wizards.com/en/articles/archive/arcana/zendikar-islands-2009-08-11-0
-source_selection: The catalog's primary source rendered.
+- document_id: csan6hjw
+  url: https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/252
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/252
+  lang: en
+  template: aspx
+  captured_at: '2013-06-30 22:13:06+00'
+  capture_id: 353448
+  wayback_url: https://web.archive.org/web/20130630221306id_/https://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/252
+  sha256: f9fa5fe65c09b3c978d5ce32e483ab2e06341a00046de587f7a990f9839b3627
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 1e2emgdk
   capture_id: 221559
@@ -61,7 +72,7 @@ archive_source:
   sha256: 77d18a949829e4a1f590ac2a382a8ead0ad6f999864e812c2a21e4200d0094d8
 render_recovery: []
 ---
-As you know if you read [yesterday's Arcana](https://web.archive.org/web/20090811000000/https://magic.wizards.com/en/articles/archive/zendikar-plains-2009-08-10), *Zendikar* basic lands come in two flavors. First, there are the Intro Pack variety, seen here in the handsome "[Island](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)" genus.
+As you know if you read [yesterday's Arcana](/en/articles/arcana/2009/08-10-zendikar-plains), *Zendikar* basic lands come in two flavors. First, there are the Intro Pack variety, seen here in the handsome "[Island](https://web.archive.org/web/20090811000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)" genus.
 
 <table><tbody><tr><td><img alt="" src="https://i.ormos.uk/3a/7b/3a7b9335300a4e41527e0a13064e4fb52a3d971d5e5d4009ae0b9fdfd34a1b08.jpg"></td><td><img alt="" src="https://i.ormos.uk/b4/86/b48677aee2e8f2c1dd030089aae100f91dd028c7478eaaa401b79b26b7c367a7.jpg"></td></tr></tbody></table>
 

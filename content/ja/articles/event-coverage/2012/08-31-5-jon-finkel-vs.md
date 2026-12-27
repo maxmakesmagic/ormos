@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31-0
     captured_at: '2022-05-17 11:32:22+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - xttf3ztm
 sources:
 - document_id: 22vvf86q
   url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-17 11:32:22+00'
   capture_id: 309402
   wayback_url: https://web.archive.org/web/20220517113222id_/https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31-0
-source_selection: The catalog's primary source rendered.
+- document_id: xttf3ztm
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 03:58:28+00'
+  capture_id: 309401
+  wayback_url: https://web.archive.org/web/20210503035828id_/https://magic.wizards.com/en/articles/archive/event-coverage/%E7%AC%AC%EF%BC%95%E5%9B%9E%E6%88%A6%EF%BC%9A%E3%81%84%E3%81%A4%E3%82%82%E6%89%8B%E5%85%83%E3%81%AB%E3%80%8C%E8%96%AC%E7%93%B6%E3%80%8D%E3%82%92jon-finkel%EF%BC%88%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%EF%BC%89-vs-%E5%85%AB%E5%8D%81%E5%B2%A1%E7%BF%94%E5%A4%AA%EF%BC%88%E6%97%A5%E6%9C%AC%EF%BC%89-2012-08-31
+  sha256: 0bc6448185dd1934b40300b37065b1d154ddfac26666e1ecdea57aafda4888af
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 22vvf86q
   capture_id: 309402

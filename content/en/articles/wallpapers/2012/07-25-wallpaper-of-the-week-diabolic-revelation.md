@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-diabolic-revelation-2012-07-25
     captured_at: '2022-01-21 04:17:25+00'
     rule: url.article_section
+  duplicate_sources:
+  - a0hcdxhj
 sources:
 - document_id: 0fq2ajm6
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-diabolic-revelation-2012-07-25
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-21 04:17:25+00'
   capture_id: 1230811
   wayback_url: https://web.archive.org/web/20220121041725id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-diabolic-revelation-2012-07-25
-source_selection: The catalog's primary source rendered.
+- document_id: a0hcdxhj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1023
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1023
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:08:08+00'
+  capture_id: 319801
+  wayback_url: https://web.archive.org/web/20130905220808id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1023
+  sha256: 901d6687b838918b3c6db010eed7809a447a5f8ef1084590826448175a827b2e
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0fq2ajm6
   capture_id: 1230811

@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:08:23+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 8227wa1b
 sources:
 - document_id: 32pb6jvg
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/301
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:08:23+00'
   capture_id: 1873533
   wayback_url: https://web.archive.org/web/20080503190823id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/301
-source_selection: The catalog's primary source rendered.
+- document_id: 8227wa1b
+  url: https://magic.wizards.com/en/articles/archive/arcana/sideboard-45-2003-03-06
+  page_key: magic.wizards.com/en/articles/archive/arcana/sideboard-45-2003-03-06
+  lang: en
+  template: drupal
+  captured_at: '2022-07-27 16:42:16+00'
+  capture_id: 193507
+  wayback_url: https://web.archive.org/web/20220727164216id_/https://magic.wizards.com/en/articles/archive/arcana/sideboard-45-2003-03-06
+  sha256: 402b91c2278d485cf8fd02b654057e0745ffaf498ab4ca0f5230e6eea475a862
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 32pb6jvg
   capture_id: 1873533
@@ -83,7 +94,7 @@ render_recovery:
 
 *Sideboard* #45 is now available. Highlights from this issue include:
 
-*   Phage the Untouchable and Akroma, Angel of Wrath center spread
+*   [Phage the Untouchable](https://web.archive.org/web/20030306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phage+the+Untouchable) and [Akroma, Angel of Wrath](https://web.archive.org/web/20030306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Wrath) center spread
 *   Full coverage of Pro Tour – Chicago
 *   *Legions* draft and sealed deck strategy articles
 *   "First Picks" by Gary Wise and Kai Budde

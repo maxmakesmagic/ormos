@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:22:33+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - we6ftyzv
 sources:
 - document_id: nbhqbrfc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/733
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:22:33+00'
   capture_id: 1903723
   wayback_url: https://web.archive.org/web/20080503202233id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/733
-source_selection: The catalog's primary source rendered.
+- document_id: we6ftyzv
+  url: https://magic.wizards.com/en/articles/archive/arcana/meet-betrayers-update-patron-akki-2005-01-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/meet-betrayers-update-patron-akki-2005-01-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-15 21:52:55+00'
+  capture_id: 180274
+  wayback_url: https://web.archive.org/web/20211015215255id_/https://magic.wizards.com/en/articles/archive/arcana/meet-betrayers-update-patron-akki-2005-01-12
+  sha256: 32d01a2b5e0b4aafe74afeb4f0168d591a8d68eb9869071ab184df5450ebc767
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: nbhqbrfc
   capture_id: 1903723

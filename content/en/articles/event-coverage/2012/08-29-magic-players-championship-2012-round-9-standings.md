@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29-0
     captured_at: '2022-05-18 20:01:15+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - x5xb6y3z
 sources:
 - document_id: 7jxpsk2k
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-18 20:01:15+00'
   capture_id: 451415
   wayback_url: https://web.archive.org/web/20220518200115id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: x5xb6y3z
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-30 04:32:42+00'
+  capture_id: 451414
+  wayback_url: https://web.archive.org/web/20220930043242id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-9-standings-2012-08-29
+  sha256: b289962aa030cace6c864b47773f317c6d9ce0c308cedf71053fc9ab138ab670
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 7jxpsk2k
   capture_id: 451415

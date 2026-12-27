@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-2
     captured_at: '2022-01-21 03:43:44+00'
     rule: meta.og_title
+  duplicate_sources:
+  - fzg74833
 sources:
 - document_id: 4d7xnhz4
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-2
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-01-21 03:43:44+00'
   capture_id: 523628
   wayback_url: https://web.archive.org/web/20220121034344id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-2
-source_selection: The catalog's primary source rendered.
+- document_id: fzg74833
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-9
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-9
+  lang: tgl
+  template: drupal
+  captured_at: '2022-05-22 01:25:41+00'
+  capture_id: 523636
+  wayback_url: https://web.archive.org/web/20220522012541id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-3-pairings-2000-01-01-9
+  sha256: 308e7791e6f5a2efa60bbe8a2c26bebdd4266912cc6a98b42338ae3c9f95207f
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4d7xnhz4
   capture_id: 523628

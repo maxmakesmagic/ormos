@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:19:20+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - crqyb0bh
 sources:
 - document_id: 3bxb1k3w
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1006
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:19:20+00'
   capture_id: 1847891
   wayback_url: https://web.archive.org/web/20080503181920id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1006
-source_selection: The catalog's primary source rendered.
+- document_id: crqyb0bh
+  url: https://magic.wizards.com/en/articles/archive/arcana/gruul-troll-2006-02-02
+  page_key: magic.wizards.com/en/articles/archive/arcana/gruul-troll-2006-02-02
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 03:40:20+00'
+  capture_id: 168410
+  wayback_url: https://web.archive.org/web/20210924034020id_/https://magic.wizards.com/en/articles/archive/arcana/gruul-troll-2006-02-02
+  sha256: 268da779c37aade6beaf6f976b12681d1c28c90861d617626bfe95818cc75c94
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 3bxb1k3w
   capture_id: 1847891
@@ -79,9 +90,9 @@ render_recovery:
 ---
 * * *
 
-Other than in the flavor text of Blazing Archon, *Ravnica* had precious few references to the Gruul. However, there's a Gruul guildmember hiding in that set that you may not have known about.
+Other than in the flavor text of [Blazing Archon](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon), *Ravnica* had precious few references to the Gruul. However, there's a Gruul guildmember hiding in that set that you may not have known about.
 
-The art description for *Ravnica's* **Hunted Troll** reads like so:
+The art description for *Ravnica's* **[Hunted Troll](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll)** reads like so:
 
 > *Color: Green, but associated with the red/green guild  
 >  Location: Amid tall buildings  
@@ -99,7 +110,7 @@ Even during *Ravnica's* concept illustration stage, the look of the Gruul guild 
 ![Ravnica style guide image](https://i.ormos.uk/59/1e/591e126a648c1e11e638cbf7d51a538724388ebcd271a0dfcfa124f448bda662.jpg)  
 *Ravnica style guide concept illustration by Dan Scott*
 
-Greg Staples' Hunted Troll, actually intended to be an early look at the Gruul, was the result:
+Greg Staples' [Hunted Troll](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll), actually intended to be an early look at the Gruul, was the result:
 
 ![Hunted Troll art by Greg Staples](https://i.ormos.uk/68/6b/686b1075a3916cb784de649eea6cc62e88f94bfe623978e4cb202acd7f26a4b4.jpg)  
-*Hunted Troll art by Greg Staples*
+*[Hunted Troll](https://web.archive.org/web/20060202000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Troll) art by Greg Staples*

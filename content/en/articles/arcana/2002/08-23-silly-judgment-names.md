@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:55:32+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 07n95sf7
 sources:
 - document_id: 01zxp5x1
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/167
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:55:32+00'
   capture_id: 1861898
   wayback_url: https://web.archive.org/web/20080503185532id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/167
-source_selection: The catalog's primary source rendered.
+- document_id: 07n95sf7
+  url: https://magic.wizards.com/en/articles/archive/silly-judgment-names-2002-08-23
+  page_key: magic.wizards.com/en/articles/archive/silly-judgment-names-2002-08-23
+  lang: en
+  template: drupal
+  captured_at: '2022-07-02 05:49:40+00'
+  capture_id: 1186345
+  wayback_url: https://web.archive.org/web/20220702054940id_/https://magic.wizards.com/en/articles/archive/silly-judgment-names-2002-08-23
+  sha256: cf8746cdb881eb5009397bb3b11f026fd4f262608d680b0023a03771d36d8330
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 01zxp5x1
   capture_id: 1861898

@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-archetype-finality-2014-02-19-0
     captured_at: '2022-01-26 05:26:13+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - q31nt01y
 sources:
 - document_id: cc5e5hsh
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-archetype-finality-2014-02-19-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-26 05:26:13+00'
   capture_id: 1229137
   wayback_url: https://web.archive.org/web/20220126052613id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-archetype-finality-2014-02-19-0
-source_selection: The catalog's primary source rendered.
+- document_id: q31nt01y
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-archetype-finality-2014-02-19
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-archetype-finality-2014-02-19
+  lang: en
+  template: drupal
+  captured_at: '2021-10-16 12:28:29+00'
+  capture_id: 1230767
+  wayback_url: https://web.archive.org/web/20211016122829id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-archetype-finality-2014-02-19
+  sha256: 1428f53cc349780a5a18a095be74d823e2495033aad11b84b0b0d456fc683325
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: cc5e5hsh
   capture_id: 1229137

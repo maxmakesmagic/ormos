@@ -17,6 +17,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-7
     captured_at: '2022-05-21 05:37:32+00'
     rule: meta.og_title
+  duplicate_sources:
+  - rnx06ps0
 sources:
 - document_id: 672dp510
   url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-7
@@ -26,7 +28,16 @@ sources:
   captured_at: '2022-05-21 05:37:32+00'
   capture_id: 554567
   wayback_url: https://web.archive.org/web/20220521053732id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-7
-source_selection: The catalog's primary source rendered.
+- document_id: rnx06ps0
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-1
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-1
+  lang: sna
+  template: drupal
+  captured_at: '2022-01-21 03:26:41+00'
+  capture_id: 554522
+  wayback_url: https://web.archive.org/web/20220121032641id_/https://magic.wizards.com/en/articles/archive/event-coverage/round-6-results-2000-01-01-1
+  sha256: c9acfa13db2a7251f95b48dca1bb97785ecc78c53d93f74359c255593137d6a5
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 672dp510
   capture_id: 554567

@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28-0
     captured_at: '2022-07-06 03:41:03+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - reac686w
 sources:
 - document_id: 8ev18x40
   url: https://magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-07-06 03:41:03+00'
   capture_id: 313237
   wayback_url: https://web.archive.org/web/20220706034103id_/https://magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28-0
-source_selection: The catalog's primary source rendered.
+- document_id: reac686w
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28
+  lang: en
+  template: drupal
+  captured_at: '2021-05-03 08:14:59+00'
+  capture_id: 313235
+  wayback_url: https://web.archive.org/web/20210503081459id_/https://magic.wizards.com/en/articles/archive/event-coverage/2004-champs-yamaguchi-ken-2004-10-28
+  sha256: ee67ffb0be50291b90a3f59e302c81b58d65002b255af6b8e63b6a3627bc20a9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8ev18x40
   capture_id: 313237

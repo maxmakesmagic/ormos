@@ -40,6 +40,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-chandra-2013-06-26
     captured_at: '2022-01-26 12:27:46+00'
     rule: url.article_section
+  duplicate_sources:
+  - vkrj588z
 sources:
 - document_id: 8e7mt8qn
   url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-chandra-2013-06-26
@@ -49,7 +51,16 @@ sources:
   captured_at: '2022-01-26 12:27:46+00'
   capture_id: 1230786
   wayback_url: https://web.archive.org/web/20220126122746id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-chandra-2013-06-26
-source_selection: The catalog's primary source rendered.
+- document_id: vkrj588z
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1263
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1263
+  lang: en
+  template: aspx
+  captured_at: '2014-02-17 19:45:00+00'
+  capture_id: 321359
+  wayback_url: https://web.archive.org/web/20140217194500id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1263
+  sha256: a0f874763b9c1867d5eef040af87b3a72107ac124f2cd8f235947fc5cd15c299
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8e7mt8qn
   capture_id: 1230786

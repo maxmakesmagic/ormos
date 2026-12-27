@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29-0
     captured_at: '2022-05-27 02:45:39+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - qsmecg35
 sources:
 - document_id: 5k6tppa4
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-27 02:45:39+00'
   capture_id: 451336
   wayback_url: https://web.archive.org/web/20220527024539id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: qsmecg35
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-09-29 19:49:20+00'
+  capture_id: 451335
+  wayback_url: https://web.archive.org/web/20220929194920id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-4-pairings-2012-08-29
+  sha256: 6e3cad02be0a17b2014c7c29a5e9b6b734835e5050fd42d053d44b898e377eed
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5k6tppa4
   capture_id: 451336

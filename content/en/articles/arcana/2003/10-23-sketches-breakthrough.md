@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:41:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - vww1nmdy
 sources:
 - document_id: g4tzn8bn
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/437
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:41:51+00'
   capture_id: 1884596
   wayback_url: https://web.archive.org/web/20080503194151id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/437
-source_selection: The catalog's primary source rendered.
+- document_id: vww1nmdy
+  url: https://magic.wizards.com/en/articles/archive/arcana/sketches-breakthrough-2003-10-23
+  page_key: magic.wizards.com/en/articles/archive/arcana/sketches-breakthrough-2003-10-23
+  lang: en
+  template: drupal
+  captured_at: '2022-06-24 22:14:33+00'
+  capture_id: 212790
+  wayback_url: https://web.archive.org/web/20220624221433id_/https://magic.wizards.com/en/articles/archive/arcana/sketches-breakthrough-2003-10-23
+  sha256: fab398557eabc03d912bd7270f0f68d352c7cf371d3eb837dee7f0b7c2ab6648
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: g4tzn8bn
   capture_id: 1884596
@@ -95,9 +106,9 @@ render_recovery:
 ---
 * * *
 
-Generally speaking, **Magic** card art depicts a scene of what is "actually" going on in the card, like a painted snapshot of what you would see if you were actually there witnessing the spell being cast. In other words, it's naturalistic, or *representational.* For example, the art on Treespring Lorian represents what a Treespring Lorian actually looks like in the **Magic** world, and Molten Rain depicts the actual scene of what happens when the Molten Rain spell gets cast on your unfortunate town.
+Generally speaking, **Magic** card art depicts a scene of what is "actually" going on in the card, like a painted snapshot of what you would see if you were actually there witnessing the spell being cast. In other words, it's naturalistic, or *representational.* For example, the art on [Treespring Lorian](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treespring+Lorian) represents what a Treespring Lorian actually looks like in the **Magic** world, and [Molten Rain](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Rain) depicts the actual scene of what happens when the Molten Rain spell gets cast on your unfortunate town.
 
-But sometimes R&D decides that the card concept calls for *non-representational* art, that is, an illustration that interprets the themes of the spell through suggestive imagery and symbolism rather than strict visual literality. This week's "Sketches" looks at such a piece: **Breakthrough** from *Torment*, an example of a non-representational **Magic** card art by Gary Ruddell.
+But sometimes R&D decides that the card concept calls for *non-representational* art, that is, an illustration that interprets the themes of the spell through suggestive imagery and symbolism rather than strict visual literality. This week's "Sketches" looks at such a piece: **[Breakthrough](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough)** from *Torment*, an example of a non-representational **Magic** card art by Gary Ruddell.
 
 ### 1\. Art Description
 
@@ -111,7 +122,7 @@ Gary took that art description and came up with this initial sketch:
 
 ![Breakthrough sketch 1](https://i.ormos.uk/97/35/9735ce3ba9db5cfddda7c4f639eb9dbe00a7e7829e926d9fff890dbbdc1718c3.jpg)
 
-You can see that the artist took the non-representational instruction to heart. Clearly, the wizard's head is not literally gushing with water when Breakthrough is cast; the imagery of the cascade of water is meant to imply the forceful onrush of ideas and knowledge, and uncontrolled overflowing of some of that knowledge, that the wizard experiences when he casts the spell. The mechanic of the card is represented, too; Breakthrough makes you draw four cards (the onrush of knowledge) and then, depending on how much mana you pay, makes you discard some number of them afterwards (the uncontrolled overflowing).
+You can see that the artist took the non-representational instruction to heart. Clearly, the wizard's head is not literally gushing with water when [Breakthrough](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) is cast; the imagery of the cascade of water is meant to imply the forceful onrush of ideas and knowledge, and uncontrolled overflowing of some of that knowledge, that the wizard experiences when he casts the spell. The mechanic of the card is represented, too; [Breakthrough](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breakthrough) makes you draw four cards (the onrush of knowledge) and then, depending on how much mana you pay, makes you discard some number of them afterwards (the uncontrolled overflowing).
 
 ### 3\. Final Art
 
@@ -119,7 +130,7 @@ Gary's sketch pleased the R&D art team, and it was approved with minimal comment
 
 ![Breakthrough final art](https://i.ormos.uk/9b/bb/9bbbad22254d23e5d9cc67c03608d51432987fbb454cc0389e983548bcb355d1.jpg)
 
-What other cards can you think of that feature non-representational art? Stasis? What else? 
+What other cards can you think of that feature non-representational art? [Stasis](https://web.archive.org/web/20031023000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis)? What else?
 
 ### 4\. Card
 

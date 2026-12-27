@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29-0
     captured_at: '2022-05-19 14:57:32+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - 8thxjacd
 sources:
 - document_id: 4qfnefwy
   url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29-0
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-19 14:57:32+00'
   capture_id: 451396
   wayback_url: https://web.archive.org/web/20220519145732id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29-0
-source_selection: The catalog's primary source rendered.
+- document_id: 8thxjacd
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-01-21 09:35:06+00'
+  capture_id: 451395
+  wayback_url: https://web.archive.org/web/20220121093506id_/https://magic.wizards.com/en/articles/archive/event-coverage/magic-players-championship-2012-round-8-results-2012-08-29
+  sha256: f04a107ff52350e8a98da816820371ded3d1a1c02f71e535ececce73eac29a8b
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4qfnefwy
   capture_id: 451396

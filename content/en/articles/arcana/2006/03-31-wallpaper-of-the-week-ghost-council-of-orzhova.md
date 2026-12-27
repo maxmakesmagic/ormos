@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-09-05 23:07:13+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - qq0d28bj
 sources:
 - document_id: 6kjeev6s
   url: http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1047
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-06-16 12:13:47+00'
   capture_id: 1848656
   wayback_url: https://web.archive.org/web/20080616121347id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1047
-source_selection: An alternate source supplies a usable body or more table rows.
+- document_id: qq0d28bj
+  url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghost-council-orzhova-2006-03-31
+  page_key: magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghost-council-orzhova-2006-03-31
+  lang: en
+  template: drupal
+  captured_at: '2021-11-30 10:19:34+00'
+  capture_id: 219545
+  wayback_url: https://web.archive.org/web/20211130101934id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-ghost-council-orzhova-2006-03-31
+  sha256: f2b395ee7274c84daba899445d9c7635d9f9eb4636afa0edc544e60748201ba6
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6kjeev6s
   capture_id: 1848656
@@ -79,7 +90,7 @@ render_recovery:
 ---
 * * *
 
-T this week's desktop wallpaper is Greg Staples's **Ghost Council of Orzhova** from the *Guildpact* set. Enjoy.
+T this week's desktop wallpaper is Greg Staples's **[Ghost Council of Orzhova](https://web.archive.org/web/20060331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghost+Council+of+Orzhova)** from the *Guildpact* set. Enjoy.
 
   
 

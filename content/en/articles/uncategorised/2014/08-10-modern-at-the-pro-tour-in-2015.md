@@ -7,7 +7,9 @@ title: MODERN AT THE PRO TOUR IN 2015
 published: '2014-08-10'
 column_slug: uncategorised
 column: uncategorised
-authors: []
+authors:
+- slug: helene-bergeot-a550c59a
+  name: Helene Bergeot
 detected_lang: en
 metadata_evidence:
   title:
@@ -24,6 +26,15 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10-0
     captured_at: '2014-09-14 19:41:39+00'
     rule: drupal.posted_in_date
+  authors:
+    page_key: magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10
+    lang_detected: en
+    capture_id: 947316
+    url: http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10
+    captured_at: '2016-04-26 00:08:55+00'
+    rule: drupal.div_author
+  duplicate_sources:
+  - 71qkbr4m
 sources:
 - document_id: 3w2z33mr
   url: http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10-0
@@ -33,7 +44,16 @@ sources:
   captured_at: '2014-09-14 19:41:39+00'
   capture_id: 947337
   wayback_url: https://web.archive.org/web/20140914194139id_/http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10-0
-source_selection: The catalog's primary source rendered.
+- document_id: 71qkbr4m
+  url: http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10
+  page_key: magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10
+  lang: en
+  template: drupal
+  captured_at: '2016-04-26 00:08:55+00'
+  capture_id: 947316
+  wayback_url: https://web.archive.org/web/20160426000855id_/http://magic.wizards.com/en/articles/archive/modern-pro-tour-2015-2014-08-10
+  sha256: e4c408472775607c5530071af217af851545d598b51d950ba56358ef624b76bd
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3w2z33mr
   capture_id: 947337

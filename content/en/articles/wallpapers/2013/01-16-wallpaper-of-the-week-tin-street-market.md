@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-tin-street-market-2013-01-16
     captured_at: '2022-01-18 11:06:04+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - a4cnt1xv
 sources:
 - document_id: 3xk1y2fp
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-tin-street-market-2013-01-16
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-18 11:06:04+00'
   capture_id: 1230124
   wayback_url: https://web.archive.org/web/20220118110604id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-tin-street-market-2013-01-16
-source_selection: The catalog's primary source rendered.
+- document_id: a4cnt1xv
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1148
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1148
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:10:18+00'
+  capture_id: 320588
+  wayback_url: https://web.archive.org/web/20130905211018id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/1148
+  sha256: f1b1a859501c6f5918eed65062e076b4edfb98ea0c3c85fb830b1bdb383b709a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 3xk1y2fp
   capture_id: 1230124

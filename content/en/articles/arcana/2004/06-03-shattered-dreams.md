@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2009-08-22 22:28:37+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - gt6syce2
 sources:
 - document_id: cxhv6w5x
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/579
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:00:30+00'
   capture_id: 1895543
   wayback_url: https://web.archive.org/web/20080503200030id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/579
-source_selection: The catalog's primary source rendered.
+- document_id: gt6syce2
+  url: https://magic.wizards.com/en/articles/archive/arcana/shattered-dreams-2004-06-03
+  page_key: magic.wizards.com/en/articles/archive/arcana/shattered-dreams-2004-06-03
+  lang: en
+  template: drupal
+  captured_at: '2021-12-03 05:25:25+00'
+  capture_id: 191762
+  wayback_url: https://web.archive.org/web/20211203052525id_/https://magic.wizards.com/en/articles/archive/arcana/shattered-dreams-2004-06-03
+  sha256: 910e8c821d1aa41ff602187eb2238b0c907d40b978e6dce4019247442bd62d90
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: cxhv6w5x
   capture_id: 757528
@@ -112,11 +123,11 @@ render_recovery:
 ---
  ![Shattered Dreams](https://i.ormos.uk/53/82/5382bfcb43f0ccde3b7a4ca2b59620df555a0fa52215a70e462ce8df30f6b227.jpg) 
 
- **Shattered Dreams** , the *Fifth Dawn* sorcery that lets you "Duress" an artifact from your opponent's hand, is named appropriately. It's like a Shatter (artifact removal) that affects the artifact in question while it's still in your opponent's mind (his or her hand).
+ **[Shattered Dreams](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Dreams)** , the *Fifth Dawn* sorcery that lets you "[Duress](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duress)" an artifact from your opponent's hand, is named appropriately. It's like a [Shatter](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) (artifact removal) that affects the artifact in question while it's still in your opponent's mind (his or her hand).
 
-As seen below, the art of Shattered Dreams depicts green-aligned hero **Glissa Sunseeker** traveling through the Mephidross Swamp, and getting hit with mind magic that causes her to drop her sword. And the sword she's carrying is the legendary **Sword of Kaldra**.
+As seen below, the art of [Shattered Dreams](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Dreams) depicts green-aligned hero **[Glissa Sunseeker](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glissa+Sunseeker)** traveling through the Mephidross Swamp, and getting hit with mind magic that causes her to drop her sword. And the sword she's carrying is the legendary **[Sword of Kaldra](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Kaldra)**.
 
   
 
 ![Shattered Dreams](http://www.wizards.com/global/images/mtgcom_arcana_579_pic1_en.jpg)  
- Shattered Dreams art by Greg Staples
+ [Shattered Dreams](https://web.archive.org/web/20040603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattered+Dreams) art by Greg Staples

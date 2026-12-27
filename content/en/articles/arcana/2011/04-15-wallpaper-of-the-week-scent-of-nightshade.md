@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-07-05 04:02:02+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - vsmpkxa0
 sources:
 - document_id: gbfdt612
   url: https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-scent-nightshade-2011-04-15
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-07-05 04:02:02+00'
   capture_id: 219676
   wayback_url: https://web.archive.org/web/20220705040202id_/https://magic.wizards.com/en/articles/archive/arcana/wallpaper-week-scent-nightshade-2011-04-15
-source_selection: The catalog's primary source rendered.
+- document_id: vsmpkxa0
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/690
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/690
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 21:40:39+00'
+  capture_id: 372473
+  wayback_url: https://web.archive.org/web/20130905214039id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/690
+  sha256: 38461ad94d9df22f06c9a7826f3be70fc2576edb04a659a19aca4bdeaba5657c
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: gbfdt612
   capture_id: 219676

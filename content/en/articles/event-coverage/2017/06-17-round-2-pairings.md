@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
     captured_at: '2022-05-24 13:04:15+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - c4wbar94
 sources:
 - document_id: 2azqwhnk
   url: https://magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-24 13:04:15+00'
   capture_id: 70815
   wayback_url: https://web.archive.org/web/20220524130415id_/https://magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
-source_selection: The catalog's primary source rendered.
+- document_id: c4wbar94
+  url: http://magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
+  page_key: magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
+  lang: nl
+  template: drupal
+  captured_at: '2017-08-21 07:22:55+00'
+  capture_id: 70792
+  wayback_url: https://web.archive.org/web/20170821072255id_/http://magic.wizards.com/en/events/coverage/gplv17-modern/round-2-pairings-2017-06-17
+  sha256: 9e1f6b3e829ba6131b1ccd359998525877c8073df6bc1b0d6f3fc0256b958428
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 2azqwhnk
   capture_id: 70815

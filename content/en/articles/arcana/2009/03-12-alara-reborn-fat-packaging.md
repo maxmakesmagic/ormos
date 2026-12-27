@@ -93,7 +93,7 @@ Say, there's quite a bit going on in that image, isn't there? Here's all the stu
 
 ![](https://i.ormos.uk/d5/c1/d5c1fba98d53baa4140c4d6fe7788bac39f6ba793f1ca003c3dbd91ed420daa8.jpg) 
 
-With a set [this awesome](/en/articles/arcana/2009/03-09-alara-reborn-preview-card-2), you're going to want more than just eight booster packs, so be sure to keep this bad boy in mind:
+With a set [this awesome](/en/articles/arcana/2009/03-09-alara-reborn-preview-card), you're going to want more than just eight booster packs, so be sure to keep this bad boy in mind:
 
 ![](https://i.ormos.uk/8b/56/8b56c979a38dcfa24e382367671b230ce4f85afff76241f6d2862b2759c75de6.jpg) 
 

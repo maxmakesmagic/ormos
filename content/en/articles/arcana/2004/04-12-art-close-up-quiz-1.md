@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:51:40+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - 83qk0tpc
 sources:
 - document_id: 6tm6bjbc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/543
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:51:40+00'
   capture_id: 1893050
   wayback_url: https://web.archive.org/web/20080503195140id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/543
-source_selection: The catalog's primary source rendered.
+- document_id: 83qk0tpc
+  url: https://magic.wizards.com/en/articles/archive/arcana/art-close-quiz-1-2004-04-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/art-close-quiz-1-2004-04-12
+  lang: en
+  template: drupal
+  captured_at: '2021-10-22 23:11:55+00'
+  capture_id: 152053
+  wayback_url: https://web.archive.org/web/20211022231155id_/https://magic.wizards.com/en/articles/archive/arcana/art-close-quiz-1-2004-04-12
+  sha256: fe67370506a0d69c849024c0455e847b2be36539ddbcdcd6ced61a618e1b6b59
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 6tm6bjbc
   capture_id: 1893050
@@ -73,7 +84,7 @@ render_recovery:
 
 How well do you know your *Mirrodin* block art?
 
-For example, did you know that this little myr hangs out on the art of Ogre Leadfoot?
+For example, did you know that this little myr hangs out on the art of [Ogre Leadfoot](https://web.archive.org/web/20040412000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Leadfoot)?
 
 ![Ogre Leadfoot](https://i.ormos.uk/bb/49/bb49dcf88761135481a014fc156ac451d4473227ba2c2fcccb8b2712806ab611.jpg)
 

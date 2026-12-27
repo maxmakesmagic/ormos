@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-02-29 18:08:07+00'
     rule: aspx.legacy_column_rule
     registry_match: registry.explicit
+  duplicate_sources:
+  - t60a2vpz
 sources:
 - document_id: mpsrkeq2
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/989
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 20:41:35+00'
   capture_id: 1908693
   wayback_url: https://web.archive.org/web/20080503204135id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/989
-source_selection: The catalog's primary source rendered.
+- document_id: t60a2vpz
+  url: https://magic.wizards.com/en/articles/archive/arcana/guildpact-prerelease-card-2006-01-10
+  page_key: magic.wizards.com/en/articles/archive/arcana/guildpact-prerelease-card-2006-01-10
+  lang: en
+  template: drupal
+  captured_at: '2022-01-23 01:08:02+00'
+  capture_id: 168452
+  wayback_url: https://web.archive.org/web/20220123010802id_/https://magic.wizards.com/en/articles/archive/arcana/guildpact-prerelease-card-2006-01-10
+  sha256: 7924f61f3e05f342d76257966722ab8fdb2c0aed63c6a1cf74922f5217b1a564
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: mpsrkeq2
   capture_id: 768396

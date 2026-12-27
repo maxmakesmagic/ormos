@@ -198,7 +198,7 @@ For example, [Demonic Tutor](https://web.archive.org/web/20050827000000/https://
 
 **A**: The *Eighth Edition* taplands don't have any option of coming into play untapped. The wording on Temple Garden allows a player to either put the land into play tapped like an [Elfhame Palace](https://web.archive.org/web/20050827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elfhame+Palace), or you can pay 2 life to avoid having the land start out tapped.
 
-Thanks to **Magic** Arcana's [special preview](/en/articles/arcana/2005/08-18-a-special-ravnica-preview-2) we got an early peek into the city world of *Ravnica*. In the upcoming weeks, we can look forward to plenty more previews. However, as we'll see with the previews, *Ravnica* is so full of tasty goodness that nothing short of the prerelease (starting September 24th) will sate the appetites of **Magic** players everywhere.
+Thanks to **Magic** Arcana's [special preview](/en/articles/arcana/2005/08-18-a-special-ravnica-preview) we got an early peek into the city world of *Ravnica*. In the upcoming weeks, we can look forward to plenty more previews. However, as we'll see with the previews, *Ravnica* is so full of tasty goodness that nothing short of the prerelease (starting September 24th) will sate the appetites of **Magic** players everywhere.
 
 Class dismissed.
 

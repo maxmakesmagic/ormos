@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2013-07-01 04:27:02+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - xbef8y4w
 sources:
 - document_id: nrzzkvmn
   url: https://www.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr343
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-08-26 06:34:43+00'
   capture_id: 1977494
   wayback_url: https://web.archive.org/web/20080826063443id_/http://www.wizards.com/default.asp?x=mtgcom/daily/mr343
-source_selection: The catalog's primary source rendered.
+- document_id: xbef8y4w
+  url: https://magic.wizards.com/en/articles/archive/making-magic/after-party-2008-08-04
+  page_key: magic.wizards.com/en/articles/archive/making-magic/after-party-2008-08-04
+  lang: en
+  template: drupal
+  captured_at: '2022-09-27 19:48:54+00'
+  capture_id: 864079
+  wayback_url: https://web.archive.org/web/20220927194854id_/https://magic.wizards.com/en/articles/archive/making-magic/after-party-2008-08-04
+  sha256: 46e15e282607fa5aec922eca6e54a13097ea142b953d23f4837861bebcc7c374
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: nrzzkvmn
   capture_id: 802508

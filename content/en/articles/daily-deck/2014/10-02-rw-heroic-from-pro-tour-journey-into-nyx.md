@@ -40,6 +40,8 @@ metadata_evidence:
     url: http://magic.wizards.com/en/articles/archive/daily-deck/rw-heroic-pro-tour-journey-nyx-2014-10-02
     captured_at: '2016-06-14 09:01:39+00'
     rule: url.article_section
+  duplicate_sources:
+  - 1j0hw5dd
 sources:
 - document_id: 0ef2gssd
   url: http://magic.wizards.com/en/articles/archive/daily-deck/rw-heroic-pro-tour-journey-nyx-2014-10-02
@@ -49,7 +51,16 @@ sources:
   captured_at: '2016-06-14 09:01:39+00'
   capture_id: 280767
   wayback_url: https://web.archive.org/web/20160614090139id_/http://magic.wizards.com/en/articles/archive/daily-deck/rw-heroic-pro-tour-journey-nyx-2014-10-02
-source_selection: The catalog's primary source rendered.
+- document_id: 1j0hw5dd
+  url: http://magic.wizards.com/en/articles/archive/dd/rw-heroic-pro-tour-journey-nyx-2014-10-02
+  page_key: magic.wizards.com/en/articles/archive/dd/rw-heroic-pro-tour-journey-nyx-2014-10-02
+  lang: en
+  template: drupal
+  captured_at: '2014-12-05 15:42:42+00'
+  capture_id: 295806
+  wayback_url: https://web.archive.org/web/20141205154242id_/http://magic.wizards.com/en/articles/archive/dd/rw-heroic-pro-tour-journey-nyx-2014-10-02
+  sha256: dd895f5129594685a5ab471de1c2f5b274406f17b79cbefc5cb86a7cb3c8ddd7
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 0ef2gssd
   capture_id: 280767

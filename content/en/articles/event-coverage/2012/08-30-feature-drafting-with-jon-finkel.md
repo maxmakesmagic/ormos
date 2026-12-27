@@ -24,6 +24,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-30
     captured_at: '2022-05-18 11:01:49+00'
     rule: drupal.posted_in_date
+  duplicate_sources:
+  - wyn9ab2h
 sources:
 - document_id: bvd6dm4y
   url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-30
@@ -33,7 +35,16 @@ sources:
   captured_at: '2022-05-18 11:01:49+00'
   capture_id: 349265
   wayback_url: https://web.archive.org/web/20220518110149id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-30
-source_selection: The catalog's primary source rendered.
+- document_id: wyn9ab2h
+  url: https://magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-29
+  page_key: magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-29
+  lang: en
+  template: drupal
+  captured_at: '2022-08-11 22:06:17+00'
+  capture_id: 349264
+  wayback_url: https://web.archive.org/web/20220811220617id_/https://magic.wizards.com/en/articles/archive/event-coverage/feature-drafting-jon-finkel-2012-08-29
+  sha256: 477eb84c41df2f1fac92da383d47ff1dab18d2982aadb6f89e5e850bdf710075
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: bvd6dm4y
   capture_id: 349265

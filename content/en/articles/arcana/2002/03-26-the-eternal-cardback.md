@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-10-24 23:16:33+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qd155wpr
 sources:
 - document_id: mgpk19e4
   url: https://magic.wizards.com/en/articles/archive/arcana/eternal-cardback-2002-03-26
@@ -50,18 +52,29 @@ sources:
   captured_at: '2021-10-24 23:16:33+00'
   capture_id: 162520
   wayback_url: https://web.archive.org/web/20211024231633id_/https://magic.wizards.com/en/articles/archive/arcana/eternal-cardback-2002-03-26
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: mgpk19e4
-  capture_id: 162520
-  url: https://magic.wizards.com/en/articles/archive/arcana/eternal-cardback-2002-03-26
-  wayback_url: https://web.archive.org/web/20211024231633id_/https://magic.wizards.com/en/articles/archive/arcana/eternal-cardback-2002-03-26
-  captured_at: '2021-10-24 23:16:33+00'
-  template: drupal
   sha256: 91d553f5cc678b5bf357165d6d37ffec0dc9852b800ec5596fd12cea1c8dda58
+- document_id: qd155wpr
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/59
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/59
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 20:01:15+00'
+  capture_id: 1896323
+  wayback_url: https://web.archive.org/web/20080503200115id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/59
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: qd155wpr
+  capture_id: 1896323
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/59
+  wayback_url: https://web.archive.org/web/20080503200115id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/59
+  captured_at: '2008-05-03 20:01:15+00'
+  template: classic_asp
+  sha256: 02558a7b10a5ad680c37c6ee2530b18b2d5028389cf47ffa8635b838bac21aaf
 render_recovery: []
 ---
 Many, many things in **Magic** have changed since the days of Alpha, but one constant has been with us the whole way -- the cardback.
+
+![](https://i.ormos.uk/ea/d6/ead6ce976b4aac7ef7afbbe36b8b56524a223d930c9dc6156368ac601857bad2.jpg)
 
 A new cardback was designed for *Arabian Nights* (we'll get into that later), but the decision was made to keep things uniform, and that decision has been a good one. But recently, a change was almost inadvertently made…
 
@@ -74,4 +87,4 @@ Granted, the change was attempted with the best intentions. But luckily our "qua
   
   
 
-<table><tbody><tr><td><br><i>A scan of a real cardback… no trademark after &quot;Deckmaster.&quot;</i></td></tr></tbody></table>
+<table><tbody><tr><td><img src="https://i.ormos.uk/5b/16/5b1621d37cd32d93a0594ae9c115607ba1d8bcb4c3621ee627de95d29f1ce4dc.jpg"><br><i>A scan of a real cardback… no trademark after &quot;Deckmaster.&quot;</i></td>&#10;</tr>&#10;</tbody></table>

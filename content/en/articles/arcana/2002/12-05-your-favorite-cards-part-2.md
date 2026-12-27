@@ -583,7 +583,7 @@ render_recovery:
 ---
 * * *
 
-[Yesterday](/en/articles/arcana/2002/12-04-your-favorite-cards-2), we showed the results of one question from our *Seventh Edition* "Godbook" study, specifically "What is your favorite card?"
+[Yesterday](/en/articles/arcana/2002/12-04-your-favorite-cards), we showed the results of one question from our *Seventh Edition* "Godbook" study, specifically "What is your favorite card?"
 
 Today's Arcana looks at the results of that same question from six other such studies, encompassing the sets from *Mercadian Masques* through *Apocalypse*. These studies were taken about two months into each set's existence, and the sample was a several hundred person cross-section of **Magic** players.
 

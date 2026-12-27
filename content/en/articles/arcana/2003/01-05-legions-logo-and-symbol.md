@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:04:39+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - zdad5p9f
 sources:
 - document_id: jqz7wc7m
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/259
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:04:39+00'
   capture_id: 1869909
   wayback_url: https://web.archive.org/web/20080503190439id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/259
-source_selection: The catalog's primary source rendered.
+- document_id: zdad5p9f
+  url: https://magic.wizards.com/en/articles/archive/arcana/legions-logo-and-symbol-2003-01-05
+  page_key: magic.wizards.com/en/articles/archive/arcana/legions-logo-and-symbol-2003-01-05
+  lang: en
+  template: drupal
+  captured_at: '2022-06-28 10:46:16+00'
+  capture_id: 173321
+  wayback_url: https://web.archive.org/web/20220628104616id_/https://magic.wizards.com/en/articles/archive/arcana/legions-logo-and-symbol-2003-01-05
+  sha256: d6e4955d7547a2005b87170b08e7c2a75dd0c11321185b90a376bb7aa8b66069
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: jqz7wc7m
   capture_id: 1869909

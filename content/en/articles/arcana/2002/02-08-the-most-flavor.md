@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-26 05:28:43+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - v23tf6as
 sources:
 - document_id: d8tab4v0
   url: https://magic.wizards.com/en/articles/archive/arcana/most-flavor-2002-02-08
@@ -50,17 +52,36 @@ sources:
   captured_at: '2022-05-26 05:28:43+00'
   capture_id: 185350
   wayback_url: https://web.archive.org/web/20220526052843id_/https://magic.wizards.com/en/articles/archive/arcana/most-flavor-2002-02-08
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: d8tab4v0
-  capture_id: 185350
-  url: https://magic.wizards.com/en/articles/archive/arcana/most-flavor-2002-02-08
-  wayback_url: https://web.archive.org/web/20220526052843id_/https://magic.wizards.com/en/articles/archive/arcana/most-flavor-2002-02-08
-  captured_at: '2022-05-26 05:28:43+00'
-  template: drupal
   sha256: 2cebe6376f978522b30e635043b6b54050b36cb1d0b506022ac40047a543d242
-render_recovery: []
+- document_id: v23tf6as
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/27
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/27
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 19:05:40+00'
+  capture_id: 1870738
+  wayback_url: https://web.archive.org/web/20080503190540id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/27
+source_selection: Kept the illustrated capture and recorded both sources.
+archive_source:
+  document_id: v23tf6as
+  capture_id: 1870738
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/27
+  wayback_url: https://web.archive.org/web/20080503190540id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/27
+  captured_at: '2008-05-03 19:05:40+00'
+  template: classic_asp
+  sha256: 611432a0f2eea2ebf914d48e0fc9b95c887a0565c042c91728179dc6b362f63b
+render_recovery:
+- code: legacy_card_link
+  element: a
+  target: javascript:autoCardWindow('Llanowar_Elves')
+  reason: The archived link uses the old Wizards card popup. The preview kept the
+    card text.
+  labels:
+  - Llanowar Elves
+  occurrences: 1
 ---
+![](https://i.ormos.uk/59/09/590954aa805b276f729753c0f26bcdae7dec707aefe43e4527c1e2f4d5ef9176.jpg)
+
 [Llanowar Elves](https://web.archive.org/web/20020208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) have been in the basic set since the beginning, making them one of the true constants of the game. But one thing keeps changing – their flavor text! Throughout seven printings of the basic set, they have gone through four different flavor text variations. They are:
 
 ***Alpha*/*Beta*/*Unlimited*/*Revised***

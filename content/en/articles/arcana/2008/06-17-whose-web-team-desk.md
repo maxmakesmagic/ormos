@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/whose-web-team-desk-2008-06-17
     captured_at: '2022-07-02 14:57:23+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - tcq0687t
 sources:
 - document_id: 5pt2k2mh
   url: https://magic.wizards.com/en/articles/archive/whose-web-team-desk-2008-06-17
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-02 14:57:23+00'
   capture_id: 1242582
   wayback_url: https://web.archive.org/web/20220702145723id_/https://magic.wizards.com/en/articles/archive/whose-web-team-desk-2008-06-17
-source_selection: The catalog's primary source rendered.
+- document_id: tcq0687t
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1613
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1613
+  lang: en
+  template: classic_asp
+  captured_at: '2008-07-05 18:33:29+00'
+  capture_id: 1859862
+  wayback_url: https://web.archive.org/web/20080705183329id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1613
+  sha256: e9b1695b051bc02dfa97ef2dc5c89dfc21c3a76b0ad5f65d99fb888c2048dac3
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 5pt2k2mh
   capture_id: 1242582

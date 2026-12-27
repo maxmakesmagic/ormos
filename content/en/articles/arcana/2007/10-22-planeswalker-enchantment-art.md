@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/planeswalker-enchantment-art-2007-10-22
     captured_at: '2022-01-28 09:47:04+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - 8vc83sk4
 sources:
 - document_id: 8gevn4d7
   url: https://magic.wizards.com/en/articles/archive/planeswalker-enchantment-art-2007-10-22
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-28 09:47:04+00'
   capture_id: 1133116
   wayback_url: https://web.archive.org/web/20220128094704id_/https://magic.wizards.com/en/articles/archive/planeswalker-enchantment-art-2007-10-22
-source_selection: The catalog's primary source rendered.
+- document_id: 8vc83sk4
+  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1445
+  page_key: wizards.com/default.asp?x=mtgcom/arcana/1445
+  lang: en
+  template: classic_asp
+  captured_at: '2008-05-03 18:48:53+00'
+  capture_id: 1856794
+  wayback_url: https://web.archive.org/web/20080503184853id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1445
+  sha256: e3ecbc82c037f060b260b277253840db9cdc493cf769a31ec6439c2a71487118
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8gevn4d7
   capture_id: 1133116

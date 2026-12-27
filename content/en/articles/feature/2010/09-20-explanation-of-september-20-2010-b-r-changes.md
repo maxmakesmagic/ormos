@@ -73,7 +73,7 @@ render_recovery: []
 ---
 *Rather than wait until Tom LaPille's column on Friday to offer an explanation of the banned & restricted list changes, we've given Erik Lauer a platform to explain them right away.*
 
-*For the Banned & Restricted Announcement, click [here](/en/articles/feature/2010/09-20-september-20-2010-dci-banned-restricted-list-announcement-2).*
+*For the Banned & Restricted Announcement, click [here](/en/articles/feature/2010/09-20-september-20-2010-dci-banned-restricted-list-announcement).*
 
 The DCI tries, among other goals, to maintain banned and restricted lists which keep a diversity of decks in competitive tournaments. One way to do this is to ban or restrict cards which are leading to overpowered decks. Another way is to unrestrict cards which may allow new competitive decks, and then hope that those won't crowd out more decks. While the lists for Eternal formats do tend to grow over the long run, the DCI has been making a particular effort to make changes by taking cards off the list more than by adding cards.
 

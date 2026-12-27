@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:45:35+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - d8q1q87w
 sources:
 - document_id: 2dtsx06y
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/487
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:45:35+00'
   capture_id: 1888454
   wayback_url: https://web.archive.org/web/20080503194535id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/487
-source_selection: The catalog's primary source rendered.
+- document_id: d8q1q87w
+  url: https://magic.wizards.com/en/articles/archive/arcana/rosewaters-design-new-split-card-2004-01-22
+  page_key: magic.wizards.com/en/articles/archive/arcana/rosewaters-design-new-split-card-2004-01-22
+  lang: en
+  template: drupal
+  captured_at: '2022-01-27 18:42:53+00'
+  capture_id: 190975
+  wayback_url: https://web.archive.org/web/20220127184253id_/https://magic.wizards.com/en/articles/archive/arcana/rosewaters-design-new-split-card-2004-01-22
+  sha256: a34e0ef01ba165c85d985c7041c6ed3b8f4d71e8bc880de4ce6b2dae9983fd21
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 2dtsx06y
   capture_id: 1888454

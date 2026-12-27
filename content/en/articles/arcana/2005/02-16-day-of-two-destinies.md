@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 20:24:14+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - mn9d1krw
 sources:
 - document_id: 93tts35f
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/758
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 20:24:14+00'
   capture_id: 1904316
   wayback_url: https://web.archive.org/web/20080503202414id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/758
-source_selection: The catalog's primary source rendered.
+- document_id: mn9d1krw
+  url: https://magic.wizards.com/en/articles/archive/arcana/day-two-destinies-2005-02-16
+  page_key: magic.wizards.com/en/articles/archive/arcana/day-two-destinies-2005-02-16
+  lang: en
+  template: drupal
+  captured_at: '2021-10-24 04:07:26+00'
+  capture_id: 155600
+  wayback_url: https://web.archive.org/web/20211024040726id_/https://magic.wizards.com/en/articles/archive/arcana/day-two-destinies-2005-02-16
+  sha256: db6d1a90655f449c0388392ecaab8430ce7f08a187aab86851fd56f5f729c974
+source_selection: Combined the illustrations and links from both captures.
 archive_source:
   document_id: 93tts35f
   capture_id: 1904316
@@ -85,7 +96,7 @@ render_recovery:
 
 <figure class="card-frame"><a><img alt="Day of Destiny" src="https://i.ormos.uk/33/bf/33bf1046a660d60e2e521723940004804c6b561824e70009e8035cfda3d7fc17.jpg"></a></figure>
 
-Daren Bader illustrated *Betrayers of Kamigawa's* legendary enchantment, **Day of Destiny**. Not only does the art take a cool perspective from under one samurai's thundering horse, it depicts two -- count 'em, *two* -- legendary creatures from *Champions of Kamigawa*.
+Daren Bader illustrated *Betrayers of Kamigawa's* legendary enchantment, **[Day of Destiny](https://web.archive.org/web/20050216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Destiny)**. Not only does the art take a cool perspective from under one samurai's thundering horse, it depicts two -- count 'em, *two* -- legendary creatures from *Champions of Kamigawa*.
 
 Can you recognize the two legends? Click around on the larger image below to find them.
 

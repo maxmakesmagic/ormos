@@ -78,7 +78,7 @@ render_recovery: []
 ---
 *Alchemy: Kamigawa*, Alchemy's latest release, arrives March 17! It adds 30 new digital-only cards for *MTG Arena* to light up even more strategies and decks for players.
 
-Learn more about the latest changes to *MTG Arena* with [our State of the Game – *Alchemy: Kamigawa* article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa-2).
+Learn more about the latest changes to *MTG Arena* with [our State of the Game – *Alchemy: Kamigawa* article](/en/articles/mtg-arena/2022/03-16-mtg-arena-state-of-the-game-alchemy-kamigawa).
 
 # *Alchemy: Kamigawa*
 

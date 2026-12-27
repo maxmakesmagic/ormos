@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-mirrodin-besieged-battle-scene-2011-01-14
     captured_at: '2022-07-01 22:47:49+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - wc431tyj
 sources:
 - document_id: 6z3nhbxh
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-mirrodin-besieged-battle-scene-2011-01-14
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-07-01 22:47:49+00'
   capture_id: 1230063
   wayback_url: https://web.archive.org/web/20220701224749id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-mirrodin-besieged-battle-scene-2011-01-14
-source_selection: The catalog's primary source rendered.
+- document_id: wc431tyj
+  url: http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/625
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/625
+  lang: en
+  template: aspx
+  captured_at: '2013-09-05 22:11:13+00'
+  capture_id: 369026
+  wayback_url: https://web.archive.org/web/20130905221113id_/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/625
+  sha256: a06f713704ec88f4537ee7e9eaf78db162bc51880ec6eb9786ccab1bf308eb57
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 6z3nhbxh
   capture_id: 1230063

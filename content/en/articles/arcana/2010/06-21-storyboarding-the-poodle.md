@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2022-05-25 01:48:02+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - qzczpfqr
 sources:
 - document_id: pefxw9hy
   url: https://magic.wizards.com/en/articles/archive/arcana/storyboarding-poodle-2010-06-21
@@ -50,7 +52,16 @@ sources:
   captured_at: '2022-05-25 01:48:02+00'
   capture_id: 215494
   wayback_url: https://web.archive.org/web/20220525014802id_/https://magic.wizards.com/en/articles/archive/arcana/storyboarding-poodle-2010-06-21
-source_selection: The catalog's primary source rendered.
+- document_id: qzczpfqr
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/476
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/476
+  lang: en
+  template: aspx
+  captured_at: '2012-02-29 11:54:55+00'
+  capture_id: 360607
+  wayback_url: https://web.archive.org/web/20120229115455id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/476
+  sha256: b420f86d2fb46f140f1f766be02b155336a78f756d7c322cef66b9bae7f5e039
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: pefxw9hy
   capture_id: 215494
@@ -73,7 +84,7 @@ It's time for another commercial from **Magic**'s past! Check it:
 
   
 
-And now, just like we did with [Bob from Accounting](/en/articles/arcana/2010/03-16-storyboarding-bob-2), we're showing you the recently-unearthed storyboards!
+And now, just like we did with [Bob from Accounting](/en/articles/arcana/2010/03-16-storyboarding-bob), we're showing you the recently-unearthed storyboards!
 
 ![](https://i.ormos.uk/af/58/af5801bbce558cd64371b73f957667107440fe0490787daa4f70639cb3f54da6.jpg)  
 ![](https://i.ormos.uk/5f/3a/5f3a610bd827a1b9a60e0f52cf79c98e426f31ba8d3589027cf172cf8f43af89.jpg)  

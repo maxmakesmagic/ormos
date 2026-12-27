@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2012-11-24 08:22:35+00'
     rule: aspx.archive_link_column
     registry_match: registry.explicit
+  duplicate_sources:
+  - q0bn0vhx
 sources:
 - document_id: j5ybcyw7
   url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/383
@@ -58,7 +60,16 @@ sources:
   captured_at: '2008-05-03 19:23:50+00'
   capture_id: 1880235
   wayback_url: https://web.archive.org/web/20080503192350id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/383
-source_selection: The catalog's primary source rendered.
+- document_id: q0bn0vhx
+  url: https://magic.wizards.com/en/articles/archive/arcana/littlest-forsythe-2003-07-09
+  page_key: magic.wizards.com/en/articles/archive/arcana/littlest-forsythe-2003-07-09
+  lang: en
+  template: drupal
+  captured_at: '2021-10-26 10:04:23+00'
+  capture_id: 173440
+  wayback_url: https://web.archive.org/web/20211026100423id_/https://magic.wizards.com/en/articles/archive/arcana/littlest-forsythe-2003-07-09
+  sha256: a2ef27c1b428dec625253e1f31a4dea2dd8c2858ad9f50cdebe727bc076989fd
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: j5ybcyw7
   capture_id: 752141

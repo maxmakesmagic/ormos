@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:32:10+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - f8s57sje
 sources:
 - document_id: 1s4f2v7p
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1183
@@ -50,59 +52,26 @@ sources:
   captured_at: '2008-05-03 18:32:10+00'
   capture_id: 1851135
   wayback_url: https://web.archive.org/web/20080503183210id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1183
-source_selection: The catalog's primary source rendered.
-archive_source:
-  document_id: 1s4f2v7p
-  capture_id: 1851135
-  url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1183
-  wayback_url: https://web.archive.org/web/20080503183210id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1183
-  captured_at: '2008-05-03 18:32:10+00'
-  template: classic_asp
   sha256: c61c8303a899b9522fbe117f9aa4e02bf1e6b22b393edd7dc177a3a6a8042539
-render_recovery:
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Weathered_Bodyguards')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Weathered Bodyguards
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Griffin_Guide')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Griffin Guide
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Children_of_Korlis')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Children of Korlis
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Amrou_Scout')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Amrou Scout
-  occurrences: 1
-- code: legacy_card_link
-  element: a
-  target: javascript:autoCardWindow('Pentarch_Ward')
-  reason: The archived link uses the old Wizards card popup. The preview kept the
-    card text.
-  labels:
-  - Pentarch Ward
-  occurrences: 1
+- document_id: f8s57sje
+  url: https://magic.wizards.com/en/articles/archive/arcana/time-spiral-style-guide-white-2006-10-12
+  page_key: magic.wizards.com/en/articles/archive/arcana/time-spiral-style-guide-white-2006-10-12
+  lang: en
+  template: drupal
+  captured_at: '2021-09-24 07:16:14+00'
+  capture_id: 216118
+  wayback_url: https://web.archive.org/web/20210924071614id_/https://magic.wizards.com/en/articles/archive/arcana/time-spiral-style-guide-white-2006-10-12
+source_selection: Kept the selected capture and recorded the matching sources.
+archive_source:
+  document_id: f8s57sje
+  capture_id: 216118
+  url: https://magic.wizards.com/en/articles/archive/arcana/time-spiral-style-guide-white-2006-10-12
+  wayback_url: https://web.archive.org/web/20210924071614id_/https://magic.wizards.com/en/articles/archive/arcana/time-spiral-style-guide-white-2006-10-12
+  captured_at: '2021-09-24 07:16:14+00'
+  template: drupal
+  sha256: 557df612d5e7a2165d8733a413ff4df0fcd092a20a7a31ca8ad8b64abc5b2fd1
+render_recovery: []
 ---
-* * *
-
 Today we take a look at *Time Spiral’s* white environments and creatures through peeks at the *Time Spiral* style guide.
 
 > *A style guide is a document of text and reference illustrations used to guide artists who work on a **Magic** set. The concepts illustrations in the Time Spiral style guide are by Jeremy Jarvis (lead concept illustrator), Anthony Waters, Kev Walker, Mark Tedin, Rob Alexander, and Vance Kovacs.*
@@ -121,15 +90,14 @@ The plains are dry salt flats blasted by windstorms. Nothing grows here; in fact
 
 The iron skeletons of Benalish towers show through the marble. You can see, in Richard Wright’s Plains art (right), that survivors have adapted to life in the pitted remains of their former plains homes. 
 
-The salt is the number one killer here—it corrodes clothing and stings the eyes and skin. The renegades cling to life here by keeping the amount of exposed skin to a minimum. Below are some concept sketches of the jury-rigged headwraps employed by humanoids here. Compare to the art of cards like Weathered Bodyguards, Griffin Guide and Children of Korlis.
+The salt is the number one killer here—it corrodes clothing and stings the eyes and skin. The renegades cling to life here by keeping the amount of exposed skin to a minimum. Below are some concept sketches of the jury-rigged headwraps employed by humanoids here. Compare to the art of cards like [Weathered Bodyguards](https://web.archive.org/web/20061012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weathered+Bodyguards), [Griffin Guide](https://web.archive.org/web/20061012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griffin+Guide) and [Children of Korlis](https://web.archive.org/web/20061012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Children+of+Korlis).
 
-  
   
 
 ![](https://i.ormos.uk/b8/80/b880e5f33ff9dd45bd2f71addb55fb2d52b64a11ede5ac14bb875bb89635c022.jpg)  
 *When the wind eats your skin, you bundle up*
 
-Below is a concept illustration for a white-aligned human knight. Not all survivors bundle up as much as this chap, especially when only going for short trips above ground. Compare with the art of cards like Amrou Scout and Pentarch Ward. 
+Below is a concept illustration for a white-aligned human knight. Not all survivors bundle up as much as this chap, especially when only going for short trips above ground. Compare with the art of cards like [Amrou Scout](https://web.archive.org/web/20061012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amrou+Scout) and [Pentarch Ward](https://web.archive.org/web/20061012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pentarch+Ward).
 
 ![](https://i.ormos.uk/9f/3a/9f3a00f22e29c5c5e8ef3971e6083d5faaac3837562d8434a581b2b809510d2a.jpg)  
 *On the salt plains, corroded armor is better than nothing*

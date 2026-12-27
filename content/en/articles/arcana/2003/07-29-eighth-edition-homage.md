@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:24:16+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - s5sfv0ws
 sources:
 - document_id: 0ter3emc
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/388
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:24:16+00'
   capture_id: 1880586
   wayback_url: https://web.archive.org/web/20080503192416id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/388
-source_selection: The catalog's primary source rendered.
+- document_id: s5sfv0ws
+  url: https://magic.wizards.com/en/articles/archive/eighth-edition-homage-2003-07-29
+  page_key: magic.wizards.com/en/articles/archive/eighth-edition-homage-2003-07-29
+  lang: en
+  template: drupal
+  captured_at: '2022-07-07 11:05:02+00'
+  capture_id: 305035
+  wayback_url: https://web.archive.org/web/20220707110502id_/https://magic.wizards.com/en/articles/archive/eighth-edition-homage-2003-07-29
+  sha256: 948b07112ed86392f1d63842914f63ace2223ea550080d054d6f2f85b6d4da4c
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 0ter3emc
   capture_id: 1880586

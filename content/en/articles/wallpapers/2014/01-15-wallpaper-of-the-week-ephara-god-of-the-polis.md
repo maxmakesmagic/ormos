@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-week-ephara-god-polis-2014-01-15-0
     captured_at: '2022-01-20 17:32:26+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - b2pr1g3r
 sources:
 - document_id: 8ntx40q1
   url: https://magic.wizards.com/en/articles/archive/wallpaper-week-ephara-god-polis-2014-01-15-0
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-20 17:32:26+00'
   capture_id: 1229194
   wayback_url: https://web.archive.org/web/20220120173226id_/https://magic.wizards.com/en/articles/archive/wallpaper-week-ephara-god-polis-2014-01-15-0
-source_selection: The catalog's primary source rendered.
+- document_id: b2pr1g3r
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ephara-god-polis-2014-01-15
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ephara-god-polis-2014-01-15
+  lang: en
+  template: drupal
+  captured_at: '2021-10-23 17:39:00+00'
+  capture_id: 1230817
+  wayback_url: https://web.archive.org/web/20211023173900id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-ephara-god-polis-2014-01-15
+  sha256: 85c2b844abeec883fc70a190abc545e14e4c9821ab9c28c083de6f2a3f8fe0a9
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 8ntx40q1
   capture_id: 1229194

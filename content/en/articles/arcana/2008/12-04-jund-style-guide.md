@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2021-12-06 19:12:42+00'
     rule: url.article_section
     registry_match: registry.explicit
+  duplicate_sources:
+  - ptb2qqcc
 sources:
 - document_id: awa8qt0k
   url: https://magic.wizards.com/en/articles/archive/arcana/jund-style-guide-2008-12-04
@@ -50,7 +52,16 @@ sources:
   captured_at: '2021-12-06 19:12:42+00'
   capture_id: 172775
   wayback_url: https://web.archive.org/web/20211206191242id_/https://magic.wizards.com/en/articles/archive/arcana/jund-style-guide-2008-12-04
-source_selection: The catalog's primary source rendered.
+- document_id: ptb2qqcc
+  url: http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1733
+  page_key: wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1733
+  lang: en
+  template: aspx
+  captured_at: '2009-06-04 07:29:20+00'
+  capture_id: 351426
+  wayback_url: https://web.archive.org/web/20090604072920id_/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1733
+  sha256: 2c58cfaaedb7ada7a0587752c26c39008820cd7548d13ec5427ef16f207d3855
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: awa8qt0k
   capture_id: 172775

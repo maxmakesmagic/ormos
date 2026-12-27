@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 19:24:51+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - m1peqzg7
 sources:
 - document_id: 68zt75w1
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/397
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 19:24:51+00'
   capture_id: 1881235
   wayback_url: https://web.archive.org/web/20080503192451id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/397
-source_selection: The catalog's primary source rendered.
+- document_id: m1peqzg7
+  url: https://magic.wizards.com/en/articles/archive/arcana/mirrodin-product-images-2003-08-14
+  page_key: magic.wizards.com/en/articles/archive/arcana/mirrodin-product-images-2003-08-14
+  lang: en
+  template: drupal
+  captured_at: '2022-07-01 01:59:55+00'
+  capture_id: 182503
+  wayback_url: https://web.archive.org/web/20220701015955id_/https://magic.wizards.com/en/articles/archive/arcana/mirrodin-product-images-2003-08-14
+  sha256: c960bde6c0f809d1af73d6c21a88c788868d86721d0ead60d62e9851753a8cc6
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 68zt75w1
   capture_id: 1881235

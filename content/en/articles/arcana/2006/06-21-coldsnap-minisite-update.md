@@ -41,6 +41,8 @@ metadata_evidence:
     captured_at: '2008-05-03 18:26:04+00'
     rule: classic.column_marker
     registry_match: registry.explicit
+  duplicate_sources:
+  - c8jx42z1
 sources:
 - document_id: 7k8h08v8
   url: http://www.wizards.com/default.asp?x=mtgcom/arcana/1104
@@ -50,7 +52,16 @@ sources:
   captured_at: '2008-05-03 18:26:04+00'
   capture_id: 1849754
   wayback_url: https://web.archive.org/web/20080503182604id_/http://www.wizards.com/default.asp?x=mtgcom/arcana/1104
-source_selection: The catalog's primary source rendered.
+- document_id: c8jx42z1
+  url: https://magic.wizards.com/en/articles/archive/arcana/coldsnap-minisite-update-2006-06-21
+  page_key: magic.wizards.com/en/articles/archive/arcana/coldsnap-minisite-update-2006-06-21
+  lang: en
+  template: drupal
+  captured_at: '2021-09-25 12:38:39+00'
+  capture_id: 154897
+  wayback_url: https://web.archive.org/web/20210925123839id_/https://magic.wizards.com/en/articles/archive/arcana/coldsnap-minisite-update-2006-06-21
+  sha256: 684004360d443bde5375d591e36faafc7a8a16735715d22910dae41a3c39ac35
+source_selection: Kept the illustrated capture and recorded both sources.
 archive_source:
   document_id: 7k8h08v8
   capture_id: 1849754

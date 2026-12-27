@@ -33,6 +33,8 @@ metadata_evidence:
     url: https://magic.wizards.com/en/articles/archive/wallpaper-weekpaliano-high-city-2014-05-21
     captured_at: '2022-01-23 16:24:42+00'
     rule: drupal.div_author
+  duplicate_sources:
+  - c3k4hxtx
 sources:
 - document_id: 4vhhfwje
   url: https://magic.wizards.com/en/articles/archive/wallpaper-weekpaliano-high-city-2014-05-21
@@ -42,7 +44,16 @@ sources:
   captured_at: '2022-01-23 16:24:42+00'
   capture_id: 1230168
   wayback_url: https://web.archive.org/web/20220123162442id_/https://magic.wizards.com/en/articles/archive/wallpaper-weekpaliano-high-city-2014-05-21
-source_selection: The catalog's primary source rendered.
+- document_id: c3k4hxtx
+  url: https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-paliano-high-city-2014-05-21
+  page_key: magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-paliano-high-city-2014-05-21
+  lang: en
+  template: drupal
+  captured_at: '2022-01-24 13:23:53+00'
+  capture_id: 1230937
+  wayback_url: https://web.archive.org/web/20220124132353id_/https://magic.wizards.com/en/articles/archive/wallpaper/wallpaper-week-paliano-high-city-2014-05-21
+  sha256: e1fff2fc84ef2eaba83bb2b4519dcc8ab75b7682737116a21d3cad466a81894a
+source_selection: Kept the selected capture and recorded the matching sources.
 archive_source:
   document_id: 4vhhfwje
   capture_id: 1230168

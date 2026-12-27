@@ -79,7 +79,7 @@ render_recovery: []
 
 ![63](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=63)
 
-**[Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=63)** – *Limited Edition Alpha* uncommon. [Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Presence) was a part of **Magic** from its very first core set, and it stuck around through *Fifth Edition*. And except for a brief cameo in *Masters Edition III*, it hasn't been seen since then. Until *New Phyrexia*, which brings it back! Note that this should not be confused with the [2008 holiday promo card](/en/articles/arcana/2009/01-06-evil-presents-2).
+**[Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=63)** – *Limited Edition Alpha* uncommon. [Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Presence) was a part of **Magic** from its very first core set, and it stuck around through *Fifth Edition*. And except for a brief cameo in *Masters Edition III*, it hasn't been seen since then. Until *New Phyrexia*, which brings it back! Note that this should not be confused with the [2008 holiday promo card](/en/articles/arcana/2009/01-06-evil-presents).
 
 ![983](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=983)
 
