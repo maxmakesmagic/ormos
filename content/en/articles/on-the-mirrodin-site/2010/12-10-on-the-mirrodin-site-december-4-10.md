@@ -53,6 +53,6 @@ render_recovery: []
 ---
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/).
 
-Do you like wallpapers? The Mirran side has [Kemba, Kha Regent](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W11;0;) and the Phyrexians have [Bonehoard](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/#swamps,hotspots;B5;0;), which is from a set that's not out yet!
+Do you like wallpapers? The Mirran side has [Kemba, Kha Regent](/sets/scars-of-mirrodin/minisite#plains,hotspots;W11;0;) and the Phyrexians have [Bonehoard](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B5;2;), which is from a set that's not out yet!
 
-How about concept art? You can see early designs for [sphinxes](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/#islands,hotspots;U11;0;)! And if you just want to see preview art for an upcoming set, cast your eyes on [Koth's Courier](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/#mountains,hotspots;R3;0;). Keep watching the [Mirrodin Site](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/) for updates!
+How about concept art? You can see early designs for [sphinxes](/sets/scars-of-mirrodin/minisite#islands,hotspots;U11;0;)! And if you just want to see preview art for an upcoming set, cast your eyes on [Koth's Courier](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R3;0;). Keep watching the [Mirrodin Site](https://web.archive.org/web/20101216065938/http://www.wizards.com/magic/mirrodin/) for updates!

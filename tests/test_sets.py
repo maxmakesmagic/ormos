@@ -3,6 +3,7 @@
 import json
 from gzip import decompress
 from hashlib import sha1
+from html import unescape
 from pathlib import Path
 
 import pytest
@@ -514,12 +515,14 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     data.mkdir(parents=True)
     product = "/sets/scars-of-mirrodin"
     base = f"{product}/minisite"
+    art = "https://i.ormos.uk/forest.jpg"
     thread = "http://community.wizards.com/content/forum-topic/2993811"
     replay = f"https://web.archive.org/web/20150922105711/{thread}"
     article = "/en/articles/feature/2011/ria"
     write_new(
         root / f"content{article}.md",
         f"---\nid: ria\npath: {article}\nkind: article\ntitle: Ria\n---\n"
+        f"[Forest]({base}#forests,hotspots;G9;0;expanded)\n\n"
         f'[Report]({thread}#post-2)\n\n<h3 id="chapter-2">Chapter Two</h3>\n',
     )
     write_new(
@@ -529,7 +532,11 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     )
     write_new(
         root / f"{base[1:]}/index.md",
-        "---\nlabel: Mirrodin\nsource:\n  url: http://www.wizards.com/magic/mirrodin/\n---\n"
+        "---\nlabel: Mirrodin\nsource:\n  url: http://www.wizards.com/magic/mirrodin/\n"
+        f"layout:\n  images:\n  - name: forests\n    src: {art}\n    width: 4000\n"
+        "    artist: Mark Tedin\n    markers:\n    - key: G9\n      x: 49\n      y: 39\n"
+        "      entries:\n      - title: 'Ezuri, Renegade Leader'\n"
+        f"        page: {base}/ezuri\n        source: {article}\n---\n"
         f'[Read More]({article}#chapter-2)\n\n<h2 id="reports">War reports</h2>\n\n'
         f"[Geth]({base}/geth)\n[Ezuri]({base}/ezuri)\n",
     )
@@ -552,12 +559,23 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     assert 'src="/assets/mirrodin.js"' in page(base)
     assert 'href="/assets/mirrodin.css"' in page(base)
     assert 'value="mirran"' in page(base) and 'value="phyrexian"' in page(base)
+    assert f'href="{base}#forests,hotspots;G9;0;expanded"' in page(article)
+    assert f'href="{art}" data-land="forests"' in page(base)
+    assert 'src="/assets/mirrodin-lands.js"' in page(base)
+    data_attr = page(base).split('data-lands="', 1)[1].split('"', 1)[0]
+    land = json.loads(unescape(data_attr))[0]
+    marker = land["markers"][0]
+    assert marker["key"] == "G9"
+    assert marker["entries"][0]["page"] == f"{base}/ezuri"
+    for name in ("lands.css", "lands.js", "reports.js", "words.json"):
+        assert (output / "assets" / f"mirrodin-{name}").is_file()
     assert f'href="{base}/ezuri#post-2"' in page(article)
     assert f'href="{replay}#post-1"' in page(f"{base}/geth")
     assert f'href="{replay}#post-2"' in page(f"{base}/ezuri")
     assert f'href="{base}#reports"' in page(f"{base}/ezuri")
     for path in (product, article, f"{base}/geth", f"{base}/ezuri"):
         assert "mirrodin.js" not in page(path)
+        assert "mirrodin-lands" not in page(path)
     record = _search_records(output, titles=False)[f"{base}/ezuri"]
     assert record["meta"]["title"] == "Scars of Mirrodin · Ezuri"
     assert "The report from Ezuri." in record["content"]

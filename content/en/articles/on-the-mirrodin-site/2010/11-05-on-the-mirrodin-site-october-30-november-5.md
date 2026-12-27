@@ -55,8 +55,8 @@ Welcome back to "On the Mirrodin Site," where we show off some of the recent hig
 
 Now that that's out of the way, let's get down to it.
 
-On the Phyrexia side, Unctus of the Synod [has a new Field Report](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#!blog,626). There are also keep wallpapers for [Skithyryx, the Blight Dragon](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#swamps,hotspots;b10;0;expanded) and [Pierce Strider](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#plains,hotspots;w6;0;).
+On the Phyrexia side, Unctus of the Synod [has a new Field Report](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#!blog,626). There are also keep wallpapers for [Skithyryx, the Blight Dragon](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B10;0;expanded) and [Pierce Strider](/sets/scars-of-mirrodin/minisite#plains,hotspots;W6;1;).
 
-The Mirrans, meanwhile, have wallpapers for [Rusted Relic](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#plains,hotspots;w11;0;) and [Peace Strider](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#plains,hotspots;w6;0;). And there's also a wallpaper for something called [Goblin Wardriver](https://web.archive.org/web/20110110040841/http://www.wizards.com/magic/mirrodin/#mountains,hotspots;r9;0;). Which is weird, because there doesn't appear to be a card by that name.
+The Mirrans, meanwhile, have wallpapers for [Rusted Relic](/sets/scars-of-mirrodin/minisite#plains,hotspots;W11;1;) and [Peace Strider](/sets/scars-of-mirrodin/minisite#plains,hotspots;W6;0;). And there's also a wallpaper for something called [Goblin Wardriver](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R9;0;). Which is weird, because there doesn't appear to be a card by that name.
 
 ...yet.

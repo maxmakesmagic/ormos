@@ -65,9 +65,9 @@ Welcome to "On the Mirrodin Site," where we'll show off some of the week's highl
 
 ### Card Previews
 
-On **Monday, September 13**, Sunblast Angel appeared on the [Plains of Mirrodin](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W8;0;). Two days later, on **Wednesday, September 15**, the [Swamps](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#swamps,hotspots;B5;0;) featured Tower of Calamities.
+On **Monday, September 13**, Sunblast Angel appeared on the [Plains of Mirrodin](/sets/scars-of-mirrodin/minisite#plains,hotspots;W8;0;). Two days later, on **Wednesday, September 15**, the [Swamps](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B5;0;) featured Tower of Calamities.
 
-And today, **Friday, September 17**, there's going to be something happening in [the Forests](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#forests).
+And today, **Friday, September 17**, there's going to be something happening in [the Forests](/sets/scars-of-mirrodin/minisite#forests).
 
 ### Mirran Field Reports
 
@@ -78,4 +78,4 @@ When the Mirrodin Site launched last week, it contained reports from three chara
 
 Be sure to check the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/) every day to see what's new. And check back here on Friday to see if there's anything you missed.
 
-Oh, and here's a tip! If you go to the [Forest](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#forests) and go all the way to the bottom right, there's a little "MT" that Mark Tedin uses as a signature. Click around the "M" and you might see a surprise.
+Oh, and here's a tip! If you go to the [Forest](/sets/scars-of-mirrodin/minisite#forests) and go all the way to the bottom right, there's a little "MT" that Mark Tedin uses as a signature. Click around the "M" and you might see a surprise.

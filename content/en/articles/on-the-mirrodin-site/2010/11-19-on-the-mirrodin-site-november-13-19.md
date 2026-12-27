@@ -53,6 +53,6 @@ render_recovery: []
 ---
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20101121035330/http://www.wizards.com/magic/mirrodin/).
 
-On the Phyrexia side, we've got more art for cards that don't exist. We might as well tell you that these are for cards for *Mirrodin Besieged*. This one is [Phyrexian Rebirth](https://web.archive.org/web/20101121035330/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W8;0;).
+On the Phyrexia side, we've got more art for cards that don't exist. We might as well tell you that these are for cards for *Mirrodin Besieged*. This one is [Phyrexian Rebirth](/sets/scars-of-mirrodin/minisite#plains,hotspots;W8;1;).
 
-On the Mirran side, Kessla of Temple Might has a [new field report](https://web.archive.org/web/20101121035330/http://www.wizards.com/magic/mirrodin/#!blog,655). And there's a wallpaper for the *Scars of Mirrodin* version of [Mindslaver](https://web.archive.org/web/20101121035330/http://www.wizards.com/magic/mirrodin/#mountains,hotspots;R6;0;)!
+On the Mirran side, Kessla of Temple Might has a [new field report](https://web.archive.org/web/20101121035330/http://www.wizards.com/magic/mirrodin/#!blog,655). And there's a wallpaper for the *Scars of Mirrodin* version of [Mindslaver](/sets/scars-of-mirrodin/minisite#mountains,hotspots;R6;0;)!

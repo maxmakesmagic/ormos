@@ -79,9 +79,9 @@ Two new characters' stories have begun to be told, but they're on the Phyrexian 
 
 Some of the updates have contained wallpapers. Actual wallpapers!
 
-*   [Mox Opal](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W12;0;)
-*   [Dispense Justice](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W3;0;)
-*   [Indomitable Archangel](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#plains,hotspots;W2;0;)
-*   [Koth of the Hammer and Elspeth Tirel](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#forests,hotspots;G12;0;) (*Scars of Mirrodin* Fat Pack)
+*   [Mox Opal](/sets/scars-of-mirrodin/minisite#plains,hotspots;W12;0;)
+*   [Dispense Justice](/sets/scars-of-mirrodin/minisite#plains,hotspots;W3;0;)
+*   [Indomitable Archangel](/sets/scars-of-mirrodin/minisite#plains,hotspots;W2;0;)
+*   [Koth of the Hammer and Elspeth Tirel](/sets/scars-of-mirrodin/minisite#forests,hotspots;G12;0;) (*Scars of Mirrodin* Fat Pack)
 
-That's only a brief sampling (we didn't even mention the [awesome concept art](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#swamps,hotspots;B4;0;)), so be sure to check the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/) every day to see what's new. And check back here on Friday to see if there's anything you missed.
+That's only a brief sampling (we didn't even mention the [awesome concept art](/sets/scars-of-mirrodin/minisite#swamps,hotspots;B4;0;)), so be sure to check the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/) every day to see what's new. And check back here on Friday to see if there's anything you missed.
