@@ -71,6 +71,7 @@
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/RU_MTGFUT_primer_04102007_tr.rtf","target_url":"https://media.ormos.uk/f8/b7/f8b7236b06c20ef55181a29924413dd129241af789db391e5b884c1a6c0e35e4.rtf","kind":"media"}
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/SOKFAQ050517.rtf","target_url":"https://media.ormos.uk/58/18/581881c78649bcc2f5cc228a5a266b51b52b9d7de5bc7c1d2972ee77cfe32954.rtf","kind":"media"}
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/TOR_FAQ_1-21-02.doc","target_url":"https://media.ormos.uk/e7/b1/e7b1eee44475770ca4ab2aab81b7cf3f645479f418dcf918bbdc8625cbfb1fd0.txt","kind":"media"}
+{"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/MagicCompRules_022002.doc","target_url":"https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc","kind":"media"}
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/decks/2002regionals-midwest1.dec","target_url":"https://media.ormos.uk/a4/19/a4195b2b7d58ab3ae673ededea0091a6dcb933e229fb13b793c95719021666d8.dec","kind":"media"}
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/decks/LI_032205_sealedpool.dec","target_url":"https://media.ormos.uk/07/0d/070d848d22056c557f756b3798bfede1a744d4276fb5a2a67bc70a392fb3461a.dec","kind":"media"}
 {"original_url":"http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/decks/sw90_ltdinfo.dec","target_url":"https://media.ormos.uk/56/7f/567fc66b079e746b3737ada1c187cc1a1be756d03169c891d1e0f48e37ec3c5b.dec","kind":"media"}
@@ -143,6 +144,7 @@
 {"original_url":"http://archive.wizards.com/dci/downloads/TOR_FAQ_1-21-02.doc","target_url":"https://media.ormos.uk/e7/b1/e7b1eee44475770ca4ab2aab81b7cf3f645479f418dcf918bbdc8625cbfb1fd0.txt","kind":"media"}
 {"original_url":"http://archive.wizards.com/dci/downloads/Tempest_FAQ_EN.doc","target_url":"https://media.ormos.uk/36/d0/36d0127ac3e1940815331962cdcabca4016cca36788181e085a51fe1c5325767.doc","kind":"media"}
 {"original_url":"http://archive.wizards.com/dci/downloads/WL%20FAQ%20120707.doc","target_url":"https://media.ormos.uk/05/29/0529a307f7b81b8758a225a31e8959c2478bf0b74bc29b0195d221898cadd8cc.doc","kind":"media"}
+{"original_url":"http://archive.wizards.com/dci/downloads/firstdcifloorrules.txt","target_url":"https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt","kind":"media"}
 {"original_url":"http://archive.wizards.com/dci/downloads/gptfaq122205_en.doc","target_url":"https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc","kind":"media"}
 {"original_url":"http://archive.wizards.com/dci/downloads/ravfaq083005_en.doc","target_url":"https://media.ormos.uk/a8/62/a86243fb012bef45424ff4f55d551c74a9e904dcf66e847382e0773795691250.doc","kind":"media"}
 {"original_url":"http://archive.wizards.com/dci/downloads/roe_faq_20100407_en.rtf","target_url":"https://media.ormos.uk/01/52/01522b1272ac75a32991998e4dcf21b13d62f3c7aec7f47804bdb21bf579c959.rtf","kind":"media"}
@@ -20790,6 +20792,8 @@
 {"original_url":"http://shadow.wizards.com/books/magic/samples/88615.pdf","target_url":"https://media.ormos.uk/df/1d/df1d6b848d18f49bb79e0433c58b70e40d9681444f707cb7fb2afe6c1b7bf0eb.pdf","kind":"media"}
 {"original_url":"http://shadow.wizards.com/books/magic/samples/TSR21803.pdf","target_url":"https://media.ormos.uk/fc/fb/fcfb96de165e145afd6408982318a6c777d81c3add746df844cc1074e2d6e695.pdf","kind":"media"}
 {"original_url":"http://shadow.wizards.com/books/magic/samples/WTC21907.pdf","target_url":"https://media.ormos.uk/27/c2/27c2ccc262938b3ac1a8b4c490bed3c48bdfa5d650db057c60462dc52e55092b.pdf","kind":"media"}
+{"original_url":"http://shadow.wizards.com/dci/downloads/UTR_Oct14.doc","target_url":"https://media.ormos.uk/bf/69/bf6957bd7663f82d424640d4906bb4215c6db92d7a04e0d92aac0ac4d8e4b7a2.doc","kind":"media"}
+{"original_url":"http://shadow.wizards.com/dci/oracle/MagicCompRules_022002.doc","target_url":"https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc","kind":"media"}
 {"original_url":"http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_de.pdf","target_url":"https://media.ormos.uk/38/b4/38b44241cf2d8029ab38303596f8258242f9803658fe087aa452a363cf6c4d3b.pdf","kind":"media"}
 {"original_url":"http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_en.pdf","target_url":"https://media.ormos.uk/1d/c1/1dc144129d71831f37f5d93029a73e97da10120cd2108bcdccdc40e40fcca2cf.pdf","kind":"media"}
 {"original_url":"http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_fr.pdf","target_url":"https://media.ormos.uk/ea/d0/ead021f2b534b4f9f8d317dd82e5ffb561d8cfd52583ce99c6618361f5903aea.pdf","kind":"media"}
@@ -52262,6 +52266,7 @@
 {"original_url":"http://www.wizards.com/dci/downloads/FR_MTGFUT_primer_032507.rtf","target_url":"https://media.ormos.uk/31/02/310208d6833055f10c2b6fb15fc8c34dc68aca1b01362ce11bde8e006534a6f0.rtf","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/FR_MTGLRW_primer_082307.rtf","target_url":"https://media.ormos.uk/9e/25/9e25a90dd2c9a7c0f476c04cf48e730712d5051625d848447052e830fbdf2c05.rtf","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/FifthDawnFAQ051904.rtf","target_url":"https://media.ormos.uk/5a/36/5a3632cbfee703ee8cce0eed68fec98e9c28c5c05b37dc3bbf98ed0116970f04.rtf","kind":"media"}
+{"original_url":"http://www.wizards.com/dci/downloads/FirstDCIFloorRules.txt","target_url":"https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/GPTFAQ122205_EN.doc","target_url":"https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/IT%20MTGCSP%20FAQ.rtf","target_url":"https://media.ormos.uk/4b/75/4b750645eedfad350d5029b46b07dd4e279df3431182d08a74ad9f6aac2c8459.rtf","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/IT%20MTGTSP%20primer%20A%20081806.rtf","target_url":"https://media.ormos.uk/fc/08/fc08977565a96bba9aaed1be95596eedcfc1ade26bf8fac797a2df6ae089ddae.rtf","kind":"media"}
@@ -52306,7 +52311,10 @@
 {"original_url":"http://www.wizards.com/dci/downloads/TOR_FAQ_1-21-02.doc","target_url":"https://media.ormos.uk/e7/b1/e7b1eee44475770ca4ab2aab81b7cf3f645479f418dcf918bbdc8625cbfb1fd0.txt","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/TOR_FAQ_EN.txt","target_url":"https://media.ormos.uk/1c/cd/1ccd02ad536340dab7b1442c31181e088a370189870464fe7ab2e9f5893453c0.txt","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/TSP_Primer_083006_EN.txt","target_url":"https://media.ormos.uk/3c/ea/3cea697db357d2b43d8c96d78c2f0d3ce3c6833897ff3b7ac2d3bc8e123b097b.txt","kind":"media"}
+{"original_url":"http://www.wizards.com/dci/downloads/UTR_Oct14.doc","target_url":"https://media.ormos.uk/bf/69/bf6957bd7663f82d424640d4906bb4215c6db92d7a04e0d92aac0ac4d8e4b7a2.doc","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/downloads/en_mtgme2%20faq%20080918.txt","target_url":"https://media.ormos.uk/30/6c/306c3a325491a7067e4af5bc82bff382d70b9b09f11236d74ac299a287c376ca.txt","kind":"media"}
+{"original_url":"http://www.wizards.com/dci/downloads/firstdcifloorrules.txt","target_url":"https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt","kind":"media"}
+{"original_url":"http://www.wizards.com/dci/oracle/MagicCompRules_022002.doc","target_url":"https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/oracle/ORAN05-20-02.doc","target_url":"https://media.ormos.uk/df/f7/dff7644b0bc4bd70ee1c24a19e80c25812b386243003998276544455929d0555.doc","kind":"media"}
 {"original_url":"http://www.wizards.com/dci/oracle/ORAN05-20-02.txt","target_url":"https://media.ormos.uk/3a/c9/3ac9c15eadfe9b88918e347751f74f4c4b35ed08b89186cf69b2ba5bc27d0c2f.txt","kind":"media"}
 {"original_url":"http://www.wizards.com/global/images/Magic_expansion_timespiral_expansionLogo_en.jpg","target_url":"https://i.ormos.uk/96/05/960593e0fc120fa1bcb869f4f9ac40d0781b8ea1adc8eebd079a45e3a1bccaf2.jpg","kind":"image"}
