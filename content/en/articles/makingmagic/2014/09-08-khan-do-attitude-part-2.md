@@ -169,7 +169,7 @@ Unlike raid and delve, for a while we weren't sure that outlast was the right me
 
 The fourth mechanic to find its way into the file was prowess, originally called kung fu in design. The original version I proposed granted the creature +1/+1 whenever any card was cast. That proved to be a little too powerful, so for a while we tried getting +1/+1 whenever a creature was cast, but that too was a little stronger than we wanted. We then tried triggering off of a noncreature spell being played. That seemed to hit the spot we were aiming for.
 
-Then, one day, Jon Loucks was playtesting the set and said he was happy we were using his mechanic, energize. I went back and looked it up. Energize was a mechanic Jon had pitched during [the second design challenge](https://web.archive.org/web/20140908000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/133). Here's an example:
+Then, one day, Jon Loucks was playtesting the set and said he was happy we were using his mechanic, energize. I went back and looked it up. Energize was a mechanic Jon had pitched during [the second design challenge](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). Here's an example:
 
 CW02—Lightglider (common)  
 Creature—Human Soldier  

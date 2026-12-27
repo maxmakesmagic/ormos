@@ -94,7 +94,7 @@ I haven't analyzed the set long enough to know anything like a "Top Ten" yet –
 
 ![Kuon, Ogre Ascendant](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kuon%2C+Ogre+Ascendant)
 
-When Rules Guru John Carter [went over](https://web.archive.org/web/20050525000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jc40) [Sasaya, Orochi Ascendant](https://web.archive.org/web/20050525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sasaya%2C+Orochi+Ascendant), he handled all the relevant rules questions. (Please direct anything he missed to his email, since he will answer it earlier and better than I will.) For this column, we're free to examine the impact of this card in group play.
+When Rules Guru John Carter [went over](/en/articles/saturdayschool/2005/05-14-the-ascension-begins) [Sasaya, Orochi Ascendant](https://web.archive.org/web/20050525000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sasaya%2C+Orochi+Ascendant), he handled all the relevant rules questions. (Please direct anything he missed to his email, since he will answer it earlier and better than I will.) For this column, we're free to examine the impact of this card in group play.
 
 ### Welcome Back To The Abyss
 
@@ -116,7 +116,7 @@ And the cards that aren't black (or artifacts)? Frankly, they probably don't bel
 
 So after reading this article, if you write to me to tell me I "missed" a card, I won't exactly be apologetic.
 
-That said, if you would like to share your thoughts on a great combination you've thought up, you should always feel free to share. You may indeed think up something wonderful. Just save the outrage for other issues. (For example, Mark Gottlieb's aberrant – and quite frankly, unpatriotic! – [attachment to barrels](https://web.archive.org/web/20050525000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg176), which aren't that funny anyway. Why, back in college, I had a roommate who was a barrel. He never cracked a smile, much less a joke. Perhaps he was just, you know, empty inside.)
+That said, if you would like to share your thoughts on a great combination you've thought up, you should always feel free to share. You may indeed think up something wonderful. Just save the outrage for other issues. (For example, Mark Gottlieb's aberrant – and quite frankly, unpatriotic! – [attachment to barrels](/en/articles/houseofcards/2005/05-17-barrel-of-fun), which aren't that funny anyway. Why, back in college, I had a roommate who was a barrel. He never cracked a smile, much less a joke. Perhaps he was just, you know, empty inside.)
 
 (Alternately, you could direct your outrage toward over-long setups for horrific puns. The point is, the fact I didn't mention your pet card doesn't seem so important anymore, does it?)
 

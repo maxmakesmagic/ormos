@@ -79,7 +79,7 @@ render_recovery:
 Once a year, I write a column where I examine how I feel the previous year of design went. The column, called the "State of Design," is modeled after a speech the US president gives once a year called the State of the Union. In today's column, I am going to examine what I felt went best about the last year of *Magic* design and also what went worst. I will also look at three goals I set for myself last year and grade how we did. This is my eleventh "State of Design." Here are the previous ten:
 
 *   [2005](/en/articles/makingmagic/2013/12-03-state-of-design-2005)
-*   [2006](https://web.archive.org/web/20150824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr242)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 *   [2007](/en/articles/makingmagic/2013/12-03-state-of-design-2007)
 *   [2008](/en/articles/makingmagic/2013/12-03-state-of-design-2008)
 *   [2009](/en/articles/feature/2013/12-03-state-of-design-2009)

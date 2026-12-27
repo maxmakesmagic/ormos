@@ -105,7 +105,7 @@ archive_source:
   sha256: 432030f741b24af2a6b54c7d81ab56c4fd21f5265360da83b815cdd332b78f2c
 render_recovery: []
 ---
-Scott Johns mentioned in his article [last Saturday](https://web.archive.org/web/20060714000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/345) that the latest Oracle update was going to reflect some serious changes with regard to retraction of previous power-level errata. He was right. I'll go over what was done, why, and what you might expect from us in the future.
+Scott Johns mentioned in his article [last Saturday](/en/articles/feature/2006/07-08-taking-you-to-the-beginning-at-last) that the latest Oracle update was going to reflect some serious changes with regard to retraction of previous power-level errata. He was right. I'll go over what was done, why, and what you might expect from us in the future.
 
 ### Quick Primer: What is Oracle?
 
@@ -272,7 +272,7 @@ Other cards were talked about and left alone. Granted, this doesn't mean these c
 
 I hope this (a) makes sense, and (b) sits well with all of you. Oracle is a living, breathing document that will change over and over again as we continue adding to and refining *Magic's* rules. Hopefully now we have a clear vision guiding our hands.
 
-In closing, if you haven't voted in [this week's Selecting *Tenth Edition* promo](https://web.archive.org/web/20060714000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting10e/5), do so now… and click on the “Lightning Island” art from *Urza's Saga*. That is my favorite land of all time, and I'd love to see it come back in Tenth.
+In closing, if you haven't voted in [this week's Selecting *Tenth Edition* promo](/en/articles/selecting10e/2006/07-12-selecting-tenth-edition-week-5), do so now… and click on the “Lightning Island” art from *Urza's Saga*. That is my favorite land of all time, and I'd love to see it come back in Tenth.
 
 ### Last Week's Poll
 

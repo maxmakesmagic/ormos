@@ -69,61 +69,61 @@ archive_source:
   sha256: 4766fee744e8b679857343936d7c1bf9c7ccc97b330b64e59f6b1508a59fd283
 render_recovery: []
 ---
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-promotion) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](https://web.archive.org/web/20090113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m12buyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_36r.jpg)](/en/articles/event-coverage/2011/07-27-magic-2012-buy-a-box-europe) 
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/slider/en/tcg_en01.jpg)](http://www.wotc-direct.com/EN_BE/register) 
 

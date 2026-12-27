@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Kai Budde (Esper Control) vs. Robert Jurkovic (Esper Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm12)
+[Kai Budde (Esper Control) vs. Robert Jurkovic (Esper Control)](/en/events/2013/ptdgm13/round-12-the-great-jace-race)
 
 ## Patrick Chapin (Bant Control) vs. Gabriel Nassif (Bant Control)
 
-[Reid Duke (Bant Control) vs. Josh Utter-Leyton (Boros Blitz)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm14)
+[Reid Duke (Bant Control) vs. Josh Utter-Leyton (Boros Blitz)](/en/events/2013/ptdgm13/round-14-blitzed)
 
 * * *
 

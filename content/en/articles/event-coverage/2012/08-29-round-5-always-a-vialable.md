@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shuuhei Nakamura (Jund) vs. David Ochoa (Zoo)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
+[Shuuhei Nakamura (Jund) vs. David Ochoa (Zoo)](/en/events/2012/tpc12/round-4-the-goyfs-clash)
 
 ## Jon Finkel (W/U Aggro) vs. Shouta Yasooka (R/G/U Control)
 
-[Alexander Hayne (R/G/U Delver) vs. Martin Juza (Jund)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
+[Alexander Hayne (R/G/U Delver) vs. Martin Juza (Jund)](/en/events/2012/tpc12/round-6-bolted-hopes)
 
 * * *
 

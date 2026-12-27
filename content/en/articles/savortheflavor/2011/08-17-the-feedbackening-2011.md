@@ -94,9 +94,9 @@ When Planeswalkers Help
 The official Savor the Flavor Mail Dirigible always bears promising cargo. The first airdrop brings us this question from Nathan.
 
 > Dear Doug Beyer,  
->  Regarding the letter of the week in your article "[Magic's Exclusive Creatures](https://web.archive.org/web/20110817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/155)":
+>  Regarding the letter of the week in your article "[Magic's Exclusive Creatures](/en/articles/savortheflavor/2011/08-10-magics-exclusive-creatures)":
 > 
-> That letter got me thinking about how the Planeswalker cards in magic, flavor-wise, are able to operate. They cast their own spells without you sending them any mana to use (not including the mana that's required to summon them). Which means one of two things: either they use their own manabonds or they're somehow casting spells without mana (as in [manaless dredge](https://web.archive.org/web/20110817000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/760)). Now some Planeswalkers (the good guys, mostly) I can totally understand using their own manabonds to help you. But what about [Nicol Bolas](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)? He doesn't seem like he'd want to share, especially with a Planeswalker powerful enough to summon him.
+> That letter got me thinking about how the Planeswalker cards in magic, flavor-wise, are able to operate. They cast their own spells without you sending them any mana to use (not including the mana that's required to summon them). Which means one of two things: either they use their own manabonds or they're somehow casting spells without mana (as in [manaless dredge](/en/articles/daily-deck/2011/07-22-manaless-dredge)). Now some Planeswalkers (the good guys, mostly) I can totally understand using their own manabonds to help you. But what about [Nicol Bolas](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)? He doesn't seem like he'd want to share, especially with a Planeswalker powerful enough to summon him.
 > 
 > Thanks,  
 >  Nathan
@@ -116,7 +116,7 @@ But perhaps more likely, he might be getting something else out of the arrangeme
 Fungal Misstep
 
 > Dear Doug Beyer,  
->  Regarding your article "[Magic's Exclusive Creatures](https://web.archive.org/web/20110817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/155)":
+>  Regarding your article "[Magic's Exclusive Creatures](/en/articles/savortheflavor/2011/08-10-magics-exclusive-creatures)":
 > 
 > Oh man, this was a great article, but you completely whiffed on the Thallids / Saprolings. Thallids are in multiple blocks, and Saprolings are freakin' everywhere. Dominaria, Alara, Ravnica... where were my fungus people, Doug? [Thelon of Havenwood](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelon+of+Havenwood), creator of the race, is a sad elf right now, and [Ghave](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghave%2C+Guru+of+Spores) is about to go do some whuppin'. Otherwise, cool article.
 > 
@@ -142,7 +142,7 @@ Regime Change on Mirrodin
 > 
 > --vicent
 
-Right—good question. We as players know that Mirrodin is under new management, because we got to see the packaging and the big logo that says NEW PHYREXIA, GUYS, SERIOUSLY. We even got to see the [packaging](https://web.archive.org/web/20110817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/667) for the alternative *would* have been, and [a whole Guide](https://web.archive.org/web/20110817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137a) that confirms for us that it's out with the old and in with the new. But what about the planeswalkers who don't get to fire up their web browsers? How do they work out what's happened?
+Right—good question. We as players know that Mirrodin is under new management, because we got to see the packaging and the big logo that says NEW PHYREXIA, GUYS, SERIOUSLY. We even got to see the [packaging](/en/articles/arcana/2011/03-15-action-packaging-2) for the alternative *would* have been, and [a whole Guide](/en/articles/feature/2011/04-05-a-planeswalkers-guide-to-new-phyrexia-introduction) that confirms for us that it's out with the old and in with the new. But what about the planeswalkers who don't get to fire up their web browsers? How do they work out what's happened?
 
 ![](https://i.ormos.uk/bf/07/bf07174db27ee19af6298cb121e2eb8efeaff18f7f18c88c28fc4318cdf4358d.png)  
 
@@ -193,7 +193,7 @@ So, why not just add more "grains" to the granular system? The bigger the range 
 
 On the other hand, when **Magic**'s first set declared that the heroic [White Knight](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) was 2/2, we sort of didn't leave ourselves a lot of room at the lower end. There are only so many numbers in that 0/1 to 2/2 range, and only so much space for representing subtle differences in fighting ability between the various humanoids and small creatures. And yet, the game needs way more small creatures than it does super-huge ones. Have you seen everything that's crammed into the range [from 2/2 on down](https://web.archive.org/web/20110817000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advancedamp;power=+amp;gt;=%5B0%5D+amp;lt;=%5B2%5Damp;tough=+amp;gt;=%5B1%5D+amp;lt;=%5B2%5D)? There are over *three thousand* of those. So there end up being a bunch of strange bedfellows at 1/1.
 
-Now, we're not above a little bit of power/toughness activism to tweak the various flavor cutoffs (I [recently discussed](https://web.archive.org/web/20110817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/153) reserving the "3/3 zone" for medium-sized creatures rather than for giant-sized creatures), but at this point we don't feel that we can move the goalposts very much. If we had it all to do over again, we might have made that [White Knight](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) a 4/4 and [Hill Giant](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) a 6/6, so that you could have a 2/2 Average Joe that certainly dies to the Knight but also a 1/1 Mundane Rat that gets stomped flat even by the most average of Joes, and a 1/2 Cat between them, and so on.
+Now, we're not above a little bit of power/toughness activism to tweak the various flavor cutoffs (I [recently discussed](/en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2) reserving the "3/3 zone" for medium-sized creatures rather than for giant-sized creatures), but at this point we don't feel that we can move the goalposts very much. If we had it all to do over again, we might have made that [White Knight](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Knight) a 4/4 and [Hill Giant](https://web.archive.org/web/20110817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant) a 6/6, so that you could have a 2/2 Average Joe that certainly dies to the Knight but also a 1/1 Mundane Rat that gets stomped flat even by the most average of Joes, and a 1/2 Cat between them, and so on.
 
 ![](https://i.ormos.uk/53/43/53432a6210844b791455007d14975be4ba12a75ff276a146444ae3b8edc11a86.jpg)
 

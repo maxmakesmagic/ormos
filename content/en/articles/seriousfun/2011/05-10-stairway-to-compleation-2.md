@@ -73,7 +73,7 @@ Regardless, Phyrexians make all the good guys go bad eventually, so I'm not conc
 
 This week, however, is a celebration of Phyrexian glory. While we may find some endearing features on the losing side, it's the winners of wars that get to write the history books. And if there are history books being written on Mirro—er, *New Phyrexia* now, the writers would be the Praetors: chief among Phyrexians, closest to the Father of Machines, and gifted with true, genuine sentience.
 
-While I spoke about Vorinclex and a few other Praetors in [last week's article](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/140) (as well as about Type 5, hint hint), this week is a chance to revisit them and share something beyond another deck that makes other players cry.
+While I spoke about Vorinclex and a few other Praetors in [last week's article](/en/articles/seriousfun/2011/04-26-heart-in-a-cage) (as well as about Type 5, hint hint), this week is a chance to revisit them and share something beyond another deck that makes other players cry.
 
 The problem I faced, however, was bringing together a surly bunch of selfish, insular, plane-dominating *jerks* into one deck.
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 0a42c4e1dda7a27dee952172387e0d0fc1378aa13412d0da419230df8dfa8a5e
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r2FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2013/wmc13/stage-2-round-2-feature-match-business-and-fun)
 
   
 [Team France  

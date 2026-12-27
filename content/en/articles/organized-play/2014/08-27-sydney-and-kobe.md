@@ -61,7 +61,7 @@ Last weekend featured a Grand Prix double-header on the western side of the Paci
 
 Limited formats can be a tough nut to crack, and it's why you often see familiar faces in the Top 8 for events that test a player's Sealed Pack and Booster Draft mastery. Sydney did not disappoint in this expectation.
 
-Among the Top 8 was two-time Australian Grand Prix champion James Zhang, proving his mastery of navigating his home continent's GPs. [Grand Prix Minneapolis](https://web.archive.org/web/20140827000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmin14/welcome) champion Park Jun Young also earned his career fourth GP Top 8. And of course, Japanese pro Tomoharu Saito made an appearance, having secured his incredible *twentieth* Grand Prix Top 8 in Sydney along with a really awesome profile photo.
+Among the Top 8 was two-time Australian Grand Prix champion James Zhang, proving his mastery of navigating his home continent's GPs. [Grand Prix Minneapolis](/en/events/2014/gpmin14/parks-great-scape-in-minneapolis) champion Park Jun Young also earned his career fourth GP Top 8. And of course, Japanese pro Tomoharu Saito made an appearance, having secured his incredible *twentieth* Grand Prix Top 8 in Sydney along with a really awesome profile photo.
 
 ![](http://media.wizards.com/images/magic/daily/op/OP20140827_Saito.jpg)
 

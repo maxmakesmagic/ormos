@@ -85,11 +85,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-Welcome back to Perilous Research! It's a new year, but Standard has continued to evolve since we last visited the format at [Grand Prix Dallas](https://web.archive.org/web/20140109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome). Today, we'll be taking a look at the new face of Standard. Black and Blue Devotion strategies continue to enjoy success, but the other big decks of the format seem to change with the wind. We will examine and discuss the major players of the Standard format.
+Welcome back to Perilous Research! It's a new year, but Standard has continued to evolve since we last visited the format at [Grand Prix Dallas](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth). Today, we'll be taking a look at the new face of Standard. Black and Blue Devotion strategies continue to enjoy success, but the other big decks of the format seem to change with the wind. We will examine and discuss the major players of the Standard format.
 
 ### Black Devotion
 
-The first deck we need to be looking at is Black Devotion. Black Devotion strategies have been a dominant force in the new Standard since Brian Braun-Duin managed to pilot the archetype to victory at [Grand Prix Louisville](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) last October.
+The first deck we need to be looking at is Black Devotion. Black Devotion strategies have been a dominant force in the new Standard since Brian Braun-Duin managed to pilot the archetype to victory at [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) last October.
 
 The deck plays a huge suite of spot removal that punishes opponents trying to cast big creatures like [Polukranos, World Eater](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) or [Stormbreath Dragon](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon). The spot removal suite also allows the deck to survive the early turns of the game against the most aggressive decks, especially when the Black Devotion deck gets to be on the play. The major change to the removal package recently is the increasing popularity of main-deck [Pharika's Cure](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure). A lot of players intend on running over the clunky Black Devotion deck with cheap and efficient creatures, [Pharika's Cure](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pharika%27s+Cure) gives the deck more of a fighting chance in these matchups.
 
@@ -103,7 +103,7 @@ The rest of the creatures are deadly efficient for a single-colored deck. [Desec
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a><img alt="Gray Merchant of Asphodel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Gray%20Merchant%20of%20Asphodel&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a><img alt="Thoughtseize" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Thoughtseize&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-Let's take a look at Owen Turtenwald's Black Devotion list from last weekend. Turtenwald already won [Grand Prix Albuquerque](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome) (he also won a Legacy Grand Prix [the weekend before](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas13/welcome)!) with a Black Devotion deck, and it looks like he has no intention of relenting after his recent victory in Indianapolis.
+Let's take a look at Owen Turtenwald's Black Devotion list from last weekend. Turtenwald already won [Grand Prix Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back) (he also won a Legacy Grand Prix [the weekend before](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c)!) with a Black Devotion deck, and it looks like he has no intention of relenting after his recent victory in Indianapolis.
 
 <section class="archive-deck" data-deck id="owen_turtenwalds_black_devotion">
 <h2>Owen Turtenwald's Black Devotion</h2>
@@ -229,7 +229,7 @@ We'll take a look at Andrew Shrout's Selesnya Aggro list. Shrout destroyed the t
 
 ### Gruul
 
-Gruul Monsters has been around since [Pro Tour *Theros*](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) where my roommate for the event, Brad Nelson, piloted the deck to 30th place. (Just one spot behind the most handsome wizard in the world.) The deck made it all the way to the finals of [Grand Prix Louisville](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) the following weekend in the hands of Jon Stern.
+Gruul Monsters has been around since [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) where my roommate for the event, Brad Nelson, piloted the deck to 30th place. (Just one spot behind the most handsome wizard in the world.) The deck made it all the way to the finals of [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) the following weekend in the hands of Jon Stern.
 
 Gruul decks have access to a lot of powerful cards. [Xenagos, the Reveler](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Xenagos%2C+the+Reveler) matches up very well against Black Devotion and the control decks, while [Garruk, Caller of Beasts](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts) gives the deck longevity that will prove to be unbeatable if left unchecked for a few turns. [Domri Rade](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Domri+Rade) acts as a removal spell that threatens to win the game if left unchecked to look at the top card over and over.
 
@@ -307,7 +307,7 @@ Let's take a look at Brian Braun-Duin's Gruul deck that he used to make it all t
 
 ### Blue Devotion
 
-Blue Devotion decks dominated [Pro Tour *Theros*](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) in Dublin and continue to post high-profile results.
+Blue Devotion decks dominated [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) in Dublin and continue to post high-profile results.
 
 The Blue Devotion deck focuses mostly on the power of [Thassa, God of the Sea](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea) and [Master of Waves](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves). The rest of the cards in the deck are there to maximize the value of these two cards. Sure, it may seem a little bold to play a deck that can be that all-in on two cards, but the consistency and inexpensive nature of the deck allow it to win a lot of games where the opponent stumbles, even when it can't find a [Master of Waves](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves) or [Thassa, God of the Sea](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thassa%2C+God+of+the+Sea).
 
@@ -391,7 +391,7 @@ Azorius Control is the most reactive deck in the current Standard format. The de
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a><img alt="Elspeth, Sun's Champion" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Elspeth,%20Sun%27s%20Champion&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a><img alt="Elixir of Immortality" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Elixir%20of%20Immortality&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-We'll be taking a look at the Azorius Control list that William Jensen used to make it all the way to the finals of [Grand Prix Dallas](https://web.archive.org/web/20140109000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome) last month. Most Azorius Control decks have a few copies of [Last Breath](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) in the main deck these days, but Jensen's list is definitely the baseline for this archetype.
+We'll be taking a look at the Azorius Control list that William Jensen used to make it all the way to the finals of [Grand Prix Dallas](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth) last month. Most Azorius Control decks have a few copies of [Last Breath](https://web.archive.org/web/20140109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Breath) in the main deck these days, but Jensen's list is definitely the baseline for this archetype.
 
 <section class="archive-deck" data-deck id="william_jensens_azorius_control">
 <h2>William Jensen's Azorius Control</h2>

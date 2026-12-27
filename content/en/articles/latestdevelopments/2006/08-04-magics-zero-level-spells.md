@@ -184,7 +184,7 @@ Below are some other examples of “cantrips proper.” Although some of them co
 *   [Teferi's Response](https://web.archive.org/web/20060804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Response)
 *   [Winnow](https://web.archive.org/web/20060804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winnow)
 
-As Mark discussed [in his article this week](https://web.archive.org/web/20060804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr239), cantrips are now part of the ongoing revolving arsenal we have at our disposal when making **Magic** sets. Not every set will include them, but they'll be around more often than not. Even now, we're considering making cantrips a bigger part of the upcoming Core Set. Viva la cantrips!
+As Mark discussed [in his article this week](/en/articles/makingmagic/2006/07-31-cantrip-down-memory-lane), cantrips are now part of the ongoing revolving arsenal we have at our disposal when making **Magic** sets. Not every set will include them, but they'll be around more often than not. Even now, we're considering making cantrips a bigger part of the upcoming Core Set. Viva la cantrips!
 
 ### Last Week's Poll:
 

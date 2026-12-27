@@ -97,7 +97,7 @@ render_recovery: []
 
 **[Stern Judge](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge):** I see that this final trial is being attended by... every card in *Shadowmoor*. As well as many from *Ravnica*, *Guildpact*, and *Dissension*. This trial is clearly of great import to the present and future of hybrid cards everywhere. Court reporter, have you recorded the seven trials leading up to this one?
 
-**[Brass Secretary](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass+Secretary)** : Yes, your honor. They have been deployed [here](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl35) and [here](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl36).
+**[Brass Secretary](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass+Secretary)** : Yes, your honor. They have been deployed [here](/en/articles/latestdevelopments/2008/05-02-eight-trials-color-pie-in-the-courtroom-part-1) and [here](/en/articles/latestdevelopments/2008/05-09-eight-trials-color-pie-in-the-courtroom-part-2).
 
 **[Stern Judge](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge):** Then the time of waiting is over. Let this trial begin.
 
@@ -187,7 +187,7 @@ render_recovery: []
 
 ![Augury Adept](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Augury%20Adept&options=)
 
-**Mark Rosewater:** For my opening statement, I refer to my recent published remarks, which I enter into the court's record as [exhibit H](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr329).
+**Mark Rosewater:** For my opening statement, I refer to my recent published remarks, which I enter into the court's record as [exhibit H](/en/articles/makingmagic/2008/04-28-mix-match-part-i).
 
 > My issue with this card is this: I didn't want to print it. It's not that I didn't like it, I just think it's a white-blue gold card and not a white-blue hybrid card. So how did it see print? Well, there was an interesting philosophical division within R&D about what hybrid should and shouldn't be able to do. It caused many arguments. You might surmise, by the way, that I lost this argument (I lost the fight on [Giant Solifuge](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) too), but since I have a column where I get to voice my opinion, I am going to present my side.
 
@@ -197,7 +197,7 @@ render_recovery: []
 
 > I feel that hybrid has plenty of design space. As do traditional gold cards. Let's let hybrid be hybrid and gold be gold. We can design hybrid cards without having to resort to making faux gold cards. In my opinion (and as Head Designer and the person who has designed more hybrid cards than anyone), there is plenty of design space for hybrid. First, hybrid cards can have effects that overlap. White and green share life gain. Black and blue can mill. Red and green can destroy artifacts.
 > 
-> Second, I feel like it's acceptable for colors to pull outside of their base area of abilities (what I call the core of the color pie—see [my *Planar Chaos* color pie column](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr261) for more on what this means). A white hybrid card, as an example, can regenerate things that white doesn't normally get to regenerate because white as a color has a philosophy of protecting things. The stretch does not pull white outside of its color philosophy.
+> Second, I feel like it's acceptable for colors to pull outside of their base area of abilities (what I call the core of the color pie—see [my *Planar Chaos* color pie column](/en/articles/makingmagic/2007/01-08-chaos-theory) for more on what this means). A white hybrid card, as an example, can regenerate things that white doesn't normally get to regenerate because white as a color has a philosophy of protecting things. The stretch does not pull white outside of its color philosophy.
 > 
 > Third, I'm okay with hybrid cards that do things outside of their colors if the net effect feels in flavor of their color. This is the same rationale behind why I'm okay with [Form of the Dragon](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Form+of+the+Dragon) even though red doesn't get [Moat](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat)-style effects. Becoming a dragon feels very red. That's three huge areas that I feel comfortable with hybrid exploring. I believe that is plenty to get the job done.
 
@@ -223,7 +223,7 @@ As you've said yourself, Mark, it isn't a catastrophe that mono-[Mountain](https
 
 The gameplay backs you up on that too, because putting [Steel of the Godhead](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) on your white-blue creature in a mono-[Island](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s deck and gaining life is totally fun, in part because it is so forbidden.
 
-**Mark Rosewater:** Interesting points, Devin. I'll respond by quoting [another of my recent *Shadowmoor* articles](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr330):
+**Mark Rosewater:** Interesting points, Devin. I'll respond by quoting [another of my recent *Shadowmoor* articles](/en/articles/makingmagic/2008/05-05-mix-match-part-ii):
 
 > [Steel of the Godhead](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) allows you to grant a creature lifelink in a deck playing only islands. How is this not just like [Augury Adept](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept)? (The discussion last week kept pointing to [Dire Undercurrents](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents).) To me there is an important line. [Steel of the Godhead](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+of+the+Godhead) only grants lifelink to white creatures, the color which is primary in lifelink. Yes, you can cheat the system, but only by playing cards that are actually white. Hybrid lets you get cards of a color in your deck without the corresponding basic land, but to take advantage of this you have to use white-blue hybrid cards. You have to exploit a quality built into hybrid cards. That's not cheating; that's taking advantage of one of the abilities hybrid has to offer."
 
@@ -275,7 +275,7 @@ I completely agree. To get life gain out of hybrid cards in mono-islands deck, y
 
 > [Augury Adept](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Augury+Adept), on the other hand, gives life gain to your all-[Island](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island) deck without you having to jump through any hoops. It just gives blue life gain. The line between those two things, to me, is fundamentally important and thus where I draw the line.
 
-**Devin Low:** I see your angle. I agree that it's easier to stretch the color pie when you jump through enough hoops to do so. I [defended Zombify](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl35) from accusations of color pie infringement on similar grounds. So here are cards that neither you or I would be willing to print, Mark:
+**Devin Low:** I see your angle. I agree that it's easier to stretch the color pie when you jump through enough hoops to do so. I [defended Zombify](/en/articles/latestdevelopments/2008/05-02-eight-trials-color-pie-in-the-courtroom-part-1) from accusations of color pie infringement on similar grounds. So here are cards that neither you or I would be willing to print, Mark:
 
 > Unprintable Hybrid Lifegain  
 >  (w/u)(w/u)  
@@ -313,7 +313,7 @@ The answer is a Shadowmoor Kithkin who rewards you for attacking in a unique, fu
 
 **Mark Rosewater:** Okay, I can see where the design would come from. But we just agreed that stretching the color pie works best when you have to jump through some kind of hoop to achieve the color pie stretching.
 
-**Devin Low:** Indeed we did. Let's look at one hoop you have supported as appropriately difficult to stretch the color pie: [Dire Undercurrents](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents). Can you remind the court of [your thoughts](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr329) of this blue-black hybrid enchantment?
+**Devin Low:** Indeed we did. Let's look at one hoop you have supported as appropriately difficult to stretch the color pie: [Dire Undercurrents](https://web.archive.org/web/20080523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents). Can you remind the court of [your thoughts](/en/articles/makingmagic/2008/04-28-mix-match-part-i) of this blue-black hybrid enchantment?
 
 ![Dire Undercurrents](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dire%20Undercurrents&options=)**Mark Rosewater:** Sure. I said:
 
@@ -343,7 +343,7 @@ Finally, let's compare the color pie stretching of [Augury Adept](https://web.ar
 
 ![Swans of Bryn Argoll](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Swans%20of%20Bryn%20Argoll&options=)
 
-**Mark Rosewater:** Again, I'll refer you to my [recently published](https://web.archive.org/web/20080523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr329) remarks on this very subject:
+**Mark Rosewater:** Again, I'll refer you to my [recently published](/en/articles/makingmagic/2008/04-28-mix-match-part-i) remarks on this very subject:
 
 > This is one of those cards that works with the color pie, but only if you view each color through a particular vantage point. For white, it's the fact that white is king of damage replacement. Much like how we let black draw cards if it pays some kind of personal cost, we let white turn damage into something positive for the player whose creature is being hit. For blue, this is just another means to draw a bunch of cards. It's true that in mono-blue, we'd probably just tie the card drawing to damage without preventing it, but we felt that the small shift was within blue's defensive nature.
 

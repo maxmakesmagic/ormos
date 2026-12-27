@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Draft Coverage](https://web.archive.org/web/20020630000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/t4draft2)
+[Draft Coverage](/en/events/2002/gpnj02/top-4-draft-illuminati-vs-team-cardshark)
 
 In the final two rounds of Grand Prix New Jersey, Illuminati (with Justin Gary in the "A" seat, Zvi Mowshowitz in the "B" seat, and Alex Shvartsman in the "C" seat) squared off against Team Cardshark (featuring Jason Huang in the "A" position, Paul Sottosanti in the "B" and Adam Fischer in the "C"). 
 

@@ -88,8 +88,8 @@ Finally, for you Melvins out there, we've got the FAQ for *Fourth Edition*, comp
 Enjoy!
 
 *   **[An M:TGer at Gen Con, by Mark Rosewater, *Duelist* #3](https://web.archive.org/web/20090817000000/https://magic.wizards.com/en/articles/archive/mtger-gen-con-2004-08-23-0)**
-*   **[The Expanding Worlds of **Magic**, by Richard Garfield, *Duelist #4*](https://web.archive.org/web/20090817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/52a)**
-*   **[***Magic: The Gathering–**Fourth Edition* FAQ and general rulings summary, compiled by Adam Conus, Tom Wylie, Jim Lin, and Rich Redman](https://web.archive.org/web/20090817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/52b)**
+*   **[The Expanding Worlds of **Magic**, by Richard Garfield, *Duelist #4*](/en/articles/feature/2009/08-17-the-expanding-worlds-of-magic)**
+*   **[***Magic: The Gathering–**Fourth Edition* FAQ and general rulings summary, compiled by Adam Conus, Tom Wylie, Jim Lin, and Rich Redman](/en/articles/feature/2009/08-17-fourth-edition-faq-and-general-rulings-summary)**
 
 [![](https://i.ormos.uk/fe/b0/feb09a0a14760d90c18bc869b7546c684d30313cd6b09859733c455ae8547c5b.jpg)  
 (Click here for today's results!)](https://magic.wizards.com/en/articles/archive/you-decided-2009-08-13)

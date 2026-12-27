@@ -61,7 +61,7 @@ archive_source:
   sha256: 4b9ae8218a6265664c388cc72cd913df453577166ad991065fbd449fd54d6df7
 render_recovery: []
 ---
-Last week in [Rei Nakazawa’s storyline article](https://web.archive.org/web/20040510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/210) we previewed the Legendary cat soldier Raksha Golden Cub. 
+Last week in [Rei Nakazawa’s storyline article](/en/articles/feature/2004/05-03-the-breaking-fifth-dawn) we previewed the Legendary cat soldier Raksha Golden Cub. 
 
 ![](https://i.ormos.uk/1b/47/1b471d3b4aaf9b5f670c5c17c92aed1ca85542826809cac893e4a1d71cc58254.jpg)
 

@@ -52,7 +52,7 @@ archive_source:
   sha256: bf0bad8102b1c61f09517fc491dd640e626cfea92e8554dee305fd2a166e5379
 render_recovery: []
 ---
-### [By Event Type](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-event-type-2014-05-14) | [By Format](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-format-2014-05-14) | Vs. Pro Tour Field | [Career Accomplishments](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats4)
+### [By Event Type](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-event-type-2014-05-14) | [By Format](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-format-2014-05-14) | Vs. Pro Tour Field | [Career Accomplishments](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-career-accomplishments)
 
 These statistics show lifetime match winning percentages of players invited to Pro Tour *Journey into Nyx* against other players invited to the Pro Tour and **Magic** Pro Tour Hall of Famers (through Grand Prix Philadelphia and Nagoya 2014).
 

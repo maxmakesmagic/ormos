@@ -72,7 +72,7 @@ render_recovery:
 
 "Anne,
 
-"Unfortunately the answer is no. Here's what's going on. When I came up with the idea for '[You Make the Card #3](https://web.archive.org/web/20041001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/236)' I ran it by our legal department. They informed me that by a strict legal definition it would be considered a contest with the prize being having your illustration show up on a Magic card. As such, it had to follow all the rules for how Wizards of the Coast runs contests on the Internet. One of those rules is that contests are only eligible for American citizens. I asked if we could make an exception. I was politely informed that the legal team doesn't do exceptions.
+"Unfortunately the answer is no. Here's what's going on. When I came up with the idea for '[You Make the Card #3](/en/articles/feature/2004/10-25-the-top-ten-things-you-dont-know-about-you-make-the-card-3)' I ran it by our legal department. They informed me that by a strict legal definition it would be considered a contest with the prize being having your illustration show up on a Magic card. As such, it had to follow all the rules for how Wizards of the Coast runs contests on the Internet. One of those rules is that contests are only eligible for American citizens. I asked if we could make an exception. I was politely informed that the legal team doesn't do exceptions.
 
 "We then had to decided whether or not this restriction was enough to change our plans. After much discussion, we came to the conclusion that the majority of the enjoyment of 'You Make the Card #3' was going to be the shaping of the card from a piece of art to a finished **Magic** card. Everyone, including our numerous non-American readers, would be able to particpate in this portion of the event. And so, we chose the lesser of two evils. I'm very sorry that we have to exclude non-Americans from the illustration portion of 'You Make the Card #3', but I believe doing it this way is preferable to not doing it at all."
 
@@ -100,7 +100,7 @@ render_recovery:
 *   'Type 1.5' will be renamed soon (hence the use of quotes),
 *   The ratings category that includes Vintage and 'Type 1.5' DCI-sanctioned tournaments is now called Eternal.
 
-"Another fine Aaron, Mr. Forsythe, wrote a most excellent [article](https://web.archive.org/web/20041001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af30) regarding these recent changes."
+"Another fine Aaron, Mr. Forsythe, wrote a most excellent [article](/en/articles/latestdevelopments/2004/09-03-september-b-r-list-update) regarding these recent changes."
 
   
 

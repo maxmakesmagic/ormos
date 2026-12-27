@@ -51,7 +51,7 @@ render_recovery:
   - scott@wizards.com
   occurrences: 1
 ---
-In [a recent article](https://web.archive.org/web/20080216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd315) by Brian David-Marshall on the front page of **magicthegathering.com**, a number of changes to the Organized Play programs for **Magic: The Gathering** were announced. While many of these announcements dealt specifically with the Pro Tour, additional announcements about the **Magic** Scholarship Series and State Championships left many players, both professional and not, with important questions about **Magic**, Organized Play, and the Pro Tour.
+In [a recent article](/en/articles/theweekthatwas/2008/01-18-your-2008-to-do-list) by Brian David-Marshall on the front page of **magicthegathering.com**, a number of changes to the Organized Play programs for **Magic: The Gathering** were announced. While many of these announcements dealt specifically with the Pro Tour, additional announcements about the **Magic** Scholarship Series and State Championships left many players, both professional and not, with important questions about **Magic**, Organized Play, and the Pro Tour.
 
 To address those concerns, Vice President of Organized Play Chris Galvin, DCI Program Manager Scott Larabee, and Senior Marketing Manager Helene Bergeot organized a Q&A session here in Kuala Lumpur open to any **Magic** players who wanted to attend. The result was an informational meeting to address the concerns expressed by the players that chose to participate as well as questions posted on the **magicthegathering.com** message boards and other Internet sites.
 

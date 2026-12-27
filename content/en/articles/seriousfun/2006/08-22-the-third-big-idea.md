@@ -133,7 +133,7 @@ render_recovery:
 ---
 Like just about anything – Olympic medals, sneezes, **Magic** sets per block – great things come in threes. And so do Big Ideas. Welcome to the third and last week of the Big Idea series!
 
-You can find Big Ideas 1 and 2 [here](/en/articles/seriousfun/2006/07-25-whats-the-big-idea) and [here](https://web.archive.org/web/20090603192602/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa240). If you haven't read them already, I recommend doing so. If you don't want to read them and would prefer to be confused and outraged when this article appears to have no context – well, I've cut you off at the pass, Meat. Here's a quick summary: the first one talked about *Evaluation and Adding Value*, and the second one talked about *Accountability and Taking Responsibility*. So now you know anyway, and you can't *unlearn* it, can you? Nyah.
+You can find Big Ideas 1 and 2 [here](/en/articles/seriousfun/2006/07-25-whats-the-big-idea) and [here](/en/articles/seriousfun/2006/08-08-the-second-big-idea). If you haven't read them already, I recommend doing so. If you don't want to read them and would prefer to be confused and outraged when this article appears to have no context – well, I've cut you off at the pass, Meat. Here's a quick summary: the first one talked about *Evaluation and Adding Value*, and the second one talked about *Accountability and Taking Responsibility*. So now you know anyway, and you can't *unlearn* it, can you? Nyah.
 
 ### The Third Big Idea
 

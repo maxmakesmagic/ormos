@@ -61,7 +61,7 @@ archive_source:
   sha256: b651d85e267026e5d3fd1178f6cd2e2c557d4c9fd854415a939d43a472c9ef17
 render_recovery: []
 ---
-We've [seen before](/en/articles/arcana/2004/09-30-mark-rosewaters-design-notes-2) how Mark Rosewater carries with him a piece of well-worn paper to jot down **Magic** card ideas. One of these ideas was "Helm of Volrath," the card that eventually [became *Mirrodin's* Mindslaver](https://web.archive.org/web/20050801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr89).
+We've [seen before](/en/articles/arcana/2004/09-30-mark-rosewaters-design-notes-2) how Mark Rosewater carries with him a piece of well-worn paper to jot down **Magic** card ideas. One of these ideas was "Helm of Volrath," the card that eventually [became *Mirrodin's* Mindslaver](/en/articles/makingmagic/2003/09-15-a-mind-is-a-wonderful-thing-to-waste).
 
 ![Mark Rosewater's design notes: 'Helm of Possession'](https://i.ormos.uk/ea/81/ea812dfbb7f57aadf8fb12d6e83339ef321443faab03eb0878fff3ead2344657.jpg)  
 *Mark Rosewater's design notes: "Helm of Possession"* 

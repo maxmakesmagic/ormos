@@ -99,7 +99,7 @@ Those are just some of the planes whose very natures are described by the colors
 
 And as a fundamental aspect of the Multiverse and game, mana has appeared in [the name of numerous cards](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5Bmana%5D+!%5BNimana%5D+!%5BManaforce%5D+!%5BManakin%5D), including [four in Alpha](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&name=+%5Bmana%5D&set=%5B%22Limited+Edition+Alpha%22%5D) itself.
 
-Speaking of the beginnings of the game, as Mark Rosewater explains in "[25 Random Things About *Magic*](https://web.archive.org/web/20150325000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/26) ," for a brief time the game almost bore the name *Mana Clash*. That name later WAS used in the game, as a card from *The Dark* that has since been reprinted numerous times.
+Speaking of the beginnings of the game, as Mark Rosewater explains in "[25 Random Things About *Magic*](/en/articles/makingmagic/2009/02-16-25-random-things-about-magic) ," for a brief time the game almost bore the name *Mana Clash*. That name later WAS used in the game, as a card from *The Dark* that has since been reprinted numerous times.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=1798&type=card)](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=1798)
 

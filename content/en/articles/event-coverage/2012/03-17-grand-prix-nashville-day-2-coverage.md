@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120317000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnas12/welcome) [Day 1 Coverage](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-day-1-coverage) 
+[Top 8 Coverage](/en/events/2012/gpnas12/duke-is-king-of-nashville) [Day 1 Coverage](/en/articles/event-coverage/2012/03-17-grand-prix-nashville-day-1-coverage) 
 
 *   *by Steve Sadin*
 

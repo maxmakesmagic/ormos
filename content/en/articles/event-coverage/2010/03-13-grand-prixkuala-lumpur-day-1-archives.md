@@ -121,7 +121,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20100313000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkl10/day1countries): Day 1 Country Breakdown
+    [Info](/en/events/2010/gpkl10/grand-prixkuala-lumpur-day-1-country-breakdown): Day 1 Country Breakdown
       
 *   *by Event Coverage Staff*
 

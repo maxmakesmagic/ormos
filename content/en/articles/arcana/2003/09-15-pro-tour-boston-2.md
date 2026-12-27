@@ -61,10 +61,10 @@ In the first round they faced the titans: Phoenix Foundation. Jensen isn't the s
 
  
 
-<table><thead><tr><th colspan="2"><h3>Top 4 Final Standing</h3>	</th>&#10;		</tr></thead><tbody><tr><td>1.<b>The Brockafellars</b> (USA)</td>&#10;			<td>$60,000</td>&#10;		</tr><tr><td>2.<b>Original Slackers</b> (Norway)</td>&#10;			<td>$30,000</td>&#10;		</tr><tr><td>3.<b>Zabutan Nemonaut</b> (North America)</td>&#10;			<td>$18,000</td>&#10;		</tr><tr><td>4.<b>Phoenix Foundation</b> (Germany)</td>&#10;			<td>$16,200</td>&#10;		</tr><tr><td colspan="2">(Click <a href="https://web.archive.org/web/20030915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptbos03/standfin">here</a> for complete final standings)</td>&#10;		</tr></tbody></table>
+<table><thead><tr><th colspan="2"><h3>Top 4 Final Standing</h3>	</th>&#10;		</tr></thead><tbody><tr><td>1.<b>The Brockafellars</b> (USA)</td>&#10;			<td>$60,000</td>&#10;		</tr><tr><td>2.<b>Original Slackers</b> (Norway)</td>&#10;			<td>$30,000</td>&#10;		</tr><tr><td>3.<b>Zabutan Nemonaut</b> (North America)</td>&#10;			<td>$18,000</td>&#10;		</tr><tr><td>4.<b>Phoenix Foundation</b> (Germany)</td>&#10;			<td>$16,200</td>&#10;		</tr><tr><td colspan="2">(Click <a href="/en/events/2003/ptbos03/2003-pro-tour-boston-final-standings">here</a> for complete final standings)</td>&#10;		</tr></tbody></table>
 
 In the other bracket, the dark horse Original Slackers were facing the mighty Zabutan Nemonaut. Everyone assumed that the New Potato Nation would crush, but when Gary Wise's "lock" match got stolen from him thanks to mana flood, suddenly the tables were turned. Soon it was the Norwegians drafting against the Brockafellars.
 
 It did not go well for the Norwegians. Though Jensen described himself as an underdog, the other two matches were solidly in their favor. And then Huey took his match in two games. It was definitely The Brockafellars day. Congratulations to The Brockafellars, 2003 Pro Tour - Boston Champions!
 
-Read the full event coverage from the Sideboard Online **[here](https://web.archive.org/web/20030915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos03)**.
+Read the full event coverage from the Sideboard Online **[here](/en/articles/event-coverage/2003/09-12-live-coverage-of-2003-pro-tour-boston)**.

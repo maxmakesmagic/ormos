@@ -138,7 +138,7 @@ This myth comes from a very basic misconception. Rules are not obstacles. Rules 
 
 ### Myth #3 - Rules Add Needless Complication
 
-I think this myth comes from people focusing too tightly on a single rule. For example, let’s take the “All Lands Must Produce Mana” rule from my article last week on the design of non-basic lands (“[This Land Is My Land](https://web.archive.org/web/20031222000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr65)”). Many players wrote in to me complaining that the rule added text to cards that didn’t necessarily need the extra text. But the reasoning for this rule is much grander than a single card. The rule was created to help carve out an identity for the entire land card type. Once you step back and look at the larger objective, it’s easier to see that individual cards might have to suffer slightly to aid the greater good.
+I think this myth comes from people focusing too tightly on a single rule. For example, let’s take the “All Lands Must Produce Mana” rule from my article last week on the design of non-basic lands (“[This Land Is My Land](/en/articles/makingmagic/2003/03-31-this-land-is-my-land)”). Many players wrote in to me complaining that the rule added text to cards that didn’t necessarily need the extra text. But the reasoning for this rule is much grander than a single card. The rule was created to help carve out an identity for the entire land card type. Once you step back and look at the larger objective, it’s easier to see that individual cards might have to suffer slightly to aid the greater good.
 
 ### Myth #4 - Art Is Not Supposed To Have Rules
 

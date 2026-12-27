@@ -91,7 +91,7 @@ Yes, I'm talking about Basandra, Battle Seraph and friends. I really like two-co
 
 Going Down in a Blaze of Glory
 
-I'm continuing to try something a little different this week. [Last's week doozy of a card](https://web.archive.org/web/20110614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/146), Mana-Charged Dragon, prompted my brain into looking giving everyone mana and lands, as well as ways to take advantage of getting tons of extra lands into play.
+I'm continuing to try something a little different this week. [Last's week doozy of a card](/en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now), Mana-Charged Dragon, prompted my brain into looking giving everyone mana and lands, as well as ways to take advantage of getting tons of extra lands into play.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf147_basandraArt.jpg)
 
@@ -198,7 +198,7 @@ I'd love to give you information around the Commander format, among others, but 
 
   
 
-[As promised](https://web.archive.org/web/20110614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/146), the Commander format is next on the game coverage agenda, and I'd like you to share what you want to see most. I'm thrilled at the idea of seeing the newest Commander-format goodies in action, which is best served by seeing things with just the newest decks. I also know quite a few friends who are rather fond of their creative decks, and giving those a chance to shine would be excellent as well.
+[As promised](/en/articles/seriousfun/2011/06-07-we-need-mana-charged-power-now), the Commander format is next on the game coverage agenda, and I'd like you to share what you want to see most. I'm thrilled at the idea of seeing the newest Commander-format goodies in action, which is best served by seeing things with just the newest decks. I also know quite a few friends who are rather fond of their creative decks, and giving those a chance to shine would be excellent as well.
 
 Sound off with what your heart desires and we'll be back next week—except this time, it will be personal. See you then!
 
@@ -208,4 +208,4 @@ Sound off with what your heart desires and we'll be back next week—except this
 
 ![](https://i.ormos.uk/8b/b1/8bb1514434d03f5c7657795e0f85266b424dfa24a81d5b70be739ff057ea3e58.png)![](https://i.ormos.uk/1c/81/1c8195ce1a8b449975fa1ac645d73f0ae8e0c2a000a3357f7170096e8a0dd9b7.png)![](https://i.ormos.uk/0f/9a/0f9a62031a3329cc4f623c962ef9df551170ecf0d634d5fa017a34f8d18d493e.png)
 
-![](https://i.ormos.uk/0b/ab/0babc0d3d5c7a90cd29db5e16d4bc477c73bab6e66f8d85dde39ee43a64c845b.jpg)[![](https://i.ormos.uk/e1/39/e13946c9f68e3085a8aaa4926a45a73225e31a0204d3d7261bebe1ea291c53d7.jpg)](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo%20)[![](https://i.ormos.uk/85/a7/85a7d9e4604432405c5e268627de46a400fb14542150d71d0fac36d5d70f9110.jpg)](https://web.archive.org/web/20110614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/732)[![](https://i.ormos.uk/76/0c/760cb6d9c9cea571fc6fcb035f420eb6bab58d1800c2517df8d0d0291672b1f0.jpg)](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/commander-facts)![](https://i.ormos.uk/81/77/8177cd4f78fc82160b505abdf36b91827e049f049103f23fd3e52030c677c35d.jpg)
+![](https://i.ormos.uk/0b/ab/0babc0d3d5c7a90cd29db5e16d4bc477c73bab6e66f8d85dde39ee43a64c845b.jpg)[![](https://i.ormos.uk/e1/39/e13946c9f68e3085a8aaa4926a45a73225e31a0204d3d7261bebe1ea291c53d7.jpg)](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/TCG/ProductArticle.aspx?x=mtg/tcg/commander/productinfo%20)[![](https://i.ormos.uk/85/a7/85a7d9e4604432405c5e268627de46a400fb14542150d71d0fac36d5d70f9110.jpg)](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists)[![](https://i.ormos.uk/76/0c/760cb6d9c9cea571fc6fcb035f420eb6bab58d1800c2517df8d0d0291672b1f0.jpg)](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/commander-facts)![](https://i.ormos.uk/81/77/8177cd4f78fc82160b505abdf36b91827e049f049103f23fd3e52030c677c35d.jpg)

@@ -511,8 +511,8 @@ Other than that they still require the same entry fee (2 Event Tickets plus prod
 Tribal Wars is a pretty cool format that popped up in one **Magic** Invitational and also got a huge boost in *Onslaught* block, where “creature type matters.” The format has been covered here and there on **magicthegathering.com**, and here's a few links for those of you who haven't dabbled in the format yet.
 
 *   [Family Feuds](/en/articles/houseofcards/2003/04-24-family-feuds) by Mark Gottlieb
-*   [Into The Aether: Men, Vedalken, and RachelR](https://web.archive.org/web/20050908000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm68) by JMS (with lots of other links)
-*   [Into The Aether Invokes the Ultimus Principle](https://web.archive.org/web/20050908000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm69) by JMS
+*   [Into The Aether: Men, Vedalken, and RachelR](/en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr) by JMS (with lots of other links)
+*   [Into The Aether Invokes the Ultimus Principle](/en/articles/intotheaether/2004/10-12-intotheaether-invokes-the-ultimus-principle) by JMS
 *   [Wizards Tribal Wars Decks](/en/articles/feature/2003/03-08-wizards-tribal-wars-decks) by Aaron Forsythe
 
 The basic rules are pretty simple: A third of the cards in your deck must share a creature type, so in a 60 card deck, that's 20 creatures that share a tribe. For those of you that think 20 creatures in your deck is a bit excessive, get over yourselves: tribal is about creatures!

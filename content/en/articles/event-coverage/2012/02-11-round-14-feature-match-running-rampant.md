@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jon Finkel (Delver Spirits) vs. Shouta Yasooka (Blue-Black Control)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
+[Jon Finkel (Delver Spirits) vs. Shouta Yasooka (Blue-Black Control)](/en/events/2012/ptdka12/round-13-feature-match-lingering-threats)
 
 ## Jason Schousboe (Wolf Run Aggro) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)
 
-[Mamoru Nagai (Three-Color Wolf Run) vs. Jelger Wiegersma (Delver Spirits)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_15)
+[Mamoru Nagai (Three-Color Wolf Run) vs. Jelger Wiegersma (Delver Spirits)](/en/events/2012/ptdka12/round-15-feature-match-causing-a-ratchet)
 
 Eight time Pro Tour Top 8 competitor Paulo Vitor Damo da Rosa (PV) has been in this position before: 10-3, and in need of a couple more wins to advance to the Top 8.
 

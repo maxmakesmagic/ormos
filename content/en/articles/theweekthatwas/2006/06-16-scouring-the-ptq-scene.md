@@ -768,7 +768,7 @@ render_recovery:
 ---
 * * *
 
-<table><tbody><tr><td>&#10;<p><b>NEED A PTQ?</b><br> Do you want to earn an invitation and plane ticket to Pro Tour-Kobe? Find a Pro Tour Qualifier near you, get out and play – the season runs until August 27. </p><li><a href="https://web.archive.org/web/20060616000000/http://www.wizards.com/default.asp?x=protour/kobe06/qualifiers-na">North American Qualifiers</a></li>&#10;<li><a href="/es/events/2006/kobe06/pro-tourkobe-06-qualifiers">Latin American Qualifiers</a></li>&#10;<li><a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-2">Japan Qualifiers</a></li>&#10;<p></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td>&#10;<p><b>NEED A PTQ?</b><br> Do you want to earn an invitation and plane ticket to Pro Tour-Kobe? Find a Pro Tour Qualifier near you, get out and play – the season runs until August 27. </p><li><a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-4">North American Qualifiers</a></li>&#10;<li><a href="/es/events/2006/kobe06/pro-tourkobe-06-qualifiers">Latin American Qualifiers</a></li>&#10;<li><a href="/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-2">Japan Qualifiers</a></li>&#10;<p></p>&#10;</td>&#10;</tr>&#10;</tbody></table>
 
 I was really hoping that this week's column would either be about me qualifying for Kobe or, at the very least, a story about my near miss in the final round of Swiss or Top 8. I did manage to attend the PTQ, which is better than my last attempt to qualify, but from there things took a turn for the worse.
 

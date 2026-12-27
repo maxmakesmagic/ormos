@@ -113,7 +113,7 @@ I was armed with ***Magic** 2012* when I demonstrated **Magic** to Bill. With de
 
 When he returned home, Bill shared his passion with others and continued to play. The rules were no longer the main concern. Understanding strategies, like emptying out someone's library or playing more creatures than an opponent, became his focus. He learned to draft from a few locals. He built his own decks and iterated them against friends.
 
-Knowing where he stood, I didn't bring anything preconstructed. My decks and the time I'd spent on them would have put Bill on disadvantaged ground, and off-the-shelf options would stifle his personality. I wanted him to show off his practiced skills *and* have an honest shot to take me out, and there's only one format that makes both of these things possible: [Sealed](https://web.archive.org/web/20121002000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/68).
+Knowing where he stood, I didn't bring anything preconstructed. My decks and the time I'd spent on them would have put Bill on disadvantaged ground, and off-the-shelf options would stifle his personality. I wanted him to show off his practiced skills *and* have an honest shot to take me out, and there's only one format that makes both of these things possible: [Sealed](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor).
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf215_01sort.jpg)
 

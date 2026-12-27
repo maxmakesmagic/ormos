@@ -68,7 +68,7 @@ archive_source:
   sha256: f671fb30ddd458b352c4267fada3562df91aeb73d7b9ee4158c78e0691e96717
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 The week’s ballot offers an interesting array of seasoned veterans, including former World Champions, Grand Prix Champions, and successive National Champions. Throw into the mix a handful of up-and-coming young players. Shake well, put ‘em in alphabetical order, and you have your Latin American Ballot for the 2005 Magic Invitational. 
 

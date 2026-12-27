@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[Justin Cheung (U/W Delver) vs. Martin Juza (R/G Ramp)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[Justin Cheung (U/W Delver) vs. Martin Juza (R/G Ramp)](/en/events/2012/wmc12/round-6-the-gitaxion-probe-test)
 
 ## Paulo Vitor Damo da Rosa (U/W Delver) vs. Denniz Rachid (U/W Delver)
 
-[Netherlands vs. Uruguay (Draft)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
+[Netherlands vs. Uruguay (Draft)](/en/events/2012/wmc12/team-stage-1-round-1-fearless)
 
 In the last round of Day One, the first question between Paulo Vitor Damo da Rosa and Denniz Rachid wasn't how they were doing as individuals. It was "How was your team doing?" They didn't ask about personal scores, they wanted to know how their national team would do. They discussed the cut; were their teams safe? Could the unthinkable happen, knocking them out in a blindside?
 

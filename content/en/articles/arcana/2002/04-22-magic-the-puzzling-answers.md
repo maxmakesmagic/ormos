@@ -61,7 +61,7 @@ archive_source:
   sha256: 9bee2fc7f701571ba33dbbf854c0233d0f973c3b052181c1d55d10e1f6dfd569
 render_recovery: []
 ---
-Here are the answers to "Build Me Up, Buttercup," Mark's **Magic**: The Puzzling from last Thursday. You can go back and look at the puzzle [here](https://web.archive.org/web/20020422000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/35).
+Here are the answers to "Build Me Up, Buttercup," Mark's **Magic**: The Puzzling from last Thursday. You can go back and look at the puzzle [here](/en/articles/feature/2002/04-18-magic-the-puzzling).
 
 Here are the answers written out:
 

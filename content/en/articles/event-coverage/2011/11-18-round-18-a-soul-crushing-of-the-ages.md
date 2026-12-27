@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[David Caplan (CounterCat) vs. Janus Kofoed (Bant-Zoo)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
+[David Caplan (CounterCat) vs. Janus Kofoed (Bant-Zoo)](/en/events/2011/worlds11/round-17-double-mulligans-double-trouble)
 
 ## Nico Bohny (Death Cloud) vs. Josh Utter-Leyton (CounterCat)
 

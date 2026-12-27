@@ -87,7 +87,7 @@ render_recovery: []
 ---
 Welcome to *Legends* week. (That’s *Legends*, the expansion as opposed to legends, the creature type.) We’ve had theme weeks before but this week is not your average theme week. We’ve pulled out all the stops to explore the many facets of **Magic**’s first large expansion. We have Steve Conard, one of the set’s designers, to talk about how *Legends* was created. We have a spoiler to let you peruse all the cards. And we have some pretty cool Arcana and behind the scene goodies.
 
-Since Steve is talking about how **Magic** design affected *Legends* (click [here](https://web.archive.org/web/20020304000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/20) if you’d like to see the article), I thought I would talk about how *Legends* affected **Magic** design. You see, when *Legends* first came out I was just another **Magic** player. Sure I wrote a puzzle column for the *Duelist* but in every other way, I was just a random player.
+Since Steve is talking about how **Magic** design affected *Legends* (click [here](/en/articles/feature/2002/03-04-the-history-of-legends) if you’d like to see the article), I thought I would talk about how *Legends* affected **Magic** design. You see, when *Legends* first came out I was just another **Magic** player. Sure I wrote a puzzle column for the *Duelist* but in every other way, I was just a random player.
 
 I remember the day *Legends* came out; it was the summer of ’94. A friend and I camped outside a game store in Westwood, California. Back in those days sets sold out within a day, so you had to know when they were coming in. Rumors about the new three hundred and ten card set (over three times larger than any previous **Magic** expansion) had been flying. I was pumped.
 

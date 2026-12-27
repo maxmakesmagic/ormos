@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Patrick Chapin vs. Jon Finkel](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm3)
+[Patrick Chapin vs. Jon Finkel](/en/events/2011/ptphi11/round-3-twenty-four-goblins-two-turns)
 
 ## Zvi Mowshowitz (Pyromancer Ascension) vs. Chris Pikula (Pyromancer Ascension)
 
-[Owen Turtenwald vs. Ben Wienburg](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm5)
+[Owen Turtenwald vs. Ben Wienburg](/en/events/2011/ptphi11/round-5-uuuuuuuugh)
 
 One couldn't be faulted for looking at the Round 4 feature match and wondering if it was actually 1999. Zvi Mowshowitz, Pro Tour champion and famous deck builder, was set to square off against Chris Pikula, himself a famous old school player who ran in some of the same playgroups as Mowshowitz.
 

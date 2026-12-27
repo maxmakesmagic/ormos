@@ -53,13 +53,13 @@ render_recovery:
 ---
 ### Michael "elf" Feuell, Magic Online Developer/Level 3 Judge
 
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20060829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 *Editor's note: Over the course of the voting, we will occasionally be posting ballots of voters who wish to make their choices public, along with any additional analysis they used to come to their decisions. If other Selection Committee or Player Committee members wish to provide analysis and explanation of their votes for publication, click here.*
 
 Hi everyone, this is Michael 'elf' Feuell, Senior Software Engineer here at Wizards of the Coast, taking some time away from ***Magic** Online* to discuss my picks for the Hall of Fame ballot!
 
-First, I took a look at [all the statistics](https://web.archive.org/web/20060829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/stats2) we made public and then sorted each of them. (Statistics include # PTs, PT Top 8s, Top 8 Avg, Median Finish, GP Top 8s, Career Winnings, Pro Points, Avg Points.)
+First, I took a look at [all the statistics](/en/articles/event-coverage/2005/06-17-stats2-magic-pro-tour-hall-of-fame) we made public and then sorted each of them. (Statistics include # PTs, PT Top 8s, Top 8 Avg, Median Finish, GP Top 8s, Career Winnings, Pro Points, Avg Points.)
 
 Each time a player was in the top 10 of a list I gave them one point, and each time they were in the top 5 of a list I gave them an additional point. This gave me an overall number that I labeled stats.
 

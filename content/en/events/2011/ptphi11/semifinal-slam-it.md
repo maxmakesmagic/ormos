@@ -68,11 +68,11 @@ archive_source:
   sha256: 578a883e518ce919ee14c0aa3e4f0270d0390a9aa0eed24b7a0da8d76fc8ec5f
 render_recovery: []
 ---
-[Samuele Estratti vs. Chikara Nakajima](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/qf4)
+[Samuele Estratti vs. Chikara Nakajima](/en/events/2011/ptphi11/quarterfinal-combo-corner)
 
 ## Sam Black (Shoal Infect) vs. Josh Utter-Leyton (CFB Zoo)
 
-[Samuele Estratti vs. Josh Utter-Leyton](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/final)
+[Samuele Estratti vs. Josh Utter-Leyton](/en/events/2011/ptphi11/final-goodnight-moon)
 
 It was another battle in the war for website dominance here in the semifinals of Pro Tour Philadelphia. On one side, Josh Utter-Leyton, flying the banner of Team ChannelFireball, playing their metagame-audible midrange Zoo deck. On the other, decked out in the grey and white of his patrons at StarCityGames, sat Sam Black. Black is a PT fixture, and this weekend he finally got to sit under the Sunday Lights. He's playing what many are calling the definitive version of the [Blazing Shoal](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Shoal) poison deck.
 

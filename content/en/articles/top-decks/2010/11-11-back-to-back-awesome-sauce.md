@@ -812,7 +812,7 @@ I can theoretically get back into it as I have a [Frost Titan](https://web.archi
 
 Oh well ...
 
-I should have paid more attention to that Nick Spagnolo article I linked to [last week](https://web.archive.org/web/20101111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/115) RE: how to cast [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).
+I should have paid more attention to that Nick Spagnolo article I linked to [last week](/en/articles/top-decks/2010/11-04-anything-but-standard) RE: how to cast [Preordain](https://web.archive.org/web/20101111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain).
 
 ![](http://media.wizards.com/images/magic/daily/td/td116_match4Footer.jpg)  
 ![](http://media.wizards.com/images/magic/daily/td/td116_match5Header.jpg)  

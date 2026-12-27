@@ -53,7 +53,7 @@ archive_source:
   sha256: 766a52f765af30c1c261a4071949cea4eb2e2a1fa69c4c2f1725bfc70dd060f0
 render_recovery: []
 ---
- **[UK, Ireland & South African Qualifiers](https://web.archive.org/web/20090603133739/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/qualifiers-uk)**  
+ **[UK, Ireland & South African Qualifiers](/en/events/2004/atlanta05/pro-touratlanta-05-qualifiers)**  
  **[North America Qualifiers](/en/events/2004/atlanta05/pro-tour-tm-atlanta-05-qualifiers)**  
  **[Asia Qualifiers](https://web.archive.org/web/20090603133739/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/qualifiers-asia)**  
  **[Japan Qualifiers](https://web.archive.org/web/20090603133739/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/qualifiers-ja)**  

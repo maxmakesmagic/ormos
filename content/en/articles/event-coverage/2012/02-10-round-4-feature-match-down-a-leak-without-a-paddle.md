@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Willy Edel (White-Blue Delver) vs. Conley Woods (Three-Color Wolf Run)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
+[Willy Edel (White-Blue Delver) vs. Conley Woods (Three-Color Wolf Run)](/en/events/2012/ptdka12/round-3-feature-match-snapcast-crackle-and-pop)
 
 ## Matthew Costa (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)
 
-[Andre Mueller (Grand Summoning) vs. Adam Yurchick (White-Blue Delver)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_5)
+[Andre Mueller (Grand Summoning) vs. Adam Yurchick (White-Blue Delver)](/en/events/2012/ptdka12/round-5-feature-match-something-wicked-this-way-comers)
 
 Going into the fourth round, Matthew Costa face a tough opponent in the form of Paulo Vitor Damo da Rosa (PV). Costa had performed well in 2011, with a solid finish at Pro Tour Nagoya, and a pair of Grand Prix top 8s.
 

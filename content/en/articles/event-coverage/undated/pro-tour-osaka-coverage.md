@@ -186,7 +186,7 @@ Olivier Ruel, 3-0
 
     *by Sideboard Staff*
 
-*   [All Decks S-Z](https://web.archive.org/web/20220702232239/http://archive.wizards.com/default.asp?x=sideboard/ptosa02/decks4)
+*   [All Decks S-Z](/en/events/2002/ptosa02/decks-s-z)
 
     *by Sideboard Staff*
 

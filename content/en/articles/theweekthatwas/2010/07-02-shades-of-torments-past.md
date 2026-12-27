@@ -102,7 +102,7 @@ Do you know what card I am talking about? If you need a hint you can just look t
 
 When I got my preview assignment I had to read it twice as my brain just assumed that the card name I just read was [Nantuko Husk](https://web.archive.org/web/20100702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk). Husk is a pretty standard card for a core set, but not one of the all-time greatest creatures at its mana cost and a central piece of mono-black decks that range from aggro to control. 
 
-Long before Vampires were the Standard monsters of choice Zombies roamed the competitive landscape and where you have zombies you are sure to find insects. Check out the Zombie deck that Brian Kibler and Jon Finkel deployed at [US Nationals in 2003](https://web.archive.org/web/20100702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/natus03) to make the Top 8 at that event. While you are at it, check out the bottom four players from that year's Top 8—which included both Jon and Brian. 
+Long before Vampires were the Standard monsters of choice Zombies roamed the competitive landscape and where you have zombies you are sure to find insects. Check out the Zombie deck that Brian Kibler and Jon Finkel deployed at [US Nationals in 2003](/en/articles/event-coverage/2003/06-27-live-coverage-of-2003-us-national-championship) to make the Top 8 at that event. While you are at it, check out the bottom four players from that year's Top 8—which included both Jon and Brian. 
 
 <section class="archive-deck" data-deck id="jon_finkel_amp_brian_kiblers_zombies">
 <h2>Jon Finkel amp; Brian Kibler's Zombies</h2>

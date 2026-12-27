@@ -264,7 +264,7 @@ In 1996, Calliope Comics produced *Musings **Magic** Special*, which was a black
 
 [The fact sheet on our website](/en/articles/event-coverage/2006/04-07-2006-vintage-championship-fact-sheet) was incorrect. The 2006 Vintage Championship will take place on Saturday, August 12 at 9:00 AM at GEN CON. We will also have other Vintage events all weekend, including a $500 Vintage tournament on Saturday, August 12 at 11:30 PM and a Vintage Championship Prelim tournament on Friday, August 11 at 5PM. The winner of the Prelim tournament gets a 2-round bye in the Championship.
 
-As a special treat, the winner of the 2006 Vintage Championship will win new, original art for [Mox Pearl](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl) painted by Volkan Baga. Don't miss [today's Magic Arcana](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1103) to see how great that particular prize came out!
+As a special treat, the winner of the 2006 Vintage Championship will win new, original art for [Mox Pearl](https://web.archive.org/web/20060601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mox+Pearl) painted by Volkan Baga. Don't miss [today's Magic Arcana](/en/articles/arcana/2006/06-20-alternate-mox-pearl-art) to see how great that particular prize came out!
 
   
 
@@ -305,7 +305,7 @@ So Josiah, do you have good medical coverage?
 
 Dear Ask Akroma,
 
-Now that you're the undisputed champion of the "[You Decide](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/325)" contest, how have the other defeated Legendary creatures been treating you? Have they celebrated with you, or is there an air of hostility when you're around?
+Now that you're the undisputed champion of the "[You Decide](/en/articles/feature/2006/04-04-you-decided)" contest, how have the other defeated Legendary creatures been treating you? Have they celebrated with you, or is there an air of hostility when you're around?
 
 --Dominick  
  USA

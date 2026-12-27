@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last time, we saw how Sorin, the grandson to the forefather of all of Innistrad's vampires, [came to create the angel called Avacyn](https://web.archive.org/web/20120118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/177).
+Last time, we saw how Sorin, the grandson to the forefather of all of Innistrad's vampires, [came to create the angel called Avacyn](/en/articles/savortheflavor/2012/01-11-sorins-homecoming).
 
 Today, we discover just what happened to that angel—and we'll get to see the card that was her downfall. But before we get to that, we have to dive back into the history of Innistrad.
 
@@ -119,7 +119,7 @@ The retreat of the supernatural fiends of the plane opened a space—an opportun
 
 Art by [James Paick](https://web.archive.org/web/20120118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22James+Paick%22%5D)
 
-Avacyn engaged each demon in single combat, defeating them one by one. She found that new demons would appear a short time later and decreed: "What cannot be destroyed must be bound." She then forged a collar of silver to bind demonkind, so they could be hauled away and imprisoned. The [Silver Collar](https://web.archive.org/web/20120118000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/157) became Avacyn's symbol and the holy symbol carried by Avacynian priests and cathars.
+Avacyn engaged each demon in single combat, defeating them one by one. She found that new demons would appear a short time later and decreed: "What cannot be destroyed must be bound." She then forged a collar of silver to bind demonkind, so they could be hauled away and imprisoned. The [Silver Collar](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction) became Avacyn's symbol and the holy symbol carried by Avacynian priests and cathars.
 
 The Helvault
 
@@ -145,7 +145,7 @@ Avacyn was gone. The lunarch reeled. Church officials struggled with what to tel
 
 Art by [Ryan Pancoast](https://web.archive.org/web/20120118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Pancoast%22%5D)
 
-The puzzle is really coming together now. Last fall, you learned all about [Innistrad and its faith based around Avacyn](https://web.archive.org/web/20120118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/157). You learned about her collar-shaped holy symbol and the importance of silver, and about how she had gone missing. Last week, you learned about [the role of Sorin](https://web.archive.org/web/20120118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/177), and how his vampiric ancestry led him to create Avacyn to protect the world from his own kind. Now you know the next piece of the puzzle: the Helvault, the prison that to this day encases the archangel, which has allowed the predatory evils of the plane to thrive. There's more to this story to come, but for now we take a break to talk about a *Dark Ascension* card.
+The puzzle is really coming together now. Last fall, you learned all about [Innistrad and its faith based around Avacyn](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction). You learned about her collar-shaped holy symbol and the importance of silver, and about how she had gone missing. Last week, you learned about [the role of Sorin](/en/articles/savortheflavor/2012/01-11-sorins-homecoming), and how his vampiric ancestry led him to create Avacyn to protect the world from his own kind. Now you know the next piece of the puzzle: the Helvault, the prison that to this day encases the archangel, which has allowed the predatory evils of the plane to thrive. There's more to this story to come, but for now we take a break to talk about a *Dark Ascension* card.
 
 Oh yeah—the Helvault is a *Dark Ascension* card.
 
@@ -179,7 +179,7 @@ I leave you today with one final thought, storyline fans. The demon who challeng
 
 [Demonic Tutor](https://web.archive.org/web/20120118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Tutor) | Art by [Scott Chou](https://web.archive.org/web/20120118000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Scott+Chou%22%5D)
 
-Ohhh yeah. Griselbrand is one of the four[three demon lords](https://web.archive.org/web/20120118000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/158) to whom [Liliana Vess](https://web.archive.org/web/20120118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) surrendered her soul. He's one of Liliana's demonic creditors, and therefore he's in her way, if she ever hopes to get that pesky soul of hers back. He's the demon that Liliana came to Innistrad to hunt down and, ideally, kill. Now we know the reason she hasn't found and slain Griselbrand already—the demon is hidden away inside a massive chunk of moon-silver in the inner sanctum of Thraben Cathedral in the plane's most holy city, guarded by walls, cathars, and the careful secrecy of the Church's elite.
+Ohhh yeah. Griselbrand is one of the four[three demon lords](/en/articles/savortheflavor/2011/08-31-lilianas-mission) to whom [Liliana Vess](https://web.archive.org/web/20120118000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) surrendered her soul. He's one of Liliana's demonic creditors, and therefore he's in her way, if she ever hopes to get that pesky soul of hers back. He's the demon that Liliana came to Innistrad to hunt down and, ideally, kill. Now we know the reason she hasn't found and slain Griselbrand already—the demon is hidden away inside a massive chunk of moon-silver in the inner sanctum of Thraben Cathedral in the plane's most holy city, guarded by walls, cathars, and the careful secrecy of the Church's elite.
 
 What's a deathmage to do?
 

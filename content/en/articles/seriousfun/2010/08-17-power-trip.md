@@ -111,9 +111,9 @@ If you're *not* able to hit up the big show there are two things you can do:
 
 I'll be sure to help keep the information flowing, including how our fresh new decks work out!
 
-As you may be aware, I'm heading to U.S. Nationals this weekend (and, as you read this, I'll either be packing or well on my way). It promises to be a trip where I'll meet a lot of new faces, some with familiar names and many others not—[I've shared before](https://web.archive.org/web/20100817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/93) why these big events are worth so much more.
+As you may be aware, I'm heading to U.S. Nationals this weekend (and, as you read this, I'll either be packing or well on my way). It promises to be a trip where I'll meet a lot of new faces, some with familiar names and many others not—[I've shared before](/en/articles/seriousfun/2010/06-01-a-boy-and-his-cube-not-the-tom-lapille-version) why these big events are worth so much more.
 
-For those of you craving "the goods" I have some [*Archenemy*](https://web.archive.org/web/20100817000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/91) goodness for you further down but I'd like to step back to [last week](https://web.archive.org/web/20100817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/103) and take another swing at dealing with decks. Specifically, the "mistakes" many of you took time to point out.
+For those of you craving "the goods" I have some [*Archenemy*](/en/articles/feature/2010/05-17-archenemy-rules-revealed) goodness for you further down but I'd like to step back to [last week](/en/articles/seriousfun/2010/08-10-for-great-justice) and take another swing at dealing with decks. Specifically, the "mistakes" many of you took time to point out.
 
 I put mistakes in quotation marks because that's a word I'm not particularly fond of when used to describe deck building. There are certainly things that are mistakes, like misreading a card, forgetting to recalculate and add lands to a deck, and forgetting to bring a camera to take pictures of cool things at events—all things I've done—but it gets a little trickier dealing with decks and cards.
 
@@ -361,7 +361,7 @@ The other deck was a very rough [Fauna Shaman](https://web.archive.org/web/20100
 
 When I was finishing this up I was hoping that others out there would have some excellent ideas on how to improve this. While I recalled discussing the idea of such a deck at my local shop ("What could make for [Fling](https://web.archive.org/web/20100817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)?") I felt that something else was gnawing at my mind. Why did this seem so vaguely familiar?
 
-The answer was so concisely pointed out: [this deck](https://web.archive.org/web/20100817000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/boab/102).
+The answer was so concisely pointed out: [this deck](/en/articles/buildingonabudget/2010/08-04-the-process).
 
 <section class="archive-deck" data-deck id="jacob_van_ludens_mitotic_feedback">
 <h2>Jacob Van Luden's Mitotic Feedback</h2>

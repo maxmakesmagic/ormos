@@ -65,7 +65,7 @@ But unlike the Sword, the [Shield of Kaldra](https://web.archive.org/web/2004012
 
 <table><tbody><tr><td>&#10;			<h3>Equipment named Sword of Kaldra, Shield of Kaldra, and Helm of Kaldra are indestructible.</h3>&#10;			</td>&#10;		</tr></tbody></table>
 
-But a quick review of the [*Mirrodin*](https://web.archive.org/web/20040129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/mirrodin) and [*Darksteel*](https://web.archive.org/web/20040129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/darksteel) card lists reveals that no card called "Helm of Kaldra" has ever been printed. What is *up* with that?
+But a quick review of the [*Mirrodin*](/en/articles/card-checklists/2003/09-22-mirrodin) and [*Darksteel*](https://web.archive.org/web/20040129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/darksteel) card lists reveals that no card called "Helm of Kaldra" has ever been printed. What is *up* with that?
 
 Is it just a flavorful addition, in case such a Helm is printed later? Could some obscure combination of existing cards create a piece of equipment by that name, right now? Could the Helm be a new, previously unknown card, to be printed at some future date (and if so, what abilities would *it* grant)?
 

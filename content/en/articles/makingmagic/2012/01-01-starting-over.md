@@ -141,7 +141,7 @@ In short I’m saying that a world in which **Magic** didn’t need mulligans wo
 
 ### Upcoming
 
-Before I end my column I wanted to talk about two upcoming columns. First, my follow-up to last week’s [100 Questions column](https://web.archive.org/web/20120101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr111) is coming but it’s going to take a little while - I got thousands of replies (which is great), but it’s going to take some time to read. But I promise, I will do the follow-up.
+Before I end my column I wanted to talk about two upcoming columns. First, my follow-up to last week’s [100 Questions column](/en/articles/makingmagic/2004/02-16-talk-to-me) is coming but it’s going to take a little while - I got thousands of replies (which is great), but it’s going to take some time to read. But I promise, I will do the follow-up.
 
 Second, my column next week is about tying up loose ends. So, if there is anything I ever referenced but did not explain (often because I wasn’t allowed at the time) that you want to know about, let me know. You want to actually see the Tom Swifties? Let me know. You want to know what *Mirrodin* cards I was referencing? Let me know. You want to hear the story that I said I’d someday tell you? Let me know.
 

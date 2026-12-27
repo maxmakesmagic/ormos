@@ -87,14 +87,14 @@ render_recovery: []
 ---
 In the two-plus years that this fine website has been up and running, [Latest Developments](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LatestDevelopments) has discussed many different and interesting red cards and abilities. Here is a list of some of the better ones; reading them will give you a good overview of how **Magic** developers think about red.
 
-*   [*Torment's* Temporary Insanity and how red inherited "temporary stealing" from blue](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb17)
-*   [Goblin Sharpshooter, one of Richard Garfield's better recent creations](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb41)
-*   [Ridgetop Raptor and the origins of double strike](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb54)
-*   [Grip of Chaos and the inevitable rules problems it created](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb74)
-*   [The current A-list superstar Arc-Slogger](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb93)
-*   [Flamebreak, every Troll Ascetic's worst nightmare](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb107)
-*   [Pulse of the Forge and its brethren](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af4)
-*   [Slice and Dice and other cycling powerhouses](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af7)
+*   [*Torment's* Temporary Insanity and how red inherited "temporary stealing" from blue](/en/articles/latestdevelopments/2002/04-26-of-polls-and-pies)
+*   [Goblin Sharpshooter, one of Richard Garfield's better recent creations](/en/articles/latestdevelopments/2002/10-11-goblins-with-guns)
+*   [Ridgetop Raptor and the origins of double strike](/en/articles/latestdevelopments/2003/01-17-double-damage-double-fun)
+*   [Grip of Chaos and the inevitable rules problems it created](/en/articles/latestdevelopments/2003/06-06-talking-about-the-weather)
+*   [The current A-list superstar Arc-Slogger](/en/articles/latestdevelopments/2003/10-17-stories-of-sifters-and-sloggers)
+*   [Flamebreak, every Troll Ascetic's worst nightmare](/en/articles/latestdevelopments/2004/01-23-fine-tuning-flamebreak)
+*   [Pulse of the Forge and its brethren](/en/articles/latestdevelopments/2004/03-05-conditional-hammers)
+*   [Slice and Dice and other cycling powerhouses](/en/articles/latestdevelopments/2004/03-26-the-one-that-got-away)
 
 ### What Red Gets
 
@@ -139,7 +139,7 @@ And in the case of [Magma Jet](https://web.archive.org/web/20040723000000/https:
 
 ### Blurring the Pie
 
-![](https://i.ormos.uk/b9/73/b9736e57e9e273c15d8fca7b925da9d1cc9fb0e513abe2ccca0b9c4c9f834abe.jpg)*The infamous color pie*Mark Rosewater hinted at the hurdles [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) had to overcome to see print in his preview article "[Scry Me a River](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr124)." It was even worse than he hinted at.
+![](https://i.ormos.uk/b9/73/b9736e57e9e273c15d8fca7b925da9d1cc9fb0e513abe2ccca0b9c4c9f834abe.jpg)*The infamous color pie*Mark Rosewater hinted at the hurdles [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) had to overcome to see print in his preview article "[Scry Me a River](/en/articles/makingmagic/2004/05-17-scry-me-a-river)." It was even worse than he hinted at.
 
 The card was designed exactly as it was printed, except it was common. When we first started playtesting *Fifth Dawn*, so many developers were chafed by the idea of even a little deck manipulation in red that I began to fear for the existence of scry as a whole.
 

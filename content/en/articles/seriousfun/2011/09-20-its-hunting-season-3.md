@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-I'm not a [mad scientist](https://web.archive.org/web/20110920000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/159). I'm not [Merv Griffin](https://web.archive.org/web/20110920000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/158). I'm just a twisted soul unleashing cackles of dark joy. Not quite mad, but not fully sane either, I'm ascending into something beautifully dark.
+I'm not a [mad scientist](/en/articles/from-the-lab/2011/09-08-what-is-the-lab). I'm not [Merv Griffin](/en/articles/top-decks/2011/09-01-its-good-to-be-king-very-good). I'm just a twisted soul unleashing cackles of dark joy. Not quite mad, but not fully sane either, I'm ascending into something beautifully dark.
 
 *Innistrad* is upon us. Horrors, and wonders, lurk within.
 
@@ -149,7 +149,7 @@ This might seem like a bad thing to do, but sometimes it's a welcomed *feature*.
 
   
 
-The goal of the deck is to attack with large, grave-fueled monstrosities. In [last week's Building on a Budget](https://web.archive.org/web/20110920000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/boab/160), Jacob Van Lunen took us for a spin with Splinterfright, and I liked what I saw. However, this is a slightly *different* take on living large from the graveyard. Like Jacob's deck, we want to put cards from our library into the graveyard. Unlike Jacob's deck, though, we're in for a longer haul against more opponents, with slower growth that creeps up on the game.
+The goal of the deck is to attack with large, grave-fueled monstrosities. In [last week's Building on a Budget](/en/articles/buildingonabudget/2011/09-14-splinterfright), Jacob Van Lunen took us for a spin with Splinterfright, and I liked what I saw. However, this is a slightly *different* take on living large from the graveyard. Like Jacob's deck, we want to put cards from our library into the graveyard. Unlike Jacob's deck, though, we're in for a longer haul against more opponents, with slower growth that creeps up on the game.
 
 ![](https://i.ormos.uk/b1/48/b1482634ebe55cd37dc6d92017edec202caf80398f8095437d21410d26077da4.jpg)  
 

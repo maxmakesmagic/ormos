@@ -584,7 +584,7 @@ Here's a bonus decklist, for contrast. Hey, control decks aren't the only ones t
 
 Ready to test out your new, shiny, teched-out Prismatic deck? ***Magic*** *Online* runs weekly Prismatic premier events on Sundays at 10 AM Pacific, with 2x prizes. Check out the [***Magic*** *Online* events schedule](https://web.archive.org/web/20050328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/eventsmain) for more information.
 
-Also of note to Prismatic players: Qualify for the [*Invasion* Block sealed tournament](https://web.archive.org/web/20050328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article032105) for a chance to open some of those sweet *Invasion* Block rares! 
+Also of note to Prismatic players: Qualify for the [*Invasion* Block sealed tournament](/en/articles/magiconline/2005/03-22-magic-online-hosts-invasion-block-sealed-deck-tournament) for a chance to open some of those sweet *Invasion* Block rares! 
 
 ### Appendix: Prismatic Deck Construction Rules
 

@@ -78,4 +78,4 @@ White's *Ninth Edition* theme deck is called **Army of Justice**, and it looks a
 ![](https://i.ormos.uk/d3/ea/d3eaa977886be6bc985b185d2624f4b012aa5873a12e6fe83ec2561e41dae8dc.jpg)  
  *Ninth Edition theme deck 1 of 5* 
 
-*Ninth Edition*, chock full of [your](https://web.archive.org/web/20090603113844/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) card choices, art decisions and flavor text, releases Summer 2005. Tune in next week for more *Ninth Edition* sneak peeks.
+*Ninth Edition*, chock full of [your](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) card choices, art decisions and flavor text, releases Summer 2005. Tune in next week for more *Ninth Edition* sneak peeks.

@@ -53,7 +53,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/de/1b/de1b5db00846ae4e878c55b9beb575a863beda8fcf7dcf097ecb7bd8bc02f3e9.jpg)**森田**：*「正直、いい勝負やと思いますよ」*
 
-黒緑の森田と赤緑のPollock。[ドラフトを終えて](https://web.archive.org/web/20030323000000/http://archive.wizards.com/default.asp?x=sideboard/mastersven03/findraftja)まさにがっぷり四つのマッチアップとしか言えないだろう。  
+黒緑の森田と赤緑のPollock。[ドラフトを終えて](/ja/events/2003/mastersven03/8jjm31vr)まさにがっぷり四つのマッチアップとしか言えないだろう。  
  周知の通り、決勝戦ではある意味驚異的な勝率を誇る森田だけに、彼のジンクスがいい意味でやぶられることに期待したいものだ。
 
 勝者にあたえられる賞金は...一人頭20000（準優勝だと10000each）ドル。  

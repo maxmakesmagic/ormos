@@ -170,7 +170,7 @@ But there was one more aspect to this spiritual convergence that had yet to aris
 
 **The Eldrazi**
 
-We've been pretty hush-hush about the Eldrazi on the site so far. But the truth is getting out, tidbit by [terrifying tidbit](https://web.archive.org/web/20101222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/396). 
+We've been pretty hush-hush about the Eldrazi on the site so far. But the truth is getting out, tidbit by [terrifying tidbit](/en/articles/arcana/2010/03-01-the-secrets-of-the-eye). 
 
 ![](http://wizards.com//mtg/images/daily/stf/stf82_eyeOf.jpg)
 

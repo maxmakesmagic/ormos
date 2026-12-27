@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Semifinals: Jon Finkel vs. Shouta Yasooka](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
+[Semifinals: Jon Finkel vs. Shouta Yasooka](/en/events/2012/tpc12/semifinals-the-vial-files)
 
 ## Paulo Vitor Damo da Rosa (Zoo) vs. Yuuya Watanabe (Jund)
 
-[Finals: Yuuya Watanabe vs. Shouta Yasooka](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/finals)
+[Finals: Yuuya Watanabe vs. Shouta Yasooka](/en/events/2012/tpc12/finals-crushing-cascades)
 
 Semifinals: The Side-Steppe  
  Paulo Vitor Damo da Rosa (Zoo) vs Yuuya Watanabe (Jund)

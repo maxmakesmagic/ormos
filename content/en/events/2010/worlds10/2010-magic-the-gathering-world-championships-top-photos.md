@@ -60,7 +60,7 @@ archive_source:
   sha256: 2b4f3e3ff423fec3ff224042861af0a9b5cbbfb5e65646250e3a04c6c9917cf6
 render_recovery: []
 ---
-Imagine that you could walk through [Worlds 2010](https://web.archive.org/web/20101211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome) and only see the really cool stuff. Your experience would probably look something like this, thanks to the sterling work of photographer Craig Gibson.
+Imagine that you could walk through [Worlds 2010](/en/events/2010/worlds10/theres-no-jace-like-guillaume) and only see the really cool stuff. Your experience would probably look something like this, thanks to the sterling work of photographer Craig Gibson.
 
 ![](https://i.ormos.uk/cc/ca/cccab6b1b4ad02c63b790b5d93a8811320bf858ba5839a9d79669db1d6d3806a.jpg)  
 
@@ -76,7 +76,7 @@ Brian Kibler started the weekend by being inducted into the [Pro Tour Hall of Fa
 
 ![](https://i.ormos.uk/5d/10/5d109552da1a55793cd46479a53b55b4058dc5d9acfd886fade7f578800edf7c.jpg)  
 
-When not on video, Rich Hagon has been around the hall recording [podcasts](https://web.archive.org/web/20101211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/38). Here, he interviews David Williams on his results so far.
+When not on video, Rich Hagon has been around the hall recording [podcasts](/en/articles/podcasts/2010/12-10-2010-worlds-podcasts). Here, he interviews David Williams on his results so far.
 
 ![](https://i.ormos.uk/cf/b9/cfb92f7fc9245358c49a592671ef5ff7bee71ea2874258402e268c4a5167bcef.jpg)  
 

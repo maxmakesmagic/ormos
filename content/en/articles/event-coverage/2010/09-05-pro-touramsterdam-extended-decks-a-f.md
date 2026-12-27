@@ -53,11 +53,11 @@ render_recovery:
 ---
 The following decks earned 17 or fewer points in the 10 rounds of Swiss play at Pro Tour-Amsterdam.
 
-*   [Top Extended Decks (18 points or higher)](https://web.archive.org/web/20100905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/topExtended)
-*   [Extended Decks, A-F](https://web.archive.org/web/20100905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/exta-f)
-*   [Extended Decks, G-L](https://web.archive.org/web/20100905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/extg-l)
-*   [Extended Decks, M-R](https://web.archive.org/web/20100905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/extm-r)
-*   [Extended Decks, S-Z](https://web.archive.org/web/20100905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptams10/exts-z)
+*   [Top Extended Decks (18 points or higher)](/en/events/2010/ptams10/pro-touramsterdam-top-extended-decks)
+*   [Extended Decks, A-F](/en/events/2010/ptams10/pro-touramsterdam-extended-decks-a-f)
+*   [Extended Decks, G-L](/en/events/2010/ptams10/pro-touramsterdam-extended-decks-g-l)
+*   [Extended Decks, M-R](/en/events/2010/ptams10/pro-touramsterdam-extended-decks-m-r)
+*   [Extended Decks, S-Z](/en/events/2010/ptams10/pro-touramsterdam-extended-decks-s-z)
 
 <section class="archive-deck" data-deck id="samuel_arevalo_godoy">
 <h2>Samuel Arevalo Godoy</h2>

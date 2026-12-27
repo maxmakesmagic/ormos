@@ -140,7 +140,7 @@ render_recovery:
 
 "In short, it isn't that they want to play the same old deck, it is just that they want to play the best deck to increase their chances of winning.
 
-"As an aside, the Sideboard.com is starting a new feature called '[Ask The Pros](https://web.archive.org/web/20021101000000/http://archive.wizards.com/default.asp?x=sideboard/feature/askpros)' where you can send in all your questions about high-level professional **Magic**."
+"As an aside, the Sideboard.com is starting a new feature called '[Ask The Pros](/en/articles/event-coverage/2002/11-14-ask-the-pros)' where you can send in all your questions about high-level professional **Magic**."
 
   
 
@@ -322,4 +322,4 @@ render_recovery:
 
 "With the *Mirage* block rotating out of Extended today, there is very little potential for morph/phasing interaction in sanctioned play. Yes, a Type 1 or 1.5 deck may include both [Frenetic Efreet](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenetic+Efreet) and [Dwarven Blastminer](https://web.archive.org/web/20021101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dwarven+Blastminer). In that case, you need to remember that the phased-out zone is a considered a normal game zone just like the graveyard, in-play, and removed-from-game zones. You should probably designate a part of the play area for phased-out cards. Is that annoying? Yes, but it will save confusion in the long run.
 
-"The bigger issue that arises with morph is players' tendencies to use face-down cards to represent creature tokens. That is a habit tournament players need to break, as face-down creatures and token creatures share the board quite a bit in *Onslaught*-heavy environments. Get used to using coins, scraps of paper, or (our favorite) the [Player Rewards tokens](https://web.archive.org/web/20021101000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/103)."
+"The bigger issue that arises with morph is players' tendencies to use face-down cards to represent creature tokens. That is a habit tournament players need to break, as face-down creatures and token creatures share the board quite a bit in *Onslaught*-heavy environments. Get used to using coins, scraps of paper, or (our favorite) the [Player Rewards tokens](/en/articles/arcana/2002/05-27-player-rewards-tokens)."

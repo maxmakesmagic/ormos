@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120114000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gporl12/welcome) [Day 1 Coverage](/en/articles/event-coverage/2012/01-14-grand-prix-orlando-day-1-blog) 
+[Top 8 Coverage](/en/events/2012/gporl12/its-a-brewers-world-at-grand-prix-orlando) [Day 1 Coverage](/en/articles/event-coverage/2012/01-14-grand-prix-orlando-day-1-blog) 
 
 *   *by Jacob Van Lunen*
 

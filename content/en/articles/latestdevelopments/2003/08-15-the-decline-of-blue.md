@@ -138,7 +138,7 @@ it's blue week! hooray! maybe he'll explain why blue sucks so much now.
 
 Fair enough, I’ll do my best. (Note, by the way, that this subject is much more appropriate for my column than Mark’s. It’s the developers who tweak all the numbers on the cards and thereby decide at what power level everything winds up.)
 
-First of all, in most environments blue isn’t actually bad right now. In Type 1 it’s by far the best color and I don’t think anything R&D does is ever going to change that. In Extended it’s not as clear which color is the best, but blue is clearly more powerful than at least white and green. Even in Standard, the rumors of the death of blue have been [greatly exaggerated](https://web.archive.org/web/20030815000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd84).
+First of all, in most environments blue isn’t actually bad right now. In Type 1 it’s by far the best color and I don’t think anything R&D does is ever going to change that. In Extended it’s not as clear which color is the best, but blue is clearly more powerful than at least white and green. Even in Standard, the rumors of the death of blue have been [greatly exaggerated](/en/articles/learningcurve/2003/08-13-blue-is-dead).
 
 ![Goodbye, good blue Seventh Edtion cards.](https://i.ormos.uk/87/8b/878bf0612ddc9a4e22805b5912acacdd3e1e3b5139beb1d615ae1885bb173327.jpg)
 

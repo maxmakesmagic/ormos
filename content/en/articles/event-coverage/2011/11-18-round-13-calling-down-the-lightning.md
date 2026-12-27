@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Raphael Levy vs. Luis Scott-Vargas (Draft)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm12)
+[Raphael Levy vs. Luis Scott-Vargas (Draft)](/en/events/2011/worlds11/round-12-lumbering-over-the-limited-finish-line)
 
 ## Matthias Hunt (Death Cloud) vs. Conley Woods (CounterCat)
 
-[Anton Jonsson (Cruel Control) vs. Bram Snepvangers (Death Cloud)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
+[Anton Jonsson (Cruel Control) vs. Bram Snepvangers (Death Cloud)](/en/events/2011/worlds11/round-14-cloudy-with-a-chance-of-death)
 
 If you were playing here at the World Champs this weekend, the person you'd least like to face is Conley Woods. Largely because he appears to be unstoppable, not dropping a match on day one or two. Matthias Hunt is making the most of a reasonable run at the Rookie of the Year title. Apparently it's now down to just Hunt and Fabian Thiele.
 

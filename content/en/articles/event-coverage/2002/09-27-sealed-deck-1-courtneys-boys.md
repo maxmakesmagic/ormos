@@ -53,7 +53,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/fd/d9/fdd9a22f5434f0edb554cd9a6fd80d1c534707a3f960ef56fe1137d54eb6b841.jpg)
 
-If you've been keeping up with Gary Wise's "[Wise Words](https://web.archive.org/web/20020927000000/http://archive.wizards.com/default.asp?x=sideboard/ww/20020924)" column here on the Sideboard, you're aware that he's playing in this event with Neil Reeves and Bob Maher.
+If you've been keeping up with Gary Wise's "[Wise Words](/en/events/2002/ww/wise-words-boston-teams)" column here on the Sideboard, you're aware that he's playing in this event with Neil Reeves and Bob Maher.
 
 Wise and Maher are both Pro Tour champions, with Wise's win coming in this very format two years ago with Potato Nation. But it is Reeves, whose southern brashness makes him the PT's version of Bubba Sparxx, who has the potential to make this team great, as opposed to very good, and his two teammates know it.
 

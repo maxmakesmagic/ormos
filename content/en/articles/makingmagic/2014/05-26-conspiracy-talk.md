@@ -111,7 +111,7 @@ As this card demonstrates, *Conspiracy* is not your normal **Magic** expansion, 
 
 **Shawn Main**
 
-Normally, I always start my bios of Shawn talking about how he was the runner-up in the [second Great Designer Search](https://web.archive.org/web/20140526000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/133) (which, technically, I've done again), but today, I want to focus a little more on the role Shawn has taken in **Magic** R&D. Shawn is a great designer and obviously excels on a design team. He also excels on development teams and digital teams and exploratory design teams and, well, just about any team he gets put on. Back when I was managing Shawn's time (Mark Gottlieb now has the honor of doing that as the design manager), I always had problems budgeting Shawn's time because everyone wanted him on their team, no matter what the team was.
+Normally, I always start my bios of Shawn talking about how he was the runner-up in the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) (which, technically, I've done again), but today, I want to focus a little more on the role Shawn has taken in **Magic** R&D. Shawn is a great designer and obviously excels on a design team. He also excels on development teams and digital teams and exploratory design teams and, well, just about any team he gets put on. Back when I was managing Shawn's time (Mark Gottlieb now has the honor of doing that as the design manager), I always had problems budgeting Shawn's time because everyone wanted him on their team, no matter what the team was.
 
 Shawn is the Renaissance man of R&D. He's capable of handling anything you throw at him. So was I at all nervous when he was finally given his first design team lead? Absolutely not. Not only was this his baby (I'll talk about this in a second), but Shawn had proven he was ready and, as you will see, he was. *Conspiracy* was a difficult and unconventional design that Shawn managed to hit out of the park.
 
@@ -166,7 +166,7 @@ The first mechanic is called dethrone. Here is its reminder text: *(Whenever thi
 
 The second mechanic is called will of the council. When a card with this mechanic is used, all the players get a series of options and then get to vote, with each player getting one vote. (And yes, there's a way to get more votes.) Some of the votes are an A/B choice, but others give players a list of options. This ability is primary in white and secondary in blue.
 
-This mechanic is my one contribution to the set. While reviewing the set with Shawn, I brought up a series of cards I had made for *Unglued 2*, the *Un*-set that never got made ([you can read about it here](https://web.archive.org/web/20140526000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/260)), where players got to vote about the outcome of spells. Shawn liked the idea and felt it fit well with what the set was doing.
+This mechanic is my one contribution to the set. While reviewing the set with Shawn, I brought up a series of cards I had made for *Unglued 2*, the *Un*-set that never got made ([you can read about it here](/en/articles/makingmagic/2013/08-12-un-seen)), where players got to vote about the outcome of spells. Shawn liked the idea and felt it fit well with what the set was doing.
 
 ![](https://i.ormos.uk/78/68/786897a9af885ff413d17eca89e81a7ab014fe54fe657703199ed830461bcace.jpg)
 
@@ -262,4 +262,4 @@ If you want to know the history of **Magic**, you need to know the people who ma
 *   [**Episode 120**](https://media.ormos.uk/c6/ff/c6ffaea055b9bf5dff30520e5e16f2428719a3fdff234f78d787467554327d26.mp3) : *Zendikar, Part 3* (14.7 MB)
 *   [**Episode 119**](https://media.ormos.uk/12/e2/12e2f7c3f99c8cec75461366349705a825ba69f05c3ddb169f89c9af979710e3.mp3) : *1999* (13.6 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20140526000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)

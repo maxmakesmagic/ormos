@@ -131,7 +131,7 @@ In this article:
 ***Magic: The Gathering—**Commander* (2013 Edition) will consist of five different 100-card singleton decks, and each deck includes three premium legendary commander cards. These five decks each follow a central color of mana plus its two allied colors, which we refer to as shards of the color pie.
 
 [![](http://media.wizards.com/images/magic/tcg/products/cmd13/Commander2013_ystklecezk.jpg)](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)  
-[All Five Commander Decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/269c)
+[All Five Commander Decklists](/en/articles/feature/2013/10-18-all-five-commander-decklists)
 
 Full Magic Online Cube Card List
 

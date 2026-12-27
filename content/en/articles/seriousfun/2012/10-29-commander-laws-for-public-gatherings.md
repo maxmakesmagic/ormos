@@ -129,7 +129,7 @@ Commander is a difficult format to get into for one reason: Decks require sixty 
 
 Newer players, already grappling with the deep pool of total cards, rules, and mechanics, are also hindered by a small collection.
 
-Thanks to the awesome efforts of the reimagined core sets and annual updates to *Duels of the Planeswalkers*, newer players are everywhere. Commander is a powerful way to show off almost everything in **Magic**, and inviting players otherwise unable to participate is as inclusive as you can get. [Swapping decks is fun](https://web.archive.org/web/20121029000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/136). 
+Thanks to the awesome efforts of the reimagined core sets and annual updates to *Duels of the Planeswalkers*, newer players are everywhere. Commander is a powerful way to show off almost everything in **Magic**, and inviting players otherwise unable to participate is as inclusive as you can get. [Swapping decks is fun](/en/articles/seriousfun/2011/03-29-deck-swap). 
 
 Multiple decks also allows you to avoid deck fatigue and boredom from repetition among the same group of players and maximizes your ways to use your favorite cards. If you're including players without decks, you can do a better job enjoying multiple decks yourself.
 
@@ -181,7 +181,7 @@ Despite what some jerks may do in making fun of you for backing out of a game be
 
 The Affirming Opinion
 
-These rules aren't difficult to follow, but context can make them immediately apparent. I was in Seattle for the recent [Pro Tour *Return to Ravnica*](https://web.archive.org/web/20121029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/218), taking photos and enjoying the sights of the greatest competitive players. I have more than a few friends who play as part of the game's elite. 
+These rules aren't difficult to follow, but context can make them immediately apparent. I was in Seattle for the recent [Pro Tour *Return to Ravnica*](/en/articles/theweekthatwas/2012/10-26-scratching-the-surface-of-pro-tour-return-to-ravnica), taking photos and enjoying the sights of the greatest competitive players. I have more than a few friends who play as part of the game's elite. 
 
 Scott Larabee, manager of the Pro Tour, is a Commander aficionado. Friend and DailyMTG.com editor [Trick Jarrett](https://web.archive.org/web/20121029000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=trick%20jarrett) adores the format. Sitting down to play games with both was something I had been looking forward to since booking the flight west. 
 
@@ -322,7 +322,7 @@ For reference, I had brought my latest favorite Commander creation: A deck built
 
   
 
-The only change from [the last time I shared it](https://web.archive.org/web/20121029000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/216) is that [Mercurial Chemister](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Chemister) has replaced the banned [Primeval Titan](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). (Rule 1 achieved.) Ready to roll, we played two quick games. 
+The only change from [the last time I shared it](/en/articles/seriousfun/2012/10-09-i-walk-the-line) is that [Mercurial Chemister](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mercurial+Chemister) has replaced the banned [Primeval Titan](https://web.archive.org/web/20121029000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan). (Rule 1 achieved.) Ready to roll, we played two quick games. 
 
 Commander games with the three of us should not have moved so swiftly.
 

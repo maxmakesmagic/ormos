@@ -178,6 +178,6 @@ Click here to show answer
 
 Clue #5: Urza discovered a certain "continuous" artifact in a cave. What set holds this mighty stone?
 
-DB – I mean, OK, we're out of code now! You'll need to go to [Jay's article](https://web.archive.org/web/20041214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm78) today to locate the rest of the hint, solve the rest of the clues, and assemble your answer!
+DB – I mean, OK, we're out of code now! You'll need to go to [Jay's article](/en/articles/intotheaether/2004/12-14-excellent-and-anthonys-part-two-puzzle-jay) today to locate the rest of the hint, solve the rest of the clues, and assemble your answer!
 
 *Anthony cannot give deck help. Nor will he provide puzzle help until January's article. If you're looking for the answer to the puzzle down here, you're completely off track.*

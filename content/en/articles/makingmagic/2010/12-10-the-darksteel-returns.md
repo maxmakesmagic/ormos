@@ -71,7 +71,7 @@ There are thirteen cards in **Magic** with Darksteel in their name. Here they ar
 
 ![](https://i.ormos.uk/88/ef/88ef7b430bc3ad9565da750dfb94ce83624d3c12da26de66ae19d36c894f66f3.jpg)  
 
-All thirteen are indestructible. So if I'm going to tell any design story today it should be about how indestructible came to be. I designed it so who better to reveal the origin of the mechanic. Well, apparently me. I already told the origin story of the indestructible word (it's not technically a mechanic—it's just an English word—yes, I invented an English word, but I like to think of it as a mechanic) in an article during the first week of, you guessed it [*Darksteel* previews](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr105). Oh no, I talked about *Darksteel* when I said I wouldn't.
+All thirteen are indestructible. So if I'm going to tell any design story today it should be about how indestructible came to be. I designed it so who better to reveal the origin of the mechanic. Well, apparently me. I already told the origin story of the indestructible word (it's not technically a mechanic—it's just an English word—yes, I invented an English word, but I like to think of it as a mechanic) in an article during the first week of, you guessed it [*Darksteel* previews](/en/articles/makingmagic/2004/01-05-enter-the-matrix). Oh no, I talked about *Darksteel* when I said I wouldn't.
 
 Rereading that article, I realized that while I explained the origin of indestructible I didn't dig as deep as I wish I had, so I'm going to rectify that today. Today I'm going to expand upon my origin story and along the way talk about a few things that I feel are fundamental to making **Magic** work. 
 
@@ -127,7 +127,7 @@ There's a funny scene in the movie *Dr. Strangelove* that hits a similar point. 
 
 **Ambassador de Sadesky:** It was to be announced at the Party Congress on Monday. As you know, the Premier loves surprises.
 
-Answers are very similar. It's all fine and good to stick answers in your set, but if the audience doesn't see them, it's very similar to not putting answers in your set. One of the [GDS2 contestants](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/120z), Scott Van Essen, was also a GDS1 contestant. When talking about valuable advice he got from the judges from GDS1, Scott said the most valuable advice was one he got from Gleemax (yes the alien brain in a jar that runs Ramp;D): "The goal of a game designer is not to outwit the players." 
+Answers are very similar. It's all fine and good to stick answers in your set, but if the audience doesn't see them, it's very similar to not putting answers in your set. One of the [GDS2 contestants](/en/articles/greatdesignersearch2/2010/12-08-the-great-designer-search-2-second-times-the-charm), Scott Van Essen, was also a GDS1 contestant. When talking about valuable advice he got from the judges from GDS1, Scott said the most valuable advice was one he got from Gleemax (yes the alien brain in a jar that runs Ramp;D): "The goal of a game designer is not to outwit the players." 
 
 One of the reasons behind indestructible was that it wanted to wear its purpose on its sleeve. Do you get frustrated when your permanents get destroyed? Well, here's one that won't—not conditionally, not some of the time, not with any limitations. Indestructible was made to be a blunt instrument because sometimes that's what you need to get the job done. 
 
@@ -185,7 +185,7 @@ Darksteel Had All These
 
 Hopefully, today's exploration into the creation of indestructibility has given you a different vantage point to look at it. And you have the whole rest of the week to see what everyone else thinks about it. You may even hear about *Darksteel*. 
 
-The next two weeks are "best of" weeks so you'll get a chance to see what I feel were my best two columns of the year. Three weeks from now will be Part 3 of my *Scars*[card](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/118)-by-[card](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/120) article. (I am doing everything in my power to not have to do a fourth.)
+The next two weeks are "best of" weeks so you'll get a chance to see what I feel were my best two columns of the year. Three weeks from now will be Part 3 of my *Scars*[card](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1)-by-[card](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2) article. (I am doing everything in my power to not have to do a fourth.)
 
 Until then, may you have the happiest of holidays.
 

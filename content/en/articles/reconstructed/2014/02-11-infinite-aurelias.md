@@ -88,7 +88,7 @@ render_recovery:
 ---
 Today's deck is truly, well... *inspired*.
 
-I love it when players use cards in ways you would never expect. Whether it's [Blistercoil Weird and Paradise Mantle](https://web.archive.org/web/20140211000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/rc/236) or a [Horizon Chimera](https://web.archive.org/web/20140211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/266) combo, these odd uses of cards always put a smile on my face.
+I love it when players use cards in ways you would never expect. Whether it's [Blistercoil Weird and Paradise Mantle](/en/articles/reconstructed/2013/02-26-somethings-weird-about-modern) or a [Horizon Chimera](/en/articles/reconstructed/2013/09-24-crazy-chimera-combo) combo, these odd uses of cards always put a smile on my face.
 
 Today's deck is decidedly another entry into that category.
 

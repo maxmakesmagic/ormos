@@ -60,7 +60,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-P*lanechase* is coming! You can get all the rules about how to play [here](https://web.archive.org/web/20090818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/51), but here's the key thing to take away: you can buy the four *Planechase* decks on September 4, 2009, and each deck will have an MSRP of $19.99. Today, we're going to tell you what's in the Elemental Thunder deck. We'll show you the plane deck first, then move on to the sixty-card **Magic** deck.
+P*lanechase* is coming! You can get all the rules about how to play [here](/en/articles/feature/2009/08-10-planechase-rules-revealed), but here's the key thing to take away: you can buy the four *Planechase* decks on September 4, 2009, and each deck will have an MSRP of $19.99. Today, we're going to tell you what's in the Elemental Thunder deck. We'll show you the plane deck first, then move on to the sixty-card **Magic** deck.
 
 Oh, one more thing. Each of the **Magic** decks will have a preview card from *Zendikar*.
 

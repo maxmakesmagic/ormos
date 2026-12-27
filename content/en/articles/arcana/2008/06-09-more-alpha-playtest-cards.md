@@ -60,7 +60,7 @@ render_recovery:
   - Click to see!
   occurrences: 8
 ---
-Some time ago (just over [five years ago](https://web.archive.org/web/20080609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/352), in fact!) we showed you a handful of Alpha playtest cards. We thought that was pretty cool. And the good news is that the planets have aligned and we've got more to show you.
+Some time ago (just over [five years ago](/en/articles/arcana/2003/05-22-alpha-playtest-cards-2), in fact!) we showed you a handful of Alpha playtest cards. We thought that was pretty cool. And the good news is that the planets have aligned and we've got more to show you.
 
 Can you guess which cards these Alpha playtest cards became? Click on each card to find out.
 

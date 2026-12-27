@@ -125,4 +125,4 @@ The new [Reef Shaman](https://web.archive.org/web/20070926000000/https://gathere
 
 *   Go to [**Comprehensive Rules Changes**](/en/articles/feature/2007/09-26-lorwyn-comprehensive-rules-changes).
 
-*   Go to [**The Grand Creature Type Update**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a3).
+*   Go to [**The Grand Creature Type Update**](/en/articles/feature/2007/09-26-the-grand-creature-type-update).

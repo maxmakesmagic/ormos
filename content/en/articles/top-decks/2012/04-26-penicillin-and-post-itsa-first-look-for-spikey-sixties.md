@@ -112,7 +112,7 @@ The price is right on this card! Pow! Take that, [Delver of Secrets](https://web
 
 **Terminus**
 
-Per [last week's preview article](https://web.archive.org/web/20120426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/191), this is going to be an obvious staple in the format; it gets even better than [Day of Judgment](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) based on the polarity of undying troublemakers (e.g. [Strangleroot Geist](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and [Geralf's Messenger](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger)).
+Per [last week's preview article](/en/articles/top-decks/2012/04-19-end-of-the-line), this is going to be an obvious staple in the format; it gets even better than [Day of Judgment](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment) based on the polarity of undying troublemakers (e.g. [Strangleroot Geist](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist) and [Geralf's Messenger](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geralf%27s+Messenger)).
 
 **Commander's Authority**
 
@@ -168,7 +168,7 @@ The blue Righteous Blow if you take my meaning. Less awesome than awesomely cost
 
 **Tamiyo, the Moon Sage**
 
-Probably best card in blue! Per [my preview article](https://web.archive.org/web/20120426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/190), I am really excited about her ultimate; on the way, she will be a perfectly fine [Icy Manipulator](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator).
+Probably best card in blue! Per [my preview article](/en/articles/top-decks/2012/04-12-stuff-we-all-like), I am really excited about her ultimate; on the way, she will be a perfectly fine [Icy Manipulator](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator).
 
 **Temporal Mastery**
 
@@ -242,7 +242,7 @@ It is extraordinarily easy to make this card look spectacular. Any time this goe
 
 I can think of few things I would rather have with a deck full of cheap burn spells. And if you have to play it at legitimate cost? You do, I guess.
 
-Another thing to remember about cards like this: They not only punish control for holding cards, they really hammer disruption. Patrick Chapin and Gabriel Nassif [tore through Worlds in NYC with their Wheel of Fortune variant](https://web.archive.org/web/20120426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf176), running around hand destruction to re-assemble hands chock full of critical mass.
+Another thing to remember about cards like this: They not only punish control for holding cards, they really hammer disruption. Patrick Chapin and Gabriel Nassif [tore through Worlds in NYC with their Wheel of Fortune variant](/en/articles/swimmingwithsharks/2007/12-13-the-best-decks-in-the-worlds-2007), running around hand destruction to re-assemble hands chock full of critical mass.
 
 **Thunderous Wrath**
 
@@ -280,7 +280,7 @@ That said, [Borderland Ranger](https://web.archive.org/web/20120426000000/https:
 
 **Wolfir Avenger**
 
-Per [BDM's preview article](https://web.archive.org/web/20120426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/191), this card is bananas. It has most of the incentive of a [Simian Grunts](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Grunts), and once it is in play good luck getting rid of it. It's not quite Sigarda... but it not only costs three... but will also live through a [Day of Judgment](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment).
+Per [BDM's preview article](/en/articles/theweekthatwas/2012/04-20-avengers-resemble), this card is bananas. It has most of the incentive of a [Simian Grunts](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Grunts), and once it is in play good luck getting rid of it. It's not quite Sigarda... but it not only costs three... but will also live through a [Day of Judgment](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment).
 
 While it doesn't actually have soulbond, it is hard to think of a card in this list that plays better with others. In this case [Birds of Paradise](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise), [Llanowar Elves](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), or [Avacyn's Pilgrim](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avacyn%27s+Pilgrim).
 
@@ -318,7 +318,7 @@ I am not usually one for flavor (Raphael Levy, a native French speaker, once ask
 
 Sigarda, Host of Herons | Art by [Chris Rahn](https://web.archive.org/web/20120426000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Chris+Rahn%22%5D)
 
-Personally, I find Sigarda to be the most Constructed-compelling of *Avacyn Restored*'s Angels, mixing durability, impact, and cost better than even Gisela. And as for intra-set synergy? I can see no clearer chase to the Cavern of Souls than the ![Green mana](/assets/mana/green.svg) in her top-right corner. She might as well cost ![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) because more than one blue-o-phile has expressed getting her in play—definitely and definitively—via [Zac Hill's most recent preview card](https://web.archive.org/web/20120426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/191).
+Personally, I find Sigarda to be the most Constructed-compelling of *Avacyn Restored*'s Angels, mixing durability, impact, and cost better than even Gisela. And as for intra-set synergy? I can see no clearer chase to the Cavern of Souls than the ![Green mana](/assets/mana/green.svg) in her top-right corner. She might as well cost ![Green mana](/assets/mana/green.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) because more than one blue-o-phile has expressed getting her in play—definitely and definitively—via [Zac Hill's most recent preview card](/en/articles/latestdevelopments/2012/04-20-gonna-hate).
 
 Speaking of which...
 

@@ -76,7 +76,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-Back in April, we [announced *Duel Decks: Speed vs. Cunning*](https://web.archive.org/web/20140818000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1463) and sent minds racing as to how we would represent both sides of that particular coin. Sure, blue was pretty much a shoo-in for the Cunning deck, but there was any number of ways that you could match up *Magic*'s brute force against some of its trickier cards.
+Back in April, we [announced *Duel Decks: Speed vs. Cunning*](/en/articles/arcana/2014/04-02-announcing-duel-decks-speed-vs-cunning) and sent minds racing as to how we would represent both sides of that particular coin. Sure, blue was pretty much a shoo-in for the Cunning deck, but there was any number of ways that you could match up *Magic*'s brute force against some of its trickier cards.
 
 ![](http://media.wizards.com/images/magic/daily/features/01kcgwy7we_en_logo.jpg)
 

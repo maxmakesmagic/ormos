@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jon Finkel vs. Yuuya Watanabe](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm11)
+[Jon Finkel vs. Yuuya Watanabe](/en/events/2011/ptphi11/round-11-two-poys-enter-one-poy-leaves)
 
 ## Brian Kibler (Zoo) vs. David Williams (Twelvepost)
 
-[Jesse Hampton vs. Antoine Maugard](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm13)
+[Jesse Hampton vs. Antoine Maugard](/en/events/2011/ptphi11/round-13-it-was-inevitable)
 
 Normally jovial and talkative, both David Williams and Brian Kibler sat down to Round 12 of Pro Tour Philadelphia in stoic silence. They surely had the same thought on their mind: making the Top 8. With only two losses a piece, they were well within reach, but both were capable players and knew their run would be a tough one. They probably needed to win the round, then two following it, to move to the final table.
 

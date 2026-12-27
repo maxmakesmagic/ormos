@@ -189,7 +189,7 @@ Our story starts way back in *Odyssey* when Mike Elliot submitted a card he call
  Enchantment  
  Whenever you would draw a card, you may instead put a 2/2 green Bear token into play.
 
-It seemed like a cool card, but it was too similar to another green rare from *Odyssey* – Bearscape. (I don’t remember what Bearscape was called at the time, but check today's [Arcana](https://web.archive.org/web/20020920000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/188) to see some of the possibilities.) Since Bearscape used the graveyard, it seemed obvious to everyone that Bearscape belonged in *Odyssey* and we should push Endless Bears off to some future set. At first thought that set would be *Torment*, but there wasn’t exactly a lot of room for green cards there and by the time *Judgment* rolled around we were starting to think of Endless Bears as more than just one card so we held it back until *Onslaught*.
+It seemed like a cool card, but it was too similar to another green rare from *Odyssey* – Bearscape. (I don’t remember what Bearscape was called at the time, but check today's [Arcana](/en/articles/arcana/2002/09-20-bear-supply) to see some of the possibilities.) Since Bearscape used the graveyard, it seemed obvious to everyone that Bearscape belonged in *Odyssey* and we should push Endless Bears off to some future set. At first thought that set would be *Torment*, but there wasn’t exactly a lot of room for green cards there and by the time *Judgment* rolled around we were starting to think of Endless Bears as more than just one card so we held it back until *Onslaught*.
 
 ![Endless Bears, Kavu Lair, and Coat of Arms](https://i.ormos.uk/fb/0c/fb0c17e94aa5a07bda045a1b5ad24aa3f21288682f6c96d58a12d0e410e5fbdb.jpg)
 

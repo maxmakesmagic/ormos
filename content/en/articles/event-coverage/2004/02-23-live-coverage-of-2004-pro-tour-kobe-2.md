@@ -175,27 +175,27 @@ Osamu Fujita, 3-2
 
     MPG-4 Movie
 
-*   [Final](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fin): Nicolai Herzog vs. Osamu Fujita
+*   [Final](/en/events/2004/ptams04/finals): Nicolai Herzog vs. Osamu Fujita
 
     *by Toby Wachter*
 
-*   [Semifinals](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/sf1): Nicolai Herzog versus Olivier Rue
+*   [Semifinals](/en/events/2004/ptams04/semifinals-2): Nicolai Herzog versus Olivier Rue
 
     *by Tomi Walamies*
 
-*   [Semifinals](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/sf2): Anton Jonsson vs. Osamu Fujita
+*   [Semifinals](/en/events/2004/ptams04/semifinals): Anton Jonsson vs. Osamu Fujita
 
     *by Toby Wachter*
 
-*   [Quarterfinals](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/qf1): Nicolai Herzog vs. Farid Meraghni
+*   [Quarterfinals](/en/events/2004/ptams04/quarterfinals-3): Nicolai Herzog vs. Farid Meraghni
 
     *by Michael Thicke*
 
-*   [Quarterfinals](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/qf2): Anton Jonsson vs. Aeo Paquette
+*   [Quarterfinals](/en/events/2004/ptams04/quarterfinals-2): Anton Jonsson vs. Aeo Paquette
 
     *by Tomi Walamies*
 
-*   [Quarterfinals](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/qf3): Kamiel Cornelissen vs. Osamu Fujita
+*   [Quarterfinals](/en/events/2004/ptams04/quarterfinals): Kamiel Cornelissen vs. Osamu Fujita
 
     *by Toby Wachter*
 
@@ -231,63 +231,63 @@ Osamu Fujita, 3-2
 
     MPG-4 Movie
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr9): Discussing The Top 8 Decks
+*   [Draft Report](/en/events/2004/ptams04/draft-report-6): Discussing The Top 8 Decks
 
     *by Brian David-Marshall*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/top8draft): All Picks
+*   [Draft Report](/en/events/2004/ptams04/day-three-draft-picks-all-picks): All Picks
 
     *by Brian David-Marshall*
 
-*   [Decks](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/top8decks): The Top 8
+*   [Decks](/en/events/2004/ptams04/2004-pro-tour-amsterdam-top-8-decks): The Top 8
 
     *by Sideboard Staff*
 
-*   [Final Draft](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/top8packs): The Top 8 Packs
+*   [Final Draft](/en/events/2004/ptams04/final-draft-top-8-packlist): The Top 8 Packs
 
     *by Sideboard Staff*
 
-*   [Day Three](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/day3intro): Intro
+*   [Day Three](/en/events/2004/ptams04/day-three-intro): Intro
 
     *by Sideboard Staff*
 
-*   [Day Two](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/day2wrap): Wrap-up
+*   [Day Two](/en/events/2004/ptams04/day-two-wrap-up): Wrap-up
 
     *by Sideboard Staff*
 
-*   [Profiles](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/top8profs): The Top 8 Players
+*   [Profiles](/en/events/2004/ptams04/profiles): The Top 8 Players
 
     *by Sideboard Staff*
 
-*   [Round Fifteen](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm29): Kai Budde vs. Mike Turian
+*   [Round Fifteen](/en/events/2004/ptams04/round-15-feature-match-2): Kai Budde vs. Mike Turian
 
     *by Josh Bennett*
 
-*   [Round Fifteen](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm28): Farid Meraghni vs. Luis Van Riet
+*   [Round Fifteen](/en/events/2004/ptams04/round-15-feature-match): Farid Meraghni vs. Luis Van Riet
 
     *by Paul Sottosanti*
 
-*   [Ask The Pros](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/feat4): Tooth or Scale?
+*   [Ask The Pros](/en/events/2004/ptams04/ask-the-pros-2): Tooth or Scale?
 
     *by Paul Sottosanti*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr10): Richard Hoaen
+*   [Draft Report](/en/events/2004/ptams04/draft-report-7): Richard Hoaen
 
     *by Toby Wachter*
 
-*   [Round Fourteen](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm26): Osyp Lebedowicz vs. Mike Turian
+*   [Round Fourteen](/en/events/2004/ptams04/round-14-feature-match): Osyp Lebedowicz vs. Mike Turian
 
     *by Paul Sottosanti*
 
-*   [Round Thirteen](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm27): Mike Turian vs Nicolai Herzog
+*   [Round Thirteen](/en/events/2004/ptams04/round-13-feature-match): Mike Turian vs Nicolai Herzog
 
     *by Brian David-Marshall*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr8): Mike Turian, Osyp Lebedowicz, and Kai Budde
+*   [Draft Report](/en/events/2004/ptams04/draft-report-4): Mike Turian, Osyp Lebedowicz, and Kai Budde
 
     *by Brian David-Marshall*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/draft5table): Table One - Draft Picks
+*   [Draft Report](/en/events/2004/ptams04/day-two-draft-picks-table-one): Table One - Draft Picks
 
     *by Brian David-Marshall*
 
@@ -295,27 +295,27 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Round Thirteen](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm25): Kamiel Cornelissen vs. Anton Jonsson
+*   [Round Thirteen](/en/events/2004/ptams04/round-13-feature-match-2): Kamiel Cornelissen vs. Anton Jonsson
 
     *by Josh Bennett*
 
-*   [Round Twelve](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm24): Eugene Harvey v. Kai Budde
+*   [Round Twelve](/en/events/2004/ptams04/round-12-feature-match-2): Eugene Harvey v. Kai Budde
 
     *by Josh Bennett*
 
-*   [Round Twelve](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm22): Gabe Walls vs. Takuya Oosawa
+*   [Round Twelve](/en/events/2004/ptams04/round-12-feature-match): Gabe Walls vs. Takuya Oosawa
 
     *by Toby Wachter*
 
-*   [Round Eleven](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm23): Antonino De Rosa vs. Gary Wise
+*   [Round Eleven](/en/events/2004/ptams04/round-11-feature-match-2): Antonino De Rosa vs. Gary Wise
 
     *by Paul Sottosanti*
 
-*   [Round Eleven](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm20): Dario Minieri vs. Kai Budde
+*   [Round Eleven](/en/events/2004/ptams04/round-11-feature-match): Dario Minieri vs. Kai Budde
 
     *by Toby Wachter*
 
-*   [Round Ten](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm21): Mark Zajdner vs Andrew Cuneo
+*   [Round Ten](/en/events/2004/ptams04/round-10-feature-match): Mark Zajdner vs Andrew Cuneo
 
     *by Brian David-Marshall*
 
@@ -323,19 +323,19 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr7): Anton Jonsson
+*   [Draft Report](/en/events/2004/ptams04/draft-report-3): Anton Jonsson
 
     *by Toby Wachter*
 
-*   [Round Nine](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm19): Anton Jonsson v. Osyp Lebedowicz
+*   [Round Nine](/en/events/2004/ptams04/round-9-feature-match): Anton Jonsson v. Osyp Lebedowicz
 
     *by Josh Bennett*
 
-*   [Round Nine](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm18): Eugene Harvey vs. Patrick Mello
+*   [Round Nine](/en/events/2004/ptams04/round-9-feature-match-2): Eugene Harvey vs. Patrick Mello
 
     *by Paul Sottovoce*
 
-*   [Round Nine](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm16): Jeroen Remie vs. Kenichi Fujita
+*   [Round Nine](/en/events/2004/ptams04/round-9-feature-match-3): Jeroen Remie vs. Kenichi Fujita
 
     *by Toby Wachter*
 
@@ -343,7 +343,7 @@ Osamu Fujita, 3-2
 
     *by Brian David-Marshall*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr6): Gabe Walls, Ben Stark, Richard Hoaen, and Tomi Walamies
+*   [Draft Report](/en/events/2004/ptams04/draft-report-9): Gabe Walls, Ben Stark, Richard Hoaen, and Tomi Walamies
 
     *by Brian David-Marshall*
 
@@ -351,35 +351,35 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Info](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/countries2): Country Breakdown
+*   [Info](/en/events/2004/ptams04/country-breakdown-2): Country Breakdown
 
     *by Sideboard Staff*
 
-*   [Round Eight](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm15): Antoine Ruel v. Tomi Walamies
+*   [Round Eight](/en/events/2004/ptams04/round-8-feature-match-2): Antoine Ruel v. Tomi Walamies
 
     *by Josh Bennett*
 
-*   [Round Eight](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm14): Kai Budde vs. Ben Rubin
+*   [Round Eight](/en/events/2004/ptams04/round-8-feature-match): Kai Budde vs. Ben Rubin
 
     *by Toby Wachter*
 
-*   [Day Two](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/day2intro): Intro
+*   [Day Two](/en/events/2004/ptams04/day-two-intro): Intro
 
     *by Sideboard Staff*
 
-*   [Day One](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/day1wrap): Wrap-up
+*   [Day One](/en/events/2004/ptams04/day-one-wrap-up): Wrap-up
 
     *by Sideboard Staff*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr5): Mike Turian
+*   [Draft Report](/en/events/2004/ptams04/draft-report-2): Mike Turian
 
     *by Paul Sottosanti*
 
-*   [Round Seven](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm17): Ben Stark vs Osamu Fujita
+*   [Round Seven](/en/events/2004/ptams04/round-7-feature-match): Ben Stark vs Osamu Fujita
 
     *by Brian David-Marshall*
 
-*   [Round Seven](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm13): Anton Jonsson vs. Mike Turian
+*   [Round Seven](/en/events/2004/ptams04/round-7-feature-match-2): Anton Jonsson vs. Mike Turian
 
     *by Toby Wachter*
 
@@ -387,47 +387,47 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Round Six](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm12): Ben Rubin vs Gabriel Nassif
+*   [Round Six](/en/events/2004/ptams04/round-6-feature-match): Ben Rubin vs Gabriel Nassif
 
     *by Brian David-Marshall*
 
-*   [Round Six](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm11): Jeff Cunningham vs. Brock Parker
+*   [Round Six](/en/events/2004/ptams04/round-6-feature-match-2): Jeff Cunningham vs. Brock Parker
 
     *by Toby Wachter*
 
-*   [Round Six](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm10): Gary Wise vs. Bob Maher
+*   [Round Six](/en/events/2004/ptams04/round-6-feature-match-3): Gary Wise vs. Bob Maher
 
     *by Paul Sottosanti*
 
-*   [Ask The Pros](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/feat3): How Does Mirrodin Stack Up?
+*   [Ask The Pros](/en/events/2004/ptams04/ask-the-pros-3): How Does Mirrodin Stack Up?
 
     *by Toby Wachter*
 
-*   [Ask The Pros](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/feat2): Where Do You Stand On Land?
+*   [Ask The Pros](/en/events/2004/ptams04/ask-the-pros): Where Do You Stand On Land?
 
     *by Paul Sottosanti*
 
-*   [Round Five](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm8): Nicolai Herzog v. Osamu Fujita
+*   [Round Five](/en/events/2004/ptams04/round-5-feature-match-2): Nicolai Herzog v. Osamu Fujita
 
     *by Josh Bennett*
 
-*   [Round Five](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm7): Diego Ostrovich vs. Craig Krempels
+*   [Round Five](/en/events/2004/ptams04/round-5-feature-match): Diego Ostrovich vs. Craig Krempels
 
     *by Toby Wachter*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr4): Nicolai Herzog and Christophe Haim
+*   [Draft Report](/en/events/2004/ptams04/draft-report): Nicolai Herzog and Christophe Haim
 
     *by Paul Sottosanti*
 
-*   [Round Four](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm9): Osyp Lebedowicz vs Yann Hamon
+*   [Round Four](/en/events/2004/ptams04/round-4-feature-match-2): Osyp Lebedowicz vs Yann Hamon
 
     *by Brian David-Marshall*
 
-*   [Round Four](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm5): Jin Okamoto v. Carlos Romao
+*   [Round Four](/en/events/2004/ptams04/round-4-feature-match): Jin Okamoto v. Carlos Romao
 
     *by Josh Bennett*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr3): Osyp Lebedowicz
+*   [Draft Report](/en/events/2004/ptams04/draft-report-5): Osyp Lebedowicz
 
     *by Toby Wachter*
 
@@ -435,15 +435,15 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Round Three](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm6): Jelger Wiegersma vs Rafael Levy
+*   [Round Three](/en/events/2004/ptams04/round-3-feature-match): Jelger Wiegersma vs Rafael Levy
 
     *by Brian David-Marshall*
 
-*   [Round Three](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm4): Bob Maher vs. Noah Boeken
+*   [Round Three](/en/events/2004/ptams04/round-3-feature-match-2): Bob Maher vs. Noah Boeken
 
     *by Toby Wachter*
 
-*   [Ask The Pros](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/feat1): What's Better Than An Elephant With a Hammer?
+*   [Ask The Pros](/en/events/2004/ptams04/ask-the-pros-4): What's Better Than An Elephant With a Hammer?
 
     *by Paul Sottosanti*
 
@@ -451,27 +451,27 @@ Osamu Fujita, 3-2
 
     *by Brian David-Marshall*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr2): Matt Linde, Jelger Wiegersma, and Rafael Levy
+*   [Draft Report](/en/events/2004/ptams04/draft-report-10): Matt Linde, Jelger Wiegersma, and Rafael Levy
 
     *by Brian David-Marshall*
 
-*   [Round Two](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm3): Antonio De Rosa vs. Mike Turian
+*   [Round Two](/en/events/2004/ptams04/round-2-feature-match): Antonio De Rosa vs. Mike Turian
 
     *by Toby Wachter*
 
-*   [Round One](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm2): Nicolai Herzog vs. Eivind Nitter
+*   [Round One](/en/events/2004/ptams04/round-1-feature-match): Nicolai Herzog vs. Eivind Nitter
 
     *by Paul Sottosanti*
 
-*   [Draft Report](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/dr1): Jordan Berkowitz
+*   [Draft Report](/en/events/2004/ptams04/draft-report-8): Jordan Berkowitz
 
     *by Toby Wachter*
 
-*   [Round One](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/fm1): Brian Kibler v. Daniel Zink
+*   [Round One](/en/events/2004/ptams04/round-1-feature-match-2): Brian Kibler v. Daniel Zink
 
     *by Josh Bennett*
 
-*   [Info](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/change): Tournament Structure Change
+*   [Info](/en/events/2004/ptams04/tournament-structure-change): Tournament Structure Change
 
     *by Josh Bennett*
 
@@ -479,7 +479,7 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Info](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/countries): Country Breakdown
+*   [Info](/en/events/2004/ptams04/country-breakdown): Country Breakdown
 
     *by Sideboard Staff*
 
@@ -487,7 +487,7 @@ Osamu Fujita, 3-2
 
     *by Sideboard Staff*
 
-*   [Day One](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/day1intro): Intro
+*   [Day One](/en/events/2004/ptams04/day-one-intro): Intro
 
     *by Sideboard Staff*
 
@@ -495,13 +495,13 @@ Osamu Fujita, 3-2
 
 Pairings
 
-[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair15) [14](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair14) [13](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair13) [12](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair12) [11](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair11) [10](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair10) [9](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair9) [8](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair8) 
+[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair15) [14](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair14) [13](/en/events/2004/ptams04/round-13-pairings) [12](/en/events/2004/ptams04/round-12-pairings) [11](/en/events/2004/ptams04/round-11-pairings) [10](/en/events/2004/ptams04/round-10-pairings) [9](/en/events/2004/ptams04/round-9-pairings) [8](/en/events/2004/ptams04/round-8-pairings) 
 
-[7](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair7) [6](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair6) [5](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair5) [4](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair4) [3](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair3) [2](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair2) [1](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair1) 
+[7](/en/events/2004/ptams04/round-7-pairings) [6](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair6) [5](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair5) [4](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair4) [3](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair3) [2](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair2) [1](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/pair1) 
 
 Results
 
-[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res15) [14](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res14) [13](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res13) [12](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res12) [11](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res11) [10](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res10) [9](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res9) [8](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res8) 
+[15](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res15) [14](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res14) [13](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res13) [12](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res12) [11](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res11) [10](/en/events/2004/ptams04/round-10-results) [9](/en/events/2004/ptams04/round-9-results) [8](/en/events/2004/ptams04/round-8-results) 
 
 [7](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res7) [6](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res6) [5](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res5) [4](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res4) [3](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res3) [2](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res2) [1](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptams04/res1) 
 

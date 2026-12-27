@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Makihito Mihara (Esper Control) vs. Matej Zatlkaj (Esper Control)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf4)
+[Makihito Mihara (Esper Control) vs. Matej Zatlkaj (Esper Control)](/en/events/2013/ptdgm13/quarterfinals-a-lucky-charm)
 
 ## Andrew Shrout (Esper Control) vs. Dusty Ochoa (Esper Control)
 
-[Josh Utter-Leyton (Boros Blitz) vs. Craig Wescoe (Selesnya Aggro)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/sf2)
+[Josh Utter-Leyton (Boros Blitz) vs. Craig Wescoe (Selesnya Aggro)](/en/events/2013/ptdgm13/semifinals-selesnyas-courage)
 
 * * *
 

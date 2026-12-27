@@ -189,7 +189,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20110409000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpdal11/day1countries): Day 1 Country Breakdown
+    [Info](/en/events/2011/gpdal11/grand-prix-dallas-day-1-country-breakdown): Day 1 Country Breakdown
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20110409000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/dallas11): Fact Sheet

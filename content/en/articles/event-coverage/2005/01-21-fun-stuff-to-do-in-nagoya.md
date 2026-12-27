@@ -46,7 +46,7 @@ render_recovery: []
 ---
 So you're on your way to the Pro Tour in Nagoya. Going halfway around the world? Get happy, because Nagoya is one of Japan's better kept secrets. It doesn't have the wild, prolific tourist public-relations machine behind it like Kamakura or Kyoto, but it's a happening city with numerous things to do besides playing **Magic** with the world's best.
 
-**Pro Tour-Nagoya!** Brian David-Marshall breaks down the anticipated field at [Pro Tour-Nagoya](https://web.archive.org/web/20050121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptnag05/preview), featuring 15 rounds of Rochester Draft. 
+**Pro Tour-Nagoya!** Brian David-Marshall breaks down the anticipated field at [Pro Tour-Nagoya](/en/events/2005/ptnag05/pro-tournagoya-preview), featuring 15 rounds of Rochester Draft. 
 
 Nagoya is Japan's fourth-largest city and has one of Japan's best public transportation networks. Since the city will host the 2005 International World Expo in the spring, they've added numerous improvements. Lots of new subway lines, adding elevators for the disabled, and better signs in multiple languages help to make Nagoya one of the easier Japanese cities to navigate.
 

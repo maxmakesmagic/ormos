@@ -99,7 +99,7 @@ render_recovery: []
 
 ![96867](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=96867)
 
-**[Izzet Signet](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96867)** – *Guildpact* common. Most of the guild symbols were changed a little between the original *Ravnica* block and the current one. Jeremy Jarvis went over each of the changes [in this article](https://web.archive.org/web/20121101000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/214a), but one of the symbols has a canonical in-game reason for being updated! According to [Izzet Signet](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96867), Niv-Mizzet frequently changes the guild's logo to make himself look better.
+**[Izzet Signet](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96867)** – *Guildpact* common. Most of the guild symbols were changed a little between the original *Ravnica* block and the current one. Jeremy Jarvis went over each of the changes [in this article](/en/articles/feature/2012/09-25-the-look-of-return-to-ravnica), but one of the symbols has a canonical in-game reason for being updated! According to [Izzet Signet](https://web.archive.org/web/20121101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=96867), Niv-Mizzet frequently changes the guild's logo to make himself look better.
 
 ![96952](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=96952)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 43d102cf9b4c575a1be03e03f1f4e225913dd19ef4bd9d95c777876e576d9295
 render_recovery: []
 ---
-[Top 4 Teams Profile](https://web.archive.org/web/20050109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gposaka05ja/t4profs)
+[Top 4 Teams Profile](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-12)
 
 ![](https://i.ormos.uk/8a/19/8a193342e6414e8048cb8eaf8257e67bb0e26823c495c898071bf8b8c7c19ed5.jpg)*森 vs. 津村*
 

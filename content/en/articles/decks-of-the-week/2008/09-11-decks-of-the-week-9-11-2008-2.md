@@ -74,9 +74,9 @@ The *Lorwyn/ Shadowmoor* PTQ season draws to a close on this week's Decks of the
 
 *   United States National Championships Standard Decklists
 
-*   [A-G](https://web.archive.org/web/20080911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/14usnationals1)
-*   [H-P](https://web.archive.org/web/20080911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/14usnationals2)
-*   [Q-Z](https://web.archive.org/web/20080911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/14usnationals3)
+*   [A-G](/en/articles/uncategorised/undated/2008-u-s-nationals-standard-decklists-a-g)
+*   [H-P](/en/articles/uncategorised/undated/2008-u-s-nationals-standard-decklists-h-p)
+*   [Q-Z](/en/articles/uncategorised/undated/2008-u-s-nationals-standard-decklists-q-z)
 
 *   **Magic Online** Premier Events
 

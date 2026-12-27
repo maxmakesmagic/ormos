@@ -85,13 +85,13 @@ As the O-Kagachi raged against Konda, who was protected only by the power of the
 
 #### Cardlists
 
-*   [Sortable Spoiler](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/saviorsofkamigawa)
+*   [Sortable Spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
 *   [Spoiler List (txt)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/SaviorsOfKamigawa_en.txt)
 *   [Checklist (txt)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/saviorsofkamigawa_checklist_en.txt)
 
 #### FAQs
 
-*   [Online FAQ](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/faq/sok)
+*   [Online FAQ](/en/articles/faq/2005/05-18-saviors-of-kamigawa-frequently-asked-questions)
 *   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/SOKFAQ050517.rtf)
 
 (For the Saviors of Kamigawa FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)

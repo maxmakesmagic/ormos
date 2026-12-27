@@ -91,7 +91,7 @@ render_recovery:
 ---
 If you are reading this column you have likely consumed a late-night meal at Waffle House or Denny's (or your country's variation thereof) after falling short of the mark at a PTQ. While drizzling your food with syrup, you wondered what would have been if you had tapped your mana a little differently or just held back an extra blocker. As you fueled up on one last cup of coffee you thought about the long ride home and what it will be like when you finally get that chance to play on the Pro Tour.
 
-I have every confidence that with enough hard work and patience you will get to trade in pancakes for victory cake. In the meanwhile I wanted to share with you the stories of two PTQ players who kicked off their Professional **Magic** careers at [**Magic** Weekend Paris](https://web.archive.org/web/20110304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) and are already looking forward to [Pro Tour Nagoya](https://web.archive.org/web/20110304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers).
+I have every confidence that with enough hard work and patience you will get to trade in pancakes for victory cake. In the meanwhile I wanted to share with you the stories of two PTQ players who kicked off their Professional **Magic** careers at [**Magic** Weekend Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and are already looking forward to [Pro Tour Nagoya](https://web.archive.org/web/20110304000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/nagoya11-qualifiers).
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw132_shaharBig.jpg)
 
@@ -101,7 +101,7 @@ Shahar ended up with only one loss playing the deck and finished in 38th place, 
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw132_mattBig.jpg)
 
-Matthias Hunt, a 25-year-old math instructor from St. Paul, Minnesota, was a player I had heard a lot about a couple of weeks prior to **Magic** Weekend. A lot of big name players spoke highly of his skill as a player and as a deck designer. When Jason Ford won [Grand Prix Atlanta](https://web.archive.org/web/20110304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpatl11/welcome) with a deck that Matthias had a strong hand in designing, I paid their words a lot more heed. Matthias then went on to post a Top 32 finish at the Pro Tour and a Top 16 at [Grand Prix Denver](https://web.archive.org/web/20110304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden11/welcome) for nearly $2,000 in winnings and 9 Pro Points to kick off his rookie campaign.
+Matthias Hunt, a 25-year-old math instructor from St. Paul, Minnesota, was a player I had heard a lot about a couple of weeks prior to **Magic** Weekend. A lot of big name players spoke highly of his skill as a player and as a deck designer. When Jason Ford won [Grand Prix Atlanta](/en/events/2011/gpatl11/jason-is-built-ford-tough-in-atlanta) with a deck that Matthias had a strong hand in designing, I paid their words a lot more heed. Matthias then went on to post a Top 32 finish at the Pro Tour and a Top 16 at [Grand Prix Denver](/en/events/2011/gpden11/vidugiris-victorious-in-denver) for nearly $2,000 in winnings and 9 Pro Points to kick off his rookie campaign.
 
 I caught up with the two players to talk to them about their **Magic** Weekend experience, their Standard decks from Paris, and what the rest of the year has in store for them.
 
@@ -179,7 +179,7 @@ I caught up with the two players to talk to them about their **Magic** Weekend e
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw132_mattSmall.jpg)
 
-**Matthias:** I went to [Worlds 2008](https://web.archive.org/web/20110304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome) in Memphis because I was qualified for the "Win Gold" tournament. I did not win any gold.
+**Matthias:** I went to [Worlds 2008](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic) in Memphis because I was qualified for the "Win Gold" tournament. I did not win any gold.
 
   
   

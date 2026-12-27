@@ -65,7 +65,7 @@ render_recovery: []
  August 24-25, 2002**
 
 [![Japanese Fact Sheet](https://media.magic.wizards.com/image_legacy_migration/grandprix/images/JapaneseLink.jpg)](https://web.archive.org/web/20020702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/sapporo02/facts,,ja)  
-[Trial Schedule](https://web.archive.org/web/20020702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/sapporo02/trials)
+[Trial Schedule](/en/events/2002/sapporo02/grand-prix-sapporo-2002-trials)
 
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 

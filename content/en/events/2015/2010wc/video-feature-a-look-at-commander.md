@@ -57,6 +57,6 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Brian David-Marshall tours the floor at Worlds getting the lowdown from players and judges on Commander (previously called EDH), the new [100-card deck product](https://web.archive.org/web/20101209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/594) that will be on sale in June 2011.
+Brian David-Marshall tours the floor at Worlds getting the lowdown from players and judges on Commander (previously called EDH), the new [100-card deck product](/en/articles/arcana/2010/12-02-announcing-magic-the-gathering-commander) that will be on sale in June 2011.
 
 *   [Complete coverage of the 2010 World Championships](https://web.archive.org/web/20101209000000/https://magic.wizards.com/node/340296)

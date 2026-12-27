@@ -131,7 +131,7 @@ render_recovery: []
 
 ![Genesis Wave](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Wave)
 
-**[Genesis Wave](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)** – *Scars of Mirrodin* rare. [Genesis Wave](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) was the key card in David Williams's deck at the 2010 **Magic: The Gathering** World Championships. For a complete decklist and video deck tech, check out the [Daily Deck](https://web.archive.org/web/20110103000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/605) for December 17, 2010.
+**[Genesis Wave](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)** – *Scars of Mirrodin* rare. [Genesis Wave](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) was the key card in David Williams's deck at the 2010 **Magic: The Gathering** World Championships. For a complete decklist and video deck tech, check out the [Daily Deck](/en/articles/daily-deck/2010/12-17-genesis-wave) for December 17, 2010.
 
 ![First Come, First Served](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=First+Come%2C+First+Served)
 

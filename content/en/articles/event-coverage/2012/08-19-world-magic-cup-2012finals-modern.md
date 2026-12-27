@@ -44,11 +44,11 @@ archive_source:
   sha256: 0f668fbb05ce99a52fb1c80819c72fe83a879e2acb8fe835609ac39c2c5cfd9d
 render_recovery: []
 ---
-[Finals Yu Min Yang vs. Gabriel Nieves (Standard)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
+[Finals Yu Min Yang vs. Gabriel Nieves (Standard)](/en/events/2012/wmc12/world-magic-cup-2012-finals-standard)
 
 ## Jorge Iramain vs. Tzu Ching Kuo (Modern)
 
-[Finals Tung-Yi Cheng vs. Cesar Soto (Block)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals3)
+[Finals Tung-Yi Cheng vs. Cesar Soto (Block)](/en/events/2012/wmc12/world-magic-cup-2012-finals-block-constructed)
 
 Coming into this final, Tzu Ching Kuo of Chinese Taipei is without doubt the player to watch. With a storied Pro Tour and Grand Prix resume that includes enough Pro Points to be a consideration for Hall of Fame, he leads a team that has been dominant throughout the World **Magic** Cup. His opponent, Jorge Iramain of Puerto Rico, might not be as well known a player, but with a hyper aggressive Affinity deck in his hands against the white-blue control favored by Kuo, we should have a finals match to remember.
 

@@ -86,7 +86,7 @@ Want to explore the worlds of **Magic: The Gathering** outside the printed word?
 From the basics of the game all the way to the finals of a Pro Tour, there's a full slate of **Magic** videos for you.
 
 *   [Learn to Play](https://web.archive.org/web/20080822000000/http://archive.wizards.com/Magic/TCG/NewtoMagic.aspx?x=mtg/tcg/newtomagic/learntoplay)
-*   [Pro Tour Webcasts](https://web.archive.org/web/20080822000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home)
+*   [Pro Tour Webcasts](/en/events/2004/webcast/magic-the-gathering-webcast-schedule)
 *   [Premier Event Video Archive](https://web.archive.org/web/20080822000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/archive)
 
 For a full list of **Magic: The Gathering** video offerings, visit our YouTube.com page at [www.youtube.com/wizardsmtg](http://www.youtube.com/wizardsmtg)

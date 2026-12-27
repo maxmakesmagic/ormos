@@ -75,6 +75,6 @@ As an aside, that "rat's maze" isn't just a metaphor. *Duelist #9* actually used
 
 ![](https://i.ormos.uk/16/42/16425942c6f74f5adb2f90839d1d68efd9284a0a2d7825d2000b8dba1271789b.jpg)  
 
-There were more mazes than that, which you can see in [this Arcana](https://web.archive.org/web/20090501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/130). We strongly recommend it, because it's pretty funny.
+There were more mazes than that, which you can see in [this Arcana](/en/articles/arcana/2002/07-03-rules-maze). We strongly recommend it, because it's pretty funny.
 
 The rules changes didn't go into effect for a month after *Classic Sixth Edition* came out, which gave people time to get used to the idea of the game changing. To help with the transition, Bill Rose explained the rules in a letter that's [still on the website](https://web.archive.org/web/20191213035011/https://www.wizards.com/magic/advanced/6e/6e_letter.asp).

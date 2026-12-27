@@ -54,7 +54,7 @@ Individual Rochester is considered one of the most challenging and skill-testing
 
 Just looking at the Top 8 results from the past two Rochester Draft Pro Tours turns up many of the brightest stars from across the world.
 
-### [Pro Tour–Amsterdam 2004](https://web.archive.org/web/20050121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04)
+### [Pro Tour–Amsterdam 2004](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam)
 
 1\. Nicolai Herzog (Norway) $30,000  
  2. Osamu Fujita (Japan) $20,000  

@@ -67,4 +67,4 @@ What's the origin of that visual cue? Early in Kamigawa world-building, concept 
 
 <table><tbody><tr><td><p><br><i>Kamigawa concept sketch by Ittoku</i>&#10;						</p></td>&#10;					<td><div><div><img alt="Myojin of Cleansing Fire" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Myojin+of+Cleansing+Fire"></div></div>&#10;					</td>&#10;				</tr></tbody></table>
 
-As Brady Dommermuth [reports](https://web.archive.org/web/20050315000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0305) in today's Ask Wizards, that sketch became the inspiration for [Myojin of Cleansing Fire](https://web.archive.org/web/20050315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire) *and* the energy objects in general.
+As Brady Dommermuth [reports](/en/articles/askwizards/2005/03-01-ask-wizards-march-2005) in today's Ask Wizards, that sketch became the inspiration for [Myojin of Cleansing Fire](https://web.archive.org/web/20050315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire) *and* the energy objects in general.

@@ -44,7 +44,7 @@ archive_source:
   sha256: c85751fc35f79dba8403a3b4c6e91f3a1d184d677c802a46a89b32ee9f355981
 render_recovery: []
 ---
-Welcome to [Pro Tour–Berlin](https://web.archive.org/web/20081101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Tim Willoughby, Dave Guskin, Monty Ashley, and Craig Gibson are combing the halls of The Station for all the inside information.
+Welcome to [Pro Tour–Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion)! The crack reporting squad of Bill Stark, Rich Hagon, Tim Willoughby, Dave Guskin, Monty Ashley, and Craig Gibson are combing the halls of The Station for all the inside information.
 
 *   [Friday](/swe/articles/event-coverage/2008/10-30-pro-tourberlin-blog-day-1)
 

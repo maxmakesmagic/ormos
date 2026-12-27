@@ -60,11 +60,11 @@ archive_source:
   sha256: 98b054c37df6f13012cd1141670011435c35e6a4d7bf25f550b05f0ec55dcdf1
 render_recovery: []
 ---
-[Max Sjöblom vs. Sebastian Thaler](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm9)
+[Max Sjöblom vs. Sebastian Thaler](/en/events/2011/ptphi11/round-9-a-close-shave)
 
 ## Antonino De Rosa vs. Conley Woods (Draft)
 
-[Jon Finkel vs. Yuuya Watanabe](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm11)
+[Jon Finkel vs. Yuuya Watanabe](/en/events/2011/ptphi11/round-11-two-poys-enter-one-poy-leaves)
 
 As Antonino De Rosa sat down for Round 10 against Conley Woods, he spotted the player board with the previous round's match still displayed on it.
 

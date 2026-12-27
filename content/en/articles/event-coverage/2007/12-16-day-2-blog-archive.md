@@ -113,7 +113,7 @@ render_recovery:
 
     *by Rich Hagon*
 
-*   [Info](https://web.archive.org/web/20071216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpstu07/countries2): Day 2 Country Breakdown
+*   [Info](/en/events/2007/gpstu07/day-2-country-breakdown): Day 2 Country Breakdown
 
     *by Event Coverage Staff*
 

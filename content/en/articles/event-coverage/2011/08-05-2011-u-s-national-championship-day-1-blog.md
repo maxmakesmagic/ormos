@@ -177,11 +177,11 @@ Stephen Menendian, 2-1
 
     *by Nate Price*
 
-*   [Column](https://web.archive.org/web/20110805000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/154): Teaming Up for U.S. Nationals
+*   [Column](/en/articles/theweekthatwas/2011/08-05-teaming-up-for-us-nationals): Teaming Up for U.S. Nationals
 
     *by Brian David-Marshall*
 
-*   [Info](https://web.archive.org/web/20110805000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/757): **Magic** at Gen Con
+*   [Info](/en/articles/arcana/2011/07-19-magic-at-gen-con-2011): **Magic** at Gen Con
 
     *by Monty Ashley*
 

@@ -93,7 +93,7 @@ render_recovery:
 
     *by Brian David-Marshall*
 
-*   [Info](https://web.archive.org/web/20071117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/daytonabeach07): Fact Sheet
+*   [Info](/en/events/2007/daytonabeach07/grand-prixdaytona-beach): Fact Sheet
 
     *by Event Coverage Staff*
 

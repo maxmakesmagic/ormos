@@ -127,7 +127,7 @@ render_recovery: []
 
 ![Melira, Sylvok Outcast](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Melira%2C+Sylvok+Outcast)
 
-**[Melira, Sylvok Outcast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast)** – *New Phyrexia* rare. Here's a fascinating tidbit from Part 4 of [A Planeswalker's Guide to New Phyrexia](https://web.archive.org/web/20110502000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/140): Melira is called "the Fleshling" because unlike everyone else on Mirrodin, she was born without any metal anatomy. She is unique in another way: she is immune to the Phyrexian contagion.
+**[Melira, Sylvok Outcast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melira%2C+Sylvok+Outcast)** – *New Phyrexia* rare. Here's a fascinating tidbit from Part 4 of [A Planeswalker's Guide to New Phyrexia](/en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm): Melira is called "the Fleshling" because unlike everyone else on Mirrodin, she was born without any metal anatomy. She is unique in another way: she is immune to the Phyrexian contagion.
 
 ![Porcelain Legionnaire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Porcelain+Legionnaire)
 

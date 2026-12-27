@@ -46,9 +46,9 @@ render_recovery: []
 ---
 The 2012 Community cup is perilously close! On October 24-26, a team of players will face off against a team from Wizards of the Coast for glory and bragging rights.
 
-[Last month](https://web.archive.org/web/20121019000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1063), we announced the community team: Jon Loucks, Neale Talbot, Jesse Smith, Heath Newton, Jackie Lee, Conley Woods, Walter Kolczynski, and James Turner.
+[Last month](/en/articles/arcana/2012/09-19-the-2012-community-cup-team), we announced the community team: Jon Loucks, Neale Talbot, Jesse Smith, Heath Newton, Jackie Lee, Conley Woods, Walter Kolczynski, and James Turner.
 
-[Last week](https://web.archive.org/web/20121019000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1078), we announced the formats: *Return to Ravnica* Sealed, Cube Draft, *Ravnica* Unified Constructed, and Multiball Wacky Draft. We also posted a poll for what the stakes would be. We'll share the winner at the end of this arcana. (The one you're reading right now!)
+[Last week](/en/articles/arcana/2012/10-10-community-cups-formats-stakes), we announced the formats: *Return to Ravnica* Sealed, Cube Draft, *Ravnica* Unified Constructed, and Multiball Wacky Draft. We also posted a poll for what the stakes would be. We'll share the winner at the end of this arcana. (The one you're reading right now!)
 
 Bur first! It's time to meet the home team. Here's the Wizards of the Coast team for the 2012 Community Cup!
 

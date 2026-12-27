@@ -91,4 +91,4 @@ Here are links to a few key stories from the weekend, in case you missed them:
 *   [2008 Player of the Year: Shuhei Nakamura](/en/articles/event-coverage/2008/12-13-2008-worlds-feature-player-of-the-year-shuhei-nakamura)
 *   [2008 Rookie of the Year: Aaron Nicastri](/en/events/2015/wc08/2008-worlds-feature-rookie-of-the-year-aaron-nicastri)
 *   [Read the stories behind the stories in the Coverage Blog](/en/articles/event-coverage/2008/12-13-2008-worlds-blog-day-3)
-*   [Worlds Podcast](https://web.archive.org/web/20081215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/30)
+*   [Worlds Podcast](/en/articles/podcasts/2008/12-11-podcasting-from-the-2008-world-championships)

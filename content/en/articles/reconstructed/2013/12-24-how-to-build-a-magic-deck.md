@@ -242,7 +242,7 @@ It's tempting to be a little remiss if you end up playing a perceived weaker thr
 
 Finally, I'd take a look to see if there's anything synergistic you can add. Is there a card that works really well with another card that could fit in this deck? For example, if you notice that your deck is mostly flying creatures, perhaps [Favorable Winds](https://web.archive.org/web/20131224000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Favorable+Winds) is a card you would want to play. 
 
-Curious about how many of each card to play? That can be a pretty tricky part of deck building as well. If you'd like to know more about how many copies of a given card you should play, I wrote about it pretty extensively in [my first article on DailyMTG](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/188). Look for the header "Crunching Numbers" and you'll be right there.
+Curious about how many of each card to play? That can be a pretty tricky part of deck building as well. If you'd like to know more about how many copies of a given card you should play, I wrote about it pretty extensively in [my first article on DailyMTG](/en/articles/feature/2012/03-27-zero-to-sixty). Look for the header "Crunching Numbers" and you'll be right there.
 
 Step #5: Lands, Lands, Lands
 
@@ -266,7 +266,7 @@ Deckspertise
 
 And there you have it: five steps to building a deck. The vast majority of decks I create stem from this exact method. Occasionally, I'll start in another way—beginning with the mana base, most commonly—but otherwise this is the usual process. Hopefully you find it useful on your foray into **Magic** deck building. 
 
-Curious about sideboarding? That's a whole another banana stand. I wrote [an entire article about the intricacies of sideboarding](https://web.archive.org/web/20131224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/222) that you can take a look at to help build up your sideboard. Between this article and that one, you should have all the basic tools you need to construct a tournament-level deck. 
+Curious about sideboarding? That's a whole another banana stand. I wrote [an entire article about the intricacies of sideboarding](/en/articles/reconstructed/2012/11-20-zero-to-sixty-zero-to-fifteen-2) that you can take a look at to help build up your sideboard. Between this article and that one, you should have all the basic tools you need to construct a tournament-level deck. 
 
 And speaking of building tournament-level decks, it's time for the deck-building challenge for two weeks from now:
 

@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[(5) Reid Duke (Mono-Blue Devotion) vs. (2) Ben Stark (Nykthos Red)](https://web.archive.org/web/20131012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm12)
+[(5) Reid Duke (Mono-Blue Devotion) vs. (2) Ben Stark (Nykthos Red)](/en/events/2013/ptths13/round-12-feature-match)
 
 ## Christian Calcano (Esper Control) vs. Patrick Chapin (Orzhov Midrange)
 
-[Kamiel Cornelissen (Mono-Red Devotion) vs. (5) Reid Duke (Mono-Blue Devotion)](https://web.archive.org/web/20131012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm13)
+[Kamiel Cornelissen (Mono-Red Devotion) vs. (5) Reid Duke (Mono-Blue Devotion)](/en/events/2013/ptths13/round-13-feature-match)
 
 * * *
 

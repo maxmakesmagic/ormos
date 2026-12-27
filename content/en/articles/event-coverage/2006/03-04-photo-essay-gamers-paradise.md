@@ -93,6 +93,6 @@ I asked Gabe what a typical day at the beach house was like and he laughed. "Oh 
 
 Now, don't get me wrong. My job at Wizards is ridiculous and I love it. But, listening to these guys talk about the last month they've been enjoying you can't help being a *little* envious. Good friends, lots of **Magic** and gaming, all against the backdrop of gorgeous Hawaii. Sam Gomersall summed it up: "It really doesn't get any better than being in Hawaii on the beach playing **Magic**."
 
-If you haven't yet, make sure to download the video clip from our coverage for even more on what many would consider the ultimate gamer vacation. Look like fun? Get out there, [get Q'ed](https://web.archive.org/web/20060304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/qualifiers) and we'll see you in Prague!
+If you haven't yet, make sure to download the video clip from our coverage for even more on what many would consider the ultimate gamer vacation. Look like fun? Get out there, [get Q'ed](/en/events/2006/prague06/pro-tourprague-06-qualifiers-4) and we'll see you in Prague!
 
 ![](https://i.ormos.uk/db/c4/dbc4c00897e6abd493ad92c7676ffddec35cf106d67623a3660fb9f1572808b1.jpg)

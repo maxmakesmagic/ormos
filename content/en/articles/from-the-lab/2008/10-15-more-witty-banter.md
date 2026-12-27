@@ -88,7 +88,7 @@ render_recovery:
 ---
 *Shortly after completing this week’s From the Lab, Noel suffered a catastrophic computer crash and lost all his work. We can only assume that whatever decks and combos his article contained were so insane that his computer self-destructed rather than unleash them on an unwitting populace.*
 
-*Noel will be back next week, barring further disasters. In the meantime, his article from last week is here for those who missed it, and Doug Beyer’s [Savor the Flavor](https://web.archive.org/web/20081015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/8) and the new [planeswalker comic](/en/articles/arcana/2008/10-15-flight-of-the-white-cat-part-2) are up as normal.*
+*Noel will be back next week, barring further disasters. In the meantime, his article from last week is here for those who missed it, and Doug Beyer’s [Savor the Flavor](/en/articles/savortheflavor/2008/10-15-shards-of-alara-in-italics) and the new [planeswalker comic](/en/articles/arcana/2008/10-15-flight-of-the-white-cat-part-2) are up as normal.*
 
 *–Kelly Digges, **magicthegathering.com** editor*
 

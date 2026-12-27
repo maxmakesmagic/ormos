@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[David Ochoa (Jund) vs. Yuuya Watanabe (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
+[David Ochoa (Jund) vs. Yuuya Watanabe (Jund)](/en/events/2012/ptrtr12/semifinals-battering-the-mirror)
 
 ## Stanislav Cifka (Second Breakfast) vs. Shi Tian Lee (Scapeshift)
 
-[Stanislav Cifka (Second Breakfast) vs. Yuuya Watanabe (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/final)
+[Stanislav Cifka (Second Breakfast) vs. Yuuya Watanabe (Jund)](/en/events/2012/ptrtr12/finals-the-most-important-meal-of-the-day)
 
 * * *
 

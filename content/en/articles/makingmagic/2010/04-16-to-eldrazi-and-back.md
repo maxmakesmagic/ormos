@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Today I'm going to walk through some *Rise of Eldrazi* cards and share design and development stories with you. Development? Isn't this the design column? It is but I have to let you in on a little secret (okay, not exactly a secret since I [told you last week](https://web.archive.org/web/20100416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/86)): I wasn't on the *Rise of Eldrazi* design team, I was on the *Rise of Eldrazi* development team.
+Today I'm going to walk through some *Rise of Eldrazi* cards and share design and development stories with you. Development? Isn't this the design column? It is but I have to let you in on a little secret (okay, not exactly a secret since I [told you last week](/en/articles/feature/2010/04-12-on-the-rise-part-iii)): I wasn't on the *Rise of Eldrazi* design team, I was on the *Rise of Eldrazi* development team.
 
 How did that happen? Well, I wasn't on the *Rise* design team because I was a little swamped with other design teams. For starters, I was designing back-to-back large fall sets (for the trivia buffs out there, I was the second person to do such; Mike Elliott did so with *Urza's Saga* and *Mercadian Masques*) as well as being on the *Worldwake* design team (it was Ken Nagle's first time as a lead, and I'm also on all sets of a designer's first lead, kind of like how your first parachute jump is normally a tandem jump). 
 

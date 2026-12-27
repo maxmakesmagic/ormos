@@ -77,7 +77,7 @@ archive_source:
   sha256: 06d4b84e2e3de8281aa327518c219edfa6c68b1e3bea73851354c4bc201a84bc
 render_recovery: []
 ---
-Magic Weekend 2006 wasn’t just about [U.S. Nationals](https://web.archive.org/web/20060810000000/https://magic.wizards.com/en/events/coverage/cheon-conquers-all-us-nationals) and the [JSS Championships](/en/articles/event-coverage/2006/07-30-jss-championship-round-up-the-magic-weekend-2006); it also played host to side events, a gigantic [Game of the Year](/en/articles/event-coverage/2006/07-30-feature-the-game-of-the-year), and [**Magic** contests](https://web.archive.org/web/20060810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat06/contests) with fabulous, glittering prizes.
+Magic Weekend 2006 wasn’t just about [U.S. Nationals](https://web.archive.org/web/20060810000000/https://magic.wizards.com/en/events/coverage/cheon-conquers-all-us-nationals) and the [JSS Championships](/en/articles/event-coverage/2006/07-30-jss-championship-round-up-the-magic-weekend-2006); it also played host to side events, a gigantic [Game of the Year](/en/articles/event-coverage/2006/07-30-feature-the-game-of-the-year), and [**Magic** contests](/en/events/2006/usnat06/contest-winners-at-magic-weekend) with fabulous, glittering prizes.
 
 Magic Weekend attendees entered the Create Your Own Magic contest in four categories of creative **Magic**-related expression—game design, art, coverage, and fiction. Today we look at the winning fiction entry by Dylan Fay.
 

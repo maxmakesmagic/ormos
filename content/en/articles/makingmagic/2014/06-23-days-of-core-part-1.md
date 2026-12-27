@@ -103,7 +103,7 @@ To me, Max's claim to fame will always be that he was the one person of more tha
 
 **Shawn Main**
 
-Shawn was the one core designer working on the *Magic 2015* design team. Shawn just passed his three-year anniversary working at Wizards and it's clear from watching things like *Conspiracy* that he's clearly hit his stride. I believed strongly when Shawn came in 2nd in the second [Great Designer Search](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/133) that he had a lot of potential, and watching the potential come to fruition has been a joy. There's so much cool stuff Shawn has done that's in the future for all of you that I know I'm going to have a lot more bios to write. *Magic 2015* is another point in the line of his rising star, and as always he did an excellent job.
+Shawn was the one core designer working on the *Magic 2015* design team. Shawn just passed his three-year anniversary working at Wizards and it's clear from watching things like *Conspiracy* that he's clearly hit his stride. I believed strongly when Shawn came in 2nd in the second [Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2) that he had a lot of potential, and watching the potential come to fruition has been a joy. There's so much cool stuff Shawn has done that's in the future for all of you that I know I'm going to have a lot more bios to write. *Magic 2015* is another point in the line of his rising star, and as always he did an excellent job.
 
 ![](http://media.wizards.com/images/magic/daily/mm/2014/7hdtdgfasx_mm20140623_helland.jpg)
 
@@ -165,7 +165,7 @@ That is when Aaron came up with an interesting idea.
 
 Art by [Lars Grant-West](https://web.archive.org/web/20140623000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Lars%20Grant-West%22%5D)
 
-Through the years, we've heard a lot about how other game designers have been influenced by *Magic*. It has become the 800-pound gorilla in core gaming and it's hard for people into gaming not to at least get exposed to it. Also, as *Magic* is very good at allowing customizability, it tends to attract game designers because it plays into their love of crafting games. We've heard time and again how *Magic* has directly led to the design of other classic games (such as *Plants vs. Zombies*—which I talk about a bit in [this article](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/209)). One cool new way to breathe new life into the core set would be to go seek out some people who have never designed for *Magic* before and let them make cards. To ensure that we'd get some cool designs, what if that subset of people were famous game designers who play *Magic*?
+Through the years, we've heard a lot about how other game designers have been influenced by *Magic*. It has become the 800-pound gorilla in core gaming and it's hard for people into gaming not to at least get exposed to it. Also, as *Magic* is very good at allowing customizability, it tends to attract game designers because it plays into their love of crafting games. We've heard time and again how *Magic* has directly led to the design of other classic games (such as *Plants vs. Zombies*—which I talk about a bit in [this article](/en/articles/makingmagic/2012/08-20-piggybacking)). One cool new way to breathe new life into the core set would be to go seek out some people who have never designed for *Magic* before and let them make cards. To ensure that we'd get some cool designs, what if that subset of people were famous game designers who play *Magic*?
 
 Now, tracking down which game designers played *Magic* and who would be interested in designing cards (and were able to and had the time) was a lengthy and complex process. In the end, we found fourteen outside designers able to design cards. But fourteen seemed like a strange number. Luckily, while this promotion was happening, so too was a different one.
 
@@ -187,7 +187,7 @@ When we started, we made some bold predictions, most of which ended up coming tr
 
 ![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_51so6asngq.png)
 
-It took most of a year, but, piece by piece, [you all designed](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/267ymtc) Waste Not, a pretty cool card.
+It took most of a year, but, piece by piece, [you all designed](/en/articles/feature/2013/09-30-you-made-the-card) Waste Not, a pretty cool card.
 
 Not Quite Done
 

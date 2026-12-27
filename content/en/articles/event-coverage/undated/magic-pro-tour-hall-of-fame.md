@@ -46,7 +46,7 @@ The players were inducted into the Hall of Fame at a special ceremony at Pro Tou
 
 Take a trip into **Magic**'s history by reading the player profiles of each classes, including biographies, career highlights and statistics, famous decklists and video from past Pro Tours and Worlds.
 
-*   [**Introducing the 2013 Hall of Fame Class**](https://web.archive.org/web/20171123165925/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/twtw/258)
+*   [**Introducing the 2013 Hall of Fame Class**](/en/articles/theweekthatwas/2013/08-02-introducing-the-2013-hall-of-fame-class)
 *   [**Join the #mtghof conversation on Twitter!**](https://twitter.com/search?q=%23mtghof)
 
 <table><tbody><tr><td><a href="https://web.archive.org/web/20171123165925/https://magic.wizards.com/en/articles/archive/event-coverage/2005-06-09"><img src="https://i.ormos.uk/68/4c/684c1c709489f3539b74e89a6ac514f221dd6b5bca6c3398684913cbf8480d24.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20171123165925/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-1"><img src="https://i.ormos.uk/61/c8/61c81ba11d303b0f7a1e54b79caad190d5bdc61ace0758306d6426df11dc8c18.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20171123165925/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22"><img src="https://i.ormos.uk/7f/48/7f482a0d9bf03d577d0baa668944384b19d97257a61fcb72117081453d4c104a.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20171123165925/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-0"><img src="https://i.ormos.uk/dc/d5/dcd5a5e7a842ed354c903e2aadb3f2587622754b040736c28b0237f7ee0cd828.jpg"></a></td>&#10;		</tr></tbody></table>

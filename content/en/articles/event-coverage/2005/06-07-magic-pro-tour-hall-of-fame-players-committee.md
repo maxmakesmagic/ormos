@@ -44,7 +44,7 @@ archive_source:
   sha256: 62a2240ada164ed1e6fbec9613dc20327047736b262e26602b6ae4fe9891dc16
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/e4/6f/e46fbe7d63fe05460e2ffee9f69814cf7b5ac5976218b0414517baa9cbdca257.jpg)](https://web.archive.org/web/20050607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/e4/6f/e46fbe7d63fe05460e2ffee9f69814cf7b5ac5976218b0414517baa9cbdca257.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the members of the 2013 Hall of Fame Players Committee, which is made up of all players with at least 100 lifetime Pro Points as of May 19, 2013 who confirmed participation in the Hall of Fame voting process.
 

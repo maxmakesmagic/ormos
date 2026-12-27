@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/fa/83/fa8340880fa98d498f338b824670c891e48fa9c053f3641088349ffc6526bdae.jpg)
 
-**BLOG ARCHIVE** - [Friday](https://web.archive.org/web/20050812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat05/blog1) | Saturday
+**BLOG ARCHIVE** - [Friday](/en/events/2005/usnat05/event-coverage-daily-mtg-magic-the-gathering-2) | Saturday
 
 Popular Magic columnist Brian David-Marshall is roaming the halls of the 2005 U.S. Nationals to bring you all the entertaining stories and tidbits straight from the tournament floor.
 

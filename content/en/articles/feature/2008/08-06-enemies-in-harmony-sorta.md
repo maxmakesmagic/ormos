@@ -149,7 +149,7 @@ Come to PAX in Seattle, come to the Wizards of the Coast booth, and say hello!
 
 I'd been looking for an opportunity to share this, and this seems like a great one.
 
-*The Seer's Parables* is a real work, Steven, an original epic poem set in the eerie world of Shadowmoor. When we were putting together all the flavor text for *Shadowmoor*, I was excited about the setting's eerie vibe, and I wanted to unify the flavor text of all the *Shadowmoor* and *Eventide* quintuple-hybrid "demigods" with that same creepy-storybook vibe. So I asked creative text workhorse Rei Nakazawa to create something from which I could draw choice quotes. I was always impressed that [the Love Song of Night and Day](https://web.archive.org/web/20080806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/145) was an actual poem by Jenny Scott, and not just a collection of *Mirage* and *Visions* flavor text; I always envisioned that someday, when I was in charge, I would commission a real work like that for a set that I worked on, and then share it later on the web.
+*The Seer's Parables* is a real work, Steven, an original epic poem set in the eerie world of Shadowmoor. When we were putting together all the flavor text for *Shadowmoor*, I was excited about the setting's eerie vibe, and I wanted to unify the flavor text of all the *Shadowmoor* and *Eventide* quintuple-hybrid "demigods" with that same creepy-storybook vibe. So I asked creative text workhorse Rei Nakazawa to create something from which I could draw choice quotes. I was always impressed that [the Love Song of Night and Day](/en/articles/feature/2003/04-14-the-love-song-of-night-and-day) was an actual poem by Jenny Scott, and not just a collection of *Mirage* and *Visions* flavor text; I always envisioned that someday, when I was in charge, I would commission a real work like that for a set that I worked on, and then share it later on the web.
 
 Well, I am in charge now, and so here it is. 
 
@@ -157,4 +157,4 @@ The Seer's Parables take the form of a question-and-answer session between the s
 
 Thanks for the request, Steven.
 
-[Click to read The Seer's Parables!](https://web.archive.org/web/20080806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/db48a)
+[Click to read The Seer's Parables!](/en/articles/savortheflavor/undated/the-seers-parables)

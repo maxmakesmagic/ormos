@@ -107,7 +107,7 @@ Mark likes to invent conversations that happened at Wizards, so here goes:
 
 \*\*click\*\*
 
-So here I am. As I've said in previous articles, some of the writers on this site are Wizards of the Coast “insiders.” They work in Renton, creating the game we all love. Others won some sort of writing lottery in order to discuss **Magic** on a weekly basis. I'm one of the lottery guys. I've visited WotC's offices three times, and although I do work on [names and flavor text](https://web.archive.org/web/20060313000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/288) as a contractor, my insights into **Magic** Design are few.
+So here I am. As I've said in previous articles, some of the writers on this site are Wizards of the Coast “insiders.” They work in Renton, creating the game we all love. Others won some sort of writing lottery in order to discuss **Magic** on a weekly basis. I'm one of the lottery guys. I've visited WotC's offices three times, and although I do work on [names and flavor text](/en/articles/feature/2005/10-10-urban-flavor) as a contractor, my insights into **Magic** Design are few.
 
 Luckily, Mark uses a number of gimmicks in his column that I can borrow for a day. One of my favorites is Topical Blend, where Mark lets you decide what two topics he's going to squish together into a day's worth of tasty reading. The [first time out](/en/articles/makingmagic/2006/01-02-topical-blend-1-to-err-is-human), he talked Design Mistakes and Girls. [Last time](/en/articles/makingmagic/2005/12-12-topical-blend-2), he tackled a Sixth Color of **Magic** and the fact that he's crazy. That second article also left me these handy poll results:
 
@@ -125,4 +125,4 @@ Cards that change controller whenever something specific happens (as with, e.g.,
 
 What do you get when Change-Controller Cards meet Snack Foods?
 
-[CLICK HERE TO FIND OUT!](https://web.archive.org/web/20060313000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm143b)
+[CLICK HERE TO FIND OUT!](/en/articles/makingmagic/2006/03-13-topical-blend-2a-leader-of-the-snack)

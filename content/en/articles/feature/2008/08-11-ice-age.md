@@ -82,7 +82,7 @@ Mechanics introduced in *Ice Age* include:
 
 #### Faqs
 
-*   [Ice Age FAQ](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/faq/iceage)
+*   [Ice Age FAQ](/en/articles/faq/1995/06-01-ice-age-frequently-asked-questions)
 
 (For the Ice Age FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

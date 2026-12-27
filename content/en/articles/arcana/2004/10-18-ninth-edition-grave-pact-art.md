@@ -61,7 +61,7 @@ archive_source:
   sha256: 2a5b9ab205a913bfc4d1a500d497c9d94710734f93e50326a2fbbf506817cebc
 render_recovery: []
 ---
-It's time to see another finished piece of *Ninth Edition* art. You chose Puddnhead's sketch for [Grave Pact](https://web.archive.org/web/20041018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) during the [Selecting *Ninth Edition*](https://web.archive.org/web/20041018000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) promotion. Let's see the final piece!
+It's time to see another finished piece of *Ninth Edition* art. You chose Puddnhead's sketch for [Grave Pact](https://web.archive.org/web/20041018000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's see the final piece!
 
 First, a look back at that sketch:
 

@@ -200,7 +200,7 @@ There are, of course, a few standout cards here and beyond that make the most of
 6.  You have a 14/14 haste-with-trample Beast and eight 9/10 Thrull tokens, at least until the end of the turn.
 7.  What you do with all these fatties is up to you. (**Pro Tip:** Haste. See below.)
 
-I'm pretty sure I'm going to be getting my hands on one at [an *Avacyn Restored* Prerelease event](https://web.archive.org/web/20120410000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/933) so I can slam it into [our deck](https://web.archive.org/web/20120410000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/182)!
+I'm pretty sure I'm going to be getting my hands on one at [an *Avacyn Restored* Prerelease event](/en/articles/arcana/2012/03-21-open-the-helvault) so I can slam it into [our deck](https://web.archive.org/web/20120410000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/182)!
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypergenesis)](https://web.archive.org/web/20120410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis)
 
@@ -220,7 +220,7 @@ Of course, you don't need to look far for things that make a Craterhoof Behemoth
 
 Call a Judge
 
-It's easy to see that Craterhoof Behemoth slides into creature-heavy decks without skipping a beat. What struck me most about our Beast is that I began to consider ways to use it even better. [I've shared my love for *Vanguard* before](https://web.archive.org/web/20120410000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/112), and I realized that it's been some time since we looked at piling up ways to play. With [the new release of *Planechase* (2012 Edition) around the corner](https://web.archive.org/web/20120410000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/848), a refresher in awesome is in order.
+It's easy to see that Craterhoof Behemoth slides into creature-heavy decks without skipping a beat. What struck me most about our Beast is that I began to consider ways to use it even better. [I've shared my love for *Vanguard* before](/en/articles/seriousfun/2010/10-12-van-guarding-in-the-future), and I realized that it's been some time since we looked at piling up ways to play. With [the new release of *Planechase* (2012 Edition) around the corner](/en/articles/arcana/2011/11-23-announcing-planechase-2012-edition), a refresher in awesome is in order.
 
 Yeah, I'm talking about the headache-inducing *Vanguard-Planechase-Archenemy-*Commander option. Let's do this.
 
@@ -271,7 +271,7 @@ If you've had these wonderful ways to play collecting dust, it's time to see how
 
 BEAST MODE
 
-While it's easy to dismiss Craterhoof Behemoth as "just another big, dumb creature," I think there's plenty of things to do with it that will leave opponents smarting. And while it's a little early to foresee how *Avacyn Restored* Limited will look (and certainly the domain of new-to-Wednesdays [Steve Sadin](https://web.archive.org/web/20120410000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/li/189)), I hope I can unlock a "Stalemate Break" achievement by casting our Behemoth fatty.
+While it's easy to dismiss Craterhoof Behemoth as "just another big, dumb creature," I think there's plenty of things to do with it that will leave opponents smarting. And while it's a little early to foresee how *Avacyn Restored* Limited will look (and certainly the domain of new-to-Wednesdays [Steve Sadin](/en/articles/limitedinformation/2012/04-04-underrated-cards-in-dark-ascension-innistrad-limited)), I hope I can unlock a "Stalemate Break" achievement by casting our Behemoth fatty.
 
 Really, who *wouldn't* want to do that?
 

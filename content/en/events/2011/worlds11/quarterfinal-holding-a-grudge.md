@@ -68,11 +68,11 @@ archive_source:
   sha256: a63d792000a7efacdf3fbecf4c5b5a3337a90cb760445bfffde49634c747b458
 render_recovery: []
 ---
-[Richard Bland (Green-White Token Town) vs. Luis Scott-Vargas (Tempered Steel)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf2)
+[Richard Bland (Green-White Token Town) vs. Luis Scott-Vargas (Tempered Steel)](/en/events/2011/worlds11/quarterfinal-nerves-of-steel)
 
 ## Jun'ya Iyanaga (Mono-Red) vs. Josh Utter-Leyton (Tempered Steel)
 
-[Craig Wescoe (Geist Aggro) vs. Conley Woods (Tempered Steel)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf4)
+[Craig Wescoe (Geist Aggro) vs. Conley Woods (Tempered Steel)](/en/events/2011/worlds11/quarterfinal-reinforcements-not-so-timely)
 
 I've covered two feature matches this weekend where Josh Utter-Leyton emerged the victor. But then again, I also covered Grand Prix Kitakyuushu back in 2007, and Jun'ya Iyanaga won that, so as to which player I'm a lucky charm for, we'll just have to wait and see!
 

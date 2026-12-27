@@ -47,7 +47,7 @@ archive_source:
   sha256: ef6831997f90c1b32e490e1aed7edb7729309b613b32adf0e04f73019ac73f82
 render_recovery: []
 ---
-"Man, the cool mat and everything!" said Jimmy McCarthy as he sat down to his feature match against [Grand Prix–Columbus](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpcol07/welcome) finalist Owen Turtenwald.
+"Man, the cool mat and everything!" said Jimmy McCarthy as he sat down to his feature match against [Grand Prix–Columbus](/en/events/2007/gpcol07/hulk-flash-smashes-columbus) finalist Owen Turtenwald.
 
 "Just wait until Goblin Welder gets in there!" the Milwaukee transplant motioned at the fancy red zone in the center of the playmat.
 

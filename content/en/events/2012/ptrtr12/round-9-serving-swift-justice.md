@@ -60,11 +60,11 @@ archive_source:
   sha256: 7af6cce4bac0f754b507bdadf5d1b26b9d7326e27c8f00a22e61ef9670cc169a
 render_recovery: []
 ---
-[Denniz Rachid vs. Makihito Mihara (Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm8)
+[Denniz Rachid vs. Makihito Mihara (Draft)](/en/events/2012/ptrtr12/round-8-scavenging-for-scraps)
 
 ## Paulo Vitor Damo da Rosa vs. Gaudenis Vidugiris (Draft)
 
-[Frank Karsten vs. Jun'ya Iyanaga (Cube Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
+[Frank Karsten vs. Jun'ya Iyanaga (Cube Draft)](/en/events/2012/ptrtr12/round-10-scavengers-assemble)
 
 * * *
 

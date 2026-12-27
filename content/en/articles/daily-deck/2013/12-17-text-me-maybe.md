@@ -70,7 +70,7 @@ Style Matters
 
 Over the last few years, Ramp;D has continually taken a more active role in the design of **Magic Online**. As part of that effort, I put together the **Magic Online** Card Text Style Guide. This document serves as a target to design to when implementing new card sets, improving old cards, and creating new duel scene features. In the past, our approach to card text style was inconsistent. This document will help the design team and the cardset team (the people who code the cards) get on the same page. 
 
-[At the beginning of a previous article](https://web.archive.org/web/20131217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/09292013/loucks) I talked about the philosophy of this document, so you may want to check that out. 
+[At the beginning of a previous article](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros) I talked about the philosophy of this document, so you may want to check that out. 
 
 When I say "card text style" I'm talking about the way our card text is presented. Different styles communicate when new information is added to a card, when information changes, when an ability is lost, the current state of a card, etc. It's also agreed upon that the text on a card does not need to represent literally 100% of the information about that card—we still have tools at our disposal such as the game log, context menus, and tooltips.
 
@@ -103,7 +103,7 @@ Power and toughness is an area where we currently don't do any styling in the Wi
 
 It's much easier to tell which level a [level-up creature](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;text=+%5Blevel%5D+%5Bup%5D) is currently on when the non-levels are in gray text. It's also easier to see that the creature on the left (with a +1/+1 counter on it) has a power/toughness that is different than its printed power/toughness. 
 
-Lastly, the type line is another place we want to communicate text changes. [I talked about the impact this had on Gods and bestow cards in a previous article.](https://web.archive.org/web/20131217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/09292013/loucks) For example, here's [Heliod, God of the Sun](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) in the Wide Beta client when he's not a creature: 
+Lastly, the type line is another place we want to communicate text changes. [I talked about the impact this had on Gods and bestow cards in a previous article.](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros) For example, here's [Heliod, God of the Sun](https://web.archive.org/web/20131217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heliod%2C+God+of+the+Sun) in the Wide Beta client when he's not a creature: 
 
 ![](http://media.wizards.com/images/magic/daily/features/feat278g_heliod.jpg)  
 

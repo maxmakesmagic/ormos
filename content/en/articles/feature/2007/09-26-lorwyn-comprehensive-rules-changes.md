@@ -162,6 +162,6 @@ In other places, "type" has been changed to "kind" (as in "kinds of abilities") 
 **608 Grand Melee**  
  A number of rules within this section were changed, and a number were created, based on the feedback from the Grand Melee event held at GenCon this summer. 
 
-*   Go to [**Normal Oracle Changes**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a2).
+*   Go to [**Normal Oracle Changes**](/en/articles/feature/2007/09-26-lorwyn-oracle-changes).
 
-*   Go to [**The Grand Creature Type Update**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a3).
+*   Go to [**The Grand Creature Type Update**](/en/articles/feature/2007/09-26-the-grand-creature-type-update).

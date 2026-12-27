@@ -68,11 +68,11 @@ archive_source:
   sha256: 31d53bed9601730ec010af3c45966ebb07bf6b2a5c2784297cda21c08a11038e
 render_recovery: []
 ---
-[Mamoru Nagai (Three-Color Wolf Run) vs. Jelger Wiegersma (Delver Spirits)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
+[Mamoru Nagai (Three-Color Wolf Run) vs. Jelger Wiegersma (Delver Spirits)](/en/events/2012/ptdka12/round-14-feature-match-running-rampant)
 
 ## Samuele Estratti (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)
 
-[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)
+[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](/en/events/2012/ptdka12/quarterfinal-on-the-hunt)
 
 Samuele Estratti was virtually unknown outside of Europe when he won Pro Tour Philadelphia just a few months ago. After his win, many players questioned whether that finish was just a fluke, or if Samuele Estratti was going to become a force to be reckoned with.
 

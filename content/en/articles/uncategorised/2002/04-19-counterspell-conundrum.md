@@ -51,7 +51,7 @@ archive_source:
   sha256: 77e00fb42eaf66630682a2469df1e25137dfef07a8be53f2de28e364eadde161
 render_recovery: []
 ---
-I knew I must have stumbled onto an interesting topic when I got to work last Friday morning and I already had thirty-some e-mails in my Inbox responding to one thing or another that I said in my article [“Asking Permission.”](https://web.archive.org/web/20020419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb15) Sixty more emails have come in since then. Anyway, I know I’m supposed to talk about creature enchantments this week, but this other issue is just too pressing. I struck a nerve and that’s too interesting and important to ignore.
+I knew I must have stumbled onto an interesting topic when I got to work last Friday morning and I already had thirty-some e-mails in my Inbox responding to one thing or another that I said in my article [“Asking Permission.”](/en/articles/latestdevelopments/2002/04-12-asking-permission) Sixty more emails have come in since then. Anyway, I know I’m supposed to talk about creature enchantments this week, but this other issue is just too pressing. I struck a nerve and that’s too interesting and important to ignore.
 
 In case you don’t want to reread last week’s column, I’ll summarize the gist of it here. I argued that permission decks and land destruction decks are different in kind. Even though both kinds of decks can put you into “The Lock” where it’s impossible to play any spells, I argued that permission decks create really interesting situations before the game gets to that point. The turns before the blue mage “gains control” are spectacularly interesting, and that makes all the difference.
 

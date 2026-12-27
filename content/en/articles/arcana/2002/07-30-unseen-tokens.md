@@ -117,7 +117,7 @@ render_recovery:
   - Firecat Blitz
   occurrences: 1
 ---
-Art is commissioned for most tokens that are needed for recent sets, and most of that art appears on the [Player Rewards tokens](https://web.archive.org/web/20020730000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/103) given out by the DCI. But not all of it.
+Art is commissioned for most tokens that are needed for recent sets, and most of that art appears on the [Player Rewards tokens](/en/articles/arcana/2002/05-27-player-rewards-tokens) given out by the DCI. But not all of it.
 
 Because ***Magic** Online* needs to physically represent all the tokens in the game, art needs to be created for even the most insignificant tokens. And for some of that art, [***Magic** Online*](https://web.archive.org/web/20110208174103/http://www.wizards.com/Magic/TCG/Article.aspx?x=magic/magiconline) is the only place it appears.
 

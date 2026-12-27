@@ -47,15 +47,15 @@ render_recovery: []
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td></tr><tr><td>Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </td></tr></tbody></table>
 
-*   [North America Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-na)
+*   [North America Qualifiers](/en/events/2006/geneva07/pro-tourgeneva-07-qualifiers)
 *   [European Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-eu)
-*   [United Kingdom and Ireland Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-uk)
+*   [United Kingdom and Ireland Qualifiers](/en/events/2006/geneva07/pro-tour-geneva-07-qualifiers)
 *   [Asia Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-asia)
 *   [Latin America Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-la)
 *   [France Qualifiers](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/qualifiers-france)  
   
 
-*   [Pro Tour-Geneva Invitation List](https://web.archive.org/web/20090603172855/http://www.wizards.com/Default.asp?x=protour/geneva07/invitations)
+*   [Pro Tour-Geneva Invitation List](/en/events/2006/geneva07/2007-pro-tourgeneva)
 
 ### Entry Fee
 

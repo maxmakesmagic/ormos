@@ -154,7 +154,7 @@ My apologies in advance for the sudden shift in topic – I normally don't do tw
 
 ### Into The Aether With Intotheaether
 
-If you need to know why I'm writing part of this article about ***Magic** Online*, see [Jay's article today](https://web.archive.org/web/20050201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm85). Here's the "Untargetable Cowards" deck I started with. It's based in part on the deck of a member in our play group, George Maverick. George normally doesn't come up with anything interesting (and he's used to zingers), but in this case, I thought there was an idea here that Jay could wrestle with. He seemed to enjoy it, which made me happy.
+If you need to know why I'm writing part of this article about ***Magic** Online*, see [Jay's article today](/en/articles/intotheaether/2005/02-01-intotheaether-seriousfun-teamup). Here's the "Untargetable Cowards" deck I started with. It's based in part on the deck of a member in our play group, George Maverick. George normally doesn't come up with anything interesting (and he's used to zingers), but in this case, I thought there was an idea here that Jay could wrestle with. He seemed to enjoy it, which made me happy.
 
 <section class="archive-deck" data-deck id="untargetable_cowards">
 <h2>Untargetable Cowards</h2>

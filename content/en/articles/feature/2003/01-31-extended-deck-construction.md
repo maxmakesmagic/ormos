@@ -54,7 +54,7 @@ render_recovery: []
 ---
 *Updated October 10, 2013*
 
-**Note:** As of October 7, 2013, Wizards of the Coast no longer recognizes Extended as a sanctionable format. Tournament organizers may no longer sanction Extended events and Extended is no longer supported on **Magic Online**. For more information, please see [this announcement](https://web.archive.org/web/20030131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/07222013). 
+**Note:** As of October 7, 2013, Wizards of the Coast no longer recognizes Extended as a sanctionable format. Tournament organizers may no longer sanction Extended events and Extended is no longer supported on **Magic Online**. For more information, please see [this announcement](/en/articles/feature/2013/07-22-retiring-the-extended-format). 
 
 Constructed decks must contain a minimum of sixty cards. There is no maximum deck size; however, you must be able to shuffle your deck with no assistance. If a player wishes to use a sideboard, it must have fifteen or fewer cards.
 

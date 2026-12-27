@@ -118,7 +118,7 @@ http://www.mydome.jp/mydomeosaka/e/
 The structure for Grand Prix—Osaka is modified Swiss-style (50-minute rounds, with the number of rounds determined by the number of participating teams), with the Top 20 teams advancing to the Sunday finals for prizes and invitations. (In the event Grand Prix—Osaka has more than 225 participating teams, the Top 30 teams will advance to Day 2.) On Day 2, there will be 3 Team Rochester Drafts each followed by a Swiss round of competition, to determine the Top 4 teams. After performing another draft, the Top 4 teams will face off in a single elimination round, which will be followed by another draft and single elimination round to determine the Grand Prix—Osaka champion.
 
 **Tournament Byes** (*Byes are not cumulative through the season or year.*)  
- Byes for Grand Prix—Osaka are based on the 2004 World Championship professional standings and DCI ratings as of October 20, 2004. Please refer to the Grand Prix—Osaka [bye list](https://web.archive.org/web/20090604065110/https://www.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/osaka05/byes) for details. Byes may also be earned through a Grand Prix—Osaka Trial tournament.
+ Byes for Grand Prix—Osaka are based on the 2004 World Championship professional standings and DCI ratings as of October 20, 2004. Please refer to the Grand Prix—Osaka [bye list](/en/events/2004/osaka05/grand-prix-osaka-byes) for details. Byes may also be earned through a Grand Prix—Osaka Trial tournament.
 
 **HEAD JUDGE**  
  Akio Sugaya (Level 4/Japan)

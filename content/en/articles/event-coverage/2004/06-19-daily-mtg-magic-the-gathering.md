@@ -303,4 +303,4 @@ Normally Triskelion and Kamahl work together in the deck but Sameer had to use h
 
 The tournament kicked off yesterday at midnight with the first constructed grinder. I knew I had my first blog item when the following interaction occurred between two players facing off in the first round--one somewhat well known and the other a local player trying his luck. The PTQ and GP veteran led of with a classic Ravager Affinity opening of Darksteel Citadel, Welding Jar, and Arcbound Worker and passed the turn. Before drawing a card for his turn his opponent glowered at him through narrowed eyes. He looked like he was trying to bore a hole through the Affinity player and finally he drew his card and dripped acidly, "Somebody here has internet access."
 
-*   [Archive](https://web.archive.org/web/20040619000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat04/blog2): Blog Day 2
+*   [Archive](/en/events/2004/usnat04/event-coverage-daily-mtg-magic-the-gathering): Blog Day 2

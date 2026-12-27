@@ -97,7 +97,7 @@ render_recovery: []
 
 ### March 30, 2005
 
-**Q:** "Whatever happened to the official multiplayer rules, as previewed by Paul Barclay on [July 12 last year](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/220)? He said then that they wouldn’t be finished until September 2004 at the earliest, but it’s now six months after that and I haven’t heard anything further about them."
+**Q:** "Whatever happened to the official multiplayer rules, as previewed by Paul Barclay on [July 12 last year](/en/articles/feature/2004/07-12-multiplayer-rules)? He said then that they wouldn’t be finished until September 2004 at the earliest, but it’s now six months after that and I haven’t heard anything further about them."
 
 **A:** From **John Carter**, **Magic** Rules Manager:
 
@@ -115,7 +115,7 @@ render_recovery: []
 
 **A:** From **Paul Sottosanti**, **Magic** R&D:
 
-"It’s a little known fact that I was actually the model for Matt Cavotta’s painting of [Goblin Piledriver](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) that he briefly referenced in his [recent article](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/252). No, I wasn’t the goblin with the chin rings (I wish)…I’m actually the guy in the middle getting choked to death. It was rather painful to hold that pose for several hours, but well worth it.
+"It’s a little known fact that I was actually the model for Matt Cavotta’s painting of [Goblin Piledriver](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) that he briefly referenced in his [recent article](/en/articles/feature/2005/02-21-the-big-deal-about-little-pictures). No, I wasn’t the goblin with the chin rings (I wish)…I’m actually the guy in the middle getting choked to death. It was rather painful to hold that pose for several hours, but well worth it.
 
 "Okay, that’s not really true. The lead designer of *Mirage* and *Visions*, Joel Mick, can claim the first occurrence of a designer’s face appearing in a **Magic** card. Since [Jalum Tome](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalum+Tome) is named after him (his initials are JLM, which makes Jalum if you try to pronounce it), someone thought it would be cute to fit him into the art of [Jalum Grifter](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalum+Grifter) in *Unglued*. Since then, Richard Garfield has also found himself on the front of a card, with the aptly named [Richard Garfield, Ph.D.](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.) appearing in *Unhinged*.
 
@@ -151,7 +151,7 @@ render_recovery: []
 
 **A:** From **Mark Rosewater**, **Magic** Head Designer:
 
-"As the designer of the card, I can tell you how it happened. The card started as a blue enchantment that made both players play Mental **Magic**. When we were thinking of ideas for Richard's card (we knew we wanted to make a real legend and Richard was the obvious choice) it dawned on me that the Mental **Magic** card was a perfect fit. I changed it to make it only affect the player controlling Richard for flavor reasons. It stayed blue as the original enchantment was blue, and Richard being blue (as he embodies many of the qualities of blue - see '[True Blue](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr84)' if you'd like more detail on blue's philosophy) seemed very natural."
+"As the designer of the card, I can tell you how it happened. The card started as a blue enchantment that made both players play Mental **Magic**. When we were thinking of ideas for Richard's card (we knew we wanted to make a real legend and Richard was the obvious choice) it dawned on me that the Mental **Magic** card was a perfect fit. I changed it to make it only affect the player controlling Richard for flavor reasons. It stayed blue as the original enchantment was blue, and Richard being blue (as he embodies many of the qualities of blue - see '[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)' if you'd like more detail on blue's philosophy) seemed very natural."
 
   
   
@@ -176,7 +176,7 @@ render_recovery: []
 
 **A:** From **Scott Larabee**, DCI Program Manager:
 
-"That's right, we are running an IPA sealed deck tournament at 9:00 am PST April 2nd 2005. No need to buy any product; we'll provide the IPA product & prizes. All you need to do is qualify. In order to get invited, you can play in one of the 'IPA QT' events between 3/24/05 and 3/30/05. Top 4 finishers in each of these events will be invited to the IPA sealed tournament on April 2nd. All the details are [posted here](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article032105). Have fun."
+"That's right, we are running an IPA sealed deck tournament at 9:00 am PST April 2nd 2005. No need to buy any product; we'll provide the IPA product & prizes. All you need to do is qualify. In order to get invited, you can play in one of the 'IPA QT' events between 3/24/05 and 3/30/05. Top 4 finishers in each of these events will be invited to the IPA sealed tournament on April 2nd. All the details are [posted here](/en/articles/magiconline/2005/03-22-magic-online-hosts-invasion-block-sealed-deck-tournament). Have fun."
 
   
 

@@ -133,7 +133,7 @@ The third pack was rather thin for Quentin and he ended up having to play three 
 
 What is 'What If?' Week?  
   
-It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, like Kelly Digges' [feature article](https://web.archive.org/web/20070302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, like Kelly Digges' [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
 
 ### One-and-one-quarter Giant
 

@@ -134,4 +134,4 @@ Vidugiris hadn't given up, deciding to attack with his Resister and see what hap
 
 Fujita 2, Vidugiris 1
 
-[Previous Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm7) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm9)
+[Previous Feature Match](/en/events/2011/ptnag11/round-7-blessed-are-the-souleaters) | [Next Feature Match](/en/events/2011/ptnag11/round-9-from-the-heart)

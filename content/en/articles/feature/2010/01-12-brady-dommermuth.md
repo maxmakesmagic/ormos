@@ -59,8 +59,8 @@ Brady Dommermuth is the senior creative designer and worldbuilding lead for **Ma
 
   
 
-*   [The Fathom Edict](https://web.archive.org/web/20100112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/229)
-*   [Mechanically Inclined](https://web.archive.org/web/20100112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/41b)
+*   [The Fathom Edict](/en/articles/seriousfun/2013/01-09-the-fathom-edict)
+*   [Mechanically Inclined](/en/articles/feature/2009/06-01-mechanically-inclined)
 *   [Path of the Planeswalker 2](https://web.archive.org/web/20100112000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/pathoftheplaneswalker2)
 *   [Path of the Planeswalker](https://web.archive.org/web/20100112000000/http://archive.wizards.com/Magic/Novels/Product.aspx?x=mtg/novels/product/pathoftheplaneswalker)
 

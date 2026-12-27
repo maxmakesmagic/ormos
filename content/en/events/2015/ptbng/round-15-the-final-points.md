@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Tim Rivera vs. Jingwei Zheng](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm14)
+[Tim Rivera vs. Jingwei Zheng](/en/events/2014/ptbng14/round-14-a-flash-bash)
 
 ## Chris Fennell (Storm) vs. Dominik Prosek (Burn)
 
-[Saul Aguado vs. (14) Alexander Hayne](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm16)
+[Saul Aguado vs. (14) Alexander Hayne](/en/events/2014/ptbng14/round-16-one-leg-at-a-time)
 
 When Dominik Prosek and Chris Fennell met at the feature match table, they were sitting down for the most important match of their lifes. Sitting at twelve wins and three losses each, a win would put them at 36 points, one intentional draw away from a coveted Top 8 slot.
 

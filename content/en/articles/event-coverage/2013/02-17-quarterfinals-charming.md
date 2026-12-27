@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Stephan Mann (Jund Midrange) vs. Shahar Shenhar (Gruul Aggro)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm16)
+[Stephan Mann (Jund Midrange) vs. Shahar Shenhar (Gruul Aggro)](/en/events/2013/ptgtc13/round-16-grueling-odds)
 
 ## Joel Larsson (UWR Flash) vs. Gerry Thompson (UWR Flash)
 
-[Eric Froehlich (Saito Zoo) vs. Owen Turtenwald (Jund)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf2)
+[Eric Froehlich (Saito Zoo) vs. Owen Turtenwald (Jund)](/en/events/2013/ptgtc13/quarterfinals-planeswalking-perils)
 
 Before this weekend, if you were to ask players who they thought was the best player without a Pro Tour Top 8, there would be two answers you'd commonly get. The first person to come to mind is Owen Turtenwald, who earned the 2011 Player of the Year title despite not finishing in the Top 8 of a single Pro Tour during the season. He finally managed to break through to a Pro Tour Top 8 this weekend.
 

@@ -107,7 +107,7 @@ Now he shares lifetime Level 3 Players Club status and a Hall of Fame ring with 
 
 Humpherys said that he worked with a great number of people throughout his years on the Pro Tour and wishes to thank all of them for making the Pro Tour a fun place to be. But one name definitely stands out.
 
-"If I had to single out one person it would almost certainly be [Darwin Kastle](https://web.archive.org/web/20061115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hofplayer/dkastle), as he was a constant source of encouragement. We prepared for and ventured to countless events, even before the notion of a Pro Tour existed. He was the only player I worked with through all those years."
+"If I had to single out one person it would almost certainly be [Darwin Kastle](/en/articles/event-coverage/undated/darwin-kastle-magic-pro-tour-hall-of-fame), as he was a constant source of encouragement. We prepared for and ventured to countless events, even before the notion of a Pro Tour existed. He was the only player I worked with through all those years."
 
 ### By Format
 

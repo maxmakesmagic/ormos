@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Standard welcomed *Innistrad* to the premier-event party last weekend at Grand Prix Brisbane, won by Australian star Jeremy Neeman with a Blue-Black Control deck. Check out all Top 32 decklists below and see if anything catches your eye, or dive into a new batch of *Innistrad* Booster Draft decks from Pro Tour Qualifiers!
 
-*   [**Magic Online** *Innistrad* Release Events](https://web.archive.org/web/20111020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10042011c): October 19 - November 2
+*   [**Magic Online** *Innistrad* Release Events](/en/articles/magiconline/2011/10-04-magic-online-innistrad-release-events): October 19 - November 2
 *   [*Innistrad* Game Day](https://web.archive.org/web/20111020000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/gameday-facts): October 29-30
 
 *   **Grand Prix Brisbane (Standard)**

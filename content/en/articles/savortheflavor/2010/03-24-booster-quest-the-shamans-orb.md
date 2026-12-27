@@ -93,7 +93,7 @@ Thankfully, you determine it's no attack—though the minotaur's eyes are franti
 
 Booster Quest!
 
-Hello and welcome to another Booster Quest! This is an adventure game played using the contents of a **Magic** booster as your magical arsenal. If you missed [the first Booster Quest](https://web.archive.org/web/20100324000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/68), this section will give you a run-down of the rules. Or, if you're all set and ready to go, grab a booster and a die, and get rolling on the [first quest](#firstquest)!
+Hello and welcome to another Booster Quest! This is an adventure game played using the contents of a **Magic** booster as your magical arsenal. If you missed [the first Booster Quest](/en/articles/savortheflavor/2009/12-09-booster-quest), this section will give you a run-down of the rules. Or, if you're all set and ready to go, grab a booster and a die, and get rolling on the [first quest](#firstquest)!
 
 You will need:
 
@@ -260,7 +260,7 @@ You have defeated the [Novablast Wurm](https://web.archive.org/web/2010032400000
 
 **Challenge C2: Unmasked!**
 
-Even in your weakened state, you manage enough magic to dispel the illusion magic surrounding the minotaur. The image of the minotaur and his war maul crumbles away, revealing a human woman, [a fierce-looking shaman](https://web.archive.org/web/20100324000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/375) carrying a mystic staff. Rooted in the end of the staff is an orb of amber—this must be the very shaman who came to the kor artificer! 
+Even in your weakened state, you manage enough magic to dispel the illusion magic surrounding the minotaur. The image of the minotaur and his war maul crumbles away, revealing a human woman, [a fierce-looking shaman](/en/articles/arcana/2010/01-29-wallpaper-of-the-week-dragonmaster-outcast) carrying a mystic staff. Rooted in the end of the staff is an orb of amber—this must be the very shaman who came to the kor artificer! 
 
 You accuse her of causing the dragon attack, and her laugh is proud and wicked. She tells you she knew her dragon would bring you out into the open, and she knew the wild goose chase to find *her* would weaken your defenses. Now she gets to fulfill the dream she's had ever since she was a shaman's apprentice: to *kill a planeswalker*. It's a fight to the death.
 

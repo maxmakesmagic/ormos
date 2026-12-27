@@ -100,7 +100,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 *Dissension* is upon us! The best place to get in on the end of *Ravnica* is at your nearest prerelease. It's bound to be a party to shake the Guilds to their core. This week we really get to dig in to the last set of the block, and next week anything in *Dissension* is fair game.
 
-**Q**: [Rakdos Pit Dragon](https://web.archive.org/web/20060422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf89) attacks, and I have no cards in hand. If a card is put into my hand after first strike damage goes on the stack, does he still deal normal combat damage? --David
+**Q**: [Rakdos Pit Dragon](/en/articles/swimmingwithsharks/2006/04-13-over-the-top-a-dissension-card-preview) attacks, and I have no cards in hand. If a card is put into my hand after first strike damage goes on the stack, does he still deal normal combat damage? --David
 
 **A**: Rakdos Pit Dragon (or any creature with double strike) will not deal damage doing the normal combat damage step if it loses double strike before that step begins.
 
@@ -112,7 +112,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **A**: Like questions about [Isochron Scepter](https://web.archive.org/web/20060422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) with Odds/Ends, at least one half qualifies for [Sunforger](https://web.archive.org/web/20060422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunforger)'s ability. You can search for the card because the Odds half is valid, and then as you play the card you'll choose which half is being played.
 
-**Q**: Does [Rakdos the Defiler](https://web.archive.org/web/20060422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/326)'s ability mean there are Demon lands that are permanents? --Gilberto R.
+**Q**: Does [Rakdos the Defiler](/en/articles/feature/2006/04-10-dissension-in-the-ranks)'s ability mean there are Demon lands that are permanents? --Gilberto R.
 
 **A**: Not normally, but it is possible ([Conspiracy](https://web.archive.org/web/20060422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) + [Living Lands](https://web.archive.org/web/20060422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Lands), for example). The important part to remember is that anything that's in play - artifacts, creatures, enchantments, and lands - is a permanent. If all you control is Rakdos and six lands, you'll sacrifice half of those lands when Rakdos attacks.
 

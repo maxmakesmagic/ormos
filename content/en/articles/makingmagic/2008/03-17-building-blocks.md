@@ -102,7 +102,7 @@ OnFriday, March 7, the following image appeared on the front page. (For those of
 
 ![Not clickable this time](https://i.ormos.uk/f4/46/f446b2a1dc030e7aefba01c292e3023f6325b8f4f2bab17ebe3e9f2abfa33be3.jpg)
 
-If you clicked it, it opened another window. Before I show you what that window looked like, I want to mention that this is a preview of *Shadowmoor*. If you are trying to avoid seeing anything about the upcoming set, I suggest you go read the [feature article](https://web.archive.org/web/20080317000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/449) or some other part of the website and come back next week.
+If you clicked it, it opened another window. Before I show you what that window looked like, I want to mention that this is a preview of *Shadowmoor*. If you are trying to avoid seeing anything about the upcoming set, I suggest you go read the [feature article](/en/articles/feature/2008/03-17-magicthegathering-combos-morningtide-edition) or some other part of the website and come back next week.
 
 Everyone remaining ready to see what "opening" the *Shadowmoor* booster revealed? (That is all of you that haven't yet already seen what's inside.) Clickhere.
 
@@ -164,7 +164,7 @@ And that is how our promo pack preview (say that ten times fast) came to be.
 
 ### Finding a Good Mechanic
 
-Let's get back to the topic at hand. Why is hybrid coming back so soon? To answer this question I have to talk a bit about how mechanics work. I have numerous times in my column talked about various spectrums that exist in design (everything from the [linear / modular spectrum](https://web.archive.org/web/20080317000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr92) to the [Vorthos / Melvin spectrum](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) ). Today I am going to introduce a new spectrum that I will call the function / form spectrum. (Why not the form / function spectrum? Because form follows function.) In brief, this spectrum is all about the role the mechanic plays in fleshing out the set or block. Let me begin by examining the ends of each spectrum.
+Let's get back to the topic at hand. Why is hybrid coming back so soon? To answer this question I have to talk a bit about how mechanics work. I have numerous times in my column talked about various spectrums that exist in design (everything from the [linear / modular spectrum](/en/articles/makingmagic/2003/10-06-come-together) to the [Vorthos / Melvin spectrum](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) ). Today I am going to introduce a new spectrum that I will call the function / form spectrum. (Why not the form / function spectrum? Because form follows function.) In brief, this spectrum is all about the role the mechanic plays in fleshing out the set or block. Let me begin by examining the ends of each spectrum.
 
 [![Amoeboid_Changeling](https://i.ormos.uk/c8/2a/c82a43416c8472619c4659926f8fa7bc60ed03d6598cf91e3cdd70fd8a56f9b6.jpg)](https://web.archive.org/web/20080317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amoeboid%2BChangeling)
 

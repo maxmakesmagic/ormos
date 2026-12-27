@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-*Wizards of the Coast is out of the office for the Labor Day holiday, and will return with new content beginning Tuesday, September 5th. In case you missed it, what follows is the article that ran in this slot last week. But, in addition to being Labor Day, this is also the first day of our official *Time Spiral* previews! So, Mark Rosewater has a [new preview card](https://web.archive.org/web/20060904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr244) for you, and Rei Nakazawa has a [preview card and a storyline sneak peek](https://web.archive.org/web/20060904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/357). Enjoy the *Time Spiral* goodness and we'll see you tomorrow!*
+*Wizards of the Coast is out of the office for the Labor Day holiday, and will return with new content beginning Tuesday, September 5th. In case you missed it, what follows is the article that ran in this slot last week. But, in addition to being Labor Day, this is also the first day of our official *Time Spiral* previews! So, Mark Rosewater has a [new preview card](/en/articles/makingmagic/2006/09-04-blast-from-the-past) for you, and Rei Nakazawa has a [preview card and a storyline sneak peek](https://web.archive.org/web/20060904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/357). Enjoy the *Time Spiral* goodness and we'll see you tomorrow!*
 
 *\- Scott Johns, magicthegathering.com Producer*
 

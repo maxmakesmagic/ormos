@@ -54,7 +54,7 @@ render_recovery: []
 ---
 ## Olle Rade vs. (23) Craig Wescoe
 
-[Michael Hetrick vs. Stephen Mann](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm3)
+[Michael Hetrick vs. Stephen Mann](/en/events/2014/ptbng14/round-4-slippery-slopes)
 
 This is one of the best reasons to love European Pro Tours.
 

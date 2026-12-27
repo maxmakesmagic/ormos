@@ -60,11 +60,11 @@ archive_source:
   sha256: 970a5873db9a68f7cf5bf002ca6a1ef4d4c49d0454cd98b22e620be632adb9e4
 render_recovery: []
 ---
-[Antonino De Rosa vs. Conley Woods](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm10)
+[Antonino De Rosa vs. Conley Woods](/en/events/2011/ptphi11/round-10-the-tan-zone)
 
 ## Jon Finkel vs. Yuuya Watanabe (Draft)
 
-[Brian Kibler vs. David Williams](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm12) 
+[Brian Kibler vs. David Williams](/en/events/2011/ptphi11/round-12-one-match-at-a-time) 
 
 When Jon Finkel makes it into a feature match, he always manages to pick the good ones. Yesterday we saw his [Pyromancer Ascension](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) / [Pyromancer's Swath](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Swath) / Storm deck destroy Pat Chapin in two turns during the Modern rounds, and Finkel was back in the feature match arena in the final round of the Draft element of Pro Tour Philadelphia. In case you needed a highlight of Jon Finkel's resume, it included being a former World Champion, multiple Pro Tour and Grand Prix champion, and Player of the Year.
 

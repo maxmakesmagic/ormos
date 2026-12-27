@@ -73,13 +73,13 @@ This was a great week to have a Grand Prix, with eleven events in the last ten y
 
 **February 24-25: 2001 Grand Prix–Cologne**: [Jim Herold defeats Antoine Ruel](https://web.archive.org/web/20090227000000/http://www.wizards.com/sideboard/event.asp?event=gpcol01)
 
-**February 23-24: 2002 Grand Prix–Tampa**: [Sol Malka defeats Jeff Cunningham](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gptam02)
+**February 23-24: 2002 Grand Prix–Tampa**: [Sol Malka defeats Jeff Cunningham](/en/articles/event-coverage/2002/02-23-grand-prix-tampa-coverage)
 
-**February 22-23: 2003 Grand Prix–Boston**: [Brian Kibler defeats Matthew Cory](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpbos03)
+**February 22-23: 2003 Grand Prix–Boston**: [Brian Kibler defeats Matthew Cory](/en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-boston)
 
-**February 22-23: 2003 Grand Prix–Sevilla**: [Anton Jonsson defeats Carlos Romão](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpsev03)
+**February 22-23: 2003 Grand Prix–Sevilla**: [Anton Jonsson defeats Carlos Romão](/en/articles/event-coverage/2003/02-22-live-coverage-of-2003-grand-prix-sevilla)
 
-**February 21-22: 2004 Grand Prix–Madrid**: [Kai Budde defeats Bernardo Da Costa Cabral](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpmad04)
+**February 21-22: 2004 Grand Prix–Madrid**: [Kai Budde defeats Bernardo Da Costa Cabral](/en/articles/event-coverage/2004/02-21-live-coverage-of-2004-grand-prix-madrid)
 
 **February 26-27: 2005 Grand Prix–Eindhoven**: [Sebastien Roux defeats Rogier Maaten](https://web.archive.org/web/20090227000000/https://magic.wizards.com/en/events/coverage/roux-rules-over-eindhoven)
 

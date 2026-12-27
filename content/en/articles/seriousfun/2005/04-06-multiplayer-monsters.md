@@ -81,7 +81,7 @@ render_recovery: []
 ---
 ## Are you one of these group-play headaches?
 
-Two things led to today's topic. First, my recent adventures on ***Magic** Online* have led me to a wider pool than ever of players and playing styles. Second, Brian David-Marshall asked me to describe an annoying multiplayer **Magic** personality for [his April 1st column](https://web.archive.org/web/20050406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd169) last week.
+Two things led to today's topic. First, my recent adventures on ***Magic** Online* have led me to a wider pool than ever of players and playing styles. Second, Brian David-Marshall asked me to describe an annoying multiplayer **Magic** personality for [his April 1st column](/en/articles/theweekthatwas/2005/04-01-a-look-into-the-future-3) last week.
 
 The two factors converged when I was halfway through a two-page diatribe to Brian about all the things that were getting on my nerves about certain players – and I realized I've been derelict in my duty with the Serious Fun column.
 

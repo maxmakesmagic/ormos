@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Denniz Rachid (White-Green Humans) vs. Naoki Shimizu (Wolves and Angels)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm15)
+[Denniz Rachid (White-Green Humans) vs. Naoki Shimizu (Wolves and Angels)](/en/events/2012/ptavr12/round-15-feature-match-seconds-please)
 
 ## Stanislav Cifka (Reanimator) vs. Naoki Shimizu (Wolves and Angels)
 
-[Joshua Cho (Wolves and Angels) vs. Thomas Holzinger (Wolves and Angels)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf1)
+[Joshua Cho (Wolves and Angels) vs. Thomas Holzinger (Wolves and Angels)](/en/events/2012/ptavr12/quarterfinals-we-didnt-start-the-bonfire)
 
 With only one round to play, I once again found myself sitting in the Feature Match area alongside Naoki Shimizu. Again, with a massive smile on his face, he walked over to me and shook my hand, "Nice to see you again," he said to me. This time, it wasn't an idol he was facing down, as in his earlier match against Jon Finkel, but elimination. This was the "make or break" moment for him and his opponent, Stanislav Cifka. The winner of this match would make Top 8, and the other would have to cheer from the sidelines.
 

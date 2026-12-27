@@ -127,7 +127,7 @@ Chan now gets to create his own **Magic** card, to be included in an upcoming se
 
     *by Event Coverage Staff*
 
-*   [Feature](https://web.archive.org/web/20220808111148/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd297): Formats Announced
+*   [Feature](/en/articles/theweekthatwas/2007/09-14-auctions-cubes-and-winstons-oh-my): Formats Announced
 
     *by Brian David-Marshall*
 

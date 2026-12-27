@@ -89,7 +89,7 @@ The release of *Ice Age* was a special time for me. I had only starting playing 
 
 Although I wasn't able to purchase packs of older sets, I had done my homework and was relatively familiar with the contents of **Magic's** early expansions, including *Arabian Nights* and *Legends*. Because those sets contained all new cards, I was stunned to find out that *Ice Age* was made up of a significant number of reprints! And not just straight word-for-word reissues of old cards with new art, but some cards with the same stats and abilities as old cards but new names, and some watered-down versions of cards I'd heard about from guys at the store.
 
-Further examination bore out what Wizards was trying to do -- allow *Ice Age* to be played by itself. (For more on what Wizards was *really* trying to do, read [Skaff Elias' article](https://web.archive.org/web/20040806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/223).) Many of the repeated cards that were in the set were "staples" of **Magic** by a loose definition of the word, and it just made more sense to include them word-for-word than trying to reinvent the wheel.
+Further examination bore out what Wizards was trying to do -- allow *Ice Age* to be played by itself. (For more on what Wizards was *really* trying to do, read [Skaff Elias' article](/en/articles/feature/2004/08-02-the-dawn-of-magics-ice-age).) Many of the repeated cards that were in the set were "staples" of **Magic** by a loose definition of the word, and it just made more sense to include them word-for-word than trying to reinvent the wheel.
 
 ### Reprints and Large Expansions
 

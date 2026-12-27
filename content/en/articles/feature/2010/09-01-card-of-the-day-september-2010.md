@@ -131,7 +131,7 @@ render_recovery: []
 
 ![Solemn Simulacrum](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)
 
-**[Solemn Simulacrum](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)** – *Mirrodin* rare. When Jens Thoren won the [2002 **Magic** Invitational](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/mi02), the card he designed as his prize was just like its final version. Except that it was called "Forestfolk" ... and it cost ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg). Yeah, R&D made it a bit better.
+**[Solemn Simulacrum](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)** – *Mirrodin* rare. When Jens Thoren won the [2002 **Magic** Invitational](/en/articles/event-coverage/2002/10-18-live-coverage-of-2002-magic-invitational), the card he designed as his prize was just like its final version. Except that it was called "Forestfolk" ... and it cost ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg)![Blue mana](/assets/mana/blue.svg). Yeah, R&D made it a bit better.
 
 ![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
@@ -143,4 +143,4 @@ render_recovery: []
 
 ![Sarpadian Empires, Vol. VII](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarpadian+Empires%2C+Vol.+VII)
 
-***[Sarpadian Empires, Vol. VII](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarpadian+Empires%2C+Vol.+VII)*** – *Time Spiral* rare. The first six volumes of *Sarpadian Empires* are told via the flavor text in *Fallen Empires.* For a complete compilation of the story, check out [this Arcana](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1178)!
+***[Sarpadian Empires, Vol. VII](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarpadian+Empires%2C+Vol.+VII)*** – *Time Spiral* rare. The first six volumes of *Sarpadian Empires* are told via the flavor text in *Fallen Empires.* For a complete compilation of the story, check out [this Arcana](/en/articles/arcana/2006/10-05-the-history-of-the-sarpadian-empires)!

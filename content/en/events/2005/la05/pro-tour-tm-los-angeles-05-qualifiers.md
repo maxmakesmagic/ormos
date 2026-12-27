@@ -53,7 +53,7 @@ archive_source:
   sha256: 100dc45c13980e116807198811ac5c5c8adba7b85c5c47dd66d26a7916c26c6d
 render_recovery: []
 ---
-[](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30)**[North America Qualifiers](https://web.archive.org/web/20090603180651/https://www.wizards.com/Default.asp?x=protour/la05/qualifiers-na)**  
+[](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30)**[North America Qualifiers](/en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers-2)**  
 **[Latin America Qualifiers](https://web.archive.org/web/20090603180651/https://www.wizards.com/Default.asp?x=protour/la05/qualifiers-la)**  
 **[UK and Ireland Qualifiers](https://web.archive.org/web/20090603180651/https://www.wizards.com/Default.asp?x=protour/la05/qualifiers-uk)**  
 **[Asia Qualifiers](https://web.archive.org/web/20051206120100/http://www.wizards.com/default.asp?x=protour/la05/qualifiers-asia&amp;tablesort=1)**  

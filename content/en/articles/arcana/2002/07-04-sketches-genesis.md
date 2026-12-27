@@ -67,7 +67,7 @@ This week's Sketches looks at the *Judgment* rare [Genesis](https://web.archive.
 
 These are the instructions given to the artist:
 
-"This is a green card and should show a jedi in the shape of a centaur made of tree bark. See reference." As [Mark Rosewater has discussed](https://web.archive.org/web/20020704000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr20), the incarnations were called "Jedi" during design.
+"This is a green card and should show a jedi in the shape of a centaur made of tree bark. See reference." As [Mark Rosewater has discussed](/en/articles/makingmagic/2002/05-13-through-the-riftstone), the incarnations were called "Jedi" during design.
 
 ### 2\. Sketch
 

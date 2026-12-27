@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in Venice This information will help you to prepare now to attend in March. Pro Tour-Venice will be held March 20-23, 2003.
 
-*   **[Where and How to Qualify](https://web.archive.org/web/20021029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers)**
+*   **[Where and How to Qualify](/en/events/2002/venice02/2002-pro-tourvenice-qualifiers-6)**
 *   **[Tournament Location](#location)**
 *   **[Hotel information](#hotels)**
 *   **[Mandatory Registration](#reg)**
@@ -72,9 +72,9 @@ Come join Wizards of the Coast for our next Pro Tour stop in Venice This informa
 *   **[Artists](#artists)**
 *   **[Side Events](#sides)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](https://web.archive.org/web/20021029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/invites)**
-*   **[Masters Series and Masters Gateway](https://web.archive.org/web/20021029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/team)**
-*   **[Masters Series and Masters Gateway Invitation List](https://web.archive.org/web/20021029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/veniceinv)**
+*   **[Invitation List](/en/events/2002/venice02/2003-pro-tourvenice-2)**
+*   **[Masters Series and Masters Gateway](/en/events/2002/masters/masters-series-5)**
+*   **[Masters Series and Masters Gateway Invitation List](/en/events/2002/masters/masters-series-6)**
 
 [](http://www.ptvenice.com/)
 
@@ -184,7 +184,7 @@ All event costs are in euros (€).
 
 ### Thursday March 20
 
-<table><tbody><tr><td><b>Time</b></td><td><b>Evt#</b></td><td><b>Cost</b></td><td><b>Event Title</b></td></tr><tr><td>9:00 A.M.</td><td>101</td><td>Free</td><td><b>Masters Series - Venice 2003 Gateway (Invitation ONLY)</b></td></tr><tr><td></td><td colspan="3"><a href="https://web.archive.org/web/20021029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/venice03facts">Format Information</a><br> Top 2 teams advance to the Masters Series-Venice 2003 starting later in the evening. Open to invited players only. [Any team with a DCI team-format Limited rating of 1700 or higher as of the February 4th ratings publish. Any team that placed in the Top 8 at a team-format Grand Prix tournament in the current season. Any team that played on Day 2 at a team-format Pro Tour event in the current season. Any team that played in the previous year's team-format Masters Series event.] See <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> for the invitation list. </td></tr><tr><td>5:00 P.M.</td><td>102</td><td>€15</td><td><b>Pro Tour-Venice &quot;Last Chance&quot; Qualifier</b></td></tr><tr><td></td><td colspan="3">Top 4 Players gain entry to Pro Tour-Venice. Standard Format Registration begins at 4:00 P.M., play begins at 5:00 P.M. </td></tr></tbody></table>
+<table><tbody><tr><td><b>Time</b></td><td><b>Evt#</b></td><td><b>Cost</b></td><td><b>Event Title</b></td></tr><tr><td>9:00 A.M.</td><td>101</td><td>Free</td><td><b>Masters Series - Venice 2003 Gateway (Invitation ONLY)</b></td></tr><tr><td></td><td colspan="3"><a href="/en/events/2002/masters/2003-venice-masters-tournament-format-document">Format Information</a><br> Top 2 teams advance to the Masters Series-Venice 2003 starting later in the evening. Open to invited players only. [Any team with a DCI team-format Limited rating of 1700 or higher as of the February 4th ratings publish. Any team that placed in the Top 8 at a team-format Grand Prix tournament in the current season. Any team that played on Day 2 at a team-format Pro Tour event in the current season. Any team that played in the previous year's team-format Masters Series event.] See <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> for the invitation list. </td></tr><tr><td>5:00 P.M.</td><td>102</td><td>€15</td><td><b>Pro Tour-Venice &quot;Last Chance&quot; Qualifier</b></td></tr><tr><td></td><td colspan="3">Top 4 Players gain entry to Pro Tour-Venice. Standard Format Registration begins at 4:00 P.M., play begins at 5:00 P.M. </td></tr></tbody></table>
 
 ### Friday March 21
 

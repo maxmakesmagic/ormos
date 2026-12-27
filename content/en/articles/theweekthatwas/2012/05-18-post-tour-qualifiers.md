@@ -87,7 +87,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-By the time Alexander Hayne's five Angel tokens flew over to one-shot Gaudenis Vidugiris in Game 5 of the finals of [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120518000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome) I was so emotionally spent I barely had the energy for one more tapas dinner and a final round of *Avacyn Restored* coverage drafts—barely. The potential of every top deck by Hayne made for a white-knuckled adrenaline wave throughout the Top 8. It was a fitting end to the 2011–12 season that has been just as exciting—and almost as tumultuous—as the Hallelujah deck that gave us the final moments of it.
+By the time Alexander Hayne's five Angel tokens flew over to one-shot Gaudenis Vidugiris in Game 5 of the finals of [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) I was so emotionally spent I barely had the energy for one more tapas dinner and a final round of *Avacyn Restored* coverage drafts—barely. The potential of every top deck by Hayne made for a white-knuckled adrenaline wave throughout the Top 8. It was a fitting end to the 2011–12 season that has been just as exciting—and almost as tumultuous—as the Hallelujah deck that gave us the final moments of it.
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw195_hay.jpg)
 

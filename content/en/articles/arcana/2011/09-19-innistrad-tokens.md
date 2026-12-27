@@ -88,6 +88,6 @@ We're going to skip the traditional "meaningless comment after each card image" 
 ![](https://i.ormos.uk/3d/31/3d315880db9a334572b5966860cd21abd32ce9f1204c09dce86a3fe5cf18a55a.jpg)  
 ![](https://i.ormos.uk/9c/39/9c3901da25f39f5d3f055e89981d17d694a864bc4b2bf273fbc58a1cbef0656f.jpg)  
 
-There's another kind of *Innistrad* token, incidentally. If you were lucky enough to be at the [Ascend into Darkness](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/158) party at PAX Prime, you had the opportunity to be made into a custom token card. Here's a sampling of Wizards of the Coast employees in their demonic, vampiric, zombified, or angelic forms.
+There's another kind of *Innistrad* token, incidentally. If you were lucky enough to be at the [Ascend into Darkness](/en/articles/feature/2011/08-29-innistrad-at-pax) party at PAX Prime, you had the opportunity to be made into a custom token card. Here's a sampling of Wizards of the Coast employees in their demonic, vampiric, zombified, or angelic forms.
 
 ![](https://i.ormos.uk/35/fd/35fd7e8bec98d4b0e6c278ecac66a47ece27bc4a54689e7b1fff501b69cfb3f6.jpg)

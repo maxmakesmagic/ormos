@@ -95,7 +95,7 @@ How do you do that? Why, with lots of little green men, of course! It always com
 
 The deck I am talking about is the Beacon of Creation/Blasting Station/Fecundity deck, which I will call Beacon Blaster, even though I am sure it has been named several other things.
 
-“The Ben Seck” played this version in the ***Magic** Online* [Worlds qualifier tournament](https://web.archive.org/web/20041015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ce14) to a high finish:
+“The Ben Seck” played this version in the ***Magic** Online* [Worlds qualifier tournament](/en/articles/onlineandenjoyingit/2004/08-17-mtgo-sets-the-standard) to a high finish:
 
 <section class="archive-deck" data-deck id="ben_seck">
 <h2>Ben Seck</h2>

@@ -135,7 +135,7 @@ Some of the more famous of our fishy friends include:
 
 [Sea Scryer](https://web.archive.org/web/20020206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sea+Scryer): One of blue's few mana-producing creatures, the Scryer saw extensive play during the MirViLite (*Mirage*/*Visions*/*Weatherlight*) round of Pro Tour qualifiers.
 
-[Merfolk Looter](https://web.archive.org/web/20020206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter): Originally printed in *Exodus*, the Looter became a mainstay of many "[Miracle Grow](https://web.archive.org/web/20020206000000/http://archive.wizards.com/default.asp?x=sideboard/strategy/sb20020124b)" decks during the 2002 PTQ's for Osaka.
+[Merfolk Looter](https://web.archive.org/web/20020206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Looter): Originally printed in *Exodus*, the Looter became a mainstay of many "[Miracle Grow](/en/articles/event-coverage/undated/the-evolution-of-miracle-grow)" decks during the 2002 PTQ's for Osaka.
 
 [Galina's Knight](https://web.archive.org/web/20020206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight): The first (of a pair) of multi-colored merfolk, this creature played an integral part of the winning deck at Pro Tour - Tokyo.
 

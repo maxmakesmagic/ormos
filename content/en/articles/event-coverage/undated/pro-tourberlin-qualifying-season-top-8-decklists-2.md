@@ -46,7 +46,7 @@ Get your *Lorwyn/Shadowmoor* Block Constructed deck ready, because tickets to Be
 
 You can test each decklist thanks to our [Sample Hand Generator](https://web.archive.org/web/20220127175352/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/294). Just click on the card fan in the upper right of each decklist and you can see what your opening hand could be, along with mulligans and the first three cards you'd draw.
 
-Decklists will be updated weekly during the PTQ season. The season runs from June 7 to August 31. To find a PTQ near you, [click here](https://web.archive.org/web/20220127175352/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08-qualifiers). [Pro Tour–Berlin](https://web.archive.org/web/20220127175352/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08) is scheduled for October 31-November 2, and the format is Extended.
+Decklists will be updated weekly during the PTQ season. The season runs from June 7 to August 31. To find a PTQ near you, [click here](/en/events/2008/berlin08-qualifiers/pro-tourberlin-2008-qualifiers). [Pro Tour–Berlin](/en/events/2008/berlin08/pro-tourberlin) is scheduled for October 31-November 2, and the format is Extended.
 
 ![Mutavault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
 

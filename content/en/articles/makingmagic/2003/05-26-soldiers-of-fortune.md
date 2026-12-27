@@ -99,7 +99,7 @@ Hello everyone. It's time to test how much you know about soldiers. After each q
 
 One last thing. The point of this quiz is for you to answer the questions without the aid of anything else. Okay, if someone else is in the room, I guess you can ask them, but no looking up databases online or anything. You're on your honor.
 
-*(Note: This article uses technology that may not work in all web browsers. If the answers do not appear for you, you can go [here](https://web.archive.org/web/20030526000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr73b) to see the static version with all the answers revealed.)*
+*(Note: This article uses technology that may not work in all web browsers. If the answers do not appear for you, you can go [here](/en/articles/makingmagic/2003/05-26-soldiers-of-fortune-quiz) to see the static version with all the answers revealed.)*
 
 ### The Quiz
 

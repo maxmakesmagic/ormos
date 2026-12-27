@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Draft Coverage](https://web.archive.org/web/20020630000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/t4draft1)
+[Draft Coverage](/en/events/2002/gpnj02/top-4-draft-lovespell-vs-the-jokas)
 
 ![](https://i.ormos.uk/8a/29/8a290953b2d497d577688fab79af3ee472f0f4c87a9d78af2411114cee755233.jpg)
 

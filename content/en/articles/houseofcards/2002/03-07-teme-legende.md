@@ -82,7 +82,7 @@ In a week dedicated to nostalgia, I turn to theme decks.
 
 Admittedly, I hadn't started playing **Magic** when *Legends* first hit the shelves. When, exactly, I *did* start playing is a bit of a mystery even to me. I think that I bought my first pack during *Ice Age*, entering constructed tournaments much later. In those early years, my wife, friends and I created constructed decks only during our vaunted “theme parties.”
 
-The rules for theme parties Ye Olde Moldenhauer-Salazar Household are fairly straightforward. I first mentioned them during [Nightmare Week](https://web.archive.org/web/20020307000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/jm2), but here's a refresher:
+The rules for theme parties Ye Olde Moldenhauer-Salazar Household are fairly straightforward. I first mentioned them during [Nightmare Week](/en/articles/houseofcards/2002/01-10-giving-you-nightmares), but here's a refresher:
 
 1.  Normal constructed guidelines apply (maximum 4 of each card, 60 card minimum, etc.).
 2.  You can use any card printed for **Magic**, including *Unglued*, *Starter*, and *Portal* cards, although certain cards can be banned or restricted for a particular theme.

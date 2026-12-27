@@ -62,7 +62,7 @@ archive_source:
 render_recovery: []
 ---
 **Rating used**: DCI Limited ratings published November 23rd, 2005  
-**Pro Point Standings Used**: [**Magic the Gathering** Pro Players Club](https://web.archive.org/web/20051215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/playersclub/guidelines). These byes are not represented in the tables following, but are awarded as follows:
+**Pro Point Standings Used**: [**Magic the Gathering** Pro Players Club](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures). These byes are not represented in the tables following, but are awarded as follows:
 
 ***Third-Round Byes***
 

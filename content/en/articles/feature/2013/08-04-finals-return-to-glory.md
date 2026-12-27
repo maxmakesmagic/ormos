@@ -61,7 +61,7 @@ archive_source:
   sha256: e6c41066e52e267bf0eccafb2de31d2f4a001b6069304c8a080429a7762dceed
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2013/wmc13/semifinals-taking-on-goliath)
 
   
 [Team France  

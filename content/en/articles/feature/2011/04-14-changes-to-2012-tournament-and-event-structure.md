@@ -93,4 +93,4 @@ We are also looking at ways of making in-store play more compelling. This has al
 
 We're constantly working to provide players with more meaningful play experiences at all levels around the world. By taking this opportunity to refocus our programs, we're excited to continue developing the right events for the right audiences.
 
-Look for more detailed information for all of these program changes later this year. For further discussion on the changes discussed here, be sure to check out ["The Week That Was"](https://web.archive.org/web/20110414000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/138) on Friday, April 15 (English only).
+Look for more detailed information for all of these program changes later this year. For further discussion on the changes discussed here, be sure to check out ["The Week That Was"](/en/articles/theweekthatwas/2011/04-15-2012-tournament-and-event-structure-q-a) on Friday, April 15 (English only).

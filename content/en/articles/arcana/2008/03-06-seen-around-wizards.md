@@ -85,7 +85,7 @@ render_recovery:
   - Dakkon Blackblade
   occurrences: 1
 ---
-Mark Rosewater's [80,000 Words](https://web.archive.org/web/20090603032428/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr240) gave you a tour of Wizards of the Coast, including a lot of our statuary and decorations. With the whole building to hit, though, he inevitably missed some awesome stuff. To wit… 
+Mark Rosewater's [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words) gave you a tour of Wizards of the Coast, including a lot of our statuary and decorations. With the whole building to hit, though, he inevitably missed some awesome stuff. To wit… 
 
 In the lobby, right next to the shelf with a massive library of Wizards games in multiple languages, stands the majestically backlit Dakkon Blackblade. 
 

@@ -352,7 +352,7 @@ Until then, may you do something interesting enough that people want to ask you 
 
 But Wait, There's More
 
-[Last week](https://web.archive.org/web/20120709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/202), I listed a few jobs here at Wizards for those of my readers who might think it's cool to work on **Magic**. It proved so popular that I've decided to post a few more jobs. Today's two jobs are for web developers. Things you need:
+[Last week](/en/articles/makingmagic/2012/07-02-old-timers), I listed a few jobs here at Wizards for those of my readers who might think it's cool to work on **Magic**. It proved so popular that I've decided to post a few more jobs. Today's two jobs are for web developers. Things you need:
 
 > *   Knowledge of HTML
 > *   Knowledge of CSS

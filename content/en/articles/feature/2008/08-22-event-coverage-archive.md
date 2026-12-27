@@ -63,50 +63,50 @@ render_recovery: []
 [**Magic Online** Community Cup](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/welcome) (August 30-31, 2013)  
   
 **Pro Tour**  
-[Pro Tour *Born of the Gods*](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome) (February 21-23, 2014)  
-[Pro Tour *Theros*](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) (October 11-13, 2013)  
+[Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) (February 21-23, 2014)  
+[Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) (October 11-13, 2013)  
   
 **Grand Prix**  
-[Montreal](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmon14/welcome) (March 15-16, 2014) – Limited  
-[Buenos Aires](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpba14/welcome) (March 15-16, 2014) – Standard  
-[Richmond](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome) (March 8-9, 2014) – Modern  
-[Barcelona](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbar14/welcome) (March 1-2, 2014) – *Theros/Born of the Gods* Team Sealed Deck  
-[Melbourne](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmel14/welcome) (March 1-2, 2014) – Standard  
+[Montreal](/en/events/2014/gpmon14/fabiano-flies-to-victory-in-montreal) (March 15-16, 2014) – Limited  
+[Buenos Aires](/en/events/2014/gpba14/monlevade-monstrous-in-buenos-aires) (March 15-16, 2014) – Standard  
+[Richmond](/en/events/2014/gprich14/liu-shatters-the-richmond-record) (March 8-9, 2014) – Modern  
+[Barcelona](/en/events/2014/gpbar14/bold-band-of-brothers-best-barcelona) (March 1-2, 2014) – *Theros/Born of the Gods* Team Sealed Deck  
+[Melbourne](/en/events/2014/gpmel14/nam-annihilates-melbourne) (March 1-2, 2014) – Standard  
 [Mexico City](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmex14/welcome) (February 15-16, 2014) – *Born of the Gods/Theros* Sealed/Booster Draft  
-[Paris](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppar14/welcome) (February 15-16, 2014) – Legacy  
-[Vancouver B.C.](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome) (January 25-26, 2014) – Standard  
-[Kuala Lumpur](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkl14/welcome) (January 25-26, 2014) – *Theros* Sealed/Booster Draft  
-[Sacramento](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome) (January 18-19, 2014) – *Theros* Sealed/Booster Draft  
-[Prague](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra14/welcome) (January 11-12, 2014) – Modern  
-[Shizuoka](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpshi13/welcome) (December 21-22, 2013) – Standard  
-[Dallas-Fort Worth](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome) (December 7-8, 2013) – Standard  
-[Vienna](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvie13/welcome) (November 29-December 1, 2013) – Standard  
-[Toronto](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptor13/welcome) (November 29-December 1, 2013) – *Theros* Block Sealed/Booster Draft  
-[Kyoto](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkyo13/welcome) (November 23-24, 2013) – *Theros* Block Team Sealed/Booster Draft  
-[Albuquerque](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpabq13/welcome) (November 23-24, 2013) – Standard  
-[Washington D.C.](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas13/welcome) (November 16-17, 2013) – Legacy Constructed  
-[Valencia](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpval13/welcome) (November 9-10, 2013) – *Theros* Sealed/Booster Draft  
-[Santiago](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsnt13/welcome) (November 2-3, 2013) – Standard  
-[Antwerp](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpant13/welcome) (October 26-27, 2013) – Modern  
-[Louisville](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) (October 19-20, 2013) – Standard  
-[Hong Kong](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphk13/welcome) (October 19-20, 2013) – *Theros* Sealed/Booster Draft  
-[Oklahoma City](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpokc13/welcome) (October 5-6, 2013) – *Theros* Sealed/Booster Draft  
-[Brisbane](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbri13/welcome) (October 5-6, 2013) – Modern  
-[Detroit](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdet13/welcome) (September 14-15, 2013) – Modern  
-[Prague](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppra13/welcome) (August 31-September 1, 2013) – ***Magic** 2014* Sealed/Booster Draft  
-[Oakland](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpoak13/welcome) (August 24-25, 2013) – ***Magic** 2014* Sealed/Booster Draft  
-[Kitakyushu](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkit13/welcome) (August 24-25, 2013) – Standard  
-[Warsaw](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwar13/welcome) (August 10-11, 2013) – Standard  
-[Calgary](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcal13/welcome) (July 26-28, 2013) – Standard  
-[Rimini](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprim13/welcome) (July 26-28, 2013) – ***Magic** 2014* Sealed/Booster Draft  
-[Kansas City](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkc13/welcome) (July 6-7, 2013) – Modern  
-[Miami](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmia13/welcome) (June 29-30, 2013) – Standard  
-[Las Vegas](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome) (June 22-23, 2013) – *Modern Masters* Sealed/Booster Draft  
-[Bangkok](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpban13/welcome) (June 22-23, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
-[Houston](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gphou13/welcome) (June 15-16, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
-[Providence](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppro13/welcome) (June 8-9, 2013) – *Return to Ravnica* Block Team Sealed/Booster Draft  
-[Gothenburg](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpgot13/welcome) (June 8-9, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
-[Guadalajara](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpgua13/welcome) (May 25-26, 2013) – Standard  
+[Paris](/en/events/2014/gppar14/dominguez-dominates-grand-prix-paris) (February 15-16, 2014) – Legacy  
+[Vancouver B.C.](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months) (January 25-26, 2014) – Standard  
+[Kuala Lumpur](/en/events/2014/gpkl14/lis-stars-shine-in-kuala-lumpur) (January 25-26, 2014) – *Theros* Sealed/Booster Draft  
+[Sacramento](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento) (January 18-19, 2014) – *Theros* Sealed/Booster Draft  
+[Prague](/en/events/2013/gppra14/hrvatskas-horvat-crowned-master-of-modern-in-prague) (January 11-12, 2014) – Modern  
+[Shizuoka](/en/events/2013/gpshi13/nakadas-orzhov-army-marches-to-victory) (December 21-22, 2013) – Standard  
+[Dallas-Fort Worth](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth) (December 7-8, 2013) – Standard  
+[Vienna](/en/events/2013/gpvie13/staciwa-wins-grand-prix-vienna) (November 29-December 1, 2013) – Standard  
+[Toronto](/en/events/2013/gptor13/lax-wins-canadas-largest-gp) (November 29-December 1, 2013) – *Theros* Block Sealed/Booster Draft  
+[Kyoto](/en/events/2013/gpkyo13/triple-h-conquers-kyoto) (November 23-24, 2013) – *Theros* Block Team Sealed/Booster Draft  
+[Albuquerque](/en/events/2013/gpabq13/owen-runs-it-back) (November 23-24, 2013) – Standard  
+[Washington D.C.](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c) (November 16-17, 2013) – Legacy Constructed  
+[Valencia](/en/events/2013/gpval13/smarty-marti-vanquishes-valencia) (November 9-10, 2013) – *Theros* Sealed/Booster Draft  
+[Santiago](/en/events/2013/gpsnt13/chilean-navas-shows-off-madcap-skills) (November 2-3, 2013) – Standard  
+[Antwerp](/en/events/2013/gpant13/dickmann-unleashes-twins-in-antwerp) (October 26-27, 2013) – Modern  
+[Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) (October 19-20, 2013) – Standard  
+[Hong Kong](/en/events/2013/gphk13/nakamura-masters-hong-kong) (October 19-20, 2013) – *Theros* Sealed/Booster Draft  
+[Oklahoma City](/en/events/2013/gpokc13/mondon-devoted-to-victory-in-okc) (October 5-6, 2013) – *Theros* Sealed/Booster Draft  
+[Brisbane](/en/events/2013/gpbri13/justin-robb-triumphant-in-brisbane) (October 5-6, 2013) – Modern  
+[Detroit](/en/events/2013/gpdet13/mcclains-pod-plays-cop-in-detroit) (September 14-15, 2013) – Modern  
+[Prague](/en/events/2013/gppra13/anatoly-beats-them-black-and-blue-in-prague) (August 31-September 1, 2013) – ***Magic** 2014* Sealed/Booster Draft  
+[Oakland](/en/events/2013/gpoak13/hes-back-jensen-shows-mastery-in-oakland) (August 24-25, 2013) – ***Magic** 2014* Sealed/Booster Draft  
+[Kitakyushu](/en/events/2013/gpkit13/tans-courage-crushes-kitakyushu) (August 24-25, 2013) – Standard  
+[Warsaw](/en/events/2013/gpwar13/wenzel-wins-in-warsaw) (August 10-11, 2013) – Standard  
+[Calgary](/en/events/2013/gpcal13/hayne-reigns-supreme-in-calgary) (July 26-28, 2013) – Standard  
+[Rimini](/en/events/2013/gprim13/rimini-falls-to-aukenthaler) (July 26-28, 2013) – ***Magic** 2014* Sealed/Booster Draft  
+[Kansas City](/en/events/2013/gpkc13/manfield-is-the-rite-man-for-kansas-city) (July 6-7, 2013) – Modern  
+[Miami](/en/events/2013/gpmia13/duke-draws-blood-in-miami) (June 29-30, 2013) – Standard  
+[Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas) (June 22-23, 2013) – *Modern Masters* Sealed/Booster Draft  
+[Bangkok](/en/events/2013/gpban13/kurniadi-captures-bangkok) (June 22-23, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
+[Houston](/en/events/2013/gphou13/shenhar-punishes-his-enemies-in-houston) (June 15-16, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
+[Providence](/en/events/2013/gppro13/old-friends-new-champions-in-providence) (June 8-9, 2013) – *Return to Ravnica* Block Team Sealed/Booster Draft  
+[Gothenburg](/en/events/2013/gpgot13/christensen-breaks-through-in-gothenburg) (June 8-9, 2013) – *Return to Ravnica* Block Sealed/Booster Draft  
+[Guadalajara](/en/events/2013/gpgua13/martinez-salvages-victory-in-guadalajara) (May 25-26, 2013) – Standard  
 ![](https://i.ormos.uk/02/e3/02e3f0b030426082d72b7d28367a4e467e8252a45386bedfe3a9cac97134c086.jpg)  
 **Championships**  
 [2012 **Magic Online** Championship](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mocs12/welcome) (March 22-23, 2013)  
@@ -117,39 +117,39 @@ render_recovery: []
 [*Return to Ravnica* in Seattle](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/welcome) (October 17-19-21, 2012) – Modern / *Return to Ravnica* Booster Draft  
   
 **Grand Prix**  
-[Portland](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppor13/welcome) (May 11-12, 2013) – Modern  
-[Beijing](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbei13/welcome) (May 11-12, 2013) – *Return to Ravnica* Sealed/Booster Draft  
-[Strasbourg](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpstr13/welcome) (April 13-14, 2013) – Legacy  
-[Pittsburgh](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gppit13/welcome) (March 23-24, 2013) – *Gatecrash* Sealed/Booster Draft  
-[San Diego](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/welcome) (March 16-17, 2013) – Modern  
-[Utrecht](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gputr13/welcome) (March 16-17, 2013) – *Gatecrash* Team Sealed/Booster Draft  
-[Rio de Janeiro](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprio13/welcome) (March 9-10, 2013) – Standard  
-[Verona](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpver13/welcome) (March 9-10, 2013) – Standard  
-[Yokohama](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpyok13/welcome) (March 2-3, 2013) – *Gatecrash* Sealed/Booster Draft  
-[Charlotte](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcha13/welcome) (February 23-24, 2013) – *Gatecrash* Sealed/Booster Draft  
-[Québec City](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpque13/welcome) (February 23-24, 2013) – Standard  
-[London](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplon13/welcome) (February 9-10, 2013) – *Gatecrash* Sealed/Booster Draft  
-[Bilbao](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbil13/welcome) (January 19-20, 2013) – Modern  
-[Sydney](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsyd13/welcome) (January 19-20, 2013) – *Return to Ravnica* Sealed/Booster Draft  
-[Atlantic City](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl13/welcome) (January 12-13, 2013) – Standard  
-[Singapore](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsin13/welcome) (January 12-13, 2013) – *Return to Ravnica* Sealed/Booster Draft  
-[Denver](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpden13/welcome) (January 5-6, 2013) – Legacy  
-[Indianapolis](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpind13/welcome) (December 22-23, 2012) – *Return to Ravnica* Sealed/Booster Draft  
-[Toronto](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptor12/welcome) (December 8-9, 2012) – Modern  
-[Nagoya](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpnag12/welcome) (December 8-9, 2012) – Standard  
-[Lisbon](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplis12/welcome) (December 1-2, 2012) – *Return to Ravnica* Sealed/Booster Draft  
-[San Antonio](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsan12/welcome) (November 24-25, 2012) – Standard  
-[Taipei](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gptai12/welcome) (November 24-25, 2012) – *Return to Ravnica* Sealed/Booster Draft  
-[Charleston](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcha12/welcome) (November 17-18, 2012) – Standard  
-[Bochum](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpboc12/welcome) (November 17-18, 2012) – Standard  
-[Chicago](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpchi12/welcome) (November 10-11, 2012) – Modern  
-[Lyon](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplyo12/welcome) (November 3-4, 2012) – Modern  
-[Auckland](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpauc12/welcome) (November 3-4, 2012) – Standard  
-[Philadelphia](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi12/welcome) (October 27-28, 2012) – *Return to Ravnica* Sealed/Booster Draft  
-[San Jose](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsj12/welcome) (October 8-9, 2012) – *Return to Ravnica* Team Sealed/Booster Draft  
-[Moscow](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmos12/welcome) (September 15-16, 2012) – ***Magic** 2013* Sealed/Booster Draft  
-[Costa Rica](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcr12/welcome) (September 15-16, 2012) – ***Magic** 2013* Sealed/Booster Draft  
-[Boston-Worcester](https://web.archive.org/web/20080822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbos12/welcome) (August 25-26, 2012) – ***Magic** 2013* Sealed/Booster Draft  
+[Portland](/en/events/2013/gppor13/its-pardee-time) (May 11-12, 2013) – Modern  
+[Beijing](/en/events/2013/gpbei13/zhou-brings-back-beijing) (May 11-12, 2013) – *Return to Ravnica* Sealed/Booster Draft  
+[Strasbourg](/en/events/2013/gpstr13/danes-make-their-mark-in-strasbourg) (April 13-14, 2013) – Legacy  
+[Pittsburgh](/en/events/2013/gppit13/parker-makes-proud-return-in-pittsburgh) (March 23-24, 2013) – *Gatecrash* Sealed/Booster Draft  
+[San Diego](/en/events/2013/gpsd13/holiday-serves-eggs-to-gp-san-diego) (March 16-17, 2013) – Modern  
+[Utrecht](/en/events/2013/gputr13/swedes-sweep-grand-prix-utrecht) (March 16-17, 2013) – *Gatecrash* Team Sealed/Booster Draft  
+[Rio de Janeiro](/en/events/2013/gprio13/da-silva-grabs-gold-in-rio) (March 9-10, 2013) – Standard  
+[Verona](/en/events/2013/gpver13/krasnitski-crushes-in-verona) (March 9-10, 2013) – Standard  
+[Yokohama](/en/events/2013/gpyok13/kitayama-makes-opponents-pay-in-yokohama) (March 2-3, 2013) – *Gatecrash* Sealed/Booster Draft  
+[Charlotte](/en/events/2013/gpcha13/skarrens-skarrg-rampage-in-charlotte) (February 23-24, 2013) – *Gatecrash* Sealed/Booster Draft  
+[Québec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city) (February 23-24, 2013) – Standard  
+[London](/en/events/2013/gplon13/simonots-simic-swarm-sweeps-london) (February 9-10, 2013) – *Gatecrash* Sealed/Booster Draft  
+[Bilbao](/en/events/2013/gpbil13/manders-is-modern-man-of-the-moment) (January 19-20, 2013) – Modern  
+[Sydney](/en/events/2013/gpsyd13/zhang-shreds-sydney) (January 19-20, 2013) – *Return to Ravnica* Sealed/Booster Draft  
+[Atlantic City](/en/events/2013/gpatl13/sterns-bant-auras-take-atlantic-city) (January 12-13, 2013) – Standard  
+[Singapore](/en/events/2013/gpsin13/yukuhiro-smashes-singapore) (January 12-13, 2013) – *Return to Ravnica* Sealed/Booster Draft  
+[Denver](/en/events/2013/gpden13/wijaya-slices-through-the-competition) (January 5-6, 2013) – Legacy  
+[Indianapolis](/en/events/2012/gpind13/ben-stark-is-the-grand-prix-indianapolis-2012-champion) (December 22-23, 2012) – *Return to Ravnica* Sealed/Booster Draft  
+[Toronto](/en/events/2012/gptor12/edel-tops-toronto) (December 8-9, 2012) – Modern  
+[Nagoya](/en/events/2012/gpnag12/okitas-glorious-rise-in-nagoya) (December 8-9, 2012) – Standard  
+[Lisbon](/en/events/2012/gplis12/floch-reins-supreme-in-lisbon) (December 1-2, 2012) – *Return to Ravnica* Sealed/Booster Draft  
+[San Antonio](/en/events/2012/gpsan12/lytles-zombies-big-in-texas) (November 24-25, 2012) – Standard  
+[Taipei](/en/events/2012/gptai12/mihara-triumphant-in-taipei) (November 24-25, 2012) – *Return to Ravnica* Sealed/Booster Draft  
+[Charleston](/en/events/2012/gpcha12/bolding-thunders-to-victory-in-charleston) (November 17-18, 2012) – Standard  
+[Bochum](/en/events/2012/gpboc12/juza-repeats-in-bochum) (November 17-18, 2012) – Standard  
+[Chicago](/en/events/2012/gpchi12/jacob-wilson-is-first-in-the-second-city) (November 10-11, 2012) – Modern  
+[Lyon](/en/events/2012/gplyo12/jund-jolts-jeremy-to-the-top) (November 3-4, 2012) – Modern  
+[Auckland](/en/events/2012/gpauc12/macmurdos-opponents-get-their-pineapple-lumps) (November 3-4, 2012) – Standard  
+[Philadelphia](/en/events/2012/gpphi12/nakamura-storms-back-from-0-2-to-take-gp-philadelphia) (October 27-28, 2012) – *Return to Ravnica* Sealed/Booster Draft  
+[San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose) (October 8-9, 2012) – *Return to Ravnica* Team Sealed/Booster Draft  
+[Moscow](/en/events/2012/gpmos12/casadei-crowned-champion-in-moscow) (September 15-16, 2012) – ***Magic** 2013* Sealed/Booster Draft  
+[Costa Rica](/en/events/2012/gpcr12/shuhei-nakamura-trophy-summoner-adept-in-costa-rica) (September 15-16, 2012) – ***Magic** 2013* Sealed/Booster Draft  
+[Boston-Worcester](/en/events/2012/gpbos12/demars-claims-victory-at-boston-worcester) (August 25-26, 2012) – ***Magic** 2013* Sealed/Booster Draft  
 [Shanghai](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsha12/welcome) (July 28-29, 2012) – ***Magic** 2013* Sealed/Booster Draft  
 [Columbus](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpcol12/welcome) (July 21-22, 2012) – Modern  
 [Ghent](https://web.archive.org/web/20080822000000/https://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpgnt12/welcome) (July 21-22, 2012) – Legacy  

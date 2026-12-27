@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Brian Kibler vs. David Williams](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm12)
+[Brian Kibler vs. David Williams](/en/events/2011/ptphi11/round-12-one-match-at-a-time)
 
 ## Jesse Hampton vs. Antoine Maugard
 
-[Joshua Hakakian vs. Brian Demars](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm14)
+[Joshua Hakakian vs. Brian Demars](/en/events/2011/ptphi11/round-14-double-your-fun)
 
 France's Antoine Maugard is riding high at 10-1, playing one of the apparent pillars of the format, Affinity. The Modern banned list takes a heavy swing at Affinity, but even with most of its toys stuck in the box, the deck remains a powerful force capable of explosive starts. Across from Maugard sits Jesse Hampton, who admits he didn't expect to be 9-2. He did very little preparation, trusting instead in the deck handed to him by Travis Woo: Red-Green Twelvepost.
 

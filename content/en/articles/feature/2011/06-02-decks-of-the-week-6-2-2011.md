@@ -69,7 +69,7 @@ N*ew Phyrexia* has spread to **Magic Online**! Release events began this week wi
 *   *New Phyrexia* "Top 8" Swiss Sealed Events (beginning June 3)
 *   *New Phyrexia* Release Events Championship (June 18)
 
-Daily Constructed events have also been firing since last week so we're already seeing the metagame shift in Standard plus lots of early looks at what *New Phyrexia* has done for Block Constructed as we head toward Pro Tour Nagoya next week. For complete information on *New Phyrexia* release events on **Magic Online**, [click here](https://web.archive.org/web/20110602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/05242011e).
+Daily Constructed events have also been firing since last week so we're already seeing the metagame shift in Standard plus lots of early looks at what *New Phyrexia* has done for Block Constructed as we head toward Pro Tour Nagoya next week. For complete information on *New Phyrexia* release events on **Magic Online**, [click here](/en/articles/magiconline/2011/05-24-magic-online-new-phyrexia-release-events).
 
 *   **Grand Prix Providence (Legacy)**
 

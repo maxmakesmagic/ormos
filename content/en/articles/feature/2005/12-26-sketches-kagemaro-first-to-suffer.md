@@ -67,7 +67,7 @@ render_recovery: []
 
 Welcome to another edition of [Sketches](https://web.archive.org/web/20051226000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:)! As you crack open packs at prerelease tournaments this Saturday and/or Sunday, you'll get to stare in person at the amazing art of *Saviors of Kamigawa*. Until then, you'll have to drool at images on magicthegathering.com's previews.
 
-One particularly impressive piece is attached to the ridiculously good *Saviors* creature **Kagemaro, First to Suffer**, [previewed yesterday](https://web.archive.org/web/20051226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr176) in Mark Rosewater's column. Kagemaro also appears on some *Saviors* deck box [packaging](https://web.archive.org/web/20051226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/256). Well, lucky you: today we take a look behind the scenes of the illustration of this bombtastic demon. But first, some background on the artist, Adam Rex.
+One particularly impressive piece is attached to the ridiculously good *Saviors* creature **Kagemaro, First to Suffer**, [previewed yesterday](/en/articles/makingmagic/2005/05-16-the-sunll-come-out-to-maro) in Mark Rosewater's column. Kagemaro also appears on some *Saviors* deck box [packaging](/en/articles/feature/2005/03-21-past-present-future). Well, lucky you: today we take a look behind the scenes of the illustration of this bombtastic demon. But first, some background on the artist, Adam Rex.
 
 ### Artist Portfolio
 
@@ -114,7 +114,7 @@ Here's the card in its final state, as you'll see in booster packs of *Saviors o
 
 ### Johnny Art Quiz answers
 
-Here are the answers to [yesterday's Arcana](https://web.archive.org/web/20051226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/821) about [Johnny, Combo Player](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player):
+Here are the answers to [yesterday's Arcana](/en/articles/arcana/2005/05-16-johnny-art-quiz-2) about [Johnny, Combo Player](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player):
 
 > **A:** [Johnny, Combo Player](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Johnny%2C+Combo+Player) (Yes, the card is pictured in its own art)  
 > **B:** [Mind Over Matter](https://web.archive.org/web/20051226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Over+Matter)  

@@ -72,7 +72,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Brace yourself for a trip to the largest **Magic: The Gathering** tournament of all time at [Grand Prix Las Vegas](https://web.archive.org/web/20130708000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome). Witness the *Modern Masters* Limited format on rare display at a major tournament, meet one of **Magic**'s most morbid illustrators, get personal with some fresh-faced newlyweds, and take in the sights and sounds of a convention hall filled with more than 4,000 **Magic** players. **Magic** pros and newcomers alike attempt to become *Modern Masters* in Walking the Planes Episode #15: "Vegas Baby." 
+Brace yourself for a trip to the largest **Magic: The Gathering** tournament of all time at [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas). Witness the *Modern Masters* Limited format on rare display at a major tournament, meet one of **Magic**'s most morbid illustrators, get personal with some fresh-faced newlyweds, and take in the sights and sounds of a convention hall filled with more than 4,000 **Magic** players. **Magic** pros and newcomers alike attempt to become *Modern Masters* in Walking the Planes Episode #15: "Vegas Baby." 
 
 Follow Walking the Planes on Twitter ([@WalkThePlanes](https://twitter.com/walktheplanes)). 
 

@@ -197,5 +197,5 @@ Robert Dougherty, 3-1
 
   
 
-*   [**Top 8 Decks**](https://web.archive.org/web/20091113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/t8decks)
+*   [**Top 8 Decks**](/en/events/2002/pthou02/2002-pro-tour-houston-top-8-decks)
 *   [**Complete Coverage**](https://web.archive.org/web/20091113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/pthou02)

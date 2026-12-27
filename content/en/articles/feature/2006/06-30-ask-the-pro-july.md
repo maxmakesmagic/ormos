@@ -73,7 +73,7 @@ render_recovery: []
 
 I'm not interested in the people behind me, only the head of the race matters for me. That's the best way I found to stay fully motivated. I'm trying not to be one of these players pleased with themselves, despite the fact that they can still improve a lot. Whenever I reach a goal, I find a new one to pursue. At the moment my goals are as follows:
 
-*   become Pro Player of the Year (I'm [currently second](https://web.archive.org/web/20060630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/poy06), three points away from Yasooka)
+*   become Pro Player of the Year (I'm [currently second](/en/articles/event-coverage/undated/2006-player-of-the-year-race), three points away from Yasooka)
 *   staying [Level 6](https://web.archive.org/web/20060630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/proplayersclub06) (need 12 more Pro Points at two Pro Tours and four Grand Prix)
 *   catching Alex Shvartsman on [lifetime Grand Prix Top 8 list](https://web.archive.org/web/20060630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/standings/top8byplayer) (18-21 at the moment)
 *   playing better **Magic**
@@ -120,7 +120,7 @@ As a **Magic** player I was known as one of the Ruel brothers in the beginning, 
 **Q**: I'm I noticed that there is a Grand Prix and French Nationals on the same day. Which do you plan to attend, and why?  
 -- Trent Turnbull  
 
-**A:** That was a very tough decision, but I'll go to Sweden for [Grand Prix-Malmö](https://web.archive.org/web/20060630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/malmo06/splash). I was pretty upset when I learned that a European GP and my National Championship were on the same weekend. My heart would tell me to go to my National, as it's a tournament I always do well at (8 nationals: 3 top 3, 1 top 8, 4 lose for Top 8 spot), and on which I can meet people I rarely get to see more than once a year. Moreover my birthday is on July 24, so I could have spent it wih friends.
+**A:** That was a very tough decision, but I'll go to Sweden for [Grand Prix-Malmö](/en/events/2006/malmo06/grand-prix-malmo-2). I was pretty upset when I learned that a European GP and my National Championship were on the same weekend. My heart would tell me to go to my National, as it's a tournament I always do well at (8 nationals: 3 top 3, 1 top 8, 4 lose for Top 8 spot), and on which I can meet people I rarely get to see more than once a year. Moreover my birthday is on July 24, so I could have spent it wih friends.
 
 But on the other hand, if I'm aiming at staying a professional, I have to do my best to stay at Level 6 on next season. Nationals gives 1-6 Pro points to Top 3, while a GP gives 1-6 to Top 32. Oh, and by being a Level 6, I receive $500 for showing up, which would be one more reason to go to the GP.
 

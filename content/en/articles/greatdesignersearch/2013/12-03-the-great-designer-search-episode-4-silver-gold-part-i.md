@@ -58,7 +58,7 @@ Then Friday we'll have the second part with the judges' comments and the elimina
 
 ### **CONTINUE PLAYING** or **GAME OVER**
 
-Before we can see this week's submissions though we have to first eliminate three candidates from last week's [Design Challenge (#3 - "Picture This")](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/episode3) Click on the link if you need a refresher on the challenge or the submissions.
+Before we can see this week's submissions though we have to first eliminate three candidates from last week's [Design Challenge (#3 - "Picture This")](/en/articles/greatdesignersearch/2006/11-10-the-great-designer-search-episode-3-picture-this) Click on the link if you need a refresher on the challenge or the submissions.
 
 Before I eliminate anyone, I'd like to stress that the eliminations are very hard to do because the quality level of the work has been so high and I admire how hard all of the candidates have been working. But there's only one internship position so eliminations are a necessary evil. For each candidate click to see whether they are in (**CONTINUE PLAYING**) or out (**GAME OVER**).
 
@@ -156,11 +156,11 @@ Now that we know who the remaining nine applicants are, let's see what they have
 > 
 > On rare design:
 > 
-> [\- "Rare But Well Done" -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr9)
+> [\- "Rare But Well Done" -](/en/articles/makingmagic/2002/02-25-rare-but-well-done)
 > 
 > On grokkability:
 > 
-> [\- "Between a Grok and a Hard Place -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr250)
+> [\- "Between a Grok and a Hard Place -](/en/articles/makingmagic/2006/10-16-between-a-grok-and-a-hard-place)
 > 
 > On multicolor design: (note it's a section in the middle)
 > 
@@ -168,13 +168,13 @@ Now that we know who the remaining nine applicants are, let's see what they have
 > 
 > On Un-card design:
 > 
-> [\- "Putting the Un in Fun" -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr137)
+> [\- "Putting the Un in Fun" -](/en/articles/makingmagic/2004/08-16-putting-the-un-in-fun)
 > 
-> [\- "The Un Starts Now" -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr149)
+> [\- "The Un Starts Now" -](/en/articles/makingmagic/2004/11-08-the-un-starts-now)
 > 
-> [\- "Un and Games" -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr150)
+> [\- "Un and Games" -](/en/articles/makingmagic/2004/11-15-un-and-games)
 > 
-> [\- "Having Un" -](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr151)
+> [\- "Having Un" -](/en/articles/makingmagic/2004/11-22-having-un)
 > 
 > Finally, at the end, you will be able to write one hundred and fifty words about the design of all five cards (or any subset thereof).
 > 

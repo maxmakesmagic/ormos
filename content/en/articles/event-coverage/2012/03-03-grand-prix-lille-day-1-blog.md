@@ -56,7 +56,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-[Top 8 Coverage](/en/articles/event-coverage/undated/parker-perfect) [Day 2 Coverage](https://web.archive.org/web/20120303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplil12/day2) 
+[Top 8 Coverage](/en/articles/event-coverage/undated/parker-perfect) [Day 2 Coverage](/en/events/2012/gplil12/grand-prix-lille-day-2-blog) 
 
 ## EVENT COVERAGE
 

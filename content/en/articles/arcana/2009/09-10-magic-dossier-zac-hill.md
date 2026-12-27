@@ -101,7 +101,7 @@ Playtest stickers. :-(
 
 ### Thing you've worked on that you're most proud of:
 
-Here? Um. A certain Banned/Restricted list meeting whose results are presently classified. In general? Selangor State Right to Information Law, the [Memphis](https://web.archive.org/web/20090910000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/16) Pyramid Arena redevelopment, the [Chatter of the Squirrel](http://www.starcitygames.com/pages/articlefinder.php?keyword=Zac+Hill) series.
+Here? Um. A certain Banned/Restricted list meeting whose results are presently classified. In general? Selangor State Right to Information Law, the [Memphis](/en/articles/feature/2008/12-08-going-to-memphis) Pyramid Arena redevelopment, the [Chatter of the Squirrel](http://www.starcitygames.com/pages/articlefinder.php?keyword=Zac+Hill) series.
 
 ### Other games you currently enjoy playing:
 

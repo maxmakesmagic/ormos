@@ -391,7 +391,7 @@ Subtly, this is one of the key cards that can quietly push Zoo over the top agai
 
 A couple of different players did well with this sort of a Zoo variant—that is, [Woolly Thoctar](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woolly+Thoctar)s and [Negate](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate)s prancing through the clover together like teenagers in love, in a melting pot—but I thought it would be particularly clever to highlight Lucas as a PTQ winner with Zoo ... You know, given how he was basically the first person to play [Thopter Foundry](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thopter+Foundry) + [Sword of the Meek](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+the+Meek) and [Vampire Hexmage](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampire+Hexmage) + [Dark Depths](https://web.archive.org/web/20100304000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) together (at least as far as I know).
 
-Here is a clip from him at [Pro Tour–Austin](https://web.archive.org/web/20100304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome):
+Here is a clip from him at [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory):
 
   
   

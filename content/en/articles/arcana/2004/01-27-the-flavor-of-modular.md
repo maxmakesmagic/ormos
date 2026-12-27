@@ -83,7 +83,7 @@ render_recovery: []
 
 Imagine if you had surging, magical, electric fields instead of elbows.
 
-*Darksteel* introduces the **modular** keyword mechanic, an ability of some artifact creatures to donate +1/+1 counters when they die (see Mark Rosewater's [January 12 column](https://web.archive.org/web/20040127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr106) for a full history of the mechanic). Today's **Magic** Arcana focuses on what, from the creative team's perspective, "really" goes on when a modular creature goes to the graveyard.
+*Darksteel* introduces the **modular** keyword mechanic, an ability of some artifact creatures to donate +1/+1 counters when they die (see Mark Rosewater's [January 12 column](/en/articles/makingmagic/2004/01-12-arcbound-to-happen) for a full history of the mechanic). Today's **Magic** Arcana focuses on what, from the creative team's perspective, "really" goes on when a modular creature goes to the graveyard.
 
 First, note that all the creatures with modular in *Darksteel* are named "Arcbound \_\_\_\_\_\_\_." That gives us a clue to what is going on with these automatons. 
 

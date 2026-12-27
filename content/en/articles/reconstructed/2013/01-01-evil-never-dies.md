@@ -136,7 +136,7 @@ Obzedat is also nearly impossible to race. He can outrace [Thundermaw Hellkite](
 
   
 
-Second of all, Obzedat is nearly impossible to remove. Unless you badly need him to block, sorcery-speed removal is useless against him. In fact, Obzedat was made partially as a card to fight back against the many-color [Sphinx's Revelation](https://web.archive.org/web/20130101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks that were dominating our [FFL](https://web.archive.org/web/20130101000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/80) at the time. 
+Second of all, Obzedat is nearly impossible to remove. Unless you badly need him to block, sorcery-speed removal is useless against him. In fact, Obzedat was made partially as a card to fight back against the many-color [Sphinx's Revelation](https://web.archive.org/web/20130101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks that were dominating our [FFL](/en/articles/latestdevelopments/2010/03-05-welcome-to-the-future-future) at the time. 
 
 Seriously, think about it. How are you going to fight him if he resolves?
 
@@ -152,7 +152,7 @@ All right, so now that we've established Obzedat's power, where do we go from he
 
 Building with Power
 
-This week, I'd like to talk about how to build around singular, powerful cards. I already wrote an article on [building around individual cards](https://web.archive.org/web/20130101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/199), but this case is a little different. When a card is ridiculously powerful, you can win games solely off of riding that card to victory. Even if the support cards for an archetype with that card might be a little weaker, it can be worth playing those cards just so you can maximize an extremely powerful card. 
+This week, I'd like to talk about how to build around singular, powerful cards. I already wrote an article on [building around individual cards](/en/articles/reconstructed/2012/06-12-zero-to-sixty-single-card-strategies), but this case is a little different. When a card is ridiculously powerful, you can win games solely off of riding that card to victory. Even if the support cards for an archetype with that card might be a little weaker, it can be worth playing those cards just so you can maximize an extremely powerful card. 
 
 So, what steps should you take in building a deck around maximizing one specific card?
 

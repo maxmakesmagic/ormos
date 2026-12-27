@@ -65,4 +65,4 @@ render_recovery: []
 
 Thanks for your entry! We have received your information. Winners will hear from us in 7-10 days.
 
-[Pro Tour Charleston information](https://web.archive.org/web/20060524000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/facts)
+[Pro Tour Charleston information](/en/events/2006/charleston06/2006-pro-tourcharleston-2)

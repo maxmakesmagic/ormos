@@ -118,7 +118,7 @@ render_recovery: []
 
 ### March 21, 2003
 
-**Q:** "I was going back over the [info page](https://web.archive.org/web/20030303000000/http://archive.wizards.com/default.asp?x=sideboard/events/mi02) for this year's **Magic** Invitational, and looked at the Invitationalist's cards again. Some of these cards would be really nice to see in a future expansion. Do you ever take a card idea from a non-winner at the Invitational and put it into a set, or does the person need to win next year for us to ever see their card?"  
+**Q:** "I was going back over the [info page](/en/articles/event-coverage/2002/10-18-live-coverage-of-2002-magic-invitational) for this year's **Magic** Invitational, and looked at the Invitationalist's cards again. Some of these cards would be really nice to see in a future expansion. Do you ever take a card idea from a non-winner at the Invitational and put it into a set, or does the person need to win next year for us to ever see their card?"  
  --Eric M. Sorensen
 
 **A:** From **Mark Rosewater**, R&D senior designer:  

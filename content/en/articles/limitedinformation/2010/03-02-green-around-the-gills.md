@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Today we're going to take an in-depth look at [last week](https://web.archive.org/web/20100302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/79)'s bonus exercise. You're playing in Pro Tour–San Diego and you open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
+Today we're going to take an in-depth look at [last week](/en/articles/limitedinformation/2010/02-23-the-true-costs-of-multikicker)'s bonus exercise. You're playing in Pro Tour–San Diego and you open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
 
 ![li79 pack](/flash/632e06b38fd65884bc21a5b4e83833126b1d1ffbf5af74f4ca7ef16487172046)
 

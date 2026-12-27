@@ -164,7 +164,7 @@ Letters of the Week
 A couple of quickies about art today.
 
 > Dear Doug Beyer,  
->  Regarding your article "[Rotation Season](https://web.archive.org/web/20101013000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/110)":
+>  Regarding your article "[Rotation Season](/en/articles/savortheflavor/2010/09-29-rotation-season)":
 > 
 > I love the concept of the Mirrodin vampires, with their blood-processing tubing and their creepy syringe fingers rather than fangs. And I love the art on [Memoricide](https://web.archive.org/web/20101013000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memoricide): the woman is totally gorgeous, creepy, and clearly deadly.
 > 
@@ -215,4 +215,4 @@ The combination of Dave Allsop's amazing creature design and Kev Walker's supers
 
 Next week: forging a future for Mirrodin.
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](https://web.archive.org/web/20101013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10062010e)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

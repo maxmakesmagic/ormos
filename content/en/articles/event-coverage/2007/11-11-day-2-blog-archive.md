@@ -77,7 +77,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20071111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkit07/undefeated): Day 1 Undefeated Decks
+*   [Info](/en/events/2007/gpkit07/day-1-undefeated-decks): Day 1 Undefeated Decks
 
     *by Event Coverage Staff*
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Guillaume Wafo-Tapa (Esper Control) vs. Conley Woods (Black By Popular Demand)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm6)
+[Guillaume Wafo-Tapa (Esper Control) vs. Conley Woods (Black By Popular Demand)](/en/events/2013/ptgtc13/round-6-snapbacks-slaughters-and-combacks)
 
 ## Raphael Levy (Wolf Run Bant) vs. Ben Stark (Esper Control)
 

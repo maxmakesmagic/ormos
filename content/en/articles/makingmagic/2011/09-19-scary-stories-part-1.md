@@ -127,11 +127,11 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Every set I always like to have a column or two to share stories about individual cards or cycles. Usually when it's a set I lead, I have more stories which means this series of stories is going to be a two-parter. As I started to write this I realized I had one small problem: You're just seeing the full set today. To solve this, I am going to tell stories in Part 1 about cards that had already been previewed and then in Part 2 I'll tell stories about the rest of the cards. If this sounds good, read on. If not, perhaps I can interest you in perusing the [complete Card Image Gallery](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/161).
+Every set I always like to have a column or two to share stories about individual cards or cycles. Usually when it's a set I lead, I have more stories which means this series of stories is going to be a two-parter. As I started to write this I realized I had one small problem: You're just seeing the full set today. To solve this, I am going to tell stories in Part 1 about cards that had already been previewed and then in Part 2 I'll tell stories about the rest of the cards. If this sounds good, read on. If not, perhaps I can interest you in perusing the [complete Card Image Gallery](/en/articles/feature/2011/09-19-innistrad-card-image-gallery).
 
 ![](https://i.ormos.uk/ec/72/ec7205ea2d43dfad0e81885cf2837ab6d93ed38b1057fdddf4ef36c326bc2208.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm161_card01b.jpg)
 
-In my [preview article](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/159) when I introduced this card, I talked about how it got created, but I left off an important little factoid. When the design team made the card it created twenty Zombie tokens (and yes, it had flashback—I'm one of a handful of people who had the chance to make forty zombies with the card). We really liked the feel of it just spilling out a crazy number of Zombies.
+In my [preview article](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1) when I introduced this card, I talked about how it got created, but I left off an important little factoid. When the design team made the card it created twenty Zombie tokens (and yes, it had flashback—I'm one of a handful of people who had the chance to make forty zombies with the card). We really liked the feel of it just spilling out a crazy number of Zombies.
 
 The development team realized through playtesting that twenty was too many. Tom LaPille (who was on both the design and development team) came up with the idea of changing it to thirteen, as the number had become a little theme we had thrown in the design. (More on this in a bit.)
 
@@ -205,7 +205,7 @@ This card started out with us trying to make ghost tropes. I liked the idea of a
 
 ![](https://i.ormos.uk/cb/f0/cbf0950620e62abc85750f3c8ae57949ecdb4209b0ce9c90dd5c2e0dee22bdc1.jpg)  
 
-We knew we were going to have monsters in the set so we felt it was important to have monster hunters. To do this though we needed a way to reference the monsters. We toyed with the idea of a monster subtype but we felt it would be weird that vampires and zombies from this set were monsters but not from any previous set. In the end, we decided to just name the monsters. As I [explained two weeks ago](https://web.archive.org/web/20110919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/159), ghosts (or Spirits) were added in as a tribe later so when we first made these cards, monsters were "Vampires, Werewolves, and Zombies." When ghosts were upgraded to a fourth tribe we decided to leave them out, partly because three felt like the right number and partially because half of the ghosts, the white half, were benign.
+We knew we were going to have monsters in the set so we felt it was important to have monster hunters. To do this though we needed a way to reference the monsters. We toyed with the idea of a monster subtype but we felt it would be weird that vampires and zombies from this set were monsters but not from any previous set. In the end, we decided to just name the monsters. As I [explained two weeks ago](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1), ghosts (or Spirits) were added in as a tribe later so when we first made these cards, monsters were "Vampires, Werewolves, and Zombies." When ghosts were upgraded to a fourth tribe we decided to leave them out, partly because three felt like the right number and partially because half of the ghosts, the white half, were benign.
 
 ![](https://i.ormos.uk/6f/e9/6fe9f4be1a678d75ae4f83ebb9ce57ed2b432f3a80d20c7a1918d2ff83c12f4b.jpg)  
   
@@ -283,7 +283,7 @@ This card came about because we were trying to find a way to help the Werewolves
 
 ![](https://i.ormos.uk/0a/f2/0af2999bffaaa7605d0d43c72704d7f421a5d9a5f4ac46097140cfb84f21ed40.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm161_card21b.jpg)
 
-Most of my [teaser clues about *Innistrad*](https://web.archive.org/web/20110919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/157) have been solved, but one still seems to be causing discussion. Which card was inspired by a white *Un-* card? The answer is that Nevermore was inspired by this card:
+Most of my [teaser clues about *Innistrad*](/en/articles/makingmagic/2011/08-22-state-of-design-2011) have been solved, but one still seems to be causing discussion. Which card was inspired by a white *Un-* card? The answer is that Nevermore was inspired by this card:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Look+at+Me%2C+I%27m+the+DCI)](https://web.archive.org/web/20110919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Look+at+Me%2C+I%27m+the+DCI)
 

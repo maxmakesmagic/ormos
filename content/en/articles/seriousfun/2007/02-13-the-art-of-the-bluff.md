@@ -232,7 +232,7 @@ Then there are the guys who have ego. They *hate* being challenged, and if you t
 
 What you need to do *then* is to shrug and say, "Yeah, you could attack me." It's not a bluff per se so much as it is throwing yourself on your opponent's mercy, showing your belly to him and acknowledging that he is, indeed, every bit the Big Man that he thinks he is. Generally, he'll be quietly flattered enough by this that he won't stomp you as hard, splitting his forces to be "fair" (though you'll often still take a hit). 
 
-Then there's the third guy: He can't be bluffed. Generally, he's a novice player who attacks the guy who has nothing, continually making [the Rattlesnake error](https://web.archive.org/web/20070213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf15) and coming in second or third. He's not concerned so much with strategy as he is with affecting the board – he doesn't want to win, he just wants to *do* something, now. And like it or not, you're the person he can do something to.
+Then there's the third guy: He can't be bluffed. Generally, he's a novice player who attacks the guy who has nothing, continually making [the Rattlesnake error](/en/articles/seriousfun/2007/01-02-political-beat) and coming in second or third. He's not concerned so much with strategy as he is with affecting the board – he doesn't want to win, he just wants to *do* something, now. And like it or not, you're the person he can do something to.
 
 Don't bother trying to bluff this guy. Won't work. Just suck it up and deal, and then pound him the first chance you get to show him the error of his ways. 
 

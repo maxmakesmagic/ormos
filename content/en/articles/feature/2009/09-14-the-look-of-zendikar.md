@@ -133,7 +133,7 @@ That was the in-house crew. Richard also had a number of other guys cranking awa
 
 ![](https://i.ormos.uk/dd/79/dd79c30d26699ba396929f979f488bff72d87ea7df4b346b82e15877c0d18fe3.jpg)  
 
-[**... and myself**](https://web.archive.org/web/20090914000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1089) (for when we were absolutely desperate)
+[**... and myself**](/en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis) (for when we were absolutely desperate)
 
 ![](https://i.ormos.uk/31/88/3188a408385eb0e460918203832d0384fdc77365e45ad7e5a9ed31aae9d68ffa.jpg)  
 

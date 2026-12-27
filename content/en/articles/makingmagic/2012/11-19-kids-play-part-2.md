@@ -89,7 +89,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-There are few things in life that change your world view more than being a parent. [Two weeks ago](https://web.archive.org/web/20121119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/220), I started talking about how lessons learned from parenthood have shaped me as a designer. Today is Part 2 of that column. If you haven't read Part 1, I urge you to do so, because I'm writing today's column assuming you have.
+There are few things in life that change your world view more than being a parent. [Two weeks ago](/en/articles/makingmagic/2012/11-05-kids-play-part-1), I started talking about how lessons learned from parenthood have shaped me as a designer. Today is Part 2 of that column. If you haven't read Part 1, I urge you to do so, because I'm writing today's column assuming you have.
 
 *   Lesson #6: You're Going to Make Mistakes
 
@@ -141,7 +141,7 @@ So in *Lorwyn* block, I tried to make up for the mistakes of *Time Spiral* block
 
  
 
-But it was the experiences of designing those two blocks that led me and [Matt Place](https://web.archive.org/web/20121119000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Matt%20Place) to create [New World Order](https://web.archive.org/web/20121119000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/172). While there are numerous factors at play, I believe strongly that New World Order was one of the things that has led to **Magic**'s success of late. By lowering the barrier to entry, we've made it much easier to get new players into the game while keeping the complexity for experienced players at higher rarities. New World Order would never have happened had I not pushed the boundaries in *Time Spiral* and *Lorwyn* blocks. Without those mistakes, the great breakthrough might never have happened.
+But it was the experiences of designing those two blocks that led me and [Matt Place](https://web.archive.org/web/20121119000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Matt%20Place) to create [New World Order](/en/articles/makingmagic/2011/12-05-new-world-order). While there are numerous factors at play, I believe strongly that New World Order was one of the things that has led to **Magic**'s success of late. By lowering the barrier to entry, we've made it much easier to get new players into the game while keeping the complexity for experienced players at higher rarities. New World Order would never have happened had I not pushed the boundaries in *Time Spiral* and *Lorwyn* blocks. Without those mistakes, the great breakthrough might never have happened.
 
 In parenthood, as in design, I am going to make mistakes, but I hope that I become better at both from the lessons learned from making them.
 
@@ -231,7 +231,7 @@ One of the values I was raised with was the importance of education. College was
 
 Throughout elementary school, Rachel always had a single teacher ,so it was very easy to track the homework for each night. We were proactive about making sure that Rachel knew what had to be done each night and ensuring she did it. As such, elementary school went very smoothly.
 
-Last year, Rachel started middle school. (Yes, the same school that I went to speak at [Career Day](https://web.archive.org/web/20121119000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/198).) Middle school is a lot different from elementary school. For starters, you have a different teacher for each class, meaning that following homework is a much more complex endeavor. At first, Lora and I were planning to use the same approach we had in elementary school, but we quickly realized that it was both impractical and detrimental.
+Last year, Rachel started middle school. (Yes, the same school that I went to speak at [Career Day](/en/articles/makingmagic/2012/06-04-how-to-get-your-dream-job).) Middle school is a lot different from elementary school. For starters, you have a different teacher for each class, meaning that following homework is a much more complex endeavor. At first, Lora and I were planning to use the same approach we had in elementary school, but we quickly realized that it was both impractical and detrimental.
 
 You see, when you take a step back, parenting is all about giving your children all the skills they need to be able to function without you. While you will always be their parent, there's going to come a day where they leave home. When that day happens, you no longer are going to have the ability to safeguard them and you will have to rely on all the work you did during their childhood.
 
@@ -283,7 +283,7 @@ I've often joked that development is a science and design is an art. A lot of th
 
 I'm often asked about how I know that I've finished with a set? You could fiddle endlessly, so how do you realize that you're done? The cynic might say the deadline tells you, but having made a lot of sets, I know that there's just a moment when you know everything's in its place.
 
-How do you get there? By letting the set become the thing it wants to be. A little less technical than my "[Nuts & Bolts](https://web.archive.org/web/20121119000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/184)" columns, I know, but much like being a parent, sometimes you just have feel your way through.
+How do you get there? By letting the set become the thing it wants to be. A little less technical than my "[Nuts & Bolts](/en/articles/makingmagic/2012/02-27-nuts-and-bolts-higher-rarities)" columns, I know, but much like being a parent, sometimes you just have feel your way through.
 
 I'm very proud of all my babies, biological and magical. I firmly believe my work in each has helped me better understand the other.
 

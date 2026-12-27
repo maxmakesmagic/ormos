@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Deck Construction: Raw Dogs](https://web.archive.org/web/20020629000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/rawdogs)
+[Deck Construction: Raw Dogs](/en/events/2002/gpnj02/deck-construction-raw-dogs)
 
 If you follow competitive **Magic**, it would be hard not to be familiar with Team Your Move Games. Usually, though, you are thinking of Darwin Kastle, Rob Dougherty and Dave Humpherys. Team yourmovegames.com consists of Dan "Shockboy" O'Brien, Danny Mandel, and Peter Vabulas. As their name implies, these fine young gents play with their more accomplished teammates at the famous Your Move Games in Boston, MA.
 

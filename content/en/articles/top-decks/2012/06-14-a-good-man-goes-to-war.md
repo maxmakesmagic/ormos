@@ -150,7 +150,7 @@ That's quite a bit of preamble to get to this point... but I was trying to *make
 
 ![](https://i.ormos.uk/14/ab/14ab18e9f2c17891e5045ef3b99fe1c9ddc90d686489a928c416ed88eb418977.jpg)  
 
-Cathedral of War is in both **Duels of the Planeswalkers** 2013 and ***Magic** 2013*. So if you go back to [Max McCall's preview of Sublime Archangel](https://web.archive.org/web/20120614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/199) earlier this week, something probably clicks for you... "It's not unusual for her to attack for the full 20."
+Cathedral of War is in both **Duels of the Planeswalkers** 2013 and ***Magic** 2013*. So if you go back to [Max McCall's preview of Sublime Archangel](/en/articles/feature/2012/06-11-duels-of-the-planeswalkers-2013) earlier this week, something probably clicks for you... "It's not unusual for her to attack for the full 20."
 
 ![](http://media.wizards.com/images/magic/daily/td/td199_zs60mzft9p.jpg)
 

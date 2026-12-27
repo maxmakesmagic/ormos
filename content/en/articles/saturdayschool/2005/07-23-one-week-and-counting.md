@@ -128,7 +128,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **A**: The effects from the [Loxodon Warhammer](https://web.archive.org/web/20050723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) aren't copied. Copiable values are an objects normal characteristics plus copy effects (and face-down values if the object is face-down and choices made while playing the object if it's on the stack). Since the Warhammer bonuses aren't copy effects, they're not copied.
 
-**\*Extra\***: In case you haven't been keeping up with the [Countdown to *Ninth Edition*](https://web.archive.org/web/20050723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/272), [Clone](https://web.archive.org/web/20050723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) is back in the *Core Set*, and [Loxodon Warhammer](https://web.archive.org/web/20050723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) introduces equipment to the *Core Set*.
+**\*Extra\***: In case you haven't been keeping up with the [Countdown to *Ninth Edition*](/en/articles/feature/2005/07-04-countdown-to-ninth-edition-2), [Clone](https://web.archive.org/web/20050723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) is back in the *Core Set*, and [Loxodon Warhammer](https://web.archive.org/web/20050723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) introduces equipment to the *Core Set*.
 
 **Q**: What exactly is the difference between damage and combat damage? --Tommy
 

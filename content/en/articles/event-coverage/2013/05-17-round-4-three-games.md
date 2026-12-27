@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Gabriel Nassif (Rakdos) vs. Martin Jůza (Boros)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm2) 
+[Gabriel Nassif (Rakdos) vs. Martin Jůza (Boros)](/en/events/2013/ptdgm13/round-2-riding-the-pike-to-victory) 
 
 ## Ben Stark (Boros Blitz) vs. Gaudenis Vidugiris (Bant Control)
 
-[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm5)
+[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](/en/events/2013/ptdgm13/round-5-a-decade-of-drawing-cards)
 
 * * *
 

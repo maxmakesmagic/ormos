@@ -125,7 +125,7 @@ Arndt Meier, 2-0
 
     *by Rune Horvik*
 
-*   [Day 2 Sideboards](https://web.archive.org/web/20200921133222/http://archive.wizards.com/default.asp?x=sideboard/gpham02/day2sideboards)
+*   [Day 2 Sideboards](/en/events/2002/gpham02/day-2-sideboards)
 
     *by Rune Horvik*
 

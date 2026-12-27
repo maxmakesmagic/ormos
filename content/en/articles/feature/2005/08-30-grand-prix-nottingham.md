@@ -61,7 +61,7 @@ archive_source:
   sha256: 5b641913d9f7b20161a9c7c55382601802b318b1fd3fdaa6ccd703d4078e1369
 render_recovery: []
 ---
-[Side Events Schedule](https://web.archive.org/web/20050830000000/http://www.wizards.com/default.asp?x=grandprix/nottingham05/sideevents)
+[Side Events Schedule](/en/events/2009/nottingham05/grand-prix-nottingham-2005-side-events-schedule)
 
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 

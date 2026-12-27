@@ -162,7 +162,7 @@ Letter(s) of the Week
 A couple of letters this week.
 
 > Dear Doug Beyer,  
->  Regarding your article "[Flavor of the Constellari](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/48)":
+>  Regarding your article "[Flavor of the Constellari](/en/articles/savortheflavor/2009/07-22-flavor-of-the-constellari)":
 > 
 > This is a question about creature subtypes. What are Golems and Constructs? That is, in Magic, what sort of creations count as Golem and which don't?
 > 
@@ -178,7 +178,7 @@ I wanted to include another letter, less to answer it than to give credit to a w
 
 >   
 >  Dear Doug Beyer,  
->  Regarding your article "[A Fresh Coat of Magic Paint](https://web.archive.org/web/20090729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/47)": 
+>  Regarding your article "[A Fresh Coat of Magic Paint](/en/articles/savortheflavor/2009/07-15-a-fresh-coat-of-magic-paint)": 
 > 
 > [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runeclaw+Bear)](https://web.archive.org/web/20090729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Runeclaw+Bear)
 > 

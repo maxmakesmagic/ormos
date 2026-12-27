@@ -60,11 +60,11 @@ archive_source:
   sha256: 1c4756f6319e60a5f6bb892488ef23daff326301ff6422670879609296f1747a
 render_recovery: []
 ---
-[Eric Froehlich (Esper Control) vs. Zvi Mowshowitz (Bant Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm8)
+[Eric Froehlich (Esper Control) vs. Zvi Mowshowitz (Bant Control)](/en/events/2013/ptdgm13/round-8-razor-thin-margins)
 
 ## Eric Froehlich (Golgari) vs. Yuuya Watanabe (Azorius)
 
-[Reid Duke (Dimir) vs. Tomoharu Saito (Rakdos)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm10)
+[Reid Duke (Dimir) vs. Tomoharu Saito (Rakdos)](/en/events/2013/ptdgm13/round-10-stolen-and-consumed-hopes)
 
 * * *
 

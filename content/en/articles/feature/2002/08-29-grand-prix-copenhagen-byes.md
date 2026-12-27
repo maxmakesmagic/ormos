@@ -66,7 +66,7 @@ Byes are based on the following criteria:
 <table><tbody><tr><td><b># of Byes</b></td><td><b>Minimum Rating</b></td><td><b>Minimum Pro Points</b></td>&#10;				</tr><tr><td>3</td><td>2000</td><td>28</td>&#10;				</tr><tr><td>2</td><td>1900</td><td>14</td>&#10;				</tr><tr><td>1</td><td>1800</td><td>7</td>&#10;				</tr></tbody></table>
 
 Rating used: Limited, August 21, 2002  
- Pro Point Standings Used: [2002 World Championships](https://web.archive.org/web/20020829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/0102)
+ Pro Point Standings Used: [2002 World Championships](/en/articles/event-coverage/undated/2001-2002-pro-tour-standings)
 
 To find the number of byes you have for Grand Prix-Copenhagen, go to the appropriate list below (sorted by last name):
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0dd73475e0e6326e05ef58be08abafef2356cabac46c4594d100dfc083258d0c
 render_recovery: []
 ---
-[![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20080806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 A breakdown of the 66 candidates for induction in the 2008 **Magic** Pro Tour Hall of Fame.
 

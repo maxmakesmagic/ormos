@@ -65,7 +65,7 @@ render_recovery: []
 
 *   [North America](https://web.archive.org/web/20070905000000/https://magic.wizards.com/en/articles/archive/pro-tour-kuala-lumpur-qualifier-season-2007-09-05)
 *   [Europe](https://web.archive.org/web/20070905000000/https://magic.wizards.com/en/articles/archive/pro-tour-kuala-lumpur-08-qualifiers-2007-10-11)
-*   [Great Britain and Ireland](https://web.archive.org/web/20070905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/kualalumpur08-uk)
+*   [Great Britain and Ireland](/en/events/2007/kualalumpur08-uk/pro-tour-kuala-lumpur-08-qualifiers)
 *   [Latin America](https://web.archive.org/web/20070905000000/https://magic.wizards.com/en/articles/archive/pro-tour-kuala-lumpur-2008-qualifiers-2007-09-13)
 *   [Asia](https://web.archive.org/web/20211020042147/https://magic.wizards.com/en/articles/archive/pro-tour-kuala-lumpur-08-qualifiers-2007-09-12)
 *   [Japan](https://web.archive.org/web/20070905000000/https://magic.wizards.com/en/node/640791)

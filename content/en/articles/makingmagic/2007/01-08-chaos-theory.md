@@ -85,7 +85,7 @@ archive_source:
   sha256: e98ec8f4c0120e9d94b164563cb0ca6b2f4c3379bc8e7a124dc7b9830384859a
 render_recovery: []
 ---
-Welcometo the first *Planar Chaos* Preview Week! The set is mere weeks away from release, so it’s time to start spilling the goods and give all of you a glimpse of what *Planar Chaos* has to offer. As normal, I will show off a preview card in my column today (and there’s one in [today’s feature](https://web.archive.org/web/20070108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/382) as well), but I’m going to set it up first. I think you’ll find the preview more interesting if you have some understanding of what the set is about (not that the card won’t stand up on its own).
+Welcometo the first *Planar Chaos* Preview Week! The set is mere weeks away from release, so it’s time to start spilling the goods and give all of you a glimpse of what *Planar Chaos* has to offer. As normal, I will show off a preview card in my column today (and there’s one in [today’s feature](/en/articles/feature/2007/01-08-order-and-planar-chaos) as well), but I’m going to set it up first. I think you’ll find the preview more interesting if you have some understanding of what the set is about (not that the card won’t stand up on its own).
 
 ### Creating Chaos
 

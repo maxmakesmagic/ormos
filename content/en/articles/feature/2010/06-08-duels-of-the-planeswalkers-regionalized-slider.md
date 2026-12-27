@@ -61,6 +61,6 @@ archive_source:
   sha256: f9517e07a342638df451067d22eaaae126f6ac7655058180514e47223588dc55
 render_recovery: []
 ---
-[![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/slider/en/tcg_22.jpg)](https://web.archive.org/web/20100608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/riseoftheeldrazibuyaboxpromo) 
+[![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/slider/en/tcg_22.jpg)](/en/articles/event-coverage/2010/04-12-rise-of-the-eldrazi-buy-a-box-promotion) 
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/slider/en/tcg_en01.jpg)](http://www.wotc-direct.com/EN_BE/register)

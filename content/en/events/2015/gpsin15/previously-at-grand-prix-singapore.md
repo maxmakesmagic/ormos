@@ -54,7 +54,7 @@ render_recovery: []
 ---
 This isn't the first time the Grand Prix train has stopped at Singapore station. It's not even the second time. It's also not the third time, or the fourth... ok, ok, I'll spare you the pain of where I was going with that and skip straight to this being the ninth time there's been a *Magic* Grand Prix in Singapore. I'm almost out of fingers here!
 
-The first Grand Prix Singapore was held in December 2000 and was won by Sam Lau. In September 2001 Albertus Law won, and in March 2013 Mikael Polgary took the trophy home to Sweden. In 2005, player attendance surpassed 300 for the first time, and Japan’s [Itaru Ishida](https://web.archive.org/web/20150626000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/01182013b) took home the title. Hall of Famer Raphaël Lévy triumphed in 2007, while Tomoharu Saito took it down in 2009.
+The first Grand Prix Singapore was held in December 2000 and was won by Sam Lau. In September 2001 Albertus Law won, and in March 2013 Mikael Polgary took the trophy home to Sweden. In 2005, player attendance surpassed 300 for the first time, and Japan’s [Itaru Ishida](/en/articles/feature/2013/01-18-in-memoriam-itaru-ishida) took home the title. Hall of Famer Raphaël Lévy triumphed in 2007, while Tomoharu Saito took it down in 2009.
 
 In 2011, attendance almost doubled to 621 players, and Paulo Vitor Damo da Rosa came out on top, helping solidify his spot in the Hall of Fame with his trusty Caw-Blade deck.
 

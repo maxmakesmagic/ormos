@@ -134,7 +134,7 @@ The old days were different. In some ways they were better, in other ways they w
 
 ### Switchin' Gears
 
-A while back in my feature article, [Say My Name](https://web.archive.org/web/20050928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/262), I hinted at a little tidbit that is in *Ravnica*. Now that the pre-release is over and the cat's out of the bag, let's take a look at what it is.
+A while back in my feature article, [Say My Name](/en/articles/feature/2005/04-25-say-my-name), I hinted at a little tidbit that is in *Ravnica*. Now that the pre-release is over and the cat's out of the bag, let's take a look at what it is.
 
 If you did not get a chance to read that article, or you just don't remember what I'm talking about, here are some snippets from “Say My Name” that will clue you in.
 

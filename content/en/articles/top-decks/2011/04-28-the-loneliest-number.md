@@ -98,7 +98,7 @@ Glistener Elf—an Elf that *doesn't even tap for mana*—is going to be a deadl
 
 What's so great about a one-mana spell?
 
-The last time a super-aggressive deck blew away any and all competition... wasn't that long ago. [Remember this](https://web.archive.org/web/20110428000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptams10/welcome)?
+The last time a super-aggressive deck blew away any and all competition... wasn't that long ago. [Remember this](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)?
 
 <section class="archive-deck" data-deck id="paul_rietzls_white_weenie">
 <h2>Paul Rietzl's White Weenie</h2>
@@ -264,7 +264,7 @@ I can totally imagine a spot where some opponents have no defense against the on
 
 ![](http://media.wizards.com/images/magic/daily/td/td140_becker.jpg)
 
-Longtime readers have probably bookmarked an old favorite by YT entitled [The Ten Greatest Battles of All Time](https://web.archive.org/web/20110428000000/http://archive.wizards.com/default.asp?x=sideboard/feature/20020422a). Among the most memorable was a seemingly small Regionals move made by Jon Becker with his own strategic one drop.
+Longtime readers have probably bookmarked an old favorite by YT entitled [The Ten Greatest Battles of All Time](/en/articles/event-coverage/2002/04-22-the-ten-greatest-battles-of-all-time). Among the most memorable was a seemingly small Regionals move made by Jon Becker with his own strategic one drop.
 
 > *\[T\]he matchup was the worst possible for Junk, with Becker somehow able to split the first two games. The opponent had sided in [Scorching Lava](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scorching+Lava), usually there for [Nether Spirit](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nether+Spirit), but equally effective against [Ramosian Sergeant](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ramosian+Sergeant) and that annoying snake, [River Boa](https://web.archive.org/web/20110428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=River+Boa).*
 > 

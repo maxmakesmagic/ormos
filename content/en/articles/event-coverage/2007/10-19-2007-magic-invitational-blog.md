@@ -90,7 +90,7 @@ Catch up on all the action from previous days at the **Magic** Invitational.
 
     *by Tim Willoughby*
 
-*   [Card List](https://web.archive.org/web/20071019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi07/cubelist): Cube Draft
+*   [Card List](/en/events/2007/mi07/cube-draft-card-list): Cube Draft
 
     *by Event Coverage Staff*
 
@@ -172,7 +172,7 @@ Here on Day One of the Magic Invitational 2007, the very first format to be play
 
 All in all there are 720 cards within the card pool for players to draft, from the planeswalkers to [Black Lotus](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus). These have been picked out for their quality in general, and for Limited in particular. The decks that tend to spring from such drafts are typically approaching the quality of a decent Constructed deck—containing hugely powerful cards.
 
-For the full list (and it's a big one) of what's in the Cube, have a look [here](https://web.archive.org/web/20071019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi07/cubelist). It is the undisciplined drafter's downfall. With so many good cards, first picks become very tough, and everyone is tempted to start splashing all over the place. It's not hard to have a good deck, but unfortunately good decks are often just not good enough. While some players, like Rich Hoaen, have been drafting this way for years, there are many who had their first experience of being able to draft moxes last night, in a practice draft run at our hotel. It's been a pretty exciting time.
+For the full list (and it's a big one) of what's in the Cube, have a look [here](/en/events/2007/mi07/cube-draft-card-list). It is the undisciplined drafter's downfall. With so many good cards, first picks become very tough, and everyone is tempted to start splashing all over the place. It's not hard to have a good deck, but unfortunately good decks are often just not good enough. While some players, like Rich Hoaen, have been drafting this way for years, there are many who had their first experience of being able to draft moxes last night, in a practice draft run at our hotel. It's been a pretty exciting time.
 
 Going into Thursday's draft there were some pretty wacky picks. Stephen Menendian had to work out how to choose between [Time Walk](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) and [Dark Confidant](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). It says something that even a dyed-in-the-wool Vintage player went for Bob over the piece of blue power. Craig Jones, who was solidly looking at a white weenie plan, had a bizarre pack 2 where he received [Recurring Nightmare](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare) and [Survival of the Fittest](https://web.archive.org/web/20071019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest) in consecutive packs.
 

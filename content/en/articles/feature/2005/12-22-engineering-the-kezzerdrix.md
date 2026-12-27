@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ***Magicthegathering.com** is running "best of" content during the holidays, and will return with new content January 4, 2006. This Magic Arcana originally ran March 21, 2005.*
 
-From the depths of the **Magic: The Gathering** marketing archives comes another classic **Magic** TV commercial! Last December we showed you [Orgg vs. Bob from Accounting](https://web.archive.org/web/20051222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/704); today we revisit another one.
+From the depths of the **Magic: The Gathering** marketing archives comes another classic **Magic** TV commercial! Last December we showed you [Orgg vs. Bob from Accounting](/en/articles/arcana/2004/12-02-orgg-vs-bob-from-accounting-2); today we revisit another one.
 
 You might have seen this spot that showcases the very special design process that led to the [Kezzerdrix](https://web.archive.org/web/20051222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kezzerdrix) (7.2 MB Zipped MOV). Enjoy.
 

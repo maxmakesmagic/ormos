@@ -54,7 +54,7 @@ render_recovery: []
 ---
 There is a rich history of Magic cards that are related to farming. Cards like [Swords to Plowshares](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) or [Goblin Settler](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Settler) or even one of the original cards: [Farmstead](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farmstead).
 
-In *Born of the Gods* there is [Karametra, God of Harvests](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%2C+God+of+Harvests). I [looked at her](https://web.archive.org/web/20140205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1412) art a few weeks ago, but today I wanted to highlight a fun nugget in another *Born of the Gods* card: [Reap What Is Sown](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+What+Is+Sown).
+In *Born of the Gods* there is [Karametra, God of Harvests](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karametra%2C+God+of+Harvests). I [looked at her](/en/articles/arcana/2014/01-21-karametra-3) art a few weeks ago, but today I wanted to highlight a fun nugget in another *Born of the Gods* card: [Reap What Is Sown](https://web.archive.org/web/20140205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reap+What+Is+Sown).
 
  ![Reap What Is Sown](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reap%20What%20Is%20Sown&options=)
 

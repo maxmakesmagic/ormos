@@ -113,7 +113,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to Fated Week. This week, we are going to be talking about Fate and [the Fated cycle](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%20%5B%22Born%20of%20the%20Gods%22%5Damp;name=%20%5BFated%5D) from *Born of the Gods*. I'll be honest, I wasn't quite sure what to write about when I sat down to make this column. The Fated cycle doesn't exactly have the most elaborate design story. In fact, the design team didn't even make it. Tom LaPille had [his team](https://web.archive.org/web/20140310000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/282) make it during development, so there wasn't a lot of story to tell. But then, something hit me.
+Welcome to Fated Week. This week, we are going to be talking about Fate and [the Fated cycle](https://web.archive.org/web/20140310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=cn+amp;output=spoileramp;method=visualamp;action=advancedamp;set=%20%5B%22Born%20of%20the%20Gods%22%5Damp;name=%20%5BFated%5D) from *Born of the Gods*. I'll be honest, I wasn't quite sure what to write about when I sat down to make this column. The Fated cycle doesn't exactly have the most elaborate design story. In fact, the design team didn't even make it. Tom LaPille had [his team](/en/articles/feature/2014/01-13-devign-inspiration) make it during development, so there wasn't a lot of story to tell. But then, something hit me.
 
 You see, I like to consider myself a historian of the game; that history is not just about the elements around the game, but also the game itself. When I look at the Fated cycle I see a rich history of card design. So today, I thought what I would do is take this cycle and show all the elements of design that led up to it being made. In many ways, this is a history column, but instead of talking about people, I am going to talk about design. Good thing this is the design column.
 
@@ -185,7 +185,7 @@ Third, the mana costs are all lined up so they each require three colored mana. 
 
 Scry
 
-The lengthier version is [here](https://web.archive.org/web/20140310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr124), but I'll give a short synopsis of scry's design. The *Fifth Dawn* design team was myself, Randy Buehler, Greg Marques (who would later work for Wizards but at the time did not—you can read that story [here](https://web.archive.org/web/20140310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr122) ), and Aaron Forsythe. At the time, Aaron ran the **Magic** website and had been brought on the team because we thought it would make for a good series of articles. Aaron quickly proved himself invaluable and was brought onto the Ramp;D **Magic** team, where he would flourish. Of the many accomplishments Aaron had on the *Fifth Dawn* team, the most impressive was probably the design of scry.
+The lengthier version is [here](/en/articles/makingmagic/2004/05-17-scry-me-a-river), but I'll give a short synopsis of scry's design. The *Fifth Dawn* design team was myself, Randy Buehler, Greg Marques (who would later work for Wizards but at the time did not—you can read that story [here](/en/articles/makingmagic/2004/05-03-dawn-of-a-new-day) ), and Aaron Forsythe. At the time, Aaron ran the **Magic** website and had been brought on the team because we thought it would make for a good series of articles. Aaron quickly proved himself invaluable and was brought onto the Ramp;D **Magic** team, where he would flourish. Of the many accomplishments Aaron had on the *Fifth Dawn* team, the most impressive was probably the design of scry.
 
 I had asked the team for a spell-based mechanic and Aaron sent in ten suggestions. Here was number 7:
 
@@ -288,7 +288,7 @@ My second podcast today focuses on a single card, [Maro](https://web.archive.org
 *   [**Episode 100**](https://media.ormos.uk/c3/32/c332ba2a94ae1e9e2e7312d11ed6b3b2680fb7e93dd3b95a4a400dfadbaefd79.mp3): *Torment, Part 2* (21.3 MB)
 *   [**Episode 99**](https://media.ormos.uk/ac/bd/acbd15aec5ecc95741ef46d6d01e7e8af3e14de99b65b2dce27b112ace4530b1.mp3): *Torment, Part 1* (13.9 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20140310000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

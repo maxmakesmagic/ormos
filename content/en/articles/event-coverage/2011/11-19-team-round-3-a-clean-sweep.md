@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Japan vs. Switzerland](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
+[Japan vs. Switzerland](/en/events/2011/worlds11/team-round-2-playing-for-pride)
 
 ## Hong Kong vs. USA
 
-[Denmark vs. Hungary](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm4)
+[Denmark vs. Hungary](/en/events/2011/worlds11/team-round-4-mirror-breakers)
 
 Hong Kong (77) and the United States (76) came into round three of the team competition nipping at the heels of leaders Netherlands and Denmark, who each had 78 points. Whoever won this match would certainly slide into second.
 

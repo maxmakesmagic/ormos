@@ -71,7 +71,7 @@ render_recovery: []
 ---
 It's a weekend for parties! If you're anywhere near Seattle, you should try to make it to PAX Prime. And if you're anywhere near Amsterdam, you should try to make it to Pro Tour–Amsterdam. Both events are going to have puzzle hunts, followed by big, **Magic**-themed parties, in which the mysteries of *Scars of Mirrodin* will start to be revealed.
 
-Of course, we've mentioned this before (in [this Arcana](https://web.archive.org/web/20100903000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/518)). But it bears mentioning again, don't you think? It's the **Magic** social event of the season!
+Of course, we've mentioned this before (in [this Arcana](/en/articles/arcana/2010/08-18-the-assault-on-mirrodin-begins)). But it bears mentioning again, don't you think? It's the **Magic** social event of the season!
 
 Of course, the parties aren't the only reason to stop by PAX Prime or the Pro Tour. Let's run it down.
 

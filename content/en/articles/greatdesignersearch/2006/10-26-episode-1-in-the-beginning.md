@@ -93,7 +93,7 @@ In a moment, I'll introduce the finalists that will be competing for the interns
 
 ### The Audition
 
-On August 25, we put out the [call for applicants](https://web.archive.org/web/20061026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355). To enter you had to have the following qualifications:
+On August 25, we put out the [call for applicants](/en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins). To enter you had to have the following qualifications:
 
 1.  You had to be able to take the job. This meant three things. One, you were legally able to work in the United States; two, as a design job requires a lot of interaction with other members of R&D, you had to be fluent in English; and three, as the job was in the Wizards of the Coast offices, you had to be willing to move to Seattle, Washington for six months (the length of the internship).
 2.  You had to be 18 as of August 25, 2006.
@@ -103,9 +103,9 @@ All qualified applicants needed to take [the first test](https://web.archive.org
 
 One thousand sixty-one people applied. That set a new Wizards of the Coast record for the highest number of applicants for a single job. 
 
-Of these applicants, hundreds were then asked to take the second test, a multiple choice test. (You can [see and take the test here](https://web.archive.org/web/20061026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365) and [see the answers here](https://web.archive.org/web/20061026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366).) The multiple choice test had thirty-five questions. Of the hundreds that took it, no one got all thirty-five correct. Only five got thirty-four (and interestingly, they each missed a different question) and only ten got thirty-three. Anyone scoring thirty or better advanced. This ended up being one hundred thirty-six applicants.
+Of these applicants, hundreds were then asked to take the second test, a multiple choice test. (You can [see and take the test here](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2) and [see the answers here](/en/articles/greatdesignersearch/2006/10-11-the-great-designer-search-multiple-choice-test-answers).) The multiple choice test had thirty-five questions. Of the hundreds that took it, no one got all thirty-five correct. Only five got thirty-four (and interestingly, they each missed a different question) and only ten got thirty-three. Anyone scoring thirty or better advanced. This ended up being one hundred thirty-six applicants.
 
-These one hundred thirty-six applicants were then asked to take a third test. This one was a card design test. (To see this test, check out my column "[Tests of Endurance](https://web.archive.org/web/20061026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr249)" where I both explain it and walk through some of the test's pitfalls.) The card design tests were then put through several waves of grading. 
+These one hundred thirty-six applicants were then asked to take a third test. This one was a card design test. (To see this test, check out my column "[Tests of Endurance](/en/articles/greatdesignersearch/2006/10-09-tests-of-endurance)" where I both explain it and walk through some of the test's pitfalls.) The card design tests were then put through several waves of grading. 
 
 I conducted the first wave separating the tests into two piles. The first pile advanced and the second pile was eliminated. During the second wave, I and two other designers looked at each test in even greater detail. All of them were graded by each designer (on a 1 to 10 scale). Tests with a score of 16 or better advanced. This knocked down the field to thirty-four applicants. 
 

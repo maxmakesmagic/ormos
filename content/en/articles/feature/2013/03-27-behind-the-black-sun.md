@@ -112,7 +112,7 @@ That seemed to bring the cleric back again.
 
 "Few can see the truth in that and I'm glad you do. My choice about revealing our order depends on your seeing with an open mind." He poured wine into a golden goblet and offered me some, but I politely declined. "The Orzhov value patience greatly. Its virtues are taught to us as soon as we begin our service to the guild; the task for which we have been chosen requires not only patience, but dedication, trust, and selflessness as well. Our task, our calling, is to lay down our lives for the Syndicate. We hold something beyond mere monetary value to the guild. We are a gateway through which something greater than ourselves can emerge."
 
-Now we were getting to it. I was always fascinated by how devout belief could supersede the inherent desire to preserve life—our instinctual selfishness. The Boros wojek who sacrifices himself so innocents may live always held a mystery to me, a glimpse into another set of standards that runs deep within, operating below our critical, self-absorbed minds. It felt appropriate for Boros and Selesnya to exhibit such behavior, but the Orzhov? The rumors struck me as odd for [the guild of deals](https://web.archive.org/web/20130327000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ur/234).
+Now we were getting to it. I was always fascinated by how devout belief could supersede the inherent desire to preserve life—our instinctual selfishness. The Boros wojek who sacrifices himself so innocents may live always held a mystery to me, a glimpse into another set of standards that runs deep within, operating below our critical, self-absorbed minds. It felt appropriate for Boros and Selesnya to exhibit such behavior, but the Orzhov? The rumors struck me as odd for [the guild of deals](/en/articles/magic-story/2013/02-13-the-guild-of-deals).
 
 Now, I would find out about this mystery cult within the walls of the Syndicate and document a critical moment of time in this cloistered world shrouded in myth and speculation.
 
@@ -188,6 +188,6 @@ She flexed her raven-feathered wings then turned about to face me.
 
   
 
-*Please check out Doug Beyer's ebook on Nook and Kindle.* The Secretist, [Part 1](https://web.archive.org/web/20130327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/223c) and [Part 2](https://web.archive.org/web/20130327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/236) *are available now. Here are some reviews from readers who are already taking a ride through Ravnica:*
+*Please check out Doug Beyer's ebook on Nook and Kindle.* The Secretist, [Part 1](/en/articles/makingmagic/2012/11-28-i-return-to-ravnica-br-the-secretist-i-part-one) and [Part 2](/en/articles/makingmagic/2013/02-26-gatecrash-the-secretist-part-two) *are available now. Here are some reviews from readers who are already taking a ride through Ravnica:*
 
 ![](https://i.ormos.uk/f8/3c/f83c69df727cb5808cb0962aeb6154c241b29c9cb44a6a5d4b9d8abb8afb276f.jpg)

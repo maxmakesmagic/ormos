@@ -126,7 +126,7 @@ I thought it would be neat to make each expansion relevant by isolating certain 
 
 That said, if you are interested in playing three plus colors then there will be some advancement as the block progresses. Plus, we did try hard to make sure that each set had a number of monocolored cards that could be added to any guild that sported that color.
 
-The one promise I can make you is that each block design will be different. The things you dislike (or like) about this block design will be very different from your issues next year or the year after that. And if you paid attention to the [**Magic** Arcana last Wednesday](https://web.archive.org/web/20060403000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1045), you'll see that we gave each guild a little extra going away present in *Dissension*.
+The one promise I can make you is that each block design will be different. The things you dislike (or like) about this block design will be very different from your issues next year or the year after that. And if you paid attention to the [**Magic** Arcana last Wednesday](/en/articles/arcana/2006/03-29-a-special-dissension-preview), you'll see that we gave each guild a little extra going away present in *Dissension*.
 
 > **Dear Mark Rosewater,  
 > I was wondering if there are any books you'd recommend about game design. Not specifically TCG's, preferably about board and or cardgames. Just no computer games. I have already read "A Whack on the Side of the Head" and loved it.**

@@ -50,7 +50,7 @@ Stuck behind a computer screen while the pros play **Magic** on the sunny beache
 
 Fear not! Our illustrious team of snoops, sleuths, peepers and piña-colada-wielding reporters are out to bring you the latest buzz from the premier Pro Tour event of the 2006 season. As always we're inviting you to be part of the action. Are you rooting for a particular pro player and itching for an interview? Are you nursing an awesome story idea just waiting to get covered? [Discuss 2006 Pro Tour Honolulu](https://web.archive.org/web/20060303000000/http://boards1.wizards.com/showthread.php?t=596422) on our message boards and post your suggestions, comments, and ideas and we'll do our best to get you the insider scoop!
 
-Looking for articles from Friday? Check out our [Day 1 Archive](https://web.archive.org/web/20060303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthon06/blog1).
+Looking for articles from Friday? Check out our [Day 1 Archive](/en/events/2006/pthon06/event-coverage-daily-mtg-magic-the-gathering).
 
  
 

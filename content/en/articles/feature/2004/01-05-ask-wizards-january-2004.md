@@ -87,7 +87,7 @@ render_recovery: []
  - Casper Andersen, Denmark
 
 **A:** From **Scott Johns**, Content Manager:  
- "Randy did a great job with this one in his article [White and Artifacts](https://web.archive.org/web/20040105000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb88). In case you missed it, here's the CliffsNotes version (but go read the article too!), liberally quoted from Randy:
+ "Randy did a great job with this one in his article [White and Artifacts](/en/articles/latestdevelopments/2003/09-12-white-and-artifacts). In case you missed it, here's the CliffsNotes version (but go read the article too!), liberally quoted from Randy:
 
 "Blue loves artifacts, it enables artifacts, and it wants you to play with lots of artifacts.
 
@@ -106,7 +106,7 @@ render_recovery: []
 **Q:** "When is the rest of the Pro Tour Amsterdam video coverage going to be available?"
 
 **A:** From **Doug Beyer**, **Magic** web developer:  
- "Coverage of the Amsterdam Top 8 draft and matches are up now on the [Pro Tour Amsterdam live coverage page](https://web.archive.org/web/20040105000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04). Check them out! You'll need a recent version of [Quicktime](http://www.apple.com/quicktime/) and an [unzip utility](http://www.winzip.com/) to view the videos."
+ "Coverage of the Amsterdam Top 8 draft and matches are up now on the [Pro Tour Amsterdam live coverage page](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam). Check them out! You'll need a recent version of [Quicktime](http://www.apple.com/quicktime/) and an [unzip utility](http://www.winzip.com/) to view the videos."
 
   
 

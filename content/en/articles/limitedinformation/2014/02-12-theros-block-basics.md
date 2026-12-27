@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Whenever we get a new set, the flashy new cards and mechanics take most of our attention. This is normal, as exciting new cards are what keep us playing **Magic**. We talked about the inspired mechanic [last week](https://web.archive.org/web/20140212000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/285), and how it can be tricky to get online. We also touched on an interesting way to evaluate the tribute mechanic as we get a feel for it. But what may be the most important mechanic in *Born of the Gods* for us Limited players is still bestow. 
+Whenever we get a new set, the flashy new cards and mechanics take most of our attention. This is normal, as exciting new cards are what keep us playing **Magic**. We talked about the inspired mechanic [last week](/en/articles/limitedinformation/2014/02-05-born-of-the-gods-early-spotlights), and how it can be tricky to get online. We also touched on an interesting way to evaluate the tribute mechanic as we get a feel for it. But what may be the most important mechanic in *Born of the Gods* for us Limited players is still bestow. 
 
 ![](http://media.wizards.com/images/magic/daily/li/2014/li_wk06_286_cardarc_flitterstepeidolon.jpg)
 
@@ -91,7 +91,7 @@ I know it's not the gleaming new toy in our toy box, but when you look at the be
 
 The first thing to remember about bestow is how critical it is to the functionality of the whole format. Without bestow, heroic wouldn't have been possible. It's just too difficult to jam enough tricks into a set while still having enough creatures running around to be the recipient of said tricks. Bestow sidesteps this nicely by acting as both a creature and an Aura, thereby performing double duty on the set list.
 
-And boy did we get some nice bestow creatures in *Born of the Gods*. First we have a full cycle of "vanilla" bestow creatures. I was fortunate enough to do the preview for these [right here in this column](https://web.archive.org/web/20140212000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/283), and while the jury is still out on where they fall into place, it's clear that they are every bit as powerful as any enchantment creature has been thus far. 
+And boy did we get some nice bestow creatures in *Born of the Gods*. First we have a full cycle of "vanilla" bestow creatures. I was fortunate enough to do the preview for these [right here in this column](/en/articles/limitedinformation/2014/01-22-the-nyxborn-five), and while the jury is still out on where they fall into place, it's clear that they are every bit as powerful as any enchantment creature has been thus far. 
 
 But they took it another step further for us. And this is where things really get interesting for bestow creatures; some of the new bestow creatures are actually just amazing at being *targets* for other bestow creatures. 
 
@@ -117,7 +117,7 @@ Firebreathing is a cumbersome mechanic, but on a small, cheap creature it's quit
 
   
 
-I talked about [Spiteful Returned](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Returned)[last week](https://web.archive.org/web/20140212000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/285) , and from my initial interactions with the card, it has lived up to the hype I put on it. It's annoying for our opponent while not asking a lot of us; what more could we ask for? The question I still have is how highly we will be taking this card in Draft. It doesn't seem like a first-pick-quality card, but I could imagine it. 
+I talked about [Spiteful Returned](https://web.archive.org/web/20140212000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiteful+Returned)[last week](/en/articles/limitedinformation/2014/02-05-born-of-the-gods-early-spotlights) , and from my initial interactions with the card, it has lived up to the hype I put on it. It's annoying for our opponent while not asking a lot of us; what more could we ask for? The question I still have is how highly we will be taking this card in Draft. It doesn't seem like a first-pick-quality card, but I could imagine it. 
 
 Changes to Devotion
 

@@ -60,11 +60,11 @@ archive_source:
   sha256: a7a38f02b9fa1f4661621ce50455527274b9bae8f41f48d758d79c030c893aa2
 render_recovery: []
 ---
-[Eric Froehlich (Golgari) vs. Yuuya Watanabe (Azorius)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm9)
+[Eric Froehlich (Golgari) vs. Yuuya Watanabe (Azorius)](/en/events/2013/ptdgm13/round-9-pulling-the-poy-back-to-the-pack)
 
 ## Reid Duke (Dimir) vs. Tomoharu Saito (Rakdos)
 
-[Kai Budde (Esper Control) vs. Robert Jurkovic (Esper Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm12)
+[Kai Budde (Esper Control) vs. Robert Jurkovic (Esper Control)](/en/events/2013/ptdgm13/round-12-the-great-jace-race)
 
 * * *
 

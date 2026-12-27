@@ -48,7 +48,7 @@ render_recovery: []
 
 Your Move Games' Danny Mandel is running a teched-out version of Psychatog with maindeck Duresses and a few Sulfur Vents among the mana base to facilitate faster Upheavals.
 
-Alan Comer, as he promised to his readers, is playing the Desolation Angel deck he tuned in his [Deck Doctor column](https://web.archive.org/web/20020531000000/http://archive.wizards.com/default.asp?x=sideboard/deckclinic/20020410) here on the Sideboard. Mandel does not read Comer's column, however, so he had no idea what was in Comer's deck, and immediately started kicking himself. "I should read it, I know, I know," lamented Mandel.
+Alan Comer, as he promised to his readers, is playing the Desolation Angel deck he tuned in his [Deck Doctor column](/en/events/2002/deckclinic/the-deck-clinic-desolation-angel) here on the Sideboard. Mandel does not read Comer's column, however, so he had no idea what was in Comer's deck, and immediately started kicking himself. "I should read it, I know, I know," lamented Mandel.
 
 Mandel started the action with a turn-2 Nightscape Familiar and asked Comer to not "kill it in some weird way." He then Duressed Comer on turn 3, revealing Chainer's Edict, Engineered Plague, Counterspell, Concentrate, and Gerrard's Verdict. He chose the enchantment as he didn't want his Familiar to die.
 

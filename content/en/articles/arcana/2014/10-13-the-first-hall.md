@@ -69,19 +69,19 @@ So let's look back at the original Multiplayer Hall of Fame (or MHOF as we've be
 
 # 2003
 
-[Part 1: Introduction, White, Blue](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/aa90)
+[Part 1: Introduction, White, Blue](/en/articles/seriousfun/2003/09-23-the-hall-monitor-returns)
 
-[Part 2: Black, Red, Lands](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/aa92)
+[Part 2: Black, Red, Lands](/en/articles/seriousfun/2003/10-07-multiplayer-hall-of-fame-part-2)
 
-[Part 3: Green, Artifacts, Gold](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/aa93)
+[Part 3: Green, Artifacts, Gold](/en/articles/seriousfun/2003/10-14-multiplayer-hall-of-fame-part-3)
 
 # 2004
 
-[Part 1: Artifacts, Gold, Lands](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/aa142)
+[Part 1: Artifacts, Gold, Lands](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500)
 
-[Part 2: Black, Blue, Green](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/aa143)
+[Part 2: Black, Blue, Green](/en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three)
 
-[Part 3: Red, White](https://web.archive.org/web/20141013000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/aa144)
+[Part 3: Red, White](/en/articles/seriousfun/2004/10-05-multiplayer-hall-part-three-of-three)
 
 # 2014
 

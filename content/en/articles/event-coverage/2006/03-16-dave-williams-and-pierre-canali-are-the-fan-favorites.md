@@ -44,7 +44,7 @@ archive_source:
   sha256: bfaae3e602934e2bc4f92abed1fa6b3346ca0dda68fdeab8b698250a8370bded
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060316000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 ![](https://i.ormos.uk/3f/75/3f7529be2a9ec3a64fe2d18cd7669085edc531c4329139d927e4cee7370ecbdb.jpg)
 

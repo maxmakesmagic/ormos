@@ -85,7 +85,7 @@ Pretty stylish, right? Here's a tour:
 
 *   Two card boxes (standing on end in the back)
 *   The *Coldsnap* Player's Guide, with images of every card in the set and background information on the set available nowhere else (on the left, featuring a picture of a large man with an even larger axe)
-*   One [Pro Player Card](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/playercards)
+*   One [Pro Player Card](/en/events/2005/playercards/magic-pro-tour-player-cards)
 *   Six color dividers to keep your cards separated in the card boxes
 *   A *Coldsnap* Spindown life counter
 *   A 40-card *Coldsnap* basic land pack -- and these lands are *Snow-covered*!

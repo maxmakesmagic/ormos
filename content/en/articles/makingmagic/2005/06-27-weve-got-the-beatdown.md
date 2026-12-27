@@ -131,7 +131,7 @@ I know that technically this card doesn't fit the criteria. But it should. And o
 > 2/2  
 > During your upkeep, take 1 damage if Vengeful Zombies are in your graveyard.
 
-The reason for the change was that we were worried about the memory issues. The change also had the nice side benefit of encouraging the player to play with other zombies. (See my old column “[I CC Dead People](https://web.archive.org/web/20050627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr61)” if you're interested in the fate of the zombies.)
+The reason for the change was that we were worried about the memory issues. The change also had the nice side benefit of encouraging the player to play with other zombies. (See my old column “[I CC Dead People](/en/articles/makingmagic/2003/03-03-i-cc-dead-people)” if you're interested in the fate of the zombies.)
 
 **![Carnophage](https://i.ormos.uk/68/b1/68b1b9b5275f2fb6bb0a77f370ce64811c9798ae54f3d97ae7375e602db6c917.jpg)**
 

@@ -55,7 +55,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-The Modern format was very much on display this past weekend in [Richmond, Virginia](https://web.archive.org/web/20140314000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome), where Brian Liu overcame a field of 4,300 and an impressive Top 8 to win the largest Constructed tournament… ever. Congratulations, Brian! Richmond wraps up the Pro Tour *Journey into Nyx* qualifying season, which means this weekend's Pro Tour Qualifiers (PTQs) and Grand Prix in Montréal and Buenos Aires launch the season for Pro Tour ***Magic** 2015*. The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140314000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun! 
+The Modern format was very much on display this past weekend in [Richmond, Virginia](/en/events/2014/gprich14/liu-shatters-the-richmond-record), where Brian Liu overcame a field of 4,300 and an impressive Top 8 to win the largest Constructed tournament… ever. Congratulations, Brian! Richmond wraps up the Pro Tour *Journey into Nyx* qualifying season, which means this weekend's Pro Tour Qualifiers (PTQs) and Grand Prix in Montréal and Buenos Aires launch the season for Pro Tour ***Magic** 2015*. The M15 PTQ season is Sealed Deck. Find a PTQ near you with [this handy link](https://web.archive.org/web/20140314000000/https://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist#m15). Good luck; have fun! 
 
 *   **Grand Prix Richmond (Modern)**
 

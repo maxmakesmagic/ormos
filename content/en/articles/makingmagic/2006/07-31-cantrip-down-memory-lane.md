@@ -93,7 +93,7 @@ Welcometo Cantrip Week! This week I'll be taking a look at the life and times of
 
 When a designer designs a mechanic, he knows that it has one of four fates:
 
-**#1 – It's a One-Timer** – This is what happens to the not-so-popular mechanics. You get one shining moment before you're trapped in the back of a glossary alongside terms that haven't seen print since tapped blockers didn't deal damage. (That's pre-Sixth Edition rules for those readers that might not been playing last millennium.) A fine example of this category would be bands with others (you might want to check out this pre-“House of Cards” Mark Gottlieb article – “[Absurd or Ridiculous? You Decide](https://web.archive.org/web/20060731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/21)” - if you don't realize how crazy this mechanic was.).
+**#1 – It's a One-Timer** – This is what happens to the not-so-popular mechanics. You get one shining moment before you're trapped in the back of a glossary alongside terms that haven't seen print since tapped blockers didn't deal damage. (That's pre-Sixth Edition rules for those readers that might not been playing last millennium.) A fine example of this category would be bands with others (you might want to check out this pre-“House of Cards” Mark Gottlieb article – “[Absurd or Ridiculous? You Decide](/en/articles/feature/2002/03-06-absurd-or-ridiculous-you-decide)” - if you don't realize how crazy this mechanic was.).
 
 **#2 – Slow Rotation** – These mechanics are ones that we like enough to bring back but not on any accelerated schedule. This is where the vast majority of mechanics fall. An example would be something like cycling that came back once (so far).
 

@@ -109,7 +109,7 @@ render_recovery:
   - Questing Phelddagrif
   occurrences: 2
 ---
-There are 13 cards in *Invasion* and *Planeshift* combined that create creature tokens. Most of their offspring are covered by the fine people in [Player Rewards](https://web.archive.org/web/20020815000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/103), from Battery's Elephant to Aura Mutation's Saprolings to March of Souls' Spirits.
+There are 13 cards in *Invasion* and *Planeshift* combined that create creature tokens. Most of their offspring are covered by the fine people in [Player Rewards](/en/articles/arcana/2002/05-27-player-rewards-tokens), from Battery's Elephant to Aura Mutation's Saprolings to March of Souls' Spirits.
 
 But there are two token makers--one in each set--that produce tokens for which real physical versions do not exist: Pure Reflection and Questing Phelddagrif.
 

@@ -66,7 +66,7 @@ For last week's article in particular I felt that it was worthwhile to take a we
 
 ### The Hand Generator
 
-Theory is great but the only way to get a good feel for a deck is to play it. The first step in getting that feel is to look at sample starting hands. Those hands will give you a good feel for what types of hands you can expect to draw if you play the deck. The sample hand generator lets you do that for any decklist on the entire **magicthegathering.com** website. One particularly fun deck to take sample draws from is Pikula's Legacy deck from [Grand Prix Philadelphia](https://web.archive.org/web/20051123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpphi05/welcome):
+Theory is great but the only way to get a good feel for a deck is to play it. The first step in getting that feel is to look at sample starting hands. Those hands will give you a good feel for what types of hands you can expect to draw if you play the deck. The sample hand generator lets you do that for any decklist on the entire **magicthegathering.com** website. One particularly fun deck to take sample draws from is Pikula's Legacy deck from [Grand Prix Philadelphia](/en/events/2005/gpphi05/a-legacy-is-established-2):
 
 <section class="archive-deck" data-deck id="chris_pikula_-_rogue_deadguy_ale_a_homebrew">
 <h2>Chris Pikula - Rogue Deadguy Ale: A Homebrew</h2>

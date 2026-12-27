@@ -81,7 +81,7 @@ The year after Sutcliffe and the rest of the Community Team won for the third st
 
 *The first Wizards of the Coast team to win, in 2012!*
 
-The Community managed to right the ship last season with a team that included [Pro Tour *Gatecrash*](https://web.archive.org/web/20140829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome) Top 8 competitor Melissa DeTora, who looked back very fondly at the experience.
+The Community managed to right the ship last season with a team that included [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) Top 8 competitor Melissa DeTora, who looked back very fondly at the experience.
 
 "Playing in the Community Cup was one of the best experiences in my *Magic* career," said the longtime professional player. "I got to visit Wizards of the Coast and get treated like a celebrity for a week. Getting to meet the members of R&D was awesome and the event itself was super laid back and fun. There was also much less pressure on me to win than at a competitive event like a Pro Tour. Our team was so talented that there was no way we could possibly lose!"
 

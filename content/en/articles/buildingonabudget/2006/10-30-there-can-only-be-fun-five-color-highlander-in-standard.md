@@ -89,9 +89,9 @@ render_recovery:
 
 It's Halloween week here at Building on a Budget, and you know what that means!
 
-October 31st, 2005: JMS, “[Selesnya United: Tokens on my Table](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm124)”  
- October 29th, 2004: Nate Heiss, “[The 10 Best Budget Cards of all Time](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nh38)”  
- October 27th, 2003: Nate Heiss, “[Budget Control](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/articlenh102703)”
+October 31st, 2005: JMS, “[Selesnya United: Tokens on my Table](/en/articles/buildingonabudget/2005/10-31-selesnya-united-tokens-on-my-table)”  
+ October 29th, 2004: Nate Heiss, “[The 10 Best Budget Cards of all Time](/en/articles/buildingonabudget/2004/10-29-the-top-10-best-budget-cards-of-all-time)”  
+ October 27th, 2003: Nate Heiss, “[Budget Control](/en/articles/buildingonabudget/2003/10-27-building-on-a-budget-budget-control)”
 
 That's right – absolutely nothing! For better or for worse, neither of my predecessors really liked to give out any sort of treats for Halloween. What a curmudgeonly pair! The thought of depriving the neighborhood youts of boxes of raisins and penny-jars fills me with the very essence of Juffo-Wup (10 points if you get this reference).
 

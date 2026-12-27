@@ -102,4 +102,4 @@ Pro Tour–San Diego is a three-day Two-Headed Giant Booster Draft format event 
  Pro Tour–San Diego 2007 will feature appearances by Magic artists Lars Grant-West and Alan Pollack! [Click here](/en/articles/feature/2007/05-18-pro-toursan-diego-2007-artists) to read more about these artists.
 
 **WATCH THE TOP 8**  
- All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 2 p.m. local time, which is 5 p.m. ET, and is available as a [webcast](https://web.archive.org/web/20070205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 2 p.m. local time, which is 5 p.m. ET, and is available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.

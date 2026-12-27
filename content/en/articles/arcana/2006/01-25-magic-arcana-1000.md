@@ -81,7 +81,7 @@ Back in 2002, the Lexicon [debuted](/en/articles/feature/2002/01-04-vivify-scriv
 
 ### [Magic Dossiers](https://web.archive.org/web/20060125000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=dossier)
 
-The first Magic Dossier (of R&D developer [Henry Stern](https://web.archive.org/web/20060125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/389)) went up in July of 2003, providing to Magic Arcana readers an FBI-style intelligence file about the people who make **Magic** go. (Aaron Forsythe spent *hours* hunched over his computer creating the Photoshop template for Magic Dossier's manila folder graphic. Dig the font on "CLASSIFIED", will you? And that coffee stain? Classic!)
+The first Magic Dossier (of R&D developer [Henry Stern](/en/articles/arcana/2003/07-30-magic-dossier-henry-stern)) went up in July of 2003, providing to Magic Arcana readers an FBI-style intelligence file about the people who make **Magic** go. (Aaron Forsythe spent *hours* hunched over his computer creating the Photoshop template for Magic Dossier's manila folder graphic. Dig the font on "CLASSIFIED", will you? And that coffee stain? Classic!)
 
 ![Wallpaper of the Week](https://i.ormos.uk/bd/c5/bdc57aa5ffa6957460aaa499632192eea8a2e0681ea393085bd4a3daed220fa1.jpg)
 

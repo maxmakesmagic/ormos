@@ -72,6 +72,6 @@ The two halves of Boom // Bust represent similar land-destruction abilities, jus
 ![](https://i.ormos.uk/e9/7e/e97eaebd6cf56625e8f935bc8180776944f28557eb00ba21220beecfd31e5384.jpg)  
 *Boom // Bust art by John Avon* 
 
-Artist John Avon captured a kind of progressive catastrophe taking place in Dominaria’s [salt plains](https://web.archive.org/web/20070306000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/1183)—on the left-hand “Boom” side, the top later of the plain crumbles away, revealing hollow areas underneath. On the right-hand “Bust” side, the salt flats break apart entirely in a fiery, tectonic crash. Busted.
+Artist John Avon captured a kind of progressive catastrophe taking place in Dominaria’s [salt plains](/en/articles/arcana/2006/10-12-time-spiral-style-guide-white)—on the left-hand “Boom” side, the top later of the plain crumbles away, revealing hollow areas underneath. On the right-hand “Bust” side, the salt flats break apart entirely in a fiery, tectonic crash. Busted.
 
 ![Boom Bust](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boom+Bust)

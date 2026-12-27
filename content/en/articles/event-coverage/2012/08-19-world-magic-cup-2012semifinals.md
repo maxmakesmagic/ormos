@@ -44,11 +44,11 @@ archive_source:
   sha256: 332c34b904243969a77ee844408bd8ec04a536939b89e1c0e296f4ae8f287d91
 render_recovery: []
 ---
-[Quarterfinal Croatia vs. Puerto Rico (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
+[Quarterfinal Croatia vs. Puerto Rico (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-3)
 
 ## Puerto Rico vs. Poland (Team Contructed)
 
-[Quarterfinal Hungary vs. Chinese Taipei (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
+[Quarterfinal Hungary vs. Chinese Taipei (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-semifinals-2)
 
 Out of the eight players involved with this Semifinals match, only one was qualified for Pro Tour Return to Ravnica before winning in the last round. Puerto Rico, who had triumphed over a stacked Croatian team, was already living the dream, and the players had no intention of letting it end any time soon. With Affinity in Modern and Jund in Block Constructed, Puerto Rico was squaring off against Team Poland, who had RUG control for Modern, black-red Zombies in Standard, and Jund in block.
 

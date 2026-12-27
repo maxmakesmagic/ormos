@@ -69,7 +69,7 @@ I just realized that 20 years ago this month I organized my first ever *Magic* t
 
 ![](http://media.wizards.com/2014/images/daily/inline_twtw20141121.jpg)
 
-When you compare that long-ago event to today's tournaments, it's like comparing an old silent film to today's blockbuster IMAX extravaganzas. We didn't know if we'd even get enough turnout to run another event, much less that there was something called a [World Championship](https://web.archive.org/web/20141121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226) that had already taken place for the game. Higher production values than what we put together in New York, but still a far cry from what Worlds looks like 20 years later.
+When you compare that long-ago event to today's tournaments, it's like comparing an old silent film to today's blockbuster IMAX extravaganzas. We didn't know if we'd even get enough turnout to run another event, much less that there was something called a [World Championship](/en/articles/feature/2004/08-23-magics-first-world-championships) that had already taken place for the game. Higher production values than what we put together in New York, but still a far cry from what Worlds looks like 20 years later.
 
 As we teeter on the brink of the release of this 20th tournament anniversary blockbuster, which will feature full video coverage of every draft, every round, and every single match on Sunday, I'm pleased to unveil the trailer for this year's competition by the incomparable Nathaniel Holt and Shawn Kornhuaser.
 

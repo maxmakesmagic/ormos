@@ -128,4 +128,4 @@ Pat attempted to chump, hoping his opponent was out of spells but Elie didn't ac
 
  
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/qf1) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/qf3)
+[Previous Feature Match](/en/events/2011/ptnag11/quarterfinals-history) | [Next Feature Match](/en/events/2011/ptnag11/quarterfinals-some-assembly-required)

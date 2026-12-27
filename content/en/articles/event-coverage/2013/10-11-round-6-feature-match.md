@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[(25) Sam Black (Mono-Blue Devotion) vs. Olle Råde (Gruul Midrange)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm5)
+[(25) Sam Black (Mono-Blue Devotion) vs. Olle Råde (Gruul Midrange)](/en/events/2013/ptths13/round-5-feature-match)
 
 ## (15) Luis Scott-Vargas (Nykthos Red) vs. Paul Rietzl (Orzhov Midrange)
 
-[Kai Budde (Mono-Blue Devotion) vs. Osyp Lebedowicz (Selesnya Aggro)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm7)
+[Kai Budde (Mono-Blue Devotion) vs. Osyp Lebedowicz (Selesnya Aggro)](/en/events/2013/ptths13/round-7-feature-match)
 
 * * *
 

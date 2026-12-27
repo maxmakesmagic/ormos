@@ -44,7 +44,7 @@ archive_source:
   sha256: bc9fc81d56f69486fc497982253d0d333bf5b8d29d697fd3ddb80e37789d13bd
 render_recovery: []
 ---
-[Finals Jorge Iramain vs. Tzu Ching Kuo (Modern)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals2)
+[Finals Jorge Iramain vs. Tzu Ching Kuo (Modern)](/en/events/2012/wmc12/world-magic-cup-2012-finals-modern)
 
 ## Tung-Yi Cheng vs. Cesar Soto (Block)
 

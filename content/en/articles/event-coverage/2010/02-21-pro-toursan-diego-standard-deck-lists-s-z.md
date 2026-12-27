@@ -49,7 +49,7 @@ deck_sources:
   captured_at: '2017-10-30 04:34:51+00'
   sha256: 3c5eb9e41c2b31b25a2ac479676fc9634b5d01980c7b6694f0a662f941ddc74b
 ---
-This page includes deck lists from players who recorded up to 17 points in the 10 Standard rounds. To see lists of players recording 18 or more points, [click here](https://web.archive.org/web/20100221000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsd10/topstddecks).
+This page includes deck lists from players who recorded up to 17 points in the 10 Standard rounds. To see lists of players recording 18 or more points, [click here](/en/events/2010/ptsd10/pro-toursan-diego-top-standard-decks).
 
 <section class="archive-deck" data-deck id="richard_stachurski">
 <h2>Richard Stachurski</h2>

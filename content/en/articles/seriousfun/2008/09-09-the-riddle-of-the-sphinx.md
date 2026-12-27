@@ -79,7 +79,7 @@ render_recovery: []
 ---
 So let's say you're opening a booster pack of *Shards of Alara*. Maybe it's at the [Prerelease](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) a few weeks from now, or a [Launch Party](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases) the week after that, or sometime later when you get the chance.
 
-You're not playing Pack Wars this time, [like I did a few weeks ago](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/1). No, this is one of your first packs of the new set, so you crack it open and savor every card. One by one, you read the commons, then the uncommons. (I can't tell you anything about those yet, but a few of my colleagues will be doing exactly that later this week.)
+You're not playing Pack Wars this time, [like I did a few weeks ago](/en/articles/seriousfun/2008/08-26-that-new-card-smell). No, this is one of your first packs of the new set, so you crack it open and savor every card. One by one, you read the commons, then the uncommons. (I can't tell you anything about those yet, but a few of my colleagues will be doing exactly that later this week.)
 
 You've ripped open the booster packaging. You've looked through the commons. You've looked through the uncommons. You've breathed in that new-card smell. There's just one thing left. You flip, at last, to the rare slot at the back of the pack...
 
@@ -133,7 +133,7 @@ It's red. Fiery red.
 
 That, my friends, is the color of a mythic rare.
 
-**Mythic Rares**Starting with *Shards of Alara*, roughly one out of every eight rare slots in boosters and tournament packs will contain a mythic rare in place of a regular rare. There are 15 mythic rares in *Shards of Alara*; each one is about twice as rare as one of the set's rares.![Shards of Alara Mythic Rare Symbol](https://i.ormos.uk/54/36/5436c8b91fff8735f990f7d07655a977dec13fab7b53d63ac47832b3761973d0.jpg)This might not be the first mythic rare you've seen, if you read [Doug Beyer's feature article](https://web.archive.org/web/20080909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/3) or the Arcana about [the *Shards of Alara* Prerelease card](https://web.archive.org/web/20080909000000/https://magic.wizards.com/en/node/604276), Ajani Vengeant.
+**Mythic Rares**Starting with *Shards of Alara*, roughly one out of every eight rare slots in boosters and tournament packs will contain a mythic rare in place of a regular rare. There are 15 mythic rares in *Shards of Alara*; each one is about twice as rare as one of the set's rares.![Shards of Alara Mythic Rare Symbol](https://i.ormos.uk/54/36/5436c8b91fff8735f990f7d07655a977dec13fab7b53d63ac47832b3761973d0.jpg)This might not be the first mythic rare you've seen, if you read [Doug Beyer's feature article](/en/articles/feature/2008/09-09-alara-a-world-broken) or the Arcana about [the *Shards of Alara* Prerelease card](https://web.archive.org/web/20080909000000/https://magic.wizards.com/en/node/604276), Ajani Vengeant.
 
 Honestly, I was a little skeptical when I first heard about the concept of mythic rares. I wasn't sure they'd feel special enough.
 

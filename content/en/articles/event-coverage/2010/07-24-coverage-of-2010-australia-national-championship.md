@@ -127,7 +127,7 @@ Day one of Australian Nationals has come to a close. Spells were slung, monsters
 
 *   *by Ray "blisterguy" Walkinshaw*
 
-    [Saturday, 10:13 a.m.](https://web.archive.org/web/20100724000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/aunat10/sealedGrinder)
+    [Saturday, 10:13 a.m.](/en/events/2010/aunat10/sealed-grinders)
 
     Sealed Grinders
 

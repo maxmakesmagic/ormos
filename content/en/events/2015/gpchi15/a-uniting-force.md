@@ -91,7 +91,7 @@ For example, Ihoue Hiroyuki and Onizuka Ryo are two lifelong friends who've deci
 
 Apparently, they are not the only ones who feel that way as evidenced by the throng of fans gathered at the Makuhari Messe this weekend. In fact, the event reached its registration capacity of 4000 in under ten hours and the dedicated tournament organizers had to find ways to enroll more people so as to avoid disappointment.
 
-Of course, this venue also has a place in Magic history and is most fondly remembered by Guillaume Matignon and Ivan Floch. The [2010 World Championships](https://web.archive.org/web/20150530000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome) was also held here five years ago and the individual portion was won by the Frenchman, while the Slovaks took down the team portion. 
+Of course, this venue also has a place in Magic history and is most fondly remembered by Guillaume Matignon and Ivan Floch. The [2010 World Championships](/en/events/2010/worlds10/theres-no-jace-like-guillaume) was also held here five years ago and the individual portion was won by the Frenchman, while the Slovaks took down the team portion. 
 
 ![](http://media.wizards.com/2015/events/gpchi15/GPChiba15_Guillaume.jpg)  
 *There's No Jace Like Guillaume.* 

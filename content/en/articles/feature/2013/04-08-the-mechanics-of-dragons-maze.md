@@ -131,7 +131,7 @@ For example, Lobber Crew from *Return to Ravnica* has an ability that trigge
 
 *Dragon's Maze* features the *Return to Ravnica* guild mechanics detain (Azorius), overload (Izzet), unleash (Rakdos), scavenge (Golgari), and populate (Selesnya).
 
-For a refresher on those five mechanics, see [the *Return to Ravnica* Mechanics Article ](https://web.archive.org/web/20130408000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/211).
+For a refresher on those five mechanics, see [the *Return to Ravnica* Mechanics Article ](/en/articles/feature/2012/09-02-return-to-ravnica-mechanics).
 
  
 
@@ -139,4 +139,4 @@ For a refresher on those five mechanics, see [the *Return to Ravnica* Mechani
 
 *Dragon's Maze* features the *Gatecrash* guild mechanics extort (Orzhov), cipher (Dimir), bloodrush (Gruul), battalion (Boros), and evolve (Simic).
 
-For a refresher on those five mechanics, see [the *Gatecrash* Mechanics Article ](https://web.archive.org/web/20130408000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/228).
+For a refresher on those five mechanics, see [the *Gatecrash* Mechanics Article ](/en/articles/feature/2012/12-31-gatecrash-mechanics-2).

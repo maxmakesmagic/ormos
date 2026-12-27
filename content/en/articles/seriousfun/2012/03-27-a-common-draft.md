@@ -82,7 +82,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-I've made the confession before but it bears repeating: [I *love* commons](https://web.archive.org/web/20120327000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/139). I don't mean that I simply hold a higher appreciation for the fundamental building blocks of Limited or just fondly recall the most-often-encountered card rarity throughout the history of **Magic**.
+I've made the confession before but it bears repeating: [I *love* commons](/en/articles/seriousfun/2011/04-19-cheap-date). I don't mean that I simply hold a higher appreciation for the fundamental building blocks of Limited or just fondly recall the most-often-encountered card rarity throughout the history of **Magic**.
 
 I mean full-on obsession that borders on unhealthy. For example, the cards I'm most curious about in the upcoming *Avacyn Restored* set are, in order:
 
@@ -92,9 +92,9 @@ I mean full-on obsession that borders on unhealthy. For example, the cards I'm m
 4.  Commons that look sweet in their premium versions.
 5.  Cards I want to try in Commander.
 
-(And thanks to the plethora of stores nearby I'm still trying to figure out which one [I'm going to preregister at](https://web.archive.org/web/20120327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/933)!) The next set is still weeks away from previews, yet I can't help but wonder what new cards I'm going to love.
+(And thanks to the plethora of stores nearby I'm still trying to figure out which one [I'm going to preregister at](/en/articles/arcana/2012/03-21-open-the-helvault)!) The next set is still weeks away from previews, yet I can't help but wonder what new cards I'm going to love.
 
-But I'm getting a little ahead of myself. Part of the reason I'm so keen to see the newest common wares is that I've been playing and updating a Pauper Cube for almost three years. What is a Cube? Well, from [the **Magic Online** Cube announcement](https://web.archive.org/web/20120327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/927):
+But I'm getting a little ahead of myself. Part of the reason I'm so keen to see the newest common wares is that I've been playing and updating a Pauper Cube for almost three years. What is a Cube? Well, from [the **Magic Online** Cube announcement](/en/articles/arcana/2012/03-13-magic-online-cube):
 
 > "Cube" is a format where players draft from a pool of cards that's specially chosen to be awesome to draft.
 
@@ -124,7 +124,7 @@ What I can share is a glimpse into how awesome it is to get to Cube. You didn't 
 
 Standard Practices
 
-On a recent adventure down to [Grand Prix Indianapolis](https://web.archive.org/web/20120327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpind12/welcome), I had a chance to pull together a small team of Cube devotees for some after-hours Draft action. That's one of the greatest features of traveling to **Magic** events: Once the site shuts down you can just carry on as before in your hotel's lobby, open conference room, or flat surface with chair-like objects nearby.
+On a recent adventure down to [Grand Prix Indianapolis](/en/events/2012/gpind12/martells-victory-lingers-in-indianapolis), I had a chance to pull together a small team of Cube devotees for some after-hours Draft action. That's one of the greatest features of traveling to **Magic** events: Once the site shuts down you can just carry on as before in your hotel's lobby, open conference room, or flat surface with chair-like objects nearby.
 
 Gamers 'gonna game!
 
@@ -283,7 +283,7 @@ Round 3: Sleep
 
 The "danger" of playing **Magic** after the Grand Prix closes for the day is staying up too late. With everyone looking to be back on site fairly early, and time having already blown past midnight, the group decided to pack it up. We didn't look at final records or declare winners; we were just happy to have played some awesome games, using somewhat unlikely cards, among several friendly faces.
 
-If you've put together a [Horde](https://web.archive.org/web/20120327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/184), a Cube, a [Stack](https://web.archive.org/web/20120327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/66), or something else that's group-oriented and fun, find the next Grand Prix you can attend. I promise it's a good time ahead of you.
+If you've put together a [Horde](/en/articles/seriousfun/2012/02-28-stitched-in-the-middle-with-you), a Cube, a [Stack](/en/articles/seriousfun/2009/11-24-the-stack-and-back), or something else that's group-oriented and fun, find the next Grand Prix you can attend. I promise it's a good time ahead of you.
 
   
 

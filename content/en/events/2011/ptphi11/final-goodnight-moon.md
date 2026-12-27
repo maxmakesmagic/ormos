@@ -68,7 +68,7 @@ archive_source:
   sha256: cf39466ca310a87b5fb13cebe963c01492802d58251c92c40d4b79017901c315
 render_recovery: []
 ---
-[Sam Black vs. Josh Utter-Leyton](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/sf2)
+[Sam Black vs. Josh Utter-Leyton](/en/events/2011/ptphi11/semifinal-slam-it)
 
 ## Samuele Estratti (Pester Twin) vs. Josh Utter-Leyton (CFB Zoo)
 

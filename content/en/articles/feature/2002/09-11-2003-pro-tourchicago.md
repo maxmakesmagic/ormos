@@ -63,18 +63,18 @@ render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in Chicago This information will help you to prepare now to attend in January. Pro Tour-Chicago will be held January 17-19, 2003.
 
-*   **[Where and How to Qualify](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers)**
+*   **[Where and How to Qualify](/en/events/2002/chicago02/2002-pro-tourchicago-qualifiers-12)**
 *   **[Tournament Location](#location)**
 *   **[Hotel information](#hotel)**
 *   **[Mandatory Registration](#registration)**
 *   **[Format](#format)**
 *   **[Prize Payout](#prize)**
-*   **[Masters Series and Masters Gateway](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/chicago02facts)**
+*   **[Masters Series and Masters Gateway](/en/events/2002/masters/2002-chicago-masters-tournament-format-document)**
 *   **[Artists](#artists)**
 *   **[Ancillary Events](#sides)**
 *   **[Player Contact](#contact)**
 *   **[Invitation List](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/invites)**
-*   **[Masters Series](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/chicago02inv) and [Masters Gateway](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/chicago02gwinv) Invitation List**
+*   **[Masters Series](/en/events/2002/masters/masters-series-3) and [Masters Gateway](https://web.archive.org/web/20020911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/chicago02gwinv) Invitation List**
 
 ### Tournament Location
 

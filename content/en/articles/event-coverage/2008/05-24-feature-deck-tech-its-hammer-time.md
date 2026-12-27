@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Paul “Neon” Cheon and Luis Scott-Vargas are two names on the **Magic** scene that have been intertwined since [U.S. Nationals in 2006](https://web.archive.org/web/20080524000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat06/welcome), when both of them made the team and kicked off what have turned out to be impressive **Magic** careers. Since that time, the two Californians have continued to work together on formats and this weekend came up with a doozy of a metagame choice. Granted, the two tell us that it might not exactly be a good deck, but it’s certainly something different, and it’s a lot of fun to play. I sat down with them to pick their brain (they share one really big one) on exactly what the deck is, where it came from, and how they thing it will fare against the field here this weekend.
+Paul “Neon” Cheon and Luis Scott-Vargas are two names on the **Magic** scene that have been intertwined since [U.S. Nationals in 2006](/en/events/2006/usnat06/cheon-conquers-all-at-u-s-nationals), when both of them made the team and kicked off what have turned out to be impressive **Magic** careers. Since that time, the two Californians have continued to work together on formats and this weekend came up with a doozy of a metagame choice. Granted, the two tell us that it might not exactly be a good deck, but it’s certainly something different, and it’s a lot of fun to play. I sat down with them to pick their brain (they share one really big one) on exactly what the deck is, where it came from, and how they thing it will fare against the field here this weekend.
 
 **Deck Name**: Hammer Time. (Cheon wanted to note that Luis names the decks, so don’t blame him.)
 

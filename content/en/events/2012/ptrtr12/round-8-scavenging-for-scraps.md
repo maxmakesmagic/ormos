@@ -60,11 +60,11 @@ archive_source:
   sha256: 57e3fc88a84c31ed52f0c5d423407c823884031721757ee136ba07cd247c928e
 render_recovery: []
 ---
-[Reid Duke vs. Denniz Rachid (Draft)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm7)
+[Reid Duke vs. Denniz Rachid (Draft)](/en/events/2012/ptrtr12/round-7-hold-me-close-electromancer)
 
 ## Denniz Rachid vs. Gaudenis Vidugiris (Draft)
 
-[Paulo Vitor Damo da Rosa vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
+[Paulo Vitor Damo da Rosa vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptrtr12/round-9-serving-swift-justice)
 
 * * *
 

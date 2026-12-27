@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Unless you're the size of a [Sneaky Homunculus](https://web.archive.org/web/20031216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sneaky%2BHomunculus) or are wearing powerful [Glasses of Urza](https://web.archive.org/web/20031216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glasses%2Bof%2BUrza), it can be hard to make out small details of **Magic** card art. 
 
-Have you seen the [little surfer](https://web.archive.org/web/20031216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115) on [Flame Wave](https://web.archive.org/web/20031216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), for example?
+Have you seen the [little surfer](/en/articles/arcana/2002/06-12-surfs-up) on [Flame Wave](https://web.archive.org/web/20031216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), for example?
 
 Let's take a zoomed-in view of a few of **Magic**'s "jinxed" items.
 
@@ -88,4 +88,4 @@ But did you know that *Mirrodin's* **[Jinxed Choker](https://web.archive.org/web
 
 [Jinxed Choker](https://web.archive.org/web/20031216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jinxed%2BChoker)
 
-Perhaps the [Flame Wave](https://web.archive.org/web/20031216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave)[surfer](https://web.archive.org/web/20031216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115) was a slightly less unsettling detail to zoom in on!
+Perhaps the [Flame Wave](https://web.archive.org/web/20031216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave)[surfer](/en/articles/arcana/2002/06-12-surfs-up) was a slightly less unsettling detail to zoom in on!

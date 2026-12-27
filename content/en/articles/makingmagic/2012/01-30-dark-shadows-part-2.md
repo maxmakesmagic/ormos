@@ -96,7 +96,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Last week, I began telling card-by-card stories of *Dark Ascension*. Whenever I'm the design lead, I tend to have more stories, so I couldn't fit everything in last week (nor this week, as you'll see). Today is part two of my stories. If you haven't read [part one](https://web.archive.org/web/20120130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/179), you might want to give it a peek, although unlike most multi-part columns this one stands alone better than most.
+Last week, I began telling card-by-card stories of *Dark Ascension*. Whenever I'm the design lead, I tend to have more stories, so I couldn't fit everything in last week (nor this week, as you'll see). Today is part two of my stories. If you haven't read [part one](/en/articles/makingmagic/2012/01-23-dark-shadows-part-1), you might want to give it a peek, although unlike most multi-part columns this one stands alone better than most.
 
 Before I continue where I left off, I need to talk about two cards I didn't talk about last week that I've received a lot of email on:
 
@@ -119,13 +119,13 @@ Grafdigger's Cage is what I call a developer's specialty card. It's designed to 
 
 The bigger question I can answer: Why make a card that hoses the very thing the set is pushing? The answer is that we've tried in the past not having answers to threats in the set and it has burned us on several occasions. (You sense a "once burnt, twice shy" theme?) Putting the answers in the same set is a good safety valve to make sure we didn't miss something. If Thing X gets out of control, answer to Thing X is right there to keep it in check.
 
-So why Grafdigger's Cage? Because development felt strongly that the environment needed access to it. Not to stop interesting graveyard decks but to be an answer to them if they get out of control. Zac talked about this [in much greater detail on Friday](https://web.archive.org/web/20120130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/179).
+So why Grafdigger's Cage? Because development felt strongly that the environment needed access to it. Not to stop interesting graveyard decks but to be an answer to them if they get out of control. Zac talked about this [in much greater detail on Friday](/en/articles/latestdevelopments/2012/01-27-cage-match).
 
 Now that I have those two cards out of the way, let's continue on.
 
 ![](https://i.ormos.uk/a6/c3/a6c3c926329c72c1d612104956e4e42eb681c20a8e17853e3a6560c1645d6b70.jpg)  
 
-The one question I keep getting on this card is: Why isn't it legendary? The answer happens to be in a column I wrote last May ("[The Issue Is Legen- Wait For It—Dary](https://web.archive.org/web/20120130000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/142)"—yes, by the way, that column was full of quotes by Barney from *How I Met Your Mother* because he was played by Neil Patrick Harris, who goes by NPH, just like the three-letter card code of *New Phyrexia*, the set that had just come out... stuff like that entertains me).
+The one question I keep getting on this card is: Why isn't it legendary? The answer happens to be in a column I wrote last May ("[The Issue Is Legen- Wait For It—Dary](/en/articles/makingmagic/2011/05-09-the-issue-is-legenwait-for-itdary)"—yes, by the way, that column was full of quotes by Barney from *How I Met Your Mother* because he was played by Neil Patrick Harris, who goes by NPH, just like the three-letter card code of *New Phyrexia*, the set that had just come out... stuff like that entertains me).
 
 At the time, many players were asking why I was making an issue out of something that wasn't an issue. I got numerous "If it ain't broke, don't fix it" letters. This card, though, does a good job of showing the problem. When deciding whether or not this card should be legendary, we had the following issue:
 
@@ -158,7 +158,7 @@ The *Dark Ascension* development team fiddled with the effects but the basic ide
 
 During my article on *Innistrad*'s design I talked about one of the things I had the team do in design meetings was take flavorful names (provided by team member Jenna Helland) and top-down design to them. This, for example, is how we got what I consider one of the best designs in *Innistrad*—[Evil Twin](https://web.archive.org/web/20120130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Twin). Jar of Eyeballs was one of these in-meeting, top-down-design cards.
 
-This was the card I previewed on my various social media outlets ([Twitter](http://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Google+](https://plus.google.com/107824009487778543249/posts)) and I got a very interesting reaction. Players tended to love the flavor of the card or felt like it was a warmed over version of [Shrine of Piercing Vision](https://web.archive.org/web/20120130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Piercing+Vision) (by the way—Jar of Eyeballs doesn't sacrifice itself to use). I joked in my "Tales from the Pit" comic that the card was a Melvin/Vorthos test. (Go [read this article](https://web.archive.org/web/20120130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr278) if you have no idea who Melvin or Vorthos are.) 
+This was the card I previewed on my various social media outlets ([Twitter](http://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Google+](https://plus.google.com/107824009487778543249/posts)) and I got a very interesting reaction. Players tended to love the flavor of the card or felt like it was a warmed over version of [Shrine of Piercing Vision](https://web.archive.org/web/20120130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrine+of+Piercing+Vision) (by the way—Jar of Eyeballs doesn't sacrifice itself to use). I joked in my "Tales from the Pit" comic that the card was a Melvin/Vorthos test. (Go [read this article](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) if you have no idea who Melvin or Vorthos are.) 
 
 I absolutely love cards like Jar of Eyeballs and my email showed me there are many who share my love. If you don't see the joy of getting two eyeball counters, then this card just isn't for you. If, on the other hand, you're first response is "What about a Cyclops? Or Spiders? Or [One-Eyed Scarecrow](https://web.archive.org/web/20120130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=One-Eyed+Scarecrow)?" then this card is for you. Enjoy.
 

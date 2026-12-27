@@ -52,7 +52,7 @@ archive_source:
   sha256: 8291b6df2dac10641edcb8568e817c96d8111dc181fc6edf3e7345f165f77712
 render_recovery: []
 ---
-### By Event Type | [By Format](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats2) | [Vs. Pro Tour Field](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats3) | [Career Accomplishments](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats4)
+### By Event Type | [By Format](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-by-format) | [Vs. Pro Tour Field](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-lifetime-vs-pro-tour-field) | [Career Accomplishments](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-career-accomplishments)
 
 These statistics show season match statistics of qualified players invited to Pro Tour *Journey into Nyx* in Pro Tour and Grand Prix events (through Grand Prix Philadelphia and Nagoya 2014). Qualified players have played at least 100 career matches in Pro Tours and Grand Prix.
 

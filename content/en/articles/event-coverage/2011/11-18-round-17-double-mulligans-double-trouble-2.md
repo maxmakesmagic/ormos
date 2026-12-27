@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Richard Bland (Punishing Zoo) vs. Ian Wood (Zoo)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
+[Richard Bland (Punishing Zoo) vs. Ian Wood (Zoo)](/en/events/2011/worlds11/round-16-youre-fired)
 
 ## David Caplan (CounterCat) vs. Janus Kofoed (Bant-Zoo)
 
-[Nico Bohny (Death Cloud) vs. Josh Utter-Leyton (CounterCat)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm18)
+[Nico Bohny (Death Cloud) vs. Josh Utter-Leyton (CounterCat)](/en/events/2011/worlds11/round-18-a-soul-crushing-of-the-ages)
 
 Well, well, well! What an interesting match we have here. While it may not have been apparent to you at first glance, there was quite the story brewing when the pairings came out for this penultimate round of Worlds. While neither of these players may be household names, they've thrust themselves into the forefront of some very interesting races.
 

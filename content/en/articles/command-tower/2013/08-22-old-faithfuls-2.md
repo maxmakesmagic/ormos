@@ -364,7 +364,7 @@ For some of you, Commander is the format that begs for the impossible to be made
 
 Rainbow Affects
 
-While it's clear that [monoclored decks can shine in Commander](https://web.archive.org/web/20130822000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ct/260), most decks lean toward using two or three, like [Anax and Cymede](https://web.archive.org/web/20130822000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/261) or [Maelstrom Wanderer](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Wanderer). 
+While it's clear that [monoclored decks can shine in Commander](/en/articles/command-tower/2013/08-15-one-isnt-the-loneliest-number), most decks lean toward using two or three, like [Anax and Cymede](/en/articles/feature/2013/08-19-heroes-vs-monsters) or [Maelstrom Wanderer](https://web.archive.org/web/20130822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Wanderer). 
 
 And then there's going for broke.
 
@@ -530,7 +530,7 @@ Bearly Hanging in There
 
 Commander is multiplayer, and multiplayer formats come with some different rules than duels. The words "each opponent" and "each player" weigh much heavier than in two-player **Magic**, and incorporating effects that affect everyone is an easy way to boost the power of a deck on Commander without otherwise changing the duel dynamic. 
 
-Group Hug decks find effects that are mostly beneficial to apply to everyone. But there's a dark side to the pink hippo of joy: [Bear Hug](https://web.archive.org/web/20130822000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/186). You might still hand out cards, creatures, and life, but you'd also follow it up with cards that punish players for receiving those gifts. 
+Group Hug decks find effects that are mostly beneficial to apply to everyone. But there's a dark side to the pink hippo of joy: [Bear Hug](/en/articles/seriousfun/2012/03-13-bear-hug). You might still hand out cards, creatures, and life, but you'd also follow it up with cards that punish players for receiving those gifts. 
 
 Bear Hug is the idea of a double-edged sword applied to an entire Commander deck.
 

@@ -130,7 +130,7 @@ render_recovery:
 
 "
 
-\[**Editor's note:** I also made [Wormfang Crab](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab) the [Card of the Day](https://web.archive.org/web/20020501000000/http://archive.wizards.com/default.asp?x=mtgcom/cotd/0502), just to make sure everyone sees the change.\]
+\[**Editor's note:** I also made [Wormfang Crab](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wormfang+Crab) the [Card of the Day](/en/articles/cardoftheday/2002/05-01-card-of-the-day-may-2002-2), just to make sure everyone sees the change.\]
 
   
 
@@ -351,6 +351,6 @@ Belbe, Phyrexian Ambassador
  -- Nick Blas, Davis, CA
 
 **A:** From **Mark Rosewater**, R&D senior designer:  
- "For starters, I'll assume that the question is why did we make a card as bad as [Aven Trooper](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Trooper)? Last time I had a question like this, I simply said bad cards were an intrinsic part of the game and got flooded with e-mail. So much so, I even wrote a column about bad cards (which you can see [here](https://web.archive.org/web/20020501000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr5) if you're interested).
+ "For starters, I'll assume that the question is why did we make a card as bad as [Aven Trooper](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Trooper)? Last time I had a question like this, I simply said bad cards were an intrinsic part of the game and got flooded with e-mail. So much so, I even wrote a column about bad cards (which you can see [here](/en/articles/makingmagic/2002/01-28-when-cards-go-bad) if you're interested).
 
 "But this time, I have a different answer. Why is [Aven Trooper](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Trooper) bad? Well, you see, *Torment* was the 'black set.' To achieve that, we not only wanted to raise up black, but we wanted to knock down black's enemies, white and green. We gave black more cards than normal and white and green less. In addition, we made sure that many of the set's best cards were black. The reverse meant that some of the set's worst cards should be white and green. [Aven Trooper](https://web.archive.org/web/20020501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Trooper) was one our attempts to hammer this point home. And from the audience's responses, we seemed to have succeeded."

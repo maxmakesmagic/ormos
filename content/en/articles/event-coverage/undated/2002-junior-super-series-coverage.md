@@ -96,7 +96,7 @@ Ross Anderson, 3-1
 
  
 
-[US Nationals Coverage](https://web.archive.org/web/20200803155746/http://archive.wizards.com/default.asp?x=sideboard/events/usnat02)
+[US Nationals Coverage](/en/articles/event-coverage/2002/05-31-2002-us-national-championship-coverage)
 
 ### Quick Interviews ([archive](/en/articles/event-coverage/2002/06-01-junior-super-series-quick-interview-archive))
 

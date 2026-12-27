@@ -95,7 +95,7 @@ When I was working at Sony Music, I moved from Ohio to San Diego, then to LA, an
 
 Most people know how the internet has had an impact on the sales of recorded music, but 2006 was an especially tough year for the music biz. Tower Records declared bankruptcy, and a lot of great independent record stores closed down. Although I still loved music, watching so many of my friends lose their jobs made me a bit of a sad panda.
 
-On March 12th, 2007, I was reading Mark Rosewater's article [You Can Say That Again](https://web.archive.org/web/20080602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr270), and at the bottom he mentioned that the **Magic** Brand Manager was looking for someone to join the marketing team, "someone who straddles the world of **Magic** and the world of corporate business." (like me!)
+On March 12th, 2007, I was reading Mark Rosewater's article [You Can Say That Again](/en/articles/makingmagic/2007/03-12-you-can-say-that-again), and at the bottom he mentioned that the **Magic** Brand Manager was looking for someone to join the marketing team, "someone who straddles the world of **Magic** and the world of corporate business." (like me!)
 
 My wife and I decided that maybe it was time to leave the glamour and excitement of the music industry to explore the glamour and excitement of the TCG industry. I applied online, and hardly 3 months later we had relocated from Chicago to Seattle to work at Wizards (my wife works in the finance department). And it's been great! Working at Wizards has been an incredible experience.
 

@@ -221,7 +221,7 @@ Green's signature spell, [Giant Growth](https://web.archive.org/web/200306270000
 
 ![Early Harvest](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Early+Harvest)
 
-A key component in many infinite mana combos, [Early Harvest](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) doesn't really have many other uses aside from harvesting said infinite mana. But boy, does it do the job well! Recently, Canadians have found a way to harvest (pun intended) this card to good effect in [Mirari's Wake](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) decks. Check out the Canadian Nationals coverage [on the Sideboard](https://web.archive.org/web/20030627000000/http://archive.wizards.com/default.asp?x=sideboard/events/natcan03) for more details.
+A key component in many infinite mana combos, [Early Harvest](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) doesn't really have many other uses aside from harvesting said infinite mana. But boy, does it do the job well! Recently, Canadians have found a way to harvest (pun intended) this card to good effect in [Mirari's Wake](https://web.archive.org/web/20030627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake) decks. Check out the Canadian Nationals coverage [on the Sideboard](/en/articles/event-coverage/2003/06-20-live-coverage-of-2003-canada-national-championship) for more details.
 
 ### 2) Crop Rotation
 

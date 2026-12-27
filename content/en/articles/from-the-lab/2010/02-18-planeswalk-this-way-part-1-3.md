@@ -75,7 +75,7 @@ Greetings, fellow Johnnies, and welcome to a results column that hopefully has b
 
 ![](https://i.ormos.uk/25/cf/25cf786be26ab169b11e20523324b96fafe9d6771bcdc00c008be712c30b2d9b.jpg)  
 
-This is the first of two results columns for the almighty Planeswalker Contest, which I kicked off at the end of last December. I've been plugging it as much as possible since, hoping to keep you all interested while I filtered out the results, and today is finally the day we see them! (If you are new to this Contest, go ahead and click [this link](https://web.archive.org/web/20100218000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/68) to read the original challenge.)
+This is the first of two results columns for the almighty Planeswalker Contest, which I kicked off at the end of last December. I've been plugging it as much as possible since, hoping to keep you all interested while I filtered out the results, and today is finally the day we see them! (If you are new to this Contest, go ahead and click [this link](/en/articles/from-the-lab/2009/12-10-hail-and-email) to read the original challenge.)
 
 Unlike the Birthday Contest (my first contest, which was held last summer), in which I had the painful task of selecting the overall best decks out of 238 submissions, I had it far easier this time. Instead of 'grading' decks against each other, I picked the best decks for each respective planeswalker that was in existence at the time. (This restriction counted out [Jace, the Mind Sculptor](https://web.archive.org/web/20100218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor).)
 

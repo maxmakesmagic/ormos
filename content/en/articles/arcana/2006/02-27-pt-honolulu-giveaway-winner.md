@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Again Magic Arcana is proud to introduce Jake Theis to announce the winner of the [PT Honolulu trip sweepstakes](/en/articles/arcana/2006/02-13-win-a-trip-to-pro-tour-honolulu-2).
 
-### [](https://web.archive.org/web/20060227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts)Coco-Nuts!
+### [](/en/events/2005/honolulu06/2006-pro-tourhonolulu)Coco-Nuts!
 
 More than 5700 **Magic** fans applied, but there could only be one winner.
 

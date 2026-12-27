@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in Kobe This information will help you to prepare now to attend in February. Pro Tour-Kobe will be held February 27th - 29th, 2004.
 
-*   **[Where and How to Qualify](https://web.archive.org/web/20031106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers)**
+*   **[Where and How to Qualify](/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers)**
 *   **[Tournament Location](#location)**
 *   **[Hotel Information](#hotels)**
 *   **[Mandatory Registration](#reg)**
@@ -73,7 +73,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Kobe This informati
 *   **[Side Events](#sides)**
 *   **[Travel Tips](#travel)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](https://web.archive.org/web/20031106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/invites)**
+*   **[Invitation List](/en/events/2003/kobe04/2003-pro-tourkobe-invitation-list)**
 
 ### Tournament Location
 

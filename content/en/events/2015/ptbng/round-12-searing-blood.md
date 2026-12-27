@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Nico Bohny vs. Melissa DeTora](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm10)
+[Nico Bohny vs. Melissa DeTora](/en/events/2014/ptbng14/round-10-seeing-red)
 
 ## Shaun McLaren (W/U/R Flash) vs. Lee Shi Tian (Blue Moon)
 
-[Raymond Tan vs. Jacob Wilson](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm13)
+[Raymond Tan vs. Jacob Wilson](/en/events/2014/ptbng14/round-13-an-aura-of-uncertainty)
 
 Shaun McLaren has been having a very good day. After dropping a lone match during yesterday's play, he ran a perfect 3-0 record off during the opening Draft rounds today to surge to the top of the standings. Now that things have transitioned to Modern, McLaren has returned to a U/W/R deck reminiscent of the deck Shahar Shenhar used to win the World Championship last year. Thanks to his excellent run, McLaren came into this round as the King of the Hill, an honor complete with his very own feature match table. Sitting across from him was Lee Shi Tian of Team MTG Mint Card, who had, earlier in the day, been the one sitting at the big boy table. He was running the clever Blue Moon control deck that has been one of the biggest innovations at this Pro Tour.
 

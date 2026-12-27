@@ -216,7 +216,7 @@ With almost 1200 decks submitted, we had a lot of interesting options. As I said
 
 **WORD FUN**
 
-Among the nearly 1200 decks submitted, there were almost 350 different words chosen. You can [go here](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/261b) for a complete breakdown of words submitted. Here were some of the more interesting comparisons we've come across (number indicates times that word was the keyword for a deck):
+Among the nearly 1200 decks submitted, there were almost 350 different words chosen. You can [go here](/en/articles/feature/2005/04-18-fun-with-auction-of-the-people-decks) for a complete breakdown of words submitted. Here were some of the more interesting comparisons we've come across (number indicates times that word was the keyword for a deck):
 
 Swamp 5, Forest 3, Mountain 1, Island 1, Plains 0  
  Death 23, Life 11  
@@ -231,9 +231,9 @@ Swamp 5, Forest 3, Mountain 1, Island 1, Plains 0
  Magic 7  
  Auction 0, of 5, the 2, People 6
 
-[See them all](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/261b)
+[See them all](/en/articles/feature/2005/04-18-fun-with-auction-of-the-people-decks)
 
-In the end, we've found our 17 decks for this year. To see the actual deck lists, you're going to need to [read Mark Gottlieb's column for this week](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg172), but I thought I'd give you a little taste today. Here are the 17 words that this year's decks are built around:
+In the end, we've found our 17 decks for this year. To see the actual deck lists, you're going to need to [read Mark Gottlieb's column for this week](/en/articles/houseofcards/2005/04-19-up-for-auction), but I thought I'd give you a little taste today. Here are the 17 words that this year's decks are built around:
 
 *   ability
 *   additional
@@ -261,9 +261,9 @@ I can't give away the rules text today, but I can say that it is almost exactly 
 
 ### A Touch of History
 
-Since you'll have to wait until May for this year's Invitational, that doesn't mean you have to go without any Invitational coverage. After all, we have eight years of history to tap into. Last year, for example, I wrote an article that told the [history of the Invitational](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/211). Along with recapping each event, this article includes links to all previous online coverage of the Invitational.
+Since you'll have to wait until May for this year's Invitational, that doesn't mean you have to go without any Invitational coverage. After all, we have eight years of history to tap into. Last year, for example, I wrote an article that told the [history of the Invitational](/en/articles/feature/2004/05-10-all-star-studded). Along with recapping each event, this article includes links to all previous online coverage of the Invitational.
 
-In addition, here's a link to [all of the tournament reports](https://web.archive.org/web/20050418000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ac/invitational) written by Invitees posted on the Wizards web site. We're even including two tournament reports by yours truly.
+In addition, here's a link to [all of the tournament reports](/en/events/2002/ac/magic-invitational-reports) written by Invitees posted on the Wizards web site. We're even including two tournament reports by yours truly.
 
 Please join us Tuesday, May 17 for the start of this year's Invitational. Remember that in addition to the winner's card, we will be letting the readers choose a card from among the remaining 15 submitted to be printed in a future set (although without the player's picture in the art or the sly flavor text reference).
 

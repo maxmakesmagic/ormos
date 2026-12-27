@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Melissa DeTora (Wolf Run Bant) vs. Tom Martell (The Aristocrats)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf4)
+[Melissa DeTora (Wolf Run Bant) vs. Tom Martell (The Aristocrats)](/en/events/2013/ptgtc13/quarterfinals-the-reason-we-play-the-games)
 
 ## Eric Froehlich (Saito Zoo) vs. Tom Martell (The Aristocrats)
 
-[Joel Larsson (UWR Flash) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/sf2)
+[Joel Larsson (UWR Flash) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/semifinals-spiraling-out-of-control)
 
 "I'm not taking this off until Jon pulls it off me with his own hands," Tom Martell said of the scarf he had worn through his improbable semifinals victory over the favored Melissa DeTora.
 

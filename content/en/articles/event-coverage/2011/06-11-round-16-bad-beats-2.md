@@ -228,4 +228,4 @@ Final result: Elie Pichon wins two games to one and advances to the first Pro To
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm16) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/qf1)
+[Previous Feature Match](/en/events/2011/ptnag11/round-16-red-dawn) | [Next Feature Match](/en/events/2011/ptnag11/quarterfinals-history)

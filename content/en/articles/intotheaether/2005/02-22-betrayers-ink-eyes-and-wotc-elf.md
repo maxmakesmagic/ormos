@@ -71,7 +71,7 @@ render_recovery: []
 ---
 ## Release events, Vanguard, and lots more
 
-Greetings! [I am back](/en/articles/intotheaether/2005/02-15-chainmastering-the-clans) from my week-long In-N-Out Burger binge, ready to talk *Betrayers of Kamigawa*. That's right, while I wasn't looking, the new set snuck up and prepared itself for [Release Events](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405) this weekend. Soon those new flip cards, Genju, Shoals, Ninja, Patrons, and legendary permanents will be in our greedy, grubby hands! Rejoice!
+Greetings! [I am back](/en/articles/intotheaether/2005/02-15-chainmastering-the-clans) from my week-long In-N-Out Burger binge, ready to talk *Betrayers of Kamigawa*. That's right, while I wasn't looking, the new set snuck up and prepared itself for [Release Events](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) this weekend. Soon those new flip cards, Genju, Shoals, Ninja, Patrons, and legendary permanents will be in our greedy, grubby hands! Rejoice!
 
 In fact, I can think of five distinct reasons to be excited about the weekend's events...
 
@@ -89,11 +89,11 @@ Third, for those of you who like the short, sweet Premiere Events, you can enter
 
 Finally, for those of you like the longer, more rigorous Premiere Events, you can enter the 128-person Sealed Deck tournaments. These are harder to win, but the prizes are bigger, paying out at a 4x prize payout (that's almost *fifty Betrayers* boosters for winning!).
 
-Check [here](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405) for all of the information on the Release Events and their schedule. I can't wait!
+Check [here](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) for all of the information on the Release Events and their schedule. I can't wait!
 
 ### 4\. Championship Event
 
-The prize payout, Higure avatars, friendly competition, and new cards are probably enough reasons to enter the Premiere Events. There's another one, though. If you win a 2x Event or place in the Top 4 of a 4x event, you qualify for the [Championship Event](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405), to be held on March 19th. Admission to the Championship is free to those who qualify, and you're looking at not only a whopping 6x prize payout, but the adoration of your fellow online players.
+The prize payout, Higure avatars, friendly competition, and new cards are probably enough reasons to enter the Premiere Events. There's another one, though. If you win a 2x Event or place in the Top 4 of a 4x event, you qualify for the [Championship Event](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events), to be held on March 19th. Admission to the Championship is free to those who qualify, and you're looking at not only a whopping 6x prize payout, but the adoration of your fellow online players.
 
 We called the winner of the *Champions of Kamigawa* Championship **the** Champion of Kamigawa, so what is she this time? I guess you get to be The Ultimate Betrayer or something.
 
@@ -129,7 +129,7 @@ VaiN (aka Mats Neumann from Sweden) won [the last Championship Event](/en/articl
 
 Now, as someone who feels [a particular connection](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/bok/inkeyes) with Ink-Eyes, I have to say that I'm a wee bit jealous. I'll try my darndest to qualify for the Championship myself, but if I *don't* win the grand prize, don't be surprised if someone mugs your mail carrier.
 
-I really can't wait! Remember, you can go [here](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405) to learn everything you need about the upcoming events and their prizes.
+I really can't wait! Remember, you can go [here](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) to learn everything you need about the upcoming events and their prizes.
 
 ### Introducing elf
 

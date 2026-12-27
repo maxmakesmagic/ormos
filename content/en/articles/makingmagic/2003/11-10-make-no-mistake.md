@@ -102,7 +102,7 @@ But *Homelands* taught Wizards of the Coast a crucial lesson about **Magic**. Th
 
 ### #2 - Biggest Mistake - Card Development - *Urza's Saga*
 
-Last week I was at [Pro Tour New Orleans](https://web.archive.org/web/20031110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptno03). The format was Extended. After Worlds, R&D banned three cards from the format and *Mirrodin* was added. The result was a blisteringly fast environment with consistent turn three kills and occasional turn two kills (and the super rare turn one kill). Compared to the Extended environment when *Urza's Saga* was first added, this format seems like molasses. The joke at PT Paris (the event where Extended with freshly released *Urza's Saga* was played) was that the game had three stages. The early game - that's the coin flip. The mid game - choosing your mulligans. And the late game - turn one.
+Last week I was at [Pro Tour New Orleans](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans). The format was Extended. After Worlds, R&D banned three cards from the format and *Mirrodin* was added. The result was a blisteringly fast environment with consistent turn three kills and occasional turn two kills (and the super rare turn one kill). Compared to the Extended environment when *Urza's Saga* was first added, this format seems like molasses. The joke at PT Paris (the event where Extended with freshly released *Urza's Saga* was played) was that the game had three stages. The early game - that's the coin flip. The mid game - choosing your mulligans. And the late game - turn one.
 
 As someone who was on the development team I can only shake my head in embarrassment. *Urza's Saga* has cards in it so insanely powerful, a trained monkey should have caught them. The only set in all existence with a higher power level (and even this is debatable) is *Alpha*. And *Alpha* was working off a very different premise, that the average **Magic** player would only spend $30 to $50 on cards meaning that there would only be one [Black Lotus](https://web.archive.org/web/20031110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) or one [Ancestral Recall](https://web.archive.org/web/20031110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall) in the entire neighborhood, and thus could exist at a much higher power level than the other cards.
 
@@ -116,7 +116,7 @@ This mechanic proved to be fundamentally broken. The major problem with it was t
 
 ### #4 - Biggest Mistake - Mechanics - Too Weak - Band with Others
 
-There are a number of options for this category, but I chose the one that seemed to have wandered the farthest down the wrong path. Band with Others is wrong in so many ways. I would start to explain all the craziness of it, but Mark Gottlieb wrote such an excellent article ("[Absurd or Ridiculous? You Decide](https://web.archive.org/web/20031110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/21)") about it, I figured I'd just point you to it.
+There are a number of options for this category, but I chose the one that seemed to have wandered the farthest down the wrong path. Band with Others is wrong in so many ways. I would start to explain all the craziness of it, but Mark Gottlieb wrote such an excellent article ("[Absurd or Ridiculous? You Decide](/en/articles/feature/2002/03-06-absurd-or-ridiculous-you-decide)") about it, I figured I'd just point you to it.
 
 ### #5 - Biggest Mistake - Mechanics - Too Confusing in the Rules - Licids
 
@@ -202,7 +202,7 @@ This is a great example of how a tiny detail can ripple into major confusion.
 
 ### #18 - Biggest Mistake - New Card Frames - The Artifact Border
 
-I've included this category to stress that we still make mistakes. And this one was a real screw-up on our end. Players shouldn't have to look that close to tell artifacts apart from white cards. But as Randy talked about in his column three Fridays ago ("[A Scary Card Frame Story](https://web.archive.org/web/20031110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb95)"), we'll be fixing the problem come *Fifth Dawn*. Read Randy's column for all the details.
+I've included this category to stress that we still make mistakes. And this one was a real screw-up on our end. Players shouldn't have to look that close to tell artifacts apart from white cards. But as Randy talked about in his column three Fridays ago ("[A Scary Card Frame Story](/en/articles/latestdevelopments/2003/10-31-a-scary-card-frame-story)"), we'll be fixing the problem come *Fifth Dawn*. Read Randy's column for all the details.
 
 ### #19 - Biggest Mistake - On The Pro Tour - Terry Borer's "Do You Have Any Fast Effects?"
 

@@ -53,7 +53,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/b3/3a/b33aa338292ca8f7a1c7e6cd1a12a9d3506b6b1209bf66a8fae2d8088e58ef3a.jpg)*Gary Wise vs. Masayuki Higashino*
 
-These two players met once before at Worlds 2000, where Wise emerged victorious. There was a bit of irony in this matchup, since a recent [Wise Words](https://web.archive.org/web/20000101000000/http://archive.wizards.com/default.asp?x=sideboard/ww/20020107) column sings the praises of Japanese Magic. "I just wrote in Wise Words that I don't want to play against Japanese players anymore because they're getting too good. Now I have to play against one!"
+These two players met once before at Worlds 2000, where Wise emerged victorious. There was a bit of irony in this matchup, since a recent [Wise Words](/en/events/2002/ww/wise-words-goodbye-2001) column sings the praises of Japanese Magic. "I just wrote in Wise Words that I don't want to play against Japanese players anymore because they're getting too good. Now I have to play against one!"
 
 ### Game 1
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Joel Larsson (UWR Flash) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/sf2)
+[Joel Larsson (UWR Flash) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/semifinals-spiraling-out-of-control)
 
 ## Joel Larsson (UWR Flash) vs. Tom Martell (The Aristocrats)
 

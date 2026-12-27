@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Previously on [Making **Magic**](https://web.archive.org/web/20100405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/84):
+Previously on [Making **Magic**](/en/articles/makingmagic/2010/03-29-on-the-rise-part-i):
 
 > **A desire to keep the "lands matters" theme to two sets and a substantial third act shift pushed Ramp;D to make the final expansion of the *Zendikar* block a large set with a mechanical reboot. The task was given to Brian Tinsman and his design team (Aaron Forsythe, Graeme Hopkins, Devin Low, Greg Marques, and Bill McQuillan). Their task was simple: make a set that imagines a world in which the monstrous Eldrazi have broken free of their prison inside Zendikar. To do this, the team figured out how to make the Eldrazi, imagining them into giant colorless creatures. With that task accomplished, all that remained was to craft an environment where they could be played.**
 
@@ -175,7 +175,7 @@ The solution to the textiness issue was a new frame treatment. Rather than spell
 
 Second, [Figure of Destiny](https://web.archive.org/web/20100405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Figure+of+Destiny) had a more complex issue. Because we wanted you to spend mana over time, we made the "leveling up" an activated ability. As restricting this to sorcery speed would have added even more text, we allowed it at instant speed. It was clear to the design team, though, that allowing every card to level up at instant speed was going to be a problem. Creating a new frame allowed us to make use of a keyword tucking the sorcery speed of the change into the reminder text.
 
-I've gotten plenty of mail and tweets from players that are quite upset about the sorcery restriction for the upgrades. Why did we do it? There are a number of reasons, but here is the main design one. (This snippet is from an article I wrote called [Decisions, Decisions, Part I](https://web.archive.org/web/20100405000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/49); since it said it so well I decided to just reprint this explanation rather than paraphrase it.)
+I've gotten plenty of mail and tweets from players that are quite upset about the sorcery restriction for the upgrades. Why did we do it? There are a number of reasons, but here is the main design one. (This snippet is from an article I wrote called [Decisions, Decisions, Part I](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i); since it said it so well I decided to just reprint this explanation rather than paraphrase it.)
 
 > As today is a design principle day, I'm going to define a bunch of terms to help clarify what I'm talking about. Let me stress that I'm going to twist the meaning of some of these words to get the connotation I need. While the English language is vast, it still can fail when you start talking in fine detail, so please pardon me as I whip a few words into the shape/definition that explains my point.
 > 

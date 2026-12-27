@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Raymond Tan vs. Jacob Wilson](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm13)
+[Raymond Tan vs. Jacob Wilson](/en/events/2014/ptbng14/round-13-an-aura-of-uncertainty)
 
 ## Tim Rivera (U/R/W Twin) vs. Jingwei Zheng (W/U/R Flash)
 
-[Chris Fennell vs. Dominik Prosek](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm15)
+[Chris Fennell vs. Dominik Prosek](/en/events/2014/ptbng14/round-15-the-final-points)
 
 "This is the first time you've featured us," Jingwei Zheng said as he sat down across from Tim Rivera in the feature match.
 

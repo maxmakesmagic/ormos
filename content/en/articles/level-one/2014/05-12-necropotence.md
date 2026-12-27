@@ -93,7 +93,7 @@ render_recovery:
 ---
 In the history of **Magic**, there have been few cards so defining, that have taught us so much, as [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence).
 
-Over the last couple of weeks, we have talked about the relationship between [cards and life total](https://web.archive.org/web/20140512000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/297) or [life into card advantage](https://web.archive.org/web/20140512000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/298). [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) makes such relationships explicit.
+Over the last couple of weeks, we have talked about the relationship between [cards and life total](https://web.archive.org/web/20140512000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/297) or [life into card advantage](/en/articles/level-one/2014/05-05-card-advantagelife-and-card-advantage). [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) makes such relationships explicit.
 
 ![](https://i.ormos.uk/ef/de/efdee3563dd332cac0e61ee868b0d98a50f55b43cdbcfb368ea2a039c8beb24d.jpg)
 
@@ -209,7 +209,7 @@ The Mad Genius of **Magic**, Erik Lauer (currently of R&D), was the first deck d
 
 We all learned, though.
 
-Because when you had [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) on the battlefield, you basically played by different rules than everyone else. We have, for example, spent many episodes of Level One talking about [card advantage](https://web.archive.org/web/20140512000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/lo/286). Players with [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) on the battlefield took card advantage as a given. They could draw as many cards as they liked! These players were differently bounded.
+Because when you had [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) on the battlefield, you basically played by different rules than everyone else. We have, for example, spent many episodes of Level One talking about [card advantage](/en/articles/makingmagic/2014/02-10-card-advantage). Players with [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) on the battlefield took card advantage as a given. They could draw as many cards as they liked! These players were differently bounded.
 
 When you have, effectively, all the cards you want... what do you worry about?
 
@@ -567,7 +567,7 @@ Another "lock" deck, Turbo [Stasis](https://web.archive.org/web/20140512000000/h
 </div>
 </section>
 
-The Sligh deck—innovator of [the mana curve](https://web.archive.org/web/20140512000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/292)—arose during the height of [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence).
+The Sligh deck—innovator of [the mana curve](/en/articles/level-one/2014/03-24-mana-curve)—arose during the height of [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence).
 
 Because, if the opponent isn't going to value his or her life points (cards being so attractive)... you can punish that opponent by focusing on direct damage and offense.
 
@@ -659,7 +659,7 @@ The kill was [Illusions of Grandeur](https://web.archive.org/web/20140512000000/
 
 So, part of this two-card combo kill was gaining 20 life in the middle. Gaining 20 life is awesome, and particularly awesome in a deck that translates life into card advantage.
 
-[Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) was both central to the deck and an add-on to the *[strategy](https://web.archive.org/web/20140512000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/284)*. If your opponent wanted to try to push against your [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)... you could just use [Demonic Consultation](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation), [Vampiric Tutor](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), and the mana acceleration to get out [Illusions of Grandeur](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur), maybe pay a turn, and then [Donate](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) it to the opponent.
+[Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) was both central to the deck and an add-on to the *[strategy](/en/articles/level-one/2014/01-27-strategy)*. If your opponent wanted to try to push against your [Necropotence](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence)... you could just use [Demonic Consultation](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation), [Vampiric Tutor](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), and the mana acceleration to get out [Illusions of Grandeur](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Illusions+of+Grandeur), maybe pay a turn, and then [Donate](https://web.archive.org/web/20140512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Donate) it to the opponent.
 
 Or, you could set aside a big chunk of cards—maybe considering how much damage your opponent could do the next turn, leaving yourself 1 more life than that—to ensure a perfect hand that would get you all your necessary combo pieces and the mana necessary to get everything going.
 

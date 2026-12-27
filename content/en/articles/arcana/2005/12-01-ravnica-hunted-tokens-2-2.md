@@ -63,7 +63,7 @@ render_recovery: []
 ---
 As we've seen before, original art is often commissioned for the tokens of token-generating cards, either for **Magic** Player Rewards prizes or to serve as the visuals for ***Magic** Online* creature tokens. 
 
-Way back during *Ravnica* previews, we showed you the [first set of token art](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/913) for *Ravnica's* Hunted creatures. Today we show you the rest.
+Way back during *Ravnica* previews, we showed you the [first set of token art](/en/articles/arcana/2005/09-26-ravnica-hunted-tokens-1) for *Ravnica's* Hunted creatures. Today we show you the rest.
 
 When your opponent plays out the two-mana 7/7 trampler **[Hunted Horror](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror)**, you get a pair of 3/3 pro-black hunters. Centaurs, to be exact:
 

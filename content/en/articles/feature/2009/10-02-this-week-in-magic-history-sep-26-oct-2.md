@@ -71,4 +71,4 @@ This time around they faced Slay Pillage Gerard (Jonathan Sonne, Scott McCord, a
 
 The repeat performance further elevated Kai to a mammoth six Pro Tour wins and raised his teammate Baberowski has three to his name, putting him above Jon Finkel and Tommi Hovi. Blume's two wins tied him for third place. Not only were Phoenix Foundation the undisputed masters of Team Rochester, they became the top three players in terms of Pro Tour wins! How ridiculous! No wonder two out of the three of them are in the [Pro Tour Hall of Fame](https://web.archive.org/web/20091002000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-11-22-1)! Congratulations to Phoenix Foundation, Pro Tour–Boston Champions!
 
-*   [**More Coverage**](https://web.archive.org/web/20091002000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos02)
+*   [**More Coverage**](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston)

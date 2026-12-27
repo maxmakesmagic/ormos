@@ -89,7 +89,7 @@ The, shall we say, “contestants” are divided into two teams and are given a 
 
 Jason was fired because he decided to have his group not meet the president of the jet rental company. Just before he fired him, Trump explained that not talking with the client was a crucial mistake. And that's when I realized what today's column should be. You see, all of you are my clients. My job is to make you guys happy. In order to do this I need feedback.
 
-In addition, I just got promoted to a new position. (Feel free to check out [Randy's column](https://web.archive.org/web/20040216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb101) for all the details.) I've been given a great deal of responsibility. I want to make sure that I'm making informed decisions. This isn't to say that I have no means of collecting information from the public. After all, I do go out of my way to encourage you all to write in on a weekly basis. But today is different. Today, I am creating a column whose sole purpose is to extract information from all of you about what you want out of **Magic**.
+In addition, I just got promoted to a new position. (Feel free to check out [Randy's column](/en/articles/latestdevelopments/2003/12-12-news-from-the-world-of-magic) for all the details.) I've been given a great deal of responsibility. I want to make sure that I'm making informed decisions. This isn't to say that I have no means of collecting information from the public. After all, I do go out of my way to encourage you all to write in on a weekly basis. But today is different. Today, I am creating a column whose sole purpose is to extract information from all of you about what you want out of **Magic**.
 
 ### The Guidelines
 

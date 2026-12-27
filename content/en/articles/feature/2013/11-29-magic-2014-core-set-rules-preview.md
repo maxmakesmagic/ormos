@@ -71,7 +71,7 @@ Also, creating a copy of a legendary permanent controlled by another player will
 *   You control Teysa, Orzhov Scion. Your opponent enchants it with Pacifism. You cast another Teysa, Orzhov Scion. You choose the new one to remain on the battlefield. The one enchanted by Pacifism is put into its owner's graveyard (and then so is the Pacifism).
 *   Your opponent controls Ruric Thar, the Unbowed. You cast Progenitor Mimic, copying it. Both creatures may stay on the battlefield as long as they're controlled by different players. After Progenitor Mimic's ability creates a token copy of Ruric Thar, you must choose one to stay on the battlefield. The other will be put into its owner's graveyard as a state-based action.
 
-I've recruited ace developer [Sam Stoddard](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=sam%20stoddard) to write more about R&D's motivations behind this change and the change to the "Planeswalker uniqueness rule." You should check out his article [here](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/248f). Oh, didn't I mention the Planeswalker one? Well then...
+I've recruited ace developer [Sam Stoddard](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=sam%20stoddard) to write more about R&D's motivations behind this change and the change to the "Planeswalker uniqueness rule." You should check out his article [here](/en/articles/makingmagic/2013/05-23-legendary-rule-change). Oh, didn't I mention the Planeswalker one? Well then...
 
 ### The "Planeswalker Uniqueness Rule"
 
@@ -82,7 +82,7 @@ The "Planeswalker uniqueness rule" is getting a very similar update to what the 
 *   You control Jace Beleren. On your turn, you activate one of his abilities. You then cast Jace, Architect of Thought. You now control two Planeswalkers with the Planeswalker type Jace. You choose Jace, Architect of Thought to remain on the battlefield. Jace Beleren is put into your graveyard. You can activate one of the loyalty abilities of Jace, Architect of Thought.
 *   Your opponent controls Chandra Nalaar. You cast Chandra, the Firebrand. Both permanents may stay on the battlefield as long as they're controlled by different players.
 
-Again, Sam's article has much more information on these changes. Check it out [here](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/248f). And I really can't stress enough: these changes aren't in effect until July 13 in live tournaments and July 24 on **Magic Online**.
+Again, Sam's article has much more information on these changes. Check it out [here](/en/articles/makingmagic/2013/05-23-legendary-rule-change). And I really can't stress enough: these changes aren't in effect until July 13 in live tournaments and July 24 on **Magic Online**.
 
 ![](https://i.ormos.uk/6f/8a/6f8a106b771473946619b4adbf8aa8a5b29428f2c8d26b739efb29ffd71f1b0f.jpg)
 

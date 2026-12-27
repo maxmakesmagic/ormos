@@ -439,7 +439,7 @@ You may remember the Momir Vig avatar from the enjoyable Momir BASIC format. But
 
 ### *Magic Online* 3.0 news
 
-It has been a while since [the last time I talked about Magic Online 3.0](https://web.archive.org/web/20070110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk5). The development team has worked hard in the last couple months, and I am pleased to announce that we are now approaching the start of the internal beta. I performed a short interview with Justin Ziran, ***Magic** Online's* Brand Manager, so I got some news for you.
+It has been a while since [the last time I talked about Magic Online 3.0](/en/articles/onlinetech/2006/09-13-the-latest-online-standard-and-mtgo-iii-news). The development team has worked hard in the last couple months, and I am pleased to announce that we are now approaching the start of the internal beta. I performed a short interview with Justin Ziran, ***Magic** Online's* Brand Manager, so I got some news for you.
 
 **Online Tech**: Hi Justin! It's been a while since we've heard news here about ***Magic** Online* 3.0. What's the current status?
 

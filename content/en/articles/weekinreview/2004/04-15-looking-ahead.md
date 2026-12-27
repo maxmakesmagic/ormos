@@ -83,7 +83,7 @@ I'm disappointed that there are only two team Grand Prix this year. What's worse
 
 While it is always unclear who is going to win, I have heard of multiple bets where even odds were given on Phoenix Foundation making it into the top 4 in Bochum – and in one case even odds given on that team winning the tournament!
 
-In United States, my own Team Illuminati has probably had the most success in the format on the Grand Prix circuit, [winning one](https://web.archive.org/web/20040415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gppit03) and [making finals](https://web.archive.org/web/20040415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpnj02) in another GP over the last two years. Unfortunately we won't be back to defend the title. Instead, I am teaming up with Darwin Kastle and Rob Dougherty, to substitute for Dave Humphreys who is unable to attend now that he lives on the west coast. 
+In United States, my own Team Illuminati has probably had the most success in the format on the Grand Prix circuit, [winning one](/en/articles/event-coverage/2003/05-31-live-coverage-of-2003-grand-prix-pittsburgh) and [making finals](/en/articles/event-coverage/2002/06-29-grand-prix-new-jersey-coverage) in another GP over the last two years. Unfortunately we won't be back to defend the title. Instead, I am teaming up with Darwin Kastle and Rob Dougherty, to substitute for Dave Humphreys who is unable to attend now that he lives on the west coast. 
 
 ### Player of the Year Race Update
 

@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Oh, we tease. We tease because we love.
 
-It's the *Ninth Edition* of **Magic**'s Core Set, it was created with [your help](https://web.archive.org/web/20090603113844/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup), and it's coming this summer. Here are some product shots.
+It's the *Ninth Edition* of **Magic**'s Core Set, it was created with [your help](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up), and it's coming this summer. Here are some product shots.
 
 ![Ninth Edition booster display](https://i.ormos.uk/5b/d9/5bd909d6634d2da1bd15dfe69e2e885781e788fbb9441187565f61fb68f4c295.jpg)  
  *Ninth Edition booster display* 

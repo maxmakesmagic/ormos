@@ -95,7 +95,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-The next few weeks are exciting times for Magic players. A new set is out, formats are undefined, and there's no better time to bring all sorts of brews to the battlefield. [Last week](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/284), I took a look at the previous rulers of the format, and this week I'll take a look at the once and future king (okay, maybe just the future king).
+The next few weeks are exciting times for Magic players. A new set is out, formats are undefined, and there's no better time to bring all sorts of brews to the battlefield. [Last week](/en/articles/top-decks/2014/01-31-devotion-reborn), I took a look at the previous rulers of the format, and this week I'll take a look at the once and future king (okay, maybe just the future king).
 
 That king, of course, is [Brimaz, King of Oreskos](https://web.archive.org/web/20140207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos).
 
@@ -103,9 +103,9 @@ That king, of course, is [Brimaz, King of Oreskos](https://web.archive.org/web/2
 
  
 
-[I've said a lot about Brimaz](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/282), and now it's time to look at how he might fit into decks. The first (and most obvious) application is to add Brimaz to a pile of Plains and white creatures, a combination that could just be the best. Sometimes the simplest answer is the right one.
+[I've said a lot about Brimaz](/en/articles/top-decks/2014/01-17-introducing-top-decks), and now it's time to look at how he might fit into decks. The first (and most obvious) application is to add Brimaz to a pile of Plains and white creatures, a combination that could just be the best. Sometimes the simplest answer is the right one.
 
-First, let's look at the list that Ben Stark made Top 4 with at [Grand Prix Dallas](https://web.archive.org/web/20140207000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome) (with two other copies finishing in the Top 16 and one in the Top 64).
+First, let's look at the list that Ben Stark made Top 4 with at [Grand Prix Dallas](/en/events/2013/gpdfw13/gutierrez-seizes-victory-in-fort-worth) (with two other copies finishing in the Top 16 and one in the Top 64).
 
 <section class="archive-deck" data-deck id="ben_starks_mostly_white_orzhov_aggro">
 <h2>Ben Stark's Mostly White Orzhov Aggro</h2>
@@ -341,7 +341,7 @@ When I say mono-black, I don't mean the control deck, either. One of the cards t
 
  
 
-I like that this is a solid three-drop and a solid five-drop all in one, both of which will take large chunks out of your opponent's life total and small chunks out of yours. Harkening back to the [mono-black aggro deck](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/1365) Owen Turtenwald played a few months ago (before he decided to win every tournament possible with mono-black control), we get the following:
+I like that this is a solid three-drop and a solid five-drop all in one, both of which will take large chunks out of your opponent's life total and small chunks out of yours. Harkening back to the [mono-black aggro deck](/en/articles/daily-deck/2013/11-15-mono-black-aggro) Owen Turtenwald played a few months ago (before he decided to win every tournament possible with mono-black control), we get the following:
 
 <section class="archive-deck" data-deck id="mono-black_aggro">
 <h2>Mono-Black Aggro</h2>

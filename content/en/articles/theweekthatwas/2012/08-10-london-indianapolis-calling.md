@@ -89,9 +89,9 @@ Just like the Olympics have certain countries that you think of as powerhouses�
 
 While the team competition at Worlds was dominated by the United States early on in the game's history, the trophy has been well traveled in recent years. I caught up with a handful of National Champions to discuss their teams, preparation, and their chances of "medaling" next week in Indy.
 
-[Pro Tour Paris](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) Top 8 competitor Vincent Lemoine of Belgium is no stranger to team competition. He first emerged on the Sunday stage when the Belgian team made it to the finals of the 2004 Worlds in San Francisco. Apart from maybe Slovakia, no team has lined up with as deep a pool of Pro Tour experience in all four seats of the team. Peter Vieren is the least experienced of the bunch, but has been to the Pro Tour several times over the past few seasons, along with his brother Pascal—two players Lemoine cited as current top Belgians.
+[Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) Top 8 competitor Vincent Lemoine of Belgium is no stranger to team competition. He first emerged on the Sunday stage when the Belgian team made it to the finals of the 2004 Worlds in San Francisco. Apart from maybe Slovakia, no team has lined up with as deep a pool of Pro Tour experience in all four seats of the team. Peter Vieren is the least experienced of the bunch, but has been to the Pro Tour several times over the past few seasons, along with his brother Pascal—two players Lemoine cited as current top Belgians.
 
-Christophe Gregoire has been on the train for several years after breaking into the Top 8 of [Pro Tour Honolulu in 2009](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/pthon09/welcome). As far as Lemoine is concerned, Gregoire is the most technically proficient player on the team—in the country even.
+Christophe Gregoire has been on the train for several years after breaking into the Top 8 of [Pro Tour Honolulu in 2009](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise). As far as Lemoine is concerned, Gregoire is the most technically proficient player on the team—in the country even.
 
 "I nicknamed him 'the machine' because once he's on fire, nothing can stop him," said Lemoine, who added that Gregoire played on a previous National team with Mark Dictus and Bernado Da Costa Cabral in Worlds at Paris.
 
@@ -101,7 +101,7 @@ Christophe Gregoire has been on the train for several years after breaking into 
 
 As for the final member of the team, Lemoine was hoping to secure an already impressive legacy for four-time Pro Tour Top 8 competitor Marijn Lybaert, who becomes eligible for Hall of Fame induction on next year's ballot. As you can imagine, Lemoine was quite excited to have Belgium's most successful Pro Tour player on the squad.
 
-"The week after Marijn qualified, we met in Manchester and celebrated it together," said Lemoine. Once the last spot was determined, further meet-ups were required. "Once we knew Peter was qualified, we prepared for testing. We met every Saturday and Sunday after [GP Ghent](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpgnt12/welcome) in Bruxelles, Ghent, and at Marijn's place. Two of us tested Block and the two others played Modern.
+"The week after Marijn qualified, we met in Manchester and celebrated it together," said Lemoine. Once the last spot was determined, further meet-ups were required. "Once we knew Peter was qualified, we prepared for testing. We met every Saturday and Sunday after [GP Ghent](/en/events/2012/gpgnt12/schunemann-storms-to-victory-in-ghent) in Bruxelles, Ghent, and at Marijn's place. Two of us tested Block and the two others played Modern.
 
 "The first meeting place in Bruxelles was epic because we were joined in testing by none other than Geoffrey Siron, Bernardo Da Costa Cabral, Geert Coeckelberghand, and Alexander Darras."
 
@@ -111,7 +111,7 @@ There are multiple forces driving Lemoine to succeed at this event. For one, a T
 
 "\[Winning\] would mean a lot for a little country like Belgium," said Lemoine. "Back in San Francisco where we finished second it was already like winning and people were just crazy about it. Look at the Olympic Games, Belgians are not really on top. I consider it a medal if we win it all."
 
-[Pro Tour San Juan](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsj10/welcome) competitor Jeremy Neeman will lead an Australian team looking to take their team event just a little further. Over the past four seasons they have finished second twice, and Jeremy knows that a win is within their grasp, especially since the WMCQs have left him with as good a team as he could have hoped for.
+[Pro Tour San Juan](/en/events/2010/ptsj10/paulo-celebrates-six-on-the-beach-in-san-juan) competitor Jeremy Neeman will lead an Australian team looking to take their team event just a little further. Over the past four seasons they have finished second twice, and Jeremy knows that a win is within their grasp, especially since the WMCQs have left him with as good a team as he could have hoped for.
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw207_nee.jpg)
 
@@ -119,7 +119,7 @@ There are multiple forces driving Lemoine to succeed at this event. For one, a T
 
 "Our team is the best we've ever fielded," Neeman flat-out stated. "Three of the members are without doubt among the top five players in the country—myself, Justin Cheung, and John-Paul Kelly. Johnathan Winter is a bit of an unknown factor at this point, but he seems like a competent player from the limited interactions I've had with him."
 
-Kelly's biggest finish came in 2009 when he just missed making the Top 8 of [Pro Tour Austin](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome). Throw in a couple of Top 50s, Top 8 at Nationals, along with being one of only a handful of Australians to Top 16 a Pro Tour. Justin Cheung has long been one of Australia's most highly regarded players—a member of the silver-medaled team in 2008—and Neeman was excited about the chance to play with him.
+Kelly's biggest finish came in 2009 when he just missed making the Top 8 of [Pro Tour Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory). Throw in a couple of Top 50s, Top 8 at Nationals, along with being one of only a handful of Australians to Top 16 a Pro Tour. Justin Cheung has long been one of Australia's most highly regarded players—a member of the silver-medaled team in 2008—and Neeman was excited about the chance to play with him.
 
 "He's a great guy and an inspiring *Magic* player. I've known him for a long time, and we've both been among the best in Australia, but in a strange quirk of fate I've actually never traveled to a Pro Tour with him," said Neeman. "I only made it onto the train a couple years ago, and since 2010 Justin's been on an unfortunate streak of coming 2nd in every PTQ he attends. Ok, that's a slight exaggeration, but he has something like five second places with a third and fourth thrown in there for good measure. Winning the MCQ was definitely his due."
 
@@ -153,9 +153,9 @@ With international competition dominating all aspects of British life these past
 
 "It would be a huge boost to the UK *Magic* community, who love to follow the big events and are always very supportive of our players who do make it to the PT level. And after the Olympics, bringing home one more 'gold' would be quite appropriate."
 
-Canada's Alexander Hayne had a [whirlwind tournament in Barcelona](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome) that saw him miraculously win the tournament behind a host of angels. On the way to the podium he also won Rookie of the Year and spots in the Player's Championship and the captaincy of the Canadian National Team while surfing a crest of national pride that his country has not known since the glory days of Gab Tsang and Terry Borer.
+Canada's Alexander Hayne had a [whirlwind tournament in Barcelona](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) that saw him miraculously win the tournament behind a host of angels. On the way to the podium he also won Rookie of the Year and spots in the Player's Championship and the captaincy of the Canadian National Team while surfing a crest of national pride that his country has not known since the glory days of Gab Tsang and Terry Borer.
 
-The team features Lucas Siow—at one point in time among the most dominant Constructed players on the Pro Tour—and [2011 National Champion Marc Anderson](https://web.archive.org/web/20120810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/canat11/welcome), who finished 12th that year at Worlds and 5th in teams. They are joined by the relatively unknown Jamie Blanchette, but Hayne was looking forward to having the rogue deck builder on the squad.
+The team features Lucas Siow—at one point in time among the most dominant Constructed players on the Pro Tour—and [2011 National Champion Marc Anderson](/en/events/2011/canat11/anderson-reigns-in-the-great-white-north), who finished 12th that year at Worlds and 5th in teams. They are joined by the relatively unknown Jamie Blanchette, but Hayne was looking forward to having the rogue deck builder on the squad.
 
 Hayne explained their preparation methods so far:
 

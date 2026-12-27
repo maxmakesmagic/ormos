@@ -197,7 +197,7 @@ Merfolk were my first flavorful grab for Stormtide Leviathan. [Pelakka Wurm](htt
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf98_wurmArt.jpg)  
 
-Green is the obvious king of fatties and aside from particular cycles and exceptions (I'm looking at YOU [***Magic** 2011* Titans](https://web.archive.org/web/20100706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/483)!) to skip out bundling up our new friend with some fellow beef would be a mistake.
+Green is the obvious king of fatties and aside from particular cycles and exceptions (I'm looking at YOU [***Magic** 2011* Titans](/en/articles/arcana/2010/06-30-the-titans-of-m11)!) to skip out bundling up our new friend with some fellow beef would be a mistake.
 
 <section class="archive-deck" data-deck id="wheres_the_beef_its_here">
 <h2>Where's the Beef? (It's Here!)</h2>
@@ -279,7 +279,7 @@ Taking a trip back in time, [Mystic Decree](https://web.archive.org/web/20100706
 
   
 
-Maddening Imp is a mean little guy, poking a player's dorks into taking a swing and perishing if they can't. Once Stormtide is on the battlefield your Imp can make combat a very tricky place for opponents. Note: this Imp also works well with [last week's Angelic Arbiter](https://web.archive.org/web/20100706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/97).
+Maddening Imp is a mean little guy, poking a player's dorks into taking a swing and perishing if they can't. Once Stormtide is on the battlefield your Imp can make combat a very tricky place for opponents. Note: this Imp also works well with [last week's Angelic Arbiter](/en/articles/seriousfun/2010/06-29-freedom-for-all).
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf98_3Cards1.jpg)  
 
@@ -291,7 +291,7 @@ Stormtide Leviathan | Art by [Karl Kopinski](https://web.archive.org/web/2010070
 
 **There's a *Magic 2011* Prerelease For You**
 
-If you're itching to get the heads-up on how ***Magic** 2011* actually feels in your hands, this weekend's [Prerelease Events](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) are the time to do it. I shared [how amazing Grand Prix–DC was](https://web.archive.org/web/20100706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/93), and gushed over [the *Worldwake* Prerelease](https://web.archive.org/web/20100706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/77) as well, so if previous experience is any indicator ***Magic** 2011*'s show should be just as amazing. As it's the closest one to home I'll be gun slinging a few decks at the big show put on by Dream Wizards in Maryland. The handy box to the right will show you which ones are close to your home as well.
+If you're itching to get the heads-up on how ***Magic** 2011* actually feels in your hands, this weekend's [Prerelease Events](https://web.archive.org/web/20100706000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) are the time to do it. I shared [how amazing Grand Prix–DC was](/en/articles/seriousfun/2010/06-01-a-boy-and-his-cube-not-the-tom-lapille-version), and gushed over [the *Worldwake* Prerelease](/en/articles/seriousfun/2010/02-09-prerelease-unleashed) as well, so if previous experience is any indicator ***Magic** 2011*'s show should be just as amazing. As it's the closest one to home I'll be gun slinging a few decks at the big show put on by Dream Wizards in Maryland. The handy box to the right will show you which ones are close to your home as well.
 
 And that's where I'll leave you this week. Join me next week when you I show you some of the wonderous things I—and I hope you—encountered this weekend! See you then (or sooner)!
 

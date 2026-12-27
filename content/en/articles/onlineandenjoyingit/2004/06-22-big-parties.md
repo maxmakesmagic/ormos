@@ -99,7 +99,7 @@ In a perfect world, Constructed events would be free, too. Unfortunately, with n
 
 All in all, MTGO's Birthday celebration should be great fun for drafters and sealed deck players, as well as anyone who likes special goodies. MTGO will add a new background to the system for its birthday, and everyone who logs on during the birthday party (even if you don't play in an event!) will receive a special avatar.
 
-We don't know what the [special avatar](https://web.archive.org/web/20040622000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/articlejz061804) will be yet. You'll just have to come and find out with me.
+We don't know what the [special avatar](/en/articles/magiconline/2004/06-18-happy-birthday-magic-online) will be yet. You'll just have to come and find out with me.
 
 And when I smash you in MMD draft, just remember you didn't have to pay any tickets to enter! :)
 

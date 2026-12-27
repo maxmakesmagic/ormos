@@ -57,7 +57,7 @@ Antonino De Rosa
 Luis Scott-Vargas  
 (White-Green Humans)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2012/ptavr12/round-2-feature-match-goldnight-or-glory)
 
   
 [Gabriel Nassif  

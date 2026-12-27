@@ -62,8 +62,8 @@ render_recovery: []
 ---
 ## Paulo Vitor Damo da Rosa (Wolf Run Ramp) vs. Jelger Wiegersma (Delver-Spirits)
 
-[Quarterfinal - Lukas Blohon (Birthing Pod) vs. Mamoru Nagai (Three-Color Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)  
-[Semifinal - Mamoru Nagai (Three-Color Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)
+[Quarterfinal - Lukas Blohon (Birthing Pod) vs. Mamoru Nagai (Three-Color Ramp)](/en/events/2012/ptdka12/quarterfinal-captain-of-the-team-of-captains)  
+[Semifinal - Mamoru Nagai (Three-Color Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/semifinal-everyday-theyre-shufflin)
 
 Before his quarterfinal match, I asked Hall of Famer Jelger Wiegersma how he felt about the imminent match against likely future inductee Paulo Vitor Damo da Rosa. True to form, Wiegersma gave a wan smile and shrugged. "I'm looking forward to playing some **Magic**". The Dutchie, who now lives in the Netherlands Antilles, has always been one of the more chilled out players on the Pro Tour, and being under the lights for another Pro Tour top 8 did not seem to phase him.
 

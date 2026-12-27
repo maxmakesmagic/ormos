@@ -156,7 +156,7 @@ So let's look at something a more interesting, like this little ditty:
 
   
 
-If you [missed it last week](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/579), this is one of the two new decks part of the ***Magic Online** Deck Series* and this one happens to be legal to play Legacy. It's got all the explosions and electrical discharges from the sky I like along with a few critters that play nice with it all. But there's something else about this list that's just as similar to the first: it's still not Serious Fun material.
+If you [missed it last week](/en/articles/arcana/2010/11-11-magic-online-deck-series-legacy-2), this is one of the two new decks part of the ***Magic Online** Deck Series* and this one happens to be legal to play Legacy. It's got all the explosions and electrical discharges from the sky I like along with a few critters that play nice with it all. But there's something else about this list that's just as similar to the first: it's still not Serious Fun material.
 
 ![](https://i.ormos.uk/72/2c/722c66c4735b342ea70e8dcd2cdfc11674827273126ffd7e57e1291bc83f1f32.jpg)  
 
@@ -164,7 +164,7 @@ This deck may or may not burn things as fast as the all [Lightning Bolt](https:/
 
 Blue Öyster Cult
 
-I have such a nostalgia about, and love of just slinging those burn spells I've realized that I rarely step back and take a second look at what I'm actually doing: consistent repetition. As an adamant lover of [EDH](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13), and singleton decks in general, I can tell you that I adore the idea of ripping a new card off the top of my deck and it being quite different from anything else in my deck.
+I have such a nostalgia about, and love of just slinging those burn spells I've realized that I rarely step back and take a second look at what I'm actually doing: consistent repetition. As an adamant lover of [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem), and singleton decks in general, I can tell you that I adore the idea of ripping a new card off the top of my deck and it being quite different from anything else in my deck.
 
 Yet, I still like *both*.
 
@@ -543,7 +543,7 @@ Attack-based decks are fine; it doesn't (and shouldn't necessarily) be of the "4
 
 **Multicolored** means it *needs* more than one color to do its thing. The same ideas apply from above, except off-color and hybrid should work out even better.
 
-**Variant Format** means it can be any, all, or without color as desired. What it does mean, however, is that it should play well with some non-duel way to play **Magic**. EDH, [*Archenemy*](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/archenemy/productinfo) (with scheme cards), [*Planechase*](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) (and your planar deck), a trio (or at least one) of cooperative decks for [Emperor](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/78), general multiplayer, or any other way you like to play! I want to see a great way to play shine with a deck made just for it.
+**Variant Format** means it can be any, all, or without color as desired. What it does mean, however, is that it should play well with some non-duel way to play **Magic**. EDH, [*Archenemy*](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/archenemy/productinfo) (with scheme cards), [*Planechase*](https://web.archive.org/web/20101115000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/planechase/productinfo) (and your planar deck), a trio (or at least one) of cooperative decks for [Emperor](/en/articles/seriousfun/2010/02-16-long-live-the-emperor), general multiplayer, or any other way you like to play! I want to see a great way to play shine with a deck made just for it.
 
 Since this is an end-of-the-year type deal you'll have until the end of the year to send me whatever you're cooking: all entries must be received by midnight PST December 31, 2010. No, not New Year's Eve—the midnight *before* that. That is to say, instead of putting your deck together at the last possible seconds of 2010 you should instead be out celebrating, or something. (Just a suggestion.)
 
@@ -555,4 +555,4 @@ What are you waiting for? Get cracking!
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/576)
+[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

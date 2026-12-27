@@ -123,7 +123,7 @@ To talk about which cards and strategies will get that player into the winner's 
 
 ![](http://media.wizards.com/2014/images/daily/articles_roundtable_hagon.jpg)
 
-**Hagon:** First things first—yes it can. Not a ton of people know Andrew Baeckstrom, but I was super-impressed with him when I got to see him make the Top 8 of [Grand Prix Louisville](https://web.archive.org/web/20141003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) last year. And when he won the final WMCQ for the US last month, that cemented the US in my mind as one of the teams to beat. Andy played [Jeskai Ascendancy](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) in Standard last week and just missed out. If Standard is sans-control (or even control-light) then you only have to ask yourself "What is the most unfair thing I could be doing?" And that might very well turn out to be [Jeskai Ascendancy](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy).
+**Hagon:** First things first—yes it can. Not a ton of people know Andrew Baeckstrom, but I was super-impressed with him when I got to see him make the Top 8 of [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) last year. And when he won the final WMCQ for the US last month, that cemented the US in my mind as one of the teams to beat. Andy played [Jeskai Ascendancy](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) in Standard last week and just missed out. If Standard is sans-control (or even control-light) then you only have to ask yourself "What is the most unfair thing I could be doing?" And that might very well turn out to be [Jeskai Ascendancy](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy).
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai%20Ascendancy)](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai%20Ascendancy)
 
@@ -231,7 +231,7 @@ To talk about which cards and strategies will get that player into the winner's 
 
 ![](http://media.wizards.com/2014/images/daily/articles_roundtable_holt.jpg)
 
-**Holt:** Walking the Planes very nearly had episode number one at [Pro Tour *Dark Ascension*](https://web.archive.org/web/20141003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/welcome) in Honolulu, but the paperwork wasn't done yet. Oh, what could have been. I'll never forget watching the Kibler vs. Finkel semifinal from my couch, and I've yet to know what *Magic* Hawaii has to offer.
+**Holt:** Walking the Planes very nearly had episode number one at [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) in Honolulu, but the paperwork wasn't done yet. Oh, what could have been. I'll never forget watching the Kibler vs. Finkel semifinal from my couch, and I've yet to know what *Magic* Hawaii has to offer.
 
 ![](http://media.wizards.com/2014/images/daily/articles_roundtable_buehler.jpg)
 
@@ -243,7 +243,7 @@ To talk about which cards and strategies will get that player into the winner's 
 
 ![](http://media.wizards.com/2014/images/daily/articles_roundtable_bdm.jpg)
 
-**BDM: [Grand Prix San Diego](https://web.archive.org/web/20141003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsd13/welcome) Champion Nathan Holiday is a player who has made a tremendous impression on me, as he has just had ridiculous results at the GP level. I am excited to see what he do with a few Pro Tour events strung together and a strong [Face to Face Games](http://www.facetofacegames.com/) team at his back. Any dark horse players you have your eye on to start this season?**
+**BDM: [Grand Prix San Diego](/en/events/2013/gpsd13/holiday-serves-eggs-to-gp-san-diego) Champion Nathan Holiday is a player who has made a tremendous impression on me, as he has just had ridiculous results at the GP level. I am excited to see what he do with a few Pro Tour events strung together and a strong [Face to Face Games](http://www.facetofacegames.com/) team at his back. Any dark horse players you have your eye on to start this season?**
 
 ![](http://media.wizards.com/2014/images/daily/articles_roundtable_hosler.jpg)
 

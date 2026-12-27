@@ -112,7 +112,7 @@ And that is how I've done a Making **Magic** first. Today is part three of a col
 
 ![](https://i.ormos.uk/82/fe/82feb25960f1e64a1eaaba4bc70e8e0b34d9ade1a52eb98daaf69c7e3f6a77ab.jpg)  
 
-I've obviously talked before about [my sitcom-writer career](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/175). I've mentioned that I used to do stand-up (where I was mentored by Louis CK—but that's a story for another column) and that I started and acted in an improvisational troupe in college (Uncontrolled Substance). What I've never talked about, though, is how often I design cards that start out as a joke. Case in point: [Ravenous Demon](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Demon).
+I've obviously talked before about [my sitcom-writer career](/en/articles/makingmagic/2011/12-26-a-roseanne-by-any-other-name). I've mentioned that I used to do stand-up (where I was mentored by Louis CK—but that's a story for another column) and that I started and acted in an improvisational troupe in college (Uncontrolled Substance). What I've never talked about, though, is how often I design cards that start out as a joke. Case in point: [Ravenous Demon](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Demon).
 
 With comedy writing in my blood, I tend to like to riff on things. "Riffing" is a stand-up term for talking about a topic and finding the inherently funny things about it. I was going off on demons eating humans:
 
@@ -190,7 +190,7 @@ One last thing I should point out is that different cards are aimed at different
 
 ![](https://i.ormos.uk/70/f1/70f1e901b4f91a9a032164f099536fbf553f5734d9e5b09dbbb36d319b73fb84.jpg)  
 
-The reason playtesting is so important is that sometimes new mechanics aren't used the way you intended. For example, I talked about how undying was created to [capture the flavor of the monster that comes back stronger](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/178) after it was seemingly killed. In my mind, undying was to allow creatures to be aggressive. I wanted the scary monsters attacking. The problem was that the undying mechanic works very well defensively. I'll sit here and block you. Then your creature will die and mine will come back stronger.
+The reason playtesting is so important is that sometimes new mechanics aren't used the way you intended. For example, I talked about how undying was created to [capture the flavor of the monster that comes back stronger](/en/articles/feature/2012/01-16-dancing-in-the-dark-ascension-part-2) after it was seemingly killed. In my mind, undying was to allow creatures to be aggressive. I wanted the scary monsters attacking. The problem was that the undying mechanic works very well defensively. I'll sit here and block you. Then your creature will die and mine will come back stronger.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sightless+Ghoul"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sightless+Ghoul"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbound+Geist"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormbound+Geist"></a></div></div></td></tr></tbody></table>
 
@@ -208,13 +208,13 @@ During *Dark Ascension*, Jenna commented that Richard had made this dryad in the
 
 ![](https://i.ormos.uk/66/3a/663a6a5fa188869efb05b37090bab967f70489ac77c8e14283621bebb9850aed.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm181_card08b.jpg)
 
-The number one question I'm getting about Sorin is: "Why isn't he just mono-black?" Doug Beyer covered the flavor reasons for this in [his column on Sorin](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/177). So I thought I'd answer the underlying question I feel is behind the question. ("Join me next week on another episode of The Question Behind the Question.") "Wouldn't Sorin be more useful and fit in more decks if he was mono-black?"
+The number one question I'm getting about Sorin is: "Why isn't he just mono-black?" Doug Beyer covered the flavor reasons for this in [his column on Sorin](/en/articles/savortheflavor/2012/01-11-sorins-homecoming). So I thought I'd answer the underlying question I feel is behind the question. ("Join me next week on another episode of The Question Behind the Question.") "Wouldn't Sorin be more useful and fit in more decks if he was mono-black?"
 
 The answer to the question is "Yes, but that wasn't our goal." I think many players think anything we can do to make a card more appealing to more players is in the best interest of the card. I don't believe that's true. As a designer, I want each player to love the set I'm creating. It's not important to me that they all love the same things. In fact, it's better for me if they don't all like the same things.
 
 Having players feel differently about different cards has a number of benefits:
 
-> **We can design "bad" cards that aren't unwanted by everyone. As** I've explained numerous times ([here being the most famous](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr5)) bad cards have to exist. It's the nature of a trading card game. Having different players value different cards, allows our bad cards for any one player to be cards meant for someone else. That allows us to pack more goodies in each set.
+> **We can design "bad" cards that aren't unwanted by everyone. As** I've explained numerous times ([here being the most famous](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)) bad cards have to exist. It's the nature of a trading card game. Having different players value different cards, allows our bad cards for any one player to be cards meant for someone else. That allows us to pack more goodies in each set.
 > 
 > **It encourages conversation.** I talk a lot about how there's much more to **Magic** than just the game; what we in Ramp;D refer to as the "metagame" (different meaning than the tournament meaning of what's good and what's bad). A big part of that is we want the game to inspire discussion. A fun part of **Magic** is that each player gets to decide what he or she feels is important and then share that with others. Having different cards favored by different players helps spur these conversations.
 > 
@@ -226,7 +226,7 @@ So why is Sorin white-black instead of mono-black? Because making the white-blac
 
 ![](https://i.ormos.uk/ee/72/ee7237b551b3e5fa3447dcc758f655d3ad113557a9759e0bf1ba9d48852caff9.jpg)  
 
-I previewed this card during the [first week of *Dark Ascension* previews](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/177). Probably the most asked question about this card was its relationship to this card:
+I previewed this card during the [first week of *Dark Ascension* previews](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1). Probably the most asked question about this card was its relationship to this card:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Control)](https://web.archive.org/web/20120206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Control)
 

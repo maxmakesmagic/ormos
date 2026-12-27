@@ -103,7 +103,7 @@ None of this existed at all when I first showed up, but I really feel like some 
 
 ### We're All In This Together
 
-Y'all have to have seen these at some point, I'm sure—[Monty's done an Arcana](https://web.archive.org/web/20120824000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/772), or they've surfaced in a [](https://web.archive.org/web/20120824000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/81)[Maro](https://web.archive.org/web/20120824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) article, or something. R, 3. A blank white card with some text scribbled on it in Sharpie. 1U 3. W 2/1. Perhaps my favorite: UUBBBRR "Taste it!" The famous and/or infamous R&D playtesting proxies.
+Y'all have to have seen these at some point, I'm sure—[Monty's done an Arcana](/en/articles/arcana/2011/08-09-playtest-cards), or they've surfaced in a [](/en/articles/feature/2010/03-08-raiders-of-the-lost-cabinet)[Maro](https://web.archive.org/web/20120824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) article, or something. R, 3. A blank white card with some text scribbled on it in Sharpie. 1U 3. W 2/1. Perhaps my favorite: UUBBBRR "Taste it!" The famous and/or infamous R&D playtesting proxies.
 
 I've got to admit, these have a certain charm. In fact, I'm a holdout: I still can be found scribbling "1U 2/1 Flash LOLOLOLOL" onto white cardboard rectangles at my desk. But these cards have a massive problem: aside from the author, *nobody has any idea what they do!*
 

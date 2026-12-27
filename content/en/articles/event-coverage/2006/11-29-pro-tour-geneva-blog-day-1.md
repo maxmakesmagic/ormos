@@ -48,7 +48,7 @@ Once again our team of talented journalists are on hand at the 2007 Pro Tour Gen
 
 ## TABLE OF CONTENTS
 
-*   Blog Archive: Friday | [Saturday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptgen07/blog2)
+*   Blog Archive: Friday | [Saturday](/en/events/2007/ptgen07/pro-tour-geneva-blog)
 *   [9:36 pm](#9) - Day 1 Wrap-Up
 
     *by Scott Johns*

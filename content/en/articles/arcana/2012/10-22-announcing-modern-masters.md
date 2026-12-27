@@ -75,7 +75,7 @@ Introducing...
 
 Use the hashtag [#mtgmm](https://twitter.com/search/realtime?q=%23mtgmm&src=typd) to discuss *Modern Masters* on Twitter.
 
-"Okay," you're thinking. "But what exactly *is* this "Modern Masters"? Well, it's a 229-card set of reprinted cards. It's all cards that are Modern-legal, and the set is designed to be drafted. And for a full explanation and description, [Aaron Forythe has you covered](https://web.archive.org/web/20121022000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/218). But perhaps you're more comfortable with bullet points?
+"Okay," you're thinking. "But what exactly *is* this "Modern Masters"? Well, it's a 229-card set of reprinted cards. It's all cards that are Modern-legal, and the set is designed to be drafted. And for a full explanation and description, [Aaron Forythe has you covered](/en/articles/makingmagic/2012/10-22-modern-masters-explained). But perhaps you're more comfortable with bullet points?
 
 *   229 Reprint Cards for the Modern Format, many with new art
 *   Cards are reprints from *Eighth Edition* through *Alara Reborn*

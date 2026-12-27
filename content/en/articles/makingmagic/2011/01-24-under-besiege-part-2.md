@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to *Mirrodin Besieged* Preview Week 2. Last week, I [introduced](https://web.archive.org/web/20110124000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/126) you to the design team and the two new mechanics. This week I'm going to talk about the big picture and many of the moving parts that went into designing *Mirrodin Besieged*. What's a preview column without a preview card, so sometime before I sign off I'll show you something you probably haven't seen yet. It's both a cool build-around-me Johnny card and one of my favorite Limited cards in the set. 
+Welcome to *Mirrodin Besieged* Preview Week 2. Last week, I [introduced](/en/articles/makingmagic/2011/01-17-under-besiege-part-1) you to the design team and the two new mechanics. This week I'm going to talk about the big picture and many of the moving parts that went into designing *Mirrodin Besieged*. What's a preview column without a preview card, so sometime before I sign off I'll show you something you probably haven't seen yet. It's both a cool build-around-me Johnny card and one of my favorite Limited cards in the set. 
 
 Besiege Perilous
 
@@ -99,7 +99,7 @@ To see what the *Mirrodon Besieged* design team had to care about, let's examine
 
 80%-20% Becomes 50%-50%
 
-I spent a great deal of time talking about how we drew a hard line at twenty percent for the Phyrexians in *Scars of Mirrodin*. I even explained how we set hard and fast rules mechanically for what got to count as a Phyrexian card (for those that missed it, [here](https://web.archive.org/web/20110124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/109)). Why did I draw such hard lines? Because I wanted to make sure that the evolution of the set was clear. If the Phyrexians started at 50% then *Scars of Mirrodin* would have felt like the war set. It would have felt like Act II. To be Act I, the horror has to start in small numbers. You have to get a hint of what is to come but it can't be in the volume appropriate later in the story. Why? Because one of the ways to show a side advancing is to show it grow in numbers. 
+I spent a great deal of time talking about how we drew a hard line at twenty percent for the Phyrexians in *Scars of Mirrodin*. I even explained how we set hard and fast rules mechanically for what got to count as a Phyrexian card (for those that missed it, [here](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3)). Why did I draw such hard lines? Because I wanted to make sure that the evolution of the set was clear. If the Phyrexians started at 50% then *Scars of Mirrodin* would have felt like the war set. It would have felt like Act II. To be Act I, the horror has to start in small numbers. You have to get a hint of what is to come but it can't be in the volume appropriate later in the story. Why? Because one of the ways to show a side advancing is to show it grow in numbers. 
 
 As I've been using horror films for my analogy I'll stick with it. Notice during Act I of a horror film you barely see the monster (or whatever it is that will be running amok later in the film). The horror film will deliver on the horror but it starts by just giving you little glimpses. It sets tension while allowing the later film to deliver the true horror. 
 
@@ -113,9 +113,9 @@ The other half of this change is the reduction of the Mirrans. We wanted to make
 
 Evolution of the Phyrexians
 
-Another thing that had to happen if we were going to tell our story was that we had to let the Phyrexians do what the Phyrexians do. If you remember back to my article on designing the Phyrexians during *Scars* [preview week 3](https://web.archive.org/web/20110124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/109), I explained that I came up with four words to describe the Phyrexians to help my design team have something to hang the Phyrexian mechanic design on. Those words were: adaptive, toxic, unrelenting, and viral. Note the first word, adaptive. What that means is that the Phyrexians have the ability to constantly shift, becoming whatever they need to succeed. 
+Another thing that had to happen if we were going to tell our story was that we had to let the Phyrexians do what the Phyrexians do. If you remember back to my article on designing the Phyrexians during *Scars* [preview week 3](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3), I explained that I came up with four words to describe the Phyrexians to help my design team have something to hang the Phyrexian mechanic design on. Those words were: adaptive, toxic, unrelenting, and viral. Note the first word, adaptive. What that means is that the Phyrexians have the ability to constantly shift, becoming whatever they need to succeed. 
 
-If the Phyrexians are adaptive, that means that we had to see this in the mechanics. They had to be able to do more things that they did last we saw them. Part of this was a new mechanic, living weapon, which we saw [last week](https://web.archive.org/web/20110124000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/126), but a bigger part of this was taking mechanics already in the Phyrexian domain and expanding them. 
+If the Phyrexians are adaptive, that means that we had to see this in the mechanics. They had to be able to do more things that they did last we saw them. Part of this was a new mechanic, living weapon, which we saw [last week](/en/articles/makingmagic/2011/01-17-under-besiege-part-1), but a bigger part of this was taking mechanics already in the Phyrexian domain and expanding them. 
 
 Let's begin with my favorite Phyrexian mechanic: infect. In *Scars of Mirrodin*, infect was solely the domain of black, green, and artifacts. In *Mirrodin Besieged*, we expand infect to a third color—white.
 
@@ -215,7 +215,7 @@ For those of you unaware, if you go to the Prerelease you are in for a slightly 
 
 ![](https://i.ormos.uk/65/a9/65a9d30aeb8258e54d10abf57d2a3a39484e88e41999f82ec01ba4eabdb38bd6.jpg)  
 
-Each booster only has cards with its own watermark (plus Tezzeret as he has no watermark so both sides get to play with him). We've never done anything remotely like this so if you want to be part of history, attend a Prerelease this weekend. (Click [here](https://web.archive.org/web/20110124000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) to find out what Prereleases are near you, and check out [today's feature article](https://web.archive.org/web/20110124000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/127) for more about what to expect at the Prerelease.)
+Each booster only has cards with its own watermark (plus Tezzeret as he has no watermark so both sides get to play with him). We've never done anything remotely like this so if you want to be part of history, attend a Prerelease this weekend. (Click [here](https://web.archive.org/web/20110124000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) to find out what Prereleases are near you, and check out [today's feature article](/en/articles/feature/2011/01-24-mirrodin-besieged-prerelease-primer) for more about what to expect at the Prerelease.)
 
 That's all I got for today. Join me next week when I go card-by-card and tell a few smaller design stories. (Wait, didn't I just do this?)
 

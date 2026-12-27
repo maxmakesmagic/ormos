@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Melissa DeTora (Bant) vs. Robert Jurkovic (UWR Control)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm4)
+[Melissa DeTora (Bant) vs. Robert Jurkovic (UWR Control)](/en/events/2013/ptgtc13/round-4-running-out-of-time)
 
 ## David Gleicher (Bant Black) vs. Raphael Levy (Bant)
 
-[Guillaume Wafo-Tapa (Esper Control) vs. Conley Woods (Black By Popular Demand)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm6)
+[Guillaume Wafo-Tapa (Esper Control) vs. Conley Woods (Black By Popular Demand)](/en/events/2013/ptgtc13/round-6-snapbacks-slaughters-and-combacks)
 
 Speaking with Raphael Levy before the tournament, the French Hall of Famer – very much at home in French-speaking Montreal – said his team's testing the week before the tournament left him very comfortable playing midrange [Bant](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant), a deck many had abandoned long before. While everyone has been caught up in a race to [Nephalia Drownyard](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nephalia+Drownyard) each other out in similar decks, Levy had gone back to the future with [Centaur Healer](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Healer)s and some splashed [Kessig Wolf Run](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run)s.
 

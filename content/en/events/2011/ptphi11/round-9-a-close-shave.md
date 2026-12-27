@@ -60,11 +60,11 @@ archive_source:
   sha256: 3f5e4e4ac36b518437ab38f83f4206212a5967f969a81ab0885ae2b8810a33fa
 render_recovery: []
 ---
-[Brad Nelson vs. William Postlethwaite](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm7)
+[Brad Nelson vs. William Postlethwaite](/en/events/2011/ptphi11/round-7-the-plan)
 
 ## Max Sjöblom vs. Sebastian Thaler (Draft)
 
-[Antonino De Rosa vs. Conley Woods](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm10)
+[Antonino De Rosa vs. Conley Woods](/en/events/2011/ptphi11/round-10-the-tan-zone)
 
 Two men enter, one man leaves. But unlike Thunderdome, there will be no busted deals or facing of wheels. Instead, one of these two players will emerge as the sole remaining undefeated. On one side, 2006 Finnish National Champion Max Sjöblom. On the other, two-time PT Top 8 competitor Sebastian Thaler of Germany.
 

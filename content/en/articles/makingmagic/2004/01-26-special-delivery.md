@@ -211,7 +211,7 @@ In the end, I realized that *Urza's Destiny* did an excellent job of capping off
 
 How did we do it so fast? First, we had a design to use as a jumping off point. That set was called Spectral Chaos and it was designed by a man named Barry Reich. Second, the three of us had a unified vision and the theme was very juicy in design space.
 
-![](https://i.ormos.uk/39/f5/39f527a46007458cea99a766a3e8bf9c9c8428992055b2abee07b9f0c37b389e.jpg)*Mike Elliott*The second reason I feel so close to the set is that my favorite mechanic I ever designed (the split cards) was premiering in the set. They took a lot of effort to keep in the set, (for the full story, see “[Split Decisions](https://web.archive.org/web/20040126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr7)”) so I was quite pumped to see what the players thought of them.
+![](https://i.ormos.uk/39/f5/39f527a46007458cea99a766a3e8bf9c9c8428992055b2abee07b9f0c37b389e.jpg)*Mike Elliott*The second reason I feel so close to the set is that my favorite mechanic I ever designed (the split cards) was premiering in the set. They took a lot of effort to keep in the set, (for the full story, see “[Split Decisions](/en/articles/makingmagic/2002/02-11-split-decisions)”) so I was quite pumped to see what the players thought of them.
 
 Unlike many of the last sets, I knew *Invasion* was a runaway hit. I believed the split cards were a run-away hit as well, but I also knew I was as biased as a human being could be about them, so I was eager to see the public's reaction first hand.
 

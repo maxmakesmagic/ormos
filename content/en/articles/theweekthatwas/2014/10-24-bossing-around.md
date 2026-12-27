@@ -69,7 +69,7 @@ render_recovery:
 ---
 One of the recurring themes of this column is the ongoing struggle of players to get from one level to the next. I often talk to PTQ winners about their tournaments and how they'll prepare for the Pro Tour. It is not uncommon for me to look at the top regular players on the Pro Tour who have yet to reach a Top 8 at that level—notable people in those articles over the last couple of years include Owen Turtenwald, Reid Duke, Gerry Thompson, Ivan Floch, and Ari Lax. Recently, I have been looking more at players who are posting solid GP results and hoping to break out on the Pro Tour stage.
 
-One, 28-year-old Seattle transplant Eric Pei, just qualified for his second Pro Tour in three Grand Prix attempts with his Top 4 finish at [Grand Prix Los Angeles](/en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events). He had previously qualified for [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) with a 3rd-place finish at [Grand Prix Sacramento](https://web.archive.org/web/20141024000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome). Pei (in a refreshing change from so many of the people who I interview in this column, who have been playing *Magic* since they were Kindergarten age) has only been playing the game for a handful of years.
+One, 28-year-old Seattle transplant Eric Pei, just qualified for his second Pro Tour in three Grand Prix attempts with his Top 4 finish at [Grand Prix Los Angeles](/en/articles/event-coverage/undated/grand-prix-los-angeles-2014-coverage-events). He had previously qualified for [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) with a 3rd-place finish at [Grand Prix Sacramento](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento). Pei (in a refreshing change from so many of the people who I interview in this column, who have been playing *Magic* since they were Kindergarten age) has only been playing the game for a handful of years.
 
 ![](http://media.wizards.com/2014/images/daily/pei_twtw20141024.jpg)
 
@@ -288,7 +288,7 @@ The new hotness is definitely the two delve cards from Khans. [Treasure Cruise](
 
 **BDM:** Give me a bold prediction for the weekend.
 
-**Buehler:** Newly minted Pro Tour Champion Ari Lax defends the [Legacy Championship title](https://web.archive.org/web/20141024000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/eternal13/legacy) he won at last year's Eternal Weekend.
+**Buehler:** Newly minted Pro Tour Champion Ari Lax defends the [Legacy Championship title](/en/events/2013/eternal13/legacy-coverage-of-eternal-championships-2013) he won at last year's Eternal Weekend.
 
 # Unfinished Business: September Player of the Month ([#MTGPoM](https://twitter.com/hashtag/mtgpom))
 

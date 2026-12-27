@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Congratulations to Alexander Hayne on becoming champion of [Grand Prix Vancouver B.C.](https://web.archive.org/web/20140127000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome)!
+Congratulations to Alexander Hayne on becoming champion of [Grand Prix Vancouver B.C.](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months)!
 
 <section class="archive-deck" data-deck id="_alexander_hayne__azorius_control">
 <h2>(18) Alexander Hayne – Azorius Control</h2>

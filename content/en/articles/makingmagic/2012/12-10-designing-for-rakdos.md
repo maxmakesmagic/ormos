@@ -102,7 +102,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Welcome to Rakdos Week. This is the fifth installment of the *Return to Ravnica* block guild theme weeks. (Here are [Selesnya](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/215), [Azorius](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/219), [Izzet](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/221), and [Golgari](https://web.archive.org/web/20121210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/223).) This is the second batch of guild theme weeks. The original set of ten was done during *Ravnica* block and focused on the color philosophy of each color pair. (You can see those columns [here](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) This time around, I'm talking design. How we design for black and red in general and Rakdos in particular.
+Welcome to Rakdos Week. This is the fifth installment of the *Return to Ravnica* block guild theme weeks. (Here are [Selesnya](/en/articles/makingmagic/2012/10-01-designing-for-selesnya), [Azorius](/en/articles/makingmagic/2012/10-29-designing-for-azorius), [Izzet](/en/articles/makingmagic/2012/11-12-designing-for-izzet), and [Golgari](/en/articles/makingmagic/2012/11-26-designing-for-golgari).) This is the second batch of guild theme weeks. The original set of ten was done during *Ravnica* block and focused on the color philosophy of each color pair. (You can see those columns [here](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/features.aspx?tag=color%20pie).) This time around, I'm talking design. How we design for black and red in general and Rakdos in particular.
 
 For each of these articles, I'm answering the same four questions and talking about how each of the two guild mechanics (the one from *Dissension* and the one from *Return to Ravnica*) were designed. Enough recapping, let's talk Rakdos.
 
@@ -224,7 +224,7 @@ Until then, may you find your inner hedonist!
 
 Drive to Work #11—*Ten Things Every Game Needs*
 
-My favorite article from 2011 was [a two-parter](https://web.archive.org/web/20121210000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/174) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen.
+My favorite article from 2011 was [a two-parter](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen.
 
 <table><tbody><tr><td><div id="magic1">Multi</div></td></tr></tbody></table>
 

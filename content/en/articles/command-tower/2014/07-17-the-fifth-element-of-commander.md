@@ -79,7 +79,7 @@ Except for Commander.
 
 Commander is truly a format of the people, and this column is dedicated to sharing in that spirit. It's run by a shadowy-yet-public cabal of players who have been with the format since its inception, weaving both high-level *Magic* rules knowledge and passionate care together into the guiding force behind changes.
 
-At the beginning of the year, [we caught up with one of the members of the Commander Rules Committee, Sheldon Menery](https://web.archive.org/web/20140717000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ct/281). While the weekly glimpses into the way we each play shared here helps us see the format holistically, it's also important to consider how those who manage the format view it, too. Taking some of your time to join the [discussions and announcements on the official Commander website](http://mtgcommander.net/rules.php) is one way to get both angles. The other is to read about faces of the Rules Committee here.
+At the beginning of the year, [we caught up with one of the members of the Commander Rules Committee, Sheldon Menery](/en/articles/command-tower/2014/01-09-meet-a-sheriff-of-commander-land). While the weekly glimpses into the way we each play shared here helps us see the format holistically, it's also important to consider how those who manage the format view it, too. Taking some of your time to join the [discussions and announcements on the official Commander website](http://mtgcommander.net/rules.php) is one way to get both angles. The other is to read about faces of the Rules Committee here.
 
 This week, it's time to get to know Toby Elliot, with questions from both myself and the community.
 

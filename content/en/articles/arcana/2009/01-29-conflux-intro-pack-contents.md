@@ -78,7 +78,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-Remember when we showed you the *Conflux* Intro Packs? Ah, it seems like it was just [six weeks ago](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/arcana/1743), doesn't it? Well, we bet you've been wondering just what cards will be *in* those Into Packs. Well, wonder no more! You might not know what all of these cards do (until you go to the [*Conflux* Prerelease](https://web.archive.org/web/20090129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) this weekend, that is), but here are the decklists!
+Remember when we showed you the *Conflux* Intro Packs? Ah, it seems like it was just [six weeks ago](/en/articles/arcana/2008/12-18-conflux-intro-packs), doesn't it? Well, we bet you've been wondering just what cards will be *in* those Into Packs. Well, wonder no more! You might not know what all of these cards do (until you go to the [*Conflux* Prerelease](https://web.archive.org/web/20090129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases) this weekend, that is), but here are the decklists!
 
 ### Bant on the March
 

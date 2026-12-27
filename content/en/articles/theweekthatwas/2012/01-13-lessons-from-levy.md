@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-If you have not already [read the text coverage](https://web.archive.org/web/20120113000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpaus12/welcome) and [seen the video commentary](http://www.youtube.com/watch?v=Z8PKYWD73NM) that I, Rich Hagon, and Nate Price did, then you missed out on a pretty sweet event to kick off the 2012 schedule. Grand Prix Austin was attended by more than a thousand competitors looking to get in one of the last triple-*Innistrad* Limited events before *Dark Ascension* Prerelease weekend shakes things up in just two weeks.
+If you have not already [read the text coverage](/en/events/2012/gpaus12/levys-tempo-delivers-the-beats-in-austin) and [seen the video commentary](http://www.youtube.com/watch?v=Z8PKYWD73NM) that I, Rich Hagon, and Nate Price did, then you missed out on a pretty sweet event to kick off the 2012 schedule. Grand Prix Austin was attended by more than a thousand competitors looking to get in one of the last triple-*Innistrad* Limited events before *Dark Ascension* Prerelease weekend shakes things up in just two weeks.
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw177_levy1.jpg)
 

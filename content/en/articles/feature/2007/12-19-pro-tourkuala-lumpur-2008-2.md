@@ -143,7 +143,7 @@ Coming soon!Invitations to future Pro Tours, iPods, Apple TVs, 30 *Revised* Dual
  Pro Tour–Kuala Lumpur will feature an appearance by Larry MacDougall and Ookubo. [Click here](/en/articles/feature/2008/01-21-2008-pro-tourkuala-lumpur-artists) to read more about the artists.
 
 **WATCH THE TOP 8**  
- All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Richard Hagon and Bill Stark providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 9:45 p.m. Saturday ET, and is available as a [webcast](https://web.archive.org/web/20071219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Richard Hagon and Bill Stark providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 9:45 p.m. Saturday ET, and is available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
 **ATTENDANCE CARD**  
  Come by the DCI booth at Pro Tour-Kuala Lumpur and get your premium foil copy of Mirari's Wake.

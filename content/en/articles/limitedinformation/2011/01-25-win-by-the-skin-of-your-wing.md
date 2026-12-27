@@ -131,7 +131,7 @@ Even if you just use your 0/0 germ token to chump block once, and then reequip y
 
 And if your opponent has to trade a physical card, be it a creature or a removal spell, with your 0/0 germ—that's a pretty huge win for you.
 
-Bonehoard ([previewed yesterday](https://web.archive.org/web/20110125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/127)) is a first-pick quality card if I've ever seen one and Flayer Husk (from the [Visual Spoiler](https://web.archive.org/web/20110125000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler)) is sure to be a valuable role-player in Equipment decks and metalcraft decks the world over.
+Bonehoard ([previewed yesterday](/en/articles/makingmagic/2011/01-24-under-besiege-part-2)) is a first-pick quality card if I've ever seen one and Flayer Husk (from the [Visual Spoiler](https://web.archive.org/web/20110125000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/mirrodinbesieged/spoiler)) is sure to be a valuable role-player in Equipment decks and metalcraft decks the world over.
 
 Ready to see a new living weapon?
 
@@ -147,7 +147,7 @@ Late in the game, Skinwing can break (almost) any stalemate. If you don't have a
 
 ![](http://media.wizards.com/images/magic/daily/li/kjvfcetrtfyghfgfgfg.jpg)  
 
-Skinwing is going to be particularly good in Sealed—where stalemates are quite common. Giving a [Fangren Marauder](https://web.archive.org/web/20110125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/126), a [Contagious Nim](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim) or a Spiraling Duelist +2/+2 and flying will be enough for you to take most games where your opponent doesn't have an answer.
+Skinwing is going to be particularly good in Sealed—where stalemates are quite common. Giving a [Fangren Marauder](/en/articles/limitedinformation/2011/01-18-draftasaurus-wrecks), a [Contagious Nim](https://web.archive.org/web/20110125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contagious+Nim) or a Spiraling Duelist +2/+2 and flying will be enough for you to take most games where your opponent doesn't have an answer.
 
 In Booster Draft, Skinwing will almost always be worth a slot in your deck and could turn out to be a pretty early pick if *Mirrodin Besieged* helps slow down the format.
 

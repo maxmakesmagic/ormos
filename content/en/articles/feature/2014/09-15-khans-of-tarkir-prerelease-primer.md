@@ -272,12 +272,12 @@ Interested in more tips? Here are a few more things to keep in mind for deck bui
 If you want to dive really deep into Sealed, here are a few articles you can check out to learn even more:
 
 *   "[Sealed Deck](https://web.archive.org/web/20140915000000/https://magic.wizards.com/node/266386)"
-*   "[How I Break Down My Sealed Pool](https://web.archive.org/web/20140915000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/260)"
-*   "[Prerelease Prerogatives](https://web.archive.org/web/20140915000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/255)"
-*   "[Sealed Deck Reality Check](https://web.archive.org/web/20140915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/233)"
-*   "[Foundations](https://web.archive.org/web/20140915000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/227)"
+*   "[How I Break Down My Sealed Pool](/en/articles/limitedinformation/2013/08-14-how-i-break-down-my-sealed-pool)"
+*   "[Prerelease Prerogatives](/en/articles/limitedinformation/2013/07-10-prerelease-prerogatives)"
+*   "[Sealed Deck Reality Check](/en/articles/limitedinformation/2013/02-06-sealed-deck-reality-check)"
+*   "[Foundations](/en/articles/limitedinformation/2012/12-26-foundations-parts-1-and-2)"
 *   Nate Price's [Price of Progress](https://web.archive.org/web/20140915000000/http://archive.wizards.com/magic/magazine/features.aspx?tag=price%20of%20progress) series
-*   "[Prerelease Primer](https://web.archive.org/web/20140915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/123)"
+*   "[Prerelease Primer](/en/articles/feature/2003/01-24-prerelease-primer)"
 
 **Two-Headed Giant**
 

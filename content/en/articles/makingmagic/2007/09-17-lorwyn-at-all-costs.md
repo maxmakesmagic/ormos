@@ -100,7 +100,7 @@ Most of the people who work at Wizards of the Coast that play **Magic** aren't i
 
 ![Timber_Protector](https://i.ormos.uk/70/b0/70b008dfe28b5f92579ffc6cb3073345997d78d9b9089ec008467e6278605029.jpg)
 
-I knew that Rei was showing off a Spike card (odd I know, as that's not usually what Rei tends to preview but it made sense for [his article](https://web.archive.org/web/20070917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/422)), so choosing a Timmy card seemed right. Also, I felt like it was going to symbolize how we were going to show some love to some neglected tribes. One small problem, I forgot about the context. You see, both I and the Wizards employees saw Timber Protector in the context of *Lorwyn*. We got to see all the cards. We know the support Treefolk have in *Lorwyn*. We got to see what else Timber Protector got to play with. (Check out [last week's Latest Developments](https://web.archive.org/web/20070917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl2) for a great example.) But all the audience had to go on was the five existing Treefolk in Standard.
+I knew that Rei was showing off a Spike card (odd I know, as that's not usually what Rei tends to preview but it made sense for [his article](/en/articles/feature/2007/09-10-lorwyn-lore)), so choosing a Timmy card seemed right. Also, I felt like it was going to symbolize how we were going to show some love to some neglected tribes. One small problem, I forgot about the context. You see, both I and the Wizards employees saw Timber Protector in the context of *Lorwyn*. We got to see all the cards. We know the support Treefolk have in *Lorwyn*. We got to see what else Timber Protector got to play with. (Check out [last week's Latest Developments](/en/articles/latestdevelopments/2007/09-14-gnarls-barkley) for a great example.) But all the audience had to go on was the five existing Treefolk in Standard.
 
 Which leads to my second mistake. I had a Timmy-friendly card that required some knowledge of what *Lorwyn* was doing with Treefolk. The card would have been fine *if* I had bothered to let my readers know these facts. Basically, I didn't properly set up who the card was for and why that audience should be excited. I didn't expect everyone to go "Wow!", I expected the people who the card was aimed at to say it. But I didn't tell all of you that. So I set a number of you up to be disappointed. That's a bad way to start a preview week.
 
@@ -142,7 +142,7 @@ At the very first *Lorwyn* design meeting, I asked Aaron, the lead of the set, i
 
 Several weeks ago, during *Onslaught* Week, Aaron wrote a Latest Developments article ([Looking Back to the Future](/en/articles/latestdevelopments/2007/08-24-looking-back-to-the-future)in which he looked back at old columns written about *Onslaught*. Among these was an old "Latest Developments" column written by Randy Buehler. Here's what Aaron said:
 
-> **"[Old Uncle Fester](https://web.archive.org/web/20070917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb50)" by Randy Buehler**
+> **"[Old Uncle Fester](/en/articles/latestdevelopments/2002/12-13-old-uncle-fester)" by Randy Buehler**
 > 
 > This one made me laugh out loud, as certain arguments that Randy lays out as being proposed by the mysterious "some people in R&D" in the days of *Onslaught* design were proposed again by the exact same "some people in R&D" five years later during *Lorwyn* design.
 > 

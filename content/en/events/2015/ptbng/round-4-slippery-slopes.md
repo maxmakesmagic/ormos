@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Olle Rade vs. (23) Craig Wescoe](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm1)
+[Olle Rade vs. (23) Craig Wescoe](/en/events/2014/ptbng14/round-1-getting-a-grip)
 
 ## Michael Hetrick (Living End) vs. Stephen Mann (Hexproof Auras)
 
-[Kai Budde vs. Alex Sittner](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm5)
+[Kai Budde vs. Alex Sittner](/en/events/2014/ptbng14/round-5-blood-in-the-water)
 
 Both Michael Hetrick and Stephen Mann have started out precisely as well as they could have hoped, rattling off quick 3-0s in the draft portion of the day to make their way toward the top of the standings early, one win away from securing berths in Day Two.
 

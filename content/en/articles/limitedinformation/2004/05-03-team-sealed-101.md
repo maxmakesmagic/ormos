@@ -104,7 +104,7 @@ It's also a good idea to know what the more powerful limited archetypes are. The
 I'm going to introduce the card pool for this week's article now as it's much easier to talk about these things with a suitable example. I've removed the completely unplayable stuff although I've still left a number of cards that I personally wouldn't ever want to play because they do border on the edge of vaguely useful under extreme circumstances. Here's the card pool I'll be referring too. The first link is to a screenshot of the card pool in ***Magic** Online*. The second is to a text list of the cards.
 
 [![](https://i.ormos.uk/dd/23/dd23689e9f49e92ac7c0e3fdbbb422e79f1881b59664598f3800e164a2589a96.jpg)](https://web.archive.org/web/20040503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/limited/13_Playable.jpg)  
-[Text List](https://web.archive.org/web/20040503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw13b)
+[Text List](/en/articles/limitedinformation/2004/05-03-team-sealed-101-2)
 
 If you fancy trying to build it yourself I'd recommend doing so before you read the rest of the article. Have a look through the above pool of cards and think about what you might build then come back and see how I'd build the decks from this pool. Take your time, this article isn't going anywhere in the mean time.
 

@@ -154,4 +154,4 @@ Here are this year’s rules:
 6.  All decks must be turned in by Monday, April 12th at 12:00 pm PST.
 7.  Seventeen decks will be chosen. The designer of each deck will receive a special, secret prize.
 
-The entry form is right [here](https://web.archive.org/web/20040325000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/mi04auction). So what are you waiting for? Become part of history.
+The entry form is right [here](/en/articles/feature/undated/2004-magic-invitational). So what are you waiting for? Become part of history.

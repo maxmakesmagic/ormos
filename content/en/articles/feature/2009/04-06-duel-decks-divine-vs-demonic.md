@@ -105,7 +105,7 @@ I jotted down some notes (which are after the battle below), but after that noth
 
 **Akroma:** Get over yourself, Mike. Remember when *Divine vs. Demonic* was the super-cool project?
 
-**Mike:** Yes. You are lucky that we didn't pick some of our other ideas for the next *Duel Decks* project. We almost picked *Wizards vs. Lizards* or [*Pirates vs. Ninjas*](https://web.archive.org/web/20090406000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1559).
+**Mike:** Yes. You are lucky that we didn't pick some of our other ideas for the next *Duel Decks* project. We almost picked *Wizards vs. Lizards* or [*Pirates vs. Ninjas*](/en/articles/arcana/2008/04-01-a-special-product-announcement).
 
 **Akroma:** I'm glad you realized that the epic battle between Akroma and [Lord of the Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Pit) was the way to go.
 
@@ -221,7 +221,7 @@ Here's the complete list:
 
 <table><tbody><tr><td>&#10;			<div><img src="https://i.ormos.uk/be/9e/be9ed19cb800cb54d3be95af34618dd7a875f49d694ebfef3f6163961a304647.jpg"></div>&#10;&#10;			<div><i>Duress by Steven Belledin</i></div>&#10;			</td>&#10;		</tr></tbody></table>
 
-To see more large-size alternate art from *Divine vs. Demonic*, check out the [Divine](https://web.archive.org/web/20090406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/135) and [Demonic](https://web.archive.org/web/20090406000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/140) Wallpapers of the Week.
+To see more large-size alternate art from *Divine vs. Demonic*, check out the [Divine](/en/articles/arcana/2009/02-27-wallpaper-of-the-week-divine) and [Demonic](/en/articles/arcana/2009/03-06-wallpaper-of-the-week-demonic) Wallpapers of the Week.
 
 I hope these pieces of art have gotten you as excited about *Divine vs. Demonic* as I am. I've had a blast working on each of the *Duel Decks* products, and I think *Divine vs. Demonic* will be the best one yet.
 

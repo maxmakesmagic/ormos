@@ -385,9 +385,9 @@ Saito, Kurihara, and Tsumura can put a little distance between them and the fiel
 
 ### World Championships Closing In
 
-Watching the game's best players come thundering down the stretch at Worlds is just one of the reasons to attend the year-end **Magic** tournament in New York this year. A shot at winning a car is another. The list of stores running Northeast Challenge Qualifiers next weekend has been made public and can be found [here](https://web.archive.org/web/20071109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/nec07).
+Watching the game's best players come thundering down the stretch at Worlds is just one of the reasons to attend the year-end **Magic** tournament in New York this year. A shot at winning a car is another. The list of stores running Northeast Challenge Qualifiers next weekend has been made public and can be found [here](/en/events/2007/nec07/magic-the-gathering-worlds-public-event).
 
-The tournaments will all take place on Sunday, November 18 and will be Standard format (don't forget to [study decklists from States/Champs events](https://web.archive.org/web/20071109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/statesmap07/standard) all over the world), with two players from each event qualifying for the 100-person tournament that will determine the final eight slots for the actual car tournament. If you miss out at the Challenge Qualifiers, don't fret since you can always come to Worlds and win one of the remaining 24 spots in public side events on Thursday, Friday, and Saturday.
+The tournaments will all take place on Sunday, November 18 and will be Standard format (don't forget to [study decklists from States/Champs events](/en/events/2007/statesmap07/2007-states-champs-2) all over the world), with two players from each event qualifying for the 100-person tournament that will determine the final eight slots for the actual car tournament. If you miss out at the Challenge Qualifiers, don't fret since you can always come to Worlds and win one of the remaining 24 spots in public side events on Thursday, Friday, and Saturday.
 
 If you're looking for another reason to venture to the Javits Center the first weekend of December, can we tempt you with a foil [Mirari's Wake](https://web.archive.org/web/20071109000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari%27s+Wake)?
 
@@ -397,4 +397,4 @@ That's yours for showing up, one of the many cool things going on at Worlds even
 
 ### Firestarter: The Deck to Beat
 
-Looking through the results from Champs—you can find all the decklists [here](https://web.archive.org/web/20071109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/statesmap07/standard)—and Krakow what do you think the Standard deck to beat will be for Worlds? Head to the forums and share your thoughts there.
+Looking through the results from Champs—you can find all the decklists [here](/en/events/2007/statesmap07/2007-states-champs-2)—and Krakow what do you think the Standard deck to beat will be for Worlds? Head to the forums and share your thoughts there.

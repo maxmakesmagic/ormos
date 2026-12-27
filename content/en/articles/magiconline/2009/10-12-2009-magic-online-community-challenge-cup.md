@@ -90,7 +90,7 @@ INVITATIONS: Invitations for the Community Team have been awarded to:
 *   SpikeBoyM – Pauper and PDC community leader
 *   Tweaker – founder of [www.mymtgo.com](http://www.mymtgo.com/)
 
-You can see the Wizards team [here](https://web.archive.org/web/20091012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/102909a).
+You can see the Wizards team [here](/en/articles/magiconline/2009/10-29-community-cup-challenge-meet-the-wizards-team).
 
 DATES: November 5-6, 2009. 
 

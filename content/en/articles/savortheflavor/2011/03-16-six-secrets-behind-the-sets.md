@@ -155,11 +155,11 @@ The front limbs of the slain Tyrranax are more like those shown on the
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tyrranax"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Tyrranax"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alpha+Tyrranax"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Alpha+Tyrranax"></a></div></div></td></tr></tbody></table>
 
-The tiny dots in the art of [Spread the Sickness](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spread+the+Sickness) are actually pistus flies, which (as I explained in [an earlier article](https://web.archive.org/web/20110316000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/128)) are mosquito-like insect-things. Pistus flies spread the Phyrexian contagion by feeding on infected hosts, which indeed (thanks to the proliferate mechanic) is what's happening here.
+The tiny dots in the art of [Spread the Sickness](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spread+the+Sickness) are actually pistus flies, which (as I explained in [an earlier article](/en/articles/savortheflavor/2011/02-02-a-linguistic-look-at-besieged)) are mosquito-like insect-things. Pistus flies spread the Phyrexian contagion by feeding on infected hosts, which indeed (thanks to the proliferate mechanic) is what's happening here.
 
 Zeniths, Beacons, and Artifact Landmarks
 
-The spells of the *Mirrodin Besieged* Zenith cycle are reminiscent of the cycle of *Fifth Dawn* Beacons; they're all powerful sorceries and instants that get shuffled back into your library instead of trundling off to your graveyard. But there's also a flavor connection. Where the five Beacons depict the eruption of mana at the five [lacunae](https://web.archive.org/web/20110316000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/109), the five Zeniths each show one of Mirrodin's suns cresting above a prominent Mirrodin landmark, and each of those landmarks are in turn depicted on the cycle of *Mirrodin* artifact lands. Finally, the lacunae in the Beacons are housed inside the structures shown on the artifact lands. Here's the breakdown in detail:
+The spells of the *Mirrodin Besieged* Zenith cycle are reminiscent of the cycle of *Fifth Dawn* Beacons; they're all powerful sorceries and instants that get shuffled back into your library instead of trundling off to your graveyard. But there's also a flavor connection. Where the five Beacons depict the eruption of mana at the five [lacunae](/en/articles/savortheflavor/2010/09-22-the-terms-of-engagement), the five Zeniths each show one of Mirrodin's suns cresting above a prominent Mirrodin landmark, and each of those landmarks are in turn depicted on the cycle of *Mirrodin* artifact lands. Finally, the lacunae in the Beacons are housed inside the structures shown on the artifact lands. Here's the breakdown in detail:
 
 The [White Sun's Zenith](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=White+Sun%27s+Zenith) is shown over Taj-Nar, the capital of leonin culture, originally depicted on [Ancient Den](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancient+Den).
 
@@ -211,14 +211,14 @@ The [Green Sun's Zenith](https://web.archive.org/web/20110316000000/https://gath
 
   
 
-That does it for today's six secrets behind *Scars of Mirrodin* and *Mirrodin Besieged*. But obviously the block's not over—there are [a few secrets](https://web.archive.org/web/20110316000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/599) still to unveil.
+That does it for today's six secrets behind *Scars of Mirrodin* and *Mirrodin Besieged*. But obviously the block's not over—there are [a few secrets](/en/articles/arcana/2010/12-09-announcing-action-2) still to unveil.
 
 Letter of the Week
 
 Today's letter comes from Jon, concerning the art of [Flayer Husk](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) and the size of germs in general.
 
 > Dear Doug Beyer,  
->  Regarding your article "[Germ Warfare: The Flavor of Living Weapon](https://web.archive.org/web/20110316000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/133)":
+>  Regarding your article "[Germ Warfare: The Flavor of Living Weapon](/en/articles/savortheflavor/2011/03-09-germ-warfare-the-flavor-of-living-weapon)":
 > 
 > I never noticed [Flayer Husk](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk) was a hand before! This begs the question, how big are these germs, how big is the hand? Obviously [Bonehoard](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard) is quite large, or at least can become so after consuming or adding to itself dead matter. So, how big are the germs, and how big is the actual hand that the germ is in, in [Flayer Husk](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flayer+Husk)? It seems like it could either be a hand like for a [Blightsteel Colossus](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus) or for a [Flensermite](https://web.archive.org/web/20110316000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flensermite).  
 >  --Jon

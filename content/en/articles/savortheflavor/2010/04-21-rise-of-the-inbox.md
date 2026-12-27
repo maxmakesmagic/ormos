@@ -148,7 +148,7 @@ My point is that what's fun in the game is not always fun in the course of the s
 > Regards,  
 >  Keith
 
-Thanks for your questions, Keith! While Druid has been applied to a variety of mostly-green creatures throughout **Magic**'s history, for the last few years we've used [the Druid class type](https://web.archive.org/web/20100421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;type=+%5bdruid%5d%7c%7csubtype%3d+%5bdruid%5d) mostly for creatures that have to do with land or mana. Creatures that tap for mana, creatures that filter mana, creatures that tutor for lands, creatures that untap lands, creatures that animate lands—these have [tended to become Druids](https://web.archive.org/web/20100421000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtgcom/daily/db19). 
+Thanks for your questions, Keith! While Druid has been applied to a variety of mostly-green creatures throughout **Magic**'s history, for the last few years we've used [the Druid class type](https://web.archive.org/web/20100421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;type=+%5bdruid%5d%7c%7csubtype%3d+%5bdruid%5d) mostly for creatures that have to do with land or mana. Creatures that tap for mana, creatures that filter mana, creatures that tutor for lands, creatures that untap lands, creatures that animate lands—these have [tended to become Druids](/en/articles/savortheflavor/2008/01-16-druids-trees-and-truth). 
 
 ![](https://i.ormos.uk/df/69/df69bd65252d258317978aa05df9861c1f15d9781bebf095958891264804fef5.jpg)  
 

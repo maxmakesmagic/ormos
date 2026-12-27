@@ -60,14 +60,14 @@ render_recovery:
   - custserv@wizards.com
   occurrences: 1
 ---
- **[North America Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-na)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-au)  
- [United Kingdom Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/gualifiers-uk)  
+ **[North America Qualifiers](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers)  
+ [Australia and New Zealand Qualifiers](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-5)  
+ [United Kingdom Qualifiers](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-6)  
  [Latin America Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-la)  
  [Asia Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-asia)  
  [Japan Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-ja)  
- [Europe Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-europe)  
- [Italy Qualifiers](https://web.archive.org/web/20090603133548/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers-italy)**  
+ [Europe Qualifiers](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-3)  
+ [Italy Qualifiers](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-8)**  
  
 
 ### Entry Fee

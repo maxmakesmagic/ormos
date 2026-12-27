@@ -94,7 +94,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Pro Tour *Theros* is in the illuminated manuscripts and [it was a tournament for the ages](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome). When we began the webcast on Sunday the assembled players had already participated in eighteen previous Top 8s; adding to his already mythical status, a returning Hall of Famer casually made the Top 8 with just a Prerelease's worth of preparation—in both formats; and three players who saw themselves come up just a little short on last year's Hall of Fame ballot all added one more compelling reason for the committees to reconsider them next year. 
+Pro Tour *Theros* is in the illuminated manuscripts and [it was a tournament for the ages](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). When we began the webcast on Sunday the assembled players had already participated in eighteen previous Top 8s; adding to his already mythical status, a returning Hall of Famer casually made the Top 8 with just a Prerelease's worth of preparation—in both formats; and three players who saw themselves come up just a little short on last year's Hall of Fame ballot all added one more compelling reason for the committees to reconsider them next year. 
 
 Set against a backdrop of heroic mythology, it was only fitting that the only players without a Top 8 coming into Sunday's action were the last two players standing, as Jérémy Dezani and Pierre Dagen dispatched their more-experienced opponents to face each other in the finals. It began with a handshake and ended in a hug as we all learned that Team Revolution was a force to be reckoned with and that Champion Dezani's outstanding win rate in Standard coming into the weekend was no fluke.
 
@@ -138,7 +138,7 @@ Chapin plans to hit every Standard Grand Prix in the US to build on his successf
 
   
 
-Also playing his last round was [Pro Tour Nagoya](https://web.archive.org/web/20131018000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptnag11/welcome) Champion David Sharfman, who landed in 10th place. Sharfman found himself without his usual network of support for this event, as some previous teammates had gone on to work with other playtest teams. Fortunately for the avid online player, the set was available to play with on **Magic Online**. 
+Also playing his last round was [Pro Tour Nagoya](/en/events/2011/ptnag11/sharfman-masters-magic-weekend-nagoya) Champion David Sharfman, who landed in 10th place. Sharfman found himself without his usual network of support for this event, as some previous teammates had gone on to work with other playtest teams. Fortunately for the avid online player, the set was available to play with on **Magic Online**. 
 
 "All my drafts were done online," said the Grand Prix and Pro Tour winner. "My IRL testing was done at my local gaming store with a couple friends who wanted to help me out. I communicated with a couple other Floridians in a Facebook group to discuss our findings. The usual suspects I test with decided to try other teams so I'm grateful to the new people who helped me out to this great finish!"
 
@@ -160,7 +160,7 @@ Perhaps the most compelling story from the Top 16 is Raymond Perez, Jr., who was
 
   
 
-Lukas Jaklovsky was not happy with his deck and seemed pretty dismissive of it during the deck tech we did about it but he still managed a 7–2–1 record with Demons and Dragons—a deck that was able to demoralize an opponent with hand destruction and creature removal while mopping up with [Desecration Demon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s and [Stormbreath Dragon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s. You can [see the deck tech](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video9) with the player from the Czech Republic who has one Top 8 to his resume. 
+Lukas Jaklovsky was not happy with his deck and seemed pretty dismissive of it during the deck tech we did about it but he still managed a 7–2–1 record with Demons and Dragons—a deck that was able to demoralize an opponent with hand destruction and creature removal while mopping up with [Desecration Demon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desecration+Demon)s and [Stormbreath Dragon](https://web.archive.org/web/20131018000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon)s. You can [see the deck tech](/en/events/2013/ptths13/video-deck-tech-demons-and-dragons-with-lukas-jaklovsky) with the player from the Czech Republic who has one Top 8 to his resume. 
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw269_calcano_protour.jpg)
 
@@ -168,11 +168,11 @@ Lukas Jaklovsky was not happy with his deck and seemed pretty dismissive of it d
 
   
 
-It should not come as a major surprise that Christian Calcano was playing Esper in Standard. He has developed a reputation for riding his horses in any given Constructed format and had recently placed highly in a Standards Open playing a *Theros*-fueled Esper list. While many of his teammates ended up on a different deck, he stuck with the deck he knew and did [a Day One deck tech with Zac Hill](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video2) about one of the early pillars of the format. 
+It should not come as a major surprise that Christian Calcano was playing Esper in Standard. He has developed a reputation for riding his horses in any given Constructed format and had recently placed highly in a Standards Open playing a *Theros*-fueled Esper list. While many of his teammates ended up on a different deck, he stuck with the deck he knew and did [a Day One deck tech with Zac Hill](/en/events/2013/ptths13/video-deck-tech-esper-control-with-christian-calcano) about one of the early pillars of the format. 
 
 "I headed down to College Park, MD, for a week to test with my teammates from Team Mishra's Twerkshop—Ben Friedman, Gabby Izsak, Lance Hartbarger, Dan Jordan, Peter Ingram, Alex Majlaton, and Jonathan Morawski," said Calcano of his preparation for the tournament. "We rented a hotel room for a week and played various games and drafts there. The team ended up for the most part playing Naya; however, I felt more comfortable with Esper and the only deck I was losing to consistently was the Naya deck the team was on."
 
-Calcano was cagey about any changes he would make to his list going forward, perhaps wanting to keep new developments under wraps for this weekend's Standard tournament at GP Louisville. The strong finish in Dublin catapulted Calcano into 25th on the [Pro Tour Top 25](https://web.archive.org/web/20131018000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/top25/20131017) rankings and he will be looking to maintain—and improve—that ranking with some strong GP finishes this season. 
+Calcano was cagey about any changes he would make to his list going forward, perhaps wanting to keep new developments under wraps for this weekend's Standard tournament at GP Louisville. The strong finish in Dublin catapulted Calcano into 25th on the [Pro Tour Top 25](/en/articles/makingmagic/2013/10-17-top-25-rankings-october-17-2013) rankings and he will be looking to maintain—and improve—that ranking with some strong GP finishes this season. 
 
 "I'll be in Louisville this weekend then probably take a break until GP DC in November. However, I know for sure I'll be at all the *Theros* Limited GPs in North America since I'm a huge fan of this format. Even contemplating GP Kuala Lumpur but we'll see!" 
 
@@ -182,9 +182,9 @@ Calcano was cagey about any changes he would make to his list going forward, per
 
   
 
-Michael Majors was playing in the third Pro Tour of his career. His best finish at high-level play came when he was 2nd at [Grand Prix Atlanta in 2012](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpatl12/welcome). He came into this tournament with a Silver invite that he was hoping to perform some alchemy on despite a couple of failed experiments last season. 
+Michael Majors was playing in the third Pro Tour of his career. His best finish at high-level play came when he was 2nd at [Grand Prix Atlanta in 2012](/en/events/2012/gpatl12/vidugiris-wins-third-grand-prix-title). He came into this tournament with a Silver invite that he was hoping to perform some alchemy on despite a couple of failed experiments last season. 
 
-"My goal coming into the event was to chain PTs," said Majors. "I tried to make it happen last season, but I missed Top 25 barely in [PT RTR](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/welcome), needing just a draw in the last round, and then missed on my three PTQ Top 8s before [PT *Gatecrash*](https://web.archive.org/web/20131018000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome) and basically gave up since it wasn't realistic for me to travel anymore." 
+"My goal coming into the event was to chain PTs," said Majors. "I tried to make it happen last season, but I missed Top 25 barely in [PT RTR](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions), needing just a draw in the last round, and then missed on my three PTQ Top 8s before [PT *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and basically gave up since it wasn't realistic for me to travel anymore." 
 
 Majors played a red-green midrange deck that was capable of some explosive starts thanks to Nykthos, Shrine to Nyx.
 
@@ -202,9 +202,9 @@ With a Top 25 finish to start the season that guarantees him a trip to Valencia 
 
   
 
-There were a handful of different approaches to the Mono-Blue Devotion deck that included [the winning version from Team Revolution](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/1341); *The Dark* Skies version played by the Swedish team; and, of course, the [Team StarCityGames](http://www.starcitygames.com/) version as played by Sam Black. Matej Zatlkaj played a fourth version dubbed the Blue Danube for his Team Danube. He came into the Tournament Center to do [a deck tech on their version](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video6), which included some devious tech for the mirror match out of the sideboard. 
+There were a handful of different approaches to the Mono-Blue Devotion deck that included [the winning version from Team Revolution](/en/articles/daily-deck/2013/10-14-pro-tour-theros-winning-deck-2); *The Dark* Skies version played by the Swedish team; and, of course, the [Team StarCityGames](http://www.starcitygames.com/) version as played by Sam Black. Matej Zatlkaj played a fourth version dubbed the Blue Danube for his Team Danube. He came into the Tournament Center to do [a deck tech on their version](/en/events/2013/ptths13/video-deck-tech-danube-blue-with-matej-zatlkaj), which included some devious tech for the mirror match out of the sideboard. 
 
-Zatlkaj had worked with The European Union for the last Pro Tour, which carried him into the Top 8 of [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20131018000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/welcome), but he lined up a new team for the start of the current PT season. 
+Zatlkaj had worked with The European Union for the last Pro Tour, which carried him into the Top 8 of [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour), but he lined up a new team for the start of the current PT season. 
 
 "I got a few messages about potential teams but the one that immediately piqued my interest was one involving Oliver Polak-Rottmann and Gabor Kocsis. Once I found out it included the best players from Hungary and Austria as well as some quality players from Germany, I knew I wanted to be a part of it. We prepared mainly online through a team forum, sharing and brainstorming decklists and test results. Our goal was to do as well as we could, but my personal goal was the same as always—play as best I can; I try not to be results oriented."
 

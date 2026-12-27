@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Matthias Hunt (Death Cloud) vs. Conley Woods (CounterCat)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm13)
+[Matthias Hunt (Death Cloud) vs. Conley Woods (CounterCat)](/en/events/2011/worlds11/round-13-calling-down-the-lightning)
 
 ## Anton Jonsson (Cruel Control) vs. Bram Snepvangers (Death Cloud)
 
-[Louis Scott-Vargas Denmark (CounterCat) vs. Paulo Vitor Damo da Rosa (CounterCat)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
+[Louis Scott-Vargas Denmark (CounterCat) vs. Paulo Vitor Damo da Rosa (CounterCat)](/en/events/2011/worlds11/round-15-a-match-for-the-ages)
 
 This was set to be a knock-down, drag-out brawl as these two giants of European **Magic** approached the feature match area. Both members of the **Magic** Hall of Fame, their contributions to the game have been too numerous to list.
 

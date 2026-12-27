@@ -111,7 +111,7 @@ It would be very easy to assume that a Rules Manager is very left brain and a de
 
 Flash-forward several years and Greg was working in Wizards Ramp;D interestingly completely independent of his work on *Fifth Dawn*. In fact, I was only asked about my opinion of Greg after the powers that be were already interested in hiring him. Greg, by the way, no longer works at Wizards as he has moved on to work for another game company.
 
-Greg is a very imaginative game designer. The reason he caught my attention way back when (you can read about it [here](https://web.archive.org/web/20110117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/213) in the article Greg wrote about getting onto the *Fifth Dawn* design team) was that I loved the way his mind worked. He asked questions that few game designers would ask and it always results in a very fresh take on whatever game he is working on.
+Greg is a very imaginative game designer. The reason he caught my attention way back when (you can read about it [here](/en/articles/feature/2004/05-24-there-and-back-again) in the article Greg wrote about getting onto the *Fifth Dawn* design team) was that I loved the way his mind worked. He asked questions that few game designers would ask and it always results in a very fresh take on whatever game he is working on.
 
 One last thing about Greg. I have a theory. It's a little out there, so stay with me. I believe Greg is a time traveler. Here is my proof. When Apple announced that the Beatles were finally coming to iTunes (I don't have time for the story but it involves Apple Records and a promise by Steve Jobs that Apple would never get into the music business), they used the following picture:
 
@@ -132,7 +132,7 @@ I had a great time working with Greg and wish him all the luck on future endeavo
   
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 
-One of my recent joys has been getting a chance to judge with Ken on The Great Designer Search 2. We have two guest judges every week, but Ken and I are the regular judges. (Seriously, if you care at all about learning about **Magic** design, you should be reading the [GDS2](https://web.archive.org/web/20110117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/125z).) It has been a blast getting to see what Ken has to say because it allows me to see how far he's come since four years ago when he was on the other side of the fence. If I have a protégé in Ramp;D it's Ken, so it's been great to watch him grow as a designer. 
+One of my recent joys has been getting a chance to judge with Ken on The Great Designer Search 2. We have two guest judges every week, but Ken and I are the regular judges. (Seriously, if you care at all about learning about **Magic** design, you should be reading the [GDS2](/en/articles/greatdesignersearch2/2011/01-12-gds2-episode-5-booster-shot).) It has been a blast getting to see what Ken has to say because it allows me to see how far he's come since four years ago when he was on the other side of the fence. If I have a protégé in Ramp;D it's Ken, so it's been great to watch him grow as a designer. 
 
 The best part of having Ken on a design team is two things. One he'll design a lot of cards. Two, he will strive to make your ideas the best they can be. He's not afraid of challenging ideas or cards or mechanics and putting them through their paces. When Ken signs off you know you have something interesting.
 
@@ -140,7 +140,7 @@ The best part of having Ken on a design team is two things. One he'll design a l
 
 ![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_miketurian.jpg)
 
-**Mike Turian.** Last week I [talked about](https://web.archive.org/web/20110117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/125) the importance of developers and how I liked to have one on every design team. I believe this was Mike's first design team. I'm surprised it took so long to get him on one. Mike and I have worked on numerous projects together. For example, he was the lead developer and I was the lead designer for *Scars of Mirrodin*. Mike is a joy to work with for numerous reasons. 
+**Mike Turian.** Last week I [talked about](/en/articles/makingmagic/2011/01-10-lets-see-what-develops) the importance of developers and how I liked to have one on every design team. I believe this was Mike's first design team. I'm surprised it took so long to get him on one. Mike and I have worked on numerous projects together. For example, he was the lead developer and I was the lead designer for *Scars of Mirrodin*. Mike is a joy to work with for numerous reasons. 
 
 One, he's just fun. Mike is very enthusiastic and upbeat. You can tell that he loves what he does and his energy is contagious. Two, he knows his stuff and it's nice having someone with a lot of experience on your team. Three, Mike is one of the best **Magic** players I've ever met (and I've met the vast majority of people you could claim are "one of the best in the history of the game"). It's no fluke that he's in the Hall of Fame. His insight is always interesting and valuable.
 

@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[William Jensen (Storm) vs. Shahar Shenhar (White-Blue-Red Delver)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
+[William Jensen (Storm) vs. Shahar Shenhar (White-Blue-Red Delver)](/en/events/2012/ptrtr12/round-3-stormy-skies)
 
 ## Christian Calcano (Doran) vs. Geoffrey Siron (Tron)
 
-[David Shiels (White-Blue Control) vs. Gaudenis Vidugiris (Storm)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm5)
+[David Shiels (White-Blue Control) vs. Gaudenis Vidugiris (Storm)](/en/events/2012/ptrtr12/round-5-electrical-storms)
 
 * * *
 

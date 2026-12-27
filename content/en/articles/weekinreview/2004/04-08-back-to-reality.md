@@ -81,7 +81,7 @@ I hope you enjoyed [last week's April Fool's installment](/en/articles/weekinrev
 
 ### *Unhinged*
 
-Perhaps the coolest joke last week was that [the lead article by Mark Rosewater](https://web.archive.org/web/20040408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/203) (the announcement of “*Unhinged*”) was real. Many of you remember *Unglued* – the non-tournament legal fun expansion set that came out years ago. *Unhinged* is something along those same lines. Cards printed in *Unhinged* are never meant to be played in a tournament setting, so designers are free to experiments with ideas and concepts that would simply be too problematic for a real set. 
+Perhaps the coolest joke last week was that [the lead article by Mark Rosewater](/en/articles/feature/2004/04-01-ach-hans-run-its-unhinged) (the announcement of “*Unhinged*”) was real. Many of you remember *Unglued* – the non-tournament legal fun expansion set that came out years ago. *Unhinged* is something along those same lines. Cards printed in *Unhinged* are never meant to be played in a tournament setting, so designers are free to experiments with ideas and concepts that would simply be too problematic for a real set. 
 
 ### Grand Prix: Columbus & Birmingham
 

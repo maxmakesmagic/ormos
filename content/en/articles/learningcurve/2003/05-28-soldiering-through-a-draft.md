@@ -89,7 +89,7 @@ But since this is Soldier week, enough about the Wizards. My absolute favorite S
 
 And that is the skinny when it comes to drafting Soldiers. Sorry there are no decklists this week (it is the curse of doing articles about Limited formats!). Had I been inspired sooner I would have kept a deck or two together to help illustrate. I'll make up for it next week though when we take a look at *Onslaught* Block Constructed and how we can integrate *Scourge* (and maybe an Island or two) into the winning decklists from PT: Venice. 
 
-Now, before I go, I wanted to share one letter I received from a participant at the *Scourge* Prerelease. I received a ton of letters and I will share more of them with you when the *Mirrodin* event approaches but if you read my [Primer](https://web.archive.org/web/20030528000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/153) you will understand why this one could not wait!
+Now, before I go, I wanted to share one letter I received from a participant at the *Scourge* Prerelease. I received a ton of letters and I will share more of them with you when the *Mirrodin* event approaches but if you read my [Primer](/en/articles/feature/2003/05-12-scourge-prerelease-primer) you will understand why this one could not wait!
 
 > Hey Brian,  
 >   

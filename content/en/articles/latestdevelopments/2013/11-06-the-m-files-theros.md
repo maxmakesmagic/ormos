@@ -83,7 +83,7 @@ But first, the cast of characters:
 ![](https://i.ormos.uk/71/7e/717ec8ea013fe26416594283aa203c8c086fe7db5bfeb02641f7c432994f20bb.jpg)
 
 **EEF**—[Ethan Fleischer](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer)  
-**Magic** designer and [resident Greek-history expert](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/263)
+**Magic** designer and [resident Greek-history expert](/en/articles/makingmagic/2013/09-02-an-even-handed-tale)
 
 ![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_eriklauer.jpg)
 
@@ -224,7 +224,7 @@ ID 8/30: Not in love with this, seems like it would be a frustrating experience 
  TML 10/15/2012: Now 3G for Johnny.  
  EVL 12/6: New design to attack control decks.
 
-The card then changed to something to better fight the [Sphinx's Revelation](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks we were seeing in the real world, as well as the white-blue control decks in our [FFL](https://web.archive.org/web/20131106000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/260) with Elspeth, and create a creature that was not killable by [Detention Sphere](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere). 
+The card then changed to something to better fight the [Sphinx's Revelation](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) decks we were seeing in the real world, as well as the white-blue control decks in our [FFL](/en/articles/latestdevelopments/2013/08-16-days-of-future-future-part-2) with Elspeth, and create a creature that was not killable by [Detention Sphere](https://web.archive.org/web/20131106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Detention+Sphere). 
 
 Twelve-Headed Hydra  
  3GG  

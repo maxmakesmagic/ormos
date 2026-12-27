@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Brian Kibler (Tempered Steel) vs. Steven O'Mahoney Schwartz (Mono Red)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm4)
+[Brian Kibler (Tempered Steel) vs. Steven O'Mahoney Schwartz (Mono Red)](/en/events/2011/worlds11/round-4-trailing-by-a-hair)
 
 ## Raphael Levy (Blue-White Control) vs. Conley Woods (Tempered Steel)
 
-[Shahar Shenhar (Green-White Token Town) vs. Josh Utter-Leyton (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm6a)
+[Shahar Shenhar (Green-White Token Town) vs. Josh Utter-Leyton (Tempered Steel)](/en/events/2011/worlds11/round-6-relentless-beatings)
 
 Like a good breakfast starts the day, a strong start in Standard often leads to a strong performance at Worlds.
 

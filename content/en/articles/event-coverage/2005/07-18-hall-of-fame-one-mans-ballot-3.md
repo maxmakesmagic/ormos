@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Michael "elf" Feuell, Magic Online Developer/Level 3 Judge
 
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20050718000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 *Editor's note: Over the course of the voting, we will occasionally be posting ballots of voters who wish to make their choices public, along with any additional analysis they used to come to their decisions. If other Selection Committee members wish to provide analysis and explanation of their votes for publication, click here.*
 
@@ -61,7 +61,7 @@ The Hall of Fame voting certainly has generated a huge uproar, almost all of it 
 
 When it came down to it, I had to stop and weigh a number of things. Did I want my vote to reflect pure accomplishments? How do I weigh accomplishments? Is lifetime earnings more important than Pro points? Is median finish more important than number of Top 8s? Or do I want to vote for people I'd like to see back on the Tour again? Should I be looking at lifetime overall accomplishments or just looking for peak accomplishments? Mark Justice and Olle Rade were two of the best ever – when they played. But does that mean they get in ahead of MikeyP or Steve O., both of whom had better overall accomplishments?
 
-In the end I took a combined approach. First, I [looked over some data](https://web.archive.org/web/20050718000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/stats1) from Pro Tour finishes.
+In the end I took a combined approach. First, I [looked over some data](/en/articles/event-coverage/2005/06-17-stats1-magic-pro-tour-hall-of-fame) from Pro Tour finishes.
 
 **Top 10 lifetime Pro Points:**  
  Jon Finkel  

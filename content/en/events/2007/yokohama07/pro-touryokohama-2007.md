@@ -69,7 +69,7 @@ Pro Tour–Yokohama is a *Time Spiral* Block Constructed event that runs April 2
 *   [Pro Tour–Yokohama Invitation List](https://web.archive.org/web/20130630082743/https://www.wizards.com/Default.asp?x=mtgcom/protour/yokohama07-invitations)
 *   [Pro Tour–Yokohama Qualifying Season Top 8 Decklists](/en/events/2007/yokohama07ptq/pro-touryokohama-qualifying-season-top-8-decklists-22)
 
-<table><tbody><tr><td><b>Accommodations and Dining</b></td></tr><tr><td>Looking for a place to stay in Yokohama? <a href="https://web.archive.org/web/20130630082743/https://www.wizards.com/Default.asp?x=mtgcom/protour/yokohama07-hotelfood">Click here</a> for a listing of Western and Japanese-style hotels, along with dining options near the venue.</td></tr></tbody></table>
+<table><tbody><tr><td><b>Accommodations and Dining</b></td></tr><tr><td>Looking for a place to stay in Yokohama? <a href="/en/events/2009/yokohama07-hotelfood/pro-touryokohama-2007-accommodations-and-food">Click here</a> for a listing of Western and Japanese-style hotels, along with dining options near the venue.</td></tr></tbody></table>
 
 ### Tournament Location
 
@@ -87,7 +87,7 @@ Yokohama, Japan
 
 ### Tournament Format and Schedule
 
-Pro Tour–Yokohama is a three-day Block Constructed format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](https://web.archive.org/web/20130630082743/https://www.wizards.com/Default.asp?x=mtgcom/protour/yokohama07-format).
+Pro Tour–Yokohama is a three-day Block Constructed format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](/en/events/2009/yokohama07-format/pro-touryokohama-2007-format-and-schedule).
 
 ### Site Attractions
 

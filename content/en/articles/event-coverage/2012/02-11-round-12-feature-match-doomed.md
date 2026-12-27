@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_11)
+[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptdka12/round-11-feature-match-bark-at-the-moonmist)
 
 ## Christian Calcano (White Weenie) vs. Robert Jurkovic (Blue-Black Control)
 
-[Jon Finkel (Delver Spirits) vs. Shouta Yasooka (Blue-Black Control)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_13)
+[Jon Finkel (Delver Spirits) vs. Shouta Yasooka (Blue-Black Control)](/en/events/2012/ptdka12/round-13-feature-match-lingering-threats)
 
 Old school pro Robert Jurkovic had his Pro Tour debut at Mainz in 1997, but he didn't really begin putting up big finishes on the international stage until Pro Tour Austin in 2009 where he posted a Top 16 finish. Jurkovic followed that up with a Top 16 at Worlds in Rome just a couple of months later, and has remained a constant presence on the Pro Tour since.
 

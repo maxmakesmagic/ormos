@@ -79,7 +79,7 @@ render_recovery:
  ⑥Tom Kelleher  
  ⑦Franck Canu  
  ⑧Sam Gomarsall  
- 大礒と新人王争いをプロポイント5点差で追うチームTOGITのKremplesが上家というポジション。マスターズ王者のCanu、そして知らぬ者なきアメリカン・スーパースターのFinkelといった面々も名を連ねている。そうそう、[Wise一押しのGomersall](https://web.archive.org/web/20030509000000/http://archive.wizards.com/default.asp?x=sideboard/jpfeature/20030423a)もこの全勝卓だ。
+ 大礒と新人王争いをプロポイント5点差で追うチームTOGITのKremplesが上家というポジション。マスターズ王者のCanu、そして知らぬ者なきアメリカン・スーパースターのFinkelといった面々も名を連ねている。そうそう、[Wise一押しのGomersall](/ja/articles/event-coverage/2003/04-23-wise-words-2)もこの全勝卓だ。
 
 **◆黒を配れば赤くなれる！作戦**
 

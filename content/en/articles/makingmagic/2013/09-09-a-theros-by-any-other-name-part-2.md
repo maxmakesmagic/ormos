@@ -94,7 +94,7 @@ archive_source:
 render_recovery: []
 display_title: A <i>Theros</i> By Any Other Name, Part 2
 ---
-Welcome to the second *Theros* Preview Week. [Last week](https://web.archive.org/web/20130909000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/263), I began telling you about *Theros* design, so if you haven't read that you might want to do so as I'm assuming you have. To quickly recap, *Theros* started out as a completely different block idea but when that idea was nixed, the suggestion of having a **Greek** mythology set with an enchantment theme was pitched. (Hmm, it was nixed so it got Nyxed.) I spent some time trying to wrap my head around what that meant and ended up getting inspired by a child's book on Greek mythology with the subtitle "Gods, Heroes, and Monsters." Today, I will walk you through how each of those three aspects got woven into the set, and I'll even show off a new preview card. Hopefully, that sounds like fun.
+Welcome to the second *Theros* Preview Week. [Last week](/en/articles/makingmagic/2013/09-02-a-theros-by-any-other-name-part-1), I began telling you about *Theros* design, so if you haven't read that you might want to do so as I'm assuming you have. To quickly recap, *Theros* started out as a completely different block idea but when that idea was nixed, the suggestion of having a **Greek** mythology set with an enchantment theme was pitched. (Hmm, it was nixed so it got Nyxed.) I spent some time trying to wrap my head around what that meant and ended up getting inspired by a child's book on Greek mythology with the subtitle "Gods, Heroes, and Monsters." Today, I will walk you through how each of those three aspects got woven into the set, and I'll even show off a new preview card. Hopefully, that sounds like fun.
 
 "Then shalt thou count to three."
 
@@ -178,7 +178,7 @@ Celestial Archon | Art by [Matt Stewart](https://web.archive.org/web/20130909000
 
 Originally, the cost was the same whether or not you cast them as a creature or as an Aura, but development quickly figured out that it was more interesting if you had a choice, and that meant making the Aura more expensive, as that option came with the built-in creature.
 
-The bestow creatures were set for *Born of the Gods* because I liked the idea that the first enchantment creatures you met were the gods and you got to meet their creations in the second set, but math reared its ugly head. [Erik Lauer](https://web.archive.org/web/20130909000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Erik%20Lauer) (the [lead developer of *Theros*](https://web.archive.org/web/20130909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/264)) and I came to the same conclusion at the same time. Erik came to me to explain that the key to solving the math was to use the mechanic that allowed creatures and Auras to overlap. Bestow creatures, he said, would solve our problem because people could play them as creatures while also upping their Aura count. My reply to Erik was, "I came to the same conclusion. They're already in the set."
+The bestow creatures were set for *Born of the Gods* because I liked the idea that the first enchantment creatures you met were the gods and you got to meet their creations in the second set, but math reared its ugly head. [Erik Lauer](https://web.archive.org/web/20130909000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Erik%20Lauer) (the [lead developer of *Theros*](/en/articles/feature/2013/09-09-developing-theros)) and I came to the same conclusion at the same time. Erik came to me to explain that the key to solving the math was to use the mechanic that allowed creatures and Auras to overlap. Bestow creatures, he said, would solve our problem because people could play them as creatures while also upping their Aura count. My reply to Erik was, "I came to the same conclusion. They're already in the set."
 
 It turns out today's preview card is a creature with bestow, so why don't we take a look at it?
 
@@ -198,7 +198,7 @@ For those of you dying to have some vanilla enchantment creatures, we did make o
 
 **#2: All enchantment creatures use the new frame.**
 
-The new frame that we showed off for the first time at the [San Diego Comic-Con **Magic** Panel](https://web.archive.org/web/20130909000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/257d) is for enchantment creatures. The block very much cares about them and we wanted to make sure it was easy to differentiate the enchantment creatures from the normal creatures.
+The new frame that we showed off for the first time at the [San Diego Comic-Con **Magic** Panel](/en/articles/feature/2013/07-25-sdcc-paxa-magic-panel-previews) is for enchantment creatures. The block very much cares about them and we wanted to make sure it was easy to differentiate the enchantment creatures from the normal creatures.
 
 Constraints for Creatures with Bestow
 
@@ -214,7 +214,7 @@ I'm sure some of you notice that these rules cut down some design space. While t
 
 Bestow and NWO
 
-NWO stands for "New World Order" and it is a method by which Ramp;D keeps the complexity of common in check to make sure the game stays approachable for new players to learn. ([Here is more detail](https://web.archive.org/web/20130909000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/172) about what New World Order entails and how we use it.)
+NWO stands for "New World Order" and it is a method by which Ramp;D keeps the complexity of common in check to make sure the game stays approachable for new players to learn. ([Here is more detail](/en/articles/makingmagic/2011/12-05-new-world-order) about what New World Order entails and how we use it.)
 
 Bestow is wordy and a little complex. Why is it in common? First, while it is tricky to put into words, we believe the basic usage of bestow is something players will figure out quickly. It mostly does exactly what you would expect it to do. There are plenty of corner cases, but we've worked hard to make sure they don't come up much in common. Probably the biggest question from common will be the interaction of bestow and heroic. As the answer is "it works" (i.e., enchanting a creature that has the heroic mechanic with a bestowed Aura makes the heroic trigger happen) we believe it will do what the players want and expect it to do.
 

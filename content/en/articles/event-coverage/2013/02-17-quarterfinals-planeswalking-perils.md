@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Joel Larsson (UWR Flash) vs. Gerry Thompson (UWR Flash)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf1)
+[Joel Larsson (UWR Flash) vs. Gerry Thompson (UWR Flash)](/en/events/2013/ptgtc13/quarterfinals-charming)
 
 ## Eric Froehlich (Saito Zoo) vs. Owen Turtenwald (Jund)
 
-[Stephan Mann (Jund Midrange) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf3)
+[Stephan Mann (Jund Midrange) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/quarterfinals-serenity-supreme)
 
 Within any competitive community, there are some lists that you don't want to be on. You don't want Mark Reynolds's record for most strikeouts in a season. You don't want Rasheed Wallace's record for most technical fouls in professional basketball (BALL DON'T LIE). And you don't want to be considered one of the best players in **Magic** to have never made a Pro Tour Top 8.
 

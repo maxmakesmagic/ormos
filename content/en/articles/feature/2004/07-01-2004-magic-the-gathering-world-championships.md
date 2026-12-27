@@ -81,8 +81,8 @@ America West Airlines can serve virtually all of your meeting travel needs with 
 
 To learn more about the discounts available to you, or to book your reservation, please call America West Airlines today!
 
-**[Pro Tour Seattle](https://web.archive.org/web/20040701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/facts): July 9th –11th, 2004**  
-**[Pro Tour Columbus](https://web.archive.org/web/20040701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers): October 29th – 31st, 2004**  
+**[Pro Tour Seattle](/en/events/2004/seattle04/2004-pro-tourseattle): July 9th –11th, 2004**  
+**[Pro Tour Columbus](/en/events/2004/columbus05/pro-tour-tm-columbus-05-qualifiers): October 29th – 31st, 2004**  
 **[Worlds San Francisco](/en/articles/feature/2007/11-20-2007-magic-world-championships-artists): September 1st – 5th, 2004**
 
 **For more information on the Pro Tour Season and Worlds,**  

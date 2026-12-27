@@ -57,7 +57,7 @@ render_recovery: []
 
  
 
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm13)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2013/ptths13/round-13-feature-match)
 
   
 [Christian Calcano   
@@ -74,7 +74,7 @@ Kamiel Cornelissen 
 
  
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm15)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2013/ptths13/round-15-feature-match)
 
   
 [(20) Makihito Mihara   
@@ -110,7 +110,7 @@ It didn't help matters for Duke was his mulligan to four cards for the first gam
 
 "Did you win?" Cornelissen earnestly wanted to know.
 
-Duke replied honestly. "No." However, he was quite [close](https://web.archive.org/web/20131011000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/fm12).
+Duke replied honestly. "No." However, he was quite [close](/en/events/2013/ptths13/round-12-feature-match).
 
 "Aw. That would have been cool."
 

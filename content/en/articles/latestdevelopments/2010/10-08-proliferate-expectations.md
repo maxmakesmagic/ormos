@@ -85,7 +85,7 @@ Welcome to the last day of Proliferate Week. Before I begin, a warning: if you'v
 
 Okay, that's better. If I'm not mistaken, I even see a few planeswalkers in the crowd. Those of you lucky enough to have a spark should enjoy this quite a lot. Let's go!
 
-On [Monday](https://web.archive.org/web/20101008000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/111), Mark Rosewater told the story of proliferate's journey through design. Before I pick up the story at the design handoff, where Mark left off, I'd like to comment on something he talked about. 
+On [Monday](/en/articles/greatdesignersearch2/2010/10-04-proliferate-crazy-nights), Mark Rosewater told the story of proliferate's journey through design. Before I pick up the story at the design handoff, where Mark left off, I'd like to comment on something he talked about. 
 
 ![](https://i.ormos.uk/21/d1/21d1854da27c041bd2aebf23aa3edde21f4b46f51f5a641856b1be60f7b81c08.jpg)  
 
@@ -107,7 +107,7 @@ One interesting note about the change to proliferate is that those who play prol
 
 The change to proliferate that made it work on counters of any type turned it into a Johnny's dream. Mark Rosewater is one of the Johnniest people I've ever met, so it wasn't a surprise that he fell in love with the mechanic and handed off tons of cards that used it. *Scars of Mirrodin* lead developer Mike Turian knew that there wouldn't be room for that many if we wanted to grow proliferate throughout the block, so he had to make some cuts. As Mark said on Monday, many of the cards that ended on the cutting room floor were one-shot proliferations. This is because Mike wanted to enable proliferate decks in Constructed right out of the gate, and multiple-use proliferate cards were much better at that than one-shot cards. 
 
-I've [discussed](https://web.archive.org/web/20101008000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/37) before how new mechanics sometimes force us to figure out how much adding a keyword mechanic should add to the cost of a spell.
+I've [discussed](/en/articles/latestdevelopments/2009/05-08-getting-to-know-cascade) before how new mechanics sometimes force us to figure out how much adding a keyword mechanic should add to the cost of a spell.
 
 ![](https://i.ormos.uk/3c/40/3c40d9a2128b5d67a405e91808a43f3aea03ea6b5f0757c5b213292bda8f7b03.jpg)  
 

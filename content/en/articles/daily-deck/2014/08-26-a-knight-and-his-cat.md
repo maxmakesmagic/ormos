@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-In 2009, Brian Kibler won [Pro Tour Austin](https://web.archive.org/web/20140826000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome) with a midrange Naya deck fueled by some of the most efficient creatures ever backed by some of the most efficient removal spells ever. Fast forward five years later, change the format from Extended to Modern, and those same creatures have found success once again.
+In 2009, Brian Kibler won [Pro Tour Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory) with a midrange Naya deck fueled by some of the most efficient creatures ever backed by some of the most efficient removal spells ever. Fast forward five years later, change the format from Extended to Modern, and those same creatures have found success once again.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight%20of%20the%20Reliquary)](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight%20of%20the%20Reliquary)
 

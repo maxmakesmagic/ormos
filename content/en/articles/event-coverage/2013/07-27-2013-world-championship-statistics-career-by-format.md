@@ -44,7 +44,7 @@ archive_source:
   sha256: 06e8006788bf7e90b1f1de1927abb1fb30e86122e5ea2b3d53f742d27ff47e39
 render_recovery: []
 ---
-### [Career](/en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-career) | Career By Format | [Season By Format](https://web.archive.org/web/20130727000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/stats3) | [Vs. World Championship Field](https://web.archive.org/web/20130727000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/stats4)
+### [Career](/en/articles/event-coverage/2013/07-27-2013-world-championship-statistics-career) | Career By Format | [Season By Format](/en/events/2013/wc13/2013-world-championship-statistics-season-by-format) | [Vs. World Championship Field](/en/events/2013/wc13/2013-world-championship-statistics-vs-field)
 
 These statistics show career records by format of the 16 players competing in the 2013 **Magic** World Championship (statistics through Grand Prix Kansas City 2013).
 

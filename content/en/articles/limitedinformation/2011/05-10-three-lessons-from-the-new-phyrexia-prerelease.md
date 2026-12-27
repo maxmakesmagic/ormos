@@ -91,7 +91,7 @@ Then read on!
 
 **1) Phyrexian mana cards can, and should, be played in (almost) every deck.**
 
-[Last week](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/141) I wrote at length about [Thundering Tanadon](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Tanadon). For a quick recap, four-mana 5/4 tramplers are more than worth your time even if you have to pay 4 life to cast them. I don't need to be playing green to pummel my opponents with a gigantic creature that I can cast on turn four, or turn three if I am fortunate enough to start the game off with a turn-two mana Myr.
+[Last week](/en/articles/limitedinformation/2011/05-03-things-to-do-with-phyrexian-mana) I wrote at length about [Thundering Tanadon](https://web.archive.org/web/20110510000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundering+Tanadon). For a quick recap, four-mana 5/4 tramplers are more than worth your time even if you have to pay 4 life to cast them. I don't need to be playing green to pummel my opponents with a gigantic creature that I can cast on turn four, or turn three if I am fortunate enough to start the game off with a turn-two mana Myr.
 
 ![](https://i.ormos.uk/8d/a0/8da0bf3e8e6a2da52dc9f6fa5e0dfa725e23278460848570889f6da2fee57c11.jpg)  
 

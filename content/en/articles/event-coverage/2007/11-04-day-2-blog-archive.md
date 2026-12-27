@@ -90,19 +90,19 @@ render_recovery:
     *by Hanno Terbuyken*
 
 *   [Day 1 Blog Archive](/en/articles/event-coverage/2007/11-04-day-1-blog-archive): Read all the stories from Day 1 here!
-*   [Info](https://web.archive.org/web/20071104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkra07/player1g): Day 1 Player List (Green)
+*   [Info](/en/events/2007/gpkra07/day-1-player-list-green): Day 1 Player List (Green)
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20071104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkra07/player1b): Day 1 Player List (Blue)
+*   [Info](/en/events/2007/gpkra07/day-1-player-list-blue): Day 1 Player List (Blue)
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20071104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkra07/country1): Day 1 Country Breakdown
+*   [Info](/en/events/2007/gpkra07/day-1-country-breakdown): Day 1 Country Breakdown
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20071104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/krakow07): Fact Sheet
+*   [Info](/en/events/2007/krakow07/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

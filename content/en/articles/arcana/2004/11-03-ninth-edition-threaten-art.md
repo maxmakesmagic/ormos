@@ -61,7 +61,7 @@ archive_source:
   sha256: 17172321d37ebf66b4b701a919618114871f132e3235b0a89af9ff76413c4cf2
 render_recovery: []
 ---
-It's time to see another finished piece of *Ninth Edition* art. You chose Pete Venters's sketch for [Threaten](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) during the [Selecting *Ninth Edition*](https://web.archive.org/web/20041103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) promotion. Let's see the final piece!
+It's time to see another finished piece of *Ninth Edition* art. You chose Pete Venters's sketch for [Threaten](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. Let's see the final piece!
 
 First, a look back at that sketch:
 

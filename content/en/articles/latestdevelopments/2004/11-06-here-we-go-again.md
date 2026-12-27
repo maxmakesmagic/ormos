@@ -74,7 +74,7 @@ Here are the details about how this is all going to work: Every Monday from June
 
 So that's the big news for this week: get ready because Selecting *Ninth Edition* gets cranked up next week!
 
-Click [here](https://web.archive.org/web/20041106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/107) if you want to see a full run-down of all the votes from last time.
+Click [here](/en/articles/selecting8e/2002/11-25-selecting-eighth-edition-wrapup) if you want to see a full run-down of all the votes from last time.
 
 ### Last Week's Poll Results:
 

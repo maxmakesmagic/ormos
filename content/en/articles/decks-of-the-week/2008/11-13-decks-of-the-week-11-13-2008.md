@@ -72,11 +72,11 @@ Hey, it's decks of the week, and BOY have we got decks for you today! After hour
 
 Adding to the Berlin Pro Tour decks are a host of lists from the public events area of that tournament. Legacy, Extended, Standard, you won't want to miss the awesome lists that sent many a player home from Germany with awesome prizes outside the Pro Tour's main event.
 
-The Legion Events' Cruise Qualifier season adds another event this week. You can read more about The Magic Cruise on the official [Legion Events Cruise page](https://web.archive.org/web/20081113000000/https://magic.wizards.com/en/events/coverage/magic-cruise-qualifying-season-top-8-decklists). It's a pretty awesome opportunity to enjoy a tropical cruise *and* **Magic** all at the same time! Make sure to check it out, and enjoy the decklists below. Plus, if you can't find a tournament being hosted in your local area, you can play a qualifier on **Magic** **Online**. Read more information on that exciting announcement from Mike Gills [here](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111008).
+The Legion Events' Cruise Qualifier season adds another event this week. You can read more about The Magic Cruise on the official [Legion Events Cruise page](https://web.archive.org/web/20081113000000/https://magic.wizards.com/en/events/coverage/magic-cruise-qualifying-season-top-8-decklists). It's a pretty awesome opportunity to enjoy a tropical cruise *and* **Magic** all at the same time! Make sure to check it out, and enjoy the decklists below. Plus, if you can't find a tournament being hosted in your local area, you can play a qualifier on **Magic** **Online**. Read more information on that exciting announcement from Mike Gills [here](/en/articles/magiconline/2008/11-10-game-in-the-gulf-magic-online-championship).
 
 The PTQ Kyoto season took a breather this past weekend so that TOs all across North America could bring their players the 2008 State Championships. Lists have started pouring in from all over. Which deck reigned supreme? Faeries? Five Color Control? The new Planeswalker deck first previewed at Berlin? We've got a host of lists for you to enjoy, with more to come in the following weeks!
 
-And of course **Magic Online** held a host of Premier Events over the past week. We've got those updates for your viewing pleasure, and pay particular attention to the *Shards of Alara* Release Championship event. There is a draft viewer for that Top 8 that you can find [here](/en/articles/feature/2008/11-12-draft-viewer-11-12-2008). And be aware that qualifier tournaments for the upcoming *Onslaught-Legions-Scourge* Sealed tournament are happening now! Don't miss out on your chance to play, and find out more information [here](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/111108a).
+And of course **Magic Online** held a host of Premier Events over the past week. We've got those updates for your viewing pleasure, and pay particular attention to the *Shards of Alara* Release Championship event. There is a draft viewer for that Top 8 that you can find [here](/en/articles/feature/2008/11-12-draft-viewer-11-12-2008). And be aware that qualifier tournaments for the upcoming *Onslaught-Legions-Scourge* Sealed tournament are happening now! Don't miss out on your chance to play, and find out more information [here](/en/articles/magiconline/2008/11-11-onslaught-block-ols-sealed-deck-tournament-ii).
 
 That's a lot of information to digest, so what are you waiting for? Get crackin'!
 
@@ -101,40 +101,40 @@ That's a lot of information to digest, so what are you waiting for? Get crackin'
 
 *   **States**
 
-*   [All](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/all)
-*   [Alabama](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/alabama)
-*   [Alaska](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/alaska)
-*   [Arizona](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/arizona)
-*   [Arkansas](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/arkansas)
-*   [Colorado](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/colorado)
-*   [Delaware](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/delaware)
-*   [Hawaii](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/hawaii)
-*   [Illinois](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/illinois)
-*   [Iowa](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/iowa)
-*   [Kentucky](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/kentucky)
-*   [Maine](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/maine)
-*   [Michigan](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/michigan)
-*   [Minnesota](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/minnesota)
-*   [Missouri](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/missouri)
-*   [Montana](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/montana)
-*   [Nebraska](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/nebraska)
-*   [North Dakota](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/northdakota)
-*   [Ohio](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/ohio)
-*   [Oregon](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/oregon)
-*   [South Dakota](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/southdakota)
-*   [Utah](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/utah)
-*   [Vermont](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/vermont)
-*   [Viriginia](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/virginia)
-*   [Washington](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/washington)
-*   [West Virginia](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/westvirginia)
-*   [Wisconsin](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/wisconsin)
-*   [Wyoming](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/wyoming)
+*   [All](/en/events/2008/all/state-championships-2008-top-8-decklists)
+*   [Alabama](/en/events/2009/alabama/state-championships-2008-top-8-decklists)
+*   [Alaska](/en/events/2009/alaska/state-championships-2008-top-8-decklists)
+*   [Arizona](/en/events/2009/arizona/state-championships-2008-top-8-decklists)
+*   [Arkansas](/en/events/2009/arkansas/state-championships-2008-top-8-decklists)
+*   [Colorado](/en/events/2009/colorado/state-championships-2008-top-8-decklists)
+*   [Delaware](/en/events/2009/delaware/state-championships-2008-top-8-decklists)
+*   [Hawaii](/en/events/2009/hawaii/state-championships-2008-top-8-decklists)
+*   [Illinois](/en/events/2009/illinois/state-championships-2008-top-8-decklists)
+*   [Iowa](/en/events/2009/iowa/state-championships-2008-top-8-decklists)
+*   [Kentucky](/en/events/2009/kentucky/state-championships-2008-top-8-decklists)
+*   [Maine](/en/events/2009/maine/state-championships-2008-top-8-decklists)
+*   [Michigan](/en/events/2009/michigan/state-championships-2008-top-8-decklists)
+*   [Minnesota](/en/events/2009/minnesota/state-championships-2008-top-8-decklists)
+*   [Missouri](/en/events/2009/missouri/state-championships-2008-top-8-decklists)
+*   [Montana](/en/events/2009/montana/state-championships-2008-top-8-decklists)
+*   [Nebraska](/en/events/2009/nebraska/state-championships-2008-top-8-decklists)
+*   [North Dakota](/en/events/2009/northdakota/state-championships-2008-top-8-decklists)
+*   [Ohio](/en/events/2009/ohio/state-championships-2008-top-8-decklists)
+*   [Oregon](/en/events/2009/oregon/state-championships-2008-top-8-decklists)
+*   [South Dakota](/en/events/2009/southdakota/state-championships-2008-top-8-decklists)
+*   [Utah](/en/events/2009/utah/state-championships-2008-top-8-decklists)
+*   [Vermont](/en/events/2009/vermont/state-championships-2008-top-8-decklists)
+*   [Viriginia](/en/events/2009/virginia/state-championships-2008-top-8-decklists)
+*   [Washington](/en/events/2009/washington/state-championships-2008-top-8-decklists)
+*   [West Virginia](/en/events/2009/westvirginia/state-championships-2008-top-8-decklists)
+*   [Wisconsin](/en/events/2009/wisconsin/state-championships-2008-top-8-decklists)
+*   [Wyoming](/en/events/2009/wyoming/state-championships-2008-top-8-decklists)
 
-*   [British Columbia](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/britishcolumbia)
-*   [Manitoba](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/manitoba)
-*   [Newfoundland](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/newfoundland)
-*   [Nova Scotia](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/novascotia)
-*   [Ontario](https://web.archive.org/web/20081113000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/ontario)
+*   [British Columbia](/en/events/2009/britishcolumbia/state-championships-2008-top-8-decklists)
+*   [Manitoba](/en/events/2009/manitoba/state-championships-2008-top-8-decklists)
+*   [Newfoundland](/en/events/2009/newfoundland/state-championships-2008-top-8-decklists)
+*   [Nova Scotia](/en/events/2009/novascotia/state-championships-2008-top-8-decklists)
+*   [Ontario](/en/events/2009/ontario/state-championships-2008-top-8-decklists)
 
 *   **Standard on Magic Online**
 

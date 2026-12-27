@@ -194,7 +194,7 @@ All right, that's aggro. Now, how about something different: a little bit of con
 
 # Tezzeret Control
 
-Way back at [Pro Tour Berlin](https://web.archive.org/web/20151116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome), we saw Kenny Öberg take his [Tezzeret the Seeker](https://web.archive.org/web/20151116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker)–charged deck all the way into the Top 8 of a tournament dominated by Elves. This time around, it's a different Tezzeret—but the same kind of idea!
+Way back at [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion), we saw Kenny Öberg take his [Tezzeret the Seeker](https://web.archive.org/web/20151116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret+the+Seeker)–charged deck all the way into the Top 8 of a tournament dominated by Elves. This time around, it's a different Tezzeret—but the same kind of idea!
 
 Traditionally, control has been harder to make work in Modern than other decks. There are so many threats attacking you from so many angles that answering them all is difficult. The secret to making it work best? Having something that lets you "turn the corner" and go aggressive quickly.
 

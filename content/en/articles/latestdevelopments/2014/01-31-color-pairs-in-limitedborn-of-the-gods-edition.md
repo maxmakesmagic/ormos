@@ -89,7 +89,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last year, I wrote two articles ([Part 1](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ld/266) and [Part 2](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ld/267)) on the color pairs of *Theros*, and how we used many different cards of all rarities to try and push those color-type archetypes in *Theros*. You can read up on those if you want (and I would recommend it), but it isn't really required to understand this article. The tl;dr version is this—we put cards in our sets that are better in specific color pairs to focus Limited strategies, to make drafting more interesting over the long haul. Okay, with that out of the way, on to the new content. 
+Last year, I wrote two articles ([Part 1](/en/articles/latestdevelopments/2013/09-27-color-pairs-in-limited-part-1) and [Part 2](/en/articles/latestdevelopments/2013/10-04-color-pairs-in-limited-part-2)) on the color pairs of *Theros*, and how we used many different cards of all rarities to try and push those color-type archetypes in *Theros*. You can read up on those if you want (and I would recommend it), but it isn't really required to understand this article. The tl;dr version is this—we put cards in our sets that are better in specific color pairs to focus Limited strategies, to make drafting more interesting over the long haul. Okay, with that out of the way, on to the new content. 
 
 The job of the designer and developer for a small set, in terms of Limited, is to make things feel new, while at the same time making them feel the same. There have been times in the past, with sets like *Fifth Dawn*, *Alara Reborn*, or *Saviors of Kamigawa*, where we have made dramatic changes for Limited, and those have generally been unpopular. We've moved toward making the set's Limited themes line up better and feel like a natural evolution. Looking at the Ravnica blocks—while things change quite a bit, the changes feel like part of the sets rather than artificially imposed. Our hope is that future sets will work more in this vein. 
 
@@ -153,7 +153,7 @@ Everything looked fine when we were working on Sealed for *Born of the Gods*, so
 
 Problem Solving
 
-Tom LaPille, [the set's lead developer](https://web.archive.org/web/20140131000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/282), had a bit of a decision on his hands. Adding five gold cards to the set would be difficult, considering most of the art had already been commissioned (and some of it was even finished), and it might distract, at a higher level, from the set's focus on the five allied minor Gods. After a lot of discussion, Tom decided to try a cycle of uncommon off-color activations to better support those five-color pairs. They wouldn't guide people quite as strongly as the allied-color cards (since a green-white deck can still get a [Giant Spider](https://web.archive.org/web/20140131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) out of [Graverobber Spider](https://web.archive.org/web/20140131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graverobber+Spider)), but they would hopefully provide enough direction to bring the number of enemy decks up higher. 
+Tom LaPille, [the set's lead developer](/en/articles/feature/2014/01-13-devign-inspiration), had a bit of a decision on his hands. Adding five gold cards to the set would be difficult, considering most of the art had already been commissioned (and some of it was even finished), and it might distract, at a higher level, from the set's focus on the five allied minor Gods. After a lot of discussion, Tom decided to try a cycle of uncommon off-color activations to better support those five-color pairs. They wouldn't guide people quite as strongly as the allied-color cards (since a green-white deck can still get a [Giant Spider](https://web.archive.org/web/20140131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Spider) out of [Graverobber Spider](https://web.archive.org/web/20140131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Graverobber+Spider)), but they would hopefully provide enough direction to bring the number of enemy decks up higher. 
 
 Fortunately, there were some uncommons that were already fairly close matches in terms of helping out the different color-pair strategies. With that, the following changes were made:
 
@@ -205,7 +205,7 @@ became
 
   
 
-This one was the least strong fit, but the card that was intended as a way for a slow heroic deck to whittle down its opponent now went to support the red-white "[go-wide](https://web.archive.org/web/20140131000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/283)" strategy. 
+This one was the least strong fit, but the card that was intended as a way for a slow heroic deck to whittle down its opponent now went to support the red-white "[go-wide](/en/articles/latestdevelopments/2014/01-24-widening-the-field)" strategy. 
 
 Continuous Quality Improvements
 

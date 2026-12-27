@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Rob Castellon (4-Color Midrange) vs. Dusty Ochoa (Esper Control)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf2)
+[Rob Castellon (4-Color Midrange) vs. Dusty Ochoa (Esper Control)](/en/events/2013/ptdgm13/quarterfinals-insane-comebacks)
 
 ## Makihito Mihara (Esper Control) vs. Matej Zatlkaj (Esper Control)
 
-[Andrew Shrout (UWR Control) vs. Josh Utter-Leyton (Boros Blitz)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf4)
+[Andrew Shrout (UWR Control) vs. Josh Utter-Leyton (Boros Blitz)](/en/events/2013/ptdgm13/quarterfinals-a-lucky-charm)
 
 * * *
 

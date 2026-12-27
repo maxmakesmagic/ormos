@@ -110,7 +110,7 @@ The reason I bring this up is because I want to use today's column to talk about
 
 ### I'm Complexy and I Know It
 
-I've spent a number of different columns talking about complexity (my most famous three being [here](/en/articles/makingmagic/2008/03-03-assume-the-acquisition), [here](https://web.archive.org/web/20120820000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/44), and [here](https://web.archive.org/web/20120820000000/https://magic.wizards.com/en/node/654416)), but I tend to talk more about its cons than its pros. I tend to focus on how complexity makes the game less accessible and thus harder to learn and play. What I seldom do is talk about why complexity is good. Let's fix that. Here are some things complexity does positively for a game:
+I've spent a number of different columns talking about complexity (my most famous three being [here](/en/articles/makingmagic/2008/03-03-assume-the-acquisition), [here](/en/articles/makingmagic/2009/06-22-magic-lessons), and [here](https://web.archive.org/web/20120820000000/https://magic.wizards.com/en/node/654416)), but I tend to talk more about its cons than its pros. I tend to focus on how complexity makes the game less accessible and thus harder to learn and play. What I seldom do is talk about why complexity is good. Let's fix that. Here are some things complexity does positively for a game:
 
 ### 1) It Adds Strategic Depth
 

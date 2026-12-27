@@ -140,23 +140,23 @@ T*he glinting light that scattered across the razor grass was a welcome sign to 
 
 Welcome to *Scars of Mirrodin* Preview Week 2! Hoorah! The party continues!
 
-If you missed last week's previews from [PAX](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/533), [Pro Tour–Amsterdam](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptams10/welcome), and a whole boatload of columns, blogs, and sites never fear: the [visual spoiler](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler) will catch you up to speed. In fact, you might want to take a quick look before I move forward: I have a penchant for plugging in the latest and greatest as soon as I can.
+If you missed last week's previews from [PAX](/en/articles/arcana/2010/09-08-the-pax-party), [Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam), and a whole boatload of columns, blogs, and sites never fear: the [visual spoiler](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler) will catch you up to speed. In fact, you might want to take a quick look before I move forward: I have a penchant for plugging in the latest and greatest as soon as I can.
 
 But before I get ahead of myself let me share what your itchy click finger is hovering for: today's preview.
 
 ![](http://media.wizards.com/images/magic/tcg/products/scarsofmirrodin/n658f7d5at_en.jpg)  
 
-True Conviction isn't as potentially convoluted as [last week's critter](https://web.archive.org/web/20100914000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/107), but is just as inspiring—at least for me. It does *exactly* what it means to do: take names and stomp doors.
+True Conviction isn't as potentially convoluted as [last week's critter](/en/articles/seriousfun/2010/09-07-i-like-it-too), but is just as inspiring—at least for me. It does *exactly* what it means to do: take names and stomp doors.
 
 It doesn't do this outright, per se, but it's the kind of enchantment that makes something as small and unassuming as a [Stormfront Pegasus](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormfront+Pegasus) and turns it into a life-gaining, damage-dealing machine. And it gets worse better from there.
 
 Never the Solution but Always an Answer
 
-I like decks packed to the brim with small, white creatures. "White Weenie" is a classic deck type that I've mentioned once ([Knights](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/100), Version 1 and Version 2 decks), or twice ([Higher and Higher](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/97) deck), or thrice ([Glory in Battle](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/85) deck), or probably another time or two ([Allied Crusade](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/79) deck). What can I say? I like running out the little weenies.
+I like decks packed to the brim with small, white creatures. "White Weenie" is a classic deck type that I've mentioned once ([Knights](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck), Version 1 and Version 2 decks), or twice ([Higher and Higher](/en/articles/seriousfun/2010/06-29-freedom-for-all) deck), or thrice ([Glory in Battle](/en/articles/seriousfun/2010/04-06-transcending-the-impasse) deck), or probably another time or two ([Allied Crusade](/en/articles/seriousfun/2010/02-23-casually-kicked) deck). What can I say? I like running out the little weenies.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf108_partytime.jpg)  
 
-And I'm not alone: white weenie even recently won an event that's kind of a big deal ([Pro Tour–Amsterdam](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptams10/welcome)) and newer little ones, and the things that help them, are always something to look forward to when new sets come out. Sometimes it's an Elspeth (both the *Shards of Alara*[Knight-Errant](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174859) or the PAX previewed *Scars of Mirrodin*[Tirel versions](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler)). Other times it's like [Honor of the Pure](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) from ***Magic** 2010*.
+And I'm not alone: white weenie even recently won an event that's kind of a big deal ([Pro Tour–Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)) and newer little ones, and the things that help them, are always something to look forward to when new sets come out. Sometimes it's an Elspeth (both the *Shards of Alara*[Knight-Errant](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=174859) or the PAX previewed *Scars of Mirrodin*[Tirel versions](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/scarsofmirrodin/spoiler)). Other times it's like [Honor of the Pure](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Honor+of+the+Pure) from ***Magic** 2010*.
 
 True Conviction is like equipping your creatures with an atomic bomb of awesomeness.
 
@@ -228,7 +228,7 @@ This Is My Boomstick
 
   
 
-While I have an inexplicable attraction to Knights as a whole there is another fascination that occupies my time that many of you share an appreciation for as well: [EDH](https://web.archive.org/web/20100914000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13). I've talked about my [Rhys the Redeemed](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) deck before and many of you asked for a deck list. Here's a hypothetical version, once I get my hands on some *Scars of Mirrodin*.
+While I have an inexplicable attraction to Knights as a whole there is another fascination that occupies my time that many of you share an appreciation for as well: [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem). I've talked about my [Rhys the Redeemed](https://web.archive.org/web/20100914000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) deck before and many of you asked for a deck list. Here's a hypothetical version, once I get my hands on some *Scars of Mirrodin*.
 
 <section class="archive-deck" data-deck id="rhys_the_redeemed">
 <h2>Rhys the Redeemed</h2>

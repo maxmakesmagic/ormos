@@ -57,7 +57,7 @@ render_recovery: []
 
 Because readers have sometimes had trouble finding the spoilers for new sets, or commented that they didn’t know when the spoiler would be going up on the site, we will now be posting the spoiler for each new set on the Monday after set previews. To increase visibility we’ll be posting it in the Feature Article slot on the site’s front page. Here then is the sortable spoiler list for *Ninth Edition*. Enjoy!
 
-**[Launch the *Ninth Edition* card list](https://web.archive.org/web/20050725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/9e)**
+**[Launch the *Ninth Edition* card list](/en/articles/feature/2005/07-25-ninth-edition-sortable-spoiler-2)**
 
 [Or launch *Ninth Edition* in Gatherer](https://web.archive.org/web/20050725000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=NinthEdition&colorfilter=All&output=spoiler&sort=name&x=39&y=22)
 

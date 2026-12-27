@@ -69,4 +69,4 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Rich and Brian look back at [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome), analyzing the state of the Modern metagame, including closer looks at Living End, Amulet of Vigor, and many other decks from the tournament and its Top 8. They then recount Hall of Famer William “Huey” Jensen’s featured draft from Day One. Lastly, they discuss the new feature at the Pro Tour: King of the Hill.
+Rich and Brian look back at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia), analyzing the state of the Modern metagame, including closer looks at Living End, Amulet of Vigor, and many other decks from the tournament and its Top 8. They then recount Hall of Famer William “Huey” Jensen’s featured draft from Day One. Lastly, they discuss the new feature at the Pro Tour: King of the Hill.

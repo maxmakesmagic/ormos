@@ -101,7 +101,7 @@ What ultimately became The Philosophy of Fire was an idea first introduced to th
 >  3. You start with seven cards.  
 >  4. "Go."
 
-When considered like this, the notion of burning the opponent to death seems straightforward. [Even strategic](https://web.archive.org/web/20140428000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/284).
+When considered like this, the notion of burning the opponent to death seems straightforward. [Even strategic](/en/articles/level-one/2014/01-27-strategy).
 
 As a lens, it is useful and has several implications.
 
@@ -115,13 +115,13 @@ The basic unit of The Philosophy of Fire is [Shock](https://web.archive.org/web/
 
  ![Shock](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Shock&options=)
 
-I think [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is fine because it is the basic market rate for a burn spell. You can assemble a deck of "all [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s" (or, essentially, redundant [approximations of Shock](https://web.archive.org/web/20140428000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/290)), at least as a thought exercise. The idea of "ten [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s" is an easy one to wrap your head around. And, as Adrian was always quick to point out way back when, you start with seven cards.
+I think [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is fine because it is the basic market rate for a burn spell. You can assemble a deck of "all [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s" (or, essentially, redundant [approximations of Shock](/en/articles/level-one/2014/03-10-redundancy)), at least as a thought exercise. The idea of "ten [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)s" is an easy one to wrap your head around. And, as Adrian was always quick to point out way back when, you start with seven cards.
 
 Setting the baseline at [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) has certain implications. If [Shock](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) is a "card," then what would we say about [Flame Javelin](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin)? In terms of the damage it produces, a [Flame Javelin](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Javelin) is kinda sorta "two cards."
 
 ![](https://i.ormos.uk/9b/20/9b203d66e858d2547b4a9a9bbcd6a51d70965487a73a71ade4f06999423614bf.jpg)
 
-What about cards that are [strictly superior to Shock](https://web.archive.org/web/20140428000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/289), like [Lightning Bolt](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)?
+What about cards that are [strictly superior to Shock](/en/articles/level-one/2014/03-03-strictly-superior), like [Lightning Bolt](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)?
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Shock" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Shock&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td><img src="https://i.ormos.uk/8d/b4/8db4017f20afc56d622a553321591bb205213989118a3afdfe9c21f385334a4a.jpg"></td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Lightning Bolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lightning%20Bolt&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -278,7 +278,7 @@ Further Implications
 
 ### Beast Mode
 
-The Philosophy of Fire gives us a different lens to approach the utility of the cards we use, and [even card advantage](https://web.archive.org/web/20140428000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/286).
+The Philosophy of Fire gives us a different lens to approach the utility of the cards we use, and [even card advantage](/en/articles/makingmagic/2014/02-10-card-advantage).
 
 What makes [Goblin Guide](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide) so good?
 

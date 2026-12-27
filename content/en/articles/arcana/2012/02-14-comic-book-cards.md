@@ -52,7 +52,7 @@ archive_source:
   sha256: 038e39a39715600269c86cf2db03d7615082657ac3b3c743e955667ed01d0360
 render_recovery: []
 ---
-We have two pieces of news today, and they're both related to the[*Magic: The Gathering* comic book](https://web.archive.org/web/20120214000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/829) published by IDW. The first piece of news is straightforward: the first issue is out! It's a real physical object! And it looks like this:
+We have two pieces of news today, and they're both related to the[*Magic: The Gathering* comic book](/en/articles/arcana/2011/10-27-comic-book-previews) published by IDW. The first piece of news is straightforward: the first issue is out! It's a real physical object! And it looks like this:
 
 ![Magic: The Gathering Comic Book](https://i.ormos.uk/bb/15/bb156fdc73d0dbb314df2d2871b992f12e4e02739123314a96f464c1fc9c3961.jpg "Magic: The Gathering Comic Book")
 

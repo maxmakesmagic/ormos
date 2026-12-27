@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jon Finkel (W/U Aggro) vs. Shouta Yasooka (R/G/U Control)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5)
+[Jon Finkel (W/U Aggro) vs. Shouta Yasooka (R/G/U Control)](/en/events/2012/tpc12/round-5-always-a-vialable)
 
 ## Alexander Hayne (R/G/B Delver) vs. Martin Juza (Jund)
 
-[Paulo Vitor Damo da Rosa vs. Brian Kibler](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7)
+[Paulo Vitor Damo da Rosa vs. Brian Kibler](/en/events/2012/tpc12/round-7-primal-beatdowns)
 
 * * *
 

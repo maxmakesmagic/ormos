@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Draft Coverage](https://web.archive.org/web/20020630000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/r10draft)
+[Draft Coverage](/en/events/2002/gpnj02/draft-coverage-illuminati-vs-your-move-games)
 
 ![](https://i.ormos.uk/8e/4c/8e4cb5a9f6ccc7cea27a37bbd2c8c5e1183a515b8addab46b267b3abb4902dd7.jpg)
 

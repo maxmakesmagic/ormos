@@ -97,7 +97,7 @@ Pick up a sword and get ready for battle—it's Boros time!
 
 [Wojek Halberdiers](https://web.archive.org/web/20130205000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wojek+Halberdiers) | Art by [Nic Klein](https://web.archive.org/web/20130205000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Nic%20Klein%22%5D)
 
-This week, we're going to look over a brutally quick Boros deck, sent in by none other than [2012 Community Cup competitor](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1063) and popular deck builder Jesse Smith. (Many of you might know him as [@Smi77y](https://twitter.com/Smi77y) online.) Jesse's deck caught my eye this week because it has a lot of usual Boros tools plus a few lesser-seen neat interactions. 
+This week, we're going to look over a brutally quick Boros deck, sent in by none other than [2012 Community Cup competitor](/en/articles/arcana/2012/09-19-the-2012-community-cup-team) and popular deck builder Jesse Smith. (Many of you might know him as [@Smi77y](https://twitter.com/Smi77y) online.) Jesse's deck caught my eye this week because it has a lot of usual Boros tools plus a few lesser-seen neat interactions. 
 
 Ready? Let's take a look!
 

@@ -53,7 +53,7 @@ archive_source:
   sha256: 25b840238a08c062814f46bf72159196200d8bfd96eb4889db21ec3cb1dd5abf
 render_recovery: []
 ---
-As Jeremy Jarvis [described](https://web.archive.org/web/20071106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/423) earlier on this site, part of the look and feel of kithkin was established through the look of their magic. Kithkin use a lot of powders and dusts to perform their spellcraft, which in turn necessitates a lot of containers—urns, jars, lockets, and pouches. Check out this image from the *Lorwyn* style guide for a look at some of the equipment kithkin might use to carry their magical materials.
+As Jeremy Jarvis [described](/en/articles/feature/2007/09-17-lorwyn-the-human-shaped-hole) earlier on this site, part of the look and feel of kithkin was established through the look of their magic. Kithkin use a lot of powders and dusts to perform their spellcraft, which in turn necessitates a lot of containers—urns, jars, lockets, and pouches. Check out this image from the *Lorwyn* style guide for a look at some of the equipment kithkin might use to carry their magical materials.
 
 ![](https://i.ormos.uk/2d/6a/2d6a871eb9accf17aa7f03aca3b53194efff36dd2346e79cd0ea493e79f3b718.jpg)
 

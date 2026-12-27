@@ -85,7 +85,7 @@ render_recovery:
   - Marsh Viper
   occurrences: 2
 ---
-Over a hundred cards were designed for *Unglued 2*, a set that never saw print but that was full of ideas that led to [many actually-printed cards](https://web.archive.org/web/20050627000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/689). We've also seen that one of the running gags in *Unglued 2* was going to be [anthropomorphized vegetables](/en/articles/arcana/2004/11-09-unglued-2-veggie-creatures-2).
+Over a hundred cards were designed for *Unglued 2*, a set that never saw print but that was full of ideas that led to [many actually-printed cards](/en/articles/arcana/2004/11-10-when-unglued-2-cards-see-print). We've also seen that one of the running gags in *Unglued 2* was going to be [anthropomorphized vegetables](/en/articles/arcana/2004/11-09-unglued-2-veggie-creatures-2).
 
 In honor of Beatdown Week, today we take a closer look at the **Magic**-slang-slash-angry-veggie-joke card, **Mad Beetdown**.
 

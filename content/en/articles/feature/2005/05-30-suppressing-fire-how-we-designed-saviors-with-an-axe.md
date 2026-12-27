@@ -84,7 +84,7 @@ render_recovery:
   - '[reveal answer]'
   occurrences: 9
 ---
-[![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](https://web.archive.org/web/20050530000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/saviorsofkamigawa) Welcome to Fire Week! And since *Saviors* was the third set in the block codenamed “Earth, Wind, and Fire,” what more appropriate way to celebrate Fire Week than with an insider's view of the Fire set?
+[![Saviors of Kamigawa](https://i.ormos.uk/78/b8/78b8ee7dd282cd02d726196a2f668e84a10b300e1b12b256ba1449646867baab.jpg)](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3) Welcome to Fire Week! And since *Saviors* was the third set in the block codenamed “Earth, Wind, and Fire,” what more appropriate way to celebrate Fire Week than with an insider's view of the Fire set?
 
 I'm Brian Tinsman and I was the lead designer of *Saviors of Kamigawa*. Also on the design team were Devin Low, Brian Schneider, and Brandon Bozzi. Together we had a great experience building the final set of the Kamigawa block. But instead of writing about creating *Saviors* cards, I'm going to write about destroying them.
 

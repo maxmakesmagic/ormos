@@ -62,8 +62,8 @@ render_recovery: []
 ---
 ## Joe Finkel (Delver-Spirits) vs. Brian Kibler (Wolf Run Ramp)
 
-[Semifinal - Mamoru Nagai (Three-Color Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_1)  
-[Finals - Brian Kibler (Wolf Run Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/final)
+[Semifinal - Mamoru Nagai (Three-Color Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/semifinal-everyday-theyre-shufflin)  
+[Finals - Brian Kibler (Wolf Run Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/final-one-titanic-conclusion)
 
 The last time that Jon Finkel and Brian Kibler were in a Pro Tour Top 8 together, it was Pro Tour Chicago in 2000, a contender for the greatest Top 8 of all time. Kai Budde "The German Juggernaut" went on to win that event, which proved to be a big part in cementing his position as a superstar of the game.
 

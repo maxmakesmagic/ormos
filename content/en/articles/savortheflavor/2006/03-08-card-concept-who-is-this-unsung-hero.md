@@ -96,7 +96,7 @@ Anyway, down to the business at hand- Card Concepts. For most of you, this is pr
 >  Bloodthirst 2  
 >  Trample
 
-Then we pick up later on down the line, usually in the Magic Arcana section, with stuff like this, from the [January 31 Magic Arcana](https://web.archive.org/web/20060308000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1004):
+Then we pick up later on down the line, usually in the Magic Arcana section, with stuff like this, from the [January 31 Magic Arcana](/en/articles/arcana/2006/01-31-sketches-scab-clan-mauler):
 
 ### Art Description
 

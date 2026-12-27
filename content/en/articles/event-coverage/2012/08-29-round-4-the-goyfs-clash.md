@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Alexander Hayne vs. Samuele Estratti (Cube Draft)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3)
+[Alexander Hayne vs. Samuele Estratti (Cube Draft)](/en/events/2012/tpc12/round-3-the-relentless-race)
 
 ## Shuuhei Nakamura (Jund) vs. David Ochoa (Zoo)
 
-[Jon Finkel (W/U Aggro) vs. Shouta Yasooka (R/G/U Control)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm5)
+[Jon Finkel (W/U Aggro) vs. Shouta Yasooka (R/G/U Control)](/en/events/2012/tpc12/round-5-always-a-vialable)
 
 * * *
 

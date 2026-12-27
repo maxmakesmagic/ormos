@@ -275,6 +275,6 @@ Thanks again to Justin Sarnak for helping to test the puzzles.
 
 Good luck working your way through the various puzzles, and feel free to compare your answers on the message boards. Check back here Tuesday morning, when the solutions will be revealed. 
 
-**[Okay, here are the solutions! Spoiler alert!](https://web.archive.org/web/20050404000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/259b)**
+**[Okay, here are the solutions! Spoiler alert!](/en/articles/feature/2005/04-05-magic-the-puzzling-betrayers-edition-solution)**
 
 Until then, best of luck... and watch your back.

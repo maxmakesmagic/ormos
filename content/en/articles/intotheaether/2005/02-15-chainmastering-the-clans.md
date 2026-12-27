@@ -172,7 +172,7 @@ Whoah. What just happened? I feel a little woozy, for some reason.
 
 Although this is my "week off," I couldn't help but give a sneak peek at what's coming when *Betrayers of Kamigawa* comes to ***Magic** Online*. Next week I'll give you lots (and lots) of previews of what's to come. Here's something to whet your appetite:
 
-Did you know that [Vanguard is coming](https://web.archive.org/web/20050215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article121604) to ***Magic** Online*? Soon? In less than two weeks? It's true. Starting with *Betrayers*, your avatars won't just be fashion statements, they'll give you cool *superpowers*!
+Did you know that [Vanguard is coming](/en/articles/magiconline/2004/12-16-vanguard-online) to ***Magic** Online*? Soon? In less than two weeks? It's true. Starting with *Betrayers*, your avatars won't just be fashion statements, they'll give you cool *superpowers*!
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/8e/fa/8efab4ef47ebbbff54d0c4b8f5bf3bcd4dba9e7220ad672717f31c2fdf874a2e.jpg"></td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/f7/b5/f7b5aee5a8bc6a75ef344b159000a9d693110ecede1ae9475eccea3cdbf95a0c.gif"></td>&#10;		</tr></tbody></table>
 

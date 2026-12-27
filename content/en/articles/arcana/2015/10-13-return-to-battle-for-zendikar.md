@@ -70,7 +70,7 @@ The first visit to Zendikar was six years ago, way back in 2009 when we were you
 
 All of that changed, however, with the first Pro Tour centered on a set based in Zendikar—in this case, the original itself, *Zendikar.*
 
-At [Pro Tour Austin in 2009](https://web.archive.org/web/20151013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome), what would now probably be called Pro Tour *Zendikar*, Brian Kibler returned to *Magic* and took home the trophy that would eventually help propel him into the Hall of Fame.  
+At [Pro Tour Austin in 2009](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory), what would now probably be called Pro Tour *Zendikar*, Brian Kibler returned to *Magic* and took home the trophy that would eventually help propel him into the Hall of Fame.  
   
  The format was Extended (a now-defunct rotating format sitting kind of where Modern now sits), and the power of *Zendikar* was felt immediately—as enemy color fetch lands transformed the format and [Plated Geopede](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plated+Geopede) and [Steppe Lynx](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steppe+Lynx) started blitzing players left and right.
 

@@ -111,7 +111,7 @@ So why is it here? Because I think Duplicity is an example of a cool card that I
 
 It was at this point that I made a bad decision that would have effects that rippled throughout the design. I decided that it would be cool if the player could decide each turn which hand they had. The problem this caused though was that the card turned into a good card drawer. I pay some amount of mana and then next turn I get a new handful of cards. It became sort of a one-shot blue Necropotence. To balance this, I lessened the cards drawn from seven to five. Then I added an “at end of turn” cost.
 
-The end result? The card sucked so much that no one played it. Not even the [Johnnies](https://web.archive.org/web/20120302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr11) that normally try out the non-tournament worthy cards. The lesson of Duplicity is that no idea, no matter how cool, stays cool if enough negative baggage is tacked onto it. And if I can’t make the card without the baggage, the card isn’t worth making.
+The end result? The card sucked so much that no one played it. Not even the [Johnnies](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3) that normally try out the non-tournament worthy cards. The lesson of Duplicity is that no idea, no matter how cool, stays cool if enough negative baggage is tacked onto it. And if I can’t make the card without the baggage, the card isn’t worth making.
 
 ![Dream Halls](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Dream%20Halls&options=)
 

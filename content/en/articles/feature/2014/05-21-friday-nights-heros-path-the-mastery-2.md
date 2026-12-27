@@ -68,8 +68,8 @@ render_recovery:
 ---
 Kathleen, Graham, and Cameron team up to face Xenagos in the epic conclusion to the Hero's Path!
 
-Talk about this series on Twitter with the [#FridayNightsMTG](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c) hashtag and be sure to follow [@loadingreadyrun!](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c)
+Talk about this series on Twitter with the [#FridayNightsMTG](/en/articles/feature/2014/05-21-friday-nights-heros-path-the-mastery) hashtag and be sure to follow [@loadingreadyrun!](/en/articles/feature/2014/05-21-friday-nights-heros-path-the-mastery)
 
-Watch all the previous episodes on our [Friday Nights](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c) YouTube Playlist!
+Watch all the previous episodes on our [Friday Nights](/en/articles/feature/2014/05-21-friday-nights-heros-path-the-mastery) YouTube Playlist!
 
-[![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/300c)
+[![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](/en/articles/feature/2014/05-21-friday-nights-heros-path-the-mastery)

@@ -110,7 +110,7 @@ render_recovery: []
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20080803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/itnat08/playerlist): Day 1 Player List
+*   [Info](/it/events/2008/itnat08/day-1-playerlist): Day 1 Player List
 
     *by Event Coverage Staff*
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: c176e4e1feef4c7c4fddf665284edc5da53d92f3f973003569be491b69e9c94d
 render_recovery: []
 ---
-Welcome to Convoke Week. This week, we'll be talking about the *Ravnica* mechanic making a return showing in *Magic 2015*. As I have already explained convoke's origin a couple times ([here](https://web.archive.org/web/20140721000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/215) and [here](/en/articles/makingmagic/2014/06-23-days-of-core-part-1)), I thought I would try something a little different today. From time to time, I explain that part of my job as head designer is to gauge how much design space is left in any particular design vein. People often ask me how I do that, so today I am going to walk you through the process using an area convoke fits into—cost-reduction mechanics.
+Welcome to Convoke Week. This week, we'll be talking about the *Ravnica* mechanic making a return showing in *Magic 2015*. As I have already explained convoke's origin a couple times ([here](/en/articles/makingmagic/2012/10-01-designing-for-selesnya) and [here](/en/articles/makingmagic/2014/06-23-days-of-core-part-1)), I thought I would try something a little different today. From time to time, I explain that part of my job as head designer is to gauge how much design space is left in any particular design vein. People often ask me how I do that, so today I am going to walk you through the process using an area convoke fits into—cost-reduction mechanics.
 
 ![](http://media.wizards.com/2014/images/cardart/cardart_overwhelm.jpg)
 

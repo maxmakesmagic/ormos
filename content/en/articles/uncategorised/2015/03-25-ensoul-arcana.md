@@ -64,7 +64,7 @@ render_recovery: []
 
 * * *
 
-Let's talk about soul. Or rather, "soul." Or actually, let's back up a little bit. Hi, I'm Mike, your DailyMTG copy editor. I love this language of ours (and also hate it on some levels, because wow, what a mess). This love comes out mostly in the etymology entries I've written for Card of the Day in the past (it's coming back, I promise!) and [an Arcana about the word "Æther."](https://web.archive.org/web/20150325000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1455) 
+Let's talk about soul. Or rather, "soul." Or actually, let's back up a little bit. Hi, I'm Mike, your DailyMTG copy editor. I love this language of ours (and also hate it on some levels, because wow, what a mess). This love comes out mostly in the etymology entries I've written for Card of the Day in the past (it's coming back, I promise!) and [an Arcana about the word "Æther."](/en/articles/arcana/2014/03-21-in-ther-words) 
 
 This Arcana therefore follows a similar line, but it's about the word "soul."
 
@@ -72,7 +72,7 @@ The Multiverse
 
 A couple months ago, Custodi Soulbinders was included as an entry for Card of the Day:
 
-**Custodi Soulbinders** – Conspiracy. The Custodi were an order of priests who served King Brago. They unnaturally prolonged his life to preserve their own power, with [unintended consequences](https://web.archive.org/web/20150325000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ur/299). Soul has held its meaning since roughly Old English, which got it from [Proto-Germanic](http://en.wikipedia.org/wiki/Proto-Germanic_language). Bind also has pretty consistent meaning all the way back to [Proto-Indo-European](http://en.wikipedia.org/wiki/Proto-Indo-European_language).
+**Custodi Soulbinders** – Conspiracy. The Custodi were an order of priests who served King Brago. They unnaturally prolonged his life to preserve their own power, with [unintended consequences](/en/articles/feature/2014/05-14-betrayal). Soul has held its meaning since roughly Old English, which got it from [Proto-Germanic](http://en.wikipedia.org/wiki/Proto-Germanic_language). Bind also has pretty consistent meaning all the way back to [Proto-Indo-European](http://en.wikipedia.org/wiki/Proto-Indo-European_language).
 
 Here in August, most of us are thinking about other cards with ["Soul of"](https://web.archive.org/web/20150325000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&name=+%5BSoul%5D+%5Bof%5D&set=+%5B%22) cycle definitely gets attention.
 

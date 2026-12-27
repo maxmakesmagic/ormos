@@ -60,11 +60,11 @@ archive_source:
   sha256: 4ad39a78af3fc0e5aeb7c23bd4a25990aab3976308f246e36fb51c43010a8008
 render_recovery: []
 ---
-[Shahar Shenhar (UWR Flash) vs. Ben Stark (UWR Flash)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/sf1)
+[Shahar Shenhar (UWR Flash) vs. Ben Stark (UWR Flash)](/en/events/2013/wc13/semifinals-flashes-of-lightning)
 
 ## Reid Duke (Hexproof) vs. Josh Utter-Leyton (Redless Jund)
 
-[Reid Duke (Hexproof) vs. Shahar Shenhar (Blue-White-Red Control)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/f1)
+[Reid Duke (Hexproof) vs. Shahar Shenhar (Blue-White-Red Control)](/en/events/2013/wc13/finals-comeback-of-the-ages)
 
 * * *
 

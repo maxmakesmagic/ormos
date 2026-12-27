@@ -55,7 +55,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-It's Fated Week here at DailyMTG.com, so let's look at [the Fated cycle](https://web.archive.org/web/20140311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;sort=cn+amp;name=+%5Bfated%5D) from *Born of the Gods*! Trick took [a close-up look at one](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1419) already, but since Mark Rosewater wrote this week about [the history behind the cycle's design](https://web.archive.org/web/20140311000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/290), today we're going to show off all five art pieces. 
+It's Fated Week here at DailyMTG.com, so let's look at [the Fated cycle](https://web.archive.org/web/20140311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;sort=cn+amp;name=+%5Bfated%5D) from *Born of the Gods*! Trick took [a close-up look at one](/en/articles/arcana/2014/01-30-fated-retribution-2) already, but since Mark Rosewater wrote this week about [the history behind the cycle's design](/en/articles/makingmagic/2014/03-10-twist-of-fate), today we're going to show off all five art pieces. 
 
 ![](https://i.ormos.uk/67/a1/67a1df48002f433cfe7367a3ac66dfa8f64d9c46c858dd02d1d1590e7ba68b9a.jpg)
 

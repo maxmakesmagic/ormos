@@ -124,7 +124,7 @@ Let's start with the green one, Temur Charger:
 
 *\*Dusts off Vanilla Test Manual\**
 
-First things first: [the Vanilla Test](https://web.archive.org/web/20140903000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15). If any of these are played for their morph cost, (a 2/2 for three colorless mana) they are fine. They aren't good creatures for that cost, but hey, at least you can cast them.
+First things first: [the Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). If any of these are played for their morph cost, (a 2/2 for three colorless mana) they are fine. They aren't good creatures for that cost, but hey, at least you can cast them.
 
 We have that as a baseline no matter what.
 

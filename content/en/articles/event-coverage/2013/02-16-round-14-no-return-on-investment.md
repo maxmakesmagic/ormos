@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shahar Shenhar (Gruul Aggro) vs. Paul Rietzl (The Aristocrats)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm12)
+[Shahar Shenhar (Gruul Aggro) vs. Paul Rietzl (The Aristocrats)](/en/events/2013/ptgtc13/round-12-oh-the-humanity)
 
 ## Pat Cox (Jund Midrange) vs. Yuuya Watanabe (UWR Gideon)
 
-[Melissa DeTora (Wolf Run Bant) vs. Dave Shiels (UWR Flash)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm15)
+[Melissa DeTora (Wolf Run Bant) vs. Dave Shiels (UWR Flash)](/en/events/2013/ptgtc13/round-15-angelic-action)
 
 While both of these players were out of Top 8 contention at 8-5, this was still our first opportunity to get the reigning **Magic** World Champion into the feature match area. Yuuya Watanabe hadn't had the best start to his weekend, but he was battling back fiercely, including a 2-0 start to today's five remaining Standard rounds. His opponent, Pat Cox, was in a similar boat, relying on a strong Standard performance to offset his less-than-stellar Booster Draft rounds.
 

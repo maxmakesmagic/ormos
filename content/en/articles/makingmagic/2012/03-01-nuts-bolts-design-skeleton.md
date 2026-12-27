@@ -61,7 +61,7 @@ archive_source:
   sha256: f77f4ba8c1108e4455bbf4fc6d20c77b8d09dba30814b83f10bf8a2c68bbfa46
 render_recovery: []
 ---
-A little over a year ago, I ran my [first Nuts & Bolts column](https://web.archive.org/web/20120301000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/21) (on card codes for those that might not have read it). The idea behind it was that there is a lot of minutiae that goes into design and that part of understanding the process is learning about all the little things we do. At the end of the column I asked if you all wanted to see more of this kind of thing and the response was an overwhelming "yes, but no too often." So I present my 2010 Nuts & Bolts column. For today I've chosen the topic of Design Skeletons.
+A little over a year ago, I ran my [first Nuts & Bolts column](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes) (on card codes for those that might not have read it). The idea behind it was that there is a lot of minutiae that goes into design and that part of understanding the process is learning about all the little things we do. At the end of the column I asked if you all wanted to see more of this kind of thing and the response was an overwhelming "yes, but no too often." So I present my 2010 Nuts & Bolts column. For today I've chosen the topic of Design Skeletons.
 
 ### Design Skeletons in the Closet
 
@@ -69,7 +69,7 @@ Let's begin today's column by answering the first question: what exactly is a de
 
 ![](https://i.ormos.uk/4c/af/4cafd0d05a7b8a69f74d5a368c8e91cd31466b9d348a5e69f512e1ac3d3f84d7.jpg)
 
-A key part of design skeletons are card codes so if you haven't [read the previous Nuts & Bolts column](https://web.archive.org/web/20120301000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/21) I recommend you do so before you move on. Let's begin by laying down the card codes for *Justice*'s commons. I'm going to assume *Justice* has a common cycle of lands and five common artifacts. With this info, here's how the card codes lay out:
+A key part of design skeletons are card codes so if you haven't [read the previous Nuts & Bolts column](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes) I recommend you do so before you move on. Let's begin by laying down the card codes for *Justice*'s commons. I'm going to assume *Justice* has a common cycle of lands and five common artifacts. With this info, here's how the card codes lay out:
 
  CW01 – 
  CW02 – 

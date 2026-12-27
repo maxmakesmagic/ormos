@@ -117,7 +117,7 @@ There are not a lot of design teams in which I believe any member would be able 
 
 One of the most interesting things about a design like *Time Spiral* is how far it evolved over its lifespan. As with any story, I guess it's best for us to start at the beginning. Flashback to about two and a half years ago when I was assigned with the task of selecting the *Time Spiral* design team and figuring out the basics for the overall theme. You see, as Head Designer it's my job to give the lead designer of the set a general overview of what the block is about. Not the specifics, as we don't know them at that point, but a sense of the big picture. For example, when *Ravnica* started we knew “another multicolor block, not *Invasion*”. I had a few inklings like the idea of having ally and enemy color pairs on equal footing, but basically it was up to the design team to flesh the idea out and figure out how exactly they were going to make it work.
 
-So, here's what I had to work with. At this point in time, hybrid had been jettisoned from the *Ravnica* design. I knew that hybrid would overlap nicely with multicolor, so I had my eye on it for *Time Spiral*. Meanwhile, the *Saviors of Kamigawa* team was trying to come up with a way to do legendary spells (more details on this next week), and came up with the mechanic that you all know as suspend ([click here](https://web.archive.org/web/20060904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1148) if you have no idea what I'm talking about). And the Creative Team, while working on *Ravnica*, had come to the conclusion that they wanted an opportunity to reboot the creative.
+So, here's what I had to work with. At this point in time, hybrid had been jettisoned from the *Ravnica* design. I knew that hybrid would overlap nicely with multicolor, so I had my eye on it for *Time Spiral*. Meanwhile, the *Saviors of Kamigawa* team was trying to come up with a way to do legendary spells (more details on this next week), and came up with the mechanic that you all know as suspend ([click here](/en/articles/arcana/2006/08-23-a-special-time-spiral-preview) if you have no idea what I'm talking about). And the Creative Team, while working on *Ravnica*, had come to the conclusion that they wanted an opportunity to reboot the creative.
 
 What does that last part mean? Over the years, the **Magic** storyline had become very patchwork and convoluted. In addition, certain aspects of the creative had strayed over time, no longer serving the purpose they were originally created for. When hybrid came along and the team started trying to understand what hybrid mana meant creatively, they realized that the best answer to explain it might be the unraveling of magic itself. Perhaps things had gotten so bad that the very essence of the multiverse was threatening to collapse.
 
@@ -223,7 +223,7 @@ Also not a suspend card. All five damage is done to the target you choose.
 
 *   a new Lotus (oh wait, you've already seen that one)
 
-If you still haven't seen this, [go here](https://web.archive.org/web/20060904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1148).
+If you still haven't seen this, [go here](/en/articles/arcana/2006/08-23-a-special-time-spiral-preview).
 
 *   a Power Nine card with buyback
 

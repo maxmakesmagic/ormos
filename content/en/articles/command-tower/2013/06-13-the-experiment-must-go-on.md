@@ -74,7 +74,7 @@ render_recovery:
 ---
 Creating a Commander deck from scratch can be tough, but even just changing a deck you already have can be hard. When you're talking about sixty, seventy, or even more unique cards the options can be daunting. 
 
-That's what we were faced with [two weeks ago](https://web.archive.org/web/20130613000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ct/249) when we gathered together the submissions for a [Melek, Izzet Paragon](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melek%2C+Izzet+Paragon) Commander deck built from many of your suggestions. 
+That's what we were faced with [two weeks ago](/en/articles/command-tower/2013/05-30-melek-commander-paragon) when we gathered together the submissions for a [Melek, Izzet Paragon](https://web.archive.org/web/20130613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Melek%2C+Izzet+Paragon) Commander deck built from many of your suggestions. 
 
 <section class="archive-deck" data-deck id="melek_community_paragon">
 <h2>Melek, Community Paragon</h2>

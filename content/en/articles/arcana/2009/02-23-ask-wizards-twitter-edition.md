@@ -165,4 +165,4 @@ As the Conflux brought the shards back together, black and blue mana have again 
 
 Mayael, as the Anima, has a special role in elvish culture on Naya. She's one of a long line of prophets, charged with interpreting the will of the mighty Progenitus through signs she sees in Naya's natural environment -- she was the voice of the hydra god while he slept. However, now that Progenitus has awakened and Naya has collided with other shards, Mayael finds herself in a strange position. She's certainly not in control of the hydra-being -- Progenitus has no master -- but she must figure out how to coexist alongside this mythic figure of the elves' religion. Today the role of the Anima must adapt, changing from one of prophet and interpreter to one of emissary and -- perhaps -- warlord.
 
-For more on Progenitus, see [this preview article](https://web.archive.org/web/20090223000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/22) by Jenna Helland!
+For more on Progenitus, see [this preview article](/en/articles/savortheflavor/2009/01-21-the-soul-of-the-world) by Jenna Helland!

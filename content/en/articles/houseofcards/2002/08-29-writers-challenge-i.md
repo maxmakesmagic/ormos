@@ -1881,7 +1881,7 @@ Toby quickly followed:
 > 
 > Toby
 
-Check out [here](https://web.archive.org/web/20020829000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/strategy/sb20020308a) to see why Mr. Wachter, too, is a funny guy.
+Check out [here](/en/articles/event-coverage/2002/03-08-regionals-tech-battle-of-wits) to see why Mr. Wachter, too, is a funny guy.
 
 ![](https://www.wizards.com/global/images/mtgcom_daily_jm35_pic3_en.jpg)
 

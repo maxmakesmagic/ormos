@@ -88,7 +88,7 @@ render_recovery:
 ---
 The following article is based on about 25 reporting 2007 States / Champs events from the United States and Canada... Significantly less than half the possible results for even just North America, but still producing at least 38 different sorts of decks. I'm an ambitious guy, but I'm not going to try to cover *every* one of those archetypes in this article... The point is, there were quite a few coming out of *Time Spiral* / *Lorwyn* Standard Champs and States.
 
-You can view all the decks for your own research and curiosity [here](https://web.archive.org/web/20071101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/statesmap07/standard).
+You can view all the decks for your own research and curiosity [here](/en/events/2007/statesmap07/2007-states-champs-2).
 
 Without further preamble, our results:
 
@@ -949,6 +949,6 @@ Here is a version that got second at Colorado States, in the hands of Chris Otwe
 
 Whew!
 
-I can't believe I didn't touch on even half the decks in this one! In the coming weeks, we will flesh out Standard more with **Magic Online** counts as *Lorwyn* hits digital Dominaria, hopefully a report from [this week's Grand Prix in Krakow, Poland](https://web.archive.org/web/20071101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/krakow07), and (I'm crossing my fingers here) some *Lorwyn* updates to the Deck-o-Pedia.
+I can't believe I didn't touch on even half the decks in this one! In the coming weeks, we will flesh out Standard more with **Magic Online** counts as *Lorwyn* hits digital Dominaria, hopefully a report from [this week's Grand Prix in Krakow, Poland](/en/events/2007/krakow07/tournament-information-side-events-entertainment-travel-information-contact), and (I'm crossing my fingers here) some *Lorwyn* updates to the Deck-o-Pedia.
 
 Enjoy the week.

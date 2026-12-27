@@ -70,7 +70,7 @@ Warrior born from a rocky womb.*
 
 In other words, an awfully fun monster to summon to fight for you during a game of **Magic**.
 
-Here you can see the *Fifth Edition* illustration of [Colossus of Sardia](https://web.archive.org/web/20070730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Sardia), which emphasizes the scale of the Colossus by using elements of scale and a subordinated viewpoint (techniques you can read about in Matt Cavotta's article on [the art of enormous creatures](https://web.archive.org/web/20070730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc83)).
+Here you can see the *Fifth Edition* illustration of [Colossus of Sardia](https://web.archive.org/web/20070730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colossus+of+Sardia), which emphasizes the scale of the Colossus by using elements of scale and a subordinated viewpoint (techniques you can read about in Matt Cavotta's article on [the art of enormous creatures](/en/articles/savortheflavor/2007/03-29-show-me-the-blubber)).
 
 When it came time to create a new illustration for the Colossus for *Tenth*, the creative team tried to recapture some of that ancient menace indicated by the flavor of the card. They asked artist Greg Staples to create a creature sort of like a calamitous version of Rio de Janeiro's "Christ the Redeemer" statue. Rather than a welcoming sense of benevolence, the Colossus would radiate terror and bring catastrophe—a grim wonder of the world.
 

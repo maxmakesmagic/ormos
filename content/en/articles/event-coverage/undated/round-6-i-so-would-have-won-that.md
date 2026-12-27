@@ -49,7 +49,7 @@ render_recovery: []
 ---
 "Be generous," Sam Stein implored his opponent as Gerard Fabiano reached over the table to fill in Sam's name on the feature match playmat.
 
-Ignoring his opponent's pleas for leniency, Fabiano filled in "Sam Stains!" instead of the [Pro Tour–Valencia](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptval07/welcome) Top 8ers actual name. "I knew you were going to do that!" said Stein.
+Ignoring his opponent's pleas for leniency, Fabiano filled in "Sam Stains!" instead of the [Pro Tour–Valencia](/en/events/2007/ptval07/fortier-reigns-in-spain) Top 8ers actual name. "I knew you were going to do that!" said Stein.
 
 **Game 1**
 

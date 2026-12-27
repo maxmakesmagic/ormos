@@ -227,7 +227,7 @@ Innistrad's costuming design extended even to the incorporeal. We knew the *Inni
 
 [Villagers of Estwald](https://web.archive.org/web/20111012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Villagers+of+Estwald) | Art by [Kev Walker](https://web.archive.org/web/20111012000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Kev+Walker%22%5D)
 
-It's October. It's [the season for costumes](https://web.archive.org/web/20111012000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/62). Are you planning a **Magic**-themed Halloween costume this month? Do you have photographic evidence of same, or will you procure said evidence this month? If you do, [send me a link](https://web.archive.org/web/20111012000000/http://archive.wizards.com/company/emailtoauthor.asp?author=Doug%20Beyer&headline=Halloween%20Costume "Click to send email to Doug.") to your costume photo(s) on Flickr or Tumblr or some other image-hosting device. I'd love to share some of the best ones in this column later this month.
+It's October. It's [the season for costumes](/en/articles/savortheflavor/2009/10-28-the-season-for-costumes). Are you planning a **Magic**-themed Halloween costume this month? Do you have photographic evidence of same, or will you procure said evidence this month? If you do, [send me a link](https://web.archive.org/web/20111012000000/http://archive.wizards.com/company/emailtoauthor.asp?author=Doug%20Beyer&headline=Halloween%20Costume "Click to send email to Doug.") to your costume photo(s) on Flickr or Tumblr or some other image-hosting device. I'd love to share some of the best ones in this column later this month.
 
 ### Letter of the Week
 

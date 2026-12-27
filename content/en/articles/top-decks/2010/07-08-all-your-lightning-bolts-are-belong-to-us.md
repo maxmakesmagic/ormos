@@ -346,7 +346,7 @@ We've seen at least two different four-color decks graft [Eldrazi Conscription](
 
   
 
-The Bant colors, and the four-color decks ... this year they have given us Next Level Bant, hybridized Next Level Bant, and then Previous Level Bant (Solar Flare and Scryb amp; Force designer Naoki Shimizu continued to impress with his Previous Level Bant deck this [weekend past](https://web.archive.org/web/20100708000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat10/welcome)!); these colors have given us Aggro Spread'em, breathing new life into the once sit-there [Convincing Mirage](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convincing+Mirage) anti-Jund archetype.
+The Bant colors, and the four-color decks ... this year they have given us Next Level Bant, hybridized Next Level Bant, and then Previous Level Bant (Solar Flare and Scryb amp; Force designer Naoki Shimizu continued to impress with his Previous Level Bant deck this [weekend past](/en/events/2010/jpnat10/mori-defeats-ikeda-for-japan-title)!); these colors have given us Aggro Spread'em, breathing new life into the once sit-there [Convincing Mirage](https://web.archive.org/web/20100708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Convincing+Mirage) anti-Jund archetype.
 
 *For reference:*
 

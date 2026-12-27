@@ -60,11 +60,11 @@ archive_source:
   sha256: b6692495a1868d7a7b9116d75c2d1e40523aa23ecd4fc6767dabd3e15c83c216
 render_recovery: []
 ---
-[Reid Duke vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm8) 
+[Reid Duke vs. Shahar Shenhar (Draft)](/en/events/2013/wc13/round-8-put-up-your-dukes) 
 
 ## Dmitri Butakov vs. Josh Utter-Leyton
 
-[Brian Kibler (Green-White Hatebears) vs. Craig Wescoe (Black-White Tokens)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm10)
+[Brian Kibler (Green-White Hatebears) vs. Craig Wescoe (Black-White Tokens)](/en/events/2013/wc13/round-10-honest-battles)
 
 * * *
 

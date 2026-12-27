@@ -182,4 +182,4 @@ For the second game, Öberg kept his opening seven while Vidugiris dipped all th
 </div>
 </section>
 
-[Previous Feature Match](/en/articles/event-coverage/2011/06-10-round-2-super-mage-best-2) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm4)
+[Previous Feature Match](/en/articles/event-coverage/2011/06-10-round-2-super-mage-best-2) | [Next Feature Match](/en/events/2011/ptnag11/round-4-holy-cats)

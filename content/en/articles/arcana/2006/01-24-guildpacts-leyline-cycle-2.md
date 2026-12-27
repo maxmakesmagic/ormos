@@ -61,7 +61,7 @@ archive_source:
   sha256: b4d8be945fd9522c37dbe1f304e5f8036606127e4ce6030ac5d9144117b87be4
 render_recovery: []
 ---
-As Aaron Forsythe [previewed](https://web.archive.org/web/20060124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af102) last week, *Guildpact* brings a new cycle of *leylines* (click here to [look them all up](https://web.archive.org/web/20060124000000/http://gatherer.wizards.com/?first=1&last=100&term=leyline&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Guildpact&colorfilter=All&typefilter=All&output=spoiler&sort=name&x=41&y=21) in Gatherer), powerful global enchantments that can alter the rules from the beginning of the game.
+As Aaron Forsythe [previewed](/en/articles/latestdevelopments/2006/01-20-something-borrowed-something-blue) last week, *Guildpact* brings a new cycle of *leylines* (click here to [look them all up](https://web.archive.org/web/20060124000000/http://gatherer.wizards.com/?first=1&last=100&term=leyline&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Guildpact&colorfilter=All&typefilter=All&output=spoiler&sort=name&x=41&y=21) in Gatherer), powerful global enchantments that can alter the rules from the beginning of the game.
 
 But what's a leyline? In **Magic** they're hidden lines of mystical force that grant great power to mages who know their secret locations. The art of each card depicts a wizard, somewhere in one of Ravnica's district courtyards or back alleys, taking advantage of this cryptic lore to unlock this power. 
 

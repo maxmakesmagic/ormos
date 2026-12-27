@@ -70,7 +70,7 @@ Jonathan Becker brings you the sights and sounds from Pro Tour-Nagoya.
 
 ## TABLE OF CONTENTS
 
-*   [Day 1 Blog](https://web.archive.org/web/20050131000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptnag05/blog1): Dampen Dumped, Osyp Tears it Up, and the Two Undefeateds, and much more.
+*   [Day 1 Blog](/en/events/2005/ptnag05/event-coverage-daily-mtg-magic-the-gathering-2): Dampen Dumped, Osyp Tears it Up, and the Two Undefeateds, and much more.
 *   [9:10 am](#1) - Gaming the Pro Tour
 *   [10:36 am](#2) - The Cost of Jet Lag
 *   [11:44 am](#3) - Webcast Public Service Announcement

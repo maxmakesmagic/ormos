@@ -69,9 +69,9 @@ archive_source:
   sha256: 889470e8b4efd1be42792dee7f1d513d859211ad4032bbdf34c7604642cd6bfa
 render_recovery: []
 ---
-Fifteen cards throughout *Theros* block refer to [*The Theriad*](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&flavor=+%5BTheriad%5D), which itself mentions an unnamed Champion. In his story "[Ajani, Mentor of Heroes](https://web.archive.org/web/20140620000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/294)," Kelly Digges reveals that the Champion isn't one person, but rather a title given to someone chosen by the sun—by Heliod himself. Elspeth is—was \[sob\]—the most recent Champion of the Sun.
+Fifteen cards throughout *Theros* block refer to [*The Theriad*](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&flavor=+%5BTheriad%5D), which itself mentions an unnamed Champion. In his story "[Ajani, Mentor of Heroes](/en/articles/magic-story/2014/04-09-ajani-mentor-of-heroes)," Kelly Digges reveals that the Champion isn't one person, but rather a title given to someone chosen by the sun—by Heliod himself. Elspeth is—was \[sob\]—the most recent Champion of the Sun.
 
-Unlike "[The Love Song of Night and Day](https://web.archive.org/web/20140620000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/feature/145)," the fifteen *Theriad* quotes don't fit in any particular order. Each stands alone, but in total they tell *part* of the story of the Champion—of Champion*s*—past and present. I have to show them in some order, though, so I chose [alphabetical by card name](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=checklist&action=advanced&flavor=+%5BTheriad%5D), because that is easiest.
+Unlike "[The Love Song of Night and Day](/en/articles/feature/2003/04-14-the-love-song-of-night-and-day)," the fifteen *Theriad* quotes don't fit in any particular order. Each stands alone, but in total they tell *part* of the story of the Champion—of Champion*s*—past and present. I have to show them in some order, though, so I chose [alphabetical by card name](https://web.archive.org/web/20140620000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=checklist&action=advanced&flavor=+%5BTheriad%5D), because that is easiest.
 
 So, collected here are all the quotes from *The Theriad* in one place, for ease of reference:
 
@@ -169,7 +169,7 @@ It was in fields of grain, not fields of battle, that the Champion learned to be
 
 Bonus Wallpaper!
 
-We have been trying for weeks to provide a bonus wallpaper for all of you, but the schedule *conspired* (har har) against us. (And, to be honest, I wanted this for my work computer's background—which [has been the same](https://web.archive.org/web/20140620000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/800) since I arrived here in December, 2011!) Since *Magic 2015* previews begin on Monday, today is the last day to focus on the plane of Theros. So we decided to do it today as a sendoff for a beloved setting, block, and character.
+We have been trying for weeks to provide a bonus wallpaper for all of you, but the schedule *conspired* (har har) against us. (And, to be honest, I wanted this for my work computer's background—which [has been the same](/en/articles/arcana/2011/09-16-wallpaper-of-the-week-creepy-doll) since I arrived here in December, 2011!) Since *Magic 2015* previews begin on Monday, today is the last day to focus on the plane of Theros. So we decided to do it today as a sendoff for a beloved setting, block, and character.
 
 So here it is, a wallpaper of my favorite piece of art in the entire beautiful block.
 

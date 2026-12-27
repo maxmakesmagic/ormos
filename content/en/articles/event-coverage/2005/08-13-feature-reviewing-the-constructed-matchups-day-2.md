@@ -168,7 +168,7 @@ On the last turn, Manning, who held a 26-5 life lead on Taylor after all the dra
 
 **Alex Lieberman (UrzaTron Blue) d. Michael Jacob (Aggro Green)**
 
-For a full report, check out [Ted Knutson's Feature Match](https://web.archive.org/web/20050813000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat05/fm14).
+For a full report, check out [Ted Knutson's Feature Match](/en/events/2005/usnat05/round-14-paired-down-and-possibly-out-alex-lieberman-vs-michael-jacob).
 
 The tournament finish echoed the feature matches. Aggro Red, the second-most popular deck, is not in the Top 8 at all. [Tooth and Nail](https://web.archive.org/web/20050813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), the number one deck, is even more conspicuous by its absence. With six-and-a-half different decks in the Top 8, though, this looks to be one of the most exciting Constructed finishes in a long time.
 

@@ -47,9 +47,9 @@ archive_source:
   sha256: ff697eb2f5e3b5753b5f1af6aacd07da4b99e576995351d6c18665e80f5039e5
 render_recovery: []
 ---
-"I hate mornings," said Billy Moreno as he sat down to his Round 2 feature match. The Texas native had just recently returned to his homeland after a stint in New York that helped him improve his competitive stature considerably. His time playing on the East Coast saw him finish as high as the Top 8 of [Pro Tour–Los Angeles](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/welcome) in 2005.
+"I hate mornings," said Billy Moreno as he sat down to his Round 2 feature match. The Texas native had just recently returned to his homeland after a stint in New York that helped him improve his competitive stature considerably. His time playing on the East Coast saw him finish as high as the Top 8 of [Pro Tour–Los Angeles](/en/events/2005/ptla05/a-starring-role-for-antoine-ruel) in 2005.
 
-Moreno's opponent for this match was none other than [Pro Tour–Hollywood](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthol08/welcome) champion Charles Gindy.
+Moreno's opponent for this match was none other than [Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) champion Charles Gindy.
 
 ![](https://i.ormos.uk/bc/e4/bce42a6fd6a7ab00603a588c0c74ddaef355715e397f554ae8a9cedde83974e7.jpg)*Billy's new beard puts the 'more' in Moreno*The judge handed the players a marker to spell out their names on the feature match playmat.
 

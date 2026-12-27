@@ -120,7 +120,7 @@ I'll threaten to ban all their favorite cards if they don't let us win.
 
 **Introduce yourself and describe your role at Wizards of the Coast:**
 
-I got my first position at Wizards by winning the first [Great Designer Search](https://web.archive.org/web/20130921134047/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/designersearch/home). After my six-month internship, I moved onto *Magic Online* development while continuing to moonlight as a *Magic* designer. I currently work on the *Magic Online* Wide Beta client and most recently led the design for *Dragon's Maze*.
+I got my first position at Wizards by winning the first [Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search). After my six-month internship, I moved onto *Magic Online* development while continuing to moonlight as a *Magic* designer. I currently work on the *Magic Online* Wide Beta client and most recently led the design for *Dragon's Maze*.
 
 **When did you first start playing Magic?** 
 

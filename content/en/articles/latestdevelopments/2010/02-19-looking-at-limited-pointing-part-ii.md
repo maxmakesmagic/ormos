@@ -83,7 +83,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Hello! I'm back. Thanks for treating my fellow developer Erik Lauer so well during his [guest column](https://web.archive.org/web/20100219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/77) last week. He's the man behind our new and improved pointing system, and I hope you enjoyed both his perspective and the chance to use the system he built. This article won't make much sense if you didn't read last week's column first, so I encourage you to go back and do that if you haven't yet.
+Hello! I'm back. Thanks for treating my fellow developer Erik Lauer so well during his [guest column](/en/articles/latestdevelopments/2010/02-12-looking-at-limited-pointing) last week. He's the man behind our new and improved pointing system, and I hope you enjoyed both his perspective and the chance to use the system he built. This article won't make much sense if you didn't read last week's column first, so I encourage you to go back and do that if you haven't yet.
 
 I struggled a lot with the pointing system we used before Erik's new system. Although Erik presented it for contrast, he didn't ask you to use it like Aaron did the last time we ran this kind of exercise. It has many logical problems, and even though Erik pointed them out, it's hard to understand just how strange the old system was without trying to play by its rules for a little while. 
 

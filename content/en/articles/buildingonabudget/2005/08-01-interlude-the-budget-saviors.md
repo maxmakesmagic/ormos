@@ -153,7 +153,7 @@ Ahem.
 
 ### Saving Your Commons
 
-My “[*Kamigawa's* Commons Review](https://web.archive.org/web/20050801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm99)” elicited a nice response, and I find myself linking to it during my deckbuilding experiments as to why I'm adding particular cards to my decks. That said, even as I wrote the article I was aware that the full *Kamigawa* Block hadn't run its course. Today I'm taking a break from deckbuilding to look at the commons from *Saviors of Kamigawa* and which will likely make their way into your decks. Since that doesn't seem to fill an entire article, I'll do the same thing with Saviors' uncommons too.
+My “[*Kamigawa's* Commons Review](/en/articles/buildingonabudget/2005/05-09-interlude-kamigawas-commons-review)” elicited a nice response, and I find myself linking to it during my deckbuilding experiments as to why I'm adding particular cards to my decks. That said, even as I wrote the article I was aware that the full *Kamigawa* Block hadn't run its course. Today I'm taking a break from deckbuilding to look at the commons from *Saviors of Kamigawa* and which will likely make their way into your decks. Since that doesn't seem to fill an entire article, I'll do the same thing with Saviors' uncommons too.
 
 Here was the measuring stick I used in my previous article to figure out the “best” commons: “These are cards you want to have in your collection no matter how tight your budget or how recently you have begun playing. Time and again, in a wide variety of decks, you will find yourself dipping into these cards to complement whatever strategy you're pursuing.” 
 
@@ -222,7 +222,7 @@ It's ironic that card #1 usually makes a creature immune to card #2 on this list
 
 ![Hand of Cruelty](https://i.ormos.uk/a9/b8/a9b8bbae3ee52c1e929c1e09aa1cb3aadd98d84339ee06d286dee16960256e0f.jpg)
 
-Speaking of [Hand of Cruelty](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty), I think Mike Flores did a great job discussing [why this little two-mana guy is noteworthy](https://web.archive.org/web/20050801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf42). In fact, [he turned out to be prophetic](https://web.archive.org/web/20050801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf49). Suffice it to say, if you build an aggressive deck that's at least half-Black, I would have a hard time arguing against [Hand of Cruelty](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty).
+Speaking of [Hand of Cruelty](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty), I think Mike Flores did a great job discussing [why this little two-mana guy is noteworthy](/en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain). In fact, [he turned out to be prophetic](/en/articles/swimmingwithsharks/2005/07-07-a-surprising-premiere). Suffice it to say, if you build an aggressive deck that's at least half-Black, I would have a hard time arguing against [Hand of Cruelty](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hand+of+Cruelty).
 
 *4\. [Charge Across the Araba](https://web.archive.org/web/20050801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charge+Across+the+Araba)*
 
@@ -248,7 +248,7 @@ Can you argue my choices for both lists? Sure you can. That's part of the fun of
 
 ### Hey! What About The Rares?
 
-You may recall that way back when in [my very first Interlude](https://web.archive.org/web/20050801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm95), I focused on the fact that many budget deckbuilders use “junk rares” as the basis for their decks. We budget-minded folks are a creative, out-of-the-box lot. Thus I don't want to forget that some cards in sets have gold symbols, too. Rather than outline what I think some of the fun, cheap rares are in *Saviors*, I'm going to make it the basis for my next series of articles.
+You may recall that way back when in [my very first Interlude](/en/articles/buildingonabudget/2005/04-11-interlude-hidden-gems-in-betrayers), I focused on the fact that many budget deckbuilders use “junk rares” as the basis for their decks. We budget-minded folks are a creative, out-of-the-box lot. Thus I don't want to forget that some cards in sets have gold symbols, too. Rather than outline what I think some of the fun, cheap rares are in *Saviors*, I'm going to make it the basis for my next series of articles.
 
 Usually I start with a preconstructed deck and slowly evolve it over three weeks until I have a fun, respectable budget deck. This will still be the basis for most of my deckbuilding series. In my first article for this column, though, I said that I wasn't going to get locked into one particular formula. What I'm trying over the next few weeks is one of the many such departures you can expect from time to time.
 

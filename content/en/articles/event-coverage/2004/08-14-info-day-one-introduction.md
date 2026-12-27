@@ -52,6 +52,6 @@ Welcome to New Jersey, home of the largest Grand Prix in North American history!
 
 Some of Magic's biggest names are here and hungry for victory. Pro players Kai Budde, Gabriel Nassif, Osyp Lebedowicz, Dutch National Champion Jeroen Remie, and U.S. National Champion Craig Krempels are just a few of the competitors imagining themselves holding that big fat check. 
 
-Not only is our Blog feature back and better than ever, but popular Magic columnist Brian David-Marshall is unveiling a new feature - the [Player Diary](https://web.archive.org/web/20040814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpnj04/playerdiary) - that gives you an inside look at the experience of playing in a Magic tournament. 
+Not only is our Blog feature back and better than ever, but popular Magic columnist Brian David-Marshall is unveiling a new feature - the [Player Diary](/en/events/2004/gpnj04/the-player-diary-of-brian-david-marshall) - that gives you an inside look at the experience of playing in a Magic tournament. 
 
 Stay tuned throughout the weekend as we bring you all the highs and the lows of this enormous event and all the action live from the tournament floor!

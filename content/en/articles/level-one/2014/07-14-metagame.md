@@ -149,7 +149,7 @@ You see, there are two big rudders that can direct our choices in what to play.
 
 One of those—the more obvious one, maybe—is what our deck does: what cards we play to put forward a strategy, what [synergies](https://web.archive.org/web/20140714000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/304) we can exploit, and maybe just what we like about it.
 
-The other rudder points us in a direction based on *what we think* everyone else is going to choose: what cards they play to advance their [strategies](https://web.archive.org/web/20140714000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/lo/284); what synergies we think they will try to exploit; and what seems exciting, fun, or powerful about those.
+The other rudder points us in a direction based on *what we think* everyone else is going to choose: what cards they play to advance their [strategies](/en/articles/level-one/2014/01-27-strategy); what synergies we think they will try to exploit; and what seems exciting, fun, or powerful about those.
 
 The first bucket might have directed us to make a red flying deck or a green-white fatty deck before we showed up at FNM; the second helps us choose which of them comes out of our long box prior to the first round.
 

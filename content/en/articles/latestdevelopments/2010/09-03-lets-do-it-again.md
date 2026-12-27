@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-This week on DailyMTG is sequel week. As Mark Rosewater pointed out on [Monday](https://web.archive.org/web/20100903000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/106), there is plenty of numerical evidence that consumers like sequels. For example, *Inception* is only the fourth non-animated film in history to break $100 million without being based on a previous property. This provides a very strong reason why people who create also like sequels: they are easier to sell to consumers, which means they are easier to pitch to the gatekeepers who control what is produced. However, there are plenty more satisfying reasons for creators to like doing sequels. I thought of two. They are:
+This week on DailyMTG is sequel week. As Mark Rosewater pointed out on [Monday](/en/articles/greatdesignersearch2/2010/08-30-thank-you-sir-may-i-have-another), there is plenty of numerical evidence that consumers like sequels. For example, *Inception* is only the fourth non-animated film in history to break $100 million without being based on a previous property. This provides a very strong reason why people who create also like sequels: they are easier to sell to consumers, which means they are easier to pitch to the gatekeepers who control what is produced. However, there are plenty more satisfying reasons for creators to like doing sequels. I thought of two. They are:
 
 1\. You Get to Steal Lots of Good Ideas
 
@@ -151,4 +151,4 @@ This Week's Poll
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20100903000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](https://web.archive.org/web/20100903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/524)
+[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20100903000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)

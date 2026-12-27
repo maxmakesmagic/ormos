@@ -63,7 +63,7 @@ render_recovery: []
 ---
 After splitting the "normal" constructed formats (Standard and Online Extended), Sweden's Jens Thoren and Finland's Tomi Walamies turned to the Auction of the People decks to determine who would win the 2002 **Magic** Invitational.
 
-A topdecked [Visara the Dreadful](https://web.archive.org/web/20021021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara+the+Dreadful) from the "V" deck brought it home for Thoren, who now gets the honor of having a card made in his likeness in the next **Magic** block. You can read all about the event on the [Sideboard](https://web.archive.org/web/20021021000000/http://archive.wizards.com/default.asp?x=sideboard/events/mi02), and can replay all the matches on [***Magic** Online*](https://web.archive.org/web/20021021000000/http://archive.wizards.com/default.asp?x=magic/magiconline/downloadlinks).
+A topdecked [Visara the Dreadful](https://web.archive.org/web/20021021000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Visara+the+Dreadful) from the "V" deck brought it home for Thoren, who now gets the honor of having a card made in his likeness in the next **Magic** block. You can read all about the event on the [Sideboard](/en/articles/event-coverage/2002/10-18-live-coverage-of-2002-magic-invitational), and can replay all the matches on [***Magic** Online*](https://web.archive.org/web/20021021000000/http://archive.wizards.com/default.asp?x=magic/magiconline/downloadlinks).
 
 Thoren's card submission:
 

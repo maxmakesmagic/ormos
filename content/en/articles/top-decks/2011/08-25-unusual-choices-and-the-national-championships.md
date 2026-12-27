@@ -83,9 +83,9 @@ render_recovery:
 ---
 This past week showed the summer of 2011 a couple more National Championships. Their Top 8s featured a combination of established archetypes, new decks, and established archetypes trying new things and new cards.
 
-Though Caw-Blade showed up multiple times in each National Championship Top 8, they were as a whole much more diverse than certain other Top 8s (say the [US National Championship](https://web.archive.org/web/20110825000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat11/welcome), with six Caw-Blade decks), and there seemed to be a great variation in the choices made even within the contexts of established decks.
+Though Caw-Blade showed up multiple times in each National Championship Top 8, they were as a whole much more diverse than certain other Top 8s (say the [US National Championship](/en/events/2011/usnat11/float-like-a-sphinx-sting-like-ali), with six Caw-Blade decks), and there seemed to be a great variation in the choices made even within the contexts of established decks.
 
-Both Top 8s we will look at today ([Great Britain](https://web.archive.org/web/20110825000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gbnat11/welcome) and [Canada](https://web.archive.org/web/20110825000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/canat11/welcome)) featured six different decks, with Caw-Blade and Red Deck variants doubling up in each. Let's see how they bore out!
+Both Top 8s we will look at today ([Great Britain](/en/events/2011/gbnat11/daniel-royde-crowned-king-of-great-britain) and [Canada](/en/events/2011/canat11/anderson-reigns-in-the-great-white-north)) featured six different decks, with Caw-Blade and Red Deck variants doubling up in each. Let's see how they bore out!
 
 ![](http://media.wizards.com/images/magic/daily/td/td157_chart1.jpg)  
 
@@ -870,7 +870,7 @@ Twin Pod
 
   
 
-Marc played what can be considered the default blue-red-green [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck, Twin Pod. This deck, highly reminiscent of Aaron Nicoll's [Australia National Championship](https://web.archive.org/web/20110825000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/aunat11/welcome) deck, features both a standard [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) engine, and also the [Deceiver Exarch](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) + [Splinter Twin](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) infinite combo.
+Marc played what can be considered the default blue-red-green [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) deck, Twin Pod. This deck, highly reminiscent of Aaron Nicoll's [Australia National Championship](/en/events/2011/aunat11/nicoll-nails-it) deck, features both a standard [Birthing Pod](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) engine, and also the [Deceiver Exarch](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deceiver+Exarch) + [Splinter Twin](https://web.archive.org/web/20110825000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) infinite combo.
 
 ![](http://media.wizards.com/images/magic/daily/td/td157_birthing.jpg)  
 

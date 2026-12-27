@@ -252,7 +252,7 @@ It's not a perfect patch, since it doesn't quite stop Crazy Combo Guy, but in co
 
 Plus, the strange thing is that once you have a Deed out, weaker players will look to attack someone else, and you can often point them at Crazy Combo Guy.
 
-You'd better hope they didn't read [my article](https://web.archive.org/web/20070424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf5) on how to play against [Pernicious Deed](https://web.archive.org/web/20070424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed), though.
+You'd better hope they didn't read [my article](/en/articles/seriousfun/2006/10-24-why-are-you-attacking-me) on how to play against [Pernicious Deed](https://web.archive.org/web/20070424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed), though.
 
 *INVESTMENT POTENTIAL:*  
  Massive. They're ludicrously expensive these days (particularly online), but a Deed is worth every penny you'll sink into it. Unless you're the type who gets sick of playing the same cards over and over again, you'll use this in every black-green deck you have. It's *that good*.

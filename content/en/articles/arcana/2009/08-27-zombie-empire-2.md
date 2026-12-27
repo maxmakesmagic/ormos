@@ -60,7 +60,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-P*lanechase* is coming on September 4! Refresh yourself on the rules [here](https://web.archive.org/web/20090827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/51), then prepare to purchase! Each deck will have an MSRP of $19.99. Today, we're going to tell you what's in the Zombie Empire deck, which is designed specifically to work with its Planar deck. We'll show you the planar deck first, then move on to the sixty-card **Magic** deck. And watch for the *Zendikar* preview card!
+P*lanechase* is coming on September 4! Refresh yourself on the rules [here](/en/articles/feature/2009/08-10-planechase-rules-revealed), then prepare to purchase! Each deck will have an MSRP of $19.99. Today, we're going to tell you what's in the Zombie Empire deck, which is designed specifically to work with its Planar deck. We'll show you the planar deck first, then move on to the sixty-card **Magic** deck. And watch for the *Zendikar* preview card!
 
 ### Zombie Empire
 

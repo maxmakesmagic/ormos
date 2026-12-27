@@ -126,7 +126,7 @@ If you want to be a spectator for the final day of Grand Prix Copenhagen, you ha
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20080824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/copenhagen08): Fact Sheet
+*   [Info](/en/events/2007/copenhagen08/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
     *by Event Coverage Staff*
 

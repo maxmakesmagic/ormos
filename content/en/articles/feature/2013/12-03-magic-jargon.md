@@ -125,7 +125,7 @@ The shorthand letters are also used for costs, or anything else with mana symbol
 
 *Bury* - This is the old school way of saying "Destroy XXX. It cannot be regenerated." Commonly used in older sets, the term hasn't been used on cards in a long time now. 
 
-*Cantrip* - Spells that have the clause "Draw a card." tacked on to them. Aaron Forsythe explains this in much greater detail [here](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af130). 
+*Cantrip* - Spells that have the clause "Draw a card." tacked on to them. Aaron Forsythe explains this in much greater detail [here](/en/articles/latestdevelopments/2006/08-04-magics-zero-level-spells). 
 
 *Chump* - A creature used to block another creature without any hope of trading or living through the block. 
 

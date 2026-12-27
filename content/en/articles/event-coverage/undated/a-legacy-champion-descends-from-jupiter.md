@@ -165,10 +165,10 @@ Follow live streaming video coverage of Grand Prix Providence at ggslive.com wit
 
 *   *by Brian David-Marshall*
 
-    [Column](https://web.archive.org/web/20220629233828/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/144): Legacy Writers Roundtable
+    [Column](/en/articles/theweekthatwas/2011/05-27-legacy-writers-roundtable): Legacy Writers Roundtable
 *   *by Mike Flores*
 
-    [Column](https://web.archive.org/web/20220629233828/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/144): Legacy Crash Course
+    [Column](/en/articles/top-decks/2011/05-26-crash-course): Legacy Crash Course
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2011/04-13-grand-prix-providence-event-information): Fact Sheet

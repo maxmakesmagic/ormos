@@ -127,7 +127,7 @@ render_recovery:
 
 *by Brian David-Marshall*
 
-For [my column this week](https://web.archive.org/web/20110529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/144) I checked in with eight notable Legacy writers to get their take on the format. The response was so in-depth from everyone that we had to shave some answers out of the main column to make it more digestible. But never fear! Those answers live on in this "director's cut" of The Week That Was.
+For [my column this week](/en/articles/theweekthatwas/2011/05-27-legacy-writers-roundtable) I checked in with eight notable Legacy writers to get their take on the format. The response was so in-depth from everyone that we had to shave some answers out of the main column to make it more digestible. But never fear! Those answers live on in this "director's cut" of The Week That Was.
 
 *   **AJ Sacher** is a 21-year-old Pro—who lists "The Road" as his hometown these days—with one Grand Prix Top 8 to his credit. He has been carving up both sides of the StarCityGames.com Open Series and writes a weekly premium column for SCG.
 *   **Adam Barnello** is a 28-year-old engineer from Syracuse, New York who writes weekly about Legacy for ChannelFireball and is also an admin for the Legacy resource MTGThesource.com.

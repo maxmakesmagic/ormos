@@ -91,7 +91,7 @@ One of the highlights of writing this column is the interaction I get from all o
 
 My mail tends to fall into several different categories. First is the largest category: letters responding to my column. These responses can fall in all sorts of categories.
 
-Sometimes the writer wants to say something nice: (In response to [“Rare, but Well Done”](https://web.archive.org/web/20020617000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr9) -- 2/25/02)
+Sometimes the writer wants to say something nice: (In response to [“Rare, but Well Done”](/en/articles/makingmagic/2002/02-25-rare-but-well-done) -- 2/25/02)
 
 > Mr. Rosewater,
 > 

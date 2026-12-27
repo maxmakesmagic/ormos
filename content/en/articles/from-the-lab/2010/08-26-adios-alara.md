@@ -339,7 +339,7 @@ Until next time!
 
 Poll Results
 
-[A few weeks ago](https://web.archive.org/web/20100826000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/101), I ran a poll asking which of three contests you wanted me to run. (Check out that article to see more about the contests.) Here are the results:
+[A few weeks ago](/en/articles/from-the-lab/2010/07-29-midsummer-no-bummer), I ran a poll asking which of three contests you wanted me to run. (Check out that article to see more about the contests.) Here are the results:
 
 <table><tbody><tr><td colspan="3"><b> Which contest should Noel hold? </b></td></tr><tr><td>Build-around</td><td>1605</td><td>33.3%</td></tr><tr><td>Collector number</td><td>1487</td><td>30.8%</td></tr><tr><td>Pick-a-word</td><td>1453</td><td>30.1%</td></tr><tr><td>None of these</td><td>276</td><td>5.7%</td></tr><tr><td><b>Total</b></td><td><b>4821</b></td><td><b>100.0%</b></td></tr></tbody></table>
 

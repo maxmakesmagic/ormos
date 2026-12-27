@@ -85,10 +85,10 @@ Here's what you get for your $29.99 MSRP:
 
 *   Two card boxes (standing on end in the back; the two creatures you can see clearly in the picture are Savra, Queen of the Golgari and Razia, Boros Archangel)
 *   The *Ravnica* Player's Guide, with images of every card in the set and background information on the set available nowhere else
-*   One of the new [Pro Player Cards](https://web.archive.org/web/20050919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/playercards)
+*   One of the new [Pro Player Cards](/en/events/2005/playercards/magic-pro-tour-player-cards)
 *   Six color dividers to keep your cards separated in the card boxes
 *   A special *Ravnica* life counter
-*   A 40-card [*Ravnica* basic land](https://web.archive.org/web/20050919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/284) pack
+*   A 40-card [*Ravnica* basic land](/en/articles/feature/2005/09-12-the-essence-of-basic-land) pack
 *   Six *Ravnica* boosters
 
 At this point, you're wondering what else you get. Isn't this basically the same stuff that came with the *Ninth Edition* Fat Pack, except for the Pro Player card? Well, how about this:

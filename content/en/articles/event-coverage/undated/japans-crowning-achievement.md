@@ -79,7 +79,7 @@ A couple hours earlier, Mori's countrymen Takuma Morofuji, Masashi Oiso and Ichi
 
 To round out the triple crown at 2005 Worlds, Kenji Tsumura locked up the Player of the Year award by a single point over rival and friend Olivier Ruel. The battle came down to the final round of the Swiss, and as soon as Kenji locked up the title, people began wondering if it were a sign of things to come Saturday and Sunday.
 
-[![](https://i.ormos.uk/4c/2e/4c2e16d100bfe8bdc8ad7c01649f2f916f25d2168a6231ab215769a9ff81d045.jpg)](https://web.archive.org/web/20220630054445/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/959)
+[![](https://i.ormos.uk/4c/2e/4c2e16d100bfe8bdc8ad7c01649f2f916f25d2168a6231ab215769a9ff81d045.jpg)](/en/articles/arcana/2005/11-29-worlds-2005-podcast)
 
 The 2005 World Championships will also be remembered for its history. The week opened with the induction of Magic's first class into the Pro Tour Hall of Fame. Jon Finkel, Darwin Kastle, Tommi Hovi, Alan Comer, and Olle Råde helped to write many of the early chapters in the history of **Magic**. Another chapter had clearly been written in the ensuing five days - one with a distinctive Japanese flair. One has to wonder how many Worlds will it be until the Hall welcomes its first Japanese player.
 
@@ -490,7 +490,7 @@ Team USA
 *   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering-3): Tommi Hovi
 *   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering-2): Alan Comer
 *   [Player Profile](/en/articles/event-coverage/2005/11-22-magic-the-gathering): Olle Råde
-*   [Info](https://web.archive.org/web/20220630054445/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/959): Pro Tour Podcast
+*   [Info](/en/articles/arcana/2005/11-29-worlds-2005-podcast): Pro Tour Podcast
 
     *by Event Coverage Staff*
 

@@ -61,7 +61,7 @@ It's not too late to root on the Community Team by checking out the various [Com
 
 *   *by Event Coverage Staff*
 
-    [Community Cup](https://web.archive.org/web/20100610000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/welcome): Main Coverage Page
+    [Community Cup](/en/events/2010/mtgoccup10/community-team-captures-the-cup): Main Coverage Page
 *   *by Nate Price*
 
     [Thursday, 7:02 p.m.](#6): Commander Recap

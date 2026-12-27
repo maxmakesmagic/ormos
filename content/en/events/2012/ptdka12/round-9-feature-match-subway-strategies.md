@@ -68,11 +68,11 @@ archive_source:
   sha256: 932d2c0fc7ccea700790aecf302ba21ff715b94ffd3b00fc84b07c17d39e13f8
 render_recovery: []
 ---
-[Samuele Estratti vs. David Gleicher (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_8)
+[Samuele Estratti vs. David Gleicher (Draft)](/en/events/2012/ptdka12/round-8-feature-match-showing-some-spirit-s)
 
 ## Martin Juza vs. Ben Stark (Draft)
 
-[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
+[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptdka12/round-10-feature-match-racing-the-pack)
 
 "Ben's deck is like, fifteen first picks and eight third picks," Juza whined with a smile as he sat down to face his teammate and friend in the ninth round of competition at Pro Tour *Dark Ascension*. Ben Stark (no relation to this author) was a renowned Limited strategist, and the go-to man for team ChannelFireball for determining the cut of new Limited formats. His advice had been in high demand on the weekend at the world debut of the *Dark Ascension*/*Innistrad* format at the professional level without the assistance of **Magic Online**.
 

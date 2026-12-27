@@ -51,7 +51,7 @@ archive_source:
   sha256: beb17c1245dc567d5d83a6e6cf12c7620945a35c85ebf7ecbf1c0896106fcd86
 render_recovery: []
 ---
-Welcome to another article about ****Magic** Online** design! I tend to talk about specific ****Magic** Online** features, like last month’s [article about blue text](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278g). Today I want to take a more general look at digital design, with specific ****Magic** Online** examples thrown in.![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)
+Welcome to another article about ****Magic** Online** design! I tend to talk about specific ****Magic** Online** features, like last month’s [article about blue text](/en/articles/makingmagic/2013/12-19-text-me-maybe). Today I want to take a more general look at digital design, with specific ****Magic** Online** examples thrown in.![](https://i.ormos.uk/e7/ab/e7abba6e207784fb4a145bfc9eaa955869d723c8431d125b91866c6fe23286f1.jpg)
 
 I call it “designing for the 99%.”
 
@@ -127,7 +127,7 @@ One way is to examine the deck, recognize storm cards, and put a storm counter i
 
 You know an easy way to tell if a player cares about the storm count? That player has a storm card in hand. You know what might be a good place to put the storm count? On the storm card itself!
 
-Last month, I talked about [blue text](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278g). In a nutshell, it’s how we add information to a card. For example, here’s how we communicate the value of "X" on a card on the stack:
+Last month, I talked about [blue text](/en/articles/makingmagic/2013/12-19-text-me-maybe). In a nutshell, it’s how we add information to a card. For example, here’s how we communicate the value of "X" on a card on the stack:
 
 ![](https://i.ormos.uk/f9/94/f994dfb2d81a0686b1122b6af94360d344704b672de1dfa2535c8b4fc5d9a212.jpg)
 

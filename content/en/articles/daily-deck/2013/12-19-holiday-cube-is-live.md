@@ -57,7 +57,7 @@ render_recovery:
 ---
 Just in case you somehow didn't see the news elsewhere, the **Magic Online** Holiday Cube 2013 is up and running, RIGHT NOW! (Through Wednesday, January 8!) 
 
-It has [Power](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/432)! 
+It has [Power](/en/articles/arcana/2003/10-15-the-power-nine)! 
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a4/e0/a4e0c3a20b67a195b477c3721daed4bdc2611acdef50f705439b6e507b32b876.png"></td><td><img src="https://i.ormos.uk/f4/56/f4568e966d29cd383f635eae385e53fd0eeb748d71823a0f58f1760116abe32e.png"></td></tr></tbody></table>
 
@@ -69,7 +69,7 @@ It has... other fun cards, too!
 
   
 
-[More details here.](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/11252013/holidaycube)
+[More details here.](/en/articles/feature/2013/12-08-2013-holiday-cube-and-commander-2013)
 
 [Download the client here.](https://web.archive.org/web/20131219000000/https://accounts.onlinegaming.wizards.com/)
 

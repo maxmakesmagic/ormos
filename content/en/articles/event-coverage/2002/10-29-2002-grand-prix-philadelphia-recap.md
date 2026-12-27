@@ -48,13 +48,13 @@ render_recovery: []
 
 Five hundred and ninety-four gamers filed into the Valley Forge Scanticon for Grand Prix Philadelphia, but only one got to walk away with a shiny gold cup, six Pro Tour points, and $2,400. That man was Jeff Cunningham of Vancouver, BC, Canada.
 
-Jeff, an 18-year-old that just had his breakout PT season, including a Top 8 in San Diego, came to this event with the hopes of earning enough points to qualify himself for the next Masters event. He did that and more, winning the whole thing. His black/green draft deck was nothing spectacular, but solid play allowed him to defeat Jacob Rabinowitz in the [quarterfinals](/en/articles/event-coverage/2002/10-27-quarterfinals-jeff-cunningham-vs-jacob-rabinowitz), Morgan Douglass in the [semis](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/sf1), and Shaun Doran in the [finals](/en/articles/event-coverage/2002/10-27-finals-jeff-cunningham-vs-shaun-doran).
+Jeff, an 18-year-old that just had his breakout PT season, including a Top 8 in San Diego, came to this event with the hopes of earning enough points to qualify himself for the next Masters event. He did that and more, winning the whole thing. His black/green draft deck was nothing spectacular, but solid play allowed him to defeat Jacob Rabinowitz in the [quarterfinals](/en/articles/event-coverage/2002/10-27-quarterfinals-jeff-cunningham-vs-jacob-rabinowitz), Morgan Douglass in the [semis](/en/events/2002/gpphi02/semfinals-morgan-douglass-vs-jeff-cunningham), and Shaun Doran in the [finals](/en/articles/event-coverage/2002/10-27-finals-jeff-cunningham-vs-shaun-doran).
 
 Cunningham was just one of the interesting stories here. Philadelphia had a great crowd that ran the entire gamut of the **Magic** community, from [local favorites](/en/articles/event-coverage/2002/10-26-the-local-talent) to [European journeymen](https://i.ormos.uk/6e/55/6e55fed7f1f0f506521fcc1b964269f88ef08cbf802354f438755528e6be9634.jpg), from [Internet writing personalities](/en/articles/event-coverage/2002/10-26-round-2-josh-bennett-vs-steve-horowitz) to [***Magic** Online* standouts](/en/articles/event-coverage/2002/10-27-draft-1-nick-thatsgameboys-eisel). And the [Pros](https://i.ormos.uk/59/9c/599ceb2161916c62025ad490e27221cd9f9fe369f41be995ca9d01ade1502360.jpg) turned out in droves as well.
 
 ![](https://i.ormos.uk/02/8a/028ad98a04b2d5f41ad51cdc029a280dc19886fbadb449f46d41507c0ed919e9.jpg)
 
-The format for day one was *Onslaught* sealed deck. Although some pundits claim that the format is luck-based due to the number of insane rares in the set, the standings at the end of [Round 8](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/stand8) showed that play skill is still king. Check out the [Bob Maher/Andrew Cuneo](/en/articles/event-coverage/2002/10-26-round-5-bob-maher-vs-andrew-cuneo) match for just some of the more intense and complicated moments of the day.
+The format for day one was *Onslaught* sealed deck. Although some pundits claim that the format is luck-based due to the number of insane rares in the set, the standings at the end of [Round 8](/en/events/2002/gpphi02/round-8-standings) showed that play skill is still king. Check out the [Bob Maher/Andrew Cuneo](/en/articles/event-coverage/2002/10-26-round-5-bob-maher-vs-andrew-cuneo) match for just some of the more intense and complicated moments of the day.
 
 And just to reinforce exactly how much skill there is in the sealed format, we asked the Pros what they did wrong on day one, and some of their [answers](/en/articles/event-coverage/2002/10-26-i-think-i-built-it-wrong) may surprise you.
 
@@ -66,11 +66,11 @@ Sadly, the wheels seemed to fall off for most of the big names in that second dr
 
 ![](https://i.ormos.uk/24/70/2470ffec69b65e2907aaf1cc4e20a5eea8568203783e9d9966acf6b8b3fefaea.jpg)
 
-And so, aside from Cunningham, the Top 8 was populated with a bunch of unfamiliar names. Eisel is best know for his successes on Magic Online. Sullivan and Krempels had a bit of success in [Boston](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/events/ptbos02) on a team named TOGIT. But the other: Shaun Doran, Jacob Rabinowitz, Morgan Douglass, and Eli Aden, don't have large **Magic** resumes; perhaps this event will mark the breakthrough for a few of these gentlemen.
+And so, aside from Cunningham, the Top 8 was populated with a bunch of unfamiliar names. Eisel is best know for his successes on Magic Online. Sullivan and Krempels had a bit of success in [Boston](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston) on a team named TOGIT. But the other: Shaun Doran, Jacob Rabinowitz, Morgan Douglass, and Eli Aden, don't have large **Magic** resumes; perhaps this event will mark the breakthrough for a few of these gentlemen.
 
 Of the eight, Aden was the only actual amateur, meaning the rest of them did have some experience at professional-level events. Amateurs fared quite well at this tournament, placing 20 in the top 64.
 
-The Top 8 [drafted](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/t8draft), and even though Cunningham was sitting behind another green drafter, he managed to pick up the tools needed to win. Congratulations to Jeff.
+The Top 8 [drafted](/en/events/2002/gpphi02/2002-grand-prix-philadelphia-top-8-draft), and even though Cunningham was sitting behind another green drafter, he managed to pick up the tools needed to win. Congratulations to Jeff.
 
 ![](https://i.ormos.uk/ca/72/ca72e4235326969dcb2abd43fc50be68d1fab2b929cbe6d45a8c470bff80bec2.jpg)
 
@@ -80,7 +80,7 @@ The final match of **Magic** played on the grounds was not part of the Grand Pri
 
 For those interested, here is how the subjects of out sealed deck and draft coverage fared:
 
-*   [**Ken Krouner**](https://web.archive.org/web/20021029000000/http://archive.wizards.com/default.asp?x=sideboard/gpphi02/sd1) - Ken managed a 6-2 record (including 3 byes), which was just short of what he needed to advance. He picked up his second loss in Round 6 to Pittsburgh's Carlos Chadha.
+*   [**Ken Krouner**](/en/events/2002/gpphi02/sealed-deck-ken-krouner) - Ken managed a 6-2 record (including 3 byes), which was just short of what he needed to advance. He picked up his second loss in Round 6 to Pittsburgh's Carlos Chadha.
 *   [**Zvi Mowshowitz**](/en/articles/event-coverage/2002/10-27-draft-1-zvi-mowshowitz) - Zvi had a rough go with his blue/red deck and ended up taking the 0-3, which knocked him out of the money. He did recover and go 3-0 (with a bye) in the second draft.
 *   [**Nick Eisel**](/en/articles/event-coverage/2002/10-27-draft-1-nick-thatsgameboys-eisel) - Nick's brash drafting style paid off, and he ended up winning the table 3-0, and an eventual Top 8 berth.
 *   [**Bob Maher and William Jensen**](/en/articles/event-coverage/2002/10-27-draft-2-bob-maher-and-william-jensen) - Maher came into the draft two points up on Jensen, and ended up having to play him in Round 13 after losing to Danny Mandel. Maher gave Jensen his only loss of the draft; they both went 2-1, and neither made Top 8. Had Maher conceded to Jensen, Jensen probably would have made it, but Maher

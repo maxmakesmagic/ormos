@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Michael Hetrick vs. Stephen Mann](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm3)
+[Michael Hetrick vs. Stephen Mann](/en/events/2014/ptbng14/round-4-slippery-slopes)
 
 ## Kai Budde (Storm) vs. Alex Sittner (Faeries)
 
-[(3) Reid Duke vs. (13) Makihito Mihara](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm7)
+[(3) Reid Duke vs. (13) Makihito Mihara](/en/events/2014/ptbng14/round-7-obliteration)
 
 Perhaps the biggest story coming into this Pro Tour was what the recent changes to the Modern banned list were going to do to the format. This match featured two of the biggest beneficiaries of the changes, as well as gave us a firsthand glance at the return of one of the biggest enchantments of **Magic**'spast. With the unbanning of [Bitterblossom](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), the viability of Faeries in Modern became a hot button topic. Faeries spent a long time dominating every format in which the pieces existed, so it was little surprise when one of the biggest pieces of the deck, [Bitterblossom](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom), was banned in Modern. With its reinstatement, most of the players in the tournament shied away from the fae, opting for more tested and true decks. Still, the deck had been doing fairly well on **Magic Online** in the days leading up to the tournament, giving Alex Sittner a bit more peace of mind about his choice for the weekend.
 

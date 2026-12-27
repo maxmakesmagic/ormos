@@ -87,7 +87,7 @@ The time: 10:49 PM
 
 The place: Nashville
 
-It was the final round of day one at [Grand Prix–Nashville](https://web.archive.org/web/20101130000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpnas10/welcome). The tenth round. Sitting across from me was one Osyp Lebedowicz. 
+It was the final round of day one at [Grand Prix–Nashville](/en/events/2010/gpnas10/xmas-comes-early-for-gerry-t). The tenth round. Sitting across from me was one Osyp Lebedowicz. 
 
 The game had been looking rough for me for a while, I had dealt some early blows, but Osyp had [Arrest](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arrest)ed or [Grasp of Darkness](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grasp+of+Darkness)ed all of my best creatures—including my [Steel Hellkite](https://web.archive.org/web/20101130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steel+Hellkite). 
 

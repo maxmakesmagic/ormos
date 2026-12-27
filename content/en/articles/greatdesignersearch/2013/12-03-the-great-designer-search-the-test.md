@@ -59,4 +59,4 @@ In a moment, you’ll be able to take the test. At the end of it, you will be sc
 
 But before you begin, let me fill you in on a few facts. Of the hundreds of people that took the test, zero got a perfect score. And remember that they had 24 hours and access to any reference materials (with the only exceptions being other people). How many got thirty-four correct? Five. Thirty-three? Ten. Anyone who scored thirty or better advanced to the next round. Would you have been able to advance?
 
-Pick up your number two pencil and click [here](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/round2testpublic).
+Pick up your number two pencil and click [here](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test).

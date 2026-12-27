@@ -72,7 +72,7 @@ render_recovery:
 
 **EUROPE:** Pro Tour Paris, France—April 1997
 
-The first Pro Tour in Europe happened way back in 1997, at Pro Tour Paris. There, Mike Long defeated Mark Justice in an epic match that has since gone down in *Magic* legend with one of the [most famous bluffs of all time](https://web.archive.org/web/20150528000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mf179).
+The first Pro Tour in Europe happened way back in 1997, at Pro Tour Paris. There, Mike Long defeated Mark Justice in an epic match that has since gone down in *Magic* legend with one of the [most famous bluffs of all time](/en/articles/swimmingwithsharks/2008/01-03-master-versus-master).
 
 You can actually still find the second game of the match online!
 

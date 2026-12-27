@@ -60,11 +60,11 @@ archive_source:
   sha256: d28f20e343edd263dfe3e357e8ad26b654b341bcaa06d6e29abff51ae6a8931f
 render_recovery: []
 ---
-[Dmitri Butakov vs. Josh Utter-Leyton](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm9) 
+[Dmitri Butakov vs. Josh Utter-Leyton](/en/events/2013/wc13/round-9-full-of-hot-air) 
 
 ## Brian Kibler (Green-White Hatebears) vs. Craig Wescoe (Black-White Tokens)
 
-[Josh Utter-Leyton (Rock) vs. Craig Wescoe (Black-White Tokens)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm11)
+[Josh Utter-Leyton (Rock) vs. Craig Wescoe (Black-White Tokens)](/en/events/2013/wc13/round-11-good-ol-rock)
 
 * * *
 

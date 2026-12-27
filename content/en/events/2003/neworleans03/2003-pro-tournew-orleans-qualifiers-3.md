@@ -53,12 +53,12 @@ archive_source:
   sha256: 6a0a59ff3c5e7e5e5ad4b9c0e0e03b4a746a42440f4cb9ecde2a5f1948c038d4
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-na)  
+ **[North American Qualifiers](/en/events/2003/neworleans03/2003-pro-tournew-orleans-qualifiers)  
  [Asian Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-asia)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-la)  
  [European Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-europe)  
  [UK and Ireland Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-uk)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090604091228/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers-au)**  
+ [Australia and New Zealand Qualifiers](/en/events/2003/neworleans03/2003-pro-tournew-orleans-qualifiers-2)**  
  
 
 ### ENTRY FEE

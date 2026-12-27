@@ -155,7 +155,7 @@ In order: (1) Our creative team thinks Cyclops is a type worth supporting and th
 > 
 > *Add a drawback - Non-blue spell.*
 > 
-> *According to Mark Rosewater's article "[Counter Intelligence](https://web.archive.org/web/20060127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr169)", if you add drawbacks, it should cost less, but in this case we see a greater mana cost with a smaller effect. What happened?*
+> *According to Mark Rosewater's article "[Counter Intelligence](/en/articles/makingmagic/2005/03-28-counter-intelligence)", if you add drawbacks, it should cost less, but in this case we see a greater mana cost with a smaller effect. What happened?*
 > 
 > *--Y.*
 

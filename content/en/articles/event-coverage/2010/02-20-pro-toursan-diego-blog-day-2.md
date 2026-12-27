@@ -44,7 +44,7 @@ archive_source:
   sha256: 2077d2b3fbef942ee9af50160b742ccb1361f1fe306cec7f678335248e34585f
 render_recovery: []
 ---
-Welcome to [Pro Tour–San Diego](https://web.archive.org/web/20100220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome)! The crack reporting squad of Bill Stark, Josh Bennett, Nate Price, Monty Ashley, Rashad Miller, and Craig Gibson are combing the halls of the San Diego Convention Center for all the inside information.
+Welcome to [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego)! The crack reporting squad of Bill Stark, Josh Bennett, Nate Price, Monty Ashley, Rashad Miller, and Craig Gibson are combing the halls of the San Diego Convention Center for all the inside information.
 
 ## TABLE OF CONTENT
 

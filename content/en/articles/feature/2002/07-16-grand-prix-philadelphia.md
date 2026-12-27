@@ -145,7 +145,7 @@ For advance registration, contact **Gray Matter Conventions at (800)-852-2442 (i
  Location: Radisson Valley Forge Hotel & Convention Center, Montgomery & Lancaster Rooms, 1160 First Avenue, King of Prussia  
  Prizes: Top 4 players each receive a Third-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix–Philadelphia Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix–Philadelphia. A complete schedule of Grand Prix-Philadelphia Trials can be found [here](https://web.archive.org/web/20020716000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/philadelphia02/trials)
+Other Grand Prix–Philadelphia Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix–Philadelphia. A complete schedule of Grand Prix-Philadelphia Trials can be found [here](/en/events/2002/philadelphia02/grand-prix-philadelphia-trial-schedule)
 
 **PRO TOUR-CHICAGO QUALIFIER**  
  Sunday, October 27, 2002  

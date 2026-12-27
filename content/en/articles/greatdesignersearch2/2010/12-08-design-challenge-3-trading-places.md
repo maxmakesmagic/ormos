@@ -88,7 +88,7 @@ archive_source:
   sha256: ac852db23039e852daa0580677065b935ae2274b1ad9bfd7245d6bcc035a7d3d
 render_recovery: []
 ---
-One of the popular tropes of reality shows is to bring back design challenges from previous seasons but with a twist. That is exactly what we're doing today. During GDS1 the very first Design Challenge was called "[Gimme Five](https://web.archive.org/web/20130314215802/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode2)" In it, I made the designers design three cycles, one of each rarity (there was no mythic rare back then). So today's Challenge is going to bring back this assignment, but with a twist. 
+One of the popular tropes of reality shows is to bring back design challenges from previous seasons but with a twist. That is exactly what we're doing today. During GDS1 the very first Design Challenge was called "[Gimme Five](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five)" In it, I made the designers design three cycles, one of each rarity (there was no mythic rare back then). So today's Challenge is going to bring back this assignment, but with a twist. 
 
 For almost two months, our six designers have been working on their worlds. They've spent a great deal of time giving it its own identity both mechanically and flavorfully. For this week's Design Challenge, I am going to put the designers into pairs and each designer is going to design in his partner's world. Your partner will be there to give you advice but he or she is not to do any designing for his own world this week. You will be judged on the quality of the design work you do for your partner's world.
 

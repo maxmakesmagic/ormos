@@ -150,7 +150,7 @@ Types of Devotion Decks
 
 One of the most interesting things about Devotion is that it doesn't point you in a direction of how fast your deck wants to be. The only thing it really demands is that your deck has permanents. A faster devotion deck can flood the board with creatures and attempt to overwhelm an opponent. A slower devotion deck can use its permanents to slow down a game and take control. As the game goes longer, there are more likely to be more permanents in play, thus making the devotion card stronger.
 
-[Pro Tour *Theros*](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) was a perfect example of all of the various types of devotion decks. Devotion decks did incredibly well, and each of them had its own unique style. 
+[Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) was a perfect example of all of the various types of devotion decks. Devotion decks did incredibly well, and each of them had its own unique style. 
 
 Jérémy Dezani
 
@@ -364,7 +364,7 @@ Makihito Mihara
 
   
 
-[In his deck tech](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/video8), Makihito Mihara made it clear he was playing a combo deck. With 4 [Voyaging Satyr](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), Mihara was looking to generate a large amount of mana. [Garruk, Caller of Beasts](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts); [Arbor Colossus](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus); and [Polukranos, World Eater](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) are great things to spend that mana on. 
+[In his deck tech](/en/events/2013/ptths13/video-deck-tech-colossal-gruul-with-makihito-mihara), Makihito Mihara made it clear he was playing a combo deck. With 4 [Voyaging Satyr](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voyaging+Satyr) and 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx), Mihara was looking to generate a large amount of mana. [Garruk, Caller of Beasts](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Caller+of+Beasts); [Arbor Colossus](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arbor+Colossus); and [Polukranos, World Eater](https://web.archive.org/web/20131205000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polukranos%2C+World+Eater) are great things to spend that mana on. 
 
   
 

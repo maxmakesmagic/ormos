@@ -85,7 +85,7 @@ archive_source:
   sha256: edd4c95d3bec28b69da65fc0c74e4a206c5e06cf22dec0b5fd47f66175985ea3
 render_recovery: []
 ---
-Welcometo Sorcery Week! This week we'll be talking about the slower side of **Magic**. My first thought was to write an article about the separation between sorceries and instants. But something seemed very familiar about the idea. After a quick peek at the “Making **Magic**” archive, I realized I wrote that article during Instant Week (“[Instant Winners](https://web.archive.org/web/20040419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr77)”, April June 23, 2003). This is one of the side effects of writing a weekly article for twenty eight months. But don't worry. I got another good topic. Today I am going to answer a question that I'll bet a number of you have asked yourself: Why does **Magic** need sorceries? Wouldn't the game just be better if all non-permanent spells were just instants?
+Welcometo Sorcery Week! This week we'll be talking about the slower side of **Magic**. My first thought was to write an article about the separation between sorceries and instants. But something seemed very familiar about the idea. After a quick peek at the “Making **Magic**” archive, I realized I wrote that article during Instant Week (“[Instant Winners](/en/articles/makingmagic/2003/06-23-instant-winners)”, April June 23, 2003). This is one of the side effects of writing a weekly article for twenty eight months. But don't worry. I got another good topic. Today I am going to answer a question that I'll bet a number of you have asked yourself: Why does **Magic** need sorceries? Wouldn't the game just be better if all non-permanent spells were just instants?
 
 The answer? No, it wouldn't.
 

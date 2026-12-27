@@ -61,6 +61,6 @@ archive_source:
   sha256: 1b15e843aed74e018524a6a39d2ac33bd73140d10a6134a79af86e299250122d
 render_recovery: []
 ---
-In one of his recent "Latest Development" columns, Randy Buehler discussed the [development](https://web.archive.org/web/20030404000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb56) of the *Legions* Slivers.
+In one of his recent "Latest Development" columns, Randy Buehler discussed the [development](/en/articles/latestdevelopments/2003/01-31-tales-from-the-crypt-sliver) of the *Legions* Slivers.
 
 Here are a few more playtest versions of Sliver cards that didn't make it into the set. Included is an artifact Sliver, and some members of a cycle that gave all Slivers "tap" abilities that did not target Slivers.

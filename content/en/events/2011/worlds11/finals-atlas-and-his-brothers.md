@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ## Richard Bland (Green-White Token Town) vs. Jun'ya Iyanaga (Wolf Run Ramp)
 
-[Richard Bland (Green-White Token Town) vs. David Caplan (Mono-Red)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
+[Richard Bland (Green-White Token Town) vs. David Caplan (Mono-Red)](/en/events/2011/worlds11/semifinals-so-many-soldiers)
 
 It is not often that I get to write about a fellow countryman in the finals of a Pro Tour. When Richard Bland was at 1-3 in Standard on Thursday, it seemed unlikely that I'd be writing a great deal about him, but from there he went on an incredible run, showing himself to have a fighting spirit by winning more or less every match from there until the Top 8, with only a draw and a loss to Paulo Vitor Damo da Rosa keeping him off a perfect run.
 

@@ -106,7 +106,7 @@ But what of Erebos, God of the Dead? What kind of weapon does the chief of the U
 
 It would need to be something versatile. Something to grab those he has sent below—or those above—and then cast them away once they've exerted their usefulness. Something he could use to command those he snares, using them to inflict pain and sap life back into himself.
 
-If you've been following the [Planeswalker's Guide to *Theros*](https://web.archive.org/web/20130910000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c), you might know that Erebos's weapon is Mastix, a long whip of many uses. But you don't know yet what this means for its cardboard incarnation. 
+If you've been following the [Planeswalker's Guide to *Theros*](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2), you might know that Erebos's weapon is Mastix, a long whip of many uses. But you don't know yet what this means for its cardboard incarnation. 
 
 Well, prepare to find out. Let's just hope you're the wielder, not the one stuck in the whip's maw...
 

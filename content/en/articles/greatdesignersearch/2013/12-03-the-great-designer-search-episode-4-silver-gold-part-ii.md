@@ -52,7 +52,7 @@ archive_source:
   sha256: d06673cbee7cceaf4c8f6432b515f0f9063a00da4483f8dba91dde8c1c53b6d8
 render_recovery: []
 ---
-If you haven't read [Part I](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/episode4) of this week's episode, I strongly urge you to as it reveals who was eliminated from last week and tells you this week's Design Challenge.
+If you haven't read [Part I](/en/articles/greatdesignersearch/2006/11-16-the-great-designer-search-episode-4-silver-gold-part-i) of this week's episode, I strongly urge you to as it reveals who was eliminated from last week and tells you this week's Design Challenge.
 
 This means we can hop right in to the judge's comments. We will be listing each player's submission again for reference but everything listed was in Part I. If you read Part I, you can just skip ahead to the colored text and read the judge's comments. Then at the end we are changing how we are doing things and eliminating candidates the same day as the judges' comments. So, two applicants will be eliminated today.
 
@@ -785,4 +785,4 @@ Now that we've reviewed the submissions it's time for elimination. As I explaine
 
  
 
-And with that, we are now down to [seven candidates](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/designersearch/home). We'll be back in two weeks (we're off Thursday and Friday next week due to the Thanksgiving Day holiday - for our non-US audience, it's a day of feasting and football watching) with the submissions for Design Challenge #4, followed by part two of that week when the judges review the submissions and we cut two more applicants.
+And with that, we are now down to [seven candidates](/en/articles/greatdesignersearch/undated/the-great-designer-search). We'll be back in two weeks (we're off Thursday and Friday next week due to the Thanksgiving Day holiday - for our non-US audience, it's a day of feasting and football watching) with the submissions for Design Challenge #4, followed by part two of that week when the judges review the submissions and we cut two more applicants.

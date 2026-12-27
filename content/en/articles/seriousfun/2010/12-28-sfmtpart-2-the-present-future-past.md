@@ -97,7 +97,7 @@ render_recovery:
 
 You didn't really think it would be over *that* quickly, did you? That, somehow, an entire weekend of some of the best **Magic** I could get my greedy eyes onto would be summarily shared via a singular event—and a few dozen pictures?
 
-Of course, I didn't think for one second any of you thought the journey through [U.S. Nationals](https://web.archive.org/web/20101228000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome) was over.
+Of course, I didn't think for one second any of you thought the journey through [U.S. Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ) was over.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf106_lastWord.jpg)  
 
@@ -107,10 +107,10 @@ Wednesday, August 18: Getting to Minneapolis
 
 The first rule of traveling? Carry only what you need. As for any event, I took some time to ensure that I would not just grab what I needed but check against what *should* be needed. I'll skip my more mundane packing and cut right to the heart: my bag of **Magic** tricks.
 
-> *   Three different decks and 20 [*Archenemy* Scheme cards](https://web.archive.org/web/20101228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5Bscheme%5D%7C%7Csubtype=+%5Bscheme%5Damp;special=true) (see [Power Trip](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/104))
+> *   Three different decks and 20 [*Archenemy* Scheme cards](https://web.archive.org/web/20101228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5Bscheme%5D%7C%7Csubtype=+%5Bscheme%5Damp;special=true) (see [Power Trip](/en/articles/seriousfun/2010/08-17-power-trip))
 > *   [Every Plane card](https://web.archive.org/web/20101228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?type=+%5BPlane%5D%7C%7Csubtype=+%5BPlane%5Damp;special=true)
-> *   [My pauper cube](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/80) and box of lands
-> *   Three [EDH](https://web.archive.org/web/20101228000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13) decks:
+> *   [My pauper cube](/en/articles/seriousfun/2010/03-02-chaos-to-the-third) and box of lands
+> *   Three [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) decks:
 > 
 > *   [Kresh the Bloodbraided](https://web.archive.org/web/20101228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kresh+the+Bloodbraided)
 > *   [Khamal, Fist of Krosa](https://web.archive.org/web/20101228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khamal%2C+Fist+of+Krosa)
@@ -149,7 +149,7 @@ All you have to do is ask.
 
 Friday, August 20: An Empty Crowded House
 
-Super Friday Night **Magic** was something I covered, graphically, [last week](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/105). However there was one not-so-subtle point I raised: **Magic** is not just a "boys club" of guys slinging cardboard.
+Super Friday Night **Magic** was something I covered, graphically, [last week](/en/articles/seriousfun/2010/08-24-sfmtpart-1). However there was one not-so-subtle point I raised: **Magic** is not just a "boys club" of guys slinging cardboard.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf106_nicole.jpg)
 
@@ -167,7 +167,7 @@ This isn't an easy topic to address but it's one that needs to be brought up. **
 
 Nicole and the other women I've run into playing **Magic** have shared eerily familiar experiences. While I won't suggest that we're all at fault somehow, I do believe we can all endeavor to move forward both more conscious of how we're treating other players as well as encourage more potential players, of all types, to give **Magic** a whirl.
 
-Pro Tip: [*Scars of Mirrodin*](https://web.archive.org/web/20101228000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/409) Prerelease events are a great way to introduce someone to the primal excitement of fresh, new **Magic**. There's something for everyone there!
+Pro Tip: [*Scars of Mirrodin*](/en/articles/arcana/2010/03-18-announcing-scars-of-mirrodin-2) Prerelease events are a great way to introduce someone to the primal excitement of fresh, new **Magic**. There's something for everyone there!
 
 Saturday, August 21: Plan Accordingly
 
@@ -232,4 +232,4 @@ Join me next week when I reach into the past, talking about the future. Catch yo
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left.jpg)](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right.jpg)](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/524)
+[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left.jpg)](https://web.archive.org/web/20101228000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)

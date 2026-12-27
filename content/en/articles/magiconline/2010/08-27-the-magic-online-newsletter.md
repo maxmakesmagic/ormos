@@ -71,7 +71,7 @@ render_recovery: []
 ---
 M**agic Online** is fun. That's a bold statement but we stand behind it. There's **Magic** happening any time of the day or night, and it looks like [this weekend](https://web.archive.org/web/20100827000000/http://archive.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/calendar#082510) is no exception. There are premier events in formats from ***Magic** 2011* Sealed to Standard, Extended, and even Classic!
 
-There's also the [**Magic Online** Championship Series VIII](https://web.archive.org/web/20100827000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/121509a) tournament. The weekend is just packed!
+There's also the [**Magic Online** Championship Series VIII](/en/articles/magiconline/2010/02-01-2010-magic-online-championship-series) tournament. The weekend is just packed!
 
 But we're not here to tell you about all those tournaments. No, we're here to tell you about the **Magic Online** Newsletter, which is a newsletter you could be getting that contains personalized information on how to become a better **Magic** player.
 

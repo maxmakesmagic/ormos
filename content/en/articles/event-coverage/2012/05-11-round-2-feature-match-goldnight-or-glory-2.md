@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Antonino De Rosa vs. Luis Scott-Vargas](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm1)
+[Antonino De Rosa vs. Luis Scott-Vargas](/en/events/2012/ptavr12/round-1-feature-match-hearts-of-silver)
 
 ## Gabriel Nassif (White-Blue-Red Control) vs. Elie Pichon (Reanimator)
 
-[Sam Black vs. Shuhei Nakamura](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
+[Sam Black vs. Shuhei Nakamura](/en/events/2012/ptavr12/round-3-feature-match-do-you-see-the-plan)
 
 It was a showdown between two faces of French **Magic** in the second round of Pro Tour *Avacyn Restored*. On one side of the table, Hall of Famer Gabriel Nassif, a living legend. On the other, Elie Pichon who made a deep run at last year's Rookie of the Year title (thanks in particular to a 3rd place finish at Pro Tour Amsterdam) before being surpassed by Matthias Hunt.
 

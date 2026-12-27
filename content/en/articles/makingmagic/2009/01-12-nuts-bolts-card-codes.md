@@ -235,7 +235,7 @@ When R&D hands off a file to editing, the card codes are always consecutive, but
 
 ### Code Red (and White and Blue and Black and Green)
 
-[![](https://i.ormos.uk/98/87/9887196fbc140d2a876a756ba98bbfac90a620ae473859df2e45b943172195c4.jpg)](https://web.archive.org/web/20090112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/98)
+[![](https://i.ormos.uk/98/87/9887196fbc140d2a876a756ba98bbfac90a620ae473859df2e45b943172195c4.jpg)](/en/articles/arcana/2009/01-07-conflux-orb-of-insight)
 
 And that is everything there is to know about card codes.
 
@@ -243,6 +243,6 @@ My goal today was to demonstrate how a little dinky thing is actually a vital, i
 
 Let me end today's column by asking this: did you like today's column? Do you enjoy hearing about the minutiae that makes the design behind the game tick? Or was it boring and not worthy of a column? Should I forget the jaywalking and stick to murder? I'm very curious, because I don't know whether this is the kind of thing people want to read about. I wrote it because I felt the only way to know was to create such an article and then see what kind of feedback I got. So time for feedback! Nuts & Bolts—stay or go as a recurring feature?
 
-Join me next week when Conflux previews begin and we start giving you a taste test. If you can’t wait, I’ll point out that [the *Conflux* Orb of Insight](https://web.archive.org/web/20090112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/98) is up and ready to play with.
+Join me next week when Conflux previews begin and we start giving you a taste test. If you can’t wait, I’ll point out that [the *Conflux* Orb of Insight](/en/articles/arcana/2009/01-07-conflux-orb-of-insight) is up and ready to play with.
 
 Until next week, may you learn that little things mean a lot.

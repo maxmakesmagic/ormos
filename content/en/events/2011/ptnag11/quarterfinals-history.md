@@ -134,4 +134,4 @@ Sharfman once again sent his whole team, but not before blowing up Fujita's Part
 
  
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm16a) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/qf2)
+[Previous Feature Match](/en/events/2011/ptnag11/round-16-bad-beats) | [Next Feature Match](/en/events/2011/ptnag11/quarterfinals-a-class-act)

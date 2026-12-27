@@ -446,7 +446,7 @@ render_recovery:
 
 斉藤 友晴は389名の参加者によって争われることになった今回のプロツアーで唯一の9連勝を達成し、今季二度目の、そして個人としては初となるプロツアーサンデー入りへ向けて、絶好のポールポジションで第4ドラフトへと臨む。
 
-関連記事：[Feature Match Round 7 : vs. Andre Coimbra(ポルトガル)](https://web.archive.org/web/20061020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptkob06ja/fm7)  
+関連記事：[Feature Match Round 7 : vs. Andre Coimbra(ポルトガル)](/ja/events/2006/ptkob06ja/round-7-vs-andre-coimbra)  
  関連記事：[Feature Match Round 8 : vs. Mark Herberholz(アメリカ)](https://web.archive.org/web/20061020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptkob06ja/fm8)
 
 最後に、一連のドラフト取材の中で、もっとも私に強い印象を残した斉藤の言葉をご紹介して本稿を終えよう。

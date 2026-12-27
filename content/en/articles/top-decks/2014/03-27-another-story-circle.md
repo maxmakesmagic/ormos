@@ -812,7 +812,7 @@ Some of the stories that we remember are those that are just for us, victories a
 
 One of the common threads throughout all of the standout stories shared is how otherwise plain cards worked together in an unexpected situation. Using three or more "random" pieces to complete a puzzle is part of the appeal of Commander: Having just one copy of any given cards means the interactions can vary wildly game over game.
 
-The last time [we looked at combos it was those involving two cards](https://web.archive.org/web/20140327000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/262). I want to revisit the subject, but go a little bigger this time: **What four-or-more-card combo do you really enjoy in your Commander deck?**
+The last time [we looked at combos it was those involving two cards](/en/articles/command-tower/2013/08-29-it-takes-two). I want to revisit the subject, but go a little bigger this time: **What four-or-more-card combo do you really enjoy in your Commander deck?**
 
 *   Feedback via email
 *   300-word limit to explain your approach

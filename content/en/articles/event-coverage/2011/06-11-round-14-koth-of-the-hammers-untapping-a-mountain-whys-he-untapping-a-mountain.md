@@ -229,4 +229,4 @@ That left Kadooka at just 4 life, but he was in the driver's seat. He summoned [
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm13) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm15)
+[Previous Feature Match](/en/events/2011/ptnag11/round-13-steel-had-all-these) | [Next Feature Match](/en/events/2011/ptnag11/round-15-pour-the-poison-in-my-ear)

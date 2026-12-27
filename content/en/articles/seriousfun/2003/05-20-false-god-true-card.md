@@ -72,7 +72,7 @@ When I first saw the *Scourge* set, there was one preview I sort of wanted to do
 
 Well I didn't, but that's what open weeks for us writers are for!
 
-As I kept coming up with more deck ideas – some based on the rest of the set – I actually became glad that I didn't get that preview. (Rei was already doing up a backstory article on it, which you can read **[here](https://web.archive.org/web/20030520000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/150)**.) I'm glad because now that *Scourge* is an open book, I can use the whole set to share that many more possibilities with all of you. Aaron's being a good sport and letting me dig into the card – I said I'd stomp my foot and pout if he didn't let me.
+As I kept coming up with more deck ideas – some based on the rest of the set – I actually became glad that I didn't get that preview. (Rei was already doing up a backstory article on it, which you can read **[here](/en/articles/feature/2003/05-05-scourge-of-otaria)**.) I'm glad because now that *Scourge* is an open book, I can use the whole set to share that many more possibilities with all of you. Aaron's being a good sport and letting me dig into the card – I said I'd stomp my foot and pout if he didn't let me.
 
 Virtually unplayable in any known tournament format, but standing (or floating, I suppose) tall for casual players everywhere, we have [Karona, False God](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karona%2C+False+God).
 

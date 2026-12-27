@@ -97,7 +97,7 @@ Innocent Blood and (depending on the build) Barter in Blood are what make MBC so
 
 ### Lifegain with a Twist
 
-[Recently](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf47), I talked about a deck that could not win because it drew too much heat. And if you were paying attention back then, you might be asking, "Hey, why does the black-white deck fail when the black deck survives?" And the answer is due to another staple card in the deck:
+[Recently](/en/articles/seriousfun/2007/08-14-the-deck-that-could-not-win), I talked about a deck that could not win because it drew too much heat. And if you were paying attention back then, you might be asking, "Hey, why does the black-white deck fail when the black deck survives?" And the answer is due to another staple card in the deck:
 
 Say hello to Cabal Coffers.
 
@@ -320,7 +320,7 @@ As such, you need to work a little harder at the Poxing. A stronger build might 
 </div>
 </section>
 
-Terry's deck looks a little prone to the "It's cool, so I threw it in here" syndrome, with the comparatively expensive one-of Gibbering Descents and Unnerves. (Admittedly, he has the tutors to get them.) Personally, I'd go with something that had four Poxes, use four Mind Stones instead of two to ensure that I had post-Pox mana, and maybe skip the Urborg Syphon-Mages, which [in my experience](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf3) are a little fragile in multiplayer.
+Terry's deck looks a little prone to the "It's cool, so I threw it in here" syndrome, with the comparatively expensive one-of Gibbering Descents and Unnerves. (Admittedly, he has the tutors to get them.) Personally, I'd go with something that had four Poxes, use four Mind Stones instead of two to ensure that I had post-Pox mana, and maybe skip the Urborg Syphon-Mages, which [in my experience](/en/articles/seriousfun/2006/10-10-the-best-multiplayer-card-in-time-spiral) are a little fragile in multiplayer.
 
 But note how Terry correctly eschews Dark Ritual in favor of a slower game with bigger plays. This deck may seem strange to you Legacy players used to tightly tuned decks... but Terry's multiplayer group has gotten to the point where if Terry lays a Swamp, they kill him, because *they don't want to see this darned deck again*.
 

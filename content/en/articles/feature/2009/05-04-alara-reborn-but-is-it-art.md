@@ -153,7 +153,7 @@ An unearth creature that provides tons of fodder for your devour creatures fit p
 
 ![](https://i.ormos.uk/2f/47/2f471acbfcc3f70112768b55bf37c26c188b011d2286d854d406904d2478eb5f.jpg)
 
-Another piece of a set's identity is its mechanics and keywords. We spent some time brainstorming and testing a handful of awesome mechanics before settling on cascade. Tom LaPille covered [the story of cascade](https://web.archive.org/web/20090504000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/34) pretty well, so I'll instead touch upon some individual cards and observations.
+Another piece of a set's identity is its mechanics and keywords. We spent some time brainstorming and testing a handful of awesome mechanics before settling on cascade. Tom LaPille covered [the story of cascade](/en/articles/latestdevelopments/2009/04-17-information-cascade) pretty well, so I'll instead touch upon some individual cards and observations.
 
 [Ardent Plea](https://web.archive.org/web/20090504000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ardent+Plea) – Lots of cards in *Magic* have rules text consisting of exactly two (key)words, but this is the first noncreature to do so.
 

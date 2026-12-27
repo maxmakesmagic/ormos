@@ -106,4 +106,4 @@ Scott-Vargas was holding the [Oxidda Scrapmelter](https://web.archive.org/web/20
 
 **Vidugiris 2, Scott-Vargas 0**
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm9) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm11)
+[Previous Feature Match](/en/events/2011/ptnag11/round-9-from-the-heart) | [Next Feature Match](/en/events/2011/ptnag11/round-11-just-unnatural)

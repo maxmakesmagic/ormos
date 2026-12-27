@@ -94,7 +94,7 @@ render_recovery:
   reason: The preview omitted this legacy embedded object.
   occurrences: 1
 ---
-Before I begin today's column, you need to watch the video below. (You might have already seen it [last Tuesday](https://web.archive.org/web/20110404000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/677).)
+Before I begin today's column, you need to watch the video below. (You might have already seen it [last Tuesday](/en/articles/arcana/2011/03-29-action-is-new-phyrexia-2).)
 
   
 
@@ -116,7 +116,7 @@ Yes, originally *Scars of Mirrodin* was supposed to be *New Phyrexia*. Say what?
 
 The beginning of this story goes back many years back to when I was in charge of the creative team. (Yes, once upon a time in addition to overseeing all of design I also had the entire creative team reporting to me.) At the same time I was putting together my original six-year plan (starting with *Ravnica* and going through *Scars of Mirrodin*) for Randy Buehler, who was the director of **Magic** Ramp;D, the position now filled by Aaron Forsythe.
 
-I was looking for different things to base blocks around, and one idea I had was to go to the creative team with a question: "If we could visit any world, from a creative standpoint, what would be the coolest world to visit?" The answer I got was Phyrexia. As I [explained two weeks ago](https://web.archive.org/web/20110404000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/135), Brady Dommermuth (the guy now in charge of the creative team and the only person along with myself to be involved closely with both the *Mirrodin* and *Scars of Mirrodin* blocks) had planned when he designed the world of Mirrodin the elements that would ultimately turn it into New Phyrexia.
+I was looking for different things to base blocks around, and one idea I had was to go to the creative team with a question: "If we could visit any world, from a creative standpoint, what would be the coolest world to visit?" The answer I got was Phyrexia. As I [explained two weeks ago](/en/articles/makingmagic/2011/03-21-looking-in-the-mirrodin), Brady Dommermuth (the guy now in charge of the creative team and the only person along with myself to be involved closely with both the *Mirrodin* and *Scars of Mirrodin* blocks) had planned when he designed the world of Mirrodin the elements that would ultimately turn it into New Phyrexia.
 
 ![](https://i.ormos.uk/06/1b/061b8996fc92832085d3a30089ee96fa6dc7abcec31992ad313f68386aa7814b.jpg)  
 
@@ -130,7 +130,7 @@ When my team and I (myself, Mark Gottlieb, Alexis Janson, Erik Lauer, Matt Place
 
 ![](https://i.ormos.uk/e9/67/e96788af9a5a05cfa4cd48982570ad1fcfb83e4ca588227a92f4c8d969bfae6e.jpg)  
 
-During this initial period we came up with the idea for living weapon as well as began to explore how poisonous should work. (My original articles on *Scars of Mirrodin* design, Something Wicked This Way Comes—[Part 1](https://web.archive.org/web/20110404000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/107), [Part 2](https://web.archive.org/web/20110404000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/108), and [Part 3](https://web.archive.org/web/20110404000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/109)—explain how infect came about from poisonous.) During this entire time though there was a nagging issue that kept popping up in design meetings. It was cool that Phyrexia won, but how exactly did they do it? The Mirrans, we knew, were no slouches when it came to combat. How exactly did the Phyrexians beat them?
+During this initial period we came up with the idea for living weapon as well as began to explore how poisonous should work. (My original articles on *Scars of Mirrodin* design, Something Wicked This Way Comes—[Part 1](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1), [Part 2](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2), and [Part 3](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3)—explain how infect came about from poisonous.) During this entire time though there was a nagging issue that kept popping up in design meetings. It was cool that Phyrexia won, but how exactly did they do it? The Mirrans, we knew, were no slouches when it came to combat. How exactly did the Phyrexians beat them?
 
 While all of this was going on, Bill Rose, the VP of Ramp;D, told me that he really liked how the *Zendikar* block was coming together and that he wanted to make sure we had a tight block plan for *New Phyrexia*. From time to time, he'd pull me into his office and ask me how the block plan was coming. I was struggling because I wasn't quite sure what story we were supposed to be telling. Meanwhile, I kept having team members coming to me wanting to see Phyrexia defeating Mirrodin. While I was trying hard to complete my assigned task, I agreed with them that we were missing out on what seemed like a cool story.
 
@@ -168,7 +168,7 @@ The reason I felt faction percentages were so important was that I was trying ha
 
 ![](https://i.ormos.uk/68/ae/68aed95b2b2b7bf893843a47961c2d1da92a50eb7d0638061faaf4b5369e2ff0.jpg)  
 
-As I explained during my first *Mirrodin Besieged* preview column ([Under Besiege, Part 1](https://web.archive.org/web/20110404000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/126)), the idea of watermarks came up during *Mirrodin Besieged* design. While everyone felt we needed some watermarks, I was firmly in the camp that almost everything (save basic lands and planeswalkers) needed them. Without the watermarks, I argued, it would be almost impossible to see the percentages in each set. I wanted the public to get that 80%-20% became 50%-50%, which became closer to 10%-90%.
+As I explained during my first *Mirrodin Besieged* preview column ([Under Besiege, Part 1](/en/articles/makingmagic/2011/01-17-under-besiege-part-1)), the idea of watermarks came up during *Mirrodin Besieged* design. While everyone felt we needed some watermarks, I was firmly in the camp that almost everything (save basic lands and planeswalkers) needed them. Without the watermarks, I argued, it would be almost impossible to see the percentages in each set. I wanted the public to get that 80%-20% became 50%-50%, which became closer to 10%-90%.
 
 Without strong messaging, it would be very easy to miss something as nebulous as faction percentages. That's why I pushed so hard for the watermarks and made sure everyone made a point of it when talking about *Scars of Mirrodin* on the website.
 

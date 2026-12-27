@@ -55,7 +55,7 @@ render_recovery: []
 ---
 By now you've seen some of the new *Eighth Edition* card art, and may have noticed that some of the "new" illustrations bear likeness to their cards' original art. This was indeed intentional. Commissioning "homage" artwork allows us to update illustrations while at the same time recognizing the game's illustrious past.
 
-You've already seen side-by-side comparisons of old and new [Skull of Orm](https://web.archive.org/web/20030729000000/http://archive.wizards.com/default.asp?x=mtgcom/8erollout/thedark) and [Savannah Lions](https://web.archive.org/web/20030729000000/http://archive.wizards.com/default.asp?x=mtgcom/8erollout/alpha) artwork from the *Eighth Edition* Rollout; here are four more *Eighth Edition* cards with art that pays tribute to the old school.
+You've already seen side-by-side comparisons of old and new [Skull of Orm](/en/articles/eighthedition/2003/06-25-eighth-edition-rollout-the-dark) and [Savannah Lions](/en/articles/eighthedition/2003/06-27-eighth-edition-rollout-alpha) artwork from the *Eighth Edition* Rollout; here are four more *Eighth Edition* cards with art that pays tribute to the old school.
 
 ### Blood Moon
 

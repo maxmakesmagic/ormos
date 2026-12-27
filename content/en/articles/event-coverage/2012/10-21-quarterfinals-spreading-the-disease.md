@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Eduardo Sajgalik (White-Blue Control) vs. Lee Shi Tian (Scapeshift)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
+[Eduardo Sajgalik (White-Blue Control) vs. Lee Shi Tian (Scapeshift)](/en/events/2012/ptrtr12/quarterfinals-washing-the-world-away)
 
 ## Kelvin Chew (Infect) vs. Yuuya Watanabe (Jund)
 
-[David Ochoa (Jund) vs. Yuuya Watanabe (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf1)
+[David Ochoa (Jund) vs. Yuuya Watanabe (Jund)](/en/events/2012/ptrtr12/semifinals-battering-the-mirror)
 
 * * *
 

@@ -63,7 +63,7 @@ render_recovery: []
 ---
 mtg\_tcg\_products\_slider\_regionalized
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN_RTR_BuyABox.jpg)](https://web.archive.org/web/20080812000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/events/rtrbuyabox) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN_RTR_BuyABox.jpg)](/en/articles/event-coverage/2012/10-02-return-to-ravnica-buy-a-box-promotion) 
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/tcg/products/slider/en_setinfo_rtr.jpg)](https://web.archive.org/web/20080812000000/https://magic.wizards.com/en/node/703956) 
 

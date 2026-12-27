@@ -95,8 +95,8 @@ render_recovery: []
 
 **Earlier installments of the Hall of Fame:**
 
-*   [Part 1: Introduction, White & Blue](https://web.archive.org/web/20031015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa90)
-*   [Part 2: Black, Red & Land](https://web.archive.org/web/20031015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa92)
+*   [Part 1: Introduction, White & Blue](/en/articles/seriousfun/2003/09-23-the-hall-monitor-returns)
+*   [Part 2: Black, Red & Land](/en/articles/seriousfun/2003/10-07-multiplayer-hall-of-fame-part-2)
 
 **For those of you who just want the Cliff Notes:**
 

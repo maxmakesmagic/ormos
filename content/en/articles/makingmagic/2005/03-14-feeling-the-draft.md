@@ -87,7 +87,7 @@ It's time to let you in on a little secret. Designers don't tend to design cards
 
 ### Themes
 
-Design tends to move from big to small so I figured that would be a logical order to look at how general design lends itself towards drafting. As such, I'm beginning with the theme. Ever since *Invasion* block, **Magic** design has woven a theme into every block. Themes do a number of interesting things for the block. A theme gives a block flavor, an identity, a focus, and a reason to explore niche design areas that might go otherwise unexplored. (I spent another column called “[Lions, Tigers and Bears](https://web.archive.org/web/20050314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr55)” talking about why R&D does themes if you'd like to read more on this topic.) Most importantly, (well important for this column anyway) themes aid in making draft more interesting.
+Design tends to move from big to small so I figured that would be a logical order to look at how general design lends itself towards drafting. As such, I'm beginning with the theme. Ever since *Invasion* block, **Magic** design has woven a theme into every block. Themes do a number of interesting things for the block. A theme gives a block flavor, an identity, a focus, and a reason to explore niche design areas that might go otherwise unexplored. (I spent another column called “[Lions, Tigers and Bears](/en/articles/makingmagic/2003/01-20-lions-and-tigers-and-bears)” talking about why R&D does themes if you'd like to read more on this topic.) Most importantly, (well important for this column anyway) themes aid in making draft more interesting.
 
 Why is that? Because themes shift the environment. Drafting is not about just looking at individual card quality. It is about understanding how the cards interrelate. It's the themes that change this card interaction from year to year. As an example, let's look at how the themes of the last five blocks impacted draft:
 
@@ -99,7 +99,7 @@ Why is that? Because themes shift the environment. Drafting is not about just lo
 
 ![](https://i.ormos.uk/53/12/5312ffae830f21e9a4afa3c7718c5f67063035a467ec4b780ce5e346a88b46fc.jpg)
 
-***Onslaught* Block** – *Onslaught* was about tribal (aka creature races). The block took a seemingly insignificant part of creatures and turned up its importance. All of a sudden, a creature's type, something you often might not even have noticed, would influence you to draft a card. This block broke the paradigm of what elements of a card mattered. In addition, it drove home the power of drafting a [linear](https://web.archive.org/web/20050314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr92) theme. When a theme specifically calls out a certain subset of the cards, drafters are encouraged to draft accordingly. 
+***Onslaught* Block** – *Onslaught* was about tribal (aka creature races). The block took a seemingly insignificant part of creatures and turned up its importance. All of a sudden, a creature's type, something you often might not even have noticed, would influence you to draft a card. This block broke the paradigm of what elements of a card mattered. In addition, it drove home the power of drafting a [linear](/en/articles/makingmagic/2003/10-06-come-together) theme. When a theme specifically calls out a certain subset of the cards, drafters are encouraged to draft accordingly. 
 
 ![](https://i.ormos.uk/0d/e3/0de3920ecd1750e527943e9b3444aabd02badce0edb38f56b0c8d69d4e189b64.jpg)
 

@@ -262,4 +262,4 @@ Stark 2, Watanabe 1
 </div>
 </section>
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-10-feature-match-round-3-is-this-really-happening-to-me"><b>Previous Round</b></a></td><td><a href="https://web.archive.org/web/20110210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/fm5"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-10-feature-match-round-3-is-this-really-happening-to-me"><b>Previous Round</b></a></td><td><a href="/en/events/2011/ptpar11/round-5-slaving-away"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>

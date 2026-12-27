@@ -77,9 +77,9 @@ Enjoy...
 
 *   **Magic Online Championship Series (*Shards of Alara* Block Constructed)**
 
-*   [Top 8](https://web.archive.org/web/20090604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season2)
-*   [9th-100th](https://web.archive.org/web/20090604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season2a)
-*   [101st-246th](https://web.archive.org/web/20090604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season2b)
+*   [Top 8](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-top-8-decklists)
+*   [9th-100th](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-decklists)
+*   [101st-246th](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-decklists-2)
 
 *   **Pro Tour–Austin Qualifiers (Standard)**
 

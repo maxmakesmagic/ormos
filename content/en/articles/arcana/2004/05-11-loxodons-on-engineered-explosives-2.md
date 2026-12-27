@@ -69,7 +69,7 @@ First, the **Sunburst** mechanic says, "This card comes into play with a charge 
 
 Second, **Engineered Explosives** allows you to destroy each nonland permanent with converted mana cost equal to the number of charge counters on Engineered Explosives. To represent this, Ron Spears shows two Loxodons bursting into flames while a Soldier stands between unscathed. While you could debate which Loxodon's are exploding, my bet is that they are [Loxodon Mystic](https://web.archive.org/web/20040511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Mystic)s since their casting cost of ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![White mana](/assets/mana/white.svg) fits perfect with a WUBRG deck.
 
-For more information on **Engineered Explosives** read ["A Dirtier Deed?"](https://web.archive.org/web/20040511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa123) by Anthony Alongi.
+For more information on **Engineered Explosives** read ["A Dirtier Deed?"](/en/articles/seriousfun/2004/05-11-a-dirtier-deed) by Anthony Alongi.
 
   
 **Engineered Explosives** by Ron Spears

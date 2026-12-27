@@ -79,7 +79,7 @@ However, the card art still contains a hint of the card's earlier persona. The v
 
 In the sketch, a mysterious face fixes its gaze at the viewer. See how the eyes are highlighted while the rest of the face is in shadow? A reference to [Word of Command](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Word+of+Command).
 
-As [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) took on its new rules text, it gained the split second mechanic, which has a distinctive "jump cut" [visual cue](https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1180) in card art.
+As [Extirpate](https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate) took on its new rules text, it gained the split second mechanic, which has a distinctive "jump cut" [visual cue](/en/articles/arcana/2006/10-09-split-second-visual-cue-2) in card art.
 
 <table><tbody><tr><td>&#10;						<img src="https://i.ormos.uk/90/f5/90f51964945019e41d6758219f2cc42c756a1558b11e393c724abae06a8a1eff.jpg"><i></i></td></tr><tr><td>&#10;						<p><i><a href="https://web.archive.org/web/20070220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extirpate">Extirpate</a> sketch by Jon Foster</i></p>&#10;					</td></tr></tbody></table>
 

@@ -160,6 +160,6 @@ That's not to say [Donate](https://web.archive.org/web/20150527000000/http://gat
 
 While Pustinik was the eventual winner, the Top 8 did feature an appearance from Rob Dougherty, now of the Hall of Fame. However, unlike the loaded Pro Tour prior, Dougherty was the only notable name in that Top 8.
 
-Unlike the following [Grand Prix Las Vegas](https://web.archive.org/web/20150527000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome), the first Grand Prix Las Vegas was decidedly quaint. Almost adorable, by today's standards. And it's virtually lost to the haze of history since.
+Unlike the following [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas), the first Grand Prix Las Vegas was decidedly quaint. Almost adorable, by today's standards. And it's virtually lost to the haze of history since.
 
 This weekend will be anything but. [*Modern Masters* Weekend](https://web.archive.org/web/20150527000000/http://magic.wizards.com/en/game-info/products/card-set-archive/modern-masters-2015-edition) will make *Magic* history.

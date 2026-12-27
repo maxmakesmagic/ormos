@@ -70,4 +70,4 @@ Blue's *Ninth Edition* theme deck is called **Lofty Heights**, and it looks a li
   
 *Ninth Edition theme deck 2 of 5* 
 
-*Ninth Edition*, chock full of [your](https://web.archive.org/web/20050310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) card choices, art decisions and flavor text, releases Summer 2005. Tune in next week for more *Ninth Edition* sneak peeks.
+*Ninth Edition*, chock full of [your](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) card choices, art decisions and flavor text, releases Summer 2005. Tune in next week for more *Ninth Edition* sneak peeks.

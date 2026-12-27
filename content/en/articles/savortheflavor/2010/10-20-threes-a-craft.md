@@ -441,4 +441,4 @@ Not exactly a letter, more of an anecdote, with pics, because it did happen. I w
 
 See you next week!
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](https://web.archive.org/web/20101020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10062010e)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

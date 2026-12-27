@@ -159,7 +159,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20100327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbru10/day1bluecountries): Day 1 Blue Country Breakdown
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-blue-country-breakdown): Day 1 Blue Country Breakdown
       
 *   *by Event Coverage Staff*
 
@@ -167,7 +167,7 @@ render_recovery:
       
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20100327000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbru10/day1greencountries): Day 1 Green Country Breakdown
+    [Info](/en/events/2010/gpbru10/grand-prixbrussels-day-1-green-country-breakdown): Day 1 Green Country Breakdown
       
 *   *by Event Coverage Staff*
 

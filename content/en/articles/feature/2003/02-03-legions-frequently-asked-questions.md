@@ -150,7 +150,7 @@ The official rules for the provoke ability are as follows:
 
 ### Morph
 
-See the [***Onslaught* FAQ**](https://web.archive.org/web/20030203000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/faqonslaught) for information about the morph ability.
+See the [***Onslaught* FAQ**](/en/articles/faq/2002/09-25-onslaught-frequently-asked-questions-2) for information about the morph ability.
 
 ### Morph Triggered Abilities
 

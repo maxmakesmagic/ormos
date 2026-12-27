@@ -133,7 +133,7 @@ I think of the opening hand as a kind of funnel. (Aw yeah, I'm hot on metaphors 
 
 THREE: Other Kinds of Openers
 
-I've talked about how, in flavor terms, [the hand](https://web.archive.org/web/20100818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/16) is your conscious attention, the collection of spells and mana-bonds you have in your short-term memory at a given moment. It's your mental storehouse of spellcraft, the arsenal you have at the tip of your tongue. 
+I've talked about how, in flavor terms, [the hand](/en/articles/savortheflavor/2008/12-10-the-flavor-of-zones) is your conscious attention, the collection of spells and mana-bonds you have in your short-term memory at a given moment. It's your mental storehouse of spellcraft, the arsenal you have at the tip of your tongue. 
 
 The *opening* hand is the first seven items that occur to you when you begin a duel with a planeswalker (or a mass melee with several planeswalkers). That has interesting implications for flavor. 
 
@@ -191,13 +191,13 @@ SEVEN: The Sample Hand Generator
 
 Back in my web developer days, I wrote the [Sample Hand Generator](https://web.archive.org/web/20100818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/294), a little AJAX web app that shows you randomized opening hands from **magicthegathering.com** deck lists. I suggest you take a stroll through the [Daily Decks](https://web.archive.org/web/20100818000000/http://archive.wizards.com/magic/magazine/archive.aspx?tag=dailydeck) archive, and whenever you find a deck that interests you, click the icon in the upper right that looks like this:
 
-[![](https://i.ormos.uk/30/70/3070bc18475a38188e31b2d32b69d0dfc4b0e0e9e8f5c7c531de6776b6c5dc43.jpg)](https://web.archive.org/web/20100818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/deck/518)  
+[![](https://i.ormos.uk/30/70/3070bc18475a38188e31b2d32b69d0dfc4b0e0e9e8f5c7c531de6776b6c5dc43.jpg)](/en/articles/daily-deck/2010/08-18-mono-green)  
 
 Go; click. Generate some opening hands. Draw a few more cards off the top with the "draw card" button. [Explore](https://web.archive.org/web/20100818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore) one of those three hundred million or so possible combinations. Enjoy the feeling of the freshly-fanned opening hand.
 
 Letter(s) of the Week
 
-I got an entertaining number of cuss-outs about [Sorcerer's Strongbox](https://web.archive.org/web/20100818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerer%27s+Strongbox), as I revealed [last week](https://web.archive.org/web/20100818000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/103) that it was my design and invited scorn for those who had missed flips or disliked coin-flipping cards. A representative sample:
+I got an entertaining number of cuss-outs about [Sorcerer's Strongbox](https://web.archive.org/web/20100818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerer%27s+Strongbox), as I revealed [last week](/en/articles/savortheflavor/2010/08-11-m11-from-the-inside) that it was my design and invited scorn for those who had missed flips or disliked coin-flipping cards. A representative sample:
 
 > YOU are the one responsible for [Sorcerer's Strongbox](https://web.archive.org/web/20100818000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sorcerer%27s+Strongbox)??? Curse your name for the eternities!! There should be NO coin flipping in **Magic**! This isn't \[a card game for kids\]. Curse you!  
 >  Flip a coin: Heads, you win the game, Tails you lose the game. NOT FUN  

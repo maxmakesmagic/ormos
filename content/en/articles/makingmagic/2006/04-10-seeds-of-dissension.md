@@ -105,7 +105,7 @@ So what does *Dissension* have in store for all of you? Lots of goodies my frien
 
 ### Guild Me Up Buttercup
 
-Often times the first few weeks of a design are spent figuring the essence of what the set is going to be about. Not so much for *Dissension*. Day one we knew the job ahead of us – design cards for the last three guilds. They each needed a keyword mechanic, a basic strategy, some neat multicolor interactions and a few staples (you know a Signet, a Dual Land, etc.) In addition, we were given one more goal. We wanted the third set to have a little something extra; a little surprise to end the block with a bang. That, however, is a story for next week. (Hint – check out [this arcana](https://web.archive.org/web/20060410000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1045) if you just can't wait a whole week – next week I'll explain how it happened.) Which leads us back to the guilds.
+Often times the first few weeks of a design are spent figuring the essence of what the set is going to be about. Not so much for *Dissension*. Day one we knew the job ahead of us – design cards for the last three guilds. They each needed a keyword mechanic, a basic strategy, some neat multicolor interactions and a few staples (you know a Signet, a Dual Land, etc.) In addition, we were given one more goal. We wanted the third set to have a little something extra; a little surprise to end the block with a bang. That, however, is a story for next week. (Hint – check out [this arcana](/en/articles/arcana/2006/03-29-a-special-dissension-preview) if you just can't wait a whole week – next week I'll explain how it happened.) Which leads us back to the guilds.
 
 ### Off the Rakdos
 

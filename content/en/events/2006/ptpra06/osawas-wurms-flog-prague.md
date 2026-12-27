@@ -75,7 +75,7 @@ render_recovery:
 
 Four hundred and fifteen Pro Magic players descended on Pro Tour-Prague with drafting on the brain. Seeing as it was the debut of *Dissension*, there may have been that many unique draft strategies too.
 
-[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](https://web.archive.org/web/20130625094229/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home)
+[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](/en/articles/uncategorised/undated/magic-podcast)
 
 With other players working complex theories on mana-fixing via bounce lands and signets to maximize the shininess of *Ravnica*'s gold cards, Japan's Takuya Osawa played it cool and drafted a tried-and-true archetype of huge creatures and removal, spicing it up with the new Graft ability that came with the introduction of *Dissension*. Osawa's recipe couldn't have been any hotter, cooking up a win in the finals over Germany's Aaron Brackmann. The 21-year-old Japanese player dropped just one game all day, and the win marked the first for a Japanese player outside their own country.
 

@@ -97,7 +97,7 @@ In case anyone's unaware, "Eulalia" was a battle cry popularized by the series. 
 
 Battle cries can be heard all over the battlefields of Mirrodin nowadays. With the evil and oily Phyrexians invading, Mirrans everywhere have joined together and sounded their barbaric yawp. (No words on whether it has reached the roofs of Mirrodin ... I'll double-check my Cloudposts.)
 
-Battle cry, as Mark Rosewater pointed out in his Monday [column](https://web.archive.org/web/20110210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/129), is merely one of many combat-oriented mechanics created over the years. Combat, being a fairly steadfast aspect of **Magic** from the get-go, naturally inspiring a lot of interesting mechanics, each with their own identity. To see what I mean, juxtapose battle cry with exalted, the most recent block exclusive combat mechanic that comes to mind. Both abilities are powerful in their own way: One likes a ton of creatures attacking, and the other prefers a ton of exalted creatures, but just one attacking. 
+Battle cry, as Mark Rosewater pointed out in his Monday [column](/en/articles/makingmagic/2011/02-07-fight-club-part-1), is merely one of many combat-oriented mechanics created over the years. Combat, being a fairly steadfast aspect of **Magic** from the get-go, naturally inspiring a lot of interesting mechanics, each with their own identity. To see what I mean, juxtapose battle cry with exalted, the most recent block exclusive combat mechanic that comes to mind. Both abilities are powerful in their own way: One likes a ton of creatures attacking, and the other prefers a ton of exalted creatures, but just one attacking. 
 
 But exalted was so 2008. Let's get into the thick of the Mirran forces! 
 

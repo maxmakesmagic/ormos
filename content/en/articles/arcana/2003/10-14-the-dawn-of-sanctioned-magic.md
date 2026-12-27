@@ -77,7 +77,7 @@ archive_source:
   sha256: 186aae5ed5644a1172f6dca69faa0fbe38279063f0e8f03409bd343f35a7235d
 render_recovery: []
 ---
-Some of the latest news in tournament-level **Magic**, as Daniel Stahl reported [last week](https://web.archive.org/web/20031014000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/181), is that MagicTheGathering.com will soon include a section for tournament-level **Magic** strategy and event coverage. Today we take a look at some of the *oldest* news in tournament history: **Magic**'s first sanctioned tournament.
+Some of the latest news in tournament-level **Magic**, as Daniel Stahl reported [last week](/en/articles/feature/2003/10-08-the-future-of-magicthegathering-com), is that MagicTheGathering.com will soon include a section for tournament-level **Magic** strategy and event coverage. Today we take a look at some of the *oldest* news in tournament history: **Magic**'s first sanctioned tournament.
 
 The first **Magic: The Gathering** tournament sanctioned by the DCI took place at Gen Con 1993. Not many records of that tournament are still around, but we still have a play-by-play record of the last duel. In the following transcript, Rick Townsend, running a defensive green-white deck, faces off against Alex Parrish's aggressive red-black. (It's important to note that, as mentioned in a past [Magic Arcana](/en/articles/arcana/2002/02-25-alpha-oops-ii), [Orcish Oriflamme](https://web.archive.org/web/20031014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orcish+Oriflamme) was misprinted in Alpha with a mana cost of ![1 generic mana](/assets/mana/colorless1.svg)![Red mana](/assets/mana/red.svg).) 
 

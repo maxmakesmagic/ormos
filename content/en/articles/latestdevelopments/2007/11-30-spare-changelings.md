@@ -101,7 +101,7 @@ archive_source:
   sha256: 82ce05579cfa253f7b5f10b65bd387c2c16cd058fd6f2e6ed6b748a8f80c773e
 render_recovery: []
 ---
-hanksgiving replaced my article during last Friday's Changeling Week with plates of delicious turkey. And [the week before that](https://web.archive.org/web/20071130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl11) I swapped writing Latest Developments with writing the [Feature Article on Elves vs. Goblins](https://web.archive.org/web/20071130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/432) instead. But I couldn't let all those little Brushwagg Hippo Dreadnoughts wriggle away without attention just because Thanksgiving fell on Changeling Week. So today I'm going to take you through the ways we developed the twenty Mercenary Hellion Wraiths handed off from the *Lorwyn* design team into the nineteen Graveborn Kraken Assassins we published. The changes we made fall into four main categories: basic changeling creatures, changeling spells, champion changelings, and the changeling rares.
+hanksgiving replaced my article during last Friday's Changeling Week with plates of delicious turkey. And [the week before that](/en/articles/latestdevelopments/2007/11-16-your-wish-is-my-command) I swapped writing Latest Developments with writing the [Feature Article on Elves vs. Goblins](/en/articles/feature/2007/11-19-pointy-ears-vs-pointy-teeth) instead. But I couldn't let all those little Brushwagg Hippo Dreadnoughts wriggle away without attention just because Thanksgiving fell on Changeling Week. So today I'm going to take you through the ways we developed the twenty Mercenary Hellion Wraiths handed off from the *Lorwyn* design team into the nineteen Graveborn Kraken Assassins we published. The changes we made fall into four main categories: basic changeling creatures, changeling spells, champion changelings, and the changeling rares.
 
 ### Friends with Benefits
 
@@ -243,7 +243,7 @@ All the other "champion a \[specific tribe\]" cards always championed their own 
 
 <table><tbody><tr><td>&#10;			<blockquote>&#10;			<div>RW03_PEA<br>&#10;			Saintly Changeling<br>&#10;			1WW<br>&#10;			Creature - Changling<br>&#10;			1/1<br>&#10;			Changeling (This card has all creature types, even when it isn't in play.)<br>&#10;			W: CARDNAME gets +1/+0 or +0/+1 until end of turn.<br>&#10;			1WW: Until end of turn, the power and toughness of all creatures in play becomes the power and toughness of CARDNAME.</div>&#10;			</blockquote>&#10;			</td>&#10;			<td><img alt="Mirror_Entity" src="https://i.ormos.uk/47/f3/47f3c92a3702eae9cb33de742b431e040dca618fec2e3c2943203718b14e4f65.jpg"></td>&#10;		</tr></tbody></table>
 
-Mark Rosewater weaves a fine tale of [Mirror Entity](https://web.archive.org/web/20071130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) in his [preview](https://web.archive.org/web/20071130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr298) for the card. Suffice it to say that the one we published is more powerful than the original design you see here.
+Mark Rosewater weaves a fine tale of [Mirror Entity](https://web.archive.org/web/20071130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) in his [preview](/en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team) for the card. Suffice it to say that the one we published is more powerful than the original design you see here.
 
 > RU03\_PEA  
 >  Changeling Doppelganger  

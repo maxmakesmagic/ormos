@@ -443,7 +443,7 @@ Green's already got some of the best creatures in the game, so why not make them
 
 ![](https://i.ormos.uk/ac/7f/ac7f1930892ca4a289a4d7594443f377cb6865414680e2ff241f3e5d1a499988.jpg)
 
-Some of you may have seen Wizards of the Coast employees and contract workers using the Birds of Paradise avatar. Now it's going to be available to all of you! The [full details are here](https://web.archive.org/web/20050428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article042705), but the short version is this: Wizards will be holding Vanguard Release events May 5-11, 2005. *All participants will receive a Birds of Paradise Avatar* (yeah, that's the really awesome news)! Formats for the Release events will be Standard, Extended, and CHK Block Constructed (all with Vanguard). There will be a Vanguard Release event Championship, prizes to be announced soon.
+Some of you may have seen Wizards of the Coast employees and contract workers using the Birds of Paradise avatar. Now it's going to be available to all of you! The [full details are here](/en/articles/magiconline/2005/04-28-vanguard-release-events), but the short version is this: Wizards will be holding Vanguard Release events May 5-11, 2005. *All participants will receive a Birds of Paradise Avatar* (yeah, that's the really awesome news)! Formats for the Release events will be Standard, Extended, and CHK Block Constructed (all with Vanguard). There will be a Vanguard Release event Championship, prizes to be announced soon.
 
 So what does the Birds ability do? It's not hard to guess!
 
@@ -508,7 +508,7 @@ Paul Sottosanti, Devin Low, and John Carter were the team that developed Vanguar
 
 “Before I get into the descriptions for this final week, I'd like to call out the people who helped with Vanguard in one way or another.
 
-“First and foremost is ***Magic** Online* programmer [Rachel Reynolds](https://web.archive.org/web/20050428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm68) . The idea of Online Vanguard had been floating around for years, but only when Rachel committed to coding it did the process actually begin. She came to R&D and asked for abilities, which led to the formation of the team of Devin, John, and I and the eventual creation and costing of all the avatars.
+“First and foremost is ***Magic** Online* programmer [Rachel Reynolds](/en/articles/intotheaether/2004/10-05-men-vedalken-and-rachelr) . The idea of Online Vanguard had been floating around for years, but only when Rachel committed to coding it did the process actually begin. She came to R&D and asked for abilities, which led to the formation of the team of Devin, John, and I and the eventual creation and costing of all the avatars.
 
 “Not only was Rachel responsible for getting this whole process rolling, but she also coded each of the abilities, put up with R&D's frequent requests for changes, and hosted a test server so that we could all playtest to our heart's content. In fact, she finished the coding early enough that we were able to do all of our testing online. She's also behind all of the client work that displays your avatar during gameplay and the ability to add an avatar to your deck so that you can play Vanguard in the first place.
 

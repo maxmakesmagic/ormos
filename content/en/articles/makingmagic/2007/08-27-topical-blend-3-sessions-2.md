@@ -93,4 +93,4 @@ Next is the non-**Magic** poll:
 
 Okay, we have The Top Ten Coolest Creatures in **Magic** and **Dungeons & Dragons**. I'll admit I was a little upset when I first saw the results because I felt the two topics were a little too easy to combine. After all, "The Top Ten Coolest **Magic** Creatures Inspired by **Dungeons & Dragons**" is more than worthy as a topic of a column, but the reason I do Topical Blends is to stretch myself as a writer. As such, I decided to try a much less obvious path to connect the two. I hope you like it.
 
-[Click here](https://web.archive.org/web/20070827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr294a) for Topical Blend #3: Sessions.
+[Click here](/en/articles/makingmagic/2007/08-27-topical-blend-3-sessions) for Topical Blend #3: Sessions.

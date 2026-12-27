@@ -55,7 +55,7 @@ Going into the 2013 **Magic Online** Community Cup, the hopes of the entire **Ma
 
 The 2013 Community Team did the **Magic Online** Community proud, earning not only bragging rights, but also granting every **Magic Online** player who logged in between Friday, August 30, at 10 a.m. PDT and Saturday, August 31, at 7 p.m. PDT, during the Community Cup a premium foil [Sliver Queen](https://web.archive.org/web/20220703005741/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) promo and a [Rakdos Cackler](https://web.archive.org/web/20220703005741/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Cackler) FNM promo.
 
-*   [**Walking the Planes: "He's Not That Good Anymore"**](https://web.archive.org/web/20220703005741/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/264b)
+*   [**Walking the Planes: "He's Not That Good Anymore"**](/en/articles/feature/2013/09-13-walking-the-planes-hes-not-that-good-anymore)
 *   [**Complete Ironroot Chef Judgment**](http://www.youtube.com/watch?v=UiyMsFcCbTk)
 *   [**Follow the #mtgocc conversation on Twitter**](https://twitter.com/search?q=%23mtgocc)
 
@@ -207,13 +207,13 @@ Follow live streaming video coverage of the **Magic Online** Community Cup at [t
 
 *   *by Sean Gibbons*
 
-    [Profiles](https://web.archive.org/web/20220703005741/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/259d):
+    [Profiles](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats):
 
     Community Team
 
 *   *by Sean Gibbons*
 
-    [Profiles](https://web.archive.org/web/20220703005741/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/261b):
+    [Profiles](/en/articles/magiconline/2013/08-20-wizards-team-announcement):
 
     Wizards Team
 

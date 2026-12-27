@@ -64,7 +64,7 @@ Today's Magic Arcana is a special two-part *Invasion* Week treat.
 
 First, you'll get to use the Draft Viewer to step through an *Invasion-Invasion-Planeshift* Top 8 booster draft from [Pro Tour Barcelona 2001](https://web.archive.org/web/20050810000000/http://archive.wizards.com/sideboard/event.asp?event=PTBAR01).
 
-Second and even better, we introduce a new Draft Viewer feature: play-by-play comments. You'll get to read the analysis of [Hall of Fame inductee](https://web.archive.org/web/20050810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/276) Alan Comer on his own play in that Top 8. He'll reveal his strategies, the ups and downs of the draft, and individual card analyses as you step through his picks on his way to a twenty thousand dollar second place finish (with Kai Budde at first).
+Second and even better, we introduce a new Draft Viewer feature: play-by-play comments. You'll get to read the analysis of [Hall of Fame inductee](/en/articles/feature/2005/08-01-the-first-class) Alan Comer on his own play in that Top 8. He'll reveal his strategies, the ups and downs of the draft, and individual card analyses as you step through his picks on his way to a twenty thousand dollar second place finish (with Kai Budde at first).
 
 Here Alan sets up the draft with some background information. Below is the link to view his (and the other seven players') draft picks.
 

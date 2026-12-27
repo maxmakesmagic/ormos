@@ -85,7 +85,7 @@ archive_source:
   sha256: 1f0d1ee7349e29d55650ffab698b3115249360c580fd85ca6a254e876dfa5c7e
 render_recovery: []
 ---
-It turns out that there are more stories coming out of WotC's move across the street than just [a giant Dragon stopping traffic](https://web.archive.org/web/20051026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/928). While I was helping to pack up R&D, I emptied out a filing cabinet in Richard Garfield's old office (now an R&D conference room known as "The Danger Room"). It looked as if the cabinet had been moved intact from Wizards' last move ten years ago. Inside I found a bunch of old folders. The bottom of which was cryptically titled "Rock & Roll". Curious, I blew the dust off the file and peeked inside. I had no idea what I was about to uncover.
+It turns out that there are more stories coming out of WotC's move across the street than just [a giant Dragon stopping traffic](/en/articles/arcana/2005/10-17-the-wotc-dragon-moves). While I was helping to pack up R&D, I emptied out a filing cabinet in Richard Garfield's old office (now an R&D conference room known as "The Danger Room"). It looked as if the cabinet had been moved intact from Wizards' last move ten years ago. Inside I found a bunch of old folders. The bottom of which was cryptically titled "Rock & Roll". Curious, I blew the dust off the file and peeked inside. I had no idea what I was about to uncover.
 
 I've worked in R&D for over five years, so I had heard the rumor. Rosewater's been spouting off about it for years, but like many things he says no one believed him. But as I began to read through the file I started seeing words like "Kjeldoran" and "Wiitigo", I realized that I might have just uncovered one of the great unsolved mysteries of R&D. Yes, in my hand was the lost *Ice Age* expansion!
 
@@ -119,7 +119,7 @@ The set is now well into its development cycle so we're not only ready to [annou
 **Q.** **Will there be a prerelease?**  
 **A.** Yes -- the prerelease will be on July 8-9. In addition, there will also be release events held at stores all over the world on July 22-23.
 
-**Q.** **Is this why the [*Dissension* release date](https://web.archive.org/web/20051026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/934) is a month earlier than it "normally" would be?**  
+**Q.** **Is this why the [*Dissension* release date](/en/articles/arcana/2005/10-25-dissension-fact-sheet-2) is a month earlier than it "normally" would be?**  
 **A.** Yes.
 
 **Q. What languages will it be available in?**  

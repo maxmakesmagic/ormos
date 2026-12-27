@@ -89,7 +89,7 @@ Don't worry, I'll wait for you to finish going through it.
 
 ![](https://i.ormos.uk/d9/f4/d9f4b3bfb912bba194a8e172648df290ef0309ad4e4aed77378993cd4225854e.gif)  
 
-Done looking at the set? Great! I've got a little bit more supplemental reading for you: [Tim Willoughby's *Dark Ascension* Prerelease Primer](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179), an article which should get you up to speed with everything you need to know about the new mechanics in *Dark Ascension*, a refresher on the basics of how to build a sealed deck, and information about how you might become a zombie this weekend.
+Done looking at the set? Great! I've got a little bit more supplemental reading for you: [Tim Willoughby's *Dark Ascension* Prerelease Primer](/en/articles/feature/2012/01-23-dark-ascension-prerelease-primer), an article which should get you up to speed with everything you need to know about the new mechanics in *Dark Ascension*, a refresher on the basics of how to build a sealed deck, and information about how you might become a zombie this weekend.
 
 Building a Sealed Deck
 
@@ -97,7 +97,7 @@ Building a Sealed Deck
 
 Thought Scour | Art by [David Rapoza](https://web.archive.org/web/20120124000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22David+Rapoza%22%5D)
 
-Is this weekend's *Dark Ascension* Prerelease going to be your first time playing Sealed Deck? Haven't played Sealed Deck in a couple of years, and you're worried about shaking off the rust? Well don't worry, because I've got a two-article crash course to get you caught up to speed. First off, you should read [Jeff Cunningham's guide to building your first Sealed Deck](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/14), then once you've got a good grasp on the fundamentals, you should check out [this (early) article](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ss2) of mine for help understanding how to evaluate your colors. 
+Is this weekend's *Dark Ascension* Prerelease going to be your first time playing Sealed Deck? Haven't played Sealed Deck in a couple of years, and you're worried about shaking off the rust? Well don't worry, because I've got a two-article crash course to get you caught up to speed. First off, you should read [Jeff Cunningham's guide to building your first Sealed Deck](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/14), then once you've got a good grasp on the fundamentals, you should check out [this (early) article](/en/articles/limitedinformation/2008/04-15-diving-back-into-sealed) of mine for help understanding how to evaluate your colors. 
 
 Here are some additional thoughts to consider.
 

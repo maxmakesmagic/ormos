@@ -101,7 +101,7 @@ And that’s a wrap. After fourteen steps, all of you have created your second o
 
 ![](https://i.ormos.uk/5e/b4/5eb47173845bff7a67cff5f014744c76a05a2a83251e54d64159ed434087e016.jpg)
 
-As I did with the first “[You Make the Card](https://web.archive.org/web/20031118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/109)”, I like to end the process by walking through how we got here.
+As I did with the first “[You Make the Card](/en/articles/youmakethecard/2002/12-06-you-make-the-card-wrapup)”, I like to end the process by walking through how we got here.
 
 ### Step 1
 

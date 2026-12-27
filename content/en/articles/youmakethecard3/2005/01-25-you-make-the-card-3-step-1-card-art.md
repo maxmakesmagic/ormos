@@ -63,7 +63,7 @@ archive_source:
   sha256: 01da2c0d144bcfd4af5debc1b6f40604958eeaea6c86b993f4df87b225caac22
 render_recovery: []
 ---
-Several months ago, I [announced](https://web.archive.org/web/20050125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/236) the start of You Make the Card #3. The twist this time was that we were going to begin by allowing the audience to vote on a piece of art. And not just any piece of art but one created by the audience. Once that vote was finished, we would then design the card top down using the chosen art as inspiration.
+Several months ago, I [announced](/en/articles/feature/2004/10-25-the-top-ten-things-you-dont-know-about-you-make-the-card-3) the start of You Make the Card #3. The twist this time was that we were going to begin by allowing the audience to vote on a piece of art. And not just any piece of art but one created by the audience. Once that vote was finished, we would then design the card top down using the chosen art as inspiration.
 
 For those unfamiliar with this feature, let me quickly explain. We are going to let all of you, the **magicrhegathering.com** readers, design a **Magic** card. Each step we will give you decisions and let you vote. The outcome of each vote will determine what step we take next.
 

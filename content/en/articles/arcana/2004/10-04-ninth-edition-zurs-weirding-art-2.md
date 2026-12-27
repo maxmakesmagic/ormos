@@ -61,7 +61,7 @@ archive_source:
   sha256: 4433f45bd1f527a68f1690a1cf612a831705e9d53f0b24347a830a4e28e9a91e
 render_recovery: []
 ---
-You chose rk post's sketch for [Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) during the [Selecting *Ninth Edition*](https://web.archive.org/web/20041004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) promotion. How'd you like to see the fruits of rk's labor?
+You chose rk post's sketch for [Zur's Weirding](https://web.archive.org/web/20041004000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. How'd you like to see the fruits of rk's labor?
 
 First, the sketch again:
 

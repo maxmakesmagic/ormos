@@ -218,7 +218,7 @@ In the story, when Volrath (through henchman Greven *il*-Vec) captures the Legac
 
 The card says "Sliver Queen counts as a Sliver" on it because, at the time, creatures could only have one creature type and legend was a creature type and not yet the supertype legendary. Trample got removed during development because it proved a little too much. Also, the goal of the [Sliver Queen](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) was not to beat down with her but to make lots and lots of Slivers.
 
-The [Sliver Queen](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) went on to become an all-time fan favorite and has inspired numerous other five-colored Sliver lords. For more on the history of the Slivers, you can read my article from Sliver Week ("[Sliver Me Timbers](https://web.archive.org/web/20150217000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr114)" from all the way back in 2004).
+The [Sliver Queen](https://web.archive.org/web/20150217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen) went on to become an all-time fan favorite and has inspired numerous other five-colored Sliver lords. For more on the history of the Slivers, you can read my article from Sliver Week ("[Sliver Me Timbers](/en/articles/makingmagic/2004/03-08-sliver-me-timbers)" from all the way back in 2004).
 
 ![](http://media.wizards.com/2015/images/daily/cardart_solkanartheswampking.jpg)
 

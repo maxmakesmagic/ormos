@@ -52,7 +52,7 @@ Catch up on all the action from previous days at the **Magic** Invitational.
 
     *by Rich Hagon*
 
-*   [Decklists](https://web.archive.org/web/20071021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi07/vintagedecklists): Vintage
+*   [Decklists](/en/events/2007/mi07/vintage-decklists): Vintage
 
     *by Event Coverage Staff*
 
@@ -88,7 +88,7 @@ Catch up on all the action from previous days at the **Magic** Invitational.
 
     *by Tim Willoughby*
 
-*   [Decklists](https://web.archive.org/web/20071021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi07/cyostandarddecklists): Choose Your Own Standard
+*   [Decklists](/en/events/2007/mi07/choose-your-own-standard-decklists): Choose Your Own Standard
 
     *by Event Coverage Staff*
 

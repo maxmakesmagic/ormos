@@ -92,7 +92,7 @@ As the only organized play person at Wizards of the Coast, I get a letter or two
 
 What is 'What If?' Week?  
   
-It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr268), explain the premise up-front; others, like Kelly Digges' [feature article](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, like Kelly Digges' [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
 
 ### February 27, 2007
 
@@ -117,7 +117,7 @@ Hopefully, one of these opportunities calls to you. Good luck, and remember that
 
 What is 'What If?' Week?  
   
-It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr268), explain the premise up-front; others, like Kelly Digges' [feature article](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, like Kelly Digges' [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
 
 ### February 26, 2007
 
@@ -132,7 +132,7 @@ You're absolutely right, Bill – it was a big risk. Richard didn't have any sor
 
 What is 'What If?' Week?  
   
-It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr268), explain the premise up-front; others, like Kelly Digges' [feature article](https://web.archive.org/web/20070201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
+It's "What If?" Week here on **magicthegathering.com**, and in the spirit of *Planar Chaos*, we're presenting you with a variety of "What If?" alternate reality scenarios. Some of them, like [Mark Rosewater's column](/en/articles/makingmagic/2007/02-26-nights-of-the-round-table), explain the premise up-front; others, like Kelly Digges' [feature article](/en/articles/feature/2007/02-26-space-academy-lesson-one), encourage you to figure out the "What If?" on your own. Ask Wizards and Card of the Day are in on the fun as well, containing implied "What If?" questions, but Arcana is "normal" – we didn't feel alternate reality scenarios would play well in that format. Thanks for reading, and enjoy "What If?" Week!
 
   
 

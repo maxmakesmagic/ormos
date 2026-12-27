@@ -87,7 +87,7 @@ Welcome to Worlds Week! That's Worlds as in the **Magic: The Gathering** World C
 
 I decided for today's column that I would look back to the first fifteen Worlds and share memories from each of them. Note that some of my Worlds memories have nothing to do with the competition itself but with other things that happened at the event.
 
-[**1994 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226)  
+[**1994 World Championships**](/en/articles/feature/2004/08-23-magics-first-world-championships)  
 **Location:** Milwaukee, United States  
 **Champion:** Zak Dolan  
 **Champion's Home Country:** United States  
@@ -99,9 +99,9 @@ I decided for today's column that I would look back to the first fifteen Worlds 
 
 *Mark Rosewater keeps careful track of everything Zak Dolan does.*
 
-Back in November of 2005 I wrote an article ([A Different Worlds](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mr204)) all about the very first World Championship, one I actually played in and covered as a journalist. As that column covered it pretty well, I don't see a need to repeat myself. Feel free to hit the link to read all about it.
+Back in November of 2005 I wrote an article ([A Different Worlds](/en/articles/makingmagic/2005/11-28-a-different-worlds)) all about the very first World Championship, one I actually played in and covered as a journalist. As that column covered it pretty well, I don't see a need to repeat myself. Feel free to hit the link to read all about it.
 
-[**1995 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/26)  
+[**1995 World Championships**](/en/articles/feature/2009/02-16-1995-world-championships)  
 **Location:** Seattle, United States  
 **Champion:** Alexander Blumke  
 **Champion's Home Country:** Switzerland  
@@ -217,7 +217,7 @@ Trivia question: What **Magic** title has been held by more members of Ramp;D th
 
 Worlds returns to North America, but this time to the country of Canada. I'll be honest, I don't have any great memories from this Worlds. I do remember watching Jon Finkel miss making Top 8 because he lost on his 50/50 [Cursed Scroll](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) pull three times in a row. I remember the Americans pulling out their sixth team win, this time against the Norway team led by future Hall of Famer Nicolai Herzog. Dutch player Tom Van de Logt pulled off a win in a very impressive Top 8 including three (well, three that we know of) future Hall of Famers (Antoine Ruel, Tommi Hovi, and future Ramp;D membe, Mike Turian; somehow Mike didn't manage to be on the winning U.S. team).
 
-[**2002 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds02)  
+[**2002 World Championships**](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage)  
 **Location:** Sydney, Australia  
 **Champion:** Carlos Romao  
 **Champion's Home Country:** Brazil  
@@ -231,7 +231,7 @@ Worlds returns to North America, but this time to the country of Canada. I'll be
 
 This Worlds had all sorts of memorable stories. For starters, for the first time ever, a South American won a Pro Tour, and not just any Pro Tour but a World Championship (it's interesting to note that both Australia and South America had a World Champion before Asia). The team event turned into a nail biter as the Americans, whom everyone had written off, won four straight team matches to force a playoff match against Denmark. The Americans made it to the Finals, but fell to the German team including Kai Budde. It took eight attempts before a non-North American country could take home the team title. And the foremost didgeridoo player in the world played at the opening ceremonies.
 
-[**2003 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds03)  
+[**2003 World Championships**](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship)  
 **Location:** Berlin, Germany  
 **Champion:** Daniel Zink  
 **Champion's Home Country:** Germany  
@@ -285,7 +285,7 @@ But the Japanese didn't win everything. Yes, there was one event there that day 
 
 Aaron quickly won his match while Richard quickly lost his. I was still in Game 1 when I was informed that it was all "up to me." I lost the first game. I had a great draw the second game and won it, although I dragged the game ten or more turns than necessary playing not to lose rather than playing to win. It all came down to the final game. I took a mulligan, trading in a slow seven-card hand for a much faster six-card hand. Aaron told me later that it was an important but subtle mulligan to take.
 
-The third game came down to a single play by my opponent. He was able to go get a creature card out of his deck and chose to get a [Maro](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) even though he didn't yet have the second [Forest](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) to play it. My best guess was that he was going for style points trying to beat me with my namesake. I was able to take advantage of this hiccup to take control of the game and win. As I explained later, I believe that it was a game that literally only I could have won, because if my opponent had simply gotten a creature he could have played right away, my deck would have lost. It was his desire to beat me with [Maro](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) that gave me the opening I needed to win. I don't play competitively much so it was nice to for once to "win one for the team." (For more on this match-up including Aaron's take on it and our deck lists, click [here](https://web.archive.org/web/20091116000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/af97).) 
+The third game came down to a single play by my opponent. He was able to go get a creature card out of his deck and chose to get a [Maro](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) even though he didn't yet have the second [Forest](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) to play it. My best guess was that he was going for style points trying to beat me with my namesake. I was able to take advantage of this hiccup to take control of the game and win. As I explained later, I believe that it was a game that literally only I could have won, because if my opponent had simply gotten a creature he could have played right away, my deck would have lost. It was his desire to beat me with [Maro](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) that gave me the opening I needed to win. I don't play competitively much so it was nice to for once to "win one for the team." (For more on this match-up including Aaron's take on it and our deck lists, click [here](/en/articles/latestdevelopments/2005/12-16-beating-japan-and-pointing-results).) 
 
 [**2006 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds06/welcome)  
 **Location:** Paris, France  
@@ -326,9 +326,9 @@ Fourth card: [Rite of Flame](https://web.archive.org/web/20091116000000/https://
 
 Nassif went on to win the game, but Chapin took the match.
 
-I didn't get to witness this match, though, because I was busy having my personal favorite memory of the event. I don't want to take the space here to spell it all out as I did so very elegantly in a previous column ([Seeing the](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mr310) [Forest](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for the Treefolk). The story involves attacking with a 27,648/27,642 creature and gaining 55,296 life.
+I didn't get to witness this match, though, because I was busy having my personal favorite memory of the event. I don't want to take the space here to spell it all out as I did so very elegantly in a previous column ([Seeing the](/en/articles/makingmagic/2007/12-17-seeing-the-forest-for-the-treefolk) [Forest](https://web.archive.org/web/20091116000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest) for the Treefolk). The story involves attacking with a 27,648/27,642 creature and gaining 55,296 life.
 
-[**2008 World Championships**](https://web.archive.org/web/20091116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome)  
+[**2008 World Championships**](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic)  
 **Location:** Memphis, United States  
 **Champion:** Antti Malin  
 **Champion's Home Country:** Finland  

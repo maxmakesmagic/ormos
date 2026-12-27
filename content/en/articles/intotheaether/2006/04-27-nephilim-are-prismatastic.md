@@ -88,7 +88,7 @@ render_recovery:
 ---
 The other day I was looking over the formats available to ***Magic** Online* players, and realized I had not played a game of Prismatic in quite a while—not since *Ravnica* had been released, in fact! When *Guildpact* brought the cycle of Nephilim, I knew I would someday be compelled to build a Nephilim deck, and what better format to give them a run than Prismatic?
 
-For those unfamiliar with the format, I included some links here ([Prismatic with Comedy Al](/en/articles/intotheaether/2005/08-11-prismatic-with-comedy-al)) and since then Doug Beyer wrote [Prismatic in the Ravnica Era](https://web.archive.org/web/20060427000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/298), which is a fine updated look. The basic rules are this:
+For those unfamiliar with the format, I included some links here ([Prismatic with Comedy Al](/en/articles/intotheaether/2005/08-11-prismatic-with-comedy-al)) and since then Doug Beyer wrote [Prismatic in the Ravnica Era](/en/articles/magiconline/2005/11-28-prismatic-in-the-ravnica-era), which is a fine updated look. The basic rules are this:
 
 ### Deck Construction Rules for Prismatic
 
@@ -590,7 +590,7 @@ Even though I failed to advance, I thought the deck ended up pretty decent. What
 
 ### IntoTheAether Invites YOU (again)!
 
-[Last week](/en/articles/intotheaether/2006/04-20-teaming-up) I touched on the Emperor format and was curious whether there would be interest in holding another Emperor Fun event (like Jay Moldenhauer-Salazar did - see [IntoTheAether Invites YOU](https://web.archive.org/web/20060427000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm64)). Here was the poll I put up and the results:
+[Last week](/en/articles/intotheaether/2006/04-20-teaming-up) I touched on the Emperor format and was curious whether there would be interest in holding another Emperor Fun event (like Jay Moldenhauer-Salazar did - see [IntoTheAether Invites YOU](/en/articles/intotheaether/2004/09-07-intotheaether-invites-you)). Here was the poll I put up and the results:
 
 <table><thead><tr><th colspan="3"><b>Would you be interested in playing 2/2/all Emperor during Days of Emperor Fun?</b></th>&#10;		</tr></thead><tbody><tr><td>Yes</td>&#10;			<td>1479</td>&#10;			<td>73.8%</td>&#10;		</tr><tr><td>No</td>&#10;			<td>524</td>&#10;			<td>26.2%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>2003</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

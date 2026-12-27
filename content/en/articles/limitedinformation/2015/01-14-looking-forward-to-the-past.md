@@ -105,7 +105,7 @@ Cards like this aren't very good. They look fine. They look like the kind of car
 
 As an exercise, let's use two of the tools I've taught you to get a solid evaluation of [Aven Skirmisher](https://web.archive.org/web/20150114000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Skirmisher).
 
-First tool: Check for [B.C.S.M.](https://web.archive.org/web/20150114000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video2) Do you find yourself saying things like, "This card is fine. If I play it turn one, it will probably get in for 4 or more damage. What more could I ask for from a one-drop?"
+First tool: Check for [B.C.S.M.](/en/events/2013/ptgtc13/video-feature-marshall-law-best-case-scenario-mentality) Do you find yourself saying things like, "This card is fine. If I play it turn one, it will probably get in for 4 or more damage. What more could I ask for from a one-drop?"
 
 This is classic B.C.S.M. This scenario only envisions the best case for a card like this. The best case here is one where you have this on turn one all the time. As you know, that's not how *Magic* works. We have revealed a possible weakness here.
 

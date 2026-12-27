@@ -106,7 +106,7 @@ In fact, I could spend an entire article just pointing out the new cards I love 
 *   [The cycle of Temples](https://web.archive.org/web/20131003000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;name=+%5Btemple%5D+%5Bof%5Damp;set=+%5B%22Theros%22%5D) upgrade one of my favorite monocolored lands ([New Benalia](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Benalia)) for a more multicolored world.
 *   As a lover of strange-but-surprisingly-powerful Equipment, [Prowler's Helm](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prowler%27s+Helm) is my new [Trailblazer's Boots](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trailblazer%27s+Boots).
 *   [Burnished Hart](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burnished+Hart) is my preferred style of mana ramping for monocolored decks (putting the lands directly into play).
-*   There's a [killer cool whip](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/rc/264) and a [new spear](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=new+spear) for my white token decks.
+*   There's a [killer cool whip](/en/articles/reconstructed/2013/09-10-cool-whip) and a [new spear](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=new+spear) for my white token decks.
 
 Listing sweet cards isn't as exciting as playing **Magic**, however, particularly in Commander. 
 
@@ -116,7 +116,7 @@ Listing sweet cards isn't as exciting as playing **Magic**, however, particularl
 
 Within the trove of all things new there are always new standouts among the legendary in the set. These new commanders are where many Commander players start their journey. While you may be a grizzled veteran of multiplayer and Commander like me, it's clear from the feedback *the rest of you* share that newer sets are precisely where Commander begins. 
 
-Those new legendary creatures are the shining points of Commander in *Theros*. We've already [looked at a few](https://web.archive.org/web/20131003000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ct/265) but there were plenty more to show off. Fortunately, you were up for the challenge. 
+Those new legendary creatures are the shining points of Commander in *Theros*. We've already [looked at a few](/en/articles/top-decks/2013/09-19-playing-gods) but there were plenty more to show off. Fortunately, you were up for the challenge. 
 
 An Enchanted Evening 
 
@@ -244,7 +244,7 @@ It is any surprise then that Andrew shared this [Thassa, God of the Sea](https:/
 > 
 > —Andrew
 
-I *sea* your theme, Andrew, and raise you the tides of time: you aren't the first to craft a [deep-sea-themed Commander deck](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/73). It's worth noting that Thassa and her [handy Bident](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=handy+Bident) make a card-drawing combo, and the new [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) shines in a deck packing [Lorthos, the Tidemaker](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker). Just because it's all about the sea doesn't mean you'll be left out to dry in multiplayer. 
+I *sea* your theme, Andrew, and raise you the tides of time: you aren't the first to craft a [deep-sea-themed Commander deck](/en/articles/seriousfun/2010/01-12-casualties-speaking-3). It's worth noting that Thassa and her [handy Bident](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=handy+Bident) make a card-drawing combo, and the new [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nykthos%2C+Shrine+to+Nyx) shines in a deck packing [Lorthos, the Tidemaker](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker). Just because it's all about the sea doesn't mean you'll be left out to dry in multiplayer. 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bident+of+Thassa"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bident+of+Thassa"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lorthos%2C+the+Tidemaker"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lorthos%2C+the+Tidemaker"></a></div></div></td></tr></tbody></table>
 
@@ -496,7 +496,7 @@ When I considered forging my own deck around Purphoros, this is almost exactly w
 *   Pop out as many tokens as we can, as quickly as we can.
 *   If the tokens get wiped out, use a few other ways to generate the final points of burn needed.
 
-Raymond's plan was a common thread across the dozen or so Purphoros decks, and I'm excited to hear so many of you will be making [monocolored Commander happen](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/260). (Generally speaking, I'm also a fan of [Commander decks that make life totals go boom](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/225). [Purphoros, God of the Forge](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge) delivers here, too.) 
+Raymond's plan was a common thread across the dozen or so Purphoros decks, and I'm excited to hear so many of you will be making [monocolored Commander happen](/en/articles/command-tower/2013/08-15-one-isnt-the-loneliest-number). (Generally speaking, I'm also a fan of [Commander decks that make life totals go boom](/en/articles/seriousfun/2012/12-11-welcome-to-the-bash). [Purphoros, God of the Forge](https://web.archive.org/web/20131003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Purphoros%2C+God+of+the+Forge) delivers here, too.) 
 
 Of course, not every Commander deck that goes after life totals is based around aggressive red and black cards. You can also dig into blue and white to strike, as Geoff shared:
 
@@ -629,9 +629,9 @@ Geoff's deck is the Commander equivalent of the Limited version of white-blue, p
 
 Taking Command
 
-What else is possible with the latest commanders available in *Theros*? It's an exercise I'll leave up to you, but just remember to [keep other players in mind as you assemble your next contraption](https://web.archive.org/web/20131003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/266). 
+What else is possible with the latest commanders available in *Theros*? It's an exercise I'll leave up to you, but just remember to [keep other players in mind as you assemble your next contraption](/en/articles/command-tower/2013/09-26-contract-from-above). 
 
-And we won't be settled out of legendary options anytime soon, as we're already gearing up for another Commander-packed release: [***Magic: The Gathering** Commander* (2013 Edition)](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1281) is right around the corner. While we're still a couple weeks away from previews, I'd like to get the conversation started now: **How, or why, do you attack with your commander?**
+And we won't be settled out of legendary options anytime soon, as we're already gearing up for another Commander-packed release: [***Magic: The Gathering** Commander* (2013 Edition)](/en/articles/arcana/2013/07-22-announcing-magic-the-gathering-commander-2013) is right around the corner. While we're still a couple weeks away from previews, I'd like to get the conversation started now: **How, or why, do you attack with your commander?**
 
 *   Feedback via email
 *   200 word limit to answer the question

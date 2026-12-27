@@ -78,7 +78,7 @@ April 18: [Magic Online Event #1133748](https://web.archive.org/web/202209272355
  May 29: [Katy](https://web.archive.org/web/20220927235506/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists-2015-20): James Wise (Attendance: 168)  
  May 29: [Lexington](https://web.archive.org/web/20220927235506/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists-2015-21): Anthony Justice (Attendance: 154)  
  May 29: [Los Angeles](https://web.archive.org/web/20220927235506/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists-2015-22): Steven Gutierrez (Attendance: 239)  
- May 29: [San Juan](https://web.archive.org/web/20220927235506/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/ptqdecks): Tom Raney (Attendance: n/a)  
+ May 29: [San Juan](/en/events/2010/ptsj10/deck-lists-pro-tour-amsterdam-qualifier-standard): Tom Raney (Attendance: n/a)  
  June 1: [Magic Online Event #1256986](https://web.archive.org/web/20130518231350/http://www.wizards.com/magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1256986): EdB  
   
  June 3: [Magic Online Event #1280425](https://web.archive.org/web/20130518232958/http://www.wizards.com/magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1280425): superchevalier  

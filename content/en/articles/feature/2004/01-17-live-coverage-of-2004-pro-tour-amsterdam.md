@@ -63,4 +63,4 @@ render_recovery: []
 ---
 Nicolai Herzog is the Pro Tour - Amsterdam champion! After fifteen rounds of competition he and seven others got to draft one more time for all the marbles. Herzog was in first seat, and his prayers were answered when he saw [Molder Slug](https://web.archive.org/web/20040117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug) staring back at him from his pack. He never looked back. . 
 
-**[Click here for the full story!](https://web.archive.org/web/20040117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04)**
+**[Click here for the full story!](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam)**

@@ -61,7 +61,7 @@ archive_source:
   sha256: ac2c3126433c1f9ac1b99af355a02d11705adad189112ba92fd5e79a24ad3e3c
 render_recovery: []
 ---
-The mortals of the plane of Kamigawa are at war with its kami -- and there are kami everywhere and in everything! That's of course bad for Kamigawa's mortals, but good for you: it means there are more **spirit-involving casual combos** for your next deck (even though [Combo Week](https://web.archive.org/web/20041005000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/232) is over).
+The mortals of the plane of Kamigawa are at war with its kami -- and there are kami everywhere and in everything! That's of course bad for Kamigawa's mortals, but good for you: it means there are more **spirit-involving casual combos** for your next deck (even though [Combo Week](/en/articles/feature/2004/09-27-magicthegathering-combos-champions-of-kamigawa-edition) is over).
 
 ![He Who Hungers](https://i.ormos.uk/53/78/5378e7cea81b7c7a258f9ccf65349b09e0fd3d5eeccadb26ac1b3c98a14fa8ee.jpg)
 

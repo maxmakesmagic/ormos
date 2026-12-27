@@ -68,7 +68,7 @@ archive_source:
   sha256: d2d424c8a936a32c2a48a7de2c8634022973c36ac093e3004ba62f2da8bbe221
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tflegacy)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2011/worlds11/team-finals-legacy)
 
   
 [Fujimoto Tomoya  
@@ -83,7 +83,7 @@ Makihito Mihara
 Sveinung Bjørnerud  
 (NOR) 
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfstandard)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2011/vintage-daily-2014-11-18/team-finals-standard)
 
   
 [Ryuichiro Ishida  

@@ -199,4 +199,4 @@ And then at some point it struck me. Wasn't there a card once that was very good
 
 ### Fond Farewells
 
-If you missed Scott Johns's announcement about this column and the new weekly lineup, click [here](https://web.archive.org/web/20070919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/423a) to read it—and join me next week for what will be the final article in the Online Tech series!
+If you missed Scott Johns's announcement about this column and the new weekly lineup, click [here](/en/articles/feature/2007/09-19-announcements-grab-bag) to read it—and join me next week for what will be the final article in the Online Tech series!

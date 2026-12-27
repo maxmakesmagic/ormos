@@ -124,9 +124,9 @@ And the War Leagues are simply that idea extended. Instead of bragging rights fo
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf131_war.jpg)  
 
-Last week I touched on [moving levels of deck aggression](https://web.archive.org/web/20110222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/130) down a peg. Engaging an entire community *simultaneously* is one way to help foster less "Pow!" and more "Wow!" in games. Even the *Mirrodin Besieged* Game Day events are factionalized, albeit with stricter rules and actual prizes, to levy some focus on your alignment as much as your competitive interest.
+Last week I touched on [moving levels of deck aggression](/en/articles/seriousfun/2011/02-15-this-is-an-arms-race) down a peg. Engaging an entire community *simultaneously* is one way to help foster less "Pow!" and more "Wow!" in games. Even the *Mirrodin Besieged* Game Day events are factionalized, albeit with stricter rules and actual prizes, to levy some focus on your alignment as much as your competitive interest.
 
-What I mean here is that War Leagues are almost anything your group wants them to be. Ripping those crunchy, foil packets of fresh cards (a Sealed league, described [here](https://web.archive.org/web/20110222000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/68) and [there](https://web.archive.org/web/20110222000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/120)) is just one way to do it. As I briefly mentioned a few weeks ago, my local game store group opted for just such a league over the holiday season into 2011. After an epic series of multiplayer "playoff" games, most of us are all Sealed out.
+What I mean here is that War Leagues are almost anything your group wants them to be. Ripping those crunchy, foil packets of fresh cards (a Sealed league, described [here](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor) and [there](/en/articles/seriousfun/2010/12-07-multiplayer-in-a-few-packs)) is just one way to do it. As I briefly mentioned a few weeks ago, my local game store group opted for just such a league over the holiday season into 2011. After an epic series of multiplayer "playoff" games, most of us are all Sealed out.
 
 But we're primed for a little deck-building fun.
 
@@ -143,7 +143,7 @@ These are just broad strokes, though. We settled down to using only *Scars of Mi
 
 Any way you and your friends want to slice it is just fine too. Of course, multiplayer (and many other ways to play for that matter) is the feature of our fabulous troupe. With that in mind, I set about looking at both Mirran and Phyrexian decks.
 
-The Copypasta deck from [a few weeks ago](https://web.archive.org/web/20110222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/128) is in the right direction but uses a lot of cards from outside of our two new sets. As I'm trying to get my yearly recommended dosage of blue out of the way early, here's a slightly different take on the same copy idea.
+The Copypasta deck from [a few weeks ago](/en/articles/seriousfun/2011/02-01-unleash-the-fury) is in the right direction but uses a lot of cards from outside of our two new sets. As I'm trying to get my yearly recommended dosage of blue out of the way early, here's a slightly different take on the same copy idea.
 
 <section class="archive-deck" data-deck id="copypasta_blocked">
 <h2>Copypasta, Blocked</h2>

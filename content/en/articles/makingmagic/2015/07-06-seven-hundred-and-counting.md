@@ -80,11 +80,11 @@ Five weeks ago was my seven-hundredth week of writing "Making *Magic*" (having s
 
 This is the seventh in the series. Here are the first six:
 
-· "[One Hundred and Counting](https://web.archive.org/web/20150706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr99)"
+· "[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)"
 
-· "[Two Hundred and Counting](https://web.archive.org/web/20150706000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr200)"
+· "[Two Hundred and Counting](/en/articles/makingmagic/2005/10-31-two-hundred-and-counting)"
 
-· "[Three Hundred and Counting](https://web.archive.org/web/20150706000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr301)"
+· "[Three Hundred and Counting](/en/articles/makingmagic/2007/10-15-three-hundred-and-counting)"
 
 · "[Four Hundred and Counting](/en/articles/makingmagic/2009/09-28-four-hundred-and-counting)"
 
@@ -710,7 +710,7 @@ It was Mardu week. Time to interview Red, White, and Black.
 
 ![](https://i.ormos.uk/e8/c9/e8c9834e2dd3a6c22e4d113b313b529faea951fd0de76976e563d5f97d663cbb.jpg) 
 
-It was Top 8 Week, so I made eight Top 8 lists. This article was inspired by an article many years earlier for Top 10 Week where I wrote [ten Top 10 lists](https://web.archive.org/web/20150706000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr147).
+It was Top 8 Week, so I made eight Top 8 lists. This article was inspired by an article many years earlier for Top 10 Week where I wrote [ten Top 10 lists](/en/articles/makingmagic/2004/10-25-top-ten-of-the-morning).
 
 > * * *
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: 684422aa1fa6340a758b2392474532e8d03e98b36417cf64310510a08accf147
 render_recovery: []
 ---
-This week's desktop wallpaper is Franz Vohwinkel's Time Sieve from *Alara Reborn* (as seen in [From the Lab](https://web.archive.org/web/20090417000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/34) and the [Visual Spoiler](https://web.archive.org/web/20090417000000/https://magic.wizards.com/en/node/641856)). Enjoy.
+This week's desktop wallpaper is Franz Vohwinkel's Time Sieve from *Alara Reborn* (as seen in [From the Lab](/en/articles/from-the-lab/2009/04-15-dont-strain-yourself) and the [Visual Spoiler](https://web.archive.org/web/20090417000000/https://magic.wizards.com/en/node/641856)). Enjoy.
 
 ![](https://i.ormos.uk/30/27/30275b90316bf61131f7108cad1a29620dbe7304fb54d008dc40a2f3db5176c0.jpg)
 

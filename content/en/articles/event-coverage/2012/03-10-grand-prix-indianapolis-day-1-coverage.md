@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpind12/welcome) [Day 2 Coverage](https://web.archive.org/web/20120310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpind12/day2) 
+[Top 8 Coverage](/en/events/2012/gpind12/martells-victory-lingers-in-indianapolis) [Day 2 Coverage](/en/events/2012/gpind12/grand-prix-indianapolis-day-2-coverage) 
 
 ## EVENT COVERAGE
 

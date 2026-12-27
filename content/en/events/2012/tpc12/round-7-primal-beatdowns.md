@@ -68,7 +68,7 @@ archive_source:
   sha256: 38be64692fb5fffee38a718ce932919922f0965fe07d604f76720965e57330f9
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm6)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2012/tpc12/round-6-bolted-hopes)
 
   
 [Alexander Hayne  

@@ -81,11 +81,11 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to ***Magic** 2011* Preview Week 2. I talked about the challenges of designing ***Magic** 2011*[last week](https://web.archive.org/web/20100705000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/97). This week is a little more of a potpourri. I'm going to talk about different issues that came up during the design. And yes, I have a preview card. If that sounds like fun, on to the next paragraph.
+Welcome to ***Magic** 2011* Preview Week 2. I talked about the challenges of designing ***Magic** 2011*[last week](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven). This week is a little more of a potpourri. I'm going to talk about different issues that came up during the design. And yes, I have a preview card. If that sounds like fun, on to the next paragraph.
 
 And Then There Were Two
 
-When *Ninth Edition* came out, I wrote an article ("[Outwit, Outplay, Outlast](https://web.archive.org/web/20100705000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr186)") that examined a little competition that I'd always kept my eye on—seeing what card would make it through the most consecutive base sets. My article mimicked *Survivor* as I examined what *Alpha* cards had managed to make each cut. *Ninth Edition* had twenty-four survivors. When *Tenth Edition* came out, I did a [small update](https://web.archive.org/web/20100705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr289). *Tenth Edition* had sixteen survivors. With ***Magic** 2010*, I meant to do an update but never actually did one. ***Magic** 2010* had eight survivors. Now it's time to examine ***Magic** 2011*. (Yes, I know Monty did a **Magic** Arcana [about this](https://web.archive.org/web/20100705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/468) but did he interview the cards? No, he did not.)
+When *Ninth Edition* came out, I wrote an article ("[Outwit, Outplay, Outlast](/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-11)") that examined a little competition that I'd always kept my eye on—seeing what card would make it through the most consecutive base sets. My article mimicked *Survivor* as I examined what *Alpha* cards had managed to make each cut. *Ninth Edition* had twenty-four survivors. When *Tenth Edition* came out, I did a [small update](/en/articles/makingmagic/2007/07-23-the-x-files). *Tenth Edition* had sixteen survivors. With ***Magic** 2010*, I meant to do an update but never actually did one. ***Magic** 2010* had eight survivors. Now it's time to examine ***Magic** 2011*. (Yes, I know Monty did a **Magic** Arcana [about this](/en/articles/arcana/2010/06-09-core-set-survivor-magic-2011-edition) but did he interview the cards? No, he did not.)
 
 ![](https://i.ormos.uk/04/23/0423722b9af3ffcbb7ce157914c9683a41891a03f249baefc31486d6ed87f7f2.jpg)
 
@@ -202,7 +202,7 @@ Of all the new things in ***Magic** 2011*, probably the thing that's getting the
 
 ![](https://i.ormos.uk/c7/d9/c7d9ef7c44bf847544d818c4be7bb6de0dd1e409c134807fdc8be9f11b30fc0c.jpg)  
 
-The titans are all six-mana 6/6 Giants that have an effect that triggers both when they enter the battlefield and when they attack. (Yes, we occasionally make six-mana 6/6s that aren't demons.) While reading the responses to Grave Titan which was previewed in Aaron's feature article [last week](https://web.archive.org/web/20100705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/97) I flashed back to a conversation many years ago where we discussed whether [Shivan Dragon](https://web.archive.org/web/20100705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) was too good. Man, we've come a long way since then. Many years back Ramp;D came to the conclusion that creatures needed to be a bigger part of the game and that we had a lot of room to push them. The titans are in some way the culmination of that push many years ago.
+The titans are all six-mana 6/6 Giants that have an effect that triggers both when they enter the battlefield and when they attack. (Yes, we occasionally make six-mana 6/6s that aren't demons.) While reading the responses to Grave Titan which was previewed in Aaron's feature article [last week](/en/articles/feature/2010/06-28-magic-2011-has-big-shoes-to-fill) I flashed back to a conversation many years ago where we discussed whether [Shivan Dragon](https://web.archive.org/web/20100705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Dragon) was too good. Man, we've come a long way since then. Many years back Ramp;D came to the conclusion that creatures needed to be a bigger part of the game and that we had a lot of room to push them. The titans are in some way the culmination of that push many years ago.
 
 The titans also take advantage of a recent trend Ramp;D's been using on rare and mythic rare cards:
 
@@ -237,13 +237,13 @@ One of the fun things about the design was that the spells were chosen in a way 
 
 All the Ooze That's Fit To Print
 
-Here's a bonus preview card for those of you that somehow don't follow me on Twitter yet. (@[maro254](https://web.archive.org/web/20100705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/97) if you're interested.) You see, each set I'm given a card to preview on Twitter. I've chosen to make my tweeps (the people who follow me on Twitter) work for it. The last two sets I've made them play a variation on Hangman before I gave them the card. Anyway, here's the card I got to preview.
+Here's a bonus preview card for those of you that somehow don't follow me on Twitter yet. (@[maro254](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven) if you're interested.) You see, each set I'm given a card to preview on Twitter. I've chosen to make my tweeps (the people who follow me on Twitter) work for it. The last two sets I've made them play a variation on Hangman before I gave them the card. Anyway, here's the card I got to preview.
 
 Click here to preview the good Ooze.
 
 ![](https://i.ormos.uk/67/16/6716a6b3d3abeb187799c27e2cd5191e89eb80db61130b39ff7a2f432d780049.jpg)  
 
-I chose this card to preview, one because I love me some oozes. Two because it's a cool, flavorful card. And three, it's not often I get to utter the words "designed by Tom LaPille". Yes, Tom's been flexing his design muscles recently, as I explained [last week](https://web.archive.org/web/20100705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/97). This card gets my inner Johnny all excited. (Man, that never sounds the way I hope it will.) I'm very curious to see what the deck builders do with the card.
+I chose this card to preview, one because I love me some oozes. Two because it's a cool, flavorful card. And three, it's not often I get to utter the words "designed by Tom LaPille". Yes, Tom's been flexing his design muscles recently, as I explained [last week](/en/articles/makingmagic/2010/06-28-magic-goes-to-eleven). This card gets my inner Johnny all excited. (Man, that never sounds the way I hope it will.) I'm very curious to see what the deck builders do with the card.
 
 Big Girls Don't Scry
 

@@ -158,7 +158,7 @@ But thanks to the efforts of our freaking talented artists, Innistrad is candy f
 
 That's all the nonbasic lands in *Innistrad*, so that's all the locales I'll visit this week. Tune in for the second half of this article in a few weeks, where I'll explore the significance—and show off the pretty art—of *Innistrad's* basic lands too. There are definitely some secrets that aren't obvious from the art of those innocuous-looking basics.
 
-Have a great time at the *Innistrad* prerelease, folks (click the big ol' banner directly below the Letter of the Week for information about the prerelease). Next week: A new entry in the [Planeswalker's Guide to Innistrad](https://web.archive.org/web/20110921000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/157)!
+Have a great time at the *Innistrad* prerelease, folks (click the big ol' banner directly below the Letter of the Week for information about the prerelease). Next week: A new entry in the [Planeswalker's Guide to Innistrad](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction)!
 
 Letter of the Week
 

@@ -226,7 +226,7 @@ render_recovery:
 
 "Paul,
 
-"I actually wrote a column all about codenames called '[Codename of the Game](https://web.archive.org/web/20041201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr33)' back in August 12, 2002. That article lists codenames through *Saviors of Kamigawa*. Here are the other codenames we have:
+"I actually wrote a column all about codenames called '[Codename of the Game](/en/articles/makingmagic/2002/08-12-codename-of-the-game)' back in August 12, 2002. That article lists codenames through *Saviors of Kamigawa*. Here are the other codenames we have:
 
 *   Large Fall Release of 2005 - Control (Revealed to be *Ravnica: City of Guilds* in yesterday's [Magic Arcana](/en/articles/arcana/2004/12-16-ravnica-revealed))
 *   Small Winter Expansion of 2006 - Alt
@@ -247,7 +247,7 @@ render_recovery:
 
 **A:** From **Scott Larabee**, DCI Program Manager:
 
-"Yes, indeed we are. Click [here](https://web.archive.org/web/20041201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article121404) to read the schedule of events just posted to the ***Magic** Online* page. While there you may also be interested to read [Randy Buehler's article](https://web.archive.org/web/20041201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article121604) on future MTGO functionality, including Vanguard."
+"Yes, indeed we are. Click [here](/en/articles/magiconline/2004/12-14-christmas-holiday-events) to read the schedule of events just posted to the ***Magic** Online* page. While there you may also be interested to read [Randy Buehler's article](/en/articles/magiconline/2004/12-16-vanguard-online) on future MTGO functionality, including Vanguard."
 
  
 
@@ -350,7 +350,7 @@ render_recovery:
 </div>
 </section>
 
-"You can read about that and many other famous mana engine decks (including the hysterical 'Horsecraft Deck' played by our own Randy Buehler and Mike Turian at Worlds '98) in a great article by Aaron Forsythe, '[Decks with Horsepower](https://web.archive.org/web/20041201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb45)'."
+"You can read about that and many other famous mana engine decks (including the hysterical 'Horsecraft Deck' played by our own Randy Buehler and Mike Turian at Worlds '98) in a great article by Aaron Forsythe, '[Decks with Horsepower](/en/articles/uncommonknowledge/2002/11-06-decks-with-horsepower)'."
 
  
 

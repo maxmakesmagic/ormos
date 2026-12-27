@@ -122,7 +122,7 @@ If, however, the drafting temperature changed, and it was no longer possible for
 
 **Ever-Changing Evaluations**
 
-A couple of weeks ago I wrote [an article on multikicker](https://web.archive.org/web/20100309000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/79) wherein I argued that [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is borderline unplayable in most decks. 
+A couple of weeks ago I wrote [an article on multikicker](/en/articles/limitedinformation/2010/02-23-the-true-costs-of-multikicker) wherein I argued that [Everflowing Chalice](https://web.archive.org/web/20100309000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Everflowing+Chalice) is borderline unplayable in most decks. 
 
 ![](https://i.ormos.uk/4f/eb/4feb8225fdb1609f120edae1d95239a5873fde8315f5139768966809359b2e4e.jpg)  
 

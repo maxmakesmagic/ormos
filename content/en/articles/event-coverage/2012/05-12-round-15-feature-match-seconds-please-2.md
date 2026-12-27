@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Josh Cho (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
+[Josh Cho (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](/en/events/2012/ptavr12/round-14-feature-match-black-and-blue)
 
 ## Denniz Rachid (White-Green Humans) vs. Naoki Shimizu (Wolves and Angels)
 
-[Stanislav Cifka (Reanimator) vs. Naoki Shimizu (Wolves and Angels)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
+[Stanislav Cifka (Reanimator) vs. Naoki Shimizu (Wolves and Angels)](/en/events/2012/ptavr12/round-16-feature-match-dancing-with-werewolves)
 
 While Naoki Shimizu may not have a particularly high profile outside of Japan, the Pro Tour Austin Top 8 competitor is one of the most popular **Magic** writers and theorists within his home country. However, a second Top 8 finish here would certainly cause the rest of the world to take notice of the long time contributor to the game.
 

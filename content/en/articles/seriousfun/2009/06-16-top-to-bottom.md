@@ -92,7 +92,7 @@ render_recovery:
 ---
 Welcome to Top-Down Week! This week is all about starting with a broad concept—the "top"—and working your way "down" to the details. (When you start with the details, it's called "bottom up." Is Bottom-Up Week on the way? Time will tell.)
 
-[Mark](https://web.archive.org/web/20090616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/43) and[Ken](https://web.archive.org/web/20090616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/43) have already written about how the concept of "top down" applies to card design, but it can also be applied to other things—like, say, deck building.
+[Mark](/en/articles/makingmagic/2009/06-15-a-view-from-the-top) and[Ken](/en/articles/feature/2009/06-15-convertible-design-2) have already written about how the concept of "top down" applies to card design, but it can also be applied to other things—like, say, deck building.
 
 I usually build decks from the top down, starting with an overall idea of what I want the deck to be—a Demon / Ogre deck, an enchantment deck, etc. Settling on a theme helps me decide what cards to include and what cards to leave out. [Battlegrace Angel](https://web.archive.org/web/20090616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlegrace+Angel) is a fine card—it just doesn't go in my [Sigil of the Empty Throne](https://web.archive.org/web/20090616000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sigil+of+the+Empty+Throne) deck, even though that deck uses white mana. 
 
@@ -100,7 +100,7 @@ I usually build decks from the top down, starting with an overall idea of what I
 
 Other times, I build decks from the bottom up, starting with some pool of cards—generally, the cards I have—and figuring out what sort of deck(s) I can build using those cards. My friend Laura's two-color decks are a good example. She started with all of the cards she could find that were exactly two colors, and pursued whatever themes emerged for each of the ten decks—tokens for green-white, hellbent for red-black, etc.
 
-Top-down deck design is my preference, which is one of the reasons I really like Elder Dragon Highlander, or EDH. EDH, if you're just tuning in, is a multiplayer format I first wrote about [here](https://web.archive.org/web/20090616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/13). The full rules are in that article, so I won't repeat them, but the basic rundown is that you play a 100-card Singleton deck including one "general," a legendary creature that determines your deck's colors and is always\* available for you to play, and you start with 40 life. There's a very similar format called Commander Singleton FFA on **Magic Online**.
+Top-down deck design is my preference, which is one of the reasons I really like Elder Dragon Highlander, or EDH. EDH, if you're just tuning in, is a multiplayer format I first wrote about [here](/en/articles/seriousfun/2008/11-18-general-mayhem). The full rules are in that article, so I won't repeat them, but the basic rundown is that you play a 100-card Singleton deck including one "general," a legendary creature that determines your deck's colors and is always\* available for you to play, and you start with 40 life. There's a very similar format called Commander Singleton FFA on **Magic Online**.
 
 \*Not valid in all game states. Some restrictions may apply. See full format rules for details.
 

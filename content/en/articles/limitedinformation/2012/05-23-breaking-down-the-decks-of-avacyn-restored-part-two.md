@@ -91,9 +91,9 @@ What Kind of a Mono-Black Deck are You Drafting?
 
 ![](http://media.wizards.com/images/magic/daily/li/li196_mcduffie.jpg)
 
-At [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120523000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome) in Barcelona, [Grand Prix Dallas Top 8](https://web.archive.org/web/20120523000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdal11/welcome#2) competitor Korey McDuffie wound up drafting mono-black in both of his drafts. The result? A 2–1 finish with a strong, but very familiar-looking Mono-Black Control deck followed by a 3–0 with an aggressive Mono-Black Beatdown deck that was unlike anything I had seen up until that point.
+At [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory) in Barcelona, [Grand Prix Dallas Top 8](https://web.archive.org/web/20120523000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdal11/welcome#2) competitor Korey McDuffie wound up drafting mono-black in both of his drafts. The result? A 2–1 finish with a strong, but very familiar-looking Mono-Black Control deck followed by a 3–0 with an aggressive Mono-Black Beatdown deck that was unlike anything I had seen up until that point.
 
-When [I interviewed Korey at the event](https://web.archive.org/web/20120523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/featureDraftingMonoBlack), he explained that "The most important thing to know (about drafting Mono-Black) is that there are two kinds of Mono-Black decks: aggro decks (featuring cards like [Soulcage Fiend](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcage+Fiend)), and control."
+When [I interviewed Korey at the event](/en/events/2012/ptavr12/feature-drafting-mono-black-with-korey-mcduffie), he explained that "The most important thing to know (about drafting Mono-Black) is that there are two kinds of Mono-Black decks: aggro decks (featuring cards like [Soulcage Fiend](https://web.archive.org/web/20120523000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulcage+Fiend)), and control."
 
 ![](http://media.wizards.com/images/magic/daily/li/li196_sou.jpg)
 

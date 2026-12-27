@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ## Martin Jůza vs. Ben Stark (Draft)
 
-[Willy Edel vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm2)
+[Willy Edel vs. Shahar Shenhar (Draft)](/en/events/2013/wc13/round-2-thunderclouds-over-the-battlefield)
 
 * * *
 

@@ -83,7 +83,7 @@ render_recovery:
 ---
 The [***Magic** 2013* Prerelease](https://web.archive.org/web/20120627000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts) is about a week and a half away, and I've got some pretty exciting preview cards to show you.
 
-Two weeks ago, [I previewed a cycle of five pieces of uncommon Equipment](https://web.archive.org/web/20120627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/199) that are sure to become Limited staples this summer. This week, I've been given another cycle to preview.
+Two weeks ago, [I previewed a cycle of five pieces of uncommon Equipment](/en/articles/limitedinformation/2012/06-13-five-silver-rings) that are sure to become Limited staples this summer. This week, I've been given another cycle to preview.
 
 This time, they're all creatures—and they all promise to be very early draft picks for appropriately colored decks.
 

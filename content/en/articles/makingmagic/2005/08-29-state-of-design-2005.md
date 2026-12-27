@@ -113,7 +113,7 @@ The weakness of this stage was that it created blocks that were very undefined. 
 
 ![](https://i.ormos.uk/69/6f/696f288565f497d0c32f3015fd7f6b166499a87b0e1108ccc5fbdadaa8e88708.jpg)
 
-The third stage's innovation was the theme. Blocks were all given a crystal clear identity that not only made the sets easier to understand by the consumer but also made them easier to design by R&D. (For more on the importance of themes, feel free to check out my column on the importance of themes, “[Lions, Tigers and Bears](https://web.archive.org/web/20050829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr55)”) 
+The third stage's innovation was the theme. Blocks were all given a crystal clear identity that not only made the sets easier to understand by the consumer but also made them easier to design by R&D. (For more on the importance of themes, feel free to check out my column on the importance of themes, “[Lions, Tigers and Bears](/en/articles/makingmagic/2003/01-20-lions-and-tigers-and-bears)”) 
 
 The Head **Magic** Designer of this stage was Bill Rose. Besides creating themes, Bill took a great deal of time finding ways to improve on all aspects of the game from tweaking the sets to improve limited play (both in sealed and draft) to instituting loose quotas to make sure that the different styles of players received “their cards” each set to tightening and reevaluating the color pie. It is my opinion that the third wave was the wave of the most significant gains in design technologies.
 

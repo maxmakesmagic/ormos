@@ -178,7 +178,7 @@ Let's examine the three *Odyssey* mistakes one by one as they applied to our exp
 
 **Mistake #1 – I Designed the Set to Please Myself Rather than the Audience**
 
-Much as *Odyssey* set out to prove how it could turn card advantage on its head, *Zendikar* could have set out to prove how it could make land matter in ways it never had. As an example, let's talk about a space we explored, which incidentally led to the creation of landfall. We called the ability landshort, as explained in [Matt Place's article today](https://web.archive.org/web/20091005000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/59). The idea of landshort was that you could get more powerful effects from spells if you were willing to give up your "land slot" for the turn.
+Much as *Odyssey* set out to prove how it could turn card advantage on its head, *Zendikar* could have set out to prove how it could make land matter in ways it never had. As an example, let's talk about a space we explored, which incidentally led to the creation of landfall. We called the ability landshort, as explained in [Matt Place's article today](/en/articles/feature/2009/10-05-multiclassing-in-magic-r-d). The idea of landshort was that you could get more powerful effects from spells if you were willing to give up your "land slot" for the turn.
 
 ![](https://i.ormos.uk/1d/c3/1dc3f8bd6eeb84f75b3db8adc2d9590d3d43ce7b7fb770124abc9dd17ef46ecb.jpg)  
 

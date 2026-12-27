@@ -71,7 +71,7 @@ San Diego, California is the third stop in the 2007 Pro Tour season. But not onl
 Pro Tour–San Diego is a Two-Headed Giant *Time Spiral* Booster Draft event that runs June 29-July 1, 2007. The Last-Chance Qualifier will be run on Thursday, June 28 at the event site, starting at 5 p.m. Registration for the LCQ begins at 3 p.m.
 
 *   [Pro Tour–San Diego Qualifier Season](/en/events/2007/sandiego07-qualifiers/pro-toursan-diego-07-qualifiers)
-*   [Pro Tour–San Diego Invitation List](https://web.archive.org/web/20130628201341/https://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-invitations)
+*   [Pro Tour–San Diego Invitation List](/en/events/2009/sandiego07-invitations/pro-toursan-diego-2007)
 
 ### Tournament Location
 
@@ -92,7 +92,7 @@ If you are driving to the Pro Tour, check this link for maps and parking informa
 
 ### Tournament Format and Schedule
 
-Pro Tour–San Diego is a three-day Two-Headed Giant Booster Draft format event with a prize purse of $240,500. For more information about the format, schedule and prize payout, [click here](https://web.archive.org/web/20130628201341/https://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-format).
+Pro Tour–San Diego is a three-day Two-Headed Giant Booster Draft format event with a prize purse of $240,500. For more information about the format, schedule and prize payout, [click here](/en/events/2009/sandiego07-format/pro-toursan-diego-2007-format-and-schedule).
 
 ### Site Attractions
 
@@ -100,7 +100,7 @@ Pro Tour–San Diego is a three-day Two-Headed Giant Booster Draft format event 
 Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Information on all the events being held at Pro Tour-San Diego can be found in the [Side Event Schedule](/en/events/2007/sandiego07-sides/2007-pro-tour-san-diego-side-events-schedule).
 
 **ARTISTS ON SITE**  
- Pro Tour–San Diego 2007 will feature appearances by Magic artists Lars Grant-West and Alan Pollack! [Click here](https://web.archive.org/web/20130628201341/https://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-artists) to read more about these artists. 
+ Pro Tour–San Diego 2007 will feature appearances by Magic artists Lars Grant-West and Alan Pollack! [Click here](/en/events/2009/sandiego07-artists/pro-toursan-diego-2007-artists) to read more about these artists. 
 
 **WATCH THE TOP 8**  
  All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 2 p.m. local time, which is 5 p.m. ET, and is available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.

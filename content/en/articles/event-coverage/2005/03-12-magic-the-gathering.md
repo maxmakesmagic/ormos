@@ -168,7 +168,7 @@ He casually put [Hideous Laughter](https://web.archive.org/web/20050312000000/ht
 
 Oh that wiley Aaron Forsythe. What *won't* he do?!
 
-First he sends a [coded message](https://web.archive.org/web/20050312000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af57) about incoming bans for Standard, then he goes ahead and carves up the most dominant deck like so much Christmas Ham, and now he's taking his ire to the streets.
+First he sends a [coded message](/en/articles/latestdevelopments/2005/03-11-more-about-march-1st) about incoming bans for Standard, then he goes ahead and carves up the most dominant deck like so much Christmas Ham, and now he's taking his ire to the streets.
 
 In the picture to the right, you can see our beloved Coach standing outside a storefront in the mall that joins the convention center to the hotel.
 

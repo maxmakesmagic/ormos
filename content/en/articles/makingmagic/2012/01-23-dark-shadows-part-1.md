@@ -256,7 +256,7 @@ Most cycles are five cards and most cycles all show up in the same set, but not 
   
 ![](https://i.ormos.uk/da/50/da50e7e87b8fd0be349d13e7e6f71e450903acb4cff19a5b40950180806b6383.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm179_card16b.jpg)
 
-Let's end part one on a very important story card. Do you know what the Helvault is? If you don't, [check out the article where Doug explains it to you](https://web.archive.org/web/20120123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/178). If you care one iota about story or even just what *Avacyn Restored* is going to be about, I suggest you pay attention to the Helvault. The only hint I'll give you is that the design was top down from what the Helvault does. Trust me, this is going to be important.
+Let's end part one on a very important story card. Do you know what the Helvault is? If you don't, [check out the article where Doug explains it to you](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver). If you care one iota about story or even just what *Avacyn Restored* is going to be about, I suggest you pay attention to the Helvault. The only hint I'll give you is that the design was top down from what the Helvault does. Trust me, this is going to be important.
 
 ![](https://i.ormos.uk/6c/2f/6c2f89da9de14b2930f1dcd736a0ed2d3161d0b57bcfab9282baa01c0529ddf9.jpg)  
 

@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Andrej Prost (Azorius Control) vs. Craig Wescoe (Selesnya Aggro)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf1)
+[Andrej Prost (Azorius Control) vs. Craig Wescoe (Selesnya Aggro)](/en/events/2013/ptdgm13/quarterfinals-experiment-successful)
 
 ## Rob Castellon (4-Color Midrange) vs. Dusty Ochoa (Esper Control)
 
-[Makihito Mihara (Esper Control) vs. Matej Zatlkaj (Esper Control)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf3)
+[Makihito Mihara (Esper Control) vs. Matej Zatlkaj (Esper Control)](/en/events/2013/ptdgm13/quarterfinals-landfall)
 
 * * *
 

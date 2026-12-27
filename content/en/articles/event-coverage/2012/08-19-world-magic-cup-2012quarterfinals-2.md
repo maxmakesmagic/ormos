@@ -44,11 +44,11 @@ archive_source:
   sha256: f3f7da2c2992d1870b592d8bf58dfd7cad6dc976004908b34b94c84dacbf5931
 render_recovery: []
 ---
-[Quarterfinal Scotland vs. Hungary (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
+[Quarterfinal Scotland vs. Hungary (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-feature-match)
 
 ## Croatia vs. Puerto Rico (Team Contructed)
 
-[Quarterfinal Poland vs. Puerto Rico (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
+[Quarterfinal Poland vs. Puerto Rico (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-semifinals)
 
 Gabriel Nieves with [Delver of Secrets](https://web.archive.org/web/20120819000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Delver%2Bof%2BSecrets) vs Stjepan Sučić with Infect
 

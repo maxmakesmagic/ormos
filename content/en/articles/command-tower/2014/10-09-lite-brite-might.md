@@ -705,6 +705,6 @@ This week's question is pretty tricky, but I know you're up to the challenge: **
 *   Decklists should be formatted with one card per line with just a leading number, such as "3 Mountain"—just a space (no "x" or "-") between the number and the card name, *without* subtotals by card type (Submissions that don't follow this rule will be ignored.)
 *   Name and email required (non-personal information to be used in column)
 
-While classic approaches to this problem are often in [Group Hug decks](https://web.archive.org/web/20141009000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ct/261) led by [Phelddagrif](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif), there are many more tricky ways to "give" things to opponents while reaping the biggest benefits yourself. I want to know your sneakiest, trickiest, slickest ways to pulling the wool over the political eyes of other players.
+While classic approaches to this problem are often in [Group Hug decks](/en/articles/command-tower/2013/08-22-old-faithfuls) led by [Phelddagrif](https://web.archive.org/web/20141009000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phelddagrif), there are many more tricky ways to "give" things to opponents while reaping the biggest benefits yourself. I want to know your sneakiest, trickiest, slickest ways to pulling the wool over the political eyes of other players.
 
 Join us next week when we take a trip into the not-too-distant past for a not too distant future. See you then!

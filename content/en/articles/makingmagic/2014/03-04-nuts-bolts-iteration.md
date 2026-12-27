@@ -87,17 +87,17 @@ render_recovery: []
 ---
 Once a year, I write a Nuts & Bolts article. This series is aimed at players who are interested in making their own custom sets. This is the sixth article in the series. To keep it interesting for everyone else, I also use it to show how we make sets so you can get a behind-the-scenes look at how design happens at a very granular level. Before I begin, let me recap the last five Nuts & Bolts articles:
 
-**[Nuts & Bolts #1: Card Codes](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/21)** : The very first article was all about the card codes we use to track the cards in a card file. It's minutiae but important to the task at hand.
+**[Nuts & Bolts #1: Card Codes](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes)** : The very first article was all about the card codes we use to track the cards in a card file. It's minutiae but important to the task at hand.
 
-**[Nuts & Bolts #2: Design Skeleton](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/78)** : The second article then explained how to use these card codes to create a device we call a design skeleton, a tool designers use to put their sets together.
+**[Nuts & Bolts #2: Design Skeleton](/en/articles/makingmagic/2010/02-15-nuts-bolts-design-skeleton)** : The second article then explained how to use these card codes to create a device we call a design skeleton, a tool designers use to put their sets together.
 
 ![](https://i.ormos.uk/4c/af/4cafd0d05a7b8a69f74d5a368c8e91cd31466b9d348a5e69f512e1ac3d3f84d7.jpg)
 
-**[Nuts & Bolts #3: Filling In the Design Skeleton](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/132)** : The third article explained how once you have your design skeleton what you need to do to start filling it in. This article only talks about how to fill in the commons.
+**[Nuts & Bolts #3: Filling In the Design Skeleton](/en/articles/makingmagic/2011/02-28-nuts-bolts-filling-in-the-design-skeleton)** : The third article explained how once you have your design skeleton what you need to do to start filling it in. This article only talks about how to fill in the commons.
 
-**[Nuts & Bolts #4: Higher Rarities](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/184)** : The fourth article helped you fill out the rest of the rarities in your design skeleton.
+**[Nuts & Bolts #4: Higher Rarities](/en/articles/makingmagic/2012/02-27-nuts-and-bolts-higher-rarities)** : The fourth article helped you fill out the rest of the rarities in your design skeleton.
 
-**[Nuts & Bolts #5: Initial Playtesting](https://web.archive.org/web/20140304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/234)** : The fifth article explained that once you had your design skeleton filled in with commons (I had you fill in the whole design skeleton because it was easier doing it consecutively, but normally you start with commons), it was time to start playtesting. This article talks about what to expect from an all-common playtest and how to extract the information you need from it.
+**[Nuts & Bolts #5: Initial Playtesting](/en/articles/makingmagic/2013/02-12-nuts-bolts-initial-playtesting)** : The fifth article explained that once you had your design skeleton filled in with commons (I had you fill in the whole design skeleton because it was easier doing it consecutively, but normally you start with commons), it was time to start playtesting. This article talks about what to expect from an all-common playtest and how to extract the information you need from it.
 
 Which brings us to today. You have your common design skeleton filled in. You've done a few playtests. So, what's next?
 

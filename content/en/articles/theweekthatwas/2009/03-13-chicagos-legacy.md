@@ -116,7 +116,7 @@ Participants included Jeffrey Lynch (15th Place), an Indiana University student 
 
 **BDM:** *What kind of Pro Tour/Grand Prix experience did you have before Chicago? What about other tournaments like Power 9 events or big legacy tournaments?*
 
-**Jeffrey:** I only played in [GP–Atlanta](https://web.archive.org/web/20090313000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpatl03) in 2003 before GP–Chicago. I played in a Win-a-Mox tournament prior to the GP in testing.
+**Jeffrey:** I only played in [GP–Atlanta](/en/articles/event-coverage/2003/08-30-live-coverage-of-2003-grand-prix-atlanta) in 2003 before GP–Chicago. I played in a Win-a-Mox tournament prior to the GP in testing.
 
 **Andy:** I played in a few Grand Prix before this, but I didn't take them seriously or test for them. I also went to [PT–Charleston](https://web.archive.org/web/20090313000000/https://magic.wizards.com/en/events/coverage/ptchar06), but most of my experience comes from large Vintage tournaments. I've won a StarcityPower 9 and a Mana Drain Open, and got 2nd in a Vintage Championships, which are basically the three biggest Vintage events in America. 
 

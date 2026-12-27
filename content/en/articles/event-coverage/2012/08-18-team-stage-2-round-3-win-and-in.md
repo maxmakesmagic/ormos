@@ -44,11 +44,11 @@ archive_source:
   sha256: aaa506fbcb7b2c3830e48bb5e5cfc65249307a7c0d42a63a06436a1130b95868
 render_recovery: []
 ---
-[Ukraine vs. Puerto Rico (Team Contructed)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
+[Ukraine vs. Puerto Rico (Team Contructed)](/en/events/2012/wmc12/team-stage-2-round-2-grasping-destiny)
 
 ## Philippines vs. Finland (Team Contructed)
 
-[Quarterfinal Chinese Taipei vs. Slovak Republic (Team Constructed)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
+[Quarterfinal Chinese Taipei vs. Slovak Republic (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals)
 
 The setup for the final round of the World **Magic** Cup allowed for a number of do-or-die matches and intriguing scenarios thanks to the seeding tiebreaker, and the Finland-Philippines match might have just been the do-or-die-iest (pretending that's a word).
 

@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-If you were watching the coverage of Pro Tour–San Juan, you know that *[Archenemy](https://web.archive.org/web/20100601000000/http://magic.wizards.com/en/node/642781)* was played all weekend in the Champion Challenge. And we've already covered [how to play *Archenemy*](https://web.archive.org/web/20100601000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/91). Which means that you might have learned what some cards do. So why should we beat around the bush? Say hello to one of the *Archenemy* decks!
+If you were watching the coverage of Pro Tour–San Juan, you know that *[Archenemy](https://web.archive.org/web/20100601000000/http://magic.wizards.com/en/node/642781)* was played all weekend in the Champion Challenge. And we've already covered [how to play *Archenemy*](/en/articles/feature/2010/05-17-archenemy-rules-revealed). Which means that you might have learned what some cards do. So why should we beat around the bush? Say hello to one of the *Archenemy* decks!
 
 ### Assemble the Doomsday Machine
 

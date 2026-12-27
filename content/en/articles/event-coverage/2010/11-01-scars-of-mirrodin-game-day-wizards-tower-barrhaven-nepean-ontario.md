@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-*Thanks to tournament organizer Dave Tellier for the deck lists. For more Scars of Mirrodin Game Day deck lists, [click here](https://web.archive.org/web/20101101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/somgameday/welcome).*
+*Thanks to tournament organizer Dave Tellier for the deck lists. For more Scars of Mirrodin Game Day deck lists, [click here](/en/events/2010/somgameday/scars-of-mirrodin-game-day-deck-lists).*
 
 <section class="archive-deck" data-deck id="mike_brierly">
 <h2>Mike Brierly</h2>

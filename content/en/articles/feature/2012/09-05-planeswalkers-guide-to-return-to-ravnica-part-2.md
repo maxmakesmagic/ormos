@@ -74,7 +74,7 @@ render_recovery: []
   
   
 
-This is Part 2 of the *Return to Ravnica* Planeswalker’s Guide, the [first part](https://web.archive.org/web/20120905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/209) introduced you to Ravnica and the Selesnya guild. This week we look at the Izzet and Golgari guilds, and in two weeks we’ll talk about the Azorius and Rakdos guilds.
+This is Part 2 of the *Return to Ravnica* Planeswalker’s Guide, the [first part](/en/articles/feature/2012/08-22-planeswalkers-guide-to-return-to-ravnica-part-1) introduced you to Ravnica and the Selesnya guild. This week we look at the Izzet and Golgari guilds, and in two weeks we’ll talk about the Azorius and Rakdos guilds.
 
  
 

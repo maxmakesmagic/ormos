@@ -93,7 +93,7 @@ Before I jump into today's topic, I want to quickly follow up from [last week](/
 
 **Story #2 - Same Time Next Year (The '95 U.S. Nationals Story) -** **TRUE.** This also happened. We still kid Henry about the Sage of Lat-nam to this day.
 
-**Story #3 - Catch the Video (The PT I Video Story) -** **TRUE.** To hear more about it, you can check out the commentary Henry Stern and I did for a [feature last year](https://web.archive.org/web/20070219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/353).
+**Story #3 - Catch the Video (The PT I Video Story) -** **TRUE.** To hear more about it, you can check out the commentary Henry Stern and I did for a [feature last year](/en/articles/feature/2006/08-21-inside-showdown-in-new-york).
 
 **Story #4 - All Torn Up (The Artists Ripping Up The Card Story) -** **TRUE.** Outrageous but true.
 

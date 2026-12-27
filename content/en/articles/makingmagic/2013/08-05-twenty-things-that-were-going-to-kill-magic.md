@@ -242,13 +242,13 @@ While this was a good thing for newer players, some of the established players w
 
 **Magic** had core sets since the beginning, but [Aaron Forsythe](https://web.archive.org/web/20130805000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe) decided that they needed a shake-up. For the first time, the core set included new cards, and it embraced a dedication to resonance that hadn't been seen since the early days of the game. None of that, though, was the controversial part. The thing that caused the outcry was a series of rules changes known as the ***Magic** 2010* rules change.
 
-For starters, "damage on the stack" was removed. Ramp;D felt that it created situations that didn't feel natural and that removing it would lead to more dynamic play. Mana burn was removed as part of a move to lessen things that players needed to track but happened infrequently. New terminology like "the battlefield" and "exiled" were added to help add flavor and simplify verbiage. [The article that explained these changes](https://web.archive.org/web/20130805000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/42a) is, to date, the most-read article on DailyMTG.com.
+For starters, "damage on the stack" was removed. Ramp;D felt that it created situations that didn't feel natural and that removing it would lead to more dynamic play. Mana burn was removed as part of a move to lessen things that players needed to track but happened infrequently. New terminology like "the battlefield" and "exiled" were added to help add flavor and simplify verbiage. [The article that explained these changes](/en/articles/feature/2009/06-10-magic-2010-rules-changes) is, to date, the most-read article on DailyMTG.com.
 
 The reaction wasn't quite as strong as the last big rules change with Six Edition but it was vocal, nonetheless. Many players felt the changes weren't needed and lessened the quality of the game. With time, as with the Sixth Edition rules, the players have come to embrace them.
 
 #17: New World Order
 
-One of the biggest barriers to **Magic** has always been the steep learning curve. Ramp;D set out to address this problem by rethinking how much complexity was put onto common cards. This revamping of how common cards were made was referred to in Ramp;D as [New World Order](https://web.archive.org/web/20130805000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/172).
+One of the biggest barriers to **Magic** has always been the steep learning curve. Ramp;D set out to address this problem by rethinking how much complexity was put onto common cards. This revamping of how common cards were made was referred to in Ramp;D as [New World Order](/en/articles/makingmagic/2011/12-05-new-world-order).
 
 New World Order led to an outcry from some players who felt Ramp;D was "dumbing down the game" and that issue still pops up from time to time, even to this day. The data, including sales, have shown that Ramp;D's approach with New World Order seems to be working well.
 

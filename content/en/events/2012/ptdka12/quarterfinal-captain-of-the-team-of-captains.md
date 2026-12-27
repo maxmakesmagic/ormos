@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ## Matt Costa (White-Blue Delver) vs. Jon Finkel (Delver-Spirits)
 
-[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)  
+[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](/en/events/2012/ptdka12/quarterfinal-on-the-hunt)  
 [Quarterfinal - Matt Costa (White-Blue Delver) vs. Jon Finkel (Delver-Spirits)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
 
 For almost any competitive **Magic** player, making the Top 8 of a Pro Tour is *the* dream. If a player works hard enough, and is fortunate enough, to play in a Pro Tour Top 8, that entire tournament becomes one unforgettable experience that can be recalled vividly for years to come.

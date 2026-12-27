@@ -314,7 +314,7 @@ No. Note this is a change from the Face the Hydra Challenge Deck! You may only u
 
 **Q: I have a question about a weird interaction between my deck and the Challenge Deck. How do I resolve it?**
 
-First and foremost, the Challenge Deck experiences are about having a fun and unique experience. If you have an intuitive sense of how to resolve that interaction that feels fun, do that! You can find the rules to the Battle the Horde Challenge Deck, along with some frequently asked questions related to that experience, here: [Battle the Horde Challenge Deck Rules](https://web.archive.org/web/20130916000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1372). 
+First and foremost, the Challenge Deck experiences are about having a fun and unique experience. If you have an intuitive sense of how to resolve that interaction that feels fun, do that! You can find the rules to the Battle the Horde Challenge Deck, along with some frequently asked questions related to that experience, here: [Battle the Horde Challenge Deck Rules](/en/articles/arcana/2013/11-26-battle-the-horde). 
 
   
 

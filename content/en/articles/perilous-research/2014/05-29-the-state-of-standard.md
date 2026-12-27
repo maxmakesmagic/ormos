@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-Welcome back to Perilous Research! [Last week](https://web.archive.org/web/20140529000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/300), we explored the Modern format and discussed the decks that seem to define the **Magic Online** metagame at this stage of the format's evolution. This week, we'll be taking a similar look at the state of Standard. We'll be discussing the most successful decks from recent **Magic Online** Standard events.
+Welcome back to Perilous Research! [Last week](/en/articles/perilous-research/2014/05-22-the-state-of-modern), we explored the Modern format and discussed the decks that seem to define the **Magic Online** metagame at this stage of the format's evolution. This week, we'll be taking a similar look at the state of Standard. We'll be discussing the most successful decks from recent **Magic Online** Standard events.
 
 Understanding our opponent is extremely important in Constructed **Magic**. Entering a tournament with full knowledge of the format's archetypes gives us a huge advantage over players who are unfamiliar with the expected contents of their opponents' decks. Armed with this knowledge, we'll be able to play around tricks with maximum efficiency.
 

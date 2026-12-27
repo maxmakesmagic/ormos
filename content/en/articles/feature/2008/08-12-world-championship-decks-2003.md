@@ -96,6 +96,6 @@ You can't go wrong with the top decks built by the world's top **Magic** players
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2003/images/sideboard_260w.jpg)
 
-Catch every moment of the action at Worlds 2003 in Berlin with the[***Sideboard Online*** event coverage](https://web.archive.org/web/20080812000000/http://archive.wizards.com/default.asp?x=sideboard/events/worlds03).
+Catch every moment of the action at Worlds 2003 in Berlin with the[***Sideboard Online*** event coverage](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship).
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/wcd2003/images/worlds_openingceremonies_260w.jpg)

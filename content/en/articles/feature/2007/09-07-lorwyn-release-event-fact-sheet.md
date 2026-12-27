@@ -62,7 +62,7 @@ render_recovery: []
 
 [**North America**](https://web.archive.org/web/20070907000000/https://magic.wizards.com/en/articles/archive/lorwyn-releases-north-america-2007-09-13)  
 [**Europe**](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases-eu)  
-[**Great Britain and Ireland**](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/releases-uk)  
+[**Great Britain and Ireland**](/en/events/2007/releases-uk/eventide-launch-party-locations)  
 [**Asia**](https://web.archive.org/web/20211028221011/https://magic.wizards.com/en/articles/archive/lorwyn-releases-2007-10-03)  
 
 **When**

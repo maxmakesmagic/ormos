@@ -63,11 +63,11 @@ T he 2008 **Magic** season came to a close at the [2008 World Championships](/ja
 
 But how did the season progress over all 12 months of 2008? In The Week That Was, Brian David-Marshall looks at the entire year month-by-month, tracing the top players' paths from Grand Prix–Stuttgart all the way to Memphis.
 
-*   [Column: The Player of the Month Club: 2008 Edition](https://web.archive.org/web/20081219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/17)
+*   [Column: The Player of the Month Club: 2008 Edition](/en/articles/theweekthatwas/2008/12-19-player-of-the-month-club-2008-edition)
 
 Rich Hagon sums up the four days of Worlds, the Player of the Year and Rookie of the Year races, and much more in this handy podcast. Included is an interview with Antti Malin recorded moments after he won the World Championship—listen in as he cracks open a *Beta* booster pack to commemorate the win. Does he add to his Power Nine? You'll have to click to find out. You can listen to the clips via the player to the right, or go to the Podcast page to download them.
 
-*   [Podcast: Worlds Highlights and Winner Interview](https://web.archive.org/web/20081219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/30)
+*   [Podcast: Worlds Highlights and Winner Interview](/en/articles/podcasts/2008/12-11-podcasting-from-the-2008-world-championships)
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the individual and team finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](https://web.archive.org/web/20081219000000/http://archive.wizards.com/magic/Magazine/Events.aspx?x=mtgevent/webcast/home).
 

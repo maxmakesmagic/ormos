@@ -83,7 +83,7 @@ What follows are a bunch of things you pick up as a gamer about how to play game
 
 "There's a Solution"
 
-I've talked at length about what games need. (The most condensed version [is here](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/174).) First and foremost, games need to provide the players with a goal, because the point of a game is for the players to reach the goal. In order to do this, gamers quickly learn that to accomplish the goal they have to just accept that there is an answer to reaching the goal. When presented with the goal, gamers always start with the attitude of, "How am I going to accomplish that goal?" and not, "Can I accomplish that goal?" 
+I've talked at length about what games need. (The most condensed version [is here](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2).) First and foremost, games need to provide the players with a goal, because the point of a game is for the players to reach the goal. In order to do this, gamers quickly learn that to accomplish the goal they have to just accept that there is an answer to reaching the goal. When presented with the goal, gamers always start with the attitude of, "How am I going to accomplish that goal?" and not, "Can I accomplish that goal?" 
 
 Imagine starting chess with an attitude of, "Is it even possible for me to capture my opponent's king?" That sounds crazy, yet it's how many people face challenges in real life. Rather than assuming there's a way to accomplish the goal, they start by trying to identify why they can't accomplish it. Gamers don't start games by identifying why they can't win. They put their energy to figuring out *how* to win. 
 
@@ -141,7 +141,7 @@ The interesting thing, though, is that the mindset used during gaming leads to b
 
 Every year, I travel to San Diego Comic-Con. I'm there for four days, which is a pretty short trip. One year, I decided to treat my packing like a game. My goal was a simple one: What is the least amount I could bring with me? I wasn't trying to see what I could do without but rather was trying a way to streamline what I was bringing.
 
-Along the way, I made an interesting realization. I have a very large tee shirt collection (you can see some of it [here](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/151) and [here](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/153)), much of which is geeky and pop-culture related. One of the best places to buy these shirts is at San Diego Comic-Con. In fact, every year, I buy a bunch of tee shirts there. Hmm. Normally I pack tee shirts to wear at the convention, but I always purchase new ones there. There was a chance to minimize my packing—stop packing tee shirts, as I can wear the ones that I buy. 
+Along the way, I made an interesting realization. I have a very large tee shirt collection (you can see some of it [here](/en/articles/makingmagic/2011/07-10-out-of-the-closet-part-1) and [here](https://web.archive.org/web/20131205000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/153)), much of which is geeky and pop-culture related. One of the best places to buy these shirts is at San Diego Comic-Con. In fact, every year, I buy a bunch of tee shirts there. Hmm. Normally I pack tee shirts to wear at the convention, but I always purchase new ones there. There was a chance to minimize my packing—stop packing tee shirts, as I can wear the ones that I buy. 
 
 Gamers are trained to recognize when things are management resource issues and react accordingly. What resources do you need to accomplish your task? How much do you need? This second question is crucial because an important lesson of gaming is that too little or too much of a resource can cause problems. For example, in **Magic**, you need land, but putting too much land in a deck is just as problematic as not putting enough in. 
 
@@ -211,7 +211,7 @@ Today's first podcast is the second in my "Twenty Years in Twenty Podcasts" mega
 
 "Drive to Work #77 – Creativity"
 
-My second podcast today has me looking back at an article I wrote about creativity called "[Connect the Dots](https://web.archive.org/web/20131205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr273)." I talk about not just what I believe creativity is but also how anyone can become more creative. 
+My second podcast today has me looking back at an article I wrote about creativity called "[Connect the Dots](/en/articles/makingmagic/2007/04-02-connect-the-dots)." I talk about not just what I believe creativity is but also how anyone can become more creative. 
 
 <table><tbody><tr><td><div id="magic1"> Multi </div></td></tr></tbody></table>
 
@@ -223,7 +223,7 @@ My second podcast today has me looking back at an article I wrote about creativi
 *   [**Episode 74**](https://media.ormos.uk/03/01/030174d0aeb910938e98b05bb64c499eece6dfba08598312c4b81e537c26337a.mp3): *Magic Invitational, Part 2* (18.8 MB)
 *   [**Episode 73**](https://media.ormos.uk/1b/18/1b181175a10f660d25c2df98d0977fe9c6c210637c4c18f8be3a40a46a3082f7.mp3): *Magic Invitational, Part 1* (15.4 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20131205000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

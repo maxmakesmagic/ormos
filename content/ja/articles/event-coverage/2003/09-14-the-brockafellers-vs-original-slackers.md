@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Link Top 4 Profile](https://web.archive.org/web/20030914000000/http://archive.wizards.com/default.asp?x=sideboard/ptbos03ja/t4profiles)
+[Link Top 4 Profile](/ja/events/2003/ptbos03ja/top-4-team-profiles)
 
 今年のチーム・プロツアーは波乱含みといっても過言ではないだろう。無敵の鳳凰とCMUのZabutan Nemonautが準決勝で敗れてしまい、栄光の決勝戦で刃を交えることになったのはThe BrockafellersとOriginal Slackersということになったからだ。
 

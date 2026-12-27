@@ -78,7 +78,7 @@ archive_source:
 render_recovery: []
 display_title: <i>Journey</i> to the Center of the Set, Part 2
 ---
-Two weeks ago, [I started telling some card-by-card stories](https://web.archive.org/web/20140505000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/296) about *Journey into Nyx*. I only got to G and thought maybe I'd just stop there, but then I realized, "Right, pattern completion; readers might get upset if I don't finish." So here is part number 2.
+Two weeks ago, [I started telling some card-by-card stories](/en/articles/makingmagic/2014/04-21-journey-to-the-center-of-the-set-part-1) about *Journey into Nyx*. I only got to G and thought maybe I'd just stop there, but then I realized, "Right, pattern completion; readers might get upset if I don't finish." So here is part number 2.
 
  ![Grim Guardian](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Grim%20Guardian&options=)
 
@@ -94,7 +94,7 @@ The constellation mechanic has to give you cards that encourage you to want to d
 
  ![Heroes' Bane](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Heroes%27%20Bane&options=)
 
-When I talked about [the design of the strive mechanic](https://web.archive.org/web/20140505000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/295), I mentioned that we had tried multiple mechanics earlier, one of which had been called enhance. Enhance was a mechanic that doubled all the counters on a target artifact, creature, or land. In the end, while enhance was fun, development felt it was too dangerous, so we scrapped it. (Okay, we actually tried weakening it first, but that didn't pan out.)
+When I talked about [the design of the strive mechanic](/en/articles/makingmagic/2014/04-14-the-incredible-journey-part-2), I mentioned that we had tried multiple mechanics earlier, one of which had been called enhance. Enhance was a mechanic that doubled all the counters on a target artifact, creature, or land. In the end, while enhance was fun, development felt it was too dangerous, so we scrapped it. (Okay, we actually tried weakening it first, but that didn't pan out.)
 
 For most of design, this card was as-is, except the activated ability was enhance. The idea was that you could use it on itself or use it to enhance other cards. This was one of our favorite enhance cards because it was useful all by itself but also "played nicely with others." In fact, it was this card that led us to change how we were designing enhance cards, to make sure they always had some use, even if no other cards with counters showed up.
 
@@ -118,7 +118,7 @@ Those of you who know your Oracle text will point out that in Oracle Marath has 
 
  ![King Macar, the Gold-Cursed](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=King%20Macar,%20the%20Gold-Cursed&options=)
 
-When [Gild](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) premiered in *Born of the Gods*, many people asked me, "Where's King Midas?" The answer is here. The most interesting part of the story, though, is how he ended up here. As I explained in my [card-by-card article for *Born of the Gods*](https://web.archive.org/web/20140505000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/284) when I talked about [Gild](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild), King Midas started as a white creature in *Theros* design. After I wrote that article, a lot of players asked me, "Why white?" The answer was this card:
+When [Gild](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild) premiered in *Born of the Gods*, many people asked me, "Where's King Midas?" The answer is here. The most interesting part of the story, though, is how he ended up here. As I explained in my [card-by-card article for *Born of the Gods*](/en/articles/makingmagic/2014/01-27-born-to-be-compiled-part-1) when I talked about [Gild](https://web.archive.org/web/20140505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gild), King Midas started as a white creature in *Theros* design. After I wrote that article, a lot of players asked me, "Why white?" The answer was this card:
 
  ![Aurification](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Aurification&options=)
 

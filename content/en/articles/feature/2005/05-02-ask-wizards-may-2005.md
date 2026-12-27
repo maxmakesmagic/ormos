@@ -313,7 +313,7 @@ These are some of the good qualities for a **Magic** judge, but it requires more
 
 ### May 3, 2005
 
-**Q:** "On Card of the Day ([March 4th, 2005](https://web.archive.org/web/20050502000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0305)), you showed two different images for [Soldevi Adnate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Adnate), and I was curious why cards don't get more than one image now, like they did in some of the older expansions?"  
+**Q:** "On Card of the Day ([March 4th, 2005](/en/articles/cardoftheday/2005/03-01-card-of-the-day-march-2005)), you showed two different images for [Soldevi Adnate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldevi+Adnate), and I was curious why cards don't get more than one image now, like they did in some of the older expansions?"  
  --Alex  
  Grand Junction, Colorado, USA
 

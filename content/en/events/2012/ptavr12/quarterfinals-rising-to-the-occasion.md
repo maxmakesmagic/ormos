@@ -60,11 +60,11 @@ archive_source:
   sha256: abb991bbc71aa0036c154db4860cce7cc91898b68ef3fc76e93030fba1db93e2
 render_recovery: []
 ---
-[Naoki Shimizu (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf3)
+[Naoki Shimizu (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](/en/events/2012/ptavr12/quarterfinals-flash-flicker-and-fly-onward)
 
 ## Denniz Rachid (White-Green Humans) vs. Ken Yukuhiro (Reanimator)
 
-[Gaudenis Vidugiris (Geists) vs. Ken Yukuhiro (Reanimator)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf1)
+[Gaudenis Vidugiris (Geists) vs. Ken Yukuhiro (Reanimator)](/en/events/2012/ptavr12/semifinals-no-geists-no-glory)
 
 Denniz Rachid has been on fire recently. By posting back to back Top 8s at Pro Tour *Dark Ascension* and now at Pro Tour *Avacyn Restored* this weekend, Denniz Rachid locked himself up for Platinum level in the Pro Players Club and guaranteed himself as the captain of Sweden's World **Magic** Cup team. Having already earned these prestigious (and lucrative) honors, Denniz Rachid now finds himself within three matches of accomplishing yet another amazing feat: becoming a Pro Tour Champion.
 

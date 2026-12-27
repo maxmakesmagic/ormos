@@ -69,7 +69,7 @@ archive_source:
   sha256: 1d395cd9d727222251d4b856e9df84dcdebec1981b553de82bd84fb2264c44de
 render_recovery: []
 ---
-About six months ago, I wrote a column called “[R&D R&R](https://web.archive.org/web/20120302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr17)” where I talked about what the R&D guys do here in our spare time. The article generated a really good response, so I filed away the idea that I would do another “peek into R&D” article later in the year.
+About six months ago, I wrote a column called “[R&D R&R](/en/articles/makingmagic/2002/04-22-r-d-r-r)” where I talked about what the R&D guys do here in our spare time. The article generated a really good response, so I filed away the idea that I would do another “peek into R&D” article later in the year.
 
 It’s now later in the year, so I figured it's time to pull the curtain back again to give you all some insight into what kind of shenanigans go on here at Wizards. Today’s column is just a collection of behind the scenes stories. Some of these stories are **Magic** related while others are not. But I do think it will give you all a better insight into the guys (and gals) that make your favorite game.
 
@@ -112,7 +112,7 @@ There is a short pause and then everyone claps.
 
 ### R&D Striques Bacqu
 
-While *Mercadian Masques* was in design (at the time codenamed "Archimedes" – see “[Codenames of the Game](https://web.archive.org/web/20120302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr33)” for more info), the book department named the book *Mercadian Masques.* I mentioned at the time that it wasn’t particularly a good name, but as the name was for the book and not the expansion I felt it wasn’t really my issue. But then a number of months later, the **Magic** brand team decided that the expansion and the book should have the same name. At this point it became my issue as I believed it was a horrible expansion name.
+While *Mercadian Masques* was in design (at the time codenamed "Archimedes" – see “[Codenames of the Game](/en/articles/makingmagic/2002/08-12-codename-of-the-game)” for more info), the book department named the book *Mercadian Masques.* I mentioned at the time that it wasn’t particularly a good name, but as the name was for the book and not the expansion I felt it wasn’t really my issue. But then a number of months later, the **Magic** brand team decided that the expansion and the book should have the same name. At this point it became my issue as I believed it was a horrible expansion name.
 
 You see, we have a list of things that an expansion name needs to have and *Mercadian Masques* missed on several counts. First, we like the names to be one word. It failed that criterion. Next, it’s important that the average **Magic** player know what the name means. Also failed. Third, the spelling should be such that players recognize the words. Failed again. And fourth, it has to sound cool. Now this is quite subjective, but I believe it failed this category big time. I felt strongly enough about this that I wrote a petition that I got every member of R&D (including Richard Garfield to sign) stressing that we felt the name was not appropriate for an expansion. While the **Magic** team was sympathetic, they felt adamant that the name of the book and expansion match and the book name had already been locked down. In short, they agreed with me but it was too late.
 

@@ -105,7 +105,7 @@ Whew. Okay. Back to the whys and hows of sequels.
 
 The Why
 
-There are lots of powerful practical reasons to revisit what has come before. As Mark Rosewater talked about on [Monday](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/106), sequels exist because they work. They feed our craving for the familiar. They build upon the characters and locales we came to love. They weave on nostalgia's loom, covering us in a future threaded with what's past, sheltering us from the unknown with proven success. If they didn't work, sequels wouldn't happen.
+There are lots of powerful practical reasons to revisit what has come before. As Mark Rosewater talked about on [Monday](/en/articles/greatdesignersearch2/2010/08-30-thank-you-sir-may-i-have-another), sequels exist because they work. They feed our craving for the familiar. They build upon the characters and locales we came to love. They weave on nostalgia's loom, covering us in a future threaded with what's past, sheltering us from the unknown with proven success. If they didn't work, sequels wouldn't happen.
 
 But all that aside, there's only one *why* I care about. From a story and flavor standpoint, there's only one good reason to do the sequel.
 
@@ -165,7 +165,7 @@ Well, friends, *prepare*.
 
 Letters of the Week
 
-Two weeks ago, during Opening Hand Week, I described a method to "[see the future](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/104)" using the opening hand of any **Magic** deck (note: "for entertainment purposes only," "your mileage may vary," "impossible to see the future is," and whatever other disclaimer-y boilerplate I should put here). It was goofy fun reading about your future-scrying openers and your interpretations of them, and I'm happy to say that everybody took it in the informal spirit it was intended. I share a few of them with you all here—thanks to all who generated a "prophecy" and sent it in.
+Two weeks ago, during Opening Hand Week, I described a method to "[see the future](/en/articles/savortheflavor/2010/08-18-seven-on-the-seven)" using the opening hand of any **Magic** deck (note: "for entertainment purposes only," "your mileage may vary," "impossible to see the future is," and whatever other disclaimer-y boilerplate I should put here). It was goofy fun reading about your future-scrying openers and your interpretations of them, and I'm happy to say that everybody took it in the informal spirit it was intended. I share a few of them with you all here—thanks to all who generated a "prophecy" and sent it in.
 
 Here's one from reader James—a bad opening-hand, perhaps, but a fine prophetic vehicle.
 
@@ -293,4 +293,4 @@ Next week: the return of an old nemesis—that *isn't*[Nicol Bolas](https://web.
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/524)
+[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20100901000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo)[![](http://media.wizards.com/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists-2)

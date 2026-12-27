@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ## Raphael Levy vs. Juliano Souza (Draft)
 
-[Vincent Lemoine vs. Ivan Floch (Draft)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm2)
+[Vincent Lemoine vs. Ivan Floch (Draft)](/en/events/2012/wmc12/round-2-a-clash-of-national-titans)
 
 This is something of a historic match just by virtue of existing. The first text feature match of the first round of the very first World **Magic** Cup could one day be a trivia question thrown out by Mark Rosewater during one of his many trivia segments.
 

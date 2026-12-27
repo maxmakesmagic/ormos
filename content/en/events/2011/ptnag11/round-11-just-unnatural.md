@@ -120,4 +120,4 @@ Unfortunately for him, Maynard added two more on his next turn: a [Blight Mamba]
 
 **Maynard 2, Cox 1**
 
-[Previous Feature Match](https://web.archive.org/web/20110612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm10) | [Next Feature Match](https://web.archive.org/web/20110612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm12)
+[Previous Feature Match](/en/events/2011/ptnag11/round-10-death-or-darksteel) | [Next Feature Match](/en/events/2011/ptnag11/round-12-cats-and-bombs)

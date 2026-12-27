@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[Brimaz, King of Oreskos](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) is one of the most powerful cards in *Born of the Gods*. Luis Scott-Vargas gave a pun-filled [review](https://web.archive.org/web/20140211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/282) of the card already, but today I want to showcase what a Brimaz deck might look like. As always, Patrick Chapin has been brewing and he has a solid-looking deck.
+[Brimaz, King of Oreskos](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimaz%2C+King+of+Oreskos) is one of the most powerful cards in *Born of the Gods*. Luis Scott-Vargas gave a pun-filled [review](/en/articles/top-decks/2014/01-17-introducing-top-decks) of the card already, but today I want to showcase what a Brimaz deck might look like. As always, Patrick Chapin has been brewing and he has a solid-looking deck.
 
 ![Brimaz, King of Oreskos](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Brimaz,%20King%20of%20Oreskos&options=)Slotting Brimaz into Mono-White Aggro is pretty easy, but Chapin was also singing the praises of [Eidolon of Countless Battles](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Countless+Battles). [Spirit of the Labyrinth](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth) makes a guest appearance as well.
 

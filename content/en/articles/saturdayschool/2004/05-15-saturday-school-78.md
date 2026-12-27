@@ -110,7 +110,7 @@ A: You can use the Vial to put these creatures into play, but as you're not payi
 
 ### *Fifth Dawn* Preview Questions
 
-15: Equipping may be done only when you could play a sorcery. With a [Vedalken Orrery](https://web.archive.org/web/20040515000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg122) in play, the times at which "you could play a sorcery" are altered. Does this mean that you can equip as an instant with Orrery in play?  
+15: Equipping may be done only when you could play a sorcery. With a [Vedalken Orrery](/en/articles/houseofcards/2004/05-06-either-orrery) in play, the times at which "you could play a sorcery" are altered. Does this mean that you can equip as an instant with Orrery in play?  
  -- David Chapman
 
 A: No, it doesn't. Vedalken Orrery changes the times when you can play nonland cards. Using the equip ability is "playing an activated ability", not "playing a card", so it's not affected.  

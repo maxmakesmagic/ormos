@@ -85,7 +85,7 @@ As you may already know, it's Feedback Week! While I'm sure there's room for fun
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf102_feedback.jpg)  
 
-[Last week](https://web.archive.org/web/20100803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/101) I set things in motion asking for your valued input regarding a few things:
+[Last week](/en/articles/seriousfun/2010/07-27-construct-deconstruct) I set things in motion asking for your valued input regarding a few things:
 
 > *   Votes and suggestions for some awesome new decks
 > *   Charging you to make your way to some local, or bigger, events
@@ -99,7 +99,7 @@ Which is exactly what I did over the TweetMTG weekend.
 
 The Few, The Proud, The Multiplayers
 
-While you can season any flavor of **Magic** with TweetMTG, I happened to have enough packs of ***Magic** 2011* handy for a local favorite: [Group Game Draft](https://web.archive.org/web/20100803000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/72). Armed with my computer and camera (which is, fortunately, [hard to forget](https://web.archive.org/web/20100803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/93) when you're at home) I let the players draft away while I refreshed the Twitter feed du jour.
+While you can season any flavor of **Magic** with TweetMTG, I happened to have enough packs of ***Magic** 2011* handy for a local favorite: [Group Game Draft](/en/articles/seriousfun/2010/01-05-group-game-draft). Armed with my computer and camera (which is, fortunately, [hard to forget](/en/articles/seriousfun/2010/06-01-a-boy-and-his-cube-not-the-tom-lapille-version) when you're at home) I let the players draft away while I refreshed the Twitter feed du jour.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf102_draftingFriends.jpg)  
 
@@ -274,11 +274,11 @@ While I was furiously focused on hitting F5 for most of the weekend, I know I wa
 
   
 
-[I love cube](https://web.archive.org/web/20100803000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/80) and all its great uses and stacking up the TweetMTG effects [Ass Whuppin'](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ass+Whuppin%27) style based on your choice of planeswalker ally sounds amazing. I wish I had tried TweetMTG that way.
+[I love cube](/en/articles/seriousfun/2010/03-02-chaos-to-the-third) and all its great uses and stacking up the TweetMTG effects [Ass Whuppin'](https://web.archive.org/web/20100803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ass+Whuppin%27) style based on your choice of planeswalker ally sounds amazing. I wish I had tried TweetMTG that way.
 
 [![](http://media.wizards.com/images/magic/daily/sf/sf102_twitterIcon03.jpg)](http://twitter.com/the_stybs)
 
-So here's the deal: it's *still* Feedback Week! Send me your amazing TweetMTG stories, either using the handy 'Respond via email' link below or mention @[the\_stybs](http://twitter.com/the_stybs) on Twitter. The catch is that, just like your decks and votes for [last week](https://web.archive.org/web/20100803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/101)'s article, I need your responses by tomorrow night—Wednesday, August 4.
+So here's the deal: it's *still* Feedback Week! Send me your amazing TweetMTG stories, either using the handy 'Respond via email' link below or mention @[the\_stybs](http://twitter.com/the_stybs) on Twitter. The catch is that, just like your decks and votes for [last week](/en/articles/seriousfun/2010/07-27-construct-deconstruct)'s article, I need your responses by tomorrow night—Wednesday, August 4.
 
 So there you go! Whether it's an awesome new deck or a vote of confidence in something new, you can help make a difference at U.S. Nationals. And if you just have a cool story from TweetMTG this weekend I'll be glad to hear that too. Either way, you're why I'm here week after week—this is your time to shine as well.
 

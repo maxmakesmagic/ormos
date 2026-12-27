@@ -40,7 +40,7 @@ render_recovery:
 ---
 The 2005 **Magic** State/Province/Territory/Island Champs assembled thousands of **Magic** players across dozens of states, provinces, territories, islands, cities, counties and prefectures, providing the first chance to play *Ravnica: City of Guilds* cards in a Standard event.
 
-As an added bonus, all the decklists are provided as ***Magic** Online* deck files in text (.txt) format. To download a deck, right-click the ".txt" icon in the upper-right corner of that deck and select "Save As..." Save that text file in your Program Files\\Magic Online\\decks folder. Then run ***Magic** Online* and load the text file to see the deck. For more information about using text files with ***Magic** Online*, [click here](https://web.archive.org/web/20220704214748/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/678).
+As an added bonus, all the decklists are provided as ***Magic** Online* deck files in text (.txt) format. To download a deck, right-click the ".txt" icon in the upper-right corner of that deck and select "Save As..." Save that text file in your Program Files\\Magic Online\\decks folder. Then run ***Magic** Online* and load the text file to see the deck. For more information about using text files with ***Magic** Online*, [click here](/en/articles/arcana/2004/10-26-magic-online-reads-text-files).
 
 ![Champs 2005](https://i.ormos.uk/4d/e3/4de38c7ac69abb9a4b93a290a22b7706cc0ff14ccd1e34e15b5876cf500de7a6.jpg)
 

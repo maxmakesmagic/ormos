@@ -189,7 +189,7 @@ From my perspective, decks from a limited card pool fall into two categories.
 
 **2)** “Underdog” decks are those built with an inexpensive card pool in mind. Owners of Underdogs take immense satisfaction in stomping those $500 foil netdecks. To the Underdog player, chase-rares aren’t worth chasing, Blastoderm was the best card ever printed, and “breaking” bad rares is a way of life. That’s right: Underdog is more a state of mind than a deck category.
 
-Although the people who wield them tend to be annoying, I really like Underdogs. Their creations are similar to [*Torment*-only decks](https://web.archive.org/web/20020314000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm7); they creatively use a limited card pool. But Underdogs are even more ambitious because they also attempt to make that limited card pool compete with a much larger one.
+Although the people who wield them tend to be annoying, I really like Underdogs. Their creations are similar to [*Torment*-only decks](/en/articles/houseofcards/2002/02-14-into-the-darkness); they creatively use a limited card pool. But Underdogs are even more ambitious because they also attempt to make that limited card pool compete with a much larger one.
 
 For your future Underdog decks, here are some basic guidelines for using a card pool of commons and uncommons. I’ll assume, for the purposes of this article, that you have access to all commons, most uncommons and no rares.\*
 

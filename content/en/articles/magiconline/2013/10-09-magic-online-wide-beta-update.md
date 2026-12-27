@@ -83,7 +83,7 @@ It's been a busy couple of months since my last update, so I wanted stop by and 
 
 Who's the New Guy?
 
-If you [missed the memo](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/08142013c), Mike Turian ([@mturian](http://twitter.com/mturian) on Twitter) joined the team recently as the digital product manager, and he and his team have taken over managing organized play, communication, new product releases, and everything else associated with the daily operations of **Magic Online**.
+If you [missed the memo](/en/articles/magiconline/2013/08-14-magic-online-is-growing-whats-next), Mike Turian ([@mturian](http://twitter.com/mturian) on Twitter) joined the team recently as the digital product manager, and he and his team have taken over managing organized play, communication, new product releases, and everything else associated with the daily operations of **Magic Online**.
 
 Mike's addition allows me to focus on new features and future development projects for **Magic Online**. We have a bunch of exciting things lined up, including the Wide Beta and leagues, but we released a smaller feature just a few weeks ago...
 
@@ -97,7 +97,7 @@ We're also working on updating **Magic Online**'s in-game help, so players can f
 
 What Upcoming Stability Updates?
 
-[When last we spoke](https://web.archive.org/web/20131009000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/256b), I told you that Wide Beta stability and performance was our primary focus. Well, that statement is still very true. While we really want to tackle some of the outstanding feature work, we know that delivering a stable and responsive program is critical to **Magic Online**'s success.
+[When last we spoke](/en/articles/magiconline/2013/07-17-wide-beta-update), I told you that Wide Beta stability and performance was our primary focus. Well, that statement is still very true. While we really want to tackle some of the outstanding feature work, we know that delivering a stable and responsive program is critical to **Magic Online**'s success.
 
 This summer we asked an external team of platform experts to review the state of the Wide Beta program and provide a recommended plan of action to address our stability and performance issues. After they presented their findings, we brought that team in to help us rebuild the foundation of the Wide Beta.
 
@@ -111,7 +111,7 @@ What, No New Feature Updates?
 
 Even though we aren't deploying features, we're definitely staying busy working on the new version of **Magic Online**.
 
-Design and business is spending this time reviewing player feedback, addressing outstanding design issues, and prioritizing our backlog of bugs to lock down a solid release plan after the stability work is completed. We've added some new digital designers [in the last few months](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09292013/loucks), and we're ensuring they're viewing and updating design direction for interface and game play elements.
+Design and business is spending this time reviewing player feedback, addressing outstanding design issues, and prioritizing our backlog of bugs to lock down a solid release plan after the stability work is completed. We've added some new digital designers [in the last few months](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros), and we're ensuring they're viewing and updating design direction for interface and game play elements.
 
 High on our list of priorities is collection management, particularly around how it relates to trading and deck building. We also know that players want a better way to browse their cards and are exploring ways to improve that process and make it more intuitive.
 
@@ -135,7 +135,7 @@ That said, as new features are being designed and developed, they are being done
 
 As for timelines, the official changeover to the new client will not happen this year. We need to integrate the stability work from our partners, and make sure we have time to address any major issues from that integration. This process will start later this year and stretch into the beginning of next year.
 
-We're also planning [another Wide Beta Spotlight](https://web.archive.org/web/20131009000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/06042013c) before we make the final switch-over. This was a great way to get feedback from players while making sure the system works as a whole, and we'll probably have something cool going on to help get players to try the new version if they haven't yet.
+We're also planning [another Wide Beta Spotlight](/en/articles/magiconline/2013/06-04-magic-online-wide-beta-spotlight-rescheduled) before we make the final switch-over. This was a great way to get feedback from players while making sure the system works as a whole, and we'll probably have something cool going on to help get players to try the new version if they haven't yet.
 
 Is that Everything?
 

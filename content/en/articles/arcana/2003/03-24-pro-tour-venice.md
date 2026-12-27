@@ -91,4 +91,4 @@ Meanwhile, Jordan Berkowitz had given a clinic on why his Beasts deck had brough
 
 Going into the finals, everyone knew how it would turn out. Lebedowicz was at an overwhelming advantage. Walamies knew it too. It only took three games. As the last damage was dealt, Lebedowicz was mobbed by his CMU-TOGIT fellows, and cheers went up across the hall. Congratulations to Osyp Lebedowicz, Pro Tour – Venice Champion!
 
-Follow all the Sideboard coverage of [2003 Pro Tour Venice](https://web.archive.org/web/20030324000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptven03).
+Follow all the Sideboard coverage of [2003 Pro Tour Venice](/en/articles/event-coverage/2003/03-23-live-coverage-of-2003-pro-tour-venice).

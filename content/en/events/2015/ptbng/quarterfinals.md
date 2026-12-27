@@ -52,11 +52,11 @@ archive_source:
   sha256: d41c6c87c287332ba2f0e3d2f344e50b7e8d900d7153fce3e14d82954179ecfe
 render_recovery: []
 ---
-[Anssi Alkio vs. Lee Shi Tian](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf1)
+[Anssi Alkio vs. Lee Shi Tian](/en/events/2014/ptbng14/quarterfinals-tap-out)
 
 ## Chris Fennell (Storm) vs. Jacob Wilson (Melira-Pod)
 
-[Shaun McLaren vs. Tim Rivera](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf3)
+[Shaun McLaren vs. Tim Rivera](/en/events/2014/ptbng14/quarterfinals-portent-of-betrayal)
 
 In the run up to the Top 8, there's a lot of speculation about match-ups, who'll win, who'll fall off, what match-ups certain players want to see, and, above all, how each player feels about their own chances.
 

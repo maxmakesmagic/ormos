@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, we had an entire cycle of common creatures called Gatekeepers for [our *Dragon's Maze* preview](https://web.archive.org/web/20130415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/242) here on Limited Information. Many of you noted how powerful these creatures are. Theories abound about when to take Gates, when to take Gatekeepers, and how it all may fit together. 
+Last week, we had an entire cycle of common creatures called Gatekeepers for [our *Dragon's Maze* preview](/en/articles/limitedinformation/2013/04-10-guildgate-go) here on Limited Information. Many of you noted how powerful these creatures are. Theories abound about when to take Gates, when to take Gatekeepers, and how it all may fit together. 
 
 The clues are certainly there. Gates matter. And if Gates matter, then having multiple colors probably matters too. And that's a big part of what we have all been waiting for: a wide-open format where we can brew up our own new color combinations on the fly.
 
@@ -85,7 +85,7 @@ Let's take a look at each one individually and see what we are working with.
 
 ![](https://i.ormos.uk/0c/39/0c39dd0cb9e28cfc346fced65a00930d99988df7dadb1c945afadcfc2ee03f77.jpg)  
 
-First things first: [Vanilla Test](https://web.archive.org/web/20130415000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15). Comparing power and toughness to converted mana cost is going to give a useful baseline from which to start our journey into this particular maze. Maze Sentinel, in this case, is a staunch one. A 3/6 for six mana. It's far from appalling, but it's also not very impressive. 
+First things first: [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). Comparing power and toughness to converted mana cost is going to give a useful baseline from which to start our journey into this particular maze. Maze Sentinel, in this case, is a staunch one. A 3/6 for six mana. It's far from appalling, but it's also not very impressive. 
 
 Add vigilance. Ok, I'm starting to come around a bit here. A 3/6 on the ground is nearly impossible to attack into, and giving it vigilance means that attacking with it will likely be very good as well. And we get to do both. Not too bad, but still not something I would be excited to run quite yet.
 

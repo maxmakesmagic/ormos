@@ -69,7 +69,7 @@ archive_source:
   sha256: 77971dc7883441118357d3b9cb3ce053f656d10d238c191de7e194e20849f142
 render_recovery: []
 ---
-Have you gotten your hands on any of the [Funko Pop! Planeswalkers](https://web.archive.org/web/20140711000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1431) yet? If not, you really should consider it. If you need any sense of just how awesome and fun these things are, you can, for instance, check out the Tales from the Pit comics Mark Rosewater has been publishing on his [Tumblr](http://www.tumblr.com/tagged/tales-from-the-pit) since picking up his set.
+Have you gotten your hands on any of the [Funko Pop! Planeswalkers](/en/articles/arcana/2014/02-18-announcing-funko-planeswalkers) yet? If not, you really should consider it. If you need any sense of just how awesome and fun these things are, you can, for instance, check out the Tales from the Pit comics Mark Rosewater has been publishing on his [Tumblr](http://www.tumblr.com/tagged/tales-from-the-pit) since picking up his set.
 
 ![](http://media.wizards.com/images/magic/daily/arcana/arc20140711_comic.jpg)
 

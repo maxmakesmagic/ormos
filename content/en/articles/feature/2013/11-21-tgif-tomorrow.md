@@ -329,7 +329,7 @@ Rakdos Aggro winning Grand Prix Santiago is probably one of the most exciting t
 
  
 
-The new Junk Midrange strategies are similar to the deck I played at [Pro Tour *Theros*](https://web.archive.org/web/20131121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome). Blood Baron of Vizkopa has proven itself as a main-deck card and Loxodon Smiter has become much stronger with cards like Spike Jester and Kalonian Tusker running around. These decks are great for players looking to take their game to the next level. The correct line of play can be very difficult with a deck like this, but playing correctly will be graciously rewarded. Thank Heliod that people still want to play the best creatures/Planeswalkers alongside Thoughtseize.
+The new Junk Midrange strategies are similar to the deck I played at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). Blood Baron of Vizkopa has proven itself as a main-deck card and Loxodon Smiter has become much stronger with cards like Spike Jester and Kalonian Tusker running around. These decks are great for players looking to take their game to the next level. The correct line of play can be very difficult with a deck like this, but playing correctly will be graciously rewarded. Thank Heliod that people still want to play the best creatures/Planeswalkers alongside Thoughtseize.
 
  
 
@@ -651,7 +651,7 @@ Here's a new and exciting take on the Black Devotion deck. Adding green to Black
 
  
 
-Hall of Famer Ben Stark decided to attend a local Super IQ event last weekend playing a Red Devotion deck similar to the one [ChannelFirebal](http://store.channelfireball.com/landing)l showed up with at [the Pro Tour](https://web.archive.org/web/20131121000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome). This version of the deck splashes green to gain access to Domri Rade and Mistcutter Hydra. Mistcutter Hydra drastically improves this deck's sideboarding plan against a lot of the scarier matchups; reach is precisely what a Fanatic of Mogis deck is looking for. Domri Rade is also an incredible tool for any deck that gets to play with Boros Reckoner. The interaction between Domri Rade and Boros Reckoner allows us to get ahead both in terms of board presence and card advantage. I would play this version of Red Devotion if I expected a lot of Black Devotion and Green Devotion decks at my FNM.
+Hall of Famer Ben Stark decided to attend a local Super IQ event last weekend playing a Red Devotion deck similar to the one [ChannelFirebal](http://store.channelfireball.com/landing)l showed up with at [the Pro Tour](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour). This version of the deck splashes green to gain access to Domri Rade and Mistcutter Hydra. Mistcutter Hydra drastically improves this deck's sideboarding plan against a lot of the scarier matchups; reach is precisely what a Fanatic of Mogis deck is looking for. Domri Rade is also an incredible tool for any deck that gets to play with Boros Reckoner. The interaction between Domri Rade and Boros Reckoner allows us to get ahead both in terms of board presence and card advantage. I would play this version of Red Devotion if I expected a lot of Black Devotion and Green Devotion decks at my FNM.
 
  
 

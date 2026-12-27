@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, I solicited questions through both email and my Twitter account. This week, I'll be answering them, as it's the end of Feedback Week! I've done this two times before, which you can find [here](https://web.archive.org/web/20110819000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/102) and [here](https://web.archive.org/web/20110819000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/110).
+Last week, I solicited questions through both email and my Twitter account. This week, I'll be answering them, as it's the end of Feedback Week! I've done this two times before, which you can find [here](/en/articles/latestdevelopments/2010/08-06-twitstorm) and [here](/en/articles/latestdevelopments/2010/10-01-twitstorm-part-2-scars-of-twitstorm).
 
 Before I start answering questions, I'd like to give some feedback on the questions I got. Many of the emails I received were long, some asked several different questions that weren't very well connected, and a few asked questions that didn't look very interesting to answer. These all made me less interested in answering them.
 

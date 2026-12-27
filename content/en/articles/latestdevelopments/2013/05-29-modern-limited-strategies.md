@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week on Latest Developments, [I talked about sideways strategies](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ld/248) and how they impact the process we use to create sets for Limited. What we did with *Modern Masters* was a little bit different, though. *Modern Masters* was really built on the back of powerful cards that we wanted to reprint, and that meant trying to find ways to highlight them in Limited. While not every card will fit perfectly into a draft strategy, we did our best when creating the format to make sure that as many as possible could show up in Limited. It also gave us the chance to reprint a number of popular build-arounds from years past and give players a Limited experience that is at a higher power level than we generally print in most expansions these days. 
+Last week on Latest Developments, [I talked about sideways strategies](/en/articles/latestdevelopments/2013/05-24-drafting-sideways) and how they impact the process we use to create sets for Limited. What we did with *Modern Masters* was a little bit different, though. *Modern Masters* was really built on the back of powerful cards that we wanted to reprint, and that meant trying to find ways to highlight them in Limited. While not every card will fit perfectly into a draft strategy, we did our best when creating the format to make sure that as many as possible could show up in Limited. It also gave us the chance to reprint a number of popular build-arounds from years past and give players a Limited experience that is at a higher power level than we generally print in most expansions these days. 
 
 ![](https://i.ormos.uk/20/ff/20ffd89bcdbe2bf517974bbb4cd6097f23449b5241d2064405ba5ff5eb800a69.jpg)
 
@@ -77,13 +77,13 @@ As I mentioned last week, we try to make sure that each color pair has a general
 
 Just to recap, here are the strategies that have already been talked about in various articles on DailyMTG.com:
 
-> WU—[Artifacts](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/249b)  
->  UB—[Faeries](https://web.archive.org/web/20130529000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/249)  
->  BG—[Graveyard/Dredge](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/249)  
->  RG—[Suspend/Storm](https://web.archive.org/web/20130529000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/249)  
->  RW—[Giants](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/249b)  
->  GW—[Tokens/Thalids](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/249)  
->  GU—[Ramp/Sunburst](https://web.archive.org/web/20130529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/249c)
+> WU—[Artifacts](/en/articles/limitedinformation/2013/05-29-modern-mastery-part-two)  
+>  UB—[Faeries](/en/articles/limitedinformation/2013/05-28-modern-mastery-part-one)  
+>  BG—[Graveyard/Dredge](/en/articles/makingmagic/2013/05-27-developing-masters)  
+>  RG—[Suspend/Storm](/en/articles/limitedinformation/2013/05-28-modern-mastery-part-one)  
+>  RW—[Giants](/en/articles/limitedinformation/2013/05-29-modern-mastery-part-two)  
+>  GW—[Tokens/Thalids](/en/articles/makingmagic/2013/05-27-token-of-appreciation)  
+>  GU—[Ramp/Sunburst](/en/articles/limitedinformation/2013/05-30-modern-mastery-part-three)
 
 That just leaves three—WB, UR, and BR. Luckily, I am here to tell you what two of those colors were set up to do. I think the last one will become obvious when you see the cards in blue and red. Let's just say that I wouldn't want to dampen the excitement by talking about it in arcane terms. The article would be too long to read; it would progress at a glacial pace. 
 

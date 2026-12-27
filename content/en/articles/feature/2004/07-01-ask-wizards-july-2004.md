@@ -150,7 +150,7 @@ render_recovery: []
 
 ### July 23, 2004
 
-**Q:** "In [Card of the Day 7/20/2004](https://web.archive.org/web/20040701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0704) you had [Mogg Fanatic](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) as your Card of the Day and stated that only [Mogg Fanatic](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and [Blood Pet](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Pet) made it into the set as a part of an original 5 card cycle that had 1 mana creatures with 'sac this card: do some neato stuff'. What were the other 3 cards?"  
+**Q:** "In [Card of the Day 7/20/2004](/en/articles/cardoftheday/2004/07-01-card-of-the-day-july-2004) you had [Mogg Fanatic](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) as your Card of the Day and stated that only [Mogg Fanatic](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) and [Blood Pet](https://web.archive.org/web/20040701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Pet) made it into the set as a part of an original 5 card cycle that had 1 mana creatures with 'sac this card: do some neato stuff'. What were the other 3 cards?"  
  --Arelius  
  Reykjavik, Iceland
 
@@ -202,7 +202,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, Content Manager, **magicthegathering.com**:
 
-"Sorry for the confusion Rodney. We posted a note at the bottom of the [last Saturday School](https://web.archive.org/web/20040701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rh130) but you're not the only one that missed it. For anyone that did miss it, Saturday School is currently undergoing some changes (including a new author) and is expected to be back sometime in August."  
+"Sorry for the confusion Rodney. We posted a note at the bottom of the [last Saturday School](/en/articles/saturdayschool/2004/07-03-saturday-school-85) but you're not the only one that missed it. For anyone that did miss it, Saturday School is currently undergoing some changes (including a new author) and is expected to be back sometime in August."  
 
 ### July 19, 2004
 
@@ -238,7 +238,7 @@ render_recovery: []
 
 ### July 15, 2004
 
-**Q:** "I was wondering if you were going to do a novel for *[Unhinged](https://web.archive.org/web/20040701000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr118)* like you do for the other expansions of **Magic**?"  
+**Q:** "I was wondering if you were going to do a novel for *[Unhinged](/en/articles/makingmagic/2004/04-05-unhinged-or-no)* like you do for the other expansions of **Magic**?"  
  --Warren, Goodyear, Arizona
 
 **A:** From **Brady Dommermuth**, **Magic** Creative Director:

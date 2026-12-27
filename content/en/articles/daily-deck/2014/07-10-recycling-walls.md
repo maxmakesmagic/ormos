@@ -83,7 +83,7 @@ Today's deck is from more than a decade ago, because the card involved has not b
 
 With aggressive Goblins running all over *Onslaught* Block Constructed, Jensen needed something to defend himself while ramping up to more powerful cards and turned to [Wall of Mulch](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch). The beauty of [Wall of Mulch](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch) is that it did not hurt his matchup against other slow decks. William would simply have the [Wall of Mulch](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch) replace itself so he could draw more impactful cards in the matchup. In *Magic 2015*, [Wall of Mulch](https://web.archive.org/web/20140710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Mulch) is back to provide some solid defense against aggressive decks while not being a dead draw against decks that can ignore an 0/4 defender.
 
-[Top 8 decklists for this event can be found here.](https://web.archive.org/web/20140710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/t8decks)
+[Top 8 decklists for this event can be found here.](/en/events/2003/ptven03/top-8-decks)
 
 <section class="archive-deck" data-deck id="william_jensens_green-white_vegetation">
 <h2>William Jensen's Green-White Vegetation</h2>

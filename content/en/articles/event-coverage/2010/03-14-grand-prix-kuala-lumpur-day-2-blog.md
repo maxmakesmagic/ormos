@@ -55,7 +55,7 @@ render_recovery:
 
 *   *by Ray “blisterguy” Walkinshaw*
 
-    [Sunday, 4:12p.m.](https://web.archive.org/web/20100314000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpkl10/day2decklists):
+    [Sunday, 4:12p.m.](/en/events/2010/gpkl10/grand-prixkuala-lumpur-day-2-decklists):
 
     Day 2 Deck Lists
 

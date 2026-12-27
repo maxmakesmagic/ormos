@@ -96,7 +96,7 @@ The 2008 New Zealand National Championship is a closed event. Invitations are aw
 
 *   All Nationals in 2008 will invite players based on Pro Tour Players Club level instead of Pro Points. All players that are Level 2 or higher Pro Tour Players Club Members as of the date of the National are invited to play in their country’s National.
 
-*   Players who currently have 10 or more points in the **[2008 Player of the Year Standing](https://web.archive.org/web/20030210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/poy08)** are already qualified for Nationals and are thus not allowed to play in Regionals or National Qualifier tournaments.
+*   Players who currently have 10 or more points in the **[2008 Player of the Year Standing](/en/articles/event-coverage/undated/2008-pro-tour-player-of-the-year)** are already qualified for Nationals and are thus not allowed to play in Regionals or National Qualifier tournaments.
 
 *   Top seventy five (75) players based on New Zealand Composite DCI ranking taken on **June 23, 2008**. Published June 23, 2008. There is no pass down for previously invited players, so if you have qualified via Regionals or Pro Standing your spot does not pass down.
 

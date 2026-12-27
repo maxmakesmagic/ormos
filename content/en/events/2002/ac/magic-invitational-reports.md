@@ -57,21 +57,21 @@ All the reports from **Magic's** All Star Game, known as the **Magic** Invitatio
 
 ### Magic Invitational 2002 - Seattle
 
-*   [Brian Kibler](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2002kibler)
-*   [Diego Ostrovich](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2002ostrovich)
-*   [Carlos Romao](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2002romao)
-*   [Tomi Walamies](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2002walamies)
+*   [Brian Kibler](/en/events/2001/mi/magic-invitational-report-brian-kibler-2)
+*   [Diego Ostrovich](/en/events/2001/mi/magic-invitational-report-diego-ostrovich)
+*   [Carlos Romao](/en/events/2001/mi/magic-invitational-report-carlos-romao)
+*   [Tomi Walamies](/en/events/2001/mi/magic-invitational-report-tomi-walamies)
 
 ### Magic Invitational 2001 - Cape Town
 
-*   [Kai Budde](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001budde)
-*   [Dan Clegg](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001clegg)
-*   [Brian Kibler](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001kibler)
-*   [Tom van de Logt](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001vandelogt)
-*   [Chris Pikula](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001pikula)
+*   [Kai Budde](/en/events/2001/mi/magic-invitational-report-kai-budde)
+*   [Dan Clegg](/en/events/2001/mi/magic-invitational-report-dan-clegg)
+*   [Brian Kibler](/en/events/2001/mi/magic-invitational-report-brian-kibler)
+*   [Tom van de Logt](/en/events/2001/mi/magic-invitational-report-tom-van-de-logt)
+*   [Chris Pikula](/en/events/2001/mi/magic-invitational-report-chris-pikula)
 *   [David Price](https://web.archive.org/web/20090604055800/https://www.wizards.com/sideboard/article.asp?x=sb20011126b)
-*   [Scott Richards](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001richards)
-*   [Gary Wise](https://web.archive.org/web/20090604055800/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/mi/2001wise)
+*   [Scott Richards](/en/events/2001/mi/magic-invitational-report-scott-richards)
+*   [Gary Wise](/en/events/2001/mi/magic-invitational-report-gary-wise-2)
 
 ### Magic Invitational 2000 - Sydney
 

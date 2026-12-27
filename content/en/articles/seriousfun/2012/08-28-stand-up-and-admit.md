@@ -238,7 +238,7 @@ In fact, I received several different responses all sharing that playing Noble i
 
 ### Realms Magic
 
-Some of you loved the idea of [the Stack](https://web.archive.org/web/20120828000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/66). Playing similar to a Cube while playing up the randomness, the Stack lends itself to big piles of cards and wacky interactions in each game. Dan Helland puts a twist on this twist with Realms **Magic**.
+Some of you loved the idea of [the Stack](/en/articles/seriousfun/2009/11-24-the-stack-and-back). Playing similar to a Cube while playing up the randomness, the Stack lends itself to big piles of cards and wacky interactions in each game. Dan Helland puts a twist on this twist with Realms **Magic**.
 
 > **Three Rules:**
 > 

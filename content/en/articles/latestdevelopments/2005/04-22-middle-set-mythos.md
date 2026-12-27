@@ -102,7 +102,7 @@ Let's get back to the world of Kamigawa. In other words, let's talk legends. In 
 
 ![Hokori, Dust Drinker](https://i.ormos.uk/1e/65/1e65570053ee065e814ef0d51a5f2c73c528e190de0e82c62198b9f3cbe5dbda.jpg)
 
-Ah, [Winter Orb](https://web.archive.org/web/20050422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb). What better card to discuss in light of all of Mr. Rosewater's [talk of fun](https://web.archive.org/web/20050422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr172)?
+Ah, [Winter Orb](https://web.archive.org/web/20050422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb). What better card to discuss in light of all of Mr. Rosewater's [talk of fun](/en/articles/makingmagic/2005/04-18-fun-fun-fun)?
 
 Most cards are not fun to lose to repeatedly. The first time you lose to Meloku, for instance, you might say, “Whoa. That guy is really solid. Cool.” After losing to him for the eleventh straight game, I'd expect something more along the lines of “\[scoops up cards\] Screw that stupid card. I hate him.” Players enjoy diversity of game play, and getting hammered by the same card game in and game out isn't very rewarding.
 

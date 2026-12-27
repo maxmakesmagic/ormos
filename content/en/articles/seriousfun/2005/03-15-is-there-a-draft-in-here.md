@@ -89,7 +89,7 @@ Expect me to push this in the future, even if some of you don't care for the for
 
 ### WHAT IS EMPEROR DRAFT?
 
-Some of this is review from past articles, so we'll move quickly. To know how to do emperor draft, first you need to know how to play emperor. You can find a more involved discussion [here](https://web.archive.org/web/20050315000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa99), but the basics of the format are as follows:
+Some of this is review from past articles, so we'll move quickly. To know how to do emperor draft, first you need to know how to play emperor. You can find a more involved discussion [here](/en/articles/seriousfun/2003/11-25-emperor-imperatives), but the basics of the format are as follows:
 
 1.  Play with six players: two teams of three.
 

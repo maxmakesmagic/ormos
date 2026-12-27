@@ -283,7 +283,7 @@ The legend here differentiates only population in the Top 8 and winners.
 
 ### Top Level Analysis… *of the top level*:
 
-Clearly the biggest movers and shakers were the decks this column hyped [last week](https://web.archive.org/web/20061102000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf117), G/W Ghazi-Glare and Solar Pox, the winners of the Kobe King's Games Standard tournament and the Star City Games $1500, respectively. Surprising, to me at least, was how well Dragonstorm did, peer to Solar Flare and U/W Control in first place finishes, with more Top 8s than either. What was *really* surprising was how my red headed stepchild, KarstenBot BabyKiller – a deck that I, tongue-in-cheek, tried to pass off as the Fanatic's (Frank clearly has too much class for a deck so crass) – held more than its own at the top, tied for third with three Champs victories with the nearly-as-surprising Dragonstorm and not-surprising-at-all U/W Control.
+Clearly the biggest movers and shakers were the decks this column hyped [last week](/en/articles/swimmingwithsharks/2006/10-26-set-the-target-be-the-man), G/W Ghazi-Glare and Solar Pox, the winners of the Kobe King's Games Standard tournament and the Star City Games $1500, respectively. Surprising, to me at least, was how well Dragonstorm did, peer to Solar Flare and U/W Control in first place finishes, with more Top 8s than either. What was *really* surprising was how my red headed stepchild, KarstenBot BabyKiller – a deck that I, tongue-in-cheek, tried to pass off as the Fanatic's (Frank clearly has too much class for a deck so crass) – held more than its own at the top, tied for third with three Champs victories with the nearly-as-surprising Dragonstorm and not-surprising-at-all U/W Control.
 
 I got innumerable emails, private messages, voicemails, notes passed across the classroom, and horse's heads on my pillow asking how I might tune KarstenBot BabyKiller for the current Standard. I told each and every person, and the thousands of lads and lassies who tune into ye olde podcast every week that I was turning my back on the deck for fear of turn-four Akroma, Angel of Wrath. At least twelve stalwarts proved me wrong, and three of those manascrewed their opponents all the way to first place finishes. Great job, guys! Way to prove the old man wrong.
 
@@ -977,7 +977,7 @@ Look for Solar Pox to grow up to be the most popular deck in the format for at l
 
 ### U/G Scryb & Force
 
-Quietly differentiating itself from “regular” U/G Aggro (see last week's [Swimming with Sharks](https://web.archive.org/web/20061102000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf117)), which is largely based on the Dutch Simic Aggro deck from the Netherlands Top 8, Scryb & Force is specifically borrowed from Naoki Shimizu in the Top 8 of the Lord of Magic tournament.
+Quietly differentiating itself from “regular” U/G Aggro (see last week's [Swimming with Sharks](/en/articles/swimmingwithsharks/2006/10-26-set-the-target-be-the-man)), which is largely based on the Dutch Simic Aggro deck from the Netherlands Top 8, Scryb & Force is specifically borrowed from Naoki Shimizu in the Top 8 of the Lord of Magic tournament.
 
 <section class="archive-deck" data-deck>
 <h2>Scrub and Force</h2>

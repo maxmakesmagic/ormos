@@ -65,7 +65,7 @@ Since it's Annihilation Week, I figured it would be a great time to brush up on 
 
 One of the first pieces of *Magic* slang new players pick up is the term "wrath." This is shorthand for a sweeper of some sort, a card that kills most or all of the creatures on the battlefield. The original wrath was, well, [Wrath of God](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), from all the way back in Alpha. That trope has continued throughout most of *Magic*'s history and even lives on to this day.
 
-Like all cards in Limited, when we evaluate a wrath effect, we have to weigh the upside as well as the downside of putting the card in our deck. We have to avoid falling into the trap of BCSM ([Best Case Scenario Mentality](https://web.archive.org/web/20140813000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/video2)) while also recognizing the benefit of the card. It's tricky business figuring out how good wrath effects are, as they tend to be incredibly powerful in some situations and quite poor in others.
+Like all cards in Limited, when we evaluate a wrath effect, we have to weigh the upside as well as the downside of putting the card in our deck. We have to avoid falling into the trap of BCSM ([Best Case Scenario Mentality](/en/events/2013/ptgtc13/video-feature-marshall-law-best-case-scenario-mentality)) while also recognizing the benefit of the card. It's tricky business figuring out how good wrath effects are, as they tend to be incredibly powerful in some situations and quite poor in others.
 
 Down
 

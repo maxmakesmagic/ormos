@@ -91,7 +91,7 @@ Sharfman agreed, pointing out his own combo of [Mortician Beetle](https://web.ar
 
 ![Pawn of Ulamog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pawn+of+Ulamog)
 
-For a more in-depth discussion, check out the [video draft tech with Brad Nelson](https://web.archive.org/web/20100529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsj10/videodraft2).
+For a more in-depth discussion, check out the [video draft tech with Brad Nelson](/en/events/2010/ptsj10/video-draft-tech-drafting-green-with-brad-nelson).
 
 <section class="archive-deck" data-deck id="sam_blacks_white-blue_levelers">
 <h2>Sam Black's White-Blue Levelers</h2>

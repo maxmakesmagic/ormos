@@ -53,7 +53,7 @@ render_recovery:
 ---
 ![](https://i.ormos.uk/4d/14/4d14fc95ba95a0ce71441b32e712b0defe67490eb9dd74f68870c7693b7c90c9.jpg)
 
-So far, the [predictions have panned out](https://web.archive.org/web/20030629000000/http://archive.wizards.com/default.asp?x=sideboard/natus03/t8profiles), with the exception of Justin Gary beating Jon Finkel in the Quarterfinals. The notion was that Finkel would beat Gary, lose to Wagener, then lose to Berkowitz in this playoff match. Because it didn't quite work out that way, Berkowitz will have a harder matchup here. 
+So far, the [predictions have panned out](/en/events/2003/natus03/top-8-profiles-and-predictions), with the exception of Justin Gary beating Jon Finkel in the Quarterfinals. The notion was that Finkel would beat Gary, lose to Wagener, then lose to Berkowitz in this playoff match. Because it didn't quite work out that way, Berkowitz will have a harder matchup here. 
 
 ### Game 1
 

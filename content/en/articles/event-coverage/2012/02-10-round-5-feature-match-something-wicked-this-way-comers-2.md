@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Matthew Costa (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_4)
+[Matthew Costa (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/round-4-feature-match-down-a-leak-without-a-paddle)
 
 ## Andre Mueller (Grand Summoning) vs. Adam Yurchick (White-Blue Delver)
 
-[Carrie Oliver vs. Ricky Sidher (Draft)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_6)
+[Carrie Oliver vs. Ricky Sidher (Draft)](/en/events/2012/ptdka12/round-6-feature-match-a-slow-death)
 
 Two time Pro Tour Top 8 competitor and resurgent pro Andre Mueller sat across the table from Adam Yurchick, a strikingly consistent American Pro who has flown a bit under the radar since his win at Grand Prix Houston in 2010.
 

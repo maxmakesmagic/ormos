@@ -66,15 +66,15 @@ If [Command Tower](https://web.archive.org/web/20131030000000/http://gatherer.wi
 
 ![](http://media.wizards.com/images/magic/daily/ct/ct271_partay.jpg)  
 
-There are ten new commander choices with [tomorrow's *Commander* (2013 Edition) release](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) (more on all of them next week), which means there's going to be plenty of new Commander decks being built over the next few weeks. One of my favorite articles from this week was [Bruce Richard's "It's a Process,"](https://web.archive.org/web/20131030000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/sf/271) a walkthrough of his method of building a new Commander deck around a new commander. 
+There are ten new commander choices with [tomorrow's *Commander* (2013 Edition) release](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) (more on all of them next week), which means there's going to be plenty of new Commander decks being built over the next few weeks. One of my favorite articles from this week was [Bruce Richard's "It's a Process,"](/en/articles/seriousfun/2013/10-29-its-a-process) a walkthrough of his method of building a new Commander deck around a new commander. 
 
-It's a process after [my own heart](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/222): 
+It's a process after [my own heart](/en/articles/seriousfun/2012/11-20-the-minds-eye): 
 
 *   Find a Cool Card and Figure Out What it Does
 *   Find More Cards to Go with It
 *   Tweak It
 
-While it doesn't dive into specific questions around, say, [building your deck with respect to the cards you have available](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/223), it *is* the core method of how most of us get from square one to a battle-ready Commander deck. Looking for related themes, similar cards, and obvious additions that fit are surefire ways to flesh out a 100-card stack. 
+While it doesn't dive into specific questions around, say, [building your deck with respect to the cards you have available](/en/articles/seriousfun/2012/11-27-a-dredged-deck), it *is* the core method of how most of us get from square one to a battle-ready Commander deck. Looking for related themes, similar cards, and obvious additions that fit are surefire ways to flesh out a 100-card stack. 
 
 But this personalized method isn't the only way to arrive for Commander night with a deck ready to go.
 
@@ -84,7 +84,7 @@ Let me set this up. You're reading this online. That means you care enough about
 
 So thanks for that. I appreciate it.
 
-Since you're reading this you're likely aware that I ask for responses every week. One theme that I've seen across responses is that many of you enjoy seeing and sharing entire Commander decklists. Time and time again, I'll get a brief blurb answering the weekly prompt (as requested, so thanks *again*!) followed by "and here's what the deck looks like:" with a complete 100-card list. The most popular articles I've received feedback on are where [we look at many different Commander decks](https://web.archive.org/web/20131030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ct/257) . 
+Since you're reading this you're likely aware that I ask for responses every week. One theme that I've seen across responses is that many of you enjoy seeing and sharing entire Commander decklists. Time and time again, I'll get a brief blurb answering the weekly prompt (as requested, so thanks *again*!) followed by "and here's what the deck looks like:" with a complete 100-card list. The most popular articles I've received feedback on are where [we look at many different Commander decks](/en/articles/command-tower/2013/07-25-heroes-and-monsters-of-ravnica) . 
 
 Are you connecting the dots here?
 
@@ -407,7 +407,7 @@ Galen's deck is the archetypical approach, focusing on maximizing the benefit cr
 
 > —Aric
 
-Different ways to make tokens, ramp up our mana, destroy opponents' things, and even make our mana. While it's not entirely different (there are always [staples that lend themselves to certain themes](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ct/250)) much of the deck draws from a different set of cards. It still maximizes [Roon of the Hidden Realm](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roon+of+the+Hidden+Realm) and shows you that if you wanted to piece together your own take you have a smorgasbord of deck parts to build from. 
+Different ways to make tokens, ramp up our mana, destroy opponents' things, and even make our mana. While it's not entirely different (there are always [staples that lend themselves to certain themes](/en/articles/top-decks/2013/06-06-pillars-and-foundations)) much of the deck draws from a different set of cards. It still maximizes [Roon of the Hidden Realm](https://web.archive.org/web/20131030000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roon+of+the+Hidden+Realm) and shows you that if you wanted to piece together your own take you have a smorgasbord of deck parts to build from. 
 
 What if strictly bouncing/flickering wasn't your cup of tea. Is there another Roon deck to draw from?
 
@@ -555,11 +555,11 @@ Tribal decks often run out of steam quickly: Once all your creatures are played 
 
 It's Alive! 
 
-Grabbing a ready-made deck or decklist isn't wrong for any format, even Commander. Bruce's plan is, as always, a sound one, but what going online or to a preconstructed deck allows you to do is *start playing immediately*. It's impossible to play **Magic** without a deck, and aside from [borrowing one your friends might have](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/136), finding a list to try for yourself is definitely a way to solve the problem. 
+Grabbing a ready-made deck or decklist isn't wrong for any format, even Commander. Bruce's plan is, as always, a sound one, but what going online or to a preconstructed deck allows you to do is *start playing immediately*. It's impossible to play **Magic** without a deck, and aside from [borrowing one your friends might have](/en/articles/seriousfun/2011/03-29-deck-swap), finding a list to try for yourself is definitely a way to solve the problem. 
 
 Possibly the best feature about going the route straight to a decklist is that it *doesn't have to stop there*. Bruce's third step was tweaking the deck you build. Once you play the preset list there's nothing that stops you from changing it in ways you want. While you didn't choose the original theme or cards, adapting it to be personal to you afterwards is as good as starting from *tabula rasa*. 
 
-If you have the time to build out your own deck, [Bruce's method is exactly where I'd start](https://web.archive.org/web/20131030000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/sf/271). For every other time, pick up a [preconstructed Commander deck tomorrow](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) and adapt it however you see fit. 
+If you have the time to build out your own deck, [Bruce's method is exactly where I'd start](/en/articles/seriousfun/2013/10-29-its-a-process). For every other time, pick up a [preconstructed Commander deck tomorrow](https://web.archive.org/web/20131030000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo) and adapt it however you see fit. 
 
 While we've spent a lot of time looking at how we build and grow our decks I've never heard much around the following questions: **When do you decide to take apart a Commander deck, and why?**
 

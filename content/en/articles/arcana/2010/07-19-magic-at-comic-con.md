@@ -81,4 +81,4 @@ Well, we have good news! Here's what's happening **Thursday, July 22**!
 
 That's right, you could see Mark Rosewater, Aaron Forsythe, Brian Tinsman, Richard Whitters, *and* others! And they'll be talking about ... well, let's let that be a surprise, shall we? Here's something you might be interested in, though: we happen to know that a few preview cards will be involved. So that's something!
 
-*   [**Full Schedule of Magic Events at San Diego Comic Con**](https://web.archive.org/web/20100719000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/sdcc2010)
+*   [**Full Schedule of Magic Events at San Diego Comic Con**](/en/events/2010/sdcc2010/san-diego-comic-con-magic-event-schedule)

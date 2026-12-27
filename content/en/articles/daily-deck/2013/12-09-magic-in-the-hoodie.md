@@ -55,7 +55,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-In [today's Serious Fun article](https://web.archive.org/web/20131209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/277), Bruce Richard provides a buyer's guide for the **Magic** player on your list (or for you, if you hand the article to your loved ones!). One of the gift ideas he mentions are [mana hoodies](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie) from [MTGMerch.com](http://www.mtgmerch.com/).
+In [today's Serious Fun article](/en/articles/seriousfun/2013/12-10-tis-the-season), Bruce Richard provides a buyer's guide for the **Magic** player on your list (or for you, if you hand the article to your loved ones!). One of the gift ideas he mentions are [mana hoodies](http://www.mtgmerch.com/catalogsearch/result/?q=hoodie) from [MTGMerch.com](http://www.mtgmerch.com/).
 
 We wanted to bring these up because once they sell out they are gone for good. Also because they are quite awesome. Don't take my word for it, though; check it out: 
 

@@ -79,7 +79,7 @@ Although it is Nonbasic Land Week here on the site, we've shown lots of nifty ti
  Five blocks, five Legendary Lands  
   
 
-*   **[Plateau(s)](https://web.archive.org/web/20030402000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/35)**  
+*   **[Plateau(s)](/en/articles/arcana/2002/02-20-plateau-s)**  
  The missing Alpha art  
   
 
@@ -87,5 +87,5 @@ Although it is Nonbasic Land Week here on the site, we've shown lots of nifty ti
 *Torment'*s redone illustrations  
   
 
-*   **[Alpha "Oops…" III](https://web.archive.org/web/20030402000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/70)**  
+*   **[Alpha "Oops…" III](/en/articles/arcana/2002/04-10-alpha-oops-iii-2)**  
  Where was [Volcanic Island](https://web.archive.org/web/20030402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Island)?

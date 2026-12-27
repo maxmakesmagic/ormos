@@ -53,14 +53,14 @@ archive_source:
   sha256: 8650ef0fda2fdce1394d345ea4cd5a4cc6ad1d3cabaea29c1391e01ba0de0b02
 render_recovery: []
 ---
- **[North America Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-na)**  
+ **[North America Qualifiers](/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-3)**  
  **[Latin America Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-la)**  
  **[Asia Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-asia)**  
  **[Japan Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-ja)**  
- **[Australia/New Zealand Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-aunz)**  
+ **[Australia/New Zealand Qualifiers](/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-4)**  
  **[France Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-fr)**  
  **[Italy Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers-it)**  
- **[United Kingdom and Ireland Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualfiers-uk)**  
+ **[United Kingdom and Ireland Qualifiers](/en/events/2004/columbus05/pro-tourcolumbus-05-qualifiers-2)**  
  **[Europe Qualifiers](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualfiers-europe)**  
  
 
@@ -70,7 +70,7 @@ render_recovery: []
 
 Wizards of the Coast® and America West Airlines® would like to offer our Pro Tour players the chance to get discounted airline tickets for Pro Tour Seattle!
 
-Find out [how it works!](https://web.archive.org/web/20090603133044/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/awest)
+Find out [how it works!](/en/events/2004/columbus05/2004-pro-tourcolumbus)
 
   
 

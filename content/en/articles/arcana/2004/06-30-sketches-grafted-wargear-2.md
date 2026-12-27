@@ -75,6 +75,6 @@ Time to get interactive. Click the buttons below the image to see the progressio
 
 ### 4\. Card
 
-And here's how you'll see the card in its final state, in booster packs of *Fifth Dawn*. Be sure to read up on ways to use [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear) in [today's Single-Card Strategies](https://web.archive.org/web/20040630000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as21) by Adrian Sullivan!
+And here's how you'll see the card in its final state, in booster packs of *Fifth Dawn*. Be sure to read up on ways to use [Grafted Wargear](https://web.archive.org/web/20040630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear) in [today's Single-Card Strategies](/en/articles/singlecardstrategies/2004/06-30-grafted-wargear) by Adrian Sullivan!
 
 ![Grafted Wargear](https://i.ormos.uk/0d/6b/0d6bb64743587d99fe274031fc4b67a92afeb8cfad385dd770853ab8096da595.jpg)

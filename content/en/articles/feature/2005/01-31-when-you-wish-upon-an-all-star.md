@@ -133,7 +133,7 @@ Here, with some explanation, is the 2005 *Magic* Invitational invite criteria: (
 
 ![](https://i.ormos.uk/1c/ee/1cee869ed087da6d8b682ba8510f84ef51e68ac3717a13826ec4e5545243c383.jpg)  
 *Bob Maher, Winner  
-[Magic Invitational 2004](https://web.archive.org/web/20050131000000/http://archive.wizards.com/Default.asp?x=mtgevent/mi04/welcome)*
+[Magic Invitational 2004](/en/events/2004/mi04/live-coverage-of-the-2004-magic-invitational)*
 
 ### Slot 1) Last Year's Magic Invitational Winner (Locked Slot)
 

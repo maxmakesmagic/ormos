@@ -83,7 +83,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/23/e1/23e190de0589e33be14be3c95e324e0653c359aafa5303c10cf6450ce20774e7.png)
 
-hen Emrakul, Ulamog, and Kozilek walked the plane the first time thousands of years ago, the epic destruction they wreaked was the stuff of legend. We know that those legends [became distorted over time](https://web.archive.org/web/20100414000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/82), eventually giving rise to the merfolk deities Emeria, Ula, and Cosi.
+hen Emrakul, Ulamog, and Kozilek walked the plane the first time thousands of years ago, the epic destruction they wreaked was the stuff of legend. We know that those legends [became distorted over time](/en/articles/savortheflavor/2010/03-17-gods-and-monsters), eventually giving rise to the merfolk deities Emeria, Ula, and Cosi.
 
 ![](https://i.ormos.uk/09/2d/092de9e19b4531a663fae5967cfd2b195c09ce6e5f6063a24d093e8b68d5435d.jpg)
 
@@ -115,7 +115,7 @@ When Emrakul, Ulamog, and Kozilek were first lured to Zendikar several thousand 
 
 Angels were among the first creatures that attempted to mount a resistance. Archangels drew their swords and stood between the Eldrazi and the land of Zendikar, preparing to fight the monstrosities head-on for the survival of their world. But the Eldrazi weren't the run-of-the-mill kind of wickedness the angels were used to fighting. The Eldrazi abominations radiated an otherworldly aura of devouring power that easily cut through even the angelic resistance.
 
-But despite their unearthly power, the Eldrazi failed to wipe out the angels completely. They failed, too, to turn the angels into a kind of slave race, [as they did with the vampires](https://web.archive.org/web/20100414000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/84). But the Eldrazi still left their mark, and the angels have borne the scars for millennia.
+But despite their unearthly power, the Eldrazi failed to wipe out the angels completely. They failed, too, to turn the angels into a kind of slave race, [as they did with the vampires](/en/articles/feature/2010/03-29-the-eldrazi-arisen). But the Eldrazi still left their mark, and the angels have borne the scars for millennia.
 
 *   The Blinding Halo
 

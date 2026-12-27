@@ -90,7 +90,7 @@ render_recovery: []
 
 "[Tsabo's Web](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo%27s+Web) is another card from the *Invasion* block that was made to defuse a problem from *Masques*--[Rishadan Port](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Port). But the Web was made to counteract a specific card, not a deck. At the other end of the spectrum are cards like [Imi Statue](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imi+Statue) and [Cranial Extraction](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Extraction), which were made to help fight against an entire block. With *Mirrodin* potentially filling constrcuted with artifact-heavy decks and dedicated combo decks (like [Krark-Clan Ironworks](https://web.archive.org/web/20041101000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krark-Clan%2BIronworks)), we wanted to have good countermeasures available regardless of what the actual decks looked like.
 
-"Development is always looking to shore up weaknesses in the metagame by making cards that are good against dominant strategies, but we generally try to hide them. For more examples, check out my article '[Top Ten Cards from Development](https://web.archive.org/web/20041101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af38).'"
+"Development is always looking to shore up weaknesses in the metagame by making cards that are good against dominant strategies, but we generally try to hide them. For more examples, check out my article '[Top Ten Cards from Development](/en/articles/latestdevelopments/2004/10-29-top-10-cards-from-development).'"
 
   
 
@@ -153,7 +153,7 @@ render_recovery: []
 
 "Thanks for your email, Ryan.
 
-"Not only does Wizards consider it...we are doing it! ***Magic** Online* will hold the first ever Prismatic Format Premier Event on Sunday, November 28 at 9AM PST. You can [read about the details here](https://web.archive.org/web/20041101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article111704).
+"Not only does Wizards consider it...we are doing it! ***Magic** Online* will hold the first ever Prismatic Format Premier Event on Sunday, November 28 at 9AM PST. You can [read about the details here](/en/articles/magiconline/2004/11-17-thanksgiving-holiday-weekend-events).
 
 "As for other formats (such as Team), we are always evaluating formats for ***Magic** Online* events."
 

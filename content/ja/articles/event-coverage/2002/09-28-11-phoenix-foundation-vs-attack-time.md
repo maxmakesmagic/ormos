@@ -61,7 +61,7 @@ render_recovery: []
 **■Table C:**  
 **Marco Blume vs. Peter Guevin**
 
-　Aaron Forsythe による[ドラフト考察記事](https://web.archive.org/web/20020928000000/http://archive.wizards.com/default.asp?x=sideboard/ptbos02/obtrja)をぜひとも一読していただきたい。
+　Aaron Forsythe による[ドラフト考察記事](/ja/events/2002/ptbos02/oddysey-block-team-rochester)をぜひとも一読していただきたい。
 
 　なぜなら、まさしく Phoenix Foundation が行ったのがこの記事で取り上げられている最新の流行ともいうべきスタイルのドラフティングだからである。この C 卓でいえば、システムクリチャーを除去できない青緑に落ち着いた Peter Guevin に対して相性のよい赤白という色を Marco Blume が選択しているわけだ。ちなみに、B 卓の Budde は緑白を選んでいるわけだが、Thomas Guevin はこれに対応すべくして無理やりに赤白をドラフトしてしまい、やはり様々なほころびが生じてしまっている。そのほころびからこぼれでたカードを Dirk Babrowski らがきれいに吸収し、実に強力なデッキに仕上げたのである。
 

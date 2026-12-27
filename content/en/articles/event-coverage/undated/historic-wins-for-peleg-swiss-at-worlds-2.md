@@ -153,7 +153,7 @@ Team Austria
 
 *   *By Brian David-Marshall*
 
-    [Column](https://web.archive.org/web/20220820003320/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd310): Opening Up a New World
+    [Column](/en/articles/theweekthatwas/2007/12-14-opening-up-a-new-world): Opening Up a New World
 *   *By Mike Flores*
 
     [Column](/en/articles/swimmingwithsharks/2007/12-13-the-best-decks-in-the-worlds-2007): The Best Decks in the Worlds – 2007

@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Ben Stark (Boros Blitz) vs. Gaudenis Vidugiris (Bant Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm4)
+[Ben Stark (Boros Blitz) vs. Gaudenis Vidugiris (Bant Control)](/en/events/2013/ptdgm13/round-4-three-games)
 
 ## Eric Froehlich (Esper Control) vs. Bob Maher (Bant Control)
 
-[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm6)
+[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](/en/events/2013/ptdgm13/round-6-one-step-ahead)
 
 * * *
 

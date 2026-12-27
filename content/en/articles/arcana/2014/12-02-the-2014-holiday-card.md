@@ -73,11 +73,11 @@ In case you're curious, here are the previous Holiday Cards:
 
  
 
-*   [2013](https://web.archive.org/web/20141202000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1380): Stocking Tiger
-*   [2012](https://web.archive.org/web/20141202000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1124): Naughty // Nice
-*   [2011](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/852): Yule Ooze
-*   [2010](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/605): Snow Mercy
-*   [2009](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/340): Season's Beatings
-*   [2008](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/340): Evil Presents
-*   [2007](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/340): Gifts Given
-*   [2006](https://web.archive.org/web/20141202000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/340): Fruitcake Elemental
+*   [2013](/en/articles/arcana/2013/12-06-a-visit-from-the-holiday-promo): Stocking Tiger
+*   [2012](/en/articles/arcana/2012/12-13-the-2012-holiday-card): Naughty // Nice
+*   [2011](/en/articles/arcana/2011/11-29-the-2011-holiday-card-2): Yule Ooze
+*   [2010](/en/articles/arcana/2010/12-17-wallpaper-of-the-week-snow-mercy): Snow Mercy
+*   [2009](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Season's Beatings
+*   [2008](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Evil Presents
+*   [2007](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Gifts Given
+*   [2006](/en/articles/arcana/2009/12-11-wallpapers-of-the-week-holiday-cards): Fruitcake Elemental

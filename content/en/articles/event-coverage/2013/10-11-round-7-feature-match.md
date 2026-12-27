@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[(15) Luis Scott-Vargas (Nykthos Red) vs. Paul Rietzl (Orzhov Midrange)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm6)
+[(15) Luis Scott-Vargas (Nykthos Red) vs. Paul Rietzl (Orzhov Midrange)](/en/events/2013/ptths13/round-6-feature-match)
 
 ## Kai Budde (Mono-Blue Devotion) vs. Osyp Lebedowicz (Selesnya Aggro)
 
-[Patrick Chapin (Orzhov Midrange) vs. Jon Finkel (Mono-Blue Devotion)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm8)
+[Patrick Chapin (Orzhov Midrange) vs. Jon Finkel (Mono-Blue Devotion)](/en/events/2013/ptths13/round-8-feature-match)
 
 * * *
 

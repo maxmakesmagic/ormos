@@ -154,7 +154,7 @@ The judge explained that it was a Mine despite the fact that the art depicts a t
   
 ![](https://i.ormos.uk/67/d1/67d1b0900dd71eba468c6b728760bfa7e648c0add68d8218c1ee18f785f61478.jpg)*Alan Comer, smiling to the beat of a different Thrummer.*
 
-Alan Comer was somewhat chagrined by the list that was ultimately [posted in my column today](https://web.archive.org/web/20060729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd238). He had been working on the deck throughout the day and was trying to locate [Counterbalance](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)s to squeeze into the deck but had only secured one at the point I typed up the list - and had not actually taken anything out for it.
+Alan Comer was somewhat chagrined by the list that was ultimately [posted in my column today](/en/articles/theweekthatwas/2006/07-28-inside-u-s-nationals). He had been working on the deck throughout the day and was trying to locate [Counterbalance](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterbalance)s to squeeze into the deck but had only secured one at the point I typed up the list - and had not actually taken anything out for it.
 
 Since Thursday he has honed the list somewhat by cutting red out of the deck entirely and turning to a cycle of Reminisce and Dampen Thought as his kill mechanism. He also added [Repeal](https://web.archive.org/web/20060729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repeal), a card that has been key to him holding onto far more packs than he did Thursday (when you beat the gunslinger you win a booster).
 

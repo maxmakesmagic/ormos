@@ -105,7 +105,7 @@ Welcometo Green Week! This week we'll be exploring the color of nature and growt
 
 As I've mentioned in previous columns, I believe one of Richard Garfield's most innovative creations when he made the game of **Magic** was the color wheel. The color wheel is the one thing that ties together all the flavor and mechanical aspects of the game. To me, it is the heart of **Magic**. As such, I have spent a great deal of time understanding how the color wheel works.
 
-Many months ago, I wrote an article explaining why the colors hate one another (“[Hate Is Enough](https://web.archive.org/web/20021021000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/14)”). This was my first attempt to introduce an in-depth view of the color wheel. Today, I'm going to continue by focusing on the flavor and philosophy of a particular color. Being that it's Green Week, I thought it best to start with green.
+Many months ago, I wrote an article explaining why the colors hate one another (“[Hate Is Enough](/en/articles/feature/2002/02-19-hate-is-enough)”). This was my first attempt to introduce an in-depth view of the color wheel. Today, I'm going to continue by focusing on the flavor and philosophy of a particular color. Being that it's Green Week, I thought it best to start with green.
 
 <table><tbody><tr><td><br><i>This screen is used to explain green to new players on playmagic.com.</i></td></tr></tbody></table>
 

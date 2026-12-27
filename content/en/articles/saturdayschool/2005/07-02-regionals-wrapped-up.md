@@ -216,7 +216,7 @@ Last weekend thousands of players competed all around the world for their chance
 
 **A**: Yes, all versions of a card (with regular backs) are legal so long as any version is legal. With *Eighth Edition* in Standard, earlier versions of those cards are perfectly legal.
 
-Speaking of the Core Sets, *Ninth Edition* hits stores in less than a month. July 29th is the debut of the new Core Set. On August 20th, *Ninth Edition* will replace *Eighth Edition* in Standard. Scott Johns has already started the [Countdown](https://web.archive.org/web/20050702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/271), and you can expect plenty more from **magicthegathering.com** in the upcoming weeks.
+Speaking of the Core Sets, *Ninth Edition* hits stores in less than a month. July 29th is the debut of the new Core Set. On August 20th, *Ninth Edition* will replace *Eighth Edition* in Standard. Scott Johns has already started the [Countdown](/en/articles/feature/2005/06-27-countdown-to-ninth-edition), and you can expect plenty more from **magicthegathering.com** in the upcoming weeks.
 
 Class dismissed.
 

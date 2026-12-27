@@ -103,7 +103,7 @@ render_recovery: []
 
 **A:** From **Paul Sottosanti**, **Magic** R&D:
 
-"It’s a little known fact that I was actually the model for Matt Cavotta’s painting of [Goblin Piledriver](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) that he briefly referenced in his [recent article](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/252). No, I wasn’t the goblin with the chin rings (I wish)…I’m actually the guy in the middle getting choked to death. It was rather painful to hold that pose for several hours, but well worth it.
+"It’s a little known fact that I was actually the model for Matt Cavotta’s painting of [Goblin Piledriver](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Piledriver) that he briefly referenced in his [recent article](/en/articles/feature/2005/02-21-the-big-deal-about-little-pictures). No, I wasn’t the goblin with the chin rings (I wish)…I’m actually the guy in the middle getting choked to death. It was rather painful to hold that pose for several hours, but well worth it.
 
 "Okay, that’s not really true. The lead designer of *Mirage* and *Visions*, Joel Mick, can claim the first occurrence of a designer’s face appearing in a **Magic** card. Since [Jalum Tome](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalum+Tome) is named after him (his initials are JLM, which makes Jalum if you try to pronounce it), someone thought it would be cute to fit him into the art of [Jalum Grifter](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalum+Grifter) in *Unglued*. Since then, Richard Garfield has also found himself on the front of a card, with the aptly named [Richard Garfield, Ph.D.](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Richard+Garfield%2C+Ph.D.) appearing in *Unhinged*.
 
@@ -138,7 +138,7 @@ render_recovery: []
 
 **A:** From **Matt Place**, **Magic** R&D:
 
-"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr11)'"  
+"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)'"  
 
 ### December 26, 2005
 
@@ -230,21 +230,21 @@ Ireland
 
 ### 2005
 
-[July 25](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0705) (Core Set Week)  
-[June 27](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0605) (Beatdown Week)  
-[Tuesday, May 31](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (Monday was an off day for Memorial Day)  
-[May 16](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (during *Saviors of Kamigawa* previews)  
-[May 9](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (the other week of *Saviors* previews)  
-[January 10](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0105) (*Betrayers of Kamigawa* previews)
+[July 25](/en/articles/cardoftheday/2005/07-01-card-of-the-day-july-2005) (Core Set Week)  
+[June 27](/en/articles/cardoftheday/2005/06-01-card-of-the-day-june-2005) (Beatdown Week)  
+[Tuesday, May 31](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (Monday was an off day for Memorial Day)  
+[May 16](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (during *Saviors of Kamigawa* previews)  
+[May 9](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (the other week of *Saviors* previews)  
+[January 10](/en/articles/cardoftheday/2005/01-03-card-of-the-day-january-2005-2) (*Betrayers of Kamigawa* previews)
 
 ### 2004
 
-[December 6](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1204) (This one revolves around a common number. The embarrassing thing is that I can't remember why that number was relevant at the time for the site! If anyone figures it out please post to the message boards!)  
-[November 23](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (The week leading in to Thanksgiving)  
-[November 15](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (One of my (silly) favorites, this was during *Unhinged* previews)  
-[November 8](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (also *Unhinged* previews)  
-[November 1](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (Monty Ashley did this one while I was away. It's tough but also pretty cool.)  
-[October 4](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1004) (a fun one)
+[December 6](/en/articles/cardoftheday/2004/12-01-card-of-the-day-december-2004) (This one revolves around a common number. The embarrassing thing is that I can't remember why that number was relevant at the time for the site! If anyone figures it out please post to the message boards!)  
+[November 23](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (The week leading in to Thanksgiving)  
+[November 15](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (One of my (silly) favorites, this was during *Unhinged* previews)  
+[November 8](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (also *Unhinged* previews)  
+[November 1](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (Monty Ashley did this one while I was away. It's tough but also pretty cool.)  
+[October 4](/en/articles/cardoftheday/2004/10-01-card-of-the-day-october-2004) (a fun one)
 
 "Once you get past there you start getting into the period where I was doing the Card of the Day cycles a lot more often, so for those so-inclined I'll leave the rest of the finding to you.
 
@@ -273,11 +273,11 @@ Ireland
 
 "Use 3: Negate Trades
 
-"This is where we start to get wacky. Every card has a use -- but some uses require more imagination than others. Tel-Jilad Stylus has done good work for me in the past. The key to the card is that it targets a permanent you \*own\*, not one you control. This is an excellent, cheap, repeatable way to get rid of permanents you own that an opponent controls. It doesn't matter how big it is, what kind of permanent it is, whether it's indestructible.... The best ways to abuse the Stylus are either by making trades or giving your opponent tokens. Exchange control of two permanents with [Confusion in the Ranks](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks), then use the Stylus on the permanent you just gave your opponent -- Now you have your opponent's permanent, and your opponent has nothing! It works with [Avarice Totem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) as well. (See "[The Eyes Have It](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg134)") Another trick? When you play [Hunted Horror](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror), your opponent gets two 3/3 creature tokens. You own those token creatures since you controlled the ability that created them, so you can Stylus them into oblivion.
+"This is where we start to get wacky. Every card has a use -- but some uses require more imagination than others. Tel-Jilad Stylus has done good work for me in the past. The key to the card is that it targets a permanent you \*own\*, not one you control. This is an excellent, cheap, repeatable way to get rid of permanents you own that an opponent controls. It doesn't matter how big it is, what kind of permanent it is, whether it's indestructible.... The best ways to abuse the Stylus are either by making trades or giving your opponent tokens. Exchange control of two permanents with [Confusion in the Ranks](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks), then use the Stylus on the permanent you just gave your opponent -- Now you have your opponent's permanent, and your opponent has nothing! It works with [Avarice Totem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) as well. (See "[The Eyes Have It](/en/articles/houseofcards/2004/07-29-the-eyes-have-it)") Another trick? When you play [Hunted Horror](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror), your opponent gets two 3/3 creature tokens. You own those token creatures since you controlled the ability that created them, so you can Stylus them into oblivion.
 
 "Use 4: Recursion Fun
 
-"Sometimes you want to put one of your permanents on the bottom of your library just so you can search it back up! That's what the Stylus-Avarice Totem deck mentioned above does. Earlier in the year, I [wrote about a deck](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg166) that uses [Reito Lantern](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern) as part of a [Verdant Succession](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Succession) engine. By repeatedly putting green cards like [Mystic Snake](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) or [Sakura-Tribe Elder](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) back into my library, I could keep fetching them over and over as the game progressed. The [Reito Lantern](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern) mechanic let me mimic having infinite numbers of these creatures (not just four!) until I could achieve a nearly unbreakable [Mystic Snake](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) lock.
+"Sometimes you want to put one of your permanents on the bottom of your library just so you can search it back up! That's what the Stylus-Avarice Totem deck mentioned above does. Earlier in the year, I [wrote about a deck](/en/articles/houseofcards/2005/03-10-funny-farm) that uses [Reito Lantern](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern) as part of a [Verdant Succession](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Succession) engine. By repeatedly putting green cards like [Mystic Snake](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) or [Sakura-Tribe Elder](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) back into my library, I could keep fetching them over and over as the game progressed. The [Reito Lantern](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reito+Lantern) mechanic let me mimic having infinite numbers of these creatures (not just four!) until I could achieve a nearly unbreakable [Mystic Snake](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystic+Snake) lock.
 
 "As you see, this mechanic actually has multiple purposes. Some were specifically intended. Some were left for deck designers to dream up. But no matter what cards you asked about, the answer would have been yes -- every card, every mechanic has a purpose. If it's not apparent to you what it is, that just means it's up to you to puzzle out!"
 
@@ -299,7 +299,7 @@ Ireland
 
 ### December 14, 2005
 
-**Q:** "Mark Rosewater and others have repeatedly [said](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr97) how the 'free' mechanic from Urza Block is 'inherently broken' and that most of the cards with the ability are overpowered. However, cards like [Early Harvest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest), [Turnabout](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turnabout), and [Rude Awakening](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) that untap all lands you control instead of a set number of lands don't seem to be considered 'inherently broken'. I was wondering what makes the cards with the 'free' mechanic broken but these other cards not broken."  
+**Q:** "Mark Rosewater and others have repeatedly [said](/en/articles/makingmagic/2003/11-10-make-no-mistake) how the 'free' mechanic from Urza Block is 'inherently broken' and that most of the cards with the ability are overpowered. However, cards like [Early Harvest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest), [Turnabout](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turnabout), and [Rude Awakening](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) that untap all lands you control instead of a set number of lands don't seem to be considered 'inherently broken'. I was wondering what makes the cards with the 'free' mechanic broken but these other cards not broken."  
  --Andrew  
  State College, Pennsylvania, USA
 
@@ -362,7 +362,7 @@ Ireland
 
 **A:** From **Paul Sottosanti**, **Magic** R&D:
 
-"Actually, Mike Flores has already explained the [origins of the word 'mise'](https://web.archive.org/web/20051201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/0503) on this very site. Just scroll down to the May 13th question.
+"Actually, Mike Flores has already explained the [origins of the word 'mise'](/en/events/2002/askpros/ask-the-pros-may-2003) on this very site. Just scroll down to the May 13th question.
 
 "As far as the *Unhinged* card, we were looking for a chance to make a reference to one of the more popular pieces of **Magic** slang. (There was also some talk of making a card called 'Thanks Barn!' but for better or worse that didn't make it into the set. It did, however, show up in the secret message that may or may not exist on the cards.) The mechanic just refers to the fact that, when you cast this card, you have a chance to get lucky ('mise') and turn it into [Ancestral Recall](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). Of course, tricky players could use it alongside cards that let them know the [Sensei's Divining Top](https://web.archive.org/web/20051201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sensei%2527s%2BDivining%2BTop) card of their library, but I don't know anyone who would do something like that, and I certainly hope you don't either."
 

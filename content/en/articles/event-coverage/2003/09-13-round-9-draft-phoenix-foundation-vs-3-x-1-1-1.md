@@ -57,7 +57,7 @@ That is the only word you can use to describe Phoenix Foundation's devastating r
 
 ![](https://i.ormos.uk/97/5b/975bd7a91c79dc54d178c9c860d710f278a8227093ac58b9388fb6478e05ee1c.jpg)
 
-When asked in a quick question about what it would take to derail Kai and company, Jon Finkel [answered simply](https://web.archive.org/web/20030913000000/http://archive.wizards.com/default.asp?x=sideboard/ptbos03/questions), "Random variance." Enter the random variance.
+When asked in a quick question about what it would take to derail Kai and company, Jon Finkel [answered simply](/en/events/2003/ptbos03/quick-interviews), "Random variance." Enter the random variance.
 
 (3 x1) -1 +1 is pretty random as far as team names go. In fact, no one seems to know what it means. It was an early morning name change after the first choice was deemed too "unsavory" for the competition. Mike Long is the most recognizable name on the team followed closely by recently unbanned Justin Schneider and yet neither of them is sitting in the pilot seat for this event. Their B player--with the unappealing job of taking down Kai--is Mike Krzywicki. This unlikely trio ran roughshod over the competition at Grand Prix - Pittsburgh and was looking to put an impressive notch in their collective belts.
 

@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[John Cuvelier vs. Jarvis Yu (Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
+[John Cuvelier vs. Jarvis Yu (Draft)](/en/events/2012/ptrtr12/round-11-what-did-yu-expect)
 
 ## Orrin Beasley (Scapeshift) vs. Christian Calcano (Doran)
 
-[Paulo Vitor Damo da Rosa (Jund) vs. Kenji Tsumera (RUG)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
+[Paulo Vitor Damo da Rosa (Jund) vs. Kenji Tsumera (RUG)](/en/events/2012/ptrtr12/round-13-hall-of-fame-showdown)
 
 * * *
 

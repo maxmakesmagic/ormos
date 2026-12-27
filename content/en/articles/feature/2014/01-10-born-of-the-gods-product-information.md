@@ -65,7 +65,7 @@ render_recovery: []
 **Twitter Hashtag:**[#MTGBNG](https://twitter.com/#!/search/realtime/%23MTGBNG)
 
 **[Complete *Born of the Gods* Credits](https://web.archive.org/web/20140110000000/https://magic.wizards.com/magic/TCG/productarticle.aspx?x=mtg/tcg/bornofthegods/credits)**  
-**[*Born of the Gods* Mechanics](https://web.archive.org/web/20140110000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/bornofthegodsmechanics)**  
+**[*Born of the Gods* Mechanics](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)**  
 
 *   [*Born of the Gods* FAQ](https://web.archive.org/web/20140110000000/https://magic.wizards.com/magic/magazine/article.aspx?x=mtg/faq/bng) (or download [as DOC](https://web.archive.org/web/20140110000000/http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/EN_MTGBNG_FAQ.doc))
 

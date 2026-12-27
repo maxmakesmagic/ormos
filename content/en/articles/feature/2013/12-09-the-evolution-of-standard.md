@@ -106,7 +106,7 @@ Theros had officially made its presence and power known in Standard, particularl
 
 **Post Pro Tour**
 
-We didn’t have to wait long for more Standard play, as [Grand Prix Louisville](https://web.archive.org/web/20131209000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gplou13/welcome) came the week after the Pro Tour and gave us two new evolutions in the format.
+We didn’t have to wait long for more Standard play, as [Grand Prix Louisville](/en/events/2013/gplou13/braun-duin-is-leader-of-the-pack-in-louisville) came the week after the Pro Tour and gave us two new evolutions in the format.
 
 First, Mono Black Devotion and, yes, Pack Rat, made their way into everyone’s hearts and minds after three players playing nearly identical lists made the Top 8, including Brian Braun-Duin winning the whole thing. Though it had put a copy in the Top 8, Mono Black devotion had been pushed to the back behind the more dominant Mono Blue and more explosive Mono Green at the Pro Tour. That script was flipped in Louisville as Mono Black stole the spotlight.
 

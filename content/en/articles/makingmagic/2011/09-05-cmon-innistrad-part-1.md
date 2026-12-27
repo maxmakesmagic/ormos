@@ -89,7 +89,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to Week Two of *Innistrad* previews. [Last week](https://web.archive.org/web/20110905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/158) I talked about the design of the most radical aspect of the set: double-faced cards. It formed a lot of lively debate and I plan to write an article talking about many of the issues raised, but I'm going to wait until after everyone gets a chance to play with the cards before I write it. Also, there's a lot left to tell about the design of *Innistrad* and I'm excited to tell it. If you haven't read last week's article, I suggest you do as this week's assumes you have.
+Welcome to Week Two of *Innistrad* previews. [Last week](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) I talked about the design of the most radical aspect of the set: double-faced cards. It formed a lot of lively debate and I plan to write an article talking about many of the issues raised, but I'm going to wait until after everyone gets a chance to play with the cards before I write it. Also, there's a lot left to tell about the design of *Innistrad* and I'm excited to tell it. If you haven't read last week's article, I suggest you do as this week's assumes you have.
 
 Let me start today's column by doing the task I traditionally do at the beginning of the first preview article – introducing my design team. (The story of double-faced cards took up all the space last column.)
 
@@ -155,7 +155,7 @@ The blue Zombies ended being the Frankenstein's monsters. At first, all of our b
 
 Army of the Damned | Art by [Ryan Pancoast](https://web.archive.org/web/20110905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ryan+Pancoast%22%5D)
 
-All in all, I'm very happy with how the Zombies turned out. ([Ga'Aark would be proud](https://web.archive.org/web/20110905000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr61).) One of my goals was to make the cards not only look flavorful but play flavorfully. I am very happy with the feel of the Zombies and I can't wait for all you Zombie fans out there to try them out.
+All in all, I'm very happy with how the Zombies turned out. ([Ga'Aark would be proud](/en/articles/makingmagic/2003/03-03-i-cc-dead-people).) One of my goals was to make the cards not only look flavorful but play flavorfully. I am very happy with the feel of the Zombies and I can't wait for all you Zombie fans out there to try them out.
 
 **Werewolves**
 

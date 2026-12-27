@@ -89,7 +89,7 @@ render_recovery:
 ---
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time%20Ebb)](https://web.archive.org/web/20060519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time%20Ebb)
 
-First off, pleasepleaseplease go read [Scott Johns's article on tempo](https://web.archive.org/web/20060519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/334). It's fantastic, and it's coming from someone that absolutely knows what he's talking about. I have had my creature [Time Ebb](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb)ed by Scott more than once so that his pair of [Zodiac Monkey](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zodiac+Monkey)s can hit me for four more damage. Scott's article is required reading because I borrow many of his terms.
+First off, pleasepleaseplease go read [Scott Johns's article on tempo](/en/articles/feature/2006/05-15-my-system-a-guide-to-tempo). It's fantastic, and it's coming from someone that absolutely knows what he's talking about. I have had my creature [Time Ebb](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Ebb)ed by Scott more than once so that his pair of [Zodiac Monkey](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zodiac+Monkey)s can hit me for four more damage. Scott's article is required reading because I borrow many of his terms.
 
 Scott talks mainly about Limited, and while that stuff is all very interesting, I'm not going to continue focusing on it. Limited tempo happens naturally in whatever the card set is—R&D doesn't have to devote too much time to making sure the pieces are there. All you need are two-power two-mana guys, cheap tricks, and expensive powerful cards to tempt you to the dark side.
 
@@ -272,7 +272,7 @@ I don't think either card is unfair in its own right, but combine them with any 
 
 **[Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War)** 
 
-[Noah Weil quoted me](https://web.archive.org/web/20060519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nw3) pertaining to [Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) in his article this week, and that opinion is the one generally shared by my coworkers. I'm a little more on the fence when it comes to this card; I personally love [Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) and bring him up every time we're putting a Core Set together.
+[Noah Weil quoted me](/en/articles/limitedinformation/2006/05-16-taking-aim-at-tempo) pertaining to [Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) in his article this week, and that opinion is the one generally shared by my coworkers. I'm a little more on the fence when it comes to this card; I personally love [Man-o'-War](https://web.archive.org/web/20060519000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Man-o%27-War) and bring him up every time we're putting a Core Set together.
 
 ### *If we keep the environment clear of most of those kinds of cards, the jellyfish may indeed return someday.*
 

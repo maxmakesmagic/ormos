@@ -61,7 +61,7 @@ archive_source:
   sha256: 5bd97e2878b981073455f40f91f2d5ea4a86653ea76eaea273ee9d27ce21a801
 render_recovery: []
 ---
-In his [article yesterday](https://web.archive.org/web/20020319000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr12), Mark Rosewater wrote, "One of my favorite contributions to *Tempest* was a series of three cards that spelled out a little scene between [Commander Greven il-Vec](https://web.archive.org/web/20020319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commander%2BGreven%2Bil-Vec) and [Vhati il-Dal](https://web.archive.org/web/20020319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vhati%2Bil-Dal)."
+In his [article yesterday](/en/articles/makingmagic/2002/03-18-the-write-stuff), Mark Rosewater wrote, "One of my favorite contributions to *Tempest* was a series of three cards that spelled out a little scene between [Commander Greven il-Vec](https://web.archive.org/web/20020319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Commander%2BGreven%2Bil-Vec) and [Vhati il-Dal](https://web.archive.org/web/20020319000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vhati%2Bil-Dal)."
 
 Here is that sequence of flavor text, spanning [Repentance](https://web.archive.org/web/20020319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentance), [Vhati il-Dal](https://web.archive.org/web/20020319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vhati+il-Dal), and [Diabolic Edict](https://web.archive.org/web/20020319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diabolic+Edict).
 

@@ -72,7 +72,7 @@ As part of my preparation for [Pro Tour *Battle for Zendikar*](https://web.archi
 
 Or that one time Luis Scott-Vargas had a perfect record in the Swiss portion of a Pro Tour.
 
-[Pro Tour San Diego in 2010](https://web.archive.org/web/20151012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome) was what we probably now would have called Pro Tour *Worldwake*. The latest set was *Worldwake*, from our first trip through Zendikar, and the format was Standard and *Zendikar*/*Worldwake* Draft. The headline was that Simon Görtzen—he of the *Magic* coverage team—won a Pro Tour in his first Pro Tour Top 8.
+[Pro Tour San Diego in 2010](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) was what we probably now would have called Pro Tour *Worldwake*. The latest set was *Worldwake*, from our first trip through Zendikar, and the format was Standard and *Zendikar*/*Worldwake* Draft. The headline was that Simon Görtzen—he of the *Magic* coverage team—won a Pro Tour in his first Pro Tour Top 8.
 
 But the real story, the one that still adorns [LSV's bio](http://www.channelfireball.com/author/luis-scott-vargas/) on ChannelFireball.com, is that he was the first player ever to have a perfect run through 16 rounds of the Swiss portion of a Pro Tour with no draws (Ryan Fuller previously went 14-0 at Pro Tour Tokyo in 2001), intentionally or otherwise. LSV's 16-0 was a historic run that's certainly worth revisiting as we head back to the plane on which he accomplished it.
 
@@ -171,6 +171,6 @@ But, as we said earlier, this story ends with Simon Görtzen hoisting the trophy
 
 In the semifinals of the Top 8, LSV won the first game of the best-of-five match, but was out removaled, overpowered, and outgunned by Görtzen, ending what could have been the first-ever perfect Pro Tour.
 
-You can read the full match between Scott-Vargas and Görtzen [here](https://web.archive.org/web/20151012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/sf1).
+You can read the full match between Scott-Vargas and Görtzen [here](/en/events/2010/ptsd10/pro-toursan-diego-semifinals-end-of-the-line).
 
 And this weekend you can watch Scott-Vargas battle on Zendikar once more at [Pro Tour *Battle for Zendikar*](https://web.archive.org/web/20151012000000/http://magic.wizards.com/en/protour/bfz)!

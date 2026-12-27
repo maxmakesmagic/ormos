@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Stanislav Cifka (Second Breakfast) vs. Kenji Tsumera (RUG)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
+[Stanislav Cifka (Second Breakfast) vs. Kenji Tsumera (RUG)](/en/events/2012/ptrtr12/round-14-sunrise-smorgasbord)
 
 ## Matthew Costa (Jund) vs. Willy Edel (Jund)
 
-[Pedro Carvalho (Robots) vs. David Shakarisaz (Splinter Twin)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm16)
+[Pedro Carvalho (Robots) vs. David Shakarisaz (Splinter Twin)](/en/events/2012/ptrtr12/round-16-the-robot-rumble)
 
 * * *
 

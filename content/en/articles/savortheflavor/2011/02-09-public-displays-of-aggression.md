@@ -111,7 +111,7 @@ The Auriok have a tradition of using names as battle cries. The Auriok are a tig
 
 Instead of a centralized government, the Auriok self-govern in small communities, all of them defended by the Accorders. The Accorders are a troupe of roving soldiers and peacekeepers that enforces law across the Razor Fields. In wartime, the Accorders have become valuable cavalry and elite infantry for the Mirrans, and they've spread far and wide the Auriok tradition of screaming out names to inspire their comrades in battle. 
 
-Recently, Accorders have taken to calling out the names of [banesaints](https://web.archive.org/web/20110209000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/117), loathed figures from Auriok history, to stir the feelings of hatred required for battle with Phyrexia. As the Mirrans have learned more and more of the names of ranking Phyrexians, these hated Phyrexian names have also been called on the battlefield to harden hearts and strengthen resolve.
+Recently, Accorders have taken to calling out the names of [banesaints](/en/articles/savortheflavor/2010/11-17-the-human-cultures-of-mirrodin), loathed figures from Auriok history, to stir the feelings of hatred required for battle with Phyrexia. As the Mirrans have learned more and more of the names of ranking Phyrexians, these hated Phyrexian names have also been called on the battlefield to harden hearts and strengthen resolve.
 
 Feats of Breath: Ogres and Giants
 

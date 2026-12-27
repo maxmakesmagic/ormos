@@ -98,7 +98,7 @@ Gary Wise
 
 ### PHOTO COVERAGE
 
-[BY SUBJECT](https://web.archive.org/web/20211130234244/http://archive.wizards.com/default.asp?x=sideboard/pthou02/photos3)
+[BY SUBJECT](/en/events/2002/pthou02/2002-pro-tour-houston-photo-coverage-3)
 
 ## EVENT COVERAGE
 
@@ -182,7 +182,7 @@ Gary Wise
 
     *by Sideboard Staff*
 
-*   [Info](https://web.archive.org/web/20211130234244/http://archive.wizards.com/default.asp?x=protour/masters/houstoninv): Invitation List
+*   [Info](/en/events/2002/masters/masters-series): Invitation List
 
     *by Sideboard Staff*
 

@@ -65,7 +65,7 @@ Come join Wizards of the Coast as we kick off our 2003-2004 Pro Tour Season in B
 
 [**Last Chance Qualifier**](http://www.wizards.com/protour/images/PTBoston_LCQT.pdf)
 
-*   **[How to Qualify](https://web.archive.org/web/20030503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers)**
+*   **[How to Qualify](/en/events/2002/boston03/2003-pro-tourboston-qualifiers)**
 *   **[Tournament Location](#location)**
 *   **[Hotel Information](#hotels)**
 *   **[Mandatory Registration](#reg)**
@@ -74,7 +74,7 @@ Come join Wizards of the Coast as we kick off our 2003-2004 Pro Tour Season in B
 *   **[Artists](#artists)**
 *   **[Side Events](#sides)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](https://web.archive.org/web/20030503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/invites)**
+*   **[Invitation List](/en/events/2002/boston03/2003-pro-tourboston-invitation-list)**
 
 ### Tournament Location
 

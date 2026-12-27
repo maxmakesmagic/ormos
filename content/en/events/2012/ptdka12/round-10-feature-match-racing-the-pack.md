@@ -76,11 +76,11 @@ archive_source:
   sha256: 1c0f1c286d10ca507ce413e558181232f95f759ce7ceea28c59ea84a8d18b102
 render_recovery: []
 ---
-[Martin Juza vs. Ben Stark (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_9)
+[Martin Juza vs. Ben Stark (Draft)](/en/events/2012/ptdka12/round-9-feature-match-subway-strategies)
 
 ## Josh Utter-Leyto vs. Gaudenis Vidugiris (Draft)
 
-[Andrew Cuneo vs. Gerard Fabiano (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_11)
+[Andrew Cuneo vs. Gerard Fabiano (Draft)](/en/events/2012/ptdka12/round-11-feature-match-bark-at-the-moonmist)
 
 Coming into the tenth round we have Josh Utter-Leyton going up against Gaudenis Vidugiris. Each player has three losses, and will be keen to come out of the draft rounds without further loss to be in good shape in the run to Top 8. Vidugiris got his first Pro Tour Top 8 last year in Nagoya, while Utter-Leyton has a couple, including a second place last year in Philadelphia, where his Zoo deck lost to eventual winner Samuele Estratti.
 

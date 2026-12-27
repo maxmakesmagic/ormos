@@ -68,11 +68,11 @@ archive_source:
   sha256: a833bb8b6d82356e7063f1634d403f6a647a9f351141534e592ee07c83982c39
 render_recovery: []
 ---
-[Denniz Rachid (White-Green Humans) vs. Ken Yukuhiro (Reanimator)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf4)
+[Denniz Rachid (White-Green Humans) vs. Ken Yukuhiro (Reanimator)](/en/events/2012/ptavr12/quarterfinals-rising-to-the-occasion)
 
 ## Gaudenis Vidugiris (Geists) vs. Ken Yukuhiro (Reanimator)
 
-[Joshua Cho (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf2)
+[Joshua Cho (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](/en/events/2012/ptavr12/semifinals-overzealous-outcomes)
 
 Earlier this year, a couple of coverage writers from the U.S. took a trip to Kobe, Japan for a Grand Prix. At that Grand Prix, they called a Feature Match with a relatively unknown player named Ken Yukuhiro. After watching him play in that Feature Match, the writer covering it immediately made it a point to feature him as often as possible. He was incredibly good, much better than was expected given his relatively unknown status. We watched him continue to demolish his far more experienced opponents, which included a quarterfinals victory over former World Champion Katsuhiro Mori. He only fell upon reaching the finals.
 

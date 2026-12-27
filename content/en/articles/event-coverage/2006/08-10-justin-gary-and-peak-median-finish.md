@@ -44,7 +44,7 @@ archive_source:
   sha256: 121cfda9dcc26a916b905e4b249f60b60dcbf72890c7aff07e0902688a0de161
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20060810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 I think I messed up my analysis of Justin Gary in my [Hall of Fame Ballot article](/en/articles/event-coverage/2006/08-03-hall-of-fame-one-mans-ballot) last week.
 

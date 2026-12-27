@@ -73,7 +73,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-I talked a few weeks ago about using *Commander* (2013 Edition) to [develop cards for eternal formats](https://web.archive.org/web/20131101000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ld/269), but that isn't the only product we develop the cards in *Commander* for. We also develop them for Commander. While most of the design team members are players you might more closely associate with the format, development also tries to keep up on it and, of course, apply the principles we use on other products to the format. 
+I talked a few weeks ago about using *Commander* (2013 Edition) to [develop cards for eternal formats](/en/articles/latestdevelopments/2013/10-18-developing-for-eternal-formats), but that isn't the only product we develop the cards in *Commander* for. We also develop them for Commander. While most of the design team members are players you might more closely associate with the format, development also tries to keep up on it and, of course, apply the principles we use on other products to the format. 
 
 ![](https://i.ormos.uk/ea/f0/eaf043bf24ed8e32021aae044fdcff6059dd13ee13650005d5c8b466b0f1d1a3.jpg)
 

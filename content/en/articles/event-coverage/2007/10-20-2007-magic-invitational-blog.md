@@ -84,7 +84,7 @@ Catch up on all the action from previous days at the **Magic** Invitational.
 
     *by Tim Willoughby*
 
-*   [Feature](https://web.archive.org/web/20071020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi07/cardsubmissions): Invitationalist Card Submissions
+*   [Feature](/en/events/2007/mi07/card-submissions): Invitationalist Card Submissions
 
     *by Event Coverage Staff*
 

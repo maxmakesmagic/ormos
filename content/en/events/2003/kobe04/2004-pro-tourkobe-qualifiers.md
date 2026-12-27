@@ -53,12 +53,12 @@ archive_source:
   sha256: f73b2fb66c6a1dcfe580097f85495f6c1bff02d5725ad83324337c0ebed64da7
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-na)  
+ **[North American Qualifiers](/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-4)  
  [Latin America Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-la)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-au)  
+ [Australia and New Zealand Qualifiers](/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-3)  
  [European Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-europe)  
  [Italian Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-it)  
- [UK and Ireland Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-uk)  
+ [UK and Ireland Qualifiers](/en/events/2003/kobe04/2004-pro-tourkobe-qualifiers-2)  
  [Japan Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-ja)  
  [Asian Qualifiers](https://web.archive.org/web/20090603190232/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe04/qualifiers-asia)**  
  

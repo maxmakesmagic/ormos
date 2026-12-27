@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in Yokohama This information will help you to prepare now to attend in May. Pro Tour-Yokohama will be held May 9-11, 2003.
 
-*   **[Where and How to Qualify](https://web.archive.org/web/20030204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers)**
+*   **[Where and How to Qualify](/en/events/2003/yokohama03/2003-pro-touryokohama-qualifiers-2)**
 *   **[Tournament Location](#location)**
 *   **[Hotel Information](#hotels)**
 *   **[Travel Suggestions](#travel)**
@@ -73,7 +73,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Yokohama This infor
 *   **[Prize Payout](#prizes)**
 *   **[Artists](#artists)**
 *   **[Side Events](#sides)**
-*   **[Masters Information](https://web.archive.org/web/20030204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/individual)**
+*   **[Masters Information](/en/events/2002/masters/masters-series-2)**
 *   **[Invitation List](https://web.archive.org/web/20030204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/invites)**
 
 ### Tournament Location

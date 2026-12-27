@@ -83,7 +83,7 @@ render_recovery:
 ---
 I love to read feedback from readers. Regardless of whether it's strictly favorable or not, the things you say are things that give me pause to stop, reconsider, and rethink things. There was an entire week devoted to this idea earlier this year but it's something that's always worth mentioning again.
 
-I bring it up here because while the vast majority of the emails I received last week were submissions for the End of 2010 Deck Contest (check out the end of [last week's article](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/117) for information) there were a few peppered in that are fairly common responses in the abstract. One of the most common of these generalized questions is "Why didn't/don't you talk about multiplayer strategy in regards to \[some topic or card of the week\]?"
+I bring it up here because while the vast majority of the emails I received last week were submissions for the End of 2010 Deck Contest (check out the end of [last week's article](/en/articles/seriousfun/2010/11-16-third-eye-blind) for information) there were a few peppered in that are fairly common responses in the abstract. One of the most common of these generalized questions is "Why didn't/don't you talk about multiplayer strategy in regards to \[some topic or card of the week\]?"
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf118_argent.jpg)  
 
@@ -99,7 +99,7 @@ It's easy to see that you could find all sorts of multiplayer strategy displayed
 
 Our real world, however, is not based around multiplayer. The focus of discussions, however, is still mostly about winning. There are deep, rich backgrounds of theories and ideas, longstanding conventions and principles, and despite the continuous changes wrought by new sets the goals and processes remain the same: how to win with what, and why.
 
-A quick hop through the digital multiverse of **Magic** websites (as Mark Rosewater so kindly provided a sampling of in [his Feedback Week article](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/102)) reveals that the general topic of strategy truly dominates. You can't shake a stick without hitting some tips, tricks, theories, or stories about winning. It makes sense, too: a lot of players value winning and finding ways to win highly.
+A quick hop through the digital multiverse of **Magic** websites (as Mark Rosewater so kindly provided a sampling of in [his Feedback Week article](/en/articles/feature/2010/08-02-feedback-to-basics)) reveals that the general topic of strategy truly dominates. You can't shake a stick without hitting some tips, tricks, theories, or stories about winning. It makes sense, too: a lot of players value winning and finding ways to win highly.
 
 But winning is just a part of **Magic**. Winning is an admirable goal that carries a lot of great things about it. But winning is not the *only* part of **Magic**. In fact, there are those of us who don't rank winning as the highest goal for most games we play. There are even players who aren't really interested in winning at all.
 
@@ -113,13 +113,13 @@ Winning is an important part of **Magic** for some players, and strategy around 
 
 Quantum Leap
 
-I'll admit it: there is strategy in multiplayer games. [Emperor](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/78), [EDH](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13), [Star](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/sf6), [Respawn **Magic**](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/27), and every other way to play with multiple players has certain features, some shared and some not, that can be discussed through the "I want to win." prism.
+I'll admit it: there is strategy in multiplayer games. [Emperor](/en/articles/seriousfun/2010/02-16-long-live-the-emperor), [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem), [Star](/en/articles/seriousfun/2008/08-05-star-power), [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again), and every other way to play with multiple players has certain features, some shared and some not, that can be discussed through the "I want to win." prism.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf118_time.jpg)  
 
-For longtime readers and those who were around during "the good old days" it's no surprise that things *were* discussed in just such a way (among other ways too) by former writers [Anthony Alongi](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Anthony%20Alongi) and [The Ferrett](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett). Both were, and likely still are, great bastions of multiplayer (and the associated theory and strategies for within multiplayer) games. In fact, I still go back and reread some of the greatest hits they put out (a few of which I shared during [Multiplayer Week](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/100)).
+For longtime readers and those who were around during "the good old days" it's no surprise that things *were* discussed in just such a way (among other ways too) by former writers [Anthony Alongi](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Anthony%20Alongi) and [The Ferrett](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=The%20Ferrett). Both were, and likely still are, great bastions of multiplayer (and the associated theory and strategies for within multiplayer) games. In fact, I still go back and reread some of the greatest hits they put out (a few of which I shared during [Multiplayer Week](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck)).
 
-"So what happened?" you're asking? The answer is, and isn't, Kelly Digges, who took over for The Ferrett in the second half of 2008. Kelly was the herald and model of the change of focus, one that I followed through with since I grabbed the reins towards the end of 2009. The focus shifted away from that viewpoint of answering, "What are the things I need to win?" to one of "What are awesome, fun things in **Magic**?" In fact, The Ferrett himself explained just this shift on his graceful [stepping down](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf92) (and, as an added bonus for you strategy seekers, also recapped a whole slew of theory around multiplayer strategy).
+"So what happened?" you're asking? The answer is, and isn't, Kelly Digges, who took over for The Ferrett in the second half of 2008. Kelly was the herald and model of the change of focus, one that I followed through with since I grabbed the reins towards the end of 2009. The focus shifted away from that viewpoint of answering, "What are the things I need to win?" to one of "What are awesome, fun things in **Magic**?" In fact, The Ferrett himself explained just this shift on his graceful [stepping down](/en/articles/seriousfun/2008/06-24-so-what-have-we-learned) (and, as an added bonus for you strategy seekers, also recapped a whole slew of theory around multiplayer strategy).
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anowon%2C+the+Ruin+Sage"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Anowon%2C+the+Ruin+Sage"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Novablast+Wurm"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Novablast+Wurm"></a></div></div></td></tr></tbody></table>
 
@@ -141,7 +141,7 @@ But I realized that there *is* a missing element. It's a related topic that has 
 
 Fringe
 
-Rereading [The Ferrett](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf92)'s farewell is part of what started this cascade of reflection and retrospect. I like to write about a wide buffet of things but each of you have slightly different tastes; asking for things now put out on the platter makes sense and I truly do *want* to give you something you crave.
+Rereading [The Ferrett](/en/articles/seriousfun/2008/06-24-so-what-have-we-learned)'s farewell is part of what started this cascade of reflection and retrospect. I like to write about a wide buffet of things but each of you have slightly different tastes; asking for things now put out on the platter makes sense and I truly do *want* to give you something you crave.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Arbiter)](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angelic+Arbiter)
 
@@ -149,4 +149,4 @@ Rereading [The Ferrett](https://web.archive.org/web/20101123000000/http://archiv
 
 So, with all due respect to The Ferrett, here are a few hundred words around having fun served in the same way a master of multiplayer before me shared his collected knowledge.
 
-When you're ready, click [here](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/118a) for a whole different article!
+When you're ready, click [here](/en/articles/seriousfun/2010/11-23-so-what-can-we-do) for a whole different article!

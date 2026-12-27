@@ -81,7 +81,7 @@ I am sure that each and every one of you out there has imagined what it would be
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/fcpics/week/bd273_budde.jpg)*Fabiano took on the mighty Budde in 2002 (recognize the hairline in the bottom left?)*
 
-Back in 2002 when Gerard Fabiano was just 18 years old, he was faced with just that scenario at [Pro Tour–Boston](https://web.archive.org/web/20070330000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos02). Somehow he had to get a good night of sleep on Saturday night knowing that in the morning he would go up against the German Juggernaut/mortal lock for the Hall of Fame Kai Budde. 
+Back in 2002 when Gerard Fabiano was just 18 years old, he was faced with just that scenario at [Pro Tour–Boston](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston). Somehow he had to get a good night of sleep on Saturday night knowing that in the morning he would go up against the German Juggernaut/mortal lock for the Hall of Fame Kai Budde. 
 
 To be fair, Gerard had been around the block a time or two by that point in his career (having defeated Kai during the Swiss rounds of 2002 Worlds a month earlier). But facing him on Sunday flanked by Marco Blume and Dirk Baberowski? At that point in time that specific trio of Germans – a.k.a. The Phoenix Foundation – had never lost an elimination match on a Sunday. 
 

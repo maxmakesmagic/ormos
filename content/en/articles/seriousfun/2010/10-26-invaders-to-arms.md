@@ -74,9 +74,9 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-I love wackiness in **Magic**—big decks full of different cards, awesomely improbable interactions in multiplayer games, and, of course, variant formats and *other* ways to play. [Two weeks ago](https://web.archive.org/web/20101026000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/112) I showed off some *Vanguard* love, and I've certainly managed to mention [EDH](https://web.archive.org/web/20101026000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13) often enough. But there's got to be more out there, right?
+I love wackiness in **Magic**—big decks full of different cards, awesomely improbable interactions in multiplayer games, and, of course, variant formats and *other* ways to play. [Two weeks ago](/en/articles/seriousfun/2010/10-12-van-guarding-in-the-future) I showed off some *Vanguard* love, and I've certainly managed to mention [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem) often enough. But there's got to be more out there, right?
 
-Our very own seriously fun, and secret vampire, editor Kelly Digges cooked up his own homebrew way to play: [Respawn **Magic**](https://web.archive.org/web/20101026000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/27). I suggest you give it a try if you haven't seen it before. Of course, I'm biased about these sorts of things.
+Our very own seriously fun, and secret vampire, editor Kelly Digges cooked up his own homebrew way to play: [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again). I suggest you give it a try if you haven't seen it before. Of course, I'm biased about these sorts of things.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf114_bant.jpg)  
 
@@ -120,7 +120,7 @@ And, similarly, here some schemes to watch out for:
 > *   [All in Good Time](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=All+in+Good+Time)
 > *   [Choose Your Champion](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choose+Your+Champion)
 > *   [I Bask in Your Silent Awe](https://web.archive.org/web/20101026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=I+Bask+in+Your+Silent+Awe)
-> *   Plots That Span Centuries (a [promo scheme](https://web.archive.org/web/20101026000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/519) given out at Archenemy Release Events)
+> *   Plots That Span Centuries (a [promo scheme](/en/articles/arcana/2010/08-19-plots-that-span-centuries) given out at Archenemy Release Events)
 
 Ensuring that schemes and planes *don't* break what you're trying to do—playing some wacky **Magic** is generally my goal here—is important but easily forgotten. That said, if you want to play with fire (or extra turns) then by all means check it out yourself! 
 

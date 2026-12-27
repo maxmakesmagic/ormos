@@ -131,7 +131,7 @@ For advance registration, contact **Gray Matter Conventions at (800)-852-2442 (i
  Location: Crown Plaza Meadowlands Hotel, 2 Harmon Plaza, Secaucus, NJ  
  Prizes: Top 2 Teams each receive a Second-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix-New Jersey Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Second-Round bye to Grand Prix-New Jersey. A complete schedule can be found at [www.wizards.com/default.asp?x=grandprix/newjersey02/trials](https://web.archive.org/web/20020423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/newjersey02/trials). 
+Other Grand Prix-New Jersey Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Second-Round bye to Grand Prix-New Jersey. A complete schedule can be found at [www.wizards.com/default.asp?x=grandprix/newjersey02/trials](/en/events/2002/newjersey02/grand-prix-new-jersey-2002-trials). 
 
 **SIDE EVENTS**  
  A complete Grand Prix-New Jersey side event schedule can be found at [www.GrayMatterConventions.com](http://www.graymatterconventions.com/)

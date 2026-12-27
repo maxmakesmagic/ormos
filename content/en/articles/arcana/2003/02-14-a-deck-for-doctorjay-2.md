@@ -53,7 +53,7 @@ archive_source:
   sha256: 3a915ccb0ab9ba2acd3f2908ea5f5a8dca0d53193a22f03ac9b9d1e79f26e17c
 render_recovery: []
 ---
-Oops. I forgot to include the results from Jay's "[A Deck for doctorjay](https://web.archive.org/web/20030214000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/jm56)" poll at the end of his last article… so here they are.
+Oops. I forgot to include the results from Jay's "[A Deck for doctorjay](/en/articles/houseofcards/2003/01-30-a-deck-for-doctorjay)" poll at the end of his last article… so here they are.
 
 Looks like Jay will be trading for [Goblin Sharpshooter](https://web.archive.org/web/20030214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)s.
 

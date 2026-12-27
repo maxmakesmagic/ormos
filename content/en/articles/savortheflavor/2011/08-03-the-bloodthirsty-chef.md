@@ -168,7 +168,7 @@ Letter of the Week
 A couple of quick questions this week.
 
 > Dear Doug Beyer,  
->  Regarding your article "[M12 from the Inside, Part 2](https://web.archive.org/web/20110803000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/153)":
+>  Regarding your article "[M12 from the Inside, Part 2](/en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2)":
 > 
 > Thank you for teaching me this new word - sclera. I can only return the favor by telling you that Sorin's pupils are black just like normal people. Pupil is the black hole at the center of the eye. The colored portion is called "iris", and that is the light colored part in Sorin's pictures.
 > 

@@ -68,11 +68,11 @@ archive_source:
   sha256: a6f3139a9a3af8218c8939b459b6bec1f3c994c79d7c82df0f011b6d0747a01b
 render_recovery: []
 ---
-[Sam Black vs. Jesse Hampton](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/qf2)
+[Sam Black vs. Jesse Hampton](/en/events/2011/ptphi11/quarterfinal-action-pact)
 
 ## Alessandro Portaro (Pester Twin) vs. Josh Utter-Leyton (CFB Zoo)
 
-[Samuele Estratti vs. Andrejs Prost](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/qf4)
+[Samuele Estratti vs. Andrejs Prost](/en/events/2011/ptphi11/quarterfinal-combo-corner)
 
 2010 US National Champion Josh "wrapter" Utter-Leyton is kind of a big deal. One of the titans of the incomparable team [Channel](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)[Fireball](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), Utter-Leyton's first PT Top 8 came last year in San Juan, where he lost to teammate, polar opposite, and eventual champion Paulo Vitor Damo da Rosa in the quarterfinals. He's the only player under the ChannelFireball banner who made the Top 8, and he surely wants to bring home the gold.
 

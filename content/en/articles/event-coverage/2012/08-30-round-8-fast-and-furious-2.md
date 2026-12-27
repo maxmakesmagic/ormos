@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Paulo Vitor Damo da Rosa vs. Brian Kibler (Draft)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm7)
+[Paulo Vitor Damo da Rosa vs. Brian Kibler (Draft)](/en/events/2012/tpc12/round-7-primal-beatdowns)
 
 ## Shuhei Nakamura vs. Shouta Yasooka
 
-[Jon Finkel vs. Alexander Hayne (Draft)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9)
+[Jon Finkel vs. Alexander Hayne (Draft)](/en/events/2012/tpc12/round-9-falcon-punch)
 
 This round featured a rematch from yesterday's Modern rounds, where Shouta Yasooka defeated Shuuhei Nakamura under the lights and cameras. Arguably the best Constructed **Magic** player of all time, Yasooka's one weakness in his game has been Limited. Recently, however, he started to shake that tarnish off his reputation with a Top 8 performance at Grand Prix Boston-Worcester, a **Magic**2013 Limited event.
 

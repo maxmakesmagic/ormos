@@ -100,7 +100,7 @@ We present Gatherer today as a kind of "public beta" -- there may still be a few
 
 ### Watch the FAQ
 
-The [Gatherer FAQ](https://web.archive.org/web/20040923000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/faq/gatherer) will be the first place to look for information on using the tool. Keep an eye on it: we'll be updating the FAQ as people begin to use it and we know what people want to know. Which brings us to the next point...
+The [Gatherer FAQ](/en/articles/faq/2004/09-22-gatherer-frequently-asked-questions) will be the first place to look for information on using the tool. Keep an eye on it: we'll be updating the FAQ as people begin to use it and we know what people want to know. Which brings us to the next point...
 
 ### Got Feedback?
 

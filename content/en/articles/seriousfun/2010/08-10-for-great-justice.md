@@ -90,11 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-Last week was Feedback Week where, in case you missed it, Mark Rosewater [detailed](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/102) just about every way to get in touch with those who make the game awesome and explore amazing parts of the community of **Magic** at large. I seriously recommend checking it out.
+Last week was Feedback Week where, in case you missed it, Mark Rosewater [detailed](/en/articles/feature/2010/08-02-feedback-to-basics) just about every way to get in touch with those who make the game awesome and explore amazing parts of the community of **Magic** at large. I seriously recommend checking it out.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf103_stormtideLetter.jpg)  
 
-However, this week is the week after Feedback Week—and feedback from you I have! [Setting it up two weeks ago](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/101), I asked you to help steer the direction of a [Standard](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=judge/resources/sfrstandard) deck and a general [multiplayer](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/100) deck for my upcoming trip to [U.S. Nationals](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates). And before I forget, thank you to everyone who responded and voted.
+However, this week is the week after Feedback Week—and feedback from you I have! [Setting it up two weeks ago](/en/articles/seriousfun/2010/07-27-construct-deconstruct), I asked you to help steer the direction of a [Standard](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/magazine/article.aspx?x=judge/resources/sfrstandard) deck and a general [multiplayer](/en/articles/seriousfun/2010/07-20-two-opponents-one-deck) deck for my upcoming trip to [U.S. Nationals](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/tcg/nationals/unitedstates). And before I forget, thank you to everyone who responded and voted.
 
 The end result is a bit mixed so here, first, is the good news.
 
@@ -110,7 +110,7 @@ My initial response: "Hell yes we're going there!" Part of why I love **Magic** 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Stormtide+Leviathan"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harbor+Serpent"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Harbor+Serpent"></a></div></div></td></tr></tbody></table>
 
-[I've talked about](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/98)[Stormtide Leviathan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan) before, so let me show you one of the various sea decks you sent in:
+[I've talked about](/en/articles/seriousfun/2010/07-06-the-counter-before-the-storm)[Stormtide Leviathan](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormtide+Leviathan) before, so let me show you one of the various sea decks you sent in:
 
 <section class="archive-deck" data-deck id="dennis_batess_leviathan_deck">
 <h2>Dennis Bates's Leviathan Deck</h2>
@@ -181,7 +181,7 @@ We're getting ahead of ourselves though because first and foremost we have an im
 
 A Temple on Top
 
-I like [Quest for Ula's Temple](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple). It has a few neat features that landed it in another reader-submitted deck (for Noel deCordova's [From the Lab](https://web.archive.org/web/20100810000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/81)):
+I like [Quest for Ula's Temple](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple). It has a few neat features that landed it in another reader-submitted deck (for Noel deCordova's [From the Lab](/en/articles/from-the-lab/2010/03-11-adventureland)):
 
 > *   You get to see what's on top of your library during your upkeep, whether you decide to reveal it or not (if it's a creature)
 > *   Once active you get to put a creature into play for free at the end of *every* turn, not just yours
@@ -423,7 +423,7 @@ This was a very close spread and, as promised, is the bad news counterpart: I do
 
 I love decks with variation, which is probably why I love singleton formats (like EDH) and often go with the "toolbox" route for decks. Of course, since I'm not looking to break into the competitive side of things I have the luxury of taking some liberties with what Robert had put together.
 
-Clearly the plan, [according to Mike Flores](https://web.archive.org/web/20100810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/100), is to "start dumping [Vengevine](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s with the ability to re-buy them at any point for free cards" by grabbing something like [Ranger of Eos](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) which then gives you two small creatures to play. Pretty slick.
+Clearly the plan, [according to Mike Flores](/en/articles/top-decks/2010/07-22-first-glances-at-m11), is to "start dumping [Vengevine](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine)s with the ability to re-buy them at any point for free cards" by grabbing something like [Ranger of Eos](https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos) which then gives you two small creatures to play. Pretty slick.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vengevine"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Vengevine"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20100810000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ranger+of+Eos"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ranger+of+Eos"></a></div></div></td></tr></tbody></table>
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: b33641dfe0bd74602fa8b9f5658f095e156235fe02942805718b903966b0328a
 render_recovery: []
 ---
-In his [article](https://web.archive.org/web/20020320000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr12) on Monday, Mark referred to a "cool little trick" that involved the flavor text of [Awakening](https://web.archive.org/web/20020320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening). Well, here it is.
+In his [article](/en/articles/makingmagic/2002/03-18-the-write-stuff) on Monday, Mark referred to a "cool little trick" that involved the flavor text of [Awakening](https://web.archive.org/web/20020320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakening). Well, here it is.
 
 The flavor text from Awakening ends with the word "Charge," which is also the first word in the flavor text for another *Stronghold* card, [Primal Rage](https://web.archive.org/web/20020320000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Rage). On purpose? Of course!
 

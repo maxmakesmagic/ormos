@@ -64,35 +64,35 @@ Each of the 16 voters ranked their top five selections, with five points going f
 
 ### Magicthegathering.com Votes
 
-[**Brian David-Marshall**](https://web.archive.org/web/20050323000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd164)  
+[**Brian David-Marshall**](/en/articles/theweekthatwas/2005/02-24-one-writers-opinion)  
  1. Olivier Ruel  
  2. Antoine Ruel  
  3. Jeroen Remie  
  4. Tim Aten  
  5. Jeff Cunningham
 
-[**Mike Flores**](https://web.archive.org/web/20050323000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf31)  
+[**Mike Flores**](/en/articles/swimmingwithsharks/2005/03-02-the-writers-ballot-and-more-of-those-top-8-things)  
  1. Osyp Lebedowicz  
  2. Brian Kibler  
  3. Jeff Cunningham  
  4. Tim Aten  
  5. Antonino De Rosa
 
-[**Scott Wills**](https://web.archive.org/web/20050323000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw58)  
+[**Scott Wills**](/en/articles/limitedinformation/2005/03-22-scotts-picks-for-the-invitational)  
  1. Tim Aten  
  2. Olivier Ruel  
  3. Jeroen Remie  
  4. Jeff Cunningham  
  5. Masashi Oiso
 
-[**Nate Heiss**](https://web.archive.org/web/20050323000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nh58)  
+[**Nate Heiss**](/en/articles/buildingonabudget/2005/03-18-secret-sword)  
  1. Antonino De Rosa  
  2. Jeroen Remie  
  3. Olivier Ruel  
  4. Tim Aten  
  5. Marc Zajdner
 
-[**Adrian Sullivan**](https://web.archive.org/web/20050323000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/as57)  
+[**Adrian Sullivan**](/en/articles/singlecardstrategies/2005/03-09-the-writers-vote-and-something-old-is-new-again)  
  1. Osyp Lebedowicz  
  2. Jeff Cunningham  
  3. Tim Aten  

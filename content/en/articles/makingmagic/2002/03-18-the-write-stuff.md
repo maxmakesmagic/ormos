@@ -111,7 +111,7 @@ Another important role of flavor text is to convey the richness of the colors’
 
  
 
-Another role of flavor text is to try to give flavor to different aspects of the game. As all of you who read my [cephalid column](https://web.archive.org/web/20020318000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr6) know, I’m a fan of dwarves. One of my problems with dwarves in **Magic** has always been that they don’t have enough consistent flavor. During *Weatherlight* I tried to push my view of how I’d like to see dwarves.
+Another role of flavor text is to try to give flavor to different aspects of the game. As all of you who read my [cephalid column](/en/articles/makingmagic/2002/02-04-heres-looking-at-you-squid) know, I’m a fan of dwarves. One of my problems with dwarves in **Magic** has always been that they don’t have enough consistent flavor. During *Weatherlight* I tried to push my view of how I’d like to see dwarves.
 
 Dwarves are in red, and red is the center of emotions. I thought it would be cool if dwarves had a society where emotions often got the better of them. From day to day they go about their work, but every once in a while they just snap. Other creatures in Dominaria treat the dwarves much like we would treat a crazy person. You don’t want to say anything to upset them.
 

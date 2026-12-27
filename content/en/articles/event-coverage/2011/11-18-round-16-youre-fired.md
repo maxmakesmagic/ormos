@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Louis Scott-Vargas (CounterCat) vs. Paulo Vitor Damo da Rosa (CounterCat)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm15)
+[Louis Scott-Vargas (CounterCat) vs. Paulo Vitor Damo da Rosa (CounterCat)](/en/events/2011/worlds11/round-15-a-match-for-the-ages)
 
 ## Richard Bland (Punishing Zoo) vs. Ian Wood (Zoo)
 
-[David Caplan (CounterCat) vs. Janus Kofoed (Bant-Zoo)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm17)
+[David Caplan (CounterCat) vs. Janus Kofoed (Bant-Zoo)](/en/events/2011/worlds11/round-17-double-mulligans-double-trouble)
 
 Richard Bland has had quite the trip to the USA. The Englishman finished second at Grand Prix San Diego, and has followed up that finish with a run at Worlds that leaves him needing two wins out of the next three rounds in order to make top eight. Considering that he started Day One at 1-3, this is no easy feat.
 

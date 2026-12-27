@@ -110,7 +110,7 @@ Two things:
 
 1) Reading all the Daily MTG articles and coming up with images for them. In particular, images of the humorous sort. I look forward to reading Noel's [From the Lab](https://web.archive.org/web/20090303000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=fromthelab&description=From%20the%20Lab) and usually have too many image ideas and must settle on just one.
 
-2) The creative aspect. Not only does the [art wall behind Jeremy's desk](https://web.archive.org/web/20090303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/93) inspire me but working with a group of very talented graphic designers is exhilarating.
+2) The creative aspect. Not only does the [art wall behind Jeremy's desk](/en/articles/arcana/2008/12-31-when-art-arrives) inspire me but working with a group of very talented graphic designers is exhilarating.
 
 ### Least favorite part of your job:
 
@@ -153,7 +153,7 @@ I modeled for the art of [Nicol Bolas, Planeswalker](https://web.archive.org/web
 
 ### Ask and you shall receive: Slivers playing poker wallpaper!
 
-This was actually one of my skill test images I created during the interview process. Saw an opportunity to use it in [Building on a Budget](https://web.archive.org/web/20090303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/boab/27) last week and couldn’t resist. My boss calls it cheating, I call it awesome!
+This was actually one of my skill test images I created during the interview process. Saw an opportunity to use it in [Building on a Budget](/en/articles/buildingonabudget/2009/02-26-the-sliving-daylights) last week and couldn’t resist. My boss calls it cheating, I call it awesome!
 
 Disclaimer: Image was created small and scaled up for the wallpaper. Image quality suffers but the gag remains the same!
 

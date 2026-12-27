@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Martin Juza vs. Brian Kibler (Cube Draft)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm2)
+[Martin Juza vs. Brian Kibler (Cube Draft)](/en/events/2012/tpc12/round-2-shoved-under-the-plow)
 
 ## Alexander Hayne vs. Samuele Estratti (Cube Draft)
 
-[Shuuhei Nakamura Jund vs. Ivan Floch (Zoo) (Draft)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm4)
+[Shuuhei Nakamura Jund vs. Ivan Floch (Zoo) (Draft)](/en/events/2012/tpc12/round-4-the-goyfs-clash)
 
 * * *
 

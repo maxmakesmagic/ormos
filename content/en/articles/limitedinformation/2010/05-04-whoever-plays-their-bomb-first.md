@@ -105,7 +105,7 @@ But oftentimes your deck won't actually be that well-suited for the late game, a
 
 Dealing with the Biggest Threats
 
-[Last week](https://web.archive.org/web/20100504000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/88) I talked a lot about the Eldrazi and how to cast them, but I didn't talk in depth about how to deal with them. The easy answer is, of course, to simply kill your opponent before he or she is able to cast an 8+ casting cost creature.
+[Last week](/en/articles/limitedinformation/2010/04-27-getting-big) I talked a lot about the Eldrazi and how to cast them, but I didn't talk in depth about how to deal with them. The easy answer is, of course, to simply kill your opponent before he or she is able to cast an 8+ casting cost creature.
 
 If your opponent does live long enough to cast a humongous Eldrazi, a Dragon, or fully level up a leveler, then you're going to want to have a removal spell or a counter to deal with it. Fortunately, *Rise of the Eldrazi* has a number of spells capable of handling even the deadliest threats in the set. But how should you value them?
 

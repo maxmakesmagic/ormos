@@ -65,11 +65,11 @@ render_recovery: []
 ![](https://i.ormos.uk/8f/57/8f57e4b08c8c1b3906874db03a9ee7479293d6a0548f61bfaa596063c7707abe.jpg)
 
   
-[![](https://i.ormos.uk/0f/b1/0fb187618744babba0baf86c0010d8512904f4904555a72efb224dbe69cbf705.jpg)](https://web.archive.org/web/20140424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1479)
+[![](https://i.ormos.uk/0f/b1/0fb187618744babba0baf86c0010d8512904f4904555a72efb224dbe69cbf705.jpg)](/en/articles/sealed-deck-builder/2014/04-24-sealed-deck-builder-4-24-2014-3)
 
 Welcome back to the **Magic: The Gathering** Sealed Deck Builder! This week, we feature a sealed pool with 3 *Theros* and 3 *Born of the Gods* booster packs.
 
-[![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](https://web.archive.org/web/20140424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/1479)
+[![](https://i.ormos.uk/2a/7a/2a7aeaff64c1d7acc7979f9abccf68735c2248a25e8558e02a20f16bc81a0408.jpg)](/en/articles/sealed-deck-builder/2014/04-24-sealed-deck-builder-4-24-2014-3)
 
   
   

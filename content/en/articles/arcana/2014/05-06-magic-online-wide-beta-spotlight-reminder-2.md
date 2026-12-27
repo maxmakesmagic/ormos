@@ -88,5 +88,5 @@ In preparation for the Spotlight, [download the Wide Beta now](https://web.archi
 
 Learn more about this week's Wide Beta Spotlight and the *Journey into Nyx* Prerelease Events in these two articles:
 
-*   Chris Kiritz's "[Wide Beta Update: Spring Fever](https://web.archive.org/web/20140506000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04142014/betaupdate)"
-*   Clayton Kroh's [**Magic Online***Journey into Nyx* Prerelease and Release Events](https://web.archive.org/web/20140506000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04212014/journeyevents) "
+*   Chris Kiritz's "[Wide Beta Update: Spring Fever](/en/articles/magiconline/2014/04-14-wide-beta-update-spring-fever)"
+*   Clayton Kroh's [**Magic Online***Journey into Nyx* Prerelease and Release Events](/en/articles/magiconline/2014/04-21-magic-online-journey-into-nyx-prerelease-and-release-events) "

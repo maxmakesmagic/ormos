@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Semifinals: Paulo Vitor Damo da Rosa vs. Yuuya Watanabe](https://web.archive.org/web/20120831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf1)
+[Semifinals: Paulo Vitor Damo da Rosa vs. Yuuya Watanabe](/en/events/2012/tpc12/semifinals-the-vial-files)
 
 ## Yuuya Watanabe (Jund) vs. Shouta Yasooka (U/R/G Control)
 

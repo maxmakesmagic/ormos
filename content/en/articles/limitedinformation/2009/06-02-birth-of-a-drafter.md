@@ -247,7 +247,7 @@ And I really wanted it.
 
 So I played, and I talked, and I read.
 
-About 300 drafts and three years later I qualified for [Pro Tour–Amsterdam](https://web.archive.org/web/20090602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04), my first Limited Pro Tour.
+About 300 drafts and three years later I qualified for [Pro Tour–Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam), my first Limited Pro Tour.
 
 And that only made me hungrier ....
 

@@ -60,11 +60,11 @@ archive_source:
   sha256: 100e1c33adc27c757f926ff2f31ab1e8ffaee9cc057267608521af506b0d148b
 render_recovery: []
 ---
-[Netherlands vs. Uruguay (Team Sealed Deck)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm1)
+[Netherlands vs. Uruguay (Team Sealed Deck)](/en/events/2012/wmc12/team-stage-1-round-1-fearless)
 
 ## Singapore vs. Malaysia (Team Sealed Deck)
 
-[Greece vs. United States (Team Sealed Deck)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
+[Greece vs. United States (Team Sealed Deck)](/en/events/2012/wmc12/team-stage-1-round-3-electing-to-play)
 
 Singapore and Malaysia have something of a friendly regional rivalry, as Malaysia's large population earns it more Pro Tour Qualifiers every year, but Singapore's rabid **Magic** base often waltzes into the neighboring country to swipe blue envelopes out from under their noses.
 

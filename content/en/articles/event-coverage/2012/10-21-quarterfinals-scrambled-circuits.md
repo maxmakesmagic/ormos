@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Willy Edel (Jund) vs. David Ochoa (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf1)
+[Willy Edel (Jund) vs. David Ochoa (Jund)](/en/events/2012/ptrtr12/quarterfinals-dead-to-rites)
 
 ## Pedro Carvalho (Robots) vs. Stanislav Cifka (Second Breakfast)
 
-[Eduardo Sajgalik (White-Blue Control) vs. Lee Shi Tian (Scapeshift)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf3)
+[Eduardo Sajgalik (White-Blue Control) vs. Lee Shi Tian (Scapeshift)](/en/events/2012/ptrtr12/quarterfinals-washing-the-world-away)
 
 * * *
 

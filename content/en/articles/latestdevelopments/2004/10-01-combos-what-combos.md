@@ -87,7 +87,7 @@ render_recovery: []
 ---
 I can't believe Garfield put [Lure](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lure) and [Thicket Basilisk](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thicket+Basilisk) in the same set. It's like he's trying to build our decks for us. Ahem.
 
-If you haven't yet, go back and read Mark Rosewater's Monday column “[Combo Platter](https://web.archive.org/web/20041001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr143).” It sets up what I'm going to talk about nicely.
+If you haven't yet, go back and read Mark Rosewater's Monday column “[Combo Platter](/en/articles/makingmagic/2004/09-27-combo-platter).” It sets up what I'm going to talk about nicely.
 
 Mark is right--and I speak from experience--that designers do not make cards that are meant to be played with specific other cards all that often, and those that do are generally pretty clearly marked, like [Pious Kitsune](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Kitsune) and [Eight-and-a-Half-Tails](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eight-and-a-Half-Tails). Even cards like those, however, are not worthless on their own. A lone [Pious Kitsune](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pious+Kitsune) is at least better than [Silent Attendant](https://web.archive.org/web/20041001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Attendant) from *Urza's Saga*, and 8.5 Tails is like a combo in and of himself (what with his two synergistic abilities and all). We like things to be somewhat open-ended.
 
@@ -105,7 +105,7 @@ Many times we find nasty stuff and head it off at the pass. [Krark-Clan Ironwork
 
 ### Looking Back
 
-Playetesting wasn't always as rigorous here in R&D as it is now. Mike Flores talked about some of the most famous combos of all time in his Wednesday column, “[The First and Last](https://web.archive.org/web/20041001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf9).” So what did old-school R&D know about those?
+Playetesting wasn't always as rigorous here in R&D as it is now. Mike Flores talked about some of the most famous combos of all time in his Wednesday column, “[The First and Last](/en/articles/swimmingwithsharks/2004/09-29-the-first-and-last).” So what did old-school R&D know about those?
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/b2/0f/b20f8674f2e2f3d643eebadaa0b0660b44320ce44579e5957e856fd060a3706c.jpg"><br><i>Mike Long, US Nationals ‘02</i></td>&#10;		</tr></tbody></table>
 

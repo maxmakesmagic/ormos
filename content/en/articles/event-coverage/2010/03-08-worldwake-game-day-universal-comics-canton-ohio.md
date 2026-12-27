@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-*Thanks to tournament organizer Matt Hudas for the deck lists. For more Worldwake Game Day deck lists, [click here](https://web.archive.org/web/20100308000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worldwakegameday/welcome).*
+*Thanks to tournament organizer Matt Hudas for the deck lists. For more Worldwake Game Day deck lists, [click here](/en/events/2010/worldwakegameday/worldwake-game-day).*
 
 <section class="archive-deck" data-deck id="ian_brockway">
 <h2>Ian Brockway</h2>

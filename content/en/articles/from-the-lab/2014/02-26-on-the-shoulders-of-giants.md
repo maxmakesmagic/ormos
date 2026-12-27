@@ -83,7 +83,7 @@ There are certainly some interesting things you can do with the mechanic if you 
 
 ### Noel deCordova
 
-Five years ago this week, From the Lab was under the command of Noel deCordova. *Conflux* had just been released, and [it was the middle of Cycling Week](https://web.archive.org/web/20140226000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/27). Noel's first deck was built around a very creative use of [Homing Sliver](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver). Using [Artificial Evolution](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution), he changed the word Sliver to Knight, enabling him to cycle Knights from his hand, then cast them from the graveyard using [Haakon, Stromgald Scourge](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge).
+Five years ago this week, From the Lab was under the command of Noel deCordova. *Conflux* had just been released, and [it was the middle of Cycling Week](/en/articles/from-the-lab/2009/02-25-tour-de-alara). Noel's first deck was built around a very creative use of [Homing Sliver](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver). Using [Artificial Evolution](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificial+Evolution), he changed the word Sliver to Knight, enabling him to cycle Knights from his hand, then cast them from the graveyard using [Haakon, Stromgald Scourge](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haakon%2C+Stromgald+Scourge).
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Homing Sliver" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Homing%20Sliver&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Artificial Evolution" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Artificial%20Evolution&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
@@ -161,7 +161,7 @@ There's still the problem of mana, though. As it is, the combo requires one mana
 
 ### Chris Millar
 
-Eight years ago, From the Lab was known as House of Cards, and Chris Millar was at the reins. *Guildpact* of the original Ravnica block was the latest set, and Chris built [several decks](https://web.archive.org/web/20140226000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/cm7) around the idea of using the shortest card names possible. Typing is hard work, so Chris kept the cards to only one-syllable names, aside from basic lands.
+Eight years ago, From the Lab was known as House of Cards, and Chris Millar was at the reins. *Guildpact* of the original Ravnica block was the latest set, and Chris built [several decks](/en/articles/houseofcards/2006/02-22-sloth) around the idea of using the shortest card names possible. Typing is hard work, so Chris kept the cards to only one-syllable names, aside from basic lands.
 
 I could have chosen to follow the same idea. After all, there must have been at least a few one-syllable card names in the last eight years. However, this seemed like the perfect opportunity to highlight a card that has always been dear to me:
 
@@ -247,7 +247,7 @@ Of course, this is *Unhinged*, so I can't pass up including a few cards mostly f
 
 ### Mark Gottlieb
 
-It's ten years ago now, and *Darksteel*, the second set of *Mirrodin* block, has just been released. Mark Gottlieb is at the top of the House of Cards and seems about ready to fall off his rocker. His [first deck](https://web.archive.org/web/20140226000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mg112) uses the modular mechanic, which lets artifact creatures transfer their power when they die.
+It's ten years ago now, and *Darksteel*, the second set of *Mirrodin* block, has just been released. Mark Gottlieb is at the top of the House of Cards and seems about ready to fall off his rocker. His [first deck](/en/articles/houseofcards/2004/02-26-hybrid-theory) uses the modular mechanic, which lets artifact creatures transfer their power when they die.
 
 The variety of two-mana creatures with modular seems to me like the perfect opportunity for a daisy-chain deck. Elves is the most famous version of this archetype, using cards like [Glimpse of Nature](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) and [Heritage Druid](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heritage+Druid) to draw cards, make mana, and keep casting creatures one after another.
 
@@ -325,7 +325,7 @@ Finally, [Vorrac Battlehorns](https://web.archive.org/web/20140226000000/https:/
 
 ### Jay Moldenhauer-Salazar
 
-Twelve years ago, *Torment* was the new set on the shelves, and Jay Moldenhauer-Salazar was at the helm of this column. This was a particularly interesting trip back in time for me, since at this point I hadn't even started playing Magic, much less reading House of Cards. In [this article](https://web.archive.org/web/20140226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm9), Jay talks about his affinity for bad cards, a sentiment I definitely share. He builds several decks to take advantage of [](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shrine)Nantuko Shrine, a symmetrical enchantment considered by most players to be useless.
+Twelve years ago, *Torment* was the new set on the shelves, and Jay Moldenhauer-Salazar was at the helm of this column. This was a particularly interesting trip back in time for me, since at this point I hadn't even started playing Magic, much less reading House of Cards. In [this article](/en/articles/houseofcards/2002/02-28-sharing-the-wealth), Jay talks about his affinity for bad cards, a sentiment I definitely share. He builds several decks to take advantage of [](https://web.archive.org/web/20140226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shrine)Nantuko Shrine, a symmetrical enchantment considered by most players to be useless.
 
  ![Nantuko Shrine](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Nantuko%20Shrine&options=)
 

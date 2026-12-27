@@ -127,7 +127,7 @@ Of course, we put the cards back in the bin when we’re done. (Believe me, you 
 
 If anyone tries and does this, let me know how it goes! *\[Actually, MTG.com web developer Doug Beyer did a Rotisserie Draft of a Portuguese* Tempest *set when he was on vacation last year. He chose [Living Death](https://web.archive.org/web/20030819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) third overall and went on to run the table. –Aaron\]*
 
-**LIMITED FORMAT #9: PACK RECONSTRUCTION.** Let’s finish with a format that several readers (and Internet writers through time, including our own Ben Bleiweiss **[here](https://web.archive.org/web/20030819000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/bb33)**) have promoted. You don’t have to buy anything new – you just have to invest a little time.
+**LIMITED FORMAT #9: PACK RECONSTRUCTION.** Let’s finish with a format that several readers (and Internet writers through time, including our own Ben Bleiweiss **[here](/en/articles/uncommonknowledge/2002/08-14-big-draft-box-big-box-draft)**) have promoted. You don’t have to buy anything new – you just have to invest a little time.
 
 *How It Works:* Many players have large boxes full of commons they almost never use. Take between 200 and 1,000 of such cards and make 15-card random "packs" of them. (Use rubber bands or something solid to divide them as you go – otherwise a single stray dog's paw or toddler's fist can ruin a whole night's work!) It doesn't matter if you mix expansions, but you should try to be sure each pack has at least two cards of each color.
 

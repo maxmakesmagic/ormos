@@ -95,7 +95,7 @@ As for my illness; I am finally feeling better and returned to active participat
 
 ![Jon Finkel](https://i.ormos.uk/8b/20/8b20696f04c0384d540b9b3164f49e7e5247bee617b0868fe2f8e9e2e86a663b.jpg)
 
-***BDM**: First things first...when was the last time you held the lead in the [Player of the Year race](https://web.archive.org/web/20080222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/poy08)?*
+***BDM**: First things first...when was the last time you held the lead in the [Player of the Year race](/en/articles/event-coverage/undated/2008-pro-tour-player-of-the-year)?*
 
 **Jon:** I don't think I have been the leader since I won it in 1998. I won in 1998, I won Worlds in 2000 but Bob \[Maher\] won \[POY\] that year. He won Chicago, which was one of the early Pro Tours that season. I don't think I ever came in second and third in the first two Pro Tours of the season. In 2001 I think Kamiel \[Cornelissen\] beat me in consecutive Top 8s so it definitely wasn't that year. It's probably been nine or ten years since I was in the lead. 
 

@@ -223,7 +223,7 @@ Most of the time, I try to make the combos I highlight in this column relatively
 
 # History is Controversial
 
-For *Magic*'s 20th anniversary, we were asked to do some sort of top 20 list. My [choice](https://web.archive.org/web/20150126000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/259) of topic was pretty obvious, but my card choices were not. At the beginning of the article I went through a few categories by which I judged the cards. What I didn't say is that I actually created a grading system to assign each card a number between 1 and 10 in each category. This was a big part of what led to the final list.
+For *Magic*'s 20th anniversary, we were asked to do some sort of top 20 list. My [choice](/en/articles/from-the-lab/2013/08-05-the-kings-of-combo) of topic was pretty obvious, but my card choices were not. At the beginning of the article I went through a few categories by which I judged the cards. What I didn't say is that I actually created a grading system to assign each card a number between 1 and 10 in each category. This was a big part of what led to the final list.
 
 Of course, I knew going in that creating a top 20 list like that would mean everyone would disagree with me on everything. I left out my detailed ratings to avoid adding fuel to that fire. After all, one can only take so many people telling him he's wrong. This article was also one of the reruns at the end of 2013, which spawned a whole new wave of feedback. I'm already preparing my inbox for the onslaught of emails linking to it here will bring.
 

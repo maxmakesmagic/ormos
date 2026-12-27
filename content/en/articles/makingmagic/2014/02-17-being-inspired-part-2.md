@@ -89,11 +89,11 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week was [Inspiration Week](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/286), but instead of talking about the inspired mechanic ([which I already had](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/283)) I chose instead to talk about the inspiration for each and every block in **Magic**'s history, starting with *Theros* block and moving backwards. I got as far as Ravnica block (the original one), so today we're going to start with *Champions of Kamigawa* block. 
+Last week was [Inspiration Week](/en/articles/makingmagic/2014/02-10-being-inspired-part-1), but instead of talking about the inspired mechanic ([which I already had](/en/articles/makingmagic/2014/01-21-born-legacy)) I chose instead to talk about the inspiration for each and every block in **Magic**'s history, starting with *Theros* block and moving backwards. I got as far as Ravnica block (the original one), so today we're going to start with *Champions of Kamigawa* block. 
 
 *Champions of Kamigawa* Block 
 
-When Richard Garfield designed *Arabian Nights*, his goal was to make a set that captured an existing world. *Homelands*, a year or so later, would try to make a set built around the flavor not of an existing world but of one that the designers had made up, heavily influenced by popular elements of early **Magic** like [Serra Angel](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) and [Sengir Vampire](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). *Champions of Kamigawa* block was the first attempt to try this approach, what we refer to as "top-down" design, as the inspiration for an entire block. ([Here, by the way](https://web.archive.org/web/20140217000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr75), is my article from Top-Down Week, if you'd like more information on what it entails.) 
+When Richard Garfield designed *Arabian Nights*, his goal was to make a set that captured an existing world. *Homelands*, a year or so later, would try to make a set built around the flavor not of an existing world but of one that the designers had made up, heavily influenced by popular elements of early **Magic** like [Serra Angel](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) and [Sengir Vampire](https://web.archive.org/web/20140217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). *Champions of Kamigawa* block was the first attempt to try this approach, what we refer to as "top-down" design, as the inspiration for an entire block. ([Here, by the way](/en/articles/makingmagic/2003/06-09-top-down-and-goal), is my article from Top-Down Week, if you'd like more information on what it entails.) 
 
 ![](https://i.ormos.uk/f6/a2/f6a2c2032585415d53b60a66995f7fba87de5a36cd639dc0476f3e072fbb4abc.jpg)
 
@@ -135,7 +135,7 @@ Anyway, *Onslaught* is an interesting case where the major theme of the block ac
 
 *Odyssey* Block 
 
-This was the first block I led during what I call the Third Stage of Design. For those unfamiliar with the stages of design ([this is the most recent time I talk about them](https://web.archive.org/web/20140217000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/157)), the Third Stage was all about blocks having themes. When I started *Odyssey*, I was very interested in exploring the graveyard and figuring out what mechanical space we either hadn't explored there or could bring back and expand. 
+This was the first block I led during what I call the Third Stage of Design. For those unfamiliar with the stages of design ([this is the most recent time I talk about them](/en/articles/makingmagic/2011/08-22-state-of-design-2011)), the Third Stage was all about blocks having themes. When I started *Odyssey*, I was very interested in exploring the graveyard and figuring out what mechanical space we either hadn't explored there or could bring back and expand. 
 
 I started design knowing I wanted to explore flashback. As I've explained in this column before, I had come up with the idea for flashback while watching games as I was judging the feature matches at the Pro Tour. To make lopsided games interesting, I would grant powers to the players behind and the ability to cast spells out of the graveyard was one of those abilities. Now, I'm not sure which came first—whether I wanted to put flashback into a block and thus decided a graveyard theme would allow me to do that or I wanted to do a graveyard theme and then I realized flashback would work well.
 
@@ -177,7 +177,7 @@ This is yet another case where Ramp;D and the creative team were very disconnect
 
 *Tempest* Block 
 
-For those of you who are unaware, the *Weatherlight* Saga was my baby (along with a man named Michael Ryan, who once upon a time was one of **Magic**'s main editors). [Here is the article](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr308) where I talk about us putting together the story and pitching it to the **Magic** brand team. *Tempest* was not only my first design but also was originally planned as being the first chapter in the *Weatherlight* Saga. (Because the then-head of the **Magic** brand team was so psyched to start telling the story, we quickly created a preamble that ended up being the story of *Weatherlight*—i.e., the gathering of the crew.) 
+For those of you who are unaware, the *Weatherlight* Saga was my baby (along with a man named Michael Ryan, who once upon a time was one of **Magic**'s main editors). [Here is the article](/en/articles/makingmagic/2007/12-03-weather-light-report) where I talk about us putting together the story and pitching it to the **Magic** brand team. *Tempest* was not only my first design but also was originally planned as being the first chapter in the *Weatherlight* Saga. (Because the then-head of the **Magic** brand team was so psyched to start telling the story, we quickly created a preamble that ended up being the story of *Weatherlight*—i.e., the gathering of the crew.) 
 
 I bring this all up because my inspiration for the *Tempest* block was the telling of this story, but the design technology of the time forced me to work a little backwards. I had worked with my design team (Richard Garfield, Mike Elliott, and Charlie Catino) to come up with cool mechanics and then I worked with Mike to craft those mechanics into the story. For example, I really liked the Slivers, so Michael and I found a way to interweave the Slivers into the story. Note that, at the time, I wasn't trying to make the feel of the play match the tone of the story—that design technology would not come for many years. 
 
@@ -239,7 +239,7 @@ My second podcast today talks all about my Tumblr blog. In just two and a half y
 *   [**Episode 94**](https://media.ormos.uk/c2/b6/c2b6f09dc90eb21df91661573b6fae0b1c60d381f457a2d0719b158245a6589b.mp3): *Invitational, Part 3* (16.5 MB)
 *   [**Episode 93**](https://media.ormos.uk/20/f7/20f759e7809bfd543e47977c06b79478af54442efa3e09f633173df7e691deaf.mp3): *Top Down Design* (14.1 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

@@ -157,7 +157,7 @@ Luis Scott-Vargas, 3-1
 
     *by Daisuke Kawasaki*
 
-*   [Deck Lists](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/vintage): Vintage Tourney Winning “LSV” Deck
+*   [Deck Lists](/ja/events/2009/ptkyo09/feature-vintage-tourney-winning-lsv-deck): Vintage Tourney Winning “LSV” Deck
 
     *by Keita Mori*
 

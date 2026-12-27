@@ -113,7 +113,7 @@ If we have a deck where [Hallowed Fountain](https://web.archive.org/web/20140630
 
 Unless...
 
-You can increase the frequency of your combos coming up via [redundancy](https://web.archive.org/web/20140630000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/lo/290).
+You can increase the frequency of your combos coming up via [redundancy](/en/articles/level-one/2014/03-10-redundancy).
 
 ![](http://media.wizards.com/images/magic/daily/lo/2014/hduyww3e0x_cards1.jpg)
 

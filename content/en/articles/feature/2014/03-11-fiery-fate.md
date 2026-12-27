@@ -137,7 +137,7 @@ The deck I let fate deal me actually has a Fated card in it. Wow. Now isn't that
 
 In any case, what we have here is an age-old **Magic** strategy that many of you are probably quite familiar with: burn! Lobbing fire straight at the opponent's noggin to kill him or her as fast as possible is this deck's tactic. It's not subtle—but it works.
 
-A lot of people believe Burn decks are self-playing and decisionless, the option of the uninformed player—but you may want to think again. Even Jon Finkel has armed himself with burn before; [at the World Championships](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/102), of all places!
+A lot of people believe Burn decks are self-playing and decisionless, the option of the uninformed player—but you may want to think again. Even Jon Finkel has armed himself with burn before; [at the World Championships](/en/articles/daily-deck/2009/01-13-burn), of all places!
 
 The thing about Burn is that it falls into the category of deck that is really easy to play at 85% efficiency... but squeaking out those last 15% is something only seasoned Burn veterans can do. Watching Mountain-man Patrick Sullivan play Burn really opened my eyes to just how many tiny edges you can get. And not just through playing **Magic**, but through deck building as well.
 
@@ -1174,15 +1174,15 @@ What were some of the many other great decks submitted this week? Take a look!
 
 Richmond, Virginia, just played host to the second-largest Grand Prix of all time that featured the Modern format, and there's plenty to talk and think about. I always love seeing what you come up with in Modern—and, with
 
-[the Pro Tour and](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome)
+[the Pro Tour and](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia)
 
-[a Grand Prix in the books, it's time for another look! Here are the details:](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[a Grand Prix in the books, it's time for another look! Here are the details:](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
 [**Format:** Modern  
 **Restrictions:** None!  
 **Deadline:** March 17, at 6 p.m. Pacific Time](http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
 
-[Submit all decklists by clicking on "respond via email" below. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[Submit all decklists by clicking on "respond via email" below. Please submit decklists using the following template. **(The specific numbers below are arbitrary, so please don't feel a need to use them—it's just how an example of how a decklist should look when laid out.)**](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
 > [**Yourname's Deckname**  
 >  Standard](http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
@@ -1195,13 +1195,13 @@ Richmond, Virginia, just played host to the second-largest Grand Prix of all tim
 >  4 Other Spell  
 >  4 Planeswalker](http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
 
-[I can't wait to see what you come up with!](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[I can't wait to see what you come up with!](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
-[In the meantime, if you have any feedback on this article, feel free to send it my way. You can either post it in the forums or send me a tweet and I'll be sure to take a look.](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[In the meantime, if you have any feedback on this article, feel free to send it my way. You can either post it in the forums or send me a tweet and I'll be sure to take a look.](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
-[Have fun with Burn! I'll be back next week with a look at multicolored Standard decks. Until then, may the odds be ever in your favor.](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[Have fun with Burn! I'll be back next week with a look at multicolored Standard decks. Until then, may the odds be ever in your favor.](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
-[Gavin](https://web.archive.org/web/20140311000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gprich14/welcome)
+[Gavin](/en/events/2014/gprich14/liu-shatters-the-richmond-record)
 
  
 

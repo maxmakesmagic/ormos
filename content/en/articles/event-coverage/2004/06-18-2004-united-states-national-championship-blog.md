@@ -450,5 +450,5 @@ Hey it's Father's Day…call your Dad!
   
   
 
-*   [Archive](https://web.archive.org/web/20040618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat04/blog1): Blog Day 1
-*   [Archive](https://web.archive.org/web/20040618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat04/blog2): Blog Day 2
+*   [Archive](/en/events/2004/usnat04/event-coverage-daily-mtg-magic-the-gathering-3): Blog Day 1
+*   [Archive](/en/events/2004/usnat04/event-coverage-daily-mtg-magic-the-gathering): Blog Day 2

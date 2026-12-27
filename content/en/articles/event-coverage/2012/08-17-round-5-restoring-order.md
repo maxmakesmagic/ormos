@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Brian Kibler (Naya Birthing Pod) vs. Daniel Antoniou (R/W/U Control)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm4)
+[Brian Kibler (Naya Birthing Pod) vs. Daniel Antoniou (R/W/U Control)](/en/events/2012/wmc12/round-4-america-vs-team-america)
 
 ## Fondas Papadatos (U/W Delver) vs. Juliano Souza (R/B Zombies)
 
-[Justin Cheung (U/W Delver) vs. Martin Juza (R/G Ramp)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[Justin Cheung (U/W Delver) vs. Martin Juza (R/G Ramp)](/en/events/2012/wmc12/round-6-the-gitaxion-probe-test)
 
 Some of the most fun moments we have on the coverage team are those where we open things up and try to get people involved in what we do while we're here. During Round 4, we took a poll of the viewers in the Cover it Live chatroom about which team they would most like to see in the feature match area. Then, after tallying the votes, Team Brazil won out.
 

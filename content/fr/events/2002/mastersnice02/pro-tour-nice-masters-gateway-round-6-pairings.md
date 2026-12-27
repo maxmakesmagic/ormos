@@ -47,4 +47,4 @@ render_recovery: []
 ---
 ### 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040906134927/http://www.wizards.com/default.asp?x=sideboard/mastersnice02/gwpair6,0&amp;tablesort=1"><b>Player</b></a></td>&#10;<td><a href="https://web.archive.org/web/20040906134927/http://www.wizards.com/default.asp?x=sideboard/mastersnice02/gwpair6,0&amp;tablesort=2"><b>Table</b></a></td>&#10;<td><a href="https://web.archive.org/web/20040906134927/http://www.wizards.com/default.asp?x=sideboard/mastersnice02/gwpair6,0&amp;tablesort=3"><b>Opponent</b></a></td>&#10;</tr>&#10;<tr><td>Herzog, Nicolai</td>&#10;<td>1</td>&#10;<td>Okamoto, Jin</td>&#10;</tr>&#10;<tr><td>Karsten, Frank</td>&#10;<td>2</td>&#10;<td>Witt, Alexander</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Player</b></td>&#10;<td><b>Table</b></td>&#10;<td><b>Opponent</b></td>&#10;</tr>&#10;<tr><td>Herzog, Nicolai</td>&#10;<td>1</td>&#10;<td>Okamoto, Jin</td>&#10;</tr>&#10;<tr><td>Karsten, Frank</td>&#10;<td>2</td>&#10;<td>Witt, Alexander</td>&#10;</tr>&#10;</tbody></table>

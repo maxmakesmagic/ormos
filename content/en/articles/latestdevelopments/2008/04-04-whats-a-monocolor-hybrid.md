@@ -105,7 +105,7 @@ Welcome to *Shadowmoor*! I've been excited about *Shadowmoor*'s release for over
 
 ![Alexis Janson](https://i.ormos.uk/ee/e0/eee0d44326785d6cab5488c0c4ad1ad943d8c6ff2b26281945c039e7527772dc.jpg)
 
-**Alexis Janson** – Alexis shot to prominence by winning the [Great Designer Search](https://web.archive.org/web/20080404000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/home), showing an inherent talent for **Magic** design that brought her from being a **Magic** player to a fulltime employee at Wizards of the Coast. She worked on *Morningtide* as that set transitioned from design to development, then worked on the design teams for *Eventide* and *Shards of Alara* thereafter. For *Shadowmoor*, Alexis served on the development team to sharpen her own "dual-class" designer / developer skill set.
+**Alexis Janson** – Alexis shot to prominence by winning the [Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search), showing an inherent talent for **Magic** design that brought her from being a **Magic** player to a fulltime employee at Wizards of the Coast. She worked on *Morningtide* as that set transitioned from design to development, then worked on the design teams for *Eventide* and *Shards of Alara* thereafter. For *Shadowmoor*, Alexis served on the development team to sharpen her own "dual-class" designer / developer skill set.
 
 ![Devin Low](https://i.ormos.uk/b4/cb/b4cb1dbc8b6ce71bfe038cb69426ccfbcc17b7781c40cd762bbfe20c243502e3.jpg)
 

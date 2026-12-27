@@ -92,7 +92,7 @@ but not for long. The mists of time recede from the open field, only to reveal f
 
 #### Set Information
 
-*   [Announcing *Commander 2013*](https://web.archive.org/web/20131003000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1281)
+*   [Announcing *Commander 2013*](/en/articles/arcana/2013/07-22-announcing-magic-the-gathering-commander-2013)
 *   [All 5 Commander Decklists](/en/articles/feature/2013/10-18-all-five-commander-decklists)
 
   

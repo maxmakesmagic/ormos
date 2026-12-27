@@ -91,7 +91,7 @@ There's a little more detail to it than that, which I'll get to later in the art
 
 Right-click: Investigate
 
-A right-click is how a player investigates a card. [In my last article](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09292013/loucks), I talked about levels of information. Top-level information, the most important information, is shown on the battlefield. Not all information can be shown on the battlefield, so second-level information is placed one right-click away. When a player right-clicks on a card, the full oracle text of the card is presented in simple text, along with gained blue text, such as Coordinated Assault giving first strike, and the same list of actions that a left-click creates.
+A right-click is how a player investigates a card. [In my last article](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros), I talked about levels of information. Top-level information, the most important information, is shown on the battlefield. Not all information can be shown on the battlefield, so second-level information is placed one right-click away. When a player right-clicks on a card, the full oracle text of the card is presented in simple text, along with gained blue text, such as Coordinated Assault giving first strike, and the same list of actions that a left-click creates.
 
 ![](http://archive.wizards.com/mtg/images/digital/magiconline/fleecemane_contextmenu.png)
 
@@ -194,7 +194,7 @@ Let's dissect this context menu, including information it could display in the f
 
 **Mana cost:** Also fairly self-explanatory. I could see a far-future feature where altered costs are reflected here, in addition to the original cost, but that's just a nugget of a design idea that hasn't been mined yet.
 
-**Type line:** [In my last article](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09292013/loucks), I talked about how we changed the type line display slightly with the release of *Theros* Gods, replacing the glaring red strikethrough with gray text, which you'll also see reflected on the context menu.
+**Type line:** [In my last article](/en/articles/feature/2013/09-30-putting-the-r-d-in-theros), I talked about how we changed the type line display slightly with the release of *Theros* Gods, replacing the glaring red strikethrough with gray text, which you'll also see reflected on the context menu.
 
 **Counters:** Here's something that isn't currently being reflected in the context menu. It can be hard to tell the difference between types of counters on permanents. It's rare that a permanent has more than one counter type on it (especially with +1/+1 and -1/-1 counters eating each other) but it can happen. An easy way to communicate counters on permanents is with the context menu, listing exact type and number of each counter in blue text.
 

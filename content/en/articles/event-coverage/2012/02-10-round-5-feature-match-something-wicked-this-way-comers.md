@@ -44,7 +44,7 @@ archive_source:
   sha256: 8c911fddcb8acb6aea88bb143abecc3119720720fe817cbf4b24941946a8fb6c
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_4)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2012/ptdka12/round-4-feature-match-down-a-leak-without-a-paddle)
 
   
 [Matthew Costa  
@@ -59,7 +59,7 @@ Andre Mueller
 Adam Yurchick  
 (White-Blue Delver)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_6)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2012/ptdka12/round-6-feature-match-a-slow-death)
 
   
 [Carrie Oliver  

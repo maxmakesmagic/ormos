@@ -85,7 +85,7 @@ archive_source:
   sha256: 6b8611c357e3edaba366f2b117b397ad80c4ff74facb5d20e92905be5d2299cf
 render_recovery: []
 ---
-This is truly a year of changes for **Magic: The Gathering**. Following on [the early June announcement](https://web.archive.org/web/20080618000000/https://magic.wizards.com/en/node/610616) regarding the changes to the TCG and publishing offerings and the first outline of [the Wizards Play Network](https://web.archive.org/web/20080618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/pr20080421), we present the new plan for Prerelease tournaments beginning with *Shards of Alara*, the set to be released on October 3, 2008.
+This is truly a year of changes for **Magic: The Gathering**. Following on [the early June announcement](https://web.archive.org/web/20080618000000/https://magic.wizards.com/en/node/610616) regarding the changes to the TCG and publishing offerings and the first outline of [the Wizards Play Network](/en/articles/announcements/2008/04-21-the-wizards-play-network), we present the new plan for Prerelease tournaments beginning with *Shards of Alara*, the set to be released on October 3, 2008.
 
 We are changing the dates of the Prerelease tournaments and significantly expanding the number of locations where Prereleases will be organized in a number of countries.
 

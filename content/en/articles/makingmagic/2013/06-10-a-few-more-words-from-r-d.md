@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-A little more than eight years ago, I wrote an article entitled "[A Few Words from Ramp;D](https://web.archive.org/web/20130610000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr160)," in which I listed a bunch of Ramp;D lingo that I then went on to define. Well, in the last eight years, we've managed to come up with a lot more lingo, so I thought I would write a follow-up with an entire article of even more Ramp;D vocabulary explained. 
+A little more than eight years ago, I wrote an article entitled "[A Few Words from Ramp;D](/en/articles/makingmagic/2005/01-24-a-few-words-from-r-d)," in which I listed a bunch of Ramp;D lingo that I then went on to define. Well, in the last eight years, we've managed to come up with a lot more lingo, so I thought I would write a follow-up with an entire article of even more Ramp;D vocabulary explained. 
 
 Note that I've chosen not to repeat any lingo that appeared in the first article, so I would check it out if you haven't read it yet. I will warn you that a bunch of the lingo is outdated, so here are the ones that we still use today (some more often than others): "Bah-roken," C, Clever Cards, D, The Danger Room, Discriminator card, The Free Table, FFL, Hat Trick, Incrementals, Johnny, Johnny Card, Looter ability, Multiverse, [Ophidian](https://web.archive.org/web/20130610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ophidian) ability, The Pit, Promotable, Rangestrike, [Rootwalla](https://web.archive.org/web/20130610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rootwalla) ability, Sexy, Spike, Spike card, Sticker Stock, Tim ability, Timmy, Timmy card, Tweak, Vanilla creature, WUBRG, and Wyluli ability. 
 
@@ -208,7 +208,7 @@ GDS
 
 "Everyone wants to know when we're having a third **GDS**." 
 
-Short for "The Great Designer Search," the reality-show-like event we use to find new designers. Four of the six current core designers come from The Great Designer Search. (Ken Nagle came in 2nd in [the first GDS](https://web.archive.org/web/20130610000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/designersearch/home), Ethan Fleischer won [the second GDS](https://web.archive.org/web/20130610000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/133), Shawn Main came in 2nd in the second GDS, and Dan Emmons was involved in the community, helping out the finalists of the second GDS.) 
+Short for "The Great Designer Search," the reality-show-like event we use to find new designers. Four of the six current core designers come from The Great Designer Search. (Ken Nagle came in 2nd in [the first GDS](/en/articles/greatdesignersearch/undated/the-great-designer-search), Ethan Fleischer won [the second GDS](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), Shawn Main came in 2nd in the second GDS, and Dan Emmons was involved in the community, helping out the finalists of the second GDS.) 
 
 Grok
 
@@ -232,7 +232,7 @@ New World Order
 
 "Why is that at common? That's not **New World Order**." 
 
-This was a new philosophy adopted by Ramp;D during the *Shards of Alara* block. The core idea of New World Order is that we simplify common cards to make the game easier to learn, as a newer player's card collection skews much more toward common. For more on this concept, read [my article on New World Order](https://web.archive.org/web/20130610000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/172). 
+This was a new philosophy adopted by Ramp;D during the *Shards of Alara* block. The core idea of New World Order is that we simplify common cards to make the game easier to learn, as a newer player's card collection skews much more toward common. For more on this concept, read [my article on New World Order](/en/articles/makingmagic/2011/12-05-new-world-order). 
 
 99ed
 

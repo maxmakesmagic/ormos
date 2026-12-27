@@ -54,7 +54,7 @@ render_recovery: []
 ---
 [![](http://media.wizards.com/images/magic/digital/d14/Sliders/EN_D14_Info_Slider.jpg)](https://web.archive.org/web/20081209000000/https://magic.wizards.com/Magic/Digital/DuelsOfThePlaneswalkers.aspx?x=mtg/digital/d14/whatis)
 
-[![](http://media.wizards.com/images/magic/digital/d14/Sliders/EN_D14_BF_Slider.jpg)](https://web.archive.org/web/20081209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1371)
+[![](http://media.wizards.com/images/magic/digital/d14/Sliders/EN_D14_BF_Slider.jpg)](/en/articles/arcana/2013/11-25-d14-black-friday)
 
 [![](http://media.wizards.com/images/magic/digital/d14/Sliders/EN_D14_Decks_Slider.jpg)](https://web.archive.org/web/20081209000000/https://magic.wizards.com/magic/digital/duelsoftheplaneswalkers.aspx?x=mtg/digital/d14/decklists)
 

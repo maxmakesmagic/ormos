@@ -60,11 +60,11 @@ archive_source:
   sha256: 2ddcacbf001bb381f6085ebae7600cc59cd117f05a2cd6d36003f183912fd675
 render_recovery: []
 ---
-[Paulo Vitor Damo da Rosa vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm9)
+[Paulo Vitor Damo da Rosa vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptrtr12/round-9-serving-swift-justice)
 
 ## Frank Karsten vs. Jun'ya Iyanaga (Draft)
 
-[John Cuvelier vs. Jarvis Yu (Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm11)
+[John Cuvelier vs. Jarvis Yu (Draft)](/en/events/2012/ptrtr12/round-11-what-did-yu-expect)
 
 * * *
 

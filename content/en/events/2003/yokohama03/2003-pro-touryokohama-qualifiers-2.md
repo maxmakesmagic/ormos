@@ -53,10 +53,10 @@ archive_source:
   sha256: 20c15eb32152c8e62bf8caa4d7a2da49af44c4c3aa2852b4272fe7bbfc2bbe6e
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-na)  
+ **[North American Qualifiers](/en/events/2003/yokohama03/2003-pro-touryokohama-qualifiers)  
  [Asian Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-asia)  
  [Japanese Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-japan)  
- [European Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-europe)  
+ [European Qualifiers](/en/events/2003/yokohama03/2003-pro-touryokohama-qualifiers-3)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-la)  
  [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090604024930/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/yokohama03/qualifiers-aunz)** 
 

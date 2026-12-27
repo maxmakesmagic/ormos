@@ -60,11 +60,11 @@ archive_source:
   sha256: 6291777bf170a9f858c8560a3ef6ab76b361b39506f9f3634b66b8d8f2730cf4
 render_recovery: []
 ---
-[Melissa DeTora (Wolf Run Bant) vs. Dave Shiels (UWR Flash)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm15)
+[Melissa DeTora (Wolf Run Bant) vs. Dave Shiels (UWR Flash)](/en/events/2013/ptgtc13/round-15-angelic-action)
 
 ## Stephan Mann (Jund Midrange) vs. Shahar Shenhar (Gruul Aggro)
 
-[Joel Larsson (UWR Flash) vs. Gerry Thompson (UWR Flash)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf1)
+[Joel Larsson (UWR Flash) vs. Gerry Thompson (UWR Flash)](/en/events/2013/ptgtc13/quarterfinals-charming)
 
 On any stage other than the Top 8, the pressure doesn't ratchet up much higher than this. With six of the Top 8 spots already locked in, there was a scrum of 33-pointers aiming to secure a Top 16 or, if tie breakers fell their way, the Top 8.
 

@@ -84,7 +84,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Before every Pro Tour, Rich Hagon comes to the Wizards of the Coast headquarters and films a series of videos with members of R&D, where they talk about the set for which the Pro Tour is named. So here are the videos from [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140527000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptjou14/welcome).
+Before every Pro Tour, Rich Hagon comes to the Wizards of the Coast headquarters and films a series of videos with members of R&D, where they talk about the set for which the Pro Tour is named. So here are the videos from [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title).
 
 Without further ado, here they are!
 

@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Christian Calcano (Esper Control) vs. Patrick Chapin (Orzhov Midrange)](https://web.archive.org/web/20131012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm13)
+[Christian Calcano (Esper Control) vs. Patrick Chapin (Orzhov Midrange)](/en/events/2013/ptths13/round-13-feature-match)
 
 ## Kamiel Cornelissen (Mono-Red Devotion) vs. (5) Reid Duke (Mono-Blue Devotion)
 
-[(20) Makihito Mihara (Colossal Gruul) vs. Guillaume Wafo-Tapa (Esper Control)](https://web.archive.org/web/20131012000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm15)
+[(20) Makihito Mihara (Colossal Gruul) vs. Guillaume Wafo-Tapa (Esper Control)](/en/events/2013/ptths13/round-15-feature-match)
 
 * * *
 

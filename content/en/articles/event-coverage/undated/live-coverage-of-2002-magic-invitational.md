@@ -186,19 +186,19 @@ Discuss the Magic Invitational on the Discuss the Magic Invitational on the Mess
 
     *by Mark Rosewater*
 
-*   [Info:](https://web.archive.org/web/20210207182827/http://archive.wizards.com/default.asp?x=sideboard/feature/20021009a) Auction Deck Lists
+*   [Info:](/en/articles/event-coverage/2002/10-09-auction-of-the-people-2002) Auction Deck Lists
 
     *by Mark Rosewater*
 
-*   [Info:](https://web.archive.org/web/20210207182827/http://archive.wizards.com/default.asp?x=sideboard/feature/20020911c) Auction of the People
+*   [Info:](/en/articles/event-coverage/2002/09-11-auction-of-the-people-2002) Auction of the People
 
     *by Mark Rosewater*
 
-*   [Info:](https://web.archive.org/web/20210207182827/http://archive.wizards.com/default.asp?x=sideboard/feature/20020910a) Formats
+*   [Info:](/en/articles/event-coverage/2002/09-10-formats-for-the-2002-magic-invitational) Formats
 
     *by Mark Rosewater*
 
-*   [Info:](https://web.archive.org/web/20210207182827/http://archive.wizards.com/default.asp?x=sideboard/news/20020906a) Invitees
+*   [Info:](/en/articles/event-coverage/2002/09-06-magic-invitational-2002-seattle-magic-online) Invitees
 
     *by Mark Rosewater*
 

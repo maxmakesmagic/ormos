@@ -94,7 +94,7 @@ In my opinion, Jund is the least offensive boogeyman in the history of **Magic: 
   
 ![](https://i.ormos.uk/4c/2e/4c2e72a28653dafa7a27f8737cd5ec0f80a15696726344c5488f9bb737cf64bb.jpg)  
 
-Right now we hear a lot of hootin' and a hollerin' about Jund. It is played as a dramatic percentage of the metagame. The [Pro Tour](https://web.archive.org/web/20100318000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome) saw Jund versus Jund violence in the Finals. The [most recent Grand Prix](https://web.archive.org/web/20100318000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpkl10/welcome) was again more than half Jund. Jund Jund Jund.
+Right now we hear a lot of hootin' and a hollerin' about Jund. It is played as a dramatic percentage of the metagame. The [Pro Tour](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) saw Jund versus Jund violence in the Finals. The [most recent Grand Prix](/en/events/2010/gpkl10/ding-dong-jund-is-dead-in-kuala-lumpur) was again more than half Jund. Jund Jund Jund.
 
 Terrible, right?
 

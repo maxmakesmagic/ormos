@@ -136,7 +136,7 @@ The main tournament at Grand Prix–Malmö is open to **Magic** players of all a
 
 ### Side events
 
-Click [Here](https://web.archive.org/web/20060601000000/http://www.wizards.com/default.asp?x=grandprix/malmo06/sides) for the Side Events Schedule
+Click [Here](/en/events/2006/malmo06/grand-prix-malmo-side-events) for the Side Events Schedule
 
 ### Artist
 

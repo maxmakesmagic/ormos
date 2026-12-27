@@ -63,7 +63,7 @@ We've got three more rounds of *Born of the Gods* Standard tomorrow before culmi
 
   
 
-[Top 8 Coverage](https://web.archive.org/web/20140208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/sss14/welcome) [Day 2 Coverage](https://web.archive.org/web/20140208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/sss14/day2) 
+[Top 8 Coverage](/en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series) [Day 2 Coverage](https://web.archive.org/web/20140208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/sss14/day2) 
 
 *   *by Marc Calderaro*
 

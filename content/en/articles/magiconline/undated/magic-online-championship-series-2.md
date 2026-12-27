@@ -58,7 +58,7 @@ The winners of each Season Finals will earn an invitation to participate in the 
 
 The sixteen 2014 *Magic Online* Championship finalists will be comprised of:
 
-*   [The defending 2013 *Magic Online* champion](https://web.archive.org/web/20150420013723/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03312014/mocchamp)
+*   [The defending 2013 *Magic Online* champion](/en/articles/magiconline/2014/03-31-2013-magic-online-championship-winner)
 *   Twelve individual *Magic Online* Championship Series season winners
 *   The MOCS Player-of-the-Year Championship winner
 *   Two MOCS Last Chance Qualifier winners

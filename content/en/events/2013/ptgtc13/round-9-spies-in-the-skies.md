@@ -60,11 +60,11 @@ archive_source:
   sha256: 3a14c100dd69a55703743e5f8d2087809d2cc75b97b778ce7707f1d75b4eafd4
 render_recovery: []
 ---
-[Raphael Levy (Wolf Run Bant) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm8)
+[Raphael Levy (Wolf Run Bant) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/round-8-banes-blue-spells-and-brawls)
 
 ## Raphael Levy vs. Shahar Shenhar (Draft)
 
-[Shahar Shenhar (Gruul Aggro) vs. Paul Rietzl (The Aristocrats)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm12)
+[Shahar Shenhar (Gruul Aggro) vs. Paul Rietzl (The Aristocrats)](/en/events/2013/ptgtc13/round-12-oh-the-humanity)
 
 Hall of Fame member and long-time Pro Tour competitor Raphael Levy and platinum-level player Shahar Shenhar had already played yesterday during the Standard Constructed rounds, where Levy was able to emerge victorious. Now, the two face off once again. The format? *Gatecrash* Booster Draft. Would Shenhar be able to even the score?
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-Welcome to [Pro Tour–Honolulu](https://web.archive.org/web/20090605000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Tim Willoughby, Tom LaPille, and Craig Gibson are combing the halls of the Hawaii Convention Center for all the inside information.
+Welcome to [Pro Tour–Honolulu](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise)! The crack reporting squad of Bill Stark, Rich Hagon, Tim Willoughby, Tom LaPille, and Craig Gibson are combing the halls of the Hawaii Convention Center for all the inside information.
 
  
 

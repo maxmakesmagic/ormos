@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-*Thanks to tournament organizer Amol Singh for the deck lists. For more Magic 2011 Game Day deck lists, [click here](https://web.archive.org/web/20100818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/m11gameday/welcome).*
+*Thanks to tournament organizer Amol Singh for the deck lists. For more Magic 2011 Game Day deck lists, [click here](/en/events/2010/m11gameday/magic-2011-game-day-deck-lists).*
 
 <section class="archive-deck" data-deck id="matthew_rogers">
 <h2>Matthew Rogers</h2>

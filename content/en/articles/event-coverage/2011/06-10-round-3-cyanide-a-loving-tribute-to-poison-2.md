@@ -210,4 +210,4 @@ When [Gitaxian Probe](https://web.archive.org/web/20110610000000/https://gathere
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm2) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm4)
+[Previous Feature Match](/en/events/2011/ptnag11/round-2-super-mage-best) | [Next Feature Match](/en/events/2011/ptnag11/round-4-holy-cats)

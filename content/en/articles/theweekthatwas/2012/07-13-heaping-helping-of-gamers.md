@@ -176,7 +176,7 @@ He started out pretty casually with friends, but when he moved to a larger city 
 
   
 
-Douglas became aware of the charity early on, while following Jon Finkel as he played at [Pro Tour *Dark Ascension*](https://web.archive.org/web/20120713000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdka12/welcome) and [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20120713000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome). He found the site before the application process even started and kept checking back until they posted it and eventually wrote an extremely long essay that took him about a month.
+Douglas became aware of the charity early on, while following Jon Finkel as he played at [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) and [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory). He found the site before the application process even started and kept checking back until they posted it and eventually wrote an extremely long essay that took him about a month.
 
 "I love the opportunity and cannot thank them enough for it. Without this, I would have had to take out a bunch of student loans and would not have been able to pay off my education for a while. This pretty much covers the whole four years at State University," said a grateful Douglas. "I can't wait to pay it back into the community years from now when I am done with school and trying to help other kids out."
 

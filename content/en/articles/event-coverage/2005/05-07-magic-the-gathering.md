@@ -632,7 +632,7 @@ Case in point: This weekend, the video content is being offered in two new and e
 
 There's even better news for those of you with Sony PSPs (you lucky jerks). We released past event coverage in the PSP video format so you can carry the action around with you and watch it when you're on the bus or when you're ignoring your responsibilities at work.
 
-All the information is [here](https://web.archive.org/web/20050507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home). Bon appetit!
+All the information is [here](/en/events/2004/webcast/magic-the-gathering-webcast-schedule). Bon appetit!
 
   
 

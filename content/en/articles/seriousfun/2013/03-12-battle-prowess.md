@@ -112,7 +112,7 @@ The last player standing earns 1.5 bonus victory points. Then, each player total
 
 
 
-Assassins is an old format [originally published in *The Duelist*](https://web.archive.org/web/20130312000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/103). It pushes a Free-for-All multiplayer game toward more cohesive attacking without requiring teams or attack direction. It's less primal than pure all-for-yourself, but secret targets don't feel quite so sneaky when you still just want to crush everyone else anyway.
+Assassins is an old format [originally published in *The Duelist*](/en/articles/feature/2010/08-09-house-rules-compendium). It pushes a Free-for-All multiplayer game toward more cohesive attacking without requiring teams or attack direction. It's less primal than pure all-for-yourself, but secret targets don't feel quite so sneaky when you still just want to crush everyone else anyway.
 
 [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/sf/sf238_sneakysneakysir.jpg)](https://web.archive.org/web/20130312000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=289216)
 

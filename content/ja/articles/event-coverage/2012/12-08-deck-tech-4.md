@@ -78,7 +78,7 @@ render_recovery:
 ![](https://media.magic.wizards.com/image_legacy_migration//images/magic/daily/eventsjp/gpnag12/decktech4_endo.jpg)  
 *遠藤 亮太*
 
-　若手のホープである遠藤 亮太（埼玉）だ。トッププレイヤーでありつつ優れたデッキビルダーでもある彼は、[グランプリ・横浜2012](https://web.archive.org/web/20121208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpyok12jp/welcome)において旋風を巻き起こした『Kiki-Pod』の製作者である。そんな今をときめくデッキルダーが惹かれたデッキとはどのようなものだったのだろうか。
+　若手のホープである遠藤 亮太（埼玉）だ。トッププレイヤーでありつつ優れたデッキビルダーでもある彼は、[グランプリ・横浜2012](/ja/events/2012/gpyok12jp/2012)において旋風を巻き起こした『Kiki-Pod』の製作者である。そんな今をときめくデッキルダーが惹かれたデッキとはどのようなものだったのだろうか。
 
 　その『最強』の秘密に迫ってみる。
 

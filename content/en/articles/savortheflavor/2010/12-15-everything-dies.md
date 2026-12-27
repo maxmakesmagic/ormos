@@ -135,7 +135,7 @@ Or, I'll go ahead and print such a letter, since reader Oren sent in this exact 
 
 > Dear Doug Beyer,
 > 
-> I thought of something interesting while reading last week's [article](https://web.archive.org/web/20101215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/120). Darksteel has been a fixture since the Mirrodin block, so I'm sure people have asked this question before ... but darksteel is mentioned as a metal that is indestructible. However, it is also used to make weapons and form structures. How is this possible? It can't be forged in the normal manner, obviously, because that requires hammering it and cutting it. On the other hand, if magic were used to shape it, couldn't magic similarly be used to destroy it? How is darksteel even obtained, since if it were truly indestructible it could not be mined?  
+> I thought of something interesting while reading last week's [article](/en/articles/savortheflavor/2010/12-08-the-nonhuman-cultures-of-mirrodin). Darksteel has been a fixture since the Mirrodin block, so I'm sure people have asked this question before ... but darksteel is mentioned as a metal that is indestructible. However, it is also used to make weapons and form structures. How is this possible? It can't be forged in the normal manner, obviously, because that requires hammering it and cutting it. On the other hand, if magic were used to shape it, couldn't magic similarly be used to destroy it? How is darksteel even obtained, since if it were truly indestructible it could not be mined?  
 >  --Oren
 
 Excellent questions, Oren. To my knowledge neither the novels, nor flavor text of the cards, nor articles on this site have ever specified an answer for this—probably because the questions poke at the logical difficulties of such a material.
@@ -183,11 +183,11 @@ As *Scars of Mirrodin* divides things up, darksteel falls on the Mirran side. I 
 Letter of the Week
 
 > Dear Doug Beyer,  
->  Regarding your article "[The Nonhuman Cultures of Mirrodin](https://web.archive.org/web/20101215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/120)":  
->  I loved this article. I really like the Savour the Flavour articles, and this one (plus the [human cultures one](https://web.archive.org/web/20101215000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/117)) was really good. But may I ask where are the Myr? They are a huge part of Mirrodin in game terms; I don't see any Auriok decks out there. I accept word count, but may I request more info on the Myr? And the Vampires? I am particularly curious to find out about Mirrodin's Vampires, especially after Zendikar's Vampire hordes. I would also like to know about the Golems, Ogres, and Trolls, who were barely even mentioned here. They may be minor races, but they still deserve their day in the suns!  
+>  Regarding your article "[The Nonhuman Cultures of Mirrodin](/en/articles/savortheflavor/2010/12-08-the-nonhuman-cultures-of-mirrodin)":  
+>  I loved this article. I really like the Savour the Flavour articles, and this one (plus the [human cultures one](/en/articles/savortheflavor/2010/11-17-the-human-cultures-of-mirrodin)) was really good. But may I ask where are the Myr? They are a huge part of Mirrodin in game terms; I don't see any Auriok decks out there. I accept word count, but may I request more info on the Myr? And the Vampires? I am particularly curious to find out about Mirrodin's Vampires, especially after Zendikar's Vampire hordes. I would also like to know about the Golems, Ogres, and Trolls, who were barely even mentioned here. They may be minor races, but they still deserve their day in the suns!  
 >  --Jack
 
-It's true, they do. And although the *Scars of Mirrodin* style guide focuses on the major races detailed in the article [last week](https://web.archive.org/web/20101215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/120), it does have a bit more text on some of those races you mentioned. For example, here's a short piece about the vampires of Mirrodin:
+It's true, they do. And although the *Scars of Mirrodin* style guide focuses on the major races detailed in the article [last week](/en/articles/savortheflavor/2010/12-08-the-nonhuman-cultures-of-mirrodin), it does have a bit more text on some of those races you mentioned. For example, here's a short piece about the vampires of Mirrodin:
 
 Vampires
 
@@ -199,7 +199,7 @@ In the years since the Nim Onslaught, more vampires have been spawned and their 
 
 **The Bleak Coven.** These vampire warriors and assassins use their mastery of stealth magic to strike down targets and feed on their strength. Although these mercenaries work for the highest bidder, their price is the bodies and souls of others. They demand the lives of the strongest servants of their clients as payment, and thus they weaken two potential rivals whenever they fulfill a contract. Those who can be converted join them. Those who cannot, serve as fuel for the deadly weapons they create.
 
-Note that the Bleak Coven vampires are from Rey-Goor, an area where the Mephidross Swamp has spread into the periphery of the Tangle Forest (see another style guide snippet on that at the bottom of [this](https://web.archive.org/web/20101215000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/112) article).
+Note that the Bleak Coven vampires are from Rey-Goor, an area where the Mephidross Swamp has spread into the periphery of the Tangle Forest (see another style guide snippet on that at the bottom of [this](/en/articles/savortheflavor/2010/10-13-the-key-is-time) article).
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ogre+Geargrabber"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ogre+Geargrabber"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20101215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Asceticism"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Asceticism"></a></div></div></td></tr></tbody></table>
 

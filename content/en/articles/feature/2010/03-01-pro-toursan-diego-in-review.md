@@ -55,13 +55,13 @@ render_recovery: []
 ---
 The 2010 **Magic** Pro Tour season kicked off in [San Diego](https://web.archive.org/web/20100301000000/https://magic.wizards.com/en/events/coverage/g%C3%B6rtzen-goes-all-way-san-diego), and now it's time to see how the dust has settled. The first Pro Tour of the season showcased *Worldwake*'s introduction to Standard. Did Jund remain the juggernaut everyone thought it would be? What new cards changed the metagame? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
-*   **[Feature: Pro Tour–San Diego Metagame Analysis](https://web.archive.org/web/20100301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/80b)**
+*   **[Feature: Pro Tour–San Diego Metagame Analysis](/en/articles/feature/2010/03-01-pro-toursan-diego-metagame-breakdown)**
 
 *   [**Winner Interview**](https://media.ormos.uk/f7/4f/f74fb9fe23280746c9a6cf02080ad429f8f4b36e30ccfe7e6c06753f60c57c04.mp3) *by PT San Diego* (9.7MB)
 
 Pro Tour Statistician Rich Hagon sat down with San Diego champion Simon Görtzen just minutes after the trophy had been awarded. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 
-*   **[Podcasting from Pro Tour–San Diego](https://web.archive.org/web/20100301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/35)**
+*   **[Podcasting from Pro Tour–San Diego](/en/articles/podcasts/2010/02-19-podcasting-from-pro-toursan-diego)**
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](https://web.archive.org/web/20100301000000/http://archive.wizards.com/magic/Magazine/Events.aspx?x=mtgevent/webcast/home).
 

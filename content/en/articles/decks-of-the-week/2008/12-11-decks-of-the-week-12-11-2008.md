@@ -88,8 +88,8 @@ The last few Champs lists are straggling in, and we're happy to give you Prince 
 
 *   **States**
 
-*   [All](https://web.archive.org/web/20081211000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/event/champs08/all)
-*   [Prince Edward Island](https://web.archive.org/web/20081211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/princeedwardisland)
+*   [All](/en/events/2008/all/state-championships-2008-top-8-decklists)
+*   [Prince Edward Island](/en/events/2008/princeedwardisland/state-championships-2008-top-8-decklists)
 
 *   **Standard on Magic Online:**
 

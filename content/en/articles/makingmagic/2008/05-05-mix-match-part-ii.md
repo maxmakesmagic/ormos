@@ -177,7 +177,7 @@ Green is allowed to search the library for any basic land and put it into play. 
 
 **#75) [Scar](https://web.archive.org/web/20080505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scar)**
 
-This was the card that four people guessed correctly in the thread when I read it right after the preview booster went up. It is also the card that every member of the design team turned in during the first batch (check Sean Fletcher's [feature article](https://web.archive.org/web/20080505000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/455) for more tidbits such as this) Once again, we decided very early on to treat -1/-1 counter creation as a form of direct damage and thus part of red's pie (for *Shadowmoor* block, that is).
+This was the card that four people guessed correctly in the thread when I read it right after the preview booster went up. It is also the card that every member of the design team turned in during the first batch (check Sean Fletcher's [feature article](/en/articles/feature/2008/04-28-what-more-can-i-tell-you) for more tidbits such as this) Once again, we decided very early on to treat -1/-1 counter creation as a form of direct damage and thus part of red's pie (for *Shadowmoor* block, that is).
 
 **#76) [Scarscale Ritual](https://web.archive.org/web/20080505000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scarscale+Ritual)**
 

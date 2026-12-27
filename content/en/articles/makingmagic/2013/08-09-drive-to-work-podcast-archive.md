@@ -817,7 +817,7 @@ It's time for Part 2 of my look at *Future Sight* design, and as a special surpr
 
 *   [**Episode 32**](https://media.ormos.uk/fd/24/fd2411067c8516b47286305820c79ebc9ef7229691b9f3adf4b2fecf59ca3d6e.mp3): *Future Sight, Part 1* (10.5 MB)
 
-During the [Rosewater Rumble](https://web.archive.org/web/20130809000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/238), only one set led to two upsets—*Future Sight*. Today, I talk about the design of this somewhat controversial set. 
+During the [Rosewater Rumble](/en/articles/makingmagic/2013/03-11-the-rosewater-rumble), only one set led to two upsets—*Future Sight*. Today, I talk about the design of this somewhat controversial set. 
 
   
 
@@ -999,7 +999,7 @@ Mark Rosewater talks about codenames.
 
 As I was a few weeks ahead thanks to the podcast's slow start, I decided to put out a new podcast each week during the break. That means if you're not following me on social media (and if not, you really should give it a try—[Twitter](https://twitter.com/maro254), [Tumblr](http://markrosewater.tumblr.com/), and [Google+](https://plus.google.com/107824009487778543249/posts)) or iTunes, there are three weeks of podcasts to catch up on. 
 
-My favorite article from 2011 was [a two-parter](https://web.archive.org/web/20130809000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/174) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen. 
+My favorite article from 2011 was [a two-parter](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen. 
 
   
 
@@ -1029,7 +1029,7 @@ Mark Rosewater talks about the Great Designer Search.
 
 *   [**Episode 11**](https://media.ormos.uk/6f/92/6f9286ed749ba659f94991dacbfced9a9b48bdd9c7d4eb3bda2bbb2cbae9a0e6.m4a): *Ten Things Every Game Needs* (14.8 MB)
 
-My favorite article from 2011 was [a two-parter](https://web.archive.org/web/20130809000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/174) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen. 
+My favorite article from 2011 was [a two-parter](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2) based on an "Intro to Game Design" speech I gave to my daughter's fifth grade class. For this week's podcast, I decided to revisit that article and talk about the topic a little more in depth. If you are at all interested in basic game design, I urge you to give it a listen. 
 
   
 
@@ -1049,7 +1049,7 @@ This week's "Drive to Work" podcast is the first one I recorded after the podcas
 
 *   [**Episode 9**](https://media.ormos.uk/50/a7/50a70e9a2441972702ff71b71e1359203e4364d400f881e3d71e876d2dd5937a.m4a): *Psychographics* (14.0 MB)
 
-I've written two different articles about the player psychographics of Timmy, Johnny, and Spike ([here](https://web.archive.org/web/20130809000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr11b) and [here](https://web.archive.org/web/20130809000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220)). Today, I finally talk about them. I dig in deep and explain them in some ways I've never done before. If you are at all interested in the player psychographics, I urge you to give the podcast a listen. 
+I've written two different articles about the player psychographics of Timmy, Johnny, and Spike ([here](https://web.archive.org/web/20130809000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr11b) and [here](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3)). Today, I finally talk about them. I dig in deep and explain them in some ways I've never done before. If you are at all interested in the player psychographics, I urge you to give the podcast a listen. 
 
   
 

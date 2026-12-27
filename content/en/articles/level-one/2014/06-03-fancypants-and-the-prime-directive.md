@@ -339,9 +339,9 @@ Or, in Erik's words, *why would I ever want to play something like that*?
 
 Or to put it in the context of what Level One readers have studied so far, why would I ever want to play something like that (a beatdown deck) when an established, much more consistent, stock offering already existed that...
 
-*   Had such a favorable and [consistent mana curve](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/292);
+*   Had such a favorable and [consistent mana curve](/en/articles/level-one/2014/03-24-mana-curve);
 *   Was such a great showcase of [The Philosophy of Fire](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/297);
-*   And—thanks to [Cursed Scroll](https://web.archive.org/web/20140603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)—also commanded so much [card advantage](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/286)?
+*   And—thanks to [Cursed Scroll](https://web.archive.org/web/20140603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)—also commanded so much [card advantage](/en/articles/makingmagic/2014/02-10-card-advantage)?
 
 Like Jay in the first part of our article, I was just working super hard to do exactly the same things as the known deck. *At best.*In reality, I had a worse mana curve because I could hit my land drops and not be able to cast my spells; I had substantially weaker direct-damage options; and because I could have cards stuck in my hand, my [Cursed Scroll](https://web.archive.org/web/20140603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll)s might never come online (so no card advantage outside of a pair of [Uktabi Orangutan](https://web.archive.org/web/20140603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Orangutan)s).
 

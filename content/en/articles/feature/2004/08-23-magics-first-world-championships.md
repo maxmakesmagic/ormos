@@ -105,16 +105,16 @@ And we've also got pictures! So many pictures. In fact, these are pictures that 
 
 So here we go on our trip into the past. Pay close attention to the way Zak Dolan loses Game 1 to Bertrand Lestreé; it's probably the best example ever of choosing the wrong spell to counter.
 
-*   [Photos from the first Worlds](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226captions)
+*   [Photos from the first Worlds](/en/articles/feature/2004/08-23-photos-from-the-first-worlds)
 
-*   [An M:TGer at GenCon by Mark Rosewater](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226gencon)
+*   [An M:TGer at GenCon by Mark Rosewater](/en/articles/feature/2004/08-23-an-m-tger-at-gen-con)
 
-*   [Convocation News: World Championships](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226contenders)
+*   [Convocation News: World Championships](/en/articles/feature/2004/08-23-convocation-news-world-championships)
 
-*   [On the Road to the World Title by Zak Dolan](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226zakarticle)
+*   [On the Road to the World Title by Zak Dolan](/en/articles/feature/2004/08-23-on-the-road-to-the-world-title)
 
-*   [Duelists' Companion Recap](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226companionrecap)
+*   [Duelists' Companion Recap](/en/articles/feature/2004/08-23-duelists-companion-recap)
 
-*   [Card-by-card Recap](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226complete)
+*   [Card-by-card Recap](/en/articles/feature/2004/08-23-card-by-card-recap)
 
-*   [Zak Dolan's Worlds Diary](https://web.archive.org/web/20040823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226zakdiary)
+*   [Zak Dolan's Worlds Diary](/en/articles/arcana/2004/08-26-zak-dolans-worlds-diary-2)

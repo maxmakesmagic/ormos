@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Fondas Papadatos (U/W Delver) vs. Juliano Souza (R/B Zombies)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
+[Fondas Papadatos (U/W Delver) vs. Juliano Souza (R/B Zombies)](/en/events/2012/wmc12/round-5-restoring-order)
 
 ## Justin Cheung (U/W Delver) vs. Martin Juza (R/G Ramp)
 
-[Paulo Vitor Damo da Rosa (U/W Delver) vs. Denniz Rachid (U/W Delver)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm7)
+[Paulo Vitor Damo da Rosa (U/W Delver) vs. Denniz Rachid (U/W Delver)](/en/events/2012/wmc12/round-7-a-delver-mirror)
 
 With just two rounds to go, a clearer picture was forming as to who would likely make Day 2. Several teams, such as the Slovak Republic, were already well positioned at the top of the standings.
 

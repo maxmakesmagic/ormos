@@ -46,9 +46,9 @@ render_recovery: []
 ---
 The 2006 **Magic** State/Province/Territory/Island Champs assembled thousands of **Magic** players across dozens of states, provinces, territories, islands, cities, counties and prefectures, providing the first chance to play *Time Spiral* cards in a Standard event.
 
-As an added bonus, all the decklists are provided as ***Magic** Online* deck files in text (.txt) format. To download a deck, right-click the ".txt" icon in the upper-right corner of that deck and select "Save As..." Save that text file in your Program Files\\Magic Online\\decks folder. Then run ***Magic** Online* and load the text file to see the deck. For more information about using text files with ***Magic** Online*, [click here](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/678).
+As an added bonus, all the decklists are provided as ***Magic** Online* deck files in text (.txt) format. To download a deck, right-click the ".txt" icon in the upper-right corner of that deck and select "Save As..." Save that text file in your Program Files\\Magic Online\\decks folder. Then run ***Magic** Online* and load the text file to see the deck. For more information about using text files with ***Magic** Online*, [click here](/en/articles/arcana/2004/10-26-magic-online-reads-text-files).
 
-North American decklists and winners' photos can be found [here](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champsmap06/standard).
+North American decklists and winners' photos can be found [here](/en/events/2006/champsmap06/2006-champs-standard-map).
 
 ![Champs 2006](https://i.ormos.uk/4d/e3/4de38c7ac69abb9a4b93a290a22b7706cc0ff14ccd1e34e15b5876cf500de7a6.jpg)
 
@@ -73,15 +73,15 @@ North American decklists and winners' photos can be found [here](https://web.arc
 *   [Nagasaki](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/nagasaki) | 1st Place: Tadataka Nagao
 *   [Nara](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/nara) | 1st Place: Takeshi Eda
 *   [Oita](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/oita) | 1st Place: Takayoshi Kido
-*   [Okayama](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/okayama) | 1st Place: Toshifumi Hanaoka
+*   [Okayama](/en/events/2006/champs06/2006-champs-decklists-6) | 1st Place: Toshifumi Hanaoka
 *   [Okinawa](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/okinawa) | 1st Place: Morishi Kiyatake
-*   [Osaka](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/osaka) | 1st Place:Masahiro Nomura
+*   [Osaka](/en/events/2006/champs06/2006-champs-decklists-26) | 1st Place:Masahiro Nomura
 *   [Saga](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/saga) | 1st Place: Kazuhiko Motoyama
 *   [Shiga](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/shiga) | 1st Place: Hiroaki Okada
 *   [Shimane](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/shimane) | 1st Place: Mitsuteru Yoshinaga
 *   [Shizuoka](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/shizuoka) | 1st Place: Yoshikazu Mukaida
 *   [Tochigi](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/tochigi) | 1st Place: Nobuhiko Negishi
-*   [Tokushima](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/tokushima) | 1st Place: Yoshifumi Matsumoto
+*   [Tokushima](/en/events/2006/champs06/2006-champs-decklists-21) | 1st Place: Yoshifumi Matsumoto
 *   [Tokyo](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/tokyo) | 1st Place: Yoshiyuki Yamane
 *   [Tottori](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/tottori) | 1st Place: Akira Genkou
 *   [Toyama](https://web.archive.org/web/20061031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/champs06/toyama) | 1st Place: Takafumi Matsumoto

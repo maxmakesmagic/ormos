@@ -92,7 +92,7 @@ render_recovery:
 ---
 Building decks can be tricky business. Some of you are incredibly creative players with a real knack for the new. Whether it's Commander, Two-Headed Giant, Standard, or just vanilla multiplayer, the decks others have cooked up and fleshed out are the decks I usually admire most.
 
-[The other week](https://web.archive.org/web/20110329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/132) I suggested trying other player's deck as a way to break up aggression or monotony within a play group. What I didn't do a very good job in conveying is exactly how much fun it is to give someone else's deck a try.
+[The other week](/en/articles/seriousfun/2011/03-01-bands-with-other-gamers) I suggested trying other player's deck as a way to break up aggression or monotony within a play group. What I didn't do a very good job in conveying is exactly how much fun it is to give someone else's deck a try.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf136_culturalExchange.jpg)  
 
@@ -108,7 +108,7 @@ So that's exactly what I did.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf136_vortex.jpg)  
 
-Since I'm a little overly fond of it, I brought an updated [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck, the one we put together [last year for US Nationals](https://web.archive.org/web/20110329000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome). It's still a scream for me to throw down powerful undersea denizens at the end of turns. But, oddly enough, I've never actually faced my own fate.
+Since I'm a little overly fond of it, I brought an updated [Quest for Ula's Temple](https://web.archive.org/web/20110329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quest+for+Ula%27s+Temple) deck, the one we put together [last year for US Nationals](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ). It's still a scream for me to throw down powerful undersea denizens at the end of turns. But, oddly enough, I've never actually faced my own fate.
 
 <section class="archive-deck" data-deck id="a_super-soaker__adventure">
 <h2>A Super-Soaker 3.1 Adventure</h2>

@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *Updated October 14, 2013*
 
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)](https://web.archive.org/web/20050609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 The **Magic: The Gathering** Pro Tour Hall of Fame will enshrine the most significant and influential competitors of the game. It will consist of an online museum dedicated to the Hall of Fame members, as well as the Pro Tour Hall of Fame Exhibit, which will be on display at selected events. Players will be voted into the Pro Tour Hall of Fame on an annual basis by select committees (as set out below).
 

@@ -68,8 +68,8 @@ render_recovery:
 ---
 Jer discovers the perils of his "Take Another Turn" deck while Alex plays his mono-black 100-card singleton deck, Graham drafts Theros block, and Kathleen works on the cube for her Lady Planeswalker Society.
 
-Talk about this series on Twitter with the [#FridayNightsMTG](https://web.archive.org/web/20140609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/303) hashtag and be sure to follow [@loadingreadyrun!](https://web.archive.org/web/20140609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/303)
+Talk about this series on Twitter with the [#FridayNightsMTG](/en/articles/feature/2014/06-09-friday-nights-time-walking) hashtag and be sure to follow [@loadingreadyrun!](/en/articles/feature/2014/06-09-friday-nights-time-walking)
 
-Watch all the previous episodes on our [Friday Nights](https://web.archive.org/web/20140609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/303) YouTube Playlist!
+Watch all the previous episodes on our [Friday Nights](/en/articles/feature/2014/06-09-friday-nights-time-walking) YouTube Playlist!
 
-[![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](https://web.archive.org/web/20140609000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/303)
+[![LoadingReadyRun.com](https://i.ormos.uk/0d/4f/0d4f8e0e20689a9d0a25a295170919fd9f3a7a92b5772e3da5a35711d6b5a3fb.png)](/en/articles/feature/2014/06-09-friday-nights-time-walking)

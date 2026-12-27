@@ -100,7 +100,7 @@ One card, a nonbasic land card designed to have strong interactions with the dom
 > 
 > "R&D actually fought pretty hard for this card but in the end the rules team's 'we have no remotely elegant way to print this card' won out. The end of this story is that it continues my kicked out of the set by the rules team streak increased by another set."
 
-Mark told this story around the time of the release of *Planeshift*. But nowadays, with the [simplified wording](https://web.archive.org/web/20040219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/162) of basic lands in *Eighth Edition*, could Barry's Land get another shot at being printed? Paul Barclay's answer:
+Mark told this story around the time of the release of *Planeshift*. But nowadays, with the [simplified wording](/en/articles/rules-update/2003/07-08-eighth-edition-rules-update) of basic lands in *Eighth Edition*, could Barry's Land get another shot at being printed? Paul Barclay's answer:
 
 > "Yes."
 

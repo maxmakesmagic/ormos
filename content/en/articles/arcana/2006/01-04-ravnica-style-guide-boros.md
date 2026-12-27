@@ -79,7 +79,7 @@ archive_source:
   sha256: 085860092cb5b5c2c5ff7efd97dc0b26837e72c966d7fc9111a376f0196f997e
 render_recovery: []
 ---
-Wrapping up our [informal](https://web.archive.org/web/20060104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/919) [Arcana](https://web.archive.org/web/20060104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/936) [series](https://web.archive.org/web/20060104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/944) of sneak peeks from the *Ravnica* style guide, we peer today at the Boros Legion.
+Wrapping up our [informal](/en/articles/arcana/2005/10-04-ravnica-style-guide-selesnya-2) [Arcana](/en/articles/arcana/2005/10-27-ravnica-style-guide-golgari) [series](/en/articles/arcana/2005/11-08-ravnica-style-guide-dimir) of sneak peeks from the *Ravnica* style guide, we peer today at the Boros Legion.
 
 The Boros guild combines white's community devotion (and occasional autocratic over-zealotry) with red's emotional fervor (and occasional blind rage) -- a potent and potentially scary combination, especially given the fact that the Legion holds the position of law enforcement in Ravnica. It is a guild about combat, more than all others -- but combat to defend and preserve the higher law spoken down from its archangel guild-leader, [Razia, Boros Archangel](https://web.archive.org/web/20060104000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razia%252C%2BBoros%2BArchangel). 
 

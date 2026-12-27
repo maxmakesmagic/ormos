@@ -67,4 +67,4 @@ Bill Rose has won the 2003 Wizards of the Coast Invitational on ***Magic** Onlin
 
 For his win, his chosen card [Two-Headed Giant of Foriys](https://web.archive.org/web/20030303000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Two-Headed+Giant+of+Foriys) will be made into a ***Magic** Online* avatar in the coming months. 
 
-Read all about the [Invitational results on the Sideboard Online](https://web.archive.org/web/20030303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/wi03), and download the [free ***Magic** Online* client](https://web.archive.org/web/20030303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/downloadlinks) to watch every single game exactly as it happened.
+Read all about the [Invitational results on the Sideboard Online](/en/articles/event-coverage/2003/02-28-live-coverage-of-2003-wizards-of-the-coast-invitational), and download the [free ***Magic** Online* client](https://web.archive.org/web/20030303000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/downloadlinks) to watch every single game exactly as it happened.

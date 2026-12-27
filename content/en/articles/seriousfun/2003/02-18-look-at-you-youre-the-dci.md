@@ -816,7 +816,7 @@ Our weekly playgroup was slinging cards one Thursday night a few months ago. I w
 
 "Freaking Pernicious Deed!" he screamed. (He screams all the time. He's an actuary who spends five days a week twisting himself into a writhing mass of statistical tension, and then in one night lets it all out where his wife and kids can't see or hear him. Incidentally, I'm a big fan of poetic license when it comes to making my friends look like raging fools). "Just once I would like to see you play a deck without Pernicious Deed!" 
 
-So the next game, I played my "Radiation Seizure" deck (based on my [first article](https://web.archive.org/web/20090604151220/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa1) on this site). This time, it was my brother-in-law Paul who had the heart attack. 
+So the next game, I played my "Radiation Seizure" deck (based on my [first article](/en/articles/seriousfun/2002/01-01-on-your-mark-get-set-radiate) on this site). This time, it was my brother-in-law Paul who had the heart attack. 
 
 "Freaking Radiate!" he cried. 
 

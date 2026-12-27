@@ -245,4 +245,4 @@ When Yasooka didn't give him a target for his [Mana Leak](https://web.archive.or
 </div>
 </section>
 
-<table><tbody><tr><td><a href="/en/events/2011/ptpar11/round-11-a-two-pronged-attack"><b>Previous Round</b></a></td>&#10;					<td><a href="https://web.archive.org/web/20110211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/fm13"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/events/2011/ptpar11/round-11-a-two-pronged-attack"><b>Previous Round</b></a></td>&#10;					<td><a href="/en/events/2011/ptpar11/round-13-a-handful-of-gas"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>

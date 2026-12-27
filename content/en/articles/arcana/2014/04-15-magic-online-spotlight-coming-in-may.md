@@ -69,10 +69,10 @@ archive_source:
   sha256: d40d65e3df0e3ee9078efa3ecf6ee631ebad69b7159f326788e27e37cbdcfc21
 render_recovery: []
 ---
-Yesterday, we announced a [**Magic Online** Wide Beta Spotlight](https://web.archive.org/web/20140415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04142014/betaupdate) starting on Wednesday, May 7, 2014, after **Magic Online** returns from downtime and continuing until 10:00 AM PDT on Friday. During that time we'll also launch *Journey into Nyx* Prereleases on **Magic Online**; those will go live on Thursday, May 8, at 10:00 AM PDT.
+Yesterday, we announced a [**Magic Online** Wide Beta Spotlight](/en/articles/magiconline/2014/04-14-wide-beta-update-spring-fever) starting on Wednesday, May 7, 2014, after **Magic Online** returns from downtime and continuing until 10:00 AM PDT on Friday. During that time we'll also launch *Journey into Nyx* Prereleases on **Magic Online**; those will go live on Thursday, May 8, at 10:00 AM PDT.
 
 You should read the whole article by Chris Kiritz about the spotlight and about what we've done to improve stability in the Beta client:
 
 > As I've mentioned before, we brought an external team of platform specialists onboard to address some of the foundational issues with the Wide Beta that were contributing to its stability and performance issues. We set a stability and performance bar for the external team to reach before moving back to feature development, and we're happy to announce that with the build released on April 9, we reached that bar.
 
-Go read [the full article](https://web.archive.org/web/20140415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04142014/betaupdate) for more information!
+Go read [the full article](/en/articles/magiconline/2014/04-14-wide-beta-update-spring-fever) for more information!

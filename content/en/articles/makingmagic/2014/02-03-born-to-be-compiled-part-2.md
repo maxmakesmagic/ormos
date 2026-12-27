@@ -97,7 +97,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, [I started sharing some card-by-card design stories](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/284) from *Born of the Gods*. As I only made it to M (and well, called it "Part 1"), today will be the second part. But enough exposition, let's continue with the stories.
+Last week, [I started sharing some card-by-card design stories](/en/articles/makingmagic/2014/01-27-born-to-be-compiled-part-1) from *Born of the Gods*. As I only made it to M (and well, called it "Part 1"), today will be the second part. But enough exposition, let's continue with the stories.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyxborn+Shieldmate)](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nyxborn+Shieldmate)
 
@@ -265,7 +265,7 @@ My second podcast this week is a look at how we design when we start from the fl
 *   [**Episode 90**](https://media.ormos.uk/bb/09/bb09421bb2f61773d3ff6689d0ec54c407c3a3be8006b045b3334cd826859408.mp3): *Stages of Design* (22.7 MB)
 *   [**Episode 89**](https://media.ormos.uk/18/a1/18a1855ed81124ff0ebad2bc989ca61d1b12aae29cfc461210cbed1335304e74.mp3): *Theros, Part 8* (29.9 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20140203000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

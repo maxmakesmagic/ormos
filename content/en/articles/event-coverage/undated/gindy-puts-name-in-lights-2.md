@@ -214,7 +214,7 @@ Ruess, 3-1
 
 ## EVENT COVERAGE
 
-*   [Column](https://web.archive.org/web/20220819230016/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd334): Gindy's Hollywood Ending
+*   [Column](/en/articles/theweekthatwas/2008/05-30-gindys-hollywood-ending): Gindy's Hollywood Ending
 
     *by Brian David-Marshall*
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 13
 ---
-**Pro Tour-Los Angeles decklists:** [A-F](/en/articles/event-coverage/2005/10-29-decklists-complete-decklists-a-f) | G-L | [M-S](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/msdecks) | [T-Z](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/tzdecks)
+**Pro Tour-Los Angeles decklists:** [A-F](/en/articles/event-coverage/2005/10-29-decklists-complete-decklists-a-f) | G-L | [M-S](/en/events/2005/ptla05/decklists-complete-decklists-m-s) | [T-Z](/en/events/2005/ptla05/decklists-complete-decklists-t-z)
 
 *Thanks to Rune Horvik for the decklists.*
 

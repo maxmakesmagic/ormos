@@ -57,7 +57,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 ![](https://i.ormos.uk/ae/f8/aef8987b1c7863e18a2757693057381ebdd8e01f517cc23822f05c673c6e9661.jpg)
 
 *   **[Full Rules](/en/articles/magiconline/2010/12-14-2011-magic-online-championship-series)**
-*   **[Player of the Year Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/poy)**
+*   **[Player of the Year Standings](/en/articles/magic-online-results/undated/2009-magic-online-player-of-the-year-standings-5)**
 
 **Season 1** (Dec. 15 – Jan. 12)
 
@@ -130,15 +130,15 @@ This page provides a detailed history of the Magic Online Championship Series (M
 
 ![](https://i.ormos.uk/c6/6e/c66eeb3f96f643ab0b8f922c8aff978787854101e659cc4d79370c2c66b42294.jpg)
 
-*   **[Full Rules](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/121509a)**
-*   **[Player of the Year Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/poy2010)**
+*   **[Full Rules](/en/articles/magiconline/2010/02-01-2010-magic-online-championship-series)**
+*   **[Player of the Year Standings](/en/articles/magic-online-results/undated/2010-magic-online-player-of-the-year-standings)**
 
 **Season 1** (January 6 - February 3)
 
 *   LCQ: February 6, 11am Pacific Time, Extended
 *   Championship: February 13, 7am Pacific Time, Extended
 *   Promo card: Yawgmoth's Will
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s1)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-1)
 *   [Championship Coverage](https://web.archive.org/web/20130511051948/https://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/946702)
 
 **Season 2** (February 3 - March 3)
@@ -146,7 +146,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: March 6, 11am Pacific Time, *Zendikar* Block Sealed
 *   Championship: March 13, 10am Pacific Time, *Zendikar* Block Sealed
 *   Promo card: Textless Wrath of God
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s2)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-2)
 *   [Championship Coverage](https://web.archive.org/web/20111016055134/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/1022519)
 
 **Season 3** (March 3 - March 31)
@@ -154,7 +154,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: April 3, 11am Pacific Time, *Zendikar* Block Constructed
 *   Championship: April 10, 1pm Pacific Time, *Zendikar* Block Constructed
 *   Promo card: Full art Emeria Angel
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s3)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-3)
 *   [Championship Coverage](https://web.archive.org/web/20111016054449/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/1109391)
 
 **Season 4** (March 31 - April 28)
@@ -162,7 +162,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: May 8, 11am Pacific Time, *Rise of the Eldrazi*
 *   Championship: May 9, 4pm Pacific Time, *Rise of the Eldrazi*
 *   Promo card: Jace Beleren
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s4)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-4)
 *   [Championship Coverage](https://web.archive.org/web/20111016055139/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/1193730)
 
 **Season 5** (April 28 - May 26)
@@ -170,7 +170,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: May 30, 11am Pacific Time, Standard
 *   Championship: June 5, 7pm Pacific Time, Standard
 *   Promo card: Alternate Art Chrome Mox
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s5)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-5)
 *   [Championship Coverage](https://web.archive.org/web/20111016055721/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/1280058)
 
 **Season 6** (May 26 - June 23)
@@ -178,7 +178,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: June 26, 11am Pacific Time, *Invasion* Block Sealed
 *   Championship: July 3, 10pm Pacific Time, *Invasion* Block Sealed
 *   Promo card: Alternate Art Orim's Chant
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s6)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-6)
 *   [Championship Coverage](https://web.archive.org/web/20111016062119/http://www.wizards.com/magic/digital/magiconlinetourn.aspx?x=mtg/digital/magiconline/tourn/1373695)
 
 **Season 7** (June 23 - July 21)
@@ -186,7 +186,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: July 24, 11am Pacific Time, Legacy Constructed
 *   Championship: August 1, 1am Pacific Time, Legacy Constructed
 *   Promo card: Alternate Art Maze of Ith
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s7)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-7)
 *   [Championship Coverage](https://web.archive.org/web/20130507083545/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1448403)
 
 **Season 8** (July 21 - August 18)
@@ -194,7 +194,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: August 22, 11am Pacific Time, ***Magic** 2011* Sealed
 *   Championship: August 28, 4am Pacific Time, ***Magic** 2011* Sealed
 *   Promo card: Full Art Voidslime
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s8)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-8)
 *   [Championship Coverage](https://web.archive.org/web/20130507083216/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1529738)
 
 **Season 9** (August 18 - September 15)
@@ -202,7 +202,7 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: September 18, 11am Pacific Time, Standard
 *   Championship: September 25, 7am Pacific Time, Standard
 *   Promo card: Alternate Art Birds of Paradise
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s9)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-9)
 *   [Championship Coverage](https://web.archive.org/web/20130507083022/http://www.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/1624133)
 
 **Season 10** (September 15 - October 13)
@@ -210,39 +210,39 @@ This page provides a detailed history of the Magic Online Championship Series (M
 *   LCQ: October 17, 11am Pacific Time, *Scars of Mirrodin* Sealed
 *   Championship: October 24, 10am Pacific Time, *Scars of Mirrodin* Sealed
 *   Promo card: Alternate Art Day of Judgment
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2010s10)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2010-season-10)
 
 <table><tbody><tr><td>Place</td>&#10;			<td>Username</td>&#10;			<td>Prize Money</td>&#10;		</tr><tr><td>1st</td>&#10;			<td>Jabs</td>&#10;			<td>$25,000</td>&#10;		</tr><tr><td>2nd</td>&#10;			<td>Archer.</td>&#10;			<td>$17,000</td>&#10;		</tr><tr><td>3rd</td>&#10;			<td>Jaberwocki</td>&#10;			<td>$9,000</td>&#10;		</tr><tr><td>4th</td>&#10;			<td>FFfreaK</td>&#10;			<td>$9,000</td>&#10;		</tr><tr><td>5th</td>&#10;			<td>reiderrabbit</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>6th</td>&#10;			<td>ceobry01</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>7th</td>&#10;			<td>7720</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>8th</td>&#10;			<td>millennium9999</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>9th</td>&#10;			<td>prolepsis9</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>10th</td>&#10;			<td>rizer</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>11th</td>&#10;			<td>mindcandy</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>12th</td>&#10;			<td>mengfanxuan</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td></td>&#10;			<td><b>Total</b></td>&#10;			<td><b>$100,000</b></td>&#10;		</tr></tbody></table>
 
 ![](https://i.ormos.uk/b6/fb/b6fba6996cb4c9d99a036fd7d50d97dff88b6f9d64278b60db16306eb462670b.jpg)
 
-*   **[Full Rules](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/031009a)**
-*   **[Player of the Year Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/poy2009)**
+*   **[Full Rules](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series)**
+*   **[Player of the Year Standings](/en/articles/magic-online-results/undated/2009-magic-online-player-of-the-year-standings-6)**
 
 **Season 1** (April 1 - April 29)
 
 *   Championship: May 3, 8am Pacific Time, Standard
 *   Promo card: Textless Cryptic Command
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s1)
-*   [Championship Results](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s1)
-*   [Championship Top 8 Decklists](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season1)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-i)
+*   [Championship Results](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-1-championship)
+*   [Championship Top 8 Decklists](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-1-top-8-decklists)
 *   [Championship Finals Video Playlist (YouTube)](http://www.youtube.com/view_play_list?p=%42319%4687%46%4126%4186%466)
 
 **Season 2** (April 29 - May 27)
 
 *   Championship: May 30, 1pm Pacific Time, *Shards of Alara* Block Constructed
 *   Promo card: Figure of Destiny
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s2lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s2)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-2-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-ii)
 *   [Championship Results](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s2)
-*   [All Championship Decklists](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgochampseries09/season2)
+*   [All Championship Decklists](/en/events/2009/mtgochampseries09/magic-online-2009-championship-series-season-2-top-8-decklists)
 
 **Season 3** (May 27 - June 24)
 
 *   Championship: June 27, 6pm Pacific Time, *Shards of Alara* Block Sealed
 *   Promo card: Full-art Mutavault
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s3lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s3)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-3-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-3)
 *   [Championship Coverage](https://web.archive.org/web/20111016054252/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s3)
 *   [Championship Top 8 Videos](http://puremtgo.com/articles/mocs-season-3-top-eight-video-coverage) (Courtesy of PureMTGO)
 
@@ -250,40 +250,40 @@ This page provides a detailed history of the Magic Online Championship Series (M
 
 *   Championship: July 25, 11pm Pacific Time, Standard
 *   Promo card: Exalted Angel
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s4lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s4)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-4-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-4)
 *   [Championship Coverage](https://web.archive.org/web/20111016054257/http://www.wizards.com/magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s4)
 
 **Season 5** (July 22 - August 19)
 
 *   Championship: August 30, 5am Pacific Time, ***Magic** 2010* Sealed
 *   Promo card: Full-art Doran, the Siege Tower
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s5lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s5)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-5-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-5)
 *   [Championship Coverage](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s5)
 
 **Season 6** (August 19 - September 16)
 
 *   Championship: September 20, 9am Pacific Time, *Masters Edition III* Sealed
 *   Promo card: Grim Lavamancer
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s6lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s6)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-6-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-6)
 *   [Championship Coverage](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s6)
 
 **Season 7** (September 16 - October 7)
 
 *   Championship: October 10, 2pm Pacific Time, Standard
 *   Promo card: Vindicate
-*   [LCQ Fact Sheet](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/mocs/2009s7lcq)
-*   [Final QP Standings](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mol/qp/2009s7)
+*   [LCQ Fact Sheet](/en/articles/magiconline/undated/magic-online-championship-series-season-7-last-chance-qualifiers)
+*   [Final QP Standings](/en/articles/magic-online-results/undated/magic-online-championship-series-2009-season-7)
 *   [Championship Coverage](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/eventcoverage/mocs2009s7)
 
 **Magic Online Championship**
 
-*   [Day 1 - Classic](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/feature/2009mocs)
-*   [Day 2 - *Zendikar* Draft](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/feature/mocs2)
-*   [Day 3 - Standard](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/feature/mocs2)
-*   [Video Interview with Anathik](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/video16)
-*   [Finals (Standard) - yaya3 vs Anathik](https://web.archive.org/web/20110101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/mtgofinals)
+*   [Day 1 - Classic](/en/events/2009/worlds09/day-1-coverage-of-magic-online-championship)
+*   [Day 2 - *Zendikar* Draft](/en/events/2009/worlds09/worlds-2009-feature-magic-online-championships-continue)
+*   [Day 3 - Standard](/en/events/2009/worlds09/worlds-2009-feature-magic-online-championships-continue)
+*   [Video Interview with Anathik](/en/events/2009/worlds09/video-feature-magic-online-world-championship-update)
+*   [Finals (Standard) - yaya3 vs Anathik](/en/events/2009/worlds09/magic-online-finals-yaya-nono)
 
 <table><tbody><tr><td>Place</td>&#10;			<td>Username</td>&#10;			<td>Prize Money</td>&#10;		</tr><tr><td>1</td>&#10;			<td>Anathik</td>&#10;			<td>$13,000</td>&#10;		</tr><tr><td>2</td>&#10;			<td>yaya3</td>&#10;			<td>$9,000</td>&#10;		</tr><tr><td>3</td>&#10;			<td>jurda</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>4</td>&#10;			<td>CharToYourFace</td>&#10;			<td>$6,000</td>&#10;		</tr><tr><td>5</td>&#10;			<td>Christian Février</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>6</td>&#10;			<td>tomy_vercety</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>7</td>&#10;			<td>Orgg Ascetic</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td>8</td>&#10;			<td>Ivan_Kulbich_aka_Striped</td>&#10;			<td>$4,000</td>&#10;		</tr><tr><td></td>&#10;			<td><b>Total</b></td>&#10;			<td><b>$50,000</b></td>&#10;		</tr></tbody></table>

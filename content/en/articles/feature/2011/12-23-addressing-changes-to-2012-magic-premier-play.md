@@ -69,7 +69,7 @@ archive_source:
   sha256: 4e60b5795c2032a6df94e30777bdaf47ef877a552cc1586bfac3b4dc45a73dec
 render_recovery: []
 ---
-Hi, this is Helene Bergeot, Director of Organized Play for Wizards of the Coast. Today we're announcing some changes to our Organized Play offerings ([read the specifics here](https://web.archive.org/web/20111223000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/122311a)), and I want to take the time to explain the goals and driving forces behind these recent decisions.
+Hi, this is Helene Bergeot, Director of Organized Play for Wizards of the Coast. Today we're announcing some changes to our Organized Play offerings ([read the specifics here](/en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012)), and I want to take the time to explain the goals and driving forces behind these recent decisions.
 
 We initiated the changes to our Premier Play program with the following goals in mind:
 
@@ -100,7 +100,7 @@ The World **Magic** Cup will see teams of four players compete to determine the 
 
 We also share the belief in the importance of providing access to Premier Play to most countries; this is why top-finishing players at the World **Magic** Cup will qualify for the next Pro Tour. The World **Magic** Cup serves as a path to the Pro Tour for smaller market nations.
 
-For full details on the World **Magic** Cup, I encourage you to [read the announcement here](https://web.archive.org/web/20111223000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/122311a). 
+For full details on the World **Magic** Cup, I encourage you to [read the announcement here](/en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012). 
 
 ### An End to the "Grind"
 

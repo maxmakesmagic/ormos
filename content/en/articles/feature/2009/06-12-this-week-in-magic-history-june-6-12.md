@@ -65,6 +65,6 @@ render_recovery: []
 
 ![Rankko Bongo Wheshiwheshi](https://i.ormos.uk/dc/03/dc0356306b29c40bfdfa2f9b37a0859c1f9ff19a92102b0dc0fa329882f01bf5.jpg)
 
-In June 2003, 198 teams showed up to the RAI in Amsterdam to play the *Onslaught* Sealed Format at [2003 Grand Prix–Amsterdam](https://web.archive.org/web/20090612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpams03). Shock leaders after day one, Boys of Summer, failed to capitalize on early promise and just missed out on the top 4. Phoenix Foundation also failed to make it, despite going unbeaten through the draft portion again. They finished 5th as no team with two losses made it into the Top 4.
+In June 2003, 198 teams showed up to the RAI in Amsterdam to play the *Onslaught* Sealed Format at [2003 Grand Prix–Amsterdam](/en/articles/event-coverage/2003/06-07-live-coverage-of-2003-grand-prix-amsterdam). Shock leaders after day one, Boys of Summer, failed to capitalize on early promise and just missed out on the top 4. Phoenix Foundation also failed to make it, despite going unbeaten through the draft portion again. They finished 5th as no team with two losses made it into the Top 4.
 
 In the end the multinational trio of Carlos Romao (Brazil), Jose Barberos (Argentina) and Wilfried Ranque defeated the equally multinational trio of Kamiel Cornelissen (Netherlands), Jon Finkel and Eric Froehlich (USA) in a final that saw the Wheshiwheshi boys overcome unfavorable matchups.

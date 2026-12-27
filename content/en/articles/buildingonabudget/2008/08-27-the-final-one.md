@@ -125,11 +125,11 @@ This deck was the one where I finally got into the groove of Building on a Budge
 
 Wherein you will find my first obsession with [Battle of Wits](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battle+of+Wits), and the results of my first choose-my-build-around-rare pool. Some people loved the deck; others were genuinely disappointed that I built a deck that contained [Zur's Weirding](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding). Folks, [Sky Swallower](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower) plus [Zur's Weirding](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding) = a way to win with [Sky Swallower](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sky+Swallower). It's better than giving your opponent all of your permanents without a net, and [Bronze Bombshell](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bronze+Bombshell) is way too obvious a build for this deck.
 
-### Column #7: [Better Deckbuilding 101: Understanding Tempo with Ghost Dad](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb59)
+### Column #7: [Better Deckbuilding 101: Understanding Tempo with Ghost Dad](/en/articles/buildingonabudget/2006/05-15-better-deckbuilding-101-understanding-tempo-with-ghost-dad)
 
 One of my few columns in which I built a budget version of a proven tournament deck (a majority of the other columns' decks were Bleiweiss originals). Also one of the few columns in which I did not actually play any games!
 
-### Column #8: [Grand Spree](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb60)
+### Column #8: [Grand Spree](/en/articles/buildingonabudget/2006/05-22-grand-spree)
 
 This was my audition piece for Building on a Budget, and also one of my favorite decks I built for Building on a Budget. [Mycosynth Lattice](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) plus [Shattering Spree](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shattering+Spree): a simple yet effective combo to take out your opponent's entire board.
 
@@ -169,7 +169,7 @@ My guess is 31.36.
 
 In pesos.
 
-### Columns #14, #15 & #16: [Azorius Ascendant – Control!](/en/articles/buildingonabudget/2006/07-10-azorius-ascendant-control-part-1-of-3), [Thank you Sir, May I Draw Another?](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb68), and [One Piece at a Time](/en/articles/buildingonabudget/2006/07-24-azorius-ascendant-one-piece-at-a-time-part-3-of-3)
+### Columns #14, #15 & #16: [Azorius Ascendant – Control!](/en/articles/buildingonabudget/2006/07-10-azorius-ascendant-control-part-1-of-3), [Thank you Sir, May I Draw Another?](/en/articles/buildingonabudget/2006/07-17-azorius-ascendant-thank-you-sir-may-i-draw-another-part-2-of-3), and [One Piece at a Time](/en/articles/buildingonabudget/2006/07-24-azorius-ascendant-one-piece-at-a-time-part-3-of-3)
 
 Ben's dirty secret (or not so secret): I really don't like doing theme deck evolutions. They were a JMS staple and well-received by the readership, but I didn't find them very fun to do, though I made the best of it. I would, over time, try to do fewer and fewer theme deck evolutions, for no other reason than that they were not my strength, and I'd rather turn in a piece that I could stand behind 100% than something that I felt I had to do out of obligation.
 
@@ -185,7 +185,7 @@ Thank you to Major Domo for submitting this deck! Not much to say here, except t
 
 The third column was an experiment in trying to run the column backwards, so that the finished evolution comes first, and I work the reader backwards through my choices, until we got back to the start of the deck. This confused a good number of people, and I didn't use that conceit again. It did, however, give me the opportunity to use the word conceit in a sentence in my farewell article.
 
-### Columns #23, #24 & #25: [Living a Double Life, Part 1](/en/articles/buildingonabudget/2006/09-18-living-a-double-life-part-1-of-2), [Life Support](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb78), and [Eight Mana to Paradise](/en/articles/buildingonabudget/2006/10-02-living-a-double-life-eight-mana-to-paradise-part-3-of-3)
+### Columns #23, #24 & #25: [Living a Double Life, Part 1](/en/articles/buildingonabudget/2006/09-18-living-a-double-life-part-1-of-2), [Life Support](/en/articles/buildingonabudget/2006/09-25-living-a-double-life-life-support-part-2-of-3), and [Eight Mana to Paradise](/en/articles/buildingonabudget/2006/10-02-living-a-double-life-eight-mana-to-paradise-part-3-of-3)
 
 In which I take a [Friday Night **Magic**](https://web.archive.org/web/20080827000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/wpn/main) deck that I once built, which was decidedly not budget, and try to get it to work as a budget deck, to disastrous results. This was originally a two-part series, but I stubbornly stuck with it for a third part, trying to get the [False Cure](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=False+Cure) / [Beacon of Immortality](https://web.archive.org/web/20080827000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Immortality) combination to work in a winning deck. I should have stopped this after the second part. If anyone ever wants to point to a deck that I didn't do well with, bookmark this three-part series, and enter the Schadenfreude.
 

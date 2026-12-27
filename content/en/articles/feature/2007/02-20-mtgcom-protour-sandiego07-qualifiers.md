@@ -65,7 +65,7 @@ render_recovery: []
 
 *   [North America](/en/articles/feature/2007/03-12-pro-tour-san-diego-qualifier-season)
 *   [Europe](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-07-qualifiers-2007-03-19)
-*   [Great Britain and Ireland](https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-uk)
+*   [Great Britain and Ireland](/en/events/2009/sandiego07-uk/pro-tour-san-diego-07-qualifiers)
 *   [France](https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/sandiego07-qualifiers,,fr)
 *   [Italy](/en/articles/feature/2007/04-12-pro-tour-san-diego-07-qualifiers)
 *   [Latin America](https://web.archive.org/web/20211016035340/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-27)

@@ -87,7 +87,7 @@ Welcome to *Innistrad*. Today's weather is cloudy, with a chance of death. I mea
   
 ![](http://media.wizards.com/images/magic/daily/sf/trwerdtfghjoiuse765t56sy7uhj.jpg)  
 
-Yeah. *That* guy there is who we're meeting today. As Doug Beyer explained in [last week's Savor the Flavor](https://web.archive.org/web/20110830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/157), the archangel Avacyn seems to be MIA, leaving Demons (and other agents of darkness) to step up into the spotlight. And this guy isn't going to be subtle about asking you to change allegiance.
+Yeah. *That* guy there is who we're meeting today. As Doug Beyer explained in [last week's Savor the Flavor](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction), the archangel Avacyn seems to be MIA, leaving Demons (and other agents of darkness) to step up into the spotlight. And this guy isn't going to be subtle about asking you to change allegiance.
 
 He's big. He's bold. He's got a morbid fascination with mortality. Are you ready to taste the abyss?
 
@@ -205,7 +205,7 @@ So what do we get when we put it all together? I think it would look something l
 
   
 
-This is what horror awaits those who tread with the Demons of *Innistrad*. It's actually a not a horror for you, though. As part of this contracted "Deal of Devotion" (see the similarly contractual "[COVENANT](https://web.archive.org/web/20110830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/97)"), our Reaper from the Abyss really doesn't hurt us.
+This is what horror awaits those who tread with the Demons of *Innistrad*. It's actually a not a horror for you, though. As part of this contracted "Deal of Devotion" (see the similarly contractual "[COVENANT](/en/articles/savortheflavor/2010/06-30-the-lich-get-licher)"), our Reaper from the Abyss really doesn't hurt us.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volrath%27s+Stronghold"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Volrath%27s+Stronghold"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reassembling+Skeleton"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Reassembling+Skeleton"></a></div></div></td></tr></tbody></table>
 
@@ -225,7 +225,7 @@ And in case we had forgotten, Reaper from the Abyss is a 6/6 with flying, too. S
 
 Demons Are in the Details
 
-Last week I ran down [some of the most fun cards in **Magic**](https://web.archive.org/web/20110830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/157). While the math that makes millions of Golems appear through [Precursor Golem](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) and a kicked [Rite of Replication](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) caused some of our heads to melt, I wanted to answer the other questions I had posed around [Doubling Season](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)—each one assuming you had that enchantment parked in play.
+Last week I ran down [some of the most fun cards in **Magic**](/en/articles/seriousfun/2011/08-23-the-great-eight). While the math that makes millions of Golems appear through [Precursor Golem](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precursor+Golem) and a kicked [Rite of Replication](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) caused some of our heads to melt, I wanted to answer the other questions I had posed around [Doubling Season](https://web.archive.org/web/20110830000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)—each one assuming you had that enchantment parked in play.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf158_season.jpg)  
 

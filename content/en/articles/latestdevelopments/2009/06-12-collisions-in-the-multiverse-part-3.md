@@ -196,7 +196,7 @@ As it turns out, this card is efficient enough that it saw play at the *Shards o
 
 This concludes our journey through the *Alara Reborn* Multiverse comments. Based on the results from my poll two weeks ago, many of you enjoy this style of article. I also enjoy writing them. Therefore, I'll be making this a regular feature for each set we release.
 
-Before I go, I would be remiss if I did not point you to our announcement from Wednesday about [the rules changes that ***Magic** 2010* will bring](https://web.archive.org/web/20090612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/42a). I don't have anything to add to what Aaron Forsythe and Mark Gottlieb said on Wednesday, but I recommend you read that article if you haven't yet.
+Before I go, I would be remiss if I did not point you to our announcement from Wednesday about [the rules changes that ***Magic** 2010* will bring](/en/articles/feature/2009/06-10-magic-2010-rules-changes). I don't have anything to add to what Aaron Forsythe and Mark Gottlieb said on Wednesday, but I recommend you read that article if you haven't yet.
 
 ### Last Week's Poll
 

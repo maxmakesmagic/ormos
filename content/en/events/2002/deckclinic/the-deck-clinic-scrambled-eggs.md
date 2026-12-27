@@ -360,7 +360,7 @@ Ok now that we have that out of the way, we can proceed to my latest operation. 
 
 ![](https://i.ormos.uk/c1/ba/c1bac84c650a69747a4ca1911626fb86495e330316b83ab0996c7d0c5ecf3297.jpg)
 
-This deck is basically a Standard version of Frank Hernandez's Nantuko Shrine deck (posted here at the *Sideboard* under the [OBC: Week 3 article](https://web.archive.org/web/20020513000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/strategy/sb20020308b)). Since there is a Standard tournament coming up in the area and I'm looking to have some fun, so I decided to create a Standard version of the "Scrambled Eggs" deck. Essentially, the deck uses a lot of cheap cantrip-esque effects to dig through the deck and fill up the graveyard. It then uses Nantuko Shrines to start pumping out squirrel tokens at an alarming rate.
+This deck is basically a Standard version of Frank Hernandez's Nantuko Shrine deck (posted here at the *Sideboard* under the [OBC: Week 3 article](/en/articles/event-coverage/undated/odyssey-block-constructed-week-3)). Since there is a Standard tournament coming up in the area and I'm looking to have some fun, so I decided to create a Standard version of the "Scrambled Eggs" deck. Essentially, the deck uses a lot of cheap cantrip-esque effects to dig through the deck and fill up the graveyard. It then uses Nantuko Shrines to start pumping out squirrel tokens at an alarming rate.
 
 I originally tried to make this deck with Chatters and Call of the Herds, and it worked fairly well then too, but the deck has a problem of coming to a complete stop when you hit land while running through the deck with your cantrips (hence why it only has 16 lands) so I replaced those flashback spells with more cantrips.
 
@@ -513,4 +513,4 @@ This deck started out winning very few games. It has come along way without losi
   
  
 
-Go [here](https://web.archive.org/web/20020513000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/deckclinic/submission) to submit a deck to the Deck Clinic.
+Go [here](/en/events/2002/deckclinic/welcome-to-the-deck-clinic) to submit a deck to the Deck Clinic.

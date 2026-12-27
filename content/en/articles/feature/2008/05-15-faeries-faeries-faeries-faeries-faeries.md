@@ -881,7 +881,7 @@ Another nice finish of note was Daniel Snell, who made the round of eight in bot
 
 Snell played the same main deck Saturday and Sunday, but switched his sideboard from a very anti-red one of [Dragon's Claw](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon%27s+Claw) and [Flashfreeze](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flashfreeze) to a much more general mix of anti-creature spells. [Merfolk Assassin](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Assassin) from the first day actually seems pretty cool for the mirror; presuming that one or both Merfolk mages has [Lord of Atlantis](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis), [Merfolk Assassin](https://web.archive.org/web/20080515000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merfolk+Assassin) can go to town on the opponent's side of the table.
 
-So there you have it. The entire gamut of possible Standard metagame choices? Probably not... but the Star City tournaments seem like a great snapshot of Standard situated reasonably ahead of the upcoming [Pro Tour–Hollywood](https://web.archive.org/web/20080515000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08).
+So there you have it. The entire gamut of possible Standard metagame choices? Probably not... but the Star City tournaments seem like a great snapshot of Standard situated reasonably ahead of the upcoming [Pro Tour–Hollywood](/en/events/2008/hollywood08/pro-tourhollywood-2008).
 
 ### Final Tally...
 

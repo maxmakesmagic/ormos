@@ -52,7 +52,7 @@ archive_source:
   sha256: 8cfa8599e165cba1d8ca912f0c666dbd249d02b05aa88d1e5e814c23626e9e8a
 render_recovery: []
 ---
-[Patrick Dickmann vs. Shaun McLaren](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/sf2)
+[Patrick Dickmann vs. Shaun McLaren](/en/events/2014/ptbng14/semifinals-adventures-in-mana)
 
 ## Shaun McLaren (W/U/R Control) vs. Jacob Wilson (Melira-Pod)
 

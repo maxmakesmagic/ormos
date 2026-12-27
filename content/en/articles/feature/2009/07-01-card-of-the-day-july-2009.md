@@ -117,7 +117,7 @@ Got a comment on [Deathmark](https://web.archive.org/web/20090701000000/https://
 
 ![Armillary Sphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armillary+Sphere)
 
-**[Armillary Sphere](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere)** – *Conflux* common. In our world, the invention of the armillary sphere (a model of the celestial sphere) is credited to Eratosthenes (in Greece) or Shi Shen and Gan De (in China). On Esper, it's used to [perform divination](https://web.archive.org/web/20090701000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/28).
+**[Armillary Sphere](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armillary+Sphere)** – *Conflux* common. In our world, the invention of the armillary sphere (a model of the celestial sphere) is credited to Eratosthenes (in Greece) or Shi Shen and Gan De (in China). On Esper, it's used to [perform divination](/en/articles/savortheflavor/2009/03-04-an-etherium-tale).
 
 ![Mouth to Mouth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mouth+to+Mouth)
 

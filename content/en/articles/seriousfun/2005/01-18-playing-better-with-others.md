@@ -90,7 +90,7 @@ render_recovery:
 
 Inevitably, a column that lasts more than three years (six, if you count Casual Fridays from my past) is going to repeat a topic or two. For reasons that will become clear in a week or so, I have decided to repeat the topic of team play strategy.
 
-My first writing on this site on team strategy was [here](https://web.archive.org/web/20050118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa9). You should read it before moving forward, since it contains many remarks that are still valid but not worth repeating. It also contains a few different ideas for team play formats. You'll also want to look at my team follow-up [here](/en/articles/seriousfun/2003/12-09-the-mvp-award).
+My first writing on this site on team strategy was [here](/en/articles/seriousfun/2002/02-26-team-trials-and-triumphs). You should read it before moving forward, since it contains many remarks that are still valid but not worth repeating. It also contains a few different ideas for team play formats. You'll also want to look at my team follow-up [here](/en/articles/seriousfun/2003/12-09-the-mvp-award).
 
 Now that you've read up, what else is there to learn? Well, I wrote that stuff quite some time ago. The great thing about having a weekly group that loves Two-Headed Giant and Emperor is that we're always learning new things. Here are four fairly advanced questions I've learned to ask when entering a team game.
 

@@ -1283,7 +1283,7 @@ Well, not quite that helpless, as Gräfensteiner fiddled with [Mighty Leap](http
 
 *by Tobi Henke* 
 
-Initially, I wanted to ask around what people thought about the [big announcement](https://web.archive.org/web/20110813000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/155) regarding Modern and its use at Pro Tour Philadelphia. But I didn't even get that far. Instead, I stumbled into a group of players who were already debating the merits of different decks and arguing about this possible new archetype or that combo ...
+Initially, I wanted to ask around what people thought about the [big announcement](/en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world) regarding Modern and its use at Pro Tour Philadelphia. But I didn't even get that far. Instead, I stumbled into a group of players who were already debating the merits of different decks and arguing about this possible new archetype or that combo ...
 
 "Even without [Glimpse of Nature](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature), Elves still might be the fastest combo deck," one player ventured. "You have [Summoner's Pact](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Pact) and [Green Sun's Zenith](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith)." "No, I'm going to play [Hive Mind](https://web.archive.org/web/20110813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hive+Mind)," another chimed in. "Zoo! Zoo! You have all the best Zoo cards, ever!" There were clearly a lot of strong opinions floating around.
 
