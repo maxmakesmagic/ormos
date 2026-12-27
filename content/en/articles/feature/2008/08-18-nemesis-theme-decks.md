@@ -67,7 +67,7 @@ render_recovery: []
 *   [![Breakdown](https://i.ormos.uk/44/3f/443f017ee5a963d44052bb076e7fad2703fc1843f9404fc81449c9a5d585a60b.jpg)Breakdown](#deck4)
 
 [![](https://i.ormos.uk/b1/79/b179e218bf8a114b6bb3b062b57b1d36927d33bf11cb5bc3cc40c507844aa094.jpg)  
- (Back to Product Page)](https://magic.wizards.com/en/articles/archive/nemesis-2008-08-11) 
+ (Back to Product Page)](/en/articles/feature/2008/08-11-nemesis) 
 
 ![](https://i.ormos.uk/54/3a/543aa74a65c7d138679e5edafe6b1b36d1b05a1c89e8788256eeb3b68d81092d.gif)
 
@@ -115,7 +115,7 @@ Your opponents will have double the trouble defending against the duplicating cr
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/nemesis-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-nemesis)
 
 *\* = from a previous set*
 
@@ -182,7 +182,7 @@ With **Mercenaries** you enlist an infantry of vile fiends to do your bidding. W
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/nemesis-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-nemesis)
 
 *\* = from a previous set*
 
@@ -251,7 +251,7 @@ E**ruption** is bubbling over with creatures that can spell death to your rivals
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/nemesis-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-nemesis)
 
 *\* = from a previous set*
 
@@ -310,6 +310,6 @@ B**reakdown** gives you the advantage just long enough to give your opponents a 
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=)
 
-[(Back to Top)](#top) | [(Back to Product Page)](https://web.archive.org/web/20080818000000/https://magic.wizards.com/en/articles/archive/nemesis-2008-08-11)
+[(Back to Top)](#top) | [(Back to Product Page)](/en/articles/feature/2008/08-11-nemesis)
 
 *\* = from a previous set*

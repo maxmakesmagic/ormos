@@ -173,7 +173,7 @@ One of the things that has been moved out of common over the years is removal wi
 
 With the exception of an artifact themed set, there normally aren't too many artifacts in common. Enchantments at common tend to be auras. Planeswalkers are multiple rarities away. The impact of this is that an all-common playtest has a little less variety in the type of cards that show up.
 
-The big message of this section is that all-common playtests are not normal **Magic**. The reason design uses them is they are very helpful in giving the designers a sense of what the environment is going to be like, not in every detail but in a big-picture kind of way. As I talked about [last week](https://web.archive.org/web/20110418000000/https://magic.wizards.com/en/articles/archive/roseanne-any-other-name-part-3-2011-04-11), iteration is crucial to design. As such, it's is important for designers to quickly get to a file that can be playtested. The all-common file is popular because it is the base minimum that allows the design team to start playing with the cards.
+The big message of this section is that all-common playtests are not normal **Magic**. The reason design uses them is they are very helpful in giving the designers a sense of what the environment is going to be like, not in every detail but in a big-picture kind of way. As I talked about [last week](/en/articles/makingmagic/2011/04-11-a-roseanne-by-any-other-name-part-3), iteration is crucial to design. As such, it's is important for designers to quickly get to a file that can be playtested. The all-common file is popular because it is the base minimum that allows the design team to start playing with the cards.
 
 ### Common Wisdom
 

@@ -74,7 +74,7 @@ render_recovery:
   - Feedback via email
   occurrences: 1
 ---
-Big ideas in *Magic* are hard to find. There are things like [New World Order](/en/articles/makingmagic/2011/12-01-new-world-order), the design and development philosophy meant to reduce complexity while maintaining strategic variety and depth. Then there's [Timmy, Johnny, and Spike](https://web.archive.org/web/20140821000000/http://magic.wizards.com/en/articles/archive/timmy-johnny-and-spike-2013-12-03): the "psychographic profiles" of *Magic* players. Ideas like these are pillars that shape the way we understand the game, as well as work on it for those few that do.
+Big ideas in *Magic* are hard to find. There are things like [New World Order](/en/articles/makingmagic/2011/12-01-new-world-order), the design and development philosophy meant to reduce complexity while maintaining strategic variety and depth. Then there's [Timmy, Johnny, and Spike](/en/articles/makingmagic/2013/12-03-timmy-johnny-and-spike): the "psychographic profiles" of *Magic* players. Ideas like these are pillars that shape the way we understand the game, as well as work on it for those few that do.
 
 ![](http://media.wizards.com/2014/images/cardart/cardart_longtermplans.jpg)
 

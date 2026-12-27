@@ -103,7 +103,7 @@ Hakka Restaurant
 **Date:** February 14, 2008  
 **Time:** 6 p.m. - 10 p.m. (Registration closes at 9 p.m.)
 
-Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20071219000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite.
+Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite.
 
 **Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 
@@ -123,7 +123,7 @@ If you anticipate any difficulty registering during the official registration ho
 
 ### Tournament Format and Schedule
 
-Pro Tour–Kuala Lumpur is a three-day *Lorwyn*-*Morningtide* Booster Draft format event with a prize purse of $230,795. For more information about the format, schedule, and prize payout, [click here](https://web.archive.org/web/20071219000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93kuala-lumpur-2008-format-schedule-and-prizes-2007-12-19).
+Pro Tour–Kuala Lumpur is a three-day *Lorwyn*-*Morningtide* Booster Draft format event with a prize purse of $230,795. For more information about the format, schedule, and prize payout, [click here](/en/articles/feature/2007/12-19-pro-tourkuala-lumpur-2008-format-schedule-and-prizes).
 
 ### Player Q&A
 

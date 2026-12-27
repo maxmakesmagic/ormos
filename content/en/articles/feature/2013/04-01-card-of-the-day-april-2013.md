@@ -79,7 +79,7 @@ Any time you are instructed to draw more than one card, you draw them one at a t
 The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! (The [Prerelease Primer](/en/articles/feature/2013/04-22-dragons-maze-prerelease-primer-2) can also help you get ready for it, so check that out as well!) 
 
 ![Boros Guildgate](https://i.ormos.uk/e9/14/e914f6e8d4c96fb0112cf52ddd5d74cb37874f56bb9b5fb7cc9881788dedaf65.jpg)  
-**Boros Guildgate** – *Dragon's Maze* common. As this set has all ten guilds represented, it only makes sense to have all ten Guildgates represented. Right? But to make them extra-special for *Dragon's Maze* all the Guildgates have new zoomed-out art. What does that mean? Check out [this cool Arcana](https://web.archive.org/web/20130401000000/https://magic.wizards.com/en/articles/archive/zoomed-guildgates-2013-04-17)! 
+**Boros Guildgate** – *Dragon's Maze* common. As this set has all ten guilds represented, it only makes sense to have all ten Guildgates represented. Right? But to make them extra-special for *Dragon's Maze* all the Guildgates have new zoomed-out art. What does that mean? Check out [this cool Arcana](/en/articles/feature/2013/04-17-zoomed-guildgates)! 
 
 The [*Dragon's Maze* Card Image Gallery](https://web.archive.org/web/20140404015522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/dragonsmaze/cig) is complete! Be prepared for the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) on April 27–28! 
 

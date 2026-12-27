@@ -527,7 +527,7 @@ That's why we're here.
 
 ### CHANGELING
 
-We all read Rosewater's take on your [origin](https://web.archive.org/web/20120220000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-2-2012-01-16). He would have used [Persist](https://web.archive.org/web/20120220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=color+&output=spoiler&method=visual&action=advanced&text=%20%5Bpersist%5D) if he had access to -1/-1 counters. You are about as derivative as it comes.
+We all read Rosewater's take on your [origin](/en/articles/feature/2012/01-16-dancing-in-the-dark-ascension-part-2). He would have used [Persist](https://web.archive.org/web/20120220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?sort=color+&output=spoiler&method=visual&action=advanced&text=%20%5Bpersist%5D) if he had access to -1/-1 counters. You are about as derivative as it comes.
 
 ### REINFORCE
 

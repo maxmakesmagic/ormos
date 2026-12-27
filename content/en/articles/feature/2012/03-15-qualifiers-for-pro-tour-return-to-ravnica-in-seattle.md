@@ -63,7 +63,7 @@ Qualifiers for Pro Tour *Return to Ravnica* start April 7, 2012 and run until Au
 
 *   [Pro Tour Qualifier Schedule](https://web.archive.org/web/20120315000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/protour/qualifierlist)
 *   [Pro Tour Players Club – Silver Level **Magic Online** Pro Tour Qualifier: *Return to Ravnica*](https://web.archive.org/web/20120315000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/seattle12-qualifiers/mtgosilver)
-*   [Invitation List for Pro Tour *Return to Ravnica*](https://web.archive.org/web/20120315000000/https://magic.wizards.com/en/articles/archive/invitation-list-pro-tour-return-ravnica-2012-2012-05-24)
+*   [Invitation List for Pro Tour *Return to Ravnica*](/en/articles/feature/2012/05-24-invitation-list-for-pro-tour-return-to-ravnica-2012)
 *   [Deck Lists from Pro Tour Qualifier Season](https://web.archive.org/web/20120315000000/https://magic.wizards.com/en/events/coverage/pro-tour-return-ravnica-qualifier-season-top-8-standard-decklists)
 
 ### General Eligibility

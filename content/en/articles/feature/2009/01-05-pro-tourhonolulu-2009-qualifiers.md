@@ -67,9 +67,9 @@ render_recovery:
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td>&#10;		</tr><tr><td></td>&#10;		</tr></tbody></table>
 
-*   [North America](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/articles/archive/pro-tour-honolulu-2009-qualifiers-2009-01-05)
+*   [North America](/en/articles/feature/2009/01-05-pro-tour-honolulu-2009-qualifiers)
 *   [Europe](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/articles/archive/pro-tour-honolulu-2009-qualifiers-2009-01-06)
-*   [Asia](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/articles/archive/pro-tour-honolulu-2009-qualifiers-2009-01-12)
+*   [Asia](/en/articles/feature/2009/01-12-pro-tour-honolulu-2009-qualifiers-2)
 *   [Japan](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/node/640686)
 *   [Latin America](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/articles/archive/pro-tour-honolulu-2009-qualifiers-2009-01-06-0)
 *   [Australia and New Zealand](https://web.archive.org/web/20090105000000/https://magic.wizards.com/en/articles/archive/pro-tour-honolulu-2009-qualifiers-2009-01-12-0)

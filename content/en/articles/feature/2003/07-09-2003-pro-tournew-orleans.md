@@ -101,7 +101,7 @@ The Hall will open 4p.m. Thursday October 30th, 2003 and will be open so long as
 
 Player registration will occur at the tournament site from 4:00–8:00 P.M. on Thursday, October 30th, 2003.
 
-Players must have a signed waiver and consent form to compete at Pro Tour–New Orleans. Forms can be downloaded at [wizards.com/protour](https://web.archive.org/web/20030709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian's signature on these forms. Participants of Pro Tours – Boston 03 do not need to fill this form out again this season. Please keep the DCI updated with your current contact information at [webapp.wizards.com/dcimember](https://web.archive.org/web/20030709000000/http://webapp.wizards.com/dcimember)
+Players must have a signed waiver and consent form to compete at Pro Tour–New Orleans. Forms can be downloaded at [wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian's signature on these forms. Participants of Pro Tours – Boston 03 do not need to fill this form out again this season. Please keep the DCI updated with your current contact information at [webapp.wizards.com/dcimember](https://web.archive.org/web/20030709000000/http://webapp.wizards.com/dcimember)
 
 Return the registration and waiver forms to Wizards of the Coast or bring them with you to registration. We will make forms available for competitors at registration, if necessary.
 

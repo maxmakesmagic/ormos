@@ -164,7 +164,7 @@ Advisor, Anemone, Angel, Anteater, Antelope, Ape, Archer, Archon, Artificer, Ass
 
 So that's the overview. This is your last chance to escape before we get to the giant table.
 
-*   Go to [**Comprehensive Rules Changes**](https://web.archive.org/web/20070926000000/https://magic.wizards.com/en/articles/archive/lorwyn-comprehensive-rules-changes-2007-09-26).
+*   Go to [**Comprehensive Rules Changes**](/en/articles/feature/2007/09-26-lorwyn-comprehensive-rules-changes).
 
 *   Go to [**Normal Oracle Changes**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a3).
 

@@ -321,7 +321,7 @@ A belated Happy New Year to everyone and stay tuned for more *Legions* info in t
 
 ### “A Card for doctorjay”: The Big Losers
 
-Okay, my timing sucks. When I decided to do my little [deckbuilding experiment](https://web.archive.org/web/20030109000000/https://magic.wizards.com/en/articles/archive/card-doctorjay-2002-12-12), I didn’t know the site would take two weeks off over the holidays. I thought I had plenty of time to sneak the results to you before *Legions* fervor hit. I was wrong.
+Okay, my timing sucks. When I decided to do my little [deckbuilding experiment](/en/articles/houseofcards/2002/12-12-a-card-for-doctorjay), I didn’t know the site would take two weeks off over the holidays. I thought I had plenty of time to sneak the results to you before *Legions* fervor hit. I was wrong.
 
 As a result, you get an overkill of buildup to the voting results. Today, next week, and the week after, I’ll unveil some cards that *didn’t* stand out as your choice for my next ***Magic** Online* deck. Once the *Legions* set hits the shelves, I’ll unveil some deck ideas with the winning card and start my playtesting process.
 

@@ -77,7 +77,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/f0/8f/f08fb4558d1a65f6901da24c8209a58e6a6493de02483dce746392d05139bca9.jpg)
 
-*A full decade before **Magic** R&D would reboot the core set with **Magic** 2010—a process Mark Rosewater describes in [his article today](https://web.archive.org/web/20110718000000/https://magic.wizards.com/en/articles/archive/mighty-core-2011-07-18)—they made a major overhaul to what was then called the base set. That set is now known almost universally as Sixth Edition, but at the time it was called Classic, for reasons explained in this article.*
+*A full decade before **Magic** R&D would reboot the core set with **Magic** 2010—a process Mark Rosewater describes in [his article today](/en/articles/makingmagic/2011/07-18-the-mighty-core)—they made a major overhaul to what was then called the base set. That set is now known almost universally as Sixth Edition, but at the time it was called Classic, for reasons explained in this article.*
 
 *The "Sixth Edition rules changes" remain the largest single set of rules overhauls in the game's history, but that's not what this article is about. This article is about the set itself, and how R&D decided what cards to add, what cards to subtract, and just what exactly they wanted the latest base set to do.*
 

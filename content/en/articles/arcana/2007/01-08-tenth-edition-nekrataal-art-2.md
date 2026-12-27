@@ -73,4 +73,4 @@ And here is the piece in full color:
   
 *Nekrataal art by Christopher Moeller* 
 
-*Planar Chaos* previews continue for the next two weeks, leading up to the big [prerelease](https://web.archive.org/web/20070108000000/https://magic.wizards.com/en/articles/archive/planar-chaos-worldwide-prerelease-locations-2007-01-12) January 20-21. *Tenth Edition* hits shelves Summer 2007. Stay tuned to **magicthegathering.com** for more information on *Planar Chaos* and *Tenth Edition*!
+*Planar Chaos* previews continue for the next two weeks, leading up to the big [prerelease](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations) January 20-21. *Tenth Edition* hits shelves Summer 2007. Stay tuned to **magicthegathering.com** for more information on *Planar Chaos* and *Tenth Edition*!

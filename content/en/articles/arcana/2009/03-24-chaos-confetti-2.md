@@ -61,7 +61,7 @@ archive_source:
   sha256: b733d2169919245543db0dffd87edc78bdaa8f31edfb984b96cd6126cc969f62
 render_recovery: []
 ---
-Back when Tom Jenkot did [his dossier](https://web.archive.org/web/20090324000000/http://magic.wizards.com/en/articles/archive/magic-dossier-tom-jenkot-2009-03-03), he included a clever image of a sealed, PSA-graded copy of [Chaos Confetti](https://web.archive.org/web/20090324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti):
+Back when Tom Jenkot did [his dossier](/en/articles/arcana/2009/03-03-magic-dossier-tom-jenkot), he included a clever image of a sealed, PSA-graded copy of [Chaos Confetti](https://web.archive.org/web/20090324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Confetti):
 
 ![](https://i.ormos.uk/e7/14/e714d0ad2192a57e1c82c74453f0e4b13f39e2458fea36a4ef5782d08e70b437.jpg)  
 

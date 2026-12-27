@@ -61,7 +61,7 @@ archive_source:
   sha256: 97d14981f03a057b75770c8ae0305835d2a1213dbb5520d364a31d5ddcee71ec
 render_recovery: []
 ---
-We hope you enjoyed the [first](https://web.archive.org/web/20040421000000/https://magic.wizards.com/en/articles/archive/art-close-quiz-1-2004-04-12) Close-Up Art Quiz. In fact, we hope you enjoyed how easy it was, because the vacation is over: today's quiz is a good bit harder. 
+We hope you enjoyed the [first](/en/articles/arcana/2004/04-12-art-close-up-quiz-1-2) Close-Up Art Quiz. In fact, we hope you enjoyed how easy it was, because the vacation is over: today's quiz is a good bit harder. 
 
 Take a look at these snippets of zoomed-in card art from the *Mirrodin* block. Can you identify the card to which each belongs? Try checking in at the [Magic Arcana boards thread](https://web.archive.org/web/20040421000000/http://boards1.wizards.com/showthread.php?s=&threadid=211646) to discuss your guesses!
 

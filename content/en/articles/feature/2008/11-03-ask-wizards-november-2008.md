@@ -83,7 +83,7 @@ What's going on with Ask Wizards?
 
 **Q: What's going on with Ask Wizards?**
 
-Ask Wizards is becoming an occasional feature in Magic Arcana, where we'll answer several questions at a time. Check out [this Arcana](https://web.archive.org/web/20081103000000/https://magic.wizards.com/en/articles/archive/ask-wizards-2008-11-13) for more information.
+Ask Wizards is becoming an occasional feature in Magic Arcana, where we'll answer several questions at a time. Check out [this Arcana](/en/articles/arcana/2008/11-13-ask-wizards) for more information.
 
   
   

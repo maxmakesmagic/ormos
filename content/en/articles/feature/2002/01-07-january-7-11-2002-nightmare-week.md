@@ -66,7 +66,7 @@ The theme week for January 7-11, 2002 was "Nightmare Week". It was the second we
 ### Monday
 
 *   **Making Magic: [A Nightmare to Remember](/en/articles/makingmagic/2002/01-07-a-nightmare-to-remember)**, by Mark Rosewater. Making the "nightmare" mechanic and previewing *Torment*.
-*   **Feature: [A Man Named Chainer](https://web.archive.org/web/20020107000000/https://magic.wizards.com/en/articles/archive/tales-beyond-veil-2005-06-13)**, by Rei Nakazawa. The background of [Chainer, Dementia Master](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master) and the Cabal.
+*   **Feature: [A Man Named Chainer](/en/articles/feature/2005/06-13-tales-from-beyond-the-veil)**, by Rei Nakazawa. The background of [Chainer, Dementia Master](https://web.archive.org/web/20020107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master) and the Cabal.
 
 ### Tuesday
 

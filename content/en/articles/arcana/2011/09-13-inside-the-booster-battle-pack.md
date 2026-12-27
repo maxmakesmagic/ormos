@@ -69,7 +69,7 @@ archive_source:
   sha256: 2ab225c699898703ce63c161e6d1b3684e413d8ab00ea25039651b438766b7bd
 render_recovery: []
 ---
-Now that it's on shelves (for $9.99), let's talk in a little more detail about what's inside the [Booster Battle Packs](https://web.archive.org/web/20110913000000/https://magic.wizards.com/en/articles/archive/announcing-booster-battle-packs-2011-06-23).
+Now that it's on shelves (for $9.99), let's talk in a little more detail about what's inside the [Booster Battle Packs](/en/articles/arcana/2011/06-23-announcing-booster-battle-packs).
 
 ![](https://i.ormos.uk/ce/93/ce93c4964acedbdcc48a1a4110665c4ea1d335c853fd5a5bdc29847370149dd4.jpg)  
 

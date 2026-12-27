@@ -61,7 +61,7 @@ archive_source:
   sha256: 57aa594793e60c40e0978d3456726328cc13c1a1735b6ef3080eafc924f29e84
 render_recovery: []
 ---
-Qualifier Points (QPs) are awarded to Magic Online players based on finishing well in various Magic Online tournaments. For details on how QPs are earned and what you can receive for earning QPs, read the [Magic Online Championship Series Fact Sheet](https://web.archive.org/web/20090409000000/https://magic.wizards.com/en/articles/archive/magic-online-championship-series-2009-05-07).
+Qualifier Points (QPs) are awarded to Magic Online players based on finishing well in various Magic Online tournaments. For details on how QPs are earned and what you can receive for earning QPs, read the [Magic Online Championship Series Fact Sheet](/en/articles/feature/2009/05-07-magic-online-championship-series).
 
 These are QP points toward Season 10. The Season 10 Championship will be held on September 24 at 11:00 AM PDT, and the promo card is a **full art** version of:
 

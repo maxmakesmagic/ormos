@@ -104,7 +104,7 @@ Coming into the release of *Classic: Sixth Edition*, it was clear that many **Ma
 
 ### ARTIFACTS
 
-**Change:** Tapped artifacts no longer turned off. (Read more about this change **[here](https://web.archive.org/web/20021127000000/https://magic.wizards.com/en/articles/archive/and-2002-04-10)**.)
+**Change:** Tapped artifacts no longer turned off. (Read more about this change **[here](/en/articles/uncommonknowledge/2002/04-10-off-and-on)**.)
 
 **Why:** Intuitively, there’s no reason why this should happen. If two people picked up the game for the first time and started playing, there was maybe one obscure line of rules in the rulebook which covered the fact that artifacts shut off when tapped. Example: Let’s take a gander at [Torture Chamber](https://web.archive.org/web/20021127000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torture+Chamber).
 

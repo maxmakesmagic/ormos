@@ -133,7 +133,7 @@ Friday, June 5: 7:30 a.m. - 11 p.m.
 
 ### Tournament Format and Schedule
 
-Pro Tour–Honolulu is a three-day Block Constructed and Booster Draft format event with a prize purse of $230,795, with a **Booster Draft Top 8**. For more information about the format, schedule, and prize payout, [click here](https://web.archive.org/web/20090407000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-2009-format-schedule-and-prizes-2009-04-03).
+Pro Tour–Honolulu is a three-day Block Constructed and Booster Draft format event with a prize purse of $230,795, with a **Booster Draft Top 8**. For more information about the format, schedule, and prize payout, [click here](/en/articles/feature/2009/04-03-pro-tourhonolulu-2009-format-schedule-and-prizes).
 
 ### Hotel and Travel Information
 
@@ -164,7 +164,7 @@ Please contact Hélène Bergeot at helene.bergeot@wizards.com if you wish to set
 **ARTISTS ON SITE**  
  Top **Magic** artists Dave Kendall and Christopher Moeller will be at Pro Tour–Honolulu. The artists booth will be open Friday-Sunday from 10 a.m. - 5 p.m.
 
-*   [**Artist Profiles**](https://web.archive.org/web/20090407000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-artists-2009-04-03)
+*   [**Artist Profiles**](/en/articles/feature/2009/04-03-pro-tourhonolulu-artists)
 
 **WATCH THE TOP 8**  
  All of Sunday's Top 8 action can be viewed on screens in the hall. Sunday's action begins at 10:45 a.m. local time, which is 4:45 p.m. ET, and is available as a [webcast](https://web.archive.org/web/20090407000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgevent/webcast/home) from the comfort of your own home.

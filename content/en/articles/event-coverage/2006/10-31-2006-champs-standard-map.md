@@ -55,7 +55,7 @@ render_recovery:
 Congratulations to 2006 Champs Triple Crown winners Thomas Evaristo (Delaware), Brett McCleaf (Kansas), Guillaume Daoust (Quebec), Robert Kadlec (Indiana), and Wilbert Yeung (Rhode Island). Each Triple Crown winner will be sent a case of *Time Spiral* booster packs and a bevy of foil promotional cards, including [Sol Ring](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), [Regrowth](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Regrowth), [Vampiric Tutor](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor), and [Ball Lightning](https://web.archive.org/web/20061031000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning).
 
 *   [2006 Japan Standard Champs decklists](/en/articles/event-coverage/2006/10-31-2006-champs-decklists-5)
-*   [Timeshifted Cards at Champs](https://web.archive.org/web/20061031000000/https://magic.wizards.com/en/articles/archive/timeshifted-cards-champs-2006-11-06)
+*   [Timeshifted Cards at Champs](/en/articles/arcana/2006/11-06-timeshifted-cards-at-champs)
 
 ![](https://i.ormos.uk/06/37/0637d612e30a176d5732233fc10b20ad1b6157e3f595242848e30b53a1b2433d.jpg)
 

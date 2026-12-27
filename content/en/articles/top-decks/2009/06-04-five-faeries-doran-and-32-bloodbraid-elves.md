@@ -832,7 +832,7 @@ Ben had kept multiple [Broken Ambitions](https://web.archive.org/web/20090604000
   
 ![](https://i.ormos.uk/f2/ec/f2ec2eac2573e105832d249c704535480d1665cdd59151de6b4b4f8270e5ba40.jpg)  
 
-Now I don't know if you realized it yet, but starting tomorrow is this year's [Pro Tour Honolulu](https://web.archive.org/web/20090604000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-artists-2009-04-03). Unfortunately I won't be there to call the equivalent of this year's $16,000 [Lightning Helix](https://web.archive.org/web/20090604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), but I figured that we would do at least a preliminary overview of the format to help you enjoy the coverage starting tomorrow.
+Now I don't know if you realized it yet, but starting tomorrow is this year's [Pro Tour Honolulu](/en/articles/feature/2009/04-03-pro-tourhonolulu-artists). Unfortunately I won't be there to call the equivalent of this year's $16,000 [Lightning Helix](https://web.archive.org/web/20090604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix), but I figured that we would do at least a preliminary overview of the format to help you enjoy the coverage starting tomorrow.
 
 Perhaps you would consider looking at this Top 8 from the **Magic Online** Championship Series Season 2 Championship...
 

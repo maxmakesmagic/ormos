@@ -78,7 +78,7 @@ The **Magic: The Gathering** Pro Tour travels to the Netherlands for Pro Tour–
 
 There will be a whole lot more than just the main tournament taking place! **Magic** fans of all ages and experience levels will find something waiting for them at Pro Tour–Amsterdam. Come to the Assault on Mirrodin party Saturday night for an exclusive look at *Scars of Mirrodin* cards and art! Try Public Events, tournaments open to all offering fantastic prizes throughout the weekend. Face off against **Magic** celebrities in the Champions Challenge, or mingle with prominent **Magic** artists as they sign cards for fans all weekend long. Get a glimpse into the pro lifestyle while seeing some of the game’s best in action live and up close. Whether you come for one day or the entire weekend, Pro Tour–Amsterdam offers you the opportunity for an unforgettable **Magic** experience!
 
-Pro Tour–Amsterdam is an Extended / ***Magic** 2011* Booster Draft format event with an Extended Top 8 that runs September 3-5, 2010. The Last-Chance Qualifier is Standard and will be held at 4 p.m. on Thursday, September 2 at the event site, with the top four finishers earning a spot in the main event. For more information, visit the complete [Public Events schedule](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-public-event-information-2010-07-27).
+Pro Tour–Amsterdam is an Extended / ***Magic** 2011* Booster Draft format event with an Extended Top 8 that runs September 3-5, 2010. The Last-Chance Qualifier is Standard and will be held at 4 p.m. on Thursday, September 2 at the event site, with the top four finishers earning a spot in the main event. For more information, visit the complete [Public Events schedule](/en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information).
 
 *   [Assault on Mirrodin Party Information](https://web.archive.org/web/20100709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/518)
 *   [Pro Tour–Amsterdam Qualifier Season](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/node/639906)
@@ -108,7 +108,7 @@ Thursday: 16:00-03:00
 
 ### Tournament Format and Schedule
 
-The main event at Pro Tour–Amsterdam is a three-day Extended and Booster Draft format event with an Extended Top 8, with a prize purse of $230,795. For more information about the format, main event registration, schedule, and prize payout, [click here](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-2010-format-schedule-and-prizes-2010-07-01).
+The main event at Pro Tour–Amsterdam is a three-day Extended and Booster Draft format event with an Extended Top 8, with a prize purse of $230,795. For more information about the format, main event registration, schedule, and prize payout, [click here](/en/articles/feature/2010/07-01-pro-touramsterdam-2010-format-schedule-and-prizes).
 
 ![An Insider's Guide to the Pro Tour](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 
@@ -136,17 +136,17 @@ Please send an email to press@wizards.com if you wish to set up a press credenti
 
 *   [WPN Championship–Amsterdam Information](/en/articles/feature/2010/07-13-wpn-championshipamsterdam)
 *   [WPN Championship–Amsterdam Qualifiers](/en/articles/feature/2010/07-13-wpn-championshipamsterdam-qualifier-tournaments)
-*   **[Complete Public Events Schedule](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-public-event-information-2010-07-27)**
+*   **[Complete Public Events Schedule](/en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information)**
 
 **CHAMPIONS CHALLENGE**  
  Test your **Magic** skills against Wizards of the Coast R&D members Mark Gottlieb, Steve Warner, and Dave Guskin. Win and you can walk away with cool **Magic** prizes! Previously announced to be in attendance, Aaron Forsythe will not be at Pro Tour–Amsterdam. Wizards apologies for this change.
 
-*   [**Champions Challenge Profiles**](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-champions-challenge-2010-08-26)
+*   [**Champions Challenge Profiles**](/en/articles/feature/2010/08-26-pro-touramsterdam-champions-challenge)
 
 **ARTISTS ON SITE**  
  Prominent **Magic** artists rk post and Igor Kieryluk will be on hand for free signings of your favorite cards, plus you’ll have the opportunity to buy prints and even original artwork. The Artist Booth is open from 10 a.m. - 5 p.m. Friday - Sunday.
 
-*   [**Artist Profiles and Card Lists**](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+*   [**Artist Profiles and Card Lists**](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
 **WATCH THE TOP 8**  
  All of Sunday's Top 8 action can be viewed on screens in the hall, with Pro Tour Statistician Rich Hagon and Pro Tour Historian Brian David-Marshall providing the commentary. Sunday's action begins at 4:45 a.m. ET, and is available as a [webcast](https://web.archive.org/web/20100709000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgevent/webcast/home) from the comfort of your own home.

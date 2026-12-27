@@ -61,7 +61,7 @@ archive_source:
   sha256: 96500d5aad694c0efaa79e73443d8e8e81ba59f10aa8bd5bb3d9048ce3eef3da
 render_recovery: []
 ---
-As this goes live, it’s less than 100 hours until the [*Planar Chaos* prerelease events](https://web.archive.org/web/20070117000000/https://magic.wizards.com/en/articles/archive/planar-chaos-worldwide-prerelease-locations-2007-01-12) begin all over the world. The [minisite](https://web.archive.org/web/20070117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planarchaos/home) has its last batch of updates today, which should help tide you over until then.
+As this goes live, it’s less than 100 hours until the [*Planar Chaos* prerelease events](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations) begin all over the world. The [minisite](https://web.archive.org/web/20070117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planarchaos/home) has its last batch of updates today, which should help tide you over until then.
 
 Today’s update features:
 

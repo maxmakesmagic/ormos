@@ -61,7 +61,7 @@ archive_source:
   sha256: 06968a33abf451f60b62fee8c81151eaf905e99638e9834076086eb455e255fe
 render_recovery: []
 ---
-We showed you the [promotional card](https://web.archive.org/web/20030702000000/https://magic.wizards.com/en/articles/archive/promo-premium-rukh-egg-2003-06-27) for the upcoming [Global Celebration tournaments](https://web.archive.org/web/20030702000000/http://archive.wizards.com/default.asp?x=mtgcom/resource/10aStores) last week. So when did we start making promo cards for events?
+We showed you the [promotional card](/en/articles/arcana/2003/06-27-promo-premium-rukh-egg) for the upcoming [Global Celebration tournaments](https://web.archive.org/web/20030702000000/http://archive.wizards.com/default.asp?x=mtgcom/resource/10aStores) last week. So when did we start making promo cards for events?
 
 [Dirtcowl Wurm](https://web.archive.org/web/20030702000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirtcowl+Wurm) was the very first "prerelease card," given out at the *Tempest* prerelease tournaments in October of 1997.
 

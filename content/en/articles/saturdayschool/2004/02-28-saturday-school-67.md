@@ -103,7 +103,7 @@ A: You can activate the Transmuter in his upkeep, for example in response to the
 
 ![Mycosynth Lattice](https://i.ormos.uk/77/00/77005619e6a9b1fe21a56b52e20166e95dc11d4d6cc2dcef0a1df4e5182c95e3.jpg)
 
-Q: I read about [Titania's Song](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titania%27s+Song)/[Mycosynth Lattice](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice)[last week](https://web.archive.org/web/20040228000000/https://magic.wizards.com/en/articles/archive/saturday-school-66-2004-02-21). But what happens if both permanents came into play simultaneously via [Second Sunrise](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise)?  
+Q: I read about [Titania's Song](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titania%27s+Song)/[Mycosynth Lattice](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice)[last week](/en/articles/saturdayschool/2004/02-21-saturday-school-66). But what happens if both permanents came into play simultaneously via [Second Sunrise](https://web.archive.org/web/20040228000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise)?  
  -- Rosario Maij
 
 A: When multiple permanents come into play at the same time, the active player (the player whose turn it is) gets to choose which of the cards are *timestamped*first of the permanents.  

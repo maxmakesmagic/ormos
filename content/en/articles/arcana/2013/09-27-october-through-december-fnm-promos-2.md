@@ -71,7 +71,7 @@ Then you also can get the *Theros* release promo: [Bident of Thassa](https://web
 
 ![](https://i.ormos.uk/6e/0c/6e0c71cead8eb61307810b86fdd29ca6e6f182f0e9f8868c7f558ea4a400529d.jpg)  
 
-If you seek the aid of the gods and [solve the puzzle](https://web.archive.org/web/20130927000000/https://magic.wizards.com/en/articles/archive/checking-out-nykthos-2013-09-24) you'll get the new Hero card to help you on the Hero's Path:
+If you seek the aid of the gods and [solve the puzzle](/en/articles/feature/2013/09-24-checking-out-nykthos) you'll get the new Hero card to help you on the Hero's Path:
 
 ![](https://i.ormos.uk/45/7a/457af0eb3934dc363ca830ce308b8f6dfbd16cd919d1b5f985ab9bdaf13d2cf5.jpg)  
 

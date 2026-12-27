@@ -61,6 +61,6 @@ archive_source:
   sha256: a8284cffbd8be201a5a646a533430b58500857d8a6d9027763fbbe75da919286
 render_recovery: []
 ---
-The [*Mirrodin*](https://web.archive.org/web/20030326000000/https://magic.wizards.com/en/articles/archive/mirrodin-2003-02-19) expansion—the first set in the next block—is due out on October 6.
+The [*Mirrodin*](/en/articles/arcana/2003/02-19-mirrodin-2) expansion—the first set in the next block—is due out on October 6.
 
 Here is a sneak peek at the set's logo:

@@ -123,7 +123,7 @@ The only things getting broken here are rules.
 ### *Darksteel* Feature Articles
 
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/darksteel/dst_article_design.jpg)[**Enter... The Matrix**](/en/articles/makingmagic/2004/01-05-enter-the-matrix)  
-*by Mark Rosewater* ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/darksteel/dst_article_story.jpg)[**Shedding Light On *Darksteel***](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/shedding-light-darksteel-2004-01-13)  
+*by Mark Rosewater* ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/darksteel/dst_article_story.jpg)[**Shedding Light On *Darksteel***](/en/articles/feature/2004/01-13-shedding-light-on-darksteel)  
 *by Rei Nakazawa* ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/darksteel/dst_article_development.jpg)[**The Evolution Of Oxidize**](/en/articles/feature/2004/01-16-the-evolution-of-oxidize)  
 *by Randy Buehler*
 

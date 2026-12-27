@@ -66,6 +66,6 @@ Several **Magic: The Gathering** novels are available in e-book format, and we l
 *   [*The Mirrodin Cycle* (three separate books)](/en/articles/feature/2011/04-20-the-mirrodin-cycle)
 *   [*The Quest for Karn*](/en/articles/feature/2011/04-20-the-quest-for-karn)
 *   [*Test of Metal*](https://web.archive.org/web/20101129000000/http://archive.wizards.com/magic/novels/product.aspx?x=mtg/novels/product/testofmetal/ebook)
-*   [*Agents of Artifice*](https://web.archive.org/web/20101129000000/http://magic.wizards.com/en/articles/archive/agents-artifice-2010-03-19)
+*   [*Agents of Artifice*](/en/articles/feature/2010/03-19-agents-of-artifice)
 *   [*The Purifying Fire*](/en/articles/feature/2010/04-18-the-purifying-fire)
-*   [*Alara Unbroken*](https://web.archive.org/web/20101129000000/http://magic.wizards.com/en/articles/archive/alara-unbroken-2010-04-18)
+*   [*Alara Unbroken*](/en/articles/feature/2010/04-18-alara-unbroken)

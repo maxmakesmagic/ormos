@@ -248,9 +248,9 @@ render_recovery: []
 
 "Hello Adam,
 
-"I'm glad you notice these cards. They are planned and commissioned that way. There are lots of them around if you look. I think the first mural used for several cards were the ["Ice Age" Plains](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/ice-age-plains-2002-04-08) land cards by Chris Rush. All of the basic lands were painted as one mural and then cropped into 4 cards. The forest painting by Rob Alexander was at least 4 feet long!
+"I'm glad you notice these cards. They are planned and commissioned that way. There are lots of them around if you look. I think the first mural used for several cards were the ["Ice Age" Plains](/en/articles/arcana/2002/04-08-ice-age-plains) land cards by Chris Rush. All of the basic lands were painted as one mural and then cropped into 4 cards. The forest painting by Rob Alexander was at least 4 feet long!
 
-"There is the set of [Nim zombie cards](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/adam-rexs-nim-mural-2004-03-23) by Adam Rex, the [Great Machine](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/stations-mural-2004-05-31) by Greg Staples and Steve Tappin, and the [Brothers Yamazaki](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-brothers-yamazaki-2004-10-08) by Ron Spears.
+"There is the set of [Nim zombie cards](/en/articles/arcana/2004/03-23-adam-rexs-nim-mural-2) by Adam Rex, the [Great Machine](/en/articles/arcana/2004/05-31-the-stations-mural) by Greg Staples and Steve Tappin, and the [Brothers Yamazaki](/en/articles/feature/2004/10-08-wallpaper-of-the-week-the-brothers-yamazaki) by Ron Spears.
 
 "And that’s just a start, I'm sure there are more. I'm always looking for places to slip this sort of thing in when I can!"
 
@@ -263,7 +263,7 @@ render_recovery: []
 
 **A:** From **Brady Dommermuth**, **Magic** R&D:
 
-"Glad you noticed, Tim. Early in Kamigawa world design, we weren't sure whether all the kami would end up looking bizarre enough -- whether it would be clear that they're otherworldly creatures. So we designed a 'visual cue' -- a common element that all kami would share. The floating objects are that visual cue. Where did they come from? Concept illustrator Ittoku produced a sketch that would eventually become the [Myojin of Cleansing Fire](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire), and it had floating, flaming heads around it. (To see that early concept sketch, [click here](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/origin-energy-objects-2005-03-15).) When a second concept illustration featured strange things floating around a central figure, we knew we had found our cue and ran with it."
+"Glad you noticed, Tim. Early in Kamigawa world design, we weren't sure whether all the kami would end up looking bizarre enough -- whether it would be clear that they're otherworldly creatures. So we designed a 'visual cue' -- a common element that all kami would share. The floating objects are that visual cue. Where did they come from? Concept illustrator Ittoku produced a sketch that would eventually become the [Myojin of Cleansing Fire](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Cleansing+Fire), and it had floating, flaming heads around it. (To see that early concept sketch, [click here](/en/articles/arcana/2005/03-15-origin-of-energy-objects).) When a second concept illustration featured strange things floating around a central figure, we knew we had found our cue and ran with it."
 
   
 

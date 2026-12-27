@@ -76,7 +76,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-I'd be remiss if I mentioned Mono-Blue Devotion as [one of the best decks of 2013](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/articles/archive/best-2013-mastering-blue-2014-01-06) but didn't mention its biggest rival—Mono-Black Devotion. Normally the "best" deck is easy to identify, but Mono-Blue and Mono-Black are not making it easy. 
+I'd be remiss if I mentioned Mono-Blue Devotion as [one of the best decks of 2013](/en/articles/feature/2014/01-06-best-of-2013-mastering-blue) but didn't mention its biggest rival—Mono-Black Devotion. Normally the "best" deck is easy to identify, but Mono-Blue and Mono-Black are not making it easy. 
 
 ![Pack Rat](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pack+Rat)
 

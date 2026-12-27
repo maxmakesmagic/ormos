@@ -107,7 +107,7 @@ I still remember Hugh's, Anthony's and Ittoku's faces when they first saw Rob’
 ![The team reacts to Rob's land sketches](https://i.ormos.uk/1a/47/1a47d74368a62fcefa7ec73b4f20ad8619bc13f01d5243a2c2c1600bbe3e908b.jpg)  
 *The team reacts to Rob's land sketches*
 
-After the cool hard metal environments in Mirrodin we wanted to create some beautiful lush landscapes for Kamigawa, and Rob was the right man for the job. He came up with these strange battle-pocked "[crater plains](https://web.archive.org/web/20040906000000/https://magic.wizards.com/en/articles/archive/araba-kamigawas-crater-plains-2004-08-31)," beautiful floating islands and a magical waterfall, a dark creepy bamboo swamp, an ancient cedar forest and these really high frozen mountain peaks. They were beautiful! Here are some of the first concept sketches:
+After the cool hard metal environments in Mirrodin we wanted to create some beautiful lush landscapes for Kamigawa, and Rob was the right man for the job. He came up with these strange battle-pocked "[crater plains](/en/articles/arcana/2004/08-31-the-araba-kamigawas-crater-plains-2)," beautiful floating islands and a magical waterfall, a dark creepy bamboo swamp, an ancient cedar forest and these really high frozen mountain peaks. They were beautiful! Here are some of the first concept sketches:
 
  *![](https://i.ormos.uk/ee/37/ee3787374c8826f4eb4147c04a4647ccfa1a26210e907afd0b94799f9d24acce.jpg)  
  Kamigawa Plains concept*  

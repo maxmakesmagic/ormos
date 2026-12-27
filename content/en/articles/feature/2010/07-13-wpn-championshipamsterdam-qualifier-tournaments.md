@@ -61,7 +61,7 @@ The winner of the **WPN Championship–Amsterdam** will receive round-trip airfa
 
 *   [Complete Rules of the WPN Championship–Amsterdam Tournament](https://web.archive.org/web/20100713000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/amsterdam10-wpnrules)
 *   [WPN Championship–Amsterdam Fact Sheet](/en/articles/feature/2010/07-13-wpn-championshipamsterdam)
-*   [Complete Schedule of Public Events at Pro Tour–Amsterdam 2010](https://web.archive.org/web/20100713000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-public-event-information-2010-07-27)
+*   [Complete Schedule of Public Events at Pro Tour–Amsterdam 2010](/en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information)
 
 **Entry Fee**
 

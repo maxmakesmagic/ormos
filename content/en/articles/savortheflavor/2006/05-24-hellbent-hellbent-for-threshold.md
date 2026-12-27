@@ -85,7 +85,7 @@ archive_source:
   sha256: 3ea11e01a6aee8ed2cebdcb5bf8c4a38f6b7943c32eb02a575c3cc94a3a3ce96
 render_recovery: []
 ---
-Greetings friends. I trust you all learned quite a bit about tempo in last week’s article (\*wink\*). I have a feeling that most of you caught the not-so-thinly veiled jab that “[Vorthos Breaks Free](https://web.archive.org/web/20060524000000/https://magic.wizards.com/en/articles/archive/vorthos-breaks-free-2006-05-17)” took at Tempo Week (and non-flavor **Magic** topics in general). But it was all in good fun. Sure, our beloved Vorthos ascended into the Firemind by casting off the restraints of methodical, mechanical thinking. But, as I have stated before in this column, flavor and mechanics are bound together, dancing to the - dare I say it… - beat of **Magic’s** drum.
+Greetings friends. I trust you all learned quite a bit about tempo in last week’s article (\*wink\*). I have a feeling that most of you caught the not-so-thinly veiled jab that “[Vorthos Breaks Free](/en/articles/savortheflavor/2006/05-17-vorthos-breaks-free-2)” took at Tempo Week (and non-flavor **Magic** topics in general). But it was all in good fun. Sure, our beloved Vorthos ascended into the Firemind by casting off the restraints of methodical, mechanical thinking. But, as I have stated before in this column, flavor and mechanics are bound together, dancing to the - dare I say it… - beat of **Magic’s** drum.
 
 And that leads me to this week’s topic— a facet of **Magic** in which flavor and mechanics are inextricably tied in a horribly beautiful, blood-soaked tango.
 
@@ -182,4 +182,4 @@ A few years back, there was an episode of *The X Files* where a genetic engineer
 
 So there you have it. All ten keywords - most of them winners. I think they are, as a group, a shining example of Design and Creative working together, of flavor and mechanics playing well in the same sandbox, and of two dead people dancing together.
 
-It is important to me that those of you who are familiar with Judas Priest rewind to the beginning of this article and hear the title in your heads - hear it as if Rob Halford was blasting it straight into your brain. (If you happened to hear it in Ripper Owens’s voice, rewind back to my Azorius Week article, “[Makin’ the Law, Makin the Law](https://web.archive.org/web/20060524000000/https://magic.wizards.com/en/articles/archive/makin%E2%80%99-law-makin%E2%80%99-law-2006-05-03)” and try again!) Bang thy head, Vorthos!
+It is important to me that those of you who are familiar with Judas Priest rewind to the beginning of this article and hear the title in your heads - hear it as if Rob Halford was blasting it straight into your brain. (If you happened to hear it in Ripper Owens’s voice, rewind back to my Azorius Week article, “[Makin’ the Law, Makin the Law](/en/articles/savortheflavor/2006/05-03-makin-the-law-makin-the-law)” and try again!) Bang thy head, Vorthos!

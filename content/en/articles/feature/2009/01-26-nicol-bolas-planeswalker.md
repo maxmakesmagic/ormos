@@ -81,4 +81,4 @@ Print one of these forms, write down the names of all five hidden planeswalkers 
  4.\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_  
  5.\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-\*Subject to [Terms and Conditions](https://web.archive.org/web/20090126000000/https://magic.wizards.com/en/articles/archive/magic-gathering%C2%AE-spindown%E2%84%A2-promotion-%E2%80%93-official-terms-2009-01-26).
+\*Subject to [Terms and Conditions](/en/articles/feature/2009/01-26-magic-the-gathering-spindowntm-promotion-official-terms).

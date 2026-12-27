@@ -144,7 +144,7 @@ The invitation list for each country's 2013 World **Magic** Cup Qualifier will c
 
 I talked to a couple of the players who played at the World **Magic** Cup about what it meant to play for their country and make a deep run in the tournament. Goran Elez won his way onto the Croatian team alongside captain Grgur Petric Maretic. Andrew Morrison was the captain of the Scottish team and both nations advanced as far as the Top 8 of the event held last year at Gen Con.
 
-For Elez, the tournament meant seeing himself and his countrymen in the coverage while putting on a display of national pride. He listed being filmed for the [Walking the Planes](https://web.archive.org/web/20130329000000/https://magic.wizards.com/en/articles/archive/walking-planes-episode-6-world-magic-cup-2012-09-13) as an enduring memory of the event but it is hard to top: "waving my flag for two days at the center of the mothership. It was so much fun!"
+For Elez, the tournament meant seeing himself and his countrymen in the coverage while putting on a display of national pride. He listed being filmed for the [Walking the Planes](/en/articles/arcana/2012/09-13-walking-the-planes-episode-6-world-magic-cup-2) as an enduring memory of the event but it is hard to top: "waving my flag for two days at the center of the mothership. It was so much fun!"
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/twtw/twtw240_croatia.jpg)
 

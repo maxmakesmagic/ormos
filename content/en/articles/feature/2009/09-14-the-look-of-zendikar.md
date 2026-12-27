@@ -92,7 +92,7 @@ Time to bring in the concept artists!
 ### The Team
 
 **Who?**  
-[Richard Whitters](https://web.archive.org/web/20090914000000/https://magic.wizards.com/en/articles/archive/magic-dossier-richard-whitters-2007-06-26)  
+[Richard Whitters](/en/articles/arcana/2007/06-26-magic-dossier-richard-whitters)  
 **Why?** It's his damn job! Richard is **Magic**'s lead and sole in-house Concept Artist, plugged directly into **Magic** Creative with Brady Dommermuth, Doug Beyer, Jenna Helland, and myself.
 
 ![](https://i.ormos.uk/7c/79/7c7917605803ba89eaed90829aed892045a04f87a7c6d7aa1e3eaba0af2fb7f1.jpg)  

@@ -91,7 +91,7 @@ render_recovery: []
 
 ![Chrome Mox](https://i.ormos.uk/d7/02/d702d789dcce6ff9bd109d667b1758e8a953a274195f538c9ac2891c7b0b3e52.jpg)
 
-**[Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)** – *Mirrodin* rare. According to [this Arcana from 2004](https://web.archive.org/web/20110301000000/https://magic.wizards.com/en/articles/archive/artist-easter-eggs-2004-04-01), you can see Karn's reflection in [Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). But since that arcana also claims you can see Britney Spears in [Black Lotus](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and was on April First, it's possible that it's lying.
+**[Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox)** – *Mirrodin* rare. According to [this Arcana from 2004](/en/articles/arcana/2004/04-01-artist-easter-eggs), you can see Karn's reflection in [Chrome Mox](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox). But since that arcana also claims you can see Britney Spears in [Black Lotus](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus) and was on April First, it's possible that it's lying.
 
 ![Chalice of the Void](https://i.ormos.uk/b8/7d/b87de93dff530158a2d6d4367188008292e78e45c61e783cdd8ff48addca636e.jpg)
 

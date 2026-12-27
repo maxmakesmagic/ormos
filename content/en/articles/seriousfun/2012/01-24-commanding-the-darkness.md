@@ -87,7 +87,7 @@ Predator Ooze | Art by [Ryan Yee](https://web.archive.org/web/20120124000000/htt
 
 With just a few days left until [*Dark Ascension* Prerelease Events](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments), and Launch Parties following the week thereafter, I find myself in the same situation I do every new release. Similar to the "stages of grief," I experience a sequential series of emotional responses:
 
-1.  Denial—*Previews are starting already? Didn't we just [go through this](https://web.archive.org/web/20120124000000/https://magic.wizards.com/en/articles/archive/dancing-dark-ascension-part-1-2012-01-09)?*
+1.  Denial—*Previews are starting already? Didn't we just [go through this](/en/articles/feature/2012/01-09-dancing-in-the-dark-ascension-part-1)?*
 2.  Anger—*Wait, what? How is [this card even real](/en/articles/savortheflavor/2012/01-11-sorins-homecoming)?*
 3.  Bargaining—*Okay. Okay. If you [give me another token maker](/en/articles/buildingonabudget/2012/01-18-lingering-souls) I'll break out [Rhys the Redeemed](https://web.archive.org/web/20120124000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhys+the+Redeemed) again.*
 4.  Depression—*That's it. I can't do this. There is [too much awesome](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver) to even comprehend.*

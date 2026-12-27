@@ -99,7 +99,7 @@ render_recovery: []
 
 ![Myr Battlesphere](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Battlesphere)
 
-**[Myr Battlesphere](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere)** – *Scars of Mirrodin* rare. Statistics show that there are more Myr on [Myr Battlesphere](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere) than on any five cards put together. The art was provided as a wallpaper [here](https://web.archive.org/web/20110103000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-myr-battlesphere-2010-10-01).
+**[Myr Battlesphere](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere)** – *Scars of Mirrodin* rare. Statistics show that there are more Myr on [Myr Battlesphere](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Battlesphere) than on any five cards put together. The art was provided as a wallpaper [here](/en/articles/arcana/2010/10-01-wallpaper-of-the-week-myr-battlesphere).
 
 ![Auriok Siege Sled](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Siege+Sled)
 
@@ -123,7 +123,7 @@ render_recovery: []
 
 ![Nameless Race](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+Race)
 
-**[Nameless Race](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Race)** – *The Dark* rare. Since 2007's [Grand Creature Type Update](https://web.archive.org/web/20110103000000/https://magic.wizards.com/en/articles/archive/grand-creature-type-update-2007-09-26), every creature in **Magic** has at least one creature type. Except one: [Nameless Race](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Race), because, well, look at the name!
+**[Nameless Race](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Race)** – *The Dark* rare. Since 2007's [Grand Creature Type Update](/en/articles/feature/2007/09-26-the-grand-creature-type-update), every creature in **Magic** has at least one creature type. Except one: [Nameless Race](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nameless+Race), because, well, look at the name!
 
 ![Beacon of Creation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Creation)
 
@@ -143,4 +143,4 @@ render_recovery: []
 
 ![Pattern of Rebirth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pattern+of+Rebirth)
 
-**[Pattern of Rebirth](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth)** – *Urza's Destiny* rare. There's a fairly complicated combo involving [Phyrexian Ghoul](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ghoul), [Academy Rector](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector), [Pattern of Rebirth](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth), and [Saproling Burst](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst), but there's no room to go into it here. It was described [back in 2002](https://web.archive.org/web/20110103000000/https://magic.wizards.com/en/articles/archive/nature-and-nurture-2002-10-23) by Ben Bleiweiss.
+**[Pattern of Rebirth](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth)** – *Urza's Destiny* rare. There's a fairly complicated combo involving [Phyrexian Ghoul](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Ghoul), [Academy Rector](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Rector), [Pattern of Rebirth](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pattern+of+Rebirth), and [Saproling Burst](https://web.archive.org/web/20110103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saproling+Burst), but there's no room to go into it here. It was described [back in 2002](/en/articles/uncommonknowledge/2002/10-23-nature-and-nurture) by Ben Bleiweiss.

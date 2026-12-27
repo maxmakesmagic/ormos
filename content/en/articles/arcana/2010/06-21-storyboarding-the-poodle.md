@@ -73,7 +73,7 @@ It's time for another commercial from **Magic**'s past! Check it:
 
   
 
-And now, just like we did with [Bob from Accounting](https://web.archive.org/web/20100621000000/https://magic.wizards.com/en/articles/archive/storyboarding-bob-2010-03-16), we're showing you the recently-unearthed storyboards!
+And now, just like we did with [Bob from Accounting](/en/articles/arcana/2010/03-16-storyboarding-bob-2), we're showing you the recently-unearthed storyboards!
 
 ![](https://i.ormos.uk/af/58/af5801bbce558cd64371b73f957667107440fe0490787daa4f70639cb3f54da6.jpg)  
 ![](https://i.ormos.uk/5f/3a/5f3a610bd827a1b9a60e0f52cf79c98e426f31ba8d3589027cf172cf8f43af89.jpg)  

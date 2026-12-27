@@ -126,7 +126,7 @@ Send your rules questions to Level Four Judge John Carter. Can't find the answer
 
 **A**: Once the Izzet ability is used, the ![3 generic mana](/assets/mana/colorless3.svg) ability is gone (unless the artifact copied was another Transreliquat.
 
-**Q**: If I have a [Gelectrode](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) in play, could I keep untapping it and then re-tapping it each time I copy [Lava Spike](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) using the [Izzet Guildmage loop](https://web.archive.org/web/20060204000000/https://magic.wizards.com/en/articles/archive/days-are-just-pact-2006-01-21)? --Danny N.
+**Q**: If I have a [Gelectrode](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) in play, could I keep untapping it and then re-tapping it each time I copy [Lava Spike](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike) using the [Izzet Guildmage loop](/en/articles/saturdayschool/2006/01-21-the-days-are-just-pact)? --Danny N.
 
 **A**: [Gelectrode](https://web.archive.org/web/20060204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gelectrode) will trigger off a sorcery or instant with replicate only once. The replicated copies are put directly on the stack; they're not "played."
 

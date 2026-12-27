@@ -140,7 +140,7 @@ In addition, I rearranged some words so they all use similar templates.
 ### Nonfunctional Oracle Changes
 
 **"Dies"**  
- As I mentioned in [the last Update Bulletin](https://web.archive.org/web/20110707000000/https://magic.wizards.com/en/articles/archive/june-2011-update-bulletin-2011-06-10), the ***Magic** 2012* Core Set introduces the new term "dies." It means "is put into a graveyard from the battlefield" and is used only when referencing a creature. In total, 403 cards were updated.
+ As I mentioned in [the last Update Bulletin](/en/articles/feature/2011/06-10-june-2011-update-bulletin-3), the ***Magic** 2012* Core Set introduces the new term "dies." It means "is put into a graveyard from the battlefield" and is used only when referencing a creature. In total, 403 cards were updated.
 
 **[Awakener Druid](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Awakener+Druid)**  
  The Forest-animating effect lasts "for as long as Awakener Druid is on the battlefield." Other cards use the phrase "remains on the battlefield" to describe this duration, so we're lining this one up.
@@ -240,7 +240,7 @@ In addition, I rearranged some words so they all use similar templates.
  Each noncreature artifact loses all abilities and becomes an artifact creature with power and toughness each equal to its converted mana cost. If Titania's Song leaves the battlefield, this effect continues until end of turn.
 
 **[Rise from the Grave](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) and [Skullclamp](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp)**  
- These two cards were in ***Magic: The Gathering** Commander* decks, which inadvertently reversed their changes from [February](https://web.archive.org/web/20110707000000/https://magic.wizards.com/en/articles/archive/february-2011-update-bulletin-2011-01-27). [Rise from the Grave](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) now returns a card "from" the graveyard, and [Skullclamp](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) uses "whenever" once again.
+ These two cards were in ***Magic: The Gathering** Commander* decks, which inadvertently reversed their changes from [February](/en/articles/feature/2011/01-27-february-2011-update-bulletin-3). [Rise from the Grave](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) now returns a card "from" the graveyard, and [Skullclamp](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) uses "whenever" once again.
 
 > *   [Introduction](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=1)
 > *   [Functional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=2)

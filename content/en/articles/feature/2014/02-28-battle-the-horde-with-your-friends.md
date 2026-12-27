@@ -65,7 +65,7 @@ This weekend players around the world will take part in the [*Born of the Gods* 
 
 ![](https://i.ormos.uk/c3/ab/c3ab6923dfa82e37d70805dd2614cc37f50aaa00b924720faabb4b4f951b28bb.jpg)
 
-We introduced the [Battle the Horde](https://web.archive.org/web/20140228000000/https://magic.wizards.com/en/articles/archive/battle-horde-2013-11-26) activity a few weeks ago and now it's here! You can face the horde by yourself, or you can team up with a few of your friends to face the Minotaur horde - here's how!
+We introduced the [Battle the Horde](/en/articles/arcana/2013/11-26-battle-the-horde-2) activity a few weeks ago and now it's here! You can face the horde by yourself, or you can team up with a few of your friends to face the Minotaur horde - here's how!
 
  
 

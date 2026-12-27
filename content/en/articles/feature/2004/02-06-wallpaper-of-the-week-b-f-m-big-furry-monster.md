@@ -67,7 +67,7 @@ This week's desktop wallpapers are Douglas Shuler's **[bfm left](https://web.arc
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20040206000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)
 
-### Answers to [Yesterday's](https://web.archive.org/web/20040206000000/https://magic.wizards.com/en/articles/archive/blacks-biggests-and-bests-2004-02-05) Black Trivia Questions
+### Answers to [Yesterday's](/en/articles/arcana/2004/02-05-blacks-biggests-and-bests) Black Trivia Questions
 
 *   What black card comes first in the alphabet (in English)? - [Abandon Hope](https://web.archive.org/web/20040206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abandon+Hope)
 *   What black card comes last in the alphabet (in English)? - [Zombify](https://web.archive.org/web/20040206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombify)

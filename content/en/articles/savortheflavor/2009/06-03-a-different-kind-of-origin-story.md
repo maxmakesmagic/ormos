@@ -261,9 +261,9 @@ I looked at the image on the screen. The art was different now—no longer a los
 
 ### Introducing Nissa
 
-This is Nissa Revane, a proud and ruthless nature-mage. She seeks to prove that her people, the elves, are the true heirs and best stewards of the planes of the Multiverse. She hails from a world known as [Zendikar](https://web.archive.org/web/20090603000000/https://magic.wizards.com/en/articles/archive/announcing-zendikar-2009-03-25)—and you'll see her card by October of this year.
+This is Nissa Revane, a proud and ruthless nature-mage. She seeks to prove that her people, the elves, are the true heirs and best stewards of the planes of the Multiverse. She hails from a world known as [Zendikar](/en/articles/feature/2009/03-25-announcing-zendikar)—and you'll see her card by October of this year.
 
-If you want an early glimpse of Nissa's character in action, check out [**Duels of the Planeswalkers**](https://web.archive.org/web/20090603000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-challenge-your-might-2009-06-03) for XBOX and PC: Nissa is a combatant that you'll face as you play through the game. A word of warning: Nissa prefers action to words. She's a master summoner, and she knows the blades and arrows of her elf warriors speak louder than any rhetoric.
+If you want an early glimpse of Nissa's character in action, check out [**Duels of the Planeswalkers**](/en/articles/feature/2009/06-03-duels-of-the-planeswalkers-challenge-your-might) for XBOX and PC: Nissa is a combatant that you'll face as you play through the game. A word of warning: Nissa prefers action to words. She's a master summoner, and she knows the blades and arrows of her elf warriors speak louder than any rhetoric.
 
 ![](https://i.ormos.uk/3e/a4/3ea4e399514b1d79c256efcfc9b710d977239b91113326f2aa9889e56f59d96c.jpg)  
 

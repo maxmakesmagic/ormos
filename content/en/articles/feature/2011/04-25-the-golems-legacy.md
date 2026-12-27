@@ -133,7 +133,7 @@ Deep in the planar core, Phyrexians took Karn prisoner, and constructed for him 
 
 Three timelines. Three chapters of Karn's fate. Now—how about three *abilities?*
 
-Today's highlighted card represents Karn of the near future, after the events of the [*Scars of Mirrodin: The Quest for Karn*](https://web.archive.org/web/20110425000000/https://magic.wizards.com/en/articles/archive/mirrodin-book-releases-2011-04-25), this setting's block novel by Robert B. Wintermute. The book hits shelves this week, so of course I won't reveal all that happens in that story. But today one part of the endgame becomes clear: that Karn will become a planeswalker again.
+Today's highlighted card represents Karn of the near future, after the events of the [*Scars of Mirrodin: The Quest for Karn*](/en/articles/arcana/2011/04-25-mirrodin-book-releases), this setting's block novel by Robert B. Wintermute. The book hits shelves this week, so of course I won't reveal all that happens in that story. But today one part of the endgame becomes clear: that Karn will become a planeswalker again.
 
 ![](https://i.ormos.uk/ce/78/ce781cfcdcbc4187a63eeb2375b3e94c6fb6be3b7c969c8a6db5d06e092c7cff.png)
 

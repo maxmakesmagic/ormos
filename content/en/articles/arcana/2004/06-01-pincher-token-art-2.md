@@ -61,7 +61,7 @@ archive_source:
   sha256: 6be0ce23623989d623b77ba86ddc8c6d4427e13c4a7c50680a2a8632ea83feb1
 render_recovery: []
 ---
-Y[esterday](https://web.archive.org/web/20040601000000/http://magic.wizards.com/en/articles/archive/stations-mural-2004-05-31) you read the story of how the four *Fifth Dawn* Stations got their art. The interchangeable mural by Greg Staples and Steve Tappin was a great success.
+Y[esterday](/en/articles/arcana/2004/05-31-the-stations-mural) you read the story of how the four *Fifth Dawn* Stations got their art. The interchangeable mural by Greg Staples and Steve Tappin was a great success.
 
 But the story doesn't end there. The art team liked so much what Steve Tappin did with the little pincher in the art of **[Summoning Station](https://web.archive.org/web/20040601000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Station)**:
 

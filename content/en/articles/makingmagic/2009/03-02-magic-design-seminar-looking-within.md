@@ -85,7 +85,7 @@ archive_source:
   sha256: 791297e1f15604f5fb955e18ddb714074bc2eed66572fbcd12d2e89718ec8f00
 render_recovery: []
 ---
-Last November, I explained that I had begun teaching **Magic** design seminars to all interested parties in R&D. I wrote a column ([**Magic** Design Seminar: The 10 Mental Locks](https://web.archive.org/web/20090302000000/https://magic.wizards.com/en/articles/archive/design-seminar-10-mental-locks-2008-11-10)) about one of the seminars and asked if you wanted me to write about any more. The feedback I received boiled down to: "Yes. This is a design column. We really like when you talk about **Magic** design."
+Last November, I explained that I had begun teaching **Magic** design seminars to all interested parties in R&D. I wrote a column ([**Magic** Design Seminar: The 10 Mental Locks](/en/articles/makingmagic/2008/11-10-design-seminar-the-10-mental-locks)) about one of the seminars and asked if you wanted me to write about any more. The feedback I received boiled down to: "Yes. This is a design column. We really like when you talk about **Magic** design."
 
 So without further ado, I present another in my **Magic** Design Seminar series. Today's column, interestingly enough, is the very first seminar I held. Many of my other seminars are built upon this one so in retrospect I'm not sure why I didn't start with it in my column as well.
 

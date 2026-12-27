@@ -61,7 +61,7 @@ archive_source:
   sha256: 50a0aaf3507c108b1d5025c77e9fbc0c67261d883c4e9a0afbab03c8a210e8d1
 render_recovery: []
 ---
-This week's desktop wallpaper is Scott M. Fischer's **[Pristine Angel](https://web.archive.org/web/20040430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)** from *Darksteel*. This is the first of our reader-selected [Wallpapers of Wonder](https://web.archive.org/web/20040430000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-winners-2004-04-23)! Enjoy.
+This week's desktop wallpaper is Scott M. Fischer's **[Pristine Angel](https://web.archive.org/web/20040430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pristine+Angel)** from *Darksteel*. This is the first of our reader-selected [Wallpapers of Wonder](/en/articles/arcana/2004/04-23-wallpapers-of-wonder-winners)! Enjoy.
 
 ![](https://i.ormos.uk/7b/0c/7b0c6c7d2998b4ef9b8bf09b78d7ea24a8638a51939fb52182a48e7c27455fa2.jpg)
 

@@ -107,7 +107,7 @@ In fewer words: more than anything else, I'm a Timmy.
 
 Let's take a look at who Timmy is.
 
-You might want to start by reading Mark Rosewater's [Timmy, Johnny, and Spike Revisted](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) if you haven't, or haven't in a while (even if the test is getting a little dated these days), and I'd also recommend [his Timmy Week article](https://web.archive.org/web/20091222000000/https://magic.wizards.com/en/articles/archive/designing-timmy-2009-03-09) from Monday. I'm giving you the short version, but if you find yourself having any questions about who exactly Timmy is, I direct you to Mark.
+You might want to start by reading Mark Rosewater's [Timmy, Johnny, and Spike Revisted](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3) if you haven't, or haven't in a while (even if the test is getting a little dated these days), and I'd also recommend [his Timmy Week article](/en/articles/makingmagic/2009/03-09-designing-for-timmy) from Monday. I'm giving you the short version, but if you find yourself having any questions about who exactly Timmy is, I direct you to Mark.
 
 ![](https://i.ormos.uk/29/35/29353ea2baa715405a24cf9d66480d45fcf2c8491822af4b9335564482cdef4c.jpg)
 

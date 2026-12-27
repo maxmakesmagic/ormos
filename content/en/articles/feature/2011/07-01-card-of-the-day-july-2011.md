@@ -127,7 +127,7 @@ render_recovery: []
 
 ![Perilous Myr](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Perilous+Myr)
 
-**[Perilous Myr](https://web.archive.org/web/20110701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr)** – *Scars of Mirrodin* common. [Perilous Myr](https://web.archive.org/web/20110701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr) is pretty cute, right? Sure is! But it's even cuter when it's a little plush toy, as demonstrated in [this Arcana](https://web.archive.org/web/20110701000000/https://magic.wizards.com/en/articles/archive/cutest-myr-2011-01-18).
+**[Perilous Myr](https://web.archive.org/web/20110701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr)** – *Scars of Mirrodin* common. [Perilous Myr](https://web.archive.org/web/20110701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr) is pretty cute, right? Sure is! But it's even cuter when it's a little plush toy, as demonstrated in [this Arcana](/en/articles/arcana/2011/01-18-the-cutest-myr-2).
 
 ![Twilight's Call](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twilight%27s+Call)
 

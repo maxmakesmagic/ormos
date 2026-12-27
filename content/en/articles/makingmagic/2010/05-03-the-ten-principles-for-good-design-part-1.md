@@ -189,7 +189,7 @@ Game design is no different. Games have to "feel right." For **Magic**, this mea
 
 Aesthetics also makes us very careful about how we use different elements on a card. The best example of this would be our use of numbers. We are very aware what numbers appear on a card and when those numbers feel as if they want to have relevance to one another. For example, if a creature deals 3 damage when it enters the battlefield, we strongly push towards making the creature have a power of 3, as we want to create the feel that the creature is "attacking" as it enters play.
 
-Often when several numbers on the card match we push to line up other numbers as well. [Several weeks ago](https://web.archive.org/web/20100503000000/https://magic.wizards.com/en/articles/archive/eldrazi-and-back-2010-04-19), I explained how we were very careful about what power/toughness combinations we used on the levelers to make their progression feel right. All of these things might seem small in a vacuum but the combined effect of caring about all these small things is that the sets have the right feel.
+Often when several numbers on the card match we push to line up other numbers as well. [Several weeks ago](/en/articles/makingmagic/2010/04-19-to-eldrazi-and-back), I explained how we were very careful about what power/toughness combinations we used on the levelers to make their progression feel right. All of these things might seem small in a vacuum but the combined effect of caring about all these small things is that the sets have the right feel.
 
 **4) Good design helps us to understand a product.**
 

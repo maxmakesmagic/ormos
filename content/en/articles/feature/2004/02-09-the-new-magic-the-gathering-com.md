@@ -85,7 +85,7 @@ render_recovery:
   - Ask Wizards
   occurrences: 1
 ---
-Since we [discussed](https://web.archive.org/web/20040209000000/https://magic.wizards.com/en/articles/archive/future-magicthegatheringcom-2003-10-08) several months back that things were changing at **magicthegathering.com**, we thought we'd readdress the changes now that you're staring at them. 
+Since we [discussed](/en/articles/feature/2003/10-08-the-future-of-magicthegathering-com) several months back that things were changing at **magicthegathering.com**, we thought we'd readdress the changes now that you're staring at them. 
 
 I'm Doug Beyer, web developer here at magicthegathering.com and part of the team effort to redesign the site as you see it before you. We know this site is important to you, and so we know you have questions and concerns. I'll try to anticipate some of them here. I hope you'll take a moment to read what's new around here and see what old favorites are sticking around. (Feel free to give your feedback at the message boards link at the end of the article - we're excited to hear what you think.) 
 

@@ -75,11 +75,11 @@ Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look 
 
 ![Elkin Bottle](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elkin+Bottle)
 
-*   **White mana symbol:** [Redesigned](https://web.archive.org/web/20040804000000/https://magic.wizards.com/en/articles/archive/white-mana-symbol-2003-02-06).
+*   **White mana symbol:** [Redesigned](/en/articles/arcana/2003/02-06-white-mana-symbol).
 
 *   **Plains art:** A [mural](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/68).
 
-*   **Number of cards involving single-surface topology:** [1](https://web.archive.org/web/20040804000000/https://magic.wizards.com/en/articles/archive/single-surface-topology-2002-03-29).
+*   **Number of cards involving single-surface topology:** [1](/en/articles/arcana/2002/03-29-single-surface-topology).
 
 *   **Number of instants:** 53.
 

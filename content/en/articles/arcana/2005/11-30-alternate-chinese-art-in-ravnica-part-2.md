@@ -79,7 +79,7 @@ archive_source:
   sha256: 30fa5cb287398d31d5141cf92577dc88eb1bac350adc468c774d98ed2b03b03c
 render_recovery: []
 ---
-Since the city-plane of Ravnica, especially the Golgari and Dimir guilds, are full of undead, there were several cards in the *Ravnica* set that needed retouching for the Chinese market. [Earlier this month](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en/articles/archive/alternate-chinese-art-ravnica-part-1-2005-11-14) we took a look at two *Ravnica* cards that had alternate art commissioned for their Chinese printings. Today we take a look at a couple more.
+Since the city-plane of Ravnica, especially the Golgari and Dimir guilds, are full of undead, there were several cards in the *Ravnica* set that needed retouching for the Chinese market. [Earlier this month](/en/articles/arcana/2005/11-14-alternate-chinese-art-in-ravnica-part-1) we took a look at two *Ravnica* cards that had alternate art commissioned for their Chinese printings. Today we take a look at a couple more.
 
 ![Roofstalker Wight](https://i.ormos.uk/23/e9/23e97f27bc09a1fa4094941f21bc6b00a9c83c00ebe29e990d775031ab9917e7.jpg)  
 *[Roofstalker Wight](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roofstalker+Wight) art by Puddnhead* 

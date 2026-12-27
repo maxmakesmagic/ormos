@@ -189,7 +189,7 @@ There's not too much else to say about replicate.
 
 Ken wrote [a feature article](/en/articles/feature/2012/09-03-on-the-origin-of-scavenge-and-overload) about the creation of this mechanic. If you're interested in another take on it, you can read that here.
 
-This mechanic goes all the way back to the very first [Great Designer Search](https://web.archive.org/web/20121112000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31). The first design challenge was called "Gimme Five," and in it I made the contestants design three five-card cycles—one at common, one at uncommon, and one at rare. For each rarity, I randomly assigned them a card type. What follows are the cards Ken Nagle submitted for his common cycle of sorceries:
+This mechanic goes all the way back to the very first [Great Designer Search](/en/articles/greatdesignersearch/2006/10-31-the-great-designer-search). The first design challenge was called "Gimme Five," and in it I made the contestants design three five-card cycles—one at common, one at uncommon, and one at rare. For each rarity, I randomly assigned them a card type. What follows are the cards Ken Nagle submitted for his common cycle of sorceries:
 
 > **Common Cycle—Sorcery: Dispersion**
 > 

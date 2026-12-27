@@ -129,7 +129,7 @@ In addition, this mechanic tended to mana-screw a lot of players when their mana
 
 ![](https://i.ormos.uk/14/11/1411c51972aeeb4105ecb0be2d0f463b5e4869500d3826977baa993a0db835c3.jpg)
 
-This mechanic was a variant of landshort. (I talked about the ability during [my first *Zendikar* preview article](https://web.archive.org/web/20091026000000/https://magic.wizards.com/en/articles/archive/achieving-zendikar-part-i-2009-09-07) if you want more detail.) While this card answered a few of the issues landshort had (for instance, it was clearer when you did and did not get the bonus), it failed to solve the ultimate problem: it mana-screwed the player using it. Holdback was particularly bad, because it encouraged players to skip their land drop *every* turn.
+This mechanic was a variant of landshort. (I talked about the ability during [my first *Zendikar* preview article](/en/articles/feature/2009/09-07-achieving-zendikar-part-i) if you want more detail.) While this card answered a few of the issues landshort had (for instance, it was clearer when you did and did not get the bonus), it failed to solve the ultimate problem: it mana-screwed the player using it. Holdback was particularly bad, because it encouraged players to skip their land drop *every* turn.
 
 > Reinforced LandLord  
 >  W  

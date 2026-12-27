@@ -165,7 +165,7 @@ The thing I love about the card is that it manages to capture your attention ins
 
 ### Lesson #2—Have Fun
 
-During the [first article of my *Roseanne* trilogy](https://web.archive.org/web/20120305000000/https://magic.wizards.com/en/articles/archive/roseanne-any-other-name-part-1-2011-03-14), I talked about how one executed a pitch. The number-one quality of a pitch, I said, was enthusiasm. If you want others to be excited by your idea, you have to be excited. The same is true for a performance. If you want your audience to be excited, you have to lead by example.
+During the [first article of my *Roseanne* trilogy](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1), I talked about how one executed a pitch. The number-one quality of a pitch, I said, was enthusiasm. If you want others to be excited by your idea, you have to be excited. The same is true for a performance. If you want your audience to be excited, you have to lead by example.
 
 For those of you who have never performed a magic act, let me explain that it's very structured. Each trick has a specific way it is performed and you tend to perform it that way each time. The goal is to make everything seemed spontaneous (stand-up comedy is the same way—I'm sure I'll get to that topic one of these days) even though it's quite rehearsed. The thing that always helped me keep my energy was that I liked to infuse something new each time to keep the act fresh. That thing, though, wasn't the magic tricks. No, those required precision. The thing that got to vary was the interaction with the audience.
 

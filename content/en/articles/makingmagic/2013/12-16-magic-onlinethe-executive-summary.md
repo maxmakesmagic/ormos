@@ -95,7 +95,7 @@ In that vein, some of the places we are going to deliver on in 2014 are:
 
 Perhaps one of the most exciting things for me, though, is what the vision of the future looks like from an experience perspective. What should it mean to play **Magic** digitally? Does it need to be a true simulation of the paper card game in every expression? (I think it doesn't). What does "five minutes of digital **Magic**" look like? What can I do to have an awesome experience and engage with the brand while standing in line at Starbucks or riding the bus? Note that while these are not **Magic Online**–specific, the entire digital ecosystem should ultimately be a shared experience that culminates in something like **Magic Online**, rather than forcing people into disparate expressions that feel isolated. Since my job is now **Magic Online**–focused, I obviously see all this through a **Magic Online** lens first, but my vision for what digital **Magic** is doesn't begin and end with **Magic Online**.
 
-[![](https://i.ormos.uk/47/5b/475ba4cf6fc82e66afcee335ee91959abe9086ecd5b4ed3829d16bf94510a4fd.jpg)](https://web.archive.org/web/20131216000000/https://magic.wizards.com/en/articles/archive/time-walk-wallpaper-2013-12-16)
+[![](https://i.ormos.uk/47/5b/475ba4cf6fc82e66afcee335ee91959abe9086ecd5b4ed3829d16bf94510a4fd.jpg)](/en/articles/arcana/2013/12-16-time-walk-wallpaper)
 
 [Time Walk](https://web.archive.org/web/20131216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk) | Art by [Chris Rahn](https://web.archive.org/web/20131216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=%5B%22Chris%20Rahn%22%5D)
 

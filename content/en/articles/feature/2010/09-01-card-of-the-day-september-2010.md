@@ -91,7 +91,7 @@ render_recovery: []
 
 ![Mirrodin's Core](https://i.ormos.uk/ce/1d/ce1d6f28a29d08d98aa92ac2b4ce3acd253d8335b791d356aa72e429afcc13e4.jpg)
 
-**[Mirrodin's Core](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)** – *Darksteel* uncommon. Want to see more of Mirrodin's Core? Check out [this Arcana from 2004](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/style-guide-mirrodins-interior-2004-03-17), which shows the core of Mirrodin as portrayed in the *Mirrodin* Style Guide.
+**[Mirrodin's Core](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirrodin%27s+Core)** – *Darksteel* uncommon. Want to see more of Mirrodin's Core? Check out [this Arcana from 2004](/en/articles/arcana/2004/03-17-style-guide-mirrodins-interior), which shows the core of Mirrodin as portrayed in the *Mirrodin* Style Guide.
 
 ![Scars of the Veteran](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scars+of+the+Veteran)
 
@@ -135,7 +135,7 @@ render_recovery: []
 
 ![Korlash, Heir to Blackblade](https://i.ormos.uk/16/e0/16e02013f021ac79bed292f387d301a46dc5b67ad4bff707c7bade03b7f7ffea.jpg)
 
-**[Korlash, Heir to Blackblade](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)** – *Future Sight* rare. Most of our [wallpapers](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23) are based on cards' regular art. But when we did [wallpaper based on Korlash](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-korlash-heir-blackblade-2007-04-20), we used the [alternate Prerelease card art](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/future-sight-prerelease-card-2007-04-16).
+**[Korlash, Heir to Blackblade](https://web.archive.org/web/20100901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Korlash%2C+Heir+to+Blackblade)** – *Future Sight* rare. Most of our [wallpapers](https://web.archive.org/web/20221007212006/https://magic.wizards.com/en/articles/archive/wallpaper-week-archive-2008-08-23) are based on cards' regular art. But when we did [wallpaper based on Korlash](/en/articles/wallpapers/2007/04-20-wallpaper-of-the-week-korlash-heir-to-blackblade), we used the [alternate Prerelease card art](/en/articles/arcana/2007/04-16-future-sight-prerelease-card).
 
 ![Infernal Spawn of Infernal Spawn of Evil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infernal+Spawn+of+Infernal+Spawn+of+Evil)
 

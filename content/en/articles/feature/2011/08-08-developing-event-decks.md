@@ -114,25 +114,25 @@ We talk a lot on this website about how complexity, accessibility, and intuitive
 In this case, that product is the **Magic** Event Deck.
 
   
-[![](https://i.ormos.uk/2e/f8/2ef83c25ca151e2a2a39e5af7e22b5fad6fdbd7b5cfea70767db759d2e96d758.jpg)](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/magic-2012-event-decks-2011-08-01)
+[![](https://i.ormos.uk/2e/f8/2ef83c25ca151e2a2a39e5af7e22b5fad6fdbd7b5cfea70767db759d2e96d758.jpg)](/en/articles/arcana/2011/08-01-magic-2012-event-decks)
 
-[Click here for full deck lists](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/magic-2012-event-decks-2011-08-01).
+[Click here for full deck lists](/en/articles/arcana/2011/08-01-magic-2012-event-decks).
 
 Event Decks were created to make it as easy as possible for someone to show up at Friday Night **Magic** and play in a tournament. And when I say "play," I don't just mean "register a legal deck." I mean have an actual game experience that communicates what it's like to really participate fully in FNM. Competitive cards. Competitive strategies. Competitive tactics, theories, and ideas. The concept behind the product was to remove every conceivable barrier possible to Friday Night **Magic** participation by allowing someone to show up empty-handed and, with a minimal amount of background knowledge, be participating in an event within ten minutes of arriving at the store. Are they going to automatically be wielding the best deck there? Probably not, but they are going to have something decent to start out with. And they'll figure out what works, and they'll decide if anything doesn't, and they'll have a direction to take their deck once they've logged a few rounds of game play under their belt.
 
 Most importantly—we hope—they'll be having fun.
 
-[![](https://i.ormos.uk/5b/13/5b13e7cf6390bb78d45e3d0f11d5bf2277267450b17a73598f519285d9754a17.jpg)](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/new-phyrexia-event-decks-deck-lists-2011-05-19)
+[![](https://i.ormos.uk/5b/13/5b13e7cf6390bb78d45e3d0f11d5bf2277267450b17a73598f519285d9754a17.jpg)](/en/articles/arcana/2011/05-19-new-phyrexia-event-decks-deck-lists)
 
-[Click here for full deck lists](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/new-phyrexia-event-decks-deck-lists-2011-05-19).
+[Click here for full deck lists](/en/articles/arcana/2011/05-19-new-phyrexia-event-decks-deck-lists).
 
  
 
 This article is about how we develop Event Decks, and why they look the way they do. As the guy who developed the *New Phyrexia* and ***Magic** 2012* Event Decks, I have some insight into this process. The other key player is Erik "The Mad Genius" Lauer, my colleague in R&D and one of the greatest Pro Tour deckbuilders of all time, who spearheaded the *Mirrodin Beseiged* Event Decks and guided the overall vision of the project. A lot of the principles I'm going to talk about arose from Erik's conception of what the product should be. If an idea sounds good, he probably came up with it.
 
-[![](https://i.ormos.uk/a1/bc/a1bc5a44fa96ec5b81ea9b4a4ab8688a19031b100456218a49870fd494e4e9e6.jpg)](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-event-decks-deck-lists-2011-02-16)
+[![](https://i.ormos.uk/a1/bc/a1bc5a44fa96ec5b81ea9b4a4ab8688a19031b100456218a49870fd494e4e9e6.jpg)](/en/articles/arcana/2011/02-16-mirrodin-besieged-event-decks-deck-lists)
 
-[Click here for full deck lists](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/mirrodin-besieged-event-decks-deck-lists-2011-02-16).
+[Click here for full deck lists](/en/articles/arcana/2011/02-16-mirrodin-besieged-event-decks-deck-lists).
 
 ### FNM
 

@@ -69,8 +69,8 @@ render_recovery: []
 
 The **Magic: the Gathering** Russian Federation National Championship is an invitation-only event, open to citizens or permanent residents of Russian Federation who have won an invitation to Nationals through DCI ratings or from qualifying events such as National Qualifiers.
 
-*   [Invitation List](https://web.archive.org/web/20090427000000/http://magic.wizards.com/en/articles/archive/2008-us-nationals-standard-decklists-g-2008-09-10)
-*   [National Qualifier Event Information](https://web.archive.org/web/20090427000000/http://magic.wizards.com/en/articles/archive/2008-us-nationals-standard-decklists-g-2008-09-10)
+*   [Invitation List](/en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-a-g)
+*   [National Qualifier Event Information](/en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-a-g)
 
 ### Registration times and locations
 
@@ -147,10 +147,10 @@ National team 2011 (including alternate) will receive tickets to Worlds, San Fra
 
 **Telephone**: +79267355275 (Eugene Bazhenov)  
 **Email**: lexxicon85@mail.ru  
-**Website**: [http://www.mymagic.ru/nationals](https://web.archive.org/web/20090427000000/http://magic.wizards.com/en/articles/archive/2008-us-nationals-standard-decklists-g-2008-09-10)
+**Website**: [http://www.mymagic.ru/nationals](/en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-a-g)
 
 ### Additional information
 
 8-player Standard and booster draft queues will be available throughout 3 days of competition. Registrations starts at 11:00 and closes at 18:00
 
-For more information please visit [http://www.mymagic.ru/nationals](https://web.archive.org/web/20090427000000/http://magic.wizards.com/en/articles/archive/2008-us-nationals-standard-decklists-g-2008-09-10)
+For more information please visit [http://www.mymagic.ru/nationals](/en/articles/feature/2008/09-10-2008-u-s-nationals-standard-decklists-a-g)

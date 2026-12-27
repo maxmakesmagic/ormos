@@ -69,7 +69,7 @@ archive_source:
   sha256: fbec92d1e58f4f78652c11a4a59436ea8df8acf4ba7ae4cd5275aa8336bcb46c
 render_recovery: []
 ---
-I've wanted to lead a **Magic** set design since I won the (original) [Great Designer Search](https://web.archive.org/web/20130408000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31) more than six years ago. I arrived in Renton with a bag full of dreams and a suitcase full of ideas, ready to take on the world. It didn't take long for reality to sink in—designing **Magic** is ***hard*** . The six months of my internship flew by. I learned a lot, but most importantly, I learned that I had a lot more to learn before I would be qualified to lead a set.
+I've wanted to lead a **Magic** set design since I won the (original) [Great Designer Search](/en/articles/greatdesignersearch/2006/10-31-the-great-designer-search) more than six years ago. I arrived in Renton with a bag full of dreams and a suitcase full of ideas, ready to take on the world. It didn't take long for reality to sink in—designing **Magic** is ***hard*** . The six months of my internship flew by. I learned a lot, but most importantly, I learned that I had a lot more to learn before I would be qualified to lead a set.
 
 Knowing that you don't know is one of the biggest steps along the path from novice to expert. After my six-month internship, I was still a novice—but at least I knew it.
 

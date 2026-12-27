@@ -131,7 +131,7 @@ render_recovery: []
 
 ![Wrath of God](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
 
-**[Wrath of God](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)** – *Eighth Edition* rare. Kev Walker's art for [Wrath of God](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) is great, but at card size, the little people being destroyed aren't all that easy to see. Luckily for you, there's [a wallpaper version](https://web.archive.org/web/20081201000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-wrath-god-2004-07-02)!
+**[Wrath of God](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)** – *Eighth Edition* rare. Kev Walker's art for [Wrath of God](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) is great, but at card size, the little people being destroyed aren't all that easy to see. Luckily for you, there's [a wallpaper version](/en/articles/feature/2004/07-02-wallpaper-of-the-week-wrath-of-god)!
 
 ![Mind Maggots](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Maggots)
 

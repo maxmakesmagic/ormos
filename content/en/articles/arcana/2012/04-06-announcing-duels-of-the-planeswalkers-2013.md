@@ -85,7 +85,7 @@ Here's why we're excited about this:
 
 1.  **iPad**: This summer, in addition to XBox 360, PlayStation 3, and PC, **Duels of the Planeswalkers 2013** is going to be available on iPad!
 
-2.  **Planechase**: Not only is Wizards of the Coast coming out with four new [*Planechase* decks](https://web.archive.org/web/20120406000000/https://magic.wizards.com/en/articles/archive/announcing-planechase-2012-edition-2011-11-23) on June 1 (which introduce the new Phenomenon card type), but you'll be able to play *Planechase* multiplayer games in **Duels of the Planeswalkers 2013**!
+2.  **Planechase**: Not only is Wizards of the Coast coming out with four new [*Planechase* decks](/en/articles/arcana/2011/11-23-announcing-planechase-2012-edition) on June 1 (which introduce the new Phenomenon card type), but you'll be able to play *Planechase* multiplayer games in **Duels of the Planeswalkers 2013**!
 
 3.  **Optional Manual Tapping of Lands**: Although **Duels of the Planeswalkers** is mostly for people who are new to **Magic**, it's a lot of fun for people who have been playing **Magic** long enough to know what's what. So for **Duels of the Planeswalkers 2013**, you can turn on an option to let you choose exactly which lands to tap!
 

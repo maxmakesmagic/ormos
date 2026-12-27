@@ -76,7 +76,7 @@ render_recovery:
   - spoof@wizards.com
   occurrences: 1
 ---
-So far, we’ve covered protecting your personal information (see [Part 1](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/articles/archive/great-online-gaming-experiences-start-you-part-1-2011-06-22)), avoiding outside scams (see [Part 2](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/articles/archive/great-online-gaming-experiences-start-you-part-2-2011-06-29)), and safe trading (see [Part 3](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/articles/archive/great-online-gaming-experiences-start-you-part-3-2011-07-06)). This week, we’re concluding our series with some general tips to help you protect your account. 
+So far, we’ve covered protecting your personal information (see [Part 1](/en/articles/magiconline/2011/06-22-great-online-gaming-experiences-start-with-you-part-1)), avoiding outside scams (see [Part 2](/en/articles/magiconline/2011/06-29-great-online-gaming-experiences-start-with-you-part-2)), and safe trading (see [Part 3](/en/articles/magiconline/2011/07-06-great-online-gaming-experiences-start-with-you-part-3)). This week, we’re concluding our series with some general tips to help you protect your account. 
 
 **Is It an “Official” E-mail?**
 

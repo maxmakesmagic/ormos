@@ -185,7 +185,7 @@ A: It will not have trample at all. Removing an ability from a creature will rem
 
 ![Cathodion](https://i.ormos.uk/a1/f9/a1f9aef78d6df26a33eb6a12cdda716864948999cbfdbd8fa64eec64bd2e9671.jpg)
 
-Q: [Last week](https://web.archive.org/web/20040313000000/https://magic.wizards.com/en/articles/archive/saturday-school-68-2004-03-06) you said, that a sacrificed [Cathodion](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s mana can't be used for [Reshape](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)'s mana cost, because [Cathodion](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s ability uses the stack. But isn't it a mana-ability and therefore gives you the mana as soon as it triggers?  
+Q: [Last week](/en/articles/saturdayschool/2004/03-06-saturday-school-68) you said, that a sacrificed [Cathodion](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s mana can't be used for [Reshape](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reshape)'s mana cost, because [Cathodion](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s ability uses the stack. But isn't it a mana-ability and therefore gives you the mana as soon as it triggers?  
  -- Christine Scalisi
 
 A: No. This bit of the rules is weirder than usual - [Cathodion](https://web.archive.org/web/20040313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cathodion)'s ability produces mana, but it is *not* a mana ability.  

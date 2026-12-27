@@ -113,7 +113,7 @@ A: The permanents would be colorless artifacts. The effects are evaluated in tim
 
 ### *Fifth Dawn* Preview Questions
 
-Q: I have a question regarding [Bringer of the Black Dawn in *Fifth Dawn*](https://web.archive.org/web/20040508000000/https://magic.wizards.com/en/articles/archive/color-me-impressed-2004-05-05). It allows a player to pay one mana of each color instead of the original mana cost to play the creature. If I have a [Mycosynth Lattice](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) in play, will I then be able to use any land and still cast the Bringer using only 5 mana?  
+Q: I have a question regarding [Bringer of the Black Dawn in *Fifth Dawn*](/en/articles/learningcurve/2004/05-05-color-me-impressed). It allows a player to pay one mana of each color instead of the original mana cost to play the creature. If I have a [Mycosynth Lattice](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) in play, will I then be able to use any land and still cast the Bringer using only 5 mana?  
  -- Ryan Currie
 
 A: Yes, you may. When you play the spell, you decide if you want to use the regular mana cost or the alternative cost. [Mycosynth Lattice](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Lattice) lets you spend mana as any color mana, and you can say that one is red, one is blue and so on, and you can use this to pay the alternative cost.
@@ -122,7 +122,7 @@ A: Yes, you may. When you play the spell, you decide if you want to use the regu
 
 ![Extraplanar Lens](https://i.ormos.uk/75/de/75de9b732ad406b28f92707e5ec42567170cc6c2b554cc3bed3f96adc8332a23.jpg)
 
-Q: If I have a [Joiner Adept](https://web.archive.org/web/20040508000000/https://magic.wizards.com/en/articles/archive/color-me-impressed-2004-05-05) in play and play an [Extraplanar Lens](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens) imprinting a [Forest](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), will all my [Forest](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s create two of any mana? Possibly a mana each of two different colors?  
+Q: If I have a [Joiner Adept](/en/articles/learningcurve/2004/05-05-color-me-impressed) in play and play an [Extraplanar Lens](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens) imprinting a [Forest](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), will all my [Forest](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s create two of any mana? Possibly a mana each of two different colors?  
  -Matt Curtis
 
 A: Your [Forest](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s can tap for two mana of any one type. The Adept lets you tap the land for any kind of mana, and [Extraplanar Lens](https://web.archive.org/web/20040508000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extraplanar+Lens)'s triggered ability will then add another mana of the same type.  

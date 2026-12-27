@@ -123,7 +123,7 @@ Events run on the schedule found [here](/en/articles/magiconline/2014/07-01-its-
 
 ![](https://i.ormos.uk/b3/de/b3de26b3af87e10d8c4b86347a4832566ee793ce82d457c50aaffa5d620a3093.png)
 
-[***Magic 2015 Core Set* Prerelease Events**](https://web.archive.org/web/20140716000000/http://magic.wizards.com/en/articles/archive/magic-online-2015-core-set-prerelease-and-release-events-2014-06-23#prerelease)**July 28-August 13**
+[***Magic 2015 Core Set* Prerelease Events**](/en/articles/magiconline/2014/06-23-magic-online-2015-core-set-prerelease-and-release-events#prerelease)**July 28-August 13**
 
 10:00 a.m. Pacific (17:00 GMT)  
  until  
@@ -133,7 +133,7 @@ Events run on the schedule found [here](/en/articles/magiconline/2014/07-01-its-
 
 ![](https://i.ormos.uk/b3/de/b3de26b3af87e10d8c4b86347a4832566ee793ce82d457c50aaffa5d620a3093.png)
 
-[***Magic 2015 Core Set* Release Events**](https://web.archive.org/web/20140716000000/http://magic.wizards.com/en/articles/archive/magic-online-2015-core-set-prerelease-and-release-events-2014-06-23#release)
+[***Magic 2015 Core Set* Release Events**](/en/articles/magiconline/2014/06-23-magic-online-2015-core-set-prerelease-and-release-events#release)
 
 What Is the *Magic Online* Weekly Announcements Blog?
 

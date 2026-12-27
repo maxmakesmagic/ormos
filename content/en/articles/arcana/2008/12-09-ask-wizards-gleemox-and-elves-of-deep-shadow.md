@@ -87,7 +87,7 @@ render_recovery:
 
 ![Gleemox](https://i.ormos.uk/3b/b8/3bb84adf71585e5977dd3b68de0472f8f1bacc8aa38ebeb86e9a261bd1b476bf.jpg)
 
-Astute observation! Gleemox is a **Magic Online**-only promo card that was given away a while back with our announcement of the Gleemax project. They were distributed on **Magic Online** by Gleemax himself, and all you had to do to get one was ask! He wasn't very picky about who he gave them to, he is after all just a brain in a jar (I hope he can't see this) so there are bunches floating around, but alas, they only exist on Magic Online. It doesn't show up in gatherer because it's not a real-world card. It's the same reason [1996 World Champion](https://web.archive.org/web/20081209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/magic/general/1996_World_Champion.jpg), [Shichifukujin Dragon](https://web.archive.org/web/20081209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/magic/general/Shichifukujin_Dragon.jpg), and [Library of Congress](https://web.archive.org/web/20081209000000/https://magic.wizards.com/en/articles/archive/coding-shadowmoor-2008-06-16) (also MTGO only) don't show up.
+Astute observation! Gleemox is a **Magic Online**-only promo card that was given away a while back with our announcement of the Gleemax project. They were distributed on **Magic Online** by Gleemax himself, and all you had to do to get one was ask! He wasn't very picky about who he gave them to, he is after all just a brain in a jar (I hope he can't see this) so there are bunches floating around, but alas, they only exist on Magic Online. It doesn't show up in gatherer because it's not a real-world card. It's the same reason [1996 World Champion](https://web.archive.org/web/20081209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/magic/general/1996_World_Champion.jpg), [Shichifukujin Dragon](https://web.archive.org/web/20081209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/magic/general/Shichifukujin_Dragon.jpg), and [Library of Congress](/en/articles/magiconline/2008/06-16-coding-shadowmoor) (also MTGO only) don't show up.
 
 Hope that helps!
 
@@ -98,7 +98,7 @@ Hope that helps!
 
 **A:** From **Monty Ashley**, **Magic** Web Team:
 
-It's been replaced as a daily activity with [This Week in Magic History](https://web.archive.org/web/20081209000000/https://magic.wizards.com/en/articles/archive/week-magic-history-november-30-december-5-2008-12-05). Essentially, You Make the Comic wasn't as much fun as we were hoping it would be, and not that many people were participating. The winner of the final week was Wollo, and here's his submission:
+It's been replaced as a daily activity with [This Week in Magic History](/en/articles/feature/2008/12-05-this-week-in-magic-history-november-30-december-5). Essentially, You Make the Comic wasn't as much fun as we were hoping it would be, and not that many people were participating. The winner of the final week was Wollo, and here's his submission:
 
 ![You Make the Comic -- No More!](https://i.ormos.uk/ba/19/ba192c850931741543992fd317e95ac3bcba55a0f212e7972c9cfb02934379cb.jpg)  
 **December 9, 2008**

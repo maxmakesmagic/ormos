@@ -61,7 +61,7 @@ archive_source:
   sha256: fdc93890d888d2096b660caa7d8463e22a8e95e62e7bd59ab1030eb1779b96fb
 render_recovery: []
 ---
-*   [**Pro Tour–San Juan Main Event Information**](https://web.archive.org/web/20100330000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-juan-artists-2010-03-25)
+*   [**Pro Tour–San Juan Main Event Information**](/en/articles/feature/2010/03-25-pro-toursan-juan-artists)
 
 Come one, come all to participate in four days of events open to the public. Starting Thursday with the Last-Chance Qualifier, there are tournaments, drafts, EDH, *Planechase* events, and open dueling all weekend. Pro Tour–San Juan will also play host to a few extra-special events, such as Massive Multiplayer **Magic**!, a Grand Melee, a Pro Tour–Amsterdam Qualifier, the $3,000 Draft Challenge, the WPN Championship, Two-Headed Giant Super Friday Night **Magic**, and the **Magic Online** Live Series Championship. Prizes include airfare and accomodations at Pro Tour–Amsterdam, iPads, premium foil sets of all Standard-legal cards, iPods, an Xbox 360 Elite gaming system, Power 9, and much more! 
 

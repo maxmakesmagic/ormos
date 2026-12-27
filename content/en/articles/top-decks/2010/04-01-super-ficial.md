@@ -166,7 +166,7 @@ How about from the other side of the table? What can the opponent infer from the
 
 I would guess that "slow" leveling is a good design / development decision, and that, like threshold or morph in faraway days, the best players (or at least the players who invest the most time and effort into the format) will be able to use mathematics and information to make better decisions past the basic economics of card advantage.
 
-Kargan Dragonlord is probably not the first leveler you have seen at this point. In fact, you can check the full *Rise of the Eldrazi* Visual Spoiler in the [Product Section](https://web.archive.org/web/20100401000000/https://magic.wizards.com/en/articles/archive/rise-eldrazi-product-section-2010-03-31) to see cards like Lighthouse Chronologist, Knight of Cliffhaven, and Guul Draz Assassin. It is probably worth walking through some of the things that set levelers apart visually (as well as in terms of mechanics), as they are going to be a new, different, and much-played part of the **Magic** landscape in the coming months and years.
+Kargan Dragonlord is probably not the first leveler you have seen at this point. In fact, you can check the full *Rise of the Eldrazi* Visual Spoiler in the [Product Section](/en/articles/feature/2010/03-31-rise-of-the-eldrazi-product-section) to see cards like Lighthouse Chronologist, Knight of Cliffhaven, and Guul Draz Assassin. It is probably worth walking through some of the things that set levelers apart visually (as well as in terms of mechanics), as they are going to be a new, different, and much-played part of the **Magic** landscape in the coming months and years.
 
 ![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/daily/td/td84_1.jpg)
 

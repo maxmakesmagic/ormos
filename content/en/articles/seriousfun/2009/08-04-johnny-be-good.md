@@ -85,7 +85,7 @@ Let me introduce you to the abstract entity of the hour, if you're not familiar.
 
 Now, the answer to that question might seem trivially obvious (*to have fun*, of course!), but there many possible answers falling into three broad answers personified by the three psychographics. Spike plays to prove something—in other words, to win. Timmy plays to experience something—putting us right back at "having fun"—and that makes him the patron saint of Serious Fun, as I argued in [The Timmy Manifesto](/en/articles/seriousfun/2009/03-10-the-timmy-manifesto). Johnny plays to express something—to pull off that crazy combo, to follow a theme as far as it can be followed, to do something nobody ever did before. That can make him a ton of fun to play with, but it can also lead to absurd antics when you'd really rather just play **Magic**.
 
-In [his article](https://web.archive.org/web/20090804000000/https://magic.wizards.com/en/articles/archive/designing-johnny-2009-08-03) this week, Mark talked about how the folks who make **Magic** keep Johnny happy. That is, of course, his beat; we're a little more concerned with the practical. Let's explore what Johnny looks like at the casual / multiplayer table.
+In [his article](/en/articles/makingmagic/2009/08-03-designing-for-johnny) this week, Mark talked about how the folks who make **Magic** keep Johnny happy. That is, of course, his beat; we're a little more concerned with the practical. Let's explore what Johnny looks like at the casual / multiplayer table.
 
 ### Vive la Différence
 

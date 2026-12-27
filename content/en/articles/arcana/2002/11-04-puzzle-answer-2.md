@@ -53,7 +53,7 @@ archive_source:
   sha256: fb486dfb37caf3059cbc44d1935e899ab6ddbcca6759682bae7c7d16a5698b94
 render_recovery: []
 ---
-Here is the solution to yesterday's [Magic: The Puzzling](https://web.archive.org/web/20021104000000/https://magic.wizards.com/en/articles/archive/magic-puzzling-2002-11-01), "Double Duty." The steps can be performed in a slightly different order, but the general idea is as follows:
+Here is the solution to yesterday's [Magic: The Puzzling](/en/articles/arcana/2002/11-01-magic-the-puzzling), "Double Duty." The steps can be performed in a slightly different order, but the general idea is as follows:
 
 1.  Tap the plains and two islands to add ![White mana](/assets/mana/white.svg)![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg) to your mana pool. One island is destroyed by [Blight](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blight), but that doesn't matter.
 2.  Play [Green Ward](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Ward) on Paul's [Bog Imp](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bog+Imp). Both [Web](https://web.archive.org/web/20021104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Web)s fall off the Imp.

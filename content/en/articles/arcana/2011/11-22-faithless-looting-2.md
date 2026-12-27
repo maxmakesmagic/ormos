@@ -61,7 +61,7 @@ archive_source:
   sha256: 269ef71a0fe5b3142ac27a20ad0c3bd157056c8ab2ab3b2ff2d1eb0030e34550
 render_recovery: []
 ---
-The first issue of [the new **Magic: The Gathering** comic book](https://web.archive.org/web/20111122000000/https://magic.wizards.com/en/articles/archive/comic-book-previews-2011-10-27) will hit stores, we're told, in January. But let's talk about the *second* issue. Because it's going to have *this* playable card:
+The first issue of [the new **Magic: The Gathering** comic book](/en/articles/arcana/2011/10-27-comic-book-previews) will hit stores, we're told, in January. But let's talk about the *second* issue. Because it's going to have *this* playable card:
 
 ![](https://i.ormos.uk/c9/39/c939b1fd2375dc662005668c6bfefa9ed4cd17aaed7b0caf590e453b7097d6dc.jpg)  
 

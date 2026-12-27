@@ -75,7 +75,7 @@ render_recovery: []
 
 [![](https://i.ormos.uk/e8/3d/e83d4395156dff9acf269d2e2045a75b5f4b7ef4d1f46084d45feb87f953d56c.jpg)](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93yokohama-qualifying-season-top-8-decklists)
 
-*   [Pro-Tour Yokohama Invitation List](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/articles/archive/2007-pro-tour%E2%80%93yokohama-2006-12-22)
+*   [Pro-Tour Yokohama Invitation List](/en/articles/feature/2006/12-22-2007-pro-touryokohama)
 
 ### Entry Fee
 

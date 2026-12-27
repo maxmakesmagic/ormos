@@ -133,7 +133,7 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 ![Bottle Gnomes](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
 
-**[Bottle Gnomes](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes)** – *Mirrodin* common. The blue liquid inside the [Bottle Gnomes](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) is called "lymph", at least in *Mirrodin*. [This arcana](https://web.archive.org/web/20090803000000/https://magic.wizards.com/en/articles/archive/sketches-bottle-gnomes-old-and-new-2003-10-08) speculates that the *Tempest* version may have involved some sort of Rath-based "proto-lymph".
+**[Bottle Gnomes](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes)** – *Mirrodin* common. The blue liquid inside the [Bottle Gnomes](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes) is called "lymph", at least in *Mirrodin*. [This arcana](/en/articles/arcana/2003/10-08-sketches-bottle-gnomes-old-and-new) speculates that the *Tempest* version may have involved some sort of Rath-based "proto-lymph".
 
 ![Spoils of the Vault](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spoils+of+the+Vault)
 

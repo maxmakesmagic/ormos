@@ -542,4 +542,4 @@ Aaron Larson wrote in with this interesting suggestion:
 
 > *“In your last article you wrote about the laments of a younger **Magic** Onliner that doesn't have access to a credit card. Well he can get a Visa gift card from almost any bank and use that for MTGO purchases - they work like a debit card only you put money on them when you buy it, and you don't have to be 18 to get one! Hope that helps!”*
 
-Join us next week as I recap my adventures at Grand Prix Richmond and announce whose decks made the first cut for my [Tombstone Stairwell Deckbuilding Challenge](https://web.archive.org/web/20060202000000/https://magic.wizards.com/en/articles/archive/kitchen-sink-2006-01-12)!
+Join us next week as I recap my adventures at Grand Prix Richmond and announce whose decks made the first cut for my [Tombstone Stairwell Deckbuilding Challenge](/en/articles/intotheaether/2006/01-12-the-kitchen-sink)!

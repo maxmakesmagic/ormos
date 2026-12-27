@@ -122,7 +122,7 @@ Deep within the Krosan Forest, the final showdown for the Mirari will begin. Not
 ### *Judgment* Feature Articles
 
 *   ![](https://i.ormos.uk/ab/20/ab20f423ede1a1fa2bc6690181257ff6f8be31aa4bd6e6c4d27e1f3f853714f8.jpg)Author Will McDermott offers a look into the making of the Odyssey Cycle storyline in **Caught in the Mirari's Wake**.
-*   [**Part 1**](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20)
-*   [**Part 2**](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-2-2002-05-27)
-*   [**Part 3**](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-3-2002-06-03)
-*   [**Part 4**](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-4-2002-06-10)
+*   [**Part 1**](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1)
+*   [**Part 2**](/en/articles/feature/2002/05-27-caught-in-the-miraris-wake-part-2)
+*   [**Part 3**](/en/articles/feature/2002/06-03-caught-in-the-miraris-wake-part-3)
+*   [**Part 4**](/en/articles/feature/2002/06-10-caught-in-the-miraris-wake-part-4)

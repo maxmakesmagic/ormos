@@ -78,7 +78,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Leviathans are cool, no doubt. One dictionary says that Leviathans are “the largest and most massive things of its kind”. In [last week’s poll](https://web.archive.org/web/20040218000000/https://magic.wizards.com/en/articles/archive/breaking-flamebreak-2004-02-11), I asked for everyone to vote on which card you’d like me to look at. You guys went with the big one:
+Leviathans are cool, no doubt. One dictionary says that Leviathans are “the largest and most massive things of its kind”. In [last week’s poll](/en/articles/singlecardstrategies/2004/02-11-breaking-flamebreak), I asked for everyone to vote on which card you’d like me to look at. You guys went with the big one:
 
 ![Eater of Days](https://i.ormos.uk/e1/71/e1711eaa7c435206c809fe2655e14d25653b581f949d72c1d22731d59b4a65b1.jpg)
 

@@ -71,7 +71,7 @@ archive_source:
   sha256: ddcf47c7e05edf21cc8ed0913b374487be8607c6e97eb289c0d032846dffeaab
 render_recovery: []
 ---
-Three months ago, we announced the [Fantasy Pro Tour for Pro Tour *Dark Ascension*](https://web.archive.org/web/20120503000000/https://magic.wizards.com/en/articles/archive/fantasy-pro-tour-2012-02-08). The format was Standard, and the winning set of cards was this:
+Three months ago, we announced the [Fantasy Pro Tour for Pro Tour *Dark Ascension*](/en/articles/arcana/2012/02-08-fantasy-pro-tour). The format was Standard, and the winning set of cards was this:
 
 > [Garruk, Primal Hunter](https://web.archive.org/web/20120503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk%2C+Primal+Hunter)  
 > [Primeval Titan](https://web.archive.org/web/20120503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan)  

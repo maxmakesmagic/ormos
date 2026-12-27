@@ -128,7 +128,7 @@ Masashi Oiso, 2-1
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20211128115532/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93kitakyushu-event-information-2009-09-14) : Fact Sheet
+    [Info](/en/articles/feature/2009/09-14-grand-prixkitakyushu-event-information) : Fact Sheet
 
 ## INFORMATION
 

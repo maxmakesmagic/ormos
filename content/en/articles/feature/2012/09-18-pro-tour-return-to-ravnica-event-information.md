@@ -78,7 +78,7 @@ render_recovery:
 
 The third Pro Tour of 2012 comes to the home of **Magic: The Gathering** in Seattle and features the debut of the [new *Return to Ravnica*](https://web.archive.org/web/20120918000000/https://magic.wizards.com/en/node/703956) set on the premier-play stage. The top players from around the world will be in Seattle to battle for fame, glory, and cash prizes in the Modern Constructed and *Return to Ravnica* Booster Draft formats. Tune in for the three-day live webcast starting Friday morning for complete access to the Pro Tour: live match coverage, deck techs, the Pro Tour Hall of Fame Class of 2012 induction ceremony, behind-the-scenes interviews with R&D members, and much more!
 
-*   [Pro Tour *Return to Ravnica* Invitation List](https://web.archive.org/web/20120918000000/https://magic.wizards.com/en/articles/archive/invitation-list-pro-tour-return-ravnica-2012-2012-05-24)
+*   [Pro Tour *Return to Ravnica* Invitation List](/en/articles/feature/2012/05-24-invitation-list-for-pro-tour-return-to-ravnica-2012)
 *   [Where to buy **Magic: The Gathering** in Seattle](https://web.archive.org/web/20120918000000/http://locator.wizards.com/#brand=magic&a=search&p=Seattle,+WA&c=47.6062095,-122.3320708&et=DDEN)
 *   [How to Earn a Pro Tour Invitation](https://web.archive.org/web/20120918000000/https://magic.wizards.com/en/node/640746)
 

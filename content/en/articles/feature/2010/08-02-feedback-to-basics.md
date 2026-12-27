@@ -145,7 +145,7 @@ If you don't have the stamina for letter or message board writing, the next way 
 
 @[**maro254**](http://www.twitter.com/maro254)
 
-This is me. I'll go for days at a time without saying anything and then some days I'll tweet up a storm. I tend to make a lot of cryptic tweets as what I'm working on is so far ahead (16+ months). I also sound off on issues that bug me. (I don't exactly hide when something annoys me.) I also use my Twitter account for my articles when I need some kind of input (My recent two-parter "Know How"—[Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) / [Part 2](https://web.archive.org/web/20100802000000/https://magic.wizards.com/en/articles/archive/making-memories-2010-08-09)—for example, took questions directly from my Twitter feed. )
+This is me. I'll go for days at a time without saying anything and then some days I'll tweet up a storm. I tend to make a lot of cryptic tweets as what I'm working on is so far ahead (16+ months). I also sound off on issues that bug me. (I don't exactly hide when something annoys me.) I also use my Twitter account for my articles when I need some kind of input (My recent two-parter "Know How"—[Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) / [Part 2](/en/articles/feature/2010/08-09-making-memories)—for example, took questions directly from my Twitter feed. )
 
 Like my mail, I read all of my tweets. People often ask me questions and if it's something that I can be public about and I think people are interested to hear I'll often answer. From time to time, I will also throw impromptu question and answer sessions most often on Friday when I work at home on my columns.
 
@@ -219,7 +219,7 @@ This is Lee's other Twitter account, one where he has chosen to put up actual qu
 
 @[**alexisjanson**](http://www.twitter.com/alexisjanson)
 
-This is Alexis Janson, winner of the [Great Designer Search](https://web.archive.org/web/20100802000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31). Alexis programs **Magic Online** by day but is a frequent contributor to **Magic** design teams (by night—okay, not actually by night but it sounds like a good plot for a direct to DVD movie).
+This is Alexis Janson, winner of the [Great Designer Search](/en/articles/greatdesignersearch/2006/10-31-the-great-designer-search). Alexis programs **Magic Online** by day but is a frequent contributor to **Magic** design teams (by night—okay, not actually by night but it sounds like a good plot for a direct to DVD movie).
 
 ![](https://i.ormos.uk/f3/5c/f35c89497ac7cd50da12e9ef9a8ed19a193662256fd1ed42f41d8cad9a7e9ec8.jpg)
 
@@ -229,7 +229,7 @@ This is Kelly Digges, **magicthegathering.com** editor-in-chief.
 
 ![](https://i.ormos.uk/47/39/4739ed65ff81cc49571ffe1d8fdac33ba77b5ff71054b3d6fec1d1c150bbf115.jpg)
 
-@[**mtgonline**](https://web.archive.org/web/20100802000000/https://magic.wizards.com/en/articles/archive/coming-soon-magic-online-2009-08-25)
+@[**mtgonline**](/en/articles/magiconline/2009/08-25-coming-soon-to-magic-online)
 
 This is the official **Magic Online** Twitter feed run by Worth Wollpert.
 

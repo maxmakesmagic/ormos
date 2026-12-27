@@ -80,7 +80,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"The art in question is the Champions Elemental Token, illustrated by Kev Walker. Jen Page, new media designer, created the graphic design of the Gatherer. She is also responsible for wallpaper downloads, screensavers, weekly banners (theme weeks, etc), and the graphic design of magicthegathering.com. On occastion she has time for aiding with article images, such as [giant blue wizard penguins](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa117), [April Fool's gag graphics](https://web.archive.org/web/20040901000000/https://magic.wizards.com/en/articles/archive/artist-easter-eggs-2004-04-01), and a nice [brain in a jar](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr113). In her own words, 'One thing I love about my job is that I never know what the **Magic** team will ask of me next.'"
+"The art in question is the Champions Elemental Token, illustrated by Kev Walker. Jen Page, new media designer, created the graphic design of the Gatherer. She is also responsible for wallpaper downloads, screensavers, weekly banners (theme weeks, etc), and the graphic design of magicthegathering.com. On occastion she has time for aiding with article images, such as [giant blue wizard penguins](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa117), [April Fool's gag graphics](/en/articles/arcana/2004/04-01-artist-easter-eggs), and a nice [brain in a jar](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr113). In her own words, 'One thing I love about my job is that I never know what the **Magic** team will ask of me next.'"
 
   
 
@@ -130,7 +130,7 @@ render_recovery: []
 
 "Hello Chris,
 
-"Thank you for your question. The answer is 'yes'; the [textless Terror spells](https://web.archive.org/web/20040901000000/https://magic.wizards.com/en/articles/archive/new-promo-terror-2004-09-13) sent out in the latest [Magic Player Rewards](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rewards/welcome) mailing are DCI-tournament legal. (We hope you like them!)
+"Thank you for your question. The answer is 'yes'; the [textless Terror spells](/en/articles/arcana/2004/09-13-new-promo-terror-2) sent out in the latest [Magic Player Rewards](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rewards/welcome) mailing are DCI-tournament legal. (We hope you like them!)
 
 "We decided not clarify this question in the September 2004 version of the [Magic: the Gathering DCI Floor Rules](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/utr/intro) as doing so might have spoiled the surprise. The January 2005 update of the **Magic** Floor Rules (Section 102 - Authorized cards) will make it clear that these cards are tournament legal.
 

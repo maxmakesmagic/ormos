@@ -67,11 +67,11 @@ render_recovery:
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td>&#10;		</tr><tr><td></td>&#10;		</tr></tbody></table>
 
-*   [North America](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/pro-tour-austin-2009-qualifiers-2009-04-09)
+*   [North America](/en/articles/feature/2009/04-09-pro-tour-austin-2009-qualifiers)
 *   [Latin America](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/pro-tour-austin-2009-qualifiers-2009-05-14)
-*   [Asia](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/pro-tour-austin-2009-qualifiers-2009-04-16)
+*   [Asia](/en/articles/feature/2009/04-16-pro-tour-austin-2009-qualifiers)
 *   [Japan](https://web.archive.org/web/20220627003110/https://magic.wizards.com/en/node/640066)
-*   [Europe](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/pro-tour-austin-2009-qualifiers-2009-05-20)
+*   [Europe](/en/articles/feature/2009/05-20-pro-tour-austin-2009-qualifiers)
 *   [Australia and New Zealand](/en/articles/feature/2009/04-21-pro-tour-austin-2009-qualifiers)
 *   [Pro Tour–Austin Invitation List](/en/articles/feature/2009/04-13-pro-touraustin-2009)
 

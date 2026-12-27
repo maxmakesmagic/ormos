@@ -65,7 +65,7 @@ In Japan, Wizards distributes provides extra prize support for "**Magic** Premie
 
 ![](https://i.ormos.uk/8f/6f/8f6ff9806d85a1b97550042697810b24d43d4020f50fb9a0b19fcaffe69fe6f5.jpg)  
 
-If this all seems somehow familiar, you either knew it already or you remember [this Arcana from three years ago](https://web.archive.org/web/20120312000000/http://magic.wizards.com/en/articles/archive/japanese-mps-lands-2009-01-12), which showed the prize support that was being used at the time. Now, however, they're using these!
+If this all seems somehow familiar, you either knew it already or you remember [this Arcana from three years ago](/en/articles/arcana/2009/01-12-japanese-mps-lands-2), which showed the prize support that was being used at the time. Now, however, they're using these!
 
 ![](https://i.ormos.uk/15/b9/15b9c3639bfe698dee7fa2ccbecae1ce297f8823d631f89d842a41ab49523c57.jpg)  
 ![](https://i.ormos.uk/93/d5/93d53b8e70fb0a452c838b42681f404b6ea393aec757a1a42d75a996cf0e7714.jpg)  

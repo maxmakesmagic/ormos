@@ -199,7 +199,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20090221000000/https://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93rotterdam-planeswalkers-challenges-2009-01-14)
+    [Info](/en/articles/feature/2009/01-14-grand-prixrotterdam-planeswalkers-challenges)
 
     Fact Sheet
 

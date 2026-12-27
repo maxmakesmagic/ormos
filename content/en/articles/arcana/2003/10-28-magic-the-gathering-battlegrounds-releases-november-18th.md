@@ -63,7 +63,7 @@ render_recovery: []
 ---
 **Magic: The Gathering - Battlegrounds.**
 
-*   It is mentioned in a past [Magic Arcana](https://web.archive.org/web/20031028000000/https://magic.wizards.com/en/articles/archive/magic-gathering-battlegrounds-2003-05-16).
+*   It is mentioned in a past [Magic Arcana](/en/articles/arcana/2003/05-16-magic-the-gathering-battlegrounds).
 
 *   It is an action/strategy game for your Xbox or PC set in the world of **Magic: The Gathering**.
 

@@ -61,6 +61,6 @@ In that set, Teferi was depicted with a characteristic robe, headdress and staff
 [Teferi's Care](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%2527s%2BCare)  
 [Teferi's Moat](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%2527s%2BMoat)
 
-Note how Teferi holds back those bad guys above. Can you tell what group that's supposed to be across the moat? Here's a [hint](https://web.archive.org/web/20041215000000/https://magic.wizards.com/en/articles/archive/symbol-phyrexia-2004-02-16).
+Note how Teferi holds back those bad guys above. Can you tell what group that's supposed to be across the moat? Here's a [hint](/en/articles/arcana/2004/02-16-the-symbol-of-phyrexia-2).
 
 You can also see Teferi on [Disrupt](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupt) and [Teferi's Response](https://web.archive.org/web/20041215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Response), among others. (Teferi also made a [Teferi's Puzzle Box](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%2527s%2BPuzzle%2BBox) once. Look, a Puzzle Week tie-in!)

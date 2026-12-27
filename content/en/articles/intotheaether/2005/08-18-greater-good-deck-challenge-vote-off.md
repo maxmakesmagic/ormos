@@ -60,7 +60,7 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
-I was originally going to post five decks this week, and five decks next week for you to vote on for the [Greater Good Deck Challenge](https://web.archive.org/web/20050818000000/https://magic.wizards.com/en/articles/archive/randyb-reveals-more-mirage-2005-08-04), but next week we've got something else going on, so we're showcasing all ten semi-finalist decks for you to vote on right here, right now. It was tough, with ultimately over 150 decklists to pour over. I managed to cull it down to about 30 decks and from there it was excruciatingly difficult to pare it down to 10. There are a lot of clever deckbuilders out there, and if yours wasn't selected, don't worry: you could very well have been close and we may do this again not too long down the road if the readers want it back.
+I was originally going to post five decks this week, and five decks next week for you to vote on for the [Greater Good Deck Challenge](/en/articles/intotheaether/2005/08-04-randyb-reveals-more-on-mirage), but next week we've got something else going on, so we're showcasing all ten semi-finalist decks for you to vote on right here, right now. It was tough, with ultimately over 150 decklists to pour over. I managed to cull it down to about 30 decks and from there it was excruciatingly difficult to pare it down to 10. There are a lot of clever deckbuilders out there, and if yours wasn't selected, don't worry: you could very well have been close and we may do this again not too long down the road if the readers want it back.
 
 <section class="archive-deck" data-deck id="deck__the_greatest_succession_by_xepel">
 <h2>Deck #1: The Greatest Succession, by Xepel</h2>

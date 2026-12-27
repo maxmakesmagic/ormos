@@ -170,7 +170,7 @@ Follow live streaming video coverage of Grand Prix–Oakland at ggslive.com with
     [Info](/de/events/2010/gpoak10/grand-prixoakland-day-1-player-list): Day 1 Player List
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20220630050523/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93oakland-event-information-2010-01-06): Fact Sheet
+    [Info](/en/articles/feature/2010/01-06-grand-prixoakland-event-information): Fact Sheet
 
 ## INFORMATION
 

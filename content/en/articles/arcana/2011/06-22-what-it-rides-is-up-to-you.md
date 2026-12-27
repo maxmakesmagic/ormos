@@ -69,7 +69,7 @@ archive_source:
   sha256: 8911b60812427673bd928ebac6c406e75c2c0cac4374a4f6ee0b614219522835
 render_recovery: []
 ---
-Have you seen [Scythe Specter](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Specter) from the ***Magic: the Gathering** Commander* [Devour for Power](https://web.archive.org/web/20110622000000/https://magic.wizards.com/en/articles/archive/magic-gathering-commander-decklists-2011-06-14) deck? No? Take a look:
+Have you seen [Scythe Specter](https://web.archive.org/web/20110622000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scythe+Specter) from the ***Magic: the Gathering** Commander* [Devour for Power](/en/articles/arcana/2011/06-14-magic-the-gathering-commander-decklists) deck? No? Take a look:
 
 ![Scythe Specter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scythe+Specter)
 

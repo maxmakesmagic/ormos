@@ -173,10 +173,10 @@ As a final note, here's the reference to all the main jokes we ran on April 1st,
 **Mark Rosewater's [Ach! Hans, run! It's *Unhinged!*](/en/articles/feature/2004/04-01-ach-hans-run-its-unhinged)**  
 *Unhinged* is real. The main "joke" on the April 1st edition was that everything else on the site was fake that day, but the *Unhinged* announcement was genuine. You can read more about this in Mark's article [*Unhinged* or No?](/en/articles/makingmagic/2004/04-05-unhinged-or-no)
 
-**Mark Gottlieb's [Peeking in the Black Box](https://web.archive.org/web/20040405000000/https://magic.wizards.com/en/articles/archive/peeking-black-box-2004-04-01)**  
+**Mark Gottlieb's [Peeking in the Black Box](/en/articles/houseofcards/2004/04-01-peeking-in-the-black-box)**  
  None of the three central cards in this article ever actually existed. [Mind Theft](https://web.archive.org/web/20040405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Theft), [Curse of Nazir](https://web.archive.org/web/20040405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curse+of+Nazir), and [Teferi's Domain](https://web.archive.org/web/20040405000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Domain) were all fabricated just for this article.
 
-**Alex Shvartsman's [Weekend Doubleheader](https://web.archive.org/web/20040405000000/https://magic.wizards.com/en/articles/archive/weekend-doubleheader-2004-04-01)**  
+**Alex Shvartsman's [Weekend Doubleheader](/en/articles/weekinreview/2004/04-01-weekend-doubleheader)**  
  Nearly everything in this article was made up. Mike Turian and Stefan Jedlicka did indeed win their respective Grand Prix events from that weekend, but you may notice something odd about Mike Turian's decklist in this article. Also, the picture of the guy with the trophy is actually **Magic**'s first World Champion, Zak Dolan. Everything else in this article should be treated as suspect to say the least.
 
 **[Card of the Day](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0404)**  
@@ -185,7 +185,7 @@ As a final note, here's the reference to all the main jokes we ran on April 1st,
 **[Ask Wizards](https://web.archive.org/web/20040405000000/https://magic.wizards.com/en/articles/archive/ask-wizards-april-2005-2005-04-01)**  
  This was completely made up for April Fool's day. **Magic** is not changing its name or re-releasing earlier sets.
 
-**[Magic Arcana](https://web.archive.org/web/20040405000000/https://magic.wizards.com/en/articles/archive/artist-easter-eggs-2004-04-01)**  
+**[Magic Arcana](/en/articles/arcana/2004/04-01-artist-easter-eggs)**  
  None of the Easter Eggs shown are real, they were all faked just for this article.
 
 \- *Scott Johns*  

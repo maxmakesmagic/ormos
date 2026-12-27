@@ -111,7 +111,7 @@ And now for the articles:
 *   "[Planeswalker's Guide to *Born of the Gods*](/en/articles/feature/2014/01-08-planeswalkers-guide-to-born-of-the-gods)"—With background information on Kiora (and five more gods of Theros).
 *   "[Developing a Planeswalker](/en/articles/latestdevelopments/2014/01-10-developing-a-planeswalker)"—Where Sam Stoddard explains how development arrived at Kiora's numbers.
 *   "[*Born of the Gods* Tokens](https://web.archive.org/web/20140312000000/https://magic.wizards.com/en/node/651401)"—Including the two kinds of tokens Kiora makes: Kraken and emblem.
-*   "[*Born of the Gods* Foil Underprints](https://web.archive.org/web/20140312000000/https://magic.wizards.com/en/articles/archive/born-gods-foil-underprints-2014-02-11)"—One of which is, of course, Kiora!
+*   "[*Born of the Gods* Foil Underprints](/en/articles/arcana/2014/02-11-born-of-the-gods-foil-underprints-2)"—One of which is, of course, Kiora!
 *   "[Kiora's Followers](/en/articles/magic-story/2014/02-13-kioras-followers)"—Kelly Digges's Uncharted Realms story about Kiora's arrival on Theros.
 
 And the cards that feature Kiora in some way, including the Game Day promo version of Kiora's Follower:

@@ -85,7 +85,7 @@ The first free creature was the humble [Ornithopter](https://web.archive.org/web
 
   
 
-[Ornithopter](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) went through a number of different looks, but we [already covered that](https://web.archive.org/web/20101118000000/http://magic.wizards.com/en/articles/archive/ornithopters-2010-05-06). The important thing today is that ![0 generic mana](/assets/mana/colorless0.svg) could get you a 0/2 flyer.
+[Ornithopter](https://web.archive.org/web/20101118000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) went through a number of different looks, but we [already covered that](/en/articles/arcana/2010/05-06-ornithopters). The important thing today is that ![0 generic mana](/assets/mana/colorless0.svg) could get you a 0/2 flyer.
 
 ### *Legends*
 

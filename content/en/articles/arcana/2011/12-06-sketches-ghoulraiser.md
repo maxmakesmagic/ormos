@@ -75,7 +75,7 @@ Welcome back to another edition of Sketches! Today we're looking at a card from 
 
 ### Artist Portfolio
 
-[Steve Prescott](https://web.archive.org/web/20111206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Steve+Prescott%22%5D) has illustrated 85 **Magic** cards. He shows up in Arcana a lot, and we've highlighted his sketches for [Stonehewer Giant](/en/articles/arcana/2008/01-28-morningtide-sketches), [Enlisted Wurm](https://web.archive.org/web/20111206000000/https://magic.wizards.com/en/articles/archive/sketches-enlisted-wurm-2009-06-08), [Fauna Shaman](https://web.archive.org/web/20111206000000/https://magic.wizards.com/en/articles/archive/sketches-fauna-shaman-2010-08-30), and [Parallel Lives](https://web.archive.org/web/20111206000000/https://magic.wizards.com/en/articles/archive/sketches-parallel-lives-2011-09-20). And maybe others!
+[Steve Prescott](https://web.archive.org/web/20111206000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Steve+Prescott%22%5D) has illustrated 85 **Magic** cards. He shows up in Arcana a lot, and we've highlighted his sketches for [Stonehewer Giant](/en/articles/arcana/2008/01-28-morningtide-sketches), [Enlisted Wurm](/en/articles/arcana/2009/06-08-sketches-enlisted-wurm), [Fauna Shaman](/en/articles/arcana/2010/08-30-sketches-fauna-shaman), and [Parallel Lives](/en/articles/arcana/2011/09-20-sketches-parallel-lives). And maybe others!
 
 ### Art Description
 

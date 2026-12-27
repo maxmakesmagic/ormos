@@ -77,7 +77,7 @@ archive_source:
   sha256: acfdbb6de78560cfd90dde6fe78633e0a326a396c083e67acfa40a7f5bbd44b4
 render_recovery: []
 ---
-*This is Part 3 of the Mental **Magic** series. – **[PART 1](/en/articles/feature/2003/02-11-mental-magic-the-beginning)** – **[PART 2](https://web.archive.org/web/20030401000000/https://magic.wizards.com/en/articles/archive/mental-magic-basic-strategy-2003-02-19)***
+*This is Part 3 of the Mental **Magic** series. – **[PART 1](/en/articles/feature/2003/02-11-mental-magic-the-beginning)** – **[PART 2](/en/articles/feature/2003/02-19-mental-magic-basic-strategy)***
 
 Last time, I promised you that before I went into our next exploration of the intricacies of Mental **Magic**, I would address some questions and concerns from both email and the message boards. Many of the questions are similar, so I thought that this forum would be a good place to answer them.
 

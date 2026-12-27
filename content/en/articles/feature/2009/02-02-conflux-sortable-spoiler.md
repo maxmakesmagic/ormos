@@ -65,7 +65,7 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Conflux* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
 
-**[Launch the *Conflux* card list](https://web.archive.org/web/20090202000000/https://magic.wizards.com/en/articles/archive/conflux-sortable-spoiler-2009-01-29)** 
+**[Launch the *Conflux* card list](/en/articles/feature/2009/01-29-conflux-sortable-spoiler)** 
 
 **[Launch the *Conflux* Visual Spoiler](https://web.archive.org/web/20090202000000/https://magic.wizards.com/en/node/651376)** 
 

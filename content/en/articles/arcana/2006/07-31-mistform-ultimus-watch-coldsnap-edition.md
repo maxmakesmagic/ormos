@@ -65,7 +65,7 @@ render_recovery: []
 
 Welcome again to Mistform Ultimus Watch! In this recurring sub-feature of Magic Arcana we keep track of everybody's favorite bane of trivia to see what creature types it has gained and/or lost.
 
-Last time we checked in with the Ultimus [after the release of Ravnica](https://web.archive.org/web/20060731000000/https://magic.wizards.com/en/articles/archive/mistform-ultimus-watch-ravnica-edition-2006-01-05), just before *Guildpact* previews were getting ready to kick off. Since then *Guildpact*, *Dissension*, and *Coldsnap* have all joined the mix. On top of all that, *Visions* was released on ***Magic** Online* in April, which also brought some changes. So, since we last checked in, the Ultimus has also become a Construct, a Cyclops, a Nephilim, a Weird, and, at long last, a Juggernaut! (Thanks [Gruul War Plow](https://web.archive.org/web/20060731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+War+Plow)!) 
+Last time we checked in with the Ultimus [after the release of Ravnica](/en/articles/arcana/2006/01-05-mistform-ultimus-watch-ravnica-edition), just before *Guildpact* previews were getting ready to kick off. Since then *Guildpact*, *Dissension*, and *Coldsnap* have all joined the mix. On top of all that, *Visions* was released on ***Magic** Online* in April, which also brought some changes. So, since we last checked in, the Ultimus has also become a Construct, a Cyclops, a Nephilim, a Weird, and, at long last, a Juggernaut! (Thanks [Gruul War Plow](https://web.archive.org/web/20060731000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gruul+War+Plow)!) 
 
 While picking those types up, the Ultimus lost the following:
 

@@ -103,7 +103,7 @@ We're thrilled to be making these adjustments to the **Magic** launch cycle and 
 
 ### Return to the Cube
 
-In my article [on the **Magic Online** Cube](https://web.archive.org/web/20120430000000/https://magic.wizards.com/en/articles/archive/magic-online-cubed-2012-04-05), I compared the format to an exotic species of tropical fish being introduced into the **Magic Online** aquarium—one we wanted to monitor carefully before making any decisions about its future in the tank. Now that we've had the opportunity to watch it swim for a bit, I can elaborate on our plans for the **Magic Online** Cube, the return of which we [announced last week](/en/articles/magiconline/2012/04-24-the-magic-online-cube-returns).
+In my article [on the **Magic Online** Cube](/en/articles/magiconline/2012/04-05-magic-online-cubed), I compared the format to an exotic species of tropical fish being introduced into the **Magic Online** aquarium—one we wanted to monitor carefully before making any decisions about its future in the tank. Now that we've had the opportunity to watch it swim for a bit, I can elaborate on our plans for the **Magic Online** Cube, the return of which we [announced last week](/en/articles/magiconline/2012/04-24-the-magic-online-cube-returns).
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature193a_gri.jpg)
 

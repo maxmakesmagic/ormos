@@ -73,7 +73,7 @@ The ***Magic** 2014 Core Set* features 249 black-bordered cards, including rando
 **Number of Cards:** 249  
 **Twitter Hashtag:** [#MTGM14](https://twitter.com/#!/search/realtime/%23mtgm14)
 
-**[Complete ***Magic** 2014 Core Set* Credits](https://web.archive.org/web/20130128000000/https://magic.wizards.com/en/articles/archive/magic-2014-core-set-credits-2013-05-20)** 
+**[Complete ***Magic** 2014 Core Set* Credits](/en/articles/feature/2013/05-20-magic-2014-core-set-credits)** 
 
 *   [***Magic** 2014* FAQ](https://web.archive.org/web/20130128000000/https://magic.wizards.com/en/node/634626) (or download [as DOC](https://web.archive.org/web/20130128000000/http://media.wizards.com/images/magic/tcg/products/m14/EN_MTGM14_FAQ.doc))
 

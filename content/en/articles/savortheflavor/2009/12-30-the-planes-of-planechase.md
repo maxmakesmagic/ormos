@@ -424,7 +424,7 @@ At last we come to Zendikar, a vibrant new world to explore. As *Zendikar* previ
 ![](https://i.ormos.uk/fb/eb/fbeb72c92ff6387ba894cd3f0baf8b1350f4841ce71ba073fa1acedc6fee9e1f.jpg)*Art by Vincent Proce*  
   
 
-What's this? A forty-first plane card, representing another glimpse of Zendikar, with art by one of *Zendikar's* concept artists? It's true—but Tazeem is not available in any of the *Planechase* decks themselves. It's a [promo card](https://web.archive.org/web/20091230000000/https://magic.wizards.com/en/articles/archive/planechase-release-promo-2009-09-01) available at the *Planechase* release events this weekend, September 4-6, 2009.
+What's this? A forty-first plane card, representing another glimpse of Zendikar, with art by one of *Zendikar's* concept artists? It's true—but Tazeem is not available in any of the *Planechase* decks themselves. It's a [promo card](/en/articles/arcana/2009/09-01-planechase-release-promo-2) available at the *Planechase* release events this weekend, September 4-6, 2009.
 
 ![](https://i.ormos.uk/dc/56/dc56962d4731e2292749012b85dc04fd8353abe34ce12bef13deaf3da6db645a.jpg)  
 

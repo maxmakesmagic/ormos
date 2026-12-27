@@ -111,7 +111,7 @@ To learn more, go to the [*Future Sight* book product page.](https://web.archive
 
 #### Cardlists
 
-*   [*Future Sight* Sortable Spoiler](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/future-sight-sortable-spoiler-2007-04-23)
+*   [*Future Sight* Sortable Spoiler](/en/articles/feature/2007/04-23-future-sight-sortable-spoiler-2)
 
 #### Downloadable Rules Primers
 
@@ -130,20 +130,20 @@ To learn more, go to the [*Future Sight* book product page.](https://web.archive
 ### Information So Far
 
 *   [*Future Sight* minisite](http://www.playfuturesight.com/)
-*   [Arcana announcing *Future Sight*](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/flavor-text-guild-popularity-2012-11-06)
+*   [Arcana announcing *Future Sight*](/en/articles/arcana/2012/11-06-flavor-text-guild-popularity)
 *   [Arcana revealing *Future Sight* logo and symbol](/en/articles/arcana/2007/02-14-logo-and-symbol)
-*   [Arcana revealing *Future Sight* product shots](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/future-sight-product-shots-2007-02-27)
-*   [Arcana revealing *Future Sight* theme decks](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/future-sight-theme-decks-2007-04-02)
-*   ["Back to the *Future Sight*" (previewing Venser, Shaper Savant)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/back-future-sight-2007-04-09)
+*   [Arcana revealing *Future Sight* product shots](/en/articles/arcana/2007/02-27-future-sight-product-shots)
+*   [Arcana revealing *Future Sight* theme decks](/en/articles/arcana/2007/04-02-future-sight-theme-decks-2)
+*   ["Back to the *Future Sight*" (previewing Venser, Shaper Savant)](/en/articles/feature/2007/04-09-back-to-the-future-sight)
 *   ["The Future Is Now, Part 1" (previewing Fleshwrither)](/en/articles/makingmagic/2007/04-09-the-future-is-now-part-i)
 *   ["Year of the Cat" (previewing Seht's Tiger)](/en/articles/seriousfun/2007/04-10-year-of-the-cat)
 *   ["Free-Spell Necro(mancy)" (previewing Spellweaver Volute)](/en/articles/feature/2007/04-11-free-spell-necro-mancy)
-*   ["Actually, All that Glitters Really Is Gold!" (previewing Glittering Wish)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/actually-all-glitters-really-gold-2007-04-12)
-*   ["The Life of the Party" (previewing Magus of the Vineyard)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/life-party-2007-04-12)
+*   ["Actually, All that Glitters Really Is Gold!" (previewing Glittering Wish)](/en/articles/swimmingwithsharks/2007/04-12-actually-all-that-glitters-really-is-gold)
+*   ["The Life of the Party" (previewing Magus of the Vineyard)](/en/articles/savortheflavor/2007/04-12-the-life-of-the-party)
 *   ["Grandeur, No Illusion" (previewing Tarox Bladewing)](/en/articles/latestdevelopments/2007/04-13-grandeur-no-illusion)
-*   ["*Future Sight* Prerelease Primer" (previewing Judge Unworthy)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/future-sight-prerelease-primer-2007-04-16)
+*   ["*Future Sight* Prerelease Primer" (previewing Judge Unworthy)](/en/articles/feature/2007/04-16-future-sight-prerelease-primer)
 *   ["The Future Is Now, Part II" (previewing Gathan Raiders)](/en/articles/makingmagic/2007/04-16-the-future-is-now-part-ii)
 *   ["From the Heart" (previewing Heartwood Storyteller)](/en/articles/seriousfun/2007/04-17-from-the-heart)
-*   ["Gibber Jabber" (previewing Gibbering Descent)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/gibber-jabber-2007-04-18)
-*   ["Okay, I'll Pay! On Second Thought..." (previewing Pact of Negation)](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/okay-ill-pay-second-thought-2007-04-19)
+*   ["Gibber Jabber" (previewing Gibbering Descent)](/en/articles/houseofcards/2007/04-18-gibber-jabber)
+*   ["Okay, I'll Pay! On Second Thought..." (previewing Pact of Negation)](/en/articles/swimmingwithsharks/2007/04-19-okay-ill-pay-on-second-thought)
 *   ["When a Cycle Isn't a Cycle" (previewing River of Tears)](/en/articles/latestdevelopments/2007/04-20-when-a-cycle-isnt-a-cycle)

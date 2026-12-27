@@ -92,7 +92,7 @@ A. You can purchase *Duels of the Planeswalkers 2013* from the Xbox LIVE® Marke
 
 Q. In which countries can I purchase *Duels of the Planeswalkers 2013*?
 
-A. On PC/Steam® and iPad, Duels of the Planeswalkers is being made available worldwide. [Click here for the complete list of countries for Xbox LIVE® Arcade and PlayStation® Network.](https://web.archive.org/web/20120619000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-2013-country-list-2012-06-19)
+A. On PC/Steam® and iPad, Duels of the Planeswalkers is being made available worldwide. [Click here for the complete list of countries for Xbox LIVE® Arcade and PlayStation® Network.](/en/articles/feature/2012/06-19-duels-of-the-planeswalkers-2013-country-list)
 
 Q. How much does *Duels of the Planeswalkers* *2013* cost? 
 

@@ -95,7 +95,7 @@ render_recovery: []
 
 ![Knucklebone Witch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knucklebone+Witch)
 
-**[Knucklebone Witch](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knucklebone+Witch)** – *Lorwyn* rare. The art for [Knucklebone Witch](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knucklebone+Witch) can be seen, in all its creepy glory, in [this arcana](https://web.archive.org/web/20100801000000/https://magic.wizards.com/en/articles/archive/when-art-arrives-2008-12-31), which shows what the Creative department looks like when a lot of original art comes in at once.
+**[Knucklebone Witch](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knucklebone+Witch)** – *Lorwyn* rare. The art for [Knucklebone Witch](https://web.archive.org/web/20100801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knucklebone+Witch) can be seen, in all its creepy glory, in [this arcana](/en/articles/arcana/2008/12-31-when-art-arrives), which shows what the Creative department looks like when a lot of original art comes in at once.
 
 ![Lifeline](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lifeline)
 

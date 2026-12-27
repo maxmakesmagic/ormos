@@ -59,10 +59,10 @@ render_recovery: []
   
   
 
-*   **[Share Magic with Your Friends Contest](https://web.archive.org/web/20100608000000/https://magic.wizards.com/en/articles/archive/share-magic-your-friends-contest-2010-07-07)**
-*   **[Drake Stone cards](https://web.archive.org/web/20100608000000/https://magic.wizards.com/en/articles/archive/sorcerers-apprentice-2010-07-12)**
-*   **[Drake Stone posters and standees](https://web.archive.org/web/20100608000000/https://magic.wizards.com/en/articles/archive/sorcerers-apprentice-2010-07-13)**
-*   **[Share **Magic** with Your Friends Winners](https://web.archive.org/web/20100608000000/https://magic.wizards.com/en/articles/archive/share-magic-your-friends-contest-winners-2010-07-15)**
+*   **[Share Magic with Your Friends Contest](/en/articles/arcana/2010/07-07-share-magic-with-your-friends-contest)**
+*   **[Drake Stone cards](/en/articles/arcana/2010/07-12-the-sorcerers-apprentice)**
+*   **[Drake Stone posters and standees](/en/articles/arcana/2010/07-13-the-sorcerers-apprentice)**
+*   **[Share **Magic** with Your Friends Winners](/en/articles/arcana/2010/07-15-share-magic-with-your-friends-contest-winners)**
 *    
 
 ### Video

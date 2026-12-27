@@ -81,7 +81,7 @@ The first step of the creation of a card's art is its art description. The art d
 
 ### Sketches
 
-Remember that oni, the demons of the Kamigawa plane, have a [third eye](https://web.archive.org/web/20050706000000/https://magic.wizards.com/en/articles/archive/third-eye-oni-2005-03-22) to signal their nature. This ogre is *not* an oni, but has a third-eye *brand* on his forehead -- he's that crazy about his oni superiors. 
+Remember that oni, the demons of the Kamigawa plane, have a [third eye](/en/articles/arcana/2005/03-22-third-eye-of-the-oni-2) to signal their nature. This ogre is *not* an oni, but has a third-eye *brand* on his forehead -- he's that crazy about his oni superiors. 
 
 Here are Eric's concept sketches submitted for [Raving Oni-Slave](https://web.archive.org/web/20050706000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raving+Oni-Slave):
 

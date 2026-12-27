@@ -193,7 +193,7 @@ The "janky" (that's the way they used to describe decks full of seemingly bad ca
 
  
 
-You can read more about the history of the Sligh deck [here](https://web.archive.org/web/20091214000000/https://magic.wizards.com/en/articles/archive/famous-red-decks-magic-history-2004-07-22).
+You can read more about the history of the Sligh deck [here](/en/articles/weekinreview/2004/07-22-famous-red-decks-in-magic-history).
 
 **When You Want a Helpful Goblin** 
 

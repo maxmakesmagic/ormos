@@ -119,7 +119,7 @@ Hawaii Convention Center, Hall 2
 
 Player registration will occur at Hawaii Convention Center from 5 p.m. - 9 p.m. outside room 313 on Thursday, March 2.
 
-Players must have a signed waiver and consent form to compete at Pro Tour-Honolulu. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20060103000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
+Players must have a signed waiver and consent form to compete at Pro Tour-Honolulu. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian’s signature on these forms.
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
 

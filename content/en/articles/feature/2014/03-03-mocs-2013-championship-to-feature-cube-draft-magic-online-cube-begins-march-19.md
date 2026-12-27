@@ -66,7 +66,7 @@ render_recovery: []
 
 [Download **Magic Online**](https://web.archive.org/web/20140303000000/https://accounts.onlinegaming.wizards.com/) 
 
-It's less than a month until [**Magic Online** *Born of the Gods* Prerelease Events](https://web.archive.org/web/20140303000000/https://magic.wizards.com/en/articles/archive/magic-online-born-gods-prerelease-and-release-events-2014-02-10) begin on Friday, February 14 at 10:00 AM PST, but in the interim there's plenty that'll keep your tapping skills sharp, including the next Cube and its paired Flashback Drafts! 
+It's less than a month until [**Magic Online** *Born of the Gods* Prerelease Events](/en/articles/magiconline/2014/02-10-magic-online-born-of-the-gods-prerelease-and-release-events) begin on Friday, February 14 at 10:00 AM PST, but in the interim there's plenty that'll keep your tapping skills sharp, including the next Cube and its paired Flashback Drafts! 
 
 The next Cube runs from January 29 until February 12! 
 

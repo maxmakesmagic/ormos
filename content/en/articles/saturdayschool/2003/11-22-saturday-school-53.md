@@ -207,7 +207,7 @@ By the way, **[Karmic Guide](https://web.archive.org/web/20031122000000/https://
 
 **Q:** I have read the rules how to play the **Magic: the Gathering** Trading Card Game. The question is. What does the playmat look like?
 
-**A:** You’re allowed to organize your playing area as you like, but the playmat used for high-level events can be found in [this edition](https://web.archive.org/web/20031122000000/https://magic.wizards.com/en/articles/archive/red-zone-2002-10-24) of **Magic** Arcana. Typically, you will have your library on either your left or right side, with the graveyard between the library and you. Lands are typically kept to the back of your side of the play area, while permanents such as creatures are kept in the middle. 
+**A:** You’re allowed to organize your playing area as you like, but the playmat used for high-level events can be found in [this edition](/en/articles/arcana/2002/10-24-the-red-zone) of **Magic** Arcana. Typically, you will have your library on either your left or right side, with the graveyard between the library and you. Lands are typically kept to the back of your side of the play area, while permanents such as creatures are kept in the middle. 
 
 You are free to organize your play zones however you want, though, as long as it is clear what you are doing. Arranging your cards to confuse your opponent is not a good option.
 

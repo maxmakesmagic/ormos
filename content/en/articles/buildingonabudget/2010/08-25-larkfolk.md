@@ -188,6 +188,6 @@ The deck seems to perform very well against decks that don't have the [Punishing
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><img alt="Punishing Fire" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Punishing+Fire"></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><img alt="Relic of Progenitus" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Relic+of+Progenitus"></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-I wish the best of luck to all of my readers that are currently testing for [Pro Tour–Amsterdam](https://web.archive.org/web/20100825000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26). I look forward to hearing about your latest [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) based creations.
+I wish the best of luck to all of my readers that are currently testing for [Pro Tour–Amsterdam](/en/articles/feature/2010/08-26-pro-touramsterdam-artists). I look forward to hearing about your latest [Reveillark](https://web.archive.org/web/20100825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reveillark) based creations.
 
 Happy Brewing!

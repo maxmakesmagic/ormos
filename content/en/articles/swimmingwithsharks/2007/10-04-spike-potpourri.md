@@ -131,7 +131,7 @@ A 6/6 haste creature for six is a pretty good deal as far as these kinds of crea
 
 ### A Little Online Extended
 
-As you probably know, [last week](https://web.archive.org/web/20071004000000/https://magic.wizards.com/en/articles/archive/final-analysis-2007-09-26) marked the end of Frank Karsten's popular Wednesday column [Online Tech](https://web.archive.org/web/20071004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=OnlineTech). Rather than trying to replace the Fanatic's inimitable work (and there's a reason Frank picked up that nickname two years in a row) the powers that be have asked Swimming with Sharks to take on some of Frank's tournament Spike MTGO analysis.
+As you probably know, [last week](/en/articles/onlinetech/2007/09-26-the-final-analysis) marked the end of Frank Karsten's popular Wednesday column [Online Tech](https://web.archive.org/web/20071004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=OnlineTech). Rather than trying to replace the Fanatic's inimitable work (and there's a reason Frank picked up that nickname two years in a row) the powers that be have asked Swimming with Sharks to take on some of Frank's tournament Spike MTGO analysis.
 
 Well, here goes:
 

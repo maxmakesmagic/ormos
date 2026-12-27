@@ -61,6 +61,6 @@ archive_source:
   sha256: 1e57ed87368442f316fb1fbeee97dc984dd2d537ecd2245b2c331f9973d78af5
 render_recovery: []
 ---
-After [Bearscape](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) was made [green instead of black](https://web.archive.org/web/20020920000000/https://magic.wizards.com/en/articles/archive/bearscape-dead-2002-01-22) and created Bears instead of Zombies, R&D had to come up with a name for it. Below is R&D's list of names that, once you read it, you'll be glad weren't used.
+After [Bearscape](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bearscape) was made [green instead of black](/en/articles/arcana/2002/01-22-bearscape-of-the-dead) and created Bears instead of Zombies, R&D had to come up with a name for it. Below is R&D's list of names that, once you read it, you'll be glad weren't used.
 
 It is interesting to note that [Grizzly Fate](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grizzly+Fate) was used in *Judgment* and [Animal Magnetism](https://web.archive.org/web/20020920000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism) in *Onslaught*. Don't expect a card called "Bear Supply" anytime soon, however.

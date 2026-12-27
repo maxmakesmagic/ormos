@@ -75,7 +75,7 @@ Each of the cards in the two 60-card decks will be black-bordered and tournament
 **Release Date:** March 15, 2013  
 **MSRP:** $19.99 
 
-*   [Announcing Duel Decks: Sorin vs. Tibalt](https://web.archive.org/web/20121016000000/https://magic.wizards.com/en/articles/archive/announcing-duel-decks-sorin-vs-tibalt-2012-08-30)
+*   [Announcing Duel Decks: Sorin vs. Tibalt](/en/articles/arcana/2012/08-30-announcing-duel-decks-sorin-vs-tibalt)
 *   [Complete Decklists](/en/articles/makingmagic/2013/03-06-shuffling-sorin-torturing-with-tibalt)
 *   [Shuffling Sorin, Torturing with Tibalt | an article by Patrick Jarret](/en/articles/makingmagic/2013/03-06-shuffling-sorin-torturing-with-tibalt)
 

@@ -84,5 +84,5 @@ It is said there were once fifteen **Magic: The Gathering** cards so potent, the
 
 #### Set Information
 
-*   [Arcana announcing *From the Vault: Exiled*](https://web.archive.org/web/20090805000000/https://magic.wizards.com/en/articles/archive/announcing-vault-exiled-2009-03-18)
+*   [Arcana announcing *From the Vault: Exiled*](/en/articles/arcana/2009/03-18-announcing-from-the-vault-exiled-2)
 *   [Meet the Exiled](/en/articles/latestdevelopments/2009/08-07-meet-the-exiled)

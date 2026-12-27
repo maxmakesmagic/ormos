@@ -82,7 +82,7 @@ Here is one of two preliminary sketches of the "Elvish Reviver" submitted by Ron
 
 <table><tbody><tr><td><a href="#elfsketch"><img alt="Elvish Soultiller Sketch 1" src="https://i.ormos.uk/ad/d6/add65c81a6f790876f1b7fd6d0191639adecbf3736380cbf37d005832aa530ae.jpg"></a></td>&#10;					<td><a href="#elfsketch"><img alt="Elvish Soultiller Sketch 2" src="https://i.ormos.uk/ee/3b/ee3b52a3bdb5dc047b92d030acd84f8c18125aac79ebdf2734aad46b43af97b2.jpg"></a></td>&#10;				</tr></tbody></table>
 
-The first elf is strong, but the second is clearly mutated -- hulking biceps, bulging calves, and a stronger face. The Mirari strikes [again](https://web.archive.org/web/20030523000000/https://magic.wizards.com/en/articles/archive/sketches-noxious-ghoul-2003-03-25)!
+The first elf is strong, but the second is clearly mutated -- hulking biceps, bulging calves, and a stronger face. The Mirari strikes [again](/en/articles/arcana/2003/03-25-sketches-noxious-ghoul)!
 
 ### 3\. Final Art
 

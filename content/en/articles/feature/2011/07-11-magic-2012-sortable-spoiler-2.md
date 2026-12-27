@@ -65,6 +65,6 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for ***Magic** 2012* and the complete visual spoiler for the entire set, in each of the ten languages it was printed in! Enjoy! 
 
-**[Launch the ***Magic** 2012* card list](https://web.archive.org/web/20110711000000/https://magic.wizards.com/en/articles/archive/magic-2012-sortable-spoiler-2011-07-07)** 
+**[Launch the ***Magic** 2012* card list](/en/articles/feature/2011/07-07-magic-2012-sortable-spoiler)** 
 
 **[Launch the ***Magic** 2012* Visual Spoiler](https://web.archive.org/web/20110711000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/magic2012/cig)**

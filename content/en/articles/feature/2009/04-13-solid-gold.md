@@ -133,7 +133,7 @@ Once Bill cemented the idea of having an all-gold third set, he worked backwards
 
 ![](https://i.ormos.uk/8d/e8/8de86ab0b8bd105e8685253f7fc9375d1e10eead179d207f43049327a69b5d34.jpg)
 
-One day, Aaron called me into his office and said that because he knew that I couldn't lead the design for *Alara Reborn* (as I was knee deep in [*Zendikar*](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/announcing-zendikar-2009-03-25)), he was interested in doing it. He said that the idea of doing an all-gold set really intrigued him and that he was going to carve time out of his schedule to do it. I told him that I felt he was a good choice to lead the team and that I had one piece of advice: "This set is going to be a lot harder to design than you think."
+One day, Aaron called me into his office and said that because he knew that I couldn't lead the design for *Alara Reborn* (as I was knee deep in [*Zendikar*](/en/articles/feature/2009/03-25-announcing-zendikar)), he was interested in doing it. He said that the idea of doing an all-gold set really intrigued him and that he was going to carve time out of his schedule to do it. I told him that I felt he was a good choice to lead the team and that I had one piece of advice: "This set is going to be a lot harder to design than you think."
 
 Why did I say that? Because in my time I've designed a lot of multicolored cards. While they are fun to design, they have a whole slew of design complications and limitations. Having a set with nothing but gold cards, I knew, was going to present problems because it was going to cut off the design team from a lot of tools that they are used to having. What do I mean? Let's walk through some of the issues.
 
@@ -184,7 +184,7 @@ The *Alara* block is about the five shards. The all-gold theme doesn't intrinsic
 
 ### All Gold: A Theme but Not a Theme
 
-Which leads us to the related issue—all-gold is a theme in one way (what the set is about) but not so much in the other way (how does the set feel?). I often talk about how I like theme weeks here on **magicthegathering.com** because the restrictions make it easier to come up with ideas for columns. (Time to repeat my mantra: restrictions breed creativity.) That said, some theme weeks are kinder than others. Themes about something (e.g. [Cycling Week](https://web.archive.org/web/20090413000000/https://magic.wizards.com/en/articles/archive/cycling-round-track-2009-02-23)) dictate my subject. Themes about the structure (e.g. Top Ten Lists Week) don't beget column topics as easily.
+Which leads us to the related issue—all-gold is a theme in one way (what the set is about) but not so much in the other way (how does the set feel?). I often talk about how I like theme weeks here on **magicthegathering.com** because the restrictions make it easier to come up with ideas for columns. (Time to repeat my mantra: restrictions breed creativity.) That said, some theme weeks are kinder than others. Themes about something (e.g. [Cycling Week](/en/articles/makingmagic/2009/02-23-cycling-round-the-track)) dictate my subject. Themes about the structure (e.g. Top Ten Lists Week) don't beget column topics as easily.
 
 All-gold did an excellent job of telling the design team what restrictions they had to adhere to (obviously, they were designing gold cards), but it didn't dictate any content or context. The team had to come up with that on their own.
 

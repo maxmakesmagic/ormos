@@ -83,7 +83,7 @@ render_recovery: []
 ---
 ![Wallpapers of Wonder](https://i.ormos.uk/8d/5d/8d5d227de483492d7e5b3c10c0b71363e4f3dc9d200129dca2d0d336da89e02c.jpg)
 
-The nominations for [Wallpapers of Wonder](https://web.archive.org/web/20040416000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-2004-04-05) are in and counted, and the runoff polls are ready to go! Thanks to everyone who nominated cards to become desktop wallpapers, and a rousing "Bravo" to the diligent WizOs who waded through the nomination threads to count them up.
+The nominations for [Wallpapers of Wonder](/en/articles/arcana/2004/04-05-wallpapers-of-wonder) are in and counted, and the runoff polls are ready to go! Thanks to everyone who nominated cards to become desktop wallpapers, and a rousing "Bravo" to the diligent WizOs who waded through the nomination threads to count them up.
 
 *You* now get to vote on which of the top ten most-nominated cards of each color will become desktop wallpapers.
 

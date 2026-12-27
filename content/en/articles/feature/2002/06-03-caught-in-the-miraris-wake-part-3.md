@@ -81,7 +81,7 @@ render_recovery: []
 
 ### Part Three: Character Building Exercise
 
-In [part one](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20) and [part two](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-2-2002-05-27) of this series, I discussed how the participants of the author summit brainstormed the Mirari plotline and both created and populated the continent of Otaria. In this installment, I'll delve more deeply into the characters who would walk the world we built as the plot unfolded around them.
+In [part one](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1) and [part two](/en/articles/feature/2002/05-27-caught-in-the-miraris-wake-part-2) of this series, I discussed how the participants of the author summit brainstormed the Mirari plotline and both created and populated the continent of Otaria. In this installment, I'll delve more deeply into the characters who would walk the world we built as the plot unfolded around them.
 
 <table><tbody><tr><td><h3>Cast of Authors</h3>&#10;						<p><a href="/books/bio/j-robert-king">J. Robert King</a><br> <a href="/books/bio/jess-lebow">Jess Lebow</a><br> Daneen McDermott<br><a href="/books/bio/will-mcdermott">Will McDermott</a><br> <a href="/books/bio/scott-mcgough">Scott McGough</a><br><a href="/books/bio/vance-moore">Vance Moore</a></p></td></tr></tbody></table>
 
@@ -162,8 +162,8 @@ Wherever they came from, we had basic concepts on the white board for most major
 About six weeks after the author summit, all three authors had finished their plot synopses and character outlines. Most of the characters described above were now ready to walk Otaria and chase down the Mirari. All that was left was to write the novels (and re-write and re-write again). Of course, that process would take the better part of the next two years. Next time, we'll take a look at the writing methods of all three authors.
 
 If you missed the first two articles in this four-part series, catch up by reading them now!  
-[Part One: Breaking with Tradition](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20)  
-[Part Two: A New World Order](https://web.archive.org/web/20020603000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-2-2002-05-27)
+[Part One: Breaking with Tradition](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1)  
+[Part Two: A New World Order](/en/articles/feature/2002/05-27-caught-in-the-miraris-wake-part-2)
 
 *Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 

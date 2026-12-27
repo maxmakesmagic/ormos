@@ -108,7 +108,7 @@ Players that compete in Qualifier tournaments (including **Magic Online** Qualif
 
 **IMPORTANT NOTE: *Pro Tour Return to Ravnica in Seattle Challenge qualification does not guarantee prizes. Players must participate in a Challenge event at Pro Tour Return to Ravnica in Seattle in order to be eligible for the Challenge prizes.*** 
 
-Players must have a signed waiver and consent form to compete in the Pro Tour *Return to Ravnica* in Seattle a Challenge. Forms can be downloaded [here](https://web.archive.org/web/20120723000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
+Players must have a signed waiver and consent form to compete in the Pro Tour *Return to Ravnica* in Seattle a Challenge. Forms can be downloaded [here](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary. 
 

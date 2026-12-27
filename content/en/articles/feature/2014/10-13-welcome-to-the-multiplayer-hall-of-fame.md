@@ -145,4 +145,4 @@ mtgseriousfun@gmail.com
 * * *
 
 **[White](/en/articles/uncategorised/2014/10-13-white-baby-white) | [Blue](/en/articles/uncategorised/2014/10-14-azure-az-i-am-the-blue-multiplayer-hall-of-fame) | [Black](/en/articles/uncategorised/2014/10-15-serious-blackthe-necromantic-hall-of-fame) | [Red](/en/articles/command-tower/2014/10-16-seeing-red-again) | [Green](/en/articles/uncategorised/2014/10-17-multiplayer-hall-of-fame-green)  
-[Multicolored](/en/articles/uncategorised/2014/10-14-a-golden-glow) | [Colorless and Lands](https://web.archive.org/web/20160330022956/http://magic.wizards.com/en/articles/archive/wing-without-color-2014-10-16) | [Multiplayer Hall of Fame Home](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en/multiplayer-hall-of-fame)**
+[Multicolored](/en/articles/uncategorised/2014/10-14-a-golden-glow) | [Colorless and Lands](/en/articles/uncategorised/2014/10-16-a-wing-without-color) | [Multiplayer Hall of Fame Home](https://web.archive.org/web/20141013000000/http://magic.wizards.com/en/multiplayer-hall-of-fame)**

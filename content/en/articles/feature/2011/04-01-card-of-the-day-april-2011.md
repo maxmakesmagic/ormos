@@ -79,7 +79,7 @@ render_recovery: []
 
 ![63](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=63)
 
-**[Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=63)** – *Limited Edition Alpha* uncommon. [Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Presence) was a part of **Magic** from its very first core set, and it stuck around through *Fifth Edition*. And except for a brief cameo in *Masters Edition III*, it hasn't been seen since then. Until *New Phyrexia*, which brings it back! Note that this should not be confused with the [2008 holiday promo card](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en/articles/archive/evil-presents-2009-01-06).
+**[Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=63)** – *Limited Edition Alpha* uncommon. [Evil Presence](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evil+Presence) was a part of **Magic** from its very first core set, and it stuck around through *Fifth Edition*. And except for a brief cameo in *Masters Edition III*, it hasn't been seen since then. Until *New Phyrexia*, which brings it back! Note that this should not be confused with the [2008 holiday promo card](/en/articles/arcana/2009/01-06-evil-presents-2).
 
 ![983](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=983)
 
@@ -135,7 +135,7 @@ render_recovery: []
 
 ![Phyrexian Dreadnought](https://i.ormos.uk/70/9d/709ddd69808c34a9e8b7c866f9f560c1504c92505c2c9c8f0b1b17b174129533.jpg)
 
-**[Phyrexian Dreadnought](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)** – *Mirage* rare. If you squint, you can see a little, tiny human wizard in the lower right corner of the art for [Phyrexian Dreadnought](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). But why squint? Just check out [this Arcana from 2003](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en/articles/archive/art-close-phyrexian-dreadnought-2003-04-14)!
+**[Phyrexian Dreadnought](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)** – *Mirage* rare. If you squint, you can see a little, tiny human wizard in the lower right corner of the art for [Phyrexian Dreadnought](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought). But why squint? Just check out [this Arcana from 2003](/en/articles/arcana/2003/04-14-art-close-up-phyrexian-dreadnought)!
 
 ![Gate to Phyrexia](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gate+to+Phyrexia)
 

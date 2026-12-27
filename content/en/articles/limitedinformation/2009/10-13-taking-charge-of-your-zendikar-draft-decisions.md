@@ -77,9 +77,9 @@ archive_source:
   sha256: a99dd3798df12ffa950104d06221818d18a79a4553c84cb5ce7b4c2c1dbb0f58
 render_recovery: []
 ---
-Pro Tour–Austin is [this weekend](https://web.archive.org/web/20091013000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93austin-artists-2009-08-28), and by the time you're reading this I'll already be in Texas to get in a few extra days of marathon **Magic** and barbecue.
+Pro Tour–Austin is [this weekend](/en/articles/feature/2009/08-28-pro-touraustin-artists), and by the time you're reading this I'll already be in Texas to get in a few extra days of marathon **Magic** and barbecue.
 
-[![](https://i.ormos.uk/ad/49/ad4971a91fe3bc1ea86d716ad5557149db89b6c4c14bcabc031a9b06f787e9a3.jpg)](https://web.archive.org/web/20091013000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93austin-artists-2009-08-28)
+[![](https://i.ormos.uk/ad/49/ad4971a91fe3bc1ea86d716ad5557149db89b6c4c14bcabc031a9b06f787e9a3.jpg)](/en/articles/feature/2009/08-28-pro-touraustin-artists)
 
 Sure, I'll be playing a good amount of Extended while I'm here, and while I find the format quite exciting (I absolutely love exploring Constructed formats after a new big set comes out), the thing that I'm really looking forward to doing is drafting. 
 

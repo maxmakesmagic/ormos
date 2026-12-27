@@ -61,7 +61,7 @@ archive_source:
   sha256: d0d63f41733a1200d4ebcead94dbd91730ff4aed325e0288bcb55a5befcf43b6
 render_recovery: []
 ---
-Following the lead of [Monday's Arcana](https://web.archive.org/web/20050831000000/https://magic.wizards.com/en/articles/archive/basics-setting-2005-08-29), today we explore more of *Ravnica* through its amazing basic land art. We should point out that selecting only one sample of the four pieces for each basic land was incredibly difficult -- they're all beautiful.
+Following the lead of [Monday's Arcana](/en/articles/arcana/2005/08-29-the-basics-of-the-setting-2), today we explore more of *Ravnica* through its amazing basic land art. We should point out that selecting only one sample of the four pieces for each basic land was incredibly difficult -- they're all beautiful.
 
 Without further adieu, [Mountain](https://web.archive.org/web/20050831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain) and [Swamp](https://web.archive.org/web/20050831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), you're up. 
 

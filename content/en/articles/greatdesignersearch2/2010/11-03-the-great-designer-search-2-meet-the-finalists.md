@@ -124,7 +124,7 @@ I've been a hobby gamer since I discovered D&D back around 1987 or so. I've been
 
 I think that I would be a good fit in a design internship because I have a lot of experience working with teams on creative projects such as films, video games, music, and comics, both in a leadership role and as a mere cog in the machine (I suspect that the latter is more relevant in this particularly instance). I have designed several miniatures combat games over the years, with mixed success. I've read a lot of MaRo's and Tom LaPille's articles since then, and I believe that many of the lessons have sunk in. I've watched **Magic** R&D's transition from card design to set design to block design to "five year plans" and found it to be quite a revelation.
 
-*To see the rest of Ethan's essays, multiple-choice score, and design tests, click [here](https://web.archive.org/web/20101103000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2-finalists-2010-11-03).*
+*To see the rest of Ethan's essays, multiple-choice score, and design tests, click [here](/en/articles/greatdesignersearch2/2010/11-03-the-great-designer-search-2-finalists-7).*
 
 ### Jonathon Loucks
 

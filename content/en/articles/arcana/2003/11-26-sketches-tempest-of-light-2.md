@@ -79,7 +79,7 @@ Mr. England came up with this initial sketch:
 There are a lot of things going on here. Let's use Wayne's own comments to go through each detail one by one. Here is a detail view of the four comments (clockwise from upper right).
 
 > **"Bright white/blue meteorites slam into the Tangle."**  
->  Wayne chose to set the piece inside the Tangle, Mirrodin's [green environment](https://web.archive.org/web/20031126000000/https://magic.wizards.com/en/articles/archive/mirrodin-environments-green-2003-11-19) full of twisted, coiling, tree-like metal structures. The sketch shows the brightly glowing magical meteorites, representing the spell's mass-[disenchant](https://web.archive.org/web/20031126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=disenchant) effect, crashing down between the structures, wiping away magical effects. 
+>  Wayne chose to set the piece inside the Tangle, Mirrodin's [green environment](/en/articles/arcana/2003/11-19-mirrodin-environments-green) full of twisted, coiling, tree-like metal structures. The sketch shows the brightly glowing magical meteorites, representing the spell's mass-[disenchant](https://web.archive.org/web/20031126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=disenchant) effect, crashing down between the structures, wiping away magical effects. 
 > 
 > **"Close up of copper structure with verdigris patina."**  
 >  The right-hand foreground of the sketch features a zoomed-in look at one of the treelike structures, offering us a nice glimpse of the artist's conception of the fine detail of the Tangle. Is that a [Molder Slug](https://web.archive.org/web/20031126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molder+Slug)?

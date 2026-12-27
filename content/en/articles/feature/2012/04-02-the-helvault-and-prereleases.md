@@ -133,7 +133,7 @@ The newest **DailyMTG.com** columnist [Gavin Verhey](https://web.archive.org/web
 
 My answer? Well I think:
 
-"Obviously, the Helvault is actually a piñata filled with [FNM M&Ms](https://web.archive.org/web/20120402000000/https://magic.wizards.com/en/articles/archive/magic-mms-2011-10-26)."
+"Obviously, the Helvault is actually a piñata filled with [FNM M&Ms](/en/articles/arcana/2011/10-26-magic-m-ms-2)."
 
 ![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/feature189_mm.jpg)
 

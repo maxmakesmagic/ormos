@@ -221,7 +221,7 @@ Wow, Aaron! That's unbelievable! But it's true!!! IT'S UNBELIEVABLY TRUE!!!!!!!
 
 ### One Last Celebrity Endorsement
 
-[Niv-Mizzet, the Firemind](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Niv-Mizzet%252C%2Bthe%2BFiremind) Who is it? WHO COULD IT BE????? How could I top the cavalcade of awesomeness of the last section??? Here's a little hint. In a [recent Saturday School column](https://web.archive.org/web/20060220000000/https://magic.wizards.com/en/articles/archive/invitations-are-mail-2006-02-11), a guy named Mike wrote in to ask about this combo:
+[Niv-Mizzet, the Firemind](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Niv-Mizzet%252C%2Bthe%2BFiremind) Who is it? WHO COULD IT BE????? How could I top the cavalcade of awesomeness of the last section??? Here's a little hint. In a [recent Saturday School column](/en/articles/saturdayschool/2006/02-11-invitations-are-in-the-mail), a guy named Mike wrote in to ask about this combo:
 
 ## [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Niv-Mizzet%2C+the+Firemind) & [Curiosity](https://web.archive.org/web/20060220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity)
 

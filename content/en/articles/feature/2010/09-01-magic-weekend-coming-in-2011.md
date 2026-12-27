@@ -105,4 +105,4 @@ More detailed information about the specific activities at each **Magic** Weeken
 *   **Location:** Fort Mason Center
 *   **2011 World Championships formats:** To be announced
 
-For more information about the Pro Tour portion of Magic Weekend and how you can qualify, visit [www.wizards.com/protour](https://web.archive.org/web/20100901000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26).
+For more information about the Pro Tour portion of Magic Weekend and how you can qualify, visit [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists).

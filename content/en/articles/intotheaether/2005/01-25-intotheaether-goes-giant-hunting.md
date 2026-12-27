@@ -72,7 +72,7 @@ render_recovery:
 ---
 ## Why two heads are better than one
 
-It has been a long time coming, but I'm finally jumping back into online multiplayer. As you may recall, one of my first “Into The Aether” topics was the weird and wacky world of [Emperor](https://web.archive.org/web/20050125000000/https://magic.wizards.com/en/articles/archive/intotheaether-has-no-clothes-2004-12-28). Since then, I've jumped from format to format, waiting for my chance to return to the Multiplayer room. Now it's time, and there was no doubt based on reader polls which multiplayer format you wanted to see. It's time for my first foray into Two-Headed Giant.
+It has been a long time coming, but I'm finally jumping back into online multiplayer. As you may recall, one of my first “Into The Aether” topics was the weird and wacky world of [Emperor](/en/articles/intotheaether/2004/12-28-intotheaether-has-no-clothes). Since then, I've jumped from format to format, waiting for my chance to return to the Multiplayer room. Now it's time, and there was no doubt based on reader polls which multiplayer format you wanted to see. It's time for my first foray into Two-Headed Giant.
 
 ### Two-Headed What?
 
@@ -88,7 +88,7 @@ In brief, the rules of Two-Headed Giant online are thus:
 
 If you've never played the format, our own Anthony Alongi provided [a decent overview](https://web.archive.org/web/20050125000000/https://magic.wizards.com/en/articles/archive/serious-fun/team-trials-and-triumphs-2002-02-26) very early in his column and [last week](/en/articles/seriousfun/2005/01-18-playing-better-with-others) he was kind enough to revisit the psychology of team formats. He also featured a Two-Headed Giant deck in one of his [Multi-Lab concoctions](/en/articles/seriousfun/2003/03-25-march-multi-lab-madness) (deck number six). Once you understand the basics of play, these are excellent resources with regards to deck construction and play strategy.
 
-Usually, online Two-Headed Giant involves decks made from an Online Extended cardpool. This isn't a hard and fast rule, however. I have seen Two-Headed Giant games spring up with [Standard](/en/articles/intotheaether/2005/01-04-intotheaethers-snippets-and-flippers), [Prismatic](/en/articles/intotheaether/2004/12-21-intotheaether-and-the-really-big-door), [Singleton](https://web.archive.org/web/20050125000000/https://magic.wizards.com/en/articles/archive/intotheaether-loves-counters-2004-10-19), and even Prismatic Singleton decks as well.
+Usually, online Two-Headed Giant involves decks made from an Online Extended cardpool. This isn't a hard and fast rule, however. I have seen Two-Headed Giant games spring up with [Standard](/en/articles/intotheaether/2005/01-04-intotheaethers-snippets-and-flippers), [Prismatic](/en/articles/intotheaether/2004/12-21-intotheaether-and-the-really-big-door), [Singleton](/en/articles/intotheaether/2004/10-19-intotheaether-loves-counters), and even Prismatic Singleton decks as well.
 
  
 

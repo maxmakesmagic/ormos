@@ -80,7 +80,7 @@ Yokohama, Japan is the second stop in the 2007 Pro Tour season. But not only the
 Pro Tour–Yokohama is a *Time Spiral* Block Constructed event that runs April 20-22, 2007. The Last-Chance Qualifier will be run on Thursday, April 19 at the tournament site (registration begins at 11 a.m.).
 
 *   [Pro Tour–Yokohama Qualifier Season](https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/node/641791)
-*   [Pro Tour–Yokohama Invitation List](https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/articles/archive/2007-pro-tour%E2%80%93yokohama-2006-12-22)
+*   [Pro Tour–Yokohama Invitation List](/en/articles/feature/2006/12-22-2007-pro-touryokohama)
 *   [Pro Tour–Yokohama Qualifying Season Top 8 Decklists](https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93yokohama-qualifying-season-top-8-decklists)
 
 <table><tbody><tr><td><b>Accommodations and Dining</b></td>&#10;		</tr><tr><td>Looking for a place to stay in Yokohama? <a href="https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/node/641756">Click here</a> for a listing of Western and Japanese-style hotels, along with dining options near the venue.</td>&#10;		</tr></tbody></table>
@@ -104,7 +104,7 @@ Pacific Convention Plaza Yokohama
  1-1-1, Minato Mirai, Nishi-ku  
  Yokohama, Japan
 
-Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20070205000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
+Players must have a signed waiver and consent form to compete at Pro Tour-Geneva. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
 

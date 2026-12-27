@@ -74,7 +74,7 @@ We begin with one of the most common types of creature token in *Magic*.
 ![](https://i.ormos.uk/ed/6a/ed6a459899f06efd3a858773373150f135caec87a920d42b544477cd8b1bcf1d.jpg)  
 *Saproling token art by Warren Mahy* 
 
-*Ravnica* brought saproling token-generation to the fore recently, but in fact saprolings are steeped in history. This is a *Time Spiral* saproling: as you may have read in the [*Time Spiral* minisite](https://web.archive.org/web/20060911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/timespiral/home), Dominaria is undergoing hard times. After a series of plane-wide disasters, vegetation is scarce. Saprolings here are sturdy and compact little fungi, not the [verdant crystal-growers of Ravnica](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en/articles/archive/ravnica-style-guide-saprolings-2005-09-28).
+*Ravnica* brought saproling token-generation to the fore recently, but in fact saprolings are steeped in history. This is a *Time Spiral* saproling: as you may have read in the [*Time Spiral* minisite](https://web.archive.org/web/20060911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/timespiral/home), Dominaria is undergoing hard times. After a series of plane-wide disasters, vegetation is scarce. Saprolings here are sturdy and compact little fungi, not the [verdant crystal-growers of Ravnica](/en/articles/arcana/2005/09-28-ravnica-style-guide-saprolings).
 
 Ready for more?
 

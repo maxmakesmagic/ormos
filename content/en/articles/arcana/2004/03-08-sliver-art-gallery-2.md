@@ -55,9 +55,9 @@ render_recovery: []
 ---
 In the past we've featured a lot of *Legions* Slivers on [Sketches](https://web.archive.org/web/20040308000000/http://archive.wizards.com/default.asp?x=mtgcom/fullarchive&tablefilter=sketches:):
 
-*   [Quick Sliver](https://web.archive.org/web/20040308000000/https://magic.wizards.com/en/articles/archive/sketches-quick-sliver-2003-01-22)
-*   [Magma Sliver](https://web.archive.org/web/20040308000000/https://magic.wizards.com/en/articles/archive/sketches-magma-sliver-2003-03-12)
-*   [Synapse Sliver](https://web.archive.org/web/20040308000000/https://magic.wizards.com/en/articles/archive/sketches-synapse-sliver-2003-08-05)
+*   [Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)
+*   [Magma Sliver](/en/articles/arcana/2003/03-12-sketches-magma-sliver-2)
+*   [Synapse Sliver](/en/articles/arcana/2003/08-05-sketches-synapse-sliver)
 *   [Shifting Sliver](/en/articles/arcana/2003/08-19-sketches-shifting-sliver)
 
 So in lieu of doing a focused look at one more Sliver, we're just going to get to the good bits for Sliver Week: art, art, art.
@@ -79,4 +79,4 @@ Today we focus on the cycle of five multicolored Slivers from *Stronghold*. Enjo
 ![](https://i.ormos.uk/8b/aa/8baa24ce4e20f1a4cd6c8b94b3ea7501943da2b064b580d512e8efdcb472bfc2.jpg)  
 ***[Victual Sliver](https://web.archive.org/web/20040308000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Victual+Sliver)** by Terese Nielsen*
 
-Also for fans of *Stronghold* Slivers: this [Sliver Queen wallpaper](https://web.archive.org/web/20040308000000/https://magic.wizards.com/en/articles/archive/wallpaper-week-sliver-queen-2003-10-24).
+Also for fans of *Stronghold* Slivers: this [Sliver Queen wallpaper](/en/articles/feature/2003/10-24-wallpaper-of-the-week-sliver-queen).

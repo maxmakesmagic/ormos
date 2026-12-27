@@ -103,7 +103,7 @@ render_recovery: []
 
 ![Chimney Imp](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chimney+Imp)
 
-**[Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)** – *Mirrodin* common. You think you're good at making decks? Mark Gottlieb once spent [an entire column](https://web.archive.org/web/20121001000000/https://magic.wizards.com/en/articles/archive/impudence-2004-04-08) making decks that made good use of [Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)!
+**[Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)** – *Mirrodin* common. You think you're good at making decks? Mark Gottlieb once spent [an entire column](/en/articles/houseofcards/2004/04-08-impudence) making decks that made good use of [Chimney Imp](https://web.archive.org/web/20121001000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chimney+Imp)!
 
 ![Hideous Laughter](https://i.ormos.uk/e2/2f/e22f53914ed2cb97075620671392632949a9782b98eaefd5ade881c145f3f2ec.jpg)
 

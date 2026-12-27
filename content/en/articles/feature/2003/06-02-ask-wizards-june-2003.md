@@ -237,7 +237,7 @@ Hope that answers your questions. Keep an eye on MagicTheGathering.com for enhan
  --Casimir Darksinger
 
 **A:** From **Aaron Forsythe**, Content Manager:  
- "We covered this in a [Magic Arcana](https://web.archive.org/web/20030602000000/https://magic.wizards.com/en/articles/archive/core-set-2003-03-31) a little while back.
+ "We covered this in a [Magic Arcana](/en/articles/arcana/2003/03-31-core-set) a little while back.
 
 "The Core Set is the new name for the base set; *Eighth Edition* is the upcoming Core Set.
 

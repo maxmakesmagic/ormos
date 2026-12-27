@@ -81,7 +81,7 @@ render_recovery: []
 
 ### Part Two: A New World Order
 
-Welcome back to our behind-the-scenes look at the *Odyssey* Cycle author summit. In [part one](https://web.archive.org/web/20020527000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20), I discussed the break from the old *Weatherlight* storyline and the brainstorming session that created Laquatus, Kamahl, and the Mirari plotline. In this article, I will go into greater detail about how we landed on Otaria, where the political factions on the continent came from, and why there are avens flying over the plains.
+Welcome back to our behind-the-scenes look at the *Odyssey* Cycle author summit. In [part one](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1), I discussed the break from the old *Weatherlight* storyline and the brainstorming session that created Laquatus, Kamahl, and the Mirari plotline. In this article, I will go into greater detail about how we landed on Otaria, where the political factions on the continent came from, and why there are avens flying over the plains.
 
 I've seen a lot of talk on the various **Magic: The Gathering** story boards on the Internet about Otaria. Some people believe it is a new continent and that it might have been formed either during or after the Phyrexian war. Others say it's not even on Dominaria. Well, let me set the record straight. Otaria is an Australia-sized continent in an overlooked corner of Dominaria. It has been on the Dominarian globe since Pete Venters (one of the first story gurus at Wizards of the Coast) created the globe. (The globe is sequestered deep in the bowels of the Renton offices.)
 
@@ -121,7 +121,7 @@ But we didn't want to use plain, old, ordinary barbarians. Let's face it, Conan 
 
 So, by the end of the summit, we had a plot and a populated world. All we needed to finish up this three-day brainstorming session was a set of characters to carry this new story forward and make their mark in our undiscovered continent. Next time, I will discuss the creation of the cast of characters, which began at the summit, but continued on right through the writing of *Judgment.*
 
-If you missed the first article in this four-part series, read [Part One: Breaking with Tradition](https://web.archive.org/web/20020527000000/https://magic.wizards.com/en/articles/archive/caught-miraris-wake-part-1-2002-05-20) right now!
+If you missed the first article in this four-part series, read [Part One: Breaking with Tradition](/en/articles/feature/2002/05-20-caught-in-the-miraris-wake-part-1) right now!
 
 *Go to the [books main news page](/books/news) for more Wizards Book Publishing news, or the **Magic: The Gathering** [novel page](/books) for **Magic: The Gathering** novel features.*
 

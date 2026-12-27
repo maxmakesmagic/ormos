@@ -85,11 +85,11 @@ archive_source:
   sha256: 5d689e1cac8c4e6769265c38425eeefa4db33db8167358b9362904620a2d8554
 render_recovery: []
 ---
-Welcome to *Worldwake* Previews, Week II. [Last week](https://web.archive.org/web/20100125000000/https://magic.wizards.com/en/articles/archive/and-land-played-2010-01-18) I talked about how we tweaked the land theme. This week I'm going to talk about how we tweaked everything else. But before we get to all of that, how about starting off with the preview card. Let's start this article with a bang.
+Welcome to *Worldwake* Previews, Week II. [Last week](/en/articles/makingmagic/2010/01-18-and-the-land-played-on) I talked about how we tweaked the land theme. This week I'm going to talk about how we tweaked everything else. But before we get to all of that, how about starting off with the preview card. Let's start this article with a bang.
 
 ![](https://i.ormos.uk/12/6e/126ebb98a24988ee533a203a407937f2fca3560435e8c95b1f8241427a229a7a.jpg)
 
-I guess I should begin by making sure you understand what multikicker does. Here it is in a nutshell. You know how kicker works? It's like that, except there's no limit on how many times you can kick it. (The famous [" **\[CENSORED\]** without **\[CENSORED\]** "](https://web.archive.org/web/20100125000000/https://magic.wizards.com/en/articles/archive/cycling-round-track-2009-02-23) turns out to be "kicker without limits.") Also remember that multikicker enhances the spell it's on, meaning that all the improvements are still on the one spell. (Probably the biggest difference, by the way, between multikicker and replicate, but more on this in a bit.) This will matter for things like counterspells.
+I guess I should begin by making sure you understand what multikicker does. Here it is in a nutshell. You know how kicker works? It's like that, except there's no limit on how many times you can kick it. (The famous [" **\[CENSORED\]** without **\[CENSORED\]** "](/en/articles/makingmagic/2009/02-23-cycling-round-the-track) turns out to be "kicker without limits.") Also remember that multikicker enhances the spell it's on, meaning that all the improvements are still on the one spell. (Probably the biggest difference, by the way, between multikicker and replicate, but more on this in a bit.) This will matter for things like counterspells.
 
 In case you're still confused, here's how Wolfbriar Elemental works:
 

@@ -82,7 +82,7 @@ Blah, blah, blah. Here's what you came to see:
 
 Yeah, Koth pretty much does everything.
 
-(Confused about this "emblem" business? Click [here](https://web.archive.org/web/20100909000000/https://magic.wizards.com/en/articles/archive/july-2010-update-bulletin-2010-07-14).)
+(Confused about this "emblem" business? Click [here](/en/articles/feature/2010/07-14-july-2010-update-bulletin-6).)
 
 ### Implications
 

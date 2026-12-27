@@ -85,6 +85,6 @@ To get invited to the Seattle party, you'll need to overcome the challenges of f
 
 If you can't make it to either party, don't worry! You can stay on top of everything via Twitter and the #MTGScars hashtag. 
 
-Both [Pro Tour–Amsterdam](https://web.archive.org/web/20100818000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and [PAX Prime](http://www.paxsite.com/paxprime/index.php) offer tons of other **Magic** activities and experiences throughout the weekend. You can see the full public events schedule for Amsterdam [here](https://web.archive.org/web/20100818000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-public-event-information-2010-07-27), and visit [www.cascadegames.com](http://www.cascadegames.com/events/819) for the schedule of Magic events at PAX.
+Both [Pro Tour–Amsterdam](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and [PAX Prime](http://www.paxsite.com/paxprime/index.php) offer tons of other **Magic** activities and experiences throughout the weekend. You can see the full public events schedule for Amsterdam [here](/en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information), and visit [www.cascadegames.com](http://www.cascadegames.com/events/819) for the schedule of Magic events at PAX.
 
 \*Must be 21 to attend. Invitations limited on a first come, first served basis.

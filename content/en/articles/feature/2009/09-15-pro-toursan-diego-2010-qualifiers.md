@@ -69,9 +69,9 @@ render_recovery:
 <table><tbody><tr><td>&#10;						<b>Play the Game, See the World</b></td></tr><tr><td>&#10;					</td></tr></tbody></table>
 
 *   [**Magic Online** Qualifiers](https://web.archive.org/web/20090915000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=mtg/tcg/events/ptqmtgo/sandiego10)
-*   [North America](https://web.archive.org/web/20090915000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-2010-qualifiers-2009-09-16)
+*   [North America](/en/articles/feature/2009/09-16-pro-tour-san-diego-2010-qualifiers)
 *   [Latin America](https://web.archive.org/web/20090915000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-2010-qualifiers-2009-10-26)
-*   [Europe](https://web.archive.org/web/20090915000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-2010-qualifiers-2009-10-07)
+*   [Europe](/en/articles/feature/2009/10-07-pro-tour-san-diego-2010-qualifiers)
 *   [Asia](https://web.archive.org/web/20090915000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-2010-qualifiers-2009-09-17)
 *   [Japan](https://web.archive.org/web/20220627000700/https://magic.wizards.com/en/node/641266)
 *   [Australia and New Zealand](/en/articles/feature/2009/09-23-pro-tour-san-diego-2010-qualifiers)

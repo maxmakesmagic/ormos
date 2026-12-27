@@ -71,7 +71,7 @@ archive_source:
   sha256: 05e113350178c58af1002068d0c7beb973f4e009e55314723dd90a39db9c46c5
 render_recovery: []
 ---
-[![](https://i.ormos.uk/78/35/78359a8b347decfed4746481ebb7aeac1b016dbeb5b4b4442fbeca3857deabe0.jpg)](https://web.archive.org/web/20090505000000/https://magic.wizards.com/en/articles/archive/alara-unbroken-2009-06-03)
+[![](https://i.ormos.uk/78/35/78359a8b347decfed4746481ebb7aeac1b016dbeb5b4b4442fbeca3857deabe0.jpg)](/en/articles/feature/2009/06-03-alara-unbroken)
 
 Attention **Magic** players! It has come to our attention that *Alara Unbroken*, the new novel by Savor the Flavor writer Doug Beyer comes out today! It's the definitive tale of the world of Alara so you definitely want to check it out. Yes you do.
 

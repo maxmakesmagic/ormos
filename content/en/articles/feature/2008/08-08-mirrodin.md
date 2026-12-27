@@ -135,7 +135,7 @@ In addition, *Mirrodin* marks the beginning of a new story with new characters. 
 
 *   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/mir_article_Equip.jpg)[**Rules for Equipment**](/en/articles/makingmagic/2004/01-05-enter-the-matrix)
     *by Paul Barclay*
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/mir_article_story.jpg)[***Mirrodin* Image**](https://web.archive.org/web/20080808000000/https://magic.wizards.com/en/articles/archive/shedding-light-darksteel-2004-01-13)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/mir_article_story.jpg)[***Mirrodin* Image**](/en/articles/feature/2004/01-13-shedding-light-on-darksteel)
     *by Rei Nakazawa*
 
 ### Exclusive *Mirrodin* Desktop Images

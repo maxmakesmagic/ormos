@@ -74,8 +74,8 @@ Follow these characters in their quests for knowledge and power. Will Jace's cho
 [![](https://i.ormos.uk/ec/a4/eca4a7624ab9bad55392d75498666c8b0b2e97ccaca5c692df729d6dbd7bd39b.jpg)](/en/articles/feature/2009/01-19-ari-marmell-interview)
 
 *   [Author Interview: Ari Marmell](/en/articles/feature/2009/01-19-ari-marmell-interview)
-*   [Animated Trailer](https://web.archive.org/web/20090115000000/http://magic.wizards.com/en/articles/archive/agents-artifice-animated-trailer-2009-05-04)
-*   [Reviews](https://web.archive.org/web/20090115000000/http://magic.wizards.com/en/articles/archive/agents-artifice-2009-01-20)
+*   [Animated Trailer](/en/articles/feature/2009/05-04-agents-of-artifice-animated-trailer)
+*   [Reviews](/en/articles/feature/2009/01-20-agents-of-artifice)
 *   ["Sharing a World, Part II" (*Fantasy Book Critic* article)](http://fantasybookcritic.blogspot.com/2009/08/sharing-world-part-ii.html)
 
  

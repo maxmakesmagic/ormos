@@ -61,7 +61,7 @@ archive_source:
   sha256: ae91c2cbbdc6bcd21a8027501169337e6ef2f854473ea95ffafefb1df2bbf298
 render_recovery: []
 ---
-As previous installments of Magic Arcana have pointed out, [Volcanic Island](https://web.archive.org/web/20021108000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/70) and [Circle of Protection: Black](https://web.archive.org/web/20021108000000/https://magic.wizards.com/en/articles/archive/alpha-oops-v-2002-07-12) were both left out of Alpha (the first edition of **Magic**), and were added into Beta.
+As previous installments of Magic Arcana have pointed out, [Volcanic Island](https://web.archive.org/web/20021108000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/70) and [Circle of Protection: Black](/en/articles/arcana/2002/07-12-alpha-oops-v) were both left out of Alpha (the first edition of **Magic**), and were added into Beta.
 
 But five other cards not in Alpha were also added to Beta--basic lands. The original set had only two pictures for each basic land; Beta added a third for each.
 

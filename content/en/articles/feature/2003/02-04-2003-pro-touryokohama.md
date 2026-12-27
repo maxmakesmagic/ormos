@@ -200,7 +200,7 @@ Player registration will occur at the tournament site 2:00–7:00 P.M. on Thursd
 
 Registration for the Masters Series Gateway tournament is at 8:00 A.M. on Thursday at the tournament site.
 
-Players must have a signed waiver and consent form to compete at Pro Tour–Yokohama. Forms can be downloaded at [wizards.com/protour](https://web.archive.org/web/20030204000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite. Minors must have a parent or guardian's signature on these forms.
+Players must have a signed waiver and consent form to compete at Pro Tour–Yokohama. Forms can be downloaded at [wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite. Minors must have a parent or guardian's signature on these forms.
 
 Return the registration and waiver forms to Wizards of the Coast or bring them with you to registration. We will make forms available for competitors at registration, if necessary.
 
@@ -279,7 +279,7 @@ Registration for each event begins 30-60 minutes before the event is scheduled t
 
 **Thursday May 8**
 
-<table><tbody><tr><td><b>Time</b></td><td><b>Evt#</b></td><td><b>Cost</b></td><td><b>Event Title</b></td></tr><tr><td>09:00</td><td>001</td><td>Free</td><td><b>Masters Series – Yokohama 2003 Gateway (Invitation ONLY)</b></td></tr><tr><td></td><td colspan="3">Single Elimination. Extended.<br> Top 4 players advance to the Masters Series–Yokohama 2003 starting later in the evening. Open to invited players only. [Any player with a DCI constructed-format rating of 1900 or higher as of the May 26th ratings publish. Any player with 7+ pro points for the Yokohama03 Standings] See <a href="https://web.archive.org/web/20030204000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26">www.wizards.com/protour</a> for the invitation list. </td></tr><tr><td>13:00</td><td>002</td><td>¥ 3000</td><td><b>Pro Tour–Yokohama “Last Chance” Qualifier</b></td></tr><tr><td></td><td colspan="3">Sealed deck tournament using the limited rules; <i>Onslaught</i> Block Sealed, with Booster Draft Top 8. Top 4 Players gain entry to Pro Tour–Yokohama.</td></tr></tbody></table>
+<table><tbody><tr><td><b>Time</b></td><td><b>Evt#</b></td><td><b>Cost</b></td><td><b>Event Title</b></td></tr><tr><td>09:00</td><td>001</td><td>Free</td><td><b>Masters Series – Yokohama 2003 Gateway (Invitation ONLY)</b></td></tr><tr><td></td><td colspan="3">Single Elimination. Extended.<br> Top 4 players advance to the Masters Series–Yokohama 2003 starting later in the evening. Open to invited players only. [Any player with a DCI constructed-format rating of 1900 or higher as of the May 26th ratings publish. Any player with 7+ pro points for the Yokohama03 Standings] See <a href="/en/articles/feature/2010/08-26-pro-touramsterdam-artists">www.wizards.com/protour</a> for the invitation list. </td></tr><tr><td>13:00</td><td>002</td><td>¥ 3000</td><td><b>Pro Tour–Yokohama “Last Chance” Qualifier</b></td></tr><tr><td></td><td colspan="3">Sealed deck tournament using the limited rules; <i>Onslaught</i> Block Sealed, with Booster Draft Top 8. Top 4 Players gain entry to Pro Tour–Yokohama.</td></tr></tbody></table>
 
 **Friday May 9**  
  In order for events to begin on time, please arrive fifteen minutes before the scheduled starting time. 

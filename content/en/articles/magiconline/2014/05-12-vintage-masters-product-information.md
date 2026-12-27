@@ -86,9 +86,9 @@ render_recovery: []
 
 **Further Information** 
 
-*   [*Vintage Masters*'s City In a Bottle](https://web.archive.org/web/20140512000000/https://magic.wizards.com/en/articles/archive/city-bottle-2014-05-16)
+*   [*Vintage Masters*'s City In a Bottle](/en/articles/feature/2014/05-16-city-in-a-bottle)
 *   [Introducing *Vintage Masters*](/en/articles/feature/2013/10-21-introducing-vintage-masters)
-*   [**Magic Online**'s *Vintage Masters*](https://web.archive.org/web/20140512000000/https://magic.wizards.com/en/articles/archive/magic-onlines-vintage-masters-2013-10-23)
+*   [**Magic Online**'s *Vintage Masters*](/en/articles/arcana/2013/10-23-magic-onlines-vintage-masters-2)
 *   [*Vintage Masters*'s Special Rarity](/en/articles/arcana/2014/05-12-vintage-masterss-special-rarity)
 *   [**Magic Online**'s *Vintage Masters* Card Image Gallery](https://web.archive.org/web/20140512000000/https://magic.wizards.com/en/articles/archive/vintage-masters-card-image-gallery-2014-05-12)
 

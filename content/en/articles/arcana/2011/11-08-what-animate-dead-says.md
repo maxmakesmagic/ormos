@@ -135,7 +135,7 @@ There! That's complicated, but the rules team assures us that it works properly.
 
 ...right?
 
-Well, if you look closely at [the packaging for *Graveborn*](https://web.archive.org/web/20111108000000/https://magic.wizards.com/en/articles/archive/graveborn-2011-10-31), you'll see that we *are* printing [Animate Dead](https://web.archive.org/web/20111108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) soon. On November 18, in fact. So here's what it's going to look like!
+Well, if you look closely at [the packaging for *Graveborn*](/en/articles/arcana/2011/10-31-graveborn), you'll see that we *are* printing [Animate Dead](https://web.archive.org/web/20111108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animate+Dead) soon. On November 18, in fact. So here's what it's going to look like!
 
 ![Animate Dead](https://i.ormos.uk/71/86/718682663bb5275dade1fc83e885e7384bba89b92fbe611ad77f63572004b1dd.jpg)  
 

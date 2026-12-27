@@ -202,4 +202,4 @@ What, Mike, do you think I would be coy about this question? You seem to anticip
 
 ### Web Comic Wednesday!
 
-Vorthosian news flash! Today is the premiere episode of our new web comic Flight of the White Cat, a story about the nacatl planeswalker and native of Naya, Ajani Goldmane. Part One is up now, and Parts Two and Three will appear in Magic Arcana next Wednesday and the Wednesday after that. [Enjoy!](https://web.archive.org/web/20081008000000/https://magic.wizards.com/en/articles/archive/flight-white-cat-part-1-2008-10-08)
+Vorthosian news flash! Today is the premiere episode of our new web comic Flight of the White Cat, a story about the nacatl planeswalker and native of Naya, Ajani Goldmane. Part One is up now, and Parts Two and Three will appear in Magic Arcana next Wednesday and the Wednesday after that. [Enjoy!](/en/articles/arcana/2008/10-08-flight-of-the-white-cat-part-1-2)

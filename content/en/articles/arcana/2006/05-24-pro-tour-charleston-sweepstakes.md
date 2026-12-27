@@ -63,4 +63,4 @@ render_recovery: []
 ---
 ### Eligibility
 
-We're sorry, but due to legal reasons, you must be 18 years or older and a citizen of either the U.S. or Canada (excluding Quebec) to enter. See the [Official Rules](https://web.archive.org/web/20060524000000/https://magic.wizards.com/en/articles/archive/sweepstakes-official-rules-2006-05-24) for more information.
+We're sorry, but due to legal reasons, you must be 18 years or older and a citizen of either the U.S. or Canada (excluding Quebec) to enter. See the [Official Rules](/en/articles/arcana/2006/05-24-sweepstakes-official-rules) for more information.

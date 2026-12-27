@@ -69,7 +69,7 @@ archive_source:
   sha256: 17c5769efc69c926761ccdea8ee436763f206ccec92775984eddd3b859ad0b37
 render_recovery: []
 ---
-Last week, we discussed how you can protect yourself and your personal information (See [Part 1](https://web.archive.org/web/20110629000000/https://magic.wizards.com/en/articles/archive/great-online-gaming-experiences-start-you-part-1-2011-06-22) of this series). This week, we’re focusing on scams and taking steps to ensure you don’t become a victim. 
+Last week, we discussed how you can protect yourself and your personal information (See [Part 1](/en/articles/magiconline/2011/06-22-great-online-gaming-experiences-start-with-you-part-1) of this series). This week, we’re focusing on scams and taking steps to ensure you don’t become a victim. 
 
 **Be Wary of Websites That Offer **Magic Online** "Cheats"**
 

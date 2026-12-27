@@ -90,4 +90,4 @@ Cards and decks from *Planechase*'s 2012 Edition are able to be played with deck
 *   [FAQ](https://web.archive.org/web/20120514000000/http://magic.wizards.com/en/node/634781)
 *   [Original *Planechase* Rules PDF](https://web.archive.org/web/20120514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/features/feature51_Planechase_Game_Rules.pdf) (270 KB)
 *   [Original *Planechase* Rules Article](https://web.archive.org/web/20120514000000/http://magic.wizards.com/en/node/683841)
-*   [Arcana announcement](https://web.archive.org/web/20120514000000/http://magic.wizards.com/en/articles/archive/announcing-planechase-2012-edition-2011-11-23)
+*   [Arcana announcement](/en/articles/arcana/2011/11-23-announcing-planechase-2012-edition)

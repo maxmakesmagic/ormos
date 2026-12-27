@@ -85,7 +85,7 @@ archive_source:
   sha256: 663bf46dbb5357dc0fd8334a5c01fd123752e452e79de54ce08dc0f33453faa5
 render_recovery: []
 ---
-Last week I [shared some design stories](https://web.archive.org/web/20110926000000/https://magic.wizards.com/en/articles/archive/scary-stories-part-1-2011-09-19) about cards we had already previewed. Today are design stories about the rest of the cards. Enjoy!
+Last week I [shared some design stories](/en/articles/makingmagic/2011/09-19-scary-stories-part-1) about cards we had already previewed. Today are design stories about the rest of the cards. Enjoy!
 
 ![](https://i.ormos.uk/9d/92/9d92c8816491f731ecdb5e470781f79b23d63d11fd257fe0477f81e826c8bfff.jpg)
 

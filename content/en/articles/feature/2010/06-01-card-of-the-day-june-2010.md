@@ -119,7 +119,7 @@ render_recovery: []
 
 ![Gigadrowse](https://i.ormos.uk/7f/6f/7f6f77a36502f1c7d09c59d58a13d736085ab15214ff4caaca2d469f164bd43d.jpg)
 
-**[Gigadrowse](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)** – *Guildpact* common. [Gigadrowse](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) just naturally lends itself to complicated situations. Like elaborate puzzles. Such as, for example, a couple of [these puzzles](https://web.archive.org/web/20100601000000/https://magic.wizards.com/en/articles/archive/magic-puzzling%E2%80%94guildpact-2006-02-27) from 2006. Enjoy!
+**[Gigadrowse](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse)** – *Guildpact* common. [Gigadrowse](https://web.archive.org/web/20100601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gigadrowse) just naturally lends itself to complicated situations. Like elaborate puzzles. Such as, for example, a couple of [these puzzles](/en/articles/feature/2006/02-27-magic-the-puzzlingguildpact) from 2006. Enjoy!
 
 ![Meglonoth](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meglonoth)
 

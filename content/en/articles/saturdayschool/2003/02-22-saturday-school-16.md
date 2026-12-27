@@ -85,7 +85,7 @@ Please have a go at answering, even if you're not sure which is the right answer
 
 ### Correction
 
-I goofed [last week](https://web.archive.org/web/20030222000000/https://magic.wizards.com/en/articles/archive/saturday-school-15-2003-02-15).
+I goofed [last week](/en/articles/saturdayschool/2003/02-15-saturday-school-15).
 
 The question was “How can I get my opponent to deck himself with [Trade Secrets](https://web.archive.org/web/20030222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trade+Secrets)?”
 

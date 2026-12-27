@@ -87,7 +87,7 @@ Singleton isn't a new topic for me. As a refresher, though, here are the simple 
 *   Minimum of 60 cards.
 *   Your deck can only contain a maximum of one copy of any card except basic land.
 
-Check out my [first article on Singleton](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/intotheaether-loves-counters-2004-10-19) for some initial insights on the format and tips for deck construction. [My second article](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/intotheaether-keeps-it-simple-2004-10-26) dives into a deck very close to my heart and gives you a sample game on which to gnaw (this article also happened to occur the week before the *Champions of Kamigawa* Release Events, demonstrating that I am nothing if not consistent). Since these articles, sanctioned Singleton tournaments have begun, running twice per week. It's a format definitely rising in popularity, Scott Larabee tells me.
+Check out my [first article on Singleton](/en/articles/intotheaether/2004/10-19-intotheaether-loves-counters) for some initial insights on the format and tips for deck construction. [My second article](/en/articles/intotheaether/2004/10-26-intotheaether-keeps-it-simple) dives into a deck very close to my heart and gives you a sample game on which to gnaw (this article also happened to occur the week before the *Champions of Kamigawa* Release Events, demonstrating that I am nothing if not consistent). Since these articles, sanctioned Singleton tournaments have begun, running twice per week. It's a format definitely rising in popularity, Scott Larabee tells me.
 
 Because you can only have one copy of any card in your deck, Singleton has a very low barrier of entry. Finding four of every Ninja you want in your Ninja deck might take a while, but finding one of each is a lot easier. Maybe this is why Singleton is so popular; Not only are games highly varied, but the budget deckbuilder is on more equal footing than in other formats.
 
@@ -117,7 +117,7 @@ If there is one thing that artifacts are good at doing, it's creating mana. Ther
 
 ### +1/+1 Counters
 
-Two different artifact themes play around with +1/+1 counters: Modular and the Clockwork creatures. There are enough of both to make the heart of a bizarre artifact creature deck that probably also plays Green to benefit from Phantom creatures, [Forgotten Ancient](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient), etc. Oddly enough, this is the one artifact-based theme I've already tried in Singleton. My latest +1/+1 counter [creation](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/articles/archive/champions-intotheaether-2004-11-09) is a bit of a mess, but still fun to play.
+Two different artifact themes play around with +1/+1 counters: Modular and the Clockwork creatures. There are enough of both to make the heart of a bizarre artifact creature deck that probably also plays Green to benefit from Phantom creatures, [Forgotten Ancient](https://web.archive.org/web/20050301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient), etc. Oddly enough, this is the one artifact-based theme I've already tried in Singleton. My latest +1/+1 counter [creation](/en/articles/intotheaether/2004/11-09-champions-of-intotheaether) is a bit of a mess, but still fun to play.
 
 ### Charge Counters
 

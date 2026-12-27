@@ -133,7 +133,7 @@ Saitou, Tomoharu 2-0
       
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20200818214623/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93melbourne-event-information-2009-07-24): Fact Sheet
+    [Info](/en/articles/feature/2009/07-24-grand-prixmelbourne-event-information): Fact Sheet
 
 ## INFORMATION
 

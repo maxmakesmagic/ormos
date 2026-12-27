@@ -802,4 +802,4 @@ While all the sharks were circling around the free entries being given away at S
 
 Next year's Grand Prix participation card is a Constructed staple card, which is ironic since it is so good at destroying things. Sign up for any Grand Prix during the 2011 season (look for the packed schedule to be posted very soon) and you will be able to add a shiny [Maelstrom Pulse](https://web.archive.org/web/20101015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Pulse) to your binder.
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](https://web.archive.org/web/20101015000000/https://magic.wizards.com/en/articles/archive/magic-online-scars-mirrodin-release-events-2010-10-05)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

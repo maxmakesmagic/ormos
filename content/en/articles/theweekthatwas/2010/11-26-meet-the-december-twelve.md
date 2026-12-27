@@ -349,4 +349,4 @@ Bing had a hard time imagining a modern player being competitive without the aid
 
   
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](https://web.archive.org/web/20101126000000/https://magic.wizards.com/en/articles/archive/fire-lightning-and-deck-list-2010-11-08)
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20120520232049/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list-2)

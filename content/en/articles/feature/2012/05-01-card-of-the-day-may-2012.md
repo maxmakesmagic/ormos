@@ -123,7 +123,7 @@ render_recovery: []
 
 ![Gustcloak Runner](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gustcloak+Runner)
 
-**[Gustcloak Runner](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Runner)** – *Onslaught* common. When Jay Moldenhauer-Salazar made *Onslaught*-centric chess-themed decks [for Daily MTG](https://web.archive.org/web/20120501000000/https://magic.wizards.com/en/articles/archive/picking-pieces-2002-11-28), he used [Gustcloak Runner](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Runner) and [Glory Seeker](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) to represent the pawns on the grounds that they're Soldiers.
+**[Gustcloak Runner](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Runner)** – *Onslaught* common. When Jay Moldenhauer-Salazar made *Onslaught*-centric chess-themed decks [for Daily MTG](/en/articles/houseofcards/2002/11-28-picking-the-pieces), he used [Gustcloak Runner](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustcloak+Runner) and [Glory Seeker](https://web.archive.org/web/20120501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glory+Seeker) to represent the pawns on the grounds that they're Soldiers.
 
 ![25871](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=25871)
 

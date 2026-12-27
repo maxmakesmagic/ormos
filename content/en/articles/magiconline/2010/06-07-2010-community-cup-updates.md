@@ -77,7 +77,7 @@ If so, bring your Standard or EDH decks and join us at 6pm Tuesday, June 8th at 
 
 See you there!
 
-The Community Team has begun to arrive in beautiful Renton, WA, chomping at the bit to square off against the **Wizards of the Coast Team** and battle for glory and a *Mirrodin* block draft for the public at large! Make sure you have made your contribution to the Community Cup threads so you too can [reap the rewards](https://web.archive.org/web/20100607000000/https://magic.wizards.com/en/articles/archive/2010-community-cup-limited-formats-2010-05-08) of a Community Team victory! 
+The Community Team has begun to arrive in beautiful Renton, WA, chomping at the bit to square off against the **Wizards of the Coast Team** and battle for glory and a *Mirrodin* block draft for the public at large! Make sure you have made your contribution to the Community Cup threads so you too can [reap the rewards](/en/articles/magiconline/2010/05-08-2010-community-cup-limited-formats) of a Community Team victory! 
 
 Use the schedule below to follow along in **Magic Online** and root for your team!
 

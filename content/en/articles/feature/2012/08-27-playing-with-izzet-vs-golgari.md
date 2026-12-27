@@ -123,7 +123,7 @@ With decks in hand, we sat down and did battle. I had the Izzet deck and he had 
 
 ![Niv-Mizzet, Dracogenius](https://i.ormos.uk/24/a6/24a64ec02c6bb0e69ba306135425847c9d246404401895e82cccbb6a7bb51282.jpg)
 
-The Izzet deck is all about utilizing instants and sorceries to great effect, especially making use of the new *Return to Ravnica* mechanic, overload. Now, some of you might remember the first Great Designer Search, which had [Ken Nagle](https://web.archive.org/web/20120827000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=kenneth%20nagle) as a participant; in fact, overload is his mechanic from that contest, which he called "dispersion" in [Episode 2](https://web.archive.org/web/20120827000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-2-%E2%80%93-%E2%80%9Cgimme-five%E2%80%9D-2006-11-02). What it does, well... rather than tell you, let me show you with a new Izzet card in *Return to Ravnica*: Street Spasm!
+The Izzet deck is all about utilizing instants and sorceries to great effect, especially making use of the new *Return to Ravnica* mechanic, overload. Now, some of you might remember the first Great Designer Search, which had [Ken Nagle](https://web.archive.org/web/20120827000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=kenneth%20nagle) as a participant; in fact, overload is his mechanic from that contest, which he called "dispersion" in [Episode 2](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five). What it does, well... rather than tell you, let me show you with a new Izzet card in *Return to Ravnica*: Street Spasm!
 
  
 

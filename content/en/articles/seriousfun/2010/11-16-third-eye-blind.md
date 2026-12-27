@@ -179,7 +179,7 @@ So let's look at something a more interesting, like this little ditty:
 
  
 
-If you [missed it last week](https://web.archive.org/web/20101116000000/https://magic.wizards.com/en/articles/archive/magic-online-deck-series-legacy-2010-11-11), this is one of the two new decks part of the ***Magic Online** Deck Series* and this one happens to be legal to play Legacy. It's got all the explosions and electrical discharges from the sky I like along with a few critters that play nice with it all. But there's something else about this list that's just as similar to the first: it's still not Serious Fun material.
+If you [missed it last week](/en/articles/arcana/2010/11-11-magic-online-deck-series-legacy), this is one of the two new decks part of the ***Magic Online** Deck Series* and this one happens to be legal to play Legacy. It's got all the explosions and electrical discharges from the sky I like along with a few critters that play nice with it all. But there's something else about this list that's just as similar to the first: it's still not Serious Fun material.
 
 ![](https://i.ormos.uk/72/2c/722c66c4735b342ea70e8dcd2cdfc11674827273126ffd7e57e1291bc83f1f32.jpg)
 

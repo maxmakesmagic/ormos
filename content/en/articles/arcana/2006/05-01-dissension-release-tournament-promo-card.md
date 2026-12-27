@@ -61,10 +61,10 @@ archive_source:
   sha256: e2e76f50bea3e4720b38ba1a2bd2fe47a867071e9c2c43e3c73f68834b8fdd42
 render_recovery: []
 ---
-T minus one work- or school-week and counting until this weekend's [*Dissension* release tournaments](https://web.archive.org/web/20060501000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-25). Ready to play? [Find a local shop](https://web.archive.org/web/20060501000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-25) where you can bust open some *Dissension* packs and finally fight with all ten guilds. It's the release tournament -- all the fun of the prerelease, but with a different promo card. 
+T minus one work- or school-week and counting until this weekend's [*Dissension* release tournaments](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet). Ready to play? [Find a local shop](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet) where you can bust open some *Dissension* packs and finally fight with all ten guilds. It's the release tournament -- all the fun of the prerelease, but with a different promo card. 
 
 Oh, and this is the card: 
 
 ![Foil Promo Azorius Guildmage](https://i.ormos.uk/66/34/66345a2c7080eb13fd921f4d3fde7e756bbeb72e60ea3ab17f4082193471fc48.jpg)  
 
-Mmm, foily promo [Azorius Guildmage](https://web.archive.org/web/20060501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Guildmage). Ready to [find a shop](https://web.archive.org/web/20060501000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-25) now? Okay, maybe you're going to Pro Tour-Prague. In that case, you're excused. But otherwise, [click away](https://web.archive.org/web/20060501000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-25).
+Mmm, foily promo [Azorius Guildmage](https://web.archive.org/web/20060501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Guildmage). Ready to [find a shop](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet) now? Okay, maybe you're going to Pro Tour-Prague. In that case, you're excused. But otherwise, [click away](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet).

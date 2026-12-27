@@ -106,7 +106,7 @@ There's another question, though, one I still discuss on a regular basis with fr
 
 One of the things I find fascinating about **Magic** is that the five colors represent not only slices of the game's mechanics and flavor, but also actual philosophies—five very different ways of looking at the world. It's pretty rare that one color will sum up someone's attitude; more commonly, the answer to this question is a color pair, or sometimes a color trio.
 
-The colors that best describe someone may not be the colors they prefer to play; in fact, they often aren't. [My friend Dave](https://web.archive.org/web/20080708000000/https://magic.wizards.com/en/articles/archive/magic-dossier-dave-guskin-2008-03-17) is blue-white to the core (seriously, I took a sample), but he frequently smashes me with little red creatures and burn spells, and neither of his two Elder Dragon Highlander decks have any blue or white in them.
+The colors that best describe someone may not be the colors they prefer to play; in fact, they often aren't. [My friend Dave](/en/articles/arcana/2008/03-17-magic-dossier-dave-guskin) is blue-white to the core (seriously, I took a sample), but he frequently smashes me with little red creatures and burn spells, and neither of his two Elder Dragon Highlander decks have any blue or white in them.
 
 For me, though, the color pair that best describes my personality and philosophy is also the color pair that I most enjoy playing, and the one that best matches my style of play, and that's why I was so excited when I found out I'd be previewing this card.
 

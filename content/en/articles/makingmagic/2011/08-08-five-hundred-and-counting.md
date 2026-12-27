@@ -417,13 +417,13 @@ This is week two of ***Magic** 2011* previews. Instead of sticking to a single t
 
 This was a mailbag column with two small twists. One, all my questions came from my Twitter account (@[maro254](http://twitter.com/#!/maro254)) and two, each question had to start with the word "How." I'm a big fan of feedback columns and I enjoyed that I finally did one with a theme for the questions.
 
-**Week #447 (July 19, 2010) – "[The Multiplay's The Thing](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/multiplays-thing-2010-07-19)"**
+**Week #447 (July 19, 2010) – "[The Multiplay's The Thing](/en/articles/makingmagic/2010/07-19-the-multiplays-the-thing)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 It was Multiplayer Week, and I did something a little more interactive. The article was made up of cards that I asked you, the audience, to see if you could improve to make them better for multiplayer play. I really enjoyed the reader interactivity, and rereading it for this column has made me want to do another one like it.
 
-**Week #448 (July 26, 2010) – "[Know How, Part 2](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/making-memories-2010-08-09)"**
+**Week #448 (July 26, 2010) – "[Know How, Part 2](/en/articles/feature/2010/08-09-making-memories)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -431,13 +431,13 @@ This was Part 2 of my feedback column. The reason it went to two parts is that m
 
 ![](https://i.ormos.uk/53/41/53418993178135a562d721c51b675555ef21d3afbec2b71a981760e6285f7264.jpg)  
 
-**Week #449 (August 2, 2010) – "[Feedback To Basics](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/feedback-basics-2010-08-02)"**
+**Week #449 (August 2, 2010) – "[Feedback To Basics](/en/articles/feature/2010/08-02-feedback-to-basics)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Feedback Week. As I had just done a two-parter feedback column, I decided to make my article about how to give feedback. One of the most useful parts of this article is that it listed the Twitter accounts of every Wizards employee at the time who worked on **Magic**.
 
-**Week #450 (August 9, 2010) – "[Playing With Memories](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/playing-memories-2010-08-09)"**
+**Week #450 (August 9, 2010) – "[Playing With Memories](/en/articles/makingmagic/2010/08-09-playing-with-memories)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
@@ -445,19 +445,19 @@ Due to a personal issue, I missed my first **Magic** column ever and had to fill
 
 ![](https://i.ormos.uk/90/a2/90a2551b7478c0fbf95442f6b402541f29541c5307abe5f329bf250475a62850.jpg)  
 
-**Week #451 (August 16, 2010) – "[Gimme a Hand](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/gimme-hand-2010-08-16)"**
+**Week #451 (August 16, 2010) – "[Gimme a Hand](/en/articles/makingmagic/2010/08-16-gimme-a-hand)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Opening Hand Week, so I wrote seven mini articles about the opening hand. (The seven articles represented the seven draws I could take with my opening hand. It sounded better in my head.) The most interesting thing the column addresses is why **Magic** has an opening hand of specifically seven.
 
-**Week #452 (August 23, 2010) – "[Making Memories](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/making-memories-2010-08-23)"**
+**Week #452 (August 23, 2010) – "[Making Memories](/en/articles/makingmagic/2010/08-23-making-memories)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 The article two back. I lied to you. Why? Well, I did it to make a point about memory. Some players loved the idea and didn't mind the manipulation on my part, as I was doing it for an important reason. Other readers were incensed that I lied to them. This goes down as one of my most controversial columns of all time. I like it a lot and feel like they are both full of very important information. One of the funniest parts of this column is that I got as many of my tweeps as possible to admit to remembering the completely made-up column from eight years earlier and then included all their tweets in the column.
 
-**Week #453 (August 30, 2010) – "[Thank You Sir, May I Have Another](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/thank-you-sir-may-i-have-another-2010-08-30)"**
+**Week #453 (August 30, 2010) – "[Thank You Sir, May I Have Another](/en/articles/greatdesignersearch2/2010/08-30-thank-you-sir-may-i-have-another)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -473,13 +473,13 @@ It's the first week of *Scars of Mirrodin* previews, but it might as well have b
 
 ![](https://i.ormos.uk/36/6d/366d56f5585a2d5b534f21dfe05df912c03fdb5ada5471e0845b2e63571dbaf2.jpg)  
 
-**Week #455 (September 13, 2010) – "[Something Wicked This Way Comes, Part 2"](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/something-wicked-way-comes-part-2-2010-09-13)"**
+**Week #455 (September 13, 2010) – "[Something Wicked This Way Comes, Part 2"](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 Part 2 of my *Scars of Mirrodin* preview talks about all the things we had to do to build up the Mirrodin side of the design, including the design of metalcraft.
 
-**Week #456 (September 20, 2010) – "[Something Wicked This Way Comes, Part 3](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/something-wicked-way-comes-part-3-2010-09-20)"**
+**Week #456 (September 20, 2010) – "[Something Wicked This Way Comes, Part 3](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -497,7 +497,7 @@ Normally I do my annual State of Design before the previews begin for the fall s
 
 It was Proliferate Week, so I spent the column talking about the mechanic's design.
 
-**Week #459 (October 11, 2010) – "[A Different World](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/different-world-2010-10-11)"**
+**Week #459 (October 11, 2010) – "[A Different World](/en/articles/greatdesignersearch2/2010/10-11-a-different-world)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -505,7 +505,7 @@ It was Proliferate Week, so I spent the column talking about the mechanic's desi
 
 ![](https://i.ormos.uk/08/64/08643ff2e1de51ab720a9659fea75b72e3015386674dbcaf8a187d5b1b593d7e.jpg)  
 
-**Week #460 (October 18, 2010) – "[I Want to Threshold Your Hand (Or Possibly My Artifacts)](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/i-want-threshold-your-hand-or-possibly-my-artifacts-2010-10-18)"**
+**Week #460 (October 18, 2010) – "[I Want to Threshold Your Hand (Or Possibly My Artifacts)](/en/articles/makingmagic/2010/10-18-i-want-to-threshold-your-hand-or-possibly-my-artifacts)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -517,7 +517,7 @@ It was Metalcraft Week, so I told the design story of metalcraft. Be warned—pa
 
 One of the tests candidates had to pass to advance in The Great Designer Search 2 was a fifty-question multiple-choice test. This column gave the readers a chance to take the test and have it graded. Then for each question I gave what we considered the right answer and explained why. If you've never taken the test and are curious to test your design knowledge, I suggest giving it a try!
 
-**Week #462 (November 1, 2010) – "[The Power of Passion](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/power-passion-2010-11-01)"**
+**Week #462 (November 1, 2010) – "[The Power of Passion](/en/articles/makingmagic/2010/11-01-the-power-of-passion)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
@@ -533,13 +533,13 @@ Two weeks earlier I walked everyone through the GDS2 multiple-choice test. This 
 
 ![](https://i.ormos.uk/5e/de/5ede02836f681b499142a989409534b5e633bdfce12af1d7a533cf9ddafea3ea.jpg)  
 
-**Week #464 (November 15, 2010) – "[Feel the Burn](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/feel-burn-2010-11-15)"**
+**Week #464 (November 15, 2010) – "[Feel the Burn](/en/articles/makingmagic/2010/11-15-feel-the-burn)"**
 
 ![](https://i.ormos.uk/8f/0e/8f0e97599857d9f82196091aa87555b8d67842f2b4963c57482f88e258c25436.jpg)
 
 It was Burn Week, so I talked about the various designs for direct damage. Most of what I said could be easily figured out, and I don't feel I added enough content beyond the obvious.
 
-**Week #465 (November 22, 2010) – "[That's Going To Leave Scars, Part I](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-1-2010-11-22)"**
+**Week #465 (November 22, 2010) – "[That's Going To Leave Scars, Part I](/en/articles/makingmagic/2010/11-22-thats-going-to-leave-scars-part-1)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -547,37 +547,37 @@ Every set I do a column where I walk through the set and tell stories card-by-ca
 
 ![](https://i.ormos.uk/3a/e6/3ae638913f6598ca5ab7d3ee8704c99c03ef19fbd00a118701732452365f953b.jpg)![](https://i.ormos.uk/6d/05/6d05e28967faf1590401b32ffe566905a02f9889f11c6b4bbf8b2e4e3f8ad63a.jpg)
 
-**Week #466 (November 29, 2010) – "[Imprints Charming](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/imprints-charming-2010-11-29)"**
+**Week #466 (November 29, 2010) – "[Imprints Charming](/en/articles/greatdesignersearch2/2010/11-29-imprints-charming)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Imprint Week, and once again I was in a bind as I had already written a column about its design. Instead I chose to talk about why some mechanics don't exist at common. The column is a little Nuts & Bolts-y but has a lot of important bigger-picture design information.
 
-**Week #467 (December 6, 2010) – "[That's Going To Leave Scars, Part 2](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-2-2010-12-06)"**
+**Week #467 (December 6, 2010) – "[That's Going To Leave Scars, Part 2](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 This second card-by-card column gets us up to the letter L.
 
-**Week #468 (December 13, 2010) – "[The Darksteel Returns](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/darksteel-returns-2010-12-13)"**
+**Week #468 (December 13, 2010) – "[The Darksteel Returns](/en/articles/makingmagic/2010/12-13-the-darksteel-returns)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Darksteel Week (as opposed to *Darksteel* Week), so I explained how exactly the indestructible mechanic came about.
 
-**Week #469 (December 20, 2010) – "[The Ten Principles of Good Design, Parts 1 and 2](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/ten-principles-good-design-parts-1-and-2-2010-12-20)" (REPEAT)**
+**Week #469 (December 20, 2010) – "[The Ten Principles of Good Design, Parts 1 and 2](/en/articles/makingmagic/2010/12-20-the-ten-principles-of-good-design-parts-1-and-2)" (REPEAT)**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 It was the first week of our winter break, which meant it was time for the "Best Of" reprints. I chose my two-parter about the design lessons of Dieter Rams as my favorite design column of 2010.
 
-**Week #470 (December 27, 2010) – "[Making Memories](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/playing-memories-2010-12-27)" (REPEAT)**
+**Week #470 (December 27, 2010) – "[Making Memories](/en/articles/makingmagic/2010/12-27-playing-with-memories)" (REPEAT)**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 For the second "Best Of" column I chose my follow-up to my memories column. Note that the column lists the name of the initial article, "Playing with Memories," but actually prints the follow-up "Making Memories".
 
-**Week #471 (January 3, 2011) – "[That's Going To Leave Scars, Part 3](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/thats-going-leave-scars-part-3-2011-01-03)"**
+**Week #471 (January 3, 2011) – "[That's Going To Leave Scars, Part 3](/en/articles/makingmagic/2011/01-03-thats-going-to-leave-scars-part-3)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -589,37 +589,37 @@ I stretched this column as far as I could and it got me three columns. This is t
 
 *Mirrodin Besieged* previews create a weird quirk where we had two non-theme weeks in a row. I used my column to do something I'm ashamed I hadn't thought to do earlier: give some big-time props to development. I often give them a hard time in my column (they tend to be the ones trying to stop me from doing whatever awesome thing I want to do), so I felt it was important to have a column that explains why they're so important for design and for **Magic**. This column also has my yearly family holiday card. It was late as, well, we had gotten it out a little later than normal (and I forgot to bring it in to the office a week earlier).
 
-**Week #473 (January 17, 2011) – "[Under *Besiege*, Part 1](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/under-besiege-part-1-2011-01-17)"**
+**Week #473 (January 17, 2011) – "[Under *Besiege*, Part 1](/en/articles/makingmagic/2011/01-17-under-besiege-part-1)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was week one of *Mirrodin Besieged* previews, so I introduced the design team and explained how exactly one designs a set to reflect a war.
 
-**Week #474 (January 24, 2011) – "[Under *Besiege*, Part II](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/under-besiege-part-2-2011-01-24)"**
+**Week #474 (January 24, 2011) – "[Under *Besiege*, Part II](/en/articles/makingmagic/2011/01-24-under-besiege-part-2)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 *Mirrodin Besieged* Preview Week 2 had me delving a little deeper into what it meant for design to have the Phyrexians further their corruption and for the Mirrans to finally get a clue what was going on.
 
-**Week #475 (January 31, 2011) – "[War Stories](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/war-stories-2011-01-31)"**
+**Week #475 (January 31, 2011) – "[War Stories](/en/articles/feature/2011/01-31-war-stories)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 This is my card-by-card column for *Mirrodin Besieged*. The biggest issue I talk about is the controversy surrounding the card [Blightsteel Colossus](https://web.archive.org/web/20110808000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blightsteel+Colossus).
 
-**Week #476 (February 7, 2011) – "[Fight Club, Part 1](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/fight-club-part-1-2011-02-07)"**
+**Week #476 (February 7, 2011) – "[Fight Club, Part 1](/en/articles/makingmagic/2011/02-07-fight-club-part-1)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Battle Cry Week, so I decided to dig in deep and explore all the design space of combat mechanics. This column and its follow-up are very nitty-gritty but they do show all the nuances that design has to be aware of. This column wasn't created to be a two-parter. It just turned out that when I wrote everything down it was too long for just one column.
 
-**Week #477 (February 14, 2011) – "[Fight Club, Part 2](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/fight-club-part-2-2011-02-14)"**
+**Week #477 (February 14, 2011) – "[Fight Club, Part 2](/en/articles/makingmagic/2011/02-14-fight-club-part-2)"**
 
 ![](https://i.ormos.uk/8f/0e/8f0e97599857d9f82196091aa87555b8d67842f2b4963c57482f88e258c25436.jpg)
 
 I rated Part 2 two stars because this column was not interesting enough to take up two full columns. As I doubt I could fit it into one column, odds are I was supposed to write a different column last week and this week.
 
-**Week #478 (February 21, 2011) – "[Pick a Side, Any Side](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/pick-side-any-side-2011-02-21)"**
+**Week #478 (February 21, 2011) – "[Pick a Side, Any Side](/en/articles/makingmagic/2011/02-21-pick-a-side-any-side)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -641,13 +641,13 @@ It was Pick a Side Week, and each columnist was asked to pick a side in the Mirr
 
 When I started the Nuts & Bolts columns three years ago I thought I was going to be writing to a very narrow group of readers. It turns out that more people than I thought are designing their own sets in their spare time. Also, the Nuts & Bolts have been a good way to demonstrate a lot of the craft that goes into design.
 
-**Week #480 (March 7, 2011) – "[What Do You Do for a Living Weapon?](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/what-do-you-do-living-weapon-2011-03-07)"**
+**Week #480 (March 7, 2011) – "[What Do You Do for a Living Weapon?](/en/articles/makingmagic/2011/03-07-what-do-you-do-for-a-living-weapon)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was Living Weapon Week, but instead of a normal design rundown, I went to Twitter and let my tweeps ask the questions they had about the design of living weapon.
 
-**Week #481 (March 14, 2011) – "[A Roseanne By Any Other Name, Part 1](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/roseanne-any-other-name-part-1-2011-03-14)"**
+**Week #481 (March 14, 2011) – "[A Roseanne By Any Other Name, Part 1](/en/articles/makingmagic/2011/03-14-a-roseanne-by-any-other-name-part-1)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
@@ -655,13 +655,13 @@ My time on the writing staff of the television show *Roseanne* has long been a r
 
 ![](https://i.ormos.uk/8e/13/8e13a7a2d5f7fe2937e8e4a4a634e3f58a88fa84e7c8c512166c4efee048818b.jpg)  
 
-**Week #482 (March 21, 2011) – "[Looking in the *Mirrodin*](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/looking-mirrodin-2011-03-21)"**
+**Week #482 (March 21, 2011) – "[Looking in the *Mirrodin*](/en/articles/makingmagic/2011/03-21-looking-in-the-mirrodin)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was Mirrodin Week, but instead of talking about the set *Mirrodin*, I talked about the plane Mirrodin and how it got created. I liked the structure of this column (mimicking a technique used a lot in film), but it wasn't as well received as I had hoped. This column is one of the few times, though, where I talk about how a plane is created creatively.
 
-**Week #483 (March 28, 2011) – "[A Roseanne By Any Other Name, Part 2](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/roseanne-any-other-name-part-2-2011-03-28)"**
+**Week #483 (March 28, 2011) – "[A Roseanne By Any Other Name, Part 2](/en/articles/makingmagic/2011/03-28-a-roseanne-by-any-other-name-part-2)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -669,37 +669,37 @@ Of this three-part column, this middle one was the weakest link. I felt it was i
 
 ![](https://i.ormos.uk/c7/b3/c7b30581ac5bc4bcdd52b16d359deb3dc4e9a2ceb5a6d3622d3078608f6ddbd0.jpg)  
 
-**Week #484 (April 4, 2011) – "[The Untold Story (Well, Until Today)](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/untold-story-well-until-today-2011-04-04)"**
+**Week #484 (April 4, 2011) – "[The Untold Story (Well, Until Today)](/en/articles/makingmagic/2011/04-04-the-untold-story-well-until-today)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 One of the problems I have with my column is that I often can't tell the story of a set when it first comes out. The design of *Scars of Mirrodin* had a compelling story, but I had to hold back because I didn't want to give away the ending to the block. Once the ending was known, though, I was able to write this story that explained the big shift in the block's design.
 
-**Week #485 (April 11, 2011) – "[A Roseanne By Any Other Name, Part 3](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/roseanne-any-other-name-part-3-2011-04-11)"**
+**Week #485 (April 11, 2011) – "[A Roseanne By Any Other Name, Part 3](/en/articles/makingmagic/2011/04-11-a-roseanne-by-any-other-name-part-3)"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
 I saved the best for last in this three-parter. When I set out to write a personal column, this is exactly the kind of article I want to write. This article is me coming clean with what was a very difficult time in my life and explaining a key life lesson that I believe led me to this very job.
 
-**Week #486 (April 18, 2011) – "[Common Knowledge](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/common-knowledge-2011-04-18)"**
+**Week #486 (April 18, 2011) – "[Common Knowledge](/en/articles/makingmagic/2011/04-18-common-knowledge)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was Common Week (again!), so I wrote a very thorough article about designing commons and what they mean to the set. This is a very meaty design article, one that might not seem like one at first glance.
 
-**Week #487 (April 25, 2011) – "[Phyrexian Powers: International Mana Mystery](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/phyrexian-powers-international-mana-mystery-2011-04-25)"**
+**Week #487 (April 25, 2011) – "[Phyrexian Powers: International Mana Mystery](/en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was the first week of *New Phyrexia* previews, so I introduced the design team and explained the design of Phyrexian mana. This title is in my all-time top 5 for "Making **Magic**" column titles.
 
-**Week #488 (May 2, 2011) – "[Touch of Evil](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/touch-evil-2011-05-02)"**
+**Week #488 (May 2, 2011) – "[Touch of Evil](/en/articles/makingmagic/2011/05-02-touch-of-evil)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 For the second week of *New Phyrexia* previews I talked about how Ken and his design team captured the feel of New Phyrexia. The block's whole set-up built to the payout of this set and it required a lot of work by the design and development teams to supply a proper payout.
 
-**Week #489 (May 9, 2011) – "[This Issue Is Legen – Wait for It – Dary](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/issue-legen%E2%80%94wait-it%E2%80%94dary-2011-05-09)"**
+**Week #489 (May 9, 2011) – "[This Issue Is Legen – Wait for It – Dary](/en/articles/makingmagic/2011/05-09-the-issue-is-legenwait-for-itdary)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
@@ -707,7 +707,7 @@ It was Praetor Week, but I decided to take the theme in a slightly different dir
 
 ![](https://i.ormos.uk/4c/71/4c71be84b58a2751e3ca6a57142edfc40d22e02cd7faa967874548f3d8d52010.jpg)  
 
-**Week #490 (May 16, 2011) – "[Cards Up My Sleeve](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/cards-my-sleeve-2011-05-16)"**
+**Week #490 (May 16, 2011) – "[Cards Up My Sleeve](/en/articles/makingmagic/2011/05-16-cards-up-my-sleeve)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -721,7 +721,7 @@ There is little more misunderstood than the importance of **Magic**'s mana to it
 
 ![](https://i.ormos.uk/be/94/be9404f44a9cab1760cd548c596a3c21a7a908c543fe5ea9390bbe0cdd782cb1.jpg)  
 
-**Week #491 (May 30, 2011) – "[Mana Action](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/mana-action-2011-05-30)" (REPEAT)**
+**Week #491 (May 30, 2011) – "[Mana Action](/en/articles/makingmagic/2011/05-30-mana-action)" (REPEAT)**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 
@@ -743,19 +743,19 @@ Phyrexian mana upset numerous players because it messed with the color pie. This
 
 ![](https://i.ormos.uk/06/4e/064e26c6ecaae162635c206a2d75ae62db7e1834d45a58f6320cb043e8cbacc8.jpg)  
 
-**Week #494 (June 20, 2011) – "[Word of Commander](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/word-commander-2011-06-20)"**
+**Week #494 (June 20, 2011) – "[Word of Commander](/en/articles/makingmagic/2011/06-20-word-of-commander)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 It was Commander Week so I gave my designer-eye thoughts on the Commander format. Part of my audience agreed with many of my observations, while others felt I "didn't get it."
 
-**Week #495 (June 27, 2011) – "[Putting on a Core Set](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/putting-core-set-2011-06-27)"**
+**Week #495 (June 27, 2011) – "[Putting on a Core Set](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 It was the first week of ***Magic** 2012* previews. I introduce the design team and explain the many issues that they had to address while making a new core set in the mold of the revolutionary ***Magic** 2010*.
 
-**Week #496 (July 4, 2011) – "[Please Sir, I Want Some Core](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/please-sir-i-want-some-core-2011-07-04)"**
+**Week #496 (July 4, 2011) – "[Please Sir, I Want Some Core](/en/articles/makingmagic/2011/07-04-please-sir-i-want-some-core)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -769,7 +769,7 @@ It was the second preview week of ***Magic** 2012*. I didn't have a lot to say o
 
 This column was imagined as a light-hearted **Magic** history column with a cutesy framing device (my **Magic** T-shirt collection). What I wasn't expecting was an article that was as divisive as some of my most controversial articles. The article's opening section upset some people, and I want to take a moment to apologize and state that it was not my intent to demean any group. I was simply trying to be funny and I obviously failed in that goal with numerous readers. This article proved very valuable for me as a writer as I tapped into some discontent I had not encountered before. Believe it or not, I feel this is a very good thing, because making mistakes you've never made before is one of the best ways to learn.
 
-**Week #498 (July 18, 2011) – "[The Mighty Core](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/mighty-core-2011-07-18)"**
+**Week #498 (July 18, 2011) – "[The Mighty Core](/en/articles/makingmagic/2011/07-18-the-mighty-core)"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
@@ -783,7 +783,7 @@ Part 1 didn't go as I expected, so I audibled and made a significant change for 
 
 ![](https://i.ormos.uk/d6/e9/d6e9bdf08d504dc1e0b880c2ff586cd116975f8a3cda252852cd58a78de365af.jpg)  
 
-**Week #500 (August 1, 2011) – "[Resource of Income](https://web.archive.org/web/20110808000000/https://magic.wizards.com/en/articles/archive/resource-income-2011-08-01)"**
+**Week #500 (August 1, 2011) – "[Resource of Income](/en/articles/makingmagic/2011/08-01-resource-of-income)"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 

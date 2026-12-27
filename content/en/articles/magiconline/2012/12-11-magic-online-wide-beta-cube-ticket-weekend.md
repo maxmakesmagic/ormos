@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Happy Holidays **Magic** Players! 
 
-If you haven't heard, the [**Magic Online** Wide Beta](https://web.archive.org/web/20121211000000/https://magic.wizards.com/en/articles/archive/wide-beta-new-magic-online-client-has-started-2012-09-04) has been up and running for just over three months and we have made a lot of progress so far, much of it based on your feedback. If you have already logged in to the Wide Beta and given us your thoughts, we thank you and hope that you will continue to do so as we continue development into the new year. 
+If you haven't heard, the [**Magic Online** Wide Beta](/en/articles/magiconline/2012/09-04-wide-beta-for-new-magic-online-client-has-started) has been up and running for just over three months and we have made a lot of progress so far, much of it based on your feedback. If you have already logged in to the Wide Beta and given us your thoughts, we thank you and hope that you will continue to do so as we continue development into the new year. 
 
 With tomorrow's downtime, December 12, we are deploying another major Wide Beta update, much of which focuses on the Duel Scene, and we want you to let us know what you think. With the [**Magic Online** Cube: Holiday 2012](/en/articles/magiconline/2012/11-27-magic-online-cube-holiday-2012) just around the corner, we thought this weekend would be a great opportunity for players to earn some Cube Tickets just by checking out the changes.
 

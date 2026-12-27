@@ -265,7 +265,7 @@ The Angels-and-miracles set gets a bit of a bum rap with the hardcore crowd, but
 
 **Walking the Planes** 
 
-Nathan Holt and Shawn Kornhauser made a fun short film about Pro Tour Philadelphia at the end of 2011, and we liked it so much we hired them to do more! Their [Walking the Planes](https://web.archive.org/web/20130102000000/https://magic.wizards.com/en/articles/archive/walking-planes-going-pro-2012-12-07) series does a fantastic job of showing off **Magic**'s Premier Play offerings in an accessible, engaging, and often hilarious fashion, and they are one of the best ways I know of to show friends and family what **Magic** tournaments are all about. 
+Nathan Holt and Shawn Kornhauser made a fun short film about Pro Tour Philadelphia at the end of 2011, and we liked it so much we hired them to do more! Their [Walking the Planes](/en/articles/arcana/2012/12-07-walking-the-planes-going-pro) series does a fantastic job of showing off **Magic**'s Premier Play offerings in an accessible, engaging, and often hilarious fashion, and they are one of the best ways I know of to show friends and family what **Magic** tournaments are all about. 
 
 ### What Didn't Work Quite As Well
 

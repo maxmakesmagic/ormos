@@ -187,7 +187,7 @@ Romão, Carlos E 2-0
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20210925220432/http://magic.wizards.com/en/articles/archive/grand-prix%E2%80%93kansas-city-2008-08-21): Fact Sheet
+*   [Info](/en/articles/feature/2008/08-21-grand-prixkansas-city): Fact Sheet
 
     *by Event Coverage Staff*
 

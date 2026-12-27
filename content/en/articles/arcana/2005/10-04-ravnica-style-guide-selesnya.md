@@ -71,7 +71,7 @@ You'll also find the Conclave, led by a [Chorus of the Conclave](https://web.arc
 
 <table><tbody><tr><td><img alt="Ravnica style guide image" src="https://i.ormos.uk/0d/58/0d5873f9dfb86b7c4a2ed56b39a5065cdecfdea52bc12c4cf422c0ac68b3975e.jpg"></td><td><div><div><img alt="Conclave Equenaut" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Conclave+Equenaut"></div></div></td></tr></tbody></table>
 
-The Selesnya even domesticate wurms. [Autochthon Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Autochthon%2BWurm)! And don't forget the [saprolings](https://web.archive.org/web/20051004000000/https://magic.wizards.com/en/articles/archive/ravnica-style-guide-saprolings-2005-09-28).
+The Selesnya even domesticate wurms. [Autochthon Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Autochthon%2BWurm)! And don't forget the [saprolings](/en/articles/arcana/2005/09-28-ravnica-style-guide-saprolings).
 
 <table><tbody><tr><td><div><div><img alt="Siege Wurm" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Siege+Wurm"></div></div></td><td><img alt="Ravnica style guide image" src="https://i.ormos.uk/6a/ec/6aecd37f724df7d0d6ea2762f15c5d470a21c5dac5790b7063c2f3e6b5cabdb4.jpg"><br><br><img alt="Ravnica style guide image" src="https://i.ormos.uk/2e/3d/2e3de90c02d649cab31cc59de6316a68427c1d9f6476940c2c16a6390558fecc.jpg"></td></tr></tbody></table>
 

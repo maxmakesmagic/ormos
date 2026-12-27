@@ -99,7 +99,7 @@ Jace, the mind-reading mage with a penchant for uncovering secrets he shouldn't 
 
 ### Get the Story
 
-This novella is called *The Secretist*, and it's being released in eBook form in three parts. The first part is called ***Return to Ravnica: The Secretist Part One*** , and it's [available now](https://web.archive.org/web/20121128000000/https://magic.wizards.com/en/articles/archive/magic-gathering-ebooks-2012-09-13).
+This novella is called *The Secretist*, and it's being released in eBook form in three parts. The first part is called ***Return to Ravnica: The Secretist Part One*** , and it's [available now](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks).
 
 If you'd like to read an introductory sample of Part One, you can read it right here: [Free Sample](http://media.wizards.com/images/magic/merchandise/ebooks/The_Secretist_Part1_CH1.pdf)!
 
@@ -119,7 +119,7 @@ Everyone can enjoy *The Secretist*, not just those people with a Kindle, Nook, o
 
 ### Why I Wrote *The Secretist*
 
-If you've checked out this week's [**Magic** podcast](https://web.archive.org/web/20121128000000/https://magic.wizards.com/en/articles/archive/dailymtgcom-podcast-5-2012-11-27) , you know I'm in love with the world of Ravnica. It's the perfect setting for a story of intrigue and danger: it's a historic city-covered plane ruled by ten guilds, each of which has its own values, goals, and magical eccentricities, and each of which craves to impose its own view of the world on the citizens of Ravnica. As we in **Magic** R&D's Creative Team were building the creative foundations of *Return to Ravnica*, I was itching to tell stories there.
+If you've checked out this week's [**Magic** podcast](/en/articles/feature/2012/11-27-dailymtg-com-podcast-5) , you know I'm in love with the world of Ravnica. It's the perfect setting for a story of intrigue and danger: it's a historic city-covered plane ruled by ten guilds, each of which has its own values, goals, and magical eccentricities, and each of which craves to impose its own view of the world on the citizens of Ravnica. As we in **Magic** R&D's Creative Team were building the creative foundations of *Return to Ravnica*, I was itching to tell stories there.
 
 Then we chose Jace Beleren, the telepathic young Planeswalker who craves all forms of knowledge, to be the primary protagonist of this year's block. The idea for this year's story came together, and I couldn't stop thinking about it. It's been a while since we've done a published, long-form story for **Magic**, and we weren't originally going to publish one for the *Return to Ravnica* block. But I couldn't get this story out of my head—I needed to get it out there in some form. I talked to some people, and there were many long days and nights and weekends to make it happen, but we're making it happen. The eBook-only thing is a bit of a change for us, but in the spirit of the mad dracogenius Niv-Mizzet, we thought it was worth running the experiment.
 

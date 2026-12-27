@@ -413,7 +413,7 @@ The Proclamations in the board just seemed insane. The only change I made, and o
 
 ### Time is Running Out
 
-I have gotten several emails from players looking for info about the Last Chance Qualifier in Honolulu. Good news! The [fact sheet for Honolulu](https://web.archive.org/web/20090410000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93honolulu-artists-2009-04-03) went up this week, including full LCQ info on the [Public Events page](/en/articles/feature/2009/04-07-pro-tourhonolulu-public-event-information). The LCQ is Standard and starts at 5 p.m. on Thursday, June 4 at a location about a quarter-mile from the Hawaii Convention Center. Good luck to everyone this weekend looking to pull from the rapidly dwindling supply of blue envelopes. 
+I have gotten several emails from players looking for info about the Last Chance Qualifier in Honolulu. Good news! The [fact sheet for Honolulu](/en/articles/feature/2009/04-03-pro-tourhonolulu-artists) went up this week, including full LCQ info on the [Public Events page](/en/articles/feature/2009/04-07-pro-tourhonolulu-public-event-information). The LCQ is Standard and starts at 5 p.m. on Thursday, June 4 at a location about a quarter-mile from the Hawaii Convention Center. Good luck to everyone this weekend looking to pull from the rapidly dwindling supply of blue envelopes. 
 
 ### Firestarter: Visually Spoiled
 

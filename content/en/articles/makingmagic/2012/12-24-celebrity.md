@@ -79,7 +79,7 @@ render_recovery: []
 ---
 > Each year, to give everyone a break, we take a week or two off. During this time we run what each author thinks is his or her best column(s) of the year. I looked back and discovered that I had a pretty good year. There were a lot of columns I was very happy with and having to pick just one was daunting. Here's the not-so-short list that didn't make the cut:
 > 
-> "[Turning Ten](https://web.archive.org/web/20121224000000/https://magic.wizards.com/en/articles/archive/turning-ten-2012-01-02)"  
+> "[Turning Ten](/en/articles/makingmagic/2012/01-02-turning-ten)"  
 >  —To celebrate DailyMTG.com turning ten, I talked about its origin.
 > 
 > "[Support Group](https://web.archive.org/web/20121224000000/https://magic.wizards.com/en/node/654691)"  
@@ -243,7 +243,7 @@ This child got a chance to make one wish. He could have wished for anything. I k
 
 I had no idea when I set down the path to become a game designer that one of the elements of it would be celebrity. I enjoy writing and I enjoy interacting with the audience, but celebrity was never an end goal. I'll be honest. Part time-fame is pretty fun. I get a taste of real celebrity without most of the drawbacks, but it came along with something that it took me a while to understand.
 
-When I talked about [how we set up **magicthegathering.com**](https://web.archive.org/web/20121224000000/https://magic.wizards.com/en/articles/archive/turning-ten-2012-01-02) , I explained that communication classes had taught me that people connect not to ideas but to people. To help humans connect with a thing, you have to give that thing a human face for the person to connect with. Along the way, I've become one of the faces of **Magic**, which means that when people want to have an interaction with the game, I'm one of the things they turn to because they want the interaction with a person.
+When I talked about [how we set up **magicthegathering.com**](/en/articles/makingmagic/2012/01-02-turning-ten) , I explained that communication classes had taught me that people connect not to ideas but to people. To help humans connect with a thing, you have to give that thing a human face for the person to connect with. Along the way, I've become one of the faces of **Magic**, which means that when people want to have an interaction with the game, I'm one of the things they turn to because they want the interaction with a person.
 
 I've essentially become **Magic** personified, which is a huge responsibility. Luckily, if there was one thing in the world that I had to be associated with, **Magic** would be it. Nothing has brought more happiness to my own life. It's provided me with a dream job, it introduced me to my wife and most of my friends, it feeds my children, and I honestly believe it does great good for the world. I am honored to be one of the faces of **Magic** and I will step up whenever **Magic** needs to have a human form.
 

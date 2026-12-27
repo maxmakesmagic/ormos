@@ -79,7 +79,7 @@ render_recovery:
 [![Wallpaper](https://i.ormos.uk/f2/3b/f23b0eb83d1a8c5e5e84fa31ccd78dd6a34b512aa70fbb5f34b529be4e2f5368.jpg)](http://media.wizards.com/images/magic/tcg/products/isd/wp_1_wbso4r7vxv_2560x1600.jpg)  
 [1024x768 pixels](http://media.wizards.com/images/magic/tcg/products/isd/wp_1_wbso4r7vxv_1024x768.jpg)  
 [1280x960 pixels](https://i.ormos.uk/f2/3b/f23b0eb83d1a8c5e5e84fa31ccd78dd6a34b512aa70fbb5f34b529be4e2f5368.jpg)  
-[20 H.M. Ava.719](https://web.archive.org/web/20110831000000/https://magic.wizards.com/en/articles/archive/20th-hunters-moon-ava-719-2011-08-31)  
+[20 H.M. Ava.719](/en/articles/feature/2011/08-31-20th-of-hunters-moon-ava-719)  
 [1280x1024 pixels](http://media.wizards.com/images/magic/tcg/products/isd/wp_1_wbso4r7vxv_1280x1024.jpg)  
 [2560x1600 pixels](http://media.wizards.com/images/magic/tcg/products/isd/wp_1_wbso4r7vxv_2560x1600.jpg)  
 [640x960 pixels (iPhone)](http://media.wizards.com/images/magic/tcg/products/isd/wp_1_wbso4r7vxv_640x960.jpg)

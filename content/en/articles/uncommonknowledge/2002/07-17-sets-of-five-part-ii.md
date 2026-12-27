@@ -81,7 +81,7 @@ archive_source:
   sha256: 792949640375b3afc4b3ab63280cf433bd49b73bffb2271fe9c9c384000944e7
 render_recovery: []
 ---
-[Last week](https://web.archive.org/web/20020717000000/https://magic.wizards.com/en/articles/archive/sets-five-part-i-2002-07-10), I started cataloging all the cycles in **Magic**. The first installment covered the base sets plus all the expansions through *Weatherlight*; this time I'll look at *Tempest* through *Judgment*. Each set is followed by a few notes.
+[Last week](/en/articles/uncommonknowledge/2002/07-10-sets-of-five-part-i), I started cataloging all the cycles in **Magic**. The first installment covered the base sets plus all the expansions through *Weatherlight*; this time I'll look at *Tempest* through *Judgment*. Each set is followed by a few notes.
 
 If you don't know what a card does, you can view it by clicking on the card name.
 
@@ -247,7 +247,7 @@ As I said last week, I've tried to make this list as complete as possible. One o
  10) [Sunscape Familiar](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Familiar), [Stormscape Familiar](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Familiar), [Nightscape Familiar](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Familiar), [Thunderscape Familiar](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Familiar), [Thornscape Familiar](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Familiar)
 
 *   The Charms and Lairs are named after their respective dragons from *Invasion*. They all involve the colors of their dragons as well (see *Invasion*).
-*   The cycle beginning with [Pollen Remedy](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Remedy) are [kicker spells](https://web.archive.org/web/20020717000000/https://magic.wizards.com/en/articles/archive/kicker-sacrifice-land-2002-02-14) which give you two of an effect in exchange for sacrificing a land. [Primal Growth](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Growth) emulates this cycle by allowing you to sacrifice a creature for double its effect.
+*   The cycle beginning with [Pollen Remedy](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Remedy) are [kicker spells](/en/articles/arcana/2002/02-14-kicker-sacrifice-land) which give you two of an effect in exchange for sacrificing a land. [Primal Growth](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Growth) emulates this cycle by allowing you to sacrifice a creature for double its effect.
 *   [Voice of All](https://web.archive.org/web/20020717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voice+of+All) takes all the cards from the Voice mega-cycle and combines them into one neat package.
 
 ### *Apocalypse*:

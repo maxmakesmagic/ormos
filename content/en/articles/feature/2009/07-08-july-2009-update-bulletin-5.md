@@ -84,7 +84,7 @@ But that's an issue for the future; let's get back to the present. Changes to th
 
 Changes to the Comprehensive Rules will also go into effect on Friday, July 10, but the new rulebook is being posted today so you can get an early look. The new Basic Rulebook is also being posted today.
 
-The next Oracle and Comprehensive Rules update would normally occur on September 25 (the day before the [*Zendikar*](https://web.archive.org/web/20090708000000/https://magic.wizards.com/en/articles/archive/announcing-zendikar-2009-03-25) Prerelease), but there will be an intervening update on September 3 (the day before the [*Planechase*](https://web.archive.org/web/20090708000000/https://magic.wizards.com/en/articles/archive/announcing-planechase-2009-05-12) release).
+The next Oracle and Comprehensive Rules update would normally occur on September 25 (the day before the [*Zendikar*](/en/articles/feature/2009/03-25-announcing-zendikar) Prerelease), but there will be an intervening update on September 3 (the day before the [*Planechase*](/en/articles/arcana/2009/05-12-announcing-planechase) release).
 
 ### The in-play zone is now the battlefield.
 

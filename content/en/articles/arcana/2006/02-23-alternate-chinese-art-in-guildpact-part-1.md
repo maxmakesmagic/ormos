@@ -71,7 +71,7 @@ archive_source:
   sha256: 11cfef55f57013afebe5faefd453b67a883110b44a0763d21ae5251878c94ce0
 render_recovery: []
 ---
-Today we take a look at alternate Chinese art in *Guildpact*. [Remember](https://web.archive.org/web/20060223000000/https://magic.wizards.com/en/articles/archive/alternate-chinese-art-ravnica-part-1-2005-11-14), Chinese regulations require that human skeletons not appear in the art of **Magic** cards distributed there. As **Magic** is a fantasy game with an entire color devoted to dark fantasy elements, skeletons show up a lot -- and *Guildpact* is no exception.
+Today we take a look at alternate Chinese art in *Guildpact*. [Remember](/en/articles/arcana/2005/11-14-alternate-chinese-art-in-ravnica-part-1), Chinese regulations require that human skeletons not appear in the art of **Magic** cards distributed there. As **Magic** is a fantasy game with an entire color devoted to dark fantasy elements, skeletons show up a lot -- and *Guildpact* is no exception.
 
 With *Guildpact* following up a set full of the dredge mechanic, the *Invasion* reprint **[Cremate](https://web.archive.org/web/20060223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cremate)** was a welcome piece of utility to help deal with *Ravnica's* recursive threats. But dealing with the graveyard as it does, [Cremate](https://web.archive.org/web/20060223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cremate)'s art had a few too many human skulls in the art for the Chinese market. Here's Paolo Parente's art for the *Guildpact* [Cremate](https://web.archive.org/web/20060223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cremate), and the touch-ups that were made in the Chinese printing.
 

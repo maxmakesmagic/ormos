@@ -127,7 +127,7 @@ How is this encouraging you might ask? It was, and is, encouraging because it ma
 
 Given how great an impact Pro Tour–San Deigo 2004 had on my **Magic** playing career, it was very exciting for me when Herzog and Jonsson continued to demonstrate their expertise in Limited when they both waltzed their way to the Top 8 at [Grand Prix–Gothenburg](https://web.archive.org/web/20100831000000/https://magic.wizards.com/en/events/coverage/tezzerator-dominates-gothenburg) last weekend.
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li106_amsterdamCta.jpg)](https://web.archive.org/web/20100831000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26)
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/li/li106_amsterdamCta.jpg)](/en/articles/feature/2010/08-26-pro-touramsterdam-artists)
 
 I'm sad that I won't be able to make it to Pro Tour–Amsterdam this time around, but I will be eagerly reading the coverage right [here](https://web.archive.org/web/20140511131751/http://www.wizards.com/magic/Magazine/Events.aspx) at DailyMTG all weekend long!
 

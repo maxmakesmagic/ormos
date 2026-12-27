@@ -64,7 +64,7 @@ render_recovery: []
 ### ![](https://i.ormos.uk/cc/f0/ccf066f28be2c9f3ff4c1005c25213e595cf50560277f5f1cb1620864f97dcbc.jpg)Locations
 
 *   [North America](https://web.archive.org/web/20060420000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-20)
-*   [Asia](https://web.archive.org/web/20060420000000/https://magic.wizards.com/en/articles/archive/dissension-release-tournament-fact-sheet-2006-04-25)
+*   [Asia](/en/articles/feature/2006/04-25-dissension-release-tournament-fact-sheet)
 *   [Europe](https://web.archive.org/web/20060420000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/prereleases/ReleaseEurope)
 
 ### When

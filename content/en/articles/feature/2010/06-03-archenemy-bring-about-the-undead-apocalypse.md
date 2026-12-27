@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-You saw the *Archenemy* deck "[Assemble the Doomsday Machine](https://web.archive.org/web/20100603000000/http://magic.wizards.com/en/articles/archive/archenemy-assemble-doomsday-machine-2010-06-01)" last Turesday. So naturally you've been on pins and needles wondering when you'd get to see the next one. The answer is: right now!
+You saw the *Archenemy* deck "[Assemble the Doomsday Machine](/en/articles/feature/2010/06-01-archenemy-assemble-the-doomsday-machine)" last Turesday. So naturally you've been on pins and needles wondering when you'd get to see the next one. The answer is: right now!
 
 ### Bring About the Undead Apocalypse
 

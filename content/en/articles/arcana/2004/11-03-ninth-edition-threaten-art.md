@@ -73,7 +73,7 @@ And here's the final art you'll see in packs of *Ninth*:
   
 *Ninth Edition [Threaten](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Threaten) art by Pete Venters* 
 
-**Answers** to yesterday's "[Name Those Energy Objects](https://web.archive.org/web/20041103000000/https://magic.wizards.com/en/articles/archive/name-those-energy-objects-2004-11-02)" Arcana:
+**Answers** to yesterday's "[Name Those Energy Objects](/en/articles/arcana/2004/11-02-name-those-energy-objects)" Arcana:
 
 1.  [Kami of Twisted Reflection](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Twisted+Reflection)
 2.  [Ashen-Skin Zubera](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashen-Skin+Zubera)

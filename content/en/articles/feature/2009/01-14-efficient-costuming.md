@@ -61,7 +61,7 @@ archive_source:
   sha256: bce2727bde7ffa2c3cac753187b2861093b4cc6c9e45f0607cd9e619ed72863a
 render_recovery: []
 ---
-We're always impressed by people who [make costumes](https://web.archive.org/web/20090114000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/arcana/1717) to look like **Magic** cards. And of course we're always on the lookout for things to do [with extra **Magic** cards](https://web.archive.org/web/20090114000000/https://magic.wizards.com/en/articles/archive/more-menger-2008-04-29).
+We're always impressed by people who [make costumes](https://web.archive.org/web/20090114000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/arcana/1717) to look like **Magic** cards. And of course we're always on the lookout for things to do [with extra **Magic** cards](/en/articles/arcana/2008/04-29-more-menger).
 
 Are you thinking what we're thinking? What if somehow someone could create a **Magic** costume *out of **Magic** cards*?
 

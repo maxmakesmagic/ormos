@@ -85,7 +85,7 @@ render_recovery:
   - Here
   occurrences: 11
 ---
-So I had this crazy idea of doing a column with director's commentary of a previous article. The perfect choice seemed to be [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words-2), my eighty-picture photo tour of Wizards as it had very few words (the least of any article I've ever done). If all this sounds unfamiliar to you, that's because you missed [my column from two weeks ago](https://web.archive.org/web/20081208000000/https://magic.wizards.com/en/articles/archive/80000-words-director%E2%80%99s-commentary-2008-11-24) where I did part I of my director's commentary article. (Seriously, read it first if you haven't already.) Why did I break it up into two parts? Well, apparently the old dictum is true—pictures get much more done than words.
+So I had this crazy idea of doing a column with director's commentary of a previous article. The perfect choice seemed to be [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words-2), my eighty-picture photo tour of Wizards as it had very few words (the least of any article I've ever done). If all this sounds unfamiliar to you, that's because you missed [my column from two weeks ago](/en/articles/makingmagic/2008/11-24-80-000-words-with-directors-commentary-3) where I did part I of my director's commentary article. (Seriously, read it first if you haven't already.) Why did I break it up into two parts? Well, apparently the old dictum is true—pictures get much more done than words.
 
 When last we left our tour, I was just about to take you all to the best floor in the building, floor 3. Why is floor 3 the best floor? If you don't know the answer to that you just haven't been reading long enough to figure out how large my ego actually is. Yes, floor 3 is the home of R&D. What floor could be more compelling than that? If nothing else, I have a lot more to say about floor 3 than any of the other three floors. But enough of my chatting without pictures. Onward!
 
@@ -204,7 +204,7 @@ By the way, four people took me up on my offer and wrote me a letter. Thank you 
 
 ![](https://i.ormos.uk/cd/28/cd288b3ac1ecd76fdee40ca89d87f34c612dbdf4bec01f24e988db3b95173cea.jpg)
 
-Right next to R&D is a big conference room called Lost Temple (a *Starcraft* reference I believe). When we first moved into the building and when I did the tour, this was where the Computer Lab was, a literal stone's throw away. When we built up our Digital Games department, it got moved downstairs to be near them (on floor 2). The Lost Temple is now just a big meeting room. I use it, by the way, to run my [biweekly design seminars](https://web.archive.org/web/20081208000000/https://magic.wizards.com/en/articles/archive/design-seminar-10-mental-locks-2008-11-10).
+Right next to R&D is a big conference room called Lost Temple (a *Starcraft* reference I believe). When we first moved into the building and when I did the tour, this was where the Computer Lab was, a literal stone's throw away. When we built up our Digital Games department, it got moved downstairs to be near them (on floor 2). The Lost Temple is now just a big meeting room. I use it, by the way, to run my [biweekly design seminars](/en/articles/makingmagic/2008/11-10-design-seminar-the-10-mental-locks).
 
 The "It's Research!" line is a running joke in R&D. Whenever we play games of any kind, we always claim it's work. It's what the "R" in R&D stands for.
 

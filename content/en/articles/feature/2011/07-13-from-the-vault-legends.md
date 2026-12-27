@@ -74,7 +74,7 @@ Assembled here are fifteen of the most powerful legends in **Magic** history, le
 
 #### Set Information
 
-*   [Arcana announcing *From the Vault: Legends*](https://web.archive.org/web/20110713000000/https://magic.wizards.com/en/articles/archive/announcing-vault-legends-2011-02-07)
+*   [Arcana announcing *From the Vault: Legends*](/en/articles/arcana/2011/02-07-announcing-from-the-vault-legends-2)
 
 ### Collector's Highlights
 

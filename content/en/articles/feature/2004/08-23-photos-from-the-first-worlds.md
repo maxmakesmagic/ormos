@@ -121,7 +121,7 @@ Steve Bishop congratulates Zak Dolan on his victory. The awards ceremonies have 
 
 ![](https://i.ormos.uk/9c/e9/9ce95be12283fd4c9c1345438e71d83dcc4d9370b4b3df892cdbaab24f6425fc.jpg)
 
-Bertrand Lestreé, possibly accepting applause. Incidentally, see that guy on his left, in the glasses? With the wolf on his shirt? That's Chris Page, one of the [designers of *Ice Age*](https://web.archive.org/web/20040823000000/https://magic.wizards.com/en/articles/archive/dawn-magics-ice-age-2004-08-02). He and Mark Rosewater transcribed everything that happened in the Finals.
+Bertrand Lestreé, possibly accepting applause. Incidentally, see that guy on his left, in the glasses? With the wolf on his shirt? That's Chris Page, one of the [designers of *Ice Age*](/en/articles/feature/2004/08-02-the-dawn-of-magics-ice-age). He and Mark Rosewater transcribed everything that happened in the Finals.
 
 ![](https://i.ormos.uk/e3/7f/e37fce69de0f7227c7f5bf1d63478dd747dae02478464a61ab79408213a57dae.jpg)
 

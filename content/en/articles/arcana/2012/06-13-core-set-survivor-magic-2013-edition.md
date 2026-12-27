@@ -80,7 +80,7 @@ There were 285 cards in *Limited Edition Alpha*, the first **Magic: The Gatherin
 > ***Eighth Edition***: [40](/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-25)  
 > ***Ninth Edition***: [24](/en/articles/makingmagic/2005/07-25-outwit-outplay-outlast-7)  
 > ***Tenth Edition***: [16](https://web.archive.org/web/20120613000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/askwizards/0908#survivor)  
-> ***Magic 2010***: [8](https://web.archive.org/web/20120613000000/https://magic.wizards.com/en/articles/archive/core-set-survivor-magic-2011-edition-2010-06-09)  
+> ***Magic 2010***: [8](/en/articles/arcana/2010/06-09-core-set-survivor-magic-2011-edition)  
 > ***Magic 2011***: [2](/en/articles/arcana/2011/05-25-core-set-survivor-magic-2012)  
 > ***Magic 2012***: 1
 

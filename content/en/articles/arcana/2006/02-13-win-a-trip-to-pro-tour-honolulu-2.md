@@ -71,6 +71,6 @@ Beginning today, February 13, we here at **magicthegathering.com** are going to 
 
 While you can’t compete in the Pro Tour itself, I think you’ll find something to do in this tropical paradise. 
 
-Don’t wait to enter, because this contest ends in one week. Do to the compressed timeframe of this sweepstakes, entrance is open only to U.S. citizens over 18 years old. [Read the official rules here.](https://web.archive.org/web/20060213000000/https://magic.wizards.com/en/articles/archive/sweepstakes-official-rules-2006-02-13) Good luck, and when you return, let me know what an awesome trip I missed… 
+Don’t wait to enter, because this contest ends in one week. Do to the compressed timeframe of this sweepstakes, entrance is open only to U.S. citizens over 18 years old. [Read the official rules here.](/en/articles/arcana/2006/02-13-sweepstakes-official-rules) Good luck, and when you return, let me know what an awesome trip I missed… 
 
 **We're sorry, this contest has ended.**

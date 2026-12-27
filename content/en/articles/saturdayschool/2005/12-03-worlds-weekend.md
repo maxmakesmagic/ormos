@@ -181,7 +181,7 @@ This weekend wraps up the 2005 **Magic** World Championship in Yokohama, Japan. 
 
 **\*Extra\***: If one of you didn't have a band, then the person with the band would be doing both parts of the assignment. When both players have bands, the assignments are essentially reversed.
 
-**\*Extra\*Extra\***: Don't forget that [*Mirage* is available](https://web.archive.org/web/20051203000000/https://magic.wizards.com/en/articles/archive/mtgo%E2%80%99s-own-aklein-goes-worlds-2005-12-01) on ***Magic** Online* December 5th!
+**\*Extra\*Extra\***: Don't forget that [*Mirage* is available](/en/articles/intotheaether/2005/12-01-mtgos-own-aklein-goes-to-worlds) on ***Magic** Online* December 5th!
 
 **Q**: I read that in Friday Night **Magic**, you can only use the two newest blocks and one newest Core Set. Does that mean that I could not use my cards from older sets? --Will
 

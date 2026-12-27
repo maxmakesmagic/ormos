@@ -188,7 +188,7 @@ For reference, here's the entry for Protean Hydra, straight from the upcoming M1
 
 ![](https://i.ormos.uk/e8/7c/e87c6be9bea54ef48515dc18144fdffda955dfc718199dc613feb82f559a5c0f.jpg)  
 
-News item! [*The Purifying Fire*](https://web.archive.org/web/20090701000000/https://magic.wizards.com/en/articles/archive/purifying-fire-2009-05-19), the next planeswalker novel, which features [Chandra Nalaar](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), releases July 7! Laura Resnick, author of *The Purifying Fire*, will be going on a blog tour next week. You can catch her making virtual appearances on the web sites below. Learn more about the next planeswalker novel and its author next week—check it out!
+News item! [*The Purifying Fire*](/en/articles/feature/2009/05-19-the-purifying-fire), the next planeswalker novel, which features [Chandra Nalaar](https://web.archive.org/web/20090701000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Nalaar), releases July 7! Laura Resnick, author of *The Purifying Fire*, will be going on a blog tour next week. You can catch her making virtual appearances on the web sites below. Learn more about the next planeswalker novel and its author next week—check it out!
 
 **Tuesday, July 7, 2009**  
  SciFiChick (Angela)  

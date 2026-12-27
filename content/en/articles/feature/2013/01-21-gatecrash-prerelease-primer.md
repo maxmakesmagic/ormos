@@ -195,7 +195,7 @@ Now, keep in mind those are the basics of building a sealed deck. For a more det
 
 **Two-Headed Giant Sealed Deck:** This is similar to regular Sealed Deck, except you and a friend (or a friendly stranger!) open two Guild Prerelease Packs (they don't have to be from the same guild...) and use the packs therein to build two forty-card decks. If this sounds exciting to you, make sure to [check with your local store](https://web.archive.org/web/20130121000000/http://locator.wizards.com/) to find out of it is supporting Two-Headed Giant (and to preregister, of course!).
 
-**Open Dueling:** Some venues will also run side events using [Intro Packs](https://web.archive.org/web/20130121000000/https://magic.wizards.com/en/articles/archive/gatecrash-intro-packs-and-fat-pack-2013-01-03). In Open Dueling, each participant (who can also be a competitor between rounds of the tournament's main event) gets an Intro Pack and uses it to duel.
+**Open Dueling:** Some venues will also run side events using [Intro Packs](/en/articles/arcana/2013/01-03-gatecrash-intro-packs-and-fat-pack). In Open Dueling, each participant (who can also be a competitor between rounds of the tournament's main event) gets an Intro Pack and uses it to duel.
 
 ![](https://i.ormos.uk/da/be/dabe37bd7f68ece96ddb108616529b91b2d1563297e4fecb02b1547c1d08b44a.jpg)
 

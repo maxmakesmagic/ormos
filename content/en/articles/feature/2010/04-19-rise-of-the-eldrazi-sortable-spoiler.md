@@ -65,6 +65,6 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's Prerelease events, today we post the full card list for the latest set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Rise of the Eldrazi* and the complete visual spoiler for the entire set, in each of the nine languages it was printed in! Enjoy! 
 
-**[Launch the *Rise of the Eldrazi* card list](https://web.archive.org/web/20100419000000/https://magic.wizards.com/en/articles/archive/rise-eldrazi-sortable-spoiler-2010-04-15)** 
+**[Launch the *Rise of the Eldrazi* card list](/en/articles/feature/2010/04-15-rise-of-the-eldrazi-sortable-spoiler)** 
 
 **[Launch the *Rise of the Eldrazi* Visual Spoiler](https://web.archive.org/web/20100419000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/riseoftheeldrazi/spoiler)**

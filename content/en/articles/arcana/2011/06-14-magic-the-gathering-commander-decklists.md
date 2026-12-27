@@ -86,7 +86,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-It's time to look at the full decklists for all five decks that make up the ***Magic: The Gathering** Commander* product! The new cards aren't in Gatherer yet, so not all of the cards will appear in the handy sidebar-window-thing. However, the [Card Image Gallery](https://web.archive.org/web/20110614000000/https://magic.wizards.com/en/articles/archive/magic-gathering-commander-card-image-gallery-2011-05-25) has all of the card images, so that should help out until Gatherer gets populated.
+It's time to look at the full decklists for all five decks that make up the ***Magic: The Gathering** Commander* product! The new cards aren't in Gatherer yet, so not all of the cards will appear in the handy sidebar-window-thing. However, the [Card Image Gallery](/en/articles/feature/2011/05-25-magic-the-gathering-commander-card-image-gallery) has all of the card images, so that should help out until Gatherer gets populated.
 
 ![](https://i.ormos.uk/ec/27/ec270ebaec15780a16b2357a40141d50b6596a4ffa2876db4684ce52d98007df.jpg)  
 

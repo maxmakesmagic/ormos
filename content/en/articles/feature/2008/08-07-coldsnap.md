@@ -104,18 +104,18 @@ A tournament-legal expansion designed to complete the Ice Age block, Coldsnap re
 *   [*Coldsnap* Announcement](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/598051)
 *   [*Coldsnap* Q&A](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/632201)
 *   [*Coldsnap* Fact Sheet](/en/articles/arcana/2006/02-21-fact-sheet)
-*   [*Coldsnap* Fat Pack Arcana](https://web.archive.org/web/20080807000000/http://magic.wizards.com/en/articles/archive/coldsnap-fat-pack-2006-05-22)
+*   [*Coldsnap* Fat Pack Arcana](/en/articles/arcana/2006/05-22-coldsnap-fat-pack-2)
 
 ### Card Preview Articles
 
 *   [There's No Business Like Snow Business](/en/articles/makingmagic/2006/06-26-theres-no-business-like-snow-business)
 *   [Flight Of The Undying Bombs](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs)
-*   [I'm Mr. 100 Below](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/i%E2%80%99m-mr-100-below-2006-06-28)
+*   [I'm Mr. 100 Below](/en/articles/savortheflavor/2006/06-28-im-mr-100-below)
 *   [Damned If You Do](/en/articles/swimmingwithsharks/2006/06-29-damned-if-you-do)
 *   [*Coldsnap*: A Fine Recovery](/en/articles/latestdevelopments/2006/06-30-coldsnap-a-fine-recovery)
 *   [An Arctic Blast From the Past](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/arctic-blast-past-2006-07-03-0)
 *   [Of *Ice* and Men](/en/articles/makingmagic/2006/07-03-of-ice-and-men)
 *   [It's a Zur Thing](/en/articles/seriousfun/2006/07-04-its-a-zur-thing)
 *   [Hot Temper, Cold Eyes](/en/articles/savortheflavor/2006/07-05-hot-temper-cold-eyes)
-*   [White Hat versus Oiled Mustache, Round Thirteen](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/articles/archive/white-hat-versus-oiled-mustache-round-thirteen-2006-07-06)
+*   [White Hat versus Oiled Mustache, Round Thirteen](/en/articles/swimmingwithsharks/2006/07-06-white-hat-versus-oiled-mustache-round-thirteen)
 *   [A Walk Through the Cold](/en/articles/latestdevelopments/2006/07-07-a-walk-through-the-cold)

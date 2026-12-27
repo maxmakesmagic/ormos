@@ -71,7 +71,7 @@ archive_source:
   sha256: 7fead68a669a910a00f0cd02712ee3c3b497cbe793fdc1c0bfd62c017a10a34c
 render_recovery: []
 ---
-Hey there. Remember [ArtFight](https://web.archive.org/web/20080603000000/https://magic.wizards.com/en/articles/archive/introducing-artfight-2008-05-12), the Facebook application where you can arbitrarily rate one piece of **Magic** art as being better than another one and then bask in a sense of lordly power? Well, it's got some new features. Let's start off with a special wallpaper. Click on the image to download it!
+Hey there. Remember [ArtFight](/en/articles/arcana/2008/05-12-introducing-artfight), the Facebook application where you can arbitrarily rate one piece of **Magic** art as being better than another one and then bask in a sense of lordly power? Well, it's got some new features. Let's start off with a special wallpaper. Click on the image to download it!
 
 ![Click here for a special ArtFight wallpaper!](https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1603_Wallpaperthumb.jpg)
 

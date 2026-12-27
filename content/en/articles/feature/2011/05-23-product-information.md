@@ -74,7 +74,7 @@ render_recovery: []
 *   [Prerelease Events Information](https://web.archive.org/web/20110523000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 *   [Launch Parties Information](https://web.archive.org/web/20110523000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/releases)
 
-*   [***Magic** 2012* Booster Battle Packs](https://web.archive.org/web/20110523000000/https://magic.wizards.com/en/articles/archive/announcing-booster-battle-packs-2011-06-23)
+*   [***Magic** 2012* Booster Battle Packs](/en/articles/arcana/2011/06-23-announcing-booster-battle-packs)
 
 *   [***Magic** 2012* FAQ](/en/articles/arcana/2011/07-06-magic-2012-frequently-asked-questions) (or download [as RTF](https://web.archive.org/web/20110523000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MTGM12_FAQ_EN.rtf))
 

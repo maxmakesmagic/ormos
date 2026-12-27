@@ -203,7 +203,7 @@ A: It will be put in its owner's graveyard, as it will have 0 toughness. Cards w
 
 ![Exhume](https://i.ormos.uk/69/94/6994c1dfedc7f80346743def6ccac8967f01770ef68f8bd4cbaa9890be9d2583.jpg)
 
-Q: I have a question about [Exhume](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume). You said [last week](https://web.archive.org/web/20040306000000/https://magic.wizards.com/en/articles/archive/saturday-school-67-2004-02-28) that when you play [Exhume](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume), the active player chooses a creature first and then the non-active player, then put the creatures into play simultaneously. What happens if we both choose the same creature who happens to be a legend? Will they both die?
+Q: I have a question about [Exhume](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume). You said [last week](/en/articles/saturdayschool/2004/02-28-saturday-school-67) that when you play [Exhume](https://web.archive.org/web/20040306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exhume), the active player chooses a creature first and then the non-active player, then put the creatures into play simultaneously. What happens if we both choose the same creature who happens to be a legend? Will they both die?
 
 A: Both creatures will die. Since both the legends have been in play for equal amounts of time, they are both affected by the Legend Rule (rule 420.5e in the Comprehensive Rulebook), and are both put into their owner's graveyard.
 

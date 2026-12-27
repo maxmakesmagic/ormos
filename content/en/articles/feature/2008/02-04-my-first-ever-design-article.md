@@ -371,7 +371,7 @@ In the end, simplicity won out, and multi-class awesomeness was left for Changel
 
  **[Stonehewer Giant](https://web.archive.org/web/20080204000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stonehewer+Giant)** 
 
-This card began as one of my very first card designs ever, a year before [The Great Designer Search](https://web.archive.org/web/20080204000000/https://magic.wizards.com/en/articles/archive/great-designer-search-2006-10-31): 
+This card began as one of my very first card designs ever, a year before [The Great Designer Search](/en/articles/greatdesignersearch/2006/10-31-the-great-designer-search): 
 
 > Jhoggo, Weaponsmith  
 >  4WW  

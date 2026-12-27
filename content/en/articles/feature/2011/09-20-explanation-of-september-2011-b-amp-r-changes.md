@@ -85,7 +85,7 @@ archive_source:
   sha256: 78cef7e2047f0e125d5c3222eb6aa02b5deeb0cc0e2fddb9066dfcc4747636db
 render_recovery: []
 ---
-*In reference to the [September 20, 2011 Banned and Restricted Announcement](https://web.archive.org/web/20110920000000/https://magic.wizards.com/en/articles/archive/september-20-2011-dci-banned-restricted-list-announcement-2011-09-20).*
+*In reference to the [September 20, 2011 Banned and Restricted Announcement](/en/articles/feature/2011/09-20-september-20-2011-dci-banned-restricted-list-announcement).*
 
 ### Modern
 

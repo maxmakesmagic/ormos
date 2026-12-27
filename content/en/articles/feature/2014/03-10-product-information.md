@@ -98,7 +98,7 @@ Here on Theros, you will forge a destiny to echo through the ages. Perhaps you w
 **Further Information**
 
 *   [Announcing the *Journey into Nyx* Set](https://web.archive.org/web/20140310000000/https://magic.wizards.com/en/node/650616)
-*   [Complete *Journey into Nyx* Credits](https://web.archive.org/web/20140310000000/https://magic.wizards.com/en/articles/archive/journey-nyx-credits-2014-04-02)
+*   [Complete *Journey into Nyx* Credits](/en/articles/feature/2014/04-02-journey-into-nyx-credits)
 *   [*Journey into Nyx* Mechanics](https://web.archive.org/web/20140310000000/https://magic.wizards.com/en/node/684531)
 *   [Prerelease Information](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments)
 *   [Game Day Information](/en/events/2009/gameday-facts/world-wide-game-day)

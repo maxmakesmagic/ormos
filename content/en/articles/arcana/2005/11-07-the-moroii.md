@@ -81,7 +81,7 @@ render_recovery: []
 ---
 It's Dimir Week on **magicthegathering.com**! This week we get a chance to do what this guarded guild would never let a citizen of Ravnica do -- steal a look into their darkest secrets.
 
-Today we take a look at the *moroii*, a potential [Lexicon](https://web.archive.org/web/20051107000000/https://magic.wizards.com/en/articles/archive/lexicon-ravnica-edition-2005-10-05) entry in the making and part of the Dimir repertoire of sneaky minions.
+Today we take a look at the *moroii*, a potential [Lexicon](/en/articles/arcana/2005/10-05-lexicon-ravnica-edition-2) entry in the making and part of the Dimir repertoire of sneaky minions.
 
 In Romanian folklore, the moroii is a type of living vampire. Unlike the dead or undead variety (called by the more generic term *strigoi* in Romanian), this breed of vampire drains people of youth and beauty as well as blood, and doesn't need to spend its daylight hours in tombs. 
 

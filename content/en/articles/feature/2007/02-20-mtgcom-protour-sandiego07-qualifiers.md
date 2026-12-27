@@ -73,11 +73,11 @@ render_recovery: []
 *   [Japan](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/node/641111)
 *   [Italy](/en/articles/feature/2007/04-12-pro-tour-san-diego-07-qualifiers)
 *   [Australia and New Zealand](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/pro-tour-san-diego-qualifier-season-2007-03-19)
-*   [Pro Tour–San Diego Invitation List](https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93san-diego-2007-2007-02-05)
+*   [Pro Tour–San Diego Invitation List](/en/articles/feature/2007/02-05-pro-toursan-diego-2007)
 
 ### Format
 
-<table><tbody><tr><td><b>Important Update:</b></td>&#10;		</tr><tr><td>Life totals for Pro Tour–San Diego Qualifiers will start at 30 life. You can read the DCI announcement about this change <a href="https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20070222">here</a>.</td>&#10;		</tr><tr><td>For additional information about Pro Tour San Diego Qualifiers, click <a href="https://web.archive.org/web/20070220000000/https://magic.wizards.com/en/articles/archive/faq-two-headed-giant-pro-tour-qualifiers-ptq-2007-2007-03-27">here</a> for the <b>San Diego PTQ FAQ</b>.</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>Important Update:</b></td>&#10;		</tr><tr><td>Life totals for Pro Tour–San Diego Qualifiers will start at 30 life. You can read the DCI announcement about this change <a href="https://web.archive.org/web/20070220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/announce/dci20070222">here</a>.</td>&#10;		</tr><tr><td>For additional information about Pro Tour San Diego Qualifiers, click <a href="/en/articles/feature/2007/03-27-faq-for-two-headed-giant-pro-tour-qualifiers-ptq-2007">here</a> for the <b>San Diego PTQ FAQ</b>.</td>&#10;		</tr></tbody></table>
 
 *   Swiss Rounds: Two-Headed Giant Sealed Deck, Top 4 Teams: Two-Headed Giant Booster Draft
 *   Sealed Deck Product:

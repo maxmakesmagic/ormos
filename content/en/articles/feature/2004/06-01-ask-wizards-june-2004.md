@@ -97,7 +97,7 @@ render_recovery: []
 
 **A:** From **Devin Low**, **Magic** R&D:
 
-"I found the picture by typing 'back arabian' into the search box at the top of the [www.magicthegathering.com](http://www.magicthegathering.com/) [main page](https://web.archive.org/web/20040601000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists) (this is a really useful way to find anything you think might have gone up on the website in the past!). The #1 and #2 listings that come up feature the *Arabian Nights* cardback that you want, in a [Magic Arcana](https://web.archive.org/web/20040601000000/https://magic.wizards.com/en/articles/archive/almost-different-back-2002-12-25) from Christmas Day 2002."  
+"I found the picture by typing 'back arabian' into the search box at the top of the [www.magicthegathering.com](http://www.magicthegathering.com/) [main page](https://web.archive.org/web/20040601000000/https://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93amsterdam-standard-qualifier-season-top-8-decklists) (this is a really useful way to find anything you think might have gone up on the website in the past!). The #1 and #2 listings that come up feature the *Arabian Nights* cardback that you want, in a [Magic Arcana](/en/articles/arcana/2002/12-25-the-almost-different-back) from Christmas Day 2002."  
 
 ### June 24, 2004
 

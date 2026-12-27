@@ -112,7 +112,7 @@ The Pro Tour-Hollywood Player Pool Party will occur at:
 
 Pro Tour-Hollywood Registration will take place at the same location from 6 p.m. - 9 p.m.
 
-Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](https://web.archive.org/web/20080121000000/https://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93amsterdam-artists-2010-08-26) and will be available onsite.
+Players must have a signed waiver and consent form to compete at Pro Tour-Valencia. Forms can be downloaded at [www.wizards.com/protour](/en/articles/feature/2010/08-26-pro-touramsterdam-artists) and will be available onsite.
 
 **Minors must have a parent or guardian’s signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 

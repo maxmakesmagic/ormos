@@ -111,7 +111,7 @@ I can't really tell you much about this mechanic other than it was incredibly am
 
 ![](https://i.ormos.uk/1c/54/1c5424d5ddd52246f58c3be19deefa5d9c3b2b161706444f96195c7019a76242.jpg)  
 
-Unfortunately, killing that mechanic as late as I did left a gaping hole in the set as far as mechanical identity goes. In an attempt to solve that problem, Mark Rosewater and I came up with Phyrexian mana (you can read his article on it [here](https://web.archive.org/web/20110516000000/https://magic.wizards.com/en/articles/archive/phyrexian-powers-international-mana-mystery-2011-04-25)). When I pitched it to the various developers and creative types, I expected some pushback as it isn't the kind of mechanic we normally do, but there was a surprisingly high amount of buy-in right away. I kicked it back to the design team to make cards using it and folded those right back into the set.
+Unfortunately, killing that mechanic as late as I did left a gaping hole in the set as far as mechanical identity goes. In an attempt to solve that problem, Mark Rosewater and I came up with Phyrexian mana (you can read his article on it [here](/en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery)). When I pitched it to the various developers and creative types, I expected some pushback as it isn't the kind of mechanic we normally do, but there was a surprisingly high amount of buy-in right away. I kicked it back to the design team to make cards using it and folded those right back into the set.
 
 There have been some complaints popping up about this mechanic, ranging from "free spells are annoying to play against" to "the color pie is irrevocably damaged" to "life payment and cost reduction are about as unappealing as mechanics can get to the casual player." I understand all that stuff, but the feeling we were going for was transgressive and violating. We wanted you to be slightly uncomfortable—on edge, even—when playing with and against *New Phyrexia* cards. Plus, I think the ability to pay life to color bleed satisfies the lower-level players' questions of "Why would I ever do this?" I fully admit that this may play out long-term as a mistake, but I wouldn't have proceeded with the mechanic if I thought it was likely. I'm placing my bet on more enfranchised players actually enjoying the Limited environment with these cards in it and more casual players finding a hundred other things in the set to latch onto if Phyrexian mana isn't their thing.
 
@@ -212,7 +212,7 @@ You can read Doug Beyer's article about [Karn Liberated](https://web.archive.org
 
   
 
-It was a bit of a drawback that we couldn't use Karn effectively on the *New Phyrexia* packaging, as we often like to showcase the planeswalkers there. To make up for it, we use him extensively on the fake *Mirrodin Pure* packaging which you can see [here](https://web.archive.org/web/20110516000000/https://magic.wizards.com/en/articles/archive/action-packaging-2011-03-15).
+It was a bit of a drawback that we couldn't use Karn effectively on the *New Phyrexia* packaging, as we often like to showcase the planeswalkers there. To make up for it, we use him extensively on the fake *Mirrodin Pure* packaging which you can see [here](/en/articles/arcana/2011/03-15-action-packaging-2).
 
 **9\. Protect the "SimCity" cards like Flame Scroll that kids could build a deck around.**
 

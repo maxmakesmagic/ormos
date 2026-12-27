@@ -125,7 +125,7 @@ The Izzet guild is composed of the mad scientists from the Ravnican [ecumonopoli
 
 **Disperse to Overload**
 
-We wanted the new Izzet mechanic to also be an instant- and sorcery-based mechanic. The first thing we tried was "dispersion," a mechanic I submitted way back during [The Great Designer Search #1](https://web.archive.org/web/20120903000000/https://magic.wizards.com/en/articles/archive/episode-1-%E2%80%93-beginning-2006-10-26). This dispersion mechanic concept allowed cards to go from targeting just one thing to targeting all things. [Here's a look at my submission](https://web.archive.org/web/20120903000000/https://magic.wizards.com/en/articles/archive/great-designer-search-episode-2-%E2%80%93-%E2%80%9Cgimme-five%E2%80%9D-2006-11-02):
+We wanted the new Izzet mechanic to also be an instant- and sorcery-based mechanic. The first thing we tried was "dispersion," a mechanic I submitted way back during [The Great Designer Search #1](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning). This dispersion mechanic concept allowed cards to go from targeting just one thing to targeting all things. [Here's a look at my submission](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five):
 
 > Dispersive Silence (Common)  
 >  W  

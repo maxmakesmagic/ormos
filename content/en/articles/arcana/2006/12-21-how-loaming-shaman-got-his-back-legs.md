@@ -61,7 +61,7 @@ archive_source:
   sha256: a5e6507490b547ba6dcd6748819f20dbebdd9b6c02c4f79c611beaf05934c859
 render_recovery: []
 ---
-As [we've seen before](https://web.archive.org/web/20061221000000/https://magic.wizards.com/en/articles/archive/swaps-faultless-2006-03-14), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20061221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
+As [we've seen before](/en/articles/arcana/2006/03-14-swaps-of-the-faultless-2), the act of creating a **Magic** card is a dynamic and protean process that touches design, development, and creative teams in equal parts. To take a *Dissension* example, graveyard hoser **[Loaming Shaman](https://web.archive.org/web/20061221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loaming+Shaman)** started out with this text:
 
 > \[Graveyard Guy\]  
 >  Creature  

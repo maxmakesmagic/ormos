@@ -72,7 +72,7 @@ render_recovery: []
 **Further Information** 
 
 *   [Announcing *Conspiracy*](https://web.archive.org/web/20140325000000/https://magic.wizards.com/en/node/651646)
-*   [Complete *Conspiracy* Credits](https://web.archive.org/web/20140325000000/https://magic.wizards.com/en/articles/archive/magic-gathering%E2%80%94conspiracy-credits-2014-05-07)
+*   [Complete *Conspiracy* Credits](/en/articles/feature/2014/05-07-magic-the-gatheringconspiracy-credits)
 *   [*Conspiracy* Mechanics](/en/articles/feature/2014/05-19-mechanics-of-conspiracy)
 *   [*Conspiracy* Card Image Gallery](https://web.archive.org/web/20140325000000/https://magic.wizards.com/en/node/653356)
 *   [*Conspiracy* Release Notes](/en/articles/feature/2014/06-04-conspiracy-release-notes)

@@ -71,7 +71,7 @@ archive_source:
   sha256: eef08c62229a439c350ec07504df77a3b91546e6f368ec37eac1e0b717a5e020
 render_recovery: []
 ---
-If you were here during the winter break, you probably saw [this Arcana](https://web.archive.org/web/20110105000000/https://magic.wizards.com/en/articles/archive/delicious-cake-2010-12-22), which featured a cake in the shape of a **Magic** Starter Deck.
+If you were here during the winter break, you probably saw [this Arcana](/en/articles/arcana/2010/12-22-delicious-cake), which featured a cake in the shape of a **Magic** Starter Deck.
 
 We'd show you that cake again, but since it was here just a couple of weeks ago (and originally appeared back in April), it would seem kind of redundant. Instead, how about an entirely new **Magic** cake?
 

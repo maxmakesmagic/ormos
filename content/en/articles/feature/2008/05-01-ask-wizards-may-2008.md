@@ -113,7 +113,7 @@ For what it's worth, the average Converted Mana Cost for all cards in **Magic** 
 
 Thanks, Tyler! That's one of my favorite images that we've ever run on the site.
 
-That image was created by graphic designer Jen Page, whom you might know from [her dossier here on the site](https://web.archive.org/web/20080501000000/https://magic.wizards.com/en/articles/archive/magic-dossier-jen-page-2005-06-23). Or as the illustrator of [Crown of Convergence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Convergence). Or as [Blue from Gamer Radio Zero](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grz/article/bios). Or maybe even for her role in the independent film [The Gamers: Dorkness Rising](http://www.the-gamers.com/).
+That image was created by graphic designer Jen Page, whom you might know from [her dossier here on the site](/en/articles/arcana/2005/06-23-magic-dossier-jen-page). Or as the illustrator of [Crown of Convergence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Convergence). Or as [Blue from Gamer Radio Zero](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grz/article/bios). Or maybe even for her role in the independent film [The Gamers: Dorkness Rising](http://www.the-gamers.com/).
 
 As per the instructions we sent her, Jen incorporated the art from [Stern Judge](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stern+Judge) and [Giant Solifuge](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge) as the judge and a witness, respectively.
 
@@ -235,7 +235,7 @@ Hi Laurent. Most cards in *Tenth Edition* have reminder text that explains how a
 
 ### May 21, 2008
 
-**Q:** Regarding [the Arcana](https://web.archive.org/web/20080501000000/https://magic.wizards.com/en/articles/archive/morningtide-fat-pack-2008-01-31) which revealed the *Morningtide* Fat Pack and its contents, the page is quoted "Two card boxes with panoramic art (see below) by Steve Prescott". However, the artwork is not there. Is it possible to see this great artwork exclusive to the fatpack?  
+**Q:** Regarding [the Arcana](/en/articles/arcana/2008/01-31-morningtide-fat-pack) which revealed the *Morningtide* Fat Pack and its contents, the page is quoted "Two card boxes with panoramic art (see below) by Steve Prescott". However, the artwork is not there. Is it possible to see this great artwork exclusive to the fatpack?  
  –Mike, Uniontown, PA, USA
 
 **A:** From **Monty Ashley**, **Magic** Web Team:

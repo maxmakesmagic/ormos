@@ -79,7 +79,7 @@ During the holiday rerun weeks, we are presenting some of the year's most popula
 
  
 
-The [last time I did a quiz](https://web.archive.org/web/20131226000000/http://magic.wizards.com/en/articles/archive/goblin-quiz-2013-05-21) it was very well received. So I'm here with another quiz today, this one talks about Planeswalkers!
+The [last time I did a quiz](/en/articles/arcana/2013/05-21-goblin-quiz-2) it was very well received. So I'm here with another quiz today, this one talks about Planeswalkers!
 
 Since I'm still figuring out what sort of questions work best for this sort of thing, let me know what you think! I've got a nice mixture of questions for this quick quiz, let me know which you like best and worst either [on Twitter](http://www.twitter.com/trickmtg) or via the author email below!
 

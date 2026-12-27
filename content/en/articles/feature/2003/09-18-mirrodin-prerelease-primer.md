@@ -107,7 +107,7 @@ This is your opportunity to get in on the ground floor. I know a number of playe
 
 ### New Twists
 
-As Anthony pointed out in his article [on Saturday](https://web.archive.org/web/20030917000000/https://magic.wizards.com/en/articles/archive/prerelease-first-2003-09-13), there is also going to be a Team Sealed option at all the North American prereleases. That allows you to play with your friends (and not *against* them, as Anthony astutely pointed out) as opposed to having to build your sealed deck by yourself. This way you get four more eyes on each deck and generally have more fun than in an individual sealed deck match. It also give you a little resiliency against mana screw and mana flood. It will still happen but it won't be an auto loss for you that round—your teammates can pick you up and you can return the favor next round.
+As Anthony pointed out in his article [on Saturday](/en/articles/feature/2003/09-13-a-prerelease-first), there is also going to be a Team Sealed option at all the North American prereleases. That allows you to play with your friends (and not *against* them, as Anthony astutely pointed out) as opposed to having to build your sealed deck by yourself. This way you get four more eyes on each deck and generally have more fun than in an individual sealed deck match. It also give you a little resiliency against mana screw and mana flood. It will still happen but it won't be an auto loss for you that round—your teammates can pick you up and you can return the favor next round.
 
 ### Getting Started
 

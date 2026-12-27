@@ -61,7 +61,7 @@ archive_source:
   sha256: 6020a2edbc8678f1caa6fbe7e2594f991b3967c299a242011f277eafe8dc1723
 render_recovery: []
 ---
-The [Magic Online Championship Series](https://web.archive.org/web/20091005000000/https://magic.wizards.com/en/articles/archive/magic-online-championship-series-2009-05-07) Season 7 LCQs will offer the opportunity for all Magic Online users that have earned at least 10 QPs but not yet qualified for the Season 7 Championship to qualify.
+The [Magic Online Championship Series](/en/articles/feature/2009/05-07-magic-online-championship-series) Season 7 LCQs will offer the opportunity for all Magic Online users that have earned at least 10 QPs but not yet qualified for the Season 7 Championship to qualify.
 
 Each player who has earned 10-14 QPs by the end of Season 7 will be allowed to enter any and/or all of the scheduled LCQ tournaments. Players who have qualified for the Season 7 Championship (earned 15 QPs or more in Season 7) are not eligible to enter these LCQs.
 
@@ -94,7 +94,7 @@ PRIZE SUPPORT: Prizes paid as follows:
 
 The top 8 of each LCQ will receive an invitation to participate in the Season 7 Championship (these invitations will NOT pass down in the event of player earning more than one).
 
-Each player that qualifies for the Season 7 Championship through the LCQs will still be eligible to [select the “skip tournament” option](https://web.archive.org/web/20091005000000/https://magic.wizards.com/en/articles/archive/magic-online-championship-series-2009-05-07) if they so choose.
+Each player that qualifies for the Season 7 Championship through the LCQs will still be eligible to [select the “skip tournament” option](/en/articles/feature/2009/05-07-magic-online-championship-series) if they so choose.
 
 \* - As a reminder, both the Season 7 LCQs and Championship will use the rules and format legality prior to *Zendikar*.
 

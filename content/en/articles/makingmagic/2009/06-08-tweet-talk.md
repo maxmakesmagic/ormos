@@ -257,7 +257,7 @@ We like each color to have access to a few things that only they get to do. Symm
 >
 > **toph42** @maro254 Does the upcoming release of Planechase mean that World Enchantments are truly dead?
 
-No, us killing them over ten years ago means that they are truly dead. [*Planechase*](https://web.archive.org/web/20090608000000/https://magic.wizards.com/en/articles/archive/announcing-planechase-2009-05-12) means that we understand the underlying desire in our playerbase that wants things like world enchantments. So, if you were a fan of world enchantments, you might want to check out *Planechase* (coming out September 4th, 2009). I should stress that *Planechase* isn't exactly world enchantments mechanically but is similar—especially in flavor, in that the duel keeps getting shifted to new worlds that have an impact on the game play.
+No, us killing them over ten years ago means that they are truly dead. [*Planechase*](/en/articles/arcana/2009/05-12-announcing-planechase) means that we understand the underlying desire in our playerbase that wants things like world enchantments. So, if you were a fan of world enchantments, you might want to check out *Planechase* (coming out September 4th, 2009). I should stress that *Planechase* isn't exactly world enchantments mechanically but is similar—especially in flavor, in that the duel keeps getting shifted to new worlds that have an impact on the game play.
 
  
 

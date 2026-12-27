@@ -67,6 +67,6 @@ Congratulations on purchasing Duels of the Planeswalkers, you may be eligible to
 
 Grab yours now before they are gone!
 
-\* (while supplies last – [some restrictions apply](https://web.archive.org/web/20100817000000/https://magic.wizards.com/en/articles/archive/duels-planeswalkers-official-terms-2008-12-16))
+\* (while supplies last – [some restrictions apply](/en/articles/feature/2008/12-16-duels-of-the-planeswalkers-official-terms))
 
 ![Nissa Revane](https://i.ormos.uk/80/2d/802d3682bb370151d8ae73a3e04e1feab53afe3a23a3fd432ef35e5a17095e15.jpg)

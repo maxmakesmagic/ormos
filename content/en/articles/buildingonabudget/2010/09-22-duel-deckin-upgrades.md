@@ -73,7 +73,7 @@ Welcome to the third week of *Scars of Mirrodin* previews here on **magicthegath
 
 A lot of readers have recently asked if I could shift the focus of the column to make it more accessible to casual players. Many of my readers have no interest in organized play, they seek out this column in hopes of finding an inexpensive casual deck or two that they can play with and against and amongst their friends. Other readers are interested in finding offbeat, inexpensive, and fun competitive decks that can do well in local tournaments. I try my best to appeal to both sides of the coin. In that vein, this week's column is geared toward the casual crowd. 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](https://web.archive.org/web/20100922000000/https://magic.wizards.com/en/articles/archive/elspeth-vs-tezzeret-decklists-2010-08-26) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_left2.jpg)](https://web.archive.org/web/20120813224244/http://www.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/elspethvstezzeret/productinfo) [![](https://media.magic.wizards.com/image_legacy_migration/images/magic/daily/features/EvsT_ArticleBanner_right2.jpg)](/en/articles/arcana/2010/08-26-elspeth-vs-tezzeret-decklists) 
 
   
 

@@ -61,7 +61,7 @@ archive_source:
   sha256: b2ecc79b73bf2f957fda8ead3ea3227fd0695e7ea421602bdd2099acc54541d6
 render_recovery: []
 ---
-Greetings from the Wizards’ mothership in scenic Renton, Wash.! Actually, I should say greetings from the ALL NEW mothership in scenic Renton, Wash. It has been quite some time since we have [chatted](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/branded-2005-09-09), and boy, do I have a lot to say.
+Greetings from the Wizards’ mothership in scenic Renton, Wash.! Actually, I should say greetings from the ALL NEW mothership in scenic Renton, Wash. It has been quite some time since we have [chatted](/en/articles/feature/2005/09-09-branded), and boy, do I have a lot to say.
 
 The loyal [magicthegathering.com](http://www.magicthegathering.com/) viewers among you know that *Wizards* has packed its bags and made the extremely long and arduous journey across the street to our new offices over the last month. I found numerous things during the move that I never would have expected (“I don’t know where those boxes of Beta went boss…I swear”). Coming out of the move process, Wizards also announced the coming of [Coldsnap](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/node/632201).
 
@@ -77,12 +77,12 @@ I do have one more thing to say about our cell phone offerings, however. If you 
 
 ### Wallpaper Hot List (Top-Downloaded Wallpapers of October)
 
-1.  [Wrath of God](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
-2.  [Hypnotic Specter](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
-3.  [Akroma, Angel of Wrath](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
-4.  [Serra Angel](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
-5.  [Jester’s Cap](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
-6.  [Firemane Angel](https://web.archive.org/web/20051114000000/https://magic.wizards.com/en/articles/archive/wallpapers-wonder-runoff-polls-2004-04-16)
+1.  [Wrath of God](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
+2.  [Hypnotic Specter](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
+3.  [Akroma, Angel of Wrath](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
+4.  [Serra Angel](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
+5.  [Jester’s Cap](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
+6.  [Firemane Angel](/en/articles/arcana/2004/04-16-wallpapers-of-wonder-runoff-polls)
 
 If we don’t get a chance to visit before 2006 (it’s coming up fast), I recommend that you keep your eyes glued to magicthegathering.com. News breaks fast and first to the website, and our Online Media team does a terrific job of looking out for you, the fan. 2006 is going to be a huge year for Magic, including the release of the final two sets of the Ravnica block, Pro Tours in amazing locales (like Hawaii), the anticipated launch of Magic Online 3.0, the long-awaited conclusion of Ice Age block, and the launch of our newest block, Codename: Snap.
 

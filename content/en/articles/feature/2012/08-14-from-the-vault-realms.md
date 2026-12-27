@@ -75,8 +75,8 @@ Most planes of existence have their own wondrous places. But only Planeswalkers 
 
 #### Set Information
 
-*   [Complete Contents](https://web.archive.org/web/20120814000000/https://magic.wizards.com/en/articles/archive/vault-realms-contents-2012-08-17)
-*   [Announcing *From the Vault: Realms*](https://web.archive.org/web/20120814000000/https://magic.wizards.com/en/articles/archive/announcing-vault-realms-2012-02-29)
+*   [Complete Contents](/en/articles/feature/2012/08-17-from-the-vault-realms-contents)
+*   [Announcing *From the Vault: Realms*](/en/articles/arcana/2012/02-29-announcing-from-the-vault-realms-2)
 
 ### Collector's Highlights
 
