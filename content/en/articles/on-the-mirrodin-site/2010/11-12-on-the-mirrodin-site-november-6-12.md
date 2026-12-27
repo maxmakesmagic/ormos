@@ -53,6 +53,6 @@ render_recovery: []
 ---
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20110119120103/http://www.wizards.com/magic/mirrodin/).
 
-On the Phyrexia side, we've got art for something called "Creeping Corrosion" (which may be a sign of things to come) over in the [Forest](https://web.archive.org/web/20110119120103/http://www.wizards.com/magic/mirrodin/#forests,hotspots;g2;0;). And Roxith, Thane of Rot [continues his story](https://web.archive.org/web/20110119120103/http://www.wizards.com/magic/mirrodin/#!blog,651).
+On the Phyrexia side, we've got art for something called "Creeping Corrosion" (which may be a sign of things to come) over in the [Forest](/sets/scars-of-mirrodin/minisite#forests,hotspots;G2;0;). And Roxith, Thane of Rot [continues his story](https://web.archive.org/web/20110119120103/http://www.wizards.com/magic/mirrodin/#!blog,651).
 
-For the Mirrans, there's a wallpaper for everyone's favorite zero-cost 1/1, [Memnite](https://web.archive.org/web/20110119120103/http://www.wizards.com/magic/mirrodin/#islands,hotspots;u7;0;)!
+For the Mirrans, there's a wallpaper for everyone's favorite zero-cost 1/1, [Memnite](/sets/scars-of-mirrodin/minisite#islands,hotspots;U7;0;)!

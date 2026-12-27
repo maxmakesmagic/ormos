@@ -5,6 +5,8 @@ category: Expansion
 code: SOM
 archive: /en/articles/card-set-archive/undated/scars-of-mirrodin-card-set-archive-products-game-info
 related:
+- label: Explore the lands of Mirrodin
+  path: /sets/scars-of-mirrodin/minisite#islands
 - label: Mirrodin stories
   path: /sets/scars-of-mirrodin/minisite#stories
 - label: War reports

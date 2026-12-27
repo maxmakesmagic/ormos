@@ -63,7 +63,7 @@ render_recovery: []
 ---
 Welcome back to "On the Mirrodin Site," where we show off some of the recent highlights from the [Mirrodin Site](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/).
 
-The reason we're doing this every week is that the Mirrodin Site has daily updates. That's right: every single day, at *least* one thing gets added to either the Mirrodin or Phyrexian side. Sure, sometimes they're short (for example, [this Island update](https://web.archive.org/web/20140223104428/http://www.wizards.com/magic/mirrodin/#islands,hotspots;U4;0;) on the Phyrexian side just contains the words "Drakes, birds, serpents ... these things are inefficient. The land will welcome our improvements."), but sometimes they're wallpapers, field reports ... or even more!
+The reason we're doing this every week is that the Mirrodin Site has daily updates. That's right: every single day, at *least* one thing gets added to either the Mirrodin or Phyrexian side. Sure, sometimes they're short (for example, [this Island update](/sets/scars-of-mirrodin/minisite#islands,hotspots;U4;0;) on the Phyrexian side just contains the words "Drakes, birds, serpents ... these things are inefficient. The land will welcome our improvements."), but sometimes they're wallpapers, field reports ... or even more!
 
 Having said that, instead of walking you through the individual updates, we're going to highlight some of the other aspects of the Mirrodin Site.
 

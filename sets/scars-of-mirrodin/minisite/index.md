@@ -6,6 +6,496 @@ source:
   captured_at: '2012-01-02T14:16:37+00:00'
   capture_id: 3741381
   sha256: 5091132d05441f59e4c63ac85dc2ed910b67b46336311982ad7b45eedec92a96
+layout:
+  # Each record is a DefineBits image in stf134_MBSLands.swf (capture 2749030).
+  # Marker positions are estimates. Only the keys with a letter and number come from original links.
+  images:
+  - name: plains
+    artist: James Paick
+    src: https://i.ormos.uk/f3/32/f332300f7099b81d6ea1088391ba0f85c64756808ab665d66b67a70e3d400b9d.jpg
+    width: 4000
+    record: 1
+    markers:
+    - key: chancellor-of-the-annex
+      x: 6
+      y: 55
+      entries:
+      - title: Chancellor of the Annex
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/af/5d/af5d9a100d173f6f12435081d6dbdb55acc10dba32adba78a79f9d57fbe40f0f.jpg
+        artist: Min Yum
+        page: /sets/scars-of-mirrodin/minisite/chancellor-of-the-annex
+        source: /en/articles/on-the-mirrodin-site/2011/02-11-on-the-mirrodin-site-february-5-11-2011
+    - key: puresteel-paladin
+      x: 14
+      y: 32
+      entries:
+      - title: Puresteel Paladin
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/d9/82/d982f8863aaab853122ada56b1dae854234c144be93414d5b5866ab3ad853cb4.jpg
+        artist: Jason Chan
+        source: /en/articles/on-the-mirrodin-site/2011/03-11-on-the-mirrodin-site-march-5-11-2011
+    - key: W5
+      x: 23
+      y: 62
+      entries:
+      - title: Auriok equipment
+        kind: Concept art
+        faction: Phyrexian
+        description: Wizards showed early designs for Auriok equipment here. The sketches are missing.
+        source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
+    - key: W2
+      x: 31
+      y: 41
+      entries:
+      - title: Indomitable Archangel
+        kind: Wallpaper
+        image: https://i.ormos.uk/12/2e/122ec102512588155a7ffe69238d581dbdb8245ad9c9a758b0f96fec08e6902a.jpg
+        artist: Allen Williams
+        source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
+    - key: W3
+      x: 39
+      y: 62
+      entries:
+      - title: Dispense Justice
+        kind: Wallpaper
+        image: https://i.ormos.uk/70/8a/708a499e3aa6396df7227e7889ff2b75d2014fbcf5e3e0c131a49f9b8b3be69c.jpg
+        artist: Austin Hsu
+        source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
+    - key: W6
+      x: 46
+      y: 37
+      entries:
+      - title: Peace Strider
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/e5/43/e5439eaf81cac49262888ce612314ff89216c179f335f9d7599e14e595047861.jpg
+        artist: Igor Kieryluk
+        source: /en/articles/on-the-mirrodin-site/2010/11-05-on-the-mirrodin-site-october-30-november-5
+      - title: Pierce Strider
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/e6/3b/e63b7299dbddb180e8625d431b78b79cee3605fd2a6afdb839891f0099d61708.jpg
+        artist: Igor Kieryluk
+        source: /en/articles/on-the-mirrodin-site/2010/11-05-on-the-mirrodin-site-october-30-november-5
+    - key: W7
+      x: 54
+      y: 58
+      entries:
+      - title: Hero of Bladehold
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/8f/a2/8fa2e6ac40afd57ca6b916632b3a0bdd872fddee79482e16faa3ba2b5d3628e4.jpg
+        artist: Austin Hsu
+        source: /en/articles/on-the-mirrodin-site/2010/12-03-on-the-mirrodin-site-november-27-december-3
+    - key: W8
+      x: 61
+      y: 31
+      entries:
+      - title: Sunblast Angel
+        kind: Card preview
+        image: https://i.ormos.uk/d8/2a/d82a089e606626de14bab08ffc8bf2b05b1c2130eb15b9b41da2b269593528a2.jpg
+        artist: Jason Chan
+        source: /en/articles/on-the-mirrodin-site/2010/09-17-on-the-mirrodin-site-september-13-17
+      - title: Phyrexian Rebirth
+        kind: Preview art
+        faction: Phyrexian
+        image: https://i.ormos.uk/5d/5d/5d5deea40b961f2916c5ee1e6366bf23d4234c1e41d42dcca4b3616395271c08.jpg
+        artist: Scott Chou
+        source: /en/articles/on-the-mirrodin-site/2010/11-19-on-the-mirrodin-site-november-13-19
+    - key: W10
+      x: 68
+      y: 61
+      entries:
+      - title: Contested War Zone
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/62/9b/629bedd5a306f05179ee2c8db2fd854ca9373d02c25be90a3ee181a43230bfd4.jpg
+        artist: Scott Chou
+        page: /sets/scars-of-mirrodin/minisite/contested-war-zone
+        source: /en/articles/on-the-mirrodin-site/2010/12-03-on-the-mirrodin-site-november-27-december-3
+    - key: W11
+      x: 76
+      y: 41
+      entries:
+      - title: Kemba, Kha Regent
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/2f/96/2f96b9a433fddea5ef75f80c2fb8fca021b843ce1479fe42198c1baf170344fe.jpg
+        artist: Todd Lockwood
+        source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
+      - title: Rusted Relic
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/46/df/46df807bdc03f4e1c4d68f20bc6f40a2cc8d7438677545d977dc476febc9b490.jpg
+        artist: Igor Kieryluk
+        source: /en/articles/on-the-mirrodin-site/2010/11-05-on-the-mirrodin-site-october-30-november-5
+    - key: W12
+      x: 85
+      y: 63
+      entries:
+      - title: Mox Opal
+        kind: Wallpaper
+        image: https://i.ormos.uk/ca/c9/cac94ad4be44fe21664b06b0e7baa5dd2486bcad7a316fb46808a1b64069a0b5.jpg
+        artist: Volkan Baǵa
+        source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
+    # In Six Secrets Behind the Sets, Doug Beyer directs readers to the right for Elesh Norn.
+    - key: elesh-norn-grand-cenobite
+      x: 97
+      y: 37
+      entries:
+      - title: Elesh Norn, Grand Cenobite
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/64/1f/641ff4a1cdbe5412867f396715757d2170a0195e65188cba231b5afcbcd01035.jpg
+        artist: Igor Kieryluk
+        source: /en/articles/on-the-mirrodin-site/2011/03-11-on-the-mirrodin-site-march-5-11-2011
+  - name: islands
+    artist: Jung Park
+    src: https://i.ormos.uk/7f/c2/7fc21f8662f48a35c06fb2fa63903ecca1aa276da15d5894497639f3f1e8c3d3.jpg
+    width: 4000
+    record: 31
+    markers:
+    - key: U4
+      x: 14
+      y: 60
+      entries:
+      - title: The Quicksilver Sea
+        kind: Island update
+        faction: Phyrexian
+        description: “Drakes, birds, serpents ... these things are inefficient. The land will welcome our improvements.”
+        source: /en/articles/on-the-mirrodin-site/2010/10-22-on-the-mirrodin-site-october-16-22
+    - key: U10
+      x: 34
+      y: 34
+      entries:
+      - title: Consecrated Sphinx
+        kind: Preview art
+        faction: Phyrexian
+        image: https://i.ormos.uk/10/cf/10cfa3c2b8b9cd41be47d920e866189f4b47c4761c801db05098039f4e19a278.jpg
+        artist: Mark Zug
+        source: /en/articles/on-the-mirrodin-site/2010/12-03-on-the-mirrodin-site-november-27-december-3
+    - key: U7
+      x: 49.5
+      y: 58
+      entries:
+      - title: Memnite
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/16/cf/16cf9f66855eb1de46699d30d598965157b5631fa08b0cd7c91ac1b4a0e612b9.jpg
+        artist: Svetlin Velinov
+        page: /sets/scars-of-mirrodin/minisite/memnite-wallpaper
+        source: /en/articles/on-the-mirrodin-site/2010/11-12-on-the-mirrodin-site-november-6-12
+    - key: U11
+      x: 63
+      y: 38
+      entries:
+      - title: Sphinxes
+        kind: Concept art
+        description: Wizards showed early designs for the sphinxes of Mirrodin here. The sketches are missing.
+        source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
+    - key: argent-mutation
+      x: 83
+      y: 56
+      entries:
+      - title: Argent Mutation
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/fc/b7/fcb7dcfbaf51ba41e454f29d34e4a650bb3b8cb153478c4a5acd92ea80c95f45.jpg
+        artist: Jana Schirmer & Johannes Voss
+        source: /en/articles/on-the-mirrodin-site/2011/03-04-on-the-mirrodin-site-february-19-25-2011
+  - name: swamps
+    artist: Lars Grant-West
+    src: https://i.ormos.uk/43/ff/43ffbe1c3f180eda332aad627c68a30f6e52d04da3091d2a97ea77f714eb8757.jpg
+    width: 4232
+    record: 36
+    markers:
+    - key: B4
+      x: 7
+      y: 52
+      entries:
+      - title: Kuldotha
+        kind: Concept art
+        description: Wizards paired a sketch of Kuldotha with the Kuldotha Phoenix wallpaper in the Mountains. Only the wallpaper survives
+          here.
+        source: /en/articles/on-the-mirrodin-site/2010/09-24-on-the-mirrodin-site-september-20-24
+    - key: B5
+      x: 22
+      y: 34
+      entries:
+      - title: Tower of Calamities
+        kind: Card preview
+        image: https://i.ormos.uk/bf/ef/bfef795b062c182eb892d210a1c1ec17a1508345ab6a24cdb9fb9411cb2fc430.jpg
+        artist: Aleksi Briclot
+        source: /en/articles/on-the-mirrodin-site/2010/09-17-on-the-mirrodin-site-september-13-17
+      - title: Creatures of the Mephidross
+        kind: Concept art
+        faction: Phyrexian
+        description: The Phyrexian map showed designs for creatures of the Mephidross. The sketches are missing.
+        source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
+      - title: Bonehoard
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/52/17/5217f838514cec55fa75e19cdb515fa4789f092c64338859e657b5f276307ab7.jpg
+        artist: Chippy
+        source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
+    - key: sword-of-war-and-peace
+      x: 38
+      y: 60
+      entries:
+      - title: Sword of War and Peace
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/4e/4a/4e4a4a05cc213068741f730ef88591cd41b5a1307a915dacdf5209fe4e5d231d.jpg
+        artist: Chris Rahn
+        source: /en/articles/on-the-mirrodin-site/2011/03-25-on-the-mirrodin-site-march-19-25-2011
+    - key: B10
+      x: 54
+      y: 37
+      entries:
+      - title: Skithiryx, the Blight Dragon
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/0b/1e/0b1e2ae874b25a91ac111ab92f569a36bacb9be73e649c75845fcbc00874fbe1.jpg
+        artist: Chippy
+        page: /sets/scars-of-mirrodin/minisite/skithiryx-the-blight-dragon
+        source: /en/articles/on-the-mirrodin-site/2010/11-05-on-the-mirrodin-site-october-30-november-5
+    - key: chancellor-of-the-dross
+      x: 71
+      y: 58
+      entries:
+      - title: Chancellor of the Dross
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/f0/82/f0826e9e8b746594607109636aef6234b5c474fae08506d990b92562d96da6ac.jpg
+        artist: Stephan Martiniere
+        source: /en/articles/on-the-mirrodin-site/2011/03-04-on-the-mirrodin-site-february-19-25-2011
+    - key: sheoldred-whispering-one
+      x: 89
+      y: 40
+      entries:
+      - title: Sheoldred, Whispering One
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/58/44/5844fa471f21abe03f2ef75cbdd3172450a22eea1643c58f8af598e68f82e39e.jpg
+        artist: Jana Schirmer & Johannes Voss
+        source: /en/articles/on-the-mirrodin-site/2011/03-04-on-the-mirrodin-site-february-19-25-2011
+  - name: mountains
+    artist: Tomasz Jedruszek
+    src: https://i.ormos.uk/c3/f7/c3f756d998c08684021bffa82fca90cd2b7022fd411d1147cd7f235fb9af45a1.jpg
+    width: 4000
+    record: 40
+    markers:
+    - key: urabrask-the-hidden
+      x: 6
+      y: 50
+      entries:
+      - title: Urabrask the Hidden
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/29/07/29075661898318ffcd12805daba4a3e3e2b265609d2d40711ae4857b57e3262c.jpg
+        artist: Brad Rigney
+        source: /en/articles/on-the-mirrodin-site/2011/02-11-on-the-mirrodin-site-february-5-11-2011
+    - key: geosurge
+      x: 15
+      y: 30
+      entries:
+      - title: Geosurge
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/a0/93/a093aa36fb461665e31785fd372fe89689c426d6a258ba114bb65f2642a38d78.jpg
+        artist: Igor Kieryluk
+        source: /en/articles/on-the-mirrodin-site/2011/02-11-on-the-mirrodin-site-february-5-11-2011
+    - key: R2
+      x: 24
+      y: 57
+      entries:
+      - title: Orb of Insight
+        kind: Mirrodin Besieged
+        source: /en/articles/on-the-mirrodin-site/2011/01-14-on-the-mirrodin-site-january-8-14-2011
+    - key: R3
+      x: 33
+      y: 41
+      entries:
+      - title: Koth's Courier
+        kind: Preview art
+        image: https://i.ormos.uk/56/5b/565b3b929515345c90357fb7cea4fba8ed82b7abc7075801ff253df493342823.jpg
+        artist: Wayne Reynolds
+        page: /sets/scars-of-mirrodin/minisite/koths-courier
+        source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
+    - key: R6
+      x: 42
+      y: 62
+      entries:
+      - title: Mindslaver
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/5a/90/5a902ebe12ae47c2e1c0f474b24984e5b0b8f2046bb666ef463a0c26227abafa.jpg
+        artist: Volkan Baǵa
+        source: /en/articles/on-the-mirrodin-site/2010/11-19-on-the-mirrodin-site-november-13-19
+    - key: R7
+      x: 49
+      y: 35
+      entries:
+      - title: Goblin equipment
+        kind: Concept art
+        faction: Mirran
+        description: The Mirran map showed sketches of goblin equipment here. The sketches are missing.
+        source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
+    - key: R9
+      x: 58
+      y: 56
+      entries:
+      - title: Goblin Wardriver
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/31/fa/31facd682fb2033c7f9e2adc3d09930804b75b5e29b07f5f6c4f3e763941e901.jpg
+        artist: Chippy
+        source: /en/articles/on-the-mirrodin-site/2010/11-05-on-the-mirrodin-site-october-30-november-5
+    - key: R10
+      x: 67
+      y: 32
+      entries:
+      - title: Kuldotha Phoenix
+        kind: Wallpaper
+        image: https://i.ormos.uk/5f/5f/5f5f9ddccfeeebf51ad4c0f9ce391a7a628d02b8ec4fd4a1a6a2458cd5ae46a3.jpg
+        artist: Mike Bierek
+        source: /en/articles/on-the-mirrodin-site/2010/09-24-on-the-mirrodin-site-september-20-24
+    - key: R11
+      x: 75
+      y: 62
+      entries:
+      - title: Red creatures
+        kind: Concept art
+        faction: Mirran
+        description: The Mirran map showed early designs for red creatures here. The sketches are missing.
+        source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
+    - key: R12
+      x: 84
+      y: 38
+      entries:
+      - title: Titan Forge
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/d9/f7/d9f7f2a9d89eafd3b9063f93c1f438879b246a0df521a112894dfbf75deb03f9.jpg
+        artist: Svetlin Velinov
+        source: /en/articles/on-the-mirrodin-site/2010/12-03-on-the-mirrodin-site-november-27-december-3
+    - key: omen-machine
+      x: 93
+      y: 59
+      entries:
+      - title: Omen Machine
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/ab/27/ab27e00501138cbcec2ec1f90d2344372a171df106897aaaf7541716069b24f5.jpg
+        artist: David Rapoza
+        source: /en/articles/on-the-mirrodin-site/2011/03-25-on-the-mirrodin-site-march-19-25-2011
+  - name: forests
+    artist: Mark Tedin
+    src: https://i.ormos.uk/c1/4c/c14c0f495cc7d4a9d8dbf63918a9c1835e298154ab80acf59a6ff7a3b56dbd03.jpg
+    width: 4000
+    record: 44
+    markers:
+    - key: G2
+      x: 8
+      y: 37
+      entries:
+      - title: Creeping Corrosion
+        kind: Preview art
+        faction: Phyrexian
+        image: https://i.ormos.uk/a7/f2/a7f2bb97d8ab6418770dcc8e15848844c5f2293d8e5d6cc4f2b5def691a32086.jpg
+        artist: Ryan Pancoast
+        source: /en/articles/on-the-mirrodin-site/2010/11-12-on-the-mirrodin-site-november-6-12
+    - key: alloy-myr
+      x: 19
+      y: 58
+      entries:
+      - title: Alloy Myr
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/02/2c/022c8d9191478fbe9b4892b6ef09d50e63f17351df8242bd7050fdf462c9bea8.jpg
+        artist: Matt Cavotta
+        source: /en/articles/on-the-mirrodin-site/2011/03-18-on-the-mirrodin-site-march-12-18-2011
+    - key: caged-sun
+      x: 29
+      y: 33
+      entries:
+      - title: Caged Sun
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/93/b7/93b705b2abb6b0002ce21f0a19ea0785b5ece16fb334e8486ac6df48c217794f.jpg
+        artist: Scott Chou
+        source: /en/articles/on-the-mirrodin-site/2011/03-04-on-the-mirrodin-site-february-19-25-2011
+    - key: melira-sylvok-outcast
+      x: 39
+      y: 59
+      entries:
+      - title: Melira, Sylvok Outcast
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/40/1a/401a0a25db27dc5f1c23e6265f9ac246ce482e99814b78b5a2357a06ed4c8e31.jpg
+        artist: Min Yum
+        source: /en/articles/on-the-mirrodin-site/2011/02-18-on-the-mirrodin-site-february-12-18-2011
+    - key: G9
+      x: 49
+      y: 39
+      entries:
+      - title: Ezuri, Renegade Leader
+        kind: Story
+        image: https://i.ormos.uk/4c/24/4c2407a5d44840acf58e0f9ba85500ac76e2939c888092bd97a1848491b9052c.jpg
+        artist: Karl Kopinski
+        page: /sets/scars-of-mirrodin/minisite/ezuri-renegade-leader
+        source: https://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/227402-som-world-of-mirrodin-reveals?comment=26
+    - key: G12
+      x: 59
+      y: 62
+      entries:
+      - title: Koth of the Hammer and Elspeth Tirel
+        kind: Fat Pack wallpaper
+        description: The wallpaper showed Koth and Elspeth on the Scars of Mirrodin Fat Pack. The weekly update preserves the link.
+        source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
+    - key: darksteel-relic
+      x: 67
+      y: 34
+      entries:
+      - title: Darksteel Relic
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/75/3d/753d1025d0f38904e83269c607947aa8d876f4d5f224bdb3c0110aed6b521ac7.jpg
+        artist: Daniel Ljunggren
+        source: /en/articles/on-the-mirrodin-site/2011/03-18-on-the-mirrodin-site-march-12-18-2011
+    - key: brutalizer-exarch
+      x: 77
+      y: 58
+      entries:
+      - title: Brutalizer Exarch
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/94/bb/94bb70b73f3f0e8344e571b40334c2859e90573bd59e951f2575050334311439.jpg
+        artist: Mark Zug
+        source: /en/articles/on-the-mirrodin-site/2011/03-18-on-the-mirrodin-site-march-12-18-2011
+    - key: vorinclex-voice-of-hunger
+      x: 86
+      y: 35
+      entries:
+      - title: Vorinclex, Voice of Hunger
+        kind: Wallpaper
+        faction: Phyrexian
+        image: https://i.ormos.uk/44/3e/443eeaa4cd627fd6c2dac524b2b03e179d689b1a15cfd2b4c11165216544fe73.jpg
+        artist: Karl Kopinski
+        source: /en/articles/on-the-mirrodin-site/2011/02-25-on-the-mirrodin-site-february-19-25-2011
+    - key: unwinding-clock
+      x: 93
+      y: 57
+      entries:
+      - title: Unwinding Clock
+        kind: Wallpaper
+        faction: Mirran
+        image: https://i.ormos.uk/cc/4a/cc4a56e5adf6fd452113f50ced824a906c1caf9f15d24de7db97132bdae1ab05.jpg
+        artist: Mike Bierek
+        source: /en/articles/on-the-mirrodin-site/2011/04-08-on-the-mirrodin-site-april-2-8-2011
 ---
 <section id="stories">
 

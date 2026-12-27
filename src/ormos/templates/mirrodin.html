@@ -1,7 +1,19 @@
 {% extends "page.html" %}
 {% set home = path == root_path %}
+{% set lands = current.layout.images if home and current.layout else [] %}
+{% macro land_links() %}
+<nav class="land-links" aria-label="Explore the lands of Mirrodin">
+  {% for land in lands %}
+  <a href="{{ land.src }}" data-land="{{ land.name }}"><span aria-hidden="true"></span>{{ land.name | title }}</a>
+  {% endfor %}
+</nav>
+{% endmacro %}
 {% set source = current.source.get('wayback_url', current.source.url) %}
 {% block metadata %}
+{% if lands %}
+<link rel="stylesheet" href="/assets/mirrodin-lands.css">
+<script type="module" src="/assets/mirrodin-lands.js"></script>
+{% endif %}
 <link rel="stylesheet" href="/assets/mirrodin.css">
 {% if home %}<script type="module" src="/assets/mirrodin.js"></script>{% endif %}
 <meta data-pagefind-meta="title[content]" property="og:title" content="{{ title }}">
@@ -10,7 +22,7 @@
 {% block content %}
 <article class="mirrodin" data-pagefind-body>
 {% if home %}
-<div class="panorama">
+<div class="panorama" id="world">
   <fieldset data-pagefind-ignore>
     <legend class="visually-hidden">Choose the background</legend>
     <label><input type="radio" name="faction" value="mirran" checked>Mirran</label>
@@ -57,7 +69,76 @@
     </nav>
   </header>
   <div class="article-body">{{ body }}</div>
+  {% if lands %}
+  <div class="world-lands" data-pagefind-ignore>
+    <h2>Explore the lands of Mirrodin</h2>
+    {{ land_links() }}
+  </div>
+  {% endif %}
 </div>
+{% if lands %}
+<div id="lands" data-lands="{{ lands | tojson | forceescape }}" data-pagefind-ignore hidden>
+  <div class="map-stage">
+    <div class="map-window" tabindex="0" role="group" aria-label="Land panorama. Use the left and right arrow keys to move.">
+      <div class="map-strip">
+        <img alt="" draggable="false">
+        <div class="markers"></div>
+        <button class="secret" aria-label="A hidden image" aria-haspopup="dialog"></button>
+      </div>
+    </div>
+    <div class="map-head">
+      <a class="map-back" href="#excerpts"><span aria-hidden="true">‹</span> Scars of Mirrodin</a>
+      <div class="factions" role="group" aria-label="Choose which updates to show">
+        <button data-side="Mirran" aria-pressed="false">Mirran</button>
+        <button data-side="" aria-pressed="true" aria-label="Both factions" title="Both factions"></button>
+        <button data-side="Phyrexian" aria-pressed="false">Phyrexian</button>
+      </div>
+      <button class="open-index" aria-haspopup="dialog"><i aria-hidden="true"></i> Map index</button>
+    </div>
+    <button class="go go-left" aria-label="Pan left"></button>
+    <button class="go go-right" aria-label="Pan right"></button>
+    <div class="map-foot">
+      <div class="land-caption"><h1 tabindex="-1"></h1><p></p></div>
+      {{ land_links() }}
+      <button class="map-visibility">Hide markers</button>
+    </div>
+    <div class="track">
+      <img alt="" draggable="false">
+      <div class="track-viewport"></div>
+      <input type="range" min="0" max="1000" aria-label="Pan across the landscape" value="500">
+    </div>
+  </div>
+  <div class="land-notes">
+    <span>Drag the scene or use the arrow keys to explore.</span>
+    <span>Marker positions are approximate. <button class="notes-link" aria-haspopup="dialog">Sources</button></span>
+  </div>
+  <dialog id="land-overlay" aria-labelledby="entry-title">
+    <div class="pop-inner">
+      <button class="pop-close" aria-label="Close" autofocus></button>
+      <div class="details"></div>
+    </div>
+  </dialog>
+  <template id="map-info">
+    <p>Wizards published the five panoramas in <a href="/en/articles/savortheflavor/2011/03-16-six-secrets-behind-the-sets">Six Secrets Behind the Sets</a>. You can also see them in the <a href="/flash/09a90a3da01c472aca9b2d10cd7b389b0a92f2ae57f564314acb5861b2bb6d5b">original Flash viewer</a>.</p>
+    <p>Wizards’ <a href="/en/articles/on-the-mirrodin-site">weekly updates</a> tell us which land to visit for each wallpaper, sketch or report. A <a href="https://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/227402-som-world-of-mirrodin-reveals?comment=26">player on MTG Salvation</a> identified Ezuri’s marker.</p>
+    <p>The original marker positions are missing. Ormos places the forum transcripts with updates that share their titles. Where only the card illustration survives, you can open the card art from Scryfall.</p>
+    <p>Choose Mirran or Phyrexian to filter the map. Updates with no recorded faction appear in both views. Select the central seal to see everything.</p>
+  </template>
+  <template id="teaser"><img src="https://i.ormos.uk/c2/8a/c28a43ba1e1db5beef495ff5bb2a6ab9d94c81b3053c66980356db79e89f40b4.jpg" alt="Ichorclaw Myr below the Phyrexian symbol. The time of our ascendancy approaches."></template>
+  <template id="orb">
+    <p>Count a word on cards from the opposing faction. This reconstruction uses current names, types, rules text and artist credits from Scryfall.</p>
+    <form>
+      <input aria-label="Word to count" placeholder="Enter a word" required maxlength="50">
+      <select aria-label="Search faction">
+        <option value="M">Mirran cards</option>
+        <option value="P">Phyrexian cards</option>
+      </select>
+      <button>Count</button>
+      <output></output>
+    </form>
+  </template>
+</div>
+{% endif %}
 {% else %}
 <header class="article-header">
   <nav class="record-meta" data-pagefind-ignore>
