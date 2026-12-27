@@ -79,7 +79,7 @@ archive_source:
   sha256: 31c7e6db1e3fc89358d347ab4d338da63b685e471a0e5091651d54d10620752f
 render_recovery: []
 ---
-Jeff Grubb wrote [*The Gathering Dark*](https://web.archive.org/web/20060629000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/213570000), [*The Eternal Ice*](https://web.archive.org/web/20060629000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/215620000), and [*The Shattered Alliance*](https://web.archive.org/web/20060629000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/214030000), the three celebrated novels of the *Ice Age* block.
+Jeff Grubb wrote [*The Gathering Dark*](/sets/coldsnap/book), [*The Eternal Ice*](https://web.archive.org/web/20060629000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/215620000), and [*The Shattered Alliance*](https://web.archive.org/web/20060629000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/214030000), the three celebrated novels of the *Ice Age* block.
 
 ![](https://i.ormos.uk/3b/e7/3be79a78c9c1a15f36ec2d96aa966aee114f45bf763602e67840eb153a8b39c2.jpg) 
 

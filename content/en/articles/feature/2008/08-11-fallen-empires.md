@@ -64,8 +64,8 @@ render_recovery: []
 
 #### Cardlists
 
-*   [*Fallen Empires* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fallen_Empires.txt)
-*   [*Fallen Empires* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fallen_Empires_Checklist.txt)
+*   [*Fallen Empires* Spoiler List](https://media.ormos.uk/e3/41/e341fb50181283e7d3f7132f81a8cd0f19c3b8f1f5daad022bda184ac743d019.txt)
+*   [*Fallen Empires* Checklist](https://media.ormos.uk/04/7b/047b0d00a297a1c83907022f7951eeb7e3f94c28346276fce3155d2aa566059e.txt)
 
 (For the Fallen Empires FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

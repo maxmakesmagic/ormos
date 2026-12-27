@@ -95,7 +95,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-With the qualifier season for Pro Tour – Kobe in full swing, including several Grand Prix tournaments, many of you are probably trying to figure out *Time Spiral* Sealed Deck play. What works, what colors are good, how many lands should one play… All sound questions that many, many Internet pundits, including our own [Noah Weil](https://web.archive.org/web/20061013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LimitedInformation), will help you answer over the coming weeks.
+With the qualifier season for Pro Tour – Kobe in full swing, including several Grand Prix tournaments, many of you are probably trying to figure out *Time Spiral* Sealed Deck play. What works, what colors are good, how many lands should one play… All sound questions that many, many Internet pundits, including our own [Noah Weil](/en/articles/limitedinformation), will help you answer over the coming weeks.
 
 As we pieced the format together a year ago, R&D had a series of questions we needed to ask ourselves as well, including two important ones that may end up affecting how we put sets together for limited play far into the future. We had a good grasp on how the plethora of mechanics would work with one another and how the “timeshifted” cards would interact with the rest of the cards, but the key issues for *Time Spiral* – and perhaps for all of limited going forward – were: How much non-green mana fixing should be available; and how “deep” should the format be?
 

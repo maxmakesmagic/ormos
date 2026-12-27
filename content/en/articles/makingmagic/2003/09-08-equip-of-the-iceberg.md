@@ -93,7 +93,7 @@ So, the idea of an artifact set excited me greatly. But we knew we didn't want t
 
 So yada, yada, yada… I'm made the lead of the *Mirrodin* design team. And let me tell you I was given an amazing team. Let me quickly run you by the team roster:
 
-**Mark Rosewater (lead)** – What can I say about Mark that I don't already devote two thousand plus words a week? Well, he's a strong designer but not all that humble and a little too excited to write about himself in the third person. If you want to know more about Mark, feel free to read the “[Making Magic](https://web.archive.org/web/20030908000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=MakingMagic)” archive. 
+**Mark Rosewater (lead)** – What can I say about Mark that I don't already devote two thousand plus words a week? Well, he's a strong designer but not all that humble and a little too excited to write about himself in the third person. If you want to know more about Mark, feel free to read the “[Making Magic](/en/articles/makingmagic)” archive. 
 
 Past design experience: *Tempest* (lead), *Stronghold, Exodus, Unglued* (lead), *Urza's Saga, Urza's Legacy, Urza's Destiny, Mercadian Masques, Invasion, Planeshift, Odyssey* (lead), *Judgment* 
 

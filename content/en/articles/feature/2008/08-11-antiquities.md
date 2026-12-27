@@ -93,5 +93,5 @@ It is a time of great peril. Artifacts from an ancient people known as the Thran
 
 #### Cardlists
 
-*   [*Antiquities* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Antiquities.txt)
-*   [*Antiquities* FAQ](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Antiquities_Checklist.txt)
+*   [*Antiquities* Checklist](https://media.ormos.uk/ca/d0/cad0cb7562b4a1b1182a20bab13b6ba8320a39d0fca9f7d33d7e26bd2808462f.txt)
+*   [*Antiquities* FAQ](https://media.ormos.uk/32/ce/32ce66f305060e725d50cafd8ff0bc39ae136f4736bfacecf43e71bf2359b643.txt)

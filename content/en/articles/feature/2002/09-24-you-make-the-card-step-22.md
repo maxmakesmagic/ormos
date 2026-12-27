@@ -70,7 +70,7 @@ Well, the votes are in and no one name managed to run off with the victory. This
 
 The deadline for the run-off is midnight (EDT), Sunday, September 29th, and afterwards we'll vote for the winning flavor text.
 
-We are in the home stretch of "[You Make the Card](https://web.archive.org/web/20020924000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=youmakethecard)." If you haven't participated yet, I highly encourage you to cast a vote.
+We are in the home stretch of "[You Make the Card](/en/articles/youmakethecard)." If you haven't participated yet, I highly encourage you to cast a vote.
 
 Register HERE - Vote [HERE](https://web.archive.org/web/20020924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=ymtc_step22namerunoff)
 

@@ -86,15 +86,15 @@ render_recovery:
 
 <table>&#10;<tbody><tr><td><b>Wed, Jan 8</b> </td></tr>&#10;</tbody></table>
 
-<table>&#10;<tbody><tr>&#10;<td><a href="https://web.archive.org/web/20030109125231/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&amp;column=LearningCurve">Learning Curve</a><br><a href="/en/articles/learningcurve/2003/01-08-anyone-need-a-vigilante">Anyone Need a Vigilante?</a><br>Green utility cards fights for playing time<br><i>by Brian David-Marshall</i></td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td><a href="/en/articles/learningcurve">Learning Curve</a><br><a href="/en/articles/learningcurve/2003/01-08-anyone-need-a-vigilante">Anyone Need a Vigilante?</a><br>Green utility cards fights for playing time<br><i>by Brian David-Marshall</i></td>&#10;</tr>&#10;</tbody></table>
 
 <table>&#10;<tbody><tr><td><b>Tue, Jan 7</b> </td></tr>&#10;</tbody></table>
 
-<table>&#10;<tbody><tr>&#10;<td><a href="https://web.archive.org/web/20030210053845/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&amp;column=SeriousFun">Serious Fun</a><br><a href="/en/articles/seriousfun/2003/01-07-how-thin-is-your-skin">How Thin Is Your Skin?</a><br>A zombie that changes the face of morph<br><i>by Anthony Alongi</i></td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td><a href="/en/articles/seriousfun">Serious Fun</a><br><a href="/en/articles/seriousfun/2003/01-07-how-thin-is-your-skin">How Thin Is Your Skin?</a><br>A zombie that changes the face of morph<br><i>by Anthony Alongi</i></td>&#10;</tr>&#10;</tbody></table>
 
 <table>&#10;<tbody><tr><td><b>Mon, Jan 6</b> </td></tr>&#10;</tbody></table>
 
-<table>&#10;<tbody><tr>&#10;<td><a href="https://web.archive.org/web/20021213103216/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&amp;column=MakingMagic">Making Magic</a><br><a href="/en/articles/makingmagic/2003/01-06-trigger-happy">Trigger Happy</a><br>Legions gives you more for your morph<br><i>by Mark Rosewater</i></td>&#10;</tr>&#10;</tbody></table>
+<table>&#10;<tbody><tr>&#10;<td><a href="/en/articles/makingmagic">Making Magic</a><br><a href="/en/articles/makingmagic/2003/01-06-trigger-happy">Trigger Happy</a><br>Legions gives you more for your morph<br><i>by Mark Rosewater</i></td>&#10;</tr>&#10;</tbody></table>
 
   
 

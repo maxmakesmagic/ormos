@@ -284,7 +284,7 @@ Speaking of the Rakdos, here's another winner that lets us know just what sort o
 
 > *Rakdos festivals almost leave enough rubble in their wake to hide the bodies.*
 
-What a hoot! You may be interested to know that that one was the creation of your [Saturday School](https://web.archive.org/web/20070810075256/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SaturdaySchool) teacher, John Carter. I'd cite the flavor text of Slaughterhouse Bouncer as well (oops, I think I already did) if it was as snappy as Wrecking Ball, and if I did not want to save enough for the Demon Cult Death-dance Fiesta that could be described in my Rakdos week article.
+What a hoot! You may be interested to know that that one was the creation of your [Saturday School](/en/articles/saturdayschool) teacher, John Carter. I'd cite the flavor text of Slaughterhouse Bouncer as well (oops, I think I already did) if it was as snappy as Wrecking Ball, and if I did not want to save enough for the Demon Cult Death-dance Fiesta that could be described in my Rakdos week article.
 
 How's this for the opposite of a Rakdos party? 
 

@@ -63,8 +63,8 @@ render_recovery: []
 ---
 #### Cardlists
 
-*   [*Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised.txt)
-*   [*Revised Edition* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_Chechlist.txt)
+*   [*Revised Edition* Spoiler List](https://media.ormos.uk/0d/39/0d394ab688fa816dc6dd4c76f6f7957b0680262864d201560a99e7f7b7ce66be.txt)
+*   [*Revised Edition* Checklist](https://media.ormos.uk/44/d3/44d33372764bd13abce2a9ec557fc5b176464a32dbbfacaf89f948b7c894c2c2.txt)
 *   [German *Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_German.html)
 *   [French *Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_French.html)
 *   [Italian *Revised Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Revised_Italian.html)

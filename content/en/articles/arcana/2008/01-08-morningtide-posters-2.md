@@ -57,10 +57,10 @@ Hey! How about some more *Morningtide* posters?
 
 As you remember from [yesterday](https://web.archive.org/web/20080108000000/https://magic.wizards.com/en/node/603031), the tribes in *Morningtide* are more class-based than race-based. And do you know what makes a neat class? Soldiers!
 
-![Soldier](https://i.ormos.uk/88/d9/88d955b4c7e796f6a4b1ff59538549bdd8cb18d8eef347ea3e84201d8d1cc55b.jpg)*[Soldier Poster in PDF (1.6MB)](https://web.archive.org/web/20080108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana1000/1499_MORPoster_Soldier_6r0bs.pdf)*
+![Soldier](https://i.ormos.uk/88/d9/88d955b4c7e796f6a4b1ff59538549bdd8cb18d8eef347ea3e84201d8d1cc55b.jpg)*[Soldier Poster in PDF (1.6MB)](https://media.ormos.uk/d3/ab/d3abdf18cb8b0a5ba17573a91f47da4a01d0dd1388b6255782365901e19fcb80.pdf)*
 
 Of course, no game of **Magic** would be complete without Wizards!
 
-![Wizard](https://i.ormos.uk/ec/67/ec6749adc0dd7af6311fa4134ca7b56ac487a9edce40ae78cbd5ae876f2e3031.jpg)*[Wizard Poster in PDF (1.6MB)](https://web.archive.org/web/20080108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana1000/1499_MORPoster_Wizard_1ru2y.pdf)*
+![Wizard](https://i.ormos.uk/ec/67/ec6749adc0dd7af6311fa4134ca7b56ac487a9edce40ae78cbd5ae876f2e3031.jpg)*[Wizard Poster in PDF (1.6MB)](https://media.ormos.uk/e3/db/e3db53d0af46146949ccfd1aa7baa7b4ebfc4dbe38c73d1d763e56fe4e31a0a7.pdf)*
 
 Oh boy! The prerelease, by the way, is the weekend of January 19.

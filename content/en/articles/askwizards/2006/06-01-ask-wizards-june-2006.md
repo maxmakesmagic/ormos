@@ -337,7 +337,7 @@ Kevin,
 
 I guess I should start by repeating the quote for all of you out there that aren't one of the four people to memorize the flavor text of every card (Hey Daniel, Jay, Bill and Devin): “No rest. No mercy. No matter what.”
 
-I'm not suppose to reveal what I'm about to tell you but, hey, that's their mistake for letting me talk to the public. So forget all the articles by [Jay Moldenhauer-Salazar](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=jaymoldenhauer-salazar) and [Doug Beyer](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=dougbeyer). Here's how flavor text is actually written. The Creative Team assigns a writer to follow you around and write down things you say. And they keep doing this until they get something they like.
+I'm not suppose to reveal what I'm about to tell you but, hey, that's their mistake for letting me talk to the public. So forget all the articles by [Jay Moldenhauer-Salazar](/en/authors/jaymoldenhausersalazar) and [Doug Beyer](/en/authors/dougbeyer). Here's how flavor text is actually written. The Creative Team assigns a writer to follow you around and write down things you say. And they keep doing this until they get something they like.
 
 For a while I tried solving the problem by slaughtering them when they annoyed me, but flavor text writers are kind of like cockroaches. Squash one and another one shows up before you've even sat down. Plus, I was getting nasty letters from Wizards' lawyers. Eventually I realized that just this once killing and maiming might not be the answer (this was before my anger management training).
 

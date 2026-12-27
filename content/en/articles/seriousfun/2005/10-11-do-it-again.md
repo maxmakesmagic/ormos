@@ -255,7 +255,7 @@ Suppose you have a Myr Matrix in your free-for-all five-player game, and another
 
 You and the other Matrix controller have a basic choice for the next couple of turns: you can make 3/3 myr tokens and ram them into each other; or you can make 3/3 myr tokens and hold them back against the tide of goblins. If you ram them against each other, one of you risks being Overwhelmed by successive goblin attacks. If you hold them back, you're letting the other guy keep up – and risking an alpha strike if something goes wrong.
 
-We don't have to do a [Zvi](https://web.archive.org/web/20080612183937/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=ZviMowshowitz)-level analysis of the math to see the right course of action here: it makes sense to hold the myr tokens back, because it's safer to deal with the threat you're sure of than the threat that might or might not happen. So you make your tokens, and you hold back.
+We don't have to do a [Zvi](/en/authors/zvimowshowitz)-level analysis of the math to see the right course of action here: it makes sense to hold the myr tokens back, because it's safer to deal with the threat you're sure of than the threat that might or might not happen. So you make your tokens, and you hold back.
 
 But then your opponent surprises you – when he makes his myr tokens, *he* attacks *you*.
 

@@ -127,7 +127,7 @@ Since the Quillspike requires green or black mana to activate you can create an 
 
 Remember I said this was a potential turn-three kill in Limited? Allow me to present the following scenario. Assume you have played a [Devoted Druid](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Devoted+Druid) on turn two and your opponent has passed their second turn without a play. You tap your Druid and two lands to play the Quillspike. Tap your remaining land to play [Crimson Wisps](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Wisps) on your 'Spike and you have a [Channel](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel) / [Fireball](https://web.archive.org/web/20080711000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) kill that no one saw coming. 
 
-If anyone manages to pull off this feat this weekend, please send in a picture—to either me or [Steve Sadin](https://web.archive.org/web/20080711000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=SteveSadin)—and an account of the kill!
+If anyone manages to pull off this feat this weekend, please send in a picture—to either me or [Steve Sadin](/en/authors/stevesadin)—and an account of the kill!
 
 ### Top 8 Decklists
 

@@ -294,7 +294,7 @@ I don't have a lot to say about Melthos as he is just the cross section of the t
 
 I'll be honest that I didn't have any idea how deep this subject was when I first decided to write it all down. There is an expression that says, "to truly learn you must first teach." Never did this expression hit closer to home than with this column. Because of this I really hope there is some in-depth discussion in the forums and some heartfelt responses in my email on today's topic. 
 
-I know that my interpretation of Vorthos is much broader than what I think Matt originally intended, although I do feel that my interpretation does encompass the stuff Matt was trying to shine a light on. Matt, on the other hand, might completely disagree. I'm also curious to see what he has to say on the subject. (Yet another reason to read [Taste the Magic](https://web.archive.org/web/20080421095734/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=TastetheMagic) each Thursday.) 
+I know that my interpretation of Vorthos is much broader than what I think Matt originally intended, although I do feel that my interpretation does encompass the stuff Matt was trying to shine a light on. Matt, on the other hand, might completely disagree. I'm also curious to see what he has to say on the subject. (Yet another reason to read [Taste the Magic](/en/articles/tastethemagic) each Thursday.) 
 
 That's all I got for today. Join me next week when I look into the future by looking into the past.
 

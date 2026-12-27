@@ -144,7 +144,7 @@ To close, here are a few development notes on individual direct damage cards in 
 
 **[Ire of Kaminari](https://web.archive.org/web/20050603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari)**—We underestimated the potential power of this card initially; it cost only ![Red mana](/assets/mana/red.svg) during the initial stages of development! Both Brian Schneider and Alan Comer made deadly decks that abused the card, though, and its cost was raised to the more reasonable (but still effective) ![3 generic mana](/assets/mana/colorless3.svg)![Red mana](/assets/mana/red.svg).
 
-**[Beacon of Destruction](https://web.archive.org/web/20050603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Destruction)**— [Swimming With Sharks](https://web.archive.org/web/20050603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=SwimmingWithSharks) columnist Mike Flores has recently designed a burn deck that runs multiple copies of this card, and I'm happy to see it showing up in Constructed. My initial design of the card was this:
+**[Beacon of Destruction](https://web.archive.org/web/20050603000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Destruction)**— [Swimming With Sharks](/en/articles/swimmingwithsharks) columnist Mike Flores has recently designed a burn deck that runs multiple copies of this card, and I'm happy to see it showing up in Constructed. My initial design of the card was this:
 
 > Eternal Combustion  
 >  4RR  

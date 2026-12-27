@@ -1214,7 +1214,7 @@ There are plenty of other combos in the deck as well. Grim Poppet + Sinking Feel
 
 ### Next Week on House of Cards
 
-I'll be away next week, on vacation or something. Unlike [some of the columnists](https://web.archive.org/web/20080508130749/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=DougBeyer) here, I can't look over into the next cubicle and ask [whoever's sitting there](/en/articles/savortheflavor/2008/05-07-im-in-ur-column-tasting-ur-magic) if they want to fill in for a week. There are no hapless interns in my office, just hapless me. Don't worry, though. Even though I won't be here, this old House of Cards won't be empty. Instead, your usual dose of combo craziness will be delivered by a special guest author. If you've been reading closely, you might be able to guess who it is, but even if you can't, I'm confident that he or she will bring the goods next week. See you in a fortnight!
+I'll be away next week, on vacation or something. Unlike [some of the columnists](/en/authors/dougbeyer) here, I can't look over into the next cubicle and ask [whoever's sitting there](/en/articles/savortheflavor/2008/05-07-im-in-ur-column-tasting-ur-magic) if they want to fill in for a week. There are no hapless interns in my office, just hapless me. Don't worry, though. Even though I won't be here, this old House of Cards won't be empty. Instead, your usual dose of combo craziness will be delivered by a special guest author. If you've been reading closely, you might be able to guess who it is, but even if you can't, I'm confident that he or she will bring the goods next week. See you in a fortnight!
 
 Until next time, join the -1/-1 counter culture!
 

@@ -63,6 +63,6 @@ render_recovery: []
 ---
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Guildpact*. Enjoy! 
 
-**[Launch the *Guildpact* card list](https://web.archive.org/web/20060123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/guildpact)** 
+**[Launch the *Guildpact* card list](/sets/guildpact/spoiler)** 
 
 [Or launch *Guildpact* in Gatherer](https://web.archive.org/web/20060123000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Guildpact&colorfilter=All&typefilter=All&output=spoiler&sort=name)

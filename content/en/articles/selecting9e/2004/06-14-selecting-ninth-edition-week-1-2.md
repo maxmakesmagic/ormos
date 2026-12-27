@@ -94,7 +94,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to the first week of [Selecting *Ninth Edition*](https://web.archive.org/web/20061112003030/http://wizards.com/default.asp?x=mtgcom/columnarchive&column=SelectingNinthEdition), where you get to put on your R&D hat and help build **Magic**'s next Core Set. For more information, check out the [Selecting *Ninth Edition* home page](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition).
+Welcome to the first week of [Selecting *Ninth Edition*](/en/articles/selecting9e), where you get to put on your R&D hat and help build **Magic**'s next Core Set. For more information, check out the [Selecting *Ninth Edition* home page](/en/articles/selecting9e/2004/06-13-selecting-ninth-edition).
 
 To kick off the voting this week, we present two green monsters. Both weighing in at a hefty 5/5 and costed at four, they're bargain fatties any way you cut it. Emperor Crocodile is a splashable beatstick for creature-heavy decks. The resume of Jade Leech includes tournament play in Fires of Yavimaya decks. Which will you choose to put into *Ninth Edition*?
 

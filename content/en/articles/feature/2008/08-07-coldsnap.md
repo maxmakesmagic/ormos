@@ -69,7 +69,7 @@ render_recovery: []
 
 ### Novel
 
-[![](https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/213570000)
+[![](https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg)](/sets/coldsnap/book)
 
 #### The Gathering Dark
 

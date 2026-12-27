@@ -125,7 +125,7 @@ I'll have more on honing your Booster Draft instincts soon, but for right now I 
 
 ### The Kind of Problem I Want to Have
 
-I was talking with [Brian David-Marshall](https://web.archive.org/web/20080520000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=TheWeekThatWas) the other day, and he brought up a draft where he opened up his first pack and had to choose between [Firespout](https://web.archive.org/web/20080520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout) and [Boartusk Liege](https://web.archive.org/web/20080520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege). Before telling me what he took, he asked me what I would do in that spot.
+I was talking with [Brian David-Marshall](/en/articles/theweekthatwas) the other day, and he brought up a draft where he opened up his first pack and had to choose between [Firespout](https://web.archive.org/web/20080520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firespout) and [Boartusk Liege](https://web.archive.org/web/20080520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege). Before telling me what he took, he asked me what I would do in that spot.
 
 <table><tbody><tr><td><div><div><img alt="Firespout" src="https://i.ormos.uk/7f/55/7f552ddad5a0d0cab6561a900a930392948a4207eb88929aeb564d27f5ed1431.jpg"></div></div></td><td><div><div><img alt="Boartusk Liege" src="https://i.ormos.uk/bf/96/bf9667bbe2664be2701ba0ef93053067f84f47aa129a980a312812190ab878fd.jpg"></div></div></td></tr></tbody></table>
 

@@ -419,7 +419,7 @@ Land Tax on a stick. That's what people were saying about the Wayfarer when they
  A sideboard card of some merit, the Cleric is this low because Demystify is usually preferable. At the same time, if you see one floating around 11th-13th, grab it. Demystify may never come, and there are decks against which this little one might be better against. 
 
 **Syphon Soul**  
- I highly recommend the writings of [Jay Moldenhauer-Salazar](https://web.archive.org/web/20041211095310/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=HouseofCards) and [Anthony Alongi](https://web.archive.org/web/20041204233558/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SeriousFun) if you want this card to be more useful than you'll find it to be in Limited play. Just doesn't do enough unfortunately.
+ I highly recommend the writings of [Jay Moldenhauer-Salazar](/en/articles/houseofcards) and [Anthony Alongi](/en/articles/seriousfun) if you want this card to be more useful than you'll find it to be in Limited play. Just doesn't do enough unfortunately.
 
 **Reminisce**  
  Want to deck your opponents? Here's a way to do it: let the game pile up and up and up, and when you're both down to a couple of cards in library, cast Reminisce. Game over. Unfortunately, it doesn't really seem to do much before turn thirty-one.

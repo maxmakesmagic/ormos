@@ -63,9 +63,9 @@ render_recovery: []
 ---
 #### Cardlists
 
-*   [*Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Edition.txt)
-*   [*Fifth Edition* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Checklist.txt)
-*   [*Fifth Edition* Changes](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Changes.txt)
+*   [*Fifth Edition* Spoiler List](https://media.ormos.uk/ad/20/ad20cda21e4b72f3c56478d5a69c85b9481eae424a90a70565c2e545f37c9ed3.txt)
+*   [*Fifth Edition* Checklist](https://media.ormos.uk/92/aa/92aa13782da8f1f0ede3068196c95536b45fe76c763926affa2a8ff98961cc1c.txt)
+*   [*Fifth Edition* Changes](https://media.ormos.uk/f6/c0/f6c0c14a665c39f0deed1fd5592865f83fcc1d94edd2c84bcdfcc23a296dc107.txt)
 *   [German *Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_German.html)
 *   [French *Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_French.html)
 *   [Italian *Fifth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fifth_Italian.html)

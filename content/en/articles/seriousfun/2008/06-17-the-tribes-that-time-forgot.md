@@ -231,7 +231,7 @@ And speaking of easy-to-build decks that function quite well, let's take a look 
 
   
 
-This one's based off of a deck idea by Mister [Benjamin J. Bleiweiss](https://web.archive.org/web/20080617000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=BenBleiweiss) (you may have heard of him), utilizing the great synergy between *Mirrodin*'s cheap artifacts and Kamigawa's great Ninjas. And who doesn't love Ninjas, those black-pajamaed hooligans? 
+This one's based off of a deck idea by Mister [Benjamin J. Bleiweiss](/en/authors/benbleiweiss) (you may have heard of him), utilizing the great synergy between *Mirrodin*'s cheap artifacts and Kamigawa's great Ninjas. And who doesn't love Ninjas, those black-pajamaed hooligans? 
 
 Essentially, the deal is that you drop out an early evasion creature like [Ornithopter](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) or [Arcbound Stinger](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Stinger), then attack someone with little or no defense to get your Ninja on. Whoops! Out comes [Ninja of the Deep Hours](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) to get you some cards, or [Throat Slitter](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throat+Slitter) to kill their guys, or [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20080617000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes%2C+Servant+of+Oni) to steal someone's best critter from their graveyard.
 

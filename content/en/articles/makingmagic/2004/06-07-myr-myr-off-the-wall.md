@@ -97,7 +97,7 @@ How many of you have ever seen an improvisation comedy troupe (aka an improv tro
 
 As an example, let's say the performers are a man and a woman. The relationship is a first date (the most popular answer given for opposite sex performers) and the location is the moon (another oddly popular answer). The two performers start acting out their first date on the moon. About thirty seconds into the scene, someone on the side yells out an item from the list (Depression or Silent Film, for example). The scene then continues using the yelled out item to guide it.
 
-Why does this have anything to do with myr? Or “[Making **Magic**](https://web.archive.org/web/20040607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MakingMagic)” for that matter? Because today I am going to be performing the very first ever switching sketch column. Here's how it will work. I am going to start my myr column. And then, periodically, a voice (in blue) will yell out a style of “Making **Magic**” column and I will shift my column to the new style. Still confused? Just read, you'll get the hang of it.
+Why does this have anything to do with myr? Or “[Making **Magic**](/en/articles/makingmagic)” for that matter? Because today I am going to be performing the very first ever switching sketch column. Here's how it will work. I am going to start my myr column. And then, periodically, a voice (in blue) will yell out a style of “Making **Magic**” column and I will shift my column to the new style. Still confused? Just read, you'll get the hang of it.
 
 ### The Myr Has Two Faces
 

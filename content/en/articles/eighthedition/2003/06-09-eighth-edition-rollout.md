@@ -87,4 +87,4 @@ Over the next three weeks, for six days a week, we’ll be revealing the content
 
 * * *
 
-[**Review last year's "Selecting *Eighth Edition*" promotion.**](https://web.archive.org/web/20041226203910/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SelectingEighthEdition)
+[**Review last year's "Selecting *Eighth Edition*" promotion.**](/en/articles/selecting8e)

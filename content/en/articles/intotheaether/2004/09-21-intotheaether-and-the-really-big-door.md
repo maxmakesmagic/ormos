@@ -84,7 +84,7 @@ These restrictions can make an initial journey into Prismatic daunting. A deck o
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a3/b8/a3b88e7d7f0d7e9bc111f4e1149c808d9a8720ad945e30ef48046e924f760e83.jpg"><br><i>Resident Prismatic aficionado Doug Beyer</i></td>&#10;		</tr></tbody></table>
 
-There are two bits of good news, though. First, as I said last week, you have some good starting material in [Doug Beyer's articles](https://web.archive.org/web/20040921000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=dougbeyer). Doug provides a terrific primer about how to think about deckbuilding, which cards in the newer sets really shine in Prismatic, and several other helpful tips. Everything I say today will build upon what Doug has already outlined.
+There are two bits of good news, though. First, as I said last week, you have some good starting material in [Doug Beyer's articles](/en/authors/dougbeyer). Doug provides a terrific primer about how to think about deckbuilding, which cards in the newer sets really shine in Prismatic, and several other helpful tips. Everything I say today will build upon what Doug has already outlined.
 
 The second bit of good news comes later in my article (I am Teaser, hear me roar). For now, let's keep our attention on how a lonely hermit deckbuilder like myself thinks about making a Door to Nothingness Prismatic deck.
 

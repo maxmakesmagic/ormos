@@ -424,7 +424,7 @@ Why do I bring up Multiverse? Because while doing research for this article (yes
 
 Yes, another card that started as an artifact. At least for this card I do have the "it was *Mirrodin* block" excuse. Below are the comments about what to do with this card. For those of you that might not be good at the "guess R&D by their initials game," here's who is talking below.
 
-**AF:** Aaron Forsythe. Now the Director of **Magic** R&D. During *Fifth Dawn* he wasn't even an R&D member. He was still running **Magicthegathering.com**, and Randy and I put him on the *Fifth Dawn* design team because we thought it would help him get a better sense of how R&D functions and thus help him do better "behind the scenes" coverage. If nothing else he could get an awesome article out of it. (Who knew he'd get an awesome career instead?) If you don't know Aaron, go check out the archive of his Friday column [Latest Developments](https://web.archive.org/web/20080319234635/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=LatestDevelopments).
+**AF:** Aaron Forsythe. Now the Director of **Magic** R&D. During *Fifth Dawn* he wasn't even an R&D member. He was still running **Magicthegathering.com**, and Randy and I put him on the *Fifth Dawn* design team because we thought it would help him get a better sense of how R&D functions and thus help him do better "behind the scenes" coverage. If nothing else he could get an awesome article out of it. (Who knew he'd get an awesome career instead?) If you don't know Aaron, go check out the archive of his Friday column [Latest Developments](/en/articles/latestdevelopments).
 
 **MR:** That's me. 
 

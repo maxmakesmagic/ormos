@@ -65,6 +65,6 @@ render_recovery: []
 
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Coldsnap*. Enjoy! 
 
-**[Launch the *Coldsnap* card list](https://web.archive.org/web/20060710000000/http://archive.wizards.com/default.asp?x=magic/cardlist/coldsnap)** 
+**[Launch the *Coldsnap* card list](/sets/coldsnap/spoiler)** 
 
 [Or launch *Coldsnap* in Gatherer](https://web.archive.org/web/20060710000000/http://gatherer.wizards.com/default.asp?setfilter=Coldsnap&output=Spoiler)

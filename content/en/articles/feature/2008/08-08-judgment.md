@@ -79,7 +79,7 @@ The *Judgment* expansion includes randomly inserted foil-finished premium cards 
 
 The Mirari has bounced around from owner to owner, from zealous aven leaders to unstable dementia summoners. Now it has finally come into the hands of the man who’s been seeking it for the duration of two expansions: Kamahl. What he does with it is another question entirely.
 
-[Download a sample chapter](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=books/magic/samples/88603.pdf) (77k - pdf)
+[Download a sample chapter](https://media.ormos.uk/3c/23/3c23527635a02dbc82efa49ad93def298cefdeea09f884ac38e7889c67ab985a.pdf) (77k - pdf)
 
 ### Theme Decks
 
@@ -109,9 +109,9 @@ Deep within the Krosan Forest, the final showdown for the Mirari will begin. Not
 
 #### Cardlists
 
-*   [*Judgment* Sortable Spoiler](https://web.archive.org/web/20080808000000/http://archive.wizards.com/default.asp?x=magic/cardlist/judgment)
-*   [*Judgment* Spoiler List](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/ju_spoiler_en.txt)
-*   [*Judgment* Checklist](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/ju_checklist_en.txt)
+*   [*Judgment* Sortable Spoiler](/sets/judgment/spoiler)
+*   [*Judgment* Spoiler List](https://media.ormos.uk/f9/52/f95270267a53d1446ce76c5828a4eef00a4d9b809878f2ff37913164e251d100.txt)
+*   [*Judgment* Checklist](https://media.ormos.uk/17/b5/17b56d169412a96897d264171e654d495affce1ecca8d1d5ca19e14d6fc60391.txt)
 
 #### Faqs
 

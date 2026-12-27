@@ -1898,7 +1898,7 @@ The idea here is less about reanimating with Zombify, though it does happen some
 
 Speaking of theme decks, I would feel remiss if I signed off today without a nod to Akroma theme decks. I'm wandering into Johnny territory here, but Akroma is ripe for decks that look nonsensical until you realize they represent Akroma the novel character, not Akroma the can of buttkicking glory. 
 
-The trick to theme decks is building a deck that actually has some value during a game in addition to matching whatever theme it's trying to promote. Some people abandon playability completely and are theme purists when it comes to theme decks. Not me. I like to see the theme emerge, almost like a story, while the deck itself is clicking along mechanically. It's much more of an art than a science, but theme decks were what first drew me into Constructed **Magic**, and may be why I'm so preoccupied with [preconstructed decks](https://web.archive.org/web/20070225134513/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=JayMoldenhauer-Salazar).
+The trick to theme decks is building a deck that actually has some value during a game in addition to matching whatever theme it's trying to promote. Some people abandon playability completely and are theme purists when it comes to theme decks. Not me. I like to see the theme emerge, almost like a story, while the deck itself is clicking along mechanically. It's much more of an art than a science, but theme decks were what first drew me into Constructed **Magic**, and may be why I'm so preoccupied with [preconstructed decks](/en/authors/jaymoldenhausersalazar).
 
 ![](https://i.ormos.uk/fa/6b/fa6b991c0551d5cfc62a019d6dc9fe537014f8e786a002914f9e4919e224d50c.jpg)
 

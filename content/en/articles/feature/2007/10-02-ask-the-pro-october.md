@@ -76,7 +76,7 @@ Fifth on the lifetime Pro Points list, Raphaël began his Pro Tour career back a
 
 Send your question, along with your name and location, via this email form. Answers will be posted every Tuesday, Thursday, and Saturday. 
 
-Note: This feature isn't intended for rules-related questions. For those questions, try our [Saturday School archive](https://web.archive.org/web/20071002000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=SaturdaySchool), the [Rules Q&A message board](https://web.archive.org/web/20071002000000/http://boards1.wizards.com/forumdisplay.php?f=154), or visit irc.efnet #mtgjudge.
+Note: This feature isn't intended for rules-related questions. For those questions, try our [Saturday School archive](/en/articles/saturdayschool), the [Rules Q&A message board](https://web.archive.org/web/20071002000000/http://boards1.wizards.com/forumdisplay.php?f=154), or visit irc.efnet #mtgjudge.
 
 **October 27, 2007**
 

@@ -85,7 +85,7 @@ This week, I preview a card that serves up a lot of questions. We'll spend the a
 
 ### QUESTION #1: What the heck is a nephilim?
 
-We contracted writers don't see the art from the preview cards until they go up on the site, so I think we'll need to wait on this one for **magicthegathering.com** flavor-master [Matt Cavotta](https://web.archive.org/web/20060117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MattCavotta) to weigh in. 
+We contracted writers don't see the art from the preview cards until they go up on the site, so I think we'll need to wait on this one for **magicthegathering.com** flavor-master [Matt Cavotta](/en/authors/mattcavotta) to weigh in. 
 
 ### QUESTION #2: So what's up with the yore-tilling?
 

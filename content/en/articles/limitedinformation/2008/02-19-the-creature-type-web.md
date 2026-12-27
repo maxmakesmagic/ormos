@@ -134,7 +134,7 @@ The dotted lines represent a three-cost kinship card (as opposed to the solid li
 
 Also note all of these calculations are approximate. I know a MILLION trials sounds like a lot (it better – those capital letters for emphasis don't come cheap!) but in the grand statistical scheme of things, there's still a bit of error involved with limited sample size.
 
-Click [here](https://web.archive.org/web/20080219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nw51&page=2) for a more detailed explanation of the math.
+Click [here](/en/articles/limitedinformation/2008/02-19-the-creature-type-web-2) for a more detailed explanation of the math.
 
 ### Choose—But Choose Wisely
 

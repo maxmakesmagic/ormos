@@ -541,7 +541,7 @@ render_recovery:
 ---
 * * *
 
-One of the most gratifying aspects of writing the [Deconstructing Famous Decks](https://web.archive.org/web/20030704004025/http://wizards.com/default.asp?x=mtgcom/columnarchive&column=deconstructingfamousdecks) series here at **MagicTheGathering.com** is the mail I get from readers. Whether it's criticism, an encouraging word, a rules clarification or question, or -- best of all -- a way to improve a deck I've written about, I try to respond to all of my letters. Today, I am going to share some of the letters I've received since this column's inception. (Yes, in other words, it's the inevitable mailbag column, which all writers should be entitled to every 20,000 words.)
+One of the most gratifying aspects of writing the [Deconstructing Famous Decks](/en/articles/deconstructing-famous-decks) series here at **MagicTheGathering.com** is the mail I get from readers. Whether it's criticism, an encouraging word, a rules clarification or question, or -- best of all -- a way to improve a deck I've written about, I try to respond to all of my letters. Today, I am going to share some of the letters I've received since this column's inception. (Yes, in other words, it's the inevitable mailbag column, which all writers should be entitled to every 20,000 words.)
 
 ### Feedback on My First, Err, Second Article
 

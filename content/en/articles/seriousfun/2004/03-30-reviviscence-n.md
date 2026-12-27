@@ -163,7 +163,7 @@ Also, if the repechage duels are played at a different table, you'll have to mov
 
 Aren't those people at Wizards clever? Ants, myrmecology, myriapod, myr…who knew the creature type actually had its roots in a real word? This is so cool.
 
-Did anyone else notice this? Did I miss a revealing [Magic Arcana](https://web.archive.org/web/20040330000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicArcana) or [Ask Wizards](https://web.archive.org/web/20040330000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=AskWizards) moment?? *Have all of you myrmecologists just been laughing at the rest of us, all this time?!?* How sadistic.
+Did anyone else notice this? Did I miss a revealing [Magic Arcana](https://web.archive.org/web/20040330000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicArcana) or [Ask Wizards](/en/articles/askwizards) moment?? *Have all of you myrmecologists just been laughing at the rest of us, all this time?!?* How sadistic.
 
 There's probably something we can do regarding nests and queens here, but I'm too distracted by the thought of a dusty entymologic lab full of really snobby guys in spectacles and lab coats drafting *Mirrodin* block and chuckling at the rest of us to really focus. Let's move on – maybe the sound of gently flipping dictionary pages will set me back on track.
 

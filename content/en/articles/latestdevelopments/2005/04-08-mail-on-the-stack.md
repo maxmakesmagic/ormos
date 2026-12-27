@@ -453,7 +453,7 @@ And yes, I remember taking part in some debates on random milling back when I wa
 > 
 > J. Kelly
 
-Hey now, [Matt Cavotta](https://web.archive.org/web/20080402104231/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MattCavotta) is not "out of touch!" The man is as "in touch" as they come. Shuriken are not necessarily stars. The Bukinjan Cambridge Dojo website defines shuriken as "Throwing weapons, in either star or spike shapes." While stars are the most well known type of shuriken, the spikes are just as legit. Trust me, if the art didn't show what it was supposed to, out art director wouldn't have allowed it to see print.
+Hey now, [Matt Cavotta](/en/authors/mattcavotta) is not "out of touch!" The man is as "in touch" as they come. Shuriken are not necessarily stars. The Bukinjan Cambridge Dojo website defines shuriken as "Throwing weapons, in either star or spike shapes." While stars are the most well known type of shuriken, the spikes are just as legit. Trust me, if the art didn't show what it was supposed to, out art director wouldn't have allowed it to see print.
 
 > I just wanted to let you know that the Sniper can handle two Dragons on its own, not just one... did it at the prerelease.
 > 

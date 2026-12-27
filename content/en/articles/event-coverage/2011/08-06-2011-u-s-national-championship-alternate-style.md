@@ -100,13 +100,13 @@ Pairings
 
 [10](/en/events/2011/usnat11/2011-u-s-national-championship-round-10-pairings) [9](/en/events/2011/usnat11/2011-u-s-national-championship-round-9-pairings) [8](/en/events/2011/usnat11/2011-u-s-national-championship-round-8-pairings)
 
-[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7) [6](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair6) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-pairings) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-pairings) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-pairings) [2](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair2) [1](/nl/events/2011/usnat11/2011-u-s-national-championship-round-1-pairings)
+[7](/it/events/2011/usnat11/2011-u-s-national-championship-round-7-pairings) [6](/it/events/2011/usnat11/2011-u-s-national-championship-round-6-pairings) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-pairings) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-pairings) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-pairings) [2](/nl/events/2011/usnat11/2011-u-s-national-championship-round-2-pairings) [1](/nl/events/2011/usnat11/2011-u-s-national-championship-round-1-pairings)
 
 Results
 
 [9](/en/events/2011/usnat11/2011-u-s-national-championship-round-9-results) [8](/en/events/2011/usnat11/2011-u-s-national-championship-round-8-results)
 
-[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res7) [6](/en/events/2011/usnat11/2011-u-s-national-championship-round-6-results) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-results) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-results) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-results) [2](/en/events/2011/usnat11/2011-u-s-national-championship-round-2-results) [1](/en/events/2011/usnat11/2011-u-s-national-championship-round-1-results)
+[7](/it/events/2011/usnat11/2011-u-s-national-championship-round-7-results) [6](/en/events/2011/usnat11/2011-u-s-national-championship-round-6-results) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-results) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-results) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-results) [2](/en/events/2011/usnat11/2011-u-s-national-championship-round-2-results) [1](/en/events/2011/usnat11/2011-u-s-national-championship-round-1-results)
 
 Standings
 

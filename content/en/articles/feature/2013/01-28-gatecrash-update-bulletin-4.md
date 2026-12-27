@@ -70,8 +70,8 @@ As you read this, *Gatecrash* has already appeared in [Gatherer](https://web.arc
 Updates like this wouldn't be possible without the care and attention of our players, judges, and tournament organizers worldwide who notice something may not be right with a card or rule and let me know about it. I can be reached on Twitter ([@TabakRules](https://twitter.com/TabakRules)) or by responding to this article using the link below. Have fun! 
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=3)
+> *   [Oracle Changes](/en/articles/feature/2013/01-28-gatecrash-update-bulletin)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/01-28-gatecrash-update-bulletin-2)
 
 ### New template: Searching for multiple cards with a specific quality (nonfunctional)
 
@@ -271,7 +271,7 @@ The "its" in the last sentence was too ambiguous. The closest antecedent is "car
 
 > *   [Introduction](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=1)
 > *   Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/01-28-gatecrash-update-bulletin-2)
 
 We fixed some style errors throughout the document that were causing some incorrect indentations.
 
@@ -381,5 +381,5 @@ New glossary entries: cipher, encoded, evolve, extort.
 Some minor legal text updates were also made.
 
 > *   [Introduction](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=1)
-> *   [Oracle Changes](https://web.archive.org/web/20130128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/231d&page=2)
+> *   [Oracle Changes](/en/articles/feature/2013/01-28-gatecrash-update-bulletin)
 > *   Comprehensive Rulebook Changes

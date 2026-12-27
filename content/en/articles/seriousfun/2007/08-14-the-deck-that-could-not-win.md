@@ -403,7 +403,7 @@ Magic articles are almost always written about wonderful decks. By the time some
 
 ![Dismal_Failure](https://i.ormos.uk/08/4a/084a179ca0a13a54926165f2a00537e546ea83b8de94f83ae7f4cc5d8d43782c.jpg)
 
-It makes sense. Nobody likes writing about failure. It's painful to discuss why every assumption you made was flat-out wrong. So unless you're developing a deck for the purposes of the article (like Mister [Ben Bleiweiss](https://web.archive.org/web/20080516110318/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=BuildingOnABudget)), you only hear about a deck once it's been proven to be *actually good*. 
+It makes sense. Nobody likes writing about failure. It's painful to discuss why every assumption you made was flat-out wrong. So unless you're developing a deck for the purposes of the article (like Mister [Ben Bleiweiss](/en/articles/buildingonabudget)), you only hear about a deck once it's been proven to be *actually good*. 
 
 And that's a shame, since we can often learn more from a deck's failure than we can from its success. Discussing how a deck collapsed underneath you can help you to understand what pitfalls you must avoid in the future. I have decks that work, but it's time to look at a deck that didn't. 
 

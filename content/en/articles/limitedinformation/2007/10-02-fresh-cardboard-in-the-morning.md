@@ -85,7 +85,7 @@ I've received plenty of emails in the past few weeks asking me how one goes abou
 
 ### Learn the Cards
 
-The first thing you have to do is familiarize yourself with the cards. Pore through [Gatherer](https://web.archive.org/web/20071002000000/http://ww2.wizards.com/Gatherer) and the [sortable spoiler](https://web.archive.org/web/20071002000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/lorwyn) at all the new beauties. It often helps to sort them by colour and print them out, as it is then both easier to read and to play around with. It pays to know the text of every card, and be sure to check exact text, not just an approximation. To start with, it is cute to know the uncommons and rares, but this is Limited—we care about commons. 
+The first thing you have to do is familiarize yourself with the cards. Pore through [Gatherer](https://web.archive.org/web/20071002000000/http://ww2.wizards.com/Gatherer) and the [sortable spoiler](/sets/lorwyn/spoiler) at all the new beauties. It often helps to sort them by colour and print them out, as it is then both easier to read and to play around with. It pays to know the text of every card, and be sure to check exact text, not just an approximation. To start with, it is cute to know the uncommons and rares, but this is Limited—we care about commons. 
 
 ### Learn Every Trick
 

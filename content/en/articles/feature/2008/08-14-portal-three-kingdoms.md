@@ -61,8 +61,8 @@ render_recovery: []
 
 #### Cardlists
 
-*   [*Portal Three Kingdoms* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/p3k_en_spoiler.txt)
-*   [*Portal Three Kingdoms* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/p3k_en_checklist.txt)
+*   [*Portal Three Kingdoms* Spoiler List](https://media.ormos.uk/75/46/75461e9c3e47f1026a63b6ce75d5e539dcc4fdf8138f36a420980407c8ee7adf.txt)
+*   [*Portal Three Kingdoms* Checklist](https://media.ormos.uk/fd/ba/fdba9bc5b56c3f833524584f4d007556bdf531e86b7dbd235d050169c9a383d9.txt)
 
 ### Theme Decks
 

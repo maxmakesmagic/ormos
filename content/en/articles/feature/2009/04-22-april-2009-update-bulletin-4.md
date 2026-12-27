@@ -445,13 +445,13 @@ The language of this card's Oracle wording was a bit loose with regard to what y
  The example is being changed to state that the creature assigns 0 combat damage rather than saying that it deals no damage in combat; see the note about rule 310.2a for further details.
 
 **217.1c**  
- This rule, which states that "An object that moves from one zone to another is treated as a new object," is being changed to add a sixth exception. The exception will cover an ability granted to a card that allows that card to be played; the card will retain that ability if it's moved to the stack as a result of being played this way. See the [Dralnu, Lich Lord](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord) section of the [Other Nonfunctional Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=4) page for more info.
+ This rule, which states that "An object that moves from one zone to another is treated as a new object," is being changed to add a sixth exception. The exception will cover an ability granted to a card that allows that card to be played; the card will retain that ability if it's moved to the stack as a result of being played this way. See the [Dralnu, Lich Lord](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%2C+Lich+Lord) section of the [Other Nonfunctional Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-3) page for more info.
 
 **310.2a**  
  This rule states that creatures that would assign 0 combat damage (because their power is 0 or less) don't assign combat damage at all. This conflicts with rule 310.5, however, which covers first strike and double strike. That rule says that if there's been a first-strike combat damage step, the creatures that assign their damage in the second combat damage step are those that didn't assign damage in the first step and creatures with double strike. Taking these two rules together, it means that a creature with first strike that has power 0 or less will get to assign its damage in the second combat damage step, because it didn't assign damage in the first. That's not right, so 310.2 is being changed to specify that creatures with power 0 or less assign 0 combat damage.
 
 **310.2e**  
- This rule is being deleted. All the cards it referred to have gotten errata, rendering this rule unnecessary. See the "Saboteurs and friends" section of the [Übertemplating Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=3) page for more info.
+ This rule is being deleted. All the cards it referred to have gotten errata, rendering this rule unnecessary. See the "Saboteurs and friends" section of the [Übertemplating Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-6) page for more info.
 
 **409.1c & 409.1d**  
  These two rules are switching places with one another. Their old order implied that you chose "normal" targets first, then chose "extra" targets (such as those due to a kicker ability) later. That's not the case; all targets are chosen at the same time. Since the rule that was numbered as 409.1d was trying to retroactively refer back to what had just happened in 409.1c, it's instead going to come ahead of that rule.
@@ -461,7 +461,7 @@ The rule that used to be 409.1d will be getting some rewording to make sense in 
 The rule that used to be 409.1c will be getting text indicating that this is the point at which abilities that care about when something becomes the target of a spell or ability trigger.
 
 **409.1e**  
- This rule will no longer refer to untargeted objects and players. See the [Liquid Fire](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquid+Fire) section of the [Functional Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=2) page for more details.
+ This rule will no longer refer to untargeted objects and players. See the [Liquid Fire](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquid+Fire) section of the [Functional Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-2) page for more details.
 
 **410.10d**  
  This rule lists the times when the game looks into the past, just before an event, to evaluate the game state and see if that event meets any trigger conditions. (Normally the game state is evaluated just after an event.) This rule is getting two changes: 1) The line about objects moving from a public zone to a hand or library is being broadened; it will now refer to objects that all players can see moving to a hand or library. This is so [Wheel of Sun and Moon](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon), for example, interacts with such trigger conditions as intended. 2) This rule will now cover abilities that trigger when an object becomes unattached, such as a [Grafted Wargear](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafted+Wargear) that leaves play.
@@ -479,7 +479,7 @@ The rule that used to be 409.1c will be getting text indicating that this is the
  This rule covers cycle-triggered abilities. (These are abilities that start "When you cycle \[this card\],"). This rule previously said that these abilities trigger from the graveyard, but that's not quite accurate. They actually trigger from whatever zone the card winds up in after it's cycled. That's probably the graveyard, but might not be if a replacement effect, such as the one from [Leyline of the Void](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+the+Void) or [Wheel of Sun and Moon](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wheel+of+Sun+and+Moon), changes it.
 
 **502.37**  
- This is the sunburst rule. It's being slightly reworded to be more accurate, and to match more recent wordings (as seen on cards like [Rolling Spoil](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Spoil) and [Batwing Brume](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batwing+Brume)) by referring to "each color of mana spent to play it" rather than "each color of mana used to pay its cost." See the Sunburst section of the [Übertemplating Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=3) page for more info.
+ This is the sunburst rule. It's being slightly reworded to be more accurate, and to match more recent wordings (as seen on cards like [Rolling Spoil](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rolling+Spoil) and [Batwing Brume](https://web.archive.org/web/20090422000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batwing+Brume)) by referring to "each color of mana spent to play it" rather than "each color of mana used to pay its cost." See the Sunburst section of the [Übertemplating Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-6) page for more info.
 
 **502.75**  
  This is the hideaway rule. It was intended to allow each player who had ever controlled the land with hideaway to be able to look at the removed card, even if the hideaway land was no longer in play. It was butting up against some contradictory rules, though, so it may not have worked properly. I'm trying something different.
@@ -508,8 +508,8 @@ The rule that used to be 409.1c will be getting text indicating that this is the
 **Glossary: Sunburst**  
  This is being modified to match the modified rule.
 
-*   [Introduction](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=1)
-*   [Functional Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=2)
-*   [Übertemplating Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=3)
-*   [Other Nonfunctional Oracle Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=4)
-*   [Comprehensive Rules Changes](https://web.archive.org/web/20090422000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/35b&page=5)
+*   [Introduction](/en/articles/feature/2009/04-22-april-2009-update-bulletin)
+*   [Functional Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-2)
+*   [Übertemplating Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-6)
+*   [Other Nonfunctional Oracle Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-3)
+*   [Comprehensive Rules Changes](/en/articles/feature/2009/04-22-april-2009-update-bulletin-5)

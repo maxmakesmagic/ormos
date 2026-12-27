@@ -77,7 +77,7 @@ archive_source:
   sha256: 126b3f216023f7f042b9dbf469f2785e849a549ecb2949af014d98179e5616ec
 render_recovery: []
 ---
-It's Timeshifted Week here on **magicthegathering.com,** and that seems like a fine time to go over some of the interesting [purple cards](https://web.archive.org/web/20061003000000/http://archive.wizards.com/default.asp?x=magic/cardlist/timespiral-timeshifted) available to sealed and draft players. This won't be an exhaustive list of timeshifted cards, but rather my thoughts on some intriguing ones. After all, they will be with us for a long time. As they're rarer than rare, you may not get a lot of firsthand experience with these to determine their worth in your pile. Normally that wouldn't be a major deal, but the clock's ticking on *Time Spiral* tournaments. [PTQs for Pro Tour-Geneva](/en/events/2006/geneva07/pro-tourgeneva-07-qualifiers-2) start this weekend. You certainly don't want to be left behind at the Top 8 draft, right? You know it.
+It's Timeshifted Week here on **magicthegathering.com,** and that seems like a fine time to go over some of the interesting [purple cards](/sets/time-spiral/timeshifted) available to sealed and draft players. This won't be an exhaustive list of timeshifted cards, but rather my thoughts on some intriguing ones. After all, they will be with us for a long time. As they're rarer than rare, you may not get a lot of firsthand experience with these to determine their worth in your pile. Normally that wouldn't be a major deal, but the clock's ticking on *Time Spiral* tournaments. [PTQs for Pro Tour-Geneva](/en/events/2006/geneva07/pro-tourgeneva-07-qualifiers-2) start this weekend. You certainly don't want to be left behind at the Top 8 draft, right? You know it.
 
 ### Red
 

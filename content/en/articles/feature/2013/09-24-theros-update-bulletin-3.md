@@ -72,8 +72,8 @@ But that's tomorrow. For today, please enjoy this small number of updates. Many 
 Until next time, [I'm the rules manager](/en/articles/makingmagic/2013/09-13-walking-the-planes-hes-not-that-good-anymore), and you will do as I say. Please? 
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=3)
+> *   [Oracle Changes](/en/articles/feature/2013/09-24-theros-update-bulletin-2)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/09-24-theros-update-bulletin-update-bulletin-2)
 
  **[Animal Boneyard](https://web.archive.org/web/20130924000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Boneyard) (nonfunctional)** 
 
@@ -141,9 +141,9 @@ This card was missing the word "to."
 *New wording:*  
  Target opponent reveals his or her hand. You choose a green or white creature card from it. You gain life equal to that creature card's toughness, then that player discards that card.
 
-> *   [Introduction](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=1)
+> *   [Introduction](/en/articles/feature/2013/09-24-theros-update-bulletin-update-bulletin)
 > *   Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/09-24-theros-update-bulletin-update-bulletin-2)
 
 **205.3j** 
 
@@ -195,6 +195,6 @@ A small typo was fixed.
 
 New entries for bestow, devotion, monstrosity, monstrous, and paired (which I missed at the time).
 
-> *   [Introduction](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=1)
-> *   [Oracle Changes](https://web.archive.org/web/20130924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/266b&page=2)
+> *   [Introduction](/en/articles/feature/2013/09-24-theros-update-bulletin-update-bulletin)
+> *   [Oracle Changes](/en/articles/feature/2013/09-24-theros-update-bulletin-2)
 > *   Comprehensive Rulebook Changes

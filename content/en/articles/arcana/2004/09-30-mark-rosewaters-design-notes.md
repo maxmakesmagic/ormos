@@ -63,7 +63,7 @@ render_recovery: []
 ---
 * * *
 
-M**agic** Head Designer [Mark Rosewater](https://web.archive.org/web/20080425203211/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkRosewater) doesn't wait to sit down at his desk at Wizards to start designing cards. He carries with him a piece of paper so he can jot down a **Magic** card or mechanic idea whenever it occurs to him. 
+M**agic** Head Designer [Mark Rosewater](/en/authors/markrosewater) doesn't wait to sit down at his desk at Wizards to start designing cards. He carries with him a piece of paper so he can jot down a **Magic** card or mechanic idea whenever it occurs to him. 
 
 We thought it might be fun to show a fragment of some of Mark's design notes. Keep in mind that these pages are covered front and back with notes, and that Mark has *piles* of these stored away -- he's been jotting ideas this way since *before he was hired* at Wizards of the Coast! Here's a shot of one side of one of the pages, with some of the image blurred out (since some of the ideas haven't seen print yet!). 
 

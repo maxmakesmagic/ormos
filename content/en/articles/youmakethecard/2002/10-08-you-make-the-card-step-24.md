@@ -85,7 +85,7 @@ Well, the votes are in and no one flavor text managed to run off with the victor
 
 The deadline for the run-off is midnight (EDT), Sunday, October 13th, and afterwards we'll do a wrap-up of the process.
 
-We have preliminary plans to do another "[You Make the Card](https://web.archive.org/web/20041226203216/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=youmakethecard)" in the near future, so if you enjoyed this process, join us again for the encore! If you haven't participated yet in the creation of Forgotten Ancient, you still can! I highly encourage you to cast a vote.
+We have preliminary plans to do another "[You Make the Card](/en/articles/youmakethecard)" in the near future, so if you enjoyed this process, join us again for the encore! If you haven't participated yet in the creation of Forgotten Ancient, you still can! I highly encourage you to cast a vote.
 
 Register [HERE](https://web.archive.org/web/20050314021057/http://www.wizards.com/default.asp?x=company/person/register) - Vote HERE
 

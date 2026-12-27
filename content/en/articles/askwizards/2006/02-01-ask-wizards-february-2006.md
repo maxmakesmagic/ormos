@@ -87,7 +87,7 @@ render_recovery: []
 
 **A:** From **Bennie Smith**, **magicthegathering.com** columnist:
 
-"When I got my first gig writing for this site (the original [Single-Card Strategies](https://web.archive.org/web/20060201000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=Single-CardStrategies) that ran monthly/bi-monthly before it became a weekly feature with Adrian Sullivan), I was told I needed to send in a digital picture of myself. Since I didn't own a digital camera, I asked my in-laws if I could come by and have them snap my picture digitally.
+"When I got my first gig writing for this site (the original [Single-Card Strategies](/en/articles/singlecardstrategies) that ran monthly/bi-monthly before it became a weekly feature with Adrian Sullivan), I was told I needed to send in a digital picture of myself. Since I didn't own a digital camera, I asked my in-laws if I could come by and have them snap my picture digitally.
 
 ![Saber Ants](https://i.ormos.uk/bc/92/bc92d8c946dc87a8f482673231d805b5aae220c490ee9a94b3cbf7725fe5cc79.jpg)
 

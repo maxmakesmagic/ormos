@@ -53,7 +53,7 @@ archive_source:
   sha256: 9cfc463cdef86c7a60894e792ff5b26803a9552f7760e8207d0fc075b4368238
 render_recovery: []
 ---
-[The Lexicon](https://web.archive.org/web/20030904000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=thelexicon) was a weekly feature that ran here on MagicTheGathering.com about a year ago. It was retired for a few months, but we're dusting it off. While it won't run weekly, you'll see it now and again.
+[The Lexicon](/en/articles/thelexicon) was a weekly feature that ran here on MagicTheGathering.com about a year ago. It was retired for a few months, but we're dusting it off. While it won't run weekly, you'll see it now and again.
 
 The goal of The Lexicon is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Hundroog](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundroog)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration.
 

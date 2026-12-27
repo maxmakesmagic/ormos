@@ -70,5 +70,5 @@ render_recovery:
 
 You're lost, but no spellcaster is ever truly without options. As a Shadowmoor elf, you're in touch with magics of nature and growth and magics of protection and order. You could try casting a green spell to cause the trees to move aside, so that you could see which way you should go. Or you could try casting a white spell to bolster your defenses before starting off.
 
-[Cast the green tree-bending spell.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=7)  
- [Cast the white defensive spell.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=8)
+[Cast the green tree-bending spell.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-22)  
+ [Cast the white defensive spell.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-4)

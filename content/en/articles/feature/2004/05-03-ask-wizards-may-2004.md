@@ -176,7 +176,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, magicthegathering.com Content Editor:
 
-"We originally announced that the downloadable archives of the live streaming video from the 2004 Pro Tour San Diego Top 8 would be made available on Thursday in [Alex Shvartsman’s column](https://web.archive.org/web/20040503000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=WeekInReview). However, because of technical problems with the live stream during the quarter-finals it was decided to release all the video archives without the originally announced delay, so you can now download any of the video archives from the [PT San Diego event coverage page](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2) under “Video Coverage”. "
+"We originally announced that the downloadable archives of the live streaming video from the 2004 Pro Tour San Diego Top 8 would be made available on Thursday in [Alex Shvartsman’s column](/en/articles/weekinreview). However, because of technical problems with the live stream during the quarter-finals it was decided to release all the video archives without the originally announced delay, so you can now download any of the video archives from the [PT San Diego event coverage page](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-san-diego-2) under “Video Coverage”. "
 
   
 

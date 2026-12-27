@@ -414,7 +414,7 @@ And the Bringers are only the tip of the iceberg when it comes to the five-color
 
 Just as the Bringer of the Black Dawn is just a small hint of the five-color theme in *Fifth Dawn*, the Joiner Adept should give you an idea of what kind of mana-fixing will be in the third pack to support that theme. 
 
-**Next week**: No preview card from me, as [Adrian](https://web.archive.org/web/20050205013958/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=AdrianSullivan) gets his first opportunity to write a preview. Instead I will be taking a look at the aftermath of Regionals and looking ahead to the JSS Championships and Nationals.
+**Next week**: No preview card from me, as [Adrian](/en/authors/adriansullivan) gets his first opportunity to write a preview. Instead I will be taking a look at the aftermath of Regionals and looking ahead to the JSS Championships and Nationals.
 
 * * *
 

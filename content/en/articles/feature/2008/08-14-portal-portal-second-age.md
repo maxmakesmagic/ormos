@@ -68,7 +68,7 @@ P*ortal* and *Portal The Second Age* where the first two releases of the **Magic
 
 #### Cardlists
 
-*   [*Portal 1* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Portal.txt)
+*   [*Portal 1* Spoiler List](https://media.ormos.uk/ec/3b/ec3bca9adb96f7baae39c9c98d5e093baeff8b97dbb8946eb57168a11d4c93f0.txt)
 *   [*Portal 1* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Portal_Checklist.txt)
-*   [*Portal 2* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Portal_Second_Age.txt)
-*   [*Portal 2* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/PSA_Checklist.txt)
+*   [*Portal 2* Spoiler List](https://media.ormos.uk/c8/fe/c8feba908bffc5d6eb3878621a5b5d65c08754cfc640f6a77a2610fa5a012108.txt)
+*   [*Portal 2* Checklist](https://media.ormos.uk/50/7f/507fdc3c459787619a3de31a9f108d10855c76467d3e9c8637ee50190f9029eb.txt)

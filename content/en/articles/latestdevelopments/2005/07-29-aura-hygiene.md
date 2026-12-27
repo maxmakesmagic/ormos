@@ -139,7 +139,7 @@ Here's the deal: Enchantments that get attached to other stuff now all say “En
 ![Confiscate](https://i.ormos.uk/f0/44/f044dcd56c0ee66e86cb4f6e2fbbd8b435bc650dea50de0135b721b77c50a25b.jpg)
 
 **1\. *All* enchantments say “enchantment” on the type line.**  
- This is about the point when you should be wondering, “Hey… When's MaGo going to be funny? Where are all the wacky decks? Wait—He's become a corporate tool! MaGo sold out!” No, no. I was never funny. I *told* you my chimpanzee wrote all my [House of Cards](https://web.archive.org/web/20050729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=HouseofCards) columns. That you didn't believe me until now is your own fault.
+ This is about the point when you should be wondering, “Hey… When's MaGo going to be funny? Where are all the wacky decks? Wait—He's become a corporate tool! MaGo sold out!” No, no. I was never funny. I *told* you my chimpanzee wrote all my [House of Cards](/en/articles/houseofcards) columns. That you didn't believe me until now is your own fault.
 
 **2\. *All* targeted spells say “target” in the text box.**  
  At least they do in the Core Set, where new players should see them. The keyword “enchant” won't have reminder text in expert-level sets. That's both good for the Core Set and good for the expert-level sets.

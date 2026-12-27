@@ -62,7 +62,7 @@ render_recovery: []
 ---
 * * *
 
-Here we are at the final step of "[Selecting *Eighth Edition*](https://web.archive.org/web/20041226203910/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SelectingEighthEdition)": the basic land art. (The flavor text winners are going through editing, and we'll have them next week.)
+Here we are at the final step of "[Selecting *Eighth Edition*](/en/articles/selecting8e)": the basic land art. (The flavor text winners are going through editing, and we'll have them next week.)
 
 For each of the five basic lands, you get to select four pieces of art from those provided. The four highest-scoring pieces will be those used in *Eighth Edition*. It's that simple.
 

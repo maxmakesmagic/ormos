@@ -97,4 +97,4 @@ This first round is going to be about *Journey into Nyx*.
 > **Fact #2:** An early version of the constellation mechanic was first tried out as the Azorius mechanic in *Return to Ravnica*.  
 > **Fact #3:** The design team tried to find a way to get [Lucent Liminid](https://web.archive.org/web/20140602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid) (the first enchantment creature from a futureshifted card in *Future Sight*) into the set on a token.
 
-Figure out which one is the lie. When you have your answer, [click here](https://web.archive.org/web/20140602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/302&page=2).
+Figure out which one is the lie. When you have your answer, [click here](/en/articles/makingmagic/2014/06-02-two-truths-and-a-lie-5).

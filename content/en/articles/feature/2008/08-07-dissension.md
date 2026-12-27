@@ -70,7 +70,7 @@ render_recovery: []
 
 ### Novel
 
-[![](https://i.ormos.uk/cd/e0/cde0fe54c51dd77ac1e8ec49f922a9d6a69b727b3a3543f033b903a22b385bc4.jpg)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/955327400)
+[![](https://i.ormos.uk/cd/e0/cde0fe54c51dd77ac1e8ec49f922a9d6a69b727b3a3543f033b903a22b385bc4.jpg)](/sets/dissension/book)
 
 #### Dissension: The Ravnica Cycle, Book III
 
@@ -107,9 +107,9 @@ In this final expansion set in the city-plane of Ravnica, players will be introd
 
 #### Cardlists
 
-*   [Sortable Spoiler](https://web.archive.org/web/20080807000000/http://archive.wizards.com/default.asp?x=magic/cardlist/dissension "Click to view 'Sortable Spoiler'.")
-*   [Spoiler List (txt)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/dissension_spoiler_en.txt "Click to view 'Spoiler List'.")
-*   [Checklist (txt)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/dissension_checklist_en.txt "Click to view 'Checklist'.")
+*   [Sortable Spoiler](/sets/dissension/spoiler "Click to view 'Sortable Spoiler'.")
+*   [Spoiler List (txt)](https://media.ormos.uk/f4/12/f41224270e6167d937fd9f6bdfcab0ddbc7225357743eb0491560502e59ab26c.txt "Click to view 'Spoiler List'.")
+*   [Checklist (txt)](https://media.ormos.uk/0d/63/0d6318fb041aff5c8db0bb49db8686608dc51d15ba01a168011e2346b611041a.txt "Click to view 'Checklist'.")
 
 #### FAQs
 

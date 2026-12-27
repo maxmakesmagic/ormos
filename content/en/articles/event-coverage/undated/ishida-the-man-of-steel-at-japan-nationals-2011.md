@@ -183,7 +183,7 @@ Yoshihiko Ikawa
 
 ## pairings, results, standings
 
-[Final Standings](https://web.archive.org/web/20211207072116/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/jpnat11/standfinal)
+[Final Standings](/sna/events/2011/jpnat11/japan-national-championship-final-standings)
 
 Pairings
 

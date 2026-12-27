@@ -1025,7 +1025,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to "Into the Aether"[\*](#footnote), my personal exploration of ***Magic** Online*. Who am I? First and foremost, I'm a **Magic** player who started playing back in *Ice Age*. I've written for a variety of websites, including this one as the first "[House of Cards](https://web.archive.org/web/20050404041440/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=HouseOfCards)" columnist. Recently I've written (or am writing) [card names and flavor text](/en/articles/feature/2004/06-07-perspectives-of-a-writing-grunt) for *Fifth Dawn*, [*Champions of Kamigawa*](/en/articles/arcana/2004/08-18-meet-the-champions-update-2), *Betrayers of Kamigawa*, *9th Edition*, and *Saviors of Kamigawa*.
+Welcome to "Into the Aether"[\*](#footnote), my personal exploration of ***Magic** Online*. Who am I? First and foremost, I'm a **Magic** player who started playing back in *Ice Age*. I've written for a variety of websites, including this one as the first "[House of Cards](/en/articles/houseofcards)" columnist. Recently I've written (or am writing) [card names and flavor text](/en/articles/feature/2004/06-07-perspectives-of-a-writing-grunt) for *Fifth Dawn*, [*Champions of Kamigawa*](/en/articles/arcana/2004/08-18-meet-the-champions-update-2), *Betrayers of Kamigawa*, *9th Edition*, and *Saviors of Kamigawa*.
 
 Most importantly for you, I'm also someone who has played ***Magic** Online* since its beta and who is online daily. If it gives any clue as to my ***Magic** Online* enthusiasm, I've "earned" nearly every avatar available in the game.
 
@@ -1043,7 +1043,7 @@ I don't play in many non-Premier Sanctioned Tournaments because, quite frankly, 
 
 Enter online Sealed Leagues. What I love about Leagues is that they are competitive while also being stress-free. They don't affect my Limited Rating, they're cost efficient (meaning that you pay relatively little over the course of the month-long League and can usually win a prize), and there is a high tolerance for people of varied skill level. Chad hit on a lot of these benefits in his own [article on leagues](/en/articles/onlineandenjoyingit/2004/07-27-a-league-of-ones-own), so my article will be hitting a bit more on my experience of actually playing in leagues. 
 
-With that in mind, I figure what better way to illustrate *Mirrodin-Darksteel-Fifth Dawn* Sealed League specifically, and how Leagues work generally, than to show you from firsthand experience? Step back, everyone, while I prepare to make [Scott Wills](https://web.archive.org/web/20040826111905/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=ScottWills) grab his hair in shock and horror.
+With that in mind, I figure what better way to illustrate *Mirrodin-Darksteel-Fifth Dawn* Sealed League specifically, and how Leagues work generally, than to show you from firsthand experience? Step back, everyone, while I prepare to make [Scott Wills](/en/authors/scottwills) grab his hair in shock and horror.
 
 ### The Raw Materials
 

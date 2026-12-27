@@ -72,9 +72,9 @@ As always, many thanks go out to the players, judges, forum denizens, and others
 The changes I've described here are going through a complete editing and review process, so they might differ from what actually happens. The [Card Image Gallery](https://web.archive.org/web/20120125000000/https://magic.wizards.com/en/node/653956) is already up, and the set should be showing up in Gatherer on or around January 26, with the Comprehensive Rules following shortly thereafter. Have fun!
 
 > *   Introduction
-> *   [Functional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=4)
+> *   [Functional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-5)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-2)
 
 **[Acidic Dagger](https://web.archive.org/web/20120125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Dagger)**
 
@@ -256,8 +256,8 @@ When a player casts a spell, sacrifice [Hesitation](https://web.archive.org/web/
 
 > *   [Introduction](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=1)
 > *   Functional Oracle Changes
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=4)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-2)
 
 **[Adarkar Unicorn](https://web.archive.org/web/20120125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Adarkar+Unicorn)**
 
@@ -412,9 +412,9 @@ X can't be greater than the number of snow lands you control.
 Choose X target attacking creatures. For each of those creatures, its controller may pay {o1} or {o2}. If that player doesn't, destroy that creature at end of combat. If that player pays only {o1}, prevent all combat damage that would be dealt to and dealt by that creature this combat.
 
 > *   [Introduction](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=2)
+> *   [Functional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-5)
 > *   Nonfunctional Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=4)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-2)
 
 109.4d
 
@@ -503,6 +503,6 @@ Undying
 Entry and definition added.
 
 > *   [Introduction](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/179a&page=3)
+> *   [Functional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-5)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2012/01-25-dark-ascension-update-bulletin-3)
 > *   Comprehensive Rulebook Changes

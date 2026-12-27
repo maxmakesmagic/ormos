@@ -89,7 +89,7 @@ render_recovery:
 
     *by Tobias Henke*
 
-*   [Info](https://web.archive.org/web/20080727000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpmad08/playerlist): Player List
+*   [Info](/pt/events/2008/gpmad08/player-list): Player List
 
     *by Event Coverage Staff*
 

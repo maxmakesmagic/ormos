@@ -87,7 +87,7 @@ deck_sources:
 
     *By Daisuke Kawasaki*
 
-*   [Info](https://web.archive.org/web/20080802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkob08/day1players) : Day 1 Player List
+*   [Info](/tgl/events/2008/gpkob08/day-1-player-list) : Day 1 Player List
 
     *by Event Coverage Staff*
 

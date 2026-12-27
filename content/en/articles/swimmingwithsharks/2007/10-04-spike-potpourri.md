@@ -131,7 +131,7 @@ A 6/6 haste creature for six is a pretty good deal as far as these kinds of crea
 
 ### A Little Online Extended
 
-As you probably know, [last week](/en/articles/onlinetech/2007/09-26-the-final-analysis) marked the end of Frank Karsten's popular Wednesday column [Online Tech](https://web.archive.org/web/20071004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=OnlineTech). Rather than trying to replace the Fanatic's inimitable work (and there's a reason Frank picked up that nickname two years in a row) the powers that be have asked Swimming with Sharks to take on some of Frank's tournament Spike MTGO analysis.
+As you probably know, [last week](/en/articles/onlinetech/2007/09-26-the-final-analysis) marked the end of Frank Karsten's popular Wednesday column [Online Tech](/en/articles/onlinetech). Rather than trying to replace the Fanatic's inimitable work (and there's a reason Frank picked up that nickname two years in a row) the powers that be have asked Swimming with Sharks to take on some of Frank's tournament Spike MTGO analysis.
 
 Well, here goes:
 
@@ -161,7 +161,7 @@ The Pro Tour is less than two weeks off! I can't wait to see what new decks show
 
 ![Captain America: Red, White & Blue](https://i.ormos.uk/44/3a/443af7df36d8effef34ff31ac6f05795d0f3c54c48443eb5171408ca68ef3828.jpg)
 
-Wednesday is comics day in the United States; that's the day that comics specialty stores—the kinds of stores where I (and I would guess many of you) first saw **Magic** cards—get their weekly shipments of funny books. Last Wednesday I was in the store and was prompted to call my good friend [Brian David-Marshall](https://web.archive.org/web/20071004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=BrianDavid-Marshall). I did so very loudly, in such a way that my fellow fan boys could not help but notice.
+Wednesday is comics day in the United States; that's the day that comics specialty stores—the kinds of stores where I (and I would guess many of you) first saw **Magic** cards—get their weekly shipments of funny books. Last Wednesday I was in the store and was prompted to call my good friend [Brian David-Marshall](/en/authors/briandavidmarshall). I did so very loudly, in such a way that my fellow fan boys could not help but notice.
 
 YT: Have you got any royalty checks from Marvel recently?
 

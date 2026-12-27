@@ -53,7 +53,7 @@ render_recovery:
 ---
 **◆生存競争**
 
-![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a873.jpg)*三勝狙います*[3rd Draftの考察記事](/ja/articles/event-coverage/2003/05-09-3rd-draft-analysis)でも触れた新人王タイトル Rookie of the Year をかけた争い。これがかなり高いレベルでのデッドヒートとなっているようだ。[具体的には 11回戦終了時点の順位表](https://web.archive.org/web/20030510000000/http://archive.wizards.com/default.asp?x=sideboard/ptyok03/stand11)を参照していただきたいが、Kremplesが9-2での暫定4位という位置につけており、一方の大礒も8-3の暫定17位という位置につけている。そう、それこそ決勝ラウンドでの直接対決までもがもはや夢物語ではなくなっているのだ。
+![](https://media.magic.wizards.com/image_legacy_migration/sideboard/images/ptyok03/a873.jpg)*三勝狙います*[3rd Draftの考察記事](/ja/articles/event-coverage/2003/05-09-3rd-draft-analysis)でも触れた新人王タイトル Rookie of the Year をかけた争い。これがかなり高いレベルでのデッドヒートとなっているようだ。[具体的には 11回戦終了時点の順位表](/en/events/2003/ptyok03/round-11-standings)を参照していただきたいが、Kremplesが9-2での暫定4位という位置につけており、一方の大礒も8-3の暫定17位という位置につけている。そう、それこそ決勝ラウンドでの直接対決までもがもはや夢物語ではなくなっているのだ。
 
 ちなみに、ツアーで決勝ラウンド進出を果たした場合に得られるプロポイントは最低でも12ポイント。ベスト16圏内だと一律8ポイント。つまり、どちらか一方のみが決勝ラウンドに進出した場合、獲得できるプロポイントに最低4点の差がつくということになるのである。そして、現状ではKremplesが大礒に先んじているのである。
 

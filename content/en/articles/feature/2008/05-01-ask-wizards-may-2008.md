@@ -354,7 +354,7 @@ As far as the different kinds of multicolor cards we design, I like breaking the
 
 **"Chinese Menu"** – Take on effect from color A, then another effect from color B, and you've created a Chinese Menu-style gold card. The shining example here is [Lightning Helix](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). Only gold cards can do this; hybrid cards don't get to. Whenever you see a Chinese Menu-style hybrid card like [Orzhov Guildmage](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildmage), there's most likely a colored mana snuck in there to make it a "gold card in disguise". If not, you've discovered what we call a...
 
-**Bleed** – A color is doing something it's not supposed to be doing. For more about color-bleeding in hybrid in *Shadowmoor*, check out [Mark Rosewater](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MarkRosewater) and [Devin Low](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MarkRosewater)'s articles.
+**Bleed** – A color is doing something it's not supposed to be doing. For more about color-bleeding in hybrid in *Shadowmoor*, check out [Mark Rosewater](/en/authors/markrosewater) and [Devin Low](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=MarkRosewater)'s articles.
 
   
 

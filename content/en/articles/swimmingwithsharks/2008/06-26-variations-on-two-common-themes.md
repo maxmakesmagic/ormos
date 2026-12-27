@@ -1224,7 +1224,7 @@ This deck is a testament to just how cool the mana in Block can be, and just how
 
   
 
-Now *obviously* we saved the best for last. My favorite deck from the week is the "Little Kid" Green-White deck that Camran Ahmad ran, presumably cribbed from Brian David-Marshall’s article [Expected and Unexpected](/en/articles/theweekthatwas/2008/06-20-expected-and-unexpected), last week’s [The Week That Was](https://web.archive.org/web/20080505102747/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=TheWeekThatWas).
+Now *obviously* we saved the best for last. My favorite deck from the week is the "Little Kid" Green-White deck that Camran Ahmad ran, presumably cribbed from Brian David-Marshall’s article [Expected and Unexpected](/en/articles/theweekthatwas/2008/06-20-expected-and-unexpected), last week’s [The Week That Was](/en/articles/theweekthatwas).
 
 This is a deck that I have been working on with Asher Hecht (ManningBot) and Julian Levin (a.k.a. Mother Superior IV), present and past Number One Apprentices. The deck actually came to me while I was tabulating Regionals Top 8 listings, and I saw some Standard versions of the green-white strategy. While the deck doesn’t seem *obviously* such, it is actually almost as linear as the tribally themed decks we see elsewhere in this summer’s Block Constructed (Kithkin, Faeries, Merfolk, etc.). The green-white hybrid mana cards are super easy to play.... You can almost play only green sources of mana but for a particular All-Star that requires nine Plains.
 

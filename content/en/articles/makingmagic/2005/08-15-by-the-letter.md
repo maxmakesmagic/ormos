@@ -403,7 +403,7 @@ Next, a simple request:
 
 Rob,
 
-What if we called it “[The Play's the Thing](https://web.archive.org/web/20050815000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=ThePlay%27sTheThing)” and had famous pro player Zvi Mowshowitz write it? Is Wednesdays good for you?
+What if we called it “[The Play's the Thing](/en/articles/theplaysthething)” and had famous pro player Zvi Mowshowitz write it? Is Wednesdays good for you?
 
 I often make asides. Occasionally, I get called to task on them:
 

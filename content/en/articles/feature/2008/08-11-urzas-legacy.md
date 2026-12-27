@@ -79,8 +79,8 @@ Urza continues to build a collection of artifacts that will defeat the Phyrexian
 
 #### Cardlists
 
-*   [*Urza's Legacy* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Urzas_Legacy.txt)
-*   [*Urza's Legacy* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Urzas_Legacy_Checklist.txt)  
+*   [*Urza's Legacy* Spoiler List](https://media.ormos.uk/53/64/53641532cba7825b6803d3fee5225a1be6a866d606677e464bca5bfc1ed40b7e.txt)
+*   [*Urza's Legacy* Checklist](https://media.ormos.uk/68/0c/680c1ed84d42bbb976f11de2162947fccddf96a78c1438dab4a4e0a7eff2b088.txt)  
 
 *   [FR *Urza's Legacy* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/UL_French.html)
 *   [DE *Urza's Legacy* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/UL_German.html)
@@ -115,6 +115,6 @@ In this follow-up to the *Urza's Saga* set, the obsessed planeswalker continues 
 
 Inspect the magazine ads that have already appeared in the US and overseas. 
 
-*   "[Legacy of Power](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/ULInter.pdf)" (International - 346K PDF\*)
-*   "[Unexpected Allies](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/ULTeaser.pdf)" (North America - 776K PDF\*)
-*   "[Unexpected Cards](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/ULEvents.pdf)" (North American Pre-release Events - 902K PDF\*)
+*   "[Legacy of Power](https://media.ormos.uk/2b/3b/2b3ba9d14d819445305298bbd9e546975efc54443a8b598d87479436792748a8.pdf)" (International - 346K PDF\*)
+*   "[Unexpected Allies](https://media.ormos.uk/7c/42/7c42f935705ef2045ef89961d3da86a87e081583389e5097bbdab32043e0ea38.pdf)" (North America - 776K PDF\*)
+*   "[Unexpected Cards](https://media.ormos.uk/81/61/81619ec62075fb4f79d48fc71b262061949d5bcffa12ea0c797cb8b3e9f637f2.pdf)" (North American Pre-release Events - 902K PDF\*)

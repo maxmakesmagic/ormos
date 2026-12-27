@@ -68,8 +68,8 @@ Thanks again to all the players, judges, and well... whatever those people are c
 Have fun at the Prerelease events!
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=3)
+> *   [Oracle Changes](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin-3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin-2)
 
 **[Book Burning](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Book+Burning), [Cloudhoof Kirin](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudhoof+Kirin), [Foreshadow](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foreshadow), [Grindstone](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grindstone), and [Predict](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Predict)**
 
@@ -201,9 +201,9 @@ Another minor cosmetic update—this card had an extra "any" that the standard t
 *New [Intuition](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intuition) wording*  
  Search your library for three cards and reveal them. Target opponent chooses one. Put that card into your hand and the rest into your graveyard. Then shuffle your library.
 
-> *   [Introduction](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=1)
+> *   [Introduction](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin)
 > *   Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin-2)
 
 **205.2a**
 
@@ -320,6 +320,6 @@ We'd prefer you not cause your opponent's cards to cease to exist. So, here's th
 
 New glossary entries: detain, overload, populate, scavenge, unleash.
 
-> *   [Introduction](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=1)
-> *   [Oracle Changes](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214b&page=2)
+> *   [Introduction](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin)
+> *   [Oracle Changes](/en/articles/feature/2012/09-26-return-to-ravnica-update-bulletin-3)
 > *   Comprehensive Rulebook Changes

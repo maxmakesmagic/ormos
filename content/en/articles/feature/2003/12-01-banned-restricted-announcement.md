@@ -144,4 +144,4 @@ Here are explanations of the changes from **Magic** R&D:
 
 ### Further Discussion
 
-For a more in-depth explanation of the reasons behind these bannings and restrictions, tune in to Randy Buehler's “[Latest Developments](https://web.archive.org/web/20031201000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=LatestDevelopments)” column on MagicTheGathering.com this Friday (December 5th).
+For a more in-depth explanation of the reasons behind these bannings and restrictions, tune in to Randy Buehler's “[Latest Developments](/en/articles/latestdevelopments)” column on MagicTheGathering.com this Friday (December 5th).

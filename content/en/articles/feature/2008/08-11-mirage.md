@@ -102,7 +102,7 @@ Welcome to Jamuraa, a land steeped in magical traditions that have existed for m
 
 * * *
 
-Until now, Phasing, Flanking, and Enchant Worlds have been unknown online. And there have never been any *Mirage* theme decks anywhere! The four decks were created in four different ways: there was an online tournament ([won by Markus Pettersson](/en/articles/intotheaether/2005/09-29-whoever-won-that-mirage-precon-contest)) for the right to create the first one; then Jay Moldenhauer-Salazar [made one with the help of his readers](/en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1). The third one is currently being created [by the readers of magicthegathering.com](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=FrankGilson), and the fourth one will be made by R&D.
+Until now, Phasing, Flanking, and Enchant Worlds have been unknown online. And there have never been any *Mirage* theme decks anywhere! The four decks were created in four different ways: there was an online tournament ([won by Markus Pettersson](/en/articles/intotheaether/2005/09-29-whoever-won-that-mirage-precon-contest)) for the right to create the first one; then Jay Moldenhauer-Salazar [made one with the help of his readers](/en/articles/buildingonabudget/2005/10-03-interlude-my-mirage-precon-part-1). The third one is currently being created [by the readers of magicthegathering.com](/en/authors/frankgilson), and the fourth one will be made by R&D.
 
 ### Famous Cards
 

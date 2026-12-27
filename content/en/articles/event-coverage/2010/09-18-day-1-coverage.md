@@ -145,7 +145,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20100918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/branat10/day1players) : Day 1 Playerlist
+    [Info](/es/events/2010/branat10/day-1-playerlist) : Day 1 Playerlist
 
 *   *by Event Coverage Staff*
 

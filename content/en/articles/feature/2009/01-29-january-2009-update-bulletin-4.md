@@ -499,8 +499,8 @@ I'd love to tell you that I have an elegant fix for this card, and that's why it
 **Glossary: Typecycling**  
  The definition is expanding to cover basic landcycling.
 
-[Introduction](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/23c&page=1)  
-[Functional Oracle Changes](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/23c&page=2)  
-[Übertemplating Oracle Changes](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/23c&page=3)  
-[Other Nonfunctional Oracle Changes](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/23c&page=4)  
-[Comprehensive Rules Changes](https://web.archive.org/web/20090129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/23c&page=5)
+[Introduction](/en/articles/feature/2009/01-29-january-2009-update-bulletin-3)  
+[Functional Oracle Changes](/en/articles/feature/2009/01-29-january-2009-update-bulletin-5)  
+[Übertemplating Oracle Changes](/en/articles/feature/2009/01-29-january-2009-update-bulletin-2)  
+[Other Nonfunctional Oracle Changes](/en/articles/feature/2009/01-29-january-2009-update-bulletin)  
+[Comprehensive Rules Changes](/en/articles/feature/2009/01-29-january-2009-update-bulletin-6)

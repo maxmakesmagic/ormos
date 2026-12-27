@@ -254,7 +254,7 @@ In the spirit therefore of the great British broadcasters of the past, we’re d
 
 We would like to make it clear that our collective tongue was wedged so firmly in our cheeks for the creation of this piece that actual surgical procedures were required. Thank you.
 
-[Download MP3](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/events/ptkyo09/PT%20Kyoto%202009%20spoof.mp3)
+[Download MP3](https://media.ormos.uk/5d/3c/5d3c9debeba076b117c4e28d174ecaa835091b674650123a0f90038d4c70df5e.mp3)
 
 ## Saturday, February 28, 5:30 p.m. – Checking in with the PTQ Metagame
 

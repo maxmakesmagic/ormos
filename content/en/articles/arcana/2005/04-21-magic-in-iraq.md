@@ -65,7 +65,7 @@ Sun. Sand. Boredom.
 
 And then: air-conditioning and a **Magic** draft.
 
-These US soldiers are in Alpha Company of the 32nd Medical Logistics Battalion, based out of Fort Bragg, NC; they're currently stationed in Balad, Iraq (about 70 km north of Baghdad) sent us photos of a recent **Magic** draft tournament. 'Sup, guys. Hope you've been reading your [Limited Information](https://web.archive.org/web/20050421000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=LimitedInformation).
+These US soldiers are in Alpha Company of the 32nd Medical Logistics Battalion, based out of Fort Bragg, NC; they're currently stationed in Balad, Iraq (about 70 km north of Baghdad) sent us photos of a recent **Magic** draft tournament. 'Sup, guys. Hope you've been reading your [Limited Information](/en/articles/limitedinformation).
 
   
  *From left to right: SPC Tedd Chandler, SPC Jason Lewis, 2LT Chad Casey, SPC Chad Courtney, SSG Corey Lord, SPC Adam Kimble, CPL Ryan Marnell, SSG Todd Coble and SPC Karliam Holloway.*

@@ -575,7 +575,7 @@ render_recovery:
 ---
 * * *
 
-You know, I really miss the first six months or so of [Mark Gottlieb's tenure](https://web.archive.org/web/20041211094105/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkGottlieb) at House of Cards. I had [quit](/en/articles/houseofcards/2003/02-27-see-you-on-the-flip-side) the column to focus on writing fiction, yet every Thursday I could sit back and enjoy the Message Boards, in which outraged fans would call for Mark's head and yearn for my triumphant return. 
+You know, I really miss the first six months or so of [Mark Gottlieb's tenure](/en/authors/markgottlieb) at House of Cards. I had [quit](/en/articles/houseofcards/2003/02-27-see-you-on-the-flip-side) the column to focus on writing fiction, yet every Thursday I could sit back and enjoy the Message Boards, in which outraged fans would call for Mark's head and yearn for my triumphant return. 
 
 ![Mark Gottlieb](https://i.ormos.uk/07/a4/07a46d396545f585c3dceba85571721b163d51827b996fbecd282132656ffc0e.jpg)
 

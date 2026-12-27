@@ -164,7 +164,7 @@ render_recovery:
 
 ### September 18, 2003
 
-**Q:** "A thought came to mind when I was thinking about the [new card](https://web.archive.org/web/20030901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_feature_176_pic1_en.jpg) that's being designed in '[You Make The Card 2](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=YouMakeTheCard2).' If you can play land card from the graveyard as though it work in my hand. Does that mean I can use a land's cycle ability like on [Barren Moor](https://web.archive.org/web/20030901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor) again and again as long its in the graveyard?"  
+**Q:** "A thought came to mind when I was thinking about the [new card](https://web.archive.org/web/20030901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=global/images/mtgcom_feature_176_pic1_en.jpg) that's being designed in '[You Make The Card 2](/en/articles/youmakethecard2).' If you can play land card from the graveyard as though it work in my hand. Does that mean I can use a land's cycle ability like on [Barren Moor](https://web.archive.org/web/20030901000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barren+Moor) again and again as long its in the graveyard?"  
  --Brian Schief, Tampa, Florida
 
 **A:** From **Devin Low**, Research & Development:  
@@ -176,7 +176,7 @@ render_recovery:
 
 ### September 17, 2003
 
-**Q:** "I have a question about the rarity of cards from old sets. I bought a few *Homelands* boosters and I have no idea which cards are rare. When I look at the [spoiler](https://web.archive.org/web/20030901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Homelands_Checklist.txt) for the set, all I find is stuff like 'uncommon 1' and 'common 2.' How are these terms relevant to the current rarity terms and how do I tell which cards are rare?" --Alex Borger, from Winnipeg, Canada
+**Q:** "I have a question about the rarity of cards from old sets. I bought a few *Homelands* boosters and I have no idea which cards are rare. When I look at the [spoiler](https://media.ormos.uk/20/72/2072d19d922de9b580fdf27d5dfa55d31f475b6e2a9655aea5a891c62a778da0.txt) for the set, all I find is stuff like 'uncommon 1' and 'common 2.' How are these terms relevant to the current rarity terms and how do I tell which cards are rare?" --Alex Borger, from Winnipeg, Canada
 
 **A:** From **Matt Place**, Research & Development:  
  "The reason *Homelands*, and some of **Magic: The Gathering**'s other early sets like *Arabian Nights*, denoted rarity differently than current expansion sets was due to the way the cards were printed. Today we use three separate print sheets for rares, uncommons, and commons. *Homelands* had just two print sheets, one sheet for the commons and the other for both uncommon 1 and uncommon 3 cards. Uncommon 1 cards appeared on the sheet once and the uncommon 3 cards appeared 3 times, making the uncommon 1 cards the 'rares' of the set and the uncommon 3 cards the 'uncommons.'"

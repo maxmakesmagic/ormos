@@ -84,4 +84,4 @@ Okay, smart guy, you win. It's a promo foil **Shard Phoenix**:
 
 How can you get one? Check out the [Spring schedule](https://web.archive.org/web/20060406000000/http://www.wizards.com/default.asp?x=) for a JSS Challenge near you. For more information on the Junior Super Series 2006, check [here](https://web.archive.org/web/20080423013341/http://www.wizards.com/default.asp?x=events/magic/jss). 
 
-Also, be sure to tune in to [Brian David-Marshall's column](https://web.archive.org/web/20080505102747/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=TheWeekThatWas) tomorrow to find out how JSS competitors could win $1000 by flexing their creative muscles.
+Also, be sure to tune in to [Brian David-Marshall's column](/en/articles/theweekthatwas) tomorrow to find out how JSS competitors could win $1000 by flexing their creative muscles.

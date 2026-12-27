@@ -76,7 +76,7 @@ render_recovery:
   - here
   occurrences: 1
 ---
-[Nate Heiss](https://web.archive.org/web/20040928000000/http://www.wizards.com/Default.asp?x=mtgcom/authorarchive&author=nateheiss) is a genius. I asked him to make this PDC combo deck that... wait, wait. I'm getting ahead of myself. 
+[Nate Heiss](/en/authors/nateheiss) is a genius. I asked him to make this PDC combo deck that... wait, wait. I'm getting ahead of myself. 
 
 ### Common Knowledge
 

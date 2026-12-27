@@ -70,7 +70,7 @@ render_recovery: []
 
 ### Novel
 
-[![](https://i.ormos.uk/3f/aa/3faa50373cffd32b9ce830fa489ef99a9bbae1da73ce9ffff2247e362e01c797.jpg)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/954717400)
+[![](https://i.ormos.uk/3f/aa/3faa50373cffd32b9ce830fa489ef99a9bbae1da73ce9ffff2247e362e01c797.jpg)](/sets/guildpact/book)
 
 #### Guildpact: The Ravnica Cycle, Book II
 
@@ -106,9 +106,9 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 
 #### Cardlists
 
-*   [Sortable Spoiler](https://web.archive.org/web/20080807000000/http://archive.wizards.com/default.asp?x=magic/cardlist/guildpact "Click to view 'Sortable Spoiler'.")
-*   [Spoiler List (txt)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/guildpact_spoiler_en.txt "Click to view 'Spoiler List'.")
-*   [Checklist (txt)](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/guildpact_checklist_en.txt "Click to view 'Checklist'.")
+*   [Sortable Spoiler](/sets/guildpact/spoiler "Click to view 'Sortable Spoiler'.")
+*   [Spoiler List (txt)](https://media.ormos.uk/c3/48/c3482b45903cb4c53e6d9122f579d0ed7af125b72ccf5f78ba173320cfb8acaf.txt "Click to view 'Spoiler List'.")
+*   [Checklist (txt)](https://media.ormos.uk/bf/22/bf22362b1f2b1c80feda483c27e4e10d446ae1b31e6ef10827cc36702545a1f6.txt "Click to view 'Checklist'.")
 
 #### FAQs
 

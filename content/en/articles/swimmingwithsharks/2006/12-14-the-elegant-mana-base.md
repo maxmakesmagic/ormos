@@ -1306,7 +1306,7 @@ The really unique element, of course, is Tarnished Citadel, a controversial card
 
 The capacity to play a scary or scoffed-at mana base is one thing, but what about tapping lands? Most people will recognize that you should – all things held equal, not facing Wasteland + Crucible of Worlds, let's say – tap Island before you tap Tundra or Hallowed Fountain; tapping a basic and leaving a dual land will give you more options, if only options to bluff. However, what about tapping “identical” mana? Is there a time when you would err one way rather than the other?
 
-Here's a nod to my old buddy Zvi Mowshowitz and our dear departed “[The Play's the Thing](https://web.archive.org/web/20061214000000/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=ThePlay%27sTheThing),” onetime finest column in all of Dominaria:
+Here's a nod to my old buddy Zvi Mowshowitz and our dear departed “[The Play's the Thing](/en/articles/theplaysthething),” onetime finest column in all of Dominaria:
 
 You have four available mana (![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Blue Mana](https://i.ormos.uk/b7/5d/b75de4f4cec208d24e23ce112a4bb89540d55aa95fe1ef377d1c7c5d2b6bdb50.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)![Green Mana](https://i.ormos.uk/d9/d5/d9d556256faf839099c06019302393fab57e6e9a77769d6f6813a7c961c4cb59.gif)) from three lands: Forest, Island, and Simic Growth Chamber. You want to play Coiling Oracle this turn, and have a Mana Leak in hand. Now all things considered, which lands do you tap to play out the underrated and underplayed Snake Elf Druid?
 

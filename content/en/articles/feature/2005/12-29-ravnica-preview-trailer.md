@@ -75,7 +75,7 @@ It's only four days until *Ravnica: City of Guilds* previews officially begin he
 
 *(You'll need [Macromedia Flash player](http://www.macromedia.com/go/getflashplayer) or [Quicktime](http://www.apple.com/quicktime) installed for your browser.)*
 
-<table><tbody><tr><td></td>&#10;			<td><a><i>Ravnica</i> Preview Trailer</a> (High or low bandwidth Flash)</td>&#10;		</tr><tr><td></td>&#10;			<td><a href="https://web.archive.org/web/20051229000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/arcana300/RavnicaTrailerQuicktime.zip"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td></td>&#10;			<td><a><i>Ravnica</i> Preview Trailer</a> (High or low bandwidth Flash)</td>&#10;		</tr><tr><td></td>&#10;			<td><a href="https://media.ormos.uk/33/76/337605a362c8b8ed9a8cac55fa68079117a505584cef4caf425359141319a9f1.mp4"><i>Ravnica</i> Preview Trailer</a> (15 MB zipped Quicktime .MOV)</td>&#10;		</tr></tbody></table>
 
 This preview trailer is just one feature offered as part of the new *Ravnica: City of Guilds* mini-site, which also brings you a growing collection of information about Ravnica's guilds, previews of *Ravnica* card art, and the ever-popular Orb of Insight. [Check it out.](https://web.archive.org/web/20051229000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/ravnica/home)
 

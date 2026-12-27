@@ -90,7 +90,7 @@ To those of you who've made the perilous journey here, let me say first: *why ar
 
 And then let me say, thanks for reading carefully enough to link here. No huge feat, I know: but I appreciate the patience with an off-speed article and am happy to give you these three deck ideas for emperor format. Note I haven't adjusted these decks much for *Fifth Dawn*, yet – there may be new opportunities for tinkering.
 
-For recent articles on emperor format, see [my archives](https://web.archive.org/web/20040629000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=AnthonyAlongi) – around December 2003, if memory serves. Those of you who enjoy emperor format on ***Magic** Online* also probably have much to say on the topic and how you can set the ranges; feel free to use the message boards to share. Our group plays range of two for targeted effects, range of one for attacks, and universal range for global effects.
+For recent articles on emperor format, see [my archives](/en/authors/anthonyalongi) – around December 2003, if memory serves. Those of you who enjoy emperor format on ***Magic** Online* also probably have much to say on the topic and how you can set the ranges; feel free to use the message boards to share. Our group plays range of two for targeted effects, range of one for attacks, and universal range for global effects.
 
 ### Deck #1: Lieutenant's Sacrifice
 

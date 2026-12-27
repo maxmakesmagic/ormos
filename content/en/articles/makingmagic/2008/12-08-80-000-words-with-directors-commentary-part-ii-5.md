@@ -128,7 +128,7 @@ Transporter Room
 
 I tried to convince another section to name one of their rooms Carnegie Hall as I thought it would be fun to answer the question "How do I get to Carnegie Hall?" with "Practice." It turns out, Carnegie Hall didn't have the kind of geek cred needed to warrant a room name.
 
-[Next](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=2)
+[Next](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii)
 
 ![](https://i.ormos.uk/fd/4c/fd4cf108223c704f2aa37b9deb2b62ba71321fcff4ed11e1555ac4765babc52c.jpg)
 
@@ -210,7 +210,7 @@ The "It's Research!" line is a running joke in R&D. Whenever we play games of an
 
 Finally, yes, that is a Watto statue hanging from the ceiling in the background.
 
-[Previous](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=1) | [Next](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=3)
+[Previous](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-3) | [Next](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-7)
 
 ![](https://i.ormos.uk/54/6d/546d1488ab9a97b300f3fb87dd61507fb907d000fa5c3c422c7fae8d8866576e.jpg)
 
@@ -314,7 +314,7 @@ I felt the other picture did a better job of giving you the essence of my desk. 
 
 #3) Yes, I use a Mac. I am a die-hard Apple user. Every computer I have ever owned or used at work and/or at home has been an Apple. I am also a crazed iPhone fanatic. I currently own 233 apps, only 112 of which fit on my phone at any one time. (By the way, any developers out there who are itching to make an awesome **Magic** app: let's just say there's a demand.)
 
-[Previous](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=2) | [Next](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=4)
+[Previous](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii) | [Next](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-2)
 
 ![](https://i.ormos.uk/f3/d7/f3d7bc108c3f78ff7d8eebd12baed6801c86257f1420c97ac9f04ca7c8ab06a8.jpg)
 
@@ -391,7 +391,7 @@ The reason I felt so strongly that I needed to include Del is that she is an int
 
 To give you a little vantage point, see the walls on the right side of the screen. That's the edge of the current Pit. Since this tour, we increased the size of the Pit and lowered the outside walls to desk level. There are three meeting rooms along this wall and two as you wrap around to the other side. I show you the meeting rooms in the order you come to them.
 
-[Previous](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=3) | [Next](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=5)
+[Previous](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-7) | [Next](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-4)
 
 ![](https://i.ormos.uk/70/32/7032589ecc930d9395bfb4f7a3313720e951e897eff8c7c07b35a9cbfa985c0a.jpg)
 
@@ -441,7 +441,7 @@ Now here's a photo of the creative team that I had to cut. Click here.
 
 Why was this cut? Because I forgot that we hadn't yet made it public knowledge that Doug had replaced Matt Cavotta.
 
-[Previous](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=4) | [Next](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=6)
+[Previous](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-2) | [Next](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-6)
 
 ![](https://i.ormos.uk/7c/86/7c86e57ad9f26af9f18715ddc83acfe5beaa9f3bde9b6f827bf250b9c945c9dd.jpg)
 
@@ -488,4 +488,4 @@ Join me next week when I explain why like the Empire, **Magic** strikes back.
 
 Until then, may you have a few words to say about your home movies.
 
-[Previous](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/16&page=5)
+[Previous](/en/articles/makingmagic/2008/12-08-80-000-words-with-directors-commentary-part-ii-4)

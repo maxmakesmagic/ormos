@@ -390,6 +390,6 @@ There are memory issues involved. You need to write down and keep track of what 
 **Etc.**  
  There were other terminology fixes, typo corrections, cross-references that were cleaned up, and so on, but nothing that changed the meaning of anything.
 
-*   [Introduction](https://web.archive.org/web/20090903000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/54b&page=1)
-*   [Oracle Changes](https://web.archive.org/web/20090903000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/54b&page=2)
-*   [Comprehensive Rules Changes](https://web.archive.org/web/20090903000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/54b&page=3)
+*   [Introduction](/en/articles/feature/2009/09-03-early-september-2009-update-bulletin-3)
+*   [Oracle Changes](/en/articles/feature/2009/09-03-early-september-2009-update-bulletin)
+*   [Comprehensive Rules Changes](/en/articles/feature/2009/09-03-early-september-2009-update-bulletin-2)

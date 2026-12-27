@@ -70,9 +70,9 @@ Like I do in each Update Bulletin, I must take some time to thank the players, j
 As always, the changes I've described here are going through a complete editing and review process, so they may differ from what actually happens. The [Card Image Gallery](https://web.archive.org/web/20140217222036/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/innistrad/cig) is already up, and the set should be showing up in [Gatherer](https://web.archive.org/web/20110922000000/http://gatherer.wizards.com/Pages/Default.aspx) on or around September 22, with the Comprehensive Rules following shortly thereafter. Let's get started!
 
 > *   Introduction
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=4)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-3)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-5)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-2)
 
 **Color Indicator**  
  Color indicator is a new characteristic introduced on the back face of the double-faced cards. These cards started out with a characteristic-defining ability saying "CARDNAME is \[color\]." We use this sort of ability most often when we have to define color and don't have a mana cost to rely on. But it's kind of ugly, and no one was really happy having to include it on a group of cards that we knew were going to be in the spotlight.
@@ -136,10 +136,10 @@ Oh, as to why this is in the functional changes section? Well, there are a few s
 
 *New creature type:* Spawn
 
-> *   [Introduction](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=1)
+> *   [Introduction](/en/articles/feature/2011/09-22-september-2011-update-bulletin-4)
 > *   Functional Oracle Changes
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=4)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-5)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-2)
 
 ### Nonfunctional Oracle Changes
 
@@ -214,10 +214,10 @@ Here are the ones that are changing:
  Hellbent — Gathan Raiders gets +2/+2 as long as you have no cards in hand.  
  Morph—Discard a card. *(You may cast this face down as a 2/2 creature for {o3}. Turn it face up any time for its morph cost.)*
 
-> *   [Introduction](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=2)
+> *   [Introduction](/en/articles/feature/2011/09-22-september-2011-update-bulletin-4)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-3)
 > *   Nonfunctional Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=4)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-2)
 
 **Examples**  
  Many of the examples used throughout the document were updated. In some cases, a card had received an updated wording, but that wording never found its way into the rulebook. In other cases, I just changed the text to use more recent cards.
@@ -312,7 +312,7 @@ Here are the ones that are changing:
 **Glossary**  
  New entries: color indicator, double-faced cards, fight, moon symbol, sun symbol, transform
 
-> *   [Introduction](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/161d&page=3)
+> *   [Introduction](/en/articles/feature/2011/09-22-september-2011-update-bulletin-4)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-3)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/09-22-september-2011-update-bulletin-5)
 > *   Comprehensive Rulebook Changes

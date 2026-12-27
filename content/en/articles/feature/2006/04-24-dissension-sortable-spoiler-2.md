@@ -63,6 +63,6 @@ render_recovery: []
 ---
 As is our tradition for the Monday after a new set's prerelease events, today we post the full card list for a set right here on the front page of **magicthegathering.com**. Here is the sortable spoiler list for *Dissension*. Enjoy! 
 
-**[Launch the *Dissension* card list](https://web.archive.org/web/20060424000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/cardlist/dissension)** 
+**[Launch the *Dissension* card list](/sets/dissension/spoiler)** 
 
 [Or launch *Dissension* in Gatherer](https://web.archive.org/web/20060424000000/http://gatherer.wizards.com/default.asp?first=1&last=100&term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Dissension&colorfilter=All&typefilter=All&output=spoiler&sort=name)

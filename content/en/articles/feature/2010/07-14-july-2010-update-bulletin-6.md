@@ -649,8 +649,8 @@ Since this section of the rulebook doesn't get a lot of scrutiny, and I made the
 **Glossary: Command**  
  Revised!
 
-*   [Introduction](https://web.archive.org/web/20100714000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/99a&page=1)
-*   [Functional Oracle Changes](https://web.archive.org/web/20100714000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/99a&page=2)
-*   [Übertemplating Oracle Changes](https://web.archive.org/web/20100714000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/99a&page=3)
-*   [Other Nonfunctional Oracle Changes](https://web.archive.org/web/20100714000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/99a&page=4)
-*   [Comprehensive Rulebook Changes](https://web.archive.org/web/20100714000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/99a&page=5)
+*   [Introduction](/en/articles/feature/2010/07-14-july-2010-update-bulletin-5)
+*   [Functional Oracle Changes](/en/articles/feature/2010/07-14-july-2010-update-bulletin)
+*   [Übertemplating Oracle Changes](/en/articles/feature/2010/07-14-july-2010-update-bulletin-2)
+*   [Other Nonfunctional Oracle Changes](/en/articles/feature/2010/07-14-july-2010-update-bulletin-3)
+*   [Comprehensive Rulebook Changes](/en/articles/feature/2010/07-14-july-2010-update-bulletin-4)

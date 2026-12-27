@@ -87,18 +87,18 @@ render_recovery: []
 
 組合
 
-[1](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/pair1) [2](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/pair2) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-pairings) [2](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-2-pairings) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#) 
 
 結果
 
-[1](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/res1) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-results) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#) 
 
 順位
 
-[1](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/stand1) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
+[1](/jav/events/2009/ptkyo09/2009-pro-tourkyoto-round-1-standings) [2](#) [3](#) [4](#) [5](#) [6](#) [7](#) 
 
 [8](#) [9](#) [10](#) [11](#) [12](#) [13](#) [14](#)

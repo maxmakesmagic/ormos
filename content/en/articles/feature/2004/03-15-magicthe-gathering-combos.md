@@ -776,7 +776,7 @@ render_recovery:
 ---
 * * *
 
-In the spirit of the "Picks and Tricks" column from the old *Duelist* magazines, Aaron Forsythe launched "[MagicTheGathering.Combos](https://web.archive.org/web/20050828052825/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&amp)" (that's "Dot-Combos") late in 2002 as an irregular feature on this very website. If you're like me you were probably wondering if this feature had gone the way of the dodo with Aaron moving to a new job and likely busier than ever. Well, the good news is that the feature is back, and while Scott Johns has Adrian Sullivan more than [ably covering](https://web.archive.org/web/20050828012332/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=Single-CardStrategies) my old Single Card Strategy duties, I get to step into Aaron's shoes! I'll do my best to follow his excellent example.
+In the spirit of the "Picks and Tricks" column from the old *Duelist* magazines, Aaron Forsythe launched "[MagicTheGathering.Combos](https://web.archive.org/web/20050828052825/http://www.wizards.com/default.asp?x=mtgcom/fullarchive&amp)" (that's "Dot-Combos") late in 2002 as an irregular feature on this very website. If you're like me you were probably wondering if this feature had gone the way of the dodo with Aaron moving to a new job and likely busier than ever. Well, the good news is that the feature is back, and while Scott Johns has Adrian Sullivan more than [ably covering](/en/articles/singlecardstrategies) my old Single Card Strategy duties, I get to step into Aaron's shoes! I'll do my best to follow his excellent example.
 
 ![MagicTheGathering.Combos](https://i.ormos.uk/95/92/959204b3500e8c4d47ee906b818ce2db2293583ead342b9cc65f70f0ad37315d.jpg)
 

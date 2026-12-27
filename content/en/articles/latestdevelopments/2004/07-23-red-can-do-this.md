@@ -85,7 +85,7 @@ archive_source:
   sha256: a0bb6ef9d493a0f89d0c90519e27b230f7ef4fbaf82760f331a34b4dc79ebdaf
 render_recovery: []
 ---
-In the two-plus years that this fine website has been up and running, [Latest Developments](https://web.archive.org/web/20040723000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LatestDevelopments) has discussed many different and interesting red cards and abilities. Here is a list of some of the better ones; reading them will give you a good overview of how **Magic** developers think about red.
+In the two-plus years that this fine website has been up and running, [Latest Developments](/en/articles/latestdevelopments) has discussed many different and interesting red cards and abilities. Here is a list of some of the better ones; reading them will give you a good overview of how **Magic** developers think about red.
 
 *   [*Torment's* Temporary Insanity and how red inherited "temporary stealing" from blue](/en/articles/latestdevelopments/2002/04-26-of-polls-and-pies)
 *   [Goblin Sharpshooter, one of Richard Garfield's better recent creations](/en/articles/latestdevelopments/2002/10-11-goblins-with-guns)

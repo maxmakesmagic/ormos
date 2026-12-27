@@ -86,8 +86,8 @@ As the O-Kagachi raged against Konda, who was protected only by the power of the
 #### Cardlists
 
 *   [Sortable Spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
-*   [Spoiler List (txt)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/SaviorsOfKamigawa_en.txt)
-*   [Checklist (txt)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/saviorsofkamigawa_checklist_en.txt)
+*   [Spoiler List (txt)](https://media.ormos.uk/73/47/734745f72cf1036eb2bc8c9078f295c8408b4e69a6591b046e66a763c227c452.txt)
+*   [Checklist (txt)](https://media.ormos.uk/e2/3c/e23cbc6f6fe6c37aa9e2326b12fb76add6ff0bd949e2b53a1b1735993b94c571.txt)
 
 #### FAQs
 
@@ -110,4 +110,4 @@ Amid the complicated maneuvers of the fox people, the moon folk, and the Daimyo 
 
 Himself.
 
-[Download a sample chapter](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/sok/SOK_sample_chapter.pdf) (110k - pdf)
+[Download a sample chapter](https://media.ormos.uk/2f/98/2f982c3bb3ca561e50e9055d2990e7cb09d58831ee6e7ea903b555f136ba0567.pdf) (110k - pdf)

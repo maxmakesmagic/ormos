@@ -61,7 +61,7 @@ archive_source:
   sha256: 8fd5a6b6ee1ffe8e6c946f918677e39da8a99f5e6fee3ce38415c8d68373a68c
 render_recovery: []
 ---
-The goal of [The Lexicon](https://web.archive.org/web/20040329000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Groffskithur](https://web.archive.org/web/20040329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groffskithur)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Darksteel* cards.
+The goal of [The Lexicon](/en/articles/thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "[Groffskithur](https://web.archive.org/web/20040329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groffskithur)") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Darksteel* cards.
 
 ![Chimeric Egg](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chimeric+Egg)
 
