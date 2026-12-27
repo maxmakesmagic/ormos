@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from dataclasses import replace
 from html import escape, unescape
 from typing import TYPE_CHECKING
 from urllib.parse import parse_qs, urlencode, urlsplit
@@ -66,6 +67,14 @@ def test_archive_build_routes_known_missing_links(tmp_path: Path) -> None:
         f"![Original image]({_MISSING})\n",
     )
     output = tmp_path / "site"
+    with pytest.raises(ValueError) as error:
+        ArchiveBuilder(
+            tmp_path / "source", data, output, 1, require_direct_downloads=True
+        ).build()
+    assert str(error.value) == (
+        f"{_ARTICLE}: replace {_RECOVERED}#t=4 with {_TARGET}#t=4 in Markdown"
+    )
+    assert not output.exists()
     ArchiveBuilder(tmp_path / "source", data, output, 1).build()
 
     article = site_file(output, _ARTICLE).read_text()
@@ -90,6 +99,39 @@ def test_archive_build_routes_known_missing_links(tmp_path: Path) -> None:
     assert "Fblthp took a wrong turn." in page
     assert 'src="/assets/media-not-found.js"' in page
     assert (output / "assets" / "media-not-found.js").is_file()
+
+
+def test_require_direct_downloads_keeps_video_pages_and_citations() -> None:
+    """Only a file lookup needs an edit, even if the final link opens a video page."""
+    url = f"{_WAYBACK}{_RECOVERED}%20"
+    video = "/videos/final"
+    gatherer = "https://gatherer.wizards.com/default.asp?output=textchecklist"
+    links = MediaLinks(
+        frozenset({_MISSING}),
+        {
+            ("wizards.com", "/sideboard/match.zip", ""): _TARGET,
+            ("wizards.com", "/ambiguous.zip", ""): None,
+            ("wizards.com", "/rules.pdf", ""): _LIVE_TARGET,
+        },
+        gatherer={gatherer: _TARGET},
+        video_pages={"final": {_TARGET: video}},
+        require_direct_downloads=True,
+    )
+    with pytest.raises(ValueError) as error:
+        links.rewrite(render_body(f"[Watch]({url})"), page=_ARTICLE, article_id="final")
+    assert str(error.value) == f"{_ARTICLE}: replace {url} with {_TARGET} in Markdown"
+    body = render_body(
+        f"[Watch]({_TARGET}) [Download]({_TARGET}) [Skip]({_TARGET}#t=8) "
+        f"[Source]({url}) [Card list]({gatherer}) "
+        "[Other](http://wizards.com/ambiguous.zip) [Rules](http://wizards.com/rules.pdf)"
+    )
+    html = links.rewrite(body, page=_ARTICLE, article_id="final", citations=(url,))
+    assert f'href="{video}">Watch' in html
+    assert f'href="{_TARGET}">Download' in html
+    assert f'href="{_TARGET}#t=8">Skip' in html
+    assert f'href="{url}">Source' in html
+    assert f'href="{_LIVE_TARGET}">Rules' in html
+    assert 'href="http://wizards.com/ambiguous.zip"' in html
 
 
 def test_empty_deck_downloads(tmp_path: Path) -> None:
@@ -242,6 +284,10 @@ def test_wallpaper_links_only_use_reviewed_downloads(tmp_path: Path) -> None:
     )
     links = MediaLinks.read(tmp_path)
     preview = f'<img src="{source}" alt="Wallpaper">'
+    strict = replace(links, require_direct_downloads=True)
+    assert strict.rewrite(preview) == preview
+    with pytest.raises(ValueError, match=re.escape(target)):
+        strict.rewrite(f'<a href="{_WAYBACK}{source}">{preview}</a>', page="/sets/test")
     for url in (source, _WAYBACK + source):
         assert links.rewrite(f'<a href="{url}">{preview}</a>') == (
             f'<a href="{target}">{preview}</a>'
