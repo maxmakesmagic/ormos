@@ -82,9 +82,9 @@ It's time for another installment of **From the Library of Leng**! This was a se
 
 **Previous Installments:** 
 
-*   [Baron Sengir](https://web.archive.org/web/20101021000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/61&page=3)
-*   [Autumn Willow](https://web.archive.org/web/20101021000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/61&page=2)
-*   [Lord of Tresserhorn](https://web.archive.org/web/20101021000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/61&page=4)
+*   [Baron Sengir](/en/articles/feature/2009/10-19-from-the-library-of-leng)
+*   [Autumn Willow](/en/articles/feature/2009/10-19-from-the-library-of-leng-3)
+*   [Lord of Tresserhorn](/en/articles/feature/2009/10-19-from-the-library-of-leng-5)
 
 Now, from *Duelist* No. 14 in December 1996, the Library of Leng presents [Serra Angel](https://web.archive.org/web/20101021000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel).
 

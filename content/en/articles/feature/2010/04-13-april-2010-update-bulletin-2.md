@@ -550,8 +550,8 @@ Various rules within the rulebook cover sources and/or controllers of things. Th
 **Glossary: Range of Influence**  
  This entry was misalphabetized; it's been moved.
 
-*   [Introduction](https://web.archive.org/web/20100413000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/86b&page=1)
-*   [Functional Oracle Changes](https://web.archive.org/web/20100413000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/86b&page=2)
+*   [Introduction](/en/articles/feature/2010/04-13-april-2010-update-bulletin)
+*   [Functional Oracle Changes](/en/articles/feature/2010/04-13-april-2010-update-bulletin-3)
 *   [Übertemplating Oracle Changes](https://web.archive.org/web/20100413000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/86b&page=3)
-*   [Other Nonfunctional Oracle Changes](https://web.archive.org/web/20100413000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/86b&page=4)
+*   [Other Nonfunctional Oracle Changes](/en/articles/feature/2010/04-13-april-2010-update-bulletin-4)
 *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20100413000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/86b&page=5)

@@ -519,8 +519,8 @@ The rest of the 600 section (from the old section 606 through the old section 61
 A new definition was added for:  
  General
 
-*   [Introduction](https://web.archive.org/web/20090930000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/58a&page=1)
-*   [Vanguard Cards](https://web.archive.org/web/20090930000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/58a&page=2)
-*   [Functional Oracle Changes](https://web.archive.org/web/20090930000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/58a&page=3)
-*   [Nonfunctional Oracle Changes](https://web.archive.org/web/20090930000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/58a&page=4)
-*   [Comprehensive Rulebook Changes](https://web.archive.org/web/20090930000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/58a&page=5)
+*   [Introduction](/en/articles/feature/2009/09-30-late-september-2009-update-bulletin)
+*   [Vanguard Cards](/en/articles/feature/2009/09-30-late-september-2009-update-bulletin-3)
+*   [Functional Oracle Changes](/en/articles/feature/2009/09-30-late-september-2009-update-bulletin-6)
+*   [Nonfunctional Oracle Changes](/en/articles/feature/2009/09-30-late-september-2009-update-bulletin-4)
+*   [Comprehensive Rulebook Changes](/en/articles/feature/2009/09-30-late-september-2009-update-bulletin-5)

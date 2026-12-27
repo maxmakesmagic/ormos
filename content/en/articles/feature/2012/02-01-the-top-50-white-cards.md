@@ -61,7 +61,7 @@ archive_source:
   sha256: 5bd19e4efc959ef23421ce7c5a18026e57fa847dce78ad7c33f517c64a2935d7
 render_recovery: []
 ---
-Hello, everyone! Long time no read. I know many of you have missed me (and some have thrown parties at my absence), but here I am again, fresh for 2003. And what better topic to lead off the first [Uncommon Knowledge](https://web.archive.org/web/20120201000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=uncommonknowledge) column of the new year than the top fifty white cards of all time?
+Hello, everyone! Long time no read. I know many of you have missed me (and some have thrown parties at my absence), but here I am again, fresh for 2003. And what better topic to lead off the first [Uncommon Knowledge](/en/articles/uncommonknowledge) column of the new year than the top fifty white cards of all time?
 
 Of course, I've had some practice making lists of white cards.
 

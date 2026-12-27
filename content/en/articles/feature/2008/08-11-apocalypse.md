@@ -72,7 +72,7 @@ The *Apocalypse* expansion includes randomly inserted foil-finished premium card
 *   **Volvers --** Two enemy color kickers each.
 *   **Sanctuaries --** Bonus enchantments for enemy color decks.
 
-For more info, check out the [*Apocalypse* Prerelease Kit](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/products/apocalypsePRIntro)
+For more info, check out the [*Apocalypse* Prerelease Kit](/sets/apocalypse/minisite/prerelease)
 
 ### Novel
 
@@ -138,12 +138,12 @@ After all, knowledge is power. Miss out and rest in pieces.
 
 ### Exclusive *Apocalypse* Desktop Images
 
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse1_thumb.jpg) [1024x768](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse1_1024x768.bmp)
-    [800x600](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse1_800x600.bmp)
-    [640x480](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse1_640x480.bmp)
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse2_thumb.jpg) [1024x768](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse2_1024x768.bmp)
-    [800x600](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse2_800x600.bmp)
-    [640x480](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse2_640x480.bmp)
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse3_thumb.jpg) [1024x768](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse3_1024x768.bmp)
-    [800x600](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse3_800x600.bmp)
-    [640x480](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/apocalypse/apocalypse3_640x480.bmp)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse1_thumb.jpg) [1024x768](https://i.ormos.uk/79/22/7922fe467e59b84dff86cb28dd1952200b06c7a667a9f851b6f366d3cc0a44a3.bmp)
+    [800x600](https://i.ormos.uk/12/c1/12c131321d4c555e9697f8fe80f52594255ca36535b76227e4b6be5046c5357d.bmp)
+    [640x480](https://i.ormos.uk/81/53/8153536304f5083258145936acc788204f1a2f9894d2702dbec1e8cad3685b4b.bmp)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse2_thumb.jpg) [1024x768](https://i.ormos.uk/70/f2/70f29506ea17b020adf0d8f800ab4393207e10675a58e58cb8747ecd3c52a2a2.bmp)
+    [800x600](https://i.ormos.uk/63/19/63199bc59503b9c8f6c89e75693c5de91ee2866a3fc8a76bf54d983674185ba4.bmp)
+    [640x480](https://i.ormos.uk/ad/43/ad436b3608b83e44f574d53e23a0097b2128850bb7205d5e241cc224e5c17df4.bmp)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/apocalypse/apocalypse3_thumb.jpg) [1024x768](https://i.ormos.uk/0d/46/0d4657ba19f8112e6ac15910d4bd5435412db25b13c09e84b019fedda6a4bec2.bmp)
+    [800x600](https://i.ormos.uk/a7/cc/a7cc31a36ec2f0f25eb1a24855840eda61ddb1c696badbdf068da7d645925fe7.bmp)
+    [640x480](https://i.ormos.uk/10/f1/10f1064cceac66c527275d4ccec26c99695db1fff8be61757e46a9ca1bfd3ed0.bmp)

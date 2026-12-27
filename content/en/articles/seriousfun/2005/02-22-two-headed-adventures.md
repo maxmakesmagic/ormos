@@ -79,7 +79,7 @@ render_recovery: []
 ---
 ## Alongi explores the "2HG" format
 
-A few weeks ago, the dastardly [Jay Moldenhauer-Salazar](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=jaymoldenhauer-salazar) got me hooked on ***Magic** Online*. I have lost much sleep to this habit since then, and plan on retaliating someday by putting slugs in his bedtime slippers.
+A few weeks ago, the dastardly [Jay Moldenhauer-Salazar](/en/authors/jaymoldenhausersalazar) got me hooked on ***Magic** Online*. I have lost much sleep to this habit since then, and plan on retaliating someday by putting slugs in his bedtime slippers.
 
 ![](https://i.ormos.uk/65/36/6536fe062e4dc420095cfd48434beae31b6778f59ef990384d5f7b4e9b6c1b77.jpg)*A guilty look if ever we've seen one…* 
 

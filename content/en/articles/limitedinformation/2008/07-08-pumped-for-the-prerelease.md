@@ -222,7 +222,7 @@ What mattered was that I got to play **Magic**.
 
 All of my opponents were very nice, and respectful of me, which was a really big deal for a kid who was playing, for reals this time, in his first ever tournament.
 
-Over the next month or so I spent as much time as I could at Neutral Ground, New York, watching people play, listening to people talk, and generally immersing myself in Magic as much as I could. Once I figured I had a pretty good idea about what was going on in the game, I went up to the Neutral Ground store counter and handed (then owner) [Brian David-Marshall](https://web.archive.org/web/20080501171811/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=BrianDavid-Marshall) my chicken-scratch-written blue-white control deck and $150 (which was, obviously, a ton of money for me at the time) and I was ready to play whenever I wanted to.
+Over the next month or so I spent as much time as I could at Neutral Ground, New York, watching people play, listening to people talk, and generally immersing myself in Magic as much as I could. Once I figured I had a pretty good idea about what was going on in the game, I went up to the Neutral Ground store counter and handed (then owner) [Brian David-Marshall](/en/authors/briandavidmarshall) my chicken-scratch-written blue-white control deck and $150 (which was, obviously, a ton of money for me at the time) and I was ready to play whenever I wanted to.
 
 While I don't think it would have been possible to keep me away from **Magic** after my first exposure to it, I think that it would have taken me much longer to get into the game if I hadn't had such a good time at the *Invasion* Prerelease.
 

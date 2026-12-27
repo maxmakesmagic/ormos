@@ -262,7 +262,7 @@ The first art vote this week features sketches from Ralph Horsley and Terese Nie
 
 <table><tbody><tr><td><a href="https://i.ormos.uk/fc/8a/fc8aa3aeab8ccf5e4f7ee97d6b7e9f7ce0b8531a49d49836c0cb6f9afb7cfaf6.jpg"><img src="https://i.ormos.uk/1e/b2/1eb232e1cc4a0724a23e5f97288f8999da46b9a8faa96100b6ff3c40c255d02d.jpg"></a><br><i>Sketch A</i></td>&#10;<td><a href="https://i.ormos.uk/5a/f4/5af40acada45a992394e9d27837e5f8c3be2ae03d86e2cc70fa1a782e5cbdb2f.jpg"><img src="https://i.ormos.uk/2d/09/2d09bd79d8f80ca53a92b36e0fa52ac603955bef3ae00772703727e90c61297a.jpg"></a><br><i>Sketch B</i></td>&#10;</tr>&#10;</tbody></table>
 
-The second art vote this week turns out to be the battle of the Wizards employees. For Might of Oaks, will it be [Matt Cavotta of Taste The Magic](https://web.archive.org/web/20080212043637/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=TastetheMagic) fame, or will you opt for [**Magic's** new Art Director](/en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis) Jeremy Jarvis? Click here to reveal their sketches!
+The second art vote this week turns out to be the battle of the Wizards employees. For Might of Oaks, will it be [Matt Cavotta of Taste The Magic](/en/articles/tastethemagic) fame, or will you opt for [**Magic's** new Art Director](/en/articles/arcana/2006/05-31-magic-dossier-jeremy-jarvis) Jeremy Jarvis? Click here to reveal their sketches!
 
 *Click each image for a larger version.*
 

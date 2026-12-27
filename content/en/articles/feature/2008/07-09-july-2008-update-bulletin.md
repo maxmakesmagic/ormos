@@ -90,8 +90,8 @@ I'd like to quote adeyke, who posted this explanation in the message boards for 
 
 I can't say it any better than that, so I won't. I'll be checking this Update Bulletin's message board too, so feel free to post any suggestions you have there.
 
-[Oracle changes](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=2)  
-[Comprehensive Rules changes](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=3)
+[Oracle changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-2)  
+[Comprehensive Rules changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-3)
 
 Mark
 
@@ -708,8 +708,8 @@ The printed text of the final ability was "destroy Worms of the Earth." Somewher
  If a land would come into play, instead it doesn't.  
  At the beginning of each upkeep, any player may sacrifice two lands or pay 5 life. If a player does either, destroy Worms of the Earth.
 
-[Back to Intro](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=1)  
-[Comprehensive Rules changes](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=3)
+[Back to Intro](/en/articles/feature/2008/07-09-july-2008-update-bulletin-4)  
+[Comprehensive Rules changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-3)
 
 ### Comprehensive Rules Changes
 
@@ -826,5 +826,5 @@ In addition, many other rules were modified due to this new section:
 **X**  
  This entry is being edited, expanded, and clarified. This came about because cards like [Spoils of War](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spoils+of+War) and [Bargaining Table](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bargaining+Table) weren't adequately covered here. They will be now. While I was working on this section, it got other changes (new section breaks, better word choice).
 
-[Back to Intro](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=1)  
-[Oracle changes](https://web.archive.org/web/20080709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=2)
+[Back to Intro](/en/articles/feature/2008/07-09-july-2008-update-bulletin-4)  
+[Oracle changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-2)

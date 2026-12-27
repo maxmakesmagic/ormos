@@ -372,7 +372,7 @@ Another possibility is that it's around the end of the calendar year. **Magicthe
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"First off, for those that aren't aware, when I put together the [Cards of the Day](https://web.archive.org/web/20050901000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=CardoftheDay) I often do them in five-card cycles so that each card shown that week has some common thread with the other four. I've never been sure how many people actually play the game of trying to find the connection, but it's an amusing thing to put together and helps Mark Rosewater and me narrow the enormous field of **Magic** cards down to something manageable each week.
+"First off, for those that aren't aware, when I put together the [Cards of the Day](/en/articles/cardoftheday) I often do them in five-card cycles so that each card shown that week has some common thread with the other four. I've never been sure how many people actually play the game of trying to find the connection, but it's an amusing thing to put together and helps Mark Rosewater and me narrow the enormous field of **Magic** cards down to something manageable each week.
 
 "How those cards connect varies pretty wildly (though card name is often a good place to start), and while some tend to be trivially easy once you know to look for them (such as how Arcane Week only features Arcane spells), others can be a lot more challenging. (A good place to start, however, is always to check if there was a theme week on the site at the time, or if we were previewing a new set.)
 

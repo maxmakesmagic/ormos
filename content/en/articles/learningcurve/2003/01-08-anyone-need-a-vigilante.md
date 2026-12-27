@@ -74,7 +74,7 @@ render_recovery: []
 *“I’m getting… better.”*  
  —Jeff Goldblum as Seth Brundle in *The Fly*
 
-Welcome to my first stab at my new weekly column, Learning Curve. You may have read my less frequent column, [Deconstructing Famous Decks](https://web.archive.org/web/20030108000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=deconstructingfamousdecks), over the course of the previous year. In that column I would look at a successful tournament deck from he past and attempt to modify it with the current card pool. I received a substantial amount of email with each column with a common thread. Almost all of the letters boiled down to, “How do I get better?” A question that I have been asking myself as I have attempted to qualify for an individual Pro Tour over the past year.
+Welcome to my first stab at my new weekly column, Learning Curve. You may have read my less frequent column, [Deconstructing Famous Decks](/en/articles/deconstructing-famous-decks), over the course of the previous year. In that column I would look at a successful tournament deck from he past and attempt to modify it with the current card pool. I received a substantial amount of email with each column with a common thread. Almost all of the letters boiled down to, “How do I get better?” A question that I have been asking myself as I have attempted to qualify for an individual Pro Tour over the past year.
 
 What I hope to accomplish in this column is to take what I've learned over my many years of playing the game and try to break it down, explaining some elementary (and not so elementary) concepts that will allow you to improve your game as well.
 

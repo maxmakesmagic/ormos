@@ -958,7 +958,7 @@ Ah, here we go! Ahem.
 16.  You may play Stinkweed Imp as your 40th card and realize that he's actually pretty darn good and could fit right into a constructed Dredge deck.
 17.  I dare you.
 18.  INSOMNIAC MADNESS! “Nix tix” for 2x flights that start between 10pm and 5am PST.
-19.  You're a disciple of the Limited Gospel according to [brother Wills](https://web.archive.org/web/20070907151730/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=ScottWills) and feel ready to draft [Selesnya, Boros](/en/articles/limitedinformation/2005/10-04-exploring-ravnica), [Golgari, or Dimir](/en/articles/limitedinformation/2005/10-11-exploring-ravnica-part-ii) guild decks!
+19.  You're a disciple of the Limited Gospel according to [brother Wills](/en/authors/scottwills) and feel ready to draft [Selesnya, Boros](/en/articles/limitedinformation/2005/10-04-exploring-ravnica), [Golgari, or Dimir](/en/articles/limitedinformation/2005/10-11-exploring-ravnica-part-ii) guild decks!
 20.  INSOMNIAC MADNESS! 2 tix for 4x flights that start between 10pm and 5am PST (normal cost is 5 tix).
 21.  Impact the online economy! The more packs are cracked, the larger number of individual cards will be out there. The higher the supply, the lower the prices. This was the part you slept through in Economics 101.
 22.  Play in the Release Event Championship, make top 64 and win RAV packs! You almost can't lose!

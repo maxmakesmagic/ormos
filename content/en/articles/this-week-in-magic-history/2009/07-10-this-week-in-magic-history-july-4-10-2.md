@@ -70,7 +70,7 @@ This Top 8 had two Norwegians: Sigurd Eskeland and Nicolai Herzog. Both were vet
 
 <table><thead><tr><th> </th>&#10;			<th> </th>&#10;			<th> </th>&#10;		</tr></thead><tbody><tr><td>1. <b>Nicolai Herzog</b> (Norway)</td>&#10;			<td>$15,000</td>&#10;		</tr><tr><td>2. <b>Pierre Malherbaud</b> (France)</td>&#10;			<td>$7,500</td>&#10;		</tr><tr><td>3. <b>Jussi Salovaara</b> (Finland)</td>&#10;			<td>$5,500</td>&#10;		</tr><tr><td>4. <b>Sigurd Eskeland</b> (Norway)</td>&#10;			<td>$4,500</td>&#10;		</tr><tr><td>5. <b>Gabriel Nassif</b> (France)</td>&#10;			<td>$3,000</td>&#10;		</tr><tr><td>6. <b>Stuart Wright</b> (England)</td>&#10;			<td>$2,500</td>&#10;		</tr><tr><td>7. <b>Thomas Shaw</b> (France)</td>&#10;			<td>$2,000</td>&#10;		</tr><tr><td>8. <b>Borut Todorovic</b> (Slovenia)</td>&#10;			<td>$1,500</td>&#10;		</tr></tbody></table>
 
-(Click [here](https://web.archive.org/web/20090710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/euro03/standfin) for complete final standings)
+(Click [here](/it/events/2003/euro03/2003-european-championship-final-standings) for complete final standings)
 
  
 

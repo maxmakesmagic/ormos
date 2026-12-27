@@ -91,7 +91,7 @@ We'll start, as we always should, with some rules.
 
 Before you read any further, go to the [comprehensive rules](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer) and reference the section on Two-Headed Giant. Print it out. (It's only a couple pages long.) Read it.
 
-You didn't do it, did you? You completely ignored me. That's okay – but realize I won't be answering any rules questions on this format via email. The answers you seek are either in those comprehensive rules, the [floor rules for Two-Headed Giant and Two-Headed Giant FAQ](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/doccenter/home), or they're in the [Saturday rules column](https://web.archive.org/web/20050815000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=SaturdaySchool), or they're (gasp) in Mark Gottlieb's head. Seriously – that's not a joke. Some rulings are *literally in his head*. Go ahead – ask his head. It'll tell you – I speak truth.
+You didn't do it, did you? You completely ignored me. That's okay – but realize I won't be answering any rules questions on this format via email. The answers you seek are either in those comprehensive rules, the [floor rules for Two-Headed Giant and Two-Headed Giant FAQ](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/doccenter/home), or they're in the [Saturday rules column](/en/articles/saturdayschool), or they're (gasp) in Mark Gottlieb's head. Seriously – that's not a joke. Some rulings are *literally in his head*. Go ahead – ask his head. It'll tell you – I speak truth.
 
 That said, I'll be happy to point out the five places where I think most players are likely to trip up the first time they try this cool new format.
 
@@ -185,7 +185,7 @@ Our play group tested this format a couple of months ago. After two games, I hea
 
 *   "Combo decks (e.g., [Mindslaver](https://web.archive.org/web/20050815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) and [Bringer of the White Dawn](https://web.archive.org/web/20050815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+White+Dawn)) will dominate this format."
 
-Folks, I've got exactly two minutes here where I am the authoritative player on this newly sanctioned format. At two minutes and one second, [Zvi](https://web.archive.org/web/20050815000000/http://archive.wizards.com/default.asp?x=mtgcom/authorarchive&author=ZviMowshowitz) will reanalyze everything and come up with a brilliant unified theory, at which point the entire Pro player field will adopt it, blow past me, and make me obsolete once again. So while I have the floor, can I make this simple point:
+Folks, I've got exactly two minutes here where I am the authoritative player on this newly sanctioned format. At two minutes and one second, [Zvi](/en/authors/zvimowshowitz) will reanalyze everything and come up with a brilliant unified theory, at which point the entire Pro player field will adopt it, blow past me, and make me obsolete once again. So while I have the floor, can I make this simple point:
 
 *This "challenge" for Two-Headed Giant is a non-issue.* If you hear someone boldly advance a theory of what will "dominate", ignore it.
 

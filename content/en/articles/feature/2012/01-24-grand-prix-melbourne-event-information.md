@@ -129,7 +129,7 @@ The main tournament at Grand Prix Melbourne is open to **Magic** players of all 
 
 Players must have a signed Indemnity and publicity waiver to participate in this event. Minors must have a parent or guardian’s signature on this form. Waivers will be collected during registration.
 
-*   [Deed of Release and Indemnity (PDF)](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/events/gpmel12/Deed_of_Release_and_Indemnity.pdf)
+*   [Deed of Release and Indemnity (PDF)](https://media.ormos.uk/c0/1a/c01a9945f4ee496ee1d409de115d8505d58bbe6035f145eddbd746fe9b552e7a.pdf)
 *   [Deed of Release and Indemnity for Minors (PDF)](https://web.archive.org/web/20120124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/events/gpmel12/Deed_of_Release_and%20Indemnity_for_Minors.pdf)
 
 **Tournament Format**  

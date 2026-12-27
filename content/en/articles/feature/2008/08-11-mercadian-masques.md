@@ -72,7 +72,7 @@ For the first time ever, the *Mercadian Masques* expansion includes randomly ins
 
 When **Mercenary** and **Rebel** cards hit the table, you can search through your deck for others every turn. Can you say "uninvited guests"? And the new **Spellshapers** toss the four-card limit out the window—transform any card in your hand into the spell you need.
 
-Also, check out our [Game Features Guide](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/products/mmgamefeatures) for a description of game mechanics found in *Mercadian Masques*. 
+Also, check out our [Game Features Guide](/sets/mercadian-masques/features) for a description of game mechanics found in *Mercadian Masques*. 
 
 ### Theme Decks
 
@@ -100,12 +100,12 @@ Featuring 350 all-new, black-bordered cards, the *Mercadian Masques* set is sold
 
 #### Cardlists
 
-*   [*Mercadian Masque* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/MM_Spoiler.txt)
-*   [*Mercadian Masque* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mm_checklist.txt)  
+*   [*Mercadian Masque* Spoiler List](https://media.ormos.uk/14/5b/145b32e0f602875d6c77ebb20320a9cb71ef4e9c462b991d7cf1afe3ead5001e.txt)
+*   [*Mercadian Masque* Checklist](https://media.ormos.uk/a8/ce/a8ce1cc16298a0dfe8a745b0e71c06bdefcc9262fc20314bbf545f89f48482ba.txt)  
 
-*   [DE *Mercadian Masque* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mm_de_checklist.txt)
-*   [IT *Mercadian Masque* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mm_it_checklist.txt)
-*   [PT *Mercadian Masque* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mm_pt_checklist.txt)
-*   [SP *Mercadian Masque* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mm_sp_checklist.txt)
+*   [DE *Mercadian Masque* Checklist](https://media.ormos.uk/6a/16/6a16af8ef1d4d3f07fd07ab6551a61bee4fcbf5a3a1108ea41c1f78465dc8697.txt)
+*   [IT *Mercadian Masque* Checklist](https://media.ormos.uk/8e/a4/8ea4d1a426366b617dc73438999a1fe8996da50f58dd534edb4c01ebde5f3afc.txt)
+*   [PT *Mercadian Masque* Checklist](https://media.ormos.uk/6a/12/6a12db630f83cd1eaeec56a0272582b81e539b895deccb8763fd70e095bf1191.txt)
+*   [SP *Mercadian Masque* Checklist](https://media.ormos.uk/3a/1a/3a1ab981769a32181c2648fe5128ac1f717584ce343a544c4d0d058b79b62762.txt)
 
 (For the Mercadian Masque FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)

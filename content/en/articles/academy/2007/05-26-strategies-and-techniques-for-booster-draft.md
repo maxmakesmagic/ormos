@@ -227,7 +227,7 @@ Which strategies and techniques do you regularly apply in your own drafts?
 
 [Randy Buehler – Booster Draft Primer](https://web.archive.org/web/20070526000000/http://archive.wizards.com/sideboard/article.asp?x=sb20010223c)
 
-[Quentin Martin – Limited Information](https://web.archive.org/web/20070526000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=LimitedInformation)
+[Quentin Martin – Limited Information](/en/articles/limitedinformation)
 
 Thanks for reading. See you next week!
 

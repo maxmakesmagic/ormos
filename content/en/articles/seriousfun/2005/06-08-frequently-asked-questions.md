@@ -189,7 +189,7 @@ Except for Rosewater. He's a jerk.
 
 **9) When will you write about (Topic X)?**
 
-[](https://web.archive.org/web/20050608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=SeriousFun)First, be sure to check the [Serious Fun archives](https://web.archive.org/web/20050608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=SeriousFun). Often, I've written about it recently and you won't have to wait for me to revisit it.
+[](https://web.archive.org/web/20050608000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=SeriousFun)First, be sure to check the [Serious Fun archives](/en/articles/seriousfun). Often, I've written about it recently and you won't have to wait for me to revisit it.
 
 Second, check my [featured writer archive](http://www.starcitygames.com/php/news/archive.php?Article=Anthony+Alongi) at starcitygames.com. They maintain my old Casual Fridays articles, and often readers can find what they're looking for there.
 

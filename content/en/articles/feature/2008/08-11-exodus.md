@@ -73,8 +73,8 @@ Join the crew of the Weatherlight as we explore the last journey of the *Rath Cy
 
 #### Cardlists
 
-*   [*Exodus* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Exodus.txt)
-*   [*Exodusa* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Exodus_Checklist.txt)  
+*   [*Exodus* Spoiler List](https://media.ormos.uk/f8/a4/f8a4d68fae309c77f626b00b01463413f0f08c5b3d0c1ec04578c5a29974d06f.txt)
+*   [*Exodusa* Checklist](https://media.ormos.uk/db/32/db328d13d3822ef7f85fc48cdbe3abca8a2f636bdcdb17bda5ec4610e9890035.txt)  
 
 *   [FR *Exodus* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Exodus_French.html)
 *   [IT *Exodus* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Exodus_Italian.html)

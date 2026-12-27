@@ -144,7 +144,7 @@ Anyway, in the book, Jesse Schell defines numerous game design–related terms. 
 
 The answer is the unknown. Surprises are things that are unexpected. Curiosity is a desire to learn about things you don't know about. Problem-solving is finding solutions that you are unaware of when you begin. At its crux, gaming is about discovery of the unknown. As luck would have it, **Magic** is all about discovery of the unknown. How does this all tie back into randomness? Because games at every level from the macro to the micro need to have some unknown built into them.
 
-But wait, not every game has randomness in it. How about a game like chess? That's an excellent question and brings up a cool aside I'm more than happy to talk about, but that aside is a bit tangential to today's topic, so here's what I'm going to do. I'm going to put that aside in its own mini-article, which you can find [here](https://web.archive.org/web/20091221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/70&page=2). If you're interested take a peek. If not, you don't need to read it to get the crux of today's column.
+But wait, not every game has randomness in it. How about a game like chess? That's an excellent question and brings up a cool aside I'm more than happy to talk about, but that aside is a bit tangential to today's topic, so here's what I'm going to do. I'm going to put that aside in its own mini-article, which you can find [here](/en/articles/makingmagic/2009/12-21-kind-acts-of-randomness-3). If you're interested take a peek. If not, you don't need to read it to get the crux of today's column.
 
 ### Flip of the Coin
 

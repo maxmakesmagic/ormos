@@ -101,7 +101,7 @@ render_recovery:
 ---
 * * *
 
-The goal of [The Lexicon](https://web.archive.org/web/20080428021843/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Tyrranax") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards. 
+The goal of [The Lexicon](/en/articles/thelexicon) is to teach players the meanings of some of the more obscure words we use in card names. While many of the offbeat names (like "Tyrranax") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from *Fifth Dawn* cards. 
 
 * * *
 

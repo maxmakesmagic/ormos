@@ -386,7 +386,7 @@ Here are a couple of cool things about[Stone Rain](https://web.archive.org/web/2
 
 ### March 2, 2006
 
-[![The Gathering Dark](https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg)](https://web.archive.org/web/20060301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=products/magicnovel/213570000)
+[![The Gathering Dark](https://i.ormos.uk/4a/cf/4acfbc339d99831bce123fc2e4c6c8dfb599544ce6d0771ebd3a8c63b144f39c.jpg)](/sets/coldsnap/book)
 
 **Q:** "I love the idea of *Coldsnap*, but I'm confused about how the books are going to work. *The Gathering Dark* was already portrayed as the first *Ice Age* book. Are you going to break the trilogy pattern for the first time with *Coldsnap*?"  
  --Tom  

@@ -71,5 +71,5 @@ render_recovery:
 
 You locate a small trail leading through the woods. It seems familiar, and you pick up speed as you head down the trail. But suddenly the trees begin to look strange to you—is this the right way? Now you're not so sure.
 
-[Continue on.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=5)  
- [Head back the way you came.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=6)
+[Continue on.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-5)  
+ [Head back the way you came.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-37)

@@ -200,7 +200,7 @@ For complete information about Grand Prix byes and their corresponding competiti
 
 ### Public Events
 
-In addition to the main event, there will be **Magic** tournaments in a variety of formats running from Friday to Sunday. More Information on public events can be [found here (PDF)](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/images/daily/events/gpgnt12/publicevents.pdf).
+In addition to the main event, there will be **Magic** tournaments in a variety of formats running from Friday to Sunday. More Information on public events can be [found here (PDF)](https://media.ormos.uk/e2/83/e2832b0ef57d41281005f34923727b52a651eb956e4ef14c308d327769499a45.pdf).
 
 * * *
 

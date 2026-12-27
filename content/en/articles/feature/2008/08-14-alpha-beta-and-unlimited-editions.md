@@ -63,8 +63,8 @@ render_recovery: []
 ---
 #### Cardlists
 
-*   [*Alpha, Beta, Unlimited Editions* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Alpha-Beta-Unlm.txt)
-*   [*Alpha, Beta, Unlimited Editions* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Alpha_Beta_Unl_Checklist.txt)
+*   [*Alpha, Beta, Unlimited Editions* Spoiler List](https://media.ormos.uk/ff/48/ff485168a65e96f39056a1f690ddc05a47cc299b9b75444d372976245557398e.txt)
+*   [*Alpha, Beta, Unlimited Editions* Checklist](https://media.ormos.uk/32/a2/32a2b077fc39e738869fcc114e4f83b48109576d22898bf7691ead0cca6afc0b.txt)
 
 Premiered at Origins '93 in July of that year, **Magic: The Gathering** was first released to the general public on August 5, 1993. The "Alpha" set consisted of 295 cards. After the Alpha print run of 2.6 million cards, some corrections were made and the remaining 7.3 million cards were released as the "Beta" set (302 cards).
 

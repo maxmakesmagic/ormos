@@ -75,4 +75,4 @@ Um, I'm putting the fiction back in it… flavor o' *Shadowmoor* style!
 
 Click [here](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-19) to get started.
 
-Click [here](https://web.archive.org/web/20080618000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/db41a&page=41) to read the Letter of the Week
+Click [here](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-24) to read the Letter of the Week

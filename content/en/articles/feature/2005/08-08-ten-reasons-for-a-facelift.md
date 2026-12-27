@@ -119,7 +119,7 @@ Why did we redesign? Let me guess: you had finally learned where everything was 
 
 9.   **We redesigned to improve the *Magic Online* page.**
 
-     The [***Magic** Online*](https://web.archive.org/web/20050808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline) page has also been upgraded. Not only is it wider (meaning that you no longer have to scroll down) but it's got more information on it! We've added a fourth slot for articles, which should mean that current announcements will always be easily available right on the front page, and there's a link to the [Into the Aether archive](https://web.archive.org/web/20050808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=IntoTheAether) so you can easily browse through previous announcements and information by Bennie Smith and Into the Aether Author Emeritus Jay Moldenhauer-Salazar (before he switched columns).
+     The [***Magic** Online*](https://web.archive.org/web/20050808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline) page has also been upgraded. Not only is it wider (meaning that you no longer have to scroll down) but it's got more information on it! We've added a fourth slot for articles, which should mean that current announcements will always be easily available right on the front page, and there's a link to the [Into the Aether archive](/en/articles/intotheaether) so you can easily browse through previous announcements and information by Bennie Smith and Into the Aether Author Emeritus Jay Moldenhauer-Salazar (before he switched columns).
 
 10.  **We redesigned to make everything prettier.**
 

@@ -94,7 +94,7 @@ And, just because I want to amuse you longtime players who already know a good c
 Before I get started, a few caveats:
 
 *   Lists like these are highly contentious. I can already hear the “How could you possibly forget *HOOSHENMOOFER!?!*” posts on the Message Boards or people decrying me as a moron. Part of the fun of lists is to argue who got snubbed and who didn't deserve such recognition. Have fun on the Boards, but try to remember the spirit of this article and not get carried away.
-*   Remember that I'm talking about Constructed decks, not Limited. Card evaluations for Sealed Deck and Draft are obviously different animals entirely and the purview of [Scott Wills](https://web.archive.org/web/20050509000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=ScottWills).
+*   Remember that I'm talking about Constructed decks, not Limited. Card evaluations for Sealed Deck and Draft are obviously different animals entirely and the purview of [Scott Wills](/en/authors/scottwills).
 *   In fact, let's agree that I'm talking about Standard decks. Why? Because a) most of what I've been playing recently (thanks to your poll votes, by the way) has been Standard, so it's the format I currently know best, b) it's not feasible for me to cover what's good in *Kamigawa* Block Constructed versus Vintage versus Prismatic versus Multiplayer, and c) most new players are going to concern themselves with Standard before any other format.
 
 With these caveats out of the way, let's first look at the cream of the *Kamigawa* commons crop...
@@ -211,7 +211,7 @@ Now let's turn the list upside-down...
 
 Just as important as identifying the cards you should gravitate towards is identifying the cards you should actively avoid. In every set, **Magic** R&D tosses in a few cards infected with Noob Cooties. They call them “skill testers,” cards that might seem good but that really have no place in Constructed decks. I'm not saying that you *can't* use these cards in decks, only that you shouldn't. 
 
-Keep in mind who's delivering this message, by the way. I'm the [House of Cards](https://web.archive.org/web/20050509000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=houseofcards) pioneer, the guy who loves to take underappreciated cards and bend decks to their meager wills. I love the challenge when someone calls a card useless. I firmly believe that any card--*any* card--is useful in the right context. 
+Keep in mind who's delivering this message, by the way. I'm the [House of Cards](/en/articles/houseofcards) pioneer, the guy who loves to take underappreciated cards and bend decks to their meager wills. I love the challenge when someone calls a card useless. I firmly believe that any card--*any* card--is useful in the right context. 
 
 The difference is that experienced deckbuilders can have fun building decks around bad cards, but in our heart of hearts we know they're bad cards. If you are new to the deckbuilding arena and trying to make a deck to compete with your friends, make sure you steer clear of the Sucky Six. 
 

@@ -643,7 +643,7 @@ Finally, damage marked on a permanent isn't automatically cleared when that perm
 **807.6a**  
  This rule in the Emperor section gives more details about how to set up a game with more than two teams and/or more than three players on each team.
 
-*   [Introduction](https://web.archive.org/web/20090708000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/46a&page=1)
-*   [Sweeping Card Changes](https://web.archive.org/web/20090708000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/46a&page=2)
-*   [Specific Card Changes](https://web.archive.org/web/20090708000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/46a&page=3)
-*   [Rule Changes](https://web.archive.org/web/20090708000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/46a&page=4)
+*   [Introduction](/en/articles/feature/2009/07-08-july-2009-update-bulletin)
+*   [Sweeping Card Changes](/en/articles/feature/2009/07-08-july-2009-update-bulletin-4)
+*   [Specific Card Changes](/en/articles/feature/2009/07-08-july-2009-update-bulletin-2)
+*   [Rule Changes](/en/articles/feature/2009/07-08-july-2009-update-bulletin-3)

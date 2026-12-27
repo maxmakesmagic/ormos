@@ -117,7 +117,7 @@ To learn more, go to the [Time Spiral book product page.](https://web.archive.or
 
 #### Downloadable Rules Primers
 
-*   [English Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/default.asp?x=magic/rules/tsp "Click to view 'EN.doc'.")
+*   [English Rules Primer](/sets/time-spiral/primer "Click to view 'EN.doc'.")
 *   [Japanese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/JA%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Japanese Rules'.")
 *   [French Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/FR%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'French Rules'.")
 *   [Italian Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/IT%20MTGTSP%20primer%20A%20081806.rtf "Click to view 'Italian Rules'.")

@@ -90,9 +90,9 @@ I have to start this week's column with a little announcement. This will be the 
 
 In short, I just don't have the same number of free hours in a week any more to both write the column and play enough **Magic** to be at least fairly competent at it. I can only really do one or the other and there's no way on earth I want to see the quality of the articles decline significantly. With that in mind, I think you, the readers, deserve someone with more time to commit, and who may also bring an entirely fresh perspective on things.
 
-There's an [archive](https://web.archive.org/web/20051115000000/http://archive.wizards.com/default.asp?x=mtgcom/authorarchive&author=ScottWills) of eighty or so articles that I'm leaving behind covering many different topics from mulligans to team-sealed, and from signalling to card evaluation. I'm proud of those, and many of the articles I've written should hopefully stand the test of time and still be useful in the future.
+There's an [archive](/en/authors/scottwills) of eighty or so articles that I'm leaving behind covering many different topics from mulligans to team-sealed, and from signalling to card evaluation. I'm proud of those, and many of the articles I've written should hopefully stand the test of time and still be useful in the future.
 
-You'll still have something new to read next week. Our esteemed editor has asked [Matt Vienneau](https://web.archive.org/web/20051115000000/http://archive.wizards.com/default.asp?x=mtgcom/authorarchive&author=MatthewVienneau) to fill in to the end of the year and Matt has already written some great limited articles for the site so I hope you all look forward to that.
+You'll still have something new to read next week. Our esteemed editor has asked [Matt Vienneau](/en/authors/matthewvienneau) to fill in to the end of the year and Matt has already written some great limited articles for the site so I hope you all look forward to that.
 
 With that out of the way I still have today's final column to give you. The draft walk-throughs are always popular and that seemed to me a good way to finish things off, so let's crack open the first *Ravnica* pack.
 

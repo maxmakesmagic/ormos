@@ -1756,7 +1756,7 @@ Note, creature removal is quite poor against this deck. Most of the deck's creat
 
 Kyle's deck is just so darn *different*; plus, with wizardcycling, it has a kind of Silver Bullet theme that allows him to get creature defense, countermagic, or even hand disruption... Definitely worth watching.
 
-Check out [Brian David-Marshall](https://web.archive.org/web/20080501171811/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=BrianDavid-Marshall)'s [interviews](/en/articles/theweekthatwas/2008/04-18-we-are-the-city-champions) with these and other City Championships winners to see what they had to say about these decks and the unique elements in each.
+Check out [Brian David-Marshall](/en/authors/briandavidmarshall)'s [interviews](/en/articles/theweekthatwas/2008/04-18-we-are-the-city-champions) with these and other City Championships winners to see what they had to say about these decks and the unique elements in each.
 
 ### Part III: A Sample of the Best of the Rest
 

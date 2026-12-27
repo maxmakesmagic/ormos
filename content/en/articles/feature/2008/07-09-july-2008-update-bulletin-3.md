@@ -353,5 +353,5 @@ In addition, many other rules were modified due to this new section:
 **X**  
  This entry is being edited, expanded, and clarified. This came about because cards like Spoils of War and Bargaining Table weren't adequately covered here. They will be now. While I was working on this section, it got other changes (new section breaks, better word choice).
 
-[Back to Intro](https://web.archive.org/web/20080709000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=1)  
+[Back to Intro](/en/articles/feature/2008/07-09-july-2008-update-bulletin-4)  
  [Oracle changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-2)

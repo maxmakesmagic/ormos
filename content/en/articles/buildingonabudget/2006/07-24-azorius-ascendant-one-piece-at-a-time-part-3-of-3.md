@@ -89,7 +89,7 @@ Welcome back to my little corner on MTG.com I call Building on a Budget. Actuall
 
 If wishes were fishes, my breath would smell like Merfolk sushi.
 
-This is the last installment of the U/W Azorius Ascendant theme deck evolution, with an eye on the control tip. You can find the previous installments by [clicking on my archives here](https://web.archive.org/web/20060724000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=BuildingOnABudget). To sum up, we started with an unfocused theme deck, you voted that I should turn it into a control deck, and I've changed the deck over the past couple of weeks. Now, it focuses on board control, card advantage, and the big finisher.
+This is the last installment of the U/W Azorius Ascendant theme deck evolution, with an eye on the control tip. You can find the previous installments by [clicking on my archives here](/en/articles/buildingonabudget). To sum up, we started with an unfocused theme deck, you voted that I should turn it into a control deck, and I've changed the deck over the past couple of weeks. Now, it focuses on board control, card advantage, and the big finisher.
 
 We left off last week with this deck:
 

@@ -97,7 +97,7 @@ render_recovery:
 ---
 * * *
 
-Selecting Eighth Edition is coming to a close. (Haven't been following along? Review the Selecting Eighth Edition archive [here](https://web.archive.org/web/20041226203910/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SelectingEighthEdition).) We have two steps left… choosing the last three flavor text winners, and then voting on basic land art from a veritable slew of options.
+Selecting Eighth Edition is coming to a close. (Haven't been following along? Review the Selecting Eighth Edition archive [here](/en/articles/selecting8e).) We have two steps left… choosing the last three flavor text winners, and then voting on basic land art from a veritable slew of options.
 
 We'll be back next week to go over the land options, and to announce all the winning flavor texts. In the mean time, you can vote on which player-submitted flavor text you want to appear on three more cards.
 

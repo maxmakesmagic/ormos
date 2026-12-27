@@ -185,7 +185,7 @@ Also, just as with Rachel I had a chance to ask a few more questions...
 
 An ability like Ninjutsu on the other hand is something totally different. Being a level 3 judge I tend to get a lot of the oddball cards and bugfixes, ones where you have to stop and wonder if it is a bug or not. For example, I had a bug about the intervening “if” clause on [Gutwrencher Oni](https://web.archive.org/web/20050222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni). The bug report was written up well, and he quoted all the appropriate parts of the comprehensive rules. The only problem being that [Gutwrencher Oni](https://web.archive.org/web/20050222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gutwrencher+Oni) doesn't have an "intervening if clause" on it and so was acting correctly; the whole bug was invalid. It has an if clause, it's just not intervening - [Mark of the Oni](https://web.archive.org/web/20050222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mark+of+the+Oni) for instance has an intervening if clause.
 
-**IntoTheAether**: How many times a week do you read "[Into The Aether](https://web.archive.org/web/20050222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=IntotheAether)"? Ten? Twenty? A hundred?
+**IntoTheAether**: How many times a week do you read "[Into The Aether](/en/articles/intotheaether)"? Ten? Twenty? A hundred?
 
 **elf**: Is that an article online somewhere? The name sounds vaguely familiar. All kidding aside, I read it every week as it's posted. I also keep up with the [online forums](https://web.archive.org/web/20050222000000/http://boards1.wizards.com/forumdisplay.php?forumid=142) for ***Magic** Online* as well.
 

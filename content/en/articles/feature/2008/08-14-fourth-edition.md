@@ -63,8 +63,8 @@ render_recovery: []
 ---
 #### Cardlists
 
-*   [*Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_Edition.txt)
-*   [*Fourth Edition* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_Checklist.txt)
+*   [*Fourth Edition* Spoiler List](https://media.ormos.uk/12/8e/128ed04d8e27721c4b2e3203d26815d38bc24758a4005babf836385f81620496.txt)
+*   [*Fourth Edition* Checklist](https://media.ormos.uk/ea/1b/ea1bb7bf9d642afc4e128923704db8d1d15954dd4c2327d6712471a9d0a6a5d1.txt)
 *   [German *Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_German.html)
 *   [French *Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_French.html)
 *   [Italian *Fourth Edition* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Fourth_Italian.html)

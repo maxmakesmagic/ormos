@@ -185,13 +185,13 @@ Until then… "Ciao!"
     [Info](/en/articles/event-coverage/2010/11-27-grand-prix-florence-day-1-country-breakdown-green): Day 1 Green Country Breakdown
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20101128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpflo10/day1greenplayers): Day 1 Green Playerlist
+    [Info](/it/events/2010/gpflo10/grand-prix-florence-day-1-green-playerlist): Day 1 Green Playerlist
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/event-coverage/2010/11-27-grand-prix-florence-day-1-country-breakdown-blue): Day 1 Blue Country Breakdown
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20101128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpflo10/day1blueplayers): Day 1 Blue Playerlist
+    [Info](/it/events/2010/gpflo10/grand-prix-florence-day-1-blue-playerlist): Day 1 Blue Playerlist
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2010/10-04-grand-prixflorence-event-information): Fact Sheet

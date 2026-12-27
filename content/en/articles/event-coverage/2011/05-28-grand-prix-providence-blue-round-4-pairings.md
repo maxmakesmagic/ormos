@@ -135,11 +135,11 @@ Pairings
 
 Results
 
-[3](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resBlue3) [2](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resBlue2) [1](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resBlue1) 
+[3](/nl/events/2011/gppro11/grand-prix-providence-blue-round-3-results) [2](/nl/events/2011/gppro11/grand-prix-providence-blue-round-2-results) [1](/nl/events/2011/gppro11/grand-prix-providence-blue-round-1-results) 
 
 Standings
 
-[3](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standBlue3) [2](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standBlue2) [1](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standBlue1) 
+[3](/nl/events/2011/gppro11/grand-prix-providence-blue-round-3-standings) [2](/nl/events/2011/gppro11/grand-prix-providence-blue-round-2-standings) [1](/nl/events/2011/gppro11/grand-prix-providence-blue-round-1-standings) 
 
   
 

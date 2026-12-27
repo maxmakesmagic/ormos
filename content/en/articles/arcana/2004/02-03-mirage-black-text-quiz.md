@@ -58,7 +58,7 @@ render_recovery:
   reason: The link uses a JavaScript placeholder. The preview kept any visible label.
   occurrences: 5
 ---
-Today's **Magic** Arcana takes a trip in the way-back machine to the *Mirage* era of the color black. How many black cards can you name from their rules text alone? To make it a bit more challenging, we'll only provide you with the text boxes from the cards' *playtest* versions, so their wording may not represent exactly what ended up on the card. (To protect the cards' anonymity, any references to the card itself have been blurred out.) Happy guessing! (You may want to keep this [*Mirage* spoiler list](https://web.archive.org/web/20040203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Mirage.txt) handy!)
+Today's **Magic** Arcana takes a trip in the way-back machine to the *Mirage* era of the color black. How many black cards can you name from their rules text alone? To make it a bit more challenging, we'll only provide you with the text boxes from the cards' *playtest* versions, so their wording may not represent exactly what ended up on the card. (To protect the cards' anonymity, any references to the card itself have been blurred out.) Happy guessing! (You may want to keep this [*Mirage* spoiler list](https://media.ormos.uk/90/db/90dbd50f05d7e92caed8acb8bc1506d7ceab4bb620fea3a4ba5d8a509d7ba8fd.txt) handy!)
 
 *(Click each picture below to reveal the name of the card. If you have questions, ask at the [Magic message boards](https://web.archive.org/web/20040203000000/http://boards1.wizards.com/forumdisplay.php?s=&forumid=144).)*
 

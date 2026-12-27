@@ -273,7 +273,7 @@ I'm glad that changelings have so quickly turned around their reputation. And fo
 
 <figure class="card-frame"><a><img alt="Paperfin Rascal" src="https://i.ormos.uk/20/bb/20bbc375441ce80fed2d643d414533050b85d28157f491c57b4394a92a619169.jpg"></a></figure>
 
-When this mechanic was first designed (by Head Developer and [Latest Developments](https://web.archive.org/web/20080419105457/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=LatestDevelopments) columnist Devin Low), I was really worried about it because I felt it looked horrible, but Devin said that I had to play it. And so I did. And it was fun. But I knew down deep that this was a mechanic that wasn't going to produce many good first impressions (and by the way, I feel that sets should have some of those—it's way better than things that look awesome but aren't fun when you play them).
+When this mechanic was first designed (by Head Developer and [Latest Developments](/en/articles/latestdevelopments) columnist Devin Low), I was really worried about it because I felt it looked horrible, but Devin said that I had to play it. And so I did. And it was fun. But I knew down deep that this was a mechanic that wasn't going to produce many good first impressions (and by the way, I feel that sets should have some of those—it's way better than things that look awesome but aren't fun when you play them).
 
 I was correct. Out of the gate clash was probably the mechanic that got the most bad press. Here's the irony. The thing it was most attacked for was for "adding randomness to the game." Why is that ironic? Because it doesn't. In fact, the mechanic as a whole reduces randomness.
 

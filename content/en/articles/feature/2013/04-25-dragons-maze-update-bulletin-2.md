@@ -66,8 +66,8 @@ Because there's a new keyword in *Dragon's Maze*, fuse, there are new rules to m
 Let's get into it, shall we? Have fun!
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=3)
+> *   [Oracle Changes](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin-4)
 
  
 
@@ -245,9 +245,9 @@ When you set this scheme in motion, gain control of target creature an opponent 
 
 When you set this scheme in motion, gain control of target creature an opponent controls until end of turn. Untap that creature. It gets +3/+3 and gains trample and haste until end of turn.
 
-> *   [Introduction](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=1)
+> *   [Introduction](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin-3)
 > *   Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin-4)
 
  
 
@@ -297,6 +297,6 @@ This rule governs how effects that need to know how many poison counters a playe
 
 There are new entries for fuse and fused split spell.
 
-> *   [Introduction](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=1)
-> *   [Oracle Changes](https://web.archive.org/web/20130425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/244f&page=2)
+> *   [Introduction](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin-3)
+> *   [Oracle Changes](/en/articles/feature/2013/04-25-dragons-maze-update-bulletin)
 > *   Comprehensive Rulebook Changes

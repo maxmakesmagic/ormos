@@ -250,7 +250,7 @@ render_recovery:
 ---
 * * *
 
-Writing a weekly column is a pretty daunting task. Sometimes I like to think of my column as a hungry monster that I have to constantly feed (with words, hmm... a Lexivore). What always fascinates me is how from week to week I find inspiration from different sources. This week’s column was inspired by the article thread on someone else’s column. On July 4th, in [Latest Developments](https://web.archive.org/web/20080419105457/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=LatestDevelopments), Devin Low had a column entitled [When Mana Symbols Attack](/en/articles/latestdevelopments/2008/07-04-when-mana-symbols-attack), where he previewed *Eventide*‘s first chroma card, Light from Within. The seventh post in the thread was by Pegaweb (whose name might be familiar if you ever spent time reading the mammoth [Great Designer Search thread](http://forums.gleemax.com/showthread.php?t=690286m)—currently the longest thread on the **magicthegathering.com** response forums), which said the following:
+Writing a weekly column is a pretty daunting task. Sometimes I like to think of my column as a hungry monster that I have to constantly feed (with words, hmm... a Lexivore). What always fascinates me is how from week to week I find inspiration from different sources. This week’s column was inspired by the article thread on someone else’s column. On July 4th, in [Latest Developments](/en/articles/latestdevelopments), Devin Low had a column entitled [When Mana Symbols Attack](/en/articles/latestdevelopments/2008/07-04-when-mana-symbols-attack), where he previewed *Eventide*‘s first chroma card, Light from Within. The seventh post in the thread was by Pegaweb (whose name might be familiar if you ever spent time reading the mammoth [Great Designer Search thread](http://forums.gleemax.com/showthread.php?t=690286m)—currently the longest thread on the **magicthegathering.com** response forums), which said the following:
 
 > Chroma should not be keyworded.
 > 
@@ -359,7 +359,7 @@ Mark Rosewater
 
 ### Bonus Section: Mimic Week!
 
-Last week, all of the site’s authors were scrambled, and every article was attributed to a mysterious figure known only as [The Mimic](https://web.archive.org/web/20080824052707/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=TheMimic). (Click The Mimic’s name to read last week’s articles, if you missed them.)
+Last week, all of the site’s authors were scrambled, and every article was attributed to a mysterious figure known only as [The Mimic](/en/authors/the-mimic-2e90cacf). (Click The Mimic’s name to read last week’s articles, if you missed them.)
 
 Last week’s articles have all been updated with the answers in hidden text at the bottom, but if you want to know all the answers at once, click here.
 

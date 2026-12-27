@@ -73,13 +73,13 @@ Classic ushered in new rules changes for Magic. Here are links that pertain to t
 
 [Classic Edition Rules Changes](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/advanced/6e/6E_Letter.asp)
 
-[Bill Rose's Classic Edition Question and Answer List](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/advanced/6e/C6EFAQ.txt)
+[Bill Rose's Classic Edition Question and Answer List](https://media.ormos.uk/ce/c0/cec08a5d3ca66b8643d757ba102cbbf5fac13f587831570590d420fca3fcd2f2.txt)
 
 ### Cardlists
 
-*   [*Sixth Edition* Spoiler List](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/6ESpoiler.txt)
-*   [*Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/6EList.txt "Click to view 'Checklist'.")
-*   [*Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/6EList.txt "Click to view 'Checklist'.")
+*   [*Sixth Edition* Spoiler List](https://media.ormos.uk/7d/e7/7de72adc3f559ca24e59d32ac0f39497cce4138bf04dd7fcf499803231e79ecb.txt)
+*   [*Sixth Edition* Checklist](https://media.ormos.uk/0f/ef/0fef753fe47e87f2d6ed2440f6b7a90c9d00967b7f82919be2416006c4e7268f.txt "Click to view 'Checklist'.")
+*   [*Sixth Edition* Checklist](https://media.ormos.uk/0f/ef/0fef753fe47e87f2d6ed2440f6b7a90c9d00967b7f82919be2416006c4e7268f.txt "Click to view 'Checklist'.")
 *   [French *Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/FR6EList.html "Click to view 'Checklist'.")
 *   [German *Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/DE6EList.html "Click to view 'Checklist'.")
 *   [Italian *Sixth Edition* Checklist](https://web.archive.org/web/20080812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/IT6EList.html "Click to view 'Checklist'.")

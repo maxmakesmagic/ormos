@@ -2243,5 +2243,5 @@ The printed text of the final ability was "destroy Worms of the Earth." Somewher
  If a land would come into play, instead it doesn't.  
  At the beginning of each upkeep, any player may sacrifice two lands or pay 5 life. If a player does either, destroy Worms of the Earth.
 
-[Back to Intro](https://web.archive.org/web/20080709000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/465a&page=1)  
+[Back to Intro](/en/articles/feature/2008/07-09-july-2008-update-bulletin-4)  
  [Comprehensive Rules changes](/en/articles/feature/2008/07-09-july-2008-update-bulletin-3)

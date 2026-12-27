@@ -97,7 +97,7 @@ render_recovery:
 ---
 ### Flavor text voting - batch 1
 
-Now that our *Onslaught* previews are over, we can get back to the business at hand… Selecting *Eighth Edition*! (Haven't been following along? Review the Selecting *Eighth Edition* archive [here](https://web.archive.org/web/20031004190424/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=selectingeighthedition).)
+Now that our *Onslaught* previews are over, we can get back to the business at hand… Selecting *Eighth Edition*! (Haven't been following along? Review the Selecting *Eighth Edition* archive [here](/en/articles/selecting8e).)
 
 We have a couple of steps left. One is voting on the submitted flavor text for six cards, and the other is voting on which basic land art will appear in the set. This week we'll tackle half of the first part.
 

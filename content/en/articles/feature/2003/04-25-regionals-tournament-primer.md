@@ -133,6 +133,6 @@ In addition to the Sideboard there are a number of other resources. [Starcitygam
 
 If you have been thinking about playing tournament **Magic**, I urge you to dive into Regionals and see how many laps you can swim. Regardless of your outcome I hope you will share your stories and decks with me and I will try to incorporate them into a future column.
 
-As for future columns, I have storm brewing for next week on [Learning Curve](https://web.archive.org/web/20030425000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=LearningCurve) that I am sure you don’t want to miss.
+As for future columns, I have storm brewing for next week on [Learning Curve](/en/articles/learningcurve) that I am sure you don’t want to miss.
 
 *Brian may be reached at brian@fightlikeapes.com.*

@@ -87,7 +87,7 @@ This first round is going to be about *Journey into Nyx*.
 > **Fact #2:** An early version of the constellation mechanic was first tried out as the Azorius mechanic in *Return to Ravnica*.  
 > **Fact #3:** The design team tried to find a way to get [Lucent Liminid](https://web.archive.org/web/20140602000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lucent+Liminid) (the first enchantment creature from a futureshifted card in *Future Sight*) into the set on a token.
 
-Figure out which one is the lie. When you have your answer, [click here](https://web.archive.org/web/20140602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/302&page=2).
+Figure out which one is the lie. When you have your answer, [click here](/en/articles/makingmagic/2014/06-02-two-truths-and-a-lie-5).
 
 **LIE—Fact #1: The *Journey into Nyx* design team spent time trying to make an enchantment land.**
 
@@ -133,7 +133,7 @@ This second round is going to be about card designs from *Theros* block.
 > **Fact #2:** Although they didn't end up making it to print, we designed Hercules, Charybdis, and Scylla.  
 > **Fact #3:** Although they didn't end up making it to print, we designed Helen of Troy, Orpheus, and Jason of the Argonauts.
 
-Pick which one you think is the lie and then [click here](https://web.archive.org/web/20140602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/302&page=3).
+Pick which one you think is the lie and then [click here](/en/articles/makingmagic/2014/06-02-two-truths-and-a-lie).
 
 **TRUTH—Fact #1: Although they didn't end up making it to print, we designed Achilles, the Furies, and Wonder Woman.**
 
@@ -250,7 +250,7 @@ The third and final round today is going to be about some bigger picture issues 
 > **Fact #2:** The early plans for the conflict in the third set was not the denizens of the world versus the gods, but all of the inhabitants of the world, gods included, against their own dreams.  
 > **Fact #3:** The original pantheon of gods was not one- and two-color Gods but rather three-, four-, and five-color.
 
-Pick which one you think is the lie and then [click here](https://web.archive.org/web/20140602000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/302&page=4).
+Pick which one you think is the lie and then [click here](/en/articles/makingmagic/2014/06-02-two-truths-and-a-lie-2).
 
 **TRUTH—Fact #1: The world originally planned for the 2013–2014 block, before it became a Greek-mythology-inspired plane, was very similar to the one Ethan Fleischer designed that helped him win the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2).**
 

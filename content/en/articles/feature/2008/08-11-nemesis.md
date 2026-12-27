@@ -72,18 +72,18 @@ The *Nemesis* expansion includes randomly inserted foil-finished premium cards i
 
 Find out about the new Game Features in *Nemesis* and the *Mercadian Masques* block of expansions. 
 
-*   [New Game Features Guidew](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/products/nemesisfeatures)
+*   [New Game Features Guidew](/sets/nemesis/features)
 
 ### Cardlists & FAQs
 
 #### Cardlists
 
-*   [*Nemesis* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/nm_spoiler_en.txt)
-*   [*Nemesis* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/nm_checklist.txt)
+*   [*Nemesis* Spoiler List](https://media.ormos.uk/a0/9a/a09a28987ce16010fa1906c6f2e32c05633696cd5ccc8dcc62ff3a831cb70417.txt)
+*   [*Nemesis* Checklist](https://media.ormos.uk/3e/df/3edfb72a5788117e7cbdcaffe0054fa1e599c0dbdadab79a7e27811a796b4b8d.txt)
 
 #### Faqs
 
-*   [Prerelease FAQ](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/faq/nemesis)
+*   [Prerelease FAQ](/sets/nemesis/faq)
 
 (For the Nemesis FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 
 

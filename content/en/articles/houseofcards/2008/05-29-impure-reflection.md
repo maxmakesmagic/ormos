@@ -725,7 +725,7 @@ I'm not really evil, per se. Chris says I'm more of a pompous \[frakkin' zounds 
 
 Enough about me. Let's just get this over with. I only have a few hours before my San Antonio Spurs and Los Angeles Lakers square off in the NBA Western Conference Finals. Basketball doesn't get more "neutral-evil" than that. Poor Chris prefers the hapless Phoenix Suns. He says they're "Johnnier," whatever that's supposed to mean. I guess it means they lose all the time to better teams.
 
-So, how about that **Magic**, huh? Sorry to disappoint you all, but the truth is I don't play **Magic** and, in fact, I know very little about it. From what I've read of Chris's articles, being knowledgeable about the game is not a requirement for columnists. For some reason, even though I've never picked up a card, whatever it is that [Mark Rosewater](https://web.archive.org/web/20080514054942/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkRosewater) does makes me very angry!
+So, how about that **Magic**, huh? Sorry to disappoint you all, but the truth is I don't play **Magic** and, in fact, I know very little about it. From what I've read of Chris's articles, being knowledgeable about the game is not a requirement for columnists. For some reason, even though I've never picked up a card, whatever it is that [Mark Rosewater](/en/authors/markrosewater) does makes me very angry!
 
 ![Tarmogoyf is better than Eager Cadet?!](https://i.ormos.uk/06/4b/064b9a1fff77d2ecac5aedd3b0a82d597f6151a87ff23caa15c79e9866e8bf6b.jpg "Tarmogoyf is better than Eager Cadet?!")
 

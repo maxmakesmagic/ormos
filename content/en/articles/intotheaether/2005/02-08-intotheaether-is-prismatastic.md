@@ -1228,7 +1228,7 @@ For those unfamiliar with my earlier articles on Prismatic, the basic rules are:
 *   Decks usually use the Online Extended cardpool.
 *   Current [banned cards in Prismatic](https://web.archive.org/web/20050208000000/http://gatherer.wizards.com/default.asp?term=&fields=%7Cname%7Crules%7Ctype&format=Prismatic&color=banned&output=summary&sort=name&first=1): Buried Alive; Bribery; Eladamri's Call; Sterling Grove; Wild Research; Battle of Wits; Diabolic Tutor; Entomb; Insidious Dreams; Burning Wish; Cunning Wish; Living Wish; Quiet Speculation; Fabricate; Tooth and Nail; Skullclamp; Sundering Titan; Bringer of the Black Dawn; Gifts Ungiven.
 
-As I've said repeatedly, if you want to dive into Prismatic I highly recommend looking at [Doug Beyer's articles](https://web.archive.org/web/20051113045038/http://wizards.com/default.asp?x=mtgcom/authorarchive&amp;author=dougbeyer). Doug is the Prismatic King, and I think he spends more time thinking about the format than any other ***Magic** Online* player.
+As I've said repeatedly, if you want to dive into Prismatic I highly recommend looking at [Doug Beyer's articles](/en/authors/dougbeyer). Doug is the Prismatic King, and I think he spends more time thinking about the format than any other ***Magic** Online* player.
 
 Today I'm going to peek into the current world of Prismatic and talk through my new deck. In the future, expect me to regularly have these sorts of “quick hit” articles on formats I've previously covered.
 

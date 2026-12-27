@@ -861,7 +861,7 @@ Permission is fine, but use it sparingly. Any time you trade one for one with an
 
 When someone plays a bomb, be impressed. This helps convince other people to get rid of it or at least makes it seem more justified when you kill it off yourself.
 
-I promised one of my readers I'd make a cool tribal deck (and I have, although I suspect that Volver.dec is no match for soldiers or zombies), but my first entry into MTGO multiplayer had to be in Prismatic. 250 card decks, 20 card minimums in each color, what could be better? (For those not familiar with the Prismatic format, don't miss [the series of articles by Doug Beyer](https://web.archive.org/web/20060619163044/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=DougBeyer) on this site.) Here's what I played:
+I promised one of my readers I'd make a cool tribal deck (and I have, although I suspect that Volver.dec is no match for soldiers or zombies), but my first entry into MTGO multiplayer had to be in Prismatic. 250 card decks, 20 card minimums in each color, what could be better? (For those not familiar with the Prismatic format, don't miss [the series of articles by Doug Beyer](/en/authors/dougbeyer) on this site.) Here's what I played:
 
 <section class="archive-deck" data-deck>
 <a id="prismatic_multiplayer"></a><h2>Prismatic Multiplayer</h2>

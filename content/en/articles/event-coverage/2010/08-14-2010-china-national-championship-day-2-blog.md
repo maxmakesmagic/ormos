@@ -140,19 +140,19 @@ After 7 rounds of intense competition, Mai Jun Wei (pictured left) remains the o
 
 ## pairings, results, standings
 
-[12](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand12) 
+[12](/jav/events/2010/chnat10/round-12-standings) 
 
 Pairings
 
-[7](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair7) [6](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair6) [5](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair5) [4](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair4) [3](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair3) [2](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair2) [1](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/pair1)
+[7](/jav/events/2010/chnat10/round-7-pairings) [6](/jav/events/2010/chnat10/round-6-pairings) [5](/jav/events/2010/chnat10/round-5-pairings) [4](/jav/events/2010/chnat10/round-4-pairings) [3](/jav/events/2010/chnat10/round-3-pairings) [2](/jav/events/2010/chnat10/round-2-pairings) [1](/jav/events/2010/chnat10/round-1-pairings)
 
 Results
 
-[7](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res7) [6](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res6) [5](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res5) [4](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res4) [3](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res3) [2](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res2) [1](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/res1)
+[7](/jav/events/2010/chnat10/round-7-results) [6](/jav/events/2010/chnat10/round-6-results) [5](/jav/events/2010/chnat10/round-5-results) [4](/jav/events/2010/chnat10/round-4-results) [3](/jav/events/2010/chnat10/round-3-results) [2](/jav/events/2010/chnat10/round-2-results) [1](/jav/events/2010/chnat10/round-1-results)
 
 Standings
 
-[7](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand7) [6](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand6) [5](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand5) [4](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand4) [3](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand3) [2](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand2) [1](https://web.archive.org/web/20100814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/chnat10/stand1)
+[7](/jav/events/2010/chnat10/round-7-standings) [6](/jav/events/2010/chnat10/round-6-standings) [5](/jav/events/2010/chnat10/round-5-standings) [4](/jav/events/2010/chnat10/round-4-standings) [3](/jav/events/2010/chnat10/round-3-standings) [2](/jav/events/2010/chnat10/round-2-standings) [1](/jav/events/2010/chnat10/round-1-standings)
 
   
 

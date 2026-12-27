@@ -107,7 +107,7 @@ render_recovery:
 ---
 * * *
 
-Welcome to a Throwback Week edition of [The Lexicon](https://web.archive.org/web/20080428021843/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=thelexicon), in which you can learn the meanings of some of the more obscure words we use in the names of older cards. While many of the offbeat names (like "Tyrranax") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from cards printed in 1997 and before. 
+Welcome to a Throwback Week edition of [The Lexicon](/en/articles/thelexicon), in which you can learn the meanings of some of the more obscure words we use in the names of older cards. While many of the offbeat names (like "Tyrranax") are simply made up, we often dig around dictionaries for real little-used and archaic words for inspiration. Check out these Lexicon entries drawn from cards printed in 1997 and before. 
 
 * * *
 

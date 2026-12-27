@@ -50,7 +50,7 @@ After a quick, "What's up, kids?" from me upon arriving at the table, I get gree
 
 ![](https://i.ormos.uk/eb/87/eb872e769db6946d9b48839df64d7011bfda791fe625340eda47711c78ea7183.jpg)
 
-You guys know Quentin, also known as the incredibly descriptive yet ambiguous "Q." Q is the brain behind the most recent incarnation of **magicthegathering.com**'s column [Limited Information](https://web.archive.org/web/20071013000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LimitedInformation). Needless to say, Quentin is known more for his Limited chops than his Constructed prowess, but regardless of format, he can sling some cardboard.
+You guys know Quentin, also known as the incredibly descriptive yet ambiguous "Q." Q is the brain behind the most recent incarnation of **magicthegathering.com**'s column [Limited Information](/en/articles/limitedinformation). Needless to say, Quentin is known more for his Limited chops than his Constructed prowess, but regardless of format, he can sling some cardboard.
 
 His opponent, Melissa DeTora, comes from the New England **Magic** factory in the U.S. She's made the run to a few Pro Tours but is still chasing that elusive high-profile finish.
 

@@ -68,9 +68,9 @@ Between the publication of this article and the posting of the Comprehensive Rul
 My work is made possible thanks to the players and judges out there who send in suggestions for cards and rules that may need tweaking. Communicating with me is fairly easy, should you be so inclined. Drop me a message on the forums ([WotC\_MattT](https://web.archive.org/web/20110707000000/http://community.wizards.com/matt_t)), Twitter (@[TabakRules](http://twitter.com/#!/TabakRules)), or just reply to this article. Oracle and rules updates always spur some fascinating discussion, and I really appreciate hearing from you guys. Let's get to it. Enjoy!
 
 > *   Introduction
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=4)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-2)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-5)
 
 ### Functional Oracle Changes
 
@@ -134,8 +134,8 @@ In addition, I rearranged some words so they all use similar templates.
 
 > *   [Introduction](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=1)
 > *   Functional Oracle Changes
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=3)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=4)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-5)
 
 ### Nonfunctional Oracle Changes
 
@@ -243,9 +243,9 @@ In addition, I rearranged some words so they all use similar templates.
  These two cards were in ***Magic: The Gathering** Commander* decks, which inadvertently reversed their changes from [February](/en/articles/feature/2011/01-27-february-2011-update-bulletin-3). [Rise from the Grave](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+from+the+Grave) now returns a card "from" the graveyard, and [Skullclamp](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullclamp) uses "whenever" once again.
 
 > *   [Introduction](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=2)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-2)
 > *   Nonfunctional Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=4)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-5)
 
 **Planechase**  
  This change came about when we were looking at the ***Magic** 2012* "learn-to-play" insert that gets included in many of our products. It felt weird that the name of the variant, Planar **Magic**, didn't appear on the *Planechase* packaging at all. With Archenemy and Commander, the name of the format matched the name of the product, so we decided to do the same with Planechase. This change appears in many rules and cross-references.
@@ -271,6 +271,6 @@ Put in layman's terms, assigning combat damage is "do what you want; we'll check
  This rule dealt with cleaning up after a player leaves a multiplayer game. In order, all objects owned by that player leave the game, spells and abilities controlled by that player cease to exist, and effects which give the player control of any objects or players end. That middle part was intended to clean up objects not represented by cards: copies of spells, activated and triggered abilities, and the like. However, with [Commandeer](https://web.archive.org/web/20110707000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Commandeer), it was possible for a player to control a spell on the stack represented by a card that didn't leave the game. The rules then want to make that card cease to exist. Making cards you don't own cease to exist is not generally considered sporting behavior, especially if you try to use fire or a hacksaw or something. Switching the order of the last two parts of this rule cleans it up.
 
 > *   [Introduction](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=1)
-> *   [Functional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=2)
-> *   [Nonfunctional Oracle Changes](https://web.archive.org/web/20110707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/150b&page=3)
+> *   [Functional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin-2)
+> *   [Nonfunctional Oracle Changes](/en/articles/feature/2011/07-07-july-2011-update-bulletin)
 > *   Comprehensive Rulebook Changes

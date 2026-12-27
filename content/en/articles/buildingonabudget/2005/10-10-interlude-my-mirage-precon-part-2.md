@@ -493,7 +493,7 @@ Pretty much everyone on the Boards said that Charcoal Diamond should be in my de
 
 I received an e-mail from a reader by the handle Symbolism, who wrote, “what fits thematically is Charcoal Diamond. It provides crucial mana acceleration for a deck centered on getting a trio of creatures into play, and in terms of its aesthetic, it's as "spooky" as gems can be. There are all sorts of ways to work this in to the story of the theme. Not to mention, Charcoal Diamond fits the core mechanic of the deck.”
 
-Some strangely articulate fellow named [Scott Johns](https://web.archive.org/web/20080622165223/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=ScottJohns) agreed when he wrote to say: 
+Some strangely articulate fellow named [Scott Johns](/en/authors/scottjohns) agreed when he wrote to say: 
 
 > I thought you did a good job on this Jay, no major changes. 
 > 
@@ -719,7 +719,7 @@ drum roll...
 </div>
 </section>
 
-As for a name, well, unfortunately I can't hand the naming over to you. It turns out that since this deck is an “official” preconstructed deck, it gets named by folks inside of Wizards of the Coast. Somehow instead of this feeling like a bummer, it just makes me all the more happy that I was allowed to design the deck. Besides, word on the street is that [Mark Gottlieb](https://web.archive.org/web/20080615190209/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkGottlieb) is the madman coming up with the names.
+As for a name, well, unfortunately I can't hand the naming over to you. It turns out that since this deck is an “official” preconstructed deck, it gets named by folks inside of Wizards of the Coast. Somehow instead of this feeling like a bummer, it just makes me all the more happy that I was allowed to design the deck. Besides, word on the street is that [Mark Gottlieb](/en/authors/markgottlieb) is the madman coming up with the names.
 
 Next week will be another Interlude as we collectively await the online release of *Ravnica: City of Guilds*. If you're lucky, I might even throw in some more Black decks, since this column clearly avoids Swamps as often as possible.
 

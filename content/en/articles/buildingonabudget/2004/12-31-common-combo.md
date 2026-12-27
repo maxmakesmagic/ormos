@@ -314,7 +314,7 @@ I didn't always feel this strongly about combos. Once upon a time, the dreaded c
 
 ![](https://i.ormos.uk/65/36/6536fe062e4dc420095cfd48434beae31b6778f59ef990384d5f7b4e9b6c1b77.jpg)
 
-At any rate, Jay Moldenhauer-Salazar contacted me at some point and asked me about doing a “combo article” between us for combo week, combining [Into the Aether](https://web.archive.org/web/20070810031838/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=IntotheAether) and [Building on a Budget](https://web.archive.org/web/20050215143257/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=BuildingOnABudget). The idea was to have me build a deck, and then he would write [an article about playing it](/en/articles/intotheaether/2004/09-28-poor-intotheaether), followed by a strategy article on the deck in my column. I am always up for cool ideas, so I was on board. Then, to my horror, he asked me to build an all commons combo deck.
+At any rate, Jay Moldenhauer-Salazar contacted me at some point and asked me about doing a “combo article” between us for combo week, combining [Into the Aether](/en/articles/intotheaether) and [Building on a Budget](/en/articles/buildingonabudget). The idea was to have me build a deck, and then he would write [an article about playing it](/en/articles/intotheaether/2004/09-28-poor-intotheaether), followed by a strategy article on the deck in my column. I am always up for cool ideas, so I was on board. Then, to my horror, he asked me to build an all commons combo deck.
 
 Now, Budget decks I can do, but all common decks? That was a challenge. I had never even heard of anyone attempting such a feat. Some quick research got me nowhere, and I decided to grease my elbows and get into the fray. The best way to make a combo deck is to search the card lists for parts that make an engine. An engine is a combo-deck term that describes how you convert one resource into another. After you find a way to do that, you need to figure out how to profit on the transaction, thus netting you more stuff. Convert that stuff back at an equal rate via a second card, then run it back through the engine to get more! Rinse and repeat.
 
@@ -336,7 +336,7 @@ As long as you have enough land enchantments or have a big enough Rush of Knowle
 
 So what do you do then?
 
-Well, my friend, anything you want. I decided to go with Temporal Fissure, mostly as a nod to [Adrian Sullivan](https://web.archive.org/web/20041231000000/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=adriansullivan)'s love of the card. This will let you bounce every single one of your opponent's permanents while you play out 20+ power worth of creatures and win the next turn while they play their first land in the meantime.
+Well, my friend, anything you want. I decided to go with Temporal Fissure, mostly as a nod to [Adrian Sullivan](/en/authors/adriansullivan)'s love of the card. This will let you bounce every single one of your opponent's permanents while you play out 20+ power worth of creatures and win the next turn while they play their first land in the meantime.
 
 What you ask? How am I playing all of these creature in my combo deck, and how am I drawing 7 cards off a Rush of Knowledge? The answer to both of these questions lies in the following two cards:
 

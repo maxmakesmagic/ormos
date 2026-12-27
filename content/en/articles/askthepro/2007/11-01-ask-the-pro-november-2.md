@@ -142,7 +142,7 @@ Fifth on the lifetime Pro Points list, Raphaël began his Pro Tour career back a
 
 Send your question, along with your name and location, via this email form. Answers will be posted every Tuesday, Thursday, and Saturday. 
 
-Note: This feature isn't intended for rules-related questions. For those questions, try our [Saturday School archive](https://web.archive.org/web/20071016101738/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SaturdaySchool), the [Rules Q&A message board](https://web.archive.org/web/20071101000000/http://boards1.wizards.com/forumdisplay.php?f=154), or visit irc.efnet #mtgjudge.
+Note: This feature isn't intended for rules-related questions. For those questions, try our [Saturday School archive](/en/articles/saturdayschool), the [Rules Q&A message board](https://web.archive.org/web/20071101000000/http://boards1.wizards.com/forumdisplay.php?f=154), or visit irc.efnet #mtgjudge.
 
 *(Editor's note: While Raphael is globe-trotting this month leading up to the World Championships in December, there may be some interruption to his normal Tuesday-Thursday-Saturday update schedule. Rather than answer individual questions, he'll be giving updates from the road about his tournament success, travel stories, and the new parts of the world he's seeing.)*
 

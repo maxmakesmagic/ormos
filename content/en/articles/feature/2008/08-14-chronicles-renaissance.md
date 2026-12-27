@@ -65,8 +65,8 @@ render_recovery: []
 
 ### Cardlists
 
-*   [Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Chronicles.txt)
-*   [Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Chronicles_Checklist.txt)
+*   [Spoiler List](https://media.ormos.uk/62/bd/62bd754e92c9a3bd3f2c26741abd72aa89efe588093ca5d8f81fbac9b9eb9160.txt)
+*   [Checklist](https://media.ormos.uk/50/14/5014fe4528c81c3b01a4644370f50f6f05a757c249f5d48ac0262b22d10ff6b7.txt)
 
 C***hronicles***
 

@@ -63,8 +63,8 @@ render_recovery: []
 ---
 #### Cardlists
 
-*   [*Unglued* Spoiler List](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Unglued_Spoiler.txt)
-*   [*Unglued* Checklist](https://web.archive.org/web/20080814000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Unglued_Checklist.txt)
+*   [*Unglued* Spoiler List](https://media.ormos.uk/29/a4/29a47d7f008958d1fa7d8b8f4c8c9c41dab3885d8c8e864fd513791df706f298.txt)
+*   [*Unglued* Checklist](https://media.ormos.uk/11/85/1185b4b8d8bc978729c96aee5b3186fb0eefdf86af6d7f3a8e536eee4022cb1f.txt)
 
 S**erious Fun for Eggspert Players!**
 

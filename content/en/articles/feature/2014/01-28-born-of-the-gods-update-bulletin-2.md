@@ -84,5 +84,5 @@ By the time you read this, the [Release Notes](https://web.archive.org/web/20140
 If you notice a rule or card whose wording you think merits attention, there are several ways to let me and the rest of the rules team know. You can respond to this article down below or mention it in the forums (particularly the Rules Theory and Templating forum). If you're interested in interacting with me personally, you can do so on Twitter ([@TabakRules](https://twitter.com/@TabakRules)) or tumblr ([tabakrules.tumblr.com](http://tabakrules.tumblr.com/)). Most of the changes you read about are started by players and judges just like you, for which I am eternally grateful. I'd hate to have to hunt everything down myself. Enjoy!
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/284b&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20140128000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/284b&page=3)
+> *   [Oracle Changes](/en/articles/feature/2014/01-28-born-of-the-gods-update-bulletin)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2014/01-28-born-of-the-gods-update-bulletin-3)

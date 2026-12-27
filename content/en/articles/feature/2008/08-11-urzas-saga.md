@@ -73,8 +73,8 @@ Discover the secrets of Urza's return with the [*Urza's Saga* Storybook](https:/
 
 #### Cardlists
 
-*   [*Urza's Saga* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Urzas_Saga.txt)
-*   [*Urza's Saga* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Urzas_Saga_Checklist.txt)  
+*   [*Urza's Saga* Spoiler List](https://media.ormos.uk/07/77/077710e1e0819d1b0d82a9441712c697b0f2f96b11a4bffcda3eef3c82fb9339.txt)
+*   [*Urza's Saga* Checklist](https://media.ormos.uk/48/32/48329bda6b5b2fd0d6014f3c15198ca0241cbebd25cbcdb746cbafd80fc1959f.txt)  
 
 *   [FR *Urza's Saga* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/UZ_French.html)
 *   [DE *Urza's Saga* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/UZ_German.html)

@@ -101,7 +101,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Day 2 Playerlist](https://web.archive.org/web/20081127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gptai08/playerlist9)
+*   [Day 2 Playerlist](/jav/events/2008/gptai08/day-2-playerlist)
 
     *by Event Coverage Staff*
 

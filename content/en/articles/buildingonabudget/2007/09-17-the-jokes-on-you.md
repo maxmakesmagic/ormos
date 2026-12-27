@@ -403,4 +403,4 @@ Fine. All right folks, we're going to come back to this deck in a month or so. I
 
 *Stop talking like I am not here. BoaB knows that the readers have eye sockets with the requisite vitreous humor to engage me.* 
 
-Fine, fine. I'll see you next week with my first foray into Extended in quite some time, with an update to a deck that was made by none other than **magicthegathering.com**'s [Brian David-Marshall](https://web.archive.org/web/20070917000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=BrianDavid-Marshall). See you in seven!
+Fine, fine. I'll see you next week with my first foray into Extended in quite some time, with an update to a deck that was made by none other than **magicthegathering.com**'s [Brian David-Marshall](/en/authors/briandavidmarshall). See you in seven!

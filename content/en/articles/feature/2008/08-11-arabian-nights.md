@@ -87,11 +87,11 @@ Mark Rosewater details all of the set's groundbreaking cards in [this article](/
 
 #### Cardlists
 
-*   [*Arabian Nights* Sortable Card List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/default.asp?x=magic/cardlist/arabiannights)
-*   [*Arabian Nights* Spoiler List](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Arabian_Nights.txt)
-*   [*Arabian Nights* Checklist](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/Arabian_Nights_Checklist.txt)
-*   [*Arabian Nights* Oracle (.txt)](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/ORAN05-20-02.txt)
-*   [*Arabian Nights* Oracle (.doc)](https://web.archive.org/web/20080811000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/ORAN05-20-02.doc)
+*   [*Arabian Nights* Sortable Card List](/sets/arabian-nights/spoiler)
+*   [*Arabian Nights* Spoiler List](https://media.ormos.uk/f4/d2/f4d251f01399f3d23bca654b5b3d6cb7e2eea8f6f4e357c10a323a45f9aa80d0.txt)
+*   [*Arabian Nights* Checklist](https://media.ormos.uk/93/ab/93ab7d7da193899e099ab3b484b60842538cd5088d8a064bf47a68db3eeba0b3.txt)
+*   [*Arabian Nights* Oracle (.txt)](https://media.ormos.uk/3a/c9/3ac9c15eadfe9b88918e347751f74f4c4b35ed08b89186cf69b2ba5bc27d0c2f.txt)
+*   [*Arabian Nights* Oracle (.doc)](https://media.ormos.uk/df/f7/dff7644b0bc4bd70ee1c24a19e80c25812b386243003998276544455929d0555.doc)
 
 T**his is where it all began.**
 

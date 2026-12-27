@@ -94,7 +94,7 @@ For the first half of this article, we'll be discussing the ninja of *Betrayers*
 
 ### Surprise! It's A Spider
 
-For a more full discussion of what I mean by "spider" cards, see [my archives](https://web.archive.org/web/20050201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=AnthonyAlongi), particularly the [Hall of Fame](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500) [articles from](/en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three) [last autumn](https://web.archive.org/web/20050201000000/http://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-hall-part-three-three-2004-10-05-0). In brief, spider cards are useful in multiplayer because they bait opponents to gain you some sort of unexpected advantage.
+For a more full discussion of what I mean by "spider" cards, see [my archives](/en/authors/anthonyalongi), particularly the [Hall of Fame](/en/articles/seriousfun/2004/09-21-alongis-fabulous-500) [articles from](/en/articles/seriousfun/2004/09-28-multiplayer-hall-part-two-of-three) [last autumn](https://web.archive.org/web/20050201000000/http://magic.wizards.com/en/articles/archive/serious-fun/multiplayer-hall-part-three-three-2004-10-05-0). In brief, spider cards are useful in multiplayer because they bait opponents to gain you some sort of unexpected advantage.
 
 I normally think of card advantage when I think of good multiplayer "spider" cards (e.g., [Spinal Embrace](https://web.archive.org/web/20050201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spinal+Embrace)). But ninjas have forced me to broaden what spiders can do, for two reasons:
 

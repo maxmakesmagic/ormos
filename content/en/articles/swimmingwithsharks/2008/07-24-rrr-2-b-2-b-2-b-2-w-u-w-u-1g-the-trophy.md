@@ -663,7 +663,7 @@ On the edge of your vision, they lurk. Behind your house or in a local park at n
 
 Ok, real-life swans might not be quite as dangerous and powerful as that (in most neighborhoods). In **Magic**, however, Swans can be among the most explosive avians around. Specifically: Swans of Bryn Argoll. This past weekend Aaron Nicastri put the *Shadowmoor* Bird Spirits to good use, winning one of the first of a series of Standard-format Nationals events unfolding this summer: the 2008 Australian National Championships.
 
-Last week, [Swimming with Sharks](https://web.archive.org/web/20080512024234/http://www.wizards.com/default.asp?x=mtgcom/columnarchive&column=SwimmingWithSharks) explored the decks of the evolving Block Constructed PTQ format, so this week yours truly is going to explore this National-Championship-winning Standard concoction with Swans of Bryn Argoll. Don’t worry—you’ll still find this week’s Top 8 Block Constructed PTQ counts at the end of the article.
+Last week, [Swimming with Sharks](/en/articles/swimmingwithsharks) explored the decks of the evolving Block Constructed PTQ format, so this week yours truly is going to explore this National-Championship-winning Standard concoction with Swans of Bryn Argoll. Don’t worry—you’ll still find this week’s Top 8 Block Constructed PTQ counts at the end of the article.
 
 <figure class="card-frame"><a><img alt="Swans of Bryn Argoll" src="https://i.ormos.uk/3a/06/3a06f01ef8ef1c08ad617d97bf7acc5f2758a1e94004ac918dfc1898a53d4bb2.jpg"></a></figure>
 

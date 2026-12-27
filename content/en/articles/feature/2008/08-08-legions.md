@@ -114,13 +114,13 @@ The *Legions* set welcomes 145 new cards, featuring an abundance of new mechanic
 
 #### Cardlists
 
-*   [*Legions* Sortable Spoiler](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/le_spoiler_en.txt)
-*   [*Legions* Checklist](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/le_checklist_en.txt)
+*   [*Legions* Sortable Spoiler](https://media.ormos.uk/d2/c2/d2c29306ef48149510ec1acb2891c891600a65a96050ac91eb4a540a6c5abd54.txt)
+*   [*Legions* Checklist](https://media.ormos.uk/0c/ca/0cca9555dbbe243f0ef00a89ba52553ef1a8b5280cd003ddbdff51999a20a36d.txt)
 *   [*Legions* Spoiler Lis](/en/articles/card-checklists/2003/01-27-legions)
 
 #### Faqs
 
 *   [Online FAQ](/en/articles/faq/2003/02-03-legions-frequently-asked-questions)
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/products/Legions_FAQ.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/8b/d0/8bd03e102f1b0a953f93a2397ac9797c8fa3587e97a61ef63bec749d827bd405.rtf)
 
 (For the Legions FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)

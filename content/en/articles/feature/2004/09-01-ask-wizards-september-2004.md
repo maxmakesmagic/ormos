@@ -237,7 +237,7 @@ Clearly, the most powerful of all these cards is [Wild Mongrel](https://web.arch
 
 **A:** From **John Carter**, **Magic** Rules Manager:
 
-"Mike, the long version is coming later this week with the FAQ and in [Saturday School](https://web.archive.org/web/20040901000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=SaturdaySchool), but the short versions are 'no' and 'yes'.
+"Mike, the long version is coming later this week with the FAQ and in [Saturday School](/en/articles/saturdayschool), but the short versions are 'no' and 'yes'.
 
 "When you play an arcane spell, you reveal all the splice onto arcane cards you want to use at once. You can reuse those splicers on another spell, but not multiple times on the same spell. Let's say you're holding three [Glacial Rays](https://web.archive.org/web/20040901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr141) - you could play a Glacial Ray and reveal two other Glacial Rays (for a total of three Rays). Then you could play the second Glacial Ray and reveal the last one (for two more Rays)."
 

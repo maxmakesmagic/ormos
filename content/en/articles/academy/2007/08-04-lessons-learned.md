@@ -156,7 +156,7 @@ These articles outline fundamental **Magic** concepts. Being familiar with these
 
 These articles approach the game from a broader standpoint.
 
-For further reading, I would strongly recommend "[Limited Information](https://web.archive.org/web/20070804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=limitedinformatio)" for draft and sealed formats, "[Swimming with Sharks](https://web.archive.org/web/20070804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=swimmingwithsharks)" for Constructed formats, and lastly Zvi's column "[The Play's The Thing](https://web.archive.org/web/20070804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=theplay)" for a good look at the kinds of decisions players face when actually playing a game of **Magic**.
+For further reading, I would strongly recommend "[Limited Information](https://web.archive.org/web/20070804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=limitedinformatio)" for draft and sealed formats, "[Swimming with Sharks](/en/articles/swimmingwithsharks)" for Constructed formats, and lastly Zvi's column "[The Play's The Thing](https://web.archive.org/web/20070804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=theplay)" for a good look at the kinds of decisions players face when actually playing a game of **Magic**.
 
 Thanks, it's been fun!
 

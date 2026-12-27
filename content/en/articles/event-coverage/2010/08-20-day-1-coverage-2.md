@@ -129,7 +129,7 @@ Join us tomorrow when we continue our coverage from German Nationals 2010 in Asc
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20100820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gernat10/day1playerlist)
+    [Info](/de/events/2010/gernat10/day-1-playerlist)
 
     Day 1 Playerlist
 

@@ -80,7 +80,7 @@ render_recovery:
 ---
 ## The guest author call for submissions
 
-Howdy howdy! For the first time in almost two years combined of both [House of Cards](https://web.archive.org/web/20050111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=HouseofCards) and [Into The Aether](https://web.archive.org/web/20050111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=intotheaether), I found myself this week at a loss for topics. I have a gaggle of ideas for two- and three-part series, but next week is my *Betrayers of Kamigawa* presview so I can't start on any of my mad schemes until January 18th.
+Howdy howdy! For the first time in almost two years combined of both [House of Cards](/en/articles/houseofcards) and [Into The Aether](/en/articles/intotheaether), I found myself this week at a loss for topics. I have a gaggle of ideas for two- and three-part series, but next week is my *Betrayers of Kamigawa* presview so I can't start on any of my mad schemes until January 18th.
 
 What I found myself doing in my idle time, tapping my lip about possible topics, was building [more Standard decks](/en/articles/intotheaether/2005/01-04-intotheaethers-snippets-and-flippers) around *Champions of Kamigawa's* “flip” cards. Partly this had to do with last week's article feeling somehow unfinished by only tackling half of the available flip cards. It also had to do with the feedback folks sent me via e-mail with new and fun ways to use those little flipper dudes. As a result, my deckbuilding curiosity was piqued, and before I knew it I had built another stack of decks and played a near mountain of online games.
 

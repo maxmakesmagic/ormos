@@ -169,7 +169,7 @@ Let's take [Angel of Mercy](https://web.archive.org/web/20090617000000/https://g
   
   
 
-This card uses some Lua functions (Flying, SelfTriggered and YouGainLife) that are defined elsewhere. For a more programmer-friendly version of the card's code, the full code of the relevant Lua functions, and some additional technical information, click [here](https://web.archive.org/web/20090617000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/43c&page=2).
+This card uses some Lua functions (Flying, SelfTriggered and YouGainLife) that are defined elsewhere. For a more programmer-friendly version of the card's code, the full code of the relevant Lua functions, and some additional technical information, click [here](/en/articles/feature/2009/06-17-duels-of-the-planeswalkers-the-magic-engine).
 
 The above simple card hopefully gives you a flavour of how **Duels** works. Of course many cards are much more complicated than this. In fact the cards themselves actually have their own register arrays so that each card is able to act like its own little self-contained microprocessor if needs be. Some cards were horrendously complicated and constitute entire programs in their own right, thanks to **Magic**'s law that "Any rule can be overridden by card text."
 

@@ -666,7 +666,7 @@ Glossary: Trigger, Triggered Ability
 Glossary: Unearth  
  Added.
 
-[Introduction](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092408&page=1)  
-[Functional Oracle Changes](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092408&page=2)  
-[Nonfunctional Oracle Changes](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092408&page=3)  
-[Comprehensive Rules Changes](https://web.archive.org/web/20080924000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/092408&page=4)
+[Introduction](/en/articles/feature/2008/09-24-september-2008-update-bulletin-3)  
+[Functional Oracle Changes](/en/articles/feature/2008/09-24-september-2008-update-bulletin-5)  
+[Nonfunctional Oracle Changes](/en/articles/feature/2008/09-24-september-2008-update-bulletin-4)  
+[Comprehensive Rules Changes](/en/articles/feature/2008/09-24-september-2008-update-bulletin-2)

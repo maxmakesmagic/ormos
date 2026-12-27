@@ -107,7 +107,7 @@ While the tribal story may not be as complex as planeswalkers it definitely had 
 
 ...
 
-That was Aaron Forsythe (former [Latest Developments](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LatestDevelopments) author / Director of **Magic** R&D / my boss). It turns out he's writing the feature article for next week about his experiences as the lead designer of *Lorwyn*. And it seems that the trials and tribulations of the tribal card type feature heavily in one of the stories he was going to talk about. He's asked me if I wouldn't mind letting him tell the story. Okay, I guess no card type stories from me this week. But that's fine. The set has five keywords. I'm sure there's plenty of juicy stuff to share.
+That was Aaron Forsythe (former [Latest Developments](/en/articles/latestdevelopments) author / Director of **Magic** R&D / my boss). It turns out he's writing the feature article for next week about his experiences as the lead designer of *Lorwyn*. And it seems that the trials and tribulations of the tribal card type feature heavily in one of the stories he was going to talk about. He's asked me if I wouldn't mind letting him tell the story. Okay, I guess no card type stories from me this week. But that's fine. The set has five keywords. I'm sure there's plenty of juicy stuff to share.
 
 ### Clash
 

@@ -70,7 +70,7 @@ archive_source:
   sha256: 9e28fcf576b15c81acd2b5ef0f4aefe1c31d34446c7c616ffcba157728246bf2
 render_recovery: []
 ---
-The goal of **“[You Make the Card](https://web.archive.org/web/20020912000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=youmakethecard)”** is to give all of you a sense of what it’s like to work on a **Magic** card set. This week you’ll experience a common R&D phenomenon – dual processing. You see, Mr. Babycakes is set to appear in Jack (the codename for the spring 2003 expansion), and we are running out of time to finalize the card. As such, this step of “You Make the Card” is not one but two different tasks stuck together.
+The goal of **“[You Make the Card](/en/articles/youmakethecard)”** is to give all of you a sense of what it’s like to work on a **Magic** card set. This week you’ll experience a common R&D phenomenon – dual processing. You see, Mr. Babycakes is set to appear in Jack (the codename for the spring 2003 expansion), and we are running out of time to finalize the card. As such, this step of “You Make the Card” is not one but two different tasks stuck together.
 
 First, it’s time to pick Mr. Babycakes’ real name. (Don’t worry, I’m sure “Mr. Babycakes” will stick as an unofficial nickname for the card.) Second, it’s time to start submitting flavor text for Mr. Babycakes.
 

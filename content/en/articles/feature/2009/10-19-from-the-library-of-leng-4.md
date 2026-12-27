@@ -390,6 +390,6 @@ Lord of Tresserhorn is a powerful minion of Lim-Dûl; thus, I wanted to create a
 
   
 
-*   [Autumn Willow](https://web.archive.org/web/20091019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/61&page=2)
-*   [Baron Sengir](https://web.archive.org/web/20091019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/61&page=3)
-*   [Lord of Tresserhorn](https://web.archive.org/web/20091019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/61&page=4)
+*   [Autumn Willow](/en/articles/feature/2009/10-19-from-the-library-of-leng-3)
+*   [Baron Sengir](/en/articles/feature/2009/10-19-from-the-library-of-leng)
+*   [Lord of Tresserhorn](/en/articles/feature/2009/10-19-from-the-library-of-leng-5)

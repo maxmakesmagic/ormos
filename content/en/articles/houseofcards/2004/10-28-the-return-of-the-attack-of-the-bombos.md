@@ -1186,4 +1186,4 @@ Until next week, watch out for Captain Oblivious!
 
 Mark
 
-PS: For more mad rulez skillz, check out John Carter’s [Saturday School](https://web.archive.org/web/20041226202251/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=JohnCarter) column. For some reason, he often gets emails based on stuff I talk about. Strange. Just remember: You can’t twist the rules into knots unless you understand them first.
+PS: For more mad rulez skillz, check out John Carter’s [Saturday School](/en/authors/johncarter) column. For some reason, he often gets emails based on stuff I talk about. Strange. Just remember: You can’t twist the rules into knots unless you understand them first.

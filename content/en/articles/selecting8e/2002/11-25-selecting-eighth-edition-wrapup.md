@@ -223,4 +223,4 @@ And that, as they say, is that. We here at Wizards of the Coast thank you for yo
 
 Remember to stay tuned to MagicTheGathering.com for more ways to influence the game you love.
 
-*Missed what was happening? Catch up with the "Selecting* Eighth Edition*" [archive](https://web.archive.org/web/20021125000000/http://archive.wizards.com/default.asp?x=mtgcom/columnarchive&column=SelectingEighthEdition).**Send questions and comments to editor@wizards.com.*
+*Missed what was happening? Catch up with the "Selecting* Eighth Edition*" [archive](/en/articles/selecting8e).**Send questions and comments to editor@wizards.com.*

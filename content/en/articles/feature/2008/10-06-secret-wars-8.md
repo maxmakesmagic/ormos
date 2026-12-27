@@ -200,7 +200,7 @@ Is [Reroute](https://web.archive.org/web/20081006000000/http://gatherer.wizards.
 
 > "**Thank you all for coming to this little 'the gathering.' My goal was to seek the strongest warriors your world has to offer and see who comes out on top. You are all here because you are strong and you like to fight. So** **FIGHT!**"
 
-[To battle!](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=2)
+[To battle!](/en/articles/feature/2008/10-06-secret-wars-7)
 
 ### Battle 1: Charles Wong
 
@@ -248,7 +248,7 @@ So there was a loss. But that's okay, right? Just a fun casual event, right? Rig
 
 ![](https://i.ormos.uk/ee/64/ee642c527dfe3c56e7b4cd23df70c98ce1cdaeee6db135c97171333b83efb9f7.jpg)  
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=4)
+[Next page](/en/articles/feature/2008/10-06-secret-wars-4)
 
 The next dimension for battle was the Kamigawa world. Instead of multi-multi-set affairs, we went the other direction. Tony, in his omniscience, determined that the full *Champions* / *Betrayers* / *Saviors* experience was subpar. Most of us, mere mortals, happening to agree with him. So instead the dark overlord conscripted us to a triple *Champions* draft. On the potential of CCC still being sub-optimal, this series would feature only two battles instead of the normal three.
 
@@ -373,7 +373,7 @@ We laughed afterwards and shook hands, discussing how we always have congenial a
 
 ![](https://i.ormos.uk/05/72/05728d66421963ce5e45e7cfe235ec48c3de2051d3013a2efb6c062a263282a8.jpg)  
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=6)
+[Next page](/en/articles/feature/2008/10-06-secret-wars-6)
 
 ### Battle 5: Matt Shoop
 
@@ -395,7 +395,7 @@ I wasn't thinking of it at the time, but when I was putting together my notes fo
 
 I have nothing against conceding, but there was a slim shot I had to take before giving up, and happily it worked out. This particular situation was interesting because this was Matt's first exposure with *Champions of Kamigawa* spells. I realize I got lucky to get that situation to work, but at least I gave myself the opportunity *to* get lucky. Matt and I talked afterwards about the games, and he agreed not knowing the cards certainly hurt him there. But he was very friendly about it, and seemed to genuinely enjoy our battle. A good sport.
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=7)
+[Next page](/en/articles/feature/2008/10-06-secret-wars-5)
 
 After two rounds with the contentious CCC format, we were moving on to new affairs. Once again our evil mastermind had envisioned a fusion of old world and new. This time we were forced to deal with the almost unfathomable combination of *Onslaught* block with *Lorwyn*. Tribal-Hybrid, or "Tribrid," worked similarly to the gold draft from before.
 
@@ -527,7 +527,7 @@ Christian took a double mulligan in the next one, which also did not help his po
 
 Eventually I drew another flying Soldier, allowing me to start swinging in the air. Christian played some more people and made an alpha strike back, but the blocks and damage prevention were there and I walked away with the match.
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=8)
+[Next page](/en/articles/feature/2008/10-06-secret-wars-9)
 
 As people sat down and prepared themselves for this final "normal" round, the room grew dark. There was no obvious source for the encroaching gloom, but since we were playing in a pocket dimension with no obvious source of light, it was an inconsequential puzzle. *He* spoke:
 
@@ -572,7 +572,7 @@ Afterwards David and I shook hands on our well-fought series. As always, losing 
 
 ![](https://i.ormos.uk/1f/cb/1fcb6c2bbb48656a61b30fa2238729cfc691913f108d59d60fab0878b34a5ccc.jpg)  
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=10)
+[Next page](/en/articles/feature/2008/10-06-secret-wars-3)
 
 And just like that, we had our winner. We'll get to him and his heroics in a little bit. First there was the bonus round to run.
 
@@ -720,7 +720,7 @@ Evil Beyonder Tony: **Well Goldman-Kirst, it seems you have won our Secret Wars.
  Martin: Actually this was a lot of fun. I wish to do it again!  
  Evil Defeated Beyonder Tony: **What? WHAT?! Noooooooooooooooo!!!**
 
-[Next page](https://web.archive.org/web/20081006000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/7&page=11)
+[Next page](/en/articles/feature/2008/10-06-secret-wars)
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

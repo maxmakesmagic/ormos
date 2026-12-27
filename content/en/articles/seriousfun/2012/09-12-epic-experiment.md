@@ -81,7 +81,7 @@ He strode across the warped floor boards and stood before the Magnetic Nitroxide
 
 His epic moment had arrived. He'd narrowed it down to four tests, each blossoming with potential. Each would yield gems of priceless information to deliver to the Aerie. But only one was the *right* choice. But which? Choose wisely, Mr. Trenz!
 
-<table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td><a href="https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&amp;page=2"><img src="https://i.ormos.uk/69/02/69021032299c2e3bbafe0193a020656227a01294721355e7f0bf56c4d241af90.png"></a></td>&#10;			<td>Aerial-Antistasis Chamber</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&amp;page=3"><img src="https://i.ormos.uk/8e/41/8e410a61dbf7b3ab0fc8bcc0aed6f0f2fe18d90048e9ff09e477d42da415b808.png"></a></td>&#10;			<td>Spatial Ectofractalyzer</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&amp;page=4"><img src="https://i.ormos.uk/7e/10/7e10e92b8b3627992d51f5f0c4c5e6044c0fb4cfeb9b48c3565580507fce6201.png"></a></td>&#10;			<td>Megathermal Geolometer</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&amp;page=5"><img src="https://i.ormos.uk/8f/bb/8fbb1907377fa765ca7f14ca61ad01412832101a5b25f51c1ee2d5cd1715beb2.png"></a></td>&#10;			<td>Neural Schisatrode</td>&#10;		</tr></tbody></table>
+<table><thead><tr><th></th>&#10;		<th></th>&#10;	</tr></thead><tbody><tr><td><a href="/en/articles/magic-story/2012/09-12-epic-experiment-5"><img src="https://i.ormos.uk/69/02/69021032299c2e3bbafe0193a020656227a01294721355e7f0bf56c4d241af90.png"></a></td>&#10;			<td>Aerial-Antistasis Chamber</td>&#10;		</tr><tr><td><a href="/en/articles/magic-story/2012/09-12-epic-experiment-2"><img src="https://i.ormos.uk/8e/41/8e410a61dbf7b3ab0fc8bcc0aed6f0f2fe18d90048e9ff09e477d42da415b808.png"></a></td>&#10;			<td>Spatial Ectofractalyzer</td>&#10;		</tr><tr><td><a href="/en/articles/magic-story/2012/09-12-epic-experiment-4"><img src="https://i.ormos.uk/7e/10/7e10e92b8b3627992d51f5f0c4c5e6044c0fb4cfeb9b48c3565580507fce6201.png"></a></td>&#10;			<td>Megathermal Geolometer</td>&#10;		</tr><tr><td><a href="/en/articles/magic-story/2012/09-12-epic-experiment"><img src="https://i.ormos.uk/8f/bb/8fbb1907377fa765ca7f14ca61ad01412832101a5b25f51c1ee2d5cd1715beb2.png"></a></td>&#10;			<td>Neural Schisatrode</td>&#10;		</tr></tbody></table>
 
   
   
@@ -98,7 +98,7 @@ The funnel tore through the abandoned block. It razed high-rise flats and demoli
 
 Trenz looked around his workshop in disappointment. A tornado of lightning-charged wind was not what he'd hoped for. Strangely, the Selesnyans were whooping outside his window. A large swath of the block was swept clear—as if a giant with a broom as taken sympathy on their mission. Joyful shouts of "The seed! Get the seed!" drifted through the air as Trenz went back to the drawing board.
 
-[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&page=1)
+[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](/en/articles/magic-story/2012/09-12-epic-experiment-3)
 
 ### Spatial Ectofractalyzer
 
@@ -112,7 +112,7 @@ Meanwhile, deep in the bowels of the undercity, two shadowy figures were having 
 
 "Well, Krenko," Taz murmured to the hook-nosed goblin standing beside him. "Getting into the Orzhov inner sanctum [might not be as difficult as you initially believed](https://web.archive.org/web/20120912000000/https://magic.wizards.com/en/node/695946)."
 
-[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&page=1)
+[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](/en/articles/magic-story/2012/09-12-epic-experiment-3)
 
 ### Megathermal Geolometer
 
@@ -130,7 +130,7 @@ Amid their frolicking, the cultists agreed they should do this *every* year, and
 
 The show continued long into the night—even after Trenz threw the Geolometer out the window and went to bed.
 
-[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&page=1)
+[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](/en/articles/magic-story/2012/09-12-epic-experiment-3)
 
 ### Neural Schisatrode
 
@@ -144,4 +144,4 @@ Trenz choose the Neural Schisatrode. He tightened the screws against his temples
   
   
 
-[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](https://web.archive.org/web/20120912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/212&page=1)
+[![](https://i.ormos.uk/fe/93/fe9311ea0ff15b38cd272d605b3e5ae37c5ce27e018751ebcb61c228bf9b33a5.png)](/en/articles/magic-story/2012/09-12-epic-experiment-3)

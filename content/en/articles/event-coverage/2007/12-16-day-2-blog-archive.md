@@ -117,7 +117,7 @@ render_recovery:
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20071216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpstu07/playerlist2): Day 2 Player List
+*   [Info](/nl/events/2007/gpstu07/day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 

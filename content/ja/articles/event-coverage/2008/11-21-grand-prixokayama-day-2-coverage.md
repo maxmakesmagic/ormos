@@ -90,7 +90,7 @@ render_recovery: []
 
     *by Keita Mori*
 
-*   [Info](https://web.archive.org/web/20081121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpoka08/day2playerlist): Day 2 Player List
+*   [Info](/tgl/events/2008/gpoka08/day-2-player-list): Day 2 Player List
 
     *by Event Coverage Staff*
 

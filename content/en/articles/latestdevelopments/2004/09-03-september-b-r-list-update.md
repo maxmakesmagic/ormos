@@ -77,7 +77,7 @@ archive_source:
   sha256: c21856c44116cbd853595f0d22d3f4ed5ab9009a15296f4758bf120053a49833
 render_recovery: []
 ---
-Before I get into the meat of this article, I want to welcome John Carter to the **Magic** team. You'd never know it by reading [his Saturday School columns](https://web.archive.org/web/20040903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=JohnCarter), but John was hired by Wizards of the Coast to replace Paul Barclay as the **Magic** Rules Manager. John moved into his new desk this past Monday.
+Before I get into the meat of this article, I want to welcome John Carter to the **Magic** team. You'd never know it by reading [his Saturday School columns](/en/authors/johncarter), but John was hired by Wizards of the Coast to replace Paul Barclay as the **Magic** Rules Manager. John moved into his new desk this past Monday.
 
 ![](https://i.ormos.uk/2e/da/2eda7544b1dd8fea37d3f3b9d899bdb42260a3858109725b7ed7493f32208b3f.jpg)
 

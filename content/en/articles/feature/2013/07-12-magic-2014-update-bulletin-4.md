@@ -72,8 +72,8 @@ The work you see here is possible only through the efforts of many, from the tem
 The rules changes detailed within take effect on July 13. That's this Saturday! I hope that most of you will be enjoying the ***Magic** 2014* Prerelease at a game store or other location near you. 
 
 > *   Introduction
-> *   [Oracle Changes](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=2)
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=3)
+> *   [Oracle Changes](/en/articles/feature/2013/07-12-magic-2014-update-bulletin-3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/07-12-magic-2014-update-bulletin-2)
 
 ### Oracle Changes
 
@@ -445,9 +445,9 @@ When last we looked at this fan favorite (literally, I think there's one guy out
 
   
 
-> *   [Introduction](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=1)
+> *   [Introduction](/en/articles/feature/2013/07-12-magic-2014-update-bulletin)
 > *   Oracle Changes
-> *   [Comprehensive Rulebook Changes](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=3)
+> *   [Comprehensive Rulebook Changes](/en/articles/feature/2013/07-12-magic-2014-update-bulletin-2)
 
 ### Comprehensive Rulebook Changes
 
@@ -628,6 +628,6 @@ New terms: starting hand size, starting life total
 
   
 
-> *   [Introduction](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=1)
-> *   [Oracle Changes](https://web.archive.org/web/20130712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/255c&page=2)
+> *   [Introduction](/en/articles/feature/2013/07-12-magic-2014-update-bulletin)
+> *   [Oracle Changes](/en/articles/feature/2013/07-12-magic-2014-update-bulletin-3)
 > *   Comprehensive Rulebook Changes

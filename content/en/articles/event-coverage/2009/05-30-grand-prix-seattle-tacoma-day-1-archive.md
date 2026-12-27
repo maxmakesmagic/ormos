@@ -150,7 +150,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20090530000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsea09/playerlistday1): Day 1 Player List
+    [Info](/nob/events/2009/gpsea09/grand-prix-seatle-tacoma-day-1-player-list): Day 1 Player List
 
      
 

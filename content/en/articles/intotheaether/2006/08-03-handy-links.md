@@ -676,7 +676,7 @@ One project I had percolating for this column at some point this summer was to d
 
 *   [Prismatic with Comedy Al](/en/articles/intotheaether/2005/08-11-prismatic-with-comedy-al)
 *   [Nephilim are Prismatastic](/en/articles/intotheaether/2006/04-27-nephilim-are-prismatastic)
-*   [Doug Beyer](https://web.archive.org/web/20060619163044/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=DougBeyer) (wrote a lot of Prismatic articles)
+*   [Doug Beyer](/en/authors/dougbeyer) (wrote a lot of Prismatic articles)
 
 **Tips & Tricks**
 
@@ -695,9 +695,9 @@ One project I had percolating for this column at some point this summer was to d
 
 ***Magic Online* Author Archive**
 
-*   [Chad Ellis](https://web.archive.org/web/20071012170612/http://wizards.com/default.asp?x=mtgcom/authorarchive&author=ChadEllis) (Online and Enjoying It, precursor to Into The Aether)
-*   [Jay Moldenhauer-Salazar](https://web.archive.org/web/20060314180659/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=JayMoldenhauer-Salazar) (writing Into The Aether, August 2004 - March 2005)
-*   [Bennie Smith](https://web.archive.org/web/20060428055113/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=BennieSmith) (writing Into The Aether, March 2005 – August 2006)
+*   [Chad Ellis](/en/authors/chadellis) (Online and Enjoying It, precursor to Into The Aether)
+*   [Jay Moldenhauer-Salazar](/en/authors/jaymoldenhausersalazar) (writing Into The Aether, August 2004 - March 2005)
+*   [Bennie Smith](/en/authors/benniesmith) (writing Into The Aether, March 2005 – August 2006)
 
 [MTGO Events Calendar](https://web.archive.org/web/20060803000000/http://boards1.wizards.com/calendar.php?c=4)
 

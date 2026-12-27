@@ -191,7 +191,7 @@ It was Swap Week, so Making Magic was written for the first time in five years b
 
 ### ![Budget Building on a Budget](https://i.ormos.uk/1f/a9/1fa9271a3b03d3ecce29181e308b86a8fc9a9757478ddbda808503b7d59acf48.jpg)**Week #220 (March 13, 2006) – "**[**Interlude: When Decks Collide**](/en/articles/buildingonabudget/2006/03-13-interlude-when-decks-collide)" (**\*\*)**
 
-Yes, I wrote my first, and most likely last, [Building on a Budget](https://web.archive.org/web/20071015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=BuildingonaBudget). While I thought my concept was strong—mashing two PCDs into one deck—I thought my execution was painfully slow and laborious. Plus, I don't really have all that much skill as a deck builder (although probably more than Jay had experience as a **Magic** designer), so this column was what it was meant to be: a chance for readers to laugh at authors out of their element.
+Yes, I wrote my first, and most likely last, [Building on a Budget](/en/articles/buildingonabudget). While I thought my concept was strong—mashing two PCDs into one deck—I thought my execution was painfully slow and laborious. Plus, I don't really have all that much skill as a deck builder (although probably more than Jay had experience as a **Magic** designer), so this column was what it was meant to be: a chance for readers to laugh at authors out of their element.
 
 ### **Week #221 (March 20, 2006) – "**[**Timmy, Johnny and Spike Revisited**](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-3)" (**\*\*\*\*\*)**
 
@@ -227,7 +227,7 @@ This is the second Making Magic not written by yours truly. See, Aaron was the l
 
 ### **Week #228 (May 12, 2006) – "**[**On the Flipside**](/en/articles/latestdevelopments/2006/05-12-on-the-flipside)" (**\*\*\*)**
 
-I wrote [Latest Developments](https://web.archive.org/web/20071015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=LatestDevelopments) for the week. In it, I talked about how *Dissension* cards changed from design handover to print (i.e., during development). While there is some overlap between the kind of changes design and development make, this column lets you see some of the development issues that design rarely worries about.
+I wrote [Latest Developments](/en/articles/latestdevelopments) for the week. In it, I talked about how *Dissension* cards changed from design handover to print (i.e., during development). While there is some overlap between the kind of changes design and development make, this column lets you see some of the development issues that design rarely worries about.
 
 ### **Week #229 (May 19, 2006) – "**[**It's About Time**](/en/articles/makingmagic/2006/05-15-its-about-time)" (**\*\*\*\*\*)**
 
@@ -287,7 +287,7 @@ It was Rakdos Week, and my ten part series came to a close. Also, I included my 
 
 ### **Week #243 (August 21, 2006) – "**[**State of Design 2006**](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)" (**\*\*\*\*\*)**
 
-When I became Head Designer, I decided that I wanted to write a yearly State of Design column (much akin to the U.S. President's State of the Union address) where I explain where I see design is at. I critically look at the previous year and talk about what things design is working on for the year to come. As the year to come is a known entity to us, this is a great opportunity for me to sneak in a few hints of things to come. Now that that next year is known to all of you (aka *Time Spiral* Block) this might be a fun re-read to see what kinds of things I hint at. The other importance of this column is that I officially announced *The Great Designer Search*, an online "reality show" where we gave anyone qualified a chance to earn a paid internship in R&D doing **Magic** design. To see how that turned out, click [here](https://web.archive.org/web/20071015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=GreatDesignerSearch).
+When I became Head Designer, I decided that I wanted to write a yearly State of Design column (much akin to the U.S. President's State of the Union address) where I explain where I see design is at. I critically look at the previous year and talk about what things design is working on for the year to come. As the year to come is a known entity to us, this is a great opportunity for me to sneak in a few hints of things to come. Now that that next year is known to all of you (aka *Time Spiral* Block) this might be a fun re-read to see what kinds of things I hint at. The other importance of this column is that I officially announced *The Great Designer Search*, an online "reality show" where we gave anyone qualified a chance to earn a paid internship in R&D doing **Magic** design. To see how that turned out, click [here](/en/articles/greatdesignersearch).
 
 ### **Week #244 (August 28, 2006) – "**[**Beginning At the End**](/en/articles/makingmagic/2006/08-28-beginning-at-the-end)" (**\*\*)**
 

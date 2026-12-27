@@ -95,7 +95,7 @@ render_recovery:
 ---
 <table><tbody><tr><td>&#10;			<p><br>&#10;			• Building on a Budget is dedicated to making decks that cost 30 tickets or less on Magic Online. Weekly deck testing is done using Magic Online.<br><br>&#10;			• This week’s format? Standard. This includes 9th Edition, Ravnica, Guildpact, Dissension, Coldsnap, and Time Spiral.<br><br>&#10;			• My guide to budget cards on Magic Online will return with next week’s column!</p>&#10;			</td>&#10;		</tr></tbody></table>
 
-Around the time of the Constructed State Championships last year, [Bennie Smith](https://web.archive.org/web/20080308205524/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=BennieSmith) (who currently has a weekly column at [StarCityGames.com](http://www.starcitygames.com/pages/articlefinder.php?keyword=bennie+smith) on Mondays) IMed me with much excitement in his digital voice.
+Around the time of the Constructed State Championships last year, [Bennie Smith](/en/authors/benniesmith) (who currently has a weekly column at [StarCityGames.com](http://www.starcitygames.com/pages/articlefinder.php?keyword=bennie+smith) on Mondays) IMed me with much excitement in his digital voice.
 
 “I am very excited!” said Bennie Smith, in a sentence I don’t think Bennie’s actually ever IMed me. “I have this totally awesome new deck and I have completely broken this Time Spiral rare in half!” he emphasized, using none of those words.
 

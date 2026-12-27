@@ -68,7 +68,7 @@ Five-time Pro Tour Top 8 competitor Olivier Ruel has opened his virtual mailbox 
 
 Send your question, along with your name and location, via email. Answers will be posted every Tuesday, Thursday, and Saturday.
 
-For more of Olivier Ruel's writings, check out his [column archive](https://web.archive.org/web/20060601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=OlivierRuel).
+For more of Olivier Ruel's writings, check out his [column archive](/en/authors/olivierruel).
 
 **June 29, 2006**
 

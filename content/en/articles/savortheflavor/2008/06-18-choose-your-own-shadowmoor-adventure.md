@@ -71,5 +71,5 @@ render_recovery:
 
 You don't get far before you run head-on into a pack of night-wolves, the legendary spirit-hounds of Shadowmoor's deepest forests. Quickly they swarm around you. What's the best thing to do here?
 
-[Play dead, hoping they'll lose interest in you.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=13)  
- [Make tons of noise, hoping to scare them away.](https://web.archive.org/web/20080618000000/https://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/db41a&page=14)
+[Play dead, hoping they'll lose interest in you.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-6)  
+ [Make tons of noise, hoping to scare them away.](/en/articles/tastethemagic/2008/06-18-choose-your-own-shadowmoor-adventure-11)

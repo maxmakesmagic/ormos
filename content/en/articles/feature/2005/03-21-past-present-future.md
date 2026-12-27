@@ -115,7 +115,7 @@ Show me! | Hide it again!
 
 ![Saviors of Kamigawa packaging art preview](https://i.ormos.uk/a0/b4/a0b4f1ee2060e16b35dfa682eb827118b3434be7fa2d5adb1d9be7d6803bb78d.jpg)
 
-Look nasty? Believe me, you have no idea. To find out more, make sure to catch our *Saviors* previews, which begin May 9th. In fact, we'll be previewing this specific card in all its glory in [the Maro column](https://web.archive.org/web/20050321000000/http://archive.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkRosewater) Monday, May 16th!
+Look nasty? Believe me, you have no idea. To find out more, make sure to catch our *Saviors* previews, which begin May 9th. In fact, we'll be previewing this specific card in all its glory in [the Maro column](/en/authors/markrosewater) Monday, May 16th!
 
 Next up, *Ninth Edition*. For this one I've got new artwork for a *Magic* card that I've always loved. In fact, it has even more meaning for me now as I was part of the flavor text team for *Ninth Edition*, and this particular card will be one of the first to appear that I had a part in working on. Have fun on the message boards guessing this one!
 

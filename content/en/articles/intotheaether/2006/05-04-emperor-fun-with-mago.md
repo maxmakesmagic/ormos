@@ -1837,7 +1837,7 @@ Overall, I was fairly happy with the deck... until GL2270 demonstrated a serious
 
 When he tossed a Char at my Nephilim, my first thought was “Hm, isn't that going to kill him?” Then with horror I quickly realized that *I* would control the copies of Char that Ink-Treader Nephilim spawned, each hitting me for 2 points of damage. A quick count of the available creature targets around the board and I knew I was toast, literally (some of the creatures in play aren't in the view here because they wouldn't fit on the screen).
 
-Check out my left flanker for this game: limitedinformation! Yes, the newest member of the weekly Featured writers on **magicthegathering.com**, [Noah Weil](https://web.archive.org/web/20070902111727/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=NoahWeil) came out to get in a couple games of emperor. Like a lot of us who came out to play this weekend, he was new to the format. I tried to get him to send me his decklist to share, but he declined. “It was literally a five minute concoction,” he said. It looked like a nice Green/White deck and he was about to get medieval with Tolsimir Wolfblood when I had my run-in with a very painful stack. 
+Check out my left flanker for this game: limitedinformation! Yes, the newest member of the weekly Featured writers on **magicthegathering.com**, [Noah Weil](/en/authors/noahweil) came out to get in a couple games of emperor. Like a lot of us who came out to play this weekend, he was new to the format. I tried to get him to send me his decklist to share, but he declined. “It was literally a five minute concoction,” he said. It looked like a nice Green/White deck and he was about to get medieval with Tolsimir Wolfblood when I had my run-in with a very painful stack. 
 
 Anyway, Char was some serious bad times for me. I debated on whether I should cut the Nephilim altogether, but that would require a major retooling of the deck and, honestly, I really wanted to play with Ink-Treader. Should I just ignore The Fear and keep going with the game plan?
 
@@ -1893,7 +1893,7 @@ The goblin with the funny hat was my compromise. Hidetsugu's Second Rite didn't 
 
 On a side note, I'm curious if any of you have other approaches to Ink-Treader Nephilim for Standard? Obviously, there are some great “gold-matters” cards in *Dissension* that can make some spectacular plays in a Nephilim deck, but I'm curious about other approaches to a “dedicated” Nephilim multiplayer deck. 
 
-This time around the opposing emperor was none other than Doctor Wombat, A.K.A. MaGo himself! Yes, that's [Mark Gottlieb](https://web.archive.org/web/20070904121934/http://www.wizards.com/default.asp?x=mtgcom/authorarchive&author=MarkGottlieb), former House of Cards columnist, current R&D developer and Rules Manager, come out to give emperor a whirl. He was sporting a pretty nice pinger deck that could probably pass muster as Tribal Wars Shaman deck.
+This time around the opposing emperor was none other than Doctor Wombat, A.K.A. MaGo himself! Yes, that's [Mark Gottlieb](/en/authors/markgottlieb), former House of Cards columnist, current R&D developer and Rules Manager, come out to give emperor a whirl. He was sporting a pretty nice pinger deck that could probably pass muster as Tribal Wars Shaman deck.
 
 <section class="archive-deck" data-deck>
 <h2>PING Number (Standard, Emperor deck)</h2>

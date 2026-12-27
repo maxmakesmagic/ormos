@@ -68,7 +68,7 @@ Are you a **Magic** information junkie? Want some deck construction tips from th
 
 Then check out *Beckett Magic: The Gathering*, the top all-**Magic** magazine in the world.
 
-Issue #3 goes on sale October 24th, and features a column by our own resident [Deckspert, Jake Theis](/en/articles/event-coverage/undated/calling-all-cards), deck critique with Beckett's guest editor, our own [Brian David-Marshall](https://web.archive.org/web/20050929000000/http://archive.wizards.com/default.asp?x=mtgcom/authorarchive&author=BrianDavid-Marshall), and an interview with the German Juggernaut, [Kai Budde](/en/articles/latestdevelopments/2002/10-18-birth-of-a-prodigy).
+Issue #3 goes on sale October 24th, and features a column by our own resident [Deckspert, Jake Theis](/en/articles/event-coverage/undated/calling-all-cards), deck critique with Beckett's guest editor, our own [Brian David-Marshall](/en/authors/briandavidmarshall), and an interview with the German Juggernaut, [Kai Budde](/en/articles/latestdevelopments/2002/10-18-birth-of-a-prodigy).
 
 It's also bundled with a **Magic** poster, has contests for rare **Magic** cards, and features a 27-page Price Guide for both cardboard and online **Magic** cards.
 
