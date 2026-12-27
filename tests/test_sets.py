@@ -1,6 +1,7 @@
 """Exercise product discovery, original layouts and links from the rest of Ormos."""
 
 import json
+from dataclasses import replace
 from gzip import decompress
 from hashlib import sha1
 from html import unescape
@@ -352,6 +353,30 @@ layout:
     )
     with pytest.raises(ValueError, match="Unsafe route|root-relative"):
         Release.read(path.parent, tmp_path)
+
+
+def test_direct_downloads_in_illustrated_menus(tmp_path: Path) -> None:
+    """A menu area can keep a stale link even after its text equivalent changes."""
+    original = f"{_URL}/trailer.zip"
+    target = "https://media.ormos.uk/ab/cd/trailer.mp4"
+    write_new(
+        tmp_path / "sets/theros/index.md",
+        f"---\ntitle: Theros\ncategory: Expansion\nreleased: '2013-09-27'\n"
+        f"source:\n  url: {_URL}\nlayout:\n  images: []\n  areas:\n  - href: {original}\n"
+        f"---\n[Trailer]({target})\n",
+    )
+    write_new(
+        tmp_path / "media-urls.jsonl",
+        json.dumps({"kind": "media", "original_url": original, "target_url": target}),
+    )
+    collection = SetCollection.read(tmp_path)
+    links = replace(MediaLinks.read(tmp_path), require_direct_downloads=True)
+    with pytest.raises(ValueError) as error:
+        collection.write(Site(tmp_path / "output"), links, CardLinks.read(tmp_path))
+    assert (
+        str(error.value)
+        == f"/sets/theros: replace {original} with {target} in Markdown"
+    )
 
 
 def test_release_navigation(tmp_path: Path) -> None:

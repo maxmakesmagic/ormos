@@ -50,7 +50,9 @@ runs:
         key: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
         restore-keys: pagefind-v1-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('package-lock.json') }}-
     - name: Render and index the archive
-      run: uv run --locked --no-sync ormos-build --output "$RUNNER_TEMP/site" --pagefind-cache "$RUNNER_TEMP/pagefind-cache"
+      run: >-
+        uv run --locked --no-sync ormos-build --require-direct-downloads
+        --output "$RUNNER_TEMP/site" --pagefind-cache "$RUNNER_TEMP/pagefind-cache"
       shell: bash
     - name: Save Pagefind cache
       if: >-

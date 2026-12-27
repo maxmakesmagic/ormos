@@ -130,6 +130,7 @@ class ArchiveBuilder:
     output: Path
     jobs: int
     pagefind_cache: Path | None = None
+    require_direct_downloads: bool = False
 
     def build(self) -> BuildResult:
         """Render the archive and publish the output after indexing succeeds."""
@@ -174,7 +175,10 @@ class ArchiveBuilder:
             | column_urls(content, data)
             | duelist.urls
         )
-        media_links = MediaLinks.read(data, page_urls=pages)
+        media_links = replace(
+            MediaLinks.read(data, page_urls=pages),
+            require_direct_downloads=self.require_direct_downloads,
+        )
         card_links = CardLinks.read(data)
         sealed_decks = SealedDecks.read(data)
         event_names_path = data / "event-names.jsonl"
@@ -387,6 +391,11 @@ def main() -> None:
     )
     parser.add_argument("--output", type=Path, required=True, help="New site directory")
     parser.add_argument(
+        "--require-direct-downloads",
+        action="store_true",
+        help="Fail if a Wizards or Wayback download still needs an Ormos file URL",
+    )
+    parser.add_argument(
         "--pagefind-cache", type=Path, help="Directory for reusable Pagefind shards"
     )
     parser.add_argument(
@@ -407,6 +416,7 @@ def main() -> None:
         args.output,
         args.jobs,
         args.pagefind_cache,
+        require_direct_downloads=args.require_direct_downloads,
     )
     try:
         result = builder.build()

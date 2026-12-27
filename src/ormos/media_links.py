@@ -123,6 +123,7 @@ class MediaLinks:
     gatherer: dict[str, str] = field(default_factory=dict)
     inline_images: dict[str, dict[str, str]] = field(default_factory=dict)
     video_pages: dict[str, dict[str, str]] = field(default_factory=dict)
+    require_direct_downloads: bool = False
 
     @classmethod
     def read(cls, data: Path, *, page_urls: dict[str, str] | None = None) -> MediaLinks:
@@ -232,7 +233,7 @@ class MediaLinks:
         return None, False
 
     def resolve(
-        self, url: str, cards: CardLinks | None
+        self, url: str, cards: CardLinks | None, *, page: str = ""
     ) -> tuple[str | None, bool, CardLink | None]:
         """Resolve the same links in Markdown and illustrated menus."""
         replay = _WAYBACK_SOURCE.fullmatch(url)
@@ -242,6 +243,14 @@ class MediaLinks:
         if cards and (card := cards.destination(original)):
             return card.href, False, card
         target, warn = self.destination(url)
+        # Check the file before the renderer chooses a video page for it.
+        if (
+            self.require_direct_downloads
+            and target
+            and target.startswith((f"{MEDIA_ORIGIN}/", f"{IMAGE_ORIGIN}/"))
+            and urlsplit(original).hostname != "gatherer.wizards.com"
+        ):
+            raise ValueError(f"{page}: replace {url} with {target} in Markdown")
         return target, warn, None
 
     def rewrite(
@@ -266,7 +275,7 @@ class MediaLinks:
         ) or not (_WIZARDS.search(body) or (videos and MEDIA_ORIGIN in body)):
             return body
         return _ArchiveLinkRewriter(
-            self, body, cards, self.inline_images.get(page), videos, citations
+            self, body, cards, page, videos, citations
         ).rewrite()
 
 
@@ -276,12 +285,13 @@ class _ArchiveLinkRewriter(HTMLParser):
         links: MediaLinks,
         body: str,
         cards: CardLinks | None,
-        images: dict[str, str] | None,
+        page: str,
         videos: dict[str, str] | None,
         citations: tuple[str, ...],
     ) -> None:
         super().__init__(convert_charrefs=False)
-        self.images = images
+        self.page = page
+        self.images = links.inline_images.get(page)
         self.videos = videos
         self.citations = citations
         self.links = links
@@ -305,7 +315,9 @@ class _ArchiveLinkRewriter(HTMLParser):
             # Wizards URL now resolves to this same profile.
             if url in self.citations:
                 return
-            target, self.warn, card = self.links.resolve(url, self.cards)
+            target, self.warn, card = self.links.resolve(
+                url, self.cards, page=self.page
+            )
             if self.videos and (video := self.videos.get(target or url)):
                 label = self.tag_offset + len(self.get_starttag_text() or "")
                 if "download" not in attributes and not _DOWNLOAD_LABEL.match(

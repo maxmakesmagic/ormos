@@ -309,7 +309,9 @@ class SetCollection:
                     following=following,
                     current=page,
                     area_urls={
-                        area["href"]: links.resolve(area["href"], cards)[0]
+                        area["href"]: links.resolve(
+                            area["href"], cards, page=page.path
+                        )[0]
                         or area["href"]
                         for area in (page.layout or {}).get("areas", [])
                     },

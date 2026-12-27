@@ -133,7 +133,9 @@ When a Wizards or Wayback link maps to one file on `media.ormos.uk`, use the ful
 
 For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. Link to the full image on `i.ormos.uk` only when the map gives one download URL. Leave inline images and thumbnails alone.
 
-The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
+When you add a working destination, remove its original URL from `data/missing-media.jsonl`. Update any links to the file in the same change, including links in illustrated menus.
+
+CI runs `ormos-build` with `--require-direct-downloads`. If a link still needs a direct Ormos URL, the build stops and prints the page, the original URL and the replacement. This also applies when only the media map or podcast aliases change. A normal local build still resolves historical links.
 
 To check the missing media list in a full checkout, run the same command as CI.
 
