@@ -237,7 +237,10 @@ function route() {
     return;
   }
   if (scene !== land) landscape(scene);
-  const pin = pins.find(p => p.marker.key.toLowerCase() === key?.toLowerCase());
+  // Keep old Ormos links working when a forum post identifies the original marker.
+  const pin = key && pins.find(({ marker }) =>
+    [marker.key, marker.alias].some(id => id?.toLowerCase() === key.toLowerCase())
+  );
   if (!pin) {
     modal.close();
     opener = null;

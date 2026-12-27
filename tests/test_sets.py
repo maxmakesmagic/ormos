@@ -565,10 +565,11 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
         f'[Read More]({article}#chapter-2)\n\n<h2 id="reports">War reports</h2>\n\n'
         f"[Geth]({base}/geth)\n[Ezuri]({base}/ezuri)\n",
     )
-    for number, name in enumerate(("Geth", "Ezuri"), 1):
+    reports = (("Geth", "DavFlamerock"), ("Ezuri", "AnotherReader"))
+    for number, (name, transcriber) in enumerate(reports, 1):
         write_new(
             root / f"{base[1:]}/{name.lower()}.md",
-            f"---\nlabel: {name}\nsource:\n  transcriber: DavFlamerock\n"
+            f"---\nlabel: {name}\nsource:\n  transcriber: {transcriber}\n"
             f"  url: {thread}#post-{number}\n"
             f'  wayback_url: {replay}#post-{number}\n---\n<div id="post-{number}">\n\n'
             f"The report from {name}.\n\n</div>\n",
@@ -595,8 +596,12 @@ def test_mirrodin_reports(tmp_path: Path) -> None:
     for name in ("lands.css", "lands.js", "reports.js", "words.json"):
         assert (output / "assets" / f"mirrodin-{name}").is_file()
     assert f'href="{base}/ezuri#post-2"' in page(article)
-    assert f'href="{replay}#post-1"' in page(f"{base}/geth")
-    assert f'href="{replay}#post-2"' in page(f"{base}/ezuri")
+    for number, (name, transcriber) in enumerate(reports, 1):
+        report = page(f"{base}/{name.lower()}")
+        assert f'href="{replay}#post-{number}"' in report
+        assert (
+            f'<span class="transcriber">Transcribed by {transcriber}</span>' in report
+        )
     assert f'href="{base}#reports"' in page(f"{base}/ezuri")
     for path in (product, article, f"{base}/geth", f"{base}/ezuri"):
         assert "mirrodin.js" not in page(path)

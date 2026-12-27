@@ -98,7 +98,7 @@ function orb(faction) {
 
 // Read the archived transcription from its own page so corrections stay in sync.
 // Only append text. The full-page link remains usable if the request fails.
-async function transcript(page, target, full) {
+async function transcript(page, target, full, source) {
   try {
     const response = await fetch(page);
     if (!response.ok) throw new Error("Report unavailable");
@@ -107,6 +107,8 @@ async function transcript(page, target, full) {
     if (!paragraphs.length) throw new Error("Empty report");
     if (full) {
       target.replaceChildren(...paragraphs.map(text => element("p", text)));
+      const credit = doc.querySelector(".byline .transcriber")?.textContent;
+      if (credit) source.prepend(credit + " · ");
     } else {
       const text = paragraphs.join(" ");
       target.textContent = text.length > 154 ? text.slice(0, 154).replace(/\s+\S*$/, "") + "…" : text;
@@ -124,18 +126,21 @@ export function showEntry(marker, entries, entry, expanded, faction, change) {
   begin(full ? "story" : art ? "illustrated" : "textual", entry.title, subtitle);
 
   const links = element("div", "", "pop-links");
+  const source = element("div", "", "pop-source");
+  source.append(link(entry.source_label || "Wizards update", entry.source));
   if (art && !full) {
     const preview = link("", art);
     preview.className = "pop-picture";
     const picture = element("picture");
     if (entry.thumbnail) {
       // Wizards cropped a detail of each sketch for the desktop hexagon.
-      const source = element("source");
-      source.media = "(width >= 930px) and (height >= 490px)";
-      source.srcset = entry.thumbnail;
-      picture.append(source);
+      const thumbnail = element("source");
+      thumbnail.media = "(width >= 930px) and (height >= 490px)";
+      thumbnail.srcset = entry.thumbnail;
+      picture.append(thumbnail);
     }
     const image = new Image();
+    if (entry.kind === "Card scan") image.className = "card-scan";
     image.alt = entry.artist ? entry.title + " by " + entry.artist : entry.title;
     picture.append(image);
     image.src = art;
@@ -150,7 +155,7 @@ export function showEntry(marker, entries, entry, expanded, faction, change) {
     const text = element(full ? "div" : "p", "Loading report…", full ? "reading" : "sample");
     if (full) text.tabIndex = 0;
     details.append(text);
-    transcript(entry.page, text, full);
+    transcript(entry.page, text, full, source);
     links.append(action(full ? "Back to summary" : "Read report", () => change(entry, !full)));
     if (full) links.append(link("Full page", entry.page));
   } else if (art && entry.artist) {
@@ -160,15 +165,12 @@ export function showEntry(marker, entries, entry, expanded, faction, change) {
     if (entry.wallpapers) {
       for (const { size, image } of entry.wallpapers) links.append(link(size, image));
     } else {
-      const label = { "Wallpaper": "Open wallpaper", "Concept art": "Open sketch" };
+      const label = { "Wallpaper": "Open wallpaper", "Concept art": "Open sketch", "Card scan": "Open card" };
       links.append(link(label[entry.kind] || "Open card art", art));
     }
   }
   if (links.childElementCount) details.append(links);
 
-  const source = element("div", "", "pop-source");
-  if (full) source.append("Transcribed by DavFlamerock · ");
-  source.append(link(entry.source.startsWith("/") ? "Wizards update" : "MTG Salvation", entry.source));
   if (entries.length > 1 && !full) {
     const i = entries.indexOf(entry);
     const controls = element("div", "", "cycle");

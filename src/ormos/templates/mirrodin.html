@@ -120,7 +120,7 @@
   </dialog>
   <template id="map-info">
     <p>Wizards published the five panoramas in <a href="/en/articles/savortheflavor/2011/03-16-six-secrets-behind-the-sets">Six Secrets Behind the Sets</a>. You can also see them in the <a href="/flash/09a90a3da01c472aca9b2d10cd7b389b0a92f2ae57f564314acb5861b2bb6d5b">original Flash viewer</a>.</p>
-    <p>Wizards’ <a href="/en/articles/on-the-mirrodin-site">weekly updates</a> tell us which land to visit for each wallpaper, sketch or report. A <a href="https://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/227402-som-world-of-mirrodin-reveals?comment=26">player on MTG Salvation</a> identified Ezuri’s marker.</p>
+    <p>Wizards’ <a href="/en/articles/on-the-mirrodin-site">weekly updates</a> tell us which land to visit for each wallpaper, sketch or report. Links on the Wizards Community forums identify the markers for Platinum Emperion, Trinket Mage, Elesh Norn and Darksteel Relic. A <a href="https://www.mtgsalvation.com/forums/magic-fundamentals/the-rumor-mill/227402-som-world-of-mirrodin-reveals?comment=26">player on MTG Salvation</a> identified Ezuri’s marker.</p>
     <p>The original marker positions are missing. Ormos places the forum transcripts with updates that share their titles. Where only the card illustration survives, you can open the card art from Scryfall.</p>
     <p>Choose Mirran or Phyrexian to filter the map. Updates with no recorded faction appear in both views. Select the central seal to see everything.</p>
   </template>
@@ -147,7 +147,7 @@
   </nav>
   <h1>{{ current.label }}</h1>
   {% if current.source.get("transcriber") %}
-  <p class="byline" data-pagefind-ignore>Transcribed by {{ current.source.transcriber }} on the <a href="{{ source }}">Wizards Community forums</a></p>
+  <p class="byline" data-pagefind-ignore><span class="transcriber">Transcribed by {{ current.source.transcriber }}</span> on the <a href="{{ source }}">Wizards Community forums</a></p>
   {% endif %}
 </header>
 <div class="article-body">{{ body }}</div>

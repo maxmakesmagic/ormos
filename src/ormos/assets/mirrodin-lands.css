@@ -405,6 +405,8 @@ body:has(#land-overlay[open]) { overflow: hidden; }
   font: 1.06rem/1.5 var(--serif);
 }
 @media (width >= 930px) and (height >= 490px) {
+  /* Frame the illustration inside the hexagon. The link opens the full card. */
+  .pop-picture .card-scan { object-position: 50% 7%; transform: scale(1.7); }
   #land-overlay:is(.illustrated, .textual) .pop-inner {
     display: flex;
     align-items: center;
