@@ -61,7 +61,7 @@ archive_source:
   sha256: 8d5213196561b29fee0bc8ccab0484c994c4e221615e18f8cb30b42d6675568b
 render_recovery: []
 ---
-Hello! We're kind of busy around here, what with all the [Players Championship](https://web.archive.org/web/20120831000000/http://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship) and [guild-choosing in Planeswalker Points](https://web.archive.org/web/20120831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/210b). And *Return to Ravnica* previews are going to start this weekend at PAX Prime! So today's Arcana is going to be pretty quick. Check out [Akroma's Memorial](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial) from ***Magic** 2013* and *Future Sight*.
+Hello! We're kind of busy around here, what with all the [Players Championship](https://web.archive.org/web/20120831000000/http://magic.wizards.com/en/events/coverage/watanabe-wins-magic-players-championship) and [guild-choosing in Planeswalker Points](/en/articles/feature/2012/08-31-choose-your-guild). And *Return to Ravnica* previews are going to start this weekend at PAX Prime! So today's Arcana is going to be pretty quick. Check out [Akroma's Memorial](https://web.archive.org/web/20120831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s+Memorial) from ***Magic** 2013* and *Future Sight*.
 
 ![](https://i.ormos.uk/e1/2d/e12d4d4b30f7e07df3d7f54529bbb05a61237717acaa19f5db4aae1553eb9c2b.jpg)
 

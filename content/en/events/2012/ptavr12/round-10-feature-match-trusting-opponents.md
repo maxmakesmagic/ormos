@@ -68,11 +68,11 @@ archive_source:
   sha256: 10394ffa5640550135a819057794134aa46f1397a1f579e9e3c70cce9633e065
 render_recovery: []
 ---
-[Antonino De Rosa vs. Matthias Hunt (Draft)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm9)
+[Antonino De Rosa vs. Matthias Hunt (Draft)](/en/events/2012/ptavr12/round-9-feature-match-go-easy-on-me-okay)
 
 ## Jon Finkel vs. Shahar Shenhar (Draft)
 
-[Michael Hetrick vs. David Ochoa (Draft)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm11)
+[Michael Hetrick vs. David Ochoa (Draft)](/en/events/2012/ptavr12/round-11-feature-match)
 
 You will always remember where you were when you see greatness happen. For me, it was right next to the table, typing on this very laptop, as I watched Jon Finkel deal the final points of damage to win Pro Tour Kuala Lumpur in 2008. By this point in his career, it's impossible to say anything about Finkel's game that hasn't already been said. He is one of the best players (or simply *the* best) to ever play the game, truly loves the game, and seems, by all accounts, to be a legitimately nice guy.
 

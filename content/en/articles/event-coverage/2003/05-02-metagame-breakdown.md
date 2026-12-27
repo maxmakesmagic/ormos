@@ -411,7 +411,7 @@ A strategy as old as the game itself- efficient creatures, and burn to clear the
 
 The MagicSingels.com Invitational was the first to feature this new, exciting deck. Your Move Games members Zvi Mowshowitz and Alex Shvartsman ran it along with Rob Dougherty, the deck’s creator. During their games, tables were filled with insect and bear tokens, and the infinite engines were humming. If you heard a story being told by a player today, odds are it had something to do with a cool play this deck pulled off.
 
-For more information on Verdant Succession, check out the interview with Your Move Games [here](https://web.archive.org/web/20030502000000/http://archive.wizards.com/default.asp?x=sideboard/magicsingles03/succession) and Dougherty’s article on the deck [here](http://www.starcitygames.com/php/news/expandnews.php?Article=4841).
+For more information on Verdant Succession, check out the interview with Your Move Games [here](/en/events/2003/magicsingles03/verdant-succession-tech) and Dougherty’s article on the deck [here](http://www.starcitygames.com/php/news/expandnews.php?Article=4841).
 
 <section class="archive-deck" data-deck id="rob_dougherty_zvi_mowshowitz_and_alex_shvartsman">
 <h2>Rob Dougherty, Zvi Mowshowitz and Alex Shvartsman</h2>

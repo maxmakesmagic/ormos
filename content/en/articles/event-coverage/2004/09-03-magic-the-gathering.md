@@ -81,7 +81,7 @@ Fear not! Our illustrious team of snoops, sleuths, peepers and finks are on hand
 *   [11:16 am](#3) - Online Champ Shigehara Gets Real
 *   [10:42 am](#2) - Tough Table to Draft
 *   [9:45 am](#1) - The Mighty Pen
-*   [Blog and Video Archive](https://web.archive.org/web/20040903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds04/blog3) - Friday
+*   [Blog and Video Archive](/en/events/2004/worlds04/event-coverage-daily-mtg-magic-the-gathering-2) - Friday
 *   [Blog and Video Archive](/en/articles/event-coverage/2004/09-02-magic-the-gathering) - Wednesday
 
 ## BLOG

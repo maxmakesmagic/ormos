@@ -53,7 +53,7 @@ archive_source:
   sha256: 915b0439744a7eff497decceea524f4c879413993d6155c3a728428fc36ce5a3
 render_recovery: []
 ---
-Here is the answer to yesterday's [**Magic**: The Puzzling](https://web.archive.org/web/20020926000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/196).
+Here is the answer to yesterday's [**Magic**: The Puzzling](/en/articles/arcana/2002/09-25-magic-the-puzzling-1994).
 
 1.  Tap all four of your lands for ![Blue mana](/assets/mana/blue.svg)![Blue mana](/assets/mana/blue.svg)![Red mana](/assets/mana/red.svg)![Red mana](/assets/mana/red.svg).
 2.  Cast [merfolk of the pearl trident](https://web.archive.org/web/20020926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=merfolk%2Bof%2Bthe%2Bpearl%2Btrident). Your [keldon warlord](https://web.archive.org/web/20020926000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=keldon%2Bwarlord) is now 6/6.

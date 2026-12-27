@@ -167,7 +167,7 @@ If you win a season championship and have not heard from Wizards of the Coast af
 INVITATIONS: Invitations to the 2009 Magic Online Championship are awarded in the following manner:
 
 *   The Winner of each of the 7 Season Championships of the 2009 Magic Online Championship Series\*
-*   The 2009 Magic Online [Player of the Year](https://web.archive.org/web/20090310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/033109b).\*\*
+*   The 2009 Magic Online [Player of the Year](/en/articles/magiconline/2009/03-31-2009-magic-online-player-of-the-year-race).\*\*
 
 \*In the event that one of the Season Champions has already received an invitation, then the invitation to the 2009 Magic Online Championship will pass down to the next place eligible finisher in that Season’s Championship
 

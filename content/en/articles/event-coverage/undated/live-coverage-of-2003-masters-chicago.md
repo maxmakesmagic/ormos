@@ -198,7 +198,7 @@ Ken Ho, 2-0
 
     *by Sideboard Staff*
 
-*   [Info](https://web.archive.org/web/20211130234600/http://archive.wizards.com/default.asp?x=protour/masters/chicago02facts): Fact Sheet
+*   [Info](/en/events/2002/masters/2002-chicago-masters-tournament-format-document): Fact Sheet
 
     *by Sideboard Staff*
 

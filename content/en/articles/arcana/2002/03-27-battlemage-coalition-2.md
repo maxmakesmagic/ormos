@@ -61,7 +61,7 @@ archive_source:
   sha256: df1e9e797907fcaaefeed2163cfd49e0ef20b18f535dd015e805b85472efbb91
 render_recovery: []
 ---
-As Matt Cavotta referred to in his [interview](https://web.archive.org/web/20020327000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/28), each Battlemage from *Planeshift* contains two parts of the Coalition symbol in its artwork, corresponding to the two kicker colors each card has.
+As Matt Cavotta referred to in his [interview](/en/articles/behind-the-canvas/2002/03-27-behind-the-canvas-matt-cavotta), each Battlemage from *Planeshift* contains two parts of the Coalition symbol in its artwork, corresponding to the two kicker colors each card has.
 
 The five Battlemages are shown below (clockwise from top-left: [Thornscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornscape+Battlemage), [Sunscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunscape+Battlemage), [Stormscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormscape+Battlemage), [Nightscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightscape+Battlemage), and [Thunderscape Battlemage](https://web.archive.org/web/20020327000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderscape+Battlemage)) with the Coalition symbols highlighted. Check your other kicker cards for Coalition symbols, too!
 

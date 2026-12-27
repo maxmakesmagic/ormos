@@ -74,4 +74,4 @@ Did you see the videos that Nate Holt and Shawn Kornhauser put together after Pr
   
   
 
-You can learn more about Nate and Shawn in [Brian David-Marshall's interview with them](https://web.archive.org/web/20120319000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/twtw/185) in The Week That Was and you can follow Nate on Twitter: [@WalkThePlanes](http://twitter.com/walktheplanes).
+You can learn more about Nate and Shawn in [Brian David-Marshall's interview with them](/en/articles/theweekthatwas/2012/03-09-media-coverage) in The Week That Was and you can follow Nate on Twitter: [@WalkThePlanes](http://twitter.com/walktheplanes).

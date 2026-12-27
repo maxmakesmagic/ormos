@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to the second *New Phyrexia* Preview Week. Last week I talked about [the creation of Phyrexia mana](https://web.archive.org/web/20110502000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/140). This week I'm going to pull back the discussion a bit to talk about a bigger-picture design issue, something that the design team had to deal with from day one. That issue: making the set feel Phyrexian. In today's column I'll be walking through the set pointing out the many ways we accomplished this task. Yes, today is all about eeeeevil. (Imagine me putting my pinky to the corner of my mouth—yes, somehow *New Phyrexia* makes me keep referencing *Austin Powers.)*
+Welcome to the second *New Phyrexia* Preview Week. Last week I talked about [the creation of Phyrexia mana](/en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery). This week I'm going to pull back the discussion a bit to talk about a bigger-picture design issue, something that the design team had to deal with from day one. That issue: making the set feel Phyrexian. In today's column I'll be walking through the set pointing out the many ways we accomplished this task. Yes, today is all about eeeeevil. (Imagine me putting my pinky to the corner of my mouth—yes, somehow *New Phyrexia* makes me keep referencing *Austin Powers.)*
 
 Faces of Evil
 
@@ -93,7 +93,7 @@ Knowing what the bull's-eye is and hitting it are two very different things. The
 
 Riding in *Scars*
 
-The first place for *New Phyrexia* to start was to look at what *Scars of Mirrodin* and *Mirrodin Besieged* did for their Phyrexian-stamped cards. The low hanging fruit was "do more of that." During [my preview of *Scars of Mirrodin*](https://web.archive.org/web/20110502000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/109), I talked about how in order for a card to be considered Phyrexian, and thus get the Phyrexian watermark, it had to have one of six qualities:
+The first place for *New Phyrexia* to start was to look at what *Scars of Mirrodin* and *Mirrodin Besieged* did for their Phyrexian-stamped cards. The low hanging fruit was "do more of that." During [my preview of *Scars of Mirrodin*](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3), I talked about how in order for a card to be considered Phyrexian, and thus get the Phyrexian watermark, it had to have one of six qualities:
 
 > 1.  The card's rules text mentions poison.
 > 2.  The card's rules text mentions proliferate.
@@ -162,7 +162,7 @@ This was the one category I listed that raised the most eyebrows. *Scars of Mirr
 
 ![](https://i.ormos.uk/cd/c1/cdc167c66dcd675436648fb634d3994318c51fe457a66c2e93a75d4e845a0f80.jpg)  
 
-Obviously the biggest use of life as a payment was the topic of my column last week: [Phyrexian mana](https://web.archive.org/web/20110502000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/140). It's the biggest "new thing" in the set and as you will see its presence will be felt strongly in all formats. That's not much else to add as I covered this mechanic pretty well last week. I just want to point out the Phyrexian mana card that most tickles my designer sensibilities:
+Obviously the biggest use of life as a payment was the topic of my column last week: [Phyrexian mana](/en/articles/makingmagic/2011/04-25-phyrexian-powers-international-mana-mystery). It's the biggest "new thing" in the set and as you will see its presence will be felt strongly in all formats. That's not much else to add as I covered this mechanic pretty well last week. I just want to point out the Phyrexian mana card that most tickles my designer sensibilities:
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Metamorph)](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Metamorph)
 

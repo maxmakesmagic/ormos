@@ -60,11 +60,11 @@ archive_source:
   sha256: 5137560f071e4e80c694bdc4a2d1cee0661cc6ff3cc5c9c1c165d1095eeb8a84
 render_recovery: []
 ---
-[Frank Karsten vs. Jun'ya Iyanaga (Draft)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm10)
+[Frank Karsten vs. Jun'ya Iyanaga (Draft)](/en/events/2012/ptrtr12/round-10-scavengers-assemble)
 
 ## John Cuvelier vs. Jarvis Yu (Draft)
 
-[Orrin Beasley (Scapeshift) vs. Christian Calcano (Doran)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
+[Orrin Beasley (Scapeshift) vs. Christian Calcano (Doran)](/en/events/2012/ptrtr12/round-12-land-battles)
 
 * * *
 

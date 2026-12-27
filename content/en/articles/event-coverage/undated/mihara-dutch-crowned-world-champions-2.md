@@ -301,7 +301,7 @@ Team Japan
 
     *by Hanno Terbuyken and Tim Willoughby*
 
-*   [Column](https://web.archive.org/web/20220816063143/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af147): Lessons at the Louvre
+*   [Column](/en/articles/latestdevelopments/2006/12-01-lessons-at-the-louvre): Lessons at the Louvre
 
     *by Randy Buehler*
 

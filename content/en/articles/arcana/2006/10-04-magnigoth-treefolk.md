@@ -129,7 +129,7 @@ In the background of Fervent Charge, a magnigoth treefolk joins an army of sapro
 ![Fervent_Charge_640](https://i.ormos.uk/66/34/66340ff53dbe5d49459521d76da990fb60308a9c407ffc2a71fc5a56ea3d0b34.jpg)  
  *Fervent Charge art by Mark Tedin* 
 
-As you can see, the visual design for Daren Bader’s Verdeloth the Ancient was tightly in line with the other magnigoths. Did any magnigoths survive the apocalypse and the coming of Karona? Doubtful, judging by the [devastation wreaked](https://web.archive.org/web/20061004000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1175) on Dominaria’s forests. But at least, thanks to the timeshifted cards, we get to see Verdeloth back in action. (Note the snakelike saprolings streaming over Verdeloth’s bark.)
+As you can see, the visual design for Daren Bader’s Verdeloth the Ancient was tightly in line with the other magnigoths. Did any magnigoths survive the apocalypse and the coming of Karona? Doubtful, judging by the [devastation wreaked](/en/articles/arcana/2006/10-02-time-spiral-style-guide-green) on Dominaria’s forests. But at least, thanks to the timeshifted cards, we get to see Verdeloth back in action. (Note the snakelike saprolings streaming over Verdeloth’s bark.)
 
 ![Verdeloth_the_Ancient_640](https://i.ormos.uk/22/d0/22d0913197973b28b41a07613cae3785fc466e3ae49804cd3e9042a82b6b60b9.jpg)  
  *Verdeloth the Ancient art by Daren Bader*

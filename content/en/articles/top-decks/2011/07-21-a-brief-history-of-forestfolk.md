@@ -330,7 +330,7 @@ And yet, we saw eight [Solemn Simulacrum](https://web.archive.org/web/2011072100
 
 [Solemn Simulacrum](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) is a special card, and offers a lot to be excited about. In the Kobe finals we saw the mighty Nassif with a big green big mana deck, against Kuroda piloting a Tsuyoshi Fujita–designed burn deck. The two decks probably couldn't be more different, but they both took advantage of [Solemn Simulacrum](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum): Gabe used it to ramp to more and more mana for his [Tooth and Nail](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail), while Kuroda fueled [Shrapnel Blast](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shrapnel+Blast) while getting a little bit back.
 
-[Last week's Top Decks](https://web.archive.org/web/20110721000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/td/151) was entitled "Play [Dismember](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)!" ... Well you know what? Now that we have M12, I think maybe you should think about playing [Solemn Simulacrum](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)!
+[Last week's Top Decks](/en/articles/top-decks/2011/07-14-play-dismember) was entitled "Play [Dismember](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember)!" ... Well you know what? Now that we have M12, I think maybe you should think about playing [Solemn Simulacrum](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)!
 
 [![](https://i.ormos.uk/29/0b/290bce8638dd3cdfd755369d00a95dcdea69a86b346db3298f2a553bef035fb9.jpg)](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum)
 
@@ -499,7 +499,7 @@ Basically, a colorless [Rampant Growth](https://web.archive.org/web/201107210000
 
 Well, enough of [Solemn Simulacrum](https://web.archive.org/web/20110721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Solemn+Simulacrum) version 1.0.
 
-This past weekend was the [Japan National Championship](https://web.archive.org/web/20110721000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/jpnat11/welcome), and our first look at that card in the current Standard format. How did it do?
+This past weekend was the [Japan National Championship](/en/events/2011/jpnat11/ishida-the-man-of-steel-at-japan-nationals-2011), and our first look at that card in the current Standard format. How did it do?
 
 <section class="archive-deck" data-deck id="ryoichi_tamadas_valakut">
 <h2>Ryoichi Tamada's Valakut</h2>

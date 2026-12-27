@@ -174,7 +174,7 @@ As the block's theme start's taking shape, I'll have a better idea of where thes
 Small Set – Winter, 2009  
 Small Set – Spring, 2009
 
-This block is the impetus for today's column. You see, I've started thinking about these sets (mostly about the theme and lead designer). That means they need codenames. Normally, R&D generates codenames (for history of R&D codenames, see my column “[Codename of the Game](https://web.archive.org/web/20050502000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr33)”), but as I was putting together the list of candidates for R&D to consider, it dawned on me, why let R&D have all the fun? I have tens of thousands of faithful readers that have proven interested in having input on all aspects of the game. Why not codenames?
+This block is the impetus for today's column. You see, I've started thinking about these sets (mostly about the theme and lead designer). That means they need codenames. Normally, R&D generates codenames (for history of R&D codenames, see my column “[Codename of the Game](/en/articles/makingmagic/2002/08-12-codename-of-the-game)”), but as I was putting together the list of candidates for R&D to consider, it dawned on me, why let R&D have all the fun? I have tens of thousands of faithful readers that have proven interested in having input on all aspects of the game. Why not codenames?
 
 So today, I am going to let all of you pick the codenames for the 2008-2009 block. Just don't let it go to your heads. I'll give you the ten choices I was going to give to R&D. But before I reveal the choices, I thought I'd give you a little rundown on what was and wasn't allowed. Here's our current criteria:
 

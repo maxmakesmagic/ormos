@@ -60,11 +60,11 @@ archive_source:
   sha256: f988e6a8c0565857986365eb78875c7bac5194f45fe023b3ecc16b32f858f8e9
 render_recovery: []
 ---
-[Martin Jůza vs. Ben Stark (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm1) 
+[Martin Jůza vs. Ben Stark (Draft)](/en/events/2013/wc13/round-1-the-predatory-leash) 
 
 ## Willy Edel vs. Shahar Shenhar (Draft)
 
-[Eric Froehlich vs. Josh Utter-Leyton (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm3)
+[Eric Froehlich vs. Josh Utter-Leyton (Draft)](/en/events/2013/wc13/round-3-value-town)
 
 * * *
 

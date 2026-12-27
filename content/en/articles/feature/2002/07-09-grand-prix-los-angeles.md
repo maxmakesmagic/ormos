@@ -146,7 +146,7 @@ Friday, November 22, 2002
  Location: Los Angeles Airport Marriott Hotel, 5855 West Century Boulevard, Los Angeles, CA  
  Prizes: Top 4 players each receive a Third-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix-Los Angeles Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Los Angeles. A complete schedule of Grand Prix-Los Angeles Trial tournaments can be found [here](https://web.archive.org/web/20020709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/losangeles02/trials) 
+Other Grand Prix-Los Angeles Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Los Angeles. A complete schedule of Grand Prix-Los Angeles Trial tournaments can be found [here](/en/events/2002/losangeles02/grand-prix-los-angeles-trial-schedule) 
 
 **ARTISTS**  
 To be announced. Check back later for more information.

@@ -48,14 +48,14 @@ render_recovery: []
 
  
 
-*   [Top 8 Decklists](https://web.archive.org/web/20080528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthol08/top8decks)
+*   [Top 8 Decklists](/en/events/2008/pthol08/top-8-decklists)
 *   [Day Two Decklists](/en/articles/event-coverage/2008/05-25-decklists-day-two-decklists)
 *   [Day One Decklists, A-M](/en/articles/event-coverage/2008/05-29-decklists-day-one-decklists-a-m)
 *   [Day One Decklists, N-Z](/en/articles/event-coverage/2008/05-29-decklists-day-one-decklists-n-z)
 
  
 
-[Pro Tour–Hollywood](https://web.archive.org/web/20080528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthol08/welcome) has come and gone. Charles Gindy reminded us what Sol Malka tried to tell us so many years ago and Uri Peleg confirmed last December: green and black is an extremely powerful combination. The Pros are done with Standard for now (with the exception of a Grand Prix in Buenos Aries) and are leaving it to those of us looking to [earn an invitation to our National Championships](https://web.archive.org/web/20080528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals). If you're one of those many, you've probably busied yourself with the task of reading and re-reading the coverage from the Pro Tour, looking to learn what the Pros thought and how they made their deck choices, and trying to get the benefits of their hard work while also trying to see what went wrong.
+[Pro Tour–Hollywood](/en/events/2008/pthol08/gindy-puts-name-in-lights) has come and gone. Charles Gindy reminded us what Sol Malka tried to tell us so many years ago and Uri Peleg confirmed last December: green and black is an extremely powerful combination. The Pros are done with Standard for now (with the exception of a Grand Prix in Buenos Aries) and are leaving it to those of us looking to [earn an invitation to our National Championships](https://web.archive.org/web/20080528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/regionals). If you're one of those many, you've probably busied yourself with the task of reading and re-reading the coverage from the Pro Tour, looking to learn what the Pros thought and how they made their deck choices, and trying to get the benefits of their hard work while also trying to see what went wrong.
 
 I have taken this information directly from the coverage, copying each round's results into an Excel file and then adding in the deck choice of each player (thanks to all the decklists being posted). As is frequently the case, the winning deck is not necessarily the winningest deck. The more popular a deck is, the harder it is for that deck to have the best winning percentage. Without any further statistical generalizations, let's get to the numbers. First and foremost, a breakdown by archetype:
 

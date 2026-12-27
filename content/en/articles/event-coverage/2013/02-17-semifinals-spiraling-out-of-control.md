@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Eric Froehlich (Saito Zoo) vs. Tom Martell (The Aristocrats)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/sf1)
+[Eric Froehlich (Saito Zoo) vs. Tom Martell (The Aristocrats)](/en/events/2013/ptgtc13/semifinals-royal-reckonings)
 
 ## Joel Larsson (UWR Flash) vs. Ben Stark (Esper Control)
 
-[Joel Larsson (UWR Flash) vs. Tom Martell (The Aristocrats)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/finals)
+[Joel Larsson (UWR Flash) vs. Tom Martell (The Aristocrats)](/en/events/2013/ptgtc13/finals-triumphant-aristocracy)
 
 Joel Larsson is known as many things. He's a celebrated streamer on [Twitch](https://web.archive.org/web/20130217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twitch)TV. He's the pro with the highest Limited match win percentage in 2012. He's Brian Kibler's good twin. He'd really like to be known as a Pro Tour Champion. His opponent, Ben Stark, knows what that's like, and is prepared to do what it takes to hoist the trophy a second time.
 

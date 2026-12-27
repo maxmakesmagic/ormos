@@ -75,7 +75,7 @@ Got a story suggestion? [Discuss 2005 Pro Tour Columbus](https://web.archive.org
 
  
 
-*   Manuel Bevand, whose "Kitty" deck we profiled as one of the [rogues](https://web.archive.org/web/20041029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptcol05/feat4) Friday, lost in his last round to finish at 4-4, bouncing him out of competition for Day 2. However, he did manage to finish in the top 128 players, giving him just enough Pro Tour points to hop on the gravy train.
+*   Manuel Bevand, whose "Kitty" deck we profiled as one of the [rogues](/en/events/2004/ptcol05/live-coverage-of-2005-pro-tour-columbus-56) Friday, lost in his last round to finish at 4-4, bouncing him out of competition for Day 2. However, he did manage to finish in the top 128 players, giving him just enough Pro Tour points to hop on the gravy train.
 
  
 
@@ -119,7 +119,7 @@ While the American veterans have clearly been struggling to keep up with the res
 **Age:** 17  
 **Deck:** Reanimator  
 **Table Position for Round 9:** 10  
-**Bio:** McGee first made headlines at U.S. Nationals in 2003, when he [finished Day 1 undefeated](https://web.archive.org/web/20041029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/natus03/jssnat) and chose to stay in the main event as opposed to dropping to play in the JSS. He finished that tournament just out of the money in 22nd place, and has been on and off the Pro Tour since.
+**Bio:** McGee first made headlines at U.S. Nationals in 2003, when he [finished Day 1 undefeated](/en/events/2003/natus03/jssers-at-nationals) and chose to stay in the main event as opposed to dropping to play in the JSS. He finished that tournament just out of the money in 22nd place, and has been on and off the Pro Tour since.
 
 **Name:** Mitch Tamblyn  
 **Age:** 17  
@@ -133,7 +133,7 @@ While the American veterans have clearly been struggling to keep up with the res
 
 *by Ted Knutson*
 
-Sitting in the main walkway of the convention hall near the Feature Match area is a strange-looking enclosed box. Sitting inside this box Sunday morning, trapped like monkeys in a zoo, will be the [live webcast](https://web.archive.org/web/20041029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) commentary team of Randy Buehler, Mike Flores, and Osyp Lebedowicz.
+Sitting in the main walkway of the convention hall near the Feature Match area is a strange-looking enclosed box. Sitting inside this box Sunday morning, trapped like monkeys in a zoo, will be the [live webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) commentary team of Randy Buehler, Mike Flores, and Osyp Lebedowicz.
 
 ![](https://i.ormos.uk/6f/67/6f67c8e14214b6e636f8979be34793178f716c3288db84e4df42afd43d0d90c3.jpg)*Soon to be the home of some of Magic's top names*
 

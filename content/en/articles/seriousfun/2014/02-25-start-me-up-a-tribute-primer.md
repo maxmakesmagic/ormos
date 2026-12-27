@@ -86,7 +86,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Five weeks ago, [I wrote the preview article](https://web.archive.org/web/20140225000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/282) for [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Wreathed+Phoenix). In that article, I laid out why tribute is such an interesting mechanic.
+Five weeks ago, [I wrote the preview article](/en/articles/seriousfun/2014/01-14-two-for-one-sale-on-now) for [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame-Wreathed+Phoenix). In that article, I laid out why tribute is such an interesting mechanic.
 
 > Tribute, on the other hand, makes a card actively worse in one-on-one matches than it is in multiplayer games. When there is only one opponent, that player is going to give you the version of the card that you want the least. With multiple opponents, you can pick the opponent who is most likely to give you what you want.... tribute makes a card worse in one on one but better in multiplayer.
 

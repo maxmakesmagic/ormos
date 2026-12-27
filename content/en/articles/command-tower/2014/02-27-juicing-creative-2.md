@@ -494,7 +494,7 @@ There's more than color and card types to consider cutting. Have you ever consid
 
 > —Taz
 
-There are several different flavors of "Pauper Commander" out there, and the one I'm most familiar with is [using commons for every card](https://web.archive.org/web/20140227000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/139). However you choose to dial down (or up!) the rarer cards in your deck, the insight from looking across new swaths of options is an enlightening experience. 
+There are several different flavors of "Pauper Commander" out there, and the one I'm most familiar with is [using commons for every card](/en/articles/seriousfun/2011/04-19-cheap-date). However you choose to dial down (or up!) the rarer cards in your deck, the insight from looking across new swaths of options is an enlightening experience. 
 
 But using a restriction to build decks doesn't have to mean being serious, as [@GolgariGlenRoss](https://twitter.com/@GolgariGlenRoss) from Twitter shared: 
 
@@ -647,7 +647,7 @@ But using a restriction to build decks doesn't have to mean being serious, as [@
 > 
 > —@GolgariGlenRoss
 
-I have a bit of a soft spot for ["Sekki, Pronunciation's Guide" that Matt Cavotta used to sprinkle into his flavor-focused column](https://web.archive.org/web/20140227000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mc2) (since I'm awful at pronunciations). An entire Commander deck built around the principle of difficult-to-say cards sounds exactly like the kind of wacky deck I'd enjoy playing, and it's certainly an idea I hadn't considered before. 
+I have a bit of a soft spot for ["Sekki, Pronunciation's Guide" that Matt Cavotta used to sprinkle into his flavor-focused column](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos) (since I'm awful at pronunciations). An entire Commander deck built around the principle of difficult-to-say cards sounds exactly like the kind of wacky deck I'd enjoy playing, and it's certainly an idea I hadn't considered before. 
 
 A Commander idea I haven't been able to try building for myself is using a point system to determine the winner of a game. Instead of the strict and severe requirement of just "be the last player standing," a point system applies restrictions that incentivize achieving things throughout the game.
 

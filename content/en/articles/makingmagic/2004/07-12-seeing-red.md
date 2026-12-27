@@ -69,7 +69,7 @@ archive_source:
   sha256: 09e1c04557cb09498c20977494768d1377ba6bb598daadbdef03a5a4238210d1
 render_recovery: []
 ---
-Welcome to Red Week! …Finally! This is the fifth in a series of theme weeks dedicated to the five colors of **Magic**. (The previous four weeks were “[It's Not Easy Being Green](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr43)”, “[The Great White Way](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr57)”, “[True Blue](https://web.archive.org/web/20040712000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr84)”, and “[In the Black](/en/articles/makingmagic/2004/02-02-in-the-black)”). If you haven't read them yet I strongly urge you to take a peek. 
+Welcome to Red Week! …Finally! This is the fifth in a series of theme weeks dedicated to the five colors of **Magic**. (The previous four weeks were “[It's Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)”, “[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)”, “[True Blue](/en/articles/makingmagic/2003/08-11-true-blue)”, and “[In the Black](/en/articles/makingmagic/2004/02-02-in-the-black)”). If you haven't read them yet I strongly urge you to take a peek. 
 
 ### How About Another Slice of Pie?
 

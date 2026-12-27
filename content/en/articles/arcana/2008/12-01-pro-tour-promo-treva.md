@@ -71,4 +71,4 @@ You can get your copy of [Treva, the Renewer](https://web.archive.org/web/200812
 
 ![Chrome Mox](https://i.ormos.uk/3c/64/3c6437957451181204127e1edb6164c1491ab203e3ac3653931c016e9ff5df4c.jpg)  
 
-This shiny [Chrome Mox](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) can be yours for attending any 2009 Grand Prix (while supplies last). You can see the complete schedule for next season [here](https://web.archive.org/web/20081201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/112008a).
+This shiny [Chrome Mox](https://web.archive.org/web/20081201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chrome+Mox) can be yours for attending any 2009 Grand Prix (while supplies last). You can see the complete schedule for next season [here](/en/articles/feature/2008/11-20-2009-grand-prix-schedule-announced).

@@ -53,11 +53,11 @@ archive_source:
   sha256: 871713fa8b0e3cc7f8290fd2ad1c243ad7c9e27c219b9709d3f28779dd11e1f1
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604064118/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers-na)  
+ **[North American Qualifiers](/en/events/2002/venice02/2002-pro-tourvenice-qualifiers-4)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604064118/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers-la)  
- [European Qualifiers](https://web.archive.org/web/20090604064118/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers-europe)  
+ [European Qualifiers](/en/events/2002/venice02/2002-pro-tourvenice-qualifiers-7)  
  [Asian Qualifiers](https://web.archive.org/web/20090604064118/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers-asia)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090604064118/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/venice02/qualifiers-aunz)** 
+ [Australia and New Zealand Qualifiers](/en/events/2002/venice02/2002-pro-tourvenice-qualifiers-9)** 
 
 ### ENTRY FEE
 

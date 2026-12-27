@@ -71,7 +71,7 @@ render_recovery: []
 ---
 Are you familiar with EDH? If you're not, here are the absolute basics: it's a player-created format in which each player selects a Legend to be the General, then makes a hundred-card deck based on that General's colors. And no card other than basic lands appears more than once. It's a lot of fun, and it's an entirely community-maintained format.
 
-With that out of the way, we have an exciting announcement today! There are more details in [Aaron Forsythe's article](https://web.archive.org/web/20101202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/119k) today, but here are the basics.
+With that out of the way, we have an exciting announcement today! There are more details in [Aaron Forsythe's article](/en/articles/feature/2010/12-02-magic-the-gathering-commander) today, but here are the basics.
 
 ![](https://i.ormos.uk/90/1f/901fe45eb0999afb55ea8b6d29fa1aff511d15776604a9bef12f3e4cac04c4eb.jpg)  
 
@@ -90,6 +90,6 @@ The 51 new cards will be legal in Eternal formats (that's Vintage and Legacy), b
 
 ![](https://i.ormos.uk/13/0d/130d1efe4783953a282eb1df86214343cad8282a5df5c93dfb5a77086eda2bd9.jpg)  
 
-For more information about this, go read [Aaron Forsythe's article](https://web.archive.org/web/20101202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/119k). And you should really go check out [mtgcommander.net](http://mtgcommander.net/questions.html). They've got a preview card already!
+For more information about this, go read [Aaron Forsythe's article](/en/articles/feature/2010/12-02-magic-the-gathering-commander). And you should really go check out [mtgcommander.net](http://mtgcommander.net/questions.html). They've got a preview card already!
 
 ![](https://i.ormos.uk/dd/82/dd822e6f59edb182486a75042ef380dbd556eb3a7feb4dd3b93ab1d0dde48911.jpg)

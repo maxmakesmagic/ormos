@@ -61,7 +61,7 @@ archive_source:
   sha256: 690daa86793e287b253690498bb8d7d91fa5d4ceaf897a56e62014f79b229503
 render_recovery: []
 ---
-Last year, Wizards of the Coast put out a call to a bunch of Seattle-area game developers to see if they'd like to come down to Renton to [play some *Magic* with us](https://web.archive.org/web/20140709000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1163). More than 100 people showed up from eleven different developers.
+Last year, Wizards of the Coast put out a call to a bunch of Seattle-area game developers to see if they'd like to come down to Renton to [play some *Magic* with us](/en/articles/feature/2013/02-06-the-inaugural-magic-the-gathering-game-dev-rumble). More than 100 people showed up from eleven different developers.
 
 ![](https://i.ormos.uk/43/3b/433b2895b09efdbbf608bd67aa0b14541377b9b9f3a9210932632f9c8e7402c9.jpg)
 

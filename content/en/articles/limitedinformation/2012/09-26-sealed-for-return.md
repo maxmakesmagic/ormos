@@ -93,7 +93,7 @@ You see, the *Return to Ravnica* Prerelease isn't your average Prerelease. Inste
 
 Oh, and another thing: At the *Return to Ravnica* Prerelease, you're allowed to play your [Prerelease promo card](https://web.archive.org/web/20120926000000/https://magic.wizards.com/en/node/646831) in your sealed deck!
 
-If you want to learn more about what to expect this weekend (and to get more information about the guilds themselves), you should definitely read Tim Willoughby's *Return to Ravnica* [Prerelease Primer](https://web.archive.org/web/20120926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/214).
+If you want to learn more about what to expect this weekend (and to get more information about the guilds themselves), you should definitely read Tim Willoughby's *Return to Ravnica* [Prerelease Primer](/en/articles/feature/2012/09-24-return-to-ravnica-prerelease-primer).
 
 Personally, I'm going to play Izzet. I'm happy to play blue-red in Limited even when there isn't a (obviously) good reason to do it (because I love the color combination so much). So if I'm going to get a guaranteed [Hypersonic Dragon](https://web.archive.org/web/20120926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypersonic+Dragon) for my deck simply by choosing Izzet, the decision is kind of a no-brainer for me.
 

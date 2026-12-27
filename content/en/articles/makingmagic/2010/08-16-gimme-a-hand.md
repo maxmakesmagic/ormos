@@ -184,7 +184,7 @@ Since I brought up [Serum Powder](https://web.archive.org/web/20100816000000/htt
 
 ![](https://i.ormos.uk/0c/01/0c019245c9a4ee71f19d79f0d21a4f2a4c77b259e5dd691110cc9fcc704cdbee.jpg)  
 
-The answer is that Ramp;D didn't design it. You did. Okay, technically that "you" was a man named Gerard Pfiefer who submitted the card for the very first [You Make the Card](https://web.archive.org/web/20100816000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/5) promotion we ran back in 2002 ([Forgotten Ancient](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) was the card you all ended up making.) Here's what Gerard submitted: (remember that this was designed to go on a green creature)
+The answer is that Ramp;D didn't design it. You did. Okay, technically that "you" was a man named Gerard Pfiefer who submitted the card for the very first [You Make the Card](/en/articles/youmakethecard/2002/01-16-you-make-the-card) promotion we ran back in 2002 ([Forgotten Ancient](https://web.archive.org/web/20100816000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient) was the card you all ended up making.) Here's what Gerard submitted: (remember that this was designed to go on a green creature)
 
 > **Mulligan Man**  
 > If you draw CARDNAME in your initial hand, you may reveal it to all players. If you do, shuffle your hand into your library and draw a new hand of seven cards.
@@ -241,7 +241,7 @@ The answer was there was still none. You can click [here](https://web.archive.or
 
 I couldn't find the document, but sometime during 1994 the Duelists' Convocation put out the very first mulligan rule. You were allowed to shuffle your hand into your library and draw a new hand of seven cards if and only if you had exactly 0, 1 or 7 lands in your hand (which you had to reveal to your opponent).
 
-The "Paris" mulligan or what is mostly just known as "the mulligan rule" was introduced at the 1997 Pro Tour–Los Angeles. The second (and first Constructed) Pro Tour to use the rule was Pro Tour–Paris but I guess the "Los Angeles" mulligan just sounded less sexy. Former Pro Player and then Wizards employee Matt Hyra, who came up with it while judging tournaments in the Wizards of the Coast Game Center, created the "Paris" mulligan. (Wizards for a short period of time got into retail gaming.) If you want to learn more about mulligans, feel free to check out [my column](https://web.archive.org/web/20100816000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr112) from Mulligan Week back in 2004.
+The "Paris" mulligan or what is mostly just known as "the mulligan rule" was introduced at the 1997 Pro Tour–Los Angeles. The second (and first Constructed) Pro Tour to use the rule was Pro Tour–Paris but I guess the "Los Angeles" mulligan just sounded less sexy. Former Pro Player and then Wizards employee Matt Hyra, who came up with it while judging tournaments in the Wizards of the Coast Game Center, created the "Paris" mulligan. (Wizards for a short period of time got into retail gaming.) If you want to learn more about mulligans, feel free to check out [my column](/en/articles/makingmagic/2004/02-23-starting-over) from Mulligan Week back in 2004.
 
 Draw #7
 

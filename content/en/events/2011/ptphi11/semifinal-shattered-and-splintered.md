@@ -68,11 +68,11 @@ archive_source:
   sha256: 1a278ed865c6ec81e9772307b8eb77b5d44d20b99fe9c2829c5ee94a584ef1a9
 render_recovery: []
 ---
-[Samuele Estratti vs. Andrejs Prost](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/qf4)
+[Samuele Estratti vs. Andrejs Prost](/en/events/2011/ptphi11/quarterfinal-combo-corner)
 
 ## Samuele Estratti (Pester Twin) vs. Chikara Nakajima (Affinity)
 
-[Sam Black vs. Josh Utter-Leyton](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/sf2)
+[Sam Black vs. Josh Utter-Leyton](/en/events/2011/ptphi11/semifinal-slam-it)
 
 Chikara Nakajima had exploded out of his quarterfinal with some outrageous opening hands from his mono-red Affinity deck, leaving Max Sjöblom bruised and battered in his quarter-final despite having made a strong start. Sjöblom had been playing the Blue-Red [Pyromancer Ascension](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension) combo, and Nakajima faced a similar opponent in his semi-final matchup against [Splinter Twin](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin).
 

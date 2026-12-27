@@ -85,7 +85,7 @@ archive_source:
   sha256: fb92dfea278e8f081161a22835bff623ab52e8a2b3eb9f4512866f4640bd3550
 render_recovery: []
 ---
-Onthe hundredth week of **magicthegathering.com**, I took a look back at my first hundred week's worth of columns (in a column titled, of course, “[One Hundred and Counting](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr99)”). I used that column as a chance to do two things. Reminisce with those readers that remembered the columns and fill in the newer readers on what columns I had done. The column was well received, enough so that I decided to do one every hundred weeks.
+Onthe hundredth week of **magicthegathering.com**, I took a look back at my first hundred week's worth of columns (in a column titled, of course, “[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”). I used that column as a chance to do two things. Reminisce with those readers that remembered the columns and fill in the newer readers on what columns I had done. The column was well received, enough so that I decided to do one every hundred weeks.
 
 Well, guess what? Time for part two, dealing with weeks 101 through 200. As I did last time, I will give a brief synopsis of each column and bring up any interesting tidbits surrounding it. And I will rate each one on a five point scale to clue you into which columns you might want to glance at or avoid. The scale I'm using is the same as last time. Here it is for those of you that did not read my last recap column or simply cannot remember details from something written one hundred weeks ago:
 
@@ -105,7 +105,7 @@ I make an effort to do a mailbag column several times a year. Besides always bei
 
 ### Week #103 (December 15, 2003) – “[Type I, Take 2](/en/articles/makingmagic/2003/12-15-type-1-take-2)” (\*\*)
 
-Every once in a while (every year or two) I write a column about Vintage (aka Type I). I had written what I felt was a very good column entitled “[Playing to Type I](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr29)” the year before. When I sat down to write my new column I realized that I wanted to repeat a lot of points I had made while also wanting to comment on a few of my older points. Then it hit me that it might be cool to rerun the old column with a new editorial. Sort of like having a DVD with the director commentary. That was the idea anyway. The column didn't go over that well because many readers felt I had slacked off by just rerunning an old column. No one seemed to notice that my commentary was as long as the original column (well, close anyway). If you care about Type I, I do recommend you take the time to read this column.
+Every once in a while (every year or two) I write a column about Vintage (aka Type I). I had written what I felt was a very good column entitled “[Playing to Type I](/en/articles/makingmagic/2002/07-15-playing-to-type-1)” the year before. When I sat down to write my new column I realized that I wanted to repeat a lot of points I had made while also wanting to comment on a few of my older points. Then it hit me that it might be cool to rerun the old column with a new editorial. Sort of like having a DVD with the director commentary. That was the idea anyway. The column didn't go over that well because many readers felt I had slacked off by just rerunning an old column. No one seemed to notice that my commentary was as long as the original column (well, close anyway). If you care about Type I, I do recommend you take the time to read this column.
 
 ### Week #104 (December 22, 2003) – “[Rules of the Game](/en/articles/makingmagic/2003/12-22-rules-of-the-game)” (REPEAT) (\*\*\*\*\*)
 
@@ -159,7 +159,7 @@ It was slivers week so I talked about the design of slivers. And when I say I ta
 
 ### Week #116 (March 15, 2004) – “[Loose Ends](/en/articles/makingmagic/2004/03-15-loose-ends)” (\*\*\*)
 
-While preparing my last recap column (“[One Hundred and Counting](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr99)”), I realized that there were a number of issues that I mentioned but had never followed up on. As such, I asked my readers for any loose ends they were interested in hearing about.
+While preparing my last recap column (“[One Hundred and Counting](/en/articles/makingmagic/2003/11-24-one-hundred-and-counting)”), I realized that there were a number of issues that I mentioned but had never followed up on. As such, I asked my readers for any loose ends they were interested in hearing about.
 
 ### Week #117 (March 22, 2004) – “[A Cycling Built For Two](/en/articles/makingmagic/2004/03-22-a-cycling-built-for-two)” (\*\*\*)
 
@@ -169,7 +169,7 @@ It was cycling week and so I did to cycling what I did for slivers two weeks bac
 
 This column took way longer than expected due to the amazing response I got to my original “[Talk To Me](/en/articles/makingmagic/2004/02-16-talk-to-me)” column. The results were fascinating and clearly have had a big impact in my role as Head **Magic** Designer. Most players know what they like, but it is fascinating to see what everyone else likes. I find that most players deviate in several ways from the larger group.
 
-### Week #119 (April 5, 2004) – “[*Unhinged* or No?](/en/articles/makingmagic/2004/04-05-unhinged-or-no)/[The original April 1st announcement](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/203)” (\*\*\*/\*\*\*\*\*)
+### Week #119 (April 5, 2004) – “[*Unhinged* or No?](/en/articles/makingmagic/2004/04-05-unhinged-or-no)/[The original April 1st announcement](/en/articles/feature/2004/04-01-ach-hans-run-its-unhinged)” (\*\*\*/\*\*\*\*\*)
 
 ![](https://i.ormos.uk/10/b6/10b61ce0abca8e8f3ff26d5d260f8fb93776f496bff1264323d275c484154119.jpg)
 
@@ -203,7 +203,7 @@ In week three of *Fifth Dawn* previews, I explain the creation of the scry mecha
 
 ### Week #126 (May 24, 2004) – “[Cog Wild](/en/articles/makingmagic/2004/05-24-cog-wild)” (\*\*\*\*)
 
-If the topic of **Magic** design interests you (and remember, this is the **Magic** design column), this is the kind of column you should be able to sink your teeth into. In this column I explore how a small theme in *Fifth Dawn* got created, built and massaged in design (the “cog” theme, if the title wasn't enough of a give away). And like [my feature of a few weeks ago](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/287), I also reprint an actual document from design that I intersperse comments into.
+If the topic of **Magic** design interests you (and remember, this is the **Magic** design column), this is the kind of column you should be able to sink your teeth into. In this column I explore how a small theme in *Fifth Dawn* got created, built and massaged in design (the “cog” theme, if the title wasn't enough of a give away). And like [my feature of a few weeks ago](/en/articles/feature/2005/10-03-getting-your-philosophy), I also reprint an actual document from design that I intersperse comments into.
 
 ### Week #127 (May 31, 2004) – “[Gimme a Break](/en/articles/makingmagic/2004/05-31-gimme-a-break)” (\*\*\*\*)
 
@@ -233,7 +233,7 @@ In this column I explain the long hiatus of the creature type demon. If you like
 
 ### Week #133 (July 12, 2004) – “[Design 102](/en/articles/makingmagic/2004/07-12-design-102)” (\*\*\*\*\*)
 
-Every other year or so, I write an article on the how-to's of designing **Magic** cards. The first was, obviously, called “[Design 101](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr68)”. If you enjoy making your own **Magic** cards, this is a must read. (Well, if you have any desire to improve at it, at least.)
+Every other year or so, I write an article on the how-to's of designing **Magic** cards. The first was, obviously, called “[Design 101](/en/articles/makingmagic/2003/04-21-design-101)”. If you enjoy making your own **Magic** cards, this is a must read. (Well, if you have any desire to improve at it, at least.)
 
 ### Week #134 (July 19, 2004) – “[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)” (\*\*\*\*\*)
 
@@ -387,7 +387,7 @@ This is kind of a color philosophy week and kind of not. In it I spend a lot of 
 
 ![](https://i.ormos.uk/69/97/699722ee96c445fb0805db6723393c6300a30a876189c0993a21b210f1aa92c5.jpg)
 
-I often talk about how restrictions breed creativity. This may be the best article I have ever written (there are a few other contenders, but this one is a solid front-runner) and it was based on two unrelated topics picked by all of you (**Magic** design mistakes and women if you haven't read the article). This column is also one my most personal columns ever. From the feedback I got on this column I learned two important things. One, you like when I mix my personal life with my **Magic** design talk (I got more mail on this column than everything except “[When Cards Go Bad](https://web.archive.org/web/20051031000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr5)”, my "why we make bad cards" column). And two, there seems to be a high correlation between “like to play **Magic**” and “have had some issues with women”. (I'll just chalk that up to **Magic** players being primarily men.) Anyway, if you haven't read this column, I'd strongly urge you to take a peek. It's as good as my column gets.
+I often talk about how restrictions breed creativity. This may be the best article I have ever written (there are a few other contenders, but this one is a solid front-runner) and it was based on two unrelated topics picked by all of you (**Magic** design mistakes and women if you haven't read the article). This column is also one my most personal columns ever. From the feedback I got on this column I learned two important things. One, you like when I mix my personal life with my **Magic** design talk (I got more mail on this column than everything except “[When Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)”, my "why we make bad cards" column). And two, there seems to be a high correlation between “like to play **Magic**” and “have had some issues with women”. (I'll just chalk that up to **Magic** players being primarily men.) Anyway, if you haven't read this column, I'd strongly urge you to take a peek. It's as good as my column gets.
 
 ### Week #168 (March 14, 2005) – “[Feeling the Draft](/en/articles/makingmagic/2005/03-14-feeling-the-draft)” (\*\*\*\*)
 

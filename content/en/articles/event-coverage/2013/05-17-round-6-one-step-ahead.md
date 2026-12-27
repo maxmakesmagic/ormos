@@ -44,11 +44,11 @@ archive_source:
   sha256: fb6e511f8be5d9dde1f1c93522b6c7189ca963d985e5264982c69702ce3ba90b
 render_recovery: []
 ---
-[Eric Froehlich (Esper Control) vs. Bob Maher (Bant Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm5)
+[Eric Froehlich (Esper Control) vs. Bob Maher (Bant Control)](/en/events/2013/ptdgm13/round-5-a-decade-of-drawing-cards)
 
 ## Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)
 
-[Eric Froehlich (Esper Control) vs. Zvi Mowshowitz (Bant Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm8)
+[Eric Froehlich (Esper Control) vs. Zvi Mowshowitz (Bant Control)](/en/events/2013/ptdgm13/round-8-razor-thin-margins)
 
 * * *
 

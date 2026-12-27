@@ -52,7 +52,7 @@ archive_source:
 render_recovery: []
 ---
 > *"Now that I have my column out of the way, it's time to get to the good stuff. But I don't want to rush it because it's so, so good. As such, I'm going to start from the beginning. Once a week, Randy Buehler (my boss) and I get together to talk about how things are going. This is the time where I'm supposed to point out things I need to do my job. One of my frequent requests is that I need more designers."*  
->  Mark Rosewater, [Making Magic – 8/21/06](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr242)
+>  Mark Rosewater, [Making Magic – 8/21/06](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
 
 That paragraph was the crack of the starter's pistol for the Great Designer Search toward the end of August this past summer. In the intervening months, a field of well over 1500 applicants had been winnowed down to three with a barrage of tests that included everything from creating cards for an Un-set to designing all the commons in one color of a small set – along with the Prerelease foil rare – all in the pursuit of a six-month design internship and potential full-time employment at Wizards of the Coast.
 

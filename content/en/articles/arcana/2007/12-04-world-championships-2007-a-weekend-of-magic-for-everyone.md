@@ -79,7 +79,7 @@ This week's **Magic: The Gathering** [World Championships](https://web.archive.o
  Four absolute powerhouses of **Magic** illustration—Aleksi Briclot, Rebecca Guay, Jim Murray, and Paolo Parente—will be on hand at Worlds in New York to sign your cards. [Click here](https://web.archive.org/web/20071204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=events/magic/worlds-07artists) for more information on these artists and their cards.
 
 **Oversized Magic in Washington Square Park!**  
- On Wednesday between 11 AM and 3 PM, **Magic** takes over New York's famous Washington Square Park. Watch two gigantic games using ludicrously oversized **Magic** cards (see [Brian David-Marshall's article](https://web.archive.org/web/20071204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd308) for more details).
+ On Wednesday between 11 AM and 3 PM, **Magic** takes over New York's famous Washington Square Park. Watch two gigantic games using ludicrously oversized **Magic** cards (see [Brian David-Marshall's article](/en/articles/theweekthatwas/2007/11-30-seven-world-class-days-in-new-york) for more details).
 
 **Opening ceremonies!**  
  Check out the parade of each country's **Magic** national champions, and then watch Kai Budde, Zvi Mowshowitz, Tsuyoshi Fujita, Nicolai Herzog, and Randy Buehler get inducted into the [Hall of Fame](https://web.archive.org/web/20071204000000/https://magic.wizards.com/en/node/574031)!

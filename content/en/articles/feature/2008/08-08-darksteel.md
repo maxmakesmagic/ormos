@@ -88,7 +88,7 @@ Glissa, Bosh, and Slobad must flee across the harsh world of Mirrodin, running f
 
 #### Faqs
 
-*   [Online FAQ](https://web.archive.org/web/20080808000000/http://archive.wizards.com/default.asp?x=magic/faq/darksteel)
+*   [Online FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions)
 *   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/dci/downloads/DarksteelFAQ012204.rtf)
 
 (For the Darksteel FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)

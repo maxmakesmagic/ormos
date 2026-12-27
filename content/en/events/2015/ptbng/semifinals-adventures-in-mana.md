@@ -52,11 +52,11 @@ archive_source:
   sha256: c1a4faf39e83b7f645d689a965fc94e3b0bb762071bafad7b27017d650371b33
 render_recovery: []
 ---
-[Anssi Alkio vs. Jacob Wilson](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/sf1)
+[Anssi Alkio vs. Jacob Wilson](/en/events/2014/ptbng14/semifinals-the-perfect-crime)
 
 ## Patrick Dickmann (U/R/g Twin) vs. Shaun McLaren (W/U/R Control)
 
-[Shaun McLaren vs. Jacob Wilson](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/final)
+[Shaun McLaren vs. Jacob Wilson](/en/events/2014/ptbng14/final-vengeance)
 
 After already surviving his all-[Steam Vents](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Vents) Quarterfinal match, Shaun McLaren is going to have his work cut out for him battling through yet another Izzet Mage.
 

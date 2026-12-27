@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplin12/welcome) [Day 1 Coverage](/en/articles/event-coverage/2012/02-18-grand-prix-lincoln-2012-day-1-blog) 
+[Top 8 Coverage](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion) [Day 1 Coverage](/en/articles/event-coverage/2012/02-18-grand-prix-lincoln-2012-day-1-blog) 
 
 ## EVENT COVERAGE
 

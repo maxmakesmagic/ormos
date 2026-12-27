@@ -80,7 +80,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-*(See [Part 1](https://web.archive.org/web/20130515000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/245).)*
+*(See [Part 1](/en/articles/feature/2013/05-01-the-pursuit-part-1).)*
 
 "You should not have come." 
 

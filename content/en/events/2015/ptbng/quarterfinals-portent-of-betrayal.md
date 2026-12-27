@@ -52,11 +52,11 @@ archive_source:
   sha256: 8e854272f3e8eef593fa3646b396762a4d7f5d8b9c1c8e340cc6039040fc2993
 render_recovery: []
 ---
-[Chris Fennell vs. Jacob Wilson](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf2)
+[Chris Fennell vs. Jacob Wilson](/en/events/2014/ptbng14/quarterfinals)
 
 ## Shaun McLaren (W/U/R Control) vs. Tim Rivera (W/U/R Twin)
 
-[Patrick Dickmann vs. Christian Seibold](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf4)
+[Patrick Dickmann vs. Christian Seibold](/en/events/2014/ptbng14/quarterfinal-redirect-ramifications)
 
 This match-up is another perfect example of how two decks that share an identical set of colors can have such a different approach to winning the game. Canadian Shaun McLaren's W/U/R Control deck is heavy on the control, with a full suite of countermagic, [Sphinx's Revelation](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) for the long game, and an arsenal of removal spells. Las Vegas native Tim Rivera, on the other hand, is playing W/U/R Twin, which essentially outfits the [Splinter Twin](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo into a W/U/R Flash shell, allowing it to have a bit of redundancy to the combo, additional interaction, and the possibility of attacking people to death without relying on the combo.
 

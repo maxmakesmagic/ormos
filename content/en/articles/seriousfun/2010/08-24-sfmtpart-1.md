@@ -96,7 +96,7 @@ Which brings me to my challenge: showing you an interesting slice of just what I
 
 Super Players at Super FNM
 
-After finishing helping provide coverage on Friday (something you may want to [check out](https://web.archive.org/web/20100824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat10/welcome)) it was finally time to dive into some awesome **Magic** myself at the Super FNM. What puts the "super" in Super FNM are the prizes. *Everyone* gets the current cool promotional foil card (which for August was a sharp-looking [Krosan Grip](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)) and the rewards of battle start at winning just two out of four rounds.
+After finishing helping provide coverage on Friday (something you may want to [check out](/en/events/2010/usnat10/utter-leyton-crowned-u-s-champ)) it was finally time to dive into some awesome **Magic** myself at the Super FNM. What puts the "super" in Super FNM are the prizes. *Everyone* gets the current cool promotional foil card (which for August was a sharp-looking [Krosan Grip](https://web.archive.org/web/20100824000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)) and the rewards of battle start at winning just two out of four rounds.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf105_card.jpg)  
 

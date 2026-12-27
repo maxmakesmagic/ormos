@@ -110,7 +110,7 @@ Destroying [Azorius](https://web.archive.org/web/20121031000000/http://archive.w
   
 
 **Guild Alignment:**  
-[Formerly](https://web.archive.org/web/20121031000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/214)[of](https://web.archive.org/web/20121031000000/https://magic.wizards.com/en/news/feature/www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/215)[Selesnya](https://web.archive.org/web/20121031000000/https://magic.wizards.com/en/news/feature/www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/216)
+[Formerly](/en/articles/magic-story/2012/09-25-in-praise-of-the-worldsoul-part-1)[of](https://web.archive.org/web/20121031000000/https://magic.wizards.com/en/news/feature/www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/215)[Selesnya](https://web.archive.org/web/20121031000000/https://magic.wizards.com/en/news/feature/www.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/216)
 
 **Profile:**
 
@@ -190,7 +190,7 @@ None
 
 **Profile:**
 
-The goblin suspect gained entrance into Orzhova through an illegal portal. He was seen entering the quarters of the Ghost Council, which was not in session at the time. He then sprinted through the halls, leading the guards through a seemingly pointless chase. He was finally cornered in the Grand Library, where he took a thrull as hostage. When it was obvious that no one cared about the thrull, he assaulted the guards, set off a bomb, and vanished. The Ghost Council accuses him of theft although it won't disclose the nature of the item he stole, which impedes our investigation. We know that the goblin runs a flourishing organized crime syndicate and has ties to the shadowy [Mr. Taz](https://web.archive.org/web/20121031000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/204). Whether Taz is the true leader of the syndicate or his own agent is yet to be determined.
+The goblin suspect gained entrance into Orzhova through an illegal portal. He was seen entering the quarters of the Ghost Council, which was not in session at the time. He then sprinted through the halls, leading the guards through a seemingly pointless chase. He was finally cornered in the Grand Library, where he took a thrull as hostage. When it was obvious that no one cared about the thrull, he assaulted the guards, set off a bomb, and vanished. The Ghost Council accuses him of theft although it won't disclose the nature of the item he stole, which impedes our investigation. We know that the goblin runs a flourishing organized crime syndicate and has ties to the shadowy [Mr. Taz](/en/articles/magic-story/2012/07-18-krenko-mob-boss). Whether Taz is the true leader of the syndicate or his own agent is yet to be determined.
 
   
 
@@ -247,7 +247,7 @@ Golgari
 
 **Profile:**
 
-Although many discount it as urban legend, there is growing evidence of a cult operating out from the Undercity, perhaps affiliated with the Golgari. Our soothsayers suggest that the cult specializes in vengeance killings that stem from its leader's perverted sense of justice. The cult might be linked to such high-profile killings as the removal of Judge Azka's heart and the lethal blood-letting of Arbiter Zivan. We fear the cult [may be targeting](https://web.archive.org/web/20121031000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/210)[Senate members specifically](https://web.archive.org/web/20121031000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/211). Even the brain extraction of the slumlord Branko One-Ear can be traced back to the Azorius, as Branko once served the Senate. The cult is also suspected in the disappearance of Arbiter Relov.
+Although many discount it as urban legend, there is growing evidence of a cult operating out from the Undercity, perhaps affiliated with the Golgari. Our soothsayers suggest that the cult specializes in vengeance killings that stem from its leader's perverted sense of justice. The cult might be linked to such high-profile killings as the removal of Judge Azka's heart and the lethal blood-letting of Arbiter Zivan. We fear the cult [may be targeting](/en/articles/magic-story/2012/08-28-the-shadows-of-prahv-part-1)[Senate members specifically](/en/articles/seriousfun/2012/09-05-the-shadows-of-prahv-part-2). Even the brain extraction of the slumlord Branko One-Ear can be traced back to the Azorius, as Branko once served the Senate. The cult is also suspected in the disappearance of Arbiter Relov.
 
   
 
@@ -266,7 +266,7 @@ Rakdos
 
 **Profile:**
 
-As a tool of the demon Rakdos, Massacre Girl leaves a trail of terror and murder wherever she goes. She's a contract killer who has eluded capture by threatening the lives of officials who attempt to investigate or detain her. She's notorious for inciting chaos and riots but whether this is out of personal ambition or at the behest of a client is unknown. The suspect is directly linked with forty-seven murders and suspected in the [massacre of Selesnya missionaries in the Rubblebelt](https://web.archive.org/web/20121031000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/216). The suspect has been classified as "untouchable" in the past, although that status is now up for redefinition in closed meetings of the Senate. Recently, all of her records were either stolen or destroyed in a fire at the South Records Hall.
+As a tool of the demon Rakdos, Massacre Girl leaves a trail of terror and murder wherever she goes. She's a contract killer who has eluded capture by threatening the lives of officials who attempt to investigate or detain her. She's notorious for inciting chaos and riots but whether this is out of personal ambition or at the behest of a client is unknown. The suspect is directly linked with forty-seven murders and suspected in the [massacre of Selesnya missionaries in the Rubblebelt](/en/articles/magic-story/2012/10-09-in-praise-of-the-worldsoul-part-3). The suspect has been classified as "untouchable" in the past, although that status is now up for redefinition in closed meetings of the Senate. Recently, all of her records were either stolen or destroyed in a fire at the South Records Hall.
 
   
 

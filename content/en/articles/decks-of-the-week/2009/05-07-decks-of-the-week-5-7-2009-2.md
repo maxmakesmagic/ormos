@@ -60,7 +60,7 @@ archive_source:
   sha256: b9c81ae130885a926953ef69bb9c9f2be956653a2a210e2d2b7016a42aca5c24
 render_recovery: []
 ---
-The first season of the **Magic Online** Championship Series has come and gone! A number of players battled to see who would come out on top, but in the end, only one earned the right to compete at the World Championships in Rome to be held this winter. Of course, there are plenty of more opportunities for *you* to qualify too! Get busy on **Magic Online** soon [to make the cut for the second season](https://web.archive.org/web/20090507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/031009a)!
+The first season of the **Magic Online** Championship Series has come and gone! A number of players battled to see who would come out on top, but in the end, only one earned the right to compete at the World Championships in Rome to be held this winter. Of course, there are plenty of more opportunities for *you* to qualify too! Get busy on **Magic Online** soon [to make the cut for the second season](/en/articles/magiconline/2009/03-10-magic-online-2009-championship-series)!
 
 Of course, [Regionals](https://web.archive.org/web/20090507000000/http://archive.wizards.com/magic/tcg/events.aspx?x=events/magic/regionals) is also just around the corner, as well as the [Pro Tour–Austin Qualifier season](https://web.archive.org/web/20090507000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/austin09-qualifiers). The format du jour? Standard, and we've got all sorts of deck lists from the latest Premier Events on **Magic Online**. On top of that, Extended, Classic, and *Shards of Alara* Block Constructed; what are you waiting for? Start clicking now!
 

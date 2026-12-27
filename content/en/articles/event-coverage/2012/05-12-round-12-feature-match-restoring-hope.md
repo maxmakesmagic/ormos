@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shahar Shenhar (Red-Green Wolf Run) vs. Yuuya Watanabe (White-Blue-Red Geists)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
+[Shahar Shenhar (Red-Green Wolf Run) vs. Yuuya Watanabe (White-Blue-Red Geists)](/en/events/2012/ptavr12/round-12-feature-match-restoring-hope)
 
 ## Jon Finkel (Geists) vs. Naoki Shimizu (Wolves and Angels)
 
-[Josh Cho (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm14)
+[Josh Cho (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)](/en/events/2012/ptavr12/round-14-feature-match-black-and-blue)
 
 Shahar Shenhar and Yuuya Watanabe have something very distinct in common with one another. They each won the very last premier event that they've played in.
 

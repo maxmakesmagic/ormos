@@ -71,7 +71,7 @@ render_recovery: []
 ---
 I love cats.
 
-There, I said it. Somehow, I doubt anyone is surprised. Let's just say when we all got a [Funko Pop figure](https://web.archive.org/web/20140625000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1431) delivered to our desks as a gift, I begged, bartered, and pleaded until I was able to trade for Ajani.
+There, I said it. Somehow, I doubt anyone is surprised. Let's just say when we all got a [Funko Pop figure](/en/articles/arcana/2014/02-18-announcing-funko-planeswalkers) delivered to our desks as a gift, I begged, bartered, and pleaded until I was able to trade for Ajani.
 
 Sphinxes are pretty amazing as well, and they are part cat! Depending on the mythological tradition, Sphinxes might be male or female, benevolent or malevolent, and have the head of a human but body of a lion. It is mostly agreed that sphinxes are highly intelligent and generally quite ferocious.
 

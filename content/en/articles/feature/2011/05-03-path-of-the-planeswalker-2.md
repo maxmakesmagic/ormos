@@ -68,7 +68,7 @@ Spanning the Blind Eternities of the Multiverse, Path of the Planeswalker II fea
 
  
 
-[![](https://i.ormos.uk/23/3e/233eda6ab13e201cfaab6baee76cca35eb54ae96aef8a2636fe099ffe139fe7e.jpg)](https://web.archive.org/web/20110503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/72)
+[![](https://i.ormos.uk/23/3e/233eda6ab13e201cfaab6baee76cca35eb54ae96aef8a2636fe099ffe139fe7e.jpg)](/en/articles/savortheflavor/2010/01-06-writing-comics)
 
 *   [Author Bio: Doug Beyer](https://web.archive.org/web/20110503000000/https://magic.wizards.com/Magic/Novels/Author.aspx?x=mtg/novels/author/dougbeyer)
 *   [Author Bio: Brady Dommermuth](https://web.archive.org/web/20110503000000/https://magic.wizards.com/Magic/Novels/Author.aspx?x=mtg/novels/author/bradydommermuth)

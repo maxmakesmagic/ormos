@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Raphael Levy vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm9)
+[Raphael Levy vs. Shahar Shenhar (Draft)](/en/events/2013/ptgtc13/round-9-spies-in-the-skies)
 
 ## Shahar Shenhar (Gruul Aggro) vs. Paul Rietzl (The Aristocrats)
 
-[Pat Cox (Jund Midrange) vs. Yuuya Watanabe (UWR Gideon)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm14)
+[Pat Cox (Jund Midrange) vs. Yuuya Watanabe (UWR Gideon)](/en/events/2013/ptgtc13/round-14-no-return-on-investment)
 
 Pro Tour Amsterdam Champion Paul Rietzl is playing to his strengths this weekend, sleeving up a deck with a base of small white creatures. Designed by Sam Black and going by the name The Aristocrats, it has surprised the opposition this weekend. Likewise for Shahar Shenhar's 18-land Gruul Aggro deck. At 8-3, both are looking to close the tournament out strong and wind up under the lights on Sunday.
 

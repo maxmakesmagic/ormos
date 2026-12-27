@@ -53,14 +53,14 @@ archive_source:
   sha256: 1bc6a479fe6c833cf92fa4d87d4e96f69a385661f1e97d3ba4de9b4a7e27e7b8
 render_recovery: []
 ---
- **[North America Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-na)  
+ **[North America Qualifiers](/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-3)  
  [Latin America Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-la)  
  [Europe Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-eu)  
- [UK and Ireland Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-uk)  
- [Italy Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-it)  
+ [UK and Ireland Qualifiers](/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-2)  
+ [Italy Qualifiers](/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-4)  
  [France Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-fr)  
  [Asia Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-asia)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-au)  
+ [Australia and New Zealand Qualifiers](/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers)  
  [Japan Qualifiers](https://web.archive.org/web/20090603183059/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers-ja)**  
  
 

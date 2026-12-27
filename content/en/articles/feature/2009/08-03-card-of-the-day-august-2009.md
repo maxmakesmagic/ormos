@@ -145,7 +145,7 @@ This card is in [Masters Edition 3](https://web.archive.org/web/20090803000000/h
 
 ![Lich's Mirror](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lich%27s+Mirror)
 
-**[Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror)** – *Shards of Alara* mythic rare. Instead of providing our usual piece of trivia for the Card of the Day, we're just going to direct you to [this article](https://web.archive.org/web/20090803000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/6) by Noel deCordova, which contains the coolest [Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror) deck ever.
+**[Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror)** – *Shards of Alara* mythic rare. Instead of providing our usual piece of trivia for the Card of the Day, we're just going to direct you to [this article](/en/articles/from-the-lab/2008/10-01-housin-shards) by Noel deCordova, which contains the coolest [Lich's Mirror](https://web.archive.org/web/20090803000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lich%27s+Mirror) deck ever.
 
 ![Oblivion Ring](https://i.ormos.uk/99/67/99674e5727bd5298767c16d7424d1c1250a25d18f657b7ae0e016612b27ede02.jpg)
 

@@ -67,10 +67,10 @@ Welcome to the first **[Mistform Ultimus](https://web.archive.org/web/2004062800
 
 But since this is the first occasion of [Mistform Ultimus](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) Watch, you may want to do a little background reading on Mr. Ultimus.
 
-*   Want to read Aaron Forsythe's [development stories](https://web.archive.org/web/20040628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af5) from when [Mistform Ultimus](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) was being created?
+*   Want to read Aaron Forsythe's [development stories](/en/articles/latestdevelopments/2004/03-12-the-ultimate-sliver) from when [Mistform Ultimus](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus) was being created?
 *   Want to read all of Rune Horvik's [rulings](https://web.archive.org/web/20040628000000/http://archive.wizards.com/default.asp?x=mtgcom/satschoolarchive&term=mistform_ultimus) about the Ultimus?
-*   Want to read Jay Moldenhauer-Salazar's [deck ideas](https://web.archive.org/web/20040628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm54) for [Mistform Ultimus](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus)?
-*   Want to read [player-submitted poetry and stories](https://web.archive.org/web/20040628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af12) about the day the Ultimus became Human?
+*   Want to read Jay Moldenhauer-Salazar's [deck ideas](/en/articles/houseofcards/2003/01-16-the-ultimate-octopus) for [Mistform Ultimus](https://web.archive.org/web/20040628000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus)?
+*   Want to read [player-submitted poetry and stories](/en/articles/latestdevelopments/2004/04-30-a-mixed-bag) about the day the Ultimus became Human?
 
 Okay, enough with the old; you're ready for the new. Today we focus on what the Ultimus has become as the result of *Mirrodin* block: the *Mirrodin*, *Darksteel* and *Fifth Dawn* sets.
 

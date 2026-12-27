@@ -148,7 +148,7 @@ render_recovery:
 ---
 ### Grand Prix: Madrid
 
-In [last week's column](https://web.archive.org/web/20040226000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ash2) I predicted that Grand Prix: Madrid was going to have a healthy attendance, breaking the 700 mark. Boy, did it ever! Nearly twice that many competitors arrived in Madrid, totaling 1353! 
+In [last week's column](/en/articles/weekinreview/2004/02-19-looking-east) I predicted that Grand Prix: Madrid was going to have a healthy attendance, breaking the 700 mark. Boy, did it ever! Nearly twice that many competitors arrived in Madrid, totaling 1353! 
 
 That makes GP Madrid the largest Grand Prix tournament ever. In August of 2001, Grand Prix: Kobe had a total of 1348 players. Now Madrid steals its thunder, with just five more competitors. 
 

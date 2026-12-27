@@ -77,7 +77,7 @@ Art by [Clint Cearley](https://web.archive.org/web/20120110000000/http://gathere
 
   
 
-Welcome to the first (of two) preview week for *Dark Ascension*. I, like you, have been itching to get into the next act of Innistrad's story, as gloomy and horrific as it appears to be. And while I've briefly wondered whether my desire was rooted more in excitement than [an undiagnosed infection of lycanthropy](https://web.archive.org/web/20120110000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/163), the end result is the same: I'm howling in a blind madness for more.
+Welcome to the first (of two) preview week for *Dark Ascension*. I, like you, have been itching to get into the next act of Innistrad's story, as gloomy and horrific as it appears to be. And while I've briefly wondered whether my desire was rooted more in excitement than [an undiagnosed infection of lycanthropy](/en/articles/seriousfun/2011/10-04-this-is-madness), the end result is the same: I'm howling in a blind madness for more.
 
 Today's preview, however, isn't part of the doom-and-gloom feel of the end of humanity. It's a trope just as classic as the beasts of the night or an encroaching, threatening darkness: shared hope. Hope that the just and pure will prevail. Hope that mercy and life will be granted. Hope that a light and a prayer will stave off the creeping death circling every perimeter.
 
@@ -89,7 +89,7 @@ Avacyn, have mercy!
 
 One Little, Two Little, Five Little Tokens
 
-It [wasn't too long ago](https://web.archive.org/web/20120110000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/159) that I reviewed how much I love tokens. It seems that the preview powers-that-be read that.
+It [wasn't too long ago](/en/articles/seriousfun/2011/09-06-superbeast) that I reviewed how much I love tokens. It seems that the preview powers-that-be read that.
 
 Sweet.
 
@@ -197,7 +197,7 @@ To be fair, I excluded blue, black, and red tokens. It's also not an exhaustive 
 
   
 
-I'm approaching each of these decks through the Two-by-Four lens of deck construction, as featured [during Graveyard Week](https://web.archive.org/web/20120110000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/169), and the first is a bit of a fun mess. The idea is three-fold:
+I'm approaching each of these decks through the Two-by-Four lens of deck construction, as featured [during Graveyard Week](/en/articles/seriousfun/2011/11-15-grave-consequences), and the first is a bit of a fun mess. The idea is three-fold:
 
 > *   Play some creatures who provide you with tokens when they die (or take damage, as in [Broodhatch Nantuko](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Broodhatch+Nantuko)).
 > *   Find ways to make them die, mainly through combat or activation costs.
@@ -457,7 +457,7 @@ Increasing Devotion | Art by [Daniel Ljunggren](https://web.archive.org/web/2012
 
 How quick those last breaths will come.
 
-Speaking of cheery things, [last week's breakdown](https://web.archive.org/web/20120110000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/176) of the first three years of Serious Fun play formats was a smashing success! I'm certainly pleased with how pleased *you* were to see such a diversity of activities. In fact, the poll results showed just that:
+Speaking of cheery things, [last week's breakdown](/en/articles/seriousfun/2012/01-03-the-compendium-of-casual-magic-part-1) of the first three years of Serious Fun play formats was a smashing success! I'm certainly pleased with how pleased *you* were to see such a diversity of activities. In fact, the poll results showed just that:
 
 <table><tbody><tr><td colspan="3"><b> Do you plan to try any of the new-to-you formats shared today? </b></td></tr><tr><td>Yes</td><td>1271</td><td>67.7%</td></tr><tr><td>No</td><td>607</td><td>32.3%</td></tr><tr><td><b>Total</b></td><td><b>1878</b></td><td><b>100.0%</b></td></tr></tbody></table>
 

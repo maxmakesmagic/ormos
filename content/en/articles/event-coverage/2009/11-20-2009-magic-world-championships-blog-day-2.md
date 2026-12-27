@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 14
 ---
-Welcome to [the 2009 **Magic** World Championships](https://web.archive.org/web/20091120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Dave Guskin, Tim Willoughby, and Craig Gibson are combing the halls of the Palazzo Dei Congressi for all the inside information.
+Welcome to [the 2009 **Magic** World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)! The crack reporting squad of Bill Stark, Rich Hagon, Dave Guskin, Tim Willoughby, and Craig Gibson are combing the halls of the Palazzo Dei Congressi for all the inside information.
 
 ## TABLE OF CONTENTS
 
@@ -703,7 +703,7 @@ These are your undefeated decklists and players from the first day of competitio
 *by Gis Hoogendijk*
 
 ![](https://i.ormos.uk/24/8e/248e59d95c9fe8b71d1daca00ca86ae082269f3c745e5f45bc69d4be3e448199.jpg)Last year Jaap Brouwer  
-[wrote a piece about me](https://web.archive.org/web/20091120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/emeritus) moving from active to Judge Emeritus status, so I guess now it’s my turn. The Dutch Vikings have officially retired.
+[wrote a piece about me](/en/events/2008/worlds08/2008-worlds-feature-welcome-to-level-e) moving from active to Judge Emeritus status, so I guess now it’s my turn. The Dutch Vikings have officially retired.
 
 The main thing Jaap has brought to the program is professionalism. There are many things he did to improve that trait among judges, but there are three moments that stand out for me.
 

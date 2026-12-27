@@ -138,7 +138,7 @@ The *Mirrodin* design team felt strongly that each color needed a way to take ad
 
 ![Auriok Steelshaper](https://i.ormos.uk/33/84/3384000a687c4a0694d33cd4dd680be68da1729fdbd5a2e7c2a402cb89f5397e.jpg)
 
-Blue has always had a love affair with artifacts, as evidenced by cards like Copy Artifact and Tinker from older sets, and that relationship is clearer than ever in *Mirrodin*. [Vedalken Archmage](/en/articles/houseofcards/2003/09-04-gateway-archmage) and [Thoughtcast](https://web.archive.org/web/20030912000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd88) are the tip of the iceberg. Blue loves artifacts, it enables artifacts, and it wants you to play with lots of artifacts.
+Blue has always had a love affair with artifacts, as evidenced by cards like Copy Artifact and Tinker from older sets, and that relationship is clearer than ever in *Mirrodin*. [Vedalken Archmage](/en/articles/houseofcards/2003/09-04-gateway-archmage) and [Thoughtcast](/en/articles/learningcurve/2003/09-10-a-mana-for-your-thoughts) are the tip of the iceberg. Blue loves artifacts, it enables artifacts, and it wants you to play with lots of artifacts.
 
 Green’s relationship with artifacts is pretty straightforward: it hates them. As the color of nature, green stands in complete opposition to technology, and artifacts are the most technologically advanced things you can find in **Magic**’s multiverse. Artifacts just aren’t natural and thus green wants to, well… *Naturalize* them.
 

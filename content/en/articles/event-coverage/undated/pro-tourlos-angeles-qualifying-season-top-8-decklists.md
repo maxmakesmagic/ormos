@@ -40,9 +40,9 @@ render_recovery:
 ---
 ![](https://media.magic.wizards.com/image_legacy_migration/protour/images/qt_lg.jpg)
 
-Based on the tremendous response from posting Top 8 decklists from the [2004 Magic State/Province/Territory/Island Champs](https://web.archive.org/web/20211202065700/https://magic.wizards.com/en/events/coverage/2004-champs-decklists) events, [2005 Regionals](https://web.archive.org/web/20211207051216/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/regionals05/welcome) and the [Extended](https://web.archive.org/web/20211207051216/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/phi05ptq/welcome) and [Booster Draft](https://web.archive.org/web/20211207051216/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/lon05ptq/welcome) qualifier seasons, we'll be doing the same with the Top 8 decklists from the current Pro Tour Qualifier season. The format is *Kamigawa* Block Constructed.
+Based on the tremendous response from posting Top 8 decklists from the [2004 Magic State/Province/Territory/Island Champs](https://web.archive.org/web/20211202065700/https://magic.wizards.com/en/events/coverage/2004-champs-decklists) events, [2005 Regionals](/en/events/2005/regionals05/2005-regionals-2) and the [Extended](/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3) and [Booster Draft](/en/events/2005/lon05ptq/pro-tourlondon-qualifying-season-booster-draft-top-8-decklists-58) qualifier seasons, we'll be doing the same with the Top 8 decklists from the current Pro Tour Qualifier season. The format is *Kamigawa* Block Constructed.
 
-Decklists will be updated every Thursday during the PTQ season. To find a PTQ near you, [click here](https://web.archive.org/web/20211207051216/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/la05/qualifiers). Pro Tour-Los Angeles is scheduled for October 28-30.
+Decklists will be updated every Thursday during the PTQ season. To find a PTQ near you, [click here](/en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers). Pro Tour-Los Angeles is scheduled for October 28-30.
 
 June 26: [Orlando, Florida](/en/articles/event-coverage/2005/07-06-pro-tourlos-angeles-qualifying-season-top-8-decklists-2)  
   

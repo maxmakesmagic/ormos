@@ -69,7 +69,7 @@ archive_source:
   sha256: d83f39379d6a2fb83100ec49c70e8fec4f3727892656e9b9c7acdcccdd3bc8c5
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/sf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2011/worlds11/semifinals-so-many-soldiers)
 
   
 [Richard Bland  

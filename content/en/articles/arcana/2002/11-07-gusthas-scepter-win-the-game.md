@@ -81,7 +81,7 @@ render_recovery: []
 ---
 ![Gustha's Scepter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gustha%27s+Scepter)
 
-Several people have written in in response to Mark's [Monday column](https://web.archive.org/web/20021107000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr45) to ask, "How did Brian Hacker win a game on the second turn when all he played on the first turn was [Gustha's Scepter](https://web.archive.org/web/20021107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustha%27s+Scepter)?"
+Several people have written in in response to Mark's [Monday column](/en/articles/makingmagic/2002/11-04-to-infinity-and-beyond) to ask, "How did Brian Hacker win a game on the second turn when all he played on the first turn was [Gustha's Scepter](https://web.archive.org/web/20021107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gustha%27s+Scepter)?"
 
 Alan Comer was at the tournament where it happened, and he was nice enough to explain it to us.
 

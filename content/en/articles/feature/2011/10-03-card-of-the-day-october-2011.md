@@ -105,7 +105,7 @@ Twelve! The [Sengir Vampire](https://web.archive.org/web/20111003000000/https://
 
 ![Geist of Saint Traft](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geist+of+Saint+Traft)
 
-**[Geist of Saint Traft](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft)** – *Innistrad* mythic rare. Although Traft died long ago, his geist still appears around Innistrad and fights demonkind. To learn more about him, consult [this article by Doug Beyer](https://web.archive.org/web/20111003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/160).
+**[Geist of Saint Traft](https://web.archive.org/web/20111003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft)** – *Innistrad* mythic rare. Although Traft died long ago, his geist still appears around Innistrad and fights demonkind. To learn more about him, consult [this article by Doug Beyer](/en/articles/savortheflavor/2011/09-14-the-saint-the-geist-and-the-angel).
 
 ![Liliana of the Veil](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)
 

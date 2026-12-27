@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 11
 ---
-[Top 8 Coverage](https://web.archive.org/web/20110828000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit11/welcome) [Day 1 Coverage](/en/articles/event-coverage/2011/08-27-grand-prix-pittsburgh-2011-day-1-blog) 
+[Top 8 Coverage](/en/events/2011/gppit11/watanabe-steels-the-show-in-pittsburgh) [Day 1 Coverage](/en/articles/event-coverage/2011/08-27-grand-prix-pittsburgh-2011-day-1-blog) 
 
 ## EVENT COVERAGE
 

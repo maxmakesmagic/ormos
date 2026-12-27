@@ -78,7 +78,7 @@ It was, as they say, *nice*.
 
 How could you possibly top that?
 
-Well, while the [Pro Tour in Honolulu in 2009](https://web.archive.org/web/20141007000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/pthon09/welcome) lacked a [Lightning Helix](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)-like moment, it still held plenty of drama and historic context.
+Well, while the [Pro Tour in Honolulu in 2009](/en/events/2009/pthon09/mitamura-finds-gold-in-paradise) lacked a [Lightning Helix](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)-like moment, it still held plenty of drama and historic context.
 
 The winner, Kazuya Mitamura, who made the Pro Tour Top 8 three times, finally took home the trophy that Sunday.
 
@@ -98,7 +98,7 @@ Finally, that Top 8 also included Hall of Famer Brian Kibler, who would go on to
 
 ![](https://i.ormos.uk/12/c0/12c08b56b54fbaff41c89d7df73e9465796553e70d26f1fae5d51524029e964a.jpg)
 
-That's right, [Hawaii has been very good to Kibler](https://web.archive.org/web/20141007000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/welcome), as he bested his first Top 8 in the island state with winning the trophy outright.
+That's right, [Hawaii has been very good to Kibler](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour), as he bested his first Top 8 in the island state with winning the trophy outright.
 
 That tournament also had its own [Lightning Helix](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)-esque moment, as Finkel declined to block the Wolf...(tune in around 1 hour 44 minutes to see the final sequence):
 

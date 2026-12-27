@@ -163,7 +163,7 @@ The times when you would want to run an [Everflowing Chalice](https://web.archiv
   
 
 **Re: Tom Lapille's Limited Equivalencies**  
- Last week, Tom Lapille wrote [an article on Limited pointing](https://web.archive.org/web/20100223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/78) which included a section on Limited equivalencies, wherein he asked how many copies of card X you would need for it to be just as good as a single copy of the superior card Y.
+ Last week, Tom Lapille wrote [an article on Limited pointing](/en/articles/latestdevelopments/2010/02-19-looking-at-limited-pointing-part-ii) which included a section on Limited equivalencies, wherein he asked how many copies of card X you would need for it to be just as good as a single copy of the superior card Y.
 
 In order to "avoid considerations of if I am playing this color" when evaluating a card for its value in Sealed, the Limited pointing mechanism which Erik Lauer designed asks, "Which of these two cards would you rather add to your Sealed Deck before you open the rest of your cards?"
 
@@ -183,7 +183,7 @@ Given the choice between three slight increases in quality (which is really a be
 
 **Bonus Exercise**
 
-You're playing in the draft rounds at [Pro Tour–San Diego](https://web.archive.org/web/20100223000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome). You open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
+You're playing in the draft rounds at [Pro Tour–San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego). You open up your first pack in a *Zendikar / Zendikar / Worldwake* draft and it contains:
 
 ![li79 pack](/flash/632e06b38fd65884bc21a5b4e83833126b1d1ffbf5af74f4ca7ef16487172046)
 

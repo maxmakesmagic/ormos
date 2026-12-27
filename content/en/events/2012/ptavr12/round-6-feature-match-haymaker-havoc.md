@@ -68,7 +68,7 @@ archive_source:
   sha256: d32a5f75cc11b77dc2a31f9256ca56436d46d4d5a911a1a305348a7aa9620381
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2012/ptavr12/round-5-feature-match-rite-back-at-you)
 
   
 [Pat Cox  
@@ -80,7 +80,7 @@ vs.
 Kai Budde  
  (Draft) 
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm7)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2012/ptavr12/round-7-feature-match-blazing-bonds)
 
   
 [Shouta Yasooka  

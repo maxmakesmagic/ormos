@@ -89,7 +89,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, [I started telling stories](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/192) about individual *Avacyn Restored* cards and cycles. I only got to F, which means I have more stories to tell. Gee. No, G. Get to it.
+Last week, [I started telling stories](/en/articles/makingmagic/2012/04-23-avacyn-gle-ladies-part-1) about individual *Avacyn Restored* cards and cycles. I only got to F, which means I have more stories to tell. Gee. No, G. Get to it.
 
 ![](https://i.ormos.uk/bc/74/bc7441b28c684eef6f9ca3eea45e17080d6c51bb8b74e2853475cd39cfa78198.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card01b.jpg)
 
@@ -145,7 +145,7 @@ Let's examine where we came down with flickering for *Avacyn Restored*.
 
 **Decision #1:** The mechanic was chosen because it worked so well with the good guys, who had a lot of ETB effects and soulbond. As we wanted you to use the flickering on yourself, we chose the option where that's all you could do. Had we chosen to let you use the mechanic on your opponent, some amount of the time you would have done that rather than focus on the reason we wanted the mechanic in the first place.
 
-Also, the early design version of soulbond (I'll get to soulbond's design one of these weeks) only triggered when your soulbond creature came into play. This meant you could flicker the paired creature to unpair it. This allowed flickering to actively work against soulbond, one of the key mechanics of the set. Part of not allowing you to hit the opponent's permanents was to keep it from messing with soulbond. (The [change in development](https://web.archive.org/web/20120430000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/191) to allow things to pair when any creature entered the battlefield negated this issue.)
+Also, the early design version of soulbond (I'll get to soulbond's design one of these weeks) only triggered when your soulbond creature came into play. This meant you could flicker the paired creature to unpair it. This allowed flickering to actively work against soulbond, one of the key mechanics of the set. Part of not allowing you to hit the opponent's permanents was to keep it from messing with soulbond. (The [change in development](/en/articles/feature/2012/04-16-avacyn-restored-preview-soulbond) to allow things to pair when any creature entered the battlefield negated this issue.)
 
 **Decision #2:** Once we decided to only allow players to target their own permanents, the insta-flicker became more attractive, as that version allows more tricks for you. For example, if you flicker a soulbond creature you can now re-pair it to another creature. If the flicker's an instant, you can do this mid-combat. If the flicker's a sorcery, you can re-pair it before combat and the newly paired creature can attack. (The creature with soulbond cannot as it then has summoning sickness.)
 
@@ -189,7 +189,7 @@ If you draft red/white in *Avacyn Restored* (my personal favorite thing to draft
 
 ![](https://i.ormos.uk/12/14/12144b6f0d74c704b813fb75a194366dcc398549b3c5644d50598a222964ae07.jpg)![](http://media.wizards.com/images/magic/daily/mm/mm193_card06b.jpg)
 
-It's time to see how [Melvin](https://web.archive.org/web/20120430000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr278) you are. Look at [Grave Exchange](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Exchange) and tell me what you see. I'll wait.
+It's time to see how [Melvin](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos) you are. Look at [Grave Exchange](https://web.archive.org/web/20120430000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Exchange) and tell me what you see. I'll wait.
 
 If you said, "Ooh, parallel design structure," you're a Melvin.
 
@@ -205,7 +205,7 @@ Creative added a flavor to make sense of the card, but at the core this card was
 
 One question about this card has dwarfed all others: "Why doesn't he cost seven mana?" Why is this the number one question? Because the card breaks a cardinal rule of aesthetics.
 
-What are aesthetics? I talked about it a bit in article I wrote ten years ago called "[Zen and the Art of Cycle Maintenance](https://web.archive.org/web/20120430000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr28)." For those who don't want to read the link, here's the short version: Aesthetics is the science of beauty. People like to think of beauty as being in the eye of the beholder, but science has shown that there are just certain things the human brain finds more beautiful. (Feel free to read the link for more on this.)
+What are aesthetics? I talked about it a bit in article I wrote ten years ago called "[Zen and the Art of Cycle Maintenance](/en/articles/makingmagic/2002/07-08-zen-and-the-art-of-cycle-maintenance)." For those who don't want to read the link, here's the short version: Aesthetics is the science of beauty. People like to think of beauty as being in the eye of the beholder, but science has shown that there are just certain things the human brain finds more beautiful. (Feel free to read the link for more on this.)
 
 One of the things the human brain loves are patterns. When four numbers of a card are sevens, the brain really wants the fifth number to be as well. (Actually, the brain probably wants seven numbers that are all sevens but pattern completion can lead you astray if you're not too careful.)
 

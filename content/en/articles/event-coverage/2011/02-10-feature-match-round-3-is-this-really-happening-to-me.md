@@ -251,4 +251,4 @@ Raphael Levy 2, Brian Kibler 1
 </div>
 </section>
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-10-feature-match-round-2-mana-mana-everywhere"><b>Previous Round</b></a></td><td><a href="https://web.archive.org/web/20110210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/fm4"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-10-feature-match-round-2-mana-mana-everywhere"><b>Previous Round</b></a></td><td><a href="/en/events/2011/ptpar11/feature-match-round-4-paging-mr-jura"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>

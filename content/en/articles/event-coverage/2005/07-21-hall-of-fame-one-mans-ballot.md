@@ -53,7 +53,7 @@ render_recovery:
 ---
 ### Joe Hauck, Vice President of Marketing, Wizards of the Coast
 
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20050721000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 *Editor's note: Over the course of the voting, we will occasionally be posting ballots of voters who wish to make their choices public, along with any additional analysis they used to come to their decisions. If other Selection Committee members wish to provide analysis and explanation of their votes for publication, click here.*
 
@@ -69,7 +69,7 @@ Or the first time I met Jon Finkel at Worlds 2000 in Brussels, whereupon meeting
 
 So on to what you really want to know, who am I picking?
 
-Being a suit and all, I couldn't imagine doing this in any way other than how I do my normal job. So, I whipped out Excel and started building my own spreadsheet. I used the [information on the website](https://web.archive.org/web/20050721000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/stats1) and built my own matrix of information to analyze the class of aught five. 
+Being a suit and all, I couldn't imagine doing this in any way other than how I do my normal job. So, I whipped out Excel and started building my own spreadsheet. I used the [information on the website](/en/articles/event-coverage/2005/06-17-stats1-magic-pro-tour-hall-of-fame) and built my own matrix of information to analyze the class of aught five. 
 
 <table id="generic_table"><tbody><tr><td>Place</td><td># of PTs</td><td>PT Top 8s</td><td>Top 8 Average</td><td>GP Top 8s</td><td>Pro Points</td><td>Avg Points</td></tr><tr><td>1</td><td>Kastle</td><td>Finkel</td><td>Rade</td><td>Kastle</td><td>Finkel</td><td>Rade</td></tr><tr><td>2</td><td>Humpherys</td><td>Kastle</td><td>Finkel</td><td>Finkel</td><td>Kastle</td><td>Finkel</td></tr><tr><td>3</td><td>Finkel</td><td>Comer</td><td>Justice</td><td>S OMS</td><td>Humpherys</td><td>Justice</td></tr><tr><td>4</td><td>Price</td><td>Dougherty</td><td>Johns</td><td>Nakamura</td><td>S OMS</td><td>Hovi</td></tr><tr><td>5</td><td>Pustilnik</td><td>Humpherys</td><td>Kastle</td><td>Pustilnik</td><td>Dougherty</td><td>S OMS</td></tr><tr><td>6</td><td>Dougherty</td><td>Johns</td><td>Kroger</td><td>Dougherty</td><td>Hovi</td><td>Kastl</td></tr></tbody></table>
 

@@ -84,7 +84,7 @@ David Caplan
 Paulo Vitor Damo da Rosa  
 (Tempered Steel) 
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf2)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2011/worlds11/quarterfinal-nerves-of-steel)
 
   
 [Richard Bland  

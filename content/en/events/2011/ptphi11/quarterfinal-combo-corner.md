@@ -68,11 +68,11 @@ archive_source:
   sha256: 16c84a09d1715ed85f9715c26fbe19f8a4c2dcd3fe7aeeb4e27fd882bf2ac60b
 render_recovery: []
 ---
-[Alessandro Portaro vs. Josh Utter-Leyton](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/qf3)
+[Alessandro Portaro vs. Josh Utter-Leyton](/en/events/2011/ptphi11/quarterfinal-a-good-draw-that-tarmogoyf)
 
 ## Samuele Estratti (Pester Twin) vs. Andrejs Prost (Ascension Storm)
 
-[Samuele Estratti vs. Chikara Nakajima](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/sf1)
+[Samuele Estratti vs. Chikara Nakajima](/en/events/2011/ptphi11/semifinal-shattered-and-splintered)
 
 Italy had stormed to the top of Pro Tour Philadelphia by placing two members into its Top 8 class, and Quarterfinalist Samuele Estratti represented a full half of their number. One nation that had put even more people into the Top 8? Host nation USA, represented in the match by Andrejs Prost. Both players were playing combo decks, Estratti using [Splinter Twin](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) while his opponent had a [Pyromancer Ascension](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension)–based Storm deck.
 

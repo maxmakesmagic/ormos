@@ -76,11 +76,11 @@ archive_source:
   sha256: 0d3657b257376d303948b49c04521c10bf7b71ba250a006eac4f9ed6b97566ae
 render_recovery: []
 ---
-[David Caplan (Mono Red) vs. Paulo Vitor Damo da Rosa (Tempered Steel)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf1)
+[David Caplan (Mono Red) vs. Paulo Vitor Damo da Rosa (Tempered Steel)](/en/events/2011/worlds11/quarterfinal-slinging-some-fire)
 
 ## Richard Bland (Green-White Token Town) vs. Luis Scott-Vargas (Tempered Steel)
 
-[Jun'ya Iyanaga (Mono-Red) vs. Josh Utter-Leyton (Tempered Steel)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/qf3)
+[Jun'ya Iyanaga (Mono-Red) vs. Josh Utter-Leyton (Tempered Steel)](/en/events/2011/worlds11/quarterfinal-holding-a-grudge)
 
 Worlds has traditionally been a good tournament for Great Britain. Nick Lovett made the Top 4 in Paris, and Jonathan Randle in 2010 in Chiba. This year, it is Richard Bland who has stepped up, having come straight off a second place finish at Grand Prix San Diego to make Top 8 here in San Francisco. When Bland landed in California, he had 20 pro points. He has now locked up level 7, and is pushing for level 8 status.
 

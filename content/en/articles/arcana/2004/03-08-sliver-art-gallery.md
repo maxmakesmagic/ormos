@@ -112,9 +112,9 @@ render_recovery:
 In the past we've featured a lot of *Legions* Slivers on [Sketches](https://web.archive.org/web/20090907082928/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/fullarchive):
 
 *   [Quick Sliver](/en/articles/arcana/2003/01-22-sketches-quick-sliver)
-*   [Magma Sliver](https://web.archive.org/web/20040308000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/305)
-*   [Synapse Sliver](https://web.archive.org/web/20040308000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/391)
-*   [Shifting Sliver](https://web.archive.org/web/20040308000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/400)
+*   [Magma Sliver](/en/articles/arcana/2003/03-12-sketches-magma-sliver)
+*   [Synapse Sliver](/en/articles/arcana/2003/08-05-sketches-synapse-sliver-2)
+*   [Shifting Sliver](/en/articles/arcana/2003/08-19-sketches-shifting-sliver-2)
 
 So in lieu of doing a focused look at one more Sliver, we're just going to get to the good bits for Sliver Week: art, art, art.
 

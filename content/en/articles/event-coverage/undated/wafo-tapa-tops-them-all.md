@@ -87,7 +87,7 @@ Ridiculous haymakers filled the final match, with Draining Whelks and Teferis fl
 
   
 
-<table><tbody><tr><td><a href="/en/events/2007/ptyok07/pro-tour-yokohama-blog-2"><div><img src="https://i.ormos.uk/e5/18/e5180fecd25a467783544f293990ee3d978c9c9e99f437e38912ba8c87afaf6a.jpg"></div></a></td><td><a href="/en/events/2007/ptyok07/the-professors-field-journal"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td><td><a href="https://web.archive.org/web/20090602041649/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/16"><div><img src="https://i.ormos.uk/8c/7a/8c7aba6cab8e8ec38a0f4dadfdbb13213a3208f2fd83dfcade5c2f00fe9a3494.jpg"></div></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/events/2007/ptyok07/pro-tour-yokohama-blog-2"><div><img src="https://i.ormos.uk/e5/18/e5180fecd25a467783544f293990ee3d978c9c9e99f437e38912ba8c87afaf6a.jpg"></div></a></td><td><a href="/en/events/2007/ptyok07/the-professors-field-journal"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td><td><a href="/en/articles/podcasts/2007/04-27-pro-tour-yokohama-in-review"><div><img src="https://i.ormos.uk/8c/7a/8c7aba6cab8e8ec38a0f4dadfdbb13213a3208f2fd83dfcade5c2f00fe9a3494.jpg"></div></a></td></tr></tbody></table>
 
 *Click on the images to navigate to the Pro Tour-Yokohama Blog, Craig Jones' Player Diary, and the Yokohama Podcasts.*  
   

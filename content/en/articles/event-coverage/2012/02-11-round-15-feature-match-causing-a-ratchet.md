@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jason Schousboe (Wolf Run Aggro) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_14)
+[Jason Schousboe (Wolf Run Aggro) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/round-14-feature-match-running-rampant)
 
 ## Mamoru Nagai (Three-Color Wolf Run) vs. Jelger Wiegersma (Delver Spirits)
 
-[Samuele Estratti (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)
+[Samuele Estratti (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/round-16-feature-match-causing-a-ratchet)
 
 Pro Tour *Dark Ascension* entered the next-to-last round of competition with three Pro Tour Hall of Fame members in contention for the Top 8: Jon Finkel, Brian Kibler, and Jelger Wiegersma. It was Wiegersma, however, who found himself at the feature match table. His opponent was Japan's Mamoru Nagai who was a lock for the Top 8, a fact wasted no time in trying to leverage.
 

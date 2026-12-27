@@ -67,7 +67,7 @@ render_recovery: []
 
 ![Phyresis](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyresis)
 
-**[Phyresis](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyresis)** – *Mirrodin Besieged* common. Note the word "compleat" in the flavor text for [Phyresis](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyresis). This is not a typo for "complete." Not only is "compleat" a real, albeit archaic, word, it has a specific meaning for the Phyrexians. As Doug Beyer explained in a recent [Savor the Flavor article](https://web.archive.org/web/20110301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/128), it refers to the state of being "perfected" by the Phyrexians.
+**[Phyresis](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyresis)** – *Mirrodin Besieged* common. Note the word "compleat" in the flavor text for [Phyresis](https://web.archive.org/web/20110301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyresis). This is not a typo for "complete." Not only is "compleat" a real, albeit archaic, word, it has a specific meaning for the Phyrexians. As Doug Beyer explained in a recent [Savor the Flavor article](/en/articles/savortheflavor/2011/02-02-a-linguistic-look-at-besieged), it refers to the state of being "perfected" by the Phyrexians.
 
 ![Revelation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revelation)
 

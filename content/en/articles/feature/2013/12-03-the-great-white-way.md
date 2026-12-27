@@ -52,7 +52,7 @@ archive_source:
   sha256: ca9e4c0dbcc0a133a06ca360f5c0eacc869949cd57393caf5aa525b62107a58d
 render_recovery: []
 ---
-Welcome to White Week! [Several months ago](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr43) we dedicated a week to green. I promised that this would be the first of five such “color” weeks. This week is the second in the series, white. As I did last time, I’m going to spend my column focusing on the flavor and philosophy of the color in question.
+Welcome to White Week! [Several months ago](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green) we dedicated a week to green. I promised that this would be the first of five such “color” weeks. This week is the second in the series, white. As I did last time, I’m going to spend my column focusing on the flavor and philosophy of the color in question.
 
 As I stated in my green column, I believe the heart of the game of **Magic** rests on the color wheel. This unique innovation of Richard Garfield’s is the item that ties the game mechanics and flavor together. (Yes, function and flavor can coexist.) Just as we have rules gurus that study the rules, I am one of the flavor gurus that has spent a great deal of time studying the flavor of the different colors. Today, I hope to give you some appreciation for the complexity and richness of the color white.
 

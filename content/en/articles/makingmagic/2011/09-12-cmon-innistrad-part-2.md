@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to Week 3 of *Innistrad* previews. Today I will continue the story of *Innistrad* design and show off a preview card that is as top down as they come. If you haven't read the previous two articles ([Every Two Sides Has a Story](https://web.archive.org/web/20110912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/158) and [Part 1 of this article](https://web.archive.org/web/20110912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/159) ), I urge you read them first, as I'm writing this article assuming you have.
+Welcome to Week 3 of *Innistrad* previews. Today I will continue the story of *Innistrad* design and show off a preview card that is as top down as they come. If you haven't read the previous two articles ([Every Two Sides Has a Story](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) and [Part 1 of this article](/en/articles/makingmagic/2011/09-05-cmon-innistrad-part-1) ), I urge you read them first, as I'm writing this article assuming you have.
 
 It Will Be All Whiteboard
 
@@ -185,7 +185,7 @@ I've talked about a lot of the big things on the board but it was also filled wi
 
 ![](https://i.ormos.uk/80/a2/80a2b228cd3519a637a1c4071314a0bb681a3e9e854c362fb1aecce22c0e6bf3.jpg)  
 
-At the [PAX *Innistrad* party](https://web.archive.org/web/20110912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/158), I was talking to a player and asked which card was his favorite. He said Wooden Stake. He explained to me that he was nervous when he heard we were doing a top-down horror set, but when he saw Wooden Stake he got what we were doing. We were figuring out all the things one would expect to find in the horror genre and making cards that mechanically matched.
+At the [PAX *Innistrad* party](/en/articles/feature/2011/08-29-innistrad-at-pax), I was talking to a player and asked which card was his favorite. He said Wooden Stake. He explained to me that he was nervous when he heard we were doing a top-down horror set, but when he saw Wooden Stake he got what we were doing. We were figuring out all the things one would expect to find in the horror genre and making cards that mechanically matched.
 
 ![](https://i.ormos.uk/e1/97/e19774d2d3baf05e28630abd1ddc27bee4f2e1bb7d9122c5b07e1a1c5360cade.jpg)
 

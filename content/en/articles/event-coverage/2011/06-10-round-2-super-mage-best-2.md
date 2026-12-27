@@ -222,4 +222,4 @@ Scott-Vargas swung again. Dougherty pushed the cat token and Kemba in front of a
 </div>
 </section>
 
-[Previous Feature Match](/en/events/2011/ptnag11/round-1-feature-match-snapshots) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm3)
+[Previous Feature Match](/en/events/2011/ptnag11/round-1-feature-match-snapshots) | [Next Feature Match](/en/events/2011/ptnag11/round-3-cyanide-a-loving-tribute-to-poison)

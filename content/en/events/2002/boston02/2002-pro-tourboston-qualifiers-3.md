@@ -53,10 +53,10 @@ archive_source:
   sha256: c15025095d6400dab35d1694a0808eafa020e57394d3dd2b6d201e0c0ab85bc0
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604032840/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers_na)  
+ **[North American Qualifiers](/en/events/2002/boston02/2002-pro-tourboston-qualifiers-2)  
  [European Qualifiers](https://web.archive.org/web/20090604032840/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers_eu)  
  [Asian Qualifiers](https://web.archive.org/web/20090604032840/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers_as)  
- [Japanese Qualifiers](https://web.archive.org/web/20090604032840/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers_ja)  
+ [Japanese Qualifiers](/en/events/2002/boston02/2002-pro-tourboston-qualifiers)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604032840/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers_la)**  
  
 

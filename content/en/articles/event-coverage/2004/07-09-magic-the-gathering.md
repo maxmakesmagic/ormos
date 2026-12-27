@@ -61,7 +61,7 @@ Due to overwhelmingly popular demand, BDM's back in business roaming the halls o
 
 ## Blog Archive :
 
-[Friday](https://web.archive.org/web/20040709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptsea04/blogfr) | Saturday
+[Friday](/en/events/2004/ptsea04/event-coverage-daily-mtg-magic-the-gathering-2) | Saturday
 
   
 ![Group hug!](https://i.ormos.uk/91/63/9163c1ee8656ffb061f81413a77b79877dcb9a7e58d2f90e032cb1c2a9cfc178.jpg)

@@ -44,7 +44,7 @@ archive_source:
   sha256: 065bc036759fd3d12b81c7fc5dc1261ac80c6fb439124301e3357e33f2f15e6c
 render_recovery: []
 ---
-### [By Event Type](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-by-event-type) | [Constructed](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-constructed) | [Limited](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-limited) | 2012 Season | [Vs. Pro Tour Field](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/stats5)
+### [By Event Type](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-by-event-type) | [Constructed](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-constructed) | [Limited](/en/articles/event-coverage/2013/02-05-pro-tour-gatecrash-statistics-lifetime-limited) | 2012 Season | [Vs. Pro Tour Field](/en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-vs-pro-tour-field)
 
 These statistics show match records and match win percentages of players invited to Pro Tour *Gatecrash* in Pro Tour and Grand Prix competition in 2012.
 

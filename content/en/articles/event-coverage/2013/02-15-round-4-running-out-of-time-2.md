@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Robert Jurkovic vs. Denniz Rachid (Draft)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm3)
+[Robert Jurkovic vs. Denniz Rachid (Draft)](/en/events/2013/ptgtc13/round-3-the-minds-that-bind)
 
 ## Melissa DeTora (Black) vs. Robert Jurkovic (UWR Control)
 
-[David Gleicher (Bant Black) vs. Raphael Levy (Bant)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm5)
+[David Gleicher (Bant Black) vs. Raphael Levy (Bant)](/en/events/2013/ptgtc13/round-5-lords-of-the-lands)
 
 The Slovak Republic's Robert Jurkovic earned his stripes as a recurring member of his national team, but now he's known as a terror on the individual scene, and has been called one of the best players without a Pro Tour Top 8. For this young Standard environment, he and his teammates brewed up a blue-white-red control deck backed by [Manor Gargoyle](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Manor+Gargoyle). This round he faces off against Pro Tour regular Melissa DeTora and her updated [Bant](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bant) list that harkens back to the popular builds from *Return to Ravnica* standard.
 

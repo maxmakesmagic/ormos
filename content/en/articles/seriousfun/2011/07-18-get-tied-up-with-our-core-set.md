@@ -170,7 +170,7 @@ It takes a bigger player to choose decks that can allow either one to win. The *
 
   
 
-Almost two years ago, when I first [shared it](https://web.archive.org/web/20110718000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/64), that deck was a little dated. It's still serviceable, and certainly plays all the same, but freshening it up couldn't hurt.
+Almost two years ago, when I first [shared it](/en/articles/seriousfun/2009/11-10-journey-to-somewhere), that deck was a little dated. It's still serviceable, and certainly plays all the same, but freshening it up couldn't hurt.
 
 <section class="archive-deck" data-deck id="still_in_the_black">
 <h2>Still in the Black</h2>

@@ -107,7 +107,7 @@ I've still never played on the Pro Tour. I like to blame this on the fact that I
 
 Still, it really burns me that I haven't gotten to play high-level events in a while, and that it likely won't change for the foreseeable future. This path I am on now is better for me, though. I get to support myself, be a real adult, but do it covering something I find so incredibly fascinating and cool.
 
-When I first learned to play again, I was ready to leave the old casual **Magic** me behind. Yes, theSnake Basket/Ashnod's Altar/Liege of the Hollows deck would have to be relegated to a dusty deck box somewhere in the closet. My gamer brain had developed too much to consider any other option but being a [Nuts & Bolts Spike](https://web.archive.org/web/20140604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220b).
+When I first learned to play again, I was ready to leave the old casual **Magic** me behind. Yes, theSnake Basket/Ashnod's Altar/Liege of the Hollows deck would have to be relegated to a dusty deck box somewhere in the closet. My gamer brain had developed too much to consider any other option but being a [Nuts & Bolts Spike](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4).
 
 Of course, I had no clue what that was at the time.
 

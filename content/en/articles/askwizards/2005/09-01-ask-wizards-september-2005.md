@@ -91,7 +91,7 @@ render_recovery:
 
 **A:** From **Henry Stern**, **Magic** R&D:
 
-"Very astute observation, Ryan. The 'speed' of magic play is one of the many [pendulums](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr92) that R&D likes to play with. Yes, *Onslaught* was fast paced, and *Mirrodin* was even faster. However, while we may vary the speed of play, we strive to keep the overall power level roughly balanced from set to set. *Ravnica* will be interesting in that each guild has its own pace of play. A properly constructed Boros Legion deck will be very fast indeed, followed by Selesnyai, Golgari, and Dimir. However, I would characterize *Ravnica* in general as being slower than *Mirodin*, and closer to *Onslaught* in speed."
+"Very astute observation, Ryan. The 'speed' of magic play is one of the many [pendulums](/en/articles/makingmagic/2003/10-06-come-together) that R&D likes to play with. Yes, *Onslaught* was fast paced, and *Mirrodin* was even faster. However, while we may vary the speed of play, we strive to keep the overall power level roughly balanced from set to set. *Ravnica* will be interesting in that each guild has its own pace of play. A properly constructed Boros Legion deck will be very fast indeed, followed by Selesnyai, Golgari, and Dimir. However, I would characterize *Ravnica* in general as being slower than *Mirodin*, and closer to *Onslaught* in speed."
 
   
 
@@ -335,7 +335,7 @@ Another possibility is that it's around the end of the calendar year. **Magicthe
 
 "Make sure that you act fast. There are only 1,000 limited edition prints and 250 limited edition canvasses. The prints are sequentially numbered and signed by the artists; the canvasses are hand-signed and also hand-numbered.
 
-"Check out the [Shivan Dragon](/en/articles/arcana/2005/08-25-magic-limited-edition-collection) and [Viridian Shaman](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bs23). We'll have more images up soon, so keep checking back!"
+"Check out the [Shivan Dragon](/en/articles/arcana/2005/08-25-magic-limited-edition-collection) and [Viridian Shaman](/en/articles/intotheaether/2005/08-25-9th-edition-release-events). We'll have more images up soon, so keep checking back!"
 
   
 
@@ -384,21 +384,21 @@ Another possibility is that it's around the end of the calendar year. **Magicthe
 
 ### 2005
 
-[July 25](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0705) (Core Set Week)  
-[June 27](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0605) (Beatdown Week)  
-[Tuesday, May 31](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (Monday was an off day for Memorial Day)  
-[May 16](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (during *Saviors of Kamigawa* previews)  
-[May 9](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0505) (the other week of *Saviors* previews)  
-[January 10](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/0105) (*Betrayers of Kamigawa* previews)
+[July 25](/en/articles/cardoftheday/2005/07-01-card-of-the-day-july-2005) (Core Set Week)  
+[June 27](/en/articles/cardoftheday/2005/06-01-card-of-the-day-june-2005) (Beatdown Week)  
+[Tuesday, May 31](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (Monday was an off day for Memorial Day)  
+[May 16](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (during *Saviors of Kamigawa* previews)  
+[May 9](/en/articles/cardoftheday/2005/05-02-card-of-the-day-may-2005-2) (the other week of *Saviors* previews)  
+[January 10](/en/articles/cardoftheday/2005/01-03-card-of-the-day-january-2005-2) (*Betrayers of Kamigawa* previews)
 
 ### 2004
 
-[December 6](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1204) (This one revolves around a common number. The embarrassing thing is that I can't remember why that number was relevant at the time for the site! If anyone figures it out please post to the message boards!)  
-[November 23](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (The week leading in to Thanksgiving)  
-[November 15](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (One of my (silly) favorites, this was during *Unhinged* previews)  
-[November 8](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (also *Unhinged* previews)  
-[November 1](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1104) (Monty Ashley did this one while I was away. It's tough but also pretty cool.)  
-[October 4](https://web.archive.org/web/20050901000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/cotd/1004) (a fun one)
+[December 6](/en/articles/cardoftheday/2004/12-01-card-of-the-day-december-2004) (This one revolves around a common number. The embarrassing thing is that I can't remember why that number was relevant at the time for the site! If anyone figures it out please post to the message boards!)  
+[November 23](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (The week leading in to Thanksgiving)  
+[November 15](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (One of my (silly) favorites, this was during *Unhinged* previews)  
+[November 8](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (also *Unhinged* previews)  
+[November 1](/en/articles/cardoftheday/2004/11-01-card-of-the-day-november-2004) (Monty Ashley did this one while I was away. It's tough but also pretty cool.)  
+[October 4](/en/articles/cardoftheday/2004/10-01-card-of-the-day-october-2004) (a fun one)
 
 "Once you get past there you start getting into the period where I was doing the Card of the Day cycles a lot more often, so for those so-inclined I'll leave the rest of the finding to you.
 

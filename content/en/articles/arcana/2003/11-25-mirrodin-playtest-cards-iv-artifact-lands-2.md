@@ -82,7 +82,7 @@ render_recovery:
   - Tree of Tales
   occurrences: 12
 ---
-Here on Magic Arcana we've seen several other examples of *Mirrodin* playtest cards ([here](https://web.archive.org/web/20031125000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/451), [here](https://web.archive.org/web/20031125000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/444), and [here](https://web.archive.org/web/20031125000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/439)). In those cases, the cards' mechanics were in flux as much as their flavor. 
+Here on Magic Arcana we've seen several other examples of *Mirrodin* playtest cards ([here](/en/articles/arcana/2003/11-13-mirrodin-playtest-cards-iii-strictly-better), [here](/en/articles/arcana/2003/11-03-mirrodin-playtest-cards-ii), and [here](/en/articles/arcana/2003/10-27-mirrodin-playtest-cards-2)). In those cases, the cards' mechanics were in flux as much as their flavor. 
 
 Today we look at playtest versions of the [artifact lands](/en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells), that common cycle of nonbasic lands that fuel everything from affinity to Atog. In these early versions, these five lands (now known as Ancient Den, Seat of the Synod, Vault of Whispers, Great Furnace, and Tree of Tales) are mechanically identical to their final counterparts, but they bore short, simple playtest names.
 

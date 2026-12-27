@@ -89,7 +89,7 @@ render_recovery:
   - Decklist
   occurrences: 10
 ---
-Hey there, folks, and welcome back to the Lab! This time around, as promised, I will unveil the results of a little contest I ignited roughly a month ago. Click [here](https://web.archive.org/web/20101028000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/106) to head back to the column where I laid down the rules and deck-building criteria. If you're all caught up, then let's get started! 
+Hey there, folks, and welcome back to the Lab! This time around, as promised, I will unveil the results of a little contest I ignited roughly a month ago. Click [here](/en/articles/from-the-lab/2010/09-02-sequel-sequence) to head back to the column where I laid down the rules and deck-building criteria. If you're all caught up, then let's get started! 
 
 ![](http://media.wizards.com/images/magic/daily/ftl/ftl114_3Cards1.jpg)  
 
@@ -855,4 +855,4 @@ I think this is absolutely hilarious. I pulled this off on **Magic Online** to n
 
 Until next week! Hope you enjoyed these results!
 
-[![](https://i.ormos.uk/96/f8/96f8240a453a6bfdf11d04eaa34389bb32f8cb9cac8666ec851e063dc0f011f4.jpg)](https://web.archive.org/web/20101028000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10062010e)
+[![](https://i.ormos.uk/96/f8/96f8240a453a6bfdf11d04eaa34389bb32f8cb9cac8666ec851e063dc0f011f4.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Kenji Tsumura (RUG) vs. Christian Valenti (Valakut)
 
-[Ivan Floch (RUG) vs. Conley Woods (Jund)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
+[Ivan Floch (RUG) vs. Conley Woods (Jund)](/en/events/2012/ptrtr12/round-2-blood-brawl)
 
 * * *
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: e6684656b0115a83108432b9b24a699b15b4792302a2b1620097e47d4fa6426a
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20101130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the event-by-event finishes of each member of the **Magic** Pro Tour Hall of Fame Class of 2010. Events are listed in chronological order. For individual event coverage, [click here](https://web.archive.org/web/20101130000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/main).
 

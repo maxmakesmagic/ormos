@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-One of my favorite kinds of columns to write is the mass Multiverse dump. Working at Wizards is a joy because of the rewarding work we do and the amazing people we do it with, and Multiverse both shows how much fun we all have together and gives you a behind-the-scenes window into how we think about **Magic**. When I do this, I usually try to find some kind of story to tell. Maybe I just pick all the funniest [comments](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/ld/67), or I talk about the [commons](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/ld/87) from a set. 
+One of my favorite kinds of columns to write is the mass Multiverse dump. Working at Wizards is a joy because of the rewarding work we do and the amazing people we do it with, and Multiverse both shows how much fun we all have together and gives you a behind-the-scenes window into how we think about **Magic**. When I do this, I usually try to find some kind of story to tell. Maybe I just pick all the funniest [comments](/en/articles/latestdevelopments/2009/12-04-zendikar-multiverse-outtakes), or I talk about the [commons](/en/articles/latestdevelopments/2010/04-23-rise-of-the-eldrazi-common-knowledge) from a set. 
 
 ![](http://media.wizards.com/images/magic/daily/ld/ld103_2011.jpg)  
 
@@ -106,7 +106,7 @@ Here is a key to the people you'll read today.
 >  DB 6/17/2009: I enjoy every story this guy's involved in.  
 >  KEN 6/24/2009: In Duels, when you get hit by a [Goldenglow Moth](https://web.archive.org/web/20100813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldenglow+Moth) ([Glorious Anthem](https://web.archive.org/web/20100813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glorious+Anthem)), the damage animation is magical golden pollen glowiness.
 
-Mark Rosewater once talked about Ramp;D [card codes](https://web.archive.org/web/20100813000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/21). As Aaron tells you here, this card's code was CW01: C for common, W for white, and 01 for being the first card in the file. Could [Goldenglow Moth](https://web.archive.org/web/20100813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldenglow+Moth) have any other code?
+Mark Rosewater once talked about Ramp;D [card codes](/en/articles/makingmagic/2009/01-12-nuts-bolts-card-codes). As Aaron tells you here, this card's code was CW01: C for common, W for white, and 01 for being the first card in the file. Could [Goldenglow Moth](https://web.archive.org/web/20100813000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goldenglow+Moth) have any other code?
 
 ![](http://media.wizards.com/images/magic/daily/ld/ld103_card02a.jpg)![](http://media.wizards.com/images/magic/daily/ld/ld103_card02b.jpg)
 

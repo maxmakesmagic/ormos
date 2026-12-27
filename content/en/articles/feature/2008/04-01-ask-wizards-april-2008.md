@@ -69,7 +69,7 @@ render_recovery:
 
 Hi Eli,
 
-By my quick count, *Shadowmoor* has a whopping 23 cycles, ranging from very tight cycles that are easy to spot to very loose cycles that are hard to see. I listed a lot of *Shadowmoor*'s cycles in [my recent article](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl34) on *Shadowmoor*'s mechanical web, but not all of them. Because some are so hard to spot, it's pretty fun to go through the set and try to find all 23. As for the set with the most five-card cycles of all time, that honor goes to *Invasion*, with an amazing 25 cycles. I pulled this number from [a really cool article](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb52) Ben Bleiweiss wrote for **magicthegathering.com** in 2002 cataloguing all the five-card cycles from Alpha through *Onslaught*. It's an epic research project and a fun trip down memory lane. Good job, Ben.
+By my quick count, *Shadowmoor* has a whopping 23 cycles, ranging from very tight cycles that are easy to spot to very loose cycles that are hard to see. I listed a lot of *Shadowmoor*'s cycles in [my recent article](/en/articles/latestdevelopments/2008/04-25-shadowmoors-mechanic-web) on *Shadowmoor*'s mechanical web, but not all of them. Because some are so hard to spot, it's pretty fun to go through the set and try to find all 23. As for the set with the most five-card cycles of all time, that honor goes to *Invasion*, with an amazing 25 cycles. I pulled this number from [a really cool article](/en/articles/uncommonknowledge/2002/12-25-sets-of-five) Ben Bleiweiss wrote for **magicthegathering.com** in 2002 cataloguing all the five-card cycles from Alpha through *Onslaught*. It's an epic research project and a fun trip down memory lane. Good job, Ben.
 
 Part of the reason that *Invasion* wins the cycle crown is that *Invasion* had a hefty helping of "color matters," like *Shadowmoor* does. Gold, "color matters," and hybrid themes are all very focused on how the five colors spin around each other, and so they tend to have significantly more five-card cycles than a big set like *Odyssey* that doesn't have those themes. Since *Invasion* is gold and color matters, it has a lot of cycles. Since *Shadowmoor* is hybrid and color matters, it has a lot of cycles too.
 
@@ -175,7 +175,7 @@ All printed versions of the foil *Shadowmoor* [Reflecting Pool](https://web.arch
 
 **A:** From **Scott Larabee**, DCI Program Manager
 
-The format for [Grand Prix–Brussels](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/brussels08) will be *Shadowmoor* Sealed Deck with Day 2 *Shadowmoor* Booster Draft. [*Shadowmoor*](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/home) will be released on May 2, the day before the Grand Prix starts.
+The format for [Grand Prix–Brussels](/en/events/2007/brussels08/tournament-information-side-events-entertainment-travel-information-contact) will be *Shadowmoor* Sealed Deck with Day 2 *Shadowmoor* Booster Draft. [*Shadowmoor*](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/home) will be released on May 2, the day before the Grand Prix starts.
 
   
 
@@ -445,14 +445,14 @@ There are no current plans to implement an API like this in the near future, but
 
 ### April 10, 2008
 
-**Q:** In the article "[Shadowmoor than Meets The Eye, Part II](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr326)" the card Safehold Elite is referred to but that card isn't included in the Shadowmoor preview archive. Is this a mistake or are there more cards spread out in the pages that aren’t in the archive?  
+**Q:** In the article "[Shadowmoor than Meets The Eye, Part II](/en/articles/makingmagic/2008/04-07-shadowmoor-than-meets-the-eye-part-ii)" the card Safehold Elite is referred to but that card isn't included in the Shadowmoor preview archive. Is this a mistake or are there more cards spread out in the pages that aren’t in the archive?  
  –Peter, Linköping, Sweden
 
 **A:** From **Kelly Digges**, editor of **magicthegathering.com**:
 
 Peter,
 
-All officially spoiled cards appear in the [Card Preview Archive](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/spoiler). This includes all cards from preview articles here on **magicthegathering.com**, all cards shown in daily previews on the right side of the page, and all official previews in magazines and on other web sites. Safehold Elite, however, wasn't any of these things. If you read [Mark's article](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr326), this is what you saw:
+All officially spoiled cards appear in the [Card Preview Archive](https://web.archive.org/web/20080401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/shadowmoor/spoiler). This includes all cards from preview articles here on **magicthegathering.com**, all cards shown in daily previews on the right side of the page, and all official previews in magazines and on other web sites. Safehold Elite, however, wasn't any of these things. If you read [Mark's article](/en/articles/makingmagic/2008/04-07-shadowmoor-than-meets-the-eye-part-ii), this is what you saw:
 
 ![](https://i.ormos.uk/a5/71/a571c5eb68fbe48c4cbfbd16e2d328a551c7d3efd516dd829dfe5a2ac49280d0.jpg)
 

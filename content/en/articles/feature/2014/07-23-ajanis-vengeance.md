@@ -71,7 +71,7 @@ render_recovery: []
 ---
 *Ajani Goldmane is a member of the catlike leonin race and a Planeswalker wise beyond his years. You can read more of his story [here](https://web.archive.org/web/20140723000000/http://magic.wizards.com/en/story/Planeswalkers/ajani-goldmane).*
 
-*Ajani recently [traveled to the plane of Theros](https://web.archive.org/web/20140723000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ur/294) looking for his friend Elspeth Tirel. Together, they journeyed into the god-realm of Nyx on a quest to kill the newly ascended satyr-god Xenagos. They succeeded—but at a price. The sun god, Heliod, struck down Elspeth with her own weapon, having no further need or desire for a mortal godslayer. You can read more about Elspeth's story [here](/en/articles/makingmagic/2014/05-26-journeys-end).* 
+*Ajani recently [traveled to the plane of Theros](/en/articles/magic-story/2014/04-09-ajani-mentor-of-heroes) looking for his friend Elspeth Tirel. Together, they journeyed into the god-realm of Nyx on a quest to kill the newly ascended satyr-god Xenagos. They succeeded—but at a price. The sun god, Heliod, struck down Elspeth with her own weapon, having no further need or desire for a mortal godslayer. You can read more about Elspeth's story [here](/en/articles/makingmagic/2014/05-26-journeys-end).* 
 
 *Ajani saw Heliod kill Elspeth. He carried his friend's body back to the mortal world so her soul could travel to the Underworld.*
 
@@ -87,7 +87,7 @@ He narrowed his eye and sniffed. The scent of some herbal concoction clung to hi
 
 He raised his head and looked around the tent. He had been laid out on a cot that occupied the tent's center. Elspeth's cloak lay on a nearby wooden table, folded neatly next to a clay bottle. It was pure white again, all of the blood washed out, as though nothing had happened. Next to that, perched on a folding stool, was a white-haired old human whose neck and lower face were covered in rippling burn scars.
 
-"[Lanathos](https://web.archive.org/web/20140723000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/294)," Ajani growled.
+"[Lanathos](/en/articles/magic-story/2014/04-09-ajani-mentor-of-heroes)," Ajani growled.
 
 The gnarled old man smiled. "Greetings, fellow visitor."
 

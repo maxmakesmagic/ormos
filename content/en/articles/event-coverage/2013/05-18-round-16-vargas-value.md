@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Brian Kibler (Junk Aggro) vs. Josh Utter-Leyton (Boros Blitz)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm15)
+[Brian Kibler (Junk Aggro) vs. Josh Utter-Leyton (Boros Blitz)](/en/events/2013/ptdgm13/round-15-crawling-past-the-finish-line)
 
 ## Ari Lax (Esper Control) vs. Luis Scott-Vargas (Esper Control)
 
-[Andrej Prost (Azorius Control) vs. Craig Wescoe (Selesnya Aggro)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf1)
+[Andrej Prost (Azorius Control) vs. Craig Wescoe (Selesnya Aggro)](/en/events/2013/ptdgm13/quarterfinals-experiment-successful)
 
 * * *
 

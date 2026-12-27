@@ -208,7 +208,7 @@ This podcast is the third part in my three-part series on the design of *Arabian
 
 # "Drive to Work #207—Design 102"
 
-This podcast, based off of [a Making Magic article](https://web.archive.org/web/20150309000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr132), helps explain some of the basics of *Magic* design. This is a follow-up to podcast #154—Design 101.
+This podcast, based off of [a Making Magic article](/en/articles/makingmagic/2004/07-12-design-102), helps explain some of the basics of *Magic* design. This is a follow-up to podcast #154—Design 101.
 
 *   [**Episode 207**](http://media.wizards.com/2015/podcasts/magic/drivetowork207_design102.mp3) Design 102 (15.6 MB)
 *   [**Episode 206**](http://media.wizards.com/2015/podcasts/magic/drivetowork206_arabiannightspart3.mp3) *Arabian Nights*, Part 2 (16.7 MB)

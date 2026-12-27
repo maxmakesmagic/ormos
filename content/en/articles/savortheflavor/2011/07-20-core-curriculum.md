@@ -81,11 +81,11 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-It's Core Set Week, and I want take the opportunity to talk about the kinds of decisions that get made in designing a core set, and the lessons we've learned from doing so. This article is not about any particular cycle or individual card—I'll pick back up on the [card-by-card set flyby](https://web.archive.org/web/20110720000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/151) next week. (Or possibly some other week. Don't try to pin me down, man! I live the spontaneous, schedule-be-damned life of a **Magic** creative designer. \*dons sunglasses, points chiseled chin into breeze\*) (\*clears throat, doffs sunglasses, humbly resumes typing article\*) Instead of about individual cards, this article is about *lessons.* Principles. Philosophies. Making ourselves into smarter people. And it's about fulfilling the goal of what the core set is there to do.
+It's Core Set Week, and I want take the opportunity to talk about the kinds of decisions that get made in designing a core set, and the lessons we've learned from doing so. This article is not about any particular cycle or individual card—I'll pick back up on the [card-by-card set flyby](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1) next week. (Or possibly some other week. Don't try to pin me down, man! I live the spontaneous, schedule-be-damned life of a **Magic** creative designer. \*dons sunglasses, points chiseled chin into breeze\*) (\*clears throat, doffs sunglasses, humbly resumes typing article\*) Instead of about individual cards, this article is about *lessons.* Principles. Philosophies. Making ourselves into smarter people. And it's about fulfilling the goal of what the core set is there to do.
 
 ![](https://i.ormos.uk/a2/b9/a2b97e03fd171120a0e48f3988f8b479618873521daf948ecce9ee9f1af7ac92.jpg)  
 
-As we on the [***Magic** 2012* Core Set design team](https://web.archive.org/web/20110720000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/149) donned our Core Set Designer chapeaus, we reminded ourselves of the core set's mission. This reminder, much like a good chapeau, is crucial. As designers make **Magic** sets, little decisions assail the designers at every turn, so you've got to keep your goals clear. In fact, if we could formulate a concise, memorable vision statement that would sum up everything the core set is supposed to do, something like—
+As we on the [***Magic** 2012* Core Set design team](/en/articles/feature/2011/06-27-the-many-heads-of-magic-2012) donned our Core Set Designer chapeaus, we reminded ourselves of the core set's mission. This reminder, much like a good chapeau, is crucial. As designers make **Magic** sets, little decisions assail the designers at every turn, so you've got to keep your goals clear. In fact, if we could formulate a concise, memorable vision statement that would sum up everything the core set is supposed to do, something like—
 
 "The core set should provide classic **Magic** gameplay that's accessible to the beginning player through familiar fantasy flavor and staple effects."
 
@@ -225,7 +225,7 @@ As it turned out, designing M12 was less a matter of holding one simple motto in
 Letter of the Week
 
 > Dear Doug Beyer,  
->  Regarding your article "[M12 from the Inside, Part 1](https://web.archive.org/web/20110720000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/151)":
+>  Regarding your article "[M12 from the Inside, Part 1](/en/articles/savortheflavor/2011/07-13-m12-from-the-inside-part-1)":
 > 
 > Hello my name is Hiero. I was surprised that in M12 or even in other blocks [Liliana Vess](https://web.archive.org/web/20110720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) aka "Lilica" lol, has not appeared in another version, taking into account that other Planeswalkers already already in their second or third version (as is the case of Jace and Chandra). So is there any explanation for [Liliana Vess](https://web.archive.org/web/20110720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) not appearing in Magic the Gathering?  
 >  Hiero

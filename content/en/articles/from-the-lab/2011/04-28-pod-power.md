@@ -266,4 +266,4 @@ So how does the deck actually win? Inspired by [my usage](/en/articles/from-the-
 Birthing Pod is a great card that slides into tons of strategies. Go out and discover them! Get creative! Send me ideas! Bask in the shadow of *New Phyrexia*! Come back next week! All of the above!
 
   
-[![](https://i.ormos.uk/40/fa/40fa8a6ed695f81f805ed504c65a0819e9865d86e8a149e3552164a43250c573.jpg)](https://web.archive.org/web/20121221090408/http://www.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/4c/18/4c18c8bfb8dc5688fe03b3367a27e580447c4fb0c177534e9fafafb03f2a731b.jpg)](https://web.archive.org/web/20110428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/140)
+[![](https://i.ormos.uk/40/fa/40fa8a6ed695f81f805ed504c65a0819e9865d86e8a149e3552164a43250c573.jpg)](https://web.archive.org/web/20121221090408/http://www.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/4c/18/4c18c8bfb8dc5688fe03b3367a27e580447c4fb0c177534e9fafafb03f2a731b.jpg)](/en/articles/top-decks/2011/04-28-the-loneliest-number)

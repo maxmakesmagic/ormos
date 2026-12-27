@@ -79,4 +79,4 @@ On Friday, July 22, you can see, live and in person, such **Magic** luminaries a
 
 Last year this panel revealed early preview information on *Scars of Mirrodin*, so you can only imagine what might be on display this time around. Or if you go to the panel, you don't have to imagine at all! 
 
-> *   [**Full schedule of **Magic** Events at San Diego Comic Con**](https://web.archive.org/web/20110629000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/events/sdcc2011-events)
+> *   [**Full schedule of **Magic** Events at San Diego Comic Con**](/en/events/2011/sdcc2011-events/san-diego-comic-con-magic-event-schedule)

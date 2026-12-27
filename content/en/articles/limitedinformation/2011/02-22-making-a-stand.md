@@ -93,7 +93,7 @@ In a vacuum, [Phyrexian Rebirth](https://web.archive.org/web/20110222000000/http
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Rebirth"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Phyrexian+Rebirth"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flesh-Eater+Imp"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Flesh-Eater+Imp"></a></div></div></td></tr></tbody></table>
 
-In a recent article for StarCityGames.com, the reigning Player of the Year Brad Nelson explained that he was faced with this choice in his second draft at [Pro Tour Paris](https://web.archive.org/web/20110222000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) and ultimately made a decision that he believes cost him the tournament....
+In a recent article for StarCityGames.com, the reigning Player of the Year Brad Nelson explained that he was faced with this choice in his second draft at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) and ultimately made a decision that he believes cost him the tournament....
 
 ![](http://media.wizards.com/images/magic/daily/li/li131_brad.jpg)  
 

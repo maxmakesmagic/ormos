@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ## BLOG ARCHIVE
 
-[Tuesday](https://web.archive.org/web/20050520000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi05/blogtuesday) | [Wednesday](https://web.archive.org/web/20050520000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi05/blogwednesday) | **Thursday**
+[Tuesday](https://web.archive.org/web/20050520000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi05/blogtuesday) | [Wednesday](/en/events/2005/mi05/wednesday-at-the-2005-magic-invitational) | **Thursday**
 
 Brian David-Marshall is on the scene at E3, bringing you the sights and sounds of the 2005 **Magic** Invitational. Along with the nail-biting action of 15 rounds of **Magic** to follow, he has all of E3 to explore -- so if there's something you want to know, sound off in the [message boards](https://web.archive.org/web/20050520000000/http://boards1.wizards.com/showthread.php?t=431625).
 

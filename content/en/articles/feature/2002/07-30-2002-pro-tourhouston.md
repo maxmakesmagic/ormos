@@ -64,7 +64,7 @@ render_recovery: []
 Come join Wizards of the Coast for our next Pro Tour stop in Houston, Texas! This information will help you to prepare now to attend in November. Pro Tour-Houston will be held November 8-10, 2002.
 
 *   **[Player Packet](https://web.archive.org/web/20020730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/images/houstonpacket.pdf)** (340K PDF)
-*   **[How to Qualify](https://web.archive.org/web/20020730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/houston02/qualifiers)**
+*   **[How to Qualify](/en/events/2002/houston02/2002-pro-tourhouston-qualifiers-2)**
 *   **[Tournament Location](#location) - NEW**
 *   **[Hotel information](#hotel)**
 *   **[Format](#format)**
@@ -73,7 +73,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Houston, Texas! Thi
 *   **[Artists](#artists)**
 *   **[Ancillary Events](#sides)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](https://web.archive.org/web/20020730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/houston02/invites)**
+*   **[Invitation List](/en/events/2002/houston02/2002-pro-tourhouston-invitation-list)**
 
 ### Tournament Location
 
@@ -119,7 +119,7 @@ Houston’s Hobby airport is the closest airport to Reliant Arena. From Hobby Ai
 
 ### Format
 
-**[Houston Masters Information](https://web.archive.org/web/20020730000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/individual)**
+**[Houston Masters Information](/en/events/2002/masters/masters-series-2)**
 
 **Format**  
 

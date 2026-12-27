@@ -133,7 +133,7 @@ The Top 8 will be a big deal at all of these events. Big prizes are a given, as 
 
 The Top 8 players will then be seated for the last draft of the weekend. They'll pick and choose their weapons to take into battle to see who will win the entire event. While it is true that they'll be hoping for bombs or great removal to start with, if history is any indicator, you don't necessarily need them to win.
 
-Neal Oliver won the previous [*Modern Masters* Grand Prix in Las Vegas](https://web.archive.org/web/20150527000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome) (the record holder for biggest *Magic* tournament ever at the time; around 4500 players). And the deck he won with did not feature the all-time best cards in it. He beat down his finals opponent, Madison Jonas, with [Mothdust Changeling](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling) of all things.
+Neal Oliver won the previous [*Modern Masters* Grand Prix in Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas) (the record holder for biggest *Magic* tournament ever at the time; around 4500 players). And the deck he won with did not feature the all-time best cards in it. He beat down his finals opponent, Madison Jonas, with [Mothdust Changeling](https://web.archive.org/web/20150527000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mothdust+Changeling) of all things.
 
 You can watch the finals (with me commentating even) of that Grand Prix [on YouTube](https://www.youtube.com/watch?v=SbVKWbLocNw).
 

@@ -103,7 +103,7 @@ Okay.
 
 MARO
 
-Before this meeting, I sent you all the material on Greek mythology that [Ethan put together](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/263) along with a bunch of my notes. My questions today: Are you the right card type to focus on? If so, why? If not, who would be the best choice? Does everyone understand? 
+Before this meeting, I sent you all the material on Greek mythology that [Ethan put together](/en/articles/makingmagic/2013/09-02-an-even-handed-tale) along with a bunch of my notes. My questions today: Are you the right card type to focus on? If so, why? If not, who would be the best choice? Does everyone understand? 
 
 INSTANT
 
@@ -667,7 +667,7 @@ This podcast looks at the design of the first set in the *Kamigawa* block, the f
 *   [**Episode 54**](https://media.ormos.uk/13/f6/13f6e2e090e6c8d28b6932d79c5a9c6f4eb40a1e36b026b7279edaa87d43f55a.mp3): *Land* (10.7 MB)
 *   [**Episode 53**](https://media.ormos.uk/55/c0/55c01880119c30c10689cc4241a1dfc30f10176758cd3e7ad1db119adf9a03fa.mp3): *Tales from the Boat* (12.9 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20130925000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

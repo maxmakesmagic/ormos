@@ -76,7 +76,7 @@ render_recovery:
   - email
   occurrences: 1
 ---
-Back in 2010, I started a mega-series I call the "Question Mark Mailbags." For each one, I ask my Twitter followers for questions starting with a particular word. First, it was "how" ("Know How," [Part 1](https://web.archive.org/web/20141209000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/99) & [Part 2](https://web.archive.org/web/20141209000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/101)). Next, it was "why" ("[Why? Because We Like You](https://web.archive.org/web/20141209000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/156)"). Today is the third in the series and the word is "when."
+Back in 2010, I started a mega-series I call the "Question Mark Mailbags." For each one, I ask my Twitter followers for questions starting with a particular word. First, it was "how" ("Know How," [Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) & [Part 2](/en/articles/makingmagic/2010/07-26-know-how-part-2)). Next, it was "why" ("[Why? Because We Like You](/en/articles/makingmagic/2011/08-15-why-because-we-like-you)"). Today is the third in the series and the word is "when."
 
 Here's the tweet I posted:
 

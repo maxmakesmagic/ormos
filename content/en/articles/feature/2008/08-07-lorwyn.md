@@ -126,7 +126,7 @@ In *Lorwyn*, creature type matters more than ever before. Mischievous Boggarts, 
 ### Information So Far
 
 *   [Planeswalker rules](https://web.archive.org/web/20080512024005/http://www.wizards.com/default.asp?x=magic/rules/planeswalkers)
-*   [Arcana announcing *Lorwyn*](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1256)
+*   [Arcana announcing *Lorwyn*](/en/articles/arcana/2007/01-25-announcing-lorwyn)
 *   [Arcana revealing *Lorwyn* logo and symbol](/en/articles/arcana/2007/06-05-lorwyn-logo-and-expansion-symbol-2)
 *   [Arcana revealing *Lorwyn* packaging](/en/articles/arcana/2007/08-14-lorwyn-booster-packaging)
 *   [Arcana revealing *Lorwyn* basic land previews from the *Tenth Edition* Starter Game](/en/articles/arcana/2007/08-07-tenth-editions-preview-of-lorwyn-2)

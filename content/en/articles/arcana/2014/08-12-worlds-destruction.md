@@ -68,17 +68,17 @@ Granted, I had to stretch to call some of these "mass destruction" ([Cloudthresh
 
 See if you can guess what those two years are before scrolling down.
 
-**[1994 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226zakdiary)—Zak Dolan**  
+**[1994 World Championship](/en/articles/arcana/2004/08-26-zak-dolans-worlds-diary-2)—Zak Dolan**  
 [Armageddon](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)  
 [Chaos Orb](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chaos+Orb)  
 [Siren's Call](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siren%27s+Call)  
 [Wrath of God](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 
-**[1995 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/25e)—Alexander Blumke**  
+**[1995 World Championship](/en/articles/feature/2009/02-16-1995-world-championship-top-4-decks)—Alexander Blumke**  
 [Balance](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)  
 [Pestilence](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence)
 
-**[1996 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/arcana/91)—Tom Chanpheng**  
+**[1996 World Championship](/en/articles/arcana/2002/05-09-1996-world-champion-2)—Tom Chanpheng**  
 [Armageddon](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon)  
 [Balance](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance)
 
@@ -104,11 +104,11 @@ See if you can guess what those two years are before scrolling down.
 **[2001 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/sideboard/event.asp?event=Worlds2001)—Tom Van de Logt**  
 [Pyroclasm](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
-**[2002 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds02)—Carlos Romao**  
+**[2002 World Championship](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage)—Carlos Romao**  
 [Hibernation](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hibernation)  
 [Upheaval](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Upheaval)
 
-**[2003 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/worlds03)—Daniel Zink**  
+**[2003 World Championship](/en/articles/event-coverage/2003/08-07-live-coverage-of-2003-world-championship)—Daniel Zink**  
 [Wrath of God](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)
 
 [![](https://i.ormos.uk/3b/66/3b66b0ace65f13b799af6b277178ffbbe3a4035cb53f5466e742313c5208b3a7.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire)
@@ -130,7 +130,7 @@ See if you can guess what those two years are before scrolling down.
 **[2007 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/worlds07/welcome)—Uri Peleg**  
 [Cloudthresher](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)
 
-**[2008 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome)—Antti Malin**  
+**[2008 World Championship](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic)—Antti Malin**  
 [Infest](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infest)
 
 [![](https://i.ormos.uk/f8/d4/f8d4fa6c45455c9cd497152c1efd22b8f14e509f58bceb07e64ebeef410cae27.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%27s%20Vengeance)
@@ -139,21 +139,21 @@ See if you can guess what those two years are before scrolling down.
 
 [![](https://i.ormos.uk/2b/49/2b49144edd973c72d83c1e6376a730d24f7638802b11fb4a45e625fef709817b.jpg)](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudthresher)
 
-**[2009 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)—André Coimbra**  
+**[2009 World Championship](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)—André Coimbra**  
 [Ajani Vengeant](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ajani+Vengeant)
 
-**[2010 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome)—Guillaume Matignon**  
+**[2010 World Championship](/en/events/2010/worlds10/theres-no-jace-like-guillaume)—Guillaume Matignon**  
 [Consume the Meek](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+the+Meek)  
 [Ratchet Bomb](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ratchet+Bomb)
 
-**[2011 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/welcome)—Jun'ya Iyanaga**  
+**[2011 World Championship](/en/events/2011/worlds11/japan-stands-tall-at-worlds-again)—Jun'ya Iyanaga**  
 [Slagstorm](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slagstorm)
 
 **[2012 Players Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/welcome)—Yuuya Watanabe**  
 [Jund Charm](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jund+Charm)  
 [Pyroclasm](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
 
-**[2013 World Championship](https://web.archive.org/web/20140812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome)—Shahar Shenhar**  
+**[2013 World Championship](/en/events/2013/wc13/youth-served-in-a-flash)—Shahar Shenhar**  
 [Engineered Explosives](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives)  
 [Pyroclasm](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)  
 [Supreme Verdict](https://web.archive.org/web/20140812000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)

@@ -62,8 +62,8 @@ render_recovery: []
 ---
 ## Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)
 
-[Samuele Estratti (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_16)  
-[Quarterfinal - Lukas Blohon (Birthing Pod) vs. Mamoru Nagai (Three-Color Ramp)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_2)
+[Samuele Estratti (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/round-16-feature-match-causing-a-ratchet)  
+[Quarterfinal - Lukas Blohon (Birthing Pod) vs. Mamoru Nagai (Three-Color Ramp)](/en/events/2012/ptdka12/quarterfinal-titanic-turns)
 
 Brian Kibler, American pro and Hall of Famer, has torn through this event with the Wolf Run Ramp variant that players from team ChannelFireball brewed up. His opponent, Denniz Rachid from Sweden, is also playing a variant on a popular deck: Delver-Humans, combining the best of the Humans deck with [Delver of Secrets](https://web.archive.org/web/20120211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets).
 

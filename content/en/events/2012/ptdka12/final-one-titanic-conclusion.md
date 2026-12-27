@@ -60,7 +60,7 @@ archive_source:
   sha256: 9aab6b76162e724f2d292aefe5e9def3d12a6448cee52757b38097e6f9189157
 render_recovery: []
 ---
-[Semifinal - Joe Finkel (Delver-Spirits) vs. Brian Kibler (Wolf Run Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_2)
+[Semifinal - Joe Finkel (Delver-Spirits) vs. Brian Kibler (Wolf Run Ramp)](/en/events/2012/ptdka12/semifinal-top-players-and-top-decks)
 
 ## Brian Kibler (Wolf Run Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)
 

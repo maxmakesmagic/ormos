@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 4
 ---
-*Wizards of the Coast is out of the office for the Independence Day holiday, and will return with new articles beginning Tuesday, July 5th. In case you missed it, what follows is the article that ran in this slot last week. In the meantime, [this week's feature article](https://web.archive.org/web/20050704000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/272) on* Ninth Edition *is already up for your holiday reading pleasure. See you tomorrow!*
+*Wizards of the Coast is out of the office for the Independence Day holiday, and will return with new articles beginning Tuesday, July 5th. In case you missed it, what follows is the article that ran in this slot last week. In the meantime, [this week's feature article](/en/articles/feature/2005/07-04-countdown-to-ninth-edition-2) on* Ninth Edition *is already up for your holiday reading pleasure. See you tomorrow!*
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
@@ -153,7 +153,7 @@ First up, coming to you from the Way of the Warrior preconstructed deck, is an a
 </div>
 </section>
 
-Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [Club Ninja](https://web.archive.org/web/20050704000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm94) focuses on quick fliers that can slip Ninja into play, winning through tempo, library manipulation, and the extra oomph of Ronin Warclub.
+Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [Club Ninja](/en/articles/buildingonabudget/2005/04-04-ninjutsu-free-to-be-you-and-me) focuses on quick fliers that can slip Ninja into play, winning through tempo, library manipulation, and the extra oomph of Ronin Warclub.
 
 <section class="archive-deck" data-deck id="club_ninja_v">
 <h2>Club Ninja v.1.6</h2>
@@ -199,7 +199,7 @@ Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [
 </div>
 </section>
 
-Third is an aggressive, fattie beatdown deck based on the Dark Devotion preconstructed deck. [The deck](https://web.archive.org/web/20050704000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm98) starts off slowly, usually with no more than land and [Wayfarer's Bauble](https://web.archive.org/web/20050704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble), but by the third or fourth turn Bad Religion drops beefy Ogres and Demons galore to win through sheer muscle and a hefty dose of creature removal.
+Third is an aggressive, fattie beatdown deck based on the Dark Devotion preconstructed deck. [The deck](/en/articles/buildingonabudget/2005/05-02-dark-devotion-a-demonic-epic) starts off slowly, usually with no more than land and [Wayfarer's Bauble](https://web.archive.org/web/20050704000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble), but by the third or fourth turn Bad Religion drops beefy Ogres and Demons galore to win through sheer muscle and a hefty dose of creature removal.
 
 <section class="archive-deck" data-deck id="dark_devotion_v">
 <h2>Dark Devotion v.2.0</h2>

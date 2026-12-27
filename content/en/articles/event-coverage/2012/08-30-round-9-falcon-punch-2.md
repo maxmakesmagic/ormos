@@ -43,7 +43,7 @@ archive_source:
   template: drupal
   sha256: 621c456adfa7d8ce75a2f5cf5ad6296fd0e37462cf0374072be37a12ebccc312
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2012/tpc12/round-8-fast-and-furious)
 
   
 [Shuhei Nakamura  
@@ -57,7 +57,7 @@ Alexander Hayne
 
  
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2012/tpc12/round-10-the-hexproof-hustle)
 
   
 [Jon Finkel  

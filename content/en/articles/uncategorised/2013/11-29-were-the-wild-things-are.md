@@ -153,7 +153,7 @@ This means that the catalyst for the change needs to be external rather than int
 
 **#4 – The Trigger for the Change Is the Full Moon**
 
-There are two ways to accomplish this: blatantly and implied. As I [talked about](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/158) during preview weeks, we explored making a day/night mechanic, where at any point in the game it is defined whether the sun is out or the moon is out. That would be the blatant way of doing a full moon. The implied way is to create a change and allow players to fill in the full moon flavor themselves. We obviously went with the latter, but I'll talk more about this when we get to it.
+There are two ways to accomplish this: blatantly and implied. As I [talked about](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) during preview weeks, we explored making a day/night mechanic, where at any point in the game it is defined whether the sun is out or the moon is out. That would be the blatant way of doing a full moon. The implied way is to create a change and allow players to fill in the full moon flavor themselves. We obviously went with the latter, but I'll talk more about this when we get to it.
 
 **#5 – All Werewolves Change Together**
 
@@ -173,7 +173,7 @@ The story of the Werewolves doesn't start with double-faced cards. In fact, you 
 
 Gatstaf Howler | Art by [Mark Evans](https://web.archive.org/web/20131129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+%5B%22Mark+Evans%22%5D)
 
-The team talked about multiple ways to capture transformation, but two ways clearly stood above the rest: double-faced cards and the day/night mechanic. (Again, this is explained in further detail in [my column](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/158) on the design of double-faced cards.) The road to the Werewolf mechanic began not down the design path of double-faced cards, but rather down the path of designing the day/night mechanic.
+The team talked about multiple ways to capture transformation, but two ways clearly stood above the rest: double-faced cards and the day/night mechanic. (Again, this is explained in further detail in [my column](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story) on the design of double-faced cards.) The road to the Werewolf mechanic began not down the design path of double-faced cards, but rather down the path of designing the day/night mechanic.
 
 A quick aside before we continue. The Werewolf mechanic isn't keyworded or even named, but it's as much a part of the design as flashback, morbid, or even transform. In fact, having had a chance to play with the finished product numerous times, I'm more proud of the Werewolf mechanic than of any other mechanic in the set.
 
@@ -195,7 +195,7 @@ I often talk about how important failure is to success. The popular myth is that
 
 ### Castle Werewolfenstein
 
-With the day/night mechanic out, we made the decision to go forward with double-faced cards. (Again, you can read more about that in [my preview article](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/158).) That meant that we needed to figure out how double-faced Werewolves would work.
+With the day/night mechanic out, we made the decision to go forward with double-faced cards. (Again, you can read more about that in [my preview article](/en/articles/makingmagic/2011/08-29-every-two-sides-has-a-story).) That meant that we needed to figure out how double-faced Werewolves would work.
 
 I started, as with all the problems listed above, by stating what I knew about the design. The Werewolf double-faced cards would have a Human side and a Werewolf side. Some trigger would change all Humans to Werewolves, and some other trigger would change all Werewolves to Humans. Why did the two triggers have to be different? Because I didn't want to have a bunch of Werewolves with half changing from Human to Werewolf and half changing from Werewolf to Human, all on the same trigger.
 

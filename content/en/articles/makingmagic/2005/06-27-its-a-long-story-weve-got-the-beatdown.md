@@ -92,6 +92,6 @@ render_recovery: []
 
 How about let the audience pick the column that they want to read? Yes, this week I've written two columns. You get to choose which one you'd like to read. (And if you want to go back and read the other one, I won't tell anyone.)
 
-Column #1 is for those of you that want to watch me dig myself deeper into my hole as I better explain what I was thinking last week. Interested? [Click here](https://web.archive.org/web/20050627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr182a).
+Column #1 is for those of you that want to watch me dig myself deeper into my hole as I better explain what I was thinking last week. Interested? [Click here](/en/articles/makingmagic/2005/06-27-its-a-long-story).
 
-Column #2 is for those of you that don't want Mike Long wasting another second of your life, as well as those readers out there that just love beatdown. [Click here](https://web.archive.org/web/20050627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr182b).
+Column #2 is for those of you that don't want Mike Long wasting another second of your life, as well as those readers out there that just love beatdown. [Click here](/en/articles/makingmagic/2005/06-27-weve-got-the-beatdown).

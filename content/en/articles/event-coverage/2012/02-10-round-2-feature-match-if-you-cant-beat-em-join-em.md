@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-[Christian Calcano (White-Blue Humans) vs. David Williams (Three-Color Pod)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_1)
+[Christian Calcano (White-Blue Humans) vs. David Williams (Three-Color Pod)](/en/events/2012/ptdka12/round-1-feature-match-perilous-adventures)
 
 ## Samuele Estratti (White-Blue Delver) vs. Ben Stark (Wolf Run Ramp)
 
-[Willy Edel (White-Blue Delver) vs. Conley Woods (Three-Color Wolf Run)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_3)
+[Willy Edel (White-Blue Delver) vs. Conley Woods (Three-Color Wolf Run)](/en/events/2012/ptdka12/round-3-feature-match-snapcast-crackle-and-pop)
 
 Ben Stark and Samuele Estratti both won Pro Tours last season – with Stark flying to victory at Pro Tour Paris with the first iteration of the Caw-Blade deck that would ultimately terrorize Standard for months to follow, and Estratti taking the trophy at Pro Tour Philadelphia with his format defining Modern [Splinter Twin](https://web.archive.org/web/20120210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) deck.
 

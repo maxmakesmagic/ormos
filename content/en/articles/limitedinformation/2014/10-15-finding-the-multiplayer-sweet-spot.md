@@ -111,7 +111,7 @@ Pair up, and get your Two-Headed Giant on, that's what.
 
 # Two-Headed Giant
 
-Often forgotten, [Two-Headed Giant](https://web.archive.org/web/20141015000000/http://magic.wizards.com/en/gameinfo/gameplay/formats/twoheadedgiant) is an official, competitive format in every sense. Heck, there was even a [Two-Headed Giant Pro Tour](https://web.archive.org/web/20141015000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/protour/sandiego07)! It's the real deal, it's multiplayer, and it doesn't suffer from any of the issues outlined above.
+Often forgotten, [Two-Headed Giant](https://web.archive.org/web/20141015000000/http://magic.wizards.com/en/gameinfo/gameplay/formats/twoheadedgiant) is an official, competitive format in every sense. Heck, there was even a [Two-Headed Giant Pro Tour](/en/events/2007/sandiego07/pro-toursan-diego-2007)! It's the real deal, it's multiplayer, and it doesn't suffer from any of the issues outlined above.
 
 If you haven't played Two-Headed Giant before, I highly recommend it.
 

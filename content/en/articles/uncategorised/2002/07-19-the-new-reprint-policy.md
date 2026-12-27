@@ -51,7 +51,7 @@ archive_source:
   sha256: e605c8783bf4512c4b7df2b53e01230a00900e94395acd588b36c194cc30e02c
 render_recovery: []
 ---
-Several months ago, I wrote a column called “[Reexamining Reprints: Are We Doing the Right Thing?](https://web.archive.org/web/20020719000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb9)” about whether the *Magic* reprint policy was really accomplishing what it was designed to do. I suggested one aspect of the policy that I thought should change (taking Alpha commons and uncommons off the reserved list), and then I asked the poll question “Should the policy be modified?” In what turned out to be one of the most lopsided poll questions ever, 91% of you wanted Wizards to reexamine the reprint policy and change it to accommodate at least the change I was proposing.
+Several months ago, I wrote a column called “[Reexamining Reprints: Are We Doing the Right Thing?](/en/articles/latestdevelopments/2002/03-01-reexamining-reprints)” about whether the *Magic* reprint policy was really accomplishing what it was designed to do. I suggested one aspect of the policy that I thought should change (taking Alpha commons and uncommons off the reserved list), and then I asked the poll question “Should the policy be modified?” In what turned out to be one of the most lopsided poll questions ever, 91% of you wanted Wizards to reexamine the reprint policy and change it to accommodate at least the change I was proposing.
 
 Well, we looked into the issue and the revised reprint policy is finally ready to go into effect.
 

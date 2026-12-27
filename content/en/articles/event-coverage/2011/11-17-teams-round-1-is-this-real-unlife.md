@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Netherlands vs. Taiwan
 
-[Japan vs. Switzerland](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm2)
+[Japan vs. Switzerland](/en/events/2011/worlds11/team-round-2-playing-for-pride)
 
 The Netherlands is a country with a long successful history in **Magic**, including in the Worlds team competition, which was won by the powerhouse team of Julien Nuijten, Robert van Medevoort and Kamiel Cornelissen in 2006. Back then they faced Japan for the title. Now a Dutch team of Peter Kesteloo, Nick Bresser and Ruben Snijdewind is facing off against Taiwan (Tzu-Ching Kuo, Chun Bo Ruad and Huo Shan Huang).
 

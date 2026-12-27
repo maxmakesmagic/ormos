@@ -161,7 +161,7 @@ Some tritons believe that Kiora is an avatar or herald of Thassa, god of the sea
 
  
 
-Learn more about the plane in the "Planeswalker's Guide to *Theros*," [Part 1](https://web.archive.org/web/20140108000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261c), [Part 2](https://web.archive.org/web/20140108000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/262c), and [Part 3](https://web.archive.org/web/20140108000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/263c).
+Learn more about the plane in the "Planeswalker's Guide to *Theros*," [Part 1](/en/articles/makingmagic/2013/08-21-planeswalkers-guide-to-theros-part-1-2), [Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2), and [Part 3](/en/articles/makingmagic/2013/09-04-planeswalkers-guide-to-theros-part-3).
 
 ![](https://i.ormos.uk/0d/4d/0d4df1c86071a2369ed32d2ce0f183a1e651fa13b450a88aabd3ff47a77244e5.png)
 

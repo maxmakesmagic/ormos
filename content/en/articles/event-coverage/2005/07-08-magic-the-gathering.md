@@ -48,7 +48,7 @@ render_recovery: []
 
 ## BLOG ARCHIVE
 
-[**Friday**](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptlon05/blog1) | Saturday
+[**Friday**](/en/events/2005/ptlon05/event-coverage-daily-mtg-magic-the-gathering) | Saturday
 
 Popular Magic columnist and international man of leisure Brian David-Marshall is roaming the halls of Pro Tour London to bring you all the entertaining stories and tidbits straight from the tournament floor.
 
@@ -124,11 +124,11 @@ Perhaps Tomi should place an over/under wager with his fellow comedians as to ho
 
 *by Brian David-Marshall*
 
-After about a dozen events scattered about the globe for the past two weeks, the PTQ season for Pro Tour-Los Angeles hit its full stride this weekend. There are over a dozen in North America alone. The format is *Kamigawa* Block Constructed, which means you will likely visiting the Tournament Center quite a bit over the next few weeks as the decklists start flooding [the Top 8 page](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/la05ptq/welcome).
+After about a dozen events scattered about the globe for the past two weeks, the PTQ season for Pro Tour-Los Angeles hit its full stride this weekend. There are over a dozen in North America alone. The format is *Kamigawa* Block Constructed, which means you will likely visiting the Tournament Center quite a bit over the next few weeks as the decklists start flooding [the Top 8 page](/en/events/2005/la05ptq/pro-tourlos-angeles-qualifying-season-top-8-decklists-30).
 
 ![](https://i.ormos.uk/9d/72/9d72ade559127ce9a6908e9dd3b92bdedd5bb342d177070fea8163f6b937acbe.jpg)*The PTQ drew a large crowd.*
 
-In the meanwhile, I thought I should wander around the 170-person PTQ that was taking place Saturday here in the side events area and see what some of the big names who have fallen on hard times were playing. The big deck that almost everyone seemed to be playing was the Monoblack Aggro deck that recently won an Arkansas PTQ in the hands of Brett Reason (featured in [Swimming with Sharks](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf49) this week). Flores dubbed the deck Black Hand and that seems to be the name that is going to stick.
+In the meanwhile, I thought I should wander around the 170-person PTQ that was taking place Saturday here in the side events area and see what some of the big names who have fallen on hard times were playing. The big deck that almost everyone seemed to be playing was the Monoblack Aggro deck that recently won an Arkansas PTQ in the hands of Brett Reason (featured in [Swimming with Sharks](/en/articles/swimmingwithsharks/2005/07-07-a-surprising-premiere) this week). Flores dubbed the deck Black Hand and that seems to be the name that is going to stick.
 
 Pro Tour-New Orleans Top 8 competitor Yann Hamon successfully slapped his first two opponents down with Black Hand. Raffaele Lo Moro was also running the deck.
 

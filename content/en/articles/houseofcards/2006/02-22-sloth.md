@@ -106,7 +106,7 @@ How's that? Fair? Can you dig it?
 
 ![Okk](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okk)
 
-To start things off, I thought I'd build a Red deck. Red decks win, don't they? I'd have to say they do. If you want more proof, just [ask a Red mage](https://web.archive.org/web/20060222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/221). He'll set you straight.
+To start things off, I thought I'd build a Red deck. Red decks win, don't they? I'd have to say they do. If you want more proof, just [ask a Red mage](/en/articles/feature/2004/07-19-why-red-is-simply-the-best-color). He'll set you straight.
 
 It was not a, uh, *shock* to me that Red had a glut of cards with short names. In fact, there were more cards than would fit in one deck. So I went with the cream of the crop. The first card that sprang to mind was [Okk](https://web.archive.org/web/20060222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okk). He's the kind of cheap fat that Red gets: the kind that can't swing half the time. That made me sad. [Okk](https://web.archive.org/web/20060222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okk) *had* to be in the deck. That's when I found [Orgg](https://web.archive.org/web/20060222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg)! How cool is that? [Okk](https://web.archive.org/web/20060222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okk) and [Orgg](https://web.archive.org/web/20060222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orgg) are not just the sounds you make when you clear your throat. No, sir! They make quite a team, like Hall and Oates, Brooks and Dunn, or Bill and Ted. 
 

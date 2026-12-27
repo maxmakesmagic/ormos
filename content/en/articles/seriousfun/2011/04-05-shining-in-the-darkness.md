@@ -122,7 +122,7 @@ Phyrexians have been **Magic** baddies since **Magic** first started getting bad
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf137_oldPhyrexian.jpg)  
 
-While Mirrans have been the feature in just two blocks, Phyrexians have influenced more than the six years from *Weatherlight* through *Apocalypse*, and have something to offer every player. There are more than just [six reasons to love Mirrodin](https://web.archive.org/web/20110405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/135), and the same is true for Phyrexia.
+While Mirrans have been the feature in just two blocks, Phyrexians have influenced more than the six years from *Weatherlight* through *Apocalypse*, and have something to offer every player. There are more than just [six reasons to love Mirrodin](/en/articles/seriousfun/2011/03-22-6-reasons-we-love-mirrodin), and the same is true for Phyrexia.
 
 Instead of just listing out a dozen reasons or so, I turned to a few players like you to explain the awesomeness that is Phyrexia. Calvin is first.
 
@@ -310,7 +310,7 @@ As you'll see below, inspiration came in the form of making infect creatures a l
 
 Pack to Power
 
-There were other Phyrexian pleasures to be found circulating about. A quintuple of fine, upstanding gentlemen decided to embark on a very special [Group Game Draft](https://web.archive.org/web/20110405000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/72): four players each had four Phyrexian faction-rich boosters left over from [the *Mirrodin Besieged* Prerelease](https://web.archive.org/web/20110405000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/128).
+There were other Phyrexian pleasures to be found circulating about. A quintuple of fine, upstanding gentlemen decided to embark on a very special [Group Game Draft](/en/articles/seriousfun/2010/01-05-group-game-draft): four players each had four Phyrexian faction-rich boosters left over from [the *Mirrodin Besieged* Prerelease](/en/articles/seriousfun/2011/02-01-unleash-the-fury).
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf137_phyrexianGGD.jpg)  
 

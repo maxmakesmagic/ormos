@@ -68,7 +68,7 @@ archive_source:
   sha256: d4e7b4858ac0809dea061bf0ab7556fe1710ad0f1d36ee73cd4f611d7dd7bc83
 render_recovery: []
 ---
-[Joshua Cho (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/sf2)
+[Joshua Cho (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](/en/events/2012/ptavr12/semifinals-overzealous-outcomes)
 
 ## Alexander Hayne (White-Blue Miracle) vs. Gaudenis Vidugiris (Geists)
 

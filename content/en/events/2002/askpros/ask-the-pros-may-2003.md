@@ -53,7 +53,7 @@ archive_source:
   sha256: 23bb69d73137e32c9b808d64f908d7db0e9a32ce60480463af99b70256811928
 render_recovery: []
 ---
-Ever wonder what it's like playing on camera in Top 8 of a Pro Tour? Curious about the origins of a word like "mise"? Interested in learning more about how a major team prepares for a tournament, or what the pro players think about the metagame? [Just ask them!](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/feature/askpros)
+Ever wonder what it's like playing on camera in Top 8 of a Pro Tour? Curious about the origins of a word like "mise"? Interested in learning more about how a major team prepares for a tournament, or what the pro players think about the metagame? [Just ask them!](/en/articles/event-coverage/2002/11-14-ask-the-pros)
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td>&#10;                 <b>May 30, 2003</b></td>&#10;          <td> </td>&#10;          <td>&#10;            <img alt="" src="https://i.ormos.uk/50/6a/506a81655d6f8e73a751a1459805e125bbc0f9a665920c3a74b8f7a7a16a7928.jpg">&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>&#10;                    <b>Question</b>: Roughly how frequently do you find yourself mulliganing in Limited?</p>&#10;                  <p>&#10;                    <b>Answers:</b>&#10;                  </p>&#10;                  <p>&#10;                    <b>Victor van den Broek</b>: Approximately one in eight hands.<br><b>Dirk Baberowski</b>: I am very reluctant to mulligan, so probably once every three or four games. <br><b>Gary Wise</b>: On <i><b>Magic</b> Online</i>? Six times a game.<br><b>Ed Fear</b>: Far, far less than my teammates think I should. I would approximate my rate at perhaps one of ten hands.<br><b>Federico Bastos</b>: I haven’t made a statistic, but around 1 in 10 games.</p>&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
@@ -75,9 +75,9 @@ Ever wonder what it's like playing on camera in Top 8 of a Pro Tour? Curious abo
 
   
 
-[Ask the Pros - April, 2003](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/0403)  
- [Ask the Pros - March, 2003](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/0303)  
- [Ask the Pros - February, 2003](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/0203)  
- [Ask the Pros - January, 2003](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/0103)  
- [Ask the Pros - December, 2002](https://web.archive.org/web/20130620113058/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/askpros/1202)  
+[Ask the Pros - April, 2003](/en/events/2002/askpros/ask-the-pros-april-2003)  
+ [Ask the Pros - March, 2003](/en/events/2002/askpros/ask-the-pros-march-2003)  
+ [Ask the Pros - February, 2003](/en/events/2002/askpros/ask-the-pros-february-2003)  
+ [Ask the Pros - January, 2003](/en/events/2002/askpros/ask-the-pros-january-2003)  
+ [Ask the Pros - December, 2002](/en/events/2002/askpros/ask-the-pros-december-2002)  
  [Ask the Pros - November, 2002](/en/events/2002/askpros/ask-the-pros-november-2002)

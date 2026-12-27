@@ -125,7 +125,7 @@ In addition, the team felt that the *Scourge* set could do a few more things to 
 
 *   Cycling and landcycling—Cycling and its first cousin, landcycling, both allow you to put large spells into your deck without the risk normally associated with playing expensive spells. If you get one into your hand early, you can simply cycle it away. [Noble Templar](https://web.archive.org/web/20030512000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noble+Templar) is a perfect example.
 
-*   Giant cycling spells with large cycling effects—*Scourge* offers a new twist on cycling cards with a bunch of superexpensive cards with medium- and large-sized cycling effects. As Randy [discussed](https://web.archive.org/web/20030512000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb70) last Friday, [Decree of Silence](https://web.archive.org/web/20030512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/latest/d3cr330fs1l3nc3.jpg) has such an effect.
+*   Giant cycling spells with large cycling effects—*Scourge* offers a new twist on cycling cards with a bunch of superexpensive cards with medium- and large-sized cycling effects. As Randy [discussed](/en/articles/latestdevelopments/2003/05-09-the-supercycling-decrees) last Friday, [Decree of Silence](https://web.archive.org/web/20030512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/mtgcom/fcpics/latest/d3cr330fs1l3nc3.jpg) has such an effect.
 
 *   Bigger, badder effects—How do you get players to play expensive spells? Make them good enough to warrant the risk of playing them. The *Scourge* set has a number of aggressively priced spells with large effects.
 

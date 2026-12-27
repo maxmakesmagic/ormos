@@ -816,11 +816,11 @@ Xiaoshi: It's still going to be about beat down. Especially given the Tribute me
     *by Pip Foweraker*
   
 
-With Noel Neo deep in conversation with most of the Top 8 from *Theros*' inaugural Grand Prix: Hong Kong, I managed to snare a moment with perennial Pro Martin Juza and [Grand Prix Bangkok's](https://web.archive.org/web/20140125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpban13/welcome) finalist, Nicholas Wong. We had some quick chats about the development of the format, and of one particularly contentious deck-building decision by Tom Martell on his way to victory last weekend in [Sacramento](https://web.archive.org/web/20140125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/welcome).
+With Noel Neo deep in conversation with most of the Top 8 from *Theros*' inaugural Grand Prix: Hong Kong, I managed to snare a moment with perennial Pro Martin Juza and [Grand Prix Bangkok's](/en/events/2013/gpban13/kurniadi-captures-bangkok) finalist, Nicholas Wong. We had some quick chats about the development of the format, and of one particularly contentious deck-building decision by Tom Martell on his way to victory last weekend in [Sacramento](/en/events/2014/gpsac14/martell-displays-mastery-of-theros-in-sacramento).
 
 **We've had a few months now for the *Theros* Sealed and Draft formats to mature. What has changed in your perception of the formats over time?**
 
-Juza: In Sealed, it's difficult to tell, because there are fewer events. But in Draft, people have been creating more and more aggressive decks. At the birth of the format, particularly at [Pro Tour Theros](https://web.archive.org/web/20140125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome), players were focusing on the monstrosity mechanic, large creatures, and the most powerful bestow effects.  
+Juza: In Sealed, it's difficult to tell, because there are fewer events. But in Draft, people have been creating more and more aggressive decks. At the birth of the format, particularly at [Pro Tour Theros](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour), players were focusing on the monstrosity mechanic, large creatures, and the most powerful bestow effects.  
   
  As the format has matured, though, the value of cheap tricks, aggressive creatures and tempo-gaining cards are all rising. The Ordeals - even the 'bad' ones - are a good example of this. [Aqueous Form](https://web.archive.org/web/20140125000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aqueous+Form) is a great example of a card that's gone from a possible 23rd to a confidently mid-range pick.  
 

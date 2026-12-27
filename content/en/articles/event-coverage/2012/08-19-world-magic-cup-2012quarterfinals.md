@@ -44,11 +44,11 @@ archive_source:
   sha256: 77e8d866c93ef4568a30fbd56033874cd2b4b1f78b0eb702d48912152088530d
 render_recovery: []
 ---
-[Phillipines vs. Finland (Team Contructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
+[Phillipines vs. Finland (Team Contructed)](/en/events/2012/wmc12/team-stage-2-round-3-win-and-in)
 
 ## Chinese Taipei vs. Slovak Republic (Team Contructed)
 
-[Quarterfinal Poland vs. Philippines (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
+[Quarterfinal Poland vs. Philippines (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-2)
 
 Chinese Taipei has not had an easy path to get them through to the Top 8. Thanks to a virtuoso performance by Tzu-Ching Kuo, who went 7–0 on Day One, he and his team of Tung-Yi Cheng, Yu Min Yang, and Paul Renie were well poised for the second day of play, ending the first in 4th place. Their first pool was filled with danger, however, as they were grouped with three strong teams from Portugal, Austria, and Sweden. Despite the adversity, they seemingly breezed through the Team Sealed stage, not dropping a match. This put them all the way into 2nd place. Then, after defeating the Uruguayan and American teams, their spot in the Top 8 was secured; a difficult road, but one they proved more than capable of traveling.
 

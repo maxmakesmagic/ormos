@@ -122,7 +122,7 @@ These changes have no effect on gameplay.
 
 **Guest Designer Cards and Design Credits**
 
-Fourteen cards in the *Magic 2015 Core Set* were based on original designs from notable figures in the gaming industry. A fifteenth card, Waste Not, was the result of [You Make the Card 4,](https://web.archive.org/web/20140707000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/267ymtc) a feature on [DailyMTG.com](https://web.archive.org/web/20160718094425/http://magic.wizards.com/en/articles) that allowed members of the *Magic* community to design a card, one vote at a time. These fifteen cards include design credits at the bottom of their text boxes. These design credits have no effect on gameplay.
+Fourteen cards in the *Magic 2015 Core Set* were based on original designs from notable figures in the gaming industry. A fifteenth card, Waste Not, was the result of [You Make the Card 4,](/en/articles/feature/2013/09-30-you-made-the-card) a feature on [DailyMTG.com](https://web.archive.org/web/20160718094425/http://magic.wizards.com/en/articles) that allowed members of the *Magic* community to design a card, one vote at a time. These fifteen cards include design credits at the bottom of their text boxes. These design credits have no effect on gameplay.
 
 * * *
 

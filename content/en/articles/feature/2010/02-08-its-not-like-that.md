@@ -145,7 +145,7 @@ I believe it was during one of my early *Zendikar* catch-up playtests that I des
 
 ![](https://i.ormos.uk/bc/0f/bc0f11f0e14dceb7873da4830804257fe851ce75ade9238b23e8bc66304b2fd0.jpg)  
 
-When the time came, I was quite happy to hand [Selective Memory](https://web.archive.org/web/20100208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selective+Memory) to Noel deCordova for an [excellent preview article](https://web.archive.org/web/20100208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/75) showcasing some of the weird stuff the card can do.
+When the time came, I was quite happy to hand [Selective Memory](https://web.archive.org/web/20100208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selective+Memory) to Noel deCordova for an [excellent preview article](/en/articles/from-the-lab/2010/01-28-selective-memory) showcasing some of the weird stuff the card can do.
 
 ### Mine, Mine, Mine!
 

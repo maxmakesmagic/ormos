@@ -107,11 +107,11 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 > 
 > Don't be the guy with nothing more impressive than Shatter when everyone else is ready with Seething Song. If you want to get better, meet the minimum before you go running off... don't "tech out" your deck by cutting the best cards. Swim with the sharks but devour everyone else. Study and grow strong.
 > 
-> —"[Two Tournaments, One Deck, One Card in Particular](https://web.archive.org/web/20130919000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mf14)"
+> —"[Two Tournaments, One Deck, One Card in Particular](/en/articles/swimmingwithsharks/2004/11-03-two-tournaments-one-deck-one-card-in-particular)"
 
 1\. Many players fail to hit *the minimum* capabilities for their decks, yet go running off chasing some fancy new cards. Making your minimum requirements is, well, the minimum. **You never want to be a bad something else.**
 
-2\. Quick quiz... Top 8; seven Goblins decks and one Psychatog. What archetype is likely to win the tournament? The answer might surprise you. [Dan Paskins's Worst Nightmare](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf34).
+2\. Quick quiz... Top 8; seven Goblins decks and one Psychatog. What archetype is likely to win the tournament? The answer might surprise you. [Dan Paskins's Worst Nightmare](/en/articles/swimmingwithsharks/2005/03-24-dan-paskinss-worst-nightmare).
 
 ![](http://media.wizards.com/images/magic/daily/td/td256_psychatog.jpg)
 
@@ -122,7 +122,7 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 > Though Armageddon hasn't been present in the Core Set for some years, Wrath of God remains one of the most important symmetrical cards. Calling it symmetrical is a bit of a misnomer, though, because most competitive decks that play Wrath of God are, if not creature-less, creature light, and don't suffer much ill because their own threats are destroyed. Wrath of God is a pretty simple example because you can either hold back your creatures while the opponent plays out a couple—giving you the opportunity to generate card advantage with a two-for-one or so—or just bias your list in such a way that Wrath of God doesn't affect you at all, even if you are planning to use it as a one-for-one.
 > 
-> —"[A Lesson in Symmetry](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf36)"
+> —"[A Lesson in Symmetry](/en/articles/swimmingwithsharks/2005/04-07-a-lesson-in-symmetry)"
 
 3\. Symmetrical cards—that is, cards that at least *in theory* affect both players equally, like Terminus or Sire of Insanity—tend to imply a loss of card advantage and can bedevil especially newer players. Why would you, as with Armageddon, want to blow up all of your *own* lands? Or discard your own hand? Adept players can engineer situations where cards that seem symmetrical beat up the opponent while leaving them with an advantage.
 
@@ -133,7 +133,7 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 > The principle of the original Xerox deck is that for every four 1–2 mana cantrips, you can remove two lands. Therefore, even though Alan played only 17 actual Islands, the Foreshadows, Impulses, and Portents raised his effective count considerably. In the early game, Alan would have to use his cantrips to find land, but in the late game, he could use them to always have a counter in hand\[.\]
 > 
-> —"[UB Trippin'](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf38)"
+> —"[UB Trippin'](/en/articles/swimmingwithsharks/2005/04-21-ub-trippin)"
 
 4\. Fresh Volunteers over Steadfast Guard in *mono*-white Rebels? There might be a reason! It turns out the most difficult hurdle in tuning a new deck is often "getting the mana right." "UB Trippin'" outlines some tricks to do just that, plus introduces the "add cantrips/cut land" theory innovated by Pro Tour Hall of Famer Alan Comer that makes cards like Ponder, Preordain, and Gitaxian Probe so spectacular both early and late.
 
@@ -144,7 +144,7 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 > Reach is the ability of a deck to beat you outside of conventional creature combat. Typically we think of Reach in terms of red direct damage spells, or at least supplemental artifacts like Cursed Scroll. Think about how different it is to play against two aggressive beatdown decks with fast starts when one has Reach and one doesn't.
 > 
-> —"[Understanding Reach](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf73)"
+> —"[Understanding Reach](/en/articles/swimmingwithsharks/2005/12-22-understanding-reach)"
 
 5\. Understanding Reach (this was written years before "reach" was a blocking-related keyword) talks about the ability for some beatdown decks—specifically the ones with cards like Shock or Searing Blaze—to win outside of pure creature combat when others can't. Creature removal, mass creature removal, and so on, are much more effective against pure creature decks than those that just use creatures to soften you up before a final flaming flurry.
 
@@ -155,32 +155,32 @@ Anyway, this sorta goodbye will be a retrospective of ten big things you could h
 
 > *...sideboard cards are typically and necessarily more powerful than main deck cards.*
 
-6\. What exactly do you want your sideboard to do for you? "[The Craft of Sideboarding](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf115)" argues (1) card advantage, (2) time, or (3) strategy suppression.
+6\. What exactly do you want your sideboard to do for you? "[The Craft of Sideboarding](/en/articles/swimmingwithsharks/2006/10-12-the-craft-of-sideboarding)" argues (1) card advantage, (2) time, or (3) strategy suppression.
 
 > When possible, and in fact most of the time, I try to make my response cards *faster* and more numerous (without being inflexible) than the main threats of the format. The way that answers work in **Magic**, especially pinpoint answers, is that you have to have the right cards, and the right type of cards, at the right time. If you have responses that are too clunky or slow or narrow, you will inevitably fall to fast and efficient threats.
 > 
-> —"[Some Thoughts on Defensive Deck Speed](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf155)"
+> —"[Some Thoughts on Defensive Deck Speed](/en/articles/swimmingwithsharks/2007/07-19-some-thoughts-on-defensive-deck-speed)"
 
 7\. It is important to build speed and pay attention to the curve even when building control decks. "Some Thoughts on Defensive Deck Speed" is more or less my favorite theory article I did for Swimming With Sharks and Top Decks.
 
-8\. Broodmate Dragon or Baneslayer Angel in Five-Color Control? "[The Age-Old Debate](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/50) " examined the incentives of resilience against removal versus greater speed and battlefield impact (despite just dying to Doom Blade).
+8\. Broodmate Dragon or Baneslayer Angel in Five-Color Control? "[The Age-Old Debate](/en/articles/top-decks/2009/08-06-the-age-old-debate) " examined the incentives of resilience against removal versus greater speed and battlefield impact (despite just dying to Doom Blade).
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a><img alt="Broodmate Dragon" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Broodmate%20Dragon&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a><img alt="Baneslayer Angel" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Baneslayer%20Angel&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
   
   
 
-9\. "Sometimes the better you know the game, the more you can get yourself into trouble." "[Four Common Mistakes for Advanced, um, Donkeys](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf153) " talks about mistakes that n00bs rarely, if ever, make. You've gotta know something to fall into one of these four traps!
+9\. "Sometimes the better you know the game, the more you can get yourself into trouble." "[Four Common Mistakes for Advanced, um, Donkeys](/en/articles/swimmingwithsharks/2007/07-05-four-common-mistakes-for-advanced-um-donkeys) " talks about mistakes that n00bs rarely, if ever, make. You've gotta know something to fall into one of these four traps!
 
 > \[A\] hybrid deck is a mash-up of two or more distinct deck strategies. The best hybrid decks can play at least one of its embraced strategies at near-peak efficiency, and just add the additional strategies for optional positional advantage.
 > 
-> —"[Fun With Hybrid Decks](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/96)"
+> —"[Fun With Hybrid Decks](/en/articles/top-decks/2010/06-24-fun-with-hybrid-decks)"
 
 10\. Hybrid decks—specifically hybrid combo decks—are among my favorite kinds of decks. You put them on one path and win with a completely different plan!
 
 ### Part II: My Ten Favorite Episodes of Top Decks and/or Swimming With Sharks
 
-"[Rebirth of the Villain](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf42)"
+"[Rebirth of the Villain](/en/articles/swimmingwithsharks/2005/05-19-rebirth-of-the-villain)"
 
 One of the fun things about having *this* column is that the fans go gaga during spoiler season. Even though I am leaving Top Decks, I negotiated keeping preview cards every set (you're welcome) because I know how much y'all love them.
 
@@ -191,15 +191,15 @@ I actually find preview cards very hard to write, especially when they feature a
   
   
 
-"[Throwing Down the Gauntlet](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf74)"
+"[Throwing Down the Gauntlet](/en/articles/swimmingwithsharks/2005/12-29-throwing-down-the-gauntlet)"
 
 It is only in doing this retrospective that it dawned on me that we don't do a lot of "test for this gauntlet" type of articles any more. I suppose the weekly rundowns have sort of taken over, although they have essentially the opposite positioning. I tend to prefer the "this is what you have to think about when trying to beat \[this\]" to "\[this\] is what so-and-so played and this is how \[this\] works," personally.
 
-"[All the Little Things](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf125)"
+"[All the Little Things](/en/articles/swimmingwithsharks/2006/12-21-all-the-little-things)"
 
 You may have noticed, but I love thinking about **Magic** as much as I love playing it... maybe more. This article talks about all kinds of small things that can end up adding up.
 
-"[How to Think About **Magic**](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/113)"
+"[How to Think About **Magic**](/en/articles/top-decks/2010/10-21-how-to-think-about-magic)"
 
 Speaking of which, "How to Think About **Magic**" is the most explicit "thinking" article I did working on Top Decks—also a lot of fun to both read and write. If there is a \*\*\*\*\* article on this page, I think "How to Think About **Magic**" is one. "You Asked Because I Asked" may have been the most fun to write, but "How to Think About **Magic**" is my pick for the actual best by me of the last nine years.
 
@@ -208,27 +208,27 @@ Speaking of which, "How to Think About **Magic**" is the most explicit "thinking
   
   
 
-"[Move Along, Nothing to See Here...](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf194)"
+"[Move Along, Nothing to See Here...](/en/articles/swimmingwithsharks/2008/04-17-move-along-nothing-to-see-here)"
 
-"[Hot Gnu Tek](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/92)"
+"[Hot Gnu Tek](/en/articles/top-decks/2010/05-27-hawt-gnu-tek)"
 
 These are the best two *written* articles I did on Top Decks (IMO). "Move Along, Nothing to See Here"... was a preview of Flame Javelin; "Hot Gnu Tek" was your standard Grand Prix Top 8 rundown (Brad Nelson won). Both of them used the same technique of starting with a story/vignette and relating that to the body of the piece. When I need to gather up some inspiration I reread these for their technique.
 
-"[Expect the Unexpected Tomorrow](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/10)"
+"[Expect the Unexpected Tomorrow](/en/articles/top-decks/2008/10-30-expect-the-unexpected-tomorrow)"
 
 **Magic Online** playback videos were inevitably going to gain popularity on **Magic** websites, but "Expect the Unexpected Tomorrow" was more or less the breakout of that subgenre for the **Magic** mainstream. It was a line in the sand and ultimately, for me, a point of great pride. Yes, I got a lot of things wrong and you probably can't compare what I did here with the best of today's playback content; nevertheless, "Expect the Unexpected Tomorrow" was probably the Top Decks article with the most overall slavishly one-dimensional (and positive!) feedback—ever— from the community for one of my columns (thanks, by the way).
 
 The irony of this is that I did not do a particularly adept job of expecting the right decks, which is oddly appropriate. The article didn't say so much about Elves, which ended up being the vast majority of the Pro Tour Top 8.
 
-"[You Asked Because I Asked](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/156)"
+"[You Asked Because I Asked](/en/articles/top-decks/2011/08-18-you-asked-because-i-asked)"
 
 I solicited questions and answers [on Twitter](https://twitter.com/fivewithflores) to put this one together for Feedback Week. Lots of folks do Twitter feedback articles now, and for good reason—direct interaction with readers in a useful way is both fun and potentially fruitful. "You Asked Because I Asked" is hands-down the most fun I had writing in nine years on Wednesdays and Thursdays here on the mothership.
 
-"[Master versus Master](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/mf133)"
+"[Master versus Master](/en/articles/swimmingwithsharks/2007/02-15-master-versus-master)"
 
 How the masters win (against other masters). Read it.
 
-"[Content, Character, and Conley](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/171)" (And for kicks, "[Content, Character, and Kibler](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/td/182)")
+"[Content, Character, and Conley](/en/articles/top-decks/2011/12-01-content-character-and-conley)" (And for kicks, "[Content, Character, and Kibler](/en/articles/top-decks/2012/02-16-content-character-and-kibler)")
 
 Who's the hero? What's the takeaway? Show me the decks already!
 

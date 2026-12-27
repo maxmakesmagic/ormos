@@ -70,6 +70,6 @@ The templating team worked on the reminder text, and came up with this (as seen 
 
 (Note #1: This playtest card, a 2/2 indestructible artifact creature called "Indestructo," never became a card in a real **Magic** set. Note #2: indestructibility was once going to be included in "Bacon," a.k.a. *Mirrodin*, but was pushed off into *Darksteel*.)
 
-As Randy Buehler's [January 9 article](https://web.archive.org/web/20040302000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb105) mentions, using "indestructible" as a keyword caused some weird phrasing. Cards would "gain indestructible until end of turn" (via [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slobad%2C+Goblin+Tinkerer)'s ability, for example), which just didn't sound natural.
+As Randy Buehler's [January 9 article](/en/articles/latestdevelopments/2004/01-09-developing-indestructibility) mentions, using "indestructible" as a keyword caused some weird phrasing. Cards would "gain indestructible until end of turn" (via [Slobad, Goblin Tinkerer](https://web.archive.org/web/20040302000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slobad%2C+Goblin+Tinkerer)'s ability, for example), which just didn't sound natural.
 
 So "indestructible" is now templated the way "[Neurok Spy](https://web.archive.org/web/20040302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Neurok%2BSpy)" is, as a regular English adjective that has specific rules implications.

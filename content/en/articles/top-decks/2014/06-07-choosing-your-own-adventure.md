@@ -77,7 +77,7 @@ It makes sense to start with [Birthing Pod](https://web.archive.org/web/20140607
 
 ![](http://media.wizards.com/images/magic/daily/td/2014/td_wk22_302_3cards.png)
 
-The numbers on those cards have varied, but the presence of that combo has been constant in the Black-Green-White Pod lists, starting from 2012, when Andrew Cuneo got second at [Grand Prix Lincoln](https://web.archive.org/web/20140607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gplin12/welcome) (after defeating me in the Top 4):
+The numbers on those cards have varied, but the presence of that combo has been constant in the Black-Green-White Pod lists, starting from 2012, when Andrew Cuneo got second at [Grand Prix Lincoln](/en/events/2012/gplin12/bronson-magnan-grand-prix-lincoln-champion) (after defeating me in the Top 4):
 
 <section class="archive-deck" data-deck id="andrew_cuneo">
 <h2>Andrew Cuneo</h2>
@@ -513,7 +513,7 @@ Shaun is still playing a controllish deck, but this time with a combo finish. He
 
 Both Kiki-Jiki and Angel can pull their weight even outside the combo (although Angel is vastly better in non-combo situations). Copying [Wall of Omens](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Omens) is just good value, and [Restoration Angel](https://web.archive.org/web/20140607000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel) has been known to close out games the old-fashioned way, especially if it ambushes something on the way in. Angel beatdown actually bridges the gap to the last version of RWU that I want to look at, which is RWU Geist.
 
-Jérémy Dezani played this version at [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140607000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome):
+Jérémy Dezani played this version at [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia):
 
 <section class="archive-deck" data-deck id="jrmy_dezanis_rwu_geist">
 <h2>Jérémy Dezani's RWU Geist</h2>

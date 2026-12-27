@@ -112,7 +112,7 @@ Its heroic ability is definitely a boon as well. The problem with any kind of "e
 
 But that's not why this card is awesome.
 
-It's all about the cost-reduction ability. Anything that targets multiple creatures costs less. Like, say, [strive](https://web.archive.org/web/20140415000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/journeyintonyxmechanics) cards. 
+It's all about the cost-reduction ability. Anything that targets multiple creatures costs less. Like, say, [strive](/en/articles/makingmagic/2014/04-07-mechanics-of) cards. 
 
 <table><tbody><tr><td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/7e/cd/7ecd3ac1513d67c222b7b1321260926564b9923d4b24b0412eebd006235bb34c.jpg"></div>&#10;      </td>&#10;      <td>&#10;        <div>&#10;          <img src="https://i.ormos.uk/6f/05/6f05563e1da60b18043ca94f5fe101888fcea2e4e1bafaf9a459c129e8453303.jpg"></div>&#10;      </td>&#10;    </tr></tbody></table>
 

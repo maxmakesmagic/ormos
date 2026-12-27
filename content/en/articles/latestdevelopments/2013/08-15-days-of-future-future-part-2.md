@@ -63,7 +63,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-Welcome to another edition of Days of Future Future. This time, Part 2—Standards That Never Were. If you want to know more about what the Future Future League is, you can catch up by reading the first "[Days of Future Future" article](https://web.archive.org/web/20130815000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/251). 
+Welcome to another edition of Days of Future Future. This time, Part 2—Standards That Never Were. If you want to know more about what the Future Future League is, you can catch up by reading the first "[Days of Future Future" article](/en/articles/latestdevelopments/2013/06-14-days-of-future-future). 
 
 While the Future Future League has a reasonable idea of what Standard will look like when the set comes out in the real world, it does so by seeing many possible different futures. We have some ability to choose what Standard is going to be about in the upcoming year by deciding which cards are powerful and doing good work (and generally worth taking a risk on), and which ones are not. If the Future Future League took no risks whatsoever, then **Magic** would get pretty boring. It's all about calculated ones. 
 

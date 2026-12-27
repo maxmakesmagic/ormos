@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Pedro Carvalho (Robots) vs. Stanislav Cifka (Second Breakfast)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf2)
+[Pedro Carvalho (Robots) vs. Stanislav Cifka (Second Breakfast)](/en/events/2012/ptrtr12/quarterfinals-scrambled-circuits)
 
 ## Eduardo Sajgalik (White-Blue Control) vs. Lee Shi Tian (Scapeshift)
 
-[Kelvin Chew (Infect) vs. Yuuya Watanabe (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
+[Kelvin Chew (Infect) vs. Yuuya Watanabe (Jund)](/en/events/2012/ptrtr12/quarterfinals-spreading-the-disease)
 
 * * *
 

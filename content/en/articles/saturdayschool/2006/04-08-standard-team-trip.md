@@ -90,7 +90,7 @@ render_recovery:
 ---
 Send your rules questions to Level Four Judge John Carter. Can't find the answer to your question somewhere else, like the [**Magic** Comprehensive Rules](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer)? Maybe he's already answered it! Try the [Saturday School Searchable Rules Database](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/satschoolarchive).
 
-Last weekend Saturday School took a field trip to one of the many Team Constructed [Pro Tour Charleston Qualifiers](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/qualifiers). We open today with several questions directly from that event.
+Last weekend Saturday School took a field trip to one of the many Team Constructed [Pro Tour Charleston Qualifiers](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-3). We open today with several questions directly from that event.
 
 **Q**: What is unified deck construction?
 
@@ -214,7 +214,7 @@ Last weekend Saturday School took a field trip to one of the many Team Construct
 
 **A**: [Dark Confidant](https://web.archive.org/web/20060408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant) asks for the converted mana cost and gets both answers. The resulting life loss is a sum of those answers. In the case of Crime // Punishment, ![3 generic mana](/assets/mana/colorless3.svg)![White mana](/assets/mana/white.svg)![Black mana](/assets/mana/black.svg) and ![X generic mana](/assets/mana/x.svg)![Black mana](/assets/mana/black.svg)![Green mana](/assets/mana/green.svg) converts into 5 and 2, so 7 life is lost total.
 
-After the [sneak peek](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1045) at the end of March, *Dissension* previews begin in earnest on Monday and continue every weekday until the prerelease. The [prerelease itself](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/dissension) is only two weeks away on the 22nd and 23rd of this month. Rest assured that we'll be covering questions on previewed cards as well as our normal slew of entries in the weeks to come.
+After the [sneak peek](/en/articles/arcana/2006/03-29-a-special-dissension-preview) at the end of March, *Dissension* previews begin in earnest on Monday and continue every weekday until the prerelease. The [prerelease itself](https://web.archive.org/web/20060408000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/dissension) is only two weeks away on the 22nd and 23rd of this month. Rest assured that we'll be covering questions on previewed cards as well as our normal slew of entries in the weeks to come.
 
 Class Dismissed.
 

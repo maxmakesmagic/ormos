@@ -69,11 +69,11 @@ render_recovery:
 ---
 ## 観戦記事
 
-*   [Info](https://web.archive.org/web/20071111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkit07/top8profile): Top 8 Player Profiles
+*   [Info](/ja/events/2007/gpkit07/top-8-profiles): Top 8 Player Profiles
 
     *y Event Coverage Staff b*
 
-*   [Info](https://web.archive.org/web/20071111000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkit07/photoessay): Photo Essay : グランプリ北九州会場より
+*   [Info](/ja/events/2007/gpkit07/photo-essay): Photo Essay : グランプリ北九州会場より
 
     *By Keita Mori*
 

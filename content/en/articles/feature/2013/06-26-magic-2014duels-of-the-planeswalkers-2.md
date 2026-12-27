@@ -56,7 +56,7 @@ Today is the day! Today our latest installment in our hit video game franchise, 
 
 Whether you're playing on your PC via Steam, or PlayStation 3, Xbox 360, iPad, or Android Tablet device, today is your day to celebrate and go purchase your copy!
 
-Once you've purchased your copy, depending on what platform you purchase the game on, you'll be able to redeem your code on our website and then head into your local store to receive your *Magic 2014—Duels of the Planeswalkers* Promotional Booster Pack featuring an [alternate-art premium promo card](https://web.archive.org/web/20130626000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1248).
+Once you've purchased your copy, depending on what platform you purchase the game on, you'll be able to redeem your code on our website and then head into your local store to receive your *Magic 2014—Duels of the Planeswalkers* Promotional Booster Pack featuring an [alternate-art premium promo card](/en/articles/arcana/2013/06-05-magic-2014-intro-packs-d14-boosters).
 
 *   Steam, iPad, and Android Tablet - [Scavenging Ooze](https://i.ormos.uk/d0/70/d070ed32195098209f4ec755a0c812043cb245a7885ad09a8f883488e9ae07fd.jpg)
 *   Xbox 360 - [Bonescythe Sliver](https://i.ormos.uk/9f/14/9f1479b64b520b77e5af31033eb03575106bc1f5ff3e22cf62e20d4f689fac78.jpg)

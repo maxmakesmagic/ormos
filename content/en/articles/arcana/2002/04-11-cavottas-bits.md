@@ -61,6 +61,6 @@ archive_source:
   sha256: 028d6bb91def27e389b3faf3850599213c0a836504c9f5aa29160abd5f2e5a7a
 render_recovery: []
 ---
-When we ran our interview with [Matt Cavotta](https://web.archive.org/web/20020411000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/28), we listed all the cards he illustrated at the end.
+When we ran our interview with [Matt Cavotta](/en/articles/behind-the-canvas/2002/03-27-behind-the-canvas-matt-cavotta), we listed all the cards he illustrated at the end.
 
 Ok, not exactly. Since our database is sorted by the "artist credit," it didn't put *Odyssey*'s [Bash to Bits](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bash+to+Bits) on the list. [Bash to Bits](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bash+to+Bits) was originally called "Demolish," but it was renamed, and [Demolish](https://web.archive.org/web/20020411000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demolish) became another card… illustrated by Gary Ruddell. Somehow somewhere something got crossed-up in the files, and Gary got credited for both cards. Sorry, Matt!

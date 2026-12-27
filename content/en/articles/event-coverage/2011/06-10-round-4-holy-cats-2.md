@@ -283,4 +283,4 @@ Lybaert 2, Yasooka 1
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm3) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm5)
+[Previous Feature Match](/en/events/2011/ptnag11/round-3-cyanide-a-loving-tribute-to-poison) | [Next Feature Match](/en/events/2011/ptnag11/round-5-black-and-blue-and-red-all-over)

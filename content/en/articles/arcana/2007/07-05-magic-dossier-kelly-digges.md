@@ -99,7 +99,7 @@ render_recovery: []
 
 **Least favorite part of your job:** Deadlines! When things on the two sides of my job go hot at once—especially when I'm also heading out of town for that third part of my job—I end up wishing I'd taken more juggling classes.
 
-**Thing you've worked on that you're most proud of:** I'm immensely pleased with the web site's "What If?" Week, especially my article on the fictional "[Space: The Convergence](https://web.archive.org/web/20070705000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/391)." As an alternate history buff, I dove into that week's theme, coordinating the writers' topics and helping generate the alternate reality Ask Wizards and Card of the Day entries. I was glued to the forums that whole week, and I'm really happy with how it turned out and how it was received.
+**Thing you've worked on that you're most proud of:** I'm immensely pleased with the web site's "What If?" Week, especially my article on the fictional "[Space: The Convergence](/en/articles/feature/2007/02-26-space-academy-lesson-one)." As an alternate history buff, I dove into that week's theme, coordinating the writers' topics and helping generate the alternate reality Ask Wizards and Card of the Day entries. I was glued to the forums that whole week, and I'm really happy with how it turned out and how it was received.
 
 Also, I came up with the current Oracle wording for [North Star](https://web.archive.org/web/20070705000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=North+Star), which didn't work right before. And I know it was bugging you.
 

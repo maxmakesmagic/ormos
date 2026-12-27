@@ -63,11 +63,11 @@ render_recovery: []
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in Philadelphia, PA. This information will help you to prepare now to attend in May. Pro Tour Philadelphia will be held May 6-8, 2005.
 
-[![Calling All Cards at Pro Tour Philadelphia](https://i.ormos.uk/a7/d1/a7d122b2d3803154c2ab06ccb077161189b938c47862c28689deb8b10b3abaa5.jpg)](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/events/callingallcards)
+[![Calling All Cards at Pro Tour Philadelphia](https://i.ormos.uk/a7/d1/a7d122b2d3803154c2ab06ccb077161189b938c47862c28689deb8b10b3abaa5.jpg)](/en/articles/event-coverage/undated/calling-all-cards)
 
 <table><tbody><tr><td><b>Previewing the Field</b><br>&#10;			Which deck archetypes are likely to see play? Will Umezawa's Jitte rule all? What does the TOGIT/Dutch supersquad have planned? Do the Japanese have another Block Constructed victory up their sleeves? Brian David-Marshall <a href="/en/articles/event-coverage/2005/05-03-pro-tour-philadelphia-preview">scouts the field and the format</a> for all the information you need to know before the start of the event.</td>&#10;		</tr></tbody></table>
 
-*   [Where and How to Qualify](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers)
+*   [Where and How to Qualify](/en/events/2005/philadelphia05/pro-tour-tm-philadelphia-05-qualifiers)
 *   [Tournament Location](#location)
 *   [Hall Hours](#hours)
 *   [Player Hotel Information](#hotel)
@@ -77,7 +77,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Philadelphia, PA. T
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/invites)
+*   [Invitation List](/en/events/2005/philadelphia05/2005-pro-tourphiladelphia-2)
 
 ### Tournament Location
 
@@ -175,7 +175,7 @@ Instead of basing prize winnings on the final standings, players will be playing
 
 ### Artist Appearances
 
-[Adam Rex](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/artist1), [Mike Sutfin](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/artist2)
+[Adam Rex](/en/events/2005/philadelphia05/pro-tour-philadelphia-artist-adam-rex), [Mike Sutfin](/en/events/2005/philadelphia05/pro-tour-philadelphia-artist-mike-sutfin)
 
 ### Side Event Schedule
 

@@ -91,4 +91,4 @@ You've already scrolled past this to see them, haven't you? We don't blame you.
 
 If you purchase *Duels of the Planeswalkers* for Xbox 360 or Xbox One, you'll receive exclusive access to the alternative-art Soul of Ravnica. Access to the truly beastly Soul of Zendikar, on the other hand, comes exclusively with purchases for all of the other available platforms, including iPad, PC via Steam, Android tablet via the Amazon App Store, and Google Play.
 
-If you just can't wait and need to get a little bit more *Duels of the Planeswalkers*, be sure to check out the [gameplay trailer](https://web.archive.org/web/20140612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1512)!
+If you just can't wait and need to get a little bit more *Duels of the Planeswalkers*, be sure to check out the [gameplay trailer](/en/articles/arcana/2014/06-10-magic-2015duels-of-the-planeswalkers-gameplay-trailer)!

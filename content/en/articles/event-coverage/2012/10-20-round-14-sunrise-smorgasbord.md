@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Paulo Vitor Damo da Rosa (Jund) vs. Kenji Tsumera (RUG)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm13)
+[Paulo Vitor Damo da Rosa (Jund) vs. Kenji Tsumera (RUG)](/en/events/2012/ptrtr12/round-13-hall-of-fame-showdown)
 
 ## Stanislav Cifka (Second Breakfast) vs. Bruce Pai (Jund)
 
-[Matthew Costa (Jund) vs. Willy Edel (Jund)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm15)
+[Matthew Costa (Jund) vs. Willy Edel (Jund)](/en/events/2012/ptrtr12/round-15-the-cascade-shopping-network)
 
 * * *
 

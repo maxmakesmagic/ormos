@@ -171,7 +171,7 @@ The set was getting to a happy place when one day Bill came to the meeting with 
 
 No, explained Bill, the game already has its creatures. Computer games take longer to create than **Magic** sets. They're not asking for us to put our creatures in their game but rather vice versa. We needed to find ways to stick their creatures in our set.
 
-While this might not seem so bad you need to remember that *Tempest* was experimenting with the idea of building a giant story told through the card set, a little thing called the Weatherlight Saga. (Click [here](https://web.archive.org/web/20070305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/113) to see what I'm talking about.) This meant that fitting in extra cards had above normal complication.
+While this might not seem so bad you need to remember that *Tempest* was experimenting with the idea of building a giant story told through the card set, a little thing called the Weatherlight Saga. (Click [here](/en/articles/feature/2002/12-20-tempest-storyboard-2) to see what I'm talking about.) This meant that fitting in extra cards had above normal complication.
 
 Nonetheless we found places for most of the creatures, the majority of which didn't draw attention to themselves. The one stickler was the Bayou Dragonfly. Here's a peek in case you're not familiar.
 

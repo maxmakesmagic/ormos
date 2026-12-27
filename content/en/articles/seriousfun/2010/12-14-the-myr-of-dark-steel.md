@@ -108,13 +108,13 @@ Breaking Unbreakable
 
 Of course this doesn't mean darksteel is done dominating tables and decks. While I'm always a happy man to have some big creatures on the battlefield and combat damage to assign, there are occasions I like to unleash some "tricky" things.
 
-Last week, Mark Rosewater [continued his adventure](https://web.archive.org/web/20101214000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/120) through cards in *Scars of Mirrodin*. In particular he called out [Liquimetal Coating](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating) as a mistake because it lets rules be broken: casting [Shatter](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) on an enchantment made into an artifact *is* kinda weird.
+Last week, Mark Rosewater [continued his adventure](/en/articles/makingmagic/2010/12-06-thats-going-to-leave-scars-part-2) through cards in *Scars of Mirrodin*. In particular he called out [Liquimetal Coating](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating) as a mistake because it lets rules be broken: casting [Shatter](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shatter) on an enchantment made into an artifact *is* kinda weird.
 
 But what if we flipped the dynamic? Instead of using [Liquimetal Coating](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liquimetal+Coating) to create weakness what if we used it to forge a new strength? Enter [Darksteel Forge](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge).
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf121_forge.jpg)  
 
-The Forge is something I've seen tossed into nearly every artifact-heavy deck (like my [Karn, Silver Golem](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)[Commander deck](https://web.archive.org/web/20101214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/113)) and generally feels pretty uninteresting.
+The Forge is something I've seen tossed into nearly every artifact-heavy deck (like my [Karn, Silver Golem](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem)[Commander deck](/en/articles/seriousfun/2010/10-19-full-metal-deck-list)) and generally feels pretty uninteresting.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Forge)](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Forge)
 
@@ -273,7 +273,7 @@ It can even contain an unbelievable reactor.
 
   
 
-However I'm not a fan of the [Dismantle](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismantle) approach. While I normally don't mind creating decks that blow up their own world, like with my [Kresh the Bloodbraided](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kresh+the+Bloodbraided)[Commander deck](https://web.archive.org/web/20101214000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/64), I usually like my artifacts to stick around. If I didn't like them I wouldn't use them!
+However I'm not a fan of the [Dismantle](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismantle) approach. While I normally don't mind creating decks that blow up their own world, like with my [Kresh the Bloodbraided](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kresh+the+Bloodbraided)[Commander deck](/en/articles/seriousfun/2009/11-10-journey-to-somewhere), I usually like my artifacts to stick around. If I didn't like them I wouldn't use them!
 
 This take here is a little rough around the edges but does a lot of things I like. Let's start with the [Darksteel Reactor](https://web.archive.org/web/20101214000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Reactor) and how we are getting to twenty counters:
 
@@ -331,9 +331,9 @@ It's the End of the Year as We Know It
 
 Darksteel is one of those special words in **Magic** where if you're reading it in the title of a card you already know one fact about it. It may only appear on special occasions, but when it does, *boy* does it do its thing!
 
-If you're feeling a little inspiration or think you've got a better idea than the few I've shown here today then I also have exactly what you need to do: send your contribution to the **End of 2010 Deck Contest**. I explained it at the end of [two](https://web.archive.org/web/20101214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/117)[different articles](https://web.archive.org/web/20101214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/119) so I'll spare the details here (just click a link and skip right to the end of the article to grab the details).
+If you're feeling a little inspiration or think you've got a better idea than the few I've shown here today then I also have exactly what you need to do: send your contribution to the **End of 2010 Deck Contest**. I explained it at the end of [two](/en/articles/seriousfun/2010/11-16-third-eye-blind)[different articles](/en/articles/seriousfun/2010/11-30-a-forge-well-stoked) so I'll spare the details here (just click a link and skip right to the end of the article to grab the details).
 
-My point is that there is still some time to find a few cards, try out your ideas, consolidate your thoughts, and *blow us all away*. Duels or Multiplayer, [Commander](https://web.archive.org/web/20101214000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/119k) or [Respawn **Magic**](https://web.archive.org/web/20101214000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/27)–whatever the ways you play are–I'm interested in seeing an awesome deck for it (just remember that the only rider to consider is that your deck should somehow deal damage through spells, abilities, or creatures).
+My point is that there is still some time to find a few cards, try out your ideas, consolidate your thoughts, and *blow us all away*. Duels or Multiplayer, [Commander](/en/articles/feature/2010/12-02-magic-the-gathering-commander) or [Respawn **Magic**](/en/articles/seriousfun/2009/02-24-play-it-again)–whatever the ways you play are–I'm interested in seeing an awesome deck for it (just remember that the only rider to consider is that your deck should somehow deal damage through spells, abilities, or creatures).
 
 So fire up the [Gatherer](https://web.archive.org/web/20101214000000/http://gatherer.wizards.com/Pages/Default.aspx), ask a few friends what they think, and get busy. Time before the end of 2010 is reaching the end of its countdown!
 

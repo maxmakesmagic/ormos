@@ -128,7 +128,7 @@ You may even decide to take it to Broadway. Which would get you back inside, to 
 Eh, maybe just buy a hooded woolen cape instead. Whatever works.
 
 **F. Keep skimming through this article angrily and miss the link I'm about to provide.**  
- I know today's overall message won't click for all of you. So to be responsive to those patient readers who are all desperately hoping today's article is some sort of cruel joke involving naturally occurring oxygen and ultraviolet radiation, I've provided this [subarticle](https://web.archive.org/web/20040629000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa130b) with deck ideas I've been trying out for emperor format.
+ I know today's overall message won't click for all of you. So to be responsive to those patient readers who are all desperately hoping today's article is some sort of cruel joke involving naturally occurring oxygen and ultraviolet radiation, I've provided this [subarticle](/en/articles/seriousfun/2004/06-29-bonus-actual-magic-content-section) with deck ideas I've been trying out for emperor format.
 
 I guess this compromise makes me an enabler of sorts, for your indoorsy types. But I feel better keeping **Magic** content in every article.
 

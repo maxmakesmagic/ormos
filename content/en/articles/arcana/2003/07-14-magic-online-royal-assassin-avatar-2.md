@@ -61,4 +61,4 @@ archive_source:
   sha256: 82709c441429a91feea6fd3b2c42c6756e6e211e6d7ea855d761e4fea7f103df
 render_recovery: []
 ---
-Redirecting to [here](https://web.archive.org/web/20030714000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/news071103)... /default.asp?x=magic/magiconline/news071103
+Redirecting to [here](/en/articles/magic10/2003/07-11-anniversary-events-and-magic-online)... /default.asp?x=magic/magiconline/news071103

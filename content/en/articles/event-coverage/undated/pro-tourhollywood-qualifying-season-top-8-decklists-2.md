@@ -46,7 +46,7 @@ You can test each decklist thanks to our [Sample Hand Generator](https://web.arc
 
 With the recent change to Constructed legal dates, *Morningtide* cards became legal in Extended decks on February 1. For a full description of the Extended format, [click here](https://web.archive.org/web/20220117082639/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=judge/resources/sfrextended).
 
-Decklists will be updated weekly during the PTQ season. The season runs from January 5 to March 30. To find a PTQ near you, [click here](https://web.archive.org/web/20220117082639/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/hollywood08-qualifiers). Pro Tour–Hollywood is scheduled for May 23-25, 2008, and the format is Standard.
+Decklists will be updated weekly during the PTQ season. The season runs from January 5 to March 30. To find a PTQ near you, [click here](/en/events/2007/hollywood08-qualifiers/pro-tourhollywood-2008-qualifiers). Pro Tour–Hollywood is scheduled for May 23-25, 2008, and the format is Standard.
 
 ![Doran, the Siege Tower](https://i.ormos.uk/e8/6f/e86f54cff775d422e02c72b195d24d7e51450a5db74fc771eb28c48025acb7bf.jpg)
 

@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ### Marijn Lybaert vs. Adam Koska
 
-Belgium's Marijn Lybaert qualified for Pro Tour–San Diego by finishing in the Top 8 at the [2009 World Championships](https://web.archive.org/web/20100219000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome), although he's also got one of the top 100 DCI Total ratings in the world. And then he ran off a 4-1 record in the Day 1 Standard rounds to position himself well going into the *Zendikar / Zendikar / Worldwake* draft. He drafted a mono-red deck and sat down to face Adam Koska of the Czech Republic. Koska finished ninth at Worlds, also has one of the top 100 DCI Total Ratings in the world, and also sports a 4-1 record. Despite all this, the players are definitely different people.
+Belgium's Marijn Lybaert qualified for Pro Tour–San Diego by finishing in the Top 8 at the [2009 World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china), although he's also got one of the top 100 DCI Total ratings in the world. And then he ran off a 4-1 record in the Day 1 Standard rounds to position himself well going into the *Zendikar / Zendikar / Worldwake* draft. He drafted a mono-red deck and sat down to face Adam Koska of the Czech Republic. Koska finished ninth at Worlds, also has one of the top 100 DCI Total Ratings in the world, and also sports a 4-1 record. Despite all this, the players are definitely different people.
 
 ![](https://i.ormos.uk/49/57/4957afae24196acda46f7aeac0d7e3f280380b9543255b26bba5f16f6c9fde67.jpg)*From left to right: Adam Koska, creepy Belgian doll, Marijn Lybaert.*  
 

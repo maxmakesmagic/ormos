@@ -141,7 +141,7 @@ Let's take a look at Liliana, then.
 
 ![](https://i.ormos.uk/87/d6/87d619a5e606b1208bda2825ca0714d54a139af55bfa82a0c7b3258bfc9e89b8.jpg)  
 
-When I [previewed my last Planeswalker](https://web.archive.org/web/20120615000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/190), [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20120615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded), I took it piecemeal. For Liliana, I want to be a bit more big-picture:
+When I [previewed my last Planeswalker](/en/articles/latestdevelopments/2012/04-13-walk-for-two), [Tibalt, the Fiend-Blooded](https://web.archive.org/web/20120615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tibalt%2C+the+Fiend-Blooded), I took it piecemeal. For Liliana, I want to be a bit more big-picture:
 
 Girl likes herself some [Swamp](https://web.archive.org/web/20120615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)s.
 

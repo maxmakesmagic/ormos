@@ -104,4 +104,4 @@ To learn more about *Divine vs. Demonic* watch for **Magic** R&D developer Mike 
 *   [Arcana announcement](/en/articles/arcana/2008/12-10-announcing-duel-decks-divine-vs-demonic-2)
 *   [Wallpapers of the Week: Divine](/en/articles/feature/2009/02-27-wallpaper-of-the-week-divine)
 *   [Wallpapers of the Week: Demonic](/en/articles/feature/2009/03-06-wallpaper-of-the-week-demonic)
-*   [Developing *Duel Decks: Divine vs. Demonic*](https://web.archive.org/web/20090330000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/33)
+*   [Developing *Duel Decks: Divine vs. Demonic*](/en/articles/feature/2009/04-06-duel-decks-divine-vs-demonic)

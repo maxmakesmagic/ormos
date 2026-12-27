@@ -89,7 +89,7 @@ There's an idea I keep coming back do that many of you share too: Lands are wher
 
 [Forest](https://web.archive.org/web/20140703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=249720) | Art by [Noah Bradley](https://web.archive.org/web/20140703000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Noah+Bradley%22%5D) 
 
-We've [talked about lands before](https://web.archive.org/web/20140703000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ct/250) in Commander and today isn't about them again in as much as specific lands matter more than others for today's [*Magic 2015*](https://web.archive.org/web/20140703000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) preview. 
+We've [talked about lands before](/en/articles/top-decks/2013/06-06-pillars-and-foundations) in Commander and today isn't about them again in as much as specific lands matter more than others for today's [*Magic 2015*](https://web.archive.org/web/20140703000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info) preview. 
 
 We'll get to that in just a moment. I have a story.
 

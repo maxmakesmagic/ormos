@@ -90,7 +90,7 @@ I heard awesome things happening. I saw the tweets flying and Facebook posts pop
 
 Well, *three* for me in 2012. (Insert frown emoticon here.)
 
-While I have no reservations about telling you to go check in at [Steve Sadin's article](https://web.archive.org/web/20120710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/202) for that Prerelease punch—I know personally he's quite the awesome guy—we do have a problem of handling ours today. So let's go deep. And legendary. And ninety-nine cards tall.
+While I have no reservations about telling you to go check in at [Steve Sadin's article](/en/articles/limitedinformation/2012/07-04-magic-2013-sealed-deck-fundamentals) for that Prerelease punch—I know personally he's quite the awesome guy—we do have a problem of handling ours today. So let's go deep. And legendary. And ninety-nine cards tall.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf203_odric.jpg)
 
@@ -102,7 +102,7 @@ For Commander fanatics, a set's Prerelease *is* its release. Cards are legal in 
 
 Since I'm definitely a self-proclaimed Commander fanatic I'm a little jealous of everyone and their shiny new wares this week. I'll get my chance at ***Magic** 2013* glory this Friday, but until then I can only scheme, plot, and brew.
 
-Each of the new [***Magic** 2013* Intro Packs](https://web.archive.org/web/20120710000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1007) brings a premium foil version of a legendary creature. From [Talrand, Sky Summoner](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner) to [Krenko, Mob Boss](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss), one can pick up a pack and instantly have a cool version of an eligible Commander. When [I previewed Talrand](https://web.archive.org/web/20120710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/199) I had no idea each of the decks was going to be packed with such awesome. Now that I do it's time to play catch up.
+Each of the new [***Magic** 2013* Intro Packs](/en/articles/arcana/2012/07-03-magic-2013-intro-pack-decklists) brings a premium foil version of a legendary creature. From [Talrand, Sky Summoner](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talrand%2C+Sky+Summoner) to [Krenko, Mob Boss](https://web.archive.org/web/20120710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krenko%2C+Mob+Boss), one can pick up a pack and instantly have a cool version of an eligible Commander. When [I previewed Talrand](/en/articles/seriousfun/2012/06-12-marvelous-freaking-drake-o-dactyls) I had no idea each of the decks was going to be packed with such awesome. Now that I do it's time to play catch up.
 
 I have three more Commander decks, each its own color and unique among each other. If you're curious to see what's possible with the new kids on the Commander block, here's your chance to find out.
 

@@ -171,7 +171,7 @@ Day one is in the books here at the Australian National Championships. Newcomer 
 
 Every year, people who haven’t yet qualified for the National Champs line up the day before the big event for a chance to play with the grown ups. Affectionately referred to as “the Grinders”, the Last Chance Qualifiers are single elimination events, where the winner gets a spot in the main event, and the rest get to sign up for another LCQ. Outdoing last years 17 constructed LCQ’s, this year we had 24, which is simply too many to post on one page!
 
-([All 24 lists can be found here](https://web.archive.org/web/20090717000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/aunat09/decklist1).)
+([All 24 lists can be found here](/en/events/2009/aunat09/last-chance-qualifier-deck-list).)
 
 As was probably expected, White creature swarm decks were the majority, either Kithkin, Soldiers or a mix of both. Following the small white men were the always present and threatening Faerie menace. After that, the Elf Combo deck and [Bloodbraid Elf](https://web.archive.org/web/20090717000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) decks took a few slots, with assorted other archetypes rounding out the LCQ field.
 

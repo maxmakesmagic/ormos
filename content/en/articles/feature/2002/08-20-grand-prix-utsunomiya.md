@@ -65,7 +65,7 @@ render_recovery: []
  October 12-13, 2002**
 
 [![Japanese Fact Sheet](https://media.magic.wizards.com/image_legacy_migration/grandprix/images/JapaneseLink.jpg)](https://web.archive.org/web/20020820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/utsunomiya02/factsja)  
-[Trial Schedule](https://web.archive.org/web/20020820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/utsunomiya02/trials)
+[Trial Schedule](/en/events/2002/utsunomiya02/grand-prix-utsunomiya-trial-schedule)
 
 The **Magic: The Gathering** Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour events.
 

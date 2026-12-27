@@ -61,7 +61,7 @@ archive_source:
   sha256: baa06877231c51bf13c5dacffa65928bf0b6df22a4223f45cecc8f05e5d49df7
 render_recovery: []
 ---
-A little while back, Wizards of the Coast offered a promotion to encourage people to teach their friends to play **Magic**: the Guru program. Included as giveaways were five basic lands illustrated by [Terese Nielsen](https://web.archive.org/web/20020510000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/38). The lands -- called Guru lands -- show five stages of a "double eclipse."
+A little while back, Wizards of the Coast offered a promotion to encourage people to teach their friends to play **Magic**: the Guru program. Included as giveaways were five basic lands illustrated by [Terese Nielsen](/en/articles/behind-the-canvas/2002/04-24-behind-the-canvas-terese-nielsen). The lands -- called Guru lands -- show five stages of a "double eclipse."
 
 The expansion symbol of the cards was someone wearing a mortarboard, stylized to look like an eye. The symbol was stamped in bronze.
 

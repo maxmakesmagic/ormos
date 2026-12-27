@@ -93,13 +93,13 @@ Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, see
 
 #### Cardlists
 
-*   [*Mirrodin* Sortable Spoiler](https://web.archive.org/web/20080808000000/http://archive.wizards.com/default.asp?x=magic/cardlist/mirrodin)
+*   [*Mirrodin* Sortable Spoiler](/en/articles/card-checklists/2003/09-22-mirrodin)
 *   [*Mirrodin* Spoiler List](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mirrodin_EN.txt)
 *   [*Mirrodin* Checklist](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/generic/cardlists/mirrodin_checklist_EN.txt)
 
 #### Faqs
 
-*   [Online FAQ](https://web.archive.org/web/20080808000000/http://archive.wizards.com/default.asp?x=magic/faq/mirrodin)
+*   [Online FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2)
 *   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads//MirrodinFAQ091103.rtf)
 
 (For the Mirrodin FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 

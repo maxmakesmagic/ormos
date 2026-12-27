@@ -315,7 +315,7 @@ And that's how seven different developers helped bring *Eventide* to life. It's 
 
 ### Last Week's Poll
 
-Thanks to The Mimic (aka Doug Beyer), for taking over Latest Developments last week. Under my own [Mask of the Mimic](https://web.archive.org/web/20080801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+the+Mimic), I wrote [last week's Swimming with Sharks](https://web.archive.org/web/20080801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf208) instead. Here's Doug's poll:
+Thanks to The Mimic (aka Doug Beyer), for taking over Latest Developments last week. Under my own [Mask of the Mimic](https://web.archive.org/web/20080801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mask+of+the+Mimic), I wrote [last week's Swimming with Sharks](/en/articles/swimmingwithsharks/2008/07-24-rrr-2-b-2-b-2-b-2-w-u-w-u-1g-the-trophy) instead. Here's Doug's poll:
 
 <table><tbody><tr><td colspan="3"><b>Which Mimic has the most potential in Constructed?</b></td>&#10;		</tr><tr><td>Nightsky Mimic</td>&#10;			<td>1648</td>&#10;			<td>39.3%</td>&#10;		</tr><tr><td>None of the above</td>&#10;			<td>715</td>&#10;			<td>17.0%</td>&#10;		</tr><tr><td>Shorecrasher Mimic</td>&#10;			<td>634</td>&#10;			<td>15.1%</td>&#10;		</tr><tr><td>Riverfall Mimic</td>&#10;			<td>485</td>&#10;			<td>11.6%</td>&#10;		</tr><tr><td>Woodlurker Mimic</td>&#10;			<td>377</td>&#10;			<td>9.0%</td>&#10;		</tr><tr><td>Battlegate Mimic</td>&#10;			<td>339</td>&#10;			<td>8.1%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4198</b></td>&#10;			<td><b>100.0%</b></td>&#10;		</tr></tbody></table>
 

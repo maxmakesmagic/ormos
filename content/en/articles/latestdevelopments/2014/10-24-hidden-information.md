@@ -87,7 +87,7 @@ Two of our mistakes in *Theros* block were [Thoughtseize](https://web.archive.or
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser%20of%20Kruphix)](https://web.archive.org/web/20141024000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courser%20of%20Kruphix)
 
-One of the frustrations for many of the members of *Magic* R&D in watching [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) was that the most exciting part of each turn was seeing what card a player would reveal to be drawing NEXT turn. It was a pretty stark contrast when compared to [Pro Tour *Avacyn Restored*](https://web.archive.org/web/20141024000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome), where the miracle mechanic created a lot of memorable topdeck situations and just general excitement for the big thing that would happen that turn.
+One of the frustrations for many of the members of *Magic* R&D in watching [Pro Tour *Journey into Nyx*](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events) was that the most exciting part of each turn was seeing what card a player would reveal to be drawing NEXT turn. It was a pretty stark contrast when compared to [Pro Tour *Avacyn Restored*](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory), where the miracle mechanic created a lot of memorable topdeck situations and just general excitement for the big thing that would happen that turn.
 
 # Everything's Better with a Little Mystery
 

@@ -89,4 +89,4 @@ These are scheduled 64-player events, starting at 12:00 AM PST (midnight) on Thu
 
 And *Masters Edition* isn't the only thing going on! The Constructed Gold queues are returning for an entire week with Standard, Modern, Legacy, and *Return to Ravnica* Block Constructed!
 
-For more information about all these events, read [the official announcement](https://web.archive.org/web/20121121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/11132012d) on [MTGOnline.com](http://www.mtgonline.com/).
+For more information about all these events, read [the official announcement](/en/articles/magiconline/2012/11-13-magic-online-masters-edition-flashback) on [MTGOnline.com](http://www.mtgonline.com/).

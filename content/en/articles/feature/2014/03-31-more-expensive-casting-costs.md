@@ -86,9 +86,9 @@ render_recovery:
 ---
 > "Most playable four-mana spells can win the game themselves."
 > 
-> —me, "[\[Common\] Casting Costs](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/288)"
+> —me, "[\[Common\] Casting Costs](/en/articles/makingmagic/2014/02-24-common-casting-costs)"
 
-We left "[\[Common\] Casting Costs](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/288)" with the notion, first popularized by Hall of Famer Zvi Mowshowitz, that most playable cards *can* win a game of **Magic** by themselves. This doesn't mean, necessarily, that a card says "win the game" explicitly... but good cards that cost four or more will often effectively end the opponent's dreams—even if it takes a while, or a circuitous route.
+We left "[\[Common\] Casting Costs](/en/articles/makingmagic/2014/02-24-common-casting-costs)" with the notion, first popularized by Hall of Famer Zvi Mowshowitz, that most playable cards *can* win a game of **Magic** by themselves. This doesn't mean, necessarily, that a card says "win the game" explicitly... but good cards that cost four or more will often effectively end the opponent's dreams—even if it takes a while, or a circuitous route.
 
 For example:
 
@@ -100,7 +100,7 @@ For example:
 
  
 
-*A four-mana sorcery that destroys all the creatures in play can put serious hurt on a creature deck... not to mention netting quite a bit of [card advantage](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/286).* 
+*A four-mana sorcery that destroys all the creatures in play can put serious hurt on a creature deck... not to mention netting quite a bit of [card advantage](/en/articles/makingmagic/2014/02-10-card-advantage).* 
 
 [Whip of Erebos](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos)... [Erebos, God of the Dead](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erebos%2C+God+of+the+Dead)... [Chandra, Pyromaster](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%2C+Pyromaster)... you can probably rattle off a list as long as your arm of four-mana spells capable of winning games on their own. We already know that good four-mana spells are often *very* good.
 
@@ -108,7 +108,7 @@ This is an article about *more* expensive spells; that is, largely more expensiv
 
 ### Time is of the Essence
 
-Remember our hypotheticals around mana curve [last week](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/292)?
+Remember our hypotheticals around mana curve [last week](/en/articles/level-one/2014/03-24-mana-curve)?
 
 The arrogant Edgar, with his mitts full of [Supreme Verdict](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict)s, never really got to cast a card. Edgar was overwhelmed—and overwhelmed early—by Gabby's onslaught of [Tormented Hero](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormented+Hero), [Thrill-Kill Assassin](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrill-Kill+Assassin), and [Lifebane Zombie](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifebane+Zombie) *on curve*. Despite having a card that was tailor made to trump small-creature assaults.
 
@@ -118,7 +118,7 @@ When considering an expensive spell, ask yourself this question:
 
 *Can I even get this \[X-mana\] card off before I lose the game?* 
 
-This is an important consideration when you remember that there is only [one viable end goal in competitive **Magic**](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/285).
+This is an important consideration when you remember that there is only [one viable end goal in competitive **Magic**](/en/articles/uncategorised/2014/02-03-strategies).
 
 And cards even *more* expensive than four mana?
 
@@ -200,9 +200,9 @@ So how did Selden survive not just long enough to get to [Spirit of the Night](h
 
  
 
-Selden used cards like [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) to slow the opponent's beatdown to a standstill. Not only was [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) a superb defensive card (good-sized blocker with a built-in route to drawing extra cards), if the opponent chose to follow up a [Jackal Pup](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) hit with a [Shock](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), he or she would not only commit mana for the turn, but concede card advantage to [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)'s [two-for-one](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/291).
+Selden used cards like [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) to slow the opponent's beatdown to a standstill. Not only was [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms) a superb defensive card (good-sized blocker with a built-in route to drawing extra cards), if the opponent chose to follow up a [Jackal Pup](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup) hit with a [Shock](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), he or she would not only commit mana for the turn, but concede card advantage to [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)'s [two-for-one](/en/articles/level-one/2014/03-17-card-advantage-two-for-ones).
 
-For its part, [Wall of Roots](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) didn't just function with [defensive redundancy](https://web.archive.org/web/20140331000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/290) to [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)... but it helped produce mana, as did [Birds of Paradise](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)... and in a way, so did [Recurring Nightmare](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare).
+For its part, [Wall of Roots](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Roots) didn't just function with [defensive redundancy](/en/articles/level-one/2014/03-10-redundancy) to [Wall of Blossoms](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Blossoms)... but it helped produce mana, as did [Birds of Paradise](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise)... and in a way, so did [Recurring Nightmare](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recurring+Nightmare).
 
 Imagine Brian was being attacked by a [Jackal Pup](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup), but on turn two, tapped his [Birds of Paradise](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) for ![Red Mana](https://i.ormos.uk/86/2f/862ffc3d21299d18f0315a3f77721a10737fb394e147b0987204ef0496ce1060.gif) to [Firestorm](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firestorm) the offending attacker... specifically by discarding [Spirit of the Night](https://web.archive.org/web/20140331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Night).
 

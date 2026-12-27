@@ -280,7 +280,7 @@ But when it's online? Certainly this will be one of the more frustrating cards t
 
   
 
-I know I did the [preview article](https://web.archive.org/web/20100923000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/td/107) for this card already, but it bears mentioning: best card in the set, potentially the most consistently powerful planeswalker of all time. 
+I know I did the [preview article](/en/articles/top-decks/2010/09-09-hammer-time) for this card already, but it bears mentioning: best card in the set, potentially the most consistently powerful planeswalker of all time. 
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oxidda+Scrapmelter)](https://web.archive.org/web/20100923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oxidda+Scrapmelter)
 

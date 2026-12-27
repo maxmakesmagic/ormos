@@ -92,7 +92,7 @@ render_recovery: []
 *Kelly Digges  
 Editor, **magicthegathering.com*** 
 
-The [most recent announcement](https://web.archive.org/web/20080905000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/news/09012008) regarding the banned and restricted list impacted a number of **Magic** formats, both online and off. Today we’re going to examine those changes and why they were made. Before we do, however, I want to take a moment to thank the people who were involved in the decisions surrounding the changes both for their hard work and for offering up their insights and explanations for this article. In no particular order, thanks to Matt Place, Mark Gottlieb, Del Laugel, Lee Sharpe, Tom LaPille, Ken Nagle, Mike Turian, and Erik Lauer.
+The [most recent announcement](/en/articles/feature/2008/09-01-september-1-2008-dci-banned-and-restricted-list-announcement) regarding the banned and restricted list impacted a number of **Magic** formats, both online and off. Today we’re going to examine those changes and why they were made. Before we do, however, I want to take a moment to thank the people who were involved in the decisions surrounding the changes both for their hard work and for offering up their insights and explanations for this article. In no particular order, thanks to Matt Place, Mark Gottlieb, Del Laugel, Lee Sharpe, Tom LaPille, Ken Nagle, Mike Turian, and Erik Lauer.
 
 ![](https://i.ormos.uk/52/b5/52b5a41ced422aa6c49beeb9548c2ab1e463f4b8be177613055e4d77d1df625a.jpg)
 

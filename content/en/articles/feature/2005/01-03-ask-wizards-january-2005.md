@@ -166,7 +166,7 @@ render_recovery:
 
 "After *Masques*, **Magic** cards went back to using mana symbols wherever possible. The older cards received errata in Oracle so that they couldn't be affected by color-changing effects like [Mind Bend](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend).
 
-"P.S. I tackled the 'add ![1 generic mana](/assets/mana/colorless1.svg)' vs. 'add one colorless mana' question in an Ask Wizards on [April 21, 2003](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0403)."
+"P.S. I tackled the 'add ![1 generic mana](/assets/mana/colorless1.svg)' vs. 'add one colorless mana' question in an Ask Wizards on [April 21, 2003](/en/articles/askwizards/2003/04-01-ask-wizards-april-2003)."
 
 ### January 20, 2005
 
@@ -241,11 +241,11 @@ render_recovery:
 
 **A:** From **Matt Place**, **Magic** R&D:
 
-"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr11)'"
+"'Timmy, Johnny, Spike' are terms we use here in R&D to describe the different types of **Magic** players. To find out what each name means (and which one you are!), click on this link: '[Timmy, Johnny, and Spike](/en/articles/makingmagic/2002/03-11-timmy-johnny-and-spike-3)'"
 
 ### January 12, 2005
 
-**Q:** "I saw [Randy Buehler's article](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article121604) on December 16 about Vanguard eventually being ported to ***Magic** Online*. Can we expect a parallel re-release of the paper Vanguard cards for those not fortunate enough to collect them?"  
+**Q:** "I saw [Randy Buehler's article](/en/articles/magiconline/2004/12-16-vanguard-online) on December 16 about Vanguard eventually being ported to ***Magic** Online*. Can we expect a parallel re-release of the paper Vanguard cards for those not fortunate enough to collect them?"  
  --Philip  
  Vancouver, British Columbia, Canada
 
@@ -261,7 +261,7 @@ render_recovery:
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"For all those that can't wait (and we've certainly received a lot of email on this one) we'll be starting up [You Make the Card 3](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/236) shortly after we're done with the *Betrayers of Kamigawa* previews, either the week of January 24 or January 31."
+"For all those that can't wait (and we've certainly received a lot of email on this one) we'll be starting up [You Make the Card 3](/en/articles/feature/2004/10-25-the-top-ten-things-you-dont-know-about-you-make-the-card-3) shortly after we're done with the *Betrayers of Kamigawa* previews, either the week of January 24 or January 31."
 
 ### January 10, 2005
 
@@ -311,7 +311,7 @@ render_recovery:
 
 ### January 4, 2005
 
-**Q:** "In Mark Rosewater's articles about the new slices of the color pie ('[Seeing Red](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr133)', '[The Great White Way](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr57)', etc.) he gave examples at the end of each article of people or characters who are stereotypical of their respective color. In his article, '[In the Black](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr109)' he made mention that the color black is not inherently evil. However, he did not give an example character for the color black who was not a bad guy, villan, or bad seed. My question is who would you at Ask Wizards classify as a 'good guy' for the color black? Someone who can be classified as a hero. (Note: Bart Simpson does not count as his motives for saving the day at any point are simply to cover his own butt.)"  
+**Q:** "In Mark Rosewater's articles about the new slices of the color pie ('[Seeing Red](/en/articles/makingmagic/2004/07-19-seeing-red)', '[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)', etc.) he gave examples at the end of each article of people or characters who are stereotypical of their respective color. In his article, '[In the Black](/en/articles/makingmagic/2004/02-02-in-the-black)' he made mention that the color black is not inherently evil. However, he did not give an example character for the color black who was not a bad guy, villan, or bad seed. My question is who would you at Ask Wizards classify as a 'good guy' for the color black? Someone who can be classified as a hero. (Note: Bart Simpson does not count as his motives for saving the day at any point are simply to cover his own butt.)"  
  -- Charles  
  Providence, Rhode Island
 
@@ -351,6 +351,6 @@ render_recovery:
 
 "Thanks for your question, Anthony. For those of you who don't know, Anthony is referring to flavor text in which a quote is attributed to a presumed outside source, like a book, poem or song. (Quotes from the 'Sarpadian Empires' in particular can be found on *Fallen Empires* cards like [Aeolipile](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeolipile), [Basal Thrull](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Thrull), and [Fungal Bloom](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Bloom).)
 
-"With the exceptions of the [Love Song of Night and Day](https://web.archive.org/web/20050103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/145) (which is a complete poem written for the purposes of being quoted on many *Mirage* and *Visions* cards) and real-world quotations (see for example the *Eighth Edition* versions of [Cowardice](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cowardice) and [Naturalize](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize)), the books and other texts quoted in **Magic** flavor text are fictional.
+"With the exceptions of the [Love Song of Night and Day](/en/articles/feature/2003/04-14-the-love-song-of-night-and-day) (which is a complete poem written for the purposes of being quoted on many *Mirage* and *Visions* cards) and real-world quotations (see for example the *Eighth Edition* versions of [Cowardice](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cowardice) and [Naturalize](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize)), the books and other texts quoted in **Magic** flavor text are fictional.
 
 "Books, poems, songs, chants, scrolls, sayings and other bits of written lore are made up by **Magic** world-builders and flavor text writers in the same way that characters, objects and locations are. *[Knights of Thorn](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knights%2Bof%2BThorn)*, the *[Drudge Skeletons](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drudge%2BSkeletons)* and the *[Anger](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger)* are fictional elements of the **Magic** fantasy world in the same way that [Akroma](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma), the [Mirari](https://web.archive.org/web/20050103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and the [Tree of Tales](https://web.archive.org/web/20050103000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tree%2Bof%2BTales) are. In most cases it's not necessary (or possible!) to create the entire text from which the flavor text is fictionally taken -- it's enough that their existence is implied, and the details are left to the imagination."

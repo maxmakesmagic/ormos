@@ -294,7 +294,7 @@ Crystal Crusader cast [Haze of Rage](https://web.archive.org/web/20131021000000/
 
 Back to the Command Zone
 
-My work here is done, but Heroic Week is just getting started, so make sure to check out the other articles throughout the week for a number of different takes on the mechanic. As for me, I'll be back next week with Part 2 of [my Commander article](https://web.archive.org/web/20131021000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ftl/269), taking a look at a more casual-oriented Johnny deck. Until then, may you find your own way to be a hero. See ya! 
+My work here is done, but Heroic Week is just getting started, so make sure to check out the other articles throughout the week for a number of different takes on the mechanic. As for me, I'll be back next week with Part 2 of [my Commander article](/en/articles/from-the-lab/2013/10-14-looking-in-the-mirror-part-1), taking a look at a more casual-oriented Johnny deck. Until then, may you find your own way to be a hero. See ya! 
 
 [![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Left_Button_02_Static.png)](https://web.archive.org/web/20131021000000/http://archive.wizards.com/magic/tcg/productarticle.aspx?x=mtg/tcg/commander13/productinfo)[![](http://media.wizards.com/images/magic/daily/footers/CMD13/Commander_Footer_Right_Button_03_Static.png)](https://web.archive.org/web/20131021000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/commander2013/cig)
 

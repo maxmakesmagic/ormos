@@ -61,7 +61,7 @@ archive_source:
   sha256: 8d6c80f63a509742e6692b3ed4a3daa71c974cb7f48853a4313fdae90992fc5c
 render_recovery: []
 ---
-In 1996 and 1997, the early days of the popular Arena League, participants were given a promotional basic land card just for participating in the program. The five lands, all illustrated by Tony Roberts, had art that joined together to make one long illustration (just like the [*Ice Age* Plains](https://web.archive.org/web/20020918000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/68).)
+In 1996 and 1997, the early days of the popular Arena League, participants were given a promotional basic land card just for participating in the program. The five lands, all illustrated by Tony Roberts, had art that joined together to make one long illustration (just like the [*Ice Age* Plains](/en/articles/arcana/2002/04-08-ice-age-plains-2).)
 
 While the lands are no longer available, the League continues on with cool foil cards as prizes. Click **[here](https://web.archive.org/web/20020918000000/http://archive.wizards.com/arena/main.asp?x=magic)** to learn more about Arena and where it is played near you.
 

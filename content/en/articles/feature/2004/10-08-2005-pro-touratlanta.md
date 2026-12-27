@@ -65,7 +65,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Atlanta, GA. This i
 
 <table><tbody><tr><td><b>Team Preview</b><br>&#10;			Wondering who's coming to Atlanta? What about the top teams to watch? Brian David-Marshall has all the info in his <a href="/en/articles/event-coverage/2005/03-08-pro-touratlanta-preview">preview of Pro Tour-Atlanta</a>, including a short trip down memory lane. <b><a href="/ja/articles/event-coverage/2005/03-10-zmcratt6">プロツアー・アトランタ・プレビュー</a></b><br>&#10;			～鳳凰去りて、謀叛の時～<br>&#10;			by Keita Mori</td>&#10;		</tr></tbody></table>
 
-*   [Where and How to Qualify](https://web.archive.org/web/20041008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/qualifiers)
+*   [Where and How to Qualify](/en/events/2004/atlanta05/pro-tour-tm-atlanta-05-qualifiers-2)
 *   [Tournament Location](#location)
 *   [Hall Hours](#hours)
 *   [Player Hotel Information](#hotel)
@@ -75,7 +75,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Atlanta, GA. This i
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](https://web.archive.org/web/20041008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/invites)
+*   [Invitation List](/en/events/2004/atlanta05/2005-pro-touratlanta-2)
 
 ### Tournament Location
 
@@ -180,7 +180,7 @@ Amounts listed are per Team
 
 ### Artist Appearances
 
-[Jim Nelson](https://web.archive.org/web/20041008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/artist1), [Ben Thompson](https://web.archive.org/web/20041008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/atlanta05/artist2)
+[Jim Nelson](/en/events/2004/atlanta05/pro-tour-atlanta-artist-jim-nelson), [Ben Thompson](/en/events/2004/atlanta05/pro-tour-atlanta-artist-ben-thompson)
 
 ### Side Event Schedule
 

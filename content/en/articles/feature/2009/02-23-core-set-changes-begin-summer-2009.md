@@ -89,4 +89,4 @@ Since the core set now contains new cards, there will be Prerelease events and L
 
 The ***Magic** 2010* core set will become legal in the Standard format immediately on release. At that time, *Tenth Edition* will rotate out of Standard. Beginning with the ***Magic** 2010* core set, each core set will be legal in Standard until October of the following year (each **Magic** core set will be legal in the Standard format for approximately 15 months), meaning that Standard rotates only once each year.
 
-For more information about these changes, see Aaron Forsythe's [feature article](https://web.archive.org/web/20090223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/27a).
+For more information about these changes, see Aaron Forsythe's [feature article](/en/articles/feature/2009/02-23-recapturing-the-magic-with-magic-2010).

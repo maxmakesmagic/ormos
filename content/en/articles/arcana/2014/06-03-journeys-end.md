@@ -74,7 +74,7 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-Last week was something of a week of mourning here on DailyMTG.com, as we took a look at the life and, sadly, death, of Elspeth on Theros. You can read a summary of the whole story in last week's "[Journey's End](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/301)" feature.
+Last week was something of a week of mourning here on DailyMTG.com, as we took a look at the life and, sadly, death, of Elspeth on Theros. You can read a summary of the whole story in last week's "[Journey's End](/en/articles/makingmagic/2014/05-26-journeys-end)" feature.
 
 Well, not the whole story...
 

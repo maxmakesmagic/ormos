@@ -138,7 +138,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Day 1](https://web.archive.org/web/20101119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpnas10/d1udl):
+    [Day 1](/en/events/2010/gpnas10/grand-prix-nashville-day-1-undefeated-decklists):
 
     Undefeated Decks
 

@@ -52,4 +52,4 @@ archive_source:
   sha256: bdb7175b9d1a8b10c55f30f6d938378a31ef53cb017c4c1bf35d7fffbeb0cb49
 render_recovery: []
 ---
-I won with a Duel Decks! I did it! [You might remember](https://web.archive.org/web/20130919000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/237b) *Duel Decks: Sorin vs. Tibalt*, where I fumbled horribly and struggled to eke out a win, only to fail repeatedly. Well, with this new Duel Decks, I went 3–1 against R&D's Kelly Digges. Kelly is an R&D editor, ex-DailyMTG.com editor, and designer behind this latest Duel Decks. And I crushed him 3–1 in our games!
+I won with a Duel Decks! I did it! [You might remember](/en/articles/feature/2013/03-06-shuffling-sorin-torturing-with-tibalt) *Duel Decks: Sorin vs. Tibalt*, where I fumbled horribly and struggled to eke out a win, only to fail repeatedly. Well, with this new Duel Decks, I went 3–1 against R&D's Kelly Digges. Kelly is an R&D editor, ex-DailyMTG.com editor, and designer behind this latest Duel Decks. And I crushed him 3–1 in our games!

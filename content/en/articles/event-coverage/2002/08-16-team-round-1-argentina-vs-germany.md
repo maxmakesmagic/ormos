@@ -50,7 +50,7 @@ The first-place team after three days of individual play is not the US, not Kai 
 
 Their opponent's in the first round of team Rochester are the Germans, led not by Kai Budde, but rather by Mark Zeigner, who will be joining Ostrovich in the Top 8 on Sunday. Zeigner will be handing over the reins to Kai on this day, however, as Kai knows this format better than any player in this tournament, having won the last team draft Pro Tour as a member of the Phoenix Foundation.
 
-Read about the draft [here](https://web.archive.org/web/20020816000000/http://archive.wizards.com/default.asp?x=sideboard/worlds02/tdr1).
+Read about the draft [here](/en/events/2002/worlds02/team-draft-round-1-germany-vs-argentina).
 
 Match 1: Mark Zeigner (DEU) vs. Diego Ostrovich (ARG)
 

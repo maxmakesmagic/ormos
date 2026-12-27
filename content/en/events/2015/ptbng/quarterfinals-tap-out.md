@@ -52,11 +52,11 @@ archive_source:
   sha256: c2ecf4d6d89164f9a10ffb783233063cde7ecfe0ca8e48df65a3dc65a171a317
 render_recovery: []
 ---
-[Saul Aguado vs. (14) Alexander Hayne](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm16)
+[Saul Aguado vs. (14) Alexander Hayne](/en/events/2014/ptbng14/round-16-one-leg-at-a-time)
 
 ## Anssi Alkio (U/R Twin) vs. Lee Shi Tian (Blue Moon)
 
-[Chris Fennell vs. Jacob Wilson](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf2)
+[Chris Fennell vs. Jacob Wilson](/en/events/2014/ptbng14/quarterfinals)
 
 Though they share the same colors, the two decks featured in this Quarterfinals match could not be any different. Finland's Anssi Alkio made his way to his first Top 8 on the back of a 9-0-1 record in the Modern rounds of the tournament, choosing to run an updated version of U/R Twin, a very potent combo deck capable of an immense amount of disruption, as well as the potential for an explosive final turn. Opposite him is Lee Shi Tian from Hong Kong playing an innovative UR [Blood Moon](https://web.archive.org/web/20140222000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon)-based control deck called Blue Moon. The deck is designed to take advantage of most Modern decks' reliance on nonbasic lands for their mana base.
 

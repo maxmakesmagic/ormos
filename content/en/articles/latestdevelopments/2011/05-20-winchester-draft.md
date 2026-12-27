@@ -93,7 +93,7 @@ render_recovery:
 ---
 Most of the people in **Magic** Ramp;D like playing **Magic** a lot. Many of us like drafting. Unfortunately, not being able to play in sanctioned tournaments or on **Magic Online** makes it hard for us to get our drafting fix. In order to get that fix, we sometimes play one-on-one Limited formats over lunch at restaurants.
 
-For a while, my default one-on-one draft format was Winston Draft, which Aaron once used this very slot [to write about](https://web.archive.org/web/20110520000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/af59). Unfortunately, Winston has a few problems.
+For a while, my default one-on-one draft format was Winston Draft, which Aaron once used this very slot [to write about](/en/articles/latestdevelopments/2005/03-25-winston-draft). Unfortunately, Winston has a few problems.
 
 **It's pretty luck-intensive.**
 

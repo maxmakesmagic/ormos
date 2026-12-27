@@ -130,7 +130,7 @@ The basic structure of the tournament will be familiar to anyone who has followe
 
 ### Randy Sizes Up the Competition
 
-If you want to learn more about the sixteen players who will participating in the festivities you have a couple of options. You can click [**here**](https://web.archive.org/web/20030214000000/http://archive.wizards.com/default.asp?x=magic/magiconline/wotcinvbios) to read the bio's that they wrote for themselves or you can read on in this article for my take on my competition.
+If you want to learn more about the sixteen players who will participating in the festivities you have a couple of options. You can click [**here**](/en/articles/magiconline/2003/01-31-wizards-of-the-coast-invitational) to read the bio's that they wrote for themselves or you can read on in this article for my take on my competition.
 
 **Ramon Arjona** – Ramon is one of the software developers that works on coding the game itself, so that will give him a bit of a home court advantage, but we're not going to let him use any of his special tools or cards. Some people think he got voted in because he came first alphabetically on the ballot, but I don't buy the “Alphabet Conspiracy Theory” because the next three guys on the ballot all missed the cut. I think Ramon's real weapon was a certain pesky goblin that just keeps coming back for more.
 

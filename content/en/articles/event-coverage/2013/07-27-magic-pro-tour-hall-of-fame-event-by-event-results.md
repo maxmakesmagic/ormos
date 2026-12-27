@@ -44,7 +44,7 @@ archive_source:
   sha256: ee26d070592baa3ca194c925b9df4e8f9441274ed4c23efca17a452768404df3
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)](https://web.archive.org/web/20130727000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/57/cc/57cca9c43d91f55b1c6b33e41bd5178c7d1c45cd893654a30df80524510179e1.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the event-by-event finishes of each member of the **Magic** Pro Tour Hall of Fame Class of 2013. Events are listed in chronological order. For individual event coverage, [click here](https://web.archive.org/web/20130727000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/main).
 

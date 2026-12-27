@@ -67,7 +67,7 @@ Get ready for the culmination of the first **Magic** Sunday Super Series ever!
 
   
 
-[Top 8 Coverage](https://web.archive.org/web/20140209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/sss14/welcome) [Day 1 Coverage](/en/articles/event-coverage/2014/02-08-day-1-coverage-of-super-sunday-series-championship) 
+[Top 8 Coverage](/en/events/2014/sss14/owen-smashes-first-ever-super-sunday-series) [Day 1 Coverage](/en/articles/event-coverage/2014/02-08-day-1-coverage-of-super-sunday-series-championship) 
 
   
   

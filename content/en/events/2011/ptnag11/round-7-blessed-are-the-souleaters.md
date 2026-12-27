@@ -120,4 +120,4 @@ Sharfman went in for an attack with [Bladed Sentinel](https://web.archive.org/we
 
 Sharfman 2, Nakamura 0
 
-[Previous Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm6) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm8)
+[Previous Feature Match](/en/events/2011/ptnag11/round-6-snagged-and-slagged) | [Next Feature Match](/en/events/2011/ptnag11/round-8-the-right-tools-for-the-job)

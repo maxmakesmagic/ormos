@@ -110,7 +110,7 @@ Here's the other two. Click here.
 
 See, I said it was the best of the three. In the last picture I look constipated.
 
-Anyway, that is about 80,000 words about [80,000 Words](https://web.archive.org/web/20081211061502/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr240). (I kid, I think I only used 10,000.) 
+Anyway, that is about 80,000 words about [80,000 Words](/en/articles/makingmagic/2006/08-07-80-000-words). (I kid, I think I only used 10,000.) 
 
 Join me next week when I explain why like the Empire, **Magic** strikes back.
 

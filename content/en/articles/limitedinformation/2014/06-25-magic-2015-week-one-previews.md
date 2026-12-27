@@ -120,7 +120,7 @@ Let's dive in.
 
 ![](http://media.wizards.com/images/magic/tcg/products/m15/sf0JdVsk2/EN_m4d27j9hf6.png)
 
-Possibly named after me (no), Dauntless River Marshal kicks things off with a bang. First, we must dust off ye olde [Vanilla Test](https://web.archive.org/web/20140625000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15) and see how this Human Soldier stacks up.
+Possibly named after me (no), Dauntless River Marshal kicks things off with a bang. First, we must dust off ye olde [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test) and see how this Human Soldier stacks up.
 
 A 2/1 for ![1 generic mana](/assets/mana/colorless1.svg)![White mana](/assets/mana/white.svg).
 

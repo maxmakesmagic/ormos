@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Kenji Tsumura (RUG) vs. Christian Valenti (Valakut)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm1)
+[Kenji Tsumura (RUG) vs. Christian Valenti (Valakut)](/en/events/2012/ptrtr12/round-1-bad-omens)
 
 ## Ivan Floch (RUG) vs. Conley Woods (Jund)
 
-[William Jensen (Storm) vs. Shahar Shenhar (White-Blue-Red Delver)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm3)
+[William Jensen (Storm) vs. Shahar Shenhar (White-Blue-Red Delver)](/en/events/2012/ptrtr12/round-3-stormy-skies)
 
 * * *
 

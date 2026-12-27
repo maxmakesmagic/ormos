@@ -85,7 +85,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Today's deck is one that you have seen many times before…yet it isn't. I am counting the days until [*Kamigawa's **Magic** Online* release](https://web.archive.org/web/20041022000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article091604), and I decided that the last deck before that time should be a twist on something that many of you already play. 
+Today's deck is one that you have seen many times before…yet it isn't. I am counting the days until [*Kamigawa's **Magic** Online* release](/en/articles/magiconline/2004/09-16-champions-of-kamigawa-release-events), and I decided that the last deck before that time should be a twist on something that many of you already play. 
 
 This deck is about big things.
 

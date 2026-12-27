@@ -45,7 +45,7 @@ render_recovery: []
 
 **NOVEMBER EPISODE**
 
-*   [The Great Designer Search](https://web.archive.org/web/20160301034009/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/home) is in full swing! Mark Rosewater and Aaron Forsythe stop by the booth to talk about the arduous tests they've constructed to find a new R&D intern.
+*   [The Great Designer Search](/en/articles/greatdesignersearch/undated/the-great-designer-search) is in full swing! Mark Rosewater and Aaron Forsythe stop by the booth to talk about the arduous tests they've constructed to find a new R&D intern.
 *   [2006 **Magic** Pro Tour Hall of Fame](https://web.archive.org/web/20160301034009/http://archive.wizards.com/Magic/Magazine/HallOfFame.aspx?x=mtgevent/hof/welcome) inductee Gary Wise joins Randy to discuss the role **Magic** has played in his life. One of the game's greatest storytellers, Wise shares memories from his introduction to the game, the time he lived in an English palace, the lasting friendships he's made with players around the world, and where his love of games has taken him today.
 *   This Month in **Magic** is all about the [2006 World Championships](https://web.archive.org/web/20160301034009/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds). With the Player of the Year race still up in the air, numerous major stars on their respective National teams, the induction of the 2006 **Magic** Pro Tour Hall of Fame, and so much more, it's an event you won't want to miss. Coverage begins November 29, with the Top 8 webcast Dec. 3 at 2:45 a.m. ET.
 *   Download it now! (37 MB mp3)

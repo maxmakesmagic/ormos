@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Paulo Vitor Damo da Rosa (Zoo) vs. Martin Juza (Jund)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm12)
+[Paulo Vitor Damo da Rosa (Zoo) vs. Martin Juza (Jund)](/en/events/2012/tpc12/round-12-burned-by-misfortune)
 
 ## Jon Finkel (W/U Aggro) vs. Shouta Yasooka (U/R/G Control)
 
-[Semifinals Paulo Vitor Damo da Rosa vs. Yuuya Watanabe](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/sf2)
+[Semifinals Paulo Vitor Damo da Rosa vs. Yuuya Watanabe](/en/events/2012/tpc12/semifinals-the-side-steppe)
 
 I know this is the **Magic** Players Championship, where every single match has an epic and historic feel to it, but this is absurd, like something cooked up in a lab to personify the perfect pairing.
 

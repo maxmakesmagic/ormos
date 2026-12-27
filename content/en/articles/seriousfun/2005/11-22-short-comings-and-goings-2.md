@@ -63,7 +63,7 @@ render_recovery: []
 ---
 During Dwarf Week, some readers might expect this column to go in-depth into the dwarf creature type and its prospects in a format such as tribal wars. But a quick look at [Gatherer](https://web.archive.org/web/20051122000000/http://gatherer.wizards.com/) will really tell you all you need to know there. (Search for just "dwar" to get both singular and plural forms. Technically, this also lets in [Mindwarper](https://web.archive.org/web/20051122000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwarper), who may or may not have dwarven relatives; but I'm sure most of you can handle the literary anomaly.) Dwarves could use a good tune-up as a creature type, and there are not too many different kinds of decks you can build if you've modeled your **Magic** career after Thorin Oakenshield. 
 
-While we wait for Wizards to correct this oversight – and not having read [whatever Mark wrote](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr203) yesterday, I can only imagine they will someday – here is a great way to celebrate dwarfdom in your **Magic** group: short deck formats. 
+While we wait for Wizards to correct this oversight – and not having read [whatever Mark wrote](/en/articles/makingmagic/2005/11-21-thirty-two-short-columns-about-dwarves) yesterday, I can only imagine they will someday – here is a great way to celebrate dwarfdom in your **Magic** group: short deck formats. 
 
 ### Why Short Stacks?
 

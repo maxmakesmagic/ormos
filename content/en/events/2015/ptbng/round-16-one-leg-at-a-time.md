@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Chris Fennell vs. Dominik Prosek](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm15)
+[Chris Fennell vs. Dominik Prosek](/en/events/2014/ptbng14/round-15-the-final-points)
 
 ## Saul Aguado (Hexproof Auras) vs. (14) Alexander Hayne (U/R Twin)
 
-[Anssi Alkio vs. Lee Shi Tian](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf1)
+[Anssi Alkio vs. Lee Shi Tian](/en/events/2014/ptbng14/quarterfinals-tap-out)
 
 Everything is on the line as the big clock in the front of the room is reset to the fifty-minute mark for the final time for this Pro Tour. At least two of the spots in tomorrow's Top 8 were still up for grabs, and nothing was settled yet as far as how the Top 16, Top 32, and Top 64 would shake out. Anything could happen, and it would all happen within these final fifty minutes.
 

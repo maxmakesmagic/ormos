@@ -96,7 +96,7 @@ Then, as each new roommate returned (this was back in my pre-Wizard days so that
 
 Garfield of Inquiry
 
-Later that summer, I would fly myself to Gen Con and convince Kathryn Haines, the editor-in-chief of *The Duelist*, to let me [write more for the magazine](https://web.archive.org/web/20130719000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/198). That led to a lot of freelance work, which included being flown to a number of events. It was at these many events that I first got the chance to know Richard. Richard is a bit quiet when you first meet him, but as he gets to know you, you find out he is anything but shy. 
+Later that summer, I would fly myself to Gen Con and convince Kathryn Haines, the editor-in-chief of *The Duelist*, to let me [write more for the magazine](/en/articles/makingmagic/2012/06-04-how-to-get-your-dream-job). That led to a lot of freelance work, which included being flown to a number of events. It was at these many events that I first got the chance to know Richard. Richard is a bit quiet when you first meet him, but as he gets to know you, you find out he is anything but shy. 
 
 ![](https://i.ormos.uk/45/41/4541c699f7f01f64f4313645716ccdf38c52bab3862be252c5d403a137d1cba7.jpg)
 
@@ -237,7 +237,7 @@ Sometimes you can dig so deep on a design that you lose track of what's importan
 
 **Lesson #4: Build on what your audience already knows**
 
-I already wrote an article on this concept, what I call [piggybacking](https://web.archive.org/web/20130719000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/209). I learned this concept from Richard. Learning a game is always a barrier, so anytime you can make that barrier lower by using knowledge your audience already has, do it. 
+I already wrote an article on this concept, what I call [piggybacking](/en/articles/makingmagic/2012/08-20-piggybacking). I learned this concept from Richard. Learning a game is always a barrier, so anytime you can make that barrier lower by using knowledge your audience already has, do it. 
 
 ![](https://i.ormos.uk/ca/e7/cae7a7255249ab02a5b7d5eea834966ac4911b6afbe020268bd38dd970949ad7.jpg)
 

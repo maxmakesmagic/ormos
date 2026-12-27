@@ -60,12 +60,12 @@ archive_source:
   sha256: 1bf882509a47ecca94c6339229f6f70bb236b95778f6507cfe3c7b10df9e3d9f
 render_recovery: []
 ---
-**Update 03/11/2014:*****Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](https://web.archive.org/web/20140218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03112014/ptqannouncement) for more information. 
+**Update 03/11/2014:*****Magic** 2015* PTQ events have been canceled. Please read Executive Producer Worth Wollpert's [announcement](/en/articles/daily-deck/2014/03-11-important-announcement-changes-to-mtgo-ptq-and-mocs-schedules) for more information. 
 
 #8212;we know you’re all happy to have them back, too.
 
 Pro Tour Qualifiers  
- Pro Tour Qualifiers take a slightly different form beginning with the [***Magic** 2015*](https://web.archive.org/web/20140218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1401) season. **Magic Online** PTQs now consist of a set of Preliminaries that grant invitations to the PTQ Finals. Winners of PTQ Finals receive invitations to Pro Tour ***Magic** 2015* as well as the Pro Tour ***Magic** 2015* Challenge. 
+ Pro Tour Qualifiers take a slightly different form beginning with the [***Magic** 2015*](/en/articles/arcana/2014/01-06-announcing-magic-2015) season. **Magic Online** PTQs now consist of a set of Preliminaries that grant invitations to the PTQ Finals. Winners of PTQ Finals receive invitations to Pro Tour ***Magic** 2015* as well as the Pro Tour ***Magic** 2015* Challenge. 
 
 There are two formats for PTQ events: Limited and Standard. Limited Preliminaries lead to Limited Finals, while Standard Preliminaries lead to Standard Finals. 
 

@@ -68,11 +68,11 @@ archive_source:
   sha256: 92b7f621140d7c32e7dc9c9ae92781a4fdbc07130bb8d785bfada687ecf3360b
 render_recovery: []
 ---
-[Shahar Shenhar (Green-White Token Town) vs. Josh Utter-Leyton (Tempered Steel)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm6a)
+[Shahar Shenhar (Green-White Token Town) vs. Josh Utter-Leyton (Tempered Steel)](/en/events/2011/worlds11/round-6-relentless-beatings)
 
 ## Andrew Cuneo vs. Conley Woods (Draft)
 
-[Brian Kibler vs. Fabian Thiele (Draft)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm8)
+[Brian Kibler vs. Fabian Thiele (Draft)](/en/events/2011/worlds11/round-8-dooming-the-dragonmaster)
 
 "So your deck is the nuts," said Conley Woods as his opponent for Round 7 sat down.
 

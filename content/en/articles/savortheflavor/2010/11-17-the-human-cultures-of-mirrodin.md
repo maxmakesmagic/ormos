@@ -291,7 +291,7 @@ Today's letter comes from Luke.
 
 > Dear Doug Beyer,
 > 
-> Every week, around Friday afternoon, I change my computer's background to the "Daily MTG [Wallpaper of the Week](https://web.archive.org/web/20101117000000/http://archive.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers)." This [week's](https://web.archive.org/web/20101117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/580) is the "[Molten-Tail Masticore](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten-Tail+Masticore)" from *Scars*. This got me thinking about what a Masticore is. Up to this point I have had no success. So ... what is a Masticore, and more importantly what is the difference between it and a Manticore? 
+> Every week, around Friday afternoon, I change my computer's background to the "Daily MTG [Wallpaper of the Week](https://web.archive.org/web/20101117000000/http://archive.wizards.com/magic/magazine/downloads.aspx?x=mtg/daily/downloads/wallpapers)." This [week's](/en/articles/arcana/2010/11-12-wallpaper-of-the-week-molten-tail-masticore-2) is the "[Molten-Tail Masticore](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten-Tail+Masticore)" from *Scars*. This got me thinking about what a Masticore is. Up to this point I have had no success. So ... what is a Masticore, and more importantly what is the difference between it and a Manticore? 
 > 
 > Thanks,  
 >  --Luke
@@ -324,4 +324,4 @@ Manticores are fleshy and flying; masticores are galvanized and grounded. Thanks
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101117000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](https://web.archive.org/web/20101117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/576)
+[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101117000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

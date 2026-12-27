@@ -52,7 +52,7 @@ archive_source:
   sha256: 307e4bf66656a38f8404474555b10b714ae00df9b0386a2157c8befc6470c3a4
 render_recovery: []
 ---
-Welcome to Blue Week! This is the third in a series of theme weeks dedicated to the five colors of **Magic** (We’ve already had weeks dedicated to green and white). During each week, I use my column (so far "[It’s Not Easy Being Green](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr43)" and "[The Great White Way](https://web.archive.org/web/20131203000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr57)") to explain the flavor and philosophy of that week’s color. This time I will examine the world of blue magic.
+Welcome to Blue Week! This is the third in a series of theme weeks dedicated to the five colors of **Magic** (We’ve already had weeks dedicated to green and white). During each week, I use my column (so far "[It’s Not Easy Being Green](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green)" and "[The Great White Way](/en/articles/makingmagic/2003/02-03-the-great-white-way-2)") to explain the flavor and philosophy of that week’s color. This time I will examine the world of blue magic.
 
 ### There’s Always Room For Pie
 

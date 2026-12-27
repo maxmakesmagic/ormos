@@ -268,7 +268,7 @@ Nobody played with [Dream Cache](https://web.archive.org/web/20030321000000/http
 
 (T1, Ext, S)
 
-If any one card in **Magic** is the poster-child for card drawing, it is [Howling Mine](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine). New players love it, veteran players try to break it, and it has been in the base set literally forever. Providing free card love for all, the Mine has been used in decks ranging from Prison ([Icy Manipulator](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator)/[Winter Orb](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) lock) to [Orim's Chant/lifegain](https://web.archive.org/web/20030321000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/44). Mark Justice used [Howling Mine](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) as a centerpiece in his [Stormbind](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) deck to make the top eight of the first Pro Tour.
+If any one card in **Magic** is the poster-child for card drawing, it is [Howling Mine](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine). New players love it, veteran players try to break it, and it has been in the base set literally forever. Providing free card love for all, the Mine has been used in decks ranging from Prison ([Icy Manipulator](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator)/[Winter Orb](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) lock) to [Orim's Chant/lifegain](/en/articles/deconstructing-famous-decks/2002/05-06-deconstructing-green-white-prison). Mark Justice used [Howling Mine](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) as a centerpiece in his [Stormbind](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbind) deck to make the top eight of the first Pro Tour.
 
 ### 31\. Horn of Greed
 
@@ -276,7 +276,7 @@ If any one card in **Magic** is the poster-child for card drawing, it is [Howlin
 
 (Ext, S)
 
-The engine in the now-famous [TurboLand deck](https://web.archive.org/web/20030321000000/http://archive.wizards.com/default.asp?x=sideboard/events/gpno03), [Horn of Greed](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed) returns your one card investment in land into a one card return. Combined with [Exploration](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) or [Fastbond](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond), the Horn quickly becomes an engine from which you can draw three, four, five, or more cards a turn, at no cost.
+The engine in the now-famous [TurboLand deck](/en/articles/event-coverage/2003/01-04-live-coverage-of-2003-grand-prix-new-orleans), [Horn of Greed](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horn+of+Greed) returns your one card investment in land into a one card return. Combined with [Exploration](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exploration) or [Fastbond](https://web.archive.org/web/20030321000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fastbond), the Horn quickly becomes an engine from which you can draw three, four, five, or more cards a turn, at no cost.
 
 ### 30\. Gaea's Blessing
 
@@ -350,7 +350,7 @@ The highest placing true cantrip on the list, [Wall of Blossoms](https://web.arc
 
 (Ext, S, Block)
 
-A mainstay of [“The Rock”](https://web.archive.org/web/20030321000000/http://archive.wizards.com/default.asp?x=sideboard/strategy/20021213a) (a black-green deck that thrives off of card-advantage creatures), the Elder potentially nets you a four for one advantage: it can block and kill a creature, then sacrifice to draw a card plus two lands. Not bad for a three mana body!
+A mainstay of [“The Rock”](/en/articles/event-coverage/2002/12-13-white-weenie-and-the-rock) (a black-green deck that thrives off of card-advantage creatures), the Elder potentially nets you a four for one advantage: it can block and kill a creature, then sacrifice to draw a card plus two lands. Not bad for a three mana body!
 
 ### 21\. Whispers of the Muse
 

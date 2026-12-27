@@ -99,7 +99,7 @@ Since leonin are pretty much straight-ahead "cat people," they'll probably stick
 ### 9/24/08
 
 > Dear Doug Beyer,  
->  Regarding your article "[Alive and Unwell](https://web.archive.org/web/20081217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/stf/5)":  
+>  Regarding your article "[Alive and Unwell](/en/articles/savortheflavor/2008/09-24-alive-and-unwell)":  
 >  Why is Sedris a Zombie Warrior and not a Lich? Zombie as a creature type works for him, and I realize that there is no Lich creature type (yet), but I think Sedris would make more sense as a Lich. Why was he not made a Lich? And while I'm here, why is Lich not a creature type?
 > 
 > btw I love your column)  

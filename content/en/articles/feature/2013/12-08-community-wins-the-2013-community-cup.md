@@ -52,20 +52,20 @@ archive_source:
   sha256: bfab3cf09ef32654218a48ccfaa4a17728ef20a4a56bcfe29281d092aea32d60
 render_recovery: []
 ---
-This past weekend, the Community Team sought sweet revenge in the 2013 Community Cup, and they claimed it from the reigning Wizards Team, beating them with a score of 233 to 201 and claiming the 2013 Erik "Hamtastic" Friborg Memorial Trophy ([learn more about Erik "Hamtastic" Friborg](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/04062011e)).
+This past weekend, the Community Team sought sweet revenge in the 2013 Community Cup, and they claimed it from the reigning Wizards Team, beating them with a score of 233 to 201 and claiming the 2013 Erik "Hamtastic" Friborg Memorial Trophy ([learn more about Erik "Hamtastic" Friborg](/en/articles/feature/2011/04-06-goodbye)).
 
 <table><tbody><tr><td>&#10;			<p><strong>The Community Team</strong></p>&#10;			</td>&#10;			<td>&#10;			<p><strong>The Wizards Team</strong></p>&#10;			</td>&#10;		</tr><tr><td>Tom Delia<br>&#10;			Melissa DeTora<br>&#10;			Reid Duke<br>&#10;			Kenji Egashira<br>&#10;			Michael Jacob<br>&#10;			Keya Saleh<br>&#10;			Jan van der Vegt<br>&#10;			Matthew Watkins</td>&#10;			<td>Brian Clinton<br>&#10;			Aaron Forsythe<br>&#10;			Sean Gibbons<br>&#10;			Dave Humpherys<br>&#10;			Alexis Janson<br>&#10;			Ryan Spain<br>&#10;			Sam Stoddard<br>&#10;			Mike Turian<br>&#10;			Worth Wollpert</td>&#10;		</tr></tbody></table>
 
 The formats for the Community Cup included:
 
-*   Modern Masters Draft ([view the decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/modernmastersdecklists) and the [results](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/modernmastersres))
-*   [Wacky Draft](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftrules) ([view the decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftdecklists) and the [results](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/wackydraftres))
-*   ["Ironroot Chef" Constructed](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootchef) ([view the decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootdecklists) and the [results](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootres))
-*   Cube Draft ([view the decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/cubedecklists) and the [results](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/cuberes))
+*   Modern Masters Draft ([view the decklists](/en/events/2013/mtgoccup13/modern-masters-decklists) and the [results](/en/events/2013/mtgoccup13/modern-masters-results))
+*   [Wacky Draft](/en/events/2013/mtgoccup13/wacky-draft-rules-and-restrictions) ([view the decklists](/en/events/2013/mtgoccup13/wacky-draft-decklists) and the [results](/en/events/2013/mtgoccup13/wacky-draft-results))
+*   ["Ironroot Chef" Constructed](/en/events/2013/mtgoccup13/ironroot-chef-rules-and-judging) ([view the decklists](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootdecklists) and the [results](/en/events/2013/mtgoccup13/ironroot-chef-results))
+*   Cube Draft ([view the decklists](/en/events/2013/mtgoccup13/cube-draft-decklists) and the [results](/en/events/2013/mtgoccup13/cube-draft-results))
 
  
 
-There's [more Community Cup 2013 coverage](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/welcome) over on the Daily MTG.
+There's [more Community Cup 2013 coverage](/en/events/2013/mtgoccup13/2013-magic-online-community-cup) over on the Daily MTG.
 
 ![](https://i.ormos.uk/cb/7e/cb7e7ac1bd15e6291ddebc6f0047609a0934e0a20377e03fb240b4b1e161d12f.jpg)
 
@@ -125,4 +125,4 @@ Starting September 4 and until October 2, all Qualifier Points earned go towards
 ![](https://i.ormos.uk/e6/53/e653dbe5704fa3c07daf4a519b9d0b9fa4c88b71b5d20083de0802487a759608.png)It's almost here! *Duel Decks: Heroes vs. Monsters* offers a glimpse into our upcoming new setting of Theros, a **Magic** view of the tropes and concepts of Greek mythology.  
   
 
-Get the [scoop on the new Duel Decks](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261) coming out Friday, September 6, 2013.
+Get the [scoop on the new Duel Decks](/en/articles/feature/2013/08-19-heroes-vs-monsters) coming out Friday, September 6, 2013.

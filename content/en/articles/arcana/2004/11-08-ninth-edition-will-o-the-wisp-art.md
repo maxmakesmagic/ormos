@@ -61,7 +61,7 @@ archive_source:
   sha256: 405379ad00df785d14e04f7793e40a78eee8ab82bae20ff8a11ea4b31d94af12
 render_recovery: []
 ---
-Today we reveal the finished piece for the last sketch on which you voted during the [Selecting *Ninth Edition*](https://web.archive.org/web/20041108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) promotion. You selected Rob Alexander's sketch for [Will-o'-the-Wisp](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will-o%27-the-Wisp) in *Ninth*.
+Today we reveal the finished piece for the last sketch on which you voted during the [Selecting *Ninth Edition*](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) promotion. You selected Rob Alexander's sketch for [Will-o'-the-Wisp](https://web.archive.org/web/20041108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Will-o%27-the-Wisp) in *Ninth*.
 
 First, a look back at that sketch:
 

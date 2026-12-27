@@ -63,12 +63,12 @@ render_recovery: []
 ---
 Come join Wizards of the Coast as we kick off our 2002-2003 Pro Tour Season in Boston, MA! This information will help you to prepare now to attend in September. Pro Tour–Boston will be held September 27-29, 2002.
 
-*   **[Invitation List](https://web.archive.org/web/20020729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/invites)**
-*   **[How to Qualify](https://web.archive.org/web/20020729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/qualifiers)**
+*   **[Invitation List](/en/events/2002/boston02/2002-pro-tourboston-invitation-list)**
+*   **[How to Qualify](/en/events/2002/boston02/2002-pro-tourboston-qualifiers-3)**
 *   **[Tournament Location](#location)**
 *   **[Hotel information](#hotel)**
 *   **[Format](#format)**
-*   **[Information Packet](https://web.archive.org/web/20020729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston02/infopacket)**
+*   **[Information Packet](/en/events/2002/boston02/2002-pro-tourboston-information-packet)**
 *   **[Prize Payout](#prize)**
 *   **[Artists](#artists)**
 *   **[Ancillary Events](#sides)**

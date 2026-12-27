@@ -83,7 +83,7 @@ First, I'll start off with the developers on this team. It is customary to have 
 
 ![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_main.jpg)
 
-**Shawn Main:** It's important that the development team have both a designer on it (to help design cards and carry over design's philosophy) as well as a member of the design team who can explain the team's decisions and make sure the set is keeping those intact. In this case, Shawn Main played both roles. Shawn, who came to work at Wizards from the [Great Designer Search 2](https://web.archive.org/web/20140912000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/133), led the design of *Conspiracy*.
+**Shawn Main:** It's important that the development team have both a designer on it (to help design cards and carry over design's philosophy) as well as a member of the design team who can explain the team's decisions and make sure the set is keeping those intact. In this case, Shawn Main played both roles. Shawn, who came to work at Wizards from the [Great Designer Search 2](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2), led the design of *Conspiracy*.
 
 ![](http://media.wizards.com/images/magic/daily/ld/2014/askl67dfue_beyer.jpg)
 

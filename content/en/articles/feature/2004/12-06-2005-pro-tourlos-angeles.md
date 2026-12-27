@@ -65,7 +65,7 @@ render_recovery: []
 
 Come join Wizards of the Coast for our next Pro Tour stop in Los Angeles, CA. This information will help you to prepare now to attend in October. Pro Tour Los Angeles will be held October 28-30, 2005.
 
-*   [Where and How to Qualify](https://web.archive.org/web/20041206000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/la05/qualifiers)
+*   [Where and How to Qualify](/en/events/2005/la05/pro-tour-tm-los-angeles-05-qualifiers)
 *   [Tournament Location](#location)
 *   [Hall Hours](#hours)
 *   [Player Hotel Information](#hotel)

@@ -77,7 +77,7 @@ archive_source:
   sha256: 403c297743455bc1e43bd3a883ddbe748bbe4864a6f20919b59fda4d0c1c58bb
 render_recovery: []
 ---
-With *9th Edition* now live on ***Magic** Online* and the release events completed it's time to take a look at the set with limited formats in mind. I'm sure you all had a chance to read [Matt Vienneau's feature article](https://web.archive.org/web/20050906000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/281) on the set a couple of weeks back but I can't really consider myself the Limited column on the site without giving my own input as well. Also, I'll probably be doing at least one *Ninth Edition* complete draft walkthrough, so it's important to have this article so you know where I'm coming from. 
+With *9th Edition* now live on ***Magic** Online* and the release events completed it's time to take a look at the set with limited formats in mind. I'm sure you all had a chance to read [Matt Vienneau's feature article](/en/articles/feature/2005/08-22-early-thoughts-on-ninth-edition) on the set a couple of weeks back but I can't really consider myself the Limited column on the site without giving my own input as well. Also, I'll probably be doing at least one *Ninth Edition* complete draft walkthrough, so it's important to have this article so you know where I'm coming from. 
 
 The draft queues are up on ***Magic** Online* and there are plenty of leagues available too if sealed deck play is your thing. Most of my comments will be about the format in general and you can apply them to both sealed and draft equally. 
 

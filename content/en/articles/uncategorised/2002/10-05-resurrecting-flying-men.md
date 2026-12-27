@@ -69,7 +69,7 @@ In addition to [Suntail Hawk](https://web.archive.org/web/20021005000000/http://
 
 This week’s article includes a special bonus poll -- two opportunities to tell R&D that we’re off our rocker. What do you think?
 
-Meanwhile, here are the results of [last week’s poll](https://web.archive.org/web/20021005000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb18):
+Meanwhile, here are the results of [last week’s poll](/en/articles/latestdevelopments/2002/05-03-wishing-made-easy):
 
 <table><tbody><tr><td colspan="3">Which Wish do you want to play with?</td>&#10;		</tr><tr><td>Golden</td>&#10;			<td>365</td>&#10;			<td>8%</td>&#10;		</tr><tr><td>Cunning</td>&#10;			<td>1036</td>&#10;			<td>22%</td>&#10;		</tr><tr><td>Death</td>&#10;			<td>597</td>&#10;			<td>13%</td>&#10;		</tr><tr><td>Burning</td>&#10;			<td>564</td>&#10;			<td>12%</td>&#10;		</tr><tr><td>Living</td>&#10;			<td>1609</td>&#10;			<td>35%</td>&#10;		</tr><tr><td>None</td>&#10;			<td>479</td>&#10;			<td>10%</td>&#10;		</tr><tr><td><b>Total</b></td>&#10;			<td><b>4650</b></td>&#10;			<td><b>100%</b></td>&#10;		</tr></tbody></table>
 

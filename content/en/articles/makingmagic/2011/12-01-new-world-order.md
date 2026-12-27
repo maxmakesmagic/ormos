@@ -76,7 +76,7 @@ render_recovery:
   - email
   occurrences: 1
 ---
-For those planning to hear me talk about flashback, you're going to have to wait a week. My teaser last week accidentally talked about the next theme week that doesn't happen until seven days from now. That means I have this week free to talk about anything I want. Luckily, Ethan provided me with a topic in [his feature article](https://web.archive.org/web/20111201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/171) last week when he broached an issue that I've been meaning to talk about for quite some time. So as long as I have a free week, let's talk about something R&D has been up to for over three years (and the work leading up to it for three more), a little something we call New World Order.
+For those planning to hear me talk about flashback, you're going to have to wait a week. My teaser last week accidentally talked about the next theme week that doesn't happen until seven days from now. That means I have this week free to talk about anything I want. Luckily, Ethan provided me with a topic in [his feature article](/en/articles/feature/2011/11-28-the-secrets-of-magic-r-d) last week when he broached an issue that I've been meaning to talk about for quite some time. So as long as I have a free week, let's talk about something R&D has been up to for over three years (and the work leading up to it for three more), a little something we call New World Order.
 
 Today's column will introduce you to a big problem we had to solve, the solution that problem led to, and the realization that our solution not only solved our problem but made the game better overall. There's a lot to cover, so let's get started.
 
@@ -158,7 +158,7 @@ New World Order required a radically different way of looking at *Magic* expansi
 
 ![](https://i.ormos.uk/d0/ff/d0ff3921675f41aa4d3bbcbb1f4236b7c8f7571905e0f474fbdafdec870b4de9.jpg)
 
-To understand what was going on let's jump away from *Magic* design to design in general. Last year I wrote a two-part article talking about the Ten Principles of Design by a famous industrial designer named Dieter Rams ([Part 1](https://web.archive.org/web/20111201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/89), [Part 2](https://web.archive.org/web/20111201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/91)). Principle Number 10 was "Good design is as little design as possible."
+To understand what was going on let's jump away from *Magic* design to design in general. Last year I wrote a two-part article talking about the Ten Principles of Design by a famous industrial designer named Dieter Rams ([Part 1](/en/articles/makingmagic/2010/05-03-the-ten-principles-for-good-design-part-1), [Part 2](/en/articles/makingmagic/2010/05-17-the-ten-principles-for-good-design-part-2)). Principle Number 10 was "Good design is as little design as possible."
 
 The role of a designer is to only use what you absolutely have to. If a creation can exist without something, a good designer will take it away. For game design, this means that you want to only leave in the game what is necessary for the game to function. When we boiled down our commons to their bare essence, what we found was that we had made a cleaner game. Instead of focusing on lots of tiny elements that gave you little incremental advantages, you were able to focus on the key things that mattered.
 

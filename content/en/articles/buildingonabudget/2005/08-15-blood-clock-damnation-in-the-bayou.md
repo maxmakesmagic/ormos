@@ -334,7 +334,7 @@ Now, let's see. What color is good at accelerating mana in Kamigawa Block Constr
 
 This is a “typical” mana-acceleration suite for a KBC (Kamigawa Block Constructed) deck running Forests. The difference between how it usually works in most decks and how it works in mine is that right now I'm not worrying at all about other Green cards. That is, my deck is going to still be mostly-Black, with Green added for the sole purpose of accelerating my mana. This decision may seem a bit artificial since you might think other Green cards should go in the deck, but right now I'm only adding cards that specifically solve my deck's problems. Those problems are speed and mana. Elder and Reach are my solution.
 
-Anyway, I've said enough about these cards in my [Kamigawa Commons Review](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm99). It sort of stinks that [Sakura-Tribe Elder](https://web.archive.org/web/20050815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) isn't a Spirit until I remember what a phenomenal tool he is in decks of every kind.
+Anyway, I've said enough about these cards in my [Kamigawa Commons Review](/en/articles/buildingonabudget/2005/05-09-interlude-kamigawas-commons-review). It sort of stinks that [Sakura-Tribe Elder](https://web.archive.org/web/20050815000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) isn't a Spirit until I remember what a phenomenal tool he is in decks of every kind.
 
 Now, what eight cards to drop for my new color?
 

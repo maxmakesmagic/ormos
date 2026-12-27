@@ -135,7 +135,7 @@ As for BDM, Old Man Winter decided to take up residence in Brian's lungs, knocki
 
 "A lung problem plus a 15-hour flight to during flu season plus a week in Southeast Asia...isn't that the first chapter of *The Stand*?" wondered BDM. So rather than accidentally trigger a worldwide health crisis (certainly to involve plague-spitting zombies, if BDM has any say in it), Brian's spending the week recovering at home.
 
-But don't worry -- the Tournament Center videos and webcast will go on. Picking up the torch for Randy and BDM are Rich Hagon and Bill Stark, along with a cast of thousands (well, maybe dozens) behind the scenes. [Sunday's Top 8 webcast begins at 9:45 p.m. ET Saturday](https://web.archive.org/web/20080207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home), perfect for your evening entertainment. Wondering when that is in your neighborhood? Here's a quick conversion guide:
+But don't worry -- the Tournament Center videos and webcast will go on. Picking up the torch for Randy and BDM are Rich Hagon and Bill Stark, along with a cast of thousands (well, maybe dozens) behind the scenes. [Sunday's Top 8 webcast begins at 9:45 p.m. ET Saturday](/en/events/2004/webcast/magic-the-gathering-webcast-schedule), perfect for your evening entertainment. Wondering when that is in your neighborhood? Here's a quick conversion guide:
 
 *   Los Angeles: 6:45 p.m Saturday
 

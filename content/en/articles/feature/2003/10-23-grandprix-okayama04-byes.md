@@ -66,7 +66,7 @@ Byes are based on the following criteria:
 <table><tbody><tr><td><b># of Byes</b></td><td><b>Minimum Rating</b></td><td><b>Minimum Pro Points</b></td>&#10;				</tr><tr><td>3</td><td>1950</td><td>28</td>&#10;				</tr><tr><td>2</td><td>1850</td><td>14</td>&#10;				</tr><tr><td>1</td><td>1750</td><td>7</td>&#10;				</tr></tbody></table>
 
 Rating used: Constructed, October 22, 2003  
- Pro Point Standings Used: [2003 Pro Tour Boston](https://web.archive.org/web/20031023000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/0304)
+ Pro Point Standings Used: [2003 Pro Tour Boston](/en/articles/event-coverage/undated/2003-2004-pro-tour-standings)
 
 To find the number of byes you have for Grand Prix-Okayama, go to the appropriate list below (sorted by last name):
 

@@ -79,7 +79,7 @@ render_recovery: []
 ---
 Hello!
 
-I hope you have enjoyed the past three weeks of previews. We have seen some great cards, from the [ridiculously huge](https://web.archive.org/web/20080926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/5) to [beautiful angels](https://web.archive.org/web/20080926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/3) and [powerful Planeswalkers](https://web.archive.org/web/20080926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/3).
+I hope you have enjoyed the past three weeks of previews. We have seen some great cards, from the [ridiculously huge](/en/articles/seriousfun/2008/09-23-building-a-better-overrun) to [beautiful angels](/en/articles/makingmagic/2008/09-08-between-a-rock-and-a-shard-place) and [powerful Planeswalkers](/en/articles/feature/2008/09-09-alara-a-world-broken).
 
 The Prerelease events are just one day away! I remember my first Prerelease like it was yesterday. I'll quote myself from the Prerelease page: "I can never wait to rip open my first packs of the newest set at a Prerelease. It's Opening Day for **Magic**! What could be more fun than that?" Even better, everyone who goes to this week's Prerelease will be getting a foil alternate-art Ajani Vengeant. Sweet.
 
@@ -115,7 +115,7 @@ One of our very first cards was a creature that cost ![Red mana](/assets/mana/re
 
 ### There Can Be Only One
 
-The cards we created fell into two camps; one was power matters. One of the first cards created over a year ago was the [Spearbreaker Behemoth](https://web.archive.org/web/20080926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/4). Spearbreaker Behemoth started with a static ability that gave all your 5+ power creatures indestructible. Later it was changed to its current version when we delved deeper into the rules implications. For a short while, Spearbreaker Behemoth was in white as a 4-power creature. Mark Rosewater wouldn't stand for that, though, and the Spearbreaker Behemoth went back to green.
+The cards we created fell into two camps; one was power matters. One of the first cards created over a year ago was the [Spearbreaker Behemoth](/en/articles/seriousfun/2008/09-16-where-ancients-tread). Spearbreaker Behemoth started with a static ability that gave all your 5+ power creatures indestructible. Later it was changed to its current version when we delved deeper into the rules implications. For a short while, Spearbreaker Behemoth was in white as a 4-power creature. Mark Rosewater wouldn't stand for that, though, and the Spearbreaker Behemoth went back to green.
 
 The other camp of cards were "mana matters" cards, like today's preview card Manaplasm. From the name alone, you can deduce that Manaplasm cares about mana. I've kept you in suspense long enough. May I present Manaplasm!
 

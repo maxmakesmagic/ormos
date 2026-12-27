@@ -255,4 +255,4 @@ Yukuhiro animated Gideon again, then cast and equipped [Sword of Body and Mind](
 </div>
 </section>
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-11-round-14-hawkward"><b>Previous Round</b></a></td>&#10;					<td><a href="https://web.archive.org/web/20110211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/fm16"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/2011/02-11-round-14-hawkward"><b>Previous Round</b></a></td>&#10;					<td><a href="/en/events/2011/ptpar11/round-16-i-need-a-hero"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>

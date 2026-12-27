@@ -62,7 +62,7 @@ render_recovery: []
 *   [Latin America](https://web.archive.org/web/20061220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/planarchaos-latinamerica)
 *   [Italy](https://web.archive.org/web/20061220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/prerelease/planarchaos-italy)
 *   [Europe](https://web.archive.org/web/20061220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-eu)
-*   [United Kingdom and Ireland](https://web.archive.org/web/20061220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-uk)
+*   [United Kingdom and Ireland](/en/events/2008/prereleases-uk/eventide-pre-release-event-locations)
 *   [Australia and New Zealand](/en/articles/feature/2007/01-12-planar-chaos-worldwide-prerelease-locations)
 
 ### When

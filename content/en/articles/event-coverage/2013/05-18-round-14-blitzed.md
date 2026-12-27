@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Patrick Chapin (Bant Control) vs. Gabriel Nassif (Bant Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm13)
+[Patrick Chapin (Bant Control) vs. Gabriel Nassif (Bant Control)](/en/events/2013/ptdgm13/round-13-plasms-and-plans-captured)
 
 ## Reid Duke (Bant Control) vs. Josh Utter-Leyton (Boros Blitz)
 
-[Brian Kibler (Junk Aggro) vs. Makihito Mihara (Esper Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm15)
+[Brian Kibler (Junk Aggro) vs. Makihito Mihara (Esper Control)](/en/events/2013/ptdgm13/round-15-crawling-past-the-finish-line)
 
 * * *
 

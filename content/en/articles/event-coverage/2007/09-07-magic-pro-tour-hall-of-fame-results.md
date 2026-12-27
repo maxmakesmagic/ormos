@@ -44,7 +44,7 @@ archive_source:
   sha256: ce545c6f0df1ec3bf9b82d279c3ccbe8d87987fe4c3fbfdeb62b5c75f433e8a1
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the results from the Selection Committee and Players Committee for the 2007 Hall of Fame class. Voters were asked to vote for up to five candidates, and the top five earned spots in the Hall.
 

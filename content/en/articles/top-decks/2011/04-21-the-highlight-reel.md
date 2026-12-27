@@ -93,7 +93,7 @@ So... [Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https
 
   
 
-At the time of this writing I had access to deck lists from nine of the twenty-one National Qualifier Top 8s, but we are tracking at 168 of a possible 288 Jaces. So the best card in the format is still present in more than half the decks in the [National Qualifiers Top 8s](https://web.archive.org/web/20110421000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/natqual11/welcome), but quite a bit shy of the 32/32 that we saw in the Top 8 of the recent [Grand Prix Dallas-Fort Worth](https://web.archive.org/web/20110421000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdal11/welcome).
+At the time of this writing I had access to deck lists from nine of the twenty-one National Qualifier Top 8s, but we are tracking at 168 of a possible 288 Jaces. So the best card in the format is still present in more than half the decks in the [National Qualifiers Top 8s](https://web.archive.org/web/20110421000000/https://magic.wizards.com/Magic/Magazine/Events.aspx?x=mtg/daily/eventcoverage/natqual11/welcome), but quite a bit shy of the 32/32 that we saw in the Top 8 of the recent [Grand Prix Dallas-Fort Worth](/en/events/2011/gpdal11/shiels-stands-alone-in-dallas).
 
 Of the Top 8s that I *do* (again, at the time of this writing) have access to, this is how the National Qualifiers various shook out:
 
@@ -115,7 +115,7 @@ Previously the conversation was all around [Primeval Titan](https://web.archive.
 
 It benefits from having not only the best card in the format—[Jace, the Mind Sculptor](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)—but also an intersection of the *two* best creatures in the format, [Stoneforge Mystic](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Squadron Hawk](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk), all under the same roof. [Squadron Hawk](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) was available during the Caw-Go era (but no one was complaining about the deck back then); it was the appearance of [Sword of Feast and Famine](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine) that elevated [Stoneforge Mystic](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)'s game (and gave [Squadron Hawk](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) the path to realize its place in the Standard pantheon) that granted this deck in particular the seemingly unassailable title of best of breed.
 
-We have been talking about Caw-Blade seemingly since its first appearance at [Pro Tour Paris](https://web.archive.org/web/20110421000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome) (where it, of course, won in the hands of Ben Stark)... yet the deck continues to evolve, improve, and reward highly skilled pilots.
+We have been talking about Caw-Blade seemingly since its first appearance at [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris) (where it, of course, won in the hands of Ben Stark)... yet the deck continues to evolve, improve, and reward highly skilled pilots.
 
 Know Your Enemy
 
@@ -641,7 +641,7 @@ Of course my favorite Top 8 competitor was Virginia's Lukasz Hall:
 
   
 
-Hall ran the Green-Blue [Genesis Wave](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) deck, largely as described in my friend Brian David-Marshall's [column](https://web.archive.org/web/20110421000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/133) after the StarCityGames.com Open Series event in Edison, New Jersey.
+Hall ran the Green-Blue [Genesis Wave](https://web.archive.org/web/20110421000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) deck, largely as described in my friend Brian David-Marshall's [column](/en/articles/theweekthatwas/2011/03-11-doing-the-wave-at-the-edison-open) after the StarCityGames.com Open Series event in Edison, New Jersey.
 
 ![](http://media.wizards.com/images/magic/daily/td/td139_wave.jpg)  
 
@@ -836,4 +836,4 @@ I am sure that by the time you see this article, there will be tons of Top 8 dec
 Up next: Top Decks comes to *New Phyrexia*!
 
   
-[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](https://web.archive.org/web/20110421000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062011d)
+[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](/en/articles/magiconline/2011/04-07-magic-online-urzas-destiny-release-event-news)

@@ -629,4 +629,4 @@ Game 3: This game was a bit one-sided as well. [Dreamscape Artist](https://web.a
 
 ### The Finals
 
-Whew! What an epic final matchup. The scrappy writer versus future hall of famer Michael Turian. How did the grand tourney end up? Click [here](https://web.archive.org/web/20070306000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/nw44b) to see.
+Whew! What an epic final matchup. The scrappy writer versus future hall of famer Michael Turian. How did the grand tourney end up? Click [here](/en/articles/limitedinformation/2007/03-06-full-circle) to see.

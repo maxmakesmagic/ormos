@@ -102,7 +102,7 @@ In game two, bobbie1706 started off strong with plays on turns two through five.
 
 Check out [how the Limited match-ups played out](https://web.archive.org/web/20140127000000/http://archive.wizards.com/Magic/Digital/MagicOnlineTourn.aspx?x=mtg/digital/magiconline/tourn/6654004) from quarterfinals to the finals, and [bobbie1706's winning decklist](#limited). 
 
-Who will claim the titles in the **Magic Online** *Born of the Gods* Championships? One could be you! Hone your skills during the [**Magic Online** *Born of the Gods* Prerelease and Release Events](https://web.archive.org/web/20140127000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/01132014), which begin February 14. Then, challenge your fellow players in the *Born of the Gods* Championship to take your place in the pantheon of champions! 
+Who will claim the titles in the **Magic Online** *Born of the Gods* Championships? One could be you! Hone your skills during the [**Magic Online** *Born of the Gods* Prerelease and Release Events](/en/articles/magiconline/2014/02-10-magic-online-born-of-the-gods-prerelease-and-release-events), which begin February 14. Then, challenge your fellow players in the *Born of the Gods* Championship to take your place in the pantheon of champions! 
 
 <table><tbody><tr><td><img src="http://archive.wizards.com/mtg/images/digital/magiconline/logo_text_bng.png"><br>Championship Dates</td></tr><tr><td><ul><li>Standard Preliminaries: April 9 - 15</li><li>Standard Finals: April 19</li><li>Limited Preliminaries: April 16 - 22</li><li>Limited Finals: April 27</li></ul></td></tr></tbody></table>
 

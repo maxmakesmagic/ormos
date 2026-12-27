@@ -85,7 +85,7 @@ archive_source:
   sha256: 95696e2d36d3b6394d31d25b7ee464b0bba66c6f8ab36091320adaf9426d9fb2
 render_recovery: []
 ---
-Lastweek, after a lengthy delay (one last time – sorry), we posted the latest vote for “[You Make the Card 2.](https://web.archive.org/web/20030630000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/105)” In it, we offered ten options for the mechanic for the non-creature artifact. In my column today, I was going to explore the “You Make the Card 2” selection process and examine a number of the cards that just barely missed the cut.
+Lastweek, after a lengthy delay (one last time – sorry), we posted the latest vote for “[You Make the Card 2.](/en/articles/selecting8e/2002/11-15-selecting-eighth-edition-3)” In it, we offered ten options for the mechanic for the non-creature artifact. In my column today, I was going to explore the “You Make the Card 2” selection process and examine a number of the cards that just barely missed the cut.
 
 ### When It Rains, It Pours
 

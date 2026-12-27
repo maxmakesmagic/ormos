@@ -56,7 +56,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gatecrash*](https://web.archive.org/web/20130304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome) and [Grand Prix Quebec City](https://web.archive.org/web/20130304000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpque13/welcome). Both events featured high-level play and excitement, to boot. Still, all I want to do when I get home is draft. 
+I am just getting home after two awesome weeks in Canada covering [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) and [Grand Prix Quebec City](/en/events/2013/gpque13/turn-three-take-fourteen-christiansen-mauls-quebec-city). Both events featured high-level play and excitement, to boot. Still, all I want to do when I get home is draft. 
 
 One might assume I'd want a break from **Magic** after such a trip. The fact is, talking about **Magic** constantly—but not actually playing—charges the draft batteries for when I get home. 
 

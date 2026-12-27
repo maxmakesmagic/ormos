@@ -110,7 +110,7 @@ What's really awesome about this particular poll is that after a day or so, long
 
 Today, we're playing both good and evil. I hope you're ready. 
 
-(And before we get too far, I just want to gently remind everyone that when I build Commander decks I build them from whatever I have in my [Commander Box](https://web.archive.org/web/20120515000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/168). Not every card and combination will be available, so if "something obvious" is missing please let me know—you could help me add the next neat thing to my collection!)
+(And before we get too far, I just want to gently remind everyone that when I build Commander decks I build them from whatever I have in my [Commander Box](/en/articles/seriousfun/2011/11-08-boxing-day). Not every card and combination will be available, so if "something obvious" is missing please let me know—you could help me add the next neat thing to my collection!)
 
 Hell Hath No Fury Like an Angel Scorned
 
@@ -504,4 +504,4 @@ Join us next week when we begin chasing the planes again. See you then!
 * * *
 
   
-![](https://i.ormos.uk/6a/b0/6ab02ff6565e7940a665f75e6ca73a1b5227f09967e0a0b2f4a7e3ab681d6c27.jpg)![](https://i.ormos.uk/65/13/6513ea175a16dbc178462e2ca4463ffe75ea819274c685b3e8df10ca80794a8c.jpg)[![](https://i.ormos.uk/c8/a7/c8a7464c686752bf0edc78794edc7376c1bc6f27702f008518b1760f590327a2.jpg)](https://web.archive.org/web/20120515000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/welcome)
+![](https://i.ormos.uk/6a/b0/6ab02ff6565e7940a665f75e6ca73a1b5227f09967e0a0b2f4a7e3ab681d6c27.jpg)![](https://i.ormos.uk/65/13/6513ea175a16dbc178462e2ca4463ffe75ea819274c685b3e8df10ca80794a8c.jpg)[![](https://i.ormos.uk/c8/a7/c8a7464c686752bf0edc78794edc7376c1bc6f27702f008518b1760f590327a2.jpg)](/en/events/2012/ptavr12/angels-carry-hayne-to-miraculous-victory)

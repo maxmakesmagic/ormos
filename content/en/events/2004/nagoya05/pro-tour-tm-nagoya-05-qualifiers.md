@@ -53,14 +53,14 @@ archive_source:
   sha256: ae6fb5622d839c70d45f1e9e9eb4f762dd9e29d9c51a3341f5e2fc816df1b889
 render_recovery: []
 ---
- **[Last Chance Qualifier](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-lcq)**  
- **[North America Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-na)**  
+ **[Last Chance Qualifier](/en/events/2004/nagoya05/pro-tournagoya-05-qualifiers-3)**  
+ **[North America Qualifiers](/en/events/2004/nagoya05/pro-tournagoya-05-qualifiers-2)**  
  **[Japan Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-ja)**  
  **[Asia Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-asia)**  
- **[Australia/New Zealand Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-aunz)**  
+ **[Australia/New Zealand Qualifiers](/en/events/2004/nagoya05/pro-tournagoya-05-qualifiers-4)**  
  **[Latin America Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-la)**  
  **[France Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-fr)**  
- **[UK & Ireland Qualifiers](https://web.archive.org/web/20090603132946/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/nagoya05/qualifiers-uk)**  
+ **[UK & Ireland Qualifiers](/en/events/2004/nagoya05/pro-tournagoya-05-qualifiers)**  
  
 
 ### Entry Fee

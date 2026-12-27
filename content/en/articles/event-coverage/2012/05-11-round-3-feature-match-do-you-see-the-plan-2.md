@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Elie Pichon vs. Gabriel Nassif](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
+[Elie Pichon vs. Gabriel Nassif](/en/events/2012/ptavr12/round-2-feature-match-goldnight-or-glory)
 
 ## Sam Black (Geists) vs. Shuhei Nakamura (White-Green Humans)
 
-[Melissa DeTora vs. Florian Pils](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
+[Melissa DeTora vs. Florian Pils](/en/events/2012/ptavr12/round-4-feature-match-going-for-the-gold)
 
 So Sam Black is kind of a legend around Japan. I first found this out at Pro Tour Kuala Lumpur a few years ago when I saw him sitting with a group of Japanese players playing the old Avalon Hill Board Game [Acquire](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acquire). Later, at another Japanese event, I found him huddled in the middle of another group of Japanese players throwing dice for some other board game. Curious, I walked up to another Japanese Pro to ask what was going on. With a massive smile on his face, he beamed to me, "Oh! True Gamer Sam Black!" Apparently, Sam's love of all games was infectious enough to win over every Japanese gamer on the face of the earth, earning him one of the best **Magic** nicknames since The German [Juggernaut](https://web.archive.org/web/20120511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Juggernaut) or The Dragonmaster. Or Turbo-Bob.
 

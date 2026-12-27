@@ -85,7 +85,7 @@ archive_source:
   sha256: 60626b917fe565f4fa4edba8a1c11d579ff173ff889bf45e439771656a98db87
 render_recovery: []
 ---
-*Welcome to … not Solid Gold Week! Today is Memorial Day here in the United States, so the Daily MTG crew is out in the sun enjoying barbecues and picnics, or maybe inside playing games. That means no new Making Magic this week, so here’s last week’s article if you missed it (or really, really liked it). The weekly feature is up as normal, so be sure to check out [Bill Stark’s look at the Seattle **Magic** scene](https://web.archive.org/web/20090518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/40) as we edge closer to [Grand Prix–Seattle/Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information) in Wizards’ own backyard. We’ll be back tomorrow with Limited Information, Serious Fun, and the rest of your regular Tuesday fix.*
+*Welcome to … not Solid Gold Week! Today is Memorial Day here in the United States, so the Daily MTG crew is out in the sun enjoying barbecues and picnics, or maybe inside playing games. That means no new Making Magic this week, so here’s last week’s article if you missed it (or really, really liked it). The weekly feature is up as normal, so be sure to check out [Bill Stark’s look at the Seattle **Magic** scene](/en/articles/feature/2009/05-25-magic-in-the-air) as we edge closer to [Grand Prix–Seattle/Tacoma](/en/articles/feature/2009/04-16-grand-prixseattle-tacoma-event-information) in Wizards’ own backyard. We’ll be back tomorrow with Limited Information, Serious Fun, and the rest of your regular Tuesday fix.*
 
 *Kelly Digges  
  Editor, **magicthegathering.com***

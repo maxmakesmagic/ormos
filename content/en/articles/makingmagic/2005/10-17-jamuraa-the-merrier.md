@@ -161,7 +161,7 @@ After [Crash of Rhinos](https://web.archive.org/web/20051017000000/https://gathe
 
 ![Crimson Hellkite](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crimson+Hellkite)
 
-– I told an amusing story about this card in my column "[Take This Job and Love It](https://web.archive.org/web/20051017000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr44)."
+– I told an amusing story about this card in my column "[Take This Job and Love It](/en/articles/makingmagic/2002/10-28-take-this-job-and-love-it)."
 
 **Daring Apprentice**
 
@@ -265,7 +265,7 @@ The card is an inside joke referring to the meerkat game.
 
 ![Maro](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maro)
 
-– I wrote an entire column on this card. ("[There's Always Two Maro](https://web.archive.org/web/20051017000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr49)") Check it out if you want to know every possible thing there is to know about the card.
+– I wrote an entire column on this card. ("[There's Always Two Maro](/en/articles/makingmagic/2002/12-02-theres-always-two-maro)") Check it out if you want to know every possible thing there is to know about the card.
 
 **Memory Lapse**
 
@@ -329,7 +329,7 @@ This was R&D’s favorite playtest name and led to no end of giggling.
 
 ![Waiting in the Weeds](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waiting+in+the+Weeds)
 
-– I told a funny story about this card in my column "[Squirrel of My Dreams](https://web.archive.org/web/20051017000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr30)."
+– I told a funny story about this card in my column "[Squirrel of My Dreams](/en/articles/makingmagic/2002/07-22-squirrel-of-my-dreams)."
 
 ### It Was Just a Mirage
 

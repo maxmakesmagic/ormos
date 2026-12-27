@@ -79,7 +79,7 @@ Happy Holidays!
 
 Foundations, Part 1: Drafting and Building 
 
-Five years ago, [Quentin Martin stepped down](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/qm40) as the Limited Information columnist, giving the position back to [former writer Noah Weil](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nw45). Noah had written the column for nearly a year prior to that point, and while he was happy to take up the position again for a little while, he knew he wouldn't be able to commit the time that a weekly column required for more than a couple of months. 
+Five years ago, [Quentin Martin stepped down](/en/articles/limitedinformation/2007/12-18-giants-faeries-and-farewells) as the Limited Information columnist, giving the position back to [former writer Noah Weil](/en/articles/limitedinformation/2008/01-08-back-in-black-blue-red). Noah had written the column for nearly a year prior to that point, and while he was happy to take up the position again for a little while, he knew he wouldn't be able to commit the time that a weekly column required for more than a couple of months. 
 
 The fact that Noah was only going to be writing the column for an interim period gave me an opportunity to audition to be the (then) new Limited Information columnist.
 
@@ -89,7 +89,7 @@ For 2008 Steve, the idea of sending in an audition piece was both a terrifying a
 
 Izzet Guildgate | Art by [Noah Bradley](https://web.archive.org/web/20121218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Noah%20Bradley%22%5D)
 
-At first, I didn't want to send in anything, because I knew that if I wasn't selected I would be devastated. But I wanted the role so badly I was willing to set my fears aside just long enough to write and submit an article entitled "[A Guide to Cooperating: How and why to cooperate with your neighbors in Draft.](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/nw55)" 
+At first, I didn't want to send in anything, because I knew that if I wasn't selected I would be devastated. But I wanted the role so badly I was willing to set my fears aside just long enough to write and submit an article entitled "[A Guide to Cooperating: How and why to cooperate with your neighbors in Draft.](/en/articles/limitedinformation/2008/03-18-a-guide-to-cooperating)" 
 
 At the time, I was a college student and, after reading a bunch of books on negotiation, I had become enamored with the idea of cooperation for mutual gain. So I decided to apply the concepts (as I understood them) to the way I approach Limited—ultimately emphasizing these key points:
 
@@ -123,7 +123,7 @@ But before I go, I want to leave you with the foundations on which I've built my
 
 Deck Construction Fundamentals
 
-If you follow these simple rules, you will be able to consistently build competitive decks. Of course, drafting and building great decks will require a lot more care and effort, as mentioned in "[**Magic** 2013 Sealed Deck Fundamentals](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/202) ": 
+If you follow these simple rules, you will be able to consistently build competitive decks. Of course, drafting and building great decks will require a lot more care and effort, as mentioned in "[**Magic** 2013 Sealed Deck Fundamentals](/en/articles/limitedinformation/2012/07-04-magic-2013-sealed-deck-fundamentals) ": 
 
 > **Play exactly forty cards**
 > 
@@ -135,7 +135,7 @@ If you follow these simple rules, you will be able to consistently build competi
 > 
 > Yes, there will be times when you can get away with playing sixteen lands in your deck, but unless your deck is exceptionally fast and almost exclusively full of cheap spells, seventeen to eighteen lands will be the way to go.
 
-...and "[Colorflux](https://web.archive.org/web/20121218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/215)"... 
+...and "[Colorflux](/en/articles/limitedinformation/2012/10-03-colorflux)"... 
 
 > **Stick to two colors, or two colors with a light splash, unless you have an abundance of mana fixing**
 > 
@@ -155,7 +155,7 @@ Barring exceptional circumstances, without a critical density of creatures, you'
 
 Parsing Your Sealed Pool
 
-When I get a new Sealed pool, I go through a lot of different steps. However, I think the first three steps I go through (as outlined in just [my third article for DailyMTG](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ss2)) are by far and away the most important: 
+When I get a new Sealed pool, I go through a lot of different steps. However, I think the first three steps I go through (as outlined in just [my third article for DailyMTG](/en/articles/limitedinformation/2008/04-15-diving-back-into-sealed)) are by far and away the most important: 
 
 > **1) How many cards I'd be OK playing from each of my colors.**
 > 
@@ -177,7 +177,7 @@ When I get a new Sealed pool, I go through a lot of different steps. However, I 
 > 
 > Sometimes, this simple process will practically build my deck for me (especially if my deck is pretty bad or very good). However, the most frequent outcome that I get when using this sorting process is that I will be able to eliminate an entire color and reduce another color to, at most, a splash. This leaves me with an average of 3.5 colors' worth of options to build from. And let me tell you, building a deck from 3.5 colors' worth of options is about nine times easier than trying to build a deck while looking at all of the colors.
 
-When you're building your deck, it's also important to keep in mind—as originally discussed in "[Colorflux](https://web.archive.org/web/20121218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/215)"—that, 
+When you're building your deck, it's also important to keep in mind—as originally discussed in "[Colorflux](/en/articles/limitedinformation/2012/10-03-colorflux)"—that, 
 
 > *Sealed decks are generally slower than Draft decks. Sure, you'll occasionally find a good beatdown deck in Sealed—but for the most part, Sealed Deck games tend to last several turns longer than Booster Draft games in the same format.*
 > 
@@ -199,7 +199,7 @@ So unless you're getting a bomb rare, a new victory condition, or a multi-purpos
 
 Power and Peril: Drafting a Three-to-Five-Color Deck
 
-While many Sealed Deck formats are slow enough to encourage you to splash a third color if it gives you access to more powerful cards, the same can't be said for most draft formats. As originally discussed in "[When to Make a Splash](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/31)": 
+While many Sealed Deck formats are slow enough to encourage you to splash a third color if it gives you access to more powerful cards, the same can't be said for most draft formats. As originally discussed in "[When to Make a Splash](/en/articles/limitedinformation/2009/03-24-when-to-make-a-splash)": 
 
 ![](https://i.ormos.uk/37/38/3738f96d1b060f0867f38fe079b7699929708eea757ea8c0cfd8709fc3862f25.jpg)  
 
@@ -217,7 +217,7 @@ Making the Rest of Your Deck (and the rest of your draft picks) Better
 
 When my friend [Brian David-Marshall](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Brian%20David-Marshall) explained, "Good, cheap spells make the rest of your deck better, whereas expensive spells and splashes place a burden on the rest of your picks and deck in exchange for powerful effects," he completely changed the way I look at Limited. 
 
-While expensive spells tend to be very powerful, unless an expensive spell is going to play a crucial, irreplaceable role for me, I always gravitate toward the cheapest cards early in drafts. As described in "[Making the Rest of Your Deck Better](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/72)": 
+While expensive spells tend to be very powerful, unless an expensive spell is going to play a crucial, irreplaceable role for me, I always gravitate toward the cheapest cards early in drafts. As described in "[Making the Rest of Your Deck Better](/en/articles/limitedinformation/2010/01-05-making-the-rest-of-your-deck-better)": 
 
 > Taking cheap spells early will leave you with a lot of options as the draft progresses. Once you have a bunch of early drops, you are then free to pick up more things you can play quickly, in order to build a very aggressive deck. Or you can pick up some cards for the middle or higher end of your curve to finish out with a fairly typical-looking deck.
 > 
@@ -234,11 +234,11 @@ While expensive spells tend to be very powerful, unless an expensive spell is go
 Making Your Picks Matter
 
 *At the end of the day, you need to be fast and/or powerful to win.*  
- —"[Mana Zoom](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/216)" 
+ —"[Mana Zoom](/en/articles/limitedinformation/2012/10-10-mana-zoom)" 
 
   
 
-And in order to ensure your deck will actually have what it takes to win, you need to be making sure your picks really matter. As I wrote in "[Making Your Picks Matter](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/207)": 
+And in order to ensure your deck will actually have what it takes to win, you need to be making sure your picks really matter. As I wrote in "[Making Your Picks Matter](/en/articles/limitedinformation/2012/08-08-making-your-picks-matter)": 
 
 > When you are drafting a deck, you want to do everything you can to ensure that each card you take could have a noticeable impact on your deck. Sometimes, this means drafting cards you know you probably won't end up playing.
 > 
@@ -248,7 +248,7 @@ And in order to ensure your deck will actually have what it takes to win, you ne
 
 Understand What Your Deck is Actually Capable Of
 
-There's a big difference between drafting a good deck and drafting a collection of abstractly powerful cards. However, just because a card is "good" doesn't mean it's necessarily good in your deck. And if your deck is looking "bad" then it becomes absolutely crucial for you to take steps to draft a deck that can actually win, as originally discussed in "[What's Wrong?](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/186)": 
+There's a big difference between drafting a good deck and drafting a collection of abstractly powerful cards. However, just because a card is "good" doesn't mean it's necessarily good in your deck. And if your deck is looking "bad" then it becomes absolutely crucial for you to take steps to draft a deck that can actually win, as originally discussed in "[What's Wrong?](/en/articles/limitedinformation/2012/03-13-whats-wrong)": 
 
 > When your decks just aren't coming together properly, but you stubbornly draft in the same way you would if everything was going according to plan, you're going to end up with a lot of helpless decks.
 > 
@@ -289,7 +289,7 @@ I know Marshall's going to be great (even if he doesn't yet understand that Judg
 
 But before Marshall takes the reins, I've still got some important things to go over.
 
-[Last week](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/224), I walked you through what I think about when I'm drafting and building my deck. This week, I'm going to go over what I think about when I actually sit down to play. 
+[Last week](/en/articles/limitedinformation/2012/12-05-foundations-part-1-drafting-and-building), I walked you through what I think about when I'm drafting and building my deck. This week, I'm going to go over what I think about when I actually sit down to play. 
 
 Always Have a Plan
 
@@ -304,13 +304,13 @@ Without a plan, you will inevitably get yourself into a lot of trouble (good tac
 Mulligans
 
 >  *When a hand is missing a piece to become functional, you better be in great shape if you draw that piece.*  
->  —From "[Mulling it Over](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/29)."
+>  —From "[Mulling it Over](/en/articles/limitedinformation/2009/03-10-mulling-it-over)."
 
 Games of **Magic** are frequently won and lost before so much as a single spell has been cast. If you keep a bad hand, or you mulligan a hand that actually had a very good chance of paying off for you, your chances of winning can go down by a significant margin. 
 
 It should be easy for you to recognize a really good hand or a really bad hand—but how do you know if an imperfect hand is worth keeping?
 
-As I further explained in "[How Much Better Do You Need It to Get?](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/38)"... 
+As I further explained in "[How Much Better Do You Need It to Get?](/en/articles/limitedinformation/2009/05-12-how-much-better-do-you-need-it-to-get)"... 
 
 > The hardest mulligan hands tend to have five lands and two spells or five spells and two lands. Four-land, three-spell and three-land, four-spell hands are usually keepable unless they have a tragic flaw (the flaw could be no action, missing a key color of mana, not fast enough, etc.). One-land, six-spell hands can be a bit tricky, but they are very rarely worth keeping. And I've never heard of a one-spell, no-spell, or seven-spell hand that I'd consider keeping in Limited.
 
@@ -328,7 +328,7 @@ Always Look to the Future
 
 I've seen players cost themselves countless games because they didn't want to trade a "good card" for an opponent's "bad card"—or because they threw away a (normally ineffective) resource that could have won them the game outright.
 
-Fortunately, this doesn't have to happen to you. As originally mentioned in "[Card Advantage: A Brief Overview](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/174)," as long as you remember that... 
+Fortunately, this doesn't have to happen to you. As originally mentioned in "[Card Advantage: A Brief Overview](/en/articles/limitedinformation/2011/12-20-card-advantage-a-brief-overview)," as long as you remember that... 
 
 > It doesn't matter where a card (or a token) came from; once it is in your hand or on your board, you should treat it with just as much respect as you would give to any other resource.
 
@@ -336,7 +336,7 @@ Fortunately, this doesn't have to happen to you. As originally mentioned in "[Ca
 
 Ask Questions!
 
-About a year into writing this column, I wrote an article called "[Some Questions You Should Be Asking](https://web.archive.org/web/20121218000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/li/45)" that (unsurprisingly) went over the types of questions you should be asking yourself when you're playing a game. 
+About a year into writing this column, I wrote an article called "[Some Questions You Should Be Asking](/en/articles/limitedinformation/2009/06-30-some-questions-you-should-be-asking)" that (unsurprisingly) went over the types of questions you should be asking yourself when you're playing a game. 
 
 I would strongly recommend for you to read the whole article, but for now, let's just take a look at an excerpt:
 
@@ -361,7 +361,7 @@ I would strongly recommend for you to read the whole article, but for now, let's
 
 Playing Around Tricks
 
-When you're deciding how to attack or block, and your opponent has mana untapped and cards in hand, you're going to need to respect the fact that your opponent could have a combat trick or a removal spell in his or her hand. Once you've taken that possibility into account, you can figure out whether or not you actually care. As I originally talked about in "[Sealed Deck Decisions](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/203)"... 
+When you're deciding how to attack or block, and your opponent has mana untapped and cards in hand, you're going to need to respect the fact that your opponent could have a combat trick or a removal spell in his or her hand. Once you've taken that possibility into account, you can figure out whether or not you actually care. As I originally talked about in "[Sealed Deck Decisions](/en/articles/limitedinformation/2012/07-11-sealed-deck-decisions)"... 
 
 > **Does my opponent have a trick? Do I even care?**
 > 
@@ -391,7 +391,7 @@ Figuring Out When to Use Your Removal
 
 Creature-removal spells are a precious commodity when you're playing Limited. If used properly, they're invaluable. If used improperly, however, they can become a burden.
 
-Going back to "[Sealed Deck Decisions](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/203)" again: 
+Going back to "[Sealed Deck Decisions](/en/articles/limitedinformation/2012/07-11-sealed-deck-decisions)" again: 
 
 > So before you cast your removal spell, stop to ask yourself:
 > 
@@ -404,7 +404,7 @@ Defusing Bombs
 
 One of the reasons why it's so important to hold on to your removal spells is because you don't want to lose immediately if your opponent happens to have an exceptionally strong creature in his or her deck.
 
-And if you know for a fact that your opponent has a great card, or worse yet, several great cards, you may need to adjust the way you play in a fairly severe manner. From "[Defusing Bombs](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/47)"... 
+And if you know for a fact that your opponent has a great card, or worse yet, several great cards, you may need to adjust the way you play in a fairly severe manner. From "[Defusing Bombs](/en/articles/limitedinformation/2009/07-14-defusing-bombs)"... 
 
 > **Make it Quick (If Possible)**
 > 
@@ -438,7 +438,7 @@ And if you know for a fact that your opponent has a great card, or worse yet, se
 
 Beware of Fancy Play Syndrome!
 
-Oh, and before I go, I need to remind you about the dangers of "[Fancy Play Syndrome](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/157)!" 
+Oh, and before I go, I need to remind you about the dangers of "[Fancy Play Syndrome](/en/articles/limitedinformation/2011/08-23-fancy-play-syndrome)!" 
 
 > Fancy Play Syndrome occurs when you make plays, draft picks, or deck building decisions that are too complicated for the level of opposition you are facing, or when you come up with overly creative solutions for a problem when a straightforward approach would be far more effective.
 
@@ -456,7 +456,7 @@ Farewell, For Now!
 
 I'll still be doing coverage at events, drafting on **Magic Online** constantly, and tweeting about **Magic** ([@SteveSadin](https://twitter.com/SteveSadin)). So if you want to know what I'm up to, follow me on Twitter. Heck, now that I'm done with the column, maybe I'll even do a draft walkthrough! :) 
 
-And remember: as long as you [have a plan](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/29), constantly [ask yourself (the right kinds of) questions](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/45), and [remain aware of Fancy Play Syndrome](https://web.archive.org/web/20121218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/li/157), you should be able to win (and learn) a lot when you play. 
+And remember: as long as you [have a plan](/en/articles/limitedinformation/2009/03-10-mulling-it-over), constantly [ask yourself (the right kinds of) questions](/en/articles/limitedinformation/2009/06-30-some-questions-you-should-be-asking), and [remain aware of Fancy Play Syndrome](/en/articles/limitedinformation/2011/08-23-fancy-play-syndrome), you should be able to win (and learn) a lot when you play. 
 
 Happy Holidrafts,  
  Steve Sadin

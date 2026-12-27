@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Welcome to the [2008 World Championships](https://web.archive.org/web/20081211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Josh Bennett, Marc Calderaro, and Craig Gibson are combing the halls of Memphis Convention Center for all the inside information.
+Welcome to the [2008 World Championships](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Josh Bennett, Marc Calderaro, and Craig Gibson are combing the halls of Memphis Convention Center for all the inside information.
 
  
 

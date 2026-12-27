@@ -163,7 +163,7 @@ There's still a long way to go until that comes into consideration. Two drafts, 
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](https://web.archive.org/web/20140412000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphi14/day2)
+    [Day 2 Blog](/en/events/2014/gpphi14/grand-prix-philadelphia-coverage-2)
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20140412000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/philadelphia14): Fact Sheet

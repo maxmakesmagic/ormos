@@ -164,7 +164,7 @@ Courtney's Boys
 
     *by Sideboard Staff*
 
-*   [Info](https://web.archive.org/web/20220120170506/http://archive.wizards.com/default.asp?x=protour/masters/venice03facts): Fact Sheet
+*   [Info](/en/events/2002/masters/2003-venice-masters-tournament-format-document): Fact Sheet
 
     *by Sideboard Staff*
 

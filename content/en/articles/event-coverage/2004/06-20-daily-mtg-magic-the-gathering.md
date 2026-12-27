@@ -388,4 +388,4 @@ JSS announcements were being made by Head Judge Jason Ness. Ness was making anno
 
 *   [Archive](https://web.archive.org/web/20040620000000/https://magic.wizards.com/en/articles/archive/event-coverage/2004-06-19): Blog Day 1
 
-*   [Archive](https://web.archive.org/web/20040620000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat04/blog2): Blog Day 2
+*   [Archive](/en/events/2004/usnat04/event-coverage-daily-mtg-magic-the-gathering): Blog Day 2

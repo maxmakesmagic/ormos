@@ -82,7 +82,7 @@ render_recovery: []
 **Name:** Jenna Helland
 
 **Job Title and Duties:** **Magic** Creative Designer  
- I work on world building, card names and flavor text. More specifically, I was on the names/flavor team for *Morningtide*; I did work for the *Shadowmoor* anthology (see [Doug's article](https://web.archive.org/web/20080305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/db26) today); I assisted Doug as Flavor Deputy for *Eventide*; and I was on the world-building team for "Rock." I also help proof text for grammatical accuracy.
+ I work on world building, card names and flavor text. More specifically, I was on the names/flavor team for *Morningtide*; I did work for the *Shadowmoor* anthology (see [Doug's article](/en/articles/savortheflavor/2008/03-05-following-a-dream) today); I assisted Doug as Flavor Deputy for *Eventide*; and I was on the world-building team for "Rock." I also help proof text for grammatical accuracy.
 
 **Age:** 33
 

@@ -80,4 +80,4 @@ Each **team-format** Gateway tournament invitation list comprises the following:
 **2002 Venice Masters**  
  [Fact Sheet](/en/events/2002/masters/2003-venice-masters-tournament-format-document)  
  [Invitation List](/en/events/2002/masters/masters-series-6)  
- [Gateway Invitation List](https://web.archive.org/web/20090604064114/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/venicegwinv)
+ [Gateway Invitation List](/en/events/2002/masters/masters-series-4)

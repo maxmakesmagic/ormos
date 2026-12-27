@@ -88,10 +88,10 @@ Worldbuilding
 
 The Dekatia Academy, as mentioned in [Spirit of the Labyrinth](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spirit+of+the+Labyrinth)'s flavor text, is kind of a big deal in Meletis (one of the three major poleis of Theros), and as such has been mentioned in Uncharted Realms (our weekly storytelling column): 
 
-*   Clayton Kroh's "[Emonberry Red](https://web.archive.org/web/20140220000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/285)"
-*   Jennifer Clarke Wilkes's "[Dance of the Flitterstep](https://web.archive.org/web/20140220000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/287)"
+*   Clayton Kroh's "[Emonberry Red](/en/articles/magic-story/2014/02-05-emonberry-red)"
+*   Jennifer Clarke Wilkes's "[Dance of the Flitterstep](/en/articles/feature/2014/02-19-dance-of-the-flitterstep)"
 
-And if you'd like to know more about it, the "[Planeswalker's Guide to *Theros*, Part 2](https://web.archive.org/web/20140220000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/262c)," has you covered. 
+And if you'd like to know more about it, the "[Planeswalker's Guide to *Theros*, Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2)," has you covered. 
 
 But as a special bonus to you, reader of this Arcana, the creative team gave me permission to share a little more information about the Dekatia, taken from the Theros World Guide: 
 

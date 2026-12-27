@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/01/d4/01d443e8553b58663cb2d99b3d83f4d062997f5235a67ef90aee24e729a30218.jpg)
 
-Welcome to Worlds 2005, the 12th World Championships in the game's history. This is the second time Worlds has come to Japan. The first five Worlds events were held in the United States, but starting with1999 the event began traveling the globe, starting with Tokyo, Japan. Since then we've been to Brussels, Toronto, Sydney, Berlin, San Francisco, and now Worlds is back in the Land of the Rising Sun. We've come a long way from [Worlds '94](https://web.archive.org/web/20051202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226), held in the Seattle Red Lion (really!). Modern Worlds events are visual spectacles, as you can see here just from the entryway that greets your arrival.
+Welcome to Worlds 2005, the 12th World Championships in the game's history. This is the second time Worlds has come to Japan. The first five Worlds events were held in the United States, but starting with1999 the event began traveling the globe, starting with Tokyo, Japan. Since then we've been to Brussels, Toronto, Sydney, Berlin, San Francisco, and now Worlds is back in the Land of the Rising Sun. We've come a long way from [Worlds '94](/en/articles/feature/2004/08-23-magics-first-world-championships), held in the Seattle Red Lion (really!). Modern Worlds events are visual spectacles, as you can see here just from the entryway that greets your arrival.
 
 ![](https://i.ormos.uk/fb/d6/fbd6caf393a97f21c749b268e3a7b8509d894d6fd58af07ff0118d0852417fff.jpg)
 
@@ -70,7 +70,7 @@ Through it all, the immortalized faces of the first Hall of Fame class watch fro
 
 ![](https://i.ormos.uk/2e/de/2ede3174f4236350ce07493969f404e78b8040d3f60c0080410b12ca0d848f19.jpg)
 
-But that stage isn't the only place you'll find Hall of Famer members. After making opponents and judges alike [scratch their heads](https://web.archive.org/web/20051202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/r2) trying to figure out his Standard deck in the main event, Alan Comer has been sighted constantly in the side events area, drafting seemingly non-stop except for food and sleep breaks. When I asked him how other players reacted to playing a Hall of Fame member in a side event, he laughed that big Alan laugh. "That depends on if it's round 1 or not. After round 1, there's prizes!"
+But that stage isn't the only place you'll find Hall of Famer members. After making opponents and judges alike [scratch their heads](/en/events/2005/worlds05/round-2-when-hall-of-famers-collide) trying to figure out his Standard deck in the main event, Alan Comer has been sighted constantly in the side events area, drafting seemingly non-stop except for food and sleep breaks. When I asked him how other players reacted to playing a Hall of Fame member in a side event, he laughed that big Alan laugh. "That depends on if it's round 1 or not. After round 1, there's prizes!"
 
 ![](https://i.ormos.uk/f4/01/f4019891c70fc6bf5b6b4edbe4aba6e82756dfb16236e96cb75ab746d38274c3.jpg)
 

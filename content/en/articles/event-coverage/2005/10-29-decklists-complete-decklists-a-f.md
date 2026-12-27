@@ -49,7 +49,7 @@ deck_sources:
   captured_at: '2016-08-26 04:03:35+00'
   sha256: 09c08ac5bb9a77dacef47367b2b6068c76cdc7895cdfe67a909b6733fe5efc9e
 ---
-**Pro Tour-Los Angeles decklists:** A-F | [G-L](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/gldecks) | [M-S](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/msdecks) | [T-Z](https://web.archive.org/web/20051029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/tzdecks)
+**Pro Tour-Los Angeles decklists:** A-F | [G-L](/en/events/2005/ptla05/decklists-complete-decklists-g-l) | [M-S](/en/events/2005/ptla05/decklists-complete-decklists-m-s) | [T-Z](/en/events/2005/ptla05/decklists-complete-decklists-t-z)
 
 *Thanks to Rune Horvik for the decklists.*
 

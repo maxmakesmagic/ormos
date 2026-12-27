@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Rich Hoaen (Red-Green Wolf Run) vs. Ben Stark (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
+[Rich Hoaen (Red-Green Wolf Run) vs. Ben Stark (Tempered Steel)](/en/events/2011/worlds11/round-3-all-over-in-the-glint-of-a-hawks-eye)
 
 ## Brian Kibler (Tempered Steel) vs. Steven O'Mahoney Schwartz (Mono Red)
 
-[Raphael Levy (Blue-White Control) vs. Conley Woods (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
+[Raphael Levy (Blue-White Control) vs. Conley Woods (Tempered Steel)](/en/events/2011/worlds11/round-5-loyal-legions)
 
 Coming into the fourth round at 3-0, 2011 Hall of Fame inductee Steve O'Mahoney-Schwartz was paired with 2010 inductee Brian Kibler. It was no surprise they were quickly ushered into the feature match area.
 

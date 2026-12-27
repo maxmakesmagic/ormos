@@ -83,7 +83,7 @@ The Yankee Swap is a perfect way to get into the spirit of giving without breaki
 
 Normally, this is seen at workplaces, but it works even better with regular playgroups. Everyone has a common interest, so buying gifts is easy. Just set a dollar amount for the gift beforehand, and let the fun commence!
 
-I've [discussed all sorts of *Magic*-related gifts before](https://web.archive.org/web/20141209000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/sf/277), but I'm sure you can come up with all sorts of things from cards to deck boxes, dice, and a myriad of other options.
+I've [discussed all sorts of *Magic*-related gifts before](/en/articles/seriousfun/2013/12-10-tis-the-season), but I'm sure you can come up with all sorts of things from cards to deck boxes, dice, and a myriad of other options.
 
 My group has decided to try a variation on a theme this year, adding a Chaos draft into the mix. Chaos drafting is the same as a regular draft, but in this draft, everyone brings three random boosters, with the hope that every pack getting drafted will be from a different set. Everyone in our group will bring three different boosters and we'll Yankee Swap the packs! No one will open the actual packs until the draft starts, but the option to steal another person's choice is there.
 

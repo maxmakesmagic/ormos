@@ -68,7 +68,7 @@ archive_source:
   sha256: ec897302d79386bc27dc71f486529bf548c3225f3c7be1a124825192501dd31f
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 What becomes a Resident Genius best? A Pro Tour trophy? How about designing decks for the Player of the Year? How about designing decks for the rest of the World and defining formats? Going rogue? Success in multiple formats? Building and playing your own decks to Top 8 success? Here are your candidates...let the arguing begin. 
 

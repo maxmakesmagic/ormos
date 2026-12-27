@@ -61,7 +61,7 @@ archive_source:
   sha256: cd8d8b6f642469be495c5f0e2301380f3bac7f71ca8af424d5fc018cc1dbaa7e
 render_recovery: []
 ---
-In Mike Flores's [return to DailyMTG.com today](https://web.archive.org/web/20141125000000/https://magic.wizards.com/node/314470), he discusses the most dominant Top 8 performance by a single card—in this case two cards—ever: [Grand Prix Dallas/Fort Worth 2011](https://web.archive.org/web/20141125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpdal11/welcome).
+In Mike Flores's [return to DailyMTG.com today](https://web.archive.org/web/20141125000000/https://magic.wizards.com/node/314470), he discusses the most dominant Top 8 performance by a single card—in this case two cards—ever: [Grand Prix Dallas/Fort Worth 2011](/en/events/2011/gpdal11/shiels-stands-alone-in-dallas).
 
 Or you could call it Jace's Top 8.
 
@@ -79,7 +79,7 @@ But that wasn't the entire story of this tournament or Top 8...
 
 For one, this tournament was smack-dab in the middle of Owen Turtenwald's historic 2011 Player of the Year run, one won almost entirely on the back of his absurd Grand Prix success. Turtenwald not only went undefeated on Day One ([again](https://web.archive.org/web/20141125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpdal11/day2#2)), but also secured his third of seven Grand Prix Top 8s that year—then a record (it was just broken by William Jensen this year).
 
-It was also, unfortunately for Turtenwald, his sixth Grand Prix without a win en route to setting the record for most Grand Prix Top 8s without a win (eleven). Eventually, he'd break that spell in [Washington, DC](https://web.archive.org/web/20141125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas13/welcome), in 2013.
+It was also, unfortunately for Turtenwald, his sixth Grand Prix without a win en route to setting the record for most Grand Prix Top 8s without a win (eleven). Eventually, he'd break that spell in [Washington, DC](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c), in 2013.
 
 The second was the even split in the Top 8 between Caw Blade and the RUG decks. It was such an even split that it inspired us to take the following Top 8 photo, which you can't find on the interwebz anymore (until now):
 

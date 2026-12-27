@@ -55,7 +55,7 @@ render_recovery: []
 ---
 Our number one goal here at MagicTheGathering.com is to give all of you a chance to become part of the game you love. We've given you polls to express your opinions. We've started "You Make the Card" to give you a chance to try your hand at designing a **Magic** card. Today, we begin the next big step in player participation with our newest and most exciting feature, "Spend Your Summer Selecting *Eighth Edition*". You are now a member of the *Eighth Edition* development team. Now, you have a say.
 
-*   [Official Press Release](https://web.archive.org/web/20020606000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/111)
+*   [Official Press Release](/en/articles/arcana/2002/06-06-eighth-edition-promo-press-release)
 *   [Randy Buehler's Intro Column](/en/articles/latestdevelopments/2002/06-07-eighth-edition-and-you)
 
 Over the next several months, we will be allowing you to vote on several card choices and several art choices at the rate of about one of each per week -- twelve of each in all. In addition, you will get to vote on the art that will appear on the set's basic lands, and also submit flavor text for six cards! How cool will it be to slap down a creature and say, "I wrote that!"?

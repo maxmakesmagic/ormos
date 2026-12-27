@@ -96,7 +96,7 @@ info@kcva.or.jp
  Sunday, October 21st 9:00-23:00
 
 **TOURNAMENT FORMAT AND SCHEDULE:**  
- Pro Tour-Kobe is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](https://web.archive.org/web/20121110202557/http://www.wizards.com/Default.asp?x=protour/kobe06/format).
+ Pro Tour-Kobe is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](/en/events/2006/kobe06/2006-pro-tour-kobe-format-and-schedule).
 
 ### Hall Attractions
 
@@ -106,7 +106,7 @@ info@kcva.or.jp
 Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20121110202557/http://www.wizards.com/Default.asp?x=protour/kobe06/sideevents) to view the Pro Tour-Kobe Side Events Schedule.
 
 **ARTISTS:**  
- r.k. post, Zoltan Boros & Gabor Szikszai will be in attendance at Pro Tour-Kobe. Click [here](https://web.archive.org/web/20121110202557/http://www.wizards.com/Default.asp?x=protour/kobe06/artists) to find out more information about each artist.
+ r.k. post, Zoltan Boros & Gabor Szikszai will be in attendance at Pro Tour-Kobe. Click [here](/en/events/2006/kobe06/2006-pro-tourkobe-artists) to find out more information about each artist.
 
 **Artist Schedule**  
 Friday (October 20th) – Sunday (October 22nd)  

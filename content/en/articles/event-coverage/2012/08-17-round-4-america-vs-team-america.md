@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Gaudenis Vidugiris vs. Toni Portolan (Draft)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm3)
+[Gaudenis Vidugiris vs. Toni Portolan (Draft)](/en/events/2012/wmc12/round-3-by-your-powers-combined)
 
 ## Brian Kibler (Naya Birthing Pod) vs. Daniel Antoniou (R/W/U Control)
 
-[Fondas Papadatos (Delver) vs. Juliano Souza (Zombies)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm5)
+[Fondas Papadatos (Delver) vs. Juliano Souza (Zombies)](/en/events/2012/wmc12/round-5-restoring-order)
 
 Brian Kibler, wearing his National Champion medal, was comfortable in the feature match area as he shuffled up waiting for the feature match to start. Playing a Naya deck, where [Birthing Pod](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) can be a star—or simply an afterthought, he was looking to replicate the success he'd had in the past with such decks as his Pro Tour-winning Zoo deck, from Pro Tour *Dark Ascension*, and the deck that had granted him the title Dragonmaster, from Pro Tour Chicago 2000. As he shuffled, Kibler pumped himself up with his song of the tournament, "Can't Keep It In," by Tritonal. Rather appropriate given the three colors of his deck.
 

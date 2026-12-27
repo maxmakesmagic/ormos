@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-[Netherlands vs.Taiwan](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm1)
+[Netherlands vs.Taiwan](/en/events/2011/worlds11/teams-round-1-is-this-real-unlife)
 
 ## Japan vs. Switzerland
 
-[Hong Kong vs. USA](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/teamsfm3)
+[Hong Kong vs. USA](/en/events/2011/worlds11/team-round-3-a-clean-sweep)
 
 After a hard day of Standard battling, both Switzerland and Japan are hovering within arm's reach of the top of the teams standings.
 

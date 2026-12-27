@@ -83,7 +83,7 @@ Prismatic is a **Magic** format involving gigantic, five-color, 250-card decks. 
 
 ### A Prismatic Re-Primer
 
-Last year I wrote three articles on Prismatic on the ***Magic** Online* site ([A Prismatic Primer](https://web.archive.org/web/20040329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/prismaticprimer), [Prismatic Treasures 1](https://web.archive.org/web/20040329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/prismatictreasures1), and [Prismatic Treasures 2](https://web.archive.org/web/20040329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/prismatictreasures2)). If you missed them and you're interested, check them out. But in case you didn't read them and you haven't played Prismatic before, here's a quick rundown on the rules of the format. First, the deck construction rules.
+Last year I wrote three articles on Prismatic on the ***Magic** Online* site ([A Prismatic Primer](/en/articles/prismatic/2003/03-05-a-prismatic-primer), [Prismatic Treasures 1](/en/articles/prismatic/2003/04-10-prismatic-treasures-1), and [Prismatic Treasures 2](/en/articles/prismatic/2003/04-17-prismatic-treasures-2)). If you missed them and you're interested, check them out. But in case you didn't read them and you haven't played Prismatic before, here's a quick rundown on the rules of the format. First, the deck construction rules.
 
 *   Your deck must contain at least 250 cards.
 *   Your deck must contain at least 20 white cards, 20 blue cards, 20 black cards, 20 red cards, and 20 green cards. Multicolor and split cards count as one of the card's colors, but not as more than one.

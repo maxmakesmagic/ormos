@@ -50,7 +50,7 @@ Once again our team of talented journalists are on hand at the 2006 World Champi
 
 ## TABLE OF CONTENTS
 
-Blog Archive: [Wednesday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds06/blog1) | [Thursday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds06/blog2) | [Friday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds06/blog3) | Saturday
+Blog Archive: [Wednesday](/en/events/2006/worlds06/event-coverage-daily-mtg-magic-the-gathering) | [Thursday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds06/blog2) | [Friday](https://web.archive.org/web/20061129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds06/blog3) | Saturday
 
 *   [8:34 pm](#8) - Giants in Two-Headed
 

@@ -117,7 +117,7 @@ This is a simple one. Both white and green get small [Giant Growth](https://web.
 
 **#6) [Barrenton Cragtreads](https://web.archive.org/web/20080428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrenton+Cragtreads)**
 
-This is part of a cycle. As Devin [mentioned on Friday](https://web.archive.org/web/20080428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl34), originally the entire cycle had protection from the shared enemy colors. The problem was that the *Shadowmoor* block enabled monocolored play (no really, try it) and creatures with protection proved to be too much of a beating, so we scaled back the effect to make it strong against that color but not completely unstoppable. We felt if each color was allowed to have protection from its enemy color that it could have a subset of that ability.
+This is part of a cycle. As Devin [mentioned on Friday](/en/articles/latestdevelopments/2008/04-25-shadowmoors-mechanic-web), originally the entire cycle had protection from the shared enemy colors. The problem was that the *Shadowmoor* block enabled monocolored play (no really, try it) and creatures with protection proved to be too much of a beating, so we scaled back the effect to make it strong against that color but not completely unstoppable. We felt if each color was allowed to have protection from its enemy color that it could have a subset of that ability.
 
 **#7) [Boartusk Liege](https://web.archive.org/web/20080428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boartusk+Liege)**
 
@@ -269,7 +269,7 @@ It's interesting to note that while the witch cycle could have generated effects
 
  **#41) [Kitchen Finks](https://web.archive.org/web/20080428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitchen+Finks)**
 
-Make sure to check out this week's [feature article](https://web.archive.org/web/20080428000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/455) as it is written by Sean Fletcher, the "doesn't actually work for Wizards yet got on a **Magic** design team" guy. I bring this up here because this is one of his cards (he talks about it in the article; go find out why it was called "Heather's Chipmunk" through most of design). Once again we find green and white playing nicely together. What I found so interesting was how often green and white got to go to the life gain well.
+Make sure to check out this week's [feature article](/en/articles/feature/2008/04-28-what-more-can-i-tell-you) as it is written by Sean Fletcher, the "doesn't actually work for Wizards yet got on a **Magic** design team" guy. I bring this up here because this is one of his cards (he talks about it in the article; go find out why it was called "Heather's Chipmunk" through most of design). Once again we find green and white playing nicely together. What I found so interesting was how often green and white got to go to the life gain well.
 
 ![Kulrath Knight](https://i.ormos.uk/2c/22/2c22fbec90257446543c18e9c25884d954d2f0fbe06bb609f3182ae7ec39321e.jpg)
 

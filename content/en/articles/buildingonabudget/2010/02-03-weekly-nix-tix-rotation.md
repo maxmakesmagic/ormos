@@ -60,7 +60,7 @@ archive_source:
   sha256: 066cb1d9759fef2275fcd7ba7c8fc4085a8669004a9632472c468c7a14708336
 render_recovery: []
 ---
-Each week we will offer these drafts (no event tickets required) on different product in order to make it easier to try and earn qualifier points for the season championships, to coincide with our [Weekend Premier Events](https://web.archive.org/web/20100203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/091808a), or to offer opportunities to play with previously released product. The announced events will start after each week’s downtime and run until the next one begins.
+Each week we will offer these drafts (no event tickets required) on different product in order to make it easier to try and earn qualifier points for the season championships, to coincide with our [Weekend Premier Events](/en/articles/magiconline/2008/09-18-magic-online-weekend-premier-events), or to offer opportunities to play with previously released product. The announced events will start after each week’s downtime and run until the next one begins.
 
 If the set currently has draft queues available, we will replace those queues with Nix Tix versions. If not, we will create a Nix Tix 4-3-2-2 draft queue for the scheduled period. 
 

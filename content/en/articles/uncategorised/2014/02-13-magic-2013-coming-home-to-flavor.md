@@ -58,7 +58,7 @@ It's about that time. In the not-too-distant future, it'll be time to make our p
 
 A lot of you know me as the voice behind [Savor the Flavor](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/archive.wizards.com/Magic/Magazine/Archive.aspx?tag=SavortheFlavor), the now-retired column about Magic's art, flavor, and all things Vorthos here on DailyMTG.com. And my main role in R&D continues to be working on the creative team, writing what needs written and giving every world, set, and card its own flavor-intensive sparkle (and we have a lot of goodies in the pipeline—oh man!). Every set passes through our team, and we love all those precious children—but *Magic 2013* has a special place in my cardiac organ because I was the set's lead designer, and my awesome team has made you the best set ever ever in all of time no really let me show you it.
 
-It's Mark Rosewater's tradition [to introduce you to every design team](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/201), but I want to take a moment to talk about this posse of card-set-designing badasses as well.
+It's Mark Rosewater's tradition [to introduce you to every design team](/en/articles/makingmagic/2012/06-25-core-the-merrier), but I want to take a moment to talk about this posse of card-set-designing badasses as well.
 
 Aaron Forsythe
 
@@ -100,7 +100,7 @@ These days, Magic core sets have a few features in common. They include a signif
 
 Odric, Master Tactician | Art by [Michael Komarck](https://web.archive.org/web/20140213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=+[%22Michael+Komarck%22])
 
-(If you want to read more about this philosophy of core sets, I've done a lot of blabbing about it in Savor the Flavor. I wrote about serving as the creative rep on the design team for [M11](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/103) and told tales of building [M12](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/152). I've chatted about why I'm so fond of the [Planeswalkers' signature spells](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/99) and about the tiny victories of flavor that make up the rank and file of your [average core set](https://web.archive.org/web/20140213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/149).)
+(If you want to read more about this philosophy of core sets, I've done a lot of blabbing about it in Savor the Flavor. I wrote about serving as the creative rep on the design team for [M11](/en/articles/savortheflavor/2010/08-11-m11-from-the-inside) and told tales of building [M12](/en/articles/savortheflavor/2011/07-20-core-curriculum). I've chatted about why I'm so fond of the [Planeswalkers' signature spells](/en/articles/savortheflavor/2010/07-14-planeswalkers-signature-spells) and about the tiny victories of flavor that make up the rank and file of your [average core set](/en/articles/savortheflavor/2011/06-29-unsung-heroes-of-the-core-set).)
 
 Beyond that basic core set philosophy, every core set finds its own niche. We vary things up. This year, we really focused on the characters who come alive in Magic.
 

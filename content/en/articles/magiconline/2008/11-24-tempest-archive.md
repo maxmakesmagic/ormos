@@ -79,16 +79,16 @@ To help you get up to speed (or back up to speed, as the case may be), today it'
 
 Below you'll find links to *The Duelist*'s preview of *Tempest*, the story of its design and development (as told by someone you'll find familiar), a *very* outdated look at the minds behind the set's creation, and a bit of deck tech to get you started once the set hits **Magic Online**. Enjoy!
 
-*   [Tempest on the Horizon](https://web.archive.org/web/20081124000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/14a) by Michael G. Ryan
+*   [Tempest on the Horizon](/en/articles/feature/2008/11-24-tempest-on-the-horizon) by Michael G. Ryan
 
 ![](https://i.ormos.uk/93/d5/93d52697f9d5b428f5c60fb2be6f745df86a6b04e546a908e42a0612f9174b86.jpg)
 
-*   [Before the Storm](https://web.archive.org/web/20081124000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/14c) by Mark Rosewater
-*   [Dangerous Minds](https://web.archive.org/web/20081124000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/14b)
+*   [Before the Storm](/en/articles/feature/2008/11-24-before-the-storm) by Mark Rosewater
+*   [Dangerous Minds](/en/articles/feature/2008/11-24-dangerous-minds)
 
 ![](https://i.ormos.uk/02/e3/02e38a34f969b8ee5c064ec633c09967f2621cdbcea798f1c77bd07fddd79c57.jpg)
 
-*   [Dances with Gnomes](https://web.archive.org/web/20081124000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/14d) by Beth Moursund
+*   [Dances with Gnomes](/en/articles/feature/2008/11-24-dances-with-gnomes) by Beth Moursund
 
 ![](https://i.ormos.uk/7d/d1/7dd15b7bdddad3daecacedf3d747fde085f21fade6d898a9e816f1c5511191d7.jpg)
 

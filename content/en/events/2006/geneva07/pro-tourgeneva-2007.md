@@ -70,7 +70,7 @@ Geneva is the first stop in the 2007 Pro Tour season. But not only the Pros will
 Pro Tour–Geneva is a *Time Spiral* Booster Draft event that runs February 9-11, 2007. The Last-Chance Qualifier will be run on Thursday, February 8 at Geneva Palexpo, starting at 4 p.m. (limited to 396 players).
 
 *   [Pro Tour–Geneva Qualifier Season](https://web.archive.org/web/20070213235522/http://www.wizards.com/default.asp?x=mtgcom/protour/geneva07-qualifiers)
-*   [Pro Tour–Geneva Invitation List](https://web.archive.org/web/20130628155158/https://www.wizards.com/Default.asp?x=mtgcom/protour/geneva07-invitations)
+*   [Pro Tour–Geneva Invitation List](/en/events/2009/geneva07-invitations/2007-pro-tourgeneva)
 *   [Pro Tour–Geneva Qualifying Season Top 8 Decklists](/en/events/2007/geneva07ptq/pro-tourgeneva-qualifying-season-top-8-decklists-11)
 
 ### Tournament Location

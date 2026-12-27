@@ -115,7 +115,7 @@ The next step is all about figuring out your theme. One of the reasons doing an 
 
 ### Step #2—Figure Out Your Theme
 
-Many years back, I wrote a two-part article about my wedding ([Part 1](https://web.archive.org/web/20140609000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/8) and [Part 2](https://web.archive.org/web/20140609000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/10)), where I talked about the importance of themes. In it, I explained that when you are putting together a creative endeavor, it helps to have some focus. As the head designer, I make sure that each block has a crystal-clear bull's-eye so everyone is working in the same direction and that bull's-eye is always tied directly to the set's/block's theme.
+Many years back, I wrote a two-part article about my wedding ([Part 1](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) and [Part 2](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii)), where I talked about the importance of themes. In it, I explained that when you are putting together a creative endeavor, it helps to have some focus. As the head designer, I make sure that each block has a crystal-clear bull's-eye so everyone is working in the same direction and that bull's-eye is always tied directly to the set's/block's theme.
 
 ![](https://i.ormos.uk/7e/3b/7e3bc21a73d381e4b136daba62517eec8a67b4a34e53fc53b22a028fd01c0368.jpg)
 

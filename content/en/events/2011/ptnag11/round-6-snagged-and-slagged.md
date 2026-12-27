@@ -122,4 +122,4 @@ Scott-Vargas replayed the Golem, though, and Neeman was out of gas. The big Gole
 
 Scott-Vargas 2, Neeman 0
 
-[Previous Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm5) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm7)
+[Previous Feature Match](/en/events/2011/ptnag11/round-5-black-and-blue-and-red-all-over) | [Next Feature Match](/en/events/2011/ptnag11/round-7-blessed-are-the-souleaters)

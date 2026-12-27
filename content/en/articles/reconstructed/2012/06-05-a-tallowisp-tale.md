@@ -183,7 +183,7 @@ The Battle Plan
 
 [Tallowisp](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp) | Art by [Ron Spears](https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Ron+Spears%22%5D)
 
-Let's set the dials back a few years here. Way back at [Pro Tour Honolulu](https://web.archive.org/web/20120605000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome)—not the recent third one, nor the second one, but the very first one—Ben Goodman and his online team Cymbrogi debuted a deck that surprised everybody at the event: [Ghost Dad](https://web.archive.org/web/20120605000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/bb59).
+Let's set the dials back a few years here. Way back at [Pro Tour Honolulu](https://web.archive.org/web/20120605000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtgevent/pthon06/welcome)—not the recent third one, nor the second one, but the very first one—Ben Goodman and his online team Cymbrogi debuted a deck that surprised everybody at the event: [Ghost Dad](/en/articles/buildingonabudget/2006/05-15-better-deckbuilding-101-understanding-tempo-with-ghost-dad).
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tallowisp"><img alt="" src="https://i.ormos.uk/e3/39/e339c796d8030f3df21fdef5b2a2a0a4e2f7949858100f79b464a9f2193fe092.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20120605000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=4661"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=4661"></a></div></div></td></tr></tbody></table>
 
@@ -955,7 +955,7 @@ The second reason is so I'll have more time to look at and work on those decks. 
 
 ![](http://media.wizards.com/images/magic/daily/rc/rc198_duels.jpg)
 
-This means that next week I'll be doing another "[Zero to Sixty](https://web.archive.org/web/20120605000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/188)" article—and it's about the right time for one anyway, considering I have a sweet new card from **Duels of the Planeswalker** to show off!
+This means that next week I'll be doing another "[Zero to Sixty](/en/articles/feature/2012/03-27-zero-to-sixty)" article—and it's about the right time for one anyway, considering I have a sweet new card from **Duels of the Planeswalker** to show off!
 
 If you have any questions or comments, send them my way on Twitter ([@GavinVerhey](https://twitter.com/#!/GavinVerhey)) or post them in the forums. Otherwise, I'll see you next week!
 

@@ -92,7 +92,7 @@ There are five legendary creatures in ***Magic** 2013*: [Odric, Master Tactician
 
 Azorius is one of the guilds of Ravnca, so that's where Krenko's from. The plane was visited in the original *Ravnica* block, and we're going back there this fall with *Return to Ravnica*.
 
-You can learn more about Krenko in this week's [Uncharted Realms](https://web.archive.org/web/20120720000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/204).
+You can learn more about Krenko in this week's [Uncharted Realms](/en/articles/magic-story/2012/07-18-krenko-mob-boss).
 
 ### Talrand, Sky Summoner
 
@@ -136,6 +136,6 @@ Talrand, then, is from Shandalar, the home of the [five rings of ***Magic** 2013
 
   
 
-Luckily, [Odric, Master Tactician](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician) has a *visual* cue. See the hilt of the sword Odric is holding? That's the symbol of Avacyn! Arcana has covered this symbol [in detail](https://web.archive.org/web/20120720000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/809) ([twice, in fact](https://web.archive.org/web/20120720000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/919)), so that definitely means that Odric is from the plane of Innistrad, as seen in *Innistrad*!
+Luckily, [Odric, Master Tactician](https://web.archive.org/web/20120720000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Odric%2C+Master+Tactician) has a *visual* cue. See the hilt of the sword Odric is holding? That's the symbol of Avacyn! Arcana has covered this symbol [in detail](/en/articles/arcana/2011/09-29-the-symbol-of-avacyn) ([twice, in fact](/en/articles/arcana/2012/03-01-the-symbol-of-avacyn-part-2)), so that definitely means that Odric is from the plane of Innistrad, as seen in *Innistrad*!
 
-You can learn more about Odric in the [Uncharted Realms](https://web.archive.org/web/20120720000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/201) from June 27, 2012.
+You can learn more about Odric in the [Uncharted Realms](/en/articles/magic-story/2012/06-27-odric-master-tactician) from June 27, 2012.

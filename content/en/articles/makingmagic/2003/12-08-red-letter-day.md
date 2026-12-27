@@ -111,7 +111,7 @@ So, let me take a few paragraphs to explain what I should have last week. Why di
 
 R&D’s job is to keep that from happening to the vast majority of the players. (I don’t say all because I don’t think the game should be at the mercy of the most mentally incompetent person who chooses to play.) As such, R&D has to pick and choose what mechanics to keep around at any one time. To do this, R&D has to look at each mechanic and weigh its pros against its cons. Does the baggage of the mechanic justify the benefit it creates?
 
-With banding, the answer turned out to be no. As I explained in my flying column (“[Up, Up and Away](https://web.archive.org/web/20031208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr98)”), the early keyword mechanics were created to help keep creature stalemate in check. Banding, it turns out, actually helped make creature stalemates more than it prevented it. The reason? Defensive banding is simply stronger than offensive banding. Offensive banding is very situational and seldom allows a player to break through a stalemate. Defensive banding, on the other hand, is almost always useful and provides a great detractor to keep the opponent from attacking.
+With banding, the answer turned out to be no. As I explained in my flying column (“[Up, Up and Away](/en/articles/makingmagic/2003/11-17-up-up-and-away)”), the early keyword mechanics were created to help keep creature stalemate in check. Banding, it turns out, actually helped make creature stalemates more than it prevented it. The reason? Defensive banding is simply stronger than offensive banding. Offensive banding is very situational and seldom allows a player to break through a stalemate. Defensive banding, on the other hand, is almost always useful and provides a great detractor to keep the opponent from attacking.
 
 Besides not fulfilling its primary objective, it also did not prove to be very versatile. What do I mean? Let’s take a look at protection, an ability that is equally confusing and complicated from a rules standpoint. Protection can be used defensively as a sideways counterspell to protect creatures; protection can create unblockability; protection can be used to destroy local enchantments; protection can be used as damage prevention; protection can grant untargetability. Protection has proved to be very flexible and effective. Banding proved to be much more narrow only ever affecting damage assignment in combat.
 
@@ -166,9 +166,9 @@ Next up, “Making Magic” and *The Simpsons* (“Hmm, color pie.”):
 
 > Greetings,
 > 
-> I read the colour pie articles, and I have but a tiny note to [http://www.wizards.com/default.asp?x=mtgcom/daily/mr84](https://web.archive.org/web/20031208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr84) (True Blue).  
+> I read the colour pie articles, and I have but a tiny note to [http://www.wizards.com/default.asp?x=mtgcom/daily/mr84](/en/articles/makingmagic/2003/08-11-true-blue) (True Blue).  
 > *"And hey, it’s important to have a Simpson represented in every color article."*  
-> But there wasn't a Simpson in [http://www.wizards.com/default.asp?x=mtgcom/daily/mr43](https://web.archive.org/web/20031208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr43) (It's Not Easy Being Green)!
+> But there wasn't a Simpson in [http://www.wizards.com/default.asp?x=mtgcom/daily/mr43](/en/articles/makingmagic/2002/10-21-its-not-easy-being-green) (It's Not Easy Being Green)!
 > 
 > Could there be a green Simpson? In that case who? Bart is very selfish and promotes his own good, in my point of view making him the blackest Simpson, where Homer is driven by instinct and most certainly emotion, making him quite red.  
 > Which lead me to:  
@@ -246,7 +246,7 @@ Now let me segue to a mistake that is in fact a mistake:
 
 > Mr. Rosewater,
 > 
-> Reading the "[Equip of the Iceberg](https://web.archive.org/web/20031208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr88)" article of Sep. 8, 2003, I note that you state the designers of *Invasion* to be:  
+> Reading the "[Equip of the Iceberg](/en/articles/makingmagic/2003/09-08-equip-of-the-iceberg)" article of Sep. 8, 2003, I note that you state the designers of *Invasion* to be:  
 > Bill Rose, Mike Elliot and yourself. Why do you not include Barry Reich?
 > 
 > Perhaps your definition of "designer" is different than what I am thinking of.
@@ -279,7 +279,7 @@ Now it’s time for a little point/counterpoint:
 > 
 > Mark,
 > 
-> I just wanted to write in and say that I thoroughly enjoyed "[One For All](https://web.archive.org/web/20031208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr93)", and would like nothing better than to see what else **Magic** D&D (Design & Development, though I suppose you guys COULD be considered Dungeons & Dragons) do to keep your minds sharp.
+> I just wanted to write in and say that I thoroughly enjoyed "[One For All](/en/articles/makingmagic/2003/10-13-one-for-all)", and would like nothing better than to see what else **Magic** D&D (Design & Development, though I suppose you guys COULD be considered Dungeons & Dragons) do to keep your minds sharp.
 > 
 > Thank you, and keep up the good work.
 > 

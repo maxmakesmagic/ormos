@@ -61,7 +61,7 @@ archive_source:
   sha256: a9be183d8f0f8ce51f6fd01e60c040b3db8b86fb342cc7b2451c464a72211871
 render_recovery: []
 ---
-This week, the focus of "Sketches" is one of *Onslaught*'s [Pit Fighter Legends](https://web.archive.org/web/20020924000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/88), Rorix Bladewing by Darrell Riche
+This week, the focus of "Sketches" is one of *Onslaught*'s [Pit Fighter Legends](/en/articles/feature/2002/09-13-introducing-the-pit-fighter-legends), Rorix Bladewing by Darrell Riche
 
 ### 1\. Art Description
 

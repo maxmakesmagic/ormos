@@ -218,7 +218,7 @@ Olivier Ruel, 2-1
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20210917164341/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/hongkong04/facts): Fact Sheet
+*   [Info](/en/events/2004/hongkong04/grand-prix-hong-kong): Fact Sheet
 
     *by Event Coverage Staff*
 

@@ -200,7 +200,7 @@ render_recovery: []
 
 "Kurai,
 
-"We actually had an article on *Unhinged* that showed off numerous graphics used on the product and packaging that were too small to see all the details. However, since we've received this question several times since then, here's a note to anyone that missed it: you will definitely want to read the excellent article on *Unhinged* that Brian Dumas wrote for this site back in late '04: [Behind the Scenes of *Unhinged*](https://web.archive.org/web/20060201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/240)."
+"We actually had an article on *Unhinged* that showed off numerous graphics used on the product and packaging that were too small to see all the details. However, since we've received this question several times since then, here's a note to anyone that missed it: you will definitely want to read the excellent article on *Unhinged* that Brian Dumas wrote for this site back in late '04: [Behind the Scenes of *Unhinged*](/en/articles/feature/2004/11-29-behind-the-scenes-of-unhinged)."
 
   
 
@@ -354,7 +354,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"It's a little screwy how that happened actually. **Magicthegathering.com** officially launched on January 2, 2002. On that day it had several different things to read, including an article from Mark Rosewater introducing the site ('[In the Beginning…](https://web.archive.org/web/20060201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/1)'). The screwy thing is that the site actually published live a day before that, with an article by Anthony Alongi ('[On Your Mark… Get Set… Radiate!](https://web.archive.org/web/20060201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa1)), but there was no true introduction on that day, and Wizards didn't publish any links our announcements about the site anywhere else on Wizards.com. Why the extra day? Wizards thought it would be fun to let people discover the site on their own before anything official had been announced. So, the site went live a day before its 'official' launch day. It wasn't until the second day that Mark's introduction article was published. Because of all that, Anthony actually gets the honor of having our first article, even though Mark's article was the one that introduced the site!  
+"It's a little screwy how that happened actually. **Magicthegathering.com** officially launched on January 2, 2002. On that day it had several different things to read, including an article from Mark Rosewater introducing the site ('[In the Beginning…](/en/articles/feature/2002/01-02-in-the-beginning)'). The screwy thing is that the site actually published live a day before that, with an article by Anthony Alongi ('[On Your Mark… Get Set… Radiate!](/en/articles/seriousfun/2002/01-01-on-your-mark-get-set-radiate)), but there was no true introduction on that day, and Wizards didn't publish any links our announcements about the site anywhere else on Wizards.com. Why the extra day? Wizards thought it would be fun to let people discover the site on their own before anything official had been announced. So, the site went live a day before its 'official' launch day. It wasn't until the second day that Mark's introduction article was published. Because of all that, Anthony actually gets the honor of having our first article, even though Mark's article was the one that introduced the site!  
 
 ### February 1, 2006
 

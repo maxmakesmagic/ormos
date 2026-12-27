@@ -66,7 +66,7 @@ render_recovery:
 
 ### August 29, 2003
 
-**Q:** "Brian Kibler [mentioned](https://web.archive.org/web/20030801000000/http://archive.wizards.com/default.asp?x=sideboard/strategy/20030728a) that he didn't play in the last 3 rounds of Swiss at Nationals, instead he intentionally drew into the top 8. What is the DCI policy on this, has there and will there ever be a reconsideration or a revision of this policy?"  
+**Q:** "Brian Kibler [mentioned](/en/articles/event-coverage/2003/07-28-nationals-report-day-2-and-beyond) that he didn't play in the last 3 rounds of Swiss at Nationals, instead he intentionally drew into the top 8. What is the DCI policy on this, has there and will there ever be a reconsideration or a revision of this policy?"  
  --Matt Gunn, Cincinnati, OH
 
 **A:** From **Chris Galvin**, Director of Organized Play:  
@@ -296,7 +296,7 @@ render_recovery:
 
 ### August 6, 2003
 
-**Q:** "According to [Card of the Day](https://web.archive.org/web/20030801000000/http://archive.wizards.com/default.asp?x=mtgcom/cotd/0803), [Seeker of Skybreak](https://web.archive.org/web/20030801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Skybreak) was cut from *Eighth Edition* 'when it was determined that untapping creatures was no longer a green ability.' Who made that determination, and if that's now the case with green, how did [Wirewood Symbiote](https://web.archive.org/web/20030801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) come about?"  
+**Q:** "According to [Card of the Day](/en/articles/cardoftheday/2003/08-01-card-of-the-day-august-2003-2), [Seeker of Skybreak](https://web.archive.org/web/20030801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Skybreak) was cut from *Eighth Edition* 'when it was determined that untapping creatures was no longer a green ability.' Who made that determination, and if that's now the case with green, how did [Wirewood Symbiote](https://web.archive.org/web/20030801000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wirewood+Symbiote) come about?"  
  --Wirewood Jim
 
 **A:** From **Devin Low**, Research & Development:  

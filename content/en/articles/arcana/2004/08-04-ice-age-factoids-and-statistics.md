@@ -77,7 +77,7 @@ Gentlemen and ladies, start your calculators. Today's Magic Arcana takes a look 
 
 *   **White mana symbol:** [Redesigned](/en/articles/arcana/2003/02-06-white-mana-symbol).
 
-*   **Plains art:** A [mural](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/68).
+*   **Plains art:** A [mural](/en/articles/arcana/2002/04-08-ice-age-plains-2).
 
 *   **Number of cards involving single-surface topology:** [1](/en/articles/arcana/2002/03-29-single-surface-topology).
 

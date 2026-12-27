@@ -44,7 +44,7 @@ archive_source:
   sha256: 07f903e1bfdcfbc5ebfd94787cbd2c995581c1c72c7436b590ab63e04c48d221
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/e4/6f/e46fbe7d63fe05460e2ffee9f69814cf7b5ac5976218b0414517baa9cbdca257.jpg)](https://web.archive.org/web/20050607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/e4/6f/e46fbe7d63fe05460e2ffee9f69814cf7b5ac5976218b0414517baa9cbdca257.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the members of the 2013 Hall of Fame Selection Committee. Each was chosen for his or her place in the history of the game.
 

@@ -60,11 +60,11 @@ archive_source:
   sha256: 5a79ed7feb18a03d03b08cc92df604e653b9c222829dbb2f6bc02426434f25bb
 render_recovery: []
 ---
-[John Cuvelier vs. Pascal Maynard (Draft)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm6)
+[John Cuvelier vs. Pascal Maynard (Draft)](/en/events/2012/ptrtr12/round-6-motion-denied)
 
 ## Reid Duke vs. Denniz Rachid (Draft)
 
-[Denniz Rachid vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm8)
+[Denniz Rachid vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptrtr12/round-8-scavenging-for-scraps)
 
 * * *
 

@@ -89,7 +89,7 @@ That's [Animate Dead](https://web.archive.org/web/20111108000000/https://gathere
 > 
 > Any creature in any graveyard comes into play on your side with -1 to its original power. At end of game, or if this enchantment is discarded without removing target creature from play, target creature is returned to its owner's graveyard. Target creature may be killed as normal.
 
-That's really not that helpful. It just rewords the section in the middle. Did you notice that there's an explicit clause about returning the creature to its owner when the game's over? That's to distinguish it from weirdness like [Tempest Efreet](https://web.archive.org/web/20111108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet), yesterday's [Card of the Day](https://web.archive.org/web/20111108000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/cardoftheday/1111). *Fifth Edition* brought another version into being.
+That's really not that helpful. It just rewords the section in the middle. Did you notice that there's an explicit clause about returning the creature to its owner when the game's over? That's to distinguish it from weirdness like [Tempest Efreet](https://web.archive.org/web/20111108000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempest+Efreet), yesterday's [Card of the Day](/en/articles/cardoftheday/2011/11-01-card-of-the-day-november-2011). *Fifth Edition* brought another version into being.
 
 ![3823](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=3823)
 

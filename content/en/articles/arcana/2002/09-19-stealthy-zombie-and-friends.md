@@ -63,7 +63,7 @@ render_recovery: []
 ---
 These four playtest cards did not eventually become four real cards, but instead they became a whole mechanic.
 
-If you read Mark's [article from last week,](https://web.archive.org/web/20020919000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr37) you'll remember that he needed to convince other members of R&D that morph was a mechanic worth exploring.
+If you read Mark's [article from last week,](/en/articles/makingmagic/2002/09-09-wait-theres-morph) you'll remember that he needed to convince other members of R&D that morph was a mechanic worth exploring.
 
 Well, these are some of the basic mock-ups he made to do just that, by actually playing with some of the cards.
 

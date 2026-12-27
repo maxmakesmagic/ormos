@@ -85,7 +85,7 @@ render_recovery:
   - Sylvan Safekeeper
   occurrences: 1
 ---
-We covered a little of the story behind Olle Råde's Sylvan Safekeeper in a [previous Arcana](https://web.archive.org/web/20020701000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/113). But how do the artists paint the pictures of the players? Do they have them sit in a studio?
+We covered a little of the story behind Olle Råde's Sylvan Safekeeper in a [previous Arcana](/en/articles/arcana/2002/06-10-five-years-in-the-making). But how do the artists paint the pictures of the players? Do they have them sit in a studio?
 
 No, they use reference photos. Artist Pete Venters was kind enough to pass on his reference photo of Råde, shown below.
 

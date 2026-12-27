@@ -119,7 +119,7 @@ Kazuya Mitamura, 3-2
 
 **Guillaume Wafo-Tapa, 3-1**
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/2007/04-19-pro-tour-yokohama-blog"><img src="https://i.ormos.uk/e5/18/e5180fecd25a467783544f293990ee3d978c9c9e99f437e38912ba8c87afaf6a.jpg"></a></td>&#10;			<td><a href="/en/articles/event-coverage/2007/04-19-the-professors-field-journal"><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20221107110258/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/16"><img src="https://i.ormos.uk/8c/7a/8c7aba6cab8e8ec38a0f4dadfdbb13213a3208f2fd83dfcade5c2f00fe9a3494.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/2007/04-19-pro-tour-yokohama-blog"><img src="https://i.ormos.uk/e5/18/e5180fecd25a467783544f293990ee3d978c9c9e99f437e38912ba8c87afaf6a.jpg"></a></td>&#10;			<td><a href="/en/articles/event-coverage/2007/04-19-the-professors-field-journal"><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></a></td>&#10;			<td><a href="/en/articles/podcasts/2007/04-27-pro-tour-yokohama-in-review"><img src="https://i.ormos.uk/8c/7a/8c7aba6cab8e8ec38a0f4dadfdbb13213a3208f2fd83dfcade5c2f00fe9a3494.jpg"></a></td>&#10;		</tr></tbody></table>
 
 *Click on the images to navigate to the Pro Tour-Yokohama Blog, Craig Jones' Player Diary, and the Yokohama Podcasts.*
 

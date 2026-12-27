@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Patrick Chapin (Grixis Control) vs. Brad Nelson (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm1)
+[Patrick Chapin (Grixis Control) vs. Brad Nelson (Tempered Steel)](/en/events/2011/worlds11/round-1-going-wilde-over-olivia-voldaren)
 
 ## Shuhei Nakamura (Tempered Steel) vs. Jeremy Neeman (Solar Flare)
 
-[Rich Hoaen (Red-Green Wolf Run) vs. Ben Stark (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm3)
+[Rich Hoaen (Red-Green Wolf Run) vs. Ben Stark (Tempered Steel)](/en/events/2011/worlds11/round-3-all-over-in-the-glint-of-a-hawks-eye)
 
 Fittingly for a tournament dedicated to the **Magic** players of the world, showcasing National Teams and patriotic spirit from its competitors, the second round would feature a match between two players from the far side of the globe. Also appropriate to a tournament enshrining the greatest players in the world, one of them would be a new Hall of Famer.
 

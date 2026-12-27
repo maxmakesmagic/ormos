@@ -71,5 +71,5 @@ Going in to the event, Kai felt that *Onslaught* Rochester was too random, sayin
 
 ### Also This Week
 
-*   January 18, 2004: A year after coming second to Kai in Chicago, Nicolai Herzog gets his second Pro Tour win at [Pro Tour–Amsterdam](https://web.archive.org/web/20090123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptams04), defeating Farid Meraghni, Olivier Ruel, and Osamu Fujita in the Top 8.
+*   January 18, 2004: A year after coming second to Kai in Chicago, Nicolai Herzog gets his second Pro Tour win at [Pro Tour–Amsterdam](/en/articles/event-coverage/undated/live-coverage-of-2004-pro-tour-amsterdam), defeating Farid Meraghni, Olivier Ruel, and Osamu Fujita in the Top 8.
 *   January 20, 2007: The color pie goes haywire at the *Planar Chaos* Prerelease.

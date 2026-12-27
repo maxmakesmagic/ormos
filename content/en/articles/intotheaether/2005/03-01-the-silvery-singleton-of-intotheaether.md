@@ -72,7 +72,7 @@ render_recovery:
 ---
 ## Singleton ideas for Artifact Week
 
-First off, sorry about constantly saying “this weekend” [last week](/en/articles/intotheaether/2005/02-22-betrayers-ink-eyes-and-wotc-elf) when talking about the *Betrayers of Kamigawa* Release Events. Sometimes writing articles in advance can really mess up a person's head. Rest assured the [Release Events](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405) really are *this* weekend. Honest.
+First off, sorry about constantly saying “this weekend” [last week](/en/articles/intotheaether/2005/02-22-betrayers-ink-eyes-and-wotc-elf) when talking about the *Betrayers of Kamigawa* Release Events. Sometimes writing articles in advance can really mess up a person's head. Rest assured the [Release Events](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) really are *this* weekend. Honest.
 
 One of the things I didn't touch on when focusing on the many Premiere Events, Premiere Leagues, Drafts, etc. during this weekend's fun is the fact that you also can begin playing with *Betrayers of Kamigawa* in your Constructed decks. In fact, since *Betrayers* officially went on sale yesterday for ***Magic** Online*, many of you are probably already beginning to add wicked Ninja action to your decklists.
 
@@ -457,7 +457,7 @@ This last one isn't an artifact-focused deck per se. But it's worth noting that 
 
 Speaking of other formats, keep in mind that the exercise I just went through holds true generally in constructed. That is, these are mechanics that can form the basis of almost any artifact-based deck in the Casual Constructed room. I focused on Singleton because I would argue that Singleton forces you to explore mechanics more fully as opposed to zeroing in on specific cards with that mechanic. As a result, Singleton deckbuilding can be daunting. Allow these initial ideas to push you on your way.
 
-Based on recent e-mail I've received, there is both a lot of excitement and a lot of confusion about [Vanguard](https://web.archive.org/web/20050301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article121604). As I have more information to share, I will certainly do so. Before the **Magic** Invitational, I'm sure, I'll dedicate an entire article to the wonder that is Vanguard. Speaking of the Invitational, don't forget to [cast your votes](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/node/579501) for who participates. I've heard a rumor that some future ***Magic** Online* events will give someone an opportunity to hang out with the Pros there at E3. For this, too, stay tuned.
+Based on recent e-mail I've received, there is both a lot of excitement and a lot of confusion about [Vanguard](/en/articles/magiconline/2004/12-16-vanguard-online). As I have more information to share, I will certainly do so. Before the **Magic** Invitational, I'm sure, I'll dedicate an entire article to the wonder that is Vanguard. Speaking of the Invitational, don't forget to [cast your votes](https://web.archive.org/web/20050301000000/https://magic.wizards.com/en/node/579501) for who participates. I've heard a rumor that some future ***Magic** Online* events will give someone an opportunity to hang out with the Pros there at E3. For this, too, stay tuned.
 
 I hope to see you online this weekend! *Betrayers of Kamigawa* is here! Woo!
 

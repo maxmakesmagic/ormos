@@ -151,7 +151,7 @@ Of course, not far behind them are a horde of voracious pros looking to take adv
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20080810000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/denver08): Fact Sheet
+*   [Info](/en/events/2008/denver08/grand-prixdenver): Fact Sheet
 
     *by Event Coverage Staff*
 

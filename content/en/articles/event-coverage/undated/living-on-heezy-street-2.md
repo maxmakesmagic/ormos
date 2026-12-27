@@ -48,7 +48,7 @@ render_recovery:
 ---
 [日本語の取材へ](https://web.archive.org/web/20220123225348/https://magic.wizards.com/en/node/543291)
 
-![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg)[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](https://web.archive.org/web/20220820000433/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home)
+![](https://i.ormos.uk/c6/95/c69514b017cfb257483bca5773ebc766c2f749b066cd29a49cb2a7c0b8617cee.jpg)[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](/en/articles/uncategorised/undated/magic-podcast)
 
 Living on the beach, playing a game and cashing in on a cool $40,000…what more could a **Magic** fan ask for?
 

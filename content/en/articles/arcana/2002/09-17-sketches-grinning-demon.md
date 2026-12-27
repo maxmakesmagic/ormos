@@ -84,7 +84,7 @@ render_recovery:
   - Grinning Demon
   occurrences: 2
 ---
-Today's "Sketches" looks at the *Onslaught* black rare, Grinning Demon, which was [previewed](https://web.archive.org/web/20020917000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/feature/20020909a) on the [Sideboard](https://web.archive.org/web/20020917000000/http://www.wizards.com/sideboard) last week.
+Today's "Sketches" looks at the *Onslaught* black rare, Grinning Demon, which was [previewed](/en/articles/event-coverage/2002/09-09-onslaught-preview-grinning-demon) on the [Sideboard](https://web.archive.org/web/20020917000000/http://www.wizards.com/sideboard) last week.
 
 ### 1\. Art Description
 

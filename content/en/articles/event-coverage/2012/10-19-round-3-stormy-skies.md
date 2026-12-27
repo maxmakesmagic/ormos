@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Ivan Floch (RUG) vs. Conley Woods (Jund)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm2)
+[Ivan Floch (RUG) vs. Conley Woods (Jund)](/en/events/2012/ptrtr12/round-2-blood-brawl)
 
 ## William Jensen (Storm) vs. Shahar Shenhar (White-Blue-Red Delver)
 
-[Christian Calcano (Doran) vs. Geoffrey Siron (Tron)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm4)
+[Christian Calcano (Doran) vs. Geoffrey Siron (Tron)](/en/events/2012/ptrtr12/round-4-fulmination-against-liberation)
 
 * * *
 

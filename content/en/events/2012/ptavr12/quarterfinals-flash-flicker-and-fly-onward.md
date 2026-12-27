@@ -60,11 +60,11 @@ archive_source:
   sha256: 1d82b412d1ef4c71ef0f8d7a7b78146a166e8e4378372557b23bc95b11e61085
 render_recovery: []
 ---
-[Stanislav Cifka (Reanimator) vs. Naoki Shimizu (Wolves and Angels)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm16)
+[Stanislav Cifka (Reanimator) vs. Naoki Shimizu (Wolves and Angels)](/en/events/2012/ptavr12/round-16-feature-match-dancing-with-werewolves)
 
 ## Joshua Cho (Wolves and Angels) vs. Thomas Holzinger (Wolves and Angels)
 
-[Jon Finkel (Geists) vs. Alexander Hayne (White-Blue Miracle)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
+[Jon Finkel (Geists) vs. Alexander Hayne (White-Blue Miracle)](/en/events/2012/ptavr12/quarterfinals-one-miraculous-match)
 
 Naoki Shimizu took his seat for the Quarterfinals with nervous excitement written on his face. "It's the same chair," he said, pointing. "The same as my last feature match." He won that match over Stanislav Cifka to earn his spot in this Top 8. This is his second crack at Sunday play. The last was at Pro Tour Austin, where he first came into the public eye with a third-place finish. This weekend he's played a version of the popular White-Red-Green deck that keys off the power of [Wolfir Silverheart](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wolfir+Silverheart), [Huntmaster of the Fells](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) and [Restoration Angel](https://web.archive.org/web/20120513000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restoration+Angel).
 

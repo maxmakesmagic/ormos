@@ -80,7 +80,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Two weeks ago, [I put up two polls](https://web.archive.org/web/20130402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/239), one with ten options for a **Magic** deck-building topic, and another with ten options for an entirely non-**Magic** topic. The end result? I'm going to take the top voted topic in each category—then find a way to talk about both of them in one article. 
+Two weeks ago, [I put up two polls](/en/articles/reconstructed/2013/03-19-this-article-doesnt-exist), one with ten options for a **Magic** deck-building topic, and another with ten options for an entirely non-**Magic** topic. The end result? I'm going to take the top voted topic in each category—then find a way to talk about both of them in one article. 
 
 Ready to see the results? Check it out!
 
@@ -174,7 +174,7 @@ It was a miraculous season. The team played to their outs, rattling off game aft
 
 They were down eleven and a half games with just over thirty days left in the season. (For reference, the way baseball standings work, you have to win and the team in first has to lose for you to go up a game.) The Mariners proceeded to make one of the most dramatic comebacks in major league history by winning twenty-five of their last thirty-six games—all while the other teams in the league began to slide.
 
-When the dust settled, the Mariners ended up tied for first—and then, in Brad Nelson and Guillaume Matignon [Player-of-the-Year style](https://web.archive.org/web/20130402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/feature/poy), had to play a tiebreaker game to determine who would advance to the playoffs. They won, advancing to the playoffs for the first time ever. 
+When the dust settled, the Mariners ended up tied for first—and then, in Brad Nelson and Guillaume Matignon [Player-of-the-Year style](/en/events/2011/ptpar11/player-of-the-year-match-the-full-nelson), had to play a tiebreaker game to determine who would advance to the playoffs. They won, advancing to the playoffs for the first time ever. 
 
 While they didn't end up winning the World Series, the playoffs were still remarkable. There was even a single at-bat that became the [Craig Jones](https://www.youtube.com/watch?v=4t0pzLnSWw0) [Lightning Helix](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) of Seattle baseball—it's so famous it even has [its own Wikipedia page](http://en.wikipedia.org/wiki/The_Double_%28Seattle_Mariners%29)! The feeling in Seattle was absolutely electric. 
 
@@ -241,7 +241,7 @@ What are some examples? Well, here are four common times you might want to play 
 
   
 
-While those are notes for Limited, a similar issue crops in Constructed. Some players will continually build each archetype with a preconceived number of lands. However, depending on the deck's curve or needs that number should actually fluctuate quite a bit. When Simon Görtzen won [Pro Tour San Diego](https://web.archive.org/web/20130402000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsd10/welcome) with Jund, one of his big "innovations" was to simply play twenty-seven lands—and that was on top of two [Rampant Growth](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)s, to boot! All of the "manlands" like [Raging Ravine](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) and [Lavaclaw Reaches](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaclaw+Reaches) allowed him to safely play more lands with ease. 
+While those are notes for Limited, a similar issue crops in Constructed. Some players will continually build each archetype with a preconceived number of lands. However, depending on the deck's curve or needs that number should actually fluctuate quite a bit. When Simon Görtzen won [Pro Tour San Diego](/en/events/2010/ptsd10/gortzen-goes-all-the-way-in-san-diego) with Jund, one of his big "innovations" was to simply play twenty-seven lands—and that was on top of two [Rampant Growth](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth)s, to boot! All of the "manlands" like [Raging Ravine](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine) and [Lavaclaw Reaches](https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaclaw+Reaches) allowed him to safely play more lands with ease. 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raging+Ravine"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Raging+Ravine"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20130402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaclaw+Reaches"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Lavaclaw+Reaches"></a></div></div></td></tr></tbody></table>
 
@@ -325,7 +325,7 @@ I never *planned* to do it alone. That was just the reality of the situation.
 
 Let me back up.
 
-The 2012 iteration of the yearly [**Magic** Cruise](https://web.archive.org/web/20130402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/132) had targeted Alaska as its destination. A good college friend of mine lived in Skagway, working on some of the tourist attractions, and, when I told her that I was coming, we chatted and she pulled some strings to set me up with what she felt was the absolute most incredible thing to do in Skagway: climb Laughton Glacier. 
+The 2012 iteration of the yearly [**Magic** Cruise](/en/articles/feature/2011/02-28-the-magic-cruise-3) had targeted Alaska as its destination. A good college friend of mine lived in Skagway, working on some of the tourist attractions, and, when I told her that I was coming, we chatted and she pulled some strings to set me up with what she felt was the absolute most incredible thing to do in Skagway: climb Laughton Glacier. 
 
 The plan was this. I would get off the boat at 7 a.m. and head to the train station. About halfway through, the train would make a special stop just for me—my friend had told the conductor where she wanted him to drop me off—and then I would hike up through the forest for a couple miles. Eventually, I would reach Laughton Glacier. I had to be back down by 4 p.m. for the train to pick me up or I wouldn't make it back to the ship in time.
 
@@ -361,7 +361,7 @@ Maybe there's a great deck you like that can't beat one particular, less-popular
 
 Maybe there's a matchup so bad that you can't win unless you sideboard eleven cards. Rather than waste eleven sideboard slots, it might be better to take the risk of not playing against it.
 
-Maybe you have a great new deck, but are hesitant about playing it because nobody else has talked about it. There must be a reason nobody else is playing it, right? Well, every new deck starts off somewhere. I remember I had the Elves combo deck for [Pro Tour Berlin](https://web.archive.org/web/20130402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome)—but opted not to play it because I was concerned about taking a risk with something brand new. It's so clear in retrospect that I should have just played it... but at the moment, I was concerned about taking such a big risk at my first Pro Tour. 
+Maybe you have a great new deck, but are hesitant about playing it because nobody else has talked about it. There must be a reason nobody else is playing it, right? Well, every new deck starts off somewhere. I remember I had the Elves combo deck for [Pro Tour Berlin](/en/events/2008/ptber08/lsv-elves-equals-champion)—but opted not to play it because I was concerned about taking a risk with something brand new. It's so clear in retrospect that I should have just played it... but at the moment, I was concerned about taking such a big risk at my first Pro Tour. 
 
 Don't be afraid to be crazy and take some risks—provided they're thought out, of course. You, too, could go on the adventure of a lifetime.
 

@@ -187,4 +187,4 @@ Finishing Things Up
 As long as your expectations are in line with reality, you can take advantage of the cards that are playable, but inessential, in most decks to round out your decks. So while you shouldn't count on getting a late [Plague Stinger](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Stinger), or seeing a [Kemba's Skyguard](https://web.archive.org/web/20110419000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kemba%27s+Skyguard) seventh pick, if you need a playable black three-drop or a good finisher in blue or green, you shouldn't have much trouble getting one.
 
   
-[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](https://web.archive.org/web/20110419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/04062011d)
+[![](https://i.ormos.uk/20/63/2063d20692d240f2f1a11d4c4a2faeffaca60ab9dcb7e1e6d855692b4a9cf0b2.jpg)](/en/articles/magiconline/2011/04-07-magic-online-urzas-destiny-release-event-news)

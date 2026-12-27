@@ -62,8 +62,8 @@ render_recovery: []
 ---
 ## Lukas Blohon (Birthing Pod) vs. Mamoru Nagai (Three-Color Ramp)
 
-[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_1)  
-[Quarterfinal - Matt Costa (White-Blue Delver) vs. Jon Finkel (Delver-Spirits)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_3)
+[Quarterfinal - Brian Kibler (Wolf Run Ramp) vs. Denniz Rachid (Delver-Humans)](/en/events/2012/ptdka12/quarterfinal-on-the-hunt)  
+[Quarterfinal - Matt Costa (White-Blue Delver) vs. Jon Finkel (Delver-Spirits)](/en/events/2012/ptdka12/quarterfinal-captain-of-the-team-of-captains)
 
 The talk leading into Pro Tour *Dark Ascension* focused on two decks: Humans and Delver. The chatter turned out to be correct as both of those archetypes represented nearly half the field in Honolulu, but you wouldn't guess that by looking at the Lukas Blohon/Mamoru Nagai quarterfinal match. Nagai, the lone representative of Japan in the Top 8, had opted to battle with a unique version of Wolf Run Ramp featuring black. It was inspired, in part, by versions that have been floating around after being created by ChannelFireball's Conley Woods.
 

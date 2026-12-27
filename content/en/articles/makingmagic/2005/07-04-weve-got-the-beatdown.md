@@ -77,7 +77,7 @@ archive_source:
   sha256: a5446d3ff9e879fed45b4934d1c799ad51482f798edbe4669669c5268d8cd454
 render_recovery: []
 ---
-*Wizards of the Coast is out of the office for the Independence Day holiday, and will return with new articles beginning Tuesday, July 5th. In case you missed it, what follows is the article that ran in this slot last week. In the meantime, [this week's feature article](https://web.archive.org/web/20050704000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/272) on* Ninth Edition *is already up for your holiday reading pleasure. See you tomorrow!*
+*Wizards of the Coast is out of the office for the Independence Day holiday, and will return with new articles beginning Tuesday, July 5th. In case you missed it, what follows is the article that ran in this slot last week. In the meantime, [this week's feature article](/en/articles/feature/2005/07-04-countdown-to-ninth-edition-2) on* Ninth Edition *is already up for your holiday reading pleasure. See you tomorrow!*
 
 *Scott Johns, **magicthegathering.com** Content Manager*
 
@@ -127,7 +127,7 @@ While thinking about the theme, I thought it might be interesting to look into a
 >  2/2  
 >  During your upkeep, take 1 damage if Vengeful Zombies are in your graveyard.
 
-The reason for the change was that we were worried about the memory issues. The change also had the nice side benefit of encouraging the player to play with other zombies. (See my old column “[I CC Dead People](https://web.archive.org/web/20050704000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr61)” if you're interested in the fate of the zombies.) 
+The reason for the change was that we were worried about the memory issues. The change also had the nice side benefit of encouraging the player to play with other zombies. (See my old column “[I CC Dead People](/en/articles/makingmagic/2003/03-03-i-cc-dead-people)” if you're interested in the fate of the zombies.) 
 
 **![Carnophage](https://i.ormos.uk/68/b1/68b1b9b5275f2fb6bb0a77f370ce64811c9798ae54f3d97ae7375e602db6c917.jpg)**
 

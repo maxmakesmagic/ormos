@@ -307,7 +307,7 @@ The deck was called Counter-Mizzet in the coverage but after the tournament the 
 </div>
 </section>
 
-In 2006, Guillaume broke new ground as he achieved the first Top 8 of his career at [Grand Prix–Torino](https://web.archive.org/web/20070427000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gptori06/welcome) and quickly followed it up with another before making it to the Top 32 of [Pro Tour–Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2). Not only was Torino his first Top 8, but it was the first time Guillaume experienced success in Limited at the highest levels of competition. 
+In 2006, Guillaume broke new ground as he achieved the first Top 8 of his career at [Grand Prix–Torino](/en/events/2006/gptori06/dust-settles-at-mega-gp) and quickly followed it up with another before making it to the Top 32 of [Pro Tour–Kobe](/en/articles/event-coverage/undated/merkels-time-is-now-2). Not only was Torino his first Top 8, but it was the first time Guillaume experienced success in Limited at the highest levels of competition. 
 
 "I was very happy. I had never prepared that much for a Limited PT before and it paid off," explained Guillaume, but he also confessed he is happy with the label of Constructed specialist. "I like Limited but I prefer Constructed, and consequently I spend more time playing Constructed so yes, I would say I'm more a Constructed specialist."
 
@@ -343,7 +343,7 @@ Guillaume had not given much thought to what changes he would make to the deck w
 
 ### Relive the Finals
 
-Did you miss the live webcast? Don't have time to watch the full 90-minute archive video of [Guillaume Wafo-Tapa dispatching Kazuya Mitamura in the finals](https://web.archive.org/web/20070427000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) of Pro Tour–Yokohama? Check out our Finals Highlights, fresh from the editing bay of Mr. Evan Erwin.
+Did you miss the live webcast? Don't have time to watch the full 90-minute archive video of [Guillaume Wafo-Tapa dispatching Kazuya Mitamura in the finals](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) of Pro Tour–Yokohama? Check out our Finals Highlights, fresh from the editing bay of Mr. Evan Erwin.
 
 ![](https://magic.wizards.com/sites/all/themes/wiz_mtg/img/interface/video-place-holder.png)
 

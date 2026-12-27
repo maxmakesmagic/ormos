@@ -191,7 +191,7 @@ A few cards flip off the deck before hitting a [Bituminous Blast](https://web.ar
 
   
 
-You can see the full Top 8 deck lists [here](https://web.archive.org/web/20090824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/53a). After watching Kowal get his Block Championship title, I headed back to my hotel for some much-needed rest. 
+You can see the full Top 8 deck lists [here](/en/articles/feature/2009/08-24-2009-block-championship-top-8-deck-lists). After watching Kowal get his Block Championship title, I headed back to my hotel for some much-needed rest. 
 
 ### Friday – Kicking it Old School and Messing with the Zohar
 
@@ -328,7 +328,7 @@ Itou Hiromichi, from Hiroshima, Japan, is a ten-year veteran of **Magic**. He ma
 
   
 
-You can see all the Vintage Championship Top 8 deck lists [here](https://web.archive.org/web/20090824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/53b).
+You can see all the Vintage Championship Top 8 deck lists [here](/en/articles/feature/2009/08-24-2009-vintage-championship-top-8-deck-lists).
 
 A short while after 2 p.m., well into the second round of the Vintage tournament, my eyes were drawn across the room to the beginning of the first round of the first of two PTQs for [Pro Tour–Austin](https://web.archive.org/web/20090824000000/https://magic.wizards.com/en/node/640101). A group of 171 players signed up for the qualifier, which is a pretty big number for a PTQ. That many players meant eight rounds of Swiss before the cut to Top 8. This was going to be a long night.
 
@@ -577,7 +577,7 @@ Ernest Turck must have realized this, because he took his [Lion's Eye Diamond](h
 
   
 
-You can see all the Top 8 deck lists from the Legacy Championship [here](https://web.archive.org/web/20090824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/53c).
+You can see all the Top 8 deck lists from the Legacy Championship [here](/en/articles/feature/2009/08-24-2009-legacy-championship-top-8-deck-lists-2).
 
 I suppose I'm omitting a fairly important detail here. The conclusion of both the Legacy Championships and PTQ were slightly delayed BY A FIRE! No joke, I was in the process of showing a couple of friends around their first Gen Con when, all of a sudden, the fire alarm starts blaring. Naturally, the herd of gamers occupying the room simply stared in stunned silence for solid thirty seconds before reluctantly heading to the exits. I think Brian David-Marshall put it best when he told me his story. He had just cracked open the second pack in a draft when the alarm started going off. He glanced around the table, saw that no one was really making a strong move to leave, and then offered a solution. "Do we all agree that we would rather burn to death than have to put this on hold and come back to it?" When everyone else nodded, he just laughed and went back to making his pick.
 

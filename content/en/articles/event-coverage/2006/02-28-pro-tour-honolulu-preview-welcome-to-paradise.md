@@ -53,9 +53,9 @@ render_recovery:
 ---
 HONOLULU – “I'm just happy to be here.”
 
-**PRO TOUR FACT SHEET** Get the lowdown on the venue location, player registration, side events, and much more by visiting the [Pro Tour-Honolulu Fact Sheet](https://web.archive.org/web/20060228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts).
+**PRO TOUR FACT SHEET** Get the lowdown on the venue location, player registration, side events, and much more by visiting the [Pro Tour-Honolulu Fact Sheet](/en/events/2005/honolulu06/2006-pro-tourhonolulu).
 
-That is a commonly used platitude in all competitive fields of endeavor, but in the case of at least one [Pro Tour-Honolulu](https://web.archive.org/web/20060228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts) participant the words rang true. I ran into PTQ winner Josh Witaanan on Sunday and he looked like he had been beaten with a happy stick. In addition to the free airfare he had won along with his elusive blue envelope, Josh and his fellow-qualified pals had found a hotel room for under $100 a night overlooking Waikiki Beach – and the blue surf crashing against it.
+That is a commonly used platitude in all competitive fields of endeavor, but in the case of at least one [Pro Tour-Honolulu](/en/events/2005/honolulu06/2006-pro-tourhonolulu) participant the words rang true. I ran into PTQ winner Josh Witaanan on Sunday and he looked like he had been beaten with a happy stick. In addition to the free airfare he had won along with his elusive blue envelope, Josh and his fellow-qualified pals had found a hotel room for under $100 a night overlooking Waikiki Beach – and the blue surf crashing against it.
 
 “I have to tell you,” beamed Josh. “If I make the Top 8 and have to choose between one last day on the beach and playing it out…I don't know which one I would choose. I'm not kidding.”
 
@@ -338,9 +338,9 @@ Olivier will be playing catch-up on the format with apparently blue-haired Pro T
 
 Olivier may find himself in the unique position of being able to cherry-pick from the results of several teams, and the deck he chooses will certainly be one we pay careful attention to early on in the tournament. Also look for Randy Buehler to follow up on the Road Warrior's travails with the Visa department of the U.S. Embassy as he continues his wildly popular Pro Tour podcasts.
 
-[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](https://web.archive.org/web/20060228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home)
+[![](https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg)](/en/articles/uncategorised/undated/magic-podcast)
 
-The podcasts are a great way to experience the sounds and energy of the Pro Tour in a way that has never been available through event coverage in the past. You can sign up to subscribe for the RSS feed by going [here](https://web.archive.org/web/20060228000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home). Even though it is called a podcast, you do not need an iPod to listen to it. You can use your computer and listen to the files right from your desktop as you read the coverage.
+The podcasts are a great way to experience the sounds and energy of the Pro Tour in a way that has never been available through event coverage in the past. You can sign up to subscribe for the RSS feed by going [here](/en/articles/uncategorised/undated/magic-podcast). Even though it is called a podcast, you do not need an iPod to listen to it. You can use your computer and listen to the files right from your desktop as you read the coverage.
 
 You can also expect to find Randy tracking down the latest developments among the Japanese players who brought you GhaziGlare at Worlds. Tsuyoshi Fujita continues to be a solitary figure on the Japanese deck design scene, preferring to work alone (to his and Shuhei Nakamura's profit), but the other top pros have been pulling together.
 

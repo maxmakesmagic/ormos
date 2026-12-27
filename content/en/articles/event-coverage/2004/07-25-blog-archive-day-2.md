@@ -496,8 +496,8 @@ Here is the deck by deck breakdown of the Top 64 and where they stood after one 
 
 And the beat goes on…
 
-Consider this event and [Grand Prix Orlando](https://web.archive.org/web/20040725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gporl04/welcome) as a two pronged preview of the Constructed portions of 2004 World Championships. The Block results from Orlando and the Standard results from here in Malaysia show Affinity to be an early front runner in both disciplines.
+Consider this event and [Grand Prix Orlando](/en/events/2004/gporl04/osyp-overwhelms-grand-prix-orlando) as a two pronged preview of the Constructed portions of 2004 World Championships. The Block results from Orlando and the Standard results from here in Malaysia show Affinity to be an early front runner in both disciplines.
 
 All five of the 7-0 decks from yesterday's action were Affinity decks. The only other deck to not take a loss at 6-0-1 was Nick Wong's Singapore Slide deck. Here are all the top decklists and I will be back later to update you on some of the interesting decks bobbing below the surface. Joining Nick at the top tables are Royce Chai with Beasts and Ivan Lim with Elf and Nail. Nick and Royce both have very good match-ups against Affinity and should be in good position to cut a swath through the Affinity all the way to the Top 8.
 
-Be sure to check out the decklists [here](https://web.archive.org/web/20040725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gpkl04/day1decks).
+Be sure to check out the decklists [here](/en/events/2004/gpkl04/decklists-undefeated-day-one-decks).

@@ -103,7 +103,7 @@ My rating scale will be one through five:
 
 So let’s hop in our Wayback Machine and travel back to the beginning of 2002.
 
-### Week #1 (January 1, 2002) – “[In the Beginning](https://web.archive.org/web/20031124000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/1)” (\*\*)
+### Week #1 (January 1, 2002) – “[In the Beginning](/en/articles/feature/2002/01-02-in-the-beginning)” (\*\*)
 
 Technically speaking this wasn’t an official “Making **Magic**” column. It was written as my first column, but we decided to start the site of Janurary 1st, a Tuesday. That meant there wasn’t going to be a Monday column for the first week. This piece ended up as the site’s very first feature. If you weren’t around for the site’s original launch, this column will give you a chance to see how I pitched the site on its very first day.
 

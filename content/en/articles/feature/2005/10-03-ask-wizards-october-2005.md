@@ -116,7 +116,7 @@ render_recovery:
 
 ### October 25, 2005
 
-**Q:** "In a [recent article](https://web.archive.org/web/20051003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr191), Mark Rosewater pointed out that blocks would now be designed to play better with the blocks next to them in the standard format. How much of a power level increase, compared to previous Standard formats, did you expect when implementing better inter-block design?"  
+**Q:** "In a [recent article](/en/articles/makingmagic/2005/08-29-state-of-design-2005), Mark Rosewater pointed out that blocks would now be designed to play better with the blocks next to them in the standard format. How much of a power level increase, compared to previous Standard formats, did you expect when implementing better inter-block design?"  
  --Jobi  
  Montrose, CA
 
@@ -194,7 +194,7 @@ We would have rejected Bob Maher's original submission in 2004 had he not asked 
 
 "Thanks for your question, Anthony. For those of you who don't know, Anthony is referring to flavor text in which a quote is attributed to a presumed outside source, like a book, poem or song. (Quotes from the 'Sarpadian Empires' in particular can be found on *Fallen Empires* cards like [Aeolipile](https://web.archive.org/web/20051003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeolipile), [Basal Thrull](https://web.archive.org/web/20051003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Thrull), and [Fungal Bloom](https://web.archive.org/web/20051003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fungal+Bloom).)
 
-"With the exceptions of the [Love Song of Night and Day](https://web.archive.org/web/20051003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/145) (which is a complete poem written for the purposes of being quoted on many *Mirage* and *Visions* cards) and real-world quotations (see for example the *Eighth Edition* versions of [Cowardice](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cowardice) and [Naturalize](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize)), the books and other texts quoted in **Magic** flavor text are fictional.
+"With the exceptions of the [Love Song of Night and Day](/en/articles/feature/2003/04-14-the-love-song-of-night-and-day) (which is a complete poem written for the purposes of being quoted on many *Mirage* and *Visions* cards) and real-world quotations (see for example the *Eighth Edition* versions of [Cowardice](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cowardice) and [Naturalize](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize)), the books and other texts quoted in **Magic** flavor text are fictional.
 
 "Books, poems, songs, chants, scrolls, sayings and other bits of written lore are made up by **Magic** world-builders and flavor text writers in the same way that characters, objects and locations are. *[Knights of Thorn](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knights%2Bof%2BThorn)*, the *[Drudge Skeletons](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drudge%2BSkeletons)* and the *[Anger](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Anger)* are fictional elements of the **Magic** fantasy world in the same way that [Akroma](https://web.archive.org/web/20051003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma), the [Mirari](https://web.archive.org/web/20051003000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirari) and the [Tree of Tales](https://web.archive.org/web/20051003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tree%2Bof%2BTales) are. In most cases it's not necessary (or possible!) to create the entire text from which the flavor text is fictionally taken -- it's enough that their existence is implied, and the details are left to the imagination."
 
@@ -286,7 +286,7 @@ We would have rejected Bob Maher's original submission in 2004 had he not asked 
 </div>
 </section>
 
-"You can read about that and many other famous mana engine decks (including the hysterical 'Horsecraft Deck' played by our own Randy Buehler and Mike Turian at Worlds '98) in a great article by Aaron Forsythe, '[Decks with Horsepower](https://web.archive.org/web/20051003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb45)'."
+"You can read about that and many other famous mana engine decks (including the hysterical 'Horsecraft Deck' played by our own Randy Buehler and Mike Turian at Worlds '98) in a great article by Aaron Forsythe, '[Decks with Horsepower](/en/articles/uncommonknowledge/2002/11-06-decks-with-horsepower)'."
 
   
 
@@ -399,7 +399,7 @@ We would have rejected Bob Maher's original submission in 2004 had he not asked 
 
 ### October 5, 2005
 
-**Q:** "When an article has unique artwork for it, like a card with fake text (such as in '[Snack Time with Vorthos](https://web.archive.org/web/20051003000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc2)' by Matt Cavotta - specifically his 'Sekki, Pronounciation's Guide') who creates that? Does the author just submit his text and someone decides it would be clever to add it, or did the author request it?"  
+**Q:** "When an article has unique artwork for it, like a card with fake text (such as in '[Snack Time with Vorthos](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos)' by Matt Cavotta - specifically his 'Sekki, Pronounciation's Guide') who creates that? Does the author just submit his text and someone decides it would be clever to add it, or did the author request it?"  
  --Scott, USA
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:

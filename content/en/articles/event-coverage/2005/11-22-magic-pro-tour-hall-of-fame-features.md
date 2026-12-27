@@ -48,12 +48,12 @@ render_recovery: []
 
 ### 2013 Features
 
-*   [Introducing the Class of 2013](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/258)
+*   [Introducing the Class of 2013](/en/articles/theweekthatwas/2013/08-02-introducing-the-2013-hall-of-fame-class)
 
 ### 2012 Features
 
-*   [Introducing the Class of 2012](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/205)
-*   [Feature: Hall of Fame By The Numbers](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/201a)
+*   [Introducing the Class of 2012](/en/articles/theweekthatwas/2012/07-27-introducing-the-2012-pro-tour-hall-of-fame-class)
+*   [Feature: Hall of Fame By The Numbers](/en/articles/feature/2012/06-29-hall-of-fame-by-the-numbers)
 
 ### 2011 Features
 
@@ -62,22 +62,22 @@ render_recovery: []
 ### 2010 Features
 
 *   [The Class of 2010](http://www.youtube.com/watch?v=8aV_ekJfJxQ)
-*   [Snepvangers Added to 2010 Hall of Fame Class](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/107)
+*   [Snepvangers Added to 2010 Hall of Fame Class](/en/articles/theweekthatwas/2010/09-10-where-are-we-i-cant-read-this-expedition-map)
 
 ### 2009 Features
 
-*   [The Class of 2009](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/50)
-*   [Roundtable Discussion with the 2009 Inductees](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/52)
+*   [The Class of 2009](/en/articles/theweekthatwas/2009/08-07-2009-pro-tour-hall-of-fame-class)
+*   [Roundtable Discussion with the 2009 Inductees](/en/articles/theweekthatwas/2009/08-21-hall-of-fame-roundtable)
 
 ### 2008 Features
 
-*   [The Class of 2008](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/2)
+*   [The Class of 2008](/en/articles/theweekthatwas/2008/09-05-introducing-the-2008-hall-of-fame-class)
 *   [Video: Hall of Fame Induction Ceremony](http://www.youtube.com/watch?v=pgH-XdF9W8g)
 
 ### 2007 Features
 
-*   [Feature: Year Three of the Hall of Fame](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/417)
-*   [The Class of 2007](https://web.archive.org/web/20051122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd296)
+*   [Feature: Year Three of the Hall of Fame](/en/articles/feature/2007/08-06-time-for-a-new-class)
+*   [The Class of 2007](/en/articles/theweekthatwas/2007/09-07-the-class-of-2007)
 
   
   

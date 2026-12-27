@@ -63,14 +63,14 @@ With the win, the Community team earned a free *Mirrodin* Block draft set to eve
 
 *   *by Event Coverage Staff*
 
-    [Profiles](https://web.archive.org/web/20110614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/722): Wizards Participants  
+    [Profiles](/en/articles/arcana/2011/05-31-2011-community-cup-the-wizards-team): Wizards Participants  
 
 *   *by Event Coverage Staff*
 
-    [Profiles](https://web.archive.org/web/20110614000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/717): Community Participants
+    [Profiles](/en/articles/arcana/2011/05-24-2011-community-cup-the-community-team): Community Participants
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20110614000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/05192011d): 2011 Community Cup Event Details  
+    [Info](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details): 2011 Community Cup Event Details  
 
 ## INFORMATION
 

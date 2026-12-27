@@ -104,7 +104,7 @@ Year One
 **Codename:** "Control"/"Alt"/"Delete"  
 **Printed Name:** *Ravnica*/*Guildpact*/*Dissension*  
 **My Pitch:** A gold set that isn't *Invasion*  
-**My Original Articles On The Design:** "[City Planning, Part I](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr192)," "[Part II](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr193)," "[Part III](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr194)"
+**My Original Articles On The Design:** "[City Planning, Part I](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr192)," "[Part II](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr193)," "[Part III](/en/articles/makingmagic/2005/09-19-city-planning-part-iii)"
 
 ![](https://i.ormos.uk/d2/ea/d2eae335743c8563850f3b1782f55f59861b487f0d91403bfc9d0b01f6d163e5.png)  
 
@@ -125,7 +125,7 @@ Year Two
 **Codename:** "Snap"/"Crackle"/"Pop"  
 **Printed Name:** *Time Spiral*/*Planar Chaos*/*Future Sight*  
 **My Pitch:** A return to Dominaria with a time-based mechanical theme  
-**My Original Articles On The Design:** "[Blast from the Past](https://web.archive.org/web/20121203000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr244)," "[Needing a Little Time](https://web.archive.org/web/20121203000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr245)," "[Plenty of Time](https://web.archive.org/web/20121203000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr246)," "[Purple Reign](https://web.archive.org/web/20121203000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr247)"
+**My Original Articles On The Design:** "[Blast from the Past](/en/articles/makingmagic/2006/09-04-blast-from-the-past)," "[Needing a Little Time](/en/articles/makingmagic/2006/09-11-needing-a-little-time)," "[Plenty of Time](/en/articles/makingmagic/2006/09-18-plenty-of-time)," "[Purple Reign](/en/articles/makingmagic/2006/09-25-purple-reign)"
 
 ![](https://i.ormos.uk/12/81/1281a45b3c4c089a3e3cad35efc5692e189777a474093d9cd2a2211e83bfd3f6.jpg)  
 
@@ -146,7 +146,7 @@ Year Three
 **Codename:** "Peanut"/"Butter"/"Jelly"/"Doughnut"  
 **Printed Name:** *Lorwyn*/*Morningtide*/*Shadowmoor*/*Eventide*  
 **My Pitch:** Tribal comes back but this time in a set optimized for the theme (including a world handpicked to maximize the tribal theme)  
-**My Original Articles On The Design:** "[A *Lorwyn*/*Lorwyn* Situation](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr296)," "[*Lorwyn* at All Costs](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr297)," "[*Lorwyn* One for the Team](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr298)," "[And the Rest](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr299)"
+**My Original Articles On The Design:** "[A *Lorwyn*/*Lorwyn* Situation](/en/articles/makingmagic/2007/09-10-a-lorwyn-lorwyn-situation)," "[*Lorwyn* at All Costs](/en/articles/makingmagic/2007/09-17-lorwyn-at-all-costs)," "[*Lorwyn* One for the Team](/en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team)," "[And the Rest](/en/articles/makingmagic/2007/10-01-and-the-rest)"
 
 ![](https://i.ormos.uk/94/c9/94c9dc2626069b1a3d30e80a2b36fcce505b10f92996c65710d306c36bc360d3.jpg)  
 
@@ -185,7 +185,7 @@ Year Five
 **Codename:** "Live"/"Long"/"Prosper"  
 **Printed Name:** *Zendikar*/*Worldwake*/*Rise of the Eldrazi*  
 **My Pitch:** Landsapalooza—i.e., "we finally do the lands matter set I have great faith in"  
-**My Original Articles On The Design:** "[Achieving *Zendikar*, Part I](https://web.archive.org/web/20121203000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/55)," "[Part II](https://web.archive.org/web/20121203000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/56)," "[Part III](https://web.archive.org/web/20121203000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/57)"
+**My Original Articles On The Design:** "[Achieving *Zendikar*, Part I](/en/articles/feature/2009/09-07-achieving-zendikar-part-i)," "[Part II](/en/articles/makingmagic/2009/09-14-achieving-zendikar-part-ii)," "[Part III](/en/articles/makingmagic/2009/09-21-achieving-zendikar-part-iii)"
 
 ![](https://i.ormos.uk/c7/b9/c7b93480ed34ae00abe9f7e1263aa089fc172abf6504e7db3603076b5f96f7a4.jpg)  
 
@@ -202,7 +202,7 @@ Year Six
 **Codename:** "Lights"/"Camera "/"Action"  
 **Printed Name:** *Scars of Mirrodin*/*Mirrodin Besieged*/*New Phyrexia*  
 **My Pitch:** Phyrexia's back!  
-**My Original Articles On The Design:** "[Something Wicked This Way Comes, Part I](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/107)," "[Part II](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/108)," "[Part III](https://web.archive.org/web/20121203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/109);" "[The Untold Story (Well, Until Today)](https://web.archive.org/web/20121203000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/137)"
+**My Original Articles On The Design:** "[Something Wicked This Way Comes, Part I](/en/articles/makingmagic/2010/09-05-something-wicked-this-way-comes-part-1)," "[Part II](/en/articles/makingmagic/2010/09-12-something-wicked-this-way-comes-part-2)," "[Part III](/en/articles/makingmagic/2010/09-19-something-wicked-this-way-comes-part-3);" "[The Untold Story (Well, Until Today)](/en/articles/makingmagic/2011/04-04-the-untold-story-well-until-today)"
 
 ![](https://i.ormos.uk/16/73/16738b704ecadf8e1529b0f25cfa06932130632b814c5ce66b95a9060308a893.jpg)  
 

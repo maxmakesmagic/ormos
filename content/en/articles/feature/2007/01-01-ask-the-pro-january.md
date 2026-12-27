@@ -214,7 +214,7 @@ I guess ending up working as a member of R&D could be a logical player's end-of-
 
 **A:** Hi again Fred,
 
-I don't know if you have followed ["The Great Designer Search"](https://web.archive.org/web/20070101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/home), but one of the tasks asked to the contestants in the beginning was: Explain three positive ways "mana screw" affects **Magic**.
+I don't know if you have followed ["The Great Designer Search"](/en/articles/greatdesignersearch/undated/the-great-designer-search), but one of the tasks asked to the contestants in the beginning was: Explain three positive ways "mana screw" affects **Magic**.
 
 If there's one luck factor players could or would want to get rid of, it is "mana screw." I'm not going to answer the question myself, but what came out from the exercise was that it is an integral part of the game and that it makes the game balanced. I'll let you read the message boards for more detailed answers.
 
@@ -295,7 +295,7 @@ You are basically bound to whatever the head judge decides. Just like in a court
 
 **A:** When it comes to choosing your deck for a Constructed event, you have to take into accounts various factors:
 
-*   The metagame: In other words, what is everyone else going to play or what do you expect to play against. ***Magic** Online* is the worldwide playing ground, and you can see there which decks are popular. Frank Karsten has been analysing the phenomenon in his column and has [done some interesting statistics](https://web.archive.org/web/20070101000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk17) on the difference between the Standard metagame at Worlds and the Standard metagame on ***Magic** Online*. I invite you to take a look at it and see how much similar both fields were. I would say that the field on ***Magic** Online* is about 65 percent reliable, which means that 65 percent of the decks you're going to see at a given competition are the decks you see on ***Magic** Online*. So how much should you consider ***Magic** Online* in your preparation? 65 percent.
+*   The metagame: In other words, what is everyone else going to play or what do you expect to play against. ***Magic** Online* is the worldwide playing ground, and you can see there which decks are popular. Frank Karsten has been analysing the phenomenon in his column and has [done some interesting statistics](/en/articles/onlinetech/2006/12-13-the-online-standard-and-extended-metagames) on the difference between the Standard metagame at Worlds and the Standard metagame on ***Magic** Online*. I invite you to take a look at it and see how much similar both fields were. I would say that the field on ***Magic** Online* is about 65 percent reliable, which means that 65 percent of the decks you're going to see at a given competition are the decks you see on ***Magic** Online*. So how much should you consider ***Magic** Online* in your preparation? 65 percent.
 
 *   The playtesting: Playtesting is not about all about tuning the deck you're going to play, it's about integrating the field. You need to know what to expect when you play against a popular deck. You need to have played a couple of games with a given deck to see what its weaknesses are. That way during your games, you can put yourself in your opponent's shoes and figure what would be the most annoying play you could do. Some players manage to do it thanks to their intuition, others by playtesting all the decks.
 

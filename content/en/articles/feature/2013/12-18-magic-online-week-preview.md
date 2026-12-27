@@ -60,22 +60,22 @@ Magic Online Week Preview
 
 **Monday, December 16**
 
-*   Get to know **Magic Online**'s Executive Producer Worth Wollpert as he kicks off the week with a [**Magic Online** Executive Summary ](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278)detailing goals and plans. You definitely don't want to miss this!
-*   New to **Magic Online**? [“**Magic Online** 101”](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278b) gathers tutorial videos that will help introduce you to the game, the client user interface, finding matches, tournament events, and more.
+*   Get to know **Magic Online**'s Executive Producer Worth Wollpert as he kicks off the week with a [**Magic Online** Executive Summary ](/en/articles/makingmagic/2013/12-16-magic-onlinethe-executive-summary)detailing goals and plans. You definitely don't want to miss this!
+*   New to **Magic Online**? [“**Magic Online** 101”](/en/articles/makingmagic/2013/12-16-magic-online-101) gathers tutorial videos that will help introduce you to the game, the client user interface, finding matches, tournament events, and more.
 
  
 
 **Tuesday, December 17**
 
-*   Digital Product Manager Mike Turian, a **Magic** veteran with years of experience throughout Wizards of the Coast, stops by on Tuesday to talk about [**Magic Online**'s many event offerings](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278c), what each entails, and the importance of balance in each.
-*   ORCs—the Online Response Crew—are live, in-game support reps available 24 hours a day, seven days a week. You don’t find that kind of support very often in online games nowadays. [Find out more about the team](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278d), their passion for **Magic Online**, and their dedication to solving problems fast.
+*   Digital Product Manager Mike Turian, a **Magic** veteran with years of experience throughout Wizards of the Coast, stops by on Tuesday to talk about [**Magic Online**'s many event offerings](/en/articles/magiconline/2013/12-17-balancing-act), what each entails, and the importance of balance in each.
+*   ORCs—the Online Response Crew—are live, in-game support reps available 24 hours a day, seven days a week. You don’t find that kind of support very often in online games nowadays. [Find out more about the team](/en/articles/feature/2013/12-18-highlight-on-game-support), their passion for **Magic Online**, and their dedication to solving problems fast.
 
  
 
 **Wednesday, December 18**
 
-*   The **Magic Online** update baton is passed to Chris Kiritz on Wednesday as he goes in-depth into [the plans for the future](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278e).
-*   The **Magic Online** Holiday Cube kicks off on Wednesday, and R&D steps up to the plate with Max McCall, who [explores the Holiday Cube](https://web.archive.org/web/20131218000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/278f). Whether you’re a Cube enthusiast or you have yet to try the format, you’ll find great information about this extremely popular yearly event.
+*   The **Magic Online** update baton is passed to Chris Kiritz on Wednesday as he goes in-depth into [the plans for the future](/en/articles/makingmagic/2013/12-18-seeing-the-future).
+*   The **Magic Online** Holiday Cube kicks off on Wednesday, and R&D steps up to the plate with Max McCall, who [explores the Holiday Cube](/en/articles/feature/2013/12-18-merry-wubrg-and-happy-new-cube). Whether you’re a Cube enthusiast or you have yet to try the format, you’ll find great information about this extremely popular yearly event.
 
  
 

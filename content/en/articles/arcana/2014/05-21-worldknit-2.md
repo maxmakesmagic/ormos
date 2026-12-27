@@ -73,7 +73,7 @@ Conspiracies in *Conspiracy* open a lot of interesting doors; new areas of **Mag
 
 ![](https://i.ormos.uk/88/c2/88c261a4c7d0c929d779cdd00cff8c1663a3bb4f2d15303eda8886a2e1a4d875.jpg)
 
-We introduced her in "[Betrayal](https://web.archive.org/web/20140521000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/299)," the [Uncharted Realms](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=unchartedrealms&description=Uncharted%20Realms) last week by [Nik Davidson](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Nik%20Davidson). What I want to show you today is the art of Worldknit.
+We introduced her in "[Betrayal](/en/articles/feature/2014/05-14-betrayal)," the [Uncharted Realms](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=unchartedrealms&description=Uncharted%20Realms) last week by [Nik Davidson](https://web.archive.org/web/20140521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Nik%20Davidson). What I want to show you today is the art of Worldknit.
 
 ![](http://media.wizards.com/images/magic/daily/arcana/arc1498_art.jpg)
 

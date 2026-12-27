@@ -51,7 +51,7 @@ archive_source:
   sha256: 260143c438694379d05b6fa20cb399846742de89416fb837ebcd009c95fdaf32
 render_recovery: []
 ---
-Black is my favorite color in **Magic**, and although I'm not a big fan of Zombies, I do like the Returned of *Theros*. Those gold masks look really cool, and the Returned have a sort of melancholy about them that Kelly Digges explored in his story, "[Asphodel](https://web.archive.org/web/20140221000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/277)." Trick has looked at the Returned a couple times (in "[Intrusion](https://web.archive.org/web/20140221000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1358)" and "[The Returned](https://web.archive.org/web/20140221000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1379)") so let's do it again, this time with one from *Theros* and one from *Born of the Gods*! 
+Black is my favorite color in **Magic**, and although I'm not a big fan of Zombies, I do like the Returned of *Theros*. Those gold masks look really cool, and the Returned have a sort of melancholy about them that Kelly Digges explored in his story, "[Asphodel](/en/articles/feature/2013/12-11-asphodel)." Trick has looked at the Returned a couple times (in "[Intrusion](https://web.archive.org/web/20140221000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1358)" and "[The Returned](https://web.archive.org/web/20140221000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1379)") so let's do it again, this time with one from *Theros* and one from *Born of the Gods*! 
 
 Gray Merchant of Asphodel
 
@@ -79,7 +79,7 @@ Creepy.
 
 [Forlorn Pseudamma](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forlorn+Pseudamma) | Art by [Winona Nelson](https://web.archive.org/web/20140221000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Winona+Nelson%22%5D)
 
-And, yes, there's a story that talks a bit about the pseudamma as well: Jennifer Clarke Wilkes's "[Dance of the Flitterstep](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ur/287)." Enjoy! 
+And, yes, there's a story that talks a bit about the pseudamma as well: Jennifer Clarke Wilkes's "[Dance of the Flitterstep](/en/articles/feature/2014/02-19-dance-of-the-flitterstep)." Enjoy! 
 
   
 

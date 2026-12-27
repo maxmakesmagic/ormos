@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
-This page includes deck lists from players who recorded up to 17 points in the 10 Standard rounds. To see lists of players recording 18 or more points, [click here](https://web.archive.org/web/20100221000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptsd10/topstddecks).
+This page includes deck lists from players who recorded up to 17 points in the 10 Standard rounds. To see lists of players recording 18 or more points, [click here](/en/events/2010/ptsd10/pro-toursan-diego-top-standard-decks).
 
 <section class="archive-deck" data-deck id="luke_mulcahy">
 <h2>Luke Mulcahy</h2>

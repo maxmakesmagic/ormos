@@ -843,7 +843,7 @@ For this reason, I’m not the best person to be discussing how to build a solid
 
 LD is so frustrating to play against because central to its strategy is denying an opponent mana to play his or her spells. Lose versus a LD deck and you will lose with a hand full of your best spells mocking you.
 
-Deservedly so, red is considered the LD King. It has targeted spells like Avalanche Riders and Pillage. It doles out widespread carnage with Wildfire and Devastating Dreams. Very clearly, red is the color most naturally suited to the [LD strategy](https://web.archive.org/web/20020404000000/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/31).
+Deservedly so, red is considered the LD King. It has targeted spells like Avalanche Riders and Pillage. It doles out widespread carnage with Wildfire and Devastating Dreams. Very clearly, red is the color most naturally suited to the [LD strategy](/en/articles/deconstructing-famous-decks/2002/04-03-deconstructing-ponza).
 
 But red isn’t the only color capable of frustrating an opponent’s mana development. Indeed, all five colors can deny an opponent the ability to play spells. Today I’ll focus on some of these non-red LD strategies. My hope is that in the future you will begin to think more broadly and creatively when you think LD.
 

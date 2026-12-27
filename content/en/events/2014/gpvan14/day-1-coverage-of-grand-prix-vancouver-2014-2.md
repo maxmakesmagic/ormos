@@ -133,7 +133,7 @@ We are in the twilight of this Standard Constructed environment as we head towar
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](https://web.archive.org/web/20140125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpvan14/day2)
+    [Day 2 Blog](/en/events/2014/gpvan14/day-2-coverage-of-grand-prix-vancouver-2014-2)
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20140125000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/vancouver14): Fact Sheet

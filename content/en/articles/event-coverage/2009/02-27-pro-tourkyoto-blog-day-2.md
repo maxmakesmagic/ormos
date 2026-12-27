@@ -44,7 +44,7 @@ archive_source:
   sha256: ea5d8c16086d4afa5ad160fc31fc12ff4240377a9a673aba2bfdf410b943a9d6
 render_recovery: []
 ---
-Welcome to [Pro Tour–Kyoto](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Dave Guskin, and Craig Gibson are combing the halls of Pulse Plaza for all the inside information.
+Welcome to [Pro Tour–Kyoto](/en/events/2009/ptkyo09/nassif-the-greater-power)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Dave Guskin, and Craig Gibson are combing the halls of Pulse Plaza for all the inside information.
 
 ## TABLE OF CONTENTS
 

@@ -48,7 +48,7 @@ render_recovery: []
 
 Welcome back to the Quarterfinals of Pro Tour - Geneva. The flavour of *Time Spiral* is all about creatures from the past slipping into the present through rifts in time, so it's kind of appropriate to see Jim Herold making a Pro Tour Top 8. Herold picked up some Grand Prix wins around the turn of the century but hasn't really been heard of since.
 
-His opponent is a much more present threat. Takuya Osawa bashed his way to victory at [Pro Tour - Prague](https://web.archive.org/web/20070211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptpra06/welcome) last year and was in the running for Player of the Year for a while.
+His opponent is a much more present threat. Takuya Osawa bashed his way to victory at [Pro Tour - Prague](/en/events/2006/ptpra06/osawas-wurms-flog-prague) last year and was in the running for Player of the Year for a while.
 
 Osawa looked like he might be in trouble in the draft as he started taking black cards right after Marijn Lybaert, but the quality of the black cards was amazingly high, and he picked up an astonishing three copies of [Phthisis](https://web.archive.org/web/20070211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phthisis) for a very strong blue-black deck.
 

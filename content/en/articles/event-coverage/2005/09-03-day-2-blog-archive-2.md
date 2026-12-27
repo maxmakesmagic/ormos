@@ -369,7 +369,7 @@ After nine rounds of play Ken'ichi has shown that he still has what it takes to 
 
 It's not just Ken'ichi Fujita who is showing that players from the old days can hold their own at Nationals against the new wave of talent. Jun Nobushita has been on top of the standings for the past few rounds and felt confident heading into the Standard stretch with his BlueTooth deck. He was in first place and only needed one more win before he could start to draw his way into the elimination rounds.
 
-Jun has been around forever although he has never posted the same kind of results as his more famous teammates like Jin Okamoto. Jun did have a hand in Jin's fame as he was responsible for Jin and company bringing the [GobVantage](https://web.archive.org/web/20050903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/worlds03/extgob) deck to Berlin.
+Jun has been around forever although he has never posted the same kind of results as his more famous teammates like Jin Okamoto. Jun did have a hand in Jin's fame as he was responsible for Jin and company bringing the [GobVantage](/en/events/2003/worlds03/extended-get-the-gob-vantage) deck to Berlin.
 
 Other players who have been around the Urza's block a time or two include Kazuhiko Mitsuya who was the 2002 Japanese National Champ. Kazuhiko was in third place going into the Standard rounds. Right behind him was 2004 Grand Prix Sendai Champion Ichirou Shimura. Shimura was last seen in the Top 4 of Pro Tour Seattle alongside Ryuchi Arita and Masami Ibamoto.
 

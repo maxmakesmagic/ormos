@@ -149,4 +149,4 @@ Before I go, I want to share a decklist from an old The Week That Was that might
 
   
 
-[![](https://i.ormos.uk/bb/ee/bbee8bc18c9b505da8c6d120759fe51896c64d640e2e1a08f69c3a145a7e853d.jpg)](https://web.archive.org/web/20050401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd169b)
+[![](https://i.ormos.uk/bb/ee/bbee8bc18c9b505da8c6d120759fe51896c64d640e2e1a08f69c3a145a7e853d.jpg)](/en/articles/theweekthatwas/2005/04-01-a-look-into-the-future)

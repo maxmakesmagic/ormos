@@ -63,7 +63,7 @@ render_recovery: []
 ---
  
 
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/s2r3FeatureMatch)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2013/wmc13/stage-2-round-3-feature-match-the-face-off)
 
   
 [Team Czech  

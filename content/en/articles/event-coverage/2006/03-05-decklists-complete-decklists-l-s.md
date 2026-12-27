@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 98
 ---
-**Pro Tour-Honolulu decklists:** [A-D](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-a-d) | [E-K](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-e-k) | L-S | [T-Z](https://web.archive.org/web/20060305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthon06/alldeckstz)
+**Pro Tour-Honolulu decklists:** [A-D](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-a-d) | [E-K](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-e-k) | L-S | [T-Z](/en/events/2006/pthon06/decklists-complete-decklists-t-z)
 
 *Editor's note: Many of the 'S' decklists were accidentally discarded after the event before they could be typed up. We apologize for the missing data.*
 

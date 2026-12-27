@@ -60,7 +60,7 @@ render_recovery:
   - click here
   occurrences: 2
 ---
-Remember a couple of weeks ago when Devin Low had that [slowly developing web of *Shadowmoor* mechanics](https://web.archive.org/web/20080506000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl34)? Wasn't that neat?
+Remember a couple of weeks ago when Devin Low had that [slowly developing web of *Shadowmoor* mechanics](/en/articles/latestdevelopments/2008/04-25-shadowmoors-mechanic-web)? Wasn't that neat?
 
 First, let's refresh our memory. Click on the completed image below to see the web unfold itself in a few seconds!
 

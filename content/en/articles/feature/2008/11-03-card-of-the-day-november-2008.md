@@ -87,7 +87,7 @@ render_recovery: []
 
 ![Mindlock Orb](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindlock+Orb)
 
-**[Mindlock Orb](https://web.archive.org/web/20081103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindlock+Orb)** – *Shards of Alara* rare. At first glance, a card that just keeps players from doing something they might not do anyway seems pretty narrow. But that didn't stop [From the Lab](https://web.archive.org/web/20081103000000/http://archive.wizards.com/magic/Magazine/Archive.aspx?tag=FromtheLab&description=House%20of%20Cards) columnist Noel deCordova from [breaking it eight ways to Sunday](https://web.archive.org/web/20081103000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/ftl/4) when he previewed it!
+**[Mindlock Orb](https://web.archive.org/web/20081103000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindlock+Orb)** – *Shards of Alara* rare. At first glance, a card that just keeps players from doing something they might not do anyway seems pretty narrow. But that didn't stop [From the Lab](https://web.archive.org/web/20081103000000/http://archive.wizards.com/magic/Magazine/Archive.aspx?tag=FromtheLab&description=House%20of%20Cards) columnist Noel deCordova from [breaking it eight ways to Sunday](/en/articles/from-the-lab/2008/09-17-locked-in-orb-it) when he previewed it!
 
 ![Punish Ignorance](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Punish+Ignorance)
 

@@ -350,6 +350,6 @@ Today's column was not designed as an ultimate list of ways to improve cards for
 
 As always, I'm curious for your feedback in the thread, my email or on Twitter (@[maro254](http://twitter.com/maro254)). In particular, I'm curious to hear from fans of multiplayer formats. What suggestions do you have for us to make better cards for your format? I very much want to know.
 
-Join me next week when I'll have part 2 of my "How" mailbag article. Check out [Part 1](https://web.archive.org/web/20100719000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/99) from last week.
+Join me next week when I'll have part 2 of my "How" mailbag article. Check out [Part 1](/en/articles/makingmagic/2010/07-12-know-how-part-1) from last week.
 
 Until then, may you keep the peace while everyone else kills each other. (I mean that solely in game play.)

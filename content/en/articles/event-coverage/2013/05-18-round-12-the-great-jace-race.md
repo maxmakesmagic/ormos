@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Reid Duke (Dimir) vs. Tomoharu Saito (Rakdos)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm10)
+[Reid Duke (Dimir) vs. Tomoharu Saito (Rakdos)](/en/events/2013/ptdgm13/round-10-stolen-and-consumed-hopes)
 
 ## Kai Budde (Esper Control) vs. Robert Jurkovic (Esper Control)
 
-[Patrick Chapin (Bant Control) vs. Gabriel Nassif (Bant Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm13)
+[Patrick Chapin (Bant Control) vs. Gabriel Nassif (Bant Control)](/en/events/2013/ptdgm13/round-13-plasms-and-plans-captured)
 
 * * *
 

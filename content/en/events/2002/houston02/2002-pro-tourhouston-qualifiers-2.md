@@ -53,8 +53,8 @@ archive_source:
   sha256: 7dc24336c22fb6f20ba52c7013e99169ac1a9fdd1baee5bfbb46fbbc692b7243
 render_recovery: []
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604062927/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/houston02/qualifiers_na)  
- [Japanese Qualifiers](https://web.archive.org/web/20090604062927/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/houston02/qualifiers_ja)  
+ **[North American Qualifiers](/en/events/2002/houston02/2002-pro-tourhouston-qualifiers-3)  
+ [Japanese Qualifiers](/en/events/2002/houston02/2002-pro-tourhouston-qualifiers)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604062927/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/houston02/qualifiers_la)**  
  
 

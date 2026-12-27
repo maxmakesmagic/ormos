@@ -95,7 +95,7 @@ Welcome to the second *New Phyrexia* Preview Week! We're quickly approaching our
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf141_logo.jpg)  
 
-Prerelease weekend is always an exciting time for me. At [the *Mirrodin Besieged* Prerelease](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/128), I hit the luckiest Sealed pool I have ever opened. When *Scars of Mirrodin* rolled into town, I discovered the surprising potency of proliferate, something I had initially dismissed. ***Magic** 2011* was the Prerelease where I finally felt I had nailed building a deck.
+Prerelease weekend is always an exciting time for me. At [the *Mirrodin Besieged* Prerelease](/en/articles/seriousfun/2011/02-01-unleash-the-fury), I hit the luckiest Sealed pool I have ever opened. When *Scars of Mirrodin* rolled into town, I discovered the surprising potency of proliferate, something I had initially dismissed. ***Magic** 2011* was the Prerelease where I finally felt I had nailed building a deck.
 
 Every few months I have something to look forward to that feeds my need for fresh **Magic** while showing me something more I wasn't expecting. Personal discovery is a concept I really get behind, and there's always a staple of features to adventure out for:
 
@@ -111,13 +111,13 @@ In *New Phyrexia* there's one card in particular that I'm the most hungry for: [
 
 The Teeth of the Predators
 
-Vorinclex is a Praetor, a member of the highest echelon of the Phyrexian hierarchy, but that's secondary to its outlook on the world: only the strongest may survive. Predation—true survival of the fittest—is the driving force behind [the green-mana face](https://web.archive.org/web/20110503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140) of *New Phyrexia*, and I heartily accept this approach.
+Vorinclex is a Praetor, a member of the highest echelon of the Phyrexian hierarchy, but that's secondary to its outlook on the world: only the strongest may survive. Predation—true survival of the fittest—is the driving force behind [the green-mana face](/en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm) of *New Phyrexia*, and I heartily accept this approach.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf141_vorinclex.jpg)  
 
 Historically, for myself, it's been [Kamahl, Fist of Krosa](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kamahl%2C+Fist+of+Krosa) that has been my mean green Commander of choice, but Vorinclex makes Kamahl seem meek. Praetors mean business, and business is good (evil).
 
-I have an admission: *I'm weak*. My teeth are for chewing. My feet are too soft, my body too heavy and frail. As shared in [Savor the Flavor last week](https://web.archive.org/web/20110503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140), being green in *New Phyrexia* is more about predation than intelligence, power than finesse.
+I have an admission: *I'm weak*. My teeth are for chewing. My feet are too soft, my body too heavy and frail. As shared in [Savor the Flavor last week](/en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm), being green in *New Phyrexia* is more about predation than intelligence, power than finesse.
 
 And if I'm planning on finding cards I'm after I might as well consider a deck I'd put together with them.
 
@@ -190,13 +190,13 @@ It's a simple deck that feeds my boundless hunger for big dudes and attacking. B
 
 Just as "[Phyrexia Is for Lovers](http://inkwelllooter.blogspot.com/2011/01/your-acid-sacs-are-beautiful-in-this.html)," one can safely surmise that *New Phyrexia* is for griefers.
 
-Brian David-Marshall [shared some thoughts](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/twtw/140) around [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) last week and those thoughts tended towards the powerful effect Jin applies to your opponents. Tom Lapille [reiterated it as well](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/140), pointing out that *New Phyrexia* is packed with "all-upside griefing" to, ah, *delight* your opposing players.
+Brian David-Marshall [shared some thoughts](/en/articles/theweekthatwas/2011/04-29-getting-to-the-core-of-commander-or-cheating-to-jin) around [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur) last week and those thoughts tended towards the powerful effect Jin applies to your opponents. Tom Lapille [reiterated it as well](/en/articles/latestdevelopments/2011/04-29-obliterate), pointing out that *New Phyrexia* is packed with "all-upside griefing" to, ah, *delight* your opposing players.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jin-Gitaxias%2C+Core+Augur)](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jin-Gitaxias%2C+Core+Augur)
 
   
 
-I try to keep my not-always-conducive-to-building-an-open-play-environment tendencies hidden and suppressed. Certainly griefing opponents isn't on [a list of objectives for building relationships](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/138) with other players. I've even been prone to pointing out the feeling of unfairness that is sown by effects and interactions that block players from achieving their goals.
+I try to keep my not-always-conducive-to-building-an-open-play-environment tendencies hidden and suppressed. Certainly griefing opponents isn't on [a list of objectives for building relationships](/en/articles/seriousfun/2011/04-12-how-to-win-friends-and-influence-games) with other players. I've even been prone to pointing out the feeling of unfairness that is sown by effects and interactions that block players from achieving their goals.
 
 But sometimes the hunger to be overpowering is too much to restrain.
 
@@ -271,19 +271,19 @@ But this goes beyond what Greven's feeble-minded punishment entailed. Jin's here
 
 Like other [Genesis Wave](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) into attacking-for-massive-damage decks, a package of creatures provide the mana fixing and filtering required to Wave hello to the future. And for good measure I grabbed a [Feldon's Cane](https://web.archive.org/web/20110503000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon%27s+Cane) to recycle the graveyard if needed.
 
-This deck is something I consider even more brutal than [the Massacre Wurm deck](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/127) cooked up previously. Your opponents will see it coming but be powerless to stop it. As Praetors come online, options dwindle. The dawn of *New Phyrexia* will be the twilight for a few more friendly games.
+This deck is something I consider even more brutal than [the Massacre Wurm deck](/en/articles/seriousfun/2011/01-25-and-shepherds-we-will-be) cooked up previously. Your opponents will see it coming but be powerless to stop it. As Praetors come online, options dwindle. The dawn of *New Phyrexia* will be the twilight for a few more friendly games.
 
 I will be sorely tempted to drink up those delicious, *delicious* tears.
 
 A Problem You Didn't Know You Had
 
-One of the coolest features of Prereleases, and all **Magic** events in general really, is that you might pick up some fresh booster packs as prizes. After a weekend of slinging cardboard I usually find I'm left with a few prize booster packs. There are a few ways to play with just a single booster pack, [Pack Wars](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/1) being a pretty common route, but I recently experienced a slightly different Limited format.
+One of the coolest features of Prereleases, and all **Magic** events in general really, is that you might pick up some fresh booster packs as prizes. After a weekend of slinging cardboard I usually find I'm left with a few prize booster packs. There are a few ways to play with just a single booster pack, [Pack Wars](/en/articles/seriousfun/2008/08-26-that-new-card-smell) being a pretty common route, but I recently experienced a slightly different Limited format.
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf141_packs.jpg)  
 
 **Format: Type 5**
 
-**In Brief:** Type 5 is a play off of [Type 4](https://web.archive.org/web/20110503000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/49) mixed with Pack Wars where several booster packs, opened without being reviewed, are randomized together and played.
+**In Brief:** Type 5 is a play off of [Type 4](/en/articles/seriousfun/2009/07-28-the-fourth-type) mixed with Pack Wars where several booster packs, opened without being reviewed, are randomized together and played.
 
 **Rules Rundown:** Each player should have at least two booster packs, and three or more is preferred. Each player opens the packs (without peeking!), removes the token and tip cards, and shuffles up his or her deck.
 

@@ -61,59 +61,59 @@ archive_source:
   sha256: 63f8ad50187bb401cfd973c40e545d9c2e3c0486be0459d701c420003ae79cb7
 render_recovery: []
 ---
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33.jpg)](/en/articles/event-coverage/2011/04-27-new-phyrexia-buy-a-box-promotion) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
-[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](https://web.archive.org/web/20090304000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/nphbuyaboxpromo-eu) 
+[![](https://media.magic.wizards.com/image_legacy_migration/images/magic/slider/EN/tcg_33r.jpg)](/en/articles/event-coverage/2011/04-27-the-fate-of-mirrodin-revealed) 
 
 [![](https://media.magic.wizards.com/image_legacy_migration/mtg/images/slider/en/tcg_en01.jpg)](http://www.wotc-direct.com/EN_BE/register) 
 

@@ -55,22 +55,22 @@ render_recovery: []
 ---
 <table><tbody><tr><td><b>Play the Game, See the World</b></td></tr><tr><td>Wondering about life on the Pro Tour? Watch as some of the game's best players from past and present talk about the role the Pro Tour has played in their lives. <a href="https://media.ormos.uk/6e/48/6e48dcc06f8e8fc347fbdce8edef85d6cccaea34c0ac03dcd79d4fc36299d231.mp4">Download now!</a> (26.1 MB zip WMP) </td></tr></tbody></table>
 
-*   [North America](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-northamerica)
+*   [North America](/en/events/2009/sandiego07-northamerica/pro-tour-san-diego-qualifier-season)
 *   [Europe](/en/events/2007/sandiego07-eu/pro-tour-san-diego-07-qualifiers)
-*   [Great Britain and Ireland](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-uk)
+*   [Great Britain and Ireland](/en/events/2009/sandiego07-uk/pro-tour-san-diego-07-qualifiers)
 *   [France](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-qualifiers,,fr)
-*   [Italy](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-italy)
+*   [Italy](/en/events/2009/sandiego07-italy/pro-tour-san-diego-07-qualifiers)
 *   [Latin America](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-la)
 *   [Asia](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-asia)[](/en/events/2007/sandiego07ptq/pro-toursan-diego-qualifying-season-top-4-decklists-4)
 *   [Japan](/en/events/2007/sandiego07-japan/pro-toursan-diego-07-qualifiers)
-*   [Italy](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-italy)
-*   [Australia and New Zealand](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-aunz)
+*   [Italy](/en/events/2009/sandiego07-italy/pro-tour-san-diego-07-qualifiers)
+*   [Australia and New Zealand](/en/events/2009/sandiego07-aunz/pro-tour-san-diego-qualifier-season)
 
-*   [Pro Tour–San Diego Invitation List](https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-invitations)
+*   [Pro Tour–San Diego Invitation List](/en/events/2009/sandiego07-invitations/pro-toursan-diego-2007)
 
 ### Format
 
-<table><tbody><tr><td><b>Important Update:</b></td></tr><tr><td>Life totals for Pro Tour–San Diego Qualifiers will start at 30 life. You can read the DCI announcement about this change <a href="https://web.archive.org/web/20090603160745/https://www.wizards.com/Default.asp?x=dci/announce/dci20070222">here</a>.</td></tr><tr><td>For additional information about Pro Tour San Diego Qualifiers, click <a href="https://web.archive.org/web/20130706082014/http://www.wizards.com/Default.asp?x=mtgcom/protour/sandiego07-ptqfaq">here</a> for the <b>San Diego PTQ FAQ</b>.</td></tr></tbody></table>
+<table><tbody><tr><td><b>Important Update:</b></td></tr><tr><td>Life totals for Pro Tour–San Diego Qualifiers will start at 30 life. You can read the DCI announcement about this change <a href="https://web.archive.org/web/20090603160745/https://www.wizards.com/Default.asp?x=dci/announce/dci20070222">here</a>.</td></tr><tr><td>For additional information about Pro Tour San Diego Qualifiers, click <a href="/en/events/2009/sandiego07-ptqfaq/faq-for-two-headed-giant-pro-tour-qualifiers-ptq-2007">here</a> for the <b>San Diego PTQ FAQ</b>.</td></tr></tbody></table>
 
 *   Swiss Rounds: Two-Headed Giant Sealed Deck, Top 4 Teams: Two-Headed Giant Booster Draft
 *   Sealed Deck Product:

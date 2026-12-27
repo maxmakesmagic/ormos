@@ -44,11 +44,11 @@ archive_source:
   sha256: 1493b86e6ab8f13d54378444b3c93ffa9c758230e592c67b79138b27afd96b8c
 render_recovery: []
 ---
-[Brian Kibler (Green-White Hatebears) vs. Craig Wescoe (Black-White Tokens)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm10) 
+[Brian Kibler (Green-White Hatebears) vs. Craig Wescoe (Black-White Tokens)](/en/events/2013/wc13/round-10-honest-battles) 
 
 ## Josh Utter-Leyton (Rock) vs. Craig Wescoe (Black-White Tokens)
 
-[Reid Duke (Hexproof) vs. Ben Stark (Blue-White-Red Control)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm12)
+[Reid Duke (Hexproof) vs. Ben Stark (Blue-White-Red Control)](/en/events/2013/wc13/round-12-no-pressure)
 
 * * *
 

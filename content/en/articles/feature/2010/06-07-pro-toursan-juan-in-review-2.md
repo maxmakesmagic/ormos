@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The 2010 **Magic** Pro Tour season continued in [San Juan](https://web.archive.org/web/20100607000000/https://magic.wizards.com/en/events/coverage/paulo-celebrates-six-beach-san-juan), and now it's time to see how the dust has settled. The second Pro Tour of the season showcased the full *Zendikar* Block Constructed format, which is always a great place to look for seeds of the upcoming Standard rotationn to Standard. Was there a dominant archetype? How varied was the field? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
-*   **[Feature: Pro Tour–San Juan Metagame Analysis](https://web.archive.org/web/20100607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/94a)**
+*   **[Feature: Pro Tour–San Juan Metagame Analysis](/en/articles/feature/2010/06-07-pro-toursan-juan-metagame-breakdown)**
 
 ### Winner Interview with Paulo Vitor Damo da Rosa
 
@@ -63,7 +63,7 @@ The 2010 **Magic** Pro Tour season continued in [San Juan](https://web.archive.o
 
 Pro Tour Statistician Rich Hagon sat down with San Juan champion Paulo Vitor Damo da Rosa just minutes after the trophy had been awarded. Paulo talks about his team's approach to the Block Constructed format, how he came back from losing his first two matches on Friday, his plan for drafting *Rise of the Eldrazi* in the Top 8, and much more. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 
-*   **[Podcasting from Pro Tour–San Juan](https://web.archive.org/web/20100607000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/36)**
+*   **[Podcasting from Pro Tour–San Juan](/en/articles/podcasts/2010/05-28-podcasting-from-pro-toursan-juan)**
 
 ### Video Highlights
 

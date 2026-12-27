@@ -60,7 +60,7 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
-NOTE: These are the cards for the in-game decks. The [physical decks](https://web.archive.org/web/20091021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/359) based on these decks are inspired by them, but they are not identical.
+NOTE: These are the cards for the in-game decks. The [physical decks](/en/articles/arcana/2010/01-07-announcing-duels-of-the-planeswalker-decks-2) based on these decks are inspired by them, but they are not identical.
 
 ### Core Game Decks
 

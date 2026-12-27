@@ -61,7 +61,7 @@ archive_source:
   sha256: 7dce8963305e6d168589f797ee2aa7e28e6fafd410687f959bbe27e6d9fa94d3
 render_recovery: []
 ---
-[Homarid](https://web.archive.org/web/20020418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)s were a race of blue creatures from *Fallen Empires* (read more about them in [this article](https://web.archive.org/web/20020418000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/bb6)) whose powers were, shall we say, less than amazing.
+[Homarid](https://web.archive.org/web/20020418000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homarid)s were a race of blue creatures from *Fallen Empires* (read more about them in [this article](/en/articles/uncommonknowledge/2002/02-06-under-the-sea)) whose powers were, shall we say, less than amazing.
 
 The *Alliances* team wanted to bring them back, with a few new cards like Homarid Armor, but the continuity people felt differently. "Players don't really like Homarids," they argued, "so why would we make more?"
 

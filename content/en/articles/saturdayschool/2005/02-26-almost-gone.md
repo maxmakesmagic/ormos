@@ -241,7 +241,7 @@ You announce Ninjutsu, putting the ability onto the stack and returning Yukora t
 
 **A**: Games that cannot be completed are a draw. It doesn't matter how I-should-be-dead you are or your opponent is when you both have [Platinum Angel](https://web.archive.org/web/20050226000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Platinum+Angel)s in play.
 
-That's all for this week. Next weekend is [Grand Prix Seattle](https://web.archive.org/web/20050226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/seattle05/facts). If you're in the Pacific Northwest and looking forward to throwing down with hundreds of your fellow **Magic** players, Seattle Center will be the place to be. The Extended action is sure to be red hot with the format as open as it is. I'll be seeing you there, and then it's off to Pro Tour Atlanta a week later.
+That's all for this week. Next weekend is [Grand Prix Seattle](/en/events/2004/seattle05/grand-prix-seattle). If you're in the Pacific Northwest and looking forward to throwing down with hundreds of your fellow **Magic** players, Seattle Center will be the place to be. The Extended action is sure to be red hot with the format as open as it is. I'll be seeing you there, and then it's off to Pro Tour Atlanta a week later.
 
 Class dismissed.
 

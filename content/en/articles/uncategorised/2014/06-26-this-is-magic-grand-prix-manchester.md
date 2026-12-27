@@ -49,4 +49,4 @@ render_recovery:
   reason: The preview omitted the iframe that loads this separate page.
   occurrences: 1
 ---
-"This is *Magic*" takes a look at the people and stories behind the cards and the plays. At [Grand Prix Manchester](https://web.archive.org/web/20140626000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpman14/welcome), players old and new experience a live *Conspiracy* draft, meet a globetrotting rapper and judge program expert, find out about the world of live streams and *Duels of the Planeswalkers*, and explain what they love about the *Magic* community.
+"This is *Magic*" takes a look at the people and stories behind the cards and the plays. At [Grand Prix Manchester](/en/events/2014/gpman14/anteri-strikes-gold-in-manchester), players old and new experience a live *Conspiracy* draft, meet a globetrotting rapper and judge program expert, find out about the world of live streams and *Duels of the Planeswalkers*, and explain what they love about the *Magic* community.

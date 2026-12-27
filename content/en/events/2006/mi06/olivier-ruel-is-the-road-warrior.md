@@ -68,7 +68,7 @@ archive_source:
   sha256: 092c5d656c083a3580121614856d36d94224bc5c81613774f6617f24b7e43993
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060130000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 The Road Warrior is an unusual category for Invitational voters because many of the qualities that go into it are largely invisible to the viewer at home. Yet when a Dutch player wins in Mexico City, a Japanese player wins Boston, or a French player takes the title in Finland, we take notice. But the Road Warrior is about more than just going to other countries and winning. It is about living the Pro Tour lifestyle; seeing the World, making new friends from faraway places, and pursuing greatness until you are ready to drop from exhaustion. 
 

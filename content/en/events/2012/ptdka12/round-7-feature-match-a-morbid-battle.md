@@ -76,11 +76,11 @@ archive_source:
   sha256: 70d6e09f02dafe26d4bff076e75a44b541252faf9457bed7fc03aac8526d0e20
 render_recovery: []
 ---
-[Carrie Oliver vs. Ricky Sidher (Draft)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_6)
+[Carrie Oliver vs. Ricky Sidher (Draft)](/en/events/2012/ptdka12/round-6-feature-match-a-slow-death)
 
 ## Reid Duke vs. Christian Calcano (Draft)
 
-[Samuele Estratti vs. David Gleicher (Draft)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_8)
+[Samuele Estratti vs. David Gleicher (Draft)](/en/events/2012/ptdka12/round-8-feature-match-showing-some-spirit-s)
 
 Talking to Reid Duke shortly before this match, he was already feeling pretty pumped. Having locked up his first Pro Tour Day Two, he's loving life here in Hawaii. Having tested in a house with Finkel, Jelger Wiegersma, Patrick Chapin, and Gerry Thompson among others, he was well prepared for the event in spite of not having his usual weapon of choice for testing: **Magic Online**. The **Magic Online** Championship winner would be facing down Christian Calcano, who having just heard about the New York Knicks result, was feeling even better than he was simply by being at 5-1 on the day.
 

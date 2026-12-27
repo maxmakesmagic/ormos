@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 15
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120825000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbos12/welcome) [Day 2 Coverage](https://web.archive.org/web/20120825000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbos12/day2) 
+[Top 8 Coverage](/en/events/2012/gpbos12/demars-claims-victory-at-boston-worcester) [Day 2 Coverage](/en/events/2012/gpbos12/grand-prix-boston-day-2-coverage) 
 
 ## EVENT COVERAGE
 

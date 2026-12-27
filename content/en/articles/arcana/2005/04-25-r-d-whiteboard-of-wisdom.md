@@ -61,7 +61,7 @@ archive_source:
   sha256: 783ff6e2ea1daf744e0a54845688817885c8efecba0ff624fefb90db0f45eea0
 render_recovery: []
 ---
-Inside the Wizards of the Coast offices, in a hallway near the department known as **Magic** R&D, there's a whiteboard. On this whiteboard, deep questions are posed and then answered by passersby and their multicolored, dry-erase wisdom. In the past, for example, this whiteboard sought answers to the question, "[Is gum food?](https://web.archive.org/web/20050425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/faq/unhinged)" 
+Inside the Wizards of the Coast offices, in a hallway near the department known as **Magic** R&D, there's a whiteboard. On this whiteboard, deep questions are posed and then answered by passersby and their multicolored, dry-erase wisdom. In the past, for example, this whiteboard sought answers to the question, "[Is gum food?](/en/articles/faq/2004/11-15-unhinged-faqtiwdawcc-frequently-asked-questions-that-if-we-didnt-answer-would)" 
 
 Here's a photo of the R&D whiteboard's current question: "What is the lamest superpower you can think of?"
 

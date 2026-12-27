@@ -84,7 +84,7 @@ Follow live streaming video coverage of U.S Nationals at ggslive.com with Rashad
     [Day 1 Blog](/en/articles/event-coverage/2011/08-05-2011-u-s-national-championship-day-1-blog)
 *   *by Monty Ashley*
 
-    [Info](https://web.archive.org/web/20110806000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/757): **Magic** at Gen Con
+    [Info](/en/articles/arcana/2011/07-19-magic-at-gen-con-2011): **Magic** at Gen Con
 *   *by Event Coverage Staff*
 
     [Info](/en/articles/feature/2009/05-06-2011-united-states-national-championship): Fact Sheet
@@ -98,21 +98,21 @@ Follow live streaming video coverage of U.S Nationals at ggslive.com with Rashad
 
 Pairings
 
-[10](/en/events/2011/usnat11/2011-u-s-national-championship-round-10-pairings) [9](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair9) [8](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair8)
+[10](/en/events/2011/usnat11/2011-u-s-national-championship-round-10-pairings) [9](/en/events/2011/usnat11/2011-u-s-national-championship-round-9-pairings) [8](/en/events/2011/usnat11/2011-u-s-national-championship-round-8-pairings)
 
-[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7) [6](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair6) [5](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair5) [4](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair4) [3](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair3) [2](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair2) [1](/nl/events/2011/usnat11/2011-u-s-national-championship-round-1-pairings)
+[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair7) [6](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair6) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-pairings) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-pairings) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-pairings) [2](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/pair2) [1](/nl/events/2011/usnat11/2011-u-s-national-championship-round-1-pairings)
 
 Results
 
-[9](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res9) [8](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res8)
+[9](/en/events/2011/usnat11/2011-u-s-national-championship-round-9-results) [8](/en/events/2011/usnat11/2011-u-s-national-championship-round-8-results)
 
-[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res7) [6](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res6) [5](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res5) [4](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res4) [3](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res3) [2](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res2) [1](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res1)
+[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/res7) [6](/en/events/2011/usnat11/2011-u-s-national-championship-round-6-results) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-results) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-results) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-results) [2](/en/events/2011/usnat11/2011-u-s-national-championship-round-2-results) [1](/en/events/2011/usnat11/2011-u-s-national-championship-round-1-results)
 
 Standings
 
-[9](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand9) [8](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand8)
+[9](/en/events/2011/usnat11/2011-u-s-national-championship-round-9-standings) [8](/en/events/2011/usnat11/2011-u-s-national-championship-round-8-standings)
 
-[7](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand7) [6](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand6) [5](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand5) [4](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand4) [3](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand3) [2](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand2) [1](https://web.archive.org/web/20110806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/usnat11/stand1)
+[7](/en/events/2011/usnat11/2011-u-s-national-championship-round-7-standings) [6](/en/events/2011/usnat11/2011-u-s-national-championship-round-6-standings) [5](/en/events/2011/usnat11/2011-u-s-national-championship-round-5-standings) [4](/en/events/2011/usnat11/2011-u-s-national-championship-round-4-standings) [3](/en/events/2011/usnat11/2011-u-s-national-championship-round-3-standings) [2](/en/events/2011/usnat11/2011-u-s-national-championship-round-2-standings) [1](/en/events/2011/usnat11/2011-u-s-national-championship-round-1-standings)
 
 ## Saturday, 11:25 a.m. – Drafting with Haibing Hu
 

@@ -95,7 +95,7 @@ render_recovery: []
 
 ![Prime Speaker Zegana](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prime+Speaker+Zegana)
 
-**[Prime Speaker Zegana](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana)** – *Gatecrash* mythic rare. Zegana is the speaker for Zonot One, and she delivered [the Fathom Edict](https://web.archive.org/web/20130201000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/ur/229) that declared a new beginning for the Simic Combine. She claims that the Speakers' Chamber can replace her as guildmaster at any time, although not everyone believes this.
+**[Prime Speaker Zegana](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prime+Speaker+Zegana)** – *Gatecrash* mythic rare. Zegana is the speaker for Zonot One, and she delivered [the Fathom Edict](/en/articles/seriousfun/2013/01-09-the-fathom-edict) that declared a new beginning for the Simic Combine. She claims that the Speakers' Chamber can replace her as guildmaster at any time, although not everyone believes this.
 
 ![Kindercatch](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kindercatch)
 
@@ -123,7 +123,7 @@ render_recovery: []
 
 ![Kazuul, Tyrant of the Cliffs](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazuul%2C+Tyrant+of+the+Cliffs)
 
-**[Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs)** – *Worldwake* rare. [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs) is fully explained in [this "Savor the Flavor" article](https://web.archive.org/web/20130201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/75) from 2010. If your opponent wants to cross Kazuul's land Kazuul demands some tribute!
+**[Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs)** – *Worldwake* rare. [Kazuul, Tyrant of the Cliffs](https://web.archive.org/web/20130201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs) is fully explained in [this "Savor the Flavor" article](/en/articles/savortheflavor/2010/01-27-the-tyrant-of-the-cliffs) from 2010. If your opponent wants to cross Kazuul's land Kazuul demands some tribute!
 
 ![179512](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=179512)
 

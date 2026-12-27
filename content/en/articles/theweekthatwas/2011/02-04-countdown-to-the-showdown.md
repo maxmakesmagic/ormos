@@ -125,7 +125,7 @@ Mike Flores had a booth-side seat for the match and recalled it vividly:
 
 ![](https://i.ormos.uk/aa/02/aa02793e5364b05f084255df6b2cd5b2b609c97471aa570126d6bcd915e7d046.jpg)  
 
-#3. Pro Tour Houston: [Justin Gary vs. Rob Dougherty](https://web.archive.org/web/20110204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/pthou02/finals)
+#3. Pro Tour Houston: [Justin Gary vs. Rob Dougherty](/en/events/2002/pthou02/finals-justin-gary-vs-robert-dougherty)
 
 Prior to this tournament I sat down with the Your Move Games squad to get a little insight into the Extended format. I was struck at the time by the fact that none of them—Rob Dougherty, Darwin Kastle, or Justin Gary—seemed to be on the same page about what deck to play. Hardly the type of behavior you would expect from a super team like YMG. In the end they all played different decks with Rob choosing to play Reanimator, Darwin played the Rock, and Justin Gary took [Cognivore](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) from the bulk rare box to trade binder staple with his take on [Oath of Druids](https://web.archive.org/web/20110204000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids). 
 
@@ -137,7 +137,7 @@ Coverage reporter extraordinaire Josh Bennett was sitting courtside for this mat
 
 "It would be hard to do better for an archetypical Master/Apprentice showdown. You had the generational split; Rob Dougherty from the original days of the Tour and Justin Gary the up-and-comer," recalled Bennett. "Then there was deck choice. Despite the fact that YMG, a Constructed powerhouse, often rolled out its squad playing a single finely-tuned weapon, the two were playing decks chosen based on their individual play styles. What really drove the point home, though, was their respective attitudes. Dougherty was the picture of ease and deliberation, as if he was playing one more test match. Conversely, Gary's natural flair and animation seemed to double under the Sunday lights, as if every part of him was filled with the desire to hoist the trophy. When he did, taking the fifth and final game, whatever disappointment Dougherty may have felt did not show. He wore the smile of someone cheering a teammate to victory."
 
-#2. Pro Tour Kyoto: [Luis Scott-Vargas vs. Gabriel Nassif](https://web.archive.org/web/20110204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/tf)
+#2. Pro Tour Kyoto: [Luis Scott-Vargas vs. Gabriel Nassif](/en/events/2009/ptkyo09/finals-controlling-the-giant-2)
 
 Before this tournament started Randy Buehler and I announced our picks for the winner. Coming hot on the heels of his win in Berlin and a near miss at Worlds Luis Scott-Vargas had become one of the game's elite players and was a slam-dunk pick for Randy. Me? I always pick a Gabriel Nassif or Paulo Vitor Damo da Rosa figuring I have a one in five chance of having a horse in the running down the Top 8 stretch and I went with Nassif—who, to this point, had still not won an individual title. 
 

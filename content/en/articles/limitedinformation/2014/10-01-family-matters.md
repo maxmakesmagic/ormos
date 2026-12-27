@@ -92,7 +92,7 @@ How good is this card if I never put a +1/+1 counter on it?
 
 How good is this card if I put one +1/+1 counter on it?
 
-For the first viewpoint, I simply want to know what I am getting for my mana. As it turns out, all of the outlast creatures are at least a decent deal on the [Vanilla Test](https://web.archive.org/web/20141001000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15). The possible exception is [Disowned Ancestor](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor), as it's kind of weird at 0/4, but even that isn't a terrible deal.
+For the first viewpoint, I simply want to know what I am getting for my mana. As it turns out, all of the outlast creatures are at least a decent deal on the [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). The possible exception is [Disowned Ancestor](https://web.archive.org/web/20141001000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor), as it's kind of weird at 0/4, but even that isn't a terrible deal.
 
 The second viewpoint is just as important as the first, as this is where the payoff starts rolling for our outlast deck. Since outlast can only be done at sorcery speed, it represents a big commitment just to get that first counter on there. No attacking or blocking for an entire turn cycle can be hard to recover from—it had better be worth it.
 

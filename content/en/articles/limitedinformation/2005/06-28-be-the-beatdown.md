@@ -283,4 +283,4 @@ Don't expect to draft a blue-white beatdown deck very often but if the cards are
 </div>
 </section>
 
-I hope this article has given you some pointers on what makes a good beatdown deck and why you might want to consider focusing on getting one during your next draft. [*Saviors* release events](https://web.archive.org/web/20050628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article061705) (including drafts) come to ***Magic** Online* in just two days time so there'll be every opportunity over the coming months to practice your own skills at being the beatdown.
+I hope this article has given you some pointers on what makes a good beatdown deck and why you might want to consider focusing on getting one during your next draft. [*Saviors* release events](/en/articles/magiconline/2005/06-17-saviors-of-kamigawa-release-events) (including drafts) come to ***Magic** Online* in just two days time so there'll be every opportunity over the coming months to practice your own skills at being the beatdown.

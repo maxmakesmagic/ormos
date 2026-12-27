@@ -77,7 +77,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-*Due to unforeseen circumstances, Building on a Budget is celebrating Rerun Week more literally than intended. What appears below is last week's article from this slot for those who missed it. Also be sure to check out [Mike Flores's analysis](https://web.archive.org/web/20081218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/17) of the top Constructed decks from the World Championships, and the [complete Worlds coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) from Memphis.*  
+*Due to unforeseen circumstances, Building on a Budget is celebrating Rerun Week more literally than intended. What appears below is last week's article from this slot for those who missed it. Also be sure to check out [Mike Flores's analysis](/en/articles/top-decks/2008/12-18-almost-got-there) of the top Constructed decks from the World Championships, and the [complete Worlds coverage](/ja/articles/event-coverage/2008/12-11-japanese-coverage-of-the-2008-magic-world-championships) from Memphis.*  
 *–Kelly Digges, **magicthegathering.com** editor*
 
 > *"Dragon creatures you control get +3/+3."*
@@ -274,7 +274,7 @@ I start on the play and keep [Swamp](https://web.archive.org/web/20081218000000/
 
 <table><tbody><tr><td><div><div><img alt="Sprouting Thrinax" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Sprouting+Thrinax"></div></div></td><td><div><div><img alt="Torrent of Souls" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Torrent+of+Souls"></div></div></td></tr></tbody></table>
 
-I drew and played [Taurean Mauler](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler) and passed. He played his fifth land and played a [Torrent of Souls](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls) targeting the [Sprouting Thrinax](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax) in his graveyard. He attacked me for 19. I could block two creatures, but I still wouldn't have any way to win the game. I conceded. I really love the token deck, and I missed getting to play with it. I've gotten a lot of emails about the [Sprouting Souls deck](https://web.archive.org/web/20081218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/boab/8) and I'm happy a lot more people are starting to play with it.
+I drew and played [Taurean Mauler](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler) and passed. He played his fifth land and played a [Torrent of Souls](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrent+of+Souls) targeting the [Sprouting Thrinax](https://web.archive.org/web/20081218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Thrinax) in his graveyard. He attacked me for 19. I could block two creatures, but I still wouldn't have any way to win the game. I conceded. I really love the token deck, and I missed getting to play with it. I've gotten a lot of emails about the [Sprouting Souls deck](/en/articles/buildingonabudget/2008/10-16-sprouting-souls) and I'm happy a lot more people are starting to play with it.
 
 2-3
 

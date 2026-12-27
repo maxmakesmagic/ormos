@@ -173,7 +173,7 @@ Of those questioned, Antoine Ruel was fortunate enough to receive a Sealed pool 
 
 One of the most striking parts about Antoine's deck is that he only played 12 creatures.
 
-This reminded me of an email I got an a little while ago from a player asking if there was a general rule of thumb for deciding how many creatures to play in a Limited deck. The answer that I sent back to him was that I *usually* want between 13 and 19, but I'm willing to go as high as 21 or even not play any at all in [extreme situations](https://web.archive.org/web/20080506000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw43) such as the [Dampen Thought](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) deck from Kamigawa Limited.
+This reminded me of an email I got an a little while ago from a player asking if there was a general rule of thumb for deciding how many creatures to play in a Limited deck. The answer that I sent back to him was that I *usually* want between 13 and 19, but I'm willing to go as high as 21 or even not play any at all in [extreme situations](/en/articles/limitedinformation/2004/12-06-creatures-why-bother) such as the [Dampen Thought](https://web.archive.org/web/20080506000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dampen+Thought) deck from Kamigawa Limited.
 
 Because there are so many different things to consider and so many different exceptions, I believe that there is no theoretically "right" number of creatures to play.
 
@@ -493,7 +493,7 @@ In many formats it is worth it to sacrifice the stability and consistency that a
 
 Antoine Ruel, Gabriel Nassif, and Raphael Levy were each able to convert their 9-0 Day 1 records into Top 4 finishes, with Nassif making it to the finals where he was taken down by Kamiel Cornelissen.
 
-Though he didn't make it to the Top 8, Simon Ritzka put together a 12-2-1 record that was good enough for 10th place and an invite to [Pro Tour–Berlin](https://web.archive.org/web/20080506000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08-qualifiers). At pretty much any non-European Grand Prix, Simon's record would have been more than good enough to put him into the Top 8.
+Though he didn't make it to the Top 8, Simon Ritzka put together a 12-2-1 record that was good enough for 10th place and an invite to [Pro Tour–Berlin](/en/events/2008/berlin08-qualifiers/pro-tourberlin-2008-qualifiers). At pretty much any non-European Grand Prix, Simon's record would have been more than good enough to put him into the Top 8.
 
 Bram Meulders didn't have a great Day 2, but was still able to finish the tournament in 48th place.
 

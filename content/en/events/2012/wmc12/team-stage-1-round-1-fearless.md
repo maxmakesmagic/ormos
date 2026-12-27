@@ -60,11 +60,11 @@ archive_source:
   sha256: 885003bba91955b4445dd108fa49a99257fa490477aa9df9d4bc8658c12e1d62
 render_recovery: []
 ---
-[Paulo Vitor Damo da Rosa (U/W Delver) vs. Denniz Rachid (U/W Delver)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/fm6)
+[Paulo Vitor Damo da Rosa (U/W Delver) vs. Denniz Rachid (U/W Delver)](/en/events/2012/wmc12/round-6-the-gitaxion-probe-test)
 
 ## Netherlands vs. Uruguay (Team Sealed Deck)
 
-[Singapore vs. Malaysia (Team Sealed Deck)](https://web.archive.org/web/20120817000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm2)
+[Singapore vs. Malaysia (Team Sealed Deck)](/en/events/2012/wmc12/team-stage-1-round-2-old-rivalries-die-hard)
 
 Of all of the ninety-six players playing today, only one of them has a Team Sealed Pro Tour win on his resume: Jelger Wiegersma—long held as one of the most consistent, scary players to face in the history of the game. Facing down the Hall of Famer when this is your first Pro Level event can be even scarier. Yet Nicolas Righetti was all smiles as he sat down across the table. In fact, all of team Uruguay was bright and cheery in their sweet suits and powder blue ties. They couldn't be more excited to be here, and couldn't be happier to get to face one of the **Magic** players most people want to avoid. It was like David versus Goliath... if David were to ask Goliath for his autograph before spanking him. It was great to watch.
 

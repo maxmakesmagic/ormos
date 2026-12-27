@@ -147,7 +147,7 @@ The funny thing is that none of these three have won an individual PT. In order 
 
 **Tim**: I'm a big stats guy, and on stats it's hard to argue with Kai's amazing conversion rate once he made a Top 8. However, if I had to make the pick, which I guess I do, I would still go with Jon. Both players at their height had an incredible hunger and presence, but there's something about Jon's effortless seeming talent that kind of puts the magic in **Magic**. 
 
-***BDM**: I have many favorite pieces/experiences over the past several years highlighted by [Finkel's bluff of Benjamin Caumes](https://web.archive.org/web/20080125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptyok03/qf2) in the quarterfinals of Pro Tour–Yokohama, the debut of the blog format at U.S. Nationals a few years back, and wondering from the commentary booth where all the red Masashi Oiso should have been drafting was going at Pro Tour–London. What is your favorite piece of coverage you have done and why?*
+***BDM**: I have many favorite pieces/experiences over the past several years highlighted by [Finkel's bluff of Benjamin Caumes](/en/events/2003/ptyok03/quarterfinals-jon-finkel-vs-benjamin-caumes) in the quarterfinals of Pro Tour–Yokohama, the debut of the blog format at U.S. Nationals a few years back, and wondering from the commentary booth where all the red Masashi Oiso should have been drafting was going at Pro Tour–London. What is your favorite piece of coverage you have done and why?*
 
 **Rich**: I love anything with atmosphere. The flag ceremonies at Paris and New York, shadowing the Head Judge in Valencia, talking to the PT winners, the commentary matches....oh alright I admit it, I LOVE my job!
 

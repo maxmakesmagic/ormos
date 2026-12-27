@@ -216,7 +216,7 @@ Cephalids. Interesting little critters. Maybe Aaron is on to something by liking
 
 Nah. They’re still gross.
 
-Next week: The decks from the *Torment*-only [House of Cards Deck Building Challenge #1](https://web.archive.org/web/20020207000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm5)! Wheeeee!
+Next week: The decks from the *Torment*-only [House of Cards Deck Building Challenge #1](/en/articles/houseofcards/2002/01-31-building-blocks-with-torment)! Wheeeee!
 
 -j
 

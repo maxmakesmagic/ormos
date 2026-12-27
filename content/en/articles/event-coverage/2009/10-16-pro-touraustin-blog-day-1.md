@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-Welcome to [Pro Tour–Austin](https://web.archive.org/web/20091016000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Josh Bennett, Monty Ashley, and Craig Gibson are combing the halls of the Austin Convention Center for all the inside information.
+Welcome to [Pro Tour–Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory)! The crack reporting squad of Bill Stark, Rich Hagon, Josh Bennett, Monty Ashley, and Craig Gibson are combing the halls of the Austin Convention Center for all the inside information.
 
 ## Table of contents
 

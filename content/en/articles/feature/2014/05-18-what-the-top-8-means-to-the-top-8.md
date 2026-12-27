@@ -67,7 +67,7 @@ Pro Points provide lasting advantages over both the course of a season and a car
 
 Just for making the Top 8, every one of the players today gets 20 points, which is enough to swing things significantly in the races for invitations and yearly awards. 
 
-As a refresher, review the [Pro Player's Club Levels](https://web.archive.org/web/20140518000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=protour/playersclub/guidelines) for more information on what it means to make Silver, Gold, and Platinum. You can also view [Player of the Year standings](https://web.archive.org/web/20140518000000/http://archive.wizards.com/Magic/magazine/events.aspx?x=protour/standings/poy201314) (not updated for Pro Tour *Journey into Nyx*). 
+As a refresher, review the [Pro Player's Club Levels](/en/events/2006/playersclub/pro-players-club-guidelines-and-procedures) for more information on what it means to make Silver, Gold, and Platinum. You can also view [Player of the Year standings](https://web.archive.org/web/20140518000000/http://archive.wizards.com/Magic/magazine/events.aspx?x=protour/standings/poy201314) (not updated for Pro Tour *Journey into Nyx*). 
 
 Pro Points are awarded at Pro Tours by the following distribution:
 

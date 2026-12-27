@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Orrin Beasley (Scapeshift) vs. Christian Calcano (Doran)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm12)
+[Orrin Beasley (Scapeshift) vs. Christian Calcano (Doran)](/en/events/2012/ptrtr12/round-12-land-battles)
 
 ## Paulo Vitor Damo da Rosa (Jund) vs. Kenji Tsumera (RUG)
 
-[Stanislav Cifka (Second Breakfast) vs. Bruce Pai (Jund)](https://web.archive.org/web/20121020000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm14)
+[Stanislav Cifka (Second Breakfast) vs. Bruce Pai (Jund)](/en/events/2012/ptrtr12/round-14-sunrise-smorgasbord)
 
 * * *
 

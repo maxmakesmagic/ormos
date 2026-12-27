@@ -217,7 +217,7 @@ A cheer rose up from inside the fort. A rope ladder was tossed from above, and t
 
 And then *it* appeared on the horizon.
 
-[![](https://i.ormos.uk/d0/94/d094a1988ab411f7b366ea4076953c5119693164a362f00df1cf7b70336119ad.jpg)](https://web.archive.org/web/20100331000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/417)  
+[![](https://i.ormos.uk/d0/94/d094a1988ab411f7b366ea4076953c5119693164a362f00df1cf7b70336119ad.jpg)](/en/articles/arcana/2010/03-30-rise-of-the-eldrazi-prerelease-card-2)  
 
 Once, Gideon had demanded that his teacher tell him more. *More* about the Blind Eternities. *More* about other planes. *More* about everything. His teacher laughed: "No man can ever grasp everything he does *not* know."
 

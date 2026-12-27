@@ -71,6 +71,6 @@ This week's desktop wallpaper is Kaja Foglio's **[Silhouette](https://web.archiv
 
 ![Silhouette](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silhouette)
 
-[![Preview the wallpaper available to Premium Members!](https://i.ormos.uk/bb/ee/bbee8bc18c9b505da8c6d120759fe51896c64d640e2e1a08f69c3a145a7e853d.jpg)](https://web.archive.org/web/20050401000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/790b)
+[![Preview the wallpaper available to Premium Members!](https://i.ormos.uk/bb/ee/bbee8bc18c9b505da8c6d120759fe51896c64d640e2e1a08f69c3a145a7e853d.jpg)](/en/articles/arcana/2005/04-01-wallpaper-of-the-week-silhouette-premium)
 
 [See past Wallpapers of the Week](https://web.archive.org/web/20050401000000/http://archive.wizards.com/default.asp?x=mtgcom/wpotwarchive)

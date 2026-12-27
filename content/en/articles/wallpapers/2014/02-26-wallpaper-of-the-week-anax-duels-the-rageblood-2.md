@@ -59,7 +59,7 @@ archive_source:
   sha256: cf927b3b4a66fdca32d084c8d5849682b68ee9c6f53566dd5efcb61929aa8780
 render_recovery: []
 ---
-Welcome to **Wallpaper of the Week**! This week's wallpaper features artwork by Peter Mohrbacher and illustrates a moment from [the novel *Godsend*](https://web.archive.org/web/20140226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1411) by Jenna Helland. Enjoy.
+Welcome to **Wallpaper of the Week**! This week's wallpaper features artwork by Peter Mohrbacher and illustrates a moment from [the novel *Godsend*](/en/articles/arcana/2014/01-20-theros-ebook-godsend-by-jenna-helland) by Jenna Helland. Enjoy.
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/a7/97/a797bf12aedd61539fdbbf1c1b5145811ea093c8b1633f7e405f95ddca683df1.jpg"></td>&#10;			<td></td>&#10;		</tr></tbody></table>
 

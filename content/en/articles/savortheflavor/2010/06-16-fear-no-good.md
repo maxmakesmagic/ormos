@@ -150,7 +150,7 @@ Each of the four *Archenemy* game packs comes with a preconstructed 60-card deck
 
 Assemble the Doomsday Machine
 
-As you pick up [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/462), you'll become a visionary (not "mad"—we villains don't use that word) artificer obsessed with constructing a vast device with many artifact components. Your magical arsenal is thick with artifacts that combine in devastating ways and clockwork contrivances that will keep you alive until your doomsday machine is complete. 
+As you pick up [this deck](/en/articles/arcana/2010/06-01-archenemy-assemble-the-doomsday-machine), you'll become a visionary (not "mad"—we villains don't use that word) artificer obsessed with constructing a vast device with many artifact components. Your magical arsenal is thick with artifacts that combine in devastating ways and clockwork contrivances that will keep you alive until your doomsday machine is complete. 
 
 ![](https://i.ormos.uk/a9/08/a90816340bad80c1fe65c8f952a0adb847d02bbb75d0818ff7c5631d577d959a.jpg)
 
@@ -160,7 +160,7 @@ The theme of "Assemble the Doomsday Machine" is victory through artifice, and th
 
 Bring About the Undead Apocalypse
 
-Shuffle up [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/464) to become a devilishly ambitious (again, not "mad") necromancer who seeks to rule by the power of undeath. Your deck is Zombies, reanimation spells, massive monsters to revive from the grave, and a host of other socially-repugnant methods of triumph, and your game plan is to overrun the world of the living with your undead creations.
+Shuffle up [this deck](/en/articles/arcana/2010/06-03-archenemy-bring-about-the-undead-apocalypse) to become a devilishly ambitious (again, not "mad") necromancer who seeks to rule by the power of undeath. Your deck is Zombies, reanimation spells, massive monsters to revive from the grave, and a host of other socially-repugnant methods of triumph, and your game plan is to overrun the world of the living with your undead creations.
 
 ![](https://i.ormos.uk/8d/54/8d542d1a5342b45f2ce68cc7257cb737205803c8518c09f301282203beb46d77.jpg)
 
@@ -170,7 +170,7 @@ The art of the "Bring About the Undead Apocalypse" schemes is undead-happy: unde
 
 Trample Civilization Underfoot
 
-For [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/467), you take on the role of a wild, instinct-driven (for the last time, you are not "mad"!) druid bent on ripping down the dismal overindulgences of "civilized" life. Your deck is monstrous Beasts, Elementals, Treefolk, and like-minded Shamans who form your natural army, alongside a grimoire full of spells that let you rise up and punish civilization for its excesses. And what better way to punish society than to stomp hoof-marks into its collective face?
+For [this deck](/en/articles/arcana/2010/06-08-archenemy-trample-civilization-underfoot), you take on the role of a wild, instinct-driven (for the last time, you are not "mad"!) druid bent on ripping down the dismal overindulgences of "civilized" life. Your deck is monstrous Beasts, Elementals, Treefolk, and like-minded Shamans who form your natural army, alongside a grimoire full of spells that let you rise up and punish civilization for its excesses. And what better way to punish society than to stomp hoof-marks into its collective face?
 
 ![](https://i.ormos.uk/90/b7/90b7fa3783dcff0bb583ec197725ddcdeebabb6f2af88e8a8774f50a40df3cc0.jpg)
 
@@ -180,7 +180,7 @@ The scheme art of "Trample Civilization Underfoot" shows Nature in full-on *angr
 
 Scorch the World with Dragonfire
 
-Truth be told, the world is pitifully underscorched. Fortunately there's [this deck](https://web.archive.org/web/20100616000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/469)—your means to wreak dragon-based mayhem. Here you play the role of a passionate (okay, fine, *mad*) Dragon Master (meaning either that you're a master *of* dragons or that you're a masterful *dragon*—up to you) with a very easy-to-understand yet hard-to-stop game plan. Your playbook is essentially this: 
+Truth be told, the world is pitifully underscorched. Fortunately there's [this deck](/en/articles/arcana/2010/06-10-archenemy-scorch-the-world-with-dragonfire)—your means to wreak dragon-based mayhem. Here you play the role of a passionate (okay, fine, *mad*) Dragon Master (meaning either that you're a master *of* dragons or that you're a masterful *dragon*—up to you) with a very easy-to-understand yet hard-to-stop game plan. Your playbook is essentially this: 
 
 ![](https://i.ormos.uk/52/51/52510467da2882368163cc51596a02a6cdf854e5e9b82253e39c7bbe20a6642c.jpg)  
 
@@ -220,7 +220,7 @@ That was fun. Let's do another, shall we?
 ![](https://i.ormos.uk/b2/99/b299d333dd8577a94c1a8d5fdc8ef62491bd12519e35bfdac756c27c4e8ad007.jpg)
 
 > Dear Doug Beyer,  
->  Regarding your article: [Frakkin' Zounds](https://web.archive.org/web/20100616000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/19)
+>  Regarding your article: [Frakkin' Zounds](/en/articles/savortheflavor/2008/12-31-frakkin-zounds)
 > 
 > I realize that I am in fact commenting on an article that was written about a year and a half ago, however I will be honest when I say I was only recently directed to these little articles of yours and have been reading them. First I just want to say I love learning about this, when it comes to fantasy of any kind, I play/read for the lore.
 > 

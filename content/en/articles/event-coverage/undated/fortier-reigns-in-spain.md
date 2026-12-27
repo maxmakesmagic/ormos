@@ -65,7 +65,7 @@ Congratulations to Remi Fortier, Pro Tour-Valencia 2007 champion!
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: 12:28 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: 5:00 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2007/ptval07/pro-tourvalencia-blog">&#10;        <div>&#10;          <img src="https://i.ormos.uk/77/ce/77ced42bd758c1fac9914253129f47b114ccf3a3e5ecb39bc83c85d87dcd4254.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20090602041708/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/22">&#10;        <div>&#10;          <img src="https://i.ormos.uk/67/47/67473f34e91aca64c566654029ac1bd40c36bb1daf3503b1015fc9ed5cb9352e.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>Last Updated: 12:28 p.m.</b>&#10;    </td>&#10;    <td>&#10;      <b>Last Updated: 5:00 p.m.</b>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <a href="/en/events/2007/ptval07/pro-tourvalencia-blog">&#10;        <div>&#10;          <img src="https://i.ormos.uk/77/ce/77ced42bd758c1fac9914253129f47b114ccf3a3e5ecb39bc83c85d87dcd4254.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/articles/podcasts/2007/10-27-two-wild-weeks-on-tour">&#10;        <div>&#10;          <img src="https://i.ormos.uk/67/47/67473f34e91aca64c566654029ac1bd40c36bb1daf3503b1015fc9ed5cb9352e.jpg">&#10;        </div>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Valencia Podcasts.* 
 

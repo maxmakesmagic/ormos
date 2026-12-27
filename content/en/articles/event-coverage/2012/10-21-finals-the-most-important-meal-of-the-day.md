@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Stanislav Cifka (Second Breakfast) vs. Shi Tian Lee (Scapeshift)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
+[Stanislav Cifka (Second Breakfast) vs. Shi Tian Lee (Scapeshift)](/en/events/2012/ptrtr12/semifinals-trinket-terror)
 
 ## Stanislav Cifka (Second Breakfast) vs. Yuuya Watanabe (Jund)
 

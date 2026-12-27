@@ -98,7 +98,7 @@ Unlike other Aura spells, an Aura spell with bestow isn't countered if its targe
 ![Anthousa, Setessan Hero](https://i.ormos.uk/86/73/86730c1b1e8c0594fb2b0d717550c12b28d7c46b3e2c98d65f7e2688947dd001.jpg)  
 Anthousa, Setessan Hero – *Theros*. Learn more about Anthousa and her home polis of Setessa with the [Planeswalker's Guide, Part 2](/en/articles/makingmagic/2013/08-28-planeswalkers-guide-to-theros-part-2-2). 
 
-The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is complete! Be prepared for the Prerelease on September 21–22, 2013! ([The Prerelease Primer](https://web.archive.org/web/20130902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/265) can also help you get ready for it, so check that out as well!) 
+The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is complete! Be prepared for the Prerelease on September 21–22, 2013! ([The Prerelease Primer](/en/articles/top-decks/2013/09-16-prerelease-primer) can also help you get ready for it, so check that out as well!) 
 
 ![Ember Swallower](https://i.ormos.uk/65/7c/657c320661554d9d9d0cb8ef1848d63cfdeb3eb420977ffe2585e7a9addb519e.jpg)  
 Ember Swallower – *Theros*. Learn more about monstrosity with [The Mechanics of *Theros*](/en/articles/feature/2013/09-02-the-mechanics-of-theros#e) article. 
@@ -118,7 +118,7 @@ The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/htt
 ![Celestial Archon](https://i.ormos.uk/4d/8c/4d8c1553597843c28a27f85a8307af21d279634100828d3150f7e805e1466e05.jpg)  
 Celestial Archon – *Theros*. Learn more about the archons of *Theros* with the [Planeswalker's Guide, Part 3](/en/articles/makingmagic/2013/09-04-planeswalkers-guide-to-theros-part-3). 
 
-The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is complete! Be prepared for the Prerelease on September 21–22, 2013! (Oh, and the [Prerelease Primer](https://web.archive.org/web/20130902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/265) is also up today, so check that out as well!) 
+The [*Theros* Card Image Gallery](https://web.archive.org/web/20140609081522/http://www.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/theros/cig) is complete! Be prepared for the Prerelease on September 21–22, 2013! (Oh, and the [Prerelease Primer](/en/articles/top-decks/2013/09-16-prerelease-primer) is also up today, so check that out as well!) 
 
 ![Polukranos, World Eater](https://i.ormos.uk/8c/8a/8c8a6cfc7627ee231722be79ab19936c292e9346f07a69c0b9dc7b01bb659646.jpg)  
 Polukranos, World Eater – *Theros*. As a face card for *[Duel Decks: Heroes vs. Monsters](/en/articles/feature/2013/08-19-heroes-vs-monsters)* and an awesome new legendary creature, Polukranos, World Eater inspired more than one [new Commander deck](/en/articles/command-tower/2013/09-05-choose-your-destiny-4). 

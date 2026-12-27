@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Sam Black vs. Shuhei Nakamura](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm3)
+[Sam Black vs. Shuhei Nakamura](/en/events/2012/ptavr12/round-3-feature-match-do-you-see-the-plan)
 
 ## Melissa DeTora (Wolves and Angels) vs. Florian Pils (Wolves)
 
-[Pat Cox vs. Jeremy Neeman](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm5)
+[Pat Cox vs. Jeremy Neeman](/en/events/2012/ptavr12/round-5-feature-match-rite-back-at-you)
 
 Long time pro and three-time Grand Prix Top 8 competitor Florian Pils has a lot on the line this weekend. Pils came into this event with sixteen Pro Points and is in need of a Top 25 finish in order to reach Gold level in the Pro Player's Club, which would guarantee that he will be invited to every Pro Tour during the 2012-2013 season.
 

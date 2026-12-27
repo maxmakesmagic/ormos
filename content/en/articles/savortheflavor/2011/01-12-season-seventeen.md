@@ -143,7 +143,7 @@ Maybe that's okay. Maybe awkward concatenation is the cost of name uniqueness. I
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polymorph"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Polymorph"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Polymorph"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mass+Polymorph"></a></div></div></td></tr></tbody></table>
 
-But it's not a combinatorial system. A **Magic** card name is far from a recipe for specifying all the parts of the card. It's a handle created with Vorthosian love and care, specially built to merge the flavor of the spell, the tone of the setting, and the practical needs of specifying which card you mean into one easy-to-use package. It has survived a litany of potential [Name Killers](https://web.archive.org/web/20110112000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/db12) and other rules that could have prevented it from seeing print. It has avoided collisions with the thousands of other existing card names. A **Magic** card name takes work, but the overall effect and value to the game is worth the effort.
+But it's not a combinatorial system. A **Magic** card name is far from a recipe for specifying all the parts of the card. It's a handle created with Vorthosian love and care, specially built to merge the flavor of the spell, the tone of the setting, and the practical needs of specifying which card you mean into one easy-to-use package. It has survived a litany of potential [Name Killers](/en/articles/savortheflavor/2007/11-28-name-killers) and other rules that could have prevented it from seeing print. It has avoided collisions with the thousands of other existing card names. A **Magic** card name takes work, but the overall effect and value to the game is worth the effort.
 
 Can we sustain it?
 
@@ -180,7 +180,7 @@ Letter of the Week
 A couple of quickies this week, lofted in by the official Savor the Flavor Dirigible.
 
 > Dear Doug Beyer,  
->  Regarding your article "[Mail Bonding](https://web.archive.org/web/20110112000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/124)":
+>  Regarding your article "[Mail Bonding](/en/articles/savortheflavor/2011/01-05-mail-bonding)":
 > 
 > I wanted you to know that I agree with your stance on printing iconic spells (e.g. [Day of Judgment](https://web.archive.org/web/20110112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Day+of+Judgment)) with no flavor text (just three simple words and lots of white space). I just think that when you do that, you should use a 72 point font and really fill the text box. ;-)  
 >  --Scott

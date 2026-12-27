@@ -68,11 +68,11 @@ archive_source:
   sha256: 11ca36e6bf93ae890611c04668bba78aeaf08d2b07eb3ef9c07b4bae5126ea10
 render_recovery: []
 ---
-[Tomek Pedrakowski vs. Shouta Yasooka (Draft)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm7)
+[Tomek Pedrakowski vs. Shouta Yasooka (Draft)](/en/events/2012/ptavr12/round-7-feature-match-blazing-bonds)
 
 ## Antonino De Rosa vs. Matthias Hunt (Draft)
 
-[Jon Finkel vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm10)
+[Jon Finkel vs. Shahar Shenhar (Draft)](/en/events/2012/ptavr12/round-10-feature-match-trusting-opponents)
 
 Matthias Hunt put up a series of strikingly consistent performances en route to winning the 2011 Rookie of the Year title. But despite his many strong finishes on the Pro Tour, and the Grand Prix circuit, Hunt has yet to earn his first premier event Top 8.
 

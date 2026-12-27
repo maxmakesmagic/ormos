@@ -61,7 +61,7 @@ archive_source:
   sha256: 14e7828492706cd75903d99b70dcc3e618d269ba4bc408caae562cbbe2e677e6
 render_recovery: []
 ---
-As you may have read during [White Week](https://web.archive.org/web/20041207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr57) almost two years ago, White is not the color of *good*, but of peace and harmony by way of structure and organization. That structure and organization can sometimes take harsh forms -- in fact, nothing prevents White from taking a villainous role in a given setting, if circumstances are right.
+As you may have read during [White Week](/en/articles/makingmagic/2003/02-03-the-great-white-way-2) almost two years ago, White is not the color of *good*, but of peace and harmony by way of structure and organization. That structure and organization can sometimes take harsh forms -- in fact, nothing prevents White from taking a villainous role in a given setting, if circumstances are right.
 
 White definitely leans toward the sinister in the world of Kamigawa. Take for example the excellent art of [Samurai Enforcers](https://web.archive.org/web/20041207000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Samurai+Enforcers), by artist newcomer Mitch Cotie:
 

@@ -70,8 +70,8 @@ render_recovery: []
 ---
 ## Mamoru Nagai (Three-Color Ramp) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)
 
-[Quarterfinal - Paulo Vitor Damo da Rosa (Wolf Run Ramp) vs. Jelger Wiegersma (Delver-Spirits)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/qf_4)  
-[Semifinal - Jon Finkel (Delver-Spirits) vs. Brian Kibler (Wolf Run Ramp)](https://web.archive.org/web/20120212000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/sf_2)
+[Quarterfinal - Paulo Vitor Damo da Rosa (Wolf Run Ramp) vs. Jelger Wiegersma (Delver-Spirits)](/en/events/2012/ptdka12/quarterfinal-geists-of-past-and-present)  
+[Semifinal - Jon Finkel (Delver-Spirits) vs. Brian Kibler (Wolf Run Ramp)](/en/events/2012/ptdka12/semifinal-top-players-and-top-decks)
 
 In a star studded Top 8, it was always going to be difficult for Japanese player Mamoru Nagai to dodge powerful players. In his quarterfinals he had faced Lukas Blohon and emerged victorious. For the semifinals, he was up against Blohon's teammate Paulo Vitor Damo da Rosa. While it might be Nagai's first time playing on a Pro Tour Sunday, the same can not be said for PV. With nine Top 8s in 30 attempts, PV is currently running 30% on making Top 8 at any Pro Tour he plays, a statistic that few can get close to. Fellow top 8 competitor Jon Finkel is batting only a little above 20%, and he is widely regarded as one of the best players of all time.
 

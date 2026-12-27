@@ -54,7 +54,7 @@ render_recovery: []
 ---
 By now you've probably heard about a little thing called the Community Cup, which begins this Friday, August 30, and runs through Saturday, August 31. Select members of the **Magic Online** community will square off against the Wizards of the Coast team in an epic **Magic** showdown.
 
-The [Community Team](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/259d) and the [Wizards Team](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261b) have both been assembled. You can catch the action live:
+The [Community Team](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats) and the [Wizards Team](/en/articles/magiconline/2013/08-20-wizards-team-announcement) have both been assembled. You can catch the action live:
 
 Tune in on [Twitch.tv/magic](http://twitch.tv/magic):
 

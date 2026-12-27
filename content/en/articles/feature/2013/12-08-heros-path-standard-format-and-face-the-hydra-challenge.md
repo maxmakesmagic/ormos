@@ -63,7 +63,7 @@ Hero's Path Standard Format and Your Path to the Hydra
 During play you will see Hero Avatars on the battlefield in the Wide Beta Client, and in the current client they will appear in the command zone window. You can activate these to take advantage of their effects, but they cannot be interacted with as permanents.
 
 **Hero Avatars and Your Path to the Hydra**  
-[Your path to the Hydra begins during Prerelease](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09162013#path). Pick up your Hero's Path from the **Magic Online** Store and participate in Prerelease events to acquire one of five Hero Avatars and a promo card. [Read the September 16 article](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09162013) for Prerelease and Release Event schedules.
+[Your path to the Hydra begins during Prerelease](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09162013#path). Pick up your Hero's Path from the **Magic Online** Store and participate in Prerelease events to acquire one of five Hero Avatars and a promo card. [Read the September 16 article](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events) for Prerelease and Release Event schedules.
 
 As part of your Hero's Path choice, you will receive one of these five Prerelease Hero Avatars that you can use during the Face the Hydra Challenge:
 

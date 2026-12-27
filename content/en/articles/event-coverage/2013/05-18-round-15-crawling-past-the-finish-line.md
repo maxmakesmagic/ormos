@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Reid Duke (Junk Aggro) vs. Josh Utter-Leyton (Boros Blitz)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm14)
+[Reid Duke (Junk Aggro) vs. Josh Utter-Leyton (Boros Blitz)](/en/events/2013/ptdgm13/round-14-blitzed)
 
 ## Brian Kibler (Junk Aggro) vs. Josh Utter-Leyton (Esper Control)
 
-[Ari Lax (Esper Control) vs. Luis Scott-Vargas (Esper Control)](https://web.archive.org/web/20130518000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm16)
+[Ari Lax (Esper Control) vs. Luis Scott-Vargas (Esper Control)](/en/events/2013/ptdgm13/round-16-vargas-value)
 
 * * *
 

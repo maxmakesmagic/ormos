@@ -125,7 +125,7 @@ Tune in tomorrow as we bring you live coverage from here in Phoenix, Arizona!
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](https://web.archive.org/web/20140405000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpphx14/day2)
+    [Day 2 Blog](/en/events/2014/gpphx14/grand-prix-phoenix-day-2-coverage)
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20140405000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/phoenix14): Fact Sheet

@@ -44,11 +44,11 @@ archive_source:
   sha256: d46ca34ff57321fe072c8de8b3194a114c48bce4267a725f7b311b6e15007e89
 render_recovery: []
 ---
-[Jon Finkel (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
+[Jon Finkel (Wolves and Angels) vs. Alexander Hayne (White-Blue Miracle)](/en/events/2012/ptavr12/quarterfinals-one-miraculous-match)
 
 ## Naoki Shimizu (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)
 
-[Denniz Rachid (White-Green Humans) vs. Ken Yukuhiro (Reanimator)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf4)
+[Denniz Rachid (White-Green Humans) vs. Ken Yukuhiro (Reanimator)](/en/events/2012/ptavr12/quarterfinals-rising-to-the-occasion)
 
 As Joshua Cho and Thomas Holzinger shuffled up for their quarterfinal match, the two talked about how they got where they are. Cho, who is representing SCGBlue, earned his way to the Pro Tour *Avacyn Restored* Sunday stage through a win at a Pro Tour Qualifier. His PTQ win earned him an invitation to his first Pro Tour, and with how well he's been doing this weekend, it seems clear that it won't be his last.
 

@@ -111,7 +111,7 @@ That end—a friend walking away from *Magic*, never to touch it again—was the
 
 The blank, quizzical look on my face said it all: I had no idea what he was talking about. I was a resident assistant in college, and had found my small box of *Magic* cards at home after another contacted me about "dual lands coming back."
 
-[It was true](https://web.archive.org/web/20150604000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/arcana/887), and I was dumbfounded.
+[It was true](/en/articles/arcana/2005/08-18-a-special-ravnica-preview), and I was dumbfounded.
 
 The years that followed learning the game were split between playing with the friends who played at lunch, and setting the game aside for tennis, theatre, and part-time employment. School and life were full of non-*Magic* too, and it should be. So the game I loved moved to the back seat, then the trunk, then the closet where I didn't really live.
 

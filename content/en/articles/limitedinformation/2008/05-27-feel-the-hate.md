@@ -117,7 +117,7 @@ What do you do?
 
 Well, if there's even an ounce of evil in you, you snag that [Puncture Bolt](https://web.archive.org/web/20080527000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puncture+Bolt) without thinking twice about it.
 
-When it is right to hate draft, especially if it is a marginal to good card, it is generally pretty obvious. If there is nothing for you in the pack, then you take a card away from someone else's deck (unless you are worrying about signaling, but I'll let people like my goody-two-shoes twin or Scott Wills [worry about that](https://web.archive.org/web/20080527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw80)).
+When it is right to hate draft, especially if it is a marginal to good card, it is generally pretty obvious. If there is nothing for you in the pack, then you take a card away from someone else's deck (unless you are worrying about signaling, but I'll let people like my goody-two-shoes twin or Scott Wills [worry about that](/en/articles/limitedinformation/2005/08-23-signalling-in-practice)).
 
 ![Puncture Bolt](https://i.ormos.uk/29/11/2911893aa26881ff2743442fefe992d534fb2c381975c76a36726e27b93dc2cf.jpg)
 

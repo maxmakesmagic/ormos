@@ -99,7 +99,7 @@ Pro Tour-Kobe is a *Time Spiral* Booster Draft format event with a last-chance q
 
  
 
-[Pro Tour–Kobe Qualifier Season information](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/qualifiers)  
+[Pro Tour–Kobe Qualifier Season information](/en/events/2006/kobe06/pro-tourkobe-06-qualifiers-3)  
 [Invitation List](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/invitations)
 
 **TOURNAMENT LOCATION:**  
@@ -118,7 +118,7 @@ info@kcva.or.jp
  Sunday, October 21st 9:00-23:00
 
 **TOURNAMENT FORMAT AND SCHEDULE:**  
- Pro Tour-Kobe is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/format).
+ Pro Tour-Kobe is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](/en/events/2006/kobe06/2006-pro-tour-kobe-format-and-schedule).
 
 ### Hall Attractions
 
@@ -150,7 +150,7 @@ If you anticipate any difficulty registering during the official registration ho
  Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/sideevents) to view the Pro Tour-Kobe Side Events Schedule.
 
 **ARTISTS:**  
- r.k. post, Zoltan Boros & Gabor Szikszai will be in attendance at Pro Tour-Kobe. Click [here](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/kobe06/artists) to find out more information about each artist.
+ r.k. post, Zoltan Boros & Gabor Szikszai will be in attendance at Pro Tour-Kobe. Click [here](/en/events/2006/kobe06/2006-pro-tourkobe-artists) to find out more information about each artist.
 
 **Artist Schedule**  
  Friday (October 20th) – Sunday (October 22nd)  
@@ -158,7 +158,7 @@ If you anticipate any difficulty registering during the official registration ho
  15:00pm – 17:00pm (3:00pm – 5:00pm)
 
 **WATCH THE TOP 8:**  
- All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 9:45 p.m. ET Saturday, and is also available as a [webcast](https://web.archive.org/web/20060522000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 9:45 p.m. ET Saturday, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
   
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

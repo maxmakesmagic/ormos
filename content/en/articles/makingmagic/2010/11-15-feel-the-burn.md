@@ -168,7 +168,7 @@ These effects are almost always red because black, the other color that tends to
 
   
 
-As I talked about during [my answers](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/114aamp;showme=true) to the GDS2 [multiple-choice test](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/114a), we've chosen to move "repeatable kill" out of common. As such, this type of cards now tends to show up in uncommon (or higher rarities if the damage is large enough). The greatest majority of these cards are creatures capable of dealing damage. From time to time you'll see these types of effects on artifacts or enchantments.
+As I talked about during [my answers](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/114aamp;showme=true) to the GDS2 [multiple-choice test](/en/articles/greatdesignersearch2/2010/10-25-a-few-multiple-choice-words), we've chosen to move "repeatable kill" out of common. As such, this type of cards now tends to show up in uncommon (or higher rarities if the damage is large enough). The greatest majority of these cards are creatures capable of dealing damage. From time to time you'll see these types of effects on artifacts or enchantments.
 
 In the beginning, this started on a very iconic blue creature, Prodigal Sorcerer. The ability was moved out of blue and into red during the big Color Pie Shuffle that Ramp;D did eight plus years ago. Blue had too many abilities and red not enough, so we decided to move the ability that didn't feel at all blue to the color where it was obviously at home.
 
@@ -213,7 +213,7 @@ There is one big exception though and it is where black gets its most popular fo
 
 This ability also has the quirky quality that it can be used either on mono-black cards or on multicolor red-white cards. You see, if red brings direct damage to the table and white bring life gain, voila you get a drain effect. The only advantage red and white get is that together they are more efficient at it than mono-black, so red-white drain effects are cheaper.
 
-The existence of the drain effects, by the way, was one of the reasons I felt so comfortable moving lifelink into black during the great *Future Sight* creature keyword expansion. (If you're not sure what I'm talking about, you can click [here](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr284).)
+The existence of the drain effects, by the way, was one of the reasons I felt so comfortable moving lifelink into black during the great *Future Sight* creature keyword expansion. (If you're not sure what I'm talking about, you can click [here](/en/articles/makingmagic/2007/06-18-keyword-play).)
 
 9\. Damage Dealt by a Spell or Effect Dealt Directly to an Attacking and/or Blocking Creature. COLOR: White
 
@@ -267,4 +267,4 @@ Until then, may you know the joy of pointing your card at a creature or player.
 
   
 
-[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/576)
+[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_left.jpg)](https://web.archive.org/web/20101115000000/http://archive.wizards.com/Magic/TCG/ProductArticle.aspx?x=mtg/tcg/pdsfirelightning/productinfo)[![](http://media.wizards.com/images/magic/daily/features/FireAndLightning-Article-Banner_right.jpg)](/en/articles/arcana/2010/11-08-fire-lightning-and-a-deck-list)

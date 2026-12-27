@@ -69,4 +69,4 @@ render_recovery: []
 
 ![Shadowmoor Expansion Symbol](https://i.ormos.uk/a3/5d/a35df6cf6b5787e8b984ab85fce5cb1539458510b9ab9e266d91688b99e924b6.jpg)
 
-For more on the structure of the 2007-2008 *Lorwyn* and *Shadowmoor* Blocks, see Mark Rosewater's article [Two Plus Two](https://web.archive.org/web/20071004000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr288). Watch **magicthegathering.com** for more details on *Shadowmoor*.
+For more on the structure of the 2007-2008 *Lorwyn* and *Shadowmoor* Blocks, see Mark Rosewater's article [Two Plus Two](/en/articles/makingmagic/2007/07-16-two-plus-two). Watch **magicthegathering.com** for more details on *Shadowmoor*.

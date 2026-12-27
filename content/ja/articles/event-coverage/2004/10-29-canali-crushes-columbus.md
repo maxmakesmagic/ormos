@@ -162,7 +162,7 @@ And if video's your thing, don't forget to check back here on Wednesday for arch
 
     *by Event Coverage Staff*
 
-*   [Info](https://web.archive.org/web/20041029000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/previewJA): Pro Tour Columbus Preview – Extended Format before Kamigawa
+*   [Info](/ja/events/2004/columbus05/pro-tour-columbus-preview-extended-format-before-kamigawa): Pro Tour Columbus Preview – Extended Format before Kamigawa
 
     *by Keita Mori*
 

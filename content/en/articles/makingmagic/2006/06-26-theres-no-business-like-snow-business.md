@@ -181,7 +181,7 @@ My brain almost exploded when I first heard this concept. We've talked for years
 
 Another nice side effect of snow mana is that it allows us to do the thing that Aaron wanted. Cards with a snow mana activation require you to have some snow land, but doesn't force you to change all your lands into snow lands.
 
-This all leads us to today's preview card. As you will see, the card isn't useless if you don't have any snow land, but it definitely gets better if you do. Ladies and gentlemen (although based on the surveys, mostly gentlemen – although I always love to hear from female readers just to know that you're out there and reading my column), let me present today's preview card (well, from my column at least – you might want to check out [Rei's feature](https://web.archive.org/web/20060626000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/343) for another cool card).
+This all leads us to today's preview card. As you will see, the card isn't useless if you don't have any snow land, but it definitely gets better if you do. Ladies and gentlemen (although based on the surveys, mostly gentlemen – although I always love to hear from female readers just to know that you're out there and reading my column), let me present today's preview card (well, from my column at least – you might want to check out [Rei's feature](/en/articles/feature/2006/06-26-coming-in-from-the-cold) for another cool card).
 
 ![](https://i.ormos.uk/4c/7e/4c7e2175cc02c9ac2e115b0ba2b148029de7231532ec9bcfc427cf1803f70883.jpg)
 

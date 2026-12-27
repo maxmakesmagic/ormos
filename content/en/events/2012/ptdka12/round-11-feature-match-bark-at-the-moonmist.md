@@ -68,11 +68,11 @@ archive_source:
   sha256: 4d37b9e5ccb8e15214fc0669c9a140d00ceee7052989d98d56dabf405a64fbb9
 render_recovery: []
 ---
-[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_10)
+[Josh Utter-Leyton vs. Gaudenis Vidugiris (Draft)](/en/events/2012/ptdka12/round-10-feature-match-racing-the-pack)
 
 ## Andrew Cuneo vs. Gerard Fabiano (Draft)
 
-[Christian Calcano (White Weenie) vs. Robert Jurkovic (Blue-Black Control)](https://web.archive.org/web/20120211000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_12)
+[Christian Calcano (White Weenie) vs. Robert Jurkovic (Blue-Black Control)](/en/events/2012/ptdka12/round-12-feature-match-doomed)
 
 "I'm the sixth best player in the world...if you go by Planeswalker Points," preeminent jokester Gerard Fabiano said as he sat down to the eleventh round feature match.
 

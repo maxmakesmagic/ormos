@@ -422,4 +422,4 @@ Brian Guess wrote:
 
 ### Firestarter: Fantasy Draft the Grand Prix
 
-Good luck to everyone attending [Grand Prix–Indianapolis](https://web.archive.org/web/20080620000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/indianapolis08) this weekend—and to everyone attending those player-depleted PTQs that might be up against it. Head to the forums and make your picks for the Top 8 of this Limited Grand Prix that will feature Sealed Deck on Saturday and Booster Draft on Sunday and in the Top 8.
+Good luck to everyone attending [Grand Prix–Indianapolis](/en/events/2008/indianapolis08/grand-prixindianapolis) this weekend—and to everyone attending those player-depleted PTQs that might be up against it. Head to the forums and make your picks for the Top 8 of this Limited Grand Prix that will feature Sealed Deck on Saturday and Booster Draft on Sunday and in the Top 8.

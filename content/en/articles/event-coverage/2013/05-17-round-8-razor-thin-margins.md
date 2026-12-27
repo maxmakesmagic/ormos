@@ -44,7 +44,7 @@ archive_source:
   sha256: d1fb21c129841f758badfa660155347ec9ddac6e7db4df202611179d74bea0fa
 render_recovery: []
 ---
-[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm6)
+[Samuele Estratti (UWR Control) vs. Uri Peleg (Azorius Control)](/en/events/2013/ptdgm13/round-6-one-step-ahead)
 
 ## Eric Froehlich (Esper Control) vs. Zvi Mowshowitz (Bant Control)
 

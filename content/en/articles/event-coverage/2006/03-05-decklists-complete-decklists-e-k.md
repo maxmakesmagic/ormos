@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 112
 ---
-**Pro Tour-Honolulu decklists:** [A-D](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-a-d) | E-K | [L-S](https://web.archive.org/web/20060305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthon06/alldecksls) | [T-Z](https://web.archive.org/web/20060305000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/pthon06/alldeckstz)
+**Pro Tour-Honolulu decklists:** [A-D](/en/articles/event-coverage/2006/03-05-decklists-complete-decklists-a-d) | E-K | [L-S](/en/events/2006/pthon06/decklists-complete-decklists-l-s) | [T-Z](/en/events/2006/pthon06/decklists-complete-decklists-t-z)
 
 <section class="archive-deck" data-deck id="wolf_eberach_-_savage_heartbeat">
 <h2>Wolf Eberach - Savage Heartbeat</h2>

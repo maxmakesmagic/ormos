@@ -131,7 +131,7 @@ render_recovery: []
 
 ![Flame Wave](https://i.ormos.uk/3e/5c/3e5c69d85d3714c769c67096e7951114593c09b877f0eafb158d94978db8e7dd.jpg)
 
-**[Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave)** – *Stronghold* uncommon. There's something cool in the art for [Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), but you have to look really, really closely. For a better look at it, check out [this Arcana](https://web.archive.org/web/20090601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/115)!
+**[Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave)** – *Stronghold* uncommon. There's something cool in the art for [Flame Wave](https://web.archive.org/web/20090601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Wave), but you have to look really, really closely. For a better look at it, check out [this Arcana](/en/articles/arcana/2002/06-12-surfs-up)!
 
 ![Giant Shark](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Shark)
 

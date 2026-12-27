@@ -84,7 +84,7 @@ If you plan to play in Regionals, or even if you just play smaller, local Standa
 
 ### Red-Green Beatdown
 
-The first deck we are going to look at was advocated [on the Sideboard](https://web.archive.org/web/20030409000000/http://archive.wizards.com/default.asp?x=sideboard/strategy/20030220a) by the world’s best **Magic** player, Kai Budde. When the world’s best **Magic** player speaks, people clearly listen. Of the 175 competitors at the recent [Last Chance Qualifier](https://web.archive.org/web/20030409000000/http://archive.wizards.com/default.asp?x=sideboard/ptven03/lcqdecks) in Venice, more than one-quarter were running a deck very similar to the list Kai championed.
+The first deck we are going to look at was advocated [on the Sideboard](/en/articles/event-coverage/2003/02-20-building-for-regionals-green-red-and-psychatog) by the world’s best **Magic** player, Kai Budde. When the world’s best **Magic** player speaks, people clearly listen. Of the 175 competitors at the recent [Last Chance Qualifier](/en/events/2003/ptven03/last-chance-qualifier-metagame) in Venice, more than one-quarter were running a deck very similar to the list Kai championed.
 
 <section class="archive-deck" data-deck id="red-green_beatdown">
 <h2>Red-Green Beatdown</h2>

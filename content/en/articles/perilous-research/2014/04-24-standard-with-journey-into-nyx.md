@@ -295,7 +295,7 @@ Let's take a look at what the Black Devotion deck might look like after *Journey
 </div>
 </section>
 
-Gavin Verhey already discussed Battlefield Thaumaturge [at length, here](https://web.archive.org/web/20140424000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/295), but it's important that we recognize how strong the card can be if the format oscillates away from [Supreme Verdict](https://web.archive.org/web/20140424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict).
+Gavin Verhey already discussed Battlefield Thaumaturge [at length, here](/en/articles/reconstructed/2014/04-15-love-is-a-battlefield-thaumaturge), but it's important that we recognize how strong the card can be if the format oscillates away from [Supreme Verdict](https://web.archive.org/web/20140424000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict).
 
 ![](https://i.ormos.uk/0f/d3/0fd35caebbb39692e9fe1848afd853eb5b1a7fed1861d29e4777dd1325f76bf0.jpg)
 

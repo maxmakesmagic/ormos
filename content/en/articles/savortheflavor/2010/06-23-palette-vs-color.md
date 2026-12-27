@@ -156,7 +156,7 @@ Besides, variety is practical. That visual variety helps players play the game b
 
   
 
-The idea that the art needs to match up to card color every time—or even frequently—is just a false assumption. It's like geocentrism or the idea that one player can't take on many all at once—get rid of [that assumption](https://web.archive.org/web/20100623000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/91), and it leads to great discoveries.
+The idea that the art needs to match up to card color every time—or even frequently—is just a false assumption. It's like geocentrism or the idea that one player can't take on many all at once—get rid of [that assumption](/en/articles/feature/2010/05-17-archenemy-rules-revealed), and it leads to great discoveries.
 
 Subject Matter Can Convey Color Values Better Than Palette
 
@@ -191,7 +191,7 @@ A card's mana color and its art's color palette are different things. We learned
 Letter of the Week
 
 > Dear Doug Beyer,  
->  Regarding your article "[Fear No Good](https://web.archive.org/web/20100623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/95)":  
+>  Regarding your article "[Fear No Good](/en/articles/savortheflavor/2010/06-16-fear-no-good)":  
 >  The *Archenemy* decks seem like they'll be awesome from a flavour perspective, but I have a question. Why is there no white theme deck? Flavour-wise, it seems like the four themes are red dragons, black zombies, green crazy nature, and blue artifacts. Where are the blank-eyed, constantly smiling cultists? The beautiful soldiers who don't seem to notice they're covered in blood? The loving, gentle overlord who'll make all your problems disappear if you just stop fighting her and believe ...  
 >  I'm just saying, white can do creepy melodramatic evil too!  
 >  Yours, Pye
@@ -200,7 +200,7 @@ Good question, Pye—and I've gotten a similar question from several readers. Th
 
 ![](https://i.ormos.uk/bf/b4/bfb4f55d76f9832c5be237f1013bf036587431ffd3357e418f3d18ef741788fc.jpg)  
 
-Once we knew that four was to be the number to count—and that the number of the counting would be four—we created a list of fun, villainous scenarios to give identity to the decks and to flavor their infamous schemes. Although schemes are colorless and can be paired up with wickedness of any color, the flavor scenarios that we liked the best tended to fall along color lines—ferocious dragons, the restless dead, nature run wild, and mad artifice. And although we like how good and evil can appear in *every* color, white's color values do tend to overlap with traditional morality a lot of the time, and so the white-aligned scenarios we came up with didn't have the same recognizable villain-punch as the others. So, even though the color white appears in the [Trample Civilization Underfoot](https://web.archive.org/web/20100623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/467) deck and the [Assemble the Doomsday Machine](https://web.archive.org/web/20100623000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/462) deck, the number of the counting was four, and so white was the color that was "left out" of having its own villainous-scenario-slash-game-pack.
+Once we knew that four was to be the number to count—and that the number of the counting would be four—we created a list of fun, villainous scenarios to give identity to the decks and to flavor their infamous schemes. Although schemes are colorless and can be paired up with wickedness of any color, the flavor scenarios that we liked the best tended to fall along color lines—ferocious dragons, the restless dead, nature run wild, and mad artifice. And although we like how good and evil can appear in *every* color, white's color values do tend to overlap with traditional morality a lot of the time, and so the white-aligned scenarios we came up with didn't have the same recognizable villain-punch as the others. So, even though the color white appears in the [Trample Civilization Underfoot](/en/articles/arcana/2010/06-08-archenemy-trample-civilization-underfoot) deck and the [Assemble the Doomsday Machine](/en/articles/arcana/2010/06-01-archenemy-assemble-the-doomsday-machine) deck, the number of the counting was four, and so white was the color that was "left out" of having its own villainous-scenario-slash-game-pack.
 
 That said, we had some fun ideas for white. And I kind of want to hug your conception of the white-aligned villain deck, Pye. So evil! Evil that's so evil that I want to hug the evil. Hmm, which schemes would go well in a white-flavored villain deck? Someone should get on this.
 

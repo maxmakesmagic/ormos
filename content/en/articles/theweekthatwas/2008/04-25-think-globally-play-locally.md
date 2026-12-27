@@ -85,7 +85,7 @@ archive_source:
   sha256: f5f0a0255edaff4b359007b399b1753bc8a7d7554bbc23c29611f928ccb10285
 render_recovery: []
 ---
-Greeting from Las Vegas! I was in the desert this past week to attend GAMA, an annual industry trade show where gaming manufacturers, retailers, and tournament organizers meet to share upcoming releases, new initiatives, and discuss the state of the industry. One of the highlights for many retailers and organizers was an opportunity to hear Jesse Decker, Director of Organized Play for Wizards of the Coast, discuss the new Wizards Play Network, which was [announced here](https://web.archive.org/web/20080425000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/pr20080421) on Monday. 
+Greeting from Las Vegas! I was in the desert this past week to attend GAMA, an annual industry trade show where gaming manufacturers, retailers, and tournament organizers meet to share upcoming releases, new initiatives, and discuss the state of the industry. One of the highlights for many retailers and organizers was an opportunity to hear Jesse Decker, Director of Organized Play for Wizards of the Coast, discuss the new Wizards Play Network, which was [announced here](/en/articles/announcements/2008/04-21-the-wizards-play-network) on Monday. 
 
 After Jesse was done talking to a standing room-only hall of retailers, I sat down with him to find out what this new initiative means for **Magic** players of all stripes, from casual to competitive.
 

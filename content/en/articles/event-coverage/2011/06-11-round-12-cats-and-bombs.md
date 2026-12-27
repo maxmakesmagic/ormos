@@ -240,4 +240,4 @@ It was actually Dougherty who missed a land drop on his third turn, while Fujita
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm11) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm13)
+[Previous Feature Match](/en/events/2011/ptnag11/round-11-just-unnatural) | [Next Feature Match](/en/events/2011/ptnag11/round-13-steel-had-all-these)

@@ -85,7 +85,7 @@ Here is a quick look at a card you may very well find waiting for you when you c
 
 ![](https://i.ormos.uk/69/f7/69f79d7d17dadd4dee5fd7c8de7b2380364316d9bad33d6071d34e9a18191309.jpg)
 
-Savvy followers of the Pro Tour probably noticed the reappearance of photographer extraordinaire Craig Gibson around Pro Tour-Nagoya and then again at Pro Tour-Atlanta. Craig came to snap pics of the best and brightest **Magic** players for a top-secret project that was spearheaded by Aaron Forsythe and Wendy Wallace. To see more player images, click [here](https://web.archive.org/web/20050916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/playercards).
+Savvy followers of the Pro Tour probably noticed the reappearance of photographer extraordinaire Craig Gibson around Pro Tour-Nagoya and then again at Pro Tour-Atlanta. Craig came to snap pics of the best and brightest **Magic** players for a top-secret project that was spearheaded by Aaron Forsythe and Wendy Wallace. To see more player images, click [here](/en/events/2005/playercards/magic-pro-tour-player-cards).
 
 Aaron’s goal was to create something similar to the baseball cards he collected as a kid. Players opening a *Ravnica* tournament pack will get one free player card from a set of 25 (in addition to all the cards you normally get in the pack). Aaron felt that there was a need for something like this as the coverage of **Magic** events has shifted from the bygone print era of Sideboard and Duelist to the online coverage here at **magicthegathering.com**.
 

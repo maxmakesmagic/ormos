@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Stephan Mann (Jund Midrange) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf3)
+[Stephan Mann (Jund Midrange) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/quarterfinals-serenity-supreme)
 
 ## Melissa DeTora (Wolf Run Bant) vs. Tom Martell (The Aristocrats)
 
-[Eric Froehlich (Saito Zoo) vs. Tom Martell (The Aristocrats)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/sf1)
+[Eric Froehlich (Saito Zoo) vs. Tom Martell (The Aristocrats)](/en/events/2013/ptgtc13/semifinals-royal-reckonings)
 
 Tom Martell cannot win this match.
 

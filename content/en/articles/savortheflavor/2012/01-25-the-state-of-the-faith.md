@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-The [Helvault](https://web.archive.org/web/20120125000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/178) is locked up tight with Avacyn imprisoned within. The silver prison was *intended* to restrain all those diabolical creatures that could not be destroyed, but her own weapon was used against her. The demon Griselbrand challenged Avacyn and turned the tables at the last moment, causing the Helvault's power to trap her in the same magical holding cell and leaving Innistrad without a protector.
+The [Helvault](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver) is locked up tight with Avacyn imprisoned within. The silver prison was *intended* to restrain all those diabolical creatures that could not be destroyed, but her own weapon was used against her. The demon Griselbrand challenged Avacyn and turned the tables at the last moment, causing the Helvault's power to trap her in the same magical holding cell and leaving Innistrad without a protector.
 
 ![](https://i.ormos.uk/88/4c/884c0d7b93807940fa9d19d95c1a5bdb40aaf734c0b2138179f878e4c46f54a8.jpg)
 
@@ -147,7 +147,7 @@ It's been giddy times around the Creative Team the last few weeks. We've watched
 
 > Thanks Doug,
 > 
-> I enjoyed "[The Prison of Silver](https://web.archive.org/web/20120125000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/178)" as always, but something's been nagging at my Vorthos side since it was revealed that Sorin created Avacyn.
+> I enjoyed "[The Prison of Silver](/en/articles/savortheflavor/2012/01-18-the-prison-of-silver)" as always, but something's been nagging at my Vorthos side since it was revealed that Sorin created Avacyn.
 > 
 > How much power does it take to create an archangel? Bearing in mind, we're not just talking about a really boffo angel here, we're talking about the Pinnacle of Being for the entire plane.
 > 

@@ -104,7 +104,7 @@ Standardizing things could be just what you need to jump-start your games.
 
 ### A Man, a Plan, and a Ban
 
-There's a nefarious way to look at applying restrictions to the cards you can use: banning. Kelly Digges spoke to [the idea of banning cards among friends](https://web.archive.org/web/20120807000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/52). It's a compelling primer on why it's okay to simply [Murder](https://web.archive.org/web/20120807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) some cards between us.
+There's a nefarious way to look at applying restrictions to the cards you can use: banning. Kelly Digges spoke to [the idea of banning cards among friends](/en/articles/seriousfun/2009/08-18-the-black-list). It's a compelling primer on why it's okay to simply [Murder](https://web.archive.org/web/20120807000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murder) some cards between us.
 
 What today is about is taking that a step further. It isn't about taking a scalpel to something you already love, but an axe to transform it brutally. Taking an axe to something might sound like it can only result in bad things, but Standard is the premier example of the good that comes from it. In a digital example, [Pauper](https://web.archive.org/web/20120807000000/http://archive.wizards.com/magic/tcg/resources.aspx?x=magic/rules/pauper) is a popular format for **Magic Online**. Both take the axe to vast swaths of cards, and both are excitingly dynamic.
 

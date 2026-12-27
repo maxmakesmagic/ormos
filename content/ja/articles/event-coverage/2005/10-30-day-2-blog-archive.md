@@ -313,7 +313,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 
 ここまでを10勝1敗という素晴らしい成績で飾っているのは場内でたった二人だけ。そして、奇しくも1年前の日本選手権の決勝戦で見えた間柄でもある彼らが、ここでフューチャーマッチへと招待された。多くの観客が見守る中、津村は果たして[あの決勝戦のリベンジ](https://web.archive.org/web/20051030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/jpnat04ja/fin1)を果たすことが出来るだろうか？
 
-それにしても、**石田 格**のデザインしたデッキで**津村 健志**が活躍するという構図からは、[プロツアー・フィラデルフィアでの成功](https://web.archive.org/web/20051030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptphi05ja/welcome)を想起せずにはいられない。
+それにしても、**石田 格**のデザインしたデッキで**津村 健志**が活躍するという構図からは、[プロツアー・フィラデルフィアでの成功](/ja/events/2005/ptphi05ja/szleifer-seizes-sunday)を想起せずにはいられない。
 
 ### Game 1
 
@@ -381,7 +381,7 @@ Jonesは先ほどの救出劇で墓地に落ちていた2枚目の《ゴルガ�
 
 なんと、デッキに1枚だけ投入していた《溶鉱炉の脈動/[Pulse of the Forge](https://web.archive.org/web/20051030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Forge)》を見事に引き当て、ダメージレースを一挙にまくる「焼殺」を決めて見せたのだ！
 
-それこそ[プロツアー神戸で黒田 正城（大阪）がAlexander Peset（フランス）を下した準決勝](https://web.archive.org/web/20051030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptkob04ja/sf2)のことを思い出させられるようなワンシーンであり、結果論的には、皮肉なほど順調に伸びていったマナベースは「お膳立て」ということになった。
+それこそ[プロツアー神戸で黒田 正城（大阪）がAlexander Peset（フランス）を下した準決勝](/ja/events/2004/ptkob04ja/rkrb06gy)のことを思い出させられるようなワンシーンであり、結果論的には、皮肉なほど順調に伸びていったマナベースは「お膳立て」ということになった。
 
 **藤田 1-0 Ben**
 

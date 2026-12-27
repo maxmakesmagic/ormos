@@ -68,7 +68,7 @@ archive_source:
   sha256: ca024155de9c20164cd0129228aac70d04a042b4b6ec55679558d08ed4ba1783
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm9)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2011/worlds11/round-9-dreadful-feelings)
 
   
 [Ivan Floch  
@@ -81,7 +81,7 @@ vs.
 Josh Utter-Leyton  
 (Draft)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm11)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2011/worlds11/round-11-the-unending-battle)
 
   
 [Gerry Thompson  

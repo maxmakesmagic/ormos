@@ -48,7 +48,7 @@ render_recovery: []
 
 　そして、The Rockに次ぐ勝利をおさめているのが「Hermit Ghoul」。これは[Japanese Playtest Team](https://web.archive.org/web/20021110000000/http://archive.wizards.com/default.asp?x=sideboard/pthou02/teamsja)の項で紹介されている小宮山のデッキと同カテゴリーのものである。Kamiel CornelissenやBob Maherがこのデッキタイプによって上位16名に食い込んでいるわけだが･･･それにしてもCoutney夫人のご利益はホンモノだということだろう。また、日本勢で唯一このカテゴリーで戦っている小宮山も無事に初日を突破しているわけなので、彼の活躍にも期待したい。
 
-**■**[**Budde and Finkel**](https://web.archive.org/web/20021110000000/http://archive.wizards.com/default.asp?x=sideboard/pthou02/fm1ja)
+**■**[**Budde and Finkel**](/ja/events/2002/pthou02/1-kai-budde-vs-jon-finkel)
 
 　緒戦のフューチャーマッチを見た限りではBuddeはまたしてもエクステンデッドを席巻してしまいそうな勢いだった。対照的に、Jon Finkelの落日もまた強調されてしまったことだろう。
 

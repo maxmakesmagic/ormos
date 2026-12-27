@@ -189,7 +189,7 @@ Here's the final list! Remember, if you have any copies of Brittle Effigy they c
 </div>
 </section>
 
-Check out [Doug's article today](https://web.archive.org/web/20120101000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/108) for more exciting Myr action! Also, be sure to look up the location of the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) nearest to you. Prereleases are some of the best ways to make new **Magic** friends and have new **Magic** stories.
+Check out [Doug's article today](/en/articles/savortheflavor/2010/09-15-myr-thee-well) for more exciting Myr action! Also, be sure to look up the location of the [Prerelease](/en/events/2008/prerelease-facts/worldwide-prerelease-tournaments) nearest to you. Prereleases are some of the best ways to make new **Magic** friends and have new **Magic** stories.
 
 Get Myrked!
 

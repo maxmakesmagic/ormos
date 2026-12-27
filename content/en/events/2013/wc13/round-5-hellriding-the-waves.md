@@ -60,11 +60,11 @@ archive_source:
   sha256: c7ba11c39334073258d72281033d28642f0f0fb49b25e2da4ab55c80e2f96668
 render_recovery: []
 ---
-[Eric Froehlich (Jund) vs. Stanislav Cifka (Blue-White-Red Flash)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm4)
+[Eric Froehlich (Jund) vs. Stanislav Cifka (Blue-White-Red Flash)](/en/events/2013/wc13/round-4-flash-back-flash-by)
 
 ## Brian Kibler (Domri Gruul) vs. David Ochoa (Jund)
 
-[Shahar Shenhar (Blue-White-Red Flash) vs. Yuuya Watanabe (Blue-White-Red Flash)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm6)
+[Shahar Shenhar (Blue-White-Red Flash) vs. Yuuya Watanabe (Blue-White-Red Flash)](/en/events/2013/wc13/round-6-anything-but-a-flash)
 
 * * *
 

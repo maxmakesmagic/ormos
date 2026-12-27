@@ -113,7 +113,7 @@ What this means is that nostalgia has to be paired with something new to give it
 
 So what is the biggest new thing in *Time Spiral*? It's a mechanic called suspend. What you ask is suspend? If only I had some example to show you. If only I was given access to one of the *Time Spiral* cards that I was allowed to reveal to you, even though the set hasn't yet been released. If only such a “preview” card existed and was a legend whose name appeared on a once-restricted card. If only.
 
-Click here to see such a card. (And yes, I know [we already previewed](https://web.archive.org/web/20060911000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1148) Lotus Bloom)
+Click here to see such a card. (And yes, I know [we already previewed](/en/articles/arcana/2006/08-23-a-special-time-spiral-preview) Lotus Bloom)
 
 ![](https://i.ormos.uk/cd/1d/cd1dd97eb2a10ee26bb2ce2638788e5be92f1173f0d425b0a813c6c66e24ced8.jpg)
 

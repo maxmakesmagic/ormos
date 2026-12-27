@@ -85,7 +85,7 @@ archive_source:
   sha256: 8f802df7ac0ecb2132e6fcdedadd9f58632cab6a89e4e115b400e8ddeb30a4c1
 render_recovery: []
 ---
-Click[here](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb96) if you want to read the article I wrote about Extended right after Pro Tour New Orleans. Click [here](https://web.archive.org/web/20031205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb97) if you want to read the follow-up. In those two articles I gave you my view on the current state of Extended and my perspective on its history. As I said in those articles, the current format requires bannings and on Monday of this week the DCI announced its verdict: six cards banned in Extended (and three restricted in Type 1). Lots of you have expressed an interest in hearing more about the reasoning behind these sorts of decisions so that’s exactly what I’m going to give you in this week’s article.
+Click[here](/en/articles/latestdevelopments/2003/11-07-the-banning-balancing-act) if you want to read the article I wrote about Extended right after Pro Tour New Orleans. Click [here](/en/articles/latestdevelopments/2003/11-14-title) if you want to read the follow-up. In those two articles I gave you my view on the current state of Extended and my perspective on its history. As I said in those articles, the current format requires bannings and on Monday of this week the DCI announced its verdict: six cards banned in Extended (and three restricted in Type 1). Lots of you have expressed an interest in hearing more about the reasoning behind these sorts of decisions so that’s exactly what I’m going to give you in this week’s article.
 
 ###  
 

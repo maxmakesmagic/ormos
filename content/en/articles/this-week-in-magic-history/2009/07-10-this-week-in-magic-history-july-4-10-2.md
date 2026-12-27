@@ -139,4 +139,4 @@ This Top 8 had two Norwegians: Sigurd Eskeland and Nicolai Herzog. Both were vet
 
  
 
-*   [**More Coverage**](https://web.archive.org/web/20090710000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/euro03)
+*   [**More Coverage**](/en/articles/event-coverage/2003/07-05-live-coverage-of-2003-european-championship)

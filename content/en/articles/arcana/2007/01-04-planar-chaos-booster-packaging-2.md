@@ -67,7 +67,7 @@ render_recovery: []
 
 *Planar Chaos* previews begin on Monday!
 
-Until then, peck away at the [Orb of Insight](https://web.archive.org/web/20070104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/380). If that’s not enough, then feel free to wipe your drool with some mylar:
+Until then, peck away at the [Orb of Insight](/en/articles/feature/2007/01-01-the-orb-of-insight-has-returned). If that’s not enough, then feel free to wipe your drool with some mylar:
 
 ![](https://i.ormos.uk/90/c6/90c67b2a5ba96c1442c1242c9753069f029d9544499ff33fc1e9121c822b703f.jpg)  
 *Planar Chaos booster packaging*

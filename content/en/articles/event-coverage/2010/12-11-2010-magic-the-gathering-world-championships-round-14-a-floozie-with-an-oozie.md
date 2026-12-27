@@ -54,7 +54,7 @@ render_recovery:
 ---
 ### Eric Froehlich (Ooze) vs. Christopher Wolf (Five-Color Control)
 
-Christopher Wolf's first feature match ever was in [Round 9](https://web.archive.org/web/20101211000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/fm9) of this very tournament. And here he is again! He's sitting at third in the standings after thirteen rounds. His opponent, Eric Froehlich, is at the top, although they have identical 11-2 records.
+Christopher Wolf's first feature match ever was in [Round 9](/en/events/2010/worlds10/2010-magic-the-gathering-world-championships-round-9-fold-spindle-turn-to-slag) of this very tournament. And here he is again! He's sitting at third in the standings after thirteen rounds. His opponent, Eric Froehlich, is at the top, although they have identical 11-2 records.
 
 Game 1
 

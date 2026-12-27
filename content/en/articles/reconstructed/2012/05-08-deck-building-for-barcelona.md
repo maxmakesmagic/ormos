@@ -105,7 +105,7 @@ Welcome to Barcelona.
 
 [*Pro Tour* Avacyn Restored](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)*; May 11 – 13 in Barcelona, Spain*
 
-Our goal for this week is to fill that need. Building off of [what we learned last week](https://web.archive.org/web/20120508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/rc/193), we're going to take a more competitive tack, looking at a decklist for the Pro Tour this weekend.
+Our goal for this week is to fill that need. Building off of [what we learned last week](/en/articles/reconstructed/2012/05-01-welcome-to-innistrad-block-constructed), we're going to take a more competitive tack, looking at a decklist for the Pro Tour this weekend.
 
 This is the decklist we'll be working with today, courtesy of Dustin Vanderhoof.
 
@@ -807,7 +807,7 @@ As always, you can reach me on Twitter ([@GavinVerhey](https://twitter.com/#!/Ga
 
 *Screen Shot, [Fantasy Pro Tour for Facebook](https://www.facebook.com/MagicTheGathering/app_319401148097860)*
 
-Until next week, may your Pro Tour—whether [fantasy](https://web.archive.org/web/20120508000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/964) or [reality](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)—go well.
+Until next week, may your Pro Tour—whether [fantasy](/en/articles/arcana/2012/05-03-fantasy-pro-tour-avacyn-restored) or [reality](https://web.archive.org/web/20120508000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/protour/avacynrestored12)—go well.
 
 Gavin
 

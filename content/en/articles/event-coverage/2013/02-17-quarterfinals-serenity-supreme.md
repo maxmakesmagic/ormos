@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Eric Froehlich (Saito Zoo) vs. Owen Turtenwald (Jund)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf2)
+[Eric Froehlich (Saito Zoo) vs. Owen Turtenwald (Jund)](/en/events/2013/ptgtc13/quarterfinals-planeswalking-perils)
 
 ## Stephan Mann (Jund Midrange) vs. Ben Stark (Esper Control)
 
-[Melissa DeTora (Wolf Run Bant) vs. Tom Martell (The Aristocrats)](https://web.archive.org/web/20130217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/qf4)
+[Melissa DeTora (Wolf Run Bant) vs. Tom Martell (The Aristocrats)](/en/events/2013/ptgtc13/quarterfinals-the-reason-we-play-the-games)
 
 Your first Pro Tour Top 8 is something of a big deal. Not too many people get to have one, and you have a shot at something so much more. It's easy to get wrapped up in the stress of the moment, especially if, like Stephen Mann, you're a relative newcomer to the Pro Tour. It has to be just that little bit more nerve-wracking when you're forced to sit across from a Pro Tour Champion.
 

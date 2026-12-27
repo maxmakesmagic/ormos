@@ -75,7 +75,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-With the release of *Vintage Masters* on *Magic Online*, Vintage is now a real possibility! For the first time, you can collect pieces of the fabled [Power Nine](https://web.archive.org/web/20140627000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/arcana/432) and start building your Vintage decks. Currently, Vintage Daily Events and Premier Events even have *Vintage Masters* packs for prizes!
+With the release of *Vintage Masters* on *Magic Online*, Vintage is now a real possibility! For the first time, you can collect pieces of the fabled [Power Nine](/en/articles/arcana/2003/10-15-the-power-nine) and start building your Vintage decks. Currently, Vintage Daily Events and Premier Events even have *Vintage Masters* packs for prizes!
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bazaar+of+Baghdad)](https://web.archive.org/web/20140627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bazaar+of+Baghdad)
 

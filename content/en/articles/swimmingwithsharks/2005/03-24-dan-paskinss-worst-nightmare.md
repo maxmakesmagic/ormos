@@ -100,7 +100,7 @@ First up, this week's Top 8 trends:
 | Cephalid Brunch | 1 |
 | Aluren | 1 |
 
-Gone are the days of Red Deck Wins dominating the Swiss, with Goblins once again leading all Top 8s in terms of numbers if not qualifications. So even if it isn't the burn/utility powerhouse that took second place at the Pro Tour, a Red Deck is still the most popular opponent. What do you think Dan Paskins, author of "[Why Red is Simply the Best Color](https://web.archive.org/web/20050324000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/221)" would make of this Top 8?
+Gone are the days of Red Deck Wins dominating the Swiss, with Goblins once again leading all Top 8s in terms of numbers if not qualifications. So even if it isn't the burn/utility powerhouse that took second place at the Pro Tour, a Red Deck is still the most popular opponent. What do you think Dan Paskins, author of "[Why Red is Simply the Best Color](/en/articles/feature/2004/07-19-why-red-is-simply-the-best-color)" would make of this Top 8?
 
 <section class="archive-deck" data-deck id="michael_clair__psychatog">
 <h2>Michael Clair / Psychatog</h2>

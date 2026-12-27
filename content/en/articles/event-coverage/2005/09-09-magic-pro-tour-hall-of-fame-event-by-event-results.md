@@ -44,7 +44,7 @@ archive_source:
   sha256: 42eb3d988a53fd672d24eba89057052249af755bdfd59d404a1e5860acc1fb62
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20050909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the event-by-event finishes of each member of the **Magic** Pro Tour Hall of Fame Class of 2005. Events are listed in chronological order. For individual event coverage, [click here](https://web.archive.org/web/20050909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/coverage).
 

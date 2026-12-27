@@ -234,7 +234,7 @@ render_recovery: []
 *   S6: [Enormous Baloth](https://web.archive.org/web/20050201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Enormous%2BBaloth)
 *   S7: [Silverback Ape](https://web.archive.org/web/20050201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silverback%2BApe)
 
-"Randy Buehler wrote a [whole article](https://web.archive.org/web/20050201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb30) about the Core Game, 8E and the Starter Game. The S in the collector’s number stands for Starter Game. (As you can see in Randy’s article the Core Game started out being called Starter Game before finally finding life as the Core Game.)"
+"Randy Buehler wrote a [whole article](/en/articles/latestdevelopments/2002/07-26-8e-and-the-starter-game) about the Core Game, 8E and the Starter Game. The S in the collector’s number stands for Starter Game. (As you can see in Randy’s article the Core Game started out being called Starter Game before finally finding life as the Core Game.)"
 
   
 

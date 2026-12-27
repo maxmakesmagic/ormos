@@ -48,7 +48,7 @@ render_recovery: []
 
 ## BLOG ARCHIVE
 
-[Friday](https://web.archive.org/web/20051028000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptla05/blog1) | **Saturday**
+[Friday](/en/events/2005/ptla05/event-coverage-daily-mtg-magic-the-gathering-2) | **Saturday**
 
 Popular Magic columnist Ted Knutson is stalking the halls of Pro Tour Los Angeles to bring you all the entertaining stories and tidbits straight from the tournament floor.
 

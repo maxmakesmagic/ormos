@@ -67,7 +67,7 @@ Even if you don’t want to attend the main event, there are still plenty of rea
 
 So you have plenty of reasons to come to one of the many GP stops in Europe.
 
-[Fourth stop in 2006 is **GP Barcelona (Spain)** on **April 8-9th 2006**](https://web.archive.org/web/20060309000000/http://www.wizards.com/default.asp?x=grandprix/barcelona06/facts)
+[Fourth stop in 2006 is **GP Barcelona (Spain)** on **April 8-9th 2006**](/en/events/2006/barcelona06/grand-prix-barcelona)
 
 You can’t make it to Barcelona? Don’t worry; we’ve got 5 more Grand Prix lined up in 2006. More information will become available soon. Just keep an eye on the [2006 GP schedule](https://web.archive.org/web/20080807053452/http://www.wizards.com/default.asp?x=grandprix/schedule). 
 

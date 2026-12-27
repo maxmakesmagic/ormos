@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Melissa DeTora vs. Florian Pils](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm4)
+[Melissa DeTora vs. Florian Pils](/en/events/2012/ptavr12/round-4-feature-match-going-for-the-gold)
 
 ## Pat Cox (Reanimator) vs. Jeremy Neeman (Blue-Red-Green Control)
 
-[Brad Nelson vs. Kai Budde](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm6)
+[Brad Nelson vs. Kai Budde](/en/events/2012/ptavr12/round-6-feature-match-haymaker-havoc)
 
 Australia's Jeremy Neeman is perhaps best known as Luis Scott-Vargas's professional nemesis. The two have met seven times at top-level play, and Neeman has won five of them. Despite winning a pair of Grand Prix events, Neeman is still looking for that one big finish to put an exclamation point on his resume. That's making this weekend doubly important. Even if he he doesn't Top 8 this weekend, a strong performance would lock up the APAC slot at the Players Championship for him this summer.
 

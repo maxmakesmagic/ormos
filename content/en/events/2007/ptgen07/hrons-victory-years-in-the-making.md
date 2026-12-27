@@ -106,7 +106,7 @@ Skiing, booster drafting with friends, witnessing an epic final - Pro Tour-Genev
   
   
 
-<table><tbody><tr><td><a href="/en/events/2007/ptgen07/pro-tour-geneva-blog"><div><img src="https://i.ormos.uk/5a/c8/5ac8bbf089fa668e4f5e7f93146f0e2d85492a57b346b24874649580d76551ff.jpg"></div></a></td><td><a href="/en/events/2007/ptgen07/the-professors-field-journal"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td><td><a href="https://web.archive.org/web/20130701235535/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/13"><div><img src="https://i.ormos.uk/a8/fe/a8fe084600654744bea2b7b8beb5dedf68f1222b5f995a599e6cd44676fcfdee.jpg"></div></a></td></tr></tbody></table>
+<table><tbody><tr><td><a href="/en/events/2007/ptgen07/pro-tour-geneva-blog"><div><img src="https://i.ormos.uk/5a/c8/5ac8bbf089fa668e4f5e7f93146f0e2d85492a57b346b24874649580d76551ff.jpg"></div></a></td><td><a href="/en/events/2007/ptgen07/the-professors-field-journal"><div><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></div></a></td><td><a href="/en/articles/podcasts/2007/02-17-pro-tour-geneva-in-review"><div><img src="https://i.ormos.uk/a8/fe/a8fe084600654744bea2b7b8beb5dedf68f1222b5f995a599e6cd44676fcfdee.jpg"></div></a></td></tr></tbody></table>
 
 *Click on the images to navigate to the Pro Tour-Geneva Blog, Craig Jones' Player Diary, and the Geneva Podcasts.*
 

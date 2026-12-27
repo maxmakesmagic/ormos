@@ -89,6 +89,6 @@ The world's best players make the world's best decks.
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/wcd2002/images/sideboard_260w.jpg)
 
-Relive the entire 2002 World Championships by reading the [Sideboard Online's event coverage](https://web.archive.org/web/20080812000000/http://archive.wizards.com/default.asp?x=sideboard/events/worlds02).
+Relive the entire 2002 World Championships by reading the [Sideboard Online's event coverage](/en/articles/event-coverage/2002/08-18-2002-world-championships-coverage).
 
 ![](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/wcd2002/images/worlds_mainfloor_260w.jpg)

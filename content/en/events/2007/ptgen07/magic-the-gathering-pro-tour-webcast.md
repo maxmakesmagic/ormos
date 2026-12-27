@@ -74,7 +74,7 @@ Congratulations to Mike Hron, the [Pro Tour-Geneva](/en/events/2007/ptgen07/hron
 
   
 
-Be sure to check out the Magic: The Gathering Pro Tour Videos and Podcast as well. With multiple daily updates during the tournament, they're your best way to stay on top of the movers and shakers at the event. For video updates, visit **Magic** on YouTube.com by [clicking here](https://web.archive.org/web/20130628151842/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.youtube.com/profile?user=wizardsmtg&origin=). For podcasts, click [here](https://web.archive.org/web/20130625094229/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home) to subscribe today via iTunes.
+Be sure to check out the Magic: The Gathering Pro Tour Videos and Podcast as well. With multiple daily updates during the tournament, they're your best way to stay on top of the movers and shakers at the event. For video updates, visit **Magic** on YouTube.com by [clicking here](https://web.archive.org/web/20130628151842/http://ww2.wizards.com/Site/LeavingWizards.aspx?url=http://www.youtube.com/profile?user=wizardsmtg&origin=). For podcasts, click [here](/en/articles/uncategorised/undated/magic-podcast) to subscribe today via iTunes.
 
 To view past Top 8 webcasts, visit the [Video Archive](https://web.archive.org/web/20130511080759/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/webcastarchive).
 

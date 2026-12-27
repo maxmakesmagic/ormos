@@ -51,7 +51,7 @@ archive_source:
   sha256: b0b782b45ded8e71b3148ce1910bd6ac7ae2c24a4f1b1d358555f6c4b026c563
 render_recovery: []
 ---
-A couple of weeks ago I wrote an [article](https://web.archive.org/web/20030411000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb62) about the process people have to go through in order to get a job in Wizards of the Coast R&D. The most interesting part of the process is the Vapor Ops test – seventy or so potential *Magic* cards for the prospective employees to think about. Around 83% of you said you were interested in hearing more about Vapor Ops so here’s what we’re going to do. This week I’m going to give you guys a portion of the test and I want you to email me your answers. I’ll read through your answers and then I’ll publish the most interesting submissions in a future column.
+A couple of weeks ago I wrote an [article](/en/articles/latestdevelopments/2003/03-14-taking-on-vapor-ops) about the process people have to go through in order to get a job in Wizards of the Coast R&D. The most interesting part of the process is the Vapor Ops test – seventy or so potential *Magic* cards for the prospective employees to think about. Around 83% of you said you were interested in hearing more about Vapor Ops so here’s what we’re going to do. This week I’m going to give you guys a portion of the test and I want you to email me your answers. I’ll read through your answers and then I’ll publish the most interesting submissions in a future column.
 
 Here we go…
 

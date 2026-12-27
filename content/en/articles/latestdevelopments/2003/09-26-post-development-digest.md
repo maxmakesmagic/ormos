@@ -125,7 +125,7 @@ One of the things I have always thought was cool about Invitational cards is the
 
 Solemn Simulacrum may not look super-powerful, but trust me, once you start playing with it you'll see that rolling all those abilities onto one card is actually quite a saucy combination. While it's not the splashiest card we've ever made, it's extremely efficient. Essentially, it's card advantage incarnate and while that may not turn Timmy on, the Spikes of the world are going to see a lot of Jens's face over the next few years.
 
-(By the way, the [slate for this season's Invitational](https://web.archive.org/web/20030926000000/http://archive.wizards.com/default.asp?x=sideboard/news/20030919b) was recently announced over on Sideboard.com. The date for the event hasn't been chosen yet, but those are the sixteen players who will be duking it out on ***Magic** Online* to see who gets the right to make his own card.)
+(By the way, the [slate for this season's Invitational](/en/articles/event-coverage/2003/09-19-2002-2003-magic-invitational) was recently announced over on Sideboard.com. The date for the event hasn't been chosen yet, but those are the sixteen players who will be duking it out on ***Magic** Online* to see who gets the right to make his own card.)
 
 ### This Week's Poll:
 

@@ -83,7 +83,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Despite Rakdos Aggro winning [a Standard Grand Prix](https://web.archive.org/web/20140203000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsnt13/welcome) in this format, it's received very little press. Some updated versions have been popping up on **Magic Online** lately and they look pretty good. 
+Despite Rakdos Aggro winning [a Standard Grand Prix](/en/events/2013/gpsnt13/chilean-navas-shows-off-madcap-skills) in this format, it's received very little press. Some updated versions have been popping up on **Magic Online** lately and they look pretty good. 
 
 Of course, some of that has to do with the deck incorporating a couple of Mono-Black Devotion's tricks, such as [Pack Rat](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat). Considering how easy it is to win games with an uncontested turn-two [Pack Rat](https://web.archive.org/web/20140203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack+Rat), you'd think that it would start showing up in a more aggressive deck, but so far that hasn't been the case. 
 

@@ -467,25 +467,25 @@ It was the second preview week, and I went through the Visual Spoiler and talked
 
 This column for the third preview week is about the design of Esper. I finally got to the piece of the world that I was directly responsible for, so I had a lot more to talk about.
 
-**Week #353 (September 29, 2008) – "**[**Cards of Alara**](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/6)**"**
+**Week #353 (September 29, 2008) – "**[**Cards of Alara**](/en/articles/makingmagic/2008/09-29-cards-of-alara)**"**
 
 ![](https://i.ormos.uk/fe/49/fe4935129aa4d3fdea7bccc035a3bdd98a9c6ad3c490568c1276b65a484faa38.jpg)
 
 I told card by card design stories about *Shards of Alara* cards.
 
-**Week #354 (October 6, 2008) – "**[**Peace, Love and Understanding**](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/7)**"**
+**Week #354 (October 6, 2008) – "**[**Peace, Love and Understanding**](/en/articles/makingmagic/2008/10-06-peace-love-and-understanding)**"**
 
 ![](https://i.ormos.uk/73/54/7354c2e6e7960862ad704e4e9cf6bb08d22c2a19ca3437ab73bf64d1dae4166b.jpg)
 
 If you've paid attention to how we do theme weeks, it should have come as no surprise when we had Bant Week. In fact, when we explained the shards it should have become apparent that we had five theme weeks already tucked away. I decided to use the shard weeks as a means to try something I'd wanted to do for a while: explain each color's place in the color wheel through that color's perspective. This week obviously put White on the hot seat. If you're a fan of my color pie columns, these five are a must.
 
-**Week #355 (October 13, 2008) – "**[**Cosmic Encounter, Part I**](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/8)**"**
+**Week #355 (October 13, 2008) – "**[**Cosmic Encounter, Part I**](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)![](https://i.ormos.uk/02/48/02486cd9fb9b4eac928a3bf34055d4d902c14ffde4d727cf4292072ee09b8b0b.jpg)
 
 I have a series of columns I refer to as my "personal ones." These are columns where I share an aspect of my life and tangentially tie it to **Magic**. My wife and I were celebrating our tenth wedding anniversary, so it seemed appropriate to write a column (two, as it turned out) about my wedding. As readers found out, it was far from ordinary, and it revealed a lot about how I use themes in my designs.
 
-**Week #356 (October 20, 2008) – "**[**Looking Out For Number One**](https://web.archive.org/web/20090928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/9)**"**
+**Week #356 (October 20, 2008) – "**[**Looking Out For Number One**](/en/articles/makingmagic/2008/10-20-looking-out-for-number-one)**"**
 
 ![](https://i.ormos.uk/68/ba/68ba1f447d155e17acb6565919ff5fbffe2322f2dc7aa71189adfe8178f080d2.jpg)
 

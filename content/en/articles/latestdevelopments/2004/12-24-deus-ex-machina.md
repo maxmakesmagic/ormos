@@ -85,7 +85,7 @@ First off, I'd want to give thanks to local TO Tim Shields for his hospitality a
 
 ### God in the Machine
 
-On Monday, Mark Rosewater explained the design of the “cog” and “gear” cards from *Fifth Dawn* in his “[Cog Wild](https://web.archive.org/web/20041224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr125)” column. Here in Latest Developments, I'll finish the tale by explaining what happened to these cards after the design handoff. You may want to keep that link handy to look back at the design versions of the cards as Mark listed them.
+On Monday, Mark Rosewater explained the design of the “cog” and “gear” cards from *Fifth Dawn* in his “[Cog Wild](/en/articles/makingmagic/2004/05-24-cog-wild)” column. Here in Latest Developments, I'll finish the tale by explaining what happened to these cards after the design handoff. You may want to keep that link handy to look back at the design versions of the cards as Mark listed them.
 
 ### The Cog Helpers
 

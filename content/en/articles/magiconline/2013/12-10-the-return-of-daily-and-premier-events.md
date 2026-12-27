@@ -76,7 +76,7 @@ render_recovery: []
 [Apply Now!  
 **Magic Online** Closed Beta](http://wizards.custhelp.com/app/answers/detail/a_id/2265)
 
-This Wednesday, December 11, following the scheduled downtime, Daily and Premier events will return to **Magic Online**. Worth Wollpert, the executive producer on **Magic Online**, [announced their return](https://web.archive.org/web/20131210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/275b), and today I will detail these events, their schedules, and changes we've made to better the play experience.
+This Wednesday, December 11, following the scheduled downtime, Daily and Premier events will return to **Magic Online**. Worth Wollpert, the executive producer on **Magic Online**, [announced their return](/en/articles/makingmagic/2013/11-26-magic-online-update), and today I will detail these events, their schedules, and changes we've made to better the play experience.
 
 We expect the reintroduction of Daily and Premier events to spark discussion among our players. We pay attention to what our players tell us, and how they participate on **Magic Online**. As the community's play interests shift, we want **Magic Online** to keep up. So, we are easing back into our Daily and Premier Events; based on performance, as well as player interest and activity, we will continue to assess and adjust all events going forward.
 

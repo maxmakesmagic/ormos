@@ -133,7 +133,7 @@ For advance registration, contact **Pastimes Sports Cards, Comics & Games at (84
  Location: The Four Points Sheraton, 4747 S. Howell Ave., Milwaukee, WI  
  Prizes: Top 2 players each receive a Third-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix-Milwaukee Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Milwaukee. A complete schedule of Grand Prix-Milwaukee Trial tournaments can be found [here](https://web.archive.org/web/20020423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/milwaukee02/trials)
+Other Grand Prix-Milwaukee Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Milwaukee. A complete schedule of Grand Prix-Milwaukee Trial tournaments can be found [here](/en/events/2002/milwaukee02/grand-prix-milwaukee-2002-trials)
 
   
 **ARTISTS**  

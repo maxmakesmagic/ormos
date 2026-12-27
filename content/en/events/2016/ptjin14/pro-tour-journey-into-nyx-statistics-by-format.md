@@ -52,7 +52,7 @@ archive_source:
   sha256: 356489e05f092004ef8b204758a5271eff3ab9faf076835a5474fd7e097dcd13
 render_recovery: []
 ---
-### [By Event Type](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-event-type-2014-05-14) | By Format | [Vs. Pro Tour Field](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats3) | [Career Accomplishments](https://web.archive.org/web/20140514000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptjou14/stats4)
+### [By Event Type](https://web.archive.org/web/20140514000000/https://magic.wizards.com/en/articles/archive/event-coverage/pro-tour-journey-nyx-statistics-event-type-2014-05-14) | By Format | [Vs. Pro Tour Field](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-lifetime-vs-pro-tour-field) | [Career Accomplishments](/en/events/2014/ptjou14/pro-tour-journey-into-nyx-statistics-career-accomplishments)
 
 These statistics show season match statistics of players invited to Pro Tour *Journey into Nyx* in Constructed and Booster Draft premier events and career match statistics in Block Constructed formats (through Grand Prix Philadelphia and Nagoya 2014).
 

@@ -60,7 +60,7 @@ I admit that, as one of the more public-facing **Magic: The Gathering** personal
 
 ### The Factions of *Mirrodin Besieged*
 
-The first set of the year, *Mirrodin Besieged,* is currently the best-selling small expansion of all time. The set is excellent in and of itself, but the most revolutionary thing about it isn't a card or a mechanic but rather how we handled the Prerelease events. Every card in the set (save Tezzeret, Agent of Bolas) has either a Mirran or Phyrexian watermark; [for the Prerelease, players were given the choice of one faction or another](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/557) and given special "faction boosters" made up entirely of *Mirrodin Besieged* cards from their chosen side.
+The first set of the year, *Mirrodin Besieged,* is currently the best-selling small expansion of all time. The set is excellent in and of itself, but the most revolutionary thing about it isn't a card or a mechanic but rather how we handled the Prerelease events. Every card in the set (save Tezzeret, Agent of Bolas) has either a Mirran or Phyrexian watermark; [for the Prerelease, players were given the choice of one faction or another](/en/articles/arcana/2010/10-12-faction-packs) and given special "faction boosters" made up entirely of *Mirrodin Besieged* cards from their chosen side.
 
 ![](https://i.ormos.uk/65/a9/65a9d30aeb8258e54d10abf57d2a3a39484e88e41999f82ec01ba4eabdb38bd6.jpg)
 
@@ -72,7 +72,7 @@ It was a great way to bring the story of the block to life in a way that got who
 
 ### Backdraft
 
-With *Mirrodin Besieged* came [a change to the way Booster Drafts are run](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/113a) that was so perfect and simple that it blew me away that neither I nor anyone else in R&D for the past decade had suggested it previously: You now open the pack of the most recent set first instead of last.
+With *Mirrodin Besieged* came [a change to the way Booster Drafts are run](/en/articles/feature/2010/10-19-pack-order-in-booster-drafts-to-change) that was so perfect and simple that it blew me away that neither I nor anyone else in R&D for the past decade had suggested it previously: You now open the pack of the most recent set first instead of last.
 
 ![](https://i.ormos.uk/e4/f4/e4f473db08be850e9f2571e3d736e76d0b10736d415d607191ebac9211ae405d.jpg)
 
@@ -84,7 +84,7 @@ We made the change to solve two problems. First, draft environments often got bo
 
 ### Revealing the New Old Villain
 
-The second set of 2012 was the culmination of the *Scars of Mirrodin* block and story arc, *New Phyrexia*. In order to keep the outcome of the Mirran-Phyrexian war in doubt in players' minds, we pulled a bit of a stunt by [keeping the name of the set secret](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/599) until just weeks before the release date, going so far as to create fake logos and packaging for the decoy set *Mirrodin Pure*.
+The second set of 2012 was the culmination of the *Scars of Mirrodin* block and story arc, *New Phyrexia*. In order to keep the outcome of the Mirran-Phyrexian war in doubt in players' minds, we pulled a bit of a stunt by [keeping the name of the set secret](/en/articles/arcana/2010/12-09-announcing-action-2) until just weeks before the release date, going so far as to create fake logos and packaging for the decoy set *Mirrodin Pure*.
 
 ![](https://i.ormos.uk/ff/b9/ffb9f7470efb6cf0ee8e8c0dca47603e6eff0d74ab8d41d10d6254aeef276e49.jpg)![](https://i.ormos.uk/f6/7a/f67a7ada6d443d1ecf796885f25c11f90eff8dbb8b499b48d297da2e224507c0.jpg)
 
@@ -102,7 +102,7 @@ Live and learn, although I can't imagine this is the kind of gimmick we're going
 
 ### Commanding New Cards
 
-Following on the successes—great and modest, respectively—of the *Planechase* and *Archenemy* multiplayer products we'd released in previous years, 2011 marked the debut of the [***Magic: The Gathering** Commander*](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/119k) set. This product was remarkable for two reasons. First, it built on a player-created format, the former "Elder Dragon Highlander." We partnered with the guys who run that format to make the product better, tighten up our online rules, and unify messaging in support of the format. We even left control of the Banned List and the format's rules in their very capable third-party hands, something that can be difficult for a bunch of control freaks like us. Second, *Commander* was the first product to introduce new black-bordered tournament-legal cards in a non-randomized fashion since, well, ever.
+Following on the successes—great and modest, respectively—of the *Planechase* and *Archenemy* multiplayer products we'd released in previous years, 2011 marked the debut of the [***Magic: The Gathering** Commander*](/en/articles/feature/2010/12-02-magic-the-gathering-commander) set. This product was remarkable for two reasons. First, it built on a player-created format, the former "Elder Dragon Highlander." We partnered with the guys who run that format to make the product better, tighten up our online rules, and unify messaging in support of the format. We even left control of the Banned List and the format's rules in their very capable third-party hands, something that can be difficult for a bunch of control freaks like us. Second, *Commander* was the first product to introduce new black-bordered tournament-legal cards in a non-randomized fashion since, well, ever.
 
 ![](https://i.ormos.uk/20/55/2055443585e099086fc717f7e90fe5e912cc79c5fb23b6ebf50e67daa36ff511.jpg)
 
@@ -110,7 +110,7 @@ Following on the successes—great and modest, respectively—of the *Planechase
 
 We knew the format was going to be a big hit—heck, it was way before we made a product for it. The big win for me was the high level of acceptance—and excitement!—for the new cards we made for it. The creation of new cards in a non-traditional product was not a Rubicon we crossed lightly. There was significant trepidation in the department about how we imagined they might be received, but to date it has been overwhelmingly positive.
 
-**For 2012:** We're taking the "new card" idea and applying it to one of our previous successes with [*the latest Planechase*](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/848) (several of which will work very well in the Commander format). Additionally, we recognized the continued demand for Commander-related decks and cards, so keep your eyes out for that kind of stuff in 2012 and beyond.
+**For 2012:** We're taking the "new card" idea and applying it to one of our previous successes with [*the latest Planechase*](/en/articles/arcana/2011/11-23-announcing-planechase-2012-edition) (several of which will work very well in the Commander format). Additionally, we recognized the continued demand for Commander-related decks and cards, so keep your eyes out for that kind of stuff in 2012 and beyond.
 
 ### The Banhammer Falls
 
@@ -118,7 +118,7 @@ We knew the format was going to be a big hit—heck, it was way before we made a
 
  
 
-In June, the DCI had to do something it hadn't done in years—[ban cards in Standard](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/148). The format had grown stagnant under the weight of *Worldwake*'s Jace, the Mind Sculptor and Stoneforge Mystic to the point where something drastic needed to happen. The decision was a very difficult one, and I can't do it any better justice now than I did in my article on the topic from June, so I'll merely quote myself:
+In June, the DCI had to do something it hadn't done in years—[ban cards in Standard](/en/articles/feature/2011/06-20-standard-bannings-explained). The format had grown stagnant under the weight of *Worldwake*'s Jace, the Mind Sculptor and Stoneforge Mystic to the point where something drastic needed to happen. The decision was a very difficult one, and I can't do it any better justice now than I did in my article on the topic from June, so I'll merely quote myself:
 
 > I have seen many arguments flying around the Internet that nothing needs to be banned, as the format is very interactive and skill-testing right now... a far cry from past Standard environments containing ban-worthy cards, wherein you might get decked by a Tolarian Academy–fueled Stroke of Genius on turn three, or die from 20 on turn four to a combination of Arcbound Ravager, Disciple of the Vault, and Cranial Plating, both frequently at the hands of less proficient players. Those games felt more random and less satisfying, and the outcry to do something about it was loud and clear.
 > 
@@ -132,7 +132,7 @@ In June, the DCI had to do something it hadn't done in years—[ban cards in Sta
 
 ### 2012 in 2011
 
-The third installment in the annualized Core Set series was released in 2011—[***Magic** 2012*](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/149). The set was remarkable to me for a couple reasons, the most important of which was how completely it revamped the tempo and methodology of Core Set limited. By focusing on the bloodthirst mechanic (which was executed here far better than it was in its *Guildpact* debut), M12 moved away from the Divination-and-Gravedigger-fueled grind-fests of previous Core Sets into a one-drop-led aggressive beatdown format, all while retaining a very natural Core Set vibe. Seeing how something at that end of the tempo spectrum could work well in a Core Set environment gives me great hope for our ability to iterate on Core Sets in an interesting fashion for years to come.
+The third installment in the annualized Core Set series was released in 2011—[***Magic** 2012*](/en/articles/makingmagic/2011/06-27-putting-on-a-core-set). The set was remarkable to me for a couple reasons, the most important of which was how completely it revamped the tempo and methodology of Core Set limited. By focusing on the bloodthirst mechanic (which was executed here far better than it was in its *Guildpact* debut), M12 moved away from the Divination-and-Gravedigger-fueled grind-fests of previous Core Sets into a one-drop-led aggressive beatdown format, all while retaining a very natural Core Set vibe. Seeing how something at that end of the tempo spectrum could work well in a Core Set environment gives me great hope for our ability to iterate on Core Sets in an interesting fashion for years to come.
 
 ![](https://i.ormos.uk/f3/b3/f3b3c360c852bbd69b4471d58868ac7e8407fa558ca48e36a0ea4462d7af6a7e.jpg)
 
@@ -140,13 +140,13 @@ The third installment in the annualized Core Set series was released in 2011—[
 
 The biggest lament players had about M12 had to be the fact that we brought back the mythic Titan cycle for a second go-around when they had already dominated Standard for close to a year. Believe me, we did that with the best intentions! We were trying to send the message that just because we had the ability to rotate out powerful mythics for new cards didn't mean we were going to do it—in fact, we wanted people to feel like their favorite Core Set cards were as likely to stick around for another year as not. But there are a lot more tournaments now than there were even when ***Magic** 2010* was released—and the Titans are incredibly powerful—so everyone got their fill of them sooner than we had anticipated. The allure of new things is powerful! We have taken this feedback into account and will be looking more closely at how quickly and often we rotate key cards out of Core Sets.
 
-**For 2012:** Look for the aforementioned feedback to have impacted the next iteration of the Core Set, [***Magic** 2013*](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/877), due to release in July 2012.
+**For 2012:** Look for the aforementioned feedback to have impacted the next iteration of the Core Set, [***Magic** 2013*](/en/articles/arcana/2012/01-03-announcing-magic-2013), due to release in July 2012.
 
 ### Modern Warfare
 
 The Extended format was flagging. On the flipside, the Legacy format was booming, but growth of it is constrained by our reprint policy, which was making card availability a bear. There was audible public desire for a smaller, nonrotating format, highlighted by the work done by now-intern Gavin Verhey on "Overextended."
 
-Hearing all that, we took the ball and ran with it, [creating the Modern format](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ld/155), which does not rotate and includes all sets from *Eighth Edition* and *Mirrodin* forward. We debuted it at the **Magic Online** Community Cup and made it real by changing the format of September's Pro Tour Philadelphia to Modern (on very short notice). This weekend will begin the inaugural PTQ season of the format.
+Hearing all that, we took the ball and ran with it, [creating the Modern format](/en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world), which does not rotate and includes all sets from *Eighth Edition* and *Mirrodin* forward. We debuted it at the **Magic Online** Community Cup and made it real by changing the format of September's Pro Tour Philadelphia to Modern (on very short notice). This weekend will begin the inaugural PTQ season of the format.
 
 Without a doubt, the biggest talking point of the format has been our liberal use of the banned list. To date, almost 30 cards have been banned from the format, including some unconventional entries such as Blazing Shoal, Wild Nacatl, and Green Sun's Zenith. Why so many cards? Will it ever end?
 
@@ -158,7 +158,7 @@ Legacy went through similar growing pains in its early years, and we've slowly b
 
 ### Leveling Up
 
-In September, we announced [Planeswalker Points](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/159b), a new ranking system for Organized Play that replaced the long-standing Elo system with a more straightforward point accumulation system.
+In September, we announced [Planeswalker Points](/en/articles/feature/2011/09-06-introducing-planeswalker-points-what-level-are-you), a new ranking system for Organized Play that replaced the long-standing Elo system with a more straightforward point accumulation system.
 
 ![](https://i.ormos.uk/ab/22/ab22931c3ad71c8a11917c41e89b525e2c3a08dc1814694d1f7579c4b3b4cf18.jpg)
 
@@ -174,7 +174,7 @@ There were some flaws in the initial deployment of the system, specifically arou
 
 ### Oh, the Horror
 
-The crown jewel of 2011 is, without a doubt, [the *Innistrad* set](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/157a). To me, *Innistrad* is the total package: robust limited environment, great additions to constructed metagames, and incredible resonant top-down flavor. It should be the gold standard of sets for years to come and looks poised to break all records as the most popular and best-selling set of all time.
+The crown jewel of 2011 is, without a doubt, [the *Innistrad* set](/en/articles/feature/2011/08-28-innistrad-mechanics). To me, *Innistrad* is the total package: robust limited environment, great additions to constructed metagames, and incredible resonant top-down flavor. It should be the gold standard of sets for years to come and looks poised to break all records as the most popular and best-selling set of all time.
 
 ![](https://i.ormos.uk/1a/85/1a8537b6a8cb7d2d1947a7a3e9d88ecf6a5662dc530194d27a62576630afe265.jpg)
 
@@ -190,11 +190,11 @@ To those of you who like them—thank you. I'm very proud that we managed to pul
 
 ### Premier Changes
 
-As you can see from the preceding list of goings-on, 2011 was a bold year for **Magic**, but nothing that we attempted during the course of the year was as bold as the changes we (attempted) to implement to Premier Play, highlighted by the removal of Worlds. The initial suite of changes were covered in a series of three announcements throughout the year, beginning with the innocuous-sounding increase in Grand Prix events and culmination in November with [the bombshell that we were getting rid of the World Championships](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/167a). Somewhere in there, the future of the Pro Players Club became murky and the narrative surrounding the Pro Tour shifted to tales of grinding Planeswalker Points.
+As you can see from the preceding list of goings-on, 2011 was a bold year for **Magic**, but nothing that we attempted during the course of the year was as bold as the changes we (attempted) to implement to Premier Play, highlighted by the removal of Worlds. The initial suite of changes were covered in a series of three announcements throughout the year, beginning with the innocuous-sounding increase in Grand Prix events and culmination in November with [the bombshell that we were getting rid of the World Championships](/en/articles/feature/2011/11-02-changes-to-2012-tournament-and-event-structure-part-3). Somewhere in there, the future of the Pro Players Club became murky and the narrative surrounding the Pro Tour shifted to tales of grinding Planeswalker Points.
 
 We had noble intentions with these changes. We hoped to increased the reach of the Premier Play system by shifting money from Worlds into the Grand Prix circuit. We were trying to solve the problem of stagnant markets in small countries by shifting their focus away from Nationals and National Qualifiers and toward the growth of in-store play that has done wonders here in the United States. We wanted Planeswalker Points to matter with a capital M. We wanted to make the Pro Tour more exclusive by reducing the size of the events.
 
-Noble intentions don't always pan out, however, and our aggressive timelines and insular thinking led us to some unpopular decisions, and you guys let us hear about it. Player backlash against many of the changes we made was so great that we resolved to correct as many issues as we could as quickly as we could. The result of those changes [were announced right before Christmas](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/122311a).
+Noble intentions don't always pan out, however, and our aggressive timelines and insular thinking led us to some unpopular decisions, and you guys let us hear about it. Player backlash against many of the changes we made was so great that we resolved to correct as many issues as we could as quickly as we could. The result of those changes [were announced right before Christmas](/en/articles/feature/2011/12-23-revamped-premier-play-coming-in-2012).
 
 I am willing to stand tall and shout the praises of the system we debuted in December—something that wasn't necessarily true for the interim changes we made earlier in the year. It was a rocky road to get to where we are now, but I like the current system a lot more than even what we had at the beginning of the year.
 

@@ -225,7 +225,7 @@ render_recovery:
 
 ### September 11, 2003
 
-**Q:** "I really enjoyed watching the [Quicktime files of the Worlds 2003 Team Finals and Top 8](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=sideboard/worlds03/webcastdex). Do you have plans to record and broadcast future **Magic** tournaments?"  
+**Q:** "I really enjoyed watching the [Quicktime files of the Worlds 2003 Team Finals and Top 8](/en/events/2003/worlds03/2003-world-championships-webcast-archive-index). Do you have plans to record and broadcast future **Magic** tournaments?"  
  --Jeff LaRue, Richardson, Texas
 
 **A:** From **Chris Galvin**, Vice President of Organized Play:  
@@ -251,7 +251,7 @@ render_recovery:
 
 ### September 9, 2003
 
-**Q:** "Why didn't you give an optional mana cost to *Mirrodin*'s [Artifact Lands](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb87)? If you play the cost, the card would act like an artifact and wouldn't prevent you from playing a land that turn. If you don't, you couldn't play lands any more that turn but it wouldn't cost anything. And if a land had an optional cost, couldn't it have then some additional abilities? Some enchant lands could be replaced by lands that have the ability already."  
+**Q:** "Why didn't you give an optional mana cost to *Mirrodin*'s [Artifact Lands](/en/articles/latestdevelopments/2003/09-05-when-artifacts-arent-spells)? If you play the cost, the card would act like an artifact and wouldn't prevent you from playing a land that turn. If you don't, you couldn't play lands any more that turn but it wouldn't cost anything. And if a land had an optional cost, couldn't it have then some additional abilities? Some enchant lands could be replaced by lands that have the ability already."  
  --Ville Lovikka, Kaavi, Finland
 
 **A:** From **Paul Barclay, Magic** Rules Manager:  

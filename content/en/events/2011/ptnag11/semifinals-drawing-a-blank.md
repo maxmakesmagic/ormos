@@ -128,4 +128,4 @@ Pichon drew, played his seventh land, and shook his head. He passed the turn. Ka
 
  
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/sf1) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/finals)
+[Previous Feature Match](/en/events/2011/ptnag11/semifinals-foreign-legions) | [Next Feature Match](/en/events/2011/ptnag11/finals-a-short-sharp-shock)

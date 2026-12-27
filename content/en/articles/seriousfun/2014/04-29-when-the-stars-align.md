@@ -68,7 +68,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-When I first saw [the mechanics](https://web.archive.org/web/20140429000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/journeyintonyxmechanics) for *Journey into Nyx*, constellation was the one that lit up the night sky. I love the idea of cards giving me something extra for doing the things I was already planning to do. I'm going to play [Dictate of Kruphix](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Kruphix) and the constellation cards already in play are going to give me something extra, on top of the extra card I am going to get from Dictate? Bring it on! 
+When I first saw [the mechanics](/en/articles/makingmagic/2014/04-07-mechanics-of) for *Journey into Nyx*, constellation was the one that lit up the night sky. I love the idea of cards giving me something extra for doing the things I was already planning to do. I'm going to play [Dictate of Kruphix](https://web.archive.org/web/20140429000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dictate+of+Kruphix) and the constellation cards already in play are going to give me something extra, on top of the extra card I am going to get from Dictate? Bring it on! 
 
 ![](http://media.wizards.com/images/magic/daily/sf/2014/sf_wk17_297_cardart_dictateofkruphix.jpg)
 

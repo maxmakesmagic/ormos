@@ -664,7 +664,7 @@ Shinkins went on to make the National team along with Dave Coghlan and 2005 Iris
 
 [![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20050805000000/https://magic.wizards.com/en/node/574031)
 
-The **Magic** Pro Tour Hall of Fame is ready to welcome in Jon Finkel, Darwin Kastle, Tommi Hovi and Alan Comer as the [inaugural class](https://web.archive.org/web/20050805000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/276), but there's one seat left unfilled. That fifth spot goes to the winner of the Players Committee vote, which started this week. Every player with 100 or more lifetime Pro Points was emailed a ballot, with the final results to be announced September 9.
+The **Magic** Pro Tour Hall of Fame is ready to welcome in Jon Finkel, Darwin Kastle, Tommi Hovi and Alan Comer as the [inaugural class](/en/articles/feature/2005/08-01-the-first-class), but there's one seat left unfilled. That fifth spot goes to the winner of the Players Committee vote, which started this week. Every player with 100 or more lifetime Pro Points was emailed a ballot, with the final results to be announced September 9.
 
 If you have 100 or more Pro Points and haven't received your ballot yet, visit the [Hall of Fame page](https://web.archive.org/web/20050805000000/https://magic.wizards.com/en/node/574031) and follow directions for getting a replacement ballot.
 

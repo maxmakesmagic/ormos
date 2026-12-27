@@ -99,7 +99,7 @@ I won't be able to fully confirm this until I actually play around with the set 
 
 So out of all the cards from *Rise of the Eldrazi*, which ones am I going to discuss? Well, I certainly don't want to dig myself into a hole when it comes to theme weeks. That probably rules out most of the major themes.
 
-Instead, I'm going to discuss two cards that are certainly Johnnytastic, and don't hinge on a certain theme. In other words, they're flexible. Kind of like Near-Death Experience, [my first preview card](https://web.archive.org/web/20100415000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/84).
+Instead, I'm going to discuss two cards that are certainly Johnnytastic, and don't hinge on a certain theme. In other words, they're flexible. Kind of like Near-Death Experience, [my first preview card](/en/articles/from-the-lab/2010/04-01-from-the-jaws-of-defeat).
 
 Today's first card will be Lightmine Field.
 

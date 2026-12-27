@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Kelvin Chew (Infect) vs. Yuuya Watanabe (Jund)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/qf4)
+[Kelvin Chew (Infect) vs. Yuuya Watanabe (Jund)](/en/events/2012/ptrtr12/quarterfinals-spreading-the-disease)
 
 ## David Ochoa (Jund) vs. Yuuya Watanabe (Jund)
 
-[Stanislav Cifka (Second Breakfast) vs. Shi Tian Lee (Scapeshift)](https://web.archive.org/web/20121021000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/sf2)
+[Stanislav Cifka (Second Breakfast) vs. Shi Tian Lee (Scapeshift)](/en/events/2012/ptrtr12/semifinals-trinket-terror)
 
 * * *
 

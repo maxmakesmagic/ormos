@@ -249,7 +249,7 @@ I began playing *Magic* around age 10 (I'm 28 now). I was drawn in by the epicne
 
 **What drew you to the *Magic* community?**
 
-With so many cards and such a huge range of formats, *Magic* has always had plenty to discuss and debate. For instance, I loved going to [Grand Prix San Jose](https://web.archive.org/web/20140903000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsj12/welcome), where I could describe my deck to any player and immediately wind up in an involved discussion. That ability to quickly connect to the other players has always been a big draw to me!
+With so many cards and such a huge range of formats, *Magic* has always had plenty to discuss and debate. For instance, I loved going to [Grand Prix San Jose](/en/events/2012/gpsj12/sperling-williams-and-rietzl-win-san-jose), where I could describe my deck to any player and immediately wind up in an involved discussion. That ability to quickly connect to the other players has always been a big draw to me!
 
 **What is your favorite format to play and why?**
 

@@ -77,13 +77,13 @@ render_recovery:
 
   
 
-Welcome to Mana Week! This week we're going to be talking about the grease that makes the whole game run. For my column today, I thought I would expand upon a comment I made in an article many moons ago (June 5, 2006, to be exact). The article was called [As Good As It Gets](https://web.archive.org/web/20110527000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr231), and in it I answered the question "Why is **Magic** such a good game?"
+Welcome to Mana Week! This week we're going to be talking about the grease that makes the whole game run. For my column today, I thought I would expand upon a comment I made in an article many moons ago (June 5, 2006, to be exact). The article was called [As Good As It Gets](/en/articles/makingmagic/2006/06-05-as-good-as-it-gets), and in it I answered the question "Why is **Magic** such a good game?"
 
 ![](https://i.ormos.uk/e8/8a/e88a0ca8aacf19314097d5b12270179d5ca1ccd52513050449790b5802655610.jpg)  
 
 I gave ten answers to the question (and really if you haven't read it, give it a look—it's one of my five-star columns,) but the first three are the ones that matter for today. When Richard Garfield made **Magic** he created what I refer to as the Golden Trifecta, three genius ideas that Richard rolled up into one amazing product. The three parts of the Golden Trifecta are the concept of a trading card game, the color wheel, and the mana system.
 
-In my article [**Magic** Design Seminar: Looking Within](https://web.archive.org/web/20110527000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/28), I spend a lot of time talking about how a trading card game works. In it, I stress the advantages a trading card game has and what makes it so awesome. In my article [The Value of Pie](https://web.archive.org/web/20110527000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr85), I talk about why I believe the color pie is at the crux of the game and what makes it so valuable. That leaves just one piece of the Golden Trifecta that doesn't have its own article singing its praises. And hey, look, it's Mana Week! Perhaps it's time to explain what **Magic**'s mana system does for the game and why it's so important.
+In my article [**Magic** Design Seminar: Looking Within](/en/articles/makingmagic/2009/03-02-magic-design-seminar-looking-within), I spend a lot of time talking about how a trading card game works. In it, I stress the advantages a trading card game has and what makes it so awesome. In my article [The Value of Pie](/en/articles/makingmagic/2003/08-18-the-value-of-pie), I talk about why I believe the color pie is at the crux of the game and what makes it so valuable. That leaves just one piece of the Golden Trifecta that doesn't have its own article singing its praises. And hey, look, it's Mana Week! Perhaps it's time to explain what **Magic**'s mana system does for the game and why it's so important.
 
 Mana the People
 

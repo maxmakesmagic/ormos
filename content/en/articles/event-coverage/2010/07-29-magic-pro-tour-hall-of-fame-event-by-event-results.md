@@ -44,7 +44,7 @@ archive_source:
   sha256: 7092ef42027fd670606ebc62bd8f9f3a8a5269c5a90b166629dcc2914ece4c50
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20100729000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the event-by-event finishes of each member of the **Magic** Pro Tour Hall of Fame Class of 2009. Events are listed in chronological order. For individual event coverage, [click here](https://web.archive.org/web/20100729000000/http://archive.wizards.com/Magic/Magazine/Events.aspx?x=mtg/eventcoverage/main).
 

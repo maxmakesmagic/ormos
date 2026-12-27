@@ -150,7 +150,7 @@ I'm eager to talk about the deck—but first, let me quickly recap my rules for 
 3.  I try not to make substitutions. Budget doesn't need to mean making a worse version of a current deck—it just means building toward an archetype that has easier-to-obtain cards. Cards like [Snapcaster Mage](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapcaster+Mage) or [Geist of Saint Traft](https://web.archive.org/web/20130520000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Geist+of+Saint+Traft) simply can't be replaced in decks that need them.
 4.  Budget doesn't mean bad. I'm not setting out to make a deck we know will be suboptimal through this process. There have been plenty of highly successful low-rare decks throughout **Magic**'s history, and there are certainly ways to follow in their footsteps.
 
-If you want more explanation on any of those points, check out the beginning of [my first budget article](https://web.archive.org/web/20130520000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/rc/205). 
+If you want more explanation on any of those points, check out the beginning of [my first budget article](/en/articles/reconstructed/2012/07-24-exalting-on-a-budget). 
 
 With all that in mind, let's take a look at the many angles this deck is coming from.
 

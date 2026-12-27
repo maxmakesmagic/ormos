@@ -135,7 +135,7 @@ See you there!
   
 **August 23, 2007**
 
-**Q**: It has [been announced](https://web.archive.org/web/20070801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr288) that there will be two blocks of two sets, a big one and a smaller one, out next season. What is your take on that? Drafting with only two sets and playing Block Constructed with four?  
+**Q**: It has [been announced](/en/articles/makingmagic/2007/07-16-two-plus-two) that there will be two blocks of two sets, a big one and a smaller one, out next season. What is your take on that? Drafting with only two sets and playing Block Constructed with four?  
  -Richard  
 
 **A:** Hello Richard,
@@ -307,7 +307,7 @@ Slivers have been out since *Tempest*, and have known a very limited success. I 
 
 **PT LA '98, Tempest Block Constructed (only Tempest at that time)**
 
-Ben Rubin piloted a [Living Death](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) deck featuring [Mindwhip Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwhip+Sliver) and [Mnemonic Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Sliver) to the finals of the tournament, eventually losing to David Price. During that tournament, I remember that Team CMU was playing a monogreen deck that included [Metallic Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Sliver)s, [Muscle Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver)s and [Horned Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Sliver)s along with Land Destruction This was the first opportunity Slivers could be played, and they haven't really shone much. Here's the list, courtesy of Randy's article "[The Elephant and the Armodon](https://web.archive.org/web/20070801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb22)". 
+Ben Rubin piloted a [Living Death](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Living+Death) deck featuring [Mindwhip Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindwhip+Sliver) and [Mnemonic Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mnemonic+Sliver) to the finals of the tournament, eventually losing to David Price. During that tournament, I remember that Team CMU was playing a monogreen deck that included [Metallic Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metallic+Sliver)s, [Muscle Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Muscle+Sliver)s and [Horned Sliver](https://web.archive.org/web/20070801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horned+Sliver)s along with Land Destruction This was the first opportunity Slivers could be played, and they haven't really shone much. Here's the list, courtesy of Randy's article "[The Elephant and the Armodon](/en/articles/latestdevelopments/2002/05-31-the-elephant-and-the-armodon)". 
 
 <section class="archive-deck" data-deck id="buehlerschneiders_iron_city_beatdown">
 <h2>Buehler/Schneider's Iron City Beatdown</h2>
@@ -574,13 +574,13 @@ A couple of french players showed up with a Necro Sliver deck ([Necropotence](ht
 
 **Block Constructed PTQs '07**
 
-[Poison Slivers](https://web.archive.org/web/20070801000000/http://boards1.wizards.com/showpost.php?p=12997721&postcount=136) became a popular deck lately in Block Constructed. Frank Karsten wrote [a whole article about it](https://web.archive.org/web/20070801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/fk49) last week so you might as well check that one. This one brings a bunch of new slivers to the top: Screeching, Virulent, Firewake and Homing slivers.
+[Poison Slivers](https://web.archive.org/web/20070801000000/http://boards1.wizards.com/showpost.php?p=12997721&postcount=136) became a popular deck lately in Block Constructed. Frank Karsten wrote [a whole article about it](/en/articles/onlinetech/2007/07-25-how-good-is-poison) last week so you might as well check that one. This one brings a bunch of new slivers to the top: Screeching, Virulent, Firewake and Homing slivers.
 
 To actually answer the question: Slivers are not unfairly strong. With the bunch of them, we could have expected a lot more succesful decks. They are tournament legal, depending on when they have been printed. They obey to the same rules all the other cards do. There's no deck made to beat slivers in general, a finely tuned deck should beat your friend's sliver deck (that reminds me of a not so popular answer I gave [some time ago](https://web.archive.org/web/20070801000000/https://magic.wizards.com/en/articles/archive/ask-pro-june-2007-06-01)!
 
 I may miss a few sliver decks that appeared in GP Top 8s in Tempest Block Constructed back in '98, or in extended in '99. Decklists from back then are hard to retrieve! But I don't think I am making a major omission.
 
-For another read about Slivers, check [BDM's article](https://web.archive.org/web/20070801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd114) from March '04!
+For another read about Slivers, check [BDM's article](/en/articles/swimmingwithsharks/2004/03-10-the-secret-life-of-slivers) from March '04!
 
   
 **August 2, 2007**

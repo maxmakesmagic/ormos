@@ -52,7 +52,7 @@ archive_source:
   sha256: e80aa7dc501fdcb8aa22e69d9fbfc8fe844df77717cb436327412e4b9cb5fa90
 render_recovery: []
 ---
-I outlined **Magic Online**'s key-bound shortcuts earlier this week in [Part 1 of this article](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/11182013/loucks). In Part 2, I will explore other handy tricks that can make the duel scene faster and easier to use.
+I outlined **Magic Online**'s key-bound shortcuts earlier this week in [Part 1 of this article](/en/articles/feature/2013/11-18-duel-wield-part-1). In Part 2, I will explore other handy tricks that can make the duel scene faster and easier to use.
 
 Duel Scene Shortcuts
 

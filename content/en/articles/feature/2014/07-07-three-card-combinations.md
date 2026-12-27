@@ -109,7 +109,7 @@ One creature that has a terrible body, can't really attack or block, and has a r
 
 Forever.
 
-But what did we say way back in [the second episode of Level One](https://web.archive.org/web/20140707000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/lo/285)?
+But what did we say way back in [the second episode of Level One](/en/articles/uncategorised/2014/02-03-strategies)?
 
 There is only one viable end goal in *Magic*, and it is to successfully conclude the game before your opponent does.
 

@@ -117,7 +117,7 @@ The final round of 2014 World *Magic* Cup Qualifiers also took place, and a few 
 
   
 
-In the United States, the final slot was locked up by Neal Oliver, winner of *Magic*'s largest Grand Prix ([Las Vegas 2013](https://web.archive.org/web/20140917000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome)). Oliver made a major effort to qualify this year, even finishing in the Top 8 in the first WMCQ four weeks ago. However, this time, he managed to go the distance, allowing him to join teammates Isaac Sears, Andrew Baeckstrom, and 2nd-ranked player Owen Turtenwald in Nice, France, later this year. 
+In the United States, the final slot was locked up by Neal Oliver, winner of *Magic*'s largest Grand Prix ([Las Vegas 2013](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas)). Oliver made a major effort to qualify this year, even finishing in the Top 8 in the first WMCQ four weeks ago. However, this time, he managed to go the distance, allowing him to join teammates Isaac Sears, Andrew Baeckstrom, and 2nd-ranked player Owen Turtenwald in Nice, France, later this year. 
 
 ![](http://media.wizards.com/2014/images/daily/op20140917_hayne.jpg)
 

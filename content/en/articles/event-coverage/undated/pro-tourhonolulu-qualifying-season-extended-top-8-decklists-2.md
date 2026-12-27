@@ -42,7 +42,7 @@ render_recovery:
 
 Now you can test each decklist thanks to our new [Sample Hand Generator](https://web.archive.org/web/20170704004222/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/294). Just click on the card fan in the upper right of each decklist and you can see what your opening hand could be, along with mulligans and the first three cards you'd draw.
 
-Decklists will be updated every Thursday during the PTQ season. To find a PTQ near you, [click here](https://web.archive.org/web/20170704004222/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/qualifiers). [Pro Tour-Honolulu](https://web.archive.org/web/20170704004222/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts) is scheduled for March 3-5, 2006.
+Decklists will be updated every Thursday during the PTQ season. To find a PTQ near you, [click here](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers). [Pro Tour-Honolulu](/en/events/2005/honolulu06/2006-pro-tourhonolulu) is scheduled for March 3-5, 2006.
 
 ![Psychatog](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychatog)
 

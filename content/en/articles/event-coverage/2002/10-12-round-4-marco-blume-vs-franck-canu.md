@@ -46,7 +46,7 @@ render_recovery: []
 ---
 ![](https://i.ormos.uk/6f/0b/6f0b87c4a31a5001b9f1d49f724713c7dce44f9460a28a0b66e0082658c5a353.jpg)
 
-Marco Blume is a former German Champion and part of the Phoenix Foundation team that won [Boston](https://web.archive.org/web/20021012000000/http://archive.wizards.com/default.asp?x=sideboard/events/ptbos02) a couple of weeks ago. Unfortunately his sealed deck for this tournament is not very powerful. He had to play blue, easily the weakest colour in the set. His opponent Franck Canu is a French player with a number of high finishes.
+Marco Blume is a former German Champion and part of the Phoenix Foundation team that won [Boston](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston) a couple of weeks ago. Unfortunately his sealed deck for this tournament is not very powerful. He had to play blue, easily the weakest colour in the set. His opponent Franck Canu is a French player with a number of high finishes.
 
 With the number of power cards in *Onslaught* it was a very humble start to the match. Marco Blume had not had the best of luck with his sealed deck and was one of the few people playing islands. His [Riptide Biologist](https://web.archive.org/web/20021012000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Biologist) didn't look so good as Canu wasn't playing green spells.
 

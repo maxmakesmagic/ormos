@@ -93,7 +93,7 @@ render_recovery: []
 ---
 ### Hall Recap
 
-You can read the first installment of the Hall of Fame [here](https://web.archive.org/web/20031008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa90).
+You can read the first installment of the Hall of Fame [here](/en/articles/seriousfun/2003/09-23-the-hall-monitor-returns).
 
 For those of you who just want the Cliff Notes:
 
@@ -219,7 +219,7 @@ So I never miss an opportunity to thank my good friend Chad Ellis for the excell
 
 Anyway, thanks again, Chad! (He really is a terrific guy. Boston area players are lucky to have him around.)
 
-**3\. [Confusion in the Ranks](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)**. Ah, a *Mirrodin* card. Well, we were just talking about this one [a few weeks ago](https://web.archive.org/web/20031008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa88), so I'll keep it short and sweet here: [Confusion in the Ranks](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks) is a groundbreaking card. This is the kind of card you play with immediately when it comes out… then you forget after about six months, and a year, and two years… and then you find it in the back of your collection, and you play it again and absolutely blow away the new members of your group. (You know, the ones you haven't met yet… they'll come in at the beginning of the next cycle code-named Gold, Frankenscence, and Myrrh; or fruit salad, potato salad, and shrimp salad; or Jeb, Herbert, and W. Bush; or whatever they come up with.)
+**3\. [Confusion in the Ranks](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks)**. Ah, a *Mirrodin* card. Well, we were just talking about this one [a few weeks ago](/en/articles/seriousfun/2003/09-09-exactly-whos-in-charge-here), so I'll keep it short and sweet here: [Confusion in the Ranks](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks) is a groundbreaking card. This is the kind of card you play with immediately when it comes out… then you forget after about six months, and a year, and two years… and then you find it in the back of your collection, and you play it again and absolutely blow away the new members of your group. (You know, the ones you haven't met yet… they'll come in at the beginning of the next cycle code-named Gold, Frankenscence, and Myrrh; or fruit salad, potato salad, and shrimp salad; or Jeb, Herbert, and W. Bush; or whatever they come up with.)
 
 ![Furnace of Rath](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Furnace%20of%20Rath&options=)
 

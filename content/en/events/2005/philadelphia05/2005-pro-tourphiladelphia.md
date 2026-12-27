@@ -185,7 +185,7 @@ Instead of basing prize winnings on the final standings, players will be playing
 
 ### artistsArtist Appearances
 
-[Adam Rex](https://web.archive.org/web/20121110152033/http://www.wizards.com/Default.asp?x=protour/philadelphia05/artist1), [Mike Sutfin](https://web.archive.org/web/20121110152033/http://www.wizards.com/Default.asp?x=protour/philadelphia05/artist2)
+[Adam Rex](/en/events/2005/philadelphia05/pro-tour-philadelphia-artist-adam-rex), [Mike Sutfin](/en/events/2005/philadelphia05/pro-tour-philadelphia-artist-mike-sutfin)
 
 ### sidesSide Event Schedule
 

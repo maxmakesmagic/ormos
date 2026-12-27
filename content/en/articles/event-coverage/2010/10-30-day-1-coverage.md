@@ -52,7 +52,7 @@ render_recovery: []
 
 *   *by Event Coverage Staff*
 
-    [Deck Lists](https://web.archive.org/web/20101030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpboch10/day1undefeated): Day 1 Undefeated Decks
+    [Deck Lists](/en/events/2010/gpboch10/grand-prix-bochum-day-1-undefeated-decks): Day 1 Undefeated Decks
 *   *by Tim Willoughby*
 
     [Feature Match](/en/articles/event-coverage/2010/10-30-day-1-coverage#16) - Round 9:

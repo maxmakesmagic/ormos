@@ -95,4 +95,4 @@ I have to be honest. I’m not the biggest fan of dictionaries. Who are they to 
 
 What was I talking about? This is a theme week right? Is it Phasing Week (On Monday, Wednesday and Friday only)? Beeble Week? Repeats With a New Name Week? What’s going on? Oh right, it’s Mulligan Week. So let’s… wait a minute. This column is a mess. It’s mulligan week and I’m talking about how evil dictionary editors are. This isn’t working. You know what, this is Mulligan Week, right? Okay, I’m calling a mulligan.
 
-Time to [draw a new hand](https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr112b)
+Time to [draw a new hand](/en/articles/makingmagic/2004/02-23-starting-over-2)

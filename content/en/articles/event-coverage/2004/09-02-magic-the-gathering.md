@@ -80,8 +80,8 @@ Fear not! Our illustrious team of snoops, sleuths, peepers and finks are on hand
 *   [11:20 am](#3) - Am I Blue(-Red)?
 *   [10:15 am](#2) - Rats!
 *   [9:23 am](#1) - Nagoya Impact
-*   [Blog and Video Archive](https://web.archive.org/web/20040902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds04/blog3) - Friday
-*   [Blog and Video Archive](https://web.archive.org/web/20040902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds04/blog2) - Thursday
+*   [Blog and Video Archive](/en/events/2004/worlds04/event-coverage-daily-mtg-magic-the-gathering-2) - Friday
+*   [Blog and Video Archive](/en/events/2004/worlds04/event-coverage-daily-mtg-magic-the-gathering-4) - Thursday
 
 ## BLOG
 

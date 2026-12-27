@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shaun McLaren vs. Lee Shi Tian](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm12)
+[Shaun McLaren vs. Lee Shi Tian](/en/events/2014/ptbng14/round-12-searing-blood)
 
 ## Raymond Tan (Hexproof Auras) vs. Jacob Wilson (Melira Pod)
 
-[Tim Rivera vs. Jingwei Zheng](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm14)
+[Tim Rivera vs. Jingwei Zheng](/en/events/2014/ptbng14/round-14-a-flash-bash)
 
 Imagine it's your first Pro Tour. You've qualified thanks to what our media guide calls a "bonkers Grand Prix win rate" of 76.5 percent, mostly on the back of your Grand Prix win mere months ago. Now imagine you're 10-2 with just a few rounds remaining at your debut Pro Tour, poised for a run at the Top 8 if you can just make it past the Face 2 Face team member sitting across from you in the feature match area.
 

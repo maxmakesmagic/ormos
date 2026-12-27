@@ -80,5 +80,5 @@ The Masters Series is an invitation-only tournament series that showcases the to
  Pro Standing Used: Venice 03  
 Format: Extended  
 [Fact Sheet](/en/events/2002/masters/2003-yokohama-masters-tournament-format-document)  
-[Invitation List](https://web.archive.org/web/20090604024932/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/yokohama03inv)  
+[Invitation List](/en/events/2002/masters/2003-yokohama-masters-invitation-list)  
 [Gateway Invitation List](https://web.archive.org/web/20090604024932/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/masters/yokohama03gwinv)

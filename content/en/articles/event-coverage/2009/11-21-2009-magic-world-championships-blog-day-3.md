@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 5
 ---
-Welcome to [the 2009 **Magic** World Championships](https://web.archive.org/web/20091121000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Dave Guskin, Tim Willoughby, and Craig Gibson are combing the halls of the Palazzo Dei Congressi for all the inside information.
+Welcome to [the 2009 **Magic** World Championships](/en/events/2009/worlds09/all-roads-lead-to-victory-for-coimbra-china)! The crack reporting squad of Bill Stark, Rich Hagon, Dave Guskin, Tim Willoughby, and Craig Gibson are combing the halls of the Palazzo Dei Congressi for all the inside information.
 
 ## TABLE OF CONTENTS
 

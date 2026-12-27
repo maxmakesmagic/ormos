@@ -149,7 +149,7 @@ It all began at Gen Con.
 
 In 1993, there was no World Championship. There was no live webcast streaming; there was no DailyMTG.com; there was no internet in your phone. But, for the brand-new fledgling game of **Magic**, there was something else very special happening: the first-ever DCI-sanctioned **Magic** tournament.
 
-Held at Gen Con, this was the first real event for **Magic**. Ale Parrish took it down in a Game 3 [that was covered here](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/249).
+Held at Gen Con, this was the first real event for **Magic**. Ale Parrish took it down in a Game 3 [that was covered here](/en/articles/arcana/2009/08-06-the-first-dci-tournament).
 
 Not much survived from that event but this lone record. Everything had been lost to time. Not even **Magic** history buffs like [Mark Rosewater](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater) had any ties to the people in the event back then. It was cloaked in mystery... until now.
 
@@ -1775,7 +1775,7 @@ The tournament at Gen Con in 1993 was not the elaborate thing you see today. The
 
 Each head-to-head match was the best of five, but few matches went more than three rounds. Decks back then used to annihilate each other fairly predictably. The final match was my Black-Red deck versus my opponent's White-Green. The game at this point in its development catered heavily to a two-color combination, and this was the classic showdown. I think the Wizards employees were even more excited than the competitors, because in their minds this established the dominant color combination in the game.
 
-[An old account of the final match is available online](https://web.archive.org/web/20131129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/249) , so I won't bore you with the details, but I was able to scrape out a tough victory against a smart opponent, who I recall being a really nice guy. I was pretty pumped, and I had planned to enter the tournament again the next year, but I believe that was the last time I was able to make it to Milwaukee before the convention moved.
+[An old account of the final match is available online](/en/articles/arcana/2009/08-06-the-first-dci-tournament) , so I won't bore you with the details, but I was able to scrape out a tough victory against a smart opponent, who I recall being a really nice guy. I was pretty pumped, and I had planned to enter the tournament again the next year, but I believe that was the last time I was able to make it to Milwaukee before the convention moved.
 
 **(3) How did you end up playing the event? Did you come to Gen Con expecting to play in it, or did you end up playing in the event by happenstance? What's the story behind this event for you?**
 

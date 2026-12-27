@@ -214,7 +214,7 @@ You know what? That actually *was* pretty fun! I can see why Bruce does this eve
 
  
 
-All right, well, I guess that's it then. Internet, you can go home. Bruce can have his column back, and I can go back to writing about... cats, or whatever it was that I was supposed to write about this week. Hey, I wonder why it was that I couldn't find any [cat memes](https://web.archive.org/web/20140331000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/rc/293)...
+All right, well, I guess that's it then. Internet, you can go home. Bruce can have his column back, and I can go back to writing about... cats, or whatever it was that I was supposed to write about this week. Hey, I wonder why it was that I couldn't find any [cat memes](/en/articles/reconstructed/2014/04-01-from-brimaz-to-blitz)...
 
 For me and Wuv Muffin, that's it for this week. I'll be back next week at my usual ReConstructed timey-wimey time, usual ReConstructed timey-wimey channel. (And I'll have a *Journey into Nyx* preview card for you to boot!)
 

@@ -75,7 +75,7 @@ render_recovery: []
 
 ![201816](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=201816)
 
-**[Enslave](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=201816)** – *Planar Chaos* uncommon. The *Planar Chaos* art for [Enslave](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave) shows a black-aligned wizard taking control of a red-aligned dragon. And if you look at [the wallpaper-sized art](https://web.archive.org/web/20110401000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/1247), you can see some fascinating black slime oozing from the dragon's eyes. Weird!
+**[Enslave](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=201816)** – *Planar Chaos* uncommon. The *Planar Chaos* art for [Enslave](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enslave) shows a black-aligned wizard taking control of a red-aligned dragon. And if you look at [the wallpaper-sized art](/en/articles/arcana/2007/01-12-wallpaper-of-the-week-enslave), you can see some fascinating black slime oozing from the dragon's eyes. Weird!
 
 ![63](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&multiverseid=63)
 

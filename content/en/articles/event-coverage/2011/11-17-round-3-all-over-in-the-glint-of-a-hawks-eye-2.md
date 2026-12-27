@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shuhei Nakamura (Tempered Steel) vs. Jeremy Neeman (Solar Flare)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm2)
+[Shuhei Nakamura (Tempered Steel) vs. Jeremy Neeman (Solar Flare)](/en/events/2011/worlds11/round-2-ghosts-in-the-machines)
 
 ## Rich Hoaen (Red-Green Wolf Run) vs. Ben Stark (Tempered Steel)
 
-[Brian Kibler (Tempered Steel) vs. Steven O'Mahoney Schwartz (Mono Red)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm4)
+[Brian Kibler (Tempered Steel) vs. Steven O'Mahoney Schwartz (Mono Red)](/en/events/2011/worlds11/round-4-trailing-by-a-hair)
 
 "I've alternated between snake eyes and boxcars all tournament," remarked a dapper Rich Hoaen as he rolled his second double one of the event to see who would go first in his match against Ben Stark. The Pro Tour Paris winner sported the [Channel](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Channel)[Fireball](https://web.archive.org/web/20111117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) shirt of his team. Hoaen, meanwhile, had a button down shirt and a natty moustache – something of a November special.
 

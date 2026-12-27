@@ -281,7 +281,7 @@ Assuming I can draw it and cast it, I'll take another turn while the Beacons get
 
 As long as I name "nonland," I'll flip right to [Beacon of Tomorrows](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Tomorrows) once it is the last nonland card in my library. Assuming I have eight mana, I can just cast it and take another turn, knowing I'll draw into it again.
 
-As seen above, Treasure Hunt and Selective Memory make quite a pair even when you're not Conflagrating for 20. Treasure Hunt itself (as Brian David-Marshall took note of in [his preview article](https://web.archive.org/web/20100128000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/twtw/74)) is a useful land-finder and library-stacker all in one.
+As seen above, Treasure Hunt and Selective Memory make quite a pair even when you're not Conflagrating for 20. Treasure Hunt itself (as Brian David-Marshall took note of in [his preview article](/en/articles/theweekthatwas/2010/01-22-treasure-hunt)) is a useful land-finder and library-stacker all in one.
 
 This deck just wants to play defense until it gets to eight mana and Beacons for the win. I've wanted to make use of [Winged Coatl](https://web.archive.org/web/20100128000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winged+Coatl) as a surprise deathtoucher for a while now, and this seems a fine place to do so.
 

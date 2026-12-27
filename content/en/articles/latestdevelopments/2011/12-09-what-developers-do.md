@@ -131,7 +131,7 @@ Succeeding on this level is a *moral imperative* to me as a game designer. I bel
 
 I guess the last section kind of killed the suspense leading into this one. Frown.
 
-Most of our players play Standard. I've talked at length about how our Standard playtesting process works [here](https://web.archive.org/web/20111209000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/165), but to reiterate: while we actively don't want to create an environment that's so straightforward as to be solved by eight or so people working inside an office building, we do want to have a good idea of what the general game-play experience is going to be like. Part of this is to maintain balance—to ensure that overly powerful cards never see the light of day—and part of it is to ensure that the types of strategies that tend to lead to net overall fun are viable.
+Most of our players play Standard. I've talked at length about how our Standard playtesting process works [here](/en/articles/feature/2011/10-17-greetings-from-the-future-future), but to reiterate: while we actively don't want to create an environment that's so straightforward as to be solved by eight or so people working inside an office building, we do want to have a good idea of what the general game-play experience is going to be like. Part of this is to maintain balance—to ensure that overly powerful cards never see the light of day—and part of it is to ensure that the types of strategies that tend to lead to net overall fun are viable.
 
 ![](https://i.ormos.uk/bb/54/bb54acf972eb587107109ae5b09af830733b2feb94f675a9726e85190d01dc09.jpg)  
 

@@ -65,7 +65,7 @@ render_recovery: []
 
 The Junior Super Series has been replaced by the **Magic: The Gathering** Scholarship Series in North America.
 
-*   [More information on the Scholarship Series](https://web.archive.org/web/20021104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/mss)
+*   [More information on the Scholarship Series](/en/events/2007/mss/magic-scholarship-series)
 
 ### Europe
 

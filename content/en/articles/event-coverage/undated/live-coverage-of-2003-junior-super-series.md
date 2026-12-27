@@ -96,13 +96,13 @@ Sam Stein, 2-1
 
  
 
-[US National Championship Coverage](https://web.archive.org/web/20210126053358/http://archive.wizards.com/default.asp?x=sideboard/events/natus03)
+[US National Championship Coverage](/en/articles/event-coverage/2003/06-27-live-coverage-of-2003-us-national-championship)
 
 #### EVENTS
 
 ### PHOTO COVERAGE
 
-[BY SUBJECT](https://web.archive.org/web/20210126053358/http://archive.wizards.com/default.asp?x=sideboard/natus03/photos3)
+[BY SUBJECT](/en/events/2003/natus03/2003-us-national-championship-photo-coverage-2)
 
 ## EVENT COVERAGE
 

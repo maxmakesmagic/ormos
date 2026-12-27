@@ -44,7 +44,7 @@ archive_source:
   sha256: 3836fe0f077211750b8aae3c3018406460c28c38f68dc6d276c17f33922f6478
 render_recovery: []
 ---
-　[Top 4 Teams Profile](https://web.archive.org/web/20050109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gposaka05ja/t4profs)
+　[Top 4 Teams Profile](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-12)
 
 ![](https://i.ormos.uk/1c/91/1c9101789d669219ee6f5defc6fb59d848a8e762cec95ed7c6db78c7dd73104f.jpg)*笹川 vs. 石田*
 

@@ -60,7 +60,7 @@ archive_source:
   sha256: 1393b27d3df6ffd229d007d6d2fa9842421e8b8471249e7b3d2d25277fbade2f
 render_recovery: []
 ---
-Last November, Washington DC played host to [a Legacy Grand Prix](https://web.archive.org/web/20141112000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpwas13/welcome) that featured 1,698 players and a host of [Brainstorm](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, fetch lands, original dual lands, creatures ranging from the [small but powerful](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) to the [towering and limitless](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), enchantments, artifacts, Planeswalkers, and a tribal strategy or two (and likely more).
+Last November, Washington DC played host to [a Legacy Grand Prix](/en/events/2013/gpwas13/turtenwald-finally-triumphant-in-d-c) that featured 1,698 players and a host of [Brainstorm](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm)s, fetch lands, original dual lands, creatures ranging from the [small but powerful](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mother+of+Runes) to the [towering and limitless](https://web.archive.org/web/20141112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn), enchantments, artifacts, Planeswalkers, and a tribal strategy or two (and likely more).
 
 As of Monday morning, the confirmed preregistration for North America's next Legacy Grand Prix, taking place in New Jersey this weekend, reached 2,230.
 
@@ -68,7 +68,7 @@ Just let that sink in for a minute.
 
 2,230.
 
-With event and judge staffs that rival and even exceed the numbers of the record-shattering [Grand Prix Las Vegas](https://web.archive.org/web/20141112000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpveg13/welcome), Grand Prix New Jersey is well on its way to having its own place in history as the world's largest Legacy tournament.
+With event and judge staffs that rival and even exceed the numbers of the record-shattering [Grand Prix Las Vegas](/en/events/2013/gpveg13/oliver-is-the-modern-master-in-las-vegas), Grand Prix New Jersey is well on its way to having its own place in history as the world's largest Legacy tournament.
 
 But let's not get ahead of ourselves here. First up...
 

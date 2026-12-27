@@ -71,9 +71,9 @@ We here at **MagicTheGathering.com**, and at Wizards of the Coast in general, wo
 
 Bored over the holidays? Impatient for **Magic** content? We hear ya. Here's a few choice links from our Magic Arcana archives to keep your brain busy: each of these pages features a clickable **Magic** puzzle. You have 1 life, your opponent has 20, win this turn! Ho, ho, ho!
 
-*   [Magic Puzzle #1 (with answer)](https://web.archive.org/web/20031222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/19)
-*   [Magic Puzzle #2](https://web.archive.org/web/20031222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/35)
-*   [Magic Puzzle #2 answer](https://web.archive.org/web/20031222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/78)
+*   [Magic Puzzle #1 (with answer)](/en/articles/feature/2002/03-01-fat-pack-puzzle)
+*   [Magic Puzzle #2](/en/articles/feature/2002/04-18-magic-the-puzzling)
+*   [Magic Puzzle #2 answer](/en/articles/arcana/2002/04-22-magic-the-puzzling-answers-2)
 *   [Magic Puzzle #3](/en/articles/arcana/2002/10-15-magic-the-puzzling-2)
 *   [Magic Puzzle #3 answer](/en/articles/arcana/2002/10-16-puzzle-answer)
 *   [Magic Puzzle #4](/en/articles/arcana/2002/11-01-magic-the-puzzling)

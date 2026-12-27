@@ -89,13 +89,13 @@ Welcometo my three hundredth week writing Making Magic. Okay, okay, one could ar
 
 ### Marking One in the *Lorwyn* Column
 
-All right, now that *Lorwyn* is finally public knowledge, (and please check out the [sortable spoiler](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/425) in today's feature slot if you haven't had a chance to see the set—and want to.) it's time to start talking about how we designed all the different pieces of the set. We have two new card types and five new keywords so there's plenty of juicy stuff to dig into. Where should we start? How about we begin with the element that got [its own minisite](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/home)?
+All right, now that *Lorwyn* is finally public knowledge, (and please check out the [sortable spoiler](/en/articles/feature/2007/10-01-lorwyn-sortable-spoiler-2) in today's feature slot if you haven't had a chance to see the set—and want to.) it's time to start talking about how we designed all the different pieces of the set. We have two new card types and five new keywords so there's plenty of juicy stuff to dig into. Where should we start? How about we begin with the element that got [its own minisite](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/home)?
 
 ### Planeswalkers
 
 It seems only apropos to start with the planeswalkers, as the story of their design is probably the most complex of any piece of *Lorwyn*. I already talked about their origin a little in my article on the planeswalker minisite, [Planeswalking the Walk](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/planeswalkers/week4) (if you don't know to look for it it's a little hidden), but I only touched upon the tip of the iceberg.
 
-The story begins... What? Hold on a second. All right, I've just been informed by someone who managed to gain access to [a column of mine from the future](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr306) that there is going to be a Planeswalker Week. If I tell the design story now I'm not going have much to say then. I guess I'll have to skip this today. But we have six more things to talk about, so it shouldn't be a big deal.
+The story begins... What? Hold on a second. All right, I've just been informed by someone who managed to gain access to [a column of mine from the future](/en/articles/makingmagic/2007/11-19-the-times-they-are-a-changeling) that there is going to be a Planeswalker Week. If I tell the design story now I'm not going have much to say then. I guess I'll have to skip this today. But we have six more things to talk about, so it shouldn't be a big deal.
 
 ![Hoofprints of the Stag](https://i.ormos.uk/fc/52/fc5209860eb747b1e48590d784c165ecced828ee37c2645fc19a51efa8a676a4.jpg)
 
@@ -111,7 +111,7 @@ That was Aaron Forsythe (former [Latest Developments](https://web.archive.org/we
 
 ### Clash
 
-There are not a lot of keywords that represent actions rather than abilities. (I know there's regenerate and scry; probably a few more that aren't coming to me.) So how did *Lorwyn* rack up its own keyworded verb? I'm glad you asked because it's an interesting tale. The story begins... What? Just a sec. So it appears that Devin already told this story last Friday when he [previewed a clash card](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl4). I guess we'll be skipping this one as well.
+There are not a lot of keywords that represent actions rather than abilities. (I know there's regenerate and scry; probably a few more that aren't coming to me.) So how did *Lorwyn* rack up its own keyworded verb? I'm glad you asked because it's an interesting tale. The story begins... What? Just a sec. So it appears that Devin already told this story last Friday when he [previewed a clash card](/en/articles/latestdevelopments/2007/09-28-mixed-doubles-two-types-and-two-keywords). I guess we'll be skipping this one as well.
 
 ### Changeling
 
@@ -230,7 +230,7 @@ I'll assume the first thought of many of you is "Huh?" Let me walk you through w
 > Or, for another example, we wouldn't print Krajenta's "ethereal" mechanic on a creature when we could just give it 1 toughness. We'd lose some fringe interactions, but we'd also avoid needless confusion. What's different here?  
 >   
 > 
-> \[GOTTLIEB IS REFERRING TO A DESIGN BY ONE OF THE GREAT DESIGNER SEARCH CANDIDATES. YOU CAN SEE IT [HERE](https://web.archive.org/web/20071001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode2). -MARO\]
+> \[GOTTLIEB IS REFERRING TO A DESIGN BY ONE OF THE GREAT DESIGNER SEARCH CANDIDATES. YOU CAN SEE IT [HERE](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five). -MARO\]
 > 
 >   
 > Are we so desperate that we need to be arcane purely for the sake of arcaneness? That's the kind of thing that backfires. Arcaneness for the sake of inspiration works (see: split cards, Time Stop, Mindslaver), but those blazed truly new ground we couldn't cover any other way. Planeswalkers fit that category. Manifest does not.  

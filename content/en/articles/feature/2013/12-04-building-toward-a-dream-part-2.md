@@ -97,7 +97,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-( *Read [Part 1](https://web.archive.org/web/20131204000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ur/275) here* .)
+( *Read [Part 1](/en/articles/feature/2013/11-27-building-toward-a-dream-part-1) here* .)
 
 My love—
 

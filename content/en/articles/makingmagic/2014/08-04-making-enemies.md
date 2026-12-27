@@ -68,7 +68,7 @@ render_recovery:
   - email me
   occurrences: 1
 ---
-Welcome to Predator Week. In honor of Garruk's dark transformation highlighted in *Magic 2015*, we are dedicating a week looking at the darker side of *Magic*. Back during Nicol Bolas Week, [I wrote an article about the nature of villainy](https://web.archive.org/web/20140804000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/33) and what it takes to make a good villain. Today, I'm going to be talking about what it takes to make a good villain card. I'll be doing this by walking through numerous villain cards of the past that I had a hand in designing and talk about how they were created. In other words, today is card-design stories—villain edition.
+Welcome to Predator Week. In honor of Garruk's dark transformation highlighted in *Magic 2015*, we are dedicating a week looking at the darker side of *Magic*. Back during Nicol Bolas Week, [I wrote an article about the nature of villainy](/en/articles/makingmagic/2009/04-06-if-i-had-a-nicol) and what it takes to make a good villain. Today, I'm going to be talking about what it takes to make a good villain card. I'll be doing this by walking through numerous villain cards of the past that I had a hand in designing and talk about how they were created. In other words, today is card-design stories—villain edition.
 
 Greven il-Vec (*Tempest*)
 
@@ -140,7 +140,7 @@ Next was the developmental impact. What did it mean to have a creature that coul
 
 Further playtesting showed that, as you started getting creative with how to abuse her, she got pretty dangerous. Her ability had to specifically work with combat damage and not just damage. She also was a bit of a problem if you got her out much earlier than normal, so we added the clause to keep her from getting onto the battlefield any way other than being cast. To stay in flavor, we had her kill you if you got her there any other way.
 
-Phage ended up being the second-most popular card in *Legions*, following the other antagonist of the set, Akroma. (For the full story of how I tried to stop Akroma from having the design she did, [read this article I wrote during Akroma Week](https://web.archive.org/web/20140804000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr232).)
+Phage ended up being the second-most popular card in *Legions*, following the other antagonist of the set, Akroma. (For the full story of how I tried to stop Akroma from having the design she did, [read this article I wrote during Akroma Week](/en/articles/makingmagic/2006/06-12-angels-among-us).)
 
 Nicol Bolas (*Conflux*)
 

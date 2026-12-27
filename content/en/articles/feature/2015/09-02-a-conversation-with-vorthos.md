@@ -61,7 +61,7 @@ archive_source:
   sha256: c701fec72c05ad0ac3fad5b117f756ef9966cae5d47c6ce0d8c5a885fd1598eb
 render_recovery: []
 ---
-Ten years ago, in my Taste the Magic column, the term "Vorthos" was first used in an article called "[Snack Time with Vorthos](https://web.archive.org/web/20150902000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mc2)." In recognition of the flavorful decade between then and now, Vorthos has been deemed worthy of its very own week here at DailyMTG. It's an honor and a pleasure to return to the scene to celebrate with all the web-connected fans of fantastical flavor. But I will not be alone. In order to get a wider perspective, I've invited Vorthos to join me in an informal, unscripted conversation.
+Ten years ago, in my Taste the Magic column, the term "Vorthos" was first used in an article called "[Snack Time with Vorthos](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos)." In recognition of the flavorful decade between then and now, Vorthos has been deemed worthy of its very own week here at DailyMTG. It's an honor and a pleasure to return to the scene to celebrate with all the web-connected fans of fantastical flavor. But I will not be alone. In order to get a wider perspective, I've invited Vorthos to join me in an informal, unscripted conversation.
 
 **MC**: So I was asked to write an article acknowledging the tenth anniversary since you were created in "Snack Time with Vorthos." What do you think about that?
 
@@ -123,7 +123,7 @@ Painting of aurochs, horses, and deer in the Lascaux Caves, France
 
 **MC**: Nice. So, it's clearer now. You've been around all along. But we're here in Vorthos Week to celebrate the last ten years, and your connection to *Magic*.
 
-**V**: Ah, my connection to *Magic*. It's deep. It runs in my [blood](https://web.archive.org/web/20150902000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtgcom/daily/db16). I love me some Shakespeare and all, but I think I love *Magic* more.
+**V**: Ah, my connection to *Magic*. It's deep. It runs in my [blood](/en/articles/savortheflavor/2007/12-26-blood-type-v). I love me some Shakespeare and all, but I think I love *Magic* more.
 
 **MC**: Them's fightin' words where people still wear tweed.
 

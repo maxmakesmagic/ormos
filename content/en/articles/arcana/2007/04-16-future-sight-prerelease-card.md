@@ -67,12 +67,12 @@ Interested in *Future Sight* spoilers? Here's one: [Dakkon Blackblade](https://w
 
 So who wields Blackblade after Dakkon loses it? This guy:
 
-[![Korlash, Heir to Blackblade](https://i.ormos.uk/5b/50/5b50d6508082fe48aadb82d8ff2b488132ec314b53e2b25023fcf795f97c34e2.jpg)](https://web.archive.org/web/20070416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut)
+[![Korlash, Heir to Blackblade](https://i.ormos.uk/5b/50/5b50d6508082fe48aadb82d8ff2b488132ec314b53e2b25023fcf795f97c34e2.jpg)](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet)
 
-Blackblade can be yours next. Get your Korlash, Heir to Blackblade at a [*Future Sight* prerelease](https://web.archive.org/web/20070416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut) just for showing up to play. In fact, trade for as many as you can—grandeur only makes Korlash grander. 
+Blackblade can be yours next. Get your Korlash, Heir to Blackblade at a [*Future Sight* prerelease](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet) just for showing up to play. In fact, trade for as many as you can—grandeur only makes Korlash grander. 
 
 The prerelease card features alternate art of Korlash, Heir to Blackblade by Richard Kane-Ferguson, the original artist of Dakkon Blackblade.
 
-Find *Future Sight* prerelease [locations near you](https://web.archive.org/web/20070416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut).
+Find *Future Sight* prerelease [locations near you](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet).
 
-[![Future Sight](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](https://web.archive.org/web/20070416000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut)
+[![Future Sight](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet)

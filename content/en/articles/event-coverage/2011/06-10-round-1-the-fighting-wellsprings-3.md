@@ -238,4 +238,4 @@ It was all done but for the final attacks from that point. Paulo Vitor could onl
 </div>
 </section>
 
-[Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm1Snaps)
+[Next Feature Match](/en/events/2011/ptnag11/round-1-feature-match-snapshots)

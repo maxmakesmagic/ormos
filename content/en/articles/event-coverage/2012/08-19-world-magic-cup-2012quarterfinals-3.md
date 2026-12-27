@@ -44,11 +44,11 @@ archive_source:
   sha256: 4bc34eb551d43feda70ca2043c5a56d97a22557bad8e36679d21f6817c0f87e0
 render_recovery: []
 ---
-[Quarterfinal Chinese Taipei vs. Slovak Republic (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf1)
+[Quarterfinal Chinese Taipei vs. Slovak Republic (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals)
 
 ## Poland vs. Philippines (Team Contructed)
 
-[Quarterfinal Scotland vs. Hungary (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf3)
+[Quarterfinal Scotland vs. Hungary (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-feature-match)
 
 This is what the World **Magic** Cup is all about. Two teams from opposite ends of the Earth traveling to yet another corner of the planet to meet in a high-profile Top 8 Quarterfinals matchup with money, fame, glory, and—just as importantly—Pro Tour invites on the line.
 

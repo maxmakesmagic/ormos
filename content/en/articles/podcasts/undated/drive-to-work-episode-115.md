@@ -39,7 +39,7 @@ render_recovery: []
 ---
 [**Episode 115**](https://media.ormos.uk/68/22/68229b67c1516b27d2607d4a2acff8feb107685a1b3b389c897e27d9b3e18890.mp3) : *20 Things That Were Going to Kill Magic, Part 2* (14.7 MB) 
 
-For 20th Anniversary Week last year, [I wrote an article](https://web.archive.org/web/20140623054135/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/259) that examined twenty of the biggest controversies in **Magic**'s history. In a two-podcast series, I examine in detail those twenty events. 
+For 20th Anniversary Week last year, [I wrote an article](/en/articles/makingmagic/2013/08-05-twenty-things-that-were-going-to-kill-magic) that examined twenty of the biggest controversies in **Magic**'s history. In a two-podcast series, I examine in detail those twenty events. 
 
 ![](http://archive.wizards.com/magic/images/mtgcom/authorpics/authorpic_markrosewater.jpg)
 

@@ -64,7 +64,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-When I did the [Adam Paquette artist focus](https://web.archive.org/web/20131210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1376) a few weeks ago, people loved it. Who knew fans loved **Magic**'s awesome art? Today I want to take a look at another awesome **Magic** artist: [Slawomir Maniak](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Slawomir%20Maniak%22%5D).
+When I did the [Adam Paquette artist focus](/en/articles/arcana/2013/12-02-theros-artist-focus-adam-paquette-2) a few weeks ago, people loved it. Who knew fans loved **Magic**'s awesome art? Today I want to take a look at another awesome **Magic** artist: [Slawomir Maniak](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Slawomir%20Maniak%22%5D).
 
 [Slawomir](https://web.archive.org/web/20131210000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Slawomir%20Maniak%22%5D) has done nearly fifty pieces of art for us so far, and he did five pieces for *Theros*; let's take a look at each of those five.
 

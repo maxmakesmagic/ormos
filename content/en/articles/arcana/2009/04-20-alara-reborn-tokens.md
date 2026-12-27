@@ -65,7 +65,7 @@ So let's say you've got a Dragon Broodmother.
 
 ![](https://i.ormos.uk/46/27/46273f2b41f08801d2623c3a02d152c8cb7f0c5bc949f0f03029e65ff047022f.jpg)  
 
-Well, you're going to need a Dragon token, right? No problem. We saw what it looked like when Kelly previewed the Broodmother in [Serious Fun](https://web.archive.org/web/20090420000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/34):
+Well, you're going to need a Dragon token, right? No problem. We saw what it looked like when Kelly previewed the Broodmother in [Serious Fun](/en/articles/seriousfun/2009/04-14-the-mother-of-all-dragons):
 
 ![](https://i.ormos.uk/d2/ac/d2ac084413fd0b318b45e038a0d82366bbdc4576ec791fb1144f001b69edf129.jpg)  
 

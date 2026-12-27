@@ -66,7 +66,7 @@ Byes are based on the following criteria:
 <table><tbody><tr><td><b># of Byes</b></td><td><b>Minimum Rating</b></td><td><b>Minimum Pro Points<br>(combined total)</b></td>&#10;				</tr><tr><td>2</td><td>1700</td><td>60</td>&#10;				</tr><tr><td>1</td><td>1650</td><td>20</td>&#10;				</tr></tbody></table>
 
 Rating used: Team Limited, March 19, 2003  
- Pro Point Standings Used: [2003 Chicago](https://web.archive.org/web/20030412000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/standings/chicago03)
+ Pro Point Standings Used: [2003 Chicago](/en/articles/event-coverage/undated/2003-pro-tour-chicago-standings)
 
 To find the number of ratings byes your team has for Grand Prix-Pittsburgh, go to the appropriate list below (sorted by team name):
 

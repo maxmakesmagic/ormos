@@ -165,7 +165,7 @@ Lest you think I exaggerate about my fondness for the graveyard: my first Nation
 
 I'm glad that I have that perspective from long ago, since this deck series is a great opportunity to introduce newer players to old cards and to create some nostalgia for veterans. Or, put another way, it helps that I'm old and hopefully wise. It was also fortuitous that I could mix these past insights with fresh ideas from a recent revitalization of the deck type.
 
-Not long before this project started, [the largest Grand Prix](https://web.archive.org/web/20120201000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpmad10/welcome) up to that point was won by none other than a Reanimator deck. This was a most notable finish for Reanimator given that Andreas Müller was victor in a wide-open field of Legacy, taking the title in a field of over 2200 players with his blue-black version of the deck.
+Not long before this project started, [the largest Grand Prix](/en/events/2010/gpmad10/muller-magical-in-madrid) up to that point was won by none other than a Reanimator deck. This was a most notable finish for Reanimator given that Andreas Müller was victor in a wide-open field of Legacy, taking the title in a field of over 2200 players with his blue-black version of the deck.
 
 <section class="archive-deck" data-deck>
 <h2>Deck</h2>
@@ -234,7 +234,7 @@ Not long before this project started, [the largest Grand Prix](https://web.archi
 </div>
 </section>
 
-In light of Müller's finish, one of the first big decisions with this product was whether to use a mono-black or a blue-black mana base. Ultimately, based on my teammates' past successes with mono-black builds, I was confident in the strength of starting from this configuration. After all, many people at the 2003 Worlds did opt for a blue-black build, but both Gabe Walls and I [were able to excel](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/worlds03/fm17) with the mono-black build. This success was after our teammate Rob Dougherty had also made the finals of Pro Tour Houston in 2001 playing mono-black.
+In light of Müller's finish, one of the first big decisions with this product was whether to use a mono-black or a blue-black mana base. Ultimately, based on my teammates' past successes with mono-black builds, I was confident in the strength of starting from this configuration. After all, many people at the 2003 Worlds did opt for a blue-black build, but both Gabe Walls and I [were able to excel](/en/events/2003/worlds03/round-17-kai-budde-vs-gabe-walls) with the mono-black build. This success was after our teammate Rob Dougherty had also made the finals of Pro Tour Houston in 2001 playing mono-black.
 
 By opting for a mono-black mana base, I could better prioritize awesome creatures and reanimation cards instead of on making the mana base work. While blue adds consistency to your draws when you draw the correct mana and potentially some countermagic, fundamentally the blue cards don't add much to the overall package of reanimation. Including these would dilute the cards that capture the flavor of the product. These blue cards are enablers that could go in any of a number of other decks.
 

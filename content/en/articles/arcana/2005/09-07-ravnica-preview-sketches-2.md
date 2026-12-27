@@ -87,7 +87,7 @@ On Tuesday you saw **[Carven Caryatid](https://web.archive.org/web/2005090700000
 ![Carven Caryatid final art by Jim Nelson](https://i.ormos.uk/32/dd/32ddbd20d861dda890f7704d4b040210f0696953e53f4b76aab2f261f47787dd.jpg)  
 *Carven Caryatid final art by Jim Nelson*
 
-Last but not least, today's preview is of **[Sunhome, Fortress of the Legion](https://web.archive.org/web/20050907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/zm9)**, a mighty nonbasic land that blesses your Boros or any other troops with double strike. Here's its art by Martina Pilcerova.
+Last but not least, today's preview is of **[Sunhome, Fortress of the Legion](/en/articles/theplaysthething/2005/09-07-the-boros-legion-brings-the-beatings)**, a mighty nonbasic land that blesses your Boros or any other troops with double strike. Here's its art by Martina Pilcerova.
 
 ![Sunhome, Fortress of the Legion sketch by Martina Pilcerova](https://i.ormos.uk/bf/74/bf745cdae620c49aaaa1a7e7bd43b9066aa690408e3372a984f0408b86a0c0b9.jpg)  
 *Sunhome, Fortress of the Legion sketch by Martina Pilcerova*

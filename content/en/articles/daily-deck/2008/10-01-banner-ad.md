@@ -57,7 +57,7 @@ render_recovery: []
 
 [![](http://media.wizards.com/images/magic/daily/ads/BNG_ads/EN_BNG_Launch_Banner.jpg)](https://web.archive.org/web/20081001000000/http://archive.wizards.com/Promo/HerosPath/Default.aspx)
 
-[![](http://media.wizards.com/images/magic/daily/ads/BNG_ads/EN_BNG_PT_Banner.jpg)](https://web.archive.org/web/20081001000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome)
+[![](http://media.wizards.com/images/magic/daily/ads/BNG_ads/EN_BNG_PT_Banner.jpg)](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia)
 
 [![](http://media.wizards.com/images/magic/daily/ads/BNG_Godbook_BannerAd.jpg)](http://deploy3.yougov.com/survey/selfserve/548/140301?ID=1amp;wave=2)
 

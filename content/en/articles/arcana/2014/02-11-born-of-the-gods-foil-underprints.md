@@ -66,7 +66,7 @@ The [Flame-Wreathed Phoenix](https://web.archive.org/web/20140211000000/https://
 *Click the card below to flip between normal and underprinting.*  
 ![](http://media.wizards.com/images/magic/daily/arcana/arc1426_ravager.jpg)
 
-The [Champion of Stray Souls](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Stray+Souls) is a skeleton but this premium foil carries over one of my favorite thing about the Returned of Theros, and that is their gold masks. In the [*Theros* foil underprint arcana](https://web.archive.org/web/20140211000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/arcana/1368) I highlighted the mask on [Tymaret, the Murder King](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King) and it holds here: the gold masks shine on the foil versions of the card.
+The [Champion of Stray Souls](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Champion+of+Stray+Souls) is a skeleton but this premium foil carries over one of my favorite thing about the Returned of Theros, and that is their gold masks. In the [*Theros* foil underprint arcana](/en/articles/arcana/2013/11-20-theros-is-shiny) I highlighted the mask on [Tymaret, the Murder King](https://web.archive.org/web/20140211000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tymaret%2C+the+Murder+King) and it holds here: the gold masks shine on the foil versions of the card.
 
 *Click the card below to flip between normal and underprinting.*  
 ![](http://media.wizards.com/images/magic/daily/arcana/arc1426_champion.jpg)

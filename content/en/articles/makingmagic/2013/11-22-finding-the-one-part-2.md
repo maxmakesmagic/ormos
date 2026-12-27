@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, I started another one of my "Rosewater Files" articles where I intertwine stories from my personal life with those from my professional one. This time, I am intertwining my discovery of mechanics in sets I have led with the story of how I ended up with my wife Lora. As always, if you haven't read [Part 1](https://web.archive.org/web/20131122000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/274), I recommend that you do, as this article assumes you have. 
+Last week, I started another one of my "Rosewater Files" articles where I intertwine stories from my personal life with those from my professional one. This time, I am intertwining my discovery of mechanics in sets I have led with the story of how I ended up with my wife Lora. As always, if you haven't read [Part 1](/en/articles/makingmagic/2013/11-18-finding-the-one-part-1), I recommend that you do, as this article assumes you have. 
 
   
 
@@ -73,7 +73,7 @@ Last week, I started another one of my "Rosewater Files" articles where I intert
 
   
 
-If you have ever read my article on [the foibles of my dating life](https://web.archive.org/web/20131122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr166) you know that I've always been a bit clueless when it came to women. Lora and I had spent six months chatting every day and it took my dad's friend Don telling me that Lora was interested for me to get a clue that possibly, maybe, Lora was attracted to me. 
+If you have ever read my article on [the foibles of my dating life](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human) you know that I've always been a bit clueless when it came to women. Lora and I had spent six months chatting every day and it took my dad's friend Don telling me that Lora was interested for me to get a clue that possibly, maybe, Lora was attracted to me. 
 
 Lora's night shift started in the afternoon, so I would often swing by the lobby later in the day to say hi. We'd always talk a little. Now armed with the information from Don, I started to see if I could notice what Don was talking about. Was Lora interested? I would analyze every little action. She touched my arm. That could mean she's interested. She refused to share what happened last night. Maybe she's not interested. I basically tortured myself for a month trying to read the signs. All I learned was I sucked at reading signs.
 
@@ -148,7 +148,7 @@ Her birthday came up shortly thereafter. She's very into pigs, so I bought her a
 
   
 
-It took a while for me to figure out the mechanical heart of the design of Ravnica, but eventually with the help of then-Creative Director Brady Dommermuth, I chose to center everything on the guilds. This meant, among other things, that each guild needed a mechanic. Aaron had pitched transmute for Dimir and it seemed like a perfect fit for the guild focused on the library. Richard Garfield pitched convoke for the Boros but I convinced him it was a better fit for Selesnya. Mike Elliott then came up with radiance for Boros. All that was left was Golgari ([black and green](https://web.archive.org/web/20131122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/223), for those who might not know their guild colors). 
+It took a while for me to figure out the mechanical heart of the design of Ravnica, but eventually with the help of then-Creative Director Brady Dommermuth, I chose to center everything on the guilds. This meant, among other things, that each guild needed a mechanic. Aaron had pitched transmute for Dimir and it seemed like a perfect fit for the guild focused on the library. Richard Garfield pitched convoke for the Boros but I convinced him it was a better fit for Selesnya. Mike Elliott then came up with radiance for Boros. All that was left was Golgari ([black and green](/en/articles/makingmagic/2012/11-26-designing-for-golgari), for those who might not know their guild colors). 
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Boros+Elite"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20131122000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Decoy"><img alt="" src="http://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Golgari+Decoy"></a></div></div></td></tr></tbody></table>
 
@@ -275,7 +275,7 @@ I always found it funny that the defining mechanics of *Shadowmoor* were discove
 
   
 
-Things continued to go well. So well that I invited Lora to accompany me to Rio de Janeiro for the second *Duelist* Invitational. After some soul searching (you can read about it in [Part 2 of my "Life Lessons" article](https://web.archive.org/web/20131122000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/daily/mr260)), I decided that I was going to ask Lora to marry me while we were vacationing in Rio. We had set it up so that we stayed a week after the event ended so we could sightsee. Richard Garfield and family, as well as Skaff Elias, had also stayed for the extra week. 
+Things continued to go well. So well that I invited Lora to accompany me to Rio de Janeiro for the second *Duelist* Invitational. After some soul searching (you can read about it in [Part 2 of my "Life Lessons" article](/en/articles/makingmagic/2007/01-01-life-lessons-parts-i-ii)), I decided that I was going to ask Lora to marry me while we were vacationing in Rio. We had set it up so that we stayed a week after the event ended so we could sightsee. Richard Garfield and family, as well as Skaff Elias, had also stayed for the extra week. 
 
 I had arrived a number of days before Lora, as I had work to do setting up the event. One night, I went to a local street market where I found a plastic ring. You see, my father had proposed to my mother using a plastic ring and I decided to follow the tradition. This would allow Lora to later have input into the real ring. With the ring in my pocket, all I had to do was wait until the right moment to ask her. Different moments kept popping up, but because we were with a group of others, I never found enough time alone with Lora.
 
@@ -313,7 +313,7 @@ As the team discussed the mechanic, it became apparent that we had the exact opp
 
   
 
-Lora and I just celebrated our fifteenth anniversary. (You can read all about our wedding, [here](https://web.archive.org/web/20131122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/8) and [here](https://web.archive.org/web/20131122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/10).) We have three children (Rachel, Adam, and Sarah) and live in our dream home in the suburbs, so I'll dub that "happily ever after." 
+Lora and I just celebrated our fifteenth anniversary. (You can read all about our wedding, [here](/en/articles/makingmagic/2008/10-13-cosmic-encounter-part-i) and [here](/en/articles/makingmagic/2008/10-26-cosmic-encounter-part-ii).) We have three children (Rachel, Adam, and Sarah) and live in our dream home in the suburbs, so I'll dub that "happily ever after." 
 
 As I look back at my courtship of Lora and all my various designs, I realize that it takes a lot of work to find the things that matter. In each case, though, it was an issue of understanding what I was looking for and the willingness to stick with the search, no matter where it might lead. I had to be willing to take chances and occasionally have a leap of faith. But by doing all that, I found that the rewards were plentiful.
 
@@ -347,7 +347,7 @@ This is the first in a new series looking at the *Duelist*/**Magic** Invitationa
 *   [**Episode 70**](https://media.ormos.uk/69/7f/697fd8fec256b644448daaac21c2840268692150ac994c43b367b62127233a67.mp3): *Odyssey, Part 2* (16.3 MB)
 *   [**Episode 69**](https://media.ormos.uk/58/03/5803de3fb8fe898d1a4e14075ab9ee84571ab97c3eb0047f55f2d25e90e558ff.mp3): *Odyssey, Part 1* (16.3 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20131122000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

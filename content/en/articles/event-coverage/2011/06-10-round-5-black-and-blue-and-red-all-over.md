@@ -230,4 +230,4 @@ Bo Li 2, Yuuya Watanabe 0
 </div>
 </section>
 
-[Previous Feature Match](/en/articles/event-coverage/2011/06-10-round-4-holy-cats) | [Next Feature Match](https://web.archive.org/web/20110610000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm6)
+[Previous Feature Match](/en/articles/event-coverage/2011/06-10-round-4-holy-cats) | [Next Feature Match](/en/events/2011/ptnag11/round-6-snagged-and-slagged)

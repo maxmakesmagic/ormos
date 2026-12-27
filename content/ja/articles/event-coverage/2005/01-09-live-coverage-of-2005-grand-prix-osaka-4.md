@@ -55,7 +55,7 @@ render_recovery:
 
 ![](https://i.ormos.uk/5a/44/5a441b2211964f7ece201ee5b3802f6fb42f9f0fa6b85065e0526eef70b1a841.jpg) *PS2の黒田 正城*
 
-長すぎるプロフィールの紹介は[こちらの記事](https://web.archive.org/web/20050109000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/gposaka05ja/t4profs)を参照していただくこととして、日本ではじめてのプロツアーチャンピオンと「日本で最もチームフォーマットに通じている男」との一戦をお届けしよう。
+長すぎるプロフィールの紹介は[こちらの記事](/ja/events/2005/gposaka05ja/live-coverage-of-2005-grand-prix-osaka-12)を参照していただくこととして、日本ではじめてのプロツアーチャンピオンと「日本で最もチームフォーマットに通じている男」との一戦をお届けしよう。
 
 **P.S.2**  
  Player A : 黒田　正城  

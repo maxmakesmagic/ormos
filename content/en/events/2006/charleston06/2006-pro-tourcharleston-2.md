@@ -112,7 +112,7 @@ The qualifier season for Pro Tour-Charleston has concluded. The Last-Chance Qual
 *   Zoltan Boros
 *   Gabor Szikszai
 
-More information about each artist can be found [here](https://web.archive.org/web/20121110195105/http://www.wizards.com/Default.asp?x=protour/charleston06/artists). 
+More information about each artist can be found [here](/en/events/2006/charleston06/2006-pro-tourcharleston-artists). 
 
 **WATCH THE TOP 8:**  
  All of Sunday's Top 4 action can be viewed on a projection screen in the hall, with announcers Randy Buehler and Brian David-Marshall providing full commentary. Sunday's action begins at 10:45 a.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.

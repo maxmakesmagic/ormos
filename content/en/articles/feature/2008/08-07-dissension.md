@@ -121,7 +121,7 @@ In this final expansion set in the city-plane of Ravnica, players will be introd
 ### Card Preview Articles
 
 *   [Dissension Fact Sheet](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/598076)
-*   [Crime and Punishment](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1045)
+*   [Crime and Punishment](/en/articles/arcana/2006/03-29-a-special-dissension-preview)
 *   [Rakdos the Defiler](/en/articles/feature/2006/04-10-dissension-in-the-ranks)
 *   [Experiment Kraj](/en/articles/makingmagic/2006/04-10-seeds-of-dissension)
 *   [Aethermage's Touch](https://web.archive.org/web/20080807000000/https://magic.wizards.com/en/node/624741)

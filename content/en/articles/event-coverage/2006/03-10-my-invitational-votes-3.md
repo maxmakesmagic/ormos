@@ -44,7 +44,7 @@ archive_source:
   sha256: a2267fe2cc26f57be594052c2f4139686d04f22c580c3c8bf0ceb30792143ec6
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 *This story will also appear in the April issue of Mana Rouge.*
 

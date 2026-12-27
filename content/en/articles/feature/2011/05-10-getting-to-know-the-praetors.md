@@ -73,7 +73,7 @@ It's Praetor Week, so today we'll take a look at these walking (or lurching, or 
 
 Elesh Norn, Grand Cenobite | Illustration by [Igor Kieryluk](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Igor%20Kieryluk%22])
 
-**Role:** Elesh Norn is the praetor of the white-aligned Phyrexian faction, [the Machine Orthodoxy](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/137). She oversees all sects of the Machine Orthodoxy and commands great respect from all those who belong to the entire faction. She often goes by the title "Praetor of Unity."
+**Role:** Elesh Norn is the praetor of the white-aligned Phyrexian faction, [the Machine Orthodoxy](/en/articles/feature/2011/04-06-a-planeswalkers-guide-to-new-phyrexia-the-machine-orthodoxy). She oversees all sects of the Machine Orthodoxy and commands great respect from all those who belong to the entire faction. She often goes by the title "Praetor of Unity."
 
 **Appearance:** Like many of her faction, Elesh Norn has no skin, but is outfitted with cracked, porcelain-like metal over her raw musculature. Her most recognizable characteristic is the set of broad blades of that bonelike metal that sweep back and away from her face. She often has lower-ranked cenobites and suture priests carrying her train and inscribing her utterances.
 
@@ -93,7 +93,7 @@ Marrow Shards | Illustration by [Raymond Swanland](https://web.archive.org/web/2
 
 Jin-Gitaxias, Core Augur | Illustration by [Eric Deschamps](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Eric+Deschamps%22])
 
-**Role:** Jix-Gitaxias is the praetor of the blue-aligned Phyrexian faction, [the Progress Engine](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/139). He serves as the brilliant mastermind behind the sociopathic experiments of the so-called Great Synthesis.
+**Role:** Jix-Gitaxias is the praetor of the blue-aligned Phyrexian faction, [the Progress Engine](/en/articles/feature/2011/04-19-a-planeswalkers-guide-to-new-phyrexia-the-progress-engine). He serves as the brilliant mastermind behind the sociopathic experiments of the so-called Great Synthesis.
 
 **Appearance:** Hunched and barbed, Jin-Gitaxias is covered in the chromelike metals common to Phyrexians of the Progress Engine. Jin-Gitaxias can communicate in a variety of modes and languages, including mental speech, which he uses to drill his ideals of perfection into the minds of others. As part of Jin-Gitaxias's optimized homeostasis, his ribs and spinal pillar flex and pulse disturbingly.
 
@@ -115,7 +115,7 @@ So we had to make sure that those names—including their including their postno
 
 Sheoldred, Whispering One | Illustration by [Jana Schirmer amp; Johannes Voss](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Jana+Voss%22])
 
-**Role:** Sheoldred is one of [the seven Steel Thanes](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/138) that struggle for power over black-aligned faction of Phyrexia, and she currently holds the title of praetor.
+**Role:** Sheoldred is one of [the seven Steel Thanes](/en/articles/savortheflavor/2011/04-13-a-planeswalkers-guide-to-new-phyrexia-the-steel-thanes) that struggle for power over black-aligned faction of Phyrexia, and she currently holds the title of praetor.
 
 **Appearance:** Sheoldred appears as a feminine humanoid torso emerging from a huge-mouthed, many-jointed fiend. Her movements are spiderlike in their grace, her limbs finding purchase among the mycosynth and metallic structures of the Core. Her body is covered with plates of oily, corroded metal. Her voice is a soft, grinding whisper, and she is kept informed at all times by a constant stream of informants, spies, and underlings.
 
@@ -141,7 +141,7 @@ Note that the bizarre visual designs for the praetors (all thanks to our residen
 
 Urabrask the Hidden | Illustration by [Brad Rigney](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Brad+Rigney%22])
 
-**Role:** Urabrask is the praetor of [the Quiet Furnace](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/141), the red-aligned Phyrexian faction. Urabrask commands a more industrial side of Phyrexia, coordinating the forge workers and slag harvesters of the plane's Furnace Layer. Urabrask is unique among the praetors in that he and his faction interact only in limited fashion with the rest of Phyrexia.
+**Role:** Urabrask is the praetor of [the Quiet Furnace](/en/articles/feature/2011/05-04-a-planeswalkers-guide-to-new-phyrexia-the-quiet-furnace), the red-aligned Phyrexian faction. Urabrask commands a more industrial side of Phyrexia, coordinating the forge workers and slag harvesters of the plane's Furnace Layer. Urabrask is unique among the praetors in that he and his faction interact only in limited fashion with the rest of Phyrexia.
 
 **Appearance:** Urabrask is a vicious living machine, a weapon of forged excellence. His core of molten metal is housed within a frame of bone, claw, sharpened steel, and rusted iron. Flues on his back and chest vent heat and noxious gases. Urabrask's fractiousness and unpredictability are legendary; the other laborers in the Furnace Layer give him a wide berth, and his followers know that random acts of violence are to be expected.
 
@@ -161,7 +161,7 @@ Act of Aggression | Illustration by [Whit Brachna](https://web.archive.org/web/2
 
 Vorinclex, Voice of Hunger | Illustration by [Karl Kopinski](https://web.archive.org/web/20110510000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Karl+Kopinski%22])
 
-**Role:** Vorinclex is the praetor of [the Vicious Swarm](https://web.archive.org/web/20110510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/140), the green-aligned Phyrexian faction. While Vorinclex leads the faction and holds ultimate authority, the Phyrexianized elf Glissa ("the Traitor") controls much of the Vicious Swarm's fighting force. Glissa pressed for Phyrexians to leave the Core and begin the assault on the surface of Mirrodin, while Vorinclex spends much of his time in the ruins of Tel-Jilad. The nature of the Vicious Swarm means that no leader is particularly revered, however—the survival of the fittest is the only sovereign among this bloc of terrifying apex predators.
+**Role:** Vorinclex is the praetor of [the Vicious Swarm](/en/articles/savortheflavor/2011/04-27-a-planeswalkers-guide-to-new-phyrexia-the-vicious-swarm), the green-aligned Phyrexian faction. While Vorinclex leads the faction and holds ultimate authority, the Phyrexianized elf Glissa ("the Traitor") controls much of the Vicious Swarm's fighting force. Glissa pressed for Phyrexians to leave the Core and begin the assault on the surface of Mirrodin, while Vorinclex spends much of his time in the ruins of Tel-Jilad. The nature of the Vicious Swarm means that no leader is particularly revered, however—the survival of the fittest is the only sovereign among this bloc of terrifying apex predators.
 
 **Appearance:** Bestial and hideously *anatomical*, Vorinclex is the praetor who appears the most organic in his construction—and yet his philosophy aligns with Phyrexia's hatred of flesh and idealization of the machine. Grown deep within the Core from a system of vats and birthing pods, Vorinclex is an artificial design that represents one of Phyrexia's greatest successes in replicating the ferocity and ruthlessness of nature.
 
@@ -177,7 +177,7 @@ Praetor's Counsel | Illustration by [Daarken](https://web.archive.org/web/201105
 
 *   Letter of the Week
 
-Since we've been broadcasting [the Planeswalker's Guide to New Phyrexia](https://web.archive.org/web/20110510000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/142) in this space for the past five weeks, it's been a while since I've written in my actual columnist voice. I wanted to point out that we're grateful for the gobs of positive feedback we've gotten about the Guide and the twisted detail behind the look and philosophy of New Phyrexia over these last weeks. The entire creative team worked hard on that material, so I thank you for the feedback!
+Since we've been broadcasting [the Planeswalker's Guide to New Phyrexia](/en/articles/feature/2011/05-09-a-planeswalkers-guide-to-new-phyrexia) in this space for the past five weeks, it's been a while since I've written in my actual columnist voice. I wanted to point out that we're grateful for the gobs of positive feedback we've gotten about the Guide and the twisted detail behind the look and philosophy of New Phyrexia over these last weeks. The entire creative team worked hard on that material, so I thank you for the feedback!
 
 ![](https://i.ormos.uk/27/12/271233974ff25a51f6d08a2565bd4da0e518c6e961795a685c42ccd204d83088.jpg)
 

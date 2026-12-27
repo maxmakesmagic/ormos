@@ -87,9 +87,9 @@ render_recovery: []
 ---
 ![Head_to_Head](https://i.ormos.uk/4a/9a/4a9ad95f4c853c2659b8773511bb26b014068fd76719d5d0767333375f258d8f.jpg)
 
-Welcometo Wizards Week! This week we’ll be taking a look at a very old and popular creature type. I wasn’t sure what part of wizards I wanted to write about, but then, while working on this week’s installment of [The Great Designer Search](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode1), I got an idea.
+Welcometo Wizards Week! This week we’ll be taking a look at a very old and popular creature type. I wasn’t sure what part of wizards I wanted to write about, but then, while working on this week’s installment of [The Great Designer Search](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning), I got an idea.
 
-You see, what few people know is that each card has to audition to get into a set. The designers will hold open auditions and let whoever is interested try their hand at getting into the file. Because different creature types require different temperaments, the design team tends to divide up who gets what. I, for example, try to avoid interviewing zombies. (I’ve had some zombie issues in the past; click [here](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr61) to see what I’m talking about.)
+You see, what few people know is that each card has to audition to get into a set. The designers will hold open auditions and let whoever is interested try their hand at getting into the file. Because different creature types require different temperaments, the design team tends to divide up who gets what. I, for example, try to avoid interviewing zombies. (I’ve had some zombie issues in the past; click [here](/en/articles/makingmagic/2003/03-03-i-cc-dead-people) to see what I’m talking about.)
 
 As luck would have it, I was the guy who interviewed all the wizards for *Time Spiral*, both the normal set and the “timeshifted” cards. What follows are the transcripts of some actual interviews I had with the cards. We’ll start with the normal set:
 
@@ -308,7 +308,7 @@ Voidmage Prodigy
 **Me**: Look, um, [Voidmage Prodigy](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy), R&D feels bad. We kind of threw you under a bus in *Onslaught*. You see, [Patron Wizard](https://web.archive.org/web/20061030000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+Wizard) got us a little spooked, and we were worried that wizards was going to become this dominant, do-nothing-but-make-games-real-unfun tribe. So we dialed back. Way back. You were really the only good wizard card in the whole set. I mean in constructed. We put you in and gave you no support. So, R&D wants to make it up to you. We’re going to give you a second go. I mean, if you’re interested. I hope you are. Because you’re much better than the original environment let on. Is that okay with you? Are you willing to come back?  
 **VP**: On one condition.  
 **Me**: Anything. You name it.  
-**VP**: Use [the second picture](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb43).
+**VP**: Use [the second picture](/en/articles/latestdevelopments/2002/10-25-the-new-improved-kai).
 
 ### ![Shadow Guildmage](https://i.ormos.uk/13/84/1384425db91948af3120ab442d4b33ed06bb316072b4e16376ee35f3df117a07.jpg)
 
@@ -383,7 +383,7 @@ Ovinomancer
 **Me**: I’m calling your bluff. Go ahead. Sheep me. See, I didn’t… baa. Baa. Baa. Baa.  
 **(FOLLOW-UP NOTE: I got better.)**
 
-That’s all the time we have for today. I hope my little jaunt into wizard interviews was fun. I’d be happy to hear what you thought of it. If you want to see me interviewing people a little more aggressively, please check out [The Great Designer Search](https://web.archive.org/web/20061030000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode1). We are days away from seeing the results of the first design challenge.
+That’s all the time we have for today. I hope my little jaunt into wizard interviews was fun. I’d be happy to hear what you thought of it. If you want to see me interviewing people a little more aggressively, please check out [The Great Designer Search](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning). We are days away from seeing the results of the first design challenge.
 
 Join me next week when I open up class for the third time.
 

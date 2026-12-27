@@ -1221,7 +1221,7 @@ Interested in a sampling of some of the other decks sent in this week? Look no f
 
 The Tale of *Theros*
 
-The fated time is nearly upon us—in just two weeks, it's time to kick off *Theros* previews! You've been given your first taste with [*Duel Decks: Heroes vs. Monsters*](https://web.archive.org/web/20130819000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261), and now it's time to show off some of the big guns. 
+The fated time is nearly upon us—in just two weeks, it's time to kick off *Theros* previews! You've been given your first taste with [*Duel Decks: Heroes vs. Monsters*](/en/articles/feature/2013/08-19-heroes-vs-monsters), and now it's time to show off some of the big guns. 
 
 Since it's a brand-new set and a brand-new Standard, I won't be taking any submissions for that week, but trust me when I say you're definitely going to want to tune in regardless.
 

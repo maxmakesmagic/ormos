@@ -70,7 +70,7 @@ render_recovery: []
 ---
 ## Ben Friedman vs. Grgur Petric Maretic (Draft)
 
-[Robert Jurkovic vs. Denniz Rachid (Draft)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm3)
+[Robert Jurkovic vs. Denniz Rachid (Draft)](/en/events/2013/ptgtc13/round-3-the-minds-that-bind)
 
 When it comes to talking about *Gatecrash* Booster Draft, speed is one of the subjects that often comes up. With the aggressive Boros guild available to players, and given how quickly creatures with evolve can get out of control in one or two turns, it's no wonder players here at Pro Tour *Gatecrash* value fast hands, where players are able to make as much impact on the battlefield as they can early.
 

@@ -89,6 +89,6 @@ In the first round, Jensen found himself overwhelmed by the forces of Lars Dam a
 
 After the second round, Jensen had just lost again -- this time to Fujita -- and I found him bemoaning his luck. He said that he felt his deck was pretty mediocre but with a little luck he would be able to win with it. Instead he kept having either land-heavy or land-light draws -- drawing three land one game and 13 the next.
 
-Jensen managed a win his final match with his black-red deck, but still saw how drafting the same colors as your neighbors can cripple your chances. Parker and Cornelissen were both 2-0 heading into their feature match, from which Kamiel emerged victorious. Read more about their showdown in Gary Wise's [feature match article](https://web.archive.org/web/20040902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds04/fm9). Fujita and Mori each finished 1-2.
+Jensen managed a win his final match with his black-red deck, but still saw how drafting the same colors as your neighbors can cripple your chances. Parker and Cornelissen were both 2-0 heading into their feature match, from which Kamiel emerged victorious. Read more about their showdown in Gary Wise's [feature match article](/en/events/2004/worlds04/2004-world-championships-feature-match-20). Fujita and Mori each finished 1-2.
 
 The player who can do the most with the cards they end up with can make the difference between 3-0 and 0-3, and both Parker and Kamiel showed how a little creativity can go a long way in pro-level drafts.

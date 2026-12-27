@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 12
 ---
-To learn more about the MOCS finalists check out [their profiles](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/mocsprofiles) and Brian David-Marshall's [in-depth interviews with Bing Luke and Reid Duke](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/twtw/167).
+To learn more about the MOCS finalists check out [their profiles](/en/events/2011/worlds11/feature-magic-online-championship-profiles) and Brian David-Marshall's [in-depth interviews with Bing Luke and Reid Duke](/en/articles/theweekthatwas/2011/11-04-the-luke-and-duke-show).
 
 At the end of the Standard portion of Worlds, there were six undefeated players: Andrew "[Gainsay](https://web.archive.org/web/20111117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gainsay)" Cuneo, David "Goobafish" Caplan, Kyle Stoll, Conley Woods, Jun'ya "SEVERUS" Iyanaga, and Craig Wescoe. Of these six undefeated players, fully half of them (Cuneo, Caplan, and Iyanaga) are also competing in the *Magic Online* Championship, once again demonstrating that mastery of online *Magic* can (and often does) translate into very real success at the game's biggest stage.
 

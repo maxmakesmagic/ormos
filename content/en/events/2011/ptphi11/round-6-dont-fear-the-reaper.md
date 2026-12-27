@@ -68,11 +68,11 @@ archive_source:
   sha256: bffcd3ad75c059fcb686e51ecce100c71466064f71d0b746734b6fbb8264dffd
 render_recovery: []
 ---
-[Zvi Mowshowitz vs. Chris Pikula](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm5)
+[Zvi Mowshowitz vs. Chris Pikula](/en/events/2011/ptphi11/round-5-uuuuuuuugh)
 
 ## Jeremy Neeman vs. Sebastian Thaler (Draft)
 
-[Owen Turtenwald vs. David Williams](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm7)
+[Owen Turtenwald vs. David Williams](/en/events/2011/ptphi11/round-7-the-plan)
 
 2006 Rookie of the Year Sebastian Thaler and Pro Tour San Juan Top 8 competitor Jeremy Neeman both sat at 5-0 on the backs of their Modern Constructed performances heading into the first of three rounds of ***Magic*** *2012* booster draft. Which of these two players would continue his winning ways?
 

@@ -52,11 +52,11 @@ archive_source:
   sha256: 0d7785430db49cfff71c275ab5b1629f74122a41301d0cf94574934b68b35dd0
 render_recovery: []
 ---
-[Shaun McLaren vs. Tim Rivera](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf3)
+[Shaun McLaren vs. Tim Rivera](/en/events/2014/ptbng14/quarterfinals-portent-of-betrayal)
 
 ## Patrick Dickmann (U/R/G Twin) vs. Christian Seibold (Affinity)
 
-[Anssi Alkio vs. Jacob Wilson](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/sf1)
+[Anssi Alkio vs. Jacob Wilson](/en/events/2014/ptbng14/semifinals-the-perfect-crime)
 
 Right now, before the match even starts, Christian Seibold must be pretty happy with Patrick Dickmann.
 

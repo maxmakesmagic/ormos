@@ -216,7 +216,7 @@ Still want to try again? You'll get less content, but you can still ...
 
 How We Mulligan
 
-I am often asked practical questions about life inside **Magic** Ramp;D. How do we proxy cards? How do we build packs for drafting? How quickly can cards change? Every once in a while, I also get asked how we handle mulligans. Because it's Opening Hand Week, I get to answer that one today! Best of all, I get to correct Mark Rosewater's [statements](https://web.archive.org/web/20100820000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/mm/104) earlier in the week! Well, I get to go into more detail, at least.
+I am often asked practical questions about life inside **Magic** Ramp;D. How do we proxy cards? How do we build packs for drafting? How quickly can cards change? Every once in a while, I also get asked how we handle mulligans. Because it's Opening Hand Week, I get to answer that one today! Best of all, I get to correct Mark Rosewater's [statements](/en/articles/makingmagic/2010/08-16-gimme-a-hand) earlier in the week! Well, I get to go into more detail, at least.
 
 ![](http://media.wizards.com/images/magic/daily/ld/ld104_Leyline_of_Anticipation.jpg)  
 

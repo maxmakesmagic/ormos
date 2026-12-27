@@ -60,11 +60,11 @@ archive_source:
   sha256: f3581ba9effe4f62f9561d9ada9e04ab7de162b37fc381d488810c2cd624dcb4
 render_recovery: []
 ---
-[Willy Edel vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm2) 
+[Willy Edel vs. Shahar Shenhar (Draft)](/en/events/2013/wc13/round-2-thunderclouds-over-the-battlefield) 
 
 ## Eric Froehlich vs. Josh Utter-Leyton (Draft)
 
-[Eric Froehlich (Jund) vs. Stanislav Cifka (Blue-White-Red Flash)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm4)
+[Eric Froehlich (Jund) vs. Stanislav Cifka (Blue-White-Red Flash)](/en/events/2013/wc13/round-4-flash-back-flash-by)
 
 * * *
 

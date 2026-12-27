@@ -44,7 +44,7 @@ archive_source:
   sha256: c8c7a29e413920c7f3621dedf2f71b304ac987a3df2914872b3e30f5978799d6
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 Pro Tour-Honolulu offered the perfect voting venue for the 2006 Players' Pick. With 410 players in attendance -- the largest individual Pro Tour ever -- a wide range of opinions was sure to be present.
 

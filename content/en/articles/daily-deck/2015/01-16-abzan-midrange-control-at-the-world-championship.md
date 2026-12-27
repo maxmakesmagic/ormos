@@ -81,7 +81,7 @@ For example, [Wingmate Roc](https://web.archive.org/web/20150116000000/http://ga
 
 The mana base also reflects this with additional scry lands over [Sandsteppe Citadel](https://web.archive.org/web/20150116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandsteppe+Citadel). The title "midrange" seems incorrect since card quantity is valued over early mana.
 
-This deck reminds me of Jund Control [two seasons ago](https://web.archive.org/web/20150116000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/pr/218).
+This deck reminds me of Jund Control [two seasons ago](/en/articles/perilous-research/2012/10-25-return-to-standard).
 
 Change [Farseek](https://web.archive.org/web/20150116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) to [Sylvan Caryatid](https://web.archive.org/web/20150116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid), [Huntmaster of the Fells](https://web.archive.org/web/20150116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Huntmaster+of+the+Fells) to [Siege Rhino](https://web.archive.org/web/20150116000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino) and you might see what I mean.
 

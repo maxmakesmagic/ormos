@@ -83,8 +83,8 @@ render_recovery: []
 
 **Further Information**
 
-*   [Announcing *Avacyn Restored*](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/864)
-*   [Open the Helvault!](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/933) (Prerelease Information)
+*   [Announcing *Avacyn Restored*](/en/articles/arcana/2011/12-15-announcing-avacyn-restored)
+*   [Open the Helvault!](/en/articles/arcana/2012/03-21-open-the-helvault) (Prerelease Information)
 
 ![](https://i.ormos.uk/13/4a/134ae96c27a673c50ccadbfe2b37b4d6af0d5121db46d11eaa616bf9d08b17b6.jpg)
 

@@ -97,7 +97,7 @@ render_recovery:
 ---
 Today's deck is a nightmare. Or rather, it can make plenty of nightmares. Or rather... well, we'll get there in a second. You'll see. 
 
-Taking a week off of Standard thanks to [the Pro Tour](https://web.archive.org/web/20131015000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) providing plenty of innovations of its own, this week's submissions were for Modern—and, more specifically, Modern with a featured card from *Theros*! Several interesting decks were sent in: an Elemental tribal deck featuring [Master of Waves](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), Ordeals with graft creatures, Enchantress, and plenty more. (Don't miss the honorable mentions at the end of this article to see several of them!) 
+Taking a week off of Standard thanks to [the Pro Tour](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) providing plenty of innovations of its own, this week's submissions were for Modern—and, more specifically, Modern with a featured card from *Theros*! Several interesting decks were sent in: an Elemental tribal deck featuring [Master of Waves](https://web.archive.org/web/20131015000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Waves), Ordeals with graft creatures, Enchantress, and plenty more. (Don't miss the honorable mentions at the end of this article to see several of them!) 
 
 But out of them all, the deck we're going to feature today comes from Travis McFarlane. It features many cards that are near and dear to my heart in Modern, and a new favorite from *Theros* that's already winning people over. Let's take a look! 
 

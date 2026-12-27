@@ -129,7 +129,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Day 1](https://web.archive.org/web/20110604000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpsin11/day1Countries):
+    [Day 1](/en/events/2011/gpsin11/grand-prix-singapore-2011-day-1-country-breakdown):
 
     Country Breakdown
 

@@ -52,7 +52,7 @@ archive_source:
   sha256: 7664d086507236b0fcd80f5a59d85ec44c3afaf9ae0ed53a6bf7edb46cd1c72f
 render_recovery: []
 ---
-If you haven't read [Part I](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode5), I strongly urge you to take a peek. It shows this week's challenge as well as the submissions of our seven remaining candidates. (Note that the submissions will be repeated here for reference purposes but if you read Part I you can skip over them and go right to the judges' comments, in which case this article will be much shorter for you than it looks on the page.)
+If you haven't read [Part I](/en/articles/greatdesignersearch/2006/11-30-the-great-designer-search-episode-5-once-more-with-feeling-part-i), I strongly urge you to take a peek. It shows this week's challenge as well as the submissions of our seven remaining candidates. (Note that the submissions will be repeated here for reference purposes but if you read Part I you can skip over them and go right to the judges' comments, in which case this article will be much shorter for you than it looks on the page.)
 
 As normal, our judges for today will be Aaron Forsythe (in red), Devin Low (in blue), Gleemax (in lovely plum) and myself (in green). After the comments, we will eliminate two applicants.
 

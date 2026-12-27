@@ -62,7 +62,7 @@ render_recovery: []
 ---
 ## Gabriel Nassif (Rakdos) vs. Martin Jůza (Boros)
 
-[Ben Stark (Boros Blitz) vs. Gaudenis Vidugiris (Bant Control)](https://web.archive.org/web/20130517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm4)
+[Ben Stark (Boros Blitz) vs. Gaudenis Vidugiris (Bant Control)](/en/events/2013/ptdgm13/round-4-three-games)
 
 * * *
 

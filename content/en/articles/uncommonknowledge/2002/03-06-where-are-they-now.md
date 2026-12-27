@@ -100,7 +100,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ![Pit Scorpion](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pit+Scorpion)
 
-**What:** You can read more about poison [here](https://web.archive.org/web/20020306000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/bb5). Poison introduced alternate win conditions to **Magic**.  
+**What:** You can read more about poison [here](/en/articles/uncommonknowledge/2002/01-30-win-lose-or-draw). Poison introduced alternate win conditions to **Magic**.  
 **Why:** Before poison, you could only win the game by damage or decking. Poison opened the door to having other conditions to emerge the victor from a match.  
 **Where:** Poison itself is not used anymore, but in the past two blocks R&D has gone bonkers producing multiple alternate win condition cards. [Mortal Combat](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat), from *Torment*, is the latest incarnation. I would expect to see many more alternate win condition cards in future sets, all the legacy of poison.
 
@@ -116,7 +116,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ![Adventurers' Guildhouse](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adventurers%27+Guildhouse)
 
-**What:** Don’t even ask me to explain. As if banding wasn’t a rules headache enough, *Legends* introduced the "bands with others" mechanic. Seriously, I’m not touching this one. If you're *that* interested, go read [Mark Gottlieb's article](https://web.archive.org/web/20020306000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/21).  
+**What:** Don’t even ask me to explain. As if banding wasn’t a rules headache enough, *Legends* introduced the "bands with others" mechanic. Seriously, I’m not touching this one. If you're *that* interested, go read [Mark Gottlieb's article](/en/articles/feature/2002/03-06-absurd-or-ridiculous-you-decide).  
 **Why:** It wasn’t important, and it never showed up again.  
 **Where:** It might have been interesting to see this mechanic be reintroduced with *Mercadian Masques* with Rebels. White was always the banding color, and having a group of Rebels aiding only each other (banding with other Rebels) might have been interesting. On the other hand, banding itself has fallen to the wayside for the time being, so it was even more unlikely that bands with others would take its place.
 
@@ -183,7 +183,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 ![Arena of the Ancients](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arena+of+the+Ancients)
 
 **What:** With every move there must be a countermove, and *Legends* didn’t just introduce legendary cards without giving a way to hose them. [Arena of the Ancients](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arena+of+the+Ancients) taps down all your legendary creatures pretty much forever, while [Willow Satyr](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willow+Satyr) allows you to steal them to your side. [Livonya Silone](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Livonya+Silone) could landwalk across any of the legendary lands in the set.  
-**Why:** Hosers are a part of **Magic**. Randy discussed the acceptable power level of hosers [here](https://web.archive.org/web/20020306000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb8). Even though, sometimes it’s fun to just smash in a card type which has been giving you problems in one fell swoop.  
+**Why:** Hosers are a part of **Magic**. Randy discussed the acceptable power level of hosers [here](/en/articles/latestdevelopments/2002/02-22-adjusting-the-nozzle). Even though, sometimes it’s fun to just smash in a card type which has been giving you problems in one fell swoop.  
 **Where:** *Invasion* gave **Magic** players a couple of new legendary hosers, with [Empress Galina](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empress+Galina) (a direct improvement on the Satyr), and [Tsabo Tavoc](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tsabo+Tavoc) (the first protection from legends card).
 
 ### Haste
@@ -214,7 +214,7 @@ For each category, I’ll pose three questions: What, Why, Where?
 
 ![Psychic Purge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychic+Purge)
 
-**What:** You can read more about them [here](https://web.archive.org/web/20020306000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/bb4), but in a nutshell, [Psychic Purge](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Purge) nailed an opponent for playing discard spells. Previous discard hosers had been passive (such as [Library of Leng](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Leng)), but [Psychic Purge](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Purge) allowed you to really make your opponent pay for playing discard.  
+**What:** You can read more about them [here](/en/articles/uncommonknowledge/2002/01-23-hymns-and-lizards), but in a nutshell, [Psychic Purge](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Purge) nailed an opponent for playing discard spells. Previous discard hosers had been passive (such as [Library of Leng](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Leng)), but [Psychic Purge](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Purge) allowed you to really make your opponent pay for playing discard.  
 **Why:** Suddenly, discard became dangerous. With [Library of Leng](https://web.archive.org/web/20020306000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Library+of+Leng), you still made your opponent lose cards out of his hand (gaining card advantage), even if he decided which cards he'd see again in the future. With the Purge, it became downright deadly to risk stripping an entire hand.  
 **Where:** Currently, [Basking Rootwalla](https://web.archive.org/web/20020306000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Basking%2BRootwalla) combines several elements of different mechanics, the most important of which comes from discard hosers.
 

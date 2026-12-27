@@ -82,7 +82,7 @@ Remember that the purchaser of this account will be considered the account's own
 
 Once you've entered the payment information, double check it for accuracy, then proceed to step four.
 
-To proceed, you must read and accept to Terms and Conditions.  Be sure to take a moment to familiarize yourself with the [Code of Conduct](https://web.archive.org/web/20131208000000/http://archive.wizards.com/default.asp?x=magic/magiconline/coc) as well.
+To proceed, you must read and accept to Terms and Conditions.  Be sure to take a moment to familiarize yourself with the [Code of Conduct](/en/articles/magiconline/2003/12-15-magic-the-gathering-online) as well.
 
 ![Terms and Conditions](http://custserv.wizards.com/images/OST/mtgo/WebNACS/terms.png)
 

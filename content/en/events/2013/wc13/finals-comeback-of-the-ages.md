@@ -60,7 +60,7 @@ archive_source:
   sha256: 6aa2e73fda016843dc19d3525090c6099c085699a423439766bd87ceefe6262d
 render_recovery: []
 ---
-[Reid Duke (Hexproof) vs. Josh Utter-Leyton (Redless Jund)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/sf2) 
+[Reid Duke (Hexproof) vs. Josh Utter-Leyton (Redless Jund)](/en/events/2013/wc13/semifinals-daybreak-dreams) 
 
 ## Reid Duke (Hexproof) vs. Shahar Shenhar (Blue-White-Red Control)
 

@@ -138,7 +138,7 @@ My favs of *Mirrodin Besieged*:
   
 
 **6\. [Contested War Zone](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)**  
- A chaotic delight, this wacky non-basic switches sides and pumps teams with gusto. It also enables [one of the most ridiculous decks](https://web.archive.org/web/20111208000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/ftl/132) I've ever made.
+ A chaotic delight, this wacky non-basic switches sides and pumps teams with gusto. It also enables [one of the most ridiculous decks](/en/articles/from-the-lab/2011/03-03-no-contest) I've ever made.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contested+War+Zone)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Contested+War+Zone)
 
@@ -173,7 +173,7 @@ My favs of *Mirrodin Besieged*:
   
 
 **1\. [Knowledge Pool](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool)**  
- The most insane, game-warping card ever printed. I was given this card to [preview](https://web.archive.org/web/20111208000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/ftl/126) and actually rolled around my room laughing for a couple minutes upon reading it.
+ The most insane, game-warping card ever printed. I was given this card to [preview](/en/articles/from-the-lab/2011/01-20-the-ultimate-think-tank) and actually rolled around my room laughing for a couple minutes upon reading it.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knowledge+Pool)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool)
 
@@ -185,7 +185,7 @@ My favs of *Mirrodin Besieged*:
 My favs of *New Phyrexia*:
 
 **10\. [Batterskull](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)**  
- I wanted to get one living weapon card on these lists, since it's a cool mechanic. [Batterskull](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) is capable of both beating face and producing infinite mana. What? Seriously: [I did it](https://web.archive.org/web/20111208000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/143).
+ I wanted to get one living weapon card on these lists, since it's a cool mechanic. [Batterskull](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull) is capable of both beating face and producing infinite mana. What? Seriously: [I did it](/en/articles/from-the-lab/2011/05-19-good-times-with-weapons).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Batterskull)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Batterskull)
 
@@ -248,7 +248,7 @@ My favs of *New Phyrexia*:
   
 
 **1\. [Birthing Pod](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)**  
- This nugget blasts open the gates of eccentric deckbuilding by forcing players to pay attention to converted mana cost, one of my favorite aspects of **Magic** cards. [Birthing Pod](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) enables really ridiculous decks to exist, like [Nate Hannon's](https://web.archive.org/web/20111208000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/144) from a while back (probably my favorite reader deck of the year).
+ This nugget blasts open the gates of eccentric deckbuilding by forcing players to pay attention to converted mana cost, one of my favorite aspects of **Magic** cards. [Birthing Pod](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) enables really ridiculous decks to exist, like [Nate Hannon's](/en/articles/from-the-lab/2011/05-26-mana-mania) from a while back (probably my favorite reader deck of the year).
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birthing+Pod)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod)
 
@@ -619,7 +619,7 @@ Here's Darth Parallax's explanation:
   
 
 **1\. [Sundial of the Infinite](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite)**  
- As you may have inferred by now, I love weird cards. [Sundial of the Infinite](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite) qualifies, and is another of those soul-speaking cards. I [ruminated](https://web.archive.org/web/20111208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/149) on the infinity of time and other Big Ideas for a while upon reading this little trinket.
+ As you may have inferred by now, I love weird cards. [Sundial of the Infinite](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite) qualifies, and is another of those soul-speaking cards. I [ruminated](/en/articles/from-the-lab/2011/06-30-infinite-appetite) on the infinity of time and other Big Ideas for a while upon reading this little trinket.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundial+of+the+Infinite)](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundial+of+the+Infinite)
 
@@ -671,7 +671,7 @@ The trumpeted recent shift in design ideology led directly to *Innistrad*, the s
   
 
 **4\. [Garruk Relentless](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Garruk+Relentless)**  
- I offered my Garruk blurb [last week](https://web.archive.org/web/20111208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ftl/171). A quick recap: this card is nucking futs.
+ I offered my Garruk blurb [last week](/en/articles/from-the-lab/2011/12-01-two-faced-tricks). A quick recap: this card is nucking futs.
 
 **3\. [Mindshrieker](https://web.archive.org/web/20111208000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindshrieker)**  
  This multifaceted Spirit Bird can rip libraries and life totals to shreds, and hinges on converted mana costs, equaling a card that I love.

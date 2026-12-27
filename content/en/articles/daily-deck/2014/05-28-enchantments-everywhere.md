@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-For most players at the Pro Tour, a very important goal is reaching the Top 25. Finishing in the Top 25 gives you an invitation to the next Pro Tour and a good shot at reaching the Silver, Gold, or Platinum levels in the Pro Players Club. At [Pro Tour *Journey into Nyx*](https://web.archive.org/web/20140528000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptjou14/welcome), Franck Dubus finished in 17th place, giving him an invitation to Pro Tour **Magic** 2015 later this year.
+For most players at the Pro Tour, a very important goal is reaching the Top 25. Finishing in the Top 25 gives you an invitation to the next Pro Tour and a good shot at reaching the Silver, Gold, or Platinum levels in the Pro Players Club. At [Pro Tour *Journey into Nyx*](/en/events/2014/ptjou14/chapins-journey-takes-him-to-pro-tour-title), Franck Dubus finished in 17th place, giving him an invitation to Pro Tour **Magic** 2015 later this year.
 
 ![Doomwake Giant](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Doomwake%20Giant&options=)Franck's deck of choice takes advantage of one of the new mechanics in *Journey into Nyx*: constellation. Constellation is the type of mechanic that rewards a deck builder for playing more enchantments. Fortunately, there are many enchantments in *Theros* Block!
 

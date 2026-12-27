@@ -186,7 +186,7 @@ As we mentioned at the beginning of this article, we're already starting to get 
 
 ![](https://i.ormos.uk/47/50/47503773089212f0f3dae223b3c442386b285e895436082b0b490744dfd80fbf.jpg)
 
-Keep watching here at **magicthegathering.com**, where we'll continue to reveal the final versions as they come in on [Magic Arcana](https://web.archive.org/web/20060823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicArcana), as well as new inside information on the set as we get closer to its release. In the meantime, our *Time Spiral* previews are just getting kicked up if you've got that new set buzz. Don't miss [today's arcana](https://web.archive.org/web/20060823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1148) if somehow haven't heard about it yet, and make sure to check back next week when the Orb of Insight and *Time Spiral* minisite make their debut!
+Keep watching here at **magicthegathering.com**, where we'll continue to reveal the final versions as they come in on [Magic Arcana](https://web.archive.org/web/20060823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/columnarchive&column=MagicArcana), as well as new inside information on the set as we get closer to its release. In the meantime, our *Time Spiral* previews are just getting kicked up if you've got that new set buzz. Don't miss [today's arcana](/en/articles/arcana/2006/08-23-a-special-time-spiral-preview) if somehow haven't heard about it yet, and make sure to check back next week when the Orb of Insight and *Time Spiral* minisite make their debut!
 
 Thanks again!
 

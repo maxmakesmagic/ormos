@@ -51,10 +51,10 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-*You can follow this [draft pick-by-pick](https://web.archive.org/web/20030807000000/http://archive.wizards.com/default.asp?x=sideboard/worlds03/dr1picks). Be sure to check out three feature matches involving the players from this pod as well.*
+*You can follow this [draft pick-by-pick](/en/events/2003/worlds03/draft-1-table-5-picks). Be sure to check out three feature matches involving the players from this pod as well.*
 
-*   [**Round 7**](https://web.archive.org/web/20030807000000/http://archive.wizards.com/default.asp?x=sideboard/worlds03/fm7a): Steven Wolfman vs. Brian Kibler
-*   [**Round 8**](https://web.archive.org/web/20030807000000/http://archive.wizards.com/default.asp?x=sideboard/worlds03/fm8a): William Jensen vs. Wolfgang Eder
+*   [**Round 7**](/en/events/2003/worlds03/round-7-steven-wolfman-vs-brian-kibler): Steven Wolfman vs. Brian Kibler
+*   [**Round 8**](/en/events/2003/worlds03/round-8-william-jensen-vs-wolfgang-eder): William Jensen vs. Wolfgang Eder
 
 ![](https://i.ormos.uk/f7/dd/f7ddfdf9e909a7f5aecdc4b75fb042b8d814d6521787b021448f035509ce864d.jpg)
 

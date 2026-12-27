@@ -123,7 +123,7 @@ I used to *hate* Sealed. Really, truly, I found it a frustrating exercise in the
 
   
 
-Then, something changed. While I'm still not the biggest fan of it, I began to actually look forward to the few times I'd play Sealed. I even [proposed and jumped into a Sealed league](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/68) (which, incidentally, is happening again for my local game store this year). I love playing **Magic** and while saying "I love Sealed." is probably a *little* bit of a white lie, the fact is my experience evolved from one of revulsion to enjoyment.
+Then, something changed. While I'm still not the biggest fan of it, I began to actually look forward to the few times I'd play Sealed. I even [proposed and jumped into a Sealed league](/en/articles/seriousfun/2009/12-08-sealed-for-full-flavor) (which, incidentally, is happening again for my local game store this year). I love playing **Magic** and while saying "I love Sealed." is probably a *little* bit of a white lie, the fact is my experience evolved from one of revulsion to enjoyment.
 
 Perhaps not a favorite stand-by or always (or ever) at the top of my picks list, but certainly something I've come to get into and will join when prompted. Like the time I was bargained into ***Magic** 2011* Two-Headed Giant Sealed with a local player Don.
 
@@ -169,7 +169,7 @@ Don't Force Your Opponents to Kill
 
 Nobody likes being the first one out of a game, especially when it looks like said game may be continuing on for quite a bit longer. Some of us actively *avoid* knocking other players out right away, if only because we like being the nice player who, you know, *doesn't knock you out of games*.
 
-Kelly covered a lot of the [ideas](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/51) behind when, or even if, to knock someone out of the game shortly before I took over. I'll let that speak for the balance between bringing bazookas and bubbles to a firefight.
+Kelly covered a lot of the [ideas](/en/articles/seriousfun/2009/08-11-aiming-the-cannon) behind when, or even if, to knock someone out of the game shortly before I took over. I'll let that speak for the balance between bringing bazookas and bubbles to a firefight.
 
 All Fun Is Perception
 
@@ -181,13 +181,13 @@ If that sounds exciting, *great*! However, I can guarantee that some of the othe
 
 And if you're dropping Dragons thusly you're probably more than aware of how you can use them to win games.
 
-What you find fun is so subjective that it can only be best defined as a personal preference (see, not one, but two of the topics above). But this doesn't mean you can't have your cake and eat it too. [I talked about](https://web.archive.org/web/20101123000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/94) how cards and interactions can be perceived and changing both your own perception, and understanding that it can be shaped in other ways will go a long way in keeping games fun for others—even if you like big, splashy, powerful things.
+What you find fun is so subjective that it can only be best defined as a personal preference (see, not one, but two of the topics above). But this doesn't mean you can't have your cake and eat it too. [I talked about](/en/articles/seriousfun/2010/06-08-the-big-bad-wolf) how cards and interactions can be perceived and changing both your own perception, and understanding that it can be shaped in other ways will go a long way in keeping games fun for others—even if you like big, splashy, powerful things.
 
 Magic **Should Always Be Fun**
 
 While the power of perception will keep everything in **Magic** from becoming an Internet meme of captions like "ZOMG! THIS IS SO FUN!" the idea that much of **Magic** being slung between friends *is* something fun makes this principle easy to understand.
 
-There is [so much out there](https://web.archive.org/web/20101123000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/83) to play and so many things to try that finding the fun is merely a matter of time and trial, with some errors along the way too.
+There is [so much out there](/en/articles/seriousfun/2010/03-23-the-greatest-game-yet-to-be-played) to play and so many things to try that finding the fun is merely a matter of time and trial, with some errors along the way too.
 
 [![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strategy%2C+Schmategy)](https://web.archive.org/web/20101123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strategy%2C+Schmategy)
 

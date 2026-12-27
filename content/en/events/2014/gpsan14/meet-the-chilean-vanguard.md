@@ -56,7 +56,7 @@ National pride runs hot in South America, and it is no different in professional
 
 # The Big Two
 
-Felipe Tapia Becerra's incredible performance in 2013 earned him the [Rookie of the Year](https://web.archive.org/web/20141101000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptdgm13/rookie_of_the_year) title, and made him the poster boy for Chilean professional *Magic*. In addition to his remarkable Top 16 at Pro Tour *Gatecrash* in Montreal, Becerra put up a semifinals appearance at Grand Prix Quebec City and fell just short of taking the trophy in the finals of GP Warsaw. Despite big finishes on two continents, Becerra has yet to find glory on South America. There'd be no better place for it than on home soil.
+Felipe Tapia Becerra's incredible performance in 2013 earned him the [Rookie of the Year](/en/events/2013/ptdgm13/2013-rookie-of-the-year-felipe-tapia-becerra) title, and made him the poster boy for Chilean professional *Magic*. In addition to his remarkable Top 16 at Pro Tour *Gatecrash* in Montreal, Becerra put up a semifinals appearance at Grand Prix Quebec City and fell just short of taking the trophy in the finals of GP Warsaw. Despite big finishes on two continents, Becerra has yet to find glory on South America. There'd be no better place for it than on home soil.
 
 ![](http://media.wizards.com/2014/events/gpsan14/Felipe-Tapia-Becerra.jpg)
 

@@ -73,7 +73,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Two weeks ago I did a [mailbag column](https://web.archive.org/web/20100726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/99) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
+Two weeks ago I did a [mailbag column](/en/articles/makingmagic/2010/07-12-know-how-part-1) where I answered questions all beginning with the word "how." Today is the second part of the article. Less recap, more questions:
 
 > ![](https://i.ormos.uk/9b/57/9b576ba47bfa0ab0c9868ce5183a5b19a841f1e6d3239a1804ecfabfd4522d39.jpg)
 >
@@ -105,7 +105,7 @@ Because of all of our parallel processing, it is quite common for me to be on th
 >
 > [Piplodocus\_](http://twitter.com/Piplodocus) @[maro254](http://twitter.com/maro254) How ... do you sleep? Joke, joke! How do you determine what needs to be a Sorcery and what can be an Instant?
 
-How do I sleep? Like a baby: I wake myself up every three or four hours crying. Here's my rule for determining whether something should be an instant or sorcery. I ask myself, "Can it be a sorcery?" If the answer's yes, I make it a sorcery. (For more info on this, feel free to look at my columns on [instants](https://web.archive.org/web/20100726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr77) and [sorceries](https://web.archive.org/web/20100726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr120).)
+How do I sleep? Like a baby: I wake myself up every three or four hours crying. Here's my rule for determining whether something should be an instant or sorcery. I ask myself, "Can it be a sorcery?" If the answer's yes, I make it a sorcery. (For more info on this, feel free to look at my columns on [instants](/en/articles/makingmagic/2003/06-23-instant-winners) and [sorceries](/en/articles/makingmagic/2004/04-19-slow-and-steady).)
 
 > ![](https://i.ormos.uk/3f/06/3f0687e93738762014bff90ecabb946db8bb35946b9c33b5bb6585f013197558.jpg)
 >
@@ -207,13 +207,13 @@ Keeping in theme for this column series, there are various ways to design **Magi
 >
 > [davesedich](http://twitter.com/davesedich) @[maro254](http://twitter.com/maro254) How does design decide when it's okay to allow the color pie to bleed?
 
-During *PlanarChaos* previews, [I explained](https://web.archive.org/web/20100726000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr261) the idea that the color pie has three parts: the core, the mantle and the crust. The core is the day-to-day **Magic** color pie. It is what most players know as the color pie. The mantle is where we normally color bleed. This is the area where the colors don't normally go but the bleed makes sense. The crust is the area that one could philosophically go but that moves away from decisions of the past. Card drawing could be green as part of green's growth philosophy but it was assigned to blue as part of blue's love of knowledge. We normally allow ourselves to bleed to the mantle when the bleed makes sense in the theme of the set. For example, *Odyssey* did a graveyard set and we let everyone have access to graveyard mechanics even though only green and black (and a little white) get them in the core. We tend to go to the crust very infrequently. *Planar Chaos* was odd in that we went there numerous times.
+During *PlanarChaos* previews, [I explained](/en/articles/makingmagic/2007/01-08-chaos-theory) the idea that the color pie has three parts: the core, the mantle and the crust. The core is the day-to-day **Magic** color pie. It is what most players know as the color pie. The mantle is where we normally color bleed. This is the area where the colors don't normally go but the bleed makes sense. The crust is the area that one could philosophically go but that moves away from decisions of the past. Card drawing could be green as part of green's growth philosophy but it was assigned to blue as part of blue's love of knowledge. We normally allow ourselves to bleed to the mantle when the bleed makes sense in the theme of the set. For example, *Odyssey* did a graveyard set and we let everyone have access to graveyard mechanics even though only green and black (and a little white) get them in the core. We tend to go to the crust very infrequently. *Planar Chaos* was odd in that we went there numerous times.
 
 > ![](https://i.ormos.uk/06/5e/065ead4c667579e59745b70061ad0de48bdec39180a874338ef6f0bd85122cd5.jpg)
 >
 > [MarshallLRcast](http://twitter.com/MarshallLRcast) @[maro254](http://twitter.com/maro254) How do you decide what % of cards are designed for what % of psychographic? E.g., Does Timmy get the most, and Vorthos the least?
 
-Well, Vorthos and Melvin aren't included in the [psychographics](https://web.archive.org/web/20100726000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr220b). (I explain it all in [this article](https://web.archive.org/web/20100726000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/mr278).) With that off of my chest, the answer to your question is that it's a feel thing. We don't set out early on to make Timmy cards or Johnny cards, we just make cards to fill whatever thing we're working on. Then, in the later part of design, when we're examining what's missing, that's when we start to see if some psychographic isn't having its needs met. That's when we start designing cards specifically for Timmy or Johnny or Spike.
+Well, Vorthos and Melvin aren't included in the [psychographics](/en/articles/makingmagic/2006/03-20-timmy-johnny-and-spike-revisited-4). (I explain it all in [this article](/en/articles/makingmagic/2007/05-07-melvin-and-vorthos).) With that off of my chest, the answer to your question is that it's a feel thing. We don't set out early on to make Timmy cards or Johnny cards, we just make cards to fill whatever thing we're working on. Then, in the later part of design, when we're examining what's missing, that's when we start to see if some psychographic isn't having its needs met. That's when we start designing cards specifically for Timmy or Johnny or Spike.
 
 ![](https://i.ormos.uk/53/41/53418993178135a562d721c51b675555ef21d3afbec2b71a981760e6285f7264.jpg)
 

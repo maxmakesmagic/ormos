@@ -68,7 +68,7 @@ archive_source:
   sha256: 30ffbe04338255dd34bfbcd156c8d612f3fc1839b687bed1bfe6da154e77d28a
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 This may be one of the toughest ballots voters face in this year’s Invitational. Asia/Pacific players dominated the headlines here at magicthegathering.com, from the opening gun in Columbus to the photo finish in Japan. Player of the Year Kenji Tsumura, 2005 Invitational Champion Terry Soh, and World Champion Katsuhiro Mori already have their tickets punched for this year’s competition but that does little to alleviate the pressure on this year’s ballot, which features five Level 5 mages, two Level 6s, a six-time National team member, an historic **Magic**-al figure, and an inspiring hometown hero ...
 

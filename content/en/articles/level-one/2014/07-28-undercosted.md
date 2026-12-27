@@ -68,7 +68,7 @@ archive_source:
   sha256: b3ac79ee6bcca05697c02c2942da038e80d9876cd7b7529536751f086aeb7024
 render_recovery: []
 ---
-One of the most important tools that a deck designer can acquire is the identification and evaluation of undercosted cards. Many of *Magic*'s most powerful and most memorable decks have relied on undercosted threat, answer, and support cards. Many cards that seemed silly or scrubby on first glance later graduated to dominating *Magic* formats due to being undercosted; some required a little help, some flew in the face of [card advantage](https://web.archive.org/web/20140728000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/lo/286), some were simply not obvious.
+One of the most important tools that a deck designer can acquire is the identification and evaluation of undercosted cards. Many of *Magic*'s most powerful and most memorable decks have relied on undercosted threat, answer, and support cards. Many cards that seemed silly or scrubby on first glance later graduated to dominating *Magic* formats due to being undercosted; some required a little help, some flew in the face of [card advantage](/en/articles/makingmagic/2014/02-10-card-advantage), some were simply not obvious.
 
 ![](http://media.wizards.com/images/magic/daily/lo/2014/lo20140728_sleepers.jpg) *[Necropotence](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), [Natural Order](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Order), [Tarmogoyf](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), [Delver of Secrets](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delver+of+Secrets)* 
 
@@ -140,7 +140,7 @@ Anything that either gives you a better effect for the same cost or costs less f
 
 *[Burst Lightning](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burst+Lightning) gives you more flexibility than [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), while being able to do everything [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) can do.*
 
-MichaelJ! Aren't these cards just [strictly superior](https://web.archive.org/web/20140728000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/289)to [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)?
+MichaelJ! Aren't these cards just [strictly superior](/en/articles/level-one/2014/03-03-strictly-superior)to [Shock](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock)?
 
 Why, yes they are!
 

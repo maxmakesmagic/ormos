@@ -186,7 +186,7 @@ In an older version of Bant Charm, it would give the controller of the creature 
 
 We are always looking for fun ways for **Magic** cards to interact. With a cycle of five charms in *Shards of Alara*, we wanted to make fun game interactions. The ability to counter the other shards' charms with Bant Charm was too good of an opportunity to pass up.
 
-For the charms in *Shards of Alara*, we looked for abilities that would complement the individual shard. Bant's keyword mechanic is [exalted](https://web.archive.org/web/20080919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/3). Since it isn't always possible to make the cycle of five charms complement each shard specifically, we wanted to make sure that at minimum, each shard's charm wouldn't go against what the shard was trying to do.
+For the charms in *Shards of Alara*, we looked for abilities that would complement the individual shard. Bant's keyword mechanic is [exalted](/en/articles/makingmagic/2008/09-08-between-a-rock-and-a-shard-place). Since it isn't always possible to make the cycle of five charms complement each shard specifically, we wanted to make sure that at minimum, each shard's charm wouldn't go against what the shard was trying to do.
 
 For instance, exalted encourages the Bant mage to attack with exactly one creature. So a bad charm ability to do would be, "Each attacking creature you control gets +2/+0 until end of the turn." The blue ability synergizes with exalted, in that you will often be able to protect your single attacking creature from a combat trick that would otherwise waste your entire attack phase.
 

@@ -60,11 +60,11 @@ archive_source:
   sha256: b26a8bb863dfd5ba47ec4e20a9311efc583d21cf5170a6413bf264c4d2d48ee4
 render_recovery: []
 ---
-[Brian Kibler (Domri Gruul) vs. David Ochoa (Jund)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm5) 
+[Brian Kibler (Domri Gruul) vs. David Ochoa (Jund)](/en/events/2013/wc13/round-5-hellriding-the-waves) 
 
 ## Shahar Shenhar (Blue-White-Red Flash) vs. Yuuya Watanabe (Blue-White-Red Flash)
 
-[Willy Edel vs. Ben Stark (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm7)
+[Willy Edel vs. Ben Stark (Draft)](/en/events/2013/wc13/round-7-wars-and-raids)
 
 * * *
 

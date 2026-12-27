@@ -85,7 +85,7 @@ This week, we are looking at five more uncommons from [*Magic 2015*](https://web
 
 Looking at the Paragons, you can see they all share four main traits.
 
-First, they are all 2/2 for four mana. Unfortunately, this does not pass [the Vanilla Test](https://web.archive.org/web/20140701000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15), and is indeed quite far away from doing so. A 2/3 for four mana doesn't even pass, and a 3/3 for four is merely acceptable. Using the Vanilla Test, we have determined that each of these Paragons have some making up to do if we are going to be excited to run them in our 40-card Limited decks.
+First, they are all 2/2 for four mana. Unfortunately, this does not pass [the Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test), and is indeed quite far away from doing so. A 2/3 for four mana doesn't even pass, and a 3/3 for four is merely acceptable. Using the Vanilla Test, we have determined that each of these Paragons have some making up to do if we are going to be excited to run them in our 40-card Limited decks.
 
 Second, they are all Human. Or, at least, the remnants of a Human in the case of Paragon of Open Graves. It's unclear at this point how important creature type and subtype are in this set, but early indicators say they aren't terribly important. We'll keep an eye on that as we learn more about *Magic 2015*.
 

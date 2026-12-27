@@ -102,7 +102,7 @@ A few people on the boards have suggested that Twilight's contribution isn't suc
 
 When MTGO was young, Twilight thought it needed a room like one of the trading rooms that had existed during beta testing. So for several days he spent his waking hours online, advertising “/join auction” in the various player rooms and in holding auctions with his own cards to keep it active.
 
-The result has already been discussed [in this column](https://web.archive.org/web/20040803000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/ce4). /Join auction rivals the Message Board and Marketplace for trading and is probably the best way to sell cards quickly or to sell an odd lot of cards, as well as being a great place for patient collectors to search for bargains. Hundreds of MTGO players use it every day, and this resource owes its start to Twilight's insight and effort.
+The result has already been discussed [in this column](/en/articles/onlineandenjoyingit/2004/06-08-narrowing-the-focus). /Join auction rivals the Message Board and Marketplace for trading and is probably the best way to sell cards quickly or to sell an odd lot of cards, as well as being a great place for patient collectors to search for bargains. Hundreds of MTGO players use it every day, and this resource owes its start to Twilight's insight and effort.
 
 So congratulations, Twilight, and thanks from me and the rest of the MTGO community. The foil Demons are yours.
 

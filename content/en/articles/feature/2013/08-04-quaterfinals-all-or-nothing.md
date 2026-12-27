@@ -76,7 +76,7 @@ vs.
 Team New Zealand  
 (Unified Standard)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/QFBelgiumFrance)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2013/wmc13/quaterfinals-a-ghost-of-a-chance)
 
   
 [Team Belgium  

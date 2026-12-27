@@ -81,7 +81,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to *Planechase 2012* Preview Week. This week we'll be talking about the new *Planechase* set. Our [feature today](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/196) by [Mark Gottlieb](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) is going to be talking about how the set got put together, so I thought I'd take a different tack with my column today. I'm going to explore why **Magic** as a game needs so many different worlds. Don't worry, I'm still going to introduce the design team and get in a few preview cards before I'm through.
+Welcome to *Planechase 2012* Preview Week. This week we'll be talking about the new *Planechase* set. Our [feature today](/en/articles/feature/2012/05-21-inside-planechase) by [Mark Gottlieb](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Gottlieb) is going to be talking about how the set got put together, so I thought I'd take a different tack with my column today. I'm going to explore why **Magic** as a game needs so many different worlds. Don't worry, I'm still going to introduce the design team and get in a few preview cards before I'm through.
 
 A Whole New World
 
@@ -135,7 +135,7 @@ This, in turn, led the creative team to come up with the idea of an adventure wo
 
 Enchanting Worlds
 
-I talked about [the design of *Planechase*](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/54) when the first set came out, but let me retrace that story a little as it applies to what I'm talking about. The initial idea behind *Planechase* was recreating something we called Enchant World tournaments, where in the middle of game play the environment of the whole tournament would change by adding enchantment-like effects to all the matches.
+I talked about [the design of *Planechase*](/en/articles/makingmagic/2009/08-31-planechasing-your-dream) when the first set came out, but let me retrace that story a little as it applies to what I'm talking about. The initial idea behind *Planechase* was recreating something we called Enchant World tournaments, where in the middle of game play the environment of the whole tournament would change by adding enchantment-like effects to all the matches.
 
 ![](https://i.ormos.uk/8f/f4/8ff4846dbac48cd04ed934a5f116f73951bf97acc94d380ee0b569fc468f65b0.jpg)
 
@@ -224,13 +224,13 @@ Let's start by introducing you to a plane card. This one from a plane most of yo
 
 Selesnya Loft Garden | Art by [Martina Pilcerova](https://web.archive.org/web/20120521000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=+%5B%22Martina+Pilcerova%22%5D)
 
-Many of you might recognize this mechanic. It's a card I claimed was quite fun ([here](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/81) and [here](https://web.archive.org/web/20120521000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/82)) and also picked as the best design of *Ravnica* block ([here](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/185)). Yes, this plane is [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season), set, of course, on the very plane the card came from in the first place. What can you do with a [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) plane? As [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) proved, a *lot* of things.
+Many of you might recognize this mechanic. It's a card I claimed was quite fun ([here](/en/articles/feature/2010/03-08-raiders-of-the-lost-cabinet) and [here](/en/articles/makingmagic/2010/03-15-fun-off-part-2-electric-bugaloo)) and also picked as the best design of *Ravnica* block ([here](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/185)). Yes, this plane is [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season), set, of course, on the very plane the card came from in the first place. What can you do with a [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) plane? As [Doubling Season](https://web.archive.org/web/20120521000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) proved, a *lot* of things.
 
 Here's an idea of what you might be able to do with it in *Planechase 2012*:
 
 ![](https://i.ormos.uk/e8/aa/e8aa5ebb8b7f980e6909b1247c7a4b976f90b7cc7e43d8fa1f2739e0dbcad2f5.jpg)  
 
-For starters, yes, *Planechase 2012* has some new cards with old mechanics—devour, in this case. (Go read [Mark Gottlieb's feature article](https://web.archive.org/web/20120521000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/196) for more about what's in *Planechase 2012*.) Next, let me explain what many of you are asking right now: "How exactly does this card work?"
+For starters, yes, *Planechase 2012* has some new cards with old mechanics—devour, in this case. (Go read [Mark Gottlieb's feature article](/en/articles/feature/2012/05-21-inside-planechase) for more about what's in *Planechase 2012*.) Next, let me explain what many of you are asking right now: "How exactly does this card work?"
 
 ![](https://i.ormos.uk/92/83/928361631bb5a4a64cadf74705c9c0bc3128c80ece388fd979a49bc0cc6cba22.jpg)
 

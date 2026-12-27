@@ -70,7 +70,7 @@ render_recovery:
 ---
 This information will help you to prepare now to attend July 9th – July 11th , 2004.
 
-*   [Where and How to Qualify](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/qualifiers)
+*   [Where and How to Qualify](/en/events/2004/seattle04/2004-pro-tourseattle-qualifiers-2)
 *   [Tournament Location](#location)
 *   [Hotel information](#hotels)
 *   [Mandatory Registration](#reg)
@@ -85,7 +85,7 @@ This information will help you to prepare now to attend July 9th – July 11th ,
 
 Wizards of the Coast and America West Airlines would like to offer our Pro Tour players the chance to get discounted airline tickets for Pro Tour Seattle!
 
-Find out [how it works!](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/awest)
+Find out [how it works!](/en/events/2004/seattle04/2004-pro-tourseattle-2)
 
 ### Tournament Location
 
@@ -186,7 +186,7 @@ If you anticipate any difficulty registering during the official registration ho
 
 ### Artist Appearances
 
-[Martina Pilcerova](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist1), [Anthony Waters](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist2), [rk Post](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist3), [Darrell Riche](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist4), [Rob Alexander](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist5), [Pete Venters](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist6), [Brian Snoddy](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist7), and [Sam Wood](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/seattle04/artist8).
+[Martina Pilcerova](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-martina-pilcerova), [Anthony Waters](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-anthony-waters), [rk Post](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-rk-post), [Darrell Riche](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-darrell-riche), [Rob Alexander](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-rob-alexander), [Pete Venters](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-pete-venters), [Brian Snoddy](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-brian-snoddy), and [Sam Wood](/en/events/2004/seattle04/2004-pro-tour-seattle-artist-sam-wood).
 
 ### Side Event Schedule
 

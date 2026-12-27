@@ -64,7 +64,7 @@ Tomoharu Saito is the Grand Prix–Singapore champion! The 2007 Player of the Ye
 
 The Pro Tour Qualifier–Honolulu season is winding to a close with just a few weeks to go. The Pro Tour host city had its very own PTQ, sending in Top 8 lists for all to share. Make sure to check out Albuquerque, back-to-back events from Roanoke, Winnipeg, and more! If you're looking for a PTQ near you, check out [the official PTQ schedule](https://web.archive.org/web/20090326000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/protour/honolulu09-qualifiers).
 
-There were a ton of Premier Event Top 8s this week as well, spread across Extended, Classic, Standard, and *Shards of Alara* Block Constructed. And if you haven't heard, it's Customer Appreciation Week on **Magic Online**. If you haven't taken advantage of that fact, what are you waiting for? See what cool things are in store by [reading the official announcement](https://web.archive.org/web/20090326000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/032309a). 
+There were a ton of Premier Event Top 8s this week as well, spread across Extended, Classic, Standard, and *Shards of Alara* Block Constructed. And if you haven't heard, it's Customer Appreciation Week on **Magic Online**. If you haven't taken advantage of that fact, what are you waiting for? See what cool things are in store by [reading the official announcement](/en/articles/magiconline/2009/03-23-magic-online-customer-appreciation-week). 
 
 *   **Grand Prix–Singapore**
 

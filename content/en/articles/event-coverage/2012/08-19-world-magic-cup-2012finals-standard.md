@@ -44,11 +44,11 @@ archive_source:
   sha256: 477c3c5eadbab19fd73fb6233ff3c529f2ab03cba371cb0ac069b381d3bfa146
 render_recovery: []
 ---
-[Semifinal Puerto Rico vs. Poland (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf2)
+[Semifinal Puerto Rico vs. Poland (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-semifinals-2)
 
 ## Yu Min Yang vs. Gabriel Nieves (Standard)
 
-[Finals Jorge Iramain vs. Tzu Ching Kuo (Modern)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals2)
+[Finals Jorge Iramain vs. Tzu Ching Kuo (Modern)](/en/events/2012/wmc12/world-magic-cup-2012-finals-modern)
 
 This ride has been amazing and a perfect way for the inaugural World **Magic** Cup to begin. All weekend long, we've been harping on how important winning and seeding was to success in this tournament. Apparently Puerto Rico wasn't tuning in to the broadcast. Starting from the 8th seed in Top 8, they worked their way through the Quarterfinals and Semifinals methodically, dispatching each opponent despite being disadvantaged by having to play second for each opening game. They are one of the many great underdog stories of the tournament, and have been fan favorites throughout their advancement.
 

@@ -55,7 +55,7 @@ I have this image of Kai in my mind... in it, he is sitting in a throne on one s
 
 ![](https://i.ormos.uk/2a/49/2a49520af64346aca0c21e222e8810a311c731b08bcfb9f841b3ef4f46582de1.jpg)
 
-Kai is certainly no tyrant of a man, but his stranglehold on the world of pro Magic is nothing short of oppressive. Just earlier today he [reminded Jon Finkel](https://web.archive.org/web/20030119000000/http://archive.wizards.com/default.asp?x=sideboard/ptchi03/sf2) of the current pecking order, and with the troublesome Bram Snepvangers already out of the way, it looks like Kai will drink from the victory cup again today.
+Kai is certainly no tyrant of a man, but his stranglehold on the world of pro Magic is nothing short of oppressive. Just earlier today he [reminded Jon Finkel](/en/events/2003/ptchi03/semifinals-kai-budde-vs-jon-finkel) of the current pecking order, and with the troublesome Bram Snepvangers already out of the way, it looks like Kai will drink from the victory cup again today.
 
 The man who has to stop him is Nicolai Herzog. Herzog, a Pro Tour fixture, wants to follow in the footsteps of his countryman Eivind Nitter, and win a draft PT with Kai in the Top 8. Nitter did it [in Nice](https://web.archive.org/web/20030119000000/http://archive.wizards.com/default.asp?x=sideboard/events/ptnice02,,en) with [Beast Attack](https://web.archive.org/web/20030119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beast+Attack), and now Herzog will try to do it with Elves.
 

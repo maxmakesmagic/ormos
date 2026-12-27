@@ -69,7 +69,7 @@ archive_source:
   sha256: eeedf19ad9ba26d04f19cedcf49cc5108271bfd773adcee4f8943c0e63594868
 render_recovery: []
 ---
-As [previously announced](https://web.archive.org/web/20090126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/23a) in order to provide players with an opportunity to use their remaining *Shards of Alara* Tournament Packs, Magic Online will be offering the *Shards of Alara* Nix Tix Sealed Deck Championship series prior to the *Conflux* launch.
+As [previously announced](/en/articles/magiconline/2009/01-26-mtgo-tournament-pack-nix-tix-events) in order to provide players with an opportunity to use their remaining *Shards of Alara* Tournament Packs, Magic Online will be offering the *Shards of Alara* Nix Tix Sealed Deck Championship series prior to the *Conflux* launch.
 
 This series will consist of Nix Tix (no event tickets required) *Shards of Alara* sealed daily events and Swiss queues leading up to its championship.  
 **ALA Nix Tix Sealed Daily Events**

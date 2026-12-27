@@ -123,7 +123,7 @@ Well, let's start with a name out of old-school *Magic* history: Sol Malka. The 
 
 And if you're wondering why people have a tendency to still call their black-green decks The Rock, well, there you go. A story for the ages. Maybe. Malka's performance in Orlando was also nothing short of story-defining, with his unconventional blue-black draft deck being one of the more head-turning stories of the weekend.
 
-Then there is Melissa DeTora. The [Pro Tour *Gatecrash*](https://web.archive.org/web/20141008000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome) quarterfinalist was on fire all weekend, as was [TCGPlayer](http://www.tcgplayer.com/) community manager, 2014 Community Cup competitor, and significant other Frank Lepore. The two, in almost storybook fashion, met in the final round of Swiss rounds at 13–1, where the two were able to ID into the Top 8.
+Then there is Melissa DeTora. The [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) quarterfinalist was on fire all weekend, as was [TCGPlayer](http://www.tcgplayer.com/) community manager, 2014 Community Cup competitor, and significant other Frank Lepore. The two, in almost storybook fashion, met in the final round of Swiss rounds at 13–1, where the two were able to ID into the Top 8.
 
 And while Lepore's story ended after the quarterfinals, DeTora's continued on with a powerful Temur deck featuring [Temur Ascendancy](https://web.archive.org/web/20141008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Ascendancy). However, her story came to an end against Eugene Hwang, whose brutally efficient Mardu deck ultimately let him take the trophy in a final match that came down to three games.
 

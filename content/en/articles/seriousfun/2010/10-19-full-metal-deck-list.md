@@ -161,7 +161,7 @@ I'm talking about a totally "crafted of metal" deck. Machines of war. Trinkets a
 </div>
 </section>
 
-When I saw Jacob Van Lunen's 'Myr Concept' deck from his article "[Get Myrked](https://web.archive.org/web/20101019000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/boab/108)!" a few weeks ago, something in my brain lit up. Myr. Lots of Myr. Lots of Myr *all the time*. It sounded like a plan to me. While I'm sure there are a lot of different takes on Myr decks I went with my gut and plowed ahead, after borrowing Jacob's mana-base of course.
+When I saw Jacob Van Lunen's 'Myr Concept' deck from his article "[Get Myrked](/en/articles/buildingonabudget/2010/09-15-get-myrked)!" a few weeks ago, something in my brain lit up. Myr. Lots of Myr. Lots of Myr *all the time*. It sounded like a plan to me. While I'm sure there are a lot of different takes on Myr decks I went with my gut and plowed ahead, after borrowing Jacob's mana-base of course.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perilous+Myr"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Perilous+Myr"></a></div></div></td>&#10;			<td><div><div><a href="https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Darksteel+Myr"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Darksteel+Myr"></a></div></div></td>&#10;		</tr></tbody></table>
 
@@ -173,7 +173,7 @@ When I saw Jacob Van Lunen's 'Myr Concept' deck from his article "[Get Myrked](h
 
 For further fun resulting from throwing together purely artifact-based decks, I decided to descend into the world of Singleton **Magic**: everything other than basic lands is restricted to just one copy. Surely there had to be enough artifacts to put together a neat deck, right?
 
-The answer is yes. In fact there are so many options available I finally decided to follow through and make one of the most popular type of singleton decks: [EDH](https://web.archive.org/web/20101019000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13). My general, of course, would be [Karn, Silver Golem](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem).
+The answer is yes. In fact there are so many options available I finally decided to follow through and make one of the most popular type of singleton decks: [EDH](/en/articles/seriousfun/2008/11-18-general-mayhem). My general, of course, would be [Karn, Silver Golem](https://web.archive.org/web/20101019000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem).
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf113_karn.jpg)
 
@@ -399,4 +399,4 @@ Have you built an all or almost all artifact deck? Have you seen someone else's?
 
 Just remember to wear your blacksmithing apron if you're going to fire up the forge.
 
-[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](https://web.archive.org/web/20101019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/10062010e)
+[![](https://i.ormos.uk/0d/2d/0d2d43652df270c8fff32a37f8679b0d264160455bddc0358c60d97b64e1e54a.jpg)](/en/articles/magiconline/2010/10-05-magic-online-scars-of-mirrodin-release-events)

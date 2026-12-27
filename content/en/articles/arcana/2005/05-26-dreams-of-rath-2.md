@@ -61,7 +61,7 @@ archive_source:
   sha256: c0ce8b51629a119237a531e25560f44d6405813df8f730771609b0d6dc9a0370
 render_recovery: []
 ---
-S*aviors of Kamigawa* hits shelves in nine days, on June 3rd. But did you see this little number at the prerelease or in the [spoiler](https://web.archive.org/web/20050526000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/266)? 
+S*aviors of Kamigawa* hits shelves in nine days, on June 3rd. But did you see this little number at the prerelease or in the [spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-2)? 
 
 ![Dreamcatcher](https://i.ormos.uk/5e/39/5e3912afd662608ecdef1b5fa1309ed9ed6bcedc35005d5252d7e8be8ad214a0.jpg)
 

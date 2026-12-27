@@ -167,4 +167,4 @@ Want to see how you fare against the makers of **Magic**? Come to the **gunsling
 
 Do you think you're the master of **Magic** trivia? Test your knowledge Friday night at **Question Mark**, a Worlds tradition hosted by none other than **Magic** head designer Mark Rosewater. Team up with your friends and win great prizes.
 
-Watch all of Sunday's Top 8 action on a **projection screen in the hall**, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 8:45 a.m. local time, which is 2:45 a.m. ET, and is also available as a [webcast](https://web.archive.org/web/20070320000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+Watch all of Sunday's Top 8 action on a **projection screen in the hall**, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 8:45 a.m. local time, which is 2:45 a.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.

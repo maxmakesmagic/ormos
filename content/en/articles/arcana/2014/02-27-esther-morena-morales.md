@@ -79,7 +79,7 @@ archive_source:
   sha256: 0e0ea06276c74f66fa93fdbaa1cd0ddabcd0cfeb17decea14eee8d039b5c07d0
 render_recovery: []
 ---
-As many of you know, I've been gone for the past week while covering [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140227000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome). One of my all-time favorite Magic memories came from this event, and that was meeting an amazing lady named Esther.
+As many of you know, I've been gone for the past week while covering [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia). One of my all-time favorite Magic memories came from this event, and that was meeting an amazing lady named Esther.
 
 There is a definite stereotype when it comes to Magic players. Most people think of teenage or young men playing the game, when in truth it is much more varied than that. As Esther clearly shows.
 

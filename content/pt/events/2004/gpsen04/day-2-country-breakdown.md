@@ -47,4 +47,4 @@ render_recovery: []
 ---
 ### 
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20041229022945/http://www.wizards.com/default.asp?x=mtgevent/gpsen04/countries2,,it,0&amp;tablesort=1"><b>Country Breakdown</b></a></td>&#10;<td><a href="https://web.archive.org/web/20041229022945/http://www.wizards.com/default.asp?x=mtgevent/gpsen04/countries2,,it,0&amp;tablesort=2"><b></b></a></td>&#10;</tr>&#10;<tr><td>Japan</td>&#10;<td>339</td>&#10;</tr>&#10;<tr><td>France</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Korea (South)</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>England</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Total players</td>&#10;<td>343</td>&#10;</tr>&#10;</tbody></table>
+<table><tbody><tr><td><b>Country Breakdown</b></td>&#10;<td><b></b></td>&#10;</tr>&#10;<tr><td>Japan</td>&#10;<td>339</td>&#10;</tr>&#10;<tr><td>France</td>&#10;<td>2</td>&#10;</tr>&#10;<tr><td>Korea (South)</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>England</td>&#10;<td>1</td>&#10;</tr>&#10;<tr><td>Total players</td>&#10;<td>343</td>&#10;</tr>&#10;</tbody></table>

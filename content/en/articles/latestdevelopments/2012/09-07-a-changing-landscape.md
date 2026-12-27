@@ -124,7 +124,7 @@ Loxodon Smiter attacks from some different angles but promises to carry on the f
 
 Also, it's a 4/4.
 
-Loxodon Smiter is a developer special. I don't mean that we made the card from scratch to fit our needs. (The card came to us as is from [Ken Nagle](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/211a)'s design team.) But we did have needs—needs the Smiter fulfilled—and so we protected the card. Protected it from ourselves, in fact. And when it came down to it, [Erik Lauer](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=erik%20lauer), who out of all the developers has the broadest grasp of what Standard needs at any given time, protected it from me.
+Loxodon Smiter is a developer special. I don't mean that we made the card from scratch to fit our needs. (The card came to us as is from [Ken Nagle](/en/articles/feature/2012/09-03-on-the-origin-of-scavenge-and-overload)'s design team.) But we did have needs—needs the Smiter fulfilled—and so we protected the card. Protected it from ourselves, in fact. And when it came down to it, [Erik Lauer](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=erik%20lauer), who out of all the developers has the broadest grasp of what Standard needs at any given time, protected it from me.
 
 *If you missed the between-the-lines statement there, I just revealed that I think Loxodon Smiter is such an impactful card that I would have been more comfortable making it worse.*
 
@@ -188,7 +188,7 @@ Simply put, Smiter's presence in the format is a factor that Standard aggro deck
 
 I'd like to close out today with the best Loxodon Smiter story ever. Obviously, only a handful of people have played with the card yet, so I have a pretty huge head start in this competition. But none of my fellow FFLers have a story to match, so I'm going to hold on to this crown until one of you inevitably takes it from me...
 
-Most of our [FFL](https://web.archive.org/web/20120907000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ld/80) playtesting is unstructured and broadly exploratory. But today is one of our roughly monthly tournament days. One of the few times when we actually play best-of-three matches and track win-loss records. Suffice to say, the gaming stakes are as high as they ever get.
+Most of our [FFL](/en/articles/latestdevelopments/2010/03-05-welcome-to-the-future-future) playtesting is unstructured and broadly exploratory. But today is one of our roughly monthly tournament days. One of the few times when we actually play best-of-three matches and track win-loss records. Suffice to say, the gaming stakes are as high as they ever get.
 
 My opponent is [Zac Hill](https://web.archive.org/web/20120907000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Zac%20Hill), who no longer works here at Wizards. He's piloting an aggressive black-red deck that tops out at [Thundermaw Hellkite](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thundermaw+Hellkite). On the way up the curve, he drops a turn-three [Liliana of the Veil](https://web.archive.org/web/20120907000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil) and ticks her up. I gleefully discard a Smiter into play and eat his Planeswalker on my turn. Zac follows up with a second Liliana and makes me sacrifice my guy. Fair enough.
 

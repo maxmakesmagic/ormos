@@ -77,7 +77,7 @@ But for Modern, that's nothing new. Since its inception three and a half years a
 
 [Birthing Pod](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) | Art by [Daarken](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?action=advanced&artist=+%5B%22Daarken%22%5D)
 
-# [**August 2011**](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ld/155)
+# [**August 2011**](/en/articles/latestdevelopments/2011/08-12-welcome-to-the-modern-world)
 
 **Banned:** [Ancestral Vision](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision); [Bitterblossom](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom); [Dread Return](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return); [Glimpse of Nature](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature); [Golgari Grave-Troll](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll); [Hypergenesis](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hypergenesis); [Jace, the Mind Sculptor](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor); [Mental Misstep](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Misstep); [Stoneforge Mystic](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic); [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle); and [Sensei's Divining Top](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)
 
@@ -85,7 +85,7 @@ Created shortly before [Pro Tour Philadelphia](https://web.archive.org/web/20150
 
 > "We used two criteria to guide us in choosing what cards to ban. First, we have a rule of thumb about Legacy that we don't like consistent turn-two combination decks, but that turn-three combination decks are okay. We modified that rule for Modern by adding a turn to each side: we are going to allow turn-four combination decks, but not decks that consistently win the game on turn three."
 
-# [**September 2011**](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/161a)
+# [**September 2011**](/en/articles/feature/2011/09-20-september-20-2011-dci-banned-restricted-list-announcement)
 
 **Banned:** [Blazing Shoal](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Shoal), [Cloudpost](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost), [Green Sun's Zenith](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith), [Ponder](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), [Preordain](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain), and [Rite of Flame](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame)
 
@@ -93,7 +93,7 @@ The second round of bannings addressed much of what happened at Pro Tour Philade
 
 After facing the stress test of the Pro Tour, this is what many would consider the start of the Modern format as we know it today, with combo decks slowed considerably and some of the more absurd outliers of the format brought to bear. That led to the rise of aggressive decks and midrange decks.
 
-# **[December 2011](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/174a)**
+# **[December 2011](/en/articles/feature/2011/12-20-december-20-2011-dci-banned-restricted-list-announcement)**
 
 **Banned:** [Punishing Fire](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) and [Wild Nacatl](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl)
 
@@ -103,7 +103,7 @@ From Erik Lauer's explanation:
 
 With the crazy combo decks and massive mana decks hindered, the next move was to help diversify the aggressive decks of the format. [Punishing Fire](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Punishing+Fire) was particularly, um, punishing, to anything with less than 3 toughness, as was [Wild Nacatl](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Nacatl).
 
-# [**September 2012**](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/09202012a)
+# [**September 2012**](/en/articles/feature/2012/09-20-september-20-2012-dci-banned-restricted-list-announcement)
 
 **Unbanned:** [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut%2C+the+Molten+Pinnacle)
 
@@ -113,7 +113,7 @@ Again, we turn to Erik Lauer:
 
 The effect was exactly as desired, as [Scapeshift](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) has become a key part of the Modern metagame, but is far from dominant or oppressive.
 
-# **[January 2013](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/232)**
+# **[January 2013](/en/articles/feature/2013/01-28-january-28-2013-dci-banned-restricted-list-announcement)**
 
 **Banned:** [Bloodbraid Elf](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) and [Seething Song](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)
 
@@ -123,13 +123,13 @@ Speaking of dominant, this was the time of Jund. A time when the midrangiest of 
 
 Jund, Jund, Jundy, Jund, Jund. [Bloodbraid Elf](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) was the first card from Jund to get the axe, but not the last.
 
-# **[May 2013](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/244b2)**
+# **[May 2013](/en/articles/feature/2013/04-22-banned-and-restricted)**
 
 **Banned:** [Second Sunrise](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Second+Sunrise)
 
 You can thank [Stanislav Cifka and his 30-minute, noninteractive](/en/events/2012/ptrtr12/cifka-savors-pro-tour-breakfast-of-champions) turns for this one. His Eggs deck was never truly broken, but boy was it a bore.
 
-# **[February 2014](https://web.archive.org/web/20150203000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/285)**
+# **[February 2014](/en/articles/top-decks/2014/02-03-february-3-2014-dci-banned-restricted-list-announcement)**
 
 **Banned:** [Deathrite Shaman](https://web.archive.org/web/20150203000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman)
 

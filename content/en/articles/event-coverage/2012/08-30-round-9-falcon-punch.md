@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shuhei Nakamura vs. Shouta Yasooka (Draft)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm8)
+[Shuhei Nakamura vs. Shouta Yasooka (Draft)](/en/events/2012/tpc12/round-8-fast-and-furious)
 
 ## Jon Finkel vs. Alexander Hayne
 
-[Jon Finkel vs. Alexander Hayne](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm10)
+[Jon Finkel vs. Alexander Hayne](/en/events/2012/tpc12/round-10-the-hexproof-hustle)
 
 It was just over three months ago that Alexander Hayne burst onto the scene while winning Pro Tour *Avacyn Restored*. The Canadian is clearly the new guy on the block at the Players Championship, coming in with far less experience than virtually every player here.
 

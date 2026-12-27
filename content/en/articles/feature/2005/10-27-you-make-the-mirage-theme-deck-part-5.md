@@ -507,7 +507,7 @@ render_recovery:
 
 As a reminder, the color pair is red-blue and our theme is "Two Elements: Fire and Air". Our rare cards are Subterranean Spirit and Mist Dragon.
 
-Thank you all for your [creature votes](https://web.archive.org/web/20051027000000/http://www.wizards.com/default.asp?x=mtgcom/daily/ymtmirage4)!
+Thank you all for your [creature votes](/en/articles/feature/2005/10-24-you-make-the-mirage-theme-deck-part-4)!
 
 Our winners are:
 

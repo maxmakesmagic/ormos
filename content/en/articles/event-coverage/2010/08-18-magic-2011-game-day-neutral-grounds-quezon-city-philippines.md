@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-*Thanks to tournament organizer Freddie Tan for the deck lists. For more Magic 2011 Game Day deck lists, [click here](https://web.archive.org/web/20100818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/m11gameday/welcome).*
+*Thanks to tournament organizer Freddie Tan for the deck lists. For more Magic 2011 Game Day deck lists, [click here](/en/events/2010/m11gameday/magic-2011-game-day-deck-lists).*
 
 <section class="archive-deck" data-deck id="patrick_bausa">
 <h2>Patrick Bausa</h2>

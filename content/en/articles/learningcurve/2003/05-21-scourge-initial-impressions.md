@@ -123,7 +123,7 @@ My friend Pat cycled this guy to get his seventh land, then played [Bladewing th
 
 ### #2 Form of the Dragon
 
-Just one look at the volume of [message board posts](https://web.archive.org/web/20030521000000/http://boards.wizards.com/tcg-bin/ultimatebb.cgi?ubb=get_topic;f=28;t=026517) attached to the [preview](https://web.archive.org/web/20030521000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/149) for this card and you knew this was going to be a popular card with serious and casual players alike. But it was surprisingly not the top dog…
+Just one look at the volume of [message board posts](https://web.archive.org/web/20030521000000/http://boards.wizards.com/tcg-bin/ultimatebb.cgi?ubb=get_topic;f=28;t=026517) attached to the [preview](/en/articles/feature/2003/05-01-form-of-a-dragon) for this card and you knew this was going to be a popular card with serious and casual players alike. But it was surprisingly not the top dog…
 
 ![Forgotten Ancient](https://i.ormos.uk/93/12/9312962e30c92e7fe16736e4e81ee4e4f309e4857ec0ab983ee01fb3e4907cc1.jpg)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 4ac8ae497465937adc567c9546dfcdc6c68ccd2ccaeb1b69762a8d121c3c8e75
 render_recovery: []
 ---
-Welcome to the [2008 World Championships](https://web.archive.org/web/20081213000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds08/welcome)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Josh Bennett, Marc Calderaro, and Craig Gibson are combing the halls of Memphis Convention Center for all the inside information.
+Welcome to the [2008 World Championships](/en/events/2008/worlds08/malin-team-usa-crowned-kings-of-magic)! The crack reporting squad of Bill Stark, Rich Hagon, Nate Price, Josh Bennett, Marc Calderaro, and Craig Gibson are combing the halls of Memphis Convention Center for all the inside information.
 
 *   [Friday's Blog](/en/articles/event-coverage/2008/12-11-2008-worlds-blog-day-2)
 *   [Thursday's Blog](/en/articles/event-coverage/2008/12-11-2008-worlds-blog-day-1)

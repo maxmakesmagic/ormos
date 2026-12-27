@@ -76,7 +76,7 @@ render_recovery:
   - my email
   occurrences: 1
 ---
-Welcome to Top 8 Week! From time to time, our editor Blake has a little fun with the theme weeks and this is one of them. It's Top 8 Week and we can follow the theme however we wish. While thinking about what I wanted to do, I remembered a theme week we did a little over ten years ago—[Top Ten Week](https://web.archive.org/web/20141124000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr147).
+Welcome to Top 8 Week! From time to time, our editor Blake has a little fun with the theme weeks and this is one of them. It's Top 8 Week and we can follow the theme however we wish. While thinking about what I wanted to do, I remembered a theme week we did a little over ten years ago—[Top Ten Week](/en/articles/makingmagic/2004/10-25-top-ten-of-the-morning).
 
 I chose to celebrate Top Ten Week by having ten Top Ten lists. As a spiritual sequel to that column, I've decided to do Top 8 Week by making eight Top 8 lists. I hope you enjoy.
 

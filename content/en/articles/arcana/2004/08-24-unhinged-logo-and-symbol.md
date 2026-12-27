@@ -61,6 +61,6 @@ archive_source:
   sha256: 577e82623478c773612daba396219fe655c3e97f7dbc2de348e51b19ab89c3a4
 render_recovery: []
 ---
-Here's the logo for [*Unhinged*](https://web.archive.org/web/20040824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr118), the upcoming non-tournament-legal set in the tradition of *Unglued*. *Unhinged* hits stores on November 19th, 2004, and there will be *Unhinged* [release events](https://web.archive.org/web/20040824000000/http://archive.wizards.com/default.asp?x=mtgcom/asksearchablearchive&term=august_20,_2004) on November 20th.
+Here's the logo for [*Unhinged*](/en/articles/makingmagic/2004/04-05-unhinged-or-no), the upcoming non-tournament-legal set in the tradition of *Unglued*. *Unhinged* hits stores on November 19th, 2004, and there will be *Unhinged* [release events](https://web.archive.org/web/20040824000000/http://archive.wizards.com/default.asp?x=mtgcom/asksearchablearchive&term=august_20,_2004) on November 20th.
 
 And here's the *Unhinged* expansion symbol:

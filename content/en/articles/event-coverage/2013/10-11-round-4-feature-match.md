@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Christian Calcano vs. Paulo Vitor Damo da Rosa](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm3)
+[Christian Calcano vs. Paulo Vitor Damo da Rosa](/en/events/2013/ptths13/round-3-feature-match)
 
 ## Joel Larsson (Dark Skies) vs. Bram Snepvangers (Orzhov Midrange)
 
-[(25) Sam Black (Mono-Blue Devotion) vs. Olle Råde (Gruul Midrange)](https://web.archive.org/web/20131011000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptths13/fm5)
+[(25) Sam Black (Mono-Blue Devotion) vs. Olle Råde (Gruul Midrange)](/en/events/2013/ptths13/round-5-feature-match)
 
 * * *
 

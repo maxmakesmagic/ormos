@@ -61,7 +61,7 @@ archive_source:
   sha256: 725880b2b1a5620d5979bda1b7145a3c98186e7166c6789cc4581031f14b59dc
 render_recovery: []
 ---
-In Mark Rosewater's [*Unglued* Week feature article](https://web.archive.org/web/20040819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/225), he mentions that the art of the card [Censorship](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censorship) was made from a cropped piece of art from [Keeper of the Mind](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+the+Mind). 
+In Mark Rosewater's [*Unglued* Week feature article](/en/articles/feature/2004/08-16-get-it), he mentions that the art of the card [Censorship](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censorship) was made from a cropped piece of art from [Keeper of the Mind](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Keeper+of+the+Mind). 
 
 "Matt Wilson, the card's illustrator, was then **Magic**'s art director and thought the use of censored art on [Censorship](https://web.archive.org/web/20040819000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Censorship) would be funny."
 

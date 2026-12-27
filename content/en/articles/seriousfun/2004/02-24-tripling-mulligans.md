@@ -158,7 +158,7 @@ I believe many casual players do themselves a disservice by this. When daring a 
 
 **1) You must put at least 24 lands into your 60-card deck.** So many people still don’t do this, after years of playing Magic – and even after years of reading my very educational and delightful articles. For shame! Use cycling lands to get from 20 to 24, if you must. Elves don’t count as much as you think. Mono decks can get by with a bit less than 24, if the spells are cheap. (“A bit less” means at least 20. “Cheap” means 1-3 mana.)
 
-**2) If you draw a seven-card hand with one land, you mulligan it.** Yes, [Scott Wills yesterday](https://web.archive.org/web/20040224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw3) showed us a lovely affinity-based example where you may very well keep. Congratulations, you’ve found one of about three unique exceptions to this rule. Learn the rule anyway, dork.
+**2) If you draw a seven-card hand with one land, you mulligan it.** Yes, [Scott Wills yesterday](/en/articles/limitedinformation/2004/02-23-when-one-land-is-better-than-five) showed us a lovely affinity-based example where you may very well keep. Congratulations, you’ve found one of about three unique exceptions to this rule. Learn the rule anyway, dork.
 
 **3) If you draw a seven-card hand with two lands and no plays by turn two, you mulligan it.** I’ll admit I don’t always do this myself, especially if everything in my hand costs three. But again, try obeying the rule strictly for a while, and see how you do.
 

@@ -73,4 +73,4 @@ What? You need more than *that*?! *That isn't enough?!*
 
 Good heavens, you guys are thirsty. If this tall drink of water isn't going to satisfy you, what on earth can I serve up from the bar?
 
-Okay, if you insist. [Click here for a full article](https://web.archive.org/web/20060627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa234b). But I still think you guys are nuts to need it.
+Okay, if you insist. [Click here for a full article](/en/articles/seriousfun/2006/06-27-flight-of-the-undying-bombs-3). But I still think you guys are nuts to need it.

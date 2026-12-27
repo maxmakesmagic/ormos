@@ -93,7 +93,7 @@ If you missed all the fun or simply don't live within range of a Prerelease, you
 
 While I did manage to sneak into Neutral Ground late Sunday afternoon with garment bag in tow (for that story, you'll have to read farther down the column), I have not had the chance to play Sealed Deck with the new cards yet – only a handful of drafts. I am looking forward to remedying this next Saturday.
 
-One of the tournaments that [I discussed in my primer](https://web.archive.org/web/20050930000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/285) that you see at Prereleases is the Big Flight. Not every organizer offers this tournament, but it is very popular for that ones that do. How popular? Well, Mike Guptil (of the oh-so Professional Event Services) held a 203-person tournament on Saturday morning (in addition to flight after flight of 64 players throughout the weekend) in Columbus, Ohio.
+One of the tournaments that [I discussed in my primer](/en/articles/feature/2005/09-19-choose-your-own-ravnica-adventure) that you see at Prereleases is the Big Flight. Not every organizer offers this tournament, but it is very popular for that ones that do. How popular? Well, Mike Guptil (of the oh-so Professional Event Services) held a 203-person tournament on Saturday morning (in addition to flight after flight of 64 players throughout the weekend) in Columbus, Ohio.
 
 When the dust settled from the Big Flight, only one player was left standing with a perfect 8-0 record. Thomas DiFrancsico, playing in his very first DCI-sanctioned **Magic** tournament, trampled through the field with the forces of the Golgari at his command. For his efforts, Thomas was rewarded with two boxes of *Ravnica* boosters. Here is the deck that Thomas used:
 

@@ -233,4 +233,4 @@ Froehlich 2, Mori 0
 </div>
 </section>
 
-<table><tbody><tr><td> </td><td><a href="https://web.archive.org/web/20110210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptpar11/fm2"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>
+<table><tbody><tr><td> </td><td><a href="/en/events/2011/ptpar11/feature-match-round-2-mana-mana-everywhere"><b>Next Round</b></a></td>&#10;				</tr></tbody></table>

@@ -71,7 +71,7 @@ I thought we'd take a closer look at *our* portion of these tournaments, since w
 
 First, the World Championship. It's every competitive *Magic* player's dream to win the World Championship. When Patrick Chapin [won the Pro Tour](/en/articles/event-coverage/undated/pro-tour-journey-into-nyx-coverage-events), he said that it was a stepping-stone to his ultimate goal: becoming World Champion.
 
-Only one person can win it each year, and this year there are 24 professional players duking it out to see who will have the honor of replacing [Shahar Shenhar](https://web.archive.org/web/20141203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/welcome) as the next World Champion. Or maybe it will just be Shahar again.
+Only one person can win it each year, and this year there are 24 professional players duking it out to see who will have the honor of replacing [Shahar Shenhar](/en/events/2013/wc13/youth-served-in-a-flash) as the next World Champion. Or maybe it will just be Shahar again.
 
 Limited plays a major role in deciding who wins the World Championship. And oh boy did the organized play team at Wizards go crazy with this first format: *Vintage Masters* draft!
 

@@ -122,7 +122,7 @@ Andre Mueller, 3-2
 
 **Remi Fortier, 3-2**
 
-<table><tbody><tr><td><b>Last Updated: 12:28 p.m.</b></td>&#10;			<td><b>Last Updated: 5:00 p.m.</b></td>&#10;		</tr><tr><td><a href="/en/articles/event-coverage/2007/10-11-pro-tourvalencia-blog"><img src="https://i.ormos.uk/77/ce/77ced42bd758c1fac9914253129f47b114ccf3a3e5ecb39bc83c85d87dcd4254.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20220815195245/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/22"><img src="https://i.ormos.uk/67/47/67473f34e91aca64c566654029ac1bd40c36bb1daf3503b1015fc9ed5cb9352e.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>Last Updated: 12:28 p.m.</b></td>&#10;			<td><b>Last Updated: 5:00 p.m.</b></td>&#10;		</tr><tr><td><a href="/en/articles/event-coverage/2007/10-11-pro-tourvalencia-blog"><img src="https://i.ormos.uk/77/ce/77ced42bd758c1fac9914253129f47b114ccf3a3e5ecb39bc83c85d87dcd4254.jpg"></a></td>&#10;			<td><a href="/en/articles/podcasts/2007/10-27-two-wild-weeks-on-tour"><img src="https://i.ormos.uk/67/47/67473f34e91aca64c566654029ac1bd40c36bb1daf3503b1015fc9ed5cb9352e.jpg"></a></td>&#10;		</tr></tbody></table>
 
 *Click on the images to navigate to the Coverage Blog and the Valencia Podcasts.*
 

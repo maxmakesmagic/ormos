@@ -73,4 +73,4 @@ In the other bracket, the dark horse Original Slackers (Lovre Crnobori, Jake Smi
 
 It did not go well for the Norwegians. Though Jensen described himself as an underdog, the other two matches were solidly in their favor. And then Huey took his match in two games. It was definitely The Brockafellars day. Congratulations to The Brockafellars, 2003 Pro Tour–Boston Champions!
 
-*   **[Read More Coverage](https://web.archive.org/web/20090918000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos03)**
+*   **[Read More Coverage](/en/articles/event-coverage/2003/09-12-live-coverage-of-2003-pro-tour-boston)**

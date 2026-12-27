@@ -60,7 +60,7 @@ archive_source:
   sha256: 26bbc437289cd9f527f798694c0bbc5597720e45fc02153af3ce8ccabda81179
 render_recovery: []
 ---
-Welcome to the Great Designer Search, Wizards of the Coast's historic search for R&D's first ever *Magic* design intern! On Friday, August 25th, [the Great Designer Search began](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355). All applicants began by answering ten challenging essays. Everyone that passed that first wave was given a thirty-five question [multiple-choice exam](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365) to test their knowledge of general design principles and the kinds of issues that have been dealt with on magicthegathering.com over the years. Everyone still remaining that [scored at least 30](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366) on the test was then given a set of design challenges, and on Thursday, October 26, [15 finalists were announced](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode1).
+Welcome to the Great Designer Search, Wizards of the Coast's historic search for R&D's first ever *Magic* design intern! On Friday, August 25th, [the Great Designer Search began](/en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins). All applicants began by answering ten challenging essays. Everyone that passed that first wave was given a thirty-five question [multiple-choice exam](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2) to test their knowledge of general design principles and the kinds of issues that have been dealt with on magicthegathering.com over the years. Everyone still remaining that [scored at least 30](/en/articles/greatdesignersearch/2006/10-11-the-great-designer-search-multiple-choice-test-answers) on the test was then given a set of design challenges, and on Thursday, October 26, [15 finalists were announced](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning).
 
 On this page you can easily find all of the article run so far, as well as pages on each of the 15 finalists. You can click on any of the avatars at the top of this page to get more information on each of the 15 finalists, including how they answered all of the essay questions and how they did on the multiple choice test (including which answers they missed).
 
@@ -71,17 +71,17 @@ Each week, the finalists will be given a task to test their design skills. Each 
 (Listed from newest to oldest)
 
 *   [The Finish Line](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtgcom/events/thefinishline)
-*   [Episode 7 - "And the Winner Is..."](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode7)
-*   [Episode 6 - "Game, Set, Match", Part II](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode6b)
-*   [Episode 6 - "Game, Set, Match", Part I](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode6)
-*   [Episode 5 - "Once More With Feeling", Part II](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode5b)
-*   [Episode 5 - "Once More With Feeling", Part I](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode5)
-*   [Episode 4 - "Silver & Gold", Part II](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode4b)
-*   [Episode 4 - "Silver & Gold", Part I](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode4)
-*   [Episode 3 - "Picture This"](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode3)
-*   [Episode 2 - "Gimme Five"](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode2)
-*   [Episode 1 - "In the Beginning"](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/designersearch/episode1)
-*   [Multiple Choice Test Answers](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/366)
-*   [The Great Designer Search: The Test](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/365)
-*   [The Great Designer Search Begins!](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/355)
-*   [State of Design - 2006](https://web.archive.org/web/20060821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr242) (The end of this article first introduced The Great Designer Search.)
+*   [Episode 7 - "And the Winner Is..."](/en/articles/greatdesignersearch/2006/12-22-the-great-designer-search-episode-7-and-the-winner-is)
+*   [Episode 6 - "Game, Set, Match", Part II](/en/articles/greatdesignersearch/2006/12-08-the-great-designer-search-episode-6-game-set-match-part-ii)
+*   [Episode 6 - "Game, Set, Match", Part I](/en/articles/greatdesignersearch/2006/12-07-the-great-designer-search-episode-6-game-set-match-part-i)
+*   [Episode 5 - "Once More With Feeling", Part II](/en/articles/greatdesignersearch/2006/12-01-the-great-designer-search-episode-5-once-more-with-feeling-part-ii)
+*   [Episode 5 - "Once More With Feeling", Part I](/en/articles/greatdesignersearch/2006/11-30-the-great-designer-search-episode-5-once-more-with-feeling-part-i)
+*   [Episode 4 - "Silver & Gold", Part II](/en/articles/greatdesignersearch/2006/11-17-the-great-designer-search-episode-4-silver-gold-part-ii)
+*   [Episode 4 - "Silver & Gold", Part I](/en/articles/greatdesignersearch/2006/11-16-the-great-designer-search-episode-4-silver-gold-part-i)
+*   [Episode 3 - "Picture This"](/en/articles/greatdesignersearch/2006/11-10-the-great-designer-search-episode-3-picture-this)
+*   [Episode 2 - "Gimme Five"](/en/articles/greatdesignersearch/2006/11-02-the-great-designer-search-episode-2-gimme-five)
+*   [Episode 1 - "In the Beginning"](/en/articles/greatdesignersearch/2006/10-26-episode-1-in-the-beginning)
+*   [Multiple Choice Test Answers](/en/articles/greatdesignersearch/2006/10-11-the-great-designer-search-multiple-choice-test-answers)
+*   [The Great Designer Search: The Test](/en/articles/greatdesignersearch/2006/10-09-the-great-designer-search-the-test-2)
+*   [The Great Designer Search Begins!](/en/articles/greatdesignersearch/2006/08-25-the-great-designer-search-begins)
+*   [State of Design - 2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006) (The end of this article first introduced The Great Designer Search.)

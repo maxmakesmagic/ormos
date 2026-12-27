@@ -415,7 +415,7 @@ Back when he was the Single Card Strategies columnist, Adrian Sullivan wrote an 
 
 ![Greater Gargadon](https://i.ormos.uk/d0/2d/d02d00adfda35d7438e81509645b0e8c5003e4a3ba9c12a8c4aa87c4caddf514.jpg)
 
-[Greater Gargadon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) has no competition at 9/7, but I'm sure that if it did, this big Beast would do just fine. I guess that Greater Gargaton will be one of the most important creatures at the upcoming [*Time Spiral* Block Constructed Pro Tour](https://web.archive.org/web/20070329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07).
+[Greater Gargadon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon) has no competition at 9/7, but I'm sure that if it did, this big Beast would do just fine. I guess that Greater Gargaton will be one of the most important creatures at the upcoming [*Time Spiral* Block Constructed Pro Tour](/en/events/2007/yokohama07/pro-touryokohama-2007).
 
 Akira Asahara, one of our community's strongest deck designers, finished second at Lord of Magic at the end of last year with a clever proto-suspend deck running [Greater Gargadon](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon), [Ancestral Vision](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), and [Clockspinning](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clockspinning) to help jack [Dragonstorm](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) as well as, you know, power out some pretty impressive cards.
 
@@ -730,7 +730,7 @@ There is considerable competition at 7/7, including [Shivan Wurm](https://web.ar
 
 [Verdant Force](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) has been a noted component of so many great decks played by so many great players. Godzilla was one of the most important great designs by Alan Comer. Secret Force in Extended locked Mike Turian's 2001 World Championship Top 8. Alan was Hall of Fame 2005, and Mike is probably going to be Hall of Fame 2007 (I'm sure voting for him). However, I picked a deck that used [Verdant Force](https://web.archive.org/web/20070329000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force) to get a degenerate combo piece banned.
 
-From Gary Wise's [Wise Words: Bans](https://web.archive.org/web/20070329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ww/20030919a):
+From Gary Wise's [Wise Words: Bans](/en/events/2002/ww/wise-words-bans):
 
 > Amen.
 > 

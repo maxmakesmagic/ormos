@@ -53,9 +53,9 @@ Pro Tour Philadelphia featured the debut of the Modern Constructed format. Liste
 
 For more deck lists, check out these links:
 
-*   [Top 8 Decks](https://web.archive.org/web/20110904000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/top8decklists)
-*   [Modern Deck Lists, 18 Points or Better](https://web.archive.org/web/20110904000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/topmoderndecks)
-*   Other Modern Deck Lists: [A-E](/en/articles/event-coverage/2011/09-04-modern-deck-lists-a-e) | [F-L](/en/articles/event-coverage/2011/09-04-modern-deck-lists-f-l) | [M-R](https://web.archive.org/web/20110904000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/decksmr) | [S-Z](https://web.archive.org/web/20110904000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptphi11/deckssz)
+*   [Top 8 Decks](/en/events/2011/ptphi11/top-8-modern-decklists)
+*   [Modern Deck Lists, 18 Points or Better](/en/events/2011/ptphi11/modern-deck-lists-18-points-or-better)
+*   Other Modern Deck Lists: [A-E](/en/articles/event-coverage/2011/09-04-modern-deck-lists-a-e) | [F-L](/en/articles/event-coverage/2011/09-04-modern-deck-lists-f-l) | [M-R](/en/events/2011/ptphi11/modern-deck-lists-m-r) | [S-Z](/en/events/2011/ptphi11/modern-deck-lists-s-z)
 
 <section class="archive-deck" data-deck id="seth_manfield">
 <h2>Seth Manfield</h2>

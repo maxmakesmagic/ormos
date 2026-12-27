@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[David Gleicher (Bant Black) vs. Raphael Levy (Bant)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm5)
+[David Gleicher (Bant Black) vs. Raphael Levy (Bant)](/en/events/2013/ptgtc13/round-5-lords-of-the-lands)
 
 ## Guillaume Wafo-Tapa (Esper Control) vs. Conley Woods (Black By Popular Demand)
 
-[Raphael Levy (Wolf Run Bant) vs. Ben Stark (Esper Control)](https://web.archive.org/web/20130215000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm8)
+[Raphael Levy (Wolf Run Bant) vs. Ben Stark (Esper Control)](/en/events/2013/ptgtc13/round-8-banes-blue-spells-and-brawls)
 
 No points will be awarded for guessing what type of deck Guillaume Wafo-Tapa chose to play for this weekend. Wafo-Tapa is probably the purest control mage since Andrew Cuneo, and with even without [Sphinx's Revelation](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx%27s+Revelation) in the format, he'd find a way to make [Island](https://web.archive.org/web/20130215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s work.
 

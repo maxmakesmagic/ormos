@@ -67,7 +67,7 @@ render_recovery:
 
   
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="https://web.archive.org/web/20130625094229/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home">&#10;        <img src="https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/articles/uncategorised/undated/magic-podcast">&#10;        <img src="https://i.ormos.uk/d3/8e/d38ec125fbd0674c21bf798dbc87444075595d2282bdbbd360e80bb0c2ef06d9.jpg">&#10;      </a>&#10;    </td>&#10;  </tr>&#10;</tbody></table>
 
 Living on the beach, playing a game and cashing in on a cool $40,000…what more could a **Magic** fan ask for?
 

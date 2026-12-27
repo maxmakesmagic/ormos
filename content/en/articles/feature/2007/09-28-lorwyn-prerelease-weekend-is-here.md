@@ -77,9 +77,9 @@ archive_source:
   sha256: 5091413fd96fb557096b8e4f30d889af163530efd62ea7f12682231b6d86fcf7
 render_recovery: []
 ---
-[![](https://i.ormos.uk/28/9d/289d3e594c1bd9ff63c1f3357d1f17eb4578745efc398e8492e26e9ccca7177c.jpg)](https://web.archive.org/web/20070928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-lor)
+[![](https://i.ormos.uk/28/9d/289d3e594c1bd9ff63c1f3357d1f17eb4578745efc398e8492e26e9ccca7177c.jpg)](/en/events/2007/prereleases-lor/lorwyn-worldwide-prerelease-fact-sheet)
 
-In case you somehow missed the news, the [*Lorwyn* Worldwide Prerelease Weekend](https://web.archive.org/web/20070928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-lor) is here! The new set won’t be sold in stores until October 12, but this special event is your chance to get your hands on *Lorwyn* early, experience **Magic**‘s new big set in all its glory, and play your new cards with other fans of the game in an environment that’s welcoming to players of all experience levels. 
+In case you somehow missed the news, the [*Lorwyn* Worldwide Prerelease Weekend](/en/events/2007/prereleases-lor/lorwyn-worldwide-prerelease-fact-sheet) is here! The new set won’t be sold in stores until October 12, but this special event is your chance to get your hands on *Lorwyn* early, experience **Magic**‘s new big set in all its glory, and play your new cards with other fans of the game in an environment that’s welcoming to players of all experience levels. 
 
 If you’re a newer player or just new to organized events, a great place to start is [the *Lorwyn* Prerelease Primer](/en/articles/feature/2007/09-24-lorwyn-prerelease-primer), a quick article that walks you through what to expect and all the basics you’ll need to know. By the time you’re done, you’ll see why so many of us look forward to prerelease and release events as high points of the year.
 
@@ -93,4 +93,4 @@ In addition to being your first chance to actually get your hands on the new set
 
 ![](https://i.ormos.uk/55/ae/55ae738623159f503e4711b021319991858d07d946b558577205b86170e70452.jpg)
 
-It’s all going down this weekend, and *only* this weekend, so don’t miss your chance. Go to the [*Lorwyn* Worldwide Prerelease Fact Sheet](https://web.archive.org/web/20070928000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-lor) , find the location nearest you, and get out and play!
+It’s all going down this weekend, and *only* this weekend, so don’t miss your chance. Go to the [*Lorwyn* Worldwide Prerelease Fact Sheet](/en/events/2007/prereleases-lor/lorwyn-worldwide-prerelease-fact-sheet) , find the location nearest you, and get out and play!

@@ -161,7 +161,7 @@ Of course, the benefit here is that you can choose when you lose it. You don't e
 
 There's a blurry ground with these “you are in control” cards. For example, you can theoretically hold on to a creature via [Custody Battle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle), but the price is pretty steep. The same goes for [Rogue Skycaptain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rogue+Skycaptain). These cards are slightly different from [Rainbow Vale](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rainbow+Vale), because of the pressure they provide to switch controllers. I wasn't even sure whether to include them in this category as a result. Still, I think the basic premise is the same: You as the controller have ultimate responsibility for keeping the card in your possession.
 
-Oh, wait. [Custody Battle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle)[flashback](https://web.archive.org/web/20060313000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/147). Good times, good times.
+Oh, wait. [Custody Battle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Custody+Battle)[flashback](/en/articles/feature/2003/04-23-doctorjay-presents-the-marksman). Good times, good times.
 
 *Snack Break!*
 

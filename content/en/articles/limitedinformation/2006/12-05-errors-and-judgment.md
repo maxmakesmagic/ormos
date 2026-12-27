@@ -172,6 +172,6 @@ Tough subject! If you made it this far than you get the fun stuff: another round
 > 
 > ***0.0**: I will never put this card into my deck (main deck or after sideboarding). (0%)*
 
-[Here](https://web.archive.org/web/20061205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb5) and [here](https://web.archive.org/web/20061205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb6) are some articles on previous pointing exercises.
+[Here](/en/articles/latestdevelopments/2002/02-01-limited-pointing) and [here](/en/articles/latestdevelopments/2002/02-08-limited-pointing-ii) are some articles on previous pointing exercises.
 
 Next week we'll have the public's take on the cards, as well as my own. Thanks for reading.

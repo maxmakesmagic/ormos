@@ -219,7 +219,7 @@ render_recovery:
 
 このフレーズを覚えているだろうか？
 
-2001年PT東京の藤田 剛史（大阪）以来となる2人目のプロツアーサンデーを経験し、[2003PTベニス](https://web.archive.org/web/20090604031530/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/welcomeja)でTOP 8入賞を果たしたプレイヤーこそが、鹿島 彰浩その人である。ベニスで勝ち進む姿を見た海外勢が、彼に向けた賛辞と驚嘆の言葉が、[冒頭の「Who,is Kashima？」](https://web.archive.org/web/20090604031530/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/fm12ja)につながる。全く無名のプレイヤーが、一躍プロツアーの中心人物となった瞬間でもあった。
+2001年PT東京の藤田 剛史（大阪）以来となる2人目のプロツアーサンデーを経験し、[2003PTベニス](https://web.archive.org/web/20090604031530/https://www.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptven03/welcomeja)でTOP 8入賞を果たしたプレイヤーこそが、鹿島 彰浩その人である。ベニスで勝ち進む姿を見た海外勢が、彼に向けた賛辞と驚嘆の言葉が、[冒頭の「Who,is Kashima？」](/ja/events/2003/ptven03/12-vs-jordan-berkowitz)につながる。全く無名のプレイヤーが、一躍プロツアーの中心人物となった瞬間でもあった。
 
 それからしばらくは、プロツアー、日本選手権と参戦をしていたが、いつしかその名を表舞台で聞かなくなっていた。筆者は同じ埼玉出身という事で彼と親交があり、昔話などブラッシュトークをする時もしばしば、その際にベニスの話をすると、
 

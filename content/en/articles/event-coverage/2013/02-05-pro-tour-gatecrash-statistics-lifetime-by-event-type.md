@@ -44,7 +44,7 @@ archive_source:
   sha256: eed518c157345338e7fe272031d601e29fbda884095987a2d0bdfc918117d005
 render_recovery: []
 ---
-### By Event Type | [Constructed](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/stats2) | [Limited](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/stats3) | [2012 Season](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/stats4) | [Vs. Pro Tour Field](https://web.archive.org/web/20130205000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/stats5)
+### By Event Type | [Constructed](/en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-lifetime-constructed) | [Limited](/en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-lifetime-limited) | [2012 Season](/en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-2012-season) | [Vs. Pro Tour Field](/en/events/2013/ptgtc13/pro-tour-gatecrash-statistics-vs-pro-tour-field)
 
 These statistics show lifetime match records and match win percentages of players invited to Pro Tour *Gatecrash* in Pro Tour and Grand Prix competition (through Grand Prix Nagoya and Toronto 2012).
 

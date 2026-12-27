@@ -72,8 +72,8 @@ In case you're wondering whether I've finally gone crazy (sadly, you're off by a
 
 This document is divided into three sections, hyperlinked for your convenience.
 
-*   [**Comprehensive Rules Changes**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a1)
+*   [**Comprehensive Rules Changes**](/en/articles/feature/2007/09-26-lorwyn-comprehensive-rules-changes)
 
-*   [**Normal Oracle Changes**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a2). This covers 48 cards, only 11 of which have functional changes.
+*   [**Normal Oracle Changes**](/en/articles/feature/2007/09-26-lorwyn-oracle-changes). This covers 48 cards, only 11 of which have functional changes.
 
-*   [**The Grand Creature Type Update**](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/424a3). The big one, covering 1197 cards! Some of you will approve, others won't. But it had to happen.
+*   [**The Grand Creature Type Update**](/en/articles/feature/2007/09-26-the-grand-creature-type-update). The big one, covering 1197 cards! Some of you will approve, others won't. But it had to happen.

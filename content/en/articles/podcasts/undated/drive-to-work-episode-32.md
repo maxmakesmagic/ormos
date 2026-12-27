@@ -39,7 +39,7 @@ render_recovery: []
 ---
 [**Episode 32** ](https://media.ormos.uk/fd/24/fd2411067c8516b47286305820c79ebc9ef7229691b9f3adf4b2fecf59ca3d6e.mp3): *Future Sight, Part 1* (10.5 MB)
 
-During the [Rosewater Rumble](https://web.archive.org/web/20141012032241/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/238), only one set led to two upsets—*Future Sight*. Today, I talk about the design of this somewhat controversial set.
+During the [Rosewater Rumble](/en/articles/makingmagic/2013/03-11-the-rosewater-rumble), only one set led to two upsets—*Future Sight*. Today, I talk about the design of this somewhat controversial set.
 
  
 

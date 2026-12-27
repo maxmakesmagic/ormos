@@ -60,11 +60,11 @@ archive_source:
   sha256: 7ad8379b69ea0d53db6d9670336ea151b0ce6da097af2f2b92926e718bb87930
 render_recovery: []
 ---
-[Eric Froehlich vs. Josh Utter-Leyton (Draft)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm3) 
+[Eric Froehlich vs. Josh Utter-Leyton (Draft)](/en/events/2013/wc13/round-3-value-town) 
 
 ## Eric Froehlich (Jund) vs. Stanislav Cifka (Blue-White-Red Flash)
 
-[Brian Kibler (Domri Gruul) vs. David Ochoa (Jund)](https://web.archive.org/web/20130731000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm5)
+[Brian Kibler (Domri Gruul) vs. David Ochoa (Jund)](/en/events/2013/wc13/round-5-hellriding-the-waves)
 
 * * *
 

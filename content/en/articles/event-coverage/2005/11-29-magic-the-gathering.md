@@ -61,8 +61,8 @@ Fear not! Our illustrious team of snoops, sleuths, peepers and finks are on hand
 
 ## TABLE OF CONTENTS
 
-*   [Day 1 Blog Archive](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/blog1): The Hall of Famers, Play of the Day, Ted in China, News and Notes, and more!
-*   [Day 2 Blog Archive](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/blog2): Draft 1 Notes, Info on Alex, Catching up With Kenji, Pretty Pictures, and more!
+*   [Day 1 Blog Archive](/en/events/2005/worlds05/event-coverage-daily-mtg-magic-the-gathering-2): The Hall of Famers, Play of the Day, Ted in China, News and Notes, and more!
+*   [Day 2 Blog Archive](/en/events/2005/worlds05/event-coverage-daily-mtg-magic-the-gathering-3): Draft 1 Notes, Info on Alex, Catching up With Kenji, Pretty Pictures, and more!
 *   [Day 3 Blog Archive](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/blog3): POY Updates, Top Pro Play, Looking Ahead to Friday, and more!
 *   [10:45 am](#1) - Repeat Performers
 *   [1:34 pm](#2) - Living Up to the Hype (so far)
@@ -108,7 +108,7 @@ And man, what was going on with '04? Clearly a season of chumps!
 
  
 
-Day 4 at Worlds means National Team competition. In early Worlds events this day pitted 4-person national teams against each other in a series of team sealed deck matches. Later the format was switched to 3-person teams, allowing 3 on 3 team Rochester drafts, considered by many to be the most skill-testing format on the Tour. (If you're new to the format, there's a quick explanation in Scott Wills' article ["Teaming Up"](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/sw44).) Each round has 9 points at stake, winning team takes all.
+Day 4 at Worlds means National Team competition. In early Worlds events this day pitted 4-person national teams against each other in a series of team sealed deck matches. Later the format was switched to 3-person teams, allowing 3 on 3 team Rochester drafts, considered by many to be the most skill-testing format on the Tour. (If you're new to the format, there's a quick explanation in Scott Wills' article ["Teaming Up"](/en/articles/limitedinformation/2004/12-13-teaming-up).) Each round has 9 points at stake, winning team takes all.
 
 ![](https://i.ormos.uk/64/07/6407637501969435b09aef3359acb899f2ce933eac0e683873465667a4cff489.jpg)*The U.S. took down Portugal in the first round of team play.*
 
@@ -311,7 +311,7 @@ Here is a little something for you 40-card aficionados. Raphael Levy decided to 
   
 ![](https://i.ormos.uk/53/b7/53b7033e6abb75277ab11bab065fd027b94389fde26eff5c0ebda9dd7faf1936.jpg)*It's like the outdoors, but not quite…*
 
-Orchestrating a Pro Tour goes way beyond just keeping the rounds running. Enormous thought and effort (and money) is put into the design and logistics of every venue, as members of Organized Play seek to outdo themselves with each new event to provide the players with the best gaming experience possible. While I was working on a [photo piece](https://web.archive.org/web/20051129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/pe1) earlier this morning I ran into event manager Renee Roub, who had some cool trivia about putting together this year's set.
+Orchestrating a Pro Tour goes way beyond just keeping the rounds running. Enormous thought and effort (and money) is put into the design and logistics of every venue, as members of Organized Play seek to outdo themselves with each new event to provide the players with the best gaming experience possible. While I was working on a [photo piece](/en/events/2005/worlds05/photo-essay-your-worlds-05-guided-tour) earlier this morning I ran into event manager Renee Roub, who had some cool trivia about putting together this year's set.
 
 First off, many people have commented on the three dramatic light boxes that tower around the edges of the hall.
 

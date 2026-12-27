@@ -89,7 +89,7 @@ render_recovery: []
 ---
 ### Designing a Nice Hat
 
-Remember when I first posted vague playtest cards in [an article last month](https://web.archive.org/web/20040507000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af6)? Wasn’t that great? One of them, you may recall, was called simply “HAT.”
+Remember when I first posted vague playtest cards in [an article last month](/en/articles/latestdevelopments/2004/03-19-a-proxy-mation)? Wasn’t that great? One of them, you may recall, was called simply “HAT.”
 
 ![](https://i.ormos.uk/a0/9b/a09b103f6aca9d90a1e0a5f92a6b2617f9cae0ce55a84693017537c91de03a4c.jpg)
 

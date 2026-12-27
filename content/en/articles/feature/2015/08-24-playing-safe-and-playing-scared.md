@@ -147,7 +147,7 @@ Finally, act on your decision—but remember to reevaluate often if anything cha
 
 # Get to Know Your Instincts
 
-Some players naturally lean toward being aggressive, and don't play safe as often as they should. Other players naturally lean toward being conservative, and too often cross the line into playing scared. I'd like to share a very important concept that Hall of Fame pro Zvi Mowshowitz [once highlighted](https://web.archive.org/web/20150824000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/zm42):
+Some players naturally lean toward being aggressive, and don't play safe as often as they should. Other players naturally lean toward being conservative, and too often cross the line into playing scared. I'd like to share a very important concept that Hall of Fame pro Zvi Mowshowitz [once highlighted](/en/articles/theplaysthething/2006/04-25-systemic-thought):
 
 *". . .You need to get to know your instincts. It's not about good or bad instincts, it's about the biases that your instincts display. Watch to see which way you naturally lean. If you tend to focus on controlling the game all the time, then when the decision is close, choose the non-controlling path. If you tend to be hyper-aggressive, this is where you hold back. That helps protect you from yourself. . ."*
 

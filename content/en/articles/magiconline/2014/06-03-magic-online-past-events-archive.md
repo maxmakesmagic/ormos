@@ -85,39 +85,39 @@ render_recovery: []
 
 ### 2013
 
-*   [2013 *Magic Online* Championship Player Profiles, Part 1](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/290)
-*   [2013 *Magic Online* Championship Player Profiles, Part 2](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/291)
-*   [2013 *Magic Online* Championship Player Profiles, Part 3](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/292)
-*   [2013 *Magic Online* Championship Winner](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/03312014/mocchamp)
-*   [2013 *Magic Online* Championship Decklists](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs13/standarddecklists)
+*   [2013 *Magic Online* Championship Player Profiles, Part 1](/en/articles/makingmagic/2014/03-10-mocs-2013-profiles-part-1)
+*   [2013 *Magic Online* Championship Player Profiles, Part 2](/en/articles/magiconline/2014/03-17-mocs-2013-profiles-part-2)
+*   [2013 *Magic Online* Championship Player Profiles, Part 3](/en/articles/makingmagic/2014/03-24-mocs-2013-profiles-part-3)
+*   [2013 *Magic Online* Championship Winner](/en/articles/magiconline/2014/03-31-2013-magic-online-championship-winner)
+*   [2013 *Magic Online* Championship Decklists](/en/events/2014/mocs13/magic-online-championship-2013-standard-decklists)
 *   [Lessons from the 2013 *Magic Online* Championship](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/pr/293)
 
 ### 2012
 
-*   [2012 *Magic Online* Championship Winner](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mocs12/welcome)
-*   [2012 *Magic Online* Championship Winning Deck List](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/deck/1195a)
+*   [2012 *Magic Online* Championship Winner](/en/events/2013/mocs12/butakov-tramples-his-way-past-the-opposition)
+*   [2012 *Magic Online* Championship Winning Deck List](/en/articles/daily-deck/2013/03-25-2012-magic-online-championship-winning-decklist)
 
 ### 2011
 
-*   [2011 *Magic Online* Championship Profiles](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/mocsprofiles)
-*   [2011 *Magic Online* Championship Coverage Day 1](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/featureMOCS1)
-*   [2011 *Magic Online* Championship Coverage Day 2](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/featureMOCS2)
-*   [2011 *Magic Online* Championship Coverage Finals](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds11/mocsfinal)
+*   [2011 *Magic Online* Championship Profiles](/en/events/2011/worlds11/feature-magic-online-championship-profiles)
+*   [2011 *Magic Online* Championship Coverage Day 1](/en/events/2011/worlds11/feature-magic-online-championship-day-one-standard)
+*   [2011 *Magic Online* Championship Coverage Day 2](/en/events/2011/worlds11/feature-magic-online-championship-day-two-innistrad-draft)
+*   [2011 *Magic Online* Championship Coverage Finals](/en/events/2011/worlds11/2011-magic-online-championship-final)
 
 ### 2010
 
-*   [2010 *Magic Online* Championship Player Profiles](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/twtw/117)
-*   [2010 *Magic Online* Championship Coverage Day 1](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/d1mowc2)
-*   [2010 *Magic Online* Championship Coverage Day 1 Video](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/video7)
-*   [2010 *Magic Online* Championship Coverage Day 2](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/branat10/day2)
-*   [2010 *Magic Online* Championship Coverage Day 2 Video](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds10/video9)
-*   [2010 *Magic Online* Championship Coverage Day 3](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/mowc3)
-*   [2010 *Magic Online* Championship Deck Lists](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/decks/mtgo)
+*   [2010 *Magic Online* Championship Player Profiles](/en/articles/theweekthatwas/2010/11-19-meet-the-december-twelve)
+*   [2010 *Magic Online* Championship Coverage Day 1](/en/events/2010/worlds10/magic-online-world-championship-day-one)
+*   [2010 *Magic Online* Championship Coverage Day 1 Video](/en/events/2010/worlds10/video-feature-magic-online-world-championship-day-one-feature-match)
+*   [2010 *Magic Online* Championship Coverage Day 2](/en/events/2010/branat10/day-2-coverage)
+*   [2010 *Magic Online* Championship Coverage Day 2 Video](/en/events/2010/worlds10/video-feature-magic-online-championsihp-day-two)
+*   [2010 *Magic Online* Championship Coverage Day 3](/en/events/2010/worlds10/2010-magic-the-gathering-world-championships-feature-online-world-championships)
+*   [2010 *Magic Online* Championship Deck Lists](/en/events/2010/worlds10/2010-magic-online-world-championships-deck-lists)
 
 ### 2009
 
-*   [2009 *Magic Online* Championship Coverage Day 1](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds09/feature/2009mocs)
-*   [2009 *Magic Online* Championship Coverage Day 2](https://web.archive.org/web/20140603000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds09/blog2)
+*   [2009 *Magic Online* Championship Coverage Day 1](/en/events/2009/worlds09/day-1-coverage-of-magic-online-championship)
+*   [2009 *Magic Online* Championship Coverage Day 2](/en/events/2009/worlds09/2009-magic-world-championships-blog-day-2)
 
 [Top](#top)
 
@@ -201,59 +201,59 @@ render_recovery: []
 
 ### 2013
 
-*   [Community Cup 2013 Announcement](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/251b)
-*   [Team and Formats](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/259d)
-*   [Wizards Team Announcement](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/261b)
+*   [Community Cup 2013 Announcement](/en/articles/makingmagic/2013/06-14-community-cup-2013-announcement)
+*   [Team and Formats](/en/articles/makingmagic/2013/08-07-community-cup-2013-team-and-formats)
+*   [Wizards Team Announcement](/en/articles/magiconline/2013/08-20-wizards-team-announcement)
 *   [Walking the Planes, Episode 17: "He's Not that Good Anymore"](https://www.youtube.com/watch?v=TglIDt6R2RE)
-*   [Community Cup Starts Friday!](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1309)
-*   [2013 *Magic Online* Community Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/welcome)
-*   [Community Wins the 2013 Community Cup!](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/09022013)
+*   [Community Cup Starts Friday!](/en/articles/arcana/2013/08-29-community-cup-starts-friday)
+*   [2013 *Magic Online* Community Cup](/en/events/2013/mtgoccup13/2013-magic-online-community-cup)
+*   [Community Wins the 2013 Community Cup!](/en/articles/feature/2013/09-02-community-wins-the-2013-community-cup)
 *   [Ironroot Chef Decklists](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootdecklists)
 
 ### 2012
 
-*   [The 2012 Community Cup Team](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1063)
-*   [The 2012 Community Cup Wizards Team](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1085)
-*   [Community Cup’s Formats & Stakes](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1078)
-*   [Community Cup Multiball](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgoccup12/multiball)
-*   [Community Team Learns the Sorrow of Defeat](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup12/welcome)
+*   [The 2012 Community Cup Team](/en/articles/arcana/2012/09-19-the-2012-community-cup-team)
+*   [The 2012 Community Cup Wizards Team](/en/articles/feature/2012/10-19-the-2012-community-cup-our-team)
+*   [Community Cup’s Formats & Stakes](/en/articles/arcana/2012/10-10-community-cups-formats-stakes)
+*   [Community Cup Multiball](/en/events/2012/mtgoccup12/community-cup-multiball)
+*   [Community Team Learns the Sorrow of Defeat](/en/events/2012/mtgoccup12/community-team-learns-the-sorrow-of-defeat)
 
 ### 2011
 
-*   [Community Cup Details](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/05192011d)
-*   [2011 Community Cup: The Community Team](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/717)
-*   [2011 Community Cup: The Wizards Team](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/722)
-*   [2011 Community Cup Coverage](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/thu)
-*   [Community Cup Begins!](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/06132011e)
-*   [*Magic Online* Community Cup: Wednesday](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/wed)
-*   [Community Team Makes It Three in a Row](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/welcome)
+*   [Community Cup Details](/en/articles/magiconline/2011/05-19-2011-magic-online-community-cup-details)
+*   [2011 Community Cup: The Community Team](/en/articles/arcana/2011/05-24-2011-community-cup-the-community-team)
+*   [2011 Community Cup: The Wizards Team](/en/articles/arcana/2011/05-31-2011-community-cup-the-wizards-team)
+*   [2011 Community Cup Coverage](/en/events/2011/mtgoccup11/magic-online-community-cup-thursday)
+*   [Community Cup Begins!](/en/articles/magiconline/2011/06-14-magic-online-2011-community-cup-begins)
+*   [*Magic Online* Community Cup: Wednesday](/en/events/2011/mtgoccup11/magic-online-community-cup-wednesday)
+*   [Community Team Makes It Three in a Row](/en/events/2011/mtgoccup11/community-team-makes-it-three-in-a-row)
 
 ### 2010
 
-*   [2010 Community Cup Invitees Announced!](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/04202010e)
-*   [2010 Community Cup Wizards of the Coast Team Announced](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/other/05182010d)
-*   [*Magic Online* Community Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/440)
+*   [2010 Community Cup Invitees Announced!](/en/articles/magiconline/2010/04-20-2010-community-cup-invitees-announced)
+*   [2010 Community Cup Wizards of the Coast Team Announced](/en/articles/feature/2010/06-02-2010-community-cup-wizards-of-the-coast-team-announced)
+*   [*Magic Online* Community Cup](/en/articles/magiconline/2010/04-30-magic-online-community-cup)
 *   [*Magic Online* Community Cup: Touring Seattle](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/tuesdaytour)
-*   [Photo Essay: Out and About at the Community Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/photoessay)
-*   [*Magic Online* Community Cup: Thursday](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/wednesday)
-*   [*Magic Online* Community Cup: Unified Standard Deck Lists](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/welcome)
-*   [*Magic Online* Community Cup: Mirrodin Booster Draft Deck Lists](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/mirrodindecks)
-*   [*Magic Online* Community Cup: Rise of the Eldrazi Sealed Deck Lists](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/roedecks)
-*   [*Magic Online* Community Cup: Standard Results](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/standardresults)
-*   [Community Team Captures the Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/welcome)
+*   [Photo Essay: Out and About at the Community Cup](/en/events/2010/mtgoccup10/photo-essay-out-and-about-at-the-community-cup)
+*   [*Magic Online* Community Cup: Thursday](/en/events/2010/mtgoccup10/magic-online-community-cup-wednesday)
+*   [*Magic Online* Community Cup: Unified Standard Deck Lists](/en/events/2011/mtgoccup11/community-team-makes-it-three-in-a-row)
+*   [*Magic Online* Community Cup: Mirrodin Booster Draft Deck Lists](/en/events/2010/mtgoccup10/magic-online-community-cup-mirrodin-booster-draft-deck-lists)
+*   [*Magic Online* Community Cup: Rise of the Eldrazi Sealed Deck Lists](/en/events/2010/mtgoccup10/magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-lists)
+*   [*Magic Online* Community Cup: Standard Results](/en/events/2010/mtgoccup10/magic-online-community-cup-standard-results)
+*   [Community Team Captures the Cup](/en/events/2010/mtgoccup10/community-team-captures-the-cup)
 
 ### 2009
 
-*   [Community Cup Challenge: Meet the Wizards Team](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/other/102909a)
-*   [Coverage of the 2009 *Magic Online* Community Cup Challenge](https://web.archive.org/web/20140603000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/mtgoccup09/welcome)
-*   [*Magic Online* Community Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/activity/440)
+*   [Community Cup Challenge: Meet the Wizards Team](/en/articles/magiconline/2009/10-29-community-cup-challenge-meet-the-wizards-team)
+*   [Coverage of the 2009 *Magic Online* Community Cup Challenge](/en/events/2009/mtgoccup09/coverage-of-the-2009-magic-online-community-cup-challenge)
+*   [*Magic Online* Community Cup](/en/articles/magiconline/2010/04-30-magic-online-community-cup)
 *   [*Magic Online* Community Cup: Touring Seattle](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/tuesdaytour)
-*   [Photo Essay: Out and About at the Community Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/photoessay)
-*   [*Magic Online* Community Cup: Thursday](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/wednesday)
-*   [*Magic Online* Community Cup: Unified Standard Deck Lists](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup11/welcome)
-*   [*Magic Online* Community Cup: Mirrodin Booster Draft Deck Lists](https://web.archive.org/web/20140603000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/mirrodindecks)
-*   [*Magic Online* Community Cup: Rise of the Eldrazi Sealed Deck Lists](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/roedecks)
-*   [*Magic Online* Community Cup: Standard Results](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/standardresults)
-*   [Community Team Captures the Cup](https://web.archive.org/web/20140603000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/welcome)
+*   [Photo Essay: Out and About at the Community Cup](/en/events/2010/mtgoccup10/photo-essay-out-and-about-at-the-community-cup)
+*   [*Magic Online* Community Cup: Thursday](/en/events/2010/mtgoccup10/magic-online-community-cup-wednesday)
+*   [*Magic Online* Community Cup: Unified Standard Deck Lists](/en/events/2011/mtgoccup11/community-team-makes-it-three-in-a-row)
+*   [*Magic Online* Community Cup: Mirrodin Booster Draft Deck Lists](/en/events/2010/mtgoccup10/magic-online-community-cup-mirrodin-booster-draft-deck-lists)
+*   [*Magic Online* Community Cup: Rise of the Eldrazi Sealed Deck Lists](/en/events/2010/mtgoccup10/magic-online-community-cup-rise-of-the-eldrazi-sealed-deck-lists)
+*   [*Magic Online* Community Cup: Standard Results](/en/events/2010/mtgoccup10/magic-online-community-cup-standard-results)
+*   [Community Team Captures the Cup](/en/events/2010/mtgoccup10/community-team-captures-the-cup)
 
 [Top](#top)

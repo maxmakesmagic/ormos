@@ -80,15 +80,15 @@ For those who might be new to my column, today is an article I do every year cal
 
 Here are my previous nine articles:
 
-*   [2005](https://web.archive.org/web/20140818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr191)
-*   [2006](https://web.archive.org/web/20140818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr242)
-*   [2007](https://web.archive.org/web/20140818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr292)
-*   [2008](https://web.archive.org/web/20140818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/2)
-*   [2009](https://web.archive.org/web/20140818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/53)
-*   [2010](https://web.archive.org/web/20140818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/110)
-*   [2011](https://web.archive.org/web/20140818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/157)
-*   [2012](https://web.archive.org/web/20140818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/210)
-*   [2013](https://web.archive.org/web/20140818000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/262)
+*   [2005](/en/articles/makingmagic/2005/08-29-state-of-design-2005)
+*   [2006](/en/articles/greatdesignersearch/2006/08-21-state-of-design-2006)
+*   [2007](/en/articles/makingmagic/2007/08-13-state-of-design-2007)
+*   [2008](/en/articles/makingmagic/2008/09-01-state-of-design-2008)
+*   [2009](/en/articles/makingmagic/2009/08-23-state-of-design-2009)
+*   [2010](/en/articles/makingmagic/2010/09-27-state-of-design-2010)
+*   [2011](/en/articles/makingmagic/2011/08-22-state-of-design-2011)
+*   [2012](/en/articles/makingmagic/2012/08-27-state-of-design-2012)
+*   [2013](/en/articles/makingmagic/2013/08-26-state-of-design-2013)
 
 I always start by asking the same question: How was the last year for *Magic* design? My answer for the last year is good but not great. *Theros* is currently the best-selling *Magic* set of all time. I've received a lot of positive comments about the *Theros* block. In addition, players are very upbeat about the other *Magic* products we've created during the last twelve months. But none of that means this last year was perfect. We did a lot of things right but we also made a few mistakes. My goal with *Magic* design is to constantly improve, making each year better than the year before it. In some ways, I feel we did this; but, in some others, we didn't. I'm going to talk about all that today.
 

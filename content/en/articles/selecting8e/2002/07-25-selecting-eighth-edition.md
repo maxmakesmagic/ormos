@@ -72,7 +72,7 @@ render_recovery: []
 ---
 Go to the "Selecting *Eight Edition*" promo page [here](https://web.archive.org/web/20020725000000/http://archive.wizards.com/default.asp?x=mtgcom/vote8e/home).
 
-I received an email from one of my old **Magic** [teammates](https://web.archive.org/web/20020725000000/http://archive.wizards.com/default.asp?x=sideboard/strategy/20020716a) regarding the results of one of the previous *Eighth Edition* votes a few weeks ago. "I strongly suspect this is fixed," he said, hinting that the "weaker" card winning was not a realistic possibility in his eyes.
+I received an email from one of my old **Magic** [teammates](/en/articles/event-coverage/2002/07-16-concepts-of-magic-case-study) regarding the results of one of the previous *Eighth Edition* votes a few weeks ago. "I strongly suspect this is fixed," he said, hinting that the "weaker" card winning was not a realistic possibility in his eyes.
 
 You hurt my feelings. If R&D wanted a particular card in or out of the set, they'd just put it in, and there wouldn't even be a vote. There's no elaborate setup here, folks; all there results are pure 100% public opinion.
 

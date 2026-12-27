@@ -83,7 +83,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-*Born of the Gods* is here. Sort of. We have previewed ten cards—two full cycles—here in this column over [the last](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/283)[two weeks](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/282). For us Limited aficionados (whenever I write "aficionados" I really mean "junkies"), it's that time of the year. It's cold outside here in Seattle, and in many areas of the northern hemisphere. We have drafted the heck out of *Theros* and our eye has begun that familiar wander toward the future. Well kids, the future is revealing itself, and it looks darn sunny. 
+*Born of the Gods* is here. Sort of. We have previewed ten cards—two full cycles—here in this column over [the last](/en/articles/limitedinformation/2014/01-22-the-nyxborn-five)[two weeks](/en/articles/limitedinformation/2014/01-15-divine-inspiration). For us Limited aficionados (whenever I write "aficionados" I really mean "junkies"), it's that time of the year. It's cold outside here in Seattle, and in many areas of the northern hemisphere. We have drafted the heck out of *Theros* and our eye has begun that familiar wander toward the future. Well kids, the future is revealing itself, and it looks darn sunny. 
 
 ![](http://media.wizards.com/images/magic/daily/li/2014/li_wk04_284_cardart_sunbond.jpg)
 
@@ -139,7 +139,7 @@ That's the beautiful thing about tribute: while we think we will be happy no mat
 
 Okay, Fun Police time is done. Some of these cards are so powerful that it's hard to imagine a scenario where you aren't happy to have cast them. Additionally, if you can put yourself in such a good position that either choice is awful for the opponent, these cards can push you over the top.
 
-[Nessian Demolok](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Demolok) is another prime example of this. A 3/3 for five mana is no [Vanilla Test](https://web.archive.org/web/20140129000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15) all-star. A 6/6 for five mana is. So can the Fun Police imagine spots where this card is quite mediocre? 
+[Nessian Demolok](https://web.archive.org/web/20140129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Demolok) is another prime example of this. A 3/3 for five mana is no [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test) all-star. A 6/6 for five mana is. So can the Fun Police imagine spots where this card is quite mediocre? 
 
 Absolutely.
 

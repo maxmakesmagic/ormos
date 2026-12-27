@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-For the first article of 2014, I thought I'd finally talk about something that I've been referencing for a while in my column, something I call "advanced planning." Also known as pre-design, advanced planning is the latest innovation in how we design **Magic** sets. For those interested in impact of advanced design, the last design innovation of this scope and influence was [New World Order](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/mm/172). In today's column, I am going to explain what advanced planning is, talk about how it came to be, and explain why it has revolutionized how we design. I have a lot to cover so let's get started. 
+For the first article of 2014, I thought I'd finally talk about something that I've been referencing for a while in my column, something I call "advanced planning." Also known as pre-design, advanced planning is the latest innovation in how we design **Magic** sets. For those interested in impact of advanced design, the last design innovation of this scope and influence was [New World Order](/en/articles/makingmagic/2011/12-05-new-world-order). In today's column, I am going to explain what advanced planning is, talk about how it came to be, and explain why it has revolutionized how we design. I have a lot to cover so let's get started. 
 
 ### What Is Advanced Design?
 
@@ -91,13 +91,13 @@ Before I explain how exactly advanced design has changed how we design, I need t
 
 ### Once Upon a Time
 
-Our story begins directly after the end of the [second Great Designer Search](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/133). [Ethan Fleischer](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) won the event and was awarded a six-month design internship. [Shawn Main](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) came in 2nd and managed to get another internship, this one with the **Magic** Digital Ramp;D team (the ones responsible for overseeing things like **Magic** and **Duels of the Planeswalkers**). 
+Our story begins directly after the end of the [second Great Designer Search](/en/articles/greatdesignersearch2/2011/03-07-the-great-designer-search-2). [Ethan Fleischer](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=ethan%20fleischer) won the event and was awarded a six-month design internship. [Shawn Main](https://web.archive.org/web/20131219000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Shawn%20Main) came in 2nd and managed to get another internship, this one with the **Magic** Digital Ramp;D team (the ones responsible for overseeing things like **Magic** and **Duels of the Planeswalkers**). 
 
 ![](https://i.ormos.uk/fa/25/fa254846e79c76b912863128075351413aa1d4d20d27d3dc06a65bc6f8a88969.jpg)
 
 [Hundred-Handed One](https://web.archive.org/web/20131219000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hundred-Handed+One) | Art by [Brad Rigney](https://web.archive.org/web/20131219000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoileramp;method=visualamp;action=advancedamp;artist=%5B%22Brad%20Rigney%22%5D)
 
-The second Great Designer Search was run a little differently than [the first](https://web.archive.org/web/20131219000000/https://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/designersearch/home) because I was looking for a different type of designer. One of my jobs as head designer is to do a lot of holistic, "big picture" design. We felt we were low on visionary-style designers so we set out to find some with the second GDS. That is why we focused more on worldbuilding and had the designers work on crafting their worlds during all of the final challenges. 
+The second Great Designer Search was run a little differently than [the first](/en/articles/greatdesignersearch/undated/the-great-designer-search) because I was looking for a different type of designer. One of my jobs as head designer is to do a lot of holistic, "big picture" design. We felt we were low on visionary-style designers so we set out to find some with the second GDS. That is why we focused more on worldbuilding and had the designers work on crafting their worlds during all of the final challenges. 
 
 Ethan and Shawn had been brought on because I saw potential in them to learn how to build blocks, an important and underserved skill set. I had six months to further evaluate them and I was eager to see if this potential panned out. After thinking about how best to both teach and evaluate this skill, I decided to do something a little radical.
 
@@ -224,7 +224,7 @@ I take a break from *Theros* design to talk about how Ramp;D decides what rarity
 *   [**Episode 79**](https://media.ormos.uk/8f/58/8f58d332c15f5236322f84233b3d5840efac9f96906fec7dfd11cd1feee264a4.mp3): *Green* (16.8 MB)
 *   [**Episode 78**](https://media.ormos.uk/2e/1d/2e1df8760bb0a7983d8ca58fd9c42db28027f5637c70a075cc8bcb8aba1b707c.mp3): *PT1 Video* (15.1 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20131219000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

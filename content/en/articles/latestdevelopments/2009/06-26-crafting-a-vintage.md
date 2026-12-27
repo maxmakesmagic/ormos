@@ -136,7 +136,7 @@ Late this spring, we identified that [Force of Will](https://web.archive.org/web
 
 ![](https://i.ormos.uk/b9/b0/b9b012c44c17d7702b45eebf98952ee2d972572c28aa0b01d97a2bfb4f3779c1.jpg)
 
-We [announced last Friday](https://web.archive.org/web/20090626000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/43d) how the format was changing. Here's an explanation of each choice we made.
+We [announced last Friday](/en/articles/feature/2009/06-19-june-19-2009-dci-banned-restricted-list-announcement-2) how the format was changing. Here's an explanation of each choice we made.
 
 ### [Thirst for Knowledge](https://web.archive.org/web/20090626000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thirst+for+Knowledge) is restricted.
 
@@ -190,7 +190,7 @@ I hope you enjoyed this glimpse into how we approach formats like Vintage that u
 
 ![](https://i.ormos.uk/ae/6e/ae6eec43b68132d7d42fecc4948432ba2dbe51424f6051e92e27b6e78e772ba7.jpg)
 
-As you might have seen in the [Visual Spoiler](https://web.archive.org/web/20090626000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2010) or in [Mike Flores's article yesterday](https://web.archive.org/web/20090626000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/td/44), we considered carefully and playtested extensively. Come back next week to see what else we've been up to!
+As you might have seen in the [Visual Spoiler](https://web.archive.org/web/20090626000000/http://archive.wizards.com/magic/tcg/products.aspx?x=mtg/tcg/products/magic2010) or in [Mike Flores's article yesterday](/en/articles/top-decks/2009/06-25-new-job-opportunities), we considered carefully and playtested extensively. Come back next week to see what else we've been up to!
 
 ### Last Week's Poll
 

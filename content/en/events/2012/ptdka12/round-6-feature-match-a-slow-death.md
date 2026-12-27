@@ -76,11 +76,11 @@ archive_source:
   sha256: 6618746fd5325edaba1f25d7c2952e37d7e5479b3552349986ecb0995ba1a39b
 render_recovery: []
 ---
-[Andre Mueller (Grand Summoning) vs. Adam Yurchick (White-Blue Delver)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_5)
+[Andre Mueller (Grand Summoning) vs. Adam Yurchick (White-Blue Delver)](/en/events/2012/ptdka12/round-5-feature-match-something-wicked-this-way-comers)
 
 ## Carrie Oliver vs. Ricky Sidher (Draft)
 
-[Reid Duke vs Christian Calcano (Draft)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_7)
+[Reid Duke vs Christian Calcano (Draft)](/en/events/2012/ptdka12/round-7-feature-match-a-morbid-battle)
 
 With five rounds of Standard play out of the way, Carrie Oliver of Britain and Ricky Sidher of the United States sat down with forty cards in their hands. The new format for the final three rounds of the day? *Dark Ascension*/*Innistrad* draft. Both were playing to keep hopes of Day Two strong, and shuffled quietly with little talk while waiting for the round to start.
 

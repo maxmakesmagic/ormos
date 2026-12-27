@@ -87,7 +87,7 @@ render_recovery: []
 ---
 **If you're here to read about the job opening, you need to go to the end of the column. I recommend you get there by reading through column, but I'll leave that decision up to you.**
 
-Welcometo *Fifth Dawn* Previews, Week Two. Last week I talked about the “machine” theme that helped craft the *Fifth Dawn* initial design. Today I'm going to talk about the second major theme: five-color play. Not multi-color play mind you, but five-color play. What does that mean? *Fifth Dawn* includes numerous cards that encourage you to play spells using all five colors. You got a small glimpse of this theme last week in [Brian David Marshall's column](https://web.archive.org/web/20040510000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd122) with the Bringer of the Black Dawn.
+Welcometo *Fifth Dawn* Previews, Week Two. Last week I talked about the “machine” theme that helped craft the *Fifth Dawn* initial design. Today I'm going to talk about the second major theme: five-color play. Not multi-color play mind you, but five-color play. What does that mean? *Fifth Dawn* includes numerous cards that encourage you to play spells using all five colors. You got a small glimpse of this theme last week in [Brian David Marshall's column](/en/articles/swimmingwithsharks/2004/05-05-color-me-impressed) with the Bringer of the Black Dawn.
 
 But the Bringers are merely a cycle of cards. Today in my preview I'm going to show off a new keyword mechanic – sunburst. What does it do? Why don't I let my preview card speak for itself:
 

@@ -74,7 +74,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-This past weekend crowned a number of new 2010 [National Champions](https://web.archive.org/web/20100826000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/105). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and [Pyromancer Ascension](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
+This past weekend crowned a number of new 2010 [National Champions](/en/articles/feature/2010/08-22-utter-leyton-johannsen-and-jackson-crowned-national-champs). Even better—especially for you at home, who were not lucky enough to view the action in real life—we have some awesome new looks at some of our favorite archetypes ... plus a couple of brand new ones! One of the most diverse—inspired even—Standard formats in years continues with names you might already know, like Mythic Conscription and [Pyromancer Ascension](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer+Ascension), plus soon-to-be favorites like Dredge-uh-Vine and Soul Sisters. Let's go!
 
 ![](http://media.wizards.com/images/magic/daily/td/td105_chart1.jpg)  
 
@@ -402,7 +402,7 @@ And there were all kinds of different factors around when to get an [Eye of Ugin
 
 One of the limitations we have lamented for some weeks is the seeming randomness of ramp-on-ramp mirrors. It often feels like one mage has two accelerators and the other—especially on the draw—has his or her hands tied (or is forced to mulligan without a way to get big faster).
 
-[![](http://media.wizards.com/images/magic/daily/td/td105_solRIng.jpg)](https://web.archive.org/web/20100826000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/356)  
+[![](http://media.wizards.com/images/magic/daily/td/td105_solRIng.jpg)](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2)  
 
 Out of the sideboard Conrad played a tiny [Sol Ring](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sol+Ring), inspired by none other than Zvi Mowshowitz. [Joraga Treespeaker](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Joraga+Treespeaker) lets the player on the draw (or any ramp in a sideboarded game) to start the acceleration game a turn sooner, and for that matter, to break serve.
 

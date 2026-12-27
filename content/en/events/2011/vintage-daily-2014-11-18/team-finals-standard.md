@@ -84,7 +84,7 @@ archive_source:
   sha256: cd9174bcf9e1500a1fce7969f4e4d7ad9efcf70dba5b36c3b540e5e70d743baa
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111119000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/tfmodern)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2011/worlds11/team-finals-modern)
 
   
 [Fujimoto Tomoya  

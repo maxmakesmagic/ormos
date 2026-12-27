@@ -93,7 +93,7 @@ I am flat-out excited about playing with this week's preview card and the mechan
 
 ![](https://i.ormos.uk/90/78/9078dee0980c696fbcddbecbcf121068b0a5d9c1b74cdd1af5797d27f5405e79.jpg)  
 
-I love playing around with untapping creatures. *Shadowmoor* was one of my favorite sets for just that reason and [Triton Tactics](https://web.archive.org/web/20140117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) is just about my number-one combat trick of all time. I can already tell that inspired is going to be shortlisted for my favorite mechanics of the new year. Let's take a quick refresher of how this works [courtesy of Kelly Digges](https://web.archive.org/web/20140117000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/feature/bornofthegodsmechanics). 
+I love playing around with untapping creatures. *Shadowmoor* was one of my favorite sets for just that reason and [Triton Tactics](https://web.archive.org/web/20140117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triton+Tactics) is just about my number-one combat trick of all time. I can already tell that inspired is going to be shortlisted for my favorite mechanics of the new year. Let's take a quick refresher of how this works [courtesy of Kelly Digges](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods). 
 
 > **Inspired**
 > 

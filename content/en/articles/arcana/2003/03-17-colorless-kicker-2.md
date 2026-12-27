@@ -61,7 +61,7 @@ archive_source:
   sha256: 6572385864fa16f0d62ebc94a75af5118e2218362f7ef5d5f2a05c69bcbc99d9
 render_recovery: []
 ---
-In the *Invasion* block, cards with the kicker ability usually contained a part of the [Coalition Symbol](https://web.archive.org/web/20030317000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/31) in their artwork—usually the part associated with the color of the kicker.
+In the *Invasion* block, cards with the kicker ability usually contained a part of the [Coalition Symbol](/en/articles/arcana/2002/02-14-kicker-sacrifice-land-2) in their artwork—usually the part associated with the color of the kicker.
 
 Cards with colorless kickers, however, usually contain the entire symbol in their art. Below are close-ups of four cards from Invasion that have colorless kickers. The Coalition Symbol in the art has been pointed out, but do you know what the cards are? Answers below.
 

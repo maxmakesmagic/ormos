@@ -95,7 +95,7 @@ Why do I bring up this subject in my Making Magic column? Because today I'm goin
 
 ### Taking a Leak
 
-Several months ago, Kyle Murray, one of the **Magic** brand managers, wrote an excellent [article](https://web.archive.org/web/20020930000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/42) explaining why Wizards of the Coast doesn't acknowledge the existence of particular leaks. (If you haven't read Kyle's article, I urge you to do so.) In short, Kyle explained Wizards policy concerning leaks: No comment. We don't talk about leaks, because if we do, we would only further establish their authenticity (good or bad).
+Several months ago, Kyle Murray, one of the **Magic** brand managers, wrote an excellent [article](/en/articles/feature/2002/05-01-what-card-leak) explaining why Wizards of the Coast doesn't acknowledge the existence of particular leaks. (If you haven't read Kyle's article, I urge you to do so.) In short, Kyle explained Wizards policy concerning leaks: No comment. We don't talk about leaks, because if we do, we would only further establish their authenticity (good or bad).
 
 I'm not going to focus on any particular leak; instead, I'm going to talk about leaks in general. My message is this: We at Wizards do not like unauthorized leaks. Why? For exactly the reasons I listed above. Part of what we sell is the mystery of the new set. We consider the adrenaline rush of opening a booster pack and discovering new cards part of what you get when you buy **Magic** cards.
 

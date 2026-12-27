@@ -63,7 +63,7 @@ render_recovery: []
 ---
 The Magic: The Gathering® Grand Prix tournament series is an international circuit of large-scale Qualifier tournaments featuring cash prizes and multiple invitations to Pro Tour™ events.
 
-For some great rates on hotel rooms [Click Here](https://web.archive.org/web/20040116000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/birmingham04/hoteldeals) 
+For some great rates on hotel rooms [Click Here](/en/events/2004/birmingham04/grand-prix-birmingham-2) 
 
 **Win a trip to the Grand Prix in Germany**  
 ...and many other **Magic** prizes!

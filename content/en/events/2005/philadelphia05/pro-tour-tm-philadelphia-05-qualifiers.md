@@ -55,10 +55,10 @@ render_recovery: []
 ---
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <b>TOP 8 DECKLISTS</b>&#10;      <br> Each week during the Pro Tour-Philadelphia qualifying season, we'll be posting decklists from the events that took place that weekend. Bookmark <a href="/en/events/2005/phi05ptq/pro-tourphiladelphia-qualifying-season-extended-top-8-decklists-3">this page</a> and check back every Wednesday for updated decklists! </td>&#10;  </tr>&#10;</tbody></table>
 
- **[North America Qualifiers](https://web.archive.org/web/20121110152102/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers-na)**  
+ **[North America Qualifiers](/en/events/2005/philadelphia05/pro-tourphiladelphia-05-qualifiers-2)**  
  **[Latin America Qualifiers](https://web.archive.org/web/20121110152102/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers-la)**  
  **[Asia Qualifiers](https://web.archive.org/web/20121110152102/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers-asia)**  
- **[Australia/New Zealand Qualifiers](https://web.archive.org/web/20121110152102/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers-aunz)**  
+ **[Australia/New Zealand Qualifiers](/en/events/2005/philadelphia05/pro-tourphiladelphia-05-qualifiers)**  
  **[Europe Qualifiers](https://web.archive.org/web/20121110152102/http://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/philadelphia05/qualifiers-europe)**  
  
 

@@ -99,10 +99,10 @@ Follow live streaming video coverage of Grand Prix Providence at ggslive.com wit
 
 *   *by Brian David-Marshall*
 
-    [Column](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/144): Legacy Writers Roundtable
+    [Column](/en/articles/theweekthatwas/2011/05-27-legacy-writers-roundtable): Legacy Writers Roundtable
 *   *by Mike Flores*
 
-    [Column](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/144): Legacy Crash Course
+    [Column](/en/articles/top-decks/2011/05-26-crash-course): Legacy Crash Course
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/gppro11/grandprix/providence11): Fact Sheet
@@ -117,21 +117,21 @@ Follow live streaming video coverage of Grand Prix Providence at ggslive.com wit
 
 Pairings
 
-[4](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/pairGreen4) [3](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/pairGreen3) [2](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/pairGreen2) [1](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/pairGreen1) 
+[4](/en/events/2011/gppro11/grand-prix-providence-green-round-4-pairings) [3](/en/events/2011/gppro11/grand-prix-providence-green-round-3-pairings) [2](/en/events/2011/gppro11/grand-prix-providence-green-round-2-pairings) [1](/en/events/2011/gppro11/grand-prix-providence-green-round-1-pairings) 
 
 Results
 
-[3](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resGreen3) [2](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resGreen2) [1](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/resGreen1) 
+[3](/en/events/2011/gppro11/grand-prix-providence-green-round-3-results) [2](/en/events/2011/gppro11/grand-prix-providence-green-round-2-results) [1](/en/events/2011/gppro11/grand-prix-providence-green-round-1-results) 
 
 Standings
 
-[3](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standGreen3) [2](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standGreen2) [1](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/standGreen1) 
+[3](/en/events/2011/gppro11/grand-prix-providence-green-round-3-standings) [2](/en/events/2011/gppro11/grand-prix-providence-green-round-2-standings) [1](/en/events/2011/gppro11/grand-prix-providence-green-round-1-standings) 
 
 9 8 7 6 5 
 
 Pairings
 
-[4](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppro11/pairBlue4) [3](/en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-3-pairings) [2](/en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-2-pairings) [1](/en/events/2011/gppro11/grand-prix-providence-blue-round-1-pairings) 
+[4](/en/events/2011/gppro11/grand-prix-providence-blue-round-4-pairings) [3](/en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-3-pairings) [2](/en/articles/event-coverage/2011/05-28-grand-prix-providence-blue-round-2-pairings) [1](/en/events/2011/gppro11/grand-prix-providence-blue-round-1-pairings) 
 
 Results
 
@@ -147,7 +147,7 @@ Standings
 
 *by Brian David-Marshall*
 
-For [my column this week](https://web.archive.org/web/20110528000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/144) I checked in with eight notable Legacy writers to get their take on the format. The response was so in-depth from everyone that we had to shave some answers out of the main column to make it more digestible. But never fear! Those answers live on in this "director's cut" of The Week That Was.
+For [my column this week](/en/articles/theweekthatwas/2011/05-27-legacy-writers-roundtable) I checked in with eight notable Legacy writers to get their take on the format. The response was so in-depth from everyone that we had to shave some answers out of the main column to make it more digestible. But never fear! Those answers live on in this "director's cut" of The Week That Was.
 
 *   **AJ Sacher** is a 21-year-old Pro—who lists "The Road" as his hometown these days—with one Grand Prix Top 8 to his credit. He has been carving up both sides of the StarCityGames.com Open Series and writes a weekly premium column for SCG.
 *   **Adam Barnello** is a 28-year-old engineer from Syracuse, New York who writes weekly about Legacy for Channel[Fireball](https://web.archive.org/web/20110528000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and is also an admin for the Legacy resource MTGThesource.com.

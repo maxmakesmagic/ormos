@@ -86,7 +86,7 @@ However, there is one little twist.
 
 # Ironroot Chef (Friday)
 
-Ironroot Chef returns [after a successful run last year!](https://web.archive.org/web/20140814000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup13/ironrootchef)
+Ironroot Chef returns [after a successful run last year!](/en/events/2013/mtgoccup13/ironroot-chef-rules-and-judging)
 
 In Ironroot Chef, players will build and play Standard Constructed decks with a couple of spices added to the rules.
 

@@ -99,7 +99,7 @@ Let me take a moment to explain why what Bill did was so out there. Normally on 
 
 ![](https://i.ormos.uk/a9/4e/a94e4450fd6c59e25a6ac64d49f340870254997d588e8f0255dbd58bb4996b31.jpg)
 
-The Jund team (Jund is the red-centered shard with black and green) was led by Bill and also included Mark Globus (of Great Designer Search fame) and Mike Turian (of Pro Tour Hall of Fame fame). They were responsible for fleshing the following world: (taken from Doug Beyer's [feature article](https://web.archive.org/web/20080915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/3) on *Shards of Alara*)
+The Jund team (Jund is the red-centered shard with black and green) was led by Bill and also included Mark Globus (of Great Designer Search fame) and Mike Turian (of Pro Tour Hall of Fame fame). They were responsible for fleshing the following world: (taken from Doug Beyer's [feature article](/en/articles/feature/2008/09-09-alara-a-world-broken) on *Shards of Alara*)
 
  
 
@@ -127,7 +127,7 @@ Ken liked this idea enough that he sent it to Bill, the lead of the Jund design 
 
 ### Into the Grixis
 
-Time to cut away to a different shard design team: Grixis. The Grixis design team was led by Devin Low and included Erik Lauer and Brian Tinsman. (For those that feel I only ever tell design stories involving myself, I'll point out that this story involves the only two shard design teams I wasn't on.) Here's the lowdown on Grixis (again from [Doug's feature](https://web.archive.org/web/20080915000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/3)):
+Time to cut away to a different shard design team: Grixis. The Grixis design team was led by Devin Low and included Erik Lauer and Brian Tinsman. (For those that feel I only ever tell design stories involving myself, I'll point out that this story involves the only two shard design teams I wasn't on.) Here's the lowdown on Grixis (again from [Doug's feature](/en/articles/feature/2008/09-09-alara-a-world-broken)):
 
  
 

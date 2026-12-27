@@ -153,4 +153,4 @@ If you realize that you're probably going to lose if your opponent has a removal
 Four days and counting... Are you ready?
 
   
-[![](https://i.ormos.uk/64/e7/64e77e27514d181ddc4d77af91a9edb4a54cece27aad91ef7de63ce9eb22d18e.jpg)](https://web.archive.org/web/20121221090408/http://www.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/49/6f/496fde04a5043fd14ec8325754a8fb7f60db055ac80d8338e5fa2b29c03b79f3.jpg)](https://web.archive.org/web/20110503000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/141)
+[![](https://i.ormos.uk/64/e7/64e77e27514d181ddc4d77af91a9edb4a54cece27aad91ef7de63ce9eb22d18e.jpg)](https://web.archive.org/web/20121221090408/http://www.wizards.com/Magic/TCG/products.aspx?x=mtg/tcg/products/newphyrexia)[![](https://i.ormos.uk/49/6f/496fde04a5043fd14ec8325754a8fb7f60db055ac80d8338e5fa2b29c03b79f3.jpg)](/en/articles/seriousfun/2011/05-03-hungry-eyes)

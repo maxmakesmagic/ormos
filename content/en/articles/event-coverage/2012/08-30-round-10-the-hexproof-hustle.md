@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jon Finkel vs. Alexander Hayne (Draft)](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm9)
+[Jon Finkel vs. Alexander Hayne (Draft)](/en/events/2012/tpc12/round-9-falcon-punch)
 
 ## David Ochoa (Zoo) vs. Paulo Vitor Damo da Rosa (Zoo)
 
-[Paulo Vitor Damo da Rosa vs. Shouta Yasooka](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
+[Paulo Vitor Damo da Rosa vs. Shouta Yasooka](/en/events/2012/tpc12/round-11-relics-take-on-vials)
 
 A few minutes before this round started, Paulo Vitor Damo da Rosa beat David Ochoa in the final **Magic** 2013 draft match of the tournament. Ochoa didn't have to wait long to get his rematch as the two teammates (who are both 5-4, and need to 3-0 the remaining Modern rounds to have a chance to Top 4) now get to play against each other in a 73-card Domain Zoo mirror match.
 

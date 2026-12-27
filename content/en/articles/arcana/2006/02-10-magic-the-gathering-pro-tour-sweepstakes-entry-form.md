@@ -65,4 +65,4 @@ render_recovery: []
 
 Thanks for your entry! We have received your information. Winners will hear from us in 7-10 days.
 
-[Pro Tour Honolulu information](https://web.archive.org/web/20060210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/facts)
+[Pro Tour Honolulu information](/en/events/2005/honolulu06/2006-pro-tourhonolulu)

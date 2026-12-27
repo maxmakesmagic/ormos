@@ -93,7 +93,7 @@ Welcome to Devotion Week. This week, we'll be talking all about the devotion mec
 
 *Fifth Dawn* of a Mechanic
 
-The origin of devotion goes back to the design of *Fifth Dawn*, the third set in the *Mirrodin* block. It was a quirky design team that included myself as the team lead, [Randy Buehler](https://web.archive.org/web/20131202000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Randy%20Buehler) (who at the time was a **Magic** developer), [Greg Marques](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gregory%20Marques) (a man who would later come to work for Wizards but at the time did not—[here is the story](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr122) of how he got on the design team while not working at Wizards), and [Aaron Forsythe](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe). Be aware that, at the time, Aaron didn't work in Ramp;D. He was the original editor-in-chief of magicthegathering.com. Randy suggested including Aaron to get a different vantage point and allow for a pretty cool article.
+The origin of devotion goes back to the design of *Fifth Dawn*, the third set in the *Mirrodin* block. It was a quirky design team that included myself as the team lead, [Randy Buehler](https://web.archive.org/web/20131202000000/http://archive.wizards.com/magic/magazine/archive.aspx?author=Randy%20Buehler) (who at the time was a **Magic** developer), [Greg Marques](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Gregory%20Marques) (a man who would later come to work for Wizards but at the time did not—[here is the story](/en/articles/makingmagic/2004/05-03-dawn-of-a-new-day) of how he got on the design team while not working at Wizards), and [Aaron Forsythe](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Aaron%20Forsythe). Be aware that, at the time, Aaron didn't work in Ramp;D. He was the original editor-in-chief of magicthegathering.com. Randy suggested including Aaron to get a different vantage point and allow for a pretty cool article.
 
 Aaron ended up doing awesomely, coming up with both the two new mechanics in the set, scry and sunburst. This would lead us to giving him a job in Ramp;D. Aaron would ultimately parlay that into a job as the director of **Magic** Ramp;D. Anyway, in *Fifth Dawn* design, Aaron turned in the following card:
 
@@ -247,7 +247,7 @@ This podcast is my last one in my series on card types. It's finally time to tal
 *   [**Episode 72**](https://media.ormos.uk/c2/b0/c2b085d585266b13eef4814fa45e7f00010ba511f1fec6747142c8b260888640.mp3): *Odyssey, Part 4* (22.0 MB)
 *   [**Episode 71**](https://media.ormos.uk/d0/3f/d03f3ea35d8c02dcd053111cd2d9a920c8cda64b4034f48234e47ff467b3c75e.mp3): *Odyssey, Part 3* (16.3 MB)  
 
-*   [**Complete Drive To Work Podcast Archive**](https://web.archive.org/web/20131202000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/mm/drivetowork)
+*   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)
 
   
   

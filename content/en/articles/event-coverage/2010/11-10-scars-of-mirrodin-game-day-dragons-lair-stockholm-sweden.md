@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-*Thanks to tournament organizer Eskil Myrenberg for the deck lists. For more Scars of Mirrodin Game Day deck lists, [click here](https://web.archive.org/web/20101110000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/somgameday/welcome).*
+*Thanks to tournament organizer Eskil Myrenberg for the deck lists. For more Scars of Mirrodin Game Day deck lists, [click here](/en/events/2010/somgameday/scars-of-mirrodin-game-day-deck-lists).*
 
 <section class="archive-deck" data-deck id="martin_berlin">
 <h2>Martin Berlin</h2>

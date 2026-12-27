@@ -138,7 +138,7 @@ This refers to the mistaken desire to design cards that are wacky and unique to 
 
   
 
-R&D now generally believes that many of the obviously over-the-top, fancy-pants cards from *Future Sight* were mistakes. But we still have many debates on some interesting cards that are less obvious. A good example is a card that Mark Rosewater mentioned in his article, [Achieving Zendikar, Part II](https://web.archive.org/web/20091120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/mm/56). It was in the *Zendikar* file at one point. 
+R&D now generally believes that many of the obviously over-the-top, fancy-pants cards from *Future Sight* were mistakes. But we still have many debates on some interesting cards that are less obvious. A good example is a card that Mark Rosewater mentioned in his article, [Achieving Zendikar, Part II](/en/articles/makingmagic/2009/09-14-achieving-zendikar-part-ii). It was in the *Zendikar* file at one point. 
 
 > Map to the Scary Graveyard  
 >  1  

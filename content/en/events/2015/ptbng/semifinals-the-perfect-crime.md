@@ -52,11 +52,11 @@ archive_source:
   sha256: 9ade5a5cbd566378fb822c1e8ee75efc792031a1e1c3673a71c25becdacca14f
 render_recovery: []
 ---
-[Patrick Dickmann vs. Christian Seibold](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/qf4)
+[Patrick Dickmann vs. Christian Seibold](/en/events/2014/ptbng14/quarterfinal-redirect-ramifications)
 
 ## Anssi Alkio (U/R Twin) vs. Jacob Wilson (Melira-Pod)
 
-[Patrick Dickmann vs. Shaun McLaren](https://web.archive.org/web/20140223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/sf2)
+[Patrick Dickmann vs. Shaun McLaren](/en/events/2014/ptbng14/semifinals-adventures-in-mana)
 
 This was an unlikely pairing for this leg of the Semifinals here at Pro Tour *Born of the Gods*. Anssi Alkio's U/R [Splinter Twin](https://web.archive.org/web/20140223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Splinter%2BTwin) deck found itself facing a nightmare scenario in the Quarterfinals, staring down a pair of [Vedalken Shackles](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Shackles) and a [Blood Moon](https://web.archive.org/web/20140223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Moon), yet he was able to deftly maneuver the quagmire, pulling out a stunning victory over Lee Shi Tian. Jacob Wilson, on the other hand, was matched up against Chris Fennell and his U/R Storm deck, a match-up that should traditionally pose quite a problem for Melira-Pod decks like Wilson's. Instead, Wilson absolutely crushed Fennell, winning his match in an impressive two games.
 

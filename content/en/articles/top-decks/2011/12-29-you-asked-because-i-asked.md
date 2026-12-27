@@ -116,7 +116,7 @@ Many players were pleasantly surprised to see Caw-Blade's rebooted viability des
 > 
 > [thenetbrew](http://www.twitter.com/thenetbrew) What makes the German RDW decks good v. the respective field we have currently? Specific cards or mechanics?
 
-For the benefit of players who haven't seen all of the [Germany Nationals](https://web.archive.org/web/20111229000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gernat11/welcome) Top 8 decks, this is how that tournament's Day Three looked:
+For the benefit of players who haven't seen all of the [Germany Nationals](/en/events/2011/gernat11/helge-holds-a-full-nelson-on-germany) Top 8 decks, this is how that tournament's Day Three looked:
 
 ![](http://media.wizards.com/images/magic/daily/td/td156_chart.jpg)  
 
@@ -466,7 +466,7 @@ These lists would include cards like:
 > *   [Zur's Weirding](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zur%27s+Weirding)
 > *   etc.
 
-I would tend towards fast and efficient cards for this Pro Tour, but that first sense is by no means conclusive. I predict some good brewing is going to produce the best deck for Philadelphia. Who could have easily predicted [Treefolk Harbinger](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) would be a standout card of the Extended [Pro Tour Amsterdam](https://web.archive.org/web/20111229000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptams10/welcome)?
+I would tend towards fast and efficient cards for this Pro Tour, but that first sense is by no means conclusive. I predict some good brewing is going to produce the best deck for Philadelphia. Who could have easily predicted [Treefolk Harbinger](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) would be a standout card of the Extended [Pro Tour Amsterdam](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam)?
 
 > ![](http://media.wizards.com/images/magic/daily/td/td156_09.jpg)
 > 
@@ -528,7 +528,7 @@ Biggest miss on my ballot was probably Rob Dougherty (but at least Rob made it).
 > 
 > [exknowswhy](http://www.twitter.com/exknowswhy) Does power level trump synergy? What cards have new life now that modern is a format?
 
-I don't think there is an objective yes/no answer to this one. For example, it is pretty obvious that [Lightning Helix](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) is a better card than [Frogmite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). However Brian Kibler only played two [Lightning Helix](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)es in his [Pro Tour Austin](https://web.archive.org/web/20111229000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptaus09/welcome)–winning Rubin Zoo deck... But you basically never saw an Affinity deck without four [Frogmite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s (a clear example of synergy forcing a four-of).
+I don't think there is an objective yes/no answer to this one. For example, it is pretty obvious that [Lightning Helix](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) is a better card than [Frogmite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite). However Brian Kibler only played two [Lightning Helix](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)es in his [Pro Tour Austin](/en/events/2009/ptaus09/kibler-completes-comeback-with-austin-victory)–winning Rubin Zoo deck... But you basically never saw an Affinity deck without four [Frogmite](https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite)s (a clear example of synergy forcing a four-of).
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix"><img alt="" src="https://i.ormos.uk/20/ab/20ab7da1db732f1b2fb9e6bf80ce81b8c380e60781cf76c9643d156e8f2118d7.jpg"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20111229000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frogmite"><img alt="" src="https://i.ormos.uk/a7/49/a749b9902b6f1d0b48c62a03799c10075791a78ee8052e2d86220b7f3910b639.jpg"></a></div></div></td></tr></tbody></table>
 

@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-Apparently, the mysterious force that hands out previews firmly believes that [you can't spell Elves without LSV](https://web.archive.org/web/20150626000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptber08/welcome). I guess that's just a fact. And as a result, I've got some Elves to show you today.
+Apparently, the mysterious force that hands out previews firmly believes that [you can't spell Elves without LSV](/en/events/2008/ptber08/lsv-elves-equals-champion). I guess that's just a fact. And as a result, I've got some Elves to show you today.
 
 The Elves I get to preview actually remind of a *different* Elf deck from 2008, because Elves managed to take down two Pro Tours that year. Charles "The Kid" Gindy was the winner of Pro Tour Hollywood with a good, old-fashioned Elf deck that just played value cards and attacked its opponent to death.
 

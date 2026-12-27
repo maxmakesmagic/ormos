@@ -62,7 +62,7 @@ render_recovery: []
 
 **A:** From **Mike Elliott**, **Magic** R&D:
 
-"We do a ton of cycles in every set, and Alpha was no exception. The most notable ones from Alpha are the [Mox Pearl](https://web.archive.org/web/20040802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mox%2BPearl) (and there was a cycle of basic lands also), and the ones we would most like to forget are the [Laces](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laces). I still have a binder with a couple hundred of each Lace. A couple years ago, Ben Bleiweiss compiled a very nice list of the cycles we had done covering all sets out at the time. Any extended answer I could give you would pale in comparison to the comprehensiveness of his work, so here are the links to his article: [Part 1](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb28), [Part 2](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb29)."  
+"We do a ton of cycles in every set, and Alpha was no exception. The most notable ones from Alpha are the [Mox Pearl](https://web.archive.org/web/20040802000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mox%2BPearl) (and there was a cycle of basic lands also), and the ones we would most like to forget are the [Laces](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Laces). I still have a binder with a couple hundred of each Lace. A couple years ago, Ben Bleiweiss compiled a very nice list of the cycles we had done covering all sets out at the time. Any extended answer I could give you would pale in comparison to the comprehensiveness of his work, so here are the links to his article: [Part 1](/en/articles/uncommonknowledge/2002/07-10-sets-of-five-part-i), [Part 2](/en/articles/uncommonknowledge/2002/07-17-sets-of-five-part-ii)."  
 
 ### August 30, 2004
 
@@ -100,7 +100,7 @@ render_recovery: []
 
 **A:** From **Scott Johns**, **magicthegathering.com** Content Manager:
 
-"Nathan, we're still going to be running You Make the Card 3, we just didn't want it to overlap with [Selecting *Ninth Edition*](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home). As Mark Rosewater states in his [column this week](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr138), you can expect YMTC3 this fall. It's starting a bit later this time around, but we've got a great twist that we're sure will make it worth the wait.  
+"Nathan, we're still going to be running You Make the Card 3, we just didn't want it to overlap with [Selecting *Ninth Edition*](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/home). As Mark Rosewater states in his [column this week](/en/articles/makingmagic/2004/08-23-odds-and-ends-2), you can expect YMTC3 this fall. It's starting a bit later this time around, but we've got a great twist that we're sure will make it worth the wait.  
 
 ### August 24, 2004
 
@@ -283,7 +283,7 @@ render_recovery: []
 
 ![Raise the Alarm](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
 
-**Q:** "In light of Aaron’s recent [article about creature type Human](https://web.archive.org/web/20040802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af23), did anyone at R&D argue to make [Raise the Alarm](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) produce 1/1 white *Human* Soldier tokens?"  
+**Q:** "In light of Aaron’s recent [article about creature type Human](/en/articles/latestdevelopments/2004/07-16-classifying-samite-healers), did anyone at R&D argue to make [Raise the Alarm](https://web.archive.org/web/20040802000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) produce 1/1 white *Human* Soldier tokens?"  
  --Reuben Barrientes  
  San Marcos, CA, USA
 

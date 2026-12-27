@@ -61,7 +61,7 @@ render_recovery:
 ---
 ## Christian Calcano (White Weenie) vs. David Williams (Three-Color Pod)
 
-[Samuele Estratti (White-Blue Delver) vs. Ben Stark (Wolf Run Ramp)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_2)
+[Samuele Estratti (White-Blue Delver) vs. Ben Stark (Wolf Run Ramp)](/en/events/2012/ptdka12/round-2-feature-match-if-you-cant-beat-em-join-em)
 
 David Williams (Twitter @DWPoker) and Christian Calcano (Twitter @CCalcano) sat down to the first round of Pro Tour *Dark Ascension* in Honolulu to play a brand new Standard format. Williams, the more accomplished of the two players, has been to Honolulu more than once for the Pro Tour. For New Yorker Calcano it was his first time competing in Hawaii, and the two chatted amiably as they waited for the round to start.
 

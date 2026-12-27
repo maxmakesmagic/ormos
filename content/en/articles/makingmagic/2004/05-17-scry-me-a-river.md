@@ -89,7 +89,7 @@ Let'snot waste any time getting to the preview card.
 
 ![](https://i.ormos.uk/45/7c/457cd58d21ce476910a327d2281800d94e55211c52cf6c31208586550bc7ff72.jpg)
 
-[Last week](https://web.archive.org/web/20040517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/211) I talked about sunburst. This week I'm going to talk about scry. Let me begin by getting the rules out the way first. How does it work? Since Paul Barclay spends so much time on the *Fifth Dawn* FAQ, let's just take a look at that:
+[Last week](/en/articles/feature/2004/05-10-all-star-studded) I talked about sunburst. This week I'm going to talk about scry. Let me begin by getting the rules out the way first. How does it work? Since Paul Barclay spends so much time on the *Fifth Dawn* FAQ, let's just take a look at that:
 
 Scry
 
@@ -170,13 +170,13 @@ The design team bought this philosophy and turned the file over to development a
 
 ### When Doves Scry
 
-The last issue I wanted to talk about is why scry is keyworded. Could we have made all the scry cards without keywording them? Yes, we could. The text for scry is not too unwieldy. But we felt there was value in keywording it. I spent an entire column talking about the value of keywords ([“Keyword To The Wise”](https://web.archive.org/web/20040517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr72)) so if you want a more in depth view, please take a peek. For today I'm just going to talk about the value of keywording scry.
+The last issue I wanted to talk about is why scry is keyworded. Could we have made all the scry cards without keywording them? Yes, we could. The text for scry is not too unwieldy. But we felt there was value in keywording it. I spent an entire column talking about the value of keywords ([“Keyword To The Wise”](/en/articles/makingmagic/2003/05-19-keyword-to-the-wise)) so if you want a more in depth view, please take a peek. For today I'm just going to talk about the value of keywording scry.
 
 I believe a number of players might be upset by the keywording of scry for three reasons. One, it seems like such a small, meaningless effect to bother keywording. Two, the cards could be easily made without the keyword. And three, keywords are generally splashy and scry isn't. Let me address each of these points.
 
 **It's too meaningless to keyword** – I think players will have a better understanding of the value of scry once they play with it. While it seems like a small ability, it's actually much more potent than I think some players realize. That said, I think no mechanic worthy of putting on multiple cards is truly meaningless.
 
-**The cards could be made without a keyword** – There are plenty of keywords in **Magic** that don't need to be keyworded (threshold and affinity are recent examples). Keywords have a lot of value beyond just shortening the text. Rather than spell them all out again, just [go read my article](https://web.archive.org/web/20040517000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr72).
+**The cards could be made without a keyword** – There are plenty of keywords in **Magic** that don't need to be keyworded (threshold and affinity are recent examples). Keywords have a lot of value beyond just shortening the text. Rather than spell them all out again, just [go read my article](/en/articles/makingmagic/2003/05-19-keyword-to-the-wise).
 
 **The mechanic isn't splashy** – One of the recurring themes of my column is that not every card is designed for every player. Scry is for Spike. What that means to Timmy and Johnny is that while the mechanic might not look all that powerful, it is. So if you want to indulge the Spike inside (and hey, although many players don't like to admit it, it's there) and give your deck a little extra consistency, give the scry cards a try. You just might find you like them.
 

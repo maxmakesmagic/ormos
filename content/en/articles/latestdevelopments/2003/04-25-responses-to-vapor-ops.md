@@ -242,7 +242,7 @@ Legendary Land
 
 * * *
 
-If you are interested in reading more reader submissions to the Vapor Ops test, click [**here**](https://web.archive.org/web/20030425000000/http://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb68b) and you can see everything that survived my first pass through my email where I cut and pasted a bunch of stuff into the document I used as I was writing this article.
+If you are interested in reading more reader submissions to the Vapor Ops test, click [**here**](/en/articles/latestdevelopments/2003/04-24-readers-vapor-ops-answers) and you can see everything that survived my first pass through my email where I cut and pasted a bunch of stuff into the document I used as I was writing this article.
 
 * * *
 

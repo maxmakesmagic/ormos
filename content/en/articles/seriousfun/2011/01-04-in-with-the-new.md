@@ -84,7 +84,7 @@ render_recovery:
 ---
 Normally here is where I'd open with something broad and warm like "Welcome to 2011!" but today isn't totally about the future *per se*, but how the past can create it. More specifically: how *you* are creating the future in the past, or something else as confusing as a late 80s or early 90s time travel adventure.
 
-The aptly named [The End of 2010 Deck Contest](https://web.archive.org/web/20110104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/117) was your chance to cash in and show off the different ways to play for fun. While I try my best to bring you a few new decks to consider, it's the deep diversity and breadth of creative crossings that get sent to me that I think are more interesting. So without further ado here are some winners and honorable mentions that you readers sent in for yourselves!
+The aptly named [The End of 2010 Deck Contest](/en/articles/seriousfun/2010/11-16-third-eye-blind) was your chance to cash in and show off the different ways to play for fun. While I try my best to bring you a few new decks to consider, it's the deep diversity and breadth of creative crossings that get sent to me that I think are more interesting. So without further ado here are some winners and honorable mentions that you readers sent in for yourselves!
 
 Winner: Monocolored
 
@@ -153,7 +153,7 @@ I'll let Andrew describe his thoughts here:
 > 
 > Finally, the loose ends: [Lightning Bolt](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) because the deck is mono-red, [Galvanic Blast](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) because metalcraft isn't that difficult here with all those Myr floating around, and [Chandra Ablaze](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze) since her first two abilities are almost always useful here (+1 shoot for 4 with extra [Embersmith](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Embersmith) / [Lightning Bolt](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) / [Barrage Ogre](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barrage+Ogre) / [Chandra Ablaze](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra+Ablaze); -2 to fill up your hand again, and any Myr that hit your graveyard in the process are recoverable)."
 
-The first word of the contest came during Burn Week's [Third Eye Blind](https://web.archive.org/web/20110104000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/117) where I also shared a series of ever more variable decks that win through directing damage directly at opponents. Here Andrew gave us yet another burn deck, this one making use of two things I love: [Fling](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)-like effects, and cute Myr doing devilish things. If you want a different and interesting deck to sling some burn this is it!
+The first word of the contest came during Burn Week's [Third Eye Blind](/en/articles/seriousfun/2010/11-16-third-eye-blind) where I also shared a series of ever more variable decks that win through directing damage directly at opponents. Here Andrew gave us yet another burn deck, this one making use of two things I love: [Fling](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fling)-like effects, and cute Myr doing devilish things. If you want a different and interesting deck to sling some burn this is it!
 
 And let's throw a planeswalker into the mix too? Sign me up!
 
@@ -308,7 +308,7 @@ Not every deck has to be a tuned engine of redundant and efficient pieces. Somet
 
 What I really liked about this deck is that Brian went further and packs a sideboard, converting his deck from one meant for duels into one that is more serviceable for multiplayer engagements. What you take out and what you put in will probably vary depending upon what your friends cook up, but all said, the options available should help make any game a little better.
 
-That, or I'm a sucker for [cards I've previewed](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/86).
+That, or I'm a sucker for [cards I've previewed](/en/articles/seriousfun/2010/04-13-you-are-not-prepared).
 
 Honorable Mention: Multicolored
 
@@ -449,7 +449,7 @@ The planes may be shifting but you won't skip a beat when you cast [Warp World](
 
   
 
-But Joseph went further, pointing out that not everyone always wants to play with *Planechase*. Easy enough: time for [Two-Headed Giant](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/daily/sf5)!
+But Joseph went further, pointing out that not everyone always wants to play with *Planechase*. Easy enough: time for [Two-Headed Giant](/en/articles/seriousfun/2008/07-29-casual-casualties)!
 
 <section class="archive-deck" data-deck id="josephs_partners_two-headed_giant_deck">
 <h2>Joseph's Partner's Two-Headed Giant Deck</h2>
@@ -576,7 +576,7 @@ This deck has a couple of restrictions placed on it—tribal and a budget. I'll 
 
 > The deck basically focused on burn and fast creatures, splashing blue for [wee Dragonauts](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=wee+Dragonauts) and [Distortion Strike](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distortion+Strike).
 
-While at a glance it looks like a similar riff on [Kiln Fiend](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) as Jacob Van Lunen made (which you can read about in [Distortions](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/boab/112)) it's the sufficient and necessary considerations of a calculated budget and tribal emphasis that play key here.
+While at a glance it looks like a similar riff on [Kiln Fiend](https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiln+Fiend) as Jacob Van Lunen made (which you can read about in [Distortions](/en/articles/buildingonabudget/2010/10-13-distortions)) it's the sufficient and necessary considerations of a calculated budget and tribal emphasis that play key here.
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Wee+Dragonauts"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110104000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Distortion+Strike"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Distortion+Strike"></a></div></div></td></tr></tbody></table>
 
@@ -596,7 +596,7 @@ Handing out virtual cookies is good and all but there's something else I wanted 
 
 Resolution for 2011: Play More, Different Magic
 
-It's no secret that I'm a fan of Commander (and am still excited about [the upcoming ***Magic: The Gathering Commander*** decks](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/119k)!) as well as [Stack](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/66) and [cube draft](https://web.archive.org/web/20110104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/80). But as much as I advocate playing **Magic** different ways I am guilty of sticking to my favorites.
+It's no secret that I'm a fan of Commander (and am still excited about [the upcoming ***Magic: The Gathering Commander*** decks](/en/articles/feature/2010/12-02-magic-the-gathering-commander)!) as well as [Stack](/en/articles/seriousfun/2009/11-24-the-stack-and-back) and [cube draft](/en/articles/seriousfun/2010/03-02-chaos-to-the-third). But as much as I advocate playing **Magic** different ways I am guilty of sticking to my favorites.
 
 I can come up with a few "justifications" but they end up sounding slightly hollow, mainly because they *are* hollow. And based on the conversations and happenings I've seen at my local game store I suspect that for many of you this is true as well. I've received numerous emails from those of you who have tried something new and really liked it, as well as those who haven't because your friends won't switch off.
 

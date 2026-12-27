@@ -122,7 +122,7 @@ I'm afraid of [Winter Orb](https://web.archive.org/web/20100608000000/https://ga
 
 While there's certainly a broad spectrum of what defines "fun" in **Magic** terms, digging into that topic will be an exploration for another day. However looking a little deeper at the auras that surround cards is the order for today, in more ways than one: [Uril, the Miststalker](https://web.archive.org/web/20100608000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uril%2C+the+Miststalker) is no joke of a dude.
 
-Uril is one of what I would, with hesitant certainty, say is a ["common" EDH general](https://web.archive.org/web/20100608000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/13). He brings a unique blend of powerful effects to the table:
+Uril is one of what I would, with hesitant certainty, say is a ["common" EDH general](/en/articles/seriousfun/2008/11-18-general-mayhem). He brings a unique blend of powerful effects to the table:
 
 > *   "Troll shroud"—shroud only for other players
 > *   Cheap meat—a fine-sized fatty for a very reasonable price

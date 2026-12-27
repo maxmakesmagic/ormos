@@ -63,7 +63,7 @@ The 2009 **Magic** Pro Tour season concluded in [Rome at the World Championships
 
 Rich Hagon walks you through all four days of Worlds, recapping the daily angles as well as the big-picture storylines such as the Player of the Year and Rookie of the Year races. You can listen to the podcast via the player to the right, or go to the Podcast page to download it.
 
-*   **[Podcast: 2009 Worlds Highlights](https://web.archive.org/web/20091207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/34)**
+*   **[Podcast: 2009 Worlds Highlights](/en/articles/podcasts/2009/11-19-podcasting-from-the-2009-world-championships)**
 
 And if you missed the Top 8 webcast, Evan Erwin has edited the individual and team finals down to highlight clips that you can watch right here. If you want the full story, sit back and check out the [complete Top 8 videos](https://web.archive.org/web/20091207000000/http://archive.wizards.com/magic/Magazine/Events.aspx?x=mtgevent/webcast/home).
 

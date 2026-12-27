@@ -145,8 +145,8 @@ Nationals and Worlds are going to be a little wackier than normal this year. If 
 
 ### APRIL FOOLS!!!
 
-Hey, it’s April 1st. We had to have a little fun with you. In reality it's Land Destruction week here at MagicTheGathering.com. If you want to read my real column for this week, [click here](https://web.archive.org/web/20020401000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr14b).
+Hey, it’s April 1st. We had to have a little fun with you. In reality it's Land Destruction week here at MagicTheGathering.com. If you want to read my real column for this week, [click here](/en/articles/makingmagic/2002/04-01-tweak-in-review).
 
-[READ MARK'S "REAL" ARTICLE...](https://web.archive.org/web/20020401000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr14b)
+[READ MARK'S "REAL" ARTICLE...](/en/articles/makingmagic/2002/04-01-tweak-in-review)
 
 Gotcha!

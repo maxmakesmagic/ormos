@@ -72,7 +72,7 @@ They look like this:
 
  ![Molten-Tail Masticore](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Molten-Tail%20Masticore&options=)
 
-Although the myths about [manticores](http://en.wikipedia.org/wiki/Manticore) originated in Persia, it was Ctesias, a Greek, who first spread the idea in the West in his writings. Theros, our top-down Greek-mythology-based world, wouldn't be complete without its very own manticore. The newest addition to the menagerie was ushered into creation by Ken Nagle; you can read more about the technical design bits [in his article](https://web.archive.org/web/20140207000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/283). But we're here for the flavor and art!
+Although the myths about [manticores](http://en.wikipedia.org/wiki/Manticore) originated in Persia, it was Ctesias, a Greek, who first spread the idea in the West in his writings. Theros, our top-down Greek-mythology-based world, wouldn't be complete without its very own manticore. The newest addition to the menagerie was ushered into creation by Ken Nagle; you can read more about the technical design bits [in his article](/en/articles/feature/2014/01-20-twelve-labors). But we're here for the flavor and art!
 
 This thing is just as vicious as the stories say!
 

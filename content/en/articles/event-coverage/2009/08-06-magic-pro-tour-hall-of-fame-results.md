@@ -44,7 +44,7 @@ archive_source:
   sha256: 8ddd48ecf40c0e67c6596916f73c5bab31748f8e5c59ceb415918321f4dc8b4e
 render_recovery: []
 ---
-[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](https://web.archive.org/web/20090806000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/welcome)
+[![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)](/en/articles/event-coverage/undated/tournaments-events-trading-card-game-magic-the-gathering-2)
 
 Listed below are the results from the Selection Committee and Players Committee for the 2009 Hall of Fame class. Voters were asked to vote for up to five candidates, and all players earning 40% or more of the weighted combined votes earned spots in the Hall.
 

@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Sam Gomersall loves to draft, and it shows. After getting voted in to [this year's Invitational](https://web.archive.org/web/20050708000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi05/welcome) on the players ballot, Sam made headlines by constantly drafting on **Magic Online** even during his Invitational matches! In fact, Sam will admit that he often drafts as much as 12 times a day (or more) on average.
+Sam Gomersall loves to draft, and it shows. After getting voted in to [this year's Invitational](/en/events/2005/mi05/soh-rides-online-skills-to-victory) on the players ballot, Sam made headlines by constantly drafting on **Magic Online** even during his Invitational matches! In fact, Sam will admit that he often drafts as much as 12 times a day (or more) on average.
 
 When he sat down to draft at the 2-1 pod, this was the table that greeted him:
 

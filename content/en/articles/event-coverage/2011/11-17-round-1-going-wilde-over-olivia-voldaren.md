@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Patrick Chapin (Grixis Control) vs. Brad Nelson (Tempered Steel)
 
-[Shuhei Nakamura (Tempered Steel) vs. Jeremy Neeman (Solar Flare)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm2)
+[Shuhei Nakamura (Tempered Steel) vs. Jeremy Neeman (Solar Flare)](/en/events/2011/worlds11/round-2-ghosts-in-the-machines)
 
 Even with hundreds of the world's best players lining the hall in San Francisco, it's hard to imagine a better first-round pairing than American pro Patrick "The Innovator" Chapin and the reigning player of the year Brad Nelson squaring off in Standard.
 

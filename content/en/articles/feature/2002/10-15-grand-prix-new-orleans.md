@@ -139,7 +139,7 @@ Friday, January 3, 2003
  Location: Radisson Hotel New Orleans, 1500 Canal St., New Orleans  
  Prizes: Top 4 players each receive a Third-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix–New Orleans Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix–New Orleans. A complete schedule of Grand Prix–New Orleans Trial tournaments can be found [here](https://web.archive.org/web/20021015000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/neworleans02/trials). 
+Other Grand Prix–New Orleans Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix–New Orleans. A complete schedule of Grand Prix–New Orleans Trial tournaments can be found [here](/en/events/2002/neworleans02/grand-prix-new-orleans-trial-schedule). 
 
 **SIDE EVENTS**  
  A complete Grand Prix–New Orleans side event schedule can be found at [www.starcitygames.com/pages/GPNO.php](http://www.starcitygames.com/pages/GPNO.php)

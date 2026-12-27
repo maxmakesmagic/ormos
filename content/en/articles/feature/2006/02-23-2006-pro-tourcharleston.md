@@ -75,7 +75,7 @@ Wondering about life on the Pro Tour? Watch as some of the game's best players f
 
 Charleston, South Carolina is nestled deep in Southern history and hospitality. Classic mansions and lush gardens are around every corner. Fort Sumter, where the first shots were fired during the U.S. Civil War, is situated on Charleston Harbor. Virtually unaltered since 1858, the expansive Aiken-Rhett House stands as the most intact urban villa showcasing life in antebellum Charleston. The Pro Tour visits Charleston on June 16-18.
 
-Pro Tour-Charleston is a Team *Ravnica* Block Constructed format event with a last-chance qualifier run the day before the event starts. But you don't have to be a Pro to enjoy the Pro Tour -- there will be wall-to-wall **Magic** to play in [Side Events](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/sideevents) all weekend with amazing prizes.
+Pro Tour-Charleston is a Team *Ravnica* Block Constructed format event with a last-chance qualifier run the day before the event starts. But you don't have to be a Pro to enjoy the Pro Tour -- there will be wall-to-wall **Magic** to play in [Side Events](/en/events/2006/charleston06/2006-pro-tourcharleston-side-events) all weekend with amazing prizes.
 
 ### See the World!
 
@@ -112,9 +112,9 @@ Pro Tour-Charleston is a Team *Ravnica* Block Constructed format event with a la
 
  
 
-[Pro Tour-Charleston Qualifier Season information](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/qualifiers)  
-[Invitation List](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/invitations)  
-[Invitation Policy FAQ](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/invitefaq)  
+[Pro Tour-Charleston Qualifier Season information](/en/events/2006/charleston06/pro-tourcharleston-06-qualifiers-3)  
+[Invitation List](/en/events/2006/charleston06/2006-pro-tourcharleston-invitations)  
+[Invitation Policy FAQ](/en/events/2006/charleston06/2006-pro-tourcharleston)  
 
 **TOURNAMENT LOCATION:**  
 [Charleston Area Convention Center](http://www.charlestonconvention.com/)  
@@ -130,12 +130,12 @@ Pro Tour-Charleston is a Team *Ravnica* Block Constructed format event with a la
  (Hall may close early on Sunday.)
 
 **TOURNAMENT FORMAT, SCHEDULE AND PRIZES:**  
- Pro Tour-Charleston is a three-day Team Block Constructed format event with a prize purse of $234,000. For more information about the format, schedule and prize payout, click [here](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/format).
+ Pro Tour-Charleston is a three-day Team Block Constructed format event with a prize purse of $234,000. For more information about the format, schedule and prize payout, click [here](/en/events/2006/charleston06/2006-pro-tourcharleston-format-and-schedule).
 
 ### Hall Attractions
 
 **SIDE EVENTS:**  
- Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/sideevents) to view the Pro Tour-Charleston Side Events Schedule.
+ Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](/en/events/2006/charleston06/2006-pro-tourcharleston-side-events) to view the Pro Tour-Charleston Side Events Schedule.
 
 ### Pro Tour Registration
 
@@ -164,10 +164,10 @@ We encourage players to attend mandatory registration on Thursday. However we un
 *   Zoltan Boros
 *   Gabor Szikszai
 
-More information about each artist can be found [here](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/charleston06/artists).
+More information about each artist can be found [here](/en/events/2006/charleston06/2006-pro-tourcharleston-artists).
 
 **WATCH THE TOP 8:**  
- All of Sunday's Top 4 action can be viewed on a projection screen in the hall, with announcers Randy Buehler and Brian David-Marshall providing full commentary. Sunday's action begins at 10:45 a.m. ET, and is also available as a [webcast](https://web.archive.org/web/20060223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 4 action can be viewed on a projection screen in the hall, with announcers Randy Buehler and Brian David-Marshall providing full commentary. Sunday's action begins at 10:45 a.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
   
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

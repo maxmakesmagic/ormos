@@ -170,7 +170,7 @@ It all began at Gen Con.
 
 In 1993, there was no World Championship. There was no live webcast streaming; there was no DailyMTG.com; there was no internet in your phone. But, for the brand-new fledgling game of **Magic**, there was something else very special happening: the first-ever DCI-sanctioned **Magic** tournament. 
 
-Held at Gen Con, this was the first real event for **Magic**. Ale Parrish took it down in a Game 3 [that was covered here](https://web.archive.org/web/20130805000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/249). 
+Held at Gen Con, this was the first real event for **Magic**. Ale Parrish took it down in a Game 3 [that was covered here](/en/articles/arcana/2009/08-06-the-first-dci-tournament). 
 
 Not much survived from that event but this lone record. Everything had been lost to time. Not even **Magic** history buffs like [Mark Rosewater](https://web.archive.org/web/20130805000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mark%20Rosewater) had any ties to the people in the event back then. It was cloaked in mystery... until now. 
 

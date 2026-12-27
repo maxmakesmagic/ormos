@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 8
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbal12/welcome) [Day 1 Coverage](/en/articles/event-coverage/2012/02-25-grand-prix-baltimore-day-1-blog) 
+[Top 8 Coverage](/en/events/2012/gpbal12/costa-outlasts-baltimores-best) [Day 1 Coverage](/en/articles/event-coverage/2012/02-25-grand-prix-baltimore-day-1-blog) 
 
 ## EVENT COVERAGE
 
@@ -114,7 +114,7 @@ render_recovery:
 
 *   *by Event Coverage Staff*
 
-    [Top 8 Blog](https://web.archive.org/web/20120226000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbal12/welcome)
+    [Top 8 Blog](/en/events/2012/gpbal12/costa-outlasts-baltimores-best)
 *   *by Event Coverage Staff*
 
     [Day 1 Blog](/en/articles/event-coverage/2012/02-25-grand-prix-baltimore-day-1-blog)

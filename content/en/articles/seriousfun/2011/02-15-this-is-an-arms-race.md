@@ -111,7 +111,7 @@ Flop! *echoed as the stack of six green cards hit the graveyard. Eyes went wide 
 
 *I shook his hand and genuinely smiled but the dissatisfaction in his face clearly lingered as he slipped out of the chair. While I had gotten fairly used to insane things happening in Commander,* why *some things happen would be something I would ponder for days thereafter.*
 
-**Magic** means many things to many players. This past weekend was **Magic** Weekend Paris where Brad Nelson became the official [2010 Player of the Year](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/Events.aspx?x=protour/standings/poy10) and Ben Stark won [Pro Tour Paris](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome). Competition at its highest levels can be extremely exciting.
+**Magic** means many things to many players. This past weekend was **Magic** Weekend Paris where Brad Nelson became the official [2010 Player of the Year](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/Events.aspx?x=protour/standings/poy10) and Ben Stark won [Pro Tour Paris](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris). Competition at its highest levels can be extremely exciting.
 
 And while I don't necessarily share a direct appreciation for the most current competitive information, I do understand the fascination and draw of fighting with cards. I, and many of you, just enjoy a different source of excitement.
 
@@ -119,7 +119,7 @@ It's our friend's (or our own!) wacky deck making an army of self-replicated [My
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf130_thundercats.jpg)  
 
-And it was a [Prerelease you already heard about](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/128) where a fellow Commander player Michael left me with the story we started with. This week isn't about mulling on the dark, gloomy moments in **Magic** but looking at why these moments will pop up and what we can do about it.
+And it was a [Prerelease you already heard about](/en/articles/seriousfun/2011/02-01-unleash-the-fury) where a fellow Commander player Michael left me with the story we started with. This week isn't about mulling on the dark, gloomy moments in **Magic** but looking at why these moments will pop up and what we can do about it.
 
 Letter to the Player
 
@@ -155,13 +155,13 @@ Just because a deck is powerful, competitive, or otherwise, something held in hi
 
 For example, Conley Woods recently took Standard by storm (Prior to *Mirrodin Besieged*, of course!) with a [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) deck. [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave) was one of the cards previewed right here in Serious Fun for *Rise of Eldrazi*. [Genesis Wave](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Wave)*is* buckets of fun heaped on pure, rich joy.
 
-The idea of "multiplayerizing" a deck—taking it from geared at dominating in duels to merrymaking in multiplayer—is a [concept that Kelly Digges touched on](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/26) a while ago. There's nothing wrong with where your inspiration comes from because, honestly, we're all drawn to slightly different things. While I may be a fan of "deck-building by instinct and awesome" you can certainly go down the road of "I want something proven."
+The idea of "multiplayerizing" a deck—taking it from geared at dominating in duels to merrymaking in multiplayer—is a [concept that Kelly Digges touched on](/en/articles/seriousfun/2009/02-17-multiplayerizing) a while ago. There's nothing wrong with where your inspiration comes from because, honestly, we're all drawn to slightly different things. While I may be a fan of "deck-building by instinct and awesome" you can certainly go down the road of "I want something proven."
 
 Deck Power is Scalable
 
 It's all the same end point of sitting down to play some games with friends and fellow players. What changes, of course, is exactly *how* you're going about it. [Counterspell](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) is similar to [Lightning Bolt](https://web.archive.org/web/20110215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) in that they're both as cheap as it gets for the effect. That's the reason they are, or at least were, so ubiquitous in decks in those colors.
 
-The question isn't "Should I use it?" because it's nice to be able to cast spells a little easier but "Should it still be used?" As [I pointed at more directly before](https://web.archive.org/web/20110215000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/sf/94), sometimes making substitutions or adjustments (on theme and reaching for the same goal) is a good thing to do. You may not need a fully armed and operational battle station to take down a Rebel fleet, just a few mercenaries for hire.
+The question isn't "Should I use it?" because it's nice to be able to cast spells a little easier but "Should it still be used?" As [I pointed at more directly before](/en/articles/seriousfun/2010/06-08-the-big-bad-wolf), sometimes making substitutions or adjustments (on theme and reaching for the same goal) is a good thing to do. You may not need a fully armed and operational battle station to take down a Rebel fleet, just a few mercenaries for hire.
 
 Arms Races Are Awkward
 

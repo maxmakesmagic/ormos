@@ -262,7 +262,7 @@ I wish there were more double-strikers available in today's Standard. Is it weir
 
 *IN*: 2 [Lightning Helix](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)
 
-This is one of those “pulling the band-aid off” sort of choices. It stinks to have all five of my first additions to the deck be uncommons, but any White/Red deck in Standard today is probably going to play four [Lightning Helix](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). For more explanation, check out Mike Flores' aptly-named article “[Basically The Awesomemest Card Ever](https://web.archive.org/web/20060227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf60)”.
+This is one of those “pulling the band-aid off” sort of choices. It stinks to have all five of my first additions to the deck be uncommons, but any White/Red deck in Standard today is probably going to play four [Lightning Helix](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix). For more explanation, check out Mike Flores' aptly-named article “[Basically The Awesomemest Card Ever](/en/articles/swimmingwithsharks/2005/09-22-basically-the-awesomest-card-ever)”.
 
 Right now these five additions don't look any different from the sort of changes I might make to a standard Boros weenie deck. Patience, my friend, patience.
 
@@ -393,7 +393,7 @@ Now that I'm playing around with double strike, though, it occurs to me that giv
 
 ![Bushi Tenderfoot](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bushi+Tenderfoot)
 
-Here is a one-mana creature I can get behind. It's a flip card, which is [something for which I have a lot of affinity](https://web.archive.org/web/20060227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm82). Even better, it's the only creature in Standard with double strike besides the Samurai-dependent [Iizuka the Ruthless](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iizuka+the+Ruthless). Now I have eight potential double-strikers in my deck on top of whatever Sunhome targets. My hope is that this is a strong enough nucleus to begin exploring.
+Here is a one-mana creature I can get behind. It's a flip card, which is [something for which I have a lot of affinity](/en/articles/intotheaether/2005/01-11-intotheaether-is-flipping-crazy). Even better, it's the only creature in Standard with double strike besides the Samurai-dependent [Iizuka the Ruthless](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Iizuka+the+Ruthless). Now I have eight potential double-strikers in my deck on top of whatever Sunhome targets. My hope is that this is a strong enough nucleus to begin exploring.
 
 *IN*: 2 [Otherworldly Journey](https://web.archive.org/web/20060227000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Otherworldly+Journey)
 

@@ -44,7 +44,7 @@ archive_source:
   sha256: 0c2fad46acc8109e989f223cc98e366e1d714b51f2d1c53588fd0d3a577639db
 render_recovery: []
 ---
-[Lovespell Draft Analysis](https://web.archive.org/web/20020630000000/http://archive.wizards.com/default.asp?x=sideboard/gpnj02/lovespell)
+[Lovespell Draft Analysis](/en/events/2002/gpnj02/lovespell-draft-analysis)
 
 Team Lovespell, composed of Alex Borteh (A), Chris Benafel (B), and Eric Froelich (C) is no stranger to playing on day two. Composed of seasoned veterans, the team has quite an impressive stats sheet, including multiple Pro Tour Top 8s and Grand Prix wins in the past year.
 

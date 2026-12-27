@@ -96,7 +96,7 @@ Hello and welcome back to the Lab. This week marks the last bit of spoilers in r
 
 *Break It Open [This Weekend](https://web.archive.org/web/20120426000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)*
 
-Anyway, while the time for previews has ended, I still have plenty to say about last week's delectable Johnny nugget, Infinite Reflection. Readers sounded off in my inbox like almost never before. Clearly the card excited you all, and I thusly offer my second-ever [mailbag column](https://web.archive.org/web/20120426000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ftl/127) focused explicitly on a single card. (Last time I opened the floodgates for the wacky [Knowledge Pool](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool).)
+Anyway, while the time for previews has ended, I still have plenty to say about last week's delectable Johnny nugget, Infinite Reflection. Readers sounded off in my inbox like almost never before. Clearly the card excited you all, and I thusly offer my second-ever [mailbag column](/en/articles/from-the-lab/2011/01-27-knowledge-pool-the-mailbag) focused explicitly on a single card. (Last time I opened the floodgates for the wacky [Knowledge Pool](https://web.archive.org/web/20120426000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knowledge+Pool).)
 
 ![](https://i.ormos.uk/90/a9/90a94f8e7c041f97fef2ec6be17196586d077cabe4f0cab8fd786c4965dc130d.jpg)  
 

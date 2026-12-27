@@ -107,7 +107,7 @@ render_recovery: []
 
 *In this article, originally printed in* The Duelist *Magazine #14 in April 1996, Weissman himself outlines the basic principles of card advantage. More than thirteen years later, this remains an excellent explanation of card advantage.*
 
-*Oh, and keep an eye out for a cameo by **Magic** developer (and sometime [feature article](https://web.archive.org/web/20091012000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/59) author) Matt Place, then a notable pro player.*
+*Oh, and keep an eye out for a cameo by **Magic** developer (and sometime [feature article](/en/articles/feature/2009/10-05-multiclassing-in-magic-r-d) author) Matt Place, then a notable pro player.*
 
 Kelly Digges   
  Daily MTG Editor   

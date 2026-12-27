@@ -58,7 +58,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-Congratulations to Shaun McLaren, [Pro Tour *Born of the Gods*](https://web.archive.org/web/20140224000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/welcome) Champion! His W/U/R Control deck took down Jacob Wilson and his Pod deck in the finals of the tournament. You might know Shaun better by his Magic Online username: ArsenalMunch.
+Congratulations to Shaun McLaren, [Pro Tour *Born of the Gods*](/en/events/2014/ptbng14/mclaren-weaves-victory-in-valencia) Champion! His W/U/R Control deck took down Jacob Wilson and his Pod deck in the finals of the tournament. You might know Shaun better by his Magic Online username: ArsenalMunch.
 
 <section class="archive-deck" data-deck id="shaun_mclaren_-_wur_control">
 <h2>Shaun McLaren - WUR Control</h2>

@@ -313,7 +313,7 @@ This is a question best answered by looking at the flavor of the ability. Protec
 ### Goblin Secret Agent
 
 **What happens if I don't have any cards in my hand during my upkeep? Must I sacrifice the [Goblin Secret Agent](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Secret+Agent)?**  
-I did a poor job of explaining this in the [FAQ(TIWDAWCC)](https://web.archive.org/web/20041129000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/faq/unhinged). To satisfy the upkeep of the [Goblin Secret Agent](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Secret+Agent), all you need to do is attempt to leak information. If your hand is empty, randomly showing 1 of your 0 cards satisfies the upkeep.
+I did a poor job of explaining this in the [FAQ(TIWDAWCC)](/en/articles/faq/2004/11-15-unhinged-faqtiwdawcc-frequently-asked-questions-that-if-we-didnt-answer-would). To satisfy the upkeep of the [Goblin Secret Agent](https://web.archive.org/web/20041129000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Secret+Agent), all you need to do is attempt to leak information. If your hand is empty, randomly showing 1 of your 0 cards satisfies the upkeep.
 
 ### ![Letter Bomb](https://i.ormos.uk/1e/5b/1e5bbcfeb1614086e54dec154e27d6f2d614fe38172e1761692cc355220350d9.jpg)
 

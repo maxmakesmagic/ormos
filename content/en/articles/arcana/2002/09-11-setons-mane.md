@@ -61,6 +61,6 @@ archive_source:
   sha256: 848655ca94b0957fc252cfd9e6651a727873ce4ee4e96288f0e186e09aba66cc
 render_recovery: []
 ---
-Kamahl wasn't the only *Odyssey* character with [hair problems](https://web.archive.org/web/20020911000000/http://archive.wizards.com/default.asp?x=mtgcom/arcana/36). Take a look at the original painting from [Seton's Desire](https://web.archive.org/web/20020911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Desire) by Ciruleo.
+Kamahl wasn't the only *Odyssey* character with [hair problems](/en/articles/arcana/2002/02-21-hair-apparent). Take a look at the original painting from [Seton's Desire](https://web.archive.org/web/20020911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%27s+Desire) by Ciruleo.
 
 The art for [Seton, Krosan Protector](https://web.archive.org/web/20020911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seton%2C+Krosan+Protector) by Greg Staples set the baseline for what Seton needed to look like. And in that picture, he had flowing dark hair (and no facial hair). So Ciruleo's work had to be altered to match. You can compare the before and after below.

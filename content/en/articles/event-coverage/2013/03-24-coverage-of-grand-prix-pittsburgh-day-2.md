@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 3
 ---
-[Top 8 Coverage](https://web.archive.org/web/20130324000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gppit13/welcome) [Day 1 Coverage](https://web.archive.org/web/20130324000000/http://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-pittsburgh-day-1-2013-03-23) 
+[Top 8 Coverage](/en/events/2013/gppit13/parker-makes-proud-return-in-pittsburgh) [Day 1 Coverage](https://web.archive.org/web/20130324000000/http://magic.wizards.com/en/articles/archive/event-coverage/coverage-grand-prix-pittsburgh-day-1-2013-03-23) 
 
 ## EVENT COVERAGE
 

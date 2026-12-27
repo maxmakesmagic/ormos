@@ -83,7 +83,7 @@ Any self-respecting Squirrel deck obviously starts with Squirrel cards. Almost a
 
 I also use at least two copies of Acorn Harvest, because it acts as a super Chatter later in the game (preferably after Squirrel Mob is on the table). Whether I climb to three or four copies depends on the deck.
 
-After that, my choices vary widely. Druid's Call and Nantuko Shrine can combine with other tricks to produce ridiculous amounts of Squirrels. I won't discuss or use Nantuko Shrine today simply because I have [featured it before](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm9), but many Squirrel decks can be built on the shoulders of the Shrine alone.
+After that, my choices vary widely. Druid's Call and Nantuko Shrine can combine with other tricks to produce ridiculous amounts of Squirrels. I won't discuss or use Nantuko Shrine today simply because I have [featured it before](/en/articles/houseofcards/2002/02-28-sharing-the-wealth), but many Squirrel decks can be built on the shoulders of the Shrine alone.
 
  ![Krosan Beast](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Krosan%20Beast&options=)
 
@@ -117,7 +117,7 @@ Red's single-best addition to Squirrels are burn spells like Firebolt, which giv
 
 ### Squirrels: Embracing the Dark Side
 
-Green's opposing colors--black and blue--provide similarly wacky fun. The best reason to include black in a Squirrel deck is for discard or creature removal as a supporting strategy. Braids, Cabal Minion happens to love hanging out with Squirrel Nest, and Last Laugh provides the same chain reaction craziness that I discussed during [Token Week](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm22) and the [Deck Challenge I](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm7).
+Green's opposing colors--black and blue--provide similarly wacky fun. The best reason to include black in a Squirrel deck is for discard or creature removal as a supporting strategy. Braids, Cabal Minion happens to love hanging out with Squirrel Nest, and Last Laugh provides the same chain reaction craziness that I discussed during [Token Week](/en/articles/houseofcards/2002/05-30-flying-dorks-unite) and the [Deck Challenge I](/en/articles/houseofcards/2002/02-14-into-the-darkness).
 
  ![Reprocess](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&type=card&name=Reprocess&options=)
 

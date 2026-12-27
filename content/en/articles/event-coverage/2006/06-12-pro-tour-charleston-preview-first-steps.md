@@ -61,25 +61,25 @@ What made the win extra sweet for the YMG squad – especially for Darwin – wa
 The finals included a [feature match](https://web.archive.org/web/20060612000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY0001/872fmfinals) with the first Limited format writer Gary Wise squaring off with the site's first editor, Aaron Forsythe. 
 
 **[Pro Tour-New York 2001](https://web.archive.org/web/20060612000000/http://www.wizards.com/sideboard/event.asp?event=PTNY01): Phoenix Foundation (Kai Budde, Dirk Baberowski, Marco Blume)  
-[Pro Tour-Boston 2002](https://web.archive.org/web/20060612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos02): Phoenix Foundation (Kai Budde, Dirk Baberowski, Marco Blume)** 
+[Pro Tour-Boston 2002](/en/articles/event-coverage/2002/09-27-live-coverage-of-2002-pro-tour-boston): Phoenix Foundation (Kai Budde, Dirk Baberowski, Marco Blume)** 
 
 Phoenix Foundation was the first – and I believe only – team to win a Pro Tour that also contained a member who had already achieved that feat as an individual. Kai was already using extra Pro Tour trophies as doorstops by the time he demolished the field with Pro Tour-Chicago winner Dirk Baberowski and future Grand Prix-Atlanta winner Marco Blume as wingmen. The threesome would rack up 17 Top 8 appearances over the course of their careers and would be the single most dominant team ever to play the game. They won again in Boston in 2002 before being derailed in their effort to pull off the threepeat the following season. 
 
 Remember that crowded year three Hall of Fame class from a couple of paragraphs ago? Kai is the only no-doubter on that list and should become the only unanimous inductee when Worlds comes back to North America. Dirk and Marco wisely waited a year before earning their professional player status and do not come online until Year Four. Through the first four Team Pro Tours there is not one player from a winning team without the requisite 100 lifetime Pro Tour points to get into the Hall of Fame. 
 
-![](https://i.ormos.uk/e3/39/e339fb89396572bea3e41de439619312f386254c64594987d28694b49e8a3b34.jpg)*The Brockafellars navigated a loaded Top 4 for their win in Boston.***[Pro Tour-Boston 2003](https://web.archive.org/web/20060612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptbos03): The Brockafellars (William Jensen, Matt Linde, and Brock Parker)** 
+![](https://i.ormos.uk/e3/39/e339fb89396572bea3e41de439619312f386254c64594987d28694b49e8a3b34.jpg)*The Brockafellars navigated a loaded Top 4 for their win in Boston.***[Pro Tour-Boston 2003](/en/articles/event-coverage/2003/09-12-live-coverage-of-2003-pro-tour-boston): The Brockafellars (William Jensen, Matt Linde, and Brock Parker)** 
 
 William Jensen was long regarded as one of the very best players never to have won a Pro Tour before he, Parker and Linde defeated the Original Slackers in the finals in Boston. Once again the only thing standing in the way of all three members reaching the Hall of Fame is the passage of time, as each has over 100 lifetime points. 
 
 Much like Darwin's momentous win in Washington, D.C., Jensen had to get past some formidable semifinal competition. It was the third Top 8 of the calendar year for Jensen but if he wanted to win, he personally had to go through Kai Budde. It took him the minimum two games and his team the minimum two matches to get the long-deserved win. No one can conceivably claim that one doesn't count.
 
-**[Pro Tour-Seattle 2004: Von Dutch (Kamiel Cornelissen, Jelger Wiegersma, Jeroen Remie)](https://web.archive.org/web/20060612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptsea04/welcome)** 
+**[Pro Tour-Seattle 2004: Von Dutch (Kamiel Cornelissen, Jelger Wiegersma, Jeroen Remie)](/en/events/2004/ptsea04/live-coverage-of-2004-pro-tour-seattle-19)** 
 
 Three monkeys were slain when Von Dutch took down [www.shop-fireball.com2](http://www.shop-fireball.com2/) in the finals of Seattle. The highlight of the finals was a showdown between Jin Okamoto and Kamiel Cornelissen – two players with a legacy of second-place finishes. After their teammates split the first two matches, the Pro Tour came down to a gripping Game 3 that ultimately ended Kamiel's trophy drought. 
 
 Brockafellars was the first team to not have its members post double-digit Top 8 finishes but Von Dutch – with all three members still going strong – stand at 11 and counting. They also maintained the streak of having all three members be Hall of Fame eligible, although the full squad won't be on the ballot until the 2009 season. 
 
-**[Pro Tour-Atlanta 2005: Nova (Gabriel Nassif, David Rood, Gabe Tsang)](https://web.archive.org/web/20060612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptatl05/welcome)**
+**[Pro Tour-Atlanta 2005: Nova (Gabriel Nassif, David Rood, Gabe Tsang)](/en/events/2005/ptatl05/nova-burns-brightest-in-atlanta)**
 
 ![](https://i.ormos.uk/04/12/0412a21c01b1914691dfe98315f7b57e098cfbdcaa3c5872d1c0cc6c130305c8.jpg)*Tsang, Rood, and Nassif are the reigning Team champions.*Talk about a long time coming. Gabriel Nassif posted his very first Top 8 at Pro Tour-New York 2001 and put up another fruitless four Sundays before his win in Atlanta alongside prodigal Pro Gab Tsang and Team Limited master David Rood. The win was even longer in the making for Tsang, who was eligible for the Hall in year one. Tsang put up two Pro Tour Top 8s during the second season of the Pro Tour and was on the short list of the very best players during the game's first few seasons. Rood is one of the most accomplished Team Limited players in the game but he has never posted similar results in singles. As a result he is the only player ever to win a Team Pro Tour without the minimum 100 points needed for Hall of Fame eligibility.
 
@@ -109,7 +109,7 @@ Rob, Justin, and Steve are all playing for more than just the trophy as each wou
 
 It is unclear how these old-timers will fare in this brave new world of Constructed teams – or if Tommi and Olle will field teams – but if you are looking for a North American team to follow in the standings, you should keep an eye on Billy Moreno's squad. Billy has posted a Top 8 and virtual Top 8 in his last two individual Constructed events and is teaming with red-hot Jon Sonne and former U.S. Champ Craig Krempels, who was in a dead heat for highest-finishing American at Worlds with a Top 16 finish. 
 
-[![](https://i.ormos.uk/00/6d/006dae9364148f8e6797ecdf3a8d5ead3704205e0f333d4c14a9e45bd2358cf2.jpg)](https://web.archive.org/web/20060612000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home)
+[![](https://i.ormos.uk/00/6d/006dae9364148f8e6797ecdf3a8d5ead3704205e0f333d4c14a9e45bd2358cf2.jpg)](/en/events/2004/webcast/magic-the-gathering-webcast-schedule)
 
 With multiple ways to qualify for this event on rating, this should be far and away the most highly attended Pro Tour in the game's history. Teams with seven more wins than losses during the PTQ season should all be able to clear the relatively low 1700 average needed for three players to qualify. Teams that can average out individual Constructed ratings of 2000 can also come to play in Charleston. Will one of these teams rewrite the history books which have seen top player after top player finally achieve a Pro Tour victory? 
 

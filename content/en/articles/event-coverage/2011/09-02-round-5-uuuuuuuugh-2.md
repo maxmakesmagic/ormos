@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Zvi Mowshowitz vs. Chris Pikula](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm4)
+[Zvi Mowshowitz vs. Chris Pikula](/en/events/2011/ptphi11/round-4-he-built-my-deck)
 
 ## Owen Turtenwald (Naya Zoo) vs. Ben Wienburg (Naya Zoo)
 
-[Jeremy Neeman vs. Sebastian Thaler](https://web.archive.org/web/20110902000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm6)
+[Jeremy Neeman vs. Sebastian Thaler](/en/events/2011/ptphi11/round-6-dont-fear-the-reaper)
 
 Owen Turtenwald is the man everyone's chasing. He leads the Player of the Year race with 45 points heading into this weekend. Like many of his ChannelFireball.com teammates, he's playing their brew of Naya Zoo. Asking him about his choice, he said "Well, if you asked me yesterday, I wouldn't have been confident, but seeing the field today I'm really glad with my choice. We're really good against the creature decks, and a lot of the combo decks rely on creatures (poison, [Splinter Twin](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin)) so our removal is good there. Plus we have four [Green Sun's Zenith](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith) and [Gaddock Teeg](https://web.archive.org/web/20110902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg). We might be a little weak to [Pyromancer's Swath](https://web.archive.org/web/20110902000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyromancer%2527s%2BSwath) decks, but I think they're pretty inconsistent."
 

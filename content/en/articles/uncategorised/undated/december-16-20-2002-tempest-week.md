@@ -96,13 +96,13 @@ The theme week for December 16-20, 2002 was "*Tempest* Week".
 ### Monday
 
 *   **Making Magic: [In a Teapot](/en/articles/makingmagic/2002/12-16-in-a-teapot)**, by Mark Rosewater. Design stories about individual *Tempest* cards.
-*   **Arcana: [Jinxed Items](https://web.archive.org/web/20081223100513/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/249)**. The cycle that became Jinxed Idol, Jinxed Ring, and ... Null Brooch?
+*   **Arcana: [Jinxed Items](/en/articles/arcana/2002/12-16-jinxed-items)**. The cycle that became Jinxed Idol, Jinxed Ring, and ... Null Brooch?
 
 ### Tuesday
 
 *   **Serious Fun: [The New Old School](/en/articles/seriousfun/2002/12-17-the-new-old-school)**, by Anthony Alongi. *Tempest* as the dividing line between "old" and "new".
 *   **Feature Article: [Before the Storm](/en/articles/feature/2002/12-17-before-the-storm)**, by Mark Rosewater. Reprinted from Duelist #20, the inside story behind the creation of *Tempest*.
-*   **Arcana: [*Tempest* playtest cards](https://web.archive.org/web/20081223100513/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/250)**. Early versions of *Tempest* cards.
+*   **Arcana: [*Tempest* playtest cards](/en/articles/arcana/2002/12-17-tempest-playtest-cards-2)**. Early versions of *Tempest* cards.
 
 ### Wednesday
 
@@ -118,4 +118,4 @@ The theme week for December 16-20, 2002 was "*Tempest* Week".
 
 *   **Latest Developments: [Out of the Shadows](/en/articles/latestdevelopments/2002/12-20-out-of-the-shadows), by Randy Buehler**. Why Randy believes that shadow was the worst **Magic** mechanic ever.
 *   **Feature: [*Tempest* Storyboard](/en/articles/feature/2002/12-20-tempest-storyboard-2)**. Reprinted from Duelist #20, the entire *Tempest* story as portrayed in its artwork.
-*   **Arcana: [Squee's Resolve](https://web.archive.org/web/20081223100513/http://www.wizards.com/magic/magazine/article.aspx?x=mtgcom/arcana/253)**. The hidden Squee on Hero's Resolve.
+*   **Arcana: [Squee's Resolve](/en/articles/arcana/2002/12-20-squees-resolve-2)**. The hidden Squee on Hero's Resolve.

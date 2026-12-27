@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Jon Finkel (Geists) vs. Naoki Shimizu (Wolves and Angels)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm13)
+[Jon Finkel (Geists) vs. Naoki Shimizu (Wolves and Angels)](/en/events/2012/ptavr12/round-13-feature-match-an-american-idol)
 
 ## Josh Cho (Wolves and Angels) vs. Gaudenis Vidugiris (Geists)
 
-[Denniz Rachid (White-Green Humans) vs. Naoki Shimizu (Wolves and Angels)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm15)
+[Denniz Rachid (White-Green Humans) vs. Naoki Shimizu (Wolves and Angels)](/en/events/2012/ptavr12/round-15-feature-match-seconds-please)
 
 It was an all-SCG grudge match. On the left, Josh Cho, an up-and-comer working with Team SCGBlue, a fledgling team headed by Gerry Thompson and Brad Nelson that intends to grow some new American talent.
 

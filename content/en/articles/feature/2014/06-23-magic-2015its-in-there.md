@@ -177,11 +177,11 @@ Beyond the actual design of the set, M15 has a bunch of other things going for i
 
 **You Make the Card**
 
-Once we had the external designer promotion in flight, it made sense to tap into another batch of gaming's greatest thinkers—you! The creation of Waste Not happened on this very website [last year](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/267ymtc), and you can enjoy opening and playing that card in M15.
+Once we had the external designer promotion in flight, it made sense to tap into another batch of gaming's greatest thinkers—you! The creation of Waste Not happened on this very website [last year](/en/articles/feature/2013/09-30-you-made-the-card), and you can enjoy opening and playing that card in M15.
 
 **Updated Card Face**
 
-I talked about the change in the card face debuting with M15 [earlier this year](https://web.archive.org/web/20140623000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/281). I've had some time to play with them, and they feel like second nature to me now. And those holofoil stamps sure look sweet!
+I talked about the change in the card face debuting with M15 [earlier this year](/en/articles/makingmagic/2014/01-06-from-the-directors-chair-2013). I've had some time to play with them, and they feel like second nature to me now. And those holofoil stamps sure look sweet!
 
 **Branded-Play/Prerelease Boxes**
 

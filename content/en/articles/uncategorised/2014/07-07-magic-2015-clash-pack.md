@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-Back in March, we announced something called a [Clash Pack](https://web.archive.org/web/20140707000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/arcana/1443) for *[Magic 2015](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info)*, a two-player product that contains two 60-card decks—Fate and Fury—designed to be played against each other. It's a great way to introduce new players to *Magic*. And it also comes with six premium foil cards with alternative art.
+Back in March, we announced something called a [Clash Pack](/en/articles/arcana/2014/03-05-introducing-m15s-clash-pack) for *[Magic 2015](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en/content/magic-2015-core-set-card-set-archive-products-game-info)*, a two-player product that contains two 60-card decks—Fate and Fury—designed to be played against each other. It's a great way to introduce new players to *Magic*. And it also comes with six premium foil cards with alternative art.
 
 Clash Packs are not replacing Event Decks, but instead will alternate with them for each release. That means you'll see a Clash Pack for *Magic 2015* and an Event Deck for *Khans of Tarkir*. The Clash Pack will then return for the second set in the *Khans of Tarkir* block.
 

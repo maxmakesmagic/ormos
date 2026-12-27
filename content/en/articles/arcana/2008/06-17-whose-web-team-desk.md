@@ -64,7 +64,7 @@ You will be taking the role of a new member of the team. Your first challenge: f
 
 ### Challenge One: Bill Stark
 
-You are [Bill Stark](https://web.archive.org/web/20080617000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/458), intern. You arrive bright and early in the morning and pause for a moment. Which desk is yours? When you think you've got the right one, go ahead and click on it to see if you're right!
+You are [Bill Stark](/en/articles/feature/2008/05-19-my-first-week-at-wizards), intern. You arrive bright and early in the morning and pause for a moment. Which desk is yours? When you think you've got the right one, go ahead and click on it to see if you're right!
 
 <table><tbody><tr><td><a href="#image"><img alt="Desk 1" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1613_thumb1.jpg"></a></td>&#10;			<td><a><img alt="Desk 2" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1613_thumb2.jpg"></a></td>&#10;			<td><a href="#image"><img alt="Desk 3" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1613_thumb3.jpg"></a></td>&#10;			<td><a href="#image"><img alt="Desk 4" src="https://media.magic.wizards.com/image_legacy_migration/magic/images/mtgcom/arcana1000/1613_thumb4.jpg"></a></td>&#10;		</tr></tbody></table>
 

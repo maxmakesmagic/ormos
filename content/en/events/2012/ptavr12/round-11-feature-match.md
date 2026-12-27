@@ -60,11 +60,11 @@ archive_source:
   sha256: 55fbe8e4f0cefa72117bc94b2fdfb182ba1ca156363fdd547226b0d4db287e7a
 render_recovery: []
 ---
-[Jon Finkel vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm10)
+[Jon Finkel vs. Shahar Shenhar (Draft)](/en/events/2012/ptavr12/round-10-feature-match-trusting-opponents)
 
 ## Michael Hetrick vs. David Ochoa (Draft)
 
-[Shahar Shenhar (Red-Green Wolf Run) vs. Yuuya Watanabe (White-Blue-Red Geists)](https://web.archive.org/web/20120512000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm12)
+[Shahar Shenhar (Red-Green Wolf Run) vs. Yuuya Watanabe (White-Blue-Red Geists)](/en/events/2012/ptavr12/round-12-feature-match-restoring-hope)
 
 ChannelFireball's soft-spoken David Ochoa presents a figure like a physicist mulling over the knottier problems of special relativity. That focus has served him well so far this season, leading him to a pair of Grand Prix victories, and now a strong performance here at Pro Tour *Avacyn Restored*. On the horizon, he can see what would be his first Pro Tour Top 8.
 

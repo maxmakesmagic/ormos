@@ -65,7 +65,7 @@ A slew of talented players are also spotted at the 7-2 record, including Kelvin 
 
   
 
-[Top 8 Coverage](https://web.archive.org/web/20131019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphk13/welcome) [Day 2 Coverage](https://web.archive.org/web/20131019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gphk13/day2) 
+[Top 8 Coverage](/en/events/2013/gphk13/nakamura-masters-hong-kong) [Day 2 Coverage](/en/events/2013/gphk13/grand-prix-hong-kong-2013-day-2-coverage) 
 
   
   

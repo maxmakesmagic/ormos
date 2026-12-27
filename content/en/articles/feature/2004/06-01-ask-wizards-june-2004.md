@@ -136,7 +136,7 @@ render_recovery: []
 
 ### June 21, 2004
 
-**Q:** "In [an article](https://web.archive.org/web/20040601000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af16) about the Great Machine from *Fifth Dawn*, the writer told us how to use them all together, but there is no explanation on how this combo untaps [Salvaging Station](https://web.archive.org/web/20040601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvaging+Station). Please tell me how to use these stations." -- Blane Andyso
+**Q:** "In [an article](/en/articles/latestdevelopments/2004/05-28-deus-ex-machina) about the Great Machine from *Fifth Dawn*, the writer told us how to use them all together, but there is no explanation on how this combo untaps [Salvaging Station](https://web.archive.org/web/20040601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salvaging+Station). Please tell me how to use these stations." -- Blane Andyso
 
 **A:** From **Monty Ashley**, **magicthegathering.com** Editor-in-Chief:
 

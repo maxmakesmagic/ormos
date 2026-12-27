@@ -215,7 +215,7 @@ Hi Phil,
 
 The videos from the Pro Tour-Charleston lunch programming were posted on the webcast launch page after the event was finished, but hadn’t made it to the video archive page until your question came along. Sorry about that – of the many things that happen when trying to put a bow on the finished coverage page, it slipped through the cracks. For those webcast fans out there, here are the two pages you definitely need to bookmark to make sure you catch all the coverage:
 
-*   [Webcast launch page](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home): This is where you’ll find the links to launch the live webcast and card viewer during the Pro Tour, and links to the archived webcast from the most current event.
+*   [Webcast launch page](/en/events/2004/webcast/magic-the-gathering-webcast-schedule): This is where you’ll find the links to launch the live webcast and card viewer during the Pro Tour, and links to the archived webcast from the most current event.
 *   [Video archive](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/webcastarchive): If you missed any part of the webcast, you’ll be able to find archived video links here. These usually show up a day or two after the Pro Tour. This page includes links all the way back to the 2003-04 season.
 
 Oh, and in case you were wondering, the next Pro Tour webcast will be coming from Pro Tour-Kobe on October 21 at 9:45 p.m. ET, when you’ll get to see the Pros draft *Time Spiral*.
@@ -232,7 +232,7 @@ Oh, and in case you were wondering, the next Pro Tour webcast will be coming fro
 
 RJ,
 
-We released announced a [Marit Lage token](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1119) for [Dark Depths](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths), which you can get by attending one of the [*Coldsnap* release events](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/Coldsnap) this weekend. That aside though, we aren't doing tokens as rewards currently. Instead, they have been replaced by the ultra cool promo textless cards like [Fireball](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and [Mana Leak](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), which have been extremely popular with the players. Like everything else in **Magic** though, who knows what the future may bring. We certainly enjoy making token cards and are looking into the possibility of returning to them down the road.
+We released announced a [Marit Lage token](/en/articles/arcana/2006/07-13-coldsnap-release-promo-card-revealed) for [Dark Depths](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths), which you can get by attending one of the [*Coldsnap* release events](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/release/Coldsnap) this weekend. That aside though, we aren't doing tokens as rewards currently. Instead, they have been replaced by the ultra cool promo textless cards like [Fireball](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and [Mana Leak](https://web.archive.org/web/20060703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Leak), which have been extremely popular with the players. Like everything else in **Magic** though, who knows what the future may bring. We certainly enjoy making token cards and are looking into the possibility of returning to them down the road.
 
   
 
@@ -322,7 +322,7 @@ So, to sum it all up, both [Trygon Predator](https://web.archive.org/web/2006070
 
 ### July 11, 2006
 
-**Q**: You've introduced the R&D- teams for *Planar Chaos* ([http://www.wizards.com/default.asp?x=mtgcom/arcana/1073](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1073)) but up to now have failed to do so for *Time Spiral* ([http://www.wizards.com/default.asp?x=mtgcom/arcana/1031](https://web.archive.org/web/20060703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1031)). Can you bring us up to date?  
+**Q**: You've introduced the R&D- teams for *Planar Chaos* ([http://www.wizards.com/default.asp?x=mtgcom/arcana/1073](/en/articles/arcana/2006/05-08-announcing-planar-chaos)) but up to now have failed to do so for *Time Spiral* ([http://www.wizards.com/default.asp?x=mtgcom/arcana/1031](/en/articles/arcana/2006/03-09-announcing-time-spiral)). Can you bring us up to date?  
  --Hunter
 
 **A**: From **Devin Low**, **Magic** R&D:

@@ -145,11 +145,11 @@ Goblins
  Giants  
  Treefolk 
 
-The five major races (meaning the ones that get the most cards) are the first five, with the last three being "minor" races (although have no fear, they definitely get enough cards to build decks with both in Limited and Constructed). For more about how each of these tribes fits into the world of Lorwyn, including some juicy art previews, check out [Rei Nakazawa's feature article](https://web.archive.org/web/20070910000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/422). 
+The five major races (meaning the ones that get the most cards) are the first five, with the last three being "minor" races (although have no fear, they definitely get enough cards to build decks with both in Limited and Constructed). For more about how each of these tribes fits into the world of Lorwyn, including some juicy art previews, check out [Rei Nakazawa's feature article](/en/articles/feature/2007/09-10-lorwyn-lore). 
 
 Let me answer a few questions you all might be having.
 
- **I remember reading a column ([Small Change](https://web.archive.org/web/20070910000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr81)) where you said that merfolk were dead (as far as Magic creative was concerned). What happened?** 
+ **I remember reading a column ([Small Change](/en/articles/makingmagic/2003/07-21-small-change)) where you said that merfolk were dead (as far as Magic creative was concerned). What happened?** 
 
 Um, they got better. Basically, what happened was all of you. We had so much negative reaction to us killing off merfolk as a race that we decided that we made the wrong decision. (Yes, believe it or not, audience reaction can actually reverse decisions.) Note, by the way, that this doesn't mean merfolk are returning to their status of old, meaning a blue staple in every set. It means that we plan on using them when it makes sense. Merfolk are a tool in our creative arsenal that we plan to use sporadically but with strong flavor when we do. Luckily *Lorwyn* block has them back in large numbers. (Were you wondering what [Lord of Atlantis](https://web.archive.org/web/20070910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) was doing on the *Time Spiral* "timeshifted" sheet?) 
 

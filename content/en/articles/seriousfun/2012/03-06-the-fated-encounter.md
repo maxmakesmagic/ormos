@@ -82,7 +82,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-It wasn't long ago that I was at [Grand Prix Baltimore](https://web.archive.org/web/20120306000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpbal12/welcome) and felt like Ke$ha: I was heading out for a good night and boys were blowing up my phone. Technology I only understood as science fiction in episodes of *Star Trek: The Next Generation* is today an everyday convenience, and my "smart phone" lets me do very dumb things, like put out a general call for Commander games at a Grand Prix with attendance in excess of 1,500 players (not counting those who didn't register for the main event).
+It wasn't long ago that I was at [Grand Prix Baltimore](/en/events/2012/gpbal12/costa-outlasts-baltimores-best) and felt like Ke$ha: I was heading out for a good night and boys were blowing up my phone. Technology I only understood as science fiction in episodes of *Star Trek: The Next Generation* is today an everyday convenience, and my "smart phone" lets me do very dumb things, like put out a general call for Commander games at a Grand Prix with attendance in excess of 1,500 players (not counting those who didn't register for the main event).
 
 ![](http://media.wizards.com/images/magic/daily/sf/sf185_tweet.jpg)  
 
@@ -386,7 +386,7 @@ Last week's poll was about how I should share my cube with you.
 
 While there was another slight glitch in the poll, it's overwhelmingly clear that an old-school draft is preferred! Awesome!
 
-And, yes, I did get a handful of emails asking about [Rochester Draft](https://web.archive.org/web/20120306000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtgcom/feature/433). While I share appreciation for that method, I want to be able to spend some time discussing my cube and cards. Recapping a full Rochester is much more detailed than I want to cover at first blush (see Kelly Digges's awesome feature article linked above), but I am looking at the logistics to see how to make it happen someday!
+And, yes, I did get a handful of emails asking about [Rochester Draft](/en/articles/feature/2007/11-26-one-delicious-draft-2). While I share appreciation for that method, I want to be able to spend some time discussing my cube and cards. Recapping a full Rochester is much more detailed than I want to cover at first blush (see Kelly Digges's awesome feature article linked above), but I am looking at the logistics to see how to make it happen someday!
 
 * * *
 

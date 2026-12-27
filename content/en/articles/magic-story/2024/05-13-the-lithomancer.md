@@ -210,7 +210,7 @@ The plane was coming apart.
 
 The light grew unbearable. Faintly, as though from a great distance, the people they'd spent weeks safeguarding screamed, and stopped screaming, and were swept away. Nahiri felt her body rise upward as the earth itself began to unravel.
 
-[![](http://media.wizards.com/2014/images/daily/cardart_allisdust.jpg)](https://web.archive.org/web/20240513000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/555)
+[![](http://media.wizards.com/2014/images/daily/cardart_allisdust.jpg)](/en/articles/arcana/2010/10-08-wallpaper-of-the-week-all-is-dust-2)
 
 All Is Dust | Art by [Jason Felix](https://web.archive.org/web/20240513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5b%22Jason+Felix%22%5d)
 

@@ -59,7 +59,7 @@ Here's how the scoring works: For the two Limited formats and Standard, there wi
 
 *   *by Event Coverage Staff*
 
-    [Community Cup](https://web.archive.org/web/20100609000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/mtgoccup10/welcome): Main Coverage Page
+    [Community Cup](/en/events/2010/mtgoccup10/community-team-captures-the-cup): Main Coverage Page
 *   *by Nate Price*
 
     [Wednesday, 6:18 p.m.](#3): Community Comes Through in Draft

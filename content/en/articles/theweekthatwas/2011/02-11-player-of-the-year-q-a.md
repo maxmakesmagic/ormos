@@ -450,4 +450,4 @@ Guillaume: [Quirion Ranger](https://web.archive.org/web/20110211000000/https://g
 
   
   
-[![](http://media.wizards.com/images/magic/daily/features/POY_Banner2.jpg)](https://web.archive.org/web/20110211000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptpar11/welcome)
+[![](http://media.wizards.com/images/magic/daily/features/POY_Banner2.jpg)](/en/events/2011/ptpar11/stark-flies-high-with-planeswalkers-in-paris)

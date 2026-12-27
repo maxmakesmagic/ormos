@@ -68,7 +68,7 @@ archive_source:
   sha256: 761b0f7afb2266a544520075435f1c173b5e476db7861eb3c9d8ff47ae3a50d0
 render_recovery: []
 ---
-[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](https://web.archive.org/web/20060310000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/mi06/voting)
+[![](https://i.ormos.uk/25/ee/25ee24f5e4ef5ce7e475385999764f67684544863a18848b8c8766f8a62143de.jpg)](/en/events/2006/mi06/2006-magic-invitational-voting)
 
 With Osyp Lebedowicz winning the Writer’s Ballot, the North American ballot is a wide open race that includes a couple of Pro Tour winners, multiple National Champions, a bevy of Grand Prix trophy holders, and more Top 8s than you could shake an [Isochron Scepter](https://web.archive.org/web/20060310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) at. 
 

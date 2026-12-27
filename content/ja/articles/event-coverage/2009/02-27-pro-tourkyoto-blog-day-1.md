@@ -75,7 +75,7 @@ render_recovery: []
 
 ## FRIDAY
 
-*   [Round 1](https://web.archive.org/web/20090227000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptkyo09/jafm1): : 小室 修（東京） vs. 浅原 晃（神奈川）
+*   [Round 1](/ja/events/2009/ptkyo09/round-1): : 小室 修（東京） vs. 浅原 晃（神奈川）
 
     *by Katsuhiro Mori*
 

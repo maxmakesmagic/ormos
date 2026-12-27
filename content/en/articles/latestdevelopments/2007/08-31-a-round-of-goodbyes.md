@@ -103,7 +103,7 @@ Along similar lines, the Organized Play department requested that [Shahrazad](ht
 
 Because of how much time [Shahrazad](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) can eat up, the card is ripe for abuse. The worst-case scenario involves a player winning the first game of a match and then sideboarding in some number of [Shahrazad](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad)s, launching subgames nested within subgames, each with copious and meticulous shuffling until time runs out. Or, faced with losing the first game or the match, a player could use a card like [Burning Wish](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burning+Wish) to fetch up a [Shahrazad](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) and attempt to stall the match into a draw right there. This behavior takes advantage of the structure of tournaments in a way that is both unfair and against the spirit of the game, so I have no problem endorsing the banning of the card.
 
-The questionable loophole involving [Shahrazad](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) and suspend was closed in the [*Tenth Edition* comprehensive rules update](https://web.archive.org/web/20070831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/412a), so I have a hard time imagining any real strategic value to playing the card other than as a pure time-wasting device; to that end I don't think we're taking anything away from the "Eternal" formats by not allowing the card. And if you enjoy playing the card casually, feel free to do so.
+The questionable loophole involving [Shahrazad](https://web.archive.org/web/20070831000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shahrazad) and suspend was closed in the [*Tenth Edition* comprehensive rules update](/en/articles/feature/2007/07-11-tenth-edition-update-bulletin), so I have a hard time imagining any real strategic value to playing the card other than as a pure time-wasting device; to that end I don't think we're taking anything away from the "Eternal" formats by not allowing the card. And if you enjoy playing the card casually, feel free to do so.
 
 Consider the list of cards banned in Vintage to now include ante cards, dexterity cards, and subgame cards. Simple.
 
@@ -121,7 +121,7 @@ So we're going with a restricted list and we're starting small—just [Vampiric 
 
 **1c. Goodbye, Broken Avatars**
 
-For the first time in a long while, some of the **Magic Online** Vanguard avatars are undergoing some changes. You can view the list of changes [here](https://web.archive.org/web/20070831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article083007a).
+For the first time in a long while, some of the **Magic Online** Vanguard avatars are undergoing some changes. You can view the list of changes [here](/en/articles/magiconline/2007/08-30-vanguard-avatar-changes).
 
 ### 2\. Goodbye, *Ravnica* Block
 

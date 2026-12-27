@@ -97,7 +97,7 @@ With last week's article focusing on the topic of signalling I thought I'd try a
 
 This draft also deals with a colour combination I haven't tackled in a walk-through so hopefully it'll be useful for multiple reasons.
 
-For those of you wanting *9th Edition* coverage I'll be doing something on that in the near future but hopefully [Matt Vienneau's feature article](https://web.archive.org/web/20050823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/281) this week will give you a great start on that particular format.
+For those of you wanting *9th Edition* coverage I'll be doing something on that in the near future but hopefully [Matt Vienneau's feature article](/en/articles/feature/2005/08-22-early-thoughts-on-ninth-edition) this week will give you a great start on that particular format.
 
 As is normal, it's a *Champions-Betrayers-Saviors* booster draft this week. Let's get started!
 

@@ -76,4 +76,4 @@ Changes to **Magic Online**-only formats are now announced monthly in the [Magic
 
 For the complete list of all banned and restricted cards by format, [click here](https://web.archive.org/web/20140424103806/http://www.wizards.com/magic/magazine/article.aspx?x=judge/resources/banned).
 
-For an explanation of the B&R changes from R&D member Erik Lauer, [click here](https://web.archive.org/web/20120320000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/187b).
+For an explanation of the B&R changes from R&D member Erik Lauer, [click here](/en/articles/feature/2012/03-20-explanation-of-march-20-2012-b-r-changes).

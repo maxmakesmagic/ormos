@@ -90,11 +90,11 @@ render_recovery:
   - Decklist
   occurrences: 7
 ---
-On the heels of [last week's Top Decks](https://web.archive.org/web/20120329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/187), which featured a PTQ win by the much-decorated Charles Gindy (aka thekid on **Magic Online**), I actually got to chat with the National and Pro Tour champion about the innovative deck.
+On the heels of [last week's Top Decks](/en/articles/top-decks/2012/03-22-fast-funny-fun-and-absolutely-audacious), which featured a PTQ win by the much-decorated Charles Gindy (aka thekid on **Magic Online**), I actually got to chat with the National and Pro Tour champion about the innovative deck.
 
-...and on the heels of [the previous week's column](https://web.archive.org/web/20120329000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/td/186) on Tom Martell's Legacy win with an Esper StoneBlade deck he found on Facebook, we are reminded to keep our eyes—as well as our options—open in terms of where we might identify **Magic: The Gathering** tech.
+...and on the heels of [the previous week's column](/en/articles/top-decks/2012/03-15-channel-dumbo-drop) on Tom Martell's Legacy win with an Esper StoneBlade deck he found on Facebook, we are reminded to keep our eyes—as well as our options—open in terms of where we might identify **Magic: The Gathering** tech.
 
-Apparently, Gindy noticed Black\_Generation with the [Red-Green Urzatron deck](https://web.archive.org/web/20120329000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/deck/933) in a Modern Daily or Premiere while perusing the many **Magic Online** decklists, and with (presumably) the only other copy of the deck in the tournament, unseated its innovator in the Top 8 along the way to his win.
+Apparently, Gindy noticed Black\_Generation with the [Red-Green Urzatron deck](/en/articles/daily-deck/2012/03-21-red-green-karn-tron) in a Modern Daily or Premiere while perusing the many **Magic Online** decklists, and with (presumably) the only other copy of the deck in the tournament, unseated its innovator in the Top 8 along the way to his win.
 
 Yeah, it just looked that sweet.
 

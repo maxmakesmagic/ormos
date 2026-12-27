@@ -174,7 +174,7 @@ Liliana's back. She's got the tools she needs to slay a demon. All she needs now
 
 *   Griselbrand
 
-If you checked out the introductory segment of [A Planeswalker's Guide to Innistrad](https://web.archive.org/web/20110831000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/157) last week, you may have heard whispers of the name Griselbrand. Griselbrand (GRIZZ-el-brand) is many things: a powerful demon lord, a figure of worship to the secret cult known as the Skirsdag—and currently a missing person, having disappeared around the same time that the archangel Avacyn (AV-uh-sin) did.
+If you checked out the introductory segment of [A Planeswalker's Guide to Innistrad](/en/articles/feature/2011/08-24-a-planeswalkers-guide-to-innistrad-introduction) last week, you may have heard whispers of the name Griselbrand. Griselbrand (GRIZZ-el-brand) is many things: a powerful demon lord, a figure of worship to the secret cult known as the Skirsdag—and currently a missing person, having disappeared around the same time that the archangel Avacyn (AV-uh-sin) did.
 
 Griselbrand is something else, as well: he is one of Liliana's four three demon masters, one of the same four three who, according to Liliana's contract, lays claim to her soul and commands her devotion.
 

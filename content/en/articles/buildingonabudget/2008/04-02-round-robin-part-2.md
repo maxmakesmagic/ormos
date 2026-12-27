@@ -151,7 +151,7 @@ Hello everyone, and welcome back to Building on a Budget, the column dedicated t
 
   
 
-Many people pointed out that the biggest weakness of this deck was the low land count. I tend to agree—even after the changes I made last week, 21 lands is really low for a deck that needs to drop a land a turn the entire game (especially when I may be drawing multiple spells to play via [Phyrexian Arena](https://web.archive.org/web/20080402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena)). This is a good time to bring up my article [Deckbuilding 101: Five Tips for Better Deckbuilding](https://web.archive.org/web/20080402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bb62) from wayyyy back in June of 2006 (has it been that long?).
+Many people pointed out that the biggest weakness of this deck was the low land count. I tend to agree—even after the changes I made last week, 21 lands is really low for a deck that needs to drop a land a turn the entire game (especially when I may be drawing multiple spells to play via [Phyrexian Arena](https://web.archive.org/web/20080402000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena)). This is a good time to bring up my article [Deckbuilding 101: Five Tips for Better Deckbuilding](/en/articles/buildingonabudget/2006/06-05-deckbuilding-101-five-tips-for-better-deckbuilding) from wayyyy back in June of 2006 (has it been that long?).
 
 ![](https://i.ormos.uk/de/0f/de0fee34e4b77626bb144e2fd4003ebfd4bc0344a6b6b624113ac9071f1a1ae2.jpg)*BoaB, the Non-Budgetary Robot. Missing since 1/1/08. Have you seen him? If so, click the email link below!*
 

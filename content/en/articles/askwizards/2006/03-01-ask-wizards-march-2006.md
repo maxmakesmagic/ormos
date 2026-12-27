@@ -91,7 +91,7 @@ render_recovery: []
 
 ### March 30, 2006
 
-**Q:** "I saw in [Mike's recent column during Swap Week](https://web.archive.org/web/20060301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf85) that the online store is going to be part of the ***Magic** Online* client. Normally when buying stuff off the web I am comfortable but always check my browser for the SSL icon. Will purchases using MTGO III similarly be safe? Thanks."  
+**Q:** "I saw in [Mike's recent column during Swap Week](/en/articles/intotheaether/2006/03-16-swimming-into-the-aether) that the online store is going to be part of the ***Magic** Online* client. Normally when buying stuff off the web I am comfortable but always check my browser for the SSL icon. Will purchases using MTGO III similarly be safe? Thanks."  
  --Vincent  
  Renton, Washington, USA
 
@@ -119,7 +119,7 @@ render_recovery: []
 
 ### March 27, 2006
 
-**Q:** "In reading Chris Millar's recent [Creative Death Match](https://web.archive.org/web/20060301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/cm10), I noticed that [Stone Rain](https://web.archive.org/web/20060301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) has been reprinted a lot! Does it hold the record for being reprinted the most? Not just in the core sets, starter, and all portal sets, but it has also been in five regular sets. Are there any cards that beat it for ubiquity? "  
+**Q:** "In reading Chris Millar's recent [Creative Death Match](/en/articles/savortheflavor/2006/03-15-creative-death-match), I noticed that [Stone Rain](https://web.archive.org/web/20060301000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stone+Rain) has been reprinted a lot! Does it hold the record for being reprinted the most? Not just in the core sets, starter, and all portal sets, but it has also been in five regular sets. Are there any cards that beat it for ubiquity? "  
  --Ryan  
  Columbus, OH, USA
 
@@ -297,7 +297,7 @@ Here are a couple of cool things about[Stone Rain](https://web.archive.org/web/2
 
   
 
-**Q:** "I plan on playing at [Grand Prix Madison](https://web.archive.org/web/20060301000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/madison06/facts) on March 25th and also in a few of the qualifiers. I'm wondering how the byes will work for the GP. Does everyone on the team need to have byes? Thanks!"  
+**Q:** "I plan on playing at [Grand Prix Madison](/en/events/2006/madison06/grand-prix-madison) on March 25th and also in a few of the qualifiers. I'm wondering how the byes will work for the GP. Does everyone on the team need to have byes? Thanks!"  
  -- Chicago, IL, USA
 
 **A:** From **Scott Larabee**, DCI Program Manager:

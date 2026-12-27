@@ -147,7 +147,7 @@ The "Articles" link at the top of any magicthegathering.com page points to the [
 
 The "Tournaments" link at the top of any magicthegathering.com page points to our new [Tournament Center](https://web.archive.org/web/20040209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/tournamentcenter). While tournament-level strategy and event information will be published on the front page right along with every other piece of **Magic** content, the Tournament Center is the page that focuses on **Magic** played this way. Here you'll find times and dates of upcoming events, live event coverage, results and highlights from past events, resources for tournament players, and the inside scoop on the whole spectrum of **Magic** organized play programs from Friday Night **Magic** to the World Championships. 
 
-A quick technical note: For a short period, the Tournament Center's live event coverage, such as that of [Grand Prix Oakland](https://web.archive.org/web/20040209000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/gpoak04), will continue to be bear the look and feel of the old *Sideboard Online* site. This will change shortly. 
+A quick technical note: For a short period, the Tournament Center's live event coverage, such as that of [Grand Prix Oakland](/en/articles/event-coverage/2004/02-07-live-coverage-of-2004-grand-prix-oakland), will continue to be bear the look and feel of the old *Sideboard Online* site. This will change shortly. 
 
 ### Weekly Schedule
 

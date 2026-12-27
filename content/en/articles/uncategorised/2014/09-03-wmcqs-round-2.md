@@ -79,7 +79,7 @@ Meanwhile, outside of North America…
 ![](http://media.wizards.com/images/magic/daily/op/2014/op20140903_janse.jpg)  
 *Love Janse*
 
-Team Sweden just keeps getting better. Love Janse, 2010 World Championship semifinalist, will be joining Hall of Famer Olle Rade and [Pro Tour *Gatecrash*](https://web.archive.org/web/20140903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/welcome) finalist Joel Larsson on a World *Magic* Cup team that is simply oozing with talent. After a heartbreaking 33rd-place finish outside of the Day One cut last year, it looks like Team Sweden is gearing up for some redemption in this year's big showdown.
+Team Sweden just keeps getting better. Love Janse, 2010 World Championship semifinalist, will be joining Hall of Famer Olle Rade and [Pro Tour *Gatecrash*](/en/events/2013/ptgtc13/martell-calls-down-reckoning-at-pro-tour) finalist Joel Larsson on a World *Magic* Cup team that is simply oozing with talent. After a heartbreaking 33rd-place finish outside of the Day One cut last year, it looks like Team Sweden is gearing up for some redemption in this year's big showdown.
 
 The Philippines, which beat the United States two weeks ago as the most attended WMCQ, did it again this week, leading all 72 countries with 362 players. Congratulations to the winner, Philip Christopher Rama!
 

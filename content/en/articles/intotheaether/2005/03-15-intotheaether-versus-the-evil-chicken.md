@@ -121,7 +121,7 @@ Thanks to [last week's article](/en/articles/intotheaether/2005/03-08-intotheaet
 
 ### On The Clock
 
-Speaking of playing, all competitive ***Magic** Online* events are on a strict timer. I know that matches are timed at your local card shop too, but here you're given thirty minutes with which to play your side of the game, and those minutes tick away surprisingly fast. Sealed League timers (where you're given forty-five minutes) are a lot more forgiving than Draft timers. I have frequently lost or won a match because either I or my opponent ran out of time, so it's in your best interests to [set your stops](https://web.archive.org/web/20050315000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/articledm031303) wisely and avoid dawdling. Use the bathroom or grab a snack between rounds, not during games.
+Speaking of playing, all competitive ***Magic** Online* events are on a strict timer. I know that matches are timed at your local card shop too, but here you're given thirty minutes with which to play your side of the game, and those minutes tick away surprisingly fast. Sealed League timers (where you're given forty-five minutes) are a lot more forgiving than Draft timers. I have frequently lost or won a match because either I or my opponent ran out of time, so it's in your best interests to [set your stops](/en/articles/magiconline/2003/03-13-stop-sign-series-part-iv) wisely and avoid dawdling. Use the bathroom or grab a snack between rounds, not during games.
 
 ### Single Elimination
 
@@ -175,7 +175,7 @@ On the other end of the power spectrum from the Ogres are the 1/1 Spirits. Almos
 
 Okay, enough evil chicken. If you managed to play BOK-BOK-BOK (sorry, couldn't resist a last hurrah) and have other observations of triple-*Betrayers* drafts, please share them on the Message Boards.
 
-On a more serious note, good luck to all of you who qualified for the [*Betrayers of Kamigawa* Championship](https://web.archive.org/web/20050315000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/article020405) on March 19th. Remember: You're playing not only for a whole lot of booster packs and peer recognition, but also for the original [Ink-Eyes](https://web.archive.org/web/20050315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes) artwork. That's right, if you run with the bulls and fly high like a bird, you may end up owning a stealthy rat. You lucky dog, you.
+On a more serious note, good luck to all of you who qualified for the [*Betrayers of Kamigawa* Championship](/en/articles/magiconline/2005/02-04-betrayers-of-kamigawa-release-events) on March 19th. Remember: You're playing not only for a whole lot of booster packs and peer recognition, but also for the original [Ink-Eyes](https://web.archive.org/web/20050315000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ink-Eyes) artwork. That's right, if you run with the bulls and fly high like a bird, you may end up owning a stealthy rat. You lucky dog, you.
 
 The winds of change. I feel them blowing.
 

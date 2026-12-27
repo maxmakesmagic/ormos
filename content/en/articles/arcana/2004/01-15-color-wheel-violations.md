@@ -53,7 +53,7 @@ archive_source:
   sha256: ca6838ddf85a1559e04f822dc5b8cc4cb69889e8b5ec9d07b2fa80096703b8a3
 render_recovery: []
 ---
-As **Magic** senior designer Mark Rosewater has often [discussed](https://web.archive.org/web/20040115000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr85) on MagicTheGathering.com, the color wheel, also known as the color pie, keeps the five colors in balance while adding spice to the game.
+As **Magic** senior designer Mark Rosewater has often [discussed](/en/articles/makingmagic/2003/08-18-the-value-of-pie) on MagicTheGathering.com, the color wheel, also known as the color pie, keeps the five colors in balance while adding spice to the game.
 
 But R&D's thinking about the color wheel was not always so. For example, check out these rather blatant violations (by today's standards), all from 1994's *The Dark*:
 

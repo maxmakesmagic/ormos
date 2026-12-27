@@ -168,15 +168,15 @@ For those of you without access to Magic Online, we'll have web coverage of the 
 
     *by Event Coverage Staff*
 
-*   [Information](https://web.archive.org/web/20211201214148/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/558): Auction of the People Decklists
+*   [Information](/en/articles/arcana/2004/05-04-auction-of-the-people-decks): Auction of the People Decklists
 
     *by Mark Rosewater*
 
-*   [Information](https://web.archive.org/web/20211201214148/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/mi04): Formats
+*   [Information](/en/articles/feature/2004/03-25-formats-for-the-2004-magic-invitational): Formats
 
     *by Mark Rosewater*
 
-*   [Information](https://web.archive.org/web/20211201214148/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/211): What is the Magic Invitational?
+*   [Information](/en/articles/feature/2004/05-10-all-star-studded): What is the Magic Invitational?
 
     *by Mark Rosewater*
 

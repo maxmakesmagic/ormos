@@ -61,11 +61,11 @@ archive_source:
   sha256: 9cd3cb21ef7455f7f7b2b9bcafb2703d76d27302d455d3e694a7c5eb2599c7ee
 render_recovery: []
 ---
-<table><tbody><tr><td> </td>&#10;			<td>&#10;			<p><a href="https://web.archive.org/web/20040804000000/http://archive.wizards.com/default.asp?x=protour/columbus05/preview">Brian David-Marshall's preview of<br>&#10;			Pro Tour–Columbus</a></p>&#10;			</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td> </td>&#10;			<td>&#10;			<p><a href="/en/events/2004/columbus05/america-discovers-columbus">Brian David-Marshall's preview of<br>&#10;			Pro Tour–Columbus</a></p>&#10;			</td>&#10;		</tr></tbody></table>
 
 Come join Wizards of the Coast for our next Pro Tour stop in Columbus. This information will help you to prepare now to attend in October. Pro Tour Columbus will be held October 29-31, 2004.
 
-*   [Where and How to Qualify](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/qualifiers)
+*   [Where and How to Qualify](/en/events/2004/columbus05/pro-tour-tm-columbus-05-qualifiers)
 *   [Tournament Location](#location)
 *   [Parking](#parking)
 *   [Hall Hours](#hours)
@@ -76,7 +76,7 @@ Come join Wizards of the Coast for our next Pro Tour stop in Columbus. This info
 *   [Artist Appearances](#artists)
 *   [Side Event Schedule](#sides)
 *   [Player Contact](#contact)
-*   [Invitation List](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/invites)
+*   [Invitation List](/en/events/2004/columbus05/2005-pro-tourcolumbus-invitation-list)
 
 ### Tournament Location
 
@@ -190,8 +190,8 @@ If you anticipate any difficulty registering during the official registration ho
 
 ### Artist Appearances
 
-*   [Glen Angus](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/artist2)
-*   [Jeff Miracola](https://web.archive.org/web/20040804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/columbus05/artist1)
+*   [Glen Angus](/en/events/2004/columbus05/2005-pro-tourcolumbus-artist-glen-angus)
+*   [Jeff Miracola](/en/events/2004/columbus05/2005-pro-tourcolumbus-artist-jeff-miracola)
 
 ### Side Event Schedule
 

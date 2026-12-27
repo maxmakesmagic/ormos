@@ -97,7 +97,7 @@ Avoiding the worst, and burying it without further mention, is a clever way to k
 
 Not today.
 
-A year ago I wrote [something that can be best described as "ham-fisted" about ***Magic** 2012*](https://web.archive.org/web/20120703000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/151). A few paragraphs in and you catch my drift from awkward to tragic, with a steep nosedive thereafter. What I'd like to do today is provide a "do-over" article. We're going to talk about some cards in ***Magic** 2013*. It's going to turn out better.
+A year ago I wrote [something that can be best described as "ham-fisted" about ***Magic** 2012*](/en/articles/seriousfun/2011/07-12-the-boss-five-from-12). A few paragraphs in and you catch my drift from awkward to tragic, with a steep nosedive thereafter. What I'd like to do today is provide a "do-over" article. We're going to talk about some cards in ***Magic** 2013*. It's going to turn out better.
 
 And I trust you'll tell me if we've succeeded.
 
@@ -115,7 +115,7 @@ Faith's Reward is silly. No, really silly. I'll blush on some other silly cards 
 
 Is there a convoluted series of cards that lets one loop Faith's Reward as many times as desired? Most likely, but I'll leave that exercise to you. I'll just be happy to recycle things in the moment.
 
-And in dealing with moments, I was going to touch on Omniscience, but since [Zac Hill handled it far better](https://web.archive.org/web/20120703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ld/201) I'll just clarify that Commander is definitely one format where ramping to ten mana isn't unusual. And, related, [Brian David-Marshall's preview](https://web.archive.org/web/20120703000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/twtw/201) of the return of Gilded Lotus is a command feature of decks that ramp to ten.
+And in dealing with moments, I was going to touch on Omniscience, but since [Zac Hill handled it far better](/en/articles/latestdevelopments/2012/06-29-know-everything) I'll just clarify that Commander is definitely one format where ramping to ten mana isn't unusual. And, related, [Brian David-Marshall's preview](/en/articles/theweekthatwas/2012/06-29-gild-mana) of the return of Gilded Lotus is a command feature of decks that ramp to ten.
 
 <table><tbody><tr><td><img src="http://media.wizards.com/images/magic/tcg/products/m13/wyx1vrydlo_en.jpg"></td><td><img src="https://i.ormos.uk/37/a7/37a72e7741fe6c74db2787f2e3aa1f9e28885c0ea60a91dcfa6c12d57ef54df7.jpg"></td></tr></tbody></table>
 
@@ -148,7 +148,7 @@ I can't wait to start adding these to new Commander decks, and I hope you have a
 
 A Common Occurrence
 
-Crazy mana and colossal creatures aren't the only cares I have in the world. As I shared earlier this year, I'm rather fond of [my pauper Cube](https://web.archive.org/web/20120703000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/188)—a Cube built exclusive from commons across **Magic**. Every new set seems to shake things up, and if you're curious for how *Avacyn Restored* fit into my Cube, [I spelled everything out elsewhere](http://www.gatheringmagic.com/adamstyborski-600412-avacyn-restored-pauper-Cube-update/).
+Crazy mana and colossal creatures aren't the only cares I have in the world. As I shared earlier this year, I'm rather fond of [my pauper Cube](/en/articles/seriousfun/2012/03-27-a-common-draft)—a Cube built exclusive from commons across **Magic**. Every new set seems to shake things up, and if you're curious for how *Avacyn Restored* fit into my Cube, [I spelled everything out elsewhere](http://www.gatheringmagic.com/adamstyborski-600412-avacyn-restored-pauper-Cube-update/).
 
 One of the most common questions I get around cubing is "How do you get started?" While anyone can just load up a list of cards someone else uses and create the same Cube, there's something much more compelling about looking over the cards you like and choosing for yourself. The only hard and fast rule of Cubing is the same as that as Commander: *Have fun and do what you want!*
 

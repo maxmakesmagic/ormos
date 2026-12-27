@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Ari Lax (Esper Control) vs. Luis Scott-Vargas (Esper Control)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/fm16)
+[Ari Lax (Esper Control) vs. Luis Scott-Vargas (Esper Control)](/en/events/2013/ptdgm13/round-16-vargas-value)
 
 ## Andrej Prost (Azorius Control) vs. Craig Wescoe (Selesnya Aggro)
 
-[Rob Castellon (4-Color Midrange) vs. Dusty Ochoa (Esper Control)](https://web.archive.org/web/20130519000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/qf2)
+[Rob Castellon (4-Color Midrange) vs. Dusty Ochoa (Esper Control)](/en/events/2013/ptdgm13/quarterfinals-insane-comebacks)
 
 * * *
 

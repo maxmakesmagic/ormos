@@ -149,7 +149,7 @@ First up, coming to you from the Way of the Warrior preconstructed deck, is an a
 </div>
 </section>
 
-Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [Club Ninja](https://web.archive.org/web/20050627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm94) focuses on quick fliers that can slip Ninja into play, winning through tempo, library manipulation, and the extra oomph of Ronin Warclub.
+Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [Club Ninja](/en/articles/buildingonabudget/2005/04-04-ninjutsu-free-to-be-you-and-me) focuses on quick fliers that can slip Ninja into play, winning through tempo, library manipulation, and the extra oomph of Ronin Warclub.
 
 <section class="archive-deck" data-deck id="club_ninja_v">
 <h2>Club Ninja v.1.6</h2>
@@ -195,7 +195,7 @@ Next up is the monoblue weenie deck based on the Ninjutsu preconstructed deck. [
 </div>
 </section>
 
-Third is an aggressive, fattie beatdown deck based on the Dark Devotion preconstructed deck. [The deck](https://web.archive.org/web/20050627000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/jm98) starts off slowly, usually with no more than land and [Wayfarer's Bauble](https://web.archive.org/web/20050627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble), but by the third or fourth turn Bad Religion drops beefy Ogres and Demons galore to win through sheer muscle and a hefty dose of creature removal.
+Third is an aggressive, fattie beatdown deck based on the Dark Devotion preconstructed deck. [The deck](/en/articles/buildingonabudget/2005/05-02-dark-devotion-a-demonic-epic) starts off slowly, usually with no more than land and [Wayfarer's Bauble](https://web.archive.org/web/20050627000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble), but by the third or fourth turn Bad Religion drops beefy Ogres and Demons galore to win through sheer muscle and a hefty dose of creature removal.
 
 <section class="archive-deck" data-deck id="dark_devotion_v">
 <h2>Dark Devotion v.2.0</h2>

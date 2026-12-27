@@ -89,7 +89,7 @@ Welcome to the second and final week of *Dissension* previews. Last week I showe
 
 ![](https://i.ormos.uk/84/00/8400d7746cea9b3c6be93a78c9f01a59439e48ef71c4cbbbe530ee1796e23276.jpg)
 
-Yes, in case you don't read [**Magic** Arcanas](https://web.archive.org/web/20060417000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1045) or just haven't visited the site in the last few weeks, split cards are back! And not just any split cards – gold split cards! So how exactly did this mechanic sneak its way into *Dissension*? I'm glad you asked because that is the topic du jour.
+Yes, in case you don't read [**Magic** Arcanas](/en/articles/arcana/2006/03-29-a-special-dissension-preview) or just haven't visited the site in the last few weeks, split cards are back! And not just any split cards – gold split cards! So how exactly did this mechanic sneak its way into *Dissension*? I'm glad you asked because that is the topic du jour.
 
 ### Banana Split
 
@@ -155,7 +155,7 @@ Flash forward to *Dissension* design. Early on, the design team (Aaron Forsythe,
 
 Since I buck authority (even if it's myself), I had spent some time thinking about the split cards for *Dissension*. I hit upon the idea of gold split cards (I say gold rather than multicolor in that traditional split cards – the ones from *Invasion* and *Apocalypse* – were technically multicolored) and I felt it reinforced the guild model. And hey, we've never had gold split cards.
 
-A quick aside, as I've mentioned multiple times in my column, the split cards are the favorite mechanic I've ever designed (and if you're interested in learning more about how it came to be, check out my column “[Split Decisions](https://web.archive.org/web/20060417000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr7)”). I've been itching to bring them back since, well, about two minutes after I finished designing the *Apocalypse* ones. But the designer in me knew I had to wait for the right moment. My suggesting them to the *Dissension* design team came from my belief that this was the right time.
+A quick aside, as I've mentioned multiple times in my column, the split cards are the favorite mechanic I've ever designed (and if you're interested in learning more about how it came to be, check out my column “[Split Decisions](/en/articles/makingmagic/2002/02-11-split-decisions)”). I've been itching to bring them back since, well, about two minutes after I finished designing the *Apocalypse* ones. But the designer in me knew I had to wait for the right moment. My suggesting them to the *Dissension* design team came from my belief that this was the right time.
 
 Once I knew I wanted them to be gold, this led me to the next realization: the two cards had to overlap in a color. The reason for this is simple. I didn't like the idea of each side being the same (it just felt more like a kicker variant than a split card) and if the two sides didn't share a color, they could only be optimized in four-color decks. But by overlapping a color, it allowed three-color decks to make use of them. From playtesting, we had learned that full block drafts were going to result in primarily three-color decks.
 

@@ -148,10 +148,10 @@ I know we can't use a number of these. That doesn't mean they're not my favorite
 
 As a columnist, I'm very receptive to feedback, both good and bad. Here are the ten columns that spawned the most mail:
 
-**10) “[Inquiring Minds Want to Know I](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr62) & [II](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr64)”**  
+**10) “[Inquiring Minds Want to Know I](/en/articles/makingmagic/2003/03-10-inquiring-minds-want-to-know-part-1) & [II](/en/articles/makingmagic/2003/03-24-inquiring-minds-want-to-know-part-2)”**  
 This was the interview where I answered questions posed by the readers. It's on this list because you guys sent a lot of questions.
 
-**9) “[Dear Diary](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr94)”**  
+**9) “[Dear Diary](/en/articles/makingmagic/2003/10-20-dear-diary)”**  
 For some reason, this article seems to be very popular. As such, I got a significant amount of mail from readers letting me know that he or she liked the article.
 
 **8) “[Type I, Take II](/en/articles/makingmagic/2003/12-15-type-1-take-2)”**  
@@ -166,13 +166,13 @@ I think the Choose-Your-Own-Adventure is the most popular article I've done. The
 **5) “[Elegance](/en/articles/makingmagic/2004/10-14-elegance)”**  
 This one was a “love it or hate it” column. And when people love or hate something, they like to let you know about it. As I said above, check in next week for the follow-up to “Elegance”.
 
-**4) “[When Good Cards Go Bad](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr5)”**  
+**4) “[When Good Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)”**  
 If “Day in the Life” is my most popular column, this is probably my most respected. Many people read back issues and write to me about past columns. This column gets more current mail than any other column I've done.
 
-**3) “[Playing to Type 1](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr29)”**  
+**3) “[Playing to Type 1](/en/articles/makingmagic/2002/07-15-playing-to-type-1)”**  
 If you want to get bombarded by e-mail, I suggest you include the words Type 1 somewhere in your column. Make one or two critical comments and boom – a very full mailbox.
 
-**2) “[Mons Made Me Do It](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr41)”**  
+**2) “[Mons Made Me Do It](/en/articles/makingmagic/2002/10-07-mons-made-me-do-it)”**  
 This is probably the third most popular column I've done. The gimmick of this article, for some reason, made people have to write in and tell me how it affected them.
 
 **1) “[Talk To Me](/en/articles/makingmagic/2004/02-16-talk-to-me)”**  
@@ -202,10 +202,10 @@ To be a good **Magic** designer, you need a number of tricks in your bag. Here's
 ![Soul Foundry](https://i.ormos.uk/c5/04/c504814585d2456acbb37700ba2bd5fb63c7ac97d4a9dd5aa148cc05fbb1ef5b.jpg)
 
 **10) [Soul Foundry](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry) (*Mirrodin*)**  
-This card, named Clone Machine in design, was first designed for *Urza's Saga*. The rules team shot it down. But I liked the card, so every time we got a new rules manager I would show him the card. Paul Barclay finally said “okay”, so I put the card in *Mirrodin*. (If you want to read more about this card, see “[Someday My Imprints Will Come](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr87)”.)
+This card, named Clone Machine in design, was first designed for *Urza's Saga*. The rules team shot it down. But I liked the card, so every time we got a new rules manager I would show him the card. Paul Barclay finally said “okay”, so I put the card in *Mirrodin*. (If you want to read more about this card, see “[Someday My Imprints Will Come](/en/articles/makingmagic/2003/09-01-someday-my-imprints-will-come)”.)
 
 **9) [Mindslaver](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver) (*Mirrodin*)**  
-This card began as a splashy card in *Tempest*. When it was knocked out of development for rules issues, I kept the idea in my back pocket. I put it into *Unglued 2* but the project was put on hiatus soon after. As with [Soul Foundry](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry), the climate was right to push cards with weird and wacky rules interactions. (For more on [Mindslaver](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)'s story, take a look at my column “[A Mind Is A Wonderful Thing To Waste](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr89)”.)
+This card began as a splashy card in *Tempest*. When it was knocked out of development for rules issues, I kept the idea in my back pocket. I put it into *Unglued 2* but the project was put on hiatus soon after. As with [Soul Foundry](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul+Foundry), the climate was right to push cards with weird and wacky rules interactions. (For more on [Mindslaver](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslaver)'s story, take a look at my column “[A Mind Is A Wonderful Thing To Waste](/en/articles/makingmagic/2003/09-15-a-mind-is-a-wonderful-thing-to-waste)”.)
 
 **8) [Moonring Mirror](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonring+Mirror) (*Champions of Kamigawa*)**  
 Before I came to Wizards of the Coast, I had a cool idea for a card that allowed a player to have two hands (of cards that is) that they could swap back and forth. That card ended up being called [Duplicity](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicity) and it was printed in *Tempest*. Unfortunately, [Duplicity](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicity) ended up being a dud and no one except for a few eager Johnnies ever played with it.  

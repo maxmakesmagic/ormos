@@ -54,7 +54,7 @@ render_recovery: []
 
 [![](https://i.ormos.uk/f1/bc/f1bc969f2bc3946640294d485be8179454203e589f7488841860e497affdf5e9.jpg)](#)
 
-Congratulations to Mike Hron, the [Pro Tour-Geneva](https://web.archive.org/web/20070328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/ptgen07/welcome) champion! Watch all the Top 8 action by downloading the video archives.
+Congratulations to Mike Hron, the [Pro Tour-Geneva](/en/events/2007/ptgen07/hrons-victory-years-in-the-making) champion! Watch all the Top 8 action by downloading the video archives.
 
 ### English
 
@@ -72,7 +72,7 @@ Congratulations to Mike Hron, the [Pro Tour-Geneva](https://web.archive.org/web/
 *   [Quarterfinals](https://media.ormos.uk/59/0c/590c5886d84d52c977a93fa9472b3bee9893acdc5434e1599c81e8f7fdcbdcba.mp4) (84 MB zip)
 *   [Top 8 Draft](https://media.ormos.uk/b9/31/b93133b99df5c530724c09830cab54fec46b6c786f5f3758e40c3d1e54f4f737.mp4) (29 MB zip)
 
-Be sure to check out the Magic: The Gathering Pro Tour Videos and Podcast as well. With multiple daily updates during the tournament, they're your best way to stay on top of the movers and shakers at the event. For video updates, visit **Magic** on YouTube.com by [clicking here](http://www.youtube.com/profile?user=wizardsmtg). For podcasts, click [here](https://web.archive.org/web/20070328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/home) to subscribe today via iTunes.
+Be sure to check out the Magic: The Gathering Pro Tour Videos and Podcast as well. With multiple daily updates during the tournament, they're your best way to stay on top of the movers and shakers at the event. For video updates, visit **Magic** on YouTube.com by [clicking here](http://www.youtube.com/profile?user=wizardsmtg). For podcasts, click [here](/en/articles/uncategorised/undated/magic-podcast) to subscribe today via iTunes.
 
 To view past Top 8 webcasts, visit the [Video Archive](https://web.archive.org/web/20070328000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/webcastarchive).
 

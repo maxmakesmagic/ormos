@@ -106,7 +106,7 @@ render_recovery:
     [Day 1 Coverage](/en/articles/event-coverage/2008/08-24-day-1-coverage)
 *   *by Event Coverage Staff*
 
-    [Info](https://web.archive.org/web/20080824000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/grandprix/copenhagen08): Fact Sheet
+    [Info](/en/events/2007/copenhagen08/tournament-information-side-events-entertainment-travel-information-contact): Fact Sheet
 
   
 

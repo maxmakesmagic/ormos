@@ -68,7 +68,7 @@ archive_source:
   sha256: 6f42ecf5e292cca4797acd3a1ece4f3dad0f4f3b5d7daf3f09044b908afc82b0
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm8)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2011/worlds11/round-8-dooming-the-dragonmaster)
 
   
 [Brian Kibler  
@@ -81,7 +81,7 @@ vs.
 Anton Jonsson  
 (Draft)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm10)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2011/worlds11/round-10-theyre-having-flashbacks)
 
   
 [Nico Bohny  

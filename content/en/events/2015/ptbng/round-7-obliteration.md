@@ -52,11 +52,11 @@ archive_source:
   sha256: 2a8db7b5d8d36a5fdae565d6399ed09b9b8596ba040a7eaf7f75a288ac412a1b
 render_recovery: []
 ---
-[Kai Budde vs. Alex Sittner](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm5)
+[Kai Budde vs. Alex Sittner](/en/events/2014/ptbng14/round-5-blood-in-the-water)
 
 ## (3) Reid Duke (B/G Midrange) vs. (13) Makihito Mihara (Kiki-Pod)
 
-[Patrick Dickmann vs. Michael Hetrick](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm8)
+[Patrick Dickmann vs. Michael Hetrick](/en/events/2014/ptbng14/round-8-dead-end)
 
 There were whispers before the Round started of No. 13 Ranked Player Makihito Mihara doing some ridiculous, ridiculous things with his Kiki-Pod deck, one of them revolving around a pair of [Summoning Trap](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoning+Trap)s allowing him to go off from an empty board when is opponent made the "mistake" of [Remand](https://web.archive.org/web/20140221000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remand)ing a spell.
 

@@ -83,7 +83,7 @@ Hatred
 
 So yeah, I think we can agree in hindsight that these decks did end up pretty strong. Also, they didn't run Bog Rats. So yes, we get things wrong from time to time. Luckily, in more recent years, we try to take risks on card that are generally pretty fun, so if we are wrong, at least games don't come down to Trinispheres, Memory Jars, or Skullclamps.
 
-Like both [Aaron Forsythe](https://web.archive.org/web/20141219000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/af2) and [Tom LaPille](https://web.archive.org/web/20141219000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ld/135) before me, I decided to take a gander through some cards that we have decided, in hindsight, are stronger than we want in modern sets, to try and figure out just what the other designers and developers were thinking when those cards made their way through the process.
+Like both [Aaron Forsythe](/en/articles/latestdevelopments/2004/02-20-skeletons-in-r-ds-closet) and [Tom LaPille](/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2) before me, I decided to take a gander through some cards that we have decided, in hindsight, are stronger than we want in modern sets, to try and figure out just what the other designers and developers were thinking when those cards made their way through the process.
 
 The names have been removed to protect identities, and the quotes have been paired down a bit for both brevity and humor's sake.
 
@@ -207,7 +207,7 @@ D2 5/7: I kinda wish his ultimate was something like "you gain whenever an oppon
 
 Last minute changes never work out well. At least the ultimate gained two full turns.
 
-Sensei's Divining Top was covered in [Part 2](https://web.archive.org/web/20141219000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/ld/135), so let's talk about the unbanned card—Counterbalance.
+Sensei's Divining Top was covered in [Part 2](/en/articles/latestdevelopments/2011/03-25-skeletons-in-r-amp-ds-closet-part-2), so let's talk about the unbanned card—Counterbalance.
 
 Counterbalance  
  D1 9/12: Trimming two mana to try to tempt people (was 2UU)  

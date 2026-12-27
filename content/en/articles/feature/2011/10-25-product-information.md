@@ -83,7 +83,7 @@ render_recovery: []
 
 **Further Information**
 
-*   [Announcing *Dark Ascension*](https://web.archive.org/web/20111025000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/761)
+*   [Announcing *Dark Ascension*](/en/articles/arcana/2011/07-25-announcing-dark-ascension)
 
 ![](https://i.ormos.uk/0e/24/0e243c342965286bd81cc737cabcccc9142dd043cf8b8def2baadc55c335a3cc.jpg)
 

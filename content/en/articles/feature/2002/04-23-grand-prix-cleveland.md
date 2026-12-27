@@ -136,7 +136,7 @@ For advance registration, contact **The Game Store Pandemonium at (734) 427-2451
  Location: International Exposition & Conference Center, 6200 Riverside Drive, Cleveland, OH  
  Prizes: Top 4 players each receive a Third-Round bye at the Grand Prix, Product Prizes
 
-Other Grand Prix-Cleveland Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Cleveland. A complete schedule can be found [here](https://web.archive.org/web/20020423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/cleveland02/trials) 
+Other Grand Prix-Cleveland Trials will be run throughout North America in the weeks leading up to the Grand Prix. Each offers at least 1 Third-Round bye to Grand Prix-Cleveland. A complete schedule can be found [here](/en/events/2002/cleveland02/grand-prix-cleveland-2002-trials) 
 
 **ARTISTS**  
  Artists Matt Covatta, Arnie Swekel, and Glen Angus will be on site to sign cards and sell prints and other items. See [www.professional-events.com](http://www.professional-events.com/) for the artist signing schedule

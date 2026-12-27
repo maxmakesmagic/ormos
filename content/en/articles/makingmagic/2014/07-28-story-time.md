@@ -74,7 +74,7 @@ A few months ago, I was invited to speak at a company called Walt Disney Imagine
 
 [Story Circle](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Story+Circle) | Art by [Aleksi Briclot](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Aleksi%20Briclot%22%5D)
 
-Once I gave the talk, it dawned on me that it would make a good article. I have previously turned some talks I gave into articles (such as the talk to my daughter's fifth grade class on [basic game design](https://web.archive.org/web/20140728000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/174) and [my Career Day speech](https://web.archive.org/web/20140728000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/198) at the local middle school) and they worked out well, so I thought it was time to do that again. So today, in article form, I am going to go over the speech I gave at WDI. I hope you enjoy it as much as they did.
+Once I gave the talk, it dawned on me that it would make a good article. I have previously turned some talks I gave into articles (such as the talk to my daughter's fifth grade class on [basic game design](/en/articles/makingmagic/2011/12-19-ten-things-every-game-needs-part-1-part-2) and [my Career Day speech](/en/articles/makingmagic/2012/06-04-how-to-get-your-dream-job) at the local middle school) and they worked out well, so I thought it was time to do that again. So today, in article form, I am going to go over the speech I gave at WDI. I hope you enjoy it as much as they did.
 
 "Here's a Story..."
 
@@ -242,7 +242,7 @@ The point to this section is that, yes, trading cards are somewhat of a limited 
 
 Solution #2: Resonance
 
-I wrote [a whole article about resonance](https://web.archive.org/web/20140728000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/45) when *Magic* 2010 was released, but as this is a very important part of today's topic, I'm going to go over it again. The basic key to resonance is this: People respond more freely to things they already understand.
+I wrote [a whole article about resonance](/en/articles/makingmagic/2009/06-29-resonate-days-a-week) when *Magic* 2010 was released, but as this is a very important part of today's topic, I'm going to go over it again. The basic key to resonance is this: People respond more freely to things they already understand.
 
 If something is strange or foreign, you have to spend time trying to figure it out and are more skeptical when it comes to accepting it. If something is familiar, you are able to comprehend it much quicker and thus are more willing to accept it.
 
@@ -292,7 +292,7 @@ Planeswalkers have one other big thing going for them. They are the representati
 
 Solution #6: The Color Pie
 
-If you aren't aware that I believe the most important part of the game is the color pie, welcome to Making Magic. ([You can read me go on about it for a whole article here.](https://web.archive.org/web/20140728000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr85)) Here's yet another reason why it's so awesome. The reason that resonance and archetypes are so important is because they frontload a lot of information. We help people understand our story because we make sure they already know pieces of it before they begin. The color wheel serves a similar function.
+If you aren't aware that I believe the most important part of the game is the color pie, welcome to Making Magic. ([You can read me go on about it for a whole article here.](/en/articles/makingmagic/2003/08-18-the-value-of-pie)) Here's yet another reason why it's so awesome. The reason that resonance and archetypes are so important is because they frontload a lot of information. We help people understand our story because we make sure they already know pieces of it before they begin. The color wheel serves a similar function.
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=290538&type=card)](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=290538)
 
@@ -314,7 +314,7 @@ Getting the gameplay to evoke emotion is doing the same thing. Making you scared
 
 [Boundless Realms](https://web.archive.org/web/20140728000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boundless+Realms) | Art by [Cliff Childs](https://web.archive.org/web/20140728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22Cliff%20Childs%22%5D)
 
-This realization is what led us to the [Fifth Stage of Design](https://web.archive.org/web/20140728000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/157) and has radically changed how I think about and execute *Magic* design.
+This realization is what led us to the [Fifth Stage of Design](/en/articles/makingmagic/2011/08-22-state-of-design-2011) and has radically changed how I think about and execute *Magic* design.
 
 Happily Ever After
 

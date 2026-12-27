@@ -89,7 +89,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Last week, [we looked at a complex and exciting new cycle](https://web.archive.org/web/20140122000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/li/282) of creatures for our *Born of the Gods* previews. This week, our preview cards are a bit different. We have yet another full cycle of cards from *Born of the Gods*, but this time they are a bit more familiar. This week's cards are also at the common rarity, so they will have a bigger impact on our Draft and Sealed Deck events going forward. 
+Last week, [we looked at a complex and exciting new cycle](/en/articles/limitedinformation/2014/01-15-divine-inspiration) of creatures for our *Born of the Gods* previews. This week, our preview cards are a bit different. We have yet another full cycle of cards from *Born of the Gods*, but this time they are a bit more familiar. This week's cards are also at the common rarity, so they will have a bigger impact on our Draft and Sealed Deck events going forward. 
 
 I'm not one to hold back, so let's take a look at them first, and then we'll discuss what they mean to the format.
 
@@ -137,7 +137,7 @@ This is a card not unlike [Baleful Eidolon](https://web.archive.org/web/20140122
 
   
 
-Again, we have a fairly straightforward card, but with one big difference: this one passes the [Vanilla Test](https://web.archive.org/web/20140122000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15) on its own. My guess is that when we see a bestow creature pass the Vanilla Test, we should expect a healthy hike up on the bestow cost. 
+Again, we have a fairly straightforward card, but with one big difference: this one passes the [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test) on its own. My guess is that when we see a bestow creature pass the Vanilla Test, we should expect a healthy hike up on the bestow cost. 
 
 My guess is correct. Bestow cost of ![4 generic mana](/assets/mana/colorless4.svg)![Blue mana](/assets/mana/blue.svg) is very reasonable, however. We are used to bestow creatures that give power, toughness, and even other special abilities, but these simple power-and-toughness-boosting bestow creatures are deceptively powerful. Giving an evasive blue threat +2/+3 is a big tempo swing and can affect combat in a huge way. 
 

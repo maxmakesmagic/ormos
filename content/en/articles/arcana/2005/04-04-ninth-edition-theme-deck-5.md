@@ -76,4 +76,4 @@ The *Ninth Edition* of **Magic's** Core Set features five pre-constructed theme 
 ![Ninth Edition theme deck 5 of 5](https://i.ormos.uk/b9/2b/b92b406d8e5768d658c7980f694fe1d9b10f612d520cd27f084feffa86cef430.jpg)  
  *Ninth Edition theme deck 5 of 5* 
 
-*Ninth Edition*, chock full of [your](https://web.archive.org/web/20090603113844/https://www.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/selecting9e/wrapup) card choices, art decisions and flavor text, releases Summer 2005. Continue tuning in to **magicthegathering.com** for more *Ninth Edition* sneak peeks.
+*Ninth Edition*, chock full of [your](/en/articles/selecting9e/2004/09-20-selecting-ninth-edition-wrap-up) card choices, art decisions and flavor text, releases Summer 2005. Continue tuning in to **magicthegathering.com** for more *Ninth Edition* sneak peeks.

@@ -274,7 +274,7 @@ You might notice [Liliana of the Veil](https://web.archive.org/web/2014101000000
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashcloud%20Phoenix)](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashcloud%20Phoenix)
 
-We tried a number of different decks with each clan. Abzan, for instance, tended to work best as midrange decks, so we played decks similar to the kinds of decks you saw at [Pro Tour *Theros*](https://web.archive.org/web/20141010000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome)—putting in the most efficient creatures we had in Khans.
+We tried a number of different decks with each clan. Abzan, for instance, tended to work best as midrange decks, so we played decks similar to the kinds of decks you saw at [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour)—putting in the most efficient creatures we had in Khans.
 
 <section class="archive-deck" data-deck id="abzan_midrange_by_ian_duke">
 <h2>Abzan Midrange by Ian Duke</h2>
@@ -933,7 +933,7 @@ Control decks were also a huge part of our gauntlet. Because there was no four-m
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=386531&type=card)](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty%20the%20Pits)
 
-We also made sure to look at the decks that were doing well in the real world, and port them over. [Pro Tour *Theros*](https://web.archive.org/web/20141010000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome)let us know how real a threat Mono-Green Devotion was, so we built versions of it in the new Standard, taking advantage of all of the powerful X spells we had—in this case [Hooded Hydra](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Hydra) and [Crater's Claws](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws).
+We also made sure to look at the decks that were doing well in the real world, and port them over. [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour)let us know how real a threat Mono-Green Devotion was, so we built versions of it in the new Standard, taking advantage of all of the powerful X spells we had—in this case [Hooded Hydra](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooded+Hydra) and [Crater's Claws](https://web.archive.org/web/20141010000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws).
 
 <section class="archive-deck" data-deck id="rg_devotion_by_gerry_thompson">
 <h2>RG Devotion by Gerry Thompson</h2>

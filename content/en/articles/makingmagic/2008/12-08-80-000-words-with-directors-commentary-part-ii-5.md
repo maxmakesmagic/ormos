@@ -124,7 +124,7 @@ Transporter Room
  Gilligan's Island  
  The Abyss  
  The Swamp  
- And, of course, [Graceland](https://web.archive.org/web/20081208000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/16)
+ And, of course, [Graceland](/en/articles/feature/2008/12-08-going-to-memphis)
 
 I tried to convince another section to name one of their rooms Carnegie Hall as I thought it would be fun to answer the question "How do I get to Carnegie Hall?" with "Practice." It turns out, Carnegie Hall didn't have the kind of geek cred needed to warrant a room name.
 

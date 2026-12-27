@@ -110,7 +110,7 @@ render_recovery:
 
 ![Skinshifter](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinshifter)
 
-**[Skinshifter](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter)** – ***Magic** 2012* rare. According to [Doug Beyer](https://web.archive.org/web/20110801000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/stf/153), "[Skinshifter](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) is a form of beastmaster, a nature mage who can alter his appearance and become one of the living creatures belonging to the forest he reveres. He's a kind of wild-man who can become a wild beast."
+**[Skinshifter](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter)** – ***Magic** 2012* rare. According to [Doug Beyer](/en/articles/savortheflavor/2011/07-27-m12-from-the-inside-part-2), "[Skinshifter](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skinshifter) is a form of beastmaster, a nature mage who can alter his appearance and become one of the living creatures belonging to the forest he reveres. He's a kind of wild-man who can become a wild beast."
 
 ![Monomania](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monomania)
 
@@ -142,7 +142,7 @@ render_recovery:
 
 ![Scab-Clan Mauler](https://i.ormos.uk/d8/75/d875106485838cfcc9b3a7d8e582da91c437548722a0f70118cdf8b4000f7eb7.jpg)
 
-**[Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)** – *Guildpact* common. Believe it or not, the art on [Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler) was not the final art submitted by Liam Sharp. The creative team actually preferred an earlier sketch, so they used the sketch for the card! Learn the whole story in [this Arcana from 2006](https://web.archive.org/web/20110801000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtgcom/arcana/1004).
+**[Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler)** – *Guildpact* common. Believe it or not, the art on [Scab-Clan Mauler](https://web.archive.org/web/20110801000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scab-Clan+Mauler) was not the final art submitted by Liam Sharp. The creative team actually preferred an earlier sketch, so they used the sketch for the card! Learn the whole story in [this Arcana from 2006](/en/articles/arcana/2006/01-31-sketches-scab-clan-mauler).
 
 ![Gristleback](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gristleback)
 

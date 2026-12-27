@@ -60,11 +60,11 @@ archive_source:
   sha256: ab4a3fccdbf2130467dfa9e4321b148671bc8a5fee8dd32b930433e19b63c88c
 render_recovery: []
 ---
-[Scotland vs. Poland (Team Contructed)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm1)
+[Scotland vs. Poland (Team Contructed)](/en/events/2012/wmc12/team-stage-2-round-1-of-wolves-and-men)
 
 ## Ukraine vs. Puerto Rico (Team Contructed)
 
-[Philippines vs. Finland (Team Constructed)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm3)
+[Philippines vs. Finland (Team Constructed)](/en/events/2012/wmc12/team-stage-2-round-3-win-and-in)
 
 So a funny thing happened on the way to the Team Constructed rounds. Team Uruguay
 

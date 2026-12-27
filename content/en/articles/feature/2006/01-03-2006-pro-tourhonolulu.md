@@ -105,7 +105,7 @@ Location of Last-Chance Qualifier:
 
  
 
-[Pro Tour-Honolulu Qualifier Season information](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/qualifiers)  
+[Pro Tour-Honolulu Qualifier Season information](/en/events/2005/honolulu06/pro-tour-tm-honolulu-06-qualifiers)  
 [Pro Tour-Honolulu Invitation List](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/invites)
 
 ### TOURNAMENT LOCATION:
@@ -151,18 +151,18 @@ The Hawaii Convention Center is conveniently located 3.5 miles (5.6 km) east of 
  (Hall may close early on Sunday.)
 
 **TOURNAMENT FORMAT AND SCHEDULE:**  
- Pro Tour-Honolulu is a three-day Standard format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/format).
+ Pro Tour-Honolulu is a three-day Standard format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, click [here](/en/events/2005/honolulu06/2006-pro-tourhonolulu-format-and-schedule).
 
 ### Hall Attractions
 
 **SIDE EVENTS:**  
- Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Prizes include an iPod, a helicopter tour of Honolulu for two, and qualification for Pro Tour-Prague. Click [here](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/sideevents) to view the Pro Tour-Honolulu Side Events Schedule.
+ Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Prizes include an iPod, a helicopter tour of Honolulu for two, and qualification for Pro Tour-Prague. Click [here](/en/events/2005/honolulu06/2006-pro-tourhonolulu-side-events) to view the Pro Tour-Honolulu Side Events Schedule.
 
 **ARTISTS:**  
- Meet your favorite artists and have them sign your cards. Click [here](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/honolulu06/artists) to find out which **Magic: The Gathering** artists will be featured at Pro Tour-Honolulu.
+ Meet your favorite artists and have them sign your cards. Click [here](/en/events/2005/honolulu06/2006-pro-tourhonolulu-artists) to find out which **Magic: The Gathering** artists will be featured at Pro Tour-Honolulu.
 
 **WATCH THE TOP 8:**  
- All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Mike Flores providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 3:45 p.m. ET, and is also available as a [webcast](https://web.archive.org/web/20060103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Mike Flores providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 3:45 p.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
   
 ![](https://i.ormos.uk/78/a5/78a5ee3bd7d3c08810f65ab0c2ade5be93461dcc816e45eaca303cefef67a4dc.jpg)

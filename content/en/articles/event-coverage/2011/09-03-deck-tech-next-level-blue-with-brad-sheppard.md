@@ -61,7 +61,7 @@ What is new is Sheppard's willingness to run it through a format that pros nearl
 
 *Brad Sheppard*
 
-The problems with [control in Modern](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/featureControl) are many, but first among them is battling [Cloudpost](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) decks, which can out-mana control decks with ease. From there, finding enough answers to stop fast aggro and combo decks while still retaining a way to win the long game is difficult without a good card advantage engine.
+The problems with [control in Modern](/en/events/2011/ptphi11/feature-losing-control) are many, but first among them is battling [Cloudpost](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudpost) decks, which can out-mana control decks with ease. From there, finding enough answers to stop fast aggro and combo decks while still retaining a way to win the long game is difficult without a good card advantage engine.
 
 Enter [Sword of Feast and Famine](https://web.archive.org/web/20110903000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+Feast+and+Famine). Most of Sheppard's spells can be cast at instant speed, meaning the deck never has to tap out and can likewise make strong use of the Sword.
 

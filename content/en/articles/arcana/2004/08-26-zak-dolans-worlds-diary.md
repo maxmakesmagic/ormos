@@ -63,7 +63,7 @@ render_recovery: []
 ---
 ![Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals](https://i.ormos.uk/5c/3b/5c3bdbf061f9a1efc85218a7afc8b4cbfbb9ec6f0a56d5e8a69ee29e7435268b.jpg)*Magic's first World Champion Zak Dolan, stopping by to watch the finals of this year's US Nationals*
 
-For this week’s [feature article](https://web.archive.org/web/20040826000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226), Managing Producer Monty Ashley put together a great stroll back in time to **Magic**’s first World Championships, including articles about the event as well as several recounts of the actual play-by-play from the final match between Zak Doland and Bertrand Lestreé. After publishing that article on Monday, I got the following email from Magic’s first World Champion:
+For this week’s [feature article](/en/articles/feature/2004/08-23-magics-first-world-championships), Managing Producer Monty Ashley put together a great stroll back in time to **Magic**’s first World Championships, including articles about the event as well as several recounts of the actual play-by-play from the final match between Zak Doland and Bertrand Lestreé. After publishing that article on Monday, I got the following email from Magic’s first World Champion:
 
 > Scott,
 > 
@@ -73,4 +73,4 @@ Included was a great tournament report from the event, as well as a separate art
 
 \- Scott Johns, Content Manager, **magicthegathering.com**
 
-[### Read Zak Dolan's Worlds Diary](https://web.archive.org/web/20040826000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/226zakdiary)
+[### Read Zak Dolan's Worlds Diary](/en/articles/arcana/2004/08-26-zak-dolans-worlds-diary-2)

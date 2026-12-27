@@ -44,11 +44,11 @@ archive_source:
   sha256: ec2c275efc5724942eae76743b12d6922e0c2720349f0cf4c13221def2d586dc
 render_recovery: []
 ---
-[Quarterfinal Poland vs. Philippines (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf2)
+[Quarterfinal Poland vs. Philippines (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-2)
 
 ## Scotland vs. Hungary (Team Contructed)
 
-[Quarterfinal Croatia vs. Puerto Rico (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/qf4)
+[Quarterfinal Croatia vs. Puerto Rico (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-quarterfinals-3)
 
 "I bet if we'd all worn kilts we would have made it into the coverage more..."
 

@@ -214,7 +214,7 @@ Most of the card—and card advantageous—exchanges described in this article r
 
 [Giant Growth](https://web.archive.org/web/20140214000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) | Art by [Matt Cavotta](https://web.archive.org/web/20140214000000/http://gatherer.wizards.com/pages/search/default.aspx?output=spoiler&method=visual&action=advanced&artist=%5B%22matt%20cavotta%22%5D)
 
-Taking actions that promote the acquisition of card advantage tend to produce better results... which is why card advantage is such an important strategic principle in Magic. But it is not the be-all and end-all of Magic strategy. Remember, what we ultimately want to do is successfully [conclude the game before the opponent does](https://web.archive.org/web/20140214000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/285), not just have access to the most physical pieces of cardboard.
+Taking actions that promote the acquisition of card advantage tend to produce better results... which is why card advantage is such an important strategic principle in Magic. But it is not the be-all and end-all of Magic strategy. Remember, what we ultimately want to do is successfully [conclude the game before the opponent does](/en/articles/uncategorised/2014/02-03-strategies), not just have access to the most physical pieces of cardboard.
 
 There are other, similar, phenomena that lead to card advantage, or card advantage-like processes. We will talk about *virtual* card advantage in future installments of Level One, as well as common opportunities for card advantage, like two-for-ones, the utilization of life points, and (at least sometimes)... symmetry.
 
@@ -234,6 +234,6 @@ Mike
 
 Some more Further Reading:
 
-*   "[Taking Card Advantage](https://web.archive.org/web/20140214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/60)" by Brian Weissman
-*   "[Card Advantage: A Brief Overview](https://web.archive.org/web/20140214000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/li/174)" by Steve Sadin
+*   "[Taking Card Advantage](/en/articles/feature/2009/10-12-forgotten-lore-taking-card-advantage)" by Brian Weissman
+*   "[Card Advantage: A Brief Overview](/en/articles/limitedinformation/2011/12-20-card-advantage-a-brief-overview)" by Steve Sadin
 *   "[Tempo and Card Advantage](http://www.starcitygames.com/article/3690_Tempo-And-Card-Advantage.html)" by Eric Taylor

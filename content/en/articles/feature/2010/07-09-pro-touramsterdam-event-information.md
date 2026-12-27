@@ -80,7 +80,7 @@ There will be a whole lot more than just the main tournament taking place! **Mag
 
 Pro Tour–Amsterdam is an Extended / ***Magic** 2011* Booster Draft format event with an Extended Top 8 that runs September 3-5, 2010. The Last-Chance Qualifier is Standard and will be held at 4 p.m. on Thursday, September 2 at the event site, with the top four finishers earning a spot in the main event. For more information, visit the complete [Public Events schedule](/en/articles/feature/2010/07-27-pro-touramsterdam-public-event-information).
 
-*   [Assault on Mirrodin Party Information](https://web.archive.org/web/20100709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/518)
+*   [Assault on Mirrodin Party Information](/en/articles/arcana/2010/08-18-the-assault-on-mirrodin-begins)
 *   [Pro Tour–Amsterdam Qualifier Season](https://web.archive.org/web/20100709000000/https://magic.wizards.com/en/node/639906)
 *   [Pro Tour–Amsterdam Invitation List](/en/articles/feature/2010/04-28-pro-touramsterdam-2010-invitation-list)
 *   [Where to buy **Magic: The Gathering** in Amsterdam](https://web.archive.org/web/20100709000000/http://ww2.wizards.com/StoreAndEventLocator/Default.aspx?link=true&ReturnParamMapCenter=%2852.3738007,%204.8909347%29&ReturnParamMapZoom=12&ReturnParamMapSearch=amsterdam&ReturnParamMode=buy&ReturnParamCheckedProducts=Magic%3A%20The%20Gathering%3B&ReturnParamCheckedEvents=1%3A216%2C1%3A45%2C1%3A57%3B1%3A9%3B1%3A133%2C1%3A25%2C1%3A201%2C1%3A197%2C1%3A150%2C1%3A194%2C1%3A198%2C1%3A56%2C1%3A158%2C1%3A199%2C1%3A11%3B&ReturnParamCheckedEventBrands=1%3Ax%3B&ReturnParamTablePage=0&ReturnParamLastDirectionsQuery=null)

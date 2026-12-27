@@ -55,7 +55,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-Welcome to **Wallpaper of the Week**! This week's wallpaper features artwork by Peter Mohrbacher and illustrates a moment from [the novel *Godsend*](https://web.archive.org/web/20140226000000/https://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/arcana/1411) by Jenna Helland. Enjoy. 
+Welcome to **Wallpaper of the Week**! This week's wallpaper features artwork by Peter Mohrbacher and illustrates a moment from [the novel *Godsend*](/en/articles/arcana/2014/01-20-theros-ebook-godsend-by-jenna-helland) by Jenna Helland. Enjoy. 
 
   
 

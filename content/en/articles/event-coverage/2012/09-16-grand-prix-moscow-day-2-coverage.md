@@ -51,7 +51,7 @@ render_recovery:
   - Decklist
   occurrences: 6
 ---
-[Top 8 Coverage](https://web.archive.org/web/20120916000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmos12/welcome) [Day 1 Coverage](/en/articles/event-coverage/2012/09-15-grand-prix-moscow-day-1-coverage) 
+[Top 8 Coverage](/en/events/2012/gpmos12/casadei-crowned-champion-in-moscow) [Day 1 Coverage](/en/articles/event-coverage/2012/09-15-grand-prix-moscow-day-1-coverage) 
 
 ## EVENT COVERAGE
 

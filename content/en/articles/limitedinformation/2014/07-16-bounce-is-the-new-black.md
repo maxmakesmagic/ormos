@@ -81,7 +81,7 @@ First:
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
 
-This little guy was everywhere! Even after I made [Ornithopter](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) the poster child for my ["Value of a Card"](https://web.archive.org/web/20140716000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/li/253) article, it still haunts me. Clackity, flappity, mechanical wing sounds were everywhere in the shop. People love playing this card. Part of it is just that it's a cool card (I do think it's a cool card, which doesn't make it a good card, of course).
+This little guy was everywhere! Even after I made [Ornithopter](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) the poster child for my ["Value of a Card"](/en/articles/limitedinformation/2013/06-26-the-value-of-a-card) article, it still haunts me. Clackity, flappity, mechanical wing sounds were everywhere in the shop. People love playing this card. Part of it is just that it's a cool card (I do think it's a cool card, which doesn't make it a good card, of course).
 
 Another part is that people generally are unaware of the whole "opportunity cost" thing and will just run the cards in their deck that they feel like running. [Ornithopter](https://web.archive.org/web/20140716000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) is an easy sell as it's free and colorless. It's a safe choice in their mind. (We know better.)
 

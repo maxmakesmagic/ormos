@@ -113,7 +113,7 @@ It is always nice when a writer surprises me with something outside the lines a 
 
 **[Nix](https://web.archive.org/web/20070531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix)**
 
-[Nix](https://web.archive.org/web/20070531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix) is a sketchy card that few will take much time to enjoy. I want to mention it here because I am still tickled whenever I read the card's little well-packaged name. I have mentioned name packaging before, way, way back in an article called [Say My Name](https://web.archive.org/web/20070531000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/262).  
+[Nix](https://web.archive.org/web/20070531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nix) is a sketchy card that few will take much time to enjoy. I want to mention it here because I am still tickled whenever I read the card's little well-packaged name. I have mentioned name packaging before, way, way back in an article called [Say My Name](/en/articles/feature/2005/04-25-say-my-name).  
   
  Here's a quick blurb that sums it up:
 

@@ -80,9 +80,9 @@ archive_source:
   sha256: a2e193b3ec3aba34ad1708cfa89478093516b050bd5db670a218f90383163628
 render_recovery: []
 ---
-[![The First Head: Double the Fun by Laura Mills](https://i.ormos.uk/f9/33/f933267ece007da120271f581e990a2f9ba1926b80d8028f56bf21abf30bd676.jpg)](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280lm)
+[![The First Head: Double the Fun by Laura Mills](https://i.ormos.uk/f9/33/f933267ece007da120271f581e990a2f9ba1926b80d8028f56bf21abf30bd676.jpg)](/en/articles/feature/2005/08-15-the-first-head-double-the-fun)
 
-[The First Head: Double the Fun](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280lm)  
+[The First Head: Double the Fun](/en/articles/feature/2005/08-15-the-first-head-double-the-fun)  
  by Laura Mills
 
 Something monumental occurred on June 20th, 2005. You might have seen the first rumblings of what is to come in the [announcements](/en/articles/theweekthatwas/2005/08-05-two-is-better-than-one) posted earlier this month – Wizards has released rules on the first multiplayer format to ever be sanctioned: Two-Headed Giant. Two-Headed Giant isn't a new format, but the official rules (which used shared turns) certainly don't match the kitchen-table versions some of you might be used to playing. For those who haven't yet become familiar with the [Official Rules](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/rules/tourneyplayer), there are five key concepts that comprise the new Two-Headed Giant format:
@@ -99,11 +99,11 @@ Something monumental occurred on June 20th, 2005. You might have seen the first 
 
 Some of you may be wondering: “How will an official multiplayer format affect sanctioned and casual play?” I don't know, but I can definitely tell you what advantages such an exciting format will bring to the tournament scene.
 
-[The First Head: Double the Fun](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280lm)
+[The First Head: Double the Fun](/en/articles/feature/2005/08-15-the-first-head-double-the-fun)
 
-[![The Second Head: Double the Challenge by Anthony Alongi](https://i.ormos.uk/bf/0d/bf0d38382fe697c2db1d8c87d0f8179a53b08e6b8eb23727fbbf79fa34163139.jpg)](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280aa)
+[![The Second Head: Double the Challenge by Anthony Alongi](https://i.ormos.uk/bf/0d/bf0d38382fe697c2db1d8c87d0f8179a53b08e6b8eb23727fbbf79fa34163139.jpg)](/en/articles/feature/2005/08-15-the-second-head-double-the-challenge)
 
-[The Second Head: Double the Challenge](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280aa)  
+[The Second Head: Double the Challenge](/en/articles/feature/2005/08-15-the-second-head-double-the-challenge)  
  by Anthony Alongi
 
 As you'll see if you look over by Laura's head, there's a new sanctioned format in town: Two-Headed Giant. We multiplayer **Magic** enthusiasts have been playing for years with two-player teams, and it's nice to see the rest of the community catch up!
@@ -112,4 +112,4 @@ But in addition to all of the fun strategy and deck-building that will go into t
 
 Like teammates in a two-headed combat phase, Laura and I are pressing you with two articles at once. You don't have to read them both at the same time - but you should read them both before you try this format out for real!
 
-[The Second Head: Double the Challenge](https://web.archive.org/web/20050815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/280aa)
+[The Second Head: Double the Challenge](/en/articles/feature/2005/08-15-the-second-head-double-the-challenge)

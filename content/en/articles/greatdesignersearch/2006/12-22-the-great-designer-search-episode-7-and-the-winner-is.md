@@ -321,7 +321,7 @@ We were impressed by all three final candidates. This includes Kenneth. While he
 
 ### The Party
 
-It wasn’t over yet. In celebration of the ending of *The Great Designer Search*, Wizards of the Coast threw an awesome party called “The Finish Line”. I don’t think words can do it justice, so [click here](https://web.archive.org/web/20061222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/thefinishline) for more info and lots of pictures.
+It wasn’t over yet. In celebration of the ending of *The Great Designer Search*, Wizards of the Coast threw an awesome party called “The Finish Line”. I don’t think words can do it justice, so [click here](/en/events/2007/thefinishline/the-finish-line) for more info and lots of pictures.
 
 ### The End
 

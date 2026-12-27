@@ -129,7 +129,7 @@ New *Magic Online* PTQ Structure:
 *   Finals will have no entry fee but will be invitation only. They will have rounds determined by the number of players with a cut to Top 8.
 *   For PTQ Finals being held on a Saturday, the Preliminaries will be held during the week leading up to the PTQ Finals at Wednesday 4:30 p.m., 8:30 p.m.; Thursday 8:30 a.m., 12:30 a.m., 4:30 p.m., 8:30 p.m.; Friday 8:30 a.m., 12:30 p.m., 4:30 p.m., 8:30 p.m. (all times Pacific).
 *   For PTQ Finals being held on a Sunday the Preliminaries will be held during the week leading up to the PTQ Finals at Wednesday 3:30 p.m., 6:30 p.m.; Thursday 10:30 a.m., 3:30 p.m., 6:30 p.m.; Friday 10:30 a.m., 3:30 p.m., 6:30 p.m.; Saturday 10:30 a.m., 3:30 p.m. (all times Pacific).
-*   As announced in [this article](https://web.archive.org/web/20140730000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/other/05282014/pwp), *Magic Online* PTQs will no longer be awarding +1,000 Planeswalker Points to the winner of PTQ Finals.
+*   As announced in [this article](/en/articles/feature/2014/05-29-grand-prix-byes-to-be-set-by-yearly-planeswalker-points-total), *Magic Online* PTQs will no longer be awarding +1,000 Planeswalker Points to the winner of PTQ Finals.
 
 ![](http://media.wizards.com/images/magic/daily/features/2014/Premierplay_schedule_complex.jpg)
 

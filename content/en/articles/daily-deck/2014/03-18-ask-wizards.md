@@ -89,10 +89,10 @@ Ask Wizards is a weekly feature that allows you to ask us questions! If you'd li
 
 Here are a few to chew on:
 
-Shortly after *Theros* released, Gavin Verhey [presented one in ReConstructed](https://web.archive.org/web/20140318000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/rc/266). 
+Shortly after *Theros* released, Gavin Verhey [presented one in ReConstructed](/en/articles/reconstructed/2013/09-24-crazy-chimera-combo). 
 
-Later, he wrote about [another one](https://web.archive.org/web/20140318000000/https://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/rc/274)! That same week, Mike Cannon presented two different takes [on that idea as well](https://web.archive.org/web/20140318000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/274). It's apparently a popular combo. 
+Later, he wrote about [another one](/en/articles/reconstructed/2013/11-19-arcanum-infinitium)! That same week, Mike Cannon presented two different takes [on that idea as well](/en/articles/from-the-lab/2013/11-18-bad-decisions). It's apparently a popular combo. 
 
-Jacob Van Lunen got in on the fun as well, [once *Born of the Gods* released](https://web.archive.org/web/20140318000000/https://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/pr/284). 
+Jacob Van Lunen got in on the fun as well, [once *Born of the Gods* released](/en/articles/perilous-research/2014/01-30-brewing-with-born-of-the-gods). 
 
 Enjoy!

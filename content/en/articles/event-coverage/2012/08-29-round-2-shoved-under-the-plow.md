@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Alexander Hayne vs. Luis Scott-Vargas (Cube Draft)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm1)
+[Alexander Hayne vs. Luis Scott-Vargas (Cube Draft)](/en/events/2012/tpc12/round-1-a-burning-nightmare)
 
 ## Martin Juza vs. Brian Kibler (Cube Draft)
 
-[Alexander Hayne vs. Samuele Estratti (Cube Draft)](https://web.archive.org/web/20120829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm3)
+[Alexander Hayne vs. Samuele Estratti (Cube Draft)](/en/events/2012/tpc12/round-3-the-relentless-race)
 
 * * *
 

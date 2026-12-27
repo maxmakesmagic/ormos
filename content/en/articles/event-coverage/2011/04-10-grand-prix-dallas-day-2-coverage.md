@@ -595,13 +595,13 @@ Turtenwald, who previously earned a finals appearance at Grand Prix Columbus in 
 
 [Grand Prix Columbus](/en/articles/event-coverage/undated/saitos-legacy-continues)
 
-[Grand Prix Minneapolis](https://web.archive.org/web/20110410000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpmin09/welcome)
+[Grand Prix Minneapolis](/en/events/2009/gpmin09/dont-mess-with-the-zohar)
 
 [Grand Prix Atlanta](/nob/articles/event-coverage/2010/12-09-grand-prix-atlanta-2011-white-round-1-pairings)
 
 Grand Prix Dallas/Fort Worth (this weekend)
 
-[Grand Prix Washington D.C.](https://web.archive.org/web/20110410000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpwas10/welcome)
+[Grand Prix Washington D.C.](/en/events/2010/gpwas10/nelson-king-of-the-capital)
 
 The feat is a truly impressive one, and considering he is presently in third place for the Player of the year race bodes well for him in light of the remainder of the season. But Owen's success yesterday is no guarantee of success today; he has failed to Top 8 after starting out undefeated before. Lucky for the ChannelFireball.com writer, however: he has made the Top 8 with that record far more often!
 

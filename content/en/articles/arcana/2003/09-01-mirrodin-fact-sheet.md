@@ -82,15 +82,15 @@ render_recovery: []
 *Mirrodin* is the newest upcoming expert-level expansion for **Magic: The Gathering**. It is the first set in the *Mirrodin* Block, which also includes the upcoming sets *Darksteel* and *Fifth Dawn*.
 
 **Prerelease Date: September 20-21, 2003.**  
- Details will be posted later on this site and on Sideboard.com. Refer to the [Sideboard Events Calendar](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=sideboard/news/20030702a) for the dates of all major **Magic** events.
+ Details will be posted later on this site and on Sideboard.com. Refer to the [Sideboard Events Calendar](/en/articles/event-coverage/2003/07-02-dci-news-and-notes-july-2-2003) for the dates of all major **Magic** events.
 
 **Release (Sale) Date: Friday, October 2, 2003.**
 
 **Legal in Constructed Tournaments: Monday, October 20, 2003.**  
- As [announced](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=sideboard/news/20030702a) by the DCI in July, this is part of new policy regarding legality date.
+ As [announced](/en/articles/event-coverage/2003/07-02-dci-news-and-notes-july-2-2003) by the DCI in July, this is part of new policy regarding legality date.
 
 **Set Size: 306 cards.**  
- Randy Buehler explained this change in set size in an article [here](https://web.archive.org/web/20030901000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb76).
+ Randy Buehler explained this change in set size in an article [here](/en/articles/latestdevelopments/2003/06-20-the-size-of-sets).
 
 **Border Color: Black.**  
 *Mirrodin* will be the first black-bordered set to feature the new card face that debuted in *Eighth Edition*. The premium cards will also be black bordered.

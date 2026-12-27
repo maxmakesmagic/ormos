@@ -106,7 +106,7 @@ For what it's worth, the average Converted Mana Cost for all cards in **Magic** 
 
 ### May 28, 2008
 
-**Q:** In Devin Low's article [Eight Trials: Color Pie in the Courtroom, Part 3](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/dl38) (Friday, May 23, 2008), who is your courtroom sketch artist? They captured it perfectly.  
+**Q:** In Devin Low's article [Eight Trials: Color Pie in the Courtroom, Part 3](/en/articles/feature/2008/05-23-eight-trials-color-pie-in-the-courtroom-part-3) (Friday, May 23, 2008), who is your courtroom sketch artist? They captured it perfectly.  
  –Tyler, Chico, CA
 
 **A:** From **Kelly Digges**, editor of **magicthegathering.com**:
@@ -135,7 +135,7 @@ Jen has lots of other things on her plate these days, so she isn't usually avail
 
  
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af52"><img alt="Ninja Boar" src="https://i.ormos.uk/9e/86/9e86c6073a09ee67d2d43e186c3720c5d79317d40da0f5b86d08404416a1724e.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa115"><img alt="3/3 Giant Wizard Penguin Creature" src="https://i.ormos.uk/b6/3d/b63d6468a3d9e419315c3e7e5e464ea6d696f4834b4d76404a4e6c5d638b003f.jpg"></a></td>&#10;		</tr><tr><td><i><a href="https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af52">&quot;Or, if you like, you can continue imagining a ninja unzipping a boar suit just before he stabs you in the stomach.&quot;</a></i></td>&#10;			<td><i><a href="https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/aa115">&quot;(3) You may make that permanent a blue 3/3 giant wizard penguin creature with the abilities of swimming and ‘2: target land is an island' until end of turn. “Swimming” is like flying, but with islandwalk too. The permanent retains its other types, colors, and abilities as well.&quot;</a></i></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/latestdevelopments/2005/02-04-you-should-have-blocked"><img alt="Ninja Boar" src="https://i.ormos.uk/9e/86/9e86c6073a09ee67d2d43e186c3720c5d79317d40da0f5b86d08404416a1724e.jpg"></a></td>&#10;			<td><a href="/en/articles/seriousfun/2004/03-16-dictionary-formats"><img alt="3/3 Giant Wizard Penguin Creature" src="https://i.ormos.uk/b6/3d/b63d6468a3d9e419315c3e7e5e464ea6d696f4834b4d76404a4e6c5d638b003f.jpg"></a></td>&#10;		</tr><tr><td><i><a href="/en/articles/latestdevelopments/2005/02-04-you-should-have-blocked">&quot;Or, if you like, you can continue imagining a ninja unzipping a boar suit just before he stabs you in the stomach.&quot;</a></i></td>&#10;			<td><i><a href="/en/articles/seriousfun/2004/03-16-dictionary-formats">&quot;(3) You may make that permanent a blue 3/3 giant wizard penguin creature with the abilities of swimming and ‘2: target land is an island' until end of turn. “Swimming” is like flying, but with islandwalk too. The permanent retains its other types, colors, and abilities as well.&quot;</a></i></td>&#10;		</tr></tbody></table>
 
 Thanks, Jen!
 
@@ -229,7 +229,7 @@ You can read the ["Copying"](http://forums.gleemax.com/showpost.php?p=15169363#p
 
 **A:** From **Doug Beyer**, **Magic** creative writer:
 
-Hi Laurent. Most cards in *Tenth Edition* have reminder text that explains how abilities like flying, first strike, or (in [Paladin en-Vec](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec)'s case) protection work. Premium foil *Tenth Edition* cards, however, [have no reminder text](/en/articles/arcana/2007/07-12-the-premium-foils-of-tenth-edition), which in some circumstances creates room for flavor text for that foil version. You can tell if a piece of flavor text only appears in a *Tenth Edition* card's foil version by looking up the card in Gatherer. If the flavor text [is in brackets](https://web.archive.org/web/20080501000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/1493), it's foil-only -- and you won't see that flavor text on the regular version of the card.
+Hi Laurent. Most cards in *Tenth Edition* have reminder text that explains how abilities like flying, first strike, or (in [Paladin en-Vec](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec)'s case) protection work. Premium foil *Tenth Edition* cards, however, [have no reminder text](/en/articles/arcana/2007/07-12-the-premium-foils-of-tenth-edition), which in some circumstances creates room for flavor text for that foil version. You can tell if a piece of flavor text only appears in a *Tenth Edition* card's foil version by looking up the card in Gatherer. If the flavor text [is in brackets](/en/articles/arcana/2007/12-31-how-to-look-up-foily-flavor), it's foil-only -- and you won't see that flavor text on the regular version of the card.
 
   
 

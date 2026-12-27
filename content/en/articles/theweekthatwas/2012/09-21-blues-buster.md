@@ -105,7 +105,7 @@ It was reminiscent of [Choking Tethers](https://web.archive.org/web/201209210000
 
   
 
-[Dirge of Dread](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirge+of+Dread) was another card in that format that did something similar. I remember playing a Game 3 against Hall of Famer Bob Maher for a shot at drawing into Day Two of [Grand Prix Philadelphia](https://web.archive.org/web/20120921000000/http://archive.wizards.com/default.asp?x=sideboard/events/gpphi02) and agonizing between playing the spell and giving all my creatures fear or cycling it to just give fear to the one creature that would kill him. I worried about a counterspell and ultimately decided to go for the cycling mode and ended up losing to his removal spell. But I digress.
+[Dirge of Dread](https://web.archive.org/web/20120921000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dirge+of+Dread) was another card in that format that did something similar. I remember playing a Game 3 against Hall of Famer Bob Maher for a shot at drawing into Day Two of [Grand Prix Philadelphia](/en/articles/event-coverage/2002/10-26-live-coverage-of-2002-grand-prix-philadelphia) and agonizing between playing the spell and giving all my creatures fear or cycling it to just give fear to the one creature that would kill him. I worried about a counterspell and ultimately decided to go for the cycling mode and ended up losing to his removal spell. But I digress.
 
 ![Dirge of Dread](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dirge+of+Dread)
 

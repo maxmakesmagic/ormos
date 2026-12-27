@@ -61,7 +61,7 @@ archive_source:
   sha256: 1ba333e76354ab0ca721f18f84fd7cd31ed5fd0e56d09c8a989c4ba969979a52
 render_recovery: []
 ---
-Today's card is [Skywing Aven](https://web.archive.org/web/20020423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven), a blue *Torment* common, illustrated by [Matt Cavotta](https://web.archive.org/web/20020423000000/http://archive.wizards.com/default.asp?x=mtgcom/feature/28). 
+Today's card is [Skywing Aven](https://web.archive.org/web/20020423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skywing+Aven), a blue *Torment* common, illustrated by [Matt Cavotta](/en/articles/behind-the-canvas/2002/03-27-behind-the-canvas-matt-cavotta). 
 
 ### 1\. Art Description
 

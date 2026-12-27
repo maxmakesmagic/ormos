@@ -121,7 +121,7 @@ When you email your submission to us at the link below, you'll need to include t
 
 ### Number 4 – Our lawyers inform us there’s even more.
 
-Before you send in your submission, you need to read the [legal text (click here)](https://web.archive.org/web/20041025000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/236legaltext) that we just told you about in Number 5.
+Before you send in your submission, you need to read the [legal text (click here)](/en/articles/feature/2004/10-25-magic-the-gathering-you-make-the-card-rules) that we just told you about in Number 5.
 
 \<img style="width: 300px; height: 205px;" class="noborder" alt="alt=&quot;Crucible" of="" worlds="" sketch="" by="" ron="" spencer"="" data-cke-saved-src="[http://media.wizards.com/legacy/global/images/mtgcom\_feature\_236\_pic2\_en...](https://i.ormos.uk/81/96/81961e11c06c8e6020b232d2e1498278961b31c7dbb7c9cd4ba352a81b12882a.jpg)" src="[http://media.wizards.com/legacy/global/images/mtgcom\_feature\_236\_pic2\_en...](http://media.wizards.com/legacy/global/images/mtgcom_feature_236_pic2_en.jpg)">  
 *[Crucible of Worlds](https://web.archive.org/web/20041025000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crucible+of+Worlds) sketch by Ron Spencer*

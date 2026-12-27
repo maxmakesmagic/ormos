@@ -176,7 +176,7 @@ Limitations tend to breed creativity. I was forced to find a cool prize that did
 
 ### Hong Kong, February 14 – 16, 1997
 
-To see the formats, [click here](https://web.archive.org/web/20040510000000/http://www.wizards.com/default.asp?x=mtgcom/feature/211b).
+To see the formats, [click here](/en/articles/uncategorised/undated/format-of-duelist-invitational).
 
 The very first *Duelist* Invitational was scheduled for San Diego. Our budget wasn't high enough to leave the United States. But then a major event (what was to be the very first Grand Prix) fell through in Hong Kong and we were asked if we would be willing to move our event to Asia. We quickly said yes.
 
@@ -218,7 +218,7 @@ Development playtested the card and found it bah-roken. So I asked Olle for anot
 
 ### Rio de Janeiro, January 29 – February 1, 1998
 
-To see the formats, [click here](https://web.archive.org/web/20040510000000/http://www.wizards.com/default.asp?x=mtgcom/feature/211c).
+To see the formats, [click here](/en/articles/uncategorised/undated/format-of-duelist-invitational-2).
 
 Starting with the second Invitational, we began being hooked up with Grand Prix. This Invitational coincided with the very first Brazilian Grand Prix. It was hot and there were a lot of *Magic* players. As the jewel of the whole event, we were put into the only air-conditioned in the entire tournament site. Just to make things extra odd, all the walls of the room were clear plastic. This allowed the spectators (and there were a lot) to watch from outside the room. The players dubbed the room “the fishbowl”.
 
@@ -262,7 +262,7 @@ As a final personal note, after the Invitational was over, my girlfriend and I s
 
 ### Barcelona, February 4 – 7, 1999
 
-To see the formats, [click here](https://web.archive.org/web/20040510000000/http://www.wizards.com/default.asp?x=mtgcom/feature/211d).
+To see the formats, [click here](/en/articles/uncategorised/undated/format-of-duelist-invitational-3).
 
 The Invitational had quickly become a fan favorite and we soon had offers from around the globe by foreign offices that wanted to host the event. We had been in Asia and South America. It was time for Europe. 
 

@@ -99,4 +99,4 @@ And for those that have noticed that I gave this little experiment its own name 
 
 But let's get back to the column at hand. Bad Designs, women. Where do those two topics merge? Click below to find out.
 
-[CLICK HERE](https://web.archive.org/web/20050307000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr166a) IF YOU'RE A FAN OF BAD DESIGNS OR FEMALES (CLEARLY AN EXAMPLE OF GOOD DESIGN)
+[CLICK HERE](/en/articles/makingmagic/2005/03-07-topical-blend-1-to-err-is-human-2) IF YOU'RE A FAN OF BAD DESIGNS OR FEMALES (CLEARLY AN EXAMPLE OF GOOD DESIGN)

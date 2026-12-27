@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Joshua Hakakian vs. Brian Demars](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm14)
+[Joshua Hakakian vs. Brian Demars](/en/events/2011/ptphi11/round-14-double-your-fun)
 
 ## Jeremy Neeman (Storm) vs. Luis Scott-Vargas (Zoo)
 
-[Sam Black vs. Vincent Lemoine](https://web.archive.org/web/20110903000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptphi11/fm16)
+[Sam Black vs. Vincent Lemoine](/en/events/2011/ptphi11/round-16-striking-high-like-cobra-kai)
 
 "You guys are playing again?"
 

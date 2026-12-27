@@ -85,7 +85,7 @@ It's almost here.
 
 So what happens when it finally arrives? What is your game plan?
 
-If you are like most people who take their drafting seriously, you'll be reading up on the [Card Image Gallery](https://web.archive.org/web/20140611000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/vintagemasters/cig). You'll also probably take in [an article](https://web.archive.org/web/20140611000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/299) or two about the set, maybe even [a podcast](http://lrcast.com/limited-resources-237-vintage-masters-primer-show/) if you are so inclined. Then it's time to don the dive goggles and jump in headfirst. I don't have any problem with this plan. I think that the best possible way to truly learn something is by doing it yourself.
+If you are like most people who take their drafting seriously, you'll be reading up on the [Card Image Gallery](https://web.archive.org/web/20140611000000/http://archive.wizards.com/magic/tcg/article.aspx?x=mtg/tcg/vintagemasters/cig). You'll also probably take in [an article](/en/articles/limitedinformation/2014/05-14-vintage-masters-archetype-breakdown) or two about the set, maybe even [a podcast](http://lrcast.com/limited-resources-237-vintage-masters-primer-show/) if you are so inclined. Then it's time to don the dive goggles and jump in headfirst. I don't have any problem with this plan. I think that the best possible way to truly learn something is by doing it yourself.
 
 The articles and podcasts and chats with your friends will help give you a base from which to start, but none of it can replace the knowledge gained from doing the drafts yourself. One of the big keys to improving at almost anything is to do it yourself and *then* seek out guidance from other sources. This way, you can form some baseline ideas that are rooted in personal experience and not theory. When you get good advice from someone, you'll have a better idea of how to apply it.
 
@@ -97,7 +97,7 @@ Remember, *Vintage Masters* is entirely built from reprinted cards that aren't M
 
 ### Commonality
 
-Rares and mythic rares (and [special rares](https://web.archive.org/web/20140611000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1491)) are often the most powerful cards available for us drafters. Commons are what make up the majority of our decks and therefore guide which archetypes are going to be the most powerful in a given format. Uncommons live in a sweet spot where they get to be powerful, but we also get to have a reasonable expectation of actually picking them somewhat often. It would be unwise to plan on picking any individual rare in a set, but uncommons? Those you'll be seeing around.
+Rares and mythic rares (and [special rares](/en/articles/arcana/2014/05-12-vintage-masterss-special-rarity)) are often the most powerful cards available for us drafters. Commons are what make up the majority of our decks and therefore guide which archetypes are going to be the most powerful in a given format. Uncommons live in a sweet spot where they get to be powerful, but we also get to have a reasonable expectation of actually picking them somewhat often. It would be unwise to plan on picking any individual rare in a set, but uncommons? Those you'll be seeing around.
 
 As such, some of these cards are either going to be completely new to you or maybe you'll have heard of them but not actually played them before. Since we are talking about Draft, I am going to focus our discussion this week on a few selected uncommons from *Vintage Masters*.
 
@@ -119,7 +119,7 @@ One thing, though: FTK was made in a time where optional enters-the-battlefield 
 
 ### Su-Chi
 
-Frequent readers of this column are no doubt in touch with their inner [Vanilla Test](https://web.archive.org/web/20140611000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptrtr12/video15). A quick comparison of power and toughness to casting cost, the Vanilla Test serves as an incredibly useful baseline for evaluating a creature.
+Frequent readers of this column are no doubt in touch with their inner [Vanilla Test](/en/events/2012/ptrtr12/video-feature-the-vanilla-test). A quick comparison of power and toughness to casting cost, the Vanilla Test serves as an incredibly useful baseline for evaluating a creature.
 
 How does [Su-Chi](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Su-Chi) hold up to the test? Excellently.
 

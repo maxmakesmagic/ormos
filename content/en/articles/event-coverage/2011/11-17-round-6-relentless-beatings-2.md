@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Raphael Levy (Blue-White Control) vs. Conley Woods (Tempered Steel)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm5a)
+[Raphael Levy (Blue-White Control) vs. Conley Woods (Tempered Steel)](/en/events/2011/worlds11/round-5-loyal-legions)
 
 ## Shahar Shenhar (Green-White Token Town) vs. Josh Utter-Leyton (Tempered Steel)
 
-[Andrew Cuneo vs. Conley Woods (Draft)](https://web.archive.org/web/20111117000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm7)
+[Andrew Cuneo vs. Conley Woods (Draft)](/en/events/2011/worlds11/round-7-good-ol-paper-nothing-beats-paper)
 
 This may have been the World Championships, but the final round of Standard was all Cali, baby. Travel about 50 miles southeast of San Francisco and you'll hit San Jose, home of former US National Champion Josh Utter-Leyton. As one of the higher profile, and longest-tenured, members of team ChannelFireball, the quiet and oft unassuming Utter-Leyton is backed by one of the most powerful collaborations of **Magic** players of the modern era. And don't let his demeanor fool you. Utter-Leyton is one of the latest in a long line of silent assassins, content to let his cardboard do the talking. And talk it has. In addition to tearing up the leader-boards at virtually every event he enters, he has rocketed off to a wonderful 4-1 start, looking to avenge his performance last year, where he fell just short of making Top 8.
 

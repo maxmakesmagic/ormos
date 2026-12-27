@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Anton Jonsson (Cruel Control) vs. Bram Snepvangers (Death Cloud)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm14)
+[Anton Jonsson (Cruel Control) vs. Bram Snepvangers (Death Cloud)](/en/events/2011/worlds11/round-14-cloudy-with-a-chance-of-death)
 
 ## Luis Scott-Vargas (CounterCat) vs. Paulo Vitor Damo da Rosa (CounterCat)
 
-[Richard Bland (Punishing Zoo) vs. Ian Wood (Zoo)](https://web.archive.org/web/20111118000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/worlds11/fm16)
+[Richard Bland (Punishing Zoo) vs. Ian Wood (Zoo)](/en/events/2011/worlds11/round-16-youre-fired)
 
 On any day but Sunday, it doesn't get much bigger than this. Two of the players who have at time swapped back and for the title of best **Magic** player alive are paired together in Round 15 with a Top 8 berth within reach of both. Both Luis Scott-Vargas and Paulo Vitor Damo da Rosa were also near the top of the heap in the Player of the Year race. This match could easily decide the fate of who wins the yearly award.
 

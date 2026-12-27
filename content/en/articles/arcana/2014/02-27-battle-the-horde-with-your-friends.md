@@ -77,7 +77,7 @@ This weekend players around the world will take part in the [*Born of the Gods* 
 
 ![](https://i.ormos.uk/c3/ab/c3ab6923dfa82e37d70805dd2614cc37f50aaa00b924720faabb4b4f951b28bb.jpg)  
 
-We introduced the [Battle the Horde](https://web.archive.org/web/20140227000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1372) activity a few weeks ago and now it's here! You can face the horde by yourself, or you can team up with a few of your friends to face the Minotaur horde - here's how!
+We introduced the [Battle the Horde](/en/articles/arcana/2013/11-26-battle-the-horde) activity a few weeks ago and now it's here! You can face the horde by yourself, or you can team up with a few of your friends to face the Minotaur horde - here's how!
 
 > **Multiplayer rules:** Follow the rules as printed [on the playmat](http://media.wizards.com/images/magic/daily/arcana/EN_9lakm7zfyxoe.pdf) for the Minotaur deck. All players facing the Minotaurs will have a shared life total of 20 life. For each additional player in the game the Minotaur deck flips an additional card. So if you and a friend are facing the horde, each turn the Minotaur deck flips three cards.
 

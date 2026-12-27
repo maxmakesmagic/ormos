@@ -336,7 +336,7 @@ Adam Jansen looked to strike a blow for MTGMoms and MTGDads everywhere by becomi
 </div>
 </section>
 
-You may remember Jansen from Pro Tour *Theros* last year on his way to a Top 50 finish, when he was featured for his [custom-drawn creature tokens](https://web.archive.org/web/20141017000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/Photo_Essay) that were made by his eight-year old son.
+You may remember Jansen from Pro Tour *Theros* last year on his way to a Top 50 finish, when he was featured for his [custom-drawn creature tokens](/en/events/2013/ptths13/photo-essay-pro-tour-theros) that were made by his eight-year old son.
 
 ![](http://media.wizards.com/2014/images/daily/PlayerPortraits-VanRavenzwaaij.jpg)
 
@@ -356,7 +356,7 @@ Pro Tour Hall of Famer Ben Stark played Jeskai Wins and jumped up the seven spot
 
 # Andrew Cuneo
 
-Stark shook hands with two-time Pro Tour Top 8 competitor Andrew Cuneo in the last round of the tournament. Cuneo [has](https://web.archive.org/web/20141017000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/rb63) [been](https://web.archive.org/web/20141017000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/rb63) [building](https://web.archive.org/web/20141017000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/rb63) [control](https://web.archive.org/web/20141017000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/rb63) [decks](https://web.archive.org/web/20141017000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/rb63) going back into the 90s, when Guillaume Wafo-Tapa was still years from winning his first PTQ. This time out, Cuneo built the Perilous Control deck that carried him and Owen Turtenwald to Top 16 finishes for the best two performances on the [ChannelFireball Pantheon](http://www.channelfireball.com/team-pantheon/) team.
+Stark shook hands with two-time Pro Tour Top 8 competitor Andrew Cuneo in the last round of the tournament. Cuneo [has](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) [been](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) [building](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) [control](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) [decks](/en/articles/latestdevelopments/2003/03-21-an-avalanche-of-card-advantage) going back into the 90s, when Guillaume Wafo-Tapa was still years from winning his first PTQ. This time out, Cuneo built the Perilous Control deck that carried him and Owen Turtenwald to Top 16 finishes for the best two performances on the [ChannelFireball Pantheon](http://www.channelfireball.com/team-pantheon/) team.
 
 <section class="archive-deck" data-deck id="andrew_cuneos_ub_control">
 <h2>Andrew Cuneo's UB Control</h2>

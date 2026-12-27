@@ -79,7 +79,7 @@ Wondering about life on the Pro Tour? Watch as some of the game's best players f
 
 A true international city located at the crossroads of Europe, Geneva truly shines in the wintertime. Skiing, snowboarding, ice-skating, you name it: every winter sport is easy to try out or practice intensively in the Swiss Alps. Rest assured, however, that you will undoubtedly find some warm comfort as well in one of the several luxurious bars and restaurants that are characteristic of the Swiss hospitality.
 
-Geneva is the first stop in the 2007 Pro Tour season. But not only the Pros will be enjoying themselves in this winter wonderland: the Pro Tour is above all a [great weekend of **Magic** that brings you fantastic opportunities](https://web.archive.org/web/20061222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/geneva07/sides), highlighted by PTQs for the upcoming Pro Tours in Yokohama and San Diego. Try out the new Two-Headed Giant team format with your friends, win iPods, **Magic** snowboards, **Magic** fleece jackets, and much more! It’s Christmas all over again at Pro Tour–Geneva, so make sure you show up!
+Geneva is the first stop in the 2007 Pro Tour season. But not only the Pros will be enjoying themselves in this winter wonderland: the Pro Tour is above all a [great weekend of **Magic** that brings you fantastic opportunities](/en/events/2006/geneva07/2007-pro-tour-geneva-side-events-schedule), highlighted by PTQs for the upcoming Pro Tours in Yokohama and San Diego. Try out the new Two-Headed Giant team format with your friends, win iPods, **Magic** snowboards, **Magic** fleece jackets, and much more! It’s Christmas all over again at Pro Tour–Geneva, so make sure you show up!
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/55/6f/556f131d976b7f6504345ebbc3cc28885d9bcd27272d755657c82dd7c790fe9d.jpg"></td>&#10;		</tr><tr><td>Get a full rundown of all the happenings at Pro Tour–Geneva by downloading The Gazeteer! This full-color handout contains side event details, transportation and accomodation tips, and venue information. All files are pdf format.</td>&#10;		</tr><tr><td>&#10;			<ul><li><a href="https://media.ormos.uk/de/a7/dea79db084f6b9578d68cc261575dee61c275c908b1ae87f6f8b9a40fbbc6694.pdf">Page 1</a> (2.2 MB) | <a href="https://media.ormos.uk/be/88/be88940a2840ab43ff0b1f4f7fc37c672dd9214a2e221256fbfbae9b652c7a24.pdf">Page 2</a> (6.4 MB)</li>&#10;				<li><a href="https://media.ormos.uk/8a/47/8a4763e315c6ec0c97633be0223633cb0a50412ea47ac8d10d71249d29e4f412.pdf">Page 3</a> (2.1 MB) | <a href="https://media.ormos.uk/8b/47/8b47fc722c4278cd5165234b1faa951fc03eb07acc21c321871f9d7f860cfa64.pdf">Page 4</a> (4.0 MB)</li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 
@@ -132,12 +132,12 @@ Thursday, February 8: 16:00-2:00
 
 ### Tournament Format and Schedule
 
-Pro Tour–Geneva is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](https://web.archive.org/web/20061222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/geneva07/format).
+Pro Tour–Geneva is a three-day Limited format event with a prize purse of $240,245. For more information about the format, schedule and prize payout, [click here](/en/events/2006/geneva07/2007-pro-tour-geneva-format-and-schedule).
 
 ### Hall Attractions
 
 **SIDE EVENTS:**  
- Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20061222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/geneva07/sides) to view the Pro Tour-Geneva Side Events Schedule.
+ Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](/en/events/2006/geneva07/2007-pro-tour-geneva-side-events-schedule) to view the Pro Tour-Geneva Side Events Schedule.
 
 *   [Printable Side Events Schedule](https://media.ormos.uk/02/7a/027ad946b1a1b07969329880b6c4130f509f739c7fa7121bf285413dd33e914e.pdf) (56 KB pdf)
 
@@ -146,4 +146,4 @@ Pro Tour–Geneva is a three-day Limited format event with a prize purse of $240
 
 **WATCH THE TOP 8**
 
-All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 4:45 a.m. ET Sunday, and is also available as a [webcast](https://web.archive.org/web/20061222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 4:45 a.m. ET Sunday, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.

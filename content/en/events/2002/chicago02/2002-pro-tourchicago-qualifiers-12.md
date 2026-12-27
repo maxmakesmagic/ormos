@@ -61,10 +61,10 @@ render_recovery:
   occurrences: 1
 ---
  **[Latin American Qualifiers](https://web.archive.org/web/20090604001502/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers_la)  
- [North American Qualifiers](https://web.archive.org/web/20090604001502/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers_na)  
+ [North American Qualifiers](/en/events/2002/chicago02/2002-pro-tourchicago-qualifiers-15)  
  [Japanese Qualifiers](https://web.archive.org/web/20090604001502/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers_ja)  
- [European Qualifiers](https://web.archive.org/web/20090604001502/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers-europe)  
- [Australia Qualifiers](https://web.archive.org/web/20090604001502/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/chicago02/qualifiers-aunz)** 
+ [European Qualifiers](/en/events/2002/chicago02/2002-pro-tourchicago-qualifiers-14)  
+ [Australia Qualifiers](/en/events/2002/chicago02/2002-pro-tourchicago-qualifiers-2)** 
 
 ### ENTRY FEE
 

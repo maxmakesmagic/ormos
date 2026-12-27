@@ -133,12 +133,12 @@ Here's a taste of what you can expect in 2010:
 
 ![](https://i.ormos.uk/8d/9f/8d9f2d0c93306309b73578b6550b233582149ab6deaa0203ba5aff5e578fcea8.jpg)
 
-> *   [*Duel Decks: Phyrexia vs. The Coalition*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/298) brings one of **Magic**'s most famous conflicts to life this spring, and there's another classic "planeswalker vs. planeswalker" *Duel Decks* coming up this fall.
-> *   We'll be rolling out some new products, such as the [Deck Builder's Toolkit](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/298) and a paper product based on **Duels of the Planeswalkers**.
+> *   [*Duel Decks: Phyrexia vs. The Coalition*](/en/articles/arcana/2009/10-14-announcing-duel-decks-phyrexia-vs-the-coalition) brings one of **Magic**'s most famous conflicts to life this spring, and there's another classic "planeswalker vs. planeswalker" *Duel Decks* coming up this fall.
+> *   We'll be rolling out some new products, such as the [Deck Builder's Toolkit](/en/articles/arcana/2009/10-14-announcing-duel-decks-phyrexia-vs-the-coalition) and a paper product based on **Duels of the Planeswalkers**.
 > *   This year will feature a summer full of great multiplayer events and activities, headlined by a new format/product that rivals *Planechase* in sheer awesomeness.
-> *   The popular *From the Vault* series [continues this summer](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/356), with an additional dose of shiny available in the form of the [*Shards of Alara* Block All-Foil Booster](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/287) on shelves this Friday.
+> *   The popular *From the Vault* series [continues this summer](/en/articles/arcana/2010/01-04-announcing-from-the-vault-relics-2), with an additional dose of shiny available in the form of the [*Shards of Alara* Block All-Foil Booster](/en/articles/arcana/2009/09-29-the-all-foil-booster-2) on shelves this Friday.
 > *   The Legacy format will debut on **Magic Onlin**e (albeit a few cards short, for the time being, of the paper format).
-> *   And we'll be making sets, too! [*Worldwake*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/246), [*Rise of the Eldrazi*](https://web.archive.org/web/20100104000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/321), the 2011 core set, *Masters Edition IV* (for **Magic Online**), and the large fall set codenamed "Lights" will build on all that is right with **Magic**.
+> *   And we'll be making sets, too! [*Worldwake*](/en/articles/arcana/2009/08-03-announcing-worldwake), [*Rise of the Eldrazi*](/en/articles/arcana/2009/11-16-announcing-rise-of-the-eldrazi-2), the 2011 core set, *Masters Edition IV* (for **Magic Online**), and the large fall set codenamed "Lights" will build on all that is right with **Magic**.
 > *   One of the rules changes we made for ***Magic** 2010* will be tweaked ever-so-slightly for the next core set.
 
 ![](https://i.ormos.uk/12/97/129711c385303fbc0792f42ecd473ee72dc29fefe2d6046ca534f09f56bfd0b5.jpg)

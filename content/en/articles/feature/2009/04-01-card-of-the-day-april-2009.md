@@ -119,7 +119,7 @@ render_recovery: []
 
 ![Nicol Bolas, Planeswalker](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nicol+Bolas%2C+Planeswalker)
 
-**[Nicol Bolas, Planeswalker](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)** – *Conflux* mythic rare. There's too much to say about [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker). After an entire week devoted to him, we've barely scratched the surface. So we're just going to direct you to [Doug Beyer's feature article](https://web.archive.org/web/20090401000000/http://archive.wizards.com/magic/Magazine/Article.aspx?x=mtg/daily/feature/22) and Bolas's own [Planeswalker page](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en/node/637441).
+**[Nicol Bolas, Planeswalker](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker)** – *Conflux* mythic rare. There's too much to say about [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nicol+Bolas%2C+Planeswalker). After an entire week devoted to him, we've barely scratched the surface. So we're just going to direct you to [Doug Beyer's feature article](/en/articles/feature/2009/01-19-nicol-bolas-planeswalker) and Bolas's own [Planeswalker page](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en/node/637441).
 
 ![Elder Mastery](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Mastery)
 

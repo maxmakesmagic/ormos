@@ -140,7 +140,7 @@ The first place I started was with my dear friend [Chord of Calling](https://web
 </div>
 </section>
 
-Ever since Makihito Mihara made Top 8 [in Dublin](https://web.archive.org/web/20140801000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) with Green Devotion, I've really enjoyed playing the deck, and adding one of my favorite Chords certainly doesn't hurt.
+Ever since Makihito Mihara made Top 8 [in Dublin](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) with Green Devotion, I've really enjoyed playing the deck, and adding one of my favorite Chords certainly doesn't hurt.
 
 The basic plan of the deck is to generate green mana in copious quantities, after which it usually finds some way to win. The classic package of accelerants and Coursers helps it set up, after which it hopefully uses either Nykthos or Nissa to start pushing the amounts of mana it can make into the double digits.
 

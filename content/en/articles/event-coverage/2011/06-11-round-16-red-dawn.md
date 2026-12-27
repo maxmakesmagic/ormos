@@ -223,4 +223,4 @@ Rob knew he was in trouble, and went into the tank on his turn to come up with a
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm15) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm16a)
+[Previous Feature Match](/en/events/2011/ptnag11/round-15-pour-the-poison-in-my-ear) | [Next Feature Match](/en/events/2011/ptnag11/round-16-bad-beats)

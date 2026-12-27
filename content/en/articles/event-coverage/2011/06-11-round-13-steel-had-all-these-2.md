@@ -222,4 +222,4 @@ Neeman's [Hero of Bladehold](https://web.archive.org/web/20110611000000/https://
 </div>
 </section>
 
-[Previous Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm12) | [Next Feature Match](https://web.archive.org/web/20110611000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptnag11/fm14)
+[Previous Feature Match](/en/events/2011/ptnag11/round-12-cats-and-bombs) | [Next Feature Match](/en/events/2011/ptnag11/round-14-koth-of-the-hammers-untapping-a-mountain-whys-he-untapping-a-mountain)

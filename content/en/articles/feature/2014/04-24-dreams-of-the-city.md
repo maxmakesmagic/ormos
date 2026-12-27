@@ -265,7 +265,7 @@ Ashiok had specifically chosen the abandoned temple to Ephara in a deserted city
 
 One of those whims had allowed Ashiok to be unseen and undetected by any force on Theros, save one.
 
-"So what boon do you wish of me?" the god Phenax had asked Ashiok, [not so long before](https://web.archive.org/web/20140424000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ur/276), to repay a favor the Planeswalker had done for the god. That Ashiok had enjoyed performing the favor immensely had no bearing on the need for repayment. Gods do not suffer being in debt to mortals for long.
+"So what boon do you wish of me?" the god Phenax had asked Ashiok, [not so long before](/en/articles/feature/2013/12-04-building-toward-a-dream-part-2), to repay a favor the Planeswalker had done for the god. That Ashiok had enjoyed performing the favor immensely had no bearing on the need for repayment. Gods do not suffer being in debt to mortals for long.
 
 *I wish to hide from the gods.*
 

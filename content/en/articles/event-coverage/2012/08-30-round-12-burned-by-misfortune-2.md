@@ -59,7 +59,7 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Shouta Yasooka vs. Paulo Vitor Damo da Rosa](https://web.archive.org/web/20120830000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/tpc12/fm11)
+[Shouta Yasooka vs. Paulo Vitor Damo da Rosa](/en/events/2012/tpc12/round-11-relics-take-on-vials)
 
 ## Paulo Vitor Damo da Rosa (Zoo) vs. Martin Juza (Jund)
 

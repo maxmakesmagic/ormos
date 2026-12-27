@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Samuele Estratti (White-Blue Delver) vs. Ben Stark (Wolf Run Ramp)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_2)
+[Samuele Estratti (White-Blue Delver) vs. Ben Stark (Wolf Run Ramp)](/en/events/2012/ptdka12/round-2-feature-match-if-you-cant-beat-em-join-em)
 
 ## Willy Edel (White-Blue Delver) vs. Conley Woods (Three-Color Wolf Run)
 
-[Matthew Costa (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](https://web.archive.org/web/20120210000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/fm_4)
+[Matthew Costa (White-Blue Delver) vs. Paulo Vitor Damo da Rosa (Wolf Run Ramp)](/en/events/2012/ptdka12/round-4-feature-match-down-a-leak-without-a-paddle)
 
 Willy Edel, longtime Pro Tour competitor and Brazilian native, is facing down Conley Woods in the third round.
 

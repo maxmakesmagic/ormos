@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Christian Calcano (Doran) vs. Geoffrey Siron (Tron)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm4)
+[Christian Calcano (Doran) vs. Geoffrey Siron (Tron)](/en/events/2012/ptrtr12/round-4-fulmination-against-liberation)
 
 ## David Shiels (White-Blue Control) vs. Gaudenis Vidugiris (Storm)
 
-[John Cuvelier vs. Pascal Maynard (Draft)](https://web.archive.org/web/20121019000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptrtr12/fm6)
+[John Cuvelier vs. Pascal Maynard (Draft)](/en/events/2012/ptrtr12/round-6-motion-denied)
 
 * * *
 

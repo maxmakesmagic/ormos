@@ -223,7 +223,7 @@ Back in his cramped little mage's tower again, Trennet peered at Research Spire 
 Letter of the Week
 
 > Dear Doug Beyer,  
->  Regarding your article "[Continuum](https://web.archive.org/web/20101201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/stf/118)":
+>  Regarding your article "[Continuum](/en/articles/savortheflavor/2010/11-24-continuum)":
 > 
 > I really enjoyed this particular flavor article as it addressed a more "bland" flavor of MTG but one of great importance. It was like the mashed potatoes in a Thanksgiving meal. Not the most flavorful piece but necessary and often integral in holding the bits together, rounding everything out. I wanted to add my two cents to your article as I felt it (somewhat appropriately considering the name of the game IS **Magic**) focused on the greatness of Mages too much in relation to the plain old blacksmith. I would argue (and you would no doubt agree) that the blacksmith's craft is highly artistic, precise and requiring a lifetime of work to become masterful. Achieving these levels would make one ordinary blacksmith today a rock star tomorrow and heralded perhaps by some Mage-Warrior or what not. So like you said with the Olympian: not interested so much in his or her skills as you're busy trying to master your own (magic-less) skills. And hell, that [Veteran Armorsmith](https://web.archive.org/web/20101201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorsmith) is definitely a rock star in my soldier deck!
 > 

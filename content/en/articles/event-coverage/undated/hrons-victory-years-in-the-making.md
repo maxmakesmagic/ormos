@@ -124,7 +124,7 @@ Takuya Osawa, 3-1
 
   
 
-<table><tbody><tr><td><a href="/en/articles/event-coverage/2007/02-10-pro-tour-geneva-blog"><img src="https://i.ormos.uk/5a/c8/5ac8bbf089fa668e4f5e7f93146f0e2d85492a57b346b24874649580d76551ff.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20220819120538/https://magic.wizards.com/en/articles/archive/event-coverage/professors-field-journal-2007-02-09"><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20220627025412/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/13"><img src="https://i.ormos.uk/a8/fe/a8fe084600654744bea2b7b8beb5dedf68f1222b5f995a599e6cd44676fcfdee.jpg"></a></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/2007/02-10-pro-tour-geneva-blog"><img src="https://i.ormos.uk/5a/c8/5ac8bbf089fa668e4f5e7f93146f0e2d85492a57b346b24874649580d76551ff.jpg"></a></td>&#10;			<td><a href="https://web.archive.org/web/20220819120538/https://magic.wizards.com/en/articles/archive/event-coverage/professors-field-journal-2007-02-09"><img src="https://i.ormos.uk/c2/23/c22349702cf68f1d500e9fa4c687de1da732844f111db29a39d9e9cb55672ac2.jpg"></a></td>&#10;			<td><a href="/en/articles/podcasts/2007/02-17-pro-tour-geneva-in-review"><img src="https://i.ormos.uk/a8/fe/a8fe084600654744bea2b7b8beb5dedf68f1222b5f995a599e6cd44676fcfdee.jpg"></a></td>&#10;		</tr></tbody></table>
 
 *Click on the images to navigate to the Pro Tour-Geneva Blog, Craig Jones' Player Diary, and the Geneva Podcasts.*  
 

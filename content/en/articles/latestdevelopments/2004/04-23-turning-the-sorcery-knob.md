@@ -89,7 +89,7 @@ render_recovery: []
 ---
 Although instants and sorceries are categorized as two different card types, their effects are usually very similar. Both have one-shot uses and go to the graveyard right away. Of any two card types, the line between sorceries and instants is blurred more than any other (even that between artifacts and global enchantments).
 
-As Mark pointed out in [his column this week](https://web.archive.org/web/20040423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr120) and [Randy in a column from last June](https://web.archive.org/web/20040423000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/rb77), we here in *Magic* design and development understand the tension that sorceries add to game play: tapping out on your own turn for an effect creates more interesting decisions than always being able to wait for the best time to play your cards. But the underlying message of both of those articles was that instants are just “better” than sorceries. Well, I have something to say there.
+As Mark pointed out in [his column this week](/en/articles/makingmagic/2004/04-19-slow-and-steady) and [Randy in a column from last June](/en/articles/latestdevelopments/2003/06-27-instants-and-sorceries), we here in *Magic* design and development understand the tension that sorceries add to game play: tapping out on your own turn for an effect creates more interesting decisions than always being able to wait for the best time to play your cards. But the underlying message of both of those articles was that instants are just “better” than sorceries. Well, I have something to say there.
 
 ![](https://i.ormos.uk/ed/9d/ed9d56901c6ab832b8cb787a5f66067ac9ade0d5a71e532a000bd42f3e8cef5b.jpg)
 

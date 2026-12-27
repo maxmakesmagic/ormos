@@ -46,12 +46,12 @@ render_recovery: []
 ---
 ![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)
 
-*   [Feature: Year Two of the Hall of Fame](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/350)
+*   [Feature: Year Two of the Hall of Fame](/en/articles/feature/2006/07-31-earning-top-honors)
 *   [Podcast: The Hallowed Halls](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/podcast/4)
 *   [Randy Buehler: Justin Gary and Peak Median Finish](/en/articles/event-coverage/2006/08-10-justin-gary-and-peak-median-finish)
-*   [Brian David-Marshall: Hall of Fame Voters' Guide, Part I](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd240)
-*   [Brian David-Marshall: Hall of Fame Voters' Guide, Part II](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd241)
-*   [The Class of 2006](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd244)  
+*   [Brian David-Marshall: Hall of Fame Voters' Guide, Part I](/en/articles/theweekthatwas/2006/08-11-hall-of-fame-voters-guide)
+*   [Brian David-Marshall: Hall of Fame Voters' Guide, Part II](/en/articles/theweekthatwas/2006/08-18-delving-into-year-two)
+*   [The Class of 2006](/en/articles/theweekthatwas/2006/09-08-the-class-of-2006)  
   
    
 
@@ -60,7 +60,7 @@ render_recovery: []
 *Over the course of the voting, we will post ballots of voters who wish to make their choices public, along with any additional analysis they used to come to their decisions.*
 
 *   [Randy Buehler, Director, Magic: The Gathering R&D/Former Pro Tour player](/en/articles/event-coverage/2006/08-03-hall-of-fame-one-mans-ballot)
-*   [Aaron Forsythe, Wizards R&D/Former Pro Tour player](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af131)
+*   [Aaron Forsythe, Wizards R&D/Former Pro Tour player](/en/articles/latestdevelopments/2006/08-11-a-bevy-of-ballots)
 *   [Mike Turian, Wizards R&D/Former Pro Tour player](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af131#turian)
 *   [Scott Johns, producer of **magicthegathering.com**/Former Pro Tour player](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af131#johns)
 *   [Henry Stern, Wizards R&D/Former Pro Tour player](https://web.archive.org/web/20070907000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af131#stern)

@@ -62,8 +62,8 @@ render_recovery: []
 ---
 On this week's edition of Decks of the Week we've got the final few PTQs of the season, including a late arrival from last weekend, all the Day 2 decklists from Grand Prix-Manila (thanks to Ray "blisterguy" Walkinshaw), the Top 8 from Israel Nationals, and in celebration of reaching our second installment, all the Standard lists from this year's 2008 U.S. Nationals. Enjoy!
 
-*   [Grand Prix–Manila Day 2](https://web.archive.org/web/20080904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/9gpmanila) (*Lorwyn/Shadowmoor* Block Constructed)
-*   [Top 8 Israel National Championships](https://web.archive.org/web/20080904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/activity/9israelnationals) (Standard)
+*   [Grand Prix–Manila Day 2](/en/articles/uncategorised/undated/grand-prix-manila-day-2-decklists) (*Lorwyn/Shadowmoor* Block Constructed)
+*   [Top 8 Israel National Championships](/en/articles/uncategorised/undated/israel-national-championship-top-8-decklists) (Standard)
 *   August 23: [Baltimore](/en/articles/event-coverage/2008/09-03-pro-tourberlin-qualifying-season-top-8-decklists-2) (*Lorwyn/Shadowmoor* Block Constructed)
 *   August 30: [Chicago](https://web.archive.org/web/20080904000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/berlin08ptq/0823chicago) (*Lorwyn/Shadowmoor* Block Constructed)
 *   August 30: [Detroit](/en/articles/event-coverage/2008/09-03-pro-tourberlin-qualifying-season-top-8-decklists) (*Lorwyn/Shadowmoor* Block Constructed)

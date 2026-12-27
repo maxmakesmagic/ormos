@@ -551,7 +551,7 @@ Michael's machinations over [Niv-Mizzet, Dracogenius](https://web.archive.org/we
 > 
 > What's that, I mean? Well, bringing up the topic of what cards I've removed from my Commander decks, it seemed a difficult topic to think about, since I really don't keep track of what cards do and don't stick around. But then I realized I DID have previous decklists easily accessible—via past Command Tower articles!
 > 
-> See, about a year ago, you asked for decks using Ravnica legendaries, and my own Niv-Mizzet Deck, "99 Problems but the Attack Phase Izzet One of 'Em," [was the featured Izzet deck](https://web.archive.org/web/20140508000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/ct/257).
+> See, about a year ago, you asked for decks using Ravnica legendaries, and my own Niv-Mizzet Deck, "99 Problems but the Attack Phase Izzet One of 'Em," [was the featured Izzet deck](/en/articles/command-tower/2013/07-25-heroes-and-monsters-of-ravnica).
 > 
 > And so I thought, "Wouldn't it be fun to go back and do a direct comparison of how the deck has changed over the past year?"
 

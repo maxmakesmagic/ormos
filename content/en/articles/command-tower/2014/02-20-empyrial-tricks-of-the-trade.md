@@ -67,7 +67,7 @@ Not all Commander questions come directly to me.
 
 The boundlessly cheerful editor for DailyMTG.com, and fellow Commander fanatic, [Mike McArtor](https://web.archive.org/web/20140220000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?author=Mike%20McArtor) shared this question from the [Ask Wizards](https://web.archive.org/web/20140220000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=askwizards&description=ask%20wizards) queue:
 
-> I have recently bought [the Evasive Maneuvers deck](https://web.archive.org/web/20140220000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/feature/269c) and I have cards like:
+> I have recently bought [the Evasive Maneuvers deck](/en/articles/feature/2013/10-18-all-five-commander-decklists) and I have cards like:
 > 
 > *   [Rafiq of the many](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rafiq+of+the+many)
 > *   [Finest hour](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Finest+hour)
@@ -283,7 +283,7 @@ Some of these are already commons that come alongside Derevi, but new cards like
 > 
 > —Matt
 
-I've had a premium foil [Diviner's Wand](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diviner%27s+Wand) sitting in [my Commander Box](https://web.archive.org/web/20140220000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/168) for ages, but [Derevi, Empyrial Tactician](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician) is just the commander it has been waiting for all this time. (Aside from [Azami, Lady of Scrolls](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls), of course!) Putting Derevi back onto the battlefield during the end step of the turn before yours lets you untap controlling Derevi, and drawing your card for the turn pumps her up a notch to boot. I like it!
+I've had a premium foil [Diviner's Wand](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diviner%27s+Wand) sitting in [my Commander Box](/en/articles/seriousfun/2011/11-08-boxing-day) for ages, but [Derevi, Empyrial Tactician](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Derevi%2C+Empyrial+Tactician) is just the commander it has been waiting for all this time. (Aside from [Azami, Lady of Scrolls](https://web.archive.org/web/20140220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azami%2C+Lady+of+Scrolls), of course!) Putting Derevi back onto the battlefield during the end step of the turn before yours lets you untap controlling Derevi, and drawing your card for the turn pumps her up a notch to boot. I like it!
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Diviner's Wand" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Diviner%27s%20Wand&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Azami, Lady of Scrolls" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Azami,%20Lady%20of%20Scrolls&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 

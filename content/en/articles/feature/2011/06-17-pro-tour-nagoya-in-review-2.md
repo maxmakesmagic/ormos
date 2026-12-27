@@ -55,7 +55,7 @@ render_recovery: []
 ---
 The 2011 **Magic** Pro Tour season continued in [Nagoya](https://web.archive.org/web/20110617000000/https://magic.wizards.com/en/events/coverage/sharfman-masters-magic-weekend-nagoya), and now it's time to see how things shook out. The second Pro Tour of the season showcased the full *Scars of Mirrodin* block in both Block Constructed and Booster Draft formats. The pre-event talk was all about Tempered Steel, but the deck ended up as a healthy 21% of the field—far from the boogeyman people expected. But did it turn out to be the dominant winning archetype? Was there a breakthrough rogue deck? Paul Jordan crunched the numbers for all the major deck archetypes. If you're looking for the hard numbers on what beat what, you won't want to miss it.
 
-*   **[Feature: Pro Tour Nagoya Metagame Analysis](https://web.archive.org/web/20110617000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/146c)**
+*   **[Feature: Pro Tour Nagoya Metagame Analysis](/en/articles/feature/2011/06-17-pro-tour-nagoya-metagame-breakdown)**
 
 ### Winner Interview with David Sharfman
 
@@ -63,7 +63,7 @@ The 2011 **Magic** Pro Tour season continued in [Nagoya](https://web.archive.org
 
 While you may not be familiar with David Sharfman as a Pro Tour mainstay, perhaps he should be known as Mr. **Magic** Weekend. Sharfman's victory in Nagoya came thanks to the invite he earned by winning the Grand Prix held at **Magic** Weekend Paris in February. Rich Hagon went in-depth with Sharfman in the minutes after he swept Toshiyuki Kadooka in the Finals of Nagoya for this revealing interview.
 
-*   **[Podcasting from Pro Tour Nagoya](https://web.archive.org/web/20110617000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/podcast/40)**
+*   **[Podcasting from Pro Tour Nagoya](/en/articles/podcasts/2011/06-10-podcasting-from-magic-weekend-nagoya)**
 
   
 

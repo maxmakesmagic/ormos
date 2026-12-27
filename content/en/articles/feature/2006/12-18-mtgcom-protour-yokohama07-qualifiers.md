@@ -70,7 +70,7 @@ render_recovery: []
 *   [Europe](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/articles/archive/pro-tour%E2%80%93yokohama-07-qualifiers-2007-01-15-0)
 *   [France](https://web.archive.org/web/20061218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-qualifiers,,fr)
 *   [Italy](https://web.archive.org/web/20061218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-italy)
-*   [United Kingdom and Ireland](https://web.archive.org/web/20061218000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/yokohama07-uk)
+*   [United Kingdom and Ireland](/en/events/2007/yokohama07-uk/pro-tour-yokohama-07-qualifiers)
 *   [Australia and New Zealand](/en/articles/feature/2007/01-15-pro-touryokohama-07-qualifiers)
 
 [![](https://i.ormos.uk/e8/3d/e83d4395156dff9acf269d2e2045a75b5f4b7ef4d1f46084d45feb87f953d56c.jpg)](https://web.archive.org/web/20061218000000/http://magic.wizards.com/en/events/coverage/pro-tour%E2%80%93yokohama-qualifying-season-top-8-decklists)

@@ -163,7 +163,7 @@ Now that I've had a chance to say hello, let's start hitting the books.
 
 **\*Extra\*** To keep the Cannibal on a diet, feed all the modular guys to the Ravager, and then have the Ravager eat himself. This way there are no +1/+1 counters for the Cannibal to feast on.
 
-### Heads up from [the world of Vintage](https://web.archive.org/web/20040821000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/224):
+### Heads up from [the world of Vintage](/en/articles/feature/2004/08-09-a-players-guide-to-type-1):
 
 **Q**: I have a question about the effect of [Chains of Mephistopheles](https://web.archive.org/web/20040821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chains+of+Mephistopheles). What happens when you draw more than one card?  
  For Example: Chains is in play and a player casts an [Ancestral Recall](https://web.archive.org/web/20040821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall). – S. Klöckner

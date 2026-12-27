@@ -53,7 +53,7 @@ archive_source:
   sha256: addbee35079375de26598d64a60784a7d8312846034777bcad03e97c410a91e7
 render_recovery: []
 ---
-Today Mike Flores's preview of [Pact of Negation](https://web.archive.org/web/20070419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mf142) shows off one of a cycle of "pact" spells. These spells have an immediate benefit, offer a deferred payment plan and feature, let's say, *harsh consequences* for defaulting. These cards support *Future Sight's* themes of reaching into the future for options not available in the present. As such, during the set's art commissioning, the cards were known as the "borrowed" spells—instants or sorceries on loan from the future.
+Today Mike Flores's preview of [Pact of Negation](/en/articles/swimmingwithsharks/2007/04-19-okay-ill-pay-on-second-thought) shows off one of a cycle of "pact" spells. These spells have an immediate benefit, offer a deferred payment plan and feature, let's say, *harsh consequences* for defaulting. These cards support *Future Sight's* themes of reaching into the future for options not available in the present. As such, during the set's art commissioning, the cards were known as the "borrowed" spells—instants or sorceries on loan from the future.
 
 Artist Jason Chan was given the assignment of illustrating the blue "borrowed" spell. Here was its art description:
 
@@ -71,4 +71,4 @@ Kaboom! The creative team liked elements of each; they liked the power and drama
 
 The slag islands and rusty sky remind us that this card is not timeshifted—it takes place in present-day, recovering Dominaria. Its mechanic deals with themes of time and the future, but contemporary mages are casting it right now.
 
-Or they will, [starting Saturday](https://web.archive.org/web/20070419000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut)!
+Or they will, [starting Saturday](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet)!

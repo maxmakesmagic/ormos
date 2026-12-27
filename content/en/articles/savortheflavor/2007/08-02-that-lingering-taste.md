@@ -109,7 +109,7 @@ I do think article #1 is a mildly funny read, though it was not meant to be so. 
 
 > *Lots of people will dislike your writing. They are the Spikes. They are pointy, and sharp, and they hurt. Ignore them at all costs. This is not their world. – Pozerking*
 
-### #2 [Snack Time With Vorthos](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc2)
+### #2 [Snack Time With Vorthos](/en/articles/savortheflavor/2005/08-31-snack-time-with-vorthos)
 
 ![](https://i.ormos.uk/b2/87/b287a541199435ad5a910938ab519afe64b429520582ffa1134c7f99bf5e1848.jpg)
 
@@ -123,7 +123,7 @@ It also introduced us to Okra-Twinkie-Tofu, Magic flavor Home Runs, and Sekki, P
 > 
 > *Okra, Twinkie, and Tofu. Excellent. --VeganBard*
 
-### #6 [Honeymoon In Dominaria](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc6)
+### #6 [Honeymoon In Dominaria](/en/articles/savortheflavor/2005/09-28-honeymoon-in-dominaria)
 
 This is a good one to read if you have not done so already (especially with *Time Spiral* block still clicking around.) There has always been a debate, especially in the realm of **Magic** art, about which is better; the old or the new. This article explores the phenomenon of the "rose colored glasses" and how your feelings for certain periods in your history as Magic fan can distort your appreciation for the flavor of the cards of that era. 
 
@@ -131,13 +131,13 @@ This is a good one to read if you have not done so already (especially with *Tim
 
 > *Hello, my name is Inigo Montoya. You killed my father, prepare to die. – HeirTo Pendragon*
 
-### #12 [The House That Lies Built](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc12)
+### #12 [The House That Lies Built](/en/articles/savortheflavor/2005/11-09-the-house-that-lies-built)
 
 I don't know why this is on the list...I don't even remember writing this article. Why do I have a strange tingling sensation in the back of my head?
 
 > *There is no article. Move along. –Circu*
 
-### #22 [RT-3000, The Future of Magic Art](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc22)
+### #22 [RT-3000, The Future of Magic Art](/en/articles/savortheflavor/2006/01-18-rt3000-the-future-of-magic-art)
 
 ![](https://i.ormos.uk/72/90/7290ba3caa36fc975c33ada6bdb7c893cf8adc6dde34345f86e3ef99ad80aaff.jpg)
 
@@ -146,7 +146,7 @@ This article is as pertinent today as it was the day I wrote it, if not even mor
 > *Nice article.*  
 > *The prejudices about digital art are very common, glad someone explained that the artist remains unchanged, whether he/she decides to use traditional media or not. –Blank\_*
 
-### #27 [Wake Up Call](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc27)
+### #27 [Wake Up Call](/en/articles/savortheflavor/2006/02-22-wake-up-call)
 
 If you're a fan of *Ravnica*, its storyline, its guilds, and its city-world theme, this article is right up your alley (cue rimshot.) The article is dominated by a powerful and evocative letter from a citizen of Ravnica. 
 
@@ -154,7 +154,7 @@ There are no important magic issues discussed here, nor are there any historical
 
 > *Wow...I think this might be my favorite Taste the Magic article yet. I was theorizing before about the Nephilim, the Cult of Yore, and what they meant for the story of Ravnica. I just feel like this article has added immensely to the flavor, to the experience, of the block. Awesome! --einhorn*
 
-### #32 [Precious Gold](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc32)
+### #32 [Precious Gold](/en/articles/savortheflavor/2006/03-29-precious-gold)
 
 ![](https://i.ormos.uk/ef/33/ef338f3191e9aa5f24f641860c676ed49a39a2b9857de2b206c171b051d5efe0.jpg)
 
@@ -164,7 +164,7 @@ This article, like Wake Up Call, does not include information of lasting importa
 > *I totally agree. This one has pulled me into being a devout Orzh-er...Taste the Magic follower. :D*  
 > *Great job Matt! I loved it! --Meldethar*
 
-### #34 [Building a Magic Sandwich](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc34)
+### #34 [Building a Magic Sandwich](/en/articles/savortheflavor/2006/04-12-building-a-magic-sandwich)
 
 This is an informative article that really lays out clearly a **Magic** card's path through the creative processes; card concept, art description, sketch, final art, name, and flavor text. 
 
@@ -172,19 +172,19 @@ This is an informative article that really lays out clearly a **Magic** card's p
 > *I'm not much into flavor, but Mr. Cavotta has got me looking a lot closer at cards.*  
 > *Thanks. :) --Algona*
 
-### #37 [Makin' the Law, Makin' the Law](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc37)
+### #37 [Makin' the Law, Makin' the Law](/en/articles/savortheflavor/2006/05-03-makin-the-law-makin-the-law)
 
 It occurs to me now as I pore over all these old articles just how freakin' awesome *Ravnica* was— and I am not talking about the "cards." I am talking about how fertile it was, absolutely burgeoning with story possibilities. This article is a story revolving around the Azorius guild, and has a fun little clincher at the end that tickles me even today.
 
 > *So much yummy flavor! This was a great article. – Midget\_In\_The\_Playground*
 
-### #44 [Don't Chew With Your Mouth Full](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc44)
+### #44 [Don't Chew With Your Mouth Full](/en/articles/savortheflavor/2006/06-21-dont-chew-with-your-mouth-full)
 
 I cringe every time I read this title. It is pure buffoonery. It was meant to say "Don't Chew With Your Mouth Open." Or was it "Don't Speak with Your Mouth Full"? Whatever it was supposed to be, this article is all about how to deal with artists—getting cards signed, contacting them through their websites, meeting them at conventions. With Gen Con on the horizon, this is definitely a good one to read, (or reread.)
 
 > *Certainly a very informative article (if not the best so far) from Matt. :thumbsup: - ahsburn98*
 
-### #86 [Spelling It Out](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc86)
+### #86 [Spelling It Out](/en/articles/savortheflavor/2007/04-19-spelling-it-out)
 
 As the numbers climb higher, I get more apprehensive about putting them on the list, since the odds are good that you've read them pretty recently. But this one deserves mention, because it shines the spotlight on "spells", a concept and a word that has been taken for granted for a long time. It also reinforces the idea that a game of **Magic** is a clash between planeswalking mages.
 
@@ -192,9 +192,9 @@ As the numbers climb higher, I get more apprehensive about putting them on the l
 > 
 > *My inner Vorthos is very happy right now. – virtual xi*
 
-### #91 [**Blood Type V**](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc91)
+### #91 [**Blood Type V**](/en/articles/savortheflavor/2007/05-24-blood-type-v)
 
-![](https://i.ormos.uk/56/26/562604ab9a8d5af103be45b6ce374ae9dfb43abf110a51b0cb99203b19de5f45.jpg)If you are reading these very words, you should read [these very words](https://web.archive.org/web/20070802000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mc91).  
+![](https://i.ormos.uk/56/26/562604ab9a8d5af103be45b6ce374ae9dfb43abf110a51b0cb99203b19de5f45.jpg)If you are reading these very words, you should read [these very words](/en/articles/savortheflavor/2007/05-24-blood-type-v).  
  Yeah, it's an article from just a couple months ago, but it's one that I think is important, and one that really got me fired up while writing it. (I even get fired up when I reread it.)
 
 > *As a dedicated Spike/Vorthos, I was moved to tears. – kilgoretrout103*

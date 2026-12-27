@@ -60,7 +60,7 @@ There's a lot of *Magic* to watch this weekend around the web, so let's dive rig
 
 *Spellslingers* Featuring Luis Scott-Vargas
 
-*Magic*Pro Tour [Hall of Fame](https://web.archive.org/web/20140829000000/http://magic.wizards.com/en/content/luis-scott-vargas) member and [ChannelFireball.com](http://store.channelfireball.com/landing) founder Luis Scott-Vargas *clashes* with professional video gamer and *Spellslingers* host Sean Plott with the *Magic 2015*Clash Packs in this week's episode. The two have played against each other before, back at [Pro Tour *Dragon's Maze*](https://web.archive.org/web/20140829000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdgm13/welcome). Will Sean get the upper hand with the Fury deck, or will Scott-Vargas score the victory with the Fate deck?
+*Magic*Pro Tour [Hall of Fame](https://web.archive.org/web/20140829000000/http://magic.wizards.com/en/content/luis-scott-vargas) member and [ChannelFireball.com](http://store.channelfireball.com/landing) founder Luis Scott-Vargas *clashes* with professional video gamer and *Spellslingers* host Sean Plott with the *Magic 2015*Clash Packs in this week's episode. The two have played against each other before, back at [Pro Tour *Dragon's Maze*](/en/events/2013/ptdgm13/voice-raises-wescoe-above-all-at-pro-tour). Will Sean get the upper hand with the Fury deck, or will Scott-Vargas score the victory with the Fate deck?
 
 You can watch this week's episode of *Spellslingers* below.
 

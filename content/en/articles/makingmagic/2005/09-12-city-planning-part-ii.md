@@ -126,7 +126,7 @@ In the end I believe we had almost twenty criteria to take into account when sel
 
 ### And Now For Something Completely Different
 
-Once we had our four guilds for *Ravnica* it was time to flesh out how each would work. Check out [City Planning, Part III](https://web.archive.org/web/20050912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr194) to see what we did (and, of course, how we did it.)
+Once we had our four guilds for *Ravnica* it was time to flesh out how each would work. Check out [City Planning, Part III](/en/articles/makingmagic/2005/09-19-city-planning-part-iii) to see what we did (and, of course, how we did it.)
 
 For this week I want to flash ahead to the point where design had finished its initial pass on its four guilds and we took the idea to the rest of R&D. Because we divide up the R&D columns into design and development (Aaron's “Latest Develelopments” column on Friday is the development column - see the word “development(s)” – if you were unaware), we often show you the two sides of the department but we don't talk that much about how we interact.
 
@@ -172,7 +172,7 @@ Here's the short version. Whenever there's a buddy movie, there is most often a 
 **Development**: I don't know how you keep talking me into this.  
 **Design jumps; Development reluctantly follows.**
 
-The real story is that Development was reluctant at first but the more Design explained its reasons the more they accepted that the guild system was the right way to go. As these things go, this wasn't one of Design's toughest fights (see “[Split Decisions](https://web.archive.org/web/20050912000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr7)” for an example of a slightly tougher fight).
+The real story is that Development was reluctant at first but the more Design explained its reasons the more they accepted that the guild system was the right way to go. As these things go, this wasn't one of Design's toughest fights (see “[Split Decisions](/en/articles/makingmagic/2002/02-11-split-decisions)” for an example of a slightly tougher fight).
 
 As is almost always the case in design, the “crazy” idea is all about execution. And if you come back next week, I'll explain how we executed the first four guilds in *Ravnica*. I'll even talk about how all four of the new keywords were designed. Oh yeah, and I'll also explain how the hybrid cards ended up in *Ravnica*. But that's next week and this is only Part II, so…
 

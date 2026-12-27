@@ -60,7 +60,7 @@ archive_source:
   sha256: cb0ea1672e3faf48d24e436e1d2e507575fe786521226ce2f17b2c871f519406
 render_recovery: []
 ---
-[Team France vs. Team Iceland (Unified Standard)](https://web.archive.org/web/20130804000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/SFFranceIceland) 
+[Team France vs. Team Iceland (Unified Standard)](/en/events/2013/wmc13/semifinals-taking-on-goliath) 
 
 ## Team France vs. Team Hungary (Unified Standard)
 

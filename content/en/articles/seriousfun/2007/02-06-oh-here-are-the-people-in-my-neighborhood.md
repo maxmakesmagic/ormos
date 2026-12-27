@@ -99,7 +99,7 @@ P*lanar Chaos* is out… And the casual world, as it always is, is abuzz with po
 
 I wish I could tell you. 
 
-![Dichotomancy](https://i.ormos.uk/22/2e/222ee0796522e4be74d92c3c882e1a042eb592febe6914cce3a495c0d5ea3073.jpg) As [I’ve admitted before](https://web.archive.org/web/20070206000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/tf3), I’m not that good at predicting what the good cards are. But I have faith in the collective wisdom of magicthegathering.com’s readers to tell me what they are! And so I issue my second and third reader challenge to you, the people reading this here article, two questions with two tiny prizes at stake: 
+![Dichotomancy](https://i.ormos.uk/22/2e/222ee0796522e4be74d92c3c882e1a042eb592febe6914cce3a495c0d5ea3073.jpg) As [I’ve admitted before](/en/articles/seriousfun/2006/10-10-the-best-multiplayer-card-in-time-spiral), I’m not that good at predicting what the good cards are. But I have faith in the collective wisdom of magicthegathering.com’s readers to tell me what they are! And so I issue my second and third reader challenge to you, the people reading this here article, two questions with two tiny prizes at stake: 
 
 **What is the most powerful multiplayer card in Planar Chaos?**  
 **What is the funnest most fun card in Planar Chaos?** 

@@ -107,11 +107,11 @@ Personally, I'm a bad bluffer, mainly because I'm a bad liar. I either have to b
 
 ### Making Bluffing Cards
 
-Mark Rosewater led you all to believe he was [writing on topic](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr266) this week with his Bunyan-esque tall tales, but I'm going to give you what he said he could not - stories about making cards with bluffing mechanics built in.
+Mark Rosewater led you all to believe he was [writing on topic](/en/articles/makingmagic/2007/02-12-when-the-going-gets-bluff) this week with his Bunyan-esque tall tales, but I'm going to give you what he said he could not - stories about making cards with bluffing mechanics built in.
 
 Let's start with the most obvious one.
 
-From Mark's [When They Were Young](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr35) column (August 2002):
+From Mark's [When They Were Young](/en/articles/makingmagic/2002/08-26-when-they-were-young) column (August 2002):
 
 > *Joy Buzzer*  
 > *![3 generic mana](/assets/mana/colorless3.svg)*  
@@ -175,11 +175,11 @@ Because the face-down Mask creatures are 0/1, have the low end of their mana cos
 
 All morphs start out the same, as 3-mana 2/2s. They all cost different amounts to flip up, and all turn into different things. It is definitely in the opponent's best interest to try to deduce what the morphs are, and therefore in the best interest of the morph player to try to mislead.
 
-When *Onslaught* came out, that scenario worked really well in Limited - check out this great [old article](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/magiconline/articleps101602) by our own Paul Sottosanti on bluffing and morph in *Onslaught* Limited. In Constructed play, however, too few of the morph creatures were actually good enough to see play in an age of [Lightning Rift](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), super-fast Goblin decks, and [Smother](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother). If a white deck played a guy face down, it was almost certainly an [Exalted Angel](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). If a red deck did, it was [Blistering Firecat](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat). That was about it.
+When *Onslaught* came out, that scenario worked really well in Limited - check out this great [old article](/en/articles/magiconline/2002/10-16-pop-goes-the-brackus) by our own Paul Sottosanti on bluffing and morph in *Onslaught* Limited. In Constructed play, however, too few of the morph creatures were actually good enough to see play in an age of [Lightning Rift](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift), super-fast Goblin decks, and [Smother](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smother). If a white deck played a guy face down, it was almost certainly an [Exalted Angel](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exalted+Angel). If a red deck did, it was [Blistering Firecat](https://web.archive.org/web/20070216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blistering+Firecat). That was about it.
 
 With *Time Spiral*, we put most of the morph creatures in a single color - blue - and made several of them good enough to see tournament play. The result is a morph deck - some call it "Pickles" - that actually plays a wide enough variety of morph creatures for guessing and bluffing to factor into games.
 
-For additional reading, check out Mark's article [Wait, There's Morph](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr37) (September 2002) about the evolution of the morph mechanic as it appeared in *Onslaught*.
+For additional reading, check out Mark's article [Wait, There's Morph](/en/articles/makingmagic/2002/09-09-wait-theres-morph) (September 2002) about the evolution of the morph mechanic as it appeared in *Onslaught*.
 
 ### Are There More?
 
@@ -197,7 +197,7 @@ The site should come back up soon after that, but the message boards may remain 
 
 ### Poll Madness
 
-Between this column and Paul Sottosanti's feature article [The Color Purple](https://web.archive.org/web/20070216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/386), there are a whopping five outstanding polls to be addressed. Here we go.
+Between this column and Paul Sottosanti's feature article [The Color Purple](/en/articles/feature/2007/01-29-the-color-purple), there are a whopping five outstanding polls to be addressed. Here we go.
 
 First, Paul asked in his feature if a sixth color should be added to the game.
 

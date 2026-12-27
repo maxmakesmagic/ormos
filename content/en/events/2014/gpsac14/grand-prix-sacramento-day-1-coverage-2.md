@@ -118,7 +118,7 @@ D ay 1 of Grand Prix Sacramento is in the books. 1855 players came to the River 
 
 *   *by Event Coverage Staff*
 
-    [Day 2 Blog](https://web.archive.org/web/20140118000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpsac14/day2)
+    [Day 2 Blog](/en/events/2014/gpsac14/grand-prix-sacramento-day-2-coverage-2)
 *   *by Event Coverage Staff*
 
     [Info](https://web.archive.org/web/20140118000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/grandprix/sacramento14): Fact Sheet

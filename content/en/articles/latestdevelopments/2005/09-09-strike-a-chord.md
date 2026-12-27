@@ -97,7 +97,7 @@ Rosewater already went over the phat squad of MC's we had spittin' lyrics on thi
 
 ![](https://i.ormos.uk/93/ca/93ca0da23fd3092bb699dfe770f311843430a3b4645df1519cedab0689486199.jpg)
 
-**Randy Buehler** – Randy was on the team for only a few short weeks, but had to bail suddenly to go work on secret projects that Alan Comer [can't tell you about](https://web.archive.org/web/20050909000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bs24). That said, there is at least one card in the set that costs ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) instead of ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) thanks to Randy's keen eye and tireless dedication to the game.
+**Randy Buehler** – Randy was on the team for only a few short weeks, but had to bail suddenly to go work on secret projects that Alan Comer [can't tell you about](/en/articles/intotheaether/2005/09-01-big-news-from-alan-comer). That said, there is at least one card in the set that costs ![1 generic mana](/assets/mana/colorless1.svg)![Green mana](/assets/mana/green.svg) instead of ![2 generic mana](/assets/mana/colorless2.svg)![Green mana](/assets/mana/green.svg) thanks to Randy's keen eye and tireless dedication to the game.
 
 ![](https://i.ormos.uk/cf/fc/cffc978c87467f2b6011c815a1631e17acfe68a38454feebc3808c035c754300.jpg)
 

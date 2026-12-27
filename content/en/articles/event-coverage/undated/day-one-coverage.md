@@ -88,7 +88,7 @@ Tune in Saturday for three more rounds of Booster Draft and four rounds of Stand
 
     *by Blake Rasmussen*
 
-*   [Feature](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/photoessay): Day One Photo Essay
+*   [Feature](/en/events/2008/usnat08/feature-day-one-photo-essay): Day One Photo Essay
 
     *by Bill Stark and Craig Gibson*
 
@@ -102,7 +102,7 @@ Tune in Saturday for three more rounds of Booster Draft and four rounds of Stand
 
     *by Blake Rasmussen*
 
-*   [Feature](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/teamdrafting): Team Drafting
+*   [Feature](/en/events/2008/usnat08/feature-team-drafting): Team Drafting
 
     *by Brian David-Marshall*
 
@@ -115,11 +115,11 @@ Tune in Saturday for three more rounds of Booster Draft and four rounds of Stand
 
     *by Brian David-Marshall*
 
-*   [Feature](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/metagame): Standard Metagame Breakdown
+*   [Feature](/en/events/2008/usnat08/feature-standard-metagame-breakdown): Standard Metagame Breakdown
 
     *by Paul Jordan and Tom Martell*
 
-*   [Info](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/pod4): Draft Pod 1
+*   [Info](/en/events/2008/usnat08/draft-pod-1): Draft Pod 1
 
     *by Event Coverage Staff*
 
@@ -132,25 +132,25 @@ Tune in Saturday for three more rounds of Booster Draft and four rounds of Stand
 
     *by Marc Calderaro*
 
-*   [Round 2](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/wearred): When Faeries Wear Red
+*   [Round 2](/en/events/2008/usnat08/round-2-when-faeries-wear-red): When Faeries Wear Red
     *Chris McDaniel vs. Luis Scott-Vargas*
 
     *by Blake Rasmussen*
 
-*   [Round 1](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/niceread): Nice Read
+*   [Round 1](/en/events/2008/usnat08/round-1-nice-read): Nice Read
     *David Williams vs. Brandon Scheel*
 
     *by Nate Price*
 
-*   [Feature](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/greetingwpn): Greeting the Wizards Play Network
+*   [Feature](/en/events/2008/usnat08/feature-greeting-the-wizards-play-network): Greeting the Wizards Play Network
 
     *by Bill Stark*
 
-*   [Column](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd343): Feeling the Grind
+*   [Column](/en/articles/theweekthatwas/2008/08-01-feeling-the-grind): Feeling the Grind
 
     *by Brian David-Marshall*
 
-*   [Info](https://web.archive.org/web/19691231000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/usnat08/round2players): Player List
+*   [Info](/en/events/2008/usnat08/active-players-round-2): Player List
 
     *by Event Coverage Staff*
 

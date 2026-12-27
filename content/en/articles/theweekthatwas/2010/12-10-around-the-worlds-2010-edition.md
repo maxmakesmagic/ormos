@@ -83,7 +83,7 @@ render_recovery:
 ---
 Worlds is always an odd event for me when it comes to deadline time for my column since by the time [The Week That Was](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/Magazine/Archive.aspx?tag=The%20Week%20That%20Wasamp;description=The%20Week%20That%20Was) rolls around it is still the week that is with between one and two days of World Championship **Magic** in the books. Fortunately, I have access to Pro Tour photographer extraordinaire Craig Gibson to help me out with a look around the hall at the pieces that assemble into **Magic**'s four finest days of the year. 
 
-This year's event is taking place in Chiba, Japan and if you haven't already been checking out the coverage I urge you to do so now by going [here](https://web.archive.org/web/20101210000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome). Most of the coverage team arrived a few days early to get used to the time difference and to take advantage of a trip to Japan. More than a few hours were spent at the local arcade trying to figure out how to play the games. Here we see Ray Walkinshaw and Tim Willoughby trying to decipher the rules to playing this maze of lights.
+This year's event is taking place in Chiba, Japan and if you haven't already been checking out the coverage I urge you to do so now by going [here](/en/events/2010/worlds10/theres-no-jace-like-guillaume). Most of the coverage team arrived a few days early to get used to the time difference and to take advantage of a trip to Japan. More than a few hours were spent at the local arcade trying to figure out how to play the games. Here we see Ray Walkinshaw and Tim Willoughby trying to decipher the rules to playing this maze of lights.
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120710_1940.jpg)  
 
@@ -175,7 +175,7 @@ Dave Williams was also playing the deck built by the [Top Decks](https://web.arc
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2397.jpg)  
 
-Fresh off of winning a [Grand Prix](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpnas10/welcome) and the StarCityGames.com [Invitational](http://www.starcitygames.com/magic/standard/20643_Live_Coverage_of_StarCityGamescom_Open_Series_Richmond_featuring_the_Invitational.html) Gerry Thompson was looking to keep his winning ways going in Japan. A Top 32 finish would level him up for next season. He played an almost identical [Valakut](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) list to the one he used to win the Invitational.
+Fresh off of winning a [Grand Prix](/en/events/2010/gpnas10/xmas-comes-early-for-gerry-t) and the StarCityGames.com [Invitational](http://www.starcitygames.com/magic/standard/20643_Live_Coverage_of_StarCityGamescom_Open_Series_Richmond_featuring_the_Invitational.html) Gerry Thompson was looking to keep his winning ways going in Japan. A Top 32 finish would level him up for next season. He played an almost identical [Valakut](https://web.archive.org/web/20101210000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Valakut) list to the one he used to win the Invitational.
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2385.jpg)  
 
@@ -224,7 +224,7 @@ Judges work hard and as a result they often get special foil versions of cards n
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2150.jpg)  
 
-Make sure you check out the [coverage](https://web.archive.org/web/20101210000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/worlds10/welcome)—and come back on Sunday for the live webcast with me and Rich Hagon—I am going to head back outside to where the action is and watch some people play **Magic**!
+Make sure you check out the [coverage](/en/events/2010/worlds10/theres-no-jace-like-guillaume)—and come back on Sunday for the live webcast with me and Rich Hagon—I am going to head back outside to where the action is and watch some people play **Magic**!
 
 ![](http://media.wizards.com/images/magic/daily/twtw/twtw120_120810_2452.jpg)  
 [![](https://i.ormos.uk/dc/39/dc39afeabc28b152a526366f47969bb843563d6e998582b78c7836faa9b4bcb4.jpg)](https://web.archive.org/web/20101210000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/worlds)

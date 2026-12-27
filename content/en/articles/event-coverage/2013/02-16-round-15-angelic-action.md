@@ -51,11 +51,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[Pat Cox (Jund Midrange) vs. Yuuya Watanabe (UWR Gideon)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm14)
+[Pat Cox (Jund Midrange) vs. Yuuya Watanabe (UWR Gideon)](/en/events/2013/ptgtc13/round-14-no-return-on-investment)
 
 ## Melissa DeTora (Wolf Run Bant) vs. Dave Shiels (UWR Flash)
 
-[Stephan Mann (Jund Midrange) vs. Shahar Shenhar (Gruul Aggro)](https://web.archive.org/web/20130216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptgtc13/fm16)
+[Stephan Mann (Jund Midrange) vs. Shahar Shenhar (Gruul Aggro)](/en/events/2013/ptgtc13/round-16-grueling-odds)
 
 "This could easily be a PTQ." - Dave Shiels
 

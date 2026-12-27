@@ -85,7 +85,7 @@ render_recovery: []
 
 ![](https://i.ormos.uk/d1/65/d1655e1a1933e89e578883ce4041606f9e7e79ab7fce3f52fa85670ab41442a1.jpg)
 
-You'll get your first crack at *Future Sight* at the [prerelease events](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut), April 21-22.
+You'll get your first crack at *Future Sight* at the [prerelease events](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet), April 21-22.
 
 ![](https://i.ormos.uk/56/e4/56e4f4ad3a88626b0fcc5b6ddf3924e1b8e31de930a754bff1316997b6646c7d.jpg)
 
@@ -93,6 +93,6 @@ For now, we thought you'd enjoy seeing those preconstructed little bundles of jo
 
 ![](https://i.ormos.uk/5f/eb/5feb87117ad1e65da9a553178b04f5d9d777b332a40f31d8edafe29c16db4284.jpg)
 
-Did we mention the [prerelease events](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut) occur April 21-22? Well, did you mark it on your PDA? Oh, you carved it into the flesh of your arm instead? Good enough. Get a bandage to protect that date while the scar forms. We don't want you to bleed on the prerelease card.
+Did we mention the [prerelease events](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet) occur April 21-22? Well, did you mark it on your PDA? Oh, you carved it into the flesh of your arm instead? Good enough. Get a bandage to protect that date while the scar forms. We don't want you to bleed on the prerelease card.
 
-[![](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](https://web.archive.org/web/20070402000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases-fut)
+[![](https://i.ormos.uk/b0/56/b056ef46c81bfc2ee4727187659dfb6050fe610330b83ec8f9f66cbdb9afd676.jpg)](/en/events/2007/prereleases-fut/future-sight-worldwide-prerelease-fact-sheet)

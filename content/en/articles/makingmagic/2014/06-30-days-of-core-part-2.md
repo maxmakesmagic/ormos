@@ -198,7 +198,7 @@ If you are a die-hard collector or just a completest who really wants these fift
 
 **Tweaked Card Frame**
 
-I'm not sure if this counts as a design thing, but it's a big enough element of *Magic 2015* that I feel obliged to mention it. For numerous logistical reasons, we needed to make some changes to the *Magic* card frame and *Magic 2015* ended up being the set to [premiere the new card faces](https://web.archive.org/web/20140630000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/feature/281). The biggest practical element of this change is that all the necessary collection information about a card is now neatly combined at the bottom of the card.
+I'm not sure if this counts as a design thing, but it's a big enough element of *Magic 2015* that I feel obliged to mention it. For numerous logistical reasons, we needed to make some changes to the *Magic* card frame and *Magic 2015* ended up being the set to [premiere the new card faces](/en/articles/makingmagic/2014/01-06-from-the-directors-chair-2013). The biggest practical element of this change is that all the necessary collection information about a card is now neatly combined at the bottom of the card.
 
 **Pro Tour**
 

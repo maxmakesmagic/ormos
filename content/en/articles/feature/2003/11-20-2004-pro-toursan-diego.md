@@ -77,7 +77,7 @@ render_recovery:
 ---
 Come join Wizards of the Coast for our next Pro Tour stop in San Diego. This information will help you to prepare now to attend in May. Pro Tour-San Diego will be held May 14-May 16, 2004 at the San Diego Convention Center.
 
-*   [Where and How to Qualify](https://web.archive.org/web/20031120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/qualifiers)
+*   [Where and How to Qualify](/en/events/2003/sd04/2004-pro-toursan-diego-qualifiers-5)
 *   [Tournament Site](#location)
 *   [Hotel Accomodations](#hotels)
 *   [Player Contact](#contact)
@@ -241,7 +241,7 @@ Note: The seats at the front of every bus are priority seating for seniors and d
 
 ### Artists
 
-[Tom Baxa](https://web.archive.org/web/20031120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/artist1) and [Sam Wood](https://web.archive.org/web/20031120000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/sd04/artist2).
+[Tom Baxa](/en/events/2003/sd04/pro-tour-san-diego-artist-tom-baxa) and [Sam Wood](/en/events/2003/sd04/pro-tour-san-diego-artist-sam-wood).
 
 ### Side Events
 

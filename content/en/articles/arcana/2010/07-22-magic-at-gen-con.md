@@ -77,7 +77,7 @@ With a plethora of cool foil promo cards, a photo scavenger hunt, limited advanc
 
 ### Magic Highlights
 
-*   [**Magic Online** Live](https://web.archive.org/web/20100722000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/other/012510) event leading to **Worlds** in Chiba
+*   [**Magic Online** Live](/en/articles/magiconline/2010/01-25-2010-magic-online-live-series) event leading to **Worlds** in Chiba
 *   [Vintage Championship](https://web.archive.org/web/20100722000000/http://archive.wizards.com/Magic/tcg/events.aspx?x=events/magic/vintagechamps): Friday, 10 a.m.
 *   [Legacy Championship](https://web.archive.org/web/20100722000000/http://archive.wizards.com/Magic/TCG/Events.aspx?x=events/magic/legacychamps): Saturday, 10 a.m.
 *   *Zendikar* Block Championship: Thursday, 5 p.m.

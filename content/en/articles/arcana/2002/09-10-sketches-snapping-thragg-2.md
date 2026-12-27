@@ -61,7 +61,7 @@ archive_source:
   sha256: 62a2871eba126d672adb949e0e151f50c04b4d1311ec82a535ae41bbedddcc11
 render_recovery: []
 ---
-With a whole new 350-card set to look at, we're quickly turning "Sketches" sites to *Onslaught*. The first installment will cover the card Mark debuted [yesterday](https://web.archive.org/web/20020910000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/mr37), [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Thragg) by Iain McCaig.
+With a whole new 350-card set to look at, we're quickly turning "Sketches" sites to *Onslaught*. The first installment will cover the card Mark debuted [yesterday](/en/articles/makingmagic/2002/09-09-wait-theres-morph), [Snapping Thragg](https://web.archive.org/web/20020910000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Thragg) by Iain McCaig.
 
 ### 1\. Art Description
 

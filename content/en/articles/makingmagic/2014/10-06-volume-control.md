@@ -112,7 +112,7 @@ So you have the mechanic or theme you like and it's time to figure out how much 
 
 **#1—Does this mechanic or theme have a required limit?**
 
-What I mean by this is the following: is there a certain number of cards the set must have in order for this mechanic or theme to work? If you have a card with this mechanic on it, do you need to have any other cards in your deck? With something like a tribal theme, the answer is *yes* because you're going to need to have enough of that tribe. But with a mechanic like kicker, you don't. One kicker card can easily go into your deck without requiring any other specific card. For longtime readers, this is getting into the areas that I labeled linear and modular. ([Read here if those terms don't mean anything to you.](https://web.archive.org/web/20141006000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtgcom/daily/mr92))
+What I mean by this is the following: is there a certain number of cards the set must have in order for this mechanic or theme to work? If you have a card with this mechanic on it, do you need to have any other cards in your deck? With something like a tribal theme, the answer is *yes* because you're going to need to have enough of that tribe. But with a mechanic like kicker, you don't. One kicker card can easily go into your deck without requiring any other specific card. For longtime readers, this is getting into the areas that I labeled linear and modular. ([Read here if those terms don't mean anything to you.](/en/articles/makingmagic/2003/10-06-come-together))
 
 **#2—If the answer is *yes*, how many cards does it need?**
 
@@ -150,7 +150,7 @@ This is important, because part of making a fun set is carving out different pla
 
 **#4—What rarity do you want your mechanic to be in?**
 
-A number of years back, I used to run a weekly *Magic* design seminar in R&D where I would talk about various topics. My first seminar was about looking at the nuts and bolts of how a trading card game is put together, where I examined the basic building blocks of a TCG. I later turned this talk into an article (["*Magic* Design Seminar: Looking Within"](https://web.archive.org/web/20141006000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/28)). In it, I explain some of the fundamental truths about TCG design. One of them is about the role of rarity in the game
+A number of years back, I used to run a weekly *Magic* design seminar in R&D where I would talk about various topics. My first seminar was about looking at the nuts and bolts of how a trading card game is put together, where I examined the basic building blocks of a TCG. I later turned this talk into an article (["*Magic* Design Seminar: Looking Within"](/en/articles/makingmagic/2009/03-02-magic-design-seminar-looking-within)). In it, I explain some of the fundamental truths about TCG design. One of them is about the role of rarity in the game
 
 ![](http://media.wizards.com/images/magic/daily/mm/2014/rarities_mm20141006.jpg)
 
@@ -170,7 +170,7 @@ Finally, let's say you decide to have one mythic rare with your mechanic. This w
 
 Basically, rarity is key when setting as-fan, because the more of the subset of cards you have at common, the higher the as-fan. By carefully picking where you stick your mechanics, you can exactly adjust your as-fan. This is something R&D does with every set. We figure out the components that matter and then place them accordingly.
 
-Now let's talk New World Order, as we've come to the part of the article where it becomes important. New World Order limits the amount of complexity at common, to help keep the game in check for new players learning how to play. (There's a lot more nuance to it than my quick explanation, so if you've never heard of New World Order before, you can read [the full article I wrote about it here](https://web.archive.org/web/20141006000000/http://archive.wizards.com/Magic/magazine/article.aspx?x=mtg/daily/mm/172).)
+Now let's talk New World Order, as we've come to the part of the article where it becomes important. New World Order limits the amount of complexity at common, to help keep the game in check for new players learning how to play. (There's a lot more nuance to it than my quick explanation, so if you've never heard of New World Order before, you can read [the full article I wrote about it here](/en/articles/makingmagic/2011/12-05-new-world-order).)
 
 New World Order is important as it dictates what kind of mechanics can be done at common. This becomes important for volume because if you need to get to a certain level, it's hard to do it without having some common cards. The end result is that sometimes you come up with a mechanic that requires a volume all but impossible to achieve without breaking New World Order.
 

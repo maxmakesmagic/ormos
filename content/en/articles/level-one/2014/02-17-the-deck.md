@@ -117,9 +117,9 @@ Welcome back to Level One!
 
 Over the past couple of weeks we have started to put together some of the basic principles that successful competitive Magic players use to plan for, and achieve, better results. To review, some of those are:
 
-*   [Strategy](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/284)—Specifically the notion of stringing our actions in a specific *order* to achieve particular (and predictable) results.
-*   [Strategies](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/285)—Including the idea that what you *really* want to do is successfully end a game of Magic before your opponent does.
-*   [Card Advantage](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/286)—One of the most important, fundamental, and foundational concepts in Magic: The Gathering... how more cards (however you obtain them) lead to more options and a greater likelihood of prevailing over your opponents.
+*   [Strategy](/en/articles/level-one/2014/01-27-strategy)—Specifically the notion of stringing our actions in a specific *order* to achieve particular (and predictable) results.
+*   [Strategies](/en/articles/uncategorised/2014/02-03-strategies)—Including the idea that what you *really* want to do is successfully end a game of Magic before your opponent does.
+*   [Card Advantage](/en/articles/makingmagic/2014/02-10-card-advantage)—One of the most important, fundamental, and foundational concepts in Magic: The Gathering... how more cards (however you obtain them) lead to more options and a greater likelihood of prevailing over your opponents.
 
 This week, we will put together those three lessons to look at one of Magic's most important historical decks, which gave rise to a huge school of thinking, and ultimately somewhere between a third and a half of every major victory in the history of the game.
 
@@ -267,7 +267,7 @@ Given the speed of such a potentially simple collection of cards, how can we rec
 
 <table><tbody><tr><td>&#10;			<div>&#10;			<div><a> <img alt="Goblin Guide" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Goblin%20Guide&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;			<td>&#10;			<div>&#10;			<div><a> <img alt="Lightning Bolt" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;type=card&amp;name=Lightning%20Bolt&amp;options="></a></div>&#10;			</div>&#10;			</td>&#10;		</tr></tbody></table>
 
-The guideline I talked about in "[Strategies](https://web.archive.org/web/20140217000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/lo/285)" isn't *expressly* to win as fast as possible; rather, to win faster than the opponent. If an opponent's deck is full of clunky cards that cost four or more mana, a turn-three kill with [Goblin Guide](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s is going to put away that opponent before he or she can even cast anything interesting.
+The guideline I talked about in "[Strategies](/en/articles/uncategorised/2014/02-03-strategies)" isn't *expressly* to win as fast as possible; rather, to win faster than the opponent. If an opponent's deck is full of clunky cards that cost four or more mana, a turn-three kill with [Goblin Guide](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Guide)s is going to put away that opponent before he or she can even cast anything interesting.
 
 So, one way to successfully conclude a game before the opponent does is definitely to blaze to that 20th life point very quickly (say on turn three), cutting off turns with every [Lightning Bolt](https://web.archive.org/web/20140217000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). Brian's was to elongate the game until it is out of the opponent's reach.
 
@@ -283,7 +283,7 @@ Not only are you making it difficult for a fast Red Deck opponent to kill you (g
 
 While 2014 eyes might look at Weissman's particular collection of cards as clunky or antiquated, his principles of elongating a game, defending himself from creatures, and taking advantage of card advantage have guided top mages for nearly twenty years.
 
-Just a couple of weeks ago, former Rookie of the Year Alexander Hayne put away a [Grand Prix](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpvan14/welcome) with his WU Control deck... essentially the 2014 inheritor to Brian Weissman's legacy:
+Just a couple of weeks ago, former Rookie of the Year Alexander Hayne put away a [Grand Prix](/en/events/2014/gpvan14/hayne-wins-third-gp-in-six-months) with his WU Control deck... essentially the 2014 inheritor to Brian Weissman's legacy:
 
 <section class="archive-deck" data-deck id="_alexander_hayne__azorius_control">
 <h2>(18) Alexander Hayne – Azorius Control</h2>
@@ -390,6 +390,6 @@ Mike
 
 Further Reading:
 
-*   "[Taking Card Advantage](https://web.archive.org/web/20140217000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/60)" by Brian Weissman
+*   "[Taking Card Advantage](/en/articles/feature/2009/10-12-forgotten-lore-taking-card-advantage)" by Brian Weissman
 *   "[The Deck: Histories and Concepts](http://classicdojo.org/history/thedeck1.html)," edited by Frank S. Kusumoto
 *   "[Rob Hahn's Schools of Magic](http://classicdojo.org/school/schooldex.html)" by Rob Hahn

@@ -75,7 +75,7 @@ render_recovery: []
 **A:** From **Randy Buehler**, Director of **Magic** R&D:  
  The [Reserved List](https://web.archive.org/web/20030106000000/http://archive.wizards.com/default.asp?x=magic/products/ReprintPolicy) was changed before [Clone](https://web.archive.org/web/20030106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) was reprinted in *Onslaught*... in fact, one of our motivations for asking and then changing the list was that we suspected the public wanted us to reprint [Clone](https://web.archive.org/web/20030106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone) and we didn't think there would be negative consequences. When revising the list, we noticed that [Feroz's Ban](https://web.archive.org/web/20030106000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feroz%27s+Ban) has mistakenly been included on the List after it had already been reprinted so we fixed that error. We anticipate no further changes to the Reserved List in the future.
 
-If you want more information, read my two articles on the subject: [here](https://web.archive.org/web/20030106000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb9) and [here](https://web.archive.org/web/20030106000000/http://archive.wizards.com/default.asp?x=mtgcom/daily/rb29).
+If you want more information, read my two articles on the subject: [here](/en/articles/latestdevelopments/2002/03-01-reexamining-reprints) and [here](/en/articles/latestdevelopments/2002/07-19-the-new-reprint-policy).
 
   
 

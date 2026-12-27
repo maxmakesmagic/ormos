@@ -60,11 +60,11 @@ archive_source:
   sha256: f8d03e9d6aeb82e9ced6e82a361ae5803991a1998c0ea0cdc84bdd6be85e0696
 render_recovery: []
 ---
-[Reid Duke (Hexproof) vs. Ben Stark (Blue-White-Red Control)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm12)
+[Reid Duke (Hexproof) vs. Ben Stark (Blue-White-Red Control)](/en/events/2013/wc13/round-12-no-pressure)
 
 ## Shahar Shenhar (UWR Flash) vs. Ben Stark (UWR Flash)
 
-[Reid Duke (Hexproof) vs. Josh Utter-Leyton (Redless Jund)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/sf2)
+[Reid Duke (Hexproof) vs. Josh Utter-Leyton (Redless Jund)](/en/events/2013/wc13/semifinals-daybreak-dreams)
 
 * * *
 

@@ -57,7 +57,7 @@ Angel may be the most popular and most iconic white creature type. We've receive
 
 Angel art is *tall*.
 
-Of course, the color white is the champion of all that is just and righteous, and so the natural mode of illustrating an angelic white paragon of these virtues is with a lot of verticality. Unfortunately, while the art box of **Magic** cards has grown in size with the recent [change in card face](https://web.archive.org/web/20040226000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/121), it's still a mostly *horizontal* rectangle. What's an art director to do?
+Of course, the color white is the champion of all that is just and righteous, and so the natural mode of illustrating an angelic white paragon of these virtues is with a lot of verticality. Unfortunately, while the art box of **Magic** cards has grown in size with the recent [change in card face](/en/articles/feature/2003/01-20-card-face-redesign-faq), it's still a mostly *horizontal* rectangle. What's an art director to do?
 
 Not much to do but crop, and frown.
 

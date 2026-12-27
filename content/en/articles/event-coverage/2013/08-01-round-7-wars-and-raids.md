@@ -44,11 +44,11 @@ archive_source:
   sha256: 303dc9c859ffca774891a0190a88428a02cb4cf17066a4cc9e2e9e5e27c513af
 render_recovery: []
 ---
-[Shahar Shenhar (Blue-White-Red Flash) vs. Yuuya Watanabe (Blue-White-Red Flash)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm6) 
+[Shahar Shenhar (Blue-White-Red Flash) vs. Yuuya Watanabe (Blue-White-Red Flash)](/en/events/2013/wc13/round-6-anything-but-a-flash) 
 
 ## Willy Edel vs. Ben Stark (Draft)
 
-[Reid Duke vs. Shahar Shenhar (Draft)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm8)
+[Reid Duke vs. Shahar Shenhar (Draft)](/en/events/2013/wc13/round-8-put-up-your-dukes)
 
 * * *
 

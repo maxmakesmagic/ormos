@@ -126,7 +126,7 @@ Brandon makes a handful of solid suggestions for finding cool cards to go in you
 
 This is a great option normally, but in this case, if you do that, then you are likely to just end up with the deck Nekusar, the Mindrazer is already in. You can pick that up at your local game store in just a few short days.
 
-[![](https://i.ormos.uk/5f/62/5f629df103383e3efa0c548fdb0b72172a415f3cea7cf11ef00e05d07ab147c3.jpg)](https://web.archive.org/web/20131028000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/269c)
+[![](https://i.ormos.uk/5f/62/5f629df103383e3efa0c548fdb0b72172a415f3cea7cf11ef00e05d07ab147c3.jpg)](/en/articles/feature/2013/10-18-all-five-commander-decklists)
 
 **Consider blocks with relevant traits.**
 

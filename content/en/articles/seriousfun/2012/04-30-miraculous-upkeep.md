@@ -73,7 +73,7 @@ Like every **Magic** player ever, I think I'm pretty clever and intelligent. Whe
 
 [Cloudshift](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudshift) | Art by [Howard Lyon](https://web.archive.org/web/20120430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?output=spoiler%1Aamp;method=visual%1Aamp;action=advanced%1Aamp;artist=+[%22Howard+Lyon%22])
 
-I've spoken to [my Cube](https://web.archive.org/web/20120430000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/188) and [Commander decks](https://web.archive.org/web/20120430000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/185) regularly, but I had a startling realization: my sixty-card habit has been neglected.
+I've spoken to [my Cube](/en/articles/seriousfun/2012/03-27-a-common-draft) and [Commander decks](/en/articles/seriousfun/2012/03-06-the-fated-encounter) regularly, but I had a startling realization: my sixty-card habit has been neglected.
 
 Hubris aside, it's really readers (yes, like you!) who help shape where my keyboard wanders every week. And as much as I could drone on about the "Greatest Limited Format Ever®" or "Ye Olde Elder Dragon Highlander," I know many of you enjoy the more usual flavors of **Magic**.
 
@@ -136,7 +136,7 @@ It's no secret I'm a fan of creatures with the [Ally subtype](https://web.archiv
 
   
 
-If that looks familiar it's because it should. I've tinkered around with this deck for several years now since I'm a bit nostalgic about it. If you're a long-time reader of Serious Fun you'll note that it's, essentially, [the very first deck I wrote about in my very first article](https://web.archive.org/web/20120430000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/sf/63) here.
+If that looks familiar it's because it should. I've tinkered around with this deck for several years now since I'm a bit nostalgic about it. If you're a long-time reader of Serious Fun you'll note that it's, essentially, [the very first deck I wrote about in my very first article](/en/articles/seriousfun/2009/11-03-the-a-in-teamwork) here.
 
 Old habits die hard.
 

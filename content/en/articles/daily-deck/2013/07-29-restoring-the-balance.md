@@ -67,7 +67,7 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-I haven't seen a [Restore Balance](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) cast since the last time I was in Amsterdam, at the [Pro Tour in 2010](https://web.archive.org/web/20130729000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptams10/welcome). It's not the most common spell to cascade into (it is rare, after all), but the effect it has is undeniably powerful. 
+I haven't seen a [Restore Balance](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance) cast since the last time I was in Amsterdam, at the [Pro Tour in 2010](/en/events/2010/ptams10/rietzl-sweeps-to-victory-in-amsterdam). It's not the most common spell to cascade into (it is rare, after all), but the effect it has is undeniably powerful. 
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restore+Balance)](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Restore+Balance)
 

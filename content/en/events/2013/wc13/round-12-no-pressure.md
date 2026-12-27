@@ -60,11 +60,11 @@ archive_source:
   sha256: 7f79f9cd6b899b426de649d12b093547a885234557d99349daa3b176dae9ce5a
 render_recovery: []
 ---
-[Josh Utter-Leyton (Rock) vs. Craig Wescoe (Black-White Tokens)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm11) 
+[Josh Utter-Leyton (Rock) vs. Craig Wescoe (Black-White Tokens)](/en/events/2013/wc13/round-11-good-ol-rock) 
 
 ## Reid Duke (Hexproof) vs. Ben Stark (Blue-White-Red Control)
 
-[Shahar Shenhar (UWR Flash) vs. Ben Stark (UWR Flash)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/sf1)
+[Shahar Shenhar (UWR Flash) vs. Ben Stark (UWR Flash)](/en/events/2013/wc13/semifinals-flashes-of-lightning)
 
 * * *
 

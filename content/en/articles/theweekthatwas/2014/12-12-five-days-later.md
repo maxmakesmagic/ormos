@@ -71,7 +71,7 @@ There was no result from the Top 4 of the [World Championship](/en/events/2014/l
 
 *Patrick Chapin*
 
-Chapin dispatched [Pro Tour *Theros*](https://web.archive.org/web/20141212000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/ptths13/welcome) Top 8 competitor Kentaro Yamamoto in three quick games and found himself three more wins away from fulfilling his two-decades old dream of becoming the World Champion. From the other bracket, of two past winners of the tournament, it was reigning World Champion Shahar Shenhar—barely older than Chapin's dream of winning the title—who triumphed over Yuuya Watanabe to face the Hall of Famer in the finals.
+Chapin dispatched [Pro Tour *Theros*](/en/events/2013/ptths13/dezani-proclaims-allez-les-bleus-at-pro-tour) Top 8 competitor Kentaro Yamamoto in three quick games and found himself three more wins away from fulfilling his two-decades old dream of becoming the World Champion. From the other bracket, of two past winners of the tournament, it was reigning World Champion Shahar Shenhar—barely older than Chapin's dream of winning the title—who triumphed over Yuuya Watanabe to face the Hall of Famer in the finals.
 
 ![](http://media.wizards.com/2014/images/daily/twtw20141212_watanabe.jpg)
 

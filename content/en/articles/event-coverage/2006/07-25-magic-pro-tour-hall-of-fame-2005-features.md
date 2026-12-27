@@ -46,20 +46,20 @@ render_recovery: []
 ---
 ![Magic Pro Tour Hall of Fame](https://i.ormos.uk/00/1f/001f40b2b7f920761f79e5da81f2daf4a7b30c397764152467a90768f6716cbe.jpg)
 
-*   [Feature: The Magic Pro Tour Hall of Fame](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/268)
-*   [Brian David-Marshall: The Week That Was Abuzz](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd179)
-*   [Brian David-Marshall: Flummoxed by Fame](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd180)
-*   [Mark Rosewater: Decking the Hall](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr181)
-*   [Aaron Forsythe: Five Votes; Four Were Easy](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/af72)
-*   [Mark Rosewater: It's a Long Story](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr182a)
-*   [Feature: The First Class](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/276)
-*   [Brian David-Marshall: The Players Have Spoken](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/bd192)
-*   [Photo Gallery of First Five Inductees](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/276a)
-*   [Worlds 2005: Hall of Fame Induction Ceremony](https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/worlds05/hoffeat)
+*   [Feature: The Magic Pro Tour Hall of Fame](/en/articles/feature/2005/06-06-the-magic-pro-tour-hall-of-fame)
+*   [Brian David-Marshall: The Week That Was Abuzz](/en/articles/theweekthatwas/2005/06-10-the-week-that-was-abuzz)
+*   [Brian David-Marshall: Flummoxed by Fame](/en/articles/theweekthatwas/2005/06-17-flummoxed-by-fame)
+*   [Mark Rosewater: Decking the Hall](/en/articles/makingmagic/2005/06-20-decking-the-hall)
+*   [Aaron Forsythe: Five Votes; Four Were Easy](/en/articles/latestdevelopments/2005/06-24-five-votes-four-were-easy)
+*   [Mark Rosewater: It's a Long Story](/en/articles/makingmagic/2005/06-27-its-a-long-story)
+*   [Feature: The First Class](/en/articles/feature/2005/08-01-the-first-class)
+*   [Brian David-Marshall: The Players Have Spoken](/en/articles/theweekthatwas/2005/09-09-the-players-have-spoken)
+*   [Photo Gallery of First Five Inductees](/en/articles/feature/2005/08-01-hall-of-fame-class-of-2005)
+*   [Worlds 2005: Hall of Fame Induction Ceremony](/en/events/2005/worlds05/feature-hall-of-fame-induction-ceremony)
 
 ### One Man's Ballot
 
-<table><tbody><tr><td><b>INFORMATION</b></td>&#10;		</tr><tr><td>&#10;			<ul><li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-08-01-0">Selection Committee Results and All 69 Ballots</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/playerballots05">Players Committee Results and Ballots</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-09-09">Event-by-Event Results of Class of 2005 Inductees</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-06-07">Class of 2005 Ballot</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/hof/stats1">Statistical Breakdown of 2005 Class</a></li>&#10;			</ul></td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td><b>INFORMATION</b></td>&#10;		</tr><tr><td>&#10;			<ul><li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-08-01-0">Selection Committee Results and All 69 Ballots</a></li>&#10;				<li><a href="/en/articles/event-coverage/2005/09-09-playerballots05-magic-pro-tour-hall-of-fame">Players Committee Results and Ballots</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-09-09">Event-by-Event Results of Class of 2005 Inductees</a></li>&#10;				<li><a href="https://web.archive.org/web/20060725000000/https://magic.wizards.com/en/articles/archive/event-coverage/2005-06-07">Class of 2005 Ballot</a></li>&#10;				<li><a href="/en/articles/event-coverage/2005/06-17-stats1-magic-pro-tour-hall-of-fame">Statistical Breakdown of 2005 Class</a></li>&#10;			</ul></td>&#10;		</tr></tbody></table>
 
 *Over the course of the voting, we posted ballots of voters who wished to make their choices public, along with any additional analysis they used to come to their decisions.*
 

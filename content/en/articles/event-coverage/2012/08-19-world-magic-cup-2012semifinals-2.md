@@ -44,11 +44,11 @@ archive_source:
   sha256: 816d4ba8b73de5285ea7c6d1ba2d15c24107857a10c4485b8f0f8c3f29ff1bfe
 render_recovery: []
 ---
-[Quarterfinal Puerto Rico vs. Poland (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/sf1)
+[Quarterfinal Puerto Rico vs. Poland (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-semifinals)
 
 ## Hungary vs. Chinese Taipei (Team Contructed)
 
-[Finals (Standard) Yu Min Yang (vs. Gabriel Nieves (Team Constructed)](https://web.archive.org/web/20120819000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/finals1)
+[Finals (Standard) Yu Min Yang (vs. Gabriel Nieves (Team Constructed)](/en/events/2012/wmc12/world-magic-cup-2012-finals-standard)
 
 On paper, Chinese Taipei versus Hungary looked like a slate of mirrors across the board. Zombies in Standard, Jund in Block, and Blue-White decks in Modern.
 

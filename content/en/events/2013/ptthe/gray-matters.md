@@ -72,7 +72,7 @@ I'll start off on a semi-depressing note: The Gods are kind of not great.
 
 ![](http://media.wizards.com/images/magic/daily/ct/ct265_eegads.jpg)
 
-I mentioned this in [last week's column about enchantments](https://web.archive.org/web/20131009000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/li/267) , and after seeing even more of them, I haven't seen anything to change my view.
+I mentioned this in [last week's column about enchantments](/en/articles/limitedinformation/2013/10-02-enchantment-evolution) , and after seeing even more of them, I haven't seen anything to change my view.
 
 I'm not saying they aren't playable or anything crazy like that, but I am saying that they aren't nearly as good as they look on paper for Limited. When they are creatures, they are bonkers, but when they aren't, well, they aren't.
 

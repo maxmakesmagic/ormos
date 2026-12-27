@@ -61,7 +61,7 @@ archive_source:
   sha256: 192a326489231d8a3be079106c3a94118785f4dfae8b50f44f34c2d0a4bfbe0c
 render_recovery: []
 ---
-[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf2)
+[![](https://i.ormos.uk/de/2d/de2d92abfd57059013676325abf76a36e7082ce9a86fb2fa8b20bf251e5d8ebe.png)](/en/events/2012/ptavr12/quarterfinals-one-miraculous-match)
 
   
 [Jon Finkel  
@@ -76,7 +76,7 @@ Naoki Shimizu
 Gaudenis Vidugiris  
 (Geists)
 
-[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](https://web.archive.org/web/20120513000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/qf4)
+[![](https://i.ormos.uk/73/82/7382df71e873993de58a1efb3f3092b94b21af0f80d82b6f749347e0f87a1274.png)](/en/events/2012/ptavr12/quarterfinals-rising-to-the-occasion)
 
   
 [Denniz Rachid  

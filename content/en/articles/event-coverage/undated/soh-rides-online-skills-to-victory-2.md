@@ -123,7 +123,7 @@ The Invitational is Magic's all-star game, and all the stars came out to shine t
 
     *by Mark Gottlieb*
 
-*   [Feature](https://web.archive.org/web/20221004193920/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/261): Final Roster and Formats
+*   [Feature](/en/articles/feature/2005/04-18-twinkle-twinkle-little-all-star): Final Roster and Formats
 
     *by Mark Rosewater*
 

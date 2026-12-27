@@ -392,7 +392,7 @@ So. For purposes of this debate, "Combo" is a deck that does little until it fin
 
 *What makes a good combo work in multiplayer*?
 
-There are several factors that go into making a combo fire reliably in a large-scale game, and they're not always obvious... and, in fact, the more experienced the table, the harder it gets to pull off a combo (as I hinted at in last week's [You Might Be a Combo](https://web.archive.org/web/20120201000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf41) article) because they can see it coming. Multiplayer tables everywhere are littered with the bones of players who didn't adapt their combos appropriately, because if they know a combo is on the way, they have a greater chance to a) destroy a key combo piece in response to you playing the final spell you need to go infinite, b) gang up on you to kill you before you draw that final spell, or c) both.
+There are several factors that go into making a combo fire reliably in a large-scale game, and they're not always obvious... and, in fact, the more experienced the table, the harder it gets to pull off a combo (as I hinted at in last week's [You Might Be a Combo](/en/articles/seriousfun/2007/07-03-you-might-be-a-combo) article) because they can see it coming. Multiplayer tables everywhere are littered with the bones of players who didn't adapt their combos appropriately, because if they know a combo is on the way, they have a greater chance to a) destroy a key combo piece in response to you playing the final spell you need to go infinite, b) gang up on you to kill you before you draw that final spell, or c) both.
 
 So what do you need to fire? Let's start with the basic elements and work our way up:
 

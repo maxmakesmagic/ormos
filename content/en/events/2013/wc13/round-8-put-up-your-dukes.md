@@ -60,11 +60,11 @@ archive_source:
   sha256: 0788a9a08be376fc0eb9478d74cf94de9fbeed7486ba9823622fd79b421f85a5
 render_recovery: []
 ---
-[Willy Edel vs. Ben Stark (Draft)](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm7)
+[Willy Edel vs. Ben Stark (Draft)](/en/events/2013/wc13/round-7-wars-and-raids)
 
 ## Reid Duke vs. Shahar Shenhar (Draft)
 
-[Dmitri Butakov vs. Josh Utter-Leyton](https://web.archive.org/web/20130801000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wc13/fm9)
+[Dmitri Butakov vs. Josh Utter-Leyton](/en/events/2013/wc13/round-9-full-of-hot-air)
 
 * * *
 

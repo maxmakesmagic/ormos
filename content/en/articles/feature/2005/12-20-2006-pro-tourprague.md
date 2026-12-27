@@ -81,9 +81,9 @@ Experience the most awesome competition of the year. Whether you’re a competit
 
 Largely undamaged during World War II, Prague fascinates travelers with its stunning cityscape. The capital city of the Czech Republic is stretched across the Vltava River, with the Prague Castle overlooking four different districts. Museums, theatres and churches can be found all across this beautiful city rich in artistic, musical, and scientific history.
 
-Pro Tour-Prague is a *Ravnica* Booster Draft format event with a last-chance qualifier run the day before the event starts. The main event will be the first time you'll be able to see *Ravnica-Guildpact-Dissension* drafting in action at the Pro level. But you don't have to be a Pro to enjoy the Pro Tour -- there will be wall-to-wall **Magic** to play in [Side Events](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/sideevents) all weekend with amazing prizes, and [plenty of other extra activities](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/extra) to take part in even if you're not qualified.
+Pro Tour-Prague is a *Ravnica* Booster Draft format event with a last-chance qualifier run the day before the event starts. The main event will be the first time you'll be able to see *Ravnica-Guildpact-Dissension* drafting in action at the Pro level. But you don't have to be a Pro to enjoy the Pro Tour -- there will be wall-to-wall **Magic** to play in [Side Events](/en/events/2006/prague06/2006-pro-tourprague-side-events) all weekend with amazing prizes, and [plenty of other extra activities](/en/events/2006/prague06/2006-pro-tourprague-extras) to take part in even if you're not qualified.
 
-For a complete travel guide to Prague, visit our [travel recommendations page](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/cityinfo). Included are transportation options, accomodations, activities, and information on currency and tipping.
+For a complete travel guide to Prague, visit our [travel recommendations page](/en/events/2006/prague06/2006-pro-tourprague-travel-recommendations). Included are transportation options, accomodations, activities, and information on currency and tipping.
 
 ### See the World!
 
@@ -95,7 +95,7 @@ For a complete travel guide to Prague, visit our [travel recommendations page](h
 **TRANSPORTATION:**  
  Sazka Arena is located in the northeastern part of Prague, some 10 km from the city center, 20 km from Prague Airport. The Metro, bus terminal, tram stops and a railway station are just a few minutes walk from the arena. For a map of local transportation options, [click here](http://www.sazkaarena.com/pg.php?id=M09S07A00&lang=2).
 
-*   [Travel recommendations](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/cityinfo)
+*   [Travel recommendations](/en/events/2006/prague06/2006-pro-tourprague-travel-recommendations)
 *   **LOCAL ATTRACTIONS:**  
 
 *   [Tourist tips, places to see](http://www.pis.cz/en/prague/abc_for_tourists/tips_to_visit_in_prague)
@@ -109,8 +109,8 @@ For a complete travel guide to Prague, visit our [travel recommendations page](h
 
  
 
-[Pro Tour-Prague Qualifier Season information](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/qualifiers)  
-[Pro Tour-Prague Invitation List](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/invites)
+[Pro Tour-Prague Qualifier Season information](/en/events/2006/prague06/pro-tourprague-06-qualifiers-4)  
+[Pro Tour-Prague Invitation List](/en/events/2006/prague06/pro-tourprague-06-invitation-list)
 
 **TOURNAMENT LOCATION:**  
 [Sazka Arena](http://www.sazkaarena.com/)  
@@ -128,7 +128,7 @@ For a complete travel guide to Prague, visit our [travel recommendations page](h
 Sazka Arena is the most modern multipurpose venue for sports, culture, entertainment, exhibits, fairs, and other events in Europe, featuring the most advanced technology, universal usage, sophisticated marketing, comfort and all-embracing services for spectators and visitors.
 
 **TOURNAMENT FORMAT, SCHEDULE AND PRIZES:**  
- Pro Tour-Prague is a three-day Limited format event with a prize purse of $240,245. *Dissension* goes on sale May 5 and will be used at the Pro Tour, meaning all 10 guilds of *Ravnica* will be available to draft. For more information about the format, schedule and prize payout, click [here](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/format).
+ Pro Tour-Prague is a three-day Limited format event with a prize purse of $240,245. *Dissension* goes on sale May 5 and will be used at the Pro Tour, meaning all 10 guilds of *Ravnica* will be available to draft. For more information about the format, schedule and prize payout, click [here](/en/events/2006/prague06/2006-pro-tourprague-format-and-schedule).
 
 ### Pro Tour Registration
 
@@ -160,13 +160,13 @@ We encourage players to attend mandatory registration on Thursday. However we un
 ### Hall Attractions
 
 **SIDE EVENTS:**  
- Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/sideevents) to view the Pro Tour-Prague Side Events Schedule. Prizes include qualification to Pro Tour-Charleston and a 60 GB Video iPod.  
+ Play **Magic** all weekend long, even if you're not qualified for the Pro Tour! Click [here](/en/events/2006/prague06/2006-pro-tourprague-side-events) to view the Pro Tour-Prague Side Events Schedule. Prizes include qualification to Pro Tour-Charleston and a 60 GB Video iPod.  
   
  Want to play a **! *FREE* !** side event at *PT Prague*?  
  Print the voucher found [here](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/images/ads/Be%20Pt%20Voucher.jpg) to claim your free side event at *PT Prague*. (Limited to one voucher per person, and maximum 100 participants)
 
 **CONTESTS:**  
- Drawings will be held at the end of each day for great prizes, including trips to upcoming Grand Prix. Go [here](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/extra) for more information.
+ Drawings will be held at the end of each day for great prizes, including trips to upcoming Grand Prix. Go [here](/en/events/2006/prague06/2006-pro-tourprague-extras) for more information.
 
 **ARTISTS:**  
  Meet your favorite artists and have them sign your cards. Currently scheduled to appear are:
@@ -177,13 +177,13 @@ We encourage players to attend mandatory registration on Thursday. However we un
 *   Gabor Szikszai
 *   Martina Pilcerova
 
-More information about each artist can be found [here](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/prague06/artists).
+More information about each artist can be found [here](/en/events/2006/prague06/2006-pro-tourprague-artists).
 
 **GUNSLINGING/DECK CLINICS:**  
  Challenge Hall of Famers, Pro Players, or Wizards of the Coast staffers in head-to-head competition.
 
 **WATCH THE TOP 8:**  
- All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 4:45 a.m. ET, and is also available as a [webcast](https://web.archive.org/web/20051220000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgevent/webcast/home) from the comfort of your own home.
+ All of Sunday's Top 8 action can be viewed on a projection screen in the hall, with Randy Buehler and Brian David-Marshall providing the play-by-play and color commentary. Sunday's action begins at 10:45 a.m. local time, which is 4:45 a.m. ET, and is also available as a [webcast](/en/events/2004/webcast/magic-the-gathering-webcast-schedule) from the comfort of your own home.
 
   
 ![](https://media.magic.wizards.com/image_legacy_migration/magic/images/tournamentcenter/2006/prague_wide.jpg)

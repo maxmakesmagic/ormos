@@ -56,11 +56,11 @@ render_recovery: []
 
 *Theros* launches in **Magic Online** October 7, but the fun begins early with Prerelease events on Friday, October 4. Prerelease events give you a chance to start playing with the new card set before official release. Choose your Hero's Path and enter to get your new avatar and promo card specific to your chosen Path, and join in the launch celebration!
 
-You can find all the details in the [*Theros* Prerelease and Release Events announcement](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/other/09162013)!
+You can find all the details in the [*Theros* Prerelease and Release Events announcement](/en/articles/magiconline/2013/09-16-magic-online-theros-prerelease-and-release-events)!
 
 Banned and Restricted List Announcement
 
-Temporal Fissure and Cloudpost have been banned in **Magic Online** Pauper format play, effective October 2, 2013. Read the [DCI Banned & Restricted List Announcement](https://web.archive.org/web/20130919000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/feature/265b) for a complete explanation of the change.
+Temporal Fissure and Cloudpost have been banned in **Magic Online** Pauper format play, effective October 2, 2013. Read the [DCI Banned & Restricted List Announcement](/en/articles/feature/2013/09-16-september-27-2013-dci-banned-restricted-list-announcement) for a complete explanation of the change.
 
 Only Two *Modern Masters* Mondays Left!
 

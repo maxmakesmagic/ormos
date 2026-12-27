@@ -67,6 +67,6 @@ Byes are based on the following criteria:
 
 To find the number of ratings byes your team has for Grand Prix-Bochum, go to the appropriate list below (sorted by team name):
 
-<table><tbody><tr><td><a href="https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/team1">A-O</a></td>&#10;						<td><a href="https://web.archive.org/web/20040223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=grandprix/byes/team2">P-Z</a></td>&#10;					</tr></tbody></table>
+<table><tbody><tr><td><a href="/en/articles/event-coverage/undated/grand-prix-may-june-2003-season">A-O</a></td>&#10;						<td><a href="/en/articles/event-coverage/undated/grand-prix-december-2004-january-2005-season">P-Z</a></td>&#10;					</tr></tbody></table>
 
 For questions about this page, please email John Grant at jgrant@wizards.com

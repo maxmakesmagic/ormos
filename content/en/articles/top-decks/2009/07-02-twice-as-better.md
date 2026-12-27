@@ -147,6 +147,6 @@ The first twenty people to purchase a ***Magic** 2010* booster box from certain 
 
 ![](https://i.ormos.uk/2f/c3/2fc3cbab758972fba96ab5cbddd0b2adf1ac999965a025c66b4127a5eb4ab433.jpg)  
 
-As usual, [click here for details](https://web.archive.org/web/20090702000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/events/m10buyaboxpromo), additional restrictions apply, &c.
+As usual, [click here for details](/en/articles/event-coverage/2009/06-30-magic-2010-booster-box-promotion), additional restrictions apply, &c.
 
 [![](https://i.ormos.uk/68/ec/68ec07851d2d15bbd56f585b153259cae53ded2aa093340e0d5ed77c51a5ebda.jpg)](https://web.archive.org/web/20090702000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)

@@ -60,12 +60,12 @@ render_recovery:
   - custserv@wizards.com
   occurrences: 1
 ---
- **[North American Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-na)  
+ **[North American Qualifiers](/en/events/2002/boston03/2003-pro-tourboston-qualifiers-3)  
  [Asian Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-asia)  
  [European Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-europe)  
  [Latin American Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-la)  
- [UK & Ireland Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-uk)  
- [Australia and New Zealand Qualifiers](https://web.archive.org/web/20090604074035/https://www.wizards.com/Magic/Magazine/Article.aspx?x=protour/boston03/qualifiers-au)** 
+ [UK & Ireland Qualifiers](/en/events/2002/boston03/2003-pro-tourboston-qualifiers-4)  
+ [Australia and New Zealand Qualifiers](/en/events/2002/boston03/2003-pro-tourboston-qualifiers-2)** 
 
 [**Last Chance Qualifier**](http://www.wizards.com/protour/images/ptboston_lcqt.pdf) 
 

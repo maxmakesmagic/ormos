@@ -72,4 +72,4 @@ Gary also picked a [Keeneye Aven](https://web.archive.org/web/20030621000000/htt
 
 If I had to predict who was going to win the table I would pick Elijah Pollack. He had black all to himself for the early part of the draft and he has a ridiculously fast mono-black zombie deck with an [Undead Warchief](https://web.archive.org/web/20030621000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Undead+Warchief). 
 
-The full list of picks in the draft is [available here](https://web.archive.org/web/20030621000000/http://archive.wizards.com/default.asp?x=sideboard/natcan03/dr2t1picks).
+The full list of picks in the draft is [available here](/en/events/2003/natcan03/draft-2-table-1-picks).

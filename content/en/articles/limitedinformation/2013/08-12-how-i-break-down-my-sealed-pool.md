@@ -65,7 +65,7 @@ render_recovery:
   reason: The preview omitted the image because it had no usable source address.
   occurrences: 1
 ---
-While at Worlds Week in Amsterdam, I had the opportunity to watch [seventy-one different national teams](https://web.archive.org/web/20130812000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc13/welcome) break down their Sealed Deck card pools in both ***Magic** 2014* Core Set Team Sealed and *Return to Ravnica* Block Team Sealed. 
+While at Worlds Week in Amsterdam, I had the opportunity to watch [seventy-one different national teams](/en/events/2013/wmc13/levy-du-soleil-en-france) break down their Sealed Deck card pools in both ***Magic** 2014* Core Set Team Sealed and *Return to Ravnica* Block Team Sealed. 
 
 ![](https://i.ormos.uk/60/bd/60bd9f56726044db8f5ac8bf02965316886f06d4d6e8f6009ad7c6f9e6023232.jpg)
 

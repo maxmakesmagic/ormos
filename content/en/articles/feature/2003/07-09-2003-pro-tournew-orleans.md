@@ -63,7 +63,7 @@ render_recovery: []
 ---
 This information will help you to prepare now to attend October 31st – November 2nd, 2003.
 
-*   **[Where and How to Qualify](https://web.archive.org/web/20030709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/qualifiers)**
+*   **[Where and How to Qualify](/en/events/2003/neworleans03/2003-pro-tournew-orleans-qualifiers-3)**
 *   **[Tournament Location](#location)**
 *   **[Hotel Information](#hotels)**
 *   **[Mandatory Registration](#reg)**
@@ -72,7 +72,7 @@ This information will help you to prepare now to attend October 31st – Novembe
 *   **[Artists](#artists)**
 *   **[Side Events](#sides)**
 *   **[Player Contact](#contact)**
-*   **[Invitation List](https://web.archive.org/web/20030709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/invites)**
+*   **[Invitation List](/en/events/2003/neworleans03/2003-pro-tournew-orleans-invitation-list)**
 
 ### Tournament Location
 
@@ -160,7 +160,7 @@ If you anticipate any difficulty registering during the official registration ho
 
 ### Artist Appearances
 
-[Randy Gallegos and Justin Sweet](https://web.archive.org/web/20030709000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=protour/neworleans03/artists)
+[Randy Gallegos and Justin Sweet](/en/events/2003/neworleans03/2003-pro-tour-new-orleans-artists)
 
 ### 2003 Pro Tour–New Orleans Side Event Schedule
 

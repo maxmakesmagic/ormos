@@ -103,7 +103,7 @@ But enough with non-**Magic** related items, let's get to the letters:
 
 Matthew,
 
-Here are the five cards from that article (“[You Make the Card Too](https://web.archive.org/web/20040628000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mr78)”) with censored mechanics:
+Here are the five cards from that article (“[You Make the Card Too](/en/articles/makingmagic/2003/06-30-you-make-the-card-too)”) with censored mechanics:
 
 > **Mechanic #12 - REJECTED**  
 > ***CENSORED***  

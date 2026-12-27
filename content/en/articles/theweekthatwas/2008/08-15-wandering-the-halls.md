@@ -364,7 +364,7 @@ Paul Cheon is one of the best Constructed players on the Pro Tour right now and 
 
 "I'm very excited about it," said Cheon who finished in the Top 16 of Worlds in 2006 when he was last on the National team. "I think we have a really solid team for this architecture. Sam Black has been playing forever, so we will probably slap him with the Legacy deck. I have been playing mostly since the Extended format starts so that's my area, and Michael Jacob doesn't seem to lose in Standard."
 
-While I had him on the phone I also wanted to check up on a rumor I had heard that he would actually be making a Grand Prix run in the time between [the next Pro Tour](https://web.archive.org/web/20080815000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/protour/berlin08) and Worlds.
+While I had him on the phone I also wanted to check up on a rumor I had heard that he would actually be making a Grand Prix run in the time between [the next Pro Tour](/en/events/2008/berlin08/pro-tourberlin) and Worlds.
 
 "After Berlin I am taking a three week swing through Taiwan, Japan, and New Zealand," confirmed Cheon, who has not traveled to GPs as extensively as other players who have reached his level in the Players Club. "I haven't really taken a big trip before and I want to see what happens. While I have my level 8 benefits I would like to see how far I can get with this game. The only GP I ever really traveled to was Krakow."
 

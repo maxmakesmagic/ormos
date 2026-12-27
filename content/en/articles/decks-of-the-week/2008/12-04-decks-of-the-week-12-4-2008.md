@@ -86,11 +86,11 @@ Following that up we've got some more State Championship lists that have arrived
 
 *   **States**
 
-*   [All](https://web.archive.org/web/20081204000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/event/champs08/all)
-*   [New Brunswick](https://web.archive.org/web/20081204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/newbrunswick)
-*   [New Hampshire](https://web.archive.org/web/20081204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/newhampshire)
-*   [North Carolina](https://web.archive.org/web/20081204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/northcarolina)
-*   [Pennsylvania](https://web.archive.org/web/20081204000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/event/champs08/pennsylvania)
+*   [All](/en/events/2008/all/state-championships-2008-top-8-decklists)
+*   [New Brunswick](/en/events/2008/newbrunswick/state-championships-2008-top-8-decklists)
+*   [New Hampshire](/en/events/2008/newhampshire/state-championships-2008-top-8-decklists)
+*   [North Carolina](/en/events/2008/northcarolina/state-championships-2008-top-8-decklists)
+*   [Pennsylvania](/en/events/2008/pennsylvania/state-championships-2008-top-8-decklists)
 
 *   **Standard on Magic Online:**
 

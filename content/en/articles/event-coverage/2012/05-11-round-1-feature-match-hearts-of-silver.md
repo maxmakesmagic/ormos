@@ -53,7 +53,7 @@ render_recovery:
 ---
 ## Antonino De Rosa (Wolves and Angels) vs. Luis Scott-Vargas (White-Green Humans)
 
-[Gabriel Nassif vs. Elie Pichon](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm2)
+[Gabriel Nassif vs. Elie Pichon](/en/events/2012/ptavr12/round-2-feature-match-goldnight-or-glory)
 
 The last time Antonino De Rosa and Luis Scott-Vargas (LSV) played against each other was in the quarterfinal of U.S. Nationals in 2006. At the time, De Rosa was one of the top American Pros and a heavy favorite to win the event, while LSV was virtually unknown outside of the **Magic** Online community.
 

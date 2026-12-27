@@ -52,11 +52,11 @@ archive_source:
   sha256: db5b68ff5ee8184904ace8422b0cd17181a1b249e421d090acd2b9af0d773a67
 render_recovery: []
 ---
-[Patrick Dickmann vs. Michael Hetrick](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm8)
+[Patrick Dickmann vs. Michael Hetrick](/en/events/2014/ptbng14/round-8-dead-end)
 
 ## Nico Bohny vs. Melissa DeTora
 
-[Shaun McLaren vs. Lee Shi Tian](https://web.archive.org/web/20140222000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm12)
+[Shaun McLaren vs. Lee Shi Tian](/en/events/2014/ptbng14/round-12-searing-blood)
 
 With a combined six rounds of Booster Draft and ten rounds of Modern, players are looking for two strong Limited performances to boost their records and to compensate for some of the inevitable losses in the Constructed portion. If you happen to lose three matches in Constructed, the math is simple: you cannot afford to lose a match of Limited on your way to the Top 8. For Round 10, we join two players who have already lost three matches of Modern. Undefeated in Limited up to now, both have to keep winning to keep the dream alive.
 

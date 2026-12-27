@@ -94,7 +94,7 @@ The Gods you'll find in *Born of the Gods* are cut from a much different cloth t
 
   
 
-For one—and perhaps you already know if you read [Mark Rosewater's first preview article](https://web.archive.org/web/20140121000000/http://archive.wizards.com/magic/magazine/Article.aspx?x=mtg/daily/mm/282) or [the mechanics article](https://web.archive.org/web/20140121000000/http://archive.wizards.com/Magic/magazine/Article.aspx?x=mtg/daily/feature/bornofthegodsmechanics)—these Gods are multicolored. Unlike their *Theros* brethren, these Gods align themselves with two different colors. 
+For one—and perhaps you already know if you read [Mark Rosewater's first preview article](/en/articles/makingmagic/2014/01-13-the-born-identity) or [the mechanics article](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)—these Gods are multicolored. Unlike their *Theros* brethren, these Gods align themselves with two different colors. 
 
 If you've been following along so far, that's something you might already know. But maybe what you don't quite know yet is that these cards fill a different role than the *Theros* Gods in decks! 
 

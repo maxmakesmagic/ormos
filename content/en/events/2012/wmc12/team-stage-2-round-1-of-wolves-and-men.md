@@ -60,11 +60,11 @@ archive_source:
   sha256: 1a160dab7bd491c3ef178cd20a1d7dc0367d69b90c671cedfdc2490fa852e166
 render_recovery: []
 ---
-[Greece vs. United States (Team Sealed Deck)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s1fm3)
+[Greece vs. United States (Team Sealed Deck)](/en/events/2012/wmc12/team-stage-1-round-3-electing-to-play)
 
 ## Scotland vs. Poland (Team Contructed)
 
-[Ukraine vs. Puerto Rico (Team Constructed)](https://web.archive.org/web/20120818000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/wmc12/s2fm2)
+[Ukraine vs. Puerto Rico (Team Constructed)](/en/events/2012/wmc12/team-stage-2-round-2-grasping-destiny)
 
 Andrew Morrison, Scotland's National Champion, was up against Mateusz Kopec, the Polish National Champion, in Modern, but their match wasn't the first to start.
 

@@ -177,7 +177,7 @@ Let’s just say we never say never and leave it at that. (For what it’s worth
 
 ### Can you tell us any of the mechanics?
 
-No. Come on, the set doesn’t come out for seven months. (Although the [April 1st announcement](https://web.archive.org/web/20040405000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/feature/203) does tease a few things.) Stay tuned to *magicthegathering.com* for info when it comes.
+No. Come on, the set doesn’t come out for seven months. (Although the [April 1st announcement](/en/articles/feature/2004/04-01-ach-hans-run-its-unhinged) does tease a few things.) Stay tuned to *magicthegathering.com* for info when it comes.
 
 ### Will there be more chickens?
 

@@ -152,7 +152,7 @@ render_recovery:
 ---
 The last time we had one of these Pro Tour-ish thingies, the 2011 World Championships, we talked about the importance of *character* over content in terms of making memorable moments.
 
-This year's [Pro Tour *Dark Ascension*](https://web.archive.org/web/20120216000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptdka12/welcome) was nothing if not *memorable.* First of all, it took place in paradise (my favorite Pro Tour ever, by the way, was Mark Herberholz's Pro Tour Honolulu... if you've ever been to one of these, in Hawaii, you would know why); secondly, Pro Tour *Dark Ascension* marked the beginning of a whole new level of online coverage for the million-dollar [Black Lotus](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)**Magic: The Gathering** Pro Tour. If you appreciated the nonstop video coverage by Pro Tour Historian Brian David-Marshall; the never-ending enthusiasm of the voice of the Pro Tour, Rich Hagon; and the steady authority of Sheldon Menery (and every other awesome coverage person) *make sure to let Wizards know.*
+This year's [Pro Tour *Dark Ascension*](/en/events/2012/ptdka12/kibler-triumphs-in-epic-pro-tour) was nothing if not *memorable.* First of all, it took place in paradise (my favorite Pro Tour ever, by the way, was Mark Herberholz's Pro Tour Honolulu... if you've ever been to one of these, in Hawaii, you would know why); secondly, Pro Tour *Dark Ascension* marked the beginning of a whole new level of online coverage for the million-dollar [Black Lotus](https://web.archive.org/web/20120216000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus)**Magic: The Gathering** Pro Tour. If you appreciated the nonstop video coverage by Pro Tour Historian Brian David-Marshall; the never-ending enthusiasm of the voice of the Pro Tour, Rich Hagon; and the steady authority of Sheldon Menery (and every other awesome coverage person) *make sure to let Wizards know.*
 
 ![](http://media.wizards.com/images/magic/daily/td/td182_commentators.jpg)  
 
@@ -210,7 +210,7 @@ Doesn't matter that none of the people at home making whatever comments didn't a
 
 And is Kibler over Finkel really that much of a surprise?
 
-Someone hasn't read [The Ten Greatest Battles of All Time](https://web.archive.org/web/20120216000000/http://archive.wizards.com/Default.asp?x=sideboard/feature/20020422a) (see #5).
+Someone hasn't read [The Ten Greatest Battles of All Time](/en/articles/event-coverage/2002/04-22-the-ten-greatest-battles-of-all-time) (see #5).
 
 If Jon had won, it would have been a very different story surrounding the finals.
 

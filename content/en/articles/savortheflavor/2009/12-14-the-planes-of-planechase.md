@@ -382,7 +382,7 @@ On the plane of Ulgrotha, the vampire known as [Baron Sengir](https://web.archiv
 
 The Immersturm is the continual storm of war, chaos, and lightning that rages across a plane called Valla. The combatants strike back and forth with lightning's fury, forever falling and returning for another assault, the clang of sword-clashes and the death-screams of the vanquished rolling incessantly along the bellies of thunderstruck clouds. You'll be amazed at the change in your own creatures here; bloodthirsty shouts will coincide with the buzzing æther of your summonings as your trusty forces inherit Valla's inbuilt warrior spirit.
 
-I think artist Raymond Swanland earns the *Planechase* "worked hard for the money" award here—check out the incredible detail in that mass battle scene. (Anyone care to count warriors? Ever since [Xantid Swarm](https://web.archive.org/web/20091214000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/askwizards/0507), I'm out of that gig.)
+I think artist Raymond Swanland earns the *Planechase* "worked hard for the money" award here—check out the incredible detail in that mass battle scene. (Anyone care to count warriors? Ever since [Xantid Swarm](/en/articles/askwizards/2007/05-01-ask-wizards-may-2007), I'm out of that gig.)
 
 *   [Naar Isle](https://i.ormos.uk/26/1a/261af04570f12bbe197a810a652fe5be03fe8e146e11ebea45ea1af2f96dd374.jpg), Wildfire
 

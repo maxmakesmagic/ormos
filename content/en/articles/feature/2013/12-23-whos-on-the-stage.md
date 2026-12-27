@@ -98,7 +98,7 @@ Do you recognize them?
 
 It's [Szadek, Lord of Secrets](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=89092) and [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Agrus+Kos%2C+Wojek+Veteran), from the original *Ravnica* block! And they're fighting, which means this is probably the moment when Agrus Kos arrests Szadek, breaking the Guildpact!
 
-You can see what it's like to watch this play in [the Uncharted Realms article](https://web.archive.org/web/20131223000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/ur/230) that previewed [Thespian's Stage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage). And you can read the whole story of the original *Ravnica* Cycle in eBook form. More information is [right here](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks).
+You can see what it's like to watch this play in [the Uncharted Realms article](/en/articles/feature/2013/01-16-the-absolution-of-the-guildpact) that previewed [Thespian's Stage](https://web.archive.org/web/20131223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thespian%27s+Stage). And you can read the whole story of the original *Ravnica* Cycle in eBook form. More information is [right here](/en/articles/feature/2012/09-13-magic-the-gathering-ebooks).
 
 ![](https://i.ormos.uk/da/55/da55c75cee44358efe20229ffb6c55965d2db38255fc5f99490d871dfd22e4dc.jpg)
 

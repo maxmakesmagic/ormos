@@ -86,7 +86,7 @@ In this article:
 *   Draft Packs, with 3 *Theros* booster packs and 2 Event Tickets
 *   Sealed Event Packs, with 6 *Theros* booster packs and 2 Event Tickets
 *   New avatars
-*   [Five new Intro Packs](https://web.archive.org/web/20131208000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/arcana/1307):
+*   [Five new Intro Packs](/en/articles/arcana/2013/08-27-theros-intro-pack-rares-and-packaging):
 
 <table><tbody><tr><td>Favors<br>&#10;			from Nyx</td>&#10;			<td>Manipulative<br>&#10;			Monstrosities</td>&#10;			<td>Devotion to<br>&#10;			Darkness</td>&#10;			<td>Blazing Beast<br>&#10;			of Myth</td>&#10;			<td>Anthousa's<br>&#10;			Army</td>&#10;		</tr><tr><td><img src="https://i.ormos.uk/0d/5f/0d5fdbde3b760078a1eea9a8ad0ebba26633752c6d21a07a3934597f8d175471.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/82/2a/822a4c12f94e0eec106405bc2650c205bcc8cd5674fb851742c529fec0147221.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/9e/21/9e21e97ec59b6f485a42de7994caa1cc732dc2b3f979a5dd20ecb7187705e859.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/40/d8/40d8642e15302c670d038c00819da90f6debf29eacd5ab2bcd7287f9477e46d5.jpg"></td>&#10;			<td><img src="https://i.ormos.uk/1c/9e/1c9e11ad0cdd3c786d1f7029c65dcfdcafbe95bf760ae225e11c159761fb679c.jpg"></td>&#10;		</tr></tbody></table>
 

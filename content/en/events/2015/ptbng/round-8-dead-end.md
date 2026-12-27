@@ -59,11 +59,11 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-[(3) Reid Duke vs. (13) Makihito Mihara](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm7)
+[(3) Reid Duke vs. (13) Makihito Mihara](/en/events/2014/ptbng14/round-7-obliteration)
 
 ## Patrick Dickmann (U/R/G Twin) vs. Michael Hetrick (Living End)
 
-[Nico Bohny vs. Melissa DeTora](https://web.archive.org/web/20140221000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptbng14/fm10)
+[Nico Bohny vs. Melissa DeTora](/en/events/2014/ptbng14/round-10-seeing-red)
 
 As Day One drew to a close, three players clung to perfect 7-0 records, looking desperately to extend their undefeated streaks into Day Two. All three were playing unique combo decks, serving to both highlight the variety of Modern and illustrate the impact that Jund had in controlling the tide of combo. Germany's Patrick Dickmann and American Michael "ShipItHolla" Hetrick drew the short straw, forced to play each other and ensuring that one of the two of them would pick up their first loss on the weekend.
 

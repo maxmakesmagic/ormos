@@ -198,5 +198,5 @@ Gabriel Nassif, 3-2
 
   
 
-*   [**Top 8 Decks**](https://web.archive.org/web/20091106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/ptno03/d2deckstop8)
-*   [**Complete Coverage**](https://web.archive.org/web/20091106000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=sideboard/events/ptno03)
+*   [**Top 8 Decks**](/en/events/2003/ptno03/2003-pro-tour-new-orleans-top-8-decks)
+*   [**Complete Coverage**](/en/articles/event-coverage/2003/11-02-live-coverage-of-2003-pro-tour-new-orleans)

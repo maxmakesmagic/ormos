@@ -68,11 +68,11 @@ archive_source:
   sha256: f97d477132d38a0ff6af23058320f774c8696074bfad9758029cd1c9d47237af
 render_recovery: []
 ---
-[Brad Nelson vs. Kai Budde](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm6)
+[Brad Nelson vs. Kai Budde](/en/events/2012/ptavr12/round-6-feature-match-haymaker-havoc)
 
 ## Tomek Pedrakowski vs. Shouta Yasooka (Draft)
 
-[Antonino De Rosa vs. Matthias Hunt (Draft)](https://web.archive.org/web/20120511000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/ptavr12/fm9)
+[Antonino De Rosa vs. Matthias Hunt (Draft)](/en/events/2012/ptavr12/round-9-feature-match-go-easy-on-me-okay)
 
 By now, Shouta Yasooka should be a familiar name. I mentioned him earlier when I broke down the Players Championsip standings. I talked about how, despite the enormity of his resume, the Japanese community feels as though he remains both underrated and relatively unknown outside of Japan. I hope for the sake of anyone that sits across from him at a table that this is no longer the case. Especially Tomek Pedrakowski, his Round 7 opponent.
 

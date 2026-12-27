@@ -81,7 +81,7 @@ render_recovery: []
 
 Below are the meanings and pronunciations of some words you'll encounter in the [*Champions of Kamigawa*](https://web.archive.org/web/20040914000000/http://archive.wizards.com/magic/displayexpansion.asp?set=chk&page=1) expansion.
 
-Part 1 | [Part 2](https://web.archive.org/web/20040914000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/741) | [Part 3](https://web.archive.org/web/20040914000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/arcana/831)
+Part 1 | [Part 2](/en/articles/arcana/2005/01-24-a-kamigawa-glossary-part-2) | [Part 3](/en/articles/arcana/2005/05-31-a-kamigawa-glossary-part-3)
 
 ### People
 
