@@ -246,10 +246,10 @@ Until then, may you use the *Fate Reforged* cards to make some stories of your o
 
 This week we have the first two parts (of a four-part series) on the design of Scourge, the final set in the Onslaught block.
 
-*   [**Episode 193**](http://media.wizards.com/2015/podcasts/magic/drivetowork193_scourgepart2.mp3) *Scourge*, Pt. 2 (14.8 MB)
-*   [**Episode 192**](http://media.wizards.com/2015/podcasts/magic/drivetowork192_scourgepart1.mp3) *Scourge*, Pt. 1 (14.4 MB)
-*   [**Episode 191**](http://media.wizards.com/2015/podcasts/magic/drivetowork191_worldbuilding.mp3) : World Building (13.4 MB)
-*   [**Episode 190**](http://media.wizards.com/2015/podcasts/magic/drivetowork190_cardbeingmade.mp3) : Card Being Made (15.2 MB)
-*   [**Episode 189**](http://media.wizards.com/2014/podcasts/magic/drivetowork189_10thingsrules.mp3) 10 Things Rules (15.2 MB)  
+*   [**Episode 193**](https://media.ormos.uk/b1/7b/b17b35fa986d14763659dd8efcd960b28bd74e5d2297b4691abb373fc98524b2.mp3) *Scourge*, Pt. 2 (14.8 MB)
+*   [**Episode 192**](https://media.ormos.uk/15/ad/15ad2cbe42a088bc3daac0b36153cb5f5392fd15ea751998ffe4494e9c5071f1.mp3) *Scourge*, Pt. 1 (14.4 MB)
+*   [**Episode 191**](https://media.ormos.uk/c7/e3/c7e3061a53810ebe4c7d81540fdf70f4d31b385986e740aeb02a60284d48968d.mp3) : World Building (13.4 MB)
+*   [**Episode 190**](https://media.ormos.uk/e6/1b/e61b6bd04c370c8e12cda8b84ab3e7556f37a255dfbbe101d2cb86e84f0b7cab.mp3) : Card Being Made (15.2 MB)
+*   [**Episode 189**](https://media.ormos.uk/18/3e/183ed819a20a5d313689867eae11e8aec2c1a301bac257042ea8c57bbfe07a2b.mp3) 10 Things Rules (15.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

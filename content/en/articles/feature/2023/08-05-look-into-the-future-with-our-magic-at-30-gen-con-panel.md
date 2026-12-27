@@ -80,7 +80,7 @@ Plus, as we announced at Gen Con, *Magic* fans ready to jump into the story—or
 
 From ferocious encounters on Kaldheim to a Multiverse just beginning to heal, the latest *Magic* story is available as a convenient e-pub and PDF for fans today:
 
-*   [Add to your digital reader](https://web.archive.org/web/20230805000000/https://media.wizards.com/2023/downloads/magic-story/MTGEP1_ePUB.epub).
+*   [Add to your digital reader](https://media.ormos.uk/78/5c/785c35476b719599c70d60bfffb840aa5ea82e40dfe73a54cfd6e6bda511cb4d.epub).
 *   [Download the PDF](https://media.wizards.com/2023/downloads/magic-story/MTGEP1_ePUB_lr_V2.pdf).
 
 Check back on August 8 as our next *Magic* story arc begins with *Wilds of Eldraine*.

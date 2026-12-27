@@ -334,10 +334,10 @@ This podcast is another in my "20 Years in 20 Podcasts" series. I talk all about
 
 This podcast is Part 1 in a four-part series on the design of *Legions*, *Magic*'s only all-creature expansion.
 
-*   [**Episode 181**](http://media.wizards.com/2014/podcasts/magic/drivetowork181_legionspat1.mp3) *Legions*, Pt 1 (14.8 MB)
-*   [**Episode 180**](http://media.wizards.com/2014/podcasts/magic/drivetowork180_2005.mp3) 2005 (17.2 MB)
-*   [**Episode 179**](http://media.wizards.com/2014/podcasts/magic/drivetowork179_banding.mp3) : Banding (16.7 MB)
-*   [**Episode 178**](http://media.wizards.com/2014/podcasts/magic/drivetowork178_tribal.mp3) : Tribal (13.7 MB)
-*   [**Episode 177**](http://media.wizards.com/2014/podcasts/magic/drivetowork177_10thingsgoal.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)  
+*   [**Episode 181**](https://media.ormos.uk/71/35/713571d8508784568e6c41cdc24e0297145e08696ddc21b196866b35c3631496.mp3) *Legions*, Pt 1 (14.8 MB)
+*   [**Episode 180**](https://media.ormos.uk/e6/5f/e65fffa9557a8ccf64b0db5882178c4bed9aaff27425f8c39c0923e9b473aff4.mp3) 2005 (17.2 MB)
+*   [**Episode 179**](https://media.ormos.uk/46/57/46575e8d6081b4bf64cd68331350c261b8bc237d20f7320c9c8bd580e8e0da91.mp3) : Banding (16.7 MB)
+*   [**Episode 178**](https://media.ormos.uk/46/23/46238fe1abf73559c58d82223d4cb63a42117eb90a6fce0cf89e40f347a38aa0.mp3) : Tribal (13.7 MB)
+*   [**Episode 177**](https://media.ormos.uk/bd/92/bd922e4e256a3e224e9d4fba22fa215d771dcde83dbf2de57be54126f9840a9f.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

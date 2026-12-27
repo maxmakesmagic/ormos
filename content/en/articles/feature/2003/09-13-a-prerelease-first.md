@@ -104,7 +104,7 @@ Each player plays best two out of three. The team that has at least two players 
 
 Tournaments don't eliminate players or teams early – the point is to play, and you'll play. The Swiss system pairs players up with teams that have the same record, for as long as it takes to determine the very best. So depending on how many teams there are, you'll play somewhere between three and six team matches – but the point is, you'll play for as long as the event takes. 
 
-For detailed floor rules, go [**here**](https://web.archive.org/web/20030913000000/http://www.wizards.com/dci/downloads/03-04_Magic_FR.doc). But you don't need to remember all of that – the tournament organizer will walk you through everything, and you can always ask a judge if you get confused.
+For detailed floor rules, go [**here**](https://media.ormos.uk/7c/39/7c39e4e8fabf8a7ea3a0f8ee98eb9f87356a5f69da536a286849a03b5702f52e.doc). But you don't need to remember all of that – the tournament organizer will walk you through everything, and you can always ask a judge if you get confused.
 
 ### WHY SHOULD YOU CARE?
 

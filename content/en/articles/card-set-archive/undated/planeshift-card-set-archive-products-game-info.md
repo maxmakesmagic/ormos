@@ -80,7 +80,7 @@ This 143-card, black-bordered set features the mechanics of the *Invasion* block
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Simplified, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160719044242/http://archive.wizards.com/magic/expert/planeshift/planeshift_faq.txt) 
+[FAQ](https://media.ormos.uk/ff/0f/ff0f24599d36101dd084bf303d8a38ab7a4b1e2fcb908492b1e7dadf0b8bd8db.txt) 
 
 **Game Design:** Mike Elliott (lead), Bill Rose, Mark Rosewater, and Henry Stern
 

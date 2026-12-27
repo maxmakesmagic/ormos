@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719044817/https://archive.wizards.com/dci/downloads/EN_MTGALA%20FAQ%20092308.doc)
+[FAQ](https://media.ormos.uk/ec/6e/ec6e4402e707535c03b4f65dd7d8ce3cc755076abe75a3755d4148dd79553429.doc)
 
 **Game Design and Development:** Bill Rose (design lead), Devin Low (development lead), Aaron Forsythe, Mark Globus, Mark L. Gottlieb, Graeme Hopkins, Alexis Janson, Erik Lauer, Michael Mikaelian, Kenneth Nagle, Matt Place, Mark Rosewater, Brian Tinsman, Mike Turian, and Noah Weil
 
@@ -135,6 +135,6 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/7d/4c/7d4cbfdd4f4e322e7e265beccb8f486ecfa63d6277425eca48ec19cd20e6ef94.png)FAQ](https://web.archive.org/web/20160719044817/http://archive.wizards.com/dci/downloads/EN_MTGALA%20FAQ%20092308.doc)
+[![](https://i.ormos.uk/7d/4c/7d4cbfdd4f4e322e7e265beccb8f486ecfa63d6277425eca48ec19cd20e6ef94.png)FAQ](https://media.ormos.uk/ec/6e/ec6e4402e707535c03b4f65dd7d8ce3cc755076abe75a3755d4148dd79553429.doc)
 
 </div>

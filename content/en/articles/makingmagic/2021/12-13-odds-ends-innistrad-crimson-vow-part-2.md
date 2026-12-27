@@ -224,7 +224,7 @@ Until then, may you have fun exploring *Innistrad: Crimson Vow*.
 
 I sit down with Designer Devin Low to talk about the design of *Shadowmoor*.
 
-[Listen and read the transcript](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3)
+[Listen and read the transcript](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) · [Download MP3 Format](https://media.ormos.uk/53/4b/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a.mp3?download=1)
 
   
 
@@ -236,8 +236,8 @@ I sit down with Designer Devin Low to talk about the design of *Shadowmoor*.
 
 I talk about the history of my set teasers and talk about how I make them.
 
-[Listen and read the transcript](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)
+[Listen and read the transcript](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) · [Download MP3 Format](https://media.ormos.uk/d8/98/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63.mp3?download=1)
 
-*   [**Episode 892**](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) Lessons Learned – *Throne of Eldraine* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3)
-*   [**Episode 891**](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) *Tempest* with Richard Garfield · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3)
-*   [**Episode 890**](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) *Ravnica* & RTR Storm Scale · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
+*   [**Episode 892**](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) Lessons Learned – *Throne of Eldraine* · [MP3](https://media.ormos.uk/78/02/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861.mp3?download=1)
+*   [**Episode 891**](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) *Tempest* with Richard Garfield · [MP3](https://media.ormos.uk/69/e8/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f.mp3?download=1)
+*   [**Episode 890**](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) *Ravnica* & RTR Storm Scale · [MP3](https://media.ormos.uk/2f/87/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e.mp3?download=1)

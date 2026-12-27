@@ -368,7 +368,7 @@ Today I start talking about the design and development (but more the development
 
 *   [**Episode 41**](https://media.ormos.uk/8c/96/8c969d53f2b27f2fe56621197fb866cf0e9a050103fc2938dc31ff3afad546bc.mp3) : *Mirage, Part 1* (11.1 MB)
 *   [**Episode 40**](https://media.ormos.uk/77/e9/77e9da096f613a2bf7c176cb0e2f526df5c38b6d42aeeeb6b6e3657ab1142869.mp3) : *Wizards of the Coast* (14.9 MB)
-*   [**Episode 39**](http://media.wizards.com/podcasts/magic/http://media.wizards.com/podcasts/magic/drivetowork39randomness.mp3) : *Randomness* (13.9 MB)
+*   [**Episode 39**](https://media.ormos.uk/65/07/650769dccd31b6dd27721d75f1f1e47763501f11166057bf09f8e347f36805e1.mp3) : *Randomness* (13.9 MB)
 *   [**Episode 38**](https://media.ormos.uk/4e/30/4e30a2b683e1f9863a6270dfb4a8e52de89fb34f7721e3b976d1ccacbcb86020.mp3) : *Unglued 2* (10.6 MB)
 *   [**Episode 37**](https://media.ormos.uk/4e/50/4e500a8dba06584dc74e40ee672465d0d2e57b1f18fdf3e9934035b2934edf83.mp3) : *Lessons I've Learned, Part 3* (10.5 MB)
 

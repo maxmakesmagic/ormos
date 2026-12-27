@@ -28,6 +28,6 @@ While exploring the area once known as Urborg, wizards from the Riptide Project 
 <figure><img src="https://i.ormos.uk/fb/2e/fb2e87ba8f7442d9391c30a20916070d1ae569706d99a7193090cf76eb68c8af.jpg" width="160" height="125" alt="Illus by Lars Grant-West"><figcaption>Toxin Sliver</figcaption></figure>
 </div>
 
-[Download PDF sample chapter](http://www.wizards.com/magic/expert/legions/le_novelchapter_en.pdf)
+[Download PDF sample chapter](https://media.ormos.uk/40/08/40087a16a8898878dc599cc3de9ab6340d1103184585726e522f1ddaffab8332.pdf)
 
 [Legions Main Page](/sets/legions) · [Storyline Summaries](/story/multiverse/summaries) · [Legions Characters](/en/articles/feature/2003/03-12-legions-character-information)

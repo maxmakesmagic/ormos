@@ -250,7 +250,7 @@ Until then, may you have as much fun playing *Core Set 2019* as we had making it
 
 This podcast is part six of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork559_unstablecardspart6_iC0I31Nc.mp3)
+[Download MP3 Format](https://media.ormos.uk/a0/f0/a0f056ab33c91738442d3714b3c2f2ddcb7acdddb40d20d1967ee1369b47c93e.mp3)
 
   
 
@@ -264,8 +264,8 @@ This podcast is part six of a six-part series on the design of each and every no
 
 In this podcast, I talk all about a longstanding meeting we have every week in R&D.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork560_tuesdaymagicmeeting_boF3lopT.mp3)
+[Download MP3 Format](https://media.ormos.uk/35/c2/35c23f04d586e81f873e0027749906cda60b904bc0848b08d1a418a33d87a5c9.mp3)
 
-*   [**Episode 558**](https://media.wizards.com/2018/podcasts/magic/drivetowork558_unstablecardspart5_oe30sJ8E.mp3) *Unstable* Cards, Part 5
-*   [**Episode 557**](https://media.wizards.com/2018/podcasts/magic/drivetowork557_unstablecardspart4_T6dE91tc.mp3) *Unstable* Cards, Part 4
-*   [**Episode 556**](https://media.wizards.com/2018/podcasts/magic/drivetowork556_videowithrichardandpeter_5ifJ30jJ.mp3) Video with Richard and Peter
+*   [**Episode 558**](https://media.ormos.uk/f3/dc/f3dc787011c9cf6ab4e44d47ac54babdbf6af103d9613728e9f26bb7d3b10e08.mp3) *Unstable* Cards, Part 5
+*   [**Episode 557**](https://media.ormos.uk/5c/bf/5cbf7793f62ff677e4cf359f9598dba486a217ae21337e84008983dc56366beb.mp3) *Unstable* Cards, Part 4
+*   [**Episode 556**](https://media.ormos.uk/2b/36/2b36ed9c1e790c1e6cde89f31eab6305c53a353b23a024b150a4cc7466969fee.mp3) Video with Richard and Peter

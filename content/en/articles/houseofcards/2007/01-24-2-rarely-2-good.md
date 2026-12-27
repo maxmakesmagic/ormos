@@ -877,7 +877,7 @@ Thought Courier, Compulsive Research, and Fabricate all help you assemble your c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm55_UGWurmcalling-SpellweaverHelix.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e5/85/e58570707454678b578eb12537232bd6c49649ca753675d9c82a6ea82e7a67d5.dec">Download deck file</a></p>
 </section>
 
 If making a ton of Wurms and bouncing all of your opponent's permanents doesn't turn your crank, you could very easily splash red for Grapeshot or Demonfire. Other ideas to consider include adding Train of Thought to allow you to draw your deck (once you can make infinite mana), where even a single copy of Walk the Aeons would deny your opponent a chance to stop your infinite Wurm tokens.
@@ -930,7 +930,7 @@ I was going to tie their use of Barbed Shocker into my recurring "reject rare" t
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm55_MonoRed-BarbedShocker-WheelofFate.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/34/f3/34f31c9797c771daeb71a76ee62cf4a73c7d9e7cecdea971b3cdc40e112455c1.dec">Download deck file</a></p>
 </section>
 
 If you don't limit yourself to the **Magic** Online card pool, you could add the original Shocker, who works just as well with a Viridian Longbow as his Barbed counterpart.
@@ -981,7 +981,7 @@ The colour red isn't known for its ability to manipulate the library or draw car
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm55_MonoRed-Barbed%20Shocker-Wheel%20of%20Fate-Conflagrate.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/5a/de/5adec64dbb3e6da8ec972ab8d05e0c4a0ec78eaf4ec8a17d038a7f92ace02f92.dec">Download deck file</a></p>
 </section>
 
 Robby sent me not one but two Wheel of Fate decks. As with the previous deck, "\[t\]he idea here is pretty simple. You want to hold the ground with your insects, draw a ton of cards all at once, and then Conflagrate for the win. With Ignorant Bliss + Wheel of Fate or Magus of the Jar you can keep the cards instead of discarding them. With Plagiarize + Wheel of Fate you get to draw 14 cards and eliminate your opponent's hand. Since it can be beneficial to get the cards on your opponent's turn (so that you won't have to discard the cards before you can untap), Clockspinning can be useful, and Jhoira's Timebug serves double duty as a Swarmyard blocker and a Wheel of Fate enhancer."
@@ -1028,7 +1028,7 @@ Robby sent me not one but two Wheel of Fate decks. As with the previous deck, "\
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm55_URWheelofFate-Plagiarize-Conflagrate.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/f1/61/f161ba4fb7cd2e3ae178ee8d9392eef7bd28137bfaba6b6571a6d4beb1ae26ec.dec">Download deck file</a></p>
 </section>
 
 As always, I present these decks as points of departure. You can mix and match the pieces as you see fit. Keep some, toss the others, add your own twists and tweaks based on your personal card pool. Orcish Librarian seems like it could be really good in AJ's deck (and would give you an excuse to put the Magewright's Stones back in), and Izzet Guildmage would probably fit right in to Redland Jack's decks. You definitely don't have to play with Brass Gnat, and you double-definitely don't have to name the decks after Roxy Music albums. One card that would definitely be good in the last deck is Niv-Mizzet, the Firemind, who can send a Searing Flesh to the dome each time you draw seven. Another card that might be worth including in all three decks (and the next one, too) is Timecrafting from Planar Chaos.
@@ -1093,7 +1093,7 @@ To maximize the damage-dealing capabilities of Stalking Vengeance, you'll want a
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm55_RbStalkingVengeance-Echo.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/3f/53/3f53e0515ea85271032ead74674e41172d14ec8e82bd4ef833df191ba611b1ba.dec">Download deck file</a></p>
 </section>
 
 You can tweak this deck any number of ways, like five ways or nine ways. Pandemonium might be fun, since it seems like it would work well with Living End. It's also nice with Stalking Vengeance, allowing your creatures to deal damage on the way in and on the way out. You could include other sacrifice outlets (Lyzolda, the Blood Witch, Plagued Rusalka, or Scorching Rusalka) or other high-power creatures with a short lifespan (say, Phyrexian Soulgorger). Creatures with comes-into-play abilities (like Stalking Yeti) are always nice to recycle with Living End. Planar Chaos has plenty to add to the deck, including echo cards like Volcanic Hellion and Hammerheim Deadeye, or any of the red creatures with Vanishing. Heck, you could even try to work in Wheel of Fate.

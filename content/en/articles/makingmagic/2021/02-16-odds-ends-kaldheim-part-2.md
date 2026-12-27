@@ -202,7 +202,7 @@ Until then, may you find the answers you seek.
 
 In this podcast, I continue to share design stories about various Angel cards.
 
-[Listen and read the transcript](/podcasts/799ca1485a829e01b7da42305399717565e225f3007ebca003f45261132ac074) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork807_angelspt2_8hdy652D.mp3)
+[Listen and read the transcript](/podcasts/799ca1485a829e01b7da42305399717565e225f3007ebca003f45261132ac074) · [Download MP3 Format](https://media.ormos.uk/79/9c/799ca1485a829e01b7da42305399717565e225f3007ebca003f45261132ac074.mp3?download=1)
 
   
 
@@ -214,8 +214,8 @@ In this podcast, I continue to share design stories about various Angel cards.
 
 I interview Evan Erwin, a longtime creator of *Magic* content.
 
-[Listen and read the transcript](/podcasts/aba5b747dd162ec541c1dfa7daf260ef398e800456be7d23867ab7e6bb696c99) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork808_evanerwin_ys6tR67s.mp3)
+[Listen and read the transcript](/podcasts/aba5b747dd162ec541c1dfa7daf260ef398e800456be7d23867ab7e6bb696c99) · [Download MP3 Format](https://media.ormos.uk/ab/a5/aba5b747dd162ec541c1dfa7daf260ef398e800456be7d23867ab7e6bb696c99.mp3?download=1)
 
-*   [**Episode 806**](/podcasts/681b2421afe0cd45f80146aae8a4fdf244785cc86219648f9673cc0d209fb9be) Angels, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork806_angelspart1_Udjw72yS.mp3)
-*   [**Episode 805**](/podcasts/4c9f6754c1b4c0bac7cb3c44b15ef85db3a378c390af35526f8c428cba3b86ad) Olivia Gobert-Hicks · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork805_oliviagoberthicks_UhwG827D.mp3)
-*   [**Episode 804**](/podcasts/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218) Luis Scott-Vargas · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork804_luisscottvargas_H3Ts83Ds.mp3)
+*   [**Episode 806**](/podcasts/681b2421afe0cd45f80146aae8a4fdf244785cc86219648f9673cc0d209fb9be) Angels, Part 1 · [MP3](https://media.ormos.uk/68/1b/681b2421afe0cd45f80146aae8a4fdf244785cc86219648f9673cc0d209fb9be.mp3?download=1)
+*   [**Episode 805**](/podcasts/4c9f6754c1b4c0bac7cb3c44b15ef85db3a378c390af35526f8c428cba3b86ad) Olivia Gobert-Hicks · [MP3](https://media.ormos.uk/4c/9f/4c9f6754c1b4c0bac7cb3c44b15ef85db3a378c390af35526f8c428cba3b86ad.mp3?download=1)
+*   [**Episode 804**](/podcasts/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218) Luis Scott-Vargas · [MP3](https://media.ormos.uk/a0/83/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218.mp3?download=1)

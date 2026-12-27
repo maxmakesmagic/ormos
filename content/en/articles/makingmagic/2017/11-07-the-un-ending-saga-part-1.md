@@ -194,7 +194,7 @@ Until then, may you never give up in your quest to make your dream become a real
 
 In this podcast, I explore *Magic*'s early sets and talk about the design innovations each one brought.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork484_earlymagicevolution.mp3)
+[Download MP3 Format](https://media.ormos.uk/f6/0b/f60ba53b6002660dbc7622f8f9c274df2f4f03ee2cafe43a92d6b2e4b7450087.mp3)
 
  
 
@@ -206,8 +206,8 @@ In this podcast, I explore *Magic*'s early sets and talk about the design innova
 
 The very first Hasbro-centric convention, called HASCON, was held in August. I was there, and this podcast is all about it.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork485_hascon2017.mp3)
+[Download MP3 Format](https://media.ormos.uk/70/2d/702d4e6c4573dfff250d8b6bde81a9b9a1867f60f256258f58091226c9de0cfc.mp3)
 
-*   [**Episode 483**](http://media.wizards.com/2017/podcasts/magic/drivetowork483_ixalan_pt-3.mp3) Ixalan, Part 3 (21.0 MB)
-*   [**Episode 482**](http://media.wizards.com/2017/podcasts/magic/drivetowork482_ixalan_pt-2.mp3) Ixalan, Part 2 (19.9 MB)
-*   [**Episode 481**](http://media.wizards.com/2017/podcasts/magic/drivetowork481_ixalan_pt-1.mp3) Ixalan, Part 1 (24.7 MB)
+*   [**Episode 483**](https://media.ormos.uk/c7/3a/c73a619f4d131eb95035bf00af5e4826bbee9f4d27c758e1ada42de9aabfc915.mp3) Ixalan, Part 3 (21.0 MB)
+*   [**Episode 482**](https://media.ormos.uk/32/b6/32b6e3b09f10be5fe7deb90928e15ca281851235abb76991559301b14206ca23.mp3) Ixalan, Part 2 (19.9 MB)
+*   [**Episode 481**](https://media.ormos.uk/93/f8/93f8c026c76ef21f43b885ac30b8bb10c6f479fd15092ca9193f5bc293c8e61c.mp3) Ixalan, Part 1 (24.7 MB)

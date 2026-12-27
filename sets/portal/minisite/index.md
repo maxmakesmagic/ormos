@@ -15,9 +15,9 @@ Portal and Portal The Second Age where the first two releases of the Magic: The 
 
 Set · Spoiler List · Checklist
 
-Portal · [46KB](https://web.archive.org/web/20090603131510/https://www.wizards.com/magic/generic/cardlists/Portal.txt) · [23KB](https://web.archive.org/web/20090603131510/https://www.wizards.com/magic/generic/cardlists/Portal_Checklist.html)
+Portal · [46KB](https://media.ormos.uk/ec/3b/ec3bca9adb96f7baae39c9c98d5e093baeff8b97dbb8946eb57168a11d4c93f0.txt) · [23KB](https://web.archive.org/web/20090603131510/https://www.wizards.com/magic/generic/cardlists/Portal_Checklist.html)
 
-Portal 2 · [52KB](https://web.archive.org/web/20090603131510/https://www.wizards.com/magic/generic/cardlists/Portal_Second_Age.txt) · [11KB](https://web.archive.org/web/20090603131510/https://www.wizards.com/magic/generic/cardlists/PSA_Checklist.txt)
+Portal 2 · [52KB](https://media.ormos.uk/c8/fe/c8feba908bffc5d6eb3878621a5b5d65c08754cfc640f6a77a2610fa5a012108.txt) · [11KB](https://media.ormos.uk/50/7f/507fdc3c459787619a3de31a9f108d10855c76467d3e9c8637ee50190f9029eb.txt)
 
 ## Art Preview
 

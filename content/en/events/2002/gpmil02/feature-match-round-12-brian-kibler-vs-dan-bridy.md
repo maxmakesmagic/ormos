@@ -314,7 +314,7 @@ Brian Kibler wins 2-1
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051127121646/http://www.wizards.com/magic/decks/gpmil02-bridy_dan.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Psychatog</h2>
@@ -371,4 +371,4 @@ Brian Kibler wins 2-1
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051127121646/http://www.wizards.com/magic/decks/gpmil02-kibler_brian.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/a2/94/a2946a33ce56d318f0c393e67ae7908ca7e77af2954a19cfdb5d2c9f5aa1a244.dec)

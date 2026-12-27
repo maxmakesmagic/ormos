@@ -981,7 +981,7 @@ Here is how the deck turned out:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/jm139_deadworld.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/53/08/53086a801f562b3a70bed3f555fac9e40bc2b61fa200d621bce5ffbb8f909706.dec">Download deck file</a></p>
 </section>
 
 **How The Deck Works**
@@ -1082,7 +1082,7 @@ Amazingly, the decklist I created when writing that paragraph changed very littl
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/jm139_huntedphantasm.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/53/e5/53e597ff09ce89a954f6ee6b056c49da6693e47f53cd4b130bc94dd05aaa77ca.dec">Download deck file</a></p>
 </section>
 
 **How The Deck Works**
@@ -1180,7 +1180,7 @@ What happened next was interesting. The deck seemed trapped between a traditiona
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/jm139_white.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/c6/4a/c64a6d0ea7f0097008eb42769f570789a94e0302cd7ba5b18422ef8ea80d950a.dec">Download deck file</a></p>
 </section>
 
 **How The Deck Works**
@@ -1288,7 +1288,7 @@ Deck, I dub thee...
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/jm139_golgari.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/87/14/87144b75cc56f6b5e43d284e4d039e75bc5438fce4b577d59aaa93f23cdd2af0.dec">Download deck file</a></p>
 </section>
 
 Think hard and have fun,

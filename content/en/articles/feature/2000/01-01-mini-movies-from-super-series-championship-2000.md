@@ -61,4 +61,4 @@ archive_source:
   sha256: 4756b3cd1365d49a93fbe995a1ac13963b2b185802db00b08a18830dd069b726
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/SS00/images/JSSSFMovie.MPG)\] Super Series Semifinals (455k MPEG)
+*   \[[view](https://media.ormos.uk/b3/18/b318fc73f9045bc242e11e89eab150e08e15dc37c5e20ae3c252a695be4cea76.mp4)\] Super Series Semifinals (455k MPEG)

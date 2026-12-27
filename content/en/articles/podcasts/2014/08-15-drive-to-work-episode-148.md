@@ -44,7 +44,7 @@ archive_source:
   sha256: d2e50e9fafad01be65ec45ae6111aa44a2435f3558c59da68f1d37addcc9c34e
 render_recovery: []
 ---
-[**Episode 148**](http://media.wizards.com/podcasts/magic/http://media.wizards.com/podcasts/magic/drivetowork148_unhingedpart2.mp3): *Unhinged, Part 2*(15.0 MB)
+[**Episode 148**](https://media.ormos.uk/19/da/19da6f92c1e7ef5f25b4ea2d5ee2ad06221f2b7972103943127a17e08a7669a9.mp3): *Unhinged, Part 2*(15.0 MB)
 
 My two podcasts today are Parts 2 and 3 of my five-part series on the design of the silver-bordered set *Unhinged*.
 

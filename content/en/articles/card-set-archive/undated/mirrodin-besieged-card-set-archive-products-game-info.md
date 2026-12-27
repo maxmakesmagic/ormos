@@ -82,7 +82,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 **Official Three-Letter Code:** MBS  
 **Twitter Hashtag:** #MTGMBS
 
-[FAQ](https://web.archive.org/web/20160719045018/https://archive.wizards.com/dci/downloads/MBS_FAQ_EN.rtf)
+[FAQ](https://media.ormos.uk/24/1e/241e0f7bbd6c0557c8ca662cd6b7c08db2536dbcc35cd981e96f9b454b0190c9.rtf)
 
 **Initial Concept and Game Design:** Mark L. Gottlieb (lead), Gregory Marques, Ken Nagle, Mark Rosewater, Mike Turian
 

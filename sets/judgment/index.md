@@ -48,15 +48,15 @@ The *Judgment* expansion includes randomly inserted foil-finished premium cards 
 - **Phantoms** - spirit creatures that never take damage.
 - **Erhnam Djinn** - he's back to dish out some pain.
 
-Have questions about the new mechanics? In a rules quandry? Check out the *Judgment*[Frequently Asked Questions](https://web.archive.org/web/20060323061423/http://www.wizards.com/dci/downloads/EN_JUD_FAQ.rtf).
+Have questions about the new mechanics? In a rules quandry? Check out the *Judgment*[Frequently Asked Questions](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf).
 
 ## Cardlists
 
-[![](https://i.ormos.uk/52/99/529967cb2c9fb4492531b7a8bb707a4ce40e0c62c3be07f6d9ffac0b34096633.jpg)](https://web.archive.org/web/20060323061423/http://www.wizards.com/magic/generic/cardlists/ju_spoiler_en.txt)[![](https://i.ormos.uk/b5/09/b5099e56db5f70081c8465973e660b046c55c6bf73822b80fd0836734ac6693f.jpg)](https://web.archive.org/web/20060323061423/http://www.wizards.com/magic/generic/cardlists/ju_checklist_en.txt)[![](https://i.ormos.uk/6a/be/6abeff4e08c0ccc1ce9094131496c4da46726ddf6b71dfbbb85ac32d74172207.jpg)](/sets/judgment/spoiler)
+[![](https://i.ormos.uk/52/99/529967cb2c9fb4492531b7a8bb707a4ce40e0c62c3be07f6d9ffac0b34096633.jpg)](https://media.ormos.uk/f9/52/f95270267a53d1446ce76c5828a4eef00a4d9b809878f2ff37913164e251d100.txt)[![](https://i.ormos.uk/b5/09/b5099e56db5f70081c8465973e660b046c55c6bf73822b80fd0836734ac6693f.jpg)](https://media.ormos.uk/17/b5/17b56d169412a96897d264171e654d495affce1ecca8d1d5ca19e14d6fc60391.txt)[![](https://i.ormos.uk/6a/be/6abeff4e08c0ccc1ce9094131496c4da46726ddf6b71dfbbb85ac32d74172207.jpg)](/sets/judgment/spoiler)
 
-[TXT](https://web.archive.org/web/20060323061423/http://www.wizards.com/magic/generic/cardlists/ju_spoiler_en.txt) (54k)
+[TXT](https://media.ormos.uk/f9/52/f95270267a53d1446ce76c5828a4eef00a4d9b809878f2ff37913164e251d100.txt) (54k)
 
-[TXT](https://web.archive.org/web/20060323061423/http://www.wizards.com/magic/generic/cardlists/ju_checklist_en.txt) (11k)
+[TXT](https://media.ormos.uk/17/b5/17b56d169412a96897d264171e654d495affce1ecca8d1d5ca19e14d6fc60391.txt) (11k)
 
 [Sortable](/sets/judgment/spoiler)
 

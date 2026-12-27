@@ -16,7 +16,7 @@ aliases:
 
 <em>Compiled by John Carter<br> Document last modified June 30, 2005</em>
 
-<em>[.RTF Version](http://www.wizards.com/dci/downloads/NinthEdition_FAQ_EN.rtf)</em>
+<em>[.RTF Version](https://media.ormos.uk/2a/63/2a63bfcaee6e6da84b7c846e938515de320960b1e9d9bd27f6625c1390eeb079.rtf)</em>
 
 
 

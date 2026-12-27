@@ -307,7 +307,7 @@ Until then, may you help your opponent discover the harsher side of *Amonkhet*.
 
 This is another in my series "20 Years, 20 Podcasts" where I talk in detail about all the *Magic* stuff that happened in a particular year.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork428_2015.mp3)
+[Download MP3 Format](https://media.ormos.uk/30/6b/306b9660a2fa8ca5a4f66fd5e89781553d5a7042c3410be0ea1a961b6dca3247.m4a)
 
  
 
@@ -319,8 +319,8 @@ This is another in my series "20 Years, 20 Podcasts" where I talk in detail abou
 
 This podcasts talks about all the different worlds we've visited over the years in various *Magic* expansions.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork429_planes.mp3)
+[Download MP3 Format](https://media.ormos.uk/55/0d/550d55087e0cb5511fd7f45575a116b92417692257b2b86fb620ab27aeb13028.m4a)
 
-*   [**Episode 427**](http://media.wizards.com/2017/podcasts/magic/drivetowork427_topdownvsbottomup.mp3) Top-Down vs. Bottom-Up (28.1 MB)
-*   [**Episode 426**](http://media.wizards.com/2017/podcasts/magic/drivetowork426_fightsilost.mp3) Fights I Lost (25.3 MB)
-*   [**Episode 425**](http://media.wizards.com/2017/podcasts/magic/drivetowork425_lessonslearned_bfz.mp3) Lessons Learned: Battle for Zendikar (26.5 MB)
+*   [**Episode 427**](https://media.ormos.uk/13/69/13690e68021b757245e89ad14e9fbe679936169c6dca1f8eba40ac833d75dec5.m4a) Top-Down vs. Bottom-Up (28.1 MB)
+*   [**Episode 426**](https://media.ormos.uk/b4/30/b430ecf934ea29fafb6ba22ae5923aa4e2b21756128a0cdd9135e84f50162dea.m4a) Fights I Lost (25.3 MB)
+*   [**Episode 425**](https://media.ormos.uk/65/6a/656a0be698115be03aa2d2837af2ce131608d1336400c1f2cc2d26298c1d3ac9.m4a) Lessons Learned: Battle for Zendikar (26.5 MB)

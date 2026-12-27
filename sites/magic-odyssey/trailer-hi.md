@@ -22,7 +22,7 @@
 
 <div id="trailer-files">
 <a href="https://media.ormos.uk/7f/db/7fdb9ff39b4f77de528934ac0e0ba1b8f45710d35e76ad92130f682d9da4bf5b.mp4" download="ODYSSEYlg.mp4">MP4 file</a>
-<a href="https://web.archive.org/web/20060622004440id_/http://shadow.wizards.com/magic/expert/odyssey/magicodyssey/ODYSSEYlg.mov" download="ODYSSEYlg.mov">Original QuickTime (22 MB)</a>
+<a href="https://media.ormos.uk/06/32/06323f4dd3a7dacc10ecf4d8d76105eb55154d3a72a7abd4d10003ae7b7640ce.mov" download="ODYSSEYlg.mov">Original QuickTime (22 MB)</a>
 <a href="/videos/7fdb9ff39b4f77de528934ac0e0ba1b8f45710d35e76ad92130f682d9da4bf5b">Video archive</a>
 </div>
 

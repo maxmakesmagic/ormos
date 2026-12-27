@@ -75,7 +75,7 @@ The ***Magic** 2014 Core Set* features 249 black-bordered cards, including rando
 
 **[Complete ***Magic** 2014 Core Set* Credits](/en/articles/feature/2013/05-20-magic-2014-core-set-credits)** 
 
-*   [***Magic** 2014* FAQ](https://web.archive.org/web/20130128000000/https://magic.wizards.com/en/node/634626) (or download [as DOC](https://web.archive.org/web/20130128000000/http://media.wizards.com/images/magic/tcg/products/m14/EN_MTGM14_FAQ.doc))
+*   [***Magic** 2014* FAQ](https://web.archive.org/web/20130128000000/https://magic.wizards.com/en/node/634626) (or download [as DOC](https://media.ormos.uk/b7/03/b7034c486f5aca6a49a6a380f8e6d49e8d1c091544a171142215ef0e09bbee34.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20130128000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

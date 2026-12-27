@@ -25,7 +25,7 @@ thumb: https://i.ormos.uk/bf/4b/bf4bbe7f88b419b84c1d0363504da9a9be32f9a8cdfa6197
 art: https://i.ormos.uk/98/7c/987c62252ece2b2931838bb9e5de8c6e394d7d7d30b61d008201b1acd4822ae8.webp
 art_source: https://media.wizards.com/2018/images/magic/m19/en_lDnjbEOfst.jpg
 ---
-[Watch the video](https://web.archive.org/web/20180624183739/https://magic.wizards.com/sites/mtg/files/5qy3cj2xub.mp4)
+[Watch the video](https://media.ormos.uk/40/72/40723e2f31e5ef47f9da51e5afdc7252626b74de5dca3a579bdfedfdf2941e9b.mp4)
 
 ## Play Your Way Prerelease July 7-8, 2018 | On Sale July 13, 2018 | #MTGM19
 

@@ -885,7 +885,7 @@ Wall of Schizophrenia
 
 "When the DCI discovers and investigates ratings based fraud, all tournaments that are discovered to have been fraudulent are removed from at the next ratings run i.e. the next time the database is updated.
 
-"For more information on the ELO systems, please see Appendix A of the [Universal Tournament Rules](https://web.archive.org/web/20020201000000/http://www.wizards.com/dci/downloads/UTR_Oct14.doc)."
+"For more information on the ELO systems, please see Appendix A of the [Universal Tournament Rules](https://media.ormos.uk/bf/69/bf6957bd7663f82d424640d4906bb4215c6db92d7a04e0d92aac0ac4d8e4b7a2.doc)."
 
 *February 19, 2002* 
 

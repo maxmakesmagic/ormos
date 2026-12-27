@@ -41,7 +41,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-[FAQ](/en/articles/faq/2004/05-19-fifth-dawn-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20060831231631/http://archive.wizards.com/dci/downloads/FifthDawnFAQ051904.rtf))
+[FAQ](/en/articles/faq/2004/05-19-fifth-dawn-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/5a/36/5a3632cbfee703ee8cce0eed68fec98e9c28c5c05b37dc3bbf98ed0116970f04.rtf))
 
 **Game Design:** Mark Rosewater (lead), Randy Buehler Jr., Aaron Forsythe, and Gregory Marques
 

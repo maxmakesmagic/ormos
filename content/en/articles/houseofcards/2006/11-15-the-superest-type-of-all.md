@@ -776,7 +776,7 @@ The first one comes from Matopi. I picked it for two reasons. It's completely of
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm45-dec1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/bd/bb/bdbb2a39f7aaa4d495edd05668eed513f39d99c1ddcc6b1ac279ce38c3e877f7.dec">Download deck file</a></p>
 </section>
 
 While a good deck can be hard to find, an entertaining description of good deck is even more elusive. Here's what Matopi had to say:
@@ -909,7 +909,7 @@ Note that Stonebrow will pump up creatures with trample even if *he* doesn't att
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm45-dec2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e3/10/e310a454548dce0a3fb4f502b9c673aca540bbe466f362d97724deabf43bd80f.dec">Download deck file</a></p>
 </section>
 
 I threw in a single copy of Verdeloth the Ancient because, well, he produces and pumps up Saprolings. Other one-ofs that would be fun and synergistic include Borborygmos (who "combos" with Stonebrow and is good with tokens), and the timeshifted Jolrael, Empress of Beasts (whose land-animation works well with Gruul War Plow, and works even better with both the Plow and Stonebrow).
@@ -962,7 +962,7 @@ Meanwhile, Egemen Tanik had a slightly different plan. Instead of using Mishra t
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm45-dec3.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a2/01/a201d89999f139edb39432e8afd115e224f1a685a3dee26f79655308f6ee813d.dec">Download deck file</a></p>
 </section>
 
 Until next time, enjoy some legends this fall!

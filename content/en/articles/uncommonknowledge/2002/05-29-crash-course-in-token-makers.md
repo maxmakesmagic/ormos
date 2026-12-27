@@ -79,7 +79,7 @@ And, boy, did that question stump me at the time. I fumbled around for an explan
 
 Flash forward not even a week, and Aaron sends out e-mails saying we're doing Token Week! What a coincidence, eh? By this time I had already checked in on the **Magic** Comprehensive Rulebook and come away with a good explanation for tokens. From the glossary of the comprehensive rules: “A token is an object in play representing a noncard permanent created by a spell or ability.” 
 
-Fair enough. But where do tokens come from, and what do they do? The Comprehensive Rules answered this question as well, and you can read over section 216 in the [rules](https://web.archive.org/web/20020529000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/oracle/MagicCompRules_022002.doc) for yourself, or refer to the sidebar in [Mark's Monday column](/en/articles/makingmagic/2002/05-27-tokens-of-my-affection).
+Fair enough. But where do tokens come from, and what do they do? The Comprehensive Rules answered this question as well, and you can read over section 216 in the [rules](https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc) for yourself, or refer to the sidebar in [Mark's Monday column](/en/articles/makingmagic/2002/05-27-tokens-of-my-affection).
 
 So now that we've defined what makes a token creature, let's take a look at various milestones in token creature history.
 

@@ -245,7 +245,7 @@ I continue Double Scoop month, where I have two podcasts per week (my getting to
 *   [**Episode 53**](https://media.ormos.uk/55/c0/55c01880119c30c10689cc4241a1dfc30f10176758cd3e7ad1db119adf9a03fa.mp3) : *Tales from the Boat* (12.9 MB)
 *   [**Episode 52**](https://media.ormos.uk/06/6b/066bb1030f29a9022007da0e340a3141c878b30cdb11e8a9155891bb92268117.mp3) : *Black* (12.8 MB)
 *   [**Episode 51**](https://media.ormos.uk/e1/13/e113d60271520a12bc0a8f180205422838929484ec50a4e4522598ffce097281.m4a) : *Scars of Mirrodin, Part 4* (12.9 MB)
-*   [**Episode 50**](http://media.wizards.com/podcasts/magic/drivetowork40scarsofmirrodin3.mp3) : *Scars of Mirrodin, Part 3* (13.9 MB)
+*   [**Episode 50**](https://media.ormos.uk/ff/6a/ff6a2ba5d1304ec35256a21b9c880898f683c38b78b1cc8e605e98f1b561c1d7.mp3) : *Scars of Mirrodin, Part 3* (13.9 MB)
 *   [**Episode 49**](https://media.ormos.uk/b8/ca/b8ca81397e0d25d4e0f9b0c2061288152cd8e0252947845b65ea3a4e579151b5.mp3) : *Scars of Mirrodin, Part 2* (12.7 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/makingmagic/undated/drive-to-work-podcast-archive)

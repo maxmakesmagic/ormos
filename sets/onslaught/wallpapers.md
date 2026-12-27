@@ -29,15 +29,15 @@ How to install for a pc:
 - Right-click on the wallpaper in your browser
 - Choose 'set as wallpaper'
 
-[![Onslaught wallpaper 1](https://i.ormos.uk/13/92/1392708e9e72920d8be6a7ae97671dfaf7c990ae284c6cc5a5bf6d875e34dd75.jpg)](http://www.wizards.com/global/images/magic_ONwallpaper1024EN01_image.jpg)
+[![Onslaught wallpaper 1](https://i.ormos.uk/13/92/1392708e9e72920d8be6a7ae97671dfaf7c990ae284c6cc5a5bf6d875e34dd75.jpg)](https://i.ormos.uk/0a/01/0a011e03a1e9d5969ba1e1bf7fa04cec48b6456f9f10cf4a1499a3916538239e.jpg)
 
-[1024x768](http://www.wizards.com/global/images/magic_ONwallpaper1024EN01_image.jpg)\
-[800x600](http://www.wizards.com/global/images/magic_ONwallpaper800EN01_image.jpg)
+[1024x768](https://i.ormos.uk/0a/01/0a011e03a1e9d5969ba1e1bf7fa04cec48b6456f9f10cf4a1499a3916538239e.jpg)\
+[800x600](https://i.ormos.uk/6f/b8/6fb8e34c6780b74cc8af42448e414f36222c9e06e90de06c0b429541fc56f07b.jpg)
 
-[![Onslaught wallpaper 2](https://i.ormos.uk/a6/98/a6986219e62e811310417c659853240396f9c971583366480acd4c4e68635363.jpg)](http://www.wizards.com/global/images/magic_ONwallpaper1024EN02_image.jpg)
+[![Onslaught wallpaper 2](https://i.ormos.uk/a6/98/a6986219e62e811310417c659853240396f9c971583366480acd4c4e68635363.jpg)](https://i.ormos.uk/b3/ca/b3caba6e9ac52801909f6af8d55703ddae6ef99ebdfab26ea6415b2341914c03.jpg)
 
-[1024x768](http://www.wizards.com/global/images/magic_ONwallpaper1024EN02_image.jpg)\
-[800x600](http://www.wizards.com/global/images/magic_ONwallpaper800EN02_image.jpg)
+[1024x768](https://i.ormos.uk/b3/ca/b3caba6e9ac52801909f6af8d55703ddae6ef99ebdfab26ea6415b2341914c03.jpg)\
+[800x600](https://i.ormos.uk/04/81/0481ecb366d48bbe358a2e328cd369590b631496932601914c0392c70b5482db.jpg)
 
 ## Onslaught Screensavers
 

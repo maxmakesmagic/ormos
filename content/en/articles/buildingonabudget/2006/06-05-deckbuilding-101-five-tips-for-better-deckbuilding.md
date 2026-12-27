@@ -1363,7 +1363,7 @@ The flip side of not enough mana sources is too many mana sources.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_ChedderCommando.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/24/2a/242a451fb97170b5ae387731e71ec17884a16165c5303fa3fc1140aeba547440.dec">Download deck file</a></p>
 </section>
 
 This deck ends curving at three mana – and the average cost of the spells in this deck is only two mana. Twenty-Eight lands in this deck are way too many – that's about 50% land! This deck can expect to draw a land every other turn during the game, meaning that ChedderCommando would only see seven to eight spells and seven to eight lands by turn 7 of the game. Those excess lands would be useless, because none of the cards need to get past three mana. 
@@ -1412,7 +1412,7 @@ The last example involves having too few colored lands in your deck.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_Zamm.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/5c/58/5c58c9720c0b6d4b487b32cd963acd31cde1a1b022f10074def10c3be2faf004.dec">Download deck file</a></p>
 </section>
 
 I goldfished all three of the above decks a dozen times, and Zammm's gave me the most troubles of the three. I drew enough lands each game, but they were often of the wrong colors. Unholy Grotto, Guardian Idol, and Darksteel Citadel all produce colorless mana. This leaves only eight sources of Black mana for fifteen black spells (not including the double-Black activation on Cranial Plating, or the single-Black activation cost on Unholy Grotto) and only four sources of Blue mana for four Blue cards (not counting Roofstalker Wight's activation cost).
@@ -1484,7 +1484,7 @@ In a sixty-card deck, you have pretty decent odds of seeing Shock before the gam
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_YesterdaysFate.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/bb/f4/bbf4ad49b74ab34fba9605452af024049604b587199f0217ce001c38e0748ca8.dec">Download deck file</a></p>
 </section>
 
 From Yesterdays Fate's post: “The deck is over 60 \[cards\], but with purpose. The old version of this deck could go through half of its old 90 card library in just two or three turns once it hit the mana to start off the combo with Dwarven Patrol.”
@@ -1545,7 +1545,7 @@ We might be seeing more of this deck again soon….
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_hyperwebman.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/36/57/36576440b2f6a71e33759e285019992676681180bcd2705fdf0666585c895050.dec">Download deck file</a></p>
 </section>
 
 From hyperwebman's post: “The strategy is really easy, even for beginners: Use mana acceleration to play 5/4 Tangle Golems for 0 (!) on turn 4, and then boost them so on turn 5 you can have a 12/11 trample flying common ready to attack!”
@@ -1596,7 +1596,7 @@ On the flip side, don't be a slave to your theme. Just because you're focusing o
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_ToshiUmezawa.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ef/52/ef520afd8feafe64f07f3c915d23dcab33839f051fe1fc6f8f7de876c6f4ca52.dec">Download deck file</a></p>
 </section>
 
 Clockwork Beetle is pretty bad unless you get several counters onto it – but for the most part, it will only get one counter upon the death of Workers, Stingers, or Sliths. This slot might be better served by something higher on the mana-curve (such as Clockwork Dragon or Triskelion), or by a non-counter artifact creature (Juggernaut, Lodestone Myr, and Thermal Navigator come to mind). 
@@ -1646,7 +1646,7 @@ As a general rule of thumb, the higher the mana-cost, the more powerful the effe
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb62_DiabloWong.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/b0/6c/b06c5c9e29de04b56df865e755a7abc39d1f61cf9ee45a198efee4bf47914918.dec">Download deck file</a></p>
 </section>
 
 This deck has a sound premise – accelerate to nine mana to get Grozoth, which in turn lets you play Myojin of Life's Web for a bazillion power worth of creatures. There isn't much the deck can do between three and nine mana though, which is a problem – unless you get to Grozoth, chances are Llanowar Elves, Sakura-Tribe Elders and Wood Elves are not going to win the game, even when augmented by Blanchwood Armor. The deck jumps straight from three-mana creatures to nine-mana creatures without anything in between, leaving the deck extremely vulnerable early-to-mid game.

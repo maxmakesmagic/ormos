@@ -315,7 +315,7 @@ I started a mega-series I called "Question Mark Mailbags" where I ask for the au
 
 ![](http://media.wizards.com/2017/images/daily/MM2017_4.png)
 
-This column was based on a two-part "Drive to Work" podcast on the creative process ([Part 1](http://media.wizards.com/2015/podcasts/magic/drivetowork264_creativeprocesspart1.mp3) and [Part 2](http://media.wizards.com/2015/podcasts/magic/drivetowork265_creativeprocesspart2.mp3)). In this column, I lay out a basic structure of how one can go from a blank page to a finished product. If you struggle with the creative process, this article might be helpful as a possible means to create a structure to follow.
+This column was based on a two-part "Drive to Work" podcast on the creative process ([Part 1](https://media.ormos.uk/ac/99/ac996624d7318bdb413b2ef9b797f67ab329a2939ba319ad42cac4fd853768b1.mp3) and [Part 2](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3)). In this column, I lay out a basic structure of how one can go from a blank page to a finished product. If you struggle with the creative process, this article might be helpful as a possible means to create a structure to follow.
 
 * * *
 
@@ -935,7 +935,7 @@ Until then, may you find something you love and get the chance to do it for eigh
 
 This is another in my "20 Lessons, 20 Podcasts" series where I go over the 20 lessons from my 2016 GDC Speech (I did a three-part article version [here](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [here](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [here](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3)). Today's lesson is number thirteen: Make the fun part also the correct...
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork434_20lessons_fun.mp3)
+[Download MP3 Format](https://media.ormos.uk/0c/c7/0cc71a3ac1bc211a36a3d58f37ed948b88b6e668c6e7a34ca7b843e9ba2c3ac8.mp3)
 
  
 
@@ -947,8 +947,8 @@ This is another in my "20 Lessons, 20 Podcasts" series where I go over the 20 le
 
 R&D has a sign hanging on our walls explaining the principles of *Magic* R&D. In this podcast, I walk through all the items on the list and explain why they're important and how they impact the way R&D makes *Magic*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork435_principles-magic-rnd.mp3)
+[Download MP3 Format](https://media.ormos.uk/83/ed/83ed9ba443334eb7efeee004ea929d3bc0bed4bdbae51d8e038b10d3674b8da1.mp3)
 
-*   [**Episode 433**](http://media.wizards.com/2017/podcasts/magic/drivetowork433_story-through-tcg.mp3) Telling a Story Through a Trading Card Game (22.0 MB)
-*   [**Episode 432**](http://media.wizards.com/2017/podcasts/magic/drivetowork432_guildpact-pt-3.mp3) *Guildpact*, Part 3 (25.9 MB)
-*   [**Episode 431**](http://media.wizards.com/2017/podcasts/magic/drivetowork431_guildpact-pt-2.mp3) *Guildpact*, Part 2 (25.9 MB)
+*   [**Episode 433**](https://media.ormos.uk/5b/c0/5bc09e17283513fe188f1d50dcd1efb16b3a58cf2260ba44622a3399ced9a89a.m4a) Telling a Story Through a Trading Card Game (22.0 MB)
+*   [**Episode 432**](https://media.ormos.uk/93/a0/93a0b1005c70cf7bb7b52a77de088cabf20b3015bd26ba7d1b920c06d9acab85.m4a) *Guildpact*, Part 3 (25.9 MB)
+*   [**Episode 431**](https://media.ormos.uk/33/e4/33e42ba797610f32e94ba0c5fadda748123ea540c90741bc6609fb5f6969233b.m4a) *Guildpact*, Part 2 (25.9 MB)

@@ -307,10 +307,10 @@ Until then, may you produce a million words about something you love.
 
 This podcast is all about the decisions game designers have to set up for the players to make. I talk about an important distinction between those choices. This podcast is based on a two-part column I wrote called "Decisions, Decisions" ([Part 1](/en/articles/makingmagic/2009/07-27-decisions-decisions-part-i) and [Part 2](/en/articles/makingmagic/2009/08-10-decisions-decisions-part-ii)).
 
-*   [**Episode 299**](http://media.wizards.com/2016/podcasts/magic/drivetowork299_choicevsoption.mp3) Choices vs. Options (19.1 MB)
-*   [**Episode 298**](http://media.wizards.com/2016/podcasts/magic/drivetowork298_starwarstcg.mp3) *Star Wars Trading Card Game* (17.9 MB)
-*   [**Episode 297**](http://media.wizards.com/2016/podcasts/magic/drivetowork297_creaturetypes.mp3) Creature Types (18.1 MB)
-*   [**Episode 296**](http://media.wizards.com/2016/podcasts/magic/drivetowork296_dreamjob.mp3) Dream Job (16.1 MB)
-*   [**Episode 295**](http://media.wizards.com/2016/podcasts/magic/drivetowork295_chickenrabbitdonkey.mp3) Chicken Rabbit Donkey (22.1 MB)
+*   [**Episode 299**](https://media.ormos.uk/55/a3/55a3e2ef5d2b86b5a545a4727812b45e78500e6dda8461e989753f8b75b1e284.mp3) Choices vs. Options (19.1 MB)
+*   [**Episode 298**](https://media.ormos.uk/40/f5/40f5eb9138c47a6021c006b34d4cd4d785bbd08cb4f6cfb02fc360be98edd386.mp3) *Star Wars Trading Card Game* (17.9 MB)
+*   [**Episode 297**](https://media.ormos.uk/0d/d3/0dd3354c1a5b979ada8df95936e895a0afbace6ae209fd155bcc6e2966c1581f.mp3) Creature Types (18.1 MB)
+*   [**Episode 296**](https://media.ormos.uk/cd/55/cd556e6d3903d492595c19825131d368e9249465c87dec0cba54ce725423905a.mp3) Dream Job (16.1 MB)
+*   [**Episode 295**](https://media.ormos.uk/53/30/5330bac02dda3fd2a4b37f995845343f8cd93872b92f66a0fcbdb07e821e2289.mp3) Chicken Rabbit Donkey (22.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

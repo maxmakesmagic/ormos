@@ -592,11 +592,11 @@ All files are Windows Media Player format.
 
 *   [Hall of Fame Highlight Reel](https://media.ormos.uk/31/0f/310f8668d780468958e71f1fc53ee86f0f5b87ab2c43fc9a035d35eab85805b8.mp4) (53 MB)
 *   [2005 Worlds: Tommi Hovi Interview](https://media.ormos.uk/0e/ae/0eae68efefa0630fc2bf4498480e4f082262b9b4e0f8b183425255cb4b1710c1.mp4) (3.1 MB)
-*   [Pro Tour-Los Angeles 1997 Awards Ceremony](http://webcast2.wizards.com/archives/Hovi/PTLA97%20Awards%20Ceremony_WM9_256Kbps_download_NTSC_ConstrainedVBR.wmv.zip) (28 MB)  
+*   [Pro Tour-Los Angeles 1997 Awards Ceremony](https://media.ormos.uk/d4/c4/d4c4df8229971e47d662c9162ab0e8afbcf3da93dee4bd51e39cbfab68bd3d9b.mp4) (28 MB)  
 
-*   [Pro Tour-Los Angeles 1997 Semifinal: Tommi Hovi vs. Alan Comer](http://webcast2.wizards.com/archives/Hovi/PTLA97%20Hovi%20-%20Comer%20Semi-Finals%203_WM9_256Kbps_download_NTSC_ConstrainedVBR.wmv.zip) (13 MB)  
+*   [Pro Tour-Los Angeles 1997 Semifinal: Tommi Hovi vs. Alan Comer](https://media.ormos.uk/8d/2e/8d2e7f73739073a0e0dd0c3c08aff5d0d2e707bc01acc3f25c70e031e749976d.mp4) (13 MB)  
 
-*   [Pro Tour-Los Angeles 1997 Interview](http://webcast2.wizards.com/archives/Hovi/PTLA97%20Interview%20-%20Tommi%20Hovi_WM9_256Kbps_download_NTSC_ConstrainedVBR.wmv.zip) (3.1 MB)  
+*   [Pro Tour-Los Angeles 1997 Interview](https://media.ormos.uk/44/ab/44ab66d5aac73411361aad94d088c68f7148be482746ad58f2e64eff1c542696.mp4) (3.1 MB)  
 
 ### Photo Gallery
 

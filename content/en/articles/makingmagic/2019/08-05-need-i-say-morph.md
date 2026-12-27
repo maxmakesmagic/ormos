@@ -200,7 +200,7 @@ Until then, may you enchant Gift of Doom on your [Vesuvan Shapeshifter](https://
 
 This is part one of a four-part series on card-by-card design stories from *Modern Horizons*.
 
-[Listen and read the transcript](/podcasts/0f42343f19654e93bfe048716bea78f2f93c682e024da7dc75f28279d8c59a5f) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork659_modernhorizonscardspart1_WeL2j3o0.mp3)
+[Listen and read the transcript](/podcasts/0f42343f19654e93bfe048716bea78f2f93c682e024da7dc75f28279d8c59a5f) · [Download MP3 Format](https://media.ormos.uk/0f/42/0f42343f19654e93bfe048716bea78f2f93c682e024da7dc75f28279d8c59a5f.mp3?download=1)
 
   
 
@@ -212,8 +212,8 @@ This is part one of a four-part series on card-by-card design stories from *Mode
 
 This is part two of a four-part series on card-by-card design stories from *Modern Horizons*.
 
-[Listen and read the transcript](/podcasts/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork660_modernhorizonscardspart2_fjUe88tI.mp3)
+[Listen and read the transcript](/podcasts/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5) · [Download MP3 Format](https://media.ormos.uk/fa/8f/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5.mp3?download=1)
 
-*   [**Episode 658**](/podcasts/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0) Split Cards · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork658_splitcards_HjD8ILd3.mp3)
-*   [**Episode 657**](/podcasts/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2) Innovation Products · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork657_innovationproducts_Hd8U32Il.mp3)
-*   [**Episode 656**](/podcasts/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981) *Modern Horizons* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork656_modernhorizons_fjY49Ii4.mp3)
+*   [**Episode 658**](/podcasts/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0) Split Cards · [MP3](https://media.ormos.uk/22/16/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0.mp3?download=1)
+*   [**Episode 657**](/podcasts/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2) Innovation Products · [MP3](https://media.ormos.uk/25/8e/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2.mp3?download=1)
+*   [**Episode 656**](/podcasts/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981) *Modern Horizons* · [MP3](https://media.ormos.uk/5c/58/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981.mp3?download=1)

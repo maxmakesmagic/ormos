@@ -74,7 +74,7 @@ This 167-card set continues the themes of the Mirage set, including phasing and 
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Traditional, Korean
 
-[FAQ](https://web.archive.org/web/20160719044613/http://archive.wizards.com/dci/downloads/FAQ_Visions_EN.doc)
+[FAQ](https://media.ormos.uk/c3/b5/c3b5a0ee7f56fc7bed41cb41d48fcd0db34263b897017fdd3099544cbc4dcba2.doc)
 
 **Design Team:** Bill Rose (lead), Charlie Catino, Don Felice, Howard Kahlenberg, Joel Mick
 

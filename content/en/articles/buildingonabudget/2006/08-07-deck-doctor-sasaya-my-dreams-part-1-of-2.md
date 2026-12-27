@@ -413,7 +413,7 @@ Welcome back to Building on a Budget! In this week's column, we're going to take
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb71_Sasaya1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/6c/84/6c84ad7bed64b26a542c412d34dce0b1665bf622c0ca63ec9968a38810c1b3d1.dec">Download deck file</a></p>
 </section>
 
 > <figure class="card-frame"><a><img alt="Sasaya, Orochi Ascendant" src="https://i.ormos.uk/9d/04/9d045780320dd62f28e8d2d0673f0b78445c33482512c997df677c176a9ec785.jpg"></a></figure>
@@ -502,7 +502,7 @@ When you're playing a combo deck, you want each of the cards to either directly 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb71_GrandSpree.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/7a/46/7a461b3c3fd00388b71fe3e8a5eff1c053778009d73145122cfac0a082b552b7.dec">Download deck file</a></p>
 </section>
 
 **Combo Pieces**: Neurok Transmuter, March of the Machines, Hearth Kami, Shattering Spree, Mycosynth Lattice  
@@ -571,7 +571,7 @@ Here's the first round of changes I made:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb71_Sasaya2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/5d/d2/5dd21bf63ce373a60284f31134f401a8d8bc993a4306d67561bd7ba9d24de70a.dec">Download deck file</a></p>
 </section>
 
 Before I get into the explanations for the changes made above, let me take a moment to address the high number of rares in this deck. This deck has twelve rares (the highest number I've included in a deck for a while), and the total cost of the first version of this deck comes to around twenty tickets (Three tickets for Howling Mines, one ticket for Azusa, half a ticket for the other rares). The upper range of cost I've allowed myself in this column is thirty tickets (remember, all builds are by ***Magic** Online* prices), so this deck, while pricier than a few others in past weeks, is still well within a budget range.
@@ -648,7 +648,7 @@ Last, I added in Sensei's Divining Tops to the deck. These were in place of the 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb71_Sasaya3.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/67/d1/67d1e2063ef2a272817a4249a1f48dcf31b08a533bfe0c2d7a4e88987f180e48.dec">Download deck file</a></p>
 </section>
 
 **Out**: 4 Howling Mine, 3 Walking Archive, 1 Azusa, 1 Civic Wayfinder  

@@ -734,7 +734,7 @@ Just for fun, this deck has a Krosan Cloudscraper.
 </div>
 </div>
 </div>
-<p><a href="http://wizards.com/magic/decks/houseofcards/cm79_Ouphe.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/b1/82/b18224de6b77001835a693628e8c2ab46d9f086b689d4954a277cea5378c839b.dec">Download deck file</a></p>
 </section>
 
 If you move to Extended and beyond, you get a number of excellent pump spells like Sylvan Might, Reckless Charge, and Elvish Fury. Once you pump your Ouphe up to mythic proportions, Seize the Day might be a nice game-ender (especially in multiplayer).
@@ -795,7 +795,7 @@ Just for fun, this deck has no rares.
 </div>
 </div>
 </div>
-<p><a href="http://wizards.com/magic/decks/houseofcards/cm79_Locket.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/18/04/18046077245c5311b029d29003691a02d366fbc33d9256263e574d55fa4d9502.dec">Download deck file</a></p>
 </section>
 
 If Teferi, Mage of Zhalfir is getting you down, you can always swap Search for Tomorrow for Into the North, trade the basic lands for snow-covered basics, and add some copies of Mouth of Ronom. You could also punch a wall.

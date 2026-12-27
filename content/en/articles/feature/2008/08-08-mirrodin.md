@@ -87,7 +87,7 @@ The *Mirrodin* expansion includes randomly inserted foil-finished premium cards 
 
 Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, seeking the secrets of her past, daring the perils of her present.
 
-[Download a sample chapter](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/mir_sample_chapter.pdf) (227k - pdf)
+[Download a sample chapter](https://media.ormos.uk/67/ec/67ecc24ec9d01d82321a9f16f33f5432040a21c67ad599d363a7639c6dc636ca.pdf) (227k - pdf)
 
 ### Cardlists & FAQs
 
@@ -100,7 +100,7 @@ Across the harsh landscape of *Mirrodin*, an orphaned elf must make her way, see
 #### Faqs
 
 *   [Online FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2)
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads//MirrodinFAQ091103.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf)
 
 (For the Mirrodin FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).) 
 
@@ -140,9 +140,9 @@ In addition, *Mirrodin* marks the beginning of a new story with new characters. 
 
 ### Exclusive *Mirrodin* Desktop Images
 
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/sunseeker_thumb.jpg) [1024x768](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/sunseeker_1024x768.jpg)
-    [800x600](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/sunseeker_800x600.jpg)
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/platinum_thumb.jpg) [1024x768](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/platinum_1024x768.jpg)
-    [800x600](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/platinum_800x600.jpg)
-*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/pentavus_thumb.jpg) [1024x768](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/pentavus_1024x768.jpg)
-    [800x600](https://web.archive.org/web/20080808000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/expert/mirrodin/wallpaper/pentavus_800x600.jpg)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/sunseeker_thumb.jpg) [1024x768](https://i.ormos.uk/1f/11/1f119f614918635076d7ed2051ebecfecb446d22b759192c09ffefa886e5cbef.jpg?v=1f119f614918)
+    [800x600](https://i.ormos.uk/4c/e5/4ce5328d13553daf1b392ec4307faa866e50f2030ec3d1dc80cdb9685c0d063b.jpg?v=4ce5328d1355)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/platinum_thumb.jpg) [1024x768](https://i.ormos.uk/18/e4/18e4f230a1b93cbc1b135a624848f9c4b24c73681c8998d47cd191cdee309466.jpg?v=18e4f230a1b9)
+    [800x600](https://i.ormos.uk/f6/d1/f6d15aa5cc4005d7a491d8d663769c0f4068a132feb4d0d9eeee4ba8c5423c88.jpg?v=f6d15aa5cc40)
+*   ![](https://media.magic.wizards.com/image_legacy_migration/magic/expert/mirrodin/wallpaper/pentavus_thumb.jpg) [1024x768](https://i.ormos.uk/23/6b/236bde05d22b06762f450191d3315a2c10e95375dcabb12f4090a5707e5656f0.jpg?v=236bde05d22b)
+    [800x600](https://i.ormos.uk/ad/1e/ad1e4bf2a0e34ee4ef88a70b1c3081b2d4f6cda7281e0261b8611052d38acdda.jpg?v=ad1e4bf2a0e3)

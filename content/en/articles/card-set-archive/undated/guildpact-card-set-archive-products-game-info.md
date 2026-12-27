@@ -80,7 +80,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160707025625/https://archive.wizards.com/dci/downloads/GPTFAQ122205_EN.doc)
+[FAQ](https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc)
 
 **Game Design:** Mike Elliott (lead), Aaron Forsythe, Devin Low, and Brian Schneider
 
@@ -98,6 +98,6 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/34/50/3450346d7190b4c7c2c4e27aef6ace27c39b606a9f9c554a428bf63c66306f3a.png)FAQ](https://web.archive.org/web/20160707025625/http://archive.wizards.com/dci/downloads/gptfaq122205_en.doc)
+[![](https://i.ormos.uk/34/50/3450346d7190b4c7c2c4e27aef6ace27c39b606a9f9c554a428bf63c66306f3a.png)FAQ](https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc)
 
 </div>

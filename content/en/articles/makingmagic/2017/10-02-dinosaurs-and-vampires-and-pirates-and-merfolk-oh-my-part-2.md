@@ -309,7 +309,7 @@ Until then, may you find the tribe that speaks to you.
 
 For this podcast, I talk about how you can keep things feeling different in a game that's constantly making new content.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork474_keepingthingsdifferent.mp3)
+[Download MP3 Format](https://media.ormos.uk/2b/1e/2b1ed68682692097f3402b160f3779b7cfb5b87a5fe6cbacc5090a0084ef100e.mp3)
 
  
 
@@ -321,8 +321,8 @@ For this podcast, I talk about how you can keep things feeling different in a ga
 
 In this podcast, I talk about how players can best give their input about *Magic*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork475_givinginput.mp3)
+[Download MP3 Format](https://media.ormos.uk/b3/4e/b34e434c541100d5a25083283f2ba48961fcdfffb37673dfb5010716ee63ac4a.mp3)
 
-*   [**Episode 473**](http://media.wizards.com/2017/podcasts/magic/drivetowork473_gavinverhey.mp3) Gavin Verhey (4.6 MB)
-*   [**Episode 472**](http://media.wizards.com/2017/podcasts/magic/drivetowork472_20lessons_designingcomponents.mp3) 20 Lessons: Designing Components (25.1 MB)
-*   [**Episode 471**](http://media.wizards.com/2017/podcasts/magic/drivetowork471_sdcc2017.mp3) San Diego Comic-Con 2017 (23.0 MB)
+*   [**Episode 473**](https://media.ormos.uk/13/4c/134c02819904b69c06259916d03ee7c53c8dc3e6ee655c60d7828e8e7931613f.mp3) Gavin Verhey (4.6 MB)
+*   [**Episode 472**](https://media.ormos.uk/18/cd/18cd706b4ff0ad1c28975fc6866cbd3de9cf64ed8da55664dadd1838d6e2f137.mp3) 20 Lessons: Designing Components (25.1 MB)
+*   [**Episode 471**](https://media.ormos.uk/14/65/146545894a4c4dc18b4714b7f06eaf110684646a07bd37b800d98311c2450178.mp3) San Diego Comic-Con 2017 (23.0 MB)

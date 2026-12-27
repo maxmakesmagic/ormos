@@ -37,8 +37,8 @@ To learn more, go to [The Brothers' War product page](/sets/antiquities/book).
 
 ## Cardlists
 
-- [Spoiler List](https://web.archive.org/web/20080420024136/http://www.wizards.com/magic/generic/cardlists/Antiquities.txt)
-- [Checklist](https://web.archive.org/web/20080420024136/http://www.wizards.com/magic/generic/cardlists/Antiquities_Checklist.txt)
+- [Spoiler List](https://media.ormos.uk/ca/d0/cad0cb7562b4a1b1182a20bab13b6ba8320a39d0fca9f7d33d7e26bd2808462f.txt)
+- [Checklist](https://media.ormos.uk/32/ce/32ce66f305060e725d50cafd8ff0bc39ae136f4736bfacecf43e71bf2359b643.txt)
 
 ## Famous Cards
 

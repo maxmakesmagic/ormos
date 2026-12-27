@@ -72,8 +72,8 @@ Mechanics introduced in *Ice Age* include:
 
 #### Cardlists
 
-*   [*Ice Age* Spoiler List](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/Ice_Age.txt)
-*   [*Ice Age* Checklist](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/Ice_Age_Checklist.txt)
+*   [*Ice Age* Spoiler List](https://media.ormos.uk/33/3c/333c20c316c03da254156e0ff5fad19a92a16e955d0d9f3ad4f14f2dc6076b03.txt)
+*   [*Ice Age* Checklist](https://media.ormos.uk/4d/84/4d8486095257fb55eb6ded481e1b274272a0b97c5c4f02e18e4fadba8d62ec83.txt)
 *   [DE *Ice Age* Checklist](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/Ice_Age_German.html)
 *   [FR *Ice Age* Checklist](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/Ice_Age_French.html)
 *   [IT *Ice Age* Checklist](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/Ice_Age_Italian.html)

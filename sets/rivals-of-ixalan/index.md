@@ -30,7 +30,7 @@ thumb: https://i.ormos.uk/71/c0/71c098c81495aa2373f37a1c9bba7c3a88ebb1ede672f287
 art: https://i.ormos.uk/04/f7/04f7f0fd6ce60b9a7349a6d9e481ea3a952f5fc14145c2eed8edb2f447ba0aed.webp
 art_source: https://media.wizards.com/2023/images/featured/en_HhvZZ3nIia.jpg
 ---
-[Watch the video](https://web.archive.org/web/20190311060536/https://magic.wizards.com/sites/mtg/files/RIX_Header_3_0.mp4)
+[Watch the video](https://media.ormos.uk/63/3c/633c7ee23ff2a01be75d5449dee240b3290aac5fb490b68b28d2b4491927cec3.mp4)
 
 ![Stake Your Claim](https://i.ormos.uk/f6/d4/f6d414214c2995749ac1899024d1d9646762421e8cc75bd92386fa50f16767e2.png)
 

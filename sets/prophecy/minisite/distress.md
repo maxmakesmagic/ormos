@@ -26,7 +26,7 @@ supplemental_sources:
 
 [Decklist](#decklist) · [Strategy](#strategy)
 
-[Download distress.xml](http://www.wizards.com/Magic/expert/Prophecy/distress.xml) for *Magic: Interactive Encyclopedia*.
+[Download distress.xml](https://media.ormos.uk/78/33/78339d27b49d028f6b4b82a378d7181057a619ddda26220c71a4120ce8024310.xml) for *Magic: Interactive Encyclopedia*.
 
 <h3 id="decklist">Decklist</h3>
 
@@ -86,7 +86,7 @@ One way to modify this deck is to try adding more land destruction spells. This 
 
 ### Interactive Encyclopedia Owners: Free Download
 
-1. [RIGHT CLICK HERE](http://www.wizards.com/Magic/expert/Prophecy/distress.xml) &amp; save the distress.xml file to your computer
+1. [RIGHT CLICK HERE](https://media.ormos.uk/78/33/78339d27b49d028f6b4b82a378d7181057a619ddda26220c71a4120ce8024310.xml) &amp; save the distress.xml file to your computer
 2. then import the *Distress* deck via the Deckbox to play with this deck right now!
 
 Note: This deck requires the [Prophecy Upgrade Patch](https://web.archive.org/web/20000711003055/http://www.wizards.com/electronic/mtg_downloads.asp).

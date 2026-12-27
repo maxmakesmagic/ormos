@@ -42,7 +42,7 @@ The *Planeshift* expansion includes randomly inserted foil-finished premium card
 - **Domains** - are cards that get better with the more types of basic land you control.
 - **Kickers** - are cards that allow you to pay an additional cost to make creatures and spells bigger and better.
 
-Read the [*Planeshift* FAQ](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/expert/planeshift/planeshift_faq.txt) for more info.
+Read the [*Planeshift* FAQ](https://media.ormos.uk/ff/0f/ff0f24599d36101dd084bf303d8a38ab7a4b1e2fcb908492b1e7dadf0b8bd8db.txt) for more info.
 
 **Story and Contests**
 
@@ -70,17 +70,17 @@ Test your knowledge of the new Battlemages and you could win a complete **premiu
 
 Spoiler List · Checklist · Other Languages
 
-[.TXT](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/planeshift_spoiler.txt) (53k) · [.TXT](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/planeshift_checklist.txt) (9k) ·
+[.TXT](https://media.ormos.uk/63/6f/636f54233aac448284b82418ce04f7df320c5bba8b1793eb88e1959ac1d5dc94.txt) (53k) · [.TXT](https://media.ormos.uk/6e/5a/6e5a4cd66f3dc483fe69b198092c9bf61a7a52f5ca10ffcd5bed3888916b5ab2.txt) (9k) ·
 
-[SP](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/pl_checklist_sp.txt) |
+[SP](https://media.ormos.uk/14/df/14df4bbc6151a9018cfc1fbd54852c4faf77bf12d43d3e59f73e723b7a27a6b6.txt) |
 
-[PT](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/pl_checklist_pt.txt) |
+[PT](https://media.ormos.uk/c2/59/c259b521148c16152e09564b1fdabf87ae648fd0d0e952583310cfe2cedcd26b.txt) |
 
-[IT](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/pl_checklist_it.txt) |
+[IT](https://media.ormos.uk/0c/5d/0c5db9281d51e033238509e638d1333403efa47bed235a61cb052e9047c4cf5b.txt) |
 
-[DE](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/pl_checklist_de.txt) |
+[DE](https://media.ormos.uk/9d/e4/9de401b9697f0780427ecc6ae22c82a6017e464122a1c34ad1fe164f0f0fce04.txt) |
 
-[FR](https://web.archive.org/web/20040619232410/http://www.wizards.com/magic/generic/cardlists/pl_checklist_fr.txt) |
+[FR](https://media.ormos.uk/82/30/823074c1278e7c4255e07110cb0538ff966b1dec5b799f124013930c3a30c529.txt) |
 
 ## Famous Cards
 

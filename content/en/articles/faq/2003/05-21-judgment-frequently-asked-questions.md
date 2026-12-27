@@ -826,7 +826,7 @@ render_recovery:
 
 ![Judgment](https://i.ormos.uk/74/b0/74b04c551d93ace2acc47fccf6d47151fd094429877af0d378931c4b57dbcb18.jpg)
 
-[*JudgmentTM* FAQ in Rich Text format](https://web.archive.org/web/20030521000000/http://wizards.com/magic/products/Judgment_FAQ_EN.rtf) (56k) 
+[*JudgmentTM* FAQ in Rich Text format](https://media.ormos.uk/45/a5/45a5a2910dc039a6b14500ce6465ef1223f8bb675e54686fcf37866ffba3e53d.rtf) (56k) 
 
   
 

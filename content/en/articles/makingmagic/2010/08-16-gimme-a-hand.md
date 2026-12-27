@@ -235,7 +235,7 @@ Next trivia question: When the Duelists' Convocation (the DC in DCI and the orig
 
 Click here for answer.
 
-The answer was there was still none. You can click [here](https://web.archive.org/web/20100816000000/http://archive.wizards.com/dci/downloads/firstdcifloorrules.txt) to see the original rules in all their glory.
+The answer was there was still none. You can click [here](https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt) to see the original rules in all their glory.
 
 ![](https://i.ormos.uk/19/db/19dbdd76772b85cfc20e70fe940bbcd0c8263f6af43bbcbe8acfa405e12dbfde.jpg)
 

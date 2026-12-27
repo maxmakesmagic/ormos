@@ -76,7 +76,7 @@ render_recovery:
   - email
   occurrences: 1
 ---
-In today's column, I'm going to talk about one of the great human fears. I'm not talking about heights or public speaking, but rather something that intimidates people that is talked about much less frequently—the blank page. The art of creation is to take something that doesn't exist and make it exist. The idea of starting with nothing is scary to many people, though, so I set out a few months ago to make a "Drive to Work" podcast (Creative Process, [Part 1](http://media.wizards.com/2015/podcasts/magic/drivetowork264_creativeprocesspart1.mp3) and [Part 2](http://media.wizards.com/2015/podcasts/magic/drivetowork265_creativeprocesspart2.mp3)) talking about the basic outline of the creative process. I've done many podcasts based on Making *Magic* articles, so it felt only right to finally do an article based on one of my podcasts.
+In today's column, I'm going to talk about one of the great human fears. I'm not talking about heights or public speaking, but rather something that intimidates people that is talked about much less frequently—the blank page. The art of creation is to take something that doesn't exist and make it exist. The idea of starting with nothing is scary to many people, though, so I set out a few months ago to make a "Drive to Work" podcast (Creative Process, [Part 1](https://media.ormos.uk/ac/99/ac996624d7318bdb413b2ef9b797f67ab329a2939ba319ad42cac4fd853768b1.mp3) and [Part 2](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3)) talking about the basic outline of the creative process. I've done many podcasts based on Making *Magic* articles, so it felt only right to finally do an article based on one of my podcasts.
 
 Let me start by stressing that this is a very basic outline meant to help people who might need some hand-holding to understand how to approach the creative process. As with any basic lessons, it's a bit oversimplified to help people understand the basic components. There are many ways to do this, and my introduction is but one possibility, but I've tried to approach it in a stylized way that can help provide structure. That said, let's jump in.
 
@@ -228,10 +228,10 @@ Last podcast, I revisited a famous old article of mine about why we make bad car
 
 In this podcast I talk about being one of the game's spokespeople and about how I use social media to connect with fans.
 
-*   [**Episode 281**](http://media.wizards.com/2015/podcasts/magic/drivetowork281_socialmedia.mp3) Social Media (16.7 MB)
-*   [**Episode 280**](http://media.wizards.com/2015/podcasts/magic/drivetowork280_badcardsrevisited.mp3) Bad Cards Revisited (21.2 MB)
-*   [**Episode 279**](http://media.wizards.com/2015/podcasts/magic/drivetowork279_badcards.mp3) Bad Cards (14.1 MB)
-*   [**Episode 278**](http://media.wizards.com/2015/podcasts/magic/drivetowork278_fatereforgedpart5.mp3) *Fate Reforged*, Part 5 (15.3 MB)
-*   [**Episode 277**](http://media.wizards.com/2015/podcasts/magic/drivetowork277_fatereforgedpart4.mp3) *Fate Reforged*, Part 4 (18.5 MB)
+*   [**Episode 281**](https://media.ormos.uk/fc/f8/fcf835cc6269c3db2fc5a8193a738aafdacf2e3e53780bf3e748db9668d4363a.mp3) Social Media (16.7 MB)
+*   [**Episode 280**](https://media.ormos.uk/db/06/db06980e1eeb57249966741a65c1bbb417e770b793a2d5af819810c5fd4d6293.mp3) Bad Cards Revisited (21.2 MB)
+*   [**Episode 279**](https://media.ormos.uk/04/20/042090b062e7fba745f5a2d26e6924650155fb1f3b94268bab86dc06509c6f5b.mp3) Bad Cards (14.1 MB)
+*   [**Episode 278**](https://media.ormos.uk/aa/d8/aad869b9ab448f6de950ca43168b347bb3264b84e36146bcd5ae550a99e2c7cb.mp3) *Fate Reforged*, Part 5 (15.3 MB)
+*   [**Episode 277**](https://media.ormos.uk/91/21/9121035747bc6c3e7618693b442373afc70b27747917c8d0bc0a5bb17aa9af35.mp3) *Fate Reforged*, Part 4 (18.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

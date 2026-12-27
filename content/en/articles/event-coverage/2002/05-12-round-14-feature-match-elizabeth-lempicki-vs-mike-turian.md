@@ -152,11 +152,11 @@ Despite having absolutely horrid luck, Lempicki has at least one small consolati
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-lempicki_liz.dec)
+[](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__squirrelopposition">
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>

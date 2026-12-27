@@ -238,10 +238,10 @@ For the first time in my twenty years of working at Wizards, I attended the Game
 
 This podcast is based on an article I wrote based on the "10 Principles of Good Design," by Dieter Rams, a German industrial designer. How does a man who designed lamps and radios provide insight into *Magic* design? I explain.
 
-*   **[Episode 223](http://media.wizards.com/2015/podcasts/magic/drivetowork223_10principles.mp3)** 10 Principles (14.2 MB)
-*   [**Episode 222** ](http://media.wizards.com/2015/podcasts/magic/drivetowork222_gdc2015.mp3)GDC 2015 (18.8 MB)
-*   **[**Episode 221**](http://media.wizards.com/2015/podcasts/magic/drivetowork221_innistradscardspart5.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)
-*   **[Episode 220](http://media.wizards.com/2015/podcasts/magic/drivetowork220_innistradcardspart4.mp3)** *Innistrad* Cards, Part 4 (16.3 MB)
-*   **[Episode 219](http://media.wizards.com/2015/podcasts/magic/drivetowork219_greenwhite.mp3)** Green-White (17.2 MB)  
+*   **[Episode 223](https://media.ormos.uk/1f/34/1f3465751a264e729ee6195554e11b17998814154f096a96b806b2b25dbf62a7.mp3)** 10 Principles (14.2 MB)
+*   [**Episode 222** ](https://media.ormos.uk/be/25/be257384392433fc3ce68b83dfb9e7c95c738db34506d7ea0dab42202c934f58.mp3)GDC 2015 (18.8 MB)
+*   **[**Episode 221**](https://media.ormos.uk/69/73/6973cc74d43a1e57880acdc5fdd19e013840dad52652533f69a91a6bf0e6ce3b.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)
+*   **[Episode 220](https://media.ormos.uk/63/86/6386adf5a8b2bdbbff9954e71c37ead9d5e1505894f5b4e94784c64265f7c16c.mp3)** *Innistrad* Cards, Part 4 (16.3 MB)
+*   **[Episode 219](https://media.ormos.uk/62/ad/62ad6028b65e872b05dd591e8edf3d6515a9cdacd5c3dbd2aa728b544c95bf2b.mp3)** Green-White (17.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

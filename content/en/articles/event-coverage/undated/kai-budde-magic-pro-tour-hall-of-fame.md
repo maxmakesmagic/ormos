@@ -2565,11 +2565,11 @@ Members of the **Magic** community share their memories of Kai Budde on his indu
 
 ### Video
 
-*   [Pro Tour-Barcelona 2001 Finals, Game 1](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%201_WM9_256Kbps.wmv.zip): Alan Comer vs. Kai Budde (28 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 2](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%202_WM9_256Kbps.wmv.zip): Alan Comer vs. Kai Budde (26 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 3](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%203_WM9_256Kbps.wmv.zip): Alan Comer vs. Kai Budde (11 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 4](http://webcast2.wizards.com/archives/Comer/PTBar01%20Budde%20-%20Comer,%20Finals%204_WM9_256Kbps.wmv.zip): Alan Comer vs. Kai Budde (13 MB)
-*   [Pro Tour-Barcelona 2001](http://webcast2.wizards.com/archives/Comer/PTBar01%20Awards%20Ceremony_WM9_256Kbps.wmv.zip): Awards Ceremony (9.6 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 1](https://media.ormos.uk/e9/84/e984eba747953fc32563ee950daf3f9ec54e9d4b478f24490a0aad4fea703f05.mp4): Alan Comer vs. Kai Budde (28 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 2](https://media.ormos.uk/4a/6a/4a6a9a4fe1beefd9261779ad94c378fd837f2bc9fbddc50d6217a6284296d98d.mp4): Alan Comer vs. Kai Budde (26 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 3](https://media.ormos.uk/84/90/84908fcc5cf210b0fbfdbebd35436f80b72be890d3d36d0c6606301fd047dfe1.mp4): Alan Comer vs. Kai Budde (11 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 4](https://media.ormos.uk/b2/62/b262791e2c20ebeee95acd93705fd2d44c9043a5e637f482118854c09883eb8b.mp4): Alan Comer vs. Kai Budde (13 MB)
+*   [Pro Tour-Barcelona 2001](https://media.ormos.uk/f9/2d/f92d9e03ac386583cdd724105c5876a6196b2625fdc42fb2006daa374b2afad4.mp4): Awards Ceremony (9.6 MB)
 *   [Pro Tour-Barcelona 2001 Semifinals, Part 1](https://media.ormos.uk/81/9c/819c171cc1b72d77a566eb26e8263136fd82851c4b384f304143f3341fccdbf2.mp4): Kai Budde vs. Patrick Mello (52 MB zip)
 *   [Pro Tour-Barcelona 2001 Semifinals, Part 2](https://media.ormos.uk/72/27/72278e8eafdd6ca1f24bca7f25522f5115f8723e44c6a891cc2555a26c7ff119.mp4): Kai Budde vs. Patrick Mello (35 MB zip)
 *   [Pro Tour-Barcelona 2001 Semifinals, Part 3](https://media.ormos.uk/88/6f/886fc2928356d1ba75a34e7d1e60d9addb639edb72af49c28c4cc268a0076729.mp4): Kai Budde vs. Patrick Mello (17 MB zip)

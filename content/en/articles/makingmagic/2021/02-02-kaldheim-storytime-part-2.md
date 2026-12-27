@@ -292,7 +292,7 @@ Until then, may you enjoy your trek through the ten realms.
 
 This is part two of a two-part series on the design of *Kaldheim*.
 
-[Listen and read the transcript](/podcasts/c773328bc8bdff75f310b4657791542be08b077e4d3f0ff7556e82e7c1621e33) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork803_khmpart2_eEyds8uD.mp3)
+[Listen and read the transcript](/podcasts/c773328bc8bdff75f310b4657791542be08b077e4d3f0ff7556e82e7c1621e33) · [Download MP3 Format](https://media.ormos.uk/c7/73/c773328bc8bdff75f310b4657791542be08b077e4d3f0ff7556e82e7c1621e33.mp3?download=1)
 
   
 
@@ -304,8 +304,8 @@ This is part two of a two-part series on the design of *Kaldheim*.
 
 In this podcast, I interview Pro Tour Hall of Famer Luis Scott-Vargas who has worn many hats over the years.
 
-[Listen and read the transcript](/podcasts/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork804_luisscottvargas_H3Ts83Ds.mp3)
+[Listen and read the transcript](/podcasts/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218) · [Download MP3 Format](https://media.ormos.uk/a0/83/a0831b5bdfa9ee72ebcaa087b429bad98bff757239f34342ea030dbb63771218.mp3?download=1)
 
-*   [**Episode 802**](/podcasts/5a5d56577ba8147c8e434cdd6fe08c8514c7d4f369e9e72b24034bfc8cad487d) *Kaldheim*, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork802_khmpart1_38Dye89s.mp3)
-*   [**Episode 801**](/podcasts/6b0467fd3b2e5f98eeefb84c569d1c76b987ea1f00c1b86c504e07422e2227a6) Graham Stark · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork801_grahamstark_Ksne732u.mp3)
-*   [**Episode 800**](/podcasts/e7c4857d65e9cb6e98b27b6c05df74a88803d09188bbc71d6d0d1357ad4fd9cf) Charlie Catino · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork800_charliecatino_Juwn837D.mp3)
+*   [**Episode 802**](/podcasts/5a5d56577ba8147c8e434cdd6fe08c8514c7d4f369e9e72b24034bfc8cad487d) *Kaldheim*, Part 1 · [MP3](https://media.ormos.uk/5a/5d/5a5d56577ba8147c8e434cdd6fe08c8514c7d4f369e9e72b24034bfc8cad487d.mp3?download=1)
+*   [**Episode 801**](/podcasts/6b0467fd3b2e5f98eeefb84c569d1c76b987ea1f00c1b86c504e07422e2227a6) Graham Stark · [MP3](https://media.ormos.uk/6b/04/6b0467fd3b2e5f98eeefb84c569d1c76b987ea1f00c1b86c504e07422e2227a6.mp3?download=1)
+*   [**Episode 800**](/podcasts/e7c4857d65e9cb6e98b27b6c05df74a88803d09188bbc71d6d0d1357ad4fd9cf) Charlie Catino · [MP3](https://media.ormos.uk/e7/c4/e7c4857d65e9cb6e98b27b6c05df74a88803d09188bbc71d6d0d1357ad4fd9cf.mp3?download=1)

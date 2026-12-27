@@ -782,7 +782,7 @@ And this is part two….
 
 ![](https://i.ormos.uk/b2/a8/b2a8252d46fc1cfc87343bc5fd62080f6bfecd0b1dbcacffca1afe20b1949cc6.jpg)
 
-It was Time Travel Week, so I finally wrote an article I'd been meaning to write for years where I travel back in time and talk with Richard Garfield about what I would do differently if we had *Magic* to start all over again. This article turned out to be a very popular one. I would later do [a podcast on it](http://media.wizards.com/2015/podcasts/magic/drivetowork202_ifmagicstartedover.mp3).
+It was Time Travel Week, so I finally wrote an article I'd been meaning to write for years where I travel back in time and talk with Richard Garfield about what I would do differently if we had *Magic* to start all over again. This article turned out to be a very popular one. I would later do [a podcast on it](https://media.ormos.uk/2d/6f/2d6fd0b7b9ea14426cf4e2a2b0af01f4815a62921773ee20180c77cf9b32acc4.mp3).
 
 > * * *
 
@@ -964,11 +964,11 @@ In a rare "Drive from Work", I discuss the Pro Tour with carpool guest Melissa D
 
 This is part 1 of a 4-part series on the design of *Avacyn Restored*.
 
-*   **[**Episode 241**](http://media.wizards.com/2015/podcasts/magic/drivetowork241_avacynrestoredpart1.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
-*   [**Episode 240**](http://media.wizards.com/2015/podcasts/magic/drivetowork240_protourwithmelissadetora.mp3) Pro Tour with Melissa DeTora (14.0 MB)
-*   **[Episode 239](http://media.wizards.com/2015/podcasts/magic/drivetowork239_startinginresearchanddevelopment.mp3)** Starting in R&D (15.0 MB)
-*   **[Episode 238](http://media.wizards.com/2015/podcasts/magic/drivetowork238_10thingssurprise.mp3)** 10 Things Every Game Needs: Strategy (15.5 MB)
-*   **[Episode 237](http://media.wizards.com/2015/podcasts/magic/drivetowork237_2010.mp3)** 2010 (18.8MB)
+*   **[**Episode 241**](https://media.ormos.uk/fa/28/fa28902f6d879bbefcf637822ce34ff9bb13642822eb5ed83b7d0564b21151a3.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
+*   [**Episode 240**](https://media.ormos.uk/eb/35/eb35cad1f9b12b2514c67ad408150d9c0d69dac21145728a4027fc87252dd872.mp3) Pro Tour with Melissa DeTora (14.0 MB)
+*   **[Episode 239](https://media.ormos.uk/28/c3/28c3c52bb61102f029413441fec01ff82f66cf1dfbee57221eb3cbb357fa725a.mp3)** Starting in R&D (15.0 MB)
+*   **[Episode 238](https://media.ormos.uk/31/7e/317eb2c2f13e1a93303a9bab78f2d5d48debee9b338defa586f4e1a2ebd9b474.mp3)** 10 Things Every Game Needs: Strategy (15.5 MB)
+*   **[Episode 237](https://media.ormos.uk/b5/c9/b5c93f7d1bffa7aab38ba92e3ac73b2868ac8fa05ae00ffdc2c60ef31e280952.mp3)** 2010 (18.8MB)
 
   
 

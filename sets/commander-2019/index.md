@@ -27,7 +27,7 @@ thumb: https://i.ormos.uk/5d/3a/5d3a1e325c78f8e11af7d38cdc6450e73feba3cc26389358
 art: https://i.ormos.uk/4b/18/4b180568c4179b362086e8b78d470b6ba8dabc313eda80b3315f692ac5036e4c.webp
 art_source: https://media.wizards.com/2019/images/magic/c19/d3LuHjOGm9_Preloader.jpg
 ---
-[Watch the video](https://media.wizards.com/2019/images/magic/c19/d3LuHjOGm9.mp4)
+[Watch the video](https://media.ormos.uk/f2/ca/f2ca7837bbea33b0417e5c4b08720b2cdd14a0ddbd49526e3396222b1c82e4fd.mp4)
 
 ![Commander 2019](https://i.ormos.uk/e5/bb/e5bbaf976a484d7ffbb822549319085608588d63874c82a3ec59968b126b8c53.png)
 

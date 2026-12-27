@@ -66,7 +66,7 @@ Learn how a new enemy has emerged in the
 
 Spoiler List · Checklist · Other Languages
 
-[txt 60k](https://web.archive.org/web/20000229184818/http://www.wizards.com/Magic/generic/cardlists/nm_spoiler_en.txt) · [txt 11k](https://web.archive.org/web/20000229184818/http://www.wizards.com/Magic/generic/cardlists/nm_checklist.txt) · SP | PT | IT | DE | FR |
+[txt 60k](https://media.ormos.uk/a0/9a/a09a28987ce16010fa1906c6f2e32c05633696cd5ccc8dcc62ff3a831cb70417.txt) · [txt 11k](https://media.ormos.uk/3e/df/3edfb72a5788117e7cbdcaffe0054fa1e599c0dbdadab79a7e27811a796b4b8d.txt) · SP | PT | IT | DE | FR |
 
 ## Famous Cards
 

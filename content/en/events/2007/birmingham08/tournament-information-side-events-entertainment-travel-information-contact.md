@@ -141,7 +141,7 @@ People who win a Trial event are awarded 3 byes in the Grand Prix that it feeds.
 
 ### Side Events: [](<#GP Factsheet>)
 
-Click [here](https://web.archive.org/web/20130707103341/http://www.wizards.com/magic/images/ads/SE%20Birmingham.doc) for the side events schedule
+Click [here](https://media.ormos.uk/d3/c8/d3c85083aa010d122a48411ae1c41fee0af55aa44803a2ed659631e59be653b8.doc) for the side events schedule
 
 ### Side entertainment [](<#GP Factsheet>)
 

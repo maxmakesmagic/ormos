@@ -88,7 +88,7 @@ Battle like the best, right out of the box. Includes a tournament-ready 60-card 
 **Official Three-Letter Code:** NPH  
 **Twitter Hashtag:** #MTGNPH
 
-[FAQ](/en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719044006/https://archive.wizards.com/dci/downloads/MTGNPH_FAQ_EN_20110425.rtf))
+[FAQ](/en/articles/arcana/2011/05-04-new-phyrexia-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/7c/0a/7c0a59965acef70bdf375133b0a1eb78a2db3dde17395ee807b56718de15e962.rtf))
 
 **Initial Concept and Game Design:** Ken Nagle (lead), Dave Guskin, K. Joseph Huber, Matt Place, Mark Rosewater
 

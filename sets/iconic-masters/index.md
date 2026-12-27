@@ -19,7 +19,7 @@ thumb: https://i.ormos.uk/d4/f4/d4f4facddb0d8bab0677cbc5cb7868c83ba740faba2b3bb4
 art: https://i.ormos.uk/f8/08/f808309027eece111c5988e5abd7ac8a91f623ffe66ee8934068d4dee7b78af0.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/pFlO2i9G6j.jpg
 ---
-[Watch the video](https://web.archive.org/web/20171123184405/https://magic.wizards.com/sites/mtg/files/1FIO2i9G6j.mp4)
+[Watch the video](https://media.ormos.uk/01/81/0181faab28b0b3cb4e15c83fba790bd78f2de5303acf1c2961af896db64eaaca.mp4)
 
 ![Draft Like a Master](https://i.ormos.uk/15/dd/15ddacdcb662e56eb45c890eeb55cc1b10f7de6b6c326c3b6ae13e2c51b75779.png)
 

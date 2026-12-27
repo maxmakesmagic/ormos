@@ -72,7 +72,7 @@ render_recovery: []
 *Compiled by Eli Shiffrin and Matt Tabak, with contributions from Laurie Cheers, Carsten Haese, Zoe Stephenson, and Thijs van Ommen.*
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20160602000000/http://media.wizards.com/2016/downloads/EMA_Release_Notes/EN_MTGEMA_RELEASENOTES.docx) | [中国话,汉语;中文](https://web.archive.org/web/20160602000000/http://media.wizards.com/2016/downloads/EMA_Release_Notes/CS_MTGEMA_RELEASENOTES.docx) | [日本語](https://web.archive.org/web/20160602000000/http://media.wizards.com/2016/downloads/EMA_Release_Notes/JP_MTGEMA_RELEASENOTES.docx)
+[English](https://media.ormos.uk/9f/1d/9f1d02802891faafd4de7a023b6ec477756d891b856d67789aa3db6de92a1539.docx) | [中国话,汉语;中文](https://media.ormos.uk/5f/a4/5fa41eb01b3c82846f91444c127eea54baca8a21395fbd45aad90f5b1299d0b4.docx) | [日本語](https://media.ormos.uk/a4/06/a4063930059c589dd5aee6e969042010a3341a0f4b471c2ace2f7544e2f893f9.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [**Wizards.com/CustomerService**](https://web.archive.org/web/20160602000000/http://www.wizards.com/CustomerService).
 

@@ -253,7 +253,7 @@ Until then, may you not fall to Bolas's influence.
 
 I turn over my podcast to the color black, which explains in its own words what it believes. This is part three of a five-part series I'm calling "Color Talk."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork571_blackspeaks_u8SdiP21.mp3)
+[Download MP3 Format](https://media.ormos.uk/8a/2e/8a2ee083c2ef8bafa87c30390884743adef7bbd3a66b88db4619307b52f8d092.mp3)
 
   
 
@@ -267,8 +267,8 @@ I turn over my podcast to the color black, which explains in its own words what 
 
 I revisit two of my old articles ("[When Cards Go Bad](/en/articles/makingmagic/2002/01-28-when-cards-go-bad)" and the follow-up "[When Cards Go Bad Revisited](/en/articles/makingmagic/2012/10-22-when-cards-go-bad-revisited)") to talk about why R&D makes bad cards.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork572_badcards_iJSr99oI.mp3)
+[Download MP3 Format](https://media.ormos.uk/32/a7/32a7686060de30cd342a7e307fd4a5ba2f90ab180328ab6ae6ce3ccaf0b23072.mp3)
 
-*   [**Episode 570**](https://media.wizards.com/2018/podcasts/magic/drivetowork570_bluespeaks_hIl3e0D1.mp3) Color Talk - Blue Speaks
-*   [**Episode 569**](https://media.wizards.com/2018/podcasts/magic/drivetowork569_whitespeaks_dI94DjeR.mp3) Color Talk - White Speaks
-*   [**Episode 568**](https://media.wizards.com/2018/podcasts/magic/drivetowork568_throwingparties_4hj2Eo94.mp3) Throwing Parties
+*   [**Episode 570**](https://media.ormos.uk/3e/47/3e4786bd571c916ecc7c5a946a49a5f21cf0347a4b7f1f514fff22e1f3b110e5.mp3) Color Talk - Blue Speaks
+*   [**Episode 569**](https://media.ormos.uk/64/7c/647c63a341401ad6771340e5cc80b1825a3d3d34a7a8818bcd46503c3ccecb36.mp3) Color Talk - White Speaks
+*   [**Episode 568**](https://media.ormos.uk/2c/0b/2c0be9abeadbe5f7df356ee6e624b4ff514fa845bc033fbfb3222bf8c1b47ca8.mp3) Throwing Parties

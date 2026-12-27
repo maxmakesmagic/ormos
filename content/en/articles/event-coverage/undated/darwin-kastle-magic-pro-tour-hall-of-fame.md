@@ -978,23 +978,23 @@ All files are Windows Media Player format.
 
 *   [Hall of Fame Highlight Reel](https://media.ormos.uk/31/0f/310f8668d780468958e71f1fc53ee86f0f5b87ab2c43fc9a035d35eab85805b8.mp4) (53 MB)
 *   [2005 Worlds: Darwin Kastle Interview](https://media.ormos.uk/85/43/8543a4c84a587129b54a94c79b746309c502a72d511b7ac67046fb3e4b991e69.mp4) (8.2 MB)
-*   [Pro Tour-Atlanta 1996 Finals, Darwin Kastle vs. Frank Adler](http://webcast2.wizards.com/archives/Kastle/PTAta96%20Adler%20-%20Kastle,%20Finals%201-1_WM9_256Kbps.wmv.zip) (28 MB)  
+*   [Pro Tour-Atlanta 1996 Finals, Darwin Kastle vs. Frank Adler](https://media.ormos.uk/68/1b/681b3e4692bfa9d8f95dbe92ec8bc94594f70e8e8e4f3dae670920d8d9852dc1.mp4) (28 MB)  
 
-*   [Pro Tour-Atlanta 1996 Interview](http://webcast2.wizards.com/archives/Kastle/PTAta96%20Interview%20-%20Darwin%20Kastle_WM9_256Kbps.wmv.zip) (7.2 MB)  
+*   [Pro Tour-Atlanta 1996 Interview](https://media.ormos.uk/7e/73/7e7382b51c14b595feade571bbbe5f156e623f3440cef6da005166fb8307befd.mp4) (7.2 MB)  
 
-*   [1997 U.S. Nationals Interview](http://webcast2.wizards.com/archives/Kastle/USN97%20Interview%20-%20Darwin%20Kastle_WM9_256Kbps.wmv.zip) (9.5 MB)  
+*   [1997 U.S. Nationals Interview](https://media.ormos.uk/39/fd/39fd3f219314768ab2029f1675aa5b4548973bfb38a1f777c77f149b3490b4bb.mp4) (9.5 MB)  
 
-*   [Pro Tour-Paris 1997 Awards Ceremony](http://webcast2.wizards.com/archives/Kastle/PTParis97%20Awards%20Ceremony_WM9_256Kbps.wmv.zip) (17 MB)  
+*   [Pro Tour-Paris 1997 Awards Ceremony](https://media.ormos.uk/84/50/84505faca9ead361bc7384326f30052dcba4dec3416c20506fc877120c61649b.mp4) (17 MB)  
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-1_WM9_256Kbps.wmv.zip) (31 MB)  
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](https://media.ormos.uk/17/a3/17a3788a8a0439bb0e62a1d4a3979f8144c85e310b24be26ea8576bf718b0f22.mp4) (31 MB)  
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-2_WM9_256Kbps.wmv.zip) (27 MB)  
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](https://media.ormos.uk/bb/4e/bb4ed1efabf00c538c79fd8102a1cba998947574f0fc31f0b0a574d251680460.mp4) (27 MB)  
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinals: Darwin Kastle (Your Move Games) vs. Jon Finkel (Antarctica)](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Kastle%20-%20Finkel%20Semifinals%204_WM9_256Kbps.wmv.zip) (29 MB)  
+*   [Pro Tour-Washington, D.C. 1999 Semifinals: Darwin Kastle (Your Move Games) vs. Jon Finkel (Antarctica)](https://media.ormos.uk/0c/2b/0c2b9cb37fd476722c736d469c16ff7dfdca55f1d6445ea0dcc04a02eb7c90a5.mp4) (29 MB)  
 
-*   [Pro Tour-Venice 2003 Quarterfinals, Darwin Kastle vs. Adam Berkowitz](http://webcast2.wizards.com/archives/Kastle/PTVenice03%20Kastle%20-%20Berkowitz,%20Quarterfinals%202_WM9_256Kbps.wmv.zip) (20 MB)  
+*   [Pro Tour-Venice 2003 Quarterfinals, Darwin Kastle vs. Adam Berkowitz](https://media.ormos.uk/f6/a5/f6a50d2757bc2ca2e017af6b4be08dc3b85de5ed0057d42d1787f1f180bbf589.mp4) (20 MB)  
 
-*   [Pro Tour-Venice 2003 Awards Ceremony](http://webcast2.wizards.com/archives/Kastle/PTVenice03%20Awards%20Ceremony_WM9_256Kbps.wmv.zip) (11 MB)  
+*   [Pro Tour-Venice 2003 Awards Ceremony](https://media.ormos.uk/50/b2/50b2b5e96ec413257f2d02c1ab43c7b0e54e789c1f610fa0406a1ac6904b1157.mp4) (11 MB)  
 
 ### Photo Gallery
 

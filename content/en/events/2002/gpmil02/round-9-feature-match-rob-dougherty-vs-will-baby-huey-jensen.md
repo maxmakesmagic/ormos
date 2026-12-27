@@ -226,7 +226,7 @@ Rob Dougherty wins, 2-0
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130629025258/http://www.wizards.com/magic/decks/gpmil02-dougherty_rob.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/75/7b/757b281bb2d7176b1725bf88486900b81588d05868681aa2ca4b4d0997487608.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Battle of Wits</h2>
@@ -324,4 +324,4 @@ Rob Dougherty wins, 2-0
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130629025258/http://www.wizards.com/magic/decks/gpmil02-jensen_william.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/c9/43/c943a7cfb083d6fc938e5edc6609dffbbca4aaa3014cc7af72e400b5429b033f.dec)

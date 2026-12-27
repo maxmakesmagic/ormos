@@ -25,9 +25,9 @@ Without their captain, the crew of the weatherlight must scour the planes-search
 
 *Weatherlight*
 
-[43K File](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight.txt)
+[43K File](https://media.ormos.uk/0f/e3/0fe34451c65689828f7475b49fa5ce85230a2fdfa0bbf19fbd53254a7c532af0.txt)
 
-[9K File](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_Checklist.txt)
+[9K File](https://media.ormos.uk/20/74/2074fbbf264f3ee06b587a0fa533b7581236fc204507bac3004a6b2b9dc6ed56.txt)
 
 [DE](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_German.html)|[FR](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_French.html)|[IT](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_Italian.html)|[PT](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_Portuguese.html)|[SP](https://web.archive.org/web/20090603115306/https://www.wizards.com/magic/generic/cardlists/Weatherlight_Spanish.html)
 

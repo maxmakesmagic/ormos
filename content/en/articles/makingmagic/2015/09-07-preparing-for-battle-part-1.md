@@ -280,8 +280,8 @@ This is part four of my seven-part series on the design of *Khans of Tarkir*.
 
 This is part five of my seven-part series on the design of *Khans of Tarkir*.
 
-*   **[Episode 259](http://media.wizards.com/2015/podcasts/magic/drivetowork259_khansoftarkirpart5.mp3)** *Khans of Tarkir*, Part 5 (18.0 MB)
-*   [****Episode 258****](http://media.wizards.com/2015/podcasts/magic/drivetowork258_khansoftarkirpart4.mp3) *Khans of Tarkir*, Part 4 (16.0 MB)
-*   [**Episode 257**](http://media.wizards.com/2015/podcasts/magic/drivetowork257_keepinganeyeout.mp3) Keeping an Eye Out (14.9 MB)
-*   [**Episode 256**](http://media.wizards.com/2015/podcasts/magic/drivetowork256_khansoftarkirpart3.mp3) *Khans of Tarkir*, Part 3 (15.2 MB)
-*   [**Episode 255**](http://media.wizards.com/2015/podcasts/magic/drivetowork255_khansoftarkirpart2.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)
+*   **[Episode 259](https://media.ormos.uk/18/15/1815f216ee14fa86a192999f023360422c05618335ba7ace2342bfd39824a60d.mp3)** *Khans of Tarkir*, Part 5 (18.0 MB)
+*   [****Episode 258****](https://media.ormos.uk/2e/d3/2ed3247190d33f1f5e30f7f209d7442f05310ceca0215f2069c6160f1be3dfa1.mp3) *Khans of Tarkir*, Part 4 (16.0 MB)
+*   [**Episode 257**](https://media.ormos.uk/83/c0/83c06eb85d66b682cf265fe694651a96d4d20a6157b8f6b2019521f123b0479c.mp3) Keeping an Eye Out (14.9 MB)
+*   [**Episode 256**](https://media.ormos.uk/3c/57/3c57405d7b413c6a59058c0f4ae6471c22d3cce2b3d8f09921671c46ee5d213c.mp3) *Khans of Tarkir*, Part 3 (15.2 MB)
+*   [**Episode 255**](https://media.ormos.uk/80/7d/807d79f46958788ace2776221c227683509d1190a3fe0b8abfc747e41951419b.mp3) *Khans of Tarkir*, Part 2 (15.3 MB)

@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719044304/https://archive.wizards.com/dci/downloads/MTGPLC%20FAQ%20121306.doc)
+[FAQ](https://media.ormos.uk/a8/77/a877165c532e60c8c2b60ea5882f710d602ce2f74e2d6eaf222d8846316c3f0f.doc)
 
 **Game Design:** Bill Rose (lead), Matt Place, Mark Rosewater, and Paul Sottosanti
 
@@ -97,6 +97,6 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/1c/90/1c90dfed87a0a2de4bfa4c12f87597e6431ec68ed1d61cb88697413d8b8a797e.png)FAQ](https://web.archive.org/web/20160719044304/http://archive.wizards.com/dci/downloads/MTGPLC%20FAQ%20121306.doc)
+[![](https://i.ormos.uk/1c/90/1c90dfed87a0a2de4bfa4c12f87597e6431ec68ed1d61cb88697413d8b8a797e.png)FAQ](https://media.ormos.uk/a8/77/a877165c532e60c8c2b60ea5882f710d602ce2f74e2d6eaf222d8846316c3f0f.doc)
 
 </div>

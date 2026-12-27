@@ -30,7 +30,7 @@ thumb: https://i.ormos.uk/1c/83/1c837160a28f26222b99e354935680c78f6580f7f7a7b93f
 art: https://i.ormos.uk/23/c7/23c75f23ae20283990f8f7dcf1b4f6e347fba4691d96d67e5c2c632ca40ff925.jpg
 art_source: http://magic.wizards.com/sites/mtg/files/C17_Header_Preloader.jpg
 ---
-[Watch the video](https://web.archive.org/web/20170824141415/http://magic.wizards.com/sites/mtg/files/C17_Header_2.mp4)
+[Watch the video](https://media.ormos.uk/a2/0b/a20b7c5ec83684365edbd6e08061b54e87690b9320011d9e2f512689abc05c82.mp4)
 
 ## August 25, 2017
 

@@ -241,10 +241,10 @@ I have turned my GDC talk into a series of 20 podcasts, one on each of my lesson
 
 One of my duties as a spokesperson of the game is to do a lot of interviews. This podcast tells stories about many of the interviews I've done and shares some tips about how to do a good interview.
 
-*   [**Episode 335**](http://media.wizards.com/2016/podcasts/magic/drivetowork335_interviews.mp3) Interviews (16.7 MB)
-*   [**Episode 334**](http://media.wizards.com/2016/podcasts/magic/drivetowork334_20lessons_aesthetics.mp3) Twenty Lessons: Aesthetics (13.4 MB)
-*   **[Episode 333](http://media.wizards.com/2016/podcasts/magic/drivetowork333_marketresearch.mp3)** Market Research (15.0 MB)
-*   **[Episode 332](http://media.wizards.com/2016/podcasts/magic/drivetowork332_cardelements.mp3)** Card Elements (16.9 MB)
-*   [**Episode 331**](http://media.wizards.com/2016/podcasts/magic/drivetowork331_stormscale_khanstarkir.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
+*   [**Episode 335**](https://media.ormos.uk/77/e7/77e76f852cf49c71554997ab1a5fe76dec0381ca9eee207b74cf589599751c56.mp3) Interviews (16.7 MB)
+*   [**Episode 334**](https://media.ormos.uk/7a/80/7a80ecf2c3055c5b31aade4df89a57f6638753ea8423b53e58be52350e89b5f9.mp3) Twenty Lessons: Aesthetics (13.4 MB)
+*   **[Episode 333](https://media.ormos.uk/1f/c1/1fc15142c2bc8382e819867506a52a3a8fa712c332cb26280b66a04444ed237f.mp3)** Market Research (15.0 MB)
+*   **[Episode 332](https://media.ormos.uk/fa/9b/fa9bb0148b54b60e84fa16f231347a2a8da8b1c171f206c83960d4e22d2c5953.mp3)** Card Elements (16.9 MB)
+*   [**Episode 331**](https://media.ormos.uk/70/61/7061936528d83c353f9b5d1e6991cb75d9c44bac80808321d568820a21a3bf16.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -776,10 +776,10 @@ This podcast I talk all about the many design issues that come about when you cr
 
 This year I went to the Game Developers Conference in San Francisco and gave an hour-long speech all about game design. This podcast is about my trip to the event.
 
-*   **[Episode 327](http://media.wizards.com/2016/podcasts/magic/drivetowork327_gdc2016.mp3)** GDC 2016 (19.9 MB)
-*   [**Episode 326**](http://media.wizards.com/2016/podcasts/magic/drivetowork326_creaturedesign.mp3) Creature Design (18.8 MB)
-*   [**Episode 325**](http://media.wizards.com/2016/podcasts/magic/drivetowork325_magicthepuzzling.mp3) *Magic*: The Puzzling (16.7 MB)
-*   [**Episode 324**](http://media.wizards.com/2016/podcasts/magic/drivetowork324_leaks.mp3) Leaks (19.4 MB)
-*   **[Episode 323](http://media.wizards.com/2016/podcasts/magic/drivetowork323_latechanges.mp3)** Late Changes (15.0 MB)
+*   **[Episode 327](https://media.ormos.uk/ee/fc/eefc4cbbd003927e837c2eee2910313d1d99e7b013a9f939d7f4edba39895c2c.mp3)** GDC 2016 (19.9 MB)
+*   [**Episode 326**](https://media.ormos.uk/95/04/9504a02007e790b981d30b46f53a69826d5a52fad5c70e9c67fcbb1cbe70813d.mp3) Creature Design (18.8 MB)
+*   [**Episode 325**](https://media.ormos.uk/94/a4/94a48b029524a17bff08dac898ed97db9ee5d4c97fa73bb5669449b484fd2b17.mp3) *Magic*: The Puzzling (16.7 MB)
+*   [**Episode 324**](https://media.ormos.uk/0a/fd/0afdbf9be71b8a07648f3aa845d6fc1823875044ef8ad7f5c9c0982342f69eaf.mp3) Leaks (19.4 MB)
+*   **[Episode 323](https://media.ormos.uk/7e/e2/7ee21109fc460d3564dda35b0d4eca62cf4b602d8866521b6259c58a5d250a4b.mp3)** Late Changes (15.0 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

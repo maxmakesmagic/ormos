@@ -199,7 +199,7 @@ Until then, may you mark March 9 on your calendar for the start of the *Great De
 
 I had the opportunity to appear on Game Knights with Jimmy Wong and Josh Lee Kwai. The three of us and Gavin Verhey drafted *Unstable* before its release so we could show off how fun it was. This podcast is all about my trip down to Los Angeles to...
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork506_gameknights.mp3)
+[Download MP3 Format](https://media.ormos.uk/d0/7d/d07d7b697fbd79cdd9a2c199e8b58f6c019050ee7399b7e955eb5582b2346f78.mp3)
 
  
 
@@ -211,7 +211,7 @@ I had the opportunity to appear on Game Knights with Jimmy Wong and Josh Lee Kwa
 
 I have a special carpool guest, *Magic* Senior Brand Director Mark Purvis. He promised to come back when we could talk openly about *Unstable*. And so he did.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork507_unstable-talk_pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/1e/34/1e34ae7d4485038c33b01f1d8e273f087514295a844c37759c211aa5b9382669.mp3)
 
  
 
@@ -223,8 +223,8 @@ I have a special carpool guest, *Magic* Senior Brand Director Mark Purvis. He pr
 
 This is technically a "Drive from Work." I picked Mark up at his house to do the last podcast, so we figured we might as well do another podcast when I drove him home.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork508_unstable-talk_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/14/62/1462e8ea7d246fe9d5e4eaf1fbd0244e5b7c4c9bfd2c74f1cf12d46ce0bbcc0c.mp3)
 
-*   [**Episode 505**](http://media.wizards.com/2018/podcasts/magic/drivetowork505_reactions.mp3) Reactions (27.0 MB)
-*   [**Episode 504**](http://media.wizards.com/2018/podcasts/magic/drivetowork504_hackathons.mp3) Hackathon (23.9 MB)
-*   [**Episode 503**](http://media.wizards.com/2018/podcasts/magic/drivetowork503_unstablerules.mp3) *Unstable* Rules (22.7 MB)
+*   [**Episode 505**](https://media.ormos.uk/4c/23/4c23e19577bfaeacaabccda2233b1c1111f8a522f83a6c25c3ddc7db030b20db.mp3) Reactions (27.0 MB)
+*   [**Episode 504**](https://media.ormos.uk/e1/d6/e1d6e54ee9a541c84f0f403b6d4982c3b61832666b6001bbd3ea0fb54e166239.mp3) Hackathon (23.9 MB)
+*   [**Episode 503**](https://media.ormos.uk/68/df/68dfff8711dd94c35a14fe2aba4631e933a0819eeb1939c51f889335e8831f3d.mp3) *Unstable* Rules (22.7 MB)

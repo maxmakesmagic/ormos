@@ -64,11 +64,11 @@ Gadiel was the lone North American player on that Sunday, but he was joined by f
 
 *   [BitTorrent of Sunday Final](https://web.archive.org/web/20221004210458/http://webcast.wizards.com/torrents/pt_philadelphia_finals_2005_640x480-2.wmv.zip.torrent) (640x480)
 *   [BitTorrent of Complete Sunday Webcast](https://web.archive.org/web/20221004210458/http://webcast.wizards.com/torrents/pt_philadelphia320x240uncut_pregametofinals.wmv.torrent) (320x240)
-*   [Final](http://webcast.wizards.com/05philadelphia/day3/phillyfinals.wmv.zip) (141 MB)
+*   [Final](https://media.ormos.uk/cd/57/cd579ff0e6dbcc067a7c73a352aeec57efa5c982e721818f8e51efafecd52e5a.mp4) (141 MB)
 *   [Semifinals](http://webcast.wizards.com/05philadelphia/day3/phillysemifinals.wmv.zip) (110 MB)
 *   [Quarterfinals](https://web.archive.org/web/20070721233731id_/http://webcast.wizards.com/05philadelphia/day3/phillyquarterfinals.wmv.zip) (125 MB)
-*   [Preview](http://webcast.wizards.com/05philadelphia/day3/phillypregame.wmv.zip) (16 MB)
-*   Daily Wrap-ups: [Day 3](http://webcast.wizards.com/05philadelphia/day_3_wrap.wmv.zip) (7.2 MB) | [Day 2](http://webcast.wizards.com/05philadelphia/day2_wrap.wmv.zip) (9.2) | [Day 1](http://webcast.wizards.com/05philadelphia/day1_wrap.wmv.zip) (4.5)
+*   [Preview](https://media.ormos.uk/08/83/0883c929825a9415dbe76e4cdc3463d4387264d12b52924a9c4d968a436542af.mp4) (16 MB)
+*   Daily Wrap-ups: [Day 3](https://media.ormos.uk/fa/d6/fad6917cd86e97abbde643fabd9a0e5ba46e38d662e9ac5d2b246f7be3b898a3.mp4) (7.2 MB) | [Day 2](https://media.ormos.uk/ec/eb/eceb9eccea6688403cc2381e1d35f68bcc787801ec875b285df518b3025991ff.mp4) (9.2) | [Day 1](https://media.ormos.uk/c2/f0/c2f0ea45036265012b9825144d0bf5d3f9774f57f226887c7802b0b5c0584144.mp4) (4.5)
 
 For more video clips, visit the [Blog archives](https://web.archive.org/web/20220122213521/https://magic.wizards.com/en/articles/archive/event-coverage/2005-05-06).
 

@@ -260,7 +260,7 @@ Until then, party on.
 
 In this podcast, I talk with designer Jim Lin, one of the original *Alpha* playtesters and longtime R&D member.
 
-[Listen and read the transcript](/podcasts/23aa51ed6f336d30c4669a49613a19c8bbeb14adcbaca5a305565ff5fca07896) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork769_jimlin_Ims32uDs.mp3)
+[Listen and read the transcript](/podcasts/23aa51ed6f336d30c4669a49613a19c8bbeb14adcbaca5a305565ff5fca07896) · [Download MP3 Format](https://media.ormos.uk/23/aa/23aa51ed6f336d30c4669a49613a19c8bbeb14adcbaca5a305565ff5fca07896.mp3?download=1)
 
   
 
@@ -270,8 +270,8 @@ In this podcast, I talk with designer Jim Lin, one of the original *Alpha* playt
 
 In this podcast, I finish telling the in-depth story of *Ikoria*'s design.
 
-[Listen and read the transcript](/podcasts/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork770_ikoriapart2_8Hdw7HHs.mp3)
+[Listen and read the transcript](/podcasts/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1) · [Download MP3 Format](https://media.ormos.uk/ec/fe/ecfe849e6f93832f5a885437c32e126dc2a2002ffc6c427d5b437a6d268ad7d1.mp3?download=1)
 
-*   [**Episode 768**](/podcasts/7153795e39fb0bce58f3a9d74036a38360387ef8fae0d0f539020f0aeab7d894) Ikoria, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork768_ikoriapart1_suw32kai.mp3)
-*   [**Episode 767**](/podcasts/6a628caba869a0c473dad70999919e72a5c5306fb2db0eba71d140a2f50a0d7f) Ethan Fleischer · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork767_ethanfleischer_8HAs23aD.mp3)
+*   [**Episode 768**](/podcasts/7153795e39fb0bce58f3a9d74036a38360387ef8fae0d0f539020f0aeab7d894) Ikoria, Part 1 · [MP3](https://media.ormos.uk/71/53/7153795e39fb0bce58f3a9d74036a38360387ef8fae0d0f539020f0aeab7d894.mp3?download=1)
+*   [**Episode 767**](/podcasts/6a628caba869a0c473dad70999919e72a5c5306fb2db0eba71d140a2f50a0d7f) Ethan Fleischer · [MP3](https://media.ormos.uk/6a/62/6a628caba869a0c473dad70999919e72a5c5306fb2db0eba71d140a2f50a0d7f.mp3?download=1)
 *   [**Episode 766**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork766_blackgreen_7HS2dhsA.mp3) Black-Green

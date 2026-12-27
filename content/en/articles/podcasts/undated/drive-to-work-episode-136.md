@@ -37,7 +37,7 @@ archive_source:
   sha256: 2d134381fee8b2d2daee7566fd1c48cc1f65109e94250f5c712ec624a7868455
 render_recovery: []
 ---
-[**Episode 136**](http://media.wizards.com/podcasts/magic/drivetowork136_rizeoftheeldrazipart2.mp3): *Rise of the Eldrazi, Part 2* (16.6 MB)
+[**Episode 136**](https://media.ormos.uk/92/01/920120619383c2ef7cb40c0a129172e5e83da9acec6e2f4ed285b940ebf360f3.mp3): *Rise of the Eldrazi, Part 2* (16.6 MB)
 
 Today's two podcasts are parts two and three of a five-part series about the design of the final set of the *Zendikar* block, *Rise of the Eldrazi*.
 

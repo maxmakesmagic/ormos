@@ -639,7 +639,7 @@ render_recovery:
 
 ![Odyssey](https://i.ormos.uk/9d/31/9d31ce4926a4545d5b103cf558bd8d60d4c0d1b17d9a47b38ef9624155107b8a.gif)
 
-[*OdysseyTM* FAQ in Rich Text format](https://web.archive.org/web/20030517000000/http://wizards.com/magic/products/Odyssey_FAQ_EN.rtf) (27k) 
+[*OdysseyTM* FAQ in Rich Text format](https://media.ormos.uk/af/05/af0565f094fe59fe9201f34767c5e1a90d1cdf7aca50d7da97e4f3e60a570cdc.rtf) (27k) 
 
   
 

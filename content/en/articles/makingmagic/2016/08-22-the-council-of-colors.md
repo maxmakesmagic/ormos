@@ -252,10 +252,10 @@ Part of my job is interacting with our audience through social media. In today's
 
 While my main job is overseeing the design of *Magic* sets, I've actually held a number of other duties over the years. This podcast is part of my "Top 10" series, and I pick my favorite non-design jobs I've held over the years.
 
-*   [**Episode 359**](http://media.wizards.com/2016/podcasts/magic/drivetowork359_top10nondesignjobs.mp3) Top 10 Non-Design Jobs (18.6 MB)
-*   [**Episode 358**](http://media.wizards.com/2016/podcasts/magic/drivetowork358_twitter.mp3) Twitter (13.8 MB)
-*   [**Episode 357**](http://media.wizards.com/2016/podcasts/magic/drivetowork357_hybridmana.mp3) Hybrid Mana (15.7 MB)
-*   [**Episode 356**](http://media.wizards.com/2016/podcasts/magic/drivetowork356_20lessons_interestingvsfun.mp3) Twenty Lessons: Interesting vs. Fun (15.3 MB)
-*   [**Episode 355**](http://media.wizards.com/2016/podcasts/magic/drivetowork355_vidcon2016.mp3) VidCon 2016 (14.7 MB)
+*   [**Episode 359**](https://media.ormos.uk/7c/0e/7c0e2bdd1ed8a96e0872ccbcaad5def5e9cc3f49e51bca5d87a965d2beb0b7c5.mp3) Top 10 Non-Design Jobs (18.6 MB)
+*   [**Episode 358**](https://media.ormos.uk/49/c4/49c401db9b7abc1e58ca2a473cbc93437162d7354cfc49649309230de313da3e.mp3) Twitter (13.8 MB)
+*   [**Episode 357**](https://media.ormos.uk/02/d6/02d6b46f2fdb87542702e8d0caa51d50c7b5a6295c47a3439a0d23a43752f865.mp3) Hybrid Mana (15.7 MB)
+*   [**Episode 356**](https://media.ormos.uk/4e/56/4e5602be86819098a61833c8df7f458bb9cd7dc7672b767ef66118ef54a62fdb.mp3) Twenty Lessons: Interesting vs. Fun (15.3 MB)
+*   [**Episode 355**](https://media.ormos.uk/2c/9c/2c9cbbebffd1718b188b4e319577836e651eae7f4e0b956771b989e4c2b530f9.mp3) VidCon 2016 (14.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

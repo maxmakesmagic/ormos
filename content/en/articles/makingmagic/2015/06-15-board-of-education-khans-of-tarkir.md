@@ -453,11 +453,11 @@ This is another podcast in my "Lessons Learned" series, where I look back at set
 
 This is yet another podcast in my "Lessons Learned" series, where I look back at sets I lead and talk about the lessons I learned from doing them. This podcast is all about the lessons of *Dark Ascension*.
 
-*   ****[Episode 235](http://media.wizards.com/2015/podcasts/magic/drivetowork235_lessonslearned-darkascension.mp3)**** Lessons Learned: *Dark Ascension* (17.8 MB)
-*   **[Episode 234](http://media.wizards.com/2015/podcasts/magic/drivetowork234_lessonslearned-innistrad.mp3)** Lessons Learned: *Innistrad* (15.9 MB)
-*   **[Episode 233](http://media.wizards.com/2015/podcasts/magic/drivetowork233_bluered.mp3)** Blue/Red (19.1 MB)
-*   [**Episode 232**](http://media.wizards.com/2015/podcasts/magic/drivetowork232_darkascensionpart4.mp3) Dark Ascension, Part 4 (19.4 MB)
-*   **[**Episode 231**](http://media.wizards.com/2015/podcasts/magic/drivetowork231_darkascensionpart3.mp3)** Dark Ascension, Part 3 (15.8 MB)  
+*   ****[Episode 235](https://media.ormos.uk/94/ec/94ec6b251635e828e9e0514fa7be4b9ab5f953b366cf7139551a9730b9268944.mp3)**** Lessons Learned: *Dark Ascension* (17.8 MB)
+*   **[Episode 234](https://media.ormos.uk/30/e9/30e9fc39f60002db3801d75ad6b489263cfa60aa71fb110b45774726fc3480a0.mp3)** Lessons Learned: *Innistrad* (15.9 MB)
+*   **[Episode 233](https://media.ormos.uk/d9/75/d9757e4f2de9776e348e7652545dd78eb09058fc9889b1bd214109a6ab97833c.mp3)** Blue/Red (19.1 MB)
+*   [**Episode 232**](https://media.ormos.uk/4e/bd/4ebd955580a8d99ca6d2b2b17fafd0b87ad5725ada0861d6017dd2d1cd2e07b7.mp3) Dark Ascension, Part 4 (19.4 MB)
+*   **[**Episode 231**](https://media.ormos.uk/65/c0/65c0b89fd1b8575361d7e059daf0da06bb09518f75dcfeb3fc885d6cc7b36a64.mp3)** Dark Ascension, Part 3 (15.8 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)
 

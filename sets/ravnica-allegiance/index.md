@@ -25,7 +25,7 @@ thumb: https://i.ormos.uk/22/e7/22e7dedb470f7ec36c950ed23ce60da81d763d5652f3ba19
 art: https://i.ormos.uk/de/01/de01e9bbb6a4d749af0cdf59ad6c0b81ccf8d1f56dda41caa808c7319227e6bd.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/gV45RNA2sdf.jpg
 ---
-[Watch the video](https://web.archive.org/web/20190222162912/https://magic.wizards.com/sites/mtg/files/gV45RNA2sdf_vid.mp4)
+[Watch the video](https://media.ormos.uk/a1/ae/a1ae2ba503fd56423deaf9afcd21eef409b84d8f8c91c0b0425dedbc1e08beb2.mp4)
 
 ![](https://i.ormos.uk/56/c8/56c86dc5541ca2e1843b07055a4fc08ef0e4278a5faa968641395414d24ecc30.png)
 

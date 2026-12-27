@@ -56,7 +56,7 @@ render_recovery: []
 
 [Banned/Restricted Lists](https://web.archive.org/web/20080518030627/http://www.wizards.com/default.asp?x=judge/resources/banned) - The complete list of all cards banned or restricted in any format\
 [Oracle Card Reference](https://web.archive.org/web/20170515165506/http://www.wizards.com/default.asp?x=dci/oracle) - The official wordings of all **Magic** cards\
-[Constructed Decklist](http://www.wizards.com/DCI/downloads/DecklistConstructed.pdf) - Decklist for Constructed Tournaments  
+[Constructed Decklist](https://media.ormos.uk/72/f1/72f1e73d598e306bb913dd8c6566b41e9643d6326b593b1b30eb7a2bdde5631c.pdf) - Decklist for Constructed Tournaments  
 [Official Tournament Rules](/en/articles/event-coverage/2002/12-29-2003-2004-dci-rules) - Official rules for all DCI-Sanctioned tournaments  
 [Amateur Player Status](/en/articles/event-coverage/undated/amateur-player-status) - All players on this list have earned 1 or more pro points and have therefore lost their amateur status. (last updated 11/10/2003)\
 [Rulings and Errata](https://web.archive.org/web/20170630114627/http://www.wizards.com/leaving.asp?url=http://www.crystalkeep.com/magic/rules/summaries.html&origin=sideboard_facts) - Stephen D'Angelo's compilation of all clarifications ever issued for **Magic: The Gathering**

@@ -380,7 +380,7 @@ Until then, may you have your own colorful exchanges.
 
 This podcast is part one of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork553_unstablecardspart1_lEr34eLL.mp3)
+[Download MP3 Format](https://media.ormos.uk/a7/24/a7248ea9e45cb6c527c2efed55a94189e8ae7b6d81df3551344118d9bc831fcf.mp3)
 
   
 
@@ -394,8 +394,8 @@ This podcast is part one of a six-part series on the design of each and every no
 
 This podcast is part two of a six-part series on the design of each and every non-Contraption card in *Unstable*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork554_unstablecardspart2_G3ku9oOl.mp3)
+[Download MP3 Format](https://media.ormos.uk/b6/f2/b6f2c54154fd8a6ec460e4cd49448ec0e61095dddb72e367c46943cf51dd53d1.mp3)
 
-*   [**Episode 552**](https://media.wizards.com/2018/podcasts/magic/drivetowork552_whentokeyword_7uYi90oz.mp3) When to Keyword
-*   [**Episode 551**](https://media.wizards.com/2018/podcasts/magic/drivetowork551_howtobecreative_5K9n203o.mp3) How to Be Creative
-*   [**Episode 550**](https://media.wizards.com/2018/podcasts/magic/drivetowork550_magicevolutionpart4_Ha47cTiz.mp3) *Magic* Evolution, Part 4
+*   [**Episode 552**](https://media.ormos.uk/02/8f/028f466029b1971336cc530ae50af6014a2500f0adbcc45b553b71669469a4f2.mp3) When to Keyword
+*   [**Episode 551**](https://media.ormos.uk/1b/5d/1b5d3afe5cd5d4109fb18b67433789220d87f642d1df9e06fd1e1169e23e2b7d.mp3) How to Be Creative
+*   [**Episode 550**](https://media.ormos.uk/4e/71/4e715522a3d97cc66f8ee5bd3f2a63b4a752247d3d2e65a0d388b208fc893553.mp3) *Magic* Evolution, Part 4

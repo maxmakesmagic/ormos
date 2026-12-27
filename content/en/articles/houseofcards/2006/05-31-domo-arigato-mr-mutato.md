@@ -715,7 +715,7 @@ Sure it's “win more.” But that's better than winning less, in my opinion.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm21_snakestone.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/bb/89/bb89befc6a1a5a61817470092a3c9ed39c340effec805f254795b689e3ead196.dec">Download deck file</a></p>
 </section>
 
 (Note: While this deck has a tribal theme, it is not actually legal in Tribal Wars, since there are only sixteen Snakes - Sosuke's Summons doesn't count.) 
@@ -762,7 +762,7 @@ The next deck is an update of a fun (and very straightforward) Beast deck I play
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm21_uglybeast.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/7a/c2/7ac20aa6beca5abdf8b1d47a86c29748481321f1ad4581decdf14199488b700a.dec">Download deck file</a></p>
 </section>
 
 Other Beasts that could be good in the deck include the counteriffic Krakilin and the Graft-enabling Hunting Moa.
@@ -871,7 +871,7 @@ Since it's Simic Week, I'm going to skip some of the Selesnya cards that work so
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm21_plax.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ca/9d/ca9d38591d4cb657b468339b9ec21da19402d5ca5a5b57b6aa0a223ab2c7e33f.dec">Download deck file</a></p>
 </section>
 
 This might be the first (and last) deck in **Magic** history to play more Cytospawn Shamblers than Simic Sky Swallowers, but I'm “proud” to be the one to do it.

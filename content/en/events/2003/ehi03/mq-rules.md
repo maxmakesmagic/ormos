@@ -53,4 +53,4 @@ On Saturday players will be seated in 8-man pods. The tests from the previous da
 
 Players will be seated in pods of 8. The 3 matches in the format will be only against players from this pod. Matches will be 2 out of 3 games. Unlimited basic lands can be added to each deck, there is a 40-card deck minimum size. The cards picked during the draft that are not in your main-deck make up your sideboard.
 
-[The Test](https://web.archive.org/web/20040729224926/http://www.wizards.com/sideboard/ehi03_mqtest.txt)
+[The Test](https://media.ormos.uk/d4/80/d480cc0331d7c1cd51907f70f181664f2948627c9235dc8485681def5ad4ddb6.txt)

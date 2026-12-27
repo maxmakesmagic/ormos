@@ -79,17 +79,17 @@ To learn more, go to [the Future Sight book product page](/sets/future-sight/boo
 
 ## Downloadable Rules Primers
 
-- [English Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/MTGFUT%20primer%20032507.doc)
-- [French Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/FR_MTGFUT_primer_032507.rtf)
-- [Italian Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/IT_MTGFUT_primer_032507.rtf)
-- [Chinese Simplified Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/CS_MTGFUT_primer_032507.rtf)
-- [Portuguese Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/PT_MTGFUT_primer_032507.rtf)
-- [German Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/DE_MTGFUT_primer_032507_updated.rtf)
-- [Spanish Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/ES_MTGFUT_primer_032507.rtf)
-- [Russian Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/RU_MTGFUT_primer_04102007_tr.rtf)
-- [Japanese Rules Primer](https://web.archive.org/web/20070930031554/http://www.wizards.com/dci/downloads/JP_MTGFUT_primer_032507.rtf)
+- [English Rules Primer](https://media.ormos.uk/8d/85/8d8521adeadfafd455a462fc2ad81cf719bc4157fbaaf4d3a1cf6566ec7262e0.doc)
+- [French Rules Primer](https://media.ormos.uk/31/02/310208d6833055f10c2b6fb15fc8c34dc68aca1b01362ce11bde8e006534a6f0.rtf)
+- [Italian Rules Primer](https://media.ormos.uk/03/13/031335d42901b59be7b0484543d9654fc8e3c92783acb292509b25aba7329726.rtf)
+- [Chinese Simplified Rules Primer](https://media.ormos.uk/3a/a8/3aa8bd98f90b529e6641cac6dd09cb45915a4373bc50c5c6fcbf8c9f093e6c67.rtf)
+- [Portuguese Rules Primer](https://media.ormos.uk/5c/4b/5c4beca4a2a994517229a23d62f39bcaa8880ce6e8ecd40537267de93e0de9d8.rtf)
+- [German Rules Primer](https://media.ormos.uk/9f/dc/9fdc13007166023cdd1ae37feddb64342db8a0f94b1d3505a6f04a6d3ec89809.doc)
+- [Spanish Rules Primer](https://media.ormos.uk/e1/0b/e10bb388867c69f8e5720a218836d598a1f4c405e01a195354a7f39750f4ca7c.rtf)
+- [Russian Rules Primer](https://media.ormos.uk/f8/b7/f8b7236b06c20ef55181a29924413dd129241af789db391e5b884c1a6c0e35e4.rtf)
+- [Japanese Rules Primer](https://media.ormos.uk/da/90/da905dd69e01a7ea879054bdb4375ceecdc9a68753e7f08cef46ac2cb7d341ad.rtf)
 
-[Future Sight FAQ (Word document)](https://web.archive.org/web/20150916224915id_/http://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+[Future Sight FAQ (Word document)](https://media.ormos.uk/0e/74/0e74644549e94313a43e51a0149fc41c2c882e83ef84382f9a7a0987c1b97ab0.doc)
 
 **Information So Far**
 

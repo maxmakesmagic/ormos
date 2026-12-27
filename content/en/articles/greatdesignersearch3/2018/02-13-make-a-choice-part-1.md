@@ -1392,7 +1392,7 @@ Until then, may this test lead to many fun discussions.
 
 This is part two of my "*Magic* Evolution" series where I walk through sets and explain what innovations they added to *Magic* design.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork509_magic-evolution_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/7a/7d/7a7da622a3bd3b450354058d3c8941e6a100b73e675cad34f355425bf98a3ccd.mp3)
 
  
 
@@ -1404,8 +1404,8 @@ This is part two of my "*Magic* Evolution" series where I walk through sets and 
 
 In this podcast, I talk about the lengthy journey to make the third *Great Designer Search* happen.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork510_gds3.mp3)
+[Download MP3 Format](https://media.ormos.uk/b8/82/b882597ae91599a2a17a6fab814da396c127f44caa07ba270a4fc39b46de1561.mp3)
 
-*   [**Episode 508**](http://media.wizards.com/2018/podcasts/magic/drivetowork508_unstable-talk_pt-2.mp3) *Unstable* Talk, Part 2 (16.4 MB)
-*   [**Episode 507**](http://media.wizards.com/2018/podcasts/magic/drivetowork507_unstable-talk_pt-1.mp3) *Unstable* Talk, Part 1 (23.2 MB)
-*   [**Episode 506**](http://media.wizards.com/2018/podcasts/magic/drivetowork506_gameknights.mp3) Game Knights (35.8 MB)
+*   [**Episode 508**](https://media.ormos.uk/14/62/1462e8ea7d246fe9d5e4eaf1fbd0244e5b7c4c9bfd2c74f1cf12d46ce0bbcc0c.mp3) *Unstable* Talk, Part 2 (16.4 MB)
+*   [**Episode 507**](https://media.ormos.uk/1e/34/1e34ae7d4485038c33b01f1d8e273f087514295a844c37759c211aa5b9382669.mp3) *Unstable* Talk, Part 1 (23.2 MB)
+*   [**Episode 506**](https://media.ormos.uk/d0/7d/d07d7b697fbd79cdd9a2c199e8b58f6c019050ee7399b7e955eb5582b2346f78.mp3) Game Knights (35.8 MB)

@@ -327,7 +327,7 @@ Until then, may you enjoy exploring how what once was can become what will be.
 
 I tell the story of *Kamigawa: Neon* *Dynasty*'s exploratory design and vision design.
 
-[Listen and read the transcript](/podcasts/f3c59047b7c2b04babf02c53dd28cf771afc658579a621acbd3960b09f92c14e) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork903_neovisiondesign_N28sndy1.mp3)
+[Listen and read the transcript](/podcasts/f3c59047b7c2b04babf02c53dd28cf771afc658579a621acbd3960b09f92c14e) · [Download MP3 Format](https://media.ormos.uk/f3/c5/f3c59047b7c2b04babf02c53dd28cf771afc658579a621acbd3960b09f92c14e.mp3?download=1)
 
   
 
@@ -339,8 +339,8 @@ I tell the story of *Kamigawa: Neon* *Dynasty*'s exploratory design and vision d
 
 I sit down with Designer Dave Humpherys to discuss the set design of *Kamigawa: Neon Dynasty*.
 
-[Listen and read the transcript](/podcasts/9c30ae716ac6206706cdfb38ff00ed9ce59838cbe813c5d16a4af4ad9f36e3df) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork904_neowithdave_nu237snb.mp3)
+[Listen and read the transcript](/podcasts/9c30ae716ac6206706cdfb38ff00ed9ce59838cbe813c5d16a4af4ad9f36e3df) · [Download MP3 Format](https://media.ormos.uk/9c/30/9c30ae716ac6206706cdfb38ff00ed9ce59838cbe813c5d16a4af4ad9f36e3df.mp3?download=1)
 
-*   [**Episode 902**](/podcasts/4000bdd5a17d3cc1acc0b63515567331fb22d9e731d974a186910fe29cb55c70) *Champions of Kamigawa* Block Mechanics · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork902_chkmechanics_nweu72se.mp3)
-*   [**Episode 901**](/podcasts/8e1431777fa4e656aa30ec6afda342f3ff95c3198eea2baad6a3f0d3a0851224) Casual Play with Melissa DeTora · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork901_casualplaywithmelissa_Mn23sndy.mp3)
-*   [**Episode 900**](/podcasts/fd587b9dd30c436ccc6e6914e9ebfca6405392db516bdea570db03a583f76fd4) R&D Vocabulary, Part 4 · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork900_randdvocabularypart4_234unsdu.mp3)
+*   [**Episode 902**](/podcasts/4000bdd5a17d3cc1acc0b63515567331fb22d9e731d974a186910fe29cb55c70) *Champions of Kamigawa* Block Mechanics · [MP3](https://media.ormos.uk/40/00/4000bdd5a17d3cc1acc0b63515567331fb22d9e731d974a186910fe29cb55c70.mp3?download=1)
+*   [**Episode 901**](/podcasts/8e1431777fa4e656aa30ec6afda342f3ff95c3198eea2baad6a3f0d3a0851224) Casual Play with Melissa DeTora · [MP3](https://media.ormos.uk/8e/14/8e1431777fa4e656aa30ec6afda342f3ff95c3198eea2baad6a3f0d3a0851224.mp3?download=1)
+*   [**Episode 900**](/podcasts/fd587b9dd30c436ccc6e6914e9ebfca6405392db516bdea570db03a583f76fd4) R&D Vocabulary, Part 4 · [MP3](https://media.ormos.uk/fd/58/fd587b9dd30c436ccc6e6914e9ebfca6405392db516bdea570db03a583f76fd4.mp3?download=1)

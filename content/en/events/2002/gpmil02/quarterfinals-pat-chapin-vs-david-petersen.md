@@ -178,7 +178,7 @@ Chapin wins 2-1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628234025/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: 4 Color Braids</h2>
@@ -242,4 +242,4 @@ Chapin wins 2-1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130628234025/http://www.wizards.com/magic/decks/gpmil02-petersen_david.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/cc/45/cc458e2ed8ca37bf3d9dabe42f6492640503447a8f8f79407a473035bdc96f6e.dec)

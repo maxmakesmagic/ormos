@@ -34,7 +34,7 @@ thumb: https://i.ormos.uk/2d/8d/2d8d293ed0831f27959a26ea7fd278d776ded13932f7fec9
 art: https://i.ormos.uk/ef/7c/ef7c935e5267e68d5e7e07ecd89547e092feae36112a80ce9574f54176e6190d.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/HbiNVu3Z_0.jpg
 ---
-[Watch the video](https://web.archive.org/web/20180422154520/https://magic.wizards.com/sites/mtg/files/HbiNVu3Z_0.mp4)
+[Watch the video](https://media.ormos.uk/3d/59/3d59abbd9d5fe0c253c6149c1299f35b0b9dfff2b91464f12a355a1fa762c456.mp4)
 
 ## Welcome Home Return to Dominaria, where Magic Began
 

@@ -84,7 +84,7 @@ Each of the five Core Set Tenth Edition starter games includes two 15-card boost
 
 **Languages:** English, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160718094822/https://archive.wizards.com/dci/downloads/MTG10E%20FAQ%2006182007.doc)
+[FAQ](https://media.ormos.uk/84/63/8463716944884b952f513756b938de228c7ad59a4302207ae8174ca582d0a6cc.doc)
 
 **Game Design and Development:** Aaron Forsythe, Matt Place (design lead), Brian Schneider (development lead), and Michael Turian
 
@@ -100,6 +100,6 @@ Each of the five Core Set Tenth Edition starter games includes two 15-card boost
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/70/b2/70b29a0a56dcae81155065bfaa63bacd7964d9a104401be4b7240e6a28c6e31b.png)FAQ](https://web.archive.org/web/20160718094822/http://archive.wizards.com/dci/downloads/MTG10E%20FAQ%2006182007.doc)
+[![](https://i.ormos.uk/70/b2/70b29a0a56dcae81155065bfaa63bacd7964d9a104401be4b7240e6a28c6e31b.png)FAQ](https://media.ormos.uk/84/63/8463716944884b952f513756b938de228c7ad59a4302207ae8174ca582d0a6cc.doc)
 
 </div>

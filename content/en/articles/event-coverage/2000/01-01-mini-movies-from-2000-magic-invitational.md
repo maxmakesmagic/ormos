@@ -44,5 +44,5 @@ archive_source:
   sha256: 514b0e02eee99ffdbe2bce0b90c90658a1ff3f6adf39777b728e51bb8decc873
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/MI00/auction.mpg)\] The end of the bidding for Tommi Hovi's deck (390KB MPEG)
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/MI00/finals.mpg)\] Jon Finkel plays against Ben Rubin in the finals (1.4M MPEG)
+*   \[[view](https://media.ormos.uk/bc/f7/bcf7b35c6a24e727e1255c65d36ec956a82559093004f15857de0f5ecfad30f1.mp4)\] The end of the bidding for Tommi Hovi's deck (390KB MPEG)
+*   \[[view](https://media.ormos.uk/d9/72/d97268432602ad5197ae231649c29f0e4d8924352904b2a42018f21a04df03d2.mp4)\] Jon Finkel plays against Ben Rubin in the finals (1.4M MPEG)

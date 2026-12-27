@@ -883,7 +883,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/08/69/086917b23bdb9f253013bedcbd50b9b3b408d42a6472ce450a53c326a6f872ae.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 2nd Place: Snaketongue</h2>
@@ -939,7 +939,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3a/5d/3a5d0c00383c0d0c90f73985ea36cab0aac617243a65b2797f76b613ce4571c9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 3rd Place: Mono Black Control</h2>
@@ -995,7 +995,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/9e/12/9e12b95135802f28dcbb02bee04aa01372d10b71c84112dc8da0d1c5ea3ec130.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 4th Place: G/U Threshold</h2>
@@ -1054,7 +1054,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c6/ac/c6ac45d4051ef6e369c74c70f76c775632788ebe6f8140c2f9cbc2652973567c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 5th Place: Compulsion Madness</h2>
@@ -1110,7 +1110,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/6b/38/6b385b1b1aace5362e6848edf9e801d6d3538a5b9a09627793c58f5344797409.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 6th Place: Psychatog</h2>
@@ -1168,7 +1168,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8b/a9/8ba9bdce41563c943aa763bbeb53dd5655b7883a94e01e74176d555a0a01b37b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 7th Place: Mono Black Control</h2>
@@ -1224,7 +1224,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a5/21/a521f41f75a69afe83435e823d2f4ffe38fd78798be5f1c4b365539482eca717.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Western Prairie Regionals 8th Place: B/W Braids</h2>
@@ -1281,4 +1281,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050902125054/http://www.wizards.com/magic/decks/2002regionals-canadawesternprairie8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a1/94/a194b70c658cd1b6e0e5cc8ebedea39f214fa81bdf9d626e3d889a33ce0bd094.dec)

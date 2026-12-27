@@ -216,7 +216,7 @@ Until then, may you play the long game when you must.
 
 This is the third part of a series (of five) of card-by-card design stories from *Theros Beyond Death*.
 
-[Listen and read the transcript](/podcasts/912f6615c209cf365ef3234e8c075b2651a805cc7cf39045218070f8752352f5) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork725_thbcardspt3_KLs38Ysa.mp3)
+[Listen and read the transcript](/podcasts/912f6615c209cf365ef3234e8c075b2651a805cc7cf39045218070f8752352f5) · [Download MP3 Format](https://media.ormos.uk/91/2f/912f6615c209cf365ef3234e8c075b2651a805cc7cf39045218070f8752352f5.mp3?download=1)
 
   
 
@@ -232,6 +232,6 @@ This is another podcast in my two-color philosophy series. This time, I talk blu
 
 [Download MP3 Format](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork726_bluered_kUd83ILd.mp3)
 
-*   [**Episode 724**](/podcasts/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3) *Theros Beyond Death* Cards, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork724_thbcardspart2_js3Hd2E9.mp3)
-*   [**Episode 723**](/podcasts/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f) *Theros Beyond Death* Cards, Part 1 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork723_thbcardspart1_we83Tetj.mp3)
-*   [**Episode 722**](/podcasts/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932) Top 10 Blocks · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork722_top10blocks_msYe29sD.mp3)
+*   [**Episode 724**](/podcasts/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3) *Theros Beyond Death* Cards, Part 2 · [MP3](https://media.ormos.uk/ce/72/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3.mp3?download=1)
+*   [**Episode 723**](/podcasts/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f) *Theros Beyond Death* Cards, Part 1 · [MP3](https://media.ormos.uk/16/bf/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f.mp3?download=1)
+*   [**Episode 722**](/podcasts/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932) Top 10 Blocks · [MP3](https://media.ormos.uk/07/dc/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932.mp3?download=1)

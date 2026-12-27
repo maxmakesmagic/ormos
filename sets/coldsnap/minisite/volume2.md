@@ -13,7 +13,7 @@ supplemental_sources:
   capture_id: 3113758
   sha256: 9a23f0a5478126ea668a3eb82e50cbb623d688e9e98ba4ab1f7f35c9464bcf4d
 ---
-[Download the original volume (ZIP)](https://web.archive.org/web/20141018053527id_/http://www.wizards.com/magic/images/mtgcom/products/coldsnap/IceAge_V2.zip)
+[Download the original volume (ZIP)](https://media.ormos.uk/9a/23/9a23f0a5478126ea668a3eb82e50cbb623d688e9e98ba4ab1f7f35c9464bcf4d.zip)
 
 ![Ice Age, volume 2, page 1](https://i.ormos.uk/24/73/2473119c45525f1ce9417ed1fd97506b278f7f26b3700f38647dd5f645d5f26b.webp)
 

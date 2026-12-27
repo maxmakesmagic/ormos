@@ -259,7 +259,7 @@ I have talked numerous times in my column about something I call the Golden Trif
 
 *   [**Episode 22**](https://media.ormos.uk/c6/ad/c6ad1888c74b9f1bd57392d434324c1e9d3d79f1b9095a5ea7a1b528748b1a81.mp3) : *The Trading Card Game Genre* (9.81 MB)
 *   [**Episode 21**](https://media.ormos.uk/ad/83/ad83562258f42b33cc2f9f30ed5f50a7a88d96514eb6b31dce038f08fe3ac84b.mp3) : *Innistrad Part 3* ()
-*   [**Episode 20**](https://web.archive.org/web/20131223000000/http://media.wizards.com/podcasts/magic/drivetoworkep20_lvbdooap7o.mp3%20) : *Innistrad Part 2* (14.6 MB)
+*   [**Episode 20**](https://media.ormos.uk/71/47/7147ec92368a7b8f98fb84531bbc9f7c392bb418aa8734b6f1844e648dd7008a.mp3) : *Innistrad Part 2* (14.6 MB)
 *   [**Episode 19**](https://media.ormos.uk/56/78/56782509a4563c29c44d9044a9cb2067ccd27fc256408edc67263ccacf7fd324.mp3) : *Innistrad Part 1* (10.1 MB)
 *   [**Episode 18**](https://media.ormos.uk/a0/97/a0970b71656108c0c25af0ab23e35e37d0c39975be5750da37087681b406650b.mp3) : *Artifacts* (10.2 MB)
 

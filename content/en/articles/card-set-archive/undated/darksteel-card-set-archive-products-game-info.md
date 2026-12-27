@@ -80,7 +80,7 @@ This 165-card deck introduces two new abilities to the *Mirrodin* block: Indestr
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-[FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions) (or download as [DOC](https://web.archive.org/web/20160719043940/http://archive.wizards.com/dci/downloads/DarksteelFAQ012204.rtf))
+[FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions) (or download as [DOC](https://media.ormos.uk/c3/53/c35399992fc709aaa7fef178fc72473f647ee544e1aa65180df884a063d02da5.rtf))
 
 **Game Design:** Bill Rose (lead), Tyler Bielman, Mark Rosewater, and Brian Schneider
 

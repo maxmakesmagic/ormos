@@ -46,7 +46,7 @@ The *Odyssey* expansion includes randomly inserted foil-finished premium cards i
 
 **Official *Odyssey* FAQ**
 
-Have questions about the new mechanics? In a rules quandry? Check out the [***Odyssey* Frequently Asked Questions**](https://web.archive.org/web/20040518041453/http://www.wizards.com/magic/expert/odyssey/OdysseyFAQ.txt).
+Have questions about the new mechanics? In a rules quandry? Check out the [***Odyssey* Frequently Asked Questions**](https://media.ormos.uk/ea/a9/eaa937d56eb6d50175200635c28ecbedeb2e1ec0cf522d51fbd44fa067bed1dd.txt).
 
 [![go to www.MagicOdyssey.com](https://i.ormos.uk/1b/18/1b18e82ec3e2f71cdb4aeeceec3311bec0c22789f3777493fb8490e12e7ae214.jpg)](/magic-odyssey)
 

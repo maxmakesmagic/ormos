@@ -23,7 +23,7 @@ On the world of Dominaria, archeologists dig up the weapons of a long-lost empir
 
 Spoiler List · Checklist · Other Languages
 
-*Antiquities* · [28K File](https://web.archive.org/web/20200117094110/http://www.wizards.com/magic/generic/cardlists/Antiquities.txt) · [6K File](https://web.archive.org/web/20200117094110/http://www.wizards.com/magic/generic/cardlists/Antiquities_Checklist.txt) · None
+*Antiquities* · [28K File](https://media.ormos.uk/ca/d0/cad0cb7562b4a1b1182a20bab13b6ba8320a39d0fca9f7d33d7e26bd2808462f.txt) · [6K File](https://media.ormos.uk/32/ce/32ce66f305060e725d50cafd8ff0bc39ae136f4736bfacecf43e71bf2359b643.txt) · None
 
 **Frequently Asked Questions**:
 

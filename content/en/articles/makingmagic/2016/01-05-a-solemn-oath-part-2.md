@@ -195,10 +195,10 @@ This podcast is part four of my six-part series on the design of *Dragons of Tar
 
 This podcast is part five of my six-part series on the design of *Dragons of Tarkir*.
 
-*   [**Episode 293**](http://media.wizards.com/2015/podcasts/magic/drivetowork293_dragonsoftarkirpart5.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
-*   [**Episode 292**](http://media.wizards.com/2015/podcasts/magic/drivetowork292_dragonsoftarkirpart4.mp3) *Dragons of Tarkir*, Part 4 (18.2 MB)
-*   [**Episode 291**](http://media.wizards.com/2015/podcasts/magic/drivetowork291_livelikeagamer.mp3) Live Life Like a Gamer (14.9 MB)
-*   [**Episode 290**](http://media.wizards.com/2015/podcasts/magic/drivetowork290_dragonsoftarkirpart3.mp3) *Dragons of Tarkir*, Part 3 (26.8 MB)
-*   [**Episode 289**](http://media.wizards.com/2015/podcasts/magic/drivetowork289_dragonsoftarkirpart2.mp3) *Dragons of Tarkir*, Part 2 (20.5 MB)
+*   [**Episode 293**](https://media.ormos.uk/4c/43/4c43df196611ba39d8f9cce810b7f50612ae6ade8d532746bd3845eb8453cc29.mp3) *Dragons of Tarkir*, Part 5 (15.5 MB)
+*   [**Episode 292**](https://media.ormos.uk/60/c6/60c62f32bb3927254f72871714fc752d986b140c84bbd14ea4458f4c2c13228b.mp3) *Dragons of Tarkir*, Part 4 (18.2 MB)
+*   [**Episode 291**](https://media.ormos.uk/66/69/6669c553db79ffbbcb764730c52778d340be8c8aea01f29cfa7328c1a83ab15f.mp3) Live Life Like a Gamer (14.9 MB)
+*   [**Episode 290**](https://media.ormos.uk/0e/51/0e51f13aa8dad691cee9b854ab1a5cb46d55c06db809f80c9a8f274a6f92277a.mp3) *Dragons of Tarkir*, Part 3 (26.8 MB)
+*   [**Episode 289**](https://media.ormos.uk/17/83/1783414216badae69b91e36b6dbb2b3956e45117a5c36b4d3f73fcf74ca88a15.mp3) *Dragons of Tarkir*, Part 2 (20.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

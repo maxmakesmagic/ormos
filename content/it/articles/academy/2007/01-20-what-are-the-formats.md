@@ -232,7 +232,7 @@ Il formato Team Constructed ha un discreto supporto a livello competitivo, con u
 
 **Classifiche**: I tornei ufficiali Wizards of the Coast sono tornei sanzionati e i risultati vengono utilizzati per stilare le classifiche. I tornei Blocco, Standard ed Esteso sono raggruppati nella classifica “Constructed”, mentre i tornei Vintage e Legacy sono raggruppati nella categoria “Eternal”. I tornei online hanno le stesse classifiche, ma separate da quelle del gioco reale.
 
-Puoi trovare informazioni ufficiali nelle [regole da torneo](https://web.archive.org/web/20070120000000/http://www.wizards.com/dci/downloads/MTG_FLR_1Dec06_EN.txt). 
+Puoi trovare informazioni ufficiali nelle [regole da torneo](https://media.ormos.uk/7e/f0/7ef0867e5facf158f7d41c313dc4a5c9092ba261a16224c3fd3b9883c59e3355.txt). 
 
 Ci vediamo la prossima settimana, quando daremo la nostra prima occhiata ai mazzi Costruiti.
 

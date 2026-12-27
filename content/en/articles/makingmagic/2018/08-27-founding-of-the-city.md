@@ -250,7 +250,7 @@ Until then, may you find the guild that speaks most to you.
 
 My eldest daughter, Rachel, is off to college, but before she left, I was able to get in one more podcast with her. We chose to continue with our mailbag series "Replies with Rachel," where she and I answer questions from all of you.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork565_replieswithrachel4_tY90dj7i.mp3)
+[Download MP3 Format](https://media.ormos.uk/3a/7a/3a7a289031a0f732034fe43c980ec1aa494f003cdbf644ccf48962d15783bc85.mp3)
 
   
 
@@ -264,8 +264,8 @@ My eldest daughter, Rachel, is off to college, but before she left, I was able t
 
 For the last three years, my daughter Rachel and I have attended Vidcon, a convention dedicated to YouTube video stars. This podcast is the story of this year's trip and all the things I learned from it.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork566_vidcon2018_vHs04sUd.mp3)
+[Download MP3 Format](https://media.ormos.uk/98/97/989750056e3d69c115ce8ac8e75093cb3858d77646fcf72b68a02b5cba598166.mp3)
 
-*   [**Episode 564**](https://media.wizards.com/2018/podcasts/magic/drivetowork564_gplasvegas_6Ytd8lo9.mp3) GP Las Vegas
-*   [**Episode 563**](https://media.wizards.com/2018/podcasts/magic/drivetowork563_20lessons_itallconnects_3y5fF503.mp3) 20 Lessons: It All Connects
-*   [**Episode 562**](https://media.wizards.com/2018/podcasts/magic/drivetowork562_visionsetplaydesignretrospective_d8E9I0kd.mp3) Vision, Set, Play Design Retrospective
+*   [**Episode 564**](https://media.ormos.uk/a1/b3/a1b3c9b752f906751a91a58cc8b86283afb957bcf763cc5c474d34887fa39f00.mp3) GP Las Vegas
+*   [**Episode 563**](https://media.ormos.uk/6d/78/6d78e526585834c872800ce65c0f8a7d9d9343404cd176c0a3c62207b141f842.mp3) 20 Lessons: It All Connects
+*   [**Episode 562**](https://media.ormos.uk/1b/0c/1b0c0ce47b04488696c7440f7938ee2e600822200235d084f890c37285a23b3d.mp3) Vision, Set, Play Design Retrospective

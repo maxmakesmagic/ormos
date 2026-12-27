@@ -94,7 +94,7 @@ Illustration by [Michael Komarck](https://web.archive.org/web/20121016000000/htt
 
 **[Complete *Gatecrash* Credits](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/TCG/productarticle.aspx?x=mtg/tcg/gatecrash/credits)**
 
-*   [*Gatecrash* FAQ](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/magazine/article.aspx?x=mtg/faq/gtc) (or download [as DOC](https://web.archive.org/web/20121016000000/http://media.wizards.com/images/magic/tcg/products/gtc/EN_MTGGTC_FAQ.doc))
+*   [*Gatecrash* FAQ](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/magazine/article.aspx?x=mtg/faq/gtc) (or download [as DOC](https://media.ormos.uk/c8/d7/c8d752c825a9de1fb9efb5eeab3e47008c631c45bab389c02043f5f08629b51b.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20121016000000/http://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

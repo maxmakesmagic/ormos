@@ -117,7 +117,7 @@ This was also Jackie's first time on one of my design teams. Jackie's *Magic* ba
 
 ![](http://media.wizards.com/2017/images/daily/MM20170403_DES_Hata.png)
 
-James was borrowed from the *Duel Masters* team. *Duel Masters* is a trading card game we make primarily for the Japanese market. (If you want to hear more about it, I did a "Drive to Work" podcast about the creation of its original design [last month](http://media.wizards.com/2017/podcasts/magic/drivetowork417_duelmasterstcg.mp3).) It's always cool to bring in a designer from a different game to get some cross-pollination. James is an excellent designer and made a lot of cards you all are going to get to enjoy. He is also a lot of fun to tease.
+James was borrowed from the *Duel Masters* team. *Duel Masters* is a trading card game we make primarily for the Japanese market. (If you want to hear more about it, I did a "Drive to Work" podcast about the creation of its original design [last month](https://media.ormos.uk/a5/a0/a5a07838766308df10fe9dcfeda914eb44793e1668c7437706d78e96ff8721dc.m4a).) It's always cool to bring in a designer from a different game to get some cross-pollination. James is an excellent designer and made a lot of cards you all are going to get to enjoy. He is also a lot of fun to tease.
 
 **Shawn Main**
 
@@ -294,7 +294,7 @@ Until then, may you avoid the curse of a mummy.
 
 This podcast is a look at the behind-the-scenes of the "Drive to Work" podcast. Very meta.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork422_behindthescenes.mp3)
+[Download MP3 Format](https://media.ormos.uk/e1/20/e120c2190ee85a3380af1125aac3998c32a4ebf25e85ac593b2fdd0ecf2788f3.m4a)
 
  
 
@@ -310,8 +310,8 @@ This podcast is a look at the behind-the-scenes of the "Drive to Work" podcast. 
 
 Wizards of the Coast doesn't give public tours, but occasionally we give them for special guests. As someone who has done a lot of these tours, I thought it would be fun to do one for all of you, virtually.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork423_virtualtour.mp3)
+[Download MP3 Format](https://media.ormos.uk/b9/f5/b9f5bd54903b90147498972fe3f83ebd3a87e2acd6a535026667eda6003565aa.m4a)
 
-*   [**Episode 421**](http://media.wizards.com/2017/podcasts/magic/drivetowork421_strengthsandweaknesses.mp3) Strengths and Weaknesses (24.1 MB)
-*   [**Episode 420**](http://media.wizards.com/2017/podcasts/magic/drivetowork420_coolthingsaboutrandd.mp3) Top 10 Cool Things About R&D (31.7 MB)
-*   [**Episode 419**](http://media.wizards.com/2017/podcasts/magic/drivetowork419_aroundtheworld.mp3) Around the World (24.9 MB)
+*   [**Episode 421**](https://media.ormos.uk/2b/5f/2b5f9981f56e497b0ae90752e0efe2fe7a4746726e5f1168218df0089a4bbf45.m4a) Strengths and Weaknesses (24.1 MB)
+*   [**Episode 420**](https://media.ormos.uk/95/75/95752df16e75f39b47dbc7848eb731ba51361131db0541d6445db9c289239b62.m4a) Top 10 Cool Things About R&D (31.7 MB)
+*   [**Episode 419**](https://media.ormos.uk/21/ce/21cee4ade71644fad84e455cf842395b3809b9e77fc8ad134b5a32537a4831da.m4a) Around the World (24.9 MB)

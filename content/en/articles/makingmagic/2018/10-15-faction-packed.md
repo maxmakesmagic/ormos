@@ -667,7 +667,7 @@ Until then, may you have fun finding the faction that speaks to you.
 
 On a rare "Drive from Work," I talk with carpooler Scott Van Essen about what it was like to design *Kaladesh* together.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork579_desingingkaladesh_jI73dDij.mp3)
+[Download MP3 Format](https://media.ormos.uk/22/72/22728fea353893bbcca252a90102b861d7cb4f4e77c2bbce8e841a5b3739d738.mp3)
 
   
 
@@ -679,8 +679,8 @@ On a rare "Drive from Work," I talk with carpooler Scott Van Essen about what it
 
 This podcast tries to give a sense of scope about how many things we work on at once in R&D.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork580_busyrnd_8iOp99et.mp3)
+[Download MP3 Format](https://media.ormos.uk/90/f0/90f0c4e61f1799045309c30938abaa342ae04585e2477aad256d9eb6f6a21fad.mp3)
 
-*   [**Episode 578**](https://media.wizards.com/2018/podcasts/magic/drivetowork578_transformerstcg_0mloT3u7.mp3) *Transformers TCG*
-*   [**Episode 577**](https://media.wizards.com/2018/podcasts/magic/drivetowork577_squirrels_ty901iLo.mp3) Squirrels
-*   [**Episode 576**](https://media.wizards.com/2018/podcasts/magic/drivetowork576_historyofmagic_h3Rs7rEe.mp3) History of *Magic*
+*   [**Episode 578**](https://media.ormos.uk/02/a8/02a8d4b6d7500d555f4ebcdcc0b9cbf54696ecb02dd9de164ea3c2f89ecd83e6.mp3) *Transformers TCG*
+*   [**Episode 577**](https://media.ormos.uk/46/4f/464fdc989196a26f38d8f04752e11bd266fd5df9c287e5865ca1d7e30bf00f1b.mp3) Squirrels
+*   [**Episode 576**](https://media.ormos.uk/c7/00/c70055ff0a6ba72be3ec68672dd62ce2855d16f9719dbe5ad9b165f533a45400.mp3) History of *Magic*

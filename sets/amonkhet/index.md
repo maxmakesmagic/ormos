@@ -28,7 +28,7 @@ thumb: https://i.ormos.uk/fe/cf/fecf7c7b9af7f4114bf6c083d19e2877f47f8f6d322f7af1
 art: https://i.ormos.uk/88/0d/880da2920796b3202ae9a92f30e50ffdca92911967bbb6e07eb86af973866f6b.jpg
 art_source: http://magic.wizards.com/sites/mtg/files/AKH_Header_Preloader.jpg
 ---
-[Watch the video](https://web.archive.org/web/20170429003212/http://magic.wizards.com/sites/mtg/files/AKH_Header_2.mp4)
+[Watch the video](https://media.ormos.uk/24/6c/246ca1a5d7575854e2f2177493be82928a85739ef00c8101021c41fccd6086d2.mp4)
 
 ## April 29-30
 

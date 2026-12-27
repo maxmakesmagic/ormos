@@ -461,7 +461,7 @@ Until then, may you learn to love *Magic*'s history as much as I do.
 
 This is part eleven in my 20-part series "20 Lessons, 20 Podcasts" where I recap 20 lessons I learned in my first 20 years working on *Magic*. This is based on [a speech](https://www.youtube.com/watch?v=QHHg99hwQGY) I gave at the Games Developers Conference in 2016.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork412_20lessons_lovenotlike.mp3)
+[Download MP3 Format](https://media.ormos.uk/82/27/8227520b947354bd902dea36592477d3db594fdca5b50237cd08be62beb7f95a.m4a)
 
  
 
@@ -473,8 +473,8 @@ This is part eleven in my 20-part series "20 Lessons, 20 Podcasts" where I recap
 
 This is the fourth part of a five-part series on the cards of original Ravnica.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork413_ravnicacardspart4.mp3)
+[Download MP3 Format](https://media.ormos.uk/af/5c/af5c2458bd9de02e52520c3fd90c951ce784d39df45f93a2b09debf9131aea78.m4a)
 
-*   [**Episode 411**](http://media.wizards.com/2017/podcasts/magic/drivetowork411_ravnicacardspart3.mp3) Ravnica Cards, Part 3 (27.5 MB)
-*   [**Episode 410**](http://media.wizards.com/2017/podcasts/magic/drivetowork410_ravnicacardspart2.mp3) Ravnica Cards, Part 2 (25.3 MB)
-*   [**Episode 409**](http://media.wizards.com/2017/podcasts/magic/drivetowork409_ravnicacardspart1.mp3) Ravnica Cards, Part 1 (25.6 MB)
+*   [**Episode 411**](https://media.ormos.uk/9d/69/9d690a49b371fdbdcafcdf8b1813c126e88a6c6e3c941f2cd71590f1c5416182.m4a) Ravnica Cards, Part 3 (27.5 MB)
+*   [**Episode 410**](https://media.ormos.uk/dc/30/dc30862563d6d1436ff33e6dd3b9cd70bfe925c2cae39f2d2a5d1eae4d65b75f.m4a) Ravnica Cards, Part 2 (25.3 MB)
+*   [**Episode 409**](https://media.ormos.uk/01/1f/011f04f630d88400902e433bd60d25c84e75c030c5680a9c01b334eea3c84e0d.m4a) Ravnica Cards, Part 1 (25.6 MB)

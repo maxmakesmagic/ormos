@@ -231,5 +231,5 @@ This is the second of my three podcasts on the Golden Trifecta—what I believe 
 *   [**Episode 23**](https://media.ormos.uk/be/d0/bed0d40a0ecc8692744bc1f0b74ae6a90396dd63c9eec1734f9c19240a57d11d.mp3) : *The Color Wheel* (10.2 MB)
 *   [**Episode 22**](https://media.ormos.uk/c6/ad/c6ad1888c74b9f1bd57392d434324c1e9d3d79f1b9095a5ea7a1b528748b1a81.mp3) : *The Trading Card Game Genre* (9.81 MB)
 *   [**Episode 21**](https://media.ormos.uk/ad/83/ad83562258f42b33cc2f9f30ed5f50a7a88d96514eb6b31dce038f08fe3ac84b.mp3) : *Innistrad Part 3* ()
-*   [**Episode 20**](https://web.archive.org/web/20130304000000/http://media.wizards.com/podcasts/magic/drivetoworkep20_lvbdooap7o.mp3%20) : *Innistrad Part 2* (14.6 MB)
+*   [**Episode 20**](https://media.ormos.uk/71/47/7147ec92368a7b8f98fb84531bbc9f7c392bb418aa8734b6f1844e648dd7008a.mp3) : *Innistrad Part 2* (14.6 MB)
 *   [**Episode 19**](https://media.ormos.uk/56/78/56782509a4563c29c44d9044a9cb2067ccd27fc256408edc67263ccacf7fd324.mp3) : *Innistrad Part 1* (10.1 MB)

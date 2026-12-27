@@ -1032,11 +1032,11 @@ This podcast is another in my "20 Years in 20 Podcasts" series, where I walk thr
 
  
 
-*   [**Episode 203**](http://media.wizards.com/2015/podcasts/magic/drivetowork203_2007.mp3) 2007 (18.5 MB)
-*   [**Episode 202**](http://media.wizards.com/2015/podcasts/magic/drivetowork202_ifmagicstartedover.mp3) If *Magic* Started Over (13.3 MB)
-*   [**Episode 201**](http://media.wizards.com/2015/podcasts/magic/drivetowork201_10thingsinteration.mp3) 10 Things - Interaction (18.3 MB)
-*   [**Episode 200**](http://media.wizards.com/2015/podcasts/magic/drivetowork200_blackred.mp3) Black-Red (14.8 MB)
-*   [**Episode 199**](http://media.wizards.com/2015/podcasts/magic/drivetowork199_feedback.mp3) Feedback (16.5 MB)
-*   [**Episode 198**](http://media.wizards.com/2015/podcasts/magic/drivetowork198_holidaycards.mp3) Holiday Cards (16.9 MB)  
+*   [**Episode 203**](https://media.ormos.uk/7a/05/7a05787c41e123d527587e7cb587369adee429dd208fe56de8ad7816c9b89d56.mp3) 2007 (18.5 MB)
+*   [**Episode 202**](https://media.ormos.uk/2d/6f/2d6fd0b7b9ea14426cf4e2a2b0af01f4815a62921773ee20180c77cf9b32acc4.mp3) If *Magic* Started Over (13.3 MB)
+*   [**Episode 201**](https://media.ormos.uk/9e/8a/9e8a142f77a5f3d73ab41b75638fc04e76f72dc3f2c934b8db9d737c144d53b1.mp3) 10 Things - Interaction (18.3 MB)
+*   [**Episode 200**](https://media.ormos.uk/4c/60/4c6095f72b3d7839886bfcf8a24a421314f58ae084d3d3a1258b1061829ae528.mp3) Black-Red (14.8 MB)
+*   [**Episode 199**](https://media.ormos.uk/7c/ed/7ced041e5eab90b19763e299b7feb15e1fde4d0cca3c15df89ae8207f1748f45.mp3) Feedback (16.5 MB)
+*   [**Episode 198**](https://media.ormos.uk/58/14/58144f55f20bff4526161f16c81fa774f2aa3021c9050a502af1901306be41d8.mp3) Holiday Cards (16.9 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

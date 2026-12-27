@@ -73,7 +73,7 @@ The ***Magic** 2013* Core Set features 249 black-bordered cards, including rando
 **Number of Cards**: 249  
 **Twitter Hashtag**: [#MTGM13](https://twitter.com/#!/search/realtime/%23mtgm13)
 
-*   [***Magic** 2013* Core Set FAQ](https://web.archive.org/web/20120413000000/https://magic.wizards.com/en/node/634476) (or download [as DOC](https://web.archive.org/web/20120413000000/http://media.wizards.com/images/magic/tcg/products/m13/EN_MTGM13_FAQ_20120615.doc))
+*   [***Magic** 2013* Core Set FAQ](https://web.archive.org/web/20120413000000/https://magic.wizards.com/en/node/634476) (or download [as DOC](https://media.ormos.uk/18/bd/18bdab470986497fef101d79c6a0a31d0f4f969a3fd3d47613a07ef11bed2908.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20120413000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

@@ -308,7 +308,7 @@ Until then, may you find just as many things that makes *Magic* shine for you.
 
 I talk to product architect Mark Heggen to explain how he got into the game and just what exactly he does for *Magic*.
 
-[Listen and read the transcript](/podcasts/f1324ade5586f87d8a6e227def52b3e987ce1b607979031a4f84b0ffc9bc02b4) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork743_markheggen_4Ysh9YdW.mp3)
+[Listen and read the transcript](/podcasts/f1324ade5586f87d8a6e227def52b3e987ce1b607979031a4f84b0ffc9bc02b4) · [Download MP3 Format](https://media.ormos.uk/f1/32/f1324ade5586f87d8a6e227def52b3e987ce1b607979031a4f84b0ffc9bc02b4.mp3?download=1)
 
   
 
@@ -320,8 +320,8 @@ I talk to product architect Mark Heggen to explain how he got into the game and 
 
 Erik is my equivalent in set design. He and I talk about our many years of making *Magic* together.
 
-[Listen and read the transcript](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork744_eriklauer_Ke3u8eUd.mp3)
+[Listen and read the transcript](/podcasts/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f) · [Download MP3 Format](https://media.ormos.uk/6a/f5/6af5e5d625632bb90edfe62feb6f620bde1172ae8bf93c94f5cedc8ee8f8938f.mp3?download=1)
 
-*   [**Episode 742**](/podcasts/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e) Brian Weissman · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork742_brianweissman_weUd28HH.mp3)
-*   [**Episode 741**](/podcasts/0cf7e03551c69590cb9983affbe16d4446e79f292045ae2e03ba8589dccaab77) Bill Rose · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork741_billrose_Jduw237D.mp3)
-*   [**Episode 740**](/podcasts/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009) Meghan & Maria · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork740_meghaandmaria_nj62yTds.mp3)
+*   [**Episode 742**](/podcasts/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e) Brian Weissman · [MP3](https://media.ormos.uk/cf/76/cf76ab2203ce33252b4cdacefa57992dd271ffe03b89c1d2dfa95532d4d4d03e.mp3?download=1)
+*   [**Episode 741**](/podcasts/0cf7e03551c69590cb9983affbe16d4446e79f292045ae2e03ba8589dccaab77) Bill Rose · [MP3](https://media.ormos.uk/0c/f7/0cf7e03551c69590cb9983affbe16d4446e79f292045ae2e03ba8589dccaab77.mp3?download=1)
+*   [**Episode 740**](/podcasts/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009) Meghan & Maria · [MP3](https://media.ormos.uk/2a/e4/2ae4f4c342f0af442c40b63bcafd40f3ed1c408d73944a79805990edc9e33009.mp3?download=1)

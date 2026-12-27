@@ -77,15 +77,15 @@ last updated Wednesday, June 2 - 4:00 pm PST
 *   Top 8 Decks
     *   [15-17 Division](https://web.archive.org/web/20200803154653/https://magic.wizards.com/en/articles/archive/feature/sideboard-online-event-coverage-2015-12-16-38)
     *   [14 and under Division](https://web.archive.org/web/20200803154653/https://magic.wizards.com/en/articles/archive/feature/sideboard-online-event-coverage-2015-12-16-13)
-*   [Artists](https://web.archive.org/web/20200803154653/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=JSS99/Artists.MPG) (1MB MPEG)
+*   [Artists](https://media.ormos.uk/83/68/8368f264383c9a01a3ec46daa7a9d4065d97d544afae27f4bd82b049d68b42da.mp4) (1MB MPEG)
     *Artists signing area.*
-*   [Gunslinging](https://web.archive.org/web/20200803154653/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=JSS99/GuestPros.MPG) (800K MPEG)
+*   [Gunslinging](https://media.ormos.uk/03/f7/03f774872f08c552bcc2d7aa4259d746e77da1bd271c28983e027ccee5a81fbc.mp4) (800K MPEG)
     *Worth Wollpert and Justin Gary gunslinging.*
 *   [Overview](https://media.ormos.uk/86/04/8604005c03c1338e78cb62e407a3b075cf17cc37ec25f85cd3fecb3038dff40d.mp4) (1MB MPEG)
     *Exterior view of site.*
-*   [Chaos Orb](https://web.archive.org/web/20200803154653/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=JSS99/ChaosOrb.MPG) (120K MPEG)
+*   [Chaos Orb](https://media.ormos.uk/b6/6d/b66dc92bc44d0bcbb47a51bf5c3ca75e0af04679dec631f10d610efbfc1fe33b.mp4) (120K MPEG)
     *Giant Chaos Orb throwing.*
-*   [Wheel of Games](https://web.archive.org/web/20010406000024/http://www.wizards.com/sideboard/jss99/WheelOGames.MPG) (1.29 MB MPEG)
+*   [Wheel of Games](https://media.ormos.uk/bf/04/bf0496f0c60360ecbf405bc12e9647c2fa93caeed3517ad4f7ce886e780ff1be.mp4) (1.29 MB MPEG)
     *One of the visitors to the Junior Super Series Championship tries their hand at the Wheel of Games.*
 *   [Scenes from Sunday](https://web.archive.org/web/20200803154653/https://magic.wizards.com/en/articles/archive/feature/sideboard-online-event-coverage-2015-12-16-34)
 

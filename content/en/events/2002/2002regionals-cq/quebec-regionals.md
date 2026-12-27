@@ -787,7 +787,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/06/e1/06e19e3acc246e06f4f17a72c402a9b4f575857893e93adf8c2d57d61c177cb9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 2nd Place: B/G Control</h2>
@@ -848,7 +848,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ac/43/ac43488ca6b09b2bd873ffdc1856b89c89071e53f915f12e0b7b9618a5e0055b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 3rd Place: B/G Control</h2>
@@ -909,7 +909,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ac/43/ac43488ca6b09b2bd873ffdc1856b89c89071e53f915f12e0b7b9618a5e0055b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 4th Place: B/G Braids</h2>
@@ -965,7 +965,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f9/a0/f9a02d50d39569b067aa0478403be90a3a89b318d0816243a5ada23b2e47aef4.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 5th Place: Draino</h2>
@@ -1021,7 +1021,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/9a/bf/9abf1b33c55d9685a483de631bfb61f992bdfcd270e7d9c7a7991986f93ee78e.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 6th Place: Squirrel Opposition</h2>
@@ -1082,7 +1082,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a5/f3/a5f3995682f4585b0a8b307f632babb1b5649b379e55fd62afa2b25e0ed4c6a1.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Quebec Regionals 7th Place: B/G Braids</h2>
@@ -1199,4 +1199,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051108231635/http://www.wizards.com/magic/decks/2002regionals-canadaquebec8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f1/3e/f13ed1068579ba56106c5099a40fd8e64c56d69a0d6fc106f385d2bbfb9b6873.dec)

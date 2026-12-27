@@ -262,7 +262,7 @@ Until then, may you approach problems in your life from a fresh perspective.
 
 This podcast is part of my guild series where I walk through the history of the guild through all three visits to Ravnica. In this podcast, I talk all about the green-white guild.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork595_selesnya_myU013it.mp3)
+[Download MP3 Format](https://media.ormos.uk/fd/9c/fd9c319c879658d898140bf0666d239015406c1593b9d5d89114b9ec3c37a022.mp3)
 
   
 
@@ -276,8 +276,8 @@ This podcast is part of my guild series where I walk through the history of the 
 
 This podcast is part of my guild series where I walk through the history of the guild through all three visits to Ravnica. In this podcast, I talk all about the blue-red guild.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork596_izzet_bCyqQ23m.mp3)
+[Download MP3 Format](https://media.ormos.uk/96/b4/96b44c140479faae28a8964076bad570d4c3aa7680acaff2f7a9f1bf02ce5a3e.mp3)
 
-*   [**Episode 594**](https://media.wizards.com/2018/podcasts/magic/drivetowork594_dimir_0Oi72oPl.mp3) Dimir
-*   [**Episode 593**](https://media.wizards.com/2018/podcasts/magic/drivetowork593_mechanicinspirations_3m4U19dO.mp3) Mechanic Inspirations
-*   [**Episode 592**](https://media.wizards.com/2018/podcasts/magic/drivetowork592_CAPS_W3rDy2oO.mp3) CAPS
+*   [**Episode 594**](https://media.ormos.uk/b1/f9/b1f9d367adcbe23429b9832c7f301fb4c90977d08db7ece1db3da0d2a30099cb.mp3) Dimir
+*   [**Episode 593**](https://media.ormos.uk/02/55/025552b7fa8a0edcb5875443708298bbb5ca1132cb7b1114d32b747289a9d789.mp3) Mechanic Inspirations
+*   [**Episode 592**](https://media.ormos.uk/66/cc/66ccc24d904f8a6f3242ac15d31e7cf558a7fd865b7c2f4bb5647aa14ab3d52d.mp3) CAPS

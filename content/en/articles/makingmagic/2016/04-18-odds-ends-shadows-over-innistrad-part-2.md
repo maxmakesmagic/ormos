@@ -296,10 +296,10 @@ I love T-shirts. I love *Magic*. It should come as no surprise then that I have 
 
 In this podcast, I talk about how we often have to change things late in the process and share a bunch of stories about times we had to do that.
 
-*   **[Episode 323](http://media.wizards.com/2016/podcasts/magic/drivetowork323_latechanges.mp3)** Late Changes (15.0 MB)
-*   **[Episode 322](http://media.wizards.com/2016/podcasts/magic/drivetowork322_tshirts.mp3)** T-Shirts (19.2 MB)
-*   [**Episode 321**](http://media.wizards.com/2016/podcasts/magic/drivetowork321_top10sets.mp3) Top 10 Sets I've Designed (16.4 MB)
-*   [**Episode 320**](http://media.wizards.com/2016/podcasts/magic/drivetowork320_advertising.mp3) Advertising (19.6 MB)
-*   [**Episode 319**](http://media.wizards.com/2016/podcasts/magic/drivetowork319_earlytournaments.mp3) Early Tournaments (18.1 MB)
+*   **[Episode 323](https://media.ormos.uk/7e/e2/7ee21109fc460d3564dda35b0d4eca62cf4b602d8866521b6259c58a5d250a4b.mp3)** Late Changes (15.0 MB)
+*   **[Episode 322](https://media.ormos.uk/95/c9/95c94312e19fd75d083effc50d46900f0aae5e3f83f3aac4dbd8b1a6f1103281.mp3)** T-Shirts (19.2 MB)
+*   [**Episode 321**](https://media.ormos.uk/d7/85/d785173b8a54f797992f0650775d127dbf8423950ab14fb5b0a11e311a5a964a.mp3) Top 10 Sets I've Designed (16.4 MB)
+*   [**Episode 320**](https://media.ormos.uk/8b/8c/8b8c5f9971fcef72b870c2407e6ce6743d15eb12b5797df9e388c01f787f1f70.mp3) Advertising (19.6 MB)
+*   [**Episode 319**](https://media.ormos.uk/82/25/82258df4be529abf70f61742e77bf57c837d78d81a6c90ba10e25e75dcd5264e.mp3) Early Tournaments (18.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

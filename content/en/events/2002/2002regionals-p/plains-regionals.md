@@ -871,7 +871,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b3/9f/b39f9c868b546db2040cfc87eff1068bf2f05fdad965cb2375381d2f9c0fed60.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 2nd Place: B/R/G Beats</h2>
@@ -931,7 +931,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0c/d4/0cd453b4abdae408768aa7b5e5b5e82504ab7294f0ffa80468f84d001881bf63.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 3rd Place: G/U/R Threshold</h2>
@@ -989,7 +989,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c4/44/c444c1ae73a150e6f2289ef67a9f125734814b83184bc90e21f90c366cb16674.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 4th Place: Star Spangled Slaughter</h2>
@@ -1047,7 +1047,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/31/b2/31b29f1411175a30e6b65fc9657f2a68cf897d3b53c6a6361b2455bb5ceebc41.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 5th Place: Psychatog</h2>
@@ -1105,7 +1105,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3b/c7/3bc70f09612eec5c1859894644ad5ea06da5405672bddb7f381c60c83525b9df.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 6th Place: R/U/W Burn</h2>
@@ -1159,7 +1159,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/3a/5e/3a5e64831f543527a3d39994fa918c6c34aae967ded6cc22660175c66cab9cf2.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 7th Place: Psychatog</h2>
@@ -1213,7 +1213,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0c/0a/0c0a46708eb605e9f013d467981c4eb464a82ae4c9b540273de45b3b7dfa64fd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Plains Regionals 8th Place: U/G/R Beats</h2>
@@ -1270,4 +1270,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175434/http://www.wizards.com/magic/decks/2002regionals-plains8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a5/b1/a5b1ea940e63b3459538ea4b296a203503a837085396b38a1108af5170a81873.dec)

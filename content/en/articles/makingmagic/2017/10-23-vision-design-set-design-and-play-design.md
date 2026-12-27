@@ -199,7 +199,7 @@ Until then, may everything I talked about today be invisible and just lead to be
 
 In this podcast, I look at the history of the scry mechanic, from its premier in *Fifth Dawn* all the way to it becoming an evergreen keyword action.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork480_scry.mp3)
+[Download MP3 Format](https://media.ormos.uk/83/a0/83a08d66ac93f52b848453abd0adc0cfbf7459c6600b2c9dc69800b5f4699e07.mp3)
 
  
 
@@ -211,8 +211,8 @@ In this podcast, I look at the history of the scry mechanic, from its premier in
 
 This is part one of a three-part series about the design of *Ixalan*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork481_ixalan_pt-1.mp3)
+[Download MP3 Format](https://media.ormos.uk/93/f8/93f8c026c76ef21f43b885ac30b8bb10c6f479fd15092ca9193f5bc293c8e61c.mp3)
 
-*   [**Episode 479**](http://media.wizards.com/2017/podcasts/magic/drivetowork479_whentokeyword.mp3) When to Keyword (20.9 MB)
-*   [**Episode 478**](http://media.wizards.com/2017/podcasts/magic/drivetowork478_artists.mp3) Artists (18.9 MB)
-*   [**Episode 477**](http://media.wizards.com/2017/podcasts/magic/drivetowork477_topicalblend.mp3) Topical Blend (20.8 MB)
+*   [**Episode 479**](https://media.ormos.uk/63/56/63564992d6dce1623ce7dba0c9b15e3bdf49b42c0c5a17b45260a30a23e22878.mp3) When to Keyword (20.9 MB)
+*   [**Episode 478**](https://media.ormos.uk/51/be/51becd416377fa9500eacd53e174c5901f425d8e6cba1be8f661e1e85c6f91bb.mp3) Artists (18.9 MB)
+*   [**Episode 477**](https://media.ormos.uk/d2/89/d2894bfd924037854c110baf3a7a6863342b97772724b02063f932aa32e0285d.mp3) Topical Blend (20.8 MB)

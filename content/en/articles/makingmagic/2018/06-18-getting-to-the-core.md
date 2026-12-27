@@ -190,7 +190,7 @@ Until then, may the core set be something you look forward to regardless of how 
 
 This is another in my "20 Lessons, 20 Podcasts" series based on my 2016 Games Developers Conference speech. Today is lesson nineteen: "Your audience is good at recognizing problems and bad at solving them."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork545_20lessons_feedback_4uJxCcb2.mp3)
+[Download MP3 Format](https://media.ormos.uk/18/b3/18b3c0e62be82245ffea329b64b82eb4d8b230b88a433d7c9dcd37f4b6bd997b.mp3)
 
  
 
@@ -202,8 +202,8 @@ This is another in my "20 Lessons, 20 Podcasts" series based on my 2016 Games De
 
 In this podcast, I talk about why it's important for each plane to have a distinct identity.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork546_worldidentities_Hu6ZybUs.mp3)
+[Download MP3 Format](https://media.ormos.uk/85/5b/855beec047c3fc82ee98d60b611ca66d94d99b2be9fb14ec1063ca971724b520.mp3)
 
-*   [**Episode 544**](https://media.wizards.com/2018/podcasts/magic/drivetowork544_gds3checkin_y0ki1O53.mp3) GDS3 Check-In
-*   [**Episode 543**](https://media.wizards.com/2018/podcasts/magic/drivetowork543_standupcomedy_Hl1t3Dzx.mp3) Stand-Up Comedy
-*   [**Episode 542**](https://media.wizards.com/2018/podcasts/magic/drivetowork542_dominariapart3_uHoQ7nIi.mp3) *Dominaria*, Part 3
+*   [**Episode 544**](https://media.ormos.uk/52/f1/52f164ed6cb91b19ff3875d9faca8b930b587024ed981b8c2996a458935edd3b.mp3) GDS3 Check-In
+*   [**Episode 543**](https://media.ormos.uk/b8/fe/b8fec079de41d72bd37ba7a21f834fb5806910b4876c0e32a4a080b8b94f744f.mp3) Stand-Up Comedy
+*   [**Episode 542**](https://media.ormos.uk/32/38/3238e8dbae9505fb2cfc0bdc0096663f8c8357a26d3066a9f5fc07eb67593301.mp3) *Dominaria*, Part 3

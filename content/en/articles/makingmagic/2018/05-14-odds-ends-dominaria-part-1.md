@@ -252,7 +252,7 @@ Until then, may you play a lot of *Dominaria* to come up with more questions.
 
 A lot of my job is giving and receiving criticism. In this podcast, I talk about the tenets to giving criticism in a way that helps the person getting the criticism be better able to use it.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork535_constructivecriticism.mp3)
+[Download MP3 Format](https://media.ormos.uk/c2/56/c256bc4a42a9a3da6d8e2cc286ffed0a65b70ff1571e284ddffda17c46afee75.mp3)
 
  
 
@@ -262,8 +262,8 @@ A lot of my job is giving and receiving criticism. In this podcast, I talk about
 
 This podcast is another in my "Lessons Learned" series where I talk about the lessons I learned on sets for which I led or co-led the design. In this podcast, I talk about co-leading Amonkhet.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork536_LessonsLearnedAmonkhet.mp3)
+[Download MP3 Format](https://media.ormos.uk/d6/62/d662754c1ffc9285bc829e48790b33b21b5e19125c1cb672300f703d1ce96300.mp3)
 
-*   [**Episode 534**](https://media.wizards.com/2018/podcasts/magic/drivetowork534_DesigningLegendaries_fv2Og.mp3) Designing Legendaries
-*   [**Episode 533**](https://media.wizards.com/2018/podcasts/magic/drivetowork533_EditorInChief_avX3b.mp3) Editor-in-Chief
-*   [**Episode 532**](https://media.wizards.com/2018/podcasts/magic/drivetowork532_morph_nNs3oL.mp3) Morph
+*   [**Episode 534**](https://media.ormos.uk/6b/75/6b7551b787738b9f492bce9233cd749c788630c03992a1597652c6cb2ef9f8fa.mp3) Designing Legendaries
+*   [**Episode 533**](https://media.ormos.uk/bf/2e/bf2ea8dc7925cd189df997d2234472cffc205802748455f4b883b773b3e9574a.mp3) Editor-in-Chief
+*   [**Episode 532**](https://media.ormos.uk/50/52/5052d62f228a2647235b3c94988db8718dd02f9ddccf4cc831dc4361e4821281.mp3) Morph

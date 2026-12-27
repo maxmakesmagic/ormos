@@ -570,7 +570,7 @@ When your opponent gets down to a mere two cards in hand (or less), Lavaborn Mus
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm32_Pain.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/65/d6/65d618a654493c7d8fbf88344ad05ca9b46c29c0c028f08a18b144fbec34b5dc.dec">Download deck file</a></p>
 </section>
 
 ### Hold Me, Thrill Me, Kill Me, Keep Killing Me
@@ -618,7 +618,7 @@ To complement all this creature-tapping, I turned to another *Dissension* card, 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm32_MagewrightStone.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/7f/1f/7f1f60ed308662062d2237fb35fbc7e870c273d52c08eb34d437efe0a99a7d73.dec">Download deck file</a></p>
 </section>
 
 Aficionados of Standard Tribal Wars might notice that, except for Rakdos Ickspitter and Rakdos Augermage, each creature in the deck is a Zombie. In fact, I've been goofing around with a Zombie deck very similar to this one. The key differences are the addition of Nantuko Husk and Festering Goblin over the aforementioned duo. With fewer creatures with tap abilities, I changed the Magewright's Stones to Wrecking Balls, and then cut the Riteknifes for Rakdos Signets. Grave Pact is still the key card, and is a complete, er, wrecking ball when combined with Nantuko Husk.
@@ -674,7 +674,7 @@ The deck is filled with multi-coloured cards, beginning with Gobhobbler Rats and
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm32_Shoals.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/87/a5/87a57b4ea4b8406808f03112cd650ae628c3243bfc09796dfa9a3e3006d93cea.dec">Download deck file</a></p>
 </section>
 
 ### Tying up loose ends

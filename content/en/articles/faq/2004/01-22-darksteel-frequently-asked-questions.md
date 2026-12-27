@@ -67,7 +67,7 @@ render_recovery: []
 
 *Compiled by Paul Barclay, David DeLaney, and Jeff Jordan*
 
-[Darksteel FAQ in Rich Text format](https://web.archive.org/web/20040122000000/http://www.wizards.com/dci/downloads/DarksteelFAQ012204.rtf) (41k)
+[Darksteel FAQ in Rich Text format](https://media.ormos.uk/c3/53/c35399992fc709aaa7fef178fc72473f647ee544e1aa65180df884a063d02da5.rtf) (41k)
 
 ![](https://i.ormos.uk/51/91/5191b642b4e48c71fa3f59eaaa3aafa02adb759c44d7b300aeda11a85fa1cbd0.jpg)
 

@@ -113,7 +113,7 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 #### FAQs
 
 *   Download FAQ:
-    [EN](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/GPTFAQ122205_EN.doc "Click to view 'EN.doc'.")
+    [EN](https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc "Click to view 'EN.doc'.")
 
 ### Card Previews
 

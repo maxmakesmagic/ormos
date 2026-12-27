@@ -239,7 +239,7 @@ Until then, may you find the good in bad.
 
 This week I talk about a set that I was on the design team for but did not lead – *Invasion*. My podcast goes back to **Magic**'s playtest beginning to talk about how it influenced the very first multicolor block.
 
-*   [**Drive to Work Podcast #4: Invasion**](http://media.wizards.com/podcasts/DrivetoWorkEp4Invasion.m4a) *by Mark Rosewater* (0MB)
+*   [**Drive to Work Podcast #4: Invasion**](https://media.ormos.uk/3e/25/3e25a9da6c30b60fbe51c205522343261d96fd08b744e21afcc21c0c3976710e.m4a) *by Mark Rosewater* (0MB)
 *   [**Drive to Work Podcast #3: Planeswalkers**](https://media.ormos.uk/a7/2e/a72e03e752bad94f2452c36961a6f084834039cdbd9d852c5a1545be042fad70.m4a) *by Mark Rosewater* (15MB)
 *   [**Drive to Work Podcast #2: Zendikar**](https://media.ormos.uk/37/fb/37fb50b67b14247a6839529acd6801fea440183a9cd8cf6dd7af2f48c920c413.m4a) *by Mark Rosewater* (15MB)
 *   [**Drive to Work Podcast #1: Tempest**](https://media.ormos.uk/61/c0/61c0609a72981897a4a481800a08d2410862305470f0e0056137b31f67ec20e8.m4a) *by Mark Rosewater* (13.5MB)

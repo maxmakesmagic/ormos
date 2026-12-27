@@ -258,10 +258,10 @@ This podcast is another in my "20 Years in 20 Podcasts" series where I talk all 
 
 This podcast is based on a column I wrote about coming to grips with being a celebrity. I share stories of both my interactions with celebrities in my Hollywood days and my interaction with *Magic* fans where I'm the celebrity.
 
-*   [**Episode 301**](http://media.wizards.com/2016/podcasts/magic/drivetowork301_celebrity.mp3) Celebrity (19.2 MB)
-*   [**Episode 300**](http://media.wizards.com/2016/podcasts/magic/drivetowork300_2013.mp3) 2013 (17.4 MB)
-*   [**Episode 299**](http://media.wizards.com/2016/podcasts/magic/drivetowork299_choicevsoption.mp3) Choices vs. Options (19.1 MB)
-*   [**Episode 298**](http://media.wizards.com/2016/podcasts/magic/drivetowork298_starwarstcg.mp3) *Star Wars Trading Card Game* (17.9 MB)
-*   [**Episode 297**](http://media.wizards.com/2016/podcasts/magic/drivetowork297_creaturetypes.mp3) Creature Types (18.1 MB)
+*   [**Episode 301**](https://media.ormos.uk/18/1b/181b2468b1ab56be4324a52bde82fe0d52889573da747140c4e459c7e6a0d7c5.mp3) Celebrity (19.2 MB)
+*   [**Episode 300**](https://media.ormos.uk/84/5d/845d374766386e6371fd97db18af99798df51973c298e1075e398553a16d5776.mp3) 2013 (17.4 MB)
+*   [**Episode 299**](https://media.ormos.uk/55/a3/55a3e2ef5d2b86b5a545a4727812b45e78500e6dda8461e989753f8b75b1e284.mp3) Choices vs. Options (19.1 MB)
+*   [**Episode 298**](https://media.ormos.uk/40/f5/40f5eb9138c47a6021c006b34d4cd4d785bbd08cb4f6cfb02fc360be98edd386.mp3) *Star Wars Trading Card Game* (17.9 MB)
+*   [**Episode 297**](https://media.ormos.uk/0d/d3/0dd3354c1a5b979ada8df95936e895a0afbace6ae209fd155bcc6e2966c1581f.mp3) Creature Types (18.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

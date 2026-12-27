@@ -85,7 +85,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160712041236/https://archive.wizards.com/dci/downloads/MTGLRW%20FAQ%20092507.doc)
+[FAQ](https://media.ormos.uk/46/6c/466c7cbde19937e4aa11aea97f17bb4d81ea4ac96089c72ba4a71f894732412a.doc)
 
 **Initial Concept and Game Design:** Aaron Forsythe (lead), Brady Dommermuth, Nathan Heiss, Paul Sottosanti, and Mark Rosewater, with contributions from Andrew Finch
 
@@ -151,6 +151,6 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/ac/5a/ac5a6585eba7902f263a355b612cf93d10fd0d9e9a7f561895bd5c60aa933f58.png)FAQ](https://web.archive.org/web/20160712041236/http://archive.wizards.com/dci/downloads/MTGLRW%20FAQ%20092507.doc)
+[![](https://i.ormos.uk/ac/5a/ac5a6585eba7902f263a355b612cf93d10fd0d9e9a7f561895bd5c60aa933f58.png)FAQ](https://media.ormos.uk/46/6c/466c7cbde19937e4aa11aea97f17bb4d81ea4ac96089c72ba4a71f894732412a.doc)
 
 </div>

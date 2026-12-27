@@ -278,8 +278,8 @@ This podcast is all about the three trips Wizards of the Coast sent me on before
 
 For many years, I was a Level 4 judge and was actively involved in the judging program. I talk about that time and experience in this podcast.
 
-*   ****[**Episode 247**](http://media.wizards.com/2015/podcasts/magic/drivetowork247_judging.mp3)****Judging (16.3 MB)
-*   **[**Episode 246**](http://media.wizards.com/2015/podcasts/magic/drivetowork246_earlytrips.mp3)** Early Trips (16.1 MB)
-*   **[**Episode 245**](http://media.wizards.com/2015/podcasts/magic/drivetowork245_blackgreen.mp3)** Black/Green (13.9 MB)
-*   **[Episode 244](http://media.wizards.com/2015/podcasts/magic/drivetowork244_avacynrestoredpart4.mp3)** *Avacyn Restored*, Part 4 (16.1 MB)
-*   [**Episode 243**](http://media.wizards.com/2015/podcasts/magic/drivetowork243_avacynrestoredpart3.mp3) *Avacyn Restored*, Part 3 (15.4 MB)
+*   ****[**Episode 247**](https://media.ormos.uk/fc/fd/fcfd00bba15b5d159c07624876b16d106bfe65f7495755ce72c1f56584f658ca.mp3)****Judging (16.3 MB)
+*   **[**Episode 246**](https://media.ormos.uk/0f/10/0f1071b15cb3baaee76e86e3ebd7f0ab0ff3076e69affeda46e4b1353ab49bd1.mp3)** Early Trips (16.1 MB)
+*   **[**Episode 245**](https://media.ormos.uk/38/02/3802c44ee451dda48bd2482d12cdc3ff0b4961168ccf61d82cd3d6f552fa20dd.mp3)** Black/Green (13.9 MB)
+*   **[Episode 244](https://media.ormos.uk/5b/35/5b35c6230ab85b09989c6d1749ea3fb02cc93c90fae653b11220c7d659401f50.mp3)** *Avacyn Restored*, Part 4 (16.1 MB)
+*   [**Episode 243**](https://media.ormos.uk/74/30/7430ccbacadfa29c87493a75e8fcd7eebf9120b6e6462cb3aa3ad23466e3b072.mp3) *Avacyn Restored*, Part 3 (15.4 MB)

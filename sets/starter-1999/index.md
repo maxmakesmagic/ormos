@@ -59,7 +59,7 @@ Discover a place where primal mystic energy is as common as gravity in
 
 Spoiler List · Checklist · Other Languages
 
-[.txt 70K](https://web.archive.org/web/19991127135348/http://www.wizards.com/Magic/generic/cardlists/starter_spoiler.txt) · [.txt 14K](https://web.archive.org/web/19991127135348/http://www.wizards.com/Magic/generic/cardlists/starter_checklist.txt) · | n/a |
+[.txt 70K](https://media.ormos.uk/fa/2d/fa2d1c4da0e9064f9bae7d33be5d7ae4ac13792089fd1c87d824cba43702bd4f.txt) · [.txt 14K](https://media.ormos.uk/bb/f3/bbf3caf0e8f8193db595365c000fce795db70a434f1b055de192ba35cec5db8d.txt) · | n/a |
 
 ## Famous Cards
 

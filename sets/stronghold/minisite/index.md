@@ -31,7 +31,7 @@ Follow [the story](https://web.archive.org/web/20090601215958/https://www.wizard
 
 Spoiler List · Checklist · Other Languages
 
-[57KB](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold.txt) · [10KB](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Checklist.txt) · |[FR](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_French.html)|[IT](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Italian.html)|[PT](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Portugese.html)|[SP](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Spanish.html)|
+[57KB](https://media.ormos.uk/37/66/3766972ad95c9648b0f7417ffc4da68ed7a737af2d819227fd33a9df9ec664c7.txt) · [10KB](https://media.ormos.uk/03/ba/03ba4072c049a4e46a9478646016022f375374c98f4384a4dfb8d3b74dc70dcf.txt) · |[FR](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_French.html)|[IT](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Italian.html)|[PT](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Portugese.html)|[SP](https://web.archive.org/web/20090601215958/https://www.wizards.com/magic/generic/cardlists/Stronghold_Spanish.html)|
 
 ## Famous Cards
 

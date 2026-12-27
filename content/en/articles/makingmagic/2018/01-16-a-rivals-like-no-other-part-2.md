@@ -224,7 +224,7 @@ Until then, may your Elder Dinosaurs win you some games.
 
 I took a page from my column and decided to take my 500th podcast to look back at all the podcasts I've done. It turns out 500 is way too many to do in one podcast, so I just talk about my first 100 podcasts. This is a good chance to hear about...
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork500_100andcounting.mp3)
+[Download MP3 Format](https://media.ormos.uk/f0/ec/f0ec7fcfe6a21a1e4e0e34279a70aa6a7d5b97fad2c6b3c1cb2dc4bffc4cb419.mp3)
 
  
 
@@ -236,8 +236,8 @@ I took a page from my column and decided to take my 500th podcast to look back a
 
 This is Part 2 of my look back. Note that while there will eventually be a Part 3, it won't be for a while.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork501_200andcounting.mp3)
+[Download MP3 Format](https://media.ormos.uk/ce/bf/cebf7fb71d9ed1490d2c665ceed0dc4c9a0947b847c639edf4aff419baaf3c03.mp3)
 
-*   [**Episode 499**](http://media.wizards.com/2017/podcasts/magic/drivetowork499_lessonslearned_kld.mp3) Lessons Learned: *Kaladesh* (22.0 MB)
-*   [**Episode 498**](http://media.wizards.com/2017/podcasts/magic/drivetowork498_themove.mp3) The Move (21.7 MB)
-*   [**Episode 497**](http://media.wizards.com/2017/podcasts/magic/drivetowork497_symbols.mp3) Symbols (21.6 MB)
+*   [**Episode 499**](https://media.ormos.uk/83/d7/83d70093436c07466960be66ba76fa0a6ca961478b061c6b0ff182691830e8df.mp3) Lessons Learned: *Kaladesh* (22.0 MB)
+*   [**Episode 498**](https://media.ormos.uk/a3/fd/a3fdd1c9f3cace17b3b1025886a6112cb61ba65ed08e03d5b9c467715c23699b.mp3) The Move (21.7 MB)
+*   [**Episode 497**](https://media.ormos.uk/98/ce/98ce56defbf8ff6cdddc64e7356905bc254283d02c0b7fa8c46c4958ddad6048.mp3) Symbols (21.6 MB)

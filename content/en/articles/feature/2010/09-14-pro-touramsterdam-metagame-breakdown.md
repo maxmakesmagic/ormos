@@ -133,7 +133,7 @@ The storylines of the tournament certainly carried the narrative throughout the 
 
 * * *
 
-Postscript: I've added the full breakdown of deck vs. deck as an [Excel spreadsheet](https://web.archive.org/web/20100914000000/http://media.wizards.com/images/magic/daily/features/PT%20Amsterdam%202010.xls) (47 KB Download) for those who are interested.
+Postscript: I've added the full breakdown of deck vs. deck as an [Excel spreadsheet](https://media.ormos.uk/fb/1f/fb1f22a547ed42397e1e59b91269abb1ff8101476b645215433f200078cc9ec4.xls) (47 KB Download) for those who are interested.
 
 * * *
 

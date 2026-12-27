@@ -256,7 +256,7 @@ Until then, may you play more *Ravnica Allegiance* to come up with even more que
 
 In this podcast, I talk about the many ways we learn about what the players like and don't like.
 
-[Listen and read the transcript](/podcasts/077d449be57e12b219dadecad619583add7fbb2b0c71930f8b1adc8fa9a3a69f) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork605_marketresearch_jkH4d3D3.mp3)
+[Listen and read the transcript](/podcasts/077d449be57e12b219dadecad619583add7fbb2b0c71930f8b1adc8fa9a3a69f) · [Download MP3 Format](https://media.ormos.uk/07/7d/077d449be57e12b219dadecad619583add7fbb2b0c71930f8b1adc8fa9a3a69f.mp3?download=1)
 
   
 
@@ -268,8 +268,8 @@ In this podcast, I talk about the many ways we learn about what the players like
 
 This is another in my "Lessons Learned" series where I talk about sets I led (or co-led) and explore the many lessons I learned while doing the design.
 
-[Listen and read the transcript](/podcasts/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork606_lessonslearneddominaria_lkL76t3U.mp3)
+[Listen and read the transcript](/podcasts/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f) · [Download MP3 Format](https://media.ormos.uk/7a/36/7a366b5560ac97b7e0658369b87580d12ea08317855930cb7e0193f795023a9f.mp3?download=1)
 
-*   [**Episode 604**](https://media.wizards.com/2019/podcasts/magic/drivetowork604_designingcounterspells_l4M2ji5d.mp3) Designing Counterspells
-*   [**Episode 603**](https://media.wizards.com/2019/podcasts/magic/drivetowork603_lorwyn_gO3tZhu1.mp3) *Lorwyn*
-*   [**Episode 602**](https://media.wizards.com/2018/podcasts/magic/drivetowork602_magicevolutionpart7_kI0451jD.mp3) *Magic* Evolution, Part 7
+*   [**Episode 604**](https://media.ormos.uk/23/9c/239ce21f2ee6a04a04cc65d67c4bb7937d5b41012411642a24876271bc69707e.mp3) Designing Counterspells
+*   [**Episode 603**](https://media.ormos.uk/12/2d/122d3fe94d2f4990db5c999ae9a2a62e1a114341ccac458dda40b2629ae997d7.mp3) *Lorwyn*
+*   [**Episode 602**](https://media.ormos.uk/c4/9d/c49da7134b85c58451c56e706737ce384e1764a9e1a4cd6cb82708e10efaa3aa.mp3) *Magic* Evolution, Part 7

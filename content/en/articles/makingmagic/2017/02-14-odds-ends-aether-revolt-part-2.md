@@ -254,7 +254,7 @@ Until then, may you know the joy of attacking with a Monkey.
 
 This is another episode of "Replies with Rachel," where my eldest daughter and I answer your questions.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork408_replieswithrachel3.mp3)
+[Download MP3 Format](https://media.ormos.uk/ee/70/ee705547374b86893b826fb6b12153350b83209fd1bb0ee7e0a1eaf200f03f87.m4a)
 
  
 
@@ -266,8 +266,8 @@ This is another episode of "Replies with Rachel," where my eldest daughter and I
 
 This is the first part of a five-part series on the cards of original Ravnica.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork409_ravnicacardspart1.mp3)
+[Download MP3 Format](https://media.ormos.uk/01/1f/011f04f630d88400902e433bd60d25c84e75c030c5680a9c01b334eea3c84e0d.m4a)
 
-*   [**Episode 407**](http://media.wizards.com/2017/podcasts/magic/drivetowork407_letthebestideawin.mp3) Let the Best Idea Win (26.5 MB)
-*   [**Episode 406**](http://media.wizards.com/2017/podcasts/magic/drivetowork406_answeringquestions.mp3) Answering Questions (24.1 MB)
-*   [**Episode 405**](http://media.wizards.com/2017/podcasts/magic/drivetowork405_evaluation.mp3) Evaluation (24.0 MB)
+*   [**Episode 407**](https://media.ormos.uk/0d/dd/0dddc13986e7e970f5f4b364c4d7a5d4750ebdcce4e1f22d137a810fbd05bbb1.m4a) Let the Best Idea Win (26.5 MB)
+*   [**Episode 406**](https://media.ormos.uk/98/67/98672168bcf9adc81cfced831a364f945e21f31dc2e6cd44faac875aff78d1a4.m4a) Answering Questions (24.1 MB)
+*   [**Episode 405**](https://media.ormos.uk/f3/d6/f3d6794f6990d6e57d4c2dff9c93a35973fffe5398937fe7d32f9ca6f2a1dfc6.m4a) Evaluation (24.0 MB)

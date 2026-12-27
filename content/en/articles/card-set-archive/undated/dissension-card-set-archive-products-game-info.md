@@ -80,7 +80,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160707011057/https://archive.wizards.com/dci/downloads/DISFAQ041306.doc)
+[FAQ](https://media.ormos.uk/c7/8c/c78c3df263e128bc586e8df1af454d9bf500ac440223e23c98e4ff159ebc7fa6.doc)
 
 **Game Design:** Aaron Forsythe (lead), Brandon Bozzi, Mark L. Gottlieb, and Mark Rosewater
 
@@ -98,6 +98,6 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)ADVICE AND DISSENSION: A PRERELEASE PRIMER](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer) [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)FAQ](https://web.archive.org/web/20160707011057/http://archive.wizards.com/dci/downloads/DISFAQ041306.doc)
+[![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)ADVICE AND DISSENSION: A PRERELEASE PRIMER](/en/articles/feature/2006/04-17-advice-and-dissension-a-prerelease-primer) [![](https://i.ormos.uk/35/e3/35e331127dc4f7c1387a31f60da633cf6c3fb86be3708ed2aa3070b0210a7094.png)FAQ](https://media.ormos.uk/c7/8c/c78c3df263e128bc586e8df1af454d9bf500ac440223e23c98e4ff159ebc7fa6.doc)
 
 </div>

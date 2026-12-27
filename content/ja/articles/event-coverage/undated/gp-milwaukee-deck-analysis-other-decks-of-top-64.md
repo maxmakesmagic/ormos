@@ -1089,7 +1089,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-ellis_ryan.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/82/2a/822a0416531dfc1a8c0713cbab6d210faba3c7acd134a79a15641a0889f8f5af.dec)
 
 《チェイナーの布告/Chainer's Edict》。
 
@@ -1158,7 +1158,7 @@ render_recovery:
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-justice_anthony.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/8a/ce/8acee9af4564a591dbe672f041409888e4ea47caac4a40033b3487de43c0841c.dec)
 
 懐かしきカウンターバーン。
 
@@ -1251,7 +1251,7 @@ Steroid 2/64 (3%)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-tsang_gab.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e3/e6/e3e635f5011f631cb863fd821a349d634e889107a29a733e5c9adc83e1478f49.dec)
 
 タッチ黒。  
  マッドネスエンジンに《ゾンビの横行》を追加した青緑マッドネスだ。
@@ -1317,7 +1317,7 @@ Steroid 2/64 (3%)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-dougherty_rob.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/75/7b/757b281bb2d7176b1725bf88486900b81588d05868681aa2ca4b4d0997487608.dec)
 
 "Benzo" の生みの親、《忍び寄る吸血者/Stalking Bloodsucker》でプロツアー大阪ベスト 4 入りした Dougherty が選択したのは純粋青緑の「リス対立」。
 
@@ -1392,7 +1392,7 @@ Steroid 2/64 (3%)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-heaser_brent.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/0a/b9/0ab91c524f35701067b1909e4e08a227ee56bbfb3d44097fc064fa211176347b.dec)
 
 国内で言う "ハタバーン" ライクな《隕石の嵐/Meteor Storm》、《癇しゃく/Fiery Temper》《激発/Violent Eruption》というマッドネス火力に、ドロー強化となる《シータの聖域/Ceta Sanctuary》を組み合わせたものである。
 
@@ -1470,7 +1470,7 @@ Mono Black Control 4/64 (6%)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-johnson_david.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/2b/b5/2bb52c4a35875ef4d57ec18ac8498bdc027a24a97f1be6ec689b26fdb29b0507.dec)
 
 今回のグランプリミルウォーキーでも黒コントロールは結果を残せなかった。
 
@@ -1546,7 +1546,7 @@ Mono Black Control 4/64 (6%)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-krakower_gary.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/81/31/81310907e413d8158c2cf329132ee1221ed20eda89757ed8fd4c76b08933e7bb.dec)
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/cc/1f/cc1f096ae6554c6012e40f347790eb90820dfbba3e581b6de0a1a13070fda40d.jpg"><br><i>黒コントロールより成績がよかったなんて・・・・</i>&#10;</td></tr>&#10;</tbody></table>
 
@@ -1617,7 +1617,7 @@ Lich 1/64 (only him)
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20050115201619/http://www.wizards.com/magic/decks/gpmil02-huebert_klaus.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/f4/5e/f45e6e06a4c8c8b17044d8bdc85ab65106d1226342d69866d38a161c0b5e42b2.dec)
 
 このデッキの結論は《極悪な死/Nefarious Lich》と《草茂る屋敷/Overgrown Estate》の 2 枚コンボに集約される。
 

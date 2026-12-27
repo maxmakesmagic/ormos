@@ -149,11 +149,11 @@ Afterwards, Flores groused, noting he hadn't won a Feature Match since 1999. Her
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-turian_mike.dec)
+[](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-turian_mike.dec)
+[](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-turian_mike.dec)
+[](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__orbopposition">
 <h2>GP Milwaukee Top 64: Orb/Opposition</h2>

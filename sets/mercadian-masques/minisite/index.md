@@ -77,7 +77,7 @@ Follow the crew of the *Weatherlight* to Mercadia.
 
 Spoiler List · Checklist · Other Languages
 
-[.txt 122k](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/MM_Spoiler.txt) · [.txt 28k](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/mm_checklist.txt) · [SP](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/mm_sp_checklist.txt) | [PT](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/mm_pt_checklist.txt) | [IT](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/mm_it_checklist.txt) | [DE](https://web.archive.org/web/20000229144010/http://www.wizards.com/magic/generic/cardlists/mm_de_checklist.txt) | FR |
+[.txt 122k](https://media.ormos.uk/14/5b/145b32e0f602875d6c77ebb20320a9cb71ef4e9c462b991d7cf1afe3ead5001e.txt) · [.txt 28k](https://media.ormos.uk/a8/ce/a8ce1cc16298a0dfe8a745b0e71c06bdefcc9262fc20314bbf545f89f48482ba.txt) · [SP](https://media.ormos.uk/3a/1a/3a1ab981769a32181c2648fe5128ac1f717584ce343a544c4d0d058b79b62762.txt) | [PT](https://media.ormos.uk/6a/12/6a12db630f83cd1eaeec56a0272582b81e539b895deccb8763fd70e095bf1191.txt) | [IT](https://media.ormos.uk/8e/a4/8ea4d1a426366b617dc73438999a1fe8996da50f58dd534edb4c01ebde5f3afc.txt) | [DE](https://media.ormos.uk/6a/16/6a16af8ef1d4d3f07fd07ab6551a61bee4fcbf5a3a1108ea41c1f78465dc8697.txt) | FR |
 
 ## Famous Cards
 

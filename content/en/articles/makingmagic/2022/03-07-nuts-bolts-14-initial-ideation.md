@@ -234,7 +234,7 @@ Until then, may you have as much fun making your own set as we do making ours.
 
 I sit down with Designer Gavin Verhey to discuss the making of his Good Morning *Magic* videos.
 
-[Listen and read the transcript](/podcasts/b5fc6797690419d889eb49e11828025d0a941c44ae64625cc705ed1c3c9983d1) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork911_gmmwithgavin_yn23ubsd.mp3)
+[Listen and read the transcript](/podcasts/b5fc6797690419d889eb49e11828025d0a941c44ae64625cc705ed1c3c9983d1) · [Download MP3 Format](https://media.ormos.uk/b5/fc/b5fc6797690419d889eb49e11828025d0a941c44ae64625cc705ed1c3c9983d1.mp3?download=1)
 
   
 
@@ -244,8 +244,8 @@ I sit down with Designer Gavin Verhey to discuss the making of his Good Morning 
 
 In this podcast, I explain the history of watermarks, talk about the various ways we use them, and explain why we can't mechanically care about them outside of *Un-* sets.
 
-[Listen and read the transcript](/podcasts/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork912_watermarks_27nbdyw1.mp3)
+[Listen and read the transcript](/podcasts/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53) · [Download MP3 Format](https://media.ormos.uk/5e/c3/5ec30b54ebeb75b50f224dcc8dd081dab7242790c60eeec202bc896f613bfd53.mp3?download=1)
 
-*   [**Episode 910**](/podcasts/06d2c25b42e1556c398f764fefb4839ae78d1d29afab2bf47e92592fe820346b) The Big Picture · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork910_thebigpicture_p27sdhbD.mp3)
-*   [**Episode 909**](/podcasts/4c8a512be1bc3b85a1da68324b175c704977eef252a0d234154065dea1017c2a) Council of Colors with Chris Mooney · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork909_councilofcolorswithchris_N27bsdyw.mp3)
-*   [**Episode 908**](/podcasts/f3a84b39ed52c82e272abe3f2b5c7972e8c49dae93dbc3f63a5efb6e39b4bf64) Gods · [MP3](https://media.wizards.com/2022/podcasts/magic/drivetowork908_gods_Mn237bsd.mp3)
+*   [**Episode 910**](/podcasts/06d2c25b42e1556c398f764fefb4839ae78d1d29afab2bf47e92592fe820346b) The Big Picture · [MP3](https://media.ormos.uk/06/d2/06d2c25b42e1556c398f764fefb4839ae78d1d29afab2bf47e92592fe820346b.mp3?download=1)
+*   [**Episode 909**](/podcasts/4c8a512be1bc3b85a1da68324b175c704977eef252a0d234154065dea1017c2a) Council of Colors with Chris Mooney · [MP3](https://media.ormos.uk/4c/8a/4c8a512be1bc3b85a1da68324b175c704977eef252a0d234154065dea1017c2a.mp3?download=1)
+*   [**Episode 908**](/podcasts/f3a84b39ed52c82e272abe3f2b5c7972e8c49dae93dbc3f63a5efb6e39b4bf64) Gods · [MP3](https://media.ormos.uk/f3/a8/f3a84b39ed52c82e272abe3f2b5c7972e8c49dae93dbc3f63a5efb6e39b4bf64.mp3?download=1)

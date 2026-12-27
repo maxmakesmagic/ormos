@@ -307,7 +307,7 @@ Until then, may you keep asking such great questions.
 
 In this podcast, I talk about the nuts of bolts of rarity, including some history about how different rarities have worked over the years.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork438_rarity.mp3)
+[Download MP3 Format](https://media.ormos.uk/5e/9c/5e9ca5f88ba3e949eecd361147b803e2146f87bbf889b6a1a4e6c922e64aaf9a.m4a)
 
  
 
@@ -319,8 +319,8 @@ In this podcast, I talk about the nuts of bolts of rarity, including some histor
 
 I talk a lot about the design of *Magic*, but there are many other teams that design has to work with. This podcast talks about all these other teams. I talk through the lens of *Amonkhet*, so if you’re eager to hear a few *Amonkhet* stories, you...
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork439_otherteams.mp3)
+[Download MP3 Format](https://media.ormos.uk/86/9d/869d67cc414dfa1b7169b9c1ebdb68eb369027e43d14362b82935629c2b2ea27.m4a)
 
-*   [**Episode 437**](http://media.wizards.com/2017/podcasts/magic/drivetowork437_gds-pt-2.mp3) Great Designer Search 1, Part 2 (20.6 MB)
-*   [**Episode 436**](http://media.wizards.com/2017/podcasts/magic/drivetowork436_gds-pt-1.mp3) Great Designer Search 1, Part 1 (28.3 MB)
-*   [**Episode 435**](http://media.wizards.com/2017/podcasts/magic/drivetowork435_principles-magic-rnd.mp3) Principles of Magic R&D (28.2 MB)
+*   [**Episode 437**](https://media.ormos.uk/b8/14/b814416427247246b7986b858c9317e207aa4f7f1960704df8e9630f2589d85c.mp3) Great Designer Search 1, Part 2 (20.6 MB)
+*   [**Episode 436**](https://media.ormos.uk/e5/13/e5130e075861c22b53f3573255c3a1f210ba064f9b4f19b06c2b4d2c62dec238.mp3) Great Designer Search 1, Part 1 (28.3 MB)
+*   [**Episode 435**](https://media.ormos.uk/83/ed/83ed9ba443334eb7efeee004ea929d3bc0bed4bdbae51d8e038b10d3674b8da1.mp3) Principles of Magic R&D (28.2 MB)

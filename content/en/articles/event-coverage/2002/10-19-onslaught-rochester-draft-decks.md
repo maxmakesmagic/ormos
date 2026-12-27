@@ -135,7 +135,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/DavisRochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/cf/13/cf13ade364b83d0e7138f29285ee72822042a5c00f76b331589952f6d60bd14d.dec)**
 
 <section class="archive-deck" data-deck id="jon_finkel">
 <h2>Jon Finkel</h2>
@@ -220,7 +220,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/FinkelRochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/bd/5a/bd5a3018193b352b1cbb6377d3f90810b0bf56517ad41a47b4177aa69007a62e.dec)**
 
 <section class="archive-deck" data-deck id="david_humpherys">
 <h2>David Humpherys</h2>
@@ -306,7 +306,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/Humpherysroch.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/83/ad/83aded48248606b19687b306e64159d21304e4b4d7559421d1b5de250d39b2fb.dec)**
 
 <section class="archive-deck" data-deck id="itaru_ishida">
 <h2>Itaru Ishida</h2>
@@ -387,7 +387,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/itaru.rochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/6c/86/6c86be2a9b51d5443ea36457a75d96795862d510553711d060d38aa4b2720158.dec)**
 
 <section class="archive-deck" data-deck id="brian_kibler">
 <h2>Brian Kibler</h2>
@@ -471,7 +471,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/kiblerrochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/5b/a5/5ba55913837008eda24148b33e33a2465bf9b4624ff64bf71ed32bfdaa9f8a55.dec)**
 
 <section class="archive-deck" data-deck id="gabriel_nassif">
 <h2>Gabriel Nassif</h2>
@@ -558,7 +558,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/draftnas.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/38/ea/38ea9ecf0811fc8d080c71c0aacbac86a2d6a97b4386464e7b7bc1a1a2ce50c5.dec)**
 
 <section class="archive-deck" data-deck id="eivind_nitter">
 <h2>Eivind Nitter</h2>
@@ -641,7 +641,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/nitter%20rochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/46/e3/46e399faccab6403f8bd11e9389999d842c57fb27072a76796c8d2f39b54a49f.dec)**
 
 <section class="archive-deck" data-deck id="diego_ostrovich">
 <h2>Diego Ostrovich</h2>
@@ -737,7 +737,7 @@ render_recovery:
 </div>
 </section>
 
-**Download in [Magic Online Deck Format](https://web.archive.org/web/20021019000000/http://www.wizards.com/sideboard/images/mi02/ostrovichrochester.dec)**
+**Download in [Magic Online Deck Format](https://media.ormos.uk/f9/33/f9335e2e40fc3ad4662853bfe85dcbefa699d00b29beb9078f9581824ee26465.dec)**
 
 <section class="archive-deck" data-deck id="chris_pikula">
 <h2>Chris Pikula</h2>

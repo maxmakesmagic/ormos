@@ -865,7 +865,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e8/52/e85223fb4612753299256e5e2725c5a603031da1260c98b6a853e2b06ca19095.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 2nd Place: R/G Beats</h2>
@@ -923,7 +923,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f9/03/f9031b39e630ee9c8bc6e9c652fa3b7f17edb954368cad16375c1e5ed58f3c10.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 3rd Place: R/G/B Beats</h2>
@@ -983,7 +983,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/06/17/0617e90af81cf21535f514b7ef1c8868d7091343deba7bb5b1340cf4702bf61d.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 4th Place: Ponza 2002</h2>
@@ -1038,7 +1038,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/38/5a/385a99c7738190c3e37c542471271018e97956486cc255084e51dcb313c562f9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 5th Place: R/U/G</h2>
@@ -1099,7 +1099,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1b/28/1b2882e11171351264a4f4a72e1eb3a67ba16e688d78940c390dda578598441c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 6th Place: Psychatog</h2>
@@ -1155,7 +1155,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ba/2d/ba2d5cae1fddbf544a3597ea5b175dd5b5656dbe009e0a0528c4e33c19a7b628.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 7th Place: Psychatog</h2>
@@ -1211,7 +1211,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ba/2d/ba2d5cae1fddbf544a3597ea5b175dd5b5656dbe009e0a0528c4e33c19a7b628.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Regionals 8th Place: Star Spangled Slaughter</h2>
@@ -1271,4 +1271,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175504/http://www.wizards.com/magic/decks/2002regionals-south8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/12/1e/121e102febc6cd021b262eb40be0237f063499fde9de143f3bdf1c2ee94bd217.dec)

@@ -166,16 +166,16 @@ Join me next week for part 2 of my design story on the making of *Kaladesh*.
 
 * * *
 
-**"[Drive to Work #364—*Urza's Legacy*, Part 1](http://media.wizards.com/2016/podcasts/magic/drivetowork364_urzaslegacypart1.mp3)"**
+**"[Drive to Work #364—*Urza's Legacy*, Part 1](https://media.ormos.uk/f2/94/f29456758bafb595426ff9a08064a1b7926c42ccf27019d44bcb9e5c99cf6d48.m4a)"**
 
 This is the first of a two-part series on the design of *Urza's Legacy*.
 
-**"[Drive to Work #365—*Urza's Legacy*, Part 2](http://media.wizards.com/2016/podcasts/magic/drivetowork365_urzaslegacypart2.mp3)"**
+**"[Drive to Work #365—*Urza's Legacy*, Part 2](https://media.ormos.uk/21/c2/21c22157beb54314e808e7e0c97b86260c96a8fe69a7b78204f672de0c5575f3.m4a)"**
 
 This is the second of a two-part series on the design of *Urza's Legacy*.
 
-*   [**Episode 363**](http://media.wizards.com/2016/podcasts/magic/drivetowork363_packaging.mp3) Packaging (31.9 MB)
-*   [**Episode 362**](http://media.wizards.com/2016/podcasts/magic/drivetowork362_worklifebalance.mp3) Work/Life Balance (26.4 MB)
-*   [**Episode 361**](http://media.wizards.com/2016/podcasts/magic/drivetowork361_lessonsemotion.mp3) Twenty Lessons: Emotional Response (20.9 MB)
+*   [**Episode 363**](https://media.ormos.uk/5a/ff/5affcd8bd9a1270ec26868a5166434e867bac3843c77e844fe9e40b50120c815.m4a) Packaging (31.9 MB)
+*   [**Episode 362**](https://media.ormos.uk/c6/0f/c60f2e26bf177acd29a3868994ed962a82ac2ee402debec32e21179981c83dc4.m4a) Work/Life Balance (26.4 MB)
+*   [**Episode 361**](https://media.ormos.uk/3b/7e/3b7e17b0848a6d749fcc05ea4386611f0c7b8d2345afefa0e6ce440d07b18617.mp3) Twenty Lessons: Emotional Response (20.9 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

@@ -208,11 +208,11 @@ This podcast is the first of a three-part series about the design of *Magic*'s f
 
 This podcast is the second of a three-part series on the design of *Arabian Nights*.
 
-*   [**Episode 205**](http://media.wizards.com/2015/podcasts/magic/drivetowork205_arabiannightspart2.mp3) *Arabian Nights*, Part 2 (18.0 MB)
-*   [**Episode 204**](http://media.wizards.com/2015/podcasts/magic/drivetowork204_arabiannightspart1.mp3) *Arabian Nights*, Part 1 (13.8 MB)
-*   [**Episode 203**](http://media.wizards.com/2015/podcasts/magic/drivetowork203_2007.mp3) 2007 (18.5 MB)
-*   [**Episode 202**](http://media.wizards.com/2015/podcasts/magic/drivetowork202_ifmagicstartedover.mp3) If *Magic* Started Over (13.3 MB)
-*   [**Episode 201**](http://media.wizards.com/2015/podcasts/magic/drivetowork201_10thingsinteration.mp3) 10 Things - Interaction (18.3 MB)
-*   [**Episode 200**](http://media.wizards.com/2015/podcasts/magic/drivetowork200_blackred.mp3) Black-Red (14.8 MB)  
+*   [**Episode 205**](https://media.ormos.uk/d0/cd/d0cde9902ea9d6ef3508787f623e21107d0ff2fa9a0a06aa33504ffd529d661b.mp3) *Arabian Nights*, Part 2 (18.0 MB)
+*   [**Episode 204**](https://media.ormos.uk/51/e0/51e0159c235518ac7b9dd505f3463b3abecd2dc8c4505640904102e4cd5e716f.mp3) *Arabian Nights*, Part 1 (13.8 MB)
+*   [**Episode 203**](https://media.ormos.uk/7a/05/7a05787c41e123d527587e7cb587369adee429dd208fe56de8ad7816c9b89d56.mp3) 2007 (18.5 MB)
+*   [**Episode 202**](https://media.ormos.uk/2d/6f/2d6fd0b7b9ea14426cf4e2a2b0af01f4815a62921773ee20180c77cf9b32acc4.mp3) If *Magic* Started Over (13.3 MB)
+*   [**Episode 201**](https://media.ormos.uk/9e/8a/9e8a142f77a5f3d73ab41b75638fc04e76f72dc3f2c934b8db9d737c144d53b1.mp3) 10 Things - Interaction (18.3 MB)
+*   [**Episode 200**](https://media.ormos.uk/4c/60/4c6095f72b3d7839886bfcf8a24a421314f58ae084d3d3a1258b1061829ae528.mp3) Black-Red (14.8 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -252,10 +252,10 @@ This podcast explores the design of the special holiday cards we release each De
 
 In this podcast, I talk all about the importance of feedback.
 
-*   [**Episode 199**](http://media.wizards.com/2015/podcasts/magic/drivetowork199_feedback.mp3) Feedback (16.5 MB)
-*   [**Episode 198**](http://media.wizards.com/2015/podcasts/magic/drivetowork198_holidaycards.mp3) Holiday Cards (16.9 MB)
-*   [**Episode 197**](http://media.wizards.com/2015/podcasts/magic/drivetowork197_playtesting.mp3) Play Testing (14.1 MB)
-*   [**Episode 196**](http://media.wizards.com/2015/podcasts/magic/drivetowork196_2006.mp3) 2006 (16.7 MB)
-*   [**Episode 195**](http://media.wizards.com/2015/podcasts/magic/drivetowork195_scourgepart4.mp3) *Scourge*, Pt. 4 (15.2 MB)  
+*   [**Episode 199**](https://media.ormos.uk/7c/ed/7ced041e5eab90b19763e299b7feb15e1fde4d0cca3c15df89ae8207f1748f45.mp3) Feedback (16.5 MB)
+*   [**Episode 198**](https://media.ormos.uk/58/14/58144f55f20bff4526161f16c81fa774f2aa3021c9050a502af1901306be41d8.mp3) Holiday Cards (16.9 MB)
+*   [**Episode 197**](https://media.ormos.uk/51/82/518236a0877d0d227d74cac11985c27852bf50a9a4df1d6c4743042b0dfd028b.mp3) Play Testing (14.1 MB)
+*   [**Episode 196**](https://media.ormos.uk/f3/37/f33768d708b5daa78b1a9649b62f208ec3b68e29360c9fdadd12943ef48a1af0.mp3) 2006 (16.7 MB)
+*   [**Episode 195**](https://media.ormos.uk/44/73/4473fa9ed4985817588a73974c8280c67c885b3f450124c2cd52467299382c20.mp3) *Scourge*, Pt. 4 (15.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

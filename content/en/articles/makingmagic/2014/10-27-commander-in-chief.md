@@ -231,10 +231,10 @@ Until then, may your commander come with loyalty.
 
 This week's podcasts are the fifth and sixth part of my six-part series on the design of *Onslaught*.
 
-*   [**Episode 169**](http://media.wizards.com/2014/podcasts/magic/drivetowork169_onslaughtpart6.mp3) : *Onslaught, Part 6* (15.6 MB)
-*   [**Episode 168**](http://media.wizards.com/2014/podcasts/magic/drivetowork168_onslaughtpart5.mp3) : *Onslaught, Part 5* (12.9 MB)
-*   [**Episode 167**](http://media.wizards.com/2014/podcasts/magic/drivetowork167_onslaughtpart4.mp3) : *Onslaught, Part 4* (13.0 MB)
-*   [**Episode 166**](http://media.wizards.com/2014/podcasts/magic/drivetowork166_designanddevelopment.mp3) : *Design and Development* (13.3 MB)
-*   [**Episode 165**](http://media.wizards.com/2014/podcasts/magic/drivetowork165_onslaughtpart3.mp3) : *Onslaught, Part 3* (13.2 MB)  
+*   [**Episode 169**](https://media.ormos.uk/a7/8d/a78db7d3fa41b1ec18ef2b1b03e16cf8a76209d622de8c1f6bcf1c17acbabe4a.mp3) : *Onslaught, Part 6* (15.6 MB)
+*   [**Episode 168**](https://media.ormos.uk/20/da/20da5926ac9e96d9e97f6b9444244dc804001f83b42e975fbbf562d66d87e95f.mp3) : *Onslaught, Part 5* (12.9 MB)
+*   [**Episode 167**](https://media.ormos.uk/b4/f1/b4f1c9689eae8125ae982641df277cf57655f0deafe6b5d0500ffb84df82e1b4.mp3) : *Onslaught, Part 4* (13.0 MB)
+*   [**Episode 166**](https://media.ormos.uk/31/f3/31f38f3b914655340164325ef5dd5d2dbe80d03f29f498cfed43ecd3856ee97d.mp3) : *Design and Development* (13.3 MB)
+*   [**Episode 165**](https://media.ormos.uk/cd/2e/cd2ee1ef9ac43bb5de1931e3b862469478c0eada6f6d10e9b8a0e92fa1aa3cd8.mp3) : *Onslaught, Part 3* (13.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -338,7 +338,7 @@ Until then, may you create some stories of your own with the set.
 
 I sit down with Sean Fletcher to talk about the design of *Shadowmoor*.
 
-[Listen and read the transcript](/podcasts/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork841_shmwithsean_3jFHweye.mp3)
+[Listen and read the transcript](/podcasts/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc) · [Download MP3 Format](https://media.ormos.uk/0b/1e/0b1e89ddc8061f6b4bdba78ad1b4ce0f6cd669ebadbd6fa00dd51fdebe4551cc.mp3?download=1)
 
   
 
@@ -348,8 +348,8 @@ I sit down with Sean Fletcher to talk about the design of *Shadowmoor*.
 
 This podcast is part two of a three-part podcast walking through every Planeswalker that's ever gotten a card.
 
-[Listen and read the transcript](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork842_pwspart2_Jwu48HFd.mp3)
+[Listen and read the transcript](/podcasts/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096) · [Download MP3 Format](https://media.ormos.uk/84/5c/845cc12c951cb81f304b827d1c383e31974bd44a384b3ef87e518be20cc5e096.mp3?download=1)
 
-*   [**Episode 840**](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) Planeswalkers, Part 1 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork840_pwspt1_sjwehFYE.mp3)
-*   [**Episode 839**](/podcasts/6dc57f14fa59e3d76dd395c32ff2f1afcee3fc149e9b6caa6f03623de1bdb141) WAR with Doug Beyer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork839_warwithdoug_723Fyweg.mp3)
-*   [**Episode 838**](/podcasts/78339203f07a23f0671dda21fe42f642befef98f671f3240a34833712c324715) *Unglued*, Part 3 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork838_uglcardspt3_J3sdh6sdg.mp3)
+*   [**Episode 840**](/podcasts/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3) Planeswalkers, Part 1 · [MP3](https://media.ormos.uk/dc/e9/dce99bd6b140c1d13632f5775c28d8efef64666a5507f3b2281ea63b3bdc06c3.mp3?download=1)
+*   [**Episode 839**](/podcasts/6dc57f14fa59e3d76dd395c32ff2f1afcee3fc149e9b6caa6f03623de1bdb141) WAR with Doug Beyer · [MP3](https://media.ormos.uk/6d/c5/6dc57f14fa59e3d76dd395c32ff2f1afcee3fc149e9b6caa6f03623de1bdb141.mp3?download=1)
+*   [**Episode 838**](/podcasts/78339203f07a23f0671dda21fe42f642befef98f671f3240a34833712c324715) *Unglued*, Part 3 · [MP3](https://media.ormos.uk/78/33/78339203f07a23f0671dda21fe42f642befef98f671f3240a34833712c324715.mp3?download=1)

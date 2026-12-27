@@ -96,12 +96,12 @@ The war with the Spirit World continues.
 
 #### Cardlists
 
-*   [Spoiler List (txt)](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/BetrayersOfKamigawa_en.txt)
-*   [Checklist (txt)](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/betrayersofkamigawa_checklist_en.txt)
+*   [Spoiler List (txt)](https://media.ormos.uk/20/2e/202e717b9968cdb8d1028c0de70a018ae992c68651e15a5549c16dd7a2afee0c.txt)
+*   [Checklist (txt)](https://media.ormos.uk/ff/89/ff89c3e8c7551e5a7e98b9ba93c9359144801c7666b5c11f5442a86aa6741bfa.txt)
 
 #### FAQs
 
-*   [Download FAQ (.rtf)](https://web.archive.org/web/20080808000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/BOKFAQ0106055.rtf)
+*   [Download FAQ (.rtf)](https://media.ormos.uk/3d/64/3d64e00f1afdaed39fef8b80ded5958244006aaf9a7d54e24b5009f6ba23520f.rtf)
 
 (For the Betrayers of Kamigawa FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

@@ -853,7 +853,7 @@ As a 3/3 Flyer for five-mana, Shinen of Flight's Wings is kind of unimpressive. 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm16_tumoralibi.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/34/e2/34e23c8147958d70f8fe17bcec9e8ca931761baad3ab74105bc0fe8e0c2a7283.dec">Download deck file</a></p>
 </section>
 
 ![](https://i.ormos.uk/23/f9/23f94f4dd40d88d66369d12621d3715ecabdf46b0418905af72c123ce42c324d.jpg)
@@ -923,7 +923,7 @@ Godo, Bandit Warlord is Sword of the Paruns' best friend, for a couple reasons. 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm16_peenknuckle.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/98/9e/989e8e07d594fadda89407d53476eab007ee69a521b39e45b8d91b13c629f4f0.dec">Download deck file</a></p>
 </section>
 
 Since it was already a Legend-fest, I threw in a copy of Borborygmos, Ravnica's favourite Sweat-Hog. When he's not crushing things and eating them, he's making sure his hair is properly coiffed. He also likes it when Godo says he can attack two times.
@@ -982,7 +982,7 @@ The rest of the deck is filled with nifty Blue or Black creatures with comes-int
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm16_braindead.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/50/c4/50c431e2823bffbc0b47d225bd89db41d33d157a3ac2a90434267443406b4c66.dec">Download deck file</a></p>
 </section>
 
 If you don't have some of the IPA cards, they can certainly be replaced. I'd try Memory Lapse or Hinder in place of Undermine. Putting cards on top of your opponent's library is something Circu likes. You won't get to remove the card you counter (stupid stack!), but you can do that later.

@@ -158,7 +158,7 @@ When it comes to the fireworks, though, these are what you want to set off in gr
 
 **1\. [Grave Pact](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact)**. I've noted in past columns that this is one of my favorite cards, period. It has great sentimental value for me, but I think I've been fair with the ratings you'll see on the speadsheet. It is a terrific signal that says "don't you dare" to so many players on the board - and once in a while, you'll get that maniac who comes after you just to get things started. Good fun. Great in combination with [Bottle Gnomes](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottle+Gnomes), [Bloodshot Cyclops](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodshot+Cyclops), [Skittering Skirge](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skittering+Skirge), [Hecatomb](https://web.archive.org/web/20031008000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hecatomb), and a million other cards.
 
-You can access the ratings and full information for these ten cards, as well as the other thirty black cards in the Hall, [here](https://web.archive.org/web/20031008000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_black.xls).
+You can access the ratings and full information for these ten cards, as well as the other thirty black cards in the Hall, [here](https://media.ormos.uk/d5/2e/d52e436917e49e82b8330f73b2960cf7a8dfe6aa474591b09b18f9af765e2f62.xls).
 
 ### Hall of Fame: Red
 
@@ -236,7 +236,7 @@ Anyway, thanks again, Chad! (He really is a terrific guy. Boston area players ar
 
 The answer is time, and your opponents now have half as much of it.
 
-You can access the ratings and full information for these ten cards, as well as the other thirty red cards in the Hall, [here](https://web.archive.org/web/20031008000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_red.xls).
+You can access the ratings and full information for these ten cards, as well as the other thirty red cards in the Hall, [here](https://media.ormos.uk/c8/68/c86887e10fc2b96b5c7ceb0a1f3138e4ec5c8a58e2bec68c96154567438f29a3.xls).
 
 ### Hall of Dirt: Lands
 

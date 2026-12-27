@@ -238,7 +238,7 @@ Until then, may you have your own fun digging into *Dominaria*'s history.
 
 This is part eighteen of my series "20 Lessons, 20 Podcasts" based on my 2016 Game Developers Conference talk. In this podcast, I explain why restrictions breed creativity.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork529_20lessons_creativity_sfX3qR.mp3)
+[Download MP3 Format](https://media.ormos.uk/51/d7/51d7c21ec5f598d8bea0dbd7bd3a7981bec9e781760f721c2104e2481a444cd9.mp3)
 
  
 
@@ -248,8 +248,8 @@ This is part eighteen of my series "20 Lessons, 20 Podcasts" based on my 2016 Ga
 
 This is a fun podcast where I explain my definition of what a game is. I sure it's bound to prompt much discussion.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork530_whatIsAGame_Rv4mL.mp3)
+[Download MP3 Format](https://media.ormos.uk/8f/2f/8f2f8f088c374bda1f85454d39f901032d671d63b7d1d0f61aa8c633d73f86e3.mp3)
 
-*   [**Episode 528**](https://media.wizards.com/2018/podcasts/magic/drivetowork528_dissension_pt3.mp3) Dissension, Part 3
-*   [**Episode 527**](https://media.wizards.com/2018/podcasts/magic/drivetowork527_dissension_pt2.mp3) Dissension, Part 2
-*   [**Episode 526**](https://media.wizards.com/2018/podcasts/magic/drivetowork526_dissension_pt1.mp3) Dissension, Part 1
+*   [**Episode 528**](https://media.ormos.uk/bf/ab/bfab1cfba98a12c98592351b460fa9ab5c49afafc4672546d9a68679fb4b4ff0.mp3) Dissension, Part 3
+*   [**Episode 527**](https://media.ormos.uk/6c/fb/6cfbc26a165a16c165ba1020f25ab073ab9b0b4bb34e0e6ad33704ba69bb85d3.mp3) Dissension, Part 2
+*   [**Episode 526**](https://media.ormos.uk/f9/b3/f9b3f2fc8215d7a70286d4fa2477bbfc1c00c4494c63c85d1966966f50646666.mp3) Dissension, Part 1

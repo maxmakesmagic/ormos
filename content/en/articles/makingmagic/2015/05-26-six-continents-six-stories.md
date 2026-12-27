@@ -238,10 +238,10 @@ This podcast is about the creature type Legend that came to the big city and bec
 
 This podcast is part 1 of a 4-part series on the design of Dark Ascension.
 
-*   **[Episode 229](http://media.wizards.com/2015/podcasts/magic/drivetowork229_darkascensionpart1.mp3)** Dark Ascension, Part 1 (16.0 MB)
-*   **[Episode 228](http://media.wizards.com/2015/podcasts/magic/drivetowork228_legendary.mp3)** Legendary (13.7 MB)
-*   [**Episode 227**](http://media.wizards.com/2015/podcasts/magic/drivetowork227_2009.mp3) 2009 (14.6 MB)
-*   **[**Episode 226**](http://media.wizards.com/2015/podcasts/magic/drivetowork226_10thingsinertia.mp3)** Inertia (18.2 MB)
-*   **[Episode 225](http://media.wizards.com/2015/podcasts/magic/drivetowork225_blackwhite.mp3)** White-Black (15.5 MB)  
+*   **[Episode 229](https://media.ormos.uk/c9/b1/c9b15c25f28c395eace12ac70c704e243eda08bf0f7ecd67f902a4a5f8917eb3.mp3)** Dark Ascension, Part 1 (16.0 MB)
+*   **[Episode 228](https://media.ormos.uk/c9/a6/c9a66fb4a8ecfb4c4f22ac55ebb23f30f7bb4a8ac56c318c1953ec93b1453784.mp3)** Legendary (13.7 MB)
+*   [**Episode 227**](https://media.ormos.uk/4d/c1/4dc166d6aec95dc2a45723f48aca4130e585d29a73f58d27134366cb4519e8e9.mp3) 2009 (14.6 MB)
+*   **[**Episode 226**](https://media.ormos.uk/da/4a/da4ac5f888492aa47d2e709337b6f2f5e5a4afe5aa8c1be90a8694c33f258a63.mp3)** Inertia (18.2 MB)
+*   **[Episode 225](https://media.ormos.uk/2d/e6/2de6a03df1319a71089dd9e5078fec12ef565ddfcfc951dca7745eadef023784.mp3)** White-Black (15.5 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

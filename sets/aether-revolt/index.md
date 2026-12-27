@@ -28,7 +28,7 @@ thumb: https://i.ormos.uk/14/a2/14a2388033e04c98a6e28e2d226a8a55e3f6baba47834303
 art: https://i.ormos.uk/3f/28/3f284417fdb1f2cb35bc99e0cc2ba3fe1b25b547a3c466d2326e3d5f62c5f55e.jpg
 art_source: http://magic.wizards.com/sites/mtg/files/images/featured/AER_Header_Preloader_0.jpg
 ---
-[Watch the video](https://web.archive.org/web/20170128175813/http://magic.wizards.com/sites/mtg/files/images/featured/AER_Header_4.mp4)
+[Watch the video](https://media.ormos.uk/98/84/9884458a171fc432e4e1ac9e4a91cfd2a5bb503f1e2f43a9d7a6026ff14fb8f5.mp4)
 
 ## In Stores Now!
 

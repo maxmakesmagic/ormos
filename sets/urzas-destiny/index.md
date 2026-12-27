@@ -35,11 +35,11 @@ Look for foil-finished premium cards randomly inserted in select *Urza's Destiny
 
 ## Cardlists
 
-[Spoiler list](https://web.archive.org/web/20080228193748/http://www.wizards.com/magic/generic/cardlists/UDSpoiler.txt) (50k TXT)
+[Spoiler list](https://media.ormos.uk/d3/e0/d3e0976586d95ca211c5a7c89cad030e156a93b37affd1b5aeca0b9d701dd575.txt) (50k TXT)
 
-[Checklist](https://web.archive.org/web/20080228193748/http://www.wizards.com/magic/generic/cardlists/UDChecklist.txt) (12k TXT)
+[Checklist](https://media.ormos.uk/a4/cf/a4cf1fd7b8e7c1277e27ae0201798d1fea6d1b1b543ac7793dfc70a83dc02be2.txt) (12k TXT)
 
-DE | [FR](https://web.archive.org/web/20080228193748/http://www.wizards.com/magic/generic/cardlists/ud_fr_checklist.txt) | IT | PT | [SP](https://web.archive.org/web/20080228193748/http://www.wizards.com/magic/generic/cardlists/ud_sp_checklist.txt)
+DE | [FR](https://media.ormos.uk/7c/3f/7c3f02f6dde63e29e1688b6ea33492220fc3c791551cbe90da9c438a02d9a8fe.txt) | IT | PT | [SP](https://media.ormos.uk/29/08/29089d522016324a489b63727ddacda54af9c851e57abac93bb298cd2684e644.txt)
 
 ## Game Features
 

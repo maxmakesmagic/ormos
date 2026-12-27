@@ -81,7 +81,7 @@ Everything you need in one ready-made deck. Includes 60 cards, a foil premium ra
 **Official Three-Letter Code:** M11  
 **Twitter Hashtag:** #MTGM11
 
-[FAQ](https://web.archive.org/web/20160718094831/https://archive.wizards.com/dci/downloads/EN_MTGM11_FAQ_20100702.doc)
+[FAQ](https://media.ormos.uk/cd/3e/cd3e3c79b1bdb70fbb6a7f525fb6bd2f89fd6e8e0f161865d992fc32567b7586.doc)
 
 **Initial Concept and Game Design:** Aaron Forsythe (lead), Doug Beyer, Mark Globus, Tom LaPille, and Gregory Marques
 
@@ -105,6 +105,6 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/17/c1/17c1a13ec5aed176b1de39ea757829eacf8612f3512ac1ac2685ef1f39326e8d.png)FAQ](https://web.archive.org/web/20160718094831/http://archive.wizards.com/dci/downloads/EN_MTGM11_FAQ_20100610.doc)
+[![](https://i.ormos.uk/17/c1/17c1a13ec5aed176b1de39ea757829eacf8612f3512ac1ac2685ef1f39326e8d.png)FAQ](https://media.ormos.uk/cd/3e/cd3e3c79b1bdb70fbb6a7f525fb6bd2f89fd6e8e0f161865d992fc32567b7586.doc)
 
 </div>

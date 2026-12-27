@@ -78,7 +78,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](/en/articles/faq/2003/02-03-legions-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719045013/https://archive.wizards.com/dci/downloads/Legions_FAQ.rtf))
+[FAQ](/en/articles/faq/2003/02-03-legions-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/8b/d0/8bd03e102f1b0a953f93a2397ac9797c8fa3587e97a61ef63bec749d827bd405.rtf))
 
 **Game Design:** Mike Elliott (lead) and Michael Donais
 

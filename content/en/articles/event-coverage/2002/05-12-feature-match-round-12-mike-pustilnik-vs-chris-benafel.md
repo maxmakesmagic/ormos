@@ -161,11 +161,11 @@ Chris Benafel 1-Mike Pustilnik 1
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-pustilnik_mike.dec)
+[](https://media.ormos.uk/02/30/023072f8ec330bb0aa8b66d367b871f957fbc0765ff99310d6e2a9357df3dabd.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-pustilnik_mike.dec)
+[](https://media.ormos.uk/02/30/023072f8ec330bb0aa8b66d367b871f957fbc0765ff99310d6e2a9357df3dabd.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-pustilnik_mike.dec)
+[](https://media.ormos.uk/02/30/023072f8ec330bb0aa8b66d367b871f957fbc0765ff99310d6e2a9357df3dabd.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__trenches">
 <h2>GP Milwaukee Top 64: Trenches</h2>

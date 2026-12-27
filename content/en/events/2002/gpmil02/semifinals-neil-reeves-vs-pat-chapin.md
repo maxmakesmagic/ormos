@@ -513,7 +513,7 @@ Pat Chapin 2-Neil Reeves 0.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051201041930/http://www.wizards.com/magic/decks/gpmil02-reeves_neil.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/d0/60/d0605d78f8f011769eed811015872a6336ccf088c6ce358a264b3607a71d32a8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -569,4 +569,4 @@ Pat Chapin 2-Neil Reeves 0.
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051201041930/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)

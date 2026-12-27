@@ -1641,7 +1641,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/83/02/83021ea1e2009bc9f5e1733e093c6fadb7d8d1b1f80656af49c62ea394674e2f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Charles Delvaux</h2>
@@ -1700,7 +1700,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/38/c8/38c821162b15ab31aa8e69ba0a29ec8807c57d585ac293f090e3fa352b0007a7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Charel Loran</h2>
@@ -1760,7 +1760,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/04/7a/047a55dd0e498af27554deb03aaf6e168656444e17d0cd0d127da47b4cc11ccc.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Julien Poissonnier</h2>
@@ -1821,7 +1821,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c9/e7/c9e7307a378cfe5ce257a1eb24c7c213943398e5b241d8595d4f3d4e5e6c3075.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Jérôme Vilm</h2>
@@ -1882,7 +1882,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0e/34/0e34049e09af5076d94dc7e2d21ba627e8a42daf0c7251e99fe1196294c64494.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Steve Hatto</h2>
@@ -1943,7 +1943,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e0/90/e0903ab21b0078aef69ae2eb67006d4f3602aea162d4e1e6d3a5255f8b102639.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Steve Brück</h2>
@@ -1999,7 +1999,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/34/67/346745b7a5f20064b76db9ba5971552dee731c6ed87fb2ceef6692cbb6aa9ef8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Alain Schengen</h2>
@@ -2060,7 +2060,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/01/73/01737ea1cf1539b727a5e1f76534c2332a537e493461ad482e1ba13ca2292ba9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Danny Jannizzi</h2>
@@ -2118,7 +2118,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux9.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/03/c8/03c87e7dee96842f8cdb8ab1924b446cdc583c75b20ebcf0bcf117a3be4b8101.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Christophe Baulesch</h2>
@@ -2178,7 +2178,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux10.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/72/5f/725f763f3e3e66008a5c7532a3d2a232cb0d08ed0166f9c793f8fbd43afa7666.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Eric Tobias</h2>
@@ -2236,7 +2236,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux11.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/e4/14/e414d70b076e1c28b2f8912f9855f2c40d135436f11aaea51a02624593dc7d8c.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Benny Kanon</h2>
@@ -2296,7 +2296,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux12.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c0/87/c087cdfe6c5ac326fc5055f25996ebbc7aafe81f5bd9ad20c9705e1384209c7a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Yves Schengen</h2>
@@ -2357,4 +2357,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020423000000/http://www.wizards.com/magic/decks/2002nats-lux13.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b2/b0/b2b09b6bca0e04811fbf399ff8a64c96c323dc981ffd11d2e2886e684cc500bd.dec)

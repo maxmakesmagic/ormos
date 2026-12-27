@@ -873,7 +873,7 @@ I adjusted some numbers to make room for the Transmute cards Muddle the Mixture 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm15_StateBasedAwesomeness.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ad/03/ad03c107ae3c41cf1e999a5ffc94dcd308ebc9ebcc3182b01c45673802d23244.dec">Download deck file</a></p>
 </section>
 
 As I learned while playing the deck online, this basic concept has been around for a while and has even been tried by some of the more adventurous tournament-goers. After a series of quick concessions, and a lecture about how I shouldn't be playing this deck in the Casual Room, I figured I'd try to hatch some different plans. I reached into my deckbuilder's bag of tricks, pulled out a frighteningly large ball of lint and a little piece paper with the words “Search Gatherer” written on it. My search terms: “Sacrifice a permanent.” What came up? Drinker of Sorrow, Greater Harvester, Read the Runes, Dispersing Orb, and Lich's Tomb. Other than the latter, those cards seemed like the basis for a solid two-colour deck.
@@ -921,7 +921,7 @@ A couple weeks ago, I built some all-powerful Tribal Wars decks. While they were
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm15_HatchItJob.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a3/0f/a30f8b863ab7821f25362dd56b12792a5ff7b9295ffed0c3406679d2275cc277.dec">Download deck file</a></p>
 </section>
 
 If you don't want to keep to the ***Magic** Online* cardpool, and I know many of you do not, Phyrexian Negator is an obvious inclusion, being both a Horror and a handy way to send to Hatching Plans to the graveyard. Since we're also in Blue, I'd try Barrin, Master Wizard as well. His Unsummon-ing ability goes very well Hatching Plans and creatures that really want to get through your opponent's defenses.
@@ -990,7 +990,7 @@ I've gone ahead and made some changes to the deck AJ sent me, no doubt making it
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm15_MizziumCurator.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/48/36/483689274fa42367837400249412594f108feed7ccd33410e1419367147e34d5.dec">Download deck file</a></p>
 </section>
 
 “Other fun card possibilities include the rest of the Sunburst gang, Doubling season, or even the hated legendary fork of Toshi.” If I was ever going to use Umezawa's Jitte in a deck, it'd be this one. Still, I couldn't bring myself to include it, for a couple reasons. I'm certain that every game that featured an equipped Coretapper would end in a disheartening concession, which would be approximately zero fun, and while Jitte would be effective weenie-control with all the charge counters floating around, its complete lack of synergy with Mizzium Transreliquat made me decide against it. 
@@ -1047,7 +1047,7 @@ When it is a tacking.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm15_AssaultoftheEarth.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/8b/51/8b510d749376c7e4dcb2acec01d64afc9aa37bc64337fcb4a534a76e2cbb457b.dec">Download deck file</a></p>
 </section>
 
 Until next time, keep fit and have fun!

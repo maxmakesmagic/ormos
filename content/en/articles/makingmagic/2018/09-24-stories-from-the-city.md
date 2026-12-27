@@ -244,7 +244,7 @@ Until then, may you have as much fun exploring the city as we had making it.
 
 I turn over my podcast to the color red, which explains in its own words what it believes. This is part four of a five-part series I'm calling "Color Talk."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork573_redspeaks_ido0T129.mp3)
+[Download MP3 Format](https://media.ormos.uk/bf/c6/bfc6f0ad0c2a3e24653c82ebba449d8f862c1ebe9345618c87acd63e8dcb9930.mp3)
 
   
 
@@ -258,8 +258,8 @@ I turn over my podcast to the color red, which explains in its own words what it
 
 I turn over my podcast to the color green, which explains in its own words what it believes. This is part five of a five-part series I'm calling "Color Talk."
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork574_greenspeaks_Uta176Ds.mp3)
+[Download MP3 Format](https://media.ormos.uk/b2/2d/b22dd386a3a77cc0331d194c885c1bc6c5a6263c5c568dbbb77eef384f66a57f.mp3)
 
-*   [**Episode 572**](https://media.wizards.com/2018/podcasts/magic/drivetowork572_badcards_iJSr99oI.mp3) Bad Cards
-*   [**Episode 571**](https://media.wizards.com/2018/podcasts/magic/drivetowork571_blackspeaks_u8SdiP21.mp3) Color Talk - Black Speaks
-*   [**Episode 570**](https://media.wizards.com/2018/podcasts/magic/drivetowork570_bluespeaks_hIl3e0D1.mp3) Color Talk - Blue Speaks
+*   [**Episode 572**](https://media.ormos.uk/32/a7/32a7686060de30cd342a7e307fd4a5ba2f90ab180328ab6ae6ce3ccaf0b23072.mp3) Bad Cards
+*   [**Episode 571**](https://media.ormos.uk/8a/2e/8a2ee083c2ef8bafa87c30390884743adef7bbd3a66b88db4619307b52f8d092.mp3) Color Talk - Black Speaks
+*   [**Episode 570**](https://media.ormos.uk/3e/47/3e4786bd571c916ecc7c5a946a49a5f21cf0347a4b7f1f514fff22e1f3b110e5.mp3) Color Talk - Blue Speaks

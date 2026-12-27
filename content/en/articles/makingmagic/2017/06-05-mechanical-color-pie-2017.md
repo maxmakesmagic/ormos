@@ -2262,7 +2262,7 @@ Until then, may you have as much fun exploring the color pie as I do.
 
 Wizards of the Coast makes games other than *Magic*. Today, I talk about one of our other big games. I discuss its history, how it influenced *Magic*, and how it came to be a Wizards of Coast game.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork440_dnd.mp3)
+[Download MP3 Format](https://media.ormos.uk/3a/b5/3ab53db6530241aa75fc40a39cb1bef0f685fc776b3cfda615f7b3035a809b8b.mp3)
 
  
 
@@ -2274,8 +2274,8 @@ Wizards of the Coast makes games other than *Magic*. Today, I talk about one of 
 
 This is a history podcast where I talk all about the history of Prereleases, from the first one for *Ice Age* to modern day.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork441_prereleases.mp3)
+[Download MP3 Format](https://media.ormos.uk/a6/6a/a66a363faa331fc50d43b1993209e6e55f18019e477eceb1780d53b468d1bddd.mp3)
 
-*   [**Episode 439**](http://media.wizards.com/2017/podcasts/magic/drivetowork439_otherteams.mp3) Other Teams (18.1 MB)
-*   [**Episode 438**](http://media.wizards.com/2017/podcasts/magic/drivetowork438_rarity.mp3) Rarity (21.3 MB)
-*   [**Episode 437**](http://media.wizards.com/2017/podcasts/magic/drivetowork437_gds-pt-2.mp3) Great Designer Search 1, Part 2 (20.6 MB)
+*   [**Episode 439**](https://media.ormos.uk/86/9d/869d67cc414dfa1b7169b9c1ebdb68eb369027e43d14362b82935629c2b2ea27.m4a) Other Teams (18.1 MB)
+*   [**Episode 438**](https://media.ormos.uk/5e/9c/5e9ca5f88ba3e949eecd361147b803e2146f87bbf889b6a1a4e6c922e64aaf9a.m4a) Rarity (21.3 MB)
+*   [**Episode 437**](https://media.ormos.uk/b8/14/b814416427247246b7986b858c9317e207aa4f7f1960704df8e9630f2589d85c.mp3) Great Designer Search 1, Part 2 (20.6 MB)

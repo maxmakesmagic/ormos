@@ -225,7 +225,7 @@ Until then, may you keep being inquisitive.
 
 I sit down with Richard Garfield to talk about the design of *Tempest*.
 
-[Listen and read the transcript](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork891_tempestwithrichard_N238DHhw.mp3)
+[Listen and read the transcript](/podcasts/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f) · [Download MP3 Format](https://media.ormos.uk/69/e8/69e8bc375999e3e25bdf03f0754a25fc7ab186357b53c2b36e8d3585d29c9c7f.mp3?download=1)
 
   
 
@@ -237,8 +237,8 @@ I sit down with Richard Garfield to talk about the design of *Tempest*.
 
 I had an in-person playtest at Wizards to attend, so I'm actually driving to work after twenty-plus months (I'm not in the office full time yet, so there'll be a bunch more at-home podcasts). During my drive, I share the lessons I learned from...
 
-[Listen and read the transcript](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3)
+[Listen and read the transcript](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) · [Download MP3 Format](https://media.ormos.uk/78/02/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861.mp3?download=1)
 
-*   [**Episode 890**](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) *Ravnica* & RTR Storm Scale · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
-*   [**Episode 889**](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) *Secret Lair* with Mark Heggen · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
-*   [**Episode 888**](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) *Innistrad: Crimson Vow* Design · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
+*   [**Episode 890**](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) *Ravnica* & RTR Storm Scale · [MP3](https://media.ormos.uk/2f/87/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e.mp3?download=1)
+*   [**Episode 889**](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) *Secret Lair* with Mark Heggen · [MP3](https://media.ormos.uk/b4/77/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff.mp3?download=1)
+*   [**Episode 888**](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) *Innistrad: Crimson Vow* Design · [MP3](https://media.ormos.uk/0a/95/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a.mp3?download=1)

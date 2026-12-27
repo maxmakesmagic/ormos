@@ -76,7 +76,7 @@ render_recovery: []
 **[Complete *Born of the Gods* Credits](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/articles/archive/born-gods-credits-2014-01-08-0)**  
 **[*Born of the Gods* Mechanics](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)** 
 
-*   [*Born of the Gods* FAQ](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/node/633841) (or download [as DOC](https://web.archive.org/web/20140110000000/http://media.wizards.com/images/magic/tcg/products/bng/iaxsknaw98922/EN_MTGBNG_FAQ.doc))
+*   [*Born of the Gods* FAQ](https://web.archive.org/web/20140110000000/https://magic.wizards.com/en/node/633841) (or download [as DOC](https://media.ormos.uk/6d/9e/6d9e8604f5af7c96eea2612cb7d1655ffd6c1941f3c05590d85fe284580daa53.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20140110000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

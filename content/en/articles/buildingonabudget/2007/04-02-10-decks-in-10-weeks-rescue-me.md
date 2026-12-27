@@ -1109,7 +1109,7 @@ As you can see, the rescue mechanic has a lot more depth and versatility than on
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_GrimOutlook_NoBlue.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/25/ac/25ac3bddefb2617f2110dbd7ba5d70c038a2daa14aff51ca3bb4a2a7f0e17879.dec">Download deck file</a></p>
 </section>
 
 Wow! After taking out the blue cards, Urzatron, Gemstone Mines, and gold cards from last week's deck, we're left with ten cards to build around. I've found that a good starting point with these decks it to insert the appropriate number of *Ravnica* Block bouncelands and Signets into the deck.
@@ -1177,7 +1177,7 @@ In: 9 Plains, 7 Swamp
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/f8/b7/f8b7a89429862baa8f63ea960482fd1408ba3d4d1af6b6bdac064ba77d90fd29.dec">Download deck file</a></p>
 </section>
 
 Game 1: Sunflower Seed (Izzet)  
@@ -1248,7 +1248,7 @@ I seem to be drawing too many rescue creatures, so I decide to cut Dust Elementa
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/8a/c3/8ac3b221521b14be005611fbf9341e0667272140b5411f84b9a3df273d7a17c3.dec">Download deck file</a></p>
 </section>
 
 Out: 1 Dust Elemental, 1 Wit's End  
@@ -1314,7 +1314,7 @@ Since a lot of my games have come down to a last-minute race, I also decide to p
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_3.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/64/42/6442feebeb44a0ae12d2f81f91fb189f207e20a6a6a56ed0e4c9cfe1805f9e7f.dec">Download deck file</a></p>
 </section>
 
 Out: 4 The Rack, 3 Muse Vessel  
@@ -1402,7 +1402,7 @@ Out: 3 Swamp
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_4.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/23/b8/23b81e03862a57d0e14da7045b2b43c63836ddefe8d792680c46e5996176ae6d.dec">Download deck file</a></p>
 </section>
 
 Game 15: Rommel321 (Leyline of Singularity)  
@@ -1460,7 +1460,7 @@ I've drawn Martyr of Sands in two of the above three games, but you'll notice I 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_5.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/4c/d4/4cd493208b6d8a59b63255a8c182e3466e917b3b4c3b8c91b0911ab46d8e134c.dec">Download deck file</a></p>
 </section>
 
 Out: 3 Martyr of Sands  
@@ -1535,7 +1535,7 @@ Easily, the MVP for the deck is Calciderm at this point. A fourth is an absolute
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/buildingonabudget/bb106_BWRescueMe_6.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/64/95/64950ed1141a70e224c7a8019cfb88dc892ccaa596a93ddf5b09880f9c1349b6.dec">Download deck file</a></p>
 </section>
 
 Out: 1 Whitemane Lion  

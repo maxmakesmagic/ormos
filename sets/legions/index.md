@@ -49,16 +49,16 @@ Also see the *Legions* [Mechanics Summary](/en/articles/feature/2002/12-23-legio
 
 ## Cardlists
 
-[Spoiler TXT](https://web.archive.org/web/20080506030657/http://www.wizards.com/magic/generic/cardlists/le_spoiler_en.txt) (54k)
+[Spoiler TXT](https://media.ormos.uk/d2/c2/d2c29306ef48149510ec1acb2891c891600a65a96050ac91eb4a540a6c5abd54.txt) (54k)
 
-[Checklist TXT](https://web.archive.org/web/20080506030657/http://www.wizards.com/magic/generic/cardlists/le_checklist_en.txt) (12k)
+[Checklist TXT](https://media.ormos.uk/0c/ca/0cca9555dbbe243f0ef00a89ba52553ef1a8b5280cd003ddbdff51999a20a36d.txt) (12k)
 
 [Sortable](/en/articles/card-checklists/2003/01-27-legions)
 
 ## FAQs
 
 [Legions FAQ page](/en/articles/faq/2003/02-03-legions-frequently-asked-questions)\
-[Legions FAQ (RTF)](https://web.archive.org/web/20080506030657/http://www.wizards.com/magic/products/Legions_FAQ.rtf) (33k)
+[Legions FAQ (RTF)](https://media.ormos.uk/8b/d0/8bd03e102f1b0a953f93a2397ac9797c8fa3587e97a61ef63bec749d827bd405.rtf) (33k)
 
 ## Theme Decks
 

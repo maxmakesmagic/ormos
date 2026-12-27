@@ -226,10 +226,10 @@ In this podcast, I walk through a *Magic* card and talk about each element on it
 
 I often talk about how we use market research to get a better understanding of what players want. I use this podcast to explore how we do market research.
 
-*   **[Episode 333](http://media.wizards.com/2016/podcasts/magic/drivetowork333_marketresearch.mp3)** Market Research (15.0 MB)
-*   **[Episode 332](http://media.wizards.com/2016/podcasts/magic/drivetowork332_cardelements.mp3)** Card Elements (16.9 MB)
-*   [**Episode 331**](http://media.wizards.com/2016/podcasts/magic/drivetowork331_stormscale_khanstarkir.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
-*   [**Episode 330**](http://media.wizards.com/2016/podcasts/magic/drivetowork330_stormscale.mp3) Storm Scale (17.6 MB)
-*   [**Episode 329**](http://media.wizards.com/2016/podcasts/magic/drivetowork329_20lessonshumannature.mp3) 20 Lessons: Human Nature (17.5 MB)
+*   **[Episode 333](https://media.ormos.uk/1f/c1/1fc15142c2bc8382e819867506a52a3a8fa712c332cb26280b66a04444ed237f.mp3)** Market Research (15.0 MB)
+*   **[Episode 332](https://media.ormos.uk/fa/9b/fa9bb0148b54b60e84fa16f231347a2a8da8b1c171f206c83960d4e22d2c5953.mp3)** Card Elements (16.9 MB)
+*   [**Episode 331**](https://media.ormos.uk/70/61/7061936528d83c353f9b5d1e6991cb75d9c44bac80808321d568820a21a3bf16.mp3) Storm Scale: *Khans of Tarkir* (16.1 MB)
+*   [**Episode 330**](https://media.ormos.uk/a0/6e/a06eb3915a22e4c5571149e6d54ed0335ba959d7c9803ea7e11c27a136484146.mp3) Storm Scale (17.6 MB)
+*   [**Episode 329**](https://media.ormos.uk/4d/91/4d911d8b217d1ff8bf613d5071e9873040fbc599e0ac85a35570717928c9b8b0.mp3) 20 Lessons: Human Nature (17.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

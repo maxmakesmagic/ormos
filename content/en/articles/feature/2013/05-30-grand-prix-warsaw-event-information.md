@@ -151,7 +151,7 @@ Follow live streaming video coverage of Grand Prix Warsaw at DailyMTG.com and Tw
 
 The main tournament at Grand Prix Warsaw is open to **Magic** players of all ages. 
 
-Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](http://www.wizards.com/dci/downloads/Consent_form_2013_Magic.pdf) (100k PDF) and will be available onsite. Minors must have a parent or guardian's signature on this form. Consent forms are usually collected during registration (contact the event organizer for details). 
+Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](https://media.ormos.uk/bb/f8/bbf8d7e0772b36b14455f73f841d83d5c3dbc5ff753ac8a30b428a0d6260a118.pdf) (100k PDF) and will be available onsite. Minors must have a parent or guardian's signature on this form. Consent forms are usually collected during registration (contact the event organizer for details). 
 
 **Tournament Format**  
 

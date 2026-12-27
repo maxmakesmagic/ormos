@@ -212,14 +212,14 @@ Until then, may you do some fun things with an [Ornithopter](https://web.archive
 
 * * *
 
-**"[Drive to Work #404—History of Standard](http://media.wizards.com/2017/podcasts/magic/drivetowork404_historyofstandard.mp3)"**
+**"[Drive to Work #404—History of Standard](https://media.ormos.uk/2f/79/2f796d8741b15ecbc8831a7fa3020fb980b9481d09ebd9c0ec69b403b076efd4.m4a)"**
 
 In this podcast, I look back to the early days of *Magic* and talk about how the Standard format came to be.
 
-**"[Drive to Work #405—Evaluation](http://media.wizards.com/2017/podcasts/magic/drivetowork405_evaluation.mp3)"**
+**"[Drive to Work #405—Evaluation](https://media.ormos.uk/f3/d6/f3d6794f6990d6e57d4c2dff9c93a35973fffe5398937fe7d32f9ca6f2a1dfc6.m4a)"**
 
 Part of the iterative process is using feedback to improve upon your design. This podcast talks about how to best evaluate what you've done and use feedback to make your design better.
 
-*   [**Episode 403**](http://media.wizards.com/2017/podcasts/magic/drivetowork403_colorpiealliances.mp3) Color Pie Alliances (24.3 MB)
-*   [**Episode 402**](http://media.wizards.com/2017/podcasts/magic/drivetowork402_colorpieconflicts.mp3) Color Pie Conflicts (28.3 MB)
-*   [**Episode 401**](http://media.wizards.com/2017/podcasts/magic/drivetowork401_anaverageday.mp3) An Average Day (30.2 MB)
+*   [**Episode 403**](https://media.ormos.uk/16/36/1636c753d406dc3f049fa7f8e0ad89579643095d1495a2008bc2426b490bf3d3.m4a) Color Pie Alliances (24.3 MB)
+*   [**Episode 402**](https://media.ormos.uk/06/3b/063b901791df32e9d2dea8570274b6324998f28463f8215d891f609a4eb00ded.m4a) Color Pie Conflicts (28.3 MB)
+*   [**Episode 401**](https://media.ormos.uk/f3/c8/f3c83058ddc7a06657b0abf3c5dfd22eb7e6e1d784393bd4123d2e2299890486.m4a) An Average Day (30.2 MB)

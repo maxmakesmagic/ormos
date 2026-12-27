@@ -56,7 +56,7 @@ Today we released yet another in a long line of [banned and restricted announcem
 
 The first list might have been, well, a little soft in some of those areas.
 
-The first list was actually published on USENET way back in the day (think of it as a precursor to Internet message boards, forums, or even reddit). You can actually see the full text of it still, [right here](https://web.archive.org/web/20140922000000/http://archive.wizards.com/dci/downloads/firstdcifloorrules.txt), preserved for posterity's sake.
+The first list was actually published on USENET way back in the day (think of it as a precursor to Internet message boards, forums, or even reddit). You can actually see the full text of it still, [right here](https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt), preserved for posterity's sake.
 
 Just for fun, let's look at what that first restricted list looked like:
 

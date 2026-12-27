@@ -172,7 +172,7 @@ Until then, may you figure out which guild in *Ravnica Allegiance* is your favor
 
 This podcast is part of my guild series where I walk through the history of each guild through all three visits to Ravnica. In this podcast, I talk all about the red-white guild, the Boros Legion.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork599_boros_i1LotYu3.mp3)
+[Download MP3 Format](https://media.ormos.uk/f7/30/f730a42c157aa86fb51620e4e74115a90ae6eb620754b3847c0d5531c26868f9.mp3)
 
   
 
@@ -186,8 +186,8 @@ This podcast is part of my guild series where I walk through the history of each
 
 Gaming conventions have played a big role in *Magic*'s history. In this podcast, I talk about many of the key ones that have intersected with *Magic*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork600_conventions_kmLyuR45.mp3)
+[Download MP3 Format](https://media.ormos.uk/13/ee/13eeaab40054561d03bc139ee7e727cbca3e5b384961bc0b4f361f19f84cc641.mp3)
 
-*   [**Episode 598**](https://media.wizards.com/2018/podcasts/magic/drivetowork598_golgari_84YywC89.mp3) Golgari
-*   [**Episode 597**](https://media.wizards.com/2018/podcasts/magic/drivetowork597_collecting_kq9Dtn11.mp3) Collecting
-*   [**Episode 596**](https://media.wizards.com/2018/podcasts/magic/drivetowork596_izzet_bCyqQ23m.mp3) Izzet
+*   [**Episode 598**](https://media.ormos.uk/91/7e/917ee95132ea79ebd4bea42799addec6bbf5ae5360379fa4f4e8927f0cf7c326.mp3) Golgari
+*   [**Episode 597**](https://media.ormos.uk/c8/ac/c8acf394dd2fa3d06f78df216fa4298a600a412c9d59e33df3aa42f27d37ba9d.mp3) Collecting
+*   [**Episode 596**](https://media.ormos.uk/96/b4/96b44c140479faae28a8964076bad570d4c3aa7680acaff2f7a9f1bf02ce5a3e.mp3) Izzet

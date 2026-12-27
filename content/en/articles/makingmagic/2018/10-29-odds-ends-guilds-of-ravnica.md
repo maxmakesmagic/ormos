@@ -231,7 +231,7 @@ Until then, may my answers help you enjoy *Guilds of Ravnica* even more.
 
 This is another in my series "Lessons Learned," where I examine sets I led or co-led and talk about what I learned from doing the design. In this podcast, I talk about the design of *Ixalan*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork583_lessonslearned_ixalan.mp3)
+[Download MP3 Format](https://media.ormos.uk/24/bb/24bb398d6faadd7100a6843594b384e3e9bb6977a3038d6aa6fa1f01e229ac46.mp3)
 
   
 
@@ -245,8 +245,8 @@ This is another in my series "Lessons Learned," where I examine sets I led or co
 
 Inspired by a video about the people who playtested *Magic* before it came out, I go into greater detail about the various playtesters.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork584_alphaplaytesters.mp3)
+[Download MP3 Format](https://media.ormos.uk/3d/50/3d508cbaebe4ede6bdf6bdf7576cf4eaf6337185253df3a7e6fa476d3a805a42.mp3)
 
-*   [**Episode 582**](https://media.wizards.com/2018/podcasts/magic/drivetowork582_creaturetypes_o1iJtpO3.mp3) Creature Types
-*   [**Episode 581**](https://media.wizards.com/2018/podcasts/magic/drivetowork581_narrativeequity_tXy0072i.mp3) Narrative Equity
-*   [**Episode 580**](https://media.wizards.com/2018/podcasts/magic/drivetowork580_busyrnd_8iOp99et.mp3) Busy R&D
+*   [**Episode 582**](https://media.ormos.uk/70/78/7078e9dec1fae9b062e53b4906beffcdbd39360bc296196c1fb5f0d20a570059.mp3) Creature Types
+*   [**Episode 581**](https://media.ormos.uk/7b/51/7b51b057a8bfb520bc955b2d4faa992d1fa8674d22397158ecdefc3d29af92bc.mp3) Narrative Equity
+*   [**Episode 580**](https://media.ormos.uk/90/f0/90f0c4e61f1799045309c30938abaa342ae04585e2477aad256d9eb6f6a21fad.mp3) Busy R&D

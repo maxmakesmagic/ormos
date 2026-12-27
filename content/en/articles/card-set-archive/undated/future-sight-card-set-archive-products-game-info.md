@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ (Word document)](https://web.archive.org/web/20160718094827/https://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+[FAQ (Word document)](https://media.ormos.uk/0e/74/0e74644549e94313a43e51a0149fc41c2c882e83ef84382f9a7a0987c1b97ab0.doc)
 
 **Game Design:** Mark Rosewater (lead), Matt Cavotta, Mark L. Gottlieb, Devin Low, Ryan Miller, and Zvi Mowshowitz
 
@@ -97,6 +97,6 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/6a/19/6a19aa6250553430f245491cb4444cffe667718f4b4b15eb5d580a3233a86975.png)FAQ (Word document)](https://web.archive.org/web/20160718094827/http://archive.wizards.com/dci/downloads/MTGFUT%20FAQ%20032507.doc)
+[![](https://i.ormos.uk/6a/19/6a19aa6250553430f245491cb4444cffe667718f4b4b15eb5d580a3233a86975.png)FAQ (Word document)](https://media.ormos.uk/0e/74/0e74644549e94313a43e51a0149fc41c2c882e83ef84382f9a7a0987c1b97ab0.doc)
 
 </div>

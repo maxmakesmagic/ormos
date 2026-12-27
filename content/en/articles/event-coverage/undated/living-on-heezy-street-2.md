@@ -68,7 +68,7 @@ A fabulous location, a massive Pro Tour, a dramatic Top 8 - with perhaps the gre
 *   [Top 8 Pregame coverage](https://web.archive.org/web/20220820000433/http://webcast.wizards.com/torrents/hon06_pregame.wmv.torrent) (BitTorrent)
 *   [Semifinals Highlight: Top Deck of the Century](https://media.ormos.uk/6e/d6/6ed67d84a42a58137e8ed3866fa9af8a6fa04db8d05b3ee717d20c2b16c836c8.mp4) (16 MB zip)  
 
-*   **Daily Wrap-ups:** [Day Three (7 MB zip)](https://media.ormos.uk/46/7b/467b6570eda032d540739d098bfe31aa992bb31ec7135c4cae6cbbcb4bddb40a.mp4) | [Day Two (19 MB zip)](https://media.ormos.uk/1b/5f/1b5f671b8a6a6547c6512e26fe32cc3f7de24a333eef95c2f5107530fe4f927e.mp4) | [Day One (14 MB zip)](http://webcast.wizards.com/06honolulu/friday/honolulu_day1_wrap.mp4.zip)  
+*   **Daily Wrap-ups:** [Day Three (7 MB zip)](https://media.ormos.uk/46/7b/467b6570eda032d540739d098bfe31aa992bb31ec7135c4cae6cbbcb4bddb40a.mp4) | [Day Two (19 MB zip)](https://media.ormos.uk/1b/5f/1b5f671b8a6a6547c6512e26fe32cc3f7de24a333eef95c2f5107530fe4f927e.mp4) | [Day One (14 MB zip)](https://media.ormos.uk/12/46/1246af112d20e597b3ee6202f3a5a93b7ac307c4f621148db1ce8fbf569e56fe.mp4)  
 
 *   [Living the Life at the Magic House](https://media.ormos.uk/08/10/0810bf890a983b11c56536ba6dc1bbd458005bb43d83912fe530e657b2f8177c.mp4) (9 MB zip)
 *   [The Curse of Craig Jones is Over!](https://media.ormos.uk/9e/8d/9e8d15f5f75a8dd5dc24677f78054e589481090a11c185453debfc2aeadb728d.mp4) (5.1 MB zip)

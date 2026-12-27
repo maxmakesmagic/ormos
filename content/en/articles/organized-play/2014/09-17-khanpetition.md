@@ -69,7 +69,7 @@ If you're looking to read up on this weekend's festivities, or if this is your f
 
 "[Prerelease Prep for *Khans of Tarkir*](/en/articles/limitedinformation/2014/09-17-prerelease-prep-for-khans-of-tarkir)"—In today's Limited Information, Marshall Sutcliffe talks about how to make your Prerelease experience better and dives into a couple of the major themes to look for from the set: mana fixing and morph. 
 
-"[*Khans of Tarkir* Release Notes](https://web.archive.org/web/20140917000000/http://wpn.wizards.com/sites/wpn/files/attachements/en_mtgktk_faq_20140801.docx)"—Download the Release Notes directly as a Word document and read up on all the intricacies of the *Khans of Tarkir* mechanics and cards. 
+"[*Khans of Tarkir* Release Notes](https://media.ormos.uk/b1/a9/b1a9aca06dc1dc42e332a071cb79dbe99fdba14db42dd6481536ec4f66630a77.docx)"—Download the Release Notes directly as a Word document and read up on all the intricacies of the *Khans of Tarkir* mechanics and cards. 
 
 [Community Cup online *Khans of Tarkir* Prerelease](https://www.youtube.com/watch?v=w5T_vJoTsCo&feature=youtu.be&list=PL3rP64NRtmbgvYGjvQCUyd6tfelpPTrgT&safe=active)—Watch as the Community Cup team members get an early shot at playing with *Khans of Tarkir*. 
 

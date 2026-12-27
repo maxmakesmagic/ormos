@@ -624,10 +624,10 @@ One of the jobs of design is to make things that match what the audience expects
 
 Before design begins, there is a whole team that works to help the design team. This is known as Exploratory Design, and today I explain how it came to be and what it does.
 
-*   [**Episode 175**](http://media.wizards.com/2014/podcasts/magic/drivetowork175_exploratorydesign.mp3) : Exploratory Design (19.5 MB)
-*   [**Episode 174**](http://media.wizards.com/2014/podcasts/magic/drivetowork174_meetingexpectations.mp3) : Meeting Expectations (15.0 MB)
-*   [**Episode 173**](http://media.wizards.com/2014/podcasts/magic/drivetowork173_whiteblue.mp3) : White-Blue (14.2 MB)
-*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3)
-*   [**Episode 171**](http://media.wizards.com/2014/podcasts/magic/drivetowork171_lessonslearnedpart5.mp3) : Lessons Learned, Part 5 (13.1 MB)  
+*   [**Episode 175**](https://media.ormos.uk/aa/d4/aad4c6cdb5f5e4bbdf81ba1852d97f3ee0c6be62b34e078a1ee0627f25b78528.mp3) : Exploratory Design (19.5 MB)
+*   [**Episode 174**](https://media.ormos.uk/b7/71/b7712ceebeabe53595a997c8d608f3566f9f558033c6e5e3ad57aeb03c1b66a4.mp3) : Meeting Expectations (15.0 MB)
+*   [**Episode 173**](https://media.ormos.uk/da/72/da72f139721a0fb16c67aaa0015626f3ca8e88a96e6578ccf358446d3f7cfffe.mp3) : White-Blue (14.2 MB)
+*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.ormos.uk/7a/8a/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd.mp3?download=1)
+*   [**Episode 171**](https://media.ormos.uk/a4/6b/a46b6e3d65f61f9dc427ca5fdddcca7e0b2397ce40d57a6afabb8350ef325d2d.mp3) : Lessons Learned, Part 5 (13.1 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

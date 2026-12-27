@@ -43,21 +43,21 @@ They gave him a partner to train, who promptly got himself killed. And the more 
 
 Something dark is moving within the guilds of Ravnica.
 
-**Read a [sample chapter](https://web.archive.org/web/20060516024951/http://www.wizards.com/books/downloads/products_magicnovel_969887400.zip).**
+**Read a [sample chapter](https://media.ormos.uk/64/8f/648ffbc2221549009c86ec169b05733f438aa7d3d8ddda0bcf04e10d47f9dedb.zip).**
 
 ## Cardlists & FAQs
 
 ### Cardlists
 
 - [Sortable Spoiler](/sets/ravnica-city-of-guilds/spoiler)
-- [Spoiler List (txt)](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/generic/cardlists/ravnica_spoiler_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/generic/cardlists/ravnica_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/02/63/0263accb737e90342456600530f0b985a376c48c3d3efaf6cf92128dc8b10d28.txt)
+- [Checklist (txt)](https://media.ormos.uk/5c/5a/5c5a0aeb5d088ee00aea387fd7c77cb29bbf05ca8aab5fda29b800f2106c593f.txt)
 
 ### FAQs
 
 - Download FAQ:\
-[EN](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_EN.doc) | [CS](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_CS.rtf) | [DE](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_DE.doc) | [FR](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_FR.doc) |\
-[IT](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_IT.doc) | [JP](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_JP.doc) | [PT](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_PT.doc) | [ES](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_SP.doc) | [RU](https://web.archive.org/web/20060516024951/http://www.wizards.com/dci/downloads/RAVFAQ083005_RU.rtf)
+[EN](https://media.ormos.uk/a8/62/a86243fb012bef45424ff4f55d551c74a9e904dcf66e847382e0773795691250.doc) | [CS](https://media.ormos.uk/83/17/831754be3949c78a4102b6132c2dc40addfb656566e3a65086428e1720c89dc3.rtf) | [DE](https://media.ormos.uk/f0/2f/f02f992e0b0614f1ed8d20219803158a001c4934e1babfba83a14341c207889c.doc) | [FR](https://media.ormos.uk/09/85/0985b01674922ad4099cd22e7236db81f7b58b233075ad3b54c9c59ab169c19d.doc) |\
+[IT](https://media.ormos.uk/44/4d/444d3649db50e24c064b25c48621c6523102e3f6a4d9b28734d2c383ea9e04cc.doc) | [JP](https://media.ormos.uk/f3/eb/f3ebcd6e7519bcafcb5e687f3ef5712ac691b53aac4b3823d704e3db3641d67a.doc) | [PT](https://media.ormos.uk/e3/ae/e3ae32a40e912db337a0afbc67c3d1e6eadf747dd5b3d927b2853370560b091f.doc) | [ES](https://media.ormos.uk/e7/24/e7249a9417b2a451cdebe4782d5d8882ac441aa270da55528d4b014dceef3945.doc) | [RU](https://media.ormos.uk/b7/1c/b71cdd11e7ec69d5670603948e67ea52b28255120098bd3fb34eea9946504ba6.rtf)
 
 ## Card Previews
 
@@ -112,30 +112,30 @@ Something dark is moving within the guilds of Ravnica.
 
 ![Ravnica: City of Guilds wallpaper](https://i.ormos.uk/03/6b/036ba48bec1d8c85e1775e5fcdd5535d3010f0da02527c512f38603a82bd6a4a.jpg)
 
-[1280x960](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_CrownofConvergence_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_CrownofConvergence_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_CrownofConvergence_800x600.jpg)
+[1280x960](https://i.ormos.uk/19/ca/19ca6e7727120ac79bb6122083064756800040d8b1b3c2f2d520ee51f0519978.jpg)\
+[1024x768](https://i.ormos.uk/a5/b3/a5b3accc91b41696f2ecf75a128b38b5323a61c988e25f9dd873d24a1bd1a4e0.jpg)\
+[800x600](https://i.ormos.uk/fb/97/fb974f92d743cf0904e6800c8c4965073602216d87f6566605b2776223ab411f.jpg)
 
 ![Ravnica: City of Guilds wallpaper](https://i.ormos.uk/79/ed/79ed1c9bafdf0a139a597e1be6b41648771bfc6ed2988f0e9d09461114749722.jpg)
 
-[1280x960](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AgrusKos_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AgrusKos_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_AgrusKos_800x600.jpg)
+[1280x960](https://i.ormos.uk/c5/d7/c5d7830f1a5d5a5b3077270e052ddd775a7a6bd6d11e18df9870cb83417605cb.jpg)\
+[1024x768](https://i.ormos.uk/e2/4f/e24f5a81cd62065a2ca39b75834c0521d661372b37a892c5f758a7c621c89d28.jpg)\
+[800x600](https://i.ormos.uk/e9/09/e909596454ae3e9ad830d791f0b013e05c8ceabb7be8dc8e09a687501ca17040.jpg)
 
 ![Ravnica: City of Guilds wallpaper](https://i.ormos.uk/f3/0f/f30f0553eeb3158c14a50b410443041ea1760ea24742554b2f7cdc9eac9d40ab.jpg)
 
-[1280x960](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_RavnicaForest_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_RavnicaForest_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_RavnicaForest_800x600.jpg)
+[1280x960](https://i.ormos.uk/82/79/8279b395a3b2750285667e127953c05181844ff79f26e103077a7c2982de9bc9.jpg)\
+[1024x768](https://i.ormos.uk/a3/ec/a3ec481176394cbbd81e55b3913fcf579cfffcca5b1479e3a2b66bbddea92726.jpg)\
+[800x600](https://i.ormos.uk/22/41/2241db49d5e9bc33d0fdb767e9d08492a9039d588bb0426ce254610d0658307c.jpg)
 
 ![Ravnica: City of Guilds wallpaper](https://i.ormos.uk/b9/bb/b9bb3c485ca17cc909896155fa40069d632e8e7f5f99ae57b031960afdf3a9a7.jpg)
 
-[1280x960](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TellingTime_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TellingTime_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_TellingTime_800x600.jpg)
+[1280x960](https://i.ormos.uk/6d/10/6d107038070134db02c00c19dfcf4cfabc99f60f8796d818b7ac748606c8c52d.jpg)\
+[1024x768](https://i.ormos.uk/0b/91/0b91ae3dc0eb8f18421760a6e5beb034428ba1287b395acff2f6f26401dbd8af.jpg)\
+[800x600](https://i.ormos.uk/1d/8b/1d8bf61c92f7ce73a58f985ac0bd32ed9dbdf78b6a632716e81b28839fc4f559.jpg)
 
 ![Ravnica: City of Guilds wallpaper](https://i.ormos.uk/91/7d/917de47856570f82f5ea1a9e4148b2933eedee0597aaf9c83180c02212cd1a89.jpg)
 
-[1280x960](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HuntedLammasu_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HuntedLammasu_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20060516024951/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_HuntedLammasu_800x600.jpg)
+[1280x960](https://i.ormos.uk/14/e1/14e1bca6f5556080a7f2fa01e581353d3795b94c48614cba071cdf4b2883b617.jpg)\
+[1024x768](https://i.ormos.uk/ca/18/ca1893f3e7ac8017ba0af20ec6cd874b31b3b12c330b0f11e3c41a9c4dd61cfb.jpg)\
+[800x600](https://i.ormos.uk/27/68/2768f541942ada9c280de37c0f20654df5643ed058c26c9aa3e56dc67b7a170b.jpg)

@@ -39,6 +39,6 @@ Available only on **Magic Online**, *Masters Edition* features 195 cards with ra
 
 ## Set Information
 
-- [Masters Edition FAQ](https://web.archive.org/web/20071016101840/http://www.wizards.com/dci/downloads/MOLMED%20FAQ%20083107.doc)
+- [Masters Edition FAQ](https://media.ormos.uk/de/ad/deada6effbe4e41df550fb638b6903e4b13fca0d2941298692a6960a11ef5a11.doc)
 - [Masters Edition Spoiler List](https://ww2.wizards.com/gatherer/index.aspx?term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Masters%20Edition&output=Spoiler)
 - [Masters Edition Checklist](https://ww2.wizards.com/gatherer/index.aspx?term=&Field_Name=on&Field_Rules=on&Field_Type=on&setfilter=Masters%20Edition&output=Text%20Checklist)

@@ -518,7 +518,7 @@ Until then, may we visit the world you're most excited to see.
 
 In this podcast, I talk about the vision design of *Guilds of Ravnica*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork591_guildsofravnica_u10qxALu.mp3)
+[Download MP3 Format](https://media.ormos.uk/2c/a2/2ca21dc1410c058e69a36af4ab4021ab7857835cd574ef96e23d75094d81425f.mp3)
 
   
 
@@ -532,8 +532,8 @@ In this podcast, I talk about the vision design of *Guilds of Ravnica*.
 
 In this podcast, I talk about a group of people who do a lot of work on *Magic*, but not the part I normally talk about. This is the people to whom R&D hand off their work.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork592_CAPS_W3rDy2oO.mp3)
+[Download MP3 Format](https://media.ormos.uk/66/cc/66ccc24d904f8a6f3242ac15d31e7cf558a7fd865b7c2f4bb5647aa14ab3d52d.mp3)
 
-*   [**Episode 590**](https://media.wizards.com/2018/podcasts/magic/drivetowork590_lettinggo_6YuSlo0.mp3) Letting Go
-*   [**Episode 589**](https://media.wizards.com/2018/podcasts/magic/drivetowork589_chicago_01yt95Ba.mp3) Chicago
-*   [**Episode 588**](https://media.wizards.com/2018/podcasts/magic/drivetowork588_college_IJkl214a.mp3) *Alpha* Playtesters
+*   [**Episode 590**](https://media.ormos.uk/97/7d/977d0c69da40587781843857ba58a9d923fba128aab2954a4226e894db9aaf2c.mp3) Letting Go
+*   [**Episode 589**](https://media.ormos.uk/5a/cd/5acdcc85c4a425c91f810f75a1159d7b0ed4cf964009d063b0e598303b34492d.mp3) Chicago
+*   [**Episode 588**](https://media.ormos.uk/20/0b/200bcca443361bf1678ed89a9990403b112c83933f5e37d4231af02f0e570f5c.mp3) *Alpha* Playtesters

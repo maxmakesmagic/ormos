@@ -346,7 +346,7 @@ Prison decks have taken many different forms over the years. One of my favorite 
   
  
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020506000000/http://www.wizards.com/magic/decks/20020506_prison_reform.dec) 
+[Download **Magic** Online .dec file](https://media.ormos.uk/5c/2d/5c2dde61a8c72c42823f4ff5c354a8f3f596f707e68b313fac5b9be639f35ec9.dec) 
 
 The way this deck works is it gets out Howling Mines, draws lots of cards, and eventually recurs Orim's Chant every turn via Holistic Wisdom and the twenty-odd other instants. It is always interesting to watch the decision-making process of a control player when you cast Howling Mine against them. Despite wanting the extra cards, they realize that you wouldn’t be playing with the card unless your deck revolved around it -- which this deck does. I don’t think you can win unless you resolve a Mine or two.
 

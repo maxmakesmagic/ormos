@@ -82,7 +82,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 **Official Three-Letter Code:** WWK  
 **Twitter Hashtag:** #MTGWWK
 
-[FAQ](https://web.archive.org/web/20160718095412/https://archive.wizards.com/dci/downloads/EN_MTGWWKFAQ_20100114.rtf)
+[FAQ](https://media.ormos.uk/e6/a7/e6a72ac5eb659caeea4b0157cc7c1f3cb2c4deaece6e41f245db16611d128498.rtf)
 
 **Initial Concept and Game Design:** Kenneth Nagle (lead), Kelly Digges, Mark Globus, Matt Place, and Mark Rosewater
 
@@ -116,6 +116,6 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/bd/39/bd39bc57a32e6fb82e5f21c9d7be01ab44d6f4b7e460ef4b41cd51bd050e6b7c.png)FAQ](https://web.archive.org/web/20160718095412/http://archive.wizards.com/dci/downloads/EN_MTGWWKFAQ_20100114.rtf)
+[![](https://i.ormos.uk/bd/39/bd39bc57a32e6fb82e5f21c9d7be01ab44d6f4b7e460ef4b41cd51bd050e6b7c.png)FAQ](https://media.ormos.uk/e6/a7/e6a72ac5eb659caeea4b0157cc7c1f3cb2c4deaece6e41f245db16611d128498.rtf)
 
 </div>

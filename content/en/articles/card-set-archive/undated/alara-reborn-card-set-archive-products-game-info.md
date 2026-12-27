@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719044820/https://archive.wizards.com/dci/downloads/EN_MTGARB_FAQ.rtf)
+[FAQ](https://media.ormos.uk/cc/60/cc606343c2c3ced0149791c7991d05fd78e71206a174481ecf8a29d300cc9a41.rtf)
 
 **Initial Concept and Game Design:** Aaron Forsythe (lead), Mark L. Gottlieb, Alexis Janson, and Brian Tinsman
 
@@ -105,6 +105,6 @@ Alara’s five shards are one again, igniting new magics and mayhem. It’s all 
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/0b/18/0b185e224faa225e9e9d0e615bb8cce4d3b7508d34edef0815f4666483c2c47e.png)FAQ](https://web.archive.org/web/20160719044820/http://archive.wizards.com/dci/downloads/EN_MTGCON%20FAQ%20121608.doc)
+[![](https://i.ormos.uk/0b/18/0b185e224faa225e9e9d0e615bb8cce4d3b7508d34edef0815f4666483c2c47e.png)FAQ](https://media.ormos.uk/70/e7/70e7a919d57d0dde0b108f6a6ddc9d8366f77361953eb8a88df14123531d3df5.doc)
 
 </div>

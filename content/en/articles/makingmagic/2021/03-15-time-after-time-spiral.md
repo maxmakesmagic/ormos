@@ -206,7 +206,7 @@ Until then, may you have a good time with *Time Spiral Remastered*.
 
 This is another of my trivia podcasts where you try to guess the card I'm talking about before I reveal it. The topic? The longest names in *Magic*. (This is a companion to my shortest names trivia podcast last week.)
 
-[Listen and read the transcript](/podcasts/72bcf88f6dddce37867de6b7827c3ea3f5780fcac32069adfd6dc0aaf4747c80) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork815_trivialongestnames_Dseu3DsD.mp3)
+[Listen and read the transcript](/podcasts/72bcf88f6dddce37867de6b7827c3ea3f5780fcac32069adfd6dc0aaf4747c80) · [Download MP3 Format](https://media.ormos.uk/72/bc/72bcf88f6dddce37867de6b7827c3ea3f5780fcac32069adfd6dc0aaf4747c80.mp3?download=1)
 
   
 
@@ -218,8 +218,8 @@ This is another of my trivia podcasts where you try to guess the card I'm talkin
 
 I was the lead designer for original *Innistrad*, and Erik was the lead developer. I have Erik on my podcast to talk about the making of the set.
 
-[Listen and read the transcript](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3)
+[Listen and read the transcript](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) · [Download MP3 Format](https://media.ormos.uk/14/06/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd.mp3?download=1)
 
-*   [**Episode 814**](/podcasts/f9a33015549d6e1a52250c1a86d64c79f6a5b393cef1d05bf84b290027515f2c) Trivia – Shortest Names · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork814_triviashortestnames_us32AsdD.mp3)
-*   [**Episode 813**](/podcasts/ab65256bb7b2d28a4e385ea10f09875fe98bdae80a0000e84f241dd9601d2fce) TSP with Aaron Forsythe · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork813_tspwithaaron_u37AswaS.mp3)
-*   [**Episode 812**](/podcasts/9da9f0692b069709ed3e0764b53af9cb03948ca4cc623219af859bfc4d266d87) Timeshifted Sheets · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork812_timeshiftedsheets_TsSUsDp3.mp3)
+*   [**Episode 814**](/podcasts/f9a33015549d6e1a52250c1a86d64c79f6a5b393cef1d05bf84b290027515f2c) Trivia – Shortest Names · [MP3](https://media.ormos.uk/f9/a3/f9a33015549d6e1a52250c1a86d64c79f6a5b393cef1d05bf84b290027515f2c.mp3?download=1)
+*   [**Episode 813**](/podcasts/ab65256bb7b2d28a4e385ea10f09875fe98bdae80a0000e84f241dd9601d2fce) TSP with Aaron Forsythe · [MP3](https://media.ormos.uk/ab/65/ab65256bb7b2d28a4e385ea10f09875fe98bdae80a0000e84f241dd9601d2fce.mp3?download=1)
+*   [**Episode 812**](/podcasts/9da9f0692b069709ed3e0764b53af9cb03948ca4cc623219af859bfc4d266d87) Timeshifted Sheets · [MP3](https://media.ormos.uk/9d/a9/9da9f0692b069709ed3e0764b53af9cb03948ca4cc623219af859bfc4d266d87.mp3?download=1)

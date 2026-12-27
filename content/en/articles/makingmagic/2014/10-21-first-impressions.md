@@ -264,11 +264,11 @@ One of the most common questions I get is "What's the difference between design 
 
 This podcast is part four in a six-part series on the design of *Onslaught*.
 
-*   [**Episode 167**](http://media.wizards.com/2014/podcasts/magic/drivetowork167_onslaughtpart4.mp3) : *Onslaught, Part 4* (13.0 MB)
-*   [**Episode 166**](http://media.wizards.com/2014/podcasts/magic/drivetowork166_designanddevelopment.mp3) : *Design and Development* (13.3 MB)
-*   [**Episode 165**](http://media.wizards.com/2014/podcasts/magic/drivetowork165_onslaughtpart3.mp3) : *Onslaught, Part 3* (13.2 MB)
-*   [**Episode 164**](http://media.wizards.com/2014/podcasts/magic/drivetowork164_onslaughtpart2.mp3) : *Onslaught, Part 2* (14 MB)
-*   [**Episode 163**](http://media.wizards.com/2014/podcasts/magic/drivetowork163_onslaughtpart1.mp3) : *Onslaught, Part 1* (13.3 MB)  
+*   [**Episode 167**](https://media.ormos.uk/b4/f1/b4f1c9689eae8125ae982641df277cf57655f0deafe6b5d0500ffb84df82e1b4.mp3) : *Onslaught, Part 4* (13.0 MB)
+*   [**Episode 166**](https://media.ormos.uk/31/f3/31f38f3b914655340164325ef5dd5d2dbe80d03f29f498cfed43ecd3856ee97d.mp3) : *Design and Development* (13.3 MB)
+*   [**Episode 165**](https://media.ormos.uk/cd/2e/cd2ee1ef9ac43bb5de1931e3b862469478c0eada6f6d10e9b8a0e92fa1aa3cd8.mp3) : *Onslaught, Part 3* (13.2 MB)
+*   [**Episode 164**](https://media.ormos.uk/07/a1/07a1de759062cf36db7479dcbc6f718a41addd888940d327058c718c41da7c3c.mp3) : *Onslaught, Part 2* (14 MB)
+*   [**Episode 163**](https://media.ormos.uk/fc/42/fc42f483a9e5683bb5c61b32a6a8ef15d698fdaba80b1dfd7d2cdf90cf7c6af6.mp3) : *Onslaught, Part 1* (13.3 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)
 

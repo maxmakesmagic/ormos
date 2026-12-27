@@ -78,4 +78,4 @@ Also, since people requested it, our good friend and community member Cary Thoma
 
 This week, Blake and Alison talk about the most temperamental tribe in *Commander (2017 Edition)*—Cats!
 
-[Listen and read the transcript](/podcasts/fad878892530346db7ee784c4a1a52b6e1a675295339376afbe66810c17e9aa9) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170823_cats.mp3)
+[Listen and read the transcript](/podcasts/fad878892530346db7ee784c4a1a52b6e1a675295339376afbe66810c17e9aa9) · [Download MP3 Format](https://media.ormos.uk/fa/d8/fad878892530346db7ee784c4a1a52b6e1a675295339376afbe66810c17e9aa9.mp3?download=2)

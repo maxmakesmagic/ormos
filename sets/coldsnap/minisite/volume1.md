@@ -16,7 +16,7 @@ aliases:
 - http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/coldsnaplore/volume1
 - http://archive.wizards.com/Magic/TCG/Article.aspx?x=magic/coldsnaplore/volume1
 ---
-[Download the original volume (ZIP)](https://web.archive.org/web/20141018053619id_/http://www.wizards.com/magic/images/mtgcom/products/coldsnap/IceAge_V1.zip)
+[Download the original volume (ZIP)](https://media.ormos.uk/25/73/25738b42f9baebf986c1accbe7988e8c10682ea224f709cb9f1a194e954fcba2.zip)
 
 ![Ice Age, volume 1, page 1](https://i.ormos.uk/2f/4b/2f4b9a3158e9528bf9030326d5ab3d8b2e09b0446e5a359e04f954ea167bf522.webp)
 

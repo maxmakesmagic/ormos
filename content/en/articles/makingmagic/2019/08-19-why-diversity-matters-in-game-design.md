@@ -172,7 +172,7 @@ Until then, may you find ways to add diversity to your own projects.
 
 This is part four of a four-part series on card-by-card design stories from *Modern Horizons*.
 
-[Listen and read the transcript](/podcasts/f8414ac5b8cf66722a647f60d2771c729389db359ebb0b1113e45e5fefec6a89) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork663_modernhorizonscardspart4_H1YuTt78.mp3)
+[Listen and read the transcript](/podcasts/f8414ac5b8cf66722a647f60d2771c729389db359ebb0b1113e45e5fefec6a89) · [Download MP3 Format](https://media.ormos.uk/f8/41/f8414ac5b8cf66722a647f60d2771c729389db359ebb0b1113e45e5fefec6a89.mp3?download=1)
 
   
 
@@ -184,8 +184,8 @@ This is part four of a four-part series on card-by-card design stories from *Mod
 
 In this podcast, I talk about the history of *Magic*'s oldest alternate-win condition.
 
-[Listen and read the transcript](/podcasts/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork664_milling_hGd32YuA.mp3)
+[Listen and read the transcript](/podcasts/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e) · [Download MP3 Format](https://media.ormos.uk/f3/36/f336e1f276d0194704215fd8a9e16bb2d02c40980c45347f1966fb1c6bd78d7e.mp3?download=1)
 
-*   [**Episode 662**](/podcasts/0d257b0c95f53cc5ec8dfb14c83df2defdeb60bf0c6a778ae9aee571df81b55c) *Modern Horizons* Cards, Part 3 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork662_modernhorizonscardspart3_kJd0wU13.mp3)
-*   [**Episode 661**](/podcasts/0fd9daa83fba3ea0950c54376b1c77a6908fb918ca9f2847be5ca8b55dc8b848) Power Level · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork661_powerlevel_H1Trs9Ui.mp3)
-*   [**Episode 660**](/podcasts/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5) *Modern Horizons* Cards, Part 2 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork660_modernhorizonscardspart2_fjUe88tI.mp3)
+*   [**Episode 662**](/podcasts/0d257b0c95f53cc5ec8dfb14c83df2defdeb60bf0c6a778ae9aee571df81b55c) *Modern Horizons* Cards, Part 3 · [MP3](https://media.ormos.uk/0d/25/0d257b0c95f53cc5ec8dfb14c83df2defdeb60bf0c6a778ae9aee571df81b55c.mp3?download=1)
+*   [**Episode 661**](/podcasts/0fd9daa83fba3ea0950c54376b1c77a6908fb918ca9f2847be5ca8b55dc8b848) Power Level · [MP3](https://media.ormos.uk/0f/d9/0fd9daa83fba3ea0950c54376b1c77a6908fb918ca9f2847be5ca8b55dc8b848.mp3?download=1)
+*   [**Episode 660**](/podcasts/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5) *Modern Horizons* Cards, Part 2 · [MP3](https://media.ormos.uk/fa/8f/fa8f4d0065a77ab3f9298299c3b21a5b2a9c29c1b059d35fd22de61ff071d4e5.mp3?download=1)

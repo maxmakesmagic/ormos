@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719050314/https://archive.wizards.com/dci/downloads/MTGMOR%20FAQ%2001152008.doc)
+[FAQ](https://media.ormos.uk/d7/a5/d7a51450a103aa89dd2d7c00a8e0668a4af8f3a441538ffbe89afe565d1b425f.doc)
 
 **Initial Concept and Game Design:** Paul Sottosanti (lead), Aaron Forsythe, Erik Lauer, and Mark Rosewater
 
@@ -105,6 +105,6 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/eb/26/eb262050c7cb29c24f07c0fc93778e0a959559ee94c580e320022d0680c36a50.png)FAQ](https://web.archive.org/web/20160719050314/http://archive.wizards.com/dci/downloads/MTGMOR%20FAQ%2001152008.doc)
+[![](https://i.ormos.uk/eb/26/eb262050c7cb29c24f07c0fc93778e0a959559ee94c580e320022d0680c36a50.png)FAQ](https://media.ormos.uk/d7/a5/d7a51450a103aa89dd2d7c00a8e0668a4af8f3a441538ffbe89afe565d1b425f.doc)
 
 </div>

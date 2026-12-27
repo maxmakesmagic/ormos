@@ -75,17 +75,17 @@ Download the first chapter of the new novel and read a history of **Magic** up t
 
 Spoiler List · Checklist · Other Languages
 
-[.TXT (54K)](https://web.archive.org/web/20030302202736/http://www.wizards.com/magic/generic/cardlists/ap_spoiler_en.txt) · [.TXT (11K)](https://web.archive.org/web/20030302202736/http://www.wizards.com/magic/generic/cardlists/ap_checklist_en.txt)
+[.TXT (54K)](https://media.ormos.uk/ae/8d/ae8d2ccd551572c671dee485558a84ec023d057e32c2ca2a4c9684149cc8f3c6.txt) · [.TXT (11K)](https://media.ormos.uk/7b/34/7b345bdff7352bacb499706d3199b50a593b39ce0b1af3bee5b10b94d2076c71.txt)
 
 Spoiler PDF
 
 (1.7 MB)
 
-[English](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_en.pdf)
+[English](https://media.ormos.uk/1d/c1/1dc144129d71831f37f5d93029a73e97da10120cd2108bcdccdc40e40fcca2cf.pdf)
 
-[SP](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_sp.pdf) | [PT](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_pt.pdf) | [IT](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_it.pdf)
+[SP](https://media.ormos.uk/2e/97/2e970baa34f585752d0d8c3a2f9690ef2038046dbcd8ab98f7ba9f095581bc3f.pdf) | [PT](https://media.ormos.uk/2d/a1/2da11cb5e26a3d38a2f97fc6e521c4f3bf5b6489090e5b5d964e64efe2e531e2.pdf) | [IT](https://media.ormos.uk/f8/d7/f8d7717c31d1352e158f1ff642ff8a056b2c2bac6d266b80594fb64666285970.pdf)
 
-[DE](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_de.pdf) | [FR](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_fr.pdf) | [JP (14 MB)](https://web.archive.org/web/20030302202736/http://shadow.wizards.com/magic/expert/apocalypse/ApocalypseSpoiler_jp.pdf)
+[DE](https://media.ormos.uk/38/b4/38b44241cf2d8029ab38303596f8258242f9803658fe087aa452a363cf6c4d3b.pdf) | [FR](https://media.ormos.uk/ea/d0/ead021f2b534b4f9f8d317dd82e5ffb561d8cfd52583ce99c6618361f5903aea.pdf) | [JP (14 MB)](https://media.ormos.uk/58/af/58afe9883544ab6e81cb525eac8d51d32628913af5cfafab3b024acc7e276a06.pdf)
 
 ## Famous Cards
 

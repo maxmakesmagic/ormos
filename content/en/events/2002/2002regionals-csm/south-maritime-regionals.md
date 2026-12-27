@@ -844,7 +844,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/68/c2/68c2eafa00928f1b168f870c847ae98e76d68c8209f07b6633013a795c8445f7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 2nd Place: Psychatog</h2>
@@ -901,7 +901,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/68/c2/68c2eafa00928f1b168f870c847ae98e76d68c8209f07b6633013a795c8445f7.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 3rd Place: B/R/G Beats</h2>
@@ -1018,7 +1018,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/2a/c3/2ac30d11afe362fc3a11b8901aca3dfc25162f57499150b873b9a524d54bea3a.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 5th Place: B/U/G Tempo</h2>
@@ -1076,7 +1076,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f3/ce/f3ce09296d32e09180b9efc078faebfccf3e331cbff1c5db4fc7d123994cf450.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 6th Place: R/U/G Opposition</h2>
@@ -1133,7 +1133,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ce/b9/ceb943df26cf9277df8c012861467796ec77f1e45c8d13ee2c603e4d4dcef7a9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 7th Place: G/W Beats</h2>
@@ -1189,7 +1189,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d9/05/d90560b3c5cacda44fa74bc7fa841a0b871ba5ed506077141555d0fe04eb1348.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 South Maritimes Regionals 8th Place: 4 Color Jumble</h2>
@@ -1250,4 +1250,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051208022009/http://www.wizards.com/magic/decks/2002regionals-canadasouthmaritimes8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/29/d3/29d3bbf5ea6e331b83b02f7a847774bcbd43dae5fce4f5a9fe5bc260252a24f4.dec)

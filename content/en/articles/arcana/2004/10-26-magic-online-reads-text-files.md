@@ -91,7 +91,7 @@ Well, now you can. ***Magic** Online* now understands text decklists.
 
 As usual, it doesn't matter whether you actually own all the cards in the deck -- it will just highlight those that you haven't collected yet. Try this: download the above deck by *right-clicking* this link and selecting "Save Target As...":
 
-[![Right-click and select](https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif)](https://web.archive.org/web/20041026000000/https://www.wizards.com/magic/decks/2004ChampsAlabama1.txt)  
+[![Right-click and select](https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif)](https://media.ormos.uk/d1/80/d18031e48de35fae8f0026b89e797f92e4ad5565a87bd95acdcfa10116dd6988.txt)  
 *Right-click and "Save Target As"*
 
 Save the file to your ***Magic** Online* decks folder (\\Program Files\\Wizards of the Coast\\Magic Online\\decks) and then fire up ***Magic** Online*. When you go to the Deck Editor tab and hit Load, you're now able to specify "Files of type" \*.txt. There's Radford's deck, smiling back at you.

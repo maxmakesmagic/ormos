@@ -246,8 +246,8 @@ This is part seven of a seven-part series on the design of *Khans of Tarkir*.
 
 This is another podcast in my series "20 Years in 20 Podcasts," where I go year-by-year explaining everything that happened during each year of *Magic*'s existence. I'm up to 2012.
 
-*   [**Episode 263**](http://media.wizards.com/2015/podcasts/magic/drivetowork263_2012.mp3) 2012 (14.4 MB)
-*   [**Episode 262**](http://media.wizards.com/2015/podcasts/magic/drivetowork262_khansoftarkirpart7.mp3) *Khans of Tarkir*, Part 7 (17.5 MB)
-*   [**Episode 261**](http://media.wizards.com/2015/podcasts/magic/drivetowork261_khansoftarkirpart6.mp3) *Khans of Tarkir*, Part 6 (17.3 MB)
-*   [**Episode 260**](http://media.wizards.com/2015/podcasts/magic/drivetowork260_10thingsfun.mp3) 10 Things Every Game Needs – Fun (21.1 MB)
-*   [**Episode 259**](http://media.wizards.com/2015/podcasts/magic/drivetowork259_khansoftarkirpart5.mp3) *Khans of Tarkir*, Part 5 (18.0 MB)
+*   [**Episode 263**](https://media.ormos.uk/0a/7e/0a7ef22c22480ccb6faad4912c77bef74c0ad54561baef9989f94f12e071e3a7.mp3) 2012 (14.4 MB)
+*   [**Episode 262**](https://media.ormos.uk/e0/9a/e09a31bdc3a97b616b5475ba814211e6a92aefdd8025858c90e346e76dc9da7f.mp3) *Khans of Tarkir*, Part 7 (17.5 MB)
+*   [**Episode 261**](https://media.ormos.uk/a3/e9/a3e9b8b925334856ec1b12989a1f4953d51e80ebb35960373e972a220e9fe6d2.mp3) *Khans of Tarkir*, Part 6 (17.3 MB)
+*   [**Episode 260**](https://media.ormos.uk/0d/ea/0deaa5d9330a328393118cac7ab8d1196260a5bdc254a22f75a7df00faa2f013.mp3) 10 Things Every Game Needs – Fun (21.1 MB)
+*   [**Episode 259**](https://media.ormos.uk/18/15/1815f216ee14fa86a192999f023360422c05618335ba7ace2342bfd39824a60d.mp3) *Khans of Tarkir*, Part 5 (18.0 MB)

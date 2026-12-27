@@ -61,9 +61,9 @@ Checklist
 
 Other Languages
 
-[.TXT](https://web.archive.org/web/20060106011058/http://www.wizards.com/magic/generic/cardlists/legends.txt) (84k)
+[.TXT](https://media.ormos.uk/46/4c/464cfc3d26537bff44bd370dd75ab76cc839183e53041bdbbcc4fec84e957f84.txt) (84k)
 
-[.TXT](https://web.archive.org/web/20060106011058/http://www.wizards.com/magic/generic/cardlists/legends_checklist.txt) (19k)
+[.TXT](https://media.ormos.uk/f0/0d/f00d8ccd7bdeb098f6caa64ec0126a5650db3503a80c6b25e17faa8640bb4629.txt) (19k)
 
 [IT](https://web.archive.org/web/20060106011058/http://www.wizards.com/magic/generic/cardlists/legends_italian.html)
 

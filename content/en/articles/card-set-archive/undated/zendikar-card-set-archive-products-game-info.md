@@ -82,7 +82,7 @@ Everything you need in one ready-made deck. Includes a 41-card preconstructed de
 **Official Three-Letter Code:** ZEN  
 **Twitter Hashtag:** #MTGZEN
 
-[FAQ](https://web.archive.org/web/20160716110736/https://archive.wizards.com/dci/downloads/EN_MTGZENFAQ20090924.rtf)
+[FAQ](https://media.ormos.uk/f4/0d/f40ded0ebd90599176c5bb5ca55e68258b6a4b961744e1e31e5d28fa11e7cc22.rtf)
 
 **Initial Concept and Game Design:** Mark Rosewater (lead), Doug Beyer, Graeme Hopkins, Kenneth Nagle, and Matt Place
 
@@ -132,6 +132,6 @@ This land of primal mana was lethal before its Eldrazi prisoners escaped. Now co
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/fd/94/fd94db2d9adf989b61cecd7562de7b013d9ede0b47373500ff7d7ae068b1d7eb.png)FAQ](https://web.archive.org/web/20160716110736/http://archive.wizards.com/dci/downloads/EN_MTGZENFAQ20090924.rtf)
+[![](https://i.ormos.uk/fd/94/fd94db2d9adf989b61cecd7562de7b013d9ede0b47373500ff7d7ae068b1d7eb.png)FAQ](https://media.ormos.uk/f4/0d/f40ded0ebd90599176c5bb5ca55e68258b6a4b961744e1e31e5d28fa11e7cc22.rtf)
 
 </div>

@@ -126,7 +126,7 @@ Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before the
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/c2/53/c2536ae2fbe973ae374f144aef269e0fd8c3bbfa822d8b5b449e5b31d435a182.png)FAQ](https://web.archive.org/web/20160623121353/http://media.wizards.com/images/magic/tcg/products/bng/EN_MTGBNG_FAQ.doc) [![](https://i.ormos.uk/56/be/56be29843a808c9357ad8884b4b3b80589d118186a4538ce49de7c15365e964a.png)MECHANICS](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)
+[![](https://i.ormos.uk/c2/53/c2536ae2fbe973ae374f144aef269e0fd8c3bbfa822d8b5b449e5b31d435a182.png)FAQ](https://media.ormos.uk/6d/9e/6d9e8604f5af7c96eea2612cb7d1655ffd6c1941f3c05590d85fe284580daa53.doc) [![](https://i.ormos.uk/56/be/56be29843a808c9357ad8884b4b3b80589d118186a4538ce49de7c15365e964a.png)MECHANICS](/en/articles/feature/2014/01-13-the-mechanics-of-born-of-the-gods)
 
 </div>
 

@@ -460,7 +460,7 @@ Taylor 2 - Chapin 0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051206134638/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -516,4 +516,4 @@ Taylor 2 - Chapin 0
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051206134638/http://www.wizards.com/magic/decks/gpmil02-chapin_pat.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/eb/ec/ebec00c992bf394d928dd5c005ff78bc317f4fa92df6a50995e9ffacf2b92e3e.dec)

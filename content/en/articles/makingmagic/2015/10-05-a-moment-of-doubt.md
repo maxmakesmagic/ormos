@@ -186,11 +186,11 @@ Until then, may you find your own path away from doubt.
 
 Finally, I've gotten to my tenth and final (and possibly most requested) two-color podcast. I talk about the colors green and blue, what they have in common and why they're enemies.
 
-*   [**Episode 267**](http://media.wizards.com/2015/podcasts/magic/drivetowork267_greenwhite.mp3) Green-Blue (15.3 MB)
-*   [**Episode 266**](http://media.wizards.com/2015/podcasts/magic/drivetowork266_returningtoworlds.mp3) Returning to Worlds (17.4 MB)
-*   [**Episode 265**](http://media.wizards.com/2015/podcasts/magic/drivetowork265_creativeprocesspart2.mp3) Creative Process, Part 2 (18.0 MB)
-*   [**Episode 264**](http://media.wizards.com/2015/podcasts/magic/drivetowork264_creativeprocesspart1.mp3) Creative Process, Part 1 (17.2 MB)
-*   [**Episode 263**](http://media.wizards.com/2015/podcasts/magic/drivetowork263_2012.mp3) 2012 (14.4 MB)
+*   [**Episode 267**](https://media.ormos.uk/e9/32/e932c4a93a608c9f470c61ec1267b8f6fac6c38b85dcc8d8078891c0aa72d8a5.mp3) Green-Blue (15.3 MB)
+*   [**Episode 266**](https://media.ormos.uk/1a/e4/1ae46851c05b6c5eed1af45f4bb00f872b97f8becff7eeb79461974051f4a9f3.mp3) Returning to Worlds (17.4 MB)
+*   [**Episode 265**](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3) Creative Process, Part 2 (18.0 MB)
+*   [**Episode 264**](https://media.ormos.uk/ac/99/ac996624d7318bdb413b2ef9b797f67ab329a2939ba319ad42cac4fd853768b1.mp3) Creative Process, Part 1 (17.2 MB)
+*   [**Episode 263**](https://media.ormos.uk/0a/7e/0a7ef22c22480ccb6faad4912c77bef74c0ad54561baef9989f94f12e071e3a7.mp3) 2012 (14.4 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**
 

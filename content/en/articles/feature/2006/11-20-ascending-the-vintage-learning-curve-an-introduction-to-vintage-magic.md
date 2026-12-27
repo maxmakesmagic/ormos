@@ -1005,7 +1005,7 @@ Preparing you for every single Vintage match wouldn't be much help. It would be 
 
 ### The Rules of Vintage
 
-Vintage, like most **Magic** formats, shares the same [set of rules](https://web.archive.org/web/20061120000000/http://www.wizards.com/magic/comprules/MagicCompRules061001.txt), from turn structure to slow play restrictions. The critical feature that distinguishes Vintage magic from every other format, more so than the fact that there is an enormous card pool and a restricted list, is the acceleration.
+Vintage, like most **Magic** formats, shares the same [set of rules](https://media.ormos.uk/73/22/7322d6a46ceab68b06851249440f41dbdab95bb21e01312c31f69d4b288f9ade.txt), from turn structure to slow play restrictions. The critical feature that distinguishes Vintage magic from every other format, more so than the fact that there is an enormous card pool and a restricted list, is the acceleration.
 
 Although there are dozens of accelerants legal in Vintage, among the thirty or so mana accelerants that are common in Vintage, there are eight cards that thoroughly define the format. These eight cards are what I call the "Rule" cards in Vintage, because they make Vintage what it is. They are all restricted, meaning that under the DCI rules you may only play one of each card. Check 'em out:
 

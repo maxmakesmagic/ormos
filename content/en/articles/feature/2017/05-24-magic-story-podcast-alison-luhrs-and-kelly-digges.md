@@ -75,4 +75,4 @@ In the meantime, I do hope you enjoy Alison and Kelly answering questions on the
 
 Blake sits down with Alison Luhrs and Kelly Digges to answer a slew of fan questions.
 
-[Listen and read the transcript](/podcasts/8b5e96b159bc3d19c1d07bc86899010f549b196aa23c3525aebf827fd8123398) · [Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/magicstory_20170524_luhrs-digges.mp3)
+[Listen and read the transcript](/podcasts/8b5e96b159bc3d19c1d07bc86899010f549b196aa23c3525aebf827fd8123398) · [Download MP3 Format](https://media.ormos.uk/8b/5e/8b5e96b159bc3d19c1d07bc86899010f549b196aa23c3525aebf827fd8123398.mp3?download=2)

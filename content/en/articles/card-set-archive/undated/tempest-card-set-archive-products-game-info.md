@@ -79,7 +79,7 @@ The twelfth **Magic** expansion, *Tempest* features 350 cards and continues the 
 
 **Languages:** English, German, Spanish, French, Italian, Portugese (Brazil), Japanese, Chinese Traditional, Korean
 
-[FAQ](https://web.archive.org/web/20160707012321/http://archive.wizards.com/dci/downloads/Tempest_FAQ_EN.doc)
+[FAQ](https://media.ormos.uk/36/d0/36d0127ac3e1940815331962cdcabca4016cca36788181e085a51fe1c5325767.doc)
 
 **Design Team:** Mark Rosewater (lead), Charlie Catman, Mike Elliott, Richard Garfield  
 **Development Team:** Henry Stern (lead), Mike Elliott, William Jockusch, Bill Rose, Mark Rosewater

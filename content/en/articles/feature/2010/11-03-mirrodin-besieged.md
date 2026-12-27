@@ -107,7 +107,7 @@ Explore the plane of Mirrodin and follow the conflict as it unfolds [on the Mirr
 
 #### Set Information
 
-*   [*Mirrodin Besieged* FAQ](https://web.archive.org/web/20101103000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MBS_FAQ_EN.rtf) (RTF file)
+*   [*Mirrodin Besieged* FAQ](https://media.ormos.uk/24/1e/241e0f7bbd6c0557c8ca662cd6b7c08db2536dbcc35cd981e96f9b454b0190c9.rtf) (RTF file)
 *   [Prerelease Events Information](https://web.archive.org/web/20101103000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prerelease-facts)
 *   [Launch Parties Information](https://web.archive.org/web/20101103000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/release-facts)
 

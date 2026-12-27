@@ -149,7 +149,7 @@ Follow live streaming video coverage of Grand Prix Las Vegas at DailyMTG.com and
 
 The main tournament at Grand Prix Las Vegas is open to **Magic** players of all ages. 
 
-Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](http://www.wizards.com/dci/downloads/Consent_and_Release_Form_2013.pdf) (100k PDF) and will be available onsite. Minors must have a parent or guardian's signature on this form. Consent forms are usually collected during registration (contact the event organizer for details). 
+Players must have a signed publicity and consent form to be included in Wizards of the Coast's official online event coverage and be eligible to receive prizes. Forms can be [downloaded here](https://media.ormos.uk/40/2c/402cfb9e17026762b2919eb61a729eab42ece2b270b3766e56652898bdb3ed1a.pdf) (100k PDF) and will be available onsite. Minors must have a parent or guardian's signature on this form. Consent forms are usually collected during registration (contact the event organizer for details). 
 
 **Tournament Format**  
 

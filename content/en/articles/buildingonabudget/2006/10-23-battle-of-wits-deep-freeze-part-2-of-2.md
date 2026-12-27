@@ -1263,7 +1263,7 @@ Last time I played my budget Battle of Wits deck, I brought it to a 6-4 record. 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb82_BoW3.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/09/87/098716d0779a57139fb70b854bc42d011c6b42c957bab05d6133c695dd04181a.dec">Download deck file</a></p>
 </section>
 
 **Game 1: Ockadox (B/W Orzhov)**
@@ -1391,7 +1391,7 @@ With five games under my belt, it's time to make some changes. I have eight two-
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb82_BoW4.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/44/10/44105ce57f74175ef08d985aa95850150510bde1b42007cd0c3f0a34949dd39a.dec">Download deck file</a></p>
 </section>
 
 **Game 6: HC Hunter (G/W Juniper Order Ranger/Doubling Season)**
@@ -1516,7 +1516,7 @@ I'm still drawing way too many lands, so I decide I should just gut out a whole 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb82_BoW5.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e4/32/e432c5bf993ab5ee7c82e4b685a3f3f4b4d5d4932a280081676a3bf4ebd659d3.dec">Download deck file</a></p>
 </section>
 
 **Game 12: Uhl (R/G/W beats)**

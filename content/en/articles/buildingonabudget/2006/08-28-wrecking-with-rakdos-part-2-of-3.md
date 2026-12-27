@@ -787,7 +787,7 @@ In retooling the Rakdos Bloodsport deck for an aggro-Hellbent build, I needed to
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb74_RakdosBloodsport.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/65/28/652870b6607f8e880dd1ae61c57ea7a8eb93df87ae9db579c2e5d8638e02fd5d.dec">Download deck file</a></p>
 </section>
 
 and here's how my first rebuild looked:
@@ -829,7 +829,7 @@ and here's how my first rebuild looked:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb74_Hellbent1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e8/64/e8641e7df932db9769f4e9ca67509546804f37c571c1abc3631d3b578807e85e.dec">Download deck file</a></p>
 </section>
 
 **Out**: 2 Slithering Shade, 2 Ragamuffyn, 2 Sadistic Augermage, 1 Slaughterhouse Bouncer, 2 Torpid Moloch, 1 Rakdos Ickspitter, 1 Douse in Gloom, 1 Nihilistic Glee, 2 Taste for Mayhem, 2 Ignorant Bliss, Wrecking Ball, Twinstrike, 2 Rakdos Signet  
@@ -918,7 +918,7 @@ My deck is clogged with high-cost creatures and spells, and I can't unload my ha
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb74_Hellbent2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/f9/2c/f92c6271d866ad8566675089da89bc4b8dca28fdfb8c37fc14bbcde5ef9f15d3.dec">Download deck file</a></p>
 </section>
 
 **Out**: 2 Cackling Flames, 4 Drekavac, 3 Demon's Jester  
@@ -972,7 +972,7 @@ I am quickly realizing that taking out Rakdos Signets from the original deck was
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb74_Hellbent3.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e9/5b/e95b86d155e32a7a4f76c168b8ccdb29540951106904cf0407155202a8d6f654.dec">Download deck file</a></p>
 </section>
 
 **Out**: Rix Maadi, 3 Lyzolda  
@@ -1030,7 +1030,7 @@ I need to speed it up even more. Jagged Poppet is no good if he can't be three t
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb74_Hellbent4.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/25/cf/25cf775b9e439214438b8a613b1f3d49562e53d02aec47544b179e2b0d83b862.dec">Download deck file</a></p>
 </section>
 
 **Out**: 1 Seal of Doom, 3 Hanabi Blast  

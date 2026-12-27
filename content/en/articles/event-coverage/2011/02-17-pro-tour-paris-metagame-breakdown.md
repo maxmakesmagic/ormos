@@ -108,4 +108,4 @@ A small following will likely increase with two berths in the top 8. Boros saw a
 
 I really enjoy when there are back-to-back tournaments for the same format. As we've seen, things do not usually remain constant. An archetype will look entirely different from one tournament to the next and this can lead to wild swings that we may not anticipate. This was no exception. All told, I can't wait for PT Nagoya in June when we get to see how Block Constructed is panning out.
 
-I've also included a spreadsheet of the full deck-on-deck results, which I'm sure my editor will link to somewhere around [here](https://web.archive.org/web/20110217000000/http://media.wizards.com/images/magic/daily/features/feature130a_ptParis_Metagame.xlsx).
+I've also included a spreadsheet of the full deck-on-deck results, which I'm sure my editor will link to somewhere around [here](https://media.ormos.uk/97/f6/97f6eda107eb36f3f3a13f7a5158655610351a802dff8d13c82e54278d22c0a4.xlsx).

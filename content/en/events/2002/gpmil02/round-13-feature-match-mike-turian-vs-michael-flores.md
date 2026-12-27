@@ -361,7 +361,7 @@ Afterwards, Flores groused, noting he hadn't won a Feature Match since 1999. Her
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051127131457/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Orb/Opposition</h2>
@@ -417,4 +417,4 @@ Afterwards, Flores groused, noting he hadn't won a Feature Match since 1999. Her
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051127131457/http://www.wizards.com/magic/decks/gpmil02-flores_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/98/f5/98f558361ad65ce0767391419b92ffdb5c53b69bb98e57fa6c4663ae3a56d3db.dec)

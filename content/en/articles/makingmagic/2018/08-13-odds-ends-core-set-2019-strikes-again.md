@@ -199,7 +199,7 @@ Until then, may you keep asking questions like "When is the next *Core Set 2019*
 
 After three trials and five design challenges, the GDS3 top three came to Wizards' offices for the final day of the competition. This podcasts talks all about the final day of GDS3.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork561_GDS3finalday_kj980opt.mp3)
+[Download MP3 Format](https://media.ormos.uk/71/27/71277ea946e3c5ece2063f197db918a3676b4373b1e3a7195728ca6fa1cd9e28.mp3)
 
   
 
@@ -213,8 +213,8 @@ After three trials and five design challenges, the GDS3 top three came to Wizard
 
 It's been two years since R&D started the new Vision Design, Set Design, Play Design model. In this podcast, I take a look at it and judge how I think it's going.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork562_visionsetplaydesignretrospective_d8E9I0kd.mp3)
+[Download MP3 Format](https://media.ormos.uk/1b/0c/1b0c0ce47b04488696c7440f7938ee2e600822200235d084f890c37285a23b3d.mp3)
 
-*   [**Episode 560**](https://media.wizards.com/2018/podcasts/magic/drivetowork560_tuesdaymagicmeeting_boF3lopT.mp3) Tuesday Magic Meeting
-*   [**Episode 559**](https://media.wizards.com/2018/podcasts/magic/drivetowork559_unstablecardspart6_iC0I31Nc.mp3) *Unstable* Cards, Part 6
-*   [**Episode 558**](https://media.wizards.com/2018/podcasts/magic/drivetowork558_unstablecardspart5_oe30sJ8E.mp3) *Unstable* Cards, Part 5
+*   [**Episode 560**](https://media.ormos.uk/35/c2/35c23f04d586e81f873e0027749906cda60b904bc0848b08d1a418a33d87a5c9.mp3) Tuesday Magic Meeting
+*   [**Episode 559**](https://media.ormos.uk/a0/f0/a0f056ab33c91738442d3714b3c2f2ddcb7acdddb40d20d1967ee1369b47c93e.mp3) *Unstable* Cards, Part 6
+*   [**Episode 558**](https://media.ormos.uk/f3/dc/f3dc787011c9cf6ab4e44d47ac54babdbf6af103d9613728e9f26bb7d3b10e08.mp3) *Unstable* Cards, Part 5

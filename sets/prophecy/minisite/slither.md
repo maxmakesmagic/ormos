@@ -26,7 +26,7 @@ supplemental_sources:
 
 [Decklist](#decklist) · [Strategy](#strategy)
 
-[Download Slither.xml](http://www.wizards.com/magic/expert/prophecy/Slither.xml) for *Magic: Interactive Encyclopedia*.
+[Download Slither.xml](https://media.ormos.uk/42/86/4286ef01aab925e8a698816709cc2f220c0133525170afec77b948ef3c203921.xml) for *Magic: Interactive Encyclopedia*.
 
 <h3 id="decklist">Decklist</h3>
 
@@ -77,7 +77,7 @@ This basic deck idea can be expanded in a couple of different directions. For in
 
 ### Interactive Encyclopedia Owners: Free Download
 
-1. [RIGHT CLICK HERE](http://www.wizards.com/magic/expert/prophecy/Slither.xml) &amp; save the Slither.xml file to your computer
+1. [RIGHT CLICK HERE](https://media.ormos.uk/42/86/4286ef01aab925e8a698816709cc2f220c0133525170afec77b948ef3c203921.xml) &amp; save the Slither.xml file to your computer
 2. then import the *Slither* deck via the Deckbox to play with this deck right now!
 
 Note: This deck requires the [Prophecy Upgrade Patch](https://web.archive.org/web/20000711025152/http://www.wizards.com/electronic/mtg_downloads.asp).

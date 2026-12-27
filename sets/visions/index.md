@@ -37,13 +37,13 @@ But there is some light to these dark times. Though she was once Kaervek's ally,
 
 The tenth **Magic** expansion, *Visions* serves as an expansion to the stand-alone *Mirage* set as well as to the basic set. It was released in February 1997, and contains 167 cards.
 
-[Spoiler list](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions.txt) (48k)
+[Spoiler list](https://media.ormos.uk/59/0c/590c89f33cea03845791ac39ff2c048fa65a4568dc8d47d638d44dc99ae9c6a3.txt) (48k)
 
-[Checklist](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_Checklist.txt) (10k)
+[Checklist](https://media.ormos.uk/57/20/57207c1dbb1acf0ddc390a69b028b981b70cfaf9d94c8fe610e1136d40c51a0c.txt) (10k)
 
 [DE](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_German.html) | [FR](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_French.html) | [IT](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_Italian.html) | [PT](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_Portuguese.html) | [SP](https://web.archive.org/web/20070617031529/http://www.wizards.com/magic/generic/cardlists/Visions_Spanish.html)
 
-**Download the [Visions FAQ](https://web.archive.org/web/20070617031529/http://www.wizards.com/dci/downloads/FAQ_Visions_EN.doc)**
+**Download the [Visions FAQ](https://media.ormos.uk/c3/b5/c3b5a0ee7f56fc7bed41cb41d48fcd0db34263b897017fdd3099544cbc4dcba2.doc)**
 
 **Check out the [Visions Backstory](/sets/visions/story)**
 

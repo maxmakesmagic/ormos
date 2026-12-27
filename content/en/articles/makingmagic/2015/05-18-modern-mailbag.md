@@ -504,10 +504,10 @@ This is the fifth in my 10-part series "10 Things Every Game Needs." In this pod
 
 This is another in my podcast series "20 Years in 20 Podcasts." Today I talk 2009, a very busy year for *Magic*.
 
-*   [**Episode 227**](http://media.wizards.com/2015/podcasts/magic/drivetowork227_2009.mp3) 2009 (14.6 MB)
-*   **[**Episode 226**](http://media.wizards.com/2015/podcasts/magic/drivetowork226_10thingsinertia.mp3)** Inertia (18.2 MB)
-*   **[Episode 225](http://media.wizards.com/2015/podcasts/magic/drivetowork225_blackwhite.mp3)** White-Black (15.5 MB)
-*   **[Episode 224](http://media.wizards.com/2015/podcasts/magic/drivetowork224_originstory.mp3)** Origin Story (19.0 MB)
-*   **[Episode 223](http://media.wizards.com/2015/podcasts/magic/drivetowork223_10principles.mp3)** 10 Principles (14.2 MB)  
+*   [**Episode 227**](https://media.ormos.uk/4d/c1/4dc166d6aec95dc2a45723f48aca4130e585d29a73f58d27134366cb4519e8e9.mp3) 2009 (14.6 MB)
+*   **[**Episode 226**](https://media.ormos.uk/da/4a/da4ac5f888492aa47d2e709337b6f2f5e5a4afe5aa8c1be90a8694c33f258a63.mp3)** Inertia (18.2 MB)
+*   **[Episode 225](https://media.ormos.uk/2d/e6/2de6a03df1319a71089dd9e5078fec12ef565ddfcfc951dca7745eadef023784.mp3)** White-Black (15.5 MB)
+*   **[Episode 224](https://media.ormos.uk/1d/db/1ddbff511d938b9a299f3a657d50f4a99d9af968da5d2eb11f4cfe0b929359ac.mp3)** Origin Story (19.0 MB)
+*   **[Episode 223](https://media.ormos.uk/1f/34/1f3465751a264e729ee6195554e11b17998814154f096a96b806b2b25dbf62a7.mp3)** 10 Principles (14.2 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

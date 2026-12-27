@@ -410,11 +410,11 @@ Long ago, Wizards of the Coast tried a radical idea to expand trading card games
 
 This is part one of a five-part series on the design of *Fate Reforged*.
 
-*   [**Episode 273**](http://media.wizards.com/2015/podcasts/magic/drivetowork273_fatereforgedpart1.mp3) *Fate Reforged*, Part 1 (21.6 MB)
-*   [**Episode 272**](http://media.wizards.com/2015/podcasts/magic/drivetowork272_arcsystem.mp3) ARC System (17.9 MB)
-*   [**Episode 271**](http://media.wizards.com/2015/podcasts/magic/drivetowork271_unrulesmanager.mp3) *Un*-Rules Manager (16.7 MB)
-*   [**Episode 270**](http://media.wizards.com/2015/podcasts/magic/drivetowork270_10thingsflavor.mp3) 10 Things Every Game Needs: Flavor (15.4 MB)
-*   [**Episode 269**](http://media.wizards.com/2015/podcasts/magic/drivetowork269_breakingrules.mp3) Breaking Rules (15.1 MB)
+*   [**Episode 273**](https://media.ormos.uk/40/be/40beeddbe1562114edc22cc781796a7f93f19751e8add4ddd9f5ce4da3a5bbfb.mp3) *Fate Reforged*, Part 1 (21.6 MB)
+*   [**Episode 272**](https://media.ormos.uk/6a/e2/6ae2d652005702234e50a38beb7aea37f39eb9d5de525cf1d316496d1419f47d.mp3) ARC System (17.9 MB)
+*   [**Episode 271**](https://media.ormos.uk/75/b6/75b6f5f54783e19647fd9692e294e1d75f4e97610a57259d0be956f2c8304f05.mp3) *Un*-Rules Manager (16.7 MB)
+*   [**Episode 270**](https://media.ormos.uk/7f/09/7f09d6275600e7ec4f4ffcede033496f09820ec909f7a078a65eea1e4a6797bb.mp3) 10 Things Every Game Needs: Flavor (15.4 MB)
+*   [**Episode 269**](https://media.ormos.uk/d5/55/d555f0e79ed911a8007a6f91cec04c1737db9c732748ba07ae5b30fa77ac740a.mp3) Breaking Rules (15.1 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**
 

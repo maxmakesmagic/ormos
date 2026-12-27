@@ -23,7 +23,7 @@ _Monday, September 18, 2006_
 
 _Document last modified August 30, 2006_
 
-_[.TXT Version](https://web.archive.org/web/20071107014949/http://www.wizards.com/dci/downloads/TSP_Primer_083006_EN.txt)_
+_[.TXT Version](https://media.ormos.uk/3c/ea/3cea697db357d2b43d8c96d78c2f0d3ce3c6833897ff3b7ac2d3bc8e123b097b.txt)_
 
 **_Time Spiral_ Prerelease tournaments**: September 23-24, 2006
 

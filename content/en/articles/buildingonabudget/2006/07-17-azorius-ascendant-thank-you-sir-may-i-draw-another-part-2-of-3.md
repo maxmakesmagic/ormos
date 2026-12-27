@@ -751,7 +751,7 @@ We started here:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb67_UWPrecon1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/8f/35/8f351509b3295169515be7916d31120a4a348a3df428dc93195349f73afe4889.dec">Download deck file</a></p>
 </section>
 
 And ended up here:
@@ -797,7 +797,7 @@ And ended up here:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb67_UWPrecon4.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/d2/2f/d22f6d5578f2c2f67535cd6e6fb980d9be74b26ebeca52f0af5171055773d941.dec">Download deck file</a></p>
 </section>
 
 Holland said: *“I'd like to see a budget deck with less creatures than spells, seeing that it's supposed to be control and all.”*
@@ -907,7 +907,7 @@ I wanted to try out Archivist in the deck, given the multiple untap effects stil
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb68_UWPrecon5.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/59/43/5943c01134f84464d3dc04bca2acdd2df39f61c7950d542379c37fa4b5f5b820.dec">Download deck file</a></p>
 </section>
 
 **Game 4: Clockwork Orange (Wildfire/Vore)**
@@ -1005,7 +1005,7 @@ To this effect, I added four Confiscate to the deck. Confiscate allows me to tur
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb68_UWPrecon6.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/34/0b/340b5cd1a5e6d1f2766c3fca4f01744e6d797476ca532502c258d363488f014a.dec">Download deck file</a></p>
 </section>
 
 **Game 8: Zevinar1 (U/G Snakes)**

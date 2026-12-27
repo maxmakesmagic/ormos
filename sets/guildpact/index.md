@@ -50,13 +50,13 @@ Now his mind is clear, as are his options. A disaster grows under the city's cro
 ### Cardlists
 
 - [Sortable Spoiler](/sets/guildpact/spoiler)
-- [Spoiler List (txt)](https://web.archive.org/web/20060314150300/http://www.wizards.com/magic/generic/cardlists/guildpact_spoiler_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20060314150300/http://www.wizards.com/magic/generic/cardlists/guildpact_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/c3/48/c3482b45903cb4c53e6d9122f579d0ed7af125b72ccf5f78ba173320cfb8acaf.txt)
+- [Checklist (txt)](https://media.ormos.uk/bf/22/bf22362b1f2b1c80feda483c27e4e10d446ae1b31e6ef10827cc36702545a1f6.txt)
 
 ### FAQs
 
 - Download FAQ:\
-[English](https://web.archive.org/web/20060314150300/http://www.wizards.com/dci/downloads/GPTFAQ122205_EN.doc)
+[English](https://media.ormos.uk/e5/51/e55143103bb03edbd086e474e286388a1ac6e6ac55ca9885c381080bd0b3f9e4.doc)
 
 ## Card Previews
 

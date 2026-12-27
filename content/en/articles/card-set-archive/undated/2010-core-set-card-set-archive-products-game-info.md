@@ -81,7 +81,7 @@ Everything you need in one ready-made deck. Includes 41 cards, a foil premium ra
 **Official Three-Letter Code:** M10  
 **Twitter Hashtag:** #MTGM10
 
-[FAQ](https://web.archive.org/web/20160718094335/https://archive.wizards.com/dci/downloads/MTGM10FAQ20090702.rtf)
+[FAQ](https://media.ormos.uk/49/44/494429e412b879fb01a7ec7282b3444079ea9b80849288157a5092c9674f7732.rtf)
 
 **Initial Concept and Game Design:** Aaron Forsythe (lead), Brady Dommermuth, Devin Low, Bill Rose, Mark Rosewater, and Brian Tinsman
 
@@ -123,6 +123,6 @@ Rich with mana, Shandalar is a place where magic flows freely. Planeswalkers see
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/40/32/40328d26619914816b3b0dd6611b0b6b753c07c1a51815529e2021f4dcd8a37e.png)FAQ](https://web.archive.org/web/20160718094335/http://archive.wizards.com/dci/downloads/MTGM10FAQ20090702.rtf)
+[![](https://i.ormos.uk/40/32/40328d26619914816b3b0dd6611b0b6b753c07c1a51815529e2021f4dcd8a37e.png)FAQ](https://media.ormos.uk/49/44/494429e412b879fb01a7ec7282b3444079ea9b80849288157a5092c9674f7732.rtf)
 
 </div>

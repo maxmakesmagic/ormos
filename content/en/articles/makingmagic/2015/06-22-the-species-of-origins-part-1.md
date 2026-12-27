@@ -225,10 +225,10 @@ In my twenty years, I have had the opportunity to lead a lot of teams. In this p
 
 This is another in my series "20 Years in 20 Podcasts." In this podcast, I talk all about the year 2010.
 
-*   [**Episode 237**](http://media.wizards.com/2015/podcasts/magic/drivetowork237_2010.mp3) 2010 (18.8 MB)
-*   **[**Episode 236**](http://media.wizards.com/2015/podcasts/magic/drivetowork236_leadingteams.mp3)** Leading Teams (14.3 MB)
-*   **[Episode 235](http://media.wizards.com/2015/podcasts/magic/drivetowork235_lessonslearned-darkascension.mp3)** Lessons Learned: *Dark Ascension* (17.8 MB)
-*   **[Episode 234](http://media.wizards.com/2015/podcasts/magic/drivetowork234_lessonslearned-innistrad.mp3)** Lessons Learned: *Innistrad* (15.9 MB)
-*   **[Episode 233](http://media.wizards.com/2015/podcasts/magic/drivetowork233_bluered.mp3)** Blue/Red (19.1 MB)  
+*   [**Episode 237**](https://media.ormos.uk/b5/c9/b5c93f7d1bffa7aab38ba92e3ac73b2868ac8fa05ae00ffdc2c60ef31e280952.mp3) 2010 (18.8 MB)
+*   **[**Episode 236**](https://media.ormos.uk/02/e4/02e43445a61ea31c33d969c8cd4e8e7fa4d9f3050d8a57e71c8576be972159a7.mp3)** Leading Teams (14.3 MB)
+*   **[Episode 235](https://media.ormos.uk/94/ec/94ec6b251635e828e9e0514fa7be4b9ab5f953b366cf7139551a9730b9268944.mp3)** Lessons Learned: *Dark Ascension* (17.8 MB)
+*   **[Episode 234](https://media.ormos.uk/30/e9/30e9fc39f60002db3801d75ad6b489263cfa60aa71fb110b45774726fc3480a0.mp3)** Lessons Learned: *Innistrad* (15.9 MB)
+*   **[Episode 233](https://media.ormos.uk/d9/75/d9757e4f2de9776e348e7652545dd78eb09058fc9889b1bd214109a6ab97833c.mp3)** Blue/Red (19.1 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

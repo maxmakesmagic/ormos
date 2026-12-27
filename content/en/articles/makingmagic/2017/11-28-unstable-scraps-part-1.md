@@ -259,7 +259,7 @@ Until then, may you have a lot of fun with *Unstable*.
 
 This podcast is the third and final part of the story of *Unstable*'s design.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork490_unstable_pt-3.mp3)
+[Download MP3 Format](https://media.ormos.uk/d9/d3/d9d34a2eb37a9b448780fa8a3cc701e17190fda0fef38d75fc126d26ebb470c6.mp3)
 
  
 
@@ -271,8 +271,8 @@ This podcast is the third and final part of the story of *Unstable*'s design.
 
 Besides designing *Magic* cards, I also spend a lot of time interacting with the public. This podcast talks all about this aspect of my job, including how I came to be a spokesperson.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork491_beingspokesperson.mp3)
+[Download MP3 Format](https://media.ormos.uk/40/03/4003bd569191647ca15b0b85c11e81cdac9082713ad171e413f3d2224ab3faeb.mp3)
 
-*   [**Episode 489**](http://media.wizards.com/2017/podcasts/magic/drivetowork489_unstable_pt-2.mp3) *Unstable*, Part 2 (28.1 MB)
-*   [**Episode 488**](http://media.wizards.com/2017/podcasts/magic/drivetowork488_unstable_pt-1.mp3) *Unstable*, Part 1 (24.2 MB)
-*   [**Episode 487**](http://media.wizards.com/2017/podcasts/magic/drivetowork487_pitching.mp3) Pitching (23.0 MB)
+*   [**Episode 489**](https://media.ormos.uk/57/39/5739bc25161348e77ae7e19b3332dc33ae8892bcc7125b356578798014642f9e.mp3) *Unstable*, Part 2 (28.1 MB)
+*   [**Episode 488**](https://media.ormos.uk/ad/ad/adadad821a8ea95c6b0d9edc9d80b5eab0a51ba3a2a2ad352fd9cd983a1f8424.mp3) *Unstable*, Part 1 (24.2 MB)
+*   [**Episode 487**](https://media.ormos.uk/70/69/706936ccab64de023afb83f4204a4f3de04cd8d6f309f52cf054126398101aa2.mp3) Pitching (23.0 MB)

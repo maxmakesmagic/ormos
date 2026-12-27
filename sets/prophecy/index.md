@@ -34,9 +34,9 @@ The *Prophecy* is revealed June 5, 2000.
 
 The *Prophecy* expansion includes randomly inserted foil-finished premium cards in a limited, 143 all-new, black-bordered card set.
 
-[Spoiler list](https://web.archive.org/web/20060114230600/http://www.wizards.com/magic/generic/cardlists/pr_en_spoiler.txt) (52k)
+[Spoiler list](https://media.ormos.uk/c1/64/c16438c5c9808a1ad407b0c3eab89232d59489434da9f5fb8798355141f8dd5c.txt) (52k)
 
-[Checklist](https://web.archive.org/web/20060114230600/http://www.wizards.com/magic/generic/cardlists/pr_en_checklist.txt) (12k)
+[Checklist](https://media.ormos.uk/3a/45/3a455c2611e0f31ace2b878e7dfac0a526ddde50f0fc4260e88554906e00a710.txt) (12k)
 
 DE | FR | IT | PT | SP
 

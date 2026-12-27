@@ -55,7 +55,7 @@ The *Mirage* expansion, originally released in 1996, is a limited, 350 all-new, 
 
 ### FAQs
 
-- [Download FAQ (.rtf)](https://web.archive.org/web/20070505050551/http://www.wizards.com/dci/downloads/MirageFAQ120505.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/16/82/1682b46ed8a7a3a7f953f43a64c8f0102c28968954a7b004f7ec260e6db2a2be.rtf)
 
 ## Theme Decks
 
@@ -82,6 +82,6 @@ The *Mirage* expansion, originally released in 1996, is a limited, 350 all-new, 
 
 ![Mirage wallpaper](https://i.ormos.uk/a1/bc/a1bc00ac2241b4702af28e210edcabff8d6a2b302e1cba08d54b36618369fe04.jpg)
 
-[1280x960](https://web.archive.org/web/20070505050551/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20070505050551/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070505050551/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_UrborgPanther_800x600.jpg)
+[1280x960](https://i.ormos.uk/3e/da/3eda3b594163cb3ced831069c6e037b2ff3b7535131614ed2fc647f3340d3fdd.jpg)\
+[1024x768](https://i.ormos.uk/a4/5c/a45c48b4f06296380e9204d5948bbbd6418a92c5403cd85d9c25d4b171786322.jpg)\
+[800x600](https://i.ormos.uk/d7/9b/d79b327c4f30637a7ecd2249439070f6f40b08de646ec1d0a0ddb143bef8f15e.jpg)

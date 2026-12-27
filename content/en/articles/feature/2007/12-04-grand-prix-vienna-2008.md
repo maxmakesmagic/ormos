@@ -147,7 +147,7 @@ People who win a Trial event are awarded 3 byes in the Grand Prix that it feeds.
 
 ### Side Events: 
 
-Click [here](https://web.archive.org/web/20071204000000/http://www.wizards.com/magic/images/ads/SE%20Vienna.doc) for the side events schedule
+Click [here](https://media.ormos.uk/34/fb/34fb4b46ea8e14f2472f9c85fbf30d3d49dbbe6bc700bc19b8d65d136475aed2.doc) for the side events schedule
 
  
 

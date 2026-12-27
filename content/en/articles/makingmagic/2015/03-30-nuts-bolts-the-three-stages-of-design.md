@@ -294,10 +294,10 @@ This podcast talks all about the technological tools design (and the rest of R&D
 
 This is the fourth part in my 10-part series "10 Things Every Game Needs."
 
-*   [**Episode 213** ](http://media.wizards.com/2015/podcasts/magic/drivetowork213_10thingscatchup.mp3)10 Things Every Game Needs (14.0 MB)
-*   [**Episode 212** ](http://media.wizards.com/2015/podcasts/magic/drivetowork212_technology.mp3)Technology (15.1 MB)
-*   ****[Episode 211](http://media.wizards.com/2015/podcasts/magic/drivetowork211_mistakes.mp3)**** Mistakes (16.8 MB)
-*   **[Episode 210](http://media.wizards.com/2015/podcasts/magic/drivetowork210_backintheday.mp3)** Back in the Day  (15.0 MB)
-*   [**Episode 209** ](http://media.wizards.com/2015/podcasts/magic/drivetowork209_iteration.mp3)Iteration (18.9 MB)  
+*   [**Episode 213** ](https://media.ormos.uk/3d/92/3d929978e04305a257102d0d7316ec45a3e15df5e13bd9d867fd15ea10049845.mp3)10 Things Every Game Needs (14.0 MB)
+*   [**Episode 212** ](https://media.ormos.uk/40/7c/407c50029f1f8bc31e11ebb70a6a6f423a6d125a60174c7f9cb0a2e7b42fdb7e.mp3)Technology (15.1 MB)
+*   ****[Episode 211](https://media.ormos.uk/fc/ae/fcae89522e49ee732871e89c5fa25a2aa29f9a90252f5163a4b336f31a2f3938.mp3)**** Mistakes (16.8 MB)
+*   **[Episode 210](https://media.ormos.uk/bb/4a/bb4ad2d645fc85de3b50536429a2fbf2b835f03fafe6f9c7b572e094ec7e3038.mp3)** Back in the Day  (15.0 MB)
+*   [**Episode 209** ](https://media.ormos.uk/db/27/db27087f8967de0f5f082b3ac398b58bcb69af2b3572c9c2a9ea5ff300f31a60.mp3)Iteration (18.9 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

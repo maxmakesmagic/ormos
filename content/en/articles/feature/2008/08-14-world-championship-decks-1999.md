@@ -61,7 +61,7 @@ Each deck contains 90 cards, including a sideboard and blank cards for adding pr
 
 ### Checklist
 
-*   [Checklist (txt)](https://web.archive.org/web/20080814000000/http://www.wizards.com/magic/generic/cardlists/wcd1999_list.txt "Click to view 'Checklist'.")
+*   [Checklist (txt)](https://media.ormos.uk/d0/38/d038a06d0b5b922619af5657a41f0171dae0e5d7a4c42c05524cfd827b810198.txt "Click to view 'Checklist'.")
 
 ### Tournament Coverage
 

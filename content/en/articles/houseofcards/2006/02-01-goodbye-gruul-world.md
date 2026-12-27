@@ -550,7 +550,7 @@ Further keeping with the Gruul theme, I printed up the decklist, burned it, smas
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm4_BiorhythmDefender.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/22/0f/220ff441d4c70985e3c3335d4f7e2bbda774d536d3fdd1c5c4e3057c423f524a.dec">Download deck file</a></p>
 </section>
 
 <figure class="card-frame"><a><img alt="Homura, Human Ascendant" src="https://i.ormos.uk/d9/5f/d95f4abd85b5c1b717d7cdeec08a267841496362e51d638e4744d4194c2ab862.jpg"></a></figure>
@@ -606,7 +606,7 @@ Now imagine the same scenario as above, except that one of those lands is a Moun
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm4_StoneSeederBlaze.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/3b/0d/3b0dfbc0eed73337cb7b56bc20648b9a84e75435872a55dbe7e888bdd6a2ceba.dec">Download deck file</a></p>
 </section>
 
 There are no non-basics in the deck because you can't find them with any of the land-fetchers. Getting Red mana shouldn't be too much of a problem though, with ten land-tutors and four Fertile Grounds. To my chagrin, I discovered that neither Red nor Green has any real card drawing (at least, that is appropriate in the deck – see: Browbeat, Collective Unconscious, etc.), so I tossed in some Howling Mines to speed things along.
@@ -663,7 +663,7 @@ Still, I was undaunted. Less daunted than usual, at least. So I kept searching. 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm4_RoshamboHomura.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/55/a8/55a80ff80af23cd5614d4e7e477204bd996fae7593a54ec4808cb63f5b74feda.dec">Download deck file</a></p>
 </section>
 
 Most of your creatures don't care about Pyroclasm. Only the Zubera will be destroyed by it, since you can sacrifice the Sakura-Tribe Elder in response and the Traproot Kami will usually have a toughness of three by the time you cast it. Shock is there to either finish off the opponent after a Biorhythm, or to burn away an opposing creature at the end of the opponent's turn. There were also times when I Shocked my own Rukh Egg after combat damage had been dealt to it, so I could Biorhythm the next turn and attack for lethal damage through the air with the Bird token.

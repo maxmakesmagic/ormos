@@ -395,7 +395,7 @@ This is another history-heavy podcast as I look back at the history of the compa
   
 
 *   [**Episode 40**](https://media.ormos.uk/77/e9/77e9da096f613a2bf7c176cb0e2f526df5c38b6d42aeeeb6b6e3657ab1142869.mp3) : *Wizards of the Coast* (14.9 MB)
-*   [**Episode 39**](http://media.wizards.com/podcasts/magic/http://media.wizards.com/podcasts/magic/drivetowork39randomness.mp3) : *Randomness* (13.9 MB)
+*   [**Episode 39**](https://media.ormos.uk/65/07/650769dccd31b6dd27721d75f1f1e47763501f11166057bf09f8e347f36805e1.mp3) : *Randomness* (13.9 MB)
 *   [**Episode 38**](https://media.ormos.uk/4e/30/4e30a2b683e1f9863a6270dfb4a8e52de89fb34f7721e3b976d1ccacbcb86020.mp3) : *Unglued 2* (10.6 MB)
 *   [**Episode 37**](https://media.ormos.uk/4e/50/4e500a8dba06584dc74e40ee672465d0d2e57b1f18fdf3e9934035b2934edf83.mp3) : *Lessons I've Learned, Part 3* (10.5 MB)
 *   [**Episode 36**](https://media.ormos.uk/a9/25/a92588f7c8c10efee323a403e5c87c1f36080c6f4b97f4339272fc4ba318d6ba.mp3) : *Tales from the Pit* (10.0 MB)

@@ -268,10 +268,10 @@ In this podcast, I take a look back at the many different advertisements *Magic*
 
 This is the first in a new series of Top 10 lists. I start by choosing my top ten favorites of sets for which I've lead the design.
 
-*   [**Episode 321**](http://media.wizards.com/2016/podcasts/magic/drivetowork321_top10sets.mp3) Top 10 Sets I've Designed (16.4 MB)
-*   [**Episode 320**](http://media.wizards.com/2016/podcasts/magic/drivetowork320_advertising.mp3) Advertising (19.6 MB)
-*   [**Episode 319**](http://media.wizards.com/2016/podcasts/magic/drivetowork319_earlytournaments.mp3) Early Tournaments (18.1 MB)
-*   [**Episode 318**](http://media.wizards.com/2016/podcasts/magic/drivetowork318_earlydays.mp3) Early Days (14.0 MB)
-*   [**Episode 317**](http://media.wizards.com/2016/podcasts/magic/drivetowork317_lessonslearnedtheros.mp3) Lessons Learned: *Theros* (15.5 MB)
+*   [**Episode 321**](https://media.ormos.uk/d7/85/d785173b8a54f797992f0650775d127dbf8423950ab14fb5b0a11e311a5a964a.mp3) Top 10 Sets I've Designed (16.4 MB)
+*   [**Episode 320**](https://media.ormos.uk/8b/8c/8b8c5f9971fcef72b870c2407e6ce6743d15eb12b5797df9e388c01f787f1f70.mp3) Advertising (19.6 MB)
+*   [**Episode 319**](https://media.ormos.uk/82/25/82258df4be529abf70f61742e77bf57c837d78d81a6c90ba10e25e75dcd5264e.mp3) Early Tournaments (18.1 MB)
+*   [**Episode 318**](https://media.ormos.uk/06/d4/06d401584b209ab32fdfc1499b755892756aa0e0d509d81c9935d23b571f992f.mp3) Early Days (14.0 MB)
+*   [**Episode 317**](https://media.ormos.uk/64/30/6430dd3fabc84dc9b1cc202a4e2203ff4fb8a90e569f6044d0aca27dd11b795a.mp3) Lessons Learned: *Theros* (15.5 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

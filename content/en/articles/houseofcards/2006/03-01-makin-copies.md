@@ -832,7 +832,7 @@ But what about *Guildpact*? Of all the Izzet spells, the one that screams out to
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm8_ctrlfreak.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/02/df/02dfc812a655a14801a181526b881e2bab70bd213377bfe573757e46f686373e.dec">Download deck file</a></p>
 </section>
 
 It doesn't come up often, but if you want to respond to your own spells, you will have to keep priority. To do this, hold down the Ctrl key as you play your spell. This will give you an opportunity to use Uyo's ability to copy the spell while it's on the stack.
@@ -889,7 +889,7 @@ I hope you brought a roll of quarters.
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/cm8_hurricoin.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/2e/d1/2ed1a228f45ecb74e4a6483a12202e06f10a8a4decdf5e4c6f38e20b5d8c40db.dec">Download deck file</a></p>
 </section>
 
 If a Stitch in Time saves nine, just think of all the stitches you'll save when it's “imprinted” on Eye of the Storm! Dragons are known hoarders, so it wouldn't surprise me if there was a room in Nivix full of all these saved stitches. What's that? “A stitch in time saves nine” is just an expression? 

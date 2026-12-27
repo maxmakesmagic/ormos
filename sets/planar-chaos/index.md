@@ -62,23 +62,23 @@ To learn more, go to [the Planar Chaos book product page](https://ww2.wizards.co
 
 ## Downloadable Rules Primers
 
-- [English Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_EN.doc)
-- [French Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_FR.rtf)
-- [Italian Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_IT.rtf)
-- [Chinese Simplified Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_CS.rtf)
-- [Portuguese Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_PT.rtf)
-- [German Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_DE.rtf)
-- [Spanish Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_ES.rtf)
-- [Russian Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20011007_RU.rtf)
-- [Japanese Rules Primer](https://web.archive.org/web/20070705163527/http://www.wizards.com/dci/downloads/MTGPLC%20primer%20121306_JP.rtf)
+- [English Rules Primer](https://media.ormos.uk/27/3f/273fd031e1d1534a242b3b0c347748d5555d7e9a5ac05c84290d95820f331d3a.doc)
+- [French Rules Primer](https://media.ormos.uk/44/08/4408cc764bbdcba55267851b0c40864760e3a6d63e9e8b4a565ab2610d52b58e.rtf)
+- [Italian Rules Primer](https://media.ormos.uk/19/51/1951c8a3b8a9d4e720e1f2602ae586c373bdb190c46b24183d7dfa6eb94d88e8.rtf)
+- [Chinese Simplified Rules Primer](https://media.ormos.uk/f2/00/f200b74e15a41298a615f1fd57b26895f02f594eb0a883da03ff5a210ba1f41f.rtf)
+- [Portuguese Rules Primer](https://media.ormos.uk/7c/b6/7cb6ddf388a604a8b8a93f0bde765fef4439cb3d0d8b843d51f6df1dfebeb343.rtf)
+- [German Rules Primer](https://media.ormos.uk/c0/f5/c0f563e17fa2f321f7c81908496ad87007a1a7284d4c514fe61b62dec1c39979.rtf)
+- [Spanish Rules Primer](https://media.ormos.uk/99/bb/99bbec72bf02cf5f540a4b3151ed1942f9460d12634096477180185cf107bd5d.rtf)
+- [Russian Rules Primer](https://media.ormos.uk/cb/3e/cb3ef2100de4c7bb19fbefc6e53c7c7701a9a9b3390083252e78153788fa72e2.rtf)
+- [Japanese Rules Primer](https://media.ormos.uk/c1/c7/c1c734b5985e72ec2c749cbaf6c0c1f978ae6f655ca5f642bf11b97536991918.rtf)
 
 (For FAQs, see the [Magic Set FAQs page](https://web.archive.org/web/20070705163527/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 
 ## Cardlists
 
 - [Planar Chaos Sortable Spoiler](/sets/planar-chaos/spoiler)
-- [Planar Chaos Spoiler List](https://web.archive.org/web/20070705163527/http://www.wizards.com/magic/generic/cardlists/planarchaos_spoiler_en.txt)
-- [Planar Chaos Checklist](https://web.archive.org/web/20070705163527/http://www.wizards.com/magic/generic/cardlists/planarchaos_checklist_en.txt)
+- [Planar Chaos Spoiler List](https://media.ormos.uk/cc/c8/ccc8bc868919787a6d1ea6f9436f7b05645c1e1a6a3adeb34cfbc2213dcb657e.txt)
+- [Planar Chaos Checklist](https://media.ormos.uk/9e/08/9e083f8b1510ecd757d4882d5d468d72a5e66ea26f844eaab678b553d29a5ab6.txt)
 
 **Information So Far**
 

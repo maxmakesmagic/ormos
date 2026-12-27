@@ -240,7 +240,7 @@ Until then, keep asking yourself the hard questions.
 
 This is the second part of a five-part series on the cards of original Ravnica.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork410_ravnicacardspart2.mp3)
+[Download MP3 Format](https://media.ormos.uk/dc/30/dc30862563d6d1436ff33e6dd3b9cd70bfe925c2cae39f2d2a5d1eae4d65b75f.m4a)
 
  
 
@@ -252,8 +252,8 @@ This is the second part of a five-part series on the cards of original Ravnica.
 
 This is the third part of a five-part series on the cards of original Ravnica.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork411_ravnicacardspart3.mp3)
+[Download MP3 Format](https://media.ormos.uk/9d/69/9d690a49b371fdbdcafcdf8b1813c126e88a6c6e3c941f2cd71590f1c5416182.m4a)
 
-*   [**Episode 409**](http://media.wizards.com/2017/podcasts/magic/drivetowork409_ravnicacardspart1.mp3) Ravnica Cards, Part 1 (25.6 MB)
-*   [**Episode 408**](http://media.wizards.com/2017/podcasts/magic/drivetowork408_replieswithrachel3.mp3) Replies with Rachel #3 (23.5 MB)
-*   [**Episode 407**](http://media.wizards.com/2017/podcasts/magic/drivetowork407_letthebestideawin.mp3) Let the Best Idea Win (26.5 MB)
+*   [**Episode 409**](https://media.ormos.uk/01/1f/011f04f630d88400902e433bd60d25c84e75c030c5680a9c01b334eea3c84e0d.m4a) Ravnica Cards, Part 1 (25.6 MB)
+*   [**Episode 408**](https://media.ormos.uk/ee/70/ee705547374b86893b826fb6b12153350b83209fd1bb0ee7e0a1eaf200f03f87.m4a) Replies with Rachel #3 (23.5 MB)
+*   [**Episode 407**](https://media.ormos.uk/0d/dd/0dddc13986e7e970f5f4b364c4d7a5d4750ebdcce4e1f22d137a810fbd05bbb1.m4a) Let the Best Idea Win (26.5 MB)

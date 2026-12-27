@@ -216,14 +216,14 @@ Join me next week, when I answer more of your questions all about *Kaladesh*.
 
 * * *
 
-**"[Drive to Work #372—Phyrexians](http://media.wizards.com/2016/podcasts/magic/drivetowork372_phyrexians.mp3)"**
+**"[Drive to Work #372—Phyrexians](https://media.ormos.uk/6b/a1/6ba126708cfcb9cd4c09640c0a45d2168571fea94a9e13fc3d60ffe7cde9bb75.m4a)"**
 
 I take a look at the history of *Magic*'s oldest villains.
 
-**"[Drive to Work #373—Perspective](http://media.wizards.com/2016/podcasts/magic/drivetowork373_perspective.mp3)"**
+**"[Drive to Work #373—Perspective](https://media.ormos.uk/04/b9/04b9bfbd5e72e5f211059dc22b471a4999eb0e5661b1fc1aebaf0e562c3841df.m4a)"**
 
 This podcast stemmed from a discussion I had online. I talk about the issue of how perspective colors expectations.
 
-*   [**Episode 371**](http://media.wizards.com/2016/podcasts/magic/drivetowork371_sixages.mp3) 20 Lessons: Six Ages of Design (19.2 MB)
-*   [**Episode 370**](http://media.wizards.com/2016/podcasts/magic/drivetowork370_learningmistakes.mp3) Learning from Mistakes (24.0 MB)
-*   [**Episode 369**](http://media.wizards.com/2016/podcasts/magic/drivetowork369_lessonslearnedkhanstarkir.mp3) Lessons Learned—*Khans of Tarkir* (29.1 MB)
+*   [**Episode 371**](https://media.ormos.uk/89/f4/89f41359844158f273f99a9cdb40a2f165e9d3adf6da681d8a299ac848aa259d.m4a) 20 Lessons: Six Ages of Design (19.2 MB)
+*   [**Episode 370**](https://media.ormos.uk/e6/c3/e6c339405b9e8b9dbe0914e382e9cc49fa106ad74db3dc38ffdede501a5336af.m4a) Learning from Mistakes (24.0 MB)
+*   [**Episode 369**](https://media.ormos.uk/46/f6/46f6afa82109347c0d2fbdffd6f16b5871d25f0232bc806e2c9410ad50e89cb1.m4a) Lessons Learned—*Khans of Tarkir* (29.1 MB)

@@ -2679,7 +2679,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/wakefield.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/7a/f6/7af66cfc87a99c3541ddc5426cf97e49a026a7183d6896b2e0c0e4c452a66c3b.dec">Download deck file</a></p>
 </section>
 
 
@@ -2728,7 +2728,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/asahara.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/65/59/6559cde610c6f993cb889c9fb01140135902a60bdcd5fc4023d364ded1eaab01.dec">Download deck file</a></p>
 </section>
 
 
@@ -2956,7 +2956,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/fujita.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/ee/79/ee79a57972f59aca9b3066dd7661ee6adfc3d48192980b0b8cc7d71626ae4392.dec">Download deck file</a></p>
 </section>
 
 
@@ -3062,7 +3062,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/ishida.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/e5/d4/e5d43cc0baf6334178f251f36bfbb87bb7100a45b908aaa814336bee29c8e858.dec">Download deck file</a></p>
 </section>
 
 
@@ -3176,7 +3176,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/karsten.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/83/25/8325710c82e9a673cc8dd8a97827d62fd152306f7f0bce0bc63c638fd0b475d6.dec">Download deck file</a></p>
 </section>
 
 
@@ -3370,7 +3370,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/millar.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/4e/d8/4ed8408ddce3219b626106eace24157cec1cf335f0bdab5b7982cd0b34825765.dec">Download deck file</a></p>
 </section>
 
 
@@ -3423,7 +3423,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/oruel.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/eb/e3/ebe32257f934e5b533180c2ba52db76469c01d45796baa4aaf1263d294306892.dec">Download deck file</a></p>
 </section>
 
 
@@ -3535,7 +3535,7 @@ The 2006 **Magic** Invitational runs May 10-12. Tune in to **magicthegathering.c
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/pikula.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/cb/50/cb5026635c1b1b297a149d762456f0274e778d04ba75ac8fa90a3b16e9bc6d0b.dec">Download deck file</a></p>
 </section>
 
 

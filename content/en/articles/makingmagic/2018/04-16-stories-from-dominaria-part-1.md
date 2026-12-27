@@ -242,7 +242,7 @@ Until then, may *Dominaria* provide you with many stories of your own.
 
 I finally get around to the third and final set in original *Ravnica* block, *Dissension*. This is part two of three, where I share many card-by-card design stories from the set.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork527_dissension_pt2.mp3)
+[Download MP3 Format](https://media.ormos.uk/6c/fb/6cfbc26a165a16c165ba1020f25ab073ab9b0b4bb34e0e6ad33704ba69bb85d3.mp3)
 
  
 
@@ -252,10 +252,10 @@ I finally get around to the third and final set in original *Ravnica* block, *Di
 
 I finally get around to the third and final set in original *Ravnica* block, *Dissension*. This is part three of three, where I share many card-by-card design stories from the set.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork528_dissension_pt3.mp3)
+[Download MP3 Format](https://media.ormos.uk/bf/ab/bfab1cfba98a12c98592351b460fa9ab5c49afafc4672546d9a68679fb4b4ff0.mp3)
 
-*   [**Episode 526**](https://media.wizards.com/2018/podcasts/magic/drivetowork526_dissension_pt1.mp3) Dissension, Part 1
-*   [**Episode 525**](https://media.wizards.com/2018/podcasts/magic/drivetowork525_rookiemistakes.mp3) Rookie Mistakes
-*   [**Episode 524**](https://media.wizards.com/2018/podcasts/magic/drivetowork524_gds3t3.mp3) GDS3, Trial 3
+*   [**Episode 526**](https://media.ormos.uk/f9/b3/f9b3f2fc8215d7a70286d4fa2477bbfc1c00c4494c63c85d1966966f50646666.mp3) Dissension, Part 1
+*   [**Episode 525**](https://media.ormos.uk/9f/87/9f87ad48f41c29f38fc831f106c62da6df40cea2ac54c417c134fe641d5e21d2.mp3) Rookie Mistakes
+*   [**Episode 524**](https://media.ormos.uk/b4/4d/b44d739aee1e0a07728ac87774ca533b64c89bb21391cfc23f0363f09b133caa.mp3) GDS3, Trial 3
 
 [![](https://i.ormos.uk/8a/fa/8afac255a84978a093e069b3bffcb85eb70a78b32d2c2dd689c914a6e5751a10.jpg)![](https://i.ormos.uk/71/ea/71eadf53362509a5343ab7e8e9370de0c1b4fe06bcb60c28620dc4a517401bd7.jpg)![](https://i.ormos.uk/39/d9/39d9440172c449cbf72532b53b5e56cca52a3cec9bd3932731e3c0ce16406042.jpg)](https://web.archive.org/web/20180416000000/https://magic.wizards.com/en/products/Buy-a-Box/)

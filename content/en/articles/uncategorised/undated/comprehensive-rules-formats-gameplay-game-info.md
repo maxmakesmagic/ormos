@@ -42,8 +42,8 @@ Last Updated: April 8, 2016
 
 The "Comp. Rules" are the ultimate authority for the Magic game, but you won’t usually need to refer to them except in specific cases or during competitive games. They're not meant to be read from start to finish.
 
-[DOCX](https://web.archive.org/web/20160720164448/http://media.wizards.com/2016/docs/MagicCompRules_04082016.docx)    
+[DOCX](https://media.ormos.uk/f8/ab/f8ab9c5e04f4b58b3a534b519a7972317c7b6c965328eeffd546a620d8698e7e.docx)    
 
 [PDF](http://media.wizards.com/2016/docs/MagicCompRules_04082016.pdf) 
 
-[TXT](https://web.archive.org/web/20160720164448/http://media.wizards.com/2016/docs/MagicCompRules_04082016.txt)
+[TXT](https://media.ormos.uk/60/7e/607e1317b74e131848440027afc6955890330829284e610e2a955b2b6b0331e2.txt)

@@ -83,7 +83,7 @@ Wizards later published the [Prophecy Novel Guide](/sets/prophecy/minisite/novel
 
 Spoiler List · Checklist · Other Languages
 
-[htm (438k)](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/generic/cardlists/prenspoiler.htm) · [txt (12k)](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/generic/cardlists/pr_en_checklist.txt) · SP | PT | IT | DE | FR |
+[htm (438k)](https://web.archive.org/web/20000619002524/http://www.wizards.com/Magic/generic/cardlists/prenspoiler.htm) · [txt (12k)](https://media.ormos.uk/3a/45/3a455c2611e0f31ace2b878e7dfac0a526ddde50f0fc4260e88554906e00a710.txt) · SP | PT | IT | DE | FR |
 
 ## Famous Cards
 

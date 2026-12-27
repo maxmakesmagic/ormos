@@ -284,10 +284,10 @@ In this podcast, I look back at a number of things *Magic* used to do that it do
 
 In this podcast, I explore the value of making mistakes.
 
-*   ****[Episode 211](http://media.wizards.com/2015/podcasts/magic/drivetowork211_mistakes.mp3)**** Mistakes (16.8 MB)
-*   **[Episode 210](http://media.wizards.com/2015/podcasts/magic/drivetowork210_backintheday.mp3)** Back in the Day  (15.0 MB)
-*   [**Episode 209** ](http://media.wizards.com/2015/podcasts/magic/drivetowork209_iteration.mp3)Iteration (18.9 MB)
-*   [**Episode 208** ](http://media.wizards.com/2015/podcasts/magic/drivetowork208_red-green.mp3)Red/Green (13.4 MB)
-*   [**Episode 207** ](http://media.wizards.com/2015/podcasts/magic/drivetowork207_design102.mp3)Design 102 (15.6 MB)  
+*   ****[Episode 211](https://media.ormos.uk/fc/ae/fcae89522e49ee732871e89c5fa25a2aa29f9a90252f5163a4b336f31a2f3938.mp3)**** Mistakes (16.8 MB)
+*   **[Episode 210](https://media.ormos.uk/bb/4a/bb4ad2d645fc85de3b50536429a2fbf2b835f03fafe6f9c7b572e094ec7e3038.mp3)** Back in the Day  (15.0 MB)
+*   [**Episode 209** ](https://media.ormos.uk/db/27/db27087f8967de0f5f082b3ac398b58bcb69af2b3572c9c2a9ea5ff300f31a60.mp3)Iteration (18.9 MB)
+*   [**Episode 208** ](https://media.ormos.uk/85/d5/85d56687c3baaa6cf3ae063a4740cbce361806a980619eb6215569d1b410c2c8.mp3)Red/Green (13.4 MB)
+*   [**Episode 207** ](https://media.ormos.uk/19/5f/195f1ec340ea18c5d97ed00b7079477aedc964890af33ebf2b3c51dccf302319.mp3)Design 102 (15.6 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

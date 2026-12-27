@@ -95,7 +95,7 @@ supplemental_sources:
 
 ![Apocalypse by J. Robert King](https://i.ormos.uk/57/ea/57eaf4f1bd7184cae67d51df6be37ddff611bfc1534b9e58c804dde38fabe7f7.jpg)
 
-[Download the first chapter (PDF)](https://web.archive.org/web/20010519082648/http://www.wizards.com/magic/expert/apocalypse/ap_samplechapter.pdf)
+[Download the first chapter (PDF)](https://media.ormos.uk/bd/92/bd92ab67dad1e1f95b397ac998c355eb5b115c4154ecbdf1565e561ab40dc7f6.pdf)
 
 [![MagicInvasion.com](https://i.ormos.uk/6e/0c/6e0c59cbede7c1daa9ecd872ab14948314e269d755acb0b65b3669ca20d351cd.jpg)](/magic-invasion/apocalypse-storybook)
 

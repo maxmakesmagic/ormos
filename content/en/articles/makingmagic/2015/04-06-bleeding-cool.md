@@ -232,10 +232,10 @@ This podcast is another in my "20 Years in 20 Podcasts" series.
 
 Matt Cavotta joins me on this episode as he and I talk all about traveling around the world for *Magic*.
 
-*   **[Episode 215](http://media.wizards.com/2015/podcasts/magic/drivetowork215_traveling.mp3)** Traveling  (14.3 MB)
-*   **[Episode 214](http://media.wizards.com/2015/podcasts/magic/drivetowork214_2008.mp3)** 2008 (14.1 MB)
-*   [**Episode 213** ](http://media.wizards.com/2015/podcasts/magic/drivetowork213_10thingscatchup.mp3)10 Things Every Game Needs (14.0 MB)
-*   [**Episode 212** ](http://media.wizards.com/2015/podcasts/magic/drivetowork212_technology.mp3)Technology (15.1 MB)
-*   ****[Episode 211](http://media.wizards.com/2015/podcasts/magic/drivetowork211_mistakes.mp3)**** Mistakes (16.8 MB)  
+*   **[Episode 215](https://media.ormos.uk/0d/6c/0d6c51378c924914e99d89a1986e6f297b7441c57f79cfbb9f0efe9c85f24987.mp3)** Traveling  (14.3 MB)
+*   **[Episode 214](https://media.ormos.uk/0b/84/0b8452b4cc8b7a801144c218994d70a238b658092f51ca063f52340b2424b4ec.mp3)** 2008 (14.1 MB)
+*   [**Episode 213** ](https://media.ormos.uk/3d/92/3d929978e04305a257102d0d7316ec45a3e15df5e13bd9d867fd15ea10049845.mp3)10 Things Every Game Needs (14.0 MB)
+*   [**Episode 212** ](https://media.ormos.uk/40/7c/407c50029f1f8bc31e11ebb70a6a6f423a6d125a60174c7f9cb0a2e7b42fdb7e.mp3)Technology (15.1 MB)
+*   ****[Episode 211](https://media.ormos.uk/fc/ae/fcae89522e49ee732871e89c5fa25a2aa29f9a90252f5163a4b336f31a2f3938.mp3)**** Mistakes (16.8 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

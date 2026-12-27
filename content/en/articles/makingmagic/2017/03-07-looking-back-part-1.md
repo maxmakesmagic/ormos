@@ -228,7 +228,7 @@ Until then, may you get a chance to make some stories all your own with these ca
 
 This is the fourth part of a five-part series on the cards of original Ravnica.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork414_ravnicacardspart5.mp3)
+[Download MP3 Format](https://media.ormos.uk/c0/21/c02103941aaa60bc2824897c11bc66df62182412b548ee330fd571ce1add0279.m4a)
 
  
 
@@ -238,8 +238,8 @@ This is the fourth part of a five-part series on the cards of original Ravnica.
 
 45:55
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork415_teaching.mp3)
+[Download MP3 Format](https://media.ormos.uk/1b/71/1b71f7c707e2b4071ae0a36fc4959e87227407988deef18f3048f545d00cc2af.m4a)
 
-*   [**Episode 413**](http://media.wizards.com/2017/podcasts/magic/drivetowork413_ravnicacardspart4.mp3) Ravnica Cards, Part 4 (26.1 MB)
-*   [**Episode 412**](http://media.wizards.com/2017/podcasts/magic/drivetowork412_20lessons_lovenotlike.mp3) 20 Lessons: Loved Not Liked (27.0 MB)
-*   [**Episode 411**](http://media.wizards.com/2017/podcasts/magic/drivetowork411_ravnicacardspart3.mp3) Ravnica Cards, Part 3 (27.5 MB)
+*   [**Episode 413**](https://media.ormos.uk/af/5c/af5c2458bd9de02e52520c3fd90c951ce784d39df45f93a2b09debf9131aea78.m4a) Ravnica Cards, Part 4 (26.1 MB)
+*   [**Episode 412**](https://media.ormos.uk/82/27/8227520b947354bd902dea36592477d3db594fdca5b50237cd08be62beb7f95a.m4a) 20 Lessons: Loved Not Liked (27.0 MB)
+*   [**Episode 411**](https://media.ormos.uk/9d/69/9d690a49b371fdbdcafcdf8b1813c126e88a6c6e3c941f2cd71590f1c5416182.m4a) Ravnica Cards, Part 3 (27.5 MB)

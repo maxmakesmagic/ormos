@@ -464,12 +464,12 @@ Listed below are notable decklists from Rob Dougherty's Pro Tour career.
 
 ### Video
 
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-1_WM9_256Kbps.wmv.zip) (31 MB zip)
-*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](http://webcast2.wizards.com/archives/Kastle/PTDC99%20Semifinals%20Team%20Draft%202-2_WM9_256Kbps.wmv.zip) (27MB zip)
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part I: Your Move Games vs. Antarctica](https://media.ormos.uk/17/a3/17a3788a8a0439bb0e62a1d4a3979f8144c85e310b24be26ea8576bf718b0f22.mp4) (31 MB zip)
+*   [Pro Tour-Washington, D.C. 1999 Semifinal Team Draft, Part II: Your Move Games vs. Antarctica](https://media.ormos.uk/bb/4e/bb4ed1efabf00c538c79fd8102a1cba998947574f0fc31f0b0a574d251680460.mp4) (27MB zip)
 *   [Pro Tour-Washington, D.C. 1999 Finals Draft, Part I: Your Move Games vs. Game Empire](https://media.ormos.uk/3e/dd/3edd76f2f3133841b5343ccd4abc2e447ae2b589ed9b3a33456d4a969b932ed4.mp4) (17.9 MB mp4 zip)
 *   [Pro Tour-Washington, D.C. 1999 Finals Draft, Part II: Your Move Games vs. Game Empire](https://media.ormos.uk/70/8e/708ebf0a19571aa4560ee444715613493ed5cd97ceb7678d0a74e63dae009240.mp4) (35.1 MB mp4 zip)
 *   [Pro Tour-Washington, D.C. 1999 Finals: Rob Dougherty vs. Brian Selden](https://media.ormos.uk/b0/99/b099f3748ed5ac0f2049e0514e7825259e5db080a77f3db37a52597606a17495.mp4) (36.2 MB mp4 zip)
-*   [Pro Tour-Houston 2002 Semifinals: Rob Dougherty vs. Darwin Kastle](http://webcast.wizards.com/06kobe/sunday/pthouston02_sf.wmv.zip) (133 MB zip)
+*   [Pro Tour-Houston 2002 Semifinals: Rob Dougherty vs. Darwin Kastle](https://media.ormos.uk/68/57/6857443fe350a56d4293f7c70bc59734a3cc5860291d6dd23552ed80fc54ea53.mp4) (133 MB zip)
 
 ### Photo Gallery
 

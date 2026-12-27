@@ -236,7 +236,7 @@ Until then, may you have fun learning about everything *Strixhaven* has to offer
 
 I sit down with former *Magic* designer Brian Tinsman to talk about the design of *Champions of Kamigawa*.
 
-[Listen and read the transcript](/podcasts/3db4513e0007a4487e8b6a379959d9871a29a92b057cd77a4e130dbf7feb4c0b) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork819_chkwithbrian_Js37dhwy.mp3)
+[Listen and read the transcript](/podcasts/3db4513e0007a4487e8b6a379959d9871a29a92b057cd77a4e130dbf7feb4c0b) · [Download MP3 Format](https://media.ormos.uk/3d/b4/3db4513e0007a4487e8b6a379959d9871a29a92b057cd77a4e130dbf7feb4c0b.mp3?download=1)
 
   
 
@@ -248,8 +248,8 @@ I sit down with former *Magic* designer Brian Tinsman to talk about the design o
 
 In this podcast, I share card-by-card stories about various legendary artifacts.
 
-[Listen and read the transcript](/podcasts/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork820_legendaryartifactspt1_d27dHweu.mp3)
+[Listen and read the transcript](/podcasts/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082) · [Download MP3 Format](https://media.ormos.uk/76/57/765703b3bf20734af311b609e2a001886a2086a28747d8ad7e8eb361c6d01082.mp3?download=1)
 
-*   [**Episode 818**](/podcasts/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604) *From the Vault* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork818_fromthevault_Jsu73yDh.mp3)
-*   [**Episode 817**](/podcasts/6ea39c26eafe8d80c1aefdd14d9e62ab46d8a77b68617c914bdc045c5ffe593c) *Invasion* with Bill Rose · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork817_invasionwithbill_su76f6sD.mp3)
-*   [**Episode 816**](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) *Innistrad* with Erik Lauer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork816_innsitradwitherik_sh36dSse.mp3)
+*   [**Episode 818**](/podcasts/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604) *From the Vault* · [MP3](https://media.ormos.uk/7d/b3/7db34020f91159ef7058921e6767d32eefa6223cb6de2492759f1cd21fd34604.mp3?download=1)
+*   [**Episode 817**](/podcasts/6ea39c26eafe8d80c1aefdd14d9e62ab46d8a77b68617c914bdc045c5ffe593c) *Invasion* with Bill Rose · [MP3](https://media.ormos.uk/6e/a3/6ea39c26eafe8d80c1aefdd14d9e62ab46d8a77b68617c914bdc045c5ffe593c.mp3?download=1)
+*   [**Episode 816**](/podcasts/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd) *Innistrad* with Erik Lauer · [MP3](https://media.ormos.uk/14/06/14066eb28d60523a2c4f2c5442c27d36b1b48049b8acc3001ad79e02b6cc5cfd.mp3?download=1)

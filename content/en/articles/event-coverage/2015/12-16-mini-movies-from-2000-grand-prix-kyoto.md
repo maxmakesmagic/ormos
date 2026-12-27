@@ -44,5 +44,5 @@ archive_source:
   sha256: 50967a82cbc54018b2d4219252fd44849a75e58860daab4e3013d881c53e764b
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20151216000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/GPKYO00/movie1.mpg)\] A stroll through Grand Prix Kyoto
-*   \[[view](https://web.archive.org/web/20151216000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/images/GPKYO00/movie2.mpg)\] As round 6 begins, we watch Ryan Fuller start his feature match.
+*   \[[view](https://media.ormos.uk/8a/be/8abe5c9cb72299c4c64056755e3a5383b3b7dee69278e9a02da306cdec7bca8e.mp4)\] A stroll through Grand Prix Kyoto
+*   \[[view](https://media.ormos.uk/bb/48/bb4804d8b0046c9ef8834c6c35c4cfaa5a84c815315651cfeb9eb92beb954a47.mp4)\] As round 6 begins, we watch Ryan Fuller start his feature match.

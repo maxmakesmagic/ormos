@@ -57,13 +57,13 @@ Checklist
 
 Oracle
 
-[.TXT](https://web.archive.org/web/20070930034942/http://www.wizards.com/magic/generic/cardlists/Arabian_Nights.txt)
+[.TXT](https://media.ormos.uk/f4/d2/f4d251f01399f3d23bca654b5b3d6cb7e2eea8f6f4e357c10a323a45f9aa80d0.txt)
 
-[.TXT](https://web.archive.org/web/20070930034942/http://www.wizards.com/magic/generic/cardlists/Arabian_Nights_Checklist.txt)
+[.TXT](https://media.ormos.uk/93/ab/93ab7d7da193899e099ab3b484b60842538cd5088d8a064bf47a68db3eeba0b3.txt)
 
-[.TXT](https://web.archive.org/web/20070930034942/http://www.wizards.com/dci/oracle/ORAN05-20-02.txt)
+[.TXT](https://media.ormos.uk/3a/c9/3ac9c15eadfe9b88918e347751f74f4c4b35ed08b89186cf69b2ba5bc27d0c2f.txt)
 
-[.DOC](https://web.archive.org/web/20070930034942/http://www.wizards.com/dci/oracle/ORAN05-20-02.doc)
+[.DOC](https://media.ormos.uk/df/f7/dff7644b0bc4bd70ee1c24a19e80c25812b386243003998276544455929d0555.doc)
 
 ## Famous Cards
 

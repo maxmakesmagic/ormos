@@ -21,7 +21,7 @@ thumb: https://i.ormos.uk/2b/66/2b661cf3e6c0b20841dbad33a337f813212163abaeff2b45
 art: https://i.ormos.uk/00/79/00792a04b985f78ed646571020ec8012d1c022b568606f4d1aad079b8471d848.webp
 art_source: https://media.wizards.com/2018/images/magic/C18/zlzQ1BIMLd_Preloader.jpg
 ---
-[Watch the video](https://media.wizards.com/2018/images/magic/C18/zlzQ1BIMLd.mp4)
+[Watch the video](https://media.ormos.uk/ab/11/ab1106929516036a7af8fd90f8c1c73c48f234d365bce7c4196f2752351adfe0.mp4)
 
 Commander (2018 Edition)
 

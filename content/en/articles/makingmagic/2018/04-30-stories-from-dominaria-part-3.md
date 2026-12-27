@@ -236,7 +236,7 @@ Until then, may you have as much fun playing *Dominaria* as we had making it.
 
 This is the third in my series "*Magic* Evolution," where I go through every set and talk about what design technology was created. In this podcast, I talk about *Mercadian Masques* through *Apocalypse*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork531_magicEvolutionPart3_s8Eoe3N.mp3)
+[Download MP3 Format](https://media.ormos.uk/f5/40/f540c3a880095dbf2c61dc1479b5f1dbdca4bb3fc498dc37c4220a29d22bd4eb.mp3)
 
  
 
@@ -248,8 +248,8 @@ This is the third in my series "*Magic* Evolution," where I go through every set
 
 In this podcast I walk through the history of the morph mechanic from its origin to its use in *Khans of Tarkir* block.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork532_morph_nNs3oL.mp3)
+[Download MP3 Format](https://media.ormos.uk/50/52/5052d62f228a2647235b3c94988db8718dd02f9ddccf4cc831dc4361e4821281.mp3)
 
-*   [**Episode 530**](https://media.wizards.com/2018/podcasts/magic/drivetowork530_whatIsAGame_Rv4mL.mp3) What Is a Game
-*   [**Episode 529**](https://media.wizards.com/2018/podcasts/magic/drivetowork529_20lessons_creativity_sfX3qR.mp3) 20 Lessons: Creativity
-*   [**Episode 528**](https://media.wizards.com/2018/podcasts/magic/drivetowork528_dissension_pt3.mp3) Dissension, Part 3
+*   [**Episode 530**](https://media.ormos.uk/8f/2f/8f2f8f088c374bda1f85454d39f901032d671d63b7d1d0f61aa8c633d73f86e3.mp3) What Is a Game
+*   [**Episode 529**](https://media.ormos.uk/51/d7/51d7c21ec5f598d8bea0dbd7bd3a7981bec9e781760f721c2104e2481a444cd9.mp3) 20 Lessons: Creativity
+*   [**Episode 528**](https://media.ormos.uk/bf/ab/bfab1cfba98a12c98592351b460fa9ab5c49afafc4672546d9a68679fb4b4ff0.mp3) Dissension, Part 3

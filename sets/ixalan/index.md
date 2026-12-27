@@ -27,7 +27,7 @@ thumb: https://i.ormos.uk/ae/af/aeaf5a8ffc2a3b68cf827cec44f31042745ec5ad631128dd
 art: https://i.ormos.uk/d9/c7/d9c723bdfb85f0e149fa0c23d75a9f9c0b7d543bc8b2507cb8d9a9edeff835f6.jpg
 art_source: https://magic.wizards.com/sites/mtg/files/images/hero/03h1GrYJ4n_icon.jpg
 ---
-[Watch the video](https://web.archive.org/web/20171002162246/https://magic.wizards.com/sites/mtg/files/XLN_Header_3%5B1%5D.mp4)
+[Watch the video](https://media.ormos.uk/f3/e5/f3e54d4c62a9e634f2756076a1d8bf3942cb0d443fa772f2b12480c704d8705a.mp4)
 
 ![Brave the Unknown](https://i.ormos.uk/99/bd/99bd59f79a519ef658ab6d9a4177ad268c1e47934d561a75dfbe3fa7a7319f7e.png)
 

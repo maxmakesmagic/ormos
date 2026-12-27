@@ -29,7 +29,7 @@ She is the destroyer.
 
 She is the answer.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20051115082758/http://wizards.com/books/downloads/products_magicnovel_178830000.zip)
+[Read a sample chapter (ZIP)](https://media.ormos.uk/c8/aa/c8aa8f27f5ad196f721c91f7bcef723d6d2e1029fc15c761d07315370e3889dd.zip)
 
 | Book | Scourge |
 |---|---|

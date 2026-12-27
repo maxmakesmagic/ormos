@@ -192,7 +192,7 @@ Here's the list after I mash it all together:
   
  
 
-[![Download this Decklist as a TXT file.](https://i.ormos.uk/88/d5/88d56d90f73c9c843fb08e894d03f377e77392825ea1d8eca7bfd9bae3f3053d.png "Download this Decklist as a TXT file.")](https://web.archive.org/web/20100728000000/http://media.wizards.com/images/magic/daily/boab/boab101_Burning%20Caress.txt)  
+[![Download this Decklist as a TXT file.](https://i.ormos.uk/88/d5/88d56d90f73c9c843fb08e894d03f377e77392825ea1d8eca7bfd9bae3f3053d.png "Download this Decklist as a TXT file.")](https://media.ormos.uk/ad/05/ad057eb8d3c67c05b198a1cc7ecbb43acf0ba28dfcd69cf4981568cfddcf23ba.txt)  
 
 If you've been lucky enough to open any Dragonskull Summits or Lavaclaw Reaches then you can replace some of the non-basics here with those. The sideboard hasn't been worked on much at this point, but I'd like to have some number of Deathmark, Burst Lightnings, and a few copies of Chandra Nalaar or Liliana Vess. 
 
@@ -278,7 +278,7 @@ I've been receiving an unprecedented amount of email in reference to last week's
   
  
 
-[![Download this Decklist as a TXT file.](https://i.ormos.uk/88/d5/88d56d90f73c9c843fb08e894d03f377e77392825ea1d8eca7bfd9bae3f3053d.png "Download this Decklist as a TXT file.")](https://web.archive.org/web/20100728000000/http://media.wizards.com/images/magic/daily/boab/boab101_Pyromancer%20Ascension.txt)  
+[![Download this Decklist as a TXT file.](https://i.ormos.uk/88/d5/88d56d90f73c9c843fb08e894d03f377e77392825ea1d8eca7bfd9bae3f3053d.png "Download this Decklist as a TXT file.")](https://media.ormos.uk/25/9a/259a8f962924193aa59a529d49fd015550a58f81033ea7b9622b34eebe4bd325.txt)  
 
 My sideboard wasn't very finely tuned, if I had to play with the deck again I would probably play with [Matignon's sideboard](/fr/events/2010/frnat10/parez-prevails-at-france-nationals) from the French Nationals. The Ascension deck has proven itself to be a tier one deck in today's Standard. I hope you all enjoyed this week's exploration of the double Megrim strategy.
 

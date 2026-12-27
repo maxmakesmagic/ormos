@@ -292,7 +292,7 @@ Until then, may you enjoy the highlights but heed the lessons of life.
 
 This is the 20th and final installment in my series "20 Lessons, 20 Podcasts" based on my 2016 Game Developers Conference speech. In this podcast, I talk about how the 20 lessons all connect.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork563_20lessons_itallconnects_3y5fF503.mp3)
+[Download MP3 Format](https://media.ormos.uk/6d/78/6d78e526585834c872800ce65c0f8a7d9d9343404cd176c0a3c62207b141f842.mp3)
 
   
 
@@ -306,8 +306,8 @@ This is the 20th and final installment in my series "20 Lessons, 20 Podcasts" ba
 
 To celebrate *Magic*'s 25th Anniversary, we had five birthday Grand Prix around the world. I attended one of them, GP Las Vegas, and this podcast is all about my trip to the event.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork564_gplasvegas_6Ytd8lo9.mp3)
+[Download MP3 Format](https://media.ormos.uk/a1/b3/a1b3c9b752f906751a91a58cc8b86283afb957bcf763cc5c474d34887fa39f00.mp3)
 
-*   [**Episode 562**](https://media.wizards.com/2018/podcasts/magic/drivetowork562_visionsetplaydesignretrospective_d8E9I0kd.mp3) Vision, Set, Play Design Retrospective
-*   [**Episode 561**](https://media.wizards.com/2018/podcasts/magic/drivetowork561_GDS3finalday_kj980opt.mp3) GDS3 Final Day
-*   [**Episode 560**](https://media.wizards.com/2018/podcasts/magic/drivetowork560_tuesdaymagicmeeting_boF3lopT.mp3) Tuesday Magic Meeting
+*   [**Episode 562**](https://media.ormos.uk/1b/0c/1b0c0ce47b04488696c7440f7938ee2e600822200235d084f890c37285a23b3d.mp3) Vision, Set, Play Design Retrospective
+*   [**Episode 561**](https://media.ormos.uk/71/27/71277ea946e3c5ece2063f197db918a3676b4373b1e3a7195728ca6fa1cd9e28.mp3) GDS3 Final Day
+*   [**Episode 560**](https://media.ormos.uk/35/c2/35c23f04d586e81f873e0027749906cda60b904bc0848b08d1a418a33d87a5c9.mp3) Tuesday Magic Meeting

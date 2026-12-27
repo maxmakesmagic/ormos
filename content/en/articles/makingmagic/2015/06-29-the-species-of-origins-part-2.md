@@ -376,11 +376,11 @@ This is the sixth podcast in my ten-part series "10 Things Every Game Needs". To
 
 I carpool with special guest, Melissa DeTora, and we talk about what it's like to start working in R&D.
 
-*   **[Episode 239](http://media.wizards.com/2015/podcasts/magic/drivetowork239_startinginresearchanddevelopment.mp3)** Starting in R&D (15.0 MB)
-*   **[Episode 238](http://media.wizards.com/2015/podcasts/magic/drivetowork238_10thingssurprise.mp3)** 10 Things Every Game Needs: Strategy (15.5 MB)
-*   **[Episode 237](http://media.wizards.com/2015/podcasts/magic/drivetowork237_2010.mp3)** 2010 (18.8MB)
-*   **[Episode 236](http://media.wizards.com/2015/podcasts/magic/drivetowork236_leadingteams.mp3)** Leading Teams (14.3 MB)
-*   **[Episode 235](http://media.wizards.com/2015/podcasts/magic/drivetowork235_lessonslearned-darkascension.mp3)** Lessons Learned: *Dark Ascension* (17.8MB)
+*   **[Episode 239](https://media.ormos.uk/28/c3/28c3c52bb61102f029413441fec01ff82f66cf1dfbee57221eb3cbb357fa725a.mp3)** Starting in R&D (15.0 MB)
+*   **[Episode 238](https://media.ormos.uk/31/7e/317eb2c2f13e1a93303a9bab78f2d5d48debee9b338defa586f4e1a2ebd9b474.mp3)** 10 Things Every Game Needs: Strategy (15.5 MB)
+*   **[Episode 237](https://media.ormos.uk/b5/c9/b5c93f7d1bffa7aab38ba92e3ac73b2868ac8fa05ae00ffdc2c60ef31e280952.mp3)** 2010 (18.8MB)
+*   **[Episode 236](https://media.ormos.uk/02/e4/02e43445a61ea31c33d969c8cd4e8e7fa4d9f3050d8a57e71c8576be972159a7.mp3)** Leading Teams (14.3 MB)
+*   **[Episode 235](https://media.ormos.uk/94/ec/94ec6b251635e828e9e0514fa7be4b9ab5f953b366cf7139551a9730b9268944.mp3)** Lessons Learned: *Dark Ascension* (17.8MB)
 
   
 

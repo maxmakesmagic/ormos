@@ -52,4 +52,4 @@ archive_source:
   sha256: 442bda7b29ca417bd5e9f693e2b4bea13710f166a74c3f1759f556bd4fe9303a
 render_recovery: []
 ---
-プレリリースに参加する方は必読！早速 FAQ を[ここ](https://web.archive.org/web/20020125000000/http://wizards.com/dci/downloads/JP%20TOR%20FAQ.doc)からダウンロードしましょう！
+プレリリースに参加する方は必読！早速 FAQ を[ここ](https://media.ormos.uk/d8/4c/d84c00a5f03df7bd4db08e1de3902360394a35017fa3dda6a20b743c17211287.doc)からダウンロードしましょう！

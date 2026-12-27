@@ -61,4 +61,4 @@ archive_source:
   sha256: 69d0c4f1100302c0f2a67f5774c64e8e4263834188603b17537acbeb6dc53bd6
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=AUSNAT00/images/Chrisintro.MPG)\] Welcome to Nationals (839k MPEG)
+*   \[[view](https://media.ormos.uk/fd/f5/fdf5195ecac703b8d4ca0b19168f58567dc12e4f5f953ac45cc33252080de229.mp4)\] Welcome to Nationals (839k MPEG)

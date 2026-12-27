@@ -166,7 +166,7 @@ The only caveat is, you do need to install the July 25 game update first for the
 
 # Everyone Needs a Log
 
-For players who like to parse or peruse the game's log files, these changes to the game client combined with other improvements to game performance do mean that our log outputs will be changing with this update. For those of you who use tracking tools or software that rely on game logs, this may require you to update some things on your end. To help get you started, here is an example output ( [.pdf](http://magic.wizards.com/sites/mtg/files/output_log_arena.pdf) / [.txt](https://web.archive.org/web/20190718000000/https://magic.wizards.com/sites/mtg/files/output_log_arena.txt) ) of what a log file will look like after the July 25 game update.
+For players who like to parse or peruse the game's log files, these changes to the game client combined with other improvements to game performance do mean that our log outputs will be changing with this update. For those of you who use tracking tools or software that rely on game logs, this may require you to update some things on your end. To help get you started, here is an example output ( [.pdf](http://magic.wizards.com/sites/mtg/files/output_log_arena.pdf) / [.txt](https://media.ormos.uk/b6/56/b656edb5e338508e680acda8aa1d84046e841e6da05c8e1928d4ddb6fa6a7df4.txt) ) of what a log file will look like after the July 25 game update.
 
 # Clean-Up Phase
 

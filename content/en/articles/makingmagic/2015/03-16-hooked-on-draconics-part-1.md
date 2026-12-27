@@ -230,11 +230,11 @@ This podcast is another in my series on two-color pairs.
 
 This podcast talks about a very important tool of design: the act of iteration. I talk about how we use it in making *Magic* and how it can be a great boon for any game design.
 
-*   [**Episode 209**](http://media.wizards.com/2015/podcasts/magic/drivetowork209_iteration.mp3) Iteration (18.9 MB)
-*   [**Episode 208**](http://media.wizards.com/2015/podcasts/magic/drivetowork208_red-green.mp3) Red/Green (13.4 MB)
-*   [**Episode 207**](http://media.wizards.com/2015/podcasts/magic/drivetowork207_design102.mp3) Design 102 (15.6 MB)
-*   [**Episode 206**](http://media.wizards.com/2015/podcasts/magic/drivetowork206_arabiannightspart3.mp3) *Arabian Nights*, Part 3 (16.7 MB)
-*   [**Episode 205**](http://media.wizards.com/2015/podcasts/magic/drivetowork205_arabiannightspart2.mp3) *Arabian Nights*, Part 2 (18.0 MB)  
+*   [**Episode 209**](https://media.ormos.uk/db/27/db27087f8967de0f5f082b3ac398b58bcb69af2b3572c9c2a9ea5ff300f31a60.mp3) Iteration (18.9 MB)
+*   [**Episode 208**](https://media.ormos.uk/85/d5/85d56687c3baaa6cf3ae063a4740cbce361806a980619eb6215569d1b410c2c8.mp3) Red/Green (13.4 MB)
+*   [**Episode 207**](https://media.ormos.uk/19/5f/195f1ec340ea18c5d97ed00b7079477aedc964890af33ebf2b3c51dccf302319.mp3) Design 102 (15.6 MB)
+*   [**Episode 206**](https://media.ormos.uk/e0/29/e029c60c2e7bcebcfde4d134f1f88f8f0d92cfb0b8c6f437aa88eec8e9b59c4c.mp3) *Arabian Nights*, Part 3 (16.7 MB)
+*   [**Episode 205**](https://media.ormos.uk/d0/cd/d0cde9902ea9d6ef3508787f623e21107d0ff2fa9a0a06aa33504ffd529d661b.mp3) *Arabian Nights*, Part 2 (18.0 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)
 

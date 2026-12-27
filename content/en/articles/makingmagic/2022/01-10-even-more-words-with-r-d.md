@@ -311,7 +311,7 @@ Until then, may you have the words to say what you want.
 
 I sit down with Vice President Bill Rose to talk about the design of *Mirage*.
 
-[Listen and read the transcript](/podcasts/3a930cd36b5fc6f4d5db5ebbe746c05a729f5f0798c13c7ba1b39db6e55c9e7e) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork895_miragewithbill_237shywe.mp3)
+[Listen and read the transcript](/podcasts/3a930cd36b5fc6f4d5db5ebbe746c05a729f5f0798c13c7ba1b39db6e55c9e7e) · [Download MP3 Format](https://media.ormos.uk/3a/93/3a930cd36b5fc6f4d5db5ebbe746c05a729f5f0798c13c7ba1b39db6e55c9e7e.mp3?download=1)
 
   
 
@@ -321,8 +321,8 @@ I sit down with Vice President Bill Rose to talk about the design of *Mirage*.
 
 In this podcast, I talk about the design of every card with "Urza" in its name.
 
-[Listen and read the transcript](/podcasts/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2) · [Download MP3 Format](https://media.wizards.com/2022/podcasts/magic/drivetowork896_urzascards_n27usdyw.mp3)
+[Listen and read the transcript](/podcasts/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2) · [Download MP3 Format](https://media.ormos.uk/20/71/2071d4e19645b26e0299c18642670931d2be852c04be20db740b7627809ae0e2.mp3?download=1)
 
-*   [**Episode 894**](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) Maro Teasers · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork894_maroteasers_n238sdhy.mp3)
-*   [**Episode 893**](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) *Shadowmoor* with Devin Low · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork893_shadowmoorwithdevin_N27sdbgw.mp3)
-*   [**Episode 892**](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) Lessons Learned – *Throne of Eldraine* · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork892_lessonslearnedeld_nU237hdw.mp3)
+*   [**Episode 894**](/podcasts/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63) Maro Teasers · [MP3](https://media.ormos.uk/d8/98/d8983949ae6b487807ffd99c89ee2425a1f9c7c50fb3f82519e95be75649df63.mp3?download=1)
+*   [**Episode 893**](/podcasts/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a) *Shadowmoor* with Devin Low · [MP3](https://media.ormos.uk/53/4b/534b61ad681c43fe137dd25186c10bfb8d4fcbc6ca54993210e63d620466f66a.mp3?download=1)
+*   [**Episode 892**](/podcasts/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861) Lessons Learned – *Throne of Eldraine* · [MP3](https://media.ormos.uk/78/02/78028d4d9a13508b04f669f7152f66ca08ab9f838acfd4aab3618cca74d25861.mp3?download=1)

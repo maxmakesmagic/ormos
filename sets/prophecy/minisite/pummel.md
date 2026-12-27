@@ -27,7 +27,7 @@ supplemental_sources:
 
 [Decklist](#decklist) · [Strategy](#strategy)
 
-[Download Pummel.xml](http://www.wizards.com/magic/expert/prophecy/Pummel.xml) for *Magic: Interactive Encyclopedia*.
+[Download Pummel.xml](https://media.ormos.uk/10/da/10da45964b409af35f9cdfaa17a3778aa2681b5a2af5c8fe0d8bebf9da08d57d.xml) for *Magic: Interactive Encyclopedia*.
 
 <h3 id="decklist">Decklist</h3>
 
@@ -83,7 +83,7 @@ The best choices for modifying this deck are more of the same, really. Simply ch
 
 ### Interactive Encyclopedia Owners: Free Download
 
-1. [RIGHT CLICK HERE](http://www.wizards.com/magic/expert/prophecy/Pummel.xml) &amp; save the pummel.xml file to your computer
+1. [RIGHT CLICK HERE](https://media.ormos.uk/10/da/10da45964b409af35f9cdfaa17a3778aa2681b5a2af5c8fe0d8bebf9da08d57d.xml) &amp; save the pummel.xml file to your computer
 2. then import the *Pummel* deck via the Deckbox to play with this deck right now!
 
 Note: This deck requires the [Prophecy Upgrade Patch](https://web.archive.org/web/20000711014315/http://www.wizards.com/electronic/mtg_downloads.asp).

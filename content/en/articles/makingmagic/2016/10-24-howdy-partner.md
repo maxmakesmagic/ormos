@@ -209,14 +209,14 @@ Until then, may you enjoy finally having some four-color commander options.
 
 * * *
 
-**"[Drive to Work #376—Magician](http://media.wizards.com/2016/podcasts/magic/drivetowork376_magician.mp3)"**
+**"[Drive to Work #376—Magician](https://media.ormos.uk/2a/cb/2acbfb5253ecdce26dd5d46ad1b67ebb03d1f59b0e6132a51662e9a2988e5b7b.m4a)"**
 
 In this podcast, I talk about being a magician in my youth and what I learned from that job involving magic that I brought to my modern job involving *Magic*.
 
-**"[Drive to Work #377—Top 20 Creatures](http://media.wizards.com/2016/podcasts/magic/drivetowork377_creature.mp3)"**
+**"[Drive to Work #377—Top 20 Creatures](https://media.ormos.uk/35/5d/355db409626dd517438c16926c21508206364fd8dd506226ba68c24039ff63f1.m4a)"**
 
 This podcast is a Top 10 podcast that goes the extra length to become a Top 20 podcast. I talk about my 20 favorite creature types.
 
-*   [**Episode 375**](http://media.wizards.com/2016/podcasts/magic/drivetowork375_detailsmatter.mp3) 20 Lessons: Details Matter (25.1 MB)
-*   [**Episode 374**](http://media.wizards.com/2016/podcasts/magic/drivetowork374_discontinuedrules.mp3) Discontinued Rules (20.6 MB)
-*   [**Episode 373**](http://media.wizards.com/2016/podcasts/magic/drivetowork373_perspective.mp3) Perspective (20.7 MB)
+*   [**Episode 375**](https://media.ormos.uk/e9/73/e97391df6da32c20b81f6945e259f701a2fe4c52aace059ce6c69b73365537f6.m4a) 20 Lessons: Details Matter (25.1 MB)
+*   [**Episode 374**](https://media.ormos.uk/02/cc/02cc414050cc170e784334f70e9b483dc198fd2ef404198653e4663a059276d4.m4a) Discontinued Rules (20.6 MB)
+*   [**Episode 373**](https://media.ormos.uk/04/b9/04b9bfbd5e72e5f211059dc22b471a4999eb0e5661b1fc1aebaf0e562c3841df.m4a) Perspective (20.7 MB)

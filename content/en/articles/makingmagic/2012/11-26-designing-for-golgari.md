@@ -309,7 +309,7 @@ I've written two different articles about the player psychographics of Timmy, Jo
 
 *   [**Episode 2**](https://media.ormos.uk/37/fb/37fb50b67b14247a6839529acd6801fea440183a9cd8cf6dd7af2f48c920c413.m4a) : *Zendikar* (15.3 MB)
 
-*   [**Episode 1**](http://media.wizards.com/podcasts/magic/drivetoworkep1.m4a) : *Tempest* (13.8 MB)
+*   [**Episode 1**](https://media.ormos.uk/61/c0/61c0609a72981897a4a481800a08d2410862305470f0e0056137b31f67ec20e8.m4a) : *Tempest* (13.8 MB)
 
   
 

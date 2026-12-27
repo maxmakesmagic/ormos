@@ -208,10 +208,10 @@ This podcast is all about the card type tribal—how it came about, how we used 
 
 This podcast is all about the creature keyword from Alpha that we stopped doing for complexity reasons. Today I talk about it and explain its fate.
 
-*   [**Episode 179**](http://media.wizards.com/2014/podcasts/magic/drivetowork179_banding.mp3) : Banding (16.7 MB)
-*   [**Episode 178**](http://media.wizards.com/2014/podcasts/magic/drivetowork178_tribal.mp3) : Tribal (13.7 MB)
-*   [**Episode 177**](http://media.wizards.com/2014/podcasts/magic/drivetowork177_10thingsgoal.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)
-*   [**Episode 176**](http://media.wizards.com/2014/podcasts/magic/drivetowork176_talesfromeurope.mp3) : Tales from Europe (23.5 MB)
-*   [**Episode 175**](http://media.wizards.com/2014/podcasts/magic/drivetowork175_exploratorydesign.mp3) : Exploratory Design (19.5 MB)  
+*   [**Episode 179**](https://media.ormos.uk/46/57/46575e8d6081b4bf64cd68331350c261b8bc237d20f7320c9c8bd580e8e0da91.mp3) : Banding (16.7 MB)
+*   [**Episode 178**](https://media.ormos.uk/46/23/46238fe1abf73559c58d82223d4cb63a42117eb90a6fce0cf89e40f347a38aa0.mp3) : Tribal (13.7 MB)
+*   [**Episode 177**](https://media.ormos.uk/bd/92/bd922e4e256a3e224e9d4fba22fa215d771dcde83dbf2de57be54126f9840a9f.mp3) : 10 Things Every Game Needs: Goal (16.0 MB)
+*   [**Episode 176**](https://media.ormos.uk/98/f7/98f7aed26b409f1cdfeea15d75f7cc3d0061fba65fabdaa3aa94561faae73600.mp3) : Tales from Europe (23.5 MB)
+*   [**Episode 175**](https://media.ormos.uk/aa/d4/aad4c6cdb5f5e4bbdf81ba1852d97f3ee0c6be62b34e078a1ee0627f25b78528.mp3) : Exploratory Design (19.5 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -137,4 +137,4 @@ The deck is a great metagame choice when mono-black is so prevalent, and this cl
 </div>
 </section>
 
-[Download in Magic Online Format](https://web.archive.org/web/20020907000000/http://www.wizards.com/sideboard/images/gpcle02/Jensen090702GPCLE.dec)
+[Download in Magic Online Format](https://media.ormos.uk/9b/dd/9bddc2f9f85f8c5eaef90d536eb00a3e0b69131fd11a9cc4e2b7958b45abb642.dec)

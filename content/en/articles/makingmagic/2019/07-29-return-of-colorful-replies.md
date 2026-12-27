@@ -482,7 +482,7 @@ Until then, may you get some colorful answers of your own.
 
 We have a line we call the innovation products (things like *Conspiracy*, *Unstable*, and *Battlebond*). I'll explain what they are and talk through all the ones we've made thus far.
 
-[Listen and read the transcript](/podcasts/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork657_innovationproducts_Hd8U32Il.mp3)
+[Listen and read the transcript](/podcasts/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2) · [Download MP3 Format](https://media.ormos.uk/25/8e/258e94f2376594db4a60bb25210fa3f13b47c0b5ba61a3552c8e0718e757daa2.mp3?download=1)
 
   
 
@@ -494,8 +494,8 @@ We have a line we call the innovation products (things like *Conspiracy*, *Unsta
 
 In this podcast, I talk about the history of split cards—how they came to be and the many different times we've used them.
 
-[Listen and read the transcript](/podcasts/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork658_splitcards_HjD8ILd3.mp3)
+[Listen and read the transcript](/podcasts/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0) · [Download MP3 Format](https://media.ormos.uk/22/16/221682eea1baabb7ec507d3eeab5eb79ee459bc2b3856b220e9ad1e81f46c1c0.mp3?download=1)
 
-*   [**Episode 656**](/podcasts/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981) *Modern Horizons* · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork656_modernhorizons_fjY49Ii4.mp3)
-*   [**Episode 655**](/podcasts/b57e71ecb1929430b5aea62c8a98b8244102f3ea490c248128e93d60f3e67595) *War of the Spark* Cards, Part 5 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork655_warofthesparkcardspart5_HuwW73Tt.mp3)
-*   [**Episode 654**](/podcasts/4575351f7f317c6a38d40afd061593fda00d990fb1f8753bcc3affa2d2328073) *War of the Spark* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork654_warofthesparkcardspart4_fjE30Iop.mp3)
+*   [**Episode 656**](/podcasts/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981) *Modern Horizons* · [MP3](https://media.ormos.uk/5c/58/5c583fdb4e00cb004067b79254032b8b8e51bee9c61cced69b415def71802981.mp3?download=1)
+*   [**Episode 655**](/podcasts/b57e71ecb1929430b5aea62c8a98b8244102f3ea490c248128e93d60f3e67595) *War of the Spark* Cards, Part 5 · [MP3](https://media.ormos.uk/b5/7e/b57e71ecb1929430b5aea62c8a98b8244102f3ea490c248128e93d60f3e67595.mp3?download=1)
+*   [**Episode 654**](/podcasts/4575351f7f317c6a38d40afd061593fda00d990fb1f8753bcc3affa2d2328073) *War of the Spark* Cards, Part 4 · [MP3](https://media.ormos.uk/45/75/4575351f7f317c6a38d40afd061593fda00d990fb1f8753bcc3affa2d2328073.mp3?download=1)

@@ -198,7 +198,7 @@ Until then, may you do something unsanctioned.
 
 This podcast is part one of a two-part series on a Head-to-Head I did on Twitter about possible changes to the Commander format.
 
-[Listen and read the transcript](/podcasts/4b874354cfb85c929214b1e2f99b258fe6f5e55f2294c917d4c8931e6bc07a87) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork711_h2hcommanderpart1_AbwUd243.mp3)
+[Listen and read the transcript](/podcasts/4b874354cfb85c929214b1e2f99b258fe6f5e55f2294c917d4c8931e6bc07a87) · [Download MP3 Format](https://media.ormos.uk/4b/87/4b874354cfb85c929214b1e2f99b258fe6f5e55f2294c917d4c8931e6bc07a87.mp3?download=1)
 
   
 
@@ -208,8 +208,8 @@ This podcast is part one of a two-part series on a Head-to-Head I did on Twitter
 
 In this podcast, I talk about the design of *Theros Beyond Death*.
 
-[Listen and read the transcript](/podcasts/2c4963561bd5c8a1887a150165d75a6f7a1f2a15556e2425a7c206b504aa7f1d) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork712_thb_akDje92U.mp3)
+[Listen and read the transcript](/podcasts/2c4963561bd5c8a1887a150165d75a6f7a1f2a15556e2425a7c206b504aa7f1d) · [Download MP3 Format](https://media.ormos.uk/2c/49/2c4963561bd5c8a1887a150165d75a6f7a1f2a15556e2425a7c206b504aa7f1d.mp3?download=1)
 
-*   [**Episode 710**](/podcasts/8a2fa319452260da5bbcf16c0d97115fffed6b1331dacbd8b1fac82c59447431) Success Paralysis · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork710_successparalysis_L3Ido9Os.mp3)
+*   [**Episode 710**](/podcasts/8a2fa319452260da5bbcf16c0d97115fffed6b1331dacbd8b1fac82c59447431) Success Paralysis · [MP3](https://media.ormos.uk/8a/2f/8a2fa319452260da5bbcf16c0d97115fffed6b1331dacbd8b1fac82c59447431.mp3?download=1)
 *   [**Episode 709**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork709_blackred_Kld2Ud9O.mp3) Black-Red
-*   [**Episode 708**](/podcasts/782933d65bd09cd097f855cf02da30b8851e952d0bff16e1b59b1b9da37d1e41) *Tempest* Cards, Part 4 · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork708_tempestcardspart4_JhT39OlI.mp3)
+*   [**Episode 708**](/podcasts/782933d65bd09cd097f855cf02da30b8851e952d0bff16e1b59b1b9da37d1e41) *Tempest* Cards, Part 4 · [MP3](https://media.ormos.uk/78/29/782933d65bd09cd097f855cf02da30b8851e952d0bff16e1b59b1b9da37d1e41.mp3?download=1)

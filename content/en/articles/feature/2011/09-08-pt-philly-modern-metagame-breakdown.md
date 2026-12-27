@@ -129,4 +129,4 @@ As awesome as a new format with tons of cards available is, and as great as a di
 > *   There were 26 draws in the tournament. 15 of them were in the final round.
 > *   There were 208 matches in Round 1 and 53 in Round 16. So about a 75% of the field was no longer playing by the end of the Swiss.
 
-I've included the full deck on deck breakdown. You can download it by clicking [here](https://web.archive.org/web/20110908000000/http://media.wizards.com/images/magic/daily/features/PhiladelphiaModernMetagameSummary.xlsx) (30 KB download).
+I've included the full deck on deck breakdown. You can download it by clicking [here](https://media.ormos.uk/1f/12/1f120d3c24d3cc38c5a6c0620579414671b86a6b1de43a8def07aa8752ad9ef1.xlsx) (30 KB download).

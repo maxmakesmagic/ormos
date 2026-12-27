@@ -18,7 +18,7 @@ thumb: https://i.ormos.uk/4e/9b/4e9bc43ee034914c9d4d00a79fbf2877ef04115615a314fc
 art: https://i.ormos.uk/cd/6d/cd6d0ab6ded8db85b88b7f7a75c7669acaffa1082e018c4216e0a7c809dc091b.webp
 art_source: https://media.wizards.com/2017/images/magic/E02/X6vpfVEg9e.jpg
 ---
-[Watch the video](https://web.archive.org/web/20180102204814/https://magic.wizards.com/sites/mtg/files/yLO8Nmh6MN.mp4.mp4)
+[Watch the video](https://media.ormos.uk/09/92/0992ec78afc73f0186314fc77205d9beff6cccb3a1349387efc3445297a8e600.mp4)
 
 ![The Golden City Awaits](https://i.ormos.uk/cd/20/cd20ad87c8b15488650afd3cc120b1a3a039b0f9bd6149c50061cb8b3c9d125c.png)
 

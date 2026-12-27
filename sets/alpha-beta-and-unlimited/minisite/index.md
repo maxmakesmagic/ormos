@@ -15,11 +15,11 @@ These first 10 million cards sold out quickly, and in December 1993, the *Unlimi
 
 Spoiler List · Checklist · Other Languages
 
-Alpha · [76K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha-Beta-Unlm.txt) · [16K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha_Beta_Unl_Checklist.txt) · None
+Alpha · [76K File](https://media.ormos.uk/ff/48/ff485168a65e96f39056a1f690ddc05a47cc299b9b75444d372976245557398e.txt) · [16K File](https://media.ormos.uk/32/a2/32a2b077fc39e738869fcc114e4f83b48109576d22898bf7691ead0cca6afc0b.txt) · None
 
-Beta · [76K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha-Beta-Unlm.txt) · [16K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha_Beta_Unl_Checklist.txt) · None
+Beta · [76K File](https://media.ormos.uk/ff/48/ff485168a65e96f39056a1f690ddc05a47cc299b9b75444d372976245557398e.txt) · [16K File](https://media.ormos.uk/32/a2/32a2b077fc39e738869fcc114e4f83b48109576d22898bf7691ead0cca6afc0b.txt) · None
 
-*Unlimited* · [76K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha-Beta-Unlm.txt) · [16K File](https://web.archive.org/web/20090603131334/https://www.wizards.com/magic/generic/cardlists/Alpha_Beta_Unl_Checklist.txt) · None
+*Unlimited* · [76K File](https://media.ormos.uk/ff/48/ff485168a65e96f39056a1f690ddc05a47cc299b9b75444d372976245557398e.txt) · [16K File](https://media.ormos.uk/32/a2/32a2b077fc39e738869fcc114e4f83b48109576d22898bf7691ead0cca6afc0b.txt) · None
 
 **Frequently Asked Questions**:
 

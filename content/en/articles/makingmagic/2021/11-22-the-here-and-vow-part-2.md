@@ -328,7 +328,7 @@ Until then, may you enjoy the festivities of *Innistrad: Crimson Vow*.
 
 I sit down with Designer Chris Mooney, and we talk about the design of *Innistrad: Crimson Vow*, especially some of the top-down card designs for Vampires and weddings.
 
-[Listen and read the transcript](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
+[Listen and read the transcript](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) · [Download MP3 Format](https://media.ormos.uk/98/ee/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567.mp3?download=1)
 
   
 
@@ -338,8 +338,8 @@ I sit down with Designer Chris Mooney, and we talk about the design of *Innistra
 
 I walk through the larger design story of *Innistrad: Crimson Vow*.
 
-[Listen and read the transcript](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
+[Listen and read the transcript](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) · [Download MP3 Format](https://media.ormos.uk/0a/95/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a.mp3?download=1)
 
 *   [**Episode 886**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3) Set Sizes
-*   [**Episode 885**](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) *Amonkhet* with Ethan Fleischer · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork885_amonkhetwithethan_su237shd.mp3)
-*   [**Episode 884**](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) Color Pie Changes 2021, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork884_colorpiechangespart2_J28sdhwy.mp3)
+*   [**Episode 885**](/podcasts/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a) *Amonkhet* with Ethan Fleischer · [MP3](https://media.ormos.uk/99/a9/99a96d76be5250ccbce5acdbf4e8687241712dd9304bc2384a6a4eca4c5ed90a.mp3?download=1)
+*   [**Episode 884**](/podcasts/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118) Color Pie Changes 2021, Part 2 · [MP3](https://media.ormos.uk/29/28/2928f4e868e5ae2fe8cfd75cae7c7ef612350b5a5ef45bb5f2e5901386559118.mp3?download=1)

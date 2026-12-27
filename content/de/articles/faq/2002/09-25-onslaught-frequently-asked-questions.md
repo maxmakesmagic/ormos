@@ -1106,7 +1106,7 @@ render_recovery:
 ---
 ### 
 
-*[Text version of this FAQ](https://web.archive.org/web/20020925000000/http://www.wizards.com/magic/expert/onslaught/on_faq_de.rtf)*
+*[Text version of this FAQ](https://media.ormos.uk/1e/91/1e91bd3eb6a081589d9c825a267b6672fc7d4c3d6c7880e3f61401cde3d50267.rtf)*
 
 ![](http://www.wizards.com/global/images/magic_ONlogoDE_image.jpg)
 

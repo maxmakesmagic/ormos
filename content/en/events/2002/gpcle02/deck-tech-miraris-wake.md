@@ -495,7 +495,7 @@ Will Mirari's Wake break up the trinity of mono-black, blue/green, and blue/whit
 </div>
 </section>
 
-[Download in Magic Online Format](https://web.archive.org/web/20051117211623/http://www.wizards.com/sideboard/images/gpcle02/Harvey090702GPCLE.dec)
+[Download in Magic Online Format](https://media.ormos.uk/01/21/01219d47bf811e043c0ceb80c21bca2a4dc62be9f2cdf32e958f3b745d06a077.dec)
 
 <section class="archive-deck" data-deck>
 <h2>Four-Color Wake</h2>
@@ -557,4 +557,4 @@ Will Mirari's Wake break up the trinity of mono-black, blue/green, and blue/whit
 </div>
 </section>
 
-[Download in Magic Online Format](https://web.archive.org/web/20051117211623/http://www.wizards.com/sideboard/images/gpcle02/Chapin090702GPCLE.dec)
+[Download in Magic Online Format](https://media.ormos.uk/85/7e/857e79dd5298a472acb194e699f6fa819aeefbdea3507667d886ed7fa5568648.dec)

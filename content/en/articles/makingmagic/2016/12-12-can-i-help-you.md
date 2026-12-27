@@ -361,14 +361,14 @@ render_recovery: []
 
 * * *
 
-**"[Drive to Work #390—*Urza's Destiny*, Part 4](http://media.wizards.com/2016/podcasts/magic/drivetowork390_urzapart4.mp3)"**
+**"[Drive to Work #390—*Urza's Destiny*, Part 4](https://media.ormos.uk/c3/bd/c3bd723b9149181a4314860d67ad358ec9abf8d376b1e9c195d5bcccec8728d8.m4a)"**
 
 This is part four of a four-part series on the design of *Urza's Destiny*.
 
-**"[Drive to Work #391—Cohesion](http://media.wizards.com/2016/podcasts/magic/drivetowork391_cohesion.mp3)"**
+**"[Drive to Work #391—Cohesion](https://media.ormos.uk/cc/b9/ccb9174a52495314b38e0f1db68814287aaf7d13658756b09fef176aeccbff49.m4a)"**
 
 In this podcast, I talk about an important aspect of card design.
 
-*   [**Episode 389**](http://media.wizards.com/2016/podcasts/magic/drivetowork389_urzapart3.mp3) *Urza's Destiny*, Part 3 (29.0 MB)
-*   [**Episode 388**](http://media.wizards.com/2016/podcasts/magic/drivetowork388_urzapart2.mp3) *Urza's Destiny*, Part 2 (21.7 MB)
-*   [**Episode 387**](http://media.wizards.com/2016/podcasts/magic/drivetowork387_urzapart1.mp3) *Urza's Destiny*, Part 1 (25.9 MB)
+*   [**Episode 389**](https://media.ormos.uk/25/a3/25a32a20692e69469ef00b9f9efde5f9d5fcc78572f4878152098dc577dc8001.m4a) *Urza's Destiny*, Part 3 (29.0 MB)
+*   [**Episode 388**](https://media.ormos.uk/04/05/040551a3a15627ede151129100862d62764a85b4f7c973b652844c3d1dbd970e.m4a) *Urza's Destiny*, Part 2 (21.7 MB)
+*   [**Episode 387**](https://media.ormos.uk/ee/17/ee17d7d017aab8e5a03a6108a105d85328acc72bf80fc001225eb52f07597458.m4a) *Urza's Destiny*, Part 1 (25.9 MB)

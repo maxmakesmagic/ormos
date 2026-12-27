@@ -77,7 +77,7 @@ Includes two 30-card decks, one 14-card booster, a collectable premium card, two
 
 **Languages:** English, French, Italian, Japanese, Portuguese (Brazil), Spanish, German, Chinese Simplified, Chinese Traditional
 
-[FAQ](https://web.archive.org/web/20160718093745/http://archive.wizards.com/magic/products/EighthEdition_FAQ_EN.rtf) (or download as [DOC](https://web.archive.org/web/20160718093745/http://archive.wizards.com/dci/downloads/EighthEdition_FAQ_EN.rtf))
+[FAQ](https://media.ormos.uk/e8/84/e884b3d1e746b03d98e1c99b42537faf9399d8d7148e673cadd01dcfdbb7640e.rtf) (or download as [DOC](https://media.ormos.uk/e8/84/e884b3d1e746b03d98e1c99b42537faf9399d8d7148e673cadd01dcfdbb7640e.rtf))
 
 **Game Design and Development:** Randy Buehler Jr., Elaine Chase, Michael Donais, Robert Gutschera, William Jockusch, and Mark Rosewater, with contributions from Paul Barclay, Kierin Chase, and Brady Dommermuth
 

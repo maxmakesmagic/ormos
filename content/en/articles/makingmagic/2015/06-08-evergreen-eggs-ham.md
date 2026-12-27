@@ -1166,10 +1166,10 @@ This is the fourth and final part of my four-part series on the design of *Dark 
 
 This is the seventh podcast on my series on two-color pairs.
 
-*   **[Episode 233](http://media.wizards.com/2015/podcasts/magic/drivetowork233_bluered.mp3)** Blue/Red (19.1 MB)
-*   [**Episode 232**](http://media.wizards.com/2015/podcasts/magic/drivetowork232_darkascensionpart4.mp3) Dark Ascension, Part 4 (19.4 MB)
-*   **[**Episode 231**](http://media.wizards.com/2015/podcasts/magic/drivetowork231_darkascensionpart3.mp3)** Dark Ascension, Part 3 (15.8 MB)
-*   **[Episode 230](http://media.wizards.com/2015/podcasts/magic/drivetowork230_darkascensionpart2.mp3)** Dark Ascension, Part 2 (14.0 MB)
-*   **[Episode 229](http://media.wizards.com/2015/podcasts/magic/drivetowork229_darkascensionpart1.mp3)** Dark Ascension, Part 1 (16.0 MB)  
+*   **[Episode 233](https://media.ormos.uk/d9/75/d9757e4f2de9776e348e7652545dd78eb09058fc9889b1bd214109a6ab97833c.mp3)** Blue/Red (19.1 MB)
+*   [**Episode 232**](https://media.ormos.uk/4e/bd/4ebd955580a8d99ca6d2b2b17fafd0b87ad5725ada0861d6017dd2d1cd2e07b7.mp3) Dark Ascension, Part 4 (19.4 MB)
+*   **[**Episode 231**](https://media.ormos.uk/65/c0/65c0b89fd1b8575361d7e059daf0da06bb09518f75dcfeb3fc885d6cc7b36a64.mp3)** Dark Ascension, Part 3 (15.8 MB)
+*   **[Episode 230](https://media.ormos.uk/1f/bc/1fbc37b621c63dfa4043dfe1b4401b374ebfdbffdc144a9fbf76127152e00596.mp3)** Dark Ascension, Part 2 (14.0 MB)
+*   **[Episode 229](https://media.ormos.uk/c9/b1/c9b15c25f28c395eace12ac70c704e243eda08bf0f7ecd67f902a4a5f8917eb3.mp3)** Dark Ascension, Part 1 (16.0 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

@@ -61,7 +61,7 @@ Get 36 booster packs to build your collection or play with friends. Each pack co
 
 This 15-card pack contains some of the most sought-after cards in the set, including: 1 foil, full-art Demigod, God, or Planeswalker, 1 foil rare/mythic rare, 2 foil Nyx Basic Lands, and more!
 
-[Watch the video](https://media.magic.wizards.com/images/card/dlpbub1mdu_en.mp4)
+[Watch the video](https://media.ormos.uk/a4/4b/a44b0c9e5f2bfef3fc22afdc082c1811e791f8b0ba0f60630c0e621c173ccb75.mp4)
 
 ### Play Now on MTG Arena
 
@@ -69,15 +69,15 @@ New Set. New Challenge. Play the latest cards, build decks for any playstyle, an
 
 [Play Free](https://web.archive.org/web/20200130025021/https://magic.wizards.com/mtgarena)
 
-[Watch the video](https://media.magic.wizards.com/images/card/bjtdbjqhmp-en.mp4)
+[Watch the video](https://media.ormos.uk/c4/0a/c40a8f8f3c8cd5cc6a1cd240804a031102cd0ac8914ef7ad116758d5f7d5a47d.mp4)
 
 ### New to Magic? No problem.
 
 The Deckbuilders Toolkit, Theme Boosters, and pre-built Planeswalker Decks are great tools to learn the basics and easy to pick up and play!
 
-[Watch the video](https://media.wizards.com/2019/images/magic/thb/product/CwHwIl7kKH.mp4)
+[Watch the video](https://media.ormos.uk/ef/d7/efd7df881db6db1d00a90f54e620fab3d4eb920fa5921a96f6be009c9d68850a.mp4)
 
-[Watch the video](https://media.magic.wizards.com/images/card/qegsckd.mp4)
+[Watch the video](https://media.ormos.uk/ab/0e/ab0e1780afc57f40eb03ef0910b3c4afa10cb4c97b1aaf1af4fa03f97b731313.mp4)
 
 [Tabletop Theros Beyond Death - Prerelease Pre-register today and secure your seat. Jan 17 - 19](https://web.archive.org/web/20200130025021/https://magic.wizards.com/event-types/prerelease)
 

@@ -105,4 +105,4 @@ In the meantime keep watching **magicthegathering.com** for four weeks of previe
 
 #### FAQs
 
-*   [*Masters Edition 2 FAQ*](https://web.archive.org/web/20080820000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/EN_MTGME2%20FAQ%20080918.txt "Click to view 'EN.txt'.")
+*   [*Masters Edition 2 FAQ*](https://media.ormos.uk/30/6c/306c3a325491a7067e4af5bc82bff382d70b9b09f11236d74ac299a287c376ca.txt "Click to view 'EN.txt'.")

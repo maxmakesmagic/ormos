@@ -116,7 +116,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Diego%20Ostrovich.dec)**
+**[](https://media.ormos.uk/85/47/8547235878bf40e74858b516f10f0ea95722e7dcc36537ccfc4fe452858e9573.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__squirrel_opposition">
 <h2>2002 Worlds (Type 2): Squirrel Opposition</h2>
@@ -188,7 +188,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Sim%20Han%20How.dec)**
+**[](https://media.ormos.uk/1b/f5/1bf5901e28d5bcac06af09e1134bfc6a47795da7355530571acb656efa3b3815.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__ub_psychatog">
 <h2>2002 Worlds (Type 2): UB Psychatog</h2>
@@ -255,7 +255,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20John%20Larkin.dec)**
+**[](https://media.ormos.uk/97/ff/97fff3cfcd777491c6b98a4382687aca307e08a52ecd243cd14d1ca47035a305.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__rub_psychatog">
 <h2>2002 Worlds (Type 2): RUB Psychatog</h2>
@@ -336,7 +336,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Tuomas%20Kotiranta.dec)**
+**[](https://media.ormos.uk/9c/63/9c637349bbd8c0a7d5baab8ef6421e81930f955faa96a7b231aa226c47ad3b23.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__ub_psychatog">
 <h2>2002 Worlds (Type 2): UB Psychatog</h2>
@@ -403,7 +403,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Carlos%20Romao.dec)**
+**[](https://media.ormos.uk/3b/a2/3ba2cbbea1188829048aa70a71b9741a7f2e00a8a3ea2e8478fd603773551b87.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__ub_psychatog">
 <h2>2002 Worlds (Type 2): UB Psychatog</h2>
@@ -472,7 +472,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Dave%20Humpherys.dec)**
+**[](https://media.ormos.uk/01/f7/01f7fae43d5d52f3e95c7f716fa9bba349bbca0711fceb9abe44dc62bfd8857f.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__rub_psychatog">
 <h2>2002 Worlds (Type 2): RUB Psychatog</h2>
@@ -543,7 +543,7 @@ render_recovery:
 </div>
 </section>
 
-**[](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Mark%20Ziegner.dec)**
+**[](https://media.ormos.uk/25/26/2526b78476afbdc845e7385b0d9af286a87e11611315129aec20ecca745a3a4d.dec)**
 
 <section class="archive-deck" data-deck id="_worlds_type__squirrel_opposition">
 <h2>2002 Worlds (Type 2): Squirrel Opposition</h2>
@@ -618,4 +618,4 @@ render_recovery:
 </div>
 </section>
 
-**[Download Magic Online Deck File](https://web.archive.org/web/20020816000000/http://www.wizards.com/sideboard/images/worlds02/2002%20Worlds%20Ken%20Krouner.dec)**
+**[Download Magic Online Deck File](https://media.ormos.uk/64/d4/64d4e98bd3f6267f328dddf3531a3139d47bd2c22841c62ac21c5df9ba73de0a.dec)**

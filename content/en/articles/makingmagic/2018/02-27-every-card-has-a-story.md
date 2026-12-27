@@ -171,7 +171,7 @@ Until then, may you have as much fun playing *Masters 25* as we did making it.
 
 *Unstable* did something different by having various versions of a card with the same name. This podcast talks about how they happened and the great lengths we went to in order to hide their existence.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork513_unstablevariants.mp3)
+[Download MP3 Format](https://media.ormos.uk/7e/5c/7e5cbc1fb76f7010cdd5d20e6c9916ecc820bc0f1a6fcf07556c9b8e6c602f3c.mp3)
 
  
 
@@ -183,8 +183,8 @@ Until then, may you have as much fun playing *Masters 25* as we did making it.
 
 I traveled to Victoria, Canada, to participate in LoadingReadyRun's inaccurately named but very fun Pre-Prerelease for *Unstable*. This podcast is all about my trip.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork514_unstablepre-prerelease.mp3)
+[Download MP3 Format](https://media.ormos.uk/df/0d/df0d545a7a96d065be474dd54ded63877d9b72563d4d25c1ebdb4ee2051b6266.mp3)
 
-*   [**Episode 512**](http://media.wizards.com/2018/podcasts/magic/drivetowork512_playtestcards.mp3) Playtest Cards (25.7 MB)
-*   [**Episode 511**](http://media.wizards.com/2018/podcasts/magic/drivetowork511_20lessons_lessismore.mp3) 20 Lessons: Less Is More (32.0 MB)
-*   [**Episode 510**](http://media.wizards.com/2018/podcasts/magic/drivetowork510_gds3.mp3) Great Designer Search 3 (40.0 MB)
+*   [**Episode 512**](https://media.ormos.uk/19/d3/19d32193c1276ef11fbe6a0d5350010e4b828a6a2adb922c528ee7dc127dc739.mp3) Playtest Cards (25.7 MB)
+*   [**Episode 511**](https://media.ormos.uk/af/42/af42ac03b1a5fcb32fef0d8c60505077f63864f3d6f2afac0bc2592024399d39.mp3) 20 Lessons: Less Is More (32.0 MB)
+*   [**Episode 510**](https://media.ormos.uk/b8/82/b882597ae91599a2a17a6fab814da396c127f44caa07ba270a4fc39b46de1561.mp3) Great Designer Search 3 (40.0 MB)

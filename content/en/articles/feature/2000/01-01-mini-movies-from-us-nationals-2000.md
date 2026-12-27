@@ -61,4 +61,4 @@ archive_source:
   sha256: 7341369a5f1607e3f63210454bcefafc9e816c80870d3fdc3bd14e19f01b04fb
 render_recovery: []
 ---
-*   \[[view](https://web.archive.org/web/20000101000000/http://magic.wizards.com/sites/mtg/files/movies_legacy_migration/USNAT00/images/DraftMovie.MPG)\] The first draft (599k MPEG)
+*   \[[view](https://media.ormos.uk/d6/bf/d6bf352ed7b79f170adebd10041c903be71b0e8c3eb2c75e389b3a63fdede580.mp4)\] The first draft (599k MPEG)

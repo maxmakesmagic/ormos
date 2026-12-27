@@ -116,7 +116,7 @@ Wizards of the Coast, Inc. assumes no responsibility or liability for player acc
 
 **Kinki Nippon Tourist (KNT), the official travel agency, will coordinate all hotel reservations for participants.** A form will be available at this site in the near future.
 
-**ACCOMMODATION** Kinki Nippon Tourist (KNT), the official travel agency, will coordinate all hotel reservations for participants. Participants wishing to make hotel reservations should complete the attached [Hotel Reservation Form](https://web.archive.org/web/20121110085812/http://www.wizards.com/protour/images/ptyokhotelform.doc) and return it **directly** to KNT by mail or by fax, no later than **April 14, 2003**.
+**ACCOMMODATION** Kinki Nippon Tourist (KNT), the official travel agency, will coordinate all hotel reservations for participants. Participants wishing to make hotel reservations should complete the attached [Hotel Reservation Form](https://media.ormos.uk/7c/c6/7cc68b6d961c1c3d8d8971f8ba3fbc64979300318b50a734b6af8b9598b644e4.doc) and return it **directly** to KNT by mail or by fax, no later than **April 14, 2003**.
 
 It is advisable to make your reservations as early as possible to get the hotel and room price you desire. Please list your first three hotel choices on the application form. Choices will be accommodated on first come first serve basis. No reservation will be confirmed in the absence of full payment of room charge and a \\500 (Japanese Yen) communication fee. Later on, your reservation confirmation will be sent from KNT along with access information to the hotel.
 

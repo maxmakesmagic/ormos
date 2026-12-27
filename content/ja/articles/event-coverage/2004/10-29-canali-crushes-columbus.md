@@ -75,7 +75,7 @@ Randy Buehler and Jonathan Becker take you inside Pro Tour-Columbus with the ret
 
 And if video's your thing, don't forget to check back here on Wednesday for archived footage of Sunday's webcast.
 
-*   [Wrap-Up](http://webcast.wizards.com/04columbus/day3/finals_wrap.zip):Day 3 (5.3 MB zip)
+*   [Wrap-Up](https://media.ormos.uk/3e/4e/3e4e6048547a333406e356b3379f382c62ae608d77ad0b5a02209be56c130bbe.mp4):Day 3 (5.3 MB zip)
 *   [Wrap-Up](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4):Day 2 (4.1 MB zip)
 *   [Deck Tech](https://media.ormos.uk/28/4d/284df21f7921bac61f49a97199fe63f1941d3892711dcb4eb82287536dfd9ce0.mp4): Nicholas West Grabs the Scepter (4.0 MB zip)
 *   [Tutorial](https://media.ormos.uk/e4/47/e447974a917a8d28ccdb59c144cafc48c1f0e517677cb577cb6cdf7804fe0c0f.mp4): Ryuichi Arita Lives Life (5.7 MB zip)

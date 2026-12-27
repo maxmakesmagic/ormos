@@ -324,7 +324,7 @@ Despite having absolutely horrid luck, Lempicki has at least one small consolati
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051117211848/http://www.wizards.com/magic/decks/gpmil02-lempicki_liz.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/af/a8/afa873d50dab1b6940f9e85a72959aaa3714ee9daba7d38df72cca9241969f29.dec)
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Squirrel/Opposition</h2>
@@ -384,4 +384,4 @@ Despite having absolutely horrid luck, Lempicki has at least one small consolati
 </div>
 </section>
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20051117211848/http://www.wizards.com/magic/decks/gpmil02-turian_mike.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/03/12/03126858ae82912c60f29d174e93c50afc64bad92af9fc06da51c999c9bff033.dec)

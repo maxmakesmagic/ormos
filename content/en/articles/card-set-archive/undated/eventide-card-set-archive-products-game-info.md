@@ -79,7 +79,7 @@ Everything you need in one ready-made deck. Includes 60 total cards, a customize
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160719045008/https://archive.wizards.com/dci/downloads/EN_MTGEVE%20FAQ%20070808.doc)
+[FAQ](https://media.ormos.uk/2d/91/2d91cf5098bd012a6f96ddd23986e74998d55b7ea47af7edf2f086e5c5d99c38.doc)
 
 **Initial Concept and Game Design:** Mark Rosewater (lead), Alexis Janson, Kenneth Nagle, Jake Theis, and Brian Tinsman
 
@@ -105,6 +105,6 @@ This plane has two states: one is a sunny utopia with a thriving storybook commu
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/54/e4/54e4ee9c4e987d90f26dedb515e70504ff0c3baab8f14d9c3d2fcd3299fb4acc.png)FAQ](https://web.archive.org/web/20160719045008/http://archive.wizards.com/dci/downloads/EN_MTGEVE%20FAQ%20070808.doc)
+[![](https://i.ormos.uk/54/e4/54e4ee9c4e987d90f26dedb515e70504ff0c3baab8f14d9c3d2fcd3299fb4acc.png)FAQ](https://media.ormos.uk/2d/91/2d91cf5098bd012a6f96ddd23986e74998d55b7ea47af7edf2f086e5c5d99c38.doc)
 
 </div>

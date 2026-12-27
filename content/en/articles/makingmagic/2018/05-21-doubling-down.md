@@ -356,7 +356,7 @@ Until then, may you know the joy of doubling things in *Magic*.
 
 I started a new feature on my Twitter where I polled the audience about various *Magic* design issues. This podcast goes over the issues I asked about and the feedback I received.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork537_pollposition_d3j1pTj3.mp3)
+[Download MP3 Format](https://media.ormos.uk/78/11/78119057d96270bcb523d463f290df5bfef70a52c71fe3da3c777c21312a80bf.mp3)
 
  
 
@@ -368,8 +368,8 @@ I started a new feature on my Twitter where I polled the audience about various 
 
 I was asked to make some "How to" videos for *Magic* (alongside Gaby Spartz). This podcast is all about the day I spent making *Magic* videos.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork538_makingvideos_jT34ctwP.mp3)
+[Download MP3 Format](https://media.ormos.uk/31/f0/31f09400095965518bac7215aa60df26cc6e8b5542d1dce6b6f92c06d4ba28bb.mp3)
 
-*   [**Episode 536**](https://media.wizards.com/2018/podcasts/magic/drivetowork536_LessonsLearnedAmonkhet.mp3) Lessons Learned – Amonkhet
-*   [**Episode 535**](http://media.wizards.com/2018/podcasts/magic/drivetowork535_constructivecriticism.mp3) Morph
-*   [**Episode 534**](https://media.wizards.com/2018/podcasts/magic/drivetowork534_DesigningLegendaries_fv2Og.mp3) Designing Legendaries
+*   [**Episode 536**](https://media.ormos.uk/d6/62/d662754c1ffc9285bc829e48790b33b21b5e19125c1cb672300f703d1ce96300.mp3) Lessons Learned – Amonkhet
+*   [**Episode 535**](https://media.ormos.uk/c2/56/c256bc4a42a9a3da6d8e2cc286ffed0a65b70ff1571e284ddffda17c46afee75.mp3) Morph
+*   [**Episode 534**](https://media.ormos.uk/6b/75/6b7551b787738b9f492bce9233cd749c788630c03992a1597652c6cb2ef9f8fa.mp3) Designing Legendaries

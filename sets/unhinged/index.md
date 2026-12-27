@@ -62,8 +62,8 @@ Will Bad Ass find his true love in this romantic thriller?
 ### Cardlists
 
 - [Sortable Spoiler](/sets/unhinged/spoiler)
-- [Spoiler List (txt)](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/generic/cardlists/Unhinged_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/generic/cardlists/unhinged_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/3d/99/3d99c71364101a781e266aedc40a7ad298b025062c1fee89a131fedca2f56514.txt)
+- [Checklist (txt)](https://media.ormos.uk/cb/5c/cb5ce82191294338a482de00534165c7488e4c5e56e4a539a1c7bb142f9d085f.txt)
 
 ### FAQs
 
@@ -92,10 +92,10 @@ Will Bad Ass find his true love in this romantic thriller?
 
 ![](https://i.ormos.uk/04/5d/045d57bb8f4ace54cce72b6f05e7b3d7cd40deeee02d4c5d2b72e96ffa53c912.jpg)
 
-[1024x768](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_CityOfAss_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_CityOfAss_800x600.jpg)
+[1024x768](https://i.ormos.uk/fb/cd/fbcda5ec5554d9d37678c5787dc0ca620dec8c0a0be8e1af9d426ea0709b9049.jpg)\
+[800x600](https://i.ormos.uk/39/2a/392a50bdd82590df2c1d8695828876277de3e9cbf77d571f90e902e9efa2ae12.jpg)
 
 ![](https://i.ormos.uk/76/a0/76a05586e1b0d0500bd5ad68fb12352001e55b4c54b830c322c68ea0b991661f.jpg)
 
-[1024x768](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_WhenFluffyBunniesAttack_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070930031156/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_WhenFluffyBunniesAttack_800x600.jpg)
+[1024x768](https://i.ormos.uk/ca/89/ca89b15a19820b66492224bfe3d7d4e055f48b35d3ea882742171b926f4850ed.jpg)\
+[800x600](https://i.ormos.uk/77/7a/777a74add033ce3372f517208f3aaca57d5f5600cc4c8b58fb4280cce73f3b1e.jpg)

@@ -94,7 +94,7 @@ It's finally here. *Ravnica, City of Gold*, I mean *Guilds*. There are [prerelea
 
 ### From The FAQ
 
-Last week we talked about *Ravnica's* new dredge mechanic. The [*Ravnica* FAQ](https://web.archive.org/web/20050924000000/http://www.wizards.com/dci/downloads/RAVFAQ083005_EN.doc) was published earlier this week, and we have the official wording for dredge. "Dredge N" means "As long as you have at least N cards in your library, if you would draw a card, instead you may put N cards from the top of your library into your graveyard and return this card from your graveyard to your hand." While there is a slight difference between the final text and the reminder text, it's the final text that matters. Candidly, this is all for the best, as the more formal version doesn't allow loop loopholes. 
+Last week we talked about *Ravnica's* new dredge mechanic. The [*Ravnica* FAQ](https://media.ormos.uk/a8/62/a86243fb012bef45424ff4f55d551c74a9e904dcf66e847382e0773795691250.doc) was published earlier this week, and we have the official wording for dredge. "Dredge N" means "As long as you have at least N cards in your library, if you would draw a card, instead you may put N cards from the top of your library into your graveyard and return this card from your graveyard to your hand." While there is a slight difference between the final text and the reminder text, it's the final text that matters. Candidly, this is all for the best, as the more formal version doesn't allow loop loopholes. 
 
 Some other adjustments to the FAQ, courtesy of Mark Gottlieb: Under the "Hybrid Cards" section, it erroneously says this:
 

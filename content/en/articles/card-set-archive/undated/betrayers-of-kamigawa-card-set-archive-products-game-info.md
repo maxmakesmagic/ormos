@@ -80,7 +80,7 @@ Turn the tables on your opponents with Ninja, Patrons, and Genju—yes, even the
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-FAQ (or [download as DOC](https://web.archive.org/web/20160719045003/http://archive.wizards.com/dci/downloads/BOKFAQ010605_EN.doc))
+FAQ (or [download as DOC](https://media.ormos.uk/69/6a/696a80985ac6c82f80a8d0a65abb41e2cb33d9b795efb469385127c5c63fb302.doc))
 
 **Game Design:** Mike Elliott (lead) and Randy Buehler Jr.
 

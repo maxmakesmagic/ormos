@@ -113,7 +113,7 @@ Pro Tour Challenge Event Details
 
 IMPORTANT NOTE: Pro Tour Challenge qualification does not guarantee prizes. You must participate in the Challenge event at the corresponding Pro Tour in order to be eligible for the Challenge prizes.
 
-You must have a signed waiver and consent form to compete in the Pro Tour Challenge. You may [download required forms](http://www.wizards.com/dci/downloads/Consent_and_Release_Form_2013.pdf); they will also be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
+You must have a signed waiver and consent form to compete in the Pro Tour Challenge. You may [download required forms](https://media.ormos.uk/40/2c/402cfb9e17026762b2919eb61a729eab42ece2b270b3766e56652898bdb3ed1a.pdf); they will also be available onsite. **Minors must have a parent or guardian's signature on these forms. Minors will not be able to register or play unless we receive a waiver signed by a parent or guardian. No exceptions!**
 
 Bring these forms with you to registration. We will make forms available for competitors at registration, if necessary.
 

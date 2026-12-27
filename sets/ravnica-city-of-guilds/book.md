@@ -29,7 +29,7 @@ Something dark is moving within the guilds of Ravnica.
 
 This is the first title in an exciting trilogy dealing with the new Magic: The Gathering expansion sets. It will give players a sneak peek at the upcoming card releases.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20060513165953/http://www.wizards.com/books/downloads/products_magicnovel_969887400.zip)
+[Read a sample chapter (ZIP)](https://media.ormos.uk/64/8f/648ffbc2221549009c86ec169b05733f438aa7d3d8ddda0bcf04e10d47f9dedb.zip)
 
 | Book | Ravnica |
 |---|---|

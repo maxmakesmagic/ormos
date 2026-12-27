@@ -76,13 +76,13 @@ To learn more, go to [the Time Spiral book product page](https://ww2.wizards.com
 ## Downloadable Rules Primers
 
 - [English Rules Primer](/sets/time-spiral/primer)
-- [Japanese Rules Primer](https://web.archive.org/web/20080330192209/http://www.wizards.com/dci/downloads/JA%20MTGTSP%20primer%20A%20081806.rtf)
-- [French Rules Primer](https://web.archive.org/web/20080330192209/http://www.wizards.com/dci/downloads/FR%20MTGTSP%20primer%20A%20081806.rtf)
-- [Italian Rules Primer](https://web.archive.org/web/20080330192209/http://www.wizards.com/dci/downloads/IT%20MTGTSP%20primer%20A%20081806.rtf)
-- [Chinese Simplified Rules Primer](https://web.archive.org/web/20080330192209/http://www.wizards.com/dci/downloads/CS%20MTGTSP%20primer%20A%20081806.rtf)
+- [Japanese Rules Primer](https://media.ormos.uk/0b/77/0b77801409d9a7cd74ea88c0287752ac8fda3ef03d7e7edbefe3827d4f774f6b.rtf)
+- [French Rules Primer](https://media.ormos.uk/12/f0/12f0b9c8c3e7c1449f0981b0118f24fb2afbf4612c3bd0ab8195a97f4814fde0.rtf)
+- [Italian Rules Primer](https://media.ormos.uk/fc/08/fc08977565a96bba9aaed1be95596eedcfc1ade26bf8fac797a2df6ae089ddae.rtf)
+- [Chinese Simplified Rules Primer](https://media.ormos.uk/93/60/9360324a32ba8c4d22655d5a5883b213fc89d9d6767e229d4ea1fe478206aa5f.rtf)
 - Portuguese Rules Primer (unavailable)
 
-[Portuguese FAQ](https://web.archive.org/web/20090601205414id_/http://www.wizards.com/dci/downloads/PT-BR%20MTGTSP%20FAQ%20081806.rtf)
+[Portuguese FAQ](https://media.ormos.uk/96/0b/960b8e2fbe5b6f3e62ba1c3907a02e84b290da508a047e9a99502ce6492786b0.rtf)
 
 (For the Time Spiral FAQ or any other set's FAQ, go to the [Magic Set FAQs page](https://web.archive.org/web/20080330192209/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 
@@ -90,10 +90,10 @@ To learn more, go to [the Time Spiral book product page](https://ww2.wizards.com
 
 - [Time Spiral Sortable Spoiler](/sets/time-spiral/spoiler)
 - [Time Spiral Timeshifted Sortable Spoiler](/sets/time-spiral/timeshifted)
-- [Time Spiral Spoiler List](https://web.archive.org/web/20080330192209/http://www.wizards.com/magic/generic/cardlists/timespiral_spoiler_en.txt)
-- [Time Spiral Timeshifted Spoiler List](https://web.archive.org/web/20080330192209/http://www.wizards.com/magic/generic/cardlists/timespiral_timeshifted_spoiler_en.txt)
-- [Time Spiral Checklist](https://web.archive.org/web/20080330192209/http://www.wizards.com/magic/generic/cardlists/timespiral_checklist_en.txt)
-- [Time Spiral Timeshifted Checklist](https://web.archive.org/web/20080330192209/http://www.wizards.com/magic/generic/cardlists/timespiral_timeshifted_checklist_en.txt)
+- [Time Spiral Spoiler List](https://media.ormos.uk/98/5b/985b20a0a038b213da14e06b241226e2d384d37c4b1c019fee12ebfd7c7e5041.txt)
+- [Time Spiral Timeshifted Spoiler List](https://media.ormos.uk/4e/db/4edb3a40cd488c04b10c28617ea9169dbbfa7bb220978bd6e3f96af0e2358132.txt)
+- [Time Spiral Checklist](https://media.ormos.uk/6b/7f/6b7f9f6c282569744cd61c03ec2b235483676f882f58eaedcbdefeaf370f0e14.txt)
+- [Time Spiral Timeshifted Checklist](https://media.ormos.uk/8b/ef/8bef0f8139b906cfa2b9623469986ec3dbecf546ef8677b286c4b596fcf0b6a1.txt)
 
 **Information So Far**
 

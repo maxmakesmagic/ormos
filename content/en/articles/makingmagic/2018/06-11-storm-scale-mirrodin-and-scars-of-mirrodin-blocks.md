@@ -764,7 +764,7 @@ Until then, may you rediscover what the *Mirrodin* and *Scars of Mirrodin* block
 
 In this podcast, I talk about my days doing stand-up comedy and the lessons I learned that applied to *Magic* design.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork543_standupcomedy_Hl1t3Dzx.mp3)
+[Download MP3 Format](https://media.ormos.uk/b8/fe/b8fec079de41d72bd37ba7a21f834fb5806910b4876c0e32a4a080b8b94f744f.mp3)
 
  
 
@@ -776,8 +776,8 @@ In this podcast, I talk about my days doing stand-up comedy and the lessons I le
 
 The *Great Designers Search 3* was plugging along behind the scenes when I recorded this, so I checked in to give you some info on how it was going.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork544_gds3checkin_y0ki1O53.mp3)
+[Download MP3 Format](https://media.ormos.uk/52/f1/52f164ed6cb91b19ff3875d9faca8b930b587024ed981b8c2996a458935edd3b.mp3)
 
-*   [**Episode 542**](https://media.wizards.com/2018/podcasts/magic/drivetowork542_dominariapart3_uHoQ7nIi.mp3) *Dominaria*, Part 3
-*   [**Episode 541**](https://media.wizards.com/2018/podcasts/magic/drivetowork541_dominariapart2_xTvW2zYY.mp3) *Dominaria*, Part 2
-*   [**Episode 540**](https://media.wizards.com/2018/podcasts/magic/drivetowork540_dominariapart1_3tYb975F.mp3) *Dominaria*, Part 1
+*   [**Episode 542**](https://media.ormos.uk/32/38/3238e8dbae9505fb2cfc0bdc0096663f8c8357a26d3066a9f5fc07eb67593301.mp3) *Dominaria*, Part 3
+*   [**Episode 541**](https://media.ormos.uk/d5/a8/d5a89563fa67ad32e11f31c8106bb95224113621d38cf3e64333e7b203a9b3f2.mp3) *Dominaria*, Part 2
+*   [**Episode 540**](https://media.ormos.uk/62/e0/62e02248d189dcca75c1ec1c45787f6548ef7fd44a34b94b2f1291c1c2044208.mp3) *Dominaria*, Part 1

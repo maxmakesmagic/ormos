@@ -204,10 +204,10 @@ A number of players have communicated that they were upset that *Theros* block w
 
 This is the first part of a multi-part series on the design of the set *Onslaught*.
 
-*   [**Episode 163**](http://media.wizards.com/2014/podcasts/magic/drivetowork163_onslaughtpart1.mp3) : *Onslaught, Part 1* (13.3 MB)
-*   [**Episode 162**](http://media.wizards.com/2014/podcasts/magic/drivetowork162_enchantmentworld.mp3) : *Enchantment* (14.3 MB)
-*   [**Episode 161**](http://media.wizards.com/2014/podcasts/magic/drivetowork161_designspace.mp3) : *Design Space* (14.1 MB)
-*   [**Episode 160**](http://media.wizards.com/2014/podcasts/magic/drivetowork160_2003.mp3) : *2003* (14.4 MB)
-*   [**Episode 159**](http://media.wizards.com/2014/podcasts/magic/drivetowork159_blockplanspart2.mp3) : *Block Plans, Part 2* (14.1 MB)  
+*   [**Episode 163**](https://media.ormos.uk/fc/42/fc42f483a9e5683bb5c61b32a6a8ef15d698fdaba80b1dfd7d2cdf90cf7c6af6.mp3) : *Onslaught, Part 1* (13.3 MB)
+*   [**Episode 162**](https://media.ormos.uk/b6/7b/b67bf86c8f52d4fc22c4091771763a50ea90586f4df84f1c36bded66f05e3a2b.mp3) : *Enchantment* (14.3 MB)
+*   [**Episode 161**](https://media.ormos.uk/a8/bf/a8bfa20cf4b8c4b889c0defce4b7102f5918248876e3f5a7e645e09b3612472f.mp3) : *Design Space* (14.1 MB)
+*   [**Episode 160**](https://media.ormos.uk/cb/bd/cbbdab37253f9061d1f9b0bca17a9e1abe15fdebd6d473cf6a978d51e3c55a6c.mp3) : *2003* (14.4 MB)
+*   [**Episode 159**](https://media.ormos.uk/16/ef/16ef45ab1c42463a68f8d89b55612992ee193046c6c674938f8bb98a57d4c9d8.mp3) : *Block Plans, Part 2* (14.1 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

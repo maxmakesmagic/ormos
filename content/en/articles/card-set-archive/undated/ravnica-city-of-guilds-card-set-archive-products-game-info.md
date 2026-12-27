@@ -85,7 +85,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Russian, Chinese Simplified, Spanish
 
-[FAQ](https://web.archive.org/web/20160707021040/https://archive.wizards.com/dci/downloads/RAVFAQ083005_EN.doc)
+[FAQ](https://media.ormos.uk/a8/62/a86243fb012bef45424ff4f55d551c74a9e904dcf66e847382e0773795691250.doc)
 
 **Game Design:** Mark Rosewater (lead), Tyler Bielman, Mike Elliott, Aaron Forsythe, and Richard Garfield
 
@@ -103,6 +103,6 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/cd/43/cd4377be38f2de010fcaf456e4b6b0a8513927983328e491b447793a13977e6c.png)FAQ](https://web.archive.org/web/20160707021040/http://archive.wizards.com/dci/downloads/ravfaq083005_en.doc)
+[![](https://i.ormos.uk/cd/43/cd4377be38f2de010fcaf456e4b6b0a8513927983328e491b447793a13977e6c.png)FAQ](https://media.ormos.uk/a8/62/a86243fb012bef45424ff4f55d551c74a9e904dcf66e847382e0773795691250.doc)
 
 </div>

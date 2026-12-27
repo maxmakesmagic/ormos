@@ -240,7 +240,7 @@ Until then, may all the work make your sets sing.
 
 My eldest daughter and I traveled to New York City to attend Broadwaycon. This podcast talks all about it and how it made me rethink how I do *Magic* design.
 
-[Listen and read the transcript](/podcasts/255f21a7a35ad02a9a47ff5e98756eccf411efb2c35697e7372174ec7a67eac1) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork719_broadwaycon_Ikm2D6pD.mp3)
+[Listen and read the transcript](/podcasts/255f21a7a35ad02a9a47ff5e98756eccf411efb2c35697e7372174ec7a67eac1) · [Download MP3 Format](https://media.ormos.uk/25/5f/255f21a7a35ad02a9a47ff5e98756eccf411efb2c35697e7372174ec7a67eac1.mp3?download=1)
 
   
 
@@ -252,8 +252,8 @@ My eldest daughter and I traveled to New York City to attend Broadwaycon. This p
 
 This is another trivia podcast. I ask about elements of *Magic* and see if you can identify whether it was part of *Magic* at the start of the game back in *Alpha*.
 
-[Listen and read the transcript](/podcasts/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork720_whatwasinalpha_D2maSidj.mp3)
+[Listen and read the transcript](/podcasts/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a) · [Download MP3 Format](https://media.ormos.uk/1d/54/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a.mp3?download=1)
 
 *   [**Episode 718**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork718_greenwhite_ksUd39Ud.mp3) Green-White
-*   [**Episode 717**](/podcasts/61bd4d8f16a192e45a5846aa3af55cf05bc1e4db0fd2d9925ab21b02896f2b24) Making *Un-* Cards · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork717_makinguncards_Hu39sDoA.mp3)
-*   [**Episode 716**](/podcasts/93ba375b87dd32bf7ad1acb063b3665998466223b6ac80c56ebbabdf2aa984c2) *Unsanctioned*, Part 2 · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork716_undp2_Md92HDus.mp3)
+*   [**Episode 717**](/podcasts/61bd4d8f16a192e45a5846aa3af55cf05bc1e4db0fd2d9925ab21b02896f2b24) Making *Un-* Cards · [MP3](https://media.ormos.uk/61/bd/61bd4d8f16a192e45a5846aa3af55cf05bc1e4db0fd2d9925ab21b02896f2b24.mp3?download=1)
+*   [**Episode 716**](/podcasts/93ba375b87dd32bf7ad1acb063b3665998466223b6ac80c56ebbabdf2aa984c2) *Unsanctioned*, Part 2 · [MP3](https://media.ormos.uk/93/ba/93ba375b87dd32bf7ad1acb063b3665998466223b6ac80c56ebbabdf2aa984c2.mp3?download=1)

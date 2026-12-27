@@ -76,7 +76,7 @@ This 350-card **Magic** set includes favorites from the *Visions*, *Mirage*, *Al
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Spanish, Chinese Simplified, Chinese Traditional, Korean
 
-[FAQ](https://web.archive.org/web/20160718094816/http://archive.wizards.com/magic/advanced/6e/C6EFAQ.txt)
+[FAQ](https://media.ormos.uk/ce/c0/cec08a5d3ca66b8643d757ba102cbbf5fac13f587831570590d420fca3fcd2f2.txt)
 
 **Design and Development:** Charlie Cantana, Skaff Elias, Mike Elliott, Williman Jockusch, Beth Moursund, Bill Rose, Mark Rosewater, and Henry Stern
 

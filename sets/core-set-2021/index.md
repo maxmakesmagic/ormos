@@ -28,7 +28,7 @@ thumb: https://i.ormos.uk/4e/3b/4e3bf52dd39a25f40264ec523bece4420de58c12ae976fae
 art: https://i.ormos.uk/d9/f9/d9f903746b2c965060dd89722bedb91fd14a815c79b9642882ddc89dd9108333.webp
 art_source: https://media.wizards.com/2020/images/magic/m21/prod/QW061Lojd7_box.jpg
 ---
-[Watch the video](https://media.wizards.com/2020/images/magic/m21/header/HBcFXe9aNk_1920x500.webm)
+[Watch the video](https://media.ormos.uk/35/6d/356df9ba9d665f64221d7015594ed23a38a553b50a1f2d2ef103bcd962773f8c.webm)
 
 ![Core Set 2021](https://i.ormos.uk/06/a6/06a6e1c31f5aae3e52639c73c3b877eb327ff3cc694ec450d8235cd85e1113e8.png)
 

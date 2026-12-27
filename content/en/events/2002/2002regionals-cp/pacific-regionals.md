@@ -833,7 +833,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/24/e8/24e821e336ca683db6b6677d0825e1957af298694a3e38048884fcbf097b0ea8.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals 3rd Place: B/W Braids</h2>
@@ -891,7 +891,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/71/f6/71f6de09b078d25ad7cd933348dc0b5519621f45c5903faf2bc76b0674787580.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals 4th Place: R/U/G Tempo</h2>
@@ -947,7 +947,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f2/cc/f2cc715551d89da1961b74b53e7ca3318bebc33789737e631a7f2bf52fc6c26b.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals 5th Place: R/B/G Beats</h2>
@@ -1004,7 +1004,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/13/af/13af15c9b09fc14c126e26ca6cc54945d9f96b763cfcaf9db027374a8086a122.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals 6th Place: U/G Madness</h2>
@@ -1061,7 +1061,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/dc/63/dc633832e479a9d012e4ee9a57dfaf283d71186ee79407ab01e38357da462bc5.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals, 7th Place: U/G Madness</h2>
@@ -1117,7 +1117,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/2a/e5/2ae56f7a4629090dec4f0b5df13daf7f7df865649cc0b20c83a1cd931325a425.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Pacific Regionals 8th Place: 4 Color Jumble</h2>
@@ -1179,4 +1179,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204005702/http://www.wizards.com/magic/decks/2002regionals-canadapacific8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/2e/dc/2edcae3cbcd7a6bc762771b9d210bf0b3b3dd983148f2c030d93ab9c3161c770.dec)

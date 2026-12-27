@@ -271,11 +271,11 @@ This is part two of my four-part series on the design of *Avacyn Restored*.
 
 This is part three of my four-part series on the design of *Avacyn Restored*.
 
-*   [******Episode 243******](http://media.wizards.com/2015/podcasts/magic/drivetowork243_avacynrestoredpart3.mp3) *Avacyn Restored*, Part 3 (15.4 MB)
-*   [**Episode 242**](http://media.wizards.com/2015/podcasts/magic/drivetowork242_avacynrestoredpart2.mp3) *Avacyn Restored*, Part 2 (14.8 MB)
-*   **[**Episode 241**](http://media.wizards.com/2015/podcasts/magic/drivetowork241_avacynrestoredpart1.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
-*   [**Episode 240**](http://media.wizards.com/2015/podcasts/magic/drivetowork240_protourwithmelissadetora.mp3) Pro Tour with Melissa DeTora (14.0 MB)
-*   **[Episode 239](http://media.wizards.com/2015/podcasts/magic/drivetowork239_startinginresearchanddevelopment.mp3)** Starting in R&D (15.0 MB)
+*   [******Episode 243******](https://media.ormos.uk/74/30/7430ccbacadfa29c87493a75e8fcd7eebf9120b6e6462cb3aa3ad23466e3b072.mp3) *Avacyn Restored*, Part 3 (15.4 MB)
+*   [**Episode 242**](https://media.ormos.uk/67/df/67df0657a64a175bf1c1de919c5ab3da9a975f7584ba4e184b18c5c2fd25b5f5.mp3) *Avacyn Restored*, Part 2 (14.8 MB)
+*   **[**Episode 241**](https://media.ormos.uk/fa/28/fa28902f6d879bbefcf637822ce34ff9bb13642822eb5ed83b7d0564b21151a3.mp3)** *Avacyn Restored*, Part 1 (14.6 MB)
+*   [**Episode 240**](https://media.ormos.uk/eb/35/eb35cad1f9b12b2514c67ad408150d9c0d69dac21145728a4027fc87252dd872.mp3) Pro Tour with Melissa DeTora (14.0 MB)
+*   **[Episode 239](https://media.ormos.uk/28/c3/28c3c52bb61102f029413441fec01ff82f66cf1dfbee57221eb3cbb357fa725a.mp3)** Starting in R&D (15.0 MB)
 
   
 

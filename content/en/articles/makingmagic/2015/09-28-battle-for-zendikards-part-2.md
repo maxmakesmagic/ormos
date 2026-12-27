@@ -270,10 +270,10 @@ Until then, may you have as much fun rediscovering Zendikar as we did.
 
 This is a two-part podcast series all about the creative process. I talk about my take on how I think the creative process works, with tips about how one can improve at it.
 
-*   [**Episode 265**](http://media.wizards.com/2015/podcasts/magic/drivetowork265_creativeprocesspart2.mp3) Creative Process, Part 2 (18.0 MB)
-*   [**Episode 264**](http://media.wizards.com/2015/podcasts/magic/drivetowork264_creativeprocesspart1.mp3) Creative Process, Part 1 (17.2 MB)
-*   [**Episode 263**](http://media.wizards.com/2015/podcasts/magic/drivetowork263_2012.mp3) 2012 (14.4 MB)
-*   [**Episode 262**](http://media.wizards.com/2015/podcasts/magic/drivetowork262_khansoftarkirpart7.mp3) *Khans of Tarkir*, Part 7 (17.5 MB)
-*   [**Episode 261**](http://media.wizards.com/2015/podcasts/magic/drivetowork261_khansoftarkirpart6.mp3) *Khans of Tarkir*, Part 6 (17.3 MB)
+*   [**Episode 265**](https://media.ormos.uk/96/18/96186ac2e0a3359b6b3cfe6a3fe5178527f35ad87e898a9e34e9c895463463b6.mp3) Creative Process, Part 2 (18.0 MB)
+*   [**Episode 264**](https://media.ormos.uk/ac/99/ac996624d7318bdb413b2ef9b797f67ab329a2939ba319ad42cac4fd853768b1.mp3) Creative Process, Part 1 (17.2 MB)
+*   [**Episode 263**](https://media.ormos.uk/0a/7e/0a7ef22c22480ccb6faad4912c77bef74c0ad54561baef9989f94f12e071e3a7.mp3) 2012 (14.4 MB)
+*   [**Episode 262**](https://media.ormos.uk/e0/9a/e09a31bdc3a97b616b5475ba814211e6a92aefdd8025858c90e346e76dc9da7f.mp3) *Khans of Tarkir*, Part 7 (17.5 MB)
+*   [**Episode 261**](https://media.ormos.uk/a3/e9/a3e9b8b925334856ec1b12989a1f4953d51e80ebb35960373e972a220e9fe6d2.mp3) *Khans of Tarkir*, Part 6 (17.3 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

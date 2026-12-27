@@ -254,7 +254,7 @@ Until then, may one of the *Weatherlight* crew members make it into one of your 
 
 My family went to Chicago to drop off my oldest daughter Rachel at college, so I talk all about how the city of Chicago has intersected with *Magic*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork589_chicago_01yt95Ba.mp3)
+[Download MP3 Format](https://media.ormos.uk/5a/cd/5acdcc85c4a425c91f810f75a1159d7b0ed4cf964009d063b0e598303b34492d.mp3)
 
   
 
@@ -268,8 +268,8 @@ My family went to Chicago to drop off my oldest daughter Rachel at college, so I
 
 As I had just dropped my daughter Rachel off at college, I talk about how a designer has to learn to let go of their work and pass it along to other people.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork590_lettinggo_6YuSlo0.mp3)
+[Download MP3 Format](https://media.ormos.uk/97/7d/977d0c69da40587781843857ba58a9d923fba128aab2954a4226e894db9aaf2c.mp3)
 
-*   [**Episode 588**](https://media.wizards.com/2018/podcasts/magic/drivetowork588_college_IJkl214a.mp3) *Alpha* Playtesters
-*   [**Episode 587**](https://media.wizards.com/2018/podcasts/magic/drivetowork587_setsbyplane_1oP8tTy0.mp3) Sets by Plane
-*   [**Episode 586**](https://media.wizards.com/2018/podcasts/magic/drivetowork586_flickering_Hy2l18iO.mp3) Flickering
+*   [**Episode 588**](https://media.ormos.uk/20/0b/200bcca443361bf1678ed89a9990403b112c83933f5e37d4231af02f0e570f5c.mp3) *Alpha* Playtesters
+*   [**Episode 587**](https://media.ormos.uk/55/b5/55b5057fb1bd8699c3e20f791e2f831f3cfec1d0fe964f6407a3eeaec07d4ac9.mp3) Sets by Plane
+*   [**Episode 586**](https://media.ormos.uk/2c/3a/2c3a0b0a08d0f316ca366b73b770133b52d85c791ca38cebf9cc9086064d8c6f.mp3) Flickering

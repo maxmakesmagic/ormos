@@ -70,7 +70,7 @@ Additional statistical information can be found here:
 *   [Player of the Year Races](https://web.archive.org/web/20220122234232/https://magic.wizards.com/node/238486)
 *   [Top 200 All-Time Money Leaders](https://web.archive.org/web/20220122234232/http://magic.wizards.com/node/252456)
 
-[Click here to download a copy of the statistics as a spreadsheet.](https://web.archive.org/web/20220122234232/http://media.wizards.com/2015/events/2015_hall_of_fame/2015hofstats.xlsx)
+[Click here to download a copy of the statistics as a spreadsheet.](https://media.ormos.uk/f4/7e/f47e635157b8a5734dc1f5c30296f2f8eda380f16abe0db73ee21e1c49bce4c7.xlsx)
 
 | First | Last | # of PTs | MEDIAN | 3-year Median | POY Top 10 | PT Top 8s | PT Wins | PT Top 16s  | PT Top 32s | PT Top 64s  | WC | WC Top 4 | GP Top 8s | GP Wins | Pro Points |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

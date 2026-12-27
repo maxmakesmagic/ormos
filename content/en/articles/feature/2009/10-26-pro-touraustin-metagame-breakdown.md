@@ -281,4 +281,4 @@ Overall, this was a very interesting Pro Tour, and certainly one of the most exc
 
 * * *
 
-You can download a full breakdown of Extended match-ups at Pro Tour–Austin by archetype and variant in [Excel format](https://web.archive.org/web/20091026000000/http://www.wizards.com/mtg/images/daily/features/PT_Austin_2009_Metagame_Analysis.xls) (197 KB)
+You can download a full breakdown of Extended match-ups at Pro Tour–Austin by archetype and variant in [Excel format](https://media.ormos.uk/82/56/8256f41284fb4bd8f32755adef0dee2d2a4533cce47a973ad2a1d4130f0ccf4a.xls) (197 KB)

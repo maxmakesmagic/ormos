@@ -66,8 +66,8 @@ Compiled by Eli Shiffrin, with contributions from Laurie Cheers, Tom Fowler, Car
 Document last modified July 15, 2020
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20200731000000/http://media.wizards.com/2020/downloads/2XM_Release_Notes/EN_MTG2XM_ReleaseNotes_20200715.docx) | [Français](https://web.archive.org/web/20200731000000/http://media.wizards.com/2020/downloads/2XM_Release_Notes/FR_MTG2XM_ReleaseNotes_20200605.docx) | [Deutsch](https://web.archive.org/web/20200731000000/http://media.wizards.com/2020/downloads/2XM_Release_Notes/DE_MTG2XM_ReleaseNotes_20200605.docx)  
-[日本語](https://web.archive.org/web/20200731000000/http://media.wizards.com/2020/downloads/2XM_Release_Notes/JP_MTG2XM_ReleaseNotes_20200605.docx) | [中国话,汉语;中文](https://web.archive.org/web/20200731000000/http://media.wizards.com/2020/downloads/2XM_Release_Notes/CS_MTG2XM_ReleaseNotes_20200605.docx)
+[English](https://media.ormos.uk/a4/5f/a45f12ef92eb5e366650b9cb89f7a3c608e48b07d07986459c3d9311b13fe146.docx) | [Français](https://media.ormos.uk/61/7d/617d0c9351c242082b630b79fcc310b8ee5baf012b76b658b653022c63cfb971.docx) | [Deutsch](https://media.ormos.uk/4e/7b/4e7bf1c6b8c0928bbfd83731a70e5a581d7fd1154f7fe75bac358efc1d3cf46c.docx)  
+[日本語](https://media.ormos.uk/ab/81/ab8180053cf300ff1666e64c013284e1e543186c833a476f180a7f4c7807b223.docx) | [中国话,汉语;中文](https://media.ormos.uk/d5/ca/d5ca77106b1b553468851f6b2b0a0fcd326204a2696548c33fb654a851245c3b.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. Go to [Magic.Wizards.com/Rules](https://web.archive.org/web/20200731000000/http://magic.wizards.com/rules) to find the most up-to-date rules.
 

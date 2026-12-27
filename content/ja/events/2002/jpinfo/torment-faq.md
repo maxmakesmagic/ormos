@@ -47,4 +47,4 @@ render_recovery: []
 ---
 ### 
 
-プレリリースに参加する方は必読！早速 FAQ を[ここ](https://web.archive.org/web/20031015163147/http://www.wizards.com/dci/downloads/JP%20TOR%20FAQ.doc)からダウンロードしましょう！
+プレリリースに参加する方は必読！早速 FAQ を[ここ](https://media.ormos.uk/d8/4c/d84c00a5f03df7bd4db08e1de3902360394a35017fa3dda6a20b743c17211287.doc)からダウンロードしましょう！

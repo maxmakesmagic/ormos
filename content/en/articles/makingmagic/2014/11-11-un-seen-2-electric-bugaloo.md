@@ -558,10 +558,10 @@ Last podcast, I continued a series I called "Lessons Learned," where I talked ab
 
 This podcast starts a new ten-part series about two-color pairs. I start with white-blue.
 
-*   [**Episode 173**](http://media.wizards.com/2014/podcasts/magic/drivetowork173_whiteblue.mp3) : White-Blue (14.2 MB)
-*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.wizards.com/2014/podcasts/magic/drivetowork172_lessonslearnedpart6.mp3)
-*   [**Episode 171**](http://media.wizards.com/2014/podcasts/magic/drivetowork171_lessonslearnedpart5.mp3) : Lessons Learned, Part 5 (13.1 MB)
-*   [**Episode 170**](http://media.wizards.com/2014/podcasts/magic/drivetowork170_2004.mp3) : 2004 (16.1 MB)
-*   [**Episode 169**](http://media.wizards.com/2014/podcasts/magic/drivetowork169_onslaughtpart6.mp3) : *Onslaught,* Part 6 (15.6 MB)  
+*   [**Episode 173**](https://media.ormos.uk/da/72/da72f139721a0fb16c67aaa0015626f3ca8e88a96e6578ccf358446d3f7cfffe.mp3) : White-Blue (14.2 MB)
+*   [**Episode 172**](/podcasts/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd) : Lessons Learned, Part 6 (17.0 MB) · [MP3](https://media.ormos.uk/7a/8a/7a8acd27e93c8510df9f01c333bcb0aa7dd36a4c88c7ab6a0c687c305f5d7ecd.mp3?download=1)
+*   [**Episode 171**](https://media.ormos.uk/a4/6b/a46b6e3d65f61f9dc427ca5fdddcca7e0b2397ce40d57a6afabb8350ef325d2d.mp3) : Lessons Learned, Part 5 (13.1 MB)
+*   [**Episode 170**](https://media.ormos.uk/da/3d/da3d5ca8de71fd3986c13b39627605f5e4e8ebd33ff1839518c3f3a71ce96755.mp3) : 2004 (16.1 MB)
+*   [**Episode 169**](https://media.ormos.uk/a7/8d/a78db7d3fa41b1ec18ef2b1b03e16cf8a76209d622de8c1f6bcf1c17acbabe4a.mp3) : *Onslaught,* Part 6 (15.6 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

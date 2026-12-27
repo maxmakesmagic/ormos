@@ -214,7 +214,7 @@ Until then, may you enjoy the Egyptian influences of *Amonkhet*.
 
 This is another podcast in my "20 Lessons, 20 Podcasts" series with design lessons from my GDC talk. Today's podcast talks about Lesson #12: Don't Design Something to Prove You Can.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork424_20lessons_dontprove.mp3)
+[Download MP3 Format](https://media.ormos.uk/50/dc/50dc99533cafa2f125e6d674f01f8a99269afb0a1d667561da44678eb23b2e8e.m4a)
 
  
 
@@ -226,8 +226,8 @@ This is another podcast in my "20 Lessons, 20 Podcasts" series with design lesso
 
 This podcast is another in my "Lessons Learned" series where I talk about sets I led the design for and the lessons I learned from leading it. In this podcast, I discuss what I learned from leading the design for *Battle for Zendikar*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork425_lessonslearned_bfz.mp3)
+[Download MP3 Format](https://media.ormos.uk/65/6a/656a0be698115be03aa2d2837af2ce131608d1336400c1f2cc2d26298c1d3ac9.m4a)
 
-*   [**Episode 423**](http://media.wizards.com/2017/podcasts/magic/drivetowork423_virtualtour.mp3) Virtual Tour (24.4 MB)
-*   [**Episode 422**](http://media.wizards.com/2017/podcasts/magic/drivetowork422_behindthescenes.mp3) Behind the Scenes (24.9 MB)
-*   [**Episode 421**](http://media.wizards.com/2017/podcasts/magic/drivetowork421_strengthsandweaknesses.mp3) Strengths and Weaknesses (24.1 MB)
+*   [**Episode 423**](https://media.ormos.uk/b9/f5/b9f5bd54903b90147498972fe3f83ebd3a87e2acd6a535026667eda6003565aa.m4a) Virtual Tour (24.4 MB)
+*   [**Episode 422**](https://media.ormos.uk/e1/20/e120c2190ee85a3380af1125aac3998c32a4ebf25e85ac593b2fdd0ecf2788f3.m4a) Behind the Scenes (24.9 MB)
+*   [**Episode 421**](https://media.ormos.uk/2b/5f/2b5f9981f56e497b0ae90752e0efe2fe7a4746726e5f1168218df0089a4bbf45.m4a) Strengths and Weaknesses (24.1 MB)

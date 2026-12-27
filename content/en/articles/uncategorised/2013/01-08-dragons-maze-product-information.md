@@ -97,7 +97,7 @@ Illustration by [Eric Deschamps](https://web.archive.org/web/20130108000000/http
 
 **[Complete *Dragon's Maze* Credits](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/TCG/productarticle.aspx?x=mtg/tcg/dragonsmaze/credits)** 
 
-*   [*Dragon's Maze* FAQ](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/magazine/article.aspx?x=mtg/faq/dgm) (or download [as DOC](https://web.archive.org/web/20130108000000/http://media.wizards.com/images/magic/tcg/products/dgm/EN_MTGDGM_FAQ.doc))
+*   [*Dragon's Maze* FAQ](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/magazine/article.aspx?x=mtg/faq/dgm) (or download [as DOC](https://media.ormos.uk/01/c8/01c872914854e7116936706aa118278681c6bc33785e6ea03ec93257ae05be37.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20130108000000/http://magic.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

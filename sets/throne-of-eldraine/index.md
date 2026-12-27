@@ -27,7 +27,7 @@ thumb: https://i.ormos.uk/74/ca/74ca897ccfc91d214d41a6b0ee0301e4784798bdb5062c85
 art: https://i.ormos.uk/ea/0e/ea0ec631a1310c9246a9ab709e28d451fe27c600b9bc060e422dfef0e7f0219b.webp
 art_source: https://media.wizards.com/2019/images/magic/eld/product/en_QXDlmcNeHk.jpg
 ---
-[Watch the video](https://media.wizards.com/2019/images/magic/eld/jKmHvHIr.mp4)
+[Watch the video](https://media.ormos.uk/d3/42/d34223c6a6c55f51a41520d65bb6f61e4b2623ea3859781127fad0dc4b6227ff.mp4)
 
 ![Throne of Eldraine](https://i.ormos.uk/d6/f9/d6f95bb7c89eec256f6689a890b580d8d8af1505cde57fb64355827d05cd2a2f.png)
 

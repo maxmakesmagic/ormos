@@ -394,7 +394,7 @@ Thanks,
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020419000000/http://www.wizards.com/magic/decks/20020419_turbo_plagiarize_old.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/69/93/69931c74ea8398d79b2ec89d1dad4485ee7bee5ee6655f175fdc9b35d870e324.dec)
 
 This deck looks like quite a reasonable design and a great starting place. I would play with the mana base a little, but first it is time to try it out. Well, after playing the deck for while, you could say that the deck and I did not bond very well. I had a lot of different failures, most of them after sideboarding. The deck was having a big problem with aggressive decks once they brought in enchantment removal. Here is what I learned:
 
@@ -496,6 +496,6 @@ Here is the final list:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020419000000/http://www.wizards.com/magic/decks/20020419_turbo_plagiarize_new.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/70/58/7058a69fa3a0ea165206a2dd8221cc78e5ba34133de03224def56c3548416c99.dec)
 
 Go [here](/en/events/2002/deckclinic/welcome-to-the-deck-clinic) to submit a deck to the Deck Clinic.

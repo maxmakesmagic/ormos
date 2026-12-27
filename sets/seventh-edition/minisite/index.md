@@ -41,9 +41,9 @@ The *Seventh Edition* base set includes randomly inserted black-bordered foil-fi
 
 *Seventh Edition* contains previously released game mechanics from *Alpha* through *Mercadian Masques* and features the **Magic** Core Rules established with *Classic Sixth Edition*.
 
-If you have questions regarding some of the cards and mechanics in Seventh Edition, check out the [**Seventh Edition FAQ**](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/advanced/7e/7EFAQ.txt)
+If you have questions regarding some of the cards and mechanics in Seventh Edition, check out the [**Seventh Edition FAQ**](https://media.ormos.uk/0c/ce/0cce54d07efaa55dd606a8e17623be1c7bbf37f58bd457b518b9f2cc8bb3b769.txt)
 
-Download the [**Seventh Edition Rulebook**](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/advanced/7e/7e_rulebook_en.zip) - English (3MB zipped PDF).
+Download the [**Seventh Edition Rulebook**](https://media.ormos.uk/25/43/2543c7387d616dc02c1ace00df6756e6d9ea6ebd0b0614071a876bcb9935ea2f.zip) - English (3MB zipped PDF).
 
 **Featured Articles**
 
@@ -63,7 +63,7 @@ For a detailed rundown on the set rotation, check out the Sideboard Online's ["W
 
 Spoiler List · Checklist · Other Languages
 
-[.TXT](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/generic/cardlists/7e_spoiler.txt) (120k) · [.TXT](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/generic/cardlists/7e_checklist.txt) (28k) · SP | PT | IT | DE | FR |
+[.TXT](https://media.ormos.uk/58/12/5812102b37293ffa4abdbe208fbc3be802640026df75165099d43292b461fd5b.txt) (120k) · [.TXT](https://media.ormos.uk/67/1d/671d97799506d3271a7fb8ab4f708689fc7e1571fa416ed07128b50816916905.txt) (28k) · SP | PT | IT | DE | FR |
 
 ## Famous Cards
 
@@ -127,11 +127,11 @@ Cardlists & Strategies
 
 Save the BMP files to your hard drive, then select them as your desktop backgrounds!
 
-[640x480](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/advanced/7e/images/Wallpaper/7e_640x480.bmp)
+[640x480](https://i.ormos.uk/e6/70/e670bb696e279b9bb6aecf8758dc9430ebda4c9a1e7c8f8d8cf598df87cf1749.bmp)
 
-[800x600](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/advanced/7e/images/Wallpaper/7e_800x600.bmp)
+[800x600](https://i.ormos.uk/1e/5b/1e5b980ca5a523194e5bc64aa011d2ccbc692a50c409f8bb9fe38311c8235208.bmp)
 
-[1024x768](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/advanced/7e/images/Wallpaper/7e_1024x768.bmp)
+[1024x768](https://i.ormos.uk/1d/2a/1d2af908bc9cd82c2fdae936d27f510b8d9c0a8bf61e0abe1b83c689bff519c1.bmp)
 
 [![](https://i.ormos.uk/39/98/399857d6c76fb30d2ab9b5be9457983e4e50ca79a2d967ee5c5cd756d472ee2f.jpg)](https://web.archive.org/web/20040614215455/http://www.wizards.com/magic/expert/mtgie/welcome.asp)
 

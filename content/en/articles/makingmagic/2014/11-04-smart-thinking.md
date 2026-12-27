@@ -590,10 +590,10 @@ This is another podcast in my "20 Years in 20 Podcasts" series where I am going 
 
 This podcast is another in my "Lessons Learned" series where I talk about the lessons I've learned from sets I've led. This entire podcast is about part one (of two) on the lessons I learned from leading the design of *Scars of Mirrodin*.
 
-*   [**Episode 171**](http://media.wizards.com/2014/podcasts/magic/drivetowork171_lessonslearnedpart5.mp3) : Lessons Learned, Part 5 (13.1 MB)
-*   [**Episode 170**](http://media.wizards.com/2014/podcasts/magic/drivetowork170_2004.mp3) : 2004 (16.1 MB)
-*   [**Episode 169**](http://media.wizards.com/2014/podcasts/magic/drivetowork169_onslaughtpart6.mp3) : *Onslaught,* Part 6 (15.6 MB)
-*   [**Episode 168**](http://media.wizards.com/2014/podcasts/magic/drivetowork168_onslaughtpart5.mp3) : *Onslaught,* Part 5 (12.9 MB)
-*   [**Episode 167**](http://media.wizards.com/2014/podcasts/magic/drivetowork167_onslaughtpart4.mp3) : *Onslaught,* Part 4 (13.0 MB)  
+*   [**Episode 171**](https://media.ormos.uk/a4/6b/a46b6e3d65f61f9dc427ca5fdddcca7e0b2397ce40d57a6afabb8350ef325d2d.mp3) : Lessons Learned, Part 5 (13.1 MB)
+*   [**Episode 170**](https://media.ormos.uk/da/3d/da3d5ca8de71fd3986c13b39627605f5e4e8ebd33ff1839518c3f3a71ce96755.mp3) : 2004 (16.1 MB)
+*   [**Episode 169**](https://media.ormos.uk/a7/8d/a78db7d3fa41b1ec18ef2b1b03e16cf8a76209d622de8c1f6bcf1c17acbabe4a.mp3) : *Onslaught,* Part 6 (15.6 MB)
+*   [**Episode 168**](https://media.ormos.uk/20/da/20da5926ac9e96d9e97f6b9444244dc804001f83b42e975fbbf562d66d87e95f.mp3) : *Onslaught,* Part 5 (12.9 MB)
+*   [**Episode 167**](https://media.ormos.uk/b4/f1/b4f1c9689eae8125ae982641df277cf57655f0deafe6b5d0500ffb84df82e1b4.mp3) : *Onslaught,* Part 4 (13.0 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

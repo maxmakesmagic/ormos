@@ -54,13 +54,13 @@ render_recovery:
 
 Randy Buehler, Mike Flores, Osyp Lebedowicz and Jonathan Becker take you inside Pro Tour-Columbus with the return of **MagicTheGathering.com's** video coverage.
 
-*   [Top 8 Preview](http://webcast.wizards.com/04columbus/day3/pregame.zip) (14 MB zip)
-*   [Quarterfinals 1](http://webcast.wizards.com/04columbus/day3/quarterfinals1.zip) (44 MB zip)
-*   [Quarterfinals 2](http://webcast.wizards.com/04columbus/day3/quarterfinals2.zip) (76 MB zip)
-*   [Semifinals](http://webcast.wizards.com/04columbus/day3/semifinals.zip) (73 MB zip)
-*   [Prelude to the Final](http://webcast.wizards.com/04columbus/day3/halftime.zip) (26 MB zip)
-*   [Final](http://webcast.wizards.com/04columbus/day3/finals.zip): Pierre Canali vs. Shuhei Nakamura (59 MB zip)
-*   [Wrap-Up](http://webcast.wizards.com/04columbus/day3/finals_wrap.zip): Day 3 (5.3 MB zip)
+*   [Top 8 Preview](https://media.ormos.uk/a6/f4/a6f4060b12f13e79d784a570a3f00f62ec66264b846a750f27221b3dcd92a674.mp4) (14 MB zip)
+*   [Quarterfinals 1](https://media.ormos.uk/39/db/39dbdabaa26b05125d5f79b1ed559c15f2063a88149b0254e81cea42512f3123.mp4) (44 MB zip)
+*   [Quarterfinals 2](https://media.ormos.uk/20/e4/20e480f4a6cd1b0f2301e543c027506b40b78b0511eb7276c3f9bb1605da2676.mp4) (76 MB zip)
+*   [Semifinals](https://media.ormos.uk/7a/a8/7aa8d22fdd1eefab54968eacfc0330908e4d6b00e30111d8bcfd46643852b621.mp4) (73 MB zip)
+*   [Prelude to the Final](https://media.ormos.uk/ee/da/eeda56d752d6fd84a570cf89a44c1b03e5ca6b6e78da26eee702e99f9c255b07.mp4) (26 MB zip)
+*   [Final](https://media.ormos.uk/6b/12/6b122d5fb56724d7e729f3e22219c6cc40bfd72d0885bcaff9e4a3c219638471.mp4): Pierre Canali vs. Shuhei Nakamura (59 MB zip)
+*   [Wrap-Up](https://media.ormos.uk/3e/4e/3e4e6048547a333406e356b3379f382c62ae608d77ad0b5a02209be56c130bbe.mp4): Day 3 (5.3 MB zip)
 *   [Wrap-Up](https://media.ormos.uk/b8/25/b825e3319c936c8b32885eb5e6456dd1f96221b2ceee2d442e6c0f85c823fcb0.mp4): Day 2 (4.1 MB zip)
 *   [Wrap-up](https://media.ormos.uk/32/52/32525575132a1ca19fa65796097892677ebe69718bc4549cc10b44b423a11ab1.mp4): Day 1 (5.5 MB zip)
 *   [Tutorial](https://media.ormos.uk/e4/47/e447974a917a8d28ccdb59c144cafc48c1f0e517677cb577cb6cdf7804fe0c0f.mp4): Ryuichi Arita Lives Life (5.7 MB zip)

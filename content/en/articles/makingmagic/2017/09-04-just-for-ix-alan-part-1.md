@@ -336,7 +336,7 @@ Until then, may you appreciate the dedication and hard work of our creative team
 
 For the first time, I review a book. Okay, it's a book about the history of *Magic*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork466_generationdecks.mp3)
+[Download MP3 Format](https://media.ormos.uk/a5/2d/a52de16d5608cd9bbe3162f1e7bfbca46bcb9af01b653768037a21d70ce9dd65.mp3)
 
  
 
@@ -348,8 +348,8 @@ For the first time, I review a book. Okay, it's a book about the history of *Mag
 
 In this podcast, I talk about the many different multicolor blocks we've made and how we went about making them.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork467_multicolorblocks.mp3)
+[Download MP3 Format](https://media.ormos.uk/f7/f6/f7f61b1a8e5ec5758b3d320a3dd4f9db6aa5ea613d210164c9388d9fa35b357b.mp3)
 
-*   [**Episode 465**](http://media.wizards.com/2017/podcasts/magic/drivetowork465_tweaks.mp3) Tweaks (22.1 MB)
-*   [**Episode 464**](http://media.wizards.com/2017/podcasts/magic/drivetowork464_oldformats.mp3) Old Formats (19.0 MB)
-*   [**Episode 463**](http://media.wizards.com/2017/podcasts/magic/drivetowork463_cycles.mp3) Cycles (27.5 MB)
+*   [**Episode 465**](https://media.ormos.uk/b3/1f/b31f6c026bc14d9d96d75f43c530250adb67a115c0de581de0f17c7a8a908426.mp3) Tweaks (22.1 MB)
+*   [**Episode 464**](https://media.ormos.uk/45/8d/458dc508b5b4ea802d01045fe44fbac9c6601262fa041306d3060b42e5748585.mp3) Old Formats (19.0 MB)
+*   [**Episode 463**](https://media.ormos.uk/8e/ee/8eee9623c0fd5e52ce13457702e2c4082d72b2b472285c3b9ede7ac8c38c27e5.mp3) Cycles (27.5 MB)

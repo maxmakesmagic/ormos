@@ -294,10 +294,10 @@ This is part 4 of my 5-part series on the card-by-card designs of *Innistrad*.
 
 This is part 5 of my 5-part series on the card-by-card designs of *Innistrad*.
 
-*   **[**Episode 221**](http://media.wizards.com/2015/podcasts/magic/drivetowork221_innistradscardspart5.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)
-*   **[Episode 220](http://media.wizards.com/2015/podcasts/magic/drivetowork220_innistradcardspart4.mp3)** *Innistrad* Cards, Part 4 (16.3 MB)
-*   **[Episode 219](http://media.wizards.com/2015/podcasts/magic/drivetowork219_greenwhite.mp3)** Green-White (17.2 MB)
-*   **[Episode 218](http://media.wizards.com/2015/podcasts/magic/drivetowork218_innistradcardspart3.mp3)** *Innistrad* Cards, Part 3 (15.0 MB)
-*   [**Episode 217** ](http://media.wizards.com/2015/podcasts/magic/drivetowork217_innistradcardspart2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)  
+*   **[**Episode 221**](https://media.ormos.uk/69/73/6973cc74d43a1e57880acdc5fdd19e013840dad52652533f69a91a6bf0e6ce3b.mp3)** *Innistrad* Cards, Part 5 (15.3 MB)
+*   **[Episode 220](https://media.ormos.uk/63/86/6386adf5a8b2bdbbff9954e71c37ead9d5e1505894f5b4e94784c64265f7c16c.mp3)** *Innistrad* Cards, Part 4 (16.3 MB)
+*   **[Episode 219](https://media.ormos.uk/62/ad/62ad6028b65e872b05dd591e8edf3d6515a9cdacd5c3dbd2aa728b544c95bf2b.mp3)** Green-White (17.2 MB)
+*   **[Episode 218](https://media.ormos.uk/8c/81/8c81aef374ab3382f3a67fe94989a6569d4dffb2eafa5c5ce9b99232156a71ab.mp3)** *Innistrad* Cards, Part 3 (15.0 MB)
+*   [**Episode 217** ](https://media.ormos.uk/8a/b3/8ab36ebf0790907b68bc301bcd78cdf905a48344577154d80e0574b21dd25fd2.mp3)*Innistrad* Cards, Part 2 (15.3 MB)  
 
 *   [**Complete Drive To Work Podcast Archive**](/en/articles/media/undated/podcasts-media-articles)

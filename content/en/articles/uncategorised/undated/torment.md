@@ -73,7 +73,7 @@ This 143-card set includes two new game mechanics (Madness and Nightmares) as we
 
 **Languages:** English, Chinese Simplified, Chinese Traditional, German, French, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](/en/articles/faq/2003/05-18-torment-frequently-asked-questions) (or download as [RTF](https://web.archive.org/web/20160719050329/http://archive.wizards.com/magic/products/Torment_FAQ_EN.rtf))
+[FAQ](/en/articles/faq/2003/05-18-torment-frequently-asked-questions) (or download as [RTF](https://media.ormos.uk/f0/92/f0928b6000e1870df0f4875950a703e40f0e3a075e900e373234c9e3d10c0f75.rtf))
 
 **Game Design:** Bill Rose (lead) and Mike Elliott, with Odyssey concepts by Richard Garfield and Mark Rosewater
 

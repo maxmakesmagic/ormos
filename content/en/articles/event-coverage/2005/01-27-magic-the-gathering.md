@@ -59,10 +59,10 @@ The Pro Tour Blog is back and ready to rumble in Nagoya to bring you all the jui
 
 Jonathan Becker brings you the sights and sounds from Pro Tour-Nagoya.
 
-*   [Day 2 Wrap-up](http://webcast.wizards.com/05nagoya/day_2/day_2_wrap_english.wmv.zip) (5.5 MB zip)
+*   [Day 2 Wrap-up](https://media.ormos.uk/76/63/76639c4d07e2f2753711299687f3c11ac96815e1fa4231c34f77b232081a46ee.mp4) (5.5 MB zip)
 *   [Behind the Art of *Kamigawa*](https://media.ormos.uk/7e/53/7e5308c9d3733487d5d3d3f96c96e983b51235fa18fe505aec238fd37050d7bc.mp4) (8.9 MB zip)
 *   [Murray Evans' Harrowing Journey](https://media.ormos.uk/e4/e5/e4e5718532d89e9950559f1f744c5ae65a170263ce214688b5f1878d09ed850c.mp4) (3.4 MB zip)
-*   [Day 1 Wrap-Up](http://webcast.wizards.com/05nagoya/day_1/day_1_wrap-english.wmv.zip) (3.8 MB zip)
+*   [Day 1 Wrap-Up](https://media.ormos.uk/5d/0e/5d0e91079f7208eaee1eac8104e53f8f94c61dcd1f487b37be61fb40ecefe563.mp4) (3.8 MB zip)
 *   [Introducing The Pro Players' Lounge](https://media.ormos.uk/99/26/99267eb5d54367ebf3b267c9e7eea3ac79b5b7bec7820da86375c16c9699000d.mp4) (1.9 MB zip)
 *   [Living the Pro Tour Lifestyle](https://media.ormos.uk/b4/46/b446c32b149d6b04a51563c5b5bf44ec18045b58ebe0a5d4960ad16a5a50c935.mp4) (4.7 MB zip)
 

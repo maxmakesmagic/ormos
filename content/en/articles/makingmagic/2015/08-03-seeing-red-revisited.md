@@ -270,8 +270,8 @@ This is the seventh in my "10 Things Every Game Needs" series. In this episode, 
 
 Many weeks ago, I wrote an article called "[Evergreen Eggs & Ham](/en/articles/makingmagic/2015/06-08-evergreen-eggs-ham)" where I talked about the history of evergreen keywords. This is the podcast about that article, including a correction of an oversight I made in the article.
 
-*   **[Episode 249](http://media.wizards.com/2015/podcasts/magic/drivetowork249_evergreenkeywords.mp3)** Evergreen Keywords (21.0 MB)
-*   **[**Episode 248**](http://media.wizards.com/2015/podcasts/magic/drivetowork248_10thingsstrategy.mp3)** 10 Things Every Game Needs – Strategy (20.1 MB)
-*   ******[**Episode 247**](http://media.wizards.com/2015/podcasts/magic/drivetowork247_judging.mp3)****** Judging (16.3 MB)
-*   ****[**Episode 246**](http://media.wizards.com/2015/podcasts/magic/drivetowork246_earlytrips.mp3)**** Early Trips (16.1 MB)
-*   ****[**Episode 245**](http://media.wizards.com/2015/podcasts/magic/drivetowork245_blackgreen.mp3)**** Black/Green (13.9 MB)
+*   **[Episode 249](https://media.ormos.uk/3b/f8/3bf857786fc14caefeba0c55fd4a4c5d879549b925d60993bb364bfe3cdb070d.mp3)** Evergreen Keywords (21.0 MB)
+*   **[**Episode 248**](https://media.ormos.uk/0e/55/0e5546f6856a1af13a9468ef8a32ce6c19d11d0d4d0f321a9b6081f108c62f95.mp3)** 10 Things Every Game Needs – Strategy (20.1 MB)
+*   ******[**Episode 247**](https://media.ormos.uk/fc/fd/fcfd00bba15b5d159c07624876b16d106bfe65f7495755ce72c1f56584f658ca.mp3)****** Judging (16.3 MB)
+*   ****[**Episode 246**](https://media.ormos.uk/0f/10/0f1071b15cb3baaee76e86e3ebd7f0ab0ff3076e69affeda46e4b1353ab49bd1.mp3)**** Early Trips (16.1 MB)
+*   ****[**Episode 245**](https://media.ormos.uk/38/02/3802c44ee451dda48bd2482d12cdc3ff0b4961168ccf61d82cd3d6f552fa20dd.mp3)**** Black/Green (13.9 MB)

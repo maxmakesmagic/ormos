@@ -68,7 +68,7 @@ Compiled by Eli Shiffrin, with contributions from Laurie Cheers, Carsten Haese, 
 Document last modified January 3, 2016
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20170303000000/http://media.wizards.com/2017/downloads/MM3_Release_Notes/EN_MTGMM3_ReleaseNotes.docx) | [中国话,汉语;中文](https://web.archive.org/web/20170303000000/http://media.wizards.com/2017/downloads/MM3_Release_Notes/CS_MTGMM3_ReleaseNotes.docx) | [日本語](https://web.archive.org/web/20170303000000/http://media.wizards.com/2017/downloads/MM3_Release_Notes/JP_MTGMM3_ReleaseNotes.docx)
+[English](https://media.ormos.uk/95/9d/959dfe26aa2f7448c3d8da70f6688a2668c2997708ba9ce8244cf597b93894d3.docx) | [中国话,汉语;中文](https://media.ormos.uk/82/13/8213ad8e571b6e54fc37b2d1e0d5ad90bfca82f12aa8f894678d43fd6216294c.docx) | [日本語](https://media.ormos.uk/be/a0/bea0cde0676f49861c429a7e675cf08cbc881b7500a13b019f5988cd9794d26a.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set’s cards. It’s intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can’t find the answer you’re looking for here, please contact us at [**Wizards.com/CustomerService**](https://web.archive.org/web/20170303000000/http://www.wizards.com/CustomerService).
 

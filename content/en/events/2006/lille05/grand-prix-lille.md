@@ -90,7 +90,7 @@ There is no pre-registration necessary for this event because it is open for eve
 
 **### Tournament Format And Schedule
 
-The format for Grand Prix–Lille is *Legacy* ( more information on Legacy can be found in the [floor rules](https://web.archive.org/web/20130706220756/http://www.wizards.com/dci/downloads/mtg_flr_20sep05_en.doc) section 128 ). All DCITM Constructed-format rules, **Magic** Floor Rules, and all subsequent updates will be enforced.
+The format for Grand Prix–Lille is *Legacy* ( more information on Legacy can be found in the [floor rules](https://media.ormos.uk/86/41/86417e7b335e0c4b3b51ed6c03dc83a469901e233d61baa96d0d375defad53f8.doc) section 128 ). All DCITM Constructed-format rules, **Magic** Floor Rules, and all subsequent updates will be enforced.
 
 **Friday, December 16**: Registration from 4:00 – 8:00 PM.  
 **Saturday, December 17**: Registration from 8:00 - 9:00 A.M.  

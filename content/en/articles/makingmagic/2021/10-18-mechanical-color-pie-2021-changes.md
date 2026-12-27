@@ -1464,8 +1464,8 @@ Ward is the new evergreen ability we added since 2017. There are two main uses o
 
 And that's all the changes for this version of the mechanical color pie. I would like to thank all the members of the Council of Colors for their help with this update. We'll talk next about it when I update it in another four or more years.
 
-*   [**Episode 878**](/podcasts/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8) Planar Chaos Color Pie · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork878_planarchaoscolorpie_7hYwrrED.mp3)
-*   [**Episode 877**](/podcasts/8043c63fbd95ace368ec0cd288dadbd0eea3bd55870593a3696ac8d93a4b6a9a) Most Influential Magic Sets with Matt Place · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork877_mostinfluentialmagicexpansions_DN237sdE.mp3)
-*   [**Episode 876**](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) World Enchantments · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork876_worldenchantments_j2sddhyw.mp3)
-*   [**Episode 875**](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) *Modern Horizons*creature destruction with Adam Prosak · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork875_mh1withadam_k2838sjd.mp3)
-*   [**Episode 874**](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) Zombies, Part 2 · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork874_zombiespart2_8sdf737e.mp3)
+*   [**Episode 878**](/podcasts/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8) Planar Chaos Color Pie · [MP3](https://media.ormos.uk/a2/98/a2981ec36e90cd3d393b3137f0c50c666db4a4dc49a3d876cc98ea0cd5dfcbf8.mp3?download=1)
+*   [**Episode 877**](/podcasts/8043c63fbd95ace368ec0cd288dadbd0eea3bd55870593a3696ac8d93a4b6a9a) Most Influential Magic Sets with Matt Place · [MP3](https://media.ormos.uk/80/43/8043c63fbd95ace368ec0cd288dadbd0eea3bd55870593a3696ac8d93a4b6a9a.mp3?download=1)
+*   [**Episode 876**](/podcasts/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f) World Enchantments · [MP3](https://media.ormos.uk/1c/40/1c40d6bc9e7339f91764ab6f9c1aee23a7876ac3988d5a1a4e7711d112b8fb4f.mp3?download=1)
+*   [**Episode 875**](/podcasts/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b) *Modern Horizons*creature destruction with Adam Prosak · [MP3](https://media.ormos.uk/18/2e/182eaf0cb19459fbfcf1622f03410b31f1762742f131cd67f9c58cd24b54cb1b.mp3?download=1)
+*   [**Episode 874**](/podcasts/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4) Zombies, Part 2 · [MP3](https://media.ormos.uk/2a/cc/2acc84e391f78316a2ca9a4bc55df0dcfa0b83c530a13e20393b9d27d0e457a4.mp3?download=1)

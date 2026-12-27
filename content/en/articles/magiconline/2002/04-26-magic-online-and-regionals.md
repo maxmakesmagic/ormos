@@ -187,6 +187,6 @@ Not "Squirrel Boy," that was my nickname in junior high, please don’t take me 
 
 *Decks like this one with weird card ratios are products of many hours of testing.*
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020426000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=magic/decks/2002regionals-midwest1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/a4/19/a4195b2b7d58ab3ae673ededea0091a6dcb933e229fb13b793c95719021666d8.dec)
 
 *Comments? Questions? Email editor@wizards.com.*

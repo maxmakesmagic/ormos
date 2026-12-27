@@ -73,7 +73,7 @@ Tim McKenna's green/white deck didn't have any answers to to Gilly's double Rath
 
 ![](https://i.ormos.uk/58/9c/589c22368d7feb5b8d3d8d9c34bc4fa1d6b34233b32f424525a330da23d09451.jpg)
 
-Game 1 was ugly. Williams tried to be aggressive early, but Aaron Jackson stopped him cold with Squee/Waterfront Bouncer. After working him for a few turns with that, Jackson took a turn off so he could cast Bribery ([see movie](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=GPSTLOUIS00/images/briberyFM.MPG))! Bribery resulted in Delraich turning traitor. Williams tried to race Delraich with Kyren Negotiations, but Jackson sent it to the air with Balloon Peddler and then Jackson killed everything except Delraich with a Rupture.
+Game 1 was ugly. Williams tried to be aggressive early, but Aaron Jackson stopped him cold with Squee/Waterfront Bouncer. After working him for a few turns with that, Jackson took a turn off so he could cast Bribery ([see movie](https://media.ormos.uk/2c/9c/2c9c62be6480c57bd6178d814fce2bf031ba0277b192f1b8514c75e671bb689a.mp4))! Bribery resulted in Delraich turning traitor. Williams tried to race Delraich with Kyren Negotiations, but Jackson sent it to the air with Balloon Peddler and then Jackson killed everything except Delraich with a Rupture.
 
 Jackson's kept dropping bombs in game 2. Williams played a fast Negotiations, but Jackson had Bribery once again. Williams had sideboarded Delraich out of his deck so Jackson had to settle for Rock Badger. Williams played a Cave Sense on his Undertaker and the race was on. Jackson added Flowstone Thopter to his side and then used Ensnare to deliver the death blow. When the game ended Jackson still had Counterspell and Dehydration in his hand!
 

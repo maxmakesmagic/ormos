@@ -57,7 +57,7 @@ The *Darksteel* expansion includes randomly inserted foil-finished premium cards
 
 Glissa, Bosh, and Slobad must flee across the harsh world of Mirrodin, running from an enemy who seems all-knowing. Within the deepest reaches of their world, the Darksteel Eye watches. And waits.
 
-[Download a sample chapter](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/dst_sample_chapter.pdf) (210k - pdf)
+[Download a sample chapter](https://media.ormos.uk/8f/5a/8f5a9fde86a186ee1f44dec8d94d009e8042647f541ca413e67cb9500eee9f1a.pdf) (210k - pdf)
 
 **European Contest**
 
@@ -69,13 +69,13 @@ The contest is currently closed. Winners will be notified personally.
 ### Cardlists
 
 - [Sortable Spoiler](/sets/darksteel/spoiler)
-- [Spoiler List (txt)](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/generic/cardlists/darksteel_spoiler_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/generic/cardlists/darksteel_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/65/f3/65f337f0f50758f3bf60f06280c4257c1bbbb938da8e0509f4f79df1e233a7b5.txt)
+- [Checklist (txt)](https://media.ormos.uk/3c/fa/3cfa8ff94794db61aa3ff6c13cb4e3908386c8e0d8b942af5c6c488c05efcb77.txt)
 
 ### FAQs
 
 - [Online FAQ](/en/articles/faq/2004/01-22-darksteel-frequently-asked-questions)
-- [Download FAQ (.rtf)](https://web.archive.org/web/20070713180518/http://www.wizards.com/dci/downloads/DarksteelFAQ012204.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/c3/53/c35399992fc709aaa7fef178fc72473f647ee544e1aa65180df884a063d02da5.rtf)
 
 ## Theme Decks
 
@@ -112,24 +112,24 @@ The contest is currently closed. Winners will be notified personally.
 
 ![Darksteel wallpaper](https://i.ormos.uk/9e/49/9e49bd143b63379abc6125810a587279c1092d119c417791cb23616df875385c.jpg)
 
-[1280x960](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/memnarch_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/memnarch_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/memnarch_800x600.jpg)
+[1280x960](https://i.ormos.uk/bf/27/bf27839b3aee7a64f393f8705af1715d39c225e48d67c17257f13472cf4eb655.jpg)\
+[1024x768](https://i.ormos.uk/de/5d/de5dcf91a69844cbecbfd792c6e72f74ac37429042e07952234aa1bf51a8e9d1.jpg)\
+[800x600](https://i.ormos.uk/25/1f/251fdb80d45b477b74d1c16a5be0cac53650768f7c8e49f7603d85093228bee9.jpg)
 
 ![Darksteel wallpaper](https://i.ormos.uk/d4/4c/d44cff51132efb48e634ea092457816aabe1b9fb468aeb65d3d1bb2da9a6defc.jpg)
 
-[1280x960](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/darksteel_colossus_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/darksteel_colossus_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/darksteel_colossus_800x600.jpg)
+[1280x960](https://i.ormos.uk/2b/60/2b607fbe50bb9be4d9a214039564f18ca588bb3037d7d28221317b2e5701e703.jpg)\
+[1024x768](https://i.ormos.uk/7d/c0/7dc0cecb29f5ab7c591f306a2b243243d55cf8c87f89956f20669b3f4ebadc50.jpg)\
+[800x600](https://i.ormos.uk/1b/b3/1bb33bb6583a385c433e4ba0529e596c271577891eb56454fcca9a9dda9be2cf.jpg)
 
 ![Darksteel wallpaper](https://i.ormos.uk/24/9d/249d02c69c05106978f4e3c2f3a7a6892a154a492f84973b68c9651b52e58fbb.jpg)
 
-[1280x960](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/geths_grimoire_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/geths_grimoire_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/geths_grimoire_800x600.jpg)
+[1280x960](https://i.ormos.uk/82/87/8287a396dd8806dcc322a6a2bfa897b035c06e56a11995562b4cbde2be0a9b15.jpg)\
+[1024x768](https://i.ormos.uk/90/fa/90fa8ffa3fea67a3815f19f6cbd36c4a281a131c5472c568ef19df84283b7817.jpg)\
+[800x600](https://i.ormos.uk/0f/c0/0fc0a670b236254f37682b20cdf11f7dd37cadc249c801df33a704f7f84820ee.jpg)
 
 ![Darksteel wallpaper](https://i.ormos.uk/b6/97/b697605e4cc0acf30b6bdf790314fd1b005126c2cb2268fcf1a77756110b4f60.jpg)
 
-[1280x960](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/arcbound_ravager_1280x960.jpg)\
-[1024x768](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/arcbound_ravager_1024x768.jpg)\
-[800x600](https://web.archive.org/web/20070713180518/http://www.wizards.com/magic/expert/darksteel/wallpaper/arcbound_ravager_800x600.jpg)
+[1280x960](https://i.ormos.uk/a9/d2/a9d267717f5211b2ef3bed9a6cd376f7ce4a9b2e17e6d57a33b1cf7a3b1a3eaf.jpg)\
+[1024x768](https://i.ormos.uk/16/ce/16cef8de8d772246ce386d1d5c7a7bf2e4ad2c986477e4a3a4e5ac353734f098.jpg)\
+[800x600](https://i.ormos.uk/9d/43/9d43db748a2778d35858e71d4f72bc22196e625b81cdf3a0cbd19f9c1b2dee7f.jpg)

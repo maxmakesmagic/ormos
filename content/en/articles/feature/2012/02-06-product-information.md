@@ -102,7 +102,7 @@ The *Avacyn Restored* TCG set features 244 black-bordered cards, including rando
 **Twitter Hashtag**: [#MTGAVR](https://twitter.com/#!/search/realtime/%23mtgavr)
 
 *   [*Avacyn Restored* Mechanics](https://web.archive.org/web/20120206000000/https://magic.wizards.com/en/node/643756)
-*   [*Avacyn Restored* FAQ](https://web.archive.org/web/20120206000000/https://magic.wizards.com/en/node/633691) (or download [as DOC](https://web.archive.org/web/20120206000000/http://media.wizards.com/images/magic/tcg/products/avr/EN_MTGAVR_FAQ_20120327.doc))
+*   [*Avacyn Restored* FAQ](https://web.archive.org/web/20120206000000/https://magic.wizards.com/en/node/633691) (or download [as DOC](https://media.ormos.uk/03/92/039236cc93c57c085139106094bb1affc82d16f0948faaab816615e6d6a58b1b.doc))
 
 *   [Prerelease Events Information](https://web.archive.org/web/20120206000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtgcom/events/prereleases)
 

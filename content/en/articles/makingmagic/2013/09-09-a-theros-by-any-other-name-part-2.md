@@ -243,7 +243,7 @@ The two podcasts today are the third and fourth installment on my design of *Sca
  
 
 *   [**Episode 51**](https://media.ormos.uk/e1/13/e113d60271520a12bc0a8f180205422838929484ec50a4e4522598ffce097281.m4a) : *Scars of Mirrodin, Part 4* (12.9 MB)
-*   [**Episode 50**](http://media.wizards.com/podcasts/magic/drivetowork40scarsofmirrodin3.mp3) : *Scars of Mirrodin, Part 3* (13.9 MB)
+*   [**Episode 50**](https://media.ormos.uk/ff/6a/ff6a2ba5d1304ec35256a21b9c880898f683c38b78b1cc8e605e98f1b561c1d7.mp3) : *Scars of Mirrodin, Part 3* (13.9 MB)
 *   [**Episode 49**](https://media.ormos.uk/b8/ca/b8ca81397e0d25d4e0f9b0c2061288152cd8e0252947845b65ea3a4e579151b5.mp3) : *Scars of Mirrodin, Part 2* (12.7 MB)
 *   [**Episode 48**](https://media.ormos.uk/6e/f9/6ef96a1c1f56b7f4a0c6a5ce8e9e481009dec2a170087c1786d0fc3337a99a83.mp3) : *Scars of Mirrodin, Part 1* (12.5 MB)
 *   [**Episode 47**](https://media.ormos.uk/12/3c/123ce100054df964a6fec1abea190dce4cf7654ab4a5058c04715e37b156b727.mp3) : *Lessons Learned, Part 4* (17.7 MB)  

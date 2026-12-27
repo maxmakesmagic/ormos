@@ -6,7 +6,7 @@
 <strong>In the pits, you'll need a survival guide.</strong>
 <p>The apocalypse has come and gone, leaving a charred landscape and a shattered civilization in its wake. In this harsh world, survival hinges upon pit fights and blood contests, where quick wits and a sharp blade are the only ways to see the light of another day.</p>
 <p>The <em>Odyssey</em> novel marks the first time in over three years that the <b>Magic</b> storyline has had new heroes and villains. And it's releasing one month in advance of the card set, making it your first look at the new world of <em>Odyssey</em>.</p>
-<p><a href="https://web.archive.org/web/20040830212025/http://www.wizards.com/books/magic/samples/WTC21900.pdf">Read a sample chapter (PDF)</a> · <a href="https://web.archive.org/web/20011219233653/http://www.wizards.com/catalog/product.asp?WTC21900">About the novel</a></p>
+<p><a href="https://media.ormos.uk/09/0a/090a756a84347c5bf3b0bbe8291f71668999ff65ce963f32a9cfd7c01615e1b1.pdf">Read a sample chapter (PDF)</a> · <a href="https://web.archive.org/web/20011219233653/http://www.wizards.com/catalog/product.asp?WTC21900">About the novel</a></p>
 </div>
 <div id="navigation">
 <a href="/magic-odyssey">Main Menu</a>

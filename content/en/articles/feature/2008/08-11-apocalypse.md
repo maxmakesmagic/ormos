@@ -91,8 +91,8 @@ Two brothers began a war, and now it's coming to an end. If you know Magic, you 
 #### Cardlists
 
 *   [*Apocalypse* English PDF Spoiler](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/apocalypse/ApocalypseSpoiler_en.pdf)
-*   [*Apocalypse* Spoiler List](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/ap_spoiler_en.txt)
-*   [*Apocalypse* Checklist](https://web.archive.org/web/20080811000000/http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/generic/cardlists/ap_checklist_en.txt)
+*   [*Apocalypse* Spoiler List](https://media.ormos.uk/ae/8d/ae8d2ccd551572c671dee485558a84ec023d057e32c2ca2a4c9684149cc8f3c6.txt)
+*   [*Apocalypse* Checklist](https://media.ormos.uk/7b/34/7b345bdff7352bacb499706d3199b50a593b39ce0b1af3bee5b10b94d2076c71.txt)
 *   [*Apocalypse* SP PDF Spoiler](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/apocalypse/ApocalypseSpoiler_sp.pdf)
 *   [*Apocalypse* PT PDF Spoiler](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/apocalypse/ApocalypseSpoiler_pt.pdf)
 *   [*Apocalypse* IT PDF Spoiler](http://magic.wizards.com/sites/mtg/files/image_legacy_migration/magic/expert/apocalypse/ApocalypseSpoiler_it.pdf)

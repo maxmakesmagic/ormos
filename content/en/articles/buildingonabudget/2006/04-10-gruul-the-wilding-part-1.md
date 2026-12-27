@@ -719,7 +719,7 @@ Wasn't that swell? While I take Boab outside to bask in the sun for a quick rech
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb54_GruulWildingPrecon.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/51/a0/51a079ab3063752b66acb45f39ea8ee33442f7f132086b03d98c7184e7b2200d.dec">Download deck file</a></p>
 </section>
 
 Okay, I'm back. There are a lot of different ideas present in the Gruul Wilding preconstructed deck. These include an aura-heavy theme (Gatherer of Graces, Bramble Elemental, Dowsing Shaman, and nine Enchant Creatures), Bloodthirst (on seven creatures), and fat creatures (ten creatures with mana cost five or higher). It was unclear to me which of these themes would play out the best, so I jotted down a few questions before I began playing.
@@ -836,7 +836,7 @@ I also change up the three Beastmaster's Magemarks for three Moldervine Cloaks. 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb54_GruulBuild2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/a7/b3/a7b37c11e93daabf58403a6365250eda3d319271e7749448d28f5c4d6e25a6d5.dec">Download deck file</a></p>
 </section>
 
 **Game #6: Gregoun (Cloudstone Curio deck)**
@@ -946,7 +946,7 @@ My last choice is another rare, a pair of Gruul War Plows. I noticed that a lot 
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb54_RetooltheGruul.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/af/b1/afb120f42218f8c9bc0f5afa82a015ac4ea5d0cc8a59d8c44162d25432106ed0.dec">Download deck file</a></p>
 </section>
 
 I didn't particularly like the name “Retool the Gruul”, but I did like the deck. How did it do and what changes did I make? Find out next week in part two of Gruul: The Wilding. And by all means, bombard my inbox and the forums with a better suggestion for a deck name that encapsulates the feeling of a hard-hitting, trampling, bloodthirsting horde of creatures smashing down the red zone.

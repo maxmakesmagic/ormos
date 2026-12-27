@@ -60,14 +60,14 @@ Osawa's strategy involved dropping wurms of the Streetbreaker and Golgari Rot va
 
 ## VIDEO HIGHLIGHTS
 
-*   [Top 8 Finals](http://webcast.wizards.com/06prague/sunday/ptprague_finals.zip) (93 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_finals.wmv.torrent)
-*   [Top 8 Semifinals](http://webcast.wizards.com/06prague/sunday/ptprague_sf.zip) (59 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_sf.wmv.torrent)
-*   [Top 8 Quarterfinals](http://webcast.wizards.com/06prague/sunday/ptprague_qf.zip) (125 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_qf.wmv.torrent)
-*   [Top 8 Draft](http://webcast.wizards.com/06prague/sunday/ptprague_draft.zip) (33 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_draft.wmv.torrent)
-*   [Top 8 Pregame](http://webcast.wizards.com/06prague/sunday/ptprague_pregame.zip) (14 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_pregame.wmv.torrent)
-*   [Day One Wrap-up](http://webcast.wizards.com/06prague/friday/day_1_wrap.mov.zip) (8.3 MB zip)
-*   [Day Two Wrap-up](http://webcast.wizards.com/06prague/saturday/day_2_wrap.mov.zip) (7.9 MB zip)
-*   [Day Three Wrap-up](http://webcast.wizards.com/06prague/sunday/day_3_wrap.mov.zip) (6.7 MB zip)
+*   [Top 8 Finals](https://media.ormos.uk/64/a5/64a5f85c398c0f9ba8656ee49cf22604dc19c126a274ef0aaa12ee4cbcf2e81b.mp4) (93 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_finals.wmv.torrent)
+*   [Top 8 Semifinals](https://media.ormos.uk/e6/bc/e6bcb79bb45e42617105a57f88ee55394f22a8f73742527889072b73c5a13088.mp4) (59 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_sf.wmv.torrent)
+*   [Top 8 Quarterfinals](https://media.ormos.uk/ff/59/ff59a8721f4df2a09c4bca245554181f714abe984d33d19ade57c1614bfa2459.mp4) (125 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_qf.wmv.torrent)
+*   [Top 8 Draft](https://media.ormos.uk/73/47/7347d9a9abd19683885728a9f9f857d1bb82d8e66379fc9c7fdbeeccbc37bbed.mp4) (33 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_draft.wmv.torrent)
+*   [Top 8 Pregame](https://media.ormos.uk/11/16/111650db31585a436a068e29e90c57512b31e8fa37f86b29c4d46266b9853458.mp4) (14 MB zip) | [BitTorrent](https://web.archive.org/web/20220810195735/http://webcast.wizards.com/torrents/ptprague_pregame.wmv.torrent)
+*   [Day One Wrap-up](https://media.ormos.uk/80/3b/803bcbe081a5822681c26a6691befd699736ba760cbf783636f6c4a522728721.mp4) (8.3 MB zip)
+*   [Day Two Wrap-up](https://media.ormos.uk/81/66/816684d2ca38f05e77832b3f6d7e5ed203aaf67f18a962ec43909ee53fa66862.mp4) (7.9 MB zip)
+*   [Day Three Wrap-up](https://media.ormos.uk/f0/22/f022bb3d38076c605ef30489309f46d828b946282985d87c7fa3919b6b4a1f31.mp4) (6.7 MB zip)
 *   [Welcome Back, Finkel](https://media.ormos.uk/58/f4/58f4ecae54f1b53cf22fc88637fe5fb209db9bade5d7fc97f4b8e9ed15dd3231.mp4) (11 MB zip)
 *   [Justin Gary Riding High at 5-0](https://media.ormos.uk/17/8e/178eb650cf8fe39ca8fcf4b962622ec1a5fdcd513814a78471c1256e6d35bcb2.mp4) (5 MB zip)
 *   [Mike Donovan, Surprising Himself](https://media.ormos.uk/10/90/1090e7ad40a41300a45cd4e13ff6aa96dfc1cac42708cef2f2acac519ac27dcd.mp4)(5.3 MB zip)

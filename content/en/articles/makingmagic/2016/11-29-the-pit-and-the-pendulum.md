@@ -372,14 +372,14 @@ Until then, may you know the joy of finding an apt metaphor.
 
 * * *
 
-**"[Drive to Work #386—Preview Season](http://media.wizards.com/2016/podcasts/magic/drivetowork386_previewseason.mp3)"**
+**"[Drive to Work #386—Preview Season](https://media.ormos.uk/24/89/2489a87f0562ed9a1cdfbad7ad474103105bbec43267e4c4993e33bf383d1551.m4a)"**
 
 In this podcast I talk about what it's like from our side knowing things that the players don't and watching what happens as the public learns about new sets.
 
-**"[Drive to Work #387—*Urza's Destiny*, Part 1](http://media.wizards.com/2016/podcasts/magic/drivetowork387_urzapart1.mp3)"**
+**"[Drive to Work #387—*Urza's Destiny*, Part 1](https://media.ormos.uk/ee/17/ee17d7d017aab8e5a03a6108a105d85328acc72bf80fc001225eb52f07597458.m4a)"**
 
 This is part one (of four) in my series on the design of *Urza's Destiny*.
 
-*   [**Episode 385**](http://media.wizards.com/2016/podcasts/magic/drivetowork385_councilofcolors.mp3) Council of Colors (24.9 MB)
-*   [**Episode 384**](http://media.wizards.com/2016/podcasts/magic/drivetowork384_groupcreation.mp3) Group Creation (25.7 MB)
-*   [**Episode 383**](http://media.wizards.com/2016/podcasts/magic/drivetowork383_customization.mp3) 20 Lessons: Customization (25.9 MB)
+*   [**Episode 385**](https://media.ormos.uk/69/63/69639de22ae9fc59f9c2be6da2c4cab32c57ef6e9eb40dd0bba71c640d82b10a.m4a) Council of Colors (24.9 MB)
+*   [**Episode 384**](https://media.ormos.uk/cc/30/cc3046d742357058aeb60c20078831d84091dd00aac4ec33a8e4054b28e42fb8.m4a) Group Creation (25.7 MB)
+*   [**Episode 383**](https://media.ormos.uk/9b/88/9b884a9588134943c843a7ac5e2c6cb5678babb8dcbb2cedb2686f36d7ad9949.m4a) 20 Lessons: Customization (25.9 MB)

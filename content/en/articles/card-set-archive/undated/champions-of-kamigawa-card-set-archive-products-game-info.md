@@ -84,7 +84,7 @@ The foundation for exciting Sealed Deck play. Includes 45 randomly assorted card
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Spanish
 
-FAQ (or download as [DOC](https://web.archive.org/web/20160717021701/http://archive.wizards.com/dci/downloads/CHKFAQ090204a.rtf))
+FAQ (or download as [DOC](https://media.ormos.uk/ed/33/ed33f8b51d4bb9c4515416c95bb166a57c481a4049bd6d77fc1b031a12420cc6.rtf))
 
 **Game Design:** Brian Tinsman (lead), Brandon Bozzi, Randy Buehler Jr., Elaine Chase, Brady Dommermuth, Mike Elliott, Bill Rose, and Mark Rosewater
 

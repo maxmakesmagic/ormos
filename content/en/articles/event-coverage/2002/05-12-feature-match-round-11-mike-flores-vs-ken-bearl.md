@@ -155,11 +155,11 @@ Ken Bearl wins 2-0
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bearl_ken.dec)
+[](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bearl_ken.dec)
+[](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bearl_ken.dec)
+[](https://media.ormos.uk/1c/b5/1cb5a6c3dabbc5c9a1af71d1c861ed19635fa07c06631491f89d059cc6d75ebb.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__orbopposition">
 <h2>GP Milwaukee Top 64: Orb/Opposition</h2>

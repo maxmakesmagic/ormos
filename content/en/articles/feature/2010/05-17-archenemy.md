@@ -67,7 +67,7 @@ render_recovery: []
 
 ### Further Information
 
-*   [*Archenemy* FAQ](https://web.archive.org/web/20100517000000/http://www.wizards.com/dci/downloads/MTGARC_FAQ_20100615.doc)
+*   [*Archenemy* FAQ](https://media.ormos.uk/66/b0/66b08331065dc8cb3df332a5a9903a45185fddd3c06a52f34e74a598c1e53042.doc)
 *   [*Archenemy* Rules Revealed](/en/articles/feature/2010/05-17-archenemy-rules-revealed)
 *   [*Archenemy* Decks](/en/articles/arcana/2010/04-20-archenemy-decks)
 *   [*Archenemy* Release Event Information](https://web.archive.org/web/20100517000000/http://archive.wizards.com/magic/tcg/events.aspx?x=mtg/event/archenemy-facts)

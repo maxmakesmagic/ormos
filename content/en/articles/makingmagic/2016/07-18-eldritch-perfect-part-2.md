@@ -224,10 +224,10 @@ In this podcast, I talk about how the two-block model came to be.
 
 This is the fourth of 20 in my series "Twenty Lessons, Twenty Podcasts" going into depth on each of the lessons from my GDC talk. My three articles on that talk can be found here ([Part 1](/en/articles/makingmagic/2016/05-30-twenty-years-twenty-lessonspart-1), [Part 2](/en/articles/makingmagic/2016/06-06-twenty-years-twenty-lessonspart-2), and [Part 3](/en/articles/makingmagic/2016/06-13-twenty-years-twenty-lessonspart-3)).
 
-*   [**Episode 349**](http://media.wizards.com/2016/podcasts/magic/drivetowork349_20lessons_piggybacking.mp3) Twenty Lessons: Piggybacking (15.4 MB)
-*   **[Episode 348](http://media.wizards.com/2016/podcasts/magic/drivetowork348_twoblockmodel.mp3)** Two-Block Model (15.2 MB)
-*   **[Episode 347](http://media.wizards.com/2016/podcasts/magic/drivetowork347_standupcomedy.mp3)** Stand-up Comedy (19.3 MB)
-*   [**Episode 346**](http://media.wizards.com/2016/podcasts/magic/drivetowork346_historyoflimited.mp3) History of Limited (17.5 MB)
-*   [**Episode 345**](http://media.wizards.com/2016/podcasts/magic/drivetowork345_20lessons_resonance.mp3) Twenty Lessons: Resonance (15.4 MB)
+*   [**Episode 349**](https://media.ormos.uk/3a/8d/3a8d966ecdc96597c3b36c431b12e32b7ba5a7894f443ad053cad94f2ec3f51e.mp3) Twenty Lessons: Piggybacking (15.4 MB)
+*   **[Episode 348](https://media.ormos.uk/7d/d5/7dd5aac864fca6a5bfeb723d9d6a4760f13e617f2ad3e62d09dcd472b3242624.mp3)** Two-Block Model (15.2 MB)
+*   **[Episode 347](https://media.ormos.uk/66/e0/66e0db6ce1ec69d5a2081353f08f01f93526165ed906308f9113a4143c09b177.mp3)** Stand-up Comedy (19.3 MB)
+*   [**Episode 346**](https://media.ormos.uk/d6/8c/d68ca1dc1f40372db73fbd6495dc1d10e71cb5fea57e21de2dba6ca36d6c25a8.mp3) History of Limited (17.5 MB)
+*   [**Episode 345**](https://media.ormos.uk/98/97/9897a44f9498569dc3a2b352cf4459bad9a3cf777ba72492a672a41a684d11dd.mp3) Twenty Lessons: Resonance (15.4 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

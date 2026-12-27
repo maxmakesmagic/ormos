@@ -388,7 +388,7 @@ Over the course of several articles, I plan on examining some of the more succes
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020425000000/http://www.wizards.com/magic/decks/2002nats-norway3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/dd/d6/ddd6bb3c0d580b47cf631fd65d332436f69f5e31fe1f7964ae12e61115fbc1ad.dec)
 
 If you've tested for Pro Tour-Osaka or played OBC for any other reason, this deck will look very familiar. In fact, it takes advantage of very few cards from outside of *Odyssey* block. You get Unsummon - which is one of the more unorthodox choices in this deck as I will discuss below - and you get Merfolk Looter, which is clearly better than its Cephalid counterpart. 
 
@@ -536,7 +536,7 @@ I have played a bunch of matches on **Magic** Online with the deck build exactly
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20020425000000/http://www.wizards.com/magic/decks/20020425_liquid_tempo.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/ff/97/ff97f7c08090bebf479bbf8de61a2cc4ad0f92475231a6b059dac4d6a7e51180.dec)
 
 Perhaps the most important card in the sideboard is Compost - with so many black decks out there. Game 1 against monoblack control can be surprisingly tough, but it becomes difficult to lose after sideboard. Upheaval helps as well, and gets boarded in against slow control decks of all colors. Disrupt is good against some black decks, r-u-g with Fact or Fiction and Violent Eruption, and control. Unnatural Selection is great in the mirror match as well as against Opposition-based decks that use Squirrel Nest. You can change creature type of anything to legend, thereby destroying two copies of the same creature in play, or countering a copy of a creature your opponent is trying to play that is already in play. The fourth Standstill comes in against slower decks as well and finally, Jungle Barriers (the one card not used in the original sideboard) are especially good against red-green and generally useful against any aggressive creature strategies.
 

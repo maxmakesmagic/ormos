@@ -653,7 +653,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/4f/c5/4fc54af6876b6f611aba2dea46068d735faeb882bc8f45834ec780d95483520d.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 2nd Place: U/G Madness</h2>
@@ -713,7 +713,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f4/30/f430f4431dc5cb87ea4d15a7597ca5ccaff9b9a36cd6d96e75ccd9c447337a30.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 3rd Place: R/U/G Madness</h2>
@@ -771,7 +771,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8d/7d/8d7d87c2b2c458e9598b0d98c8d4279d0c27003bdf7a5347ca2e333f9548da52.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 4th Place: Psychatog</h2>
@@ -826,7 +826,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/36/df/36df9d38e74f485ee6527e3643f3a60eaa57f4c4b60d6cca087e51d445037583.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 5th Place: Psychatog</h2>
@@ -880,7 +880,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0c/0a/0c0a46708eb605e9f013d467981c4eb464a82ae4c9b540273de45b3b7dfa64fd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 6th Place: B/G Beats</h2>
@@ -935,7 +935,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/4d/f8/4df83c673b166a15cf2317022f8cd33136684f7193c740181bf1a684c1a8f866.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 7th Place: U/G Madness</h2>
@@ -997,7 +997,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/46/3c/463ce4fc167744766cc0265d70d2621ff0eaa02c964721cfcedc91da69d2b7b9.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Florida Regionals 8th Place: Psychatog</h2>
@@ -1052,4 +1052,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20050506175305/http://www.wizards.com/magic/decks/2002regionals-florida8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/c2/3b/c23ba392674cfd6b6e8ee5b384022f20d236ef23637c0ebe14beac14307049e3.dec)

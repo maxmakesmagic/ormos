@@ -140,11 +140,11 @@ Brian Kibler wins 2-1
 </div>
 </section>
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bridy_dan.dec)
+[](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bridy_dan.dec)
+[](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec)
 
-[](https://web.archive.org/web/20020512000000/http://archive.wizards.com/default.asp?x=magic/decks/gpmil02-bridy_dan.dec)
+[](https://media.ormos.uk/b0/3f/b03ff7a366f942cedeea30383f3472980042db63b7bb541fbb0358a9b40e01d7.dec)
 
 <section class="archive-deck" data-deck id="gp_milwaukee_top__psychatog">
 <h2>GP Milwaukee Top 64: Psychatog</h2>

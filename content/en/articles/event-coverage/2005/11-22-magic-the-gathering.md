@@ -477,7 +477,7 @@ All files are Windows Media Player format.
 *   [Pro Tour-Columbus Finals, Game 4: Olle Råde vs. Sean Fleishman](https://media.ormos.uk/3f/4a/3f4ab22cd34fb9db340def9b7153737906fb7b9058f3b28e41ba7203f061f474.mp4) (26 MB)
 *   [Pro Tour-Columbus 1997 Interview](https://media.ormos.uk/c8/8f/c88f886a3e947258b77f8c1d115b35210336f30a7dfc7ebba54b02e8e79c4a8c.mp4) (4.6 MB)
 *   [Pro Tour-Columbus 1997 Semifinals: Olle Råde vs. Peter Radonjic](https://media.ormos.uk/7d/64/7d64b7aed1294f447cdb4600dd4a61ec8fc5be5c0242d9f6010ab304f2edba56.mp4) (8.7 MB)
-*   [1996 World Championships Semifinals, Game 2: Olle Råde vs. Mark Justice](http://webcast.wizards.com/archives/Rade/worlds96semifinals2.wmv.zip) (25 MB)
+*   [1996 World Championships Semifinals, Game 2: Olle Råde vs. Mark Justice](https://media.ormos.uk/0e/de/0eded4c8e10f3701182b90767c7f50a481a037a8d9c02ae8c42e5c0a746b727d.mp4) (25 MB)
 *   [World Championships Semifinals, Game 4: Olle Råde vs. Mark Justice](https://media.ormos.uk/f8/5c/f85cbc2d750e47a700121de5bb39db520e27451bd565034481a3e15ea6022417.mp4) (27 MB)
 
 ### Photo Gallery

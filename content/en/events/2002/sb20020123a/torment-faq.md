@@ -47,4 +47,4 @@ render_recovery: []
 ---
 ### 
 
-Download the *Torment* FAQ [here](https://web.archive.org/web/20050113002405/http://www.wizards.com/dci/downloads/TOR_FAQ_1-21-02.doc).
+Download the *Torment* FAQ [here](https://media.ormos.uk/e7/b1/e7b1eee44475770ca4ab2aab81b7cf3f645479f418dcf918bbdc8625cbfb1fd0.txt).

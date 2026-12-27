@@ -66,7 +66,7 @@ render_recovery: []
 Document last modified September 18, 2018
 
 **DOC Download Links:**  
-[English](https://web.archive.org/web/20181129000000/http://media.wizards.com/2018/downloads/UMA_Release_Notes/EN_MTGUMA_FAQ_20180918.docx) | [日本語](https://web.archive.org/web/20181129000000/http://media.wizards.com/2018/downloads/UMA_Release_Notes/JP_MTGUMA_FAQ_20181207.docx)
+[English](https://media.ormos.uk/37/92/3792522817c57225ce3cfdb57ea13bd920d9fa6f6ca1cf9be40dd7eebc6f7f5f.docx) | [日本語](https://media.ormos.uk/d1/46/d14624018963343ba7e38c7da213dd21ba4ba4d8f1315e50eb5580d3d1537282.docx)
 
 The Release Notes include information concerning the release of a new *Magic: The Gathering* set, as well as a collection of clarifications and rulings involving that set's cards. It's intended to make playing with the new cards more fun by clearing up the common misconceptions and confusion inevitably caused by new mechanics and interactions. As future sets are released, updates to the *Magic* rules may cause some of this information to become outdated. If you can't find the answer you're looking for here, please contact us at [Support.Wizards.com](https://web.archive.org/web/20181129000000/http://support.wizards.com/).
 

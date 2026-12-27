@@ -233,7 +233,7 @@ Let me get the official answer out of the way first. Why can’t you play with o
 
 That’s not much fun to talk about, and there’s been a great deal of public debate on the subject already. You’ve probably already hear most of the pros and cons. So instead of trying to explain the redemption policy, I’d like to go over some of the less obvious reasons why including older card sets in **Magic** Online would be problematic. To do that, I’m going to have to delve into some things that, as a **Magic** editor, I don’t really want players thinking about. My apologies to the **Magic** community for pointing out the skeletons in the closet (if you’re in China, you can imagine me pointing out living, fully-clothed people), but here are some facts about the **Magic** game that you probably didn’t need to know:
 
-**Fact 1.** The [**Magic** Comprehensive Rules](https://web.archive.org/web/20020408000000/http://www.wizards.com/dci/oracle/MagicCompRules_022002.doc) is seventy-six pages long. It grows by about two pages a year as new mechanics are introduced. Rules 504.1–504.4 cover only two cards in the entire history of the game: Illusionary Mask and Camouflage.
+**Fact 1.** The [**Magic** Comprehensive Rules](https://media.ormos.uk/09/56/0956f5958fc4c5e463552afe69bcb699261d0d9017527fcbb08d1f74d0db8cbf.doc) is seventy-six pages long. It grows by about two pages a year as new mechanics are introduced. Rules 504.1–504.4 cover only two cards in the entire history of the game: Illusionary Mask and Camouflage.
 
 For comparison, the word count of the Comp Rules is nine times that of the original Constitution of the United States, and phasing and “snow-covered” take twice as much text to explain as the powers and duties of the president.
 

@@ -55,7 +55,7 @@ supplemental_sources:
 ---
 ![Planeshift by J. Robert King](https://i.ormos.uk/38/5a/385a0d944bee3908b1956f3f4764999bec6746b50c2c58118ca427a02a6f6c82.jpg)
 
-[Download the first chapter (PDF)](https://web.archive.org/web/20010308225213/http://www.wizards.com/magic/expert/planeshift/pl_samplechapter.pdf)
+[Download the first chapter (PDF)](https://media.ormos.uk/7e/73/7e7346d9305ed75f7d6384c0cc21ca21a70eab50093583ec59f3e2a5b7be1ce1.pdf)
 
 *Planeshift* by J. Robert King
 

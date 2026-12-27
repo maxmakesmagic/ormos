@@ -87,8 +87,8 @@ Congratulations, Gadiel!
 
 ### Sunday Webcast Video Archives
 
-*   [Final](http://webcast.wizards.com/05philadelphia/day3/phillyfinals.zip) (141 MB)
+*   [Final](https://media.ormos.uk/cd/57/cd579ff0e6dbcc067a7c73a352aeec57efa5c982e721818f8e51efafecd52e5a.mp4) (141 MB)
 *   [Semifinals](http://webcast.wizards.com/05philadelphia/day3/phillysemifinals.zip) (110 MB)
 *   [Quarterfinals](http://webcast.wizards.com/05philadelphia/day3/phillyquarterfinals.zip) (125 MB)
-*   [Preview](http://webcast.wizards.com/05philadelphia/day3/phillypregame.zip) (16 MB)
+*   [Preview](https://media.ormos.uk/08/83/0883c929825a9415dbe76e4cdc3463d4387264d12b52924a9c4d968a436542af.mp4) (16 MB)
 *   [BitTorrent of Complete Sunday Webcast](https://web.archive.org/web/20050509000000/http://webcast.wizards.com/torrents/pt_philadelphia320x240uncut_pregametofinals.wmv.torrent) (320x240)

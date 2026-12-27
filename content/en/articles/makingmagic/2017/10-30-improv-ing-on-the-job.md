@@ -214,7 +214,7 @@ Until then, may you improv a little in your own life.
 
 This is part two of a three-part series about the design of *Ixalan*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork482_ixalan_pt-2.mp3)
+[Download MP3 Format](https://media.ormos.uk/32/b6/32b6e3b09f10be5fe7deb90928e15ca281851235abb76991559301b14206ca23.mp3)
 
  
 
@@ -226,8 +226,8 @@ This is part two of a three-part series about the design of *Ixalan*.
 
 This is part three of a three-part series about the design of *Ixalan*.
 
-[Download MP3 Format](http://media.wizards.com/2017/podcasts/magic/drivetowork483_ixalan_pt-3.mp3)
+[Download MP3 Format](https://media.ormos.uk/c7/3a/c73a619f4d131eb95035bf00af5e4826bbee9f4d27c758e1ada42de9aabfc915.mp3)
 
-*   [**Episode 481**](http://media.wizards.com/2017/podcasts/magic/drivetowork481_ixalan_pt-1.mp3) Ixalan, Part 1 (24.7 MB)
-*   [**Episode 480**](http://media.wizards.com/2017/podcasts/magic/drivetowork480_scry.mp3) Scry (19.4 MB)
-*   [**Episode 479**](http://media.wizards.com/2017/podcasts/magic/drivetowork479_whentokeyword.mp3) When to Keyword (20.9 MB)
+*   [**Episode 481**](https://media.ormos.uk/93/f8/93f8c026c76ef21f43b885ac30b8bb10c6f479fd15092ca9193f5bc293c8e61c.mp3) Ixalan, Part 1 (24.7 MB)
+*   [**Episode 480**](https://media.ormos.uk/83/a0/83a08d66ac93f52b848453abd0adc0cfbf7459c6600b2c9dc69800b5f4699e07.mp3) Scry (19.4 MB)
+*   [**Episode 479**](https://media.ormos.uk/63/56/63564992d6dce1623ce7dba0c9b15e3bdf49b42c0c5a17b45260a30a23e22878.mp3) When to Keyword (20.9 MB)

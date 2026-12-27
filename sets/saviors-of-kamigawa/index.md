@@ -53,13 +53,13 @@ The Kami War comes to a head with a bang: Wisdom, Channel, and Epic spells take 
 ### Cardlists
 
 - [Sortable Spoiler](/en/articles/feature/2005/05-23-saviors-of-kamigawa-sortable-spoiler-3)
-- [Spoiler List (txt)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/generic/cardlists/SaviorsOfKamigawa_en.txt)
-- [Checklist (txt)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/generic/cardlists/saviorsofkamigawa_checklist_en.txt)
+- [Spoiler List (txt)](https://media.ormos.uk/73/47/734745f72cf1036eb2bc8c9078f295c8408b4e69a6591b046e66a763c227c452.txt)
+- [Checklist (txt)](https://media.ormos.uk/e2/3c/e23cbc6f6fe6c37aa9e2326b12fb76add6ff0bd949e2b53a1b1735993b94c571.txt)
 
 ### FAQs
 
 - [Online FAQ](/en/articles/faq/2005/05-18-saviors-of-kamigawa-frequently-asked-questions)
-- [Download FAQ (.rtf)](https://web.archive.org/web/20071122194053/http://www.wizards.com/dci/downloads/SOKFAQ050517.rtf)
+- [Download FAQ (.rtf)](https://media.ormos.uk/58/18/581881c78649bcc2f5cc228a5a266b51b52b9d7de5bc7c1d2972ee77cfe32954.rtf)
 
 ![Saviors of Kamigawa novel](https://i.ormos.uk/d6/fc/d6fca6aa77341439f6c61d3fea49c1ad350aa40f970c757a921b40d3288b24ab.jpg)
 
@@ -72,7 +72,7 @@ Amid the complicated maneuvers of the fox people, the moon folk, and the Daimyo 
 
 Himself.
 
-[Download a sample chapter](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/expert/sok/SOK_sample_chapter.pdf) (110k - pdf)
+[Download a sample chapter](https://media.ormos.uk/2f/98/2f982c3bb3ca561e50e9055d2990e7cb09d58831ee6e7ea903b555f136ba0567.pdf) (110k - pdf)
 
 ## Theme Decks
 
@@ -148,23 +148,23 @@ Welcome to the *Saviors of Kamigawa* Card Previews Archive page! Once card previ
 
 *Saviors of Kamigawa* is a beautiful set, and we're very proud to present some extremely impressive **Magic**-themed wallpapers. And just like with the previous *Kamigawa* sets, we're going to make all the *Saviors* wallpapers available right here for your browsing pleasure!
 
-[![Infernal Kirin (1280x960)](https://i.ormos.uk/8c/37/8c37813aa7fc8a4ade48f47977beaaf84948ae09807f16aa7dca21b571213781.jpg)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InfernalKirin_1280x960.jpg)
+[![Infernal Kirin (1280x960)](https://i.ormos.uk/8c/37/8c37813aa7fc8a4ade48f47977beaaf84948ae09807f16aa7dca21b571213781.jpg)](https://i.ormos.uk/8b/da/8bda0e84744335150f1c96461b228141cea40b241ef6111e54882700197ff674.jpg)
 
 Carl Critchlow's **Infernal Kirin**\
-[1280x960 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InfernalKirin_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InfernalKirin_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_InfernalKirin_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/8b/da/8bda0e84744335150f1c96461b228141cea40b241ef6111e54882700197ff674.jpg)\
+[1024x768 pixels](https://i.ormos.uk/57/81/5781ec176891652bbe67c26828cf7e5727111ee0acb02ceb006f36c2a2fa4384.jpg)\
+[800x600 pixels](https://i.ormos.uk/c4/11/c411ea7c34d65c813aab30108469441ab6e8355bac2d0d9759de8aac6479b8f0.jpg)
 
-[![Sakashima the Impostor (1280x960)](https://i.ormos.uk/da/66/da664cb6c387e87d24bcc92d1530438c0163c176f5947f1fa31d776839d5b1e8.jpg)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_SakashimaTheImpostor_1280x960.jpg)
+[![Sakashima the Impostor (1280x960)](https://i.ormos.uk/da/66/da664cb6c387e87d24bcc92d1530438c0163c176f5947f1fa31d776839d5b1e8.jpg)](https://i.ormos.uk/e8/9a/e89a60267a1683a8636ba55ad45a3b4d5e9c718a475791a504837e3ebb223cf9.jpg)
 
 rk post's **Sakashima the Impostor**\
-[1280x960 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_SakashimaTheImpostor_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_SakashimaTheImpostor_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_SakashimaTheImpostor_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/e8/9a/e89a60267a1683a8636ba55ad45a3b4d5e9c718a475791a504837e3ebb223cf9.jpg)\
+[1024x768 pixels](https://i.ormos.uk/d7/d2/d7d285ee2c0d3bfb7eb2de261a023c81e654d6401d227aad058d252b369843c9.jpg)\
+[800x600 pixels](https://i.ormos.uk/c4/88/c48867774ffb7f6a4fff0f4974f9596221c5c8eb417c27e00f92afe4f6ddbf67.jpg)
 
-[![Kataki, War's Wage (1280x960)](https://i.ormos.uk/05/80/0580011e9131becbfebf57c11fa8c90b4686952130966e1aa216e90908358c71.jpg)](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KatakiWarsWage_1280x960.jpg)
+[![Kataki, War's Wage (1280x960)](https://i.ormos.uk/05/80/0580011e9131becbfebf57c11fa8c90b4686952130966e1aa216e90908358c71.jpg)](https://i.ormos.uk/bd/c8/bdc8dd8ee03b0264ccfdd9e17d10d1ba850c8059be5999ca8da50128a5a6fc4b.jpg)
 
 Matt Thompson's **Kataki, War's Wage**\
-[1280x960 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KatakiWarsWage_1280x960.jpg)\
-[1024x768 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KatakiWarsWage_1024x768.jpg)\
-[800x600 pixels](https://web.archive.org/web/20071122194053/http://www.wizards.com/magic/images/mtgcom/wallpapers/Wallpaper_KatakiWarsWage_800x600.jpg)
+[1280x960 pixels](https://i.ormos.uk/bd/c8/bdc8dd8ee03b0264ccfdd9e17d10d1ba850c8059be5999ca8da50128a5a6fc4b.jpg)\
+[1024x768 pixels](https://i.ormos.uk/2a/38/2a38274743a4d7f76deb3f4e3e72b81d9ba62fd0ce946800a1ee5e856848920d.jpg)\
+[800x600 pixels](https://i.ormos.uk/85/f9/85f902b8ae484262bed7ad735c4af56634247f92105136bb9749ee7a89b4b6c3.jpg)

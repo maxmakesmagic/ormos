@@ -17,7 +17,7 @@ thumb: https://i.ormos.uk/c8/94/c894ca11d7736c91a7e149750081cd1ffb4118f2f3659e24
 art: https://i.ormos.uk/8f/63/8f63e9b6ef3316cbea5df2245b5239b0947883e18f0c71f0b4a99866c7dca887.jpg
 art_source: https://media.magic.wizards.com/kimGaZ2t4Z.jpg
 ---
-[Watch the video](https://media.magic.wizards.com/kimGaZ2t4Z.mp4.mp4)
+[Watch the video](https://media.ormos.uk/3a/a1/3aa1928b8085bd4d5006a28fe06d1dabf7d6174131a4b22e4579135f626c1ed5.mp4)
 
 ![Woodland Warriors vs. Ingenious Machinists](https://i.ormos.uk/0f/3f/0f3f61fa7499309032b4925d26fe11bbbe79f680bf2a07d0edef5f4366ff929a.png)
 

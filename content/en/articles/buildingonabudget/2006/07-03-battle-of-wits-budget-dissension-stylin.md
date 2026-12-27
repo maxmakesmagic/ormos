@@ -827,7 +827,7 @@ I divided my attention three ways:
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb66_bow1.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/7d/54/7d54ecc365757590f2aae7c5cfab4f11d2dbc4a78d6d6658c9bc9245d6d08b20.dec">Download deck file</a></p>
 </section>
 
 One of the disadvantages of running a 240 card deck is that you never know exactly what you'll draw each game. The odds are against seeing any one particular card, so the key to winning is through redundancy – have a lot of cards that are similar and can fill a similar role. Another disadvantage is that your opponent will likely know your main win condition (Battle of Wits) before you even draw your opening hand, due to your deck size.
@@ -951,7 +951,7 @@ Lastly, I add a single Mnemonic Nexus to the deck – I can transmute for it, tu
 </div>
 </div>
 </div>
-<p><a href="http://www.wizards.com/magic/decks/bb66_bow2.dec">Download deck file</a></p>
+<p><a href="https://media.ormos.uk/05/ae/05ae7f8f84aa4edc2dc4708d0c7a6c05f2050ee8490eb4883a2215c07483d918.dec">Download deck file</a></p>
 </section>
 
 **Out**: -4 Honor-Worn Shaku, -4 Boros Signet, -4 Gruul Signet, -4 Selesnya Signet, -5 Swamp, -9 Island. -4 Reach Through Mists,  

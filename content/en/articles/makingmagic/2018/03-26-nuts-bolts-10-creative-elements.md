@@ -270,7 +270,7 @@ Until then, may your set feel as good as it plays.
 
 In this podcast, I go over the answers for the first 25 questions in the Trial 2 multiple-choice test for the *Great Designer Search 3*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork521_gds3t2p1.mp3)
+[Download MP3 Format](https://media.ormos.uk/c8/28/c8284b6b3936d6a004959618fa6d9b5d9b0cc2bf795fff2ddfc94a19dcd5c6c8.mp3)
 
  
 
@@ -282,10 +282,10 @@ In this podcast, I go over the answers for the first 25 questions in the Trial 2
 
 In this podcast, I go over the answers for the second 25 questions in the Trial 2 multiple-choice test for the *Great Designer Search 3*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork522_gds3t2p2.mp3)
+[Download MP3 Format](https://media.ormos.uk/cf/ec/cfec374ff96a4b658298936ff41e19d4b4104fdd93763bbc4fe1f7179f609aa0.mp3)
 
-*   [**Episode 520**](https://media.wizards.com/2018/podcasts/magic/drivetowork520_gds3t1.mp3) GDS3, Trial 1
-*   [**Episode 519**](https://media.wizards.com/2018/podcasts/magic/drivetowork519_editing.mp3) Editing
-*   [**Episode 518**](http://media.wizards.com/2018/podcasts/magic/drivetowork518_espn2.mp3) ESPN2
+*   [**Episode 520**](https://media.ormos.uk/1a/9d/1a9dd18ba91a48cce006d16fb6480faa0f7287c27e5c7c758421d88420937a18.mp3) GDS3, Trial 1
+*   [**Episode 519**](https://media.ormos.uk/a6/bd/a6bd9e356cdcc945b9ae5574bbd6c325c2e5c5f2247d36cdbfe1f5909f75db9e.mp3) Editing
+*   [**Episode 518**](https://media.ormos.uk/36/2f/362feba9dffe6f718244b72a4a47a1c0af55bb529ad59270eb9b4dcc39192673.mp3) ESPN2
 
 [![](https://i.ormos.uk/8a/fa/8afac255a84978a093e069b3bffcb85eb70a78b32d2c2dd689c914a6e5751a10.jpg)![](https://i.ormos.uk/71/ea/71eadf53362509a5343ab7e8e9370de0c1b4fe06bcb60c28620dc4a517401bd7.jpg)![](https://i.ormos.uk/39/d9/39d9440172c449cbf72532b53b5e56cca52a3cec9bd3932731e3c0ce16406042.jpg)](https://web.archive.org/web/20180326000000/https://magic.wizards.com/en/products/Buy-a-Box/)

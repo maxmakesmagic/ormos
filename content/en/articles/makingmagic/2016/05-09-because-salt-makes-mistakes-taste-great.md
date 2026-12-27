@@ -200,10 +200,10 @@ My drive to work has changed a bit, as I'm now driving my daughter to school eac
 
 At the Game Developers Conference this year, I gave a speech called "Twenty Years, Twenty Lessons" where I talked about many of the things I've learned about game design from having worked on the same game for 20 years. This has inspired me to start a new podcast series called "Twenty Lessons, Twenty Podcasts," where I plan to go through each lesson for a whole podcast. I start today with Lesson #1: Fighting Against Human Nature Is a Losing Battle.
 
-*   [**Episode 329**](http://media.wizards.com/2016/podcasts/magic/drivetowork329_20lessonshumannature.mp3) 20 Lessons: Human Nature (17.5 MB)
-*   **[Episode 328](http://media.wizards.com/2016/podcasts/magic/drivetowork328_meetmydaughter.mp3)** Meet My Daughter (14.5 MB)
-*   **[Episode 327](http://media.wizards.com/2016/podcasts/magic/drivetowork327_gdc2016.mp3)** GDC 2016 (19.9 MB)
-*   [**Episode 326**](http://media.wizards.com/2016/podcasts/magic/drivetowork326_creaturedesign.mp3) Creature Design (18.8 MB)
-*   [**Episode 325**](http://media.wizards.com/2016/podcasts/magic/drivetowork325_magicthepuzzling.mp3) *Magic*: The Puzzling (16.7 MB)
+*   [**Episode 329**](https://media.ormos.uk/4d/91/4d911d8b217d1ff8bf613d5071e9873040fbc599e0ac85a35570717928c9b8b0.mp3) 20 Lessons: Human Nature (17.5 MB)
+*   **[Episode 328](https://media.ormos.uk/7b/79/7b790437d9687d1da8ce207ef74fa05b454b1be5d7c8a53bcc8775f8d765a8ae.mp3)** Meet My Daughter (14.5 MB)
+*   **[Episode 327](https://media.ormos.uk/ee/fc/eefc4cbbd003927e837c2eee2910313d1d99e7b013a9f939d7f4edba39895c2c.mp3)** GDC 2016 (19.9 MB)
+*   [**Episode 326**](https://media.ormos.uk/95/04/9504a02007e790b981d30b46f53a69826d5a52fad5c70e9c67fcbb1cbe70813d.mp3) Creature Design (18.8 MB)
+*   [**Episode 325**](https://media.ormos.uk/94/a4/94a48b029524a17bff08dac898ed97db9ee5d4c97fa73bb5669449b484fd2b17.mp3) *Magic*: The Puzzling (16.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

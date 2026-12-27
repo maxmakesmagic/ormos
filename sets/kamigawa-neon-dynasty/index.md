@@ -40,7 +40,7 @@ art_source: https://images.ctfassets.net/s5n2t79q9icq/7qrlYjGhRqnkhvWa5F0kzK/334
 
 With tension between the factions, and a mysterious disappearance, join our hero as they fight to bring balance with the help of some favorite planeswalkers. Step into the future with a journey through Kamigawa's techno sci-fi plane!
 
-[DOWNLOAD PDF](https://media.wizards.com/2022/downloads/neo-manga/NEO_Manga_EN.pdf)
+[DOWNLOAD PDF](https://media.ormos.uk/6e/3e/6e3e913c29cb3d363d0f33cc61fb45d4eeba57513fa4153c1435e60af88cdae7.pdf)
 
 ![](https://i.ormos.uk/bc/ab/bcab1a598abedf05c3d3328d6bb1600ec138449cb1f139442b0c5ba12846b2a0.png)
 

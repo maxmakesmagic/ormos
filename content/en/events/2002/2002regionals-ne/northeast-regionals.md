@@ -660,7 +660,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/22/e8/22e87a5d71a4140825e0be7623fdf95193bc970bd4a0659e768381e0749542bd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 2nd Place: B/U/G Beats</h2>
@@ -716,7 +716,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/01/04/0104dd86204e1be697aceb3f2159faf2838a6a7aa78073278659c5195e7d8f19.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 3rd Place: B/U/G Control</h2>
@@ -775,7 +775,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/38/8c/388cdc67b81d9e59f8522b3618062196553bde4f1e4950616f5905a61a45c3dd.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 4th Place: B/R/G Beats</h2>
@@ -831,7 +831,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast4.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/d1/54/d1548c27857f541a96994992122240bf2129485a5ffb8b5a24de3f94c93456b2.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 5th Place: R/U/G Tempo</h2>
@@ -888,7 +888,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/01/a7/01a7e66c7913109fda40af2141fdb28a781ddc8c34443dc33b93b3c772a4a904.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 6th Place: B/U/G Beats</h2>
@@ -943,7 +943,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast6.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/0c/96/0c9689e50debc1507f5b5aa9c3fb615f657c5d94c1876543aa98eb8d5ef3223f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 7th Place: Zevatog</h2>
@@ -999,7 +999,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/8c/43/8c43fa861abc226304b388958ddb510a342566f30d98a0a173880d5c81b2c706.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Northeast Regionals 8th Place: Zevatog</h2>
@@ -1054,4 +1054,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051204052809/http://www.wizards.com/magic/decks/2002regionals-northeast8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b8/67/b867f268241c507e6283f5510032a5cbc26da5e0cee97188f411fcd3c4c59d07.dec)

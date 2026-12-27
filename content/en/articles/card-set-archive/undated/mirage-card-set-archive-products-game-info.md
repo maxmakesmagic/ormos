@@ -80,7 +80,7 @@ The 350-card, black-bordered set features 110 rares, 110 uncommons, 110 commons,
 
 **Languages:** English, French, German, Italian, Japanese, Portuguese (Brazil), Spanish
 
-[FAQ](https://web.archive.org/web/20160719050324/http://archive.wizards.com/dci/downloads/MirageFAQ120505.rtf)
+[FAQ](https://media.ormos.uk/16/82/1682b46ed8a7a3a7f953f43a64c8f0102c28968954a7b004f7ec260e6db2a2be.rtf)
 
 **Design Team:** Bill Rose (lead), Charlie Cantina, Don Felice, Howard Kahlenberg, Joel Mick
 

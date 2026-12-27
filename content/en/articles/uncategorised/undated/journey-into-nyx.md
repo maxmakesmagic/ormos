@@ -119,7 +119,7 @@ Theros is ruled by an awe-inspiring pantheon of gods. Mortals tremble before the
 
 <div class="archive-section-links">
 
-[![](https://i.ormos.uk/c3/23/c323741835f2f01098f854654969e4c8c860ff687c59482d874d5e960a6e2d01.png)FAQ](/en/articles/feature/2014/04-23-journey-into-nyx-release-notes) [![](https://i.ormos.uk/69/d4/69d4982ac5151be85ed13355a5808fe7e2b9d29dd9a1f96a2195fcc0a7c9e458.png)MECHANICS](/en/articles/makingmagic/2014/04-07-mechanics-of) [![](https://i.ormos.uk/c9/69/c969bb42890e80f6aba650ba631ec6f5c1f59ec87d9339cab0536275f0343fc4.png)RELEASE NOTES](https://web.archive.org/web/20160716115538/http://media.wizards.com/images/magic/tcg/products/jou/SDUFU23i2jksadkrelease_notes/EN_MTGJOU_RELEASENOTES.docx)
+[![](https://i.ormos.uk/c3/23/c323741835f2f01098f854654969e4c8c860ff687c59482d874d5e960a6e2d01.png)FAQ](/en/articles/feature/2014/04-23-journey-into-nyx-release-notes) [![](https://i.ormos.uk/69/d4/69d4982ac5151be85ed13355a5808fe7e2b9d29dd9a1f96a2195fcc0a7c9e458.png)MECHANICS](/en/articles/makingmagic/2014/04-07-mechanics-of) [![](https://i.ormos.uk/c9/69/c969bb42890e80f6aba650ba631ec6f5c1f59ec87d9339cab0536275f0343fc4.png)RELEASE NOTES](https://media.ormos.uk/98/3a/983a542ad9e59faaf73b1730b56b8cf6bbdf5f269c7dd731ee5648b4718ba878.docx)
 
 </div>
 

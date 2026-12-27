@@ -86,7 +86,7 @@ This 306-card, black-bordered set introduces several new mechanics to **Magic** 
 
 **Languages:** English, German, French, Italian, Japanese, Portuguese (Brazil), Chinese Simplified, Chinese Traditional, Spanish
 
-[FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) (or download as [DOC](https://web.archive.org/web/20160719044803/http://archive.wizards.com/dci/downloads/MirrodinFAQ091103.rtf))
+[FAQ](/en/articles/faq/2003/09-23-mirrodin-frequently-asked-questions-2) (or download as [DOC](https://media.ormos.uk/2b/84/2b84069ce74c9910f626515544d9ff41c69350dc9f78d6644ed6265b50e327c8.rtf))
 
 **Game Design:** Mark Rosewater (lead), Tyler Bielman, Mike Elliott, Bill Rose, and Brian Tinsman
 

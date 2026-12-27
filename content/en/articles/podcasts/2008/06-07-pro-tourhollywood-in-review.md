@@ -74,11 +74,11 @@ Ccatch up on all the top stories and developing metagame from [Pro Tour–Hollyw
 
 You can listen to each segment in the player to the right, or you can click on the link to listen to the file in your browser or right-click Save As to download to your computer. If you have iTunes installed on your computer, [click here](http://phobos.apple.com/WebObjects/MZStore.woa/wa/viewPodcast?id=80538924) and you'll be directed to the **Magic: The Gathering** podcast in the iTunes directory.
 
-*   [**From Prelude to the Precipice**](http://webcast2.wizards.com/podcasts/08hollywood/PTH%20Highlight%201.mp3) (20.6 MB)
+*   [**From Prelude to the Precipice**](https://media.ormos.uk/3b/a3/3ba330f5e1719c42dd90fe9aeb68644f80c90d48402982052981de08b7fd5760.mp3) (20.6 MB)
 
 More than 370 players showed up in Hollywood with dreams of Pro Tour glory. This episode takes you from the first match all the way up to the Top 8 semifinals.
 
-*   [**Gindy's Hollywood Ending**](http://webcast2.wizards.com/podcasts/08hollywood/PTH%20Highlight%202.mp3) (21.5 MB)
+*   [**Gindy's Hollywood Ending**](https://media.ormos.uk/b7/b6/b7b6e1035f74f96416521d8655e5c1499faf7a000513ff442f2e914d7f371d03.mp3) (21.5 MB)
 
 Here's your full recap of the finals match between Charles Gindy and Jan Ruess, plus an in-depth interview with the winner recorded moments after his victory.
 

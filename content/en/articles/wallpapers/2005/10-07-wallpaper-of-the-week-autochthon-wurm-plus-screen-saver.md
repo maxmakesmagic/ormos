@@ -66,7 +66,7 @@ This week's desktop wallpaper is Michael Phillippi's **[Autochthon Wurm](https:/
 
 As a bonus, download this screen saver that compiles the other five [Adult Swim ads](/en/articles/arcana/2005/09-12-ravnica-tv-ads-on-adult-swim) for *Ravnica*.
 
-<table><tbody><tr><td rowspan="2"><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/RavnicaSS2_pc.zip"><img alt="Adult Swim ad screen saver" src="https://i.ormos.uk/f3/78/f378ec6ef2c1c08ed9d97334367c0f434ac0151b40e1c467bd6e9edb386423f2.jpg"></a></td>&#10;			<td><a href="https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/RavnicaSS2_pc.zip">PC version</a> (1.3 MB .zip executable)</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20051007000000/https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/RavnicaSS2_osx.hqx">Mac OSX version</a> (1.4 MB .hqx executable)</td>&#10;		</tr></tbody></table>
+<table><tbody><tr><td rowspan="2"><a href="https://media.ormos.uk/c5/da/c5dab0a8cd7ab4ad3eb44de7e6e671b4c489fb939a53251b778b757c54fc6409.zip"><img alt="Adult Swim ad screen saver" src="https://i.ormos.uk/f3/78/f378ec6ef2c1c08ed9d97334367c0f434ac0151b40e1c467bd6e9edb386423f2.jpg"></a></td>&#10;			<td><a href="https://media.ormos.uk/c5/da/c5dab0a8cd7ab4ad3eb44de7e6e671b4c489fb939a53251b778b757c54fc6409.zip">PC version</a> (1.3 MB .zip executable)</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20051007000000/https://magic.wizards.com/sites/mtg/files/image_legacy_migration/mtg/images/daily/wallpapers/RavnicaSS2_osx.hqx">Mac OSX version</a> (1.4 MB .hqx executable)</td>&#10;		</tr></tbody></table>
 
  
 

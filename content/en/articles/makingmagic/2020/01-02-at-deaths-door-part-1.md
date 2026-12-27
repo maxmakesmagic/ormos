@@ -208,7 +208,7 @@ Until then, may you manage to escape the underworld many times.
 
 This is my first podcast of a new series where I talk about various members of the *Magic* community that produce content. I'm going to start by talking about Maria and Meghan of the "Good Luck, High Five" podcast.
 
-[Listen and read the transcript](/podcasts/d640f4e4cf99f86370c1c97139ddebb95d1f7d3a84b64282746320c13185ed8b) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork699_mariaandmeghan_Djw3Ud1u.mp3)
+[Listen and read the transcript](/podcasts/d640f4e4cf99f86370c1c97139ddebb95d1f7d3a84b64282746320c13185ed8b) · [Download MP3 Format](https://media.ormos.uk/d6/40/d640f4e4cf99f86370c1c97139ddebb95d1f7d3a84b64282746320c13185ed8b.mp3?download=1)
 
   
 
@@ -220,8 +220,8 @@ This is my first podcast of a new series where I talk about various members of t
 
 In this podcast, I talk about a popular topic from my blog about why *Magic* worlds aren't all as diverse as *Dominaria*.
 
-[Listen and read the transcript](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) · [Download MP3 Format](https://media.wizards.com/2019/podcasts/magic/drivetowork700_planediversity_hsUd21Yd.mp3)
+[Listen and read the transcript](/podcasts/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6) · [Download MP3 Format](https://media.ormos.uk/d0/12/d0120850a74f1c151bc03cf33ca1a243097710893712cb8b14a8a56ce76488c6.mp3?download=1)
 
-*   [**Episode 698**](/podcasts/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712) Reusing Things · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork698_reusingthings_ghD93Ydu.mp3)
-*   [**Episode 697**](/podcasts/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca) Planeswalker Evolutions · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork697_planeswalkerevolutions_dU29Iue3.mp3)
-*   [**Episode 696**](/podcasts/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335) When to Change · [MP3](https://media.wizards.com/2019/podcasts/magic/drivetowork696_whentochange_jsy63U8W.mp3)
+*   [**Episode 698**](/podcasts/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712) Reusing Things · [MP3](https://media.ormos.uk/15/25/152515ca00488813f7479d8846e55cbed6dbbb790e4062fda2b614a0ecd8e712.mp3?download=1)
+*   [**Episode 697**](/podcasts/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca) Planeswalker Evolutions · [MP3](https://media.ormos.uk/12/ee/12ee1341c066513317b0bc02ed08f380ad5dafdc67c2f2719f291079dfa75bca.mp3?download=1)
+*   [**Episode 696**](/podcasts/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335) When to Change · [MP3](https://media.ormos.uk/c7/0f/c70f6a38188112b88f7dfaf0d60cc04f343d27c5b2af534aca3fe9b9fa648335.mp3?download=1)

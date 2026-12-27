@@ -21,4 +21,4 @@ Send electronic postcards or download wallpaper images featuring *Unglued* artwo
 
 Spoiler List · Checklist
 
-*Unglued* · [37K File](https://web.archive.org/web/20090603110110/https://www.wizards.com/magic/generic/cardlists/Unglued_Spoiler.txt) · [10K File](https://web.archive.org/web/20090603110110/https://www.wizards.com/magic/generic/cardlists/Unglued_Checklist.txt)
+*Unglued* · [37K File](https://media.ormos.uk/29/a4/29a47d7f008958d1fa7d8b8f4c8c9c41dab3885d8c8e864fd513791df706f298.txt) · [10K File](https://media.ormos.uk/11/85/1185b4b8d8bc978729c96aee5b3186fb0eefdf86af6d7f3a8e536eee4022cb1f.txt)

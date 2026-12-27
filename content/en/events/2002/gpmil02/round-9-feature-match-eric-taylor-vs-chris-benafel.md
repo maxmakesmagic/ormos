@@ -181,7 +181,7 @@ Eric Taylor over Chris Benafel 2-1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702000943/http://www.wizards.com/magic/decks/gpmil02-taylor_eric.dec) 
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/45/ab/45ab2b95f1c5e083cfed8a92b769a9ab2d076a7833dd3e26a6abfe4eb01c0dcd.dec) 
 
 <section class="archive-deck" data-deck>
 <h2>GP Milwaukee Top 64: Trenches</h2>
@@ -241,4 +241,4 @@ Eric Taylor over Chris Benafel 2-1
   
  
 
-[Download Download **Magic** Online .dec file](https://web.archive.org/web/20130702000943/http://www.wizards.com/magic/decks/gpmil02-benafel_chris.dec)
+[Download Download **Magic** Online .dec file](https://media.ormos.uk/e5/c2/e5c2821996f8f82f6e552de2bd50fb0cc80c8b283db271ffbde8661ab36f437f.dec)

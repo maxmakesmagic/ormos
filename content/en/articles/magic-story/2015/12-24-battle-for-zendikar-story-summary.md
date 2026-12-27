@@ -98,9 +98,9 @@ Whether you're behind on the *Battle for Zendikar* storyline or just need a refr
 
 Missed any of these stories from *Battle for Zendikar*? Holding out to read them all at once? You can read any (or all) of the stories together in our newest *Magic* compilation! Catch up with your favorite characters on their adventures through the wilderness and their epic clashes with the Eldrazi. The stories are available in ePUB and mobi formats, which are compatible with most e-readers.
 
-[![](https://media.wizards.com/2015/images/daily/NEW_PRO-BFZ_ePub-Button.png)](https://web.archive.org/web/20151224000000/https://media.wizards.com/2015/downloads/bfz/Prologue-to-Battle-for-Zendikar-Collected-Stories.epub)
+[![](https://media.wizards.com/2015/images/daily/NEW_PRO-BFZ_ePub-Button.png)](https://media.ormos.uk/e1/ef/e1efd5b3f86c426bbeb16607b2feb3dd310776e11c42f44b094bbb548d89e7c4.epub)
 
-[![](https://media.wizards.com/2015/images/daily/NEW_BFZ_ePub-Button.png)](https://web.archive.org/web/20151224000000/https://media.wizards.com/2015/downloads/bfz/Battle-for-Zendikar-iBooks.epub)
+[![](https://media.wizards.com/2015/images/daily/NEW_BFZ_ePub-Button.png)](https://media.ormos.uk/63/45/6345f7ae964d7ac6a64eb6c14f00ae024860580226c6dea428651d58398cd085.epub)
 
 [![](https://media.wizards.com/2015/images/daily/NEW_BFZ_mobi-Button.png)](https://web.archive.org/web/20151224000000/https://media.wizards.com/2015/downloads/bfz/Battle-for-Zendikar-Kindle.mobi)
 

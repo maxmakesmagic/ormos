@@ -134,7 +134,7 @@ One of the things I enjoy doing with *Un-* sets is exploring design space that h
 
 As is always the case for an *Un-* set, I wasn't interested in doing something that a traditional *Magic* set would do. I wanted to find a top-down theme that would allow us to explore things we normally wouldn't. Dawn Murin had been the art director for *Unstable*, and she'd been amazing, so it was clear to everyone that she'd be the art director for *Unfinity*. She and I talked for about a month sharing different ideas.
 
-The thing I was most passionate about was an idea I'd been thinking about for years—a circus-themed set. I'd pitched it a few times, but I was always told that the tone wasn't right for a *Magic* world. I was sure we were never going to do it, so much so that I used the theme for the top-down challenge for the [third *Great Designer Search*](https://media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3). Dawn had her own thing she'd been dying to make, a retro-science fiction set. She liked the circus idea, and I like the retro-science fiction idea, so we said, "Why not do both?"
+The thing I was most passionate about was an idea I'd been thinking about for years—a circus-themed set. I'd pitched it a few times, but I was always told that the tone wasn't right for a *Magic* world. I was sure we were never going to do it, so much so that I used the theme for the top-down challenge for the [third *Great Designer Search*](https://media.ormos.uk/41/02/41023552de15a6cc04ffe508167e84893de7aca477970249c875cf4a4ec723e7.mp3). Dawn had her own thing she'd been dying to make, a retro-science fiction set. She liked the circus idea, and I like the retro-science fiction idea, so we said, "Why not do both?"
 
 As we started doing design, it quickly became apparent that there weren't enough circus tropes to fill a whole set, so we expanded to carnival tropes. When it was clear we still needed more, we expanded to amusement park tropes. When the dust settled, we had a giant park that fused circus, carnival, and amusement park aspects. To add in the science fiction element, we made the whole park a series of interconnected flying spaceships that could move from planet to planet, much like a traveling circus or carnival. We dubbed the park Myra the Magnificent's Intergalactic Astrotorium of Fun.
 
@@ -311,7 +311,7 @@ Until then, I hope I don't burst before we reveal the rest of *Unfinity*.
 
 I sit down with Producer Mark Heggen to talk about the creation of the *Secret Lair* product line.
 
-[Listen and read the transcript](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork889_secretlairwithheggen_Nj27dhyw.mp3)
+[Listen and read the transcript](/podcasts/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff) · [Download MP3 Format](https://media.ormos.uk/b4/77/b47700e9f441ea533ba3942a246d10584b51d26fec761bc28a61d59b440d28ff.mp3?download=1)
 
   
 
@@ -323,8 +323,8 @@ I sit down with Producer Mark Heggen to talk about the creation of the *Secret L
 
 I go through all the guild mechanics from original *Ravnica* block and *Return to Ravnica* block to discuss what chance each has in returning to a premier set.
 
-[Listen and read the transcript](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) · [Download MP3 Format](https://media.wizards.com/2021/podcasts/magic/drivetowork890_ravnicaandrtrstormscale_Jj23sdhw.mp3)
+[Listen and read the transcript](/podcasts/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e) · [Download MP3 Format](https://media.ormos.uk/2f/87/2f876755e042d145d717c19434dfbda482908aef0fe550d746952ab4e11b695e.mp3?download=1)
 
-*   [**Episode 888**](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) *Crimson Vow* Design · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork888_vowdesign_sdw1weEd.mp3)
-*   [**Episode 887**](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) *Crimson Vow* with Chris Mooney · [MP3](https://media.wizards.com/2021/podcasts/magic/drivetowork887_vowwithchris_K37bsYYW.mp3)
+*   [**Episode 888**](/podcasts/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a) *Crimson Vow* Design · [MP3](https://media.ormos.uk/0a/95/0a95ff4e87575d524bfc0bc8148849e26d5454106cab9274deaae6577c35db7a.mp3?download=1)
+*   [**Episode 887**](/podcasts/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567) *Crimson Vow* with Chris Mooney · [MP3](https://media.ormos.uk/98/ee/98ee35457f411f5eb4bd80f14a1c6dc50d6c489cc3392422df538829b1dfc567.mp3?download=1)
 *   [**Episode 886**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2021/podcasts/magic/drivetowork886_setsizes_Jw83syyE.mp3) Set Sizes

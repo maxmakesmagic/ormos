@@ -115,15 +115,15 @@ To learn more, go to the [*Future Sight* book product page.](https://web.archive
 
 #### Downloadable Rules Primers
 
-*   [English Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/MTGFUT%20primer%20032507.doc "Click to view 'English Rules'.")
-*   [French Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/FR_MTGFUT_primer_032507.rtf "Click to view 'French Rules'.")
-*   [Italian Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/IT_MTGFUT_primer_032507.rtf "Click to view 'Italian Rules'.")
-*   [Chinese Simplified Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/CS_MTGFUT_primer_032507.rtf "Click to view 'Chinese Simplified Rules'.")
-*   [Portuguese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/PT_MTGFUT_primer_032507.rtf "Click to view 'Portuguese Rules'.")
-*   [German Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/DE_MTGFUT_primer_032507_updated.rtf "Click to view 'German Rules'.")
-*   [Spanish Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/ES_MTGFUT_primer_032507.rtf "Click to view 'Spanish Rules'.")
-*   [Russian Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/RU_MTGFUT_primer_04102007_tr.rtf "Click to view 'Russian Rules'.")
-*   [Japanese Rules Primer](https://web.archive.org/web/20080807000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=dci/downloads/JP_MTGFUT_primer_032507.rtf "Click to view 'Japanese Rules'.")
+*   [English Rules Primer](https://media.ormos.uk/8d/85/8d8521adeadfafd455a462fc2ad81cf719bc4157fbaaf4d3a1cf6566ec7262e0.doc "Click to view 'English Rules'.")
+*   [French Rules Primer](https://media.ormos.uk/31/02/310208d6833055f10c2b6fb15fc8c34dc68aca1b01362ce11bde8e006534a6f0.rtf "Click to view 'French Rules'.")
+*   [Italian Rules Primer](https://media.ormos.uk/03/13/031335d42901b59be7b0484543d9654fc8e3c92783acb292509b25aba7329726.rtf "Click to view 'Italian Rules'.")
+*   [Chinese Simplified Rules Primer](https://media.ormos.uk/3a/a8/3aa8bd98f90b529e6641cac6dd09cb45915a4373bc50c5c6fcbf8c9f093e6c67.rtf "Click to view 'Chinese Simplified Rules'.")
+*   [Portuguese Rules Primer](https://media.ormos.uk/5c/4b/5c4beca4a2a994517229a23d62f39bcaa8880ce6e8ecd40537267de93e0de9d8.rtf "Click to view 'Portuguese Rules'.")
+*   [German Rules Primer](https://media.ormos.uk/9f/dc/9fdc13007166023cdd1ae37feddb64342db8a0f94b1d3505a6f04a6d3ec89809.doc "Click to view 'German Rules'.")
+*   [Spanish Rules Primer](https://media.ormos.uk/e1/0b/e10bb388867c69f8e5720a218836d598a1f4c405e01a195354a7f39750f4ca7c.rtf "Click to view 'Spanish Rules'.")
+*   [Russian Rules Primer](https://media.ormos.uk/f8/b7/f8b7236b06c20ef55181a29924413dd129241af789db391e5b884c1a6c0e35e4.rtf "Click to view 'Russian Rules'.")
+*   [Japanese Rules Primer](https://media.ormos.uk/da/90/da905dd69e01a7ea879054bdb4375ceecdc9a68753e7f08cef46ac2cb7d341ad.rtf "Click to view 'Japanese Rules'.")
 
 (For the Future Sight FAQ, see the [Magic Set FAQs page](https://web.archive.org/web/20080512023950/http://www.wizards.com/default.asp?x=magic/rules/faqs).)
 

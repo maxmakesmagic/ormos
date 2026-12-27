@@ -173,7 +173,7 @@ Anyway, most of my readers don't need help coming up with ideas for Oath. Decks 
 
 **1\. [Verdant Force](https://web.archive.org/web/20031015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Force)**. This is what you put on the board when you resolve [Eureka](https://web.archive.org/web/20031015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eureka).
 
-You can access the ratings and full information for these ten cards, as well as the other thirty green cards in the Hall, [here](https://web.archive.org/web/20031015000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_green.xls).
+You can access the ratings and full information for these ten cards, as well as the other thirty green cards in the Hall, [here](https://media.ormos.uk/10/b8/10b8c6256a0c768c887d176db6684938b089db139c4444dd8821b3d8a8c74a2b.xls).
 
 * * *
 
@@ -229,7 +229,7 @@ What puts this over the top in multiplayer is the additional assurance that no o
 
 Or maybe they just thought it, because they're nice boys who don't use harsh language out loud. But all that counts is, it made it onto the card. Get it. Play it. Protect it.
 
-You can access the ratings and full information for these ten cards, as well as the other thirty artifact cards in the Hall, [here](https://web.archive.org/web/20031015000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_artifact.xls).
+You can access the ratings and full information for these ten cards, as well as the other thirty artifact cards in the Hall, [here](https://media.ormos.uk/02/2b/022ba120257abf558fc100a69c1506b953f3a23ed887bc3ed590e2414c100e93.xls).
 
 * * *
 
@@ -293,7 +293,7 @@ After all that, it leaves lands intact - which, for me, is critical to keeping p
 
 Flexibility, power, and fun: great tools in multiplayer. Deed does the best of balancing all three.
 
-Well, that's it! You can access the ratings and full information for these ten cards, as well as the other twenty gold cards in the Hall, [here](https://web.archive.org/web/20031015000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7_gold.xls).
+Well, that's it! You can access the ratings and full information for these ten cards, as well as the other twenty gold cards in the Hall, [here](https://media.ormos.uk/52/6f/526f54df68fdaf1efe35e5bd8875e84f9a2fe2bc39ae50b43b29098940952062.xls).
 
 * * *
 
@@ -301,7 +301,7 @@ Well, that's it! You can access the ratings and full information for these ten c
 
 You can also now access the entire spreadsheet, which has all eight sheets released so far, plus the "full list" sheet that combines all 287 cards into an easily searchable, sortable list here:
 
-*   **[Hall Archive Spreadsheet](https://web.archive.org/web/20031015000000/http://archive.wizards.com/magic/images/mtgcom/articles/alongi_halloffame7.xls)**
+*   **[Hall Archive Spreadsheet](https://media.ormos.uk/39/c9/39c9375d85db8fd709013d3f44bc04b6e2f8c540408d343413d70102e733b13b.xls)**
 
 One last time, I would like to remind readers that I expect folks to do their homework before offering feedback on the Hall. As I said before, it took about 60 hours to put together the spreadsheets and articles that make this version of the Hall. Please take the 60 seconds necessary to think your opinions through, and check them using the spreadsheet devices. After that, fire away - I'm all ears.
 

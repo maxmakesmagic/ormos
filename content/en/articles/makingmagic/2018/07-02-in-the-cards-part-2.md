@@ -240,7 +240,7 @@ Until then, may *Core Set 2019* create many of your own stories.
 
 I go through a *Magic* card and talk about what impact design has on each part of the card.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork549_partsofacard_3g5Txl1O.mp3)
+[Download MP3 Format](https://media.ormos.uk/58/b6/58b6550126ff9227ffb1c6bdb50ffe2e26b4cc49e148cd205e6847a8f8bc6e91.mp3)
 
   
 
@@ -254,8 +254,8 @@ I go through a *Magic* card and talk about what impact design has on each part o
 
 This is the fourth in my "*Magic* Evolution" series where I go through every *Magic* set and talk about the design innovations of each one. On today's podcast, I talk about the *Odyssey* and *Onslaught* blocks.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork550_magicevolutionpart4_Ha47cTiz.mp3)
+[Download MP3 Format](https://media.ormos.uk/4e/71/4e715522a3d97cc66f8ee5bd3f2a63b4a752247d3d2e65a0d388b208fc893553.mp3)
 
-*   [**Episode 548**](https://media.wizards.com/2018/podcasts/magic/drivetowork548_kicker_tY3Bd50o.mp3) Kicker
-*   [**Episode 547**](https://media.wizards.com/2018/podcasts/magic/drivetowork547_jumpingoffpoints_MiEe3Ofu.mp3) Jumping-Off Points
-*   [**Episode 546**](https://media.wizards.com/2018/podcasts/magic/drivetowork546_worldidentities_Hu6ZybUs.mp3) World Identities
+*   [**Episode 548**](https://media.ormos.uk/23/08/230808cb139d480c19cf47c0865b715b40f8e972bfd16c6d0b68036d6b6c76b3.mp3) Kicker
+*   [**Episode 547**](https://media.ormos.uk/a1/18/a1189685f9cfb2e98d0b91729912491838fcb0f36b62bee4da1ef7788ef1a6a9.mp3) Jumping-Off Points
+*   [**Episode 546**](https://media.ormos.uk/85/5b/855beec047c3fc82ee98d60b611ca66d94d99b2be9fb14ec1063ca971724b520.mp3) World Identities

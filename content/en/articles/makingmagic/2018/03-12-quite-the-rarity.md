@@ -377,7 +377,7 @@ Until then, may you see rarity in a new light.
 
 Part of my job is answering questions from all sorts of different sources. In this podcast, I talk about who I answer questions from and how I do it.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork517_answeringquestions.mp3)
+[Download MP3 Format](https://media.ormos.uk/ed/08/ed081bf9331c71ff34f64420658e62445311475ab0b362acb1f18c7a5e0a505f.mp3)
 
  
 
@@ -389,8 +389,8 @@ Part of my job is answering questions from all sorts of different sources. In th
 
 For many years, *Magic* was broadcast on ESPN2. This podcast looks back at that time and talks about the experience from behind the scenes.
 
-[Download MP3 Format](http://media.wizards.com/2018/podcasts/magic/drivetowork518_espn2.mp3)
+[Download MP3 Format](https://media.ormos.uk/36/2f/362feba9dffe6f718244b72a4a47a1c0af55bb529ad59270eb9b4dcc39192673.mp3)
 
-*   [**Episode 516**](http://media.wizards.com/2018/podcasts/magic/drivetowork516_newtomagic.mp3) New to *Magic* (27.4 MB)
-*   [**Episode 515**](http://media.wizards.com/2018/podcasts/magic/drivetowork515_buildingnewworlds.mp3) Building New Worlds (26.3 MB)
-*   [**Episode 514**](http://media.wizards.com/2018/podcasts/magic/drivetowork514_unstablepre-prerelease.mp3) *Unstable* Pre-Prelease (22.1 MB)
+*   [**Episode 516**](https://media.ormos.uk/24/1a/241adef60cdd988bdbf832f864029366d9a1f7d2160cf38000e26145d73ac9a3.mp3) New to *Magic* (27.4 MB)
+*   [**Episode 515**](https://media.ormos.uk/92/20/9220e25fa841390ea9b080f31f09902ce08622d78dd69295303a5a56a8cc6a32.mp3) Building New Worlds (26.3 MB)
+*   [**Episode 514**](https://media.ormos.uk/df/0d/df0d545a7a96d065be474dd54ded63877d9b72563d4d25c1ebdb4ee2051b6266.mp3) *Unstable* Pre-Prelease (22.1 MB)

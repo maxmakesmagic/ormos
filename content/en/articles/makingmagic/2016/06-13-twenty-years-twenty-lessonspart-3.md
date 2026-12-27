@@ -260,10 +260,10 @@ In New York in the fall of 1995, *Magic* threw the largest event it had ever thr
 
 In this podcast, I talk about the six supertypes of *Magic*. I assume the response will be either "There are six?" or "What are supertypes?" I'll answer both questions today.
 
-*   [**Episode 339**](http://media.wizards.com/2016/podcasts/magic/drivetowork339_supertypes.mp3) Supertypes (22.5 MB)
-*   **[Episode 338](http://media.wizards.com/2016/podcasts/magic/drivetowork338_thegathering.mp3)** The Gathering (16.6 MB)
-*   **[Episode 337](http://media.wizards.com/2016/podcasts/magic/drivetowork337_gamingspast.mp3)** Gaming's Past (17.8 MB)
-*   [**Episode 336**](http://media.wizards.com/2016/podcasts/magic/drivetowork336_nonevergreen.mp3) Top 10: Non-Evergreen Mechanics (16.6 MB)
-*   [**Episode 335**](http://media.wizards.com/2016/podcasts/magic/drivetowork335_interviews.mp3) Interviews (16.7 MB)
+*   [**Episode 339**](https://media.ormos.uk/9e/9e/9e9e709cc4a44239a4f470689a029b61e9aea1e75007e45a2275aa9a4237d53c.mp3) Supertypes (22.5 MB)
+*   **[Episode 338](https://media.ormos.uk/0b/cb/0bcbee38cb7ad1ab481c1f0255d9937e9e315cbe230f65c860125d3d5a48c26f.mp3)** The Gathering (16.6 MB)
+*   **[Episode 337](https://media.ormos.uk/0e/8f/0e8fff9e5df4976b34c1633f0d716b57011e0880053e8faa50c55ddf4ef92245.mp3)** Gaming's Past (17.8 MB)
+*   [**Episode 336**](https://media.ormos.uk/3d/fd/3dfde52805fffb67d14cd3aa5aa07c9cd79a94bd72c2059998e7a2f625d8cf77.mp3) Top 10: Non-Evergreen Mechanics (16.6 MB)
+*   [**Episode 335**](https://media.ormos.uk/77/e7/77e76f852cf49c71554997ab1a5fe76dec0381ca9eee207b74cf589599751c56.mp3) Interviews (16.7 MB)
 
 *   **[Complete Drive to Work Podcast Archive](/en/articles/media/undated/podcasts-media-articles)**

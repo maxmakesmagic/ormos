@@ -285,7 +285,7 @@ As **Magic** changes, the [DCI Floor Rules](https://web.archive.org/web/20080418
 
 Part of the Floor Rules is the [Banned / Restricted List](https://web.archive.org/web/20080501082329/http://www.wizards.com/default.asp?x=judge/resources/banned), the list of famous power cards that have proved too strong or problematic to be allowed in tournament play.
 
-The first such list was published on USENET way back in January of 1994. The full text of it is [here](https://web.archive.org/web/20040210000000/http://www.wizards.com/dci/downloads/FirstDCIFloorRules.txt). Let's look at just the banned / restricted list:
+The first such list was published on USENET way back in January of 1994. The full text of it is [here](https://media.ormos.uk/0b/7b/0b7b5df32d171a21df466e4243a77196bbebcb38f954fe7f5eddc4653e6e677c.txt). Let's look at just the banned / restricted list:
 
 ### The First Restricted List
 

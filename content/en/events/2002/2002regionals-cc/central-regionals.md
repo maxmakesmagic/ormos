@@ -840,7 +840,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral1.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/1e/ae/1eae60c45c7dbc315c36d6f9689556f67bd811a271ae7cb80bbcf2c94e2bd616.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Regionals 2nd Place: R/W/U Control</h2>
@@ -897,7 +897,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral2.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b1/44/b1445453cfbc28d1ef486623f5da02da879381dd54820cfa425360e00fcaa14f.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Regionals 3rd Place: Psychatog</h2>
@@ -952,7 +952,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral3.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/7c/ec/7cec18938c7b88b779dc024da93eac7664ad345e37fa02c29756c4550e8588f3.dec)
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/samplehand.asp?x=sideboard/info/2002regionals-cc,,de&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>2002 Central Regionals 4th Place: DECKLIST MISSING </b><br>Jon Boutin</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>0 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>&#10;<hr>0 land<br><br><hr>0 creatures</td>&#10;<td>&#10;<hr>0 other spells</td>&#10;<td>&#10;<hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
@@ -1015,7 +1015,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral5.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/35/f7/35f79ce9ef50664632babc14fd85a5519ea243a2822e3aeac3df0031ea49408a.dec)
 
 <table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/samplehand.asp?x=sideboard/info/2002regionals-cc,,de&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>2002 Central Regions 6th Place: MISSING</b><br>Donald Pizdarevic</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>0 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>&#10;<hr>0 land<br><br><hr>0 creatures</td>&#10;<td>&#10;<hr>0 other spells</td>&#10;<td>&#10;<hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
 
@@ -1076,7 +1076,7 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral7.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/b4/33/b433c9677a36f7a66e299ee3e5017bb2ef535eb2256863364fed5366c1b1fbf6.dec)
 
 <section class="archive-deck" data-deck>
 <h2>2002 Central Regionals 8th Place: Wild Research Madness</h2>
@@ -1136,4 +1136,4 @@ render_recovery:
 </div>
 </section>
 
-[Download **Magic** Online .dec file](https://web.archive.org/web/20051111165542/http://www.wizards.com/magic/decks/2002regionals-canadacentral8.dec)
+[Download **Magic** Online .dec file](https://media.ormos.uk/f5/93/f593a34863490c168e5d7189d7a318dedc8b0ad0d5dfbc0db25fb0fd167483a4.dec)

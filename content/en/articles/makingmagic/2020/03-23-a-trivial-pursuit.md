@@ -537,7 +537,7 @@ Until then, may you play a lot of *Magic* so you can learn a lot more trivia.
 
 This is the first part of a series (of five) of card-by-card design stories from *Theros Beyond Death*.
 
-[Listen and read the transcript](/podcasts/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork723_thbcardspart1_we83Tetj.mp3)
+[Listen and read the transcript](/podcasts/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f) · [Download MP3 Format](https://media.ormos.uk/16/bf/16bf05f8f03ab66fc7131d8147ee1b36a3c6b07d6de8ccb6c2e511a39fc0805f.mp3?download=1)
 
   
 
@@ -549,8 +549,8 @@ This is the first part of a series (of five) of card-by-card design stories from
 
 This is the second part of a series (of five) of card-by-card design stories from *Theros Beyond Death*.
 
-[Listen and read the transcript](/podcasts/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3) · [Download MP3 Format](https://media.wizards.com/2020/podcasts/magic/drivetowork724_thbcardspart2_js3Hd2E9.mp3)
+[Listen and read the transcript](/podcasts/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3) · [Download MP3 Format](https://media.ormos.uk/ce/72/ce7228efc206b4e338bf3f289134d48b8eb966a8cbe8dbb01b8e59f677c316e3.mp3?download=1)
 
-*   [**Episode 722**](/podcasts/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932) Top 10 Blocks · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork722_top10blocks_msYe29sD.mp3)
+*   [**Episode 722**](/podcasts/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932) Top 10 Blocks · [MP3](https://media.ormos.uk/07/dc/07dc3e2322f447e2768aefd728c9266c620d489e3edd0bc2e8284047a4872932.mp3?download=1)
 *   [**Episode 721**](http://dts.podtrac.com/redirect.mp3/media.wizards.com/2020/podcasts/magic/drivetowork721_whiteblack_Hd2jD40s.mp3) White-Black
-*   [**Episode 720**](/podcasts/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a) What Was in Alpha · [MP3](https://media.wizards.com/2020/podcasts/magic/drivetowork720_whatwasinalpha_D2maSidj.mp3)
+*   [**Episode 720**](/podcasts/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a) What Was in Alpha · [MP3](https://media.ormos.uk/1d/54/1d5420f1ddeb6f959f91bcc3b9f7168f239fd812466b55631e67af28da78932a.mp3?download=1)

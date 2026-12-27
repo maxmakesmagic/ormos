@@ -46,7 +46,7 @@ render_recovery: []
 ---
 *by Sideboard Staff* 
 
-*   [Watch the draft](https://web.archive.org/web/20000101000000/http://archive.wizards.com/sideboard/article.asp?x=PTNY0001/images/ymghcp.mpg) (1.1MB MPEG)
+*   [Watch the draft](https://media.ormos.uk/38/1b/381be25de127f0183e8ae1bca7402f7490a13c500368d47ba9835f45cc0e8a18.mp4) (1.1MB MPEG)
 
 The final round of the day features two teams who are still in contention for the top four, although only by the skin of their teeth. If other matches taking place don't go their way then the best they can hope for is fifth, but mathematically it is still possible for the winner of this match to make it into the finals tomorrow. On paper, Your Move Games are significant favorites as they last years Team Pro Tour and are well known as one of the premier teams in this tournament. Hampton Court Palace contains three of England's best players but their abilities to function as a unit are still untested as this is the first time they've played in a significant team event together. 
 

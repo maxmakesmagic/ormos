@@ -254,7 +254,7 @@ Until then, may you have as much fun playing *Core Set 2019* as we had making it
 
 For this podcast, I walk through every design team I've led or co-led and talk about what the jumping-off point was for the design to show the many different paths we start with when making a set.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork547_jumpingoffpoints_MiEe3Ofu.mp3)
+[Download MP3 Format](https://media.ormos.uk/a1/18/a1189685f9cfb2e98d0b91729912491838fcb0f36b62bee4da1ef7788ef1a6a9.mp3)
 
   
 
@@ -268,8 +268,8 @@ For this podcast, I walk through every design team I've led or co-led and talk a
 
 In this podcast, I talk about the history of the kicker mechanic from its start in *Invasion* all the way through to its use in *Dominaria*.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork548_kicker_tY3Bd50o.mp3)
+[Download MP3 Format](https://media.ormos.uk/23/08/230808cb139d480c19cf47c0865b715b40f8e972bfd16c6d0b68036d6b6c76b3.mp3)
 
-*   [**Episode 546**](https://media.wizards.com/2018/podcasts/magic/drivetowork546_worldidentities_Hu6ZybUs.mp3) World Identities
-*   [**Episode 545**](https://media.wizards.com/2018/podcasts/magic/drivetowork545_20lessons_feedback_4uJxCcb2.mp3) 20 Lessons – Feedback
-*   [**Episode 544**](https://media.wizards.com/2018/podcasts/magic/drivetowork544_gds3checkin_y0ki1O53.mp3) GDS3 Check-In
+*   [**Episode 546**](https://media.ormos.uk/85/5b/855beec047c3fc82ee98d60b611ca66d94d99b2be9fb14ec1063ca971724b520.mp3) World Identities
+*   [**Episode 545**](https://media.ormos.uk/18/b3/18b3c0e62be82245ffea329b64b82eb4d8b230b88a433d7c9dcd37f4b6bd997b.mp3) 20 Lessons – Feedback
+*   [**Episode 544**](https://media.ormos.uk/52/f1/52f164ed6cb91b19ff3875d9faca8b930b587024ed981b8c2996a458935edd3b.mp3) GDS3 Check-In

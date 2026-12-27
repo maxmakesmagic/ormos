@@ -234,7 +234,7 @@ Until then, may you have many stories to share.
 
 I'm often asked about how one can be more creative, so I decided to finally make a podcast about the topic.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork551_howtobecreative_5K9n203o.mp3)
+[Download MP3 Format](https://media.ormos.uk/1b/5d/1b5d3afe5cd5d4109fb18b67433789220d87f642d1df9e06fd1e1169e23e2b7d.mp3)
 
   
 
@@ -248,8 +248,8 @@ I'm often asked about how one can be more creative, so I decided to finally make
 
 This podcast talks about how we decide when to keyword (or ability word) a mechanic in design.
 
-[Download MP3 Format](https://media.wizards.com/2018/podcasts/magic/drivetowork552_whentokeyword_7uYi90oz.mp3)
+[Download MP3 Format](https://media.ormos.uk/02/8f/028f466029b1971336cc530ae50af6014a2500f0adbcc45b553b71669469a4f2.mp3)
 
-*   [**Episode 550**](https://media.wizards.com/2018/podcasts/magic/drivetowork550_magicevolutionpart4_Ha47cTiz.mp3) *Magic* Evolution, Part 4
-*   [**Episode 549**](https://media.wizards.com/2018/podcasts/magic/drivetowork549_partsofacard_3g5Txl1O.mp3) Parts of a Card
-*   [**Episode 548**](https://media.wizards.com/2018/podcasts/magic/drivetowork548_kicker_tY3Bd50o.mp3) Kicker
+*   [**Episode 550**](https://media.ormos.uk/4e/71/4e715522a3d97cc66f8ee5bd3f2a63b4a752247d3d2e65a0d388b208fc893553.mp3) *Magic* Evolution, Part 4
+*   [**Episode 549**](https://media.ormos.uk/58/b6/58b6550126ff9227ffb1c6bdb50ffe2e26b4cc49e148cd205e6847a8f8bc6e91.mp3) Parts of a Card
+*   [**Episode 548**](https://media.ormos.uk/23/08/230808cb139d480c19cf47c0865b715b40f8e972bfd16c6d0b68036d6b6c76b3.mp3) Kicker

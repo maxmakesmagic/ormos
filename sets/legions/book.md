@@ -29,7 +29,7 @@ In the middle stands the lonely figure of Kamahl. Once a champion of the pits, h
 
 Now Kamahl must sweep the land clean of this terrible blight. But his fury may destroy that which he most loves.
 
-[Read a sample chapter (ZIP)](https://web.archive.org/web/20050124134215/http://www.wizards.com/books/downloads/products_magicnovel_178510000.zip)
+[Read a sample chapter (ZIP)](https://media.ormos.uk/aa/dd/aadd2cbfe447f5450bd1fabbae75b34141b84049026c60954bf95e0d47d4c297.zip)
 
 | Book | Legions |
 |---|---|

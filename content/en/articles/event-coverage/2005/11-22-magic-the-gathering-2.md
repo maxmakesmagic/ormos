@@ -864,13 +864,13 @@ All files are Windows Media Player format.
 
 *   [Hall of Fame Highlight Reel](https://media.ormos.uk/31/0f/310f8668d780468958e71f1fc53ee86f0f5b87ab2c43fc9a035d35eab85805b8.mp4) (53 MB)
 *   [2005 Worlds: Alan Comer Interview](https://media.ormos.uk/0d/68/0d6826ea5ccfb82740e1f919e519639d99a38814e8ee02dac3ae1a35b66e99e1.mp4) (6.6 MB)
-*   [1997 U.S. Nationals Interview](http://webcast2.wizards.com/archives/Comer/97%20Interview%20-%20Alan%20Comer_WM9_256Kbps.wmv.zip) (5.3 MB)
-*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](http://webcast2.wizards.com/archives/Comer/PTLA97%20Hovi%20-%20Comer%20Semi-Finals%203_WM9_256Kbps.wmv.zip) (13 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 1: Alan Comer vs. Kai Budde](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%201_WM9_256Kbps.wmv.zip) (28 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 2: Alan Comer vs. Kai Budde](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%202_WM9_256Kbps.wmv.zip) (26 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 3: Alan Comer vs. Kai Budde](http://webcast2.wizards.com/archives/Comer/PTBar01Budde%20-%20Comer,%20Finals%203_WM9_256Kbps.wmv.zip) (11 MB)
-*   [Pro Tour-Barcelona 2001 Finals, Game 4: Alan Comer vs. Kai Budde](http://webcast2.wizards.com/archives/Comer/PTBar01%20Budde%20-%20Comer,%20Finals%204_WM9_256Kbps.wmv.zip) (13 MB)
-*   [Pro Tour-Barcelona 2001 Awards Ceremony](http://webcast2.wizards.com/archives/Comer/PTBar01%20Awards%20Ceremony_WM9_256Kbps.wmv.zip) (9.6 MB)
+*   [1997 U.S. Nationals Interview](https://media.ormos.uk/6f/ee/6fee6aa8c058258cc3e6f5545808b2d05b7737c5356ff9e71d0a6b0ccf6ecf0b.mp4) (5.3 MB)
+*   [Prou Tour-Los Angeles 1997 Semifinals: Alan Comer vs. Tommi Hovi](https://media.ormos.uk/8d/2e/8d2e7f73739073a0e0dd0c3c08aff5d0d2e707bc01acc3f25c70e031e749976d.mp4) (13 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 1: Alan Comer vs. Kai Budde](https://media.ormos.uk/e9/84/e984eba747953fc32563ee950daf3f9ec54e9d4b478f24490a0aad4fea703f05.mp4) (28 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 2: Alan Comer vs. Kai Budde](https://media.ormos.uk/4a/6a/4a6a9a4fe1beefd9261779ad94c378fd837f2bc9fbddc50d6217a6284296d98d.mp4) (26 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 3: Alan Comer vs. Kai Budde](https://media.ormos.uk/84/90/84908fcc5cf210b0fbfdbebd35436f80b72be890d3d36d0c6606301fd047dfe1.mp4) (11 MB)
+*   [Pro Tour-Barcelona 2001 Finals, Game 4: Alan Comer vs. Kai Budde](https://media.ormos.uk/b2/62/b262791e2c20ebeee95acd93705fd2d44c9043a5e637f482118854c09883eb8b.mp4) (13 MB)
+*   [Pro Tour-Barcelona 2001 Awards Ceremony](https://media.ormos.uk/f9/2d/f92d9e03ac386583cdd724105c5876a6196b2625fdc42fb2006daa374b2afad4.mp4) (9.6 MB)
 
 ### Photo Gallery
 

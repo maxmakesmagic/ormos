@@ -35,7 +35,7 @@ The planeswalker Urza's preparations for the Phyrexian invasion move into their 
 
 Spoiler List · Checklist · Other Languages
 
-[50KB](https://web.archive.org/web/19991003044022/http://www.wizards.com/Magic/generic/cardlists/UDSpoiler.txt) · [12KB](https://web.archive.org/web/19991003044022/http://www.wizards.com/Magic/generic/cardlists/UDChecklist.txt) · FR | DE | IT | PT | SP
+[50KB](https://media.ormos.uk/d3/e0/d3e0976586d95ca211c5a7c89cad030e156a93b37affd1b5aeca0b9d701dd575.txt) · [12KB](https://media.ormos.uk/a4/cf/a4cf1fd7b8e7c1277e27ae0201798d1fea6d1b1b543ac7793dfc70a83dc02be2.txt) · FR | DE | IT | PT | SP
 
 ## Famous Cards
 
