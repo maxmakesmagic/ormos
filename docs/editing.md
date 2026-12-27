@@ -4,7 +4,7 @@ The archive stores article and event pages as Markdown files in [`content/`](../
 
 ## Markdown file locations
 
-From the root of a full checkout, run `uv run --locked python -m ormos.check_paths`. The command reads every Markdown file under `content/` and reports files whose locations disagree with their YAML headers. The archive build on GitHub runs the same command.
+From the root of a full checkout, run `uv run --locked python -m ormos.check_paths`. The command reads every Markdown file under `content/` and reports files whose locations disagree with their YAML headers. The archive build on GitHub also [checks download links](#media-links).
 
 The file for an article with `path: /en/articles/wallpapers/2003/08-29-ancient-tomb` belongs at `content/en/articles/wallpapers/2003/08-29-ancient-tomb.md`. Use the language, `column_slug` and publication year for the directories. Use `undated` if the publication date is unknown.
 
@@ -132,6 +132,22 @@ The builder indexes table rows directly from the articles in all three histories
 For a downloadable image such as a desktop wallpaper, use `kind: image` and add `"download": true`. This lets the builder repair links to the full image without changing inline thumbnails.
 
 The builder uses the media map to repair historical links and prefers Ormos copies to verified Wizards or Wayback destinations. When you add a working destination, remove its original URL from `data/missing-media.jsonl`.
+
+To check the missing media list in a full checkout, run the same command as CI.
+
+```sh
+uv run --locked python -m ormos.check_paths --media-report ../media-review.csv
+```
+
+The command reads links in articles, set pages and minisites. It reports duplicate entries, addresses that no page links to and files on the missing list that already have a destination.
+
+CI also reports Wizards links to files that appear in neither list. This covers PDFs, ZIPs and the audio and video formats from the original import (`.avi`, `.m4a`, `.m4v`, `.mov`, `.mp3`, `.mp4`, `.mpeg`, `.webm` and `.wmv`). The builder also recognizes podcast aliases.
+
+For a Wayback link, record the Wizards URL inside it. Keep the query string and omit the fragment.
+
+Open the file before you decide where to record it. A Wayback capture can return HTTP 200 for an incomplete ZIP. CI uses the local records and makes no network requests.
+
+The `media-review` artifact lists other downloads that still need review, such as Word documents and deck files. Each row gives the original URL, an example link and the Markdown file that contains it. These links do not block a build.
 
 Keep the original video link and label in the article. In `data/videos.json`, list each referring article ID in `article_ids`. The builder links those articles to the video page. Explicit downloads and links to a playback time still open the file. If a browser needs a converted copy, put its address in `playback_url` and keep the original MP4 in `url`.
 

@@ -25,9 +25,19 @@ runs:
     - name: Install locked dependencies
       run: uv sync --locked --no-dev --group deploy
       shell: bash
-    - name: Check archive Markdown paths
-      run: uv run --locked --no-sync python -m ormos.check_paths
+    - name: Check archive paths and missing media
+      run: >-
+        uv run --locked --no-sync python -m ormos.check_paths
+        --media-report "$RUNNER_TEMP/media-review.csv"
       shell: bash
+    - name: Save downloads for review
+      if: ${{ !cancelled() }}
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      with:
+        name: media-review-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/media-review.csv
+        if-no-files-found: ignore
+        retention-days: 7
     - name: Install Pagefind
       run: npm ci --ignore-scripts --no-audit --no-fund
       shell: bash
