@@ -44,7 +44,8 @@ layout:
       - title: Auriok equipment
         kind: Concept art
         faction: Phyrexian
-        description: Wizards showed early designs for Auriok equipment here. The sketches are missing.
+        image: https://i.ormos.uk/4c/0a/4c0aca4d42a359ec6192476ba640c41513e0b4460b19b430e4c74d71d1341e4b.jpg
+        thumbnail: https://i.ormos.uk/3e/07/3e0773e811a1317364510e9058160ac44bc3a178c91623889b7f08ff0d2c895e.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
     - key: W2
       x: 31
@@ -194,7 +195,8 @@ layout:
       entries:
       - title: Sphinxes
         kind: Concept art
-        description: Wizards showed early designs for the sphinxes of Mirrodin here. The sketches are missing.
+        image: https://i.ormos.uk/1e/10/1e104ddc176bc894942c9116dadf9ba65d9335d20a8feaba213b21822f0029ba.jpg
+        thumbnail: https://i.ormos.uk/a8/23/a8230460aaa84ca088e04a6f2bdba69541f5bd2703d4571ae6bdc577aa57c17d.jpg
         source: /en/articles/on-the-mirrodin-site/2010/12-10-on-the-mirrodin-site-december-4-10
     - key: argent-mutation
       x: 83
@@ -218,8 +220,9 @@ layout:
       entries:
       - title: Kuldotha
         kind: Concept art
-        description: Wizards paired a sketch of Kuldotha with the Kuldotha Phoenix wallpaper in the Mountains. Only the wallpaper survives
-          here.
+        image: https://i.ormos.uk/14/20/142056313ef0f08933471a247382db0101bc4815fd8efaa8bba5bb68adccd8f1.jpg
+        thumbnail: https://i.ormos.uk/75/74/75743c9205fa0d7f76064057d590ef01595c2fed9308e994620ef678a90e900d.jpg
+        artist: Rob Alexander
         source: /en/articles/on-the-mirrodin-site/2010/09-24-on-the-mirrodin-site-september-20-24
     - key: B5
       x: 22
@@ -233,7 +236,8 @@ layout:
       - title: Creatures of the Mephidross
         kind: Concept art
         faction: Phyrexian
-        description: The Phyrexian map showed designs for creatures of the Mephidross. The sketches are missing.
+        image: https://i.ormos.uk/39/03/39030431a3f8f5a647e070aff855e9a95ef22c2b0a99712e8180080f267adf9d.jpg
+        thumbnail: https://i.ormos.uk/59/22/5922222bf085b66df454a02af9cb49f97e665eb5065d253cc473cc3a341a8c8b.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
       - title: Bonehoard
         kind: Wallpaper
@@ -342,7 +346,8 @@ layout:
       - title: Goblin equipment
         kind: Concept art
         faction: Mirran
-        description: The Mirran map showed sketches of goblin equipment here. The sketches are missing.
+        image: https://i.ormos.uk/63/f6/63f6310f2f167ca270f1c687938e69f6c749905859edb3eb5d21b7426423214d.jpg
+        thumbnail: https://i.ormos.uk/f7/46/f74645c82a4ff7f1df11703318286b618247512fcb9920e971ebedff61ae3014.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
     - key: R9
       x: 58
@@ -370,7 +375,8 @@ layout:
       - title: Red creatures
         kind: Concept art
         faction: Mirran
-        description: The Mirran map showed early designs for red creatures here. The sketches are missing.
+        image: https://i.ormos.uk/5d/03/5d0346d12395bad4fff8f4008127679ee071981189d59fb4e373afcac24393f2.jpg
+        thumbnail: https://i.ormos.uk/60/e9/60e9d7a9f6cf63ed114c1e7a49023d9906ad0a0ecb3358555f2cd34ae0fa3bd5.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-29-on-the-mirrodin-site-october-23-29
     - key: R12
       x: 84
@@ -454,7 +460,14 @@ layout:
       entries:
       - title: Koth of the Hammer and Elspeth Tirel
         kind: Fat Pack wallpaper
-        description: The wallpaper showed Koth and Elspeth on the Scars of Mirrodin Fat Pack. The weekly update preserves the link.
+        artist: Jason Chan
+        wallpapers:
+        - size: 1600×1200
+          image: https://i.ormos.uk/3d/8b/3d8b459351d7a8e53bdaf3657818162e928bf189f624b85eb3c4887de435b0fa.jpg
+        - size: 1280×1024
+          image: https://i.ormos.uk/48/12/481212533bbeaf96e157f173c1cd193b064b95614e5ccb5f4629671491f920e5.jpg
+        - size: 1024×768
+          image: https://i.ormos.uk/80/95/809553f183c09108fe3b148ef6e8a1e7476c3ffa7061b805f6d4fb21844546ab.jpg
         source: /en/articles/on-the-mirrodin-site/2010/10-15-on-the-mirrodin-site-september-13-17
     - key: darksteel-relic
       x: 67

@@ -118,19 +118,29 @@ async function transcript(page, target, full) {
 
 export function showEntry(marker, entries, entry, expanded, faction, change) {
   const full = expanded && entry.page;
+  const art = entry.image || entry.wallpapers?.[0].image;
   const code = /^[WUBRG]\d+$/.test(marker.key) ? marker.key : "";
   const subtitle = [entry.faction, entry.kind, code].filter(Boolean).join(" · ");
-  begin(full ? "story" : entry.image ? "illustrated" : "textual", entry.title, subtitle);
+  begin(full ? "story" : art ? "illustrated" : "textual", entry.title, subtitle);
 
   const links = element("div", "", "pop-links");
-  if (entry.image && !full) {
-    const picture = link("", entry.image);
-    picture.className = "pop-picture";
+  if (art && !full) {
+    const preview = link("", art);
+    preview.className = "pop-picture";
+    const picture = element("picture");
+    if (entry.thumbnail) {
+      // Wizards cropped a detail of each sketch for the desktop hexagon.
+      const source = element("source");
+      source.media = "(width >= 930px) and (height >= 490px)";
+      source.srcset = entry.thumbnail;
+      picture.append(source);
+    }
     const image = new Image();
-    image.alt = entry.title + " by " + entry.artist;
-    image.src = entry.image;
+    image.alt = entry.artist ? entry.title + " by " + entry.artist : entry.title;
     picture.append(image);
-    details.append(picture);
+    image.src = art;
+    preview.append(picture);
+    details.append(preview);
   }
   if (entry.description) details.append(element("p", entry.description));
   if (code === "R2") {
@@ -143,11 +153,16 @@ export function showEntry(marker, entries, entry, expanded, faction, change) {
     transcript(entry.page, text, full);
     links.append(action(full ? "Back to summary" : "Read report", () => change(entry, !full)));
     if (full) links.append(link("Full page", entry.page));
-  } else if (entry.image) {
+  } else if (art && entry.artist) {
     details.append(element("p", "Art by " + entry.artist, "artist"));
   }
-  if (entry.image && !full) {
-    links.append(link(entry.kind === "Wallpaper" ? "Open wallpaper" : "Open card art", entry.image));
+  if (art && !full) {
+    if (entry.wallpapers) {
+      for (const { size, image } of entry.wallpapers) links.append(link(size, image));
+    } else {
+      const label = { "Wallpaper": "Open wallpaper", "Concept art": "Open sketch" };
+      links.append(link(label[entry.kind] || "Open card art", art));
+    }
   }
   if (links.childElementCount) details.append(links);
 
